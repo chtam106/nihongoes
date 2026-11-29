@@ -823,10 +823,15 @@ export const n4Lesson38: Lesson = {
       highlights: ['時'],
       title: { en: 'When (時)', vi: 'Khi (時)' },
       explanation: {
-        en: '時 follows the plain form or N の to mark a point in time: 日本に 来た 時, 小学校の 時.',
-        vi: '時 đứng sau thể thường hoặc N の để chỉ thời điểm: 日本に 来た 時, 小学校の 時.'
+        en: '時 ("when") follows the plain form or N の. The tense before 時 tells whether that action is already done: 日本に 来る 時 (on the way, before arriving), 日本に 来た 時 (after arriving in Japan). A noun takes の: 小学校の 時 (when I was in elementary school).',
+        vi: '時 ("khi") đứng sau thể thường hoặc N の. Thì của động từ trước 時 cho biết việc đó đã xong chưa: 日本に 来る 時 (lúc đang trên đường sang, chưa đến), 日本に 来た 時 (lúc đã đến Nhật). Danh từ thì thêm の: 小学校の 時 (hồi học tiểu học).'
       },
       explanationRuby: [
+        { base: '時', reading: 'とき' },
+        { base: '時', reading: 'とき' },
+        { base: '日', reading: 'に' },
+        { base: '本', reading: 'ほん' },
+        { base: '来', reading: 'く' },
         { base: '時', reading: 'とき' },
         { base: '日', reading: 'に' },
         { base: '本', reading: 'ほん' },

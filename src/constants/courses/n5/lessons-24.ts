@@ -325,14 +325,16 @@ export const n5Lesson24: Lesson = {
         vi: 'Ai đó cho tôi (N に N を くれます)'
       },
       explanation: {
-        en: 'くれます means someone gives something to me or us: 母が 私に お菓子を くれました. The giver is marked with が, the recipient with に.',
-        vi: 'くれます nghĩa ai đó cho tôi/chúng tôi: 母が 私に お菓子を くれました. Người cho dùng が, người nhận dùng に.'
+        en: 'X が 私に N を くれます: X gives N to me. 母が 私に お菓子を くれました (my mother gave me sweets). Use くれます only when the receiver is me or someone on my side (family, close friends); when I or anyone else gives to another person, use あげます. The giver takes が, the receiver takes に, and 私に is often left out.',
+        vi: 'X が 私に N を くれます: X cho tôi N. 母が 私に お菓子を くれました (mẹ cho tôi bánh kẹo). Chỉ dùng くれます khi người nhận là tôi hoặc người phía tôi (gia đình, bạn thân); khi tôi hay ai khác cho người khác thì dùng あげます. Người cho đi với が, người nhận đi với に, và 私に thường được lược đi.'
       },
       explanationRuby: [
+        { base: '私', reading: 'わたし' },
         { base: '母', reading: 'はは' },
         { base: '私', reading: 'わたし' },
         { base: '菓', reading: 'か' },
-        { base: '子', reading: 'し' }
+        { base: '子', reading: 'し' },
+        { base: '私', reading: 'わたし' }
       ],
       examples: [
         {
@@ -371,8 +373,8 @@ export const n5Lesson24: Lesson = {
         vi: 'Làm ơn cho ai (V-て あげます)'
       },
       explanation: {
-        en: 'V-て あげます means you do something for someone else: 私は 妹に 本を 読んで あげました.',
-        vi: 'V-て あげます nghĩa bạn làm việc gì cho người khác: 私は 妹に 本を 読んで あげました.'
+        en: 'A は B に V-て あげます: A does V for B, as a favor. 私は 妹に 本を 読んで あげました (I read a book to my little sister). The doer is the topic, the person helped takes に. Said straight to a superior it can sound like boasting, so offer with 〜ましょうか instead.',
+        vi: 'A は B に V-て あげます: A làm V giúp B. 私は 妹に 本を 読んで あげました (tôi đọc sách cho em gái nghe). Người làm là chủ đề, người được giúp đi với に. Nói thẳng với người trên dễ nghe như kể công, nên khi đó hãy dùng 〜ましょうか.'
       },
       explanationRuby: [
         { base: '私', reading: 'わたし' },
@@ -419,8 +421,8 @@ export const n5Lesson24: Lesson = {
       highlights: ['て', 'もらいます'],
       title: { en: 'Receiving a favor (V-て もらいます)', vi: 'Nhận ơn (V-て もらいます)' },
       explanation: {
-        en: 'V-て もらいます means you receive a favor from someone: 私は 先生に 日本語を 教えて もらいました.',
-        vi: 'V-て もらいます nghĩa bạn nhận sự giúp đỡ từ ai: 私は 先生に 日本語を 教えて もらいました.'
+        en: 'A は B に V-て もらいます: A has V done for them by B. B is the one who actually does V. 私は 先生に 日本語を 教えて もらいました: the teacher taught me Japanese (I am the one who was taught). The receiver of the favor is the topic, the person who does the action takes に.',
+        vi: 'A は B に V-て もらいます: A được B làm V cho. Người thật sự làm V là B. 私は 先生に 日本語を 教えて もらいました: thầy dạy tôi tiếng Nhật (tôi là người được dạy). Người nhận ơn là chủ đề, người làm hành động đi với に.'
       },
       explanationRuby: [
         { base: '私', reading: 'わたし' },
@@ -475,14 +477,20 @@ export const n5Lesson24: Lesson = {
         vi: 'Ai đó giúp tôi (V-て くれます)'
       },
       explanation: {
-        en: 'V-て くれます means someone does something for me or us: 兄が 私に 本を 貸して くれました.',
-        vi: 'V-て くれます nghĩa ai đó làm việc gì cho tôi: 兄が 私に 本を 貸して くれました.'
+        en: "B が 私に V-て くれます: B does V for me. It is the same event as V-て もらいます, told from the helper's side: 兄が 私に 本を 貸して くれました = 私は 兄に 本を 貸して もらいました (my brother lent me a book). The helper takes が, and the receiver is always me or someone on my side, so 私に is often left out.",
+        vi: 'B が 私に V-て くれます: B làm V cho tôi. Cùng một việc với V-て もらいます nhưng kể từ phía người giúp: 兄が 私に 本を 貸して くれました = 私は 兄に 本を 貸して もらいました (anh trai cho tôi mượn sách). Người giúp đi với が, người nhận luôn là tôi hoặc người phía tôi, nên 私に thường được lược đi.'
       },
       explanationRuby: [
+        { base: '私', reading: 'わたし' },
         { base: '兄', reading: 'あに' },
         { base: '私', reading: 'わたし' },
         { base: '本', reading: 'ほん' },
-        { base: '貸', reading: 'か' }
+        { base: '貸', reading: 'か' },
+        { base: '私', reading: 'わたし' },
+        { base: '兄', reading: 'あに' },
+        { base: '本', reading: 'ほん' },
+        { base: '貸', reading: 'か' },
+        { base: '私', reading: 'わたし' }
       ],
       examples: [
         {

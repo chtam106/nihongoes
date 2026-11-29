@@ -613,8 +613,8 @@ export const n4Lesson40: Lesson = {
       highlights: ['み'],
       title: { en: 'Try doing (てみます)', vi: 'Thử làm (てみます)' },
       explanation: {
-        en: 'てみます means to try doing something to see what it is like: この ズボンを 履いて みます, 北海道へ 行って みたい です.',
-        vi: 'てみます nghĩa thử làm xem sao: この ズボンを 履いて みます, 北海道へ 行って みたい です.'
+        en: 'V-て みます: try doing V to see what it is like or how it turns out. It is not "try hard at something difficult"; it is "do it and see": この ズボンを 履いて みます (I will try these trousers on). With たい it means "I would like to try": 北海道へ 行って みたい です.',
+        vi: 'V-て みます: thử làm V xem thế nào, kết quả ra sao. Đây không phải "cố gắng làm việc khó" mà là "làm thử xem sao": この ズボンを 履いて みます (tôi mặc thử cái quần này). Đi với たい thành "muốn thử": 北海道へ 行って みたい です (tôi muốn thử đi đến Hokkaido).'
       },
       explanationRuby: [
         { base: '履', reading: 'は' },

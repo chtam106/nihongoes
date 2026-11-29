@@ -892,8 +892,8 @@ export const n5Lesson4: Lesson = {
       highlights: ['と'],
       title: { en: 'と (and, linking nouns)', vi: 'と (và, nối danh từ)' },
       explanation: {
-        en: 'と connects two nouns of equal status, like "and" in English.',
-        vi: 'と nối hai danh từ ngang hàng, tương đương "và" trong tiếng Việt.'
+        en: 'と connects two nouns of equal status, like "and" in English. It joins nouns only: do not use it to join two verbs or two sentences.',
+        vi: 'と nối hai danh từ ngang hàng, tương đương "và" trong tiếng Việt. と chỉ nối danh từ: không dùng と để nối hai động từ hay hai câu.'
       },
       examples: [
         {

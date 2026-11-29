@@ -720,10 +720,11 @@ export const n5Lesson12: Lesson = {
       highlights: ['かった', 'です', 'く', 'なかった', 'です'],
       title: { en: 'Past tense (i-adjectives)', vi: 'Quá khứ (tính từ い)' },
       explanation: {
-        en: 'Drop い, add かったです for past affirmative (暑い -> 暑かったです). Past negative: くなかったです (暑くなかったです).',
-        vi: 'Bỏ い, thêm かったです cho khẳng định quá khứ (暑い -> 暑かったです). Phủ định quá khứ: くなかったです.'
+        en: 'Drop the last い, then add かったです for past affirmative (暑い -> 暑かったです) or くなかったです for past negative (暑くなかったです). Do not use でした with an い-adjective (not 暑いでした). いい changes to よ: よかったです, よくなかったです.',
+        vi: 'Bỏ い cuối, rồi thêm かったです cho khẳng định quá khứ (暑い -> 暑かったです) hoặc くなかったです cho phủ định quá khứ (暑くなかったです). Không dùng でした với tính từ い (không nói 暑いでした). いい đổi thành よ: よかったです, よくなかったです.'
       },
       explanationRuby: [
+        { base: '暑', reading: 'あつ' },
         { base: '暑', reading: 'あつ' },
         { base: '暑', reading: 'あつ' },
         { base: '暑', reading: 'あつ' }
@@ -776,8 +777,8 @@ export const n5Lesson12: Lesson = {
       highlights: ['は', 'より'],
       title: { en: 'Comparison with より', vi: 'So sánh với より' },
       explanation: {
-        en: 'Use N2 より to compare: N1 は N2 より adjective means N1 is more adjective than N2.',
-        vi: 'Dùng N2 より để so sánh: N1 は N2 より tính từ nghĩa N1 hơn N2 về phía tính từ đó.'
+        en: 'N1 は N2 より Adj: N1 is more Adj than N2. より goes right after the thing you compare against (N2), and the adjective describes N1, the topic. The adjective itself does not change form.',
+        vi: 'N1 は N2 より (tính từ): N1 (tính từ) hơn N2. より đứng ngay sau vật bị đem ra so (N2), còn tính từ nói về N1 là chủ đề. Tính từ giữ nguyên dạng, không cần thêm từ "hơn".'
       },
       examples: [
         {

@@ -626,8 +626,8 @@ export const n5Lesson21: Lesson = {
       highlights: ['でしょう'],
       title: { en: 'Seeking agreement (〜でしょう)', vi: 'Xác nhận (〜でしょう)' },
       explanation: {
-        en: 'Plain form + でしょう seeks confirmation about something you both know: 日曜日 映画を 見に 行くでしょう.',
-        vi: 'Thể thường + でしょう hỏi xác nhận điều hai bên đều biết: 日曜日 映画を 見に 行くでしょう.'
+        en: 'Plain form + でしょう, said with a rising tone, checks that the listener agrees with something you think they already know, like "..., right?": 日曜日 映画を 見に 行くでしょう (you are going to see a movie on Sunday, right?). With a noun or な-adjective drop だ: 暇でしょう (not 暇だでしょう).',
+        vi: 'Thể thường + でしょう, đọc lên giọng, dùng để xác nhận điều mình nghĩ người nghe cũng biết, giống "... phải không?": 日曜日 映画を 見に 行くでしょう (Chủ nhật bạn đi xem phim phải không?). Với danh từ và tính từ な thì bỏ だ: 暇でしょう (không nói 暇だでしょう).'
       },
       explanationRuby: [
         { base: '日', reading: 'にち' },
@@ -636,7 +636,9 @@ export const n5Lesson21: Lesson = {
         { base: '映', reading: 'えい' },
         { base: '画', reading: 'が' },
         { base: '見', reading: 'み' },
-        { base: '行', reading: 'い' }
+        { base: '行', reading: 'い' },
+        { base: '暇', reading: 'ひま' },
+        { base: '暇', reading: 'ひま' }
       ],
       examples: [
         {
@@ -666,9 +668,13 @@ export const n5Lesson21: Lesson = {
         vi: 'Sự kiện ở địa điểm (N で 〜が あります)'
       },
       explanation: {
-        en: 'N1 で N2 が あります states that an event takes place at a location: うちで パーティーが あります.',
-        vi: 'N1 で N2 が あります nói sự kiện diễn ra ở nơi nào: うちで パーティーが あります.'
+        en: 'N1 で N2 が あります: event N2 takes place at N1. When N2 is an event (a party, a meeting, a festival, an accident), the place takes で, not に. Compare うちに 犬が います (a dog is at home) with うちで パーティーが あります (there is a party at home).',
+        vi: 'N1 で N2 が あります: sự kiện N2 diễn ra ở N1. Khi N2 là một sự kiện (bữa tiệc, cuộc họp, lễ hội, tai nạn) thì nơi chốn dùng で, không dùng に. So sánh うちに 犬が います (ở nhà có con chó) với うちで パーティーが あります (ở nhà có tiệc).'
       },
+      explanationRuby: [
+        { base: '犬', reading: 'いぬ' },
+        { base: '犬', reading: 'いぬ' }
+      ],
       examples: [
         {
           jp: '明日 雪ちゃんの うちで パーティーが あります。',

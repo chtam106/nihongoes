@@ -569,10 +569,18 @@ export const n4Lesson44: Lesson = {
       highlights: ['にくい'],
       title: { en: 'Hard to ~ (〜にくい)', vi: 'Khó ~ (〜にくい)' },
       explanation: {
-        en: 'Verb masu-stem + にくい means hard to do or unlikely to happen. It conjugates like an i-adjective.',
-        vi: 'Động từ thể ます + にくい nghĩa khó làm hoặc khó xảy ra. Chia như tính từ い.'
+        en: 'V-ます stem + にくい: hard to do, or unlikely to happen. 読みます -> 読みにくい (hard to read), 割れます -> 割れにくい (hard to break). The opposite is 〜やすい. It conjugates like an い-adjective (読みにくくて, 読みにくかった) and can go before a noun: 使いにくい パソコン (a computer that is hard to use).',
+        vi: 'Gốc ます + にくい: khó làm, hoặc khó xảy ra. 読みます -> 読みにくい (khó đọc), 割れます -> 割れにくい (khó vỡ). Ngược với 〜やすい. Chia như tính từ い (読みにくくて, 読みにくかった) và đứng được trước danh từ: 使いにくい パソコン (máy tính khó dùng).'
       },
-      explanationRuby: [],
+      explanationRuby: [
+        { base: '読', reading: 'よ' },
+        { base: '読', reading: 'よ' },
+        { base: '割', reading: 'わ' },
+        { base: '割', reading: 'わ' },
+        { base: '読', reading: 'よ' },
+        { base: '読', reading: 'よ' },
+        { base: '使', reading: 'つか' }
+      ],
       examples: [
         {
           jp: '東京は 住みにくいです。',

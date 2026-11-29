@@ -415,18 +415,21 @@ export const n5Lesson23: Lesson = {
       highlights: ['とき'],
       title: { en: 'When something happens (〜とき)', vi: 'Khi nào (〜とき)' },
       explanation: {
-        en: 'Plain form + とき means "when": 日本へ 行く とき パスポートが 要ります. Past events use past plain form: 学生の とき よく 勉強しました.',
-        vi: 'Thể thường + とき nghĩa "khi": 日本へ 行く とき パスポートが 要ります. Việc đã qua dùng thể quá khứ thường: 学生の とき よく 勉強しました.'
+        en: 'A とき、B: B happens at the time of A. The tense before とき shows whether A is already done when B happens, whatever the tense at the end. 日本へ 行く とき、かばんを 買いました: I bought a bag before going (not in Japan yet). 日本へ 行った とき、かばんを 買いました: I bought it in Japan (already there). A noun takes の (学生の とき: when I was a student), a な-adjective keeps な (暇な とき: when I am free).',
+        vi: 'A とき、B: B xảy ra vào lúc A. Thì của động từ trước とき cho biết lúc B xảy ra thì A đã xong hay chưa, bất kể thì ở cuối câu. 日本へ 行く とき、かばんを 買いました: mua cặp trước khi đi (lúc đó chưa đến Nhật). 日本へ 行った とき、かばんを 買いました: mua cặp ở Nhật (đã đến nơi rồi). Danh từ thì thêm の (学生の とき: hồi còn là sinh viên), tính từ な thì giữ な (暇な とき: lúc rảnh).'
       },
       explanationRuby: [
         { base: '日', reading: 'に' },
         { base: '本', reading: 'ほん' },
         { base: '行', reading: 'い' },
-        { base: '要', reading: 'い' },
+        { base: '買', reading: 'か' },
+        { base: '日', reading: 'に' },
+        { base: '本', reading: 'ほん' },
+        { base: '行', reading: 'い' },
+        { base: '買', reading: 'か' },
         { base: '学', reading: 'がく' },
         { base: '生', reading: 'せい' },
-        { base: '勉', reading: 'べん' },
-        { base: '強', reading: 'きょう' }
+        { base: '暇', reading: 'ひま' }
       ],
       examples: [
         {
