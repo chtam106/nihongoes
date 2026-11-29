@@ -2,7 +2,7 @@
   "name": "nihongoes",
   "private": true,
   "version": "0.0.0",
-  "packageManager": "pnpm@10.6.5",
+  "packageManager": "pnpm@12.9.1",
   "type": "module",
   "scripts": {
     "dev": "node scripts/dev.mjs",
@@ -80,19 +80,5 @@
     "typescript-eslint": "^8.59.2",
     "vite": "^8.0.12",
     "vitest": "^4.1.9"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "@sentry/cli",
-      "esbuild",
-      "@ffmpeg-installer/darwin-arm64",
-      "@ffmpeg-installer/darwin-x64",
-      "@ffmpeg-installer/linux-arm",
-      "@ffmpeg-installer/linux-arm64",
-      "@ffmpeg-installer/linux-ia32",
-      "@ffmpeg-installer/linux-x64",
-      "@ffmpeg-installer/win32-ia32",
-      "@ffmpeg-installer/win32-x64"
-    ]
   }
 }

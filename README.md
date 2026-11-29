@@ -44,7 +44,7 @@ Bilingual content (English and Vietnamese), interactive exercises, recorded kana
 ## Requirements
 
 - Node.js 24 (`.nvmrc` pinned)
-- `pnpm` (see `packageManager` in `package.json`)
+- `pnpm` 12 (see `packageManager` in `package.json`). Packages allowed to run build scripts are listed under `allowBuilds` in `pnpm-workspace.yaml`.
 
 ```bash
 nvm use 24
