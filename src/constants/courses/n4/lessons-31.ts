@@ -698,10 +698,13 @@ export const n4Lesson31: Lesson = {
       highlights: ['まだ', 'て', 'い', 'ません'],
       title: { en: 'Not yet (まだ〜ていません)', vi: 'Chưa xong (まだ〜ていません)' },
       explanation: {
-        en: 'まだ + V-て いません means something has not happened or is not finished yet: レポートは まだ 書いて いません.',
-        vi: 'まだ + V-て いません: việc chưa xảy ra hoặc chưa hoàn thành: レポートは まだ 書いて いません.'
+        en: 'まだ V-て いません: V has not happened yet, but is expected to. It is the "no" answer to もう V-ましたか: レポートは まだ 書いて いません (I have not written the report yet). Do not use 書きませんでした here: that means "I did not write it" at some past time, with no sense of "yet". Short answer: いいえ、まだです.',
+        vi: 'まだ V-て いません: V chưa xảy ra, nhưng dự định sẽ làm. Đây là câu trả lời "chưa" cho câu hỏi もう V-ましたか: レポートは まだ 書いて いません (tôi vẫn chưa viết báo cáo). Không dùng 書きませんでした ở đây: câu đó nghĩa là "đã không viết" vào một lúc trong quá khứ, không có ý "chưa". Trả lời ngắn: いいえ、まだです.'
       },
-      explanationRuby: [{ base: '書', reading: 'か' }],
+      explanationRuby: [
+        { base: '書', reading: 'か' },
+        { base: '書', reading: 'か' }
+      ],
       examples: [
         {
           jp: 'レポートは もう 書きましたか。……いいえ、まだ 書いて いません。',

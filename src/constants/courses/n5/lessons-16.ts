@@ -951,14 +951,17 @@ export const n5Lesson16: Lesson = {
       highlights: ['は', 'が'],
       title: { en: 'Part of a whole (N1 は N2 が Adj)', vi: 'Bộ phận của thể (N1 は N2 が Adj)' },
       explanation: {
-        en: 'Use は for the person or thing as a whole and が for the body part or feature being described: 田中さんは 髪が 長いです.',
-        vi: 'Dùng は cho người/vật nói chung và が cho bộ phận hoặc đặc điểm: 田中さんは 髪が 長いです.'
+        en: 'N1 は N2 が Adj: N1 has an Adj N2. は marks the whole person or thing you are talking about, が marks the part or feature, and the adjective describes that part: 田中さんは 髪が 長いです (Tanaka has long hair; literally "as for Tanaka, the hair is long"). It is common with body parts and qualities: 目が 大きい (big eyes), 頭が いい (smart).',
+        vi: 'N1 は N2 が (tính từ): N1 có N2 (tính từ). は đánh dấu người hoặc vật đang được nói tới, が đánh dấu bộ phận hay đặc điểm, và tính từ nói về bộ phận đó: 田中さんは 髪が 長いです (anh Tanaka có tóc dài; nghĩa đen là "anh Tanaka thì tóc dài"). Hay dùng với bộ phận cơ thể và tính chất: 目が 大きい (mắt to), 頭が いい (thông minh).'
       },
       explanationRuby: [
         { base: '田', reading: 'た' },
         { base: '中', reading: 'なか' },
         { base: '髪', reading: 'かみ' },
-        { base: '長', reading: 'なが' }
+        { base: '長', reading: 'なが' },
+        { base: '目', reading: 'め' },
+        { base: '大', reading: 'おお' },
+        { base: '頭', reading: 'あたま' }
       ],
       examples: [
         {
@@ -1070,9 +1073,13 @@ export const n5Lesson16: Lesson = {
       highlights: ['どの', 'どれ'],
       title: { en: 'Which one (どの N / どれ)', vi: 'Cái nào (どの N / どれ)' },
       explanation: {
-        en: 'どの comes before a noun (どの バス). どれ stands alone when choosing from items not named in the question (どれですか).',
-        vi: 'どの đứng trước danh từ (どの バス). どれ đứng một mình khi chọn trong các vật chưa gọi tên (どれですか).'
+        en: 'Both ask "which one" when choosing among three or more. どの must come right before a noun (どの バスですか), like この/その/あの. どれ stands alone, like これ/それ/あれ (どれですか). As the subject of a question they take が, not は: どれが 田中さんの かばんですか. To choose between two things, use どちら.',
+        vi: 'Cả hai đều hỏi "cái nào" khi chọn trong ba thứ trở lên. どの luôn đứng ngay trước danh từ (どの バスですか), giống この/その/あの. どれ đứng một mình, giống これ/それ/あれ (どれですか). Khi làm chủ ngữ trong câu hỏi thì dùng が, không dùng は: どれが 田中さんの かばんですか. Chọn giữa hai thứ thì dùng どちら.'
       },
+      explanationRuby: [
+        { base: '田', reading: 'た' },
+        { base: '中', reading: 'なか' }
+      ],
       examples: [
         {
           jp: 'どの バスに 乗りますか。',

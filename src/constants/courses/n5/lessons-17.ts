@@ -660,9 +660,13 @@ export const n5Lesson17: Lesson = {
       highlights: ['ない', 'で', 'ください'],
       title: { en: 'Please do not (V-ないでください)', vi: 'Xin đừng ~ (V-ないでください)' },
       explanation: {
-        en: 'Use V-ないで ください to ask someone not to do something politely.',
-        vi: 'Dùng V-ないで ください để nhờ ai đó đừng làm gì một cách lịch sự.'
+        en: 'Take the ない form and add で ください to ask someone politely not to do something: 書かない -> 書かないで ください (please do not write). It is the negative of V-て ください.',
+        vi: 'Lấy thể ない rồi thêm で ください để lịch sự nhờ ai đó đừng làm gì: 書かない -> 書かないで ください (xin đừng viết). Đây là dạng phủ định của V-て ください.'
       },
+      explanationRuby: [
+        { base: '書', reading: 'か' },
+        { base: '書', reading: 'か' }
+      ],
       examples: [
         {
           jp: 'ここで タバコを 吸わないで ください。',
@@ -698,9 +702,13 @@ export const n5Lesson17: Lesson = {
       highlights: ['なければ', 'なりません'],
       title: { en: 'Must (V-なければなりません)', vi: 'Phải ~ (V-なければなりません)' },
       explanation: {
-        en: 'V-なければ なりません expresses obligation: you must do something. Casual short form: V-なきゃ.',
-        vi: 'V-なければ なりません diễn tả bắt buộc: phải làm gì. Dạng rút gọn thân mật: V-なきゃ.'
+        en: 'V-なければ なりません means you must do something. Take the ない form, drop the last い and add ければ なりません: 書かない -> 書かなければ なりません (I must write). Literally "if I do not do it, it will not do". Casual short form: V-なきゃ.',
+        vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません: 書かない -> 書かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được". Dạng rút gọn thân mật: V-なきゃ.'
       },
+      explanationRuby: [
+        { base: '書', reading: 'か' },
+        { base: '書', reading: 'か' }
+      ],
       examples: [
         {
           jp: 'レポートは 金曜日までに 出さなければ なりません。',
@@ -765,9 +773,13 @@ export const n5Lesson17: Lesson = {
       highlights: ['なくても', 'いいです'],
       title: { en: 'Do not have to (V-なくてもいいです)', vi: 'Không cần ~ (V-なくてもいいです)' },
       explanation: {
-        en: 'V-なくても いいです means there is no obligation - you do not have to do something.',
-        vi: 'V-なくても いいです nghĩa không bắt buộc - không cần phải làm gì.'
+        en: 'V-なくても いいです means you do not have to do something. Take the ない form, drop the last い and add くても いいです: 書かない -> 書かなくても いいです (you do not have to write). Literally "even if you do not do it, it is fine". It is the answer to "must I?" (〜なければ なりませんか) when the answer is no.',
+        vi: 'V-なくても いいです nghĩa là không cần làm gì. Lấy thể ない, bỏ い cuối rồi thêm くても いいです: 書かない -> 書かなくても いいです (không cần viết). Nghĩa đen là "dù không làm cũng được". Khi được hỏi 〜なければ なりませんか (có phải làm không?) mà không cần làm, thì trả lời bằng mẫu này.'
       },
+      explanationRuby: [
+        { base: '書', reading: 'か' },
+        { base: '書', reading: 'か' }
+      ],
       examples: [
         {
           jp: 'きょうは 残業しなくても いいです。',

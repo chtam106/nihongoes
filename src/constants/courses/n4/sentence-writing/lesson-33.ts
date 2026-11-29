@@ -59,7 +59,7 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting = {
       ]
     },
     {
-      pattern: 'V-て なさい',
+      pattern: 'V-ます なさい',
       items: [
         {
           prompt: {

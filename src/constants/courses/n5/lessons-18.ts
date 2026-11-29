@@ -759,14 +759,19 @@ export const n5Lesson18: Lesson = {
       highlights: ['まえに'],
       title: { en: 'Before doing something (〜まえに)', vi: 'Trước khi (〜まえに)' },
       explanation: {
-        en: 'Use dictionary form + まえに before a verb (寝る まえに). With action nouns add の (食事の まえに). With time quantities, no の (1時間 まえに). The verb after まえに can be any tense.',
-        vi: 'Dùng thể nguyên dạng + まえに trước động từ (寝る まえに). Với danh từ hành động thêm の (食事の まえに). Với lượng thời gian không dùng の (1時間 まえに). Động từ sau まえに có thể ở bất kỳ thì nào.'
+        en: 'A まえに、B: B happens first, then A. 寝る まえに、本を 読みます means I read first, then go to bed. The A verb is always in dictionary form, even for past events; the tense goes on the last verb of the sentence (勉強しました). After an action noun add の (食事の まえに: before a meal). After an amount of time drop の, and it means "ago" (1時間 まえに: one hour ago).',
+        vi: 'A まえに、B: việc B làm trước, việc A làm sau. 寝る まえに、本を 読みます nghĩa là đọc sách trước, rồi mới đi ngủ. Động từ ở vế A luôn ở thể nguyên dạng, kể cả khi chuyện đã xảy ra; thì quá khứ hay hiện tại nằm ở động từ cuối câu (勉強しました). Sau danh từ chỉ hoạt động thì thêm の (食事の まえに: trước bữa ăn). Sau một khoảng thời gian thì không dùng の, và nghĩa là "cách đây" (1時間 まえに: cách đây 1 tiếng).'
       },
       explanationRuby: [
         { base: '寝', reading: 'ね' },
+        { base: '本', reading: 'ほん' },
+        { base: '読', reading: 'よ' },
+        { base: '勉', reading: 'べん' },
+        { base: '強', reading: 'きょう' },
         { base: '食', reading: 'しょく' },
         { base: '事', reading: 'じ' },
-        { base: '時間', reading: 'じかん' }
+        { base: '時', reading: 'じ' },
+        { base: '間', reading: 'かん' }
       ],
       examples: [
         {
@@ -876,8 +881,8 @@ export const n5Lesson18: Lesson = {
       highlights: ['ぜひ'],
       title: { en: 'By all means (ぜひ)', vi: 'Nhất định (ぜひ)' },
       explanation: {
-        en: 'ぜひ adds strong emphasis when expressing a wish (〜たい) or making a request (〜てください).',
-        vi: 'ぜひ nhấn mạnh khi nói mong muốn (〜たい) hoặc đề nghị (〜てください).'
+        en: 'ぜひ adds strong emphasis to a wish (〜たい) or to a request or invitation (〜てください), like "by all means". Do not use it with a negative or to guess what will happen.',
+        vi: 'ぜひ nhấn mạnh khi nói mong muốn (〜たい) hoặc khi nhờ, khi mời (〜てください), giống "nhất định", "rất mong". Không dùng ぜひ trong câu phủ định hay câu đoán chuyện sẽ xảy ra.'
       },
       examples: [
         {

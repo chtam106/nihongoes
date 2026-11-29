@@ -692,8 +692,8 @@ export const n4Lesson26: Lesson = {
         vi: 'Nhờ vả lịch sự (〜ていただけませんか)'
       },
       explanation: {
-        en: 'V-て いただけませんか is a more polite request than 〜てください: いい 先生を 紹介して いただけませんか.',
-        vi: 'V-て いただけませんか lịch sự hơn 〜てください: いい 先生を 紹介して いただけませんか.'
+        en: 'V-て いただけませんか is a polite request, literally "could I receive you doing V?". It asks rather than tells, so it is softer than 〜てください; use it with superiors, strangers, or for a big favor: いい 先生を 紹介して いただけませんか (could you introduce me to a good teacher?). It often follows 〜んですが.',
+        vi: 'V-て いただけませんか là lời nhờ lịch sự, nghĩa đen là "tôi có thể được anh/chị làm V cho không?". Đây là hỏi chứ không phải bảo, nên nhẹ hơn 〜てください; dùng với người trên, người lạ, hoặc khi nhờ việc lớn: いい 先生を 紹介して いただけませんか (anh/chị giới thiệu giúp tôi một thầy giáo giỏi được không?). Thường đi sau 〜んですが.'
       },
       explanationRuby: [
         { base: '先', reading: 'せん' },
