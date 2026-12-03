@@ -26,7 +26,14 @@ export function openStudyMenu(request: StudyMenuRequest) {
   window.dispatchEvent(new CustomEvent<StudyMenuRequest>(STUDY_MENU_EVENT, { detail: request }));
 }
 
-const CARD_TYPES = new Set<FlashcardCardType>(['vocab', 'phrase', 'kana', 'radical', 'kanji']);
+const CARD_TYPES = new Set<FlashcardCardType>([
+  'vocab',
+  'phrase',
+  'kana',
+  'radical',
+  'kanji',
+  'grammar'
+]);
 
 export function readSaveCard(element: Element | null): {
   element: HTMLElement;

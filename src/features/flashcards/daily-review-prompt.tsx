@@ -4,7 +4,8 @@ import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
 import { Button, Dialog, Stack, Typography } from '@mui/material';
 import { IconBadge } from '@/components/icon-badge';
 import { LocaleLink } from '@/components/locale-link';
-import { dayNumber, promptDueCount, REVIEW_PROMPT_DAY_KEY } from '@/constants/flashcards/srs.ts';
+import { reviewKindOf } from '@/constants/flashcards/collections.ts';
+import { dayNumber, promptDueCardIds, REVIEW_PROMPT_DAY_KEY } from '@/constants/flashcards/srs.ts';
 import { routes } from '@/constants/routes.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { usePathname } from '@/i18n/navigation.tsx';
@@ -16,14 +17,18 @@ function sanitizeDay(value: unknown): number {
   return typeof value === 'number' && Number.isInteger(value) && value >= 0 ? value : 0;
 }
 
+type DueCounts = { vocab: number; grammar: number };
+
+const NOTHING_DUE: DueCounts = { vocab: 0, grammar: 0 };
+
 /**
- * The due count read once, when the page first loads in the browser. Later
+ * The due counts read once, when the page first loads in the browser. Later
  * changes in the same page load (adding a card, moving to another page) never
  * reopen the prompt; the next full load reads it again.
  */
-let dueAtPageOpen: number | null = null;
+let dueAtPageOpen: DueCounts | null = null;
 
-function readDueAtPageOpen(read: () => number) {
+function readDueAtPageOpen(read: () => DueCounts) {
   if (dueAtPageOpen === null) {
     dueAtPageOpen = read();
   }
@@ -33,8 +38,9 @@ function readDueAtPageOpen(read: () => number) {
 
 /**
  * Once a day, on the first page opened, say how many flashcards are due and
- * offer to review them. Checked only once, when the page loads: shown only when
- * cards from before today are due then, and never when the page opened on the
+ * offer to review them, with one button per review page (vocabulary, grammar)
+ * that has cards due. Checked only once, when the page loads: shown only when
+ * cards from before today are due then, and never when the page opened on a
  * review page itself.
  */
 export function DailyReviewPrompt() {
@@ -45,12 +51,27 @@ export function DailyReviewPrompt() {
   const today = dayNumber();
   // Read the stored list only once it is the browser's, not the server's empty copy.
   const due = isClient
-    ? readDueAtPageOpen(() =>
-        pathname === routes.flashcardReview ? 0 : promptDueCount(store, today)
-      )
-    : 0;
+    ? readDueAtPageOpen(() => {
+        if (pathname === routes.reviewVocabulary || pathname === routes.reviewGrammar) {
+          return NOTHING_DUE;
+        }
+
+        const ids = promptDueCardIds(store, today);
+        const grammar = ids.filter((id) => reviewKindOf(id) === 'grammar').length;
+
+        return { vocab: ids.length - grammar, grammar };
+      })
+    : NOTHING_DUE;
+  const total = due.vocab + due.grammar;
+  // The bigger list gets the filled button.
+  const pages = [
+    { kind: 'vocab', count: due.vocab, to: routes.reviewVocabulary },
+    { kind: 'grammar', count: due.grammar, to: routes.reviewGrammar }
+  ]
+    .filter((page) => page.count > 0)
+    .sort((left, right) => right.count - left.count);
   const [promptDay, setPromptDay] = usePersistentState(REVIEW_PROMPT_DAY_KEY, 0, sanitizeDay);
-  const open = due > 0 && promptDay !== today;
+  const open = total > 0 && promptDay !== today;
 
   const close = () => {
     setPromptDay(today);
@@ -81,21 +102,29 @@ export function DailyReviewPrompt() {
             {t('flashcards.reviewTitle')}
           </Typography>
           <Typography id="daily-review-prompt-count" variant="body1" color="text.secondary">
-            {t('flashcards.reviewPromptBody', { count: due })}
+            {t('flashcards.reviewPromptBody', { count: total })}
           </Typography>
         </Stack>
 
         <Stack spacing={1} sx={{ width: '100%' }}>
-          <Button
-            variant="contained"
-            size="large"
-            component={LocaleLink}
-            to={routes.flashcardReview}
-            onClick={close}
-            sx={{ minHeight: 52, fontWeight: 700 }}
-          >
-            {t('flashcards.reviewStart')}
-          </Button>
+          {pages.map((page, index) => (
+            <Button
+              key={page.kind}
+              variant={index === 0 ? 'contained' : 'outlined'}
+              size="large"
+              component={LocaleLink}
+              to={page.to}
+              onClick={close}
+              sx={{ minHeight: 52, fontWeight: 700, textTransform: 'none' }}
+            >
+              {t(
+                page.kind === 'grammar'
+                  ? 'flashcards.reviewPromptGrammar'
+                  : 'flashcards.reviewPromptVocab',
+                { count: page.count }
+              )}
+            </Button>
+          ))}
           <Button
             size="large"
             onClick={close}

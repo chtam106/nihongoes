@@ -47,6 +47,16 @@ const nextConfig: NextConfig = {
         permanent: true
       },
       {
+        source: '/:prefix(flashcards/review|review)',
+        destination: '/review/vocabulary',
+        permanent: true
+      },
+      {
+        source: '/vi/:prefix(flashcards/review|review)',
+        destination: '/vi/review/vocabulary',
+        permanent: true
+      },
+      {
         source: '/drive',
         destination: '/sync',
         permanent: true

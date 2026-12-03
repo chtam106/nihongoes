@@ -1,18 +1,27 @@
 'use client';
 
-import { useEffect, useState, type KeyboardEvent, type ReactNode } from 'react';
+import { useEffect, useState, type KeyboardEvent } from 'react';
 import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
-import { Box, Button, IconButton, Paper, Stack, Typography } from '@mui/material';
+import SwapHorizOutlined from '@mui/icons-material/SwapHorizOutlined';
+import { Box, Button, IconButton, Paper, Stack, Tooltip, Typography } from '@mui/material';
 import type { FlashcardCardType } from '@/constants/flashcards/collections.ts';
-import type { FlashcardItem } from '@/constants/flashcards/catalog.ts';
+import {
+  grammarExampleFor,
+  type FlashcardItem,
+  type GrammarFlashcardData
+} from '@/constants/flashcards/catalog.ts';
+import { FuriganaText } from '@/components/furigana-text';
 import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
 import { openStudyMenu } from '@/features/flashcards/study-menu.ts';
+import { DeckProgress } from '@/components/deck-progress';
 import { SpeakButton } from '@/components/speak-button';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { focusVisibleSx } from '@/theme/focus.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
+import { formatGrammarPatternDisplay } from '@/utils/grammar-highlight.ts';
+import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
 import { useSwipe } from '@/utils/use-swipe.ts';
 import type { FlashcardFront } from '@/types/course.ts';
 
@@ -40,13 +49,22 @@ export type VocabFlashcard = {
   id: string;
   type: FlashcardCardType;
   item: FlashcardItem;
+  /** Set on a grammar card: its pattern and the example sentences it rotates through. */
+  grammar?: GrammarFlashcardData;
 };
 
+/** The word, or for a grammar card the example sentence it shows today. */
+function cardItem(card: VocabFlashcard): FlashcardItem {
+  return card.grammar ? grammarExampleFor(card.id, card.grammar) : card.item;
+}
+
 function isLargeCard(type: FlashcardCardType) {
-  return type !== 'phrase';
+  return type !== 'phrase' && type !== 'grammar';
 }
 
 const FLASHCARD_JA_FONT_SIZE = '2.5rem';
+/** A grammar card shows a whole sentence, which would wrap badly at word size. */
+const FLASHCARD_SENTENCE_FONT_SIZE = '1.75rem';
 
 function japaneseFaceSx() {
   return {
@@ -62,14 +80,14 @@ type VocabFlashcardsProps = {
   cards: VocabFlashcard[];
   locale: Locale;
   front: FlashcardFront;
-  /** A button for the current card, shown above Next card (e.g. add to the review list). */
-  cardAction?: (card: VocabFlashcard) => ReactNode;
   /** Custom collection being studied, passed to each card's menu. */
   collectionId?: string;
   /** Swiping the card right on touch (e.g. add it to the review list). Left is Next card. */
   onSwipeRight?: (card: VocabFlashcard) => void;
   /** After the last card, reshuffle and start over instead of showing the end screen. */
   loop?: boolean;
+  /** Set to show the swap-sides button in the card corner. */
+  onFrontChange?: (front: FlashcardFront) => void;
 };
 
 type FlashcardFaceProps = {
@@ -77,10 +95,40 @@ type FlashcardFaceProps = {
   locale: Locale;
   side: FlashcardFront;
   type: FlashcardCardType;
+  /** Grammar pattern shown under the Japanese sentence of a grammar card. */
+  pattern?: string;
 };
 
-function FlashcardFace({ item, locale, side, type }: FlashcardFaceProps) {
+function FlashcardFace({ item, locale, side, type, pattern }: FlashcardFaceProps) {
   const large = isLargeCard(type);
+
+  if (side === 'ja' && pattern !== undefined) {
+    return (
+      <Stack spacing={1.5} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
+        <Typography
+          component="p"
+          lang="ja"
+          sx={{
+            fontFamily: FONT_FAMILY_JP,
+            fontSize: FLASHCARD_SENTENCE_FONT_SIZE,
+            lineHeight: 1.6,
+            textAlign: 'center',
+            userSelect: 'text'
+          }}
+        >
+          <FuriganaText text={item.kana} ruby={item.ruby} />
+        </Typography>
+        <Typography
+          component="p"
+          lang="ja"
+          color="text.secondary"
+          sx={{ fontFamily: FONT_FAMILY_JP, textAlign: 'center', userSelect: 'text' }}
+        >
+          {formatGrammarPatternDisplay(pattern)}
+        </Typography>
+      </Stack>
+    );
+  }
 
   if (side === 'ja') {
     return <VocabHeadword item={item} variant="h5" sx={japaneseFaceSx()} />;
@@ -131,6 +179,8 @@ type FlipCardProps = {
   locale: Locale;
   front: FlashcardFront;
   type: FlashcardCardType;
+  /** Grammar pattern, on a grammar card. */
+  pattern?: string;
   /** Set to control the side from outside (keyboard shortcuts). */
   flipped?: boolean;
   onFlip?: (flipped: boolean) => void;
@@ -141,6 +191,7 @@ export function FlipCard({
   locale,
   front,
   type,
+  pattern,
   flipped: controlledFlipped,
   onFlip
 }: FlipCardProps) {
@@ -193,7 +244,7 @@ export function FlipCard({
           }
         ]}
       >
-        <FlashcardFace item={item} locale={locale} side={front} type={type} />
+        <FlashcardFace item={item} locale={locale} side={front} type={type} pattern={pattern} />
       </Paper>
       <Paper
         elevation={0}
@@ -207,7 +258,7 @@ export function FlipCard({
           }
         ]}
       >
-        <FlashcardFace item={item} locale={locale} side={back} type={type} />
+        <FlashcardFace item={item} locale={locale} side={back} type={type} pattern={pattern} />
       </Paper>
     </Box>
   );
@@ -225,6 +276,8 @@ type FlashcardStageProps = {
   onSwipeRight?: () => void;
   /** Custom collection being studied: the card menu can remove the card from it. */
   collectionId?: string;
+  /** Set to show the swap-sides button in the card corner (shared by every card). */
+  onFrontChange?: (front: FlashcardFront) => void;
 };
 
 /** True when a key press belongs to a field or a focused control, not to the card. */
@@ -254,16 +307,18 @@ export function FlashcardStage({
   onFlip,
   onSwipeLeft,
   onSwipeRight,
-  collectionId
+  collectionId,
+  onFrontChange
 }: FlashcardStageProps) {
   const { t } = useTranslation();
   const swipe = useSwipe({ onSwipeLeft, onSwipeRight });
+  const item = cardItem(card);
 
   return (
     <SaveableCard
       cardId={card.id}
       cardType={card.type}
-      askText={card.item.kanji ?? card.item.kana}
+      askText={item.kanji ?? item.kana}
       collectionId={collectionId}
       sx={{ position: 'relative', width: '100%', maxWidth: 420, mx: 'auto' }}
     >
@@ -285,10 +340,11 @@ export function FlashcardStage({
         }}
       >
         <FlipCard
-          item={card.item}
+          item={item}
           locale={locale}
           front={front}
           type={card.type}
+          pattern={card.grammar?.pattern}
           flipped={flipped}
           onFlip={onFlip}
         />
@@ -296,9 +352,37 @@ export function FlashcardStage({
         <Box
           onKeyDown={(event) => event.stopPropagation()}
           onPointerDown={(event) => event.stopPropagation()}
-          sx={{ position: 'absolute', top: 8, right: 8, zIndex: 2, display: 'flex' }}
+          sx={{
+            position: 'absolute',
+            top: 8,
+            right: 8,
+            zIndex: 2,
+            display: 'flex',
+            // A finger needs about 44px; a mouse is fine with the compact buttons.
+            '@media (pointer: coarse)': {
+              top: 4,
+              right: 4,
+              '& .MuiIconButton-root': { width: 44, height: 44, fontSize: '1.5rem' }
+            }
+          }}
         >
-          <SpeakButton text={card.item.speech ?? card.item.kana} />
+          <SpeakButton text={item.speech ?? item.kana} />
+          {onFrontChange && (
+            <Tooltip title={t('course.vocabIndexFlashcardsSwapSides')}>
+              <IconButton
+                size="small"
+                color={front === 'meaning' ? 'primary' : 'default'}
+                aria-label={t('course.vocabIndexFlashcardsSwapSides')}
+                aria-pressed={front === 'meaning'}
+                onClick={(event) => {
+                  event.stopPropagation();
+                  onFrontChange(front === 'meaning' ? 'ja' : 'meaning');
+                }}
+              >
+                <SwapHorizOutlined fontSize="inherit" />
+              </IconButton>
+            </Tooltip>
+          )}
           <IconButton
             size="small"
             aria-label={t('flashcards.cardMenu')}
@@ -310,7 +394,7 @@ export function FlashcardStage({
               openStudyMenu({
                 x: rect.left,
                 y: rect.bottom,
-                askText: card.item.kanji ?? card.item.kana,
+                askText: item.kanji ?? item.kana,
                 card: { id: card.id, type: card.type },
                 collectionId
               });
@@ -328,10 +412,10 @@ export function VocabFlashcards({
   cards,
   locale,
   front,
-  cardAction,
   collectionId,
   onSwipeRight,
-  loop = false
+  loop = false,
+  onFrontChange
 }: VocabFlashcardsProps) {
   const { t } = useTranslation();
   const [session, setSession] = useState(() => startSession(cards));
@@ -397,14 +481,12 @@ export function VocabFlashcards({
         alignItems: 'center'
       }}
     >
-      <Typography variant="body1" color="text.secondary" sx={{ textAlign: 'center' }}>
-        {finished
-          ? t('course.vocabIndexFlashcardsDone', { count: deck.length })
-          : t('course.vocabIndexFlashcardsProgress', {
-              current: index + 1,
-              total: deck.length
-            })}
-      </Typography>
+      {finished && (
+        <Typography variant="body1" color="text.secondary" sx={{ textAlign: 'center' }}>
+          {t('course.vocabIndexFlashcardsDone', { count: deck.length })}
+        </Typography>
+      )}
+      {!finished && <DeckProgress current={index + 1} total={deck.length} />}
 
       {finished && (
         <Button
@@ -428,6 +510,7 @@ export function VocabFlashcards({
             onSwipeLeft={handleNext}
             onSwipeRight={onSwipeRight && (() => onSwipeRight(card))}
             collectionId={collectionId}
+            onFrontChange={onFrontChange}
           />
           <Stack
             spacing={1}
@@ -435,14 +518,13 @@ export function VocabFlashcards({
               '&&': { mt: 4 },
               alignItems: 'center',
               width: '100%',
-              maxWidth: cardAction ? 420 : undefined
+              maxWidth: 420
             }}
           >
-            {cardAction?.(card)}
             <Button
               variant="contained"
               onClick={handleNext}
-              fullWidth={Boolean(cardAction)}
+              fullWidth
               aria-keyshortcuts="ArrowRight"
               sx={{
                 px: 2.5,

@@ -4,8 +4,6 @@ import { useEffect, useState } from 'react';
 import CheckOutlined from '@mui/icons-material/CheckOutlined';
 import { Fade, Paper, Stack, Typography } from '@mui/material';
 import { IconBadge } from '@/components/icon-badge';
-import { routes } from '@/constants/routes.ts';
-import { usePathname } from '@/i18n/navigation.tsx';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
 const REVIEW_TOAST_EVENT = 'nihongoes-review-toast';
@@ -39,15 +37,11 @@ type Toast = ReviewToastDetail & { key: number; shown: boolean };
 /**
  * One confirmation for the whole app when the learner adds cards to the review
  * list or takes them off: a small card in the daily review prompt's style (the
- * same `IconBadge`, with a check) and one line, gone on its own after a moment. Not on a collection page: its add/remove button already
- * shows the change.
+ * same `IconBadge`, with a check) and one line, gone on its own after a moment.
  */
 export function ReviewToast() {
   const { t } = useTranslation();
-  const pathname = usePathname();
   const [toast, setToast] = useState<Toast | null>(null);
-  const onCollectionPage =
-    pathname.startsWith(`${routes.flashcards}/`) && pathname !== routes.flashcardReview;
 
   useEffect(() => {
     const onChange = (event: Event) => {
@@ -94,11 +88,7 @@ export function ReviewToast() {
   return (
     // Not a modal: no scroll lock, no focus move, no backdrop, so the page under
     // it never shifts. It ignores the pointer and only fades in and out.
-    <Fade
-      in={Boolean(toast?.shown) && !onCollectionPage}
-      timeout={{ enter: 150, exit: 300 }}
-      unmountOnExit
-    >
+    <Fade in={Boolean(toast?.shown)} timeout={{ enter: 150, exit: 300 }} unmountOnExit>
       <Paper
         key={toast?.key}
         role="status"

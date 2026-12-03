@@ -169,11 +169,6 @@ function practiceLabels(segments: string[], t: TranslateFn): string[] {
 
 function flashcardLabels(segments: string[], t: TranslateFn, locale: Locale): string[] {
   const [, page] = segments;
-
-  if (page === 'review') {
-    return [t('flashcards.reviewTitle')];
-  }
-
   const collection = page ? collectionLabel(page, t, locale) : undefined;
 
   return collection ? [t('flashcards.title'), collection] : [t('flashcards.title')];
@@ -203,6 +198,11 @@ export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale):
     labels = flashcardLabels(segments, t, locale);
   } else if (first === 'vocabulary') {
     labels = [t('course.vocabIndexHeading')];
+  } else if (first === 'review') {
+    labels =
+      segments[1] === 'grammar'
+        ? [t('flashcards.reviewGrammarTitle')]
+        : [t('flashcards.reviewVocabTitle')];
   } else if (first === 'sync') {
     labels = [t('nav.pages.sync')];
   } else if (first === 'privacy') {

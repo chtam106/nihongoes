@@ -159,6 +159,9 @@ function savableCards(misses: QuizMiss[]): FlashcardCard[] {
 
 function MissListBody({ misses, title, onSave, onSaveAll }: MissListBodyProps) {
   const { t } = useTranslation();
+  // Grammar quiz misses go to the grammar review list; every other card to the vocabulary one.
+  const grammarOnly = misses.every((miss) => !miss.card || miss.card.type === 'grammar');
+  const reviewPath = grammarOnly ? routes.reviewGrammar : routes.reviewVocabulary;
 
   return (
     <Box sx={{ width: '100%', mt: 1, textAlign: 'left' }}>
@@ -207,8 +210,8 @@ function MissListBody({ misses, title, onSave, onSaveAll }: MissListBodyProps) {
       {misses.some((miss) => miss.card) && (
         <Typography variant="body1" color="text.secondary" sx={{ mb: 1.5 }}>
           {t('flashcards.missesQueued')}{' '}
-          <Link component={LocaleLink} to={routes.flashcardReview} sx={{ fontWeight: 600 }}>
-            {t('flashcards.reviewTitle')}
+          <Link component={LocaleLink} to={reviewPath} sx={{ fontWeight: 600 }}>
+            {t(grammarOnly ? 'flashcards.reviewGrammarTitle' : 'flashcards.reviewVocabTitle')}
           </Link>
           .
         </Typography>

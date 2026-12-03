@@ -58,18 +58,21 @@ export const flashcards = {
   driveError: 'Could not reach Google Drive.',
   driveUnconfigured: 'Google Drive is not configured.',
   reviewTitle: 'Daily review',
+  reviewPromptBody:
+    '{count, plural, one {# card is due today. A quick review keeps it fresh!} other {# cards are due today. A quick review keeps them fresh!}}',
+  reviewPromptVocab: 'Review vocabulary ({count})',
+  reviewPromptGrammar: 'Review grammar ({count})',
+  reviewLater: 'Later',
+  reviewVocabTitle: 'Vocabulary review',
+  reviewGrammarTitle: 'Grammar review',
   reviewIntro:
     'Cards you remember come back less and less often, cards you forget come back tomorrow.',
   reviewHowTo:
-    'Tap the card to flip it. Keys: Space flips, 1-3 pick, Z undoes. On a phone, swipe right for Got it, left for Not yet.',
+    'Tap the card to flip it. Keys: Space flips, 1-2 pick, Z undoes. On a phone, swipe right for Got it, left for Not yet.',
   missesQueued: 'Cards you got wrong come back tomorrow in',
-  reviewLater: 'Later',
   reviewDueBadge: '{count, plural, one {# card due today} other {# cards due today}}',
-  reviewPromptBody:
-    '{count, plural, one {# card is due today. A quick review keeps it fresh!} other {# cards are due today. A quick review keeps them fresh!}}',
   reviewDueToday:
     '{count, plural, =0 {No cards due today.} one {# card due today.} other {# cards due today.}}',
-  reviewStart: 'Review now',
   reviewGetStarted: 'Pick lessons to start reviewing.',
   reviewImportOpen: 'Add lessons to the review list',
   reviewImportTitle: 'Add lessons to your review list',
@@ -94,7 +97,6 @@ export const flashcards = {
   reviewUndo: 'Undo',
   reviewSummaryGood: 'Got it: {count}',
   reviewSummaryAgain: 'Not yet: {count}',
-  reviewSummaryRemoved: 'Taken off the list: {count}',
   reviewNextTomorrow:
     '{count, plural, one {# card is due tomorrow.} other {# cards are due tomorrow.}}',
   reviewNextIn:
@@ -104,8 +106,6 @@ export const flashcards = {
   reviewGradeLabel: 'Did you remember the answer?',
   reviewAgain: 'Not yet',
   reviewGood: 'Got it',
-  reviewSkip: 'No need to review',
-  reviewSkipRemove: 'take it off the review list',
   reviewIntervalTomorrow: 'again tomorrow',
   reviewIntervalDays: '{count, plural, one {again in # day} other {again in # days}}',
   reviewIntervalMonths: '{count, plural, one {again in # month} other {again in # months}}',

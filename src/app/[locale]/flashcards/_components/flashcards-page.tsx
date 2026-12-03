@@ -47,7 +47,6 @@ import {
   FlashcardDefaultsProvider,
   useFlashcardDefaults
 } from '@/features/flashcards/flashcard-defaults.tsx';
-import { DailyReviewPanel } from '@/features/flashcards/daily-review-panel.tsx';
 import { useFlashcardCollections } from '@/features/flashcards/use-flashcard-collections.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useRouter } from '@/i18n/navigation.tsx';
@@ -404,8 +403,6 @@ function FlashcardsView() {
             </Tooltip>
           </Stack>
         </Box>
-
-        <DailyReviewPanel highlight />
 
         <Box>
           <Tabs

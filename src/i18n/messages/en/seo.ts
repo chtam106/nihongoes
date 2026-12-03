@@ -19,9 +19,13 @@ export const seo = {
     title: 'Privacy',
     description: 'How Nihongoes uses Google Drive to store your flashcard collections.'
   },
-  flashcardReview: {
-    title: 'Daily review',
-    description: 'Review the flashcards due today with spaced repetition.'
+  reviewVocabulary: {
+    title: 'Vocabulary review',
+    description: 'Review the words, kana and kanji due today with spaced repetition.'
+  },
+  reviewGrammar: {
+    title: 'Grammar review',
+    description: 'Recall the grammar patterns due today from an example sentence.'
   },
   flashcardDrive: {
     title: 'Sync',

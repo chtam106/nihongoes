@@ -19,9 +19,13 @@ export const seo = {
     title: 'Quyền riêng tư',
     description: 'Nihongoes dùng Google Drive để lưu collection flashcard như thế nào.'
   },
-  flashcardReview: {
-    title: 'Ôn tập hằng ngày',
-    description: 'Ôn các flashcard đến hạn hôm nay theo phương pháp lặp lại ngắt quãng.'
+  reviewVocabulary: {
+    title: 'Ôn từ vựng',
+    description: 'Ôn từ vựng, kana và kanji đến hạn hôm nay theo phương pháp lặp lại ngắt quãng.'
+  },
+  reviewGrammar: {
+    title: 'Ôn ngữ pháp',
+    description: 'Nhớ lại các mẫu ngữ pháp đến hạn hôm nay qua câu ví dụ.'
   },
   flashcardDrive: {
     title: 'Đồng bộ',
