@@ -59,9 +59,9 @@ export const flashcards = {
   driveUnconfigured: 'Google Drive is not configured.',
   reviewTitle: 'Daily review',
   reviewIntro:
-    'Each card comes back just before you would forget it: cards you remember come back later and later, cards you do not come back soon.',
+    'Cards you remember come back less and less often, cards you forget come back tomorrow.',
   reviewHowTo:
-    'Look at the front and recall the answer. Tap the card to check it. If you got it, choose Got it: the card comes back after 3, 8, 20, 50... days. If not, choose Not yet: the card comes back tomorrow. For a card you do not need, choose No need to review to take it off the review list. Keys: Space flips the card, 1, 2, 3 pick a button, Z undoes. On a phone, swipe right for Got it and left for Not yet.',
+    'Tap the card to flip it. Keys: Space flips, 1-3 pick, Z undoes. On a phone, swipe right for Got it, left for Not yet.',
   missesQueued: 'Cards you got wrong come back tomorrow in',
   reviewLater: 'Later',
   reviewDueBadge: '{count, plural, one {# card due today} other {# cards due today}}',
@@ -70,8 +70,13 @@ export const flashcards = {
   reviewDueToday:
     '{count, plural, =0 {No cards due today.} one {# card due today.} other {# cards due today.}}',
   reviewStart: 'Review now',
-  reviewGetStarted:
-    'Open a collection and add cards to your review list. Words you miss in quizzes are added on their own.',
+  reviewGetStarted: 'Pick lessons to start reviewing.',
+  reviewImportOpen: 'Add lessons to the review list',
+  reviewImportTitle: 'Add lessons to your review list',
+  reviewImportLead: 'Every card in the lessons you pick is due today.',
+  reviewImportGroup: 'Group',
+  reviewImportAllGroup: 'Whole group',
+  reviewImportAdd: 'Add to review list',
   reviewAdd: 'Add to review list',
   reviewAdded: 'Added to your review list',
   reviewAddedMany:
@@ -106,6 +111,6 @@ export const flashcards = {
   reviewIntervalMonths: '{count, plural, one {again in # month} other {again in # months}}',
   reviewIntervalYears: '{count, plural, one {again in # year} other {again in # years}}',
   reviewDone: '{count, plural, one {Done: # card reviewed.} other {Done: # cards reviewed.}}',
-  reviewNothing: 'Nothing to review right now. Come back tomorrow.',
+  reviewNothing: 'No cards left to review today.',
   reviewBackToFlashcards: 'Back to flashcards'
 };

@@ -117,6 +117,10 @@ export const appTheme = createTheme({
           '&.Mui-checked, &.MuiCheckbox-indeterminate': {
             color: muiTheme.palette.primary.main
           },
+          // Disabled boxes go grey so they read as locked, not as a normal choice.
+          '&.Mui-disabled, &.Mui-disabled.Mui-checked': {
+            color: muiTheme.palette.action.disabled
+          },
           '&:hover, &.Mui-checked:hover, &.MuiCheckbox-indeterminate:hover': {
             backgroundColor: 'transparent',
             '@media (hover: none)': {

@@ -1,7 +1,8 @@
 'use client';
 
-import { useSyncExternalStore } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import ArrowBackOutlined from '@mui/icons-material/ArrowBackOutlined';
+import PlaylistAddOutlined from '@mui/icons-material/PlaylistAddOutlined';
 import { Button, Stack, Typography } from '@mui/material';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { HintText } from '@/components/hint-text';
@@ -21,6 +22,7 @@ import {
   FlashcardDefaultsProvider,
   useFlashcardDefaults
 } from '@/features/flashcards/flashcard-defaults.tsx';
+import { ReviewImportDialog } from '@/features/flashcards/review-import-dialog.tsx';
 import { ReviewSession } from '@/features/flashcards/review-session.tsx';
 import { SaveCardProvider } from '@/features/flashcards/save-card-gesture.tsx';
 import { useFlashcardCollections } from '@/features/flashcards/use-flashcard-collections.ts';
@@ -97,6 +99,10 @@ function DailyReview() {
     'ja',
     sanitizeCollectionFront
   );
+  // Bumped after lessons are imported, so the session starts over with the new due cards.
+  const [round, setRound] = useState(0);
+  const [importOpen, setImportOpen] = useState(false);
+  const started = Object.keys(store.cards).length > 0;
   const cards = dueReviewCards(dueCardIds(store, dayNumber()), collections, resolveCards);
   const backLink = (
     <Button
@@ -120,14 +126,37 @@ function DailyReview() {
           <HintText>{t('flashcards.reviewIntro')}</HintText>
           <HintText>{t('flashcards.reviewHowTo')}</HintText>
         </Stack>
-        {ready && Object.keys(store.cards).length === 0 && (
-          <Typography variant="body1" color="text.secondary">
-            {t('flashcards.reviewGetStarted')}
-          </Typography>
+        {ready && (
+          <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>
+            {!started && (
+              <Typography variant="body1" color="text.secondary">
+                {t('flashcards.reviewGetStarted')}
+              </Typography>
+            )}
+            <Button
+              variant={started ? 'text' : 'contained'}
+              startIcon={<PlaylistAddOutlined />}
+              onClick={() => setImportOpen(true)}
+              sx={{ textTransform: 'none' }}
+            >
+              {t('flashcards.reviewImportOpen')}
+            </Button>
+          </Stack>
         )}
-        {ready && Object.keys(store.cards).length > 0 && (
-          <ReviewSession cards={cards} locale={locale} front={front} doneActions={backLink} />
+        {ready && started && (
+          <ReviewSession
+            key={round}
+            cards={cards}
+            locale={locale}
+            front={front}
+            doneActions={backLink}
+          />
         )}
+        <ReviewImportDialog
+          open={importOpen}
+          onClose={() => setImportOpen(false)}
+          onImported={() => setRound((value) => value + 1)}
+        />
       </Stack>
     </PageContainer>
   );
