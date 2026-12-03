@@ -1,7 +1,7 @@
 'use client';
 
 import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
-import { Button, Dialog, Stack, Typography } from '@mui/material';
+import { Box, Button, Dialog, Stack, Typography } from '@mui/material';
 import { IconBadge } from '@/components/icon-badge';
 import { LocaleLink } from '@/components/locale-link';
 import { reviewKindOf } from '@/constants/flashcards/collections.ts';
@@ -102,7 +102,13 @@ export function DailyReviewPrompt() {
             {t('flashcards.reviewTitle')}
           </Typography>
           <Typography id="daily-review-prompt-count" variant="body1" color="text.secondary">
-            {t('flashcards.reviewPromptBody', { count: total })}
+            {/* Two lines: the count, then the nudge. */}
+            <Box component="span" sx={{ display: 'block' }}>
+              {t('flashcards.reviewPromptBody', { count: total })}
+            </Box>
+            <Box component="span" sx={{ display: 'block' }}>
+              {t('flashcards.reviewPromptNudge', { count: total })}
+            </Box>
           </Typography>
         </Stack>
 

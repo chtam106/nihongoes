@@ -58,8 +58,9 @@ export const flashcards = {
   driveError: 'Could not reach Google Drive.',
   driveUnconfigured: 'Google Drive is not configured.',
   reviewTitle: 'Daily review',
-  reviewPromptBody:
-    '{count, plural, one {# card is due today. A quick review keeps it fresh!} other {# cards are due today. A quick review keeps them fresh!}}',
+  reviewPromptBody: '{count, plural, one {# card is due today.} other {# cards are due today.}}',
+  reviewPromptNudge:
+    '{count, plural, one {A quick review keeps it fresh!} other {A quick review keeps them fresh!}}',
   reviewPromptVocab: 'Review vocabulary ({count})',
   reviewPromptGrammar: 'Review grammar ({count})',
   reviewLater: 'Later',
