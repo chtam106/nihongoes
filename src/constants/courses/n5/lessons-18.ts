@@ -144,8 +144,8 @@ export const n5Lesson18: Lesson = {
       kanji: 'お祈り',
       romaji: 'o-inori',
       meaning: {
-        en: 'prayer (お祈りを します: to pray)',
-        vi: 'việc cầu nguyện (お祈りを します: cầu nguyện)'
+        en: 'prayer (～を します: to pray)',
+        vi: 'việc cầu nguyện (～を します: cầu nguyện)'
       },
       ruby: [{ base: '祈', reading: 'いの' }]
     },
