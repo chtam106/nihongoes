@@ -11,7 +11,8 @@ type LinkRowProps = {
   /** An MUI icon. */
   icon: ReactNode;
   title: ReactNode;
-  subtitle: ReactNode;
+  /** One line under the title. Leave it out for a title-only row. */
+  subtitle?: ReactNode;
   /** A locale-agnostic app path (goes through `LocaleLink`). */
   to?: string;
   /** A full URL path used as is (already carries its locale prefix). */
@@ -66,13 +67,15 @@ export function LinkRow({
             >
               {title}
             </Typography>
-            <Typography
-              variant="body1"
-              color={highlight ? 'text.primary' : 'text.secondary'}
-              sx={{ fontWeight: strongSubtitle ? 600 : undefined }}
-            >
-              {subtitle}
-            </Typography>
+            {subtitle && (
+              <Typography
+                variant="body1"
+                color={highlight ? 'text.primary' : 'text.secondary'}
+                sx={{ fontWeight: strongSubtitle ? 600 : undefined }}
+              >
+                {subtitle}
+              </Typography>
+            )}
           </Box>
           <ArrowForwardOutlined color="primary" aria-hidden sx={{ flexShrink: 0 }} />
         </Box>

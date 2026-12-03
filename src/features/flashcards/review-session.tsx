@@ -1,8 +1,10 @@
 'use client';
 
 import { useEffect, useState, type ReactNode } from 'react';
+import EventAvailableOutlined from '@mui/icons-material/EventAvailableOutlined';
 import UndoOutlined from '@mui/icons-material/UndoOutlined';
-import { Box, Button, Stack, Typography } from '@mui/material';
+import { Box, Button, Paper, Stack, Typography } from '@mui/material';
+import { IconBadge } from '@/components/icon-badge';
 import { FlashcardStage, isOwnKeyTarget, type VocabFlashcard } from '@/components/vocab-flashcards';
 import {
   dayNumber,
@@ -14,6 +16,7 @@ import {
 } from '@/constants/flashcards/srs.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import type { FlashcardFront } from '@/types/course.ts';
 
@@ -182,35 +185,59 @@ export function ReviewSession({ cards, locale, front, doneActions }: ReviewSessi
       ...(removed > 0 ? [t('flashcards.reviewSummaryRemoved', { count: removed })] : [])
     ].join(' · ');
 
-    return (
-      <Stack spacing={2} sx={{ alignItems: 'center', textAlign: 'center' }}>
-        {reviewed === 0 && (
-          <Typography variant="body1" color="text.secondary">
+    const nextLine = upcoming && (
+      <Typography variant="body1" color="text.secondary">
+        {upcoming.day === today + 1
+          ? t('flashcards.reviewNextTomorrow', { count: upcoming.count })
+          : t('flashcards.reviewNextIn', {
+              days: upcoming.day - today,
+              count: upcoming.count
+            })}
+      </Typography>
+    );
+
+    if (reviewed === 0) {
+      return (
+        <Paper
+          elevation={0}
+          sx={[
+            elevatedSurfaceSx,
+            {
+              borderRadius: 4,
+              px: 3,
+              py: 4,
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              gap: 1.5,
+              textAlign: 'center'
+            }
+          ]}
+        >
+          <IconBadge>
+            <EventAvailableOutlined />
+          </IconBadge>
+          <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
             {t('flashcards.reviewNothing')}
           </Typography>
-        )}
-        {reviewed > 0 && (
-          <Stack spacing={0.5} sx={{ alignItems: 'center' }}>
-            <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
-              {t('flashcards.reviewDone', { count: reviewed })}
-            </Typography>
-            <Typography variant="body1" color="text.secondary">
-              {summary}
-            </Typography>
-            {upcoming && (
-              <Typography variant="body1" color="text.secondary">
-                {upcoming.day === today + 1
-                  ? t('flashcards.reviewNextTomorrow', { count: upcoming.count })
-                  : t('flashcards.reviewNextIn', {
-                      days: upcoming.day - today,
-                      count: upcoming.count
-                    })}
-              </Typography>
-            )}
-          </Stack>
-        )}
+          {nextLine}
+        </Paper>
+      );
+    }
+
+    return (
+      <Stack spacing={2} sx={{ alignItems: 'center', textAlign: 'center' }}>
+        <Stack spacing={0.5} sx={{ alignItems: 'center' }}>
+          <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
+            {t('flashcards.reviewDone', { count: reviewed })}
+          </Typography>
+          <Typography variant="body1" color="text.secondary">
+            {summary}
+          </Typography>
+          {nextLine}
+        </Stack>
         {undoButton}
-        {reviewed > 0 && doneActions}
+        {doneActions}
       </Stack>
     );
   }
