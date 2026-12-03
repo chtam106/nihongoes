@@ -58,10 +58,9 @@ export const flashcards = {
   driveError: 'Không kết nối được Google Drive.',
   driveUnconfigured: 'Chưa cấu hình Google Drive.',
   reviewTitle: 'Ôn tập hằng ngày',
-  reviewIntro:
-    'Mỗi card được đưa ra đúng lúc bạn sắp quên: card đã nhớ sẽ quay lại muộn dần, card chưa nhớ sẽ quay lại sớm.',
+  reviewIntro: 'Card đã nhớ sẽ quay lại thưa dần, card chưa nhớ sẽ quay lại vào ngày mai.',
   reviewHowTo:
-    'Nhìn mặt trước và tự nhớ đáp án. Bấm vào card để lật xem đáp án. Nếu nghĩ ra đúng thì chọn Đã nhớ, card sẽ quay lại sau 3, 8, 20, 50... ngày. Nếu không thì chọn Chưa nhớ, card sẽ quay lại vào ngày mai. Card không cần học nữa thì chọn Không cần ôn lại để bỏ khỏi danh sách cần ôn. Phím tắt: phím cách để lật card, 1, 2, 3 để chọn, Z để hoàn tác. Trên điện thoại: vuốt phải là Đã nhớ, vuốt trái là Chưa nhớ.',
+    'Bấm vào card để lật mặt. Phím tắt: phím cách để lật card, 1-3 để chọn, Z để hoàn tác. Trên điện thoại: vuốt phải là Đã nhớ, vuốt trái là Chưa nhớ.',
   missesQueued: 'Các card trả lời sai sẽ được ôn lại vào ngày mai trong',
   reviewLater: 'Để sau',
   reviewDueBadge: '{count} card cần ôn hôm nay',
@@ -69,8 +68,13 @@ export const flashcards = {
   reviewDueToday:
     '{count, plural, =0 {Hôm nay không có card nào cần ôn.} other {Hôm nay có # card cần ôn.}}',
   reviewStart: 'Ôn ngay',
-  reviewGetStarted:
-    'Mở một collection và thêm card vào danh sách ôn tập. Từ chọn sai trong các bài quiz cũng tự được thêm vào.',
+  reviewGetStarted: 'Chọn bài học để bắt đầu ôn tập.',
+  reviewImportOpen: 'Thêm bài học vào danh sách ôn tập',
+  reviewImportTitle: 'Thêm bài học vào danh sách ôn tập',
+  reviewImportLead: 'Mọi card trong các bài đã chọn sẽ cần ôn ngay hôm nay.',
+  reviewImportGroup: 'Nhóm',
+  reviewImportAllGroup: 'Chọn cả nhóm',
+  reviewImportAdd: 'Thêm vào danh sách ôn tập',
   reviewAdd: 'Thêm vào danh sách ôn tập',
   reviewAdded: 'Đã thêm vào danh sách ôn tập',
   reviewAddedMany: 'Đã thêm {count} card vào danh sách ôn tập',
@@ -101,6 +105,6 @@ export const flashcards = {
   reviewIntervalMonths: 'ôn lại sau {count} tháng',
   reviewIntervalYears: 'ôn lại sau {count} năm',
   reviewDone: 'Xong: đã ôn {count} card.',
-  reviewNothing: 'Hiện chưa có gì cần ôn. Mai quay lại nhé.',
+  reviewNothing: 'Hôm nay không còn card nào cần ôn.',
   reviewBackToFlashcards: 'Về Flashcards'
 };

@@ -933,9 +933,14 @@ export const n5Lesson11: Lesson = {
       highlights: ['だけ'],
       title: { en: 'Only (だけ)', vi: 'Chỉ (だけ)' },
       explanation: {
-        en: 'Place だけ after a noun or quantity to mean "only that much" or "nothing else".',
-        vi: 'Đặt だけ sau danh từ hoặc số lượng nghĩa "chỉ bấy nhiêu" hoặc "không gì khác".'
+        en: 'N / quantity + だけ: only N, nothing more. だけ goes right after the noun or the amount it limits: 1つだけ (only one), 日曜日だけ (only on Sunday). だけ simply states the fact; to say "only" with a sense of "not enough", Japanese uses しか + negative (Bài 27).',
+        vi: 'N / số lượng + だけ: chỉ N, không hơn. だけ đứng ngay sau danh từ hoặc số lượng mà nó giới hạn: 1つだけ (chỉ một cái), 日曜日だけ (chỉ chủ nhật). だけ chỉ nêu sự thật; muốn nói "chỉ có" với ý chê ít thì tiếng Nhật dùng しか + phủ định (bài 27).'
       },
+      explanationRuby: [
+        { base: '日', reading: 'にち' },
+        { base: '曜', reading: 'よう' },
+        { base: '日', reading: 'び' }
+      ],
       examples: [
         {
           jp: '外国人の 社員が 1人だけ います。',

@@ -692,16 +692,24 @@ export const n4Lesson33: Lesson = {
       ]
     },
     {
-      pattern: 'V-て なさい',
+      pattern: 'V-ます なさい',
       highlights: ['なさい'],
       title: { en: 'Soft command (〜なさい)', vi: 'Mệnh lệnh nhẹ (〜なさい)' },
       explanation: {
-        en: 'Te-form + なさい is a softer command from parent to child or teacher to student: 勉強しなさい.',
-        vi: 'Thể て + なさい là mệnh lệnh nhẹ hơn từ cha mẹ/thầy cô: 勉強しなさい.'
+        en: 'Drop ます and add なさい: 勉強します -> 勉強しなさい, 食べます -> 食べなさい. It is what parents say to children and teachers to students, and it is common in test instructions (次の 文を 読みなさい). It is softer than the imperative (書け), but still not used toward superiors.',
+        vi: 'Bỏ ます rồi thêm なさい: 勉強します -> 勉強しなさい, 食べます -> 食べなさい. Đây là lời bảo của cha mẹ với con, thầy cô với học trò, và hay gặp trong đề bài (次の 文を 読みなさい). Nhẹ hơn thể mệnh lệnh (書け) nhưng vẫn không dùng với người trên.'
       },
       explanationRuby: [
         { base: '勉', reading: 'べん' },
-        { base: '強', reading: 'きょう' }
+        { base: '強', reading: 'きょう' },
+        { base: '勉', reading: 'べん' },
+        { base: '強', reading: 'きょう' },
+        { base: '食', reading: 'た' },
+        { base: '食', reading: 'た' },
+        { base: '次', reading: 'つぎ' },
+        { base: '文', reading: 'ぶん' },
+        { base: '読', reading: 'よ' },
+        { base: '書', reading: 'か' }
       ],
       examples: [
         {
@@ -824,14 +832,16 @@ export const n4Lesson33: Lesson = {
         vi: 'Truyền lời (〜と言っていました)'
       },
       explanation: {
-        en: 'Plain form + と言っていました relays a third person message: 田中さんは あした 休むと 言っていました.',
-        vi: 'Thể thông thường + と言っていました chuyển lời người thứ ba: 田中さんは あした 休むと 言っていました.'
+        en: 'Plain form + と言っていました passes on to the listener what a third person said: 田中さんは あした 休むと 言っていました (Tanaka said he will be off tomorrow). と言いました only reports that someone said it; 言っていました adds "and I am passing it on to you".',
+        vi: 'Thể thường + と言っていました nhắn lại cho người nghe lời người thứ ba đã nói: 田中さんは あした 休むと 言っていました (anh Tanaka nói là mai anh ấy nghỉ). と言いました chỉ thuật lại ai đã nói gì; 言っていました có thêm ý "tôi nhắn lại cho bạn".'
       },
       explanationRuby: [
         { base: '言', reading: 'い' },
         { base: '田', reading: 'た' },
         { base: '中', reading: 'なか' },
         { base: '休', reading: 'やす' },
+        { base: '言', reading: 'い' },
+        { base: '言', reading: 'い' },
         { base: '言', reading: 'い' }
       ],
       examples: [

@@ -76,8 +76,11 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { en: 'Please do not lose the key.', vi: 'Đừng làm mất chìa khóa.' },
-          jp: 'かぎを 無くさないで ください。',
-          ruby: [{ base: '無', reading: 'な' }]
+          jp: '鍵を 無くさないで ください。',
+          ruby: [
+            { base: '鍵', reading: 'かぎ' },
+            { base: '無', reading: 'な' }
+          ]
         },
         {
           prompt: { en: 'Please do not worry.', vi: 'Đừng lo lắng.' },

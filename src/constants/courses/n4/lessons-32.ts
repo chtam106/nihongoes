@@ -690,14 +690,13 @@ export const n4Lesson32: Lesson = {
       highlights: ['でしょう'],
       title: { en: 'Probable guess (〜でしょう)', vi: 'Suy đoán có lẽ (〜でしょう)' },
       explanation: {
-        en: 'Plain form + でしょう expresses a conjecture about the future or an uncertain situation: あしたは 雨が 降るでしょう.',
-        vi: 'Thể thông thường + でしょう suy đoán về tương lai hoặc tình huống chưa chắc: あしたは 雨が 降るでしょう.'
+        en: 'Plain form + でしょう says what you think will probably happen, less sure than a plain statement. Weather forecasts use it a lot: あしたは 雨が 降るでしょう (it will probably rain tomorrow). With a noun or な-adjective drop だ: 雨でしょう. Unlike the rising でしょう of Bài 21, here the tone falls.',
+        vi: 'Thể thường + でしょう nói điều mình nghĩ có lẽ sẽ xảy ra, kém chắc chắn hơn câu khẳng định. Dự báo thời tiết hay dùng mẫu này: あしたは 雨が 降るでしょう (ngày mai có lẽ sẽ mưa). Với danh từ và tính từ な thì bỏ だ: 雨でしょう. Khác với でしょう đọc lên giọng ở bài 21, ở đây đọc xuống giọng.'
       },
       explanationRuby: [
         { base: '雨', reading: 'あめ' },
         { base: '降', reading: 'ふ' },
-        { base: '合', reading: 'ごう' },
-        { base: '格', reading: 'かく' }
+        { base: '雨', reading: 'あめ' }
       ],
       examples: [
         {
@@ -730,8 +729,8 @@ export const n4Lesson32: Lesson = {
       highlights: ['か', 'も', 'し', 'れ'],
       title: { en: 'Possibility (〜かもしれません)', vi: 'Khả năng (〜かもしれません)' },
       explanation: {
-        en: 'Plain form + かもしれません expresses a possibility, even if unlikely: 約束の 時間に 間に 合わないかも しれません.',
-        vi: 'Thể thông thường + かもしれません diễn tả khả năng, dù thấp: 約束の 時間に 間に 合わないかも しれません.'
+        en: 'Plain form + かもしれません means "might": the speaker thinks it is possible, but is less sure than with でしょう. 約束の 時間に 間に 合わないかも しれません (I might not make it in time). With a noun or な-adjective drop だ: 雨かもしれません.',
+        vi: 'Thể thường + かもしれません nghĩa là "có thể", "biết đâu": người nói thấy có khả năng nhưng kém chắc chắn hơn でしょう. 約束の 時間に 間に 合わないかも しれません (có thể tôi không đến kịp giờ hẹn). Với danh từ và tính từ な thì bỏ だ: 雨かもしれません.'
       },
       explanationRuby: [
         { base: '約', reading: 'やく' },
@@ -739,7 +738,8 @@ export const n4Lesson32: Lesson = {
         { base: '時', reading: 'じ' },
         { base: '間', reading: 'かん' },
         { base: '間', reading: 'ま' },
-        { base: '合', reading: 'あ' }
+        { base: '合', reading: 'あ' },
+        { base: '雨', reading: 'あめ' }
       ],
       examples: [
         {

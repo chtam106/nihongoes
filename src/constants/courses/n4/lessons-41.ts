@@ -616,8 +616,8 @@ export const n4Lesson41: Lesson = {
       highlights: ['て', 'あげ', 'もら', 'くれ'],
       title: { en: 'Giving and receiving actions', vi: 'Cho và nhận hành vi' },
       explanation: {
-        en: 'て-form + あげる/もらう/くれる for favors: 部長が 報告書を 直して くれました. Direction matches the thing-giving verbs.',
-        vi: 'Thể て + あげる/もらう/くれる cho việc giúp: 部長が 報告書を 直して くれました. Hướng giống động từ cho/nhận đồ.'
+        en: 'Te-form + あげる / もらう / くれる turns an action into a favor, with the same direction as giving things: あげる = I do it for someone else; もらう = I have someone do it for me (the doer takes に); くれる = someone does it for me (the doer takes が). 部長が 報告書を 直して くれました = 部長に 報告書を 直して もらいました (the manager corrected my report).',
+        vi: 'Thể て + あげる / もらう / くれる biến một hành động thành việc giúp, cùng hướng với động từ cho nhận đồ vật: あげる = tôi làm giúp người khác; もらう = tôi được người khác làm cho (người làm đi với に); くれる = người khác làm cho tôi (người làm đi với が). 部長が 報告書を 直して くれました = 部長に 報告書を 直して もらいました (trưởng phòng đã sửa báo cáo giúp tôi).'
       },
       explanationRuby: [
         { base: '部', reading: 'ぶ' },
