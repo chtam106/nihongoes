@@ -17,7 +17,12 @@ import {
   Typography,
   type SelectChangeEvent
 } from '@mui/material';
-import { isDefaultCollectionId } from '@/constants/flashcards/collections.ts';
+import {
+  isDefaultCollectionId,
+  reviewKindOf,
+  type FlashcardCollection,
+  type ReviewKind
+} from '@/constants/flashcards/collections.ts';
 import {
   defaultCollectionGroupKey,
   groupDefaultCollections,
@@ -51,6 +56,8 @@ function nameWithoutGroup(id: string, name: string) {
 }
 
 type ReviewImportDialogProps = {
+  /** Only cards of this kind are added: the vocabulary or the grammar review list. */
+  kind: ReviewKind;
   open: boolean;
   onClose: () => void;
   /** Called after the cards are on the review list, so the session can start over. */
@@ -61,10 +68,19 @@ type ReviewImportDialogProps = {
  * Put whole lessons (collections) on the review list at once: pick a group,
  * tick one or more of its collections, then add every card, due today.
  */
-export function ReviewImportDialog({ open, onClose, onImported }: ReviewImportDialogProps) {
+export function ReviewImportDialog({ kind, open, onClose, onImported }: ReviewImportDialogProps) {
   const { t, locale } = useTranslation();
-  const { collections } = useFlashcardCollections();
+  const { collections: allCollections } = useFlashcardCollections();
   const { store, addAll } = useFlashcardReviews();
+  // Each collection keeps only this page's kind of card; one left with none is not offered.
+  const collections = useMemo<FlashcardCollection[]>(
+    () =>
+      allCollections.map((collection) => ({
+        ...collection,
+        cards: collection.cards.filter((card) => reviewKindOf(card.id) === kind)
+      })),
+    [allCollections, kind]
+  );
   const groups = useMemo<DefaultCollectionGroup[]>(() => {
     const withCards = collections.filter((collection) => collection.cards.length > 0);
     const mine = withCards.filter((collection) => !isDefaultCollectionId(collection.id));

@@ -2,11 +2,13 @@ import { getAllCourseLessons } from '@/constants/courses/index.ts';
 import {
   flashcardCardId,
   flashcardCardType,
+  grammarCardId,
   isClipCard,
   type FlashcardCard,
   type FlashcardCardType
 } from '@/constants/flashcards/collections.ts';
-import type { Bilingual, CourseLevel, Lesson, VocabItem } from '@/types/course.ts';
+import { dayNumber } from '@/constants/flashcards/srs.ts';
+import type { Bilingual, CourseLevel, GrammarExample, Lesson, VocabItem } from '@/types/course.ts';
 import type { Locale } from '@/types/i18n.ts';
 
 export type FlashcardEntry = {
@@ -28,6 +30,94 @@ function lessonFlashcards(lesson: Lesson): FlashcardEntry[] {
     lessonNumber: lesson.number,
     item
   }));
+}
+
+/** What a grammar card shows: one of its example sentences, and the pattern. */
+export type GrammarFlashcardData = {
+  pattern: string;
+  examples: GrammarExample[];
+};
+
+export type GrammarFlashcardEntry = {
+  id: string;
+  type: 'grammar';
+  lessonNumber: number;
+  item: FlashcardItem;
+  grammar: GrammarFlashcardData;
+};
+
+function sentenceItem(example: GrammarExample): FlashcardItem {
+  return {
+    kana: example.jp,
+    romaji: example.romaji,
+    ruby: example.ruby,
+    meaning: example.meaning
+  };
+}
+
+/**
+ * One card per grammar point that has example sentences. Lines of a
+ * mini-dialogue lean on the line before them, so they are left out unless the
+ * point has nothing else.
+ */
+function lessonGrammarFlashcards(lesson: Lesson): GrammarFlashcardEntry[] {
+  return lesson.grammar.flatMap((point, index) => {
+    const standalone = point.examples.filter((example) => !example.dialogueGroup);
+    const examples = standalone.length > 0 ? standalone : point.examples;
+
+    if (examples.length === 0) {
+      return [];
+    }
+
+    return [
+      {
+        id: grammarCardId(lesson.number, index),
+        type: 'grammar' as const,
+        lessonNumber: lesson.number,
+        item: sentenceItem(examples[0]),
+        grammar: { pattern: point.pattern, examples }
+      }
+    ];
+  });
+}
+
+let grammarCatalog: Map<string, GrammarFlashcardEntry> | null = null;
+
+function grammarCardMap() {
+  if (!grammarCatalog) {
+    grammarCatalog = new Map(
+      getAllCourseLessons()
+        .flatMap(({ lesson }) => lessonGrammarFlashcards(lesson))
+        .map((card) => [card.id, card])
+    );
+  }
+
+  return grammarCatalog;
+}
+
+function idHash(id: string) {
+  let hash = 0;
+
+  for (let index = 0; index < id.length; index += 1) {
+    hash = (Math.imul(hash, 31) + id.charCodeAt(index)) >>> 0;
+  }
+
+  return hash;
+}
+
+/**
+ * The example sentence a grammar card shows: a different one each day, so the
+ * learner recalls the pattern rather than one memorised sentence. Cards do not
+ * all start on the same example.
+ */
+export function grammarExampleFor(
+  id: string,
+  grammar: GrammarFlashcardData,
+  day: number = dayNumber()
+): FlashcardItem {
+  const example = grammar.examples[(day + idHash(id)) % grammar.examples.length];
+
+  return sentenceItem(example);
 }
 
 let catalog: FlashcardEntry[] | null = null;
@@ -135,8 +225,12 @@ export function flashcardRefsForLevel(level: CourseLevel): FlashcardCard[] {
     .flatMap(({ lesson }) => flashcardRefsForLesson(lesson));
 }
 
+/** A lesson's vocab and phrase cards, then one card per grammar point. */
 export function flashcardRefsForLesson(lesson: Lesson): FlashcardCard[] {
-  return lessonFlashcards(lesson).map((card) => ({ id: card.id, type: card.type }));
+  return [...lessonFlashcards(lesson), ...lessonGrammarFlashcards(lesson)].map((card) => ({
+    id: card.id,
+    type: card.type
+  }));
 }
 
 export type FlashcardItem = Pick<
@@ -148,6 +242,8 @@ export type ResolvableFlashcard = {
   id: string;
   type: FlashcardCardType;
   item: FlashcardItem;
+  /** Set on a grammar card: the face picks one of these examples. */
+  grammar?: GrammarFlashcardData;
 };
 
 /**
@@ -157,6 +253,7 @@ export type ResolvableFlashcard = {
 export function createFlashcardResolver(extra: readonly ResolvableFlashcard[]) {
   const extras = new Map(extra.map((card) => [card.id, card]));
   const vocab = cardMap();
+  const grammar = grammarCardMap();
 
   return (ids: readonly string[]): ResolvableFlashcard[] => {
     const seen = new Set<string>();
@@ -164,6 +261,19 @@ export function createFlashcardResolver(extra: readonly ResolvableFlashcard[]) {
 
     for (const id of ids) {
       if (seen.has(id)) {
+        continue;
+      }
+
+      const grammarCard = grammar.get(id);
+
+      if (grammarCard) {
+        seen.add(id);
+        resolved.push({
+          id,
+          type: 'grammar',
+          item: grammarCard.item,
+          grammar: grammarCard.grammar
+        });
         continue;
       }
 

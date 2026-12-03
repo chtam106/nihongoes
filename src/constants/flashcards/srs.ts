@@ -233,22 +233,23 @@ export function isDue(card: ReviewCard | undefined, today: number) {
   return card !== undefined && card.due <= today;
 }
 
+/**
+ * Due cards worth a daily reminder: due today or earlier and on the list since
+ * before today. A card the learner put on the list today needs no prompt, so
+ * adding one does not pop the reminder over the page they are on.
+ */
+export function promptDueCardIds(store: ReviewStore, today: number): string[] {
+  return Object.entries(store.cards)
+    .filter(([, card]) => isDue(card, today) && card.last < today)
+    .map(([id]) => id);
+}
+
 /** Ids of every reviewed card that is due today. */
 export function dueCardIds(store: ReviewStore, today: number): string[] {
   return Object.entries(store.cards)
     .filter(([, card]) => isDue(card, today))
     .sort(([, left], [, right]) => left.due - right.due)
     .map(([id]) => id);
-}
-
-/**
- * Due cards worth a daily reminder: due today or earlier and on the list since
- * before today. A card the learner put on the list today needs no prompt, so
- * adding one does not pop the reminder over the page they are on.
- */
-export function promptDueCount(store: ReviewStore, today: number): number {
-  return Object.values(store.cards).filter((card) => isDue(card, today) && card.last < today)
-    .length;
 }
 
 const MAX_CARD_ID_LENGTH = 48;

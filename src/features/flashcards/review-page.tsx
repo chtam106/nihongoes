@@ -4,7 +4,7 @@ import { useState, useSyncExternalStore } from 'react';
 import ArrowBackOutlined from '@mui/icons-material/ArrowBackOutlined';
 import PlaylistAddOutlined from '@mui/icons-material/PlaylistAddOutlined';
 import { Button, Stack, Typography } from '@mui/material';
-import { PageBreadcrumb } from '@/components/page-breadcrumb';
+import { Heading } from '@/components/heading';
 import { HintText } from '@/components/hint-text';
 import { LocaleLink as RouterLink } from '@/components/locale-link';
 import { PageContainer } from '@/components/page-container';
@@ -12,7 +12,9 @@ import { FLASHCARDS_PATH } from '@/constants/courses/levels.ts';
 import { studyFlashcards, type ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
 import {
   FLASHCARD_COLLECTIONS_FRONT_KEY,
+  reviewKindOf,
   sanitizeCollectionFront,
+  type ReviewKind,
   type DefaultCollection,
   type FlashcardCard,
   type FlashcardCollection
@@ -32,8 +34,19 @@ import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import type { FlashcardFront } from '@/types/course.ts';
 
 type ReviewPageProps = {
+  /** Which half of the review list this page works through. */
+  kind: ReviewKind;
   defaults: readonly DefaultCollection[];
   extraCards: readonly ResolvableFlashcard[];
+};
+
+type DailyReviewProps = {
+  kind: ReviewKind;
+};
+
+const TITLE_KEYS: Record<ReviewKind, string> = {
+  vocab: 'flashcards.reviewVocabTitle',
+  grammar: 'flashcards.reviewGrammarTitle'
 };
 
 function subscribeToNothing() {
@@ -78,23 +91,23 @@ export function dueReviewCards(
   return dueIds.flatMap((id) => byId.get(id) ?? []);
 }
 
-export default function ReviewPage({ defaults, extraCards }: ReviewPageProps) {
+export function ReviewPage({ kind, defaults, extraCards }: ReviewPageProps) {
   return (
     <FlashcardDefaultsProvider defaults={defaults} extraCards={extraCards}>
       <SaveCardProvider>
-        <DailyReview />
+        <DailyReview kind={kind} />
       </SaveCardProvider>
     </FlashcardDefaultsProvider>
   );
 }
 
-function DailyReview() {
+function DailyReview({ kind }: DailyReviewProps) {
   const { locale, t } = useTranslation();
   const ready = useClientReady();
   const { collections } = useFlashcardCollections();
   const { resolveCards } = useFlashcardDefaults();
   const { store } = useFlashcardReviews();
-  const [front] = usePersistentState<FlashcardFront>(
+  const [front, setFront] = usePersistentState<FlashcardFront>(
     FLASHCARD_COLLECTIONS_FRONT_KEY,
     'ja',
     sanitizeCollectionFront
@@ -102,8 +115,9 @@ function DailyReview() {
   // Bumped after lessons are imported, so the session starts over with the new due cards.
   const [round, setRound] = useState(0);
   const [importOpen, setImportOpen] = useState(false);
-  const started = Object.keys(store.cards).length > 0;
-  const cards = dueReviewCards(dueCardIds(store, dayNumber()), collections, resolveCards);
+  const started = Object.keys(store.cards).some((id) => reviewKindOf(id) === kind);
+  const dueIds = dueCardIds(store, dayNumber()).filter((id) => reviewKindOf(id) === kind);
+  const cards = dueReviewCards(dueIds, collections, resolveCards);
   const backLink = (
     <Button
       component={RouterLink}
@@ -118,10 +132,7 @@ function DailyReview() {
   return (
     <PageContainer bottomGutter>
       <Stack spacing={2}>
-        <PageBreadcrumb
-          title={t('flashcards.reviewTitle')}
-          items={[{ label: t('flashcards.title'), to: FLASHCARDS_PATH }]}
-        />
+        <Heading component="h1">{t(TITLE_KEYS[kind])}</Heading>
         <Stack spacing={0.5}>
           <HintText>{t('flashcards.reviewIntro')}</HintText>
           <HintText>{t('flashcards.reviewHowTo')}</HintText>
@@ -150,9 +161,11 @@ function DailyReview() {
             locale={locale}
             front={front}
             doneActions={backLink}
+            onFrontChange={setFront}
           />
         )}
         <ReviewImportDialog
+          kind={kind}
           open={importOpen}
           onClose={() => setImportOpen(false)}
           onImported={() => setRound((value) => value + 1)}

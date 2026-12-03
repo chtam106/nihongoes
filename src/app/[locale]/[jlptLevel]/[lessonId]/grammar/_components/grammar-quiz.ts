@@ -34,6 +34,8 @@ export type GrammarQuestion = {
   meaning: string;
   options: GrammarOption[];
   correctId: string;
+  /** Index of the grammar point in `lesson.grammar`: its review card. */
+  pointIndex: number;
 };
 
 export type GrammarSession = {
@@ -50,6 +52,7 @@ type ClozeSeed = {
   fullText: string;
   ruby?: RubySegment[];
   meaning: string;
+  pointIndex: number;
 };
 
 /** Ruby segments whose base sits entirely inside [start, end) of `surface`. */
@@ -213,7 +216,7 @@ function unique(values: string[]): string[] {
 export function buildGrammarClozes(lesson: Lesson, locale: Locale): ClozeSeed[] {
   const seeds: ClozeSeed[] = [];
 
-  for (const point of lesson.grammar) {
+  lesson.grammar.forEach((point, pointIndex) => {
     for (const example of point.examples) {
       const segments = splitHighlightedText(example.jp, point.highlights);
 
@@ -241,11 +244,12 @@ export function buildGrammarClozes(lesson: Lesson, locale: Locale): ClozeSeed[] 
           answer: segment.text,
           fullText: example.jp,
           ruby: example.ruby,
-          meaning: example.meaning[locale]
+          meaning: example.meaning[locale],
+          pointIndex
         });
       });
     }
-  }
+  });
 
   return seeds;
 }
@@ -400,7 +404,8 @@ function buildQuestion(
     fullText: seed.fullText,
     meaning: seed.meaning,
     options,
-    correctId
+    correctId,
+    pointIndex: seed.pointIndex
   };
 }
 

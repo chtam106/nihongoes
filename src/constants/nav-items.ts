@@ -7,6 +7,7 @@ import BrushOutlinedIcon from '@mui/icons-material/BrushOutlined';
 import MenuBookOutlinedIcon from '@mui/icons-material/MenuBookOutlined';
 import CloudSyncOutlinedIcon from '@mui/icons-material/CloudSyncOutlined';
 import StyleOutlinedIcon from '@mui/icons-material/StyleOutlined';
+import EventRepeatOutlinedIcon from '@mui/icons-material/EventRepeatOutlined';
 import ReplayOutlinedIcon from '@mui/icons-material/ReplayOutlined';
 import type { ComponentType } from 'react';
 import type { SvgIconProps } from '@mui/material';
@@ -36,10 +37,16 @@ export type NavItem = {
   symbol?: string;
 };
 
+/** Key of the toggle-only drawer group holding the two review pages (there is no page here). */
+export const REVIEW_NAV_GROUP_PATH = '/review';
+
 export type NavGroup = {
   labelKey?: 'nav.home' | 'nav.alphabet';
   label?: Bilingual;
+  /** The group's page, or only its key when `toggleOnly`. */
   path: string;
+  /** The parent row only opens and closes its children: it is not a link. */
+  toggleOnly?: boolean;
   icon?: ComponentType<SvgIconProps>;
   courseLevel?: CourseLevel;
   children: NavItem[];
@@ -88,12 +95,23 @@ const courseLessonLoaders: Record<
   n4: () => import('@/constants/courses/n4/index.ts').then(({ n4Course }) => n4Course.lessons)
 };
 
+// Order: home, the daily review, learning (alphabet, kanji, courses), tools, then sync.
 export const navGroups: NavGroup[] = [
   {
     labelKey: 'nav.home',
     path: routes.home,
     icon: HomeOutlinedIcon,
     children: []
+  },
+  {
+    label: { en: 'Daily review', vi: 'Ôn tập hằng ngày' },
+    path: REVIEW_NAV_GROUP_PATH,
+    toggleOnly: true,
+    icon: EventRepeatOutlinedIcon,
+    children: [
+      { label: { en: 'Vocabulary', vi: 'Từ vựng' }, path: routes.reviewVocabulary },
+      { label: { en: 'Grammar', vi: 'Ngữ pháp' }, path: routes.reviewGrammar }
+    ]
   },
   {
     labelKey: 'nav.alphabet',
@@ -125,14 +143,9 @@ export const navGroups: NavGroup[] = [
   kanjiGroup,
   ...courseGroups,
   {
-    label: { en: 'All vocabulary and phrases', vi: 'Tổng hợp từ vựng và mẫu câu' },
-    path: routes.vocabulary,
-    icon: MenuBookOutlinedIcon,
-    children: []
-  },
-  {
     label: { en: 'Practice', vi: 'Luyện tập' },
-    path: routes.practice.verbs.te,
+    path: '/practice',
+    toggleOnly: true,
     icon: ReplayOutlinedIcon,
     children: [
       {
@@ -152,6 +165,12 @@ export const navGroups: NavGroup[] = [
         path: routes.practice.particles
       }
     ]
+  },
+  {
+    label: { en: 'All vocabulary and phrases', vi: 'Tổng hợp từ vựng và mẫu câu' },
+    path: routes.vocabulary,
+    icon: MenuBookOutlinedIcon,
+    children: []
   },
   {
     label: { en: 'Flashcards', vi: 'Flashcards' },

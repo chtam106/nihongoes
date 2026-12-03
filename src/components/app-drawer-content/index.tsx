@@ -16,21 +16,28 @@ import {
 import { alpha, type Theme } from '@mui/material/styles';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { routes } from '@/constants/routes.ts';
+import type { ReviewKind } from '@/constants/flashcards/collections.ts';
 import { useDueReviewCount } from '@/features/flashcards/use-due-review-count.ts';
 import type { CourseLevel } from '@/constants/courses/types.ts';
 import {
   isNavGroupActive,
   loadCourseLessonNavItems,
   navGroups,
+  REVIEW_NAV_GROUP_PATH,
   type NavItem
 } from '@/constants/nav-items.ts';
 
 const NAV_ROW_PY = 1.5;
 
-/** Flashcards due today, as a small pill after the menu label. Hidden at 0. */
-function DueReviewBadge() {
+type DueReviewBadgeProps = {
+  /** One review list; leave it out to count both. */
+  kind?: ReviewKind;
+};
+
+/** Review cards due today, as a small pill after the menu label. Hidden at 0. */
+function DueReviewBadge({ kind }: DueReviewBadgeProps) {
   const { t } = useTranslation();
-  const due = useDueReviewCount();
+  const due = useDueReviewCount(kind);
 
   if (due === 0) {
     return null;
@@ -251,26 +258,48 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                       }
                   }}
                 >
-                  <ListItemButton
-                    component={NavLink}
-                    to={group.path}
-                    selected={isGroupHighlighted}
-                    onClick={onNavigate}
-                    sx={{
-                      flex: 1,
-                      py: NAV_ROW_PY,
-                      borderRadius: 0,
-                      ...NAV_ITEM_HOVER_SX
-                    }}
-                  >
-                    <ListItemIcon sx={{ minWidth: 40 }}>
-                      {GroupIcon && <GroupIcon fontSize="small" />}
-                    </ListItemIcon>
-                    <ListItemText primary={groupLabel} />
-                  </ListItemButton>
+                  {group.toggleOnly && (
+                    <ListItemButton
+                      aria-expanded={isExpanded}
+                      onClick={() => toggleGroup(group.path, group.courseLevel)}
+                      sx={{
+                        flex: 1,
+                        py: NAV_ROW_PY,
+                        borderRadius: 0,
+                        ...NAV_ITEM_HOVER_SX
+                      }}
+                    >
+                      <ListItemIcon sx={{ minWidth: 40 }}>
+                        {GroupIcon && <GroupIcon fontSize="small" />}
+                      </ListItemIcon>
+                      <ListItemText primary={groupLabel} />
+                      {group.path === REVIEW_NAV_GROUP_PATH && <DueReviewBadge />}
+                    </ListItemButton>
+                  )}
+                  {!group.toggleOnly && (
+                    <ListItemButton
+                      component={NavLink}
+                      to={group.path}
+                      selected={isGroupHighlighted}
+                      onClick={onNavigate}
+                      sx={{
+                        flex: 1,
+                        py: NAV_ROW_PY,
+                        borderRadius: 0,
+                        ...NAV_ITEM_HOVER_SX
+                      }}
+                    >
+                      <ListItemIcon sx={{ minWidth: 40 }}>
+                        {GroupIcon && <GroupIcon fontSize="small" />}
+                      </ListItemIcon>
+                      <ListItemText primary={groupLabel} />
+                    </ListItemButton>
+                  )}
 
                   <IconButton
                     size="small"
+                    // The whole row already toggles a toggle-only group: one tab stop is enough.
+                    tabIndex={group.toggleOnly ? -1 : undefined}
                     color={isGroupHighlighted ? 'primary' : 'default'}
                     aria-label={
                       isExpanded
@@ -305,7 +334,6 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                     {GroupIcon && <GroupIcon fontSize="small" />}
                   </ListItemIcon>
                   <ListItemText primary={groupLabel} />
-                  {group.path === routes.flashcards && <DueReviewBadge />}
                 </ListItemButton>
               )}
 
@@ -385,6 +413,10 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                               }
                             }}
                           />
+                          {child.path === routes.reviewVocabulary && (
+                            <DueReviewBadge kind="vocab" />
+                          )}
+                          {child.path === routes.reviewGrammar && <DueReviewBadge kind="grammar" />}
                         </ListItemButton>
                       ))}
                   </List>

@@ -38,10 +38,11 @@ const VOCAB_CARD_ID = /^\d+:\d+$/;
 const KANA_CARD_ID = /^kana:[hk]:.+$/u;
 const RADICAL_CARD_ID = /^radical:\d+$/;
 const KANJI_CARD_ID = /^kanji:(?:grade-[1-6]|kanken-(?:4|3|pre-2|2)):.+$/u;
+const GRAMMAR_CARD_ID = /^grammar:\d+:\d+$/;
 const CLIP_CARD_ID = /^clip:[0-9a-f]{16}$/;
 const MAX_CLIP_LENGTH = 300;
 
-export type FlashcardCardType = 'vocab' | 'phrase' | 'kana' | 'radical' | 'kanji';
+export type FlashcardCardType = 'vocab' | 'phrase' | 'kana' | 'radical' | 'kanji' | 'grammar';
 
 export type FlashcardCard = {
   id: string;
@@ -113,6 +114,10 @@ export function flashcardCardType(id: string): FlashcardCardType | null {
 
   if (KANJI_CARD_ID.test(id)) {
     return 'kanji';
+  }
+
+  if (GRAMMAR_CARD_ID.test(id)) {
+    return 'grammar';
   }
 
   return null;
@@ -288,7 +293,8 @@ function readCardType(entry: unknown): FlashcardCardType | undefined {
     type === 'phrase' ||
     type === 'kana' ||
     type === 'radical' ||
-    type === 'kanji'
+    type === 'kanji' ||
+    type === 'grammar'
   ) {
     return type;
   }
@@ -298,6 +304,18 @@ function readCardType(entry: unknown): FlashcardCardType | undefined {
 
 export function flashcardCardId(lessonNumber: number, index: number) {
   return `${lessonNumber}:${index}`;
+}
+
+/** Daily review is split in two: grammar cards, and every other card (words, kana, kanji...). */
+export type ReviewKind = 'vocab' | 'grammar';
+
+export function reviewKindOf(cardId: string): ReviewKind {
+  return cardId.startsWith('grammar:') ? 'grammar' : 'vocab';
+}
+
+/** One card per grammar point: `grammar:{lessonNumber}:{pointIndex}`. */
+export function grammarCardId(lessonNumber: number, pointIndex: number) {
+  return `grammar:${lessonNumber}:${pointIndex}`;
 }
 
 export function sanitizeFlashcardCollections(value: unknown): FlashcardCollection[] {

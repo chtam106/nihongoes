@@ -4,6 +4,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import EventAvailableOutlined from '@mui/icons-material/EventAvailableOutlined';
 import UndoOutlined from '@mui/icons-material/UndoOutlined';
 import { Box, Button, Paper, Stack, Typography } from '@mui/material';
+import { DeckProgress } from '@/components/deck-progress';
 import { IconBadge } from '@/components/icon-badge';
 import { FlashcardStage, isOwnKeyTarget, type VocabFlashcard } from '@/components/vocab-flashcards';
 import {
@@ -30,11 +31,6 @@ const GRADE_COLORS: Record<ReviewGrade, 'error' | 'success'> = {
   good: 'success'
 };
 
-/** Key for "no need to review", after the grade keys. */
-const SKIP_KEY = String(REVIEW_GRADES.length + 1);
-
-type ReviewAction = ReviewGrade | 'remove';
-
 type ReviewSessionProps = {
   /** Due cards in review order. Read once when the session starts. */
   cards: VocabFlashcard[];
@@ -42,6 +38,8 @@ type ReviewSessionProps = {
   front: FlashcardFront;
   /** Shown under the summary when a session with at least one card is over. */
   doneActions?: ReactNode;
+  /** Set to show the swap-sides button in the card corner. */
+  onFrontChange?: (front: FlashcardFront) => void;
 };
 
 /** One step of the session, kept so it can be undone. */
@@ -49,7 +47,7 @@ type HistoryEntry = {
   cardId: string;
   /** The card's schedule before this step. */
   before: ReviewCard | undefined;
-  action: ReviewAction;
+  action: ReviewGrade;
 };
 
 type SessionState = {
@@ -58,13 +56,19 @@ type SessionState = {
   flipped: boolean;
 };
 
-function countOf(history: HistoryEntry[], action: ReviewAction) {
+function countOf(history: HistoryEntry[], action: ReviewGrade) {
   return history.filter((entry) => entry.action === action).length;
 }
 
-export function ReviewSession({ cards, locale, front, doneActions }: ReviewSessionProps) {
+export function ReviewSession({
+  cards,
+  locale,
+  front,
+  doneActions,
+  onFrontChange
+}: ReviewSessionProps) {
   const { t } = useTranslation();
-  const { store, grade, remove, restore } = useFlashcardReviews();
+  const { store, grade, restore } = useFlashcardReviews();
   const [queue] = useState(cards);
   const [session, setSession] = useState<SessionState>({ index: 0, history: [], flipped: false });
   const card = queue[session.index];
@@ -86,18 +90,13 @@ export function ReviewSession({ cards, locale, front, doneActions }: ReviewSessi
     return t('flashcards.reviewIntervalYears', { count: Math.round(days / 36.5) / 10 });
   };
 
-  const act = (action: ReviewAction) => {
+  const act = (action: ReviewGrade) => {
     if (!card) {
       return;
     }
 
     const before = store.cards[card.id];
-
-    if (action === 'remove') {
-      remove(card.id);
-    } else {
-      grade(card.id, action);
-    }
+    grade(card.id, action);
 
     setSession((previous) => ({
       index: previous.index + 1,
@@ -121,7 +120,7 @@ export function ReviewSession({ cards, locale, front, doneActions }: ReviewSessi
     }));
   };
 
-  // Space flips, 1-2 grade, 3 takes the card off the list, Z undoes.
+  // Space flips, 1-2 grade, Z undoes.
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.repeat || event.altKey) {
@@ -149,9 +148,6 @@ export function ReviewSession({ cards, locale, front, doneActions }: ReviewSessi
       if (position >= 0) {
         event.preventDefault();
         act(REVIEW_GRADES[position]);
-      } else if (key === SKIP_KEY) {
-        event.preventDefault();
-        act('remove');
       } else if (key === ' ') {
         event.preventDefault();
         setSession((previous) => ({ ...previous, flipped: !previous.flipped }));
@@ -178,11 +174,9 @@ export function ReviewSession({ cards, locale, front, doneActions }: ReviewSessi
     const reviewed = session.history.length;
     const today = dayNumber();
     const upcoming = nextReview(store, today);
-    const removed = countOf(session.history, 'remove');
     const summary = [
       t('flashcards.reviewSummaryGood', { count: countOf(session.history, 'good') }),
-      t('flashcards.reviewSummaryAgain', { count: countOf(session.history, 'again') }),
-      ...(removed > 0 ? [t('flashcards.reviewSummaryRemoved', { count: removed })] : [])
+      t('flashcards.reviewSummaryAgain', { count: countOf(session.history, 'again') })
     ].join(' · ');
 
     const nextLine = upcoming && (
@@ -252,12 +246,7 @@ export function ReviewSession({ cards, locale, front, doneActions }: ReviewSessi
 
   return (
     <Stack spacing={2} sx={{ width: '100%', alignItems: 'center' }}>
-      <Typography variant="body1" color="text.secondary" sx={{ textAlign: 'center' }}>
-        {t('course.vocabIndexFlashcardsProgress', {
-          current: session.index + 1,
-          total: queue.length
-        })}
-      </Typography>
+      <DeckProgress current={session.index + 1} total={queue.length} />
 
       <FlashcardStage
         card={card}
@@ -268,6 +257,7 @@ export function ReviewSession({ cards, locale, front, doneActions }: ReviewSessi
         onFlip={(flipped) => setSession((previous) => ({ ...previous, flipped }))}
         onSwipeLeft={() => act('again')}
         onSwipeRight={() => act('good')}
+        onFrontChange={onFrontChange}
       />
 
       <Box
@@ -299,20 +289,6 @@ export function ReviewSession({ cards, locale, front, doneActions }: ReviewSessi
             </Box>
           </Button>
         ))}
-        <Button
-          variant="outlined"
-          color="info"
-          onClick={() => act('remove')}
-          aria-keyshortcuts={SKIP_KEY}
-          sx={buttonSx}
-        >
-          <Box component="span" sx={{ fontWeight: 600 }}>
-            {t('flashcards.reviewSkip')}
-          </Box>
-          <Box component="span" sx={{ color: 'text.secondary', fontWeight: 400 }}>
-            {t('flashcards.reviewSkipRemove')}
-          </Box>
-        </Button>
       </Box>
 
       {undoButton}
