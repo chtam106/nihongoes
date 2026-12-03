@@ -4,6 +4,8 @@ import { QUIZ_ADVANCE_DELAY_MS } from '@/constants/quiz.ts';
 import type { Locale } from '@/i18n/translations.ts';
 import type { QuizSegmentResult } from '@/components/quiz-progress-bar';
 import type { QuizMiss } from '@/components/quiz-miss-list';
+import { grammarCardId } from '@/constants/flashcards/collections.ts';
+import { useReviewMissedCards } from '@/features/flashcards/use-review-missed-cards.ts';
 import { createGrammarSession, type GrammarQuestion, type GrammarSession } from './grammar-quiz.ts';
 
 function grammarChoice(question: GrammarQuestion, optionId: string) {
@@ -16,7 +18,11 @@ function grammarChoice(question: GrammarQuestion, optionId: string) {
   };
 }
 
-function grammarMiss(question: GrammarQuestion, questionNumber: number): QuizMiss {
+function grammarMiss(
+  question: GrammarQuestion,
+  questionNumber: number,
+  lessonNumber: number
+): QuizMiss {
   return {
     id: `${questionNumber}:${question.correctId}`,
     prompt: [
@@ -25,7 +31,8 @@ function grammarMiss(question: GrammarQuestion, questionNumber: number): QuizMis
       { text: question.after, ruby: question.afterRuby, japanese: true }
     ],
     note: question.meaning,
-    answer: grammarChoice(question, question.correctId)
+    answer: grammarChoice(question, question.correctId),
+    card: { id: grammarCardId(lessonNumber, question.pointIndex), type: 'grammar' }
   };
 }
 
@@ -63,6 +70,8 @@ export function useGrammarQuiz({ lesson, level, locale }: UseGrammarQuizOptions)
 
   const isLast = total > 0 && questionNumber >= total - 1;
 
+  useReviewMissedCards(misses);
+
   const handleSelect = (optionId: string) => {
     if (finished || answeredCorrectly || wrongIds.includes(optionId)) {
       return;
@@ -76,7 +85,10 @@ export function useGrammarQuiz({ lesson, level, locale }: UseGrammarQuizOptions)
       if (firstTry) {
         setScore((previous) => previous + 1);
       } else {
-        setMisses((previous) => [...previous, grammarMiss(question, questionNumber)]);
+        setMisses((previous) => [
+          ...previous,
+          grammarMiss(question, questionNumber, lesson.number)
+        ]);
         setMissed((previous) => [...previous, question]);
       }
     } else {
