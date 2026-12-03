@@ -472,15 +472,7 @@ function LessonPage({ level, defaults }: LessonPageProps) {
                 </Button>
               )}
             </Box>
-            <Box
-              sx={{
-                flex: 1,
-                display: 'flex',
-                justifyContent: 'flex-end',
-                // The section nav rail is 44px on the viewport edge and covers this link.
-                pr: { xs: '48px', xl: 0 }
-              }}
-            >
+            <Box sx={{ flex: 1, display: 'flex', justifyContent: 'flex-end' }}>
               {next && (
                 <Button
                   component={RouterLink}
