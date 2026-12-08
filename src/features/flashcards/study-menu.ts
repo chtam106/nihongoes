@@ -20,6 +20,8 @@ export type StudyMenuRequest = {
   card?: StudyMenuCard;
   /** Custom collection the card is being studied in, so the menu can remove it. */
   collectionId?: string;
+  /** Offered by the flashcard's ⋯ button: which face is on the front, and how to flip that. */
+  swapSides?: { on: boolean; toggle: () => void };
 };
 
 export function openStudyMenu(request: StudyMenuRequest) {
