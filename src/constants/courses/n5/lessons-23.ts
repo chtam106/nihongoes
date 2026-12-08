@@ -411,6 +411,20 @@ export const n5Lesson23: Lesson = {
   grammar: [
     {
       pattern: 'Plain form ＋ とき',
+      flashcardSentence: {
+        jp: '道が わからない とき、地図を 見ます。',
+        romaji: 'Michi ga wakaranai toki, chizu o mimasu.',
+        meaning: {
+          en: "When I don't know the way, I look at a map.",
+          vi: 'Khi không biết đường, tôi xem bản đồ.'
+        },
+        ruby: [
+          { base: '道', reading: 'みち' },
+          { base: '地', reading: 'ち' },
+          { base: '図', reading: 'ず' },
+          { base: '見', reading: 'み' }
+        ]
+      },
       patternRuby: [{ base: '時', reading: 'とき' }],
       highlights: ['とき'],
       title: { en: 'When something happens (〜とき)', vi: 'Khi nào (〜とき)' },
@@ -478,6 +492,19 @@ export const n5Lesson23: Lesson = {
     },
     {
       pattern: 'V (dictionary form) ＋ と',
+      flashcardSentence: {
+        jp: '右へ 曲がると、駅が あります。',
+        romaji: 'Migi e magaru to, eki ga arimasu.',
+        meaning: {
+          en: "If you turn right, you'll see the station.",
+          vi: 'Rẽ phải là thấy nhà ga.'
+        },
+        ruby: [
+          { base: '右', reading: 'みぎ' },
+          { base: '曲', reading: 'ま' },
+          { base: '駅', reading: 'えき' }
+        ]
+      },
       highlights: ['と'],
       title: { en: 'Natural result (〜と)', vi: 'Kết quả tất yếu (〜と)' },
       explanation: {
@@ -535,6 +562,19 @@ export const n5Lesson23: Lesson = {
     },
     {
       pattern: 'N が Adj／V',
+      flashcardSentence: {
+        jp: '音が 小さい とき、この ボタンを 押します。',
+        romaji: 'Oto ga chiisai toki, kono botan o oshimasu.',
+        meaning: {
+          en: 'When the sound is low, press this button.',
+          vi: 'Khi âm thanh nhỏ thì bấm nút này.'
+        },
+        ruby: [
+          { base: '音', reading: 'おと' },
+          { base: '小', reading: 'ちい' },
+          { base: '押', reading: 'お' }
+        ]
+      },
       highlights: ['が'],
       title: { en: 'Subject with が (N が 〜)', vi: 'Chủ ngữ với が (N が 〜)' },
       explanation: {
@@ -578,6 +618,15 @@ export const n5Lesson23: Lesson = {
     },
     {
       pattern: 'N を V (movement)',
+      flashcardSentence: {
+        jp: 'この 橋を 渡ります。',
+        romaji: 'Kono hashi o watarimasu.',
+        meaning: { en: 'I cross this bridge.', vi: 'Tôi đi qua cây cầu này.' },
+        ruby: [
+          { base: '橋', reading: 'はし' },
+          { base: '渡', reading: 'わた' }
+        ]
+      },
       highlights: ['を'],
       title: { en: 'Movement through a place (N を V)', vi: 'Di chuyển qua nơi chốn (N を V)' },
       explanation: {

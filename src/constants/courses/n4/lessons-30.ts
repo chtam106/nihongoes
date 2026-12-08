@@ -599,6 +599,15 @@ export const n4Lesson30: Lesson = {
   grammar: [
     {
       pattern: 'N1 に N2 が V-て あります',
+      flashcardSentence: {
+        jp: '壁に カレンダーが 掛けて あります。',
+        romaji: 'Kabe ni karendā ga kakete arimasu.',
+        meaning: { en: 'A calendar is hung on the wall.', vi: 'Trên tường có treo một tờ lịch.' },
+        ruby: [
+          { base: '壁', reading: 'かべ' },
+          { base: '掛', reading: 'か' }
+        ]
+      },
       highlights: ['に', 'が', 'て', 'あり'],
       title: { en: 'Intentional placement (V-てあります)', vi: 'Đặt có chủ ý (V-てあります)' },
       explanation: {
@@ -644,6 +653,21 @@ export const n4Lesson30: Lesson = {
     },
     {
       pattern: 'V-て おきます',
+      flashcardSentence: {
+        jp: '会議の 前に、資料を コピーして おきます。',
+        romaji: 'Kaigi no mae ni, shiryō o kopī shite okimasu.',
+        meaning: {
+          en: "I'll copy the materials before the meeting.",
+          vi: 'Tôi sẽ photo sẵn tài liệu trước cuộc họp.'
+        },
+        ruby: [
+          { base: '会', reading: 'かい' },
+          { base: '議', reading: 'ぎ' },
+          { base: '前', reading: 'まえ' },
+          { base: '資', reading: 'し' },
+          { base: '料', reading: 'りょう' }
+        ]
+      },
       highlights: ['て', 'お'],
       title: { en: 'Prepare in advance (V-ておきます)', vi: 'Chuẩn bị trước (V-ておきます)' },
       explanation: {
@@ -693,6 +717,16 @@ export const n4Lesson30: Lesson = {
     },
     {
       pattern: 'まだ + affirmative',
+      flashcardSentence: {
+        jp: '子供は まだ 寝て います。',
+        romaji: 'Kodomo wa mada nete imasu.',
+        meaning: { en: 'The kids are still asleep.', vi: 'Bọn trẻ vẫn còn đang ngủ.' },
+        ruby: [
+          { base: '子', reading: 'こ' },
+          { base: '供', reading: 'ども' },
+          { base: '寝', reading: 'ね' }
+        ]
+      },
       highlights: ['まだ'],
       title: { en: 'Still continuing (まだ)', vi: 'Vẫn còn (まだ)' },
       explanation: {
@@ -727,6 +761,22 @@ export const n4Lesson30: Lesson = {
     },
     {
       pattern: 'N とか、N とか',
+      flashcardSentence: {
+        jp: '休みの 日は 掃除とか 洗濯とか します。',
+        romaji: 'Yasumi no hi wa sōji toka sentaku toka shimasu.',
+        meaning: {
+          en: 'On my days off I do things like cleaning and laundry.',
+          vi: 'Ngày nghỉ tôi làm những việc như dọn dẹp, giặt giũ.'
+        },
+        ruby: [
+          { base: '休', reading: 'やす' },
+          { base: '日', reading: 'ひ' },
+          { base: '掃', reading: 'そう' },
+          { base: '除', reading: 'じ' },
+          { base: '洗', reading: 'せん' },
+          { base: '濯', reading: 'たく' }
+        ]
+      },
       highlights: ['と', 'か'],
       title: { en: 'Listing examples (とか)', vi: 'Liệt kê ví dụ (とか)' },
       explanation: {
@@ -754,6 +804,15 @@ export const n4Lesson30: Lesson = {
     },
     {
       pattern: 'Trợ từ + も',
+      flashcardSentence: {
+        jp: 'きのうは だれとも 話しませんでした。',
+        romaji: 'Kinō wa dare to mo hanashimasen deshita.',
+        meaning: {
+          en: "I didn't talk to anyone yesterday.",
+          vi: 'Hôm qua tôi không nói chuyện với ai cả.'
+        },
+        ruby: [{ base: '話', reading: 'はな' }]
+      },
       highlights: ['も'],
       title: { en: 'Particle + も emphasis', vi: 'Trợ từ + も nhấn mạnh' },
       explanation: {

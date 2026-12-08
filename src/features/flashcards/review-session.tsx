@@ -25,6 +25,7 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { FLASHCARD_MAX_WIDTH } from '@/theme/flashcard.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
+import { shuffle } from '@/utils/shuffle.ts';
 import type { FlashcardFront } from '@/types/course.ts';
 
 const GRADE_LABEL_KEYS: Record<ReviewGrade, string> = {
@@ -142,7 +143,8 @@ export function ReviewSession({
 }: ReviewSessionProps) {
   const { t } = useTranslation();
   const { store, grade, restore } = useFlashcardReviews();
-  const [queue] = useState(cards);
+  // A new order every session, so cards are not learned by their place in the list.
+  const [queue] = useState(() => shuffle(cards));
   const [session, setSession] = useState<SessionState>({ index: 0, history: [], flipped: false });
   const card = queue[session.index];
   const finished = !card;
@@ -365,7 +367,7 @@ export function ReviewSession({
             maxWidth: FLASHCARD_MAX_WIDTH,
             display: 'grid',
             gridTemplateColumns: '1fr',
-            gap: 1
+            gap: 2
           }}
         >
           {/* "Got it" on top; the keys stay 1 = not yet, 2 = got it. */}

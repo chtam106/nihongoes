@@ -490,6 +490,19 @@ export const n4Lesson39: Lesson = {
   grammar: [
     {
       pattern: 'Sentence から、Sentence',
+      flashcardSentence: {
+        jp: '雨が 降って いる から、タクシーで 行きます。',
+        romaji: 'Ame ga futte iru kara, takushī de ikimasu.',
+        meaning: {
+          en: "It's raining, so I'll take a taxi.",
+          vi: 'Trời đang mưa nên tôi sẽ đi taxi.'
+        },
+        ruby: [
+          { base: '雨', reading: 'あめ' },
+          { base: '降', reading: 'ふ' },
+          { base: '行', reading: 'い' }
+        ]
+      },
       highlights: ['から'],
       title: { en: 'Reason with から (plain form)', vi: 'Lý do với から (thể thường)' },
       explanation: {
@@ -546,6 +559,20 @@ export const n4Lesson39: Lesson = {
     },
     {
       pattern: 'Sentence ので、Sentence',
+      flashcardSentence: {
+        jp: '熱が ある ので、学校を 休みます。',
+        romaji: 'Netsu ga aru node, gakkō o yasumimasu.',
+        meaning: {
+          en: "I have a fever, so I'll stay home from school.",
+          vi: 'Tôi bị sốt nên sẽ nghỉ học.'
+        },
+        ruby: [
+          { base: '熱', reading: 'ねつ' },
+          { base: '学', reading: 'がっ' },
+          { base: '校', reading: 'こう' },
+          { base: '休', reading: 'やす' }
+        ]
+      },
       highlights: ['ので'],
       title: { en: 'Reason with ので (softer)', vi: 'Lý do với ので (nhẹ nhàng hơn)' },
       explanation: {
@@ -595,6 +622,15 @@ export const n4Lesson39: Lesson = {
     },
     {
       pattern: 'V-て / i-adj くて / na-adj で / N で',
+      flashcardSentence: {
+        jp: 'ニュースを 聞いて、びっくりしました。',
+        romaji: 'Nyūsu o kiite, bikkuri shimashita.',
+        meaning: {
+          en: 'I was surprised to hear the news.',
+          vi: 'Nghe tin đó tôi đã rất ngạc nhiên.'
+        },
+        ruby: [{ base: '聞', reading: 'き' }]
+      },
       highlights: ['て', 'で'],
       title: { en: 'Emotion and state clauses', vi: 'Mệnh đề cảm xúc và trạng thái' },
       explanation: {
@@ -634,6 +670,24 @@ export const n4Lesson39: Lesson = {
     },
     {
       pattern: '途中で',
+      flashcardSentence: {
+        jp: '会社へ 行く 途中で、事故を 見ました。',
+        romaji: 'Kaisha e iku tochū de, jiko o mimashita.',
+        meaning: {
+          en: 'On my way to work, I saw an accident.',
+          vi: 'Trên đường đi làm, tôi đã thấy một vụ tai nạn.'
+        },
+        ruby: [
+          { base: '会', reading: 'かい' },
+          { base: '社', reading: 'しゃ' },
+          { base: '行', reading: 'い' },
+          { base: '途', reading: 'と' },
+          { base: '中', reading: 'ちゅう' },
+          { base: '事', reading: 'じ' },
+          { base: '故', reading: 'こ' },
+          { base: '見', reading: 'み' }
+        ]
+      },
       patternRuby: [
         { base: '途', reading: 'と' },
         { base: '中', reading: 'ちゅう' }

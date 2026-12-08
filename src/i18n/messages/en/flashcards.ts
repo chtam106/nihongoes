@@ -68,6 +68,9 @@ export const flashcards = {
   reviewGrammarTitle: 'Grammar review',
   reviewIntro:
     'Cards you remember come back less and less often, cards you forget come back tomorrow.',
+  grammarDetails: 'Details',
+  grammarDetailsClose: 'Close',
+  reviewFlipHint: 'Click the card to flip it.',
   reviewHowTo:
     'Tap the card to flip it. Keys: Space flips, 1-2 pick, Z undoes. On a phone, swipe right for Got it, left for Not yet.',
   missesQueued: 'Cards you got wrong come back tomorrow in',

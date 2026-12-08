@@ -358,6 +358,18 @@ export const n5Lesson20: Lesson = {
   grammar: [
     {
       pattern: 'Plain forms (V / Adj / N だ)',
+      flashcardSentence: {
+        jp: 'あした 暇？……うん、暇だよ。',
+        romaji: 'Ashita hima? ...Un, hima da yo.',
+        meaning: {
+          en: "Are you free tomorrow? ...Yeah, I'm free.",
+          vi: 'Mai rảnh không? ...Ừ, rảnh.'
+        },
+        ruby: [
+          { base: '暇', reading: 'ひま' },
+          { base: '暇', reading: 'ひま' }
+        ]
+      },
       highlights: ['plain'],
       title: { en: 'Plain (casual) forms', vi: 'Thể thân mật' },
       explanation: {
@@ -398,6 +410,15 @@ export const n5Lesson20: Lesson = {
     },
     {
       pattern: 'Particle omission',
+      flashcardSentence: {
+        jp: 'お茶 飲む？',
+        romaji: 'Ocha nomu?',
+        meaning: { en: 'Want some tea?', vi: 'Uống trà không?' },
+        ruby: [
+          { base: '茶', reading: 'ちゃ' },
+          { base: '飲', reading: 'の' }
+        ]
+      },
       highlights: ['omit'],
       title: { en: 'Dropping particles', vi: 'Lược trợ từ' },
       explanation: {
@@ -436,6 +457,17 @@ export const n5Lesson20: Lesson = {
     },
     {
       pattern: 'Plain form ＋ けど',
+      flashcardSentence: {
+        jp: 'この 部屋は 狭いけど、明るい。',
+        romaji: 'Kono heya wa semai kedo, akarui.',
+        meaning: { en: 'This room is small, but bright.', vi: 'Phòng này chật nhưng sáng sủa.' },
+        ruby: [
+          { base: '部', reading: 'へ' },
+          { base: '屋', reading: 'や' },
+          { base: '狭', reading: 'せま' },
+          { base: '明', reading: 'あか' }
+        ]
+      },
       highlights: ['けど'],
       title: { en: 'But in casual speech (けど)', vi: 'Nhưng thân mật (けど)' },
       explanation: {

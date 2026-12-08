@@ -712,6 +712,11 @@ export const n5Lesson11: Lesson = {
   grammar: [
     {
       pattern: 'ひとつ … とお / 〜にん / 〜だい / 〜まい / 〜かい',
+      flashcardSentence: {
+        jp: 'みかんを 3つ ください。',
+        romaji: 'Mikan o mittsu kudasai.',
+        meaning: { en: 'Three mandarins, please.', vi: 'Cho tôi 3 quả quýt.' }
+      },
       patternRuby: [
         { base: '一', reading: 'ひと' },
         { base: '人', reading: 'にん' },
@@ -763,6 +768,17 @@ export const n5Lesson11: Lesson = {
     },
     {
       pattern: 'いくつ / 何 + Counter',
+      flashcardSentence: {
+        jp: '子供が 何人 いますか。',
+        romaji: 'Kodomo ga nannin imasu ka.',
+        meaning: { en: 'How many children do you have?', vi: 'Bạn có mấy đứa con?' },
+        ruby: [
+          { base: '子', reading: 'こ' },
+          { base: '供', reading: 'ども' },
+          { base: '何', reading: 'なん' },
+          { base: '人', reading: 'にん' }
+        ]
+      },
       patternRuby: [{ base: '何', reading: 'なん' }],
       highlights: ['いくつ', '何', 'か'],
       title: { en: 'Asking how many', vi: 'Hỏi số lượng' },
@@ -819,6 +835,19 @@ export const n5Lesson11: Lesson = {
     },
     {
       pattern: 'どのくらい / 〜ぐらい / かかります',
+      flashcardSentence: {
+        jp: '家から 駅まで 10分ぐらい かかります。',
+        romaji: 'Ie kara eki made juppun gurai kakarimasu.',
+        meaning: {
+          en: 'It takes about 10 minutes from my house to the station.',
+          vi: 'Từ nhà tôi đến nhà ga mất khoảng 10 phút.'
+        },
+        ruby: [
+          { base: '家', reading: 'いえ' },
+          { base: '駅', reading: 'えき' },
+          { base: '分', reading: 'ぷん' }
+        ]
+      },
       highlights: ['どのくらい', 'ぐらい', 'かかります'],
       title: { en: 'Duration and cost (どのくらい)', vi: 'Thời gian và chi phí (どのくらい)' },
       explanation: {
@@ -891,6 +920,17 @@ export const n5Lesson11: Lesson = {
     },
     {
       pattern: 'Period に Number 回',
+      flashcardSentence: {
+        jp: '1週間に 3回 泳ぎます。',
+        romaji: 'Isshūkan ni sankai oyogimasu.',
+        meaning: { en: 'I swim three times a week.', vi: 'Một tuần tôi đi bơi 3 lần.' },
+        ruby: [
+          { base: '週', reading: 'しゅう' },
+          { base: '間', reading: 'かん' },
+          { base: '回', reading: 'かい' },
+          { base: '泳', reading: 'およ' }
+        ]
+      },
       patternRuby: [{ base: '回', reading: 'かい' }],
       highlights: ['に', '回'],
       title: { en: 'Frequency (に ... 回)', vi: 'Tần suất (に ... 回)' },
@@ -930,6 +970,17 @@ export const n5Lesson11: Lesson = {
     },
     {
       pattern: 'N / Quantity だけ',
+      flashcardSentence: {
+        jp: '休みは 日曜日だけです。',
+        romaji: 'Yasumi wa nichiyōbi dake desu.',
+        meaning: { en: 'My only day off is Sunday.', vi: 'Tôi chỉ được nghỉ ngày Chủ nhật.' },
+        ruby: [
+          { base: '休', reading: 'やす' },
+          { base: '日', reading: 'にち' },
+          { base: '曜', reading: 'よう' },
+          { base: '日', reading: 'び' }
+        ]
+      },
       highlights: ['だけ'],
       title: { en: 'Only (だけ)', vi: 'Chỉ (だけ)' },
       explanation: {

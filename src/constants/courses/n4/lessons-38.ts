@@ -629,6 +629,18 @@ export const n4Lesson38: Lesson = {
   grammar: [
     {
       pattern: 'V-plain の は / が ～',
+      flashcardSentence: {
+        jp: '朝 早く 起きる のは 大変です。',
+        romaji: 'Asa hayaku okiru no wa taihen desu.',
+        meaning: { en: 'Getting up early is hard.', vi: 'Dậy sớm thật là vất vả.' },
+        ruby: [
+          { base: '朝', reading: 'あさ' },
+          { base: '早', reading: 'はや' },
+          { base: '起', reading: 'お' },
+          { base: '大', reading: 'たい' },
+          { base: '変', reading: 'へん' }
+        ]
+      },
       highlights: ['の'],
       title: { en: 'Nominalizing verbs with の', vi: 'Danh từ hóa động từ với の' },
       explanation: {
@@ -673,6 +685,18 @@ export const n4Lesson38: Lesson = {
     },
     {
       pattern: 'V-plain の が 好き / 上手 / 下手',
+      flashcardSentence: {
+        jp: '妹は 絵を 描く のが 上手です。',
+        romaji: 'Imōto wa e o kaku no ga jōzu desu.',
+        meaning: { en: 'My little sister is good at drawing.', vi: 'Em gái tôi vẽ giỏi.' },
+        ruby: [
+          { base: '妹', reading: 'いもうと' },
+          { base: '絵', reading: 'え' },
+          { base: '描', reading: 'か' },
+          { base: '上', reading: 'じょう' },
+          { base: '手', reading: 'ず' }
+        ]
+      },
       patternRuby: [
         { base: '好', reading: 'す' },
         { base: '上', reading: 'うえ' },
@@ -735,6 +759,18 @@ export const n4Lesson38: Lesson = {
     },
     {
       pattern: 'V-plain の に なれます / 忘れます',
+      flashcardSentence: {
+        jp: '宿題を 持って 来る のを 忘れました。',
+        romaji: 'Shukudai o motte kuru no o wasuremashita.',
+        meaning: { en: 'I forgot to bring my homework.', vi: 'Tôi quên mang bài tập đến.' },
+        ruby: [
+          { base: '宿', reading: 'しゅく' },
+          { base: '題', reading: 'だい' },
+          { base: '持', reading: 'も' },
+          { base: '来', reading: 'く' },
+          { base: '忘', reading: 'わす' }
+        ]
+      },
       patternRuby: [{ base: '忘', reading: 'わす' }],
       highlights: ['の', 'に'],
       title: {
@@ -773,6 +809,21 @@ export const n4Lesson38: Lesson = {
     },
     {
       pattern: '～知っていますか',
+      flashcardSentence: {
+        jp: '田中さんが 会社を やめた のを 知って いますか。',
+        romaji: 'Tanaka-san ga kaisha o yameta no o shitte imasu ka.',
+        meaning: {
+          en: 'Did you know that Mr. Tanaka quit his job?',
+          vi: 'Bạn có biết anh Tanaka đã nghỉ việc ở công ty không?'
+        },
+        ruby: [
+          { base: '田', reading: 'た' },
+          { base: '中', reading: 'なか' },
+          { base: '会', reading: 'かい' },
+          { base: '社', reading: 'しゃ' },
+          { base: '知', reading: 'し' }
+        ]
+      },
       patternRuby: [{ base: '知', reading: 'し' }],
       highlights: ['知', 'て', 'い', 'ます', 'か'],
       title: { en: 'Do you know...? (知っていますか)', vi: 'Anh/chị có biết...? (知っていますか)' },
@@ -819,6 +870,21 @@ export const n4Lesson38: Lesson = {
     },
     {
       pattern: 'N / V-plain 時',
+      flashcardSentence: {
+        jp: '子供の 時、よく 川で 泳ぎました。',
+        romaji: 'Kodomo no toki, yoku kawa de oyogimashita.',
+        meaning: {
+          en: 'When I was a child, I often swam in the river.',
+          vi: 'Hồi nhỏ tôi hay bơi ở sông.'
+        },
+        ruby: [
+          { base: '子', reading: 'こ' },
+          { base: '供', reading: 'ども' },
+          { base: '時', reading: 'とき' },
+          { base: '川', reading: 'かわ' },
+          { base: '泳', reading: 'およ' }
+        ]
+      },
       patternRuby: [{ base: '時', reading: 'じ' }],
       highlights: ['時'],
       title: { en: 'When (時)', vi: 'Khi (時)' },
@@ -863,6 +929,21 @@ export const n4Lesson38: Lesson = {
     },
     {
       pattern: '～のに',
+      flashcardSentence: {
+        jp: 'たくさん 勉強した のに、試験に 落ちました。',
+        romaji: 'Takusan benkyō shita noni, shiken ni ochimashita.',
+        meaning: {
+          en: 'I studied a lot, but I failed the exam.',
+          vi: 'Tôi đã học rất nhiều vậy mà vẫn trượt kỳ thi.'
+        },
+        ruby: [
+          { base: '勉', reading: 'べん' },
+          { base: '強', reading: 'きょう' },
+          { base: '試', reading: 'し' },
+          { base: '験', reading: 'けん' },
+          { base: '落', reading: 'お' }
+        ]
+      },
       highlights: ['の', 'に'],
       title: { en: 'Contrast with のに', vi: 'Đối lập với のに' },
       explanation: {

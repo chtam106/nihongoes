@@ -520,6 +520,17 @@ export const n5Lesson1: Lesson = {
   grammar: [
     {
       pattern: 'N1 は N2 です',
+      flashcardSentence: {
+        jp: '田中さんは 先生です。',
+        romaji: 'Tanaka-san wa sensei desu.',
+        meaning: { en: 'Mr. Tanaka is a teacher.', vi: 'Anh Tanaka là giáo viên.' },
+        ruby: [
+          { base: '田', reading: 'た' },
+          { base: '中', reading: 'なか' },
+          { base: '先', reading: 'せん' },
+          { base: '生', reading: 'せい' }
+        ]
+      },
       highlights: ['は', 'です'],
       title: {
         en: 'N1 is N2 (statement with です)',
@@ -557,6 +568,16 @@ export const n5Lesson1: Lesson = {
     },
     {
       pattern: 'N1 は N2 じゃありません',
+      flashcardSentence: {
+        jp: '私は 医者じゃ ありません。',
+        romaji: 'Watashi wa isha ja arimasen.',
+        meaning: { en: 'I am not a doctor.', vi: 'Tôi không phải là bác sĩ.' },
+        ruby: [
+          { base: '私', reading: 'わたし' },
+          { base: '医', reading: 'い' },
+          { base: '者', reading: 'しゃ' }
+        ]
+      },
       highlights: ['は', 'じゃありません'],
       title: { en: 'N1 is not N2 (negative)', vi: 'N1 không phải là N2 (phủ định)' },
       explanation: {
@@ -587,6 +608,15 @@ export const n5Lesson1: Lesson = {
     },
     {
       pattern: 'N1 は N2 ですか',
+      flashcardSentence: {
+        jp: 'マリアさんは 学生ですか。',
+        romaji: 'Maria-san wa gakusei desu ka.',
+        meaning: { en: 'Is Maria a student?', vi: 'Chị Maria có phải là sinh viên không?' },
+        ruby: [
+          { base: '学', reading: 'がく' },
+          { base: '生', reading: 'せい' }
+        ]
+      },
       highlights: ['は', 'です', 'か'],
       title: {
         en: 'Yes/no question with か',
@@ -673,6 +703,17 @@ export const n5Lesson1: Lesson = {
     },
     {
       pattern: 'N も',
+      flashcardSentence: {
+        jp: '私も 会社員です。',
+        romaji: 'Watashi mo kaishain desu.',
+        meaning: { en: 'I am an office worker too.', vi: 'Tôi cũng là nhân viên công ty.' },
+        ruby: [
+          { base: '私', reading: 'わたし' },
+          { base: '会', reading: 'かい' },
+          { base: '社', reading: 'しゃ' },
+          { base: '員', reading: 'いん' }
+        ]
+      },
       highlights: ['も'],
       title: { en: 'も (also, too)', vi: 'も (cũng)' },
       explanation: {
@@ -707,6 +748,20 @@ export const n5Lesson1: Lesson = {
     },
     {
       pattern: 'N1 の N2',
+      flashcardSentence: {
+        jp: 'ミラーさんは さくら銀行の 社員です。',
+        romaji: 'Mirā-san wa Sakura Ginkō no shain desu.',
+        meaning: {
+          en: 'Mr. Miller works for Sakura Bank.',
+          vi: 'Anh Miller là nhân viên của ngân hàng Sakura.'
+        },
+        ruby: [
+          { base: '銀', reading: 'ぎん' },
+          { base: '行', reading: 'こう' },
+          { base: '社', reading: 'しゃ' },
+          { base: '員', reading: 'いん' }
+        ]
+      },
       highlights: ['の'],
       excludeHighlights: ['この', 'その', 'あの', 'どの'],
       title: { en: 'の (affiliation / belonging)', vi: 'の (nơi trực thuộc / thuộc về)' },
@@ -750,6 +805,15 @@ export const n5Lesson1: Lesson = {
     },
     {
       pattern: 'N は だれ ですか',
+      flashcardSentence: {
+        jp: 'あの 学生は だれですか。',
+        romaji: 'Ano gakusei wa dare desu ka.',
+        meaning: { en: 'Who is that student?', vi: 'Sinh viên kia là ai?' },
+        ruby: [
+          { base: '学', reading: 'がく' },
+          { base: '生', reading: 'せい' }
+        ]
+      },
       highlights: ['は', 'だれ', 'どなた', 'です', 'か'],
       excludeHighlights: ['あの方'],
       title: { en: 'Asking who (だれ / どなた)', vi: 'Hỏi "ai" (だれ / どなた)' },
@@ -800,6 +864,17 @@ export const n5Lesson1: Lesson = {
     },
     {
       pattern: 'N は 何歳 ですか',
+      flashcardSentence: {
+        jp: '田中さんは 何歳ですか。',
+        romaji: 'Tanaka-san wa nansai desu ka.',
+        meaning: { en: 'How old is Mr. Tanaka?', vi: 'Anh Tanaka bao nhiêu tuổi?' },
+        ruby: [
+          { base: '田', reading: 'た' },
+          { base: '中', reading: 'なか' },
+          { base: '何', reading: 'なん' },
+          { base: '歳', reading: 'さい' }
+        ]
+      },
       patternRuby: [
         { base: '何', reading: 'なん' },
         { base: '歳', reading: 'さい' }
@@ -862,6 +937,15 @@ export const n5Lesson1: Lesson = {
     },
     {
       pattern: '〜さん',
+      flashcardSentence: {
+        jp: 'こちらは 山田さんです。',
+        romaji: 'Kochira wa Yamada-san desu.',
+        meaning: { en: 'This is Mr. Yamada.', vi: 'Đây là anh Yamada.' },
+        ruby: [
+          { base: '山', reading: 'やま' },
+          { base: '田', reading: 'だ' }
+        ]
+      },
       highlights: ['さん'],
       title: { en: 'Polite name suffix さん', vi: 'Hậu tố lịch sự さん' },
       explanation: {
