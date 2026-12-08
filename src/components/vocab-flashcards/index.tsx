@@ -295,8 +295,8 @@ export function isOwnKeyTarget(target: EventTarget | null, key: string) {
 }
 
 /**
- * One flashcard as shown in a study session: flip on tap, a speaker in the
- * corner, swipe left or right on touch, and a short slide-in for each new card.
+ * One flashcard as shown in a study session: flip on tap, a speaker in the bottom
+ * right corner, swipe left or right on touch, and a short slide-in for each new card.
  */
 export function FlashcardStage({
   card,
@@ -354,35 +354,18 @@ export function FlashcardStage({
           onPointerDown={(event) => event.stopPropagation()}
           sx={{
             position: 'absolute',
-            top: 8,
+            bottom: 8,
             right: 8,
             zIndex: 2,
             display: 'flex',
             // A finger needs about 44px; a mouse is fine with the compact buttons.
             '@media (pointer: coarse)': {
-              top: 4,
+              bottom: 4,
               right: 4,
               '& .MuiIconButton-root': { width: 44, height: 44, fontSize: '1.5rem' }
             }
           }}
         >
-          <SpeakButton text={item.speech ?? item.kana} />
-          {onFrontChange && (
-            <Tooltip title={t('course.vocabIndexFlashcardsSwapSides')}>
-              <IconButton
-                size="small"
-                color={front === 'meaning' ? 'primary' : 'default'}
-                aria-label={t('course.vocabIndexFlashcardsSwapSides')}
-                aria-pressed={front === 'meaning'}
-                onClick={(event) => {
-                  event.stopPropagation();
-                  onFrontChange(front === 'meaning' ? 'ja' : 'meaning');
-                }}
-              >
-                <SwapHorizOutlined fontSize="inherit" />
-              </IconButton>
-            </Tooltip>
-          )}
           <IconButton
             size="small"
             aria-label={t('flashcards.cardMenu')}
@@ -402,6 +385,23 @@ export function FlashcardStage({
           >
             <MoreHorizOutlined fontSize="inherit" />
           </IconButton>
+          {onFrontChange && (
+            <Tooltip title={t('course.vocabIndexFlashcardsSwapSides')}>
+              <IconButton
+                size="small"
+                color={front === 'meaning' ? 'primary' : 'default'}
+                aria-label={t('course.vocabIndexFlashcardsSwapSides')}
+                aria-pressed={front === 'meaning'}
+                onClick={(event) => {
+                  event.stopPropagation();
+                  onFrontChange(front === 'meaning' ? 'ja' : 'meaning');
+                }}
+              >
+                <SwapHorizOutlined fontSize="inherit" />
+              </IconButton>
+            </Tooltip>
+          )}
+          <SpeakButton text={item.speech ?? item.kana} />
         </Box>
       </Box>
     </SaveableCard>
