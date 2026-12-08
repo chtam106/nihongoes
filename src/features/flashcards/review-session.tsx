@@ -12,7 +12,7 @@ import { KeyboardShortcutList } from '@/components/keyboard-shortcut-list';
 import { IconBadge } from '@/components/icon-badge';
 import { FlashcardStage, isOwnKeyTarget, type VocabFlashcard } from '@/components/vocab-flashcards';
 import {
-  cardIdsDueOn,
+  missedCardIdsDueOn,
   dayNumber,
   nextInterval,
   nextReview,
@@ -248,7 +248,7 @@ export function ReviewSession({
     const reviewed = session.history.length;
     const today = dayNumber();
     const upcoming = nextReview(store, today, include);
-    const tomorrowIds = cardIdsDueOn(store, today + 1).filter(include);
+    const tomorrowIds = missedCardIdsDueOn(store, today + 1).filter(include);
 
     const nextLine = upcoming && (
       <Typography variant="body1" color="text.secondary">
