@@ -381,6 +381,22 @@ export function FlashcardStage({
             }
           }}
         >
+          {onFrontChange && (
+            <Tooltip title={t('course.vocabIndexFlashcardsSwapSides')}>
+              <IconButton
+                size="small"
+                color={front === 'meaning' ? 'primary' : 'default'}
+                aria-label={t('course.vocabIndexFlashcardsSwapSides')}
+                aria-pressed={front === 'meaning'}
+                onClick={(event) => {
+                  event.stopPropagation();
+                  onFrontChange(front === 'meaning' ? 'ja' : 'meaning');
+                }}
+              >
+                <SwapHorizOutlined fontSize="inherit" />
+              </IconButton>
+            </Tooltip>
+          )}
           <IconButton
             size="small"
             aria-label={t('flashcards.cardMenu')}
@@ -400,22 +416,6 @@ export function FlashcardStage({
           >
             <MoreHorizOutlined fontSize="inherit" />
           </IconButton>
-          {onFrontChange && (
-            <Tooltip title={t('course.vocabIndexFlashcardsSwapSides')}>
-              <IconButton
-                size="small"
-                color={front === 'meaning' ? 'primary' : 'default'}
-                aria-label={t('course.vocabIndexFlashcardsSwapSides')}
-                aria-pressed={front === 'meaning'}
-                onClick={(event) => {
-                  event.stopPropagation();
-                  onFrontChange(front === 'meaning' ? 'ja' : 'meaning');
-                }}
-              >
-                <SwapHorizOutlined fontSize="inherit" />
-              </IconButton>
-            </Tooltip>
-          )}
           <SpeakButton text={speech} />
         </Box>
       </Box>
