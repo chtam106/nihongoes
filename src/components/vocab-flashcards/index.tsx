@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState, type KeyboardEvent } from 'react';
+import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
 import SwapHorizOutlined from '@mui/icons-material/SwapHorizOutlined';
 import { Box, Button, IconButton, Paper, Stack, Tooltip, Typography } from '@mui/material';
@@ -22,6 +22,7 @@ import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { formatGrammarPatternDisplay } from '@/utils/grammar-highlight.ts';
 import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
+import { speakJapanese } from '@/utils/speech.ts';
 import { useSwipe } from '@/utils/use-swipe.ts';
 import type { FlashcardFront } from '@/types/course.ts';
 
@@ -313,6 +314,20 @@ export function FlashcardStage({
   const { t } = useTranslation();
   const swipe = useSwipe({ onSwipeLeft, onSwipeRight });
   const item = cardItem(card);
+  const speech = item.speech ?? item.kana;
+  const showing = `${position}:${card.id}`;
+  // The card this stage last read aloud on its own.
+  const spokenRef = useRef<string | null>(null);
+
+  // Meaning on the front: the first flip to the Japanese face of each card reads it out once.
+  useEffect(() => {
+    if (!flipped || front !== 'meaning' || spokenRef.current === showing) {
+      return;
+    }
+
+    spokenRef.current = showing;
+    speakJapanese(speech);
+  }, [flipped, front, showing, speech]);
 
   return (
     <SaveableCard
@@ -401,7 +416,7 @@ export function FlashcardStage({
               </IconButton>
             </Tooltip>
           )}
-          <SpeakButton text={item.speech ?? item.kana} />
+          <SpeakButton text={speech} />
         </Box>
       </Box>
     </SaveableCard>

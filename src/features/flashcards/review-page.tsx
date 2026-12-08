@@ -1,14 +1,11 @@
 'use client';
 
 import { useState, useSyncExternalStore } from 'react';
-import ArrowBackOutlined from '@mui/icons-material/ArrowBackOutlined';
 import PlaylistAddOutlined from '@mui/icons-material/PlaylistAddOutlined';
 import { Button, Stack, Typography } from '@mui/material';
 import { Heading } from '@/components/heading';
 import { HintText } from '@/components/hint-text';
-import { LocaleLink as RouterLink } from '@/components/locale-link';
 import { PageContainer } from '@/components/page-container';
-import { FLASHCARDS_PATH } from '@/constants/courses/levels.ts';
 import { studyFlashcards, type ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
 import {
   FLASHCARD_COLLECTIONS_FRONT_KEY,
@@ -106,7 +103,7 @@ function DailyReview({ kind }: DailyReviewProps) {
   const ready = useClientReady();
   const { collections } = useFlashcardCollections();
   const { resolveCards } = useFlashcardDefaults();
-  const { store } = useFlashcardReviews();
+  const { store, reviewNow } = useFlashcardReviews();
   const [front, setFront] = usePersistentState<FlashcardFront>(
     FLASHCARD_COLLECTIONS_FRONT_KEY,
     'ja',
@@ -118,16 +115,6 @@ function DailyReview({ kind }: DailyReviewProps) {
   const started = Object.keys(store.cards).some((id) => reviewKindOf(id) === kind);
   const dueIds = dueCardIds(store, dayNumber()).filter((id) => reviewKindOf(id) === kind);
   const cards = dueReviewCards(dueIds, collections, resolveCards);
-  const backLink = (
-    <Button
-      component={RouterLink}
-      to={FLASHCARDS_PATH}
-      startIcon={<ArrowBackOutlined />}
-      sx={{ textTransform: 'none' }}
-    >
-      {t('flashcards.reviewBackToFlashcards')}
-    </Button>
-  );
 
   return (
     <PageContainer bottomGutter>
@@ -160,8 +147,13 @@ function DailyReview({ kind }: DailyReviewProps) {
             cards={cards}
             locale={locale}
             front={front}
-            doneActions={backLink}
             onFrontChange={setFront}
+            include={(id) => reviewKindOf(id) === kind}
+            onReviewTomorrow={(ids) => {
+              // Due today now, so the new round picks them up.
+              reviewNow(ids);
+              setRound((value) => value + 1);
+            }}
           />
         )}
         <ReviewImportDialog
