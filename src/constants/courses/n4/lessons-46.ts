@@ -440,6 +440,16 @@ export const n4Lesson46: Lesson = {
   grammar: [
     {
       pattern: 'V-る/ている/た ところです',
+      flashcardSentence: {
+        jp: '今 ご飯を 食べて いる ところです。',
+        romaji: 'Ima gohan o tabete iru tokoro desu.',
+        meaning: { en: "I'm in the middle of eating right now.", vi: 'Bây giờ tôi đang ăn cơm.' },
+        ruby: [
+          { base: '今', reading: 'いま' },
+          { base: '飯', reading: 'はん' },
+          { base: '食', reading: 'た' }
+        ]
+      },
       highlights: ['ところ'],
       title: {
         en: 'About to / in progress / just done (V ところです)',
@@ -501,6 +511,16 @@ export const n4Lesson46: Lesson = {
     },
     {
       pattern: 'V-た ばかり',
+      flashcardSentence: {
+        jp: '日本に 来た ばかりです。',
+        romaji: 'Nihon ni kita bakari desu.',
+        meaning: { en: "I've only just come to Japan.", vi: 'Tôi vừa mới đến Nhật.' },
+        ruby: [
+          { base: '日', reading: 'に' },
+          { base: '本', reading: 'ほん' },
+          { base: '来', reading: 'き' }
+        ]
+      },
       highlights: ['ばかり'],
       title: { en: 'Just did (V-た ばかり)', vi: 'Vừa mới làm (V-た ばかり)' },
       explanation: {
@@ -570,6 +590,20 @@ export const n4Lesson46: Lesson = {
     },
     {
       pattern: 'N / Adj / V 普通形 はずです',
+      flashcardSentence: {
+        jp: '田中さんは もう 家に 着いた はずです。',
+        romaji: 'Tanaka-san wa mō ie ni tsuita hazu desu.',
+        meaning: {
+          en: 'Mr. Tanaka should be home by now.',
+          vi: 'Chắc chắn anh Tanaka đã về đến nhà rồi.'
+        },
+        ruby: [
+          { base: '田', reading: 'た' },
+          { base: '中', reading: 'なか' },
+          { base: '家', reading: 'いえ' },
+          { base: '着', reading: 'つ' }
+        ]
+      },
       patternRuby: [
         { base: '普', reading: 'ふ' },
         { base: '通', reading: 'つう' },

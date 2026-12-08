@@ -615,6 +615,15 @@ export const n5Lesson8: Lesson = {
   grammar: [
     {
       pattern: 'N は い-adj / な-adj です',
+      flashcardSentence: {
+        jp: 'この 町は 静かです。',
+        romaji: 'Kono machi wa shizuka desu.',
+        meaning: { en: 'This town is quiet.', vi: 'Thị trấn này yên tĩnh.' },
+        ruby: [
+          { base: '町', reading: 'まち' },
+          { base: '静', reading: 'しず' }
+        ]
+      },
       highlights: ['は', 'です', 'か', 'じゃ', 'ありません', 'くない'],
       title: { en: 'Adjectives as predicates', vi: 'Tính từ làm vị ngữ' },
       explanation: {
@@ -705,6 +714,17 @@ export const n5Lesson8: Lesson = {
     },
     {
       pattern: 'い-adj N / な-adj[な] N',
+      flashcardSentence: {
+        jp: '京都は 古い 町です。',
+        romaji: 'Kyōto wa furui machi desu.',
+        meaning: { en: 'Kyoto is an old city.', vi: 'Kyoto là một thành phố cổ.' },
+        ruby: [
+          { base: '京', reading: 'きょう' },
+          { base: '都', reading: 'と' },
+          { base: '古', reading: 'ふる' },
+          { base: '町', reading: 'まち' }
+        ]
+      },
       highlights: ['な'],
       title: { en: 'Adjectives before nouns', vi: 'Tính từ đứng trước danh từ' },
       explanation: {
@@ -753,6 +773,17 @@ export const n5Lesson8: Lesson = {
     },
     {
       pattern: 'A が、 B',
+      flashcardSentence: {
+        jp: 'この 部屋は 広いですが、暗いです。',
+        romaji: 'Kono heya wa hiroi desu ga, kurai desu.',
+        meaning: { en: 'This room is spacious, but dark.', vi: 'Phòng này rộng nhưng tối.' },
+        ruby: [
+          { base: '部', reading: 'へ' },
+          { base: '屋', reading: 'や' },
+          { base: '広', reading: 'ひろ' },
+          { base: '暗', reading: 'くら' }
+        ]
+      },
       highlights: ['が'],
       title: { en: 'Contrast with が', vi: 'Tương phản với が' },
       explanation: {
@@ -793,6 +824,15 @@ export const n5Lesson8: Lesson = {
     },
     {
       pattern: 'とても / あまり',
+      flashcardSentence: {
+        jp: 'この 本は あまり おもしろくないです。',
+        romaji: 'Kono hon wa amari omoshirokunai desu.',
+        meaning: {
+          en: 'This book is not very interesting.',
+          vi: 'Cuốn sách này không thú vị lắm.'
+        },
+        ruby: [{ base: '本', reading: 'ほん' }]
+      },
       highlights: ['とても', 'あまり'],
       title: { en: 'Degree: とても and あまり', vi: 'Mức độ: とても và あまり' },
       explanation: {
@@ -854,6 +894,16 @@ export const n5Lesson8: Lesson = {
     },
     {
       pattern: 'N は どう ですか',
+      flashcardSentence: {
+        jp: '新しい 仕事は どうですか。',
+        romaji: 'Atarashii shigoto wa dō desu ka.',
+        meaning: { en: 'How is your new job?', vi: 'Công việc mới thế nào?' },
+        ruby: [
+          { base: '新', reading: 'あたら' },
+          { base: '仕', reading: 'し' },
+          { base: '事', reading: 'ごと' }
+        ]
+      },
       highlights: ['どう', 'です', 'か'],
       title: { en: 'Asking how something is (どう)', vi: 'Hỏi thế nào (どう)' },
       explanation: {
@@ -920,6 +970,16 @@ export const n5Lesson8: Lesson = {
     },
     {
       pattern: 'N1 は どんな N2 ですか',
+      flashcardSentence: {
+        jp: '東京は どんな 町ですか。',
+        romaji: 'Tōkyō wa donna machi desu ka.',
+        meaning: { en: 'What kind of city is Tokyo?', vi: 'Tokyo là thành phố như thế nào?' },
+        ruby: [
+          { base: '東', reading: 'とう' },
+          { base: '京', reading: 'きょう' },
+          { base: '町', reading: 'まち' }
+        ]
+      },
       highlights: ['どんな', 'は', 'です', 'か'],
       title: { en: 'What kind of (どんな)', vi: 'Như thế nào (どんな)' },
       explanation: {

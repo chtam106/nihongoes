@@ -380,6 +380,21 @@ export const n4Lesson48: Lesson = {
   grammar: [
     {
       pattern: 'V-させる',
+      flashcardSentence: {
+        jp: '母は 弟に 野菜を 食べさせました。',
+        romaji: 'Haha wa otōto ni yasai o tabesasemashita.',
+        meaning: {
+          en: 'My mother made my younger brother eat vegetables.',
+          vi: 'Mẹ bắt em trai tôi ăn rau.'
+        },
+        ruby: [
+          { base: '母', reading: 'はは' },
+          { base: '弟', reading: 'おとうと' },
+          { base: '野', reading: 'や' },
+          { base: '菜', reading: 'さい' },
+          { base: '食', reading: 'た' }
+        ]
+      },
       highlights: ['させ'],
       title: { en: 'Causative form (V-させる)', vi: 'Thể sai khiến (V-させる)' },
       explanation: {
@@ -423,6 +438,21 @@ export const n4Lesson48: Lesson = {
     },
     {
       pattern: 'N を / N に (causee)',
+      flashcardSentence: {
+        jp: '先生は 学生を 立たせました。',
+        romaji: 'Sensei wa gakusei o tatasemashita.',
+        meaning: {
+          en: 'The teacher made the students stand up.',
+          vi: 'Thầy giáo bắt học sinh đứng dậy.'
+        },
+        ruby: [
+          { base: '先', reading: 'せん' },
+          { base: '生', reading: 'せい' },
+          { base: '学', reading: 'がく' },
+          { base: '生', reading: 'せい' },
+          { base: '立', reading: 'た' }
+        ]
+      },
       highlights: ['を', 'に'],
       title: {
         en: 'Causee particles (を / に)',
@@ -504,6 +534,18 @@ export const n4Lesson48: Lesson = {
     },
     {
       pattern: 'V-させて いただけませんか',
+      flashcardSentence: {
+        jp: '少し 休ませて いただけませんか。',
+        romaji: 'Sukoshi yasumasete itadakemasen ka.',
+        meaning: {
+          en: 'Could you let me rest a little?',
+          vi: 'Cho phép tôi nghỉ một chút được không ạ?'
+        },
+        ruby: [
+          { base: '少', reading: 'すこ' },
+          { base: '休', reading: 'やす' }
+        ]
+      },
       highlights: ['させ', 'いただけ', 'ません', 'か'],
       title: {
         en: 'May I ~? (V-させて いただけませんか)',

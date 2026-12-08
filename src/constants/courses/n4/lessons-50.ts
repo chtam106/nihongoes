@@ -469,6 +469,16 @@ export const n4Lesson50: Lesson = {
   grammar: [
     {
       pattern: 'お/ご 〜 します (kenjougo I)',
+      flashcardSentence: {
+        jp: '荷物を お持ち します。',
+        romaji: 'Nimotsu o omochi shimasu.',
+        meaning: { en: 'Let me carry your bags.', vi: 'Để tôi mang hành lý giúp ạ.' },
+        ruby: [
+          { base: '荷', reading: 'に' },
+          { base: '物', reading: 'もつ' },
+          { base: '持', reading: 'も' }
+        ]
+      },
       highlights: ['お', 'ご', 'し'],
       title: { en: 'Humble verbs (お/ご 〜 します)', vi: 'Khiêm nhường ngữ I (お/ご 〜 します)' },
       explanation: {
@@ -533,6 +543,22 @@ export const n4Lesson50: Lesson = {
     },
     {
       pattern: 'Special humble verbs',
+      flashcardSentence: {
+        jp: '先生の 写真を 拝見しました。',
+        romaji: 'Sensei no shashin o haiken shimashita.',
+        meaning: {
+          en: "I had the honor of seeing the teacher's photos.",
+          vi: 'Tôi đã được xem ảnh của thầy.'
+        },
+        ruby: [
+          { base: '先', reading: 'せん' },
+          { base: '生', reading: 'せい' },
+          { base: '写', reading: 'しゃ' },
+          { base: '真', reading: 'しん' },
+          { base: '拝', reading: 'はい' },
+          { base: '見', reading: 'けん' }
+        ]
+      },
       highlights: ['目', 'かか', '伺', '拝', '存'],
       title: { en: 'Special humble verbs', vi: 'Động từ khiêm nhường đặc biệt' },
       explanation: {
@@ -581,6 +607,17 @@ export const n4Lesson50: Lesson = {
     },
     {
       pattern: 'Kenjougo II (参る, 申す, いたす, おります)',
+      flashcardSentence: {
+        jp: '私は 東京に 住んで おります。',
+        romaji: 'Watashi wa Tōkyō ni sunde orimasu.',
+        meaning: { en: 'I live in Tokyo.', vi: 'Tôi sống ở Tokyo ạ.' },
+        ruby: [
+          { base: '私', reading: 'わたし' },
+          { base: '東', reading: 'とう' },
+          { base: '京', reading: 'きょう' },
+          { base: '住', reading: 'す' }
+        ]
+      },
       patternRuby: [
         { base: '参', reading: 'まい' },
         { base: '申', reading: 'もう' }

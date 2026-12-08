@@ -324,6 +324,15 @@ export const n5Lesson22: Lesson = {
   grammar: [
     {
       pattern: 'Plain form ＋ N',
+      flashcardSentence: {
+        jp: 'これは 母が 作った ケーキです。',
+        romaji: 'Kore wa haha ga tsukutta kēki desu.',
+        meaning: { en: 'This is a cake my mother made.', vi: 'Đây là chiếc bánh mẹ tôi làm.' },
+        ruby: [
+          { base: '母', reading: 'はは' },
+          { base: '作', reading: 'つく' }
+        ]
+      },
       highlights: [],
       title: { en: 'Modifying nouns (普通形＋N)', vi: 'Bổ nghĩa danh từ (普通形＋N)' },
       explanation: {
@@ -378,6 +387,20 @@ export const n5Lesson22: Lesson = {
     },
     {
       pattern: 'Relative clause (plain form ＋ N)',
+      flashcardSentence: {
+        jp: '駅の 前に ある 店で 買いました。',
+        romaji: 'Eki no mae ni aru mise de kaimashita.',
+        meaning: {
+          en: 'I bought it at the shop in front of the station.',
+          vi: 'Tôi đã mua nó ở cửa hàng trước nhà ga.'
+        },
+        ruby: [
+          { base: '駅', reading: 'えき' },
+          { base: '前', reading: 'まえ' },
+          { base: '店', reading: 'みせ' },
+          { base: '買', reading: 'か' }
+        ]
+      },
       highlights: [],
       title: { en: 'Relative clauses', vi: 'Mệnh đề quan hệ' },
       explanation: {
@@ -433,6 +456,20 @@ export const n5Lesson22: Lesson = {
     },
     {
       pattern: 'V (dictionary form) ＋ 時間／約束／用事',
+      flashcardSentence: {
+        jp: '朝ごはんを 食べる 時間が ありません。',
+        romaji: 'Asagohan o taberu jikan ga arimasen.',
+        meaning: {
+          en: "I don't have time to eat breakfast.",
+          vi: 'Tôi không có thời gian ăn sáng.'
+        },
+        ruby: [
+          { base: '朝', reading: 'あさ' },
+          { base: '食', reading: 'た' },
+          { base: '時', reading: 'じ' },
+          { base: '間', reading: 'かん' }
+        ]
+      },
       patternRuby: [
         { base: '時', reading: 'じ' },
         { base: '間', reading: 'かん' },
@@ -521,6 +558,16 @@ export const n5Lesson22: Lesson = {
     },
     {
       pattern: 'N を 着ます／はきます／かぶります／かけます',
+      flashcardSentence: {
+        jp: '寒い 日は コートを 着ます。',
+        romaji: 'Samui hi wa kōto o kimasu.',
+        meaning: { en: 'On cold days I wear a coat.', vi: 'Những ngày lạnh tôi mặc áo khoác.' },
+        ruby: [
+          { base: '寒', reading: 'さむ' },
+          { base: '日', reading: 'ひ' },
+          { base: '着', reading: 'き' }
+        ]
+      },
       patternRuby: [{ base: '着', reading: 'き' }],
       highlights: ['を', '着ます', 'はきます', 'かぶります', 'かけます'],
       title: {

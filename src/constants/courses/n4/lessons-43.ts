@@ -367,6 +367,11 @@ export const n4Lesson43: Lesson = {
   grammar: [
     {
       pattern: 'V-ます そうです / Adj そうです',
+      flashcardSentence: {
+        jp: 'この ケーキは おいしそうです。',
+        romaji: 'Kono kēki wa oishisō desu.',
+        meaning: { en: 'This cake looks delicious.', vi: 'Cái bánh này trông ngon quá.' }
+      },
       highlights: ['そう'],
       title: { en: 'Looks like (そうです)', vi: 'Có vẻ (~そうです)' },
       explanation: {
@@ -421,6 +426,20 @@ export const n4Lesson43: Lesson = {
     },
     {
       pattern: 'V-te 来ます',
+      flashcardSentence: {
+        jp: 'ちょっと 飲み物を 買って 来ます。',
+        romaji: 'Chotto nomimono o katte kimasu.',
+        meaning: {
+          en: "I'll just go and buy some drinks.",
+          vi: 'Tôi đi mua đồ uống một chút rồi quay lại.'
+        },
+        ruby: [
+          { base: '飲', reading: 'の' },
+          { base: '物', reading: 'もの' },
+          { base: '買', reading: 'か' },
+          { base: '来', reading: 'き' }
+        ]
+      },
       patternRuby: [{ base: '来', reading: 'き' }],
       highlights: ['来'],
       title: { en: 'Go and come back (V-te 来ます)', vi: 'Đi làm rồi về (V-te 来ます)' },
@@ -494,6 +513,15 @@ export const n4Lesson43: Lesson = {
     },
     {
       pattern: 'V-te くれませんか',
+      flashcardSentence: {
+        jp: '窓を 閉めて くれませんか。',
+        romaji: 'Mado o shimete kuremasen ka.',
+        meaning: { en: 'Could you close the window?', vi: 'Bạn đóng cửa sổ giúp tôi được không?' },
+        ruby: [
+          { base: '窓', reading: 'まど' },
+          { base: '閉', reading: 'し' }
+        ]
+      },
       highlights: ['くれ', 'ません', 'か'],
       title: {
         en: 'Could you ~ for me? (V-te くれませんか)',

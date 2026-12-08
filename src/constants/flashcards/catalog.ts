@@ -7,8 +7,14 @@ import {
   type FlashcardCard,
   type FlashcardCardType
 } from '@/constants/flashcards/collections.ts';
-import { dayNumber } from '@/constants/flashcards/srs.ts';
-import type { Bilingual, CourseLevel, GrammarExample, Lesson, VocabItem } from '@/types/course.ts';
+import type {
+  Bilingual,
+  CourseLevel,
+  GrammarExample,
+  GrammarPoint,
+  Lesson,
+  VocabItem
+} from '@/types/course.ts';
 import type { Locale } from '@/types/i18n.ts';
 
 export type FlashcardEntry = {
@@ -32,10 +38,9 @@ function lessonFlashcards(lesson: Lesson): FlashcardEntry[] {
   }));
 }
 
-/** What a grammar card shows: one of its example sentences, and the pattern. */
+/** A grammar card's point: its pattern goes under the sentence and opens the point. */
 export type GrammarFlashcardData = {
-  pattern: string;
-  examples: GrammarExample[];
+  point: GrammarPoint;
 };
 
 export type GrammarFlashcardEntry = {
@@ -55,17 +60,12 @@ function sentenceItem(example: GrammarExample): FlashcardItem {
   };
 }
 
-/**
- * One card per grammar point that has example sentences. Lines of a
- * mini-dialogue lean on the line before them, so they are left out unless the
- * point has nothing else.
- */
+/** One card per grammar point that has a card sentence; it always shows that sentence. */
 function lessonGrammarFlashcards(lesson: Lesson): GrammarFlashcardEntry[] {
   return lesson.grammar.flatMap((point, index) => {
-    const standalone = point.examples.filter((example) => !example.dialogueGroup);
-    const examples = standalone.length > 0 ? standalone : point.examples;
+    const example = point.flashcardSentence;
 
-    if (examples.length === 0) {
+    if (!example) {
       return [];
     }
 
@@ -74,8 +74,8 @@ function lessonGrammarFlashcards(lesson: Lesson): GrammarFlashcardEntry[] {
         id: grammarCardId(lesson.number, index),
         type: 'grammar' as const,
         lessonNumber: lesson.number,
-        item: sentenceItem(examples[0]),
-        grammar: { pattern: point.pattern, examples }
+        item: sentenceItem(example),
+        grammar: { point }
       }
     ];
   });
@@ -93,31 +93,6 @@ function grammarCardMap() {
   }
 
   return grammarCatalog;
-}
-
-function idHash(id: string) {
-  let hash = 0;
-
-  for (let index = 0; index < id.length; index += 1) {
-    hash = (Math.imul(hash, 31) + id.charCodeAt(index)) >>> 0;
-  }
-
-  return hash;
-}
-
-/**
- * The example sentence a grammar card shows: a different one each day, so the
- * learner recalls the pattern rather than one memorised sentence. Cards do not
- * all start on the same example.
- */
-export function grammarExampleFor(
-  id: string,
-  grammar: GrammarFlashcardData,
-  day: number = dayNumber()
-): FlashcardItem {
-  const example = grammar.examples[(day + idHash(id)) % grammar.examples.length];
-
-  return sentenceItem(example);
 }
 
 let catalog: FlashcardEntry[] | null = null;
@@ -242,7 +217,7 @@ export type ResolvableFlashcard = {
   id: string;
   type: FlashcardCardType;
   item: FlashcardItem;
-  /** Set on a grammar card: the face picks one of these examples. */
+  /** Set on a grammar card. */
   grammar?: GrammarFlashcardData;
 };
 

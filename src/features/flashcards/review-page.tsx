@@ -123,7 +123,13 @@ function DailyReview({ kind }: DailyReviewProps) {
         <Stack spacing={0.5}>
           <HintText>{t('flashcards.reviewIntro')}</HintText>
           {/* From lg the side panel lists the shortcuts. */}
-          <HintText sx={{ display: { lg: 'none' } }}>{t('flashcards.reviewHowTo')}</HintText>
+          <HintText sx={{ display: { xs: 'flex', lg: 'none' } }}>
+            {t('flashcards.reviewHowTo')}
+          </HintText>
+          {/* From lg the shortcuts sit in the side panel; the flip tip stays. */}
+          <HintText sx={{ display: { xs: 'none', lg: 'flex' } }}>
+            {t('flashcards.reviewFlipHint')}
+          </HintText>
         </Stack>
         {ready && (
           <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>

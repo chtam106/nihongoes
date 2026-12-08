@@ -1,10 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { getAllCourseLessons } from '@/constants/courses/index.ts';
-import {
-  createFlashcardResolver,
-  flashcardRefsForLesson,
-  grammarExampleFor
-} from '@/constants/flashcards/catalog.ts';
+import { createFlashcardResolver, flashcardRefsForLesson } from '@/constants/flashcards/catalog.ts';
 import { flashcardCard, grammarCardId } from '@/constants/flashcards/collections.ts';
 
 const firstLesson = getAllCourseLessons()[0]!.lesson;
@@ -25,25 +21,22 @@ describe('grammar flashcards', () => {
     expect(flashcardCard('grammar:x:0')).toBeNull();
   });
 
-  it('resolves a grammar card with its pattern and examples', () => {
+  it('resolves a grammar card with its pattern and fixed sentence', () => {
     const [card] = createFlashcardResolver([])([grammarCardId(firstLesson.number, 0)]);
 
     expect(card?.type).toBe('grammar');
-    expect(card?.grammar?.pattern).toBe(firstLesson.grammar[0]!.pattern);
-    expect(card?.grammar?.examples.length).toBeGreaterThan(0);
+    expect(card?.grammar?.point.pattern).toBe(firstLesson.grammar[0]!.pattern);
+    const point = firstLesson.grammar[0]!;
+    expect(card?.item.kana).toBe(point.flashcardSentence!.jp);
   });
 
-  it('shows a different example sentence on the next day', () => {
-    const point = firstLesson.grammar.findIndex(
-      (item) => item.examples.filter((example) => !example.dialogueGroup).length > 1
+  it('gives every grammar point with examples its own card sentence', () => {
+    const missing = getAllCourseLessons().flatMap(({ lesson }) =>
+      lesson.grammar
+        .filter((point) => point.examples.length > 0 && !point.flashcardSentence)
+        .map((point) => `L${lesson.number} ${point.pattern}`)
     );
-    const id = grammarCardId(firstLesson.number, point);
-    const [card] = createFlashcardResolver([])([id]);
-    const grammar = card!.grammar!;
 
-    expect(grammarExampleFor(id, grammar, 100).kana).not.toBe(
-      grammarExampleFor(id, grammar, 101).kana
-    );
-    expect(grammarExampleFor(id, grammar, 100)).toEqual(grammarExampleFor(id, grammar, 100));
+    expect(missing).toEqual([]);
   });
 });

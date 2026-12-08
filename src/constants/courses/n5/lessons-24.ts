@@ -319,6 +319,17 @@ export const n5Lesson24: Lesson = {
   grammar: [
     {
       pattern: 'N1 に N2 を くれます',
+      flashcardSentence: {
+        jp: '友達が 私に 本を くれました。',
+        romaji: 'Tomodachi ga watashi ni hon o kuremashita.',
+        meaning: { en: 'My friend gave me a book.', vi: 'Bạn tôi đã cho tôi một cuốn sách.' },
+        ruby: [
+          { base: '友', reading: 'とも' },
+          { base: '達', reading: 'だち' },
+          { base: '私', reading: 'わたし' },
+          { base: '本', reading: 'ほん' }
+        ]
+      },
       highlights: ['に', 'を', 'くれます'],
       title: {
         en: 'Someone gives me (N に N を くれます)',
@@ -367,6 +378,20 @@ export const n5Lesson24: Lesson = {
     },
     {
       pattern: 'V-て あげます',
+      flashcardSentence: {
+        jp: '私は 妹に 本を 読んで あげました。',
+        romaji: 'Watashi wa imōto ni hon o yonde agemashita.',
+        meaning: {
+          en: 'I read a book to my little sister.',
+          vi: 'Tôi đã đọc sách cho em gái nghe.'
+        },
+        ruby: [
+          { base: '私', reading: 'わたし' },
+          { base: '妹', reading: 'いもうと' },
+          { base: '本', reading: 'ほん' },
+          { base: '読', reading: 'よ' }
+        ]
+      },
       highlights: ['て', 'あげます'],
       title: {
         en: 'Doing a favor for someone (V-て あげます)',
@@ -418,6 +443,20 @@ export const n5Lesson24: Lesson = {
     },
     {
       pattern: 'V-て もらいます',
+      flashcardSentence: {
+        jp: '私は 友達に 引っ越しを 手伝って もらいました。',
+        romaji: 'Watashi wa tomodachi ni hikkoshi o tetsudatte moraimashita.',
+        meaning: { en: 'My friend helped me move house.', vi: 'Tôi đã được bạn giúp chuyển nhà.' },
+        ruby: [
+          { base: '私', reading: 'わたし' },
+          { base: '友', reading: 'とも' },
+          { base: '達', reading: 'だち' },
+          { base: '引', reading: 'ひ' },
+          { base: '越', reading: 'こ' },
+          { base: '手', reading: 'て' },
+          { base: '伝', reading: 'つだ' }
+        ]
+      },
       highlights: ['て', 'もらいます'],
       title: { en: 'Receiving a favor (V-て もらいます)', vi: 'Nhận ơn (V-て もらいます)' },
       explanation: {
@@ -471,6 +510,16 @@ export const n5Lesson24: Lesson = {
     },
     {
       pattern: 'V-て くれます',
+      flashcardSentence: {
+        jp: '母が 駅まで 送って くれました。',
+        romaji: 'Haha ga eki made okutte kuremashita.',
+        meaning: { en: 'My mother took me to the station.', vi: 'Mẹ đã đưa tôi ra ga.' },
+        ruby: [
+          { base: '母', reading: 'はは' },
+          { base: '駅', reading: 'えき' },
+          { base: '送', reading: 'おく' }
+        ]
+      },
       highlights: ['て', 'くれます'],
       title: {
         en: 'Someone does a favor for me (V-て くれます)',
@@ -521,6 +570,25 @@ export const n5Lesson24: Lesson = {
     },
     {
       pattern: 'N が ... (new subject)',
+      flashcardSentence: {
+        jp: '私が 料理を 作りますから、田中さんは 飲み物を 買って ください。',
+        romaji: 'Watashi ga ryōri o tsukurimasu kara, Tanaka-san wa nomimono o katte kudasai.',
+        meaning: {
+          en: "I'll do the cooking, so please buy the drinks, Mr. Tanaka.",
+          vi: 'Tôi sẽ nấu ăn, còn anh Tanaka mua đồ uống nhé.'
+        },
+        ruby: [
+          { base: '私', reading: 'わたし' },
+          { base: '料', reading: 'りょう' },
+          { base: '理', reading: 'り' },
+          { base: '作', reading: 'つく' },
+          { base: '田', reading: 'た' },
+          { base: '中', reading: 'なか' },
+          { base: '飲', reading: 'の' },
+          { base: '物', reading: 'もの' },
+          { base: '買', reading: 'か' }
+        ]
+      },
       highlights: ['が'],
       title: { en: 'New subject with が', vi: 'Chủ ngữ mới với が' },
       explanation: {

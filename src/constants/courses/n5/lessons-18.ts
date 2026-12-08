@@ -542,6 +542,18 @@ export const n5Lesson18: Lesson = {
   grammar: [
     {
       pattern: 'V (dictionary form)',
+      flashcardSentence: {
+        jp: '毎晩 日記を 書く。',
+        romaji: 'Maiban nikki o kaku.',
+        meaning: { en: 'I write in my diary every night.', vi: 'Tối nào tôi cũng viết nhật ký.' },
+        ruby: [
+          { base: '毎', reading: 'まい' },
+          { base: '晩', reading: 'ばん' },
+          { base: '日', reading: 'にっ' },
+          { base: '記', reading: 'き' },
+          { base: '書', reading: 'か' }
+        ]
+      },
       highlights: ['dictionary form'],
       title: { en: 'Dictionary form (plain form)', vi: 'Thể nguyên dạng' },
       explanation: {
@@ -598,6 +610,15 @@ export const n5Lesson18: Lesson = {
     },
     {
       pattern: 'N / V-こと が できます',
+      flashcardSentence: {
+        jp: '私は ピアノを 弾く ことが できます。',
+        romaji: 'Watashi wa piano o hiku koto ga dekimasu.',
+        meaning: { en: 'I can play the piano.', vi: 'Tôi có thể chơi piano.' },
+        ruby: [
+          { base: '私', reading: 'わたし' },
+          { base: '弾', reading: 'ひ' }
+        ]
+      },
       patternRuby: [{ base: 'こと', reading: 'こと' }],
       highlights: ['が', 'できます', 'か'],
       title: {
@@ -682,6 +703,19 @@ export const n5Lesson18: Lesson = {
     },
     {
       pattern: '私の 趣味は N / V-こと です',
+      flashcardSentence: {
+        jp: '私の 趣味は 写真を 撮る ことです。',
+        romaji: 'Watashi no shumi wa shashin o toru koto desu.',
+        meaning: { en: 'My hobby is taking photos.', vi: 'Sở thích của tôi là chụp ảnh.' },
+        ruby: [
+          { base: '私', reading: 'わたし' },
+          { base: '趣', reading: 'しゅ' },
+          { base: '味', reading: 'み' },
+          { base: '写', reading: 'しゃ' },
+          { base: '真', reading: 'しん' },
+          { base: '撮', reading: 'と' }
+        ]
+      },
       patternRuby: [
         { base: '私', reading: 'わたし' },
         { base: '趣', reading: 'しゅ' },
@@ -756,6 +790,20 @@ export const n5Lesson18: Lesson = {
     },
     {
       pattern: 'V / N の / time まえに',
+      flashcardSentence: {
+        jp: 'テレビを 見る 前に、宿題を します。',
+        romaji: 'Terebi o miru mae ni, shukudai o shimasu.',
+        meaning: {
+          en: 'I do my homework before watching TV.',
+          vi: 'Tôi làm bài tập trước khi xem tivi.'
+        },
+        ruby: [
+          { base: '見', reading: 'み' },
+          { base: '前', reading: 'まえ' },
+          { base: '宿', reading: 'しゅく' },
+          { base: '題', reading: 'だい' }
+        ]
+      },
       highlights: ['まえに'],
       title: { en: 'Before doing something (〜まえに)', vi: 'Trước khi (〜まえに)' },
       explanation: {
@@ -839,6 +887,12 @@ export const n5Lesson18: Lesson = {
     },
     {
       pattern: 'なかなか + negative',
+      flashcardSentence: {
+        jp: 'バスが なかなか 来ません。',
+        romaji: 'Basu ga nakanaka kimasen.',
+        meaning: { en: "The bus just won't come.", vi: 'Mãi mà xe buýt không đến.' },
+        ruby: [{ base: '来', reading: 'き' }]
+      },
       highlights: ['なかなか'],
       title: { en: 'Not easily (なかなか)', vi: 'Khó mà (なかなか)' },
       explanation: {
@@ -878,6 +932,21 @@ export const n5Lesson18: Lesson = {
     },
     {
       pattern: 'ぜひ',
+      flashcardSentence: {
+        jp: 'ぜひ 一度 日本へ 来て ください。',
+        romaji: 'Zehi ichido Nihon e kite kudasai.',
+        meaning: {
+          en: 'Please be sure to come to Japan sometime.',
+          vi: 'Nhất định hãy đến Nhật Bản một lần nhé.'
+        },
+        ruby: [
+          { base: '一', reading: 'いち' },
+          { base: '度', reading: 'ど' },
+          { base: '日', reading: 'に' },
+          { base: '本', reading: 'ほん' },
+          { base: '来', reading: 'き' }
+        ]
+      },
       highlights: ['ぜひ'],
       title: { en: 'By all means (ぜひ)', vi: 'Nhất định (ぜひ)' },
       explanation: {

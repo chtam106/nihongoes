@@ -504,6 +504,16 @@ export const n5Lesson15: Lesson = {
   grammar: [
     {
       pattern: 'V-ても いいですか / V-ても いいです',
+      flashcardSentence: {
+        jp: 'この 辞書を 使っても いいですか。',
+        romaji: 'Kono jisho o tsukatte mo ii desu ka.',
+        meaning: { en: 'May I use this dictionary?', vi: 'Tôi dùng cuốn từ điển này được không?' },
+        ruby: [
+          { base: '辞', reading: 'じ' },
+          { base: '書', reading: 'しょ' },
+          { base: '使', reading: 'つか' }
+        ]
+      },
       highlights: ['ても', 'いい', 'です', 'か'],
       title: { en: 'Asking permission (〜ても いいですか)', vi: 'Xin phép (〜ても いいですか)' },
       explanation: {
@@ -545,6 +555,16 @@ export const n5Lesson15: Lesson = {
     },
     {
       pattern: 'V-ては いけません',
+      flashcardSentence: {
+        jp: '教室で 食べては いけません。',
+        romaji: 'Kyōshitsu de tabete wa ikemasen.',
+        meaning: { en: 'You must not eat in the classroom.', vi: 'Không được ăn trong lớp học.' },
+        ruby: [
+          { base: '教', reading: 'きょう' },
+          { base: '室', reading: 'しつ' },
+          { base: '食', reading: 'た' }
+        ]
+      },
       highlights: ['ては', 'いけません'],
       title: { en: 'Prohibition (〜ては いけません)', vi: 'Cấm (〜ては いけません)' },
       explanation: {
@@ -584,6 +604,16 @@ export const n5Lesson15: Lesson = {
     },
     {
       pattern: 'V-ています (state)',
+      flashcardSentence: {
+        jp: '姉は 結婚して います。',
+        romaji: 'Ane wa kekkon shite imasu.',
+        meaning: { en: 'My older sister is married.', vi: 'Chị gái tôi đã lập gia đình.' },
+        ruby: [
+          { base: '姉', reading: 'あね' },
+          { base: '結', reading: 'けっ' },
+          { base: '婚', reading: 'こん' }
+        ]
+      },
       highlights: ['て', 'います', 'いません'],
       title: { en: 'Resultant state (〜ています)', vi: 'Trạng thái kết quả (〜ています)' },
       explanation: {
@@ -653,6 +683,20 @@ export const n5Lesson15: Lesson = {
     },
     {
       pattern: 'V-ています (occupation)',
+      flashcardSentence: {
+        jp: '兄は 銀行で 働いて います。',
+        romaji: 'Ani wa ginkō de hataraite imasu.',
+        meaning: {
+          en: 'My older brother works at a bank.',
+          vi: 'Anh trai tôi làm việc ở ngân hàng.'
+        },
+        ruby: [
+          { base: '兄', reading: 'あに' },
+          { base: '銀', reading: 'ぎん' },
+          { base: '行', reading: 'こう' },
+          { base: '働', reading: 'はたら' }
+        ]
+      },
       highlights: ['て', 'います'],
       title: { en: 'Occupation (〜ています)', vi: 'Nghề nghiệp (〜ています)' },
       explanation: {
@@ -715,6 +759,17 @@ export const n5Lesson15: Lesson = {
     },
     {
       pattern: 'N に V',
+      flashcardSentence: {
+        jp: '駅で 電車に 乗ります。',
+        romaji: 'Eki de densha ni norimasu.',
+        meaning: { en: 'I get on the train at the station.', vi: 'Tôi lên tàu điện ở nhà ga.' },
+        ruby: [
+          { base: '駅', reading: 'えき' },
+          { base: '電', reading: 'でん' },
+          { base: '車', reading: 'しゃ' },
+          { base: '乗', reading: 'の' }
+        ]
+      },
       highlights: ['に'],
       title: { en: 'Enter or sit (N に V)', vi: 'Vào hoặc ngồi (N に V)' },
       explanation: {
@@ -761,6 +816,16 @@ export const n5Lesson15: Lesson = {
     },
     {
       pattern: 'N1 に N2 を V',
+      flashcardSentence: {
+        jp: '箱に 本を 入れます。',
+        romaji: 'Hako ni hon o iremasu.',
+        meaning: { en: 'I put the books in the box.', vi: 'Tôi bỏ sách vào hộp.' },
+        ruby: [
+          { base: '箱', reading: 'はこ' },
+          { base: '本', reading: 'ほん' },
+          { base: '入', reading: 'い' }
+        ]
+      },
       highlights: ['に', 'を'],
       title: { en: 'Place on/in (N1 に N2 を V)', vi: 'Đặt vào/lên (N1 に N2 を V)' },
       explanation: {

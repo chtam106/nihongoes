@@ -546,6 +546,16 @@ export const n4Lesson37: Lesson = {
   grammar: [
     {
       pattern: 'N1 に N2 が V-passive',
+      flashcardSentence: {
+        jp: '先生に 褒められました。',
+        romaji: 'Sensei ni homeraremashita.',
+        meaning: { en: 'I was praised by my teacher.', vi: 'Tôi được thầy giáo khen.' },
+        ruby: [
+          { base: '先', reading: 'せん' },
+          { base: '生', reading: 'せい' },
+          { base: '褒', reading: 'ほ' }
+        ]
+      },
       highlights: ['に', 'が'],
       title: { en: 'Passive with a person agent (に)', vi: 'Bị động với tác nhân người (に)' },
       explanation: {
@@ -591,6 +601,21 @@ export const n4Lesson37: Lesson = {
     },
     {
       pattern: 'N1 に N2 を V-passive',
+      flashcardSentence: {
+        jp: '電車の 中で 足を 踏まれました。',
+        romaji: 'Densha no naka de ashi o fumaremashita.',
+        meaning: {
+          en: 'Someone stepped on my foot on the train.',
+          vi: 'Tôi bị giẫm vào chân trên tàu điện.'
+        },
+        ruby: [
+          { base: '電', reading: 'でん' },
+          { base: '車', reading: 'しゃ' },
+          { base: '中', reading: 'なか' },
+          { base: '足', reading: 'あし' },
+          { base: '踏', reading: 'ふ' }
+        ]
+      },
       highlights: ['に', 'を'],
       title: {
         en: 'Passive: something done to your thing',
@@ -633,6 +658,19 @@ export const n4Lesson37: Lesson = {
     },
     {
       pattern: 'N が V-passive (event)',
+      flashcardSentence: {
+        jp: '東京で オリンピックが 開かれました。',
+        romaji: 'Tōkyō de Orinpikku ga hirakaremashita.',
+        meaning: {
+          en: 'The Olympics were held in Tokyo.',
+          vi: 'Thế vận hội đã được tổ chức ở Tokyo.'
+        },
+        ruby: [
+          { base: '東', reading: 'とう' },
+          { base: '京', reading: 'きょう' },
+          { base: '開', reading: 'ひら' }
+        ]
+      },
       highlights: ['が'],
       title: { en: 'Passive for events (no agent)', vi: 'Bị động sự kiện (không nêu tác nhân)' },
       explanation: {
@@ -696,6 +734,12 @@ export const n4Lesson37: Lesson = {
     },
     {
       pattern: 'N から / N で 作ります',
+      flashcardSentence: {
+        jp: 'ワインは ぶどうから 作ります。',
+        romaji: 'Wain wa budō kara tsukurimasu.',
+        meaning: { en: 'Wine is made from grapes.', vi: 'Rượu vang được làm từ nho.' },
+        ruby: [{ base: '作', reading: 'つく' }]
+      },
       patternRuby: [{ base: '作', reading: 'つく' }],
       highlights: ['から', 'で', '作'],
       title: { en: 'Materials: から and で', vi: 'Nguyên liệu: から và で' },
@@ -734,6 +778,17 @@ export const n4Lesson37: Lesson = {
     },
     {
       pattern: 'N の 中 / 外 / 上 / 下 / 前 / 後 / 右 / 左',
+      flashcardSentence: {
+        jp: 'かばんの 中に 財布が 入って います。',
+        romaji: 'Kaban no naka ni saifu ga haitte imasu.',
+        meaning: { en: 'My wallet is in the bag.', vi: 'Ví ở trong cặp.' },
+        ruby: [
+          { base: '中', reading: 'なか' },
+          { base: '財', reading: 'さい' },
+          { base: '布', reading: 'ふ' },
+          { base: '入', reading: 'はい' }
+        ]
+      },
       patternRuby: [
         { base: '中', reading: 'なか' },
         { base: '外', reading: 'そと' },

@@ -537,6 +537,19 @@ export const n4Lesson36: Lesson = {
   grammar: [
     {
       pattern: 'V-dict ように',
+      flashcardSentence: {
+        jp: 'よく 見える ように、前に 座ります。',
+        romaji: 'Yoku mieru yō ni, mae ni suwarimasu.',
+        meaning: {
+          en: 'I sit at the front so I can see well.',
+          vi: 'Tôi ngồi phía trước để nhìn cho rõ.'
+        },
+        ruby: [
+          { base: '見', reading: 'み' },
+          { base: '前', reading: 'まえ' },
+          { base: '座', reading: 'すわ' }
+        ]
+      },
       highlights: ['ように'],
       title: {
         en: 'Purpose with ように (V-dictionary)',
@@ -581,6 +594,17 @@ export const n4Lesson36: Lesson = {
     },
     {
       pattern: 'V-dict / ない ようになりました',
+      flashcardSentence: {
+        jp: '日本語が 話せる ように なりました。',
+        romaji: 'Nihongo ga hanaseru yō ni narimashita.',
+        meaning: { en: "I've become able to speak Japanese.", vi: 'Tôi đã nói được tiếng Nhật.' },
+        ruby: [
+          { base: '日', reading: 'に' },
+          { base: '本', reading: 'ほん' },
+          { base: '語', reading: 'ご' },
+          { base: '話', reading: 'はな' }
+        ]
+      },
       highlights: ['ように', 'なり', 'ました'],
       title: {
         en: 'Change of ability or habit (ようになりました)',
@@ -639,6 +663,15 @@ export const n4Lesson36: Lesson = {
     },
     {
       pattern: 'V-dict / ない ように (request)',
+      flashcardSentence: {
+        jp: '甘い ものを 食べない ように して います。',
+        romaji: 'Amai mono o tabenai yō ni shite imasu.',
+        meaning: { en: 'I try not to eat sweets.', vi: 'Tôi cố gắng không ăn đồ ngọt.' },
+        ruby: [
+          { base: '甘', reading: 'あま' },
+          { base: '食', reading: 'た' }
+        ]
+      },
       highlights: ['ように'],
       title: { en: 'Gentle request with ように', vi: 'Nhờ nhẹ nhàng với ように' },
       explanation: {
@@ -680,6 +713,22 @@ export const n4Lesson36: Lesson = {
     },
     {
       pattern: 'na-adj / N + だから',
+      flashcardSentence: {
+        jp: 'きょうは 日曜日だから、銀行は 休みです。',
+        romaji: 'Kyō wa nichiyōbi da kara, ginkō wa yasumi desu.',
+        meaning: {
+          en: "It's Sunday today, so the bank is closed.",
+          vi: 'Hôm nay là Chủ nhật nên ngân hàng nghỉ.'
+        },
+        ruby: [
+          { base: '日', reading: 'にち' },
+          { base: '曜', reading: 'よう' },
+          { base: '日', reading: 'び' },
+          { base: '銀', reading: 'ぎん' },
+          { base: '行', reading: 'こう' },
+          { base: '休', reading: 'やす' }
+        ]
+      },
       highlights: ['だから', 'ですから'],
       title: {
         en: 'Reason with na-adjectives and nouns (だから)',

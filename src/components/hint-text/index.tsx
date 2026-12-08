@@ -17,8 +17,7 @@ export function HintText({ children, sx }: HintTextProps) {
           color: 'text.secondary',
           fontWeight: 500,
           display: 'flex',
-          alignItems: 'flex-start',
-          gap: 0.5
+          alignItems: 'flex-start'
         },
         ...sxOverrides
       ]}
@@ -26,7 +25,15 @@ export function HintText({ children, sx }: HintTextProps) {
       <Box
         component="span"
         aria-hidden="true"
-        sx={{ flexShrink: 0, lineHeight: 1, transform: 'translateY(0.4em)' }}
+        // A margin, not the flex gap: a caller may set display: block (or hide
+        // the hint at one breakpoint), and the space after * must stay the same.
+        sx={{
+          display: 'inline-block',
+          flexShrink: 0,
+          mr: 0.5,
+          lineHeight: 1,
+          transform: 'translateY(0.4em)'
+        }}
       >
         *
       </Box>

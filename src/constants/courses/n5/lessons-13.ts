@@ -587,6 +587,16 @@ export const n5Lesson13: Lesson = {
   grammar: [
     {
       pattern: 'N が 欲しい',
+      flashcardSentence: {
+        jp: '私は 新しい パソコンが 欲しいです。',
+        romaji: 'Watashi wa atarashii pasokon ga hoshii desu.',
+        meaning: { en: 'I want a new computer.', vi: 'Tôi muốn có một chiếc máy tính mới.' },
+        ruby: [
+          { base: '私', reading: 'わたし' },
+          { base: '新', reading: 'あたら' },
+          { base: '欲', reading: 'ほ' }
+        ]
+      },
       patternRuby: [{ base: '欲', reading: 'ほ' }],
       highlights: ['が', '欲しい'],
       title: { en: 'Want a thing (欲しい)', vi: 'Muốn có (欲しい)' },
@@ -652,6 +662,15 @@ export const n5Lesson13: Lesson = {
     },
     {
       pattern: 'V-stem + たい',
+      flashcardSentence: {
+        jp: '冷たい ビールを 飲みたいです。',
+        romaji: 'Tsumetai bīru o nomitai desu.',
+        meaning: { en: 'I want to drink a cold beer.', vi: 'Tôi muốn uống bia lạnh.' },
+        ruby: [
+          { base: '冷', reading: 'つめ' },
+          { base: '飲', reading: 'の' }
+        ]
+      },
       highlights: ['たい'],
       title: { en: 'Want to do (〜たい)', vi: 'Muốn làm (〜たい)' },
       explanation: {
@@ -715,6 +734,19 @@ export const n5Lesson13: Lesson = {
     },
     {
       pattern: 'Place へ V / N に 行きます',
+      flashcardSentence: {
+        jp: 'デパートへ 靴を 買いに 行きます。',
+        romaji: 'Depāto e kutsu o kai ni ikimasu.',
+        meaning: {
+          en: "I'm going to the department store to buy shoes.",
+          vi: 'Tôi đi đến cửa hàng bách hóa để mua giày.'
+        },
+        ruby: [
+          { base: '靴', reading: 'くつ' },
+          { base: '買', reading: 'か' },
+          { base: '行', reading: 'い' }
+        ]
+      },
       patternRuby: [{ base: '行', reading: 'い' }],
       highlights: ['へ', 'に', '行きます', '来ます', '帰ります'],
       title: { en: 'Go for a purpose (〜に)', vi: 'Đi để làm gì (〜に)' },
@@ -800,6 +832,15 @@ export const n5Lesson13: Lesson = {
     },
     {
       pattern: 'どこか / 何か',
+      flashcardSentence: {
+        jp: '何か 食べたいです。',
+        romaji: 'Nanika tabetai desu.',
+        meaning: { en: 'I want to eat something.', vi: 'Tôi muốn ăn gì đó.' },
+        ruby: [
+          { base: '何', reading: 'なに' },
+          { base: '食', reading: 'た' }
+        ]
+      },
       patternRuby: [{ base: '何', reading: 'なに' }],
       highlights: ['どこか', '何か'],
       title: { en: 'Somewhere / something (どこか / 何か)', vi: 'Đâu đó / cái gì đó' },
@@ -852,6 +893,15 @@ export const n5Lesson13: Lesson = {
     },
     {
       pattern: 'ご～',
+      flashcardSentence: {
+        jp: 'ご住所は どちらですか。',
+        romaji: 'Gojūsho wa dochira desu ka.',
+        meaning: { en: 'What is your address?', vi: 'Địa chỉ của bạn ở đâu?' },
+        ruby: [
+          { base: '住', reading: 'じゅう' },
+          { base: '所', reading: 'しょ' }
+        ]
+      },
       highlights: ['ご'],
       title: { en: 'Polite prefix (ご～)', vi: 'Tiền tố lịch sự (ご～)' },
       explanation: {

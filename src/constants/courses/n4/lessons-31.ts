@@ -545,6 +545,15 @@ export const n4Lesson31: Lesson = {
   grammar: [
     {
       pattern: 'V-volitional',
+      flashcardSentence: {
+        jp: 'もう 遅いから、帰ろう。',
+        romaji: 'Mō osoi kara, kaerō.',
+        meaning: { en: "It's late, so let's go home.", vi: 'Muộn rồi, mình về thôi.' },
+        ruby: [
+          { base: '遅', reading: 'おそ' },
+          { base: '帰', reading: 'かえ' }
+        ]
+      },
       highlights: ['よう', 'おう'],
       title: { en: 'Volitional form', vi: 'Thể ý định' },
       explanation: {
@@ -578,6 +587,23 @@ export const n4Lesson31: Lesson = {
     },
     {
       pattern: 'V-volitional と 思っています',
+      flashcardSentence: {
+        jp: '来年 日本へ 留学しようと 思って います。',
+        romaji: 'Rainen Nihon e ryūgaku shiyō to omotte imasu.',
+        meaning: {
+          en: "I'm thinking of studying in Japan next year.",
+          vi: 'Tôi đang định sang Nhật du học vào năm sau.'
+        },
+        ruby: [
+          { base: '来', reading: 'らい' },
+          { base: '年', reading: 'ねん' },
+          { base: '日', reading: 'に' },
+          { base: '本', reading: 'ほん' },
+          { base: '留', reading: 'りゅう' },
+          { base: '学', reading: 'がく' },
+          { base: '思', reading: 'おも' }
+        ]
+      },
       patternRuby: [{ base: '思', reading: 'おも' }],
       highlights: ['と', '思'],
       title: { en: 'Ongoing intention (〜と思っています)', vi: 'Ý định đã có (〜と思っています)' },
@@ -614,6 +640,20 @@ export const n4Lesson31: Lesson = {
     },
     {
       pattern: 'V-dictionary / V-ない + つもりです',
+      flashcardSentence: {
+        jp: '今夜は お酒を 飲まない つもりです。',
+        romaji: "Kon'ya wa osake o nomanai tsumori desu.",
+        meaning: {
+          en: "I don't intend to drink tonight.",
+          vi: 'Tối nay tôi định không uống rượu.'
+        },
+        ruby: [
+          { base: '今', reading: 'こん' },
+          { base: '夜', reading: 'や' },
+          { base: '酒', reading: 'さけ' },
+          { base: '飲', reading: 'の' }
+        ]
+      },
       highlights: ['つもり'],
       title: { en: 'Firm intention (つもりです)', vi: 'Ý định chắc chắn (つもりです)' },
       explanation: {
@@ -654,6 +694,22 @@ export const n4Lesson31: Lesson = {
     },
     {
       pattern: 'V-dictionary / N の + 予定です',
+      flashcardSentence: {
+        jp: '来月 結婚する 予定です。',
+        romaji: 'Raigetsu kekkon suru yotei desu.',
+        meaning: {
+          en: "I'm planning to get married next month.",
+          vi: 'Tôi dự định kết hôn vào tháng sau.'
+        },
+        ruby: [
+          { base: '来', reading: 'らい' },
+          { base: '月', reading: 'げつ' },
+          { base: '結', reading: 'けっ' },
+          { base: '婚', reading: 'こん' },
+          { base: '予', reading: 'よ' },
+          { base: '定', reading: 'てい' }
+        ]
+      },
       patternRuby: [
         { base: '予', reading: 'よ' },
         { base: '定', reading: 'てい' }
@@ -695,6 +751,15 @@ export const n4Lesson31: Lesson = {
     },
     {
       pattern: 'まだ V-て いません',
+      flashcardSentence: {
+        jp: '宿題は まだ して いません。',
+        romaji: 'Shukudai wa mada shite imasen.',
+        meaning: { en: "I haven't done my homework yet.", vi: 'Tôi vẫn chưa làm bài tập.' },
+        ruby: [
+          { base: '宿', reading: 'しゅく' },
+          { base: '題', reading: 'だい' }
+        ]
+      },
       highlights: ['まだ', 'て', 'い', 'ません'],
       title: { en: 'Not yet (まだ〜ていません)', vi: 'Chưa xong (まだ〜ていません)' },
       explanation: {
@@ -722,6 +787,21 @@ export const n4Lesson31: Lesson = {
     },
     {
       pattern: 'V-stem as noun',
+      flashcardSentence: {
+        jp: '夏休みの 終わりに 旅行します。',
+        romaji: 'Natsuyasumi no owari ni ryokō shimasu.',
+        meaning: {
+          en: "I'll take a trip at the end of the summer holidays.",
+          vi: 'Tôi sẽ đi du lịch vào cuối kỳ nghỉ hè.'
+        },
+        ruby: [
+          { base: '夏', reading: 'なつ' },
+          { base: '休', reading: 'やす' },
+          { base: '終', reading: 'お' },
+          { base: '旅', reading: 'りょ' },
+          { base: '行', reading: 'こう' }
+        ]
+      },
       highlights: [],
       title: { en: 'Verb stem as noun', vi: 'Gốc ます làm danh từ' },
       explanation: {

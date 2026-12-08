@@ -536,6 +536,15 @@ export const n4Lesson35: Lesson = {
   grammar: [
     {
       pattern: 'V-ば',
+      flashcardSentence: {
+        jp: '安ければ、買います。',
+        romaji: 'Yasukereba, kaimasu.',
+        meaning: { en: "If it's cheap, I'll buy it.", vi: 'Nếu rẻ thì tôi sẽ mua.' },
+        ruby: [
+          { base: '安', reading: 'やす' },
+          { base: '買', reading: 'か' }
+        ]
+      },
       highlights: ['ば'],
       title: { en: 'Conditional form (V-ば)', vi: 'Thể điều kiện (V-ば)' },
       explanation: {
@@ -602,6 +611,20 @@ export const n4Lesson35: Lesson = {
     },
     {
       pattern: 'N なら',
+      flashcardSentence: {
+        jp: '温泉なら、箱根が いいですよ。',
+        romaji: 'Onsen nara, Hakone ga ii desu yo.',
+        meaning: {
+          en: 'If you want hot springs, Hakone is good.',
+          vi: 'Nếu muốn đi suối nước nóng thì Hakone hay lắm đấy.'
+        },
+        ruby: [
+          { base: '温', reading: 'おん' },
+          { base: '泉', reading: 'せん' },
+          { base: '箱', reading: 'はこ' },
+          { base: '根', reading: 'ね' }
+        ]
+      },
       highlights: ['なら'],
       title: { en: 'If it is N (N なら)', vi: 'Nếu là N thì (N なら)' },
       explanation: {
@@ -666,6 +689,16 @@ export const n4Lesson35: Lesson = {
     },
     {
       pattern: '疑問詞 + V-ば いいですか',
+      flashcardSentence: {
+        jp: '何時に 来れば いいですか。',
+        romaji: 'Nanji ni kureba ii desu ka.',
+        meaning: { en: 'What time should I come?', vi: 'Tôi nên đến lúc mấy giờ?' },
+        ruby: [
+          { base: '何', reading: 'なん' },
+          { base: '時', reading: 'じ' },
+          { base: '来', reading: 'く' }
+        ]
+      },
       patternRuby: [
         { base: '疑', reading: 'ぎ' },
         { base: '問', reading: 'もん' },
@@ -711,6 +744,20 @@ export const n4Lesson35: Lesson = {
     },
     {
       pattern: '～ば ～ほど',
+      flashcardSentence: {
+        jp: '練習すれば するほど 上手に なります。',
+        romaji: 'Renshū sureba suru hodo jōzu ni narimasu.',
+        meaning: {
+          en: 'The more you practice, the better you get.',
+          vi: 'Càng luyện tập càng giỏi.'
+        },
+        ruby: [
+          { base: '練', reading: 'れん' },
+          { base: '習', reading: 'しゅう' },
+          { base: '上', reading: 'じょう' },
+          { base: '手', reading: 'ず' }
+        ]
+      },
       highlights: ['ば', 'ほど'],
       title: { en: 'The more..., the more... (～ば ～ほど)', vi: 'Càng... càng... (～ば ～ほど)' },
       explanation: {

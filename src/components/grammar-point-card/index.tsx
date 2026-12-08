@@ -159,8 +159,8 @@ function ExampleList({ examples }: ExampleListProps) {
 
 type GrammarPointCardProps = {
   point: GrammarPoint;
-  /** 1-based position of this grammar point within the lesson. */
-  index: number;
+  /** 1-based position of this grammar point within the lesson. Leave out to show no number. */
+  index?: number;
 };
 
 const GRAMMAR_SUBLABEL_SX = {
@@ -199,19 +199,21 @@ export function GrammarPointCard({ point, index }: GrammarPointCardProps) {
               }
             ]}
           >
-            <Box
-              component="span"
-              aria-hidden
-              sx={{
-                flex: '0 0 auto',
-                font: 'inherit',
-                letterSpacing: 'inherit',
-                color: 'text.secondary',
-                fontVariantNumeric: 'tabular-nums'
-              }}
-            >
-              {index}.
-            </Box>
+            {index !== undefined && (
+              <Box
+                component="span"
+                aria-hidden
+                sx={{
+                  flex: '0 0 auto',
+                  font: 'inherit',
+                  letterSpacing: 'inherit',
+                  color: 'text.secondary',
+                  fontVariantNumeric: 'tabular-nums'
+                }}
+              >
+                {index}.
+              </Box>
+            )}
             <Box
               component="span"
               sx={{ flex: '1 1 0', minWidth: 0, font: 'inherit', letterSpacing: 'inherit' }}

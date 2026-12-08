@@ -533,6 +533,20 @@ export const n5Lesson21: Lesson = {
   grammar: [
     {
       pattern: 'Plain form ＋ と思います',
+      flashcardSentence: {
+        jp: '田中さんは もう 帰ったと 思います。',
+        romaji: 'Tanaka-san wa mō kaetta to omoimasu.',
+        meaning: {
+          en: 'I think Mr. Tanaka has already gone home.',
+          vi: 'Tôi nghĩ anh Tanaka đã về rồi.'
+        },
+        ruby: [
+          { base: '田', reading: 'た' },
+          { base: '中', reading: 'なか' },
+          { base: '帰', reading: 'かえ' },
+          { base: '思', reading: 'おも' }
+        ]
+      },
       patternRuby: [{ base: '思', reading: 'おも' }],
       highlights: ['と', '思います'],
       title: { en: 'Expressing opinions (〜と思います)', vi: 'Nói ý kiến (〜と思います)' },
@@ -569,6 +583,20 @@ export const n5Lesson21: Lesson = {
     },
     {
       pattern: '「引用」／Plain form ＋ と言います',
+      flashcardSentence: {
+        jp: '田中さんは あした 休むと 言いました。',
+        romaji: 'Tanaka-san wa ashita yasumu to iimashita.',
+        meaning: {
+          en: "Mr. Tanaka said he'll take tomorrow off.",
+          vi: 'Anh Tanaka nói ngày mai sẽ nghỉ.'
+        },
+        ruby: [
+          { base: '田', reading: 'た' },
+          { base: '中', reading: 'なか' },
+          { base: '休', reading: 'やす' },
+          { base: '言', reading: 'い' }
+        ]
+      },
       patternRuby: [{ base: '言', reading: 'い' }],
       highlights: ['と', '言います'],
       title: { en: 'Reporting speech (〜と言います)', vi: 'Trích dẫn lời nói (〜と言います)' },
@@ -623,6 +651,12 @@ export const n5Lesson21: Lesson = {
     },
     {
       pattern: 'Plain form ＋ でしょう',
+      flashcardSentence: {
+        jp: 'パーティーに 行くでしょう？',
+        romaji: 'Pātī ni iku deshō?',
+        meaning: { en: "You're going to the party, right?", vi: 'Bạn sẽ đi dự tiệc đúng không?' },
+        ruby: [{ base: '行', reading: 'い' }]
+      },
       highlights: ['でしょう'],
       title: { en: 'Seeking agreement (〜でしょう)', vi: 'Xác nhận (〜でしょう)' },
       explanation: {
@@ -662,6 +696,16 @@ export const n5Lesson21: Lesson = {
     },
     {
       pattern: 'N1 で N2 が あります',
+      flashcardSentence: {
+        jp: '体育館で コンサートが あります。',
+        romaji: 'Taiikukan de konsāto ga arimasu.',
+        meaning: { en: "There's a concert at the gym.", vi: 'Có buổi hòa nhạc ở nhà thi đấu.' },
+        ruby: [
+          { base: '体', reading: 'たい' },
+          { base: '育', reading: 'いく' },
+          { base: '館', reading: 'かん' }
+        ]
+      },
       highlights: ['で', 'が', 'あります'],
       title: {
         en: 'Events at a place (N で 〜が あります)',

@@ -4,12 +4,9 @@ import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 
 import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
 import { Box, Button, IconButton, Paper, Stack, Typography } from '@mui/material';
 import type { FlashcardCardType } from '@/constants/flashcards/collections.ts';
-import {
-  grammarExampleFor,
-  type FlashcardItem,
-  type GrammarFlashcardData
-} from '@/constants/flashcards/catalog.ts';
+import { type FlashcardItem, type GrammarFlashcardData } from '@/constants/flashcards/catalog.ts';
 import { FuriganaText } from '@/components/furigana-text';
+import { GrammarPatternChip } from '@/components/grammar-pattern-chip';
 import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
 import { openStudyMenu } from '@/features/flashcards/study-menu.ts';
 import { DeckProgress } from '@/components/deck-progress';
@@ -22,8 +19,8 @@ import { focusVisibleSx } from '@/theme/focus.ts';
 import { FLASHCARD_MAX_WIDTH, FLASHCARD_MIN_HEIGHT } from '@/theme/flashcard.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
-import { formatGrammarPatternDisplay } from '@/utils/grammar-highlight.ts';
 import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
+import { shuffle } from '@/utils/shuffle.ts';
 import { speakJapanese } from '@/utils/speech.ts';
 import { useSwipe } from '@/utils/use-swipe.ts';
 import type { FlashcardFront } from '@/types/course.ts';
@@ -45,6 +42,9 @@ const faceSx = {
   bgcolor: 'background.paper',
   backfaceVisibility: 'hidden',
   WebkitBackfaceVisibility: 'hidden',
+  // Keep each face on its own layer: without it the browser drops the layer
+  // when the flip ends and repaints the face, which nudges the text and icons.
+  willChange: 'transform',
   transition: `transform ${FLIP_MS}ms cubic-bezier(0.22, 1, 0.36, 1)`
 } as const;
 
@@ -52,13 +52,13 @@ export type VocabFlashcard = {
   id: string;
   type: FlashcardCardType;
   item: FlashcardItem;
-  /** Set on a grammar card: its pattern and the example sentences it rotates through. */
+  /** Set on a grammar card: its pattern. */
   grammar?: GrammarFlashcardData;
 };
 
-/** The word, or for a grammar card the example sentence it shows today. */
+/** The word, or for a grammar card its fixed example sentence. */
 function cardItem(card: VocabFlashcard): FlashcardItem {
-  return card.grammar ? grammarExampleFor(card.id, card.grammar) : card.item;
+  return card.item;
 }
 
 function isLargeCard(type: FlashcardCardType) {
@@ -100,14 +100,14 @@ type FlashcardFaceProps = {
   locale: Locale;
   side: FlashcardFront;
   type: FlashcardCardType;
-  /** Grammar pattern shown under the Japanese sentence of a grammar card. */
-  pattern?: string;
+  /** Set on a grammar card: its pattern goes under the Japanese sentence. */
+  grammar?: GrammarFlashcardData;
 };
 
-function FlashcardFace({ item, locale, side, type, pattern }: FlashcardFaceProps) {
+function FlashcardFace({ item, locale, side, type, grammar }: FlashcardFaceProps) {
   const large = isLargeCard(type);
 
-  if (side === 'ja' && pattern !== undefined) {
+  if (side === 'ja' && grammar) {
     return (
       <Stack spacing={1.5} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
         <Typography
@@ -123,26 +123,8 @@ function FlashcardFace({ item, locale, side, type, pattern }: FlashcardFaceProps
         >
           <FuriganaText text={item.kana} ruby={item.ruby} />
         </Typography>
-        {/* The pattern as a label, not another sentence: dark text on a quiet grey pill. */}
-        <Typography
-          component="p"
-          lang="ja"
-          sx={[
-            {
-              borderRadius: 2,
-              bgcolor: 'grey.200',
-              color: 'text.primary',
-              px: 1.5,
-              py: 0.5,
-              fontFamily: FONT_FAMILY_JP,
-              fontWeight: 500,
-              textAlign: 'center',
-              userSelect: 'text'
-            }
-          ]}
-        >
-          {formatGrammarPatternDisplay(pattern)}
-        </Typography>
+        {/* The pattern as a label, not another sentence; it opens the whole grammar point. */}
+        <GrammarPatternChip point={grammar.point} />
       </Stack>
     );
   }
@@ -175,17 +157,6 @@ function FlashcardFace({ item, locale, side, type, pattern }: FlashcardFaceProps
   );
 }
 
-function shuffle<T>(items: T[]): T[] {
-  const copy = [...items];
-
-  for (let index = copy.length - 1; index > 0; index -= 1) {
-    const randomIndex = Math.floor(Math.random() * (index + 1));
-    [copy[index], copy[randomIndex]] = [copy[randomIndex], copy[index]];
-  }
-
-  return copy;
-}
-
 type FlashcardSession = {
   deck: VocabFlashcard[];
   index: number;
@@ -202,8 +173,8 @@ type FlipCardProps = {
   locale: Locale;
   front: FlashcardFront;
   type: FlashcardCardType;
-  /** Grammar pattern, on a grammar card. */
-  pattern?: string;
+  /** Set on a grammar card. */
+  grammar?: GrammarFlashcardData;
   /** Set to control the side from outside (keyboard shortcuts). */
   flipped?: boolean;
   onFlip?: (flipped: boolean) => void;
@@ -214,7 +185,7 @@ export function FlipCard({
   locale,
   front,
   type,
-  pattern,
+  grammar,
   flipped: controlledFlipped,
   onFlip
 }: FlipCardProps) {
@@ -267,7 +238,7 @@ export function FlipCard({
           }
         ]}
       >
-        <FlashcardFace item={item} locale={locale} side={front} type={type} pattern={pattern} />
+        <FlashcardFace item={item} locale={locale} side={front} type={type} grammar={grammar} />
       </Paper>
       <Paper
         elevation={0}
@@ -281,7 +252,7 @@ export function FlipCard({
           }
         ]}
       >
-        <FlashcardFace item={item} locale={locale} side={back} type={type} pattern={pattern} />
+        <FlashcardFace item={item} locale={locale} side={back} type={type} grammar={grammar} />
       </Paper>
     </Box>
   );
@@ -381,7 +352,7 @@ export function FlashcardStage({
           locale={locale}
           front={front}
           type={card.type}
-          pattern={card.grammar?.pattern}
+          grammar={card.grammar}
           flipped={flipped}
           onFlip={onFlip}
         />
