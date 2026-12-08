@@ -92,8 +92,6 @@ export const flashcards = {
   reviewRemoveAllKeep: 'Giữ lại',
   reviewRemove: 'Xóa khỏi danh sách ôn tập',
   reviewUndo: 'Hoàn tác',
-  reviewSummaryGood: 'Đã nhớ: {count}',
-  reviewSummaryAgain: 'Chưa nhớ: {count}',
   reviewNextTomorrow: 'Ngày mai có {count} card cần ôn.',
   reviewNextIn: 'Lần ôn tới: sau {days} ngày ({count} card).',
   reviewAddAll: 'Thêm tất cả vào danh sách ôn tập',
@@ -105,7 +103,6 @@ export const flashcards = {
   reviewIntervalDays: 'ôn lại sau {count} ngày',
   reviewIntervalMonths: 'ôn lại sau {count} tháng',
   reviewIntervalYears: 'ôn lại sau {count} năm',
-  reviewDone: 'Xong: đã ôn {count} card.',
   reviewNothing: 'Hôm nay không còn card nào cần ôn.',
-  reviewBackToFlashcards: 'Về Flashcards'
+  reviewTomorrowNow: 'Ôn luôn {count} card của ngày mai'
 };

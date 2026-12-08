@@ -96,8 +96,6 @@ export const flashcards = {
   reviewRemoveAllKeep: 'Keep',
   reviewRemove: 'Remove from review list',
   reviewUndo: 'Undo',
-  reviewSummaryGood: 'Got it: {count}',
-  reviewSummaryAgain: 'Not yet: {count}',
   reviewNextTomorrow:
     '{count, plural, one {# card is due tomorrow.} other {# cards are due tomorrow.}}',
   reviewNextIn:
@@ -111,7 +109,7 @@ export const flashcards = {
   reviewIntervalDays: '{count, plural, one {again in # day} other {again in # days}}',
   reviewIntervalMonths: '{count, plural, one {again in # month} other {again in # months}}',
   reviewIntervalYears: '{count, plural, one {again in # year} other {again in # years}}',
-  reviewDone: '{count, plural, one {Done: # card reviewed.} other {Done: # cards reviewed.}}',
   reviewNothing: 'No cards left to review today.',
-  reviewBackToFlashcards: 'Back to flashcards'
+  reviewTomorrowNow:
+    "{count, plural, one {Review tomorrow's card now} other {Review tomorrow's # cards now}}"
 };

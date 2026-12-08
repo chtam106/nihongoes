@@ -1,13 +1,16 @@
 'use client';
 
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useState } from 'react';
 import EventAvailableOutlined from '@mui/icons-material/EventAvailableOutlined';
+import TaskAltOutlined from '@mui/icons-material/TaskAltOutlined';
 import UndoOutlined from '@mui/icons-material/UndoOutlined';
 import { Box, Button, Paper, Stack, Typography } from '@mui/material';
+import { alpha } from '@mui/material/styles';
 import { DeckProgress } from '@/components/deck-progress';
 import { IconBadge } from '@/components/icon-badge';
 import { FlashcardStage, isOwnKeyTarget, type VocabFlashcard } from '@/components/vocab-flashcards';
 import {
+  cardIdsDueOn,
   dayNumber,
   nextInterval,
   nextReview,
@@ -36,11 +39,15 @@ type ReviewSessionProps = {
   cards: VocabFlashcard[];
   locale: Locale;
   front: FlashcardFront;
-  /** Shown under the summary when a session with at least one card is over. */
-  doneActions?: ReactNode;
   /** Set to show the swap-sides button in the card corner. */
   onFrontChange?: (front: FlashcardFront) => void;
+  /** Cards this session's page covers, for the "next review" line. Defaults to every card. */
+  include?: (cardId: string) => boolean;
+  /** Set to offer, once nothing is left today, to review tomorrow's cards now. */
+  onReviewTomorrow?: (cardIds: string[]) => void;
 };
+
+const includeEvery = () => true;
 
 /** One step of the session, kept so it can be undone. */
 type HistoryEntry = {
@@ -56,6 +63,18 @@ type SessionState = {
   flipped: boolean;
 };
 
+/** The white card both end screens sit in. */
+const END_CARD_SX = {
+  borderRadius: 4,
+  px: 3,
+  py: 4,
+  display: 'flex',
+  flexDirection: 'column',
+  alignItems: 'center',
+  gap: 1.5,
+  textAlign: 'center'
+} as const;
+
 function countOf(history: HistoryEntry[], action: ReviewGrade) {
   return history.filter((entry) => entry.action === action).length;
 }
@@ -64,8 +83,9 @@ export function ReviewSession({
   cards,
   locale,
   front,
-  doneActions,
-  onFrontChange
+  onFrontChange,
+  include = includeEvery,
+  onReviewTomorrow
 }: ReviewSessionProps) {
   const { t } = useTranslation();
   const { store, grade, restore } = useFlashcardReviews();
@@ -133,7 +153,8 @@ export function ReviewSession({
 
       const key = event.key.toLowerCase();
 
-      if (key === 'z' && !event.shiftKey) {
+      // The summary has no undo: the round is over.
+      if (key === 'z' && !event.shiftKey && !finished) {
         event.preventDefault();
         undo();
         return;
@@ -173,11 +194,8 @@ export function ReviewSession({
   if (finished) {
     const reviewed = session.history.length;
     const today = dayNumber();
-    const upcoming = nextReview(store, today);
-    const summary = [
-      t('flashcards.reviewSummaryGood', { count: countOf(session.history, 'good') }),
-      t('flashcards.reviewSummaryAgain', { count: countOf(session.history, 'again') })
-    ].join(' · ');
+    const upcoming = nextReview(store, today, include);
+    const tomorrowIds = cardIdsDueOn(store, today + 1).filter(include);
 
     const nextLine = upcoming && (
       <Typography variant="body1" color="text.secondary">
@@ -190,24 +208,19 @@ export function ReviewSession({
       </Typography>
     );
 
+    const reviewTomorrowButton = onReviewTomorrow && tomorrowIds.length > 0 && (
+      <Button
+        variant="contained"
+        onClick={() => onReviewTomorrow(tomorrowIds)}
+        sx={{ textTransform: 'none' }}
+      >
+        {t('flashcards.reviewTomorrowNow', { count: tomorrowIds.length })}
+      </Button>
+    );
+
     if (reviewed === 0) {
       return (
-        <Paper
-          elevation={0}
-          sx={[
-            elevatedSurfaceSx,
-            {
-              borderRadius: 4,
-              px: 3,
-              py: 4,
-              display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
-              gap: 1.5,
-              textAlign: 'center'
-            }
-          ]}
-        >
+        <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX]}>
           <IconBadge>
             <EventAvailableOutlined />
           </IconBadge>
@@ -215,24 +228,57 @@ export function ReviewSession({
             {t('flashcards.reviewNothing')}
           </Typography>
           {nextLine}
+          {reviewTomorrowButton}
         </Paper>
       );
     }
 
     return (
-      <Stack spacing={2} sx={{ alignItems: 'center', textAlign: 'center' }}>
-        <Stack spacing={0.5} sx={{ alignItems: 'center' }}>
-          <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
-            {t('flashcards.reviewDone', { count: reviewed })}
-          </Typography>
-          <Typography variant="body1" color="text.secondary">
-            {summary}
-          </Typography>
-          {nextLine}
-        </Stack>
-        {undoButton}
-        {doneActions}
-      </Stack>
+      <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX]}>
+        <IconBadge>
+          <TaskAltOutlined />
+        </IconBadge>
+        <Box
+          sx={{
+            width: '100%',
+            maxWidth: 360,
+            my: 1,
+            display: 'grid',
+            gridTemplateColumns: '1fr 1fr',
+            gap: 1.5
+          }}
+        >
+          {(['good', 'again'] as const).map((value) => (
+            <Box
+              key={value}
+              sx={(theme) => ({
+                borderRadius: 3,
+                py: 2,
+                px: 1,
+                bgcolor: alpha(theme.palette[GRADE_COLORS[value]].main, 0.08)
+              })}
+            >
+              <Typography
+                component="p"
+                sx={{
+                  fontSize: '2rem',
+                  fontWeight: 700,
+                  lineHeight: 1.2,
+                  fontVariantNumeric: 'tabular-nums',
+                  color: `${GRADE_COLORS[value]}.main`
+                }}
+              >
+                {countOf(session.history, value)}
+              </Typography>
+              <Typography variant="body1" color="text.secondary">
+                {t(GRADE_LABEL_KEYS[value])}
+              </Typography>
+            </Box>
+          ))}
+        </Box>
+        {nextLine}
+        {reviewTomorrowButton}
+      </Paper>
     );
   }
 

@@ -12,6 +12,7 @@ import {
   removeAllFromReview,
   removeCard,
   restoreCard,
+  reviewEarly,
   sanitizeReviewStore,
   type ReviewCard,
   type ReviewGrade
@@ -86,5 +87,13 @@ export function useFlashcardReviews() {
     [setStore]
   );
 
-  return { store, grade, recordMisses, remove, add, addAll, removeAll, restore };
+  // Pull cards due later forward to today, to review them now.
+  const reviewNow = useCallback(
+    (cardIds: readonly string[]) => {
+      setStore((previous) => reviewEarly(previous, cardIds, dayNumber()));
+    },
+    [setStore]
+  );
+
+  return { store, grade, recordMisses, remove, add, addAll, removeAll, restore, reviewNow };
 }

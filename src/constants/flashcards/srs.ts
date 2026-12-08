@@ -205,16 +205,20 @@ export function restoreCard(
   return { ...store, cards: { ...store.cards, [cardId]: card } };
 }
 
-/** The next day after today with cards due, and how many fall due that day. */
+/**
+ * The next day after today with cards due, and how many fall due that day.
+ * `include` limits it to some cards (one review page's kind).
+ */
 export function nextReview(
   store: ReviewStore,
-  today: number
+  today: number,
+  include: (cardId: string) => boolean = () => true
 ): { day: number; count: number } | null {
   let day = Infinity;
   let count = 0;
 
-  for (const card of Object.values(store.cards)) {
-    if (card.due <= today || card.due > day) {
+  for (const [id, card] of Object.entries(store.cards)) {
+    if (card.due <= today || card.due > day || !include(id)) {
       continue;
     }
 
@@ -227,6 +231,37 @@ export function nextReview(
   }
 
   return count > 0 ? { day, count } : null;
+}
+
+/** Ids of the cards that fall due on `day`. */
+export function cardIdsDueOn(store: ReviewStore, day: number): string[] {
+  return Object.entries(store.cards)
+    .filter(([, card]) => card.due === day)
+    .map(([id]) => id);
+}
+
+/**
+ * Review some cards early: move each listed card that is due later to today.
+ * The rest of its schedule stays, so grading it works as on its own day.
+ */
+export function reviewEarly(
+  store: ReviewStore,
+  cardIds: readonly string[],
+  today: number
+): ReviewStore {
+  const cards = { ...store.cards };
+  let changed = false;
+
+  for (const id of cardIds) {
+    const card = cards[id];
+
+    if (card && card.due > today) {
+      cards[id] = { ...card, due: today };
+      changed = true;
+    }
+  }
+
+  return changed ? { ...store, cards } : store;
 }
 
 export function isDue(card: ReviewCard | undefined, today: number) {
