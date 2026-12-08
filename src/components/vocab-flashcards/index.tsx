@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
+import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
 import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
 import SwapHorizOutlined from '@mui/icons-material/SwapHorizOutlined';
 import { Box, Button, IconButton, Paper, Stack, Tooltip, Typography } from '@mui/material';
@@ -14,10 +14,13 @@ import { FuriganaText } from '@/components/furigana-text';
 import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
 import { openStudyMenu } from '@/features/flashcards/study-menu.ts';
 import { DeckProgress } from '@/components/deck-progress';
+import { FlashcardAsideSection, FlashcardStudyLayout } from '@/components/flashcard-study-layout';
+import { KeyboardShortcutList } from '@/components/keyboard-shortcut-list';
 import { SpeakButton } from '@/components/speak-button';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { focusVisibleSx } from '@/theme/focus.ts';
+import { FLASHCARD_MAX_WIDTH, FLASHCARD_MIN_HEIGHT } from '@/theme/flashcard.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { formatGrammarPatternDisplay } from '@/utils/grammar-highlight.ts';
@@ -63,9 +66,9 @@ function isLargeCard(type: FlashcardCardType) {
   return type !== 'phrase' && type !== 'grammar';
 }
 
-const FLASHCARD_JA_FONT_SIZE = '2.5rem';
+const FLASHCARD_JA_FONT_SIZE = { xs: '2.5rem', md: '3.25rem' };
 /** A grammar card shows a whole sentence, which would wrap badly at word size. */
-const FLASHCARD_SENTENCE_FONT_SIZE = '1.75rem';
+const FLASHCARD_SENTENCE_FONT_SIZE = { xs: '1.75rem', md: '2rem' };
 
 function japaneseFaceSx() {
   return {
@@ -89,6 +92,8 @@ type VocabFlashcardsProps = {
   loop?: boolean;
   /** Set to show the swap-sides button in the card corner. */
   onFrontChange?: (front: FlashcardFront) => void;
+  /** More side panel boxes, under the progress (wide screens only). */
+  asideExtra?: ReactNode;
 };
 
 type FlashcardFaceProps = {
@@ -145,7 +150,13 @@ function FlashcardFace({ item, locale, side, type, pattern }: FlashcardFaceProps
         fontWeight: 600,
         textAlign: 'center',
         userSelect: 'text',
-        ...(large ? { fontSize: `calc(${theme.typography.h5.fontSize} * 1.2)` } : {})
+        // A notch bigger from md, with the card.
+        fontSize: large
+          ? {
+              xs: `calc(${theme.typography.h5.fontSize} * 1.2)`,
+              md: `calc(${theme.typography.h5.fontSize} * 1.5)`
+            }
+          : { md: `calc(${theme.typography.h5.fontSize} * 1.2)` }
       })}
     >
       {item.meaning[locale]}
@@ -225,7 +236,7 @@ export function FlipCard({
         position: 'relative',
         display: 'grid',
         gridTemplateColumns: 'minmax(0, 1fr)',
-        minHeight: 220,
+        minHeight: FLASHCARD_MIN_HEIGHT,
         transformStyle: 'preserve-3d',
         cursor: 'pointer',
         WebkitTapHighlightColor: 'transparent',
@@ -335,7 +346,7 @@ export function FlashcardStage({
       cardType={card.type}
       askText={item.kanji ?? item.kana}
       collectionId={collectionId}
-      sx={{ position: 'relative', width: '100%', maxWidth: 420, mx: 'auto' }}
+      sx={{ position: 'relative', width: '100%', maxWidth: FLASHCARD_MAX_WIDTH, mx: 'auto' }}
     >
       <Box
         key={position}
@@ -430,7 +441,8 @@ export function VocabFlashcards({
   collectionId,
   onSwipeRight,
   loop = false,
-  onFrontChange
+  onFrontChange,
+  asideExtra
 }: VocabFlashcardsProps) {
   const { t } = useTranslation();
   const [session, setSession] = useState(() => startSession(cards));
@@ -488,71 +500,99 @@ export function VocabFlashcards({
     return () => window.removeEventListener('keydown', onKeyDown);
   });
 
+  const aside = !finished && (
+    <>
+      <FlashcardAsideSection>
+        <DeckProgress current={index + 1} total={deck.length} />
+      </FlashcardAsideSection>
+      {asideExtra}
+      <FlashcardAsideSection title={t('flashcards.studyShortcuts')}>
+        <KeyboardShortcutList
+          shortcuts={[
+            { keys: t('flashcards.shortcutSpace'), label: t('flashcards.shortcutFlip') },
+            { keys: '→', label: t('flashcards.shortcutNext') }
+          ]}
+        />
+      </FlashcardAsideSection>
+    </>
+  );
+
   return (
-    <Stack
-      spacing={2}
-      sx={{
-        width: '100%',
-        alignItems: 'center'
-      }}
-    >
-      {finished && (
-        <Typography variant="body1" color="text.secondary" sx={{ textAlign: 'center' }}>
-          {t('course.vocabIndexFlashcardsDone', { count: deck.length })}
-        </Typography>
-      )}
-      {!finished && <DeckProgress current={index + 1} total={deck.length} />}
-
-      {finished && (
-        <Button
-          variant="contained"
-          onClick={handleRestart}
-          sx={{ width: 'auto', px: 2.5, alignSelf: 'center' }}
-        >
-          {t('course.retry')}
-        </Button>
-      )}
-
-      {!finished && card && (
-        <>
-          <FlashcardStage
-            card={card}
-            position={session.step}
-            locale={locale}
-            front={front}
-            flipped={flipped}
-            onFlip={setFlipped}
-            onSwipeLeft={handleNext}
-            onSwipeRight={onSwipeRight && (() => onSwipeRight(card))}
-            collectionId={collectionId}
-            onFrontChange={onFrontChange}
-          />
-          <Stack
-            spacing={1}
-            sx={{
-              '&&': { mt: 4 },
-              alignItems: 'center',
-              width: '100%',
-              maxWidth: 420
-            }}
+    <FlashcardStudyLayout aside={aside}>
+      <Stack
+        spacing={2}
+        useFlexGap
+        sx={{
+          width: '100%',
+          alignItems: 'center'
+        }}
+      >
+        {finished && (
+          <Typography variant="body1" color="text.secondary" sx={{ textAlign: 'center' }}>
+            {t('course.vocabIndexFlashcardsDone', { count: deck.length })}
+          </Typography>
+        )}
+        {/* From lg the progress sits in the side panel. */}
+        {!finished && (
+          <Box
+            sx={{ width: '100%', display: { xs: 'flex', lg: 'none' }, justifyContent: 'center' }}
           >
-            <Button
-              variant="contained"
-              onClick={handleNext}
-              fullWidth
-              aria-keyshortcuts="ArrowRight"
+            <DeckProgress current={index + 1} total={deck.length} />
+          </Box>
+        )}
+
+        {finished && (
+          <Button
+            variant="contained"
+            onClick={handleRestart}
+            sx={{ width: 'auto', px: 2.5, alignSelf: 'center' }}
+          >
+            {t('course.retry')}
+          </Button>
+        )}
+
+        {!finished && card && (
+          <>
+            <FlashcardStage
+              card={card}
+              position={session.step}
+              locale={locale}
+              front={front}
+              flipped={flipped}
+              onFlip={setFlipped}
+              onSwipeLeft={handleNext}
+              onSwipeRight={onSwipeRight && (() => onSwipeRight(card))}
+              collectionId={collectionId}
+              onFrontChange={onFrontChange}
+            />
+            <Stack
+              spacing={1}
               sx={{
-                px: 2.5,
-                minHeight: 48,
-                textTransform: 'none',
-                fontWeight: 600
+                // 32px above, with the 16px gap.
+                '&&': { mt: 2 },
+                alignItems: 'center',
+                width: '100%',
+                maxWidth: FLASHCARD_MAX_WIDTH
               }}
             >
-              {t('course.vocabIndexFlashcardsNext')}
-            </Button>
-          </Stack>
-        </>
-      )}
-    </Stack>
+              <Button
+                variant="contained"
+                onClick={handleNext}
+                fullWidth
+                aria-keyshortcuts="ArrowRight"
+                sx={{
+                  px: 2.5,
+                  minHeight: 48,
+                  textTransform: 'none',
+                  fontWeight: 600
+                }}
+              >
+                {t('course.vocabIndexFlashcardsNext')}
+              </Button>
+            </Stack>
+          </>
+        )}
+      </Stack>
+    </FlashcardStudyLayout>
   );
 }

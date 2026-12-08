@@ -1,6 +1,7 @@
 import { Box, Typography } from '@mui/material';
 import { alpha } from '@mui/material/styles';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { FLASHCARD_MAX_WIDTH } from '@/theme/flashcard.ts';
 
 type DeckProgressProps = {
   /** 1-based position of the card on screen. */
@@ -18,7 +19,7 @@ export function DeckProgress({ current, total }: DeckProgressProps) {
   const percent = total > 0 ? Math.min(100, (current / total) * 100) : 0;
 
   return (
-    <Box sx={{ width: '100%', maxWidth: 420 }}>
+    <Box sx={{ width: '100%', maxWidth: FLASHCARD_MAX_WIDTH }}>
       <Box
         sx={{
           display: 'flex',

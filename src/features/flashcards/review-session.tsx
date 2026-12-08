@@ -4,9 +4,11 @@ import { useEffect, useState } from 'react';
 import EventAvailableOutlined from '@mui/icons-material/EventAvailableOutlined';
 import TaskAltOutlined from '@mui/icons-material/TaskAltOutlined';
 import UndoOutlined from '@mui/icons-material/UndoOutlined';
-import { Box, Button, Paper, Stack, Typography } from '@mui/material';
+import { Box, Button, Paper, Stack, Typography, type SxProps, type Theme } from '@mui/material';
 import { alpha } from '@mui/material/styles';
 import { DeckProgress } from '@/components/deck-progress';
+import { FlashcardAsideSection, FlashcardStudyLayout } from '@/components/flashcard-study-layout';
+import { KeyboardShortcutList } from '@/components/keyboard-shortcut-list';
 import { IconBadge } from '@/components/icon-badge';
 import { FlashcardStage, isOwnKeyTarget, type VocabFlashcard } from '@/components/vocab-flashcards';
 import {
@@ -20,6 +22,7 @@ import {
 } from '@/constants/flashcards/srs.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { FLASHCARD_MAX_WIDTH } from '@/theme/flashcard.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import type { FlashcardFront } from '@/types/course.ts';
@@ -74,6 +77,56 @@ const END_CARD_SX = {
   gap: 1.5,
   textAlign: 'center'
 } as const;
+
+type ReviewStatTilesProps = {
+  good: number;
+  again: number;
+  sx?: SxProps<Theme>;
+};
+
+/** Got it / Not yet counts side by side, each on a light tint of its grade color. */
+function ReviewStatTiles({ good, again, sx }: ReviewStatTilesProps) {
+  const { t } = useTranslation();
+  const counts: Record<ReviewGrade, number> = { good, again };
+
+  return (
+    <Box
+      sx={[
+        { width: '100%', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 1.5 },
+        ...(Array.isArray(sx) ? sx : [sx])
+      ]}
+    >
+      {(['good', 'again'] as const).map((value) => (
+        <Box
+          key={value}
+          sx={(theme) => ({
+            borderRadius: 3,
+            py: 2,
+            px: 1,
+            textAlign: 'center',
+            bgcolor: alpha(theme.palette[GRADE_COLORS[value]].main, 0.08)
+          })}
+        >
+          <Typography
+            component="p"
+            sx={{
+              fontSize: '2rem',
+              fontWeight: 700,
+              lineHeight: 1.2,
+              fontVariantNumeric: 'tabular-nums',
+              color: `${GRADE_COLORS[value]}.main`
+            }}
+          >
+            {counts[value]}
+          </Typography>
+          <Typography variant="body1" color="text.secondary">
+            {t(GRADE_LABEL_KEYS[value])}
+          </Typography>
+        </Box>
+      ))}
+    </Box>
+  );
+}
 
 function countOf(history: HistoryEntry[], action: ReviewGrade) {
   return history.filter((entry) => entry.action === action).length;
@@ -238,44 +291,11 @@ export function ReviewSession({
         <IconBadge>
           <TaskAltOutlined />
         </IconBadge>
-        <Box
-          sx={{
-            width: '100%',
-            maxWidth: 360,
-            my: 1,
-            display: 'grid',
-            gridTemplateColumns: '1fr 1fr',
-            gap: 1.5
-          }}
-        >
-          {(['good', 'again'] as const).map((value) => (
-            <Box
-              key={value}
-              sx={(theme) => ({
-                borderRadius: 3,
-                py: 2,
-                px: 1,
-                bgcolor: alpha(theme.palette[GRADE_COLORS[value]].main, 0.08)
-              })}
-            >
-              <Typography
-                component="p"
-                sx={{
-                  fontSize: '2rem',
-                  fontWeight: 700,
-                  lineHeight: 1.2,
-                  fontVariantNumeric: 'tabular-nums',
-                  color: `${GRADE_COLORS[value]}.main`
-                }}
-              >
-                {countOf(session.history, value)}
-              </Typography>
-              <Typography variant="body1" color="text.secondary">
-                {t(GRADE_LABEL_KEYS[value])}
-              </Typography>
-            </Box>
-          ))}
-        </Box>
+        <ReviewStatTiles
+          good={countOf(session.history, 'good')}
+          again={countOf(session.history, 'again')}
+          sx={{ maxWidth: 360, my: 1 }}
+        />
         {nextLine}
         {reviewTomorrowButton}
       </Paper>
@@ -290,55 +310,86 @@ export function ReviewSession({
     lineHeight: 1.2
   } as const;
 
+  const aside = (
+    <>
+      <FlashcardAsideSection>
+        <Box sx={{ mb: 2 }}>
+          <DeckProgress current={session.index + 1} total={queue.length} />
+        </Box>
+        <ReviewStatTiles
+          good={countOf(session.history, 'good')}
+          again={countOf(session.history, 'again')}
+        />
+      </FlashcardAsideSection>
+      <FlashcardAsideSection title={t('flashcards.studyShortcuts')}>
+        <KeyboardShortcutList
+          shortcuts={[
+            { keys: t('flashcards.shortcutSpace'), label: t('flashcards.shortcutFlip') },
+            { keys: '2', label: t('flashcards.reviewGood') },
+            { keys: '1', label: t('flashcards.reviewAgain') },
+            { keys: 'Z', label: t('flashcards.reviewUndo') }
+          ]}
+        />
+      </FlashcardAsideSection>
+    </>
+  );
+
   return (
-    <Stack spacing={2} sx={{ width: '100%', alignItems: 'center' }}>
-      <DeckProgress current={session.index + 1} total={queue.length} />
+    <FlashcardStudyLayout aside={aside}>
+      {/* Gap, not margins: the hidden progress above the card leaves no space, so the card lines up with the side panel. */}
+      <Stack spacing={2} useFlexGap sx={{ width: '100%', alignItems: 'center' }}>
+        {/* From lg the progress sits in the side panel. */}
+        <Box sx={{ width: '100%', display: { xs: 'flex', lg: 'none' }, justifyContent: 'center' }}>
+          <DeckProgress current={session.index + 1} total={queue.length} />
+        </Box>
 
-      <FlashcardStage
-        card={card}
-        position={session.history.length}
-        locale={locale}
-        front={front}
-        flipped={session.flipped}
-        onFlip={(flipped) => setSession((previous) => ({ ...previous, flipped }))}
-        onSwipeLeft={() => act('again')}
-        onSwipeRight={() => act('good')}
-        onFrontChange={onFrontChange}
-      />
+        <FlashcardStage
+          card={card}
+          position={session.history.length}
+          locale={locale}
+          front={front}
+          flipped={session.flipped}
+          onFlip={(flipped) => setSession((previous) => ({ ...previous, flipped }))}
+          onSwipeLeft={() => act('again')}
+          onSwipeRight={() => act('good')}
+          onFrontChange={onFrontChange}
+        />
 
-      <Box
-        role="group"
-        aria-label={t('flashcards.reviewGradeLabel')}
-        sx={{
-          '&&': { mt: 4 },
-          width: '100%',
-          maxWidth: 420,
-          display: 'grid',
-          gridTemplateColumns: '1fr',
-          gap: 1
-        }}
-      >
-        {/* "Got it" on top; the keys stay 1 = not yet, 2 = got it. */}
-        {[...REVIEW_GRADES].reverse().map((value) => (
-          <Button
-            key={value}
-            variant="outlined"
-            color={GRADE_COLORS[value]}
-            onClick={() => act(value)}
-            aria-keyshortcuts={String(REVIEW_GRADES.indexOf(value) + 1)}
-            sx={buttonSx}
-          >
-            <Box component="span" sx={{ fontWeight: 600 }}>
-              {t(GRADE_LABEL_KEYS[value])}
-            </Box>
-            <Box component="span" sx={{ color: 'text.secondary', fontWeight: 400 }}>
-              {formatInterval(nextInterval(store.cards[card.id], value))}
-            </Box>
-          </Button>
-        ))}
-      </Box>
+        <Box
+          role="group"
+          aria-label={t('flashcards.reviewGradeLabel')}
+          sx={{
+            // 32px above, with the 16px gap.
+            '&&': { mt: 2 },
+            width: '100%',
+            maxWidth: FLASHCARD_MAX_WIDTH,
+            display: 'grid',
+            gridTemplateColumns: '1fr',
+            gap: 1
+          }}
+        >
+          {/* "Got it" on top; the keys stay 1 = not yet, 2 = got it. */}
+          {[...REVIEW_GRADES].reverse().map((value) => (
+            <Button
+              key={value}
+              variant="outlined"
+              color={GRADE_COLORS[value]}
+              onClick={() => act(value)}
+              aria-keyshortcuts={String(REVIEW_GRADES.indexOf(value) + 1)}
+              sx={buttonSx}
+            >
+              <Box component="span" sx={{ fontWeight: 600 }}>
+                {t(GRADE_LABEL_KEYS[value])}
+              </Box>
+              <Box component="span" sx={{ color: 'text.secondary', fontWeight: 400 }}>
+                {formatInterval(nextInterval(store.cards[card.id], value))}
+              </Box>
+            </Button>
+          ))}
+        </Box>
 
-      {undoButton}
-    </Stack>
+        {undoButton}
+      </Stack>
+    </FlashcardStudyLayout>
   );
 }
