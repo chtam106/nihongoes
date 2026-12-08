@@ -18,6 +18,7 @@ import {
 } from '@mui/material';
 import { LocaleLink as RouterLink } from '@/components/locale-link';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
+import { FlashcardAsideSection } from '@/components/flashcard-study-layout';
 import { PageContainer } from '@/components/page-container';
 import {
   flashcardCollectionHref,
@@ -100,6 +101,41 @@ function CollectionStudy({ collectionId }: CollectionStudyProps) {
   const { previous, next } = adjacentDefaultCollections(collections, collectionId, locale);
   const onListCount = cards.filter((card) => card.id in reviews.cards).length;
 
+  const allOnList = onListCount === cards.length;
+  // `short`: in the side panel, under its "Review list" title, so the labels drop
+  // the words the title already says and each button fills the box, text left.
+  const reviewButtons = (short: boolean) => {
+    const sx = short
+      ? { textTransform: 'none', fontWeight: 600, justifyContent: 'flex-start', px: 1 }
+      : { textTransform: 'none', fontWeight: 600 };
+    const addLabel = short
+      ? t(allOnList ? 'flashcards.studyAllAdded' : 'flashcards.studyAddAll')
+      : t(allOnList ? 'flashcards.reviewAllOnList' : 'flashcards.reviewAddAll');
+
+    return (
+      <>
+        <Button
+          startIcon={<PlaylistAddOutlined />}
+          disabled={allOnList}
+          fullWidth={short}
+          onClick={() => addAll(cards.map((card) => card.id))}
+          sx={sx}
+        >
+          {addLabel}
+        </Button>
+        <Button
+          startIcon={<PlaylistRemoveOutlined />}
+          disabled={onListCount === 0}
+          fullWidth={short}
+          onClick={() => setConfirmRemoveAll(true)}
+          sx={sx}
+        >
+          {short ? t('flashcards.studyRemoveAll') : t('flashcards.reviewRemoveAll')}
+        </Button>
+      </>
+    );
+  };
+
   return (
     <PageContainer bottomGutter>
       <Stack spacing={2}>
@@ -108,29 +144,18 @@ function CollectionStudy({ collectionId }: CollectionStudyProps) {
             title={collection?.name ?? ''}
             items={[{ label: t('flashcards.title'), to: flashcardsListPath(listTab) }]}
           />
-          {/* Right under the collection name, left-aligned with it (text buttons pull in their padding). */}
+          {/* Right under the collection name, left-aligned with it (text buttons pull in
+              their padding). From lg they sit in the side panel instead. */}
           {collection && cards.length > 0 && ready && (
             <Box
-              sx={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', ml: -1 }}
+              sx={{
+                display: { xs: 'flex', lg: 'none' },
+                flexDirection: 'column',
+                alignItems: 'flex-start',
+                ml: -1
+              }}
             >
-              <Button
-                startIcon={<PlaylistAddOutlined />}
-                disabled={onListCount === cards.length}
-                onClick={() => addAll(cards.map((card) => card.id))}
-                sx={{ textTransform: 'none', fontWeight: 600 }}
-              >
-                {onListCount === cards.length
-                  ? t('flashcards.reviewAllOnList')
-                  : t('flashcards.reviewAddAll')}
-              </Button>
-              <Button
-                startIcon={<PlaylistRemoveOutlined />}
-                disabled={onListCount === 0}
-                onClick={() => setConfirmRemoveAll(true)}
-                sx={{ textTransform: 'none', fontWeight: 600 }}
-              >
-                {t('flashcards.reviewRemoveAll')}
-              </Button>
+              {reviewButtons(false)}
             </Box>
           )}
         </Stack>
@@ -173,6 +198,19 @@ function CollectionStudy({ collectionId }: CollectionStudyProps) {
             front={front}
             onFrontChange={setFront}
             onSwipeRight={(card) => add(card.id)}
+            asideExtra={
+              <FlashcardAsideSection title={t('flashcards.studyReviewList')}>
+                <Typography variant="body1" color="text.secondary" sx={{ mb: 1 }}>
+                  {t('flashcards.studyReviewListCount', {
+                    count: onListCount,
+                    total: cards.length
+                  })}
+                </Typography>
+                <Box sx={{ display: 'flex', flexDirection: 'column', mx: -1 }}>
+                  {reviewButtons(true)}
+                </Box>
+              </FlashcardAsideSection>
+            }
             collectionId={isDefaultCollectionId(collection.id) ? undefined : collection.id}
             loop
           />

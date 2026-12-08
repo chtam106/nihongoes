@@ -122,7 +122,8 @@ function DailyReview({ kind }: DailyReviewProps) {
         <Heading component="h1">{t(TITLE_KEYS[kind])}</Heading>
         <Stack spacing={0.5}>
           <HintText>{t('flashcards.reviewIntro')}</HintText>
-          <HintText>{t('flashcards.reviewHowTo')}</HintText>
+          {/* From lg the side panel lists the shortcuts. */}
+          <HintText sx={{ display: { lg: 'none' } }}>{t('flashcards.reviewHowTo')}</HintText>
         </Stack>
         {ready && (
           <Stack spacing={1} sx={{ alignItems: 'flex-start' }}>

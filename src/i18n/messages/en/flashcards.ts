@@ -96,6 +96,15 @@ export const flashcards = {
   reviewRemoveAllKeep: 'Keep',
   reviewRemove: 'Remove from review list',
   reviewUndo: 'Undo',
+  studyShortcuts: 'Keyboard shortcuts',
+  studyReviewList: 'Review list',
+  studyReviewListCount: '{count} / {total} cards on the list',
+  studyAddAll: 'Add all',
+  studyAllAdded: 'All added',
+  studyRemoveAll: 'Remove all',
+  shortcutSpace: 'Space',
+  shortcutFlip: 'Flip the card',
+  shortcutNext: 'Next card',
   reviewNextTomorrow:
     '{count, plural, one {# card is due tomorrow.} other {# cards are due tomorrow.}}',
   reviewNextIn:
