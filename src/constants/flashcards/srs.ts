@@ -233,16 +233,24 @@ export function nextReview(
   return count > 0 ? { day, count } : null;
 }
 
-/** Ids of the cards that fall due on `day`. */
-export function cardIdsDueOn(store: ReviewStore, day: number): string[] {
+/** Not remembered yet: graded "again" (or missed in a quiz) and not remembered since. */
+export function isMissed(card: ReviewCard) {
+  return card.interval === 0;
+}
+
+/**
+ * Ids of the not-remembered cards that fall due on `day`. Cards remembered
+ * earlier keep their own day and are left out.
+ */
+export function missedCardIdsDueOn(store: ReviewStore, day: number): string[] {
   return Object.entries(store.cards)
-    .filter(([, card]) => card.due === day)
+    .filter(([, card]) => card.due === day && isMissed(card))
     .map(([id]) => id);
 }
 
 /**
- * Review some cards early: move each listed card that is due later to today.
- * The rest of its schedule stays, so grading it works as on its own day.
+ * Review not-remembered cards early: move each listed one that is due later to
+ * today. A remembered card keeps its day, so its spacing is not cut short.
  */
 export function reviewEarly(
   store: ReviewStore,
@@ -255,7 +263,7 @@ export function reviewEarly(
   for (const id of cardIds) {
     const card = cards[id];
 
-    if (card && card.due > today) {
+    if (card && card.due > today && isMissed(card)) {
       cards[id] = { ...card, due: today };
       changed = true;
     }

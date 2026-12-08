@@ -123,11 +123,23 @@ function FlashcardFace({ item, locale, side, type, pattern }: FlashcardFaceProps
         >
           <FuriganaText text={item.kana} ruby={item.ruby} />
         </Typography>
+        {/* The pattern as a label, not another sentence: dark text on a quiet grey pill. */}
         <Typography
           component="p"
           lang="ja"
-          color="text.secondary"
-          sx={{ fontFamily: FONT_FAMILY_JP, textAlign: 'center', userSelect: 'text' }}
+          sx={[
+            {
+              borderRadius: 2,
+              bgcolor: 'grey.200',
+              color: 'text.primary',
+              px: 1.5,
+              py: 0.5,
+              fontFamily: FONT_FAMILY_JP,
+              fontWeight: 500,
+              textAlign: 'center',
+              userSelect: 'text'
+            }
+          ]}
         >
           {formatGrammarPatternDisplay(pattern)}
         </Typography>

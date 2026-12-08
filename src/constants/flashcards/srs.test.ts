@@ -3,7 +3,6 @@ import {
   addAllToReview,
   addToReview,
   applyGrade,
-  cardIdsDueOn,
   dayNumber,
   dueCardIds,
   EMPTY_REVIEW_STORE,
@@ -16,6 +15,7 @@ import {
   nextReview,
   promptDueCardIds,
   restoreCard,
+  missedCardIdsDueOn,
   reviewEarly,
   sanitizeReviewStore,
   type ReviewCard,
@@ -328,24 +328,26 @@ describe('reviewEarly', () => {
   const store: ReviewStore = {
     cards: {
       today: card({ due: TODAY }),
-      tomorrow1: card({ due: TODAY + 1 }),
+      remembered: card({ due: TODAY + 1, interval: 3 }),
+      tomorrow1: card({ due: TODAY + 1, interval: 0 }),
       tomorrow2: card({ due: TODAY + 1, interval: 0 }),
-      later: card({ due: TODAY + 9 })
+      later: card({ due: TODAY + 9, interval: 0 })
     },
     newDay: 0,
     newCount: 0
   };
 
-  it('lists the cards due on a day', () => {
-    expect(cardIdsDueOn(store, TODAY + 1).sort()).toEqual(['tomorrow1', 'tomorrow2']);
+  it('lists only the not-remembered cards due on a day', () => {
+    expect(missedCardIdsDueOn(store, TODAY + 1).sort()).toEqual(['tomorrow1', 'tomorrow2']);
   });
 
-  it('moves the listed cards to today and keeps the rest of their schedule', () => {
-    const next = reviewEarly(store, ['tomorrow1', 'tomorrow2', 'missing'], TODAY);
+  it('moves the listed missed cards to today and keeps the rest of their schedule', () => {
+    const next = reviewEarly(store, ['tomorrow1', 'tomorrow2', 'remembered', 'missing'], TODAY);
 
     expect(dueCardIds(next, TODAY).sort()).toEqual(['today', 'tomorrow1', 'tomorrow2']);
     expect(next.cards.tomorrow1).toEqual({ ...store.cards.tomorrow1, due: TODAY });
     expect(next.cards.later).toBe(store.cards.later);
+    expect(next.cards.remembered).toBe(store.cards.remembered);
     expect(reviewEarly(store, ['today'], TODAY)).toBe(store);
   });
 });

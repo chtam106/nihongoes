@@ -113,5 +113,5 @@ export const flashcards = {
   reviewIntervalMonths: 'ôn lại sau {count} tháng',
   reviewIntervalYears: 'ôn lại sau {count} năm',
   reviewNothing: 'Hôm nay không còn card nào cần ôn.',
-  reviewTomorrowNow: 'Ôn luôn {count} card của ngày mai'
+  reviewTomorrowNow: 'Ôn lại ngay {count} card chưa nhớ'
 };
