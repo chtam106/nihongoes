@@ -468,6 +468,15 @@ export const n5Lesson3: Lesson = {
   grammar: [
     {
       pattern: 'ここ / そこ / あそこ / こちら / そちら / あちら',
+      flashcardSentence: {
+        jp: '受付は こちらです。',
+        romaji: 'Uketsuke wa kochira desu.',
+        meaning: { en: 'The reception desk is this way.', vi: 'Quầy lễ tân ở phía này.' },
+        ruby: [
+          { base: '受', reading: 'うけ' },
+          { base: '付', reading: 'つけ' }
+        ]
+      },
       highlights: [['ここ', 'そこ', 'あそこ'], ['こちら', 'そちら', 'あちら'], 'は', 'です'],
       title: {
         en: 'ここ / そこ / あそこ / こちら / そちら / あちら',
@@ -515,6 +524,16 @@ export const n5Lesson3: Lesson = {
     },
     {
       pattern: 'N は 〜です',
+      flashcardSentence: {
+        jp: '食堂は 2階です。',
+        romaji: 'Shokudō wa nikai desu.',
+        meaning: { en: 'The cafeteria is on the second floor.', vi: 'Nhà ăn ở tầng 2.' },
+        ruby: [
+          { base: '食', reading: 'しょく' },
+          { base: '堂', reading: 'どう' },
+          { base: '階', reading: 'かい' }
+        ]
+      },
       highlights: ['は', 'です'],
       title: { en: 'Noun + です for location', vi: 'Danh từ は です (địa điểm)' },
       explanation: {
@@ -557,6 +576,16 @@ export const n5Lesson3: Lesson = {
     },
     {
       pattern: 'N は どこ / どちら ですか',
+      flashcardSentence: {
+        jp: '会議室は どこですか。',
+        romaji: 'Kaigishitsu wa doko desu ka.',
+        meaning: { en: 'Where is the meeting room?', vi: 'Phòng họp ở đâu?' },
+        ruby: [
+          { base: '会', reading: 'かい' },
+          { base: '議', reading: 'ぎ' },
+          { base: '室', reading: 'しつ' }
+        ]
+      },
       highlights: [['どこ', 'どちら'], 'は', 'です', 'か'],
       title: { en: 'どこ / どちら (questions)', vi: 'どこ / どちら (câu hỏi)' },
       explanation: {
@@ -614,6 +643,11 @@ export const n5Lesson3: Lesson = {
     },
     {
       pattern: 'どこ の N です',
+      flashcardSentence: {
+        jp: 'それは どこの ワインですか。',
+        romaji: 'Sore wa doko no wain desu ka.',
+        meaning: { en: 'Where is that wine from?', vi: 'Rượu vang đó của nước nào?' }
+      },
       highlights: ['どこ', 'の', 'です'],
       title: { en: 'Where it is from (どこの)', vi: 'Xuất xứ (どこの)' },
       explanation: {
@@ -674,6 +708,16 @@ export const n5Lesson3: Lesson = {
     },
     {
       pattern: 'お + N',
+      flashcardSentence: {
+        jp: 'お名前は 何ですか。',
+        romaji: 'Onamae wa nan desu ka.',
+        meaning: { en: 'What is your name?', vi: 'Tên của bạn là gì?' },
+        ruby: [
+          { base: '名', reading: 'な' },
+          { base: '前', reading: 'まえ' },
+          { base: '何', reading: 'なん' }
+        ]
+      },
       highlights: ['お', 'どちら', 'です', 'か'],
       title: { en: 'Honorific prefix お', vi: 'Tiền tố lịch sự お' },
       explanation: {

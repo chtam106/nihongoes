@@ -459,6 +459,16 @@ export const n4Lesson49: Lesson = {
   grammar: [
     {
       pattern: 'V-られます (sonkeigo)',
+      flashcardSentence: {
+        jp: '部長は もう 帰られました。',
+        romaji: 'Buchō wa mō kaeraremashita.',
+        meaning: { en: 'The manager has already gone home.', vi: 'Trưởng phòng đã về rồi.' },
+        ruby: [
+          { base: '部', reading: 'ぶ' },
+          { base: '長', reading: 'ちょう' },
+          { base: '帰', reading: 'かえ' }
+        ]
+      },
       highlights: ['られ'],
       title: { en: 'Passive as honorific (sonkeigo)', vi: 'Thể bị động làm kính ngữ' },
       explanation: {
@@ -509,6 +519,18 @@ export const n4Lesson49: Lesson = {
     },
     {
       pattern: 'お V-ます-stem になります',
+      flashcardSentence: {
+        jp: '先生は 何時に お戻りに なりますか。',
+        romaji: 'Sensei wa nanji ni omodori ni narimasu ka.',
+        meaning: { en: 'What time will the teacher be back?', vi: 'Mấy giờ thầy sẽ quay lại ạ?' },
+        ruby: [
+          { base: '先', reading: 'せん' },
+          { base: '生', reading: 'せい' },
+          { base: '何', reading: 'なん' },
+          { base: '時', reading: 'じ' },
+          { base: '戻', reading: 'もど' }
+        ]
+      },
       highlights: ['お', 'に', 'なり'],
       title: { en: 'おV-ます-stem になります', vi: 'お V-ます-stem になります' },
       explanation: {
@@ -537,6 +559,21 @@ export const n4Lesson49: Lesson = {
     },
     {
       pattern: 'Special honorific verbs',
+      flashcardSentence: {
+        jp: '社長は いま 会議室に いらっしゃいます。',
+        romaji: 'Shachō wa ima kaigishitsu ni irasshaimasu.',
+        meaning: {
+          en: 'The president is in the meeting room now.',
+          vi: 'Giám đốc hiện đang ở phòng họp.'
+        },
+        ruby: [
+          { base: '社', reading: 'しゃ' },
+          { base: '長', reading: 'ちょう' },
+          { base: '会', reading: 'かい' },
+          { base: '議', reading: 'ぎ' },
+          { base: '室', reading: 'しつ' }
+        ]
+      },
       highlights: ['いらっしゃ', '召し上が', 'おっしゃ', 'なさ', 'ご覧', 'ご存じ'],
       title: { en: 'Special honorific verbs', vi: 'Động từ kính ngữ đặc biệt' },
       explanation: {
@@ -593,6 +630,12 @@ export const n4Lesson49: Lesson = {
     },
     {
       pattern: 'お/ご 〜 ください',
+      flashcardSentence: {
+        jp: 'どうぞ お座り ください。',
+        romaji: 'Dōzo osuwari kudasai.',
+        meaning: { en: 'Please have a seat.', vi: 'Xin mời ngồi.' },
+        ruby: [{ base: '座', reading: 'すわ' }]
+      },
       highlights: ['ください'],
       title: { en: 'Polite requests (お/ご 〜 ください)', vi: 'Nhờ lịch sự (お/ご 〜 ください)' },
       explanation: {
@@ -626,6 +669,16 @@ export const n4Lesson49: Lesson = {
     },
     {
       pattern: 'お/ご prefixes',
+      flashcardSentence: {
+        jp: 'お子さんは お元気ですか。',
+        romaji: 'Okosan wa ogenki desu ka.',
+        meaning: { en: 'How are your children?', vi: 'Các cháu nhà anh có khỏe không?' },
+        ruby: [
+          { base: '子', reading: 'こ' },
+          { base: '元', reading: 'げん' },
+          { base: '気', reading: 'き' }
+        ]
+      },
       highlights: ['お', 'ご'],
       title: { en: 'Honorific お/ご prefixes', vi: 'Tiền tố kính ngữ お/ご' },
       explanation: {

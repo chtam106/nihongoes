@@ -66,6 +66,9 @@ export const flashcards = {
   reviewVocabTitle: 'Ôn từ vựng',
   reviewGrammarTitle: 'Ôn ngữ pháp',
   reviewIntro: 'Card đã nhớ sẽ quay lại thưa dần, card chưa nhớ sẽ quay lại vào ngày mai.',
+  grammarDetails: 'Xem chi tiết',
+  grammarDetailsClose: 'Đóng',
+  reviewFlipHint: 'Bấm vào card để lật mặt.',
   reviewHowTo:
     'Bấm vào card để lật mặt. Phím tắt: phím cách để lật card, 1-2 để chọn, Z để hoàn tác. Trên điện thoại: vuốt phải là Đã nhớ, vuốt trái là Chưa nhớ.',
   missesQueued: 'Các card trả lời sai sẽ được ôn lại vào ngày mai trong',

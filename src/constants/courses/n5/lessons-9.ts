@@ -686,6 +686,17 @@ export const n5Lesson9: Lesson = {
   grammar: [
     {
       pattern: 'N が あります / わかります / 好きです / 嫌いです / 上手です / 下手です',
+      flashcardSentence: {
+        jp: 'マリアさんは 料理が 上手です。',
+        romaji: 'Maria-san wa ryōri ga jōzu desu.',
+        meaning: { en: 'Maria is good at cooking.', vi: 'Chị Maria nấu ăn giỏi.' },
+        ruby: [
+          { base: '料', reading: 'りょう' },
+          { base: '理', reading: 'り' },
+          { base: '上', reading: 'じょう' },
+          { base: '手', reading: 'ず' }
+        ]
+      },
       patternRuby: [
         { base: '好', reading: 'す' },
         { base: '嫌', reading: 'きら' },
@@ -767,6 +778,16 @@ export const n5Lesson9: Lesson = {
     },
     {
       pattern: 'どんな N が 好きですか',
+      flashcardSentence: {
+        jp: 'どんな 音楽が 好きですか。',
+        romaji: 'Donna ongaku ga suki desu ka.',
+        meaning: { en: 'What kind of music do you like?', vi: 'Bạn thích loại nhạc nào?' },
+        ruby: [
+          { base: '音', reading: 'おん' },
+          { base: '楽', reading: 'がく' },
+          { base: '好', reading: 'す' }
+        ]
+      },
       patternRuby: [{ base: '好', reading: 'す' }],
       highlights: ['どんな', 'が', '好き', 'です', 'か'],
       title: { en: 'What kind of ~ do you like?', vi: 'Thích loại ~ nào?' },
@@ -792,6 +813,17 @@ export const n5Lesson9: Lesson = {
     },
     {
       pattern: 'よく / だいたい / たくさん / 少し / あまり / 全然',
+      flashcardSentence: {
+        jp: '日本語が 少し わかります。',
+        romaji: 'Nihongo ga sukoshi wakarimasu.',
+        meaning: { en: 'I understand a little Japanese.', vi: 'Tôi hiểu một chút tiếng Nhật.' },
+        ruby: [
+          { base: '日', reading: 'に' },
+          { base: '本', reading: 'ほん' },
+          { base: '語', reading: 'ご' },
+          { base: '少', reading: 'すこ' }
+        ]
+      },
       patternRuby: [
         { base: '少', reading: 'すこ' },
         { base: '全', reading: 'ぜん' },
@@ -861,6 +893,20 @@ export const n5Lesson9: Lesson = {
     },
     {
       pattern: '～から、～',
+      flashcardSentence: {
+        jp: '用事が ありますから、早く 帰ります。',
+        romaji: 'Yōji ga arimasu kara, hayaku kaerimasu.',
+        meaning: {
+          en: "I have something to do, so I'll go home early.",
+          vi: 'Tôi có việc nên sẽ về sớm.'
+        },
+        ruby: [
+          { base: '用', reading: 'よう' },
+          { base: '事', reading: 'じ' },
+          { base: '早', reading: 'はや' },
+          { base: '帰', reading: 'かえ' }
+        ]
+      },
       highlights: ['から'],
       title: { en: 'Reason with から (mid-sentence)', vi: 'Lý do với から (giữa câu)' },
       explanation: {
@@ -917,6 +963,12 @@ export const n5Lesson9: Lesson = {
     },
     {
       pattern: 'どうして',
+      flashcardSentence: {
+        jp: 'どうして きのう 来ませんでしたか。',
+        romaji: 'Dōshite kinō kimasen deshita ka.',
+        meaning: { en: "Why didn't you come yesterday?", vi: 'Sao hôm qua bạn không đến?' },
+        ruby: [{ base: '来', reading: 'き' }]
+      },
       highlights: ['どうして', 'から'],
       title: { en: 'Asking why (どうして)', vi: 'Hỏi tại sao (どうして)' },
       explanation: {

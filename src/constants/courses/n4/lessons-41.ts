@@ -542,6 +542,20 @@ export const n4Lesson41: Lesson = {
   grammar: [
     {
       pattern: 'N を あげます / N を くれます / N を もらいます',
+      flashcardSentence: {
+        jp: '先生に 辞書を いただきました。',
+        romaji: 'Sensei ni jisho o itadakimashita.',
+        meaning: {
+          en: 'I received a dictionary from my teacher.',
+          vi: 'Tôi đã được thầy tặng một cuốn từ điển.'
+        },
+        ruby: [
+          { base: '先', reading: 'せん' },
+          { base: '生', reading: 'せい' },
+          { base: '辞', reading: 'じ' },
+          { base: '書', reading: 'しょ' }
+        ]
+      },
       highlights: ['を', 'あげ', 'くれ', 'もら'],
       title: { en: 'Giving and receiving things', vi: 'Cho và nhận đồ vật' },
       explanation: {
@@ -613,6 +627,17 @@ export const n4Lesson41: Lesson = {
     },
     {
       pattern: '～て あげます / ～て もらいます / ～て くれます',
+      flashcardSentence: {
+        jp: '友達が 傘を 貸して くれました。',
+        romaji: 'Tomodachi ga kasa o kashite kuremashita.',
+        meaning: { en: 'My friend lent me an umbrella.', vi: 'Bạn tôi đã cho tôi mượn ô.' },
+        ruby: [
+          { base: '友', reading: 'とも' },
+          { base: '達', reading: 'だち' },
+          { base: '傘', reading: 'かさ' },
+          { base: '貸', reading: 'か' }
+        ]
+      },
       highlights: ['て', 'あげ', 'もら', 'くれ'],
       title: { en: 'Giving and receiving actions', vi: 'Cho và nhận hành vi' },
       explanation: {
@@ -680,6 +705,19 @@ export const n4Lesson41: Lesson = {
     },
     {
       pattern: '～て ください / ～ていただけませんか',
+      flashcardSentence: {
+        jp: 'すみません、写真を 撮って いただけませんか。',
+        romaji: 'Sumimasen, shashin o totte itadakemasen ka.',
+        meaning: {
+          en: 'Excuse me, could you take a photo for me?',
+          vi: 'Xin lỗi, anh có thể chụp giúp tôi một tấm ảnh được không?'
+        },
+        ruby: [
+          { base: '写', reading: 'しゃ' },
+          { base: '真', reading: 'しん' },
+          { base: '撮', reading: 'と' }
+        ]
+      },
       highlights: ['て', 'ください'],
       title: { en: 'Honorific favors (てください)', vi: 'Nhờ vả kính ngữ (てください)' },
       explanation: {
@@ -713,6 +751,22 @@ export const n4Lesson41: Lesson = {
     },
     {
       pattern: 'N に V-て あげます (commemorative)',
+      flashcardSentence: {
+        jp: '誕生日の お祝いに 時計を もらいました。',
+        romaji: 'Tanjōbi no oiwai ni tokei o moraimashita.',
+        meaning: {
+          en: 'I got a watch as a birthday present.',
+          vi: 'Tôi được tặng đồng hồ nhân dịp sinh nhật.'
+        },
+        ruby: [
+          { base: '誕', reading: 'たん' },
+          { base: '生', reading: 'じょう' },
+          { base: '日', reading: 'び' },
+          { base: '祝', reading: 'いわ' },
+          { base: '時', reading: 'と' },
+          { base: '計', reading: 'けい' }
+        ]
+      },
       highlights: ['に', 'て', 'あげ'],
       title: {
         en: 'Doing something as a gift (に...てあげる)',

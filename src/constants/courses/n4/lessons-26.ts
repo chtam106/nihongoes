@@ -584,6 +584,12 @@ export const n4Lesson26: Lesson = {
   grammar: [
     {
       pattern: 'Plain form ＋ んです',
+      flashcardSentence: {
+        jp: 'どうしたんですか。……かぜを 引いたんです。',
+        romaji: 'Dō shita n desu ka. ...Kaze o hiita n desu.',
+        meaning: { en: "What's wrong? ...I've caught a cold.", vi: 'Bạn sao vậy? ...Tôi bị cảm.' },
+        ruby: [{ base: '引', reading: 'ひ' }]
+      },
       highlights: ['ん', 'です'],
       title: { en: 'Explanatory form (〜んです)', vi: 'Thể giải thích (〜んです)' },
       explanation: {
@@ -642,6 +648,19 @@ export const n4Lesson26: Lesson = {
     },
     {
       pattern: 'Plain form ＋ んですが',
+      flashcardSentence: {
+        jp: '道に 迷ったんですが、駅は どこですか。',
+        romaji: 'Michi ni mayotta n desu ga, eki wa doko desu ka.',
+        meaning: {
+          en: "I'm lost. Where is the station?",
+          vi: 'Tôi bị lạc đường, nhà ga ở đâu vậy?'
+        },
+        ruby: [
+          { base: '道', reading: 'みち' },
+          { base: '迷', reading: 'まよ' },
+          { base: '駅', reading: 'えき' }
+        ]
+      },
       highlights: ['ん', 'です', 'が'],
       title: { en: 'Softening before a request (〜んですが)', vi: 'Mở đầu nhẹ nhàng (〜んですが)' },
       explanation: {
@@ -686,6 +705,21 @@ export const n4Lesson26: Lesson = {
     },
     {
       pattern: 'V-て いただけませんか',
+      flashcardSentence: {
+        jp: 'この 漢字の 読み方を 教えて いただけませんか。',
+        romaji: 'Kono kanji no yomikata o oshiete itadakemasen ka.',
+        meaning: {
+          en: 'Could you tell me how to read this kanji?',
+          vi: 'Anh có thể chỉ cho tôi cách đọc chữ kanji này được không?'
+        },
+        ruby: [
+          { base: '漢', reading: 'かん' },
+          { base: '字', reading: 'じ' },
+          { base: '読', reading: 'よ' },
+          { base: '方', reading: 'かた' },
+          { base: '教', reading: 'おし' }
+        ]
+      },
       highlights: ['て', 'いただけません', 'か'],
       title: {
         en: 'Polite request (〜ていただけませんか)',
@@ -729,6 +763,16 @@ export const n4Lesson26: Lesson = {
     },
     {
       pattern: '疑問詞 ＋ V-たら いいですか',
+      flashcardSentence: {
+        jp: 'どこで 切符を 買ったら いいですか。',
+        romaji: 'Doko de kippu o kattara ii desu ka.',
+        meaning: { en: 'Where should I buy a ticket?', vi: 'Tôi nên mua vé ở đâu?' },
+        ruby: [
+          { base: '切', reading: 'きっ' },
+          { base: '符', reading: 'ぷ' },
+          { base: '買', reading: 'か' }
+        ]
+      },
       patternRuby: [{ base: '疑', reading: 'ぎ' }],
       highlights: ['たら', 'いい', 'です', 'か'],
       title: {
@@ -779,6 +823,15 @@ export const n4Lesson26: Lesson = {
     },
     {
       pattern: 'N は',
+      flashcardSentence: {
+        jp: '魚は あまり 食べないんです。',
+        romaji: 'Sakana wa amari tabenai n desu.',
+        meaning: { en: "I don't really eat fish.", vi: 'Cá thì tôi không ăn mấy.' },
+        ruby: [
+          { base: '魚', reading: 'さかな' },
+          { base: '食', reading: 'た' }
+        ]
+      },
       highlights: ['は'],
       title: {
         en: 'Topic marking with が-objects (N は 好き/嫌い/上手/下手)',

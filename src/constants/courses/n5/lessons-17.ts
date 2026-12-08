@@ -594,6 +594,15 @@ export const n5Lesson17: Lesson = {
   grammar: [
     {
       pattern: 'V-ない',
+      flashcardSentence: {
+        jp: 'きょうは お酒を 飲まない。',
+        romaji: 'Kyō wa osake o nomanai.',
+        meaning: { en: "I'm not drinking today.", vi: 'Hôm nay tôi không uống rượu.' },
+        ruby: [
+          { base: '酒', reading: 'さけ' },
+          { base: '飲', reading: 'の' }
+        ]
+      },
       highlights: ['ない'],
       title: { en: 'Negative form (V-ない形)', vi: 'Thể phủ định (V-ない形)' },
       explanation: {
@@ -657,6 +666,15 @@ export const n5Lesson17: Lesson = {
     },
     {
       pattern: 'V-ないで ください',
+      flashcardSentence: {
+        jp: '心配しないで ください。',
+        romaji: 'Shinpai shinaide kudasai.',
+        meaning: { en: "Please don't worry.", vi: 'Bạn đừng lo.' },
+        ruby: [
+          { base: '心', reading: 'しん' },
+          { base: '配', reading: 'ぱい' }
+        ]
+      },
       highlights: ['ない', 'で', 'ください'],
       title: { en: 'Please do not (V-ないでください)', vi: 'Xin đừng ~ (V-ないでください)' },
       explanation: {
@@ -699,6 +717,17 @@ export const n5Lesson17: Lesson = {
     },
     {
       pattern: 'V-なければ なりません',
+      flashcardSentence: {
+        jp: '毎日 薬を 飲まなければ なりません。',
+        romaji: 'Mainichi kusuri o nomanakereba narimasen.',
+        meaning: { en: 'I have to take medicine every day.', vi: 'Tôi phải uống thuốc mỗi ngày.' },
+        ruby: [
+          { base: '毎', reading: 'まい' },
+          { base: '日', reading: 'にち' },
+          { base: '薬', reading: 'くすり' },
+          { base: '飲', reading: 'の' }
+        ]
+      },
       highlights: ['なければ', 'なりません'],
       title: { en: 'Must (V-なければなりません)', vi: 'Phải ~ (V-なければなりません)' },
       explanation: {
@@ -770,6 +799,12 @@ export const n5Lesson17: Lesson = {
     },
     {
       pattern: 'V-なくても いいです',
+      flashcardSentence: {
+        jp: 'あしたは 来なくても いいです。',
+        romaji: 'Ashita wa konakute mo ii desu.',
+        meaning: { en: "You don't have to come tomorrow.", vi: 'Ngày mai bạn không cần đến.' },
+        ruby: [{ base: '来', reading: 'こ' }]
+      },
       highlights: ['なくても', 'いいです'],
       title: { en: 'Do not have to (V-なくてもいいです)', vi: 'Không cần ~ (V-なくてもいいです)' },
       explanation: {
@@ -837,6 +872,20 @@ export const n5Lesson17: Lesson = {
     },
     {
       pattern: 'Topic は (を→は)',
+      flashcardSentence: {
+        jp: '肉は 食べますが、魚は 食べません。',
+        romaji: 'Niku wa tabemasu ga, sakana wa tabemasen.',
+        meaning: {
+          en: "I eat meat, but I don't eat fish.",
+          vi: 'Thịt thì tôi ăn, nhưng cá thì không.'
+        },
+        ruby: [
+          { base: '肉', reading: 'にく' },
+          { base: '食', reading: 'た' },
+          { base: '魚', reading: 'さかな' },
+          { base: '食', reading: 'た' }
+        ]
+      },
       highlights: ['は'],
       title: { en: 'Topic fronting (を→は)', vi: 'Đưa chủ đề lên (を→は)' },
       explanation: {
@@ -897,6 +946,15 @@ export const n5Lesson17: Lesson = {
     },
     {
       pattern: 'N までに V',
+      flashcardSentence: {
+        jp: '6時までに 帰らなければ なりません。',
+        romaji: 'Rokuji made ni kaeranakereba narimasen.',
+        meaning: { en: 'I have to be home by six.', vi: 'Tôi phải về nhà trước 6 giờ.' },
+        ruby: [
+          { base: '時', reading: 'じ' },
+          { base: '帰', reading: 'かえ' }
+        ]
+      },
       highlights: ['までに'],
       title: { en: 'By a deadline (N までに V)', vi: 'Trước hạn (N までに V)' },
       explanation: {

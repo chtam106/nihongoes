@@ -426,6 +426,16 @@ export const n5Lesson19: Lesson = {
   grammar: [
     {
       pattern: 'V-た',
+      flashcardSentence: {
+        jp: 'きのう 友達に 会った。',
+        romaji: 'Kinō tomodachi ni atta.',
+        meaning: { en: 'I met a friend yesterday.', vi: 'Hôm qua tôi đã gặp bạn.' },
+        ruby: [
+          { base: '友', reading: 'とも' },
+          { base: '達', reading: 'だち' },
+          { base: '会', reading: 'あ' }
+        ]
+      },
       highlights: ['た'],
       title: { en: 'Past plain form (V-た形)', vi: 'Thể た (quá khứ thân mật)' },
       explanation: {
@@ -467,6 +477,17 @@ export const n5Lesson19: Lesson = {
     },
     {
       pattern: 'V-た ことが あります',
+      flashcardSentence: {
+        jp: '富士山に 登った ことが あります。',
+        romaji: 'Fujisan ni nobotta koto ga arimasu.',
+        meaning: { en: 'I have climbed Mt. Fuji.', vi: 'Tôi đã từng leo núi Phú Sĩ.' },
+        ruby: [
+          { base: '富', reading: 'ふ' },
+          { base: '士', reading: 'じ' },
+          { base: '山', reading: 'さん' },
+          { base: '登', reading: 'のぼ' }
+        ]
+      },
       patternRuby: [{ base: 'こと', reading: 'こと' }],
       highlights: ['た', 'が', 'あります', 'か'],
       title: {
@@ -550,6 +571,22 @@ export const n5Lesson19: Lesson = {
     },
     {
       pattern: 'V-たり、V-たり します',
+      flashcardSentence: {
+        jp: '週末は 掃除を したり、洗濯を したり します。',
+        romaji: 'Shūmatsu wa sōji o shitari, sentaku o shitari shimasu.',
+        meaning: {
+          en: 'On weekends I do things like cleaning and laundry.',
+          vi: 'Cuối tuần tôi dọn dẹp, giặt giũ, v.v.'
+        },
+        ruby: [
+          { base: '週', reading: 'しゅう' },
+          { base: '末', reading: 'まつ' },
+          { base: '掃', reading: 'そう' },
+          { base: '除', reading: 'じ' },
+          { base: '洗', reading: 'せん' },
+          { base: '濯', reading: 'たく' }
+        ]
+      },
       highlights: ['たり', 'します'],
       title: { en: 'Listing activities (〜たり〜たり)', vi: 'Liệt kê hoạt động (〜たり〜たり)' },
       explanation: {
@@ -607,6 +644,21 @@ export const n5Lesson19: Lesson = {
     },
     {
       pattern: 'Adj / N に なります',
+      flashcardSentence: {
+        jp: '弟は 来年 医者に なります。',
+        romaji: 'Otōto wa rainen isha ni narimasu.',
+        meaning: {
+          en: 'My younger brother will become a doctor next year.',
+          vi: 'Năm sau em trai tôi sẽ trở thành bác sĩ.'
+        },
+        ruby: [
+          { base: '弟', reading: 'おとうと' },
+          { base: '来', reading: 'らい' },
+          { base: '年', reading: 'ねん' },
+          { base: '医', reading: 'い' },
+          { base: '者', reading: 'しゃ' }
+        ]
+      },
       highlights: ['に', 'なります'],
       title: { en: 'Becoming (〜く/〜に なります)', vi: 'Trở nên (〜く/〜に なります)' },
       explanation: {

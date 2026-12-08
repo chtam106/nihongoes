@@ -449,6 +449,21 @@ export const n4Lesson45: Lesson = {
   grammar: [
     {
       pattern: 'N / V-た / Adj 普通形 場合は',
+      flashcardSentence: {
+        jp: '遅れる 場合は、連絡して ください。',
+        romaji: 'Okureru baai wa, renraku shite kudasai.',
+        meaning: {
+          en: "If you're going to be late, please let me know.",
+          vi: 'Nếu đến muộn thì hãy liên lạc với tôi.'
+        },
+        ruby: [
+          { base: '遅', reading: 'おく' },
+          { base: '場', reading: 'ば' },
+          { base: '合', reading: 'あい' },
+          { base: '連', reading: 'れん' },
+          { base: '絡', reading: 'らく' }
+        ]
+      },
       patternRuby: [
         { base: '普', reading: 'ふ' },
         { base: '通', reading: 'つう' },
@@ -542,6 +557,22 @@ export const n4Lesson45: Lesson = {
     },
     {
       pattern: 'V-た / Adj 普通形 のに',
+      flashcardSentence: {
+        jp: '日曜日なのに、会社へ 行かなければ なりません。',
+        romaji: 'Nichiyōbi na noni, kaisha e ikanakereba narimasen.',
+        meaning: {
+          en: "Even though it's Sunday, I have to go to work.",
+          vi: 'Chủ nhật vậy mà tôi vẫn phải đi làm.'
+        },
+        ruby: [
+          { base: '日', reading: 'にち' },
+          { base: '曜', reading: 'よう' },
+          { base: '日', reading: 'び' },
+          { base: '会', reading: 'かい' },
+          { base: '社', reading: 'しゃ' },
+          { base: '行', reading: 'い' }
+        ]
+      },
       patternRuby: [
         { base: '普', reading: 'ふ' },
         { base: '通', reading: 'つう' },

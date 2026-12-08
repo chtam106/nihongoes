@@ -549,6 +549,18 @@ export const n4Lesson27: Lesson = {
   grammar: [
     {
       pattern: 'V-られる / V-potential',
+      flashcardSentence: {
+        jp: '田中さんは 漢字が 書けます。',
+        romaji: 'Tanaka-san wa kanji ga kakemasu.',
+        meaning: { en: 'Mr. Tanaka can write kanji.', vi: 'Anh Tanaka viết được chữ kanji.' },
+        ruby: [
+          { base: '田', reading: 'た' },
+          { base: '中', reading: 'なか' },
+          { base: '漢', reading: 'かん' },
+          { base: '字', reading: 'じ' },
+          { base: '書', reading: 'か' }
+        ]
+      },
       highlights: ['られる'],
       title: { en: 'Potential verbs', vi: 'Động từ thể khả năng' },
       explanation: {
@@ -644,6 +656,16 @@ export const n4Lesson27: Lesson = {
     },
     {
       pattern: 'N が 見えます / 聞こえます',
+      flashcardSentence: {
+        jp: '鳥の 声が 聞こえます。',
+        romaji: 'Tori no koe ga kikoemasu.',
+        meaning: { en: 'I can hear the birds singing.', vi: 'Tôi nghe thấy tiếng chim hót.' },
+        ruby: [
+          { base: '鳥', reading: 'とり' },
+          { base: '声', reading: 'こえ' },
+          { base: '聞', reading: 'き' }
+        ]
+      },
       patternRuby: [
         { base: '見', reading: 'み' },
         { base: '聞', reading: 'き' }
@@ -714,6 +736,21 @@ export const n4Lesson27: Lesson = {
     },
     {
       pattern: 'N が できます',
+      flashcardSentence: {
+        jp: '駅の 近くに 新しい 公園が できました。',
+        romaji: 'Eki no chikaku ni atarashii kōen ga dekimashita.',
+        meaning: {
+          en: 'A new park has opened near the station.',
+          vi: 'Gần nhà ga mới có một công viên.'
+        },
+        ruby: [
+          { base: '駅', reading: 'えき' },
+          { base: '近', reading: 'ちか' },
+          { base: '新', reading: 'あたら' },
+          { base: '公', reading: 'こう' },
+          { base: '園', reading: 'えん' }
+        ]
+      },
       highlights: ['が', 'できます'],
       title: { en: 'Completion and creation (できます)', vi: 'Hoàn thành, phát sinh (できます)' },
       explanation: {
@@ -762,6 +799,16 @@ export const n4Lesson27: Lesson = {
     },
     {
       pattern: 'N しか V-negative',
+      flashcardSentence: {
+        jp: '財布に 100円しか ありません。',
+        romaji: 'Saifu ni hyakuen shika arimasen.',
+        meaning: { en: 'I only have 100 yen in my wallet.', vi: 'Trong ví tôi chỉ có 100 yên.' },
+        ruby: [
+          { base: '財', reading: 'さい' },
+          { base: '布', reading: 'ふ' },
+          { base: '円', reading: 'えん' }
+        ]
+      },
       highlights: ['しか'],
       title: { en: 'Only ~ (しか + negative)', vi: 'Chỉ ~ (しか + phủ định)' },
       explanation: {
@@ -802,6 +849,23 @@ export const n4Lesson27: Lesson = {
     },
     {
       pattern: 'N1 は ～ N2 は ～',
+      flashcardSentence: {
+        jp: '平仮名は 読めますが、漢字は 読めません。',
+        romaji: 'Hiragana wa yomemasu ga, kanji wa yomemasen.',
+        meaning: {
+          en: 'I can read hiragana, but not kanji.',
+          vi: 'Hiragana thì tôi đọc được, còn kanji thì không.'
+        },
+        ruby: [
+          { base: '平', reading: 'ひら' },
+          { base: '仮', reading: 'が' },
+          { base: '名', reading: 'な' },
+          { base: '読', reading: 'よ' },
+          { base: '漢', reading: 'かん' },
+          { base: '字', reading: 'じ' },
+          { base: '読', reading: 'よ' }
+        ]
+      },
       highlights: ['は'],
       title: { en: 'Contrastive は', vi: 'は đối lập' },
       explanation: {
@@ -846,6 +910,21 @@ export const n4Lesson27: Lesson = {
     },
     {
       pattern: 'N では / N には',
+      flashcardSentence: {
+        jp: '私の 町には 大きい 病院が ありません。',
+        romaji: 'Watashi no machi ni wa ōkii byōin ga arimasen.',
+        meaning: {
+          en: "There's no big hospital in my town.",
+          vi: 'Ở thị trấn của tôi không có bệnh viện lớn.'
+        },
+        ruby: [
+          { base: '私', reading: 'わたし' },
+          { base: '町', reading: 'まち' },
+          { base: '大', reading: 'おお' },
+          { base: '病', reading: 'びょう' },
+          { base: '院', reading: 'いん' }
+        ]
+      },
       highlights: ['は'],
       title: { en: 'Emphasizing particles with は', vi: 'Nhấn mạnh với は sau trợ từ' },
       explanation: {
