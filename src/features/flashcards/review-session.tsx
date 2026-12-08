@@ -318,13 +318,14 @@ export function ReviewSession({
           gap: 1
         }}
       >
-        {REVIEW_GRADES.map((value, position) => (
+        {/* "Got it" on top; the keys stay 1 = not yet, 2 = got it. */}
+        {[...REVIEW_GRADES].reverse().map((value) => (
           <Button
             key={value}
             variant="outlined"
             color={GRADE_COLORS[value]}
             onClick={() => act(value)}
-            aria-keyshortcuts={String(position + 1)}
+            aria-keyshortcuts={String(REVIEW_GRADES.indexOf(value) + 1)}
             sx={buttonSx}
           >
             <Box component="span" sx={{ fontWeight: 600 }}>
