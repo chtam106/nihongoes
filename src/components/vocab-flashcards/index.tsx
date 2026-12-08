@@ -2,8 +2,7 @@
 
 import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
 import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
-import SwapHorizOutlined from '@mui/icons-material/SwapHorizOutlined';
-import { Box, Button, IconButton, Paper, Stack, Tooltip, Typography } from '@mui/material';
+import { Box, Button, IconButton, Paper, Stack, Typography } from '@mui/material';
 import type { FlashcardCardType } from '@/constants/flashcards/collections.ts';
 import {
   grammarExampleFor,
@@ -392,22 +391,6 @@ export function FlashcardStage({
             }
           }}
         >
-          {onFrontChange && (
-            <Tooltip title={t('course.vocabIndexFlashcardsSwapSides')}>
-              <IconButton
-                size="small"
-                color={front === 'meaning' ? 'primary' : 'default'}
-                aria-label={t('course.vocabIndexFlashcardsSwapSides')}
-                aria-pressed={front === 'meaning'}
-                onClick={(event) => {
-                  event.stopPropagation();
-                  onFrontChange(front === 'meaning' ? 'ja' : 'meaning');
-                }}
-              >
-                <SwapHorizOutlined fontSize="inherit" />
-              </IconButton>
-            </Tooltip>
-          )}
           <IconButton
             size="small"
             aria-label={t('flashcards.cardMenu')}
@@ -421,7 +404,11 @@ export function FlashcardStage({
                 y: rect.bottom,
                 askText: item.kanji ?? item.kana,
                 card: { id: card.id, type: card.type },
-                collectionId
+                collectionId,
+                swapSides: onFrontChange && {
+                  on: front === 'meaning',
+                  toggle: () => onFrontChange(front === 'meaning' ? 'ja' : 'meaning')
+                }
               });
             }}
           >

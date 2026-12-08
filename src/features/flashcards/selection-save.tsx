@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
+import CheckOutlined from '@mui/icons-material/CheckOutlined';
 import OpenInNewOutlined from '@mui/icons-material/OpenInNewOutlined';
 import { Menu, MenuItem } from '@mui/material';
 import {
@@ -395,6 +396,25 @@ export function SelectionSave() {
             list: { sx: { py: 1 } }
           }}
         >
+          {menu.swapSides && (
+            <MenuItem
+              role="menuitemcheckbox"
+              aria-checked={menu.swapSides.on}
+              onClick={() => {
+                menu.swapSides?.toggle();
+                setMenu(null);
+              }}
+              sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
+            >
+              {t('course.vocabIndexFlashcardsSwapSides')}
+              {menu.swapSides.on && (
+                <CheckOutlined
+                  aria-hidden
+                  sx={{ ml: 'auto', fontSize: '1.25rem', color: 'primary.main' }}
+                />
+              )}
+            </MenuItem>
+          )}
           {menu.copyText && (
             <MenuItem onClick={copySelection} sx={STUDY_MENU_ITEM_SX}>
               {t('flashcards.contextCopy')}
