@@ -37,8 +37,8 @@ export type NavItem = {
   symbol?: string;
 };
 
-/** Key of the toggle-only drawer group holding the two review pages (there is no page here). */
-export const REVIEW_NAV_GROUP_PATH = '/review';
+/** The daily review drawer group: its row opens the review hub, its children the review pages. */
+export const REVIEW_NAV_GROUP_PATH = routes.review;
 
 export type NavGroup = {
   labelKey?: 'nav.home' | 'nav.alphabet';
@@ -106,7 +106,6 @@ export const navGroups: NavGroup[] = [
   {
     label: { en: 'Daily review', vi: 'Ôn tập hằng ngày' },
     path: REVIEW_NAV_GROUP_PATH,
-    toggleOnly: true,
     icon: EventRepeatOutlinedIcon,
     children: [
       { label: { en: 'Vocabulary', vi: 'Từ vựng' }, path: routes.reviewVocabulary },
