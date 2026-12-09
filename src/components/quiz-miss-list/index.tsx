@@ -5,8 +5,8 @@ import BookmarkAddOutlined from '@mui/icons-material/BookmarkAddOutlined';
 import { Box, Button, IconButton, Link, Stack, Typography } from '@mui/material';
 import { FuriganaText } from '@/components/furigana-text';
 import { LocaleLink } from '@/components/locale-link';
-import { routes } from '@/constants/routes.ts';
-import type { FlashcardCard } from '@/constants/flashcards/collections.ts';
+import { reviewKindOf, type FlashcardCard } from '@/constants/flashcards/collections.ts';
+import { REVIEW_KIND_PATHS, REVIEW_KIND_TITLE_KEYS } from '@/constants/flashcards/review-kinds.ts';
 import { SaveToCollectionDialog } from '@/features/flashcards/save-to-collection-dialog.tsx';
 import { useSaveCardReady } from '@/features/flashcards/save-card-gesture.tsx';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -159,9 +159,11 @@ function savableCards(misses: QuizMiss[]): FlashcardCard[] {
 
 function MissListBody({ misses, title, onSave, onSaveAll }: MissListBodyProps) {
   const { t } = useTranslation();
-  // Grammar quiz misses go to the grammar review list; every other card to the vocabulary one.
-  const grammarOnly = misses.every((miss) => !miss.card || miss.card.type === 'grammar');
-  const reviewPath = grammarOnly ? routes.reviewGrammar : routes.reviewVocabulary;
+  // Link the review page that holds the saved misses: grammar or kanji when they all are, else vocabulary.
+  const kinds = [
+    ...new Set(misses.flatMap((miss) => (miss.card ? [reviewKindOf(miss.card.id)] : [])))
+  ];
+  const reviewKind = kinds.length === 1 ? kinds[0] : 'vocab';
 
   return (
     <Box sx={{ width: '100%', mt: 1, textAlign: 'left' }}>
@@ -210,8 +212,8 @@ function MissListBody({ misses, title, onSave, onSaveAll }: MissListBodyProps) {
       {misses.some((miss) => miss.card) && (
         <Typography variant="body1" color="text.secondary" sx={{ mb: 1.5 }}>
           {t('flashcards.missesQueued')}{' '}
-          <Link component={LocaleLink} to={reviewPath} sx={{ fontWeight: 600 }}>
-            {t(grammarOnly ? 'flashcards.reviewGrammarTitle' : 'flashcards.reviewVocabTitle')}
+          <Link component={LocaleLink} to={REVIEW_KIND_PATHS[reviewKind]} sx={{ fontWeight: 600 }}>
+            {t(REVIEW_KIND_TITLE_KEYS[reviewKind])}
           </Link>
           .
         </Typography>

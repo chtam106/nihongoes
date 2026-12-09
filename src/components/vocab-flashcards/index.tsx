@@ -3,7 +3,10 @@
 import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
 import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
 import { Box, Button, IconButton, Paper, Stack, Typography } from '@mui/material';
-import type { FlashcardCardType } from '@/constants/flashcards/collections.ts';
+import {
+  DEFAULT_COLLECTION_FRONT,
+  type FlashcardCardType
+} from '@/constants/flashcards/collections.ts';
 import { type FlashcardItem, type GrammarFlashcardData } from '@/constants/flashcards/catalog.ts';
 import { FuriganaText } from '@/components/furigana-text';
 import { GrammarPatternChip } from '@/components/grammar-pattern-chip';
@@ -68,13 +71,15 @@ function isLargeCard(type: FlashcardCardType) {
 const FLASHCARD_JA_FONT_SIZE = { xs: '2.5rem', md: '3.25rem' };
 /** A grammar card shows a whole sentence, which would wrap badly at word size. */
 const FLASHCARD_SENTENCE_FONT_SIZE = { xs: '1.75rem', md: '2rem' };
+/** A radical is one small glyph (亻, 氵): drawn bigger so its strokes are easy to read. */
+const FLASHCARD_RADICAL_FONT_SIZE = { xs: '4rem', md: '5rem' };
 
-function japaneseFaceSx() {
+function japaneseFaceSx(type?: FlashcardCardType) {
   return {
     width: '100%',
     minWidth: 0,
     textAlign: 'center' as const,
-    fontSize: FLASHCARD_JA_FONT_SIZE,
+    fontSize: type === 'radical' ? FLASHCARD_RADICAL_FONT_SIZE : FLASHCARD_JA_FONT_SIZE,
     lineHeight: 1.35
   };
 }
@@ -102,9 +107,19 @@ type FlashcardFaceProps = {
   type: FlashcardCardType;
   /** Set on a grammar card: its pattern goes under the Japanese sentence. */
   grammar?: GrammarFlashcardData;
+  /** Kanji review: the Japanese face has no furigana and the meaning face shows the reading. */
+  readingOnMeaningFace?: boolean;
 };
 
-function FlashcardFace({ item, locale, side, type, grammar }: FlashcardFaceProps) {
+function FlashcardFace({
+  item,
+  locale,
+  side,
+  type,
+  grammar,
+  readingOnMeaningFace
+}: FlashcardFaceProps) {
+  const { t } = useTranslation();
   const large = isLargeCard(type);
 
   if (side === 'ja' && grammar) {
@@ -130,10 +145,31 @@ function FlashcardFace({ item, locale, side, type, grammar }: FlashcardFaceProps
   }
 
   if (side === 'ja') {
-    return <VocabHeadword item={item} variant="h5" sx={japaneseFaceSx()} />;
+    const headword = (
+      <VocabHeadword
+        item={item}
+        variant="h5"
+        sx={japaneseFaceSx(type)}
+        hideFurigana={readingOnMeaningFace}
+      />
+    );
+
+    // A radical variant (亻) says it is a variant form, without naming the radical.
+    if (item.variantOf) {
+      return (
+        <Stack spacing={1} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
+          {headword}
+          <Typography variant="body1" color="text.secondary">
+            {t('flashcards.radicalVariant')}
+          </Typography>
+        </Stack>
+      );
+    }
+
+    return headword;
   }
 
-  return (
+  const meaning = (
     <Typography
       variant="h5"
       component="p"
@@ -155,6 +191,42 @@ function FlashcardFace({ item, locale, side, type, grammar }: FlashcardFaceProps
       {item.meaning[locale]}
     </Typography>
   );
+
+  // A radical variant names the radical it is a form of, above the meaning.
+  if (item.variantOf) {
+    return (
+      <Stack spacing={1} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
+        <Typography variant="body1" color="text.secondary" sx={{ textAlign: 'center' }}>
+          {t('flashcards.radicalVariantOf', { char: item.variantOf })}
+        </Typography>
+        {meaning}
+      </Stack>
+    );
+  }
+
+  // The reading sits above the meaning, so the learner can check how the kanji is read.
+  if (readingOnMeaningFace && item.kana) {
+    return (
+      <Stack spacing={1} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
+        <Typography
+          component="p"
+          lang="ja"
+          color="text.secondary"
+          sx={{
+            fontFamily: FONT_FAMILY_JP,
+            fontSize: '1.5rem',
+            textAlign: 'center',
+            userSelect: 'text'
+          }}
+        >
+          {item.kana}
+        </Typography>
+        {meaning}
+      </Stack>
+    );
+  }
+
+  return meaning;
 }
 
 type FlashcardSession = {
@@ -178,6 +250,7 @@ type FlipCardProps = {
   /** Set to control the side from outside (keyboard shortcuts). */
   flipped?: boolean;
   onFlip?: (flipped: boolean) => void;
+  readingOnMeaningFace?: boolean;
 };
 
 export function FlipCard({
@@ -186,6 +259,7 @@ export function FlipCard({
   front,
   type,
   grammar,
+  readingOnMeaningFace,
   flipped: controlledFlipped,
   onFlip
 }: FlipCardProps) {
@@ -238,7 +312,14 @@ export function FlipCard({
           }
         ]}
       >
-        <FlashcardFace item={item} locale={locale} side={front} type={type} grammar={grammar} />
+        <FlashcardFace
+          item={item}
+          locale={locale}
+          side={front}
+          type={type}
+          grammar={grammar}
+          readingOnMeaningFace={readingOnMeaningFace}
+        />
       </Paper>
       <Paper
         elevation={0}
@@ -252,7 +333,14 @@ export function FlipCard({
           }
         ]}
       >
-        <FlashcardFace item={item} locale={locale} side={back} type={type} grammar={grammar} />
+        <FlashcardFace
+          item={item}
+          locale={locale}
+          side={back}
+          type={type}
+          grammar={grammar}
+          readingOnMeaningFace={readingOnMeaningFace}
+        />
       </Paper>
     </Box>
   );
@@ -272,6 +360,10 @@ type FlashcardStageProps = {
   collectionId?: string;
   /** Set to show the swap-sides button in the card corner (shared by every card). */
   onFrontChange?: (front: FlashcardFront) => void;
+  /** The page's own default face: Swap sides shows its check only while the front differs. */
+  defaultFront?: FlashcardFront;
+  /** Kanji review: the Japanese face has no furigana and the meaning face shows the reading. */
+  readingOnMeaningFace?: boolean;
 };
 
 /** True when a key press belongs to a field or a focused control, not to the card. */
@@ -302,7 +394,9 @@ export function FlashcardStage({
   onSwipeLeft,
   onSwipeRight,
   collectionId,
-  onFrontChange
+  onFrontChange,
+  defaultFront = DEFAULT_COLLECTION_FRONT,
+  readingOnMeaningFace
 }: FlashcardStageProps) {
   const { t } = useTranslation();
   const swipe = useSwipe({ onSwipeLeft, onSwipeRight });
@@ -312,15 +406,19 @@ export function FlashcardStage({
   // The card this stage last read aloud on its own.
   const spokenRef = useRef<string | null>(null);
 
-  // Meaning on the front: the first flip to the Japanese face of each card reads it out once.
+  // The first flip of each card to the face that teaches the reading reads it out once:
+  // the Japanese face, or on kanji review the meaning face (which shows the reading).
+  const spokenFace: FlashcardFront = readingOnMeaningFace ? 'meaning' : 'ja';
+  const flippedFace: FlashcardFront = front === 'ja' ? 'meaning' : 'ja';
+
   useEffect(() => {
-    if (!flipped || front !== 'meaning' || spokenRef.current === showing) {
+    if (!flipped || flippedFace !== spokenFace || spokenRef.current === showing) {
       return;
     }
 
     spokenRef.current = showing;
     speakJapanese(speech);
-  }, [flipped, front, showing, speech]);
+  }, [flipped, flippedFace, spokenFace, showing, speech]);
 
   return (
     <SaveableCard
@@ -355,6 +453,7 @@ export function FlashcardStage({
           grammar={card.grammar}
           flipped={flipped}
           onFlip={onFlip}
+          readingOnMeaningFace={readingOnMeaningFace}
         />
         {/* Above both faces; their own keys and clicks must not flip the card. */}
         <Box
@@ -389,7 +488,7 @@ export function FlashcardStage({
                 card: { id: card.id, type: card.type },
                 collectionId,
                 swapSides: onFrontChange && {
-                  on: front === 'meaning',
+                  on: front !== defaultFront,
                   toggle: () => onFrontChange(front === 'meaning' ? 'ja' : 'meaning')
                 }
               });

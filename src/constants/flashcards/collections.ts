@@ -6,7 +6,23 @@ export const FLASHCARD_COLLECTIONS_KEY = storageKey('FLASHCARD_COLLECTIONS');
 
 export const FLASHCARD_COLLECTIONS_FRONT_KEY = storageKey('FLASHCARD_COLLECTIONS_FRONT');
 
+/**
+ * The script review pages (kanji, hiragana, katakana) share their own Swap sides
+ * choice, with Japanese on the front by default.
+ */
+export const SCRIPT_REVIEW_FRONT_KEY = storageKey('SCRIPT_REVIEW_FRONT');
+
 export type CollectionFront = 'ja' | 'meaning';
+
+/** The meaning face is on the front until the learner swaps sides. */
+export const DEFAULT_COLLECTION_FRONT: CollectionFront = 'meaning';
+
+/** On the script review pages the Japanese face is on the front until swapped. */
+export const SCRIPT_REVIEW_DEFAULT_FRONT: CollectionFront = 'ja';
+
+export function sanitizeScriptReviewFront(value: unknown): CollectionFront {
+  return value === 'ja' || value === 'meaning' ? value : SCRIPT_REVIEW_DEFAULT_FRONT;
+}
 
 /**
  * One Word first / Meaning first choice for every collection.
@@ -18,10 +34,10 @@ export function sanitizeCollectionFront(value: unknown): CollectionFront {
   }
 
   if (!value || typeof value !== 'object' || Array.isArray(value)) {
-    return 'ja';
+    return DEFAULT_COLLECTION_FRONT;
   }
 
-  let front: CollectionFront = 'ja';
+  let front: CollectionFront = DEFAULT_COLLECTION_FRONT;
 
   for (const entry of Object.values(value)) {
     if (entry === 'ja' || entry === 'meaning') {
@@ -36,9 +52,10 @@ const MAX_NAME_LENGTH = 80;
 
 const VOCAB_CARD_ID = /^\d+:\d+$/;
 const KANA_CARD_ID = /^kana:[hk]:.+$/u;
-const RADICAL_CARD_ID = /^radical:\d+$/;
+const RADICAL_CARD_ID = /^radical:\d+(?::.+)?$/u;
 const KANJI_CARD_ID = /^kanji:(?:grade-[1-6]|kanken-(?:4|3|pre-2|2)):.+$/u;
 const GRAMMAR_CARD_ID = /^grammar:\d+:\d+$/;
+const KANJI_WORD_CARD_ID = /^kanji-word:[^:]+:[^:]+$/u;
 const CLIP_CARD_ID = /^clip:[0-9a-f]{16}$/;
 const MAX_CLIP_LENGTH = 300;
 
@@ -118,6 +135,10 @@ export function flashcardCardType(id: string): FlashcardCardType | null {
 
   if (GRAMMAR_CARD_ID.test(id)) {
     return 'grammar';
+  }
+
+  if (KANJI_WORD_CARD_ID.test(id)) {
+    return 'vocab';
   }
 
   return null;
@@ -306,11 +327,45 @@ export function flashcardCardId(lessonNumber: number, index: number) {
   return `${lessonNumber}:${index}`;
 }
 
-/** Daily review is split in two: grammar cards, and every other card (words, kana, kanji...). */
-export type ReviewKind = 'vocab' | 'grammar';
+/** A radical's variant form inside other kanji (`radical:9:亻`), its own card. */
+export function radicalVariantCardId(radicalNumber: number, glyph: string) {
+  return `radical:${radicalNumber}:${glyph}`;
+}
+
+/** A kanji example word (`kanji-word:一月:いちがつ`), reviewed with the kanji. */
+export function kanjiWordCardId(word: string, reading: string) {
+  return `kanji-word:${word}:${reading}`;
+}
+
+/**
+ * Daily review is split by kind: grammar, kanji (with their example words),
+ * radicals (with their variant forms), hiragana, katakana, and every other
+ * card (words and phrases).
+ */
+export type ReviewKind = 'vocab' | 'grammar' | 'kanji' | 'radical' | 'hiragana' | 'katakana';
 
 export function reviewKindOf(cardId: string): ReviewKind {
-  return cardId.startsWith('grammar:') ? 'grammar' : 'vocab';
+  if (cardId.startsWith('grammar:')) {
+    return 'grammar';
+  }
+
+  if (cardId.startsWith('kanji:') || cardId.startsWith('kanji-word:')) {
+    return 'kanji';
+  }
+
+  if (cardId.startsWith('radical:')) {
+    return 'radical';
+  }
+
+  if (cardId.startsWith('kana:h:')) {
+    return 'hiragana';
+  }
+
+  if (cardId.startsWith('kana:k:')) {
+    return 'katakana';
+  }
+
+  return 'vocab';
 }
 
 /** One card per grammar point: `grammar:{lessonNumber}:{pointIndex}`. */

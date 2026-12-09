@@ -14,8 +14,14 @@ export const VOCABULARY_PATH = '/vocabulary';
 export const SENTENCES_PATH = '/sentences';
 export const FLASHCARDS_PATH = '/flashcards';
 
+/** The review hub: every review page with its cards due today. */
+export const REVIEW_PATH = '/review';
 export const REVIEW_VOCABULARY_PATH = '/review/vocabulary';
 export const REVIEW_GRAMMAR_PATH = '/review/grammar';
+export const REVIEW_KANJI_PATH = '/review/kanji';
+export const REVIEW_RADICALS_PATH = '/review/radicals';
+export const REVIEW_HIRAGANA_PATH = '/review/hiragana';
+export const REVIEW_KATAKANA_PATH = '/review/katakana';
 
 export function flashcardCollectionPath(id: string) {
   return `${FLASHCARDS_PATH}/${encodeURIComponent(id)}`;

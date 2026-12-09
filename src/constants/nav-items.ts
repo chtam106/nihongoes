@@ -110,7 +110,11 @@ export const navGroups: NavGroup[] = [
     icon: EventRepeatOutlinedIcon,
     children: [
       { label: { en: 'Vocabulary', vi: 'Từ vựng' }, path: routes.reviewVocabulary },
-      { label: { en: 'Grammar', vi: 'Ngữ pháp' }, path: routes.reviewGrammar }
+      { label: { en: 'Grammar', vi: 'Ngữ pháp' }, path: routes.reviewGrammar },
+      { label: { en: 'Kanji', vi: 'Kanji' }, path: routes.reviewKanji },
+      { label: { en: 'Radicals', vi: 'Bộ thủ' }, path: routes.reviewRadicals },
+      { label: { en: 'Katakana', vi: 'Katakana' }, path: routes.reviewKatakana },
+      { label: { en: 'Hiragana', vi: 'Hiragana' }, path: routes.reviewHiragana }
     ]
   },
   {

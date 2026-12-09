@@ -14,7 +14,6 @@ import { FlashcardStage, isOwnKeyTarget, type VocabFlashcard } from '@/component
 import {
   missedCardIdsDueOn,
   dayNumber,
-  nextInterval,
   nextReview,
   REVIEW_GRADES,
   type ReviewCard,
@@ -45,6 +44,10 @@ type ReviewSessionProps = {
   front: FlashcardFront;
   /** Set to show the swap-sides button in the card corner. */
   onFrontChange?: (front: FlashcardFront) => void;
+  /** The page's default face, for the Swap sides check. */
+  defaultFront?: FlashcardFront;
+  /** Kanji review: the Japanese face has no furigana and the meaning face shows the reading. */
+  readingOnMeaningFace?: boolean;
   /** Cards this session's page covers, for the "next review" line. Defaults to every card. */
   include?: (cardId: string) => boolean;
   /** Set to offer, once nothing is left today, to review tomorrow's cards now. */
@@ -67,8 +70,8 @@ type SessionState = {
   flipped: boolean;
 };
 
-/** The white card both end screens sit in. */
-const END_CARD_SX = {
+/** The white card the end screens and the empty review list sit in. */
+export const END_CARD_SX = {
   borderRadius: 4,
   px: 3,
   py: 4,
@@ -138,6 +141,8 @@ export function ReviewSession({
   locale,
   front,
   onFrontChange,
+  defaultFront,
+  readingOnMeaningFace,
   include = includeEvery,
   onReviewTomorrow
 }: ReviewSessionProps) {
@@ -148,22 +153,6 @@ export function ReviewSession({
   const [session, setSession] = useState<SessionState>({ index: 0, history: [], flipped: false });
   const card = queue[session.index];
   const finished = !card;
-
-  const formatInterval = (days: number) => {
-    if (days <= 1) {
-      return t('flashcards.reviewIntervalTomorrow');
-    }
-
-    if (days < 30) {
-      return t('flashcards.reviewIntervalDays', { count: days });
-    }
-
-    if (days < 365) {
-      return t('flashcards.reviewIntervalMonths', { count: Math.round(days / 3) / 10 });
-    }
-
-    return t('flashcards.reviewIntervalYears', { count: Math.round(days / 36.5) / 10 });
-  };
 
   const act = (action: ReviewGrade) => {
     if (!card) {
@@ -304,13 +293,7 @@ export function ReviewSession({
     );
   }
 
-  const buttonSx = {
-    minHeight: 56,
-    flexDirection: 'column',
-    gap: 0.25,
-    textTransform: 'none',
-    lineHeight: 1.2
-  } as const;
+  const buttonSx = { minHeight: 56, textTransform: 'none', fontWeight: 600 } as const;
 
   const aside = (
     <>
@@ -355,6 +338,8 @@ export function ReviewSession({
           onSwipeLeft={() => act('again')}
           onSwipeRight={() => act('good')}
           onFrontChange={onFrontChange}
+          defaultFront={defaultFront}
+          readingOnMeaningFace={readingOnMeaningFace}
         />
 
         <Box
@@ -380,12 +365,7 @@ export function ReviewSession({
               aria-keyshortcuts={String(REVIEW_GRADES.indexOf(value) + 1)}
               sx={buttonSx}
             >
-              <Box component="span" sx={{ fontWeight: 600 }}>
-                {t(GRADE_LABEL_KEYS[value])}
-              </Box>
-              <Box component="span" sx={{ color: 'text.secondary', fontWeight: 400 }}>
-                {formatInterval(nextInterval(store.cards[card.id], value))}
-              </Box>
+              {t(GRADE_LABEL_KEYS[value])}
             </Button>
           ))}
         </Box>
