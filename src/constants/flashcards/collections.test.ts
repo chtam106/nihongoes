@@ -6,11 +6,13 @@ import {
 } from '@/constants/flashcards/catalog.ts';
 import {
   createCollection,
+  flashcardCard,
   deleteCollection,
   EMPTY_FLASHCARD_STORE,
   renameCollection,
   mergeFlashcardStores,
   resolveCollections,
+  reviewKindOf,
   sanitizeCollectionFront,
   sanitizeFlashcardCollections,
   sanitizeFlashcardStore,
@@ -319,7 +321,12 @@ describe('built-in collections', () => {
     expect(radicalCollections[0]?.id).toBe('default-radicals-1-20');
     expect(radicalCollections.at(-1)?.id).toBe('default-radicals-201-214');
     expect(radicalCollections).toHaveLength(Math.ceil(214 / RADICALS_PER_FLASHCARD_COLLECTION));
-    expect(radicalCollections.flatMap((collection) => collection.cards)).toHaveLength(214);
+    // 214 radicals, plus one card per variant form (亻 after 人).
+    const radicalCardIds = radicalCollections.flatMap((collection) =>
+      collection.cards.map((card) => card.id)
+    );
+    expect(radicalCardIds.filter((id) => /^radical:\d+$/.test(id))).toHaveLength(214);
+    expect(radicalCardIds.length).toBeGreaterThan(214);
     expect(
       radicalCollections.every((collection) =>
         collection.cards.every((card) => card.type === 'radical')
@@ -436,7 +443,7 @@ describe('sanitizeCollectionFront', () => {
       })
     ).toBe('ja');
     expect(sanitizeCollectionFront({ 'default-n5-lesson-5': 'meaning' })).toBe('meaning');
-    expect(sanitizeCollectionFront(null)).toBe('ja');
+    expect(sanitizeCollectionFront(null)).toBe('meaning');
   });
 });
 
@@ -464,5 +471,57 @@ describe('flashcard catalog', () => {
       'Rất mong được giúp đỡ.'
     );
     expect(lookupFlashcardMeaning('この文はリストにない', 'vi')).toBeNull();
+  });
+});
+
+describe('reviewKindOf', () => {
+  it('splits the review list by kind', () => {
+    expect(reviewKindOf('5:3')).toBe('vocab');
+    expect(reviewKindOf('kana:h:あ')).toBe('hiragana');
+    expect(reviewKindOf('kana:k:ア')).toBe('katakana');
+    expect(reviewKindOf('clip:0123456789abcdef')).toBe('vocab');
+    expect(reviewKindOf('kanji:grade-1:水')).toBe('kanji');
+    expect(reviewKindOf('kanji:kanken-pre-2:亜')).toBe('kanji');
+    expect(reviewKindOf('radical:85')).toBe('radical');
+    expect(reviewKindOf('radical:9:亻')).toBe('radical');
+    expect(reviewKindOf('kanji-word:一月:いちがつ')).toBe('kanji');
+    expect(reviewKindOf('grammar:1:0')).toBe('grammar');
+  });
+});
+
+describe('kanji example word cards', () => {
+  it('stores each kanji example word as a vocab card tied to its kanji', () => {
+    const { wordCards, relatedCardIds } = getKanjiGradeFlashcards();
+    const related = relatedCardIds['kanji:grade-1:一'];
+
+    expect(related.length).toBeGreaterThan(0);
+
+    for (const id of related) {
+      expect(flashcardCard(id)).toEqual({ id, type: 'vocab' });
+      expect(reviewKindOf(id)).toBe('kanji');
+    }
+
+    const word = wordCards.find((card) => card.id === related[0]);
+
+    expect(word?.item.kanji).toContain('一');
+    expect(word?.item.ruby?.length).toBeGreaterThan(0);
+  });
+});
+
+describe('radical variant cards', () => {
+  it('gives each variant form its own card in its radical block', () => {
+    const { collections, cards } = getLightFlashcardDefaults();
+    const block = collections.find((collection) =>
+      collection.cards.some((card) => card.id === 'radical:9')
+    );
+    const ids = block?.cards.map((card) => card.id) ?? [];
+    const person = ids.indexOf('radical:9');
+
+    expect(flashcardCard('radical:9:亻')).toEqual({ id: 'radical:9:亻', type: 'radical' });
+    expect(ids[person + 1]).toBe('radical:9:亻');
+    expect(cards.find((card) => card.id === 'radical:9:亻')?.item).toMatchObject({
+      kana: '亻',
+      variantOf: '人'
+    });
   });
 });

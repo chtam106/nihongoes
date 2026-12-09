@@ -1,16 +1,48 @@
 import type { ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
 import {
   flashcardCard,
+  kanjiWordCardId,
   type DefaultCollection,
   type FlashcardCard
 } from '@/constants/flashcards/collections.ts';
 import { formatKanjiMeaning } from '@/constants/kanji/index.ts';
 import { kanjiTracks } from '@/constants/kanji/tracks.ts';
+import type { RubySegment } from '@/types/course.ts';
+import type { KanjiExample } from '@/types/kanji.ts';
 
 export type KanjiGradeFlashcards = {
   collections: DefaultCollection[];
   cards: ResolvableFlashcard[];
+  /**
+   * One card per kanji example word. Only the kanji review page gets these
+   * (about 6,000 cards), so other flashcard pages stay light.
+   */
+  wordCards: ResolvableFlashcard[];
+  /** Kanji card id to the ids of its example word cards, added with it on import. */
+  relatedCardIds: Record<string, string[]>;
 };
+
+const HAS_KANJI = /[\p{Script=Han}々]/u;
+
+function exampleWordCard(example: KanjiExample): ResolvableFlashcard | null {
+  const word = example.parts.map((part) => part.text).join('');
+  const reading = example.parts.map((part) => part.reading).join('');
+  const id = kanjiWordCardId(word, reading);
+
+  if (!flashcardCard(id)) {
+    return null;
+  }
+
+  const ruby: RubySegment[] = example.parts
+    .filter((part) => HAS_KANJI.test(part.text))
+    .map((part) => ({ base: part.text, reading: part.reading }));
+
+  return {
+    id,
+    type: 'vocab',
+    item: { kanji: word, kana: reading, romaji: reading, ruby, meaning: example.meaning }
+  };
+}
 
 function readingOf(kunyomi: string[], onyomi: string[], fallback: string) {
   const reading = kunyomi[0] ?? onyomi[0] ?? fallback;
@@ -30,6 +62,8 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
   if (!cached) {
     const collections: DefaultCollection[] = [];
     const cards: ResolvableFlashcard[] = [];
+    const words = new Map<string, ResolvableFlashcard>();
+    const relatedCardIds: Record<string, string[]> = {};
 
     for (const track of kanjiTracks) {
       if (!track.slug.startsWith('grade-') && !track.slug.startsWith('kanken-')) {
@@ -50,6 +84,18 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
 
           seen.add(id);
           collectionCards.push(card);
+          const related: string[] = [];
+
+          for (const example of entry.examples) {
+            const wordCard = exampleWordCard(example);
+
+            if (wordCard && !related.includes(wordCard.id)) {
+              related.push(wordCard.id);
+              words.set(wordCard.id, wordCard);
+            }
+          }
+
+          relatedCardIds[id] = related;
           const reading = readingOf(entry.kunyomi, entry.onyomi, entry.char);
           cards.push({
             id,
@@ -81,7 +127,7 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
       }
     }
 
-    cached = { collections, cards };
+    cached = { collections, cards, wordCards: [...words.values()], relatedCardIds };
   }
 
   return cached;

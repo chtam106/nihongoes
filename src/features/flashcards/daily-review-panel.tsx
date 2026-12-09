@@ -2,30 +2,17 @@
 
 import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
 import { LinkRow } from '@/components/link-row';
-import { type ReviewKind } from '@/constants/flashcards/collections.ts';
 import { routes } from '@/constants/routes.ts';
 import { useDueReviewCount } from '@/features/flashcards/use-due-review-count.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
-type DailyReviewPanelProps = {
-  /** The vocabulary or the grammar review list. */
-  kind: ReviewKind;
-};
-
-const REVIEW_KIND_PATHS: Record<ReviewKind, string> = {
-  vocab: routes.reviewVocabulary,
-  grammar: routes.reviewGrammar
-};
-
-const REVIEW_KIND_TITLE_KEYS: Record<ReviewKind, string> = {
-  vocab: 'flashcards.reviewVocabTitle',
-  grammar: 'flashcards.reviewGrammarTitle'
-};
-
-/** A highlighted home row linking to one review list, shown only while it has cards due today. */
-function DailyReviewPanel({ kind }: DailyReviewPanelProps) {
+/**
+ * One highlighted home row to the review hub (`/review`), shown only while some
+ * review list has cards due today. The hub lists which parts are due.
+ */
+export function DailyReviewPanel() {
   const { t } = useTranslation();
-  const due = useDueReviewCount(kind);
+  const due = useDueReviewCount();
 
   if (due === 0) {
     return null;
@@ -34,21 +21,11 @@ function DailyReviewPanel({ kind }: DailyReviewPanelProps) {
   return (
     <LinkRow
       icon={<EventRepeatOutlined />}
-      title={t(REVIEW_KIND_TITLE_KEYS[kind])}
+      title={t('flashcards.reviewTitle')}
       subtitle={t('flashcards.reviewDueToday', { count: due })}
-      to={REVIEW_KIND_PATHS[kind]}
+      to={routes.review}
       highlight
       strongSubtitle
     />
-  );
-}
-
-/** Both review lists, vocabulary first, for the home page shortcut rows. */
-export function DailyReviewPanels() {
-  return (
-    <>
-      <DailyReviewPanel kind="vocab" />
-      <DailyReviewPanel kind="grammar" />
-    </>
   );
 }

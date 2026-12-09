@@ -4,7 +4,10 @@ import {
   flashcardRefsForLesson,
   type ResolvableFlashcard
 } from '@/constants/flashcards/catalog.ts';
-import type { DefaultCollection } from '@/constants/flashcards/collections.ts';
+import {
+  radicalVariantCardId,
+  type DefaultCollection
+} from '@/constants/flashcards/collections.ts';
 import type { CourseLevel } from '@/types/course.ts';
 import { formatRadicalMeaning, radicalsInStrokeOrder } from '@/constants/kanji/index.ts';
 
@@ -39,28 +42,39 @@ function kanaCards(script: 'hiragana' | 'katakana', mark: 'h' | 'k'): Resolvable
 
 export const RADICALS_PER_FLASHCARD_COLLECTION = 20;
 
-function radicalCards(): ResolvableFlashcard[] {
-  return radicalsInStrokeOrder().map((radical) => ({
-    id: `radical:${radical.number}`,
-    type: 'radical',
-    item: {
-      kana: radical.char,
-      romaji: radical.hanViet,
-      meaning: {
-        en: radical.meaning.en,
-        vi: formatRadicalMeaning(radical, 'vi')
+/**
+ * One group per radical in stroke order: its own card, then one card per
+ * variant form it takes inside other kanji (人, then 亻), each its own card.
+ */
+function radicalCardGroups(): ResolvableFlashcard[][] {
+  return radicalsInStrokeOrder().map((radical) => {
+    const meaning = {
+      en: radical.meaning.en,
+      vi: formatRadicalMeaning(radical, 'vi')
+    };
+    const glyphs = [radical.char, ...(radical.variants ?? [])];
+
+    return glyphs.map((glyph, index) => ({
+      id: index === 0 ? `radical:${radical.number}` : radicalVariantCardId(radical.number, glyph),
+      type: 'radical' as const,
+      item: {
+        kana: glyph,
+        romaji: radical.hanViet,
+        meaning,
+        ...(index > 0 && { variantOf: radical.char })
       }
-    }
-  }));
+    }));
+  });
 }
 
-function radicalCollections(cards: ResolvableFlashcard[]): DefaultCollection[] {
+/** Blocks of 20 radicals; a radical's variant cards stay in its block. */
+function radicalCollections(groups: ResolvableFlashcard[][]): DefaultCollection[] {
   const collections: DefaultCollection[] = [];
 
-  for (let start = 0; start < cards.length; start += RADICALS_PER_FLASHCARD_COLLECTION) {
-    const chunk = cards.slice(start, start + RADICALS_PER_FLASHCARD_COLLECTION);
+  for (let start = 0; start < groups.length; start += RADICALS_PER_FLASHCARD_COLLECTION) {
+    const chunk = groups.slice(start, start + RADICALS_PER_FLASHCARD_COLLECTION).flat();
     const from = start + 1;
-    const to = start + chunk.length;
+    const to = Math.min(start + RADICALS_PER_FLASHCARD_COLLECTION, groups.length);
 
     collections.push({
       id: `default-radicals-${from}-${to}`,
@@ -100,7 +114,8 @@ export function getLightFlashcardDefaults(): LightFlashcardDefaults {
   if (!cached) {
     const hiragana = kanaCards('hiragana', 'h');
     const katakana = kanaCards('katakana', 'k');
-    const radicals = radicalCards();
+    const radicalGroups = radicalCardGroups();
+    const radicals = radicalGroups.flat();
 
     cached = {
       cards: [...hiragana, ...katakana, ...radicals],
@@ -117,7 +132,7 @@ export function getLightFlashcardDefaults(): LightFlashcardDefaults {
         },
         ...jlptLessonCollections('n5'),
         ...jlptLessonCollections('n4'),
-        ...radicalCollections(radicals)
+        ...radicalCollections(radicalGroups)
       ]
     };
   }

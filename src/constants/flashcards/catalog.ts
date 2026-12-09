@@ -211,7 +211,10 @@ export function flashcardRefsForLesson(lesson: Lesson): FlashcardCard[] {
 export type FlashcardItem = Pick<
   VocabItem,
   'kana' | 'kanji' | 'romaji' | 'speech' | 'ruby' | 'meaning'
->;
+> & {
+  /** On a radical variant card (亻): the radical it is a form of (人), noted on the card. */
+  variantOf?: string;
+};
 
 export type ResolvableFlashcard = {
   id: string;

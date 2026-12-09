@@ -65,9 +65,13 @@ export function useFlashcardReviews() {
     [setStore, store]
   );
 
+  // `silent` skips the "added" modal, when adding is not what the learner pressed (chart Start).
   const addAll = useCallback(
-    (cardIds: readonly string[]) => {
-      notifyReviewAdded(new Set(cardIds.filter((cardId) => !(cardId in store.cards))).size);
+    (cardIds: readonly string[], { silent = false }: { silent?: boolean } = {}) => {
+      if (!silent) {
+        notifyReviewAdded(new Set(cardIds.filter((cardId) => !(cardId in store.cards))).size);
+      }
+
       setStore((previous) => addAllToReview(previous, cardIds, dayNumber()));
     },
     [setStore, store]

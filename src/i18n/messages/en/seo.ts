@@ -19,9 +19,30 @@ export const seo = {
     title: 'Privacy',
     description: 'How Nihongoes uses Google Drive to store your flashcard collections.'
   },
+  review: {
+    title: 'Daily review',
+    description: 'See what is due for review today: vocabulary, grammar, kanji, radicals and kana.'
+  },
   reviewVocabulary: {
     title: 'Vocabulary review',
-    description: 'Review the words, kana and kanji due today with spaced repetition.'
+    description: 'Review the words and phrases due today with spaced repetition.'
+  },
+  reviewKanji: {
+    title: 'Kanji review',
+    description: 'Review the kanji and their example words due today with spaced repetition.'
+  },
+  reviewRadicals: {
+    title: 'Radical review',
+    description:
+      'Review the kanji radicals and their variant forms due today with spaced repetition.'
+  },
+  reviewHiragana: {
+    title: 'Hiragana review',
+    description: 'Review the hiragana due today with spaced repetition.'
+  },
+  reviewKatakana: {
+    title: 'Katakana review',
+    description: 'Review the katakana due today with spaced repetition.'
   },
   reviewGrammar: {
     title: 'Grammar review',

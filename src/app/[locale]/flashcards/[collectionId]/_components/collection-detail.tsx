@@ -29,6 +29,7 @@ import {
 import { adjacentDefaultCollections } from '@/constants/flashcards/default-collection-groups.ts';
 import { studyFlashcards, type ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
 import {
+  DEFAULT_COLLECTION_FRONT,
   FLASHCARD_COLLECTIONS_FRONT_KEY,
   isDefaultCollectionId,
   sanitizeCollectionFront,
@@ -88,7 +89,7 @@ function CollectionStudy({ collectionId }: CollectionStudyProps) {
   const { resolveCards } = useFlashcardDefaults();
   const [front, setFront] = usePersistentState<FlashcardFront>(
     FLASHCARD_COLLECTIONS_FRONT_KEY,
-    'ja',
+    DEFAULT_COLLECTION_FRONT,
     sanitizeCollectionFront
   );
   const { store: reviews, add, addAll, removeAll } = useFlashcardReviews();

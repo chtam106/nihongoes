@@ -4,6 +4,11 @@ import {
   VOCABULARY_PATH,
   FLASHCARDS_PATH,
   REVIEW_GRAMMAR_PATH,
+  REVIEW_HIRAGANA_PATH,
+  REVIEW_KANJI_PATH,
+  REVIEW_KATAKANA_PATH,
+  REVIEW_PATH,
+  REVIEW_RADICALS_PATH,
   REVIEW_VOCABULARY_PATH
 } from '@/constants/courses/levels.ts';
 type RouteNode = string | { readonly [key: string]: RouteNode };
@@ -13,8 +18,13 @@ export const routes = {
   privacy: '/privacy',
   vocabulary: VOCABULARY_PATH,
   flashcards: FLASHCARDS_PATH,
+  review: REVIEW_PATH,
   reviewVocabulary: REVIEW_VOCABULARY_PATH,
   reviewGrammar: REVIEW_GRAMMAR_PATH,
+  reviewKanji: REVIEW_KANJI_PATH,
+  reviewRadicals: REVIEW_RADICALS_PATH,
+  reviewHiragana: REVIEW_HIRAGANA_PATH,
+  reviewKatakana: REVIEW_KATAKANA_PATH,
   practice: {
     verbs: {
       te: '/practice/verbs/te',
