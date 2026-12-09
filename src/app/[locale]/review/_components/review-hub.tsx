@@ -17,6 +17,12 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 
 type DueCounts = Record<ReviewKind, number>;
 
+/** Not started yet on a chart page: the chart is ready, not an empty list. */
+const REVIEW_KIND_CHART_TITLE_KEYS: Partial<Record<ReviewKind, string>> = {
+  hiragana: 'flashcards.reviewEmptyHiraganaTitle',
+  katakana: 'flashcards.reviewEmptyKatakanaTitle'
+};
+
 /**
  * The review hub (`/review`): one row per review page, in two groups: due
  * today (highlighted, with the due count) and not due yet, each in menu order.
@@ -49,8 +55,13 @@ export default function ReviewHub() {
       return t('flashcards.reviewDueToday', { count: due[kind] });
     }
 
-    return started.has(kind)
-      ? t('flashcards.reviewDueToday', { count: 0 })
+    if (started.has(kind)) {
+      return t('flashcards.reviewDueToday', { count: 0 });
+    }
+
+    // A chart page (hiragana, katakana) always has its chart ready, waiting for Start.
+    return REVIEW_KIND_CHART_TITLE_KEYS[kind]
+      ? t(REVIEW_KIND_CHART_TITLE_KEYS[kind])
       : t('flashcards.reviewHubNotStarted');
   };
 
