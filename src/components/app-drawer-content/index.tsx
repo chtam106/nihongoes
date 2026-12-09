@@ -35,7 +35,10 @@ type DueReviewBadgeProps = {
   kind?: ReviewKind;
 };
 
-/** Review cards due today, as a small pill after the menu label. Hidden at 0. */
+/**
+ * Review cards due today, as a small sakura dot after the menu label (no
+ * number; the count is in its label for screen readers). Hidden at 0.
+ */
 function DueReviewBadge({ kind }: DueReviewBadgeProps) {
   const { t } = useTranslation();
   const due = useDueReviewCount(kind);
@@ -47,26 +50,18 @@ function DueReviewBadge({ kind }: DueReviewBadgeProps) {
   return (
     <Box
       component="span"
+      role="img"
       aria-label={t('flashcards.reviewDueBadge', { count: due })}
       sx={{
         ml: 1,
-        px: 1,
-        minWidth: 24,
-        height: 24,
-        borderRadius: 12,
-        display: 'inline-flex',
-        alignItems: 'center',
-        justifyContent: 'center',
+        width: 8,
+        height: 8,
+        borderRadius: '50%',
+        display: 'inline-block',
         flexShrink: 0,
-        bgcolor: 'primary.main',
-        color: 'primary.contrastText',
-        fontSize: '0.875rem',
-        fontWeight: 600,
-        lineHeight: 1
+        bgcolor: 'primary.main'
       }}
-    >
-      {due > 99 ? '99+' : due}
-    </Box>
+    />
   );
 }
 
@@ -274,7 +269,6 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                         {GroupIcon && <GroupIcon fontSize="small" />}
                       </ListItemIcon>
                       <ListItemText primary={groupLabel} />
-                      {group.path === REVIEW_NAV_GROUP_PATH && <DueReviewBadge />}
                     </ListItemButton>
                   )}
                   {!group.toggleOnly && (
@@ -294,6 +288,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                         {GroupIcon && <GroupIcon fontSize="small" />}
                       </ListItemIcon>
                       <ListItemText primary={groupLabel} />
+                      {group.path === REVIEW_NAV_GROUP_PATH && <DueReviewBadge />}
                     </ListItemButton>
                   )}
 
