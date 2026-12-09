@@ -19,9 +19,31 @@ export const seo = {
     title: 'Quyền riêng tư',
     description: 'Nihongoes dùng Google Drive để lưu collection flashcard như thế nào.'
   },
+  review: {
+    title: 'Ôn tập hằng ngày',
+    description:
+      'Xem hôm nay cần ôn những phần nào: từ vựng, ngữ pháp, kanji, bộ thủ và bảng chữ cái.'
+  },
   reviewVocabulary: {
     title: 'Ôn từ vựng',
-    description: 'Ôn từ vựng, kana và kanji đến hạn hôm nay theo phương pháp lặp lại ngắt quãng.'
+    description: 'Ôn từ vựng và mẫu câu đến hạn hôm nay theo phương pháp lặp lại ngắt quãng.'
+  },
+  reviewKanji: {
+    title: 'Ôn kanji',
+    description: 'Ôn kanji và từ ví dụ đến hạn hôm nay theo phương pháp lặp lại ngắt quãng.'
+  },
+  reviewRadicals: {
+    title: 'Ôn bộ thủ',
+    description:
+      'Ôn bộ thủ kanji và các dạng ghép đến hạn hôm nay theo phương pháp lặp lại ngắt quãng.'
+  },
+  reviewHiragana: {
+    title: 'Ôn hiragana',
+    description: 'Ôn chữ hiragana đến hạn hôm nay theo phương pháp lặp lại ngắt quãng.'
+  },
+  reviewKatakana: {
+    title: 'Ôn katakana',
+    description: 'Ôn chữ katakana đến hạn hôm nay theo phương pháp lặp lại ngắt quãng.'
   },
   reviewGrammar: {
     title: 'Ôn ngữ pháp',

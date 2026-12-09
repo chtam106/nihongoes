@@ -80,6 +80,7 @@ const REPRESENTATIVE_PAGES: { name: string; path: string }[] = [
   { name: 'course intro', path: '/n5/intro' },
   { name: 'course vocabulary', path: '/vocabulary' },
   { name: 'flashcards', path: '/flashcards' },
+  { name: 'review hub', path: '/review' },
   { name: 'vocabulary review', path: '/review/vocabulary' },
   { name: 'grammar review', path: '/review/grammar' },
   { name: 'verb practice', path: '/practice/verbs/te' },

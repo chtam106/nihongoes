@@ -47,13 +47,13 @@ const nextConfig: NextConfig = {
         permanent: true
       },
       {
-        source: '/:prefix(flashcards/review|review)',
-        destination: '/review/vocabulary',
+        source: '/flashcards/review',
+        destination: '/review',
         permanent: true
       },
       {
-        source: '/vi/:prefix(flashcards/review|review)',
-        destination: '/vi/review/vocabulary',
+        source: '/vi/flashcards/review',
+        destination: '/vi/review',
         permanent: true
       },
       {

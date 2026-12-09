@@ -1,4 +1,9 @@
 import { isCourseLevel } from '@/constants/courses/levels.ts';
+import {
+  REVIEW_KINDS,
+  REVIEW_KIND_PATHS,
+  REVIEW_KIND_TITLE_KEYS
+} from '@/constants/flashcards/review-kinds.ts';
 import { KANJI_TRACK_META } from '@/constants/kanji/track-meta.ts';
 import type { TranslateFn } from '@/i18n/language-context.ts';
 import type { Locale } from '@/types/i18n.ts';
@@ -199,10 +204,8 @@ export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale):
   } else if (first === 'vocabulary') {
     labels = [t('course.vocabIndexHeading')];
   } else if (first === 'review') {
-    labels =
-      segments[1] === 'grammar'
-        ? [t('flashcards.reviewGrammarTitle')]
-        : [t('flashcards.reviewVocabTitle')];
+    const kind = REVIEW_KINDS.find((item) => REVIEW_KIND_PATHS[item] === `/review/${segments[1]}`);
+    labels = [kind ? t(REVIEW_KIND_TITLE_KEYS[kind]) : t('flashcards.reviewTitle')];
   } else if (first === 'sync') {
     labels = [t('nav.pages.sync')];
   } else if (first === 'privacy') {

@@ -17,6 +17,7 @@ import { alpha, type Theme } from '@mui/material/styles';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { routes } from '@/constants/routes.ts';
 import type { ReviewKind } from '@/constants/flashcards/collections.ts';
+import { REVIEW_KINDS, REVIEW_KIND_PATHS } from '@/constants/flashcards/review-kinds.ts';
 import { useDueReviewCount } from '@/features/flashcards/use-due-review-count.ts';
 import type { CourseLevel } from '@/constants/courses/types.ts';
 import {
@@ -413,10 +414,11 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                               }
                             }}
                           />
-                          {child.path === routes.reviewVocabulary && (
-                            <DueReviewBadge kind="vocab" />
-                          )}
-                          {child.path === routes.reviewGrammar && <DueReviewBadge kind="grammar" />}
+                          {REVIEW_KINDS.filter(
+                            (kind) => REVIEW_KIND_PATHS[kind] === child.path
+                          ).map((kind) => (
+                            <DueReviewBadge key={kind} kind={kind} />
+                          ))}
                         </ListItemButton>
                       ))}
                   </List>

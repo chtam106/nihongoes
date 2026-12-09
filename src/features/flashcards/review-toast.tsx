@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import CheckOutlined from '@mui/icons-material/CheckOutlined';
-import { Fade, Paper, Stack, Typography } from '@mui/material';
+import { Box, Fade, Paper, Stack, Typography } from '@mui/material';
 import { IconBadge } from '@/components/icon-badge';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
@@ -88,35 +88,40 @@ export function ReviewToast() {
   return (
     // Not a modal: no scroll lock, no focus move, no backdrop, so the page under
     // it never shifts. It ignores the pointer and only fades in and out.
+    // Centered by a grid as wide as `100vw`, not `inset: 0` or `left: 50%`: those
+    // follow the page width without the scrollbar, and the toast often opens as a
+    // dialog closes, when MUI gives the scrollbar back, so the card jumped about
+    // 5px sideways. `100vw` keeps the same width with or without the scrollbar.
     <Fade in={Boolean(toast?.shown)} timeout={{ enter: 150, exit: 300 }} unmountOnExit>
-      <Paper
+      <Box
         key={toast?.key}
-        role="status"
-        aria-live="polite"
-        elevation={8}
         sx={(theme) => ({
           position: 'fixed',
-          top: '50%',
-          left: '50%',
-          transform: 'translate(-50%, -50%)',
+          top: 0,
+          left: 0,
+          width: '100vw',
+          height: '100dvh',
+          display: 'grid',
+          placeItems: 'center',
+          p: 2,
           zIndex: theme.zIndex.modal,
-          pointerEvents: 'none',
-          borderRadius: 4,
-          maxWidth: 'calc(100vw - 32px)'
+          pointerEvents: 'none'
         })}
       >
-        <Stack
-          spacing={2}
-          sx={{ px: { xs: 4, sm: 5 }, py: 4, alignItems: 'center', textAlign: 'center' }}
-        >
-          <IconBadge>
-            <CheckOutlined />
-          </IconBadge>
-          <Typography variant="body1" sx={{ fontWeight: 600 }}>
-            {message}
-          </Typography>
-        </Stack>
-      </Paper>
+        <Paper role="status" aria-live="polite" elevation={8} sx={{ borderRadius: 4 }}>
+          <Stack
+            spacing={2}
+            sx={{ px: { xs: 4, sm: 5 }, py: 4, alignItems: 'center', textAlign: 'center' }}
+          >
+            <IconBadge>
+              <CheckOutlined />
+            </IconBadge>
+            <Typography variant="body1" sx={{ fontWeight: 600 }}>
+              {message}
+            </Typography>
+          </Stack>
+        </Paper>
+      </Box>
     </Fade>
   );
 }

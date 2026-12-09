@@ -11,7 +11,7 @@ import { routes } from '@/constants/routes.ts';
 import { createMetadata } from '@/i18n/seo-meta.ts';
 import { primePageLocale } from '@/i18n/server.ts';
 import { localeParams, type PageProps } from '@/i18n/route-helpers.ts';
-import { DailyReviewPanels } from '@/features/flashcards/daily-review-panel.tsx';
+import { DailyReviewPanel } from '@/features/flashcards/daily-review-panel.tsx';
 import { ContinueLessonPanel } from '@/features/course/current-lesson';
 import { RestoreSessionLink } from '@/components/history-button';
 
@@ -138,7 +138,7 @@ export default async function Page({ params }: PageProps) {
 
         <Stack spacing={1} sx={{ '&:empty': { display: 'none' } }}>
           <ContinueLessonPanel />
-          <DailyReviewPanels />
+          <DailyReviewPanel />
           <Suspense fallback={null}>
             <RestoreSessionLink />
           </Suspense>
