@@ -98,7 +98,7 @@ export const n4Lesson35: Lesson = {
       partOfSpeech: 'noun',
       kanji: '島',
       romaji: 'shima',
-      meaning: { en: 'island', vi: 'đảo' },
+      meaning: { en: 'island', vi: 'hòn đảo' },
       ruby: [{ base: '島', reading: 'しま' }]
     },
     {

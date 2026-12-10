@@ -123,7 +123,7 @@ export const n4Lesson44: Lesson = {
       partOfSpeech: 'adjective',
       kanji: '厚い',
       romaji: 'atsui',
-      meaning: { en: 'thick', vi: 'dày' },
+      meaning: { en: 'thick', vi: 'dày (sách, vải)' },
       ruby: [{ base: '厚', reading: 'あつ' }]
     },
     {

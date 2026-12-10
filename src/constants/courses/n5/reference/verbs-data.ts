@@ -772,7 +772,7 @@ export const n5VerbGroup2Nai: VerbNaiRow[] = [
     naiStem: 'おぼえ',
     nai: 'ない',
     ta: 'おぼえた',
-    meaning: { en: 'remember', vi: 'nhớ' },
+    meaning: { en: 'memorize, remember', vi: 'ghi nhớ, học thuộc' },
     lesson: 17
   },
   {
