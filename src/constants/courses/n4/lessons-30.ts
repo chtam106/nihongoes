@@ -307,7 +307,7 @@ export const n4Lesson30: Lesson = {
       partOfSpeech: 'noun',
       kanji: '隅',
       romaji: 'sumi',
-      meaning: { en: 'corner', vi: 'góc' },
+      meaning: { en: 'corner', vi: 'góc (phòng)' },
       ruby: [{ base: '隅', reading: 'すみ' }]
     },
     {

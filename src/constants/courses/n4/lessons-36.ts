@@ -230,7 +230,7 @@ export const n4Lesson36: Lesson = {
       meaningPartOfSpeech: { vi: 'verb' },
       kanji: '水泳',
       romaji: 'suiei',
-      meaning: { en: 'swimming', vi: 'bơi' },
+      meaning: { en: 'swimming', vi: 'bơi lội' },
       ruby: [
         { base: '水', reading: 'すい' },
         { base: '泳', reading: 'えい' }

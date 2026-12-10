@@ -148,7 +148,7 @@ export const n5Lesson24: Lesson = {
       partOfSpeech: 'noun',
       kanji: '意味',
       romaji: 'imi',
-      meaning: { en: 'meaning', vi: 'nghĩa' },
+      meaning: { en: 'meaning', vi: 'ý nghĩa (của từ)' },
       ruby: [
         { base: '意', reading: 'い' },
         { base: '味', reading: 'み' }

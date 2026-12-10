@@ -220,7 +220,7 @@ export const n4Lesson31: Lesson = {
       partOfSpeech: 'noun',
       kanji: '帰り',
       romaji: 'kaeri',
-      meaning: { en: 'return trip, way home', vi: 'chiều về' },
+      meaning: { en: 'return trip, way home', vi: 'lúc về, đường về' },
       ruby: [{ base: '帰', reading: 'かえ' }]
     },
     {

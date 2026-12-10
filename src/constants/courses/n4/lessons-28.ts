@@ -219,7 +219,7 @@ export const n4Lesson28: Lesson = {
       partOfSpeech: 'noun',
       kanji: '給料',
       romaji: 'kyūryō',
-      meaning: { en: 'salary', vi: 'lương' },
+      meaning: { en: 'salary', vi: 'tiền lương' },
       ruby: [
         { base: '給', reading: 'きゅう' },
         { base: '料', reading: 'りょう' }

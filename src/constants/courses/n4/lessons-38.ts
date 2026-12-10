@@ -220,7 +220,7 @@ export const n4Lesson38: Lesson = {
       partOfSpeech: 'noun',
       kanji: '指輪',
       romaji: 'yubiwa',
-      meaning: { en: 'ring (jewelry)', vi: 'nhẫn' },
+      meaning: { en: 'ring (jewelry)', vi: 'chiếc nhẫn' },
       ruby: [
         { base: '指', reading: 'ゆび' },
         { base: '輪', reading: 'わ' }

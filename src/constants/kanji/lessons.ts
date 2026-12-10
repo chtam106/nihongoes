@@ -14717,7 +14717,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '覚',
         meaning: {
           en: 'to memorize; to wake; to sense',
-          vi: 'giác - nhớ; tỉnh giấc; cảm giác'
+          vi: 'giác - ghi nhớ; tỉnh giấc; cảm giác'
         },
         onyomi: ['カク'],
         kunyomi: ['おぼ.える', 'さ.める'],
@@ -37202,7 +37202,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
       },
       {
         char: '憶',
-        meaning: { en: 'remember, recollect', vi: 'ức - nhớ' },
+        meaning: { en: 'remember, recollect', vi: 'ức - nhớ lại, ghi nhớ' },
         onyomi: ['オク'],
         kunyomi: [],
         parts: [
@@ -47299,7 +47299,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '慕', reading: 'した' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to adore, to yearn for', vi: 'mến mộ, nhớ' }
+            meaning: { en: 'to adore, to yearn for', vi: 'mến mộ, nhớ nhung' }
           }
         ]
       },

@@ -88,7 +88,7 @@ export const n5Lesson2: Lesson = {
         { base: '新', reading: 'しん' },
         { base: '聞', reading: 'ぶん' }
       ],
-      meaning: { en: 'newspaper', vi: 'báo' }
+      meaning: { en: 'newspaper', vi: 'tờ báo' }
     },
     {
       kana: 'ノート',
