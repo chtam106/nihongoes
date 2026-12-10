@@ -206,7 +206,7 @@ export const n5Lesson15: Lesson = {
       partOfSpeech: 'noun',
       kanji: '床屋',
       romaji: 'tokoya',
-      meaning: { en: 'barber', vi: 'thợ cắt tóc nam' },
+      meaning: { en: 'barbershop, barber', vi: 'tiệm cắt tóc nam, thợ cắt tóc' },
       ruby: [
         { base: '床', reading: 'とこ' },
         { base: '屋', reading: 'や' }
