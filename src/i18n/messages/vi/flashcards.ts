@@ -138,5 +138,5 @@ export const flashcards = {
   reviewAgain: 'Chưa nhớ',
   reviewGood: 'Đã nhớ',
   reviewNothing: 'Hôm nay không còn card nào cần ôn.',
-  reviewTomorrowNow: 'Ôn lại ngay {count} card chưa nhớ'
+  reviewTomorrowNow: 'Ôn lại ngay {count} card chưa nhớ của ngày mai'
 };
