@@ -1,6 +1,7 @@
 'use client';
 
-import { useCallback } from 'react';
+import { useCallback, useMemo } from 'react';
+import { reviewKindOf } from '@/constants/flashcards/collections.ts';
 import {
   addAllToReview,
   addToReview,
@@ -8,24 +9,60 @@ import {
   dayNumber,
   EMPTY_REVIEW_STORE,
   FLASHCARD_REVIEWS_KEY,
+  packPools,
   recordMiss,
+  releasePools,
   removeAllFromReview,
   removeCard,
   restoreCard,
+  REVIEW_POOL_SIZE_KEY,
   reviewEarly,
+  sanitizeReviewPoolSizes,
+  type ReviewPoolSizes,
   sanitizeReviewStore,
+  type ReviewStore,
   type ReviewCard,
   type ReviewGrade
 } from '@/constants/flashcards/srs.ts';
 import { notifyReviewAdded } from '@/features/flashcards/review-toast.tsx';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 
-/** Spaced-repetition state for every flashcard, kept in localStorage. */
+const NO_POOL_SIZES: ReviewPoolSizes = {};
+
+/** The daily pool size of each review page (left out: no limit), kept in localStorage. */
+export function useReviewPoolSizes() {
+  return usePersistentState(REVIEW_POOL_SIZE_KEY, NO_POOL_SIZES, sanitizeReviewPoolSizes);
+}
+
+/**
+ * Spaced-repetition state for every flashcard, kept in localStorage. Every
+ * read and write goes through `packPools`, so each review page sees at most
+ * one daily pool due today, also right after a Drive sync wrote the store.
+ */
 export function useFlashcardReviews() {
-  const [store, setStore] = usePersistentState(
+  const [savedStore, setSavedStore] = usePersistentState(
     FLASHCARD_REVIEWS_KEY,
     EMPTY_REVIEW_STORE,
     sanitizeReviewStore
+  );
+  const [poolSizes] = useReviewPoolSizes();
+  const today = dayNumber();
+  const store = useMemo(
+    () => packPools(savedStore, today, (kind) => poolSizes[kind] ?? 0, reviewKindOf),
+    [savedStore, today, poolSizes]
+  );
+
+  const setStore = useCallback(
+    (update: (previous: ReviewStore) => ReviewStore) => {
+      setSavedStore((previous) => {
+        const day = dayNumber();
+        const pack = (value: ReviewStore) =>
+          packPools(value, day, (kind) => poolSizes[kind] ?? 0, reviewKindOf);
+
+        return pack(update(pack(previous)));
+      });
+    },
+    [setSavedStore, poolSizes]
   );
 
   const grade = useCallback(
@@ -99,5 +136,24 @@ export function useFlashcardReviews() {
     [setStore]
   );
 
-  return { store, grade, recordMisses, remove, add, addAll, removeAll, restore, reviewNow };
+  // A page's pool size changed: cards a pool moved go back to their day before it.
+  const releasePoolsOf = useCallback(
+    (kind: string) => {
+      setSavedStore((previous) => releasePools(previous, kind, reviewKindOf));
+    },
+    [setSavedStore]
+  );
+
+  return {
+    store,
+    releasePools: releasePoolsOf,
+    grade,
+    recordMisses,
+    remove,
+    add,
+    addAll,
+    removeAll,
+    restore,
+    reviewNow
+  };
 }

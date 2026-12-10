@@ -32,6 +32,11 @@ export type ReviewCard = {
   lapses: number;
   /** Day of the last review. Merging keeps the copy reviewed most recently. */
   last: number;
+  /**
+   * The day the card was due before a daily pool moved it later. Raising or
+   * removing that page's pool size puts it back there (`releasePools`).
+   */
+  planned?: number;
 };
 
 export type ReviewStore = {
@@ -264,7 +269,10 @@ export function reviewEarly(
     const card = cards[id];
 
     if (card && card.due > today && isMissed(card)) {
-      cards[id] = { ...card, due: today };
+      // Asked for now: no longer a day a pool moved it from.
+      const next: ReviewCard = { ...card, due: today };
+      delete next.planned;
+      cards[id] = next;
       changed = true;
     }
   }
@@ -332,7 +340,8 @@ function sanitizeReviewCard(value: unknown): ReviewCard | null {
     ease: clampEase(card.ease),
     reps: card.reps,
     lapses: card.lapses,
-    last: card.last
+    last: card.last,
+    ...(isWholeNumber(card.planned, 0) && card.planned < card.due ? { planned: card.planned } : {})
   };
 }
 
@@ -385,4 +394,156 @@ export function mergeReviewStores(local: ReviewStore, remote: ReviewStore): Revi
   );
 
   return { cards, newDay, newCount };
+}
+
+/**
+ * How many cards each review page schedules per day (its daily pool), per
+ * review page: `{ vocab: 100 }`. A page left out has no limit.
+ */
+export const REVIEW_POOL_SIZE_KEY = storageKey('REVIEW_POOL_SIZE');
+
+/** Pool sizes offered in the setting. 0 means no limit, the default. */
+export const REVIEW_POOL_SIZES = [0, 50, 100, 150, 200] as const;
+
+export type ReviewPoolSizes = Record<string, number>;
+
+export function sanitizeReviewPoolSizes(value: unknown): ReviewPoolSizes {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) {
+    return {};
+  }
+
+  return Object.fromEntries(
+    Object.entries(value).filter(
+      ([, size]) => size !== 0 && REVIEW_POOL_SIZES.some((option) => option === size)
+    )
+  ) as ReviewPoolSizes;
+}
+
+/** FNV-1a: a stable shuffle key, so packing gives the same order on every read. */
+function shuffleKey(cardId: string) {
+  let hash = 0x811c9dc5;
+
+  for (let index = 0; index < cardId.length; index += 1) {
+    hash ^= cardId.charCodeAt(index);
+    hash = Math.imul(hash, 0x01000193);
+  }
+
+  return hash >>> 0;
+}
+
+type Entry = [string, ReviewCard];
+
+function byShuffleKey([left]: Entry, [right]: Entry) {
+  return shuffleKey(left) - shuffleKey(right);
+}
+
+/**
+ * Who keeps a place in a full day: cards not remembered yet first (the latest
+ * miss first, so a card just graded "again" gets the earliest pool), then
+ * remembered cards scheduled longest ago. A remembered card can wait a day or
+ * two without harm; a missed one should come back soon.
+ */
+function byPoolPriority(left: Entry, right: Entry) {
+  const leftMissed = isMissed(left[1]);
+  const rightMissed = isMissed(right[1]);
+
+  if (leftMissed !== rightMissed) {
+    return leftMissed ? -1 : 1;
+  }
+
+  const byLast = leftMissed ? right[1].last - left[1].last : left[1].last - right[1].last;
+
+  return byLast || byShuffleKey(left, right);
+}
+
+/**
+ * Daily pools: each review page (`groupOf`) gets at most `poolSizeOf(page)`
+ * cards per day. A card keeps its day while that day has room; the overflow and every
+ * overdue card move to the next day with room. A day's own cards go first
+ * (`byPoolPriority`: missed cards, then remembered ones), then the overflow carried from
+ * earlier days, then the overdue cards in a stable random order, so they mix
+ * across lessons. Cards only ever move later, never earlier. A page with
+ * size 0 (no limit) keeps its cards as they are.
+ */
+export function packPools(
+  store: ReviewStore,
+  today: number,
+  poolSizeOf: (group: string) => number,
+  groupOf: (cardId: string) => string
+): ReviewStore {
+  const groups = new Map<string, { overdue: Entry[]; days: Map<number, Entry[]> }>();
+
+  for (const entry of Object.entries(store.cards)) {
+    const group = groupOf(entry[0]);
+
+    if (poolSizeOf(group) <= 0) {
+      continue;
+    }
+
+    let bucket = groups.get(group);
+
+    if (!bucket) {
+      bucket = { overdue: [], days: new Map() };
+      groups.set(group, bucket);
+    }
+
+    if (entry[1].due < today) {
+      bucket.overdue.push(entry);
+    } else {
+      const day = bucket.days.get(entry[1].due) ?? [];
+      day.push(entry);
+      bucket.days.set(entry[1].due, day);
+    }
+  }
+
+  let cards: Record<string, ReviewCard> | null = null;
+
+  for (const [group, { overdue, days }] of groups) {
+    const poolSize = poolSizeOf(group);
+    const lastDay = Math.max(today, ...days.keys());
+    let carry = overdue.sort(byShuffleKey);
+
+    for (let day = today; day <= lastDay || carry.length > 0; day += 1) {
+      const own = (days.get(day) ?? []).sort(byPoolPriority);
+      const queue = [...own, ...carry];
+
+      for (const [id, card] of queue.slice(0, poolSize)) {
+        if (card.due !== day) {
+          cards ??= { ...store.cards };
+          // Remember the first day it was due, so a larger pool can put it back.
+          cards[id] = { ...card, due: day, planned: card.planned ?? card.due };
+        }
+      }
+
+      carry = queue.slice(poolSize);
+    }
+  }
+
+  return cards ? { ...store, cards } : store;
+}
+
+/**
+ * A review page's pool size went up or off: put every card a pool moved back
+ * on the day it was due before (today if that day has passed), so the new
+ * size packs them again from there. Cards graded since keep their new day.
+ */
+export function releasePools(
+  store: ReviewStore,
+  group: string,
+  groupOf: (cardId: string) => string
+): ReviewStore {
+  let cards: Record<string, ReviewCard> | null = null;
+
+  for (const [id, card] of Object.entries(store.cards)) {
+    if (card.planned === undefined || groupOf(id) !== group) {
+      continue;
+    }
+
+    const next: ReviewCard = { ...card, due: card.planned };
+    delete next.planned;
+    cards ??= { ...store.cards };
+    cards[id] = next;
+  }
+
+  return cards ? { ...store, cards } : store;
 }
