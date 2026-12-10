@@ -37,6 +37,16 @@ export type ReviewCard = {
    * removing that page's pool size puts it back there (`releasePools`).
    */
   planned?: number;
+  /**
+   * Not remembered: graded "again" or missed in a quiz, and not remembered
+   * since. A card added to the list but never reviewed is not missed.
+   */
+  missed?: true;
+  /**
+   * The day the learner pulled this missed card forward ("review now"). While it
+   * is due that same day no pool moves it: the learner asked for it.
+   */
+  pulledOn?: number;
 };
 
 export type ReviewStore = {
@@ -101,7 +111,8 @@ export function gradeCard(
       ease: clampEase(learned ? ease - 0.2 : ease),
       reps: 0,
       lapses: (card?.lapses ?? 0) + (learned ? 1 : 0),
-      last: today
+      last: today,
+      missed: true
     };
   }
 
@@ -143,7 +154,7 @@ export function recordMiss(store: ReviewStore, cardId: string, today: number): R
   const previous = store.cards[cardId];
 
   // Already waiting to come back by tomorrow after a miss: nothing to change.
-  if (previous && previous.interval === 0 && previous.due <= today + 1) {
+  if (previous && isMissed(previous) && previous.due <= today + 1) {
     return store;
   }
 
@@ -240,7 +251,7 @@ export function nextReview(
 
 /** Not remembered yet: graded "again" (or missed in a quiz) and not remembered since. */
 export function isMissed(card: ReviewCard) {
-  return card.interval === 0;
+  return card.missed === true;
 }
 
 /**
@@ -269,8 +280,8 @@ export function reviewEarly(
     const card = cards[id];
 
     if (card && card.due > today && isMissed(card)) {
-      // Asked for now: no longer a day a pool moved it from.
-      const next: ReviewCard = { ...card, due: today };
+      // Asked for now: no longer a day a pool moved it from, and no pool moves it back.
+      const next: ReviewCard = { ...card, due: today, pulledOn: today };
       delete next.planned;
       cards[id] = next;
       changed = true;
@@ -341,7 +352,16 @@ function sanitizeReviewCard(value: unknown): ReviewCard | null {
     reps: card.reps,
     lapses: card.lapses,
     last: card.last,
-    ...(isWholeNumber(card.planned, 0) && card.planned < card.due ? { planned: card.planned } : {})
+    ...(isWholeNumber(card.planned, 0) && card.planned < card.due ? { planned: card.planned } : {}),
+    // Stores from before `missed` was saved: a card graded "again" came back a day
+    // or more after its last review; a card only added is due the day it was added.
+    ...(card.missed === true ||
+    (card.missed === undefined &&
+      card.interval === 0 &&
+      (isWholeNumber(card.planned, 0) ? card.planned : card.due) > card.last)
+      ? { missed: true as const }
+      : {}),
+    ...(card.pulledOn === card.due ? { pulledOn: card.due } : {})
   };
 }
 
@@ -457,13 +477,25 @@ function byPoolPriority(left: Entry, right: Entry) {
 }
 
 /**
+ * Graded on `day` (Đã nhớ, Chưa nhớ, or a quiz miss): its last review is that day
+ * and its own next day is later. A card added that day is due that day instead.
+ */
+function wasGradedOn(card: ReviewCard, day: number) {
+  return card.last === day && (card.planned ?? card.due) > day;
+}
+
+/**
  * Daily pools: each review page (`groupOf`) gets at most `poolSizeOf(page)`
  * cards per day. A card keeps its day while that day has room; the overflow and every
- * overdue card move to the next day with room. A day's own cards go first
- * (`byPoolPriority`: missed cards, then remembered ones), then the overflow carried from
- * earlier days, then the overdue cards in a stable random order, so they mix
- * across lessons. Cards only ever move later, never earlier. A page with
- * size 0 (no limit) keeps its cards as they are.
+ * overdue card move to the next day with room. Each day takes, in order: missed cards
+ * (its own and those carried over, the latest miss first), then its own remembered
+ * cards (scheduled longest ago first), then the remembered cards carried over (overdue
+ * ones in a stable random order, so they mix across lessons). Cards only ever move
+ * later, never earlier. Cards graded today and missed cards pulled forward today
+ * (`pulledOn`) use up part of today's pool, so changing the size after a finished
+ * round adds nothing today; a pulled card itself always stays today. A page with
+ * size 0 (no limit) puts every card a pool moved back on its own day, so a limit set
+ * on another device (synced through Drive) does not hold here.
  */
 export function packPools(
   store: ReviewStore,
@@ -471,51 +503,78 @@ export function packPools(
   poolSizeOf: (group: string) => number,
   groupOf: (cardId: string) => string
 ): ReviewStore {
-  const groups = new Map<string, { overdue: Entry[]; days: Map<number, Entry[]> }>();
+  const groups = new Map<
+    string,
+    { overdue: Entry[]; days: Map<number, Entry[]>; usedToday: number }
+  >();
+  let cards: Record<string, ReviewCard> | null = null;
 
   for (const entry of Object.entries(store.cards)) {
-    const group = groupOf(entry[0]);
+    const [id, card] = entry;
+    const group = groupOf(id);
 
     if (poolSizeOf(group) <= 0) {
+      if (card.planned !== undefined) {
+        const next: ReviewCard = { ...card, due: card.planned };
+        delete next.planned;
+        cards ??= { ...store.cards };
+        cards[id] = next;
+      }
+
       continue;
     }
 
     let bucket = groups.get(group);
 
     if (!bucket) {
-      bucket = { overdue: [], days: new Map() };
+      bucket = { overdue: [], days: new Map(), usedToday: 0 };
       groups.set(group, bucket);
     }
 
-    if (entry[1].due < today) {
+    // Pulled forward today on request: it stays, and takes a place in today's pool.
+    if (card.pulledOn === today && card.due === today) {
+      bucket.usedToday += 1;
+      continue;
+    }
+
+    if (wasGradedOn(card, today)) {
+      bucket.usedToday += 1;
+    }
+
+    if (card.due < today) {
       bucket.overdue.push(entry);
     } else {
-      const day = bucket.days.get(entry[1].due) ?? [];
+      const day = bucket.days.get(card.due) ?? [];
       day.push(entry);
-      bucket.days.set(entry[1].due, day);
+      bucket.days.set(card.due, day);
     }
   }
 
-  let cards: Record<string, ReviewCard> | null = null;
-
-  for (const [group, { overdue, days }] of groups) {
+  for (const [group, { overdue, days, usedToday }] of groups) {
     const poolSize = poolSizeOf(group);
     const lastDay = Math.max(today, ...days.keys());
     let carry = overdue.sort(byShuffleKey);
 
     for (let day = today; day <= lastDay || carry.length > 0; day += 1) {
-      const own = (days.get(day) ?? []).sort(byPoolPriority);
-      const queue = [...own, ...carry];
+      const own = days.get(day) ?? [];
+      const queue = [
+        ...[...own, ...carry].filter(([, card]) => isMissed(card)).sort(byPoolPriority),
+        ...own.filter(([, card]) => !isMissed(card)).sort(byPoolPriority),
+        ...carry.filter(([, card]) => !isMissed(card))
+      ];
+      const room = day === today ? Math.max(0, poolSize - usedToday) : poolSize;
 
-      for (const [id, card] of queue.slice(0, poolSize)) {
+      for (const [id, card] of queue.slice(0, room)) {
         if (card.due !== day) {
-          cards ??= { ...store.cards };
           // Remember the first day it was due, so a larger pool can put it back.
-          cards[id] = { ...card, due: day, planned: card.planned ?? card.due };
+          const next: ReviewCard = { ...card, due: day, planned: card.planned ?? card.due };
+          delete next.pulledOn;
+          cards ??= { ...store.cards };
+          cards[id] = next;
         }
       }
 
-      carry = queue.slice(poolSize);
+      carry = queue.slice(room);
     }
   }
 
