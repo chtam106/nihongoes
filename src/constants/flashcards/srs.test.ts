@@ -332,9 +332,11 @@ describe('reviewEarly', () => {
     cards: {
       today: card({ due: TODAY }),
       remembered: card({ due: TODAY + 1, interval: 3 }),
-      tomorrow1: card({ due: TODAY + 1, interval: 0 }),
-      tomorrow2: card({ due: TODAY + 1, interval: 0 }),
-      later: card({ due: TODAY + 9, interval: 0 })
+      tomorrow1: card({ due: TODAY + 1, interval: 0, missed: true }),
+      tomorrow2: card({ due: TODAY + 1, interval: 0, missed: true }),
+      // Added to the list, never reviewed: not missed.
+      added: card({ due: TODAY + 1, interval: 0, reps: 0, last: TODAY }),
+      later: card({ due: TODAY + 9, interval: 0, missed: true })
     },
     newDay: 0,
     newCount: 0
@@ -348,7 +350,7 @@ describe('reviewEarly', () => {
     const next = reviewEarly(store, ['tomorrow1', 'tomorrow2', 'remembered', 'missing'], TODAY);
 
     expect(dueCardIds(next, TODAY).sort()).toEqual(['today', 'tomorrow1', 'tomorrow2']);
-    expect(next.cards.tomorrow1).toEqual({ ...store.cards.tomorrow1, due: TODAY });
+    expect(next.cards.tomorrow1).toEqual({ ...store.cards.tomorrow1, due: TODAY, pulledOn: TODAY });
     expect(next.cards.later).toBe(store.cards.later);
     expect(next.cards.remembered).toBe(store.cards.remembered);
     expect(reviewEarly(store, ['today'], TODAY)).toBe(store);
@@ -357,14 +359,17 @@ describe('reviewEarly', () => {
 
 describe('packPools', () => {
   const T = 1000;
+  // A missed card; spread `remembered` over it for one remembered before.
   const card = (due: number, last = due - 1): ReviewCard => ({
     due,
     interval: 0,
     ease: 2.5,
     reps: 0,
     lapses: 0,
-    last
+    last,
+    missed: true
   });
+  const remembered = { missed: undefined };
   const groupOf = (id: string) => (id.startsWith('kanji:') ? 'kanji' : 'vocab');
   const countByDay = (store: ReviewStore, prefix: string) => {
     const days: Record<number, number> = {};
@@ -382,15 +387,20 @@ describe('packPools', () => {
     const cards: Record<string, ReturnType<typeof card>> = {};
 
     for (let i = 0; i < 500; i += 1) {
-      cards[`${(i % 25) + 1}:${i}`] = card(T - 1 - (i % 3));
+      cards[`${(i % 25) + 1}:${i}`] = {
+        ...card(T - 1 - (i % 3)),
+        interval: 8,
+        reps: 2,
+        ...remembered
+      };
     }
 
     for (let i = 0; i < 30; i += 1) {
-      cards[`later1:${i}`] = card(T + 1);
+      cards[`later1:${i}`] = card(T + 1, T - 3);
     }
 
     for (let i = 0; i < 20; i += 1) {
-      cards[`later2:${i}`] = card(T + 2);
+      cards[`later2:${i}`] = card(T + 2, T - 3);
     }
 
     const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf);
@@ -433,7 +443,7 @@ describe('packPools', () => {
     const cards: Record<string, ReturnType<typeof card>> = {};
 
     for (let i = 0; i < 100; i += 1) {
-      cards[`1:${i}`] = { ...card(T + 1, T - 5), interval: 8, reps: 2 };
+      cards[`1:${i}`] = { ...card(T + 1, T - 5), interval: 8, reps: 2, ...remembered };
     }
 
     cards['2:0'] = card(T + 1, T);
@@ -448,10 +458,10 @@ describe('packPools', () => {
     const cards: Record<string, ReturnType<typeof card>> = {};
 
     for (let i = 0; i < 100; i += 1) {
-      cards[`1:${i}`] = { ...card(T + 3, T - 5), interval: 8, reps: 2 };
+      cards[`1:${i}`] = { ...card(T + 3, T - 5), interval: 8, reps: 2, ...remembered };
     }
 
-    cards['2:0'] = { ...card(T + 3, T), interval: 3, reps: 1 };
+    cards['2:0'] = { ...card(T + 3, T), interval: 3, reps: 1, ...remembered };
 
     const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf);
 
@@ -520,17 +530,67 @@ describe('packPools', () => {
 
     expect(countByDay(released, '')).toEqual({ [T]: 497, [T + 3]: 3 });
     expect(Object.values(released.cards).some((c) => c.planned !== undefined)).toBe(false);
-    // A larger limit packs them again from their own day.
+    // A larger limit packs them again from their own day; the 3 graded today use part of today.
     expect(
       countByDay(
         packPools(released, T, () => 200, groupOf),
         ''
       )
     ).toEqual({
-      [T]: 200,
+      [T]: 197,
       [T + 1]: 200,
-      [T + 2]: 97,
+      [T + 2]: 100,
       [T + 3]: 3
+    });
+  });
+
+  it('adds nothing today when the size changes after a finished round', () => {
+    const cards: Record<string, ReturnType<typeof card>> = {};
+
+    for (let i = 0; i < 500; i += 1) {
+      cards[`${(i % 25) + 1}:${i}`] = card(T - 5);
+    }
+
+    const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf);
+    const todays = Object.keys(packed.cards).filter((id) => packed.cards[id].due === T);
+    // Finish today: 60 remembered, 40 not.
+    const done = todays.reduce(
+      (next, id, index) => applyGrade(next, id, index < 60 ? 'good' : 'again', T),
+      packed
+    );
+
+    expect(countByDay(done, '')[T]).toBeUndefined();
+
+    const resize = (size: number) =>
+      countByDay(
+        packPools(releasePools(done, 'vocab', groupOf), T, () => size, groupOf),
+        ''
+      )[T];
+
+    expect(resize(50)).toBeUndefined();
+    expect(resize(100)).toBeUndefined();
+    // A larger limit only adds what is left of it: 200 - 100 graded.
+    expect(resize(200)).toBe(100);
+
+    // Turning the limit off still brings every waiting card back.
+    expect(countByDay(releasePools(done, 'vocab', groupOf), '')[T - 5]).toBe(400);
+  });
+
+  it('still fills today with cards added today', () => {
+    const cards: Record<string, ReturnType<typeof card>> = {};
+
+    for (let i = 0; i < 80; i += 1) {
+      cards[`1:${i}`] = { ...card(T, T), ...remembered };
+    }
+
+    expect(
+      countByDay(
+        packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 50, groupOf),
+        ''
+      )
+    ).toEqual({
+      [T]: 50,
+      [T + 1]: 30
     });
   });
 
@@ -551,7 +611,7 @@ describe('packPools', () => {
     }
 
     for (let i = 0; i < 70; i += 1) {
-      cards[`2:${i}`] = { ...card(T + 1, T - 7), interval: 8, reps: 2 };
+      cards[`2:${i}`] = { ...card(T + 1, T - 7), interval: 8, reps: 2, ...remembered };
     }
 
     const pack = (store: ReviewStore) => packPools(store, T, () => 100, groupOf);
@@ -566,6 +626,105 @@ describe('packPools', () => {
     expect(countByDay(early, '1:')).toEqual({ [T]: 30 });
     expect(countByDay(early, '2:')).toEqual({ [T + 1]: 70 });
     expect(early.cards['1:0'].planned).toBeUndefined();
+  });
+
+  it('puts an overdue missed card ahead of the remembered backlog', () => {
+    const cards: Record<string, ReturnType<typeof card>> = {};
+
+    for (let i = 0; i < 300; i += 1) {
+      cards[`1:${i}`] = { ...card(T - 2, T - 10), interval: 8, reps: 2, ...remembered };
+    }
+
+    cards['2:0'] = card(T - 3, T - 4);
+
+    const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf);
+
+    expect(packed.cards['2:0'].due).toBe(T);
+  });
+
+  it('keeps every missed card pulled forward today, with nothing else added', () => {
+    const cards: Record<string, ReturnType<typeof card>> = {};
+
+    // Today's pool of 100 is done: 60 remembered, 40 missed (back tomorrow).
+    for (let i = 0; i < 60; i += 1) {
+      cards[`1:${i}`] = { ...card(T + 3, T), interval: 3, reps: 1, ...remembered };
+    }
+
+    for (let i = 0; i < 40; i += 1) {
+      cards[`2:${i}`] = card(T + 1, T);
+    }
+
+    // Missed on earlier days, moved to tomorrow by the pool; and a backlog.
+    for (let i = 0; i < 20; i += 1) {
+      cards[`3:${i}`] = { ...card(T + 1, T - 4), planned: T - 3 };
+    }
+
+    for (let i = 0; i < 200; i += 1) {
+      cards[`4:${i}`] = {
+        ...card(T + 2, T - 9),
+        interval: 8,
+        reps: 2,
+        ...remembered,
+        planned: T - 1
+      };
+    }
+
+    const pack = (store: ReviewStore) => packPools(store, T, () => 100, groupOf);
+    const before = pack({ ...EMPTY_REVIEW_STORE, cards });
+    const missed = missedCardIdsDueOn(before, T + 1);
+
+    expect(missed).toHaveLength(60);
+
+    const early = pack(reviewEarly(before, missed, T));
+
+    expect(dueCardIds(early, T)).toHaveLength(60);
+    expect(missedCardIdsDueOn(early, T + 1)).toEqual([]);
+    expect(pack(early)).toBe(early);
+  });
+
+  it('does not count a card only added to the list as missed', () => {
+    const added = addToReview(EMPTY_REVIEW_STORE, '1:0', T);
+    const cards: Record<string, ReviewCard> = { '1:0': added.cards['1:0'] };
+
+    for (let i = 0; i < 50; i += 1) {
+      cards[`2:${i}`] = { ...card(T, T - 5), interval: 8, reps: 2, ...remembered };
+    }
+
+    const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 50, groupOf);
+
+    expect(packed.cards['1:0'].due).toBe(T + 1);
+    expect(missedCardIdsDueOn(packed, T + 1)).toEqual([]);
+    // A quiz miss on it does count.
+    expect(recordMiss(added, '1:0', T).cards['1:0'].missed).toBe(true);
+  });
+
+  it('puts pool moves back on a page with no limit', () => {
+    const store = {
+      ...EMPTY_REVIEW_STORE,
+      cards: { '1:0': { ...card(T + 2), planned: T - 1 }, '1:1': card(T + 1) }
+    };
+    const unlimited = packPools(store, T, () => 0, groupOf);
+
+    expect(unlimited.cards['1:0']).toEqual(card(T - 1, T + 1));
+    expect(unlimited.cards['1:1']).toBe(store.cards['1:1']);
+  });
+
+  it('reads the missed and pulled marks from older stores', () => {
+    const store = sanitizeReviewStore({
+      cards: {
+        missed: { ...card(T + 1, T), missed: undefined },
+        added: { ...card(T, T), missed: undefined },
+        movedAdded: { ...card(T + 2, T), missed: undefined, planned: T },
+        pulled: { ...card(T, T), pulledOn: T },
+        stale: { ...card(T + 1, T), pulledOn: T }
+      }
+    });
+
+    expect(store.cards.missed.missed).toBe(true);
+    expect(store.cards.added.missed).toBeUndefined();
+    expect(store.cards.movedAdded.missed).toBeUndefined();
+    expect(store.cards.pulled.pulledOn).toBe(T);
+    expect(store.cards.stale.pulledOn).toBeUndefined();
   });
 
   it('does nothing without a limit', () => {
