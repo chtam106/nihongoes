@@ -314,7 +314,8 @@ export function ReviewSession({
             { keys: t('flashcards.shortcutSpace'), label: t('flashcards.shortcutFlip') },
             { keys: '1', label: t('flashcards.reviewGood') },
             { keys: '2', label: t('flashcards.reviewAgain') },
-            { keys: 'Z', label: t('flashcards.reviewUndo') }
+            { keys: 'Z', label: t('flashcards.reviewUndo') },
+            { keys: 'D', label: t('flashcards.shortcutSpeak') }
           ]}
         />
       </FlashcardAsideSection>

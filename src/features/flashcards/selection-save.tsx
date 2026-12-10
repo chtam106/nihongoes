@@ -42,7 +42,7 @@ import { copyToClipboard } from '@/utils/clipboard.ts';
 import { isMobileOs } from '@/utils/mobile-os.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 
-function hasOpenDialog() {
+export function hasOpenDialog() {
   return [...document.querySelectorAll('[role="dialog"]')].some((element) => {
     const modal = element.closest('.MuiModal-root');
 
