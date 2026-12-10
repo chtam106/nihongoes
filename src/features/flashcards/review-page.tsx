@@ -296,6 +296,8 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
               // Due today now, so the new round picks them up.
               reviewNow(ids);
               setRound((value) => value + 1);
+              // Straight into the round: the learner already asked for it.
+              setSessionOpen(true);
             }}
           />
         )}

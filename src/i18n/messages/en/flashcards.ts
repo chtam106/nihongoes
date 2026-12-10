@@ -145,5 +145,5 @@ export const flashcards = {
   reviewGood: 'Got it',
   reviewNothing: 'No cards left to review today.',
   reviewTomorrowNow:
-    '{count, plural, one {Review the missed card now} other {Review the # missed cards now}}'
+    '{count, plural, one {Review the missed card for tomorrow now} other {Review the # missed cards for tomorrow now}}'
 };
