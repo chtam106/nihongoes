@@ -1261,7 +1261,7 @@ export const n4Lesson42: Lesson = {
           partOfSpeech: 'noun',
           kanji: '電卓',
           romaji: 'dentaku',
-          meaning: { en: 'calculator', vi: 'máy tính' },
+          meaning: { en: 'calculator', vi: 'máy tính bỏ túi' },
           ruby: [
             { base: '電', reading: 'でん' },
             { base: '卓', reading: 'たく' }

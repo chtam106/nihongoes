@@ -21,7 +21,6 @@ import { CopyButton } from '@/components/copy-button';
 import { SpeakButton } from '@/components/speak-button';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import { focusVisibleSx } from '@/theme/focus.ts';
 import { FLASHCARD_MAX_WIDTH, FLASHCARD_MIN_HEIGHT } from '@/theme/flashcard.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
@@ -289,7 +288,7 @@ export function FlipCard({
       aria-label={t('course.vocabIndexFlashcardsHint')}
       onClick={handleFlip}
       onKeyDown={handleCardKeyDown}
-      sx={(theme) => ({
+      sx={{
         position: 'relative',
         display: 'grid',
         gridTemplateColumns: 'minmax(0, 1fr)',
@@ -301,9 +300,9 @@ export function FlipCard({
         WebkitUserSelect: 'none',
         WebkitTouchCallout: 'none',
         WebkitTapHighlightColor: 'transparent',
-        '&:focus': { outline: 'none' },
-        '&:focus-visible': focusVisibleSx(theme)
-      })}
+        // No focus ring on the card itself (the user's choice).
+        '&:focus, &:focus-visible': { outline: 'none' }
+      }}
     >
       <Paper
         elevation={0}

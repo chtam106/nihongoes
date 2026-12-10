@@ -405,7 +405,7 @@ export const n4Lesson26: Lesson = {
       meaningPartOfSpeech: { vi: 'adjective' },
       kanji: '違います',
       romaji: 'chigaimasu',
-      meaning: { en: 'to differ, to be different', vi: 'khác' },
+      meaning: { en: 'to differ, to be different', vi: 'khác, không đúng' },
       ruby: [{ base: '違', reading: 'ちが' }]
     },
     {

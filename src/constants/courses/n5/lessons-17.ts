@@ -19,7 +19,7 @@ export const n5Lesson17: Lesson = {
       partOfSpeech: 'verb',
       kanji: '覚えます',
       romaji: 'oboemasu',
-      meaning: { en: 'to remember', vi: 'nhớ' },
+      meaning: { en: 'to memorize, to remember', vi: 'ghi nhớ, học thuộc' },
       ruby: [{ base: '覚', reading: 'おぼ' }]
     },
     {
@@ -266,7 +266,7 @@ export const n5Lesson17: Lesson = {
       partOfSpeech: 'noun',
       kanji: '薬',
       romaji: 'kusuri',
-      meaning: { en: 'medicine', vi: 'thuốc' },
+      meaning: { en: 'medicine', vi: 'thuốc (chữa bệnh)' },
       ruby: [{ base: '薬', reading: 'くすり' }]
     },
     {
@@ -1731,7 +1731,7 @@ export const n5Lesson17: Lesson = {
           partOfSpeech: 'noun',
           kanji: '薬',
           romaji: 'kusuri',
-          meaning: { en: 'medicine', vi: 'thuốc' },
+          meaning: { en: 'medicine', vi: 'thuốc (chữa bệnh)' },
           ruby: [{ base: '薬', reading: 'くすり' }]
         }
       ]

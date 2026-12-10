@@ -1588,14 +1588,14 @@ export const n5Lesson8: Lesson = {
           kana: 'グレー',
           partOfSpeech: 'noun',
           romaji: 'gurē',
-          meaning: { en: 'gray', vi: 'xám' }
+          meaning: { en: 'gray', vi: 'màu xám' }
         },
         {
           kana: 'むらさき',
           partOfSpeech: 'noun',
           kanji: '紫',
           romaji: 'murasaki',
-          meaning: { en: 'purple', vi: 'tím' },
+          meaning: { en: 'purple', vi: 'màu tím' },
           ruby: [{ base: '紫', reading: 'むらさき' }]
         },
         {

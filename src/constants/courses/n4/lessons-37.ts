@@ -403,7 +403,7 @@ export const n4Lesson37: Lesson = {
       partOfSpeech: 'noun',
       kanji: '鼠',
       romaji: 'nezumi',
-      meaning: { en: 'mouse, rat', vi: 'chuột' },
+      meaning: { en: 'mouse, rat', vi: 'con chuột' },
       ruby: [{ base: '鼠', reading: 'ねずみ' }]
     }
   ],
