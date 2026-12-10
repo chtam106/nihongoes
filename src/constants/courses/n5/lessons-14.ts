@@ -19,7 +19,7 @@ export const n5Lesson14: Lesson = {
       partOfSpeech: 'verb',
       kanji: '付けます',
       romaji: 'tsukemasu',
-      meaning: { en: 'to turn on', vi: 'bật' },
+      meaning: { en: 'to turn on (light, air conditioner)', vi: 'bật (đèn, điều hòa)' },
       ruby: [{ base: '付', reading: 'つ' }]
     },
     {
@@ -27,7 +27,7 @@ export const n5Lesson14: Lesson = {
       partOfSpeech: 'verb',
       kanji: '消します',
       romaji: 'keshimasu',
-      meaning: { en: 'to turn off', vi: 'tắt' },
+      meaning: { en: 'to turn off (light, air conditioner)', vi: 'tắt (đèn, điều hòa)' },
       ruby: [{ base: '消', reading: 'け' }]
     },
     {
@@ -35,7 +35,7 @@ export const n5Lesson14: Lesson = {
       partOfSpeech: 'verb',
       kanji: '開けます',
       romaji: 'akemasu',
-      meaning: { en: 'to open', vi: 'mở' },
+      meaning: { en: 'to open (door, window)', vi: 'mở (cửa, cửa sổ)' },
       ruby: [{ base: '開', reading: 'あ' }]
     },
     {
@@ -76,7 +76,7 @@ export const n5Lesson14: Lesson = {
       partOfSpeech: 'verb',
       kanji: '取ります',
       romaji: 'torimasu',
-      meaning: { en: 'to pass, to hand (something)', vi: 'lấy, chuyển' },
+      meaning: { en: 'to pass, to hand (salt, an object)', vi: 'lấy, chuyển (muối, đồ vật)' },
       ruby: [{ base: '取', reading: 'と' }]
     },
     {
@@ -95,7 +95,7 @@ export const n5Lesson14: Lesson = {
       partOfSpeech: 'verb',
       kanji: '呼びます',
       romaji: 'yobimasu',
-      meaning: { en: 'to call (someone)', vi: 'gọi' },
+      meaning: { en: 'to call (a taxi, someone)', vi: 'gọi (taxi, ai đó)' },
       ruby: [{ base: '呼', reading: 'よ' }]
     },
     {
@@ -119,7 +119,7 @@ export const n5Lesson14: Lesson = {
       partOfSpeech: 'verb',
       kanji: '止めます',
       romaji: 'tomemasu',
-      meaning: { en: 'to stop, to park', vi: 'dừng, đỗ' },
+      meaning: { en: 'to stop, to park (a car)', vi: 'dừng, đỗ (xe)' },
       ruby: [{ base: '止', reading: 'と' }]
     },
     {
@@ -1357,7 +1357,7 @@ export const n5Lesson14: Lesson = {
           partOfSpeech: 'noun',
           kanji: '特急',
           romaji: 'tokkyū',
-          meaning: { en: 'limited express', vi: 'tốc hành đặc biệt' },
+          meaning: { en: 'limited express', vi: 'tàu tốc hành đặc biệt' },
           ruby: [
             { base: '特', reading: 'とっ' },
             { base: '急', reading: 'きゅう' }
@@ -1368,7 +1368,7 @@ export const n5Lesson14: Lesson = {
           partOfSpeech: 'noun',
           kanji: '急行',
           romaji: 'kyūkō',
-          meaning: { en: 'express train', vi: 'tốc hành' },
+          meaning: { en: 'express train', vi: 'tàu tốc hành' },
           ruby: [
             { base: '急', reading: 'きゅう' },
             { base: '行', reading: 'こう' }
@@ -1380,7 +1380,7 @@ export const n5Lesson14: Lesson = {
           meaningPartOfSpeech: { en: 'adjective', vi: 'adjective' },
           kanji: '快速',
           romaji: 'kaisoku',
-          meaning: { en: 'rapid (train)', vi: 'nhanh' },
+          meaning: { en: 'rapid (train)', vi: 'tàu nhanh' },
           ruby: [
             { base: '快', reading: 'かい' },
             { base: '速', reading: 'そく' }
@@ -1391,7 +1391,7 @@ export const n5Lesson14: Lesson = {
           partOfSpeech: 'noun',
           kanji: '準急',
           romaji: 'junkyū',
-          meaning: { en: 'semi-express', vi: 'bán tốc hành' },
+          meaning: { en: 'semi-express', vi: 'tàu bán tốc hành' },
           ruby: [
             { base: '準', reading: 'じゅん' },
             { base: '急', reading: 'きゅう' }

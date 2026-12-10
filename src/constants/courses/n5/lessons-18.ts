@@ -68,7 +68,7 @@ export const n5Lesson18: Lesson = {
       partOfSpeech: 'verb',
       kanji: '換えます',
       romaji: 'kaemasu',
-      meaning: { en: 'to exchange, to change', vi: 'đổi, trao đổi' },
+      meaning: { en: 'to exchange (money), to change', vi: 'đổi (tiền), trao đổi' },
       ruby: [{ base: '換', reading: 'か' }]
     },
     {

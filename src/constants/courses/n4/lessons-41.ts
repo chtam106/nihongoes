@@ -53,7 +53,7 @@ export const n4Lesson41: Lesson = {
       partOfSpeech: 'verb',
       kanji: '下げます',
       romaji: 'sagemasu',
-      meaning: { en: 'to lower, to reduce', vi: 'giảm' },
+      meaning: { en: 'to lower, to reduce (price, temperature)', vi: 'hạ, giảm (giá, nhiệt độ)' },
       ruby: [{ base: '下', reading: 'さ' }]
     },
     {
@@ -62,7 +62,7 @@ export const n4Lesson41: Lesson = {
       meaningPartOfSpeech: { vi: 'adjective' },
       kanji: '親切にします',
       romaji: 'shinsetsu ni shimasu',
-      meaning: { en: 'to be kind (to someone)', vi: 'thân thiện, thân thiết' },
+      meaning: { en: 'to be kind (to someone)', vi: 'đối xử tử tế' },
       ruby: [
         { base: '親', reading: 'しん' },
         { base: '切', reading: 'せつ' }

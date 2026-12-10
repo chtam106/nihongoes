@@ -197,21 +197,21 @@ export const n4Lesson46: Lesson = {
       partOfSpeech: 'verb',
       kanji: '向かいます',
       romaji: 'mukaimasu',
-      meaning: { en: 'to head for, to go toward', vi: 'đi đến đấy, hướng tới' },
+      meaning: { en: 'to head for, to go toward', vi: 'hướng tới, đi về phía' },
       ruby: [{ base: '向', reading: 'む' }]
     },
     {
       kana: 'ついて います',
       partOfSpeech: 'verb',
       romaji: 'tsuite imasu',
-      meaning: { en: 'to be attached, to be on', vi: 'có, đang bật' }
+      meaning: { en: 'to be attached, to be on (a light)', vi: 'được gắn, đang bật (đèn)' }
     },
     {
       kana: 'ゆか',
       partOfSpeech: 'noun',
       kanji: '床',
       romaji: 'yuka',
-      meaning: { en: 'floor', vi: 'sàn' },
+      meaning: { en: 'floor', vi: 'sàn nhà' },
       ruby: [{ base: '床', reading: 'ゆか' }]
     },
     {
@@ -233,7 +233,7 @@ export const n4Lesson46: Lesson = {
       partOfSpeech: 'verb',
       kanji: '鳴ります',
       romaji: 'narimasu',
-      meaning: { en: 'to ring, to sound', vi: 'reng, kêu' },
+      meaning: { en: 'to ring, to sound (a bell, a phone)', vi: 'reo, kêu (chuông, điện thoại)' },
       ruby: [{ base: '鳴', reading: 'な' }]
     },
     {

@@ -56,7 +56,7 @@ export const n4Lesson30: Lesson = {
       partOfSpeech: 'verb',
       kanji: '戻します',
       romaji: 'modoshimasu',
-      meaning: { en: 'to put back, to return (something)', vi: 'để lại, trả về chỗ cũ' },
+      meaning: { en: 'to put back, to return (something)', vi: 'trả về chỗ cũ, đặt lại chỗ cũ' },
       ruby: [{ base: '戻', reading: 'もど' }]
     },
     {

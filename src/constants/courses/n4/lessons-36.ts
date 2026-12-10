@@ -84,7 +84,7 @@ export const n4Lesson36: Lesson = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
       romaji: 'rasshu',
-      meaning: { en: 'rush hour, traffic jam', vi: 'tắc đường' }
+      meaning: { en: 'rush hour, traffic jam', vi: 'giờ cao điểm' }
     },
     {
       kana: 'うちゅう',

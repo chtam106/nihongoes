@@ -171,7 +171,7 @@ export const n4Lesson45: Lesson = {
       meaningPartOfSpeech: { vi: 'adjective' },
       kanji: '一位',
       romaji: 'ichii',
-      meaning: { en: 'first place', vi: 'thứ nhất' },
+      meaning: { en: 'first place', vi: 'hạng nhất' },
       ruby: [
         { base: '一', reading: 'いち' },
         { base: '位', reading: 'い' }
