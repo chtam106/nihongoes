@@ -326,7 +326,7 @@ export const n5VerbGroup1Nai: VerbNaiRow[] = [
     naiStem: 'けさ',
     nai: 'ない',
     ta: 'けした',
-    meaning: { en: 'turn off, erase', vi: 'tắt' },
+    meaning: { en: 'turn off (light), erase', vi: 'tắt (đèn, điều hòa), xóa' },
     lesson: 14
   },
   {
@@ -681,7 +681,13 @@ export const n5VerbGroup2Masu: VerbMasuRow[] = [
 ];
 
 export const n5VerbGroup2Nai: VerbNaiRow[] = [
-  { naiStem: 'あけ', nai: 'ない', ta: 'あけた', meaning: { en: 'open', vi: 'mở' }, lesson: 14 },
+  {
+    naiStem: 'あけ',
+    nai: 'ない',
+    ta: 'あけた',
+    meaning: { en: 'open (door, window)', vi: 'mở (cửa, cửa sổ)' },
+    lesson: 14
+  },
   {
     naiStem: 'あげ',
     nai: 'ない',
@@ -869,7 +875,13 @@ export const n5VerbGroup2Nai: VerbNaiRow[] = [
     meaning: { en: 'get tired', vi: 'mệt' },
     lesson: 13
   },
-  { naiStem: 'つけ', nai: 'ない', ta: 'つけた', meaning: { en: 'turn on', vi: 'bật' }, lesson: 14 },
+  {
+    naiStem: 'つけ',
+    nai: 'ない',
+    ta: 'つけた',
+    meaning: { en: 'turn on (light, air conditioner)', vi: 'bật (đèn, điều hòa)' },
+    lesson: 14
+  },
   {
     naiStem: 'でかけ',
     nai: 'ない',

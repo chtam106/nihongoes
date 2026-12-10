@@ -89,7 +89,7 @@ export const n5Lesson6: Lesson = {
       kana: 'します',
       partOfSpeech: 'verb',
       romaji: 'shimasu',
-      meaning: { en: 'to do, to play', vi: 'làm, chơi' }
+      meaning: { en: 'to do, to play (a sport)', vi: 'làm, chơi (thể thao)' }
     },
     {
       kana: 'あいます',
@@ -1762,7 +1762,7 @@ export const n5Lesson6: Lesson = {
           kana: 'もも',
           partOfSpeech: 'noun',
           romaji: 'momo',
-          meaning: { en: 'peach', vi: 'đào' }
+          meaning: { en: 'peach', vi: 'quả đào' }
         },
         {
           kana: 'すいか',
@@ -1780,13 +1780,13 @@ export const n5Lesson6: Lesson = {
           kana: 'なし',
           partOfSpeech: 'noun',
           romaji: 'nashi',
-          meaning: { en: 'pear', vi: 'lê' }
+          meaning: { en: 'pear', vi: 'quả lê' }
         },
         {
           kana: 'かき',
           partOfSpeech: 'noun',
           romaji: 'kaki',
-          meaning: { en: 'persimmon', vi: 'hồng' }
+          meaning: { en: 'persimmon', vi: 'quả hồng' }
         },
         {
           kana: 'みかん',

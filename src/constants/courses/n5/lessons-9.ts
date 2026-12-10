@@ -1586,9 +1586,8 @@ export const n5Lesson9: Lesson = {
         {
           kana: 'ホラー',
           partOfSpeech: 'noun',
-          meaningPartOfSpeech: { vi: 'adjective' },
           romaji: 'horā',
-          meaning: { en: 'horror', vi: 'kinh dị' }
+          meaning: { en: 'horror (film)', vi: 'phim kinh dị' }
         },
         {
           kana: 'アニメ',
@@ -1600,14 +1599,14 @@ export const n5Lesson9: Lesson = {
           kana: 'ドキュメンタリー',
           partOfSpeech: 'noun',
           romaji: 'dokyumentarī',
-          meaning: { en: 'documentary', vi: 'tài liệu' }
+          meaning: { en: 'documentary (film)', vi: 'phim tài liệu' }
         },
         {
           kana: 'れんあい',
           partOfSpeech: 'noun',
           kanji: '恋愛',
           romaji: 'renai',
-          meaning: { en: 'romance', vi: 'tình cảm' },
+          meaning: { en: 'romance (film)', vi: 'phim tình cảm' },
           ruby: [
             { base: '恋', reading: 'れん' },
             { base: '愛', reading: 'あい' }
@@ -1616,16 +1615,15 @@ export const n5Lesson9: Lesson = {
         {
           kana: 'ミステリー',
           partOfSpeech: 'noun',
-          meaningPartOfSpeech: { vi: 'adjective' },
           romaji: 'misuterī',
-          meaning: { en: 'mystery', vi: 'bí ẩn' }
+          meaning: { en: 'mystery (film)', vi: 'phim trinh thám' }
         },
         {
           kana: 'ぶんげい',
           partOfSpeech: 'noun',
           kanji: '文芸',
           romaji: 'bungē',
-          meaning: { en: 'literary drama', vi: 'văn nghệ' },
+          meaning: { en: 'literary drama (film)', vi: 'phim văn nghệ' },
           ruby: [
             { base: '文', reading: 'ぶん' },
             { base: '芸', reading: 'げい' }
@@ -1646,7 +1644,7 @@ export const n5Lesson9: Lesson = {
           kana: 'アクション',
           partOfSpeech: 'noun',
           romaji: 'akushon',
-          meaning: { en: 'action', vi: 'hành động' }
+          meaning: { en: 'action (film)', vi: 'phim hành động' }
         },
         {
           kana: 'きげき',

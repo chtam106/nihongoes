@@ -147,7 +147,7 @@ export const n4Lesson29: Lesson = {
       partOfSpeech: 'verb',
       kanji: '取り替えます',
       romaji: 'torikaemasu',
-      meaning: { en: 'to replace, to change', vi: 'thay' },
+      meaning: { en: 'to replace, to change', vi: 'thay, thay thế' },
       ruby: [
         { base: '取', reading: 'と' },
         { base: '替', reading: 'か' }
@@ -391,7 +391,7 @@ export const n4Lesson29: Lesson = {
       partOfSpeech: 'verb',
       kanji: '指します',
       romaji: 'sashimasu',
-      meaning: { en: 'to point (at)', vi: 'chỉ' },
+      meaning: { en: 'to point (at)', vi: 'chỉ vào, trỏ' },
       ruby: [{ base: '指', reading: 'さ' }]
     },
     {
