@@ -213,19 +213,23 @@ jobs:
         run: pnpm build
 
   # Stable gate for branch protection: always reports, so requiring it never
-  # deadlocks when unit/build are skipped on non-code PRs. E2E runs locally only.
+  # deadlocks when jobs are skipped on PRs that do not touch their files. It
+  # fails when any static check, the unit tests or the build fails, so
+  # auto-merge never lands a typecheck or lint error. E2E runs locally only.
   tests-pass:
     name: Tests pass
-    needs: [build, unit]
+    needs: [typecheck, eslint, stylelint, unit, build]
     if: always()
     runs-on: ubuntu-latest
     steps:
-      - name: Verify build and unit results
+      - name: Verify required results
+        env:
+          RESULTS: ${{ toJSON(needs) }}
         run: |
-          echo "build=${{ needs.build.result }} unit=${{ needs.unit.result }}"
-          if [ "${{ needs.build.result }}" = "failure" ] || [ "${{ needs.build.result }}" = "cancelled" ] || \
-             [ "${{ needs.unit.result }}" = "failure" ] || [ "${{ needs.unit.result }}" = "cancelled" ]; then
-            echo "::error::Required checks failed."
+          echo "$RESULTS" | jq -r 'to_entries[] | "\(.key)=\(.value.result)"'
+          failed=$(echo "$RESULTS" | jq -r '[to_entries[] | select(.value.result == "failure" or .value.result == "cancelled") | .key] | join(", ")')
+          if [ -n "$failed" ]; then
+            echo "::error::Required checks failed: $failed"
             exit 1
           fi
           echo "All required checks passed (or were skipped as not applicable)."
