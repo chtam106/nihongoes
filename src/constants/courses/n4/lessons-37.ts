@@ -354,7 +354,7 @@ export const n4Lesson37: Lesson = {
       partOfSpeech: 'noun',
       kanji: '金',
       romaji: 'kin',
-      meaning: { en: 'gold', vi: 'vàng' },
+      meaning: { en: 'gold', vi: 'vàng (kim loại quý)' },
       ruby: [{ base: '金', reading: 'きん' }]
     },
     {

@@ -226,7 +226,7 @@ export const n4Lesson35: Lesson = {
       kana: 'キー',
       partOfSpeech: 'noun',
       romaji: 'kī',
-      meaning: { en: 'key (keyboard)', vi: 'phím' }
+      meaning: { en: 'key (keyboard)', vi: 'phím (bàn phím)' }
     },
     {
       kana: 'カーテン',

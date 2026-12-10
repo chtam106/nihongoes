@@ -166,7 +166,7 @@ export const n4Lesson29: Lesson = {
       partOfSpeech: 'noun',
       kanji: 'お皿',
       romaji: 'osara',
-      meaning: { en: 'plate, dish', vi: 'đĩa' },
+      meaning: { en: 'plate, dish', vi: 'cái đĩa (đựng thức ăn)' },
       ruby: [{ base: '皿', reading: 'さら' }]
     },
     {
@@ -197,7 +197,7 @@ export const n4Lesson29: Lesson = {
       partOfSpeech: 'noun',
       kanji: '袋',
       romaji: 'fukuro',
-      meaning: { en: 'bag', vi: 'túi' },
+      meaning: { en: 'bag', vi: 'túi, bao' },
       ruby: [{ base: '袋', reading: 'ふくろ' }]
     },
     {
@@ -311,7 +311,7 @@ export const n4Lesson29: Lesson = {
       kana: 'ポケット',
       partOfSpeech: 'noun',
       romaji: 'poketto',
-      meaning: { en: 'pocket', vi: 'túi' }
+      meaning: { en: 'pocket', vi: 'túi áo, túi quần' }
     },
     {
       kana: '～へん',

@@ -18,7 +18,7 @@ export const n4Lesson45: Lesson = {
       partOfSpeech: 'verb',
       kanji: '信じます',
       romaji: 'shinjimasu',
-      meaning: { en: 'to believe', vi: 'tin' },
+      meaning: { en: 'to believe', vi: 'tin, tin tưởng' },
       ruby: [{ base: '信', reading: 'しん' }]
     },
     {

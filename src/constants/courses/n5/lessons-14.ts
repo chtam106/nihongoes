@@ -262,7 +262,7 @@ export const n5Lesson14: Lesson = {
       partOfSpeech: 'noun',
       kanji: '砂糖',
       romaji: 'satō',
-      meaning: { en: 'sugar', vi: 'đường' },
+      meaning: { en: 'sugar', vi: 'đường ăn' },
       ruby: [
         { base: '砂', reading: 'さ' },
         { base: '糖', reading: 'とう' }
@@ -328,13 +328,13 @@ export const n5Lesson14: Lesson = {
       kana: 'また',
       partOfSpeech: 'adverb',
       romaji: 'mata',
-      meaning: { en: 'again', vi: 'lại' }
+      meaning: { en: 'again', vi: 'lại, lần nữa' }
     },
     {
       kana: 'あとで',
       partOfSpeech: 'adverb',
       romaji: 'ato de',
-      meaning: { en: 'later', vi: 'sau' }
+      meaning: { en: 'later', vi: 'sau, lát nữa' }
     },
     {
       kana: 'もう すこし',

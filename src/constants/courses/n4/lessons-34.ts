@@ -137,7 +137,7 @@ export const n4Lesson34: Lesson = {
       partOfSpeech: 'noun',
       kanji: 'お城',
       romaji: 'o-shiro',
-      meaning: { en: 'castle', vi: 'thành' },
+      meaning: { en: 'castle', vi: 'thành, lâu đài' },
       ruby: [{ base: '城', reading: 'しろ' }]
     },
     {
@@ -442,7 +442,7 @@ export const n4Lesson34: Lesson = {
       meaningPartOfSpeech: { vi: 'adjective' },
       kanji: '煮えます',
       romaji: 'niemasu',
-      meaning: { en: 'to be cooked, to be boiled', vi: 'chín' },
+      meaning: { en: 'to be cooked, to be boiled', vi: 'chín (thức ăn)' },
       ruby: [{ base: '煮', reading: 'に' }]
     },
     {
@@ -1198,7 +1198,7 @@ export const n4Lesson34: Lesson = {
           partOfSpeech: 'noun',
           kanji: '砂糖',
           romaji: 'satō',
-          meaning: { en: 'sugar', vi: 'đường' },
+          meaning: { en: 'sugar', vi: 'đường ăn' },
           ruby: [
             { base: '砂', reading: 'さ' },
             { base: '糖', reading: 'とう' }

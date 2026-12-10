@@ -244,7 +244,7 @@ export const n5Lesson2: Lesson = {
       kanji: '机',
       romaji: 'tsukue',
       ruby: [{ base: '机', reading: 'つくえ' }],
-      meaning: { en: 'desk', vi: 'bàn' }
+      meaning: { en: 'desk', vi: 'bàn học, bàn làm việc' }
     },
     {
       kana: 'いす',

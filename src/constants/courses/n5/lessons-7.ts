@@ -115,7 +115,7 @@ export const n5Lesson7: Lesson = {
       kana: 'はさみ',
       partOfSpeech: 'noun',
       romaji: 'hasami',
-      meaning: { en: 'scissors', vi: 'kéo' }
+      meaning: { en: 'scissors', vi: 'cái kéo' }
     },
     {
       kana: 'パソコン',
@@ -1526,20 +1526,26 @@ export const n5Lesson7: Lesson = {
           kana: 'おじいさん',
           partOfSpeech: 'noun',
           romaji: 'ojiisan',
-          meaning: { en: 'grandfather', vi: 'ông' }
+          meaning: {
+            en: "grandfather (someone else's), old man",
+            vi: 'ông (của người khác), ông cụ'
+          }
         },
         {
           kana: 'おばあさん',
           partOfSpeech: 'noun',
           romaji: 'obāsan',
-          meaning: { en: 'grandmother', vi: 'bà' }
+          meaning: {
+            en: "grandmother (someone else's), old woman",
+            vi: 'bà (của người khác), bà cụ'
+          }
         },
         {
           kana: 'ごりょうしん',
           partOfSpeech: 'noun',
           kanji: 'ご両親',
           romaji: 'goryōshin',
-          meaning: { en: 'parents', vi: 'bố mẹ' },
+          meaning: { en: "parents (someone else's)", vi: 'bố mẹ (của người khác)' },
           ruby: [
             { base: '両', reading: 'りょう' },
             { base: '親', reading: 'しん' }
@@ -1550,7 +1556,7 @@ export const n5Lesson7: Lesson = {
           partOfSpeech: 'noun',
           kanji: 'お兄さん',
           romaji: 'oniisan',
-          meaning: { en: 'older brother', vi: 'anh trai' },
+          meaning: { en: "older brother (someone else's)", vi: 'anh trai (của người khác)' },
           ruby: [{ base: '兄', reading: 'にい' }]
         },
         {
@@ -1558,7 +1564,7 @@ export const n5Lesson7: Lesson = {
           partOfSpeech: 'noun',
           kanji: 'お姉さん',
           romaji: 'onēsan',
-          meaning: { en: 'older sister', vi: 'chị gái' },
+          meaning: { en: "older sister (someone else's)", vi: 'chị gái (của người khác)' },
           ruby: [{ base: '姉', reading: 'ねえ' }]
         },
         {
@@ -1566,7 +1572,7 @@ export const n5Lesson7: Lesson = {
           partOfSpeech: 'noun',
           kanji: '弟さん',
           romaji: 'otōtosan',
-          meaning: { en: 'younger brother', vi: 'em trai' },
+          meaning: { en: "younger brother (someone else's)", vi: 'em trai (của người khác)' },
           ruby: [{ base: '弟', reading: 'おとうと' }]
         },
         {
@@ -1574,7 +1580,7 @@ export const n5Lesson7: Lesson = {
           partOfSpeech: 'noun',
           kanji: '妹さん',
           romaji: 'imōtosan',
-          meaning: { en: 'younger sister', vi: 'em gái' },
+          meaning: { en: "younger sister (someone else's)", vi: 'em gái (của người khác)' },
           ruby: [{ base: '妹', reading: 'いもうと' }]
         },
         {
@@ -1582,7 +1588,7 @@ export const n5Lesson7: Lesson = {
           partOfSpeech: 'noun',
           kanji: 'ご兄弟',
           romaji: 'gokyōdai',
-          meaning: { en: 'siblings', vi: 'anh chị em' },
+          meaning: { en: "siblings (someone else's)", vi: 'anh chị em (của người khác)' },
           ruby: [
             { base: '兄', reading: 'きょう' },
             { base: '弟', reading: 'だい' }
@@ -1593,7 +1599,7 @@ export const n5Lesson7: Lesson = {
           partOfSpeech: 'noun',
           kanji: 'ご主人',
           romaji: 'goshujin',
-          meaning: { en: 'husband', vi: 'chồng' },
+          meaning: { en: "husband (someone else's)", vi: 'chồng (của người khác)' },
           ruby: [
             { base: '主', reading: 'しゅ' },
             { base: '人', reading: 'じん' }
@@ -1604,7 +1610,7 @@ export const n5Lesson7: Lesson = {
           partOfSpeech: 'noun',
           kanji: '奥さん',
           romaji: 'okusan',
-          meaning: { en: 'wife', vi: 'vợ' },
+          meaning: { en: "wife (someone else's)", vi: 'vợ (của người khác)' },
           ruby: [{ base: '奥', reading: 'おく' }]
         },
         {
@@ -1612,7 +1618,7 @@ export const n5Lesson7: Lesson = {
           partOfSpeech: 'noun',
           kanji: 'ご夫婦',
           romaji: 'gofūfu',
-          meaning: { en: 'married couple', vi: 'vợ chồng' },
+          meaning: { en: "married couple (someone else's)", vi: 'vợ chồng (của người khác)' },
           ruby: [
             { base: '夫', reading: 'ふう' },
             { base: '婦', reading: 'ふ' }
@@ -1623,7 +1629,7 @@ export const n5Lesson7: Lesson = {
           partOfSpeech: 'noun',
           kanji: '息子さん',
           romaji: 'musukosan',
-          meaning: { en: 'son', vi: 'con trai' },
+          meaning: { en: "son (someone else's)", vi: 'con trai (của người khác)' },
           ruby: [
             { base: '息', reading: 'むす' },
             { base: '子', reading: 'こ' }
@@ -1634,7 +1640,7 @@ export const n5Lesson7: Lesson = {
           partOfSpeech: 'noun',
           kanji: '娘さん',
           romaji: 'musumesan',
-          meaning: { en: 'daughter', vi: 'con gái' },
+          meaning: { en: "daughter (someone else's)", vi: 'con gái (của người khác)' },
           ruby: [{ base: '娘', reading: 'むすめ' }]
         },
         {
@@ -1642,7 +1648,7 @@ export const n5Lesson7: Lesson = {
           partOfSpeech: 'noun',
           kanji: 'お子さん',
           romaji: 'okosan',
-          meaning: { en: 'children', vi: 'con' },
+          meaning: { en: "children (someone else's)", vi: 'con (của người khác)' },
           ruby: [{ base: '子', reading: 'こ' }]
         }
       ]

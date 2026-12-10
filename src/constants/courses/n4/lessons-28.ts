@@ -183,7 +183,7 @@ export const n4Lesson28: Lesson = {
       partOfSpeech: 'noun',
       kanji: '味',
       romaji: 'aji',
-      meaning: { en: 'taste, flavor', vi: 'vị' },
+      meaning: { en: 'taste, flavor', vi: 'vị, mùi vị' },
       ruby: [{ base: '味', reading: 'あじ' }]
     },
     {

@@ -189,7 +189,7 @@ export const n5Lesson16: Lesson = {
       partOfSpeech: 'adjective',
       kanji: '暗い',
       romaji: 'kurai',
-      meaning: { en: 'dark', vi: 'tối' },
+      meaning: { en: 'dark', vi: 'tối, thiếu ánh sáng' },
       ruby: [{ base: '暗', reading: 'くら' }]
     },
     {
@@ -205,7 +205,7 @@ export const n5Lesson16: Lesson = {
       partOfSpeech: 'noun',
       kanji: '頭',
       romaji: 'atama',
-      meaning: { en: 'head', vi: 'đầu' },
+      meaning: { en: 'head', vi: 'đầu (bộ phận cơ thể)' },
       ruby: [{ base: '頭', reading: 'あたま' }]
     },
     {
@@ -221,7 +221,7 @@ export const n5Lesson16: Lesson = {
       partOfSpeech: 'noun',
       kanji: '顔',
       romaji: 'kao',
-      meaning: { en: 'face', vi: 'mặt' },
+      meaning: { en: 'face', vi: 'khuôn mặt' },
       ruby: [{ base: '顔', reading: 'かお' }]
     },
     {
