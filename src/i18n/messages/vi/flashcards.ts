@@ -82,6 +82,9 @@ export const flashcards = {
     'Bấm vào card để lật mặt. Phím tắt: phím cách để lật card, 1-2 để chọn, Z để hoàn tác. Trên điện thoại: vuốt phải là Đã nhớ, vuốt trái là Chưa nhớ.',
   missesQueued: 'Các card trả lời sai sẽ được ôn lại vào ngày mai trong',
   reviewDueBadge: '{count} card cần ôn hôm nay',
+  reviewPoolSize: 'Số card ôn mỗi ngày',
+  reviewPoolSizeOption: '{count} card',
+  reviewPoolSizeUnlimited: 'Không giới hạn',
   reviewDueToday:
     '{count, plural, =0 {Hôm nay không có card nào cần ôn.} other {Hôm nay có # card cần ôn.}}',
   reviewEmptyVocabTitle: 'Danh sách ôn từ vựng đang trống',

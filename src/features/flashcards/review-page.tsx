@@ -35,6 +35,7 @@ import {
   useFlashcardDefaults
 } from '@/features/flashcards/flashcard-defaults.tsx';
 import { ReviewImportDialog } from '@/features/flashcards/review-import-dialog.tsx';
+import { ReviewPoolSizeSelect } from '@/features/flashcards/review-pool-size-select.tsx';
 import { ReviewKindIcon } from '@/features/flashcards/review-kind-icon.tsx';
 import { END_CARD_SX, ReviewSession } from '@/features/flashcards/review-session.tsx';
 import { SaveCardProvider } from '@/features/flashcards/save-card-gesture.tsx';
@@ -225,6 +226,16 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
               {t('flashcards.reviewFlipHint')}
             </HintText>
           </Stack>
+        )}
+        {/* Each page keeps its own daily pool size; a change starts over from the Start card. */}
+        {ready && started && (
+          <ReviewPoolSizeSelect
+            kind={kind}
+            onChange={() => {
+              setRound((value) => value + 1);
+              setSessionOpen(false);
+            }}
+          />
         )}
         {ready && !started && !chartId && (
           <EmptyReviewList kind={kind} onAction={() => setImportOpen(true)} />

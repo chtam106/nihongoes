@@ -84,6 +84,9 @@ export const flashcards = {
     'Tap the card to flip it. Keys: Space flips, 1-2 pick, Z undoes. On a phone, swipe right for Got it, left for Not yet.',
   missesQueued: 'Cards you got wrong come back tomorrow in',
   reviewDueBadge: '{count, plural, one {# card due today} other {# cards due today}}',
+  reviewPoolSize: 'Cards per day',
+  reviewPoolSizeOption: '{count} cards',
+  reviewPoolSizeUnlimited: 'No limit',
   reviewDueToday:
     '{count, plural, =0 {No cards due today.} one {# card due today.} other {# cards due today.}}',
   reviewEmptyVocabTitle: 'Your vocabulary review list is empty',
