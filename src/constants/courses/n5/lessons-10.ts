@@ -276,7 +276,7 @@ export const n5Lesson10: Lesson = {
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
       kanji: '上',
       romaji: 'ue',
-      meaning: { en: 'on, above', vi: 'trên' },
+      meaning: { en: 'on, above (position)', vi: 'phía trên, bên trên' },
       ruby: [{ base: '上', reading: 'うえ' }]
     },
     {
@@ -285,7 +285,7 @@ export const n5Lesson10: Lesson = {
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
       kanji: '下',
       romaji: 'shita',
-      meaning: { en: 'under, below', vi: 'dưới' },
+      meaning: { en: 'under, below (position)', vi: 'phía dưới, bên dưới' },
       ruby: [{ base: '下', reading: 'した' }]
     },
     {
@@ -294,7 +294,7 @@ export const n5Lesson10: Lesson = {
       meaningPartOfSpeech: { vi: 'adverb' },
       kanji: '前',
       romaji: 'mae',
-      meaning: { en: 'front, before', vi: 'trước' },
+      meaning: { en: 'in front (position)', vi: 'phía trước, đằng trước' },
       ruby: [{ base: '前', reading: 'まえ' }]
     },
     {
@@ -302,7 +302,7 @@ export const n5Lesson10: Lesson = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
       romaji: 'ushiro',
-      meaning: { en: 'behind', vi: 'sau' }
+      meaning: { en: 'behind (position)', vi: 'phía sau, đằng sau' }
     },
     {
       kana: 'みぎ',
@@ -328,7 +328,7 @@ export const n5Lesson10: Lesson = {
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
       kanji: '中',
       romaji: 'naka',
-      meaning: { en: 'inside', vi: 'trong, giữa' },
+      meaning: { en: 'inside (position)', vi: 'bên trong' },
       ruby: [{ base: '中', reading: 'なか' }]
     },
     {
@@ -337,7 +337,7 @@ export const n5Lesson10: Lesson = {
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
       kanji: '外',
       romaji: 'soto',
-      meaning: { en: 'outside', vi: 'ngoài' },
+      meaning: { en: 'outside (position)', vi: 'bên ngoài' },
       ruby: [{ base: '外', reading: 'そと' }]
     },
     {
@@ -355,7 +355,7 @@ export const n5Lesson10: Lesson = {
       meaningPartOfSpeech: { en: 'adverb', vi: 'adjective' },
       kanji: '近く',
       romaji: 'chikaku',
-      meaning: { en: 'near', vi: 'gần' },
+      meaning: { en: 'nearby, the vicinity', vi: 'ở gần, khu vực gần' },
       ruby: [{ base: '近', reading: 'ちか' }]
     },
     {
@@ -364,7 +364,7 @@ export const n5Lesson10: Lesson = {
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
       kanji: '間',
       romaji: 'aida',
-      meaning: { en: 'between', vi: 'ở giữa' },
+      meaning: { en: 'between (two things)', vi: 'ở giữa (hai vật)' },
       ruby: [{ base: '間', reading: 'あいだ' }]
     },
     {

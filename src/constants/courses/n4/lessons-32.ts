@@ -243,7 +243,7 @@ export const n4Lesson32: Lesson = {
       partOfSpeech: 'noun',
       kanji: '東',
       romaji: 'higashi',
-      meaning: { en: 'east', vi: 'đông' },
+      meaning: { en: 'east (direction)', vi: 'phía đông, hướng đông' },
       ruby: [{ base: '東', reading: 'ひがし' }]
     },
     {
@@ -251,7 +251,7 @@ export const n4Lesson32: Lesson = {
       partOfSpeech: 'noun',
       kanji: '西',
       romaji: 'nishi',
-      meaning: { en: 'west', vi: 'tây' },
+      meaning: { en: 'west (direction)', vi: 'phía tây, hướng tây' },
       ruby: [{ base: '西', reading: 'にし' }]
     },
     {
@@ -259,7 +259,7 @@ export const n4Lesson32: Lesson = {
       partOfSpeech: 'noun',
       kanji: '南',
       romaji: 'minami',
-      meaning: { en: 'south', vi: 'nam' },
+      meaning: { en: 'south (direction)', vi: 'phía nam, hướng nam' },
       ruby: [{ base: '南', reading: 'みなみ' }]
     },
     {
@@ -267,7 +267,7 @@ export const n4Lesson32: Lesson = {
       partOfSpeech: 'noun',
       kanji: '北',
       romaji: 'kita',
-      meaning: { en: 'north', vi: 'bắc' },
+      meaning: { en: 'north (direction)', vi: 'phía bắc, hướng bắc' },
       ruby: [{ base: '北', reading: 'きた' }]
     },
     {
@@ -332,7 +332,7 @@ export const n4Lesson32: Lesson = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
       romaji: 'mae',
-      meaning: { en: 'before, ago', vi: 'trước' }
+      meaning: { en: 'before, ago (time)', vi: 'trước (thời gian), cách đây' }
     },
     {
       kana: 'おそく',
