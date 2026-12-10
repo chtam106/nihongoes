@@ -22,6 +22,8 @@ export type StudyMenuRequest = {
   collectionId?: string;
   /** Offered by the flashcard's ⋯ button: which face is on the front, and how to flip that. */
   swapSides?: { on: boolean; toggle: () => void };
+  /** Offered by the flashcard's ⋯ button: read the word aloud when the card flips. */
+  autoSpeak?: { on: boolean; toggle: () => void };
 };
 
 export function openStudyMenu(request: StudyMenuRequest) {

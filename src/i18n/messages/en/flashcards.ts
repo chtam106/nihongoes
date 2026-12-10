@@ -23,6 +23,7 @@ export const flashcards = {
   meaning: 'Meaning',
   contextRemoveFromCollection: 'Remove from collection',
   cardMenu: 'Card options',
+  autoSpeak: 'Read aloud on flip',
   contextCopy: 'Copy',
   contextSave: 'Save flashcard',
   contextGoogleTranslate: 'Google Translate',
