@@ -419,7 +419,7 @@ export const n4Lesson29: Lesson = {
       partOfSpeech: 'noun',
       kanji: '西',
       romaji: 'nishi',
-      meaning: { en: 'west', vi: 'phía tây' },
+      meaning: { en: 'west (direction)', vi: 'phía tây, hướng tây' },
       ruby: [{ base: '西', reading: 'にし' }]
     },
     {
