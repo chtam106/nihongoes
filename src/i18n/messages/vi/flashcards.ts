@@ -23,6 +23,7 @@ export const flashcards = {
   meaning: 'Nghĩa',
   contextRemoveFromCollection: 'Xóa khỏi collection',
   cardMenu: 'Tùy chọn cho card',
+  autoSpeak: 'Tự đọc khi lật card',
   contextCopy: 'Sao chép',
   contextSave: 'Lưu flashcard',
   contextGoogleTranslate: 'Google Translate',

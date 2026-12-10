@@ -18,7 +18,14 @@ import type { ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
 import type { DefaultCollection, FlashcardCardType } from '@/constants/flashcards/collections.ts';
 import { FlashcardDefaultsProvider } from '@/features/flashcards/flashcard-defaults.tsx';
 import { SaveToCollectionDialog } from '@/features/flashcards/save-to-collection-dialog.tsx';
-import { cardAskText, openStudyMenu } from '@/features/flashcards/study-menu.ts';
+import {
+  cardAskText,
+  openStudyMenu,
+  type StudyMenuRequest
+} from '@/features/flashcards/study-menu.ts';
+
+/** Flashcard-only menu items (Swap sides, Read aloud on flip), offered by every way of opening the menu. */
+export type StudyMenuOptions = Pick<StudyMenuRequest, 'swapSides' | 'autoSpeak'>;
 
 const LONG_PRESS_MS = 500;
 const LONG_PRESS_MOVE_PX = 10;
@@ -81,7 +88,12 @@ function clearTextSelection() {
   window.getSelection()?.removeAllRanges();
 }
 
-function useSaveCardGesture(cardId: string, cardType: FlashcardCardType, askText?: string) {
+function useSaveCardGesture(
+  cardId: string,
+  cardType: FlashcardCardType,
+  askText?: string,
+  menuOptions?: StudyMenuOptions
+) {
   const context = useContext(SaveCardContext);
   const longPressRef = useRef<number | null>(null);
   const pressOriginRef = useRef<{ x: number; y: number } | null>(null);
@@ -165,10 +177,11 @@ function useSaveCardGesture(cardId: string, cardType: FlashcardCardType, askText
         y,
         askText: askText?.trim() ? askText : cardAskText(host),
         card: { id: cardId, type: cardType },
-        collectionId: host.dataset.saveCollectionId || undefined
+        collectionId: host.dataset.saveCollectionId || undefined,
+        ...menuOptions
       });
     },
-    [askText, cardId, cardType, context, stopBlockingSelect, stopTransientDocListeners]
+    [askText, cardId, cardType, context, menuOptions, stopBlockingSelect, stopTransientDocListeners]
   );
 
   const onPointerDown = useCallback(
@@ -217,6 +230,28 @@ function useSaveCardGesture(cardId: string, cardType: FlashcardCardType, askText
     [clearLongPress]
   );
 
+  // A right-click shows the same menu as the card's ⋯ button, so the flashcard items are there too.
+  const onContextMenu = useCallback(
+    (event: MouseEvent<HTMLElement>) => {
+      if (!context || !menuOptions) {
+        return;
+      }
+
+      event.preventDefault();
+      event.stopPropagation();
+      const host = event.currentTarget;
+      openStudyMenu({
+        x: event.clientX,
+        y: event.clientY,
+        askText: askText?.trim() ? askText : cardAskText(host),
+        card: { id: cardId, type: cardType },
+        collectionId: host.dataset.saveCollectionId || undefined,
+        ...menuOptions
+      });
+    },
+    [askText, cardId, cardType, context, menuOptions]
+  );
+
   const onClickCapture = useCallback(
     (event: MouseEvent<HTMLElement>) => {
       if (!context || Date.now() >= suppressClickUntilRef.current) {
@@ -234,6 +269,7 @@ function useSaveCardGesture(cardId: string, cardType: FlashcardCardType, askText
     onPointerMove,
     onPointerUp: clearLongPress,
     onPointerCancel: clearLongPress,
+    onContextMenu,
     onClickCapture
   };
 }
@@ -245,6 +281,8 @@ type SaveableCardProps = {
   askText?: string;
   /** Custom collection this card is studied in: its menu can remove the card. */
   collectionId?: string;
+  /** Extra flashcard items for the menu; with them a right-click opens it here. */
+  menuOptions?: StudyMenuOptions;
   children: ReactNode;
   sx?: SxProps<Theme>;
 };
@@ -254,10 +292,11 @@ export function SaveableCard({
   cardType,
   askText,
   collectionId,
+  menuOptions,
   children,
   sx
 }: SaveableCardProps) {
-  const gesture = useSaveCardGesture(cardId, cardType, askText);
+  const gesture = useSaveCardGesture(cardId, cardType, askText, menuOptions);
   const sxOverrides = sx == null ? [] : Array.isArray(sx) ? sx : [sx];
 
   return (
