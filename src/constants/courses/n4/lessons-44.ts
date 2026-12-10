@@ -194,7 +194,7 @@ export const n4Lesson44: Lesson = {
       partOfSpeech: 'noun',
       kanji: '量',
       romaji: 'ryō',
-      meaning: { en: 'amount, quantity', vi: 'lượng' },
+      meaning: { en: 'amount, quantity', vi: 'lượng, số lượng' },
       ruby: [{ base: '量', reading: 'りょう' }]
     },
     {

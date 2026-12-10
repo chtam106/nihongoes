@@ -34,7 +34,7 @@ export const n5Lesson5: Lesson = {
       partOfSpeech: 'verb',
       kanji: '帰ります',
       romaji: 'kaerimasu',
-      meaning: { en: 'to return, go home', vi: 'về' },
+      meaning: { en: 'to return, go home', vi: 'về (nhà, nước)' },
       ruby: [{ base: '帰', reading: 'かえ' }]
     },
     {

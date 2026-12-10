@@ -227,7 +227,7 @@ export const n4Lesson32: Lesson = {
       partOfSpeech: 'noun',
       kanji: '星',
       romaji: 'hoshi',
-      meaning: { en: 'star', vi: 'sao' },
+      meaning: { en: 'star', vi: 'ngôi sao' },
       ruby: [{ base: '星', reading: 'ほし' }]
     },
     {

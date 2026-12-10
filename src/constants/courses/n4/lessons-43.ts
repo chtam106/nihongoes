@@ -78,7 +78,7 @@ export const n4Lesson43: Lesson = {
       partOfSpeech: 'adjective',
       kanji: '変 [な]',
       romaji: 'hen [na]',
-      meaning: { en: 'strange', vi: 'lạ' },
+      meaning: { en: 'strange', vi: 'lạ, kỳ quặc' },
       ruby: [{ base: '変', reading: 'へん' }]
     },
     {

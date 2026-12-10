@@ -164,7 +164,7 @@ export const n4Lesson33: Lesson = {
       kana: 'ボール',
       partOfSpeech: 'noun',
       romaji: 'bōru',
-      meaning: { en: 'ball', vi: 'bóng' }
+      meaning: { en: 'ball', vi: 'quả bóng' }
     },
     {
       kana: 'しめきり',

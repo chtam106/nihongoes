@@ -166,7 +166,7 @@ export const n5Lesson10: Lesson = {
       kana: 'テーブル',
       partOfSpeech: 'noun',
       romaji: 'tēburu',
-      meaning: { en: 'table', vi: 'bàn' }
+      meaning: { en: 'table', vi: 'bàn ăn, bàn' }
     },
     {
       kana: 'ベッド',
@@ -267,7 +267,7 @@ export const n5Lesson10: Lesson = {
       partOfSpeech: 'noun',
       kanji: '県',
       romaji: 'ken',
-      meaning: { en: 'prefecture', vi: 'tỉnh' },
+      meaning: { en: 'prefecture', vi: 'tỉnh (đơn vị hành chính)' },
       ruby: [{ base: '県', reading: 'けん' }]
     },
     {
