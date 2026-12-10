@@ -15,7 +15,6 @@ import {
   missedCardIdsDueOn,
   dayNumber,
   nextReview,
-  REVIEW_GRADES,
   type ReviewCard,
   type ReviewGrade
 } from '@/constants/flashcards/srs.ts';
@@ -26,6 +25,9 @@ import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { shuffle } from '@/utils/shuffle.ts';
 import type { FlashcardFront } from '@/types/course.ts';
+
+/** Button order, top first; key 1 picks the first, key 2 the second. */
+const GRADE_KEY_ORDER: readonly ReviewGrade[] = ['good', 'again'];
 
 const GRADE_LABEL_KEYS: Record<ReviewGrade, string> = {
   again: 'flashcards.reviewAgain',
@@ -208,11 +210,11 @@ export function ReviewSession({
         return;
       }
 
-      const position = REVIEW_GRADES.findIndex((_, index) => key === String(index + 1));
+      const position = GRADE_KEY_ORDER.findIndex((_, index) => key === String(index + 1));
 
       if (position >= 0) {
         event.preventDefault();
-        act(REVIEW_GRADES[position]);
+        act(GRADE_KEY_ORDER[position]);
       } else if (key === ' ') {
         event.preventDefault();
         setSession((previous) => ({ ...previous, flipped: !previous.flipped }));
@@ -310,8 +312,8 @@ export function ReviewSession({
         <KeyboardShortcutList
           shortcuts={[
             { keys: t('flashcards.shortcutSpace'), label: t('flashcards.shortcutFlip') },
-            { keys: '2', label: t('flashcards.reviewGood') },
-            { keys: '1', label: t('flashcards.reviewAgain') },
+            { keys: '1', label: t('flashcards.reviewGood') },
+            { keys: '2', label: t('flashcards.reviewAgain') },
             { keys: 'Z', label: t('flashcards.reviewUndo') }
           ]}
         />
@@ -355,14 +357,14 @@ export function ReviewSession({
             gap: 2
           }}
         >
-          {/* "Got it" on top; the keys stay 1 = not yet, 2 = got it. */}
-          {[...REVIEW_GRADES].reverse().map((value) => (
+          {/* "Got it" on top; keys follow the button order (1 = got it, 2 = not yet). */}
+          {GRADE_KEY_ORDER.map((value, index) => (
             <Button
               key={value}
               variant="outlined"
               color={GRADE_COLORS[value]}
               onClick={() => act(value)}
-              aria-keyshortcuts={String(REVIEW_GRADES.indexOf(value) + 1)}
+              aria-keyshortcuts={String(index + 1)}
               sx={buttonSx}
             >
               {t(GRADE_LABEL_KEYS[value])}
