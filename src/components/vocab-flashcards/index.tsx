@@ -13,6 +13,7 @@ import { type FlashcardItem, type GrammarFlashcardData } from '@/constants/flash
 import { FuriganaText } from '@/components/furigana-text';
 import { GrammarPatternChip } from '@/components/grammar-pattern-chip';
 import { SaveableCard, type StudyMenuOptions } from '@/features/flashcards/save-card-gesture.tsx';
+import { hasOpenDialog } from '@/features/flashcards/selection-save.tsx';
 import { openStudyMenu } from '@/features/flashcards/study-menu.ts';
 import { DeckProgress } from '@/components/deck-progress';
 import { FlashcardAsideSection, FlashcardStudyLayout } from '@/components/flashcard-study-layout';
@@ -439,6 +440,35 @@ export function FlashcardStage({
     }
   }, [onSpokenFace, showing, speech, autoSpeak]);
 
+  // D reads the card aloud, like the speaker.
+  useEffect(() => {
+    const onKeyDown = (event: globalThis.KeyboardEvent) => {
+      if (event.key !== 'd' && event.key !== 'D') {
+        return;
+      }
+
+      if (
+        event.metaKey ||
+        event.ctrlKey ||
+        event.altKey ||
+        event.repeat ||
+        event.isComposing ||
+        event.defaultPrevented ||
+        isOwnKeyTarget(event.target, event.key) ||
+        hasOpenDialog()
+      ) {
+        return;
+      }
+
+      event.preventDefault();
+      speakJapanese(speech);
+    };
+
+    window.addEventListener('keydown', onKeyDown);
+
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [speech]);
+
   // The ⋯ button, a right-click and a long press all offer these.
   const menuOptions: StudyMenuOptions = {
     swapSides: onFrontChange && {
@@ -606,7 +636,8 @@ export function VocabFlashcards({
         <KeyboardShortcutList
           shortcuts={[
             { keys: t('flashcards.shortcutSpace'), label: t('flashcards.shortcutFlip') },
-            { keys: '→', label: t('flashcards.shortcutNext') }
+            { keys: '→', label: t('flashcards.shortcutNext') },
+            { keys: 'D', label: t('flashcards.shortcutSpeak') }
           ]}
         />
       </FlashcardAsideSection>

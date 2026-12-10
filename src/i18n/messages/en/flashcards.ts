@@ -81,7 +81,7 @@ export const flashcards = {
   grammarDetailsClose: 'Close',
   reviewFlipHint: 'Click the card to flip it.',
   reviewHowTo:
-    'Tap the card to flip it. Keys: Space flips, 1-2 pick, Z undoes. On a phone, swipe right for Got it, left for Not yet.',
+    'Tap the card to flip it. Keys: Space flips, 1-2 pick, Z undoes, D reads aloud. On a phone, swipe right for Got it, left for Not yet.',
   missesQueued: 'Cards you got wrong come back tomorrow in',
   reviewDueBadge: '{count, plural, one {# card due today} other {# cards due today}}',
   reviewPoolSize: 'Cards per day',
@@ -131,6 +131,7 @@ export const flashcards = {
   shortcutSpace: 'Space',
   shortcutFlip: 'Flip the card',
   shortcutNext: 'Next card',
+  shortcutSpeak: 'Read aloud',
   reviewNextTomorrow:
     '{count, plural, one {# card is due tomorrow.} other {# cards are due tomorrow.}}',
   reviewNextIn:

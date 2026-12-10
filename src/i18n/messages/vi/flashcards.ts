@@ -79,7 +79,7 @@ export const flashcards = {
   grammarDetailsClose: 'Đóng',
   reviewFlipHint: 'Bấm vào card để lật mặt.',
   reviewHowTo:
-    'Bấm vào card để lật mặt. Phím tắt: phím cách để lật card, 1-2 để chọn, Z để hoàn tác. Trên điện thoại: vuốt phải là Đã nhớ, vuốt trái là Chưa nhớ.',
+    'Bấm vào card để lật mặt. Phím tắt: phím cách để lật card, 1-2 để chọn, Z để hoàn tác, D để đọc to. Trên điện thoại: vuốt phải là Đã nhớ, vuốt trái là Chưa nhớ.',
   missesQueued: 'Các card trả lời sai sẽ được ôn lại vào ngày mai trong',
   reviewDueBadge: '{count} card cần ôn hôm nay',
   reviewPoolSize: 'Số card ôn mỗi ngày',
@@ -127,6 +127,7 @@ export const flashcards = {
   shortcutSpace: 'Space',
   shortcutFlip: 'Lật card',
   shortcutNext: 'Card tiếp theo',
+  shortcutSpeak: 'Đọc to',
   reviewNextTomorrow: 'Ngày mai có {count} card cần ôn.',
   reviewNextIn: 'Lần ôn tới: sau {days} ngày ({count} card).',
   reviewAddAll: 'Thêm tất cả vào danh sách ôn tập',
