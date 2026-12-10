@@ -410,7 +410,7 @@ export function FlashcardStage({
   const showing = `${position}:${card.id}`;
   const [autoSpeak, setAutoSpeak] = usePersistentState(
     FLASHCARD_AUTO_SPEAK_KEY,
-    true,
+    false,
     sanitizeAutoSpeak
   );
   // The card showing on the reading face, until it flips away again.
@@ -473,6 +473,8 @@ export function FlashcardStage({
   const menuOptions: StudyMenuOptions = {
     swapSides: onFrontChange && {
       on: front !== defaultFront,
+      // The face that ticking it puts on the front, named in the label.
+      face: defaultFront === 'meaning' ? 'ja' : 'meaning',
       toggle: () => onFrontChange(front === 'meaning' ? 'ja' : 'meaning')
     },
     autoSpeak: { on: autoSpeak, toggle: () => setAutoSpeak(!autoSpeak) }
