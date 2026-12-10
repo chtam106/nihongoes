@@ -133,7 +133,9 @@ Pull requests run GitHub Actions (`.github/workflows/ci.yml`). A job runs only
 when matching files changed: typecheck, ESLint, Stylelint (CSS), and unit tests.
 The full `pnpm build` runs only on pull requests into `release-production`,
 because it pre-renders every page. Playwright e2e stays local/optional (`pnpm test:e2e`).
-`Tests pass` is the branch-protection check; a skipped job still counts as
+`Tests pass` is the branch-protection check. It waits for typecheck, ESLint,
+Stylelint, unit tests and the build, and fails when any of them fails, so
+auto-merge never lands a type or lint error; a skipped job still counts as
 success.
 
 Shipping is a merge into `release-production`. That push is what Vercel deploys
