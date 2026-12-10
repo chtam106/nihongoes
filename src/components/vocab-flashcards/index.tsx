@@ -5,12 +5,14 @@ import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
 import { Box, Button, IconButton, Paper, Stack, Typography } from '@mui/material';
 import {
   DEFAULT_COLLECTION_FRONT,
+  FLASHCARD_AUTO_SPEAK_KEY,
+  sanitizeAutoSpeak,
   type FlashcardCardType
 } from '@/constants/flashcards/collections.ts';
 import { type FlashcardItem, type GrammarFlashcardData } from '@/constants/flashcards/catalog.ts';
 import { FuriganaText } from '@/components/furigana-text';
 import { GrammarPatternChip } from '@/components/grammar-pattern-chip';
-import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
+import { SaveableCard, type StudyMenuOptions } from '@/features/flashcards/save-card-gesture.tsx';
 import { openStudyMenu } from '@/features/flashcards/study-menu.ts';
 import { DeckProgress } from '@/components/deck-progress';
 import { FlashcardAsideSection, FlashcardStudyLayout } from '@/components/flashcard-study-layout';
@@ -25,6 +27,7 @@ import type { Locale } from '@/types/i18n.ts';
 import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
 import { shuffle } from '@/utils/shuffle.ts';
 import { speakJapanese } from '@/utils/speech.ts';
+import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import { useSwipe } from '@/utils/use-swipe.ts';
 import type { FlashcardFront } from '@/types/course.ts';
 
@@ -132,8 +135,7 @@ function FlashcardFace({
             fontFamily: FONT_FAMILY_JP,
             fontSize: FLASHCARD_SENTENCE_FONT_SIZE,
             lineHeight: 1.6,
-            textAlign: 'center',
-            userSelect: 'text'
+            textAlign: 'center'
           }}
         >
           <FuriganaText text={item.kana} ruby={item.ruby} />
@@ -178,7 +180,6 @@ function FlashcardFace({
         minWidth: 0,
         fontWeight: 600,
         textAlign: 'center',
-        userSelect: 'text',
         // A notch bigger from md, with the card.
         fontSize: large
           ? {
@@ -215,8 +216,7 @@ function FlashcardFace({
           sx={{
             fontFamily: FONT_FAMILY_JP,
             fontSize: '1.5rem',
-            textAlign: 'center',
-            userSelect: 'text'
+            textAlign: 'center'
           }}
         >
           {item.kana}
@@ -295,6 +295,10 @@ export function FlipCard({
         minHeight: FLASHCARD_MIN_HEIGHT,
         transformStyle: 'preserve-3d',
         cursor: 'pointer',
+        // A tap or drag on the card flips or swipes it; it never selects the text.
+        userSelect: 'none',
+        WebkitUserSelect: 'none',
+        WebkitTouchCallout: 'none',
         WebkitTapHighlightColor: 'transparent',
         '&:focus': { outline: 'none' },
         '&:focus-visible': focusVisibleSx(theme)
@@ -403,26 +407,51 @@ export function FlashcardStage({
   const item = cardItem(card);
   const speech = item.speech ?? item.kana;
   const showing = `${position}:${card.id}`;
-  // The card this stage last read aloud on its own.
+  const [autoSpeak, setAutoSpeak] = usePersistentState(
+    FLASHCARD_AUTO_SPEAK_KEY,
+    true,
+    sanitizeAutoSpeak
+  );
+  // The card showing on the reading face, until it flips away again.
   const spokenRef = useRef<string | null>(null);
 
-  // The first flip of each card to the face that teaches the reading reads it out once:
-  // the Japanese face, or on kanji review the meaning face (which shows the reading).
+  // Every flip to the face that teaches the reading reads it out: the Japanese face,
+  // or on kanji review the meaning face (which shows the reading).
   const spokenFace: FlashcardFront = readingOnMeaningFace ? 'meaning' : 'ja';
   const flippedFace: FlashcardFront = front === 'ja' ? 'meaning' : 'ja';
+  const onSpokenFace = flipped && flippedFace === spokenFace;
 
   useEffect(() => {
-    if (!flipped || flippedFace !== spokenFace || spokenRef.current === showing) {
+    if (!onSpokenFace) {
+      spokenRef.current = null;
+      return;
+    }
+
+    // Only on the flip itself: not again when the setting is turned on mid-card.
+    if (spokenRef.current === showing) {
       return;
     }
 
     spokenRef.current = showing;
-    speakJapanese(speech);
-  }, [flipped, flippedFace, spokenFace, showing, speech]);
+
+    if (autoSpeak) {
+      speakJapanese(speech);
+    }
+  }, [onSpokenFace, showing, speech, autoSpeak]);
+
+  // The ⋯ button, a right-click and a long press all offer these.
+  const menuOptions: StudyMenuOptions = {
+    swapSides: onFrontChange && {
+      on: front !== defaultFront,
+      toggle: () => onFrontChange(front === 'meaning' ? 'ja' : 'meaning')
+    },
+    autoSpeak: { on: autoSpeak, toggle: () => setAutoSpeak(!autoSpeak) }
+  };
 
   return (
     <SaveableCard
       cardId={card.id}
+      menuOptions={menuOptions}
       cardType={card.type}
       askText={item.kanji ?? item.kana}
       collectionId={collectionId}
@@ -487,10 +516,7 @@ export function FlashcardStage({
                 askText: item.kanji ?? item.kana,
                 card: { id: card.id, type: card.type },
                 collectionId,
-                swapSides: onFrontChange && {
-                  on: front !== defaultFront,
-                  toggle: () => onFrontChange(front === 'meaning' ? 'ja' : 'meaning')
-                }
+                ...menuOptions
               });
             }}
           >

@@ -1,6 +1,12 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
+import {
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+  type MouseEvent as ReactMouseEvent
+} from 'react';
 import CheckOutlined from '@mui/icons-material/CheckOutlined';
 import OpenInNewOutlined from '@mui/icons-material/OpenInNewOutlined';
 import { Menu, MenuItem } from '@mui/material';
@@ -41,6 +47,19 @@ function hasOpenDialog() {
 
     return !modal || !modal.classList.contains('MuiModal-hidden');
   });
+}
+
+/** Copies through a hidden textarea, for browsers without the Clipboard API. */
+function copyWithCommand(text: string) {
+  const field = document.createElement('textarea');
+  field.value = text;
+  field.setAttribute('readonly', '');
+  field.style.position = 'fixed';
+  field.style.opacity = '0';
+  document.body.appendChild(field);
+  field.select();
+  document.execCommand('copy');
+  field.remove();
 }
 
 function isTypingTarget(target: EventTarget | null) {
@@ -212,7 +231,8 @@ export function SelectionSave() {
     };
 
     const onContextMenu = (event: MouseEvent) => {
-      if (isTypingTarget(event.target) || hasOpenDialog()) {
+      // A flashcard already opened its own fuller menu (React listens on document too).
+      if (event.defaultPrevented || isTypingTarget(event.target) || hasOpenDialog()) {
         return;
       }
 
@@ -334,8 +354,11 @@ export function SelectionSave() {
     });
   };
 
-  const copySelection = () => {
-    const text = menu?.copyText;
+  // The selected text, or on a card (whose text cannot be selected) its Japanese word.
+  const menuCopyText = menu?.copyText ?? (menu?.card ? menu.askText : undefined);
+
+  const copyMenuText = () => {
+    const text = menuCopyText;
 
     setMenu(null);
 
@@ -343,13 +366,13 @@ export function SelectionSave() {
       return;
     }
 
-    // The Clipboard API needs a secure context; the old command still works on the live selection.
+    // The Clipboard API needs a secure context; fall back to the old copy command.
     if (navigator.clipboard?.writeText) {
-      navigator.clipboard.writeText(text).catch(() => document.execCommand('copy'));
+      navigator.clipboard.writeText(text).catch(() => copyWithCommand(text));
       return;
     }
 
-    document.execCommand('copy');
+    copyWithCommand(text);
   };
 
   /** Opens an outside tool for the menu text: a new tab on desktop, this tab on a phone. */
@@ -379,12 +402,40 @@ export function SelectionSave() {
     menu?.card && flashcardCard(menu.card.id, menu.card.type) ? menu.card : undefined;
   const menuCardOnList = Boolean(menuCard && menuCard.id in reviews.cards);
 
+  // A right-click while the menu is open lands on its invisible backdrop, which would
+  // show the browser menu. Pass it on to whatever is under the pointer instead, so
+  // the menu opens again there (or just closes when nothing there has a menu).
+  const reopenMenuBelow = (event: ReactMouseEvent<HTMLElement>) => {
+    event.preventDefault();
+
+    if (event.target instanceof Element && event.target.closest('[role="menu"]')) {
+      return;
+    }
+
+    const { clientX, clientY } = event;
+    setMenu(null);
+    const below = document
+      .elementsFromPoint(clientX, clientY)
+      .find((element) => !element.closest('.MuiModal-root'));
+
+    below?.dispatchEvent(
+      new MouseEvent('contextmenu', {
+        bubbles: true,
+        cancelable: true,
+        clientX,
+        clientY,
+        button: 2
+      })
+    );
+  };
+
   return (
     <>
       {menu && (
         <Menu
           open
           onClose={() => setMenu(null)}
+          onContextMenu={reopenMenuBelow}
           anchorReference="anchorPosition"
           anchorPosition={{ top: menu.y, left: menu.x }}
           // Opened by a pointer: no row should look hovered until the pointer is on it.
@@ -415,8 +466,27 @@ export function SelectionSave() {
               )}
             </MenuItem>
           )}
-          {menu.copyText && (
-            <MenuItem onClick={copySelection} sx={STUDY_MENU_ITEM_SX}>
+          {menu.autoSpeak && (
+            <MenuItem
+              role="menuitemcheckbox"
+              aria-checked={menu.autoSpeak.on}
+              onClick={() => {
+                menu.autoSpeak?.toggle();
+                setMenu(null);
+              }}
+              sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
+            >
+              {t('flashcards.autoSpeak')}
+              {menu.autoSpeak.on && (
+                <CheckOutlined
+                  aria-hidden
+                  sx={{ ml: 'auto', fontSize: '1.25rem', color: 'primary.main' }}
+                />
+              )}
+            </MenuItem>
+          )}
+          {menuCopyText && (
+            <MenuItem onClick={copyMenuText} sx={STUDY_MENU_ITEM_SX}>
               {t('flashcards.contextCopy')}
             </MenuItem>
           )}
