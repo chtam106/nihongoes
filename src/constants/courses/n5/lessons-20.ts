@@ -185,11 +185,11 @@ export const n5Lesson20: Lesson = {
       meaning: { en: 'which way, which one (informal)', vi: 'phía nào, cái nào (thân mật)' }
     },
     {
-      kana: 'あのあいだ',
+      kana: 'このあいだ',
       partOfSpeech: 'noun',
-      kanji: 'あの間',
-      romaji: 'ano aida',
-      meaning: { en: 'the other day', vi: 'hôm kia, hôm nọ' },
+      kanji: 'この間',
+      romaji: 'kono aida',
+      meaning: { en: 'the other day', vi: 'hôm nọ, hôm trước' },
       ruby: [{ base: '間', reading: 'あいだ' }]
     },
     {

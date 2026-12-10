@@ -257,7 +257,7 @@ export const n4Lesson35: Lesson = {
       partOfSpeech: 'noun',
       kanji: '葉',
       romaji: 'ha',
-      meaning: { en: 'leaf', vi: 'lá' },
+      meaning: { en: 'leaf', vi: 'lá cây' },
       ruby: [{ base: '葉', reading: 'は' }]
     },
     {

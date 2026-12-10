@@ -302,7 +302,7 @@ export const n4Lesson26: Lesson = {
       partOfSpeech: 'noun',
       kanji: '置き場',
       romaji: 'okiba',
-      meaning: { en: 'place to put things', vi: 'nơi để' },
+      meaning: { en: 'place to put things', vi: 'nơi để đồ' },
       ruby: [
         { base: '置', reading: 'お' },
         { base: '場', reading: 'ば' }
@@ -336,7 +336,7 @@ export const n4Lesson26: Lesson = {
       kana: 'ガス',
       partOfSpeech: 'noun',
       romaji: 'gasu',
-      meaning: { en: 'gas', vi: 'ga' }
+      meaning: { en: 'gas', vi: 'khí ga' }
     },
     {
       kana: '～がいしゃ',

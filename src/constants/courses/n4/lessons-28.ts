@@ -229,7 +229,7 @@ export const n4Lesson28: Lesson = {
       kana: 'ボーナス',
       partOfSpeech: 'noun',
       romaji: 'bōnasu',
-      meaning: { en: 'bonus', vi: 'thưởng' }
+      meaning: { en: 'bonus', vi: 'tiền thưởng' }
     },
     {
       kana: 'ゲーム',
@@ -242,7 +242,7 @@ export const n4Lesson28: Lesson = {
       partOfSpeech: 'noun',
       kanji: '番組',
       romaji: 'bangumi',
-      meaning: { en: 'TV/radio program', vi: 'chương trình' },
+      meaning: { en: 'TV/radio program', vi: 'chương trình truyền hình, phát thanh' },
       ruby: [
         { base: '番', reading: 'ばん' },
         { base: '組', reading: 'ぐみ' }

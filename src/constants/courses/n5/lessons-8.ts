@@ -1568,13 +1568,13 @@ export const n5Lesson8: Lesson = {
           kana: 'ピンク',
           partOfSpeech: 'noun',
           romaji: 'pinku',
-          meaning: { en: 'pink', vi: 'hồng' }
+          meaning: { en: 'pink (color)', vi: 'màu hồng' }
         },
         {
           kana: 'オレンジ',
           partOfSpeech: 'noun',
           romaji: 'orenji',
-          meaning: { en: 'orange', vi: 'da cam' }
+          meaning: { en: 'orange (color)', vi: 'màu da cam' }
         },
         {
           kana: 'みどり',

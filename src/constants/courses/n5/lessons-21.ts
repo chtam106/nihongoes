@@ -200,7 +200,7 @@ export const n5Lesson21: Lesson = {
       meaningPartOfSpeech: { vi: 'verb' },
       kanji: '放送',
       romaji: 'hōsō',
-      meaning: { en: 'broadcast', vi: 'phát, phát thanh' },
+      meaning: { en: 'broadcast', vi: 'phát sóng, phát thanh' },
       ruby: [
         { base: '放', reading: 'ほう' },
         { base: '送', reading: 'そう' }

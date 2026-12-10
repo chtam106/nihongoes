@@ -152,7 +152,7 @@ export const n5Lesson11: Lesson = {
       partOfSpeech: 'suffix',
       kanji: '～人',
       romaji: '~nin',
-      meaning: { en: 'counter for people', vi: 'counters người' },
+      meaning: { en: 'counter for people', vi: 'đơn vị đếm người' },
       ruby: [{ base: '人', reading: 'にん' }]
     },
     {
@@ -160,7 +160,7 @@ export const n5Lesson11: Lesson = {
       partOfSpeech: 'suffix',
       kanji: '～台',
       romaji: '~dai',
-      meaning: { en: 'counter for machines, vehicles', vi: 'counter máy móc, xe cộ' },
+      meaning: { en: 'counter for machines, vehicles', vi: 'đơn vị đếm máy móc, xe cộ' },
       ruby: [{ base: '台', reading: 'だい' }]
     },
     {
@@ -168,7 +168,7 @@ export const n5Lesson11: Lesson = {
       partOfSpeech: 'suffix',
       kanji: '～枚',
       romaji: '~mai',
-      meaning: { en: 'counter for flat objects', vi: 'counter vật mỏng (giấy, tem...)' },
+      meaning: { en: 'counter for flat objects', vi: 'đơn vị đếm vật mỏng (giấy, tem)' },
       ruby: [{ base: '枚', reading: 'まい' }]
     },
     {
@@ -176,7 +176,7 @@ export const n5Lesson11: Lesson = {
       partOfSpeech: 'suffix',
       kanji: '～回',
       romaji: '~kai',
-      meaning: { en: 'counter for times, occurrences', vi: 'counter lần' },
+      meaning: { en: 'counter for times, occurrences', vi: 'đơn vị đếm số lần' },
       ruby: [{ base: '回', reading: 'かい' }]
     },
     {
@@ -357,7 +357,7 @@ export const n5Lesson11: Lesson = {
       partOfSpeech: 'suffix',
       kanji: '～時間',
       romaji: '~jikan',
-      meaning: { en: 'counter for hours (duration)', vi: 'counter tiếng' },
+      meaning: { en: 'counter for hours (duration)', vi: 'đơn vị đếm số giờ' },
       ruby: [
         { base: '時', reading: 'じ' },
         { base: '間', reading: 'かん' }
@@ -368,7 +368,7 @@ export const n5Lesson11: Lesson = {
       partOfSpeech: 'suffix',
       kanji: '～週間',
       romaji: '~shūkan',
-      meaning: { en: 'counter for weeks', vi: 'counter tuần' },
+      meaning: { en: 'counter for weeks', vi: 'đơn vị đếm số tuần' },
       ruby: [
         { base: '週', reading: 'しゅう' },
         { base: '間', reading: 'かん' }
@@ -379,7 +379,7 @@ export const n5Lesson11: Lesson = {
       partOfSpeech: 'suffix',
       kanji: '～か月',
       romaji: '~kagetsu',
-      meaning: { en: 'counter for months', vi: 'counter tháng' },
+      meaning: { en: 'counter for months', vi: 'đơn vị đếm số tháng' },
       ruby: [{ base: '月', reading: 'げつ' }]
     },
     {
@@ -387,7 +387,7 @@ export const n5Lesson11: Lesson = {
       partOfSpeech: 'suffix',
       kanji: '～年',
       romaji: '~nen',
-      meaning: { en: 'counter for years', vi: 'counter năm' },
+      meaning: { en: 'counter for years', vi: 'đơn vị đếm số năm' },
       ruby: [{ base: '年', reading: 'ねん' }]
     },
     {
@@ -728,7 +728,7 @@ export const n5Lesson11: Lesson = {
       title: { en: 'Japanese counters', vi: 'Cách đếm tiếng Nhật' },
       explanation: {
         en: 'Use native counters ひとつ through とお for 1-10 general items. For people use ひとり/ふたり/〜にん; for machines 〜だい; flat things 〜まい; times 〜かい. Put number + counter after the noun phrase.',
-        vi: 'Dùng ひとつ～とお đếm 1-10 đồ vật. Người: ひとり/ふたり/〜にん; máy xe: 〜だい; vật mỏng: 〜まい; lần: 〜かい. Đặt số + counter sau cụm danh từ.'
+        vi: 'Dùng ひとつ～とお đếm 1-10 đồ vật. Người: ひとり/ふたり/〜にん; máy xe: 〜だい; vật mỏng: 〜まい; lần: 〜かい. Đặt số + đơn vị đếm sau cụm danh từ.'
       },
       examples: [
         {
@@ -784,7 +784,7 @@ export const n5Lesson11: Lesson = {
       title: { en: 'Asking how many', vi: 'Hỏi số lượng' },
       explanation: {
         en: 'Ask about general items with いくつ. With a specific counter, use なん + counter (e.g. 何人, 何枚, 何時間).',
-        vi: 'Hỏi đồ vật chung với いくつ. Với counter cụ thể dùng なん + counter (vd. 何人, 何枚, 何時間).'
+        vi: 'Hỏi đồ vật chung với いくつ. Với đơn vị đếm cụ thể dùng なん + đơn vị đếm (vd. 何人, 何枚, 何時間).'
       },
       explanationRuby: [
         { base: '何', reading: 'なん' },

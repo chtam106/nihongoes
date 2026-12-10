@@ -358,7 +358,7 @@ export const n4Lesson44: Lesson = {
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { vi: 'verb' },
       romaji: 'shōto',
-      meaning: { en: 'short (hair)', vi: 'cắt ngắn' }
+      meaning: { en: 'short (hair)', vi: 'ngắn (tóc)' }
     },
     {
       kana: '～ みたい に して ください。',
