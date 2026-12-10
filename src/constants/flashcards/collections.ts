@@ -15,8 +15,9 @@ export const SCRIPT_REVIEW_FRONT_KEY = storageKey('SCRIPT_REVIEW_FRONT');
 /** Whether a flashcard reads the word aloud when it flips to the reading face (on by default). */
 export const FLASHCARD_AUTO_SPEAK_KEY = storageKey('FLASHCARD_AUTO_SPEAK');
 
+/** Reading aloud on flip is off until the learner turns it on. */
 export function sanitizeAutoSpeak(value: unknown): boolean {
-  return value !== false;
+  return value === true;
 }
 
 export type CollectionFront = 'ja' | 'meaning';

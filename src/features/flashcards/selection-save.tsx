@@ -434,7 +434,9 @@ export function SelectionSave() {
               }}
               sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
             >
-              {t('course.vocabIndexFlashcardsSwapSides')}
+              {menu.swapSides.face === 'ja'
+                ? t('flashcards.frontJapanese')
+                : t('flashcards.frontMeaning')}
               {menu.swapSides.on && (
                 <CheckOutlined
                   aria-hidden

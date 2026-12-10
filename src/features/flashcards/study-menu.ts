@@ -1,5 +1,6 @@
 import { clipPhrase, type FlashcardCardType } from '@/constants/flashcards/collections.ts';
 import type { Locale } from '@/types/i18n.ts';
+import type { FlashcardFront } from '@/types/course.ts';
 
 /** Above the Google Translate selection bubble, which uses the maximum z-index. */
 export const STUDY_LAYER_Z_INDEX = 2147483647;
@@ -21,7 +22,7 @@ export type StudyMenuRequest = {
   /** Custom collection the card is being studied in, so the menu can remove it. */
   collectionId?: string;
   /** Offered by the flashcard's ⋯ button: which face is on the front, and how to flip that. */
-  swapSides?: { on: boolean; toggle: () => void };
+  swapSides?: { on: boolean; face: FlashcardFront; toggle: () => void };
   /** Offered by the flashcard's ⋯ button: read the word aloud when the card flips. */
   autoSpeak?: { on: boolean; toggle: () => void };
 };

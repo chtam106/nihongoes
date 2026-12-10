@@ -132,6 +132,8 @@ export const flashcards = {
   shortcutFlip: 'Flip the card',
   shortcutNext: 'Next card',
   shortcutSpeak: 'Read aloud',
+  frontJapanese: 'Show the Japanese side first',
+  frontMeaning: 'Show the English side first',
   reviewNextTomorrow:
     '{count, plural, one {# card is due tomorrow.} other {# cards are due tomorrow.}}',
   reviewNextIn:
