@@ -17,6 +17,7 @@ import { openStudyMenu } from '@/features/flashcards/study-menu.ts';
 import { DeckProgress } from '@/components/deck-progress';
 import { FlashcardAsideSection, FlashcardStudyLayout } from '@/components/flashcard-study-layout';
 import { KeyboardShortcutList } from '@/components/keyboard-shortcut-list';
+import { CopyButton } from '@/components/copy-button';
 import { SpeakButton } from '@/components/speak-button';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -522,6 +523,7 @@ export function FlashcardStage({
           >
             <MoreHorizOutlined fontSize="inherit" />
           </IconButton>
+          <CopyButton text={item.kanji ?? item.kana} />
           <SpeakButton text={speech} />
         </Box>
       </Box>

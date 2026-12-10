@@ -38,6 +38,7 @@ import { notifyReviewRemoved } from '@/features/flashcards/review-toast.tsx';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import type { Locale } from '@/types/i18n.ts';
+import { copyToClipboard } from '@/utils/clipboard.ts';
 import { isMobileOs } from '@/utils/mobile-os.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 
@@ -47,19 +48,6 @@ function hasOpenDialog() {
 
     return !modal || !modal.classList.contains('MuiModal-hidden');
   });
-}
-
-/** Copies through a hidden textarea, for browsers without the Clipboard API. */
-function copyWithCommand(text: string) {
-  const field = document.createElement('textarea');
-  field.value = text;
-  field.setAttribute('readonly', '');
-  field.style.position = 'fixed';
-  field.style.opacity = '0';
-  document.body.appendChild(field);
-  field.select();
-  document.execCommand('copy');
-  field.remove();
 }
 
 function isTypingTarget(target: EventTarget | null) {
@@ -354,25 +342,14 @@ export function SelectionSave() {
     });
   };
 
-  // The selected text, or on a card (whose text cannot be selected) its Japanese word.
-  const menuCopyText = menu?.copyText ?? (menu?.card ? menu.askText : undefined);
-
-  const copyMenuText = () => {
-    const text = menuCopyText;
+  const copySelection = () => {
+    const text = menu?.copyText;
 
     setMenu(null);
 
-    if (!text) {
-      return;
+    if (text) {
+      copyToClipboard(text);
     }
-
-    // The Clipboard API needs a secure context; fall back to the old copy command.
-    if (navigator.clipboard?.writeText) {
-      navigator.clipboard.writeText(text).catch(() => copyWithCommand(text));
-      return;
-    }
-
-    copyWithCommand(text);
   };
 
   /** Opens an outside tool for the menu text: a new tab on desktop, this tab on a phone. */
@@ -485,8 +462,8 @@ export function SelectionSave() {
               )}
             </MenuItem>
           )}
-          {menuCopyText && (
-            <MenuItem onClick={copyMenuText} sx={STUDY_MENU_ITEM_SX}>
+          {menu.copyText && (
+            <MenuItem onClick={copySelection} sx={STUDY_MENU_ITEM_SX}>
               {t('flashcards.contextCopy')}
             </MenuItem>
           )}
