@@ -186,7 +186,7 @@ export const n5Lesson6: Lesson = {
       partOfSpeech: 'noun',
       kanji: '水',
       romaji: 'mizu',
-      meaning: { en: 'water', vi: 'nước' },
+      meaning: { en: 'water', vi: 'nước (để uống, dùng)' },
       ruby: [{ base: '水', reading: 'みず' }]
     },
     {
@@ -1689,7 +1689,7 @@ export const n5Lesson6: Lesson = {
           partOfSpeech: 'noun',
           kanji: '豆',
           romaji: 'mame',
-          meaning: { en: 'beans', vi: 'đậu' },
+          meaning: { en: 'beans', vi: 'hạt đậu' },
           ruby: [{ base: '豆', reading: 'まめ' }]
         },
         {
@@ -1927,7 +1927,7 @@ export const n5Lesson6: Lesson = {
           kana: 'いか',
           partOfSpeech: 'noun',
           romaji: 'ika',
-          meaning: { en: 'squid', vi: 'mực' }
+          meaning: { en: 'squid', vi: 'con mực' }
         },
         {
           kana: 'たこ',

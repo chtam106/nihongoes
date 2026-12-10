@@ -1601,7 +1601,7 @@ export const n5Lesson18: Lesson = {
           partOfSpeech: 'verb',
           kanji: '登る',
           romaji: 'noboru',
-          meaning: { en: 'to climb', vi: 'leo' },
+          meaning: { en: 'to climb', vi: 'leo, trèo' },
           ruby: [{ base: '登', reading: 'のぼ' }]
         },
         {
@@ -1652,13 +1652,13 @@ export const n5Lesson18: Lesson = {
           kana: 'はう',
           partOfSpeech: 'verb',
           romaji: 'hau',
-          meaning: { en: 'to crawl', vi: 'bò' }
+          meaning: { en: 'to crawl', vi: 'bò, trườn' }
         },
         {
           kana: 'ける',
           partOfSpeech: 'verb',
           romaji: 'keru',
-          meaning: { en: 'to kick', vi: 'đá' }
+          meaning: { en: 'to kick', vi: 'đá (bằng chân)' }
         },
         {
           kana: 'ふる',

@@ -1644,7 +1644,7 @@ export const n5Lesson17: Lesson = {
           meaningPartOfSpeech: { vi: 'verb' },
           kanji: '咳',
           romaji: 'seki',
-          meaning: { en: 'cough', vi: 'ho' },
+          meaning: { en: 'cough', vi: 'cơn ho' },
           ruby: [{ base: '咳', reading: 'せき' }]
         },
         {
@@ -1664,7 +1664,7 @@ export const n5Lesson17: Lesson = {
           partOfSpeech: 'noun',
           kanji: '風邪',
           romaji: 'kaze',
-          meaning: { en: 'cold (illness)', vi: 'cảm' },
+          meaning: { en: 'cold (illness)', vi: 'bệnh cảm' },
           ruby: [
             { base: '風', reading: 'か' },
             { base: '邪', reading: 'ぜ' }

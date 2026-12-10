@@ -144,7 +144,7 @@ export const n4Lesson31: Lesson = {
       partOfSpeech: 'noun',
       kanji: '式',
       romaji: 'shiki',
-      meaning: { en: 'ceremony', vi: 'lễ' },
+      meaning: { en: 'ceremony', vi: 'lễ, nghi lễ' },
       ruby: [{ base: '式', reading: 'しき' }]
     },
     {

@@ -235,7 +235,7 @@ export const n5Lesson23: Lesson = {
       partOfSpeech: 'noun',
       kanji: '橋',
       romaji: 'hashi',
-      meaning: { en: 'bridge', vi: 'cầu' },
+      meaning: { en: 'bridge', vi: 'cây cầu' },
       ruby: [{ base: '橋', reading: 'はし' }]
     },
     {
