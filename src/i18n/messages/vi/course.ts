@@ -49,7 +49,6 @@ export const course = {
   vocabIndexFlashcardsDone: 'Đã hết {count} từ.',
   vocabIndexFlashcardsHint: 'Bấm vào card để lật mặt.',
   vocabIndexFlashcardsNext: 'Card tiếp theo',
-  vocabIndexFlashcardsSwapSides: 'Đảo mặt card',
   sentences: 'Viết câu',
   sentenceWritingHeading: 'Viết câu',
   sentenceWritingPlaceholder: 'Viết bằng tiếng Nhật',

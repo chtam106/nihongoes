@@ -50,7 +50,6 @@ export const course = {
   vocabIndexFlashcardsDone: 'You finished all {count} words.',
   vocabIndexFlashcardsHint: 'Tap the card to flip it.',
   vocabIndexFlashcardsNext: 'Next card',
-  vocabIndexFlashcardsSwapSides: 'Swap sides',
   sentences: 'Sentence writing',
   sentenceWritingHeading: 'Sentence writing',
   sentenceWritingPlaceholder: 'Write in Japanese',

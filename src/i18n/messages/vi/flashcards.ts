@@ -128,6 +128,8 @@ export const flashcards = {
   shortcutFlip: 'Lật card',
   shortcutNext: 'Card tiếp theo',
   shortcutSpeak: 'Đọc to',
+  frontJapanese: 'Hiện mặt tiếng Nhật trước',
+  frontMeaning: 'Hiện mặt tiếng Việt trước',
   reviewNextTomorrow: 'Ngày mai có {count} card cần ôn.',
   reviewNextIn: 'Lần ôn tới: sau {days} ngày ({count} card).',
   reviewAddAll: 'Thêm tất cả vào danh sách ôn tập',
