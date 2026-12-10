@@ -357,7 +357,7 @@ describe('reviewEarly', () => {
 
 describe('packPools', () => {
   const T = 1000;
-  const card = (due: number, last = due - 1) => ({
+  const card = (due: number, last = due - 1): ReviewCard => ({
     due,
     interval: 0,
     ease: 2.5,
