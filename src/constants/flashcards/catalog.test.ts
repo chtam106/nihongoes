@@ -39,4 +39,23 @@ describe('grammar flashcards', () => {
 
     expect(missing).toEqual([]);
   });
+
+  // The meaning face cannot tell 会った from 会いました, so a plain-form card says it is casual.
+  it('marks every plain-form card sentence as casual in both meanings', () => {
+    const polite =
+      /(ます|ました|ません|ませんでした|ましょう|です|でした|ください|でしょう|なさい)(か|ね|よ|よね)?[。？！]*$/;
+    const unmarked = getAllCourseLessons().flatMap(({ lesson }) =>
+      lesson.grammar
+        .map((point) => point.flashcardSentence)
+        .filter((sentence) => sentence && !polite.test(sentence.jp.trim()))
+        .filter(
+          (sentence) =>
+            !sentence!.meaning.vi.endsWith('(nói thân mật)') ||
+            !sentence!.meaning.en.endsWith('(casual)')
+        )
+        .map((sentence) => `L${lesson.number} ${sentence!.jp}`)
+    );
+
+    expect(unmarked).toEqual([]);
+  });
 });

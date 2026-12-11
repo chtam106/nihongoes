@@ -828,7 +828,10 @@ export const n5Lesson5: Lesson = {
       flashcardSentence: {
         jp: 'あした 大阪へ 行きます。',
         romaji: 'Ashita Ōsaka e ikimasu.',
-        meaning: { en: "I'm going to Osaka tomorrow.", vi: 'Ngày mai tôi đi đến Osaka.' },
+        meaning: {
+          en: "I'm going to Osaka tomorrow. (stress the direction)",
+          vi: 'Ngày mai tôi đi đến Osaka. (nhấn vào hướng đi)'
+        },
         ruby: [
           { base: '大', reading: 'おお' },
           { base: '阪', reading: 'さか' },
@@ -912,7 +915,10 @@ export const n5Lesson5: Lesson = {
       flashcardSentence: {
         jp: '日曜日は どこへも 行きませんでした。',
         romaji: 'Nichiyōbi wa doko e mo ikimasen deshita.',
-        meaning: { en: "I didn't go anywhere on Sunday.", vi: 'Chủ nhật tôi không đi đâu cả.' },
+        meaning: {
+          en: "I didn't go anywhere on Sunday. (stress the direction)",
+          vi: 'Chủ nhật tôi không đi đâu cả. (nhấn vào hướng đi)'
+        },
         ruby: [
           { base: '日', reading: 'にち' },
           { base: '曜', reading: 'よう' },

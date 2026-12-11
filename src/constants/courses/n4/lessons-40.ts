@@ -742,8 +742,8 @@ export const n4Lesson40: Lesson = {
         jp: 'あした 晴れるかな。',
         romaji: 'Ashita hareru kana.',
         meaning: {
-          en: "I wonder if it'll be sunny tomorrow.",
-          vi: 'Không biết ngày mai trời có nắng không nhỉ.'
+          en: "I wonder if it'll be sunny tomorrow. (casual)",
+          vi: 'Không biết ngày mai trời có nắng không nhỉ. (nói thân mật)'
         },
         ruby: [{ base: '晴', reading: 'は' }]
       },

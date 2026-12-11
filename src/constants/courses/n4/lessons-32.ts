@@ -699,7 +699,10 @@ export const n4Lesson32: Lesson = {
       flashcardSentence: {
         jp: 'あしたは 晴れるでしょう。',
         romaji: 'Ashita wa hareru deshō.',
-        meaning: { en: 'It will probably be sunny tomorrow.', vi: 'Ngày mai có lẽ trời sẽ nắng.' },
+        meaning: {
+          en: 'It will probably be sunny tomorrow. (fairly sure, like a forecast)',
+          vi: 'Ngày mai có lẽ trời sẽ nắng. (khá chắc chắn, như dự báo thời tiết)'
+        },
         ruby: [{ base: '晴', reading: 'は' }]
       },
       highlights: ['でしょう'],
@@ -744,7 +747,10 @@ export const n4Lesson32: Lesson = {
       flashcardSentence: {
         jp: '午後は 雨が 降るかも しれません。',
         romaji: 'Gogo wa ame ga furu kamo shiremasen.',
-        meaning: { en: 'It might rain in the afternoon.', vi: 'Buổi chiều có thể trời sẽ mưa.' },
+        meaning: {
+          en: 'It might rain in the afternoon. (just a possibility)',
+          vi: 'Buổi chiều có thể trời sẽ mưa. (chỉ là có khả năng, không chắc)'
+        },
         ruby: [
           { base: '午', reading: 'ご' },
           { base: '後', reading: 'ご' },

@@ -649,7 +649,10 @@ export const n4Lesson33: Lesson = {
       flashcardSentence: {
         jp: '危ない！走るな。',
         romaji: 'Abunai! Hashiru na.',
-        meaning: { en: "Watch out! Don't run!", vi: 'Nguy hiểm! Đừng chạy!' },
+        meaning: {
+          en: "Watch out! Don't run! (casual)",
+          vi: 'Nguy hiểm! Đừng chạy! (nói thân mật)'
+        },
         ruby: [
           { base: '危', reading: 'あぶ' },
           { base: '走', reading: 'はし' }
@@ -872,8 +875,8 @@ export const n4Lesson33: Lesson = {
         jp: '田中さんは あした 来られないと 言って いました。',
         romaji: 'Tanaka-san wa ashita korarenai to itte imashita.',
         meaning: {
-          en: "Mr. Tanaka said he can't come tomorrow.",
-          vi: 'Anh Tanaka nói ngày mai không đến được.'
+          en: "Mr. Tanaka said he can't come tomorrow. (passing on their message)",
+          vi: 'Anh Tanaka nói ngày mai không đến được. (nhắn lại lời người đó dặn)'
         },
         ruby: [
           { base: '田', reading: 'た' },

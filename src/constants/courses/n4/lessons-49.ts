@@ -462,7 +462,10 @@ export const n4Lesson49: Lesson = {
       flashcardSentence: {
         jp: '部長は もう 帰られました。',
         romaji: 'Buchō wa mō kaeraremashita.',
-        meaning: { en: 'The manager has already gone home.', vi: 'Trưởng phòng đã về rồi.' },
+        meaning: {
+          en: 'The manager has already gone home. (honorific)',
+          vi: 'Trưởng phòng đã về rồi. (kính ngữ)'
+        },
         ruby: [
           { base: '部', reading: 'ぶ' },
           { base: '長', reading: 'ちょう' },
@@ -522,7 +525,10 @@ export const n4Lesson49: Lesson = {
       flashcardSentence: {
         jp: '先生は 何時に お戻りに なりますか。',
         romaji: 'Sensei wa nanji ni omodori ni narimasu ka.',
-        meaning: { en: 'What time will the teacher be back?', vi: 'Mấy giờ thầy sẽ quay lại ạ?' },
+        meaning: {
+          en: 'What time will the teacher be back? (honorific, more formal)',
+          vi: 'Mấy giờ thầy sẽ quay lại ạ? (kính ngữ, trang trọng hơn)'
+        },
         ruby: [
           { base: '先', reading: 'せん' },
           { base: '生', reading: 'せい' },
@@ -563,8 +569,8 @@ export const n4Lesson49: Lesson = {
         jp: '社長は いま 会議室に いらっしゃいます。',
         romaji: 'Shachō wa ima kaigishitsu ni irasshaimasu.',
         meaning: {
-          en: 'The president is in the meeting room now.',
-          vi: 'Giám đốc hiện đang ở phòng họp.'
+          en: 'The president is in the meeting room now. (honorific)',
+          vi: 'Giám đốc hiện đang ở phòng họp. (kính ngữ)'
         },
         ruby: [
           { base: '社', reading: 'しゃ' },
@@ -633,7 +639,10 @@ export const n4Lesson49: Lesson = {
       flashcardSentence: {
         jp: 'どうぞ お座り ください。',
         romaji: 'Dōzo osuwari kudasai.',
-        meaning: { en: 'Please have a seat.', vi: 'Xin mời ngồi.' },
+        meaning: {
+          en: 'Please have a seat. (honorific)',
+          vi: 'Xin mời ngồi. (kính ngữ)'
+        },
         ruby: [{ base: '座', reading: 'すわ' }]
       },
       highlights: ['ください'],

@@ -897,7 +897,10 @@ export const n5Lesson8: Lesson = {
       flashcardSentence: {
         jp: '新しい 仕事は どうですか。',
         romaji: 'Atarashii shigoto wa dō desu ka.',
-        meaning: { en: 'How is your new job?', vi: 'Công việc mới thế nào?' },
+        meaning: {
+          en: 'How is your new job? (friendly, not very formal)',
+          vi: 'Công việc mới thế nào? (hỏi thân thiện, không quá trang trọng)'
+        },
         ruby: [
           { base: '新', reading: 'あたら' },
           { base: '仕', reading: 'し' },

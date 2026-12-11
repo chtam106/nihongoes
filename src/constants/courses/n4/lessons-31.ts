@@ -548,7 +548,10 @@ export const n4Lesson31: Lesson = {
       flashcardSentence: {
         jp: 'もう 遅いから、帰ろう。',
         romaji: 'Mō osoi kara, kaerō.',
-        meaning: { en: "It's late, so let's go home.", vi: 'Muộn rồi, mình về thôi.' },
+        meaning: {
+          en: "It's late, so let's go home. (casual)",
+          vi: 'Muộn rồi, mình về thôi. (nói thân mật)'
+        },
         ruby: [
           { base: '遅', reading: 'おそ' },
           { base: '帰', reading: 'かえ' }
@@ -644,8 +647,8 @@ export const n4Lesson31: Lesson = {
         jp: '今夜は お酒を 飲まない つもりです。',
         romaji: "Kon'ya wa osake o nomanai tsumori desu.",
         meaning: {
-          en: "I don't intend to drink tonight.",
-          vi: 'Tối nay tôi định không uống rượu.'
+          en: "I don't intend to drink tonight. (your own intention)",
+          vi: 'Tối nay tôi định không uống rượu. (ý định của bản thân)'
         },
         ruby: [
           { base: '今', reading: 'こん' },
@@ -698,8 +701,8 @@ export const n4Lesson31: Lesson = {
         jp: '来月 結婚する 予定です。',
         romaji: 'Raigetsu kekkon suru yotei desu.',
         meaning: {
-          en: "I'm planning to get married next month.",
-          vi: 'Tôi dự định kết hôn vào tháng sau.'
+          en: "I'm planning to get married next month. (something already scheduled)",
+          vi: 'Tôi dự định kết hôn vào tháng sau. (việc đã lên lịch)'
         },
         ruby: [
           { base: '来', reading: 'らい' },

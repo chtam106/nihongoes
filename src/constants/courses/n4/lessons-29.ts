@@ -649,7 +649,10 @@ export const n4Lesson29: Lesson = {
       flashcardSentence: {
         jp: 'ドアが 開いて います。',
         romaji: 'Doa ga aite imasu.',
-        meaning: { en: 'The door is open.', vi: 'Cửa đang mở.' },
+        meaning: {
+          en: 'The door is open. (describe the state, not who opened it)',
+          vi: 'Cửa đang mở. (tả trạng thái, không nói ai mở)'
+        },
         ruby: [{ base: '開', reading: 'あ' }]
       },
       highlights: ['て', 'い', 'ます'],
@@ -768,8 +771,8 @@ export const n4Lesson29: Lesson = {
         jp: '忘れ物を 取りに 事務所に 行きます。',
         romaji: 'Wasuremono o tori ni jimusho ni ikimasu.',
         meaning: {
-          en: "I'm going to the office to pick up something I left.",
-          vi: 'Tôi đến văn phòng để lấy đồ để quên.'
+          en: "I'm going to the office to pick up something I left. (stress the destination)",
+          vi: 'Tôi đến văn phòng để lấy đồ để quên. (nhấn vào nơi đến)'
         },
         ruby: [
           { base: '忘', reading: 'わす' },

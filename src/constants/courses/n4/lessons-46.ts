@@ -443,7 +443,10 @@ export const n4Lesson46: Lesson = {
       flashcardSentence: {
         jp: '今 ご飯を 食べて いる ところです。',
         romaji: 'Ima gohan o tabete iru tokoro desu.',
-        meaning: { en: "I'm in the middle of eating right now.", vi: 'Bây giờ tôi đang ăn cơm.' },
+        meaning: {
+          en: "I'm in the middle of eating right now. (stress being right in the middle of it)",
+          vi: 'Bây giờ tôi đang ăn cơm. (nhấn mạnh đang ngay giữa lúc làm)'
+        },
         ruby: [
           { base: '今', reading: 'いま' },
           { base: '飯', reading: 'はん' },
@@ -594,8 +597,8 @@ export const n4Lesson46: Lesson = {
         jp: '田中さんは もう 家に 着いた はずです。',
         romaji: 'Tanaka-san wa mō ie ni tsuita hazu desu.',
         meaning: {
-          en: 'Mr. Tanaka should be home by now.',
-          vi: 'Chắc chắn anh Tanaka đã về đến nhà rồi.'
+          en: 'Mr. Tanaka should be home by now. (sure, based on evidence)',
+          vi: 'Chắc chắn anh Tanaka đã về đến nhà rồi. (chắc chắn dựa trên căn cứ)'
         },
         ruby: [
           { base: '田', reading: 'た' },
