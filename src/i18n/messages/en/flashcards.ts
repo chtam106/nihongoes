@@ -149,7 +149,6 @@ export const flashcards = {
   reviewDoneTitle: 'Round complete',
   reviewImportAlongGrammar: 'The lesson grammar is added to the grammar review page too.',
   reviewImportAlongVocab: 'The lesson vocabulary is added to the vocabulary review page too.',
-  reviewedToday: '{count, plural, one {Reviewed # card today.} other {Reviewed # cards today.}}',
   reviewedTodayOf: 'Reviewed today: {count} / {total}',
   reviewedTodayLabel: 'Reviewed today',
   reviewBack: 'Back',
@@ -158,6 +157,6 @@ export const flashcards = {
   reviewPracticeTitle: 'Practice round',
   reviewPracticeBody: 'In this round, Got it or Not yet does not change the schedule.',
   reviewPracticeNote: 'Practice only: Got it or Not yet does not change the schedule.',
-  reviewTomorrowNow:
-    '{count, plural, one {Review the missed card for tomorrow now} other {Review the # missed cards for tomorrow now}}'
+  reviewPracticeToday:
+    '{count, plural, one {Practise the # card reviewed today again} other {Practise the # cards reviewed today again}}'
 };
