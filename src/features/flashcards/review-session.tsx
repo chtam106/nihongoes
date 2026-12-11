@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import ArrowBackOutlined from '@mui/icons-material/ArrowBackOutlined';
 import EventAvailableOutlined from '@mui/icons-material/EventAvailableOutlined';
 import TaskAltOutlined from '@mui/icons-material/TaskAltOutlined';
 import UndoOutlined from '@mui/icons-material/UndoOutlined';
@@ -21,6 +22,7 @@ import {
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { FLASHCARD_MAX_WIDTH } from '@/theme/flashcard.ts';
+import { HintText } from '@/components/hint-text';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { shuffle } from '@/utils/shuffle.ts';
@@ -52,8 +54,14 @@ type ReviewSessionProps = {
   readingOnMeaningFace?: boolean;
   /** Cards this session's page covers, for the "next review" line. Defaults to every card. */
   include?: (cardId: string) => boolean;
-  /** Set to offer, once nothing is left today, to review tomorrow's cards now. */
+  /** Set to offer, once nothing is left today, to review tomorrow's missed cards now. */
   onReviewTomorrow?: (cardIds: string[]) => void;
+  /** Set to offer a way back from the summary to the page as it opens (start card or nothing-due card). */
+  onBack?: () => void;
+  /** Set to offer, after a round with misses, to practise those cards again without grading them. */
+  onPracticeMissed?: (cardIds: string[]) => void;
+  /** Practice round: grading does not change the schedule, so the cards still come back tomorrow. */
+  practice?: boolean;
 };
 
 const includeEvery = () => true;
@@ -146,7 +154,10 @@ export function ReviewSession({
   defaultFront,
   readingOnMeaningFace,
   include = includeEvery,
-  onReviewTomorrow
+  onReviewTomorrow,
+  onPracticeMissed,
+  onBack,
+  practice = false
 }: ReviewSessionProps) {
   const { t } = useTranslation();
   const { store, grade, restore } = useFlashcardReviews();
@@ -162,7 +173,10 @@ export function ReviewSession({
     }
 
     const before = store.cards[card.id];
-    grade(card.id, action);
+
+    if (!practice) {
+      grade(card.id, action);
+    }
 
     setSession((previous) => ({
       index: previous.index + 1,
@@ -178,7 +192,10 @@ export function ReviewSession({
       return;
     }
 
-    restore(last.cardId, last.before);
+    if (!practice) {
+      restore(last.cardId, last.before);
+    }
+
     setSession((previous) => ({
       index: previous.index - 1,
       history: previous.history.slice(0, -1),
@@ -254,6 +271,11 @@ export function ReviewSession({
       </Typography>
     );
 
+    const missedIds = [
+      ...new Set(
+        session.history.filter((entry) => entry.action === 'again').map((entry) => entry.cardId)
+      )
+    ];
     const reviewTomorrowButton = onReviewTomorrow && tomorrowIds.length > 0 && (
       <Button
         variant="contained"
@@ -263,7 +285,15 @@ export function ReviewSession({
         {t('flashcards.reviewTomorrowNow', { count: tomorrowIds.length })}
       </Button>
     );
-
+    const practiceButton = onPracticeMissed && missedIds.length > 0 && (
+      <Button
+        variant="outlined"
+        onClick={() => onPracticeMissed(missedIds)}
+        sx={{ textTransform: 'none' }}
+      >
+        {t('flashcards.reviewPracticeMissed', { count: missedIds.length })}
+      </Button>
+    );
     if (reviewed === 0) {
       return (
         <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX]}>
@@ -289,8 +319,18 @@ export function ReviewSession({
           again={countOf(session.history, 'again')}
           sx={{ maxWidth: 360, my: 1 }}
         />
-        {nextLine}
-        {reviewTomorrowButton}
+        {/* The summary is about this round only: tomorrow is on the page it goes back to. */}
+        {practiceButton}
+        {practiceButton && <HintText>{t('flashcards.reviewPracticeNote')}</HintText>}
+        {onBack && (
+          <Button
+            startIcon={<ArrowBackOutlined />}
+            onClick={onBack}
+            sx={{ mt: 1, textTransform: 'none' }}
+          >
+            {t('flashcards.reviewBack')}
+          </Button>
+        )}
       </Paper>
     );
   }
@@ -326,6 +366,11 @@ export function ReviewSession({
     <FlashcardStudyLayout aside={aside}>
       {/* Gap, not margins: the hidden progress above the card leaves no space, so the card lines up with the side panel. */}
       <Stack spacing={2} useFlexGap sx={{ width: '100%', alignItems: 'center' }}>
+        {practice && (
+          <HintText sx={{ width: '100%', maxWidth: FLASHCARD_MAX_WIDTH }}>
+            {t('flashcards.reviewPracticeNote')}
+          </HintText>
+        )}
         {/* From lg the progress sits in the side panel. */}
         <Box sx={{ width: '100%', display: { xs: 'flex', lg: 'none' }, justifyContent: 'center' }}>
           <DeckProgress current={session.index + 1} total={queue.length} />
