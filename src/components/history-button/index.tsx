@@ -7,6 +7,8 @@ import { storageKey } from '@/constants/site.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { LinkRow } from '@/components/link-row';
 import { latestLessonPerKind, useCurrentLessons } from '@/features/course/current-lesson';
+import { useDueReviewCount } from '@/features/flashcards/use-due-review-count.ts';
+import { routes } from '@/constants/routes.ts';
 import { barePath, pageTitleFromPath } from './page-title.ts';
 
 const LAST_PAGE_KEY = storageKey('LAST_PAGE');
@@ -100,7 +102,8 @@ export function LastPageSaver() {
 /**
  * Home page row linking to the page that was open when the window last
  * closed, titled from its URL. Hidden until a page is saved, while that page
- * is open, when a Continue row already links to that same lesson page, and for
+ * is open, when a Continue row already links to that same lesson page, when
+ * the daily review row already links to the review hub, and for
  * the rest of the session once used.
  */
 export function RestoreSessionLink() {
@@ -109,12 +112,17 @@ export function RestoreSessionLink() {
   const lastPage = useSyncExternalStore(subscribe, readLastPage, () => null);
   const used = useSyncExternalStore(subscribeUsed, readHistoryUsed, () => false);
   const continueLessons = latestLessonPerKind(useCurrentLessons());
+  const dueReviews = useDueReviewCount();
   // A "Continue" row already links there; a practice page of that lesson still shows.
   const sameAsContinue =
     lastPage !== null &&
     continueLessons.some((entry) => barePath(entry.path) === barePath(lastPage));
 
-  if (!lastPage || lastPage === here || used || sameAsContinue) {
+  // The daily review row (shown while cards are due) already links to the review hub.
+  const sameAsReview =
+    lastPage !== null && dueReviews > 0 && barePath(lastPage) === barePath(routes.review);
+
+  if (!lastPage || lastPage === here || used || sameAsContinue || sameAsReview) {
     return null;
   }
 

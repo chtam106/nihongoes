@@ -150,6 +150,7 @@ export const flashcards = {
   reviewImportAlongGrammar: 'The lesson grammar is added to the grammar review page too.',
   reviewImportAlongVocab: 'The lesson vocabulary is added to the vocabulary review page too.',
   reviewedToday: '{count, plural, one {Reviewed # card today.} other {Reviewed # cards today.}}',
+  reviewedTodayOf: 'Reviewed today: {count} / {total}',
   reviewedTodayLabel: 'Reviewed today',
   reviewBack: 'Back',
   reviewPracticeMissed:

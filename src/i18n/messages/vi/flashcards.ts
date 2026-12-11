@@ -144,6 +144,7 @@ export const flashcards = {
   reviewImportAlongGrammar: 'Ngữ pháp của bài cũng được thêm vào trang Ôn ngữ pháp.',
   reviewImportAlongVocab: 'Từ vựng của bài cũng được thêm vào trang Ôn từ vựng.',
   reviewedToday: 'Hôm nay đã ôn {count} card.',
+  reviewedTodayOf: 'Đã ôn hôm nay: {count} / {total} card',
   reviewedTodayLabel: 'Đã ôn hôm nay',
   reviewBack: 'Quay lại',
   reviewPracticeMissed: 'Luyện lại {count} card chưa nhớ',
