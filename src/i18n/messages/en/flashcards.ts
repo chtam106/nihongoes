@@ -150,6 +150,8 @@ export const flashcards = {
   reviewBack: 'Back',
   reviewPracticeMissed:
     '{count, plural, one {Practise the missed card again} other {Practise the # missed cards again}}',
+  reviewPracticeTitle: 'Practice round',
+  reviewPracticeBody: 'In this round, Got it or Not yet does not change the schedule.',
   reviewPracticeNote: 'Practice only: Got it or Not yet does not change the schedule.',
   reviewTomorrowNow:
     '{count, plural, one {Review the missed card for tomorrow now} other {Review the # missed cards for tomorrow now}}'

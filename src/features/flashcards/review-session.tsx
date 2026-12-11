@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import ArrowBackOutlined from '@mui/icons-material/ArrowBackOutlined';
 import EventAvailableOutlined from '@mui/icons-material/EventAvailableOutlined';
+import ReplayOutlined from '@mui/icons-material/ReplayOutlined';
 import TaskAltOutlined from '@mui/icons-material/TaskAltOutlined';
 import UndoOutlined from '@mui/icons-material/UndoOutlined';
 import { Box, Button, Paper, Stack, Typography, type SxProps, type Theme } from '@mui/material';
@@ -23,7 +24,7 @@ import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { FLASHCARD_MAX_WIDTH } from '@/theme/flashcard.ts';
 import { HintText } from '@/components/hint-text';
-import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
+import { elevatedSurfaceSx, highlightIconSx, highlightSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { shuffle } from '@/utils/shuffle.ts';
 import type { FlashcardFront } from '@/types/course.ts';
@@ -369,10 +370,34 @@ export function ReviewSession({
     <FlashcardStudyLayout aside={aside}>
       {/* Gap, not margins: the hidden progress above the card leaves no space, so the card lines up with the side panel. */}
       <Stack spacing={2} useFlexGap sx={{ width: '100%', alignItems: 'center' }}>
+        {/* A practice round says so up front, as a sakura reminder row like the home page ones. */}
         {practice && (
-          <HintText sx={{ width: '100%', maxWidth: FLASHCARD_MAX_WIDTH }}>
-            {t('flashcards.reviewPracticeNote')}
-          </HintText>
+          <Box
+            role="note"
+            sx={[
+              highlightSurfaceSx,
+              {
+                width: '100%',
+                maxWidth: FLASHCARD_MAX_WIDTH,
+                px: 2,
+                py: 1,
+                display: 'flex',
+                alignItems: 'center',
+                gap: 1.5,
+                '&:hover': {}
+              }
+            ]}
+          >
+            <Box aria-hidden sx={highlightIconSx}>
+              <ReplayOutlined />
+            </Box>
+            <Box sx={{ minWidth: 0 }}>
+              <Typography variant="body1" sx={{ fontWeight: 600, color: 'primary.main' }}>
+                {t('flashcards.reviewPracticeTitle')}
+              </Typography>
+              <Typography variant="body1">{t('flashcards.reviewPracticeBody')}</Typography>
+            </Box>
+          </Box>
         )}
         {/* From lg the progress sits in the side panel. */}
         <Box sx={{ width: '100%', display: { xs: 'flex', lg: 'none' }, justifyContent: 'center' }}>
