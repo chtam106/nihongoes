@@ -43,15 +43,15 @@ export default function ReviewHub() {
     started.add(reviewKindOf(id));
   }
 
-  // Cards graded today, all pages: once there are some, the bar below the title shows them.
+  // Cards graded today: once there are some, a section shows them per review page.
   const total = REVIEW_KINDS.reduce((sum, kind) => sum + due[kind], 0);
   const reviewedIds = reviewedCardIdsOn(store, dayNumber());
-  const reviewed = reviewedIds.length;
   const reviewedOf = Object.fromEntries(REVIEW_KINDS.map((kind) => [kind, 0])) as DueCounts;
 
   for (const id of reviewedIds) {
     reviewedOf[reviewKindOf(id)] += 1;
   }
+  const todayKinds = REVIEW_KINDS.filter((kind) => reviewedOf[kind] + due[kind] > 0);
   const dueKinds = REVIEW_KINDS.filter((kind) => due[kind] > 0);
   const laterKinds = REVIEW_KINDS.filter((kind) => due[kind] === 0);
   const groups = [
@@ -83,22 +83,37 @@ export default function ReviewHub() {
       <Stack spacing={4}>
         <Stack spacing={1}>
           <Heading component="h1">{t('flashcards.reviewTitle')}</Heading>
-          {reviewed === 0 && (
+          {todayKinds.length === 0 && (
             <Typography variant="body1" color="text.secondary">
               {t('flashcards.reviewDueToday', { count: total })}
             </Typography>
           )}
-          {/* Today so far: cards graded out of every card of today, as on a review page. */}
-          {reviewed > 0 && (
-            <Box sx={{ pt: 1, maxWidth: 360 }}>
-              <DeckProgress
-                label={t('flashcards.reviewedTodayLabel')}
-                current={reviewed}
-                total={reviewed + total}
-              />
-            </Box>
-          )}
         </Stack>
+        {/* Today so far, one bar per review page with cards today (0 / N before any grade). */}
+        {todayKinds.length > 0 && (
+          <Stack component="section" spacing={1.5}>
+            <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
+              {t('flashcards.reviewedTodayLabel')}
+            </Typography>
+            <Box
+              sx={{
+                display: 'grid',
+                gridTemplateColumns: { xs: 'minmax(0, 1fr)', md: 'repeat(2, minmax(0, 1fr))' },
+                columnGap: 4,
+                rowGap: 2
+              }}
+            >
+              {todayKinds.map((kind) => (
+                <DeckProgress
+                  key={kind}
+                  label={t(REVIEW_KIND_TITLE_KEYS[kind])}
+                  current={reviewedOf[kind]}
+                  total={reviewedOf[kind] + due[kind]}
+                />
+              ))}
+            </Box>
+          </Stack>
+        )}
         {/* Two groups, due today then not due yet, each in menu order; an empty group is left out. */}
         {groups.map((group) => (
           <Stack key={group.key} component="section" spacing={1.5}>
