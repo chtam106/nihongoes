@@ -725,7 +725,10 @@ export const n5Lesson7: Lesson = {
       flashcardSentence: {
         jp: '私は 父に 時計を もらいました。',
         romaji: 'Watashi wa chichi ni tokei o moraimashita.',
-        meaning: { en: 'I got a watch from my father.', vi: 'Tôi đã nhận được đồng hồ từ bố.' },
+        meaning: {
+          en: 'I got a watch from my father.',
+          vi: 'Tôi đã nhận được đồng hồ từ bố.'
+        },
         ruby: [
           { base: '私', reading: 'わたし' },
           { base: '父', reading: 'ちち' },
@@ -874,7 +877,10 @@ export const n5Lesson7: Lesson = {
       flashcardSentence: {
         jp: 'コーヒーは いかがですか。',
         romaji: 'Kōhī wa ikaga desu ka.',
-        meaning: { en: 'Would you like some coffee?', vi: 'Bạn có muốn uống cà phê không?' }
+        meaning: {
+          en: 'Would you like some coffee? (polite offer)',
+          vi: 'Bạn có muốn uống cà phê không? (mời một cách lịch sự)'
+        }
       },
       highlights: ['は', 'を', 'です', 'か'],
       title: { en: 'Dropping particles in speech', vi: 'Lược trợ từ khi nói' },

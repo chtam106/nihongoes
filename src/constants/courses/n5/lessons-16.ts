@@ -938,8 +938,8 @@ export const n5Lesson16: Lesson = {
         jp: '宿題を してから、テレビを 見ます。',
         romaji: 'Shukudai o shite kara, terebi o mimasu.',
         meaning: {
-          en: 'I watch TV after doing my homework.',
-          vi: 'Làm bài tập xong tôi mới xem tivi.'
+          en: 'I watch TV after doing my homework. (stress the order: finish one, then the other)',
+          vi: 'Làm bài tập xong tôi mới xem tivi. (nhấn vào thứ tự: xong việc này mới làm việc kia)'
         },
         ruby: [
           { base: '宿', reading: 'しゅく' },

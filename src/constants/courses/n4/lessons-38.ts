@@ -632,7 +632,10 @@ export const n4Lesson38: Lesson = {
       flashcardSentence: {
         jp: '朝 早く 起きる のは 大変です。',
         romaji: 'Asa hayaku okiru no wa taihen desu.',
-        meaning: { en: 'Getting up early is hard.', vi: 'Dậy sớm thật là vất vả.' },
+        meaning: {
+          en: 'Getting up early is hard. (the common conversational way)',
+          vi: 'Dậy sớm thật là vất vả. (cách nói thông dụng khi trò chuyện)'
+        },
         ruby: [
           { base: '朝', reading: 'あさ' },
           { base: '早', reading: 'はや' },

@@ -179,7 +179,9 @@ function FlashcardFace({
     return headword;
   }
 
-  const meaning = (
+  // A grammar sentence may end in a note on its nuance, "(...)": it goes on its own quieter line.
+  const noteMatch = grammar ? /^(.*\S)\s+\(([^()]+)\)$/.exec(item.meaning[locale]) : null;
+  const sentence = (
     <Typography
       variant="h5"
       component="p"
@@ -197,8 +199,22 @@ function FlashcardFace({
           : { md: `calc(${theme.typography.h5.fontSize} * 1.2)` }
       })}
     >
-      {item.meaning[locale]}
+      {noteMatch ? noteMatch[1] : item.meaning[locale]}
     </Typography>
+  );
+  const meaning = noteMatch ? (
+    <Stack spacing={1} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
+      {sentence}
+      <Typography
+        variant="body1"
+        color="text.secondary"
+        sx={{ textAlign: 'center', fontSize: { xs: '1.125rem', md: '1.25rem' } }}
+      >
+        ({noteMatch[2]})
+      </Typography>
+    </Stack>
+  ) : (
+    sentence
   );
 
   // A radical variant names the radical it is a form of, above the meaning.

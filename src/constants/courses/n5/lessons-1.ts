@@ -808,7 +808,10 @@ export const n5Lesson1: Lesson = {
       flashcardSentence: {
         jp: 'あの 学生は だれですか。',
         romaji: 'Ano gakusei wa dare desu ka.',
-        meaning: { en: 'Who is that student?', vi: 'Sinh viên kia là ai?' },
+        meaning: {
+          en: 'Who is that student? (plain question, not the respectful word)',
+          vi: 'Sinh viên kia là ai? (hỏi bình thường, không phải cách hỏi kính trọng)'
+        },
         ruby: [
           { base: '学', reading: 'がく' },
           { base: '生', reading: 'せい' }
@@ -867,7 +870,10 @@ export const n5Lesson1: Lesson = {
       flashcardSentence: {
         jp: '田中さんは 何歳ですか。',
         romaji: 'Tanaka-san wa nansai desu ka.',
-        meaning: { en: 'How old is Mr. Tanaka?', vi: 'Anh Tanaka bao nhiêu tuổi?' },
+        meaning: {
+          en: 'How old is Mr. Tanaka? (direct question, not the respectful way)',
+          vi: 'Anh Tanaka bao nhiêu tuổi? (hỏi thẳng tuổi, không phải cách hỏi kính trọng)'
+        },
         ruby: [
           { base: '田', reading: 'た' },
           { base: '中', reading: 'なか' },

@@ -453,8 +453,8 @@ export const n4Lesson45: Lesson = {
         jp: '遅れる 場合は、連絡して ください。',
         romaji: 'Okureru baai wa, renraku shite kudasai.',
         meaning: {
-          en: "If you're going to be late, please let me know.",
-          vi: 'Nếu đến muộn thì hãy liên lạc với tôi.'
+          en: "If you're going to be late, please let me know. (formal, like a notice)",
+          vi: 'Nếu đến muộn thì hãy liên lạc với tôi. (nói trang trọng, như trong thông báo)'
         },
         ruby: [
           { base: '遅', reading: 'おく' },

@@ -612,7 +612,10 @@ export const n4Lesson47: Lesson = {
       flashcardSentence: {
         jp: '外は 雨が 降って いる ようです。',
         romaji: 'Soto wa ame ga futte iru yō desu.',
-        meaning: { en: 'It seems to be raining outside.', vi: 'Hình như bên ngoài đang mưa.' },
+        meaning: {
+          en: 'It seems to be raining outside. (a guess from what you see or hear)',
+          vi: 'Hình như bên ngoài đang mưa. (phán đoán dựa trên những gì thấy, nghe)'
+        },
         ruby: [
           { base: '外', reading: 'そと' },
           { base: '雨', reading: 'あめ' },

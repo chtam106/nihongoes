@@ -322,7 +322,10 @@ export const n5Lesson24: Lesson = {
       flashcardSentence: {
         jp: '友達が 私に 本を くれました。',
         romaji: 'Tomodachi ga watashi ni hon o kuremashita.',
-        meaning: { en: 'My friend gave me a book.', vi: 'Bạn tôi đã cho tôi một cuốn sách.' },
+        meaning: {
+          en: 'My friend gave me a book. (the friend is the subject, I am the receiver)',
+          vi: 'Bạn tôi đã cho tôi một cuốn sách. (bạn là chủ ngữ, tôi là người nhận)'
+        },
         ruby: [
           { base: '友', reading: 'とも' },
           { base: '達', reading: 'だち' },
@@ -382,8 +385,8 @@ export const n5Lesson24: Lesson = {
         jp: '私は 妹に 本を 読んで あげました。',
         romaji: 'Watashi wa imōto ni hon o yonde agemashita.',
         meaning: {
-          en: 'I read a book to my little sister.',
-          vi: 'Tôi đã đọc sách cho em gái nghe.'
+          en: 'I read a book to my little sister. (doing a favor for someone)',
+          vi: 'Tôi đã đọc sách cho em gái nghe. (làm việc tốt cho người khác)'
         },
         ruby: [
           { base: '私', reading: 'わたし' },
@@ -446,7 +449,10 @@ export const n5Lesson24: Lesson = {
       flashcardSentence: {
         jp: '私は 友達に 引っ越しを 手伝って もらいました。',
         romaji: 'Watashi wa tomodachi ni hikkoshi o tetsudatte moraimashita.',
-        meaning: { en: 'My friend helped me move house.', vi: 'Tôi đã được bạn giúp chuyển nhà.' },
+        meaning: {
+          en: 'My friend helped me move house. (I am the subject and receive the help)',
+          vi: 'Tôi đã được bạn giúp chuyển nhà. (tôi là chủ ngữ, tôi nhận được sự giúp đỡ)'
+        },
         ruby: [
           { base: '私', reading: 'わたし' },
           { base: '友', reading: 'とも' },
@@ -513,7 +519,10 @@ export const n5Lesson24: Lesson = {
       flashcardSentence: {
         jp: '母が 駅まで 送って くれました。',
         romaji: 'Haha ga eki made okutte kuremashita.',
-        meaning: { en: 'My mother took me to the station.', vi: 'Mẹ đã đưa tôi ra ga.' },
+        meaning: {
+          en: 'My mother took me to the station. (said with gratitude, mother did it for me)',
+          vi: 'Mẹ đã đưa tôi ra ga. (nói với lòng biết ơn, mẹ làm giúp tôi)'
+        },
         ruby: [
           { base: '母', reading: 'はは' },
           { base: '駅', reading: 'えき' },

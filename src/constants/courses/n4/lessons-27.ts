@@ -552,7 +552,10 @@ export const n4Lesson27: Lesson = {
       flashcardSentence: {
         jp: '田中さんは 漢字が 書けます。',
         romaji: 'Tanaka-san wa kanji ga kakemasu.',
-        meaning: { en: 'Mr. Tanaka can write kanji.', vi: 'Anh Tanaka viết được chữ kanji.' },
+        meaning: {
+          en: 'Mr. Tanaka can write kanji. (say it with a single verb)',
+          vi: 'Anh Tanaka viết được chữ kanji. (nói gọn bằng một động từ)'
+        },
         ruby: [
           { base: '田', reading: 'た' },
           { base: '中', reading: 'なか' },
@@ -802,7 +805,10 @@ export const n4Lesson27: Lesson = {
       flashcardSentence: {
         jp: '財布に 100円しか ありません。',
         romaji: 'Saifu ni hyakuen shika arimasen.',
-        meaning: { en: 'I only have 100 yen in my wallet.', vi: 'Trong ví tôi chỉ có 100 yên.' },
+        meaning: {
+          en: 'I only have 100 yen in my wallet. (stress how little, negative sentence)',
+          vi: 'Trong ví tôi chỉ có 100 yên. (nhấn mạnh là ít, câu phủ định)'
+        },
         ruby: [
           { base: '財', reading: 'さい' },
           { base: '布', reading: 'ふ' },

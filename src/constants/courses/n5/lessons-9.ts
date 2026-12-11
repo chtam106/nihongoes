@@ -897,8 +897,8 @@ export const n5Lesson9: Lesson = {
         jp: '用事が ありますから、早く 帰ります。',
         romaji: 'Yōji ga arimasu kara, hayaku kaerimasu.',
         meaning: {
-          en: "I have something to do, so I'll go home early.",
-          vi: 'Tôi có việc nên sẽ về sớm.'
+          en: "I have something to do, so I'll go home early. (direct, personal reason)",
+          vi: 'Tôi có việc nên sẽ về sớm. (nêu lý do trực tiếp, chủ quan)'
         },
         ruby: [
           { base: '用', reading: 'よう' },
@@ -966,7 +966,10 @@ export const n5Lesson9: Lesson = {
       flashcardSentence: {
         jp: 'どうして きのう 来ませんでしたか。',
         romaji: 'Dōshite kinō kimasen deshita ka.',
-        meaning: { en: "Why didn't you come yesterday?", vi: 'Sao hôm qua bạn không đến?' },
+        meaning: {
+          en: "Why didn't you come yesterday? (the most common way to ask why)",
+          vi: 'Sao hôm qua bạn không đến? (cách hỏi lý do thông dụng nhất)'
+        },
         ruby: [{ base: '来', reading: 'き' }]
       },
       highlights: ['どうして', 'から'],

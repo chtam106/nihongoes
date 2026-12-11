@@ -597,7 +597,10 @@ export const n5Lesson17: Lesson = {
       flashcardSentence: {
         jp: 'きょうは お酒を 飲まない。',
         romaji: 'Kyō wa osake o nomanai.',
-        meaning: { en: "I'm not drinking today.", vi: 'Hôm nay tôi không uống rượu.' },
+        meaning: {
+          en: "I'm not drinking today. (casual)",
+          vi: 'Hôm nay tôi không uống rượu. (nói thân mật)'
+        },
         ruby: [
           { base: '酒', reading: 'さけ' },
           { base: '飲', reading: 'の' }
@@ -720,7 +723,10 @@ export const n5Lesson17: Lesson = {
       flashcardSentence: {
         jp: '毎日 薬を 飲まなければ なりません。',
         romaji: 'Mainichi kusuri o nomanakereba narimasen.',
-        meaning: { en: 'I have to take medicine every day.', vi: 'Tôi phải uống thuốc mỗi ngày.' },
+        meaning: {
+          en: 'I have to take medicine every day. (obligation, formal)',
+          vi: 'Tôi phải uống thuốc mỗi ngày. (nghĩa vụ, nói trang trọng)'
+        },
         ruby: [
           { base: '毎', reading: 'まい' },
           { base: '日', reading: 'にち' },
@@ -949,7 +955,10 @@ export const n5Lesson17: Lesson = {
       flashcardSentence: {
         jp: '6時までに 帰らなければ なりません。',
         romaji: 'Rokuji made ni kaeranakereba narimasen.',
-        meaning: { en: 'I have to be home by six.', vi: 'Tôi phải về nhà trước 6 giờ.' },
+        meaning: {
+          en: 'I have to be home by six. (obligation, formal)',
+          vi: 'Tôi phải về nhà trước 6 giờ. (nghĩa vụ, nói trang trọng)'
+        },
         ruby: [
           { base: '時', reading: 'じ' },
           { base: '帰', reading: 'かえ' }

@@ -737,7 +737,10 @@ export const n4Lesson37: Lesson = {
       flashcardSentence: {
         jp: 'ワインは ぶどうから 作ります。',
         romaji: 'Wain wa budō kara tsukurimasu.',
-        meaning: { en: 'Wine is made from grapes.', vi: 'Rượu vang được làm từ nho.' },
+        meaning: {
+          en: 'Wine is made from grapes. (how people in general make it)',
+          vi: 'Rượu vang được làm từ nho. (nói chung về cách người ta làm)'
+        },
         ruby: [{ base: '作', reading: 'つく' }]
       },
       patternRuby: [{ base: '作', reading: 'つく' }],
