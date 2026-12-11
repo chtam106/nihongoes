@@ -23,6 +23,7 @@ import { KeyboardShortcutList } from '@/components/keyboard-shortcut-list';
 import { IconBadge } from '@/components/icon-badge';
 import { FlashcardStage, isOwnKeyTarget, type VocabFlashcard } from '@/components/vocab-flashcards';
 import {
+  isMissed,
   reviewedCardIdsOn,
   dayNumber,
   nextReview,
@@ -287,13 +288,29 @@ export function ReviewSession({
         session.history.filter((entry) => entry.action === 'again').map((entry) => entry.cardId)
       )
     ];
+    // Of those, the ones whose last grade today was Chưa nhớ.
+    const missedTodayIds = reviewedTodayIds.filter((id) => {
+      const card = store.cards[id];
+      return card !== undefined && isMissed(card);
+    });
     const practiceTodayButton = onPracticeMissed && reviewedToday > 0 && (
       <Button
         variant="outlined"
+        fullWidth
         onClick={() => onPracticeMissed(reviewedTodayIds)}
         sx={{ textTransform: 'none' }}
       >
         {t('flashcards.reviewPracticeToday', { count: reviewedToday })}
+      </Button>
+    );
+    const practiceMissedTodayButton = onPracticeMissed && missedTodayIds.length > 0 && (
+      <Button
+        variant="outlined"
+        fullWidth
+        onClick={() => onPracticeMissed(missedTodayIds)}
+        sx={{ textTransform: 'none' }}
+      >
+        {t('flashcards.reviewPracticeTodayMissed', { count: missedTodayIds.length })}
       </Button>
     );
     const practiceButton = onPracticeMissed && missedIds.length > 0 && (
@@ -327,8 +344,13 @@ export function ReviewSession({
               />
             </Box>
           )}
-          {/* Practise today's cards again; the grades do not change the schedule. */}
-          {practiceTodayButton}
+          {/* Practise today's cards (all, or only the missed ones) again; grades do not change the schedule. */}
+          {practiceTodayButton && (
+            <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360 }}>
+              {practiceMissedTodayButton}
+              {practiceTodayButton}
+            </Stack>
+          )}
           {practiceTodayButton && <HintText>{t('flashcards.reviewPracticeNote')}</HintText>}
           {/* A line between today (the bar, practice) and what comes next. */}
           {reviewedToday > 0 && Boolean(nextLine) && (
