@@ -973,7 +973,10 @@ export const n5Lesson11: Lesson = {
       flashcardSentence: {
         jp: '休みは 日曜日だけです。',
         romaji: 'Yasumi wa nichiyōbi dake desu.',
-        meaning: { en: 'My only day off is Sunday.', vi: 'Tôi chỉ được nghỉ ngày Chủ nhật.' },
+        meaning: {
+          en: 'My only day off is Sunday. (affirmative sentence)',
+          vi: 'Tôi chỉ được nghỉ ngày Chủ nhật. (câu khẳng định)'
+        },
         ruby: [
           { base: '休', reading: 'やす' },
           { base: '日', reading: 'にち' },

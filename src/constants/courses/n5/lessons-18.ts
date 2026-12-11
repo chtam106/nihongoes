@@ -545,7 +545,10 @@ export const n5Lesson18: Lesson = {
       flashcardSentence: {
         jp: '毎晩 日記を 書く。',
         romaji: 'Maiban nikki o kaku.',
-        meaning: { en: 'I write in my diary every night.', vi: 'Tối nào tôi cũng viết nhật ký.' },
+        meaning: {
+          en: 'I write in my diary every night. (casual)',
+          vi: 'Tối nào tôi cũng viết nhật ký. (nói thân mật)'
+        },
         ruby: [
           { base: '毎', reading: 'まい' },
           { base: '晩', reading: 'ばん' },
@@ -613,7 +616,10 @@ export const n5Lesson18: Lesson = {
       flashcardSentence: {
         jp: '私は ピアノを 弾く ことが できます。',
         romaji: 'Watashi wa piano o hiku koto ga dekimasu.',
-        meaning: { en: 'I can play the piano.', vi: 'Tôi có thể chơi piano.' },
+        meaning: {
+          en: 'I can play the piano. (full, slightly formal phrasing)',
+          vi: 'Tôi có thể chơi piano. (nói đầy đủ, hơi trang trọng)'
+        },
         ruby: [
           { base: '私', reading: 'わたし' },
           { base: '弾', reading: 'ひ' }

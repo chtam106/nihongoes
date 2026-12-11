@@ -539,7 +539,10 @@ export const n4Lesson35: Lesson = {
       flashcardSentence: {
         jp: '安ければ、買います。',
         romaji: 'Yasukereba, kaimasu.',
-        meaning: { en: "If it's cheap, I'll buy it.", vi: 'Nếu rẻ thì tôi sẽ mua.' },
+        meaning: {
+          en: "If it's cheap, I'll buy it. (state a condition)",
+          vi: 'Nếu rẻ thì tôi sẽ mua. (nêu điều kiện)'
+        },
         ruby: [
           { base: '安', reading: 'やす' },
           { base: '買', reading: 'か' }
@@ -692,7 +695,10 @@ export const n4Lesson35: Lesson = {
       flashcardSentence: {
         jp: '何時に 来れば いいですか。',
         romaji: 'Nanji ni kureba ii desu ka.',
-        meaning: { en: 'What time should I come?', vi: 'Tôi nên đến lúc mấy giờ?' },
+        meaning: {
+          en: 'What time should I come? (asking for instructions, a little more formal)',
+          vi: 'Tôi nên đến lúc mấy giờ? (xin chỉ dẫn, hơi trang trọng hơn)'
+        },
         ruby: [
           { base: '何', reading: 'なん' },
           { base: '時', reading: 'じ' },

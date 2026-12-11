@@ -546,8 +546,8 @@ export const n4Lesson41: Lesson = {
         jp: '先生に 辞書を いただきました。',
         romaji: 'Sensei ni jisho o itadakimashita.',
         meaning: {
-          en: 'I received a dictionary from my teacher.',
-          vi: 'Tôi đã được thầy tặng một cuốn từ điển.'
+          en: 'I received a dictionary from my teacher. (humble)',
+          vi: 'Tôi đã được thầy tặng một cuốn từ điển. (khiêm nhường)'
         },
         ruby: [
           { base: '先', reading: 'せん' },
@@ -630,7 +630,10 @@ export const n4Lesson41: Lesson = {
       flashcardSentence: {
         jp: '友達が 傘を 貸して くれました。',
         romaji: 'Tomodachi ga kasa o kashite kuremashita.',
-        meaning: { en: 'My friend lent me an umbrella.', vi: 'Bạn tôi đã cho tôi mượn ô.' },
+        meaning: {
+          en: 'My friend lent me an umbrella. (the friend is the subject and does it for me)',
+          vi: 'Bạn tôi đã cho tôi mượn ô. (bạn là chủ ngữ, làm giúp tôi)'
+        },
         ruby: [
           { base: '友', reading: 'とも' },
           { base: '達', reading: 'だち' },
@@ -709,8 +712,8 @@ export const n4Lesson41: Lesson = {
         jp: 'すみません、写真を 撮って いただけませんか。',
         romaji: 'Sumimasen, shashin o totte itadakemasen ka.',
         meaning: {
-          en: 'Excuse me, could you take a photo for me?',
-          vi: 'Xin lỗi, anh có thể chụp giúp tôi một tấm ảnh được không?'
+          en: 'Excuse me, could you take a photo for me? (very polite request)',
+          vi: 'Xin lỗi, anh có thể chụp giúp tôi một tấm ảnh được không? (nhờ rất lịch sự)'
         },
         ruby: [
           { base: '写', reading: 'しゃ' },

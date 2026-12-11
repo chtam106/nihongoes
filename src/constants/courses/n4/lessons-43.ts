@@ -516,7 +516,10 @@ export const n4Lesson43: Lesson = {
       flashcardSentence: {
         jp: '窓を 閉めて くれませんか。',
         romaji: 'Mado o shimete kuremasen ka.',
-        meaning: { en: 'Could you close the window?', vi: 'Bạn đóng cửa sổ giúp tôi được không?' },
+        meaning: {
+          en: 'Could you close the window? (asking someone you know, moderately polite)',
+          vi: 'Bạn đóng cửa sổ giúp tôi được không? (nhờ người quen, lịch sự vừa phải)'
+        },
         ruby: [
           { base: '窓', reading: 'まど' },
           { base: '閉', reading: 'し' }

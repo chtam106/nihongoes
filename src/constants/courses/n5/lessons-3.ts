@@ -579,7 +579,10 @@ export const n5Lesson3: Lesson = {
       flashcardSentence: {
         jp: '会議室は どこですか。',
         romaji: 'Kaigishitsu wa doko desu ka.',
-        meaning: { en: 'Where is the meeting room?', vi: 'Phòng họp ở đâu?' },
+        meaning: {
+          en: 'Where is the meeting room? (everyday question, not the more polite way)',
+          vi: 'Phòng họp ở đâu? (hỏi bình thường, không phải cách hỏi lịch sự hơn)'
+        },
         ruby: [
           { base: '会', reading: 'かい' },
           { base: '議', reading: 'ぎ' },
@@ -711,7 +714,10 @@ export const n5Lesson3: Lesson = {
       flashcardSentence: {
         jp: 'お名前は 何ですか。',
         romaji: 'Onamae wa nan desu ka.',
-        meaning: { en: 'What is your name?', vi: 'Tên của bạn là gì?' },
+        meaning: {
+          en: 'What is your name? (polite question)',
+          vi: 'Tên của bạn là gì? (hỏi lịch sự)'
+        },
         ruby: [
           { base: '名', reading: 'な' },
           { base: '前', reading: 'まえ' },

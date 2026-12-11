@@ -541,8 +541,8 @@ export const n4Lesson36: Lesson = {
         jp: 'よく 見える ように、前に 座ります。',
         romaji: 'Yoku mieru yō ni, mae ni suwarimasu.',
         meaning: {
-          en: 'I sit at the front so I can see well.',
-          vi: 'Tôi ngồi phía trước để nhìn cho rõ.'
+          en: 'I sit at the front so I can see well. (the goal is a state or ability, not a deliberate action)',
+          vi: 'Tôi ngồi phía trước để nhìn cho rõ. (mục đích là một trạng thái hay khả năng, không phải hành động chủ ý)'
         },
         ruby: [
           { base: '見', reading: 'み' },

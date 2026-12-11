@@ -651,8 +651,8 @@ export const n4Lesson42: Lesson = {
         jp: '家を 買う ために、貯金して います。',
         romaji: 'Ie o kau tame ni, chokin shite imasu.',
         meaning: {
-          en: "I'm saving money to buy a house.",
-          vi: 'Tôi đang tiết kiệm tiền để mua nhà.'
+          en: "I'm saving money to buy a house. (the goal is a deliberate action)",
+          vi: 'Tôi đang tiết kiệm tiền để mua nhà. (mục đích là một hành động chủ ý)'
         },
         ruby: [
           { base: '家', reading: 'いえ' },

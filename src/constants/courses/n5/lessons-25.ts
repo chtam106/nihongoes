@@ -336,8 +336,8 @@ export const n5Lesson25: Lesson = {
         jp: '駅に 着いたら、電話して ください。',
         romaji: 'Eki ni tsuitara, denwa shite kudasai.',
         meaning: {
-          en: 'Please call me when you get to the station.',
-          vi: 'Đến ga thì gọi điện cho tôi nhé.'
+          en: 'Please call me when you get to the station. (once that happens, then act)',
+          vi: 'Đến ga thì gọi điện cho tôi nhé. (sau khi việc đó xảy ra thì làm)'
         },
         ruby: [
           { base: '駅', reading: 'えき' },
@@ -467,8 +467,8 @@ export const n5Lesson25: Lesson = {
         jp: 'もし お金が あったら、家を 買いたいです。',
         romaji: 'Moshi okane ga attara, ie o kaitai desu.',
         meaning: {
-          en: "If I had money, I'd like to buy a house.",
-          vi: 'Nếu có tiền, tôi muốn mua nhà.'
+          en: "If I had money, I'd like to buy a house. (hypothetical)",
+          vi: 'Nếu có tiền, tôi muốn mua nhà. (giả định, điều chưa chắc xảy ra)'
         },
         ruby: [
           { base: '金', reading: 'かね' },

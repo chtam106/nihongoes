@@ -472,7 +472,10 @@ export const n4Lesson50: Lesson = {
       flashcardSentence: {
         jp: '荷物を お持ち します。',
         romaji: 'Nimotsu o omochi shimasu.',
-        meaning: { en: 'Let me carry your bags.', vi: 'Để tôi mang hành lý giúp ạ.' },
+        meaning: {
+          en: 'Let me carry your bags. (humble)',
+          vi: 'Để tôi mang hành lý giúp ạ. (khiêm nhường)'
+        },
         ruby: [
           { base: '荷', reading: 'に' },
           { base: '物', reading: 'もつ' },
@@ -547,8 +550,8 @@ export const n4Lesson50: Lesson = {
         jp: '先生の 写真を 拝見しました。',
         romaji: 'Sensei no shashin o haiken shimashita.',
         meaning: {
-          en: "I had the honor of seeing the teacher's photos.",
-          vi: 'Tôi đã được xem ảnh của thầy.'
+          en: "I had the honor of seeing the teacher's photos. (humble)",
+          vi: 'Tôi đã được xem ảnh của thầy. (khiêm nhường)'
         },
         ruby: [
           { base: '先', reading: 'せん' },
@@ -610,7 +613,7 @@ export const n4Lesson50: Lesson = {
       flashcardSentence: {
         jp: '私は 東京に 住んで おります。',
         romaji: 'Watashi wa Tōkyō ni sunde orimasu.',
-        meaning: { en: 'I live in Tokyo.', vi: 'Tôi sống ở Tokyo ạ.' },
+        meaning: { en: 'I live in Tokyo. (humble)', vi: 'Tôi sống ở Tokyo ạ. (khiêm nhường)' },
         ruby: [
           { base: '私', reading: 'わたし' },
           { base: '東', reading: 'とう' },

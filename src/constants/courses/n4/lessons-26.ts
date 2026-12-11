@@ -587,7 +587,10 @@ export const n4Lesson26: Lesson = {
       flashcardSentence: {
         jp: 'どうしたんですか。……かぜを 引いたんです。',
         romaji: 'Dō shita n desu ka. ...Kaze o hiita n desu.',
-        meaning: { en: "What's wrong? ...I've caught a cold.", vi: 'Bạn sao vậy? ...Tôi bị cảm.' },
+        meaning: {
+          en: "What's wrong? ...I've caught a cold. (asking about and explaining a situation, with concern)",
+          vi: 'Bạn sao vậy? ...Tôi bị cảm. (hỏi và giải thích tình huống, giọng quan tâm)'
+        },
         ruby: [{ base: '引', reading: 'ひ' }]
       },
       highlights: ['ん', 'です'],
@@ -652,8 +655,8 @@ export const n4Lesson26: Lesson = {
         jp: '道に 迷ったんですが、駅は どこですか。',
         romaji: 'Michi ni mayotta n desu ga, eki wa doko desu ka.',
         meaning: {
-          en: "I'm lost. Where is the station?",
-          vi: 'Tôi bị lạc đường, nhà ga ở đâu vậy?'
+          en: "I'm lost. Where is the station? (explain your situation before asking)",
+          vi: 'Tôi bị lạc đường, nhà ga ở đâu vậy? (trình bày hoàn cảnh trước khi hỏi)'
         },
         ruby: [
           { base: '道', reading: 'みち' },
@@ -709,8 +712,8 @@ export const n4Lesson26: Lesson = {
         jp: 'この 漢字の 読み方を 教えて いただけませんか。',
         romaji: 'Kono kanji no yomikata o oshiete itadakemasen ka.',
         meaning: {
-          en: 'Could you tell me how to read this kanji?',
-          vi: 'Anh có thể chỉ cho tôi cách đọc chữ kanji này được không?'
+          en: 'Could you tell me how to read this kanji? (very polite request)',
+          vi: 'Anh có thể chỉ cho tôi cách đọc chữ kanji này được không? (nhờ rất lịch sự)'
         },
         ruby: [
           { base: '漢', reading: 'かん' },
@@ -766,7 +769,10 @@ export const n4Lesson26: Lesson = {
       flashcardSentence: {
         jp: 'どこで 切符を 買ったら いいですか。',
         romaji: 'Doko de kippu o kattara ii desu ka.',
-        meaning: { en: 'Where should I buy a ticket?', vi: 'Tôi nên mua vé ở đâu?' },
+        meaning: {
+          en: 'Where should I buy a ticket? (asking for advice, the usual conversational way)',
+          vi: 'Tôi nên mua vé ở đâu? (xin lời khuyên, cách nói thường dùng khi trò chuyện)'
+        },
         ruby: [
           { base: '切', reading: 'きっ' },
           { base: '符', reading: 'ぷ' },

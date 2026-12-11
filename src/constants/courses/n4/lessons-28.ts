@@ -782,7 +782,10 @@ export const n4Lesson28: Lesson = {
       flashcardSentence: {
         jp: '毎晩 日本語を 勉強して います。',
         romaji: 'Maiban Nihongo o benkyō shite imasu.',
-        meaning: { en: 'I study Japanese every night.', vi: 'Tối nào tôi cũng học tiếng Nhật.' },
+        meaning: {
+          en: 'I study Japanese every night. (an ongoing habit)',
+          vi: 'Tối nào tôi cũng học tiếng Nhật. (thói quen đang duy trì)'
+        },
         ruby: [
           { base: '毎', reading: 'まい' },
           { base: '晩', reading: 'ばん' },
@@ -1030,8 +1033,8 @@ export const n4Lesson28: Lesson = {
         jp: '電車が 遅れました。それで 会議に 間に合いませんでした。',
         romaji: 'Densha ga okuremashita. Sorede kaigi ni maniaimasen deshita.',
         meaning: {
-          en: "The train was late. That's why I didn't make it to the meeting.",
-          vi: 'Tàu điện bị trễ. Vì thế tôi không kịp cuộc họp.'
+          en: "The train was late. That's why I didn't make it to the meeting. (link to the result, in a narrative tone)",
+          vi: 'Tàu điện bị trễ. Vì thế tôi không kịp cuộc họp. (nối sang kết quả, giọng kể chuyện)'
         },
         ruby: [
           { base: '電', reading: 'でん' },

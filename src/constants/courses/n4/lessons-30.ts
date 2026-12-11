@@ -602,7 +602,10 @@ export const n4Lesson30: Lesson = {
       flashcardSentence: {
         jp: '壁に カレンダーが 掛けて あります。',
         romaji: 'Kabe ni karendā ga kakete arimasu.',
-        meaning: { en: 'A calendar is hung on the wall.', vi: 'Trên tường có treo một tờ lịch.' },
+        meaning: {
+          en: 'A calendar is hung on the wall. (someone hung it there on purpose)',
+          vi: 'Trên tường có treo một tờ lịch. (có người đã cố ý treo sẵn)'
+        },
         ruby: [
           { base: '壁', reading: 'かべ' },
           { base: '掛', reading: 'か' }
@@ -765,8 +768,8 @@ export const n4Lesson30: Lesson = {
         jp: '休みの 日は 掃除とか 洗濯とか します。',
         romaji: 'Yasumi no hi wa sōji toka sentaku toka shimasu.',
         meaning: {
-          en: 'On my days off I do things like cleaning and laundry.',
-          vi: 'Ngày nghỉ tôi làm những việc như dọn dẹp, giặt giũ.'
+          en: 'On my days off I do things like cleaning and laundry. (list noun examples, conversational)',
+          vi: 'Ngày nghỉ tôi làm những việc như dọn dẹp, giặt giũ. (liệt kê ví dụ bằng danh từ, kiểu nói chuyện)'
         },
         ruby: [
           { base: '休', reading: 'やす' },

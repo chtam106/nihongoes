@@ -362,8 +362,8 @@ export const n5Lesson20: Lesson = {
         jp: 'あした 暇？……うん、暇だよ。',
         romaji: 'Ashita hima? ...Un, hima da yo.',
         meaning: {
-          en: "Are you free tomorrow? ...Yeah, I'm free.",
-          vi: 'Mai rảnh không? ...Ừ, rảnh.'
+          en: "Are you free tomorrow? ...Yeah, I'm free. (casual)",
+          vi: 'Mai rảnh không? ...Ừ, rảnh. (nói thân mật)'
         },
         ruby: [
           { base: '暇', reading: 'ひま' },
@@ -413,7 +413,7 @@ export const n5Lesson20: Lesson = {
       flashcardSentence: {
         jp: 'お茶 飲む？',
         romaji: 'Ocha nomu?',
-        meaning: { en: 'Want some tea?', vi: 'Uống trà không?' },
+        meaning: { en: 'Want some tea? (casual)', vi: 'Uống trà không? (nói thân mật)' },
         ruby: [
           { base: '茶', reading: 'ちゃ' },
           { base: '飲', reading: 'の' }
@@ -460,7 +460,10 @@ export const n5Lesson20: Lesson = {
       flashcardSentence: {
         jp: 'この 部屋は 狭いけど、明るい。',
         romaji: 'Kono heya wa semai kedo, akarui.',
-        meaning: { en: 'This room is small, but bright.', vi: 'Phòng này chật nhưng sáng sủa.' },
+        meaning: {
+          en: 'This room is small, but bright. (casual)',
+          vi: 'Phòng này chật nhưng sáng sủa. (nói thân mật)'
+        },
         ruby: [
           { base: '部', reading: 'へ' },
           { base: '屋', reading: 'や' },

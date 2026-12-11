@@ -738,8 +738,8 @@ export const n5Lesson13: Lesson = {
         jp: 'デパートへ 靴を 買いに 行きます。',
         romaji: 'Depāto e kutsu o kai ni ikimasu.',
         meaning: {
-          en: "I'm going to the department store to buy shoes.",
-          vi: 'Tôi đi đến cửa hàng bách hóa để mua giày.'
+          en: "I'm going to the department store to buy shoes. (everyday way to give the purpose of going)",
+          vi: 'Tôi đi đến cửa hàng bách hóa để mua giày. (nói mục đích của việc đi, cách nói hằng ngày)'
         },
         ruby: [
           { base: '靴', reading: 'くつ' },
@@ -896,7 +896,10 @@ export const n5Lesson13: Lesson = {
       flashcardSentence: {
         jp: 'ご住所は どちらですか。',
         romaji: 'Gojūsho wa dochira desu ka.',
-        meaning: { en: 'What is your address?', vi: 'Địa chỉ của bạn ở đâu?' },
+        meaning: {
+          en: 'What is your address? (polite question)',
+          vi: 'Địa chỉ của bạn ở đâu? (hỏi lịch sự)'
+        },
         ruby: [
           { base: '住', reading: 'じゅう' },
           { base: '所', reading: 'しょ' }

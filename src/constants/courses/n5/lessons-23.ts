@@ -496,8 +496,8 @@ export const n5Lesson23: Lesson = {
         jp: '右へ 曲がると、駅が あります。',
         romaji: 'Migi e magaru to, eki ga arimasu.',
         meaning: {
-          en: "If you turn right, you'll see the station.",
-          vi: 'Rẽ phải là thấy nhà ga.'
+          en: "If you turn right, you'll see the station. (a result that always follows)",
+          vi: 'Rẽ phải là thấy nhà ga. (kết quả tất yếu, lần nào cũng vậy)'
         },
         ruby: [
           { base: '右', reading: 'みぎ' },

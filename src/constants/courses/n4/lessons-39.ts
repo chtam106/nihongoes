@@ -494,8 +494,8 @@ export const n4Lesson39: Lesson = {
         jp: '雨が 降って いる から、タクシーで 行きます。',
         romaji: 'Ame ga futte iru kara, takushī de ikimasu.',
         meaning: {
-          en: "It's raining, so I'll take a taxi.",
-          vi: 'Trời đang mưa nên tôi sẽ đi taxi.'
+          en: "It's raining, so I'll take a taxi. (direct, personal reason)",
+          vi: 'Trời đang mưa nên tôi sẽ đi taxi. (nêu lý do trực tiếp, chủ quan)'
         },
         ruby: [
           { base: '雨', reading: 'あめ' },
@@ -563,8 +563,8 @@ export const n4Lesson39: Lesson = {
         jp: '熱が ある ので、学校を 休みます。',
         romaji: 'Netsu ga aru node, gakkō o yasumimasu.',
         meaning: {
-          en: "I have a fever, so I'll stay home from school.",
-          vi: 'Tôi bị sốt nên sẽ nghỉ học.'
+          en: "I have a fever, so I'll stay home from school. (soft, polite reason)",
+          vi: 'Tôi bị sốt nên sẽ nghỉ học. (nêu lý do nhẹ nhàng, lịch sự)'
         },
         ruby: [
           { base: '熱', reading: 'ねつ' },

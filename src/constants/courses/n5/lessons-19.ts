@@ -429,7 +429,10 @@ export const n5Lesson19: Lesson = {
       flashcardSentence: {
         jp: 'きのう 友達に 会った。',
         romaji: 'Kinō tomodachi ni atta.',
-        meaning: { en: 'I met a friend yesterday.', vi: 'Hôm qua tôi đã gặp bạn.' },
+        meaning: {
+          en: 'I met a friend yesterday. (casual)',
+          vi: 'Hôm qua tôi đã gặp bạn. (nói thân mật)'
+        },
         ruby: [
           { base: '友', reading: 'とも' },
           { base: '達', reading: 'だち' },
@@ -575,8 +578,8 @@ export const n5Lesson19: Lesson = {
         jp: '週末は 掃除を したり、洗濯を したり します。',
         romaji: 'Shūmatsu wa sōji o shitari, sentaku o shitari shimasu.',
         meaning: {
-          en: 'On weekends I do things like cleaning and laundry.',
-          vi: 'Cuối tuần tôi dọn dẹp, giặt giũ, v.v.'
+          en: 'On weekends I do things like cleaning and laundry. (list a few typical activities)',
+          vi: 'Cuối tuần tôi dọn dẹp, giặt giũ, v.v. (liệt kê vài việc làm tiêu biểu)'
         },
         ruby: [
           { base: '週', reading: 'しゅう' },

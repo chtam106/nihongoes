@@ -587,8 +587,8 @@ export const n5Lesson21: Lesson = {
         jp: '田中さんは あした 休むと 言いました。',
         romaji: 'Tanaka-san wa ashita yasumu to iimashita.',
         meaning: {
-          en: "Mr. Tanaka said he'll take tomorrow off.",
-          vi: 'Anh Tanaka nói ngày mai sẽ nghỉ.'
+          en: "Mr. Tanaka said he'll take tomorrow off. (report what was said)",
+          vi: 'Anh Tanaka nói ngày mai sẽ nghỉ. (thuật lại lời đã nói)'
         },
         ruby: [
           { base: '田', reading: 'た' },
@@ -654,7 +654,10 @@ export const n5Lesson21: Lesson = {
       flashcardSentence: {
         jp: 'パーティーに 行くでしょう？',
         romaji: 'Pātī ni iku deshō?',
-        meaning: { en: "You're going to the party, right?", vi: 'Bạn sẽ đi dự tiệc đúng không?' },
+        meaning: {
+          en: "You're going to the party, right? (checking, with rising intonation)",
+          vi: 'Bạn sẽ đi dự tiệc đúng không? (hỏi để xác nhận, lên giọng cuối câu)'
+        },
         ruby: [{ base: '行', reading: 'い' }]
       },
       highlights: ['でしょう'],
