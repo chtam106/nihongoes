@@ -377,7 +377,9 @@ export function ReviewSession({
             { keys: '1', label: t('flashcards.reviewGood') },
             { keys: '2', label: t('flashcards.reviewAgain') },
             { keys: 'Z', label: t('flashcards.reviewUndo') },
-            { keys: 'D', label: t('flashcards.shortcutSpeak') }
+            { keys: 'D', label: t('flashcards.shortcutSpeak') },
+            { keys: 'C', label: t('flashcards.contextChatGpt') },
+            { keys: 'G', label: t('flashcards.contextGoogleTranslate') }
           ]}
         />
       </FlashcardAsideSection>
