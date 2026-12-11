@@ -85,12 +85,9 @@ export const flashcards = {
   missesQueued: 'Cards you got wrong come back tomorrow in',
   reviewDueBadge: '{count, plural, one {# card due today} other {# cards due today}}',
   reviewPoolSize: 'Cards per day',
-  reviewPoolSizeOption: '{count} cards',
-  reviewPoolSizeUnlimited: 'No limit',
+  reviewPoolSizeUnlimited: 'All',
   reviewDueToday:
     '{count, plural, =0 {No cards due today.} one {# card due today.} other {# cards due today.}}',
-  reviewDueTodayLeft:
-    '{count, plural, =0 {All done for today.} one {# card left today.} other {# cards left today.}}',
   reviewEmptyVocabTitle: 'Your vocabulary review list is empty',
   reviewEmptyKanjiTitle: 'Your kanji review list is empty',
   reviewEmptyRadicalTitle: 'Your radical review list is empty',
@@ -136,10 +133,6 @@ export const flashcards = {
   shortcutSpeak: 'Read aloud',
   frontJapanese: 'Show the Japanese side first',
   frontMeaning: 'Show the English side first',
-  reviewNextTomorrow:
-    '{count, plural, one {# card is due tomorrow.} other {# cards are due tomorrow.}}',
-  reviewNextIn:
-    '{count, plural, one {Next review in {days} days (# card).} other {Next review in {days} days (# cards).}}',
   reviewAddAll: 'Add all to review list',
   reviewAllOnList: 'Every card is on your review list',
   reviewGradeLabel: 'Did you remember the answer?',
@@ -149,8 +142,20 @@ export const flashcards = {
   reviewDoneTitle: 'Round complete',
   reviewImportAlongGrammar: 'The lesson grammar is added to the grammar review page too.',
   reviewImportAlongVocab: 'The lesson vocabulary is added to the vocabulary review page too.',
+  reviewDueTodayLeft:
+    '{count, plural, =0 {All done for today.} one {# card left today.} other {# cards left today.}}',
+  reviewStatsOpen: 'View statistics',
+  reviewStatsTitle: 'Statistics',
+  reviewStatTotal: 'Total cards',
+  reviewStatDueToday: 'Due today',
+  reviewStatReviewed: 'Reviewed today',
+  reviewStatLeft: 'Left today',
+  reviewNextTitle: 'Next review',
+  reviewNextDay: 'Day',
+  reviewNextCount: 'Cards',
+  reviewNextTomorrow: 'Tomorrow',
+  reviewNextDate: '{date} (in {days} days)',
   reviewedTodayOf: 'Reviewed today: {count} / {total}',
-  reviewedTodayLabel: 'Reviewed today',
   reviewBack: 'Back',
   reviewPracticeMissed:
     '{count, plural, one {Practise the missed card again} other {Practise the # missed cards again}}',
