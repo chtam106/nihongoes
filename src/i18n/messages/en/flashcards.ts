@@ -157,6 +157,8 @@ export const flashcards = {
   reviewPracticeTitle: 'Practice round',
   reviewPracticeBody: 'In this round, Got it or Not yet does not change the schedule.',
   reviewPracticeNote: 'Practice only: Got it or Not yet does not change the schedule.',
+  reviewPracticeTodayMissed:
+    '{count, plural, one {Practise the # card missed today again} other {Practise the # cards missed today again}}',
   reviewPracticeToday:
     '{count, plural, one {Practise the # card reviewed today again} other {Practise the # cards reviewed today again}}'
 };
