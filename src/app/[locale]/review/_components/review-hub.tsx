@@ -1,6 +1,7 @@
 'use client';
 
-import { Stack, Typography } from '@mui/material';
+import { Box, Stack, Typography } from '@mui/material';
+import { DeckProgress } from '@/components/deck-progress';
 import { Heading } from '@/components/heading';
 import { LinkRow } from '@/components/link-row';
 import { PageContainer } from '@/components/page-container';
@@ -10,7 +11,7 @@ import {
   REVIEW_KIND_PATHS,
   REVIEW_KIND_TITLE_KEYS
 } from '@/constants/flashcards/review-kinds.ts';
-import { dayNumber, dueCardIds } from '@/constants/flashcards/srs.ts';
+import { dayNumber, dueCardIds, reviewedCardIdsOn } from '@/constants/flashcards/srs.ts';
 import { ReviewKindIcon } from '@/features/flashcards/review-kind-icon.tsx';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -42,7 +43,15 @@ export default function ReviewHub() {
     started.add(reviewKindOf(id));
   }
 
+  // Cards graded today, all pages: once there are some, the bar below the title shows them.
   const total = REVIEW_KINDS.reduce((sum, kind) => sum + due[kind], 0);
+  const reviewedIds = reviewedCardIdsOn(store, dayNumber());
+  const reviewed = reviewedIds.length;
+  const reviewedOf = Object.fromEntries(REVIEW_KINDS.map((kind) => [kind, 0])) as DueCounts;
+
+  for (const id of reviewedIds) {
+    reviewedOf[reviewKindOf(id)] += 1;
+  }
   const dueKinds = REVIEW_KINDS.filter((kind) => due[kind] > 0);
   const laterKinds = REVIEW_KINDS.filter((kind) => due[kind] === 0);
   const groups = [
@@ -51,8 +60,12 @@ export default function ReviewHub() {
   ].filter((group) => group.kinds.length > 0);
 
   const subtitle = (kind: ReviewKind) => {
+    // A page with cards due: once some were graded today, say how many are left.
     if (due[kind] > 0) {
-      return t('flashcards.reviewDueToday', { count: due[kind] });
+      return t(
+        reviewedOf[kind] > 0 ? 'flashcards.reviewDueTodayLeft' : 'flashcards.reviewDueToday',
+        { count: due[kind] }
+      );
     }
 
     if (started.has(kind)) {
@@ -70,9 +83,21 @@ export default function ReviewHub() {
       <Stack spacing={4}>
         <Stack spacing={1}>
           <Heading component="h1">{t('flashcards.reviewTitle')}</Heading>
-          <Typography variant="body1" color="text.secondary">
-            {t('flashcards.reviewDueToday', { count: total })}
-          </Typography>
+          {reviewed === 0 && (
+            <Typography variant="body1" color="text.secondary">
+              {t('flashcards.reviewDueToday', { count: total })}
+            </Typography>
+          )}
+          {/* Today so far: cards graded out of every card of today, as on a review page. */}
+          {reviewed > 0 && (
+            <Box sx={{ pt: 1, maxWidth: 360 }}>
+              <DeckProgress
+                label={t('flashcards.reviewedTodayLabel')}
+                current={reviewed}
+                total={reviewed + total}
+              />
+            </Box>
+          )}
         </Stack>
         {/* Two groups, due today then not due yet, each in menu order; an empty group is left out. */}
         {groups.map((group) => (

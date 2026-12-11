@@ -87,6 +87,8 @@ export const flashcards = {
   reviewPoolSizeUnlimited: 'Không giới hạn',
   reviewDueToday:
     '{count, plural, =0 {Hôm nay không có card nào cần ôn.} other {Hôm nay có # card cần ôn.}}',
+  reviewDueTodayLeft:
+    '{count, plural, =0 {Hôm nay đã ôn xong.} other {Hôm nay còn # card cần ôn.}}',
   reviewEmptyVocabTitle: 'Danh sách ôn từ vựng đang trống',
   reviewEmptyKanjiTitle: 'Danh sách ôn kanji đang trống',
   reviewEmptyRadicalTitle: 'Danh sách ôn bộ thủ đang trống',
@@ -141,6 +143,8 @@ export const flashcards = {
   reviewDoneTitle: 'Hoàn thành lượt ôn',
   reviewImportAlongGrammar: 'Ngữ pháp của bài cũng được thêm vào trang Ôn ngữ pháp.',
   reviewImportAlongVocab: 'Từ vựng của bài cũng được thêm vào trang Ôn từ vựng.',
+  reviewedToday: 'Hôm nay đã ôn {count} card.',
+  reviewedTodayLabel: 'Đã ôn hôm nay',
   reviewBack: 'Quay lại',
   reviewPracticeMissed: 'Luyện lại {count} card chưa nhớ',
   reviewPracticeTitle: 'Lượt luyện thêm',

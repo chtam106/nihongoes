@@ -20,6 +20,7 @@ import {
   restoreCard,
   missedCardIdsDueOn,
   reviewEarly,
+  reviewedCardIdsOn,
   sanitizeReviewStore,
   type ReviewCard,
   type ReviewStore
@@ -324,6 +325,21 @@ describe('removeAllFromReview', () => {
     };
 
     expect(Object.keys(removeAllFromReview(store, ['a', 'c', 'missing']).cards)).toEqual(['b']);
+  });
+});
+
+describe('reviewedCardIdsOn', () => {
+  it('counts cards graded on a review page today, not quiz misses or cards only added', () => {
+    let store = addToReview(EMPTY_REVIEW_STORE, 'added', TODAY);
+
+    store = applyGrade(store, 'good', 'good', TODAY);
+    store = applyGrade(store, 'again', 'again', TODAY);
+    store = recordMiss(store, 'quiz', TODAY);
+    store = applyGrade(store, 'yesterday', 'good', TODAY - 1);
+
+    expect(reviewedCardIdsOn(store, TODAY).sort()).toEqual(['again', 'good']);
+    // A quiz miss after a grade keeps the card counted.
+    expect(reviewedCardIdsOn(recordMiss(store, 'good', TODAY), TODAY)).toContain('good');
   });
 });
 
