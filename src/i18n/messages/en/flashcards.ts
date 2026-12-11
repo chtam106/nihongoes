@@ -144,6 +144,10 @@ export const flashcards = {
   reviewAgain: 'Not yet',
   reviewGood: 'Got it',
   reviewNothing: 'No cards left to review today.',
+  reviewBack: 'Back',
+  reviewPracticeMissed:
+    '{count, plural, one {Practise the missed card again} other {Practise the # missed cards again}}',
+  reviewPracticeNote: 'Practice only: Got it or Not yet does not change the schedule.',
   reviewTomorrowNow:
     '{count, plural, one {Review the missed card for tomorrow now} other {Review the # missed cards for tomorrow now}}'
 };
