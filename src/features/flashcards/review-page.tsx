@@ -286,16 +286,14 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
                 }
               )}
             </Typography>
-            {/* Today so far: cards graded out of every card of today. */}
-            {reviewedToday > 0 && (
-              <Box sx={{ width: '100%', maxWidth: 360 }}>
-                <DeckProgress
-                  label={t('flashcards.reviewedTodayLabel')}
-                  current={reviewedToday}
-                  total={reviewedToday + dueIds.length}
-                />
-              </Box>
-            )}
+            {/* Today so far: cards graded out of every card of today (0 / N before any grade). */}
+            <Box sx={{ width: '100%', maxWidth: 360 }}>
+              <DeckProgress
+                label={t('flashcards.reviewedTodayLabel')}
+                current={reviewedToday}
+                total={reviewedToday + dueIds.length}
+              />
+            </Box>
             <Button
               variant="contained"
               size="large"
