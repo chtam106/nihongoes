@@ -43,6 +43,11 @@ export type ReviewCard = {
    */
   missed?: true;
   /**
+   * Day the learner last graded it on a review page (Đã nhớ or Chưa nhớ). A quiz miss
+   * schedules it the same way but is not a review, so it leaves this as it was.
+   */
+  graded?: number;
+  /**
    * The day the learner pulled this missed card forward ("review now"). While it
    * is due that same day no pool moves it: the learner asked for it.
    */
@@ -140,7 +145,7 @@ export function applyGrade(
   const newCount = isNew ? (store.newDay === today ? store.newCount : 0) + 1 : store.newCount;
 
   return {
-    cards: { ...store.cards, [cardId]: gradeCard(previous, grade, today) },
+    cards: { ...store.cards, [cardId]: { ...gradeCard(previous, grade, today), graded: today } },
     newDay: isNew ? today : store.newDay,
     newCount
   };
@@ -158,7 +163,14 @@ export function recordMiss(store: ReviewStore, cardId: string, today: number): R
     return store;
   }
 
-  return { ...store, cards: { ...store.cards, [cardId]: gradeCard(previous, 'again', today) } };
+  const next = gradeCard(previous, 'again', today);
+
+  // Not a review: the day it was last graded stays.
+  if (previous?.graded !== undefined) {
+    next.graded = previous.graded;
+  }
+
+  return { ...store, cards: { ...store.cards, [cardId]: next } };
 }
 
 /**
@@ -252,6 +264,13 @@ export function nextReview(
 /** Not remembered yet: graded "again" (or missed in a quiz) and not remembered since. */
 export function isMissed(card: ReviewCard) {
   return card.missed === true;
+}
+
+/** Ids of the cards graded on `day` on a review page: Đã nhớ or Chưa nhớ, not quiz misses. */
+export function reviewedCardIdsOn(store: ReviewStore, day: number): string[] {
+  return Object.entries(store.cards)
+    .filter(([, card]) => wasGradedOn(card, day))
+    .map(([id]) => id);
 }
 
 /**
@@ -361,7 +380,8 @@ function sanitizeReviewCard(value: unknown): ReviewCard | null {
       (isWholeNumber(card.planned, 0) ? card.planned : card.due) > card.last)
       ? { missed: true as const }
       : {}),
-    ...(card.pulledOn === card.due ? { pulledOn: card.due } : {})
+    ...(card.pulledOn === card.due ? { pulledOn: card.due } : {}),
+    ...(isWholeNumber(card.graded, 0) ? { graded: card.graded } : {})
   };
 }
 
@@ -476,12 +496,9 @@ function byPoolPriority(left: Entry, right: Entry) {
   return byLast || byShuffleKey(left, right);
 }
 
-/**
- * Graded on `day` (Đã nhớ, Chưa nhớ, or a quiz miss): its last review is that day
- * and its own next day is later. A card added that day is due that day instead.
- */
+/** Graded on `day` on a review page (Đã nhớ or Chưa nhớ); a quiz miss does not count. */
 function wasGradedOn(card: ReviewCard, day: number) {
-  return card.last === day && (card.planned ?? card.due) > day;
+  return card.graded === day;
 }
 
 /**

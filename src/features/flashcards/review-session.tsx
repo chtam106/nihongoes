@@ -15,6 +15,7 @@ import { IconBadge } from '@/components/icon-badge';
 import { FlashcardStage, isOwnKeyTarget, type VocabFlashcard } from '@/components/vocab-flashcards';
 import {
   missedCardIdsDueOn,
+  reviewedCardIdsOn,
   dayNumber,
   nextReview,
   type ReviewCard,
@@ -260,6 +261,7 @@ export function ReviewSession({
     const today = dayNumber();
     const upcoming = nextReview(store, today, include);
     const tomorrowIds = missedCardIdsDueOn(store, today + 1).filter(include);
+    const reviewedToday = reviewedCardIdsOn(store, today).filter(include).length;
 
     const nextLine = upcoming && (
       <Typography variant="body1" color="text.secondary">
@@ -304,6 +306,11 @@ export function ReviewSession({
           <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
             {t('flashcards.reviewNothing')}
           </Typography>
+          {reviewedToday > 0 && (
+            <Typography variant="body1">
+              {t('flashcards.reviewedToday', { count: reviewedToday })}
+            </Typography>
+          )}
           {nextLine}
           {reviewTomorrowButton}
         </Paper>
