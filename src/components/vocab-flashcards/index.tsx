@@ -600,18 +600,6 @@ export function FlashcardStage({
             <MoreHorizOutlined fontSize="inherit" />
           </IconButton>
           <CopyButton text={item.kanji ?? item.kana} />
-          <Tooltip title={t('flashcards.contextChatGpt')}>
-            <IconButton
-              size="small"
-              aria-label={t('flashcards.contextChatGpt')}
-              onClick={(event) => {
-                event.stopPropagation();
-                openOutsideUrl(chatGptUrl(askText, locale));
-              }}
-            >
-              <AutoAwesomeOutlined fontSize="inherit" />
-            </IconButton>
-          </Tooltip>
           <Tooltip title={t('flashcards.contextGoogleTranslate')}>
             <IconButton
               size="small"
@@ -622,6 +610,18 @@ export function FlashcardStage({
               }}
             >
               <TranslateOutlined fontSize="inherit" />
+            </IconButton>
+          </Tooltip>
+          <Tooltip title={t('flashcards.contextChatGpt')}>
+            <IconButton
+              size="small"
+              aria-label={t('flashcards.contextChatGpt')}
+              onClick={(event) => {
+                event.stopPropagation();
+                openOutsideUrl(chatGptUrl(askText, locale));
+              }}
+            >
+              <AutoAwesomeOutlined fontSize="inherit" />
             </IconButton>
           </Tooltip>
           <SpeakButton text={speech} />
