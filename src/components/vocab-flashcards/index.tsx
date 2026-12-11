@@ -120,6 +120,8 @@ type FlashcardFaceProps = {
   grammar?: GrammarFlashcardData;
   /** Kanji review: the Japanese face has no furigana and the meaning face shows the reading. */
   readingOnMeaningFace?: boolean;
+  /** The face shown first: only there does a grammar meaning keep its nuance note. */
+  isFront?: boolean;
 };
 
 function FlashcardFace({
@@ -128,7 +130,8 @@ function FlashcardFace({
   side,
   type,
   grammar,
-  readingOnMeaningFace
+  readingOnMeaningFace,
+  isFront = false
 }: FlashcardFaceProps) {
   const { t } = useTranslation();
   const large = isLargeCard(type);
@@ -179,8 +182,10 @@ function FlashcardFace({
     return headword;
   }
 
-  // A grammar sentence may end in a note on its nuance, "(...)": it goes on its own quieter line.
+  // A grammar sentence may end in a note on its nuance, "(...)". It helps recall the Japanese, so it shows
+  // only when the meaning is the front face, on its own quieter line; as the answer the sentence stands alone.
   const noteMatch = grammar ? /^(.*\S)\s+\(([^()]+)\)$/.exec(item.meaning[locale]) : null;
+  const showNote = Boolean(noteMatch) && isFront;
   const sentence = (
     <Typography
       variant="h5"
@@ -202,7 +207,7 @@ function FlashcardFace({
       {noteMatch ? noteMatch[1] : item.meaning[locale]}
     </Typography>
   );
-  const meaning = noteMatch ? (
+  const meaning = showNote ? (
     <Stack spacing={1} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
       {sentence}
       <Typography
@@ -210,7 +215,7 @@ function FlashcardFace({
         color="text.secondary"
         sx={{ textAlign: 'center', fontSize: { xs: '1.125rem', md: '1.25rem' } }}
       >
-        ({noteMatch[2]})
+        ({noteMatch?.[2]})
       </Typography>
     </Stack>
   ) : (
@@ -347,6 +352,7 @@ export function FlipCard({
           type={type}
           grammar={grammar}
           readingOnMeaningFace={readingOnMeaningFace}
+          isFront
         />
       </Paper>
       <Paper
