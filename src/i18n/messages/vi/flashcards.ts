@@ -143,6 +143,8 @@ export const flashcards = {
   reviewImportAlongVocab: 'Từ vựng của bài cũng được thêm vào trang Ôn từ vựng.',
   reviewBack: 'Quay lại',
   reviewPracticeMissed: 'Luyện lại {count} card chưa nhớ',
+  reviewPracticeTitle: 'Lượt luyện thêm',
+  reviewPracticeBody: 'Lượt này chọn Đã nhớ hay Chưa nhớ cũng không đổi lịch ôn.',
   reviewPracticeNote: 'Chỉ để luyện thêm: chọn Đã nhớ hay Chưa nhớ cũng không đổi lịch ôn.',
   reviewTomorrowNow: 'Ôn lại ngay {count} card chưa nhớ của ngày mai'
 };
