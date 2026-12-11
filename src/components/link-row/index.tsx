@@ -22,8 +22,6 @@ type LinkRowProps = {
   highlight?: boolean;
   /** Bold subtitle, e.g. when cards are due. */
   strongSubtitle?: boolean;
-  /** Extra content under the subtitle, e.g. a progress bar. */
-  footer?: ReactNode;
 };
 
 /**
@@ -39,8 +37,7 @@ export function LinkRow({
   href,
   onClick,
   highlight = false,
-  strongSubtitle = false,
-  footer
+  strongSubtitle = false
 }: LinkRowProps) {
   const linkProps = href ? { component: Link, href } : { component: RouterLink, to: to ?? '/' };
 
@@ -79,7 +76,6 @@ export function LinkRow({
                 {subtitle}
               </Typography>
             )}
-            {footer && <Box sx={{ mt: 1, mb: 0.5 }}>{footer}</Box>}
           </Box>
           <ArrowForwardOutlined color="primary" aria-hidden sx={{ flexShrink: 0 }} />
         </Box>

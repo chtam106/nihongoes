@@ -1,7 +1,6 @@
 'use client';
 
 import { Stack, Typography } from '@mui/material';
-import { DeckProgress } from '@/components/deck-progress';
 import { Heading } from '@/components/heading';
 import { LinkRow } from '@/components/link-row';
 import { PageContainer } from '@/components/page-container';
@@ -43,7 +42,7 @@ export default function ReviewHub() {
     started.add(reviewKindOf(id));
   }
 
-  // Cards graded today per page: each row with cards today shows its own progress bar.
+  // Cards graded today per page: each row with cards today says how many, out of all of today.
   const reviewedIds = reviewedCardIdsOn(store, dayNumber());
   const reviewedOf = Object.fromEntries(REVIEW_KINDS.map((kind) => [kind, 0])) as DueCounts;
 
@@ -59,6 +58,14 @@ export default function ReviewHub() {
   ].filter((group) => group.kinds.length > 0);
 
   const subtitle = (kind: ReviewKind) => {
+    // A page with cards today (due or graded): how many were graded out of all of today.
+    if (todayKinds.includes(kind)) {
+      return t('flashcards.reviewedTodayOf', {
+        count: reviewedOf[kind],
+        total: reviewedOf[kind] + due[kind]
+      });
+    }
+
     if (started.has(kind)) {
       return t('flashcards.reviewDueToday', { count: 0 });
     }
@@ -85,19 +92,10 @@ export default function ReviewHub() {
                   key={kind}
                   icon={<ReviewKindIcon kind={kind} glyphSize={due[kind] > 0 ? 20 : 22} />}
                   title={t(REVIEW_KIND_TITLE_KEYS[kind])}
-                  subtitle={todayKinds.includes(kind) ? undefined : subtitle(kind)}
+                  subtitle={subtitle(kind)}
                   to={REVIEW_KIND_PATHS[kind]}
                   highlight={due[kind] > 0}
                   strongSubtitle={due[kind] > 0}
-                  footer={
-                    todayKinds.includes(kind) && (
-                      <DeckProgress
-                        label={t('flashcards.reviewedTodayLabel')}
-                        current={reviewedOf[kind]}
-                        total={reviewedOf[kind] + due[kind]}
-                      />
-                    )
-                  }
                 />
               ))}
             </Stack>

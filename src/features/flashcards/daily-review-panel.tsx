@@ -17,6 +17,9 @@ export function DailyReviewPanel() {
   const due = useDueReviewCount();
   const { store } = useFlashcardReviews();
 
+  // Graded today on every review page, out of all of today, as on the hub rows.
+  const reviewed = reviewedCardIdsOn(store, dayNumber()).length;
+
   if (due === 0) {
     return null;
   }
@@ -25,12 +28,7 @@ export function DailyReviewPanel() {
     <LinkRow
       icon={<EventRepeatOutlined />}
       title={t('flashcards.reviewTitle')}
-      subtitle={t(
-        reviewedCardIdsOn(store, dayNumber()).length > 0
-          ? 'flashcards.reviewDueTodayLeft'
-          : 'flashcards.reviewDueToday',
-        { count: due }
-      )}
+      subtitle={t('flashcards.reviewedTodayOf', { count: reviewed, total: reviewed + due })}
       to={routes.review}
       highlight
       strongSubtitle
