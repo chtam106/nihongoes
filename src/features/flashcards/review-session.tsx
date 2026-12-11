@@ -314,10 +314,13 @@ export function ReviewSession({
         <IconBadge>
           <TaskAltOutlined />
         </IconBadge>
+        <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
+          {t('flashcards.reviewDoneTitle')}
+        </Typography>
         <ReviewStatTiles
           good={countOf(session.history, 'good')}
           again={countOf(session.history, 'again')}
-          sx={{ maxWidth: 360, my: 1 }}
+          sx={{ maxWidth: 360, mt: 1, mb: 1 }}
         />
         {/* The summary is about this round only: tomorrow is on the page it goes back to. */}
         {practiceButton}

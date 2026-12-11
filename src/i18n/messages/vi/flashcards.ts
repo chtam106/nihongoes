@@ -138,6 +138,7 @@ export const flashcards = {
   reviewAgain: 'Chưa nhớ',
   reviewGood: 'Đã nhớ',
   reviewNothing: 'Hôm nay không còn card nào cần ôn.',
+  reviewDoneTitle: 'Hoàn thành lượt ôn',
   reviewBack: 'Quay lại',
   reviewPracticeMissed: 'Luyện lại {count} card chưa nhớ',
   reviewPracticeNote: 'Chỉ để luyện thêm: chọn Đã nhớ hay Chưa nhớ cũng không đổi lịch ôn.',
