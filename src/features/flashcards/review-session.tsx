@@ -6,7 +6,16 @@ import EventAvailableOutlined from '@mui/icons-material/EventAvailableOutlined';
 import ReplayOutlined from '@mui/icons-material/ReplayOutlined';
 import TaskAltOutlined from '@mui/icons-material/TaskAltOutlined';
 import UndoOutlined from '@mui/icons-material/UndoOutlined';
-import { Box, Button, Paper, Stack, Typography, type SxProps, type Theme } from '@mui/material';
+import {
+  Box,
+  Button,
+  Divider,
+  Paper,
+  Stack,
+  Typography,
+  type SxProps,
+  type Theme
+} from '@mui/material';
 import { alpha } from '@mui/material/styles';
 import { DeckProgress } from '@/components/deck-progress';
 import { FlashcardAsideSection, FlashcardStudyLayout } from '@/components/flashcard-study-layout';
@@ -14,7 +23,6 @@ import { KeyboardShortcutList } from '@/components/keyboard-shortcut-list';
 import { IconBadge } from '@/components/icon-badge';
 import { FlashcardStage, isOwnKeyTarget, type VocabFlashcard } from '@/components/vocab-flashcards';
 import {
-  missedCardIdsDueOn,
   reviewedCardIdsOn,
   dayNumber,
   nextReview,
@@ -56,11 +64,12 @@ type ReviewSessionProps = {
   readingOnMeaningFace?: boolean;
   /** Cards this session's page covers, for the "next review" line. Defaults to every card. */
   include?: (cardId: string) => boolean;
-  /** Set to offer, once nothing is left today, to review tomorrow's missed cards now. */
-  onReviewTomorrow?: (cardIds: string[]) => void;
   /** Set to offer a way back from the summary to the page as it opens (start card or nothing-due card). */
   onBack?: () => void;
-  /** Set to offer, after a round with misses, to practise those cards again without grading them. */
+  /**
+   * Set to offer a practice round (grades do not change the schedule): the misses after a
+   * round, or every card reviewed today once nothing is left.
+   */
   onPracticeMissed?: (cardIds: string[]) => void;
   /** Practice round: grading does not change the schedule, so the cards still come back tomorrow. */
   practice?: boolean;
@@ -156,7 +165,6 @@ export function ReviewSession({
   defaultFront,
   readingOnMeaningFace,
   include = includeEvery,
-  onReviewTomorrow,
   onPracticeMissed,
   onBack,
   practice = false
@@ -260,8 +268,8 @@ export function ReviewSession({
     const reviewed = session.history.length;
     const today = dayNumber();
     const upcoming = nextReview(store, today, include);
-    const tomorrowIds = missedCardIdsDueOn(store, today + 1).filter(include);
-    const reviewedToday = reviewedCardIdsOn(store, today).filter(include).length;
+    const reviewedTodayIds = reviewedCardIdsOn(store, today).filter(include);
+    const reviewedToday = reviewedTodayIds.length;
 
     const nextLine = upcoming && (
       <Typography variant="body1" color="text.secondary">
@@ -279,13 +287,13 @@ export function ReviewSession({
         session.history.filter((entry) => entry.action === 'again').map((entry) => entry.cardId)
       )
     ];
-    const reviewTomorrowButton = onReviewTomorrow && tomorrowIds.length > 0 && (
+    const practiceTodayButton = onPracticeMissed && reviewedToday > 0 && (
       <Button
-        variant="contained"
-        onClick={() => onReviewTomorrow(tomorrowIds)}
+        variant="outlined"
+        onClick={() => onPracticeMissed(reviewedTodayIds)}
         sx={{ textTransform: 'none' }}
       >
-        {t('flashcards.reviewTomorrowNow', { count: tomorrowIds.length })}
+        {t('flashcards.reviewPracticeToday', { count: reviewedToday })}
       </Button>
     );
     const practiceButton = onPracticeMissed && missedIds.length > 0 && (
@@ -303,16 +311,30 @@ export function ReviewSession({
           <IconBadge>
             <EventAvailableOutlined />
           </IconBadge>
-          <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
-            {t('flashcards.reviewNothing')}
-          </Typography>
-          {reviewedToday > 0 && (
-            <Typography variant="body1">
-              {t('flashcards.reviewedToday', { count: reviewedToday })}
+          {/* Nothing graded today: say so. Otherwise the full bar says it is all done. */}
+          {reviewedToday === 0 && (
+            <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
+              {t('flashcards.reviewNothing')}
             </Typography>
           )}
+          {/* Everything for today is done: the same bar as on the start card, full. */}
+          {reviewedToday > 0 && (
+            <Box sx={{ width: '100%', maxWidth: 360 }}>
+              <DeckProgress
+                label={t('flashcards.reviewedTodayLabel')}
+                current={reviewedToday}
+                total={reviewedToday}
+              />
+            </Box>
+          )}
+          {/* Practise today's cards again; the grades do not change the schedule. */}
+          {practiceTodayButton}
+          {practiceTodayButton && <HintText>{t('flashcards.reviewPracticeNote')}</HintText>}
+          {/* A line between today (the bar, practice) and what comes next. */}
+          {reviewedToday > 0 && Boolean(nextLine) && (
+            <Divider flexItem sx={{ alignSelf: 'center', width: '100%', maxWidth: 360, my: 1 }} />
+          )}
           {nextLine}
-          {reviewTomorrowButton}
         </Paper>
       );
     }

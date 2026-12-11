@@ -16,7 +16,6 @@ import {
   removeCard,
   restoreCard,
   REVIEW_POOL_SIZE_KEY,
-  reviewEarly,
   sanitizeReviewPoolSizes,
   type ReviewPoolSizes,
   sanitizeReviewStore,
@@ -128,14 +127,6 @@ export function useFlashcardReviews() {
     [setStore]
   );
 
-  // Pull cards due later forward to today, to review them now.
-  const reviewNow = useCallback(
-    (cardIds: readonly string[]) => {
-      setStore((previous) => reviewEarly(previous, cardIds, dayNumber()));
-    },
-    [setStore]
-  );
-
   // A page's pool size changed: cards a pool moved go back to their day before it.
   const releasePoolsOf = useCallback(
     (kind: string) => {
@@ -153,7 +144,6 @@ export function useFlashcardReviews() {
     add,
     addAll,
     removeAll,
-    restore,
-    reviewNow
+    restore
   };
 }

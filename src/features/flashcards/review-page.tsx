@@ -164,7 +164,7 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   const ready = useClientReady();
   const { collections } = useFlashcardCollections();
   const { resolveCards } = useFlashcardDefaults();
-  const { store, reviewNow, addAll } = useFlashcardReviews();
+  const { store, addAll } = useFlashcardReviews();
   const [sharedFront, setSharedFront] = usePersistentState<FlashcardFront>(
     FLASHCARD_COLLECTIONS_FRONT_KEY,
     DEFAULT_COLLECTION_FRONT,
@@ -316,13 +316,6 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
             readingOnMeaningFace={kind === 'kanji'}
             include={(id) => reviewKindOf(id) === kind}
             practice={practiceIds !== null}
-            onReviewTomorrow={(ids) => {
-              // Due today now, so the new round picks them up, straight away.
-              reviewNow(ids);
-              setPracticeIds(null);
-              setRound((value) => value + 1);
-              setSessionOpen(true);
-            }}
             onBack={() => {
               setPracticeIds(null);
               setRound((value) => value + 1);
