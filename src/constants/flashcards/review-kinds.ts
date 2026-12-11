@@ -57,6 +57,15 @@ export const REVIEW_KIND_IMPORT_KEYS: Record<ReviewKind, string> = {
 };
 
 /** The import dialog's starting group on each page that has the dialog. */
+/**
+ * Kinds a lesson import brings along: adding a JLPT lesson on the vocabulary page also
+ * adds its grammar, and the other way round.
+ */
+export const REVIEW_KIND_IMPORT_ALONG: Partial<Record<ReviewKind, readonly ReviewKind[]>> = {
+  vocab: ['grammar'],
+  grammar: ['vocab']
+};
+
 export const REVIEW_KIND_IMPORT_GROUPS: Partial<Record<ReviewKind, string>> = {
   vocab: 'n5',
   kanji: 'grade-1',

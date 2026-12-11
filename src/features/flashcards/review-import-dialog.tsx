@@ -32,12 +32,14 @@ import {
 } from '@/constants/flashcards/default-collection-groups.ts';
 import { isCourseLevel } from '@/constants/courses/levels.ts';
 import {
+  REVIEW_KIND_IMPORT_ALONG,
   REVIEW_KIND_IMPORT_GROUPS,
   REVIEW_KIND_IMPORT_KEYS
 } from '@/constants/flashcards/review-kinds.ts';
 import { useFlashcardCollections } from '@/features/flashcards/use-flashcard-collections.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { HintText } from '@/components/hint-text';
 
 const MINE_GROUP_KEY = 'mine';
 const DEFAULT_GROUP_KEY = 'n5';
@@ -73,24 +75,30 @@ type ReviewImportDialogProps = {
   onImported?: () => void;
 };
 
-/** A collection's cards of one kind, each followed by its related cards (a kanji's example words). */
+/** The note naming the review page a lesson import also fills. */
+const REVIEW_IMPORT_ALONG_NOTE_KEYS: Partial<Record<ReviewKind, string>> = {
+  vocab: 'flashcards.reviewImportAlongGrammar',
+  grammar: 'flashcards.reviewImportAlongVocab'
+};
+
+/** A collection's cards of the given kinds, each followed by its related cards (a kanji's example words). */
 function importCards(
   cards: readonly FlashcardCard[],
-  kind: ReviewKind,
+  kinds: readonly ReviewKind[],
   relatedCardIds: Readonly<Record<string, readonly string[]>> | undefined
 ): FlashcardCard[] {
   const seen = new Set<string>();
   const result: FlashcardCard[] = [];
 
   for (const card of cards) {
-    if (reviewKindOf(card.id) !== kind) {
+    if (!kinds.includes(reviewKindOf(card.id))) {
       continue;
     }
 
     const related = (relatedCardIds?.[card.id] ?? []).flatMap((id) => flashcardCard(id) ?? []);
 
     for (const item of [card, ...related]) {
-      if (!seen.has(item.id) && reviewKindOf(item.id) === kind) {
+      if (!seen.has(item.id) && kinds.includes(reviewKindOf(item.id))) {
         seen.add(item.id);
         result.push(item);
       }
@@ -115,13 +123,20 @@ export function ReviewImportDialog({
   const { t, locale } = useTranslation();
   const { collections: allCollections } = useFlashcardCollections();
   const { store, addAll } = useFlashcardReviews();
-  // Each collection keeps only this page's kind of card; one left with none is not offered.
+  // Each collection keeps this page's kind of card plus the kinds it brings along (a lesson's
+  // vocabulary and grammar go together); one with none of this page's kind is not offered.
   const collections = useMemo<FlashcardCollection[]>(
     () =>
-      allCollections.map((collection) => ({
-        ...collection,
-        cards: importCards(collection.cards, kind, relatedCardIds)
-      })),
+      allCollections
+        .filter((collection) => collection.cards.some((card) => reviewKindOf(card.id) === kind))
+        .map((collection) => ({
+          ...collection,
+          cards: importCards(
+            collection.cards,
+            [kind, ...(REVIEW_KIND_IMPORT_ALONG[kind] ?? [])],
+            relatedCardIds
+          )
+        })),
     [allCollections, kind, relatedCardIds]
   );
   const groups = useMemo<DefaultCollectionGroup[]>(() => {
@@ -214,6 +229,10 @@ export function ReviewImportDialog({
           <Typography variant="body1" color="text.secondary">
             {t('flashcards.reviewImportLead')}
           </Typography>
+          {/* A lesson's vocabulary and grammar go on their own review pages together. */}
+          {kind in REVIEW_IMPORT_ALONG_NOTE_KEYS && (
+            <HintText sx={{ mt: -1 }}>{t(REVIEW_IMPORT_ALONG_NOTE_KEYS[kind] ?? '')}</HintText>
+          )}
           {group && (
             <FormControl size="small" sx={{ minWidth: 220, alignSelf: 'flex-start' }}>
               <InputLabel id="review-import-group-label">
