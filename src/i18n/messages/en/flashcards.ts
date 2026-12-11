@@ -102,7 +102,8 @@ export const flashcards = {
   reviewImportGrammar: 'Add grammar to the review list',
   reviewImportHiragana: 'Add hiragana to the review list',
   reviewImportKatakana: 'Add katakana to the review list',
-  reviewImportLead: 'Every card in the lessons you pick is due today.',
+  reviewImportLead:
+    'New cards are scheduled from today. If today already has your daily number of cards, the rest move to the following days.',
   reviewImportGroup: 'Group',
   reviewImportAllGroup: 'Whole group',
   reviewImportAdd: 'Add to review list',

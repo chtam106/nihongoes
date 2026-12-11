@@ -100,7 +100,8 @@ export const flashcards = {
   reviewImportGrammar: 'Thêm ngữ pháp vào danh sách ôn tập',
   reviewImportHiragana: 'Thêm hiragana vào danh sách ôn tập',
   reviewImportKatakana: 'Thêm katakana vào danh sách ôn tập',
-  reviewImportLead: 'Mọi card trong các bài đã chọn sẽ cần ôn ngay hôm nay.',
+  reviewImportLead:
+    'Card mới được xếp lịch ôn từ hôm nay. Nếu hôm nay đã đủ số card ôn mỗi ngày, phần còn lại chuyển sang các ngày sau.',
   reviewImportGroup: 'Nhóm',
   reviewImportAllGroup: 'Chọn cả nhóm',
   reviewImportAdd: 'Thêm vào danh sách ôn tập',
