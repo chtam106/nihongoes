@@ -184,9 +184,11 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   const [importOpen, setImportOpen] = useState(false);
   // The session (first card) opens on Start, not on page load.
   const [sessionOpen, setSessionOpen] = useState(false);
+  // The missed cards of the round just finished, practised again: their schedule stays as it is.
+  const [practiceIds, setPracticeIds] = useState<string[] | null>(null);
   const started = Object.keys(store.cards).some((id) => reviewKindOf(id) === kind);
   const dueIds = dueCardIds(store, dayNumber()).filter((id) => reviewKindOf(id) === kind);
-  const cards = dueReviewCards(dueIds, collections, resolveCards);
+  const cards = dueReviewCards(practiceIds ?? dueIds, collections, resolveCards);
   // A chart page (hiragana, katakana) has its whole chart ready; nothing is scheduled until Start.
   const chartId = REVIEW_KIND_CHART_COLLECTIONS[kind];
   const chartIds = chartId
@@ -199,6 +201,7 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   // Start on a chart page already means start now: no second Start card, and no "added" modal.
   const startChart = () => {
     addAll(missingChartIds, { silent: true });
+    setPracticeIds(null);
     setRound((value) => value + 1);
     setSessionOpen(true);
   };
@@ -206,6 +209,7 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   // Adding the rest of a part-started chart is an add: it keeps the "added" modal.
   const addChartRest = () => {
     addAll(missingChartIds);
+    setPracticeIds(null);
     setRound((value) => value + 1);
   };
 
@@ -234,6 +238,7 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
             onChange={() => {
               setRound((value) => value + 1);
               setSessionOpen(false);
+              setPracticeIds(null);
             }}
           />
         )}
@@ -292,11 +297,22 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
             defaultFront={defaultFront}
             readingOnMeaningFace={kind === 'kanji'}
             include={(id) => reviewKindOf(id) === kind}
+            practice={practiceIds !== null}
             onReviewTomorrow={(ids) => {
-              // Due today now, so the new round picks them up.
+              // Due today now, so the new round picks them up, straight away.
               reviewNow(ids);
+              setPracticeIds(null);
               setRound((value) => value + 1);
-              // Straight into the round: the learner already asked for it.
+              setSessionOpen(true);
+            }}
+            onBack={() => {
+              setPracticeIds(null);
+              setRound((value) => value + 1);
+              setSessionOpen(false);
+            }}
+            onPracticeMissed={(ids) => {
+              setPracticeIds(ids);
+              setRound((value) => value + 1);
               setSessionOpen(true);
             }}
           />
@@ -307,7 +323,10 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
             relatedCardIds={relatedCardIds}
             open={importOpen}
             onClose={() => setImportOpen(false)}
-            onImported={() => setRound((value) => value + 1)}
+            onImported={() => {
+              setRound((value) => value + 1);
+              setPracticeIds(null);
+            }}
           />
         )}
       </Stack>
