@@ -1,8 +1,10 @@
 'use client';
 
 import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
+import AutoAwesomeOutlined from '@mui/icons-material/AutoAwesomeOutlined';
 import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
-import { Box, Button, IconButton, Paper, Stack, Typography } from '@mui/material';
+import TranslateOutlined from '@mui/icons-material/TranslateOutlined';
+import { Box, Button, IconButton, Paper, Stack, Tooltip, Typography } from '@mui/material';
 import {
   DEFAULT_COLLECTION_FRONT,
   FLASHCARD_AUTO_SPEAK_KEY,
@@ -14,7 +16,12 @@ import { FuriganaText } from '@/components/furigana-text';
 import { GrammarPatternChip } from '@/components/grammar-pattern-chip';
 import { SaveableCard, type StudyMenuOptions } from '@/features/flashcards/save-card-gesture.tsx';
 import { hasOpenDialog } from '@/features/flashcards/selection-save.tsx';
-import { openStudyMenu } from '@/features/flashcards/study-menu.ts';
+import {
+  chatGptUrl,
+  googleTranslateUrl,
+  openOutsideUrl,
+  openStudyMenu
+} from '@/features/flashcards/study-menu.ts';
 import { DeckProgress } from '@/components/deck-progress';
 import { FlashcardAsideSection, FlashcardStudyLayout } from '@/components/flashcard-study-layout';
 import { KeyboardShortcutList } from '@/components/keyboard-shortcut-list';
@@ -440,10 +447,14 @@ export function FlashcardStage({
     }
   }, [onSpokenFace, showing, speech, autoSpeak]);
 
-  // D reads the card aloud, like the speaker.
+  // D reads the card aloud, like the speaker; C and G open ChatGPT and Google Translate, like their buttons.
+  const askText = item.kanji ?? item.kana;
+
   useEffect(() => {
     const onKeyDown = (event: globalThis.KeyboardEvent) => {
-      if (event.key !== 'd' && event.key !== 'D') {
+      const key = event.key.toLowerCase();
+
+      if (key !== 'd' && key !== 'c' && key !== 'g') {
         return;
       }
 
@@ -461,13 +472,24 @@ export function FlashcardStage({
       }
 
       event.preventDefault();
+
+      if (key === 'c') {
+        openOutsideUrl(chatGptUrl(askText, locale));
+        return;
+      }
+
+      if (key === 'g') {
+        openOutsideUrl(googleTranslateUrl(askText, locale));
+        return;
+      }
+
       speakJapanese(speech);
     };
 
     window.addEventListener('keydown', onKeyDown);
 
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [speech]);
+  }, [speech, askText, locale]);
 
   // The ⋯ button, a right-click and a long press all offer these.
   const menuOptions: StudyMenuOptions = {
@@ -477,7 +499,8 @@ export function FlashcardStage({
       face: defaultFront === 'meaning' ? 'ja' : 'meaning',
       toggle: () => onFrontChange(front === 'meaning' ? 'ja' : 'meaning')
     },
-    autoSpeak: { on: autoSpeak, toggle: () => setAutoSpeak(!autoSpeak) }
+    autoSpeak: { on: autoSpeak, toggle: () => setAutoSpeak(!autoSpeak) },
+    outsideOnCard: true
   };
 
   return (
@@ -555,6 +578,30 @@ export function FlashcardStage({
             <MoreHorizOutlined fontSize="inherit" />
           </IconButton>
           <CopyButton text={item.kanji ?? item.kana} />
+          <Tooltip title={t('flashcards.contextChatGpt')}>
+            <IconButton
+              size="small"
+              aria-label={t('flashcards.contextChatGpt')}
+              onClick={(event) => {
+                event.stopPropagation();
+                openOutsideUrl(chatGptUrl(askText, locale));
+              }}
+            >
+              <AutoAwesomeOutlined fontSize="inherit" />
+            </IconButton>
+          </Tooltip>
+          <Tooltip title={t('flashcards.contextGoogleTranslate')}>
+            <IconButton
+              size="small"
+              aria-label={t('flashcards.contextGoogleTranslate')}
+              onClick={(event) => {
+                event.stopPropagation();
+                openOutsideUrl(googleTranslateUrl(askText, locale));
+              }}
+            >
+              <TranslateOutlined fontSize="inherit" />
+            </IconButton>
+          </Tooltip>
           <SpeakButton text={speech} />
         </Box>
       </Box>
@@ -639,7 +686,9 @@ export function VocabFlashcards({
           shortcuts={[
             { keys: t('flashcards.shortcutSpace'), label: t('flashcards.shortcutFlip') },
             { keys: '→', label: t('flashcards.shortcutNext') },
-            { keys: 'D', label: t('flashcards.shortcutSpeak') }
+            { keys: 'D', label: t('flashcards.shortcutSpeak') },
+            { keys: 'C', label: t('flashcards.contextChatGpt') },
+            { keys: 'G', label: t('flashcards.contextGoogleTranslate') }
           ]}
         />
       </FlashcardAsideSection>

@@ -29,6 +29,7 @@ import {
   cardAskText,
   chatGptUrl,
   googleTranslateUrl,
+  openOutsideUrl,
   readSaveCard,
   STUDY_LAYER_Z_INDEX,
   STUDY_MENU_EVENT,
@@ -39,7 +40,6 @@ import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews
 import { useTranslation } from '@/i18n/use-translation.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { copyToClipboard } from '@/utils/clipboard.ts';
-import { isMobileOs } from '@/utils/mobile-os.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 
 export function hasOpenDialog() {
@@ -362,15 +362,7 @@ export function SelectionSave() {
       return;
     }
 
-    const url = buildUrl(text, locale);
-
-    // A phone handles a new tab badly (and may hand off to the app), so stay in this tab there.
-    if (isMobileOs()) {
-      window.location.assign(url);
-      return;
-    }
-
-    window.open(url, '_blank', 'noopener,noreferrer');
+    openOutsideUrl(buildUrl(text, locale));
   };
 
   const activeCard = savedCard ?? clip;
@@ -482,22 +474,32 @@ export function SelectionSave() {
               {menuCardOnList ? t('flashcards.reviewRemove') : t('flashcards.reviewAdd')}
             </MenuItem>
           )}
-          <MenuItem
-            disabled={!menu.askText}
-            onClick={() => openOutside(chatGptUrl)}
-            sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
-          >
-            {t('flashcards.contextChatGpt')}
-            <OpenInNewOutlined aria-hidden sx={{ fontSize: '1.25rem', color: 'text.secondary' }} />
-          </MenuItem>
-          <MenuItem
-            disabled={!menu.askText}
-            onClick={() => openOutside(googleTranslateUrl)}
-            sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
-          >
-            {t('flashcards.contextGoogleTranslate')}
-            <OpenInNewOutlined aria-hidden sx={{ fontSize: '1.25rem', color: 'text.secondary' }} />
-          </MenuItem>
+          {!menu.outsideOnCard && (
+            <>
+              <MenuItem
+                disabled={!menu.askText}
+                onClick={() => openOutside(chatGptUrl)}
+                sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
+              >
+                {t('flashcards.contextChatGpt')}
+                <OpenInNewOutlined
+                  aria-hidden
+                  sx={{ fontSize: '1.25rem', color: 'text.secondary' }}
+                />
+              </MenuItem>
+              <MenuItem
+                disabled={!menu.askText}
+                onClick={() => openOutside(googleTranslateUrl)}
+                sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
+              >
+                {t('flashcards.contextGoogleTranslate')}
+                <OpenInNewOutlined
+                  aria-hidden
+                  sx={{ fontSize: '1.25rem', color: 'text.secondary' }}
+                />
+              </MenuItem>
+            </>
+          )}
         </Menu>
       )}
       <SaveToCollectionDialogView

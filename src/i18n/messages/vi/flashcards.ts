@@ -79,7 +79,7 @@ export const flashcards = {
   grammarDetailsClose: 'Đóng',
   reviewFlipHint: 'Bấm vào card để lật mặt.',
   reviewHowTo:
-    'Bấm vào card để lật mặt. Phím tắt: phím cách để lật card, 1-2 để chọn, Z để hoàn tác, D để đọc to. Trên điện thoại: vuốt phải là Đã nhớ, vuốt trái là Chưa nhớ.',
+    'Bấm vào card để lật mặt. Phím tắt: phím cách để lật card, 1-2 để chọn, Z để hoàn tác, D để đọc to, C để mở ChatGPT, G để mở Google Translate. Trên điện thoại: vuốt phải là Đã nhớ, vuốt trái là Chưa nhớ.',
   missesQueued: 'Các card trả lời sai sẽ được ôn lại vào ngày mai trong',
   reviewDueBadge: '{count} card cần ôn hôm nay',
   reviewPoolSize: 'Số card ôn mỗi ngày',
