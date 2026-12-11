@@ -89,6 +89,8 @@ export const flashcards = {
   reviewPoolSizeUnlimited: 'No limit',
   reviewDueToday:
     '{count, plural, =0 {No cards due today.} one {# card due today.} other {# cards due today.}}',
+  reviewDueTodayLeft:
+    '{count, plural, =0 {All done for today.} one {# card left today.} other {# cards left today.}}',
   reviewEmptyVocabTitle: 'Your vocabulary review list is empty',
   reviewEmptyKanjiTitle: 'Your kanji review list is empty',
   reviewEmptyRadicalTitle: 'Your radical review list is empty',
@@ -147,6 +149,8 @@ export const flashcards = {
   reviewDoneTitle: 'Round complete',
   reviewImportAlongGrammar: 'The lesson grammar is added to the grammar review page too.',
   reviewImportAlongVocab: 'The lesson vocabulary is added to the vocabulary review page too.',
+  reviewedToday: '{count, plural, one {Reviewed # card today.} other {Reviewed # cards today.}}',
+  reviewedTodayLabel: 'Reviewed today',
   reviewBack: 'Back',
   reviewPracticeMissed:
     '{count, plural, one {Practise the missed card again} other {Practise the # missed cards again}}',

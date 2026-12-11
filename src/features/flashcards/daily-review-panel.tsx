@@ -3,7 +3,9 @@
 import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
 import { LinkRow } from '@/components/link-row';
 import { routes } from '@/constants/routes.ts';
+import { dayNumber, reviewedCardIdsOn } from '@/constants/flashcards/srs.ts';
 import { useDueReviewCount } from '@/features/flashcards/use-due-review-count.ts';
+import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
 /**
@@ -13,6 +15,7 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 export function DailyReviewPanel() {
   const { t } = useTranslation();
   const due = useDueReviewCount();
+  const { store } = useFlashcardReviews();
 
   if (due === 0) {
     return null;
@@ -22,7 +25,12 @@ export function DailyReviewPanel() {
     <LinkRow
       icon={<EventRepeatOutlined />}
       title={t('flashcards.reviewTitle')}
-      subtitle={t('flashcards.reviewDueToday', { count: due })}
+      subtitle={t(
+        reviewedCardIdsOn(store, dayNumber()).length > 0
+          ? 'flashcards.reviewDueTodayLeft'
+          : 'flashcards.reviewDueToday',
+        { count: due }
+      )}
       to={routes.review}
       highlight
       strongSubtitle

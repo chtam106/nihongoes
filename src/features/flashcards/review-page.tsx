@@ -4,7 +4,8 @@ import { useState, useSyncExternalStore } from 'react';
 import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
 import PlayArrowRounded from '@mui/icons-material/PlayArrowRounded';
 import PlaylistAddOutlined from '@mui/icons-material/PlaylistAddOutlined';
-import { Button, Paper, Stack, Typography } from '@mui/material';
+import { Box, Button, Paper, Stack, Typography } from '@mui/material';
+import { DeckProgress } from '@/components/deck-progress';
 import { Heading } from '@/components/heading';
 import { HintText } from '@/components/hint-text';
 import { IconBadge } from '@/components/icon-badge';
@@ -29,7 +30,7 @@ import {
   REVIEW_KIND_TITLE_KEYS,
   SCRIPT_REVIEW_KINDS
 } from '@/constants/flashcards/review-kinds.ts';
-import { dayNumber, dueCardIds } from '@/constants/flashcards/srs.ts';
+import { dayNumber, dueCardIds, reviewedCardIdsOn } from '@/constants/flashcards/srs.ts';
 import {
   FlashcardDefaultsProvider,
   useFlashcardDefaults
@@ -188,6 +189,9 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   const [practiceIds, setPracticeIds] = useState<string[] | null>(null);
   const started = Object.keys(store.cards).some((id) => reviewKindOf(id) === kind);
   const dueIds = dueCardIds(store, dayNumber()).filter((id) => reviewKindOf(id) === kind);
+  const reviewedToday = reviewedCardIdsOn(store, dayNumber()).filter(
+    (id) => reviewKindOf(id) === kind
+  ).length;
   const cards = dueReviewCards(practiceIds ?? dueIds, collections, resolveCards);
   // A chart page (hiragana, katakana) has its whole chart ready; nothing is scheduled until Start.
   const chartId = REVIEW_KIND_CHART_COLLECTIONS[kind];
@@ -232,6 +236,7 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
           </Stack>
         )}
         {/* Each page keeps its own daily pool size; a change starts over from the Start card. */}
+        {/* Each page keeps its own daily pool size; a change starts over from the Start card. */}
         {ready && started && (
           <ReviewPoolSizeSelect
             kind={kind}
@@ -274,8 +279,23 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
               <EventRepeatOutlined />
             </IconBadge>
             <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
-              {t('flashcards.reviewDueToday', { count: dueIds.length })}
+              {t(
+                reviewedToday > 0 ? 'flashcards.reviewDueTodayLeft' : 'flashcards.reviewDueToday',
+                {
+                  count: dueIds.length
+                }
+              )}
             </Typography>
+            {/* Today so far: cards graded out of every card of today. */}
+            {reviewedToday > 0 && (
+              <Box sx={{ width: '100%', maxWidth: 360 }}>
+                <DeckProgress
+                  label={t('flashcards.reviewedTodayLabel')}
+                  current={reviewedToday}
+                  total={reviewedToday + dueIds.length}
+                />
+              </Box>
+            )}
             <Button
               variant="contained"
               size="large"

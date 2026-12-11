@@ -7,6 +7,8 @@ type DeckProgressProps = {
   /** 1-based position of the card on screen. */
   current: number;
   total: number;
+  /** Label on the left. Defaults to "Progress". */
+  label?: string;
 };
 
 /**
@@ -14,7 +16,7 @@ type DeckProgressProps = {
  * grey) over a thin rounded sakura bar that fills as the cards go by. Same width
  * as the card, so the two read as one unit.
  */
-export function DeckProgress({ current, total }: DeckProgressProps) {
+export function DeckProgress({ current, total, label }: DeckProgressProps) {
   const { t } = useTranslation();
   const percent = total > 0 ? Math.min(100, (current / total) * 100) : 0;
 
@@ -30,7 +32,7 @@ export function DeckProgress({ current, total }: DeckProgressProps) {
         }}
       >
         <Typography variant="body1" color="text.secondary" sx={{ fontWeight: 500 }}>
-          {t('course.deckProgressLabel')}
+          {label ?? t('course.deckProgressLabel')}
         </Typography>
         <Typography variant="body1" color="text.secondary" aria-hidden>
           <Box
