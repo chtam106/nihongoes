@@ -6,16 +6,7 @@ import EventAvailableOutlined from '@mui/icons-material/EventAvailableOutlined';
 import ReplayOutlined from '@mui/icons-material/ReplayOutlined';
 import TaskAltOutlined from '@mui/icons-material/TaskAltOutlined';
 import UndoOutlined from '@mui/icons-material/UndoOutlined';
-import {
-  Box,
-  Button,
-  Divider,
-  Paper,
-  Stack,
-  Typography,
-  type SxProps,
-  type Theme
-} from '@mui/material';
+import { Box, Button, Paper, Stack, Typography, type SxProps, type Theme } from '@mui/material';
 import { alpha } from '@mui/material/styles';
 import { DeckProgress } from '@/components/deck-progress';
 import { FlashcardAsideSection, FlashcardStudyLayout } from '@/components/flashcard-study-layout';
@@ -26,7 +17,6 @@ import {
   isMissed,
   reviewedCardIdsOn,
   dayNumber,
-  nextReview,
   type ReviewCard,
   type ReviewGrade
 } from '@/constants/flashcards/srs.ts';
@@ -268,20 +258,8 @@ export function ReviewSession({
   if (finished) {
     const reviewed = session.history.length;
     const today = dayNumber();
-    const upcoming = nextReview(store, today, include);
     const reviewedTodayIds = reviewedCardIdsOn(store, today).filter(include);
     const reviewedToday = reviewedTodayIds.length;
-
-    const nextLine = upcoming && (
-      <Typography variant="body1" color="text.secondary">
-        {upcoming.day === today + 1
-          ? t('flashcards.reviewNextTomorrow', { count: upcoming.count })
-          : t('flashcards.reviewNextIn', {
-              days: upcoming.day - today,
-              count: upcoming.count
-            })}
-      </Typography>
-    );
 
     const missedIds = [
       ...new Set(
@@ -316,6 +294,7 @@ export function ReviewSession({
     const practiceButton = onPracticeMissed && missedIds.length > 0 && (
       <Button
         variant="outlined"
+        fullWidth
         onClick={() => onPracticeMissed(missedIds)}
         sx={{ textTransform: 'none' }}
       >
@@ -328,35 +307,19 @@ export function ReviewSession({
           <IconBadge>
             <EventAvailableOutlined />
           </IconBadge>
-          {/* Nothing graded today: say so. Otherwise the full bar says it is all done. */}
-          {reviewedToday === 0 && (
-            <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
-              {t('flashcards.reviewNothing')}
-            </Typography>
-          )}
-          {/* Everything for today is done: the same bar as on the start card, full. */}
-          {reviewedToday > 0 && (
-            <Box sx={{ width: '100%', maxWidth: 360 }}>
-              <DeckProgress
-                label={t('flashcards.reviewedTodayLabel')}
-                current={reviewedToday}
-                total={reviewedToday}
-              />
-            </Box>
-          )}
+          <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
+            {t('flashcards.reviewNothing')}
+          </Typography>
+          {/* The numbers (today, next review) are in the stats card under this one. */}
           {/* Practise today's cards (all, or only the missed ones) again; grades do not change the schedule. */}
+          {/* The note sits in the same 360px column as the buttons, left-aligned, so it does not stick out. */}
           {practiceTodayButton && (
             <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360 }}>
               {practiceMissedTodayButton}
               {practiceTodayButton}
+              <HintText sx={{ textAlign: 'left' }}>{t('flashcards.reviewPracticeNote')}</HintText>
             </Stack>
           )}
-          {practiceTodayButton && <HintText>{t('flashcards.reviewPracticeNote')}</HintText>}
-          {/* A line between today (the bar, practice) and what comes next. */}
-          {reviewedToday > 0 && Boolean(nextLine) && (
-            <Divider flexItem sx={{ alignSelf: 'center', width: '100%', maxWidth: 360, my: 1 }} />
-          )}
-          {nextLine}
         </Paper>
       );
     }
@@ -375,8 +338,12 @@ export function ReviewSession({
           sx={{ maxWidth: 360, mt: 1, mb: 1 }}
         />
         {/* The summary is about this round only: tomorrow is on the page it goes back to. */}
-        {practiceButton}
-        {practiceButton && <HintText>{t('flashcards.reviewPracticeNote')}</HintText>}
+        {practiceButton && (
+          <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360 }}>
+            {practiceButton}
+            <HintText sx={{ textAlign: 'left' }}>{t('flashcards.reviewPracticeNote')}</HintText>
+          </Stack>
+        )}
         {onBack && (
           <Button
             startIcon={<ArrowBackOutlined />}
@@ -418,87 +385,91 @@ export function ReviewSession({
   );
 
   return (
-    <FlashcardStudyLayout aside={aside}>
-      {/* Gap, not margins: the hidden progress above the card leaves no space, so the card lines up with the side panel. */}
-      <Stack spacing={2} useFlexGap sx={{ width: '100%', alignItems: 'center' }}>
-        {/* A practice round says so up front, as a sakura reminder row like the home page ones. */}
-        {practice && (
-          <Box
-            role="note"
-            sx={[
-              highlightSurfaceSx,
-              {
-                width: '100%',
-                maxWidth: FLASHCARD_MAX_WIDTH,
-                px: 2,
-                py: 1,
-                display: 'flex',
-                alignItems: 'center',
-                gap: 1.5,
-                '&:hover': {}
-              }
-            ]}
-          >
-            <Box aria-hidden sx={highlightIconSx}>
-              <ReplayOutlined />
-            </Box>
-            <Box sx={{ minWidth: 0 }}>
-              <Typography variant="body1" sx={{ fontWeight: 600, color: 'primary.main' }}>
-                {t('flashcards.reviewPracticeTitle')}
-              </Typography>
-              <Typography variant="body1">{t('flashcards.reviewPracticeBody')}</Typography>
-            </Box>
-          </Box>
-        )}
-        {/* From lg the progress sits in the side panel. */}
-        <Box sx={{ width: '100%', display: { xs: 'flex', lg: 'none' }, justifyContent: 'center' }}>
-          <DeckProgress current={session.index + 1} total={queue.length} />
-        </Box>
-
-        <FlashcardStage
-          card={card}
-          position={session.history.length}
-          locale={locale}
-          front={front}
-          flipped={session.flipped}
-          onFlip={(flipped) => setSession((previous) => ({ ...previous, flipped }))}
-          onSwipeLeft={() => act('again')}
-          onSwipeRight={() => act('good')}
-          onFrontChange={onFrontChange}
-          defaultFront={defaultFront}
-          readingOnMeaningFace={readingOnMeaningFace}
-        />
-
+    <Stack spacing={2}>
+      {/* A practice round says so up front, as a sakura reminder row like the home page ones, across the
+        full content width above the card and the side panel (not inside the card column). */}
+      {practice && (
         <Box
-          role="group"
-          aria-label={t('flashcards.reviewGradeLabel')}
-          sx={{
-            // 32px above, with the 16px gap.
-            '&&': { mt: 2 },
-            width: '100%',
-            maxWidth: FLASHCARD_MAX_WIDTH,
-            display: 'grid',
-            gridTemplateColumns: '1fr',
-            gap: 2
-          }}
+          role="note"
+          sx={[
+            highlightSurfaceSx,
+            {
+              width: '100%',
+              px: 2,
+              py: 1,
+              display: 'flex',
+              alignItems: 'center',
+              gap: 1.5,
+              '&:hover': {}
+            }
+          ]}
         >
-          {/* "Got it" on top; keys follow the button order (1 = got it, 2 = not yet). */}
-          {GRADE_KEY_ORDER.map((value, index) => (
-            <Button
-              key={value}
-              variant="outlined"
-              color={GRADE_COLORS[value]}
-              onClick={() => act(value)}
-              aria-keyshortcuts={String(index + 1)}
-              sx={buttonSx}
-            >
-              {t(GRADE_LABEL_KEYS[value])}
-            </Button>
-          ))}
+          <Box aria-hidden sx={highlightIconSx}>
+            <ReplayOutlined />
+          </Box>
+          <Box sx={{ minWidth: 0 }}>
+            <Typography variant="body1" sx={{ fontWeight: 600, color: 'primary.main' }}>
+              {t('flashcards.reviewPracticeTitle')}
+            </Typography>
+            <Typography variant="body1">{t('flashcards.reviewPracticeBody')}</Typography>
+          </Box>
         </Box>
+      )}
+      <FlashcardStudyLayout aside={aside}>
+        {/* Gap, not margins: the hidden progress above the card leaves no space, so the card lines up with the side panel. */}
+        <Stack spacing={2} useFlexGap sx={{ width: '100%', alignItems: 'center' }}>
+          {/* From lg the progress sits in the side panel. */}
+          <Box
+            sx={{ width: '100%', display: { xs: 'flex', lg: 'none' }, justifyContent: 'center' }}
+          >
+            <DeckProgress current={session.index + 1} total={queue.length} />
+          </Box>
 
-        {undoButton}
-      </Stack>
-    </FlashcardStudyLayout>
+          <FlashcardStage
+            card={card}
+            position={session.history.length}
+            locale={locale}
+            front={front}
+            flipped={session.flipped}
+            onFlip={(flipped) => setSession((previous) => ({ ...previous, flipped }))}
+            onSwipeLeft={() => act('again')}
+            onSwipeRight={() => act('good')}
+            onFrontChange={onFrontChange}
+            defaultFront={defaultFront}
+            readingOnMeaningFace={readingOnMeaningFace}
+          />
+
+          <Box
+            role="group"
+            aria-label={t('flashcards.reviewGradeLabel')}
+            sx={{
+              // 32px above, with the 16px gap.
+              '&&': { mt: 2 },
+              width: '100%',
+              maxWidth: FLASHCARD_MAX_WIDTH,
+              display: 'grid',
+              gridTemplateColumns: '1fr',
+              gap: 2
+            }}
+          >
+            {/* "Got it" on top; keys follow the button order (1 = got it, 2 = not yet). */}
+            {GRADE_KEY_ORDER.map((value, index) => (
+              <Button
+                key={value}
+                variant="outlined"
+                color={GRADE_COLORS[value]}
+                onClick={() => act(value)}
+                aria-keyshortcuts={String(index + 1)}
+                sx={buttonSx}
+              >
+                {t(GRADE_LABEL_KEYS[value])}
+              </Button>
+            ))}
+          </Box>
+
+          {undoButton}
+        </Stack>
+      </FlashcardStudyLayout>
+    </Stack>
   );
 }

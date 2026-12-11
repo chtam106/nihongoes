@@ -1,6 +1,6 @@
 'use client';
 
-import { FormControl, InputLabel, MenuItem, Select, type SelectChangeEvent } from '@mui/material';
+import { FormControl, FormControlLabel, FormLabel, Radio, RadioGroup } from '@mui/material';
 import type { ReviewKind } from '@/constants/flashcards/collections.ts';
 import { REVIEW_POOL_SIZES } from '@/constants/flashcards/srs.ts';
 import {
@@ -9,21 +9,24 @@ import {
 } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
+/** The numbers first, all (no limit) last. */
+const POOL_SIZE_ORDER = [...REVIEW_POOL_SIZES.filter((size) => size > 0), 0];
+
 type ReviewPoolSizeSelectProps = {
   kind: ReviewKind;
   /** Called after the size changes, so the page can start a fresh round. */
   onChange?: () => void;
 };
 
-/** How many cards this review page schedules per day; each page keeps its own choice. */
+/** How many cards this review page schedules per day (one row of radios); each page keeps its own choice. */
 export function ReviewPoolSizeSelect({ kind, onChange }: ReviewPoolSizeSelectProps) {
   const { t } = useTranslation();
   const [sizes, setSizes] = useReviewPoolSizes();
   const { releasePools } = useFlashcardReviews();
   const labelId = `review-pool-size-${kind}`;
 
-  const handleChange = (event: SelectChangeEvent<number>) => {
-    const size = Number(event.target.value);
+  const handleChange = (value: string) => {
+    const size = Number(value);
 
     setSizes((previous) => {
       const next = { ...previous };
@@ -42,22 +45,58 @@ export function ReviewPoolSizeSelect({ kind, onChange }: ReviewPoolSizeSelectPro
   };
 
   return (
-    <FormControl size="small" sx={{ alignSelf: 'flex-start', minWidth: 200 }}>
-      <InputLabel id={labelId}>{t('flashcards.reviewPoolSize')}</InputLabel>
-      <Select<number>
-        labelId={labelId}
-        value={sizes[kind] ?? 0}
-        label={t('flashcards.reviewPoolSize')}
-        onChange={handleChange}
+    // One outlined box around the whole group, its label sitting on the top border like an outlined field.
+    <FormControl
+      component="fieldset"
+      sx={{
+        width: '100%',
+        m: 0,
+        px: 2,
+        pb: 0.5,
+        border: 1,
+        borderColor: 'divider',
+        borderRadius: 2
+      }}
+    >
+      <FormLabel
+        id={labelId}
+        component="legend"
+        sx={{
+          px: 0.5,
+          fontWeight: 600,
+          color: 'text.primary',
+          '&.Mui-focused': { color: 'text.primary' }
+        }}
       >
-        {REVIEW_POOL_SIZES.map((size) => (
-          <MenuItem key={size} value={size}>
-            {size > 0
-              ? t('flashcards.reviewPoolSizeOption', { count: size })
-              : t('flashcards.reviewPoolSizeUnlimited')}
-          </MenuItem>
+        {t('flashcards.reviewPoolSize')}
+      </FormLabel>
+      <RadioGroup
+        row
+        aria-labelledby={labelId}
+        value={String(sizes[kind] ?? 0)}
+        onChange={(event) => handleChange(event.target.value)}
+        sx={{
+          // A phone: 3 even columns. From md: one row.
+          display: { xs: 'grid', md: 'flex' },
+          gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
+          columnGap: { xs: 2, md: 6 }
+        }}
+      >
+        {POOL_SIZE_ORDER.map((size) => (
+          <FormControlLabel
+            key={size}
+            value={String(size)}
+            control={
+              <Radio
+                color="primary"
+                sx={{ color: 'primary.main', '&:hover': { backgroundColor: 'transparent' } }}
+              />
+            }
+            label={size > 0 ? String(size) : t('flashcards.reviewPoolSizeUnlimited')}
+            sx={{ mr: 0, minWidth: 0 }}
+          />
         ))}
-      </Select>
+      </RadioGroup>
     </FormControl>
   );
 }

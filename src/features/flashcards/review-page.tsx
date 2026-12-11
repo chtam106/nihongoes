@@ -3,9 +3,9 @@
 import { useState, useSyncExternalStore } from 'react';
 import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
 import PlayArrowRounded from '@mui/icons-material/PlayArrowRounded';
+import InsightsOutlined from '@mui/icons-material/InsightsOutlined';
 import PlaylistAddOutlined from '@mui/icons-material/PlaylistAddOutlined';
 import { Box, Button, Paper, Stack, Typography } from '@mui/material';
-import { DeckProgress } from '@/components/deck-progress';
 import { Heading } from '@/components/heading';
 import { HintText } from '@/components/hint-text';
 import { IconBadge } from '@/components/icon-badge';
@@ -30,12 +30,19 @@ import {
   REVIEW_KIND_TITLE_KEYS,
   SCRIPT_REVIEW_KINDS
 } from '@/constants/flashcards/review-kinds.ts';
-import { dayNumber, dueCardIds, reviewedCardIdsOn } from '@/constants/flashcards/srs.ts';
+import {
+  dayNumber,
+  dueCardIds,
+  isMissed,
+  nextReview,
+  reviewedCardIdsOn
+} from '@/constants/flashcards/srs.ts';
 import {
   FlashcardDefaultsProvider,
   useFlashcardDefaults
 } from '@/features/flashcards/flashcard-defaults.tsx';
 import { ReviewImportDialog } from '@/features/flashcards/review-import-dialog.tsx';
+import { ReviewStatsDialog } from '@/features/flashcards/review-today-stats.tsx';
 import { ReviewPoolSizeSelect } from '@/features/flashcards/review-pool-size-select.tsx';
 import { ReviewKindIcon } from '@/features/flashcards/review-kind-icon.tsx';
 import { END_CARD_SX, ReviewSession } from '@/features/flashcards/review-session.tsx';
@@ -183,15 +190,26 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   // Bumped after lessons are imported, so the session starts over with the new due cards.
   const [round, setRound] = useState(0);
   const [importOpen, setImportOpen] = useState(false);
+  const [statsOpen, setStatsOpen] = useState(false);
   // The session (first card) opens on Start, not on page load.
   const [sessionOpen, setSessionOpen] = useState(false);
   // The missed cards of the round just finished, practised again: their schedule stays as it is.
   const [practiceIds, setPracticeIds] = useState<string[] | null>(null);
-  const started = Object.keys(store.cards).some((id) => reviewKindOf(id) === kind);
+  // Every card of this page on the review list, due or not.
+  const listCount = Object.keys(store.cards).filter((id) => reviewKindOf(id) === kind).length;
+  const started = listCount > 0;
   const dueIds = dueCardIds(store, dayNumber()).filter((id) => reviewKindOf(id) === kind);
-  const reviewedToday = reviewedCardIdsOn(store, dayNumber()).filter(
+  const reviewedTodayIds = reviewedCardIdsOn(store, dayNumber()).filter(
     (id) => reviewKindOf(id) === kind
-  ).length;
+  );
+  const reviewedToday = reviewedTodayIds.length;
+  // The next day after today with cards of this page.
+  const upcoming = nextReview(store, dayNumber(), (id) => reviewKindOf(id) === kind);
+  // Of those, the ones whose last grade today was Chưa nhớ.
+  const missedToday = reviewedTodayIds.filter((id) => {
+    const card = store.cards[id];
+    return card !== undefined && isMissed(card);
+  }).length;
   const cards = dueReviewCards(practiceIds ?? dueIds, collections, resolveCards);
   // A chart page (hiragana, katakana) has its whole chart ready; nothing is scheduled until Start.
   const chartId = REVIEW_KIND_CHART_COLLECTIONS[kind];
@@ -235,8 +253,52 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
             </HintText>
           </Stack>
         )}
-        {/* Each page keeps its own daily pool size; a change starts over from the Start card. */}
-        {/* Each page keeps its own daily pool size; a change starts over from the Start card. */}
+        {ready && !started && !chartId && (
+          <EmptyReviewList kind={kind} onAction={() => setImportOpen(true)} />
+        )}
+        {ready && !started && chartId && (
+          <EmptyReviewList kind={kind} chart onAction={startChart} />
+        )}
+        {ready && started && (
+          <Box
+            sx={{
+              display: 'flex',
+              flexWrap: 'wrap',
+              alignItems: 'center',
+              columnGap: 2,
+              rowGap: 0.5
+            }}
+          >
+            {!chartId && (
+              <Button
+                startIcon={<PlaylistAddOutlined />}
+                onClick={() => setImportOpen(true)}
+                sx={{ textTransform: 'none' }}
+              >
+                {t(REVIEW_KIND_IMPORT_KEYS[kind])}
+              </Button>
+            )}
+            {/* Some of the chart is on the list (a quiz miss, a removed card): offer the rest. */}
+            {chartId && missingChartIds.length > 0 && (
+              <Button
+                startIcon={<PlaylistAddOutlined />}
+                onClick={addChartRest}
+                sx={{ textTransform: 'none' }}
+              >
+                {t('flashcards.reviewChartAddRest', { count: missingChartIds.length })}
+              </Button>
+            )}
+            {/* The numbers (today, total, next review) open in a modal; they update live there too. */}
+            <Button
+              startIcon={<InsightsOutlined />}
+              onClick={() => setStatsOpen(true)}
+              sx={{ textTransform: 'none' }}
+            >
+              {t('flashcards.reviewStatsOpen')}
+            </Button>
+          </Box>
+        )}
+        {/* Each page keeps its own daily pool size; a change starts over from the Start card. Its own row, under the add button. */}
         {ready && started && (
           <ReviewPoolSizeSelect
             kind={kind}
@@ -247,85 +309,67 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
             }}
           />
         )}
-        {ready && !started && !chartId && (
-          <EmptyReviewList kind={kind} onAction={() => setImportOpen(true)} />
-        )}
-        {ready && !started && chartId && (
-          <EmptyReviewList kind={kind} chart onAction={startChart} />
-        )}
-        {ready && started && !chartId && (
-          <Button
-            startIcon={<PlaylistAddOutlined />}
-            onClick={() => setImportOpen(true)}
-            sx={{ alignSelf: 'flex-start', textTransform: 'none' }}
-          >
-            {t(REVIEW_KIND_IMPORT_KEYS[kind])}
-          </Button>
-        )}
-        {/* Some of the chart is on the list (a quiz miss, a removed card): offer the rest. */}
-        {ready && started && chartId && missingChartIds.length > 0 && (
-          <Button
-            startIcon={<PlaylistAddOutlined />}
-            onClick={addChartRest}
-            sx={{ alignSelf: 'flex-start', textTransform: 'none' }}
-          >
-            {t('flashcards.reviewChartAddRest', { count: missingChartIds.length })}
-          </Button>
-        )}
-        {/* Cards due: a start card first; the first card shows only after Start. */}
-        {ready && started && !sessionOpen && dueIds.length > 0 && (
-          <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX, { py: { xs: 4, md: 6 } }]}>
-            <IconBadge>
-              <EventRepeatOutlined />
-            </IconBadge>
-            <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
-              {t(
-                reviewedToday > 0 ? 'flashcards.reviewDueTodayLeft' : 'flashcards.reviewDueToday',
-                {
-                  count: dueIds.length
-                }
-              )}
-            </Typography>
-            {/* Today so far: cards graded out of every card of today (0 / N before any grade). */}
-            <Box sx={{ width: '100%', maxWidth: 360 }}>
-              <DeckProgress
-                label={t('flashcards.reviewedTodayLabel')}
-                current={reviewedToday}
-                total={reviewedToday + dueIds.length}
+        {ready && started && (
+          <>
+            {/* Cards due: a start card first; the first card shows only after Start. */}
+            {!sessionOpen && dueIds.length > 0 && (
+              <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX, { py: { xs: 4, md: 6 } }]}>
+                <IconBadge>
+                  <EventRepeatOutlined />
+                </IconBadge>
+                <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
+                  {t(
+                    reviewedToday > 0
+                      ? 'flashcards.reviewDueTodayLeft'
+                      : 'flashcards.reviewDueToday',
+                    { count: dueIds.length }
+                  )}
+                </Typography>
+                <Button
+                  variant="contained"
+                  size="large"
+                  startIcon={<PlayArrowRounded />}
+                  onClick={() => setSessionOpen(true)}
+                  sx={{ mt: 1, textTransform: 'none' }}
+                >
+                  {t('flashcards.reviewChartStart')}
+                </Button>
+              </Paper>
+            )}
+            {(sessionOpen || dueIds.length === 0) && (
+              <ReviewSession
+                key={round}
+                cards={cards}
+                locale={locale}
+                front={front}
+                onFrontChange={setFront}
+                defaultFront={defaultFront}
+                readingOnMeaningFace={kind === 'kanji'}
+                include={(id) => reviewKindOf(id) === kind}
+                practice={practiceIds !== null}
+                onBack={() => {
+                  setPracticeIds(null);
+                  setRound((value) => value + 1);
+                  setSessionOpen(false);
+                }}
+                onPracticeMissed={(ids) => {
+                  setPracticeIds(ids);
+                  setRound((value) => value + 1);
+                  setSessionOpen(true);
+                }}
               />
-            </Box>
-            <Button
-              variant="contained"
-              size="large"
-              startIcon={<PlayArrowRounded />}
-              onClick={() => setSessionOpen(true)}
-              sx={{ mt: 1, textTransform: 'none' }}
-            >
-              {t('flashcards.reviewChartStart')}
-            </Button>
-          </Paper>
+            )}
+          </>
         )}
-        {ready && started && (sessionOpen || dueIds.length === 0) && (
-          <ReviewSession
-            key={round}
-            cards={cards}
-            locale={locale}
-            front={front}
-            onFrontChange={setFront}
-            defaultFront={defaultFront}
-            readingOnMeaningFace={kind === 'kanji'}
-            include={(id) => reviewKindOf(id) === kind}
-            practice={practiceIds !== null}
-            onBack={() => {
-              setPracticeIds(null);
-              setRound((value) => value + 1);
-              setSessionOpen(false);
-            }}
-            onPracticeMissed={(ids) => {
-              setPracticeIds(ids);
-              setRound((value) => value + 1);
-              setSessionOpen(true);
-            }}
+        {ready && started && (
+          <ReviewStatsDialog
+            open={statsOpen}
+            onClose={() => setStatsOpen(false)}
+            total={listCount}
+            reviewed={reviewedToday}
+            left={dueIds.length}
+            missed={missedToday}
+            next={upcoming && { ...upcoming, days: upcoming.day - dayNumber() }}
           />
         )}
         {!chartId && (
