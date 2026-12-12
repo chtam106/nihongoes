@@ -7,6 +7,7 @@ import { Header } from '@/components/header';
 import { Menu } from '@/components/menu';
 import { ScrollManager } from '@/components/scroll-manager';
 import { DailyReviewPrompt } from '@/features/flashcards/daily-review-prompt.tsx';
+import { GrammarCardSync } from '@/features/flashcards/grammar-card-sync.tsx';
 import { ReviewToast } from '@/features/flashcards/review-toast.tsx';
 import { loadJapaneseUiFont } from '@/theme/fonts.ts';
 import { installRubyAwareCopyHandler } from '@/utils/ruby-selection.ts';
@@ -36,6 +37,7 @@ function AppLayout({ children }: AppLayoutProps) {
     <Box sx={{ display: 'flex', minHeight: '100svh', '@media print': { minHeight: 'auto' } }}>
       <ScrollManager />
       <DailyReviewPrompt />
+      <GrammarCardSync />
       <ReviewToast />
 
       <Header

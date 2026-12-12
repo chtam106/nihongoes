@@ -440,19 +440,43 @@ export const n4Lesson46: Lesson = {
   grammar: [
     {
       pattern: 'V-る/ている/た ところです',
-      flashcardSentence: {
-        jp: '今 ご飯を 食べて いる ところです。',
-        romaji: 'Ima gohan o tabete iru tokoro desu.',
-        meaning: {
-          en: "I'm in the middle of eating right now. (stress being right in the middle of it)",
-          vi: 'Bây giờ tôi đang ăn cơm. (nhấn mạnh đang ngay giữa lúc làm)'
+      flashcardSentences: [
+        {
+          jp: '今 ご飯を 食べて いる ところです。',
+          romaji: 'Ima gohan o tabete iru tokoro desu.',
+          meaning: {
+            en: "I'm in the middle of eating right now. (stress being right in the middle of it)",
+            vi: 'Bây giờ tôi đang ăn cơm. (nhấn mạnh đang ngay giữa lúc làm)'
+          },
+          ruby: [
+            { base: '今', reading: 'いま' },
+            { base: '飯', reading: 'はん' },
+            { base: '食', reading: 'た' }
+          ]
         },
-        ruby: [
-          { base: '今', reading: 'いま' },
-          { base: '飯', reading: 'はん' },
-          { base: '食', reading: 'た' }
-        ]
-      },
+        {
+          jp: 'これから 出かける ところです。',
+          romaji: 'Korekara dekakeru tokoro desu.',
+          meaning: {
+            en: "I'm just about to go out. (about to start)",
+            vi: 'Tôi chuẩn bị ra ngoài đây. (sắp làm ngay)'
+          },
+          ruby: [{ base: '出', reading: 'で' }]
+        },
+        {
+          jp: '今 家に 帰った ところです。',
+          romaji: 'Ima uchi ni kaetta tokoro desu.',
+          meaning: {
+            en: "I've just got home. (this very moment)",
+            vi: 'Tôi vừa về đến nhà. (ngay lúc vừa xong)'
+          },
+          ruby: [
+            { base: '今', reading: 'いま' },
+            { base: '家', reading: 'うち' },
+            { base: '帰', reading: 'かえ' }
+          ]
+        }
+      ],
       highlights: ['ところ'],
       title: {
         en: 'About to / in progress / just done (V ところです)',
@@ -514,16 +538,18 @@ export const n4Lesson46: Lesson = {
     },
     {
       pattern: 'V-た ばかり',
-      flashcardSentence: {
-        jp: '日本に 来た ばかりです。',
-        romaji: 'Nihon ni kita bakari desu.',
-        meaning: { en: "I've only just come to Japan.", vi: 'Tôi vừa mới đến Nhật.' },
-        ruby: [
-          { base: '日', reading: 'に' },
-          { base: '本', reading: 'ほん' },
-          { base: '来', reading: 'き' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '日本に 来た ばかりです。',
+          romaji: 'Nihon ni kita bakari desu.',
+          meaning: { en: "I've only just come to Japan.", vi: 'Tôi vừa mới đến Nhật.' },
+          ruby: [
+            { base: '日', reading: 'に' },
+            { base: '本', reading: 'ほん' },
+            { base: '来', reading: 'き' }
+          ]
+        }
+      ],
       highlights: ['ばかり'],
       title: { en: 'Just did (V-た ばかり)', vi: 'Vừa mới làm (V-た ばかり)' },
       explanation: {
@@ -593,20 +619,22 @@ export const n4Lesson46: Lesson = {
     },
     {
       pattern: 'N / Adj / V 普通形 はずです',
-      flashcardSentence: {
-        jp: '田中さんは もう 家に 着いた はずです。',
-        romaji: 'Tanaka-san wa mō ie ni tsuita hazu desu.',
-        meaning: {
-          en: 'Mr. Tanaka should be home by now. (sure, based on evidence)',
-          vi: 'Chắc chắn anh Tanaka đã về đến nhà rồi. (chắc chắn dựa trên căn cứ)'
-        },
-        ruby: [
-          { base: '田', reading: 'た' },
-          { base: '中', reading: 'なか' },
-          { base: '家', reading: 'いえ' },
-          { base: '着', reading: 'つ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '田中さんは もう 家に 着いた はずです。',
+          romaji: 'Tanaka-san wa mō ie ni tsuita hazu desu.',
+          meaning: {
+            en: 'Mr. Tanaka should be home by now. (sure, based on evidence)',
+            vi: 'Chắc chắn anh Tanaka đã về đến nhà rồi. (chắc chắn dựa trên căn cứ)'
+          },
+          ruby: [
+            { base: '田', reading: 'た' },
+            { base: '中', reading: 'なか' },
+            { base: '家', reading: 'いえ' },
+            { base: '着', reading: 'つ' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '普', reading: 'ふ' },
         { base: '通', reading: 'つう' },

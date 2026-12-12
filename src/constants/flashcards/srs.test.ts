@@ -19,12 +19,14 @@ import {
   promptDueCardIds,
   restoreCard,
   missedCardIdsDueOn,
+  newGrammarSiblings,
   reviewEarly,
   reviewedCardIdsOn,
   sanitizeReviewStore,
   type ReviewCard,
   type ReviewStore
 } from '@/constants/flashcards/srs.ts';
+import { grammarPointKey } from '@/constants/flashcards/collections.ts';
 
 const TODAY = 20_000;
 
@@ -747,5 +749,36 @@ describe('packPools', () => {
     const store = { ...EMPTY_REVIEW_STORE, cards: { '1:0': card(T - 4) } };
 
     expect(packPools(store, T, () => 0, groupOf)).toBe(store);
+  });
+});
+
+describe('newGrammarSiblings', () => {
+  const idsByPoint = new Map([
+    ['grammar:12:1', ['grammar:12:1', 'grammar:12:1:1', 'grammar:12:1:2']],
+    ['grammar:12:2', ['grammar:12:2', 'grammar:12:2:1']]
+  ]);
+
+  it('adds the other cards of a point on the list, not those of other points', () => {
+    const store = addToReview(EMPTY_REVIEW_STORE, 'grammar:12:1', TODAY);
+    const { add, known } = newGrammarSiblings(store, idsByPoint, new Set(), grammarPointKey);
+
+    expect(add).toEqual(['grammar:12:1:1', 'grammar:12:1:2']);
+    expect(known).toEqual(['grammar:12:1', 'grammar:12:1:1', 'grammar:12:1:2']);
+  });
+
+  it('leaves off a card already offered, so one the learner removed stays off', () => {
+    const store = addToReview(EMPTY_REVIEW_STORE, 'grammar:12:1:1', TODAY);
+    const known = new Set(['grammar:12:1', 'grammar:12:1:1', 'grammar:12:1:2']);
+
+    expect(newGrammarSiblings(store, idsByPoint, known, grammarPointKey).add).toEqual([]);
+  });
+
+  it('adds a card written later for a point on the list', () => {
+    const store = addAllToReview(EMPTY_REVIEW_STORE, ['grammar:12:2'], TODAY);
+    const known = new Set(['grammar:12:2']);
+
+    expect(newGrammarSiblings(store, idsByPoint, known, grammarPointKey).add).toEqual([
+      'grammar:12:2:1'
+    ]);
   });
 });

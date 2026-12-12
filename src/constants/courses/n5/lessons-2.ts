@@ -502,12 +502,48 @@ export const n5Lesson2: Lesson = {
   grammar: [
     {
       pattern: 'これ / それ / あれ は N です',
-      flashcardSentence: {
-        jp: 'それは 傘です。',
-        romaji: 'Sore wa kasa desu.',
-        meaning: { en: 'That is an umbrella.', vi: 'Đó là cái ô.' },
-        ruby: [{ base: '傘', reading: 'かさ' }]
+      answers: {
+        explanation: {
+          en: 'Answer a これ/それ question with それ/これ: the speaker and listener swap viewpoints.',
+          vi: 'Câu hỏi dùng これ thì trả lời bằng それ và ngược lại, vì người nói và người nghe đổi chỗ.'
+        },
+        examples: [
+          {
+            jp: 'はい、それは 本です。',
+            romaji: 'Hai, sore wa hon desu.',
+            meaning: { en: 'Yes, that is a book.', vi: 'Vâng, đó là quyển sách.' },
+            ruby: [{ base: '本', reading: 'ほん' }]
+          },
+          {
+            jp: 'いいえ、これは ノートです。',
+            romaji: 'Iie, kore wa nōto desu.',
+            meaning: { en: 'No, this is a notebook.', vi: 'Không, đây là quyển vở.' }
+          }
+        ]
       },
+      flashcardSentences: [
+        {
+          jp: 'それは 傘です。',
+          romaji: 'Sore wa kasa desu.',
+          meaning: { en: 'That is an umbrella.', vi: 'Đó là cái ô.' },
+          ruby: [{ base: '傘', reading: 'かさ' }]
+        },
+        {
+          jp: 'これは 本です。',
+          romaji: 'Kore wa hon desu.',
+          meaning: { en: 'This is a book.', vi: 'Đây là quyển sách.' },
+          ruby: [{ base: '本', reading: 'ほん' }]
+        },
+        {
+          jp: 'あれは 時計です。',
+          romaji: 'Are wa tokei desu.',
+          meaning: { en: 'That over there is a clock.', vi: 'Kia là cái đồng hồ.' },
+          ruby: [
+            { base: '時', reading: 'と' },
+            { base: '計', reading: 'けい' }
+          ]
+        }
+      ],
       highlights: [['これ', 'それ', 'あれ'], 'は', 'です'],
       title: {
         en: 'これ / それ / あれ (this / that / that over there)',
@@ -546,16 +582,53 @@ export const n5Lesson2: Lesson = {
     },
     {
       pattern: 'この / その / あの N',
-      flashcardSentence: {
-        jp: 'その 時計は 私のです。',
-        romaji: 'Sono tokei wa watashi no desu.',
-        meaning: { en: 'That watch is mine.', vi: 'Cái đồng hồ đó là của tôi.' },
-        ruby: [
-          { base: '時', reading: 'と' },
-          { base: '計', reading: 'けい' },
-          { base: '私', reading: 'わたし' }
+      answers: {
+        examples: [
+          {
+            jp: 'あの 人は 山田さんです。',
+            romaji: 'Ano hito wa Yamada-san desu.',
+            meaning: { en: 'That person is Mr. Yamada.', vi: 'Người kia là anh Yamada.' },
+            ruby: [
+              { base: '人', reading: 'ひと' },
+              { base: '山', reading: 'やま' },
+              { base: '田', reading: 'だ' }
+            ]
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: 'その 時計は 私のです。',
+          romaji: 'Sono tokei wa watashi no desu.',
+          meaning: { en: 'That watch is mine.', vi: 'Cái đồng hồ đó là của tôi.' },
+          ruby: [
+            { base: '時', reading: 'と' },
+            { base: '計', reading: 'けい' },
+            { base: '私', reading: 'わたし' }
+          ]
+        },
+        {
+          jp: 'この 傘は 私のです。',
+          romaji: 'Kono kasa wa watashi no desu.',
+          meaning: { en: 'This umbrella is mine.', vi: 'Cái ô này là của tôi.' },
+          ruby: [
+            { base: '傘', reading: 'かさ' },
+            { base: '私', reading: 'わたし' }
+          ]
+        },
+        {
+          jp: 'あの かばんは 田中さんのです。',
+          romaji: 'Ano kaban wa Tanaka-san no desu.',
+          meaning: {
+            en: "That bag over there is Mr. Tanaka's.",
+            vi: 'Cái cặp kia là của anh Tanaka.'
+          },
+          ruby: [
+            { base: '田', reading: 'た' },
+            { base: '中', reading: 'なか' }
+          ]
+        }
+      ],
       highlights: [['この', 'その', 'あの']],
       title: { en: 'この / その / あの + noun', vi: 'この / その / あの + danh từ' },
       explanation: {
@@ -594,17 +667,19 @@ export const n5Lesson2: Lesson = {
     },
     {
       pattern: 'N1 の N2',
-      flashcardSentence: {
-        jp: 'これは 日本語の 本です。',
-        romaji: 'Kore wa Nihongo no hon desu.',
-        meaning: { en: 'This is a Japanese book.', vi: 'Đây là sách tiếng Nhật.' },
-        ruby: [
-          { base: '日', reading: 'に' },
-          { base: '本', reading: 'ほん' },
-          { base: '語', reading: 'ご' },
-          { base: '本', reading: 'ほん' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'これは 日本語の 本です。',
+          romaji: 'Kore wa Nihongo no hon desu.',
+          meaning: { en: 'This is a Japanese book.', vi: 'Đây là sách tiếng Nhật.' },
+          ruby: [
+            { base: '日', reading: 'に' },
+            { base: '本', reading: 'ほん' },
+            { base: '語', reading: 'ご' },
+            { base: '本', reading: 'ほん' }
+          ]
+        }
+      ],
       highlights: ['の'],
       title: { en: 'の (possession / content)', vi: 'の (sở hữu / nội dung)' },
       explanation: {
@@ -656,12 +731,23 @@ export const n5Lesson2: Lesson = {
     },
     {
       pattern: 'N は 何 ですか',
-      flashcardSentence: {
-        jp: 'あれは 何ですか。',
-        romaji: 'Are wa nan desu ka.',
-        meaning: { en: 'What is that over there?', vi: 'Cái kia là cái gì?' },
-        ruby: [{ base: '何', reading: 'なん' }]
-      },
+      flashcardSentences: [
+        {
+          jp: 'あれは 何ですか。',
+          romaji: 'Are wa nan desu ka.',
+          meaning: { en: 'What is that over there?', vi: 'Cái kia là cái gì?' },
+          ruby: [{ base: '何', reading: 'なん' }]
+        },
+        {
+          jp: 'それは 鍵です。',
+          romaji: 'Sore wa kagi desu.',
+          meaning: {
+            en: 'That\'s a key. (answer to "What is this?")',
+            vi: 'Đó là cái chìa khóa. (trả lời câu "Đây là cái gì?")'
+          },
+          ruby: [{ base: '鍵', reading: 'かぎ' }]
+        }
+      ],
       patternRuby: [{ base: '何', reading: 'なん' }],
       highlights: ['は', '何', 'です', 'か'],
       title: { en: 'Asking "what is it?" with 何', vi: 'Hỏi "là cái gì?" với 何' },
@@ -709,15 +795,29 @@ export const n5Lesson2: Lesson = {
     },
     {
       pattern: 'はい、そうです / いいえ、違います',
-      flashcardSentence: {
-        jp: 'これは あなたの 鍵ですか。……はい、そうです。',
-        romaji: 'Kore wa anata no kagi desu ka. ...Hai, sō desu.',
-        meaning: {
-          en: 'Is this your key? ...Yes, it is.',
-          vi: 'Đây có phải là chìa khóa của bạn không? ...Vâng, đúng vậy.'
+      flashcardSentences: [
+        {
+          jp: 'これは あなたの 鍵ですか。……はい、そうです。',
+          romaji: 'Kore wa anata no kagi desu ka. ...Hai, sō desu.',
+          meaning: {
+            en: 'Is this your key? ...Yes, it is.',
+            vi: 'Đây có phải là chìa khóa của bạn không? ...Vâng, đúng vậy.'
+          },
+          ruby: [{ base: '鍵', reading: 'かぎ' }]
         },
-        ruby: [{ base: '鍵', reading: 'かぎ' }]
-      },
+        {
+          jp: 'これは あなたの 傘ですか。……いいえ、違います。',
+          romaji: 'Kore wa anata no kasa desu ka. ...Iie, chigaimasu.',
+          meaning: {
+            en: "Is this your umbrella? ...No, it isn't.",
+            vi: 'Đây có phải là ô của bạn không? ...Không, không phải.'
+          },
+          ruby: [
+            { base: '傘', reading: 'かさ' },
+            { base: '違', reading: 'ちが' }
+          ]
+        }
+      ],
       patternRuby: [{ base: '違', reading: 'ちが' }],
       highlights: ['はい', 'そうです', 'いいえ', '違います'],
       title: { en: 'Yes and no for a noun sentence', vi: 'Trả lời có/không cho câu danh từ' },
@@ -759,14 +859,24 @@ export const n5Lesson2: Lesson = {
     },
     {
       pattern: '～か、～か',
-      flashcardSentence: {
-        jp: 'それは ボールペンですか、シャープペンシルですか。',
-        romaji: 'Sore wa bōrupen desu ka, shāpupenshiru desu ka.',
-        meaning: {
-          en: 'Is that a ballpoint pen or a mechanical pencil?',
-          vi: 'Đó là bút bi hay bút chì kim?'
+      flashcardSentences: [
+        {
+          jp: 'それは ボールペンですか、シャープペンシルですか。',
+          romaji: 'Sore wa bōrupen desu ka, shāpupenshiru desu ka.',
+          meaning: {
+            en: 'Is that a ballpoint pen or a mechanical pencil?',
+            vi: 'Đó là bút bi hay bút chì kim?'
+          }
+        },
+        {
+          jp: 'ボールペンです。',
+          romaji: 'Bōrupen desu.',
+          meaning: {
+            en: 'It\'s a ballpoint pen. (answer to "Is that a ballpoint pen or a mechanical pencil?")',
+            vi: 'Là bút bi. (trả lời câu "Đó là bút bi hay bút chì kim?")'
+          }
         }
-      },
+      ],
       highlights: ['か', 'か'],
       title: { en: 'Choosing between two options', vi: 'Chọn một trong hai' },
       explanation: {
@@ -799,12 +909,14 @@ export const n5Lesson2: Lesson = {
     },
     {
       pattern: 'お～',
-      flashcardSentence: {
-        jp: 'これは お酒です。',
-        romaji: 'Kore wa osake desu.',
-        meaning: { en: 'This is sake.', vi: 'Đây là rượu sake.' },
-        ruby: [{ base: '酒', reading: 'さけ' }]
-      },
+      flashcardSentences: [
+        {
+          jp: 'これは お酒です。',
+          romaji: 'Kore wa osake desu.',
+          meaning: { en: 'This is sake.', vi: 'Đây là rượu sake.' },
+          ruby: [{ base: '酒', reading: 'さけ' }]
+        }
+      ],
       highlights: ['お'],
       title: { en: 'Polite prefix お', vi: 'Tiền tố lịch sự お' },
       explanation: {
@@ -829,11 +941,13 @@ export const n5Lesson2: Lesson = {
     },
     {
       pattern: 'そうですか',
-      flashcardSentence: {
-        jp: 'あ、そうですか。わかりました。',
-        romaji: 'A, sō desu ka. Wakarimashita.',
-        meaning: { en: 'Oh, I see. Got it.', vi: 'À, vậy à. Tôi hiểu rồi.' }
-      },
+      flashcardSentences: [
+        {
+          jp: 'あ、そうですか。わかりました。',
+          romaji: 'A, sō desu ka. Wakarimashita.',
+          meaning: { en: 'Oh, I see. Got it.', vi: 'À, vậy à. Tôi hiểu rồi.' }
+        }
+      ],
       highlights: ['そう', 'です', 'か'],
       title: { en: 'Acknowledging new information', vi: 'Xác nhận thông tin mới' },
       explanation: {

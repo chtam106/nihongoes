@@ -646,18 +646,29 @@ export const n4Lesson33: Lesson = {
   grammar: [
     {
       pattern: 'Imperative / Prohibitive',
-      flashcardSentence: {
-        jp: '危ない！走るな。',
-        romaji: 'Abunai! Hashiru na.',
-        meaning: {
-          en: "Watch out! Don't run! (casual)",
-          vi: 'Nguy hiểm! Đừng chạy! (nói thân mật)'
+      flashcardSentences: [
+        {
+          jp: '危ない！走るな。',
+          romaji: 'Abunai! Hashiru na.',
+          meaning: {
+            en: "Watch out! Don't run! (casual)",
+            vi: 'Nguy hiểm! Đừng chạy! (nói thân mật)'
+          },
+          ruby: [
+            { base: '危', reading: 'あぶ' },
+            { base: '走', reading: 'はし' }
+          ]
         },
-        ruby: [
-          { base: '危', reading: 'あぶ' },
-          { base: '走', reading: 'はし' }
-        ]
-      },
+        {
+          jp: '頑張れ！',
+          romaji: 'Ganbare!',
+          meaning: { en: 'Go for it! (casual)', vi: 'Cố lên! (nói thân mật)' },
+          ruby: [
+            { base: '頑', reading: 'がん' },
+            { base: '張', reading: 'ば' }
+          ]
+        }
+      ],
       highlights: ['ろ', 'な'],
       title: { en: 'Imperative and prohibitive forms', vi: 'Thể mệnh lệnh và cấm chỉ' },
       explanation: {
@@ -705,15 +716,17 @@ export const n4Lesson33: Lesson = {
     },
     {
       pattern: 'V-ます なさい',
-      flashcardSentence: {
-        jp: '早く 起きなさい。',
-        romaji: 'Hayaku okinasai.',
-        meaning: { en: 'Get up, quickly.', vi: 'Dậy mau đi con.' },
-        ruby: [
-          { base: '早', reading: 'はや' },
-          { base: '起', reading: 'お' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '早く 起きなさい。',
+          romaji: 'Hayaku okinasai.',
+          meaning: { en: 'Get up, quickly.', vi: 'Dậy mau đi con.' },
+          ruby: [
+            { base: '早', reading: 'はや' },
+            { base: '起', reading: 'お' }
+          ]
+        }
+      ],
       highlights: ['なさい'],
       title: { en: 'Soft command (〜なさい)', vi: 'Mệnh lệnh nhẹ (〜なさい)' },
       explanation: {
@@ -746,16 +759,37 @@ export const n4Lesson33: Lesson = {
     },
     {
       pattern: 'X は Y と 書いて あります / Y と 読みます',
-      flashcardSentence: {
-        jp: 'この 漢字は 「やま」と 読みます。',
-        romaji: 'Kono kanji wa "yama" to yomimasu.',
-        meaning: { en: 'This kanji is read "yama".', vi: 'Chữ kanji này đọc là "yama".' },
-        ruby: [
-          { base: '漢', reading: 'かん' },
-          { base: '字', reading: 'じ' },
-          { base: '読', reading: 'よ' }
+      answers: {
+        examples: [
+          {
+            jp: '「いりぐち」と 読みます。',
+            romaji: '"Iriguchi" to yomimasu.',
+            meaning: { en: 'It is read "iriguchi".', vi: 'Đọc là "iriguchi".' },
+            ruby: [{ base: '読', reading: 'よ' }]
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: 'この 漢字は 「やま」と 読みます。',
+          romaji: 'Kono kanji wa "yama" to yomimasu.',
+          meaning: { en: 'This kanji is read "yama".', vi: 'Chữ kanji này đọc là "yama".' },
+          ruby: [
+            { base: '漢', reading: 'かん' },
+            { base: '字', reading: 'じ' },
+            { base: '読', reading: 'よ' }
+          ]
+        },
+        {
+          jp: 'あそこに 「止まれ」と 書いて あります。',
+          romaji: 'Asoko ni "tomare" to kaite arimasu.',
+          meaning: { en: 'It says "Stop" over there.', vi: 'Ở đằng kia có ghi "Dừng lại".' },
+          ruby: [
+            { base: '止', reading: 'と' },
+            { base: '書', reading: 'か' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '書', reading: 'か' },
         { base: '読', reading: 'よ' }
@@ -800,21 +834,23 @@ export const n4Lesson33: Lesson = {
     },
     {
       pattern: 'X は Y という 意味です',
-      flashcardSentence: {
-        jp: '「禁煙」は たばこを 吸うな という 意味です。',
-        romaji: '"Kin\'en" wa tabako o suu na to iu imi desu.',
-        meaning: {
-          en: '"Kin\'en" means "no smoking".',
-          vi: '"Kin\'en" có nghĩa là cấm hút thuốc.'
-        },
-        ruby: [
-          { base: '禁', reading: 'きん' },
-          { base: '煙', reading: 'えん' },
-          { base: '吸', reading: 'す' },
-          { base: '意', reading: 'い' },
-          { base: '味', reading: 'み' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '「禁煙」は たばこを 吸うな という 意味です。',
+          romaji: '"Kin\'en" wa tabako o suu na to iu imi desu.',
+          meaning: {
+            en: '"Kin\'en" means "no smoking".',
+            vi: '"Kin\'en" có nghĩa là cấm hút thuốc.'
+          },
+          ruby: [
+            { base: '禁', reading: 'きん' },
+            { base: '煙', reading: 'えん' },
+            { base: '吸', reading: 'す' },
+            { base: '意', reading: 'い' },
+            { base: '味', reading: 'み' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '意', reading: 'い' },
         { base: '味', reading: 'み' }
@@ -871,20 +907,22 @@ export const n4Lesson33: Lesson = {
     },
     {
       pattern: 'Plain form + と 言っていました',
-      flashcardSentence: {
-        jp: '田中さんは あした 来られないと 言って いました。',
-        romaji: 'Tanaka-san wa ashita korarenai to itte imashita.',
-        meaning: {
-          en: "Mr. Tanaka said he can't come tomorrow. (passing on their message)",
-          vi: 'Anh Tanaka nói ngày mai không đến được. (nhắn lại lời người đó dặn)'
-        },
-        ruby: [
-          { base: '田', reading: 'た' },
-          { base: '中', reading: 'なか' },
-          { base: '来', reading: 'こ' },
-          { base: '言', reading: 'い' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '田中さんは あした 来られないと 言って いました。',
+          romaji: 'Tanaka-san wa ashita korarenai to itte imashita.',
+          meaning: {
+            en: "Mr. Tanaka said he can't come tomorrow. (passing on their message)",
+            vi: 'Anh Tanaka nói ngày mai không đến được. (nhắn lại lời người đó dặn)'
+          },
+          ruby: [
+            { base: '田', reading: 'た' },
+            { base: '中', reading: 'なか' },
+            { base: '来', reading: 'こ' },
+            { base: '言', reading: 'い' }
+          ]
+        }
+      ],
       patternRuby: [{ base: '言', reading: 'い' }],
       highlights: ['と', '言'],
       title: {
@@ -925,22 +963,34 @@ export const n4Lesson33: Lesson = {
     },
     {
       pattern: 'Plain form + と 伝えていただけませんか',
-      flashcardSentence: {
-        jp: '田中さんに 会議は 3時からだと 伝えて いただけませんか。',
-        romaji: 'Tanaka-san ni kaigi wa sanji kara da to tsutaete itadakemasen ka.',
-        meaning: {
-          en: 'Could you tell Mr. Tanaka that the meeting starts at three?',
-          vi: 'Anh có thể nhắn với anh Tanaka là cuộc họp bắt đầu lúc 3 giờ được không?'
-        },
-        ruby: [
-          { base: '田', reading: 'た' },
-          { base: '中', reading: 'なか' },
-          { base: '会', reading: 'かい' },
-          { base: '議', reading: 'ぎ' },
-          { base: '時', reading: 'じ' },
-          { base: '伝', reading: 'つた' }
+      answers: {
+        examples: [
+          {
+            jp: 'はい、わかりました。伝えて おきます。',
+            romaji: 'Hai, wakarimashita. Tsutaete okimasu.',
+            meaning: { en: "Sure, I'll pass it on.", vi: 'Vâng, tôi hiểu rồi. Tôi sẽ nhắn lại.' },
+            ruby: [{ base: '伝', reading: 'つた' }]
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: '田中さんに 会議は 3時からだと 伝えて いただけませんか。',
+          romaji: 'Tanaka-san ni kaigi wa sanji kara da to tsutaete itadakemasen ka.',
+          meaning: {
+            en: 'Could you tell Mr. Tanaka that the meeting starts at three?',
+            vi: 'Anh có thể nhắn với anh Tanaka là cuộc họp bắt đầu lúc 3 giờ được không?'
+          },
+          ruby: [
+            { base: '田', reading: 'た' },
+            { base: '中', reading: 'なか' },
+            { base: '会', reading: 'かい' },
+            { base: '議', reading: 'ぎ' },
+            { base: '時', reading: 'じ' },
+            { base: '伝', reading: 'つた' }
+          ]
+        }
+      ],
       patternRuby: [{ base: '伝', reading: 'つた' }],
       highlights: ['と', '伝'],
       title: {

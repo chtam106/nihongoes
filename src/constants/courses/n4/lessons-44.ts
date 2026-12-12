@@ -490,15 +490,29 @@ export const n4Lesson44: Lesson = {
   grammar: [
     {
       pattern: 'V-ます すぎます / Adj すぎます',
-      flashcardSentence: {
-        jp: 'この 靴は 大きすぎます。',
-        romaji: 'Kono kutsu wa ōkisugimasu.',
-        meaning: { en: 'These shoes are too big.', vi: 'Đôi giày này to quá.' },
-        ruby: [
-          { base: '靴', reading: 'くつ' },
-          { base: '大', reading: 'おお' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'この 靴は 大きすぎます。',
+          romaji: 'Kono kutsu wa ōkisugimasu.',
+          meaning: { en: 'These shoes are too big.', vi: 'Đôi giày này to quá.' },
+          ruby: [
+            { base: '靴', reading: 'くつ' },
+            { base: '大', reading: 'おお' }
+          ]
+        },
+        {
+          jp: 'ゆうべ お酒を 飲みすぎました。',
+          romaji: 'Yūbe osake o nomisugimashita.',
+          meaning: {
+            en: 'I drank too much last night.',
+            vi: 'Tối qua tôi đã uống quá nhiều rượu.'
+          },
+          ruby: [
+            { base: '酒', reading: 'さけ' },
+            { base: '飲', reading: 'の' }
+          ]
+        }
+      ],
       highlights: ['すぎ'],
       title: { en: 'Too much (〜すぎます)', vi: 'Quá mức (〜すぎます)' },
       explanation: {
@@ -548,12 +562,14 @@ export const n4Lesson44: Lesson = {
     },
     {
       pattern: 'V-ます やすい / V-ます にくい',
-      flashcardSentence: {
-        jp: 'この ペンは 書きやすいです。',
-        romaji: 'Kono pen wa kakiyasui desu.',
-        meaning: { en: 'This pen is easy to write with.', vi: 'Cây bút này dễ viết.' },
-        ruby: [{ base: '書', reading: 'か' }]
-      },
+      flashcardSentences: [
+        {
+          jp: 'この ペンは 書きやすいです。',
+          romaji: 'Kono pen wa kakiyasui desu.',
+          meaning: { en: 'This pen is easy to write with.', vi: 'Cây bút này dễ viết.' },
+          ruby: [{ base: '書', reading: 'か' }]
+        }
+      ],
       highlights: ['やすい'],
       title: { en: 'Easy to ~ (〜やすい)', vi: 'Dễ ~ (〜やすい)' },
       explanation: {
@@ -581,15 +597,17 @@ export const n4Lesson44: Lesson = {
     },
     {
       pattern: 'V-ます にくい',
-      flashcardSentence: {
-        jp: 'この 薬は 飲みにくいです。',
-        romaji: 'Kono kusuri wa nominikui desu.',
-        meaning: { en: 'This medicine is hard to swallow.', vi: 'Thuốc này khó uống.' },
-        ruby: [
-          { base: '薬', reading: 'くすり' },
-          { base: '飲', reading: 'の' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'この 薬は 飲みにくいです。',
+          romaji: 'Kono kusuri wa nominikui desu.',
+          meaning: { en: 'This medicine is hard to swallow.', vi: 'Thuốc này khó uống.' },
+          ruby: [
+            { base: '薬', reading: 'くすり' },
+            { base: '飲', reading: 'の' }
+          ]
+        }
+      ],
       highlights: ['にくい'],
       title: { en: 'Hard to ~ (〜にくい)', vi: 'Khó ~ (〜にくい)' },
       explanation: {
@@ -649,15 +667,26 @@ export const n4Lesson44: Lesson = {
     },
     {
       pattern: 'N を Adj く/に します',
-      flashcardSentence: {
-        jp: '部屋を きれいに します。',
-        romaji: 'Heya o kirei ni shimasu.',
-        meaning: { en: "I'll tidy up the room.", vi: 'Tôi dọn phòng cho sạch sẽ.' },
-        ruby: [
-          { base: '部', reading: 'へ' },
-          { base: '屋', reading: 'や' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '部屋を きれいに します。',
+          romaji: 'Heya o kirei ni shimasu.',
+          meaning: { en: "I'll tidy up the room.", vi: 'Tôi dọn phòng cho sạch sẽ.' },
+          ruby: [
+            { base: '部', reading: 'へ' },
+            { base: '屋', reading: 'や' }
+          ]
+        },
+        {
+          jp: '音を 小さく して ください。',
+          romaji: 'Oto o chiisaku shite kudasai.',
+          meaning: { en: 'Please turn the sound down.', vi: 'Hãy vặn nhỏ tiếng lại.' },
+          ruby: [
+            { base: '音', reading: 'おと' },
+            { base: '小', reading: 'ちい' }
+          ]
+        }
+      ],
       highlights: ['を', 'く', 'に', 'し'],
       title: {
         en: 'Make something ~ (N を Adj く/に します)',
@@ -705,15 +734,26 @@ export const n4Lesson44: Lesson = {
     },
     {
       pattern: 'N に します',
-      flashcardSentence: {
-        jp: '飲み物は コーヒーに します。',
-        romaji: 'Nomimono wa kōhī ni shimasu.',
-        meaning: { en: "I'll have coffee to drink.", vi: 'Đồ uống thì tôi chọn cà phê.' },
-        ruby: [
-          { base: '飲', reading: 'の' },
-          { base: '物', reading: 'もの' }
+      answers: {
+        examples: [
+          {
+            jp: 'ツインに します。',
+            romaji: 'Tsuin ni shimasu.',
+            meaning: { en: "I'll take a twin.", vi: 'Tôi chọn phòng đôi.' }
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: '飲み物は コーヒーに します。',
+          romaji: 'Nomimono wa kōhī ni shimasu.',
+          meaning: { en: "I'll have coffee to drink.", vi: 'Đồ uống thì tôi chọn cà phê.' },
+          ruby: [
+            { base: '飲', reading: 'の' },
+            { base: '物', reading: 'もの' }
+          ]
+        }
+      ],
       highlights: ['に', 'し'],
       title: { en: 'Decide on ~ (N に します)', vi: 'Chọn/quyết định ~ (N に します)' },
       explanation: {

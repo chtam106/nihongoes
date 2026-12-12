@@ -616,16 +616,18 @@ export const n5Lesson4: Lesson = {
   grammar: [
     {
       pattern: 'N 時 N 分 です',
-      flashcardSentence: {
-        jp: '今 3時15分です。',
-        romaji: 'Ima sanji jūgofun desu.',
-        meaning: { en: 'It is 3:15 now.', vi: 'Bây giờ là 3 giờ 15 phút.' },
-        ruby: [
-          { base: '今', reading: 'いま' },
-          { base: '時', reading: 'じ' },
-          { base: '分', reading: 'ふん' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '今 3時15分です。',
+          romaji: 'Ima sanji jūgofun desu.',
+          meaning: { en: 'It is 3:15 now.', vi: 'Bây giờ là 3 giờ 15 phút.' },
+          ruby: [
+            { base: '今', reading: 'いま' },
+            { base: '時', reading: 'じ' },
+            { base: '分', reading: 'ふん' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '時', reading: 'じ' },
         { base: '分', reading: 'ふん' }
@@ -673,18 +675,47 @@ export const n5Lesson4: Lesson = {
     },
     {
       pattern: 'V ます',
-      flashcardSentence: {
-        jp: '私は 毎晩 本を 読みます。',
-        romaji: 'Watashi wa maiban hon o yomimasu.',
-        meaning: { en: 'I read books every night.', vi: 'Tối nào tôi cũng đọc sách.' },
-        ruby: [
-          { base: '私', reading: 'わたし' },
-          { base: '毎', reading: 'まい' },
-          { base: '晩', reading: 'ばん' },
-          { base: '本', reading: 'ほん' },
-          { base: '読', reading: 'よ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '私は 毎晩 本を 読みます。',
+          romaji: 'Watashi wa maiban hon o yomimasu.',
+          meaning: { en: 'I read books every night.', vi: 'Tối nào tôi cũng đọc sách.' },
+          ruby: [
+            { base: '私', reading: 'わたし' },
+            { base: '毎', reading: 'まい' },
+            { base: '晩', reading: 'ばん' },
+            { base: '本', reading: 'ほん' },
+            { base: '読', reading: 'よ' }
+          ]
+        },
+        {
+          jp: 'きのう 勉強しました。',
+          romaji: 'Kinō benkyō shimashita.',
+          meaning: { en: 'I studied yesterday.', vi: 'Hôm qua tôi đã học.' },
+          ruby: [
+            { base: '勉', reading: 'べん' },
+            { base: '強', reading: 'きょう' }
+          ]
+        },
+        {
+          jp: 'あさっては 働きません。',
+          romaji: 'Asatte wa hatarakimasen.',
+          meaning: {
+            en: "I won't work the day after tomorrow.",
+            vi: 'Ngày kia tôi không làm việc.'
+          },
+          ruby: [{ base: '働', reading: 'はたら' }]
+        },
+        {
+          jp: 'おととい 勉強しませんでした。',
+          romaji: 'Ototoi benkyō shimasen deshita.',
+          meaning: { en: "I didn't study the day before yesterday.", vi: 'Hôm kia tôi không học.' },
+          ruby: [
+            { base: '勉', reading: 'べん' },
+            { base: '強', reading: 'きょう' }
+          ]
+        }
+      ],
       highlights: ['ます', 'ません', 'ました', 'ませんでした'],
       title: { en: 'Verb ます forms', vi: 'Động từ thể ます' },
       explanation: {
@@ -743,12 +774,44 @@ export const n5Lesson4: Lesson = {
     },
     {
       pattern: 'V ますか',
-      flashcardSentence: {
-        jp: 'あした 働きますか。',
-        romaji: 'Ashita hatarakimasu ka.',
-        meaning: { en: 'Are you working tomorrow?', vi: 'Ngày mai bạn có đi làm không?' },
-        ruby: [{ base: '働', reading: 'はたら' }]
-      },
+      flashcardSentences: [
+        {
+          jp: 'あした 働きますか。',
+          romaji: 'Ashita hatarakimasu ka.',
+          meaning: { en: 'Are you working tomorrow?', vi: 'Ngày mai bạn có đi làm không?' },
+          ruby: [{ base: '働', reading: 'はたら' }]
+        },
+        {
+          jp: 'きのう 勉強しましたか。',
+          romaji: 'Kinō benkyō shimashita ka.',
+          meaning: { en: 'Did you study yesterday?', vi: 'Hôm qua bạn có học không?' },
+          ruby: [
+            { base: '勉', reading: 'べん' },
+            { base: '強', reading: 'きょう' }
+          ]
+        },
+        {
+          jp: 'はい、働きます。',
+          romaji: 'Hai, hatarakimasu.',
+          meaning: {
+            en: 'Yes, I do. (answer to "Are you working tomorrow?")',
+            vi: 'Có, tôi có đi làm. (trả lời câu "Ngày mai bạn có đi làm không?")'
+          },
+          ruby: [{ base: '働', reading: 'はたら' }]
+        },
+        {
+          jp: 'いいえ、勉強しませんでした。',
+          romaji: 'Iie, benkyō shimasen deshita.',
+          meaning: {
+            en: 'No, I didn\'t. (answer to "Did you study yesterday?")',
+            vi: 'Không, tôi không học. (trả lời câu "Hôm qua bạn có học không?")'
+          },
+          ruby: [
+            { base: '勉', reading: 'べん' },
+            { base: '強', reading: 'きょう' }
+          ]
+        }
+      ],
       highlights: ['ます', 'か', '何', 'に'],
       title: { en: 'Verb questions', vi: 'Câu hỏi với động từ' },
       explanation: {
@@ -820,15 +883,17 @@ export const n5Lesson4: Lesson = {
     },
     {
       pattern: 'N (time) に V',
-      flashcardSentence: {
-        jp: '11時に 寝ます。',
-        romaji: 'Jūichiji ni nemasu.',
-        meaning: { en: 'I go to bed at 11.', vi: 'Tôi đi ngủ lúc 11 giờ.' },
-        ruby: [
-          { base: '時', reading: 'じ' },
-          { base: '寝', reading: 'ね' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '11時に 寝ます。',
+          romaji: 'Jūichiji ni nemasu.',
+          meaning: { en: 'I go to bed at 11.', vi: 'Tôi đi ngủ lúc 11 giờ.' },
+          ruby: [
+            { base: '時', reading: 'じ' },
+            { base: '寝', reading: 'ね' }
+          ]
+        }
+      ],
       highlights: ['に'],
       title: { en: 'Time + に + verb', vi: 'Thời gian + に + động từ' },
       explanation: {
@@ -868,20 +933,22 @@ export const n5Lesson4: Lesson = {
     },
     {
       pattern: 'N1 から N2 まで',
-      flashcardSentence: {
-        jp: '銀行は 9時から 3時までです。',
-        romaji: 'Ginkō wa kuji kara sanji made desu.',
-        meaning: {
-          en: 'The bank is open from 9 to 3.',
-          vi: 'Ngân hàng mở cửa từ 9 giờ đến 3 giờ.'
-        },
-        ruby: [
-          { base: '銀', reading: 'ぎん' },
-          { base: '行', reading: 'こう' },
-          { base: '時', reading: 'じ' },
-          { base: '時', reading: 'じ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '銀行は 9時から 3時までです。',
+          romaji: 'Ginkō wa kuji kara sanji made desu.',
+          meaning: {
+            en: 'The bank is open from 9 to 3.',
+            vi: 'Ngân hàng mở cửa từ 9 giờ đến 3 giờ.'
+          },
+          ruby: [
+            { base: '銀', reading: 'ぎん' },
+            { base: '行', reading: 'こう' },
+            { base: '時', reading: 'じ' },
+            { base: '時', reading: 'じ' }
+          ]
+        }
+      ],
       highlights: ['から', 'まで'],
       title: { en: 'From ~ to ~ (から / まで)', vi: 'Từ ~ đến ~ (から / まで)' },
       explanation: {
@@ -940,26 +1007,28 @@ export const n5Lesson4: Lesson = {
     },
     {
       pattern: 'N1 と N2',
-      flashcardSentence: {
-        jp: '図書館の 休みは 月曜日と 木曜日です。',
-        romaji: 'Toshokan no yasumi wa getsuyōbi to mokuyōbi desu.',
-        meaning: {
-          en: 'The library is closed on Mondays and Thursdays.',
-          vi: 'Thư viện nghỉ vào thứ Hai và thứ Năm.'
-        },
-        ruby: [
-          { base: '図', reading: 'と' },
-          { base: '書', reading: 'しょ' },
-          { base: '館', reading: 'かん' },
-          { base: '休', reading: 'やす' },
-          { base: '月', reading: 'げつ' },
-          { base: '曜', reading: 'よう' },
-          { base: '日', reading: 'び' },
-          { base: '木', reading: 'もく' },
-          { base: '曜', reading: 'よう' },
-          { base: '日', reading: 'び' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '図書館の 休みは 月曜日と 木曜日です。',
+          romaji: 'Toshokan no yasumi wa getsuyōbi to mokuyōbi desu.',
+          meaning: {
+            en: 'The library is closed on Mondays and Thursdays.',
+            vi: 'Thư viện nghỉ vào thứ Hai và thứ Năm.'
+          },
+          ruby: [
+            { base: '図', reading: 'と' },
+            { base: '書', reading: 'しょ' },
+            { base: '館', reading: 'かん' },
+            { base: '休', reading: 'やす' },
+            { base: '月', reading: 'げつ' },
+            { base: '曜', reading: 'よう' },
+            { base: '日', reading: 'び' },
+            { base: '木', reading: 'もく' },
+            { base: '曜', reading: 'よう' },
+            { base: '日', reading: 'び' }
+          ]
+        }
+      ],
       highlights: ['と'],
       title: { en: 'と (and, linking nouns)', vi: 'と (và, nối danh từ)' },
       explanation: {
@@ -990,16 +1059,18 @@ export const n5Lesson4: Lesson = {
     },
     {
       pattern: '～ ね',
-      flashcardSentence: {
-        jp: 'この 部屋は 暑いですね。',
-        romaji: 'Kono heya wa atsui desu ne.',
-        meaning: { en: "This room is hot, isn't it?", vi: 'Phòng này nóng nhỉ.' },
-        ruby: [
-          { base: '部', reading: 'へ' },
-          { base: '屋', reading: 'や' },
-          { base: '暑', reading: 'あつ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'この 部屋は 暑いですね。',
+          romaji: 'Kono heya wa atsui desu ne.',
+          meaning: { en: "This room is hot, isn't it?", vi: 'Phòng này nóng nhỉ.' },
+          ruby: [
+            { base: '部', reading: 'へ' },
+            { base: '屋', reading: 'や' },
+            { base: '暑', reading: 'あつ' }
+          ]
+        }
+      ],
       highlights: ['ね'],
       title: { en: "Sentence-ending ね (isn't it?)", vi: 'ね (nhỉ / đúng không ạ)' },
       explanation: {

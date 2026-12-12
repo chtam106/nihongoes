@@ -1,0 +1,76 @@
+'use client';
+
+import { useEffect, useMemo } from 'react';
+import { grammarPointKey } from '@/constants/flashcards/collections.ts';
+import { GRAMMAR_CARDS_KNOWN_KEY, newGrammarSiblings } from '@/constants/flashcards/srs.ts';
+import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
+import { readStorageItem, writeStorageItem } from '@/utils/use-persistent-state.ts';
+
+function readKnown(): Set<string> {
+  try {
+    const value: unknown = JSON.parse(readStorageItem(GRAMMAR_CARDS_KNOWN_KEY) ?? '[]');
+
+    return new Set(Array.isArray(value) ? value.filter((id) => typeof id === 'string') : []);
+  } catch {
+    return new Set();
+  }
+}
+
+/**
+ * Keeps every card of a grammar point on the review list once one of them is:
+ * a card written later for that point (or one the point had before the
+ * learner put it on the list) is added, due today, with no toast. A card the
+ * learner took off stays off. Renders nothing; the course data is loaded only
+ * while some grammar card is on the list.
+ */
+export function GrammarCardSync() {
+  const { store, addAll } = useFlashcardReviews();
+  const points = useMemo(
+    () =>
+      [
+        ...new Set(
+          Object.keys(store.cards)
+            .map(grammarPointKey)
+            .filter((key) => key !== null)
+        )
+      ]
+        .sort()
+        .join(' '),
+    [store.cards]
+  );
+
+  useEffect(() => {
+    if (!points) {
+      return;
+    }
+
+    let cancelled = false;
+
+    void import('@/constants/flashcards/catalog.ts').then(({ grammarCardIdsByPoint }) => {
+      if (cancelled) {
+        return;
+      }
+
+      const { add, known } = newGrammarSiblings(
+        store,
+        grammarCardIdsByPoint(),
+        readKnown(),
+        grammarPointKey
+      );
+
+      writeStorageItem(GRAMMAR_CARDS_KNOWN_KEY, JSON.stringify(known));
+
+      if (add.length > 0) {
+        addAll(add, { silent: true });
+      }
+    });
+
+    return () => {
+      cancelled = true;
+    };
+    // Only a change in which points are on the list needs a new check.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [points]);
+
+  return null;
+}

@@ -623,3 +623,44 @@ export function releasePools(
 
   return cards ? { ...store, cards } : store;
 }
+
+/** Grammar card ids this browser has already offered for points on the review list. */
+export const GRAMMAR_CARDS_KNOWN_KEY = storageKey('GRAMMAR_CARDS_KNOWN');
+
+/**
+ * Cards written later for a grammar point that is already on the review list:
+ * every card of such a point that is neither on the list nor `known` (offered
+ * before, so a card the learner took off stays off). `known` comes back with
+ * every card of those points, to store for the next check.
+ */
+export function newGrammarSiblings(
+  store: ReviewStore,
+  idsByPoint: ReadonlyMap<string, readonly string[]>,
+  known: ReadonlySet<string>,
+  pointOf: (cardId: string) => string | null
+): { add: string[]; known: string[] } {
+  const points = new Set<string>();
+
+  for (const id of Object.keys(store.cards)) {
+    const point = pointOf(id);
+
+    if (point) {
+      points.add(point);
+    }
+  }
+
+  const add: string[] = [];
+  const nextKnown = new Set(known);
+
+  for (const point of points) {
+    for (const id of idsByPoint.get(point) ?? []) {
+      if (!(id in store.cards) && !known.has(id)) {
+        add.push(id);
+      }
+
+      nextKnown.add(id);
+    }
+  }
+
+  return { add, known: [...nextKnown] };
+}

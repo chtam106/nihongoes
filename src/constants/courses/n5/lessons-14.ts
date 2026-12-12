@@ -616,16 +616,18 @@ export const n5Lesson14: Lesson = {
   grammar: [
     {
       pattern: 'V-て ください',
-      flashcardSentence: {
-        jp: 'ここに 名前を 書いて ください。',
-        romaji: 'Koko ni namae o kaite kudasai.',
-        meaning: { en: 'Please write your name here.', vi: 'Vui lòng viết tên vào đây.' },
-        ruby: [
-          { base: '名', reading: 'な' },
-          { base: '前', reading: 'まえ' },
-          { base: '書', reading: 'か' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'ここに 名前を 書いて ください。',
+          romaji: 'Koko ni namae o kaite kudasai.',
+          meaning: { en: 'Please write your name here.', vi: 'Vui lòng viết tên vào đây.' },
+          ruby: [
+            { base: '名', reading: 'な' },
+            { base: '前', reading: 'まえ' },
+            { base: '書', reading: 'か' }
+          ]
+        }
+      ],
       highlights: ['て', 'ください'],
       title: { en: 'Please do (〜てください)', vi: 'Hãy ~ (〜てください)' },
       explanation: {
@@ -688,21 +690,23 @@ export const n5Lesson14: Lesson = {
     },
     {
       pattern: 'V-て います',
-      flashcardSentence: {
-        jp: '子供たちは 公園で 遊んで います。',
-        romaji: 'Kodomotachi wa kōen de asonde imasu.',
-        meaning: {
-          en: 'The children are playing in the park.',
-          vi: 'Bọn trẻ đang chơi ở công viên.'
-        },
-        ruby: [
-          { base: '子', reading: 'こ' },
-          { base: '供', reading: 'ども' },
-          { base: '公', reading: 'こう' },
-          { base: '園', reading: 'えん' },
-          { base: '遊', reading: 'あそ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '子供たちは 公園で 遊んで います。',
+          romaji: 'Kodomotachi wa kōen de asonde imasu.',
+          meaning: {
+            en: 'The children are playing in the park.',
+            vi: 'Bọn trẻ đang chơi ở công viên.'
+          },
+          ruby: [
+            { base: '子', reading: 'こ' },
+            { base: '供', reading: 'ども' },
+            { base: '公', reading: 'こう' },
+            { base: '園', reading: 'えん' },
+            { base: '遊', reading: 'あそ' }
+          ]
+        }
+      ],
       highlights: ['て', 'います', 'いません'],
       title: { en: 'Action in progress (〜ています)', vi: 'Đang ~ (〜ています)' },
       explanation: {
@@ -753,15 +757,34 @@ export const n5Lesson14: Lesson = {
     },
     {
       pattern: 'V-ましょうか',
-      flashcardSentence: {
-        jp: '窓を 開けましょうか。',
-        romaji: 'Mado o akemashō ka.',
-        meaning: { en: 'Shall I open the window?', vi: 'Tôi mở cửa sổ nhé?' },
-        ruby: [
-          { base: '窓', reading: 'まど' },
-          { base: '開', reading: 'あ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '窓を 開けましょうか。',
+          romaji: 'Mado o akemashō ka.',
+          meaning: { en: 'Shall I open the window?', vi: 'Tôi mở cửa sổ nhé?' },
+          ruby: [
+            { base: '窓', reading: 'まど' },
+            { base: '開', reading: 'あ' }
+          ]
+        },
+        {
+          jp: 'ええ、お願いします。',
+          romaji: 'Ee, onegai shimasu.',
+          meaning: {
+            en: 'Yes, please. (answer to "Shall I open the window?")',
+            vi: 'Vâng, nhờ bạn. (trả lời câu "Tôi mở cửa sổ nhé?")'
+          },
+          ruby: [{ base: '願', reading: 'ねが' }]
+        },
+        {
+          jp: 'いいえ、けっこうです。',
+          romaji: 'Iie, kekkō desu.',
+          meaning: {
+            en: 'No, thank you. (answer to "Shall I open the window?")',
+            vi: 'Không, không cần đâu ạ. (trả lời câu "Tôi mở cửa sổ nhé?")'
+          }
+        }
+      ],
       highlights: ['ましょうか'],
       title: { en: 'Shall I...? (〜ましょうか)', vi: 'Tôi ~ nhé? (〜ましょうか)' },
       explanation: {
@@ -815,12 +838,14 @@ export const n5Lesson14: Lesson = {
     },
     {
       pattern: 'N が V',
-      flashcardSentence: {
-        jp: 'あ、バスが 来ました。',
-        romaji: 'A, basu ga kimashita.',
-        meaning: { en: 'Oh, the bus is here.', vi: 'À, xe buýt đến rồi.' },
-        ruby: [{ base: '来', reading: 'き' }]
-      },
+      flashcardSentences: [
+        {
+          jp: 'あ、バスが 来ました。',
+          romaji: 'A, basu ga kimashita.',
+          meaning: { en: 'Oh, the bus is here.', vi: 'À, xe buýt đến rồi.' },
+          ruby: [{ base: '来', reading: 'き' }]
+        }
+      ],
       highlights: ['が'],
       title: { en: 'Natural phenomena (N が V)', vi: 'Hiện tượng tự nhiên (N が V)' },
       explanation: {
@@ -852,15 +877,26 @@ export const n5Lesson14: Lesson = {
     },
     {
       pattern: 'すみませんが',
-      flashcardSentence: {
-        jp: 'すみませんが、ペンを 貸して ください。',
-        romaji: 'Sumimasen ga, pen o kashite kudasai.',
-        meaning: {
-          en: 'Excuse me, could you lend me a pen?',
-          vi: 'Xin lỗi, làm ơn cho tôi mượn cây bút.'
-        },
-        ruby: [{ base: '貸', reading: 'か' }]
+      answers: {
+        examples: [
+          {
+            jp: 'ミラーです。',
+            romaji: 'Mirā desu.',
+            meaning: { en: "I'm Miller.", vi: 'Tôi là Miller.' }
+          }
+        ]
       },
+      flashcardSentences: [
+        {
+          jp: 'すみませんが、ペンを 貸して ください。',
+          romaji: 'Sumimasen ga, pen o kashite kudasai.',
+          meaning: {
+            en: 'Excuse me, could you lend me a pen?',
+            vi: 'Xin lỗi, làm ơn cho tôi mượn cây bút.'
+          },
+          ruby: [{ base: '貸', reading: 'か' }]
+        }
+      ],
       highlights: ['すみませんが'],
       title: { en: 'Polite opener (すみませんが)', vi: 'Mở đầu lịch sự (すみませんが)' },
       explanation: {

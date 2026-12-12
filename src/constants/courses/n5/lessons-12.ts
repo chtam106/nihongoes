@@ -668,16 +668,38 @@ export const n5Lesson12: Lesson = {
   grammar: [
     {
       pattern: 'N / na-adj でした / じゃありませんでした',
-      flashcardSentence: {
-        jp: '先週は 暇じゃ ありませんでした。',
-        romaji: 'Senshū wa hima ja arimasen deshita.',
-        meaning: { en: "I wasn't free last week.", vi: 'Tuần trước tôi không rảnh.' },
-        ruby: [
-          { base: '先', reading: 'せん' },
-          { base: '週', reading: 'しゅう' },
-          { base: '暇', reading: 'ひま' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '先週は 暇じゃ ありませんでした。',
+          romaji: 'Senshū wa hima ja arimasen deshita.',
+          meaning: { en: "I wasn't free last week.", vi: 'Tuần trước tôi không rảnh.' },
+          ruby: [
+            { base: '先', reading: 'せん' },
+            { base: '週', reading: 'しゅう' },
+            { base: '暇', reading: 'ひま' }
+          ]
+        },
+        {
+          jp: 'きのうは 雨でした。',
+          romaji: 'Kinō wa ame deshita.',
+          meaning: { en: 'It rained yesterday.', vi: 'Hôm qua trời mưa.' },
+          ruby: [{ base: '雨', reading: 'あめ' }]
+        },
+        {
+          jp: 'きのうの パーティーは にぎやかでした。',
+          romaji: 'Kinō no pātī wa nigiyaka deshita.',
+          meaning: { en: "Yesterday's party was lively.", vi: 'Bữa tiệc hôm qua náo nhiệt.' }
+        },
+        {
+          jp: 'おとといは 休みじゃ ありませんでした。',
+          romaji: 'Ototoi wa yasumi ja arimasen deshita.',
+          meaning: {
+            en: "The day before yesterday wasn't a day off.",
+            vi: 'Hôm kia không phải ngày nghỉ.'
+          },
+          ruby: [{ base: '休', reading: 'やす' }]
+        }
+      ],
       highlights: ['でした', 'じゃ', 'ありませんでした'],
       title: { en: 'Past tense (nouns and na-adj)', vi: 'Quá khứ (danh từ và tính từ な)' },
       explanation: {
@@ -727,16 +749,33 @@ export const n5Lesson12: Lesson = {
     },
     {
       pattern: 'i-adj かったです / くなかったです',
-      flashcardSentence: {
-        jp: '旅行は 楽しかったです。',
-        romaji: 'Ryokō wa tanoshikatta desu.',
-        meaning: { en: 'The trip was fun.', vi: 'Chuyến du lịch rất vui.' },
-        ruby: [
-          { base: '旅', reading: 'りょ' },
-          { base: '行', reading: 'こう' },
-          { base: '楽', reading: 'たの' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '旅行は 楽しかったです。',
+          romaji: 'Ryokō wa tanoshikatta desu.',
+          meaning: { en: 'The trip was fun.', vi: 'Chuyến du lịch rất vui.' },
+          ruby: [
+            { base: '旅', reading: 'りょ' },
+            { base: '行', reading: 'こう' },
+            { base: '楽', reading: 'たの' }
+          ]
+        },
+        {
+          jp: 'きのうは あまり 寒くなかったです。',
+          romaji: 'Kinō wa amari samukunakatta desu.',
+          meaning: { en: "It wasn't very cold yesterday.", vi: 'Hôm qua trời không lạnh lắm.' },
+          ruby: [{ base: '寒', reading: 'さむ' }]
+        },
+        {
+          jp: 'きのうは 天気が よかったです。',
+          romaji: 'Kinō wa tenki ga yokatta desu.',
+          meaning: { en: 'The weather was nice yesterday.', vi: 'Hôm qua trời đẹp.' },
+          ruby: [
+            { base: '天', reading: 'てん' },
+            { base: '気', reading: 'き' }
+          ]
+        }
+      ],
       highlights: ['かった', 'です', 'く', 'なかった', 'です'],
       title: { en: 'Past tense (i-adjectives)', vi: 'Quá khứ (tính từ い)' },
       explanation: {
@@ -794,18 +833,20 @@ export const n5Lesson12: Lesson = {
     },
     {
       pattern: 'N1 は N2 より adj',
-      flashcardSentence: {
-        jp: '東京は 大阪より 大きいです。',
-        romaji: 'Tōkyō wa Ōsaka yori ōkii desu.',
-        meaning: { en: 'Tokyo is bigger than Osaka.', vi: 'Tokyo lớn hơn Osaka.' },
-        ruby: [
-          { base: '東', reading: 'とう' },
-          { base: '京', reading: 'きょう' },
-          { base: '大', reading: 'おお' },
-          { base: '阪', reading: 'さか' },
-          { base: '大', reading: 'おお' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '東京は 大阪より 大きいです。',
+          romaji: 'Tōkyō wa Ōsaka yori ōkii desu.',
+          meaning: { en: 'Tokyo is bigger than Osaka.', vi: 'Tokyo lớn hơn Osaka.' },
+          ruby: [
+            { base: '東', reading: 'とう' },
+            { base: '京', reading: 'きょう' },
+            { base: '大', reading: 'おお' },
+            { base: '阪', reading: 'さか' },
+            { base: '大', reading: 'おお' }
+          ]
+        }
+      ],
       highlights: ['は', 'より'],
       title: { en: 'Comparison with より', vi: 'So sánh với より' },
       explanation: {
@@ -864,22 +905,24 @@ export const n5Lesson12: Lesson = {
     },
     {
       pattern: 'N1 と N2 と どちらが / N の ほうが',
-      flashcardSentence: {
-        jp: 'コーヒーと 紅茶と どちらが 好きですか。……紅茶の ほうが 好きです。',
-        romaji: 'Kōhī to kōcha to dochira ga suki desu ka. ...Kōcha no hō ga suki desu.',
-        meaning: {
-          en: 'Which do you like better, coffee or tea? ...I like tea better.',
-          vi: 'Bạn thích cà phê hay trà hơn? ...Tôi thích trà hơn.'
-        },
-        ruby: [
-          { base: '紅', reading: 'こう' },
-          { base: '茶', reading: 'ちゃ' },
-          { base: '好', reading: 'す' },
-          { base: '紅', reading: 'こう' },
-          { base: '茶', reading: 'ちゃ' },
-          { base: '好', reading: 'す' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'コーヒーと 紅茶と どちらが 好きですか。……紅茶の ほうが 好きです。',
+          romaji: 'Kōhī to kōcha to dochira ga suki desu ka. ...Kōcha no hō ga suki desu.',
+          meaning: {
+            en: 'Which do you like better, coffee or tea? ...I like tea better.',
+            vi: 'Bạn thích cà phê hay trà hơn? ...Tôi thích trà hơn.'
+          },
+          ruby: [
+            { base: '紅', reading: 'こう' },
+            { base: '茶', reading: 'ちゃ' },
+            { base: '好', reading: 'す' },
+            { base: '紅', reading: 'こう' },
+            { base: '茶', reading: 'ちゃ' },
+            { base: '好', reading: 'す' }
+          ]
+        }
+      ],
       highlights: ['と', 'どちら', 'が', '方', 'が'],
       title: { en: 'Which is more? (どちら)', vi: 'Cái nào hơn? (どちら)' },
       explanation: {
@@ -928,21 +971,60 @@ export const n5Lesson12: Lesson = {
     },
     {
       pattern: 'N [の 中] で 何 / どこ / だれ / いつ が いちばん',
-      flashcardSentence: {
-        jp: '家族の 中で だれが いちばん 背が 高いですか。',
-        romaji: 'Kazoku no naka de dare ga ichiban se ga takai desu ka.',
-        meaning: {
-          en: 'Who is the tallest in your family?',
-          vi: 'Trong gia đình bạn, ai cao nhất?'
+      flashcardSentences: [
+        {
+          jp: '家族の 中で だれが いちばん 背が 高いですか。',
+          romaji: 'Kazoku no naka de dare ga ichiban se ga takai desu ka.',
+          meaning: {
+            en: 'Who is the tallest in your family?',
+            vi: 'Trong gia đình bạn, ai cao nhất?'
+          },
+          ruby: [
+            { base: '家', reading: 'か' },
+            { base: '族', reading: 'ぞく' },
+            { base: '中', reading: 'なか' },
+            { base: '背', reading: 'せ' },
+            { base: '高', reading: 'たか' }
+          ]
         },
-        ruby: [
-          { base: '家', reading: 'か' },
-          { base: '族', reading: 'ぞく' },
-          { base: '中', reading: 'なか' },
-          { base: '背', reading: 'せ' },
-          { base: '高', reading: 'たか' }
-        ]
-      },
+        {
+          jp: '1年で いつが いちばん 寒いですか。',
+          romaji: 'Ichi-nen de itsu ga ichiban samui desu ka.',
+          meaning: {
+            en: 'When is the coldest time of the year?',
+            vi: 'Trong một năm, lúc nào lạnh nhất?'
+          },
+          ruby: [
+            { base: '年', reading: 'ねん' },
+            { base: '寒', reading: 'さむ' }
+          ]
+        },
+        {
+          jp: '父が いちばん 背が 高いです。',
+          romaji: 'Chichi ga ichiban se ga takai desu.',
+          meaning: {
+            en: 'My father is the tallest. (answer to "Who is the tallest in your family?")',
+            vi: 'Bố tôi cao nhất. (trả lời câu "Trong gia đình bạn, ai cao nhất?")'
+          },
+          ruby: [
+            { base: '父', reading: 'ちち' },
+            { base: '背', reading: 'せ' },
+            { base: '高', reading: 'たか' }
+          ]
+        },
+        {
+          jp: '2月が いちばん 寒いです。',
+          romaji: 'Ni-gatsu ga ichiban samui desu.',
+          meaning: {
+            en: 'February is the coldest. (answer to "When is the coldest time of the year?")',
+            vi: 'Tháng 2 lạnh nhất. (trả lời câu "Trong một năm, lúc nào lạnh nhất?")'
+          },
+          ruby: [
+            { base: '月', reading: 'がつ' },
+            { base: '寒', reading: 'さむ' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '中', reading: 'なか' },
         { base: '何', reading: 'なに' },
@@ -1010,16 +1092,21 @@ export const n5Lesson12: Lesson = {
     },
     {
       pattern: 'i-adj の',
-      flashcardSentence: {
-        jp: '私の 傘は あの 黒いのです。',
-        romaji: 'Watashi no kasa wa ano kuroi no desu.',
-        meaning: { en: 'My umbrella is that black one.', vi: 'Cái ô của tôi là cái màu đen kia.' },
-        ruby: [
-          { base: '私', reading: 'わたし' },
-          { base: '傘', reading: 'かさ' },
-          { base: '黒', reading: 'くろ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '私の 傘は あの 黒いのです。',
+          romaji: 'Watashi no kasa wa ano kuroi no desu.',
+          meaning: {
+            en: 'My umbrella is that black one.',
+            vi: 'Cái ô của tôi là cái màu đen kia.'
+          },
+          ruby: [
+            { base: '私', reading: 'わたし' },
+            { base: '傘', reading: 'かさ' },
+            { base: '黒', reading: 'くろ' }
+          ]
+        }
+      ],
       highlights: ['の'],
       title: { en: 'Adjective + の (one)', vi: 'Tính từ い + の (cái nào)' },
       explanation: {

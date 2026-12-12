@@ -643,20 +643,37 @@ export const n4Lesson34: Lesson = {
   grammar: [
     {
       pattern: 'N の／V-た とおりに、V',
-      flashcardSentence: {
-        jp: '先生が 言った とおりに、書いて ください。',
-        romaji: 'Sensei ga itta tōri ni, kaite kudasai.',
-        meaning: {
-          en: 'Please write it the way the teacher said.',
-          vi: 'Hãy viết đúng như thầy đã nói.'
+      flashcardSentences: [
+        {
+          jp: '先生が 言った とおりに、書いて ください。',
+          romaji: 'Sensei ga itta tōri ni, kaite kudasai.',
+          meaning: {
+            en: 'Please write it the way the teacher said.',
+            vi: 'Hãy viết đúng như thầy đã nói.'
+          },
+          ruby: [
+            { base: '先', reading: 'せん' },
+            { base: '生', reading: 'せい' },
+            { base: '言', reading: 'い' },
+            { base: '書', reading: 'か' }
+          ]
         },
-        ruby: [
-          { base: '先', reading: 'せん' },
-          { base: '生', reading: 'せい' },
-          { base: '言', reading: 'い' },
-          { base: '書', reading: 'か' }
-        ]
-      },
+        {
+          jp: '説明書の とおりに、組み立てて ください。',
+          romaji: 'Setsumeisho no tōri ni, kumitatete kudasai.',
+          meaning: {
+            en: 'Please assemble it as the manual says.',
+            vi: 'Hãy lắp ráp đúng theo sách hướng dẫn.'
+          },
+          ruby: [
+            { base: '説', reading: 'せつ' },
+            { base: '明', reading: 'めい' },
+            { base: '書', reading: 'しょ' },
+            { base: '組', reading: 'く' },
+            { base: '立', reading: 'た' }
+          ]
+        }
+      ],
       highlights: ['とおり', 'に'],
       title: { en: 'Doing as indicated (〜とおりに)', vi: 'Làm theo đúng (〜とおりに)' },
       explanation: {
@@ -722,22 +739,48 @@ export const n4Lesson34: Lesson = {
     },
     {
       pattern: 'N の／V-た あとで、V',
-      flashcardSentence: {
-        jp: '授業の あとで、図書館へ 行きます。',
-        romaji: 'Jugyō no ato de, toshokan e ikimasu.',
-        meaning: {
-          en: "I'll go to the library after class.",
-          vi: 'Sau giờ học tôi sẽ đến thư viện.'
-        },
-        ruby: [
-          { base: '授', reading: 'じゅ' },
-          { base: '業', reading: 'ぎょう' },
-          { base: '図', reading: 'と' },
-          { base: '書', reading: 'しょ' },
-          { base: '館', reading: 'かん' },
-          { base: '行', reading: 'い' }
+      answers: {
+        examples: [
+          {
+            jp: 'ええ、いいですね。',
+            romaji: 'Ee, ii desu ne.',
+            meaning: { en: 'Sure, sounds good.', vi: 'Ừ, hay đấy.' }
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: '授業の あとで、図書館へ 行きます。',
+          romaji: 'Jugyō no ato de, toshokan e ikimasu.',
+          meaning: {
+            en: "I'll go to the library after class.",
+            vi: 'Sau giờ học tôi sẽ đến thư viện.'
+          },
+          ruby: [
+            { base: '授', reading: 'じゅ' },
+            { base: '業', reading: 'ぎょう' },
+            { base: '図', reading: 'と' },
+            { base: '書', reading: 'しょ' },
+            { base: '館', reading: 'かん' },
+            { base: '行', reading: 'い' }
+          ]
+        },
+        {
+          jp: '仕事が 終わった あとで、飲みに 行きます。',
+          romaji: 'Shigoto ga owatta ato de, nomi ni ikimasu.',
+          meaning: {
+            en: "After work is over, I'll go for a drink.",
+            vi: 'Sau khi xong việc, tôi đi uống rượu.'
+          },
+          ruby: [
+            { base: '仕', reading: 'し' },
+            { base: '事', reading: 'ごと' },
+            { base: '終', reading: 'お' },
+            { base: '飲', reading: 'の' },
+            { base: '行', reading: 'い' }
+          ]
+        }
+      ],
       highlights: ['あと', 'で'],
       title: { en: 'After something (〜あとで)', vi: 'Sau khi (〜あとで)' },
       explanation: {
@@ -808,16 +851,18 @@ export const n4Lesson34: Lesson = {
     },
     {
       pattern: 'V-て ＋ V',
-      flashcardSentence: {
-        jp: '傘を 持って 出かけます。',
-        romaji: 'Kasa o motte dekakemasu.',
-        meaning: { en: 'I take an umbrella when I go out.', vi: 'Tôi mang ô theo khi ra ngoài.' },
-        ruby: [
-          { base: '傘', reading: 'かさ' },
-          { base: '持', reading: 'も' },
-          { base: '出', reading: 'で' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '傘を 持って 出かけます。',
+          romaji: 'Kasa o motte dekakemasu.',
+          meaning: { en: 'I take an umbrella when I go out.', vi: 'Tôi mang ô theo khi ra ngoài.' },
+          ruby: [
+            { base: '傘', reading: 'かさ' },
+            { base: '持', reading: 'も' },
+            { base: '出', reading: 'で' }
+          ]
+        }
+      ],
       highlights: ['て'],
       title: { en: 'Accompanying action (V-て + V)', vi: 'Hành động kèm theo (V-て + V)' },
       explanation: {
@@ -859,17 +904,19 @@ export const n4Lesson34: Lesson = {
     },
     {
       pattern: 'V-ないで ＋ V',
-      flashcardSentence: {
-        jp: '砂糖を 入れないで コーヒーを 飲みます。',
-        romaji: 'Satō o irenaide kōhī o nomimasu.',
-        meaning: { en: 'I drink coffee without sugar.', vi: 'Tôi uống cà phê không cho đường.' },
-        ruby: [
-          { base: '砂', reading: 'さ' },
-          { base: '糖', reading: 'とう' },
-          { base: '入', reading: 'い' },
-          { base: '飲', reading: 'の' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '砂糖を 入れないで コーヒーを 飲みます。',
+          romaji: 'Satō o irenaide kōhī o nomimasu.',
+          meaning: { en: 'I drink coffee without sugar.', vi: 'Tôi uống cà phê không cho đường.' },
+          ruby: [
+            { base: '砂', reading: 'さ' },
+            { base: '糖', reading: 'とう' },
+            { base: '入', reading: 'い' },
+            { base: '飲', reading: 'の' }
+          ]
+        }
+      ],
       highlights: ['ない', 'で'],
       title: { en: 'Without doing (V-ないで + V)', vi: 'Không làm mà (V-ないで + V)' },
       explanation: {

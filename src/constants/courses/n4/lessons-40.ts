@@ -546,15 +546,32 @@ export const n4Lesson40: Lesson = {
   grammar: [
     {
       pattern: 'Question + か / かどうか',
-      flashcardSentence: {
-        jp: 'パーティーに 行くか どうか、まだ わかりません。',
-        romaji: 'Pātī ni iku ka dō ka, mada wakarimasen.',
-        meaning: {
-          en: "I don't know yet whether I'll go to the party.",
-          vi: 'Tôi vẫn chưa biết có đi dự tiệc hay không.'
+      flashcardSentences: [
+        {
+          jp: 'パーティーに 行くか どうか、まだ わかりません。',
+          romaji: 'Pātī ni iku ka dō ka, mada wakarimasen.',
+          meaning: {
+            en: "I don't know yet whether I'll go to the party.",
+            vi: 'Tôi vẫn chưa biết có đi dự tiệc hay không.'
+          },
+          ruby: [{ base: '行', reading: 'い' }]
         },
-        ruby: [{ base: '行', reading: 'い' }]
-      },
+        {
+          jp: '会議が 何時に 終わるか、わかりません。',
+          romaji: 'Kaigi ga nanji ni owaru ka, wakarimasen.',
+          meaning: {
+            en: "I don't know what time the meeting will end.",
+            vi: 'Tôi không biết mấy giờ cuộc họp kết thúc.'
+          },
+          ruby: [
+            { base: '会', reading: 'かい' },
+            { base: '議', reading: 'ぎ' },
+            { base: '何', reading: 'なん' },
+            { base: '時', reading: 'じ' },
+            { base: '終', reading: 'お' }
+          ]
+        }
+      ],
       highlights: ['か'],
       title: { en: 'Embedded questions (か / かどうか)', vi: 'Câu hỏi lồng (か / かどうか)' },
       explanation: {
@@ -619,15 +636,17 @@ export const n4Lesson40: Lesson = {
     },
     {
       pattern: 'V-て みます',
-      flashcardSentence: {
-        jp: 'この 服を 着て みても いいですか。',
-        romaji: 'Kono fuku o kite mite mo ii desu ka.',
-        meaning: { en: 'May I try on these clothes?', vi: 'Tôi mặc thử bộ đồ này được không?' },
-        ruby: [
-          { base: '服', reading: 'ふく' },
-          { base: '着', reading: 'き' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'この 服を 着て みても いいですか。',
+          romaji: 'Kono fuku o kite mite mo ii desu ka.',
+          meaning: { en: 'May I try on these clothes?', vi: 'Tôi mặc thử bộ đồ này được không?' },
+          ruby: [
+            { base: '服', reading: 'ふく' },
+            { base: '着', reading: 'き' }
+          ]
+        }
+      ],
       highlights: ['み'],
       title: { en: 'Try doing (てみます)', vi: 'Thử làm (てみます)' },
       explanation: {
@@ -680,16 +699,28 @@ export const n4Lesson40: Lesson = {
     },
     {
       pattern: 'i-adj さ / na-adj さ',
-      flashcardSentence: {
-        jp: 'この 箱の 重さを 量って ください。',
-        romaji: 'Kono hako no omosa o hakatte kudasai.',
-        meaning: { en: 'Please weigh this box.', vi: 'Hãy cân xem cái hộp này nặng bao nhiêu.' },
-        ruby: [
-          { base: '箱', reading: 'はこ' },
-          { base: '重', reading: 'おも' },
-          { base: '量', reading: 'はか' }
+      answers: {
+        examples: [
+          {
+            jp: 'いいえ、知りません。',
+            romaji: 'Iie, shirimasen.',
+            meaning: { en: "No, I don't.", vi: 'Không, tôi không biết.' },
+            ruby: [{ base: '知', reading: 'し' }]
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: 'この 箱の 重さを 量って ください。',
+          romaji: 'Kono hako no omosa o hakatte kudasai.',
+          meaning: { en: 'Please weigh this box.', vi: 'Hãy cân xem cái hộp này nặng bao nhiêu.' },
+          ruby: [
+            { base: '箱', reading: 'はこ' },
+            { base: '重', reading: 'おも' },
+            { base: '量', reading: 'はか' }
+          ]
+        }
+      ],
       highlights: ['さ'],
       title: { en: 'Nominalizing with ～さ', vi: 'Danh từ hóa với ～さ' },
       explanation: {
@@ -738,15 +769,17 @@ export const n4Lesson40: Lesson = {
     },
     {
       pattern: '～かな',
-      flashcardSentence: {
-        jp: 'あした 晴れるかな。',
-        romaji: 'Ashita hareru kana.',
-        meaning: {
-          en: "I wonder if it'll be sunny tomorrow. (casual)",
-          vi: 'Không biết ngày mai trời có nắng không nhỉ. (nói thân mật)'
-        },
-        ruby: [{ base: '晴', reading: 'は' }]
-      },
+      flashcardSentences: [
+        {
+          jp: 'あした 晴れるかな。',
+          romaji: 'Ashita hareru kana.',
+          meaning: {
+            en: "I wonder if it'll be sunny tomorrow. (casual)",
+            vi: 'Không biết ngày mai trời có nắng không nhỉ. (nói thân mật)'
+          },
+          ruby: [{ base: '晴', reading: 'は' }]
+        }
+      ],
       highlights: ['か', 'な'],
       title: { en: 'Soft wondering (～かな)', vi: 'Tự hỏi nhẹ (～かな)' },
       explanation: {
