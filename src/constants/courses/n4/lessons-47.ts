@@ -529,19 +529,21 @@ export const n4Lesson47: Lesson = {
   grammar: [
     {
       pattern: 'N / Adj / V 普通形 そうです',
-      flashcardSentence: {
-        jp: 'ニュースに よると、あした 台風が 来る そうです。',
-        romaji: 'Nyūsu ni yoru to, ashita taifū ga kuru sō desu.',
-        meaning: {
-          en: 'According to the news, a typhoon is coming tomorrow.',
-          vi: 'Theo tin tức thì ngày mai có bão.'
-        },
-        ruby: [
-          { base: '台', reading: 'たい' },
-          { base: '風', reading: 'ふう' },
-          { base: '来', reading: 'く' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'ニュースに よると、あした 台風が 来る そうです。',
+          romaji: 'Nyūsu ni yoru to, ashita taifū ga kuru sō desu.',
+          meaning: {
+            en: 'According to the news, a typhoon is coming tomorrow.',
+            vi: 'Theo tin tức thì ngày mai có bão.'
+          },
+          ruby: [
+            { base: '台', reading: 'たい' },
+            { base: '風', reading: 'ふう' },
+            { base: '来', reading: 'く' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '普', reading: 'ふ' },
         { base: '通', reading: 'つう' },
@@ -609,19 +611,21 @@ export const n4Lesson47: Lesson = {
     },
     {
       pattern: 'N / Adj / V 普通形 ようです',
-      flashcardSentence: {
-        jp: '外は 雨が 降って いる ようです。',
-        romaji: 'Soto wa ame ga futte iru yō desu.',
-        meaning: {
-          en: 'It seems to be raining outside. (a guess from what you see or hear)',
-          vi: 'Hình như bên ngoài đang mưa. (phán đoán dựa trên những gì thấy, nghe)'
-        },
-        ruby: [
-          { base: '外', reading: 'そと' },
-          { base: '雨', reading: 'あめ' },
-          { base: '降', reading: 'ふ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '外は 雨が 降って いる ようです。',
+          romaji: 'Soto wa ame ga futte iru yō desu.',
+          meaning: {
+            en: 'It seems to be raining outside. (a guess from what you see or hear)',
+            vi: 'Hình như bên ngoài đang mưa. (phán đoán dựa trên những gì thấy, nghe)'
+          },
+          ruby: [
+            { base: '外', reading: 'そと' },
+            { base: '雨', reading: 'あめ' },
+            { base: '降', reading: 'ふ' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '普', reading: 'ふ' },
         { base: '通', reading: 'つう' },
@@ -688,18 +692,20 @@ export const n4Lesson47: Lesson = {
     },
     {
       pattern: 'N が します',
-      flashcardSentence: {
-        jp: '台所から いい においが します。',
-        romaji: 'Daidokoro kara ii nioi ga shimasu.',
-        meaning: {
-          en: "There's a nice smell coming from the kitchen.",
-          vi: 'Từ bếp tỏa ra mùi thơm.'
-        },
-        ruby: [
-          { base: '台', reading: 'だい' },
-          { base: '所', reading: 'どころ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '台所から いい においが します。',
+          romaji: 'Daidokoro kara ii nioi ga shimasu.',
+          meaning: {
+            en: "There's a nice smell coming from the kitchen.",
+            vi: 'Từ bếp tỏa ra mùi thơm.'
+          },
+          ruby: [
+            { base: '台', reading: 'だい' },
+            { base: '所', reading: 'どころ' }
+          ]
+        }
+      ],
       highlights: ['が', 'し'],
       title: { en: 'It smells/sounds/tastes ~ (〜がします)', vi: 'Có mùi/tiếng/vị ~ (〜がします)' },
       explanation: {

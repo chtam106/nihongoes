@@ -646,15 +646,17 @@ export const n4Lesson29: Lesson = {
   grammar: [
     {
       pattern: 'V-ています (resulting state)',
-      flashcardSentence: {
-        jp: 'ドアが 開いて います。',
-        romaji: 'Doa ga aite imasu.',
-        meaning: {
-          en: 'The door is open. (describe the state, not who opened it)',
-          vi: 'Cửa đang mở. (tả trạng thái, không nói ai mở)'
-        },
-        ruby: [{ base: '開', reading: 'あ' }]
-      },
+      flashcardSentences: [
+        {
+          jp: 'ドアが 開いて います。',
+          romaji: 'Doa ga aite imasu.',
+          meaning: {
+            en: 'The door is open. (describe the state, not who opened it)',
+            vi: 'Cửa đang mở. (tả trạng thái, không nói ai mở)'
+          },
+          ruby: [{ base: '開', reading: 'あ' }]
+        }
+      ],
       highlights: ['て', 'い', 'ます'],
       title: { en: 'Resulting states (V-ています)', vi: 'Trạng thái kết quả (V-ています)' },
       explanation: {
@@ -700,17 +702,43 @@ export const n4Lesson29: Lesson = {
     },
     {
       pattern: 'V-て しまいました / しまいます',
-      flashcardSentence: {
-        jp: '電車に 傘を 忘れて しまいました。',
-        romaji: 'Densha ni kasa o wasurete shimaimashita.',
-        meaning: { en: 'I left my umbrella on the train.', vi: 'Tôi lỡ để quên ô trên tàu điện.' },
-        ruby: [
-          { base: '電', reading: 'でん' },
-          { base: '車', reading: 'しゃ' },
-          { base: '傘', reading: 'かさ' },
-          { base: '忘', reading: 'わす' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '電車に 傘を 忘れて しまいました。',
+          romaji: 'Densha ni kasa o wasurete shimaimashita.',
+          meaning: {
+            en: 'I left my umbrella on the train.',
+            vi: 'Tôi lỡ để quên ô trên tàu điện.'
+          },
+          ruby: [
+            { base: '電', reading: 'でん' },
+            { base: '車', reading: 'しゃ' },
+            { base: '傘', reading: 'かさ' },
+            { base: '忘', reading: 'わす' }
+          ]
+        },
+        {
+          jp: 'レポートは もう 書いて しまいました。',
+          romaji: 'Repōto wa mō kaite shimaimashita.',
+          meaning: {
+            en: "I've already finished writing the report.",
+            vi: 'Tôi đã viết xong bản báo cáo rồi.'
+          },
+          ruby: [{ base: '書', reading: 'か' }]
+        },
+        {
+          jp: 'あしたまでに この 本を 読んで しまいます。',
+          romaji: 'Ashita made ni kono hon o yonde shimaimasu.',
+          meaning: {
+            en: "I'll finish reading this book by tomorrow.",
+            vi: 'Tôi sẽ đọc xong cuốn sách này trước ngày mai.'
+          },
+          ruby: [
+            { base: '本', reading: 'ほん' },
+            { base: '読', reading: 'よ' }
+          ]
+        }
+      ],
       highlights: ['て', 'しまい'],
       title: {
         en: 'Completion or regret (V-てしまいました)',
@@ -767,23 +795,25 @@ export const n4Lesson29: Lesson = {
     },
     {
       pattern: 'N (place) に 行きます / 来ます / 帰ります',
-      flashcardSentence: {
-        jp: '忘れ物を 取りに 事務所に 行きます。',
-        romaji: 'Wasuremono o tori ni jimusho ni ikimasu.',
-        meaning: {
-          en: "I'm going to the office to pick up something I left. (stress the destination)",
-          vi: 'Tôi đến văn phòng để lấy đồ để quên. (nhấn vào nơi đến)'
-        },
-        ruby: [
-          { base: '忘', reading: 'わす' },
-          { base: '物', reading: 'もの' },
-          { base: '取', reading: 'と' },
-          { base: '事', reading: 'じ' },
-          { base: '務', reading: 'む' },
-          { base: '所', reading: 'しょ' },
-          { base: '行', reading: 'い' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '忘れ物を 取りに 事務所に 行きます。',
+          romaji: 'Wasuremono o tori ni jimusho ni ikimasu.',
+          meaning: {
+            en: "I'm going to the office to pick up something I left. (stress the destination)",
+            vi: 'Tôi đến văn phòng để lấy đồ để quên. (nhấn vào nơi đến)'
+          },
+          ruby: [
+            { base: '忘', reading: 'わす' },
+            { base: '物', reading: 'もの' },
+            { base: '取', reading: 'と' },
+            { base: '事', reading: 'じ' },
+            { base: '務', reading: 'む' },
+            { base: '所', reading: 'しょ' },
+            { base: '行', reading: 'い' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '行', reading: 'い' },
         { base: '来', reading: 'き' },
@@ -824,18 +854,20 @@ export const n4Lesson29: Lesson = {
     },
     {
       pattern: 'それ / その / そう',
-      flashcardSentence: {
-        jp: '鍵を なくしたんです。……それは 困りましたね。',
-        romaji: 'Kagi o nakushita n desu. ...Sore wa komarimashita ne.',
-        meaning: {
-          en: "I've lost my key. ...That's a problem.",
-          vi: 'Tôi làm mất chìa khóa rồi. ...Vậy thì phiền quá nhỉ.'
-        },
-        ruby: [
-          { base: '鍵', reading: 'かぎ' },
-          { base: '困', reading: 'こま' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '鍵を なくしたんです。……それは 困りましたね。',
+          romaji: 'Kagi o nakushita n desu. ...Sore wa komarimashita ne.',
+          meaning: {
+            en: "I've lost my key. ...That's a problem.",
+            vi: 'Tôi làm mất chìa khóa rồi. ...Vậy thì phiền quá nhỉ.'
+          },
+          ruby: [
+            { base: '鍵', reading: 'かぎ' },
+            { base: '困', reading: 'こま' }
+          ]
+        }
+      ],
       highlights: ['それ', 'その', 'そう'],
       title: { en: 'Referring back (それ/その/そう)', vi: 'Tham chiếu lại (それ/その/そう)' },
       explanation: {
@@ -874,15 +906,17 @@ export const n4Lesson29: Lesson = {
     },
     {
       pattern: 'ありました',
-      flashcardSentence: {
-        jp: 'あ、眼鏡、ありました。',
-        romaji: 'A, megane, arimashita.',
-        meaning: { en: 'Oh, here are my glasses!', vi: 'À, kính đây rồi.' },
-        ruby: [
-          { base: '眼', reading: 'め' },
-          { base: '鏡', reading: 'がね' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'あ、眼鏡、ありました。',
+          romaji: 'A, megane, arimashita.',
+          meaning: { en: 'Oh, here are my glasses!', vi: 'À, kính đây rồi.' },
+          ruby: [
+            { base: '眼', reading: 'め' },
+            { base: '鏡', reading: 'がね' }
+          ]
+        }
+      ],
       highlights: ['あり', 'ました'],
       title: { en: 'Discovery (ありました)', vi: 'Tìm thấy (ありました)' },
       explanation: {
@@ -899,15 +933,35 @@ export const n4Lesson29: Lesson = {
     },
     {
       pattern: 'どこかで / どこかに',
-      flashcardSentence: {
-        jp: 'どこかで 会った ことが ありますね。',
-        romaji: 'Dokoka de atta koto ga arimasu ne.',
-        meaning: {
-          en: "We've met somewhere before, haven't we?",
-          vi: 'Hình như chúng ta đã gặp nhau ở đâu đó rồi nhỉ.'
-        },
-        ruby: [{ base: '会', reading: 'あ' }]
+      answers: {
+        examples: [
+          {
+            jp: 'ええ、あそこに ありますよ。',
+            romaji: 'Ee, asoko ni arimasu yo.',
+            meaning: { en: "Yes, there's one over there.", vi: 'Có, ở đằng kia đấy.' }
+          }
+        ]
       },
+      flashcardSentences: [
+        {
+          jp: 'どこかで 会った ことが ありますね。',
+          romaji: 'Dokoka de atta koto ga arimasu ne.',
+          meaning: {
+            en: "We've met somewhere before, haven't we?",
+            vi: 'Hình như chúng ta đã gặp nhau ở đâu đó rồi nhỉ.'
+          },
+          ruby: [{ base: '会', reading: 'あ' }]
+        },
+        {
+          jp: '鍵を どこかに 置いて しまいました。',
+          romaji: 'Kagi o dokoka ni oite shimaimashita.',
+          meaning: { en: "I've left my key somewhere.", vi: 'Tôi lỡ để chìa khóa ở đâu đó rồi.' },
+          ruby: [
+            { base: '鍵', reading: 'かぎ' },
+            { base: '置', reading: 'お' }
+          ]
+        }
+      ],
       highlights: ['どこ', 'か'],
       title: { en: 'Somewhere (どこかで/に)', vi: 'Ở đâu đó (どこかで/に)' },
       explanation: {

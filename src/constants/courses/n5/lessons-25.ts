@@ -332,20 +332,22 @@ export const n5Lesson25: Lesson = {
   grammar: [
     {
       pattern: 'V-たら',
-      flashcardSentence: {
-        jp: '駅に 着いたら、電話して ください。',
-        romaji: 'Eki ni tsuitara, denwa shite kudasai.',
-        meaning: {
-          en: 'Please call me when you get to the station. (once that happens, then act)',
-          vi: 'Đến ga thì gọi điện cho tôi nhé. (sau khi việc đó xảy ra thì làm)'
-        },
-        ruby: [
-          { base: '駅', reading: 'えき' },
-          { base: '着', reading: 'つ' },
-          { base: '電', reading: 'でん' },
-          { base: '話', reading: 'わ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '駅に 着いたら、電話して ください。',
+          romaji: 'Eki ni tsuitara, denwa shite kudasai.',
+          meaning: {
+            en: 'Please call me when you get to the station. (once that happens, then act)',
+            vi: 'Đến ga thì gọi điện cho tôi nhé. (sau khi việc đó xảy ra thì làm)'
+          },
+          ruby: [
+            { base: '駅', reading: 'えき' },
+            { base: '着', reading: 'つ' },
+            { base: '電', reading: 'でん' },
+            { base: '話', reading: 'わ' }
+          ]
+        }
+      ],
       highlights: ['たら'],
       title: { en: 'If / when (V-たら)', vi: 'Nếu / khi (V-たら)' },
       explanation: {
@@ -406,16 +408,38 @@ export const n5Lesson25: Lesson = {
     },
     {
       pattern: 'V-ても',
-      flashcardSentence: {
-        jp: '雨が 降っても、行きます。',
-        romaji: 'Ame ga futte mo, ikimasu.',
-        meaning: { en: "I'll go even if it rains.", vi: 'Dù trời mưa tôi cũng đi.' },
-        ruby: [
-          { base: '雨', reading: 'あめ' },
-          { base: '降', reading: 'ふ' },
-          { base: '行', reading: 'い' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '雨が 降っても、行きます。',
+          romaji: 'Ame ga futte mo, ikimasu.',
+          meaning: { en: "I'll go even if it rains.", vi: 'Dù trời mưa tôi cũng đi.' },
+          ruby: [
+            { base: '雨', reading: 'あめ' },
+            { base: '降', reading: 'ふ' },
+            { base: '行', reading: 'い' }
+          ]
+        },
+        {
+          jp: '安くても、買いません。',
+          romaji: 'Yasukute mo, kaimasen.',
+          meaning: { en: "Even if it's cheap, I won't buy it.", vi: 'Dù rẻ tôi cũng không mua.' },
+          ruby: [
+            { base: '安', reading: 'やす' },
+            { base: '買', reading: 'か' }
+          ]
+        },
+        {
+          jp: '日曜日でも、働きます。',
+          romaji: 'Nichiyōbi demo, hatarakimasu.',
+          meaning: { en: 'I work even on Sundays.', vi: 'Dù là Chủ nhật tôi cũng làm việc.' },
+          ruby: [
+            { base: '日', reading: 'にち' },
+            { base: '曜', reading: 'よう' },
+            { base: '日', reading: 'び' },
+            { base: '働', reading: 'はたら' }
+          ]
+        }
+      ],
       highlights: ['ても'],
       title: { en: 'Even if (V-ても)', vi: 'Dù / dù cho (V-ても)' },
       explanation: {
@@ -463,19 +487,21 @@ export const n5Lesson25: Lesson = {
     },
     {
       pattern: 'もし ～ たら',
-      flashcardSentence: {
-        jp: 'もし お金が あったら、家を 買いたいです。',
-        romaji: 'Moshi okane ga attara, ie o kaitai desu.',
-        meaning: {
-          en: "If I had money, I'd like to buy a house. (hypothetical)",
-          vi: 'Nếu có tiền, tôi muốn mua nhà. (giả định, điều chưa chắc xảy ra)'
-        },
-        ruby: [
-          { base: '金', reading: 'かね' },
-          { base: '家', reading: 'いえ' },
-          { base: '買', reading: 'か' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'もし お金が あったら、家を 買いたいです。',
+          romaji: 'Moshi okane ga attara, ie o kaitai desu.',
+          meaning: {
+            en: "If I had money, I'd like to buy a house. (hypothetical)",
+            vi: 'Nếu có tiền, tôi muốn mua nhà. (giả định, điều chưa chắc xảy ra)'
+          },
+          ruby: [
+            { base: '金', reading: 'かね' },
+            { base: '家', reading: 'いえ' },
+            { base: '買', reading: 'か' }
+          ]
+        }
+      ],
       highlights: ['もし', 'たら'],
       title: {
         en: 'Emphasizing a hypothetical (もし〜たら)',
@@ -510,15 +536,17 @@ export const n5Lesson25: Lesson = {
     },
     {
       pattern: 'いくら ～ ても',
-      flashcardSentence: {
-        jp: 'いくら 考えても、わかりません。',
-        romaji: 'Ikura kangaete mo, wakarimasen.',
-        meaning: {
-          en: "No matter how much I think about it, I don't understand.",
-          vi: 'Dù nghĩ thế nào tôi cũng không hiểu.'
-        },
-        ruby: [{ base: '考', reading: 'かんが' }]
-      },
+      flashcardSentences: [
+        {
+          jp: 'いくら 考えても、わかりません。',
+          romaji: 'Ikura kangaete mo, wakarimasen.',
+          meaning: {
+            en: "No matter how much I think about it, I don't understand.",
+            vi: 'Dù nghĩ thế nào tôi cũng không hiểu.'
+          },
+          ruby: [{ base: '考', reading: 'かんが' }]
+        }
+      ],
       highlights: ['いくら', 'ても'],
       title: { en: 'No matter how much (いくら〜ても)', vi: 'Dù bao nhiêu (いくら〜ても)' },
       explanation: {
@@ -548,20 +576,22 @@ export const n5Lesson25: Lesson = {
     },
     {
       pattern: 'Subordinate clause ＋ が',
-      flashcardSentence: {
-        jp: '旅行に 行きたいですが、休みが ありません。',
-        romaji: 'Ryokō ni ikitai desu ga, yasumi ga arimasen.',
-        meaning: {
-          en: 'I want to go on a trip, but I have no days off.',
-          vi: 'Tôi muốn đi du lịch nhưng không có ngày nghỉ.'
-        },
-        ruby: [
-          { base: '旅', reading: 'りょ' },
-          { base: '行', reading: 'こう' },
-          { base: '行', reading: 'い' },
-          { base: '休', reading: 'やす' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '旅行に 行きたいですが、休みが ありません。',
+          romaji: 'Ryokō ni ikitai desu ga, yasumi ga arimasen.',
+          meaning: {
+            en: 'I want to go on a trip, but I have no days off.',
+            vi: 'Tôi muốn đi du lịch nhưng không có ngày nghỉ.'
+          },
+          ruby: [
+            { base: '旅', reading: 'りょ' },
+            { base: '行', reading: 'こう' },
+            { base: '行', reading: 'い' },
+            { base: '休', reading: 'やす' }
+          ]
+        }
+      ],
       highlights: ['が'],
       title: { en: 'が in subordinate clauses', vi: 'が trong mệnh đề phụ' },
       explanation: {
@@ -596,22 +626,24 @@ export const n5Lesson25: Lesson = {
     },
     {
       pattern: 'Plain form ＋ こと',
-      flashcardSentence: {
-        jp: '毎日 運動する ことは 大切です。',
-        romaji: 'Mainichi undō suru koto wa taisetsu desu.',
-        meaning: {
-          en: 'Exercising every day is important.',
-          vi: 'Tập thể dục mỗi ngày là điều quan trọng.'
-        },
-        ruby: [
-          { base: '毎', reading: 'まい' },
-          { base: '日', reading: 'にち' },
-          { base: '運', reading: 'うん' },
-          { base: '動', reading: 'どう' },
-          { base: '大', reading: 'たい' },
-          { base: '切', reading: 'せつ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '毎日 運動する ことは 大切です。',
+          romaji: 'Mainichi undō suru koto wa taisetsu desu.',
+          meaning: {
+            en: 'Exercising every day is important.',
+            vi: 'Tập thể dục mỗi ngày là điều quan trọng.'
+          },
+          ruby: [
+            { base: '毎', reading: 'まい' },
+            { base: '日', reading: 'にち' },
+            { base: '運', reading: 'うん' },
+            { base: '動', reading: 'どう' },
+            { base: '大', reading: 'たい' },
+            { base: '切', reading: 'せつ' }
+          ]
+        }
+      ],
       highlights: ['こと'],
       title: { en: 'Nominalizer (〜こと)', vi: 'Hóa danh từ (〜こと)' },
       explanation: {

@@ -60,25 +60,17 @@ function sentenceItem(example: GrammarExample): FlashcardItem {
   };
 }
 
-/** One card per grammar point that has a card sentence; it always shows that sentence. */
+/** One card per grammar card sentence, in point order; each always shows its own sentence. */
 function lessonGrammarFlashcards(lesson: Lesson): GrammarFlashcardEntry[] {
-  return lesson.grammar.flatMap((point, index) => {
-    const example = point.flashcardSentence;
-
-    if (!example) {
-      return [];
-    }
-
-    return [
-      {
-        id: grammarCardId(lesson.number, index),
-        type: 'grammar' as const,
-        lessonNumber: lesson.number,
-        item: sentenceItem(example),
-        grammar: { point }
-      }
-    ];
-  });
+  return lesson.grammar.flatMap((point, index) =>
+    (point.flashcardSentences ?? []).map((example, sentenceIndex) => ({
+      id: grammarCardId(lesson.number, index, sentenceIndex),
+      type: 'grammar' as const,
+      lessonNumber: lesson.number,
+      item: sentenceItem(example),
+      grammar: { point }
+    }))
+  );
 }
 
 let grammarCatalog: Map<string, GrammarFlashcardEntry> | null = null;
@@ -200,7 +192,7 @@ export function flashcardRefsForLevel(level: CourseLevel): FlashcardCard[] {
     .flatMap(({ lesson }) => flashcardRefsForLesson(lesson));
 }
 
-/** A lesson's vocab and phrase cards, then one card per grammar point. */
+/** A lesson's vocab and phrase cards, then one card per grammar card sentence. */
 export function flashcardRefsForLesson(lesson: Lesson): FlashcardCard[] {
   return [...lessonFlashcards(lesson), ...lessonGrammarFlashcards(lesson)].map((card) => ({
     id: card.id,
@@ -311,4 +303,16 @@ export function flashcardsByIds(ids: readonly string[]): FlashcardEntry[] {
 
     return entry ? [entry] : [];
   });
+}
+
+/** Every grammar card id, grouped by grammar point (`grammar:{lesson}:{point}`), in sentence order. */
+export function grammarCardIdsByPoint(): Map<string, string[]> {
+  const byPoint = new Map<string, string[]>();
+
+  for (const id of grammarCardMap().keys()) {
+    const point = id.split(':').slice(0, 3).join(':');
+    byPoint.set(point, [...(byPoint.get(point) ?? []), id]);
+  }
+
+  return byPoint;
 }

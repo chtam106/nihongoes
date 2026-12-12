@@ -469,19 +469,31 @@ export const n4Lesson50: Lesson = {
   grammar: [
     {
       pattern: 'お/ご 〜 します (kenjougo I)',
-      flashcardSentence: {
-        jp: '荷物を お持ち します。',
-        romaji: 'Nimotsu o omochi shimasu.',
-        meaning: {
-          en: 'Let me carry your bags. (humble)',
-          vi: 'Để tôi mang hành lý giúp ạ. (khiêm nhường)'
-        },
-        ruby: [
-          { base: '荷', reading: 'に' },
-          { base: '物', reading: 'もつ' },
-          { base: '持', reading: 'も' }
+      answers: {
+        examples: [
+          {
+            jp: 'ありがとうございます。お願いします。',
+            romaji: 'Arigatō gozaimasu. Onegai shimasu.',
+            meaning: { en: 'Thank you. Yes, please.', vi: 'Cảm ơn anh. Nhờ anh vậy.' },
+            ruby: [{ base: '願', reading: 'ねが' }]
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: '荷物を お持ち します。',
+          romaji: 'Nimotsu o omochi shimasu.',
+          meaning: {
+            en: 'Let me carry your bags. (humble)',
+            vi: 'Để tôi mang hành lý giúp ạ. (khiêm nhường)'
+          },
+          ruby: [
+            { base: '荷', reading: 'に' },
+            { base: '物', reading: 'もつ' },
+            { base: '持', reading: 'も' }
+          ]
+        }
+      ],
       highlights: ['お', 'ご', 'し'],
       title: { en: 'Humble verbs (お/ご 〜 します)', vi: 'Khiêm nhường ngữ I (お/ご 〜 します)' },
       explanation: {
@@ -546,22 +558,38 @@ export const n4Lesson50: Lesson = {
     },
     {
       pattern: 'Special humble verbs',
-      flashcardSentence: {
-        jp: '先生の 写真を 拝見しました。',
-        romaji: 'Sensei no shashin o haiken shimashita.',
-        meaning: {
-          en: "I had the honor of seeing the teacher's photos. (humble)",
-          vi: 'Tôi đã được xem ảnh của thầy. (khiêm nhường)'
+      flashcardSentences: [
+        {
+          jp: '先生の 写真を 拝見しました。',
+          romaji: 'Sensei no shashin o haiken shimashita.',
+          meaning: {
+            en: "I had the honor of seeing the teacher's photos. (humble)",
+            vi: 'Tôi đã được xem ảnh của thầy. (khiêm nhường)'
+          },
+          ruby: [
+            { base: '先', reading: 'せん' },
+            { base: '生', reading: 'せい' },
+            { base: '写', reading: 'しゃ' },
+            { base: '真', reading: 'しん' },
+            { base: '拝', reading: 'はい' },
+            { base: '見', reading: 'けん' }
+          ]
         },
-        ruby: [
-          { base: '先', reading: 'せん' },
-          { base: '生', reading: 'せい' },
-          { base: '写', reading: 'しゃ' },
-          { base: '真', reading: 'しん' },
-          { base: '拝', reading: 'はい' },
-          { base: '見', reading: 'けん' }
-        ]
-      },
+        {
+          jp: 'あした 先生の お宅に 伺います。',
+          romaji: 'Ashita sensei no otaku ni ukagaimasu.',
+          meaning: {
+            en: "Tomorrow I will visit my teacher's home. (humble)",
+            vi: 'Ngày mai tôi sẽ đến thăm nhà thầy. (khiêm nhường)'
+          },
+          ruby: [
+            { base: '先', reading: 'せん' },
+            { base: '生', reading: 'せい' },
+            { base: '宅', reading: 'たく' },
+            { base: '伺', reading: 'うかが' }
+          ]
+        }
+      ],
       highlights: ['目', 'かか', '伺', '拝', '存'],
       title: { en: 'Special humble verbs', vi: 'Động từ khiêm nhường đặc biệt' },
       explanation: {
@@ -610,17 +638,43 @@ export const n4Lesson50: Lesson = {
     },
     {
       pattern: 'Kenjougo II (参る, 申す, いたす, おります)',
-      flashcardSentence: {
-        jp: '私は 東京に 住んで おります。',
-        romaji: 'Watashi wa Tōkyō ni sunde orimasu.',
-        meaning: { en: 'I live in Tokyo. (humble)', vi: 'Tôi sống ở Tokyo ạ. (khiêm nhường)' },
-        ruby: [
-          { base: '私', reading: 'わたし' },
-          { base: '東', reading: 'とう' },
-          { base: '京', reading: 'きょう' },
-          { base: '住', reading: 'す' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '私は 東京に 住んで おります。',
+          romaji: 'Watashi wa Tōkyō ni sunde orimasu.',
+          meaning: { en: 'I live in Tokyo. (humble)', vi: 'Tôi sống ở Tokyo ạ. (khiêm nhường)' },
+          ruby: [
+            { base: '私', reading: 'わたし' },
+            { base: '東', reading: 'とう' },
+            { base: '京', reading: 'きょう' },
+            { base: '住', reading: 'す' }
+          ]
+        },
+        {
+          jp: '私は ミラーと 申します。',
+          romaji: 'Watashi wa Mirā to mōshimasu.',
+          meaning: { en: 'My name is Miller. (humble)', vi: 'Tôi tên là Miller. (khiêm nhường)' },
+          ruby: [
+            { base: '私', reading: 'わたし' },
+            { base: '申', reading: 'もう' }
+          ]
+        },
+        {
+          jp: '来週 東京へ 参ります。',
+          romaji: 'Raishū Tōkyō e mairimasu.',
+          meaning: {
+            en: 'I will go to Tokyo next week. (humble)',
+            vi: 'Tuần sau tôi sẽ đi đến Tokyo. (khiêm nhường)'
+          },
+          ruby: [
+            { base: '来', reading: 'らい' },
+            { base: '週', reading: 'しゅう' },
+            { base: '東', reading: 'とう' },
+            { base: '京', reading: 'きょう' },
+            { base: '参', reading: 'まい' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '参', reading: 'まい' },
         { base: '申', reading: 'もう' }

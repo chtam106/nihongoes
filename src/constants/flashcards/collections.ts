@@ -62,7 +62,7 @@ const VOCAB_CARD_ID = /^\d+:\d+$/;
 const KANA_CARD_ID = /^kana:[hk]:.+$/u;
 const RADICAL_CARD_ID = /^radical:\d+(?::.+)?$/u;
 const KANJI_CARD_ID = /^kanji:(?:grade-[1-6]|kanken-(?:4|3|pre-2|2)):.+$/u;
-const GRAMMAR_CARD_ID = /^grammar:\d+:\d+$/;
+const GRAMMAR_CARD_ID = /^grammar:\d+:\d+(?::\d+)?$/;
 const KANJI_WORD_CARD_ID = /^kanji-word:[^:]+:[^:]+$/u;
 const CLIP_CARD_ID = /^clip:[0-9a-f]{16}$/;
 const MAX_CLIP_LENGTH = 300;
@@ -376,9 +376,15 @@ export function reviewKindOf(cardId: string): ReviewKind {
   return 'vocab';
 }
 
-/** One card per grammar point: `grammar:{lessonNumber}:{pointIndex}`. */
-export function grammarCardId(lessonNumber: number, pointIndex: number) {
-  return `grammar:${lessonNumber}:${pointIndex}`;
+/**
+ * One card per grammar card sentence: `grammar:{lessonNumber}:{pointIndex}` for
+ * the first (the id every point had when it had one sentence), then
+ * `grammar:{lessonNumber}:{pointIndex}:{sentenceIndex}`.
+ */
+export function grammarCardId(lessonNumber: number, pointIndex: number, sentenceIndex = 0) {
+  const base = `grammar:${lessonNumber}:${pointIndex}`;
+
+  return sentenceIndex === 0 ? base : `${base}:${sentenceIndex}`;
 }
 
 export function sanitizeFlashcardCollections(value: unknown): FlashcardCollection[] {
@@ -730,4 +736,13 @@ export function mergeFlashcardStores(local: FlashcardStore, drive: FlashcardStor
     overrides,
     hidden: [...local.hidden, ...drive.hidden]
   });
+}
+
+/** The grammar point a grammar card belongs to (`grammar:{lesson}:{point}`), or null for other cards. */
+export function grammarPointKey(cardId: string): string | null {
+  if (!GRAMMAR_CARD_ID.test(cardId)) {
+    return null;
+  }
+
+  return cardId.split(':').slice(0, 3).join(':');
 }

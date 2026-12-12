@@ -664,17 +664,33 @@ export const n4Lesson28: Lesson = {
   grammar: [
     {
       pattern: 'V-ながら V',
-      flashcardSentence: {
-        jp: '歌を 歌いながら 料理します。',
-        romaji: 'Uta o utainagara ryōri shimasu.',
-        meaning: { en: 'I cook while singing.', vi: 'Tôi vừa hát vừa nấu ăn.' },
-        ruby: [
-          { base: '歌', reading: 'うた' },
-          { base: '歌', reading: 'うた' },
-          { base: '料', reading: 'りょう' },
-          { base: '理', reading: 'り' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '歌を 歌いながら 料理します。',
+          romaji: 'Uta o utainagara ryōri shimasu.',
+          meaning: { en: 'I cook while singing.', vi: 'Tôi vừa hát vừa nấu ăn.' },
+          ruby: [
+            { base: '歌', reading: 'うた' },
+            { base: '歌', reading: 'うた' },
+            { base: '料', reading: 'りょう' },
+            { base: '理', reading: 'り' }
+          ]
+        },
+        {
+          jp: 'いいえ。運転する ときは、電話を しません。',
+          romaji: 'Iie. Unten suru toki wa, denwa o shimasen.',
+          meaning: {
+            en: 'No. When I drive, I don\'t make phone calls. (answer to "Do you talk on the phone while driving?")',
+            vi: 'Không. Khi lái xe thì tôi không gọi điện. (trả lời câu "Bạn có vừa lái xe vừa gọi điện không?")'
+          },
+          ruby: [
+            { base: '運', reading: 'うん' },
+            { base: '転', reading: 'てん' },
+            { base: '電', reading: 'でん' },
+            { base: '話', reading: 'わ' }
+          ]
+        }
+      ],
       highlights: ['ながら'],
       title: { en: 'Doing two things at once (V-ながら)', vi: 'Vừa ... vừa ... (V-ながら)' },
       explanation: {
@@ -779,23 +795,37 @@ export const n4Lesson28: Lesson = {
     },
     {
       pattern: 'V-て います (habit)',
-      flashcardSentence: {
-        jp: '毎晩 日本語を 勉強して います。',
-        romaji: 'Maiban Nihongo o benkyō shite imasu.',
-        meaning: {
-          en: 'I study Japanese every night. (an ongoing habit)',
-          vi: 'Tối nào tôi cũng học tiếng Nhật. (thói quen đang duy trì)'
+      flashcardSentences: [
+        {
+          jp: '毎晩 日本語を 勉強して います。',
+          romaji: 'Maiban Nihongo o benkyō shite imasu.',
+          meaning: {
+            en: 'I study Japanese every night. (an ongoing habit)',
+            vi: 'Tối nào tôi cũng học tiếng Nhật. (thói quen đang duy trì)'
+          },
+          ruby: [
+            { base: '毎', reading: 'まい' },
+            { base: '晩', reading: 'ばん' },
+            { base: '日', reading: 'に' },
+            { base: '本', reading: 'ほん' },
+            { base: '語', reading: 'ご' },
+            { base: '勉', reading: 'べん' },
+            { base: '強', reading: 'きょう' }
+          ]
         },
-        ruby: [
-          { base: '毎', reading: 'まい' },
-          { base: '晩', reading: 'ばん' },
-          { base: '日', reading: 'に' },
-          { base: '本', reading: 'ほん' },
-          { base: '語', reading: 'ご' },
-          { base: '勉', reading: 'べん' },
-          { base: '強', reading: 'きょう' }
-        ]
-      },
+        {
+          jp: 'たいてい 本を 読んで います。',
+          romaji: 'Taitei hon o yonde imasu.',
+          meaning: {
+            en: 'I usually read books. (answer to "What do you do on your days off?")',
+            vi: 'Tôi thường đọc sách. (trả lời câu "Ngày nghỉ bạn thường làm gì?")'
+          },
+          ruby: [
+            { base: '本', reading: 'ほん' },
+            { base: '読', reading: 'よ' }
+          ]
+        }
+      ],
       highlights: ['て', 'い', 'ます'],
       title: { en: 'Habitual actions (〜ています)', vi: 'Thói quen (〜ています)' },
       explanation: {
@@ -881,19 +911,36 @@ export const n4Lesson28: Lesson = {
     },
     {
       pattern: 'plain し、plain し、～',
-      flashcardSentence: {
-        jp: 'この 店は 安いし、おいしいし、いつも 込んで います。',
-        romaji: 'Kono mise wa yasui shi, oishii shi, itsumo konde imasu.',
-        meaning: {
-          en: "This place is cheap and tasty, so it's always crowded.",
-          vi: 'Quán này vừa rẻ vừa ngon nên lúc nào cũng đông.'
+      flashcardSentences: [
+        {
+          jp: 'この 店は 安いし、おいしいし、いつも 込んで います。',
+          romaji: 'Kono mise wa yasui shi, oishii shi, itsumo konde imasu.',
+          meaning: {
+            en: "This place is cheap and tasty, so it's always crowded.",
+            vi: 'Quán này vừa rẻ vừa ngon nên lúc nào cũng đông.'
+          },
+          ruby: [
+            { base: '店', reading: 'みせ' },
+            { base: '安', reading: 'やす' },
+            { base: '込', reading: 'こ' }
+          ]
         },
-        ruby: [
-          { base: '店', reading: 'みせ' },
-          { base: '安', reading: 'やす' },
-          { base: '込', reading: 'こ' }
-        ]
-      },
+        {
+          jp: '部屋も 広いし、駅も 近いし、とても いいです。',
+          romaji: 'Heya mo hiroi shi, eki mo chikai shi, totemo ii desu.',
+          meaning: {
+            en: 'The rooms are spacious, the station is close, it\'s great. (answer to "How is your new apartment?")',
+            vi: 'Phòng rộng, ga lại gần, rất tốt. (trả lời câu "Căn hộ mới thế nào?")'
+          },
+          ruby: [
+            { base: '部', reading: 'へ' },
+            { base: '屋', reading: 'や' },
+            { base: '広', reading: 'ひろ' },
+            { base: '駅', reading: 'えき' },
+            { base: '近', reading: 'ちか' }
+          ]
+        }
+      ],
       highlights: ['し'],
       title: {
         en: 'Listing qualities or reasons (〜し〜し)',
@@ -1029,23 +1076,25 @@ export const n4Lesson28: Lesson = {
     },
     {
       pattern: 'それで',
-      flashcardSentence: {
-        jp: '電車が 遅れました。それで 会議に 間に合いませんでした。',
-        romaji: 'Densha ga okuremashita. Sorede kaigi ni maniaimasen deshita.',
-        meaning: {
-          en: "The train was late. That's why I didn't make it to the meeting. (link to the result, in a narrative tone)",
-          vi: 'Tàu điện bị trễ. Vì thế tôi không kịp cuộc họp. (nối sang kết quả, giọng kể chuyện)'
-        },
-        ruby: [
-          { base: '電', reading: 'でん' },
-          { base: '車', reading: 'しゃ' },
-          { base: '遅', reading: 'おく' },
-          { base: '会', reading: 'かい' },
-          { base: '議', reading: 'ぎ' },
-          { base: '間', reading: 'ま' },
-          { base: '合', reading: 'あ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '電車が 遅れました。それで 会議に 間に合いませんでした。',
+          romaji: 'Densha ga okuremashita. Sorede kaigi ni maniaimasen deshita.',
+          meaning: {
+            en: "The train was late. That's why I didn't make it to the meeting. (link to the result, in a narrative tone)",
+            vi: 'Tàu điện bị trễ. Vì thế tôi không kịp cuộc họp. (nối sang kết quả, giọng kể chuyện)'
+          },
+          ruby: [
+            { base: '電', reading: 'でん' },
+            { base: '車', reading: 'しゃ' },
+            { base: '遅', reading: 'おく' },
+            { base: '会', reading: 'かい' },
+            { base: '議', reading: 'ぎ' },
+            { base: '間', reading: 'ま' },
+            { base: '合', reading: 'あ' }
+          ]
+        }
+      ],
       highlights: ['それで'],
       title: { en: 'Therefore (それで)', vi: 'Vì thế (それで)' },
       explanation: {
@@ -1092,20 +1141,22 @@ export const n4Lesson28: Lesson = {
     },
     {
       pattern: 'V-とき + particle',
-      flashcardSentence: {
-        jp: '寝る ときは、電気を 消します。',
-        romaji: 'Neru toki wa, denki o keshimasu.',
-        meaning: {
-          en: 'When I go to bed, I turn off the light.',
-          vi: 'Khi đi ngủ thì tôi tắt đèn.'
-        },
-        ruby: [
-          { base: '寝', reading: 'ね' },
-          { base: '電', reading: 'でん' },
-          { base: '気', reading: 'き' },
-          { base: '消', reading: 'け' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '寝る ときは、電気を 消します。',
+          romaji: 'Neru toki wa, denki o keshimasu.',
+          meaning: {
+            en: 'When I go to bed, I turn off the light.',
+            vi: 'Khi đi ngủ thì tôi tắt đèn.'
+          },
+          ruby: [
+            { base: '寝', reading: 'ね' },
+            { base: '電', reading: 'でん' },
+            { base: '気', reading: 'き' },
+            { base: '消', reading: 'け' }
+          ]
+        }
+      ],
       highlights: ['とき'],
       title: { en: 'Particles after とき', vi: 'Trợ từ sau とき' },
       explanation: {

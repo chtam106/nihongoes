@@ -723,21 +723,23 @@ export const n5Lesson16: Lesson = {
   grammar: [
     {
       pattern: 'V1-て、V2-て、V3',
-      flashcardSentence: {
-        jp: '朝 起きて、顔を 洗って、コーヒーを 飲みます。',
-        romaji: 'Asa okite, kao o aratte, kōhī o nomimasu.',
-        meaning: {
-          en: 'In the morning I get up, wash my face and drink coffee.',
-          vi: 'Buổi sáng tôi thức dậy, rửa mặt rồi uống cà phê.'
-        },
-        ruby: [
-          { base: '朝', reading: 'あさ' },
-          { base: '起', reading: 'お' },
-          { base: '顔', reading: 'かお' },
-          { base: '洗', reading: 'あら' },
-          { base: '飲', reading: 'の' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '朝 起きて、顔を 洗って、コーヒーを 飲みます。',
+          romaji: 'Asa okite, kao o aratte, kōhī o nomimasu.',
+          meaning: {
+            en: 'In the morning I get up, wash my face and drink coffee.',
+            vi: 'Buổi sáng tôi thức dậy, rửa mặt rồi uống cà phê.'
+          },
+          ruby: [
+            { base: '朝', reading: 'あさ' },
+            { base: '起', reading: 'お' },
+            { base: '顔', reading: 'かお' },
+            { base: '洗', reading: 'あら' },
+            { base: '飲', reading: 'の' }
+          ]
+        }
+      ],
       highlights: ['て'],
       title: { en: 'Action sequence (V-て、V-て、V)', vi: 'Chuỗi hành động (V-て、V-て、V)' },
       explanation: {
@@ -803,15 +805,17 @@ export const n5Lesson16: Lesson = {
     },
     {
       pattern: 'い-adj-くて、い-adj',
-      flashcardSentence: {
-        jp: 'この カメラは 小さくて、軽いです。',
-        romaji: 'Kono kamera wa chiisakute, karui desu.',
-        meaning: { en: 'This camera is small and light.', vi: 'Chiếc máy ảnh này nhỏ và nhẹ.' },
-        ruby: [
-          { base: '小', reading: 'ちい' },
-          { base: '軽', reading: 'かる' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'この カメラは 小さくて、軽いです。',
+          romaji: 'Kono kamera wa chiisakute, karui desu.',
+          meaning: { en: 'This camera is small and light.', vi: 'Chiếc máy ảnh này nhỏ và nhẹ.' },
+          ruby: [
+            { base: '小', reading: 'ちい' },
+            { base: '軽', reading: 'かる' }
+          ]
+        }
+      ],
       highlights: ['くて'],
       title: { en: 'i-adjective chain (〜くて、〜)', vi: 'Nối tính từ い (〜くて、〜)' },
       explanation: {
@@ -864,20 +868,31 @@ export const n5Lesson16: Lesson = {
     },
     {
       pattern: 'な-adj/N で、～',
-      flashcardSentence: {
-        jp: '奈良は 静かで、きれいな 町です。',
-        romaji: 'Nara wa shizuka de, kirei na machi desu.',
-        meaning: {
-          en: 'Nara is a quiet, pretty town.',
-          vi: 'Nara là một thành phố yên tĩnh và đẹp.'
+      flashcardSentences: [
+        {
+          jp: '奈良は 静かで、きれいな 町です。',
+          romaji: 'Nara wa shizuka de, kirei na machi desu.',
+          meaning: {
+            en: 'Nara is a quiet, pretty town.',
+            vi: 'Nara là một thành phố yên tĩnh và đẹp.'
+          },
+          ruby: [
+            { base: '奈', reading: 'な' },
+            { base: '良', reading: 'ら' },
+            { base: '静', reading: 'しず' },
+            { base: '町', reading: 'まち' }
+          ]
         },
-        ruby: [
-          { base: '奈', reading: 'な' },
-          { base: '良', reading: 'ら' },
-          { base: '静', reading: 'しず' },
-          { base: '町', reading: 'まち' }
-        ]
-      },
+        {
+          jp: 'ミラーさんは アメリカ人で、エンジニアです。',
+          romaji: 'Mirā-san wa Amerika-jin de, enjinia desu.',
+          meaning: {
+            en: 'Mr. Miller is American and an engineer.',
+            vi: 'Anh Miller là người Mỹ, làm kỹ sư.'
+          },
+          ruby: [{ base: '人', reading: 'じん' }]
+        }
+      ],
       highlights: ['で'],
       title: {
         en: 'Na-adjective/noun chain (N/な-adj で、～)',
@@ -934,19 +949,21 @@ export const n5Lesson16: Lesson = {
     },
     {
       pattern: 'V1-てから、V2',
-      flashcardSentence: {
-        jp: '宿題を してから、テレビを 見ます。',
-        romaji: 'Shukudai o shite kara, terebi o mimasu.',
-        meaning: {
-          en: 'I watch TV after doing my homework. (stress the order: finish one, then the other)',
-          vi: 'Làm bài tập xong tôi mới xem tivi. (nhấn vào thứ tự: xong việc này mới làm việc kia)'
-        },
-        ruby: [
-          { base: '宿', reading: 'しゅく' },
-          { base: '題', reading: 'だい' },
-          { base: '見', reading: 'み' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '宿題を してから、テレビを 見ます。',
+          romaji: 'Shukudai o shite kara, terebi o mimasu.',
+          meaning: {
+            en: 'I watch TV after doing my homework. (stress the order: finish one, then the other)',
+            vi: 'Làm bài tập xong tôi mới xem tivi. (nhấn vào thứ tự: xong việc này mới làm việc kia)'
+          },
+          ruby: [
+            { base: '宿', reading: 'しゅく' },
+            { base: '題', reading: 'だい' },
+            { base: '見', reading: 'み' }
+          ]
+        }
+      ],
       highlights: ['て', 'から'],
       title: { en: 'After doing (V-てから、V)', vi: 'Sau khi ~ (V-てから、V)' },
       explanation: {
@@ -999,17 +1016,19 @@ export const n5Lesson16: Lesson = {
     },
     {
       pattern: 'N1 は N2 が Adj',
-      flashcardSentence: {
-        jp: '東京は 人が 多いです。',
-        romaji: 'Tōkyō wa hito ga ōi desu.',
-        meaning: { en: 'Tokyo has a lot of people.', vi: 'Tokyo đông người.' },
-        ruby: [
-          { base: '東', reading: 'とう' },
-          { base: '京', reading: 'きょう' },
-          { base: '人', reading: 'ひと' },
-          { base: '多', reading: 'おお' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '東京は 人が 多いです。',
+          romaji: 'Tōkyō wa hito ga ōi desu.',
+          meaning: { en: 'Tokyo has a lot of people.', vi: 'Tokyo đông người.' },
+          ruby: [
+            { base: '東', reading: 'とう' },
+            { base: '京', reading: 'きょう' },
+            { base: '人', reading: 'ひと' },
+            { base: '多', reading: 'おお' }
+          ]
+        }
+      ],
       highlights: ['は', 'が'],
       title: { en: 'Part of a whole (N1 は N2 が Adj)', vi: 'Bộ phận của thể (N1 は N2 が Adj)' },
       explanation: {
@@ -1069,16 +1088,37 @@ export const n5Lesson16: Lesson = {
     },
     {
       pattern: 'どうやって V',
-      flashcardSentence: {
-        jp: '空港まで どうやって 行きますか。',
-        romaji: 'Kūkō made dō yatte ikimasu ka.',
-        meaning: { en: 'How do you get to the airport?', vi: 'Đi đến sân bay bằng cách nào?' },
-        ruby: [
-          { base: '空', reading: 'くう' },
-          { base: '港', reading: 'こう' },
-          { base: '行', reading: 'い' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '空港まで どうやって 行きますか。',
+          romaji: 'Kūkō made dō yatte ikimasu ka.',
+          meaning: { en: 'How do you get to the airport?', vi: 'Đi đến sân bay bằng cách nào?' },
+          ruby: [
+            { base: '空', reading: 'くう' },
+            { base: '港', reading: 'こう' },
+            { base: '行', reading: 'い' }
+          ]
+        },
+        {
+          jp: '東京駅で 電車に 乗って、空港で 降ります。',
+          romaji: 'Tōkyō-eki de densha ni notte, kūkō de orimasu.',
+          meaning: {
+            en: 'Take a train at Tokyo Station and get off at the airport. (answer to "How do I get to the airport?")',
+            vi: 'Lên tàu điện ở ga Tokyo rồi xuống ở sân bay. (trả lời câu "Đi đến sân bay bằng cách nào?")'
+          },
+          ruby: [
+            { base: '東', reading: 'とう' },
+            { base: '京', reading: 'きょう' },
+            { base: '駅', reading: 'えき' },
+            { base: '電', reading: 'でん' },
+            { base: '車', reading: 'しゃ' },
+            { base: '乗', reading: 'の' },
+            { base: '空', reading: 'くう' },
+            { base: '港', reading: 'こう' },
+            { base: '降', reading: 'お' }
+          ]
+        }
+      ],
       highlights: ['どうやって'],
       title: { en: 'How to do (どうやって V)', vi: 'Làm sao để ~ (どうやって V)' },
       explanation: {
@@ -1142,16 +1182,52 @@ export const n5Lesson16: Lesson = {
     },
     {
       pattern: 'どの N / どれ',
-      flashcardSentence: {
-        jp: 'どの 人が 田中さんですか。',
-        romaji: 'Dono hito ga Tanaka-san desu ka.',
-        meaning: { en: 'Which person is Mr. Tanaka?', vi: 'Người nào là anh Tanaka?' },
-        ruby: [
-          { base: '人', reading: 'ひと' },
-          { base: '田', reading: 'た' },
-          { base: '中', reading: 'なか' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'どの 人が 田中さんですか。',
+          romaji: 'Dono hito ga Tanaka-san desu ka.',
+          meaning: { en: 'Which person is Mr. Tanaka?', vi: 'Người nào là anh Tanaka?' },
+          ruby: [
+            { base: '人', reading: 'ひと' },
+            { base: '田', reading: 'た' },
+            { base: '中', reading: 'なか' }
+          ]
+        },
+        {
+          jp: 'ミラーさんの 傘は どれですか。',
+          romaji: 'Mirā-san no kasa wa dore desu ka.',
+          meaning: {
+            en: "Which umbrella is Mr. Miller's?",
+            vi: 'Cái ô của anh Miller là cái nào?'
+          },
+          ruby: [{ base: '傘', reading: 'かさ' }]
+        },
+        {
+          jp: 'あの 背が 高い 人です。',
+          romaji: 'Ano se ga takai hito desu.',
+          meaning: {
+            en: 'It\'s that tall person. (answer to "Which person is Mr. Tanaka?")',
+            vi: 'Là người cao cao kia. (trả lời câu "Người nào là anh Tanaka?")'
+          },
+          ruby: [
+            { base: '背', reading: 'せ' },
+            { base: '高', reading: 'たか' },
+            { base: '人', reading: 'ひと' }
+          ]
+        },
+        {
+          jp: 'その 青い 傘です。',
+          romaji: 'Sono aoi kasa desu.',
+          meaning: {
+            en: 'It\'s that blue umbrella. (answer to "Which umbrella is Mr. Miller\'s?")',
+            vi: 'Là cái ô màu xanh đó. (trả lời câu "Cái ô của anh Miller là cái nào?")'
+          },
+          ruby: [
+            { base: '青', reading: 'あお' },
+            { base: '傘', reading: 'かさ' }
+          ]
+        }
+      ],
       highlights: ['どの', 'どれ'],
       title: { en: 'Which one (どの N / どれ)', vi: 'Cái nào (どの N / どれ)' },
       explanation: {

@@ -642,15 +642,23 @@ export const n4Lesson32: Lesson = {
   grammar: [
     {
       pattern: 'V-た / V-ない + ほうが いいです',
-      flashcardSentence: {
-        jp: '早く 寝た ほうが いいですよ。',
-        romaji: 'Hayaku neta hō ga ii desu yo.',
-        meaning: { en: "You'd better go to bed early.", vi: 'Bạn nên đi ngủ sớm.' },
-        ruby: [
-          { base: '早', reading: 'はや' },
-          { base: '寝', reading: 'ね' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '早く 寝た ほうが いいですよ。',
+          romaji: 'Hayaku neta hō ga ii desu yo.',
+          meaning: { en: "You'd better go to bed early.", vi: 'Bạn nên đi ngủ sớm.' },
+          ruby: [
+            { base: '早', reading: 'はや' },
+            { base: '寝', reading: 'ね' }
+          ]
+        },
+        {
+          jp: 'たばこを 吸わない ほうが いいですよ。',
+          romaji: 'Tabako o suwanai hō ga ii desu yo.',
+          meaning: { en: "You'd better not smoke.", vi: 'Bạn không nên hút thuốc.' },
+          ruby: [{ base: '吸', reading: 'す' }]
+        }
+      ],
       highlights: ['ほう', 'が', 'いい'],
       title: { en: 'Advice (〜ほうがいいです)', vi: 'Lời khuyên (〜ほうがいいです)' },
       explanation: {
@@ -696,15 +704,17 @@ export const n4Lesson32: Lesson = {
     },
     {
       pattern: 'Plain form + でしょう',
-      flashcardSentence: {
-        jp: 'あしたは 晴れるでしょう。',
-        romaji: 'Ashita wa hareru deshō.',
-        meaning: {
-          en: 'It will probably be sunny tomorrow. (fairly sure, like a forecast)',
-          vi: 'Ngày mai có lẽ trời sẽ nắng. (khá chắc chắn, như dự báo thời tiết)'
-        },
-        ruby: [{ base: '晴', reading: 'は' }]
-      },
+      flashcardSentences: [
+        {
+          jp: 'あしたは 晴れるでしょう。',
+          romaji: 'Ashita wa hareru deshō.',
+          meaning: {
+            en: 'It will probably be sunny tomorrow. (fairly sure, like a forecast)',
+            vi: 'Ngày mai có lẽ trời sẽ nắng. (khá chắc chắn, như dự báo thời tiết)'
+          },
+          ruby: [{ base: '晴', reading: 'は' }]
+        }
+      ],
       highlights: ['でしょう'],
       title: { en: 'Probable guess (〜でしょう)', vi: 'Suy đoán có lẽ (〜でしょう)' },
       explanation: {
@@ -744,20 +754,22 @@ export const n4Lesson32: Lesson = {
     },
     {
       pattern: 'Plain form + かもしれません',
-      flashcardSentence: {
-        jp: '午後は 雨が 降るかも しれません。',
-        romaji: 'Gogo wa ame ga furu kamo shiremasen.',
-        meaning: {
-          en: 'It might rain in the afternoon. (just a possibility)',
-          vi: 'Buổi chiều có thể trời sẽ mưa. (chỉ là có khả năng, không chắc)'
-        },
-        ruby: [
-          { base: '午', reading: 'ご' },
-          { base: '後', reading: 'ご' },
-          { base: '雨', reading: 'あめ' },
-          { base: '降', reading: 'ふ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '午後は 雨が 降るかも しれません。',
+          romaji: 'Gogo wa ame ga furu kamo shiremasen.',
+          meaning: {
+            en: 'It might rain in the afternoon. (just a possibility)',
+            vi: 'Buổi chiều có thể trời sẽ mưa. (chỉ là có khả năng, không chắc)'
+          },
+          ruby: [
+            { base: '午', reading: 'ご' },
+            { base: '後', reading: 'ご' },
+            { base: '雨', reading: 'あめ' },
+            { base: '降', reading: 'ふ' }
+          ]
+        }
+      ],
       highlights: ['か', 'も', 'し', 'れ'],
       title: { en: 'Possibility (〜かもしれません)', vi: 'Khả năng (〜かもしれません)' },
       explanation: {
@@ -820,21 +832,33 @@ export const n4Lesson32: Lesson = {
     },
     {
       pattern: 'Quantifier + で',
-      flashcardSentence: {
-        jp: 'この 仕事は 1時間で 終わります。',
-        romaji: 'Kono shigoto wa ichijikan de owarimasu.',
-        meaning: {
-          en: 'This work will be done in an hour.',
-          vi: 'Công việc này một tiếng là xong.'
-        },
-        ruby: [
-          { base: '仕', reading: 'し' },
-          { base: '事', reading: 'ごと' },
-          { base: '時', reading: 'じ' },
-          { base: '間', reading: 'かん' },
-          { base: '終', reading: 'お' }
+      answers: {
+        examples: [
+          {
+            jp: 'ええ、行けますよ。',
+            romaji: 'Ee, ikemasu yo.',
+            meaning: { en: 'Yes, you can.', vi: 'Vâng, đi được đấy.' },
+            ruby: [{ base: '行', reading: 'い' }]
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: 'この 仕事は 1時間で 終わります。',
+          romaji: 'Kono shigoto wa ichijikan de owarimasu.',
+          meaning: {
+            en: 'This work will be done in an hour.',
+            vi: 'Công việc này một tiếng là xong.'
+          },
+          ruby: [
+            { base: '仕', reading: 'し' },
+            { base: '事', reading: 'ごと' },
+            { base: '時', reading: 'じ' },
+            { base: '間', reading: 'かん' },
+            { base: '終', reading: 'お' }
+          ]
+        }
+      ],
       highlights: ['で'],
       title: { en: 'Within a limit (量詞 + で)', vi: 'Trong giới hạn (lượng từ + で)' },
       explanation: {
@@ -866,15 +890,38 @@ export const n4Lesson32: Lesson = {
     },
     {
       pattern: 'なにか + Adj + こと',
-      flashcardSentence: {
-        jp: '何か 楽しい ことが ありましたか。',
-        romaji: 'Nanika tanoshii koto ga arimashita ka.',
-        meaning: { en: 'Did something fun happen?', vi: 'Có chuyện gì vui à?' },
-        ruby: [
-          { base: '何', reading: 'なに' },
-          { base: '楽', reading: 'たの' }
+      answers: {
+        examples: [
+          {
+            jp: 'ええ、試験の ことが 心配なんです。',
+            romaji: 'Ee, shiken no koto ga shinpai na n desu.',
+            meaning: { en: "Yes, I'm worried about the exam.", vi: 'Vâng, tôi lo về kỳ thi.' },
+            ruby: [
+              { base: '試', reading: 'し' },
+              { base: '験', reading: 'けん' },
+              { base: '心', reading: 'しん' },
+              { base: '配', reading: 'ぱい' }
+            ]
+          },
+          {
+            jp: 'いいえ、何も ありません。',
+            romaji: 'Iie, nani mo arimasen.',
+            meaning: { en: 'No, nothing.', vi: 'Không, không có gì cả.' },
+            ruby: [{ base: '何', reading: 'なに' }]
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: '何か 楽しい ことが ありましたか。',
+          romaji: 'Nanika tanoshii koto ga arimashita ka.',
+          meaning: { en: 'Did something fun happen?', vi: 'Có chuyện gì vui à?' },
+          ruby: [
+            { base: '何', reading: 'なに' },
+            { base: '楽', reading: 'たの' }
+          ]
+        }
+      ],
       highlights: ['なに', 'か', 'こと'],
       title: { en: 'Something + adjective + こと', vi: 'なにか + tính từ + こと' },
       explanation: {
