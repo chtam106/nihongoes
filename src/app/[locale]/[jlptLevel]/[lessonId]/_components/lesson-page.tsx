@@ -56,6 +56,8 @@ import { LessonNotFound } from '@/features/course/shared';
 
 // Offset anchored sections below the fixed app bar when scrolled to.
 const SECTION_ANCHOR_SX = { scrollMarginTop: { xs: 72, md: 88 } } as const;
+// A grammar point opened from a link (the flashcard modal) lands with more room under the header.
+const GRAMMAR_POINT_ANCHOR_SX = { scrollMarginTop: { xs: 104, md: 120 } } as const;
 
 type VocabularySectionProps = {
   lesson: Lesson;
@@ -303,7 +305,7 @@ function GrammarSection({ lesson }: GrammarSectionProps) {
 
       <Stack spacing={2}>
         {lesson.grammar.map((point, index) => (
-          <Box key={point.pattern} id={grammarPointAnchor(index)} sx={SECTION_ANCHOR_SX}>
+          <Box key={point.pattern} id={grammarPointAnchor(index)} sx={GRAMMAR_POINT_ANCHOR_SX}>
             <GrammarPointCard point={point} index={index + 1} />
           </Box>
         ))}
