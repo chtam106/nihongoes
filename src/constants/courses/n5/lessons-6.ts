@@ -833,42 +833,6 @@ export const n5Lesson6: Lesson = {
     },
     {
       pattern: 'なん / なに',
-      answers: {
-        explanation: {
-          en: 'Answer with the thing itself, keeping the verb of the question.',
-          vi: 'Trả lời bằng chính sự vật được hỏi, giữ nguyên động từ của câu hỏi.'
-        },
-        examples: [
-          {
-            jp: 'それは 辞書です。',
-            romaji: 'Sore wa jisho desu.',
-            meaning: { en: 'That is a dictionary.', vi: 'Đó là cuốn từ điển.' },
-            ruby: [
-              { base: '辞', reading: 'じ' },
-              { base: '書', reading: 'しょ' }
-            ]
-          },
-          {
-            jp: '料理の 本です。',
-            romaji: 'Ryōri no hon desu.',
-            meaning: { en: 'It is a cookbook.', vi: 'Là sách nấu ăn.' },
-            ruby: [
-              { base: '料', reading: 'りょう' },
-              { base: '理', reading: 'り' },
-              { base: '本', reading: 'ほん' }
-            ]
-          },
-          {
-            jp: 'パンと 卵を 食べます。',
-            romaji: 'Pan to tamago o tabemasu.',
-            meaning: { en: 'I eat bread and eggs.', vi: 'Tôi ăn bánh mì và trứng.' },
-            ruby: [
-              { base: '卵', reading: 'たまご' },
-              { base: '食', reading: 'た' }
-            ]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '何を 飲みますか。',

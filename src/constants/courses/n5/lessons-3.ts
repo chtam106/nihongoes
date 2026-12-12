@@ -772,21 +772,6 @@ export const n5Lesson3: Lesson = {
     },
     {
       pattern: 'お + N',
-      answers: {
-        examples: [
-          {
-            jp: 'アメリカです。',
-            romaji: 'Amerika desu.',
-            meaning: { en: 'America.', vi: 'Nước Mỹ.' }
-          },
-          {
-            jp: 'タイから 来ました。',
-            romaji: 'Tai kara kimashita.',
-            meaning: { en: 'I came from Thailand.', vi: 'Tôi đến từ Thái Lan.' },
-            ruby: [{ base: '来', reading: 'き' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'お名前は 何ですか。',

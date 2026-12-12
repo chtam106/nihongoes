@@ -687,18 +687,22 @@ export const n4Lesson32: Lesson = {
           ]
         },
         {
-          jp: '熱が あるんです。……じゃ、お風呂に 入らない ほうが いいですよ。',
-          romaji: 'Netsu ga aru n desu. ……Ja, ofuro ni hairanai hō ga ii desu yo.',
-          meaning: {
-            en: 'I have a fever. ...Then you should not take a bath.',
-            vi: 'Tôi bị sốt. ...Thế thì không nên tắm.'
-          },
+          jp: '熱が あるんです。',
+          romaji: 'Netsu ga aru n desu.',
+          meaning: { en: 'I have a fever.', vi: 'Tôi bị sốt.' },
+          ruby: [{ base: '熱', reading: 'ねつ' }],
+          dialogueGroup: 'qa-9-32'
+        },
+        {
+          jp: 'じゃ、お風呂に 入らない ほうが いいですよ。',
+          romaji: 'Ja, ofuro ni hairanai hō ga ii desu yo.',
+          meaning: { en: 'Then you should not take a bath.', vi: 'Thế thì không nên tắm.' },
           ruby: [
-            { base: '熱', reading: 'ねつ' },
             { base: '風', reading: 'ふ' },
             { base: '呂', reading: 'ろ' },
             { base: '入', reading: 'はい' }
-          ]
+          ],
+          dialogueGroup: 'qa-9-32'
         }
       ]
     },
@@ -706,6 +710,18 @@ export const n4Lesson32: Lesson = {
       pattern: 'Plain form + でしょう',
       answers: {
         examples: [
+          {
+            jp: 'タワポンさんは 合格するでしょうか。',
+            romaji: 'Tawapon-san wa gōkaku suru deshō ka.',
+            meaning: {
+              en: 'Do you think Thawaphon will pass?',
+              vi: 'Liệu anh Thawaphon có đỗ không?'
+            },
+            ruby: [
+              { base: '合', reading: 'ごう' },
+              { base: '格', reading: 'かく' }
+            ]
+          },
           {
             jp: 'ええ、きっと 合格するでしょう。',
             romaji: 'Ee, kitto gōkaku suru deshō.',
@@ -755,18 +771,24 @@ export const n4Lesson32: Lesson = {
           ]
         },
         {
-          jp: 'タワポンさんは 合格するでしょうか。……きっと 合格するでしょう。',
-          romaji: 'Tawapon-san wa gōkaku suru deshō ka. ……Kitto gōkaku suru deshō.',
-          meaning: {
-            en: 'Will Mr. Thawaphon pass? ...He will surely pass.',
-            vi: 'Anh Thawaphon có đỗ không? ...Chắc là đỗ thôi.'
-          },
+          jp: 'タワポンさんは 合格するでしょうか。',
+          romaji: 'Tawapon-san wa gōkaku suru deshō ka.',
+          meaning: { en: 'Will Mr. Thawaphon pass?', vi: 'Anh Thawaphon có đỗ không?' },
           ruby: [
             { base: '合', reading: 'ごう' },
-            { base: '格', reading: 'かく' },
+            { base: '格', reading: 'かく' }
+          ],
+          dialogueGroup: 'qa-8-32'
+        },
+        {
+          jp: 'きっと 合格するでしょう。',
+          romaji: 'Kitto gōkaku suru deshō.',
+          meaning: { en: 'He will surely pass.', vi: 'Chắc là đỗ thôi.' },
+          ruby: [
             { base: '合', reading: 'ごう' },
             { base: '格', reading: 'かく' }
-          ]
+          ],
+          dialogueGroup: 'qa-8-32'
         }
       ]
     },
@@ -821,19 +843,25 @@ export const n4Lesson32: Lesson = {
           ]
         },
         {
-          jp: 'エンジンの 音が おかしいんですが。……故障かも しれません。ちょっと 調べましょう。',
-          romaji:
-            'Enjin no oto ga okashii n desu ga. ……Koshō kamo shiremasen. Chotto shirabemashō.',
+          jp: 'エンジンの 音が おかしいんですが。',
+          romaji: 'Enjin no oto ga okashii n desu ga.',
+          meaning: { en: 'The engine sounds strange.', vi: 'Tiếng động cơ lạ quá.' },
+          ruby: [{ base: '音', reading: 'おと' }],
+          dialogueGroup: 'qa-7-32'
+        },
+        {
+          jp: '故障かも しれません。ちょっと 調べましょう。',
+          romaji: 'Koshō kamo shiremasen. Chotto shirabemashō.',
           meaning: {
-            en: 'The engine sounds strange. ...It might be broken. Let me check.',
-            vi: 'Tiếng động cơ lạ quá. ...Có thể hỏng rồi. Để tôi xem thử.'
+            en: 'It might be broken. Let me check.',
+            vi: 'Có thể hỏng rồi. Để tôi xem thử.'
           },
           ruby: [
-            { base: '音', reading: 'おと' },
             { base: '故', reading: 'こ' },
             { base: '障', reading: 'しょう' },
             { base: '調', reading: 'しら' }
-          ]
+          ],
+          dialogueGroup: 'qa-7-32'
         }
       ]
     },
@@ -850,25 +878,6 @@ export const n4Lesson32: Lesson = {
     },
     {
       pattern: 'Quantifier + で',
-      answers: {
-        examples: [
-          {
-            jp: 'ええ、行けますよ。',
-            romaji: 'Ee, ikemasu yo.',
-            meaning: { en: 'Yes, you can.', vi: 'Vâng, đi được đấy.' },
-            ruby: [{ base: '行', reading: 'い' }]
-          },
-          {
-            jp: 'いいえ、1時間ぐらい かかりますよ。',
-            romaji: 'Iie, ichi-jikan gurai kakarimasu yo.',
-            meaning: { en: 'No, it takes about an hour.', vi: 'Không, mất khoảng 1 tiếng đấy.' },
-            ruby: [
-              { base: '時', reading: 'じ' },
-              { base: '間', reading: 'かん' }
-            ]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'この 仕事は 1時間で 終わります。',
@@ -917,27 +926,6 @@ export const n4Lesson32: Lesson = {
     },
     {
       pattern: 'なにか + Adj + こと',
-      answers: {
-        examples: [
-          {
-            jp: 'ええ、試験の ことが 心配なんです。',
-            romaji: 'Ee, shiken no koto ga shinpai na n desu.',
-            meaning: { en: "Yes, I'm worried about the exam.", vi: 'Vâng, tôi lo về kỳ thi.' },
-            ruby: [
-              { base: '試', reading: 'し' },
-              { base: '験', reading: 'けん' },
-              { base: '心', reading: 'しん' },
-              { base: '配', reading: 'ぱい' }
-            ]
-          },
-          {
-            jp: 'いいえ、何も ありません。',
-            romaji: 'Iie, nani mo arimasen.',
-            meaning: { en: 'No, nothing.', vi: 'Không, không có gì cả.' },
-            ruby: [{ base: '何', reading: 'なに' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '何か 楽しい ことが ありましたか。',

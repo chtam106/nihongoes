@@ -569,16 +569,6 @@ export const n4Lesson49: Lesson = {
     },
     {
       pattern: 'Special honorific verbs',
-      answers: {
-        examples: [
-          {
-            jp: 'ミラーと 申します。',
-            romaji: 'Mirā to mōshimasu.',
-            meaning: { en: 'My name is Miller.', vi: 'Tôi tên là Miller.' },
-            ruby: [{ base: '申', reading: 'もう' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '社長は いま 会議室に いらっしゃいます。',
@@ -718,37 +708,6 @@ export const n4Lesson49: Lesson = {
     },
     {
       pattern: 'お/ご prefixes',
-      answers: {
-        explanation: {
-          en: 'Do not use お/ご for your own family in the answer.',
-          vi: 'Khi trả lời, không dùng お/ご cho gia đình mình.'
-        },
-        examples: [
-          {
-            jp: 'はい、おかげさまで 元気です。',
-            romaji: 'Hai, okagesama de genki desu.',
-            meaning: { en: 'Yes, they are well, thank you.', vi: 'Vâng, nhờ trời họ vẫn khỏe.' },
-            ruby: [
-              { base: '元', reading: 'げん' },
-              { base: '気', reading: 'き' }
-            ]
-          },
-          {
-            jp: 'いいえ、父が 少し 病気なんです。',
-            romaji: 'Iie, chichi ga sukoshi byōki na n desu.',
-            meaning: {
-              en: 'Not really, my father is a little ill.',
-              vi: 'Không ạ, bố tôi đang hơi ốm.'
-            },
-            ruby: [
-              { base: '父', reading: 'ちち' },
-              { base: '少', reading: 'すこ' },
-              { base: '病', reading: 'びょう' },
-              { base: '気', reading: 'き' }
-            ]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'お子さんは お元気ですか。',

@@ -802,20 +802,6 @@ export const n4Lesson37: Lesson = {
     },
     {
       pattern: 'N の 中 / 外 / 上 / 下 / 前 / 後 / 右 / 左',
-      answers: {
-        examples: [
-          {
-            jp: 'お菓子が 入って います。',
-            romaji: 'Okashi ga haitte imasu.',
-            meaning: { en: 'There are sweets in it.', vi: 'Trong đó có bánh kẹo.' },
-            ruby: [
-              { base: '菓', reading: 'か' },
-              { base: '子', reading: 'し' },
-              { base: '入', reading: 'はい' }
-            ]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'かばんの 中に 財布が 入って います。',

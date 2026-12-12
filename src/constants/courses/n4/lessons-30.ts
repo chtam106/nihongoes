@@ -809,36 +809,25 @@ export const n4Lesson30: Lesson = {
       ],
       examples: [
         {
-          jp: 'どんな スポーツを して いますか。……テニスとか 水泳とか……。',
-          romaji: 'Donna supōtsu o shite imasu ka. ……Tenisu toka suiei toka…….',
-          meaning: {
-            en: 'What sports do you play? ...Things like tennis and swimming...',
-            vi: 'Anh/chị chơi môn gì? ...Ten-nít, bơi lội, v.v...'
-          },
+          jp: 'どんな スポーツを して いますか。',
+          romaji: 'Donna supōtsu o shite imasu ka.',
+          meaning: { en: 'What sports do you play?', vi: 'Anh/chị chơi môn gì?' },
+          dialogueGroup: 'qa-4-30'
+        },
+        {
+          jp: 'テニスとか 水泳とか……。',
+          romaji: 'Tenisu toka suiei toka…….',
+          meaning: { en: 'Things like tennis and swimming...', vi: 'Ten-nít, bơi lội, v.v...' },
           ruby: [
             { base: '水', reading: 'すい' },
             { base: '泳', reading: 'えい' }
-          ]
+          ],
+          dialogueGroup: 'qa-4-30'
         }
       ]
     },
     {
       pattern: 'Trợ từ + も',
-      answers: {
-        examples: [
-          {
-            jp: 'いいえ、ありません。',
-            romaji: 'Iie, arimasen.',
-            meaning: { en: "No, I don't.", vi: 'Không, không có.' }
-          },
-          {
-            jp: 'はい、もう 一つ あります。',
-            romaji: 'Hai, mō hitotsu arimasu.',
-            meaning: { en: 'Yes, I have one more.', vi: 'Có, tôi còn một câu nữa.' },
-            ruby: [{ base: '一', reading: 'ひと' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'きのうは だれとも 話しませんでした。',

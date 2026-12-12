@@ -389,19 +389,6 @@ export const n5Lesson22: Lesson = {
     },
     {
       pattern: 'Relative clause (plain form ＋ N)',
-      answers: {
-        examples: [
-          {
-            jp: '木村さんです。',
-            romaji: 'Kimura-san desu.',
-            meaning: { en: "That's Ms. Kimura.", vi: 'Là chị Kimura.' },
-            ruby: [
-              { base: '木', reading: 'き' },
-              { base: '村', reading: 'むら' }
-            ]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '駅の 前に ある 店で 買いました。',

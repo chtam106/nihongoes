@@ -641,13 +641,15 @@ export const n5Lesson15: Lesson = {
             { base: '写', reading: 'しゃ' },
             { base: '真', reading: 'しん' },
             { base: '撮', reading: 'と' }
-          ]
+          ],
+          dialogueGroup: 'photo'
         },
         {
           jp: 'ええ、撮っても いいです。',
           romaji: 'Ee, totte mo ii desu.',
           meaning: { en: 'Yes, you may take photos.', vi: 'Ừ, chụp cũng được.' },
-          ruby: [{ base: '撮', reading: 'と' }]
+          ruby: [{ base: '撮', reading: 'と' }],
+          dialogueGroup: 'photo'
         }
       ]
     },

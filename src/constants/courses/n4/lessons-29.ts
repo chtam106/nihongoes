@@ -835,20 +835,29 @@ export const n4Lesson29: Lesson = {
       ],
       examples: [
         {
-          jp: '財布を 落として しまったんです。……すぐ 交番に 行かないと。',
-          romaji: 'Saifu o otoshite shimatta n desu. ……Sugu kōban ni ikanai to.',
-          meaning: {
-            en: 'I lost my wallet. ...You must go to the police box right away.',
-            vi: 'Tôi mất ví rồi. ...Phải đi đồn cảnh sát ngay.'
-          },
+          jp: '財布を 落として しまったんです。',
+          romaji: 'Saifu o otoshite shimatta n desu.',
+          meaning: { en: 'I lost my wallet.', vi: 'Tôi mất ví rồi.' },
           ruby: [
             { base: '財', reading: 'さい' },
             { base: '布', reading: 'ふ' },
-            { base: '落', reading: 'お' },
+            { base: '落', reading: 'お' }
+          ],
+          dialogueGroup: 'qa-3-29'
+        },
+        {
+          jp: 'すぐ 交番に 行かないと。',
+          romaji: 'Sugu kōban ni ikanai to.',
+          meaning: {
+            en: 'You must go to the police box right away.',
+            vi: 'Phải đi đồn cảnh sát ngay.'
+          },
+          ruby: [
             { base: '交', reading: 'こう' },
             { base: '番', reading: 'ばん' },
             { base: '行', reading: 'い' }
-          ]
+          ],
+          dialogueGroup: 'qa-3-29'
         }
       ]
     },
@@ -856,16 +865,13 @@ export const n4Lesson29: Lesson = {
       pattern: 'それ / その / そう',
       flashcardSentences: [
         {
-          jp: '鍵を なくしたんです。……それは 困りましたね。',
-          romaji: 'Kagi o nakushita n desu. ...Sore wa komarimashita ne.',
+          jp: 'それは 困りましたね。',
+          romaji: 'Sore wa komarimashita ne.',
           meaning: {
-            en: "I've lost my key. ...That's a problem.",
-            vi: 'Tôi làm mất chìa khóa rồi. ...Vậy thì phiền quá nhỉ.'
+            en: 'That\'s a problem. (reply to "I\'ve lost my key.")',
+            vi: 'Vậy thì phiền quá nhỉ. (đáp lại câu "Tôi làm mất chìa khóa rồi.")'
           },
-          ruby: [
-            { base: '鍵', reading: 'かぎ' },
-            { base: '困', reading: 'こま' }
-          ]
+          ruby: [{ base: '困', reading: 'こま' }]
         }
       ],
       highlights: ['それ', 'その', 'そう'],
@@ -876,31 +882,41 @@ export const n4Lesson29: Lesson = {
       },
       examples: [
         {
-          jp: '財布を 落として しまったんです。……それは 大変ですね。',
-          romaji: 'Saifu o otoshite shimatta n desu. ……Sore wa taihen desu ne.',
-          meaning: {
-            en: 'I lost my wallet. ...That is terrible.',
-            vi: 'Tôi mất ví. ...Thế thì gay nhỉ.'
-          },
+          jp: '財布を 落として しまったんです。',
+          romaji: 'Saifu o otoshite shimatta n desu.',
+          meaning: { en: 'I lost my wallet.', vi: 'Tôi mất ví.' },
           ruby: [
             { base: '財', reading: 'さい' },
             { base: '布', reading: 'ふ' },
-            { base: '落', reading: 'お' },
-            { base: '大', reading: 'たい' },
-            { base: '変', reading: 'へん' }
-          ]
+            { base: '落', reading: 'お' }
+          ],
+          dialogueGroup: 'qa-1-29'
         },
         {
-          jp: 'うちへ 帰って、休んだ ほうが いいですよ。……ええ、そう します。',
-          romaji: 'Uchi e kaette, yasunda hō ga ii desu yo. ……Ee, sō shimasu.',
-          meaning: {
-            en: 'You should go home and rest. ...Yes, I will do that.',
-            vi: 'Anh/chị nên về nghỉ. ...Vâng, tôi sẽ làm vậy.'
-          },
+          jp: 'それは 大変ですね。',
+          romaji: 'Sore wa taihen desu ne.',
+          meaning: { en: 'That is terrible.', vi: 'Thế thì gay nhỉ.' },
+          ruby: [
+            { base: '大', reading: 'たい' },
+            { base: '変', reading: 'へん' }
+          ],
+          dialogueGroup: 'qa-1-29'
+        },
+        {
+          jp: 'うちへ 帰って、休んだ ほうが いいですよ。',
+          romaji: 'Uchi e kaette, yasunda hō ga ii desu yo.',
+          meaning: { en: 'You should go home and rest.', vi: 'Anh/chị nên về nghỉ.' },
           ruby: [
             { base: '帰', reading: 'かえ' },
             { base: '休', reading: 'やす' }
-          ]
+          ],
+          dialogueGroup: 'qa-0-29'
+        },
+        {
+          jp: 'ええ、そう します。',
+          romaji: 'Ee, sō shimasu.',
+          meaning: { en: 'Yes, I will do that.', vi: 'Vâng, tôi sẽ làm vậy.' },
+          dialogueGroup: 'qa-0-29'
         }
       ]
     },
@@ -933,15 +949,6 @@ export const n4Lesson29: Lesson = {
     },
     {
       pattern: 'どこかで / どこかに',
-      answers: {
-        examples: [
-          {
-            jp: 'ええ、あそこに ありますよ。',
-            romaji: 'Ee, asoko ni arimasu yo.',
-            meaning: { en: "Yes, there's one over there.", vi: 'Có, ở đằng kia đấy.' }
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'どこかで 会った ことが ありますね。',
