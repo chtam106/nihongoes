@@ -11,7 +11,6 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
 import type { GrammarFlashcardData } from '@/constants/flashcards/catalog.ts';
 import { formatGrammarPatternDisplay } from '@/utils/grammar-highlight.ts';
-import { isMobileOs } from '@/utils/mobile-os.ts';
 
 type GrammarPatternChipProps = {
   grammar: GrammarFlashcardData;
@@ -25,8 +24,8 @@ function stop(event: SyntheticEvent) {
 /**
  * A grammar flashcard's pattern as a grey pill with a details icon. Pressing it
  * opens the whole grammar point, as the lesson page shows it, in a modal, with a
- * link to that point on its lesson page (a new tab on a desktop OS, so the
- * flashcard session stays put).
+ * link to that point on its lesson page, in a new tab so the flashcard session
+ * stays put.
  */
 export function GrammarPatternChip({ grammar }: GrammarPatternChipProps) {
   const { point } = grammar;
@@ -98,7 +97,8 @@ export function GrammarPatternChip({ grammar }: GrammarPatternChipProps) {
               <Button
                 component={LocaleLink}
                 to={grammar.path}
-                {...(isMobileOs() ? {} : { target: '_blank', rel: 'noopener' })}
+                target="_blank"
+                rel="noopener"
                 endIcon={<ArrowForwardOutlined />}
                 sx={{ px: 1, ml: -1 }}
               >
