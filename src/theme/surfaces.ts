@@ -1,8 +1,9 @@
 import type { SxProps } from '@mui/material';
 import { alpha, type Theme } from '@mui/material/styles';
 
-const SHADOW = '0 1px 2px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.1)';
-const SHADOW_HOVER = '0 6px 16px rgba(0, 0, 0, 0.12)';
+// No vertical offset, so every edge of the card gets the same shadow.
+const SHADOW = '0 0 2px rgba(0, 0, 0, 0.1), 0 0 4px rgba(0, 0, 0, 0.08)';
+const SHADOW_HOVER = '0 0 2px rgba(0, 0, 0, 0.1), 0 0 16px rgba(0, 0, 0, 0.14)';
 
 /** White surface separated by a soft shadow (Material elevated card). */
 export const elevatedSurfaceSx = {
