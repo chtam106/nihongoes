@@ -79,8 +79,9 @@ describe('grammar flashcards', () => {
       .filter(({ sentence }) => !polite.test(sentence.jp.trim()))
       .filter(
         ({ sentence }) =>
-          !sentence.meaning.vi.endsWith('(nói thân mật)') ||
-          !sentence.meaning.en.endsWith('(casual)')
+          // The note may also name the question it answers: (trả lời câu "...", nói thân mật).
+          !/[(,] ?nói thân mật\)$/.test(sentence.meaning.vi) ||
+          !/[(,] ?casual\)$/.test(sentence.meaning.en)
       )
       .map(({ lesson, sentence }) => `L${lesson} ${sentence.jp}`);
 

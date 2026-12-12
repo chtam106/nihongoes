@@ -766,25 +766,39 @@ export const n5Lesson2: Lesson = {
       pattern: 'はい、そうです / いいえ、違います',
       flashcardSentences: [
         {
-          jp: 'これは あなたの 鍵ですか。……はい、そうです。',
-          romaji: 'Kore wa anata no kagi desu ka. ...Hai, sō desu.',
+          jp: 'これは あなたの 鍵ですか。',
+          romaji: 'Kore wa anata no kagi desu ka.',
           meaning: {
-            en: 'Is this your key? ...Yes, it is.',
-            vi: 'Đây có phải là chìa khóa của bạn không? ...Vâng, đúng vậy.'
+            en: 'Is this your key?',
+            vi: 'Đây có phải là chìa khóa của bạn không?'
           },
           ruby: [{ base: '鍵', reading: 'かぎ' }]
         },
         {
-          jp: 'これは あなたの 傘ですか。……いいえ、違います。',
-          romaji: 'Kore wa anata no kasa desu ka. ...Iie, chigaimasu.',
+          jp: 'これは あなたの 傘ですか。',
+          romaji: 'Kore wa anata no kasa desu ka.',
           meaning: {
-            en: "Is this your umbrella? ...No, it isn't.",
-            vi: 'Đây có phải là ô của bạn không? ...Không, không phải.'
+            en: 'Is this your umbrella?',
+            vi: 'Đây có phải là ô của bạn không?'
           },
-          ruby: [
-            { base: '傘', reading: 'かさ' },
-            { base: '違', reading: 'ちが' }
-          ]
+          ruby: [{ base: '傘', reading: 'かさ' }]
+        },
+        {
+          jp: 'はい、そうです。',
+          romaji: 'Hai, sō desu.',
+          meaning: {
+            en: 'Yes, it is. (answer to "Is this your key?")',
+            vi: 'Vâng, đúng vậy. (trả lời câu "Đây có phải là chìa khóa của bạn không?")'
+          }
+        },
+        {
+          jp: 'いいえ、違います。',
+          romaji: 'Iie, chigaimasu.',
+          meaning: {
+            en: 'No, it isn\'t. (answer to "Is this your umbrella?")',
+            vi: 'Không, không phải. (trả lời câu "Đây có phải là ô của bạn không?")'
+          },
+          ruby: [{ base: '違', reading: 'ちが' }]
         }
       ],
       patternRuby: [{ base: '違', reading: 'ちが' }],
