@@ -5,56 +5,84 @@ import { flashcardCard, grammarCardId } from '@/constants/flashcards/collections
 
 const firstLesson = getAllCourseLessons()[0]!.lesson;
 
+const allCardSentences = () =>
+  getAllCourseLessons().flatMap(({ lesson }) =>
+    lesson.grammar.flatMap((point) =>
+      (point.flashcardSentences ?? []).map((sentence) => ({ lesson: lesson.number, sentence }))
+    )
+  );
+
 describe('grammar flashcards', () => {
-  it('adds one grammar card per grammar point after the vocab cards', () => {
+  it('adds one grammar card per card sentence after the vocab cards', () => {
     const refs = flashcardRefsForLesson(firstLesson);
     const grammar = refs.filter((card) => card.type === 'grammar');
 
-    expect(grammar.length).toBeGreaterThan(0);
-    expect(grammar.length).toBeLessThanOrEqual(firstLesson.grammar.length);
+    expect(grammar.length).toBe(
+      firstLesson.grammar.reduce((sum, point) => sum + (point.flashcardSentences?.length ?? 0), 0)
+    );
     expect(grammar[0]?.id).toBe(grammarCardId(firstLesson.number, 0));
     expect(refs.at(-1)?.type).toBe('grammar');
   });
 
+  it('keeps the old id for the first sentence and numbers the others', () => {
+    expect(grammarCardId(3, 2)).toBe('grammar:3:2');
+    expect(grammarCardId(3, 2, 1)).toBe('grammar:3:2:1');
+  });
+
   it('accepts grammar ids as stored cards', () => {
     expect(flashcardCard('grammar:1:0')).toEqual({ id: 'grammar:1:0', type: 'grammar' });
+    expect(flashcardCard('grammar:1:0:2')).toEqual({ id: 'grammar:1:0:2', type: 'grammar' });
     expect(flashcardCard('grammar:x:0')).toBeNull();
   });
 
-  it('resolves a grammar card with its pattern and fixed sentence', () => {
-    const [card] = createFlashcardResolver([])([grammarCardId(firstLesson.number, 0)]);
-
-    expect(card?.type).toBe('grammar');
-    expect(card?.grammar?.point.pattern).toBe(firstLesson.grammar[0]!.pattern);
+  it('resolves each grammar card with its pattern and its own sentence', () => {
     const point = firstLesson.grammar[0]!;
-    expect(card?.item.kana).toBe(point.flashcardSentence!.jp);
+    const sentences = point.flashcardSentences!;
+    const cards = createFlashcardResolver([])(
+      sentences.map((_, index) => grammarCardId(firstLesson.number, 0, index))
+    );
+
+    expect(cards.map((card) => card.item.kana)).toEqual(sentences.map((sentence) => sentence.jp));
+    expect(cards[0]?.grammar?.point.pattern).toBe(point.pattern);
   });
 
   it('gives every grammar point with examples its own card sentence', () => {
     const missing = getAllCourseLessons().flatMap(({ lesson }) =>
       lesson.grammar
-        .filter((point) => point.examples.length > 0 && !point.flashcardSentence)
+        .filter((point) => point.examples.length > 0 && !point.flashcardSentences?.length)
         .map((point) => `L${lesson.number} ${point.pattern}`)
     );
 
     expect(missing).toEqual([]);
   });
 
+  // Each meaning face leads to one Japanese answer, so no two cards of a lesson share a meaning.
+  it('never repeats a card sentence or its meaning within a lesson', () => {
+    const seen = new Set<string>();
+    const repeated = allCardSentences().flatMap(({ lesson, sentence }) =>
+      [
+        `${lesson} ${sentence.jp}`,
+        `${lesson} ${sentence.meaning.vi}`,
+        `${lesson} ${sentence.meaning.en}`
+      ].filter((key) => (seen.has(key) ? true : (seen.add(key), false)))
+    );
+
+    expect(repeated).toEqual([]);
+  });
+
   // The meaning face cannot tell 会った from 会いました, so a plain-form card says it is casual.
   it('marks every plain-form card sentence as casual in both meanings', () => {
+    // A polite reason (〜ましたから) and a polite refusal left hanging (すみません、ちょっと……) are not plain.
     const polite =
-      /(ます|ました|ません|ませんでした|ましょう|です|でした|ください|でしょう|なさい)(か|ね|よ|よね)?[。？！]*$/;
-    const unmarked = getAllCourseLessons().flatMap(({ lesson }) =>
-      lesson.grammar
-        .map((point) => point.flashcardSentence)
-        .filter((sentence) => sentence && !polite.test(sentence.jp.trim()))
-        .filter(
-          (sentence) =>
-            !sentence!.meaning.vi.endsWith('(nói thân mật)') ||
-            !sentence!.meaning.en.endsWith('(casual)')
-        )
-        .map((sentence) => `L${lesson.number} ${sentence!.jp}`)
-    );
+      /(?:(ます|ました|ません|ませんでした|ましょう|です|でした|ください|でしょう|なさい)(から)?(か|ね|よ|よね)?|……)[。？！]*$/;
+    const unmarked = allCardSentences()
+      .filter(({ sentence }) => !polite.test(sentence.jp.trim()))
+      .filter(
+        ({ sentence }) =>
+          !sentence.meaning.vi.endsWith('(nói thân mật)') ||
+          !sentence.meaning.en.endsWith('(casual)')
+      )
+      .map(({ lesson, sentence }) => `L${lesson} ${sentence.jp}`);
 
     expect(unmarked).toEqual([]);
   });

@@ -358,18 +358,61 @@ export const n5Lesson20: Lesson = {
   grammar: [
     {
       pattern: 'Plain forms (V / Adj / N だ)',
-      flashcardSentence: {
-        jp: 'あした 暇？……うん、暇だよ。',
-        romaji: 'Ashita hima? ...Un, hima da yo.',
-        meaning: {
-          en: "Are you free tomorrow? ...Yeah, I'm free. (casual)",
-          vi: 'Mai rảnh không? ...Ừ, rảnh. (nói thân mật)'
+      answers: {
+        explanation: {
+          en: 'Casual answers use うん (yes) and ううん (no) with the plain form.',
+          vi: 'Trả lời thân mật dùng うん (ừ) và ううん (không) kèm thể thường.'
         },
-        ruby: [
-          { base: '暇', reading: 'ひま' },
-          { base: '暇', reading: 'ひま' }
+        examples: [
+          {
+            jp: 'うん、食べる。',
+            romaji: 'Un, taberu.',
+            meaning: { en: "Yeah, I'll eat.", vi: 'Ừ, ăn.' },
+            ruby: [{ base: '食', reading: 'た' }]
+          },
+          {
+            jp: 'ううん、食べない。',
+            romaji: 'Uun, tabenai.',
+            meaning: { en: "No, I won't.", vi: 'Không, không ăn.' },
+            ruby: [{ base: '食', reading: 'た' }]
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: 'あした 暇？……うん、暇だよ。',
+          romaji: 'Ashita hima? ...Un, hima da yo.',
+          meaning: {
+            en: "Are you free tomorrow? ...Yeah, I'm free. (casual)",
+            vi: 'Mai rảnh không? ...Ừ, rảnh. (nói thân mật)'
+          },
+          ruby: [
+            { base: '暇', reading: 'ひま' },
+            { base: '暇', reading: 'ひま' }
+          ]
+        },
+        {
+          jp: 'あした 来る？……うん、行く。',
+          romaji: 'Ashita kuru? ...Un, iku.',
+          meaning: {
+            en: "Are you coming tomorrow? ...Yeah, I'll go. (casual)",
+            vi: 'Mai cậu có đến không? ...Ừ, tớ sẽ đi. (nói thân mật)'
+          },
+          ruby: [
+            { base: '来', reading: 'く' },
+            { base: '行', reading: 'い' }
+          ]
+        },
+        {
+          jp: 'その 本、おもしろい？……ううん、あまり おもしろくない。',
+          romaji: 'Sono hon, omoshiroi? ...Uun, amari omoshirokunai.',
+          meaning: {
+            en: 'Is that book interesting? ...No, not very. (casual)',
+            vi: 'Cuốn sách đó hay không? ...Không, không hay lắm. (nói thân mật)'
+          },
+          ruby: [{ base: '本', reading: 'ほん' }]
+        }
+      ],
       highlights: ['plain'],
       title: { en: 'Plain (casual) forms', vi: 'Thể thân mật' },
       explanation: {
@@ -410,15 +453,32 @@ export const n5Lesson20: Lesson = {
     },
     {
       pattern: 'Particle omission',
-      flashcardSentence: {
-        jp: 'お茶 飲む？',
-        romaji: 'Ocha nomu?',
-        meaning: { en: 'Want some tea? (casual)', vi: 'Uống trà không? (nói thân mật)' },
-        ruby: [
-          { base: '茶', reading: 'ちゃ' },
-          { base: '飲', reading: 'の' }
+      answers: {
+        examples: [
+          {
+            jp: 'こっち 行こう。',
+            romaji: 'Kocchi ikō.',
+            meaning: { en: "Let's go this way.", vi: 'Đi lối này đi.' },
+            ruby: [{ base: '行', reading: 'い' }]
+          },
+          {
+            jp: 'うん、した。',
+            romaji: 'Un, shita.',
+            meaning: { en: 'Yeah, I did.', vi: 'Ừ, gọi rồi.' }
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: 'お茶 飲む？',
+          romaji: 'Ocha nomu?',
+          meaning: { en: 'Want some tea? (casual)', vi: 'Uống trà không? (nói thân mật)' },
+          ruby: [
+            { base: '茶', reading: 'ちゃ' },
+            { base: '飲', reading: 'の' }
+          ]
+        }
+      ],
       highlights: ['omit'],
       title: { en: 'Dropping particles', vi: 'Lược trợ từ' },
       explanation: {
@@ -457,20 +517,22 @@ export const n5Lesson20: Lesson = {
     },
     {
       pattern: 'Plain form ＋ けど',
-      flashcardSentence: {
-        jp: 'この 部屋は 狭いけど、明るい。',
-        romaji: 'Kono heya wa semai kedo, akarui.',
-        meaning: {
-          en: 'This room is small, but bright. (casual)',
-          vi: 'Phòng này chật nhưng sáng sủa. (nói thân mật)'
-        },
-        ruby: [
-          { base: '部', reading: 'へ' },
-          { base: '屋', reading: 'や' },
-          { base: '狭', reading: 'せま' },
-          { base: '明', reading: 'あか' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'この 部屋は 狭いけど、明るい。',
+          romaji: 'Kono heya wa semai kedo, akarui.',
+          meaning: {
+            en: 'This room is small, but bright. (casual)',
+            vi: 'Phòng này chật nhưng sáng sủa. (nói thân mật)'
+          },
+          ruby: [
+            { base: '部', reading: 'へ' },
+            { base: '屋', reading: 'や' },
+            { base: '狭', reading: 'せま' },
+            { base: '明', reading: 'あか' }
+          ]
+        }
+      ],
       highlights: ['けど'],
       title: { en: 'But in casual speech (けど)', vi: 'Nhưng thân mật (けど)' },
       explanation: {

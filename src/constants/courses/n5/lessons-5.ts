@@ -825,19 +825,34 @@ export const n5Lesson5: Lesson = {
   grammar: [
     {
       pattern: 'N へ 行きます / 来ます / 帰ります',
-      flashcardSentence: {
-        jp: 'あした 大阪へ 行きます。',
-        romaji: 'Ashita Ōsaka e ikimasu.',
-        meaning: {
-          en: "I'm going to Osaka tomorrow. (stress the direction)",
-          vi: 'Ngày mai tôi đi đến Osaka. (nhấn vào hướng đi)'
+      flashcardSentences: [
+        {
+          jp: 'あした 大阪へ 行きます。',
+          romaji: 'Ashita Ōsaka e ikimasu.',
+          meaning: {
+            en: "I'm going to Osaka tomorrow. (stress the direction)",
+            vi: 'Ngày mai tôi đi đến Osaka. (nhấn vào hướng đi)'
+          },
+          ruby: [
+            { base: '大', reading: 'おお' },
+            { base: '阪', reading: 'さか' },
+            { base: '行', reading: 'い' }
+          ]
         },
-        ruby: [
-          { base: '大', reading: 'おお' },
-          { base: '阪', reading: 'さか' },
-          { base: '行', reading: 'い' }
-        ]
-      },
+        {
+          jp: '京都へ 行きます。',
+          romaji: 'Kyōto e ikimasu.',
+          meaning: {
+            en: 'I\'m going to Kyoto. (answer to "Where are you going tomorrow?")',
+            vi: 'Tôi đi đến Kyoto. (trả lời câu "Ngày mai bạn đi đâu?")'
+          },
+          ruby: [
+            { base: '京', reading: 'きょう' },
+            { base: '都', reading: 'と' },
+            { base: '行', reading: 'い' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '行', reading: 'い' },
         { base: '来', reading: 'き' },
@@ -912,20 +927,22 @@ export const n5Lesson5: Lesson = {
     },
     {
       pattern: 'どこ [へ] も 行きません',
-      flashcardSentence: {
-        jp: '日曜日は どこへも 行きませんでした。',
-        romaji: 'Nichiyōbi wa doko e mo ikimasen deshita.',
-        meaning: {
-          en: "I didn't go anywhere on Sunday. (stress the direction)",
-          vi: 'Chủ nhật tôi không đi đâu cả. (nhấn vào hướng đi)'
-        },
-        ruby: [
-          { base: '日', reading: 'にち' },
-          { base: '曜', reading: 'よう' },
-          { base: '日', reading: 'び' },
-          { base: '行', reading: 'い' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '日曜日は どこへも 行きませんでした。',
+          romaji: 'Nichiyōbi wa doko e mo ikimasen deshita.',
+          meaning: {
+            en: "I didn't go anywhere on Sunday. (stress the direction)",
+            vi: 'Chủ nhật tôi không đi đâu cả. (nhấn vào hướng đi)'
+          },
+          ruby: [
+            { base: '日', reading: 'にち' },
+            { base: '曜', reading: 'よう' },
+            { base: '日', reading: 'び' },
+            { base: '行', reading: 'い' }
+          ]
+        }
+      ],
       patternRuby: [{ base: '行', reading: 'い' }],
       highlights: ['どこ', 'へ', 'も', ['行きません', '行きませんでした']],
       title: { en: 'Total negation (どこも)', vi: 'Phủ định toàn bộ (どこも)' },
@@ -973,17 +990,32 @@ export const n5Lesson5: Lesson = {
     },
     {
       pattern: 'N で 行きます / 来ます / 帰ります',
-      flashcardSentence: {
-        jp: '私は バスで 会社へ 行きます。',
-        romaji: 'Watashi wa basu de kaisha e ikimasu.',
-        meaning: { en: 'I go to the office by bus.', vi: 'Tôi đi làm bằng xe buýt.' },
-        ruby: [
-          { base: '私', reading: 'わたし' },
-          { base: '会', reading: 'かい' },
-          { base: '社', reading: 'しゃ' },
-          { base: '行', reading: 'い' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '私は バスで 会社へ 行きます。',
+          romaji: 'Watashi wa basu de kaisha e ikimasu.',
+          meaning: { en: 'I go to the office by bus.', vi: 'Tôi đi làm bằng xe buýt.' },
+          ruby: [
+            { base: '私', reading: 'わたし' },
+            { base: '会', reading: 'かい' },
+            { base: '社', reading: 'しゃ' },
+            { base: '行', reading: 'い' }
+          ]
+        },
+        {
+          jp: '電車で 行きます。',
+          romaji: 'Densha de ikimasu.',
+          meaning: {
+            en: 'I go by train. (answer to "How do you go to Tokyo?")',
+            vi: 'Tôi đi bằng tàu điện. (trả lời câu "Bạn đi đến Tokyo bằng gì?")'
+          },
+          ruby: [
+            { base: '電', reading: 'でん' },
+            { base: '車', reading: 'しゃ' },
+            { base: '行', reading: 'い' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '行', reading: 'い' },
         { base: '来', reading: 'き' },
@@ -1072,22 +1104,37 @@ export const n5Lesson5: Lesson = {
     },
     {
       pattern: 'N と V',
-      flashcardSentence: {
-        jp: '友達と 映画館へ 行きました。',
-        romaji: 'Tomodachi to eigakan e ikimashita.',
-        meaning: {
-          en: 'I went to the cinema with a friend.',
-          vi: 'Tôi đã đi đến rạp chiếu phim với bạn.'
+      flashcardSentences: [
+        {
+          jp: '友達と 映画館へ 行きました。',
+          romaji: 'Tomodachi to eigakan e ikimashita.',
+          meaning: {
+            en: 'I went to the cinema with a friend.',
+            vi: 'Tôi đã đi đến rạp chiếu phim với bạn.'
+          },
+          ruby: [
+            { base: '友', reading: 'とも' },
+            { base: '達', reading: 'だち' },
+            { base: '映', reading: 'えい' },
+            { base: '画', reading: 'が' },
+            { base: '館', reading: 'かん' },
+            { base: '行', reading: 'い' }
+          ]
         },
-        ruby: [
-          { base: '友', reading: 'とも' },
-          { base: '達', reading: 'だち' },
-          { base: '映', reading: 'えい' },
-          { base: '画', reading: 'が' },
-          { base: '館', reading: 'かん' },
-          { base: '行', reading: 'い' }
-        ]
-      },
+        {
+          jp: '家族と 行きます。',
+          romaji: 'Kazoku to ikimasu.',
+          meaning: {
+            en: 'I\'m going with my family. (answer to "Who are you going with?")',
+            vi: 'Tôi đi với gia đình. (trả lời câu "Bạn đi với ai?")'
+          },
+          ruby: [
+            { base: '家', reading: 'か' },
+            { base: '族', reading: 'ぞく' },
+            { base: '行', reading: 'い' }
+          ]
+        }
+      ],
       highlights: ['と'],
       title: { en: 'Companion with と', vi: 'Người đi cùng với と' },
       explanation: {
@@ -1164,15 +1211,29 @@ export const n5Lesson5: Lesson = {
     },
     {
       pattern: 'いつ',
-      flashcardSentence: {
-        jp: 'いつ 国へ 帰りますか。',
-        romaji: 'Itsu kuni e kaerimasu ka.',
-        meaning: { en: 'When are you going back to your country?', vi: 'Khi nào bạn về nước?' },
-        ruby: [
-          { base: '国', reading: 'くに' },
-          { base: '帰', reading: 'かえ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'いつ 国へ 帰りますか。',
+          romaji: 'Itsu kuni e kaerimasu ka.',
+          meaning: { en: 'When are you going back to your country?', vi: 'Khi nào bạn về nước?' },
+          ruby: [
+            { base: '国', reading: 'くに' },
+            { base: '帰', reading: 'かえ' }
+          ]
+        },
+        {
+          jp: '5月3日です。',
+          romaji: 'Go-gatsu mikka desu.',
+          meaning: {
+            en: 'It\'s May 3. (answer to "When is your birthday?")',
+            vi: 'Ngày 3 tháng 5. (trả lời câu "Sinh nhật bạn là khi nào?")'
+          },
+          ruby: [
+            { base: '月', reading: 'がつ' },
+            { base: '日', reading: 'か' }
+          ]
+        }
+      ],
       highlights: ['いつ'],
       title: { en: 'Asking when (いつ)', vi: 'Hỏi khi nào (いつ)' },
       explanation: {
@@ -1275,18 +1336,20 @@ export const n5Lesson5: Lesson = {
     },
     {
       pattern: '～ よ',
-      flashcardSentence: {
-        jp: 'この バスは 駅へ 行きますよ。',
-        romaji: 'Kono basu wa eki e ikimasu yo.',
-        meaning: {
-          en: 'This bus goes to the station, you know.',
-          vi: 'Xe buýt này đi đến nhà ga đấy.'
-        },
-        ruby: [
-          { base: '駅', reading: 'えき' },
-          { base: '行', reading: 'い' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'この バスは 駅へ 行きますよ。',
+          romaji: 'Kono basu wa eki e ikimasu yo.',
+          meaning: {
+            en: 'This bus goes to the station, you know.',
+            vi: 'Xe buýt này đi đến nhà ga đấy.'
+          },
+          ruby: [
+            { base: '駅', reading: 'えき' },
+            { base: '行', reading: 'い' }
+          ]
+        }
+      ],
       highlights: ['よ'],
       title: { en: 'Sentence-ending よ', vi: 'Trợ từ cuối câu よ' },
       explanation: {
@@ -1330,15 +1393,17 @@ export const n5Lesson5: Lesson = {
     },
     {
       pattern: 'そうですね',
-      flashcardSentence: {
-        jp: 'きょうは 寒いですね。……そうですね。',
-        romaji: 'Kyō wa samui desu ne. ...Sō desu ne.',
-        meaning: {
-          en: "It's cold today, isn't it? ...Yes, it is.",
-          vi: 'Hôm nay lạnh nhỉ. ...Ừ, đúng vậy.'
-        },
-        ruby: [{ base: '寒', reading: 'さむ' }]
-      },
+      flashcardSentences: [
+        {
+          jp: 'きょうは 寒いですね。……そうですね。',
+          romaji: 'Kyō wa samui desu ne. ...Sō desu ne.',
+          meaning: {
+            en: "It's cold today, isn't it? ...Yes, it is.",
+            vi: 'Hôm nay lạnh nhỉ. ...Ừ, đúng vậy.'
+          },
+          ruby: [{ base: '寒', reading: 'さむ' }]
+        }
+      ],
       highlights: ['そうですね'],
       title: { en: 'そうですね (agreement)', vi: 'そうですね (đồng ý)' },
       explanation: {

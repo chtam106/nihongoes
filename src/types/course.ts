@@ -83,10 +83,11 @@ export type GrammarAnswerBlock = {
 export type GrammarPoint = {
   pattern: string;
   /**
-   * The one sentence the grammar flashcard always shows, written for the card
-   * (not taken from `examples`): it uses the pattern and reads on its own.
+   * Sentences written for the grammar flashcards (not taken from `examples`),
+   * one card each: one per form or case the point teaches (affirmative and
+   * negative, present and past, ...). Each uses the pattern and reads on its own.
    */
-  flashcardSentence?: GrammarFlashcardSentence;
+  flashcardSentences?: GrammarFlashcardSentence[];
   /** Ruby for kanji in `pattern` when shown on the pattern chip (e.g. 何 in N は 何 ですか). */
   patternRuby?: RubySegment[];
   title: Bilingual;

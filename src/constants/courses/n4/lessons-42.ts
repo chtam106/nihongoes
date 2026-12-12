@@ -647,20 +647,37 @@ export const n4Lesson42: Lesson = {
   grammar: [
     {
       pattern: 'V-dict / N の ＋ ために、～',
-      flashcardSentence: {
-        jp: '家を 買う ために、貯金して います。',
-        romaji: 'Ie o kau tame ni, chokin shite imasu.',
-        meaning: {
-          en: "I'm saving money to buy a house. (the goal is a deliberate action)",
-          vi: 'Tôi đang tiết kiệm tiền để mua nhà. (mục đích là một hành động chủ ý)'
+      flashcardSentences: [
+        {
+          jp: '家を 買う ために、貯金して います。',
+          romaji: 'Ie o kau tame ni, chokin shite imasu.',
+          meaning: {
+            en: "I'm saving money to buy a house. (the goal is a deliberate action)",
+            vi: 'Tôi đang tiết kiệm tiền để mua nhà. (mục đích là một hành động chủ ý)'
+          },
+          ruby: [
+            { base: '家', reading: 'いえ' },
+            { base: '買', reading: 'か' },
+            { base: '貯', reading: 'ちょ' },
+            { base: '金', reading: 'きん' }
+          ]
         },
-        ruby: [
-          { base: '家', reading: 'いえ' },
-          { base: '買', reading: 'か' },
-          { base: '貯', reading: 'ちょ' },
-          { base: '金', reading: 'きん' }
-        ]
-      },
+        {
+          jp: '家族の ために、毎日 働いて います。',
+          romaji: 'Kazoku no tame ni, mainichi hataraite imasu.',
+          meaning: {
+            en: 'I work every day for my family.',
+            vi: 'Tôi làm việc mỗi ngày vì gia đình.'
+          },
+          ruby: [
+            { base: '家', reading: 'か' },
+            { base: '族', reading: 'ぞく' },
+            { base: '毎', reading: 'まい' },
+            { base: '日', reading: 'にち' },
+            { base: '働', reading: 'はたら' }
+          ]
+        }
+      ],
       highlights: ['ために'],
       title: { en: 'Purpose (〜ために)', vi: 'Mục đích (〜ために)' },
       explanation: {
@@ -743,22 +760,36 @@ export const n4Lesson42: Lesson = {
     },
     {
       pattern: 'V-dict の / N ＋ に ～',
-      flashcardSentence: {
-        jp: 'この 本は 漢字を 覚えるのに 便利です。',
-        romaji: 'Kono hon wa kanji o oboeru no ni benri desu.',
-        meaning: {
-          en: 'This book is handy for memorizing kanji.',
-          vi: 'Cuốn sách này rất tiện để nhớ chữ kanji.'
+      flashcardSentences: [
+        {
+          jp: 'この 本は 漢字を 覚えるのに 便利です。',
+          romaji: 'Kono hon wa kanji o oboeru no ni benri desu.',
+          meaning: {
+            en: 'This book is handy for memorizing kanji.',
+            vi: 'Cuốn sách này rất tiện để nhớ chữ kanji.'
+          },
+          ruby: [
+            { base: '本', reading: 'ほん' },
+            { base: '漢', reading: 'かん' },
+            { base: '字', reading: 'じ' },
+            { base: '覚', reading: 'おぼ' },
+            { base: '便', reading: 'べん' },
+            { base: '利', reading: 'り' }
+          ]
         },
-        ruby: [
-          { base: '本', reading: 'ほん' },
-          { base: '漢', reading: 'かん' },
-          { base: '字', reading: 'じ' },
-          { base: '覚', reading: 'おぼ' },
-          { base: '便', reading: 'べん' },
-          { base: '利', reading: 'り' }
-        ]
-      },
+        {
+          jp: 'この 部屋は 会議に 使います。',
+          romaji: 'Kono heya wa kaigi ni tsukaimasu.',
+          meaning: { en: 'This room is used for meetings.', vi: 'Căn phòng này dùng để họp.' },
+          ruby: [
+            { base: '部', reading: 'へ' },
+            { base: '屋', reading: 'や' },
+            { base: '会', reading: 'かい' },
+            { base: '議', reading: 'ぎ' },
+            { base: '使', reading: 'つか' }
+          ]
+        }
+      ],
       highlights: ['に'],
       title: {
         en: 'Use or suitability (〜のに / N に)',
@@ -852,19 +883,33 @@ export const n4Lesson42: Lesson = {
     },
     {
       pattern: 'Quantifier ＋ は / も',
-      flashcardSentence: {
-        jp: '駅まで 歩いて 30分は かかります。',
-        romaji: 'Eki made aruite sanjuppun wa kakarimasu.',
-        meaning: {
-          en: 'It takes at least 30 minutes to walk to the station.',
-          vi: 'Đi bộ đến ga mất ít nhất 30 phút.'
+      flashcardSentences: [
+        {
+          jp: '駅まで 歩いて 30分は かかります。',
+          romaji: 'Eki made aruite sanjuppun wa kakarimasu.',
+          meaning: {
+            en: 'It takes at least 30 minutes to walk to the station.',
+            vi: 'Đi bộ đến ga mất ít nhất 30 phút.'
+          },
+          ruby: [
+            { base: '駅', reading: 'えき' },
+            { base: '歩', reading: 'ある' },
+            { base: '分', reading: 'ぷん' }
+          ]
         },
-        ruby: [
-          { base: '駅', reading: 'えき' },
-          { base: '歩', reading: 'ある' },
-          { base: '分', reading: 'ぷん' }
-        ]
-      },
+        {
+          jp: 'その かばんは 20万円も しました。',
+          romaji: 'Sono kaban wa nijū-man-en mo shimashita.',
+          meaning: {
+            en: 'That bag cost as much as 200,000 yen.',
+            vi: 'Cái cặp đó giá tận 200.000 yên.'
+          },
+          ruby: [
+            { base: '万', reading: 'まん' },
+            { base: '円', reading: 'えん' }
+          ]
+        }
+      ],
       highlights: ['は', 'も'],
       title: { en: 'Quantifier emphasis (は / も)', vi: 'Nhấn mức lượng (は / も)' },
       explanation: {
@@ -923,15 +968,20 @@ export const n4Lesson42: Lesson = {
     },
     {
       pattern: 'N ＋ によって',
-      flashcardSentence: {
-        jp: 'この 絵は ピカソによって 描かれました。',
-        romaji: 'Kono e wa Pikaso ni yotte egakaremashita.',
-        meaning: { en: 'This picture was painted by Picasso.', vi: 'Bức tranh này do Picasso vẽ.' },
-        ruby: [
-          { base: '絵', reading: 'え' },
-          { base: '描', reading: 'えが' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'この 絵は ピカソによって 描かれました。',
+          romaji: 'Kono e wa Pikaso ni yotte egakaremashita.',
+          meaning: {
+            en: 'This picture was painted by Picasso.',
+            vi: 'Bức tranh này do Picasso vẽ.'
+          },
+          ruby: [
+            { base: '絵', reading: 'え' },
+            { base: '描', reading: 'えが' }
+          ]
+        }
+      ],
       highlights: ['によって'],
       title: {
         en: 'Passive agent for creation (〜によって)',

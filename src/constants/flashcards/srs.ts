@@ -39,9 +39,11 @@ export type ReviewCard = {
   planned?: number;
   /**
    * Not remembered: graded "again" or missed in a quiz, and not remembered
-   * since. A card added to the list but never reviewed is not missed.
+   * since. A card added to the list but never reviewed is not missed. `false`
+   * marks a card added for a later day (a grammar card following its point),
+   * so older stores' rule (due after the last review = missed) leaves it alone.
    */
-  missed?: true;
+  missed?: boolean;
   /**
    * Day the learner last graded it on a review page (Đã nhớ or Chưa nhớ). A quiz miss
    * schedules it the same way but is not a review, so it leaves this as it was.
@@ -189,19 +191,34 @@ export function removeCard(store: ReviewStore, cardId: string): ReviewStore {
 }
 
 /**
- * Put a card on the review list, due today. A card already on the list keeps
- * its schedule.
+ * Put a card on the review list, due today (or on `due`, a later day). A card
+ * already on the list keeps its schedule.
  */
-export function addToReview(store: ReviewStore, cardId: string, today: number): ReviewStore {
+export function addToReview(
+  store: ReviewStore,
+  cardId: string,
+  today: number,
+  due = today
+): ReviewStore {
   if (cardId in store.cards) {
     return store;
   }
+
+  const later = due > today;
 
   return {
     ...store,
     cards: {
       ...store.cards,
-      [cardId]: { due: today, interval: 0, ease: START_EASE, reps: 0, lapses: 0, last: today }
+      [cardId]: {
+        due: later ? due : today,
+        interval: 0,
+        ease: START_EASE,
+        reps: 0,
+        lapses: 0,
+        last: today,
+        ...(later ? { missed: false } : {})
+      }
     }
   };
 }
@@ -374,6 +391,7 @@ function sanitizeReviewCard(value: unknown): ReviewCard | null {
     ...(isWholeNumber(card.planned, 0) && card.planned < card.due ? { planned: card.planned } : {}),
     // Stores from before `missed` was saved: a card graded "again" came back a day
     // or more after its last review; a card only added is due the day it was added.
+    ...(card.missed === false ? { missed: false } : {}),
     ...(card.missed === true ||
     (card.missed === undefined &&
       card.interval === 0 &&
@@ -622,4 +640,49 @@ export function releasePools(
   }
 
   return cards ? { ...store, cards } : store;
+}
+
+/** Grammar card ids this browser has already offered for points on the review list. */
+export const GRAMMAR_CARDS_KNOWN_KEY = storageKey('GRAMMAR_CARDS_KNOWN');
+
+/**
+ * Cards written later for a grammar point that is already on the review list:
+ * every card of such a point that is neither on the list nor `known` (offered
+ * before, so a card the learner took off stays off). Each is due with the
+ * point's card due soonest (its day before a pool moved it), never before
+ * `today`. `known` comes back with every card of those points, to store for
+ * the next check.
+ */
+export function newGrammarSiblings(
+  store: ReviewStore,
+  idsByPoint: ReadonlyMap<string, readonly string[]>,
+  known: ReadonlySet<string>,
+  pointOf: (cardId: string) => string | null,
+  today: number
+): { add: { id: string; due: number }[]; known: string[] } {
+  const soonest = new Map<string, number>();
+
+  for (const [id, card] of Object.entries(store.cards)) {
+    const point = pointOf(id);
+
+    if (point) {
+      const day = card.planned ?? card.due;
+      soonest.set(point, Math.min(soonest.get(point) ?? day, day));
+    }
+  }
+
+  const add: { id: string; due: number }[] = [];
+  const nextKnown = new Set(known);
+
+  for (const [point, day] of soonest) {
+    for (const id of idsByPoint.get(point) ?? []) {
+      if (!(id in store.cards) && !known.has(id)) {
+        add.push({ id, due: Math.max(today, day) });
+      }
+
+      nextKnown.add(id);
+    }
+  }
+
+  return { add, known: [...nextKnown] };
 }

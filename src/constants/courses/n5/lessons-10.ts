@@ -561,12 +561,19 @@ export const n5Lesson10: Lesson = {
   grammar: [
     {
       pattern: 'N が あります / います',
-      flashcardSentence: {
-        jp: 'あ、猫が います。',
-        romaji: 'A, neko ga imasu.',
-        meaning: { en: "Oh, there's a cat.", vi: 'Ồ, có con mèo kìa.' },
-        ruby: [{ base: '猫', reading: 'ねこ' }]
-      },
+      flashcardSentences: [
+        {
+          jp: 'あ、猫が います。',
+          romaji: 'A, neko ga imasu.',
+          meaning: { en: "Oh, there's a cat.", vi: 'Ồ, có con mèo kìa.' },
+          ruby: [{ base: '猫', reading: 'ねこ' }]
+        },
+        {
+          jp: 'あ、コンビニが あります。',
+          romaji: 'A, konbini ga arimasu.',
+          meaning: { en: "Oh, there's a convenience store.", vi: 'Ồ, có cửa hàng tiện lợi kìa.' }
+        }
+      ],
       highlights: ['が', 'あります', 'います'],
       title: { en: 'Existence (あります / います)', vi: 'Sự tồn tại (あります / います)' },
       explanation: {
@@ -608,17 +615,29 @@ export const n5Lesson10: Lesson = {
     },
     {
       pattern: 'Place に N が あります / います',
-      flashcardSentence: {
-        jp: '公園に 子供が います。',
-        romaji: 'Kōen ni kodomo ga imasu.',
-        meaning: { en: 'There are children in the park.', vi: 'Có mấy đứa trẻ ở công viên.' },
-        ruby: [
-          { base: '公', reading: 'こう' },
-          { base: '園', reading: 'えん' },
-          { base: '子', reading: 'こ' },
-          { base: '供', reading: 'ども' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '公園に 子供が います。',
+          romaji: 'Kōen ni kodomo ga imasu.',
+          meaning: { en: 'There are children in the park.', vi: 'Có mấy đứa trẻ ở công viên.' },
+          ruby: [
+            { base: '公', reading: 'こう' },
+            { base: '園', reading: 'えん' },
+            { base: '子', reading: 'こ' },
+            { base: '供', reading: 'ども' }
+          ]
+        },
+        {
+          jp: '公園に 木が あります。',
+          romaji: 'Kōen ni ki ga arimasu.',
+          meaning: { en: 'There are trees in the park.', vi: 'Trong công viên có cây.' },
+          ruby: [
+            { base: '公', reading: 'こう' },
+            { base: '園', reading: 'えん' },
+            { base: '木', reading: 'き' }
+          ]
+        }
+      ],
       highlights: ['に', 'が', 'あります', 'います', '何', 'だれ', 'か'],
       title: { en: 'Something at a place (に)', vi: 'Cái gì ở đâu (に)' },
       explanation: {
@@ -692,18 +711,31 @@ export const n5Lesson10: Lesson = {
     },
     {
       pattern: 'N は Place に あります / います',
-      flashcardSentence: {
-        jp: '田中さんは 事務所に います。',
-        romaji: 'Tanaka-san wa jimusho ni imasu.',
-        meaning: { en: 'Mr. Tanaka is in the office.', vi: 'Anh Tanaka đang ở văn phòng.' },
-        ruby: [
-          { base: '田', reading: 'た' },
-          { base: '中', reading: 'なか' },
-          { base: '事', reading: 'じ' },
-          { base: '務', reading: 'む' },
-          { base: '所', reading: 'しょ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '田中さんは 事務所に います。',
+          romaji: 'Tanaka-san wa jimusho ni imasu.',
+          meaning: { en: 'Mr. Tanaka is in the office.', vi: 'Anh Tanaka đang ở văn phòng.' },
+          ruby: [
+            { base: '田', reading: 'た' },
+            { base: '中', reading: 'なか' },
+            { base: '事', reading: 'じ' },
+            { base: '務', reading: 'む' },
+            { base: '所', reading: 'しょ' }
+          ]
+        },
+        {
+          jp: '本屋は 駅の 中に あります。',
+          romaji: "Hon'ya wa eki no naka ni arimasu.",
+          meaning: { en: 'The bookstore is inside the station.', vi: 'Hiệu sách ở trong nhà ga.' },
+          ruby: [
+            { base: '本', reading: 'ほん' },
+            { base: '屋', reading: 'や' },
+            { base: '駅', reading: 'えき' },
+            { base: '中', reading: 'なか' }
+          ]
+        }
+      ],
       highlights: ['は', 'に', 'あります', 'います', 'どこ', 'か'],
       title: { en: 'Where something is (topic は)', vi: 'Cái đó ở đâu (は làm chủ đề)' },
       explanation: {
@@ -761,20 +793,55 @@ export const n5Lesson10: Lesson = {
     },
     {
       pattern: 'N1 の N2 (position)',
-      flashcardSentence: {
-        jp: '駅の 前に 銀行が あります。',
-        romaji: 'Eki no mae ni ginkō ga arimasu.',
-        meaning: {
-          en: 'There is a bank in front of the station.',
-          vi: 'Trước nhà ga có ngân hàng.'
+      flashcardSentences: [
+        {
+          jp: '駅の 前に 銀行が あります。',
+          romaji: 'Eki no mae ni ginkō ga arimasu.',
+          meaning: {
+            en: 'There is a bank in front of the station.',
+            vi: 'Trước nhà ga có ngân hàng.'
+          },
+          ruby: [
+            { base: '駅', reading: 'えき' },
+            { base: '前', reading: 'まえ' },
+            { base: '銀', reading: 'ぎん' },
+            { base: '行', reading: 'こう' }
+          ]
         },
-        ruby: [
-          { base: '駅', reading: 'えき' },
-          { base: '前', reading: 'まえ' },
-          { base: '銀', reading: 'ぎん' },
-          { base: '行', reading: 'こう' }
-        ]
-      },
+        {
+          jp: '箱の 中に 猫が います。',
+          romaji: 'Hako no naka ni neko ga imasu.',
+          meaning: { en: 'There is a cat in the box.', vi: 'Có con mèo ở trong hộp.' },
+          ruby: [
+            { base: '箱', reading: 'はこ' },
+            { base: '中', reading: 'なか' },
+            { base: '猫', reading: 'ねこ' }
+          ]
+        },
+        {
+          jp: '机の 上に 本が あります。',
+          romaji: 'Tsukue no ue ni hon ga arimasu.',
+          meaning: { en: 'There is a book on the desk.', vi: 'Có quyển sách ở trên bàn.' },
+          ruby: [
+            { base: '机', reading: 'つくえ' },
+            { base: '上', reading: 'うえ' },
+            { base: '本', reading: 'ほん' }
+          ]
+        },
+        {
+          jp: 'ミラーさんは 田中さんの 隣に います。',
+          romaji: 'Mirā-san wa Tanaka-san no tonari ni imasu.',
+          meaning: {
+            en: 'Mr. Miller is next to Mr. Tanaka.',
+            vi: 'Anh Miller đang ở bên cạnh anh Tanaka.'
+          },
+          ruby: [
+            { base: '田', reading: 'た' },
+            { base: '中', reading: 'なか' },
+            { base: '隣', reading: 'となり' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '上', reading: 'うえ' },
         { base: '下', reading: 'した' },
@@ -845,22 +912,24 @@ export const n5Lesson10: Lesson = {
     },
     {
       pattern: 'N1 や N2 [など]',
-      flashcardSentence: {
-        jp: '冷蔵庫に 卵や 牛乳が あります。',
-        romaji: 'Reizōko ni tamago ya gyūnyū ga arimasu.',
-        meaning: {
-          en: 'There are eggs, milk and so on in the fridge.',
-          vi: 'Trong tủ lạnh có trứng, sữa và vài thứ khác.'
-        },
-        ruby: [
-          { base: '冷', reading: 'れい' },
-          { base: '蔵', reading: 'ぞう' },
-          { base: '庫', reading: 'こ' },
-          { base: '卵', reading: 'たまご' },
-          { base: '牛', reading: 'ぎゅう' },
-          { base: '乳', reading: 'にゅう' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '冷蔵庫に 卵や 牛乳が あります。',
+          romaji: 'Reizōko ni tamago ya gyūnyū ga arimasu.',
+          meaning: {
+            en: 'There are eggs, milk and so on in the fridge.',
+            vi: 'Trong tủ lạnh có trứng, sữa và vài thứ khác.'
+          },
+          ruby: [
+            { base: '冷', reading: 'れい' },
+            { base: '蔵', reading: 'ぞう' },
+            { base: '庫', reading: 'こ' },
+            { base: '卵', reading: 'たまご' },
+            { base: '牛', reading: 'ぎゅう' },
+            { base: '乳', reading: 'にゅう' }
+          ]
+        }
+      ],
       highlights: ['や', 'など', 'が', 'あります'],
       title: { en: 'Partial listing (や / など)', vi: 'Liệt kê một phần (や / など)' },
       explanation: {
@@ -904,22 +973,24 @@ export const n5Lesson10: Lesson = {
     },
     {
       pattern: 'N ですか (confirmation)',
-      flashcardSentence: {
-        jp: '郵便局ですか。あの 銀行の 隣です。',
-        romaji: 'Yūbinkyoku desu ka. Ano ginkō no tonari desu.',
-        meaning: {
-          en: "The post office? It's next to that bank.",
-          vi: 'Bưu điện à? Ở cạnh ngân hàng kia.'
-        },
-        ruby: [
-          { base: '郵', reading: 'ゆう' },
-          { base: '便', reading: 'びん' },
-          { base: '局', reading: 'きょく' },
-          { base: '銀', reading: 'ぎん' },
-          { base: '行', reading: 'こう' },
-          { base: '隣', reading: 'となり' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '郵便局ですか。あの 銀行の 隣です。',
+          romaji: 'Yūbinkyoku desu ka. Ano ginkō no tonari desu.',
+          meaning: {
+            en: "The post office? It's next to that bank.",
+            vi: 'Bưu điện à? Ở cạnh ngân hàng kia.'
+          },
+          ruby: [
+            { base: '郵', reading: 'ゆう' },
+            { base: '便', reading: 'びん' },
+            { base: '局', reading: 'きょく' },
+            { base: '銀', reading: 'ぎん' },
+            { base: '行', reading: 'こう' },
+            { base: '隣', reading: 'となり' }
+          ]
+        }
+      ],
       highlights: ['です', 'か'],
       title: { en: 'Confirming what you heard', vi: 'Xác nhận lại điều vừa nghe' },
       explanation: {

@@ -712,11 +712,47 @@ export const n5Lesson11: Lesson = {
   grammar: [
     {
       pattern: 'ひとつ … とお / 〜にん / 〜だい / 〜まい / 〜かい',
-      flashcardSentence: {
-        jp: 'みかんを 3つ ください。',
-        romaji: 'Mikan o mittsu kudasai.',
-        meaning: { en: 'Three mandarins, please.', vi: 'Cho tôi 3 quả quýt.' }
-      },
+      flashcardSentences: [
+        {
+          jp: 'みかんを 3つ ください。',
+          romaji: 'Mikan o mittsu kudasai.',
+          meaning: { en: 'Three mandarins, please.', vi: 'Cho tôi 3 quả quýt.' }
+        },
+        {
+          jp: '切手を 5枚 ください。',
+          romaji: 'Kitte o go-mai kudasai.',
+          meaning: { en: 'Five stamps, please.', vi: 'Cho tôi 5 cái tem.' },
+          ruby: [
+            { base: '切', reading: 'きっ' },
+            { base: '手', reading: 'て' },
+            { base: '枚', reading: 'まい' }
+          ]
+        },
+        {
+          jp: '車が 2台 あります。',
+          romaji: 'Kuruma ga ni-dai arimasu.',
+          meaning: { en: 'I have two cars.', vi: 'Tôi có 2 chiếc ô tô.' },
+          ruby: [
+            { base: '車', reading: 'くるま' },
+            { base: '台', reading: 'だい' }
+          ]
+        },
+        {
+          jp: '教室に 学生が 8人 います。',
+          romaji: 'Kyōshitsu ni gakusei ga hachi-nin imasu.',
+          meaning: {
+            en: 'There are eight students in the classroom.',
+            vi: 'Trong lớp học có 8 sinh viên.'
+          },
+          ruby: [
+            { base: '教', reading: 'きょう' },
+            { base: '室', reading: 'しつ' },
+            { base: '学', reading: 'がく' },
+            { base: '生', reading: 'せい' },
+            { base: '人', reading: 'にん' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '一', reading: 'ひと' },
         { base: '人', reading: 'にん' },
@@ -768,17 +804,46 @@ export const n5Lesson11: Lesson = {
     },
     {
       pattern: 'いくつ / 何 + Counter',
-      flashcardSentence: {
-        jp: '子供が 何人 いますか。',
-        romaji: 'Kodomo ga nannin imasu ka.',
-        meaning: { en: 'How many children do you have?', vi: 'Bạn có mấy đứa con?' },
-        ruby: [
-          { base: '子', reading: 'こ' },
-          { base: '供', reading: 'ども' },
-          { base: '何', reading: 'なん' },
-          { base: '人', reading: 'にん' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '子供が 何人 いますか。',
+          romaji: 'Kodomo ga nannin imasu ka.',
+          meaning: { en: 'How many children do you have?', vi: 'Bạn có mấy đứa con?' },
+          ruby: [
+            { base: '子', reading: 'こ' },
+            { base: '供', reading: 'ども' },
+            { base: '何', reading: 'なん' },
+            { base: '人', reading: 'にん' }
+          ]
+        },
+        {
+          jp: 'りんごを いくつ 買いましたか。',
+          romaji: 'Ringo o ikutsu kaimashita ka.',
+          meaning: { en: 'How many apples did you buy?', vi: 'Bạn đã mua mấy quả táo?' },
+          ruby: [{ base: '買', reading: 'か' }]
+        },
+        {
+          jp: '二人 います。',
+          romaji: 'Futari imasu.',
+          meaning: {
+            en: 'I have two. (answer to "How many children do you have?")',
+            vi: 'Tôi có 2 đứa. (trả lời câu "Bạn có mấy đứa con?")'
+          },
+          ruby: [
+            { base: '二', reading: 'ふた' },
+            { base: '人', reading: 'り' }
+          ]
+        },
+        {
+          jp: '5つ 買いました。',
+          romaji: 'Itsutsu kaimashita.',
+          meaning: {
+            en: 'I bought five. (answer to "How many apples did you buy?")',
+            vi: 'Tôi đã mua 5 quả. (trả lời câu "Bạn đã mua mấy quả táo?")'
+          },
+          ruby: [{ base: '買', reading: 'か' }]
+        }
+      ],
       patternRuby: [{ base: '何', reading: 'なん' }],
       highlights: ['いくつ', '何', 'か'],
       title: { en: 'Asking how many', vi: 'Hỏi số lượng' },
@@ -835,19 +900,51 @@ export const n5Lesson11: Lesson = {
     },
     {
       pattern: 'どのくらい / 〜ぐらい / かかります',
-      flashcardSentence: {
-        jp: '家から 駅まで 10分ぐらい かかります。',
-        romaji: 'Ie kara eki made juppun gurai kakarimasu.',
-        meaning: {
-          en: 'It takes about 10 minutes from my house to the station.',
-          vi: 'Từ nhà tôi đến nhà ga mất khoảng 10 phút.'
+      flashcardSentences: [
+        {
+          jp: '家から 駅まで 10分ぐらい かかります。',
+          romaji: 'Ie kara eki made juppun gurai kakarimasu.',
+          meaning: {
+            en: 'It takes about 10 minutes from my house to the station.',
+            vi: 'Từ nhà tôi đến nhà ga mất khoảng 10 phút.'
+          },
+          ruby: [
+            { base: '家', reading: 'いえ' },
+            { base: '駅', reading: 'えき' },
+            { base: '分', reading: 'ぷん' }
+          ]
         },
-        ruby: [
-          { base: '家', reading: 'いえ' },
-          { base: '駅', reading: 'えき' },
-          { base: '分', reading: 'ぷん' }
-        ]
-      },
+        {
+          jp: '東京から 大阪まで 新幹線で どのくらい かかりますか。',
+          romaji: 'Tōkyō kara Ōsaka made shinkansen de dono kurai kakarimasu ka.',
+          meaning: {
+            en: 'How long does it take from Tokyo to Osaka by Shinkansen?',
+            vi: 'Từ Tokyo đến Osaka đi bằng tàu Shinkansen mất bao lâu?'
+          },
+          ruby: [
+            { base: '東', reading: 'とう' },
+            { base: '京', reading: 'きょう' },
+            { base: '大', reading: 'おお' },
+            { base: '阪', reading: 'さか' },
+            { base: '新', reading: 'しん' },
+            { base: '幹', reading: 'かん' },
+            { base: '線', reading: 'せん' }
+          ]
+        },
+        {
+          jp: '2時間半ぐらい かかります。',
+          romaji: 'Ni-jikan han gurai kakarimasu.',
+          meaning: {
+            en: 'It takes about two and a half hours. (answer to "How long does it take from Tokyo to Osaka by Shinkansen?")',
+            vi: 'Mất khoảng 2 tiếng rưỡi. (trả lời câu "Từ Tokyo đến Osaka đi bằng tàu Shinkansen mất bao lâu?")'
+          },
+          ruby: [
+            { base: '時', reading: 'じ' },
+            { base: '間', reading: 'かん' },
+            { base: '半', reading: 'はん' }
+          ]
+        }
+      ],
       highlights: ['どのくらい', 'ぐらい', 'かかります'],
       title: { en: 'Duration and cost (どのくらい)', vi: 'Thời gian và chi phí (どのくらい)' },
       explanation: {
@@ -920,17 +1017,19 @@ export const n5Lesson11: Lesson = {
     },
     {
       pattern: 'Period に Number 回',
-      flashcardSentence: {
-        jp: '1週間に 3回 泳ぎます。',
-        romaji: 'Isshūkan ni sankai oyogimasu.',
-        meaning: { en: 'I swim three times a week.', vi: 'Một tuần tôi đi bơi 3 lần.' },
-        ruby: [
-          { base: '週', reading: 'しゅう' },
-          { base: '間', reading: 'かん' },
-          { base: '回', reading: 'かい' },
-          { base: '泳', reading: 'およ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '1週間に 3回 泳ぎます。',
+          romaji: 'Isshūkan ni sankai oyogimasu.',
+          meaning: { en: 'I swim three times a week.', vi: 'Một tuần tôi đi bơi 3 lần.' },
+          ruby: [
+            { base: '週', reading: 'しゅう' },
+            { base: '間', reading: 'かん' },
+            { base: '回', reading: 'かい' },
+            { base: '泳', reading: 'およ' }
+          ]
+        }
+      ],
       patternRuby: [{ base: '回', reading: 'かい' }],
       highlights: ['に', '回'],
       title: { en: 'Frequency (に ... 回)', vi: 'Tần suất (に ... 回)' },
@@ -970,20 +1069,22 @@ export const n5Lesson11: Lesson = {
     },
     {
       pattern: 'N / Quantity だけ',
-      flashcardSentence: {
-        jp: '休みは 日曜日だけです。',
-        romaji: 'Yasumi wa nichiyōbi dake desu.',
-        meaning: {
-          en: 'My only day off is Sunday. (affirmative sentence)',
-          vi: 'Tôi chỉ được nghỉ ngày Chủ nhật. (câu khẳng định)'
-        },
-        ruby: [
-          { base: '休', reading: 'やす' },
-          { base: '日', reading: 'にち' },
-          { base: '曜', reading: 'よう' },
-          { base: '日', reading: 'び' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '休みは 日曜日だけです。',
+          romaji: 'Yasumi wa nichiyōbi dake desu.',
+          meaning: {
+            en: 'My only day off is Sunday. (affirmative sentence)',
+            vi: 'Tôi chỉ được nghỉ ngày Chủ nhật. (câu khẳng định)'
+          },
+          ruby: [
+            { base: '休', reading: 'やす' },
+            { base: '日', reading: 'にち' },
+            { base: '曜', reading: 'よう' },
+            { base: '日', reading: 'び' }
+          ]
+        }
+      ],
       highlights: ['だけ'],
       title: { en: 'Only (だけ)', vi: 'Chỉ (だけ)' },
       explanation: {

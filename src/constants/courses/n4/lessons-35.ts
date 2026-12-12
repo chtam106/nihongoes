@@ -536,18 +536,46 @@ export const n4Lesson35: Lesson = {
   grammar: [
     {
       pattern: 'V-ば',
-      flashcardSentence: {
-        jp: '安ければ、買います。',
-        romaji: 'Yasukereba, kaimasu.',
-        meaning: {
-          en: "If it's cheap, I'll buy it. (state a condition)",
-          vi: 'Nếu rẻ thì tôi sẽ mua. (nêu điều kiện)'
+      flashcardSentences: [
+        {
+          jp: '安ければ、買います。',
+          romaji: 'Yasukereba, kaimasu.',
+          meaning: {
+            en: "If it's cheap, I'll buy it. (state a condition)",
+            vi: 'Nếu rẻ thì tôi sẽ mua. (nêu điều kiện)'
+          },
+          ruby: [
+            { base: '安', reading: 'やす' },
+            { base: '買', reading: 'か' }
+          ]
         },
-        ruby: [
-          { base: '安', reading: 'やす' },
-          { base: '買', reading: 'か' }
-        ]
-      },
+        {
+          jp: 'ボタンを 押せば、窓が 開きます。',
+          romaji: 'Botan o oseba, mado ga akimasu.',
+          meaning: {
+            en: 'If you press the button, the window opens. (stating a condition)',
+            vi: 'Bấm nút thì cửa sổ sẽ mở. (nêu điều kiện)'
+          },
+          ruby: [
+            { base: '押', reading: 'お' },
+            { base: '窓', reading: 'まど' },
+            { base: '開', reading: 'あ' }
+          ]
+        },
+        {
+          jp: '急がなければ、間に合いません。',
+          romaji: 'Isoganakereba, ma ni aimasen.',
+          meaning: {
+            en: "If you don't hurry, you won't make it. (stating a condition)",
+            vi: 'Không nhanh lên thì sẽ không kịp. (nêu điều kiện)'
+          },
+          ruby: [
+            { base: '急', reading: 'いそ' },
+            { base: '間', reading: 'ま' },
+            { base: '合', reading: 'あ' }
+          ]
+        }
+      ],
       highlights: ['ば'],
       title: { en: 'Conditional form (V-ば)', vi: 'Thể điều kiện (V-ば)' },
       explanation: {
@@ -614,20 +642,22 @@ export const n4Lesson35: Lesson = {
     },
     {
       pattern: 'N なら',
-      flashcardSentence: {
-        jp: '温泉なら、箱根が いいですよ。',
-        romaji: 'Onsen nara, Hakone ga ii desu yo.',
-        meaning: {
-          en: 'If you want hot springs, Hakone is good.',
-          vi: 'Nếu muốn đi suối nước nóng thì Hakone hay lắm đấy.'
-        },
-        ruby: [
-          { base: '温', reading: 'おん' },
-          { base: '泉', reading: 'せん' },
-          { base: '箱', reading: 'はこ' },
-          { base: '根', reading: 'ね' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '温泉なら、箱根が いいですよ。',
+          romaji: 'Onsen nara, Hakone ga ii desu yo.',
+          meaning: {
+            en: 'If you want hot springs, Hakone is good.',
+            vi: 'Nếu muốn đi suối nước nóng thì Hakone hay lắm đấy.'
+          },
+          ruby: [
+            { base: '温', reading: 'おん' },
+            { base: '泉', reading: 'せん' },
+            { base: '箱', reading: 'はこ' },
+            { base: '根', reading: 'ね' }
+          ]
+        }
+      ],
       highlights: ['なら'],
       title: { en: 'If it is N (N なら)', vi: 'Nếu là N thì (N なら)' },
       explanation: {
@@ -692,19 +722,57 @@ export const n4Lesson35: Lesson = {
     },
     {
       pattern: '疑問詞 + V-ば いいですか',
-      flashcardSentence: {
-        jp: '何時に 来れば いいですか。',
-        romaji: 'Nanji ni kureba ii desu ka.',
-        meaning: {
-          en: 'What time should I come? (asking for instructions, a little more formal)',
-          vi: 'Tôi nên đến lúc mấy giờ? (xin chỉ dẫn, hơi trang trọng hơn)'
+      answers: {
+        explanation: {
+          en: 'Answer with the same V-ば いいです form.',
+          vi: 'Trả lời bằng chính dạng V-ば いいです.'
         },
-        ruby: [
-          { base: '何', reading: 'なん' },
-          { base: '時', reading: 'じ' },
-          { base: '来', reading: 'く' }
+        examples: [
+          {
+            jp: 'この ボタンを 押せば いいですよ。',
+            romaji: 'Kono botan o oseba ii desu yo.',
+            meaning: { en: 'Just press this button.', vi: 'Bạn bấm nút này là được.' },
+            ruby: [{ base: '押', reading: 'お' }]
+          },
+          {
+            jp: '受付に 出せば いいです。',
+            romaji: 'Uketsuke ni daseba ii desu.',
+            meaning: { en: 'Hand it in at reception.', vi: 'Bạn nộp ở quầy lễ tân là được.' },
+            ruby: [
+              { base: '受', reading: 'うけ' },
+              { base: '付', reading: 'つけ' },
+              { base: '出', reading: 'だ' }
+            ]
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: '何時に 来れば いいですか。',
+          romaji: 'Nanji ni kureba ii desu ka.',
+          meaning: {
+            en: 'What time should I come? (asking for instructions, a little more formal)',
+            vi: 'Tôi nên đến lúc mấy giờ? (xin chỉ dẫn, hơi trang trọng hơn)'
+          },
+          ruby: [
+            { base: '何', reading: 'なん' },
+            { base: '時', reading: 'じ' },
+            { base: '来', reading: 'く' }
+          ]
+        },
+        {
+          jp: '10時に 来れば いいですよ。',
+          romaji: 'Jū-ji ni kureba ii desu yo.',
+          meaning: {
+            en: 'Come at ten and you\'ll be fine. (answer to "What time should I come?")',
+            vi: 'Bạn đến lúc 10 giờ là được. (trả lời câu "Tôi nên đến lúc mấy giờ?")'
+          },
+          ruby: [
+            { base: '時', reading: 'じ' },
+            { base: '来', reading: 'く' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '疑', reading: 'ぎ' },
         { base: '問', reading: 'もん' },
@@ -750,20 +818,22 @@ export const n4Lesson35: Lesson = {
     },
     {
       pattern: '～ば ～ほど',
-      flashcardSentence: {
-        jp: '練習すれば するほど 上手に なります。',
-        romaji: 'Renshū sureba suru hodo jōzu ni narimasu.',
-        meaning: {
-          en: 'The more you practice, the better you get.',
-          vi: 'Càng luyện tập càng giỏi.'
-        },
-        ruby: [
-          { base: '練', reading: 'れん' },
-          { base: '習', reading: 'しゅう' },
-          { base: '上', reading: 'じょう' },
-          { base: '手', reading: 'ず' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '練習すれば するほど 上手に なります。',
+          romaji: 'Renshū sureba suru hodo jōzu ni narimasu.',
+          meaning: {
+            en: 'The more you practice, the better you get.',
+            vi: 'Càng luyện tập càng giỏi.'
+          },
+          ruby: [
+            { base: '練', reading: 'れん' },
+            { base: '習', reading: 'しゅう' },
+            { base: '上', reading: 'じょう' },
+            { base: '手', reading: 'ず' }
+          ]
+        }
+      ],
       highlights: ['ば', 'ほど'],
       title: { en: 'The more..., the more... (～ば ～ほど)', vi: 'Càng... càng... (～ば ～ほど)' },
       explanation: {

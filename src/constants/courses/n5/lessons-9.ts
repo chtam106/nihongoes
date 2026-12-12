@@ -686,17 +686,50 @@ export const n5Lesson9: Lesson = {
   grammar: [
     {
       pattern: 'N が あります / わかります / 好きです / 嫌いです / 上手です / 下手です',
-      flashcardSentence: {
-        jp: 'マリアさんは 料理が 上手です。',
-        romaji: 'Maria-san wa ryōri ga jōzu desu.',
-        meaning: { en: 'Maria is good at cooking.', vi: 'Chị Maria nấu ăn giỏi.' },
-        ruby: [
-          { base: '料', reading: 'りょう' },
-          { base: '理', reading: 'り' },
-          { base: '上', reading: 'じょう' },
-          { base: '手', reading: 'ず' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'マリアさんは 料理が 上手です。',
+          romaji: 'Maria-san wa ryōri ga jōzu desu.',
+          meaning: { en: 'Maria is good at cooking.', vi: 'Chị Maria nấu ăn giỏi.' },
+          ruby: [
+            { base: '料', reading: 'りょう' },
+            { base: '理', reading: 'り' },
+            { base: '上', reading: 'じょう' },
+            { base: '手', reading: 'ず' }
+          ]
+        },
+        {
+          jp: '私は 果物が 好きです。',
+          romaji: 'Watashi wa kudamono ga suki desu.',
+          meaning: { en: 'I like fruit.', vi: 'Tôi thích hoa quả.' },
+          ruby: [
+            { base: '私', reading: 'わたし' },
+            { base: '果', reading: 'くだ' },
+            { base: '物', reading: 'もの' },
+            { base: '好', reading: 'す' }
+          ]
+        },
+        {
+          jp: '私は 歌が 下手です。',
+          romaji: 'Watashi wa uta ga heta desu.',
+          meaning: { en: "I'm bad at singing.", vi: 'Tôi hát dở.' },
+          ruby: [
+            { base: '私', reading: 'わたし' },
+            { base: '歌', reading: 'うた' },
+            { base: '下', reading: 'へ' },
+            { base: '手', reading: 'た' }
+          ]
+        },
+        {
+          jp: '私は 車が あります。',
+          romaji: 'Watashi wa kuruma ga arimasu.',
+          meaning: { en: 'I have a car.', vi: 'Tôi có ô tô.' },
+          ruby: [
+            { base: '私', reading: 'わたし' },
+            { base: '車', reading: 'くるま' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '好', reading: 'す' },
         { base: '嫌', reading: 'きら' },
@@ -778,16 +811,27 @@ export const n5Lesson9: Lesson = {
     },
     {
       pattern: 'どんな N が 好きですか',
-      flashcardSentence: {
-        jp: 'どんな 音楽が 好きですか。',
-        romaji: 'Donna ongaku ga suki desu ka.',
-        meaning: { en: 'What kind of music do you like?', vi: 'Bạn thích loại nhạc nào?' },
-        ruby: [
-          { base: '音', reading: 'おん' },
-          { base: '楽', reading: 'がく' },
-          { base: '好', reading: 'す' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'どんな 音楽が 好きですか。',
+          romaji: 'Donna ongaku ga suki desu ka.',
+          meaning: { en: 'What kind of music do you like?', vi: 'Bạn thích loại nhạc nào?' },
+          ruby: [
+            { base: '音', reading: 'おん' },
+            { base: '楽', reading: 'がく' },
+            { base: '好', reading: 'す' }
+          ]
+        },
+        {
+          jp: 'ジャズが 好きです。',
+          romaji: 'Jazu ga suki desu.',
+          meaning: {
+            en: 'I like jazz. (answer to "What kind of music do you like?")',
+            vi: 'Tôi thích nhạc jazz. (trả lời câu "Bạn thích loại nhạc nào?")'
+          },
+          ruby: [{ base: '好', reading: 'す' }]
+        }
+      ],
       patternRuby: [{ base: '好', reading: 'す' }],
       highlights: ['どんな', 'が', '好き', 'です', 'か'],
       title: { en: 'What kind of ~ do you like?', vi: 'Thích loại ~ nào?' },
@@ -813,17 +857,70 @@ export const n5Lesson9: Lesson = {
     },
     {
       pattern: 'よく / だいたい / たくさん / 少し / あまり / 全然',
-      flashcardSentence: {
-        jp: '日本語が 少し わかります。',
-        romaji: 'Nihongo ga sukoshi wakarimasu.',
-        meaning: { en: 'I understand a little Japanese.', vi: 'Tôi hiểu một chút tiếng Nhật.' },
-        ruby: [
-          { base: '日', reading: 'に' },
-          { base: '本', reading: 'ほん' },
-          { base: '語', reading: 'ご' },
-          { base: '少', reading: 'すこ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '日本語が 少し わかります。',
+          romaji: 'Nihongo ga sukoshi wakarimasu.',
+          meaning: { en: 'I understand a little Japanese.', vi: 'Tôi hiểu một chút tiếng Nhật.' },
+          ruby: [
+            { base: '日', reading: 'に' },
+            { base: '本', reading: 'ほん' },
+            { base: '語', reading: 'ご' },
+            { base: '少', reading: 'すこ' }
+          ]
+        },
+        {
+          jp: '英語が よく わかります。',
+          romaji: 'Eigo ga yoku wakarimasu.',
+          meaning: { en: 'I understand English well.', vi: 'Tôi hiểu tiếng Anh rất tốt.' },
+          ruby: [
+            { base: '英', reading: 'えい' },
+            { base: '語', reading: 'ご' }
+          ]
+        },
+        {
+          jp: '日本語が だいたい わかります。',
+          romaji: 'Nihongo ga daitai wakarimasu.',
+          meaning: {
+            en: 'I understand Japanese more or less.',
+            vi: 'Tôi hiểu được đại khái tiếng Nhật.'
+          },
+          ruby: [
+            { base: '日', reading: 'に' },
+            { base: '本', reading: 'ほん' },
+            { base: '語', reading: 'ご' }
+          ]
+        },
+        {
+          jp: 'お金が たくさん あります。',
+          romaji: 'Okane ga takusan arimasu.',
+          meaning: { en: 'I have a lot of money.', vi: 'Tôi có rất nhiều tiền.' },
+          ruby: [{ base: '金', reading: 'かね' }]
+        },
+        {
+          jp: '時間が あまり ありません。',
+          romaji: 'Jikan ga amari arimasen.',
+          meaning: { en: "I don't have much time.", vi: 'Tôi không có nhiều thời gian lắm.' },
+          ruby: [
+            { base: '時', reading: 'じ' },
+            { base: '間', reading: 'かん' }
+          ]
+        },
+        {
+          jp: '漢字が 全然 わかりません。',
+          romaji: 'Kanji ga zenzen wakarimasen.',
+          meaning: {
+            en: "I don't understand kanji at all.",
+            vi: 'Tôi hoàn toàn không hiểu chữ kanji.'
+          },
+          ruby: [
+            { base: '漢', reading: 'かん' },
+            { base: '字', reading: 'じ' },
+            { base: '全', reading: 'ぜん' },
+            { base: '然', reading: 'ぜん' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '少', reading: 'すこ' },
         { base: '全', reading: 'ぜん' },
@@ -893,20 +990,22 @@ export const n5Lesson9: Lesson = {
     },
     {
       pattern: '～から、～',
-      flashcardSentence: {
-        jp: '用事が ありますから、早く 帰ります。',
-        romaji: 'Yōji ga arimasu kara, hayaku kaerimasu.',
-        meaning: {
-          en: "I have something to do, so I'll go home early. (direct, personal reason)",
-          vi: 'Tôi có việc nên sẽ về sớm. (nêu lý do trực tiếp, chủ quan)'
-        },
-        ruby: [
-          { base: '用', reading: 'よう' },
-          { base: '事', reading: 'じ' },
-          { base: '早', reading: 'はや' },
-          { base: '帰', reading: 'かえ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '用事が ありますから、早く 帰ります。',
+          romaji: 'Yōji ga arimasu kara, hayaku kaerimasu.',
+          meaning: {
+            en: "I have something to do, so I'll go home early. (direct, personal reason)",
+            vi: 'Tôi có việc nên sẽ về sớm. (nêu lý do trực tiếp, chủ quan)'
+          },
+          ruby: [
+            { base: '用', reading: 'よう' },
+            { base: '事', reading: 'じ' },
+            { base: '早', reading: 'はや' },
+            { base: '帰', reading: 'かえ' }
+          ]
+        }
+      ],
       highlights: ['から'],
       title: { en: 'Reason with から (mid-sentence)', vi: 'Lý do với から (giữa câu)' },
       explanation: {
@@ -963,15 +1062,29 @@ export const n5Lesson9: Lesson = {
     },
     {
       pattern: 'どうして',
-      flashcardSentence: {
-        jp: 'どうして きのう 来ませんでしたか。',
-        romaji: 'Dōshite kinō kimasen deshita ka.',
-        meaning: {
-          en: "Why didn't you come yesterday? (the most common way to ask why)",
-          vi: 'Sao hôm qua bạn không đến? (cách hỏi lý do thông dụng nhất)'
+      flashcardSentences: [
+        {
+          jp: 'どうして きのう 来ませんでしたか。',
+          romaji: 'Dōshite kinō kimasen deshita ka.',
+          meaning: {
+            en: "Why didn't you come yesterday? (the most common way to ask why)",
+            vi: 'Sao hôm qua bạn không đến? (cách hỏi lý do thông dụng nhất)'
+          },
+          ruby: [{ base: '来', reading: 'き' }]
         },
-        ruby: [{ base: '来', reading: 'き' }]
-      },
+        {
+          jp: '用事が ありましたから。',
+          romaji: 'Yōji ga arimashita kara.',
+          meaning: {
+            en: 'Because I had something to do. (answer to "Why didn\'t you come yesterday?")',
+            vi: 'Vì tôi có việc bận. (trả lời câu "Sao hôm qua bạn không đến?")'
+          },
+          ruby: [
+            { base: '用', reading: 'よう' },
+            { base: '事', reading: 'じ' }
+          ]
+        }
+      ],
       highlights: ['どうして', 'から'],
       title: { en: 'Asking why (どうして)', vi: 'Hỏi tại sao (どうして)' },
       explanation: {

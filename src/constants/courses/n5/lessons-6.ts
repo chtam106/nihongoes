@@ -628,16 +628,18 @@ export const n5Lesson6: Lesson = {
   grammar: [
     {
       pattern: 'N を V',
-      flashcardSentence: {
-        jp: '毎朝 パンを 食べます。',
-        romaji: 'Maiasa pan o tabemasu.',
-        meaning: { en: 'I eat bread every morning.', vi: 'Sáng nào tôi cũng ăn bánh mì.' },
-        ruby: [
-          { base: '毎', reading: 'まい' },
-          { base: '朝', reading: 'あさ' },
-          { base: '食', reading: 'た' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '毎朝 パンを 食べます。',
+          romaji: 'Maiasa pan o tabemasu.',
+          meaning: { en: 'I eat bread every morning.', vi: 'Sáng nào tôi cũng ăn bánh mì.' },
+          ruby: [
+            { base: '毎', reading: 'まい' },
+            { base: '朝', reading: 'あさ' },
+            { base: '食', reading: 'た' }
+          ]
+        }
+      ],
       highlights: ['を'],
       title: { en: 'Object with を', vi: 'Tân ngữ với を' },
       explanation: {
@@ -690,15 +692,17 @@ export const n5Lesson6: Lesson = {
     },
     {
       pattern: 'N を します',
-      flashcardSentence: {
-        jp: '週末 テニスを します。',
-        romaji: 'Shūmatsu tenisu o shimasu.',
-        meaning: { en: 'I play tennis on weekends.', vi: 'Cuối tuần tôi chơi quần vợt.' },
-        ruby: [
-          { base: '週', reading: 'しゅう' },
-          { base: '末', reading: 'まつ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '週末 テニスを します。',
+          romaji: 'Shūmatsu tenisu o shimasu.',
+          meaning: { en: 'I play tennis on weekends.', vi: 'Cuối tuần tôi chơi quần vợt.' },
+          ruby: [
+            { base: '週', reading: 'しゅう' },
+            { base: '末', reading: 'まつ' }
+          ]
+        }
+      ],
       highlights: ['を', 'します'],
       title: { en: 'Doing an activity (します)', vi: 'Làm một hoạt động (します)' },
       explanation: {
@@ -741,16 +745,35 @@ export const n5Lesson6: Lesson = {
     },
     {
       pattern: '何 を しますか',
-      flashcardSentence: {
-        jp: '週末 何を しますか。',
-        romaji: 'Shūmatsu nani o shimasu ka.',
-        meaning: { en: 'What will you do on the weekend?', vi: 'Cuối tuần bạn làm gì?' },
-        ruby: [
-          { base: '週', reading: 'しゅう' },
-          { base: '末', reading: 'まつ' },
-          { base: '何', reading: 'なに' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '週末 何を しますか。',
+          romaji: 'Shūmatsu nani o shimasu ka.',
+          meaning: { en: 'What will you do on the weekend?', vi: 'Cuối tuần bạn làm gì?' },
+          ruby: [
+            { base: '週', reading: 'しゅう' },
+            { base: '末', reading: 'まつ' },
+            { base: '何', reading: 'なに' }
+          ]
+        },
+        {
+          jp: 'サッカーを します。',
+          romaji: 'Sakkā o shimasu.',
+          meaning: {
+            en: 'I play soccer. (answer to "What do you do on weekends?")',
+            vi: 'Tôi chơi bóng đá. (trả lời câu "Cuối tuần bạn làm gì?")'
+          }
+        },
+        {
+          jp: '何も しません。',
+          romaji: 'Nani mo shimasen.',
+          meaning: {
+            en: 'I don\'t do anything. (answer to "What do you do on weekends?")',
+            vi: 'Tôi không làm gì cả. (trả lời câu "Cuối tuần bạn làm gì?")'
+          },
+          ruby: [{ base: '何', reading: 'なに' }]
+        }
+      ],
       patternRuby: [{ base: '何', reading: 'なに' }],
       highlights: ['何', 'を', ['します', 'しました'], 'か'],
       title: { en: 'Asking what someone does', vi: 'Hỏi ai đó làm gì' },
@@ -810,15 +833,62 @@ export const n5Lesson6: Lesson = {
     },
     {
       pattern: 'なん / なに',
-      flashcardSentence: {
-        jp: '何を 飲みますか。',
-        romaji: 'Nani o nomimasu ka.',
-        meaning: { en: 'What will you drink?', vi: 'Bạn uống gì?' },
-        ruby: [
-          { base: '何', reading: 'なに' },
-          { base: '飲', reading: 'の' }
+      answers: {
+        explanation: {
+          en: 'Answer with the thing itself, keeping the verb of the question.',
+          vi: 'Trả lời bằng chính sự vật được hỏi, giữ nguyên động từ của câu hỏi.'
+        },
+        examples: [
+          {
+            jp: 'それは 辞書です。',
+            romaji: 'Sore wa jisho desu.',
+            meaning: { en: 'That is a dictionary.', vi: 'Đó là cuốn từ điển.' },
+            ruby: [
+              { base: '辞', reading: 'じ' },
+              { base: '書', reading: 'しょ' }
+            ]
+          },
+          {
+            jp: '料理の 本です。',
+            romaji: 'Ryōri no hon desu.',
+            meaning: { en: 'It is a cookbook.', vi: 'Là sách nấu ăn.' },
+            ruby: [
+              { base: '料', reading: 'りょう' },
+              { base: '理', reading: 'り' },
+              { base: '本', reading: 'ほん' }
+            ]
+          },
+          {
+            jp: 'パンと 卵を 食べます。',
+            romaji: 'Pan to tamago o tabemasu.',
+            meaning: { en: 'I eat bread and eggs.', vi: 'Tôi ăn bánh mì và trứng.' },
+            ruby: [
+              { base: '卵', reading: 'たまご' },
+              { base: '食', reading: 'た' }
+            ]
+          }
         ]
       },
+      flashcardSentences: [
+        {
+          jp: '何を 飲みますか。',
+          romaji: 'Nani o nomimasu ka.',
+          meaning: { en: 'What will you drink?', vi: 'Bạn uống gì?' },
+          ruby: [
+            { base: '何', reading: 'なに' },
+            { base: '飲', reading: 'の' }
+          ]
+        },
+        {
+          jp: 'コーヒーを 飲みます。',
+          romaji: 'Kōhī o nomimasu.',
+          meaning: {
+            en: 'I\'ll have coffee. (answer to "What will you drink?")',
+            vi: 'Tôi uống cà phê. (trả lời câu "Bạn uống gì?")'
+          },
+          ruby: [{ base: '飲', reading: 'の' }]
+        }
+      ],
       highlights: ['何', 'です', 'か', 'の', 'で', 'を'],
       title: { en: 'When to read なん and なに', vi: 'Khi nào đọc なん, khi nào なに' },
       explanation: {
@@ -874,18 +944,32 @@ export const n5Lesson6: Lesson = {
     },
     {
       pattern: 'N で V',
-      flashcardSentence: {
-        jp: 'デパートで 靴を 買います。',
-        romaji: 'Depāto de kutsu o kaimasu.',
-        meaning: {
-          en: 'I buy shoes at the department store.',
-          vi: 'Tôi mua giày ở cửa hàng bách hóa.'
+      flashcardSentences: [
+        {
+          jp: 'デパートで 靴を 買います。',
+          romaji: 'Depāto de kutsu o kaimasu.',
+          meaning: {
+            en: 'I buy shoes at the department store.',
+            vi: 'Tôi mua giày ở cửa hàng bách hóa.'
+          },
+          ruby: [
+            { base: '靴', reading: 'くつ' },
+            { base: '買', reading: 'か' }
+          ]
         },
-        ruby: [
-          { base: '靴', reading: 'くつ' },
-          { base: '買', reading: 'か' }
-        ]
-      },
+        {
+          jp: '駅で 買いました。',
+          romaji: 'Eki de kaimashita.',
+          meaning: {
+            en: 'I bought it at the station. (answer to "Where did you buy this?")',
+            vi: 'Tôi mua ở nhà ga. (trả lời câu "Bạn mua cái này ở đâu?")'
+          },
+          ruby: [
+            { base: '駅', reading: 'えき' },
+            { base: '買', reading: 'か' }
+          ]
+        }
+      ],
       highlights: ['で'],
       title: { en: 'Place of the action (で)', vi: 'Nơi diễn ra hành động (で)' },
       explanation: {
@@ -969,18 +1053,36 @@ export const n5Lesson6: Lesson = {
     },
     {
       pattern: 'V ませんか',
-      flashcardSentence: {
-        jp: 'いっしょに 昼ごはんを 食べませんか。',
-        romaji: 'Issho ni hirugohan o tabemasen ka.',
-        meaning: {
-          en: 'Would you like to have lunch together?',
-          vi: 'Bạn có muốn cùng ăn trưa không?'
+      flashcardSentences: [
+        {
+          jp: 'いっしょに 昼ごはんを 食べませんか。',
+          romaji: 'Issho ni hirugohan o tabemasen ka.',
+          meaning: {
+            en: 'Would you like to have lunch together?',
+            vi: 'Bạn có muốn cùng ăn trưa không?'
+          },
+          ruby: [
+            { base: '昼', reading: 'ひる' },
+            { base: '食', reading: 'た' }
+          ]
         },
-        ruby: [
-          { base: '昼', reading: 'ひる' },
-          { base: '食', reading: 'た' }
-        ]
-      },
+        {
+          jp: 'ええ、いいですね。',
+          romaji: 'Ee, ii desu ne.',
+          meaning: {
+            en: 'Sure, sounds good. (answer to "Would you like to have lunch together?")',
+            vi: 'Ừ, hay đấy. (trả lời câu "Bạn có muốn cùng ăn trưa không?")'
+          }
+        },
+        {
+          jp: 'すみません、きょうは ちょっと……。',
+          romaji: 'Sumimasen, kyō wa chotto...',
+          meaning: {
+            en: 'Sorry, today is a bit... (answer to "Would you like to have lunch together?")',
+            vi: 'Xin lỗi, hôm nay thì hơi khó... (trả lời câu "Bạn có muốn cùng ăn trưa không?")'
+          }
+        }
+      ],
       highlights: ['ません', 'か'],
       title: { en: 'Inviting with ませんか', vi: 'Mời bằng ませんか' },
       explanation: {
@@ -1058,15 +1160,17 @@ export const n5Lesson6: Lesson = {
     },
     {
       pattern: 'V ましょう',
-      flashcardSentence: {
-        jp: '駅で 会いましょう。',
-        romaji: 'Eki de aimashō.',
-        meaning: { en: "Let's meet at the station.", vi: 'Mình gặp nhau ở nhà ga nhé.' },
-        ruby: [
-          { base: '駅', reading: 'えき' },
-          { base: '会', reading: 'あ' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '駅で 会いましょう。',
+          romaji: 'Eki de aimashō.',
+          meaning: { en: "Let's meet at the station.", vi: 'Mình gặp nhau ở nhà ga nhé.' },
+          ruby: [
+            { base: '駅', reading: 'えき' },
+            { base: '会', reading: 'あ' }
+          ]
+        }
+      ],
       highlights: ['ましょう'],
       title: { en: 'Proposing with ましょう', vi: 'Đề xuất bằng ましょう' },
       explanation: {
@@ -1103,11 +1207,13 @@ export const n5Lesson6: Lesson = {
     },
     {
       pattern: 'N ですか',
-      flashcardSentence: {
-        jp: 'ハワイですか。いいですね。',
-        romaji: 'Hawai desu ka. Ii desu ne.',
-        meaning: { en: 'Hawaii? That sounds nice.', vi: 'Hawaii à? Hay quá nhỉ.' }
-      },
+      flashcardSentences: [
+        {
+          jp: 'ハワイですか。いいですね。',
+          romaji: 'Hawai desu ka. Ii desu ne.',
+          meaning: { en: 'Hawaii? That sounds nice.', vi: 'Hawaii à? Hay quá nhỉ.' }
+        }
+      ],
       highlights: ['です', 'か'],
       title: { en: 'Echoing news with か', vi: 'Nhắc lại thông tin mới với か' },
       explanation: {

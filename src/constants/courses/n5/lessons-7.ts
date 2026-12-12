@@ -516,12 +516,23 @@ export const n5Lesson7: Lesson = {
   grammar: [
     {
       pattern: 'N で V',
-      flashcardSentence: {
-        jp: 'ナイフで パンを 切ります。',
-        romaji: 'Naifu de pan o kirimasu.',
-        meaning: { en: 'I cut the bread with a knife.', vi: 'Tôi cắt bánh mì bằng dao.' },
-        ruby: [{ base: '切', reading: 'き' }]
-      },
+      flashcardSentences: [
+        {
+          jp: 'ナイフで パンを 切ります。',
+          romaji: 'Naifu de pan o kirimasu.',
+          meaning: { en: 'I cut the bread with a knife.', vi: 'Tôi cắt bánh mì bằng dao.' },
+          ruby: [{ base: '切', reading: 'き' }]
+        },
+        {
+          jp: 'スプーンで 食べます。',
+          romaji: 'Supūn de tabemasu.',
+          meaning: {
+            en: 'I eat it with a spoon. (answer to "What do you eat this with?")',
+            vi: 'Tôi ăn bằng thìa. (trả lời câu "Bạn ăn món này bằng gì?")'
+          },
+          ruby: [{ base: '食', reading: 'た' }]
+        }
+      ],
       highlights: ['で'],
       title: { en: 'Tool or method (で)', vi: 'Công cụ hoặc cách thức (で)' },
       explanation: {
@@ -599,16 +610,21 @@ export const n5Lesson7: Lesson = {
     },
     {
       pattern: 'N は 〜語 で 何 ですか',
-      flashcardSentence: {
-        jp: '「さようなら」は 英語で 何ですか。',
-        romaji: '"Sayōnara" wa Eigo de nan desu ka.',
-        meaning: { en: 'How do you say "sayonara" in English?', vi: '"Sayonara" tiếng Anh là gì?' },
-        ruby: [
-          { base: '英', reading: 'えい' },
-          { base: '語', reading: 'ご' },
-          { base: '何', reading: 'なん' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '「さようなら」は 英語で 何ですか。',
+          romaji: '"Sayōnara" wa Eigo de nan desu ka.',
+          meaning: {
+            en: 'How do you say "sayonara" in English?',
+            vi: '"Sayonara" tiếng Anh là gì?'
+          },
+          ruby: [
+            { base: '英', reading: 'えい' },
+            { base: '語', reading: 'ご' },
+            { base: '何', reading: 'なん' }
+          ]
+        }
+      ],
       patternRuby: [
         { base: '語', reading: 'ご' },
         { base: '何', reading: 'なん' }
@@ -665,16 +681,18 @@ export const n5Lesson7: Lesson = {
     },
     {
       pattern: 'N1 に N2 を あげます',
-      flashcardSentence: {
-        jp: '私は 母に 花を あげました。',
-        romaji: 'Watashi wa haha ni hana o agemashita.',
-        meaning: { en: 'I gave my mother flowers.', vi: 'Tôi đã tặng hoa cho mẹ.' },
-        ruby: [
-          { base: '私', reading: 'わたし' },
-          { base: '母', reading: 'はは' },
-          { base: '花', reading: 'はな' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '私は 母に 花を あげました。',
+          romaji: 'Watashi wa haha ni hana o agemashita.',
+          meaning: { en: 'I gave my mother flowers.', vi: 'Tôi đã tặng hoa cho mẹ.' },
+          ruby: [
+            { base: '私', reading: 'わたし' },
+            { base: '母', reading: 'はは' },
+            { base: '花', reading: 'はな' }
+          ]
+        }
+      ],
       highlights: ['に', 'を', ['あげます', 'あげました', '貸しました', '教えます']],
       title: { en: 'Giving to someone (に)', vi: 'Cho ai đó (に)' },
       explanation: {
@@ -722,20 +740,22 @@ export const n5Lesson7: Lesson = {
     },
     {
       pattern: 'N1 に / から N2 を もらいます',
-      flashcardSentence: {
-        jp: '私は 父に 時計を もらいました。',
-        romaji: 'Watashi wa chichi ni tokei o moraimashita.',
-        meaning: {
-          en: 'I got a watch from my father.',
-          vi: 'Tôi đã nhận được đồng hồ từ bố.'
-        },
-        ruby: [
-          { base: '私', reading: 'わたし' },
-          { base: '父', reading: 'ちち' },
-          { base: '時', reading: 'と' },
-          { base: '計', reading: 'けい' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: '私は 父に 時計を もらいました。',
+          romaji: 'Watashi wa chichi ni tokei o moraimashita.',
+          meaning: {
+            en: 'I got a watch from my father.',
+            vi: 'Tôi đã nhận được đồng hồ từ bố.'
+          },
+          ruby: [
+            { base: '私', reading: 'わたし' },
+            { base: '父', reading: 'ちち' },
+            { base: '時', reading: 'と' },
+            { base: '計', reading: 'けい' }
+          ]
+        }
+      ],
       highlights: ['に', 'から', 'を', ['もらいました', '借りました', '習います']],
       title: { en: 'Receiving from someone (に / から)', vi: 'Nhận từ ai đó (に / から)' },
       explanation: {
@@ -803,15 +823,47 @@ export const n5Lesson7: Lesson = {
     },
     {
       pattern: 'もう V ました',
-      flashcardSentence: {
-        jp: 'もう 昼ごはんを 食べました。',
-        romaji: 'Mō hirugohan o tabemashita.',
-        meaning: { en: "I've already had lunch.", vi: 'Tôi đã ăn trưa rồi.' },
-        ruby: [
-          { base: '昼', reading: 'ひる' },
-          { base: '食', reading: 'た' }
-        ]
-      },
+      flashcardSentences: [
+        {
+          jp: 'もう 昼ごはんを 食べました。',
+          romaji: 'Mō hirugohan o tabemashita.',
+          meaning: { en: "I've already had lunch.", vi: 'Tôi đã ăn trưa rồi.' },
+          ruby: [
+            { base: '昼', reading: 'ひる' },
+            { base: '食', reading: 'た' }
+          ]
+        },
+        {
+          jp: 'もう 荷物を 送りましたか。',
+          romaji: 'Mō nimotsu o okurimashita ka.',
+          meaning: {
+            en: 'Have you sent the package yet?',
+            vi: 'Bạn đã gửi gói hàng chưa?'
+          },
+          ruby: [
+            { base: '荷', reading: 'に' },
+            { base: '物', reading: 'もつ' },
+            { base: '送', reading: 'おく' }
+          ]
+        },
+        {
+          jp: 'はい、もう 送りました。',
+          romaji: 'Hai, mō okurimashita.',
+          meaning: {
+            en: 'Yes, I already sent it. (answer to "Have you sent the package yet?")',
+            vi: 'Rồi, tôi gửi rồi. (trả lời câu "Bạn đã gửi gói hàng chưa?")'
+          },
+          ruby: [{ base: '送', reading: 'おく' }]
+        },
+        {
+          jp: 'いいえ、まだです。',
+          romaji: 'Iie, mada desu.',
+          meaning: {
+            en: 'No, not yet. (answer to "Have you sent the package yet?")',
+            vi: 'Chưa, vẫn chưa. (trả lời câu "Bạn đã gửi gói hàng chưa?")'
+          }
+        }
+      ],
       highlights: ['もう', 'ました'],
       title: { en: 'Already done (もう)', vi: 'Đã làm rồi (もう)' },
       explanation: {
@@ -874,14 +926,42 @@ export const n5Lesson7: Lesson = {
     },
     {
       pattern: 'N [は] / N [を]',
-      flashcardSentence: {
-        jp: 'コーヒーは いかがですか。',
-        romaji: 'Kōhī wa ikaga desu ka.',
-        meaning: {
-          en: 'Would you like some coffee? (polite offer)',
-          vi: 'Bạn có muốn uống cà phê không? (mời một cách lịch sự)'
-        }
+      answers: {
+        explanation: {
+          en: 'Accept an offer with お願いします; decline politely with けっこうです.',
+          vi: 'Nhận lời mời bằng お願いします; từ chối lịch sự bằng けっこうです.'
+        },
+        explanationRuby: [{ base: '願', reading: 'ねが' }],
+        examples: [
+          {
+            jp: 'ええ、お願いします。',
+            romaji: 'Ee, onegai shimasu.',
+            meaning: { en: 'Yes, please.', vi: 'Vâng, cho tôi xin.' },
+            ruby: [{ base: '願', reading: 'ねが' }]
+          },
+          {
+            jp: 'いいえ、けっこうです。',
+            romaji: 'Iie, kekkō desu.',
+            meaning: { en: 'No, thank you.', vi: 'Không, cảm ơn.' }
+          },
+          {
+            jp: 'はい、書きます。',
+            romaji: 'Hai, kakimasu.',
+            meaning: { en: 'Yes, I do.', vi: 'Có, tôi có viết.' },
+            ruby: [{ base: '書', reading: 'か' }]
+          }
+        ]
       },
+      flashcardSentences: [
+        {
+          jp: 'コーヒーは いかがですか。',
+          romaji: 'Kōhī wa ikaga desu ka.',
+          meaning: {
+            en: 'Would you like some coffee? (polite offer)',
+            vi: 'Bạn có muốn uống cà phê không? (mời một cách lịch sự)'
+          }
+        }
+      ],
       highlights: ['は', 'を', 'です', 'か'],
       title: { en: 'Dropping particles in speech', vi: 'Lược trợ từ khi nói' },
       explanation: {
