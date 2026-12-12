@@ -50,6 +50,17 @@ export function hasOpenDialog() {
   });
 }
 
+/**
+ * True while a dialog is open, unless the target sits in one marked
+ * `data-selection-menu` (reading content, such as the grammar details modal),
+ * which keeps the selection menu like any page.
+ */
+function dialogBlocksMenu(target: EventTarget | null) {
+  const element = target instanceof Element ? target : null;
+
+  return hasOpenDialog() && !element?.closest('[data-selection-menu]');
+}
+
 function isTypingTarget(target: EventTarget | null) {
   return (
     target instanceof Element &&
@@ -220,7 +231,11 @@ export function SelectionSave() {
 
     const onContextMenu = (event: MouseEvent) => {
       // A flashcard already opened its own fuller menu (React listens on document too).
-      if (event.defaultPrevented || isTypingTarget(event.target) || hasOpenDialog()) {
+      if (
+        event.defaultPrevented ||
+        isTypingTarget(event.target) ||
+        dialogBlocksMenu(event.target)
+      ) {
         return;
       }
 

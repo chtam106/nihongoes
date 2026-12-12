@@ -186,7 +186,11 @@ function useSaveCardGesture(
 
   const onPointerDown = useCallback(
     (event: PointerEvent<HTMLElement>) => {
-      if (!context || event.pointerType === 'mouse') {
+      if (
+        !context ||
+        event.pointerType === 'mouse' ||
+        !event.currentTarget.contains(event.target as Node)
+      ) {
         return;
       }
 
@@ -233,13 +237,32 @@ function useSaveCardGesture(
   // A right-click shows the same menu as the card's ⋯ button, so the flashcard items are there too.
   const onContextMenu = useCallback(
     (event: MouseEvent<HTMLElement>) => {
-      if (!context || !menuOptions) {
+      const host = event.currentTarget;
+      const selection = window.getSelection();
+      // Only a right-click on the highlighted text itself, not elsewhere on the card.
+      const onSelection = Boolean(
+        selection?.rangeCount &&
+        selection.toString().trim() &&
+        selection.anchorNode &&
+        host.contains(selection.anchorNode) &&
+        [...selection.getRangeAt(0).getClientRects()].some(
+          (rect) =>
+            event.clientX >= rect.left &&
+            event.clientX <= rect.right &&
+            event.clientY >= rect.top &&
+            event.clientY <= rect.bottom
+        )
+      );
+
+      // A portal (the grammar details modal) bubbles here through the React tree, and text
+      // selected on the card (its Japanese face) wants the selection menu: leave both to the
+      // page's own right-click menu.
+      if (!context || !menuOptions || !host.contains(event.target as Node) || onSelection) {
         return;
       }
 
       event.preventDefault();
       event.stopPropagation();
-      const host = event.currentTarget;
       openStudyMenu({
         x: event.clientX,
         y: event.clientY,
