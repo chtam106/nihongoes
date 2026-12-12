@@ -113,6 +113,18 @@ export function useFlashcardReviews() {
     [setStore, store]
   );
 
+  // Cards added on their own for a given day (grammar cards following their point), no modal.
+  const addScheduled = useCallback(
+    (entries: readonly { id: string; due: number }[]) => {
+      setStore((previous) => {
+        const today = dayNumber();
+
+        return entries.reduce((next, { id, due }) => addToReview(next, id, today, due), previous);
+      });
+    },
+    [setStore]
+  );
+
   const restore = useCallback(
     (cardId: string, card: ReviewCard | undefined) => {
       setStore((previous) => restoreCard(previous, cardId, card));
@@ -143,6 +155,7 @@ export function useFlashcardReviews() {
     remove,
     add,
     addAll,
+    addScheduled,
     removeAll,
     restore
   };

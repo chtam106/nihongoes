@@ -760,9 +760,12 @@ describe('newGrammarSiblings', () => {
 
   it('adds the other cards of a point on the list, not those of other points', () => {
     const store = addToReview(EMPTY_REVIEW_STORE, 'grammar:12:1', TODAY);
-    const { add, known } = newGrammarSiblings(store, idsByPoint, new Set(), grammarPointKey);
+    const { add, known } = newGrammarSiblings(store, idsByPoint, new Set(), grammarPointKey, TODAY);
 
-    expect(add).toEqual(['grammar:12:1:1', 'grammar:12:1:2']);
+    expect(add).toEqual([
+      { id: 'grammar:12:1:1', due: TODAY },
+      { id: 'grammar:12:1:2', due: TODAY }
+    ]);
     expect(known).toEqual(['grammar:12:1', 'grammar:12:1:1', 'grammar:12:1:2']);
   });
 
@@ -770,15 +773,41 @@ describe('newGrammarSiblings', () => {
     const store = addToReview(EMPTY_REVIEW_STORE, 'grammar:12:1:1', TODAY);
     const known = new Set(['grammar:12:1', 'grammar:12:1:1', 'grammar:12:1:2']);
 
-    expect(newGrammarSiblings(store, idsByPoint, known, grammarPointKey).add).toEqual([]);
+    expect(newGrammarSiblings(store, idsByPoint, known, grammarPointKey, TODAY).add).toEqual([]);
   });
 
-  it('adds a card written later for a point on the list', () => {
-    const store = addAllToReview(EMPTY_REVIEW_STORE, ['grammar:12:2'], TODAY);
-    const known = new Set(['grammar:12:2']);
+  it('dates a new card with the point card due soonest, its day before a pool moved it', () => {
+    const store: ReviewStore = {
+      ...EMPTY_REVIEW_STORE,
+      cards: {
+        'grammar:12:2': { ...card({ due: TODAY + 20, interval: 8 }), planned: TODAY + 12 }
+      }
+    };
 
-    expect(newGrammarSiblings(store, idsByPoint, known, grammarPointKey).add).toEqual([
-      'grammar:12:2:1'
+    expect(
+      newGrammarSiblings(store, idsByPoint, new Set(['grammar:12:2']), grammarPointKey, TODAY).add
+    ).toEqual([{ id: 'grammar:12:2:1', due: TODAY + 12 }]);
+  });
+
+  it('never dates a new card before today', () => {
+    const store: ReviewStore = {
+      ...EMPTY_REVIEW_STORE,
+      cards: { 'grammar:12:2': card({ due: TODAY - 3, interval: 3 }) }
+    };
+
+    expect(newGrammarSiblings(store, idsByPoint, new Set(), grammarPointKey, TODAY).add).toEqual([
+      { id: 'grammar:12:2:1', due: TODAY }
     ]);
+  });
+});
+
+describe('addToReview on a later day', () => {
+  it('is new and not missed, also after a save and read', () => {
+    const store = addToReview(EMPTY_REVIEW_STORE, 'grammar:12:1:1', TODAY, TODAY + 5);
+    const saved = sanitizeReviewStore(JSON.parse(JSON.stringify(store)));
+
+    expect(saved.cards['grammar:12:1:1']).toMatchObject({ due: TODAY + 5, interval: 0, reps: 0 });
+    expect(dueCardIds(saved, TODAY)).toEqual([]);
+    expect(missedCardIdsDueOn(saved, TODAY + 5)).toEqual([]);
   });
 });
