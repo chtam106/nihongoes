@@ -16,6 +16,7 @@ import type {
   VocabItem
 } from '@/types/course.ts';
 import type { Locale } from '@/types/i18n.ts';
+import { grammarPointAnchor, lessonPath } from '@/constants/courses/levels.ts';
 
 export type FlashcardEntry = {
   id: string;
@@ -41,7 +42,25 @@ function lessonFlashcards(lesson: Lesson): FlashcardEntry[] {
 /** A grammar card's point: its pattern goes under the sentence and opens the point. */
 export type GrammarFlashcardData = {
   point: GrammarPoint;
+  /** Where the point is taught, for the modal's link back to it. */
+  level: CourseLevel;
+  lessonNumber: number;
+  /** The point on its lesson page: `/{level}/lesson-N#grammar-{position}`. */
+  path: string;
 };
+
+let lessonLevels: Map<number, CourseLevel> | null = null;
+
+/** The course of a lesson, by its number (unique across the JLPT courses). */
+function levelOfLesson(lessonNumber: number): CourseLevel {
+  if (!lessonLevels) {
+    lessonLevels = new Map(
+      getAllCourseLessons().map(({ level, lesson }) => [lesson.number, level])
+    );
+  }
+
+  return lessonLevels.get(lessonNumber) ?? 'n5';
+}
 
 export type GrammarFlashcardEntry = {
   id: string;
@@ -68,7 +87,12 @@ function lessonGrammarFlashcards(lesson: Lesson): GrammarFlashcardEntry[] {
       type: 'grammar' as const,
       lessonNumber: lesson.number,
       item: sentenceItem(example),
-      grammar: { point }
+      grammar: {
+        point,
+        level: levelOfLesson(lesson.number),
+        lessonNumber: lesson.number,
+        path: `${lessonPath(levelOfLesson(lesson.number), lesson.id)}#${grammarPointAnchor(index)}`
+      }
     }))
   );
 }

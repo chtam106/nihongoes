@@ -504,6 +504,46 @@ export const n5Lesson15: Lesson = {
   grammar: [
     {
       pattern: 'V-ても いいですか / V-ても いいです',
+      answers: {
+        explanation: {
+          en: 'Yes: はい、いいです or ええ、いいですよ. No: すみません、ちょっと…… is the soft, usual refusal; you can also say sorry and give a reason or another way. いいえ、V-ては いけません is strong and states a rule, said by a teacher or staff; to a guest or someone above you it sounds like an order. Do not answer いいえ、よくないです.',
+          vi: 'Đồng ý: はい、いいです hoặc ええ、いいですよ. Không cho phép: すみません、ちょっと…… là cách từ chối mềm, hay dùng nhất; cũng có thể xin lỗi rồi nêu lý do hoặc cách khác. いいえ、V-ては いけません thì mạnh, nêu quy định, do giáo viên hay nhân viên nói; nói với khách hay người trên thì nghe như ra lệnh. Không trả lời いいえ、よくないです.'
+        },
+        examples: [
+          {
+            jp: 'ええ、いいですよ。どうぞ。',
+            romaji: 'Ee, ii desu yo. Dōzo.',
+            meaning: { en: 'Sure, go ahead.', vi: 'Vâng, được chứ. Xin mời.' }
+          },
+          {
+            jp: 'すみません、ちょっと……。',
+            romaji: 'Sumimasen, chotto...',
+            meaning: {
+              en: 'Sorry, that is a bit... (a soft no)',
+              vi: 'Xin lỗi, chắc là hơi khó... (từ chối khéo)'
+            }
+          },
+          {
+            jp: 'すみません、あとで 使って ください。',
+            romaji: 'Sumimasen, ato de tsukatte kudasai.',
+            meaning: { en: 'Sorry, please use it later.', vi: 'Xin lỗi, bạn dùng sau nhé.' },
+            ruby: [{ base: '使', reading: 'つか' }]
+          },
+          {
+            jp: 'いいえ、ここで 写真を 撮っては いけません。',
+            romaji: 'Iie, koko de shashin o totte wa ikemasen.',
+            meaning: {
+              en: 'No, you may not take photos here.',
+              vi: 'Không, ở đây không được chụp ảnh.'
+            },
+            ruby: [
+              { base: '写', reading: 'しゃ' },
+              { base: '真', reading: 'しん' },
+              { base: '撮', reading: 'と' }
+            ]
+          }
+        ]
+      },
       flashcardSentences: [
         {
           jp: 'この 辞書を 使っても いいですか。',
@@ -543,13 +583,40 @@ export const n5Lesson15: Lesson = {
             en: 'Sorry, I\'d rather you didn\'t... (answer to "May I use this dictionary?")',
             vi: 'Xin lỗi, chắc là không được... (trả lời câu "Tôi dùng cuốn từ điển này được không?")'
           }
+        },
+        {
+          jp: 'ここで タバコを 吸っても いいですか。',
+          romaji: 'Koko de tabako o sutte mo ii desu ka.',
+          meaning: { en: 'May I smoke here?', vi: 'Tôi hút thuốc ở đây được không?' },
+          ruby: [{ base: '吸', reading: 'す' }]
+        },
+        {
+          jp: 'いいえ、吸っては いけません。',
+          romaji: 'Iie, sutte wa ikemasen.',
+          meaning: {
+            en: 'No, you may not smoke. (answer to "May I smoke here?", a rule stated by staff or a teacher)',
+            vi: 'Không, không được hút. (trả lời câu "Tôi hút thuốc ở đây được không?", nêu quy định, nhân viên hay giáo viên nói)'
+          },
+          ruby: [{ base: '吸', reading: 'す' }]
+        },
+        {
+          jp: 'すみません、外で 吸って ください。',
+          romaji: 'Sumimasen, soto de sutte kudasai.',
+          meaning: {
+            en: 'Sorry, please smoke outside. (answer to "May I smoke here?", refusing gently)',
+            vi: 'Xin lỗi, bạn ra ngoài hút nhé. (trả lời câu "Tôi hút thuốc ở đây được không?", từ chối nhẹ nhàng)'
+          },
+          ruby: [
+            { base: '外', reading: 'そと' },
+            { base: '吸', reading: 'す' }
+          ]
         }
       ],
       highlights: ['ても', 'いい', 'です', 'か'],
       title: { en: 'Asking permission (〜ても いいですか)', vi: 'Xin phép (〜ても いいですか)' },
       explanation: {
-        en: 'V-ても いいですか asks whether you may do something. The answer is はい、いいです or ええ、いいですよ. V-ても いいです (without か) gives permission.',
-        vi: 'V-ても いいですか hỏi có được làm gì không. Trả lời: はい、いいです hoặc ええ、いいですよ. V-ても いいです (không có か) cho phép.'
+        en: 'V-ても いいですか asks whether you may do something. V-ても いいです (without か) gives permission.',
+        vi: 'V-ても いいですか hỏi có được làm gì không. V-ても いいです (không có か) cho phép.'
       },
       examples: [
         {

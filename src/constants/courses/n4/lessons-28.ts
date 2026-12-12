@@ -789,6 +789,21 @@ export const n4Lesson28: Lesson = {
               { base: '楽', reading: 'がく' },
               { base: '聞', reading: 'き' }
             ]
+          },
+          {
+            jp: 'ええ、よく 音楽を 聞きながら 勉強します。',
+            romaji: 'Ee, yoku ongaku o kikinagara benkyō shimasu.',
+            meaning: {
+              en: 'Yes, I often study while listening to music.',
+              vi: 'Có, tôi hay vừa nghe nhạc vừa học.'
+            },
+            ruby: [
+              { base: '音', reading: 'おん' },
+              { base: '楽', reading: 'がく' },
+              { base: '聞', reading: 'き' },
+              { base: '勉', reading: 'べん' },
+              { base: '強', reading: 'きょう' }
+            ]
           }
         ]
       }

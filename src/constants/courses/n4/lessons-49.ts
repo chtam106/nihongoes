@@ -732,6 +732,20 @@ export const n4Lesson49: Lesson = {
               { base: '元', reading: 'げん' },
               { base: '気', reading: 'き' }
             ]
+          },
+          {
+            jp: 'いいえ、父が 少し 病気なんです。',
+            romaji: 'Iie, chichi ga sukoshi byōki na n desu.',
+            meaning: {
+              en: 'Not really, my father is a little ill.',
+              vi: 'Không ạ, bố tôi đang hơi ốm.'
+            },
+            ruby: [
+              { base: '父', reading: 'ちち' },
+              { base: '少', reading: 'すこ' },
+              { base: '病', reading: 'びょう' },
+              { base: '気', reading: 'き' }
+            ]
           }
         ]
       },

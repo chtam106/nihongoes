@@ -162,7 +162,7 @@ function FlashcardFace({
           <FuriganaText text={item.kana} ruby={item.ruby} />
         </Typography>
         {/* The pattern as a label, not another sentence; it opens the whole grammar point. */}
-        <GrammarPatternChip point={grammar.point} />
+        <GrammarPatternChip grammar={grammar} />
       </Stack>
     );
   }

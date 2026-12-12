@@ -1,7 +1,6 @@
 import { clipPhrase, type FlashcardCardType } from '@/constants/flashcards/collections.ts';
 import type { Locale } from '@/types/i18n.ts';
 import type { FlashcardFront } from '@/types/course.ts';
-import { isMobileOs } from '@/utils/mobile-os.ts';
 
 /** Above the Google Translate selection bubble, which uses the maximum z-index. */
 export const STUDY_LAYER_Z_INDEX = 2147483647;
@@ -113,13 +112,7 @@ export function googleTranslateUrl(text: string, locale: Locale) {
   return `https://translate.google.com/?${params.toString()}`;
 }
 
-/** Opens an outside tool: a new tab on desktop, this tab on a phone or tablet. */
+/** Opens an outside tool in a new tab, on every device. */
 export function openOutsideUrl(url: string) {
-  // A phone handles a new tab badly (and may hand off to the app), so stay in this tab there.
-  if (isMobileOs()) {
-    window.location.assign(url);
-    return;
-  }
-
   window.open(url, '_blank', 'noopener,noreferrer');
 }
