@@ -380,37 +380,57 @@ export const n5Lesson20: Lesson = {
       },
       flashcardSentences: [
         {
-          jp: 'あした 暇？……うん、暇だよ。',
-          romaji: 'Ashita hima? ...Un, hima da yo.',
+          jp: 'あした 暇？',
+          romaji: 'Ashita hima?',
           meaning: {
-            en: "Are you free tomorrow? ...Yeah, I'm free. (casual)",
-            vi: 'Mai rảnh không? ...Ừ, rảnh. (nói thân mật)'
+            en: 'Are you free tomorrow? (casual)',
+            vi: 'Mai rảnh không? (nói thân mật)'
           },
-          ruby: [
-            { base: '暇', reading: 'ひま' },
-            { base: '暇', reading: 'ひま' }
-          ]
+          ruby: [{ base: '暇', reading: 'ひま' }]
         },
         {
-          jp: 'あした 来る？……うん、行く。',
-          romaji: 'Ashita kuru? ...Un, iku.',
+          jp: 'あした 来る？',
+          romaji: 'Ashita kuru?',
           meaning: {
-            en: "Are you coming tomorrow? ...Yeah, I'll go. (casual)",
-            vi: 'Mai cậu có đến không? ...Ừ, tớ sẽ đi. (nói thân mật)'
+            en: 'Are you coming tomorrow? (casual)',
+            vi: 'Mai cậu có đến không? (nói thân mật)'
           },
-          ruby: [
-            { base: '来', reading: 'く' },
-            { base: '行', reading: 'い' }
-          ]
+          ruby: [{ base: '来', reading: 'く' }]
         },
         {
-          jp: 'その 本、おもしろい？……ううん、あまり おもしろくない。',
-          romaji: 'Sono hon, omoshiroi? ...Uun, amari omoshirokunai.',
+          jp: 'その 本、おもしろい？',
+          romaji: 'Sono hon, omoshiroi?',
           meaning: {
-            en: 'Is that book interesting? ...No, not very. (casual)',
-            vi: 'Cuốn sách đó hay không? ...Không, không hay lắm. (nói thân mật)'
+            en: 'Is that book interesting? (casual)',
+            vi: 'Cuốn sách đó hay không? (nói thân mật)'
           },
           ruby: [{ base: '本', reading: 'ほん' }]
+        },
+        {
+          jp: 'うん、暇だよ。',
+          romaji: 'Un, hima da yo.',
+          meaning: {
+            en: 'Yeah, I\'m free. (answer to "Are you free tomorrow?", casual)',
+            vi: 'Ừ, rảnh. (trả lời câu "Mai rảnh không?", nói thân mật)'
+          },
+          ruby: [{ base: '暇', reading: 'ひま' }]
+        },
+        {
+          jp: 'うん、行く。',
+          romaji: 'Un, iku.',
+          meaning: {
+            en: 'Yeah, I\'ll go. (answer to "Are you coming tomorrow?", casual)',
+            vi: 'Ừ, tớ sẽ đi. (trả lời câu "Mai cậu có đến không?", nói thân mật)'
+          },
+          ruby: [{ base: '行', reading: 'い' }]
+        },
+        {
+          jp: 'ううん、あまり おもしろくない。',
+          romaji: 'Uun, amari omoshirokunai.',
+          meaning: {
+            en: 'No, not very. (answer to "Is that book interesting?", casual)',
+            vi: 'Không, không hay lắm. (trả lời câu "Cuốn sách đó hay không?", nói thân mật)'
+          }
         }
       ],
       highlights: ['plain'],

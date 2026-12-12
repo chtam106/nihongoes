@@ -907,16 +907,26 @@ export const n5Lesson12: Lesson = {
       pattern: 'N1 と N2 と どちらが / N の ほうが',
       flashcardSentences: [
         {
-          jp: 'コーヒーと 紅茶と どちらが 好きですか。……紅茶の ほうが 好きです。',
-          romaji: 'Kōhī to kōcha to dochira ga suki desu ka. ...Kōcha no hō ga suki desu.',
+          jp: 'コーヒーと 紅茶と どちらが 好きですか。',
+          romaji: 'Kōhī to kōcha to dochira ga suki desu ka.',
           meaning: {
-            en: 'Which do you like better, coffee or tea? ...I like tea better.',
-            vi: 'Bạn thích cà phê hay trà hơn? ...Tôi thích trà hơn.'
+            en: 'Which do you like better, coffee or tea?',
+            vi: 'Bạn thích cà phê hay trà hơn?'
           },
           ruby: [
             { base: '紅', reading: 'こう' },
             { base: '茶', reading: 'ちゃ' },
-            { base: '好', reading: 'す' },
+            { base: '好', reading: 'す' }
+          ]
+        },
+        {
+          jp: '紅茶の ほうが 好きです。',
+          romaji: 'Kōcha no hō ga suki desu.',
+          meaning: {
+            en: 'I like tea better. (answer to "Which do you like better, coffee or tea?")',
+            vi: 'Tôi thích trà hơn. (trả lời câu "Bạn thích cà phê hay trà hơn?")'
+          },
+          ruby: [
             { base: '紅', reading: 'こう' },
             { base: '茶', reading: 'ちゃ' },
             { base: '好', reading: 'す' }
