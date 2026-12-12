@@ -704,6 +704,24 @@ export const n4Lesson32: Lesson = {
     },
     {
       pattern: 'Plain form + でしょう',
+      answers: {
+        examples: [
+          {
+            jp: 'ええ、きっと 合格するでしょう。',
+            romaji: 'Ee, kitto gōkaku suru deshō.',
+            meaning: { en: 'Yes, he will surely pass.', vi: 'Vâng, chắc chắn sẽ đỗ.' },
+            ruby: [
+              { base: '合', reading: 'ごう' },
+              { base: '格', reading: 'かく' }
+            ]
+          },
+          {
+            jp: 'さあ、どうでしょうか。',
+            romaji: 'Saa, dō deshō ka.',
+            meaning: { en: 'Hmm, I wonder.', vi: 'Hừm, không biết nữa.' }
+          }
+        ]
+      },
       flashcardSentences: [
         {
           jp: 'あしたは 晴れるでしょう。',
@@ -839,6 +857,15 @@ export const n4Lesson32: Lesson = {
             romaji: 'Ee, ikemasu yo.',
             meaning: { en: 'Yes, you can.', vi: 'Vâng, đi được đấy.' },
             ruby: [{ base: '行', reading: 'い' }]
+          },
+          {
+            jp: 'いいえ、1時間ぐらい かかりますよ。',
+            romaji: 'Iie, ichi-jikan gurai kakarimasu yo.',
+            meaning: { en: 'No, it takes about an hour.', vi: 'Không, mất khoảng 1 tiếng đấy.' },
+            ruby: [
+              { base: '時', reading: 'じ' },
+              { base: '間', reading: 'かん' }
+            ]
           }
         ]
       },

@@ -668,6 +668,22 @@ export const n5Lesson12: Lesson = {
   grammar: [
     {
       pattern: 'N / na-adj でした / じゃありませんでした',
+      answers: {
+        examples: [
+          {
+            jp: 'はい、とても 静かでした。',
+            romaji: 'Hai, totemo shizuka deshita.',
+            meaning: { en: 'Yes, it was very quiet.', vi: 'Có, rất yên tĩnh.' },
+            ruby: [{ base: '静', reading: 'しず' }]
+          },
+          {
+            jp: 'いいえ、静かじゃ ありませんでした。',
+            romaji: 'Iie, shizuka ja arimasen deshita.',
+            meaning: { en: "No, it wasn't quiet.", vi: 'Không, không yên tĩnh.' },
+            ruby: [{ base: '静', reading: 'しず' }]
+          }
+        ]
+      },
       flashcardSentences: [
         {
           jp: '先週は 暇じゃ ありませんでした。',
@@ -749,6 +765,22 @@ export const n5Lesson12: Lesson = {
     },
     {
       pattern: 'i-adj かったです / くなかったです',
+      answers: {
+        examples: [
+          {
+            jp: 'はい、とても 楽しかったです。',
+            romaji: 'Hai, totemo tanoshikatta desu.',
+            meaning: { en: 'Yes, it was a lot of fun.', vi: 'Có, rất vui.' },
+            ruby: [{ base: '楽', reading: 'たの' }]
+          },
+          {
+            jp: 'いいえ、あまり 楽しくなかったです。',
+            romaji: 'Iie, amari tanoshiku nakatta desu.',
+            meaning: { en: "No, it wasn't much fun.", vi: 'Không, không vui lắm.' },
+            ruby: [{ base: '楽', reading: 'たの' }]
+          }
+        ]
+      },
       flashcardSentences: [
         {
           jp: '旅行は 楽しかったです。',
@@ -833,6 +865,26 @@ export const n5Lesson12: Lesson = {
     },
     {
       pattern: 'N1 は N2 より adj',
+      answers: {
+        examples: [
+          {
+            jp: 'はい、ずっと 寒いです。',
+            romaji: 'Hai, zutto samui desu.',
+            meaning: { en: 'Yes, much colder.', vi: 'Có, lạnh hơn nhiều.' },
+            ruby: [{ base: '寒', reading: 'さむ' }]
+          },
+          {
+            jp: 'いいえ、大阪の ほうが 寒いです。',
+            romaji: 'Iie, Ōsaka no hō ga samui desu.',
+            meaning: { en: 'No, Osaka is colder.', vi: 'Không, Osaka lạnh hơn.' },
+            ruby: [
+              { base: '大', reading: 'おお' },
+              { base: '阪', reading: 'さか' },
+              { base: '寒', reading: 'さむ' }
+            ]
+          }
+        ]
+      },
       flashcardSentences: [
         {
           jp: '東京は 大阪より 大きいです。',

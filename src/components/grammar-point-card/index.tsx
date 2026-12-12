@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Box, Card, CardContent, Link, Stack, Typography } from '@mui/material';
 import { Link as LocaleHref } from '@/i18n/navigation.tsx';
 import type { GrammarExample, GrammarPoint } from '@/constants/courses/types.ts';
@@ -161,6 +161,8 @@ type GrammarPointCardProps = {
   point: GrammarPoint;
   /** 1-based position of this grammar point within the lesson. Leave out to show no number. */
   index?: number;
+  /** Shown right under the pattern and title (the modal's link to the lesson). */
+  afterTitle?: ReactNode;
 };
 
 const GRAMMAR_SUBLABEL_SX = {
@@ -171,7 +173,7 @@ const GRAMMAR_SUBLABEL_SX = {
 } as const;
 
 /** A grammar point: numbered pattern, title, explanation, and speakable examples. */
-export function GrammarPointCard({ point, index }: GrammarPointCardProps) {
+export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardProps) {
   const { locale, t } = useTranslation();
   const showTitle = !isGrammarTitleRedundant(point.pattern, point.title[locale]);
 
@@ -244,6 +246,7 @@ export function GrammarPointCard({ point, index }: GrammarPointCardProps) {
               sx={GRAMMAR_SUBLABEL_SX}
             />
           )}
+          {afterTitle && <Box sx={{ mt: 0.5 }}>{afterTitle}</Box>}
         </Box>
         <GrammarHighlightedText
           text={point.explanation[locale]}

@@ -830,6 +830,12 @@ export const n4Lesson30: Lesson = {
             jp: 'いいえ、ありません。',
             romaji: 'Iie, arimasen.',
             meaning: { en: "No, I don't.", vi: 'Không, không có.' }
+          },
+          {
+            jp: 'はい、もう 一つ あります。',
+            romaji: 'Hai, mō hitotsu arimasu.',
+            meaning: { en: 'Yes, I have one more.', vi: 'Có, tôi còn một câu nữa.' },
+            ruby: [{ base: '一', reading: 'ひと' }]
           }
         ]
       },

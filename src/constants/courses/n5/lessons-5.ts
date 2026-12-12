@@ -1336,6 +1336,16 @@ export const n5Lesson5: Lesson = {
     },
     {
       pattern: '～ よ',
+      answers: {
+        examples: [
+          {
+            jp: 'はい、行きますよ。',
+            romaji: 'Hai, ikimasu yo.',
+            meaning: { en: 'Yes, it does.', vi: 'Có, tàu này có đi đấy.' },
+            ruby: [{ base: '行', reading: 'い' }]
+          }
+        ]
+      },
       flashcardSentences: [
         {
           jp: 'この バスは 駅へ 行きますよ。',

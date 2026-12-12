@@ -22,7 +22,6 @@ import {
   FLOATING_RAIL_EDGE_OPEN_SHADOW,
   FLOATING_RAIL_EDGE_SHADOW
 } from '@/theme/floating-rail.ts';
-import { isMobileOs } from '@/utils/mobile-os.ts';
 import { useIsClient } from '@/utils/use-is-client.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 
@@ -144,8 +143,6 @@ export function LessonPracticeNav({ level, lesson, section }: LessonPracticeNavP
   }
 
   const closeMenu = () => setOpen(false);
-  // On desktop the lesson opens in a new tab so the practice page stays put.
-  const openLessonInNewTab = !isMobileOs();
 
   return (
     <Box className="no-print">
@@ -198,7 +195,8 @@ export function LessonPracticeNav({ level, lesson, section }: LessonPracticeNavP
           >
             {items.map((item, index) => {
               const isActive = item.id === section;
-              const newTab = item.id === 'lesson' && openLessonInNewTab;
+              // The lesson opens in a new tab so the practice page stays put.
+              const newTab = item.id === 'lesson';
 
               return (
                 <Typography

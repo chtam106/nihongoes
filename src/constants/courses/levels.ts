@@ -31,6 +31,11 @@ export function lessonPath(level: CourseLevel, id: string): string {
   return `/${level}/${id}`;
 }
 
+/** The anchor of a grammar point on its lesson page, by its 0-based index: `grammar-1`, ... */
+export function grammarPointAnchor(pointIndex: number): string {
+  return `grammar-${pointIndex + 1}`;
+}
+
 export function lessonVocabularyPath(level: CourseLevel, id: string): string {
   return `/${level}/${id}/vocabulary`;
 }

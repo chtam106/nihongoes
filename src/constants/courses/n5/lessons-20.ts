@@ -465,6 +465,11 @@ export const n5Lesson20: Lesson = {
             jp: 'うん、した。',
             romaji: 'Un, shita.',
             meaning: { en: 'Yeah, I did.', vi: 'Ừ, gọi rồi.' }
+          },
+          {
+            jp: 'ううん、まだ。',
+            romaji: 'Uun, mada.',
+            meaning: { en: 'No, not yet.', vi: 'Chưa, vẫn chưa.' }
           }
         ]
       },

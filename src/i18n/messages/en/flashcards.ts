@@ -80,6 +80,7 @@ export const flashcards = {
     'Cards you remember come back less and less often, cards you forget come back tomorrow.',
   grammarDetails: 'Details',
   grammarDetailsClose: 'Close',
+  grammarInLesson: 'See it in the lesson: {course} / {lesson}',
   reviewFlipHint: 'Click the card to flip it.',
   reviewHowTo:
     'Tap the card to flip it. Keys: Space flips, 1-2 pick, Z undoes, D reads aloud, C opens ChatGPT, G opens Google Translate. On a phone, swipe right for Got it, left for Not yet.',

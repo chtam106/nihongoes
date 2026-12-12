@@ -25,6 +25,7 @@ import {
   lessonGrammarPath,
   lessonHasKanji,
   lessonHasReading,
+  grammarPointAnchor,
   lessonPath,
   lessonReadingPath,
   lessonSentencesPath,
@@ -302,7 +303,9 @@ function GrammarSection({ lesson }: GrammarSectionProps) {
 
       <Stack spacing={2}>
         {lesson.grammar.map((point, index) => (
-          <GrammarPointCard key={point.pattern} point={point} index={index + 1} />
+          <Box key={point.pattern} id={grammarPointAnchor(index)} sx={SECTION_ANCHOR_SX}>
+            <GrammarPointCard point={point} index={index + 1} />
+          </Box>
         ))}
       </Stack>
     </Box>
