@@ -587,22 +587,6 @@ export const n5Lesson13: Lesson = {
   grammar: [
     {
       pattern: 'N が 欲しい',
-      answers: {
-        examples: [
-          {
-            jp: 'はい、欲しいです。',
-            romaji: 'Hai, hoshii desu.',
-            meaning: { en: 'Yes, I do.', vi: 'Có, tôi muốn có.' },
-            ruby: [{ base: '欲', reading: 'ほ' }]
-          },
-          {
-            jp: 'いいえ、欲しくないです。',
-            romaji: 'Iie, hoshiku nai desu.',
-            meaning: { en: "No, I don't.", vi: 'Không, tôi không muốn.' },
-            ruby: [{ base: '欲', reading: 'ほ' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '私は 新しい パソコンが 欲しいです。',
@@ -914,7 +898,8 @@ export const n5Lesson13: Lesson = {
             { base: '冬', reading: 'ふゆ' },
             { base: '休', reading: 'やす' },
             { base: '行', reading: 'い' }
-          ]
+          ],
+          dialogueGroup: 'winter-break'
         },
         {
           jp: 'はい。北海道へ スキーに 行きました。',
@@ -928,7 +913,8 @@ export const n5Lesson13: Lesson = {
             { base: '海', reading: 'かい' },
             { base: '道', reading: 'どう' },
             { base: '行', reading: 'い' }
-          ]
+          ],
+          dialogueGroup: 'winter-break'
         },
         {
           jp: 'のどが かわきましたから、何か 飲みたいです。',
@@ -980,7 +966,8 @@ export const n5Lesson13: Lesson = {
           ruby: [
             { base: '注', reading: 'ちゅう' },
             { base: '文', reading: 'もん' }
-          ]
+          ],
+          dialogueGroup: 'order'
         },
         {
           jp: '少々 お待ちください。',
@@ -990,7 +977,8 @@ export const n5Lesson13: Lesson = {
             { base: '少', reading: 'しょう' },
             { base: '々', reading: 'しょう' },
             { base: '待', reading: 'ま' }
-          ]
+          ],
+          dialogueGroup: 'order'
         }
       ]
     }

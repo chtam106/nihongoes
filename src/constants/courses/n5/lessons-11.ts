@@ -865,13 +865,15 @@ export const n5Lesson11: Lesson = {
           jp: 'みかんを いくつ 買いましたか。',
           romaji: 'Mikan o ikutsu kaimashita ka.',
           meaning: { en: 'How many mandarins did you buy?', vi: 'Anh/Chị mua mấy quả quýt?' },
-          ruby: [{ base: '買', reading: 'か' }]
+          ruby: [{ base: '買', reading: 'か' }],
+          dialogueGroup: 'oranges'
         },
         {
           jp: '8つ 買いました。',
           romaji: 'Yattsu kaimashita.',
           meaning: { en: 'I bought eight.', vi: 'Tôi mua 8 quả.' },
-          ruby: [{ base: '買', reading: 'か' }]
+          ruby: [{ base: '買', reading: 'か' }],
+          dialogueGroup: 'oranges'
         },
         {
           jp: 'この 会社に 外国人が 何人 いますか。',
@@ -888,13 +890,15 @@ export const n5Lesson11: Lesson = {
             { base: '人', reading: 'じん' },
             { base: '何', reading: 'なん' },
             { base: '人', reading: 'にん' }
-          ]
+          ],
+          dialogueGroup: 'staff'
         },
         {
           jp: '5人 います。',
           romaji: 'Go-nin imasu.',
           meaning: { en: 'There are five.', vi: 'Có 5 người.' },
-          ruby: [{ base: '人', reading: 'にん' }]
+          ruby: [{ base: '人', reading: 'にん' }],
+          dialogueGroup: 'staff'
         }
       ]
     },
@@ -965,7 +969,8 @@ export const n5Lesson11: Lesson = {
             { base: '語', reading: 'ご' },
             { base: '勉', reading: 'べん' },
             { base: '強', reading: 'きょう' }
-          ]
+          ],
+          dialogueGroup: 'study'
         },
         {
           jp: '3年 勉強しました。',
@@ -975,7 +980,8 @@ export const n5Lesson11: Lesson = {
             { base: '年', reading: 'ねん' },
             { base: '勉', reading: 'べん' },
             { base: '強', reading: 'きょう' }
-          ]
+          ],
+          dialogueGroup: 'study'
         },
         {
           jp: '大阪から 東京まで どのくらい かかりますか。',
@@ -989,7 +995,8 @@ export const n5Lesson11: Lesson = {
             { base: '阪', reading: 'さか' },
             { base: '東', reading: 'とう' },
             { base: '京', reading: 'きょう' }
-          ]
+          ],
+          dialogueGroup: 'to-tokyo'
         },
         {
           jp: '新幹線で 2時間半 かかります。',
@@ -1005,7 +1012,8 @@ export const n5Lesson11: Lesson = {
             { base: '時', reading: 'じ' },
             { base: '間', reading: 'かん' },
             { base: '半', reading: 'はん' }
-          ]
+          ],
+          dialogueGroup: 'to-tokyo'
         },
         {
           jp: '15分ぐらい かかります。',

@@ -636,24 +636,6 @@ export const n4Lesson40: Lesson = {
     },
     {
       pattern: 'V-て みます',
-      answers: {
-        examples: [
-          {
-            jp: 'ええ、どうぞ。',
-            romaji: 'Ee, dōzo.',
-            meaning: { en: 'Sure, go ahead.', vi: 'Vâng, xin mời.' }
-          },
-          {
-            jp: 'すみません、この 服は ちょっと……。',
-            romaji: 'Sumimasen, kono fuku wa chotto...',
-            meaning: {
-              en: 'Sorry, this one is not really...',
-              vi: 'Xin lỗi, bộ này thì hơi khó...'
-            },
-            ruby: [{ base: '服', reading: 'ふく' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'この 服を 着て みても いいですか。',
@@ -717,16 +699,6 @@ export const n4Lesson40: Lesson = {
     },
     {
       pattern: 'i-adj さ / na-adj さ',
-      answers: {
-        examples: [
-          {
-            jp: 'いいえ、知りません。',
-            romaji: 'Iie, shirimasen.',
-            meaning: { en: "No, I don't.", vi: 'Không, tôi không biết.' },
-            ruby: [{ base: '知', reading: 'し' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'この 箱の 重さを 量って ください。',

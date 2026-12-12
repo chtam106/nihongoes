@@ -548,6 +548,15 @@ export const n4Lesson31: Lesson = {
       answers: {
         examples: [
           {
+            jp: '手伝おうか。',
+            romaji: 'Tetsudao ka.',
+            meaning: { en: 'Shall I help?', vi: 'Tôi giúp nhé?' },
+            ruby: [
+              { base: '手', reading: 'て' },
+              { base: '伝', reading: 'つだ' }
+            ]
+          },
+          {
             jp: 'うん、ありがとう。',
             romaji: 'Un, arigatō.',
             meaning: { en: 'Yeah, thanks.', vi: 'Ừ, cảm ơn nhé.' }
@@ -587,16 +596,18 @@ export const n4Lesson31: Lesson = {
       explanationRuby: [{ base: '来', reading: 'き' }],
       examples: [
         {
-          jp: 'ちょっと 休まない？ ……うん、休もう。',
-          romaji: 'Chotto yasumanai? ……Un, yasumō.',
-          meaning: {
-            en: 'Shall we rest a bit? ...Yeah, let us rest.',
-            vi: 'Nghỉ chút nhé? ...Ừ, nghỉ thôi.'
-          },
-          ruby: [
-            { base: '休', reading: 'やす' },
-            { base: '休', reading: 'やす' }
-          ]
+          jp: 'ちょっと 休まない？',
+          romaji: 'Chotto yasumanai?',
+          meaning: { en: 'Shall we rest a bit?', vi: 'Nghỉ chút nhé?' },
+          ruby: [{ base: '休', reading: 'やす' }],
+          dialogueGroup: 'qa-6-31'
+        },
+        {
+          jp: 'うん、休もう。',
+          romaji: 'Un, yasumō.',
+          meaning: { en: 'Yeah, let us rest.', vi: 'Ừ, nghỉ thôi.' },
+          ruby: [{ base: '休', reading: 'やす' }],
+          dialogueGroup: 'qa-6-31'
         },
         {
           jp: '手伝おうか。',
@@ -813,6 +824,12 @@ export const n4Lesson31: Lesson = {
       answers: {
         examples: [
           {
+            jp: 'レポートは もう 書きましたか。',
+            romaji: 'Repōto wa mō kakimashita ka.',
+            meaning: { en: 'Have you written the report yet?', vi: 'Bạn đã viết báo cáo chưa?' },
+            ruby: [{ base: '書', reading: 'か' }]
+          },
+          {
             jp: 'はい、もう 書きました。',
             romaji: 'Hai, mō kakimashita.',
             meaning: { en: 'Yes, I already wrote it.', vi: 'Rồi, tôi viết xong rồi.' },
@@ -849,36 +866,23 @@ export const n4Lesson31: Lesson = {
       ],
       examples: [
         {
-          jp: 'レポートは もう 書きましたか。……いいえ、まだ 書いて いません。',
-          romaji: 'Repōto wa mō kakimashita ka. ……Iie, mada kaite imasen.',
-          meaning: {
-            en: 'Have you finished the report? ...No, I have not written it yet.',
-            vi: 'Anh viết xong báo cáo chưa? ...Chưa, tôi chưa viết xong.'
-          },
-          ruby: [
-            { base: '書', reading: 'か' },
-            { base: '書', reading: 'か' }
-          ]
+          jp: 'レポートは もう 書きましたか。',
+          romaji: 'Repōto wa mō kakimashita ka.',
+          meaning: { en: 'Have you finished the report?', vi: 'Anh viết xong báo cáo chưa?' },
+          ruby: [{ base: '書', reading: 'か' }],
+          dialogueGroup: 'qa-5-31'
+        },
+        {
+          jp: 'いいえ、まだ 書いて いません。',
+          romaji: 'Iie, mada kaite imasen.',
+          meaning: { en: 'No, I have not written it yet.', vi: 'Chưa, tôi chưa viết xong.' },
+          ruby: [{ base: '書', reading: 'か' }],
+          dialogueGroup: 'qa-5-31'
         }
       ]
     },
     {
       pattern: 'V-stem as noun',
-      answers: {
-        examples: [
-          {
-            jp: '東京駅から 乗ります。',
-            romaji: 'Tōkyō-eki kara norimasu.',
-            meaning: { en: 'I get on at Tokyo Station.', vi: 'Tôi lên tàu ở ga Tokyo.' },
-            ruby: [
-              { base: '東', reading: 'とう' },
-              { base: '京', reading: 'きょう' },
-              { base: '駅', reading: 'えき' },
-              { base: '乗', reading: 'の' }
-            ]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '夏休みの 終わりに 旅行します。',

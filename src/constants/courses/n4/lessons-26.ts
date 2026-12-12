@@ -622,13 +622,15 @@ export const n4Lesson26: Lesson = {
           jp: 'どうして 遅れたんですか。',
           romaji: 'Dōshite okureta n desu ka.',
           meaning: { en: 'Why are you late?', vi: 'Sao anh/chị đến muộn?' },
-          ruby: [{ base: '遅', reading: 'おく' }]
+          ruby: [{ base: '遅', reading: 'おく' }],
+          dialogueGroup: 'late'
         },
         {
           jp: 'バスが 来なかったんです。',
           romaji: 'Basu ga konakatta n desu.',
           meaning: { en: 'Because the bus did not come.', vi: 'Vì xe buýt không đến.' },
-          ruby: [{ base: '来', reading: 'こ' }]
+          ruby: [{ base: '来', reading: 'こ' }],
+          dialogueGroup: 'late'
         },
         {
           jp: 'ちょっと 気分が 悪いんです。',
@@ -874,7 +876,8 @@ export const n4Lesson26: Lesson = {
             { base: '堂', reading: 'どう' },
             { base: '見', reading: 'けん' },
             { base: '学', reading: 'がく' }
-          ]
+          ],
+          dialogueGroup: 'diet'
         },
         {
           jp: '……直接 行ったら いいですよ。平日なら いつでも 見学できます。',
@@ -891,22 +894,13 @@ export const n4Lesson26: Lesson = {
             { base: '日', reading: 'じつ' },
             { base: '見', reading: 'けん' },
             { base: '学', reading: 'がく' }
-          ]
+          ],
+          dialogueGroup: 'diet'
         }
       ]
     },
     {
       pattern: 'N は',
-      answers: {
-        examples: [
-          {
-            jp: 'ええ、よく 行きます。',
-            romaji: 'Ee, yoku ikimasu.',
-            meaning: { en: 'Yes, often.', vi: 'Có, tôi hay đi.' },
-            ruby: [{ base: '行', reading: 'い' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '魚は あまり 食べないんです。',
@@ -941,7 +935,8 @@ export const n4Lesson26: Lesson = {
           jp: 'よく カラオケに 行きますか。',
           romaji: 'Yoku karaoke ni ikimasu ka.',
           meaning: { en: 'Do you often go to karaoke?', vi: 'Anh/chị hay đi karaoke không?' },
-          ruby: [{ base: '行', reading: 'い' }]
+          ruby: [{ base: '行', reading: 'い' }],
+          dialogueGroup: 'karaoke'
         },
         {
           jp: '……いいえ、あまり 行きません。カラオケは 好きじゃ ないんです。',
@@ -953,7 +948,8 @@ export const n4Lesson26: Lesson = {
           ruby: [
             { base: '行', reading: 'い' },
             { base: '好', reading: 'す' }
-          ]
+          ],
+          dialogueGroup: 'karaoke'
         }
       ]
     }

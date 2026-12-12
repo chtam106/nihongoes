@@ -806,7 +806,8 @@ export const n5Lesson14: Lesson = {
             { base: '荷', reading: 'に' },
             { base: '物', reading: 'もつ' },
             { base: '持', reading: 'も' }
-          ]
+          ],
+          dialogueGroup: 'luggage'
         },
         {
           jp: 'いいえ、結構です。タクシーで 帰ります。',
@@ -819,7 +820,8 @@ export const n5Lesson14: Lesson = {
             { base: '結', reading: 'けっ' },
             { base: '構', reading: 'こう' },
             { base: '帰', reading: 'かえ' }
-          ]
+          ],
+          dialogueGroup: 'luggage'
         },
         {
           jp: '駅まで 迎えに 行きましょうか。',
@@ -877,15 +879,6 @@ export const n5Lesson14: Lesson = {
     },
     {
       pattern: 'すみませんが',
-      answers: {
-        examples: [
-          {
-            jp: 'ミラーです。',
-            romaji: 'Mirā desu.',
-            meaning: { en: "I'm Miller.", vi: 'Tôi là Miller.' }
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'すみませんが、ペンを 貸して ください。',

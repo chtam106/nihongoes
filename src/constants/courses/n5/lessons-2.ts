@@ -502,25 +502,6 @@ export const n5Lesson2: Lesson = {
   grammar: [
     {
       pattern: 'これ / それ / あれ は N です',
-      answers: {
-        explanation: {
-          en: 'Answer a これ/それ question with それ/これ: the speaker and listener swap viewpoints.',
-          vi: 'Câu hỏi dùng これ thì trả lời bằng それ và ngược lại, vì người nói và người nghe đổi chỗ.'
-        },
-        examples: [
-          {
-            jp: 'はい、それは 本です。',
-            romaji: 'Hai, sore wa hon desu.',
-            meaning: { en: 'Yes, that is a book.', vi: 'Vâng, đó là quyển sách.' },
-            ruby: [{ base: '本', reading: 'ほん' }]
-          },
-          {
-            jp: 'いいえ、これは ノートです。',
-            romaji: 'Iie, kore wa nōto desu.',
-            meaning: { en: 'No, this is a notebook.', vi: 'Không, đây là quyển vở.' }
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'それは 傘です。',
@@ -582,20 +563,6 @@ export const n5Lesson2: Lesson = {
     },
     {
       pattern: 'この / その / あの N',
-      answers: {
-        examples: [
-          {
-            jp: 'あの 人は 山田さんです。',
-            romaji: 'Ano hito wa Yamada-san desu.',
-            meaning: { en: 'That person is Mr. Yamada.', vi: 'Người kia là anh Yamada.' },
-            ruby: [
-              { base: '人', reading: 'ひと' },
-              { base: '山', reading: 'やま' },
-              { base: '田', reading: 'だ' }
-            ]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'その 時計は 私のです。',
@@ -716,7 +683,8 @@ export const n5Lesson2: Lesson = {
           jp: 'あれは だれの 傘ですか。',
           romaji: 'Are wa dare no kasa desu ka.',
           meaning: { en: 'Whose umbrella is that over there?', vi: 'Cái ô kia là của ai?' },
-          ruby: [{ base: '傘', reading: 'かさ' }]
+          ruby: [{ base: '傘', reading: 'かさ' }],
+          dialogueGroup: 'umbrella'
         },
         {
           jp: '山田さんのです。',
@@ -725,7 +693,8 @@ export const n5Lesson2: Lesson = {
           ruby: [
             { base: '山', reading: 'やま' },
             { base: '田', reading: 'だ' }
-          ]
+          ],
+          dialogueGroup: 'umbrella'
         }
       ]
     },
@@ -834,17 +803,20 @@ export const n5Lesson2: Lesson = {
           ruby: [
             { base: '辞', reading: 'じ' },
             { base: '書', reading: 'しょ' }
-          ]
+          ],
+          dialogueGroup: 'dictionary'
         },
         {
           jp: 'はい、そうです。',
           romaji: 'Hai, sō desu.',
-          meaning: { en: 'Yes, it is.', vi: 'Vâng, đúng rồi.' }
+          meaning: { en: 'Yes, it is.', vi: 'Vâng, đúng rồi.' },
+          dialogueGroup: 'dictionary'
         },
         {
           jp: 'これは シャープペンシルですか。',
           romaji: 'Kore wa shāpupenshiru desu ka.',
-          meaning: { en: 'Is this a mechanical pencil?', vi: 'Đây là bút chì bấm phải không?' }
+          meaning: { en: 'Is this a mechanical pencil?', vi: 'Đây là bút chì bấm phải không?' },
+          dialogueGroup: 'pencil'
         },
         {
           jp: 'いいえ、違います。ボールペンです。',
@@ -853,7 +825,8 @@ export const n5Lesson2: Lesson = {
             en: 'No, it is not. It is a ballpoint pen.',
             vi: 'Không, không phải. Là bút bi.'
           },
-          ruby: [{ base: '違', reading: 'ちが' }]
+          ruby: [{ base: '違', reading: 'ちが' }],
+          dialogueGroup: 'pencil'
         }
       ]
     },
@@ -959,7 +932,8 @@ export const n5Lesson2: Lesson = {
           jp: 'この 傘は あなたのですか。',
           romaji: 'Kono kasa wa anata no desu ka.',
           meaning: { en: 'Is this umbrella yours?', vi: 'Cái ô này là của bạn phải không?' },
-          ruby: [{ base: '傘', reading: 'かさ' }]
+          ruby: [{ base: '傘', reading: 'かさ' }],
+          dialogueGroup: 'umbrella-owner'
         },
         {
           jp: 'いいえ、違います。山田さんのです。',
@@ -969,12 +943,14 @@ export const n5Lesson2: Lesson = {
             { base: '違', reading: 'ちが' },
             { base: '山', reading: 'やま' },
             { base: '田', reading: 'だ' }
-          ]
+          ],
+          dialogueGroup: 'umbrella-owner'
         },
         {
           jp: 'そうですか。',
           romaji: 'Sō desu ka.',
-          meaning: { en: 'I see.', vi: 'Vậy à.' }
+          meaning: { en: 'I see.', vi: 'Vậy à.' },
+          dialogueGroup: 'umbrella-owner'
         }
       ]
     }

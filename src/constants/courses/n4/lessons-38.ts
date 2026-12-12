@@ -910,7 +910,8 @@ export const n4Lesson38: Lesson = {
             { base: '赤', reading: 'あか' },
             { base: '生', reading: 'う' },
             { base: '知', reading: 'し' }
-          ]
+          ],
+          dialogueGroup: 'baby'
         },
         {
           jp: '……いいえ、知りません。いつですか。',
@@ -919,7 +920,8 @@ export const n4Lesson38: Lesson = {
             en: '...No, I did not know. When was it?',
             vi: '...Không, tôi không biết. Bao giờ cơ?'
           },
-          ruby: [{ base: '知', reading: 'し' }]
+          ruby: [{ base: '知', reading: 'し' }],
+          dialogueGroup: 'baby'
         }
       ]
     },
