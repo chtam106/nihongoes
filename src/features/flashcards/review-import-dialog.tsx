@@ -40,9 +40,26 @@ import { useFlashcardCollections } from '@/features/flashcards/use-flashcard-col
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { HintText } from '@/components/hint-text';
+import { storageKey } from '@/constants/site.ts';
+import { usePersistentState } from '@/utils/use-persistent-state.ts';
 
 const MINE_GROUP_KEY = 'mine';
 const DEFAULT_GROUP_KEY = 'n5';
+
+/** The group last picked in this dialog, per review page: `{ vocab: 'n4' }` (synced with the settings). */
+const REVIEW_IMPORT_GROUP_KEY = storageKey('REVIEW_IMPORT_GROUP');
+
+const NO_IMPORT_GROUPS: Record<string, string> = {};
+
+function sanitizeImportGroups(value: unknown): Record<string, string> {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) {
+    return NO_IMPORT_GROUPS;
+  }
+
+  return Object.fromEntries(
+    Object.entries(value).filter(([, group]) => typeof group === 'string' && group.length < 100)
+  ) as Record<string, string>;
+}
 
 /**
  * A built-in name starts with its group (`N5 | Bài 1: ...`), which the group
@@ -155,7 +172,12 @@ export function ReviewImportDialog({
         ]
       : builtin;
   }, [collections, kind, locale, t]);
-  const [groupKey, setGroupKey] = useState(REVIEW_KIND_IMPORT_GROUPS[kind] ?? DEFAULT_GROUP_KEY);
+  const [savedGroups, setSavedGroups] = usePersistentState(
+    REVIEW_IMPORT_GROUP_KEY,
+    NO_IMPORT_GROUPS,
+    sanitizeImportGroups
+  );
+  const groupKey = savedGroups[kind] ?? REVIEW_KIND_IMPORT_GROUPS[kind] ?? DEFAULT_GROUP_KEY;
   const [selected, setSelected] = useState<ReadonlySet<string>>(new Set());
   const group = groups.find((item) => item.key === groupKey) ?? groups[0];
   const newCardIds = [
@@ -206,7 +228,9 @@ export function ReviewImportDialog({
   };
 
   const handleGroupChange = (event: SelectChangeEvent) => {
-    setGroupKey(event.target.value);
+    const next = event.target.value;
+
+    setSavedGroups((previous) => ({ ...previous, [kind]: next }));
   };
 
   const handleAdd = () => {

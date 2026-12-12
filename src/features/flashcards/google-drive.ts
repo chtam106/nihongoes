@@ -1,14 +1,19 @@
 import { sanitizeFlashcardStore, type FlashcardStore } from '@/constants/flashcards/collections.ts';
 import { sanitizeReviewStore, type ReviewStore } from '@/constants/flashcards/srs.ts';
+import { sanitizeSyncedSettings, type SyncedSettings } from '@/utils/synced-settings.ts';
 
-/** What the Drive file holds: the collections, plus review progress under `reviews`. */
+/**
+ * What the Drive file holds: the collections, plus review progress under
+ * `reviews` and the synced settings under `settings`.
+ */
 export type FlashcardDriveData = {
   store: FlashcardStore;
   reviews: ReviewStore;
+  settings: SyncedSettings;
 };
 
-function driveFileBody({ store, reviews }: FlashcardDriveData) {
-  return JSON.stringify({ ...store, reviews });
+function driveFileBody({ store, reviews, settings }: FlashcardDriveData) {
+  return JSON.stringify({ ...store, reviews, settings });
 }
 
 export const FLASHCARD_DRIVE_FILE = 'nihongoes-flashcards.json';
@@ -78,13 +83,17 @@ export async function readFlashcardFile(
   }
 
   const body: unknown = await response.json();
-  // Files written before review sync have no `reviews`: they read as empty.
-  const reviews =
+  // Files written before review or settings sync lack those parts: they read as empty.
+  const record =
     body && typeof body === 'object' && !Array.isArray(body)
-      ? (body as { reviews?: unknown }).reviews
-      : undefined;
+      ? (body as { reviews?: unknown; settings?: unknown })
+      : {};
 
-  return { store: sanitizeFlashcardStore(body), reviews: sanitizeReviewStore(reviews) };
+  return {
+    store: sanitizeFlashcardStore(body),
+    reviews: sanitizeReviewStore(record.reviews),
+    settings: sanitizeSyncedSettings(record.settings)
+  };
 }
 
 export async function createFlashcardFile(

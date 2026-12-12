@@ -39,6 +39,7 @@ export const flashcards = {
   driveSignIn: 'Sign in with Google',
   driveWhatCollections: 'Các collection bạn tự tạo',
   driveWhatReviews: 'Danh sách ôn tập và tiến độ ôn',
+  driveWhatSettings: 'Cài đặt của bạn, như furigana, tốc độ đọc và mặt trước của card',
   driveWhatPrivate: 'Lưu trong thư mục riêng của ứng dụng trên Drive, không lẫn với file của bạn',
   driveLastSync: 'Đồng bộ lần cuối: {time}',
   driveNeverSynced: 'Chưa đồng bộ trên trình duyệt này',
@@ -46,13 +47,13 @@ export const flashcards = {
   driveSync: 'Sync with Google Drive',
   driveSyncFromDrive: 'Dùng bản trên Google Drive',
   driveSyncFromDriveBody:
-    'Thay collection và tiến độ ôn tập trên trình duyệt bằng bản trên Google Drive.',
+    'Thay collection, tiến độ ôn tập và cài đặt trên trình duyệt bằng bản trên Google Drive.',
   driveSyncFromBrowser: 'Dùng bản trên trình duyệt',
   driveSyncFromBrowserBody:
-    'Thay bản trên Google Drive bằng collection và tiến độ ôn tập trên trình duyệt.',
+    'Thay bản trên Google Drive bằng collection, tiến độ ôn tập và cài đặt trên trình duyệt.',
   driveSyncMerge: 'Gộp cả hai bản',
   driveSyncMergeBody:
-    'Giữ collection của cả hai bên. Card trong cùng một collection được gộp lại, và mỗi card giữ lần ôn gần nhất.',
+    'Giữ collection của cả hai bên. Card trong cùng một collection được gộp lại, và mỗi card giữ lần ôn gần nhất. Mỗi cài đặt giữ lần đổi gần nhất.',
   driveSyncing: 'Đang đồng bộ...',
   driveSyncDone: 'Đồng bộ thành công.',
   driveLoading: 'Đang kết nối...',

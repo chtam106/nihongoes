@@ -16,6 +16,7 @@ import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
 import GoogleIcon from '@mui/icons-material/Google';
 import LockOutlined from '@mui/icons-material/LockOutlined';
 import StyleOutlined from '@mui/icons-material/StyleOutlined';
+import TuneOutlined from '@mui/icons-material/TuneOutlined';
 import {
   Avatar,
   Box,
@@ -60,6 +61,12 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import type { Locale } from '@/types/i18n.ts';
 import type { GoogleTokenClient } from '@/types/google-identity.ts';
 import {
+  mergeSyncedSettings,
+  readLocalSettings,
+  writeLocalSettings
+} from '@/utils/synced-settings.ts';
+import {
+  notifyStorageKey,
   readPersistedValue,
   usePersistentState,
   writeStorageItem
@@ -286,7 +293,7 @@ export function FlashcardDriveProvider({ children }: FlashcardDriveProviderProps
           const fileId = fileIdRef.current ?? (await findFlashcardFile(token));
           const remoteData = fileId
             ? await readFlashcardFile(token, fileId)
-            : { store: EMPTY_FLASHCARD_STORE, reviews: EMPTY_REVIEW_STORE };
+            : { store: EMPTY_FLASHCARD_STORE, reviews: EMPTY_REVIEW_STORE, settings: {} };
           const remote = remoteData.store;
 
           if (readDriveSession()?.token !== token) {
@@ -305,11 +312,20 @@ export function FlashcardDriveProvider({ children }: FlashcardDriveProviderProps
               : mode === 'local'
                 ? localReviews
                 : mergeReviewStores(localReviews, remoteData.reviews);
-          const nextData = { store: next, reviews: nextReviews };
+          const localSettings = readLocalSettings();
+          // Replacing this browser keeps a setting the Drive copy does not have yet.
+          const nextSettings =
+            mode === 'local'
+              ? localSettings
+              : mode === 'drive'
+                ? { ...localSettings, ...remoteData.settings }
+                : mergeSyncedSettings(localSettings, remoteData.settings);
+          const nextData = { store: next, reviews: nextReviews, settings: nextSettings };
 
           if (mode !== 'local') {
             writeStorageItem(FLASHCARD_COLLECTIONS_KEY, JSON.stringify(next));
             writeStorageItem(FLASHCARD_REVIEWS_KEY, JSON.stringify(nextReviews));
+            writeLocalSettings(nextSettings).forEach(notifyStorageKey);
           }
 
           if (readDriveSession()?.token !== token) {
@@ -406,6 +422,7 @@ function timeAgo(timestamp: number, locale: Locale, now = Date.now()) {
 const SYNCED_ITEMS = [
   { icon: StyleOutlined, label: 'flashcards.driveWhatCollections' },
   { icon: EventRepeatOutlined, label: 'flashcards.driveWhatReviews' },
+  { icon: TuneOutlined, label: 'flashcards.driveWhatSettings' },
   { icon: LockOutlined, label: 'flashcards.driveWhatPrivate' }
 ] as const;
 

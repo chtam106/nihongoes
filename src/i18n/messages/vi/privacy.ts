@@ -29,7 +29,7 @@ export const privacy = {
   },
   other: {
     title: 'Dữ liệu không lấy từ Google',
-    body: 'Lựa chọn Word first hoặc Meaning first, ngôn ngữ trang, và furigana nằm trên trình duyệt này. Chúng không được gửi lên Google Drive.'
+    body: 'Khi bạn đồng bộ, cài đặt (như furigana, tốc độ đọc, mặt trước của flashcard) được lưu trong cùng file trên Google Drive. Giọng đọc và ngôn ngữ trang chỉ nằm trên trình duyệt này, không được gửi lên Google Drive.'
   },
   contact: {
     title: 'Liên hệ',

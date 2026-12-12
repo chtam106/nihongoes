@@ -1,6 +1,8 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import { storageKey } from '@/constants/site.ts';
+import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import ExpandLessIcon from '@mui/icons-material/ExpandLess';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
@@ -41,6 +43,13 @@ import {
 import { elevatedSurfaceSx, subtleSurfaceSx, tonalSurfaceSx } from '@/theme/surfaces.ts';
 
 type RadicalSort = 'default' | 'usage';
+
+/** The sort picked on this page, kept between visits (and synced with the settings). */
+const RADICAL_SORT_KEY = storageKey('RADICAL_SORT');
+
+function sanitizeRadicalSort(value: unknown): RadicalSort {
+  return value === 'usage' ? 'usage' : 'default';
+}
 
 // Colors that connect each part of the sample card to its explanation.
 const PART_COLORS = {
@@ -354,7 +363,11 @@ function RadicalCardGrid({ items, activeIndex, usage }: RadicalCardGridProps) {
 function KanjiRadicalsPage({ usage, defaults }: KanjiRadicalsPageProps) {
   const { t } = useTranslation();
   const hash = typeof window === 'undefined' ? '' : window.location.hash;
-  const [sort, setSort] = useState<RadicalSort>('default');
+  const [sort, setSort] = usePersistentState<RadicalSort>(
+    RADICAL_SORT_KEY,
+    'default',
+    sanitizeRadicalSort
+  );
   const groups = useMemo(() => groupRadicalsByStrokes(), []);
   const byUsage = useMemo(
     () =>

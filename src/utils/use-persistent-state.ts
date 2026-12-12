@@ -1,4 +1,5 @@
 import { useCallback, useSyncExternalStore } from 'react';
+import { markSettingChanged } from '@/utils/synced-settings.ts';
 
 /**
  * Kebab-case keys written before localStorage names moved to UPPER_SNAKE_CASE.
@@ -78,6 +79,7 @@ export function writeStorageItem(key: string, value: string) {
   try {
     window.localStorage.setItem(key, value);
     dropLegacyStorageKey(key);
+    markSettingChanged(key);
   } catch {
     // Ignore quota/availability errors - persistence is best-effort.
   }
@@ -91,6 +93,7 @@ export function removeStorageItem(key: string) {
   try {
     window.localStorage.removeItem(key);
     dropLegacyStorageKey(key);
+    markSettingChanged(key);
   } catch {
     // Ignore quota/availability errors - persistence is best-effort.
   }
@@ -164,6 +167,12 @@ function getClientSnapshot<T>(key: string, fallback: T, sanitize: (value: unknow
 
 function notify(key: string) {
   listeners.get(key)?.forEach((listener) => listener());
+}
+
+/** Re-read `key` in every `usePersistentState` hook after it was written outside them. */
+export function notifyStorageKey(key: string) {
+  snapshots.delete(key);
+  notify(key);
 }
 
 function subscribeKey(key: string, callback: () => void) {
