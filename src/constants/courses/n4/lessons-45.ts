@@ -625,19 +625,31 @@ export const n4Lesson45: Lesson = {
           ]
         },
         {
-          jp: '冬なのに、桜が 咲いていますね。……あれは 桜じゃ なくて、梅ですよ。',
-          romaji: 'Fuyu na noni, sakura ga saite imasu ne. ……Are wa sakura ja nakute, ume desu yo.',
+          jp: '冬なのに、桜が 咲いていますね。',
+          romaji: 'Fuyu na noni, sakura ga saite imasu ne.',
           meaning: {
-            en: 'It is winter, yet the cherry trees are blooming. ...Those are not cherry blossoms, they are plum blossoms.',
-            vi: 'Mùa đông vậy mà hoa anh đào nở nhỉ. ...Đó không phải hoa anh đào đâu, là hoa mơ đấy.'
+            en: 'It is winter, yet the cherry trees are blooming.',
+            vi: 'Mùa đông vậy mà hoa anh đào nở nhỉ.'
           },
           ruby: [
             { base: '冬', reading: 'ふゆ' },
             { base: '桜', reading: 'さくら' },
-            { base: '咲', reading: 'さ' },
+            { base: '咲', reading: 'さ' }
+          ],
+          dialogueGroup: 'qa-11-45'
+        },
+        {
+          jp: 'あれは 桜じゃ なくて、梅ですよ。',
+          romaji: 'Are wa sakura ja nakute, ume desu yo.',
+          meaning: {
+            en: 'Those are not cherry blossoms, they are plum blossoms.',
+            vi: 'Đó không phải hoa anh đào đâu, là hoa mơ đấy.'
+          },
+          ruby: [
             { base: '桜', reading: 'さくら' },
             { base: '梅', reading: 'うめ' }
-          ]
+          ],
+          dialogueGroup: 'qa-11-45'
         }
       ]
     }

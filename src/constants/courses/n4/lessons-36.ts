@@ -602,25 +602,6 @@ export const n4Lesson36: Lesson = {
     },
     {
       pattern: 'V-dict / ない ようになりました',
-      answers: {
-        examples: [
-          {
-            jp: 'はい、やっと 弾ける ようになりました。',
-            romaji: 'Hai, yatto hikeru yō ni narimashita.',
-            meaning: {
-              en: 'Yes, I can finally play it.',
-              vi: 'Rồi, cuối cùng tôi cũng chơi được.'
-            },
-            ruby: [{ base: '弾', reading: 'ひ' }]
-          },
-          {
-            jp: 'いいえ、まだ 弾けません。',
-            romaji: 'Iie, mada hikemasen.',
-            meaning: { en: "No, I still can't play it.", vi: 'Chưa, tôi vẫn chưa chơi được.' },
-            ruby: [{ base: '弾', reading: 'ひ' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '日本語が 話せる ように なりました。',
@@ -691,7 +672,8 @@ export const n4Lesson36: Lesson = {
           ruby: [
             { base: '曲', reading: 'きょく' },
             { base: '弾', reading: 'ひ' }
-          ]
+          ],
+          dialogueGroup: 'chopin'
         },
         {
           jp: '……いいえ、まだ 弾けません。',
@@ -700,7 +682,8 @@ export const n4Lesson36: Lesson = {
             en: '...No, I still cannot play them.',
             vi: '...Chưa, tôi vẫn chưa đánh được.'
           },
-          ruby: [{ base: '弾', reading: 'ひ' }]
+          ruby: [{ base: '弾', reading: 'ひ' }],
+          dialogueGroup: 'chopin'
         }
       ]
     },

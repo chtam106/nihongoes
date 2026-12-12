@@ -684,6 +684,15 @@ export const n5Lesson21: Lesson = {
       answers: {
         examples: [
           {
+            jp: 'パーティーに 行くでしょう？',
+            romaji: 'Pātī ni iku deshō?',
+            meaning: {
+              en: "You're going to the party, right?",
+              vi: 'Bạn sẽ đi dự tiệc đúng không?'
+            },
+            ruby: [{ base: '行', reading: 'い' }]
+          },
+          {
             jp: 'ええ、行きますよ。',
             romaji: 'Ee, ikimasu yo.',
             meaning: { en: 'Yes, I am.', vi: 'Ừ, tôi đi chứ.' },

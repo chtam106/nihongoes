@@ -926,32 +926,6 @@ export const n5Lesson7: Lesson = {
     },
     {
       pattern: 'N [は] / N [を]',
-      answers: {
-        explanation: {
-          en: 'Accept an offer with お願いします; decline politely with けっこうです.',
-          vi: 'Nhận lời mời bằng お願いします; từ chối lịch sự bằng けっこうです.'
-        },
-        explanationRuby: [{ base: '願', reading: 'ねが' }],
-        examples: [
-          {
-            jp: 'ええ、お願いします。',
-            romaji: 'Ee, onegai shimasu.',
-            meaning: { en: 'Yes, please.', vi: 'Vâng, cho tôi xin.' },
-            ruby: [{ base: '願', reading: 'ねが' }]
-          },
-          {
-            jp: 'いいえ、けっこうです。',
-            romaji: 'Iie, kekkō desu.',
-            meaning: { en: 'No, thank you.', vi: 'Không, cảm ơn.' }
-          },
-          {
-            jp: 'はい、書きます。',
-            romaji: 'Hai, kakimasu.',
-            meaning: { en: 'Yes, I do.', vi: 'Có, tôi có viết.' },
-            ruby: [{ base: '書', reading: 'か' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'コーヒーは いかがですか。',

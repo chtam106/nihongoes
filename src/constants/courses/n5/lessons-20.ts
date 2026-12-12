@@ -453,26 +453,6 @@ export const n5Lesson20: Lesson = {
     },
     {
       pattern: 'Particle omission',
-      answers: {
-        examples: [
-          {
-            jp: 'こっち 行こう。',
-            romaji: 'Kocchi ikō.',
-            meaning: { en: "Let's go this way.", vi: 'Đi lối này đi.' },
-            ruby: [{ base: '行', reading: 'い' }]
-          },
-          {
-            jp: 'うん、した。',
-            romaji: 'Un, shita.',
-            meaning: { en: 'Yeah, I did.', vi: 'Ừ, gọi rồi.' }
-          },
-          {
-            jp: 'ううん、まだ。',
-            romaji: 'Uun, mada.',
-            meaning: { en: 'No, not yet.', vi: 'Chưa, vẫn chưa.' }
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'お茶 飲む？',

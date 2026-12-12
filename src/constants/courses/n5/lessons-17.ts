@@ -814,6 +814,20 @@ export const n5Lesson17: Lesson = {
       answers: {
         examples: [
           {
+            jp: '明日 出張しなくても いいですか。',
+            romaji: 'Ashita shutchō shinakute mo ii desu ka.',
+            meaning: {
+              en: 'Do I not have to go on a business trip tomorrow?',
+              vi: 'Ngày mai tôi không cần đi công tác phải không?'
+            },
+            ruby: [
+              { base: '明', reading: 'あ' },
+              { base: '日', reading: 'した' },
+              { base: '出', reading: 'しゅっ' },
+              { base: '張', reading: 'ちょう' }
+            ]
+          },
+          {
             jp: 'はい、出張しなくても いいです。',
             romaji: 'Hai, shutchō shinakute mo ii desu.',
             meaning: { en: "Yes, you don't have to go.", vi: 'Ừ, không đi công tác cũng được.' },

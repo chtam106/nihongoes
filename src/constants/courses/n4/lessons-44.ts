@@ -734,15 +734,6 @@ export const n4Lesson44: Lesson = {
     },
     {
       pattern: 'N に します',
-      answers: {
-        examples: [
-          {
-            jp: 'ツインに します。',
-            romaji: 'Tsuin ni shimasu.',
-            meaning: { en: "I'll take a twin.", vi: 'Tôi chọn phòng đôi.' }
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '飲み物は コーヒーに します。',

@@ -686,22 +686,6 @@ export const n5Lesson9: Lesson = {
   grammar: [
     {
       pattern: 'N が あります / わかります / 好きです / 嫌いです / 上手です / 下手です',
-      answers: {
-        examples: [
-          {
-            jp: 'はい、好きです。',
-            romaji: 'Hai, suki desu.',
-            meaning: { en: 'Yes, I do.', vi: 'Có, tôi thích.' },
-            ruby: [{ base: '好', reading: 'す' }]
-          },
-          {
-            jp: 'いいえ、あまり 好きじゃ ありません。',
-            romaji: 'Iie, amari suki ja arimasen.',
-            meaning: { en: "No, I don't like it much.", vi: 'Không, tôi không thích lắm.' },
-            ruby: [{ base: '好', reading: 'す' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'マリアさんは 料理が 上手です。',
@@ -815,13 +799,15 @@ export const n5Lesson9: Lesson = {
           ruby: [
             { base: '酒', reading: 'さけ' },
             { base: '好', reading: 'す' }
-          ]
+          ],
+          dialogueGroup: 'sake'
         },
         {
           jp: 'いいえ、好きじゃ ありません。',
           romaji: 'Iie, suki ja arimasen.',
           meaning: { en: 'No, I do not like it.', vi: 'Không, tôi không thích.' },
-          ruby: [{ base: '好', reading: 'す' }]
+          ruby: [{ base: '好', reading: 'す' }],
+          dialogueGroup: 'sake'
         }
       ]
     },
@@ -861,13 +847,15 @@ export const n5Lesson9: Lesson = {
           jp: 'どんな スポーツが 好きですか。',
           romaji: 'Donna supōtsu ga suki desu ka.',
           meaning: { en: 'What sports do you like?', vi: 'Anh/Chị thích môn thể thao nào?' },
-          ruby: [{ base: '好', reading: 'す' }]
+          ruby: [{ base: '好', reading: 'す' }],
+          dialogueGroup: 'sport'
         },
         {
           jp: 'サッカーが 好きです。',
           romaji: 'Sakkā ga suki desu.',
           meaning: { en: 'I like soccer.', vi: 'Tôi thích bóng đá.' },
-          ruby: [{ base: '好', reading: 'す' }]
+          ruby: [{ base: '好', reading: 'す' }],
+          dialogueGroup: 'sport'
         }
       ]
     },
@@ -1006,32 +994,6 @@ export const n5Lesson9: Lesson = {
     },
     {
       pattern: '～から、～',
-      answers: {
-        examples: [
-          {
-            jp: 'はい、毎朝 読みます。',
-            romaji: 'Hai, maiasa yomimasu.',
-            meaning: { en: 'Yes, I read it every morning.', vi: 'Có, sáng nào tôi cũng đọc.' },
-            ruby: [
-              { base: '毎', reading: 'まい' },
-              { base: '朝', reading: 'あさ' },
-              { base: '読', reading: 'よ' }
-            ]
-          },
-          {
-            jp: 'いいえ、読みません。忙しいですから。',
-            romaji: 'Iie, yomimasen. Isogashii desu kara.',
-            meaning: {
-              en: "No, I don't. Because I'm busy.",
-              vi: 'Không, tôi không đọc. Vì tôi bận.'
-            },
-            ruby: [
-              { base: '読', reading: 'よ' },
-              { base: '忙', reading: 'いそが' }
-            ]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '用事が ありますから、早く 帰ります。',
@@ -1146,7 +1108,8 @@ export const n5Lesson9: Lesson = {
             { base: '新', reading: 'しん' },
             { base: '聞', reading: 'ぶん' },
             { base: '読', reading: 'よ' }
-          ]
+          ],
+          dialogueGroup: 'paper'
         },
         {
           jp: '時間が ありませんから。',
@@ -1155,7 +1118,8 @@ export const n5Lesson9: Lesson = {
           ruby: [
             { base: '時', reading: 'じ' },
             { base: '間', reading: 'かん' }
-          ]
+          ],
+          dialogueGroup: 'paper'
         },
         {
           jp: 'きょうは 早く 帰ります。',

@@ -886,22 +886,31 @@ export const n4Lesson33: Lesson = {
           ]
         },
         {
-          jp: 'この マークは どういう 意味ですか。……洗濯機で 洗える という 意味です。',
-          romaji: 'Kono māku wa dō iu imi desu ka. ……Sentakuki de araeru to iu imi desu.',
-          meaning: {
-            en: 'What does this mark mean? ...It means it can be washed in a washing machine.',
-            vi: 'Ký hiệu này nghĩa là gì? ...Nghĩa là giặt được bằng máy giặt.'
-          },
+          jp: 'この マークは どういう 意味ですか。',
+          romaji: 'Kono māku wa dō iu imi desu ka.',
+          meaning: { en: 'What does this mark mean?', vi: 'Ký hiệu này nghĩa là gì?' },
           ruby: [
             { base: '意', reading: 'い' },
-            { base: '味', reading: 'み' },
+            { base: '味', reading: 'み' }
+          ],
+          dialogueGroup: 'qa-10-33'
+        },
+        {
+          jp: '洗濯機で 洗える という 意味です。',
+          romaji: 'Sentakuki de araeru to iu imi desu.',
+          meaning: {
+            en: 'It means it can be washed in a washing machine.',
+            vi: 'Nghĩa là giặt được bằng máy giặt.'
+          },
+          ruby: [
             { base: '洗', reading: 'せん' },
             { base: '濯', reading: 'たく' },
             { base: '機', reading: 'き' },
             { base: '洗', reading: 'あ' },
             { base: '意', reading: 'い' },
             { base: '味', reading: 'み' }
-          ]
+          ],
+          dialogueGroup: 'qa-10-33'
         }
       ]
     },

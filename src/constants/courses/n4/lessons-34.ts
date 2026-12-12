@@ -739,15 +739,6 @@ export const n4Lesson34: Lesson = {
     },
     {
       pattern: 'N の／V-た あとで、V',
-      answers: {
-        examples: [
-          {
-            jp: 'ええ、いいですね。',
-            romaji: 'Ee, ii desu ne.',
-            meaning: { en: 'Sure, sounds good.', vi: 'Ừ, hay đấy.' }
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '授業の あとで、図書館へ 行きます。',

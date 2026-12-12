@@ -1077,7 +1077,8 @@ export const n5Lesson8: Lesson = {
             { base: '奈', reading: 'な' },
             { base: '良', reading: 'ら' },
             { base: '町', reading: 'まち' }
-          ]
+          ],
+          dialogueGroup: 'nara'
         },
         {
           jp: '……古い 町です。',
@@ -1086,7 +1087,8 @@ export const n5Lesson8: Lesson = {
           ruby: [
             { base: '古', reading: 'ふる' },
             { base: '町', reading: 'まち' }
-          ]
+          ],
+          dialogueGroup: 'nara'
         },
         {
           jp: 'さくら大学は どんな 大学ですか。',
