@@ -319,7 +319,7 @@ export function FlipCard({
         }
       : { pointerEvents: 'none' };
 
-  const pressRef = useRef<{ x: number; y: number } | null>(null);
+  const pressRef = useRef<{ x: number; y: number; hadSelection: boolean } | null>(null);
 
   const handleFlip = (event?: MouseEvent<HTMLElement>) => {
     const selection = window.getSelection();
@@ -340,9 +340,11 @@ export function FlipCard({
       return;
     }
 
-    // A plain click flips the card and drops a highlight left on it.
-    if (selectedHere) {
+    // A click while text on the card was highlighted only drops the highlight (the
+    // browser may already have collapsed it by now); the next click flips the card.
+    if (selectedHere || (event && press?.hadSelection)) {
       selection?.removeAllRanges();
+      return;
     }
 
     setOwnFlipped(!flipped);
@@ -366,7 +368,16 @@ export function FlipCard({
       // Flipping back and forth fast is a double or triple click, which would select the
       // word or the whole face. A single press still starts a drag selection.
       onMouseDown={(event) => {
-        pressRef.current = { x: event.clientX, y: event.clientY };
+        const selection = window.getSelection();
+        pressRef.current = {
+          x: event.clientX,
+          y: event.clientY,
+          hadSelection: Boolean(
+            hasTextSelection() &&
+            selection?.anchorNode &&
+            event.currentTarget.contains(selection.anchorNode)
+          )
+        };
 
         if (event.detail > 1) {
           event.preventDefault();
