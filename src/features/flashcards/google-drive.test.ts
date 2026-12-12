@@ -12,7 +12,8 @@ const reviews = {
   newDay: 20_000,
   newCount: 1
 };
-const data = { store, reviews };
+const settings = { NIHONGOES_FLASHCARD_AUTO_SPEAK: { value: 'true', at: 1_000 } };
+const data = { store, reviews, settings };
 
 function mockFetch(response: { ok?: boolean; status?: number; json: unknown }) {
   const fetchMock = vi.fn(async (...args: [RequestInfo | URL, RequestInit?]) => {
@@ -65,12 +66,19 @@ describe('Google Drive flashcard file', () => {
         overrides: [{ id: 'mine', name: 'Verbs', cards: [{ id: '1:0', type: 'vocab' }] }],
         hidden: []
       },
-      reviews: { cards: {}, newDay: 0, newCount: 0 }
+      reviews: { cards: {}, newDay: 0, newCount: 0 },
+      settings: {}
     });
   });
 
-  it('reads review progress saved next to the collections', async () => {
-    mockFetch({ json: { ...store, reviews } });
+  it('reads review progress and settings saved next to the collections', async () => {
+    mockFetch({
+      json: {
+        ...store,
+        reviews,
+        settings: { ...settings, NIHONGOES_LAST_PAGE: { value: '/', at: 1 } }
+      }
+    });
 
     await expect(readFlashcardFile('token', 'file-1')).resolves.toEqual(data);
   });
@@ -88,6 +96,7 @@ describe('Google Drive flashcard file', () => {
     expect(body).toContain('"parents":["appDataFolder"]');
     expect(body).toContain('"id":"mine"');
     expect(body).toContain('"reviews":{"cards":{"1:0"');
+    expect(body).toContain('"settings":{"NIHONGOES_FLASHCARD_AUTO_SPEAK"');
   });
 
   it('updates an existing file', async () => {

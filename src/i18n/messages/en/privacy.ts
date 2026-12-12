@@ -29,7 +29,7 @@ export const privacy = {
   },
   other: {
     title: 'Data that does not come from Google',
-    body: 'Choices such as Word first or Meaning first, the site language, and furigana stay in this browser. They are not sent to Google Drive.'
+    body: 'When you sync, settings such as furigana, reading speed and the flashcard front side are saved in the same Google Drive file. The voice and the site language stay in this browser and are not sent to Google Drive.'
   },
   contact: {
     title: 'Contact',
