@@ -1,6 +1,13 @@
 'use client';
 
-import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
+import {
+  useEffect,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type MouseEvent,
+  type ReactNode
+} from 'react';
 import AutoAwesomeOutlined from '@mui/icons-material/AutoAwesomeOutlined';
 import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
 import TranslateOutlined from '@mui/icons-material/TranslateOutlined';
@@ -36,10 +43,13 @@ import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
 import { shuffle } from '@/utils/shuffle.ts';
 import { speakJapanese } from '@/utils/speech.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
+import { hasTextSelection } from '@/utils/text-selection.ts';
 import { useSwipe } from '@/utils/use-swipe.ts';
 import type { FlashcardFront } from '@/types/course.ts';
 
 const FLIP_MS = 480;
+/** A press that moves further than this before the click is a drag to select text. */
+const DRAG_SELECT_PX = 4;
 
 // Both faces share one grid cell, so the card grows to fit the longer face
 // instead of letting a long phrase spill out. Vertical padding clears the
@@ -297,7 +307,44 @@ export function FlipCard({
   const flipped = controlledFlipped ?? ownFlipped;
   const back: FlashcardFront = front === 'ja' ? 'meaning' : 'ja';
 
-  const handleFlip = () => {
+  // The face showing takes the mouse so its text can be selected; the hidden one stays out of the way.
+  const shownFace = flipped ? 'back' : 'front';
+  const faceSelectSx = (face: 'front' | 'back') =>
+    shownFace === face
+      ? {
+          pointerEvents: 'auto',
+          cursor: 'text',
+          // Touch keeps the long press for the card menu.
+          '@media (pointer: fine)': { userSelect: 'text', WebkitUserSelect: 'text' }
+        }
+      : { pointerEvents: 'none' };
+
+  const pressRef = useRef<{ x: number; y: number } | null>(null);
+
+  const handleFlip = (event?: MouseEvent<HTMLElement>) => {
+    const selection = window.getSelection();
+    const selectedHere = Boolean(
+      event &&
+      hasTextSelection() &&
+      selection?.anchorNode &&
+      event.currentTarget.contains(selection.anchorNode)
+    );
+    const press = pressRef.current;
+    const dragged =
+      event && press
+        ? Math.hypot(event.clientX - press.x, event.clientY - press.y) > DRAG_SELECT_PX
+        : false;
+
+    // A drag that highlighted text on the card selects it; it does not flip the card.
+    if (selectedHere && dragged) {
+      return;
+    }
+
+    // A plain click flips the card and drops a highlight left on it.
+    if (selectedHere) {
+      selection?.removeAllRanges();
+    }
+
     setOwnFlipped(!flipped);
     onFlip?.(!flipped);
   };
@@ -316,6 +363,15 @@ export function FlipCard({
       aria-pressed={flipped}
       aria-label={t('course.vocabIndexFlashcardsHint')}
       onClick={handleFlip}
+      // Flipping back and forth fast is a double or triple click, which would select the
+      // word or the whole face. A single press still starts a drag selection.
+      onMouseDown={(event) => {
+        pressRef.current = { x: event.clientX, y: event.clientY };
+
+        if (event.detail > 1) {
+          event.preventDefault();
+        }
+      }}
       onKeyDown={handleCardKeyDown}
       sx={{
         position: 'relative',
@@ -324,7 +380,7 @@ export function FlipCard({
         minHeight: FLASHCARD_MIN_HEIGHT,
         transformStyle: 'preserve-3d',
         cursor: 'pointer',
-        // A tap or drag on the card flips or swipes it; it never selects the text.
+        // A tap or swipe flips or moves the card; a mouse can select the text of the face showing.
         userSelect: 'none',
         WebkitUserSelect: 'none',
         WebkitTouchCallout: 'none',
@@ -340,9 +396,9 @@ export function FlipCard({
           faceSx,
           {
             transform: flipped ? 'rotateY(180deg)' : 'rotateY(0deg)',
-            pointerEvents: 'none',
             zIndex: flipped ? 0 : 1
-          }
+          },
+          faceSelectSx('front')
         ]}
       >
         <FlashcardFace
@@ -362,9 +418,9 @@ export function FlipCard({
           faceSx,
           {
             transform: flipped ? 'rotateY(0deg)' : 'rotateY(-180deg)',
-            pointerEvents: 'none',
             zIndex: flipped ? 1 : 0
-          }
+          },
+          faceSelectSx('back')
         ]}
       >
         <FlashcardFace

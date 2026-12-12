@@ -67,6 +67,8 @@ export function GrammarPatternChip({ point }: GrammarPatternChipProps) {
         onClick={stop}
         onPointerDown={stop}
         onKeyDown={stop}
+        // Selecting text and right-clicking opens the study menu, as on any page.
+        data-selection-menu=""
         scroll="body"
         maxWidth="md"
         fullWidth
