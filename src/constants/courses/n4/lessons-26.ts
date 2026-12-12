@@ -586,11 +586,19 @@ export const n4Lesson26: Lesson = {
       pattern: 'Plain form ＋ んです',
       flashcardSentences: [
         {
-          jp: 'どうしたんですか。……かぜを 引いたんです。',
-          romaji: 'Dō shita n desu ka. ...Kaze o hiita n desu.',
+          jp: 'どうしたんですか。',
+          romaji: 'Dō shita n desu ka.',
           meaning: {
-            en: "What's wrong? ...I've caught a cold. (asking about and explaining a situation, with concern)",
-            vi: 'Bạn sao vậy? ...Tôi bị cảm. (hỏi và giải thích tình huống, giọng quan tâm)'
+            en: "What's wrong? (asking about the situation, with concern)",
+            vi: 'Bạn sao vậy? (hỏi tình huống, giọng quan tâm)'
+          }
+        },
+        {
+          jp: 'かぜを 引いたんです。',
+          romaji: 'Kaze o hiita n desu.',
+          meaning: {
+            en: 'I\'ve caught a cold. (explaining, answer to "What\'s wrong?")',
+            vi: 'Tôi bị cảm. (giải thích lý do, trả lời câu "Bạn sao vậy?")'
           },
           ruby: [{ base: '引', reading: 'ひ' }]
         }
