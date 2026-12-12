@@ -664,6 +664,12 @@ export const n4Lesson27: Lesson = {
             romaji: '……Iie, yomemasen.',
             meaning: { en: '...No, I cannot.', vi: '...Không, tôi không đọc được.' },
             ruby: [{ base: '読', reading: 'よ' }]
+          },
+          {
+            jp: 'はい、読めます。',
+            romaji: 'Hai, yomemasu.',
+            meaning: { en: 'Yes, I can.', vi: 'Có, tôi đọc được.' },
+            ruby: [{ base: '読', reading: 'よ' }]
           }
         ]
       }

@@ -587,6 +587,22 @@ export const n5Lesson13: Lesson = {
   grammar: [
     {
       pattern: 'N が 欲しい',
+      answers: {
+        examples: [
+          {
+            jp: 'はい、欲しいです。',
+            romaji: 'Hai, hoshii desu.',
+            meaning: { en: 'Yes, I do.', vi: 'Có, tôi muốn có.' },
+            ruby: [{ base: '欲', reading: 'ほ' }]
+          },
+          {
+            jp: 'いいえ、欲しくないです。',
+            romaji: 'Iie, hoshiku nai desu.',
+            meaning: { en: "No, I don't.", vi: 'Không, tôi không muốn.' },
+            ruby: [{ base: '欲', reading: 'ほ' }]
+          }
+        ]
+      },
       flashcardSentences: [
         {
           jp: '私は 新しい パソコンが 欲しいです。',

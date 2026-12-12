@@ -567,6 +567,18 @@ export const n4Lesson39: Lesson = {
             jp: 'ええ、いいですよ。',
             romaji: 'Ee, ii desu yo.',
             meaning: { en: 'Sure.', vi: 'Vâng, được chứ.' }
+          },
+          {
+            jp: 'すみません、英語は ちょっと……。',
+            romaji: 'Sumimasen, eigo wa chotto...',
+            meaning: {
+              en: 'Sorry, English is a bit...',
+              vi: 'Xin lỗi, tiếng Anh thì tôi hơi kém...'
+            },
+            ruby: [
+              { base: '英', reading: 'えい' },
+              { base: '語', reading: 'ご' }
+            ]
           }
         ]
       },

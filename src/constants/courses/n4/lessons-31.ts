@@ -551,6 +551,16 @@ export const n4Lesson31: Lesson = {
             jp: 'うん、ありがとう。',
             romaji: 'Un, arigatō.',
             meaning: { en: 'Yeah, thanks.', vi: 'Ừ, cảm ơn nhé.' }
+          },
+          {
+            jp: 'ううん、大丈夫。',
+            romaji: 'Uun, daijōbu.',
+            meaning: { en: "No, I'm fine.", vi: 'Không, không sao đâu.' },
+            ruby: [
+              { base: '大', reading: 'だい' },
+              { base: '丈', reading: 'じょう' },
+              { base: '夫', reading: 'ぶ' }
+            ]
           }
         ]
       },
@@ -800,6 +810,22 @@ export const n4Lesson31: Lesson = {
     },
     {
       pattern: 'まだ V-て いません',
+      answers: {
+        examples: [
+          {
+            jp: 'はい、もう 書きました。',
+            romaji: 'Hai, mō kakimashita.',
+            meaning: { en: 'Yes, I already wrote it.', vi: 'Rồi, tôi viết xong rồi.' },
+            ruby: [{ base: '書', reading: 'か' }]
+          },
+          {
+            jp: 'いいえ、まだ 書いて いません。',
+            romaji: 'Iie, mada kaite imasen.',
+            meaning: { en: "No, I haven't written it yet.", vi: 'Chưa, tôi vẫn chưa viết.' },
+            ruby: [{ base: '書', reading: 'か' }]
+          }
+        ]
+      },
       flashcardSentences: [
         {
           jp: '宿題は まだ して いません。',

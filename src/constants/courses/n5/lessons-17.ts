@@ -811,6 +811,28 @@ export const n5Lesson17: Lesson = {
     },
     {
       pattern: 'V-なくても いいです',
+      answers: {
+        examples: [
+          {
+            jp: 'はい、出張しなくても いいです。',
+            romaji: 'Hai, shutchō shinakute mo ii desu.',
+            meaning: { en: "Yes, you don't have to go.", vi: 'Ừ, không đi công tác cũng được.' },
+            ruby: [
+              { base: '出', reading: 'しゅっ' },
+              { base: '張', reading: 'ちょう' }
+            ]
+          },
+          {
+            jp: 'いいえ、出張しなければ なりません。',
+            romaji: 'Iie, shutchō shinakereba narimasen.',
+            meaning: { en: 'No, you have to go.', vi: 'Không, bạn phải đi công tác.' },
+            ruby: [
+              { base: '出', reading: 'しゅっ' },
+              { base: '張', reading: 'ちょう' }
+            ]
+          }
+        ]
+      },
       flashcardSentences: [
         {
           jp: 'あしたは 来なくても いいです。',

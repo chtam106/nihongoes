@@ -602,6 +602,25 @@ export const n4Lesson36: Lesson = {
     },
     {
       pattern: 'V-dict / ない ようになりました',
+      answers: {
+        examples: [
+          {
+            jp: 'はい、やっと 弾ける ようになりました。',
+            romaji: 'Hai, yatto hikeru yō ni narimashita.',
+            meaning: {
+              en: 'Yes, I can finally play it.',
+              vi: 'Rồi, cuối cùng tôi cũng chơi được.'
+            },
+            ruby: [{ base: '弾', reading: 'ひ' }]
+          },
+          {
+            jp: 'いいえ、まだ 弾けません。',
+            romaji: 'Iie, mada hikemasen.',
+            meaning: { en: "No, I still can't play it.", vi: 'Chưa, tôi vẫn chưa chơi được.' },
+            ruby: [{ base: '弾', reading: 'ひ' }]
+          }
+        ]
+      },
       flashcardSentences: [
         {
           jp: '日本語が 話せる ように なりました。',

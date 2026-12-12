@@ -1,17 +1,20 @@
 'use client';
 
 import { useState, type SyntheticEvent } from 'react';
+import ArrowForwardOutlined from '@mui/icons-material/ArrowForwardOutlined';
 import CloseOutlined from '@mui/icons-material/CloseOutlined';
 import InfoOutlined from '@mui/icons-material/InfoOutlined';
-import { Box, ButtonBase, Dialog, IconButton } from '@mui/material';
+import { Box, Button, ButtonBase, Dialog, IconButton } from '@mui/material';
+import { LocaleLink } from '@/components/locale-link';
 import { GrammarPointCard } from '@/components/grammar-point-card';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
-import type { GrammarPoint } from '@/types/course.ts';
+import type { GrammarFlashcardData } from '@/constants/flashcards/catalog.ts';
 import { formatGrammarPatternDisplay } from '@/utils/grammar-highlight.ts';
+import { isMobileOs } from '@/utils/mobile-os.ts';
 
 type GrammarPatternChipProps = {
-  point: GrammarPoint;
+  grammar: GrammarFlashcardData;
 };
 
 /** Keeps a press on the chip from flipping or swiping the flashcard under it. */
@@ -21,9 +24,12 @@ function stop(event: SyntheticEvent) {
 
 /**
  * A grammar flashcard's pattern as a grey pill with a details icon. Pressing it
- * opens the whole grammar point, as the lesson page shows it, in a modal.
+ * opens the whole grammar point, as the lesson page shows it, in a modal, with a
+ * link to that point on its lesson page (a new tab on a desktop OS, so the
+ * flashcard session stays put).
  */
-export function GrammarPatternChip({ point }: GrammarPatternChipProps) {
+export function GrammarPatternChip({ grammar }: GrammarPatternChipProps) {
+  const { point } = grammar;
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);
 
@@ -86,7 +92,23 @@ export function GrammarPatternChip({ point }: GrammarPatternChipProps) {
             }
           }}
         >
-          <GrammarPointCard point={point} />
+          <GrammarPointCard
+            point={point}
+            afterTitle={
+              <Button
+                component={LocaleLink}
+                to={grammar.path}
+                {...(isMobileOs() ? {} : { target: '_blank', rel: 'noopener' })}
+                endIcon={<ArrowForwardOutlined />}
+                sx={{ px: 1, ml: -1 }}
+              >
+                {t('flashcards.grammarInLesson', {
+                  course: `JLPT ${grammar.level.toUpperCase()}`,
+                  lesson: t('course.lessonLabel', { number: grammar.lessonNumber })
+                })}
+              </Button>
+            }
+          />
           <IconButton
             aria-label={t('flashcards.grammarDetailsClose')}
             onClick={() => setOpen(false)}

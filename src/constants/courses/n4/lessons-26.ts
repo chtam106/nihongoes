@@ -897,6 +897,16 @@ export const n4Lesson26: Lesson = {
     },
     {
       pattern: 'N は',
+      answers: {
+        examples: [
+          {
+            jp: 'ええ、よく 行きます。',
+            romaji: 'Ee, yoku ikimasu.',
+            meaning: { en: 'Yes, often.', vi: 'Có, tôi hay đi.' },
+            ruby: [{ base: '行', reading: 'い' }]
+          }
+        ]
+      },
       flashcardSentences: [
         {
           jp: '魚は あまり 食べないんです。',
