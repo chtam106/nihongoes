@@ -39,6 +39,7 @@ export const flashcards = {
   driveSignIn: 'Sign in with Google',
   driveWhatCollections: 'The collections you made',
   driveWhatReviews: 'Your review list and progress',
+  driveWhatSettings: 'Your settings, such as furigana, reading speed and the card front',
   driveWhatPrivate: 'Kept in a private app folder in your Drive, apart from your files',
   driveLastSync: 'Last synced {time}',
   driveNeverSynced: 'Not synced in this browser yet',
@@ -46,13 +47,13 @@ export const flashcards = {
   driveSync: 'Sync with Google Drive',
   driveSyncFromDrive: 'Use the Google Drive copy',
   driveSyncFromDriveBody:
-    'Replace the collections and review progress in this browser with the copy in Google Drive.',
+    'Replace the collections, review progress and settings in this browser with the copy in Google Drive.',
   driveSyncFromBrowser: 'Use this browser',
   driveSyncFromBrowserBody:
-    'Replace the Google Drive copy with the collections and review progress in this browser.',
+    'Replace the Google Drive copy with the collections, review progress and settings in this browser.',
   driveSyncMerge: 'Merge both copies',
   driveSyncMergeBody:
-    'Keep collections from both sides. Cards in the same collection are combined, and each card keeps its most recent review.',
+    'Keep collections from both sides. Cards in the same collection are combined, and each card keeps its most recent review. Each setting keeps its latest change.',
   driveSyncing: 'Syncing...',
   driveSyncDone: 'Sync succeeded.',
   driveLoading: 'Connecting...',

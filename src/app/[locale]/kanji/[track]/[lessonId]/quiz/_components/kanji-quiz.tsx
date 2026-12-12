@@ -3,6 +3,8 @@
 import { useEffect, useState, type MouseEvent } from 'react';
 import { Box, Paper, Stack, ToggleButton, ToggleButtonGroup, Typography } from '@mui/material';
 import { Heading } from '@/components/heading';
+import { storageKey } from '@/constants/site.ts';
+import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import { KanjiPracticeHeader } from '@/app/[locale]/kanji/[track]/[lessonId]/_components/kanji-practice-header';
 import { QuizMissList, type QuizMiss } from '@/components/quiz-miss-list';
 import { ResultNavLinks, ResultRetryButtons } from '@/features/course/result-actions';
@@ -23,6 +25,13 @@ import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
 import { useReviewMissedCards } from '@/features/flashcards/use-review-missed-cards.ts';
 
 type KanjiQuizDirection = 'meaning' | 'character';
+
+/** The quiz direction last picked, for every kanji lesson (synced with the settings). */
+const KANJI_QUIZ_DIRECTION_KEY = storageKey('KANJI_QUIZ_DIRECTION');
+
+function sanitizeKanjiQuizDirection(value: unknown): KanjiQuizDirection {
+  return value === 'character' ? 'character' : 'meaning';
+}
 
 function shuffle<T>(items: T[]): T[] {
   const copy = [...items];
@@ -298,7 +307,11 @@ type KanjiQuizPageProps = {
 
 function KanjiQuizPage({ trackSlug, trackName, lesson }: KanjiQuizPageProps) {
   const { locale, t } = useTranslation();
-  const [direction, setDirection] = useState<KanjiQuizDirection>('meaning');
+  const [direction, setDirection] = usePersistentState<KanjiQuizDirection>(
+    KANJI_QUIZ_DIRECTION_KEY,
+    'meaning',
+    sanitizeKanjiQuizDirection
+  );
 
   const handleDirectionChange = (
     _event: MouseEvent<HTMLElement>,
