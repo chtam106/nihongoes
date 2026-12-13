@@ -846,8 +846,8 @@ export const n4Lesson28: Lesson = {
           jp: 'たいてい 本を 読んで います。',
           romaji: 'Taitei hon o yonde imasu.',
           meaning: {
-            en: 'I usually read books.',
-            vi: 'Tôi thường đọc sách.'
+            en: 'I usually read books. (answer to "What do you do on your days off?")',
+            vi: 'Tôi thường đọc sách. (trả lời câu "Ngày nghỉ bạn thường làm gì?")'
           },
           ruby: [
             { base: '本', reading: 'ほん' },
@@ -983,8 +983,8 @@ export const n4Lesson28: Lesson = {
           jp: '部屋も 広いし、駅も 近いし、とても いいです。',
           romaji: 'Heya mo hiroi shi, eki mo chikai shi, totemo ii desu.',
           meaning: {
-            en: "The rooms are spacious, the station is close, it's great.",
-            vi: 'Phòng rộng, ga lại gần, rất tốt.'
+            en: 'The rooms are spacious, the station is close, it\'s great. (answer to "How is your new apartment?")',
+            vi: 'Phòng rộng, ga lại gần, rất tốt. (trả lời câu "Căn hộ mới thế nào?")'
           },
           ruby: [
             { base: '部', reading: 'へ' },

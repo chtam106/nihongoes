@@ -764,8 +764,8 @@ export const n4Lesson35: Lesson = {
           jp: '10時に 来れば いいですよ。',
           romaji: 'Jū-ji ni kureba ii desu yo.',
           meaning: {
-            en: "Come at ten and you'll be fine.",
-            vi: 'Bạn đến lúc 10 giờ là được.'
+            en: 'Come at ten and you\'ll be fine. (answer to "What time should I come?")',
+            vi: 'Bạn đến lúc 10 giờ là được. (trả lời câu "Tôi nên đến lúc mấy giờ?")'
           },
           ruby: [
             { base: '時', reading: 'じ' },

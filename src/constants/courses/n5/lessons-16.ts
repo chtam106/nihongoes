@@ -1103,8 +1103,8 @@ export const n5Lesson16: Lesson = {
           jp: '東京駅で 電車に 乗って、空港で 降ります。',
           romaji: 'Tōkyō-eki de densha ni notte, kūkō de orimasu.',
           meaning: {
-            en: 'Take a train at Tokyo Station and get off at the airport.',
-            vi: 'Lên tàu điện ở ga Tokyo rồi xuống ở sân bay.'
+            en: 'Take a train at Tokyo Station and get off at the airport. (answer to "How do I get to the airport?")',
+            vi: 'Lên tàu điện ở ga Tokyo rồi xuống ở sân bay. (trả lời câu "Đi đến sân bay bằng cách nào?")'
           },
           ruby: [
             { base: '東', reading: 'とう' },
@@ -1206,8 +1206,8 @@ export const n5Lesson16: Lesson = {
           jp: 'あの 背が 高い 人です。',
           romaji: 'Ano se ga takai hito desu.',
           meaning: {
-            en: "It's that tall person.",
-            vi: 'Là người cao cao kia.'
+            en: 'It\'s that tall person. (answer to "Which person is Mr. Tanaka?")',
+            vi: 'Là người cao cao kia. (trả lời câu "Người nào là anh Tanaka?")'
           },
           ruby: [
             { base: '背', reading: 'せ' },
@@ -1219,8 +1219,8 @@ export const n5Lesson16: Lesson = {
           jp: 'その 青い 傘です。',
           romaji: 'Sono aoi kasa desu.',
           meaning: {
-            en: "It's that blue umbrella.",
-            vi: 'Là cái ô màu xanh đó.'
+            en: 'It\'s that blue umbrella. (answer to "Which umbrella is Mr. Miller\'s?")',
+            vi: 'Là cái ô màu xanh đó. (trả lời câu "Cái ô của anh Miller là cái nào?")'
           },
           ruby: [
             { base: '青', reading: 'あお' },
