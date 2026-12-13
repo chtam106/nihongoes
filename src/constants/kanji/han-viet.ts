@@ -161,12 +161,20 @@ export function exampleHanViet(example: KanjiExample, map: Map<string, string>):
   return syllables.length > 0 ? syllables.join(' ') : null;
 }
 
-/** Each lesson with `hanViet` filled in on every example word that has one. */
-export function withExampleHanViet(lessons: KanjiLesson[], map: Map<string, string>) {
+/**
+ * Each lesson with `hanViet` filled in on every example word and every
+ * component part that has one.
+ */
+export function withHanViet(lessons: KanjiLesson[], map: Map<string, string>) {
   return lessons.map((lesson) => ({
     ...lesson,
     kanji: lesson.kanji.map((entry) => ({
       ...entry,
+      parts: entry.parts.map((part) => {
+        const hanViet = map.get(part.char);
+
+        return hanViet && !part.hanViet ? { ...part, hanViet } : part;
+      }),
       examples: entry.examples.map((example) => {
         const hanViet = exampleHanViet(example, map);
 

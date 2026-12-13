@@ -50,7 +50,7 @@ export const kanji = {
   reviewLesson: 'Review lesson',
   radicals: 'Radicals',
   radicalLabel: 'Radical',
-  componentsLabel: 'Components',
+  componentsLabel: 'Parts',
   componentsLegendHeading: 'What the component colors mean',
   componentsLegendSemantic: 'Green - a component that hints at the meaning.',
   componentsLegendPhonetic: 'Orange - a component that hints at the reading (sound).',
