@@ -573,6 +573,12 @@ export const n4Lesson27: Lesson = {
             vi: 'Không, tôi không bơi được. (trả lời câu "Bạn có bơi được không?")'
           },
           ruby: [{ base: '泳', reading: 'およ' }]
+        },
+        {
+          jp: '泳げますか。',
+          romaji: 'Oyogemasu ka.',
+          meaning: { en: 'Can you swim?', vi: 'Bạn có bơi được không?' },
+          ruby: [{ base: '泳', reading: 'およ' }]
         }
       ],
       highlights: ['られる'],
@@ -786,6 +792,11 @@ export const n4Lesson27: Lesson = {
             { base: '公', reading: 'こう' },
             { base: '園', reading: 'えん' }
           ]
+        },
+        {
+          jp: 'パンは もうすぐ できます。',
+          romaji: 'Pan wa mōsugu dekimasu.',
+          meaning: { en: 'The bread will be ready soon.', vi: 'Bánh mì sắp làm xong rồi.' }
         }
       ],
       highlights: ['が', 'できます'],

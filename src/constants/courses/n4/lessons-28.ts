@@ -689,6 +689,20 @@ export const n4Lesson28: Lesson = {
             { base: '電', reading: 'でん' },
             { base: '話', reading: 'わ' }
           ]
+        },
+        {
+          jp: '運転しながら 電話を しますか。',
+          romaji: 'Unten shinagara denwa o shimasu ka.',
+          meaning: {
+            en: 'Do you talk on the phone while driving?',
+            vi: 'Bạn có vừa lái xe vừa gọi điện không?'
+          },
+          ruby: [
+            { base: '運', reading: 'うん' },
+            { base: '転', reading: 'てん' },
+            { base: '電', reading: 'でん' },
+            { base: '話', reading: 'わ' }
+          ]
         }
       ],
       highlights: ['ながら'],
@@ -839,6 +853,31 @@ export const n4Lesson28: Lesson = {
             { base: '本', reading: 'ほん' },
             { base: '読', reading: 'よ' }
           ]
+        },
+        {
+          jp: '休みの 日は たいてい 何を して いますか。',
+          romaji: 'Yasumi no hi wa taitei nani o shite imasu ka.',
+          meaning: { en: 'What do you do on your days off?', vi: 'Ngày nghỉ bạn thường làm gì?' },
+          ruby: [
+            { base: '休', reading: 'やす' },
+            { base: '日', reading: 'ひ' },
+            { base: '何', reading: 'なに' }
+          ]
+        },
+        {
+          jp: '学生の とき、毎朝 走って いました。',
+          romaji: 'Gakusei no toki, maiasa hashitte imashita.',
+          meaning: {
+            en: 'When I was a student, I used to run every morning.',
+            vi: 'Hồi còn là sinh viên, sáng nào tôi cũng chạy bộ.'
+          },
+          ruby: [
+            { base: '学', reading: 'がく' },
+            { base: '生', reading: 'せい' },
+            { base: '毎', reading: 'まい' },
+            { base: '朝', reading: 'あさ' },
+            { base: '走', reading: 'はし' }
+          ]
         }
       ],
       highlights: ['て', 'い', 'ます'],
@@ -954,6 +993,12 @@ export const n4Lesson28: Lesson = {
             { base: '駅', reading: 'えき' },
             { base: '近', reading: 'ちか' }
           ]
+        },
+        {
+          jp: '新しい アパートは どうですか。',
+          romaji: 'Atarashii apāto wa dō desu ka.',
+          meaning: { en: 'How is your new apartment?', vi: 'Căn hộ mới thế nào?' },
+          ruby: [{ base: '新', reading: 'あたら' }]
         }
       ],
       highlights: ['し'],

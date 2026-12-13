@@ -760,6 +760,18 @@ export const n5Lesson13: Lesson = {
             { base: '買', reading: 'か' },
             { base: '行', reading: 'い' }
           ]
+        },
+        {
+          jp: '公園へ 散歩に 行きます。',
+          romaji: 'Kōen e sanpo ni ikimasu.',
+          meaning: { en: 'I go to the park for a walk.', vi: 'Tôi đi đến công viên để đi dạo.' },
+          ruby: [
+            { base: '公', reading: 'こう' },
+            { base: '園', reading: 'えん' },
+            { base: '散', reading: 'さん' },
+            { base: '歩', reading: 'ぽ' },
+            { base: '行', reading: 'い' }
+          ]
         }
       ],
       patternRuby: [{ base: '行', reading: 'い' }],

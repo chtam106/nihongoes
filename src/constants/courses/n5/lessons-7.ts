@@ -531,6 +531,15 @@ export const n5Lesson7: Lesson = {
             vi: 'Tôi ăn bằng thìa. (trả lời câu "Bạn ăn món này bằng gì?")'
           },
           ruby: [{ base: '食', reading: 'た' }]
+        },
+        {
+          jp: 'これは 何で 食べますか。',
+          romaji: 'Kore wa nan de tabemasu ka.',
+          meaning: { en: 'What do you eat this with?', vi: 'Bạn ăn món này bằng gì?' },
+          ruby: [
+            { base: '何', reading: 'なん' },
+            { base: '食', reading: 'た' }
+          ]
         }
       ],
       highlights: ['で'],
@@ -753,6 +762,20 @@ export const n5Lesson7: Lesson = {
             { base: '父', reading: 'ちち' },
             { base: '時', reading: 'と' },
             { base: '計', reading: 'けい' }
+          ]
+        },
+        {
+          jp: '学校から 辞書を もらいました。',
+          romaji: 'Gakkō kara jisho o moraimashita.',
+          meaning: {
+            en: 'I got a dictionary from my school.',
+            vi: 'Tôi đã nhận được từ nhà trường một cuốn từ điển.'
+          },
+          ruby: [
+            { base: '学', reading: 'がっ' },
+            { base: '校', reading: 'こう' },
+            { base: '辞', reading: 'じ' },
+            { base: '書', reading: 'しょ' }
           ]
         }
       ],
