@@ -508,21 +508,6 @@ export const n5Lesson2: Lesson = {
           romaji: 'Sore wa kasa desu.',
           meaning: { en: 'That is an umbrella.', vi: 'Đó là cái ô.' },
           ruby: [{ base: '傘', reading: 'かさ' }]
-        },
-        {
-          jp: 'これは 本です。',
-          romaji: 'Kore wa hon desu.',
-          meaning: { en: 'This is a book.', vi: 'Đây là quyển sách.' },
-          ruby: [{ base: '本', reading: 'ほん' }]
-        },
-        {
-          jp: 'あれは 時計です。',
-          romaji: 'Are wa tokei desu.',
-          meaning: { en: 'That over there is a clock.', vi: 'Kia là cái đồng hồ.' },
-          ruby: [
-            { base: '時', reading: 'と' },
-            { base: '計', reading: 'けい' }
-          ]
         }
       ],
       highlights: [['これ', 'それ', 'あれ'], 'は', 'です'],
@@ -572,27 +557,6 @@ export const n5Lesson2: Lesson = {
             { base: '時', reading: 'と' },
             { base: '計', reading: 'けい' },
             { base: '私', reading: 'わたし' }
-          ]
-        },
-        {
-          jp: 'この 傘は 私のです。',
-          romaji: 'Kono kasa wa watashi no desu.',
-          meaning: { en: 'This umbrella is mine.', vi: 'Cái ô này là của tôi.' },
-          ruby: [
-            { base: '傘', reading: 'かさ' },
-            { base: '私', reading: 'わたし' }
-          ]
-        },
-        {
-          jp: 'あの かばんは 田中さんのです。',
-          romaji: 'Ano kaban wa Tanaka-san no desu.',
-          meaning: {
-            en: "That bag over there is Mr. Tanaka's.",
-            vi: 'Cái cặp kia là của anh Tanaka.'
-          },
-          ruby: [
-            { base: '田', reading: 'た' },
-            { base: '中', reading: 'なか' }
           ]
         }
       ],
@@ -702,12 +666,6 @@ export const n5Lesson2: Lesson = {
       pattern: 'N は 何 ですか',
       flashcardSentences: [
         {
-          jp: 'あれは 何ですか。',
-          romaji: 'Are wa nan desu ka.',
-          meaning: { en: 'What is that over there?', vi: 'Cái kia là cái gì?' },
-          ruby: [{ base: '何', reading: 'なん' }]
-        },
-        {
           jp: 'それは 鍵です。',
           romaji: 'Sore wa kagi desu.',
           meaning: {
@@ -781,15 +739,6 @@ export const n5Lesson2: Lesson = {
           ruby: [{ base: '鍵', reading: 'かぎ' }]
         },
         {
-          jp: 'これは あなたの 傘ですか。',
-          romaji: 'Kore wa anata no kasa desu ka.',
-          meaning: {
-            en: 'Is this your umbrella?',
-            vi: 'Đây có phải là ô của bạn không?'
-          },
-          ruby: [{ base: '傘', reading: 'かさ' }]
-        },
-        {
           jp: 'はい、そうです。',
           romaji: 'Hai, sō desu.',
           meaning: {
@@ -801,8 +750,8 @@ export const n5Lesson2: Lesson = {
           jp: 'いいえ、違います。',
           romaji: 'Iie, chigaimasu.',
           meaning: {
-            en: 'No, it isn\'t. (answer to "Is this your umbrella?")',
-            vi: 'Không, không phải. (trả lời câu "Đây có phải là ô của bạn không?")'
+            en: 'No, it isn\'t. (answer to "Is this your key?")',
+            vi: 'Không, không phải. (trả lời câu "Đây có phải là chìa khóa của bạn không?")'
           },
           ruby: [{ base: '違', reading: 'ちが' }]
         }

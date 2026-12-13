@@ -546,19 +546,6 @@ export const n5Lesson15: Lesson = {
       },
       flashcardSentences: [
         {
-          jp: 'この 辞書を 使っても いいですか。',
-          romaji: 'Kono jisho o tsukatte mo ii desu ka.',
-          meaning: {
-            en: 'May I use this dictionary?',
-            vi: 'Tôi dùng cuốn từ điển này được không?'
-          },
-          ruby: [
-            { base: '辞', reading: 'じ' },
-            { base: '書', reading: 'しょ' },
-            { base: '使', reading: 'つか' }
-          ]
-        },
-        {
           jp: 'ここで 写真を 撮っても いいです。',
           romaji: 'Koko de shashin o totte mo ii desu.',
           meaning: { en: 'You may take photos here.', vi: 'Ở đây bạn chụp ảnh cũng được.' },
@@ -572,16 +559,8 @@ export const n5Lesson15: Lesson = {
           jp: 'ええ、いいですよ。',
           romaji: 'Ee, ii desu yo.',
           meaning: {
-            en: 'Sure, go ahead. (answer to "May I use this dictionary?")',
-            vi: 'Vâng, được chứ. (trả lời câu "Tôi dùng cuốn từ điển này được không?")'
-          }
-        },
-        {
-          jp: 'すみません、ちょっと……。',
-          romaji: 'Sumimasen, chotto...',
-          meaning: {
-            en: 'Sorry, I\'d rather you didn\'t... (answer to "May I use this dictionary?")',
-            vi: 'Xin lỗi, chắc là không được... (trả lời câu "Tôi dùng cuốn từ điển này được không?")'
+            en: 'Sure, go ahead. (answer to "May I smoke here?")',
+            vi: 'Vâng, được chứ. (trả lời câu "Tôi hút thuốc ở đây được không?")'
           }
         },
         {

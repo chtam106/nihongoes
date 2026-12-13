@@ -705,15 +705,6 @@ export const n5Lesson14: Lesson = {
             { base: '園', reading: 'えん' },
             { base: '遊', reading: 'あそ' }
           ]
-        },
-        {
-          jp: '雨が 降って います。',
-          romaji: 'Ame ga futte imasu.',
-          meaning: { en: 'It is raining.', vi: 'Trời đang mưa.' },
-          ruby: [
-            { base: '雨', reading: 'あめ' },
-            { base: '降', reading: 'ふ' }
-          ]
         }
       ],
       highlights: ['て', 'います', 'いません'],

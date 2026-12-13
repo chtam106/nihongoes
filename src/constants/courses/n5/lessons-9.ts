@@ -699,28 +699,6 @@ export const n5Lesson9: Lesson = {
           ]
         },
         {
-          jp: '私は 果物が 好きです。',
-          romaji: 'Watashi wa kudamono ga suki desu.',
-          meaning: { en: 'I like fruit.', vi: 'Tôi thích hoa quả.' },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '果', reading: 'くだ' },
-            { base: '物', reading: 'もの' },
-            { base: '好', reading: 'す' }
-          ]
-        },
-        {
-          jp: '私は 歌が 下手です。',
-          romaji: 'Watashi wa uta ga heta desu.',
-          meaning: { en: "I'm bad at singing.", vi: 'Tôi hát dở.' },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '歌', reading: 'うた' },
-            { base: '下', reading: 'へ' },
-            { base: '手', reading: 'た' }
-          ]
-        },
-        {
           jp: '私は 車が あります。',
           romaji: 'Watashi wa kuruma ga arimasu.',
           meaning: { en: 'I have a car.', vi: 'Tôi có ô tô.' },
@@ -872,34 +850,6 @@ export const n5Lesson9: Lesson = {
             { base: '語', reading: 'ご' },
             { base: '少', reading: 'すこ' }
           ]
-        },
-        {
-          jp: '英語が よく わかります。',
-          romaji: 'Eigo ga yoku wakarimasu.',
-          meaning: { en: 'I understand English well.', vi: 'Tôi hiểu tiếng Anh rất tốt.' },
-          ruby: [
-            { base: '英', reading: 'えい' },
-            { base: '語', reading: 'ご' }
-          ]
-        },
-        {
-          jp: '日本語が だいたい わかります。',
-          romaji: 'Nihongo ga daitai wakarimasu.',
-          meaning: {
-            en: 'I understand Japanese more or less.',
-            vi: 'Tôi hiểu được đại khái tiếng Nhật.'
-          },
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '語', reading: 'ご' }
-          ]
-        },
-        {
-          jp: 'お金が たくさん あります。',
-          romaji: 'Okane ga takusan arimasu.',
-          meaning: { en: 'I have a lot of money.', vi: 'Tôi có rất nhiều tiền.' },
-          ruby: [{ base: '金', reading: 'かね' }]
         },
         {
           jp: '時間が あまり ありません。',

@@ -488,16 +488,6 @@ export const n5Lesson3: Lesson = {
           ]
         },
         {
-          jp: 'そこは 事務所です。',
-          romaji: 'Soko wa jimusho desu.',
-          meaning: { en: 'That place is the office.', vi: 'Chỗ đó là văn phòng.' },
-          ruby: [
-            { base: '事', reading: 'じ' },
-            { base: '務', reading: 'む' },
-            { base: '所', reading: 'しょ' }
-          ]
-        },
-        {
           jp: 'トイレは あそこです。',
           romaji: 'Toire wa asoko desu.',
           meaning: { en: 'The toilet is over there.', vi: 'Nhà vệ sinh ở đằng kia.' }
