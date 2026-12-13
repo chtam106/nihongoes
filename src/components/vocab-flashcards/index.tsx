@@ -89,6 +89,9 @@ function isLargeCard(type: FlashcardCardType) {
   return type !== 'phrase' && type !== 'grammar';
 }
 
+/** Card types whose meaning is a translation of the Japanese (not a kana romaji or a kanji gloss). */
+const MEANING_CHECK_TYPES = new Set<FlashcardCardType>(['vocab', 'phrase', 'grammar']);
+
 const FLASHCARD_JA_FONT_SIZE = { xs: '2.5rem', md: '3.25rem' };
 /** A grammar card shows a whole sentence, which would wrap badly at word size. */
 const FLASHCARD_SENTENCE_FONT_SIZE = { xs: '1.75rem', md: '2rem' };
@@ -538,6 +541,8 @@ export function FlashcardStage({
 
   // D reads the card aloud, like the speaker; C and G open ChatGPT and Google Translate, like their buttons.
   const askText = item.kanji ?? item.kana;
+  // Words, phrases and grammar sentences have an authored meaning for ChatGPT to check the Japanese against.
+  const askMeaning = MEANING_CHECK_TYPES.has(card.type) ? item.meaning[locale] : undefined;
 
   useEffect(() => {
     const onKeyDown = (event: globalThis.KeyboardEvent) => {
@@ -563,7 +568,7 @@ export function FlashcardStage({
       event.preventDefault();
 
       if (key === 'c') {
-        openOutsideUrl(chatGptUrl(askText, locale));
+        openOutsideUrl(chatGptUrl(askText, locale, askMeaning));
         return;
       }
 
@@ -578,7 +583,7 @@ export function FlashcardStage({
     window.addEventListener('keydown', onKeyDown);
 
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [speech, askText, locale]);
+  }, [speech, askText, askMeaning, locale]);
 
   // The ⋯ button, a right-click and a long press all offer these.
   const menuOptions: StudyMenuOptions = {
@@ -685,7 +690,7 @@ export function FlashcardStage({
               aria-label={t('flashcards.contextChatGpt')}
               onClick={(event) => {
                 event.stopPropagation();
-                openOutsideUrl(chatGptUrl(askText, locale));
+                openOutsideUrl(chatGptUrl(askText, locale, askMeaning));
               }}
             >
               <AutoAwesomeOutlined fontSize="inherit" />
