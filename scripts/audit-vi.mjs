@@ -29,6 +29,11 @@ const RULES = [
   },
   { id: 'di-dest', re: DI_DEST, hint: 'Add "đến" after "đi" for destinations' },
   {
+    id: 'cam-on',
+    re: /cám ơn/i,
+    hint: 'Write "cảm ơn" (one spelling site-wide)'
+  },
+  {
     id: 'em-dash',
     re: /—/,
     hint: 'Use ASCII hyphen " - " in non-Japanese copy (project typography rule)'

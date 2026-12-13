@@ -323,7 +323,7 @@ export const n4Lesson43: Lesson = {
             'Arigatō gozaimasu. Tsuma wa iroirona koto ni kyōmi ga atte, issho ni iru to tanoshii desu.',
           meaning: {
             en: 'Thank you. My wife is interested in many things, so being together is fun.',
-            vi: 'Cám ơn chị. Vợ tôi thích và quan tâm nhiều thứ, nên khi ở cùng nhau rất là thú vị.'
+            vi: 'Cảm ơn chị. Vợ tôi thích và quan tâm nhiều thứ, nên khi ở cùng nhau rất là thú vị.'
           },
           ruby: [
             { base: '妻', reading: 'つま' },

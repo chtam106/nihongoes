@@ -249,7 +249,7 @@ export const n4Lesson50: Lesson = {
       partOfSpeech: 'verb',
       kanji: '感謝します',
       romaji: 'kansha shimasu',
-      meaning: { en: 'to thank, to express gratitude', vi: 'cám ơn' },
+      meaning: { en: 'to thank, to express gratitude', vi: 'cảm ơn' },
       ruby: [
         { base: '感', reading: 'かん' },
         { base: '謝', reading: 'しゃ' }
@@ -261,7 +261,7 @@ export const n4Lesson50: Lesson = {
       meaningPartOfSpeech: { vi: 'verb' },
       kanji: 'お礼',
       romaji: 'o-rei',
-      meaning: { en: 'thanks, gratitude', vi: 'cám ơn, lời cảm ơn' },
+      meaning: { en: 'thanks, gratitude', vi: 'cảm ơn, lời cảm ơn' },
       ruby: [{ base: '礼', reading: 'れい' }]
     },
     {
@@ -326,7 +326,7 @@ export const n4Lesson50: Lesson = {
           speakerId: 'miller',
           jp: 'ありがとう ございます。',
           romaji: 'Arigatō gozaimasu.',
-          meaning: { en: 'Thank you.', vi: 'Cám ơn anh.' }
+          meaning: { en: 'Thank you.', vi: 'Cảm ơn anh.' }
         },
         {
           speakerId: 'host',
@@ -452,7 +452,7 @@ export const n4Lesson50: Lesson = {
             'Hai. Totemo ureshii desu. Kokoro kara ōen shite kudasatta minasan ni kansha itashimasu. Arigatō gozaimashita.',
           meaning: {
             en: 'Yes. I am very happy. I thank everyone who supported me from the heart. Thank you all.',
-            vi: 'Vâng. Tôi rất vui. Từ đáy lòng mình tôi xin cám ơn tất cả mọi người đã động viên tôi. Xin cám ơn mọi người.'
+            vi: 'Vâng. Tôi rất vui. Từ đáy lòng mình tôi xin cảm ơn tất cả mọi người đã động viên tôi. Xin cảm ơn mọi người.'
           },
           ruby: [
             { base: '心', reading: 'こころ' },
