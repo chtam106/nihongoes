@@ -385,9 +385,12 @@ export function SelectionSave() {
   };
 
   const activeCard = savedCard ?? clip;
-  // Only a real card can join the review list; selected text is not a card yet.
+  // Only a real card can join the review list; selected text is not a card yet, and a
+  // collection page (browsing only) leaves the item out.
   const menuCard =
-    menu?.card && flashcardCard(menu.card.id, menu.card.type) ? menu.card : undefined;
+    menu?.card && !menu.noReviewToggle && flashcardCard(menu.card.id, menu.card.type)
+      ? menu.card
+      : undefined;
   const menuCardOnList = Boolean(menuCard && menuCard.id in reviews.cards);
 
   // A right-click while the menu is open lands on its invisible backdrop, which would
