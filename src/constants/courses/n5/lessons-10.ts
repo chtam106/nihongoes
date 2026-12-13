@@ -392,7 +392,10 @@ export const n5Lesson10: Lesson = {
       kana: '[どうも] すみません。',
       partOfSpeech: 'expression',
       romaji: '[Dōmo] sumimasen.',
-      meaning: { en: 'Thank you. / Excuse me.', vi: 'Cám ơn. / Xin lỗi.' }
+      meaning: {
+        en: 'Thank you (for the trouble). / Sorry.',
+        vi: 'Cảm ơn (khi được giúp, thấy đã làm phiền người ta). / Xin lỗi.'
+      }
     },
     {
       kana: 'いちばん した',
@@ -447,7 +450,7 @@ export const n5Lesson10: Lesson = {
           speakerId: 'tom',
           jp: 'そうですか。どうも すみません。',
           romaji: 'Sō desu ka. Dōmo sumimasen.',
-          meaning: { en: 'I see. Thank you very much.', vi: 'Thế ạ. Cám ơn chị.' }
+          meaning: { en: 'I see. Thank you very much.', vi: 'Thế ạ. Cảm ơn chị.' }
         },
         {
           speakerId: 'passerby',
@@ -502,7 +505,7 @@ export const n5Lesson10: Lesson = {
           speakerId: 'tom',
           jp: 'わかりました。ありがとう ございます。',
           romaji: 'Wakarimashita. Arigatō gozaimasu.',
-          meaning: { en: 'I understand. Thank you.', vi: 'Tôi biết rồi. Cám ơn chị.' }
+          meaning: { en: 'I understand. Thank you.', vi: 'Tôi biết rồi. Cảm ơn chị.' }
         }
       ]
     },

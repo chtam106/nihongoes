@@ -379,7 +379,7 @@ export const n4Lesson44: Lesson = {
       romaji: '[Dōmo] otsukaresama deshita.',
       meaning: {
         en: 'Thank you, we are finished. (staff to customer)',
-        vi: 'Xong rồi ạ, cám ơn chị. (nhân viên nói với khách hàng)'
+        vi: 'Xong rồi ạ, cảm ơn chị. (nhân viên nói với khách hàng)'
       },
       ruby: [{ base: '疲', reading: 'つか' }]
     }
@@ -475,14 +475,14 @@ export const n4Lesson44: Lesson = {
           speakerId: 'stylist',
           jp: 'できました。どうも お疲れさまでした。',
           romaji: 'Dekimashita. Dōmo otsukaresama deshita.',
-          meaning: { en: 'It is done. Thank you very much.', vi: 'Xong rồi ạ. Cám ơn chị.' },
+          meaning: { en: 'It is done. Thank you very much.', vi: 'Xong rồi ạ. Cảm ơn chị.' },
           ruby: [{ base: '疲', reading: 'つか' }]
         },
         {
           speakerId: 'lee',
           jp: 'ありがとう ございました。',
           romaji: 'Arigatō gozaimashita.',
-          meaning: { en: 'Thank you very much.', vi: 'Cám ơn anh nhiều.' }
+          meaning: { en: 'Thank you very much.', vi: 'Cảm ơn anh nhiều.' }
         }
       ]
     }

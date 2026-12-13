@@ -372,7 +372,7 @@ export const n4Lesson48: Lesson = {
           speakerId: 'miller',
           jp: 'ありがとう ございます。',
           romaji: 'Arigatō gozaimasu.',
-          meaning: { en: 'Thank you very much.', vi: 'Cám ơn trưởng phòng.' }
+          meaning: { en: 'Thank you very much.', vi: 'Cảm ơn trưởng phòng.' }
         }
       ]
     }

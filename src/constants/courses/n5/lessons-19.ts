@@ -191,7 +191,7 @@ export const n5Lesson19: Lesson = {
       romaji: 'o-kage sama de',
       meaning: {
         en: 'thanks to you (express gratitude for help received)',
-        vi: 'cám ơn anh/chị, nhờ anh/chị mà ~'
+        vi: 'cảm ơn anh/chị, nhờ anh/chị mà ~'
       }
     },
     {
@@ -749,7 +749,7 @@ export const n5Lesson19: Lesson = {
           romaji: 'Chōshi ga yoku narimashita. O-kage sama de.',
           meaning: {
             en: 'I have gotten better. Thanks to you.',
-            vi: 'Cám ơn, tôi đã khỏe rồi.'
+            vi: 'Cảm ơn, tôi đã khỏe rồi.'
           },
           ruby: [
             { base: '調', reading: 'ちょう' },

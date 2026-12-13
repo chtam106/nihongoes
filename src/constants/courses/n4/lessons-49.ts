@@ -447,7 +447,7 @@ export const n4Lesson49: Lesson = {
           speakerId: 'klara',
           jp: 'ありがとう ございます。失礼 いたします。',
           romaji: 'Arigatō gozaimasu. Shitsurei itashimasu.',
-          meaning: { en: 'Thank you. Goodbye.', vi: 'Cám ơn thầy. Chào thầy.' },
+          meaning: { en: 'Thank you. Goodbye.', vi: 'Cảm ơn thầy. Chào thầy.' },
           ruby: [
             { base: '失', reading: 'しつ' },
             { base: '礼', reading: 'れい' }

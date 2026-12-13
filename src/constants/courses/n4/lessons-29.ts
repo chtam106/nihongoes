@@ -638,7 +638,7 @@ export const n4Lesson29: Lesson = {
           speakerId: 'lee',
           jp: 'はい。ありがとう ございます。',
           romaji: 'Hai. Arigatō gozaimasu.',
-          meaning: { en: 'Yes. Thank you very much.', vi: 'Vâng. Xin cám ơn anh.' }
+          meaning: { en: 'Yes. Thank you very much.', vi: 'Vâng. Xin cảm ơn anh.' }
         }
       ]
     }
