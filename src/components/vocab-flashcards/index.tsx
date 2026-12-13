@@ -105,11 +105,8 @@ const MEANING_CHECK_TYPES = new Set<FlashcardCardType>([
 const FLASHCARD_JA_FONT_SIZE = { xs: '1.75rem', md: '2.25rem' };
 /** A grammar card's sentence: the same size as a word. */
 const FLASHCARD_SENTENCE_FONT_SIZE = FLASHCARD_JA_FONT_SIZE;
-/** The meaning face of every card: 4px under a word's Japanese face. */
-const FLASHCARD_MEANING_FONT_SIZE = {
-  xs: `calc(${FLASHCARD_JA_FONT_SIZE.xs} - 4px)`,
-  md: `calc(${FLASHCARD_JA_FONT_SIZE.md} - 4px)`
-};
+/** The meaning face of every card: 18px, 24px from md. */
+const FLASHCARD_MEANING_FONT_SIZE = { xs: '1.125rem', md: '1.5rem' };
 /** A radical is one small glyph (亻, 氵): drawn bigger so its strokes are easy to read. */
 const FLASHCARD_RADICAL_FONT_SIZE = { xs: '4rem', md: '5rem' };
 /** A kanji's example words (kanji-word cards): 32px, 48px from md. */
@@ -187,6 +184,8 @@ function FlashcardFace({
           minWidth: 0,
           fontFamily: FONT_FAMILY_JP,
           fontSize: FLASHCARD_SENTENCE_FONT_SIZE,
+          // As bold as a word card's Japanese face.
+          fontWeight: 600,
           lineHeight: 1.6,
           textAlign: 'center'
         }}
