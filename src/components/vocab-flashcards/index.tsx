@@ -18,6 +18,7 @@ import { Box, Button, IconButton, Paper, Stack, Tooltip, Typography } from '@mui
 import {
   DEFAULT_COLLECTION_FRONT,
   FLASHCARD_AUTO_SPEAK_KEY,
+  isKanjiWordCardId,
   sanitizeAutoSpeak,
   type FlashcardCardType
 } from '@/constants/flashcards/collections.ts';
@@ -73,7 +74,9 @@ const faceSx = {
   // Keep each face on its own layer: without it the browser drops the layer
   // when the flip ends and repaints the face, which nudges the text and icons.
   willChange: 'transform',
-  transition: `transform ${FLIP_MS}ms cubic-bezier(0.22, 1, 0.36, 1)`
+  transition: `transform ${FLIP_MS}ms cubic-bezier(0.22, 1, 0.36, 1)`,
+  // The card text is large, so its furigana is smaller than the site-wide 0.85em.
+  '& rt': { fontSize: '0.65em' }
 } as const;
 
 export type VocabFlashcard = {
@@ -89,10 +92,6 @@ function cardItem(card: VocabFlashcard): FlashcardItem {
   return card.item;
 }
 
-function isLargeCard(type: FlashcardCardType) {
-  return type !== 'phrase' && type !== 'grammar';
-}
-
 /** Card types whose meaning is a translation of the Japanese (not a kana romaji or a kanji gloss). */
 const MEANING_CHECK_TYPES = new Set<FlashcardCardType>([
   'vocab',
@@ -102,25 +101,38 @@ const MEANING_CHECK_TYPES = new Set<FlashcardCardType>([
   'radical'
 ]);
 
-const FLASHCARD_JA_FONT_SIZE = { xs: '2.5rem', md: '3.25rem' };
-/** A grammar card shows a whole sentence, which would wrap badly at word size. */
-const FLASHCARD_SENTENCE_FONT_SIZE = { xs: '1.75rem', md: '2rem' };
+/** Words, phrases and kana share the grammar sentence size (28px, 36px from md). */
+const FLASHCARD_JA_FONT_SIZE = { xs: '1.75rem', md: '2.25rem' };
+/** A grammar card's sentence: the same size as a word. */
+const FLASHCARD_SENTENCE_FONT_SIZE = FLASHCARD_JA_FONT_SIZE;
+/** The meaning face of every card: 4px under a word's Japanese face. */
+const FLASHCARD_MEANING_FONT_SIZE = {
+  xs: `calc(${FLASHCARD_JA_FONT_SIZE.xs} - 4px)`,
+  md: `calc(${FLASHCARD_JA_FONT_SIZE.md} - 4px)`
+};
 /** A radical is one small glyph (亻, 氵): drawn bigger so its strokes are easy to read. */
 const FLASHCARD_RADICAL_FONT_SIZE = { xs: '4rem', md: '5rem' };
-/** A kanji card is one dense glyph (学, 曜): drawn biggest so every stroke is clear. */
-const FLASHCARD_KANJI_FONT_SIZE = { xs: '4.5rem', md: '6rem' };
+/** A kanji's example words (kanji-word cards): 32px, 48px from md. */
+const FLASHCARD_KANJI_WORD_FONT_SIZE = { xs: '2rem', md: '3rem' };
+/** A lone kanji: 1.4 times its example words. */
+const FLASHCARD_KANJI_FONT_SIZE = {
+  xs: `calc(${FLASHCARD_KANJI_WORD_FONT_SIZE.xs} * 1.4)`,
+  md: `calc(${FLASHCARD_KANJI_WORD_FONT_SIZE.md} * 1.4)`
+};
 
 const JAPANESE_FONT_SIZES: Partial<Record<FlashcardCardType, typeof FLASHCARD_JA_FONT_SIZE>> = {
   radical: FLASHCARD_RADICAL_FONT_SIZE,
   kanji: FLASHCARD_KANJI_FONT_SIZE
 };
 
-function japaneseFaceSx(type?: FlashcardCardType) {
+function japaneseFaceSx(type?: FlashcardCardType, kanjiWord = false) {
   return {
     width: '100%',
     minWidth: 0,
     textAlign: 'center' as const,
-    fontSize: (type && JAPANESE_FONT_SIZES[type]) ?? FLASHCARD_JA_FONT_SIZE,
+    fontSize: kanjiWord
+      ? FLASHCARD_KANJI_WORD_FONT_SIZE
+      : ((type && JAPANESE_FONT_SIZES[type]) ?? FLASHCARD_JA_FONT_SIZE),
     lineHeight: 1.35
   };
 }
@@ -131,14 +143,10 @@ type VocabFlashcardsProps = {
   front: FlashcardFront;
   /** Custom collection being studied, passed to each card's menu. */
   collectionId?: string;
-  /** Swiping the card right on touch (e.g. add it to the review list). Left is Next card. */
-  onSwipeRight?: (card: VocabFlashcard) => void;
   /** After the last card, reshuffle and start over instead of showing the end screen. */
   loop?: boolean;
   /** Set to show the swap-sides button in the card corner. */
   onFrontChange?: (front: FlashcardFront) => void;
-  /** More side panel boxes, under the progress (wide screens only). */
-  asideExtra?: ReactNode;
 };
 
 type FlashcardFaceProps = {
@@ -152,6 +160,8 @@ type FlashcardFaceProps = {
   readingOnMeaningFace?: boolean;
   /** The face shown first: only there does a grammar meaning keep its nuance note. */
   isFront?: boolean;
+  /** A kanji example word: drawn at the kanji word size, near the kanji it comes from. */
+  kanjiWord?: boolean;
 };
 
 function FlashcardFace({
@@ -161,10 +171,10 @@ function FlashcardFace({
   type,
   grammar,
   readingOnMeaningFace,
+  kanjiWord = false,
   isFront = false
 }: FlashcardFaceProps) {
   const { t } = useTranslation();
-  const large = isLargeCard(type);
 
   if (side === 'ja' && grammar) {
     // The sentence alone: the grammar point opens from the details button by the speaker (or I).
@@ -191,7 +201,7 @@ function FlashcardFace({
       <VocabHeadword
         item={item}
         variant="h5"
-        sx={japaneseFaceSx(type)}
+        sx={japaneseFaceSx(type, kanjiWord)}
         hideFurigana={readingOnMeaningFace}
       />
     );
@@ -221,19 +231,13 @@ function FlashcardFace({
       component="p"
       // Only the meaning shrinks to fit; a nuance note or reading line keeps its size.
       data-fit-text
-      sx={(theme) => ({
+      sx={{
         width: '100%',
         minWidth: 0,
         fontWeight: 600,
         textAlign: 'center',
-        // A notch bigger from md, with the card.
-        fontSize: large
-          ? {
-              xs: `calc(${theme.typography.h5.fontSize} * 1.2)`,
-              md: `calc(${theme.typography.h5.fontSize} * 1.5)`
-            }
-          : { md: `calc(${theme.typography.h5.fontSize} * 1.2)` }
-      })}
+        fontSize: FLASHCARD_MEANING_FONT_SIZE
+      }}
     >
       {noteMatch ? noteMatch[1] : item.meaning[locale]}
     </Typography>
@@ -404,6 +408,8 @@ type FlipCardProps = {
   flipped?: boolean;
   onFlip?: (flipped: boolean) => void;
   readingOnMeaningFace?: boolean;
+  /** A kanji example word: drawn at the kanji word size, near the kanji it comes from. */
+  kanjiWord?: boolean;
 };
 
 export function FlipCard({
@@ -413,6 +419,7 @@ export function FlipCard({
   type,
   grammar,
   readingOnMeaningFace,
+  kanjiWord,
   flipped: controlledFlipped,
   onFlip
 }: FlipCardProps) {
@@ -543,6 +550,7 @@ export function FlipCard({
             type={type}
             grammar={grammar}
             readingOnMeaningFace={readingOnMeaningFace}
+            kanjiWord={kanjiWord}
             isFront
           />
         </FitToCard>
@@ -567,6 +575,7 @@ export function FlipCard({
             type={type}
             grammar={grammar}
             readingOnMeaningFace={readingOnMeaningFace}
+            kanjiWord={kanjiWord}
           />
         </FitToCard>
       </Paper>
@@ -602,6 +611,8 @@ type FlashcardStageProps = {
   defaultFront?: FlashcardFront;
   /** Kanji review: the Japanese face has no furigana and the meaning face shows the reading. */
   readingOnMeaningFace?: boolean;
+  /** Collection page: browsing only, so the card menu has no review list item. */
+  browseOnly?: boolean;
 };
 
 /** True when a key press belongs to a field or a focused control, not to the card. */
@@ -634,7 +645,8 @@ export function FlashcardStage({
   collectionId,
   onFrontChange,
   defaultFront = DEFAULT_COLLECTION_FRONT,
-  readingOnMeaningFace
+  readingOnMeaningFace,
+  browseOnly = false
 }: FlashcardStageProps) {
   const { t } = useTranslation();
   const swipe = useSwipe({ onSwipeLeft, onSwipeRight });
@@ -764,7 +776,8 @@ export function FlashcardStage({
       toggle: () => onFrontChange(front === 'meaning' ? 'ja' : 'meaning')
     },
     autoSpeak: { on: autoSpeak, toggle: () => setAutoSpeak(!autoSpeak) },
-    outsideOnCard: true
+    outsideOnCard: true,
+    noReviewToggle: browseOnly
   };
 
   return (
@@ -830,6 +843,7 @@ export function FlashcardStage({
             grammar={leaving.card.grammar}
             flipped={leaving.flipped}
             readingOnMeaningFace={readingOnMeaningFace}
+            kanjiWord={isKanjiWordCardId(leaving.card.id)}
           />
         </Box>
       )}
@@ -866,6 +880,7 @@ export function FlashcardStage({
           flipped={flipped}
           onFlip={onFlip}
           readingOnMeaningFace={readingOnMeaningFace}
+          kanjiWord={isKanjiWordCardId(card.id)}
         />
       </Box>
       {/* Above both faces, and outside the sliding content so they stand still with the
@@ -966,10 +981,8 @@ export function VocabFlashcards({
   locale,
   front,
   collectionId,
-  onSwipeRight,
   loop = false,
-  onFrontChange,
-  asideExtra
+  onFrontChange
 }: VocabFlashcardsProps) {
   const { t } = useTranslation();
   const [session, setSession] = useState(() => startSession(cards));
@@ -1034,7 +1047,6 @@ export function VocabFlashcards({
       <FlashcardAsideSection>
         <DeckProgress current={index + 1} total={deck.length} />
       </FlashcardAsideSection>
-      {asideExtra}
       <FlashcardAsideSection title={t('flashcards.studyShortcuts')}>
         <KeyboardShortcutList
           shortcuts={[
@@ -1094,9 +1106,9 @@ export function VocabFlashcards({
               flipped={flipped}
               onFlip={setFlipped}
               onSwipeLeft={handleNext}
-              onSwipeRight={onSwipeRight && (() => onSwipeRight(card))}
               collectionId={collectionId}
               onFrontChange={onFrontChange}
+              browseOnly
             />
             <Stack
               spacing={1}

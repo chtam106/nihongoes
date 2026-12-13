@@ -27,7 +27,10 @@ import {
 } from '@/features/flashcards/study-menu.ts';
 
 /** Flashcard-only menu items (Swap sides, Read aloud on flip), offered by every way of opening the menu. */
-export type StudyMenuOptions = Pick<StudyMenuRequest, 'swapSides' | 'autoSpeak' | 'outsideOnCard'>;
+export type StudyMenuOptions = Pick<
+  StudyMenuRequest,
+  'swapSides' | 'autoSpeak' | 'outsideOnCard' | 'noReviewToggle'
+>;
 
 const LONG_PRESS_MS = 500;
 const LONG_PRESS_MOVE_PX = 10;
