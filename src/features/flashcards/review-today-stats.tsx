@@ -3,6 +3,7 @@
 import CloseOutlined from '@mui/icons-material/CloseOutlined';
 import { Box, Dialog, DialogContent, DialogTitle, IconButton, Typography } from '@mui/material';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { subtleSurfaceSx } from '@/theme/surfaces.ts';
 
 type StatColor = 'text.primary' | 'primary.main' | 'success.main' | 'error.main';
 
@@ -10,7 +11,7 @@ type ReviewStatRowProps = {
   value: number | string;
   label: string;
   color?: StatColor;
-  /** A part of the row above it (remembered / missed of the reviewed cards): indented. */
+  /** A part of the row above it (the parts of the total or of the reviewed cards): indented. */
   sub?: boolean;
   /** A small dot before the label, in the row's color. */
   dot?: string;
@@ -53,18 +54,38 @@ export function ReviewStatRow({
   );
 }
 
-type ReviewStatPanelProps = {
+type ReviewStatTitleProps = {
   children: React.ReactNode;
 };
 
-/** The stat rows' frame inside the stats dialog: the dialog is the surface, so no card here. */
-export function ReviewStatPanel({ children }: ReviewStatPanelProps) {
-  return <Box sx={{ width: '100%' }}>{children}</Box>;
+/** The bold title of one group of stat rows. */
+function ReviewStatTitle({ children }: ReviewStatTitleProps) {
+  return <Typography sx={{ fontWeight: 600, textAlign: 'left', py: 0.5 }}>{children}</Typography>;
+}
+
+type ReviewStatCardProps = {
+  title: string;
+  children: React.ReactNode;
+};
+
+/**
+ * One group of stat rows in its own full-width card under a bold title. A grey tonal card, not a white
+ * elevated one: the dialog is already the white surface.
+ */
+export function ReviewStatCard({ title, children }: ReviewStatCardProps) {
+  return (
+    <Box component="section" sx={[subtleSurfaceSx, { px: 2, py: 1.5 }]}>
+      <ReviewStatTitle>{title}</ReviewStatTitle>
+      {children}
+    </Box>
+  );
 }
 
 type ReviewTodayStatsProps = {
   /** Every card of the page on the review list, due or not. */
   total: number;
+  /** The total split by where each card stands; the three add up to `total`. */
+  breakdown: { remembered: number; missed: number; notReviewed: number };
   /** Cards graded today on this page. */
   reviewed: number;
   /** Cards still due today on this page. */
@@ -77,112 +98,106 @@ type ReviewTodayStatsProps = {
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
-/** The line above a group in one column (dropped from md where noted). */
-const LINE_ABOVE = { borderTop: 1, borderColor: 'divider', pt: 1, mt: 1 } as const;
-
 /** Dot colors of the remembered and missed rows. */
 const TODAY_PARTS = ['success.main', 'error.main'] as const;
 
+/** Dot color of the not-reviewed-yet row. */
+const NOT_REVIEWED_DOT = 'grey.400';
+
 /**
- * Today's numbers of one review page as one compact list: the total, a line, then today
- * (due, reviewed with its two parts, left).
+ * The numbers of one review page, one full-width card per group, stacked: the whole list (the total with its three
+ * parts: remembered, missed, not reviewed yet), today (due, reviewed with its two parts, left)
+ * and, when a later day has cards, the next review.
  */
-export function ReviewTodayStats({ total, reviewed, left, missed, next }: ReviewTodayStatsProps) {
+export function ReviewTodayStats({
+  total,
+  breakdown,
+  reviewed,
+  left,
+  missed,
+  next
+}: ReviewTodayStatsProps) {
   const { t, locale } = useTranslation();
   const today = reviewed + left;
   const remembered = reviewed - missed;
 
   return (
-    <ReviewStatPanel>
-      <Box
-        sx={{
-          display: 'grid',
-          gridTemplateColumns: { xs: 'minmax(0, 1fr)', md: 'repeat(2, minmax(0, 1fr))' },
-          gridTemplateAreas: { xs: '"total" "today" "next"', md: '"today total" "today next"' },
-          columnGap: 4,
-          alignContent: 'start'
-        }}
-      >
-        {/* The whole list of this page. */}
-        <Box sx={{ gridArea: 'total' }}>
-          <ReviewStatRow value={total} label={t('flashcards.reviewStatTotal')} />
-        </Box>
-        {/* Today: due, reviewed (remembered / missed), left. Left column from md. */}
-        <Box
-          sx={{
-            gridArea: 'today',
-            // Width and style apart from the color: a responsive `border` shorthand resets the color
-            // to the text color, which made this one line darker than the others.
-            borderStyle: 'solid',
-            borderColor: 'divider',
-            borderWidth: 0,
-            // One column: a line above. From md: one unbroken line down the left column instead.
-            borderTopWidth: { xs: 1, md: 0 },
-            borderRightWidth: { xs: 0, md: 1 },
-            pt: { xs: 1, md: 0 },
-            mt: { xs: 1, md: 0 },
-            pr: { md: 4 }
-          }}
-        >
+    <Box sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
+      {/* The whole list of this page, split by where each card stands. */}
+      <ReviewStatCard title={t('flashcards.reviewStatListTitle')}>
+        <ReviewStatRow value={total} label={t('flashcards.reviewStatTotal')} />
+        <ReviewStatRow
+          sub
+          dot={TODAY_PARTS[0]}
+          value={breakdown.remembered}
+          label={t('flashcards.reviewStatRemembered')}
+          color="success.main"
+        />
+        <ReviewStatRow
+          sub
+          dot={TODAY_PARTS[1]}
+          value={breakdown.missed}
+          label={t('flashcards.reviewStatMissed')}
+          color="error.main"
+        />
+        <ReviewStatRow
+          sub
+          dot={NOT_REVIEWED_DOT}
+          value={breakdown.notReviewed}
+          label={t('flashcards.reviewStatNotReviewed')}
+        />
+      </ReviewStatCard>
+      {/* Today: due, reviewed (remembered / missed), left. Left column from md. */}
+      <ReviewStatCard title={t('flashcards.reviewStatTodayTitle')}>
+        <ReviewStatRow
+          value={today}
+          label={t('flashcards.reviewStatDueToday')}
+          color="primary.main"
+        />
+        <ReviewStatRow value={reviewed} label={t('flashcards.reviewStatReviewed')} />
+        <ReviewStatRow
+          sub
+          dot={TODAY_PARTS[0]}
+          value={remembered}
+          label={t('flashcards.reviewGood')}
+          color="success.main"
+        />
+        <ReviewStatRow
+          sub
+          dot={TODAY_PARTS[1]}
+          value={missed}
+          label={t('flashcards.reviewAgain')}
+          color="error.main"
+        />
+        <ReviewStatRow
+          value={left}
+          label={t('flashcards.reviewStatLeft')}
+          color={left > 0 ? 'primary.main' : 'text.primary'}
+        />
+      </ReviewStatCard>
+      {/* What comes next: the day, then how many cards. */}
+      {next && (
+        <ReviewStatCard title={t('flashcards.reviewNextTitle')}>
           <ReviewStatRow
-            value={today}
-            label={t('flashcards.reviewStatDueToday')}
-            color="primary.main"
+            value={
+              next.days === 1
+                ? t('flashcards.reviewNextTomorrow')
+                : t('flashcards.reviewNextDate', {
+                    date: new Intl.DateTimeFormat(locale, {
+                      day: 'numeric',
+                      month: 'numeric',
+                      // A day number counts UTC midnights, so read it back in UTC.
+                      timeZone: 'UTC'
+                    }).format(new Date(next.day * DAY_MS)),
+                    days: next.days
+                  })
+            }
+            label={t('flashcards.reviewNextDay')}
           />
-          <ReviewStatRow value={reviewed} label={t('flashcards.reviewStatReviewed')} />
-          <ReviewStatRow
-            sub
-            dot={TODAY_PARTS[0]}
-            value={remembered}
-            label={t('flashcards.reviewGood')}
-            color="success.main"
-          />
-          <ReviewStatRow
-            sub
-            dot={TODAY_PARTS[1]}
-            value={missed}
-            label={t('flashcards.reviewAgain')}
-            color="error.main"
-          />
-          <ReviewStatRow
-            value={left}
-            label={t('flashcards.reviewStatLeft')}
-            color={left > 0 ? 'primary.main' : 'text.primary'}
-          />
-        </Box>
-        {/* What comes next, under its own line and title: the day, then how many cards. */}
-        {next && (
-          <Box
-            sx={{
-              gridArea: 'next',
-              ...LINE_ABOVE
-            }}
-          >
-            <Typography sx={{ fontWeight: 600, textAlign: 'left', py: 0.5 }}>
-              {t('flashcards.reviewNextTitle')}
-            </Typography>
-            <ReviewStatRow
-              sub
-              value={
-                next.days === 1
-                  ? t('flashcards.reviewNextTomorrow')
-                  : t('flashcards.reviewNextDate', {
-                      date: new Intl.DateTimeFormat(locale, {
-                        day: 'numeric',
-                        month: 'numeric',
-                        // A day number counts UTC midnights, so read it back in UTC.
-                        timeZone: 'UTC'
-                      }).format(new Date(next.day * DAY_MS)),
-                      days: next.days
-                    })
-              }
-              label={t('flashcards.reviewNextDay')}
-            />
-            <ReviewStatRow sub value={next.count} label={t('flashcards.reviewNextCount')} />
-          </Box>
-        )}
-      </Box>
-    </ReviewStatPanel>
+          <ReviewStatRow value={next.count} label={t('flashcards.reviewNextCount')} />
+        </ReviewStatCard>
+      )}
+    </Box>
   );
 }
 
@@ -196,7 +211,7 @@ export function ReviewStatsDialog({ open, onClose, ...stats }: ReviewStatsDialog
   const { t } = useTranslation();
 
   return (
-    <Dialog open={open} onClose={onClose} maxWidth="sm" fullWidth>
+    <Dialog open={open} onClose={onClose} maxWidth="xs" fullWidth>
       <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>{t('flashcards.reviewStatsTitle')}</DialogTitle>
       <IconButton
         aria-label={t('flashcards.close')}
@@ -205,7 +220,8 @@ export function ReviewStatsDialog({ open, onClose, ...stats }: ReviewStatsDialog
       >
         <CloseOutlined />
       </IconButton>
-      <DialogContent sx={{ pt: 0 }}>
+      {/* A tall list scrolls here with the page's thin scrollbar, not the system one. */}
+      <DialogContent className="thin-scrollbar" sx={{ pt: 0, overscrollBehavior: 'contain' }}>
         <ReviewTodayStats {...stats} />
       </DialogContent>
     </Dialog>
