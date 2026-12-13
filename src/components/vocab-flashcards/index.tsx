@@ -247,7 +247,7 @@ function FlashcardFace({
       <Typography
         variant="body1"
         color="text.secondary"
-        sx={{ textAlign: 'center', fontSize: { xs: '1.125rem', md: '1.25rem' } }}
+        sx={{ textAlign: 'center', fontSize: { xs: '1rem', md: '1.125rem' } }}
       >
         ({noteMatch?.[2]})
       </Typography>
