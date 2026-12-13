@@ -636,6 +636,25 @@ export const n5Lesson10: Lesson = {
             { base: '園', reading: 'えん' },
             { base: '木', reading: 'き' }
           ]
+        },
+        {
+          jp: '箱の 中に 何が ありますか。',
+          romaji: 'Hako no naka ni nani ga arimasu ka.',
+          meaning: { en: "What's in the box?", vi: 'Trong hộp có gì?' },
+          ruby: [
+            { base: '箱', reading: 'はこ' },
+            { base: '中', reading: 'なか' },
+            { base: '何', reading: 'なに' }
+          ]
+        },
+        {
+          jp: '教室に だれが いますか。',
+          romaji: 'Kyōshitsu ni dare ga imasu ka.',
+          meaning: { en: 'Who is in the classroom?', vi: 'Trong lớp học có ai?' },
+          ruby: [
+            { base: '教', reading: 'きょう' },
+            { base: '室', reading: 'しつ' }
+          ]
         }
       ],
       highlights: ['に', 'が', 'あります', 'います', '何', 'だれ', 'か'],
@@ -732,6 +751,15 @@ export const n5Lesson10: Lesson = {
             { base: '本', reading: 'ほん' },
             { base: '屋', reading: 'や' },
             { base: '駅', reading: 'えき' },
+            { base: '中', reading: 'なか' }
+          ]
+        },
+        {
+          jp: '田中さんは どこに いますか。',
+          romaji: 'Tanaka-san wa doko ni imasu ka.',
+          meaning: { en: 'Where is Mr. Tanaka?', vi: 'Anh Tanaka đang ở đâu?' },
+          ruby: [
+            { base: '田', reading: 'た' },
             { base: '中', reading: 'なか' }
           ]
         }

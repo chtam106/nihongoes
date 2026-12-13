@@ -710,6 +710,15 @@ export const n4Lesson36: Lesson = {
             { base: '菜', reading: 'さい' },
             { base: '食', reading: 'た' }
           ]
+        },
+        {
+          jp: 'あしたは 遅れない ように して ください。',
+          romaji: 'Ashita wa okurenai yō ni shite kudasai.',
+          meaning: {
+            en: 'Please try not to be late tomorrow. (a gentle request to make an effort)',
+            vi: 'Ngày mai cố gắng đừng đến muộn nhé. (nhờ nhẹ nhàng, mong người nghe cố gắng)'
+          },
+          ruby: [{ base: '遅', reading: 'おく' }]
         }
       ],
       highlights: ['ように'],

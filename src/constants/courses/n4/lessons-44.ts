@@ -568,6 +568,12 @@ export const n4Lesson44: Lesson = {
           romaji: 'Kono pen wa kakiyasui desu.',
           meaning: { en: 'This pen is easy to write with.', vi: 'Cây bút này dễ viết.' },
           ruby: [{ base: '書', reading: 'か' }]
+        },
+        {
+          jp: 'この コップは 割れやすいです。',
+          romaji: 'Kono koppu wa wareyasui desu.',
+          meaning: { en: 'This glass breaks easily.', vi: 'Cái cốc này dễ vỡ.' },
+          ruby: [{ base: '割', reading: 'わ' }]
         }
       ],
       highlights: ['やすい'],

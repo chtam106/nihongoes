@@ -849,6 +849,17 @@ export const n4Lesson33: Lesson = {
             { base: '意', reading: 'い' },
             { base: '味', reading: 'み' }
           ]
+        },
+        {
+          jp: 'この 漢字は どういう 意味ですか。',
+          romaji: 'Kono kanji wa dō iu imi desu ka.',
+          meaning: { en: 'What does this kanji mean?', vi: 'Chữ kanji này có nghĩa là gì?' },
+          ruby: [
+            { base: '漢', reading: 'かん' },
+            { base: '字', reading: 'じ' },
+            { base: '意', reading: 'い' },
+            { base: '味', reading: 'み' }
+          ]
         }
       ],
       patternRuby: [

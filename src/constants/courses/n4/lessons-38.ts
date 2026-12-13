@@ -804,6 +804,18 @@ export const n4Lesson38: Lesson = {
             { base: '来', reading: 'く' },
             { base: '忘', reading: 'わす' }
           ]
+        },
+        {
+          jp: 'はしで 食べる のに 慣れました。',
+          romaji: 'Hashi de taberu no ni naremashita.',
+          meaning: {
+            en: "I've got used to eating with chopsticks.",
+            vi: 'Tôi đã quen với việc ăn bằng đũa.'
+          },
+          ruby: [
+            { base: '食', reading: 'た' },
+            { base: '慣', reading: 'な' }
+          ]
         }
       ],
       patternRuby: [{ base: '忘', reading: 'わす' }],
