@@ -854,8 +854,9 @@ export function FlashcardStage({
           right: 8,
           zIndex: 2,
           display: 'flex',
-          // A finger needs about 44px; a mouse is fine with the compact buttons.
-          '@media (pointer: coarse)': {
+          // A finger needs about 44px. `any-pointer` also catches a touch screen on a laptop
+          // or desktop with a mouse or trackpad too (its main pointer reports `fine`).
+          '@media (any-pointer: coarse)': {
             bottom: 4,
             right: 4,
             '& .MuiIconButton-root': { width: 44, height: 44, fontSize: '1.5rem' }
