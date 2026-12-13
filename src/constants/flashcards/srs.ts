@@ -545,6 +545,17 @@ function byPoolPriority(left: Entry, right: Entry) {
   return byLast || byShuffleKey(left, right);
 }
 
+/** Put on the list for a later day and never graded since (see `packPools`). */
+function isWaitingNewCard(card: ReviewCard, today: number) {
+  return (
+    card.missed === false &&
+    card.graded === undefined &&
+    card.reps === 0 &&
+    card.planned === undefined &&
+    card.due > today
+  );
+}
+
 /** Graded on `day` on a review page (Đã nhớ or Chưa nhớ); a quiz miss does not count. */
 function wasGradedOn(card: ReviewCard, day: number) {
   return card.graded === day;
@@ -575,9 +586,20 @@ export function packPools(
   >();
   let cards: Record<string, ReviewCard> | null = null;
 
-  for (const entry of Object.entries(store.cards)) {
-    const [id, card] = entry;
+  for (const [id, saved] of Object.entries(store.cards)) {
     const group = groupOf(id);
+    let card = saved;
+
+    // An earlier build added grammar cards for a later day (`missed: false`, never
+    // graded): a card not reviewed yet is due today, like any card put on the list.
+    // It keeps `missed: false`, so the legacy rule (due after `last`) leaves it alone.
+    if (isWaitingNewCard(card, today)) {
+      card = { ...card, due: today };
+      cards ??= { ...store.cards };
+      cards[id] = card;
+    }
+
+    const entry: Entry = [id, card];
 
     if (poolSizeOf(group) <= 0) {
       if (card.planned !== undefined) {
@@ -679,10 +701,9 @@ export const GRAMMAR_CARDS_KNOWN_KEY = storageKey('GRAMMAR_CARDS_KNOWN');
 /**
  * Cards written later for a grammar point that is already on the review list:
  * every card of such a point that is neither on the list nor `known` (offered
- * before, so a card the learner took off stays off). Each is due with the
- * point's card due soonest (its day before a pool moved it), never before
- * `today`. `known` comes back with every card of those points, to store for
- * the next check.
+ * before, so a card the learner took off stays off). Each is a new card, due
+ * `today` like any card put on the list. `known` comes back with every card of
+ * those points, to store for the next check.
  */
 export function newGrammarSiblings(
   store: ReviewStore,
@@ -691,24 +712,18 @@ export function newGrammarSiblings(
   pointOf: (cardId: string) => string | null,
   today: number
 ): { add: { id: string; due: number }[]; known: string[] } {
-  const soonest = new Map<string, number>();
-
-  for (const [id, card] of Object.entries(store.cards)) {
-    const point = pointOf(id);
-
-    if (point) {
-      const day = card.planned ?? card.due;
-      soonest.set(point, Math.min(soonest.get(point) ?? day, day));
-    }
-  }
-
+  const points = new Set(
+    Object.keys(store.cards)
+      .map(pointOf)
+      .filter((point) => point !== null)
+  );
   const add: { id: string; due: number }[] = [];
   const nextKnown = new Set(known);
 
-  for (const [point, day] of soonest) {
+  for (const point of points) {
     for (const id of idsByPoint.get(point) ?? []) {
       if (!(id in store.cards) && !known.has(id)) {
-        add.push({ id, due: Math.max(today, day) });
+        add.push({ id, due: today });
       }
 
       nextKnown.add(id);
