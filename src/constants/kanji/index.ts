@@ -24,8 +24,8 @@ export type { KanjiTrack } from './tracks.ts';
 
 export const KANJI_BASE_PATH = '/kanji';
 
-/** Temporary: hide On/Kun reading rows on kanji cards and the readings explainer. */
-export const KANJI_SHOW_ON_KUN_READINGS = false;
+/** Show the On/Kun reading rows on kanji cards and the readings explainer (set false to hide them). */
+export const KANJI_SHOW_ON_KUN_READINGS = true;
 
 export const KANJI_RADICALS_PATH = `${KANJI_BASE_PATH}/radicals`;
 
@@ -59,6 +59,48 @@ export function formatKanjiMeaning(value: string): string {
   const capitalized = hanViet.charAt(0).toUpperCase() + hanViet.slice(1);
 
   return `[${capitalized}] ${rest}`;
+}
+
+/** A kun reading for display: okurigana after the dot goes in brackets (`ひと.つ` -> `ひと（つ）`). */
+export function formatKunReading(reading: string): string {
+  const [base, okurigana] = reading.split('.');
+
+  return okurigana ? `${base}（${okurigana}）` : base;
+}
+
+/** Capitalize a Hán-Việt reading for display (`nhất nguyệt` -> `Nhất nguyệt`). */
+export function capitalizeHanViet(hanViet: string): string {
+  return hanViet.charAt(0).toUpperCase() + hanViet.slice(1);
+}
+
+/**
+ * Split a `Hán-Việt - nghĩa` kanji meaning into its Hán-Việt (capitalized) and
+ * the meaning after it. A string without the ` - ` separator has no Hán-Việt.
+ */
+export function splitKanjiMeaning(value: string): { hanViet: string | null; meaning: string } {
+  const separator = ' - ';
+  const index = value.indexOf(separator);
+  const hanViet = index === -1 ? '' : value.slice(0, index).trim();
+  const rest = index === -1 ? '' : value.slice(index + separator.length).trim();
+
+  if (!hanViet || !rest) {
+    return { hanViet: null, meaning: value };
+  }
+
+  return { hanViet: capitalizeHanViet(hanViet), meaning: rest };
+}
+
+/**
+ * `[Nhất nguyệt] tháng Một`: a kanji example word's Vietnamese meaning with the
+ * word's Hán-Việt (`KanjiExample.hanViet`) in front, capitalized like
+ * `formatKanjiMeaning`. Without a Hán-Việt the meaning is returned unchanged.
+ */
+export function formatExampleMeaning(meaning: string, hanViet: string | undefined): string {
+  if (!hanViet) {
+    return meaning;
+  }
+
+  return `[${hanViet.charAt(0).toUpperCase()}${hanViet.slice(1)}] ${meaning}`;
 }
 
 export function kanjiTrackPath(trackSlug: string): string {

@@ -11,6 +11,7 @@ import {
   kanken2Lessons
 } from './lessons.ts';
 import type { KanjiLesson } from './types.ts';
+import { buildHanVietMap, withExampleHanViet } from './han-viet.ts';
 import { KANJI_TRACK_META, type KanjiTrackMeta, type KanjiTrackSlug } from './track-meta.ts';
 import {
   getRadicalByChar,
@@ -34,7 +35,7 @@ export type KanjiTrack = KanjiTrackMeta & {
   lessons: KanjiLesson[];
 };
 
-const lessonsBySlug: Record<KanjiTrackSlug, KanjiLesson[]> = {
+const authoredLessonsBySlug: Record<KanjiTrackSlug, KanjiLesson[]> = {
   'grade-1': grade1Lessons,
   'grade-2': grade2Lessons,
   'grade-3': grade3Lessons,
@@ -47,9 +48,11 @@ const lessonsBySlug: Record<KanjiTrackSlug, KanjiLesson[]> = {
   'kanken-2': kanken2Lessons
 };
 
+const hanVietMap = buildHanVietMap(Object.values(authoredLessonsBySlug).flat());
+
 export const kanjiTracks: KanjiTrack[] = KANJI_TRACK_META.map((meta) => ({
   ...meta,
-  lessons: lessonsBySlug[meta.slug]
+  lessons: withExampleHanViet(authoredLessonsBySlug[meta.slug], hanVietMap)
 }));
 
 export function getKanjiTrack(slug: string): KanjiTrack | undefined {

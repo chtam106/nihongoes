@@ -34,6 +34,7 @@ export function VocabCardGrid({ cards, locale }: VocabCardGridProps) {
           cardId={card.id}
           cardType={card.type}
           askText={card.item.kanji ?? card.item.kana}
+          askContext={{ meaning: card.item.meaning[locale] }}
         >
           <SpeakableSurface
             text={card.item.speech ?? card.item.kana}
