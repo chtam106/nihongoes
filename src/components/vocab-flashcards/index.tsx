@@ -450,6 +450,16 @@ export function FlipCard({
   );
 }
 
+/** Moving to another card: the old one slides out left as the new one slides in. */
+const CARD_SLIDE = '750ms cubic-bezier(0.4, 0, 0.2, 1) both';
+
+type ShownCard = {
+  position: number;
+  card: VocabFlashcard;
+  front: FlashcardFront;
+  flipped: boolean;
+};
+
 type FlashcardStageProps = {
   card: VocabFlashcard;
   /** Changes with every new card, so the card slides in and starts unflipped. */
@@ -512,6 +522,24 @@ export function FlashcardStage({
     false,
     sanitizeAutoSpeak
   );
+  // The card that was showing stays a moment and slides out to the left while the
+  // new card slides in. Kept from the last render, so it leaves on the face it showed.
+  // Going back (undo lowers the position) runs the other way.
+  const [lastShown, setLastShown] = useState<ShownCard>({ position, card, front, flipped });
+  const [leaving, setLeaving] = useState<ShownCard | null>(null);
+  const [backward, setBackward] = useState(false);
+  if (lastShown.position !== position) {
+    setLeaving(lastShown);
+    setBackward(position < lastShown.position);
+    setLastShown({ position, card, front, flipped });
+  } else if (
+    lastShown.card !== card ||
+    lastShown.front !== front ||
+    lastShown.flipped !== flipped
+  ) {
+    setLastShown({ position, card, front, flipped });
+  }
+
   // The card showing on the reading face, until it flips away again.
   const spokenRef = useRef<string | null>(null);
 
@@ -604,8 +632,62 @@ export function FlashcardStage({
       cardType={card.type}
       askText={item.kanji ?? item.kana}
       collectionId={collectionId}
-      sx={{ position: 'relative', width: '100%', maxWidth: FLASHCARD_MAX_WIDTH, mx: 'auto' }}
+      sx={{
+        position: 'relative',
+        width: '100%',
+        maxWidth: FLASHCARD_MAX_WIDTH,
+        mx: 'auto',
+        // The card's own window: the 3D flip, which bulges toward the viewer, stays
+        // inside it. The margin keeps the shadow.
+        overflow: 'clip',
+        overflowClipMargin: '8px',
+        // Moving to another card, the card itself stands still: it holds the white and
+        // the shadow, and only the content slides through it, clipped at its edges.
+        ...(leaving && {
+          ...elevatedSurfaceSx,
+          bgcolor: 'background.paper',
+          overflowClipMargin: '0px',
+          '& .MuiPaper-root': { boxShadow: 'none' }
+        })
+      }}
     >
+      {leaving && (
+        <Box
+          key={`leaving-${leaving.position}`}
+          aria-hidden
+          inert
+          onAnimationEnd={() => setLeaving(null)}
+          sx={{
+            position: 'absolute',
+            top: 0,
+            left: 0,
+            right: 0,
+            perspective: 1600,
+            pointerEvents: 'none',
+            animation: `${backward ? 'flashcardOutRight' : 'flashcardOutLeft'} ${CARD_SLIDE}`,
+            '@keyframes flashcardOutLeft': {
+              from: { transform: 'none' },
+              to: { transform: 'translateX(-100%)' }
+            },
+            '@keyframes flashcardOutRight': {
+              from: { transform: 'none' },
+              to: { transform: 'translateX(100%)' }
+            },
+            // Over at once, but still ends, so the card goes back to normal.
+            '@media (prefers-reduced-motion: reduce)': { animationDuration: '1ms' }
+          }}
+        >
+          <FlipCard
+            item={cardItem(leaving.card)}
+            locale={locale}
+            front={leaving.front}
+            type={leaving.card.type}
+            grammar={leaving.card.grammar}
+            flipped={leaving.flipped}
+            readingOnMeaningFace={readingOnMeaningFace}
+          />
+        </Box>
+      )}
       <Box
         key={position}
         onPointerDown={swipe.onPointerDown}
@@ -614,13 +696,17 @@ export function FlashcardStage({
         sx={{
           ...swipe.style,
           position: 'relative',
-          perspective: 1000,
-          animation: 'flashcardIn 200ms ease-out',
-          '@keyframes flashcardIn': {
-            from: { opacity: 0, transform: 'translateX(24px)' },
-            to: { opacity: 1, transform: 'none' }
+          perspective: 1600,
+          animation: `${backward ? 'flashcardInLeft' : 'flashcardInRight'} ${CARD_SLIDE}`,
+          '@keyframes flashcardInRight': {
+            from: { transform: 'translateX(100%)' },
+            to: { transform: 'none' }
           },
-          '@media (prefers-reduced-motion: reduce)': { animation: 'none' }
+          '@keyframes flashcardInLeft': {
+            from: { transform: 'translateX(-100%)' },
+            to: { transform: 'none' }
+          },
+          '@media (prefers-reduced-motion: reduce)': { animationDuration: '1ms' }
         }}
       >
         <FlipCard
@@ -633,71 +719,72 @@ export function FlashcardStage({
           onFlip={onFlip}
           readingOnMeaningFace={readingOnMeaningFace}
         />
-        {/* Above both faces; their own keys and clicks must not flip the card. */}
-        <Box
-          onKeyDown={(event) => event.stopPropagation()}
-          onPointerDown={(event) => event.stopPropagation()}
-          sx={{
-            position: 'absolute',
-            bottom: 8,
-            right: 8,
-            zIndex: 2,
-            display: 'flex',
-            // A finger needs about 44px; a mouse is fine with the compact buttons.
-            '@media (pointer: coarse)': {
-              bottom: 4,
-              right: 4,
-              '& .MuiIconButton-root': { width: 44, height: 44, fontSize: '1.5rem' }
-            }
+      </Box>
+      {/* Above both faces, and outside the sliding content so they stand still with the
+          card when it moves to another card; their own keys and clicks must not flip it. */}
+      <Box
+        onKeyDown={(event) => event.stopPropagation()}
+        onPointerDown={(event) => event.stopPropagation()}
+        sx={{
+          position: 'absolute',
+          bottom: 8,
+          right: 8,
+          zIndex: 2,
+          display: 'flex',
+          // A finger needs about 44px; a mouse is fine with the compact buttons.
+          '@media (pointer: coarse)': {
+            bottom: 4,
+            right: 4,
+            '& .MuiIconButton-root': { width: 44, height: 44, fontSize: '1.5rem' }
+          }
+        }}
+      >
+        <IconButton
+          size="small"
+          aria-label={t('flashcards.cardMenu')}
+          aria-haspopup="menu"
+          onClick={(event) => {
+            // Same menu as a right-click or long press, under the button.
+            event.stopPropagation();
+            const rect = event.currentTarget.getBoundingClientRect();
+            openStudyMenu({
+              x: rect.left,
+              y: rect.bottom,
+              askText: item.kanji ?? item.kana,
+              card: { id: card.id, type: card.type },
+              collectionId,
+              ...menuOptions
+            });
           }}
         >
+          <MoreHorizOutlined fontSize="inherit" />
+        </IconButton>
+        <CopyButton text={item.kanji ?? item.kana} />
+        <Tooltip title={t('flashcards.contextGoogleTranslate')}>
           <IconButton
             size="small"
-            aria-label={t('flashcards.cardMenu')}
-            aria-haspopup="menu"
+            aria-label={t('flashcards.contextGoogleTranslate')}
             onClick={(event) => {
-              // Same menu as a right-click or long press, under the button.
               event.stopPropagation();
-              const rect = event.currentTarget.getBoundingClientRect();
-              openStudyMenu({
-                x: rect.left,
-                y: rect.bottom,
-                askText: item.kanji ?? item.kana,
-                card: { id: card.id, type: card.type },
-                collectionId,
-                ...menuOptions
-              });
+              openOutsideUrl(googleTranslateUrl(askText, locale));
             }}
           >
-            <MoreHorizOutlined fontSize="inherit" />
+            <TranslateOutlined fontSize="inherit" />
           </IconButton>
-          <CopyButton text={item.kanji ?? item.kana} />
-          <Tooltip title={t('flashcards.contextGoogleTranslate')}>
-            <IconButton
-              size="small"
-              aria-label={t('flashcards.contextGoogleTranslate')}
-              onClick={(event) => {
-                event.stopPropagation();
-                openOutsideUrl(googleTranslateUrl(askText, locale));
-              }}
-            >
-              <TranslateOutlined fontSize="inherit" />
-            </IconButton>
-          </Tooltip>
-          <Tooltip title={t('flashcards.contextChatGpt')}>
-            <IconButton
-              size="small"
-              aria-label={t('flashcards.contextChatGpt')}
-              onClick={(event) => {
-                event.stopPropagation();
-                openOutsideUrl(chatGptUrl(askText, locale, askMeaning));
-              }}
-            >
-              <AutoAwesomeOutlined fontSize="inherit" />
-            </IconButton>
-          </Tooltip>
-          <SpeakButton text={speech} />
-        </Box>
+        </Tooltip>
+        <Tooltip title={t('flashcards.contextChatGpt')}>
+          <IconButton
+            size="small"
+            aria-label={t('flashcards.contextChatGpt')}
+            onClick={(event) => {
+              event.stopPropagation();
+              openOutsideUrl(chatGptUrl(askText, locale, askMeaning));
+            }}
+          >
+            <AutoAwesomeOutlined fontSize="inherit" />
+          </IconButton>
+        </Tooltip>
+        <SpeakButton text={speech} />
       </Box>
     </SaveableCard>
   );
