@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useMemo, useState, useSyncExternalStore } from 'react';
 import { storageKey } from '@/constants/site.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
@@ -362,9 +362,27 @@ function RadicalCardGrid({ items, activeIndex, usage }: RadicalCardGridProps) {
   );
 }
 
+function subscribeHash(onChange: () => void) {
+  window.addEventListener('hashchange', onChange);
+  return () => window.removeEventListener('hashchange', onChange);
+}
+
+/**
+ * The URL hash (`#radical-N`). Read through a store so a client-side link from a
+ * kanji card, where Next updates the URL after the first render, still
+ * highlights the radical once the new URL is in place.
+ */
+function readHash() {
+  return window.location.hash;
+}
+
+function readServerHash() {
+  return '';
+}
+
 function KanjiRadicalsPage({ usage, defaults }: KanjiRadicalsPageProps) {
   const { t } = useTranslation();
-  const hash = typeof window === 'undefined' ? '' : window.location.hash;
+  const hash = useSyncExternalStore(subscribeHash, readHash, readServerHash);
   const [sort, setSort] = usePersistentState<RadicalSort>(
     RADICAL_SORT_KEY,
     'default',
