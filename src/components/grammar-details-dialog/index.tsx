@@ -52,7 +52,6 @@ export function GrammarDetailsDialog({ grammar, open, onClose }: GrammarDetailsD
       }}
     >
       <Box
-        className="thin-scrollbar"
         sx={{
           // Shrinks inside the flex paper so this box scrolls, with the page's thin
           // scrollbar, while the close button stays in the corner.
