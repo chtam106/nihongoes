@@ -29,6 +29,7 @@ import { focusVisibleSx } from '@/theme/focus.ts';
 import { COMPONENT_ROLE_COLORS, KANJI_READING_COLORS } from '@/theme/kanji-component-colors.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 import { renderKanjiExampleText } from '@/utils/japanese-text.tsx';
+import { WORD_CARD_JA_FONT_SIZE, WORD_CARD_PADDING } from '@/theme/word-card.ts';
 
 /** Full kana reading of an example (also spoken), joined from its parts. */
 function exampleReading(parts: KanjiReadingPart[]): string {
@@ -434,12 +435,16 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
                       : undefined
                 }}
                 sx={{
-                  p: 1.5,
+                  p: WORD_CARD_PADDING,
                   height: '100%',
                   gridColumn: isLoneLastOnSmall ? { sm: '1 / -1', md: 'auto' } : undefined
                 }}
               >
-                <Typography variant="body1" component="span" lang="ja" sx={{ fontWeight: 600 }}>
+                <Typography
+                  component="div"
+                  lang="ja"
+                  sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE, lineHeight: 1.3 }}
+                >
                   {renderKanjiExampleText(example.parts)}
                 </Typography>
                 <Typography variant="body2" sx={{ mt: 0.25 }}>

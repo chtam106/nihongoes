@@ -84,6 +84,7 @@ description: Core dev workflow, i18n, audio and lint conventions for Nihongoes
 ## Vocab word display (IMPORTANT)
 
 - When a word HAS a kanji form, render its headword with authored furigana via the shared `<VocabHeadword>` (`src/components/vocab-headword/index.tsx`) and `renderJapaneseText(jp, ruby)` - store `ruby?: RubySegment[]` on each `VocabItem` (one segment per kanji in surface order). A kana-only word (no kanji, or kanji === kana) renders plainly. If kanji is present but `ruby` is missing, fall back to `漢字（かな）` until data is authored. Do NOT revert to the old two-line (kanji on top, grey kana below) layout.
+- Word cards (lesson vocab `VocabCardGrid` and kanji card example words; reference vocab keeps the old size) share one size from `src/theme/word-card.ts`: Japanese `WORD_CARD_JA_FONT_SIZE` (`1.125rem` = 18px on every screen) and padding `WORD_CARD_PADDING` (1.5, 2 from `md`), per the user's choice; the meaning stays `body2`. Lesson phrase cards (いらっしゃいませ...) use the same 18px `WORD_CARD_JA_FONT_SIZE` with their old padding. Grammar examples, conversations and reading passages keep `body1` (16px).
 
 ## Ruby / furigana (IMPORTANT)
 
