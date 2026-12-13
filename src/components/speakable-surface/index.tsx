@@ -7,11 +7,16 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { speakJapanese, useSpeechClickHandler, useSpeechEnabled } from '@/utils/speech.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
+import { askDataAttributes, type AskContext } from '@/features/flashcards/study-menu.ts';
 
 type SpeakableSurfaceProps = {
   /** Japanese text spoken when the whole surface is activated. */
   text: string;
   sx?: SxProps<Theme>;
+  /** Text the study menu (ChatGPT, Google Translate) asks about when opened on this surface. */
+  askText?: string;
+  /** What the surface says about askText (meaning, Hán-Việt), for ChatGPT to compare. */
+  askContext?: AskContext;
   children: ReactNode;
 };
 
@@ -20,7 +25,13 @@ type SpeakableSurfaceProps = {
  * Enter/Space). Falls back to a plain elevated surface when speech is
  * unsupported. Pair with a `<SpeakButton>` inside for a visible affordance.
  */
-export function SpeakableSurface({ text, sx, children }: SpeakableSurfaceProps) {
+export function SpeakableSurface({
+  text,
+  sx,
+  askText,
+  askContext,
+  children
+}: SpeakableSurfaceProps) {
   const { t } = useTranslation();
   const canSpeak = useSpeechEnabled();
   const spokenText = formatJapaneseDisplay(text);
@@ -31,6 +42,7 @@ export function SpeakableSurface({ text, sx, children }: SpeakableSurfaceProps) 
   return (
     <Paper
       elevation={0}
+      {...askDataAttributes(askText, askContext)}
       role={canSpeak ? 'button' : undefined}
       tabIndex={canSpeak ? 0 : undefined}
       aria-label={canSpeak ? t('common.playAudio') : undefined}

@@ -30,6 +30,7 @@ import type { DefaultCollection } from '@/constants/flashcards/collections.ts';
 import { SaveableCard, SaveCardScope } from '@/features/flashcards/save-card-gesture.tsx';
 import { ScrollButton } from '@/components/scroll-button';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { radicalAskContext } from '@/features/flashcards/study-menu.ts';
 import {
   formatRadicalComponentMeaning,
   formatRadicalMeaning,
@@ -214,13 +215,14 @@ type RadicalCardProps = {
 };
 
 function RadicalCard({ radical, index, highlighted, usageCount }: RadicalCardProps) {
-  const { t } = useTranslation();
+  const { locale, t } = useTranslation();
 
   return (
     <SaveableCard
       cardId={`radical:${radical.number}`}
       cardType="radical"
       askText={radical.char}
+      askContext={radicalAskContext(radical, locale)}
       sx={{ height: '100%', minWidth: 0, alignSelf: 'stretch' }}
     >
       <Paper

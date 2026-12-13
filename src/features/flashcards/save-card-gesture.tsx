@@ -19,7 +19,9 @@ import type { DefaultCollection, FlashcardCardType } from '@/constants/flashcard
 import { FlashcardDefaultsProvider } from '@/features/flashcards/flashcard-defaults.tsx';
 import { SaveToCollectionDialog } from '@/features/flashcards/save-to-collection-dialog.tsx';
 import {
-  cardAskText,
+  askDataAttributes,
+  cardAsk,
+  type AskContext,
   openStudyMenu,
   type StudyMenuRequest
 } from '@/features/flashcards/study-menu.ts';
@@ -88,10 +90,15 @@ function clearTextSelection() {
   window.getSelection()?.removeAllRanges();
 }
 
+function askFields(host: HTMLElement, target: EventTarget | null) {
+  const ask = cardAsk(host, target);
+
+  return { askText: ask.text, askContext: ask.context };
+}
+
 function useSaveCardGesture(
   cardId: string,
   cardType: FlashcardCardType,
-  askText?: string,
   menuOptions?: StudyMenuOptions
 ) {
   const context = useContext(SaveCardContext);
@@ -133,7 +140,7 @@ function useSaveCardGesture(
   }, [clearLongPress, stopTransientDocListeners]);
 
   const openMenu = useCallback(
-    (x: number, y: number, host: HTMLElement) => {
+    (x: number, y: number, host: HTMLElement, target: EventTarget | null) => {
       if (!context) {
         return;
       }
@@ -175,13 +182,13 @@ function useSaveCardGesture(
       openStudyMenu({
         x,
         y,
-        askText: askText?.trim() ? askText : cardAskText(host),
+        ...askFields(host, target),
         card: { id: cardId, type: cardType },
         collectionId: host.dataset.saveCollectionId || undefined,
         ...menuOptions
       });
     },
-    [askText, cardId, cardType, context, menuOptions, stopBlockingSelect, stopTransientDocListeners]
+    [cardId, cardType, context, menuOptions, stopBlockingSelect, stopTransientDocListeners]
   );
 
   const onPointerDown = useCallback(
@@ -200,6 +207,7 @@ function useSaveCardGesture(
 
       clearLongPress();
       const host = event.currentTarget;
+      const target = event.target;
       const x = event.clientX;
       const y = event.clientY;
       pressOriginRef.current = { x, y };
@@ -211,7 +219,7 @@ function useSaveCardGesture(
       longPressRef.current = window.setTimeout(() => {
         longPressRef.current = null;
         pressOriginRef.current = null;
-        openMenu(x, y, host);
+        openMenu(x, y, host, target);
       }, LONG_PRESS_MS);
     },
     [clearLongPress, context, openMenu]
@@ -266,13 +274,13 @@ function useSaveCardGesture(
       openStudyMenu({
         x: event.clientX,
         y: event.clientY,
-        askText: askText?.trim() ? askText : cardAskText(host),
+        ...askFields(host, event.target),
         card: { id: cardId, type: cardType },
         collectionId: host.dataset.saveCollectionId || undefined,
         ...menuOptions
       });
     },
-    [askText, cardId, cardType, context, menuOptions]
+    [cardId, cardType, context, menuOptions]
   );
 
   const onClickCapture = useCallback(
@@ -302,6 +310,8 @@ type SaveableCardProps = {
   cardType: FlashcardCardType;
   /** Japanese word or sentence sent to ChatGPT. */
   askText?: string;
+  /** What the card says about askText (meaning, Hán-Việt, components), for ChatGPT to compare. */
+  askContext?: AskContext;
   /** Custom collection this card is studied in: its menu can remove the card. */
   collectionId?: string;
   /** Extra flashcard items for the menu; with them a right-click opens it here. */
@@ -314,12 +324,13 @@ export function SaveableCard({
   cardId,
   cardType,
   askText,
+  askContext,
   collectionId,
   menuOptions,
   children,
   sx
 }: SaveableCardProps) {
-  const gesture = useSaveCardGesture(cardId, cardType, askText, menuOptions);
+  const gesture = useSaveCardGesture(cardId, cardType, menuOptions);
   const sxOverrides = sx == null ? [] : Array.isArray(sx) ? sx : [sx];
 
   return (
@@ -327,7 +338,7 @@ export function SaveableCard({
       {...gesture}
       data-save-card-id={cardId}
       data-save-card-type={cardType}
-      data-ask-text={askText}
+      {...askDataAttributes(askText, askContext)}
       data-save-collection-id={collectionId}
       sx={[{ WebkitTouchCallout: 'none', touchAction: 'manipulation' }, ...sxOverrides]}
     >
