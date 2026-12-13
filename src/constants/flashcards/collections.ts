@@ -345,6 +345,11 @@ export function kanjiWordCardId(word: string, reading: string) {
   return `kanji-word:${word}:${reading}`;
 }
 
+/** True for a kanji example word card (`kanji-word:一月:いちがつ`). */
+export function isKanjiWordCardId(id: string) {
+  return KANJI_WORD_CARD_ID.test(id);
+}
+
 /**
  * Daily review is split by kind: grammar, kanji (with their example words),
  * radicals (with their variant forms), hiragana, katakana, and every other
