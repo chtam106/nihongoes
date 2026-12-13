@@ -51,7 +51,7 @@ export const kanji = {
   radicals: 'Bộ thủ',
   radicalLabel: 'Bộ thủ',
   componentsLabel: 'Cấu tạo',
-  componentsLegendHeading: 'Ý nghĩa màu của thành phần',
+  componentsLegendHeading: 'Màu ở dòng Cấu tạo',
   componentsLegendSemantic: 'Xanh lá - thành phần gợi nghĩa.',
   componentsLegendPhonetic: 'Cam - thành phần gợi âm (cách đọc).',
   componentsLegendOther: 'Xám - thành phần khác, không rõ vai trò nghĩa hay âm.',

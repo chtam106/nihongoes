@@ -187,7 +187,7 @@ const RADICAL_TOOLTIP_SX = {
 
 /**
  * Component chips colored by role (radical / semantic / phonetic / other), each
- * with the part's Hán-Việt in Vietnamese (no meaning) or the radical meaning in
+ * with the part's Hán-Việt in Vietnamese (no meaning) and the glyph alone in
  * English. A part that is one of the 214 radicals links to its card on the
  * radicals page, and hovering it with a mouse shows that radical's details.
  */
@@ -200,10 +200,8 @@ function PartChips({ parts }: PartChipsProps) {
         const radical = getRadicalByChar(part.char);
         const color = COMPONENT_ROLE_COLORS[part.role];
         const hanViet = radical?.hanViet ?? part.hanViet;
-        const label =
-          locale === 'vi'
-            ? hanViet && capitalizeHanViet(hanViet)
-            : radical && formatRadicalMeaning(radical, locale);
+        // Hán-Việt is Vietnamese only: English shows the glyph alone (the hover tooltip has the meaning).
+        const label = locale === 'vi' && hanViet ? capitalizeHanViet(hanViet) : null;
         // Plain text, no fill, border or shadow: the role color alone tells the parts apart.
         const chipSx = PART_SX;
         const content = (
