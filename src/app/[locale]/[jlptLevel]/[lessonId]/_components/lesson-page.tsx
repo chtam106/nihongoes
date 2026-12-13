@@ -53,6 +53,7 @@ import { SaveableCard, SaveCardScope } from '@/features/flashcards/save-card-ges
 import { VocabHeadword } from '@/components/vocab-headword';
 import { elevatedSurfaceSx, tonalSurfaceSx } from '@/theme/surfaces.ts';
 import { LessonNotFound } from '@/features/course/shared';
+import { WORD_CARD_JA_FONT_SIZE } from '@/theme/word-card.ts';
 
 // Offset anchored sections below the fixed app bar when scrolled to.
 const SECTION_ANCHOR_SX = { scrollMarginTop: { xs: 72, md: 88 } } as const;
@@ -121,7 +122,7 @@ function PhrasesSection({ lesson }: PhrasesSectionProps) {
             askContext={{ meaning: phrase.meaning[locale] }}
           >
             <SpeakableSurface text={phrase.speech ?? phrase.kana} sx={{ p: 1.5, height: '100%' }}>
-              <VocabHeadword item={phrase} />
+              <VocabHeadword item={phrase} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
               <Typography variant="body2" sx={{ mt: 0.5 }}>
                 {phrase.meaning[locale]}
               </Typography>
