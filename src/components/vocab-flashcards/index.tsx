@@ -1,6 +1,7 @@
 'use client';
 
 import {
+  memo,
   useEffect,
   useRef,
   useState,
@@ -460,8 +461,66 @@ type ShownCard = {
   flipped: boolean;
 };
 
+type FlashcardSizerProps = {
+  deck: VocabFlashcard[];
+  locale: Locale;
+  front: FlashcardFront;
+  readingOnMeaningFace?: boolean;
+};
+
+/**
+ * Every face of every card in the session, stacked out of sight in the card's own grid
+ * cell: the cell takes the height of the tallest face, so every card in the session is
+ * that tall and the card no longer jumps in height from one card to the next. It is CSS
+ * sizing, not a measurement, so it follows the screen width as it changes.
+ */
+const FlashcardSizer = memo(
+  function FlashcardSizer({ deck, locale, front, readingOnMeaningFace }: FlashcardSizerProps) {
+    const back: FlashcardFront = front === 'ja' ? 'meaning' : 'ja';
+
+    return (
+      <Box
+        aria-hidden
+        inert
+        sx={{
+          gridArea: '1 / 1',
+          display: 'grid',
+          gridTemplateColumns: 'minmax(0, 1fr)',
+          visibility: 'hidden',
+          pointerEvents: 'none'
+        }}
+      >
+        {deck.map((card, index) =>
+          [front, back].map((side) => (
+            <Box key={`${index}-${card.id}-${side}`} sx={{ ...faceSx, willChange: 'auto' }}>
+              <FlashcardFace
+                item={cardItem(card)}
+                locale={locale}
+                side={side}
+                type={card.type}
+                grammar={card.grammar}
+                readingOnMeaningFace={readingOnMeaningFace}
+                isFront={side === front}
+              />
+            </Box>
+          ))
+        )}
+      </Box>
+    );
+  },
+  // The collection page rebuilds its deck array on every render: compare the cards, not the array.
+  (previous, next) =>
+    previous.locale === next.locale &&
+    previous.front === next.front &&
+    previous.readingOnMeaningFace === next.readingOnMeaningFace &&
+    previous.deck.length === next.deck.length &&
+    previous.deck.every((card, index) => card.id === next.deck[index].id)
+);
+
 type FlashcardStageProps = {
   card: VocabFlashcard;
+  /** Every card of the session: each card is as tall as the tallest of them. */
+  deck?: VocabFlashcard[];
   /** Changes with every new card, so the card slides in and starts unflipped. */
   position: number;
   locale: Locale;
@@ -500,6 +559,7 @@ export function isOwnKeyTarget(target: EventTarget | null, key: string) {
  */
 export function FlashcardStage({
   card,
+  deck,
   position,
   locale,
   front,
@@ -637,6 +697,9 @@ export function FlashcardStage({
         width: '100%',
         maxWidth: FLASHCARD_MAX_WIDTH,
         mx: 'auto',
+        // The card and the sizer share one cell, so the card is as tall as the tallest card.
+        display: 'grid',
+        gridTemplateColumns: 'minmax(0, 1fr)',
         // The card's own window: the 3D flip, which bulges toward the viewer, stays
         // inside it. The margin keeps the shadow.
         overflow: 'clip',
@@ -651,6 +714,14 @@ export function FlashcardStage({
         })
       }}
     >
+      {deck && (
+        <FlashcardSizer
+          deck={deck}
+          locale={locale}
+          front={front}
+          readingOnMeaningFace={readingOnMeaningFace}
+        />
+      )}
       {leaving && (
         <Box
           key={`leaving-${leaving.position}`}
@@ -659,9 +730,9 @@ export function FlashcardStage({
           onAnimationEnd={() => setLeaving(null)}
           sx={{
             position: 'absolute',
-            top: 0,
-            left: 0,
-            right: 0,
+            inset: 0,
+            // Stretches its card to the full height, like the card showing.
+            display: 'grid',
             perspective: 1600,
             pointerEvents: 'none',
             animation: `${backward ? 'flashcardOutRight' : 'flashcardOutLeft'} ${CARD_SLIDE}`,
@@ -696,6 +767,9 @@ export function FlashcardStage({
         sx={{
           ...swipe.style,
           position: 'relative',
+          gridArea: '1 / 1',
+          // Stretches the card to the height of the cell.
+          display: 'grid',
           perspective: 1600,
           animation: `${backward ? 'flashcardInLeft' : 'flashcardInRight'} ${CARD_SLIDE}`,
           '@keyframes flashcardInRight': {
@@ -914,6 +988,7 @@ export function VocabFlashcards({
           <>
             <FlashcardStage
               card={card}
+              deck={deck}
               position={session.step}
               locale={locale}
               front={front}

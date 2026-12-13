@@ -430,6 +430,7 @@ export function ReviewSession({
 
           <FlashcardStage
             card={card}
+            deck={queue}
             position={session.history.length}
             locale={locale}
             front={front}
