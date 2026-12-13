@@ -51,6 +51,7 @@ export const kanji = {
   writingKanji: 'Kanji',
   reviewLesson: 'Review lesson',
   radicals: 'Radicals',
+  radicalDetailsClose: 'Close',
   radicalLabel: 'Radical',
   componentsLabel: 'Parts',
   componentsLegendHeading: 'Colors on the Parts row',

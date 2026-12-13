@@ -51,6 +51,7 @@ export const kanji = {
   writingKanji: 'Kanji',
   reviewLesson: 'Xem lại bài học',
   radicals: 'Bộ thủ',
+  radicalDetailsClose: 'Đóng',
   radicalLabel: 'Bộ thủ',
   componentsLabel: 'Cấu tạo',
   componentsLegendHeading: 'Màu ở dòng Cấu tạo',
