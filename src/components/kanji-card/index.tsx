@@ -1,8 +1,9 @@
 'use client';
 
-import { Box, Paper, Tooltip, Typography } from '@mui/material';
+import { useState, type KeyboardEvent, type MouseEvent } from 'react';
+import CloseOutlined from '@mui/icons-material/CloseOutlined';
+import { Box, Dialog, IconButton, Paper, Tooltip, Typography } from '@mui/material';
 import { type Theme } from '@mui/material/styles';
-import { LocaleLink } from '@/components/locale-link';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -12,8 +13,6 @@ import {
   formatKunReading,
   formatRadicalComponentMeaning,
   formatRadicalMeaning,
-  getRadicalStrokeIndex,
-  KANJI_RADICALS_PATH,
   splitKanjiMeaning,
   formatExampleMeaning,
   formatKanjiMeaning,
@@ -143,17 +142,19 @@ type PartChipsProps = {
 
 type RadicalTooltipProps = {
   radical: Radical;
+  /** The modal's roomier version. */
+  large?: boolean;
 };
 
-/** What hovering a component radical shows: its glyph, variants, meaning and component sense. */
-function RadicalTooltip({ radical }: RadicalTooltipProps) {
+/** A component radical's glyph, variants, meaning and component sense (hover tooltip and modal). */
+function RadicalTooltip({ radical, large = false }: RadicalTooltipProps) {
   const { locale } = useTranslation();
   const componentMeaning = formatRadicalComponentMeaning(radical, locale);
 
   return (
-    <Box sx={{ display: 'flex', gap: 1.5, alignItems: 'center' }}>
-      <Box sx={{ flexShrink: 0, textAlign: 'center', minWidth: 44 }}>
-        <Typography lang="ja" sx={{ fontWeight: 600, fontSize: 36, lineHeight: 1.1 }}>
+    <Box sx={{ display: 'flex', gap: large ? 2.5 : 1.5, alignItems: 'center' }}>
+      <Box sx={{ flexShrink: 0, textAlign: 'center', minWidth: large ? 72 : 44 }}>
+        <Typography lang="ja" sx={{ fontWeight: 600, fontSize: large ? 64 : 36, lineHeight: 1.1 }}>
           {radical.char}
         </Typography>
         {radical.variants && (
@@ -189,11 +190,22 @@ const RADICAL_TOOLTIP_SX = {
 /**
  * Component chips colored by role (radical / semantic / phonetic / other), each
  * with the part's Hán-Việt in Vietnamese (no meaning) and the glyph alone in
- * English. A part that is one of the 214 radicals links to its card on the
- * radicals page, and hovering it with a mouse shows that radical's details.
+ * English. A part that is one of the 214 radicals opens a modal with that radical's
+ * details on a click or tap (no link), and hovering it with a mouse shows the same.
  */
 function PartChips({ parts }: PartChipsProps) {
-  const { locale } = useTranslation();
+  const { locale, t } = useTranslation();
+  const [open, setOpen] = useState<Radical | null>(null);
+
+  const openDetails = (radical: Radical) => (event: MouseEvent | KeyboardEvent) => {
+    if ('key' in event && event.key !== 'Enter' && event.key !== ' ') {
+      return;
+    }
+    event.preventDefault();
+    // The card around it may speak or open its own menu on a click.
+    event.stopPropagation();
+    setOpen(radical);
+  };
 
   return (
     <Box sx={{ display: 'flex', flexWrap: 'wrap', columnGap: 2, rowGap: 0.5 }}>
@@ -237,12 +249,16 @@ function PartChips({ parts }: PartChipsProps) {
             slotProps={{ tooltip: { sx: RADICAL_TOOLTIP_SX } }}
           >
             <Box
-              component={LocaleLink}
-              to={`${KANJI_RADICALS_PATH}#radical-${getRadicalStrokeIndex(radical)}`}
+              component="span"
+              role="button"
+              tabIndex={0}
+              aria-haspopup="dialog"
+              onClick={openDetails(radical)}
+              onKeyDown={openDetails(radical)}
               sx={[
                 chipSx,
                 (theme: Theme) => ({
-                  textDecoration: 'none',
+                  cursor: 'pointer',
                   '&:focus-visible': focusVisibleSx(theme)
                 })
               ]}
@@ -252,6 +268,23 @@ function PartChips({ parts }: PartChipsProps) {
           </Tooltip>
         );
       })}
+      <Dialog
+        open={open !== null}
+        onClose={() => setOpen(null)}
+        maxWidth="xs"
+        fullWidth
+        aria-label={open ? formatRadicalMeaning(open, locale) : undefined}
+        slotProps={{ paper: { sx: { borderRadius: 4, p: 3, pr: 7, position: 'relative' } } }}
+      >
+        {open && <RadicalTooltip radical={open} large />}
+        <IconButton
+          aria-label={t('kanji.radicalDetailsClose')}
+          onClick={() => setOpen(null)}
+          sx={{ position: 'absolute', top: 12, right: 12 }}
+        >
+          <CloseOutlined />
+        </IconButton>
+      </Dialog>
     </Box>
   );
 }
