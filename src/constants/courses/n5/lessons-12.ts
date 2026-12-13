@@ -923,8 +923,8 @@ export const n5Lesson12: Lesson = {
           jp: '紅茶の ほうが 好きです。',
           romaji: 'Kōcha no hō ga suki desu.',
           meaning: {
-            en: 'I like tea better.',
-            vi: 'Tôi thích trà hơn.'
+            en: 'I like tea better. (answer to "Which do you like better, coffee or tea?")',
+            vi: 'Tôi thích trà hơn. (trả lời câu "Bạn thích cà phê hay trà hơn?")'
           },
           ruby: [
             { base: '紅', reading: 'こう' },

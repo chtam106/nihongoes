@@ -826,8 +826,8 @@ export const n5Lesson11: Lesson = {
           jp: '二人 います。',
           romaji: 'Futari imasu.',
           meaning: {
-            en: 'I have two.',
-            vi: 'Tôi có 2 đứa.'
+            en: 'I have two. (answer to "How many children do you have?")',
+            vi: 'Tôi có 2 đứa. (trả lời câu "Bạn có mấy đứa con?")'
           },
           ruby: [
             { base: '二', reading: 'ふた' },
@@ -838,8 +838,8 @@ export const n5Lesson11: Lesson = {
           jp: '5つ 買いました。',
           romaji: 'Itsutsu kaimashita.',
           meaning: {
-            en: 'I bought five.',
-            vi: 'Tôi đã mua 5 quả.'
+            en: 'I bought five. (answer to "How many apples did you buy?")',
+            vi: 'Tôi đã mua 5 quả. (trả lời câu "Bạn đã mua mấy quả táo?")'
           },
           ruby: [{ base: '買', reading: 'か' }]
         }
@@ -939,8 +939,8 @@ export const n5Lesson11: Lesson = {
           jp: '2時間半ぐらい かかります。',
           romaji: 'Ni-jikan han gurai kakarimasu.',
           meaning: {
-            en: 'It takes about two and a half hours.',
-            vi: 'Mất khoảng 2 tiếng rưỡi.'
+            en: 'It takes about two and a half hours. (answer to "How long does it take from Tokyo to Osaka by Shinkansen?")',
+            vi: 'Mất khoảng 2 tiếng rưỡi. (trả lời câu "Từ Tokyo đến Osaka đi bằng tàu Shinkansen mất bao lâu?")'
           },
           ruby: [
             { base: '時', reading: 'じ' },

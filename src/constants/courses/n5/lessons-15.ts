@@ -594,8 +594,8 @@ export const n5Lesson15: Lesson = {
           jp: 'いいえ、吸っては いけません。',
           romaji: 'Iie, sutte wa ikemasen.',
           meaning: {
-            en: 'No, you may not smoke. (a rule stated by staff or a teacher)',
-            vi: 'Không, không được hút. (nêu quy định, nhân viên hay giáo viên nói)'
+            en: 'No, you may not smoke. (answer to "May I smoke here?", a rule stated by staff or a teacher)',
+            vi: 'Không, không được hút. (trả lời câu "Tôi hút thuốc ở đây được không?", nêu quy định, nhân viên hay giáo viên nói)'
           },
           ruby: [{ base: '吸', reading: 'す' }]
         },
@@ -603,8 +603,8 @@ export const n5Lesson15: Lesson = {
           jp: 'すみません、外で 吸って ください。',
           romaji: 'Sumimasen, soto de sutte kudasai.',
           meaning: {
-            en: 'Sorry, please smoke outside. (refusing gently)',
-            vi: 'Xin lỗi, bạn ra ngoài hút nhé. (từ chối nhẹ nhàng)'
+            en: 'Sorry, please smoke outside. (answer to "May I smoke here?", refusing gently)',
+            vi: 'Xin lỗi, bạn ra ngoài hút nhé. (trả lời câu "Tôi hút thuốc ở đây được không?", từ chối nhẹ nhàng)'
           },
           ruby: [
             { base: '外', reading: 'そと' },

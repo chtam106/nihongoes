@@ -711,8 +711,8 @@ export const n5Lesson2: Lesson = {
           jp: 'それは 鍵です。',
           romaji: 'Sore wa kagi desu.',
           meaning: {
-            en: "That's a key.",
-            vi: 'Đó là cái chìa khóa.'
+            en: 'That\'s a key. (answer to "What is this?")',
+            vi: 'Đó là cái chìa khóa. (trả lời câu "Đây là cái gì?")'
           },
           ruby: [{ base: '鍵', reading: 'かぎ' }]
         },
@@ -865,8 +865,8 @@ export const n5Lesson2: Lesson = {
           jp: 'ボールペンです。',
           romaji: 'Bōrupen desu.',
           meaning: {
-            en: "It's a ballpoint pen.",
-            vi: 'Là bút bi.'
+            en: 'It\'s a ballpoint pen. (answer to "Is that a ballpoint pen or a mechanical pencil?")',
+            vi: 'Là bút bi. (trả lời câu "Đó là bút bi hay bút chì kim?")'
           }
         }
       ],

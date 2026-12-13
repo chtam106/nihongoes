@@ -1080,8 +1080,8 @@ export const n5Lesson9: Lesson = {
           jp: '用事が ありましたから。',
           romaji: 'Yōji ga arimashita kara.',
           meaning: {
-            en: 'Because I had something to do.',
-            vi: 'Vì tôi có việc bận.'
+            en: 'Because I had something to do. (answer to "Why didn\'t you come yesterday?")',
+            vi: 'Vì tôi có việc bận. (trả lời câu "Sao hôm qua bạn không đến?")'
           },
           ruby: [
             { base: '用', reading: 'よう' },

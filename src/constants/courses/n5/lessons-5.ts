@@ -843,8 +843,8 @@ export const n5Lesson5: Lesson = {
           jp: '京都へ 行きます。',
           romaji: 'Kyōto e ikimasu.',
           meaning: {
-            en: "I'm going to Kyoto.",
-            vi: 'Tôi đi đến Kyoto.'
+            en: 'I\'m going to Kyoto. (answer to "Where are you going tomorrow?")',
+            vi: 'Tôi đi đến Kyoto. (trả lời câu "Ngày mai bạn đi đâu?")'
           },
           ruby: [
             { base: '京', reading: 'きょう' },
@@ -1268,8 +1268,8 @@ export const n5Lesson5: Lesson = {
           jp: '5月3日です。',
           romaji: 'Go-gatsu mikka desu.',
           meaning: {
-            en: "It's May 3.",
-            vi: 'Ngày 3 tháng 5.'
+            en: 'It\'s May 3. (answer to "When is your birthday?")',
+            vi: 'Ngày 3 tháng 5. (trả lời câu "Sinh nhật bạn là khi nào?")'
           },
           ruby: [
             { base: '月', reading: 'がつ' },
