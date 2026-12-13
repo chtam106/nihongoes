@@ -51,7 +51,7 @@ export const kanji = {
   radicals: 'Radicals',
   radicalLabel: 'Radical',
   componentsLabel: 'Parts',
-  componentsLegendHeading: 'What the component colors mean',
+  componentsLegendHeading: 'Colors on the Parts row',
   componentsLegendSemantic: 'Green - a component that hints at the meaning.',
   componentsLegendPhonetic: 'Orange - a component that hints at the reading (sound).',
   componentsLegendOther: 'Grey - another building block, with no clear meaning or sound role.',
