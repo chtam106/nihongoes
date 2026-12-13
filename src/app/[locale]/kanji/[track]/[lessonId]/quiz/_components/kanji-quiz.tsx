@@ -51,11 +51,8 @@ type QuizChoice = {
   japanese: boolean;
 };
 
-/** Japanese answer size: a lone kanji bigger than a word, which must fit its button. */
-const JAPANESE_CHOICE_FONT_SIZE = {
-  kanji: { xs: '2.25rem', md: '2.5rem' },
-  word: { xs: '1.5rem', md: '1.75rem' }
-} as const;
+/** The meaning prompt's size, also used for Japanese answers so both read at one size. */
+const MEANING_PROMPT_FONT_SIZE = { xs: '1.75rem', md: '2.25rem' };
 
 /** The question above the prompt, by item kind and direction. */
 const PROMPT_LABEL_KEYS = {
@@ -344,7 +341,15 @@ function KanjiQuiz({ trackSlug, lesson, direction }: KanjiQuizProps) {
               </Typography>
             )}
             {!question.promptJapanese && (
-              <Typography variant="h5" component="p" sx={{ fontWeight: 600 }}>
+              <Typography
+                component="p"
+                // The meaning to recall, as prominent as the Japanese prompt of the other direction.
+                sx={{
+                  fontWeight: 600,
+                  fontSize: MEANING_PROMPT_FONT_SIZE,
+                  lineHeight: 1.3
+                }}
+              >
                 {question.promptText}
               </Typography>
             )}
@@ -378,8 +383,8 @@ function KanjiQuiz({ trackSlug, lesson, direction }: KanjiQuizProps) {
                 <Box
                   component="span"
                   sx={{
-                    // Japanese answers are drawn big so their strokes are easy to tell apart.
-                    fontSize: JAPANESE_CHOICE_FONT_SIZE[question.kind],
+                    // Japanese answers match the meaning prompt's size.
+                    fontSize: MEANING_PROMPT_FONT_SIZE,
                     fontWeight: 600,
                     lineHeight: 1.2
                   }}
