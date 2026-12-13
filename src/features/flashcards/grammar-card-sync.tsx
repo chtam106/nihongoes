@@ -24,11 +24,13 @@ function readKnown(): Set<string> {
  * Keeps every card of a grammar point on the review list once one of them is:
  * a card written later for that point (or one the point had before the
  * learner put it on the list) is added with no toast, due today. A card the
- * learner took off stays off. Renders nothing; the course data is loaded only
+ * learner took off stays off. A grammar card id the course no longer has (its
+ * sentence was merged into another) comes off the list, so it is not counted
+ * as due when it cannot be shown. Renders nothing; the course data is loaded only
  * while some grammar card is on the list.
  */
 export function GrammarCardSync() {
-  const { store, addScheduled } = useFlashcardReviews();
+  const { store, addScheduled, removeAll } = useFlashcardReviews();
   const points = useMemo(
     () =>
       [
@@ -55,9 +57,19 @@ export function GrammarCardSync() {
         return;
       }
 
+      const idsByPoint = grammarCardIdsByPoint();
+      const existing = new Set([...idsByPoint.values()].flat());
+      const stale = Object.keys(store.cards).filter(
+        (id) => grammarPointKey(id) !== null && !existing.has(id)
+      );
+
+      if (stale.length > 0) {
+        removeAll(stale);
+      }
+
       const { add, known } = newGrammarSiblings(
         store,
-        grammarCardIdsByPoint(),
+        idsByPoint,
         readKnown(),
         grammarPointKey,
         dayNumber()

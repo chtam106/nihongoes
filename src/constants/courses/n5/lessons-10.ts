@@ -835,39 +835,6 @@ export const n5Lesson10: Lesson = {
             { base: '銀', reading: 'ぎん' },
             { base: '行', reading: 'こう' }
           ]
-        },
-        {
-          jp: '箱の 中に 猫が います。',
-          romaji: 'Hako no naka ni neko ga imasu.',
-          meaning: { en: 'There is a cat in the box.', vi: 'Có con mèo ở trong hộp.' },
-          ruby: [
-            { base: '箱', reading: 'はこ' },
-            { base: '中', reading: 'なか' },
-            { base: '猫', reading: 'ねこ' }
-          ]
-        },
-        {
-          jp: '机の 上に 本が あります。',
-          romaji: 'Tsukue no ue ni hon ga arimasu.',
-          meaning: { en: 'There is a book on the desk.', vi: 'Có quyển sách ở trên bàn.' },
-          ruby: [
-            { base: '机', reading: 'つくえ' },
-            { base: '上', reading: 'うえ' },
-            { base: '本', reading: 'ほん' }
-          ]
-        },
-        {
-          jp: 'ミラーさんは 田中さんの 隣に います。',
-          romaji: 'Mirā-san wa Tanaka-san no tonari ni imasu.',
-          meaning: {
-            en: 'Mr. Miller is next to Mr. Tanaka.',
-            vi: 'Anh Miller đang ở bên cạnh anh Tanaka.'
-          },
-          ruby: [
-            { base: '田', reading: 'た' },
-            { base: '中', reading: 'なか' },
-            { base: '隣', reading: 'となり' }
-          ]
         }
       ],
       patternRuby: [

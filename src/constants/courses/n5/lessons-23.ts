@@ -413,20 +413,6 @@ export const n5Lesson23: Lesson = {
       pattern: 'Plain form ＋ とき',
       flashcardSentences: [
         {
-          jp: '道が わからない とき、地図を 見ます。',
-          romaji: 'Michi ga wakaranai toki, chizu o mimasu.',
-          meaning: {
-            en: "When I don't know the way, I look at a map.",
-            vi: 'Khi không biết đường, tôi xem bản đồ.'
-          },
-          ruby: [
-            { base: '道', reading: 'みち' },
-            { base: '地', reading: 'ち' },
-            { base: '図', reading: 'ず' },
-            { base: '見', reading: 'み' }
-          ]
-        },
-        {
           jp: '暇な とき、本を 読みます。',
           romaji: 'Hima na toki, hon o yomimasu.',
           meaning: { en: "When I'm free, I read books.", vi: 'Lúc rảnh, tôi đọc sách.' },

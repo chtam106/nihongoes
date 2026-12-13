@@ -686,11 +686,6 @@ export const n5Lesson12: Lesson = {
           ruby: [{ base: '雨', reading: 'あめ' }]
         },
         {
-          jp: 'きのうの パーティーは にぎやかでした。',
-          romaji: 'Kinō no pātī wa nigiyaka deshita.',
-          meaning: { en: "Yesterday's party was lively.", vi: 'Bữa tiệc hôm qua náo nhiệt.' }
-        },
-        {
           jp: 'おとといは 休みじゃ ありませんでした。',
           romaji: 'Ototoi wa yasumi ja arimasen deshita.',
           meaning: {
@@ -1002,18 +997,6 @@ export const n5Lesson12: Lesson = {
           ]
         },
         {
-          jp: '1年で いつが いちばん 寒いですか。',
-          romaji: 'Ichi-nen de itsu ga ichiban samui desu ka.',
-          meaning: {
-            en: 'When is the coldest time of the year?',
-            vi: 'Trong một năm, lúc nào lạnh nhất?'
-          },
-          ruby: [
-            { base: '年', reading: 'ねん' },
-            { base: '寒', reading: 'さむ' }
-          ]
-        },
-        {
           jp: '父が いちばん 背が 高いです。',
           romaji: 'Chichi ga ichiban se ga takai desu.',
           meaning: {
@@ -1024,18 +1007,6 @@ export const n5Lesson12: Lesson = {
             { base: '父', reading: 'ちち' },
             { base: '背', reading: 'せ' },
             { base: '高', reading: 'たか' }
-          ]
-        },
-        {
-          jp: '2月が いちばん 寒いです。',
-          romaji: 'Ni-gatsu ga ichiban samui desu.',
-          meaning: {
-            en: 'February is the coldest.',
-            vi: 'Tháng 2 lạnh nhất.'
-          },
-          ruby: [
-            { base: '月', reading: 'がつ' },
-            { base: '寒', reading: 'さむ' }
           ]
         }
       ],
