@@ -828,8 +828,8 @@ export const n5Lesson9: Lesson = {
           jp: 'ジャズが 好きです。',
           romaji: 'Jazu ga suki desu.',
           meaning: {
-            en: 'I like jazz. (answer to "What kind of music do you like?")',
-            vi: 'Tôi thích nhạc jazz. (trả lời câu "Bạn thích loại nhạc nào?")'
+            en: 'I like jazz.',
+            vi: 'Tôi thích nhạc jazz.'
           },
           ruby: [{ base: '好', reading: 'す' }]
         }
@@ -1080,8 +1080,8 @@ export const n5Lesson9: Lesson = {
           jp: '用事が ありましたから。',
           romaji: 'Yōji ga arimashita kara.',
           meaning: {
-            en: 'Because I had something to do. (answer to "Why didn\'t you come yesterday?")',
-            vi: 'Vì tôi có việc bận. (trả lời câu "Sao hôm qua bạn không đến?")'
+            en: 'Because I had something to do.',
+            vi: 'Vì tôi có việc bận.'
           },
           ruby: [
             { base: '用', reading: 'よう' },

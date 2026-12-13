@@ -804,8 +804,8 @@ export const n5Lesson4: Lesson = {
           jp: 'はい、働きます。',
           romaji: 'Hai, hatarakimasu.',
           meaning: {
-            en: 'Yes, I do. (answer to "Are you working tomorrow?")',
-            vi: 'Có, tôi có đi làm. (trả lời câu "Ngày mai bạn có đi làm không?")'
+            en: 'Yes, I do.',
+            vi: 'Có, tôi có đi làm.'
           },
           ruby: [{ base: '働', reading: 'はたら' }]
         },
@@ -813,8 +813,8 @@ export const n5Lesson4: Lesson = {
           jp: 'いいえ、勉強しませんでした。',
           romaji: 'Iie, benkyō shimasen deshita.',
           meaning: {
-            en: 'No, I didn\'t. (answer to "Did you study yesterday?")',
-            vi: 'Không, tôi không học. (trả lời câu "Hôm qua bạn có học không?")'
+            en: "No, I didn't.",
+            vi: 'Không, tôi không học.'
           },
           ruby: [
             { base: '勉', reading: 'べん' },

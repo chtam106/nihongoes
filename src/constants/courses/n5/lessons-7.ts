@@ -527,8 +527,8 @@ export const n5Lesson7: Lesson = {
           jp: 'スプーンで 食べます。',
           romaji: 'Supūn de tabemasu.',
           meaning: {
-            en: 'I eat it with a spoon. (answer to "What do you eat this with?")',
-            vi: 'Tôi ăn bằng thìa. (trả lời câu "Bạn ăn món này bằng gì?")'
+            en: 'I eat it with a spoon.',
+            vi: 'Tôi ăn bằng thìa.'
           },
           ruby: [{ base: '食', reading: 'た' }]
         },
@@ -873,8 +873,8 @@ export const n5Lesson7: Lesson = {
           jp: 'はい、もう 送りました。',
           romaji: 'Hai, mō okurimashita.',
           meaning: {
-            en: 'Yes, I already sent it. (answer to "Have you sent the package yet?")',
-            vi: 'Rồi, tôi gửi rồi. (trả lời câu "Bạn đã gửi gói hàng chưa?")'
+            en: 'Yes, I already sent it.',
+            vi: 'Rồi, tôi gửi rồi.'
           },
           ruby: [{ base: '送', reading: 'おく' }]
         },

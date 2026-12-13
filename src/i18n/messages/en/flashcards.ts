@@ -78,7 +78,7 @@ export const flashcards = {
   reviewGrammarTitle: 'Grammar review',
   reviewIntro:
     'Cards you remember come back less and less often, cards you forget come back tomorrow.',
-  grammarDetails: 'Details',
+  grammarDetailsButton: 'Grammar details',
   grammarDetailsClose: 'Close',
   grammarInLesson: 'See it in the lesson: {course} / {lesson}',
   reviewFlipHint: 'Click the card to flip it.',

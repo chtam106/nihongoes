@@ -884,8 +884,8 @@ export const n5Lesson13: Lesson = {
           jp: 'はい、デパートへ 行きました。',
           romaji: 'Hai, depāto e ikimashita.',
           meaning: {
-            en: 'Yes, I went to a department store. (answer to "Did you go anywhere on Sunday?")',
-            vi: 'Có, tôi đã đi đến cửa hàng bách hóa. (trả lời câu "Chủ nhật bạn có đi đâu không?")'
+            en: 'Yes, I went to a department store.',
+            vi: 'Có, tôi đã đi đến cửa hàng bách hóa.'
           },
           ruby: [{ base: '行', reading: 'い' }]
         }

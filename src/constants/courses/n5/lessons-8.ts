@@ -665,8 +665,8 @@ export const n5Lesson8: Lesson = {
           jp: 'いいえ、あまり おもしろくないです。',
           romaji: 'Iie, amari omoshirokunai desu.',
           meaning: {
-            en: 'No, not very. (answer to "Is that film interesting?")',
-            vi: 'Không, không hay lắm. (trả lời câu "Bộ phim đó có hay không?")'
+            en: 'No, not very.',
+            vi: 'Không, không hay lắm.'
           }
         }
       ],
@@ -1073,8 +1073,8 @@ export const n5Lesson8: Lesson = {
           jp: 'にぎやかな 町です。',
           romaji: 'Nigiyaka na machi desu.',
           meaning: {
-            en: 'It\'s a lively city. (answer to "What kind of city is Tokyo?")',
-            vi: 'Là một thành phố náo nhiệt. (trả lời câu "Tokyo là thành phố như thế nào?")'
+            en: "It's a lively city.",
+            vi: 'Là một thành phố náo nhiệt.'
           },
           ruby: [{ base: '町', reading: 'まち' }]
         }

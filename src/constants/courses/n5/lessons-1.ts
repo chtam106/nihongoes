@@ -626,8 +626,8 @@ export const n5Lesson1: Lesson = {
           jp: 'はい、学生です。',
           romaji: 'Hai, gakusei desu.',
           meaning: {
-            en: 'Yes, I\'m a student. (answer to "Are you a student?")',
-            vi: 'Vâng, tôi là sinh viên. (trả lời câu "Bạn có phải là sinh viên không?")'
+            en: "Yes, I'm a student.",
+            vi: 'Vâng, tôi là sinh viên.'
           },
           ruby: [
             { base: '学', reading: 'がく' },
@@ -638,8 +638,8 @@ export const n5Lesson1: Lesson = {
           jp: 'いいえ、学生じゃ ありません。',
           romaji: 'Iie, gakusei ja arimasen.',
           meaning: {
-            en: 'No, I\'m not a student. (answer to "Are you a student?")',
-            vi: 'Không, tôi không phải là sinh viên. (trả lời câu "Bạn có phải là sinh viên không?")'
+            en: "No, I'm not a student.",
+            vi: 'Không, tôi không phải là sinh viên.'
           },
           ruby: [
             { base: '学', reading: 'がく' },
@@ -865,8 +865,8 @@ export const n5Lesson1: Lesson = {
           jp: 'あの 人は ミラーさんです。',
           romaji: 'Ano hito wa Mirā-san desu.',
           meaning: {
-            en: 'That person is Mr. Miller. (answer to "Who is that person?")',
-            vi: 'Người kia là anh Miller. (trả lời câu "Người kia là ai?")'
+            en: 'That person is Mr. Miller.',
+            vi: 'Người kia là anh Miller.'
           },
           ruby: [{ base: '人', reading: 'ひと' }]
         }
@@ -952,8 +952,8 @@ export const n5Lesson1: Lesson = {
           jp: '26歳です。',
           romaji: 'Nijūroku-sai desu.',
           meaning: {
-            en: 'I\'m 26. (answer to "How old are you?")',
-            vi: 'Tôi 26 tuổi. (trả lời câu "Bạn bao nhiêu tuổi?")'
+            en: "I'm 26.",
+            vi: 'Tôi 26 tuổi.'
           },
           ruby: [{ base: '歳', reading: 'さい' }]
         },
@@ -961,8 +961,8 @@ export const n5Lesson1: Lesson = {
           jp: 'はたちです。',
           romaji: 'Hatachi desu.',
           meaning: {
-            en: 'I\'m 20. (answer to "How old are you?")',
-            vi: 'Tôi 20 tuổi. (trả lời câu "Bạn bao nhiêu tuổi?")'
+            en: "I'm 20.",
+            vi: 'Tôi 20 tuổi.'
           }
         }
       ],
