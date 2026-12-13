@@ -24,9 +24,12 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
             romaji: 'Tōkyō wa Nihon no shuto desu.',
             meaning: { en: 'Tokyo is the capital of Japan.', vi: 'Tokyo là thủ đô của Nhật Bản.' },
             ruby: [
-              { base: '東京', reading: 'とうきょう' },
-              { base: '日本', reading: 'にほん' },
-              { base: '首都', reading: 'しゅと' }
+              { base: '東', reading: 'とう' },
+              { base: '京', reading: 'きょう' },
+              { base: '日', reading: 'に' },
+              { base: '本', reading: 'ほん' },
+              { base: '首', reading: 'しゅ' },
+              { base: '都', reading: 'と' }
             ]
           },
           {
@@ -46,7 +49,8 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
               vi: 'Tuần trước tôi đã đi đến Disneyland.'
             },
             ruby: [
-              { base: '先週', reading: 'せんしゅう' },
+              { base: '先', reading: 'せん' },
+              { base: '週', reading: 'しゅう' },
               { base: '行', reading: 'い' }
             ]
           }
@@ -66,7 +70,8 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
             romaji: 'Tarō ga bīru o nomimashita.',
             meaning: { en: 'Taro drank beer.', vi: 'Taro đã uống bia.' },
             ruby: [
-              { base: '太郎', reading: 'たろう' },
+              { base: '太', reading: 'た' },
+              { base: '郎', reading: 'ろう' },
               { base: '飲', reading: 'の' }
             ]
           },
@@ -105,8 +110,10 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
             romaji: 'Tanaka-san wa yūmei desu.',
             meaning: { en: 'Mr. Tanaka is famous.', vi: 'Anh Tanaka nổi tiếng.' },
             ruby: [
-              { base: '田中', reading: 'たなか' },
-              { base: '有名', reading: 'ゆうめい' }
+              { base: '田', reading: 'た' },
+              { base: '中', reading: 'なか' },
+              { base: '有', reading: 'ゆう' },
+              { base: '名', reading: 'めい' }
             ]
           },
           {
@@ -114,8 +121,10 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
             romaji: 'Satō-san wa gakusei desu.',
             meaning: { en: 'Ms. Sato is a student.', vi: 'Chị Sato là sinh viên.' },
             ruby: [
-              { base: '佐藤', reading: 'さとう' },
-              { base: '学生', reading: 'がくせい' }
+              { base: '佐', reading: 'さ' },
+              { base: '藤', reading: 'とう' },
+              { base: '学', reading: 'がく' },
+              { base: '生', reading: 'せい' }
             ]
           },
           {
@@ -136,7 +145,8 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
             },
             ruby: [
               { base: '本', reading: 'ほん' },
-              { base: '田中', reading: 'たなか' },
+              { base: '田', reading: 'た' },
+              { base: '中', reading: 'なか' },
               { base: '書', reading: 'か' }
             ]
           },
@@ -145,8 +155,10 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
             romaji: 'Tanaka-san ni wa watashi ga renraku shimasu.',
             meaning: { en: 'I will contact Mr. Tanaka.', vi: 'Tôi sẽ liên lạc với anh Tanaka.' },
             ruby: [
-              { base: '田中', reading: 'たなか' },
-              { base: '連絡', reading: 'れんらく' }
+              { base: '田', reading: 'た' },
+              { base: '中', reading: 'なか' },
+              { base: '連', reading: 'れん' },
+              { base: '絡', reading: 'らく' }
             ]
           }
         ]
@@ -177,7 +189,8 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
             romaji: 'Kinō Tarō ga kimashita.',
             meaning: { en: 'Taro came yesterday.', vi: 'Hôm qua Taro đã đến.' },
             ruby: [
-              { base: '太郎', reading: 'たろう' },
+              { base: '太', reading: 'た' },
+              { base: '郎', reading: 'ろう' },
               { base: '来', reading: 'き' }
             ]
           },
@@ -185,7 +198,10 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
             jp: '来週 パーティーがあります。',
             romaji: 'Raishū pātī ga arimasu.',
             meaning: { en: 'There is a party next week.', vi: 'Tuần sau có tiệc.' },
-            ruby: [{ base: '来週', reading: 'らいしゅう' }]
+            ruby: [
+              { base: '来', reading: 'らい' },
+              { base: '週', reading: 'しゅう' }
+            ]
           }
         ]
       }
@@ -209,9 +225,11 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
           vi: 'Khi anh Tanaka đến đây thì chị Yamada không có mặt.'
         },
         ruby: [
-          { base: '田中', reading: 'たなか' },
+          { base: '田', reading: 'た' },
+          { base: '中', reading: 'なか' },
           { base: '来', reading: 'き' },
-          { base: '山田', reading: 'やまだ' }
+          { base: '山', reading: 'やま' },
+          { base: '田', reading: 'だ' }
         ]
       },
       {

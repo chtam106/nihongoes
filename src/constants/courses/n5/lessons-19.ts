@@ -541,7 +541,8 @@ export const n5Lesson19: Lesson = {
         vi: 'V-た ことが あります nghĩa là đã từng làm gì. Hỏi: 〜た ことが ありますか. Với sự việc xác định ở thời điểm cụ thể, dùng quá khứ thường (去年 行きました). 一度も + phủ định = chưa bao giờ.'
       },
       explanationRuby: [
-        { base: '去年', reading: 'きょ' },
+        { base: '去', reading: 'きょ' },
+        { base: '年', reading: 'ねん' },
         { base: '行', reading: 'い' },
         { base: '一', reading: 'いち' },
         { base: '度', reading: 'ど' }

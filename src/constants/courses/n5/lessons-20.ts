@@ -446,7 +446,8 @@ export const n5Lesson20: Lesson = {
         { base: '高', reading: 'たか' },
         { base: '暇', reading: 'ひま' },
         { base: '静', reading: 'しず' },
-        { base: '学生', reading: 'がくせい' }
+        { base: '学', reading: 'がく' },
+        { base: '生', reading: 'せい' }
       ],
       examples: [
         {

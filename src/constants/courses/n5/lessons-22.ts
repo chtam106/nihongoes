@@ -526,7 +526,8 @@ export const n5Lesson22: Lesson = {
             { base: '日', reading: 'した' },
             { base: '試', reading: 'し' },
             { base: '着', reading: 'ちゃく' },
-            { base: '時間', reading: 'じかん' }
+            { base: '時', reading: 'じ' },
+            { base: '間', reading: 'かん' }
           ]
         },
         {
@@ -542,7 +543,8 @@ export const n5Lesson22: Lesson = {
             { base: '映', reading: 'えい' },
             { base: '画', reading: 'が' },
             { base: '見', reading: 'み' },
-            { base: '約束', reading: 'やくそく' }
+            { base: '約', reading: 'やく' },
+            { base: '束', reading: 'そく' }
           ]
         },
         {
@@ -557,7 +559,8 @@ export const n5Lesson22: Lesson = {
             { base: '週', reading: 'しゅう' },
             { base: '引', reading: 'ひ' },
             { base: '越', reading: 'こ' },
-            { base: '用事', reading: 'ようじ' }
+            { base: '用', reading: 'よう' },
+            { base: '事', reading: 'じ' }
           ]
         }
       ]
