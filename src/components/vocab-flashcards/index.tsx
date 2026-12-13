@@ -101,21 +101,18 @@ const MEANING_CHECK_TYPES = new Set<FlashcardCardType>([
   'radical'
 ]);
 
-/** Words, phrases and kana share the grammar sentence size (28px, 36px from md). */
-const FLASHCARD_JA_FONT_SIZE = { xs: '1.75rem', md: '2.25rem' };
-/** A grammar card's sentence: the same size as a word. */
-const FLASHCARD_SENTENCE_FONT_SIZE = FLASHCARD_JA_FONT_SIZE;
-/** The meaning face of every card: 18px, 24px from md. */
-const FLASHCARD_MEANING_FONT_SIZE = { xs: '1.125rem', md: '1.5rem' };
+/** Words, phrases and kana: 36px, 44px from md. */
+const FLASHCARD_JA_FONT_SIZE = { xs: '2.25rem', md: '2.75rem' };
+/** A grammar card's sentence: 28px, 36px from md (a whole sentence, so smaller than a word). */
+const FLASHCARD_SENTENCE_FONT_SIZE = { xs: '1.75rem', md: '2.25rem' };
+/** The meaning face of every card: 22px, 28px from md. */
+const FLASHCARD_MEANING_FONT_SIZE = { xs: '1.375rem', md: '1.75rem' };
 /** A radical is one small glyph (亻, 氵): drawn bigger so its strokes are easy to read. */
 const FLASHCARD_RADICAL_FONT_SIZE = { xs: '4rem', md: '5rem' };
-/** A kanji's example words (kanji-word cards): 32px, 48px from md. */
-const FLASHCARD_KANJI_WORD_FONT_SIZE = { xs: '2rem', md: '3rem' };
-/** A lone kanji: 1.4 times its example words. */
-const FLASHCARD_KANJI_FONT_SIZE = {
-  xs: `calc(${FLASHCARD_KANJI_WORD_FONT_SIZE.xs} * 1.4)`,
-  md: `calc(${FLASHCARD_KANJI_WORD_FONT_SIZE.md} * 1.4)`
-};
+/** A kanji's example words (kanji-word cards): 40px, 56px from md. */
+const FLASHCARD_KANJI_WORD_FONT_SIZE = { xs: '2.5rem', md: '3.5rem' };
+/** A lone kanji: 44.8px, 67.2px from md. */
+const FLASHCARD_KANJI_FONT_SIZE = { xs: '2.8rem', md: '4.2rem' };
 
 const JAPANESE_FONT_SIZES: Partial<Record<FlashcardCardType, typeof FLASHCARD_JA_FONT_SIZE>> = {
   radical: FLASHCARD_RADICAL_FONT_SIZE,
@@ -247,7 +244,7 @@ function FlashcardFace({
       <Typography
         variant="body1"
         color="text.secondary"
-        sx={{ textAlign: 'center', fontSize: { xs: '1rem', md: '1.125rem' } }}
+        sx={{ textAlign: 'center', fontSize: { xs: '1.125rem', md: '1.25rem' } }}
       >
         ({noteMatch?.[2]})
       </Typography>
