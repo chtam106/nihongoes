@@ -13,9 +13,8 @@ import { QUIZ_ADVANCE_DELAY_MS } from '@/constants/quiz.ts';
 import { PageContainer } from '@/components/page-container';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import {
-  formatExampleMeaning,
-  formatKanjiMeaning,
   kanjiLessonPath,
+  splitKanjiMeaning,
   type Bilingual,
   type KanjiLesson
 } from '@/constants/kanji/index.ts';
@@ -51,6 +50,12 @@ type QuizChoice = {
   label: string;
   japanese: boolean;
 };
+
+/** Japanese answer size: a lone kanji bigger than a word, which must fit its button. */
+const JAPANESE_CHOICE_FONT_SIZE = {
+  kanji: { xs: '2.25rem', md: '2.5rem' },
+  word: { xs: '1.5rem', md: '1.75rem' }
+} as const;
 
 /** The question above the prompt, by item kind and direction. */
 const PROMPT_LABEL_KEYS = {
@@ -99,14 +104,17 @@ function kanjiMiss(question: QuizQuestion, index: number): QuizMiss {
   };
 }
 
-/** The lesson's kanji, then each example word once (meanings as the kanji card shows them). */
+/**
+ * The lesson's kanji, then each example word once. Meanings carry no Hán-Việt: it
+ * would give the answer away (the Hán-Việt of 空気 is "không khí").
+ */
 function quizItems(trackSlug: string, lesson: KanjiLesson, locale: Locale): QuizItem[] {
   const items: QuizItem[] = lesson.kanji.map((entry) => ({
     kind: 'kanji',
     cardId: `kanji:${trackSlug}:${entry.char}`,
     cardType: 'kanji',
     text: entry.char,
-    meaning: locale === 'vi' ? formatKanjiMeaning(entry.meaning.vi) : entry.meaning.en
+    meaning: locale === 'vi' ? splitKanjiMeaning(entry.meaning.vi).meaning : entry.meaning.en
   }));
   const seen = new Set(items.map((item) => item.text));
 
@@ -124,10 +132,7 @@ function quizItems(trackSlug: string, lesson: KanjiLesson, locale: Locale): Quiz
         cardId: kanjiWordCardId(word, example.parts.map((part) => part.reading).join('')),
         cardType: 'vocab',
         text: word,
-        meaning:
-          locale === 'vi'
-            ? formatExampleMeaning(example.meaning.vi, example.hanViet)
-            : example.meaning.en
+        meaning: example.meaning[locale]
       });
     }
   }
@@ -347,7 +352,14 @@ function KanjiQuiz({ trackSlug, lesson, direction }: KanjiQuizProps) {
         </SaveableCard>
       </Box>
 
-      <Box sx={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: 1.5 }}>
+      <Box
+        sx={{
+          display: 'grid',
+          // One answer per row on a phone, two side by side from sm.
+          gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)' },
+          gap: 1.5
+        }}
+      >
         {question.choices.map((choice) => {
           const isCorrectChoice = choice.id === question.correctId;
           const showCorrect = correctPicked && isCorrectChoice;
@@ -362,7 +374,20 @@ function KanjiQuiz({ trackSlug, lesson, direction }: KanjiQuizProps) {
               state={showCorrect ? 'correct' : showWrong ? 'wrong' : 'default'}
               lang={choice.japanese ? 'ja' : undefined}
             >
-              {choice.label}
+              {choice.japanese && (
+                <Box
+                  component="span"
+                  sx={{
+                    // Japanese answers are drawn big so their strokes are easy to tell apart.
+                    fontSize: JAPANESE_CHOICE_FONT_SIZE[question.kind],
+                    fontWeight: 600,
+                    lineHeight: 1.2
+                  }}
+                >
+                  {choice.label}
+                </Box>
+              )}
+              {!choice.japanese && choice.label}
             </ChoiceButton>
           );
         })}
