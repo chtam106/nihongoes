@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import ExpandMoreOutlinedIcon from '@mui/icons-material/ExpandMoreOutlined';
-import { alpha, type Theme } from '@mui/material/styles';
 import { Box, Collapse, Paper, Stack, Typography } from '@mui/material';
 import { Heading } from '@/components/heading';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -32,7 +31,7 @@ type KanjiComponentLegendProps = {
 
 /**
  * A color-coded key explaining what each component chip color means on the kanji
- * cards' Thành phần row (semantic / phonetic / other; the main radical has its own
+ * cards' Cấu tạo row (semantic / phonetic / other; the main radical has its own
  * Bộ thủ row and needs no key). On lesson pages it can be `collapsible` so it
  * stays out of the way.
  */
@@ -54,13 +53,8 @@ export function KanjiComponentLegend({ collapsible = false }: KanjiComponentLege
                 flexShrink: 0,
                 minWidth: 28,
                 textAlign: 'center',
-                px: 0.75,
-                py: 0.25,
-                borderRadius: 1,
                 fontWeight: 600,
-                color,
-                bgcolor: (theme: Theme) =>
-                  alpha(color, theme.palette.mode === 'light' ? 0.12 : 0.24)
+                color
               }}
             >
               {row.sample}

@@ -50,7 +50,7 @@ export const kanji = {
   reviewLesson: 'Xem lại bài học',
   radicals: 'Bộ thủ',
   radicalLabel: 'Bộ thủ',
-  componentsLabel: 'Thành phần',
+  componentsLabel: 'Cấu tạo',
   componentsLegendHeading: 'Ý nghĩa màu của thành phần',
   componentsLegendSemantic: 'Xanh lá - thành phần gợi nghĩa.',
   componentsLegendPhonetic: 'Cam - thành phần gợi âm (cách đọc).',

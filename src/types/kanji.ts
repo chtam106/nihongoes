@@ -40,6 +40,8 @@ export type KanjiComponentRole = 'radical' | 'semantic' | 'phonetic' | 'other';
 export type KanjiComponent = {
   char: string;
   role: KanjiComponentRole;
+  /** Hán-Việt of the part when it is a kanji with a known one; filled in at load time (`han-viet.ts`). */
+  hanViet?: string;
 };
 
 export type KanjiEntry = {
