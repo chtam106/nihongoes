@@ -22,6 +22,7 @@ import {
   newGrammarSiblings,
   reviewEarly,
   reviewedCardIdsOn,
+  reviewListBreakdown,
   sanitizeReviewStore,
   type ReviewCard,
   type ReviewStore
@@ -342,6 +343,49 @@ describe('reviewedCardIdsOn', () => {
     expect(reviewedCardIdsOn(store, TODAY).sort()).toEqual(['again', 'good']);
     // A quiz miss after a grade keeps the card counted.
     expect(reviewedCardIdsOn(recordMiss(store, 'good', TODAY), TODAY)).toContain('good');
+  });
+});
+
+describe('reviewListBreakdown', () => {
+  it('splits the list into remembered, missed and not reviewed yet', () => {
+    let store = addAllToReview(EMPTY_REVIEW_STORE, ['new-1', 'new-2', 'good', 'again'], TODAY);
+
+    store = applyGrade(store, 'good', 'good', TODAY);
+    store = applyGrade(store, 'again', 'again', TODAY);
+    // A quiz miss on a card never graded counts as missed.
+    store = recordMiss(store, 'quiz', TODAY);
+    // Remembered after an earlier miss.
+    store = applyGrade(store, 'back', 'again', TODAY - 2);
+    store = applyGrade(store, 'back', 'good', TODAY - 1);
+
+    const counts = reviewListBreakdown(store);
+
+    expect(counts).toEqual({ remembered: 2, missed: 2, notReviewed: 2 });
+    expect(counts.remembered + counts.missed + counts.notReviewed).toBe(
+      Object.keys(store.cards).length
+    );
+  });
+
+  it('counts only the cards the filter keeps', () => {
+    let store = addAllToReview(EMPTY_REVIEW_STORE, ['kanji:a', 'kanji:b', '1:0'], TODAY);
+
+    store = applyGrade(store, 'kanji:a', 'good', TODAY);
+    store = applyGrade(store, '1:0', 'again', TODAY);
+
+    expect(reviewListBreakdown(store, (id) => id.startsWith('kanji:'))).toEqual({
+      remembered: 1,
+      missed: 0,
+      notReviewed: 1
+    });
+  });
+
+  it('reads older cards with no grade day by their interval', () => {
+    const store: ReviewStore = {
+      ...EMPTY_REVIEW_STORE,
+      cards: { old: card(), added: card({ interval: 0, reps: 0, last: TODAY }) }
+    };
+
+    expect(reviewListBreakdown(store)).toEqual({ remembered: 1, missed: 0, notReviewed: 1 });
   });
 });
 

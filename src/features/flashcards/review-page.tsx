@@ -35,7 +35,8 @@ import {
   dueCardIds,
   isMissed,
   nextReview,
-  reviewedCardIdsOn
+  reviewedCardIdsOn,
+  reviewListBreakdown
 } from '@/constants/flashcards/srs.ts';
 import {
   FlashcardDefaultsProvider,
@@ -366,6 +367,7 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
             open={statsOpen}
             onClose={() => setStatsOpen(false)}
             total={listCount}
+            breakdown={reviewListBreakdown(store, (id) => reviewKindOf(id) === kind)}
             reviewed={reviewedToday}
             left={dueIds.length}
             missed={missedToday}

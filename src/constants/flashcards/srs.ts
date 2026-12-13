@@ -283,6 +283,37 @@ export function isMissed(card: ReviewCard) {
   return card.missed === true;
 }
 
+/**
+ * The cards on the list split by where they stand: remembered (last grade Đã nhớ),
+ * missed (graded Chưa nhớ or missed in a quiz, not remembered since) and not reviewed
+ * yet (added, never graded). The three add up to the cards `include` keeps.
+ */
+export function reviewListBreakdown(
+  store: ReviewStore,
+  include: (cardId: string) => boolean = () => true
+): { remembered: number; missed: number; notReviewed: number } {
+  let remembered = 0;
+  let missed = 0;
+  let notReviewed = 0;
+
+  for (const [id, card] of Object.entries(store.cards)) {
+    if (!include(id)) {
+      continue;
+    }
+
+    if (isMissed(card)) {
+      missed += 1;
+    } else if (card.interval > 0 || card.graded !== undefined) {
+      // A Đã nhớ grade always leaves an interval of at least FIRST_INTERVAL days.
+      remembered += 1;
+    } else {
+      notReviewed += 1;
+    }
+  }
+
+  return { remembered, missed, notReviewed };
+}
+
 /** Ids of the cards graded on `day` on a review page: Đã nhớ or Chưa nhớ, not quiz misses. */
 export function reviewedCardIdsOn(store: ReviewStore, day: number): string[] {
   return Object.entries(store.cards)
