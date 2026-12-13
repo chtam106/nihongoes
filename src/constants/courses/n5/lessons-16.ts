@@ -882,15 +882,6 @@ export const n5Lesson16: Lesson = {
             { base: '静', reading: 'しず' },
             { base: '町', reading: 'まち' }
           ]
-        },
-        {
-          jp: 'ミラーさんは アメリカ人で、エンジニアです。',
-          romaji: 'Mirā-san wa Amerika-jin de, enjinia desu.',
-          meaning: {
-            en: 'Mr. Miller is American and an engineer.',
-            vi: 'Anh Miller là người Mỹ, làm kỹ sư.'
-          },
-          ruby: [{ base: '人', reading: 'じん' }]
         }
       ],
       highlights: ['で'],
