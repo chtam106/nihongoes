@@ -78,19 +78,50 @@ function InfoRow({ label, value, japanese, emphasize }: InfoRowProps) {
 // Shared soft-shadow pill styling, mirroring the component-radical pills.
 const PILL_SHADOW = '0 1px 2px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.1)';
 
+/** The pill shape shared by component and reading chips. */
+const PILL_SX = {
+  display: 'inline-flex',
+  alignItems: 'baseline',
+  gap: 0.5,
+  px: 0.75,
+  py: 0.25,
+  borderRadius: 1,
+  boxShadow: PILL_SHADOW
+} as const;
+
+/** White with a soft grey border instead of a fill: the reading chips. */
+const OUTLINED_PILL_SX = {
+  bgcolor: 'background.paper',
+  boxShadow: 'none',
+  border: 1,
+  borderColor: 'grey.400'
+} as const;
+
 type ReadingRowProps = {
   label: string;
   readings: string[];
 };
 
-/** A label followed by the readings on one line, separated by " | ". */
+/**
+ * A label followed by one chip per reading, shaped like the component chips but
+ * outlined (`OUTLINED_PILL_SX`) instead of filled, so they stay calm next to the colored chips.
+ */
 function ReadingRow({ label, readings }: ReadingRowProps) {
   return (
     <>
       <RowLabel>{label}</RowLabel>
-      <Typography variant="body2" lang="ja" sx={{ fontWeight: 600 }}>
-        {readings.join(' | ')}
-      </Typography>
+      <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 0.75 }}>
+        {readings.map((reading, readingIndex) => (
+          <Box
+            component="span"
+            lang="ja"
+            key={`${reading}-${readingIndex}`}
+            sx={[PILL_SX, OUTLINED_PILL_SX, { fontWeight: 600 }]}
+          >
+            {reading}
+          </Box>
+        ))}
+      </Box>
     </>
   );
 }
@@ -111,56 +142,78 @@ function sortedParts(entry: KanjiEntry) {
   return [...entry.parts].sort((a, b) => ROLE_ORDER[a.role] - ROLE_ORDER[b.role]);
 }
 
+type PartChipsProps = {
+  parts: KanjiComponent[];
+};
+
 /**
- * The "Components" row: each building block as a chip colored by its role
- * (radical / semantic / phonetic / other). Chips whose char is one of the 214
- * radicals also show its meaning; others show the char only.
+ * Component chips colored by role (radical / semantic / phonetic / other). Chips
+ * whose char is one of the 214 radicals also show its meaning; others show the char only.
+ */
+function PartChips({ parts }: PartChipsProps) {
+  const { locale } = useTranslation();
+
+  return (
+    <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 0.75 }}>
+      {parts.map((part, partIndex) => {
+        const radical = getRadicalByChar(part.char);
+        const color = COMPONENT_ROLE_COLORS[part.role];
+
+        return (
+          <Box
+            component="span"
+            key={`${part.char}-${partIndex}`}
+            sx={{
+              ...PILL_SX,
+              // The main radical sits alone on its row as plain text; the other parts are filled chips.
+              ...(part.role === 'radical'
+                ? { px: 0, boxShadow: 'none' }
+                : {
+                    bgcolor: (theme: Theme) =>
+                      alpha(color, theme.palette.mode === 'light' ? 0.12 : 0.24)
+                  })
+            }}
+          >
+            <Box component="span" lang="ja" sx={{ fontWeight: 600, color }}>
+              {part.char}
+            </Box>
+            {radical && (
+              <Box component="span" sx={{ color: 'text.secondary' }}>
+                {formatRadicalMeaning(radical, locale)}
+              </Box>
+            )}
+          </Box>
+        );
+      })}
+    </Box>
+  );
+}
+
+/**
+ * Two rows: "Bộ thủ" holds the main radical, "Thành phần" the other building
+ * blocks in role order (semantic, phonetic, other). An atomic kanji, whose only
+ * part is its own radical, has no "Thành phần" row.
  */
 function ComponentsRow({ entry }: ComponentsRowProps) {
-  const { locale, t } = useTranslation();
-
+  const { t } = useTranslation();
   const parts = sortedParts(entry);
-
-  if (parts.length < 1) {
-    return null;
-  }
+  const radicalParts = parts.filter((part) => part.role === 'radical');
+  const otherParts = parts.filter((part) => part.role !== 'radical');
 
   return (
     <>
-      <RowLabel>{t('kanji.componentsLabel')}</RowLabel>
-      <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 0.75 }}>
-        {parts.map((part, partIndex) => {
-          const radical = getRadicalByChar(part.char);
-          const color = COMPONENT_ROLE_COLORS[part.role];
-
-          return (
-            <Box
-              component="span"
-              key={`${part.char}-${partIndex}`}
-              sx={{
-                display: 'inline-flex',
-                alignItems: 'baseline',
-                gap: 0.5,
-                px: 0.75,
-                py: 0.25,
-                borderRadius: 1,
-                bgcolor: (theme: Theme) =>
-                  alpha(color, theme.palette.mode === 'light' ? 0.12 : 0.24),
-                boxShadow: PILL_SHADOW
-              }}
-            >
-              <Box component="span" lang="ja" sx={{ fontWeight: 600, color }}>
-                {part.char}
-              </Box>
-              {radical && (
-                <Box component="span" sx={{ color: 'text.secondary' }}>
-                  {formatRadicalMeaning(radical, locale)}
-                </Box>
-              )}
-            </Box>
-          );
-        })}
-      </Box>
+      {radicalParts.length > 0 && (
+        <>
+          <RowLabel>{t('kanji.radicalLabel')}</RowLabel>
+          <PartChips parts={radicalParts} />
+        </>
+      )}
+      {otherParts.length > 0 && (
+        <>
+          <RowLabel>{t('kanji.componentsLabel')}</RowLabel>
+          <PartChips parts={otherParts} />
+        </>
+      )}
     </>
   );
 }
