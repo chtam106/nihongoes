@@ -15,8 +15,9 @@ export type KanjiGradeFlashcards = {
   collections: DefaultCollection[];
   cards: ResolvableFlashcard[];
   /**
-   * One card per kanji example word. Only the kanji review page gets these
-   * (about 6,000 cards), so other flashcard pages stay light.
+   * One card per kanji example word, also listed in its lesson's collection. Only
+   * the kanji review page gets them all (about 6,000 cards); a collection page gets
+   * its own (`kanjiWordCardsOf`), so other flashcard pages stay light.
    */
   wordCards: ResolvableFlashcard[];
   /** Kanji card id to the ids of its example word cards, added with it on import. */
@@ -102,6 +103,12 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
             if (wordCard && !related.includes(wordCard.id)) {
               related.push(wordCard.id);
               words.set(wordCard.id, wordCard);
+
+              // The lesson's flashcards mix the example words in with its kanji.
+              if (!seen.has(wordCard.id)) {
+                seen.add(wordCard.id);
+                collectionCards.push({ id: wordCard.id, type: wordCard.type });
+              }
             }
           }
 
@@ -148,4 +155,21 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
   }
 
   return cached;
+}
+
+/**
+ * SERVER ONLY. The example word cards of one built-in kanji collection, for its
+ * collection page (none for any other collection).
+ */
+export function kanjiWordCardsOf(collectionId: string): ResolvableFlashcard[] {
+  const { collections, wordCards } = getKanjiGradeFlashcards();
+  const collection = collections.find((item) => item.id === collectionId);
+
+  if (!collection) {
+    return [];
+  }
+
+  const ids = new Set(collection.cards.map((card) => card.id));
+
+  return wordCards.filter((card) => ids.has(card.id));
 }

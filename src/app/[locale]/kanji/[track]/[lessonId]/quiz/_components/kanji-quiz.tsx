@@ -13,11 +13,13 @@ import { QUIZ_ADVANCE_DELAY_MS } from '@/constants/quiz.ts';
 import { PageContainer } from '@/components/page-container';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import {
+  formatExampleMeaning,
+  formatKanjiMeaning,
   kanjiLessonPath,
   type Bilingual,
-  type KanjiEntry,
   type KanjiLesson
 } from '@/constants/kanji/index.ts';
+import { kanjiWordCardId, type FlashcardCardType } from '@/constants/flashcards/collections.ts';
 import type { Locale } from '@/i18n/translations.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 import { ChoiceButton } from '@/features/course/choice-button';
@@ -50,8 +52,29 @@ type QuizChoice = {
   japanese: boolean;
 };
 
+/** The question above the prompt, by item kind and direction. */
+const PROMPT_LABEL_KEYS = {
+  kanji: { meaning: 'kanji.quizMeaningPrompt', character: 'kanji.quizCharacterPrompt' },
+  word: { meaning: 'kanji.quizWordMeaningPrompt', character: 'kanji.quizWordCharacterPrompt' }
+} as const;
+
+/** A kanji of the lesson, or one of its example words: they are asked in one round, mixed. */
+type QuizItemKind = 'kanji' | 'word';
+
+type QuizItem = {
+  kind: QuizItemKind;
+  /** The flashcard this item is (`kanji:grade-1:学` or `kanji-word:学校:がっこう`). */
+  cardId: string;
+  cardType: FlashcardCardType;
+  text: string;
+  meaning: string;
+};
+
 type QuizQuestion = {
   id: string;
+  kind: QuizItemKind;
+  cardId: string;
+  cardType: FlashcardCardType;
   promptText: string;
   promptJapanese: boolean;
   choices: QuizChoice[];
@@ -67,46 +90,90 @@ function kanjiChoice(question: QuizQuestion, choiceId: string) {
   };
 }
 
-function kanjiMiss(question: QuizQuestion, index: number, trackSlug: string): QuizMiss {
+function kanjiMiss(question: QuizQuestion, index: number): QuizMiss {
   return {
     id: `${index}:${question.id}`,
     prompt: [{ text: question.promptText, japanese: question.promptJapanese }],
     answer: kanjiChoice(question, question.correctId),
-    card: { id: `kanji:${trackSlug}:${question.id}`, type: 'kanji' }
+    card: { id: question.cardId, type: question.cardType }
   };
 }
 
+/** The lesson's kanji, then each example word once (meanings as the kanji card shows them). */
+function quizItems(trackSlug: string, lesson: KanjiLesson, locale: Locale): QuizItem[] {
+  const items: QuizItem[] = lesson.kanji.map((entry) => ({
+    kind: 'kanji',
+    cardId: `kanji:${trackSlug}:${entry.char}`,
+    cardType: 'kanji',
+    text: entry.char,
+    meaning: locale === 'vi' ? formatKanjiMeaning(entry.meaning.vi) : entry.meaning.en
+  }));
+  const seen = new Set(items.map((item) => item.text));
+
+  for (const entry of lesson.kanji) {
+    for (const example of entry.examples) {
+      const word = example.parts.map((part) => part.text).join('');
+
+      if (seen.has(word)) {
+        continue;
+      }
+
+      seen.add(word);
+      items.push({
+        kind: 'word',
+        cardId: kanjiWordCardId(word, example.parts.map((part) => part.reading).join('')),
+        cardType: 'vocab',
+        text: word,
+        meaning:
+          locale === 'vi'
+            ? formatExampleMeaning(example.meaning.vi, example.hanViet)
+            : example.meaning.en
+      });
+    }
+  }
+
+  return items;
+}
+
 function buildQuestions(
+  trackSlug: string,
   lesson: KanjiLesson,
   direction: KanjiQuizDirection,
   locale: Locale
 ): QuizQuestion[] {
-  const all = lesson.kanji;
+  const all = quizItems(trackSlug, lesson, locale);
 
-  return shuffle(all).map((entry: KanjiEntry) => {
-    const distractors = shuffle(all.filter((item) => item.char !== entry.char)).slice(0, 3);
-    const options = shuffle([entry, ...distractors]);
+  return shuffle(all).map((item) => {
+    // Kanji are asked against kanji, words against words.
+    const distractors = shuffle(
+      all.filter(
+        (other) =>
+          other.kind === item.kind && other.text !== item.text && other.meaning !== item.meaning
+      )
+    ).slice(0, 3);
+    const options = shuffle([item, ...distractors]);
+    const base = { id: item.text, kind: item.kind, cardId: item.cardId, cardType: item.cardType };
 
     if (direction === 'meaning') {
       return {
-        id: entry.char,
-        promptText: entry.char,
+        ...base,
+        promptText: item.text,
         promptJapanese: true,
-        choices: options.map((item) => ({
-          id: item.char,
-          label: item.meaning[locale],
+        choices: options.map((option) => ({
+          id: option.text,
+          label: option.meaning,
           japanese: false
         })),
-        correctId: entry.char
+        correctId: item.text
       };
     }
 
     return {
-      id: entry.char,
-      promptText: entry.meaning[locale],
+      ...base,
+      promptText: item.meaning,
       promptJapanese: false,
-      choices: options.map((item) => ({ id: item.char, label: item.char, japanese: true })),
-      correctId: entry.char
+      choices: options.map((option) => ({ id: option.text, label: option.text, japanese: true })),
+      correctId: item.text
     };
   });
 }
@@ -120,10 +187,10 @@ type KanjiQuizProps = {
 /** The quiz body (progress, prompt, choices, result). Remount via key to reset. */
 function KanjiQuiz({ trackSlug, lesson, direction }: KanjiQuizProps) {
   const { locale, t } = useTranslation();
-  const promptLabel =
-    direction === 'meaning' ? t('kanji.quizMeaningPrompt') : t('kanji.quizCharacterPrompt');
 
-  const [questions, setQuestions] = useState(() => buildQuestions(lesson, direction, locale));
+  const [questions, setQuestions] = useState(() =>
+    buildQuestions(trackSlug, lesson, direction, locale)
+  );
   const [index, setIndex] = useState(0);
   const [wrongIds, setWrongIds] = useState<string[]>([]);
   const [correctPicked, setCorrectPicked] = useState(false);
@@ -170,7 +237,7 @@ function KanjiQuiz({ trackSlug, lesson, direction }: KanjiQuizProps) {
       if (firstTry) {
         setScore((previous) => previous + 1);
       } else {
-        setMisses((previous) => [...previous, kanjiMiss(question, index, trackSlug)]);
+        setMisses((previous) => [...previous, kanjiMiss(question, index)]);
         setMissedQuestions((previous) => [...previous, question]);
       }
     } else {
@@ -189,7 +256,7 @@ function KanjiQuiz({ trackSlug, lesson, direction }: KanjiQuizProps) {
     setMisses([]);
     setFinished(false);
   };
-  const handleRetry = () => startRound(buildQuestions(lesson, direction, locale));
+  const handleRetry = () => startRound(buildQuestions(trackSlug, lesson, direction, locale));
   const handleRetryMisses = () => startRound(missedQuestions);
 
   const ratio = total === 0 ? 0 : score / total;
@@ -251,9 +318,9 @@ function KanjiQuiz({ trackSlug, lesson, direction }: KanjiQuizProps) {
           color="text.secondary"
           sx={{ display: 'block', textAlign: 'center', lineHeight: 1.5, mb: 1 }}
         >
-          {promptLabel}
+          {t(PROMPT_LABEL_KEYS[question.kind][direction])}
         </Typography>
-        <SaveableCard cardId={`kanji:${trackSlug}:${question.id}`} cardType="kanji">
+        <SaveableCard cardId={question.cardId} cardType={question.cardType}>
           <Paper
             elevation={0}
             sx={[subtleSurfaceSx, { p: { xs: 2.5, md: 3 }, textAlign: 'center' }]}
@@ -261,7 +328,12 @@ function KanjiQuiz({ trackSlug, lesson, direction }: KanjiQuizProps) {
             {question.promptJapanese && (
               <Typography
                 lang="ja"
-                sx={{ fontWeight: 600, fontSize: { xs: 72, md: 88 }, lineHeight: 1.1 }}
+                sx={{
+                  fontWeight: 600,
+                  // A word is several glyphs: smaller than a lone kanji so it stays on one line.
+                  fontSize: question.kind === 'word' ? { xs: 44, md: 56 } : { xs: 72, md: 88 },
+                  lineHeight: 1.1
+                }}
               >
                 {question.promptText}
               </Typography>

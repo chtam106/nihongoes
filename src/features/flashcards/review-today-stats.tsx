@@ -229,7 +229,7 @@ export function ReviewStatsDialog({ open, onClose, ...stats }: ReviewStatsDialog
         <CloseOutlined />
       </IconButton>
       {/* A tall list scrolls here with the page's thin scrollbar, not the system one. */}
-      <DialogContent className="thin-scrollbar" sx={{ pt: 0, overscrollBehavior: 'contain' }}>
+      <DialogContent sx={{ pt: 0, overscrollBehavior: 'contain' }}>
         <ReviewTodayStats {...stats} />
       </DialogContent>
     </Dialog>

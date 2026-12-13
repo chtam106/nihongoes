@@ -1,7 +1,10 @@
 import { Suspense } from 'react';
 import { flashcardCollectionPath } from '@/constants/courses/levels.ts';
 import { UNTITLED_FLASHCARD_COLLECTION_ID } from '@/constants/flashcards/collections.ts';
-import { getKanjiGradeFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
+import {
+  getKanjiGradeFlashcards,
+  kanjiWordCardsOf
+} from '@/constants/flashcards/kanji-defaults.ts';
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
 import { createMetadata } from '@/i18n/seo-meta.ts';
 import { localeParams, type PageProps } from '@/i18n/route-helpers.ts';
@@ -35,7 +38,7 @@ export default async function Page({ params }: PageProps<{ collectionId: string 
       <CollectionDetail
         collectionId={collectionId}
         defaults={[...light.collections, ...kanji.collections]}
-        extraCards={[...light.cards, ...kanji.cards]}
+        extraCards={[...light.cards, ...kanji.cards, ...kanjiWordCardsOf(collectionId)]}
       />
     </Suspense>
   );

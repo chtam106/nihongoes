@@ -107,13 +107,20 @@ const FLASHCARD_JA_FONT_SIZE = { xs: '2.5rem', md: '3.25rem' };
 const FLASHCARD_SENTENCE_FONT_SIZE = { xs: '1.75rem', md: '2rem' };
 /** A radical is one small glyph (亻, 氵): drawn bigger so its strokes are easy to read. */
 const FLASHCARD_RADICAL_FONT_SIZE = { xs: '4rem', md: '5rem' };
+/** A kanji card is one dense glyph (学, 曜): drawn biggest so every stroke is clear. */
+const FLASHCARD_KANJI_FONT_SIZE = { xs: '4.5rem', md: '6rem' };
+
+const JAPANESE_FONT_SIZES: Partial<Record<FlashcardCardType, typeof FLASHCARD_JA_FONT_SIZE>> = {
+  radical: FLASHCARD_RADICAL_FONT_SIZE,
+  kanji: FLASHCARD_KANJI_FONT_SIZE
+};
 
 function japaneseFaceSx(type?: FlashcardCardType) {
   return {
     width: '100%',
     minWidth: 0,
     textAlign: 'center' as const,
-    fontSize: type === 'radical' ? FLASHCARD_RADICAL_FONT_SIZE : FLASHCARD_JA_FONT_SIZE,
+    fontSize: (type && JAPANESE_FONT_SIZES[type]) ?? FLASHCARD_JA_FONT_SIZE,
     lineHeight: 1.35
   };
 }
