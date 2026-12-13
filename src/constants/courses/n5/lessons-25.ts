@@ -346,6 +346,19 @@ export const n5Lesson25: Lesson = {
             { base: '電', reading: 'でん' },
             { base: '話', reading: 'わ' }
           ]
+        },
+        {
+          jp: '雨が 降ったら、行きません。',
+          romaji: 'Ame ga futtara, ikimasen.',
+          meaning: {
+            en: "If it rains, I won't go. (it may not happen)",
+            vi: 'Nếu trời mưa thì tôi không đi. (điều có thể không xảy ra)'
+          },
+          ruby: [
+            { base: '雨', reading: 'あめ' },
+            { base: '降', reading: 'ふ' },
+            { base: '行', reading: 'い' }
+          ]
         }
       ],
       highlights: ['たら'],

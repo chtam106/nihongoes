@@ -853,6 +853,12 @@ export const n5Lesson17: Lesson = {
           romaji: 'Ashita wa konakute mo ii desu.',
           meaning: { en: "You don't have to come tomorrow.", vi: 'Ngày mai bạn không cần đến.' },
           ruby: [{ base: '来', reading: 'こ' }]
+        },
+        {
+          jp: 'あした 来なければ なりませんか。',
+          romaji: 'Ashita konakereba narimasen ka.',
+          meaning: { en: 'Do I have to come tomorrow?', vi: 'Ngày mai tôi có phải đến không?' },
+          ruby: [{ base: '来', reading: 'こ' }]
         }
       ],
       highlights: ['なくても', 'いいです'],

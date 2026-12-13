@@ -932,6 +932,12 @@ export const n5Lesson6: Lesson = {
             { base: '駅', reading: 'えき' },
             { base: '買', reading: 'か' }
           ]
+        },
+        {
+          jp: 'これは どこで 買いましたか。',
+          romaji: 'Kore wa doko de kaimashita ka.',
+          meaning: { en: 'Where did you buy this?', vi: 'Bạn mua cái này ở đâu?' },
+          ruby: [{ base: '買', reading: 'か' }]
         }
       ],
       highlights: ['で'],

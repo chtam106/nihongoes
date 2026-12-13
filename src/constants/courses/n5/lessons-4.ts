@@ -626,6 +626,16 @@ export const n5Lesson4: Lesson = {
             { base: '時', reading: 'じ' },
             { base: '分', reading: 'ふん' }
           ]
+        },
+        {
+          jp: '今 何時ですか。',
+          romaji: 'Ima nanji desu ka.',
+          meaning: { en: 'What time is it now?', vi: 'Bây giờ là mấy giờ?' },
+          ruby: [
+            { base: '今', reading: 'いま' },
+            { base: '何', reading: 'なん' },
+            { base: '時', reading: 'じ' }
+          ]
         }
       ],
       patternRuby: [

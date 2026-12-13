@@ -851,6 +851,12 @@ export const n5Lesson5: Lesson = {
             { base: '都', reading: 'と' },
             { base: '行', reading: 'い' }
           ]
+        },
+        {
+          jp: 'あした どこへ 行きますか。',
+          romaji: 'Ashita doko e ikimasu ka.',
+          meaning: { en: 'Where are you going tomorrow?', vi: 'Ngày mai bạn đi đâu?' },
+          ruby: [{ base: '行', reading: 'い' }]
         }
       ],
       patternRuby: [
@@ -1014,6 +1020,27 @@ export const n5Lesson5: Lesson = {
             { base: '車', reading: 'しゃ' },
             { base: '行', reading: 'い' }
           ]
+        },
+        {
+          jp: '東京へ 何で 行きますか。',
+          romaji: 'Tōkyō e nan de ikimasu ka.',
+          meaning: { en: 'How do you go to Tokyo?', vi: 'Bạn đi đến Tokyo bằng gì?' },
+          ruby: [
+            { base: '東', reading: 'とう' },
+            { base: '京', reading: 'きょう' },
+            { base: '何', reading: 'なん' },
+            { base: '行', reading: 'い' }
+          ]
+        },
+        {
+          jp: '駅まで 歩いて 行きます。',
+          romaji: 'Eki made aruite ikimasu.',
+          meaning: { en: 'I walk to the station.', vi: 'Tôi đi bộ đến nhà ga.' },
+          ruby: [
+            { base: '駅', reading: 'えき' },
+            { base: '歩', reading: 'ある' },
+            { base: '行', reading: 'い' }
+          ]
         }
       ],
       patternRuby: [
@@ -1133,6 +1160,22 @@ export const n5Lesson5: Lesson = {
             { base: '族', reading: 'ぞく' },
             { base: '行', reading: 'い' }
           ]
+        },
+        {
+          jp: 'だれと 行きますか。',
+          romaji: 'Dare to ikimasu ka.',
+          meaning: { en: 'Who are you going with?', vi: 'Bạn đi với ai?' },
+          ruby: [{ base: '行', reading: 'い' }]
+        },
+        {
+          jp: '一人で 行きます。',
+          romaji: 'Hitori de ikimasu.',
+          meaning: { en: 'I am going alone.', vi: 'Tôi đi một mình.' },
+          ruby: [
+            { base: '一', reading: 'ひと' },
+            { base: '人', reading: 'り' },
+            { base: '行', reading: 'い' }
+          ]
         }
       ],
       highlights: ['と'],
@@ -1231,6 +1274,16 @@ export const n5Lesson5: Lesson = {
           ruby: [
             { base: '月', reading: 'がつ' },
             { base: '日', reading: 'か' }
+          ]
+        },
+        {
+          jp: '誕生日は いつですか。',
+          romaji: 'Tanjōbi wa itsu desu ka.',
+          meaning: { en: 'When is your birthday?', vi: 'Sinh nhật bạn là khi nào?' },
+          ruby: [
+            { base: '誕', reading: 'たん' },
+            { base: '生', reading: 'じょう' },
+            { base: '日', reading: 'び' }
           ]
         }
       ],

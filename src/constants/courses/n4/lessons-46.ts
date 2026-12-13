@@ -633,6 +633,19 @@ export const n4Lesson46: Lesson = {
             { base: '家', reading: 'いえ' },
             { base: '着', reading: 'つ' }
           ]
+        },
+        {
+          jp: '田中さんが 遅れる はずが ありません。',
+          romaji: 'Tanaka-san ga okureru hazu ga arimasen.',
+          meaning: {
+            en: "There's no way Mr. Tanaka will be late. (sure, based on what you know)",
+            vi: 'Anh Tanaka không thể nào đến muộn được. (chắc chắn dựa trên căn cứ)'
+          },
+          ruby: [
+            { base: '田', reading: 'た' },
+            { base: '中', reading: 'なか' },
+            { base: '遅', reading: 'おく' }
+          ]
         }
       ],
       patternRuby: [

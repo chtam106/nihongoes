@@ -651,6 +651,23 @@ export const n5Lesson8: Lesson = {
             { base: '有', reading: 'ゆう' },
             { base: '名', reading: 'めい' }
           ]
+        },
+        {
+          jp: 'その 映画は おもしろいですか。',
+          romaji: 'Sono eiga wa omoshiroi desu ka.',
+          meaning: { en: 'Is that film interesting?', vi: 'Bộ phim đó có hay không?' },
+          ruby: [
+            { base: '映', reading: 'えい' },
+            { base: '画', reading: 'が' }
+          ]
+        },
+        {
+          jp: 'いいえ、あまり おもしろくないです。',
+          romaji: 'Iie, amari omoshirokunai desu.',
+          meaning: {
+            en: 'No, not very. (answer to "Is that film interesting?")',
+            vi: 'Không, không hay lắm. (trả lời câu "Bộ phim đó có hay không?")'
+          }
         }
       ],
       highlights: ['は', 'です', 'か', 'じゃ', 'ありません', 'くない'],

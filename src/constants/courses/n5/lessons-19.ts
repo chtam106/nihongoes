@@ -514,6 +514,20 @@ export const n5Lesson19: Lesson = {
             { base: '一', reading: 'いち' },
             { base: '度', reading: 'ど' }
           ]
+        },
+        {
+          jp: '富士山に 登った ことが ありますか。',
+          romaji: 'Fujisan ni nobotta koto ga arimasu ka.',
+          meaning: {
+            en: 'Have you ever climbed Mount Fuji?',
+            vi: 'Bạn đã từng leo núi Phú Sĩ chưa?'
+          },
+          ruby: [
+            { base: '富', reading: 'ふ' },
+            { base: '士', reading: 'じ' },
+            { base: '山', reading: 'さん' },
+            { base: '登', reading: 'のぼ' }
+          ]
         }
       ],
       patternRuby: [{ base: 'こと', reading: 'こと' }],

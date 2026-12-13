@@ -715,6 +715,12 @@ export const n5Lesson2: Lesson = {
             vi: 'Đó là cái chìa khóa. (trả lời câu "Đây là cái gì?")'
           },
           ruby: [{ base: '鍵', reading: 'かぎ' }]
+        },
+        {
+          jp: 'これは 何ですか。',
+          romaji: 'Kore wa nan desu ka.',
+          meaning: { en: 'What is this?', vi: 'Đây là cái gì?' },
+          ruby: [{ base: '何', reading: 'なん' }]
         }
       ],
       patternRuby: [{ base: '何', reading: 'なん' }],

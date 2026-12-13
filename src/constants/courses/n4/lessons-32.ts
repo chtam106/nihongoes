@@ -867,6 +867,20 @@ export const n4Lesson32: Lesson = {
     },
     {
       pattern: 'V-ます + ましょう',
+      flashcardSentences: [
+        {
+          jp: 'じゃ、私が 調べましょう。',
+          romaji: 'Ja, watashi ga shirabemashō.',
+          meaning: {
+            en: "Then I'll look it up. (deciding to do it, not offering)",
+            vi: 'Vậy để tôi tra cho. (quyết định sẽ làm, không hỏi ý)'
+          },
+          ruby: [
+            { base: '私', reading: 'わたし' },
+            { base: '調', reading: 'しら' }
+          ]
+        }
+      ],
       highlights: ['ましょう'],
       title: { en: 'Let us do (〜ましょう)', vi: 'Hãy làm (〜ましょう)' },
       explanation: {
