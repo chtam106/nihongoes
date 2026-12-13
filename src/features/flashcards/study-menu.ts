@@ -84,11 +84,23 @@ export function cardAskText(element: HTMLElement) {
   return clipPhrase(element.innerText);
 }
 
-export function chatGptUrl(text: string, locale: Locale) {
-  const prompt =
-    locale === 'vi'
-      ? `Giải thích nghĩa và cách dùng của từ hoặc câu tiếng Nhật này: ${text}\nCho nghĩa, từ loại hoặc cấu trúc, vài ví dụ, và lưu ý khi dùng.`
-      : `Explain the meaning and usage of this Japanese word or sentence: ${text}\nInclude the meaning, part of speech or structure, a few examples, and usage notes.`;
+/**
+ * ChatGPT prompt that first checks the Japanese, then explains it. With the card's
+ * authored `meaning`, the check also asks whether the Japanese says that meaning.
+ */
+export function chatGptUrl(text: string, locale: Locale, meaning?: string) {
+  const vi = locale === 'vi';
+  const check = meaning
+    ? vi
+      ? `Từ hoặc câu tiếng Nhật này được viết để diễn đạt nghĩa "${meaning}": ${text}\nKiểm tra xem từ vựng và ngữ pháp có đúng, tự nhiên và khớp với nghĩa đó không. Nếu có chỗ sai, thiếu tự nhiên hoặc lệch nghĩa thì chỉ ra và sửa lại.`
+      : `This Japanese word or sentence is meant to say "${meaning}": ${text}\nCheck whether the vocabulary and grammar are correct, natural and match that meaning. If anything is wrong, unnatural or off in meaning, point it out and correct it.`
+    : vi
+      ? `Kiểm tra xem từ vựng và ngữ pháp của từ hoặc câu tiếng Nhật này có đúng, tự nhiên không: ${text}\nNếu có chỗ sai hoặc thiếu tự nhiên thì chỉ ra và sửa lại.`
+      : `Check whether the vocabulary and grammar of this Japanese word or sentence are correct and natural: ${text}\nIf anything is wrong or unnatural, point it out and correct it.`;
+  const explain = vi
+    ? 'Sau đó giải thích nghĩa và cách dùng: cho nghĩa, từ loại hoặc cấu trúc, vài ví dụ, và lưu ý khi dùng.'
+    : 'Then explain its meaning and usage: include the meaning, part of speech or structure, a few examples, and usage notes.';
+  const prompt = `${check}\n${explain}`;
 
   return `https://chatgpt.com/?q=${encodeURIComponent(prompt)}`;
 }
