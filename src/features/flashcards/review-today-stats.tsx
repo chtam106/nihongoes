@@ -101,12 +101,9 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 /** Dot colors of the remembered and missed rows. */
 const TODAY_PARTS = ['success.main', 'error.main'] as const;
 
-/** Dot color of the not-reviewed-yet row. */
-const NOT_REVIEWED_DOT = 'grey.400';
-
 /**
- * The numbers of one review page, one titled group after another (no cards, a line between): the whole list (the total with its three
- * parts: remembered, missed, not reviewed yet), today (due, reviewed with its two parts, left)
+ * The numbers of one review page, one titled group after another (no cards, a line between): the whole list (the total, reviewed with its two
+ * parts remembered and missed, then not reviewed yet), today (due, reviewed with its two parts, left)
  * and, when a later day has cards, the next review.
  */
 export function ReviewTodayStats({
@@ -135,6 +132,10 @@ export function ReviewTodayStats({
       <ReviewStatGroup title={t('flashcards.reviewStatListTitle')}>
         <ReviewStatRow value={total} label={t('flashcards.reviewStatTotal')} />
         <ReviewStatRow
+          value={breakdown.remembered + breakdown.missed}
+          label={t('flashcards.reviewStatReviewedAll')}
+        />
+        <ReviewStatRow
           sub
           dot={TODAY_PARTS[0]}
           value={breakdown.remembered}
@@ -149,8 +150,6 @@ export function ReviewTodayStats({
           color="error.main"
         />
         <ReviewStatRow
-          sub
-          dot={NOT_REVIEWED_DOT}
           value={breakdown.notReviewed}
           label={t('flashcards.reviewStatNotReviewed')}
         />
