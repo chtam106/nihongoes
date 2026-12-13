@@ -149,17 +149,17 @@ export function cardAsk(
 
 const PART_ROLE_LABELS: Record<KanjiComponentRole, Record<Locale, string>> = {
   radical: {
-    vi: 'bộ thủ chính (bộ dùng để tra chữ trong từ điển)',
-    en: 'main radical (the one the kanji is filed under in dictionaries)'
+    vi: 'bộ thủ chính, bộ dùng để tra chữ trong từ điển',
+    en: 'main radical, the one the kanji is filed under in dictionaries'
   },
-  semantic: { vi: 'thành phần gợi nghĩa', en: 'meaning component (hints at the meaning)' },
+  semantic: { vi: 'thành phần gợi nghĩa', en: 'meaning component, hints at the meaning' },
   phonetic: {
-    vi: 'thành phần gợi âm (gợi cách đọc On)',
-    en: 'sound component (hints at the on reading)'
+    vi: 'thành phần gợi âm, gợi cách đọc On',
+    en: 'sound component, hints at the on reading'
   },
   other: {
-    vi: 'thành phần khác (không rõ vai trò gợi nghĩa hay gợi âm)',
-    en: 'other component (no clear meaning or sound role)'
+    vi: 'thành phần khác, không rõ vai trò gợi nghĩa hay gợi âm',
+    en: 'other component, no clear meaning or sound role'
   }
 };
 
@@ -175,31 +175,45 @@ export function kanjiReadingsAskContext(onyomi: string[], kunyomi: string[]): As
 }
 
 /**
- * A kanji's components for the ChatGPT prompt, one per line with its role and, for a
- * radical, its meaning (and its sense as a component): `+ 目: bộ thủ chính (...); nghĩa: [Mục] mắt`.
+ * A kanji's components for the ChatGPT prompt, laid out like the card: a `Bộ thủ chính`
+ * line, then `Thành phần khác`, one `+` line per part with its role and,
+ * for a radical, its meaning (and its sense as a component).
  */
 export function kanjiPartsAskText(parts: KanjiComponent[], locale: Locale) {
   const vi = locale === 'vi';
+  const line = (part: KanjiComponent) => {
+    const radical = getRadicalByChar(part.char);
+    const details = [`${part.char}: ${PART_ROLE_LABELS[part.role][locale]}`];
 
-  return [...parts]
-    .sort((a, b) => PART_ROLE_ORDER.indexOf(a.role) - PART_ROLE_ORDER.indexOf(b.role))
-    .map((part) => {
-      const radical = getRadicalByChar(part.char);
-      const role = PART_ROLE_LABELS[part.role][locale];
-      const details = [role];
+    if (radical) {
+      details.push(`${vi ? 'nghĩa' : 'meaning'}: ${formatRadicalMeaning(radical, locale)}`);
+      const component = radical.componentMeaning?.[locale];
 
-      if (radical) {
-        details.push(`${vi ? 'nghĩa' : 'meaning'}: ${formatRadicalMeaning(radical, locale)}`);
-        const component = radical.componentMeaning?.[locale];
-
-        if (component) {
-          details.push(`${vi ? 'khi làm bộ phận' : 'as a component'}: ${component}`);
-        }
+      if (component) {
+        details.push(`${vi ? 'khi làm bộ phận' : 'as a component'}: ${component}`);
       }
+    }
 
-      return `  + ${part.char}: ${details.join('; ')}`;
-    })
-    .join('\n');
+    return `  + ${details.join('; ')}`;
+  };
+  const sorted = [...parts].sort(
+    (a, b) => PART_ROLE_ORDER.indexOf(a.role) - PART_ROLE_ORDER.indexOf(b.role)
+  );
+  const radicals = sorted.filter((part) => part.role === 'radical');
+  const others = sorted.filter((part) => part.role !== 'radical');
+  const sections: string[] = [];
+
+  if (radicals.length > 0) {
+    sections.push(`- ${vi ? 'Bộ thủ chính' : 'Main radical'}:\n${radicals.map(line).join('\n')}`);
+  }
+
+  if (others.length > 0) {
+    sections.push(
+      `- ${vi ? 'Thành phần khác' : 'Other components'}:\n${others.map(line).join('\n')}`
+    );
+  }
+
+  return sections.join('\n');
 }
 
 /** A radical's Hán-Việt and meanings (with its sense as a component) for the ChatGPT prompt. */
@@ -263,8 +277,7 @@ function compareBlock(vi: boolean, context: AskContext) {
     context.meaning && (vi ? `- Nghĩa: ${context.meaning}` : `- Meaning: ${context.meaning}`),
     context.onyomi && (vi ? `- Âm On: ${context.onyomi}` : `- On'yomi: ${context.onyomi}`),
     context.kunyomi && (vi ? `- Âm Kun: ${context.kunyomi}` : `- Kun'yomi: ${context.kunyomi}`),
-    context.parts &&
-      (vi ? `- Bộ phận cấu tạo:\n${context.parts}` : `- Components:\n${context.parts}`)
+    context.parts
   ].filter(Boolean);
 
   if (facts.length === 0) {
@@ -274,8 +287,8 @@ function compareBlock(vi: boolean, context: AskContext) {
   // A kanji's components: check the split and each one's role too, not only the list.
   const partsCheck = context.parts
     ? vi
-      ? ' Với bộ phận cấu tạo, kiểm tra cả cách tách chữ (có thiếu hay thừa thành phần nào không) và vai trò của từng thành phần: bộ thủ chính có đúng là bộ tra trong từ điển không, thành phần nào thật sự gợi nghĩa, thành phần nào gợi âm.'
-      : " For the components, also check the split (any missing or extra part) and each part's role: whether the main radical is the one dictionaries file it under, and which parts really hint at the meaning or the sound."
+      ? ' Với bộ thủ và các thành phần, kiểm tra cả cách tách chữ (có thiếu hay thừa thành phần nào không) và vai trò của từng thành phần: bộ thủ chính có đúng là bộ tra trong từ điển không, thành phần nào thật sự gợi nghĩa, thành phần nào gợi âm.'
+      : " For the radical and components, also check the split (any missing or extra part) and each part's role: whether the main radical is the one dictionaries file it under, and which parts really hint at the meaning or the sound."
     : '';
 
   return vi
