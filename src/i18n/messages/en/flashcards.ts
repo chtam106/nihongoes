@@ -152,6 +152,7 @@ export const flashcards = {
   reviewStatListTitle: 'Whole list',
   reviewStatTodayTitle: 'Today',
   reviewStatTotal: 'Total cards',
+  reviewStatReviewedAll: 'Reviewed',
   reviewStatRemembered: 'Remembered',
   reviewStatMissed: 'Not yet',
   reviewStatNotReviewed: 'Not reviewed yet',

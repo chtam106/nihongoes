@@ -148,6 +148,7 @@ export const flashcards = {
   reviewStatListTitle: 'Toàn bộ danh sách',
   reviewStatTodayTitle: 'Hôm nay',
   reviewStatTotal: 'Tổng số card',
+  reviewStatReviewedAll: 'Đã ôn',
   reviewStatRemembered: 'Đã nhớ',
   reviewStatMissed: 'Chưa nhớ',
   reviewStatNotReviewed: 'Chưa ôn',
