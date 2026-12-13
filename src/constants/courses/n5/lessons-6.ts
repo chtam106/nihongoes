@@ -760,16 +760,16 @@ export const n5Lesson6: Lesson = {
           jp: 'サッカーを します。',
           romaji: 'Sakkā o shimasu.',
           meaning: {
-            en: 'I play soccer.',
-            vi: 'Tôi chơi bóng đá.'
+            en: 'I play soccer. (answer to "What do you do on weekends?")',
+            vi: 'Tôi chơi bóng đá. (trả lời câu "Cuối tuần bạn làm gì?")'
           }
         },
         {
           jp: '何も しません。',
           romaji: 'Nani mo shimasen.',
           meaning: {
-            en: "I don't do anything.",
-            vi: 'Tôi không làm gì cả.'
+            en: 'I don\'t do anything. (answer to "What do you do on weekends?")',
+            vi: 'Tôi không làm gì cả. (trả lời câu "Cuối tuần bạn làm gì?")'
           },
           ruby: [{ base: '何', reading: 'なに' }]
         }
@@ -847,8 +847,8 @@ export const n5Lesson6: Lesson = {
           jp: 'コーヒーを 飲みます。',
           romaji: 'Kōhī o nomimasu.',
           meaning: {
-            en: "I'll have coffee.",
-            vi: 'Tôi uống cà phê.'
+            en: 'I\'ll have coffee. (answer to "What will you drink?")',
+            vi: 'Tôi uống cà phê. (trả lời câu "Bạn uống gì?")'
           },
           ruby: [{ base: '飲', reading: 'の' }]
         }
@@ -925,8 +925,8 @@ export const n5Lesson6: Lesson = {
           jp: '駅で 買いました。',
           romaji: 'Eki de kaimashita.',
           meaning: {
-            en: 'I bought it at the station.',
-            vi: 'Tôi mua ở nhà ga.'
+            en: 'I bought it at the station. (answer to "Where did you buy this?")',
+            vi: 'Tôi mua ở nhà ga. (trả lời câu "Bạn mua cái này ở đâu?")'
           },
           ruby: [
             { base: '駅', reading: 'えき' },
@@ -1048,8 +1048,8 @@ export const n5Lesson6: Lesson = {
           jp: 'すみません、きょうは ちょっと……。',
           romaji: 'Sumimasen, kyō wa chotto...',
           meaning: {
-            en: 'Sorry, today is a bit...',
-            vi: 'Xin lỗi, hôm nay thì hơi khó...'
+            en: 'Sorry, today is a bit... (answer to "Would you like to have lunch together?")',
+            vi: 'Xin lỗi, hôm nay thì hơi khó... (trả lời câu "Bạn có muốn cùng ăn trưa không?")'
           }
         }
       ],

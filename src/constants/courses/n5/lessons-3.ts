@@ -707,8 +707,8 @@ export const n5Lesson3: Lesson = {
           jp: 'フランスの ワインです。',
           romaji: 'Furansu no wain desu.',
           meaning: {
-            en: "It's French wine.",
-            vi: 'Là rượu vang của Pháp.'
+            en: 'It\'s French wine. (answer to "Where is that wine from?")',
+            vi: 'Là rượu vang của Pháp. (trả lời câu "Rượu vang đó của nước nào?")'
           }
         }
       ],

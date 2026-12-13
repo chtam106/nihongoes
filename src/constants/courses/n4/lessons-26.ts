@@ -597,8 +597,8 @@ export const n4Lesson26: Lesson = {
           jp: 'かぜを 引いたんです。',
           romaji: 'Kaze o hiita n desu.',
           meaning: {
-            en: "I've caught a cold. (explaining)",
-            vi: 'Tôi bị cảm. (giải thích lý do)'
+            en: 'I\'ve caught a cold. (explaining, answer to "What\'s wrong?")',
+            vi: 'Tôi bị cảm. (giải thích lý do, trả lời câu "Bạn sao vậy?")'
           },
           ruby: [{ base: '引', reading: 'ひ' }]
         }
@@ -848,8 +848,8 @@ export const n4Lesson26: Lesson = {
           jp: '駅で 買ったら いいですよ。',
           romaji: 'Eki de kattara ii desu yo.',
           meaning: {
-            en: 'You can buy it at the station.',
-            vi: 'Bạn mua ở nhà ga là được.'
+            en: 'You can buy it at the station. (answer to "Where should I buy a ticket?")',
+            vi: 'Bạn mua ở nhà ga là được. (trả lời câu "Tôi nên mua vé ở đâu?")'
           },
           ruby: [
             { base: '駅', reading: 'えき' },
