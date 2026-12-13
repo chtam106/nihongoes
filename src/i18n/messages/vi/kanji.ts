@@ -45,6 +45,8 @@ export const kanji = {
   quizCharacter: 'Nghĩa -> kanji',
   quizMeaningPrompt: 'Kanji này nghĩa là gì?',
   quizCharacterPrompt: 'Kanji nào mang nghĩa này?',
+  quizWordMeaningPrompt: 'Từ này nghĩa là gì?',
+  quizWordCharacterPrompt: 'Từ nào mang nghĩa này?',
   writing: 'Viết kanji',
   writingKanji: 'Kanji',
   reviewLesson: 'Xem lại bài học',

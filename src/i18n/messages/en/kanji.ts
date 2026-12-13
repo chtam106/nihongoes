@@ -45,6 +45,8 @@ export const kanji = {
   quizCharacter: 'Meaning -> kanji',
   quizMeaningPrompt: 'What does this kanji mean?',
   quizCharacterPrompt: 'Which kanji has this meaning?',
+  quizWordMeaningPrompt: 'What does this word mean?',
+  quizWordCharacterPrompt: 'Which word has this meaning?',
   writing: 'Write kanji',
   writingKanji: 'Kanji',
   reviewLesson: 'Review lesson',

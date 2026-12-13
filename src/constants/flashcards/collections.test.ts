@@ -337,7 +337,15 @@ describe('built-in collections', () => {
       (collection) => collection.id === 'default-grade-1-lesson-1'
     );
 
-    expect(grade1Lesson1?.cards.every((card) => card.type === 'kanji')).toBe(true);
+    // A kanji lesson holds its kanji and their example words.
+    expect(grade1Lesson1?.cards.some((card) => card.type === 'kanji')).toBe(true);
+    expect(grade1Lesson1?.cards.some((card) => card.id.startsWith('kanji-word:'))).toBe(true);
+    expect(
+      grade1Lesson1?.cards.every(
+        (card) =>
+          card.type === 'kanji' || (card.type === 'vocab' && card.id.startsWith('kanji-word:'))
+      )
+    ).toBe(true);
     expect(grade1Lesson1?.name.en).toContain('Grade 1 kanji');
     expect(grade1Lesson1?.name.en).toContain('Lesson 1');
     expect(kanji.cards[0]?.item.kanji).toBe('一');
@@ -345,7 +353,9 @@ describe('built-in collections', () => {
     const kanken4Lessons = kanji.collections.filter((collection) =>
       collection.id.startsWith('default-kanken-4-')
     );
-    const kanken4Cards = kanken4Lessons.flatMap((collection) => collection.cards);
+    const kanken4Cards = kanken4Lessons
+      .flatMap((collection) => collection.cards)
+      .filter((card) => card.type === 'kanji');
 
     expect(kanken4Lessons.length).toBeGreaterThan(1);
     expect(kanken4Cards).toHaveLength(313);
