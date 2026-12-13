@@ -14,14 +14,12 @@ type LegendRow = {
   role: KanjiComponentRole;
   sample: string;
   textKey:
-    | 'kanji.componentsLegendRadical'
     | 'kanji.componentsLegendSemantic'
     | 'kanji.componentsLegendPhonetic'
     | 'kanji.componentsLegendOther';
 };
 
 const ROWS: LegendRow[] = [
-  { role: 'radical', sample: '言', textKey: 'kanji.componentsLegendRadical' },
   { role: 'semantic', sample: '氵', textKey: 'kanji.componentsLegendSemantic' },
   { role: 'phonetic', sample: '生', textKey: 'kanji.componentsLegendPhonetic' },
   { role: 'other', sample: '?', textKey: 'kanji.componentsLegendOther' }
@@ -34,8 +32,8 @@ type KanjiComponentLegendProps = {
 
 /**
  * A color-coded key explaining what each component chip color means on the kanji
- * cards (main radical / semantic / phonetic / other), mirroring the radical-card
- * legend on the radicals page. On lesson pages it can be `collapsible` so it
+ * cards' Thành phần row (semantic / phonetic / other; the main radical has its own
+ * Bộ thủ row and needs no key). On lesson pages it can be `collapsible` so it
  * stays out of the way.
  */
 export function KanjiComponentLegend({ collapsible = false }: KanjiComponentLegendProps) {
