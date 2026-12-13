@@ -340,6 +340,47 @@ const all = [
       )
     )
 ];
+/**
+ * One ruby segment per kanji, so adjacent readings alternate colors: a segment
+ * covering several kanji (学生 = がくせい) shows one color. Only whole-word
+ * readings that cannot be split per kanji (jukujikun) may stay one segment.
+ */
+const JUKUJIKUN = new Set([
+  '今日',
+  '明日',
+  '昨日',
+  '大人',
+  '土産',
+  '部屋',
+  '二十歳',
+  '一人',
+  '二人',
+  '眼鏡',
+  '時計',
+  '下手',
+  '上手',
+  '果物',
+  '景色',
+  '博士'
+]);
+const walkTs = (dir) =>
+  fs
+    .readdirSync(dir, { withFileTypes: true })
+    .flatMap((entry) =>
+      entry.isDirectory()
+        ? walkTs(path.join(dir, entry.name))
+        : entry.name.endsWith('.ts') && !entry.name.endsWith('.test.ts')
+          ? [path.join(dir, entry.name)]
+          : []
+    );
+for (const file of walkTs('src/constants/courses')) {
+  for (const { base, reading } of parseSegments(fs.readFileSync(file, 'utf8'))) {
+    const chars = [...base].filter((char) => needsRuby.test(char));
+    if (chars.length > 1 && !JUKUJIKUN.has(base)) {
+      all.push({ file, kind: 'compound-segment', base, reading });
+    }
+  }
+}
 console.log(JSON.stringify(all, null, 2));
 console.error('count', all.length);
 

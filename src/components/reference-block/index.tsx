@@ -10,6 +10,7 @@ import type { Locale } from '@/i18n/translations.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { renderJapaneseText } from '@/utils/japanese-text.tsx';
+import { WORD_CARD_JA_FONT_SIZE } from '@/theme/word-card.ts';
 
 type ReferenceTableCellProps = {
   cell: ReferenceTableJpCell;
@@ -20,7 +21,11 @@ type ReferenceTableCellProps = {
 function ReferenceTableCell({ cell, locale, speak }: ReferenceTableCellProps) {
   const content = (
     <>
-      <Typography variant="body1" lang="ja" sx={{ fontWeight: 600, overflowWrap: 'break-word' }}>
+      <Typography
+        variant="body1"
+        lang="ja"
+        sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE, overflowWrap: 'break-word' }}
+      >
         {renderJapaneseText(cell.jp, cell.ruby)}
       </Typography>
       {cell.meaning && (
@@ -51,7 +56,7 @@ function ReferenceTableLanguages({ cells, locale }: ReferenceTableLanguagesProps
           <Typography
             variant="body1"
             lang="ja"
-            sx={{ fontWeight: 600, overflowWrap: 'break-word' }}
+            sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE, overflowWrap: 'break-word' }}
           >
             {renderJapaneseText(cell.jp, cell.ruby)}
           </Typography>
@@ -98,7 +103,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
                 text={item.speech ?? item.kana}
                 sx={{ p: 1.5 }}
               >
-                <VocabHeadword item={item} variant="body1" />
+                <VocabHeadword item={item} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
                 <Typography variant="body2" sx={{ mt: 0.5 }}>
                   {item.meaning[locale]}
                 </Typography>
@@ -182,7 +187,11 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
                   if (isPhraseRow) {
                     return (
                       <SpeakableSurface key={index} text={row.jp!} sx={{ p: 1.5 }}>
-                        <Typography variant="body1" lang="ja" sx={{ fontWeight: 600 }}>
+                        <Typography
+                          variant="body1"
+                          lang="ja"
+                          sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE }}
+                        >
                           {renderJapaneseText(row.jp!, row.ruby)}
                         </Typography>
                         <Typography variant="body2" sx={{ mt: 0.5, fontWeight: 500 }}>
@@ -212,7 +221,8 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
                               flexWrap: 'wrap',
                               gap: 1.5,
                               alignItems: 'baseline',
-                              fontWeight: 600
+                              fontWeight: 600,
+                              fontSize: WORD_CARD_JA_FONT_SIZE
                             }}
                           >
                             <Box component="span" lang="ja">
@@ -257,7 +267,11 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
                             </Typography>
                           )}
                           {row.jp && (
-                            <Typography variant="body1" lang="ja" sx={{ fontWeight: 600 }}>
+                            <Typography
+                              variant="body1"
+                              lang="ja"
+                              sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE }}
+                            >
                               {renderJapaneseText(row.jp, row.ruby)}
                             </Typography>
                           )}
@@ -300,7 +314,11 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
             </Typography>
           )}
           <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
-            <Typography variant="body1" lang="ja" sx={{ fontWeight: 500, whiteSpace: 'pre-line' }}>
+            <Typography
+              variant="body1"
+              lang="ja"
+              sx={{ fontWeight: 500, fontSize: WORD_CARD_JA_FONT_SIZE, whiteSpace: 'pre-line' }}
+            >
               {renderJapaneseText(block.sample.jp, block.sample.ruby)}
             </Typography>
           </Paper>
