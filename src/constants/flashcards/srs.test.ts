@@ -820,7 +820,7 @@ describe('newGrammarSiblings', () => {
     expect(newGrammarSiblings(store, idsByPoint, known, grammarPointKey, TODAY).add).toEqual([]);
   });
 
-  it('dates a new card with the point card due soonest, its day before a pool moved it', () => {
+  it('makes a new card due today, even when the point card is due later', () => {
     const store: ReviewStore = {
       ...EMPTY_REVIEW_STORE,
       cards: {
@@ -830,7 +830,7 @@ describe('newGrammarSiblings', () => {
 
     expect(
       newGrammarSiblings(store, idsByPoint, new Set(['grammar:12:2']), grammarPointKey, TODAY).add
-    ).toEqual([{ id: 'grammar:12:2:1', due: TODAY + 12 }]);
+    ).toEqual([{ id: 'grammar:12:2:1', due: TODAY }]);
   });
 
   it('never dates a new card before today', () => {
@@ -842,6 +842,34 @@ describe('newGrammarSiblings', () => {
     expect(newGrammarSiblings(store, idsByPoint, new Set(), grammarPointKey, TODAY).add).toEqual([
       { id: 'grammar:12:2:1', due: TODAY }
     ]);
+  });
+});
+
+describe('packPools with a card added for a later day', () => {
+  const groupOf = () => 'grammar';
+  const waiting = addToReview(EMPTY_REVIEW_STORE, 'grammar:12:1:1', TODAY - 2, TODAY + 5);
+
+  it('makes a card never reviewed due today, with no limit', () => {
+    const packed = packPools(waiting, TODAY, () => 0, groupOf);
+    const saved = sanitizeReviewStore(JSON.parse(JSON.stringify(packed)));
+
+    expect(dueCardIds(saved, TODAY)).toEqual(['grammar:12:1:1']);
+    expect(missedCardIdsDueOn(saved, TODAY)).toEqual([]);
+  });
+
+  it('makes it due today under a limit too, when today has room', () => {
+    expect(
+      dueCardIds(
+        packPools(waiting, TODAY, () => 50, groupOf),
+        TODAY
+      )
+    ).toEqual(['grammar:12:1:1']);
+  });
+
+  it('leaves a graded card on its day', () => {
+    const graded = applyGrade(waiting, 'grammar:12:1:1', 'good', TODAY);
+
+    expect(packPools(graded, TODAY, () => 0, groupOf)).toBe(graded);
   });
 });
 
