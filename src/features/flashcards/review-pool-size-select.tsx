@@ -93,7 +93,8 @@ export function ReviewPoolSizeSelect({ kind, onChange }: ReviewPoolSizeSelectPro
               />
             }
             label={size > 0 ? String(size) : t('flashcards.reviewPoolSizeUnlimited')}
-            sx={{ mr: 0, minWidth: 0 }}
+            // The longer "No limit" label takes the two columns left on the second row.
+            sx={{ mr: 0, minWidth: 0, gridColumn: size > 0 ? undefined : 'span 2' }}
           />
         ))}
       </RadioGroup>

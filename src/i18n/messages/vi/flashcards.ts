@@ -85,7 +85,7 @@ export const flashcards = {
   missesQueued: 'Các card trả lời sai sẽ được ôn lại vào ngày mai trong',
   reviewDueBadge: '{count} card cần ôn hôm nay',
   reviewPoolSize: 'Số card ôn mỗi ngày',
-  reviewPoolSizeUnlimited: 'Tất cả',
+  reviewPoolSizeUnlimited: 'Không giới hạn',
   reviewDueToday:
     '{count, plural, =0 {Hôm nay không có card nào cần ôn.} other {Hôm nay có # card cần ôn.}}',
   reviewEmptyVocabTitle: 'Danh sách ôn từ vựng đang trống',
