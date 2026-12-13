@@ -19,6 +19,12 @@ export type KanjiExample = {
   /** The word split into kanji/kana runs, each with its reading. */
   parts: KanjiReadingPart[];
   meaning: Bilingual;
+  /**
+   * Hán-Việt of the word (lowercase, one syllable per kanji, e.g. `nhất nguyệt`).
+   * Leave it out in `lessons.ts`: `tracks.ts` fills it in from the kanji cards
+   * (`han-viet.ts`). Set it by hand only to override a wrong derived reading.
+   */
+  hanViet?: string;
 };
 
 /**

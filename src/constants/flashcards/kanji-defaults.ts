@@ -5,8 +5,9 @@ import {
   type DefaultCollection,
   type FlashcardCard
 } from '@/constants/flashcards/collections.ts';
-import { formatKanjiMeaning } from '@/constants/kanji/index.ts';
+import { formatExampleMeaning, formatKanjiMeaning } from '@/constants/kanji/index.ts';
 import { kanjiTracks } from '@/constants/kanji/tracks.ts';
+import { kanjiPartsAskText, kanjiReadingsAskContext } from '@/features/flashcards/study-menu.ts';
 import type { RubySegment } from '@/types/course.ts';
 import type { KanjiExample } from '@/types/kanji.ts';
 
@@ -40,7 +41,16 @@ function exampleWordCard(example: KanjiExample): ResolvableFlashcard | null {
   return {
     id,
     type: 'vocab',
-    item: { kanji: word, kana: reading, romaji: reading, ruby, meaning: example.meaning }
+    item: {
+      kanji: word,
+      kana: reading,
+      romaji: reading,
+      ruby,
+      meaning: {
+        en: example.meaning.en,
+        vi: formatExampleMeaning(example.meaning.vi, example.hanViet)
+      }
+    }
   };
 }
 
@@ -97,6 +107,7 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
 
           relatedCardIds[id] = related;
           const reading = readingOf(entry.kunyomi, entry.onyomi, entry.char);
+          const readings = kanjiReadingsAskContext(entry.onyomi, entry.kunyomi);
           cards.push({
             id,
             type: card.type,
@@ -107,7 +118,13 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
               meaning: {
                 en: entry.meaning.en,
                 vi: formatKanjiMeaning(entry.meaning.vi)
-              }
+              },
+              askParts: {
+                en: kanjiPartsAskText(entry.parts, 'en'),
+                vi: kanjiPartsAskText(entry.parts, 'vi')
+              },
+              askOnyomi: readings.onyomi,
+              askKunyomi: readings.kunyomi
             }
           });
         }

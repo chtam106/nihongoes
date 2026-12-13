@@ -5,9 +5,14 @@ import { alpha, type Theme } from '@mui/material/styles';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { kanjiPartsAskText, kanjiReadingsAskContext } from '@/features/flashcards/study-menu.ts';
 import {
-  formatKanjiMeaning,
+  capitalizeHanViet,
+  formatKunReading,
   formatRadicalMeaning,
+  splitKanjiMeaning,
+  formatExampleMeaning,
+  formatKanjiMeaning,
   getRadicalByChar,
   KANJI_SHOW_ON_KUN_READINGS,
   type KanjiComponent,
@@ -30,16 +35,6 @@ function exampleWord(parts: KanjiReadingPart[]): string {
 }
 
 /** Turn a kun'yomi with okurigana (ひと.つ) into ひと（つ） for display. */
-function formatReading(reading: string): string {
-  const [base, okurigana] = reading.split('.');
-
-  if (okurigana) {
-    return `${base}（${okurigana}）`;
-  }
-
-  return base;
-}
-
 type InfoRowProps = {
   label: string;
   value: string;
@@ -112,6 +107,10 @@ const ROLE_ORDER: Record<KanjiComponent['role'], number> = {
   other: 3
 };
 
+function sortedParts(entry: KanjiEntry) {
+  return [...entry.parts].sort((a, b) => ROLE_ORDER[a.role] - ROLE_ORDER[b.role]);
+}
+
 /**
  * The "Components" row: each building block as a chip colored by its role
  * (radical / semantic / phonetic / other). Chips whose char is one of the 214
@@ -120,7 +119,7 @@ const ROLE_ORDER: Record<KanjiComponent['role'], number> = {
 function ComponentsRow({ entry }: ComponentsRowProps) {
   const { locale, t } = useTranslation();
 
-  const parts = [...entry.parts].sort((a, b) => ROLE_ORDER[a.role] - ROLE_ORDER[b.role]);
+  const parts = sortedParts(entry);
 
   if (parts.length < 1) {
     return null;
@@ -179,9 +178,20 @@ type KanjiCardProps = {
  */
 export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
   const { locale, t } = useTranslation();
+  const meaningVi = splitKanjiMeaning(entry.meaning.vi);
 
   return (
-    <SaveableCard cardId={`kanji:${trackSlug}:${entry.char}`} cardType="kanji" askText={entry.char}>
+    <SaveableCard
+      cardId={`kanji:${trackSlug}:${entry.char}`}
+      cardType="kanji"
+      askText={entry.char}
+      askContext={{
+        meaning: locale === 'vi' ? meaningVi.meaning : entry.meaning.en,
+        hanViet: locale === 'vi' ? (meaningVi.hanViet ?? undefined) : undefined,
+        parts: kanjiPartsAskText(sortedParts(entry), locale),
+        ...kanjiReadingsAskContext(entry.onyomi, entry.kunyomi)
+      }}
+    >
       <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
         <Paper
           elevation={0}
@@ -249,7 +259,7 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
               {KANJI_SHOW_ON_KUN_READINGS && entry.kunyomi.length > 0 && (
                 <ReadingRow
                   label={t('kanji.kunReading')}
-                  readings={entry.kunyomi.map(formatReading)}
+                  readings={entry.kunyomi.map(formatKunReading)}
                 />
               )}
             </Box>
@@ -296,6 +306,14 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
               <SpeakableSurface
                 key={exampleWord(example.parts)}
                 text={exampleReading(example.parts)}
+                askText={exampleWord(example.parts)}
+                askContext={{
+                  meaning: example.meaning[locale],
+                  hanViet:
+                    locale === 'vi' && example.hanViet
+                      ? capitalizeHanViet(example.hanViet)
+                      : undefined
+                }}
                 sx={{
                   p: 1.5,
                   height: '100%',
@@ -306,7 +324,9 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
                   {renderKanjiExampleText(example.parts)}
                 </Typography>
                 <Typography variant="body2" sx={{ mt: 0.25 }}>
-                  {example.meaning[locale]}
+                  {locale === 'vi'
+                    ? formatExampleMeaning(example.meaning.vi, example.hanViet)
+                    : example.meaning.en}
                 </Typography>
               </SpeakableSurface>
             );

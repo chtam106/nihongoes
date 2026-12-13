@@ -3,6 +3,7 @@
 import {
   useEffect,
   useLayoutEffect,
+  useMemo,
   useRef,
   useState,
   type KeyboardEvent,
@@ -27,6 +28,7 @@ import { SaveableCard, type StudyMenuOptions } from '@/features/flashcards/save-
 import { hasOpenDialog } from '@/features/flashcards/selection-save.tsx';
 import {
   chatGptUrl,
+  type AskContext,
   googleTranslateUrl,
   openOutsideUrl,
   openStudyMenu
@@ -92,7 +94,13 @@ function isLargeCard(type: FlashcardCardType) {
 }
 
 /** Card types whose meaning is a translation of the Japanese (not a kana romaji or a kanji gloss). */
-const MEANING_CHECK_TYPES = new Set<FlashcardCardType>(['vocab', 'phrase', 'grammar']);
+const MEANING_CHECK_TYPES = new Set<FlashcardCardType>([
+  'vocab',
+  'phrase',
+  'grammar',
+  'kanji',
+  'radical'
+]);
 
 const FLASHCARD_JA_FONT_SIZE = { xs: '2.5rem', md: '3.25rem' };
 /** A grammar card shows a whole sentence, which would wrap badly at word size. */
@@ -678,8 +686,18 @@ export function FlashcardStage({
 
   // D reads the card aloud, like the speaker; C and G open ChatGPT and Google Translate, like their buttons.
   const askText = item.kanji ?? item.kana;
-  // Words, phrases and grammar sentences have an authored meaning for ChatGPT to check the Japanese against.
+  // The card's meaning (and a kanji's components) for ChatGPT to compare with what it knows; kana have none.
   const askMeaning = MEANING_CHECK_TYPES.has(card.type) ? item.meaning[locale] : undefined;
+  const askParts = item.askParts?.[locale];
+  const askContext = useMemo<AskContext>(
+    () => ({
+      meaning: askMeaning,
+      parts: askParts,
+      onyomi: item.askOnyomi,
+      kunyomi: item.askKunyomi
+    }),
+    [askMeaning, askParts, item.askOnyomi, item.askKunyomi]
+  );
   // A grammar card's whole grammar point, from the details button by the speaker or the I key.
   const grammar = card.grammar;
   const [grammarOpen, setGrammarOpen] = useState(false);
@@ -708,7 +726,7 @@ export function FlashcardStage({
       event.preventDefault();
 
       if (key === 'c') {
-        openOutsideUrl(chatGptUrl(askText, locale, askMeaning));
+        openOutsideUrl(chatGptUrl(askText, locale, { type: card.type, context: askContext }));
         return;
       }
 
@@ -728,7 +746,7 @@ export function FlashcardStage({
     window.addEventListener('keydown', onKeyDown);
 
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [speech, askText, askMeaning, locale, grammar]);
+  }, [speech, askText, askContext, locale, grammar, card.type]);
 
   // The ⋯ button, a right-click and a long press all offer these.
   const menuOptions: StudyMenuOptions = {
@@ -902,7 +920,7 @@ export function FlashcardStage({
             aria-label={t('flashcards.contextChatGpt')}
             onClick={(event) => {
               event.stopPropagation();
-              openOutsideUrl(chatGptUrl(askText, locale, askMeaning));
+              openOutsideUrl(chatGptUrl(askText, locale, { type: card.type, context: askContext }));
             }}
           >
             <AutoAwesomeOutlined fontSize="inherit" />

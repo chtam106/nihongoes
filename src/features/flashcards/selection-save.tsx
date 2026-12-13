@@ -26,7 +26,7 @@ import {
 } from '@/constants/flashcards/collections.ts';
 import { SaveToCollectionDialogView } from '@/features/flashcards/save-to-collection-dialog-view.tsx';
 import {
-  cardAskText,
+  cardAsk,
   chatGptUrl,
   googleTranslateUrl,
   openOutsideUrl,
@@ -59,6 +59,10 @@ function dialogBlocksMenu(target: EventTarget | null) {
   const element = target instanceof Element ? target : null;
 
   return hasOpenDialog() && !element?.closest('[data-selection-menu]');
+}
+
+function askOf(ask: ReturnType<typeof cardAsk>) {
+  return { askText: ask.text, askContext: ask.context };
 }
 
 function isTypingTarget(target: EventTarget | null) {
@@ -253,7 +257,7 @@ export function SelectionSave() {
           : {
               x: event.clientX,
               y: event.clientY,
-              askText: host ? cardAskText(host.element) : '',
+              ...(host ? askOf(cardAsk(host.element, event.target)) : { askText: '' }),
               card: host?.card,
               collectionId: host?.collectionId
             }
@@ -493,7 +497,15 @@ export function SelectionSave() {
             <>
               <MenuItem
                 disabled={!menu.askText}
-                onClick={() => openOutside(chatGptUrl)}
+                onClick={() =>
+                  openOutside((text, menuLocale) =>
+                    // Selected text may be anything; a card asks the prompt for its kind.
+                    chatGptUrl(text, menuLocale, {
+                      type: menu.copyText ? undefined : menu.card?.type,
+                      context: menu.copyText ? undefined : menu.askContext
+                    })
+                  )
+                }
                 sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
               >
                 {t('flashcards.contextChatGpt')}
