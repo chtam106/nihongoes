@@ -11,6 +11,7 @@ import { alpha } from '@mui/material/styles';
 import { DeckProgress } from '@/components/deck-progress';
 import { FlashcardAsideSection, FlashcardStudyLayout } from '@/components/flashcard-study-layout';
 import { KeyboardShortcutList } from '@/components/keyboard-shortcut-list';
+import { RollingNumber } from '@/components/rolling-number';
 import { IconBadge } from '@/components/icon-badge';
 import { FlashcardStage, isOwnKeyTarget, type VocabFlashcard } from '@/components/vocab-flashcards';
 import {
@@ -133,7 +134,7 @@ function ReviewStatTiles({ good, again, sx }: ReviewStatTilesProps) {
               color: `${GRADE_COLORS[value]}.main`
             }}
           >
-            {counts[value]}
+            <RollingNumber value={counts[value]} />
           </Typography>
           <Typography variant="body1" color="text.secondary">
             {t(GRADE_LABEL_KEYS[value])}
