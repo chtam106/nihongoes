@@ -139,6 +139,39 @@ function quizItems(trackSlug: string, lesson: KanjiLesson, locale: Locale): Quiz
   return items;
 }
 
+const HAN = /\p{Script=Han}/u;
+
+/** The kanji a word is written with (々 and kana left out). */
+function kanjiOf(text: string): Set<string> {
+  return new Set([...text].filter((char) => HAN.test(char)));
+}
+
+/**
+ * Three wrong answers of the same kind. A word's distractors are first the words that
+ * share one of its kanji (学生 -> 学校, 先生), so the learner must read the whole word,
+ * then any other word of the lesson to fill up.
+ */
+function pickDistractors(item: QuizItem, all: QuizItem[]): QuizItem[] {
+  const candidates = shuffle(
+    all.filter(
+      (other) =>
+        other.kind === item.kind && other.text !== item.text && other.meaning !== item.meaning
+    )
+  );
+
+  if (item.kind === 'kanji') {
+    return candidates.slice(0, 3);
+  }
+
+  const own = kanjiOf(item.text);
+  const sharesKanji = (other: QuizItem) => [...kanjiOf(other.text)].some((char) => own.has(char));
+
+  return [
+    ...candidates.filter(sharesKanji),
+    ...candidates.filter((other) => !sharesKanji(other))
+  ].slice(0, 3);
+}
+
 function buildQuestions(
   trackSlug: string,
   lesson: KanjiLesson,
@@ -149,12 +182,7 @@ function buildQuestions(
 
   return shuffle(all).map((item) => {
     // Kanji are asked against kanji, words against words.
-    const distractors = shuffle(
-      all.filter(
-        (other) =>
-          other.kind === item.kind && other.text !== item.text && other.meaning !== item.meaning
-      )
-    ).slice(0, 3);
+    const distractors = pickDistractors(item, all);
     const options = shuffle([item, ...distractors]);
     const base = { id: item.text, kind: item.kind, cardId: item.cardId, cardType: item.cardType };
 
