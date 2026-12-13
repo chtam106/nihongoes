@@ -66,7 +66,8 @@ const n5IntroArticles: ReferenceArticle[] = [
               vi: 'Anh Tanaka đi cửa hàng bách hóa.'
             },
             ruby: [
-              { base: '田中', reading: 'たなか' },
+              { base: '田', reading: 'た' },
+              { base: '中', reading: 'なか' },
               { base: '行', reading: 'い' }
             ]
           }
@@ -123,7 +124,8 @@ const n5IntroArticles: ReferenceArticle[] = [
         romaji: 'Mō ichido onegaishimasu.',
         meaning: { en: 'Once more, please.', vi: 'Làm ơn nhắc lại một lần nữa.' },
         ruby: [
-          { base: '一度', reading: 'いちど' },
+          { base: '一', reading: 'いち' },
+          { base: '度', reading: 'ど' },
           { base: '願', reading: 'ねが' }
         ]
       },

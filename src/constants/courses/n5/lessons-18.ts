@@ -990,7 +990,8 @@ export const n5Lesson18: Lesson = {
           },
           ruby: [
             { base: '忙', reading: 'いそ' },
-            { base: '映画', reading: 'えいが' },
+            { base: '映', reading: 'えい' },
+            { base: '画', reading: 'が' },
             { base: '見', reading: 'み' },
             { base: '行', reading: 'い' }
           ]

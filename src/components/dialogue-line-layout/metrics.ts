@@ -1,7 +1,7 @@
 /** Reserved band above plain dialogue text when ruby is absent. */
-export const DIALOGUE_FURIGANA_BAND_EM = '0.65em';
+export const DIALOGUE_FURIGANA_BAND_EM = '0.72em';
 
-/** Approximate ruby reading band height above base kanji (site-wide rt is 0.7em). */
+/** Approximate ruby reading band height above base kanji (site-wide rt is 0.85em). */
 export const DIALOGUE_RUBY_BAND_EM = '0.85em';
 
 /** Mobile speaker icon offset for ruby lines. */
