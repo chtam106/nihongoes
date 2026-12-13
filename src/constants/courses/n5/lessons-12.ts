@@ -686,6 +686,11 @@ export const n5Lesson12: Lesson = {
           ruby: [{ base: '雨', reading: 'あめ' }]
         },
         {
+          jp: 'きのうの パーティーは にぎやかでした。',
+          romaji: 'Kinō no pātī wa nigiyaka deshita.',
+          meaning: { en: "Yesterday's party was lively.", vi: 'Bữa tiệc hôm qua náo nhiệt.' }
+        },
+        {
           jp: 'おとといは 休みじゃ ありませんでした。',
           romaji: 'Ototoi wa yasumi ja arimasen deshita.',
           meaning: {
