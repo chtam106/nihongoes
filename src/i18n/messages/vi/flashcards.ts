@@ -76,7 +76,7 @@ export const flashcards = {
   reviewKatakanaTitle: 'Ôn katakana',
   reviewGrammarTitle: 'Ôn ngữ pháp',
   reviewIntro: 'Card đã nhớ sẽ quay lại thưa dần, card chưa nhớ sẽ quay lại vào ngày mai.',
-  grammarDetails: 'Xem chi tiết',
+  grammarDetailsButton: 'Xem ngữ pháp',
   grammarDetailsClose: 'Đóng',
   grammarInLesson: 'Xem trong bài: {course} / {lesson}',
   reviewFlipHint: 'Bấm vào card để lật mặt.',

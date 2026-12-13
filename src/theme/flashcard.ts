@@ -4,5 +4,5 @@
  */
 export const FLASHCARD_MAX_WIDTH = { xs: 420, md: 560 } as const;
 
-/** Card height before its text grows it. */
-export const FLASHCARD_MIN_HEIGHT = { xs: 220, md: 300 } as const;
+/** Card height. A face whose text would be taller zooms down to fit (`FitToCard`); only past the 1rem floor does it grow the card. */
+export const FLASHCARD_MIN_HEIGHT = { xs: 250, md: 300 } as const;

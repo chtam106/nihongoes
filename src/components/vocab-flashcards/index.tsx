@@ -1,8 +1,8 @@
 'use client';
 
 import {
-  memo,
   useEffect,
+  useLayoutEffect,
   useRef,
   useState,
   type KeyboardEvent,
@@ -10,6 +10,7 @@ import {
   type ReactNode
 } from 'react';
 import AutoAwesomeOutlined from '@mui/icons-material/AutoAwesomeOutlined';
+import InfoOutlined from '@mui/icons-material/InfoOutlined';
 import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
 import TranslateOutlined from '@mui/icons-material/TranslateOutlined';
 import { Box, Button, IconButton, Paper, Stack, Tooltip, Typography } from '@mui/material';
@@ -21,7 +22,7 @@ import {
 } from '@/constants/flashcards/collections.ts';
 import { type FlashcardItem, type GrammarFlashcardData } from '@/constants/flashcards/catalog.ts';
 import { FuriganaText } from '@/components/furigana-text';
-import { GrammarPatternChip } from '@/components/grammar-pattern-chip';
+import { GrammarDetailsDialog } from '@/components/grammar-details-dialog';
 import { SaveableCard, type StudyMenuOptions } from '@/features/flashcards/save-card-gesture.tsx';
 import { hasOpenDialog } from '@/features/flashcards/selection-save.tsx';
 import {
@@ -151,23 +152,22 @@ function FlashcardFace({
   const large = isLargeCard(type);
 
   if (side === 'ja' && grammar) {
+    // The sentence alone: the grammar point opens from the details button by the speaker (or I).
     return (
-      <Stack spacing={1.5} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
-        <Typography
-          component="p"
-          lang="ja"
-          sx={{
-            fontFamily: FONT_FAMILY_JP,
-            fontSize: FLASHCARD_SENTENCE_FONT_SIZE,
-            lineHeight: 1.6,
-            textAlign: 'center'
-          }}
-        >
-          <FuriganaText text={item.kana} ruby={item.ruby} />
-        </Typography>
-        {/* The pattern as a label, not another sentence; it opens the whole grammar point. */}
-        <GrammarPatternChip grammar={grammar} />
-      </Stack>
+      <Typography
+        component="p"
+        lang="ja"
+        sx={{
+          width: '100%',
+          minWidth: 0,
+          fontFamily: FONT_FAMILY_JP,
+          fontSize: FLASHCARD_SENTENCE_FONT_SIZE,
+          lineHeight: 1.6,
+          textAlign: 'center'
+        }}
+      >
+        <FuriganaText text={item.kana} ruby={item.ruby} />
+      </Typography>
     );
   }
 
@@ -204,6 +204,8 @@ function FlashcardFace({
     <Typography
       variant="h5"
       component="p"
+      // Only the meaning shrinks to fit; a nuance note or reading line keeps its size.
+      data-fit-text
       sx={(theme) => ({
         width: '100%',
         minWidth: 0,
@@ -283,6 +285,99 @@ function startSession(cards: VocabFlashcard[], step = 0): FlashcardSession {
   return { deck: shuffle(cards), index: 0, step };
 }
 
+/** No readable text shrinks below 1rem. */
+const MIN_TEXT_PX = 16;
+
+/** The smallest text size in the box, furigana (`rt`) aside, which is meant to be small. */
+function smallestTextPx(box: HTMLElement) {
+  let smallest = Infinity;
+  for (const element of [box, ...box.querySelectorAll<HTMLElement>('*')]) {
+    if (element.closest('rt')) {
+      continue;
+    }
+    const hasText = [...element.childNodes].some(
+      (node) => node.nodeType === Node.TEXT_NODE && node.textContent?.trim()
+    );
+    if (hasText) {
+      smallest = Math.min(smallest, parseFloat(getComputedStyle(element).fontSize));
+    }
+  }
+  return Number.isFinite(smallest) ? smallest : MIN_TEXT_PX;
+}
+
+type FitToCardProps = {
+  /** Changes whenever the face shows something else, so it is fitted again. */
+  fitKey: string;
+  children: ReactNode;
+};
+
+/**
+ * A face keeps its full text size while it fits the card's height, and only when it
+ * would be taller is it zoomed down just enough to fit (`zoom`, so the text wraps to the
+ * room it gains), never with text under 1rem. If it still does not fit, the card grows.
+ * Fitted before paint and again when the card's width changes.
+ */
+function FitToCard({ fitKey, children }: FitToCardProps) {
+  const ref = useRef<HTMLDivElement>(null);
+
+  useLayoutEffect(() => {
+    const box = ref.current;
+    const face = box?.parentElement;
+    const card = face?.parentElement;
+    if (!box || !face || !card) {
+      return;
+    }
+
+    // The part that shrinks: the sentence where the face marks one (its chip or note keeps
+    // its size), else the whole face.
+    const target = box.querySelector<HTMLElement>('[data-fit-text]') ?? box;
+
+    const fit = () => {
+      target.style.zoom = '1';
+      const faceStyle = getComputedStyle(face);
+      const room =
+        parseFloat(getComputedStyle(card).minHeight) -
+        parseFloat(faceStyle.paddingTop) -
+        parseFloat(faceStyle.paddingBottom);
+      let height = box.getBoundingClientRect().height;
+      if (!(room > 0) || height <= room) {
+        return;
+      }
+
+      const floor = Math.min(1, MIN_TEXT_PX / smallestTextPx(target));
+      let zoom = 1;
+      // Rewrapped text gets about zoom² as tall, so step by the square root of the room
+      // the shrinking part has (the rest keeps its height); a few rounds settle it.
+      for (let round = 0; round < 6 && height > room && zoom > floor; round += 1) {
+        const own = target.getBoundingClientRect().height;
+        const ownRoom = room - (height - own);
+        zoom = ownRoom > 0 ? Math.max(floor, zoom * Math.sqrt(ownRoom / own) * 0.98) : floor;
+        target.style.zoom = String(zoom);
+        height = box.getBoundingClientRect().height;
+      }
+    };
+
+    fit();
+    let width = card.getBoundingClientRect().width;
+    const observer = new ResizeObserver(() => {
+      // Only a new width changes how the text wraps; a height change is this fit's own doing.
+      const next = card.getBoundingClientRect().width;
+      if (next !== width) {
+        width = next;
+        fit();
+      }
+    });
+    observer.observe(card);
+    return () => observer.disconnect();
+  }, [fitKey]);
+
+  return (
+    <Box ref={ref} sx={{ width: '100%', minWidth: 0 }}>
+      {children}
+    </Box>
+  );
+}
+
 type FlipCardProps = {
   item: FlashcardItem;
   locale: Locale;
@@ -310,6 +405,15 @@ export function FlipCard({
   const [ownFlipped, setOwnFlipped] = useState(false);
   const flipped = controlledFlipped ?? ownFlipped;
   const back: FlashcardFront = front === 'ja' ? 'meaning' : 'ja';
+  // Anything that changes what a face shows, so it fits its text again.
+  const fitKey = [
+    locale,
+    type,
+    item.kanji,
+    item.kana,
+    item.meaning[locale],
+    readingOnMeaningFace
+  ].join('|');
 
   // The face showing takes the mouse so its text can be selected; the hidden one stays out of the way.
   const shownFace = flipped ? 'back' : 'front';
@@ -416,15 +520,17 @@ export function FlipCard({
           faceSelectSx('front')
         ]}
       >
-        <FlashcardFace
-          item={item}
-          locale={locale}
-          side={front}
-          type={type}
-          grammar={grammar}
-          readingOnMeaningFace={readingOnMeaningFace}
-          isFront
-        />
+        <FitToCard fitKey={`${fitKey}|${front}|front`}>
+          <FlashcardFace
+            item={item}
+            locale={locale}
+            side={front}
+            type={type}
+            grammar={grammar}
+            readingOnMeaningFace={readingOnMeaningFace}
+            isFront
+          />
+        </FitToCard>
       </Paper>
       <Paper
         elevation={0}
@@ -438,14 +544,16 @@ export function FlipCard({
           faceSelectSx('back')
         ]}
       >
-        <FlashcardFace
-          item={item}
-          locale={locale}
-          side={back}
-          type={type}
-          grammar={grammar}
-          readingOnMeaningFace={readingOnMeaningFace}
-        />
+        <FitToCard fitKey={`${fitKey}|${back}|back`}>
+          <FlashcardFace
+            item={item}
+            locale={locale}
+            side={back}
+            type={type}
+            grammar={grammar}
+            readingOnMeaningFace={readingOnMeaningFace}
+          />
+        </FitToCard>
       </Paper>
     </Box>
   );
@@ -461,66 +569,8 @@ type ShownCard = {
   flipped: boolean;
 };
 
-type FlashcardSizerProps = {
-  deck: VocabFlashcard[];
-  locale: Locale;
-  front: FlashcardFront;
-  readingOnMeaningFace?: boolean;
-};
-
-/**
- * Every face of every card in the session, stacked out of sight in the card's own grid
- * cell: the cell takes the height of the tallest face, so every card in the session is
- * that tall and the card no longer jumps in height from one card to the next. It is CSS
- * sizing, not a measurement, so it follows the screen width as it changes.
- */
-const FlashcardSizer = memo(
-  function FlashcardSizer({ deck, locale, front, readingOnMeaningFace }: FlashcardSizerProps) {
-    const back: FlashcardFront = front === 'ja' ? 'meaning' : 'ja';
-
-    return (
-      <Box
-        aria-hidden
-        inert
-        sx={{
-          gridArea: '1 / 1',
-          display: 'grid',
-          gridTemplateColumns: 'minmax(0, 1fr)',
-          visibility: 'hidden',
-          pointerEvents: 'none'
-        }}
-      >
-        {deck.map((card, index) =>
-          [front, back].map((side) => (
-            <Box key={`${index}-${card.id}-${side}`} sx={{ ...faceSx, willChange: 'auto' }}>
-              <FlashcardFace
-                item={cardItem(card)}
-                locale={locale}
-                side={side}
-                type={card.type}
-                grammar={card.grammar}
-                readingOnMeaningFace={readingOnMeaningFace}
-                isFront={side === front}
-              />
-            </Box>
-          ))
-        )}
-      </Box>
-    );
-  },
-  // The collection page rebuilds its deck array on every render: compare the cards, not the array.
-  (previous, next) =>
-    previous.locale === next.locale &&
-    previous.front === next.front &&
-    previous.readingOnMeaningFace === next.readingOnMeaningFace &&
-    previous.deck.length === next.deck.length &&
-    previous.deck.every((card, index) => card.id === next.deck[index].id)
-);
-
 type FlashcardStageProps = {
   card: VocabFlashcard;
-  /** Every card of the session: each card is as tall as the tallest of them. */
-  deck?: VocabFlashcard[];
   /** Changes with every new card, so the card slides in and starts unflipped. */
   position: number;
   locale: Locale;
@@ -559,7 +609,6 @@ export function isOwnKeyTarget(target: EventTarget | null, key: string) {
  */
 export function FlashcardStage({
   card,
-  deck,
   position,
   locale,
   front,
@@ -631,12 +680,15 @@ export function FlashcardStage({
   const askText = item.kanji ?? item.kana;
   // Words, phrases and grammar sentences have an authored meaning for ChatGPT to check the Japanese against.
   const askMeaning = MEANING_CHECK_TYPES.has(card.type) ? item.meaning[locale] : undefined;
+  // A grammar card's whole grammar point, from the details button by the speaker or the I key.
+  const grammar = card.grammar;
+  const [grammarOpen, setGrammarOpen] = useState(false);
 
   useEffect(() => {
     const onKeyDown = (event: globalThis.KeyboardEvent) => {
       const key = event.key.toLowerCase();
 
-      if (key !== 'd' && key !== 'c' && key !== 'g') {
+      if (key !== 'd' && key !== 'c' && key !== 'g' && !(key === 'i' && grammar)) {
         return;
       }
 
@@ -665,13 +717,18 @@ export function FlashcardStage({
         return;
       }
 
+      if (key === 'i') {
+        setGrammarOpen(true);
+        return;
+      }
+
       speakJapanese(speech);
     };
 
     window.addEventListener('keydown', onKeyDown);
 
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [speech, askText, askMeaning, locale]);
+  }, [speech, askText, askMeaning, locale, grammar]);
 
   // The ⋯ button, a right-click and a long press all offer these.
   const menuOptions: StudyMenuOptions = {
@@ -697,7 +754,7 @@ export function FlashcardStage({
         width: '100%',
         maxWidth: FLASHCARD_MAX_WIDTH,
         mx: 'auto',
-        // The card and the sizer share one cell, so the card is as tall as the tallest card.
+        // One cell for the card, so it stretches to the full height like the leaving copy.
         display: 'grid',
         gridTemplateColumns: 'minmax(0, 1fr)',
         // The card's own window: the 3D flip, which bulges toward the viewer, stays
@@ -714,14 +771,6 @@ export function FlashcardStage({
         })
       }}
     >
-      {deck && (
-        <FlashcardSizer
-          deck={deck}
-          locale={locale}
-          front={front}
-          readingOnMeaningFace={readingOnMeaningFace}
-        />
-      )}
       {leaving && (
         <Box
           key={`leaving-${leaving.position}`}
@@ -858,8 +907,30 @@ export function FlashcardStage({
             <AutoAwesomeOutlined fontSize="inherit" />
           </IconButton>
         </Tooltip>
+        {grammar && (
+          <Tooltip title={t('flashcards.grammarDetailsButton')}>
+            <IconButton
+              size="small"
+              aria-label={t('flashcards.grammarDetailsButton')}
+              aria-haspopup="dialog"
+              onClick={(event) => {
+                event.stopPropagation();
+                setGrammarOpen(true);
+              }}
+            >
+              <InfoOutlined fontSize="inherit" />
+            </IconButton>
+          </Tooltip>
+        )}
         <SpeakButton text={speech} />
       </Box>
+      {grammar && (
+        <GrammarDetailsDialog
+          grammar={grammar}
+          open={grammarOpen}
+          onClose={() => setGrammarOpen(false)}
+        />
+      )}
     </SaveableCard>
   );
 }
@@ -884,6 +955,8 @@ export function VocabFlashcards({
   const index = session.deck.slice(0, session.index).filter((item) => present.has(item.id)).length;
   const finished = index >= deck.length;
   const card = deck[index];
+  // The I shortcut opens a grammar card's grammar point: list it only when the deck has some.
+  const hasGrammar = deck.some((item) => item.type === 'grammar');
 
   const handleNext = () => {
     setFlipped(false);
@@ -943,7 +1016,8 @@ export function VocabFlashcards({
             { keys: '→', label: t('flashcards.shortcutNext') },
             { keys: 'D', label: t('flashcards.shortcutSpeak') },
             { keys: 'C', label: t('flashcards.contextChatGpt') },
-            { keys: 'G', label: t('flashcards.contextGoogleTranslate') }
+            { keys: 'G', label: t('flashcards.contextGoogleTranslate') },
+            ...(hasGrammar ? [{ keys: 'I', label: t('flashcards.grammarDetailsButton') }] : [])
           ]}
         />
       </FlashcardAsideSection>
@@ -988,7 +1062,6 @@ export function VocabFlashcards({
           <>
             <FlashcardStage
               card={card}
-              deck={deck}
               position={session.step}
               locale={locale}
               front={front}

@@ -167,6 +167,8 @@ export function ReviewSession({
   const [queue] = useState(() => shuffle(cards));
   const [session, setSession] = useState<SessionState>({ index: 0, history: [], flipped: false });
   const card = queue[session.index];
+  // The I shortcut opens a grammar card's grammar point: list it only when the round has some.
+  const hasGrammar = queue.some((item) => item.type === 'grammar');
   const finished = !card;
 
   const act = (action: ReviewGrade) => {
@@ -380,7 +382,8 @@ export function ReviewSession({
             { keys: 'Z', label: t('flashcards.reviewUndo') },
             { keys: 'D', label: t('flashcards.shortcutSpeak') },
             { keys: 'C', label: t('flashcards.contextChatGpt') },
-            { keys: 'G', label: t('flashcards.contextGoogleTranslate') }
+            { keys: 'G', label: t('flashcards.contextGoogleTranslate') },
+            ...(hasGrammar ? [{ keys: 'I', label: t('flashcards.grammarDetailsButton') }] : [])
           ]}
         />
       </FlashcardAsideSection>
@@ -430,7 +433,6 @@ export function ReviewSession({
 
           <FlashcardStage
             card={card}
-            deck={queue}
             position={session.history.length}
             locale={locale}
             front={front}
