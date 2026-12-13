@@ -402,7 +402,7 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting = {
     {
       prompt: {
         en: 'Thank you, we are finished.',
-        vi: 'Xong rồi ạ, cám ơn chị.'
+        vi: 'Xong rồi ạ, cảm ơn chị.'
       },
       jp: '［どうも］ お疲れさまでした。',
       ruby: [{ base: '疲', reading: 'つか' }]

@@ -395,7 +395,10 @@ export const n5Lesson10SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { en: 'Thank you. / Excuse me.', vi: 'Cám ơn. / Xin lỗi.' },
+      prompt: {
+        en: 'Thank you (for the trouble). / Sorry.',
+        vi: 'Cảm ơn (khi được giúp, thấy đã làm phiền người ta). / Xin lỗi.'
+      },
       jp: 'どうも すみません。'
     },
     {

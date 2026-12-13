@@ -480,7 +480,7 @@ export const n5Lesson12: Lesson = {
           romaji: 'Dōmo arigatō. Gion Matsuri wa dō deshita ka.',
           meaning: {
             en: 'Thank you. How was the Gion Festival?',
-            vi: 'Cám ơn cháu. Lễ hội Gion thế nào?'
+            vi: 'Cảm ơn cháu. Lễ hội Gion thế nào?'
           },
           ruby: [
             { base: '祇', reading: 'ぎ' },
