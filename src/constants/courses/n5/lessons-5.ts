@@ -843,8 +843,8 @@ export const n5Lesson5: Lesson = {
           jp: '京都へ 行きます。',
           romaji: 'Kyōto e ikimasu.',
           meaning: {
-            en: 'I\'m going to Kyoto. (answer to "Where are you going tomorrow?")',
-            vi: 'Tôi đi đến Kyoto. (trả lời câu "Ngày mai bạn đi đâu?")'
+            en: "I'm going to Kyoto.",
+            vi: 'Tôi đi đến Kyoto.'
           },
           ruby: [
             { base: '京', reading: 'きょう' },
@@ -1012,8 +1012,8 @@ export const n5Lesson5: Lesson = {
           jp: '電車で 行きます。',
           romaji: 'Densha de ikimasu.',
           meaning: {
-            en: 'I go by train. (answer to "How do you go to Tokyo?")',
-            vi: 'Tôi đi bằng tàu điện. (trả lời câu "Bạn đi đến Tokyo bằng gì?")'
+            en: 'I go by train.',
+            vi: 'Tôi đi bằng tàu điện.'
           },
           ruby: [
             { base: '電', reading: 'でん' },
@@ -1152,8 +1152,8 @@ export const n5Lesson5: Lesson = {
           jp: '家族と 行きます。',
           romaji: 'Kazoku to ikimasu.',
           meaning: {
-            en: 'I\'m going with my family. (answer to "Who are you going with?")',
-            vi: 'Tôi đi với gia đình. (trả lời câu "Bạn đi với ai?")'
+            en: "I'm going with my family.",
+            vi: 'Tôi đi với gia đình.'
           },
           ruby: [
             { base: '家', reading: 'か' },
@@ -1268,8 +1268,8 @@ export const n5Lesson5: Lesson = {
           jp: '5月3日です。',
           romaji: 'Go-gatsu mikka desu.',
           meaning: {
-            en: 'It\'s May 3. (answer to "When is your birthday?")',
-            vi: 'Ngày 3 tháng 5. (trả lời câu "Sinh nhật bạn là khi nào?")'
+            en: "It's May 3.",
+            vi: 'Ngày 3 tháng 5.'
           },
           ruby: [
             { base: '月', reading: 'がつ' },

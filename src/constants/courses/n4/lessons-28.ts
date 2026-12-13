@@ -680,8 +680,8 @@ export const n4Lesson28: Lesson = {
           jp: 'いいえ。運転する ときは、電話を しません。',
           romaji: 'Iie. Unten suru toki wa, denwa o shimasen.',
           meaning: {
-            en: 'No. When I drive, I don\'t make phone calls. (answer to "Do you talk on the phone while driving?")',
-            vi: 'Không. Khi lái xe thì tôi không gọi điện. (trả lời câu "Bạn có vừa lái xe vừa gọi điện không?")'
+            en: "No. When I drive, I don't make phone calls.",
+            vi: 'Không. Khi lái xe thì tôi không gọi điện.'
           },
           ruby: [
             { base: '運', reading: 'うん' },
@@ -846,8 +846,8 @@ export const n4Lesson28: Lesson = {
           jp: 'たいてい 本を 読んで います。',
           romaji: 'Taitei hon o yonde imasu.',
           meaning: {
-            en: 'I usually read books. (answer to "What do you do on your days off?")',
-            vi: 'Tôi thường đọc sách. (trả lời câu "Ngày nghỉ bạn thường làm gì?")'
+            en: 'I usually read books.',
+            vi: 'Tôi thường đọc sách.'
           },
           ruby: [
             { base: '本', reading: 'ほん' },
@@ -983,8 +983,8 @@ export const n4Lesson28: Lesson = {
           jp: '部屋も 広いし、駅も 近いし、とても いいです。',
           romaji: 'Heya mo hiroi shi, eki mo chikai shi, totemo ii desu.',
           meaning: {
-            en: 'The rooms are spacious, the station is close, it\'s great. (answer to "How is your new apartment?")',
-            vi: 'Phòng rộng, ga lại gần, rất tốt. (trả lời câu "Căn hộ mới thế nào?")'
+            en: "The rooms are spacious, the station is close, it's great.",
+            vi: 'Phòng rộng, ga lại gần, rất tốt.'
           },
           ruby: [
             { base: '部', reading: 'へ' },

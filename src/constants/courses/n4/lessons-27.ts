@@ -569,8 +569,8 @@ export const n4Lesson27: Lesson = {
           jp: 'いいえ、泳げません。',
           romaji: 'Iie, oyogemasen.',
           meaning: {
-            en: 'No, I can\'t swim. (answer to "Can you swim?")',
-            vi: 'Không, tôi không bơi được. (trả lời câu "Bạn có bơi được không?")'
+            en: "No, I can't swim.",
+            vi: 'Không, tôi không bơi được.'
           },
           ruby: [{ base: '泳', reading: 'およ' }]
         },

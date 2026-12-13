@@ -410,8 +410,8 @@ export const n5Lesson20: Lesson = {
           jp: 'うん、暇だよ。',
           romaji: 'Un, hima da yo.',
           meaning: {
-            en: 'Yeah, I\'m free. (answer to "Are you free tomorrow?", casual)',
-            vi: 'Ừ, rảnh. (trả lời câu "Mai rảnh không?", nói thân mật)'
+            en: "Yeah, I'm free. (casual)",
+            vi: 'Ừ, rảnh. (nói thân mật)'
           },
           ruby: [{ base: '暇', reading: 'ひま' }]
         },
@@ -419,8 +419,8 @@ export const n5Lesson20: Lesson = {
           jp: 'うん、行く。',
           romaji: 'Un, iku.',
           meaning: {
-            en: 'Yeah, I\'ll go. (answer to "Are you coming tomorrow?", casual)',
-            vi: 'Ừ, tớ sẽ đi. (trả lời câu "Mai cậu có đến không?", nói thân mật)'
+            en: "Yeah, I'll go. (casual)",
+            vi: 'Ừ, tớ sẽ đi. (nói thân mật)'
           },
           ruby: [{ base: '行', reading: 'い' }]
         },
@@ -428,8 +428,8 @@ export const n5Lesson20: Lesson = {
           jp: 'ううん、あまり おもしろくない。',
           romaji: 'Uun, amari omoshirokunai.',
           meaning: {
-            en: 'No, not very. (answer to "Is that book interesting?", casual)',
-            vi: 'Không, không hay lắm. (trả lời câu "Cuốn sách đó hay không?", nói thân mật)'
+            en: 'No, not very. (casual)',
+            vi: 'Không, không hay lắm. (nói thân mật)'
           }
         }
       ],

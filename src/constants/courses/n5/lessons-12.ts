@@ -923,8 +923,8 @@ export const n5Lesson12: Lesson = {
           jp: '紅茶の ほうが 好きです。',
           romaji: 'Kōcha no hō ga suki desu.',
           meaning: {
-            en: 'I like tea better. (answer to "Which do you like better, coffee or tea?")',
-            vi: 'Tôi thích trà hơn. (trả lời câu "Bạn thích cà phê hay trà hơn?")'
+            en: 'I like tea better.',
+            vi: 'Tôi thích trà hơn.'
           },
           ruby: [
             { base: '紅', reading: 'こう' },
@@ -1017,8 +1017,8 @@ export const n5Lesson12: Lesson = {
           jp: '父が いちばん 背が 高いです。',
           romaji: 'Chichi ga ichiban se ga takai desu.',
           meaning: {
-            en: 'My father is the tallest. (answer to "Who is the tallest in your family?")',
-            vi: 'Bố tôi cao nhất. (trả lời câu "Trong gia đình bạn, ai cao nhất?")'
+            en: 'My father is the tallest.',
+            vi: 'Bố tôi cao nhất.'
           },
           ruby: [
             { base: '父', reading: 'ちち' },
@@ -1030,8 +1030,8 @@ export const n5Lesson12: Lesson = {
           jp: '2月が いちばん 寒いです。',
           romaji: 'Ni-gatsu ga ichiban samui desu.',
           meaning: {
-            en: 'February is the coldest. (answer to "When is the coldest time of the year?")',
-            vi: 'Tháng 2 lạnh nhất. (trả lời câu "Trong một năm, lúc nào lạnh nhất?")'
+            en: 'February is the coldest.',
+            vi: 'Tháng 2 lạnh nhất.'
           },
           ruby: [
             { base: '月', reading: 'がつ' },
