@@ -3,7 +3,6 @@
 import CloseOutlined from '@mui/icons-material/CloseOutlined';
 import { Box, Dialog, DialogContent, DialogTitle, IconButton, Typography } from '@mui/material';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import { subtleSurfaceSx } from '@/theme/surfaces.ts';
 
 type StatColor = 'text.primary' | 'primary.main' | 'success.main' | 'error.main';
 
@@ -60,21 +59,22 @@ type ReviewStatTitleProps = {
 
 /** The bold title of one group of stat rows. */
 function ReviewStatTitle({ children }: ReviewStatTitleProps) {
-  return <Typography sx={{ fontWeight: 600, textAlign: 'left', py: 0.5 }}>{children}</Typography>;
+  return (
+    <Typography component="h3" sx={{ fontWeight: 600, textAlign: 'left', py: 0.5 }}>
+      {children}
+    </Typography>
+  );
 }
 
-type ReviewStatCardProps = {
+type ReviewStatGroupProps = {
   title: string;
   children: React.ReactNode;
 };
 
-/**
- * One group of stat rows in its own full-width card under a bold title. A grey tonal card, not a white
- * elevated one: the dialog is already the white surface.
- */
-export function ReviewStatCard({ title, children }: ReviewStatCardProps) {
+/** One group of stat rows under its title: no card, the dialog is the surface. */
+export function ReviewStatGroup({ title, children }: ReviewStatGroupProps) {
   return (
-    <Box component="section" sx={[subtleSurfaceSx, { px: 2, py: 1.5 }]}>
+    <Box component="section">
       <ReviewStatTitle>{title}</ReviewStatTitle>
       {children}
     </Box>
@@ -105,7 +105,7 @@ const TODAY_PARTS = ['success.main', 'error.main'] as const;
 const NOT_REVIEWED_DOT = 'grey.400';
 
 /**
- * The numbers of one review page, one full-width card per group, stacked: the whole list (the total with its three
+ * The numbers of one review page, one titled group after another (no cards, a line between): the whole list (the total with its three
  * parts: remembered, missed, not reviewed yet), today (due, reviewed with its two parts, left)
  * and, when a later day has cards, the next review.
  */
@@ -122,9 +122,17 @@ export function ReviewTodayStats({
   const remembered = reviewed - missed;
 
   return (
-    <Box sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
+    <Box
+      sx={{
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 2,
+        // A thin line between groups (not under each title).
+        '& > section + section': { borderTop: 1, borderColor: 'divider', pt: 2 }
+      }}
+    >
       {/* The whole list of this page, split by where each card stands. */}
-      <ReviewStatCard title={t('flashcards.reviewStatListTitle')}>
+      <ReviewStatGroup title={t('flashcards.reviewStatListTitle')}>
         <ReviewStatRow value={total} label={t('flashcards.reviewStatTotal')} />
         <ReviewStatRow
           sub
@@ -146,9 +154,9 @@ export function ReviewTodayStats({
           value={breakdown.notReviewed}
           label={t('flashcards.reviewStatNotReviewed')}
         />
-      </ReviewStatCard>
+      </ReviewStatGroup>
       {/* Today: due, reviewed (remembered / missed), left. Left column from md. */}
-      <ReviewStatCard title={t('flashcards.reviewStatTodayTitle')}>
+      <ReviewStatGroup title={t('flashcards.reviewStatTodayTitle')}>
         <ReviewStatRow
           value={today}
           label={t('flashcards.reviewStatDueToday')}
@@ -174,10 +182,10 @@ export function ReviewTodayStats({
           label={t('flashcards.reviewStatLeft')}
           color={left > 0 ? 'primary.main' : 'text.primary'}
         />
-      </ReviewStatCard>
+      </ReviewStatGroup>
       {/* What comes next: the day, then how many cards. */}
       {next && (
-        <ReviewStatCard title={t('flashcards.reviewNextTitle')}>
+        <ReviewStatGroup title={t('flashcards.reviewNextTitle')}>
           <ReviewStatRow
             value={
               next.days === 1
@@ -195,7 +203,7 @@ export function ReviewTodayStats({
             label={t('flashcards.reviewNextDay')}
           />
           <ReviewStatRow value={next.count} label={t('flashcards.reviewNextCount')} />
-        </ReviewStatCard>
+        </ReviewStatGroup>
       )}
     </Box>
   );
