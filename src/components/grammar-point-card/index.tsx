@@ -21,8 +21,10 @@ type ExampleSegment =
   | { kind: 'single'; example: GrammarExample }
   | { kind: 'dialogue'; examples: GrammarExample[] };
 
+/** Standalone sentences first, then the dialogues, each kept in data order. */
 function groupExamples(examples: GrammarExample[]): ExampleSegment[] {
-  const segments: ExampleSegment[] = [];
+  const singles: ExampleSegment[] = [];
+  const dialogues: ExampleSegment[] = [];
   let index = 0;
 
   while (index < examples.length) {
@@ -30,7 +32,7 @@ function groupExamples(examples: GrammarExample[]): ExampleSegment[] {
     const groupId = example.dialogueGroup;
 
     if (!groupId) {
-      segments.push({ kind: 'single', example });
+      singles.push({ kind: 'single', example });
       index += 1;
       continue;
     }
@@ -42,10 +44,10 @@ function groupExamples(examples: GrammarExample[]): ExampleSegment[] {
       index += 1;
     }
 
-    segments.push({ kind: 'dialogue', examples: batch });
+    dialogues.push({ kind: 'dialogue', examples: batch });
   }
 
-  return segments;
+  return [...singles, ...dialogues];
 }
 
 type DialogueExampleGroupProps = {

@@ -72,13 +72,18 @@ html {
   scroll-behavior: auto;
 }
 
-html,
-body,
-.thin-scrollbar,
-/* stylelint-disable-next-line selector-class-pattern -- MUI generated class names */
-.MuiMenu-paper {
-  scrollbar-width: thin;
-  scrollbar-color: var(--border) transparent;
+/* Chrome 121+ ignores the ::-webkit-scrollbar rules below once scrollbar-width or
+   scrollbar-color is set, and draws Windows' thin scrollbar with arrow buttons at
+   both ends. Keep the standard properties for browsers without ::-webkit-scrollbar. */
+@supports not selector(::-webkit-scrollbar) {
+  html,
+  body,
+  .thin-scrollbar,
+  /* stylelint-disable-next-line selector-class-pattern -- MUI generated class names */
+  .MuiMenu-paper {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
 }
 
 html::-webkit-scrollbar,
