@@ -447,6 +447,7 @@ const VI_PATTERN_TERMS: [string, string][] = [
   ['(habit)', '(thói quen)'],
   ['(event)', '(sự việc)'],
   ['(state)', '(trạng thái)'],
+  ['(situation)', '(tình huống)'],
   ['(place)', '(nơi chốn)'],
   ['(time)', '(thời gian)'],
   ['V-ます-stem', 'V-gốc_ます'],

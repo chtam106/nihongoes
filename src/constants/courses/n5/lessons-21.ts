@@ -447,6 +447,14 @@ export const n5Lesson21: Lesson = {
       meaning: { en: 'Long time no see.', vi: 'Lâu rồi không gặp nhỉ.' }
     },
     {
+      kana: 'ひさしぶりですね。',
+      partOfSpeech: 'expression',
+      kanji: '久しぶりですね。',
+      romaji: 'Hisashiburi desu ne.',
+      meaning: { en: "It's been a long time.", vi: 'Lâu lắm mới gặp nhỉ.' },
+      ruby: [{ base: '久', reading: 'ひさ' }]
+    },
+    {
       kana: '～でも のみませんか。',
       partOfSpeech: 'expression',
       kanji: '～でも 飲みませんか。',
@@ -461,6 +469,14 @@ export const n5Lesson21: Lesson = {
       romaji: 'Minai to.',
       meaning: { en: 'I have to watch it.', vi: 'Phải xem thôi.' },
       ruby: [{ base: '見', reading: 'み' }]
+    },
+    {
+      kana: 'もう かえらないと……。',
+      partOfSpeech: 'expression',
+      kanji: 'もう 帰らないと……。',
+      romaji: 'Mō kaeranai to...',
+      meaning: { en: 'I have to go home now...', vi: 'Tôi phải về rồi...' },
+      ruby: [{ base: '帰', reading: 'かえ' }]
     },
     {
       kana: 'もちろん',
@@ -560,18 +576,50 @@ export const n5Lesson21: Lesson = {
             { base: '降', reading: 'ふ' },
             { base: '思', reading: 'おも' }
           ]
+        },
+        {
+          jp: 'この 町に ついて どう 思いますか。',
+          romaji: 'Kono machi ni tsuite dō omoimasu ka.',
+          meaning: {
+            en: 'What do you think about this town?',
+            vi: 'Bạn nghĩ thế nào về thị trấn này?'
+          },
+          ruby: [
+            { base: '町', reading: 'まち' },
+            { base: '思', reading: 'おも' }
+          ]
+        },
+        {
+          jp: 'にぎやかで、楽しいと 思います。',
+          romaji: 'Nigiyaka de, tanoshii to omoimasu.',
+          meaning: {
+            en: 'I think it is lively and fun. (answer to "What do you think about this town?")',
+            vi: 'Tôi thấy ở đây nhộn nhịp và vui. (trả lời câu "Bạn nghĩ thế nào về thị trấn này?")'
+          },
+          ruby: [
+            { base: '楽', reading: 'たの' },
+            { base: '思', reading: 'おも' }
+          ]
+        },
+        {
+          jp: 'わたしも そう 思います。',
+          romaji: 'Watashi mo sō omoimasu.',
+          meaning: { en: 'I think so too.', vi: 'Tôi cũng nghĩ vậy.' },
+          ruby: [{ base: '思', reading: 'おも' }]
         }
       ],
       patternRuby: [{ base: '思', reading: 'おも' }],
       highlights: ['と', '思います'],
       title: { en: 'Expressing opinions (〜と思います)', vi: 'Nói ý kiến (〜と思います)' },
       explanation: {
-        en: "Plain form + と思います states your opinion or judgment. For others' opinions, use と言います.",
-        vi: 'Thể thường + と思います nói ý kiến hoặc đoán. Với ý kiến người khác dùng と言います.'
+        en: 'Plain form + と思います says what you guess or what you think. When the guess is negative, make the part before と negative (来ないと 思います), not 思います.',
+        vi: 'Thể thường + と思います nói điều mình đoán hoặc ý kiến của mình. Khi điều đoán là phủ định thì chia phủ định ở vế trước と (来ないと 思います), không phủ định 思います.'
       },
       explanationRuby: [
         { base: '思', reading: 'おも' },
-        { base: '言', reading: 'い' }
+        { base: '来', reading: 'こ' },
+        { base: '思', reading: 'おも' },
+        { base: '思', reading: 'おも' }
       ],
       examples: [
         {
@@ -591,8 +639,77 @@ export const n5Lesson21: Lesson = {
           romaji: 'Kono dezain wa sugoi to omoimasu.',
           meaning: { en: 'I think this design is amazing.', vi: 'Tôi nghĩ thiết kế này tuyệt.' },
           ruby: [{ base: '思', reading: 'おも' }]
+        },
+        {
+          jp: '山田さんは パーティーに 来ないと 思います。',
+          romaji: 'Yamada-san wa pātī ni konai to omoimasu.',
+          meaning: {
+            en: "I think Mr. Yamada won't come to the party.",
+            vi: 'Tôi nghĩ anh Yamada sẽ không đến bữa tiệc.'
+          },
+          ruby: [
+            { base: '山', reading: 'やま' },
+            { base: '田', reading: 'だ' },
+            { base: '来', reading: 'こ' },
+            { base: '思', reading: 'おも' }
+          ]
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          en: 'To ask what someone thinks about something, use N に ついて どう 思いますか, with no と after どう. To agree, say わたしも そう 思います.',
+          vi: 'Hỏi ý kiến về điều gì thì dùng N に ついて どう 思いますか, sau どう không có と. Đồng ý với ý kiến đó thì nói わたしも そう 思います.'
+        },
+        explanationRuby: [
+          { base: '思', reading: 'おも' },
+          { base: '思', reading: 'おも' }
+        ],
+        examples: [
+          {
+            jp: 'この 町に ついて どう 思いますか。',
+            romaji: 'Kono machi ni tsuite dō omoimasu ka.',
+            meaning: {
+              en: 'What do you think about this town?',
+              vi: 'Bạn nghĩ thế nào về thị trấn này?'
+            },
+            ruby: [
+              { base: '町', reading: 'まち' },
+              { base: '思', reading: 'おも' }
+            ],
+            dialogueGroup: 'qa-21-1-1'
+          },
+          {
+            jp: '……にぎやかで、楽しいと 思います。',
+            romaji: '...Nigiyaka de, tanoshii to omoimasu.',
+            meaning: {
+              en: "...I think it's lively and fun.",
+              vi: '...Tôi thấy ở đây nhộn nhịp và vui.'
+            },
+            ruby: [
+              { base: '楽', reading: 'たの' },
+              { base: '思', reading: 'おも' }
+            ],
+            dialogueGroup: 'qa-21-1-1'
+          },
+          {
+            jp: 'この 映画、おもしろいですね。',
+            romaji: 'Kono eiga, omoshiroi desu ne.',
+            meaning: { en: "This movie is interesting, isn't it?", vi: 'Bộ phim này hay nhỉ.' },
+            ruby: [
+              { base: '映', reading: 'えい' },
+              { base: '画', reading: 'が' }
+            ],
+            dialogueGroup: 'qa-21-1-2'
+          },
+          {
+            jp: '……わたしも そう 思います。',
+            romaji: '...Watashi mo sō omoimasu.',
+            meaning: { en: '...I think so too.', vi: '...Tôi cũng nghĩ vậy.' },
+            ruby: [{ base: '思', reading: 'おも' }],
+            dialogueGroup: 'qa-21-1-2'
+          }
+        ]
+      }
     },
     {
       pattern: '「引用」／Plain form ＋ と言います',
@@ -623,14 +740,30 @@ export const n5Lesson21: Lesson = {
             { base: '前', reading: 'まえ' },
             { base: '言', reading: 'い' }
           ]
+        },
+        {
+          jp: '先生に 宿題を 忘れたと 言いました。',
+          romaji: 'Sensei ni shukudai o wasureta to iimashita.',
+          meaning: {
+            en: 'I told the teacher I forgot my homework.',
+            vi: 'Tôi đã nói với thầy là tôi quên bài tập.'
+          },
+          ruby: [
+            { base: '先', reading: 'せん' },
+            { base: '生', reading: 'せい' },
+            { base: '宿', reading: 'しゅく' },
+            { base: '題', reading: 'だい' },
+            { base: '忘', reading: 'わす' },
+            { base: '言', reading: 'い' }
+          ]
         }
       ],
       patternRuby: [{ base: '言', reading: 'い' }],
       highlights: ['と', '言います'],
       title: { en: 'Reporting speech (〜と言います)', vi: 'Trích dẫn lời nói (〜と言います)' },
       explanation: {
-        en: 'Quote directly with 「...」と言います, or use plain form + と言います for indirect speech.',
-        vi: 'Trích dẫn trực tiếp: 「...」と言います. Gián tiếp: thể thường + と言います.'
+        en: "Quote someone's exact words with 「...」と言います. To report the gist, use plain form + と言います. The tense of the quoted part does not follow the tense of the sentence. Mark the person spoken to with に.",
+        vi: 'Trích dẫn nguyên văn lời nói thì dùng 「...」と言います. Thuật lại ý chính thì dùng thể thường + と言います. Thì của phần trích dẫn không đổi theo thì của cả câu. Người được nói với thì đánh dấu bằng に.'
       },
       explanationRuby: [
         { base: '言', reading: 'い' },
@@ -667,6 +800,21 @@ export const n5Lesson21: Lesson = {
             { base: '行', reading: 'い' },
             { base: '言', reading: 'い' }
           ]
+        },
+        {
+          jp: '母に 日本で 働きたいと 言いました。',
+          romaji: 'Haha ni Nihon de hatarakitai to iimashita.',
+          meaning: {
+            en: 'I told my mother I want to work in Japan.',
+            vi: 'Tôi đã nói với mẹ là tôi muốn làm việc ở Nhật.'
+          },
+          ruby: [
+            { base: '母', reading: 'はは' },
+            { base: '日', reading: 'に' },
+            { base: '本', reading: 'ほん' },
+            { base: '働', reading: 'はたら' },
+            { base: '言', reading: 'い' }
+          ]
         }
       ]
     },
@@ -681,6 +829,15 @@ export const n5Lesson21: Lesson = {
             vi: 'Bạn sẽ đi dự tiệc đúng không? (hỏi để xác nhận, lên giọng cuối câu)'
           },
           ruby: [{ base: '行', reading: 'い' }]
+        },
+        {
+          jp: 'きのうは 暑かったでしょう？',
+          romaji: 'Kinō wa atsukatta deshō?',
+          meaning: {
+            en: "It was hot yesterday, wasn't it? (checking, with rising intonation)",
+            vi: 'Hôm qua trời nóng lắm đúng không? (hỏi để xác nhận, lên giọng cuối câu)'
+          },
+          ruby: [{ base: '暑', reading: 'あつ' }]
         }
       ],
       highlights: ['でしょう'],
@@ -730,6 +887,23 @@ export const n5Lesson21: Lesson = {
             meaning: { en: 'Yes, I am.', vi: 'Ừ, tôi đi chứ.' },
             ruby: [{ base: '行', reading: 'い' }],
             dialogueGroup: 'qa-21-3-1'
+          },
+          {
+            jp: 'きのうは 暑かったでしょう？',
+            romaji: 'Kinō wa atsukatta deshō?',
+            meaning: {
+              en: "It was hot yesterday, wasn't it?",
+              vi: 'Hôm qua trời nóng lắm đúng không?'
+            },
+            ruby: [{ base: '暑', reading: 'あつ' }],
+            dialogueGroup: 'qa-21-3-2'
+          },
+          {
+            jp: '……いいえ、そんなに 暑くなかったです。',
+            romaji: '...Iie, sonna ni atsuku nakatta desu.',
+            meaning: { en: "...No, it wasn't that hot.", vi: '...Không, cũng không nóng lắm.' },
+            ruby: [{ base: '暑', reading: 'あつ' }],
+            dialogueGroup: 'qa-21-3-2'
           }
         ]
       }
@@ -770,6 +944,178 @@ export const n5Lesson21: Lesson = {
             { base: '明', reading: 'あ' },
             { base: '日', reading: 'した' },
             { base: '雪', reading: 'ゆき' }
+          ]
+        }
+      ]
+    },
+    {
+      pattern: 'N で (situation)',
+      flashcardSentences: [
+        {
+          jp: '会議で 何も 言いませんでした。',
+          romaji: 'Kaigi de nani mo iimasen deshita.',
+          meaning: {
+            en: "I didn't say anything in the meeting.",
+            vi: 'Trong cuộc họp, tôi không nói gì cả.'
+          },
+          ruby: [
+            { base: '会', reading: 'かい' },
+            { base: '議', reading: 'ぎ' },
+            { base: '何', reading: 'なに' },
+            { base: '言', reading: 'い' }
+          ]
+        }
+      ],
+      highlights: ['で'],
+      title: { en: 'The occasion (N で)', vi: 'Tình huống (N で)' },
+      explanation: {
+        en: 'N で tells on what occasion something happens: in a meeting, in a speech, at a match.',
+        vi: 'N で cho biết việc gì đó xảy ra trong tình huống hay dịp nào: trong cuộc họp, trong bài phát biểu, trong trận đấu.'
+      },
+      examples: [
+        {
+          jp: 'スピーチで 夢の 話を しました。',
+          romaji: 'Supīchi de yume no hanashi o shimashita.',
+          meaning: {
+            en: 'In my speech, I talked about my dream.',
+            vi: 'Trong bài phát biểu, tôi đã nói về ước mơ của mình.'
+          },
+          ruby: [
+            { base: '夢', reading: 'ゆめ' },
+            { base: '話', reading: 'はなし' }
+          ]
+        },
+        {
+          jp: 'きのうの 試合で 負けました。',
+          romaji: 'Kinō no shiai de makemashita.',
+          meaning: {
+            en: "We lost in yesterday's match.",
+            vi: 'Chúng tôi đã thua trong trận đấu hôm qua.'
+          },
+          ruby: [
+            { base: '試', reading: 'し' },
+            { base: '合', reading: 'あい' },
+            { base: '負', reading: 'ま' }
+          ]
+        }
+      ]
+    },
+    {
+      pattern: 'N でも V',
+      flashcardSentences: [
+        {
+          jp: 'お茶でも 飲みませんか。',
+          romaji: 'Ocha demo nomimasen ka.',
+          meaning: { en: 'How about some tea or something?', vi: 'Mình uống trà hay gì đó nhé?' },
+          ruby: [
+            { base: '茶', reading: 'ちゃ' },
+            { base: '飲', reading: 'の' }
+          ]
+        },
+        {
+          jp: '週末は 映画でも 見たいです。',
+          romaji: 'Shūmatsu wa eiga demo mitai desu.',
+          meaning: {
+            en: 'At the weekend I would like to see a movie or something.',
+            vi: 'Cuối tuần tôi muốn đi xem phim hay gì đó.'
+          },
+          ruby: [
+            { base: '週', reading: 'しゅう' },
+            { base: '末', reading: 'まつ' },
+            { base: '映', reading: 'えい' },
+            { base: '画', reading: 'が' },
+            { base: '見', reading: 'み' }
+          ]
+        },
+        {
+          jp: 'ええ、いいですね。',
+          romaji: 'Ee, ii desu ne.',
+          meaning: {
+            en: 'Yes, that sounds good. (answer to "How about some tea or something?")',
+            vi: 'Vâng, hay đấy. (trả lời câu "Mình uống trà hay gì đó nhé?")'
+          }
+        }
+      ],
+      highlights: ['でも'],
+      title: { en: 'Suggesting one example (N でも)', vi: 'Gợi ý một ví dụ (N でも)' },
+      explanation: {
+        en: 'When you invite, suggest or say what you would like, N でも gives N as one example without insisting on it, like "N or something".',
+        vi: 'Khi mời, đề nghị hay nói điều mình muốn, N でも đưa N ra làm một ví dụ, không nhất thiết phải là N, giống "N hay gì đó".'
+      },
+      examples: [
+        {
+          jp: '週末は 映画でも 見たいです。',
+          romaji: 'Shūmatsu wa eiga demo mitai desu.',
+          meaning: {
+            en: 'At the weekend I would like to see a movie or something.',
+            vi: 'Cuối tuần tôi muốn đi xem phim hay gì đó.'
+          },
+          ruby: [
+            { base: '週', reading: 'しゅう' },
+            { base: '末', reading: 'まつ' },
+            { base: '映', reading: 'えい' },
+            { base: '画', reading: 'が' },
+            { base: '見', reading: 'み' }
+          ]
+        }
+      ],
+      answers: {
+        examples: [
+          {
+            jp: 'お茶でも 飲みませんか。',
+            romaji: 'Ocha demo nomimasen ka.',
+            meaning: { en: 'How about some tea or something?', vi: 'Mình uống trà hay gì đó nhé?' },
+            ruby: [
+              { base: '茶', reading: 'ちゃ' },
+              { base: '飲', reading: 'の' }
+            ],
+            dialogueGroup: 'qa-21-6-1'
+          },
+          {
+            jp: 'ええ、いいですね。',
+            romaji: 'Ee, ii desu ne.',
+            meaning: { en: 'Yes, that sounds good.', vi: 'Vâng, hay đấy.' },
+            dialogueGroup: 'qa-21-6-1'
+          }
+        ]
+      }
+    },
+    {
+      pattern: 'V-ないと',
+      flashcardSentences: [
+        {
+          jp: 'もう 寝ないと。',
+          romaji: 'Mō nenai to.',
+          meaning: {
+            en: 'I have to go to bed now. (casual)',
+            vi: 'Phải đi ngủ thôi. (nói thân mật)'
+          },
+          ruby: [{ base: '寝', reading: 'ね' }]
+        }
+      ],
+      highlights: ['ないと'],
+      title: { en: 'Must (V-ないと)', vi: 'Phải làm (V-ないと)' },
+      explanation: {
+        en: 'V-ないと is V-ないと いけません with いけません left off. It means about the same as V-なければ なりません (Lesson 17) and is common in speech, for example to say you have to leave.',
+        vi: 'V-ないと là cách nói tắt của V-ないと いけません, bỏ phần いけません. Nghĩa gần giống V-なければ なりません (bài 17), hay dùng khi nói chuyện, chẳng hạn để báo mình phải đi.'
+      },
+      examples: [
+        {
+          jp: 'あしたは 早く 起きないと……。',
+          romaji: 'Ashita wa hayaku okinai to...',
+          meaning: { en: 'I have to get up early tomorrow...', vi: 'Mai tôi phải dậy sớm...' },
+          ruby: [
+            { base: '早', reading: 'はや' },
+            { base: '起', reading: 'お' }
+          ]
+        },
+        {
+          jp: '宿題を しないと……。',
+          romaji: 'Shukudai o shinai to...',
+          meaning: { en: 'I have to do my homework...', vi: 'Tôi phải làm bài tập...' },
+          ruby: [
+            { base: '宿', reading: 'しゅく' },
+            { base: '題', reading: 'だい' }
           ]
         }
       ]
@@ -915,6 +1261,306 @@ export const n5Lesson21: Lesson = {
           partOfSpeech: 'noun',
           romaji: 'Kyaputen Kukku',
           meaning: { en: 'Captain Cook (1728-79)', vi: 'Captain Cook (1728-79)' }
+        },
+        {
+          kana: 'アインシュタイン',
+          partOfSpeech: 'noun',
+          romaji: 'Ainshutain',
+          meaning: {
+            en: 'Albert Einstein (1879-1955), physicist',
+            vi: 'Albert Einstein (1879-1955), nhà vật lý'
+          }
+        },
+        {
+          kana: 'ガガーリン',
+          partOfSpeech: 'noun',
+          romaji: 'Gagārin',
+          meaning: {
+            en: 'Yuri Gagarin (1934-1968), the first person in space',
+            vi: 'Yuri Gagarin (1934-1968), người đầu tiên bay vào vũ trụ'
+          }
+        },
+        {
+          kana: 'ガリレオ',
+          partOfSpeech: 'noun',
+          romaji: 'Garireo',
+          meaning: {
+            en: 'Galileo Galilei (1564-1642), astronomer',
+            vi: 'Galileo Galilei (1564-1642), nhà thiên văn học'
+          }
+        },
+        {
+          kana: 'キングぼくし',
+          partOfSpeech: 'noun',
+          kanji: 'キング牧師',
+          romaji: 'Kingu bokushi',
+          meaning: {
+            en: 'Martin Luther King, Jr. (1929-1968), pastor',
+            vi: 'mục sư Martin Luther King, Jr. (1929-1968)'
+          },
+          ruby: [
+            { base: '牧', reading: 'ぼく' },
+            { base: '師', reading: 'し' }
+          ]
+        },
+        {
+          kana: 'フランクリン',
+          partOfSpeech: 'noun',
+          romaji: 'Furankurin',
+          meaning: { en: 'Benjamin Franklin (1706-1790)', vi: 'Benjamin Franklin (1706-1790)' }
+        },
+        {
+          kana: 'かぐやひめ',
+          partOfSpeech: 'noun',
+          kanji: 'かぐや姫',
+          romaji: 'Kaguya-hime',
+          meaning: {
+            en: 'Princess Kaguya (heroine of a Japanese folk tale)',
+            vi: 'công chúa Kaguya (nhân vật trong truyện cổ tích Nhật Bản)'
+          },
+          ruby: [{ base: '姫', reading: 'ひめ' }]
+        },
+        {
+          kana: 'てんじんまつり',
+          partOfSpeech: 'noun',
+          kanji: '天神祭',
+          romaji: 'Tenjin Matsuri',
+          meaning: { en: 'Tenjin Festival (in Osaka)', vi: 'lễ hội Tenjin (ở Osaka)' },
+          ruby: [
+            { base: '天', reading: 'てん' },
+            { base: '神', reading: 'じん' },
+            { base: '祭', reading: 'まつり' }
+          ]
+        },
+        {
+          kana: 'よしのやま',
+          partOfSpeech: 'noun',
+          kanji: '吉野山',
+          romaji: 'Yoshino-yama',
+          meaning: { en: 'Mount Yoshino (in Nara Prefecture)', vi: 'núi Yoshino (ở tỉnh Nara)' },
+          ruby: [
+            { base: '吉', reading: 'よし' },
+            { base: '野', reading: 'の' },
+            { base: '山', reading: 'やま' }
+          ]
+        },
+        {
+          kana: 'ヨーネン',
+          partOfSpeech: 'noun',
+          romaji: 'Yōnen',
+          meaning: { en: 'Yonen (a made-up company)', vi: 'Yonen (tên một công ty giả định)' }
+        }
+      ]
+    },
+    {
+      kind: 'vocab',
+      title: { en: 'Job titles', vi: 'Chức danh' },
+      intro: {
+        en: 'Titles in government, schools and companies. Many end in ちょう, "head of".',
+        vi: 'Chức danh trong cơ quan nhà nước, trường học và công ty. Nhiều chức danh kết thúc bằng ちょう, nghĩa là "người đứng đầu".'
+      },
+      includeInQuiz: false,
+      items: [
+        {
+          kana: 'ちじ',
+          partOfSpeech: 'noun',
+          kanji: '知事',
+          romaji: 'chiji',
+          meaning: { en: 'prefectural governor', vi: 'tỉnh trưởng, thống đốc tỉnh' },
+          ruby: [
+            { base: '知', reading: 'ち' },
+            { base: '事', reading: 'じ' }
+          ]
+        },
+        {
+          kana: 'しちょう',
+          partOfSpeech: 'noun',
+          kanji: '市長',
+          romaji: 'shichō',
+          meaning: { en: 'mayor (of a city)', vi: 'thị trưởng' },
+          ruby: [
+            { base: '市', reading: 'し' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'ちょうちょう',
+          partOfSpeech: 'noun',
+          kanji: '町長',
+          romaji: 'chōchō',
+          meaning: { en: 'mayor (of a town)', vi: 'trưởng thị trấn' },
+          ruby: [
+            { base: '町', reading: 'ちょう' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'そんちょう',
+          partOfSpeech: 'noun',
+          kanji: '村長',
+          romaji: 'sonchō',
+          meaning: { en: 'village head', vi: 'trưởng thôn' },
+          ruby: [
+            { base: '村', reading: 'そん' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'がくちょう',
+          partOfSpeech: 'noun',
+          kanji: '学長',
+          romaji: 'gakuchō',
+          meaning: { en: 'university president', vi: 'hiệu trưởng (đại học)' },
+          ruby: [
+            { base: '学', reading: 'がく' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'こうちょう',
+          partOfSpeech: 'noun',
+          kanji: '校長',
+          romaji: 'kōchō',
+          meaning: { en: 'school principal', vi: 'hiệu trưởng (trường phổ thông)' },
+          ruby: [
+            { base: '校', reading: 'こう' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'えんちょう',
+          partOfSpeech: 'noun',
+          kanji: '園長',
+          romaji: 'enchō',
+          meaning: { en: 'kindergarten head', vi: 'hiệu trưởng (trường mẫu giáo)' },
+          ruby: [
+            { base: '園', reading: 'えん' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'かいちょう',
+          partOfSpeech: 'noun',
+          kanji: '会長',
+          romaji: 'kaichō',
+          meaning: { en: 'chairman (of a company)', vi: 'chủ tịch (công ty)' },
+          ruby: [
+            { base: '会', reading: 'かい' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'しゃちょう',
+          partOfSpeech: 'noun',
+          kanji: '社長',
+          romaji: 'shachō',
+          meaning: { en: 'company president', vi: 'giám đốc điều hành, giám đốc công ty' },
+          ruby: [
+            { base: '社', reading: 'しゃ' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'じゅうやく',
+          partOfSpeech: 'noun',
+          kanji: '重役',
+          romaji: 'jūyaku',
+          meaning: { en: 'board member, executive', vi: 'thành viên ban giám đốc' },
+          ruby: [
+            { base: '重', reading: 'じゅう' },
+            { base: '役', reading: 'やく' }
+          ]
+        },
+        {
+          kana: 'ぶちょう',
+          partOfSpeech: 'noun',
+          kanji: '部長',
+          romaji: 'buchō',
+          meaning: { en: 'department head', vi: 'trưởng phòng' },
+          ruby: [
+            { base: '部', reading: 'ぶ' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'かちょう',
+          partOfSpeech: 'noun',
+          kanji: '課長',
+          romaji: 'kachō',
+          meaning: { en: 'section head', vi: 'trưởng nhóm, tổ trưởng' },
+          ruby: [
+            { base: '課', reading: 'か' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'とうどり',
+          partOfSpeech: 'noun',
+          kanji: '頭取',
+          romaji: 'tōdori',
+          meaning: { en: 'bank president', vi: 'giám đốc ngân hàng' },
+          ruby: [
+            { base: '頭', reading: 'とう' },
+            { base: '取', reading: 'どり' }
+          ]
+        },
+        {
+          kana: 'してんちょう',
+          partOfSpeech: 'noun',
+          kanji: '支店長',
+          romaji: 'shitenchō',
+          meaning: { en: 'branch manager', vi: 'giám đốc chi nhánh' },
+          ruby: [
+            { base: '支', reading: 'し' },
+            { base: '店', reading: 'てん' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'いんちょう',
+          partOfSpeech: 'noun',
+          kanji: '院長',
+          romaji: 'inchō',
+          meaning: { en: 'hospital director', vi: 'giám đốc bệnh viện' },
+          ruby: [
+            { base: '院', reading: 'いん' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'かんごしちょう',
+          partOfSpeech: 'noun',
+          kanji: '看護師長',
+          romaji: 'kangoshichō',
+          meaning: { en: 'head nurse', vi: 'y tá trưởng' },
+          ruby: [
+            { base: '看', reading: 'かん' },
+            { base: '護', reading: 'ご' },
+            { base: '師', reading: 'し' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'えきちょう',
+          partOfSpeech: 'noun',
+          kanji: '駅長',
+          romaji: 'ekichō',
+          meaning: { en: 'stationmaster', vi: 'trưởng ga' },
+          ruby: [
+            { base: '駅', reading: 'えき' },
+            { base: '長', reading: 'ちょう' }
+          ]
+        },
+        {
+          kana: 'しょちょう',
+          partOfSpeech: 'noun',
+          kanji: '署長',
+          romaji: 'shochō',
+          meaning: { en: 'police chief (of a station)', vi: 'trưởng đồn cảnh sát' },
+          ruby: [
+            { base: '署', reading: 'しょ' },
+            { base: '長', reading: 'ちょう' }
+          ]
         }
       ]
     }
