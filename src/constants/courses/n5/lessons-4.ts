@@ -646,7 +646,7 @@ export const n5Lesson4: Lesson = {
       title: { en: 'Telling the time', vi: 'Nói giờ' },
       explanation: {
         en: 'Add 時 (hours) and 分 (minutes) after numbers. 分 is ~fun after 2, 5, 7, 9 and ~pun after 1, 3, 4, 6, 8, 10 (e.g. 10分 = juppun). Ask the time with 今 何時ですか; ask minutes with 何分.',
-        vi: 'Thêm 時 (giờ) và 分 (phút) sau số. 分 đọc ~fun sau 2, 5, 7, 9 và ~pun sau 1, 3, 4, 6, 8, 10 (vd. 10分 = juppun). Hỏi giờ với 今 何時ですか; hỏi phút với 何分.'
+        vi: 'Thêm 時 (giờ) và 分 (phút) sau số. 分 đọc ~fun sau 2, 5, 7, 9 và ~pun sau 1, 3, 4, 6, 8, 10 (vd. 10分 = juppun). Hỏi giờ với 今 何時ですか, hỏi phút với 何分.'
       },
       explanationRuby: [
         { base: '時', reading: 'じ' },
@@ -826,7 +826,7 @@ export const n5Lesson4: Lesson = {
       title: { en: 'Verb questions', vi: 'Câu hỏi với động từ' },
       explanation: {
         en: 'Add か to make a yes/no question; word order stays the same. Put the question word where the answer goes. Repeat the verb in the answer - do not use そうです or ちがいます alone for verb questions.',
-        vi: 'Thêm か để hỏi có/không; trật tự câu giữ nguyên. Từ để hỏi đặt vào đúng chỗ của phần cần hỏi. Khi trả lời thì nhắc lại động từ; câu hỏi có động từ không trả lời bằng そうです hay ちがいます.'
+        vi: 'Thêm か để hỏi có/không, trật tự câu giữ nguyên. Từ để hỏi đặt vào đúng chỗ của phần cần hỏi. Khi trả lời thì nhắc lại động từ. Câu hỏi có động từ không trả lời bằng そうです hay ちがいます.'
       },
       examples: [
         {
@@ -1789,7 +1789,7 @@ export const n5Lesson4: Lesson = {
       title: { en: 'How to write an address', vi: 'Cách viết địa chỉ' },
       intro: {
         en: 'Japanese addresses run large to small. Prefecture, city, and ward are written consecutively without spaces; use line breaks between the postcode, street line, and building line.',
-        vi: 'Địa chỉ viết từ rộng đến hẹp. Tỉnh, thành phố, quận viết liền không cách; xuống dòng giữa mã bưu điện, dòng phố, và dòng tòa nhà.'
+        vi: 'Địa chỉ viết từ rộng đến hẹp. Tỉnh, thành phố, quận viết liền không cách. Xuống dòng giữa mã bưu điện, dòng phố, và dòng tòa nhà.'
       },
       sample: {
         jp: '〒658-0063\n兵庫県神戸市中央区三宮1-23\nコウベハイツ405号',

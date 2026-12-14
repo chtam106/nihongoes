@@ -125,7 +125,7 @@ export const n4Lesson32: Lesson = {
       romaji: 'demasu',
       meaning: {
         en: 'to attend [試合に～: a match; パーティーに～: a party]',
-        vi: 'tham gia [試合に～: trận đấu; パーティーに～: tiệc]'
+        vi: 'tham gia [試合に～: trận đấu, パーティーに～: tiệc]'
       },
       ruby: [{ base: '出', reading: 'で' }]
     },

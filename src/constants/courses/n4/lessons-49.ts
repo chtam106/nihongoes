@@ -478,7 +478,7 @@ export const n4Lesson49: Lesson = {
       title: { en: 'Passive as honorific (sonkeigo)', vi: 'Thể bị động làm kính ngữ' },
       explanation: {
         en: 'The passive form can honor the person who performs the action. It conjugates like a Group II verb. This lesson covers sonkeigo; Lesson 50 covers kenjougo.',
-        vi: 'Thể bị động còn dùng làm kính ngữ, để tỏ lòng tôn trọng người làm hành động. Chia như động từ nhóm II. Bài này học 尊敬語; bài 50 học 謙譲語.'
+        vi: 'Thể bị động còn dùng làm kính ngữ, để tỏ lòng tôn trọng người làm hành động. Chia như động từ nhóm II. Bài này học 尊敬語, bài 50 học 謙譲語.'
       },
       explanationRuby: [
         { base: '尊', reading: 'そん' },
@@ -674,7 +674,7 @@ export const n4Lesson49: Lesson = {
       title: { en: 'Polite requests (お/ご 〜 ください)', vi: 'Nhờ lịch sự (お/ご 〜 ください)' },
       explanation: {
         en: 'More polite than 〜てください: Group I/II verbs use お + masu-stem + ください; Group III noun+します uses ご + noun + ください. Verbs with special honorific forms use those instead.',
-        vi: 'Lịch sự hơn 〜てください: nhóm I/II dùng お + thân ます + ください; nhóm III (N+します) dùng ご + N + ください. Động từ kính ngữ đặc biệt dùng dạng riêng.'
+        vi: 'Lịch sự hơn 〜てください. Nhóm I/II dùng お + thân ます + ください, nhóm III (N+します) dùng ご + N + ください. Động từ kính ngữ đặc biệt dùng dạng riêng.'
       },
       explanationRuby: [],
       examples: [
@@ -719,7 +719,7 @@ export const n4Lesson49: Lesson = {
       title: { en: 'Honorific お/ご prefixes', vi: 'Tiền tố kính ngữ お/ご' },
       explanation: {
         en: 'Attach お (native words) or ご (Sino-Japanese) to nouns, na-adjectives, and some i-adjectives to show respect. For example: お国, お名前, お元気, お忙しい; ご家族, ご意見, ご自由に.',
-        vi: 'Gắn お (từ thuần Nhật) hoặc ご (Hán-Nhật) vào danh từ, tính từ な, một số tính từ い để thể hiện kính trọng. Ví dụ: お国, お名前, お元気, お忙しい; ご家族, ご意見, ご自由に.'
+        vi: 'Gắn お (từ thuần Nhật) hoặc ご (Hán-Nhật) vào danh từ, tính từ な, một số tính từ い để thể hiện kính trọng. Ví dụ với お: お国, お名前, お元気, お忙しい. Với ご: ご家族, ご意見, ご自由に.'
       },
       explanationRuby: [
         { base: '国', reading: 'くに' },
@@ -1013,7 +1013,7 @@ export const n4Lesson49: Lesson = {
           meaning: { en: 'New Year', vi: 'Tết' },
           note: {
             en: 'People visit shrines and temples; New Year cards arrive on January 1.',
-            vi: 'Mọi người đi chùa hay đền thờ; bưu thiếp chúc mừng năm mới đến vào mồng 1.'
+            vi: 'Mọi người đi chùa hay đền thờ. Bưu thiếp chúc mừng năm mới đến vào mồng 1.'
           }
         },
         {
@@ -1055,7 +1055,7 @@ export const n4Lesson49: Lesson = {
           meaning: { en: "Children's Day", vi: 'Ngày Trẻ em' },
           note: {
             en: 'Celebrates child growth and health; carp streamers are flown.',
-            vi: 'Mừng sự trưởng thành và sức khỏe của trẻ em; treo cờ cá chép.'
+            vi: 'Mừng sự trưởng thành và sức khỏe của trẻ em, nhà nhà treo cờ cá chép.'
           }
         },
         {
@@ -1117,7 +1117,7 @@ export const n4Lesson49: Lesson = {
           meaning: { en: "New Year's Eve", vi: 'Đêm Giao thừa' },
           note: {
             en: 'Last day of the year; temple bells ring at midnight.',
-            vi: 'Ngày cuối năm; chuông chùa nổi lên đúng nửa đêm.'
+            vi: 'Ngày cuối năm. Chuông chùa nổi lên đúng nửa đêm.'
           }
         }
       ]

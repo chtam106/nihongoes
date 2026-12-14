@@ -470,7 +470,7 @@ export const n5Lesson23: Lesson = {
       title: { en: 'When something happens (〜とき)', vi: 'Khi nào (〜とき)' },
       explanation: {
         en: 'A とき、B: B happens at the time of A. The tense before とき shows whether A is already done when B happens, whatever the tense at the end. For example: 日本へ 行く とき、かばんを 買いました (I bought a bag before going, not in Japan yet); 日本へ 行った とき、かばんを 買いました (I bought it in Japan, already there). A noun takes の (学生の とき: when I was a student), a な-adjective keeps な (暇な とき: when I am free).',
-        vi: 'A とき、B: B xảy ra vào lúc A. Thì của động từ trước とき cho biết lúc B xảy ra thì A đã xong hay chưa, bất kể thì ở cuối câu. Ví dụ: 日本へ 行く とき、かばんを 買いました (mua cặp trước khi đi, lúc đó chưa đến Nhật); 日本へ 行った とき、かばんを 買いました (mua cặp ở Nhật, đã đến nơi rồi). Danh từ thì thêm の (学生の とき: hồi còn là sinh viên), tính từ な thì giữ な (暇な とき: lúc rảnh).'
+        vi: 'A とき、B: B xảy ra vào lúc A. Thì của động từ trước とき cho biết lúc B xảy ra thì A đã xong hay chưa, bất kể thì ở cuối câu. Ví dụ: 日本へ 行く とき、かばんを 買いました (mua cặp trước khi đi, lúc đó chưa đến Nhật), 日本へ 行った とき、かばんを 買いました (mua cặp ở Nhật, đã đến nơi rồi). Danh từ thì thêm の (学生の とき: hồi còn là sinh viên), tính từ な thì giữ な (暇な とき: lúc rảnh).'
       },
       explanationRuby: [
         { base: '日', reading: 'に' },

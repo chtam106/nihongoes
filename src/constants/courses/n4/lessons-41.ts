@@ -487,7 +487,7 @@ export const n4Lesson41: Lesson = {
             'Kyonen no natsu, Watto-sensei ni eigo o oshiete itadakimashita. Jugyō wa totemo tanoshiku, jitsu wa Izumi-san mo onaji kurasu datta n desu.',
           meaning: {
             en: 'Last summer Professor Watt taught me English. Class was very fun, and actually Ms. Izumi was in the same class.',
-            vi: 'Hè năm ngoái tôi được thầy Watt dạy tiếng Anh. Giờ học rất vui; thực ra chị Izumi cũng cùng lớp.'
+            vi: 'Hè năm ngoái tôi được thầy Watt dạy tiếng Anh. Giờ học rất vui. Mà chị Izumi cũng cùng lớp.'
           },
           ruby: [
             { base: '去', reading: 'きょ' },
@@ -702,7 +702,7 @@ export const n4Lesson41: Lesson = {
       title: { en: 'Giving and receiving actions', vi: 'Cho và nhận hành vi' },
       explanation: {
         en: 'Te-form + あげる / もらう / くれる turns an action into a favor, with the same direction as giving things: あげる = I do it for someone else; もらう = I have someone do it for me (the doer takes に); くれる = someone does it for me (the doer takes が). For example: 部長が 報告書を 直して くれました = 部長に 報告書を 直して もらいました (the manager corrected my report).',
-        vi: 'Thể て + あげる / もらう / くれる biến một hành động thành việc giúp, cùng hướng với động từ cho nhận đồ vật: あげる = tôi làm giúp người khác; もらう = tôi được người khác làm cho (người làm đi với に); くれる = người khác làm cho tôi (người làm đi với が). Ví dụ: 部長が 報告書を 直して くれました = 部長に 報告書を 直して もらいました (trưởng phòng đã sửa báo cáo giúp tôi).'
+        vi: 'Thể て + あげる / もらう / くれる biến một hành động thành việc giúp, cùng hướng với động từ cho nhận đồ vật.\n- あげる: tôi làm giúp người khác.\n- もらう: tôi được người khác làm cho (người làm đi với に).\n- くれる: người khác làm cho tôi (người làm đi với が).\nVí dụ: 部長が 報告書を 直して くれました = 部長に 報告書を 直して もらいました (trưởng phòng đã sửa báo cáo giúp tôi).'
       },
       explanationRuby: [
         { base: '部', reading: 'ぶ' },

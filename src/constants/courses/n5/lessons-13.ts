@@ -10,7 +10,7 @@ export const n5Lesson13: Lesson = {
   },
   focus: {
     en: 'Say what you want with 欲しい and 〜たい, and explain where you go with 〜に 行きます for a purpose.',
-    vi: 'Nói muốn có gì với 欲しい và muốn làm gì với 〜たい; nói đi đâu để làm gì bằng 〜に 行きます.'
+    vi: 'Nói muốn có gì với 欲しい và muốn làm gì với 〜たい, và nói đi đâu để làm gì bằng 〜に 行きます.'
   },
   vocab: [
     {
@@ -892,7 +892,7 @@ export const n5Lesson13: Lesson = {
       title: { en: 'Somewhere / something (どこか / 何か)', vi: 'Đâu đó / cái gì đó' },
       explanation: {
         en: 'どこか means somewhere; 何か means something. Particles へ and を are often dropped after them.',
-        vi: 'どこか nghĩa đâu đó; 何か nghĩa cái gì đó. Trợ từ へ và を thường được lược bỏ sau chúng.'
+        vi: 'どこか nghĩa là đâu đó, 何か nghĩa là cái gì đó. Trợ từ へ và を thường được lược bỏ sau chúng.'
       },
       explanationRuby: [{ base: '何', reading: 'なに' }],
       examples: [

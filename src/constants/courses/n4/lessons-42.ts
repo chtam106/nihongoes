@@ -682,7 +682,7 @@ export const n4Lesson42: Lesson = {
       title: { en: 'Purpose (〜ために)', vi: 'Mục đích (〜ために)' },
       explanation: {
         en: 'V-dictionary form or N+の + ために expresses purpose: "in order to ~", "for ~". N+のために can also mean "for the benefit of N". Compare with 〜ように (Lesson 36): ために before volitional verbs; ように before non-volitional or potential forms.',
-        vi: 'Thể từ điển hoặc N+の + ために biểu thị mục đích: "để ~", "vì ~". N+のために còn có nghĩa "vì lợi ích của N". So với 〜ように (Bài 36): ために đứng trước động từ chủ ý; ように trước động từ phi chủ ý hoặc thể khả năng.'
+        vi: 'Thể từ điển hoặc N+の + ために biểu thị mục đích: "để ~", "vì ~". N+のために còn có nghĩa "vì lợi ích của N". Khác với 〜ように (Bài 36): ために đứng sau động từ có chủ ý, còn ように đứng sau động từ không chủ ý hoặc thể khả năng.'
       },
       explanationRuby: [],
       examples: [
@@ -914,7 +914,7 @@ export const n4Lesson42: Lesson = {
       title: { en: 'Quantifier emphasis (は / も)', vi: 'Nhấn mức lượng (は / も)' },
       explanation: {
         en: 'After a quantifier, は marks a minimum amount the speaker emphasizes; も marks that the speaker feels the amount is large: 半分は 貯金する → at least half; 半分も 貯金する → as much as half (surprise).',
-        vi: 'Sau lượng từ, は nêu mức tối thiểu: 半分は 貯金する (để dành ít nhất một nửa); も cho thấy người nói thấy con số lớn: 半分も 貯金する (để dành tới tận một nửa).'
+        vi: 'Sau lượng từ, は nêu mức tối thiểu: 半分は 貯金する (để dành ít nhất một nửa). も cho thấy người nói thấy con số lớn: 半分も 貯金する (để dành tới tận một nửa).'
       },
       explanationRuby: [
         { base: '半', reading: 'はん' },

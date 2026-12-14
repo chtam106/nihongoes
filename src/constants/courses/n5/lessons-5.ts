@@ -1286,7 +1286,7 @@ export const n5Lesson5: Lesson = {
       title: { en: 'Asking when (いつ)', vi: 'Hỏi khi nào (いつ)' },
       explanation: {
         en: 'いつ asks about time in a broad way (alongside 何時, 何曜日, 何月何日). Do not put に after いつ. Specific dates in the answer often take に (3月25日に).',
-        vi: 'いつ hỏi thời điểm nói chung; muốn hỏi cụ thể thì dùng 何時, 何曜日, 何月何日. Không thêm に sau いつ. Ngày cụ thể trong câu trả lời thường có に (3月25日に).'
+        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng 何時, 何曜日, 何月何日. Không thêm に sau いつ. Ngày cụ thể trong câu trả lời thường có に (3月25日に).'
       },
       explanationRuby: [
         { base: '何', reading: 'なん' },
@@ -1992,7 +1992,7 @@ export const n5Lesson5: Lesson = {
       title: { en: 'National holidays', vi: 'Ngày nghỉ quốc gia' },
       intro: {
         en: "Japan's national holidays. * date shifts by year; ** second Monday; *** third Monday.",
-        vi: 'Các ngày nghỉ quốc gia của Nhật. * đổi theo năm; ** thứ hai tuần 2; *** thứ hai tuần 3.'
+        vi: 'Các ngày nghỉ quốc gia của Nhật. * đổi theo năm, ** thứ hai tuần thứ 2, *** thứ hai tuần thứ 3.'
       },
       introTerm: {
         jp: '祝祭日',

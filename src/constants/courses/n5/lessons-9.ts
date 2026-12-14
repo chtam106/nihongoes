@@ -884,7 +884,7 @@ export const n5Lesson9: Lesson = {
       title: { en: 'Degree and quantity adverbs', vi: 'Phó từ mức độ và số lượng' },
       explanation: {
         en: 'Place these adverbs before the verb. よく, だいたい and 少し work in affirmative sentences; あまり and 全然 require a negative verb. たくさん pairs with あります; 少し can modify verbs or adjectives.',
-        vi: 'Đặt các phó từ này trước động từ. よく, だいたい, 少し dùng trong câu khẳng định; あまり, 全然 đi với động từ phủ định. たくさん đi với あります; 少し có thể bổ nghĩa cho động từ hoặc tính từ.'
+        vi: 'Đặt các phó từ này trước động từ. よく, だいたい, 少し dùng trong câu khẳng định, còn あまり, 全然 đi với động từ phủ định. たくさん đi với あります. 少し có thể bổ nghĩa cho động từ hoặc tính từ.'
       },
       explanationRuby: [
         { base: '少', reading: 'すこ' },

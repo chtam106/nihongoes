@@ -704,7 +704,7 @@ export const n5Lesson12: Lesson = {
       title: { en: 'Past tense (nouns and na-adj)', vi: 'Quá khứ (danh từ và tính từ な)' },
       explanation: {
         en: 'For nouns and na-adjectives, past affirmative is でした; past negative is じゃありませんでした (formal: ではありませんでした).',
-        vi: 'Danh từ và tính từ な: khẳng định quá khứ là でした; phủ định quá khứ là じゃありませんでした (trang trọng: ではありませんでした).'
+        vi: 'Danh từ và tính từ な: khẳng định quá khứ là でした, phủ định quá khứ là じゃありませんでした (trang trọng: ではありませんでした).'
       },
       examples: [
         {

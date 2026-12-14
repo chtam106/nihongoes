@@ -612,7 +612,7 @@ export const n5Lesson17: Lesson = {
       title: { en: 'Negative form (V-ない形)', vi: 'Thể phủ định (V-ない形)' },
       explanation: {
         en: 'The ない form is the plain (casual) negative, used with friends and family. Polite speech still uses ～ません; this lesson builds ないでください, なければなりません and なくてもいいです on the ない form.',
-        vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ません; thể ない còn là nền để ghép các mẫu ないでください, なければなりません, なくてもいいです trong bài này.'
+        vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ません. Thể ない còn là nền để ghép các mẫu ないでください, なければなりません, なくてもいいです trong bài này.'
       },
       link: {
         href: `${routes.practice.verbs.nai}#guide`,
@@ -1006,7 +1006,7 @@ export const n5Lesson17: Lesson = {
       title: { en: 'By a deadline (N までに V)', vi: 'Trước hạn (N までに V)' },
       explanation: {
         en: 'N までに V states that something must be done by a time or date. までに marks the deadline; まで alone marks an endpoint in time.',
-        vi: 'N までに V nói việc phải hoàn thành trước một thời điểm hoặc ngày. までに đánh dấu hạn; まで một mình chỉ điểm kết thúc.'
+        vi: 'N までに V nói việc phải hoàn thành trước một thời điểm hoặc ngày. までに đánh dấu hạn chót, còn まで một mình chỉ điểm kết thúc.'
       },
       explanationRuby: [{ base: 'まで', reading: 'まで' }],
       examples: [

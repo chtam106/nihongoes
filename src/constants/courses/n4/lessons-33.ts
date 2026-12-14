@@ -947,7 +947,7 @@ export const n4Lesson33: Lesson = {
       },
       explanation: {
         en: 'Plain form + と言っていました passes on to the listener what a third person said. と言いました only reports that someone said it; 言っていました adds "and I am passing it on to you".',
-        vi: 'Thể thường + と言っていました nhắn lại cho người nghe lời người thứ ba đã nói. と言いました chỉ thuật lại ai đã nói gì; 言っていました có thêm ý "tôi nhắn lại cho bạn".'
+        vi: 'Thể thường + と言っていました nhắn lại cho người nghe lời người thứ ba đã nói. と言いました chỉ thuật lại ai đã nói gì, còn 言っていました có thêm ý "tôi nhắn lại cho bạn".'
       },
       explanationRuby: [
         { base: '言', reading: 'い' },
