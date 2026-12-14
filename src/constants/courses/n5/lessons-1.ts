@@ -737,7 +737,7 @@ export const n5Lesson1: Lesson = {
         {
           jp: '私も 会社員です。',
           romaji: 'Watashi mo kaishain desu.',
-          meaning: { en: 'I am an office worker too.', vi: 'Tôi cũng là nhân viên công ty.' },
+          meaning: { en: 'I am a company employee too.', vi: 'Tôi cũng là nhân viên công ty.' },
           ruby: [
             { base: '私', reading: 'わたし' },
             { base: '会', reading: 'かい' },
