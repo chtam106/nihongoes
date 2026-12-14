@@ -98,6 +98,14 @@ export const n5Lesson23: Lesson = {
       ruby: [{ base: '渡', reading: 'わた' }]
     },
     {
+      kana: 'まがります',
+      partOfSpeech: 'verb',
+      kanji: '曲がります',
+      romaji: 'magarimasu',
+      meaning: { en: 'to turn (右へ～: turn right)', vi: 'rẽ, quẹo (右へ～: rẽ phải)' },
+      ruby: [{ base: '曲', reading: 'ま' }]
+    },
+    {
       kana: 'きをつけます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
@@ -257,6 +265,33 @@ export const n5Lesson23: Lesson = {
       romaji: '~me',
       meaning: { en: 'ordinal suffix (1st, 2nd...)', vi: 'hậu tố thứ tự (thứ nhất, thứ hai...)' },
       ruby: [{ base: '目', reading: 'め' }]
+    },
+    {
+      kana: 'さびしい',
+      partOfSpeech: 'adjective',
+      kanji: '寂しい',
+      romaji: 'sabishii',
+      meaning: { en: 'lonely', vi: 'buồn, cô đơn' },
+      ruby: [{ base: '寂', reading: 'さび' }]
+    },
+    {
+      kana: 'おゆ',
+      partOfSpeech: 'noun',
+      kanji: 'お湯',
+      romaji: 'oyu',
+      meaning: { en: 'hot water', vi: 'nước nóng' },
+      ruby: [{ base: '湯', reading: 'ゆ' }]
+    },
+    {
+      kana: 'なんかいも',
+      partOfSpeech: 'adverb',
+      kanji: '何回も',
+      romaji: 'nankai mo',
+      meaning: { en: 'many times', vi: 'nhiều lần' },
+      ruby: [
+        { base: '何', reading: 'なん' },
+        { base: '回', reading: 'かい' }
+      ]
     },
     {
       kana: 'しょうがつ',
@@ -463,27 +498,53 @@ export const n5Lesson23: Lesson = {
             { base: '産', reading: 'げ' },
             { base: '買', reading: 'か' }
           ]
+        },
+        {
+          jp: '若い とき、よく 旅行しました。',
+          romaji: 'Wakai toki, yoku ryokō shimashita.',
+          meaning: {
+            en: 'When I was young, I often travelled.',
+            vi: 'Hồi còn trẻ, tôi hay đi du lịch.'
+          },
+          ruby: [
+            { base: '若', reading: 'わか' },
+            { base: '旅', reading: 'りょ' },
+            { base: '行', reading: 'こう' }
+          ]
+        },
+        {
+          jp: '学生の とき、毎日 図書館へ 行きました。',
+          romaji: 'Gakusei no toki, mainichi toshokan e ikimashita.',
+          meaning: {
+            en: 'When I was a student, I went to the library every day.',
+            vi: 'Hồi còn là sinh viên, ngày nào tôi cũng đi đến thư viện.'
+          },
+          ruby: [
+            { base: '学', reading: 'がく' },
+            { base: '生', reading: 'せい' },
+            { base: '毎', reading: 'まい' },
+            { base: '日', reading: 'にち' },
+            { base: '図', reading: 'と' },
+            { base: '書', reading: 'しょ' },
+            { base: '館', reading: 'かん' },
+            { base: '行', reading: 'い' }
+          ]
         }
       ],
       patternRuby: [{ base: '時', reading: 'とき' }],
       highlights: ['とき'],
       title: { en: 'When something happens (〜とき)', vi: 'Khi nào (〜とき)' },
       explanation: {
-        en: 'A とき、B: B happens at the time of A. The tense before とき shows whether A is already done when B happens, whatever the tense at the end. For example: 日本へ 行く とき、かばんを 買いました (I bought a bag before going, not in Japan yet); 日本へ 行った とき、かばんを 買いました (I bought it in Japan, already there). A noun takes の (学生の とき: when I was a student), a な-adjective keeps な (暇な とき: when I am free).',
-        vi: 'A とき、B: B xảy ra vào lúc A. Thì của động từ trước とき cho biết lúc B xảy ra thì A đã xong hay chưa, bất kể thì ở cuối câu. Ví dụ: 日本へ 行く とき、かばんを 買いました (mua cặp trước khi đi, lúc đó chưa đến Nhật), 日本へ 行った とき、かばんを 買いました (mua cặp ở Nhật, đã đến nơi rồi). Danh từ thì thêm の (学生の とき: hồi còn là sinh viên), tính từ な thì giữ な (暇な とき: lúc rảnh).'
+        en: 'A とき、B: B happens at the time of A. Before とき, use the same form as when describing a noun:\n- Verbs: plain form (行く とき, 行かない とき, 行った とき).\n- い-adjectives: unchanged (若い とき).\n- な-adjectives: keep な (暇な とき).\n- Nouns: add の (子どもの とき).\nThe tense before とき does not follow the end of the sentence. With the dictionary form, B happens before A; with the た-form, B happens after A is done.',
+        vi: 'A とき、B: B xảy ra vào lúc A. Trước とき dùng dạng bổ nghĩa danh từ:\n- Động từ: thể thường (行く とき, 行かない とき, 行った とき).\n- Tính từ い: giữ nguyên (若い とき).\n- Tính từ な: giữ な (暇な とき).\n- Danh từ: thêm の (子どもの とき).\nThì trước とき không theo thì cuối câu. Động từ thể nguyên dạng thì B xảy ra trước A, động từ thể た thì B xảy ra sau khi A đã xong.'
       },
       explanationRuby: [
-        { base: '日', reading: 'に' },
-        { base: '本', reading: 'ほん' },
         { base: '行', reading: 'い' },
-        { base: '買', reading: 'か' },
-        { base: '日', reading: 'に' },
-        { base: '本', reading: 'ほん' },
         { base: '行', reading: 'い' },
-        { base: '買', reading: 'か' },
-        { base: '学', reading: 'がく' },
-        { base: '生', reading: 'せい' },
-        { base: '暇', reading: 'ひま' }
+        { base: '行', reading: 'い' },
+        { base: '若', reading: 'わか' },
+        { base: '暇', reading: 'ひま' },
+        { base: '子', reading: 'こ' }
       ],
       examples: [
         {
@@ -526,6 +587,47 @@ export const n5Lesson23: Lesson = {
             { base: '子', reading: 'こ' },
             { base: '川', reading: 'かわ' },
             { base: '遊', reading: 'あそ' }
+          ]
+        },
+        {
+          jp: '若い とき、よく 山に 登りました。',
+          romaji: 'Wakai toki, yoku yama ni noborimashita.',
+          meaning: {
+            en: 'When I was young, I often climbed mountains.',
+            vi: 'Hồi còn trẻ, tôi hay leo núi.'
+          },
+          ruby: [
+            { base: '若', reading: 'わか' },
+            { base: '山', reading: 'やま' },
+            { base: '登', reading: 'のぼ' }
+          ]
+        },
+        {
+          jp: '日本へ 行く とき、かばんを 買いました。',
+          romaji: 'Nihon e iku toki, kaban o kaimashita.',
+          meaning: {
+            en: 'I bought a bag on my way to Japan (before arriving).',
+            vi: 'Trên đường sang Nhật, tôi đã mua một cái túi.'
+          },
+          ruby: [
+            { base: '日', reading: 'に' },
+            { base: '本', reading: 'ほん' },
+            { base: '行', reading: 'い' },
+            { base: '買', reading: 'か' }
+          ]
+        },
+        {
+          jp: '日本へ 行った とき、かばんを 買いました。',
+          romaji: 'Nihon e itta toki, kaban o kaimashita.',
+          meaning: {
+            en: 'When I went to Japan, I bought a bag there.',
+            vi: 'Khi đã sang đến Nhật, tôi mua một cái túi ở đó.'
+          },
+          ruby: [
+            { base: '日', reading: 'に' },
+            { base: '本', reading: 'ほん' },
+            { base: '行', reading: 'い' },
+            { base: '買', reading: 'か' }
           ]
         }
       ]
@@ -616,22 +718,27 @@ export const n5Lesson23: Lesson = {
       highlights: ['が'],
       title: { en: 'Subject with が (N が 〜)', vi: 'Chủ ngữ với が (N が 〜)' },
       explanation: {
-        en: 'が marks the subject when describing a state or event, especially in the result clause after と.',
-        vi: 'が đánh dấu chủ ngữ khi miêu tả trạng thái hay sự việc, nhất là ở vế kết quả sau と.'
+        en: 'In Lesson 14, が marks the subject when you report just what you see or hear (雨が 降って います). Adjective sentences work the same way: when you state plainly what you sense at that moment, the subject takes が (音が 小さいです).',
+        vi: 'Ở bài 14, が dùng khi kể lại đúng điều mình thấy hay nghe được (雨が 降って います). Câu tính từ cũng vậy: khi nói khách quan điều mình cảm nhận lúc đó, chủ ngữ dùng が (音が 小さいです).'
       },
+      explanationRuby: [
+        { base: '雨', reading: 'あめ' },
+        { base: '降', reading: 'ふ' },
+        { base: '音', reading: 'おと' },
+        { base: '小', reading: 'ちい' }
+      ],
       examples: [
         {
-          jp: 'この 建物は 古いですが、中は きれいです。',
-          romaji: 'Kono tatemono wa furui desu ga, naka wa kirei desu.',
+          jp: 'お湯が 熱いですから、気を つけて ください。',
+          romaji: 'Oyu ga atsui desu kara, ki o tsukete kudasai.',
           meaning: {
-            en: 'This building is old, but inside it is clean.',
-            vi: 'Tòa nhà này cũ nhưng bên trong sạch.'
+            en: 'The water is hot, so please be careful.',
+            vi: 'Nước nóng đấy, cẩn thận nhé.'
           },
           ruby: [
-            { base: '建', reading: 'たて' },
-            { base: '物', reading: 'もの' },
-            { base: '古', reading: 'ふる' },
-            { base: '中', reading: 'なか' }
+            { base: '湯', reading: 'ゆ' },
+            { base: '熱', reading: 'あつ' },
+            { base: '気', reading: 'き' }
           ]
         },
         {
@@ -657,17 +764,45 @@ export const n5Lesson23: Lesson = {
             { base: '橋', reading: 'はし' },
             { base: '渡', reading: 'わた' }
           ]
+        },
+        {
+          jp: '二つ目の 交差点を 右へ 曲がります。',
+          romaji: 'Futatsume no kōsaten o migi e magarimasu.',
+          meaning: {
+            en: 'I turn right at the second intersection.',
+            vi: 'Tôi rẽ phải ở ngã tư thứ hai.'
+          },
+          ruby: [
+            { base: '二', reading: 'ふた' },
+            { base: '目', reading: 'め' },
+            { base: '交', reading: 'こう' },
+            { base: '差', reading: 'さ' },
+            { base: '点', reading: 'てん' },
+            { base: '右', reading: 'みぎ' },
+            { base: '曲', reading: 'ま' }
+          ]
         }
       ],
       highlights: ['を'],
       title: { en: 'Movement through a place (N を V)', vi: 'Di chuyển qua nơi chốn (N を V)' },
       explanation: {
-        en: 'Movement verbs like 歩く, 渡る, 曲がる take を for the path passed.',
-        vi: 'Động từ chuyển động như 歩く, 渡る, 曲がる dùng を cho lộ trình.'
+        en: 'Movement verbs such as 散歩します, 歩きます, 渡ります and 曲がります take を for the place passed through (公園を 散歩します, 交差点を 右へ 曲がります).',
+        vi: 'Động từ chuyển động như 散歩します, 歩きます, 渡ります, 曲がります dùng を để chỉ nơi đi qua (公園を 散歩します, 交差点を 右へ 曲がります).'
       },
       explanationRuby: [
+        { base: '散', reading: 'さん' },
+        { base: '歩', reading: 'ぽ' },
         { base: '歩', reading: 'ある' },
         { base: '渡', reading: 'わた' },
+        { base: '曲', reading: 'ま' },
+        { base: '公', reading: 'こう' },
+        { base: '園', reading: 'えん' },
+        { base: '散', reading: 'さん' },
+        { base: '歩', reading: 'ぽ' },
+        { base: '交', reading: 'こう' },
+        { base: '差', reading: 'さ' },
+        { base: '点', reading: 'てん' },
+        { base: '右', reading: 'みぎ' },
         { base: '曲', reading: 'ま' }
       ],
       examples: [
@@ -701,6 +836,20 @@ export const n5Lesson23: Lesson = {
             { base: '車', reading: 'しゃ' },
             { base: '場', reading: 'じょう' },
             { base: '行', reading: 'い' }
+          ]
+        },
+        {
+          jp: '次の 角を 左へ 曲がって ください。',
+          romaji: 'Tsugi no kado o hidari e magatte kudasai.',
+          meaning: {
+            en: 'Please turn left at the next corner.',
+            vi: 'Hãy rẽ trái ở góc đường tiếp theo.'
+          },
+          ruby: [
+            { base: '次', reading: 'つぎ' },
+            { base: '角', reading: 'かど' },
+            { base: '左', reading: 'ひだり' },
+            { base: '曲', reading: 'ま' }
           ]
         }
       ]
@@ -1096,6 +1245,179 @@ export const n5Lesson23: Lesson = {
           partOfSpeech: 'noun',
           romaji: 'supīdo',
           meaning: { en: 'speed', vi: 'tốc độ' }
+        },
+        {
+          kana: 'ほどう',
+          partOfSpeech: 'noun',
+          kanji: '歩道',
+          romaji: 'hodō',
+          meaning: { en: 'sidewalk', vi: 'vỉa hè, đường cho người đi bộ' },
+          ruby: [
+            { base: '歩', reading: 'ほ' },
+            { base: '道', reading: 'どう' }
+          ]
+        },
+        {
+          kana: 'しゃどう',
+          partOfSpeech: 'noun',
+          kanji: '車道',
+          romaji: 'shadō',
+          meaning: { en: 'roadway (for cars)', vi: 'lòng đường, đường cho xe ô tô' },
+          ruby: [
+            { base: '車', reading: 'しゃ' },
+            { base: '道', reading: 'どう' }
+          ]
+        },
+        {
+          kana: 'こうそくどうろ',
+          partOfSpeech: 'noun',
+          kanji: '高速道路',
+          romaji: 'kōsoku dōro',
+          meaning: { en: 'expressway', vi: 'đường cao tốc' },
+          ruby: [
+            { base: '高', reading: 'こう' },
+            { base: '速', reading: 'そく' },
+            { base: '道', reading: 'どう' },
+            { base: '路', reading: 'ろ' }
+          ]
+        },
+        {
+          kana: 'おうだんほどう',
+          partOfSpeech: 'noun',
+          kanji: '横断歩道',
+          romaji: 'ōdan hodō',
+          meaning: { en: 'pedestrian crossing', vi: 'vạch sang đường cho người đi bộ' },
+          ruby: [
+            { base: '横', reading: 'おう' },
+            { base: '断', reading: 'だん' },
+            { base: '歩', reading: 'ほ' },
+            { base: '道', reading: 'どう' }
+          ]
+        },
+        {
+          kana: 'ほどうきょう',
+          partOfSpeech: 'noun',
+          kanji: '歩道橋',
+          romaji: 'hodōkyō',
+          meaning: { en: 'pedestrian bridge', vi: 'cầu vượt cho người đi bộ' },
+          ruby: [
+            { base: '歩', reading: 'ほ' },
+            { base: '道', reading: 'どう' },
+            { base: '橋', reading: 'きょう' }
+          ]
+        },
+        {
+          kana: 'さか',
+          partOfSpeech: 'noun',
+          kanji: '坂',
+          romaji: 'saka',
+          meaning: { en: 'slope, hill', vi: 'con dốc' },
+          ruby: [{ base: '坂', reading: 'さか' }]
+        },
+        {
+          kana: 'ふみきり',
+          partOfSpeech: 'noun',
+          kanji: '踏切',
+          romaji: 'fumikiri',
+          meaning: { en: 'railroad crossing', vi: 'chắn tàu, chỗ đường ray cắt ngang đường' },
+          ruby: [
+            { base: '踏', reading: 'ふみ' },
+            { base: '切', reading: 'きり' }
+          ]
+        },
+        {
+          kana: 'ガソリンスタンド',
+          partOfSpeech: 'noun',
+          romaji: 'gasorin sutando',
+          meaning: { en: 'gas station', vi: 'trạm xăng, cây xăng' }
+        },
+        {
+          kana: 'うせつきんし',
+          partOfSpeech: 'noun',
+          kanji: '右折禁止',
+          romaji: 'usetsu kinshi',
+          meaning: { en: 'No right turn (sign)', vi: 'Cấm rẽ phải (biển báo)' },
+          ruby: [
+            { base: '右', reading: 'う' },
+            { base: '折', reading: 'せつ' },
+            { base: '禁', reading: 'きん' },
+            { base: '止', reading: 'し' }
+          ]
+        }
+      ]
+    },
+    {
+      kind: 'vocab',
+      title: { en: 'Names in this lesson', vi: 'Tên riêng trong bài' },
+      includeInQuiz: false,
+      items: [
+        {
+          kana: 'しょうとくたいし',
+          partOfSpeech: 'noun',
+          kanji: '聖徳太子',
+          romaji: 'Shōtoku Taishi',
+          meaning: { en: 'Prince Shotoku (574-622)', vi: 'Thái tử Shotoku (574-622)' },
+          ruby: [
+            { base: '聖', reading: 'しょう' },
+            { base: '徳', reading: 'とく' },
+            { base: '太', reading: 'たい' },
+            { base: '子', reading: 'し' }
+          ]
+        },
+        {
+          kana: 'ほうりゅうじ',
+          partOfSpeech: 'noun',
+          kanji: '法隆寺',
+          romaji: 'Hōryūji',
+          meaning: {
+            en: 'Horyuji, a temple in Nara built by Prince Shotoku in the early 7th century',
+            vi: 'chùa Horyuji ở Nara, do Thái tử Shotoku xây đầu thế kỷ 7'
+          },
+          ruby: [
+            { base: '法', reading: 'ほう' },
+            { base: '隆', reading: 'りゅう' },
+            { base: '寺', reading: 'じ' }
+          ]
+        },
+        {
+          kana: 'げんきちゃ',
+          partOfSpeech: 'noun',
+          kanji: '元気茶',
+          romaji: 'Genkicha',
+          meaning: { en: 'Genki tea (a made-up tea)', vi: 'trà Genki (tên một loại trà giả định)' },
+          ruby: [
+            { base: '元', reading: 'げん' },
+            { base: '気', reading: 'き' },
+            { base: '茶', reading: 'ちゃ' }
+          ]
+        },
+        {
+          kana: 'ほんだえき',
+          partOfSpeech: 'noun',
+          kanji: '本田駅',
+          romaji: 'Honda-eki',
+          meaning: { en: 'Honda Station (a made-up station)', vi: 'ga Honda (tên ga giả định)' },
+          ruby: [
+            { base: '本', reading: 'ほん' },
+            { base: '田', reading: 'だ' },
+            { base: '駅', reading: 'えき' }
+          ]
+        },
+        {
+          kana: 'としょかんまえ',
+          partOfSpeech: 'noun',
+          kanji: '図書館前',
+          romaji: 'Toshokan-mae',
+          meaning: {
+            en: 'Toshokan-mae (a made-up bus stop)',
+            vi: 'Toshokan-mae (tên trạm xe buýt giả định)'
+          },
+          ruby: [
+            { base: '図', reading: 'と' },
+            { base: '書', reading: 'しょ' },
+            { base: '館', reading: 'かん' },
+            { base: '前', reading: 'まえ' }
+          ]
         }
       ]
     }

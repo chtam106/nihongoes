@@ -413,8 +413,8 @@ export const n5Lesson22: Lesson = {
       highlights: [],
       title: { en: 'Modifying nouns (普通形＋N)', vi: 'Bổ nghĩa danh từ (普通形＋N)' },
       explanation: {
-        en: 'A word or clause that describes a noun always comes right before it. Inside the clause:\n- Verbs: plain form (行く 人, 行かない 人, 行った 人).\n- い-adjectives: unchanged (高い 人).\n- な-adjectives: だ becomes な (親切な 人).\n- Nouns: だ becomes の (10歳の 人).',
-        vi: 'Từ hay mệnh đề bổ nghĩa luôn đứng ngay trước danh từ. Trong mệnh đề:\n- Động từ: dùng thể thường (行く 人, 行かない 人, 行った 人).\n- Tính từ い: giữ nguyên (高い 人).\n- Tính từ な: đổi だ thành な (親切な 人).\n- Danh từ: đổi だ thành の (10歳の 人).'
+        en: 'A word or clause that describes a noun always comes right before it. Inside the clause:\n- Verbs: plain form (行く 人, 行かない 人, 行った 人).\n- い-adjectives: unchanged (高い 人).\n- な-adjectives: keep な (親切な 人).\n- Nouns: add の (10歳の 人).',
+        vi: 'Từ hay mệnh đề bổ nghĩa luôn đứng ngay trước danh từ. Trong mệnh đề:\n- Động từ: thể thường (行く 人, 行かない 人, 行った 人).\n- Tính từ い: giữ nguyên (高い 人).\n- Tính từ な: giữ な (親切な 人).\n- Danh từ: thêm の (10歳の 人).'
       },
       explanationRuby: [
         { base: '行', reading: 'い' },
@@ -525,8 +525,8 @@ export const n5Lesson22: Lesson = {
       highlights: [],
       title: { en: 'Relative clauses', vi: 'Mệnh đề quan hệ' },
       explanation: {
-        en: 'A noun with a clause in front works like any other noun: as the subject, as the object, or before に and へ. The subject inside the clause takes が, not は (私が 生まれた 町).',
-        vi: 'Danh từ có mệnh đề bổ nghĩa đứng trước dùng như mọi danh từ khác: làm chủ ngữ, tân ngữ, hay đứng trước に, へ. Chủ ngữ trong mệnh đề đánh dấu bằng が, không dùng は (私が 生まれた 町).'
+        en: 'A clause in plain form before a noun works like "who/which/that" in English. A noun with a clause in front works like any other noun: as the subject, as the object, or before に and へ. The subject inside the clause takes が, not は (私が 生まれた 町).',
+        vi: 'Mệnh đề ở thể thường đứng trước danh từ để bổ nghĩa, giống "người/cái mà..." trong tiếng Việt. Danh từ có mệnh đề bổ nghĩa đứng trước dùng như mọi danh từ khác: làm chủ ngữ, tân ngữ, hay đứng trước に, へ. Chủ ngữ trong mệnh đề đánh dấu bằng が, không dùng は (私が 生まれた 町).'
       },
       explanationRuby: [
         { base: '私', reading: 'わたし' },
