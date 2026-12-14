@@ -8,6 +8,7 @@ import {
   dialogueJapaneseTypographySx
 } from '@/components/dialogue-line-layout';
 import { GrammarExampleSentence } from '@/components/grammar-example-sentence';
+import { GrammarFormTables } from '@/components/grammar-form-table';
 import { GrammarHighlightedText } from '@/components/grammar-highlighted-text';
 import { SpeakerIconColumn } from '@/components/dialogue-speaker-icon';
 import { isGrammarTitleRedundant, localizeGrammarPattern } from '@/utils/grammar-highlight.ts';
@@ -257,8 +258,16 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
           variant="body2"
           color="text.secondary"
           // `\n` in an explanation starts a new line (one line per word class).
-          sx={{ whiteSpace: 'pre-line', mb: point.examples.length > 0 || point.link ? 1.5 : 0 }}
+          sx={{
+            whiteSpace: 'pre-line',
+            mb: point.examples.length > 0 || point.link || point.formTables ? 1.5 : 0
+          }}
         />
+        {point.formTables && (
+          <Box sx={{ mb: point.examples.length > 0 || point.link ? 2.5 : 0 }}>
+            <GrammarFormTables tables={point.formTables} />
+          </Box>
+        )}
         {point.link && (
           <Typography variant="body2" sx={{ mb: point.examples.length > 0 ? 1.5 : 0 }}>
             <Link component={LocaleHref} href={point.link.href} color="primary" underline="hover">

@@ -1,0 +1,110 @@
+'use client';
+
+import { Box, Typography } from '@mui/material';
+import type { GrammarFormCell, GrammarFormTable } from '@/types/course.ts';
+import { SpeakableTableText } from '@/components/speakable-table-text';
+import { useTranslation } from '@/i18n/use-translation.ts';
+import { renderJapaneseText } from '@/utils/japanese-text.tsx';
+
+type GrammarFormTablesProps = {
+  tables: GrammarFormTable[];
+};
+
+type FormCellProps = {
+  cell: GrammarFormCell;
+};
+
+const CELL_SX = {
+  py: 1,
+  px: { xs: 0.75, md: 1.5 },
+  verticalAlign: 'top',
+  overflowWrap: 'break-word',
+  '&:first-of-type': { pl: 0 },
+  '&:last-of-type': { pr: 0 }
+} as const;
+
+function FormCell({ cell }: FormCellProps) {
+  return (
+    <SpeakableTableText text={cell.jp}>
+      <Typography variant="body1" lang="ja" sx={{ fontWeight: 600 }}>
+        {renderJapaneseText(cell.jp, cell.ruby)}
+      </Typography>
+    </SpeakableTableText>
+  );
+}
+
+/** Conjugation tables of a grammar point: one per word class, polite next to plain. */
+export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
+  const { t, locale } = useTranslation();
+
+  return (
+    <Box
+      sx={{
+        display: 'grid',
+        gridTemplateColumns: 'minmax(0, 1fr)',
+        rowGap: 2.5
+      }}
+    >
+      {tables.map((table) => (
+        <Box key={table.title.en}>
+          <Typography component="h4" variant="body1" sx={{ fontWeight: 600, mb: 0.5 }}>
+            {table.title[locale]}
+          </Typography>
+          {table.summary && (
+            <Typography variant="body1" color="text.secondary" sx={{ mb: 0.5 }}>
+              {table.summary[locale]}
+            </Typography>
+          )}
+          <Box
+            component="table"
+            sx={{ width: '100%', borderCollapse: 'collapse', tableLayout: 'fixed' }}
+          >
+            <colgroup>
+              <Box component="col" sx={{ width: '26%' }} />
+              <Box component="col" sx={{ width: '40%' }} />
+              <Box component="col" sx={{ width: '34%' }} />
+            </colgroup>
+            <Box component="thead">
+              <Box component="tr" sx={{ borderBottom: 1, borderColor: 'divider' }}>
+                <Box component="td" sx={CELL_SX} />
+                {[t('course.formTablePolite'), t('course.formTablePlain')].map((label) => (
+                  <Box
+                    component="th"
+                    key={label}
+                    scope="col"
+                    sx={[CELL_SX, { textAlign: 'left', verticalAlign: 'bottom' }]}
+                  >
+                    <Typography variant="body1" component="span" color="text.secondary">
+                      {label}
+                    </Typography>
+                  </Box>
+                ))}
+              </Box>
+            </Box>
+            <Box component="tbody">
+              {table.rows.map((row) => (
+                <Box
+                  component="tr"
+                  key={row.label.en}
+                  sx={{ borderBottom: 1, borderColor: 'divider' }}
+                >
+                  <Box component="th" scope="row" sx={[CELL_SX, { textAlign: 'left' }]}>
+                    <Typography variant="body1" component="span" color="text.secondary">
+                      {row.label[locale]}
+                    </Typography>
+                  </Box>
+                  <Box component="td" sx={CELL_SX}>
+                    <FormCell cell={row.polite} />
+                  </Box>
+                  <Box component="td" sx={CELL_SX}>
+                    <FormCell cell={row.plain} />
+                  </Box>
+                </Box>
+              ))}
+            </Box>
+          </Box>
+        </Box>
+      ))}
+    </Box>
+  );
+}

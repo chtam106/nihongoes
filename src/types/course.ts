@@ -80,6 +80,27 @@ export type GrammarAnswerBlock = {
   excludeHighlights?: string[];
 };
 
+/** One Japanese form in a `GrammarFormTable` cell. */
+export type GrammarFormCell = {
+  jp: string;
+  ruby?: RubySegment[];
+};
+
+/** One row of a conjugation table: the polite form next to the plain one. */
+export type GrammarFormRow = {
+  label: Bilingual;
+  polite: GrammarFormCell;
+  plain: GrammarFormCell;
+};
+
+/** A conjugation table for one word class (verbs, い-adjectives, ...). */
+export type GrammarFormTable = {
+  title: Bilingual;
+  /** How the forms are made, shown above the table (kana only, no ruby). */
+  summary?: Bilingual;
+  rows: GrammarFormRow[];
+};
+
 export type GrammarPoint = {
   pattern: string;
   /**
@@ -96,6 +117,8 @@ export type GrammarPoint = {
   explanation: Bilingual;
   /** Ruby for kanji cited in `explanation` (same segment order in en + vi when both quote the same Japanese). */
   explanationRuby?: RubySegment[];
+  /** Conjugation tables under the explanation, one per word class. */
+  formTables?: GrammarFormTable[];
   /** Optional in-app link under the explanation (e.g. a conjugation guide). */
   link?: { href: string; label: Bilingual };
   examples: GrammarExample[];

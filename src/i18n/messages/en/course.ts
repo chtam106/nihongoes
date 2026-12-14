@@ -65,6 +65,8 @@ export const course = {
   grammarDialogueSpeakerA: 'A',
   grammarDialogueSpeakerB: 'B',
   answers: 'Answers',
+  formTablePolite: 'Polite',
+  formTablePlain: 'Plain',
   previousLesson: 'Previous',
   nextLesson: 'Next',
   counts: '{vocab} words · {grammar} grammar points',

@@ -64,6 +64,8 @@ export const course = {
   grammarDialogueSpeakerA: 'A',
   grammarDialogueSpeakerB: 'B',
   answers: 'Cách trả lời',
+  formTablePolite: 'Lịch sự',
+  formTablePlain: 'Thân mật',
   previousLesson: 'Bài trước',
   nextLesson: 'Bài tiếp theo',
   counts: '{vocab} từ · {grammar} điểm ngữ pháp',

@@ -378,6 +378,12 @@ export const n5Lesson20: Lesson = {
             romaji: 'Uun, tabenai.',
             meaning: { en: "No, I won't.", vi: 'Không, không ăn.' },
             ruby: [{ base: '食', reading: 'た' }]
+          },
+          {
+            jp: 'うん、暇だよ。',
+            romaji: 'Un, hima da yo.',
+            meaning: { en: "Yeah, I'm free.", vi: 'Ừ, rảnh.' },
+            ruby: [{ base: '暇', reading: 'ひま' }]
           }
         ]
       },
@@ -439,26 +445,190 @@ export const n5Lesson20: Lesson = {
       highlights: ['plain'],
       title: { en: 'Plain (casual) forms', vi: 'Thể thân mật' },
       explanation: {
-        en: 'With family and close friends, use plain forms instead of ます/です.\n- Verbs: the dictionary form (書きます → 書く), the ない form for the negative (書きません → 書かない), the た form for the past (書きました → 書いた).\n- い-adjectives: drop です (高いです → 高い).\n- な-adjectives and nouns: change です to だ (暇です → 暇だ, 学生です → 学生だ).',
-        vi: 'Với gia đình và bạn thân, dùng thể thân mật thay cho ます/です.\n- Động từ: dùng thể nguyên dạng (書きます → 書く), thể ない khi phủ định (書きません → 書かない), thể た khi nói quá khứ (書きました → 書いた).\n- Tính từ い: bỏ です (高いです → 高い).\n- Tính từ な và danh từ: đổi です thành だ (暇です → 暇だ, 学生です → 学生だ).'
+        en: 'Use plain forms with family, close friends and close coworkers. With people you have just met, older people or people you are not close to, use polite forms: plain forms with them sound rude. In writing, letters usually use polite forms, while essays, reports and diaries use plain forms.\n- Questions: no か, just raise your voice at the end.\n- Nouns and な-adjectives: drop だ in a question (暇？). In an answer a bare だ sounds blunt, so drop it or add よ (うん、暇だよ).',
+        vi: 'Thể thân mật dùng với gia đình, bạn thân, đồng nghiệp thân. Với người mới gặp, người lớn tuổi hơn hay người chưa thân thì dùng thể lịch sự, vì dùng thể thân mật với họ là thất lễ. Khi viết, thư từ thường dùng thể lịch sự, còn bài luận, báo cáo, nhật ký dùng thể thường.\n- Câu hỏi: không thêm か, chỉ lên giọng ở cuối câu.\n- Danh từ và tính từ な: khi hỏi thì bỏ だ (暇？). Khi trả lời, nói だ trơn nghe nặng, nên thường bỏ だ hoặc thêm よ (うん、暇だよ).'
       },
       explanationRuby: [
-        { base: '書', reading: 'か' },
-        { base: '書', reading: 'か' },
-        { base: '書', reading: 'か' },
-        { base: '書', reading: 'か' },
-        { base: '書', reading: 'か' },
-        { base: '書', reading: 'か' },
-        { base: '高', reading: 'たか' },
-        { base: '高', reading: 'たか' },
         { base: '暇', reading: 'ひま' },
-        { base: '暇', reading: 'ひま' },
-        { base: '学', reading: 'がく' },
-        { base: '生', reading: 'せい' },
-        { base: '学', reading: 'がく' },
-        { base: '生', reading: 'せい' }
+        { base: '暇', reading: 'ひま' }
+      ],
+      formTables: [
+        {
+          title: { en: 'Verbs', vi: 'Động từ' },
+          summary: {
+            en: 'Affirmative: the dictionary form. Negative: the ない form. Past: the た form. Past negative: change ない to なかった.',
+            vi: 'Khẳng định dùng thể nguyên dạng, phủ định dùng thể ない, quá khứ dùng thể た. Quá khứ phủ định thì đổi ない thành なかった.'
+          },
+          rows: [
+            {
+              label: { en: 'Affirmative', vi: 'Khẳng định' },
+              polite: { jp: '書きます', ruby: [{ base: '書', reading: 'か' }] },
+              plain: { jp: '書く', ruby: [{ base: '書', reading: 'か' }] }
+            },
+            {
+              label: { en: 'Negative', vi: 'Phủ định' },
+              polite: { jp: '書きません', ruby: [{ base: '書', reading: 'か' }] },
+              plain: { jp: '書かない', ruby: [{ base: '書', reading: 'か' }] }
+            },
+            {
+              label: { en: 'Past', vi: 'Quá khứ' },
+              polite: { jp: '書きました', ruby: [{ base: '書', reading: 'か' }] },
+              plain: { jp: '書いた', ruby: [{ base: '書', reading: 'か' }] }
+            },
+            {
+              label: { en: 'Past negative', vi: 'Quá khứ phủ định' },
+              polite: { jp: '書きませんでした', ruby: [{ base: '書', reading: 'か' }] },
+              plain: { jp: '書かなかった', ruby: [{ base: '書', reading: 'か' }] }
+            }
+          ]
+        },
+        {
+          title: { en: 'い-adjectives', vi: 'Tính từ い' },
+          summary: {
+            en: 'Drop です. For the negative change the final い to くない, for the past to かった, for the past negative to くなかった.',
+            vi: 'Bỏ です. Phủ định thì đổi い cuối thành くない, quá khứ thành かった, quá khứ phủ định thành くなかった.'
+          },
+          rows: [
+            {
+              label: { en: 'Affirmative', vi: 'Khẳng định' },
+              polite: { jp: '高いです', ruby: [{ base: '高', reading: 'たか' }] },
+              plain: { jp: '高い', ruby: [{ base: '高', reading: 'たか' }] }
+            },
+            {
+              label: { en: 'Negative', vi: 'Phủ định' },
+              polite: { jp: '高くないです', ruby: [{ base: '高', reading: 'たか' }] },
+              plain: { jp: '高くない', ruby: [{ base: '高', reading: 'たか' }] }
+            },
+            {
+              label: { en: 'Past', vi: 'Quá khứ' },
+              polite: { jp: '高かったです', ruby: [{ base: '高', reading: 'たか' }] },
+              plain: { jp: '高かった', ruby: [{ base: '高', reading: 'たか' }] }
+            },
+            {
+              label: { en: 'Past negative', vi: 'Quá khứ phủ định' },
+              polite: { jp: '高くなかったです', ruby: [{ base: '高', reading: 'たか' }] },
+              plain: { jp: '高くなかった', ruby: [{ base: '高', reading: 'たか' }] }
+            }
+          ]
+        },
+        {
+          title: { en: 'な-adjectives', vi: 'Tính từ な' },
+          summary: {
+            en: 'Change です to だ, じゃありません to じゃない, でした to だった, じゃありませんでした to じゃなかった.',
+            vi: 'Đổi です thành だ, じゃありません thành じゃない, でした thành だった, じゃありませんでした thành じゃなかった.'
+          },
+          rows: [
+            {
+              label: { en: 'Affirmative', vi: 'Khẳng định' },
+              polite: { jp: '暇です', ruby: [{ base: '暇', reading: 'ひま' }] },
+              plain: { jp: '暇だ', ruby: [{ base: '暇', reading: 'ひま' }] }
+            },
+            {
+              label: { en: 'Negative', vi: 'Phủ định' },
+              polite: { jp: '暇じゃありません', ruby: [{ base: '暇', reading: 'ひま' }] },
+              plain: { jp: '暇じゃない', ruby: [{ base: '暇', reading: 'ひま' }] }
+            },
+            {
+              label: { en: 'Past', vi: 'Quá khứ' },
+              polite: { jp: '暇でした', ruby: [{ base: '暇', reading: 'ひま' }] },
+              plain: { jp: '暇だった', ruby: [{ base: '暇', reading: 'ひま' }] }
+            },
+            {
+              label: { en: 'Past negative', vi: 'Quá khứ phủ định' },
+              polite: { jp: '暇じゃありませんでした', ruby: [{ base: '暇', reading: 'ひま' }] },
+              plain: { jp: '暇じゃなかった', ruby: [{ base: '暇', reading: 'ひま' }] }
+            }
+          ]
+        },
+        {
+          title: { en: 'Nouns', vi: 'Danh từ' },
+          summary: {
+            en: 'The same as な-adjectives.',
+            vi: 'Đổi giống tính từ な.'
+          },
+          rows: [
+            {
+              label: { en: 'Affirmative', vi: 'Khẳng định' },
+              polite: {
+                jp: '学生です',
+                ruby: [
+                  { base: '学', reading: 'がく' },
+                  { base: '生', reading: 'せい' }
+                ]
+              },
+              plain: {
+                jp: '学生だ',
+                ruby: [
+                  { base: '学', reading: 'がく' },
+                  { base: '生', reading: 'せい' }
+                ]
+              }
+            },
+            {
+              label: { en: 'Negative', vi: 'Phủ định' },
+              polite: {
+                jp: '学生じゃありません',
+                ruby: [
+                  { base: '学', reading: 'がく' },
+                  { base: '生', reading: 'せい' }
+                ]
+              },
+              plain: {
+                jp: '学生じゃない',
+                ruby: [
+                  { base: '学', reading: 'がく' },
+                  { base: '生', reading: 'せい' }
+                ]
+              }
+            },
+            {
+              label: { en: 'Past', vi: 'Quá khứ' },
+              polite: {
+                jp: '学生でした',
+                ruby: [
+                  { base: '学', reading: 'がく' },
+                  { base: '生', reading: 'せい' }
+                ]
+              },
+              plain: {
+                jp: '学生だった',
+                ruby: [
+                  { base: '学', reading: 'がく' },
+                  { base: '生', reading: 'せい' }
+                ]
+              }
+            },
+            {
+              label: { en: 'Past negative', vi: 'Quá khứ phủ định' },
+              polite: {
+                jp: '学生じゃありませんでした',
+                ruby: [
+                  { base: '学', reading: 'がく' },
+                  { base: '生', reading: 'せい' }
+                ]
+              },
+              plain: {
+                jp: '学生じゃなかった',
+                ruby: [
+                  { base: '学', reading: 'がく' },
+                  { base: '生', reading: 'せい' }
+                ]
+              }
+            }
+          ]
+        }
       ],
       examples: [
+        {
+          jp: '今晩 暇？',
+          romaji: 'Konban hima?',
+          meaning: { en: 'Are you free tonight?', vi: 'Tối nay rảnh không?' },
+          ruby: [
+            { base: '今', reading: 'こん' },
+            { base: '晩', reading: 'ばん' },
+            { base: '暇', reading: 'ひま' }
+          ]
+        },
         {
           jp: 'ご飯 食べる？',
           romaji: 'Gohan taberu?',
@@ -497,8 +667,8 @@ export const n5Lesson20: Lesson = {
       highlights: ['omit'],
       title: { en: 'Dropping particles', vi: 'Lược trợ từ' },
       explanation: {
-        en: 'In casual speech, particles like を、に、は may be dropped when the meaning is clear.',
-        vi: 'Khi nói thân mật, có thể bỏ を、に、は nếu nghĩa vẫn rõ.'
+        en: 'In casual speech, は、が、を and へ are often dropped when the meaning is clear. Keep で、に、から、まで and と: without them the sentence is unclear.',
+        vi: 'Khi nói thân mật, các trợ từ は、が、を、へ thường được bỏ nếu nghĩa vẫn rõ. Các trợ từ で、に、から、まで、と thì giữ lại, vì bỏ đi câu sẽ không rõ nghĩa.'
       },
       examples: [
         {
@@ -506,6 +676,24 @@ export const n5Lesson20: Lesson = {
           romaji: 'Docchi iku?',
           meaning: { en: 'Which way are we going?', vi: 'Đi phía nào?' },
           ruby: [{ base: '行', reading: 'い' }]
+        },
+        {
+          jp: 'あした 京都 行かない？',
+          romaji: 'Ashita Kyōto ikanai?',
+          meaning: {
+            en: 'Do you want to go to Kyoto tomorrow?',
+            vi: 'Mai đi đến Kyoto với tớ không?'
+          },
+          ruby: [
+            { base: '京', reading: 'きょう' },
+            { base: '都', reading: 'と' },
+            { base: '行', reading: 'い' }
+          ]
+        },
+        {
+          jp: 'そこに はさみ ある？',
+          romaji: 'Soko ni hasami aru?',
+          meaning: { en: 'Are there any scissors there?', vi: 'Ở đó có cái kéo không?' }
         },
         {
           jp: 'この 間、田中さんに 電話した？',
@@ -566,6 +754,104 @@ export const n5Lesson20: Lesson = {
           ruby: [
             { base: '忙', reading: 'いそ' },
             { base: '楽', reading: 'たの' }
+          ]
+        }
+      ]
+    },
+    {
+      pattern: 'V-て(い)る',
+      flashcardSentences: [
+        {
+          jp: '辞書、持ってる？',
+          romaji: 'Jisho, motteru?',
+          meaning: {
+            en: 'Do you have a dictionary? (casual)',
+            vi: 'Cậu có từ điển không? (nói thân mật)'
+          },
+          ruby: [
+            { base: '辞', reading: 'じ' },
+            { base: '書', reading: 'しょ' },
+            { base: '持', reading: 'も' }
+          ]
+        },
+        {
+          jp: 'うん、持ってる。',
+          romaji: 'Un, motteru.',
+          meaning: {
+            en: 'Yeah, I do. (answer to "Do you have a dictionary?", casual)',
+            vi: 'Ừ, có. (trả lời câu "Cậu có từ điển không?", nói thân mật)'
+          },
+          ruby: [{ base: '持', reading: 'も' }]
+        },
+        {
+          jp: 'ううん、持ってない。',
+          romaji: 'Uun, mottenai.',
+          meaning: {
+            en: 'No, I don\'t. (answer to "Do you have a dictionary?", casual)',
+            vi: 'Không, tớ không có. (trả lời câu "Cậu có từ điển không?", nói thân mật)'
+          },
+          ruby: [{ base: '持', reading: 'も' }]
+        },
+        {
+          jp: '今 何 してる？',
+          romaji: 'Ima nani shiteru?',
+          meaning: {
+            en: 'What are you doing now? (casual)',
+            vi: 'Giờ cậu đang làm gì đấy? (nói thân mật)'
+          },
+          ruby: [
+            { base: '今', reading: 'いま' },
+            { base: '何', reading: 'なに' }
+          ]
+        }
+      ],
+      answers: {
+        examples: [
+          {
+            jp: 'うん、持ってる。',
+            romaji: 'Un, motteru.',
+            meaning: { en: 'Yeah, I do.', vi: 'Ừ, có.' },
+            ruby: [{ base: '持', reading: 'も' }]
+          },
+          {
+            jp: 'ううん、持ってない。',
+            romaji: 'Uun, mottenai.',
+            meaning: { en: "No, I don't.", vi: 'Không, tớ không có.' },
+            ruby: [{ base: '持', reading: 'も' }]
+          }
+        ],
+        highlights: ['てる', 'てない']
+      },
+      highlights: ['てる', 'てない'],
+      title: { en: 'Dropping い in V-ている', vi: 'Lược い trong V-ている' },
+      explanation: {
+        en: 'In casual speech the い in V-ている is often dropped: 持っている → 持ってる, 持っていない → 持ってない.',
+        vi: 'Khi nói thân mật, い trong V-ている thường được lược: 持っている → 持ってる, 持っていない → 持ってない.'
+      },
+      explanationRuby: [
+        { base: '持', reading: 'も' },
+        { base: '持', reading: 'も' },
+        { base: '持', reading: 'も' },
+        { base: '持', reading: 'も' }
+      ],
+      examples: [
+        {
+          jp: '辞書、持ってる？',
+          romaji: 'Jisho, motteru?',
+          meaning: { en: 'Do you have a dictionary?', vi: 'Cậu có từ điển không?' },
+          ruby: [
+            { base: '辞', reading: 'じ' },
+            { base: '書', reading: 'しょ' },
+            { base: '持', reading: 'も' }
+          ]
+        },
+        {
+          jp: '今 何 してる？',
+          romaji: 'Ima nani shiteru?',
+          meaning: { en: 'What are you doing now?', vi: 'Giờ cậu đang làm gì đấy?' },
+          ruby: [
+            { base: '今', reading: 'いま' },
+            { base: '何', reading: 'なに' }
           ]
         }
       ]
