@@ -224,7 +224,7 @@ export const n5Lesson2: Lesson = {
       kanji: '車',
       romaji: 'kuruma',
       ruby: [{ base: '車', reading: 'くるま' }],
-      meaning: { en: 'car', vi: 'xe hơi' }
+      meaning: { en: 'car (everyday)', vi: 'xe hơi (cách nói thông dụng)' }
     },
     {
       kana: 'じどうしゃ',
@@ -236,7 +236,7 @@ export const n5Lesson2: Lesson = {
         { base: '動', reading: 'どう' },
         { base: '車', reading: 'しゃ' }
       ],
-      meaning: { en: 'automobile', vi: 'xe hơi, ô tô' }
+      meaning: { en: 'automobile (formal)', vi: 'ô tô, xe hơi (cách nói trang trọng)' }
     },
     {
       kana: 'つくえ',
