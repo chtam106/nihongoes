@@ -386,7 +386,7 @@ export const n5Lesson21: Lesson = {
       partOfSpeech: 'adverb',
       kanji: '最近',
       romaji: 'saikin',
-      meaning: { en: 'recently, these days', vi: 'gần đây' },
+      meaning: { en: 'recently, these days', vi: 'dạo này, gần đây (thời gian)' },
       ruby: [
         { base: '最', reading: 'さい' },
         { base: '近', reading: 'きん' }

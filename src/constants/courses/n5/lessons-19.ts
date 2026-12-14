@@ -127,7 +127,7 @@ export const n5Lesson19: Lesson = {
       partOfSpeech: 'noun',
       kanji: 'お茶',
       romaji: 'ocha',
-      meaning: { en: 'tea ceremony', vi: 'trà đạo' },
+      meaning: { en: 'tea ceremony', vi: 'trà đạo, trà' },
       ruby: [{ base: '茶', reading: 'ちゃ' }]
     },
     {

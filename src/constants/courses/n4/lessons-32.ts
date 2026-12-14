@@ -171,7 +171,7 @@ export const n4Lesson32: Lesson = {
       partOfSpeech: 'noun',
       kanji: '先生',
       romaji: 'sensei',
-      meaning: { en: 'doctor (medical)', vi: 'bác sĩ' },
+      meaning: { en: 'doctor (medical)', vi: 'bác sĩ (cách gọi khi đi khám)' },
       ruby: [
         { base: '先', reading: 'せん' },
         { base: '生', reading: 'せい' }

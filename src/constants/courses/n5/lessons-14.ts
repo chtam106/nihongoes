@@ -1487,7 +1487,7 @@ export const n5Lesson14: Lesson = {
           partOfSpeech: 'noun',
           kanji: '片道',
           romaji: 'katamichi',
-          meaning: { en: 'one way', vi: 'một chiều' },
+          meaning: { en: 'one way (ticket, trip)', vi: 'một chiều (vé, đường đi)' },
           ruby: [
             { base: '片', reading: 'かた' },
             { base: '道', reading: 'みち' }
