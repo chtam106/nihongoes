@@ -225,7 +225,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       [{ jp: 'もくようび' }, { meaning: { en: 'Thursday', vi: 'thứ năm' } }],
       [{ jp: 'きんようび' }, { meaning: { en: 'Friday', vi: 'thứ sáu' } }],
       [{ jp: 'どようび' }, { meaning: { en: 'Saturday', vi: 'thứ bảy' } }],
-      [{ jp: 'なんようび' }, { meaning: { en: 'which day?', vi: 'thứ mấy?' } }]
+      [{ jp: 'なんようび' }, { meaning: { en: 'which day?', vi: 'thứ mấy (hỏi ngày trong tuần)' } }]
     ]
   },
   {

@@ -26,7 +26,7 @@ export const n5Lesson5: Lesson = {
       partOfSpeech: 'verb',
       kanji: '来ます',
       romaji: 'kimasu',
-      meaning: { en: 'to come', vi: 'đến' },
+      meaning: { en: 'to come', vi: 'đến (đi đến)' },
       ruby: [{ base: '来', reading: 'き' }]
     },
     {

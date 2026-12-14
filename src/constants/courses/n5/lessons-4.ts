@@ -459,7 +459,7 @@ export const n5Lesson4: Lesson = {
       partOfSpeech: 'noun',
       kanji: '何曜日',
       romaji: "nan'yōbi",
-      meaning: { en: 'what day of the week', vi: 'thứ mấy' },
+      meaning: { en: 'what day of the week', vi: 'thứ mấy (hỏi ngày trong tuần)' },
       ruby: [
         { base: '何', reading: 'なん' },
         { base: '曜', reading: 'よう' },
