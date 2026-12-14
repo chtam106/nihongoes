@@ -176,7 +176,7 @@ export const n5Lesson21: Lesson = {
       partOfSpeech: 'noun',
       kanji: '自動車',
       romaji: 'jidōsha',
-      meaning: { en: 'car, automobile', vi: 'ô tô, xe hơi' },
+      meaning: { en: 'car, automobile (formal)', vi: 'ô tô, xe hơi (cách nói trang trọng)' },
       ruby: [
         { base: '自', reading: 'じ' },
         { base: '動', reading: 'どう' },
