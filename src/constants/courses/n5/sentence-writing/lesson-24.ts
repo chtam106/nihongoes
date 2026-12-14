@@ -264,82 +264,75 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting = {
       ]
     },
     {
-      pattern: 'N が ... (new subject)',
+      pattern: 'N1 は N2 が V',
       items: [
         {
-          prompt: {
-            en: 'I go to the library, but my wife brings the children.',
-            vi: 'Tôi đi đến thư viện, còn vợ dẫn con đến.'
-          },
-          jp: '私は 図書館へ 行きますが、妻が 子供を 連れて 来ます。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '図', reading: 'と' },
-            { base: '書', reading: 'しょ' },
-            { base: '館', reading: 'かん' },
-            { base: '行', reading: 'い' },
-            { base: '妻', reading: 'つま' },
-            { base: '子', reading: 'こ' },
-            { base: '供', reading: 'ども' },
-            { base: '連', reading: 'つ' },
-            { base: '来', reading: 'き' }
-          ]
-        },
-        {
-          prompt: {
-            en: 'Mother is busy, but Father will prepare dinner.',
-            vi: 'Mẹ bận, còn bố sẽ chuẩn bị bữa tối.'
-          },
-          jp: '母は 忙しいですが、父が 晩ごはんの 準備を します。',
+          prompt: { en: 'My mother made this cake.', vi: 'Chiếc bánh này là mẹ tôi làm.' },
+          jp: 'この ケーキは 母が 作りました。',
           ruby: [
             { base: '母', reading: 'はは' },
-            { base: '忙', reading: 'いそ' },
-            { base: '父', reading: 'ちち' },
-            { base: '晩', reading: 'ばん' },
-            { base: '準', reading: 'じゅん' },
-            { base: '備', reading: 'び' }
+            { base: '作', reading: 'つく' }
+          ]
+        },
+        {
+          prompt: { en: 'My father gave me this watch.', vi: 'Chiếc đồng hồ này là bố tôi tặng.' },
+          jp: 'この 時計は 父が くれました。',
+          ruby: [
+            { base: '時', reading: 'と' },
+            { base: '計', reading: 'けい' },
+            { base: '父', reading: 'ちち' }
           ]
         },
         {
           prompt: {
-            en: 'I stay home, but Tanaka sees the guests off.',
-            vi: 'Tôi ở nhà, còn Tanaka tiễn khách.'
+            en: 'My older brother took this photo.',
+            vi: 'Bức ảnh này là anh trai tôi chụp.'
           },
-          jp: '私は うちに いますが、田中さんが お客さんを 送ります。',
+          jp: 'この 写真は 兄が 撮りました。',
           ruby: [
-            { base: '私', reading: 'わたし' },
+            { base: '写', reading: 'しゃ' },
+            { base: '真', reading: 'しん' },
+            { base: '兄', reading: 'あに' },
+            { base: '撮', reading: 'と' }
+          ]
+        },
+        {
+          prompt: {
+            en: 'Mr. Sato explained this word to me.',
+            vi: 'Từ này là anh Sato giải thích cho tôi.'
+          },
+          jp: 'この 言葉は 佐藤さんが 説明して くれました。',
+          ruby: [
+            { base: '言', reading: 'こと' },
+            { base: '葉', reading: 'ば' },
+            { base: '佐', reading: 'さ' },
+            { base: '藤', reading: 'とう' },
+            { base: '説', reading: 'せつ' },
+            { base: '明', reading: 'めい' }
+          ]
+        },
+        {
+          prompt: {
+            en: 'Mr. Tanaka fixed this bicycle for me.',
+            vi: 'Chiếc xe đạp này là anh Tanaka sửa cho tôi.'
+          },
+          jp: 'この 自転車は 田中さんが 直して くれました。',
+          ruby: [
+            { base: '自', reading: 'じ' },
+            { base: '転', reading: 'てん' },
+            { base: '車', reading: 'しゃ' },
             { base: '田', reading: 'た' },
             { base: '中', reading: 'なか' },
-            { base: '客', reading: 'きゃく' },
-            { base: '送', reading: 'おく' }
+            { base: '直', reading: 'なお' }
           ]
         },
         {
-          prompt: {
-            en: 'Yuki is late, but Alex will guide everyone.',
-            vi: 'Yuki đến trễ, còn Alex sẽ hướng dẫn mọi người.'
-          },
-          jp: 'ゆきさんは 遅れますが、アレックスさんが 案内します。',
+          prompt: { en: 'My grandmother made these sweets.', vi: 'Bánh kẹo này là bà tôi làm.' },
+          jp: 'この お菓子は おばあちゃんが 作りました。',
           ruby: [
-            { base: '遅', reading: 'おく' },
-            { base: '案', reading: 'あん' },
-            { base: '内', reading: 'ない' }
-          ]
-        },
-        {
-          prompt: {
-            en: 'I do not drive, but my father will drive the station wagon.',
-            vi: 'Tôi không lái xe, nhưng bố tôi sẽ lái chiếc xe wagon.'
-          },
-          jp: '私は 運転しませんが、父が ワゴン車を 運転します。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '運', reading: 'うん' },
-            { base: '転', reading: 'てん' },
-            { base: '父', reading: 'ちち' },
-            { base: '車', reading: 'しゃ' },
-            { base: '運', reading: 'うん' },
-            { base: '転', reading: 'てん' }
+            { base: '菓', reading: 'か' },
+            { base: '子', reading: 'し' },
+            { base: '作', reading: 'つく' }
           ]
         }
       ]
