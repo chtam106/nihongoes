@@ -887,7 +887,9 @@ export function FlashcardStage({
         />
         {/* Where the word is taught (N5 / Bài 14), across from the buttons; slides with the
             card. A link to that lesson in a new tab; its clicks must not flip the card. */}
-        {card.lesson && (
+        {/* Not on a built-in collection page, which already is one lesson (it passes no
+            collectionId); a review page or a custom collection mixes lessons. */}
+        {card.lesson && !(browseOnly && !collectionId) && (
           <Typography
             component={LocaleLink}
             to={card.lesson.path}
