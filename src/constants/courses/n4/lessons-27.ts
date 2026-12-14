@@ -641,8 +641,8 @@ export const n4Lesson27: Lesson = {
       ],
       answers: {
         explanation: {
-          en: 'With potential verbs the object marker changes from を to が: 日本語を 話します → 日本語が 話せます.',
-          vi: 'Với động từ khả năng, tân ngữ đổi từ を sang が: 日本語を 話します → 日本語が 話せます.'
+          en: 'With potential verbs the object marker changes from を to が. For example: 日本語を 話します → 日本語が 話せます.',
+          vi: 'Với động từ khả năng, tân ngữ đổi từ を sang が. Ví dụ: 日本語を 話します → 日本語が 話せます.'
         },
         explanationRuby: [
           { base: '日', reading: 'に' },
@@ -717,8 +717,8 @@ export const n4Lesson27: Lesson = {
         vi: 'Nhìn/nghe thấy tự nhiên (見えます/聞こえます)'
       },
       explanation: {
-        en: '見えます and 聞こえます describe what comes into sight or hearing without trying: 新幹線から 富士山が 見えます, ラジオの 音が 聞こえます. For intentional looking/listening use 見られます/聞けます.',
-        vi: '見えます và 聞こえます diễn tả cảnh/tiếng tự nhiên vào tầm nhìn/nghe: 新幹線から 富士山が 見えます, ラジオの 音が 聞こえます. Cố ý nhìn/nghe dùng 見られます/聞けます.'
+        en: '見えます and 聞こえます describe what comes into sight or hearing without trying. For example: 新幹線から 富士山が 見えます, ラジオの 音が 聞こえます. For intentional looking/listening use 見られます/聞けます.',
+        vi: '見えます và 聞こえます diễn tả cảnh/tiếng tự nhiên vào tầm nhìn/nghe. Ví dụ: 新幹線から 富士山が 見えます, ラジオの 音が 聞こえます. Cố ý nhìn/nghe dùng 見られます/聞けます.'
       },
       explanationRuby: [
         { base: '見', reading: 'み' },
@@ -802,8 +802,8 @@ export const n4Lesson27: Lesson = {
       highlights: ['が', 'できます'],
       title: { en: 'Completion and creation (できます)', vi: 'Hoàn thành, phát sinh (できます)' },
       explanation: {
-        en: 'できます can mean something comes into existence or is completed: 駅の 前に 大きい スーパーが できました, 時計の 修理は いつ できますか.',
-        vi: 'できます có thể nghĩa phát sinh hoặc hoàn thành: 駅の 前に 大きい スーパーが できました, 時計の 修理は いつ できますか.'
+        en: 'できます can mean something comes into existence or is completed. For example: 駅の 前に 大きい スーパーが できました, 時計の 修理は いつ できますか.',
+        vi: 'できます có thể nghĩa phát sinh hoặc hoàn thành. Ví dụ: 駅の 前に 大きい スーパーが できました, 時計の 修理は いつ できますか.'
       },
       explanationRuby: [
         { base: '駅', reading: 'えき' },
@@ -865,8 +865,8 @@ export const n4Lesson27: Lesson = {
       highlights: ['しか'],
       title: { en: 'Only ~ (しか + negative)', vi: 'Chỉ ~ (しか + phủ định)' },
       explanation: {
-        en: 'しか after a noun or quantity requires a negative predicate and means "only that, nothing else": ローマ字しか 書けません. With が/を objects the particle is dropped; with other particles しか follows them.',
-        vi: 'しか sau danh từ/số lượng đi với vị ngữ phủ định, nghĩa "chỉ có thế": ローマ字しか 書けません. Với が/を thì bỏ trợ từ; trợ từ khác thì しか đứng sau.'
+        en: 'しか after a noun or quantity requires a negative predicate and means "only that, nothing else". For example: ローマ字しか 書けません. With が/を objects the particle is dropped; with other particles しか follows them.',
+        vi: 'しか sau danh từ/số lượng đi với vị ngữ phủ định, nghĩa "chỉ có thế". Ví dụ: ローマ字しか 書けません. Với が/を thì bỏ trợ từ; trợ từ khác thì しか đứng sau.'
       },
       explanationRuby: [
         { base: '字', reading: 'じ' },
@@ -924,8 +924,8 @@ export const n4Lesson27: Lesson = {
       highlights: ['は'],
       title: { en: 'Contrastive は', vi: 'は đối lập' },
       explanation: {
-        en: 'は can mark contrast between two items: ワインは 飲みますが、ビールは 飲みません, きのうは 山が 見えましたが、きょうは 見えません.',
-        vi: 'は đánh dấu đối lập: ワインは 飲みますが、ビールは 飲みません, きのうは 山が 見えましたが、きょうは 見えません.'
+        en: 'は can mark contrast between two items. For example: ワインは 飲みますが、ビールは 飲みません, きのうは 山が 見えましたが、きょうは 見えません.',
+        vi: 'は đánh dấu đối lập. Ví dụ: ワインは 飲みますが、ビールは 飲みません, きのうは 山が 見えましたが、きょうは 見えません.'
       },
       explanationRuby: [
         { base: '飲', reading: 'の' },
@@ -985,8 +985,8 @@ export const n4Lesson27: Lesson = {
       highlights: ['は'],
       title: { en: 'Emphasizing particles with は', vi: 'Nhấn mạnh với は sau trợ từ' },
       explanation: {
-        en: 'When は emphasizes a noun that already has a particle, は follows that particle: 日本では, 天気の いい 日には. With が/を the original particle is dropped.',
-        vi: 'Khi は nhấn mạnh danh từ đã có trợ từ, は đứng sau trợ từ đó: 日本では, 天気の いい 日には. Với が/を thì bỏ trợ từ gốc.'
+        en: 'When は emphasizes a noun that already has a particle, は follows that particle. For example: 日本では, 天気の いい 日には. With が/を the original particle is dropped.',
+        vi: 'Khi は nhấn mạnh danh từ đã có trợ từ, は đứng sau trợ từ đó. Ví dụ: 日本では, 天気の いい 日には. Với が/を thì bỏ trợ từ gốc.'
       },
       explanationRuby: [
         { base: '日', reading: 'に' },

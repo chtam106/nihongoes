@@ -562,16 +562,10 @@ export const n5Lesson18: Lesson = {
       highlights: ['dictionary form'],
       title: { en: 'Dictionary form (plain form)', vi: 'Thể nguyên dạng' },
       explanation: {
-        en: 'The dictionary form is the plain non-past form of a verb, the form you look up in a dictionary: 書きます→書く, 食べます→食べる, 来ます→来る. Friends and family use it in casual speech; this lesson builds ことが できます, 趣味は 〜ことです and まえに on it.',
-        vi: 'Thể nguyên dạng là dạng thân mật không quá khứ của động từ, cũng là dạng tra trong từ điển: 書きます→書く, 食べます→食べる, 来ます→来る. Bạn bè, người nhà dùng thể này khi nói chuyện thân mật; bài này ghép nó vào các mẫu ことが できます, 趣味は 〜ことです và まえに.'
+        en: 'The dictionary form is the plain non-past form of a verb, the form you look up in a dictionary. Friends and family use it in casual speech; this lesson builds ことが できます, 趣味は 〜ことです and まえに on it.',
+        vi: 'Thể nguyên dạng là dạng thân mật không quá khứ của động từ, cũng là dạng tra trong từ điển. Bạn bè, người nhà dùng thể này khi nói chuyện thân mật; bài này ghép nó vào các mẫu ことが できます, 趣味は 〜ことです và まえに.'
       },
       explanationRuby: [
-        { base: '書', reading: 'か' },
-        { base: '書', reading: 'か' },
-        { base: '食', reading: 'た' },
-        { base: '食', reading: 'た' },
-        { base: '来', reading: 'き' },
-        { base: '来', reading: 'く' },
         { base: '趣', reading: 'しゅ' },
         { base: '味', reading: 'み' }
       ],
@@ -646,7 +640,7 @@ export const n5Lesson18: Lesson = {
         vi: 'Nói khả năng (〜ことができます)'
       },
       explanation: {
-        en: 'N が できます expresses ability with a noun of action or skill (運転, 日本語, ピアノ). For verbs, use dictionary form + こと: 漢字を 読むことができます. The particle が marks what you can do.',
+        en: 'N が できます expresses ability with a noun of action or skill (運転, 日本語, ピアノ). For verbs, use dictionary form + こと. For example: 漢字を 読むことができます. The particle が marks what you can do.',
         vi: 'N が できます diễn tả khả năng với danh từ hành động hoặc kỹ năng (運転, 日本語, ピアノ). Với động từ: thể nguyên dạng + こと, ví dụ 漢字を 読むことができます. Trợ từ が đánh dấu việc có thể làm.'
       },
       explanationRuby: [
@@ -758,8 +752,8 @@ export const n5Lesson18: Lesson = {
       highlights: ['私', '趣味', 'は', 'です', 'か'],
       title: { en: 'Talking about hobbies', vi: 'Nói về sở thích' },
       explanation: {
-        en: '私の 趣味は N です states a hobby with a noun (音楽). Use dictionary form + こと for a specific activity: 音楽を 聞く ことです (listening to music).',
-        vi: '私の 趣味は N です nói sở thích bằng danh từ (音楽). Dùng thể nguyên dạng + こと để nói cụ thể hơn: 音楽を 聞く ことです (nghe nhạc).'
+        en: '私の 趣味は N です states a hobby with a noun (音楽). Use dictionary form + こと for a specific activity. For example: 音楽を 聞く ことです (listening to music).',
+        vi: '私の 趣味は N です nói sở thích bằng danh từ (音楽). Dùng thể nguyên dạng + こと để nói cụ thể hơn. Ví dụ: 音楽を 聞く ことです (nghe nhạc).'
       },
       explanationRuby: [
         { base: '私', reading: 'わたし' },

@@ -564,8 +564,8 @@ export const n4Lesson36: Lesson = {
         vi: 'Mục đích với ように (V-nguyên dạng)'
       },
       explanation: {
-        en: 'Dictionary form (or ない form) + ように expresses a purpose, usually with potential or non-volitional verbs: 速く 泳げる ように、毎日 練習しています, 忘れない ように、メモします.',
-        vi: 'Thể từ điển (hoặc thể ない) + ように chỉ mục đích, thường đi với động từ khả năng hoặc động từ không ý chí: 速く 泳げる ように、毎日 練習しています, 忘れない ように、メモします.'
+        en: 'Dictionary form (or ない form) + ように expresses a purpose, usually with potential or non-volitional verbs. For example: 速く 泳げる ように、毎日 練習しています, 忘れない ように、メモします.',
+        vi: 'Thể từ điển (hoặc thể ない) + ように chỉ mục đích, thường đi với động từ khả năng hoặc động từ không ý chí. Ví dụ: 速く 泳げる ように、毎日 練習しています, 忘れない ように、メモします.'
       },
       explanationRuby: [
         { base: '速', reading: 'はや' },
@@ -635,8 +635,8 @@ export const n4Lesson36: Lesson = {
         vi: 'Thay đổi khả năng/thói quen (ようになりました)'
       },
       explanation: {
-        en: 'ように なりました marks a change into a new ability or habit: やっと 自転車に 乗れる ように なりました. For "no longer", use ～なく なりました: 最近 あまり テレビを 見なく なりました.',
-        vi: 'ように なりました đánh dấu sự thay đổi sang khả năng hoặc thói quen mới: やっと 自転車に 乗れる ように なりました. Muốn nói "không còn ~ nữa" thì dùng ～なく なりました: 最近 あまり テレビを 見なく なりました.'
+        en: 'ように なりました marks a change into a new ability or habit. For example: やっと 自転車に 乗れる ように なりました. For "no longer", use ～なく なりました. For example: 最近 あまり テレビを 見なく なりました.',
+        vi: 'ように なりました đánh dấu sự thay đổi sang khả năng hoặc thói quen mới. Ví dụ: やっと 自転車に 乗れる ように なりました. Muốn nói "không còn ~ nữa" thì dùng ～なく なりました. Ví dụ: 最近 あまり テレビを 見なく なりました.'
       },
       explanationRuby: [
         { base: '自', reading: 'じ' },
@@ -724,8 +724,8 @@ export const n4Lesson36: Lesson = {
       highlights: ['ように'],
       title: { en: 'Gentle request with ように', vi: 'Nhờ nhẹ nhàng với ように' },
       explanation: {
-        en: 'ように asks someone to try to do (or not do) something - softer than てください for commands: 野菜を たくさん 食べる ように してください. Do not use for immediate on-the-spot requests like passing salt.',
-        vi: 'ように nhờ cố gắng làm (hoặc không làm) - nhẹ hơn てください: 野菜を たくさん 食べる ように してください. Không dùng khi nhờ ngay tại chỗ như lấy muối.'
+        en: 'ように asks someone to try to do (or not do) something - softer than てください for commands. For example: 野菜を たくさん 食べる ように してください. Do not use for immediate on-the-spot requests like passing salt.',
+        vi: 'ように nhờ cố gắng làm (hoặc không làm) - nhẹ hơn てください. Ví dụ: 野菜を たくさん 食べる ように してください. Không dùng khi nhờ ngay tại chỗ như lấy muối.'
       },
       explanationRuby: [
         { base: '野', reading: 'や' },
@@ -786,8 +786,8 @@ export const n4Lesson36: Lesson = {
         vi: 'Nêu lý do với tính từ な và danh từ (だから)'
       },
       explanation: {
-        en: 'A na-adjective or noun takes だ before から in plain speech and です in polite speech: 静かだから / 静かですから, 雨だから / 雨ですから. Do not say 静かなから. An い-adjective goes straight before から: 高いから.',
-        vi: 'Tính từ な và danh từ thêm だ trước から khi nói thân mật, thêm です khi nói lịch sự: 静かだから / 静かですから, 雨だから / 雨ですから. Không nói 静かなから. Tính từ い thì đặt thẳng trước から: 高いから.'
+        en: 'A na-adjective or noun takes だ before から in plain speech and です in polite speech. For example: 静かだから / 静かですから, 雨だから / 雨ですから. Do not say 静かなから. An い-adjective goes straight before から (高いから).',
+        vi: 'Tính từ な và danh từ thêm だ trước から khi nói thân mật, thêm です khi nói lịch sự. Ví dụ: 静かだから / 静かですから, 雨だから / 雨ですから. Không nói 静かなから. Tính từ い thì đặt thẳng trước から (高いから).'
       },
       explanationRuby: [
         { base: '静', reading: 'しず' },

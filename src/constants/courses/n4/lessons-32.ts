@@ -662,8 +662,8 @@ export const n4Lesson32: Lesson = {
       highlights: ['ほう', 'が', 'いい'],
       title: { en: 'Advice (〜ほうがいいです)', vi: 'Lời khuyên (〜ほうがいいです)' },
       explanation: {
-        en: 'Ta-form or nai-form + ほうが いいです gives advice or a warning. For lighter suggestions use 〜たら いいです (Lesson 26): 毎日 運動した ほうが いいです, お風呂に 入らない ほうが いいですよ.',
-        vi: 'Thể た hoặc ない + ほうが いいです khuyên hoặc cảnh báo. Gợi ý nhẹ hơn dùng 〜たら いいです (Bài 26): 毎日 運動した ほうが いいです, お風呂に 入らない ほうが いいですよ.'
+        en: 'Ta-form or nai-form + ほうが いいです gives advice or a warning. For lighter suggestions use 〜たら いいです (Lesson 26). For example: 毎日 運動した ほうが いいです, お風呂に 入らない ほうが いいですよ.',
+        vi: 'Thể た hoặc ない + ほうが いいです khuyên hoặc cảnh báo. Gợi ý nhẹ hơn dùng 〜たら いいです (Bài 26). Ví dụ: 毎日 運動した ほうが いいです, お風呂に 入らない ほうが いいですよ.'
       },
       explanationRuby: [
         { base: '毎', reading: 'まい' },
@@ -752,8 +752,8 @@ export const n4Lesson32: Lesson = {
       highlights: ['でしょう'],
       title: { en: 'Probable guess (〜でしょう)', vi: 'Suy đoán có lẽ (〜でしょう)' },
       explanation: {
-        en: 'Plain form + でしょう says what you think will probably happen, less sure than a plain statement. Weather forecasts use it a lot: あしたは 雨が 降るでしょう (it will probably rain tomorrow). With a noun or な-adjective drop だ: 雨でしょう. Unlike the rising でしょう of Bài 21, here the tone falls.',
-        vi: 'Thể thường + でしょう nói điều mình nghĩ có lẽ sẽ xảy ra, kém chắc chắn hơn câu khẳng định. Dự báo thời tiết hay dùng mẫu này: あしたは 雨が 降るでしょう (ngày mai có lẽ sẽ mưa). Với danh từ và tính từ な thì bỏ だ: 雨でしょう. Khác với でしょう đọc lên giọng ở bài 21, ở đây đọc xuống giọng.'
+        en: 'Plain form + でしょう says what you think will probably happen, less sure than a plain statement. Weather forecasts use it a lot. For example: あしたは 雨が 降るでしょう (it will probably rain tomorrow). With a noun or な-adjective drop だ. For example: 雨でしょう. Unlike the rising でしょう of Bài 21, here the tone falls.',
+        vi: 'Thể thường + でしょう nói điều mình nghĩ có lẽ sẽ xảy ra, kém chắc chắn hơn câu khẳng định. Dự báo thời tiết hay dùng mẫu này. Ví dụ: あしたは 雨が 降るでしょう (ngày mai có lẽ sẽ mưa). Với danh từ và tính từ な thì bỏ だ. Ví dụ: 雨でしょう. Khác với でしょう đọc lên giọng ở bài 21, ở đây đọc xuống giọng.'
       },
       explanationRuby: [
         { base: '雨', reading: 'あめ' },
@@ -813,8 +813,8 @@ export const n4Lesson32: Lesson = {
       highlights: ['か', 'も', 'し', 'れ'],
       title: { en: 'Possibility (〜かもしれません)', vi: 'Khả năng (〜かもしれません)' },
       explanation: {
-        en: 'Plain form + かもしれません means "might": the speaker thinks it is possible, but is less sure than with でしょう. 約束の 時間に 間に 合わないかも しれません (I might not make it in time). With a noun or な-adjective drop だ: 雨かもしれません.',
-        vi: 'Thể thường + かもしれません nghĩa là "có thể", "biết đâu": người nói thấy có khả năng nhưng kém chắc chắn hơn でしょう. 約束の 時間に 間に 合わないかも しれません (có thể tôi không đến kịp giờ hẹn). Với danh từ và tính từ な thì bỏ だ: 雨かもしれません.'
+        en: 'Plain form + かもしれません means "might": the speaker thinks it is possible, but is less sure than with でしょう. For example: 約束の 時間に 間に 合わないかも しれません (I might not make it in time). With a noun or な-adjective drop だ. For example: 雨かもしれません.',
+        vi: 'Thể thường + かもしれません nghĩa là "có thể", "biết đâu": người nói thấy có khả năng nhưng kém chắc chắn hơn でしょう. Ví dụ: 約束の 時間に 間に 合わないかも しれません (có thể tôi không đến kịp giờ hẹn). Với danh từ và tính từ な thì bỏ だ. Ví dụ: 雨かもしれません.'
       },
       explanationRuby: [
         { base: '約', reading: 'やく' },
@@ -884,8 +884,8 @@ export const n4Lesson32: Lesson = {
       highlights: ['ましょう'],
       title: { en: 'Let us do (〜ましょう)', vi: 'Hãy làm (〜ましょう)' },
       explanation: {
-        en: 'V-ます + ましょう states the speaker will do something (more decisive than 〜ましょうか): ちょっと 調べましょう.',
-        vi: 'V-ます + ましょう nói người nói sẽ làm (quyết đoán hơn 〜ましょうか): ちょっと 調べましょう.'
+        en: 'V-ます + ましょう states the speaker will do something (more decisive than 〜ましょうか). For example: ちょっと 調べましょう.',
+        vi: 'V-ます + ましょう nói người nói sẽ làm (quyết đoán hơn 〜ましょうか). Ví dụ: ちょっと 調べましょう.'
       },
       explanationRuby: [{ base: '調', reading: 'しら' }],
       examples: []
@@ -912,8 +912,8 @@ export const n4Lesson32: Lesson = {
       highlights: ['で'],
       title: { en: 'Within a limit (量詞 + で)', vi: 'Trong giới hạn (lượng từ + で)' },
       explanation: {
-        en: 'Quantifier + で marks a time or amount limit: 30分で 行けますか, 3万円で 買えますか.',
-        vi: 'Lượng từ + で đánh dấu giới hạn thời gian hoặc số lượng: 30分で 行けますか, 3万円で 買えますか.'
+        en: 'Quantifier + で marks a time or amount limit. For example: 30分で 行けますか, 3万円で 買えますか.',
+        vi: 'Lượng từ + で đánh dấu giới hạn thời gian hoặc số lượng. Ví dụ: 30分で 行けますか, 3万円で 買えますか.'
       },
       explanationRuby: [
         { base: '分', reading: 'ぷん' },
@@ -954,8 +954,8 @@ export const n4Lesson32: Lesson = {
       highlights: ['なに', 'か', 'こと'],
       title: { en: 'Something + adjective + こと', vi: 'なにか + tính từ + こと' },
       explanation: {
-        en: 'Use 何か + adjective + こと (not 心配な 何か): 何か 心配な ことが ありますか. Similar: 何か ～もの, どこか ～ところ.',
-        vi: 'Dùng 何か + tính từ + こと (không nói 心配な 何か): 何か 心配な ことが ありますか. Tương tự: 何か ～もの, どこか ～ところ.'
+        en: 'Use 何か + adjective + こと (not 心配な 何か). For example: 何か 心配な ことが ありますか. Similar: 何か ～もの, どこか ～ところ.',
+        vi: 'Dùng 何か + tính từ + こと (không nói 心配な 何か). Ví dụ: 何か 心配な ことが ありますか. Tương tự: 何か ～もの, どこか ～ところ.'
       },
       explanationRuby: [
         { base: '何', reading: 'なに' },

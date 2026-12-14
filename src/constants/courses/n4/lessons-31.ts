@@ -645,8 +645,8 @@ export const n4Lesson31: Lesson = {
       highlights: ['と', '思'],
       title: { en: 'Ongoing intention (〜と思っています)', vi: 'Ý định đã có (〜と思っています)' },
       explanation: {
-        en: 'Volitional + と思っています expresses a plan formed earlier that continues now: 週末は 海へ 行こうと 思っています. Use と思います for a decision just made.',
-        vi: 'Thể ý định + と思っています diễn tả kế hoạch đã hình thành và vẫn giữ: 週末は 海へ 行こうと 思っています. と思います dùng khi vừa quyết định.'
+        en: 'Volitional + と思っています expresses a plan formed earlier that continues now. For example: 週末は 海へ 行こうと 思っています. Use と思います for a decision just made.',
+        vi: 'Thể ý định + と思っています diễn tả kế hoạch đã hình thành và vẫn giữ. Ví dụ: 週末は 海へ 行こうと 思っています. と思います dùng khi vừa quyết định.'
       },
       explanationRuby: [
         { base: '思', reading: 'おも' },
@@ -710,8 +710,8 @@ export const n4Lesson31: Lesson = {
       highlights: ['つもり'],
       title: { en: 'Firm intention (つもりです)', vi: 'Ý định chắc chắn (つもりです)' },
       explanation: {
-        en: 'Dictionary form (or ない) + つもりです states a firm plan: 国へ 帰っても、日本語の 勉強を 続ける つもりです, あしたからは たばこを 吸わない つもりです.',
-        vi: 'Thể nguyên dạng (hoặc ない) + つもりです nói ý định rõ ràng: 国へ 帰っても、日本語の 勉強を 続ける つもりです, あしたからは たばこを 吸わない つもりです.'
+        en: 'Dictionary form (or ない) + つもりです states a firm plan. For example: 国へ 帰っても、日本語の 勉強を 続ける つもりです, あしたからは たばこを 吸わない つもりです.',
+        vi: 'Thể nguyên dạng (hoặc ない) + つもりです nói ý định rõ ràng. Ví dụ: 国へ 帰っても、日本語の 勉強を 続ける つもりです, あしたからは たばこを 吸わない つもりです.'
       },
       explanationRuby: [
         { base: '国', reading: 'くに' },
@@ -787,8 +787,8 @@ export const n4Lesson31: Lesson = {
       highlights: ['予', '定'],
       title: { en: 'Schedule (予定です)', vi: 'Kế hoạch (予定です)' },
       explanation: {
-        en: 'Dictionary form or noun + の + 予定です gives a schedule: 7月の 終わりに ドイツへ 出張する 予定です.',
-        vi: 'Thể nguyên dạng hoặc danh từ + の + 予定です nói lịch trình: 7月の 終わりに ドイツへ 出張する 予定です.'
+        en: 'Dictionary form or noun + の + 予定です gives a schedule. For example: 7月の 終わりに ドイツへ 出張する 予定です.',
+        vi: 'Thể nguyên dạng hoặc danh từ + の + 予定です nói lịch trình. Ví dụ: 7月の 終わりに ドイツへ 出張する 予定です.'
       },
       explanationRuby: [
         { base: '予', reading: 'よ' },
@@ -857,8 +857,8 @@ export const n4Lesson31: Lesson = {
       highlights: ['まだ', 'て', 'い', 'ません'],
       title: { en: 'Not yet (まだ〜ていません)', vi: 'Chưa xong (まだ〜ていません)' },
       explanation: {
-        en: 'まだ V-て いません: V has not happened yet, but is expected to. It is the "no" answer to もう V-ましたか: レポートは まだ 書いて いません (I have not written the report yet). Do not use 書きませんでした here: that means "I did not write it" at some past time, with no sense of "yet". Short answer: いいえ、まだです.',
-        vi: 'まだ V-て いません: V chưa xảy ra, nhưng dự định sẽ làm. Đây là câu trả lời "chưa" cho câu hỏi もう V-ましたか: レポートは まだ 書いて いません (tôi vẫn chưa viết báo cáo). Không dùng 書きませんでした ở đây: câu đó nghĩa là "đã không viết" vào một lúc trong quá khứ, không có ý "chưa". Trả lời ngắn: いいえ、まだです.'
+        en: 'まだ V-て いません: V has not happened yet, but is expected to. It is the "no" answer to もう V-ましたか. For example: レポートは まだ 書いて いません (I have not written the report yet). Do not use 書きませんでした here: that means "I did not write it" at some past time, with no sense of "yet". Short answer: いいえ、まだです.',
+        vi: 'まだ V-て いません: V chưa xảy ra, nhưng dự định sẽ làm. Đây là câu trả lời "chưa" cho câu hỏi もう V-ましたか. Ví dụ: レポートは まだ 書いて いません (tôi vẫn chưa viết báo cáo). Không dùng 書きませんでした ở đây: câu đó nghĩa là "đã không viết" vào một lúc trong quá khứ, không có ý "chưa". Trả lời ngắn: いいえ、まだです.'
       },
       explanationRuby: [
         { base: '書', reading: 'か' },
@@ -903,8 +903,8 @@ export const n4Lesson31: Lesson = {
       highlights: [],
       title: { en: 'Verb stem as noun', vi: 'Gốc ます làm danh từ' },
       explanation: {
-        en: 'The ます-stem can function as a noun: 帰り, 休み, 遊び, 答え, 申し込み, 楽しみ.',
-        vi: 'Gốc ます có thể làm danh từ: 帰り, 休み, 遊び, 答え, 申し込み, 楽しみ.'
+        en: 'The ます-stem can function as a noun. For example: 帰り, 休み, 遊び, 答え, 申し込み, 楽しみ.',
+        vi: 'Gốc ます có thể làm danh từ. Ví dụ: 帰り, 休み, 遊び, 答え, 申し込み, 楽しみ.'
       },
       explanationRuby: [
         { base: '帰', reading: 'かえ' },

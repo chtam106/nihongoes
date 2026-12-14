@@ -988,7 +988,7 @@ export const n4Lesson42: Lesson = {
         vi: 'Tác nhân bị động sáng tạo (〜によって)'
       },
       explanation: {
-        en: 'With passive verbs of creation or invention (書きます, 発明します, 発見します, etc.), the agent takes によって instead of に: チキンラーメンは 安藤百福によって 発明されました.',
+        en: 'With passive verbs of creation or invention (書きます, 発明します, 発見します, etc.), the agent takes によって instead of に. For example: チキンラーメンは 安藤百福によって 発明されました.',
         vi: 'Với động từ bị động biểu thị sáng tạo/phát minh (書きます, 発明します, 発見します, v.v.), tác nhân dùng によって thay cho に.'
       },
       explanationRuby: [

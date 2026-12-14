@@ -1,3 +1,4 @@
+import { routes } from '@/constants/routes.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
 /** Minna no Nihongo Shokyu I - Lesson 19 (た形, たことがある, たりたり, なる). */
@@ -457,6 +458,13 @@ export const n5Lesson19: Lesson = {
         { base: '来', reading: 'き' },
         { base: '来', reading: 'き' }
       ],
+      link: {
+        href: `${routes.practice.verbs.te}#guide`,
+        label: {
+          en: 'How to change the ます form to the て form',
+          vi: 'Xem cách đổi từ thể ます sang thể て'
+        }
+      },
       examples: [
         {
           jp: '相撲を 見ました。',

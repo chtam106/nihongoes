@@ -664,8 +664,8 @@ export const n4Lesson38: Lesson = {
       highlights: ['の'],
       title: { en: 'Nominalizing verbs with の', vi: 'Danh từ hóa động từ với の' },
       explanation: {
-        en: 'Plain form + の turns an action into a noun phrase: 絵を 描く のは 楽しい. More specific than a bare verb as topic: 絵を 描くの vs 絵を 描く.',
-        vi: 'Nguyên dạng + の biến hành động thành cụm danh từ: 絵を 描く のは 楽しい. Cụ thể hơn khi làm chủ đề so với chỉ dùng động từ.'
+        en: 'Plain form + の turns an action into a noun phrase. For example: 絵を 描く のは 楽しい. More specific than a bare verb as topic: 絵を 描くの vs 絵を 描く.',
+        vi: 'Nguyên dạng + の biến hành động thành cụm danh từ. Ví dụ: 絵を 描く のは 楽しい. Cụ thể hơn khi làm chủ đề so với chỉ dùng động từ.'
       },
       explanationRuby: [
         { base: '絵', reading: 'え' },
@@ -740,8 +740,8 @@ export const n4Lesson38: Lesson = {
       highlights: ['の', 'が'],
       title: { en: 'の with skill/like adjectives', vi: 'の với tính từ thích/giỏi/dở' },
       explanation: {
-        en: 'Use の when the adjective describes an activity: 花を 育てる のが 上手, 歌を 歌う のが 下手. Adjectives include 好き, 嫌い, 上手, 下手, 得意, 苦手.',
-        vi: 'Dùng の khi tính từ mô tả hoạt động: 花を 育てる のが 上手, 歌を 歌う のが 下手. Gồm 好き, 嫌い, 上手, 下手, 得意, 苦手.'
+        en: 'Use の when the adjective describes an activity. For example: 花を 育てる のが 上手, 歌を 歌う のが 下手. Adjectives include 好き, 嫌い, 上手, 下手, 得意, 苦手.',
+        vi: 'Dùng の khi tính từ mô tả hoạt động. Ví dụ: 花を 育てる のが 上手, 歌を 歌う のが 下手. Gồm 好き, 嫌い, 上手, 下手, 得意, 苦手.'
       },
       explanationRuby: [
         { base: '花', reading: 'はな' },
@@ -825,8 +825,8 @@ export const n4Lesson38: Lesson = {
         vi: 'Thói quen với の (なれます, 忘れます)'
       },
       explanation: {
-        en: 'の turns a verb into a noun before 慣れます (get used to, with に) and 忘れます (forget, with を): 朝 早く 起きる のに 慣れました, 車の 窓を 閉める のを 忘れました.',
-        vi: 'の biến động từ thành danh từ trước 慣れます (quen với, dùng に) và 忘れます (quên, dùng を): 朝 早く 起きる のに 慣れました, 車の 窓を 閉める のを 忘れました.'
+        en: 'の turns a verb into a noun before 慣れます (get used to, with に) and 忘れます (forget, with を). For example: 朝 早く 起きる のに 慣れました, 車の 窓を 閉める のを 忘れました.',
+        vi: 'の biến động từ thành danh từ trước 慣れます (quen với, dùng に) và 忘れます (quên, dùng を). Ví dụ: 朝 早く 起きる のに 慣れました, 車の 窓を 閉める のを 忘れました.'
       },
       explanationRuby: [
         { base: '慣', reading: 'な' },
@@ -895,8 +895,8 @@ export const n4Lesson38: Lesson = {
       highlights: ['知', 'て', 'い', 'ます', 'か'],
       title: { en: 'Do you know...? (知っていますか)', vi: 'Anh/chị có biết...? (知っていますか)' },
       explanation: {
-        en: 'Plain form + の を 知っていますか asks whether the listener knows a fact: 田中さんが 結婚した のを 知っていますか. Answer with はい、知っています or いいえ、知りませんでした.',
-        vi: 'Thể thường + の を 知っていますか hỏi người nghe có biết một sự việc không: 田中さんが 結婚した のを 知っていますか. Trả lời: はい、知っています hoặc いいえ、知りませんでした.'
+        en: 'Plain form + の を 知っていますか asks whether the listener knows a fact. For example: 田中さんが 結婚した のを 知っていますか. Answer with はい、知っています or いいえ、知りませんでした.',
+        vi: 'Thể thường + の を 知っていますか hỏi người nghe có biết một sự việc không. Ví dụ: 田中さんが 結婚した のを 知っていますか. Trả lời: はい、知っています hoặc いいえ、知りませんでした.'
       },
       explanationRuby: [
         { base: '知', reading: 'し' },
@@ -979,8 +979,8 @@ export const n4Lesson38: Lesson = {
       highlights: ['時'],
       title: { en: 'When (時)', vi: 'Khi (時)' },
       explanation: {
-        en: '時 ("when") follows the plain form or N の. The tense before 時 tells whether that action is already done: 日本に 来る 時 (on the way, before arriving), 日本に 来た 時 (after arriving in Japan). A noun takes の: 小学校の 時 (when I was in elementary school).',
-        vi: '時 ("khi") đứng sau thể thường hoặc N の. Thì của động từ trước 時 cho biết việc đó đã xong chưa: 日本に 来る 時 (lúc đang trên đường sang, chưa đến), 日本に 来た 時 (lúc đã đến Nhật). Danh từ thì thêm の: 小学校の 時 (hồi học tiểu học).'
+        en: '時 ("when") follows the plain form or N の. The tense before 時 tells whether that action is already done. For example: 日本に 来る 時 (on the way, before arriving), 日本に 来た 時 (after arriving in Japan). A noun takes の: 小学校の 時 (when I was in elementary school).',
+        vi: '時 ("khi") đứng sau thể thường hoặc N の. Thì của động từ trước 時 cho biết việc đó đã xong chưa. Ví dụ: 日本に 来る 時 (lúc đang trên đường sang, chưa đến), 日本に 来た 時 (lúc đã đến Nhật). Danh từ thì thêm の. Ví dụ: 小学校の 時 (hồi học tiểu học).'
       },
       explanationRuby: [
         { base: '時', reading: 'とき' },
@@ -1039,8 +1039,8 @@ export const n4Lesson38: Lesson = {
       highlights: ['の', 'に'],
       title: { en: 'Contrast with のに', vi: 'Đối lập với のに' },
       explanation: {
-        en: 'のに joins two clauses when the outcome goes against expectations, often with regret or frustration: 約束した のに、来ませんでした.',
-        vi: 'のに nối hai vế khi kết quả trái với mong đợi, thường kèm cảm giác tiếc nuối hay bất mãn: 約束した のに、来ませんでした.'
+        en: 'のに joins two clauses when the outcome goes against expectations, often with regret or frustration. For example: 約束した のに、来ませんでした.',
+        vi: 'のに nối hai vế khi kết quả trái với mong đợi, thường kèm cảm giác tiếc nuối hay bất mãn. Ví dụ: 約束した のに、来ませんでした.'
       },
       explanationRuby: [
         { base: '約', reading: 'やく' },

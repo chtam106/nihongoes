@@ -660,8 +660,8 @@ export const n4Lesson29: Lesson = {
       highlights: ['て', 'い', 'ます'],
       title: { en: 'Resulting states (V-ています)', vi: 'Trạng thái kết quả (V-ています)' },
       explanation: {
-        en: 'For intransitive change-of-state verbs, V-ています describes the current result: 窓が 割れています (the window is broken). Use が for immediate observation; は when the topic is already established: この いすは 壊れています.',
-        vi: 'Với động từ tự động biểu thị biến đổi, V-ています mô tả trạng thái hiện tại: 窓が 割れています. Dùng が khi quan sát trực tiếp; は khi chủ đề đã rõ: この いすは 壊れています.'
+        en: 'For intransitive change-of-state verbs, V-ています describes the current result. For example: 窓が 割れています (the window is broken). Use が for immediate observation; は when the topic is already established. For example: この いすは 壊れています.',
+        vi: 'Với động từ tự động biểu thị biến đổi, V-ています mô tả trạng thái hiện tại. Ví dụ: 窓が 割れています. Dùng が khi quan sát trực tiếp; は khi chủ đề đã rõ. Ví dụ: この いすは 壊れています.'
       },
       explanationRuby: [
         { base: '窓', reading: 'まど' },
@@ -745,8 +745,8 @@ export const n4Lesson29: Lesson = {
         vi: 'Hoàn thành hoặc tiếc nuối (V-てしまいました)'
       },
       explanation: {
-        en: 'V-てしまいました can mean finishing completely: みんなで 飲んで しまいました. It can also express regret or something done unintentionally: パスポートを なくして しまいました.',
-        vi: 'V-てしまいました có thể nghĩa làm xong hẳn: みんなで 飲んで しまいました. Cũng diễn tả tiếc nuối hoặc việc xảy ra ngoài ý muốn: パスポートを なくして しまいました.'
+        en: 'V-てしまいました can mean finishing completely. For example: みんなで 飲んで しまいました. It can also express regret or something done unintentionally. For example: パスポートを なくして しまいました.',
+        vi: 'V-てしまいました có thể nghĩa làm xong hẳn. Ví dụ: みんなで 飲んで しまいました. Cũng diễn tả tiếc nuối hoặc việc xảy ra ngoài ý muốn. Ví dụ: パスポートを なくして しまいました.'
       },
       explanationRuby: [
         { base: '飲', reading: 'の' },
@@ -822,8 +822,8 @@ export const n4Lesson29: Lesson = {
       highlights: ['に'],
       title: { en: 'Destination with に', vi: 'Đích đến với に' },
       explanation: {
-        en: 'に can replace へ to mark a destination with 行きます, 来ます, and 帰ります: 交番に 行かないと.',
-        vi: 'に có thể thay へ đánh dấu đích đến với 行きます, 来ます, 帰ります: 交番に 行かないと.'
+        en: 'に can replace へ to mark a destination with 行きます, 来ます, and 帰ります. For example: 交番に 行かないと.',
+        vi: 'に có thể thay へ đánh dấu đích đến với 行きます, 来ます, 帰ります. Ví dụ: 交番に 行かないと.'
       },
       explanationRuby: [
         { base: '行', reading: 'い' },
@@ -877,8 +877,8 @@ export const n4Lesson29: Lesson = {
       highlights: ['それ', 'その', 'そう'],
       title: { en: 'Referring back (それ/その/そう)', vi: 'Tham chiếu lại (それ/その/そう)' },
       explanation: {
-        en: 'In conversation, それ refers to what the other person just said; その + noun refers to something just mentioned; そう confirms you will act as suggested: そう します.',
-        vi: 'Trong hội thoại, それ chỉ điều vừa nói; その + danh từ chỉ điều vừa nhắc; そう xác nhận sẽ làm theo gợi ý: そう します.'
+        en: 'In conversation, それ refers to what the other person just said; その + noun refers to something just mentioned; そう confirms you will act as suggested. For example: そう します.',
+        vi: 'Trong hội thoại, それ chỉ điều vừa nói; その + danh từ chỉ điều vừa nhắc; そう xác nhận sẽ làm theo gợi ý. Ví dụ: そう します.'
       },
       examples: [
         {
@@ -972,8 +972,8 @@ export const n4Lesson29: Lesson = {
       highlights: ['どこ', 'か'],
       title: { en: 'Somewhere (どこかで/に)', vi: 'Ở đâu đó (どこかで/に)' },
       explanation: {
-        en: 'After どこか, particles を and へ may be dropped, but で and に are kept: どこかで 財布を 落としました, どこかに 電話が ありますか.',
-        vi: 'Sau どこか có thể lược を, へ nhưng giữ で, に: どこかで 財布を 落としました, どこかに 電話が ありますか.'
+        en: 'After どこか, particles を and へ may be dropped, but で and に are kept. For example: どこかで 財布を 落としました, どこかに 電話が ありますか.',
+        vi: 'Sau どこか có thể lược を, へ nhưng giữ で, に. Ví dụ: どこかで 財布を 落としました, どこかに 電話が ありますか.'
       },
       explanationRuby: [
         { base: '財', reading: 'さい' },

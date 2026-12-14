@@ -255,7 +255,8 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
           ruby={point.explanationRuby}
           variant="body2"
           color="text.secondary"
-          sx={{ mb: point.examples.length > 0 || point.link ? 1.5 : 0 }}
+          // `\n` in an explanation starts a new line (one line per word class).
+          sx={{ whiteSpace: 'pre-line', mb: point.examples.length > 0 || point.link ? 1.5 : 0 }}
         />
         {point.link && (
           <Typography variant="body2" sx={{ mb: point.examples.length > 0 ? 1.5 : 0 }}>

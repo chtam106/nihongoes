@@ -855,8 +855,8 @@ export const n5Lesson10: Lesson = {
       highlights: ['の', 'に', 'あります'],
       title: { en: 'Relative position (N1 の N2)', vi: 'Vị trí tương đối (N1 の N2)' },
       explanation: {
-        en: 'Use a location noun after の to show position: 机の上 (on the desk), 銀行の隣 (next to the bank). Add に before あります/います. With 近く you can also use で for where an action happened.',
-        vi: 'Dùng danh từ vị trí sau の: 机の上 (trên bàn), 銀行の隣 (cạnh ngân hàng). Thêm に trước あります/います. Với 近く có thể dùng で để chỉ nơi hành động xảy ra.'
+        en: 'Use a location noun after の to show position. For example: 机の上 (on the desk), 銀行の隣 (next to the bank). Add に before あります/います. With 近く you can also use で for where an action happened.',
+        vi: 'Dùng danh từ vị trí sau の để chỉ vị trí. Ví dụ: 机の上 (trên bàn), 銀行の隣 (cạnh ngân hàng). Thêm に trước あります/います. Với 近く có thể dùng で để chỉ nơi hành động xảy ra.'
       },
       explanationRuby: [
         { base: '机', reading: 'つくえ' },

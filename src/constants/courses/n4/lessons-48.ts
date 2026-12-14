@@ -400,8 +400,8 @@ export const n4Lesson48: Lesson = {
       highlights: ['させ'],
       title: { en: 'Causative form (V-させる)', vi: 'Thể sai khiến (V-させる)' },
       explanation: {
-        en: 'The causative means make or let someone do something. Group I: かきます→かかせます; Group II: たべます→たべさせます; 来ます→来させます (read こさせます); します→させます. Causative verbs conjugate like Group II. A person of lower status does not use the causative toward a superior - use 〜て いただきます or 〜て もらいます instead.',
-        vi: 'Thể sai khiến: bắt hoặc cho ai làm gì. Nhóm I: かきます→かかせます; nhóm II: たべます→たべさせます; 来ます→来させます (đọc là こさせます); します→させます. Chia như động từ nhóm II. Người cấp dưới không dùng sai khiến với cấp trên - dùng 〜て いただきます hoặc 〜て もらいます.'
+        en: 'The causative means make or let someone do something. Causative verbs then conjugate like Group II. A person of lower status does not use the causative toward a superior - use 〜て いただきます or 〜て もらいます instead.\n- Group I: change the sound before ます from the い row to the あ row and add せます (かきます → かかせます); い becomes わ (かいます → かわせます).\n- Group II: drop ます and add させます (たべます → たべさせます).\n- Group III: します → させます, 来ます → 来させます (read こさせます).',
+        vi: 'Thể sai khiến: bắt hoặc cho ai làm gì. Sau khi đổi, động từ chia tiếp như nhóm II. Người cấp dưới không dùng sai khiến với cấp trên - dùng 〜て いただきます hoặc 〜て もらいます.\n- Nhóm I: đổi âm trước ます từ hàng い sang hàng あ rồi thêm せます (かきます → かかせます). Riêng い thì đổi thành わ (かいます → かわせます).\n- Nhóm II: bỏ ます, thêm させます (たべます → たべさせます).\n- Nhóm III: します → させます, 来ます → 来させます (đọc là こさせます).'
       },
       explanationRuby: [
         { base: '来', reading: 'き' },
@@ -463,8 +463,8 @@ export const n4Lesson48: Lesson = {
         vi: 'Trợ từ đối tượng bị sai khiến (を / に)'
       },
       explanation: {
-        en: 'With an intransitive base verb, mark the person with を: 子どもを 早く 起きさせます. With a transitive base verb, mark the person with に and the object with を: 娘に 朝ごはんの 準備を 手伝わせます. When movement passes through a place marked by を, the causee takes に: 子どもに 道の 右側を 歩かせます.',
-        vi: 'Với động từ nội động, đối tượng bị sai khiến dùng を: 子どもを 早く 起きさせます. Với động từ ngoại động, người dùng に, tân ngữ dùng を: 娘に 朝ごはんの 準備を 手伝わせます. Khi di chuyển qua nơi chấm を, người bị sai khiến dùng に: 子どもに 道の 右側を 歩かせます.'
+        en: 'With an intransitive base verb, mark the person with を. For example: 子どもを 早く 起きさせます. With a transitive base verb, mark the person with に and the object with を. For example: 娘に 朝ごはんの 準備を 手伝わせます. When movement passes through a place marked by を, the causee takes に. For example: 子どもに 道の 右側を 歩かせます.',
+        vi: 'Với động từ nội động, đối tượng bị sai khiến dùng を. Ví dụ: 子どもを 早く 起きさせます. Với động từ ngoại động, người dùng に, tân ngữ dùng を. Ví dụ: 娘に 朝ごはんの 準備を 手伝わせます. Khi di chuyển qua nơi chấm を, người bị sai khiến dùng に. Ví dụ: 子どもに 道の 右側を 歩かせます.'
       },
       explanationRuby: [
         { base: '子', reading: 'こ' },
