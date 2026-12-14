@@ -361,8 +361,9 @@ export function SelectionSave() {
     });
   };
 
+  /** The selected text, or on a card its Japanese (the word, phrase, kanji or example word). */
   const copySelection = () => {
-    const text = menu?.copyText;
+    const text = menu?.copyText ?? (menu?.card ? menu.askText : '');
 
     setMenu(null);
 
@@ -478,7 +479,7 @@ export function SelectionSave() {
               )}
             </MenuItem>
           )}
-          {menu.copyText && (
+          {(menu.copyText || (menu.card && menu.askText)) && (
             <MenuItem onClick={copySelection} sx={STUDY_MENU_ITEM_SX}>
               {t('flashcards.contextCopy')}
             </MenuItem>

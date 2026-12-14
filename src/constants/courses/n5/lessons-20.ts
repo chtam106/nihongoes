@@ -102,7 +102,10 @@ export const n5Lesson20: Lesson = {
       kana: 'サラリーマン',
       partOfSpeech: 'noun',
       romaji: 'sararīman',
-      meaning: { en: 'office worker, salaried employee', vi: 'nhân viên văn phòng' }
+      meaning: {
+        en: 'salaried worker, company employee',
+        vi: 'người làm công ăn lương (thường ở công ty)'
+      }
     },
     {
       kana: 'ことば',
@@ -467,7 +470,7 @@ export const n5Lesson20: Lesson = {
         {
           jp: '僕は サラリーマンだ。',
           romaji: 'Boku wa sararīman da.',
-          meaning: { en: 'I am an office worker.', vi: 'Tôi là nhân viên văn phòng.' },
+          meaning: { en: "I'm a salaried worker.", vi: 'Tôi là người làm công ăn lương.' },
           ruby: [{ base: '僕', reading: 'ぼく' }]
         }
       ]

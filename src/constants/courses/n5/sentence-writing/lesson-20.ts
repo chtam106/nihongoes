@@ -19,8 +19,8 @@ export const n5Lesson20SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Tanaka is an office worker.',
-            vi: 'Tanaka là nhân viên văn phòng.'
+            en: 'Tanaka is a salaried worker.',
+            vi: 'Tanaka là người làm công ăn lương.'
           },
           jp: '田中くんは サラリーマンだ。',
           ruby: [
