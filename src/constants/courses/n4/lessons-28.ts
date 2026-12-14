@@ -708,17 +708,9 @@ export const n4Lesson28: Lesson = {
       highlights: ['ながら'],
       title: { en: 'Doing two things at once (V-ながら)', vi: 'Vừa ... vừa ... (V-ながら)' },
       explanation: {
-        en: 'Attach ながら to the ます-stem of V1 to show the same person does V2 while doing V1. V2 is the main action. It can also describe two ongoing states over a longer period. For example: 働きながら 日本語を 勉強しています.',
-        vi: 'Gắn ながら vào gốc ます của V1 để cùng một người vừa làm V1 vừa làm V2; V2 là hành động chính. Cũng mô tả hai trạng thái kéo dài. Ví dụ: 働きながら 日本語を 勉強しています.'
+        en: 'Attach ながら to the ます-stem of V1 to show the same person does V2 while doing V1. V2 is the main action. It can also describe two ongoing states over a longer period.',
+        vi: 'Gắn ながら vào gốc ます của V1 để cùng một người vừa làm V1 vừa làm V2; V2 là hành động chính. Cũng mô tả hai trạng thái kéo dài.'
       },
-      explanationRuby: [
-        { base: '働', reading: 'はたら' },
-        { base: '日', reading: 'に' },
-        { base: '本', reading: 'ほん' },
-        { base: '語', reading: 'ご' },
-        { base: '勉', reading: 'べん' },
-        { base: '強', reading: 'きょう' }
-      ],
       examples: [
         {
           jp: '音楽を 聞きながら 食事します。',
@@ -763,16 +755,9 @@ export const n4Lesson28: Lesson = {
       ],
       answers: {
         explanation: {
-          en: 'When asked whether you do two things at once, you can deny with とき. For example: 勉強する ときは、音楽を 聞きません.',
-          vi: 'Khi bị hỏi có vừa làm hai việc không, có thể phủ định với とき. Ví dụ: 勉強する ときは、音楽を 聞きません.'
+          en: 'When asked whether you do two things at once, you can deny with とき.',
+          vi: 'Khi bị hỏi có vừa làm hai việc không, có thể phủ định với とき.'
         },
-        explanationRuby: [
-          { base: '勉', reading: 'べん' },
-          { base: '強', reading: 'きょう' },
-          { base: '音', reading: 'おん' },
-          { base: '楽', reading: 'がく' },
-          { base: '聞', reading: 'き' }
-        ],
         examples: [
           {
             jp: '音楽を 聞きながら 勉強しますか。',
@@ -883,18 +868,9 @@ export const n4Lesson28: Lesson = {
       highlights: ['て', 'い', 'ます'],
       title: { en: 'Habitual actions (〜ています)', vi: 'Thói quen (〜ています)' },
       explanation: {
-        en: 'V-て います can describe a repeated habitual action. For example: 毎朝 ジョギングを しています. For a past habit use 〜ていました. For example: 子どもの とき、毎晩 8時に 寝ていました.',
-        vi: 'V-て います diễn tả hành động lặp lại thành thói quen. Ví dụ: 毎朝 ジョギングを しています. Thói quen quá khứ dùng 〜ていました. Ví dụ: 子どもの とき、毎晩 8時に 寝ていました.'
+        en: 'V-て います can describe a repeated habitual action. For a past habit use 〜ていました.',
+        vi: 'V-て います diễn tả hành động lặp lại thành thói quen. Thói quen quá khứ dùng 〜ていました.'
       },
-      explanationRuby: [
-        { base: '毎', reading: 'まい' },
-        { base: '朝', reading: 'あさ' },
-        { base: '子', reading: 'こ' },
-        { base: '毎', reading: 'まい' },
-        { base: '晩', reading: 'ばん' },
-        { base: '時', reading: 'じ' },
-        { base: '寝', reading: 'ね' }
-      ],
       examples: [
         {
           jp: '毎朝 ジョギングを しています。',
@@ -1007,16 +983,9 @@ export const n4Lesson28: Lesson = {
         vi: 'Liệt kê đặc điểm/lý do (〜し〜し)'
       },
       explanation: {
-        en: 'Plain-form し lists two or more similar points about one subject (attributes) or gives multiple reasons for what follows. With が/を the particle is often dropped and も appears. For example: 値段も 安いし、魚も 新しいし. それに adds emphasis. The conclusion may be omitted or end with から.',
-        vi: 'Thể thường + し liệt kê hai hay nhiều điểm giống nhau về một chủ thể (đặc điểm) hoặc nhiều lý do cho ý sau. Với が/を thường bỏ trợ từ và dùng も. Ví dụ: 値段も 安いし、魚も 新しいし. それに nhấn mạnh thêm. Kết luận có thể lược bỏ hoặc kết bằng から.'
+        en: 'Plain-form し lists two or more similar points about one subject (attributes) or gives multiple reasons for what follows. With が/を the particle is often dropped and も appears. それに adds emphasis. The conclusion may be omitted or end with から.',
+        vi: 'Thể thường + し liệt kê hai hay nhiều điểm giống nhau về một chủ thể (đặc điểm) hoặc nhiều lý do cho ý sau. Với が/を thường bỏ trợ từ và dùng も. それに nhấn mạnh thêm. Kết luận có thể lược bỏ hoặc kết bằng から.'
       },
-      explanationRuby: [
-        { base: '値', reading: 'ね' },
-        { base: '段', reading: 'だん' },
-        { base: '安', reading: 'やす' },
-        { base: '魚', reading: 'さかな' },
-        { base: '新', reading: 'あたら' }
-      ],
       examples: [
         {
           jp: '田中さんは まじめだし、中国語も 上手だし、それに 経験も あります。',
@@ -1158,20 +1127,9 @@ export const n4Lesson28: Lesson = {
       highlights: ['それで'],
       title: { en: 'Therefore (それで)', vi: 'Vì thế (それで)' },
       explanation: {
-        en: 'それで connects a result to a cause or reason stated before it. For example: 将来 小説家に なりたいです。それで 今は 小説を 書いています.',
-        vi: 'それで nối kết quả với nguyên nhân/lý do đã nêu trước. Ví dụ: 将来 小説家に なりたいです。それで 今は 小説を 書いています.'
+        en: 'それで connects a result to a cause or reason stated before it.',
+        vi: 'それで nối kết quả với nguyên nhân/lý do đã nêu trước.'
       },
-      explanationRuby: [
-        { base: '将', reading: 'しょう' },
-        { base: '来', reading: 'らい' },
-        { base: '小', reading: 'しょう' },
-        { base: '説', reading: 'せつ' },
-        { base: '家', reading: 'か' },
-        { base: '今', reading: 'いま' },
-        { base: '小', reading: 'しょう' },
-        { base: '説', reading: 'せつ' },
-        { base: '書', reading: 'か' }
-      ],
       examples: [
         {
           jp: 'ここは コーヒーも おいしいし、食事も できるし……。',
@@ -1220,18 +1178,9 @@ export const n4Lesson28: Lesson = {
       highlights: ['とき'],
       title: { en: 'Particles after とき', vi: 'Trợ từ sau とき' },
       explanation: {
-        en: 'とき is a noun, so particles can follow it. For example: 勉強する ときは、音楽を 聞きません (when studying). や lists several times. For example: 疲れた ときや 寂しい とき (when tired or lonely).',
-        vi: 'とき là danh từ nên có thể thêm trợ từ. Ví dụ: 勉強する ときは、音楽を 聞きません (khi học). Dùng や để liệt kê nhiều thời điểm. Ví dụ: 疲れた ときや 寂しい とき (lúc mệt hoặc buồn).'
+        en: 'とき is a noun, so particles can follow it. や lists several times.',
+        vi: 'とき là danh từ nên có thể thêm trợ từ. Dùng や để liệt kê nhiều thời điểm.'
       },
-      explanationRuby: [
-        { base: '勉', reading: 'べん' },
-        { base: '強', reading: 'きょう' },
-        { base: '音', reading: 'おん' },
-        { base: '楽', reading: 'がく' },
-        { base: '聞', reading: 'き' },
-        { base: '疲', reading: 'つか' },
-        { base: '寂', reading: 'さび' }
-      ],
       examples: [
         {
           jp: '勉強する ときは、音楽を 聞きません。',

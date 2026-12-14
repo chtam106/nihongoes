@@ -477,15 +477,10 @@ export const n4Lesson49: Lesson = {
       highlights: ['られ'],
       title: { en: 'Passive as honorific (sonkeigo)', vi: 'Thể bị động làm kính ngữ' },
       explanation: {
-        en: 'The passive form can honor the person who performs the action. For example: 中村さんは 7時に 来られます, お酒を やめられたんですか. It conjugates like a Group II verb. This lesson covers sonkeigo; Lesson 50 covers kenjougo.',
-        vi: 'Thể bị động có thể kính ngữ hóa người thực hiện hành động. Ví dụ: 中村さんは 7時に 来られます, お酒を やめられたんですか. Chia như động từ nhóm II. Bài này học 尊敬語; bài 50 học 謙譲語.'
+        en: 'The passive form can honor the person who performs the action. It conjugates like a Group II verb. This lesson covers sonkeigo; Lesson 50 covers kenjougo.',
+        vi: 'Thể bị động có thể kính ngữ hóa người thực hiện hành động. Chia như động từ nhóm II. Bài này học 尊敬語; bài 50 học 謙譲語.'
       },
       explanationRuby: [
-        { base: '中', reading: 'なか' },
-        { base: '村', reading: 'むら' },
-        { base: '時', reading: 'じ' },
-        { base: '来', reading: 'こ' },
-        { base: '酒', reading: 'さけ' },
         { base: '尊', reading: 'そん' },
         { base: '敬', reading: 'けい' },
         { base: '語', reading: 'ご' },
@@ -678,8 +673,8 @@ export const n4Lesson49: Lesson = {
       highlights: ['ください'],
       title: { en: 'Polite requests (お/ご 〜 ください)', vi: 'Nhờ lịch sự (お/ご 〜 ください)' },
       explanation: {
-        en: 'More polite than 〜てください: Group I/II verbs use お + masu-stem + ください; Group III noun+します uses ご + noun + ください. Verbs with special honorific forms use those instead. For example: また いらっしゃって ください.',
-        vi: 'Lịch sự hơn 〜てください: nhóm I/II dùng お + thân ます + ください; nhóm III (N+します) dùng ご + N + ください. Động từ kính ngữ đặc biệt dùng dạng riêng. Ví dụ: また いらっしゃって ください.'
+        en: 'More polite than 〜てください: Group I/II verbs use お + masu-stem + ください; Group III noun+します uses ご + noun + ください. Verbs with special honorific forms use those instead.',
+        vi: 'Lịch sự hơn 〜てください: nhóm I/II dùng お + thân ます + ください; nhóm III (N+します) dùng ご + N + ください. Động từ kính ngữ đặc biệt dùng dạng riêng.'
       },
       explanationRuby: [],
       examples: [

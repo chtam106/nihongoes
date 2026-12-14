@@ -640,18 +640,15 @@ export const n5Lesson18: Lesson = {
         vi: 'Nói khả năng (〜ことができます)'
       },
       explanation: {
-        en: 'N が できます expresses ability with a noun of action or skill (運転, 日本語, ピアノ). For verbs, use dictionary form + こと. For example: 漢字を 読むことができます. The particle が marks what you can do.',
-        vi: 'N が できます diễn tả khả năng với danh từ hành động hoặc kỹ năng (運転, 日本語, ピアノ). Với động từ: thể nguyên dạng + こと, ví dụ 漢字を 読むことができます. Trợ từ が đánh dấu việc có thể làm.'
+        en: 'N が できます expresses ability with a noun of action or skill (運転, 日本語, ピアノ). For verbs, use dictionary form + こと. The particle が marks what you can do.',
+        vi: 'N が できます diễn tả khả năng với danh từ hành động hoặc kỹ năng (運転, 日本語, ピアノ). Với động từ: thể nguyên dạng + こと. Trợ từ が đánh dấu việc có thể làm.'
       },
       explanationRuby: [
         { base: '運', reading: 'うん' },
         { base: '転', reading: 'てん' },
         { base: '日', reading: 'に' },
         { base: '本', reading: 'ほん' },
-        { base: '語', reading: 'ご' },
-        { base: '漢', reading: 'かん' },
-        { base: '字', reading: 'じ' },
-        { base: '読', reading: 'よ' }
+        { base: '語', reading: 'ご' }
       ],
       examples: [
         {
@@ -752,18 +749,15 @@ export const n5Lesson18: Lesson = {
       highlights: ['私', '趣味', 'は', 'です', 'か'],
       title: { en: 'Talking about hobbies', vi: 'Nói về sở thích' },
       explanation: {
-        en: '私の 趣味は N です states a hobby with a noun (音楽). Use dictionary form + こと for a specific activity. For example: 音楽を 聞く ことです (listening to music).',
-        vi: '私の 趣味は N です nói sở thích bằng danh từ (音楽). Dùng thể nguyên dạng + こと để nói cụ thể hơn. Ví dụ: 音楽を 聞く ことです (nghe nhạc).'
+        en: '私の 趣味は N です states a hobby with a noun (音楽). Use dictionary form + こと for a specific activity.',
+        vi: '私の 趣味は N です nói sở thích bằng danh từ (音楽). Dùng thể nguyên dạng + こと để nói cụ thể hơn.'
       },
       explanationRuby: [
         { base: '私', reading: 'わたし' },
         { base: '趣', reading: 'しゅ' },
         { base: '味', reading: 'み' },
         { base: '音', reading: 'おん' },
-        { base: '楽', reading: 'がく' },
-        { base: '音', reading: 'おん' },
-        { base: '楽', reading: 'がく' },
-        { base: '聞', reading: 'き' }
+        { base: '楽', reading: 'がく' }
       ],
       examples: [
         {

@@ -783,16 +783,9 @@ export const n4Lesson41: Lesson = {
       highlights: ['て', 'ください'],
       title: { en: 'Honorific favors (てください)', vi: 'Nhờ vả kính ngữ (てください)' },
       explanation: {
-        en: '～て ください is an ordinary request or instruction. When asking someone above you, the more polite ～て いただけませんか is better. For example: 新しい コピー機の 使い方を 教えて いただけませんか.',
-        vi: '～て ください là lời nhờ hoặc chỉ dẫn thông thường. Khi nhờ người trên, nên dùng ～て いただけませんか cho lịch sự hơn. Ví dụ: 新しい コピー機の 使い方を 教えて いただけませんか.'
+        en: '～て ください is an ordinary request or instruction. When asking someone above you, the more polite ～て いただけませんか is better.',
+        vi: '～て ください là lời nhờ hoặc chỉ dẫn thông thường. Khi nhờ người trên, nên dùng ～て いただけませんか cho lịch sự hơn.'
       },
-      explanationRuby: [
-        { base: '新', reading: 'あたら' },
-        { base: '機', reading: 'き' },
-        { base: '使', reading: 'つか' },
-        { base: '方', reading: 'かた' },
-        { base: '教', reading: 'おし' }
-      ],
       examples: [
         {
           jp: '新しい コピー機の 使い方を 教えて ください。',
@@ -837,39 +830,9 @@ export const n4Lesson41: Lesson = {
         vi: 'Làm quà kỷ niệm (に...てあげる)'
       },
       explanation: {
-        en: 'に before てあげる can mark doing something as a gift or memorial. For example: 結婚の お祝いに 皿を あげます, 北海道旅行の お土産に 人形を 買いました.',
-        vi: 'に trước てあげる có thể chỉ làm gì như quà/kỷ niệm. Ví dụ: 結婚の お祝いに 皿を あげます, 北海道旅行の お土産に 人形を 買いました.'
+        en: 'に before てあげる can mark doing something as a gift or memorial.',
+        vi: 'に trước てあげる có thể chỉ làm gì như quà/kỷ niệm.'
       },
-      explanationRuby: [
-        { base: '結', reading: 'けっ' },
-        { base: '婚', reading: 'こん' },
-        { base: '祝', reading: 'いわ' },
-        { base: '皿', reading: 'さら' },
-        { base: '北', reading: 'ほっ' },
-        { base: '海', reading: 'うみ' },
-        { base: '道', reading: 'どう' },
-        { base: '旅', reading: 'りょ' },
-        { base: '行', reading: 'い' },
-        { base: '土', reading: 'み' },
-        { base: '産', reading: 'やげ' },
-        { base: '人', reading: 'にん' },
-        { base: '形', reading: 'ぎょう' },
-        { base: '買', reading: 'か' },
-        { base: '結', reading: 'けっ' },
-        { base: '婚', reading: 'こん' },
-        { base: '祝', reading: 'いわ' },
-        { base: '皿', reading: 'さら' },
-        { base: '北', reading: 'ほっ' },
-        { base: '海', reading: 'うみ' },
-        { base: '道', reading: 'どう' },
-        { base: '旅', reading: 'りょ' },
-        { base: '行', reading: 'い' },
-        { base: '土', reading: 'み' },
-        { base: '産', reading: 'やげ' },
-        { base: '人', reading: 'にん' },
-        { base: '形', reading: 'ぎょう' },
-        { base: '買', reading: 'か' }
-      ],
       examples: [
         {
           jp: '田中さんが 結婚の お祝いに この 皿を くださいました。',

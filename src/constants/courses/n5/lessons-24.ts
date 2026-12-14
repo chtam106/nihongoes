@@ -341,15 +341,11 @@ export const n5Lesson24: Lesson = {
         vi: 'Ai đó cho tôi (N に N を くれます)'
       },
       explanation: {
-        en: 'X が 私に N を くれます: X gives N to me. For example: 母が 私に お菓子を くれました (my mother gave me sweets). Use くれます only when the receiver is me or someone on my side (family, close friends); when I or anyone else gives to another person, use あげます. The giver takes が, the receiver takes に, and 私に is often left out.',
-        vi: 'X が 私に N を くれます: X cho tôi N. Ví dụ: 母が 私に お菓子を くれました (mẹ cho tôi bánh kẹo). Chỉ dùng くれます khi người nhận là tôi hoặc người phía tôi (gia đình, bạn thân); khi tôi hay ai khác cho người khác thì dùng あげます. Người cho đi với が, người nhận đi với に, và 私に thường được lược đi.'
+        en: 'X が 私に N を くれます: X gives N to me. Use くれます only when the receiver is me or someone on my side (family, close friends); when I or anyone else gives to another person, use あげます. The giver takes が, the receiver takes に, and 私に is often left out.',
+        vi: 'X が 私に N を くれます: X cho tôi N. Chỉ dùng くれます khi người nhận là tôi hoặc người phía tôi (gia đình, bạn thân); khi tôi hay ai khác cho người khác thì dùng あげます. Người cho đi với が, người nhận đi với に, và 私に thường được lược đi.'
       },
       explanationRuby: [
         { base: '私', reading: 'わたし' },
-        { base: '母', reading: 'はは' },
-        { base: '私', reading: 'わたし' },
-        { base: '菓', reading: 'か' },
-        { base: '子', reading: 'し' },
         { base: '私', reading: 'わたし' }
       ],
       examples: [
@@ -405,15 +401,9 @@ export const n5Lesson24: Lesson = {
         vi: 'Làm ơn cho ai (V-て あげます)'
       },
       explanation: {
-        en: 'A は B に V-て あげます: A does V for B, as a favor. For example: 私は 妹に 本を 読んで あげました (I read a book to my little sister). The doer is the topic, the person helped takes に. Said straight to a superior it can sound like boasting, so offer with 〜ましょうか instead.',
-        vi: 'A は B に V-て あげます: A làm V giúp B. Ví dụ: 私は 妹に 本を 読んで あげました (tôi đọc sách cho em gái nghe). Người làm là chủ đề, người được giúp đi với に. Nói thẳng với người trên dễ nghe như kể công, nên khi đó hãy dùng 〜ましょうか.'
+        en: 'A は B に V-て あげます: A does V for B, as a favor. The doer is the topic, the person helped takes に. Said straight to a superior it can sound like boasting, so offer with 〜ましょうか instead.',
+        vi: 'A は B に V-て あげます: A làm V giúp B. Người làm là chủ đề, người được giúp đi với に. Nói thẳng với người trên dễ nghe như kể công, nên khi đó hãy dùng 〜ましょうか.'
       },
-      explanationRuby: [
-        { base: '私', reading: 'わたし' },
-        { base: '妹', reading: 'いもうと' },
-        { base: '本', reading: 'ほん' },
-        { base: '読', reading: 'よ' }
-      ],
       examples: [
         {
           jp: '私は 友達に 町を 案内して あげました。',
@@ -472,18 +462,9 @@ export const n5Lesson24: Lesson = {
       highlights: ['て', 'もらいます'],
       title: { en: 'Receiving a favor (V-て もらいます)', vi: 'Nhận ơn (V-て もらいます)' },
       explanation: {
-        en: 'A は B に V-て もらいます: A has V done for them by B. B is the one who actually does V. For example: 私は 先生に 日本語を 教えて もらいました (the teacher taught me Japanese; I am the one who was taught). The receiver of the favor is the topic, the person who does the action takes に.',
-        vi: 'A は B に V-て もらいます: A được B làm V cho. Người thật sự làm V là B. Ví dụ: 私は 先生に 日本語を 教えて もらいました (thầy dạy tôi tiếng Nhật; tôi là người được dạy). Người nhận ơn là chủ đề, người làm hành động đi với に.'
+        en: 'A は B に V-て もらいます: A has V done for them by B. B is the one who actually does V. The receiver of the favor is the topic, the person who does the action takes に.',
+        vi: 'A は B に V-て もらいます: A được B làm V cho. Người thật sự làm V là B. Người nhận ơn là chủ đề, người làm hành động đi với に.'
       },
-      explanationRuby: [
-        { base: '私', reading: 'わたし' },
-        { base: '先', reading: 'せん' },
-        { base: '生', reading: 'せい' },
-        { base: '日', reading: 'に' },
-        { base: '本', reading: 'ほん' },
-        { base: '語', reading: 'ご' },
-        { base: '教', reading: 'おし' }
-      ],
       examples: [
         {
           jp: '私は 佐藤さんに 新しい 人を 紹介して もらいました。',
@@ -611,15 +592,9 @@ export const n5Lesson24: Lesson = {
       highlights: ['が'],
       title: { en: 'New subject with が', vi: 'Chủ ngữ mới với が' },
       explanation: {
-        en: 'When a new person becomes the subject in a sentence, mark them with が. For example: 母は 出かけましたが、父が 家に います.',
-        vi: 'Khi có chủ ngữ mới trong câu, đánh dấu bằng が. Ví dụ: 母は 出かけましたが、父が 家に います.'
+        en: 'When a new person becomes the subject in a sentence, mark them with が.',
+        vi: 'Khi có chủ ngữ mới trong câu, đánh dấu bằng が.'
       },
-      explanationRuby: [
-        { base: '母', reading: 'はは' },
-        { base: '出', reading: 'で' },
-        { base: '父', reading: 'ちち' },
-        { base: '家', reading: 'いえ' }
-      ],
       examples: [
         {
           jp: '私は 会社へ 行きますが、妻が 子供を 連れて 来ます。',

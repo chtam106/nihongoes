@@ -497,15 +497,9 @@ export const n5Lesson20: Lesson = {
       highlights: ['omit'],
       title: { en: 'Dropping particles', vi: 'Lược trợ từ' },
       explanation: {
-        en: 'In casual speech, particles like を、に、は may be dropped when the meaning is clear. For example: ご飯 食べる？, 国 帰るの？',
-        vi: 'Khi nói thân mật, có thể bỏ を、に、は nếu nghĩa vẫn rõ. Ví dụ: ご飯 食べる？, 国 帰るの？'
+        en: 'In casual speech, particles like を、に、は may be dropped when the meaning is clear.',
+        vi: 'Khi nói thân mật, có thể bỏ を、に、は nếu nghĩa vẫn rõ.'
       },
-      explanationRuby: [
-        { base: '飯', reading: 'はん' },
-        { base: '食', reading: 'た' },
-        { base: '国', reading: 'くに' },
-        { base: '帰', reading: 'かえ' }
-      ],
       examples: [
         {
           jp: 'どっち 行く？',
@@ -551,8 +545,8 @@ export const n5Lesson20: Lesson = {
       highlights: ['けど'],
       title: { en: 'But in casual speech (けど)', vi: 'Nhưng thân mật (けど)' },
       explanation: {
-        en: 'けど links two clauses with contrast, like が in polite speech. Attach to plain form: 辛いけど、おいしい.',
-        vi: 'けど nối hai vế với nghĩa tương phản, giống が khi nói lịch sự. Gắn với thể thân mật. Ví dụ: 辛いけど、おいしい.'
+        en: 'けど links two clauses with contrast, like が in polite speech. Attach it to the plain form.',
+        vi: 'けど nối hai vế với nghĩa tương phản, giống が khi nói lịch sự. Gắn với thể thân mật.'
       },
       explanationRuby: [{ base: '辛', reading: 'から' }],
       examples: [

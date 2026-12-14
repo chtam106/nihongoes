@@ -463,39 +463,9 @@ export const n4Lesson48: Lesson = {
         vi: 'Trợ từ đối tượng bị sai khiến (を / に)'
       },
       explanation: {
-        en: 'With an intransitive base verb, mark the person with を. For example: 子どもを 早く 起きさせます. With a transitive base verb, mark the person with に and the object with を. For example: 娘に 朝ごはんの 準備を 手伝わせます. When movement passes through a place marked by を, the causee takes に. For example: 子どもに 道の 右側を 歩かせます.',
-        vi: 'Với động từ nội động, đối tượng bị sai khiến dùng を. Ví dụ: 子どもを 早く 起きさせます. Với động từ ngoại động, người dùng に, tân ngữ dùng を. Ví dụ: 娘に 朝ごはんの 準備を 手伝わせます. Khi di chuyển qua nơi chấm を, người bị sai khiến dùng に. Ví dụ: 子どもに 道の 右側を 歩かせます.'
+        en: 'With an intransitive base verb, mark the person with を. With a transitive base verb, mark the person with に and the object with を. When movement passes through a place marked by を, the causee takes に.',
+        vi: 'Với động từ nội động, đối tượng bị sai khiến dùng を. Với động từ ngoại động, người dùng に, tân ngữ dùng を. Khi di chuyển qua nơi chấm を, người bị sai khiến dùng に.'
       },
-      explanationRuby: [
-        { base: '子', reading: 'こ' },
-        { base: '早', reading: 'はや' },
-        { base: '起', reading: 'お' },
-        { base: '娘', reading: 'むすめ' },
-        { base: '朝', reading: 'あさ' },
-        { base: '準', reading: 'じゅん' },
-        { base: '備', reading: 'び' },
-        { base: '手', reading: 'て' },
-        { base: '伝', reading: 'つだ' },
-        { base: '子', reading: 'こ' },
-        { base: '道', reading: 'みち' },
-        { base: '右', reading: 'みぎ' },
-        { base: '側', reading: 'がわ' },
-        { base: '歩', reading: 'ある' },
-        { base: '子', reading: 'こ' },
-        { base: '早', reading: 'はや' },
-        { base: '起', reading: 'お' },
-        { base: '娘', reading: 'むすめ' },
-        { base: '朝', reading: 'あさ' },
-        { base: '準', reading: 'じゅん' },
-        { base: '備', reading: 'び' },
-        { base: '手', reading: 'て' },
-        { base: '伝', reading: 'つだ' },
-        { base: '子', reading: 'こ' },
-        { base: '道', reading: 'みち' },
-        { base: '右', reading: 'みぎ' },
-        { base: '側', reading: 'がわ' },
-        { base: '歩', reading: 'ある' }
-      ],
       examples: [
         {
           jp: '朝は 忙しいので、娘に 朝ごはんの 準備を 手伝わせます。',

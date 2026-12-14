@@ -935,13 +935,9 @@ export const n5Lesson17: Lesson = {
       highlights: ['は'],
       title: { en: 'Topic fronting (を→は)', vi: 'Đưa chủ đề lên (を→は)' },
       explanation: {
-        en: 'Replace を with は to front the object as the topic - often for contrast or emphasis. For example: 昼ごはんは うちで 食べます (As for lunch, I eat at home).',
-        vi: 'Thay を bằng は để đưa tân ngữ lên làm chủ đề - thường để tương phản hoặc nhấn mạnh. Ví dụ: 昼ごはんは うちで 食べます (Còn bữa trưa thì tôi ăn ở nhà).'
+        en: 'Replace を with は to front the object as the topic - often for contrast or emphasis.',
+        vi: 'Thay を bằng は để đưa tân ngữ lên làm chủ đề - thường để tương phản hoặc nhấn mạnh.'
       },
-      explanationRuby: [
-        { base: '昼', reading: 'ひる' },
-        { base: '食', reading: 'た' }
-      ],
       examples: [
         {
           jp: '私は 毎日 コーヒーを 飲みます。お茶は 飲みません。',

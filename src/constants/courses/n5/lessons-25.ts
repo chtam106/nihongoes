@@ -459,11 +459,10 @@ export const n5Lesson25: Lesson = {
       highlights: ['ても'],
       title: { en: 'Even if (V-ても)', vi: 'Dù / dù cho (V-ても)' },
       explanation: {
-        en: 'A ても、B: even if A, B. B is not what you would expect from A, or A does not change B. For example: いくら 考えても わかりません (no matter how much I think, I do not understand). It is the opposite of たら: たら says B follows from A, ても says B happens anyway.\n- Verbs: the て form + も (考えて → 考えても).\n- い-adjectives: drop い, add くても (高い → 高くても).\n- な-adjectives and nouns: add でも (暇 → 暇でも, 雨 → 雨でも).',
-        vi: 'A ても、B: dù A thì vẫn B. B không phải kết quả thường thấy của A, hoặc A không làm B thay đổi. Ví dụ: いくら 考えても わかりません (nghĩ mãi cũng không hiểu). Ngược với たら: たら nói A dẫn đến B, còn ても nói dù có A thì B vẫn xảy ra.\n- Động từ: thể て + も (考えて → 考えても).\n- Tính từ い: bỏ い, thêm くても (高い → 高くても).\n- Tính từ な và danh từ: thêm でも (暇 → 暇でも, 雨 → 雨でも).'
+        en: 'A ても、B: even if A, B. B is not what you would expect from A, or A does not change B. It is the opposite of たら: たら says B follows from A, ても says B happens anyway.\n- Verbs: the て form + も (考えて → 考えても).\n- い-adjectives: drop い, add くても (高い → 高くても).\n- な-adjectives and nouns: add でも (暇 → 暇でも, 雨 → 雨でも).',
+        vi: 'A ても、B: dù A thì vẫn B. B không phải kết quả thường thấy của A, hoặc A không làm B thay đổi. Ngược với たら: たら nói A dẫn đến B, còn ても nói dù có A thì B vẫn xảy ra.\n- Động từ: thể て + も (考えて → 考えても).\n- Tính từ い: bỏ い, thêm くても (高い → 高くても).\n- Tính từ な và danh từ: thêm でも (暇 → 暇でも, 雨 → 雨でも).'
       },
       explanationRuby: [
-        { base: '考', reading: 'かんが' },
         { base: '考', reading: 'かんが' },
         { base: '考', reading: 'かんが' },
         { base: '高', reading: 'たか' },
@@ -527,15 +526,10 @@ export const n5Lesson25: Lesson = {
         vi: 'Nhấn mạnh giả định (もし〜たら)'
       },
       explanation: {
-        en: 'もし goes at the start of a 〜たら clause and signals early that what follows is only a supposition, like "if, by any chance". The meaning of たら does not change; もし just makes the "if" clear. For example: もし 1億円 あったら、何を しますか (if you had 100 million yen, what would you do?). Do not use もし when A is sure to happen (not もし 10時に なったら).',
-        vi: 'もし đứng đầu vế 〜たら để báo trước rằng đây chỉ là giả định, giống "nếu như", "giả sử". Nghĩa của たら không đổi, もし chỉ làm rõ ý "nếu". Ví dụ: もし 1億円 あったら、何を しますか (giả sử có 100 triệu yên thì bạn sẽ làm gì?). Không dùng もし khi A chắc chắn sẽ xảy ra (không nói もし 10時に なったら).'
+        en: 'もし goes at the start of a 〜たら clause and signals early that what follows is only a supposition, like "if, by any chance". The meaning of たら does not change; もし just makes the "if" clear. Do not use もし when A is sure to happen (not もし 10時に なったら).',
+        vi: 'もし đứng đầu vế 〜たら để báo trước rằng đây chỉ là giả định, giống "nếu như", "giả sử". Nghĩa của たら không đổi, もし chỉ làm rõ ý "nếu". Không dùng もし khi A chắc chắn sẽ xảy ra (không nói もし 10時に なったら).'
       },
-      explanationRuby: [
-        { base: '億', reading: 'おく' },
-        { base: '円', reading: 'えん' },
-        { base: '何', reading: 'なに' },
-        { base: '時', reading: 'じ' }
-      ],
+      explanationRuby: [{ base: '時', reading: 'じ' }],
       examples: [
         {
           jp: 'もし 時間が あったら、旅行したいです。',
@@ -569,13 +563,9 @@ export const n5Lesson25: Lesson = {
       highlights: ['いくら', 'ても'],
       title: { en: 'No matter how much (いくら〜ても)', vi: 'Dù bao nhiêu (いくら〜ても)' },
       explanation: {
-        en: 'いくら 〜ても means "no matter how much" or "however many times". For example: いくら 食べても 足りません.',
-        vi: 'いくら 〜ても nghĩa "dù bao nhiêu" hoặc "dù bao nhiêu lần". Ví dụ: いくら 食べても 足りません.'
+        en: 'いくら 〜ても means "no matter how much" or "however many times".',
+        vi: 'いくら 〜ても nghĩa "dù bao nhiêu" hoặc "dù bao nhiêu lần".'
       },
-      explanationRuby: [
-        { base: '食', reading: 'た' },
-        { base: '足', reading: 'た' }
-      ],
       examples: [
         {
           jp: 'いくら 年を 取っても、元気で いたいです。',
@@ -614,17 +604,9 @@ export const n5Lesson25: Lesson = {
       highlights: ['が'],
       title: { en: 'が in subordinate clauses', vi: 'が trong mệnh đề phụ' },
       explanation: {
-        en: 'Inside a subordinate clause (～たら, ～ても, ～とき, or a clause modifying a noun), the subject of that clause takes が, not は. For example: 友達が 来たら、いっしょに 出かけます, 私が 作った ケーキ.',
-        vi: 'Trong mệnh đề phụ (～たら, ～ても, ～とき, hoặc mệnh đề bổ nghĩa cho danh từ), chủ ngữ của mệnh đề đó dùng が chứ không dùng は. Ví dụ: 友達が 来たら、いっしょに 出かけます, 私が 作った ケーキ.'
+        en: 'Inside a subordinate clause (～たら, ～ても, ～とき, or a clause modifying a noun), the subject of that clause takes が, not は.',
+        vi: 'Trong mệnh đề phụ (～たら, ～ても, ～とき, hoặc mệnh đề bổ nghĩa cho danh từ), chủ ngữ của mệnh đề đó dùng が chứ không dùng は.'
       },
-      explanationRuby: [
-        { base: '友', reading: 'とも' },
-        { base: '達', reading: 'だち' },
-        { base: '来', reading: 'き' },
-        { base: '出', reading: 'で' },
-        { base: '私', reading: 'わたし' },
-        { base: '作', reading: 'つく' }
-      ],
       examples: [
         {
           jp: '留学する ことを 考えていますが、お金が 足りません。',
@@ -666,20 +648,10 @@ export const n5Lesson25: Lesson = {
       highlights: ['こと'],
       title: { en: 'Nominalizer (〜こと)', vi: 'Hóa danh từ (〜こと)' },
       explanation: {
-        en: 'Plain form + こと turns a verb phrase into a noun, like "-ing" in English, so it can take particles and stand where a noun goes. For example: 日本語を 話す ことは 難しいです (speaking Japanese is hard), 転勤する ことを 家族に 話しました (I told my family about my transfer). You have already met it in 〜ことが できます and 趣味は 〜ことです (Bài 18).',
-        vi: 'Thể thường + こと biến một cụm động từ thành danh từ, giống "việc ..." trong tiếng Việt, nên có thể gắn trợ từ và đứng ở chỗ của danh từ. Ví dụ: 日本語を 話す ことは 難しいです (việc nói tiếng Nhật thì khó), 転勤する ことを 家族に 話しました (tôi đã nói với gia đình về việc chuyển công tác). Bạn đã gặp cách này ở 〜ことが できます và 趣味は 〜ことです (bài 18).'
+        en: 'Plain form + こと turns a verb phrase into a noun, like "-ing" in English, so it can take particles and stand where a noun goes. You have already met it in 〜ことが できます and 趣味は 〜ことです (Bài 18).',
+        vi: 'Thể thường + こと biến một cụm động từ thành danh từ, giống "việc ..." trong tiếng Việt, nên có thể gắn trợ từ và đứng ở chỗ của danh từ. Bạn đã gặp cách này ở 〜ことが できます và 趣味は 〜ことです (bài 18).'
       },
       explanationRuby: [
-        { base: '日', reading: 'に' },
-        { base: '本', reading: 'ほん' },
-        { base: '語', reading: 'ご' },
-        { base: '話', reading: 'はな' },
-        { base: '難', reading: 'むずか' },
-        { base: '転', reading: 'てん' },
-        { base: '勤', reading: 'きん' },
-        { base: '家', reading: 'か' },
-        { base: '族', reading: 'ぞく' },
-        { base: '話', reading: 'はな' },
         { base: '趣', reading: 'しゅ' },
         { base: '味', reading: 'み' }
       ],

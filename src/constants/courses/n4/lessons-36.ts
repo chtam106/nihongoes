@@ -564,18 +564,9 @@ export const n4Lesson36: Lesson = {
         vi: 'Mục đích với ように (V-nguyên dạng)'
       },
       explanation: {
-        en: 'Dictionary form (or ない form) + ように expresses a purpose, usually with potential or non-volitional verbs. For example: 速く 泳げる ように、毎日 練習しています, 忘れない ように、メモします.',
-        vi: 'Thể từ điển (hoặc thể ない) + ように chỉ mục đích, thường đi với động từ khả năng hoặc động từ không ý chí. Ví dụ: 速く 泳げる ように、毎日 練習しています, 忘れない ように、メモします.'
+        en: 'Dictionary form (or ない form) + ように expresses a purpose, usually with potential or non-volitional verbs.',
+        vi: 'Thể từ điển (hoặc thể ない) + ように chỉ mục đích, thường đi với động từ khả năng hoặc động từ không ý chí.'
       },
-      explanationRuby: [
-        { base: '速', reading: 'はや' },
-        { base: '泳', reading: 'およ' },
-        { base: '毎', reading: 'まい' },
-        { base: '日', reading: 'にち' },
-        { base: '練', reading: 'れん' },
-        { base: '習', reading: 'しゅう' },
-        { base: '忘', reading: 'わす' }
-      ],
       examples: [
         {
           jp: '毎日 練習して 泳げる ように しています。',
@@ -635,18 +626,9 @@ export const n4Lesson36: Lesson = {
         vi: 'Thay đổi khả năng/thói quen (ようになりました)'
       },
       explanation: {
-        en: 'ように なりました marks a change into a new ability or habit. For example: やっと 自転車に 乗れる ように なりました. For "no longer", use ～なく なりました. For example: 最近 あまり テレビを 見なく なりました.',
-        vi: 'ように なりました đánh dấu sự thay đổi sang khả năng hoặc thói quen mới. Ví dụ: やっと 自転車に 乗れる ように なりました. Muốn nói "không còn ~ nữa" thì dùng ～なく なりました. Ví dụ: 最近 あまり テレビを 見なく なりました.'
+        en: 'ように なりました marks a change into a new ability or habit. For "no longer", use ～なく なりました.',
+        vi: 'ように なりました đánh dấu sự thay đổi sang khả năng hoặc thói quen mới. Muốn nói "không còn ~ nữa" thì dùng ～なく なりました.'
       },
-      explanationRuby: [
-        { base: '自', reading: 'じ' },
-        { base: '転', reading: 'てん' },
-        { base: '車', reading: 'しゃ' },
-        { base: '乗', reading: 'の' },
-        { base: '最', reading: 'さい' },
-        { base: '近', reading: 'きん' },
-        { base: '見', reading: 'み' }
-      ],
       examples: [
         {
           jp: 'やっと 自転車に 乗れる ようになりました。',
@@ -724,17 +706,9 @@ export const n4Lesson36: Lesson = {
       highlights: ['ように'],
       title: { en: 'Gentle request with ように', vi: 'Nhờ nhẹ nhàng với ように' },
       explanation: {
-        en: 'ように asks someone to try to do (or not do) something - softer than てください for commands. For example: 野菜を たくさん 食べる ように してください. Do not use for immediate on-the-spot requests like passing salt.',
-        vi: 'ように nhờ cố gắng làm (hoặc không làm) - nhẹ hơn てください. Ví dụ: 野菜を たくさん 食べる ように してください. Không dùng khi nhờ ngay tại chỗ như lấy muối.'
+        en: 'ように asks someone to try to do (or not do) something - softer than てください for commands. Do not use for immediate on-the-spot requests like passing salt.',
+        vi: 'ように nhờ cố gắng làm (hoặc không làm) - nhẹ hơn てください. Không dùng khi nhờ ngay tại chỗ như lấy muối.'
       },
-      explanationRuby: [
-        { base: '野', reading: 'や' },
-        { base: '菜', reading: 'さい' },
-        { base: '食', reading: 'しょく' },
-        { base: '野', reading: 'や' },
-        { base: '菜', reading: 'さい' },
-        { base: '食', reading: 'しょく' }
-      ],
       examples: [
         {
           jp: '遅刻しない ように してください。',
