@@ -660,9 +660,16 @@ export const n4Lesson29: Lesson = {
       highlights: ['て', 'い', 'ます'],
       title: { en: 'Resulting states (V-ています)', vi: 'Trạng thái kết quả (V-ています)' },
       explanation: {
-        en: 'For intransitive change-of-state verbs, V-ています describes the current result. Use が for immediate observation; は when the topic is already established.',
-        vi: 'Với nội động từ chỉ sự thay đổi, V-ています tả trạng thái hiện tại. Dùng が khi tả điều đang thấy trước mắt, dùng は khi sự vật đã là chủ đề.'
+        en: 'For intransitive change-of-state verbs, V-ています describes the current result. Use が for immediate observation; は when the topic is already established. Verbs used this way include 開きます, 閉まります, つきます, 消えます, 壊れます and 割れます.',
+        vi: 'Với nội động từ chỉ sự thay đổi, V-ています tả trạng thái hiện tại. Dùng が khi tả điều đang thấy trước mắt, dùng は khi sự vật đã là chủ đề. Các động từ hay dùng như vậy: 開きます, 閉まります, つきます, 消えます, 壊れます, 割れます.'
       },
+      explanationRuby: [
+        { base: '開', reading: 'あ' },
+        { base: '閉', reading: 'し' },
+        { base: '消', reading: 'き' },
+        { base: '壊', reading: 'こわ' },
+        { base: '割', reading: 'わ' }
+      ],
       examples: [
         {
           jp: '窓が 割れています。',
@@ -692,6 +699,12 @@ export const n4Lesson29: Lesson = {
             { base: '室', reading: 'しつ' },
             { base: '閉', reading: 'し' }
           ]
+        },
+        {
+          jp: 'この いすは 壊れて います。',
+          romaji: 'Kono isu wa kowarete imasu.',
+          meaning: { en: 'This chair is broken.', vi: 'Cái ghế này bị hỏng.' },
+          ruby: [{ base: '壊', reading: 'こわ' }]
         }
       ]
     },
@@ -740,10 +753,26 @@ export const n4Lesson29: Lesson = {
         vi: 'Hoàn thành hoặc tiếc nuối (V-てしまいました)'
       },
       explanation: {
-        en: 'V-てしまいました can mean finishing completely. It can also express regret or something done unintentionally.',
-        vi: 'V-てしまいました nghĩa là đã làm xong hẳn. Cũng diễn tả tiếc nuối hoặc việc xảy ra ngoài ý muốn.'
+        en: 'V-てしまいました can mean finishing completely. It can also express regret or something done unintentionally. V-てしまいます means you will finish something by a certain time (昼ごはんまでに 書いて しまいます).',
+        vi: 'V-てしまいました nghĩa là đã làm xong hẳn. Cũng diễn tả tiếc nuối hoặc việc xảy ra ngoài ý muốn. V-てしまいます nghĩa là sẽ làm xong hẳn trước một thời điểm (昼ごはんまでに 書いて しまいます).'
       },
+      explanationRuby: [
+        { base: '昼', reading: 'ひる' },
+        { base: '書', reading: 'か' }
+      ],
       examples: [
+        {
+          jp: '昼ごはんまでに レポートを 書いて しまいます。',
+          romaji: 'Hirugohan made ni repōto o kaite shimaimasu.',
+          meaning: {
+            en: "I'll finish writing the report by lunch.",
+            vi: 'Trước giờ cơm trưa, tôi sẽ viết xong bản báo cáo.'
+          },
+          ruby: [
+            { base: '昼', reading: 'ひる' },
+            { base: '書', reading: 'か' }
+          ]
+        },
         {
           jp: '持って 来た ワインは みんなで 飲んで しまいました。',
           romaji: 'Motte kita wain wa minna de nonde shimaimashita.',
@@ -864,8 +893,8 @@ export const n4Lesson29: Lesson = {
       highlights: ['それ', 'その', 'そう'],
       title: { en: 'Referring back (それ/その/そう)', vi: 'Tham chiếu lại (それ/その/そう)' },
       explanation: {
-        en: 'In conversation, それ refers to what the other person just said; その + noun refers to something just mentioned; そう confirms you will act as suggested.',
-        vi: 'Trong hội thoại, それ chỉ điều vừa nói, その + danh từ chỉ thứ vừa nhắc tới, còn そう dùng để nhận lời làm theo gợi ý.'
+        en: 'In conversation, それ refers to what the other person just said; その + noun refers to something just mentioned; そう confirms you will act as suggested. In writing, その points back to something in the previous sentence.',
+        vi: 'Trong hội thoại, それ chỉ điều vừa nói, その + danh từ chỉ thứ vừa nhắc tới, còn そう dùng để nhận lời làm theo gợi ý. Trong văn viết, その chỉ điều đã nói ở câu trước.'
       },
       examples: [
         {
@@ -904,6 +933,31 @@ export const n4Lesson29: Lesson = {
           romaji: 'Ee, sō shimasu.',
           meaning: { en: 'Yes, I will do that.', vi: 'Vâng, tôi sẽ làm vậy.' },
           dialogueGroup: 'qa-0-29'
+        },
+        {
+          jp: '駅の 前に 新しい パン屋が できましたよ。',
+          romaji: "Eki no mae ni atarashii pan'ya ga dekimashita yo.",
+          meaning: {
+            en: 'A new bakery has opened in front of the station.',
+            vi: 'Trước ga mới mở một tiệm bánh mì đấy.'
+          },
+          ruby: [
+            { base: '駅', reading: 'えき' },
+            { base: '前', reading: 'まえ' },
+            { base: '新', reading: 'あたら' },
+            { base: '屋', reading: 'や' }
+          ],
+          dialogueGroup: 'qa-2-29'
+        },
+        {
+          jp: '……その 店、もう 行きました。',
+          romaji: '...Sono mise, mō ikimashita.',
+          meaning: { en: "...I've already been to that shop.", vi: '...Tiệm đó tôi đi rồi.' },
+          ruby: [
+            { base: '店', reading: 'みせ' },
+            { base: '行', reading: 'い' }
+          ],
+          dialogueGroup: 'qa-2-29'
         }
       ]
     },
@@ -923,8 +977,8 @@ export const n4Lesson29: Lesson = {
       highlights: ['あり', 'ました'],
       title: { en: 'Discovery (ありました)', vi: 'Tìm thấy (ありました)' },
       explanation: {
-        en: 'ありました can report that the speaker has just found something: [かばんが] ありましたよ.',
-        vi: 'ありました dùng khi vừa tìm thấy thứ đang tìm: [かばんが] ありましたよ.'
+        en: 'ありました can report that the speaker has just found something ([かばんが] ありましたよ). It means "I found it", not that the thing was there in the past.',
+        vi: 'ありました dùng khi vừa tìm thấy thứ đang tìm ([かばんが] ありましたよ). Câu này nói người nói vừa tìm thấy, không phải "đã có" trong quá khứ.'
       },
       examples: [
         {
@@ -959,8 +1013,8 @@ export const n4Lesson29: Lesson = {
       highlights: ['どこ', 'か'],
       title: { en: 'Somewhere (どこかで/に)', vi: 'Ở đâu đó (どこかで/に)' },
       explanation: {
-        en: 'After どこか, particles を and へ may be dropped, but で and に are kept.',
-        vi: 'Sau どこか có thể lược を, へ nhưng giữ で, に.'
+        en: 'After どこか and なにか, the particles を and へ may be dropped, but で and に are kept.',
+        vi: 'Sau どこか và なにか có thể lược を, へ nhưng phải giữ で, に.'
       },
       examples: [
         {
