@@ -9,8 +9,8 @@ export const n5Lesson24: Lesson = {
     vi: 'Cho, nhận và giúp đỡ'
   },
   focus: {
-    en: 'Express giving and receiving with 〜てあげます, 〜てもらいます, and 〜てくれます, and use が for a new subject in a sentence.',
-    vi: 'Diễn tả cho/nhận với 〜てあげます, 〜てもらいます, 〜てくれます, và dùng が cho chủ ngữ mới trong câu.'
+    en: 'Express giving and receiving with 〜てあげます, 〜てもらいます, and 〜てくれます, and say who did something to a thing with N1 は N2 が V.',
+    vi: 'Diễn tả cho/nhận với 〜てあげます, 〜てもらいます, 〜てくれます, và dùng N1 は N2 が V để nói ai đã làm gì với một vật.'
   },
   vocab: [
     {
@@ -92,6 +92,14 @@ export const n5Lesson24: Lesson = {
       ]
     },
     {
+      kana: 'なおします',
+      partOfSpeech: 'verb',
+      kanji: '直します',
+      romaji: 'naoshimasu',
+      meaning: { en: 'to repair, to fix', vi: 'sửa, chữa (đồ bị hỏng)' },
+      ruby: [{ base: '直', reading: 'なお' }]
+    },
+    {
       kana: 'コーヒーをいれます',
       partOfSpeech: 'verb',
       romaji: 'Kōhī o iremasu',
@@ -144,6 +152,17 @@ export const n5Lesson24: Lesson = {
       ]
     },
     {
+      kana: 'ひっこし',
+      partOfSpeech: 'noun',
+      kanji: '引っ越し',
+      romaji: 'hikkoshi',
+      meaning: { en: 'moving house', vi: 'việc chuyển nhà' },
+      ruby: [
+        { base: '引', reading: 'ひ' },
+        { base: '越', reading: 'こ' }
+      ]
+    },
+    {
       kana: 'いみ',
       partOfSpeech: 'noun',
       kanji: '意味',
@@ -164,6 +183,12 @@ export const n5Lesson24: Lesson = {
         { base: '菓', reading: 'か' },
         { base: '子', reading: 'し' }
       ]
+    },
+    {
+      kana: 'ホームステイ',
+      partOfSpeech: 'noun',
+      romaji: 'hōmusutei',
+      meaning: { en: 'homestay', vi: 'homestay, ở nhà dân bản xứ' }
     },
     {
       kana: 'ぜんぶ',
@@ -516,6 +541,36 @@ export const n5Lesson24: Lesson = {
             { base: '駅', reading: 'えき' },
             { base: '送', reading: 'おく' }
           ]
+        },
+        {
+          jp: '兄が 私を 動物園へ 連れて 行って くれました。',
+          romaji: 'Ani ga watashi o dōbutsuen e tsurete itte kuremashita.',
+          meaning: {
+            en: 'My older brother took me to the zoo.',
+            vi: 'Anh trai đã dẫn tôi đi sở thú.'
+          },
+          ruby: [
+            { base: '兄', reading: 'あに' },
+            { base: '私', reading: 'わたし' },
+            { base: '動', reading: 'どう' },
+            { base: '物', reading: 'ぶつ' },
+            { base: '園', reading: 'えん' },
+            { base: '連', reading: 'つ' },
+            { base: '行', reading: 'い' }
+          ]
+        },
+        {
+          jp: '父が 私の 自転車を 直して くれました。',
+          romaji: 'Chichi ga watashi no jitensha o naoshite kuremashita.',
+          meaning: { en: 'My father fixed my bicycle for me.', vi: 'Bố đã sửa xe đạp cho tôi.' },
+          ruby: [
+            { base: '父', reading: 'ちち' },
+            { base: '私', reading: 'わたし' },
+            { base: '自', reading: 'じ' },
+            { base: '転', reading: 'てん' },
+            { base: '車', reading: 'しゃ' },
+            { base: '直', reading: 'なお' }
+          ]
         }
       ],
       highlights: ['て', 'くれます'],
@@ -524,8 +579,8 @@ export const n5Lesson24: Lesson = {
         vi: 'Ai đó giúp tôi (V-て くれます)'
       },
       explanation: {
-        en: "B が 私に V-て くれます: B does V for me. It is the same event as V-て もらいます, told from the helper's side. For example: 兄が 私に 本を 貸して くれました = 私は 兄に 本を 貸して もらいました (my brother lent me a book). The helper takes が, and the receiver is always me or someone on my side, so 私に is often left out.",
-        vi: 'B が 私に V-て くれます: B làm V cho tôi. Cùng một việc với V-て もらいます nhưng kể từ phía người giúp. Ví dụ: 兄が 私に 本を 貸して くれました = 私は 兄に 本を 貸して もらいました (anh trai cho tôi mượn sách). Người giúp đi với が, người nhận luôn là tôi hoặc người phía tôi, nên 私に thường được lược đi.'
+        en: "B が 私に V-て くれます: B does V for me. It is the same event as V-て もらいます, told from the helper's side. For example: 兄が 私に 本を 貸して くれました = 私は 兄に 本を 貸して もらいました (my brother lent me a book). The helper takes が, and the receiver is always me or someone on my side, so 私に is often left out. The particle for the receiver stays the same as without くれます: 私に 見せて くれます, 私を 連れて 行って くれます, 私の 引っ越しを 手伝って くれます.",
+        vi: 'B が 私に V-て くれます: B làm V cho tôi. Cùng một việc với V-て もらいます nhưng kể từ phía người giúp. Ví dụ: 兄が 私に 本を 貸して くれました = 私は 兄に 本を 貸して もらいました (anh trai cho tôi mượn sách). Người giúp đi với が, người nhận luôn là tôi hoặc người phía tôi, nên 私に thường được lược đi. Trợ từ chỉ người được giúp giữ như câu không có くれます: 私に 見せて くれます, 私を 連れて 行って くれます, 私の 引っ越しを 手伝って くれます.'
       },
       explanationRuby: [
         { base: '私', reading: 'わたし' },
@@ -537,7 +592,17 @@ export const n5Lesson24: Lesson = {
         { base: '兄', reading: 'あに' },
         { base: '本', reading: 'ほん' },
         { base: '貸', reading: 'か' },
-        { base: '私', reading: 'わたし' }
+        { base: '私', reading: 'わたし' },
+        { base: '私', reading: 'わたし' },
+        { base: '見', reading: 'み' },
+        { base: '私', reading: 'わたし' },
+        { base: '連', reading: 'つ' },
+        { base: '行', reading: 'い' },
+        { base: '私', reading: 'わたし' },
+        { base: '引', reading: 'ひ' },
+        { base: '越', reading: 'こ' },
+        { base: '手', reading: 'て' },
+        { base: '伝', reading: 'つだ' }
       ],
       examples: [
         {
@@ -567,53 +632,72 @@ export const n5Lesson24: Lesson = {
       ]
     },
     {
-      pattern: 'N が ... (new subject)',
+      pattern: 'N1 は N2 が V',
       flashcardSentences: [
         {
-          jp: '私が 料理を 作りますから、田中さんは 飲み物を 買って ください。',
-          romaji: 'Watashi ga ryōri o tsukurimasu kara, Tanaka-san wa nomimono o katte kudasai.',
-          meaning: {
-            en: "I'll do the cooking, so please buy the drinks, Mr. Tanaka.",
-            vi: 'Tôi sẽ nấu ăn, còn anh Tanaka mua đồ uống nhé.'
-          },
+          jp: 'この ケーキは 母が 作りました。',
+          romaji: 'Kono kēki wa haha ga tsukurimashita.',
+          meaning: { en: 'My mother made this cake.', vi: 'Chiếc bánh này là mẹ tôi làm.' },
           ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '料', reading: 'りょう' },
-            { base: '理', reading: 'り' },
-            { base: '作', reading: 'つく' },
-            { base: '田', reading: 'た' },
-            { base: '中', reading: 'なか' },
-            { base: '飲', reading: 'の' },
-            { base: '物', reading: 'もの' },
-            { base: '買', reading: 'か' }
+            { base: '母', reading: 'はは' },
+            { base: '作', reading: 'つく' }
+          ]
+        },
+        {
+          jp: 'この 時計は 父が くれました。',
+          romaji: 'Kono tokei wa chichi ga kuremashita.',
+          meaning: { en: 'My father gave me this watch.', vi: 'Chiếc đồng hồ này là bố tôi tặng.' },
+          ruby: [
+            { base: '時', reading: 'と' },
+            { base: '計', reading: 'けい' },
+            { base: '父', reading: 'ちち' }
           ]
         }
       ],
-      highlights: ['が'],
-      title: { en: 'New subject with が', vi: 'Chủ ngữ mới với が' },
+      highlights: ['は', 'が'],
+      title: { en: 'The thing as the topic', vi: 'Đưa vật lên làm chủ đề' },
       explanation: {
-        en: 'When a new person becomes the subject in a sentence, mark them with が.',
-        vi: 'Khi có chủ ngữ mới trong câu, đánh dấu bằng が.'
+        en: 'As in Lesson 17, the object of a sentence can become the topic with は. The person who does the action then takes が: この 時計は 父が くれました (from 父が この 時計を くれました). When both speakers already know what is being talked about, N1 は is often left out.',
+        vi: 'Như ở bài 17, tân ngữ của câu có thể đưa lên làm chủ đề với は. Khi đó người làm hành động đi với が: この 時計は 父が くれました (từ câu 父が この 時計を くれました). Khi cả hai người đã biết đang nói về cái gì thì phần N1 は thường được lược đi.'
       },
+      explanationRuby: [
+        { base: '時', reading: 'と' },
+        { base: '計', reading: 'けい' },
+        { base: '父', reading: 'ちち' },
+        { base: '父', reading: 'ちち' },
+        { base: '時', reading: 'と' },
+        { base: '計', reading: 'けい' }
+      ],
       examples: [
         {
-          jp: '私は 会社へ 行きますが、妻が 子供を 連れて 来ます。',
-          romaji: 'Watashi wa kaisha e ikimasu ga, tsuma ga kodomo o tsurete kimasu.',
+          jp: 'この 写真は 兄が 撮りました。',
+          romaji: 'Kono shashin wa ani ga torimashita.',
           meaning: {
-            en: 'I go to the office, but my wife brings the children.',
-            vi: 'Tôi đi làm, còn vợ dẫn con đến.'
+            en: 'My older brother took this photo.',
+            vi: 'Bức ảnh này là anh trai tôi chụp.'
           },
           ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '行', reading: 'い' },
-            { base: '妻', reading: 'つま' },
-            { base: '子', reading: 'こ' },
-            { base: '供', reading: 'ども' },
-            { base: '連', reading: 'つ' },
-            { base: '来', reading: 'き' }
+            { base: '写', reading: 'しゃ' },
+            { base: '真', reading: 'しん' },
+            { base: '兄', reading: 'あに' },
+            { base: '撮', reading: 'と' }
           ]
+        },
+        {
+          jp: 'すてきな セーターですね。',
+          romaji: 'Suteki na sētā desu ne.',
+          meaning: { en: "That's a lovely sweater.", vi: 'Áo len đẹp quá nhỉ.' },
+          dialogueGroup: 'd-24-5-1'
+        },
+        {
+          jp: '……ええ、おばあちゃんが 作って くれました。',
+          romaji: '...Ee, obāchan ga tsukutte kuremashita.',
+          meaning: {
+            en: '...Yes, my grandmother made it for me.',
+            vi: '...Vâng, bà tôi đan cho đấy.'
+          },
+          ruby: [{ base: '作', reading: 'つく' }],
+          dialogueGroup: 'd-24-5-1'
         }
       ]
     }
@@ -861,6 +945,170 @@ export const n5Lesson24: Lesson = {
           ruby: [
             { base: '子', reading: 'こ' },
             { base: '供', reading: 'ども' }
+          ]
+        }
+      ]
+    },
+    {
+      kind: 'vocab',
+      title: { en: 'Gift customs', vi: 'Tập quán tặng quà' },
+      includeInQuiz: false,
+      items: [
+        {
+          kana: 'おとしだま',
+          partOfSpeech: 'noun',
+          kanji: 'お年玉',
+          romaji: 'otoshidama',
+          meaning: {
+            en: 'New Year money (adults give it to children)',
+            vi: 'tiền mừng tuổi (người lớn cho trẻ em dịp Tết)'
+          },
+          ruby: [
+            { base: '年', reading: 'とし' },
+            { base: '玉', reading: 'だま' }
+          ]
+        },
+        {
+          kana: 'にゅうがくいわい',
+          partOfSpeech: 'noun',
+          kanji: '入学祝い',
+          romaji: 'nyūgaku iwai',
+          meaning: {
+            en: 'gift for starting school',
+            vi: 'quà mừng vào trường mới (thường là tiền, sách, đồ dùng học tập)'
+          },
+          ruby: [
+            { base: '入', reading: 'にゅう' },
+            { base: '学', reading: 'がく' },
+            { base: '祝', reading: 'いわ' }
+          ]
+        },
+        {
+          kana: 'そつぎょういわい',
+          partOfSpeech: 'noun',
+          kanji: '卒業祝い',
+          romaji: 'sotsugyō iwai',
+          meaning: { en: 'graduation gift', vi: 'quà mừng tốt nghiệp' },
+          ruby: [
+            { base: '卒', reading: 'そつ' },
+            { base: '業', reading: 'ぎょう' },
+            { base: '祝', reading: 'いわ' }
+          ]
+        },
+        {
+          kana: 'けっこんいわい',
+          partOfSpeech: 'noun',
+          kanji: '結婚祝い',
+          romaji: 'kekkon iwai',
+          meaning: {
+            en: 'wedding gift',
+            vi: 'quà mừng cưới (thường là tiền hoặc đồ dùng trong nhà)'
+          },
+          ruby: [
+            { base: '結', reading: 'けっ' },
+            { base: '婚', reading: 'こん' },
+            { base: '祝', reading: 'いわ' }
+          ]
+        },
+        {
+          kana: 'しゅっさんいわい',
+          partOfSpeech: 'noun',
+          kanji: '出産祝い',
+          romaji: 'shussan iwai',
+          meaning: {
+            en: 'gift for a new baby',
+            vi: 'quà mừng sinh em bé (thường là quần áo, đồ chơi trẻ em)'
+          },
+          ruby: [
+            { base: '出', reading: 'しゅっ' },
+            { base: '産', reading: 'さん' },
+            { base: '祝', reading: 'いわ' }
+          ]
+        },
+        {
+          kana: 'おちゅうげん',
+          partOfSpeech: 'noun',
+          kanji: 'お中元',
+          romaji: 'ochūgen',
+          meaning: {
+            en: 'summer gift (July or August) to people who help you',
+            vi: 'quà mùa hè (tháng 7 hoặc 8) gửi người hay giúp đỡ mình, thường là đồ ăn'
+          },
+          ruby: [
+            { base: '中', reading: 'ちゅう' },
+            { base: '元', reading: 'げん' }
+          ]
+        },
+        {
+          kana: 'おせいぼ',
+          partOfSpeech: 'noun',
+          kanji: 'お歳暮',
+          romaji: 'oseibo',
+          meaning: {
+            en: 'year-end gift (December) to people who help you',
+            vi: 'quà cuối năm (tháng 12) gửi người hay giúp đỡ mình, thường là đồ ăn'
+          },
+          ruby: [
+            { base: '歳', reading: 'せい' },
+            { base: '暮', reading: 'ぼ' }
+          ]
+        },
+        {
+          kana: 'おこうでん',
+          partOfSpeech: 'noun',
+          kanji: 'お香典',
+          romaji: 'okōden',
+          meaning: {
+            en: 'condolence money for a funeral',
+            vi: 'tiền phúng viếng (gửi gia đình có người mất)'
+          },
+          ruby: [
+            { base: '香', reading: 'こう' },
+            { base: '典', reading: 'でん' }
+          ]
+        },
+        {
+          kana: 'おみまい',
+          partOfSpeech: 'noun',
+          kanji: 'お見舞い',
+          romaji: 'omimai',
+          meaning: { en: 'get-well gift', vi: 'quà thăm người ốm (thường là hoa hoặc trái cây)' },
+          ruby: [
+            { base: '見', reading: 'み' },
+            { base: '舞', reading: 'ま' }
+          ]
+        },
+        {
+          kana: 'のしぶくろ',
+          partOfSpeech: 'noun',
+          kanji: '熨斗袋',
+          romaji: 'noshibukuro',
+          meaning: {
+            en: 'special envelope for gifts of money',
+            vi: 'phong bì đặc biệt để đựng tiền mừng hoặc tiền phúng'
+          },
+          ruby: [
+            { base: '熨', reading: 'の' },
+            { base: '斗', reading: 'し' },
+            { base: '袋', reading: 'ぶくろ' }
+          ]
+        }
+      ]
+    },
+    {
+      kind: 'vocab',
+      title: { en: 'Names in this lesson', vi: 'Tên riêng trong bài' },
+      includeInQuiz: false,
+      items: [
+        {
+          kana: 'ははのひ',
+          partOfSpeech: 'noun',
+          kanji: '母の日',
+          romaji: 'Haha no Hi',
+          meaning: { en: "Mother's Day", vi: 'Ngày của Mẹ' },
+          ruby: [
+            { base: '母', reading: 'はは' },
+            { base: '日', reading: 'ひ' }
           ]
         }
       ]
