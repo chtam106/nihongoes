@@ -123,7 +123,10 @@ export function ReviewPoolSizeSelect({ kind, onChange }: ReviewPoolSizeSelectPro
       >
         {t('flashcards.reviewPoolSize')}:{' '}
         <Box component="span" aria-live="polite" sx={{ fontVariantNumeric: 'tabular-nums' }}>
-          {value}
+          {/* The last stop saves no limit, so it says so rather than the total. */}
+          {value >= total
+            ? t('flashcards.reviewPoolSizeUnlimited')
+            : t('flashcards.reviewPoolSizeValue', { count: value })}
         </Box>
       </FormLabel>
       {/* The number is in the label; lower buttons first, then higher. */}
