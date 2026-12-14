@@ -553,23 +553,9 @@ export const n4Lesson46: Lesson = {
       highlights: ['ばかり'],
       title: { en: 'Just did (V-た ばかり)', vi: 'Vừa mới làm (V-た ばかり)' },
       explanation: {
-        en: 'V-た ばかり shows something happened a short time ago and the state still feels fresh. For example: 3月に 卒業した ばかり, 先週 買った ばかり.',
-        vi: 'V-た ばかり cho thấy việc vừa mới xảy ra và trạng thái còn mới. Ví dụ: 3月に 卒業した ばかり, 先週 買った ばかり.'
+        en: 'V-た ばかり shows something happened a short time ago and the state still feels fresh.',
+        vi: 'V-た ばかり cho thấy việc vừa mới xảy ra và trạng thái còn mới.'
       },
-      explanationRuby: [
-        { base: '月', reading: 'げつ' },
-        { base: '卒', reading: 'そつ' },
-        { base: '業', reading: 'ぎょう' },
-        { base: '先', reading: 'せん' },
-        { base: '週', reading: 'しゅう' },
-        { base: '買', reading: 'か' },
-        { base: '月', reading: 'げつ' },
-        { base: '卒', reading: 'そつ' },
-        { base: '業', reading: 'ぎょう' },
-        { base: '先', reading: 'せん' },
-        { base: '週', reading: 'しゅう' },
-        { base: '買', reading: 'か' }
-      ],
       examples: [
         {
           jp: '3月に 大学を 卒業した ばかりです。',
@@ -656,17 +642,9 @@ export const n4Lesson46: Lesson = {
       highlights: ['はず'],
       title: { en: 'Should be, expected to (はずです)', vi: 'Chắc là, lẽ ra (はずです)' },
       explanation: {
-        en: 'Plain form + はずです expresses a logical expectation based on evidence. For example: 会議室に いる はずです. Negative: はずがありません / はずが ない.',
-        vi: 'Thể thường + はずです diễn tả kỳ vọng hợp lý dựa trên bằng chứng. Ví dụ: 会議室に いる はずです. Phủ định: はずがありません / はずが ない.'
+        en: 'Plain form + はずです expresses a logical expectation based on evidence. Negative: はずがありません / はずが ない.',
+        vi: 'Thể thường + はずです diễn tả kỳ vọng hợp lý dựa trên bằng chứng. Phủ định: はずがありません / はずが ない.'
       },
-      explanationRuby: [
-        { base: '会', reading: 'かい' },
-        { base: '議', reading: 'ぎ' },
-        { base: '室', reading: 'しつ' },
-        { base: '会', reading: 'かい' },
-        { base: '議', reading: 'ぎ' },
-        { base: '室', reading: 'しつ' }
-      ],
       examples: [
         {
           jp: 'ミラーさんは 会議室に いる はずです。',

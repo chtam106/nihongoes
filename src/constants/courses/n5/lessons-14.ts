@@ -784,15 +784,10 @@ export const n5Lesson14: Lesson = {
       highlights: ['ましょうか'],
       title: { en: 'Shall I...? (〜ましょうか)', vi: 'Tôi ~ nhé? (〜ましょうか)' },
       explanation: {
-        en: 'Use the ます-stem + ましょうか to offer to do something for the listener. For example: 荷物を 持ちましょうか. To accept, say お願いします; to decline politely, say いいえ、けっこうです.',
-        vi: 'Dùng gốc ます + ましょうか để đề nghị làm gì đó giúp người nghe. Ví dụ: 荷物を 持ちましょうか. Nhận lời: お願いします; từ chối lịch sự: いいえ、けっこうです.'
+        en: 'Use the ます-stem + ましょうか to offer to do something for the listener. To accept, say お願いします; to decline politely, say いいえ、けっこうです.',
+        vi: 'Dùng gốc ます + ましょうか để đề nghị làm gì đó giúp người nghe. Nhận lời: お願いします; từ chối lịch sự: いいえ、けっこうです.'
       },
-      explanationRuby: [
-        { base: '荷', reading: 'に' },
-        { base: '物', reading: 'もつ' },
-        { base: '持', reading: 'も' },
-        { base: '願', reading: 'ねが' }
-      ],
+      explanationRuby: [{ base: '願', reading: 'ねが' }],
       examples: [
         {
           jp: '荷物を 持ちましょうか。',
@@ -847,15 +842,9 @@ export const n5Lesson14: Lesson = {
       highlights: ['が'],
       title: { en: 'Natural phenomena (N が V)', vi: 'Hiện tượng tự nhiên (N が V)' },
       explanation: {
-        en: 'Use が (not は) with natural phenomena or objective facts. For example: 雨が降ります, 風が吹きます. Also for noticing someone is absent. For example: ミラーさんが いませんね.',
-        vi: 'Dùng が (không phải は) với hiện tượng tự nhiên hoặc sự việc khách quan. Ví dụ: 雨が降ります, 風が吹きます. Cũng dùng khi nhận ra ai đó vắng mặt. Ví dụ: ミラーさんが いませんね.'
+        en: 'Use が (not は) with natural phenomena or objective facts. Also for noticing someone is absent.',
+        vi: 'Dùng が (không phải は) với hiện tượng tự nhiên hoặc sự việc khách quan. Cũng dùng khi nhận ra ai đó vắng mặt.'
       },
-      explanationRuby: [
-        { base: '雨', reading: 'あめ' },
-        { base: '降', reading: 'ふ' },
-        { base: '風', reading: 'かぜ' },
-        { base: '吹', reading: 'ふ' }
-      ],
       examples: [
         {
           jp: '雨が 降っています。',

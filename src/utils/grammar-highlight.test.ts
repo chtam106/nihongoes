@@ -4,6 +4,7 @@ import {
   getGrammarHighlightTermGroups,
   getGrammarHighlightTerms,
   isGrammarTitleRedundant,
+  localizeGrammarPattern,
   splitGrammarHighlightedText,
   splitHighlightedText
 } from '@/utils/grammar-highlight.ts';
@@ -199,5 +200,21 @@ describe('isGrammarTitleRedundant', () => {
     expect(isGrammarTitleRedundant('N1 は N2 です', 'A is B (statement)')).toBe(false);
     expect(isGrammarTitleRedundant('どこ の N です', 'Where it is from (どこの)')).toBe(false);
     expect(isGrammarTitleRedundant('N も', 'も (also, too)')).toBe(false);
+  });
+});
+
+describe('localizeGrammarPattern', () => {
+  it('shows Vietnamese terms on the Vietnamese page', () => {
+    expect(localizeGrammarPattern('Plain form ＋ と思います', 'vi')).toBe(
+      'Thể thường ＋と思います'
+    );
+    expect(localizeGrammarPattern('Particle omission', 'vi')).toBe('Lược trợ từ');
+    expect(localizeGrammarPattern('V (dictionary form)', 'vi')).toBe('V (thể nguyên dạng)');
+    expect(localizeGrammarPattern('V-stem + たい', 'vi')).toBe('V-gốc ます たい');
+  });
+
+  it('keeps English on the English page, with its spaces', () => {
+    expect(localizeGrammarPattern('V (dictionary form)', 'en')).toBe('V (dictionary form)');
+    expect(localizeGrammarPattern('Trợ từ + も', 'en')).toBe('Particle も');
   });
 });

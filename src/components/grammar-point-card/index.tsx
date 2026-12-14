@@ -10,7 +10,7 @@ import {
 import { GrammarExampleSentence } from '@/components/grammar-example-sentence';
 import { GrammarHighlightedText } from '@/components/grammar-highlighted-text';
 import { SpeakerIconColumn } from '@/components/dialogue-speaker-icon';
-import { formatGrammarPatternDisplay, isGrammarTitleRedundant } from '@/utils/grammar-highlight.ts';
+import { isGrammarTitleRedundant, localizeGrammarPattern } from '@/utils/grammar-highlight.ts';
 import { SectionHeaderWithTranslationToggle } from '@/components/section-header-with-translation';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -177,7 +177,8 @@ const GRAMMAR_SUBLABEL_SX = {
 /** A grammar point: numbered pattern, title, explanation, and speakable examples. */
 export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardProps) {
   const { locale, t } = useTranslation();
-  const showTitle = !isGrammarTitleRedundant(point.pattern, point.title[locale]);
+  const patternText = localizeGrammarPattern(point.pattern, locale);
+  const showTitle = !isGrammarTitleRedundant(patternText, point.title[locale]);
 
   return (
     <Card elevation={0} sx={elevatedSurfaceSx}>
@@ -223,7 +224,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
               sx={{ flex: '1 1 0', minWidth: 0, font: 'inherit', letterSpacing: 'inherit' }}
             >
               <GrammarHighlightedText
-                text={formatGrammarPatternDisplay(point.pattern)}
+                text={patternText}
                 ruby={point.patternRuby}
                 component="span"
                 variant="inherit"

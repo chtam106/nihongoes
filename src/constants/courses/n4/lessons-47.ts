@@ -552,13 +552,9 @@ export const n4Lesson47: Lesson = {
       highlights: ['そう'],
       title: { en: 'I hear that ~ (hearsay そうです)', vi: 'Nghe nói ~ (そうです truyền tin)' },
       explanation: {
-        en: 'Plain form + そうです reports information you heard or read - NOT appearance (that is 〜そうです after masu-stem from Lesson 43). ない → なさそう is different; hearsay keeps ない. For example: 雨が 降らない そうです.',
-        vi: 'Thể thường + そうです truyền tin nghe/đọc được - KHÔNG phải vẻ ngoài (đó là 〜そうです sau thể ます ở Bài 43). Khi truyền tin, ない vẫn giữ nguyên. Ví dụ: 雨が 降らない そうです.'
+        en: 'Plain form + そうです reports information you heard or read - NOT appearance (that is 〜そうです after masu-stem from Lesson 43). ない → なさそう is different; hearsay keeps ない.',
+        vi: 'Thể thường + そうです truyền tin nghe/đọc được - KHÔNG phải vẻ ngoài (đó là 〜そうです sau thể ます ở Bài 43). Khi truyền tin, ない vẫn giữ nguyên.'
       },
-      explanationRuby: [
-        { base: '雨', reading: 'あめ' },
-        { base: '降', reading: 'ふ' }
-      ],
       examples: [
         {
           jp: '天気予報によると、あした 寒くなる そうです。',
@@ -634,19 +630,9 @@ export const n4Lesson47: Lesson = {
       highlights: ['よう'],
       title: { en: 'It seems ~ (〜ようです)', vi: 'Hình như ~ (〜ようです)' },
       explanation: {
-        en: 'Plain form + ようです expresses conjecture based on what you see or sense. For example: 隣の 部屋に 人が いる ようです. It is stronger evidence than hearsay そうです.',
-        vi: 'Thể thường + ようです suy đoán dựa trên quan sát/cảm nhận. Ví dụ: 隣の 部屋に 人が いる ようです. Bằng chứng mạnh hơn そうです truyền tin.'
+        en: 'Plain form + ようです expresses conjecture based on what you see or sense. It is stronger evidence than hearsay そうです.',
+        vi: 'Thể thường + ようです suy đoán dựa trên quan sát/cảm nhận. Bằng chứng mạnh hơn そうです truyền tin.'
       },
-      explanationRuby: [
-        { base: '隣', reading: 'とな' },
-        { base: '部', reading: 'へ' },
-        { base: '屋', reading: 'や' },
-        { base: '人', reading: 'ひと' },
-        { base: '隣', reading: 'とな' },
-        { base: '部', reading: 'へ' },
-        { base: '屋', reading: 'や' },
-        { base: '人', reading: 'ひと' }
-      ],
       examples: [
         {
           jp: '隣の 部屋に 人が いる ようです。',

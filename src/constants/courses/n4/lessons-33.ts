@@ -800,14 +800,12 @@ export const n4Lesson33: Lesson = {
         vi: 'Cách viết/đọc (〜と書いてあります)'
       },
       explanation: {
-        en: 'Use と with 書いてあります or 読みます to say how something is written or read. For example: あそこに「止まれ」と 書いて あります.',
-        vi: 'Dùng と với 書いてあります hoặc 読みます để nói cách viết/đọc. Ví dụ: あそこに「止まれ」と 書いて あります.'
+        en: 'Use と with 書いてあります or 読みます to say how something is written or read.',
+        vi: 'Dùng と với 書いてあります hoặc 読みます để nói cách viết/đọc.'
       },
       explanationRuby: [
         { base: '書', reading: 'か' },
-        { base: '読', reading: 'よ' },
-        { base: '止', reading: 'と' },
-        { base: '書', reading: 'か' }
+        { base: '読', reading: 'よ' }
       ],
       examples: [
         {
@@ -869,12 +867,10 @@ export const n4Lesson33: Lesson = {
       highlights: ['と', 'いう', '意', '味'],
       title: { en: 'Meaning (〜という意味です)', vi: 'Nghĩa (〜という意味です)' },
       explanation: {
-        en: 'X は Y という 意味です explains meaning. Ask with どういう. For example: この マークは どういう 意味ですか.',
-        vi: 'X は Y という 意味です giải thích nghĩa. Hỏi nghĩa thì dùng どういう. Ví dụ: この マークは どういう 意味ですか.'
+        en: 'X は Y という 意味です explains meaning. Ask with どういう.',
+        vi: 'X は Y という 意味です giải thích nghĩa. Hỏi nghĩa thì dùng どういう.'
       },
       explanationRuby: [
-        { base: '意', reading: 'い' },
-        { base: '味', reading: 'み' },
         { base: '意', reading: 'い' },
         { base: '味', reading: 'み' }
       ],
@@ -950,14 +946,10 @@ export const n4Lesson33: Lesson = {
         vi: 'Truyền lời (〜と言っていました)'
       },
       explanation: {
-        en: 'Plain form + と言っていました passes on to the listener what a third person said. For example: 田中さんは あした 休むと 言っていました (Tanaka said he will be off tomorrow). と言いました only reports that someone said it; 言っていました adds "and I am passing it on to you".',
-        vi: 'Thể thường + と言っていました nhắn lại cho người nghe lời người thứ ba đã nói. Ví dụ: 田中さんは あした 休むと 言っていました (anh Tanaka nói là mai anh ấy nghỉ). と言いました chỉ thuật lại ai đã nói gì; 言っていました có thêm ý "tôi nhắn lại cho bạn".'
+        en: 'Plain form + と言っていました passes on to the listener what a third person said. と言いました only reports that someone said it; 言っていました adds "and I am passing it on to you".',
+        vi: 'Thể thường + と言っていました nhắn lại cho người nghe lời người thứ ba đã nói. と言いました chỉ thuật lại ai đã nói gì; 言っていました có thêm ý "tôi nhắn lại cho bạn".'
       },
       explanationRuby: [
-        { base: '言', reading: 'い' },
-        { base: '田', reading: 'た' },
-        { base: '中', reading: 'なか' },
-        { base: '休', reading: 'やす' },
         { base: '言', reading: 'い' },
         { base: '言', reading: 'い' },
         { base: '言', reading: 'い' }
@@ -1018,15 +1010,9 @@ export const n4Lesson33: Lesson = {
         vi: 'Nhờ chuyển lời (〜と伝えていただけませんか)'
       },
       explanation: {
-        en: 'Polite request to relay a message. For example: 渡辺さんに あしたの パーティーは 6時からだと 伝えていただけませんか.',
-        vi: 'Nhờ chuyển lời lịch sự. Ví dụ: 渡辺さんに あしたの パーティーは 6時からだと 伝えていただけませんか.'
+        en: 'Polite request to relay a message.',
+        vi: 'Nhờ chuyển lời lịch sự.'
       },
-      explanationRuby: [
-        { base: '渡', reading: 'わた' },
-        { base: '辺', reading: 'なべ' },
-        { base: '時', reading: 'じ' },
-        { base: '伝', reading: 'つた' }
-      ],
       examples: [
         {
           jp: 'すみませんが、渡辺さんに あしたの パーティーは 6時からだと 伝えていただけませんか。',
