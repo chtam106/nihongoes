@@ -715,7 +715,7 @@ export const n4Lesson35: Lesson = {
       answers: {
         explanation: {
           en: 'Answer with the same V-ば いいです form.',
-          vi: 'Trả lời bằng chính dạng V-ば いいです.'
+          vi: 'Trả lời bằng V-ば いいです.'
         },
         examples: [
           {

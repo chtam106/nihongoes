@@ -771,7 +771,7 @@ export const n5Lesson10: Lesson = {
       title: { en: 'Where something is (topic は)', vi: 'Cái đó ở đâu (は làm chủ đề)' },
       explanation: {
         en: 'When the thing or person is already known, mark it with は and state the place with に. Ask where with どこに ありますか / いますか. You can also answer with どこですか from Lesson 3.',
-        vi: 'Khi sự vật hoặc người đã rõ, đánh dấu bằng は và nói nơi chốn với に. Hỏi vị trí: どこに ありますか / いますか. Cũng có thể trả lời bằng どこですか (Bài 3).'
+        vi: 'Khi sự vật hoặc người đã rõ, đánh dấu bằng は và nói nơi chốn với に. Hỏi vị trí: どこに ありますか / いますか. Cũng có thể hỏi bằng ～は どこですか (bài 3).'
       },
       examples: [
         {
@@ -856,7 +856,7 @@ export const n5Lesson10: Lesson = {
       title: { en: 'Relative position (N1 の N2)', vi: 'Vị trí tương đối (N1 の N2)' },
       explanation: {
         en: 'Use a location noun after の to show position. Add に before あります/います. With 近く you can also use で for where an action happened.',
-        vi: 'Dùng danh từ vị trí sau の để chỉ vị trí. Thêm に trước あります/います. Với 近く có thể dùng で để chỉ nơi hành động xảy ra.'
+        vi: 'Đặt từ chỉ vị trí sau N の để nói vị trí so với N. Thêm に trước あります/います. Với 近く có thể dùng で khi nói nơi hành động xảy ra.'
       },
       explanationRuby: [{ base: '近', reading: 'ちか' }],
       examples: [

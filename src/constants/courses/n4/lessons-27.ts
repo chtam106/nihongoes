@@ -718,7 +718,7 @@ export const n4Lesson27: Lesson = {
       },
       explanation: {
         en: '見えます and 聞こえます describe what comes into sight or hearing without trying. For intentional looking/listening use 見られます/聞けます.',
-        vi: '見えます và 聞こえます diễn tả cảnh/tiếng tự nhiên vào tầm nhìn/nghe. Cố ý nhìn/nghe dùng 見られます/聞けます.'
+        vi: '見えます và 聞こえます nói cảnh hay âm thanh tự lọt vào mắt, vào tai. Khi chủ động nhìn hay nghe được thì dùng 見られます / 聞けます.'
       },
       explanationRuby: [
         { base: '見', reading: 'み' },
@@ -794,7 +794,7 @@ export const n4Lesson27: Lesson = {
       title: { en: 'Completion and creation (できます)', vi: 'Hoàn thành, phát sinh (できます)' },
       explanation: {
         en: 'できます can mean something comes into existence or is completed.',
-        vi: 'できます có thể nghĩa phát sinh hoặc hoàn thành.'
+        vi: 'Ngoài nghĩa "có thể", できます còn có nghĩa là mới được xây, mới mở ra, hoặc đã làm xong.'
       },
       examples: [
         {
@@ -903,7 +903,7 @@ export const n4Lesson27: Lesson = {
       title: { en: 'Contrastive は', vi: 'は đối lập' },
       explanation: {
         en: 'は can mark contrast between two items.',
-        vi: 'は đánh dấu đối lập.'
+        vi: 'は còn dùng để so sánh đối lập hai sự việc.'
       },
       examples: [
         {

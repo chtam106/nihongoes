@@ -576,7 +576,7 @@ export const n4Lesson40: Lesson = {
       title: { en: 'Embedded questions (か / かどうか)', vi: 'Câu hỏi lồng (か / かどうか)' },
       explanation: {
         en: 'Embed a question inside a sentence with plain form + か. For yes/no, use かどうか.',
-        vi: 'Lồng câu hỏi bằng thể thường + か. Câu hỏi có/không thì dùng かどうか.'
+        vi: 'Đưa một câu hỏi vào trong câu: từ để hỏi + thể thường + か. Câu hỏi có/không thì dùng かどうか.'
       },
       examples: [
         {

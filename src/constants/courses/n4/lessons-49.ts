@@ -478,7 +478,7 @@ export const n4Lesson49: Lesson = {
       title: { en: 'Passive as honorific (sonkeigo)', vi: 'Thể bị động làm kính ngữ' },
       explanation: {
         en: 'The passive form can honor the person who performs the action. It conjugates like a Group II verb. This lesson covers sonkeigo; Lesson 50 covers kenjougo.',
-        vi: 'Thể bị động có thể kính ngữ hóa người thực hiện hành động. Chia như động từ nhóm II. Bài này học 尊敬語; bài 50 học 謙譲語.'
+        vi: 'Thể bị động còn dùng làm kính ngữ, để tỏ lòng tôn trọng người làm hành động. Chia như động từ nhóm II. Bài này học 尊敬語; bài 50 học 謙譲語.'
       },
       explanationRuby: [
         { base: '尊', reading: 'そん' },

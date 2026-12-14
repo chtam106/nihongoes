@@ -764,7 +764,7 @@ export const n5Lesson11: Lesson = {
       title: { en: 'Japanese counters', vi: 'Cách đếm tiếng Nhật' },
       explanation: {
         en: 'Use native counters ひとつ through とお for 1-10 general items. For people use ひとり/ふたり/〜にん; for machines 〜だい; flat things 〜まい; times 〜かい. Put number + counter after the noun phrase.',
-        vi: 'Dùng ひとつ～とお đếm 1-10 đồ vật. Người: ひとり/ふたり/〜にん; máy xe: 〜だい; vật mỏng: 〜まい; lần: 〜かい. Đặt số + đơn vị đếm sau cụm danh từ.'
+        vi: 'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Người: ひとり/ふたり/〜にん; máy móc, xe: 〜だい; vật mỏng: 〜まい; số lần: 〜かい. Số + đơn vị đếm đứng sau danh từ và trợ từ.'
       },
       examples: [
         {
@@ -849,7 +849,7 @@ export const n5Lesson11: Lesson = {
       title: { en: 'Asking how many', vi: 'Hỏi số lượng' },
       explanation: {
         en: 'Ask about general items with いくつ. With a specific counter, use なん + counter (e.g. 何人, 何枚, 何時間).',
-        vi: 'Hỏi đồ vật chung với いくつ. Với đơn vị đếm cụ thể dùng なん + đơn vị đếm (vd. 何人, 何枚, 何時間).'
+        vi: 'Đếm đồ vật nói chung thì hỏi bằng いくつ. Với đơn vị đếm cụ thể dùng なん + đơn vị đếm (vd. 何人, 何枚, 何時間).'
       },
       explanationRuby: [
         { base: '何', reading: 'なん' },
@@ -953,7 +953,7 @@ export const n5Lesson11: Lesson = {
       title: { en: 'Duration and cost (どのくらい)', vi: 'Thời gian và chi phí (どのくらい)' },
       explanation: {
         en: 'どのくらい asks how long or how much. 〜ぐらい after a quantity means "about". Use かかります for time or money taken.',
-        vi: 'どのくらい hỏi bao lâu hoặc bao nhiêu. 〜ぐらい sau số lượng nghĩa "khoảng". Dùng かかります cho thời gian hoặc tiền mất.'
+        vi: 'どのくらい hỏi bao lâu hoặc bao nhiêu. 〜ぐらい sau số lượng nghĩa "khoảng". Thời gian hay tiền phải bỏ ra thì dùng かかります.'
       },
       examples: [
         {
@@ -1043,7 +1043,7 @@ export const n5Lesson11: Lesson = {
       title: { en: 'Frequency (に ... 回)', vi: 'Tần suất (に ... 回)' },
       explanation: {
         en: 'Say how often with a time period + に + number + 回 + verb, e.g. 1か月に 2回 (twice a month).',
-        vi: 'Nói tần suất bằng khoảng thời gian + に + số + 回 + động từ, vd. 1か月に 2回 (tháng 2 lần).'
+        vi: 'Nói tần suất bằng khoảng thời gian + に + số + 回 + động từ, vd. 1か月に 2回 (một tháng 2 lần).'
       },
       explanationRuby: [
         { base: '回', reading: 'かい' },

@@ -906,7 +906,7 @@ export const n5Lesson5: Lesson = {
       answers: {
         explanation: {
           en: 'Ask the destination with どこへ. Answer with a place + へ + the movement verb, or use total negation (next point).',
-          vi: 'Hỏi điểm đến bằng どこへ. Trả lời bằng địa điểm + へ + động từ di chuyển, hoặc phủ định toàn bộ (mục tiếp).'
+          vi: 'Hỏi điểm đến bằng どこへ. Trả lời bằng địa điểm + へ + động từ di chuyển, hoặc phủ định hoàn toàn (xem mục sau).'
         },
         highlights: ['どこ', 'へ', 'か'],
         examples: [
@@ -954,7 +954,7 @@ export const n5Lesson5: Lesson = {
       title: { en: 'Total negation (どこも)', vi: 'Phủ định toàn bộ (どこも)' },
       explanation: {
         en: 'To negate a question word completely, add も after it (どこも, なにも, だれも) and use the negative verb. へ after どこ is optional: どこへも / どこも.',
-        vi: 'Để phủ định hoàn toàn một nghi vấn từ, thêm も sau nó (どこも, なにも, だれも) và dùng động từ phủ định. へ sau どこ có thể lược: どこへも / どこも.'
+        vi: 'Muốn phủ định hoàn toàn thì thêm も sau từ để hỏi (どこも, なにも, だれも) và dùng động từ phủ định. へ sau どこ có thể lược: どこへも / どこも.'
       },
       examples: [
         {
@@ -1286,7 +1286,7 @@ export const n5Lesson5: Lesson = {
       title: { en: 'Asking when (いつ)', vi: 'Hỏi khi nào (いつ)' },
       explanation: {
         en: 'いつ asks about time in a broad way (alongside 何時, 何曜日, 何月何日). Do not put に after いつ. Specific dates in the answer often take に (3月25日に).',
-        vi: 'いつ hỏi thời điểm một cách rộng (cùng với 何時, 何曜日, 何月何日). Không thêm に sau いつ. Ngày cụ thể trong câu trả lời thường có に (3月25日に).'
+        vi: 'いつ hỏi thời điểm nói chung; muốn hỏi cụ thể thì dùng 何時, 何曜日, 何月何日. Không thêm に sau いつ. Ngày cụ thể trong câu trả lời thường có に (3月25日に).'
       },
       explanationRuby: [
         { base: '何', reading: 'なん' },

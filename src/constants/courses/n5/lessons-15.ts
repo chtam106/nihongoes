@@ -786,7 +786,7 @@ export const n5Lesson15: Lesson = {
       title: { en: 'Occupation (〜ています)', vi: 'Nghề nghiệp (〜ています)' },
       explanation: {
         en: 'V-ています also describes what someone does for work. Often used with a workplace.',
-        vi: 'V-ています cũng nói nghề nghiệp. Thường kèm nơi làm việc.'
+        vi: 'V-ています cũng dùng để nói nghề nghiệp, thường kèm nơi làm việc.'
       },
       examples: [
         {
@@ -854,7 +854,7 @@ export const n5Lesson15: Lesson = {
       title: { en: 'Enter or sit (N に V)', vi: 'Vào hoặc ngồi (N に V)' },
       explanation: {
         en: 'Use に with verbs of entering or sitting to mark the destination.',
-        vi: 'Dùng に với động từ vào hoặc ngồi để chỉ đích đến.'
+        vi: 'Với động từ đi vào hoặc ngồi xuống, に chỉ nơi đến.'
       },
       examples: [
         {
@@ -905,7 +905,7 @@ export const n5Lesson15: Lesson = {
       title: { en: 'Place on/in (N1 に N2 を V)', vi: 'Đặt vào/lên (N1 に N2 を V)' },
       explanation: {
         en: 'N1 に N2 を V marks where something is placed or written.',
-        vi: 'N1 に N2 を V chỉ nơi đặt hoặc viết.'
+        vi: 'N1 に N2 を V: đặt hoặc viết N2 vào N1; に chỉ chỗ đặt, chỗ viết.'
       },
       examples: [
         {

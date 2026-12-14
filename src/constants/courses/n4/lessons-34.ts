@@ -678,7 +678,7 @@ export const n4Lesson34: Lesson = {
       title: { en: 'Doing as indicated (〜とおりに)', vi: 'Làm theo đúng (〜とおりに)' },
       explanation: {
         en: 'N の or V-た + とおりに means doing V exactly as shown or as N indicates. とおり is a noun and can combine with この/その/あの.',
-        vi: 'N の hoặc V-た + とおりに nghĩa là làm V đúng như N chỉ hoặc như đã làm. とおり là danh từ, có thể kết hợp với この/その/あの.'
+        vi: 'V-た / N の + とおりに: làm đúng như điều đã thấy, đã nghe, hoặc đúng như N chỉ dẫn. とおり là danh từ, có thể kết hợp với この/その/あの.'
       },
       examples: [
         {

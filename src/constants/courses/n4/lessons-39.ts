@@ -657,7 +657,7 @@ export const n4Lesson39: Lesson = {
       title: { en: 'Emotion and state clauses', vi: 'Mệnh đề cảm xúc và trạng thái' },
       explanation: {
         en: 'Emotion verbs and adjectives link with て/で to show resulting state. Not for volition in the second clause.',
-        vi: 'Động từ/tính từ cảm xúc nối bằng て/で để chỉ trạng thái kết quả. Mệnh đề sau không mang ý chí.'
+        vi: 'Thể て/で của động từ, tính từ chỉ cảm xúc hay trạng thái nêu nguyên nhân cho vế sau. Vế sau không phải hành động có chủ ý (không dùng lời nhờ, lời mời).'
       },
       examples: [
         {
@@ -712,7 +712,7 @@ export const n4Lesson39: Lesson = {
       title: { en: 'On the way (途中で)', vi: 'Trên đường (途中で)' },
       explanation: {
         en: '途中で marks something happening while going somewhere. Similar to 道で but emphasizes mid-route.',
-        vi: '途中で đánh dấu việc xảy ra khi đang đi. Gần nghĩa 道で nhưng nhấn giữa lộ trình.'
+        vi: '途中で: trên đường đi, giữa chừng. Nói rõ việc xảy ra lúc đang đi, chưa tới nơi.'
       },
       explanationRuby: [
         { base: '途', reading: 'と' },

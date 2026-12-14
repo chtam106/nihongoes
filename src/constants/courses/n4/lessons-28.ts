@@ -709,7 +709,7 @@ export const n4Lesson28: Lesson = {
       title: { en: 'Doing two things at once (V-ながら)', vi: 'Vừa ... vừa ... (V-ながら)' },
       explanation: {
         en: 'Attach ながら to the ます-stem of V1 to show the same person does V2 while doing V1. V2 is the main action. It can also describe two ongoing states over a longer period.',
-        vi: 'Gắn ながら vào gốc ます của V1 để cùng một người vừa làm V1 vừa làm V2; V2 là hành động chính. Cũng mô tả hai trạng thái kéo dài.'
+        vi: 'Gắn ながら vào gốc ます của V1 để cùng một người vừa làm V1 vừa làm V2; V2 là hành động chính. Cũng dùng cho hai việc làm song song trong một thời gian dài.'
       },
       examples: [
         {
@@ -756,7 +756,7 @@ export const n4Lesson28: Lesson = {
       answers: {
         explanation: {
           en: 'When asked whether you do two things at once, you can deny with とき.',
-          vi: 'Khi bị hỏi có vừa làm hai việc không, có thể phủ định với とき.'
+          vi: 'Khi được hỏi có vừa làm hai việc cùng lúc không, có thể trả lời không bằng 〜ときは 〜ません.'
         },
         examples: [
           {
@@ -984,7 +984,7 @@ export const n4Lesson28: Lesson = {
       },
       explanation: {
         en: 'Plain-form し lists two or more similar points about one subject (attributes) or gives multiple reasons for what follows. With が/を the particle is often dropped and も appears. それに adds emphasis. The conclusion may be omitted or end with から.',
-        vi: 'Thể thường + し liệt kê hai hay nhiều điểm giống nhau về một chủ thể (đặc điểm) hoặc nhiều lý do cho ý sau. Với が/を thường bỏ trợ từ và dùng も. それに nhấn mạnh thêm. Kết luận có thể lược bỏ hoặc kết bằng から.'
+        vi: 'Thể thường + し liệt kê nhiều đặc điểm của cùng một chủ thể, hoặc nhiều lý do cho ý phía sau. Lúc này が/を thường đổi thành も. それに dùng để thêm một ý nữa. Có thể bỏ lửng phần kết luận, hoặc kết bằng から.'
       },
       examples: [
         {
@@ -1128,7 +1128,7 @@ export const n4Lesson28: Lesson = {
       title: { en: 'Therefore (それで)', vi: 'Vì thế (それで)' },
       explanation: {
         en: 'それで connects a result to a cause or reason stated before it.',
-        vi: 'それで nối kết quả với nguyên nhân/lý do đã nêu trước.'
+        vi: 'それで: vì lý do vừa nói nên... (nêu kết quả).'
       },
       examples: [
         {

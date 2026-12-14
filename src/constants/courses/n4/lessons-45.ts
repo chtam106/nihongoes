@@ -476,20 +476,10 @@ export const n4Lesson45: Lesson = {
       highlights: ['場合', 'は'],
       title: { en: 'In case ~ (〜場合は)', vi: 'Trong trường hợp ~ (〜場合は)' },
       explanation: {
-        en: 'N 普通形 場合(は), V-た 場合(は), or Adj 普通形 場合(は) gives instructions or advice for a specific situation. は is often omitted.',
-        vi: 'N 普通形 場合(は), V-た 場合(は), hoặc Adj 普通形 場合(は) nêu hướng dẫn hoặc lời khuyên trong tình huống cụ thể. は thường có thể lược bỏ.'
+        en: 'Plain form + 場合(は): in the case of ~, used for instructions or advice. A noun takes の, a な-adjective keeps な. は is often omitted.',
+        vi: 'Thể thường + 場合(は): trong trường hợp ~, dùng để hướng dẫn hoặc khuyên. Danh từ thêm の, tính từ な giữ な. は thường được lược bỏ.'
       },
       explanationRuby: [
-        { base: '普', reading: 'ふ' },
-        { base: '通', reading: 'つう' },
-        { base: '形', reading: 'けい' },
-        { base: '場', reading: 'ば' },
-        { base: '合', reading: 'あい' },
-        { base: '場', reading: 'ば' },
-        { base: '合', reading: 'あい' },
-        { base: '普', reading: 'ふ' },
-        { base: '通', reading: 'つう' },
-        { base: '形', reading: 'けい' },
         { base: '場', reading: 'ば' },
         { base: '合', reading: 'あい' }
       ],

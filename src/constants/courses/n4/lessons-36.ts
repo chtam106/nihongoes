@@ -707,7 +707,7 @@ export const n4Lesson36: Lesson = {
       title: { en: 'Gentle request with ように', vi: 'Nhờ nhẹ nhàng với ように' },
       explanation: {
         en: 'ように asks someone to try to do (or not do) something - softer than てください for commands. Do not use for immediate on-the-spot requests like passing salt.',
-        vi: 'ように nhờ cố gắng làm (hoặc không làm) - nhẹ hơn てください. Không dùng khi nhờ ngay tại chỗ như lấy muối.'
+        vi: 'V-る / V-ない ように してください: nhờ người nghe cố gắng làm (hoặc tránh làm) việc gì như một thói quen, nhẹ hơn 〜てください. Không dùng khi nhờ làm ngay lúc đó, như nhờ đưa lọ muối.'
       },
       examples: [
         {

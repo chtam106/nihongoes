@@ -553,7 +553,7 @@ export const n4Lesson47: Lesson = {
       title: { en: 'I hear that ~ (hearsay そうです)', vi: 'Nghe nói ~ (そうです truyền tin)' },
       explanation: {
         en: 'Plain form + そうです reports information you heard or read - NOT appearance (that is 〜そうです after masu-stem from Lesson 43). ない → なさそう is different; hearsay keeps ない.',
-        vi: 'Thể thường + そうです truyền tin nghe/đọc được - KHÔNG phải vẻ ngoài (đó là 〜そうです sau thể ます ở Bài 43). Khi truyền tin, ない vẫn giữ nguyên.'
+        vi: 'Thể thường + そうです truyền lại tin nghe hoặc đọc được, không phải tả vẻ ngoài (đó là 〜そうです sau gốc ます ở Bài 43). Câu phủ định giữ nguyên ない.'
       },
       examples: [
         {
@@ -631,7 +631,7 @@ export const n4Lesson47: Lesson = {
       title: { en: 'It seems ~ (〜ようです)', vi: 'Hình như ~ (〜ようです)' },
       explanation: {
         en: 'Plain form + ようです expresses conjecture based on what you see or sense. It is stronger evidence than hearsay そうです.',
-        vi: 'Thể thường + ようです suy đoán dựa trên quan sát/cảm nhận. Bằng chứng mạnh hơn そうです truyền tin.'
+        vi: 'Thể thường + ようです: hình như, có vẻ như. Khác với そうです (nghe nói), ようです dựa vào điều chính mình thấy hoặc cảm nhận.'
       },
       examples: [
         {
@@ -696,7 +696,7 @@ export const n4Lesson47: Lesson = {
       title: { en: 'It smells/sounds/tastes ~ (〜がします)', vi: 'Có mùi/tiếng/vị ~ (〜がします)' },
       explanation: {
         en: 'N が します describes a sensory impression: 音/声/味/におい/感じ が します. The noun names what you perceive.',
-        vi: 'N が します mô tả cảm giác giác quan: 音/声/味/におい/感じ が します. Danh từ là thứ bạn cảm nhận.'
+        vi: 'N が します mô tả điều cảm nhận bằng giác quan: 音/声/味/におい/感じ が します.'
       },
       explanationRuby: [
         { base: '音', reading: 'おと' },
