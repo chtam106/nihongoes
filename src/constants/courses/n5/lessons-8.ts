@@ -674,7 +674,7 @@ export const n5Lesson8: Lesson = {
       title: { en: 'Adjectives as predicates', vi: 'Tính từ làm vị ngữ' },
       explanation: {
         en: 'い-adjectives keep い before です; na-adjectives drop な before です. Negative: na-adj + じゃ(では) ありません; i-adj changes い to くないです (いい → よくないです). Add か to ask; answer with the adjective itself, not そうです.',
-        vi: 'Tính từ い giữ い trước です; tính từ な bỏ な trước です. Phủ định: な + じゃ(では) ありません; い đổi い thành くないです (いい → よくないです). Thêm か để hỏi; trả lời bằng chính tính từ, không dùng そうです.'
+        vi: 'Tính từ い giữ い trước です, tính từ な bỏ な trước です. Phủ định: な + じゃ(では) ありません, い đổi い thành くないです (いい → よくないです). Thêm か để hỏi. Trả lời bằng chính tính từ, không dùng そうです.'
       },
       examples: [
         {
@@ -793,7 +793,7 @@ export const n5Lesson8: Lesson = {
       title: { en: 'Adjectives before nouns', vi: 'Tính từ đứng trước danh từ' },
       explanation: {
         en: 'Place the adjective directly before the noun. Na-adjectives keep な; i-adjectives keep い with no extra particle.',
-        vi: 'Đặt tính từ ngay trước danh từ. Tính từ な giữ な; tính từ い giữ い, không thêm trợ từ.'
+        vi: 'Đặt tính từ ngay trước danh từ. Tính từ な giữ な, tính từ い giữ い, không thêm trợ từ.'
       },
       examples: [
         {
@@ -1846,7 +1846,7 @@ export const n5Lesson8: Lesson = {
       notes: [
         {
           en: 'August is usually the hottest month; January and February the coldest, though averages vary by region.',
-          vi: 'Tháng 8 thường nóng nhất; tháng 1 và 2 lạnh nhất, nhưng nhiệt độ trung bình khác nhau theo vùng.'
+          vi: 'Tháng 8 thường nóng nhất, tháng 1 và 2 lạnh nhất, nhưng nhiệt độ trung bình khác nhau theo vùng.'
         }
       ]
     },

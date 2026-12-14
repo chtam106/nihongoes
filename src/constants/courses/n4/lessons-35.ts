@@ -580,7 +580,7 @@ export const n4Lesson35: Lesson = {
       title: { en: 'Conditional form (V-ば)', vi: 'Thể điều kiện (V-ば)' },
       explanation: {
         en: 'The ば form states a condition for what follows. From the ます form: Group I: change the sound before ます from the い row to the え row and add ば: 行きます→行けば, 押します→押せば. Group II: drop ます and add れば: 食べます→食べれば. Group III: します→すれば, 来ます→来れば (read くれば). Negative: ない→なければ. い-adjectives: い→ければ (いい→よければ); な-adjectives and nouns use なら.',
-        vi: 'Thể ば (thể điều kiện) nêu điều kiện để vế sau xảy ra. Cách đổi từ thể ます: Nhóm I: đổi âm trước ます từ hàng い sang hàng え rồi thêm ば: 行きます→行けば, 押します→押せば. Nhóm II: bỏ ます, thêm れば: 食べます→食べれば. Nhóm III: します→すれば, 来ます→来れば (đọc là くれば). Phủ định: ない→なければ. Tính từ い: い→ければ (いい→よければ); tính từ な và danh từ dùng なら.'
+        vi: 'Thể ば (thể điều kiện) nêu điều kiện để vế sau xảy ra. Cách đổi từ thể ます: Nhóm I: đổi âm trước ます từ hàng い sang hàng え rồi thêm ば: 行きます→行けば, 押します→押せば. Nhóm II: bỏ ます, thêm れば: 食べます→食べれば. Nhóm III: します→すれば, 来ます→来れば (đọc là くれば). Phủ định: ない→なければ. Tính từ い: い→ければ (いい→よければ). Tính từ な và danh từ dùng なら.'
       },
       explanationRuby: [
         { base: '行', reading: 'い' },

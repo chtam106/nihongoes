@@ -15,7 +15,7 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
         paragraphs: [
           {
             en: 'The topic appears at the start of the sentence and shows what the sentence is about. It is marked by は. A sentence with a topic splits into two parts: before は is the topic; after は is the comment.',
-            vi: 'Chủ đề thường đứng đầu câu, cho biết câu nói về cái gì, và được đánh dấu bằng trợ từ は. Câu có chủ đề chia làm hai phần: trước は là chủ đề; sau は là phần giải thích.'
+            vi: 'Chủ đề thường đứng đầu câu, cho biết câu nói về cái gì, và được đánh dấu bằng trợ từ は. Câu có chủ đề chia làm hai phần: trước は là chủ đề, sau は là phần giải thích.'
           }
         ],
         examples: [
@@ -171,7 +171,7 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
         paragraphs: [
           {
             en: 'With a topic, は usually marks the subject; without a topic, が marks the subject. Topic-less sentences report what you perceive, or open a story objectively.',
-            vi: 'Câu có chủ đề thì は thường biểu thị chủ ngữ; câu không có chủ đề thì が biểu thị chủ ngữ. Câu không chủ đề dùng khi nói lại cảm nhận trực tiếp hoặc mở đầu câu chuyện một cách khách quan.'
+            vi: 'Câu có chủ đề thì は thường biểu thị chủ ngữ, còn câu không có chủ đề thì が biểu thị chủ ngữ. Câu không chủ đề dùng khi nói lại cảm nhận trực tiếp hoặc mở đầu câu chuyện một cách khách quan.'
           }
         ],
         examples: [
@@ -213,7 +213,7 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
     paragraphs: [
       {
         en: 'A clause is a sentence form used as part of another sentence. The embedded part is a subordinate clause; the remainder is the main clause. Subordinate clauses usually come first and clarify the main clause (e.g. a condition). The subject of a subordinate clause is usually marked by が, not は (except in ～が / ～けど clauses).',
-        vi: 'Mệnh đề là hình thức của một câu khi trở thành một phần nằm trong câu khác. Phần nhúng gọi là mệnh đề phụ; phần còn lại là mệnh đề chính. Mệnh đề phụ thường đứng trước và làm rõ mệnh đề chính (ví dụ điều kiện). Chủ ngữ của mệnh đề phụ thường được biểu thị bằng が, không phải は (trừ mệnh đề ～が / ～けど).'
+        vi: 'Mệnh đề là hình thức của một câu khi trở thành một phần nằm trong câu khác. Phần nhúng gọi là mệnh đề phụ, phần còn lại là mệnh đề chính. Mệnh đề phụ thường đứng trước và làm rõ mệnh đề chính (ví dụ điều kiện). Chủ ngữ của mệnh đề phụ thường được biểu thị bằng が, không phải は (trừ mệnh đề ～が / ～けど).'
       }
     ],
     examples: [

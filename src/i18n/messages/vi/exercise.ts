@@ -32,7 +32,7 @@ export const exercise = {
   sentenceTitle: 'Đọc câu và gõ phiên âm romaji',
   sentenceDescription: 'Luyện đọc câu kana thành romaji.',
   sentenceHint1: 'Viết trường âm thành hai nguyên âm liền nhau (không cần dấu gạch trên đầu).',
-  sentenceHint2: 'Trợ từ đọc theo âm thật (は=wa, へ=e, を=o); gõ theo mặt chữ cũng được.',
+  sentenceHint2: 'Trợ từ đọc theo âm thật (は=wa, へ=e, を=o), nhưng gõ theo mặt chữ cũng được.',
   sentenceHint3: 'Gõ có hay không có dấu cách giữa các từ đều được.',
   sentenceType: 'Loại câu',
   sentenceTypeHiragana: 'Hiragana',
@@ -71,7 +71,7 @@ export const exercise = {
   scopeHandakuten: 'Maru',
   scopeYoon: 'Yoon',
   scopeLegend:
-    'Seion = 46 kana cơ bản; Tenten ({dakuten}) và Maru ({handakuten}) = dấu hữu thanh; Yoon = âm ghép với ゃ/ゅ/ょ nhỏ.',
+    'Seion là 46 kana cơ bản. Tenten ({dakuten}) và Maru ({handakuten}) là dấu hữu thanh. Yoon là âm ghép với ゃ/ゅ/ょ nhỏ.',
   groupSeionRows: 'Hàng seion',
   groupYoonRows: 'Hàng yoon',
   rowDefault: 'Hàng',

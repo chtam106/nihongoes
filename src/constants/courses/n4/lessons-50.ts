@@ -498,7 +498,7 @@ export const n4Lesson50: Lesson = {
       title: { en: 'Humble verbs (お/ご 〜 します)', vi: 'Khiêm nhường ngữ I (お/ご 〜 します)' },
       explanation: {
         en: 'Kenjougo I (謙譲語 I) lowers your own actions toward the listener: Group I/II お + masu-stem + します; Group III ご + noun + します. Not used with one-syllable stems (みます) or verbs with special humble forms. Some Group III verbs take お (電話します, 約束します).',
-        vi: '謙譲語 I hạ thấp hành động của mình với người nghe: nhóm I/II お + thân ます + します; nhóm III ご + danh từ + します. Không dùng với thân một âm tiết (みます) hoặc động từ có dạng khiêm nhường riêng. Một số nhóm III dùng お (電話します, 約束します).'
+        vi: '謙譲語 I hạ thấp hành động của mình với người nghe: nhóm I/II dùng お + thân ます + します, nhóm III dùng ご + danh từ + します. Không dùng với thân một âm tiết (みます) hoặc động từ có dạng khiêm nhường riêng. Một số nhóm III dùng お (電話します, 約束します).'
       },
       explanationRuby: [
         { base: '謙', reading: 'けん' },
@@ -971,7 +971,7 @@ export const n4Lesson50: Lesson = {
       title: { en: 'Sample recipient address', vi: 'Mẫu địa chỉ người nhận' },
       intro: {
         en: 'Japanese mail is written top to bottom on the front; the postcode goes in the red boxes.',
-        vi: 'Thư viết từ trên xuống mặt trước; mã bưu điện ghi trong ô đỏ.'
+        vi: 'Thư viết từ trên xuống ở mặt trước, mã bưu điện ghi trong ô đỏ.'
       },
       sample: {
         jp: '〒530-0001\n大阪府大阪市北区梅田5-7-15\n松本 正 様',

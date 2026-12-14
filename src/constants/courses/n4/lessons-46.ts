@@ -484,7 +484,7 @@ export const n4Lesson46: Lesson = {
       },
       explanation: {
         en: 'V-る ところです = about to do; V-ている ところです = in the middle of doing; V-た ところです = just finished. ところ literally means "point/ stage".',
-        vi: 'V-る ところです = sắp làm; V-ている ところです = đang làm dở; V-た ところです = vừa làm xong. ところ nghĩa là "giai đoạn/lúc".'
+        vi: 'V-る ところです là sắp làm, V-ている ところです là đang làm dở, V-た ところです là vừa làm xong. ところ nghĩa là "giai đoạn/lúc".'
       },
       explanationRuby: [],
       examples: [

@@ -387,7 +387,7 @@ export const n4Lesson43: Lesson = {
       title: { en: 'Looks like (そうです)', vi: 'Có vẻ (~そうです)' },
       explanation: {
         en: 'ます-stem + そうです says something looks about to happen (often with 今にも or もうすぐ). For い-adjectives drop い (おいしそう; いい becomes よさそう); for な-adjectives add そう to the stem (元気そう). It also describes how someone else seems to feel.',
-        vi: 'Gốc ます + そうです cho thấy việc gì đó sắp xảy ra (thường kèm 今にも, もうすぐ). Tính từ い bỏ い (おいしそう; riêng いい thành よさそう); tính từ な thêm そう vào thân (元気そう). Cũng dùng để tả cảm xúc trông thấy ở người khác.'
+        vi: 'Gốc ます + そうです cho thấy việc gì đó sắp xảy ra (thường kèm 今にも, もうすぐ). Tính từ い bỏ い (おいしそう, riêng いい thành よさそう). Tính từ な thêm そう vào thân (元気そう). Cũng dùng để tả cảm xúc trông thấy ở người khác.'
       },
       explanationRuby: [
         { base: '今', reading: 'いま' },

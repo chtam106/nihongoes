@@ -607,7 +607,7 @@ export const n4Lesson26: Lesson = {
       title: { en: 'Explanatory form (〜んです)', vi: 'Thể giải thích (〜んです)' },
       explanation: {
         en: 'Plain form + んです explains a reason or background. In speech use んです; in writing use のです. Do not use it for simple facts without context (× 私は ミラーなんです).',
-        vi: 'Thể thường + んです giải thích lý do hoặc bối cảnh. Nói: んです; viết: のです. Không dùng cho sự thật đơn thuần (× 私は ミラーなんです).'
+        vi: 'Thể thường + んです giải thích lý do hoặc bối cảnh. Khi nói dùng んです, khi viết dùng のです. Không dùng cho sự thật đơn thuần (× 私は ミラーなんです).'
       },
       explanationRuby: [{ base: '私', reading: 'わたし' }],
       examples: [
@@ -790,7 +790,7 @@ export const n4Lesson26: Lesson = {
       },
       explanation: {
         en: 'V-て いただけませんか is a polite request, literally "could I receive you doing V?". It asks rather than tells, so it is softer than 〜てください; use it with superiors, strangers, or for a big favor. It often follows 〜んですが.',
-        vi: 'V-て いただけませんか là lời nhờ lịch sự, nghĩa đen là "tôi có thể được anh/chị làm V cho không?". Đây là hỏi chứ không phải bảo, nên nhẹ hơn 〜てください; dùng với người trên, người lạ, hoặc khi nhờ việc lớn. Thường đi sau 〜んですが.'
+        vi: 'V-て いただけませんか là lời nhờ lịch sự, nghĩa đen là "tôi có thể được anh/chị làm V cho không?". Đây là hỏi chứ không phải bảo, nên nhẹ hơn 〜てください. Dùng với người trên, người lạ, hoặc khi nhờ việc lớn. Thường đi sau 〜んですが.'
       },
       examples: [
         {
@@ -1194,7 +1194,7 @@ export const n4Lesson26: Lesson = {
           ],
           meaning: {
             en: 'Oversized trash (furniture, bicycles; register in advance)',
-            vi: 'Rác cồng kềnh (đồ nội thất, xe đạp; đăng ký trước)'
+            vi: 'Rác cồng kềnh (đồ nội thất, xe đạp, phải đăng ký trước)'
           }
         }
       ]

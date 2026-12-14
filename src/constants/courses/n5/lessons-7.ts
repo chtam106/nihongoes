@@ -546,7 +546,7 @@ export const n5Lesson7: Lesson = {
       title: { en: 'Tool or method (で)', vi: 'Công cụ hoặc cách thức (で)' },
       explanation: {
         en: 'で after a tool, an instrument, or a language marks what you use to carry out the action. Lesson 6 used で for the place of an action; this is the means.',
-        vi: 'で sau công cụ, dụng cụ hoặc ngôn ngữ cho biết bạn dùng gì để thực hiện hành động. Bài 6 dùng で cho địa điểm; ở đây で chỉ phương tiện, cách thức.'
+        vi: 'で sau công cụ, dụng cụ hoặc ngôn ngữ cho biết bạn dùng gì để thực hiện hành động. Bài 6 dùng で cho địa điểm, ở đây で chỉ phương tiện, cách thức.'
       },
       examples: [
         {

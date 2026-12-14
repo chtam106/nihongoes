@@ -785,7 +785,7 @@ export const n5Lesson14: Lesson = {
       title: { en: 'Shall I...? (〜ましょうか)', vi: 'Tôi ~ nhé? (〜ましょうか)' },
       explanation: {
         en: 'Use the ます-stem + ましょうか to offer to do something for the listener. To accept, say お願いします; to decline politely, say いいえ、けっこうです.',
-        vi: 'Dùng gốc ます + ましょうか để đề nghị làm gì đó giúp người nghe. Nhận lời: お願いします; từ chối lịch sự: いいえ、けっこうです.'
+        vi: 'Dùng gốc ます + ましょうか để đề nghị làm gì đó giúp người nghe. Nhận lời thì nói お願いします, từ chối lịch sự thì nói いいえ、けっこうです.'
       },
       explanationRuby: [{ base: '願', reading: 'ねが' }],
       examples: [

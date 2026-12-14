@@ -507,7 +507,7 @@ export const n5Lesson15: Lesson = {
       answers: {
         explanation: {
           en: 'Yes: はい、いいです or ええ、いいですよ. No: すみません、ちょっと…… is the soft, usual refusal; you can also say sorry and give a reason or another way. いいえ、V-ては いけません is strong and states a rule, said by a teacher or staff; to a guest or someone above you it sounds like an order. Do not answer いいえ、よくないです.',
-          vi: 'Đồng ý: はい、いいです hoặc ええ、いいですよ. Không cho phép: すみません、ちょっと…… là cách từ chối mềm, hay dùng nhất; cũng có thể xin lỗi rồi nêu lý do hoặc cách khác. いいえ、V-ては いけません thì mạnh, nêu quy định, do giáo viên hay nhân viên nói; nói với khách hay người trên thì nghe như ra lệnh. Không trả lời いいえ、よくないです.'
+          vi: 'Đồng ý: はい、いいです hoặc ええ、いいですよ. Không cho phép: すみません、ちょっと…… là cách từ chối mềm, hay dùng nhất. Cũng có thể xin lỗi rồi nêu lý do hoặc cách khác. いいえ、V-ては いけません thì mạnh, nêu quy định, do giáo viên hay nhân viên nói. Nói với khách hay người trên thì nghe như ra lệnh. Không trả lời いいえ、よくないです.'
         },
         examples: [
           {
@@ -905,7 +905,7 @@ export const n5Lesson15: Lesson = {
       title: { en: 'Place on/in (N1 に N2 を V)', vi: 'Đặt vào/lên (N1 に N2 を V)' },
       explanation: {
         en: 'N1 に N2 を V marks where something is placed or written.',
-        vi: 'N1 に N2 を V: đặt hoặc viết N2 vào N1; に chỉ chỗ đặt, chỗ viết.'
+        vi: 'N1 に N2 を V: đặt hoặc viết N2 vào N1. に chỉ chỗ đặt, chỗ viết.'
       },
       examples: [
         {
@@ -997,7 +997,7 @@ export const n5Lesson15: Lesson = {
           romaji: 'Dokushin de, kazoku wa Chūgoku ni imasu.',
           meaning: {
             en: 'She is single; her family is in China.',
-            vi: 'Cô ấy độc thân; gia đình ở Trung Quốc.'
+            vi: 'Cô ấy độc thân, gia đình ở Trung Quốc.'
           },
           ruby: [
             { base: '独', reading: 'どく' },
