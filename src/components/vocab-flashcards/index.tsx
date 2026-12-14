@@ -22,7 +22,11 @@ import {
   sanitizeAutoSpeak,
   type FlashcardCardType
 } from '@/constants/flashcards/collections.ts';
-import { type FlashcardItem, type GrammarFlashcardData } from '@/constants/flashcards/catalog.ts';
+import {
+  type FlashcardItem,
+  type FlashcardLesson,
+  type GrammarFlashcardData
+} from '@/constants/flashcards/catalog.ts';
 import { FuriganaText } from '@/components/furigana-text';
 import { GrammarDetailsDialog } from '@/components/grammar-details-dialog';
 import { SaveableCard, type StudyMenuOptions } from '@/features/flashcards/save-card-gesture.tsx';
@@ -38,6 +42,7 @@ import { DeckProgress } from '@/components/deck-progress';
 import { FlashcardAsideSection, FlashcardStudyLayout } from '@/components/flashcard-study-layout';
 import { KeyboardShortcutList } from '@/components/keyboard-shortcut-list';
 import { CopyButton } from '@/components/copy-button';
+import { LocaleLink } from '@/components/locale-link';
 import { SpeakButton } from '@/components/speak-button';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -85,6 +90,8 @@ export type VocabFlashcard = {
   item: FlashcardItem;
   /** Set on a grammar card: its pattern. */
   grammar?: GrammarFlashcardData;
+  /** Set on a course vocab or phrase card: its lesson, shown in the bottom-left corner. */
+  lesson?: FlashcardLesson;
 };
 
 /** The word, or for a grammar card its fixed example sentence. */
@@ -878,6 +885,34 @@ export function FlashcardStage({
           readingOnMeaningFace={readingOnMeaningFace}
           kanjiWord={isKanjiWordCardId(card.id)}
         />
+        {/* Where the word is taught (N5 / Bài 14), across from the buttons; slides with the
+            card. A link to that lesson in a new tab; its clicks must not flip the card. */}
+        {card.lesson && (
+          <Typography
+            component={LocaleLink}
+            to={card.lesson.path}
+            target="_blank"
+            rel="noopener"
+            onClick={(event) => event.stopPropagation()}
+            onPointerDown={(event) => event.stopPropagation()}
+            onKeyDown={(event) => event.stopPropagation()}
+            sx={{
+              position: 'absolute',
+              left: 16,
+              bottom: 11,
+              zIndex: 2,
+              // 14px, below the site's 16px floor: a small caption, per the user's choice.
+              fontSize: '0.875rem',
+              color: 'text.secondary',
+              textDecoration: 'none',
+              whiteSpace: 'nowrap',
+              '@media (hover: hover)': { '&:hover': { color: 'primary.main' } }
+            }}
+          >
+            {card.lesson.level.toUpperCase()} /{' '}
+            {t('course.lessonLabel', { number: card.lesson.number })}
+          </Typography>
+        )}
       </Box>
       {/* Above both faces, and outside the sliding content so they stand still with the
           card when it moves to another card; their own keys and clicks must not flip it. */}
