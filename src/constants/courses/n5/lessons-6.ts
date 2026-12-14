@@ -782,53 +782,48 @@ export const n5Lesson6: Lesson = {
         vi: 'Dùng 何を để hỏi ai đó làm hành động gì. Thời của câu nằm ở します: しますか cho tương lai hoặc thói quen, しましたか cho quá khứ.'
       },
       explanationRuby: [{ base: '何', reading: 'なに' }],
-      examples: [
-        {
-          jp: '月曜日 何を しますか。',
-          romaji: 'Getsuyōbi nani o shimasu ka.',
-          meaning: { en: 'What will you do on Monday?', vi: 'Thứ hai bạn làm gì?' },
-          ruby: [
-            { base: '月', reading: 'げつ' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' },
-            { base: '何', reading: 'なに' }
-          ]
-        },
-        {
-          jp: 'きのう 何を しましたか。',
-          romaji: 'Kinō nani o shimashita ka.',
-          meaning: { en: 'What did you do yesterday?', vi: 'Hôm qua bạn đã làm gì?' },
-          ruby: [{ base: '何', reading: 'なに' }]
-        }
-      ],
+      examples: [],
       answers: {
         explanation: {
           en: 'Answer by naming the action, matching the tense of the question. To deny everything, use 何も + a negative verb.',
           vi: 'Trả lời bằng cách nêu hành động, giữ đúng thời của câu hỏi. Muốn phủ định toàn bộ thì dùng 何も + động từ phủ định.'
         },
         explanationRuby: [{ base: '何', reading: 'なに' }],
-        highlights: ['を', 'も', ['しました', 'しません']],
         examples: [
           {
             jp: 'きのう 何を しましたか。',
             romaji: 'Kinō nani o shimashita ka.',
             meaning: { en: 'What did you do yesterday?', vi: 'Hôm qua bạn đã làm gì?' },
-            dialogueGroup: 'what-did',
-            ruby: [{ base: '何', reading: 'なに' }]
+            ruby: [{ base: '何', reading: 'なに' }],
+            dialogueGroup: 'qa-6-3-1'
           },
           {
             jp: 'サッカーを しました。',
             romaji: 'Sakkā o shimashita.',
             meaning: { en: 'I played soccer.', vi: 'Tôi đã chơi bóng đá.' },
-            dialogueGroup: 'what-did'
+            dialogueGroup: 'qa-6-3-1'
+          },
+          {
+            jp: '月曜日 何を しますか。',
+            romaji: 'Getsuyōbi nani o shimasu ka.',
+            meaning: { en: 'What will you do on Monday?', vi: 'Thứ hai bạn làm gì?' },
+            ruby: [
+              { base: '月', reading: 'げつ' },
+              { base: '曜', reading: 'よう' },
+              { base: '日', reading: 'び' },
+              { base: '何', reading: 'なに' }
+            ],
+            dialogueGroup: 'qa-6-3-2'
           },
           {
             jp: '何も しません。',
             romaji: 'Nani mo shimasen.',
             meaning: { en: 'I do not do anything.', vi: 'Tôi không làm gì cả.' },
-            ruby: [{ base: '何', reading: 'なに' }]
+            ruby: [{ base: '何', reading: 'なに' }],
+            dialogueGroup: 'qa-6-3-2'
           }
-        ]
+        ],
+        highlights: ['を', 'も', ['しました', 'しません']]
       }
     },
     {
@@ -1059,73 +1054,43 @@ export const n5Lesson6: Lesson = {
         en: 'A negative question with ませんか invites the listener or suggests doing something. It sounds considerate because the negative form leaves the decision to them.',
         vi: 'Câu hỏi phủ định với ませんか dùng để mời hoặc đề nghị người nghe làm việc gì. Dạng phủ định để người nghe tự quyết định, nên nghe lịch sự.'
       },
-      examples: [
-        {
-          jp: 'いっしょに 京都へ 行きませんか。',
-          romaji: 'Issho ni Kyōto e ikimasen ka.',
-          meaning: {
-            en: 'Would you like to go to Kyoto with me?',
-            vi: 'Bạn đi đến Kyoto cùng tôi không?'
-          },
-          ruby: [
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '行', reading: 'い' }
-          ]
-        },
-        {
-          jp: 'いっしょに 昼ごはんを 食べませんか。',
-          romaji: 'Issho ni hirugohan o tabemasen ka.',
-          meaning: {
-            en: 'Would you like to have lunch together?',
-            vi: 'Cùng ăn cơm trưa nhé?'
-          },
-          ruby: [
-            { base: '昼', reading: 'ひる' },
-            { base: '食', reading: 'た' }
-          ]
-        },
-        {
-          jp: 'いっしょに お花見を しませんか。',
-          romaji: 'Issho ni ohanami o shimasen ka.',
-          meaning: {
-            en: 'Would you like to go cherry-blossom viewing together?',
-            vi: 'Cùng đi ngắm hoa anh đào nhé?'
-          },
-          ruby: [
-            { base: '花', reading: 'はな' },
-            { base: '見', reading: 'み' }
-          ]
-        }
-      ],
+      examples: [],
       answers: {
         explanation: {
           en: 'Accept with ええ plus いいですね or the ましょう form. To decline gently, trail off with すみません、ちょっと... instead of saying no outright.',
           vi: 'Nhận lời bằng ええ kèm いいですね hoặc dạng ましょう. Muốn từ chối nhẹ nhàng thì bỏ lửng すみません、ちょっと... thay vì nói không thẳng.'
         },
-        highlights: ['ええ', 'ましょう', 'ちょっと'],
         examples: [
           {
             jp: 'いっしょに テニスを しませんか。',
             romaji: 'Issho ni tenisu o shimasen ka.',
             meaning: { en: 'Shall we play tennis together?', vi: 'Cùng chơi quần vợt nhé?' },
-            dialogueGroup: 'invite-tennis'
+            dialogueGroup: 'qa-6-6-1'
           },
           {
             jp: 'ええ、しましょう。',
             romaji: 'Ee, shimashō.',
             meaning: { en: 'Yes, let us do that.', vi: 'Vâng, chơi nhé.' },
-            dialogueGroup: 'invite-tennis'
+            dialogueGroup: 'qa-6-6-1'
+          },
+          {
+            jp: 'いっしょに 昼ごはんを 食べませんか。',
+            romaji: 'Issho ni hirugohan o tabemasen ka.',
+            meaning: { en: 'Would you like to have lunch together?', vi: 'Cùng ăn cơm trưa nhé?' },
+            ruby: [
+              { base: '昼', reading: 'ひる' },
+              { base: '食', reading: 'た' }
+            ],
+            dialogueGroup: 'qa-6-6-2'
           },
           {
             jp: 'すみません、ちょっと…',
             romaji: 'Sumimasen, chotto...',
-            meaning: {
-              en: 'Sorry, I am afraid I cannot. (soft refusal)',
-              vi: 'Xin lỗi, tôi hơi... (từ chối nhẹ)'
-            }
+            meaning: { en: 'Sorry, I am afraid I cannot.', vi: 'Xin lỗi, tôi hơi...' },
+            dialogueGroup: 'qa-6-6-2'
           }
-        ]
+        ],
+        highlights: ['ええ', 'ましょう', 'ちょっと']
       }
     },
     {

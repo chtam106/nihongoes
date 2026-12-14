@@ -1285,8 +1285,8 @@ export const n5Lesson5: Lesson = {
       highlights: ['いつ'],
       title: { en: 'Asking when (いつ)', vi: 'Hỏi khi nào (いつ)' },
       explanation: {
-        en: 'いつ asks about time in a broad way (alongside 何時, 何曜日, 何月何日). Do not put に after いつ. Specific dates in the answer often take に (3月25日に).',
-        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng 何時, 何曜日, 何月何日. Không thêm に sau いつ. Ngày cụ thể trong câu trả lời thường có に (3月25日に).'
+        en: 'いつ asks about time in a broad way (alongside 何時, 何曜日, 何月何日). Do not put に after いつ.',
+        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng 何時, 何曜日, 何月何日. Không thêm に sau いつ.'
       },
       explanationRuby: [
         { base: '何', reading: 'なん' },
@@ -1297,89 +1297,66 @@ export const n5Lesson5: Lesson = {
         { base: '何', reading: 'なん' },
         { base: '月', reading: 'がつ' },
         { base: '何', reading: 'なん' },
-        { base: '日', reading: 'にち' },
-        { base: '月', reading: 'がつ' },
         { base: '日', reading: 'にち' }
       ],
-      examples: [
-        {
-          jp: 'いつ 日本へ 来ましたか。',
-          romaji: 'Itsu Nihon e kimashita ka.',
-          meaning: { en: 'When did you come to Japan?', vi: 'Bạn đến Nhật bao giờ?' },
-          dialogueGroup: 'when-japan',
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '来', reading: 'き' }
-          ]
-        },
-        {
-          jp: '3月25日に 来ました。',
-          romaji: 'San-gatsu nijūgo-nichi ni kimashita.',
-          meaning: { en: 'I came on March 25th.', vi: 'Tôi đến ngày 25 tháng 3.' },
-          dialogueGroup: 'when-japan',
-          ruby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' },
-            { base: '来', reading: 'き' }
-          ]
-        },
-        {
-          jp: 'いつ 広島へ 行きますか。',
-          romaji: 'Itsu Hiroshima e ikimasu ka.',
-          meaning: { en: 'When will you go to Hiroshima?', vi: 'Khi nào bạn đi đến Hiroshima?' },
-          dialogueGroup: 'when-hiroshima',
-          ruby: [
-            { base: '広', reading: 'ひろ' },
-            { base: '島', reading: 'しま' },
-            { base: '行', reading: 'い' }
-          ]
-        },
-        {
-          jp: '来週 行きます。',
-          romaji: 'Raishū ikimasu.',
-          meaning: { en: 'I will go next week.', vi: 'Tuần sau tôi sẽ đi.' },
-          dialogueGroup: 'when-hiroshima',
-          ruby: [
-            { base: '来', reading: 'らい' },
-            { base: '週', reading: 'しゅう' },
-            { base: '行', reading: 'い' }
-          ]
-        }
-      ],
+      examples: [],
       answers: {
         explanation: {
-          en: 'For birthdays and calendar dates, answer with month + day (〜月〜日).',
-          vi: 'Với sinh nhật và ngày lịch, trả lời bằng tháng + ngày (〜月〜日).'
+          en: 'Specific dates in the answer often take に (3月25日に). For birthdays and calendar dates, answer with month + day (〜月〜日).',
+          vi: 'Ngày cụ thể trong câu trả lời thường có に (3月25日に). Với sinh nhật và ngày lịch, trả lời bằng tháng + ngày (〜月〜日).'
         },
         explanationRuby: [
           { base: '月', reading: 'がつ' },
+          { base: '日', reading: 'にち' },
+          { base: '月', reading: 'がつ' },
           { base: '日', reading: 'にち' }
         ],
-        highlights: ['いつ', 'は', 'です', 'か'],
         examples: [
+          {
+            jp: 'いつ 日本へ 来ましたか。',
+            romaji: 'Itsu Nihon e kimashita ka.',
+            meaning: { en: 'When did you come to Japan?', vi: 'Bạn đến Nhật bao giờ?' },
+            ruby: [
+              { base: '日', reading: 'に' },
+              { base: '本', reading: 'ほん' },
+              { base: '来', reading: 'き' }
+            ],
+            dialogueGroup: 'qa-5-5-1'
+          },
+          {
+            jp: '3月25日に 来ました。',
+            romaji: 'San-gatsu nijūgo-nichi ni kimashita.',
+            meaning: { en: 'I came on March 25th.', vi: 'Tôi đến ngày 25 tháng 3.' },
+            ruby: [
+              { base: '月', reading: 'がつ' },
+              { base: '日', reading: 'にち' },
+              { base: '来', reading: 'き' }
+            ],
+            dialogueGroup: 'qa-5-5-1'
+          },
           {
             jp: '誕生日は いつですか。',
             romaji: 'Tanjōbi wa itsu desu ka.',
             meaning: { en: 'When is your birthday?', vi: 'Sinh nhật bạn khi nào?' },
-            dialogueGroup: 'birthday-when',
             ruby: [
               { base: '誕', reading: 'たん' },
               { base: '生', reading: 'じょう' },
               { base: '日', reading: 'び' }
-            ]
+            ],
+            dialogueGroup: 'qa-5-5-2'
           },
           {
             jp: '6月13日です。',
             romaji: 'Roku-gatsu jūsan-nichi desu.',
             meaning: { en: 'It is June 13th.', vi: 'Ngày 13 tháng 6.' },
-            dialogueGroup: 'birthday-when',
             ruby: [
               { base: '月', reading: 'がつ' },
               { base: '日', reading: 'にち' }
-            ]
+            ],
+            dialogueGroup: 'qa-5-5-2'
           }
-        ]
+        ],
+        highlights: ['いつ', 'は', 'です', 'か']
       }
     },
     {
@@ -1404,40 +1381,43 @@ export const n5Lesson5: Lesson = {
         en: "よ at the end of a sentence emphasizes information the listener may not know, or softens the speaker's judgment / advice.",
         vi: 'よ ở cuối câu nhấn mạnh thông tin người nghe có thể chưa biết, hoặc truyền đạt phán đoán / ý kiến của người nói.'
       },
-      examples: [
-        {
-          jp: 'この 電車は 甲子園へ 行きますか。',
-          romaji: 'Kono densha wa Kōshien e ikimasu ka.',
-          meaning: {
-            en: 'Does this train go to Koshien?',
-            vi: 'Tàu điện này có chạy đến Koshien không?'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'この 電車は 甲子園へ 行きますか。',
+            romaji: 'Kono densha wa Kōshien e ikimasu ka.',
+            meaning: {
+              en: 'Does this train go to Koshien?',
+              vi: 'Tàu điện này có chạy đến Koshien không?'
+            },
+            ruby: [
+              { base: '電', reading: 'でん' },
+              { base: '車', reading: 'しゃ' },
+              { base: '甲', reading: 'こう' },
+              { base: '子', reading: 'し' },
+              { base: '園', reading: 'えん' },
+              { base: '行', reading: 'い' }
+            ],
+            dialogueGroup: 'qa-5-6-1'
           },
-          dialogueGroup: 'train-yo',
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '甲', reading: 'こう' },
-            { base: '子', reading: 'し' },
-            { base: '園', reading: 'えん' },
-            { base: '行', reading: 'い' }
-          ]
-        },
-        {
-          jp: 'いいえ、行きません。次の「普通」ですよ。',
-          romaji: 'Iie, ikimasen. Tsugi no "futsū" desu yo.',
-          meaning: {
-            en: 'No, it does not. The next local train does, you know.',
-            vi: 'Không, không đi. Chuyến tàu thường tiếp theo mới đi cơ.'
-          },
-          dialogueGroup: 'train-yo',
-          ruby: [
-            { base: '行', reading: 'い' },
-            { base: '次', reading: 'つぎ' },
-            { base: '普', reading: 'ふ' },
-            { base: '通', reading: 'つう' }
-          ]
-        }
-      ]
+          {
+            jp: 'いいえ、行きません。次の「普通」ですよ。',
+            romaji: 'Iie, ikimasen. Tsugi no "futsū" desu yo.',
+            meaning: {
+              en: 'No, it does not. The next local train does, you know.',
+              vi: 'Không, không đi. Chuyến tàu thường tiếp theo mới đi cơ.'
+            },
+            ruby: [
+              { base: '行', reading: 'い' },
+              { base: '次', reading: 'つぎ' },
+              { base: '普', reading: 'ふ' },
+              { base: '通', reading: 'つう' }
+            ],
+            dialogueGroup: 'qa-5-6-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'そうですね',

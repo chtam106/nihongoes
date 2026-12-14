@@ -63,10 +63,15 @@ export type GrammarExample = {
   ruby?: RubySegment[];
   /** Consecutive examples in the same list that form a mini-dialogue (no separate answers block). */
   dialogueGroup?: string;
+  /**
+   * `jp` as shown on the lesson page, with a dropped particle in 〔〕 (お茶〔を〕 飲む？),
+   * drawn struck through in red. Speech, copy and quizzes use `jp`.
+   */
+  display?: string;
 };
 
 /** A grammar flashcard's sentence: an example with no dialogue context. */
-export type GrammarFlashcardSentence = Omit<GrammarExample, 'dialogueGroup'>;
+export type GrammarFlashcardSentence = Omit<GrammarExample, 'dialogueGroup' | 'display'>;
 
 /** A distinct sub-block inside a grammar point, e.g. how to answer the question it teaches. */
 export type GrammarAnswerBlock = {
@@ -78,6 +83,27 @@ export type GrammarAnswerBlock = {
   highlights?: HighlightTerm[];
   /** Words to protect from highlighting (e.g. は inside はたち). */
   excludeHighlights?: string[];
+};
+
+/** One Japanese form in a `GrammarFormTable` cell. */
+export type GrammarFormCell = {
+  jp: string;
+  ruby?: RubySegment[];
+};
+
+/** One row of a conjugation table: the polite form next to the plain one. */
+export type GrammarFormRow = {
+  label: Bilingual;
+  polite: GrammarFormCell;
+  plain: GrammarFormCell;
+};
+
+/** A conjugation table for one word class (verbs, い-adjectives, ...). */
+export type GrammarFormTable = {
+  title: Bilingual;
+  /** How the forms are made, shown above the table (kana only, no ruby). */
+  summary?: Bilingual;
+  rows: GrammarFormRow[];
 };
 
 export type GrammarPoint = {
@@ -96,6 +122,8 @@ export type GrammarPoint = {
   explanation: Bilingual;
   /** Ruby for kanji cited in `explanation` (same segment order in en + vi when both quote the same Japanese). */
   explanationRuby?: RubySegment[];
+  /** Conjugation tables under the explanation, one per word class. */
+  formTables?: GrammarFormTable[];
   /** Optional in-app link under the explanation (e.g. a conjugation guide). */
   link?: { href: string; label: Bilingual };
   examples: GrammarExample[];

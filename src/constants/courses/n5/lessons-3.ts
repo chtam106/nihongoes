@@ -636,51 +636,36 @@ export const n5Lesson3: Lesson = {
         en: 'どこ asks where a place or thing is. どちら is more polite and can ask direction or location. When asking the name of a school, company, or similar organization, use どこ or どちら instead of なん.',
         vi: 'どこ hỏi nơi chốn của vật hoặc địa điểm. どちら lịch sự hơn, hỏi được phương hướng hoặc vị trí. Khi hỏi tên trường, công ty hay tổ chức tương tự, dùng どこ hoặc どちら thay vì なん.'
       },
-      examples: [
-        {
-          jp: 'お手洗いは どこですか。',
-          romaji: 'Otearai wa doko desu ka.',
-          meaning: { en: 'Where is the restroom?', vi: 'Nhà vệ sinh ở đâu?' },
-          ruby: [
-            { base: '手', reading: 'て' },
-            { base: '洗', reading: 'あら' }
-          ]
-        },
-        {
-          jp: 'エレベーターは どちらですか。',
-          romaji: 'Erebētā wa dochira desu ka.',
-          meaning: { en: 'Which way is the elevator?', vi: 'Thang máy ở chỗ nào vậy?' }
-        },
-        {
-          jp: '学校は どこですか。',
-          romaji: 'Gakkō wa doko desu ka.',
-          meaning: { en: 'Which school do you go to?', vi: 'Bạn học trường nào?' },
-          ruby: [
-            { base: '学', reading: 'がっ' },
-            { base: '校', reading: 'こう' }
-          ]
-        },
-        {
-          jp: '会社は どちらですか。',
-          romaji: 'Kaisha wa dochira desu ka.',
-          meaning: { en: 'Which company do you work for?', vi: 'Bạn làm công ty nào?' },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' }
-          ]
-        }
-      ],
+      examples: [],
       answers: {
         examples: [
           {
+            jp: 'お手洗いは どこですか。',
+            romaji: 'Otearai wa doko desu ka.',
+            meaning: { en: 'Where is the restroom?', vi: 'Nhà vệ sinh ở đâu?' },
+            ruby: [
+              { base: '手', reading: 'て' },
+              { base: '洗', reading: 'あら' }
+            ],
+            dialogueGroup: 'qa-3-3-1'
+          },
+          {
             jp: 'あそこです。',
             romaji: 'Asoko desu.',
-            meaning: { en: 'Over there.', vi: 'Ở đằng kia.' }
+            meaning: { en: 'Over there.', vi: 'Ở đằng kia.' },
+            dialogueGroup: 'qa-3-3-1'
+          },
+          {
+            jp: 'エレベーターは どちらですか。',
+            romaji: 'Erebētā wa dochira desu ka.',
+            meaning: { en: 'Which way is the elevator?', vi: 'Thang máy ở chỗ nào vậy?' },
+            dialogueGroup: 'qa-3-3-2'
           },
           {
             jp: 'あちらです。',
             romaji: 'Achira desu.',
-            meaning: { en: 'Over there (polite).', vi: 'Ở phía kia ạ.' }
+            meaning: { en: 'Over there (polite).', vi: 'Ở phía kia ạ.' },
+            dialogueGroup: 'qa-3-3-2'
           }
         ]
       }
@@ -708,32 +693,17 @@ export const n5Lesson3: Lesson = {
         en: 'When N1 is a country or company and N2 is a product, の links the maker or origin to the item. どこの asks which country or company it is from.',
         vi: 'Khi N1 là nước hoặc công ty và N2 là sản phẩm, の nối nguồn gốc với đồ vật. どこの hỏi đồ vật đến từ nước hoặc hãng nào.'
       },
-      examples: [
-        {
-          jp: 'これは どこの コンピューターですか。',
-          romaji: 'Kore wa doko no konpyūtā desu ka.',
-          meaning: {
-            en: 'Which country or company is this computer from?',
-            vi: 'Máy tính này của nước/hãng nào?'
-          }
-        },
-        {
-          jp: 'これは どこの 車ですか。',
-          romaji: 'Kore wa doko no kuruma desu ka.',
-          meaning: { en: 'Which country is this car from?', vi: 'Xe này của nước nào?' },
-          ruby: [{ base: '車', reading: 'くるま' }]
-        }
-      ],
+      examples: [],
       answers: {
         examples: [
           {
-            jp: '日本の コンピューターです。',
-            romaji: 'Nihon no konpyūtā desu.',
-            meaning: { en: 'It is a Japanese computer.', vi: 'Là máy tính của Nhật.' },
-            ruby: [
-              { base: '日', reading: 'に' },
-              { base: '本', reading: 'ほん' }
-            ]
+            jp: 'これは どこの コンピューターですか。',
+            romaji: 'Kore wa doko no konpyūtā desu ka.',
+            meaning: {
+              en: 'Which country or company is this computer from?',
+              vi: 'Máy tính này của nước/hãng nào?'
+            },
+            dialogueGroup: 'qa-3-4-1'
           },
           {
             jp: 'さくら 電気の コンピューターです。',
@@ -745,7 +715,15 @@ export const n5Lesson3: Lesson = {
             ruby: [
               { base: '電', reading: 'でん' },
               { base: '気', reading: 'き' }
-            ]
+            ],
+            dialogueGroup: 'qa-3-4-1'
+          },
+          {
+            jp: 'これは どこの 車ですか。',
+            romaji: 'Kore wa doko no kuruma desu ka.',
+            meaning: { en: 'Which country is this car from?', vi: 'Xe này của nước nào?' },
+            ruby: [{ base: '車', reading: 'くるま' }],
+            dialogueGroup: 'qa-3-4-2'
           },
           {
             jp: '日本の 車です。',
@@ -755,7 +733,8 @@ export const n5Lesson3: Lesson = {
               { base: '日', reading: 'に' },
               { base: '本', reading: 'ほん' },
               { base: '車', reading: 'くるま' }
-            ]
+            ],
+            dialogueGroup: 'qa-3-4-2'
           }
         ]
       }

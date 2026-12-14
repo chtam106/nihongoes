@@ -614,19 +614,6 @@ export const n4Lesson41: Lesson = {
             { base: '土', reading: 'み' },
             { base: '産', reading: 'やげ' }
           ]
-        },
-        {
-          jp: 'お母さん、サルに お菓子を あげても いい？',
-          romaji: 'Okāsan, saru ni o-kashi o agete mo ii?',
-          meaning: {
-            en: 'Mom, can I give the monkey some candy?',
-            vi: 'Mẹ ơi, con cho khỉ ăn kẹo được không?'
-          },
-          ruby: [
-            { base: '母', reading: 'かあ' },
-            { base: '菓', reading: 'か' },
-            { base: '子', reading: 'し' }
-          ]
         }
       ],
       answers: {
@@ -635,6 +622,20 @@ export const n4Lesson41: Lesson = {
           vi: 'Dùng やります khi cho trẻ em, động vật, thực vật - trung tính hơn あげます.'
         },
         examples: [
+          {
+            jp: 'お母さん、サルに お菓子を あげても いい？',
+            romaji: 'Okāsan, saru ni o-kashi o agete mo ii?',
+            meaning: {
+              en: 'Mom, can I give the monkey some candy?',
+              vi: 'Mẹ ơi, con cho khỉ ăn kẹo được không?'
+            },
+            ruby: [
+              { base: '母', reading: 'かあ' },
+              { base: '菓', reading: 'か' },
+              { base: '子', reading: 'し' }
+            ],
+            dialogueGroup: 'qa-41-1-1'
+          },
           {
             jp: '……だめよ。「サルに 食べ物を やらないで ください」と 書いて あるでしょう。',
             romaji: '……Dame yo. "Saru ni tabemono o yaranaide kudasai" to kaite aru deshō.',
@@ -646,7 +647,8 @@ export const n4Lesson41: Lesson = {
               { base: '食', reading: 'た' },
               { base: '物', reading: 'もの' },
               { base: '書', reading: 'か' }
-            ]
+            ],
+            dialogueGroup: 'qa-41-1-1'
           }
         ]
       }

@@ -1,4 +1,4 @@
-import { type CSSProperties, type ReactNode } from 'react';
+import { Fragment, type CSSProperties, type ReactNode } from 'react';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import type { RubySegment } from '@/types/course.ts';
 import type { KanjiReadingPart } from '@/types/kanji.ts';
@@ -111,10 +111,47 @@ function renderRubySegment(segment: RubySegment, position: number, toneIndex?: n
   );
 }
 
+/**
+ * Particle marks in display text: 〔を〕 shows a dropped particle in red with a slash across it,
+ * 《に》 a kept particle in green.
+ */
+const PARTICLE_MARK = /〔([^〕]+)〕|《([^》]+)》/g;
+
+/** A red slash drawn corner to corner across the dropped particle. */
+const DROPPED_STYLE: CSSProperties = {
+  color: '#d32f2f',
+  textDecoration: 'none',
+  backgroundImage:
+    'linear-gradient(to bottom right, transparent calc(50% - 0.75px), #d32f2f calc(50% - 0.75px), #d32f2f calc(50% + 0.75px), transparent calc(50% + 0.75px))',
+  backgroundSize: '80% 80%',
+  backgroundPosition: 'center',
+  backgroundRepeat: 'no-repeat'
+};
+
+const KEPT_STYLE: CSSProperties = {
+  color: '#2e7d32',
+  fontWeight: 700
+};
+
 function japaneseLangSpan(text: string, key?: string): ReactNode {
+  if (!text.includes('〔') && !text.includes('《')) {
+    return (
+      <span lang="ja" key={key}>
+        {text}
+      </span>
+    );
+  }
+
+  // split() with two capture groups gives: plain, dropped, kept, plain, ...
   return (
     <span lang="ja" key={key}>
-      {text}
+      {text.split(PARTICLE_MARK).map((piece, index) => (
+        <Fragment key={index}>
+          {piece !== undefined && index % 3 === 0 && piece}
+          {piece !== undefined && index % 3 === 1 && <del style={DROPPED_STYLE}>{piece}</del>}
+          {piece !== undefined && index % 3 === 2 && <span style={KEPT_STYLE}>{piece}</span>}
+        </Fragment>
+      ))}
     </span>
   );
 }

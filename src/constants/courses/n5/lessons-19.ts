@@ -545,8 +545,8 @@ export const n5Lesson19: Lesson = {
         vi: 'Kinh nghiệm đã từng (〜たことがあります)'
       },
       explanation: {
-        en: 'V-た ことが あります means you have done something before. Ask with 〜た ことが ありますか. For a specific past event at a known time, use plain past instead (去年 行きました). 一度も + negative = never.',
-        vi: 'V-た ことが あります nghĩa là đã từng làm gì. Hỏi: 〜た ことが ありますか. Với sự việc xác định ở thời điểm cụ thể, dùng quá khứ thường (去年 行きました). 一度も + phủ định = chưa bao giờ.'
+        en: 'V-た ことが あります means you have done something before. For a specific past event at a known time, use plain past instead (去年 行きました). 一度も + negative = never.',
+        vi: 'V-た ことが あります nghĩa là đã từng làm gì. Với sự việc xác định ở thời điểm cụ thể, dùng quá khứ thường (去年 行きました). 一度も + phủ định = chưa bao giờ.'
       },
       explanationRuby: [
         { base: '去', reading: 'きょ' },
@@ -556,51 +556,6 @@ export const n5Lesson19: Lesson = {
         { base: '度', reading: 'ど' }
       ],
       examples: [
-        {
-          jp: '北海道へ 行った ことが ありますか。',
-          romaji: 'Hokkaidō e itta koto ga arimasu ka.',
-          meaning: {
-            en: 'Have you ever been to Hokkaido?',
-            vi: 'Anh/Chị đã từng đi đến Hokkaido bao giờ chưa?'
-          },
-          dialogueGroup: 'hokkaido',
-          ruby: [
-            { base: '北', reading: 'ほっ' },
-            { base: '海', reading: 'かい' },
-            { base: '道', reading: 'どう' },
-            { base: '行', reading: 'い' }
-          ]
-        },
-        {
-          jp: 'はい、一度 あります。',
-          romaji: 'Hai, ichido arimasu.',
-          meaning: { en: 'Yes, once.', vi: 'Rồi, tôi đã đi một lần.' },
-          dialogueGroup: 'hokkaido',
-          ruby: [
-            { base: '一', reading: 'いち' },
-            { base: '度', reading: 'ど' }
-          ]
-        },
-        {
-          jp: '馬に 乗った ことが ありますか。',
-          romaji: 'Uma ni notta koto ga arimasu ka.',
-          meaning: { en: 'Have you ever ridden a horse?', vi: 'Anh/Chị đã từng cưỡi ngựa chưa?' },
-          dialogueGroup: 'horse',
-          ruby: [
-            { base: '馬', reading: 'うま' },
-            { base: '乗', reading: 'の' }
-          ]
-        },
-        {
-          jp: 'いいえ、一度も ありません。',
-          romaji: 'Iie, ichido mo arimasen.',
-          meaning: { en: 'No, never.', vi: 'Chưa, tôi chưa cưỡi ngựa lần nào cả.' },
-          dialogueGroup: 'horse',
-          ruby: [
-            { base: '一', reading: 'いち' },
-            { base: '度', reading: 'ど' }
-          ]
-        },
         {
           jp: '去年 北海道で 馬に 乗りました。',
           romaji: 'Kyonen Hokkaidō de uma ni norimashita.',
@@ -618,7 +573,60 @@ export const n5Lesson19: Lesson = {
             { base: '乗', reading: 'の' }
           ]
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          en: 'Ask with 〜た ことが ありますか.',
+          vi: 'Hỏi bằng 〜た ことが ありますか.'
+        },
+        examples: [
+          {
+            jp: '北海道へ 行った ことが ありますか。',
+            romaji: 'Hokkaidō e itta koto ga arimasu ka.',
+            meaning: {
+              en: 'Have you ever been to Hokkaido?',
+              vi: 'Anh/Chị đã từng đi đến Hokkaido bao giờ chưa?'
+            },
+            ruby: [
+              { base: '北', reading: 'ほっ' },
+              { base: '海', reading: 'かい' },
+              { base: '道', reading: 'どう' },
+              { base: '行', reading: 'い' }
+            ],
+            dialogueGroup: 'qa-19-2-1'
+          },
+          {
+            jp: 'はい、一度 あります。',
+            romaji: 'Hai, ichido arimasu.',
+            meaning: { en: 'Yes, once.', vi: 'Rồi, tôi đã đi một lần.' },
+            ruby: [
+              { base: '一', reading: 'いち' },
+              { base: '度', reading: 'ど' }
+            ],
+            dialogueGroup: 'qa-19-2-1'
+          },
+          {
+            jp: '馬に 乗った ことが ありますか。',
+            romaji: 'Uma ni notta koto ga arimasu ka.',
+            meaning: { en: 'Have you ever ridden a horse?', vi: 'Anh/Chị đã từng cưỡi ngựa chưa?' },
+            ruby: [
+              { base: '馬', reading: 'うま' },
+              { base: '乗', reading: 'の' }
+            ],
+            dialogueGroup: 'qa-19-2-2'
+          },
+          {
+            jp: 'いいえ、一度も ありません。',
+            romaji: 'Iie, ichido mo arimasen.',
+            meaning: { en: 'No, never.', vi: 'Chưa, tôi chưa cưỡi ngựa lần nào cả.' },
+            ruby: [
+              { base: '一', reading: 'いち' },
+              { base: '度', reading: 'ど' }
+            ],
+            dialogueGroup: 'qa-19-2-2'
+          }
+        ]
+      }
     },
     {
       pattern: 'V-たり、V-たり します',

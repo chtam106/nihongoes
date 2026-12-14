@@ -545,34 +545,6 @@ export const n4Lesson31: Lesson = {
   grammar: [
     {
       pattern: 'V-volitional',
-      answers: {
-        examples: [
-          {
-            jp: '手伝おうか。',
-            romaji: 'Tetsudao ka.',
-            meaning: { en: 'Shall I help?', vi: 'Tôi giúp nhé?' },
-            ruby: [
-              { base: '手', reading: 'て' },
-              { base: '伝', reading: 'つだ' }
-            ]
-          },
-          {
-            jp: 'うん、ありがとう。',
-            romaji: 'Un, arigatō.',
-            meaning: { en: 'Yeah, thanks.', vi: 'Ừ, cảm ơn nhé.' }
-          },
-          {
-            jp: 'ううん、大丈夫。',
-            romaji: 'Uun, daijōbu.',
-            meaning: { en: "No, I'm fine.", vi: 'Không, không sao đâu.' },
-            ruby: [
-              { base: '大', reading: 'だい' },
-              { base: '丈', reading: 'じょう' },
-              { base: '夫', reading: 'ぶ' }
-            ]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'もう 遅いから、帰ろう。',
@@ -594,31 +566,41 @@ export const n4Lesson31: Lesson = {
         vi: 'Nhóm I: đổi nguyên âm trước ます thành /o/ + う (かきます→かこう). Nhóm II: thêm よう (たべます→たべよう). Nhóm III: します→しよう, 来ます→こよう.'
       },
       explanationRuby: [{ base: '来', reading: 'き' }],
-      examples: [
-        {
-          jp: 'ちょっと 休まない？',
-          romaji: 'Chotto yasumanai?',
-          meaning: { en: 'Shall we rest a bit?', vi: 'Nghỉ chút nhé?' },
-          ruby: [{ base: '休', reading: 'やす' }],
-          dialogueGroup: 'qa-6-31'
-        },
-        {
-          jp: 'うん、休もう。',
-          romaji: 'Un, yasumō.',
-          meaning: { en: 'Yeah, let us rest.', vi: 'Ừ, nghỉ thôi.' },
-          ruby: [{ base: '休', reading: 'やす' }],
-          dialogueGroup: 'qa-6-31'
-        },
-        {
-          jp: '手伝おうか。',
-          romaji: 'Tetsudao ka.',
-          meaning: { en: 'Shall I help?', vi: 'Tôi giúp nhé?' },
-          ruby: [
-            { base: '手', reading: 'て' },
-            { base: '伝', reading: 'つだ' }
-          ]
-        }
-      ]
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'ちょっと 休まない？',
+            romaji: 'Chotto yasumanai?',
+            meaning: { en: 'Shall we rest a bit?', vi: 'Nghỉ chút nhé?' },
+            ruby: [{ base: '休', reading: 'やす' }],
+            dialogueGroup: 'qa-31-1-1'
+          },
+          {
+            jp: 'うん、休もう。',
+            romaji: 'Un, yasumō.',
+            meaning: { en: 'Yeah, let us rest.', vi: 'Ừ, nghỉ thôi.' },
+            ruby: [{ base: '休', reading: 'やす' }],
+            dialogueGroup: 'qa-31-1-1'
+          },
+          {
+            jp: '手伝おうか。',
+            romaji: 'Tetsudao ka.',
+            meaning: { en: 'Shall I help?', vi: 'Tôi giúp nhé?' },
+            ruby: [
+              { base: '手', reading: 'て' },
+              { base: '伝', reading: 'つだ' }
+            ],
+            dialogueGroup: 'qa-31-1-2'
+          },
+          {
+            jp: 'うん、ありがとう。',
+            romaji: 'Un, arigatō.',
+            meaning: { en: 'Yeah, thanks.', vi: 'Ừ, cảm ơn nhé.' },
+            dialogueGroup: 'qa-31-1-2'
+          }
+        ]
+      }
     },
     {
       pattern: 'V-volitional と 思っています',
@@ -799,28 +781,6 @@ export const n4Lesson31: Lesson = {
     },
     {
       pattern: 'まだ V-て いません',
-      answers: {
-        examples: [
-          {
-            jp: 'レポートは もう 書きましたか。',
-            romaji: 'Repōto wa mō kakimashita ka.',
-            meaning: { en: 'Have you written the report yet?', vi: 'Bạn đã viết báo cáo chưa?' },
-            ruby: [{ base: '書', reading: 'か' }]
-          },
-          {
-            jp: 'はい、もう 書きました。',
-            romaji: 'Hai, mō kakimashita.',
-            meaning: { en: 'Yes, I already wrote it.', vi: 'Rồi, tôi viết xong rồi.' },
-            ruby: [{ base: '書', reading: 'か' }]
-          },
-          {
-            jp: 'いいえ、まだ 書いて いません。',
-            romaji: 'Iie, mada kaite imasen.',
-            meaning: { en: "No, I haven't written it yet.", vi: 'Chưa, tôi vẫn chưa viết.' },
-            ruby: [{ base: '書', reading: 'か' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '宿題は まだ して いません。',
@@ -839,22 +799,25 @@ export const n4Lesson31: Lesson = {
         vi: 'まだ V-て いません: V chưa xảy ra, nhưng dự định sẽ làm. Đây là câu trả lời "chưa" cho câu hỏi もう V-ましたか. Không dùng 書きませんでした ở đây: câu đó nghĩa là "đã không viết" vào một lúc trong quá khứ, không có ý "chưa". Trả lời ngắn: いいえ、まだです.'
       },
       explanationRuby: [{ base: '書', reading: 'か' }],
-      examples: [
-        {
-          jp: 'レポートは もう 書きましたか。',
-          romaji: 'Repōto wa mō kakimashita ka.',
-          meaning: { en: 'Have you finished the report?', vi: 'Anh viết xong báo cáo chưa?' },
-          ruby: [{ base: '書', reading: 'か' }],
-          dialogueGroup: 'qa-5-31'
-        },
-        {
-          jp: 'いいえ、まだ 書いて いません。',
-          romaji: 'Iie, mada kaite imasen.',
-          meaning: { en: 'No, I have not written it yet.', vi: 'Chưa, tôi chưa viết xong.' },
-          ruby: [{ base: '書', reading: 'か' }],
-          dialogueGroup: 'qa-5-31'
-        }
-      ]
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'レポートは もう 書きましたか。',
+            romaji: 'Repōto wa mō kakimashita ka.',
+            meaning: { en: 'Have you finished the report?', vi: 'Anh viết xong báo cáo chưa?' },
+            ruby: [{ base: '書', reading: 'か' }],
+            dialogueGroup: 'qa-31-5-1'
+          },
+          {
+            jp: 'いいえ、まだ 書いて いません。',
+            romaji: 'Iie, mada kaite imasen.',
+            meaning: { en: 'No, I have not written it yet.', vi: 'Chưa, tôi chưa viết xong.' },
+            ruby: [{ base: '書', reading: 'か' }],
+            dialogueGroup: 'qa-31-5-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'V-stem as noun',

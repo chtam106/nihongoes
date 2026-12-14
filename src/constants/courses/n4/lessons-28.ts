@@ -772,7 +772,8 @@ export const n4Lesson28: Lesson = {
               { base: '聞', reading: 'き' },
               { base: '勉', reading: 'べん' },
               { base: '強', reading: 'きょう' }
-            ]
+            ],
+            dialogueGroup: 'qa-28-1-1'
           },
           {
             jp: '……いいえ。勉強する ときは、音楽を 聞きません。',
@@ -787,22 +788,8 @@ export const n4Lesson28: Lesson = {
               { base: '音', reading: 'おん' },
               { base: '楽', reading: 'がく' },
               { base: '聞', reading: 'き' }
-            ]
-          },
-          {
-            jp: 'ええ、よく 音楽を 聞きながら 勉強します。',
-            romaji: 'Ee, yoku ongaku o kikinagara benkyō shimasu.',
-            meaning: {
-              en: 'Yes, I often study while listening to music.',
-              vi: 'Có, tôi hay vừa nghe nhạc vừa học.'
-            },
-            ruby: [
-              { base: '音', reading: 'おん' },
-              { base: '楽', reading: 'がく' },
-              { base: '聞', reading: 'き' },
-              { base: '勉', reading: 'べん' },
-              { base: '強', reading: 'きょう' }
-            ]
+            ],
+            dialogueGroup: 'qa-28-1-1'
           }
         ]
       }
@@ -929,12 +916,14 @@ export const n4Lesson28: Lesson = {
               { base: '休', reading: 'やす' },
               { base: '日', reading: 'ひ' },
               { base: '何', reading: 'なに' }
-            ]
+            ],
+            dialogueGroup: 'qa-28-2-1'
           },
           {
             jp: '……たいてい ゲームを しています。',
             romaji: '……Taitei gēmu o shite imasu.',
-            meaning: { en: '...Usually I play games.', vi: '...Thông thường thì tôi chơi game.' }
+            meaning: { en: '...Usually I play games.', vi: '...Thông thường thì tôi chơi game.' },
+            dialogueGroup: 'qa-28-2-1'
           }
         ]
       }
@@ -1057,7 +1046,8 @@ export const n4Lesson28: Lesson = {
             ruby: [
               { base: '店', reading: 'みせ' },
               { base: '来', reading: 'く' }
-            ]
+            ],
+            dialogueGroup: 'qa-28-3-1'
           },
           {
             jp: '……ここは 値段も 安いし、魚も 新しいし……。',
@@ -1072,7 +1062,8 @@ export const n4Lesson28: Lesson = {
               { base: '安', reading: 'やす' },
               { base: '魚', reading: 'さかな' },
               { base: '新', reading: 'あたら' }
-            ]
+            ],
+            dialogueGroup: 'qa-28-3-1'
           },
           {
             jp: 'どうして 日本の アニメが 好きなのですか。',
@@ -1085,7 +1076,8 @@ export const n4Lesson28: Lesson = {
               { base: '日', reading: 'に' },
               { base: '本', reading: 'ほん' },
               { base: '好', reading: 'す' }
-            ]
+            ],
+            dialogueGroup: 'qa-28-3-2'
           },
           {
             jp: '……話も おもしろいし、音楽も すてきですから。',
@@ -1098,7 +1090,8 @@ export const n4Lesson28: Lesson = {
               { base: '話', reading: 'はな' },
               { base: '音', reading: 'おん' },
               { base: '楽', reading: 'がく' }
-            ]
+            ],
+            dialogueGroup: 'qa-28-3-2'
           }
         ]
       }
