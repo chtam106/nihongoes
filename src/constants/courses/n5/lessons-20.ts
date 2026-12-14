@@ -112,7 +112,7 @@ export const n5Lesson20: Lesson = {
       partOfSpeech: 'noun',
       kanji: '言葉',
       romaji: 'kotoba',
-      meaning: { en: 'word, language', vi: 'từ, tiếng' },
+      meaning: { en: 'word, language', vi: 'từ ngữ, ngôn ngữ' },
       ruby: [
         { base: '言', reading: 'こと' },
         { base: '葉', reading: 'ば' }

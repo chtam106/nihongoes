@@ -1906,7 +1906,7 @@ export const n5Lesson1: Lesson = {
             { base: '主', reading: 'しゅ' },
             { base: '婦', reading: 'ふ' }
           ],
-          meaning: { en: 'homemaker', vi: 'nội trợ' }
+          meaning: { en: 'homemaker', vi: 'người nội trợ' }
         },
         {
           kana: 'けいさつかん',

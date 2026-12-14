@@ -62,7 +62,7 @@ export const n5Lesson10: Lesson = {
       partOfSpeech: 'noun',
       kanji: '男の 子',
       romaji: 'otoko no ko',
-      meaning: { en: 'boy', vi: 'cậu con trai' },
+      meaning: { en: 'boy', vi: 'bé trai, cậu bé' },
       ruby: [
         { base: '男', reading: 'おとこ' },
         { base: '子', reading: 'こ' }
@@ -73,7 +73,7 @@ export const n5Lesson10: Lesson = {
       partOfSpeech: 'noun',
       kanji: '女の 子',
       romaji: 'onna no ko',
-      meaning: { en: 'girl', vi: 'cô con gái' },
+      meaning: { en: 'girl', vi: 'bé gái, cô bé' },
       ruby: [
         { base: '女', reading: 'おんな' },
         { base: '子', reading: 'こ' }
@@ -179,7 +179,7 @@ export const n5Lesson10: Lesson = {
       partOfSpeech: 'noun',
       kanji: '棚',
       romaji: 'tana',
-      meaning: { en: 'shelf', vi: 'giá sách, kệ sách' },
+      meaning: { en: 'shelf', vi: 'kệ, giá (để đồ)' },
       ruby: [{ base: '棚', reading: 'たな' }]
     },
     {

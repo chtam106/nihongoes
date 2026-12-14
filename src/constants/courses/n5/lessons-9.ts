@@ -1653,7 +1653,7 @@ export const n5Lesson9: Lesson = {
           kana: 'SF',
           partOfSpeech: 'noun',
           romaji: 'SF',
-          meaning: { en: 'science fiction', vi: 'khoa học viễn tưởng' }
+          meaning: { en: 'science fiction (film)', vi: 'phim khoa học viễn tưởng' }
         },
         {
           kana: 'ホラー',
@@ -1665,7 +1665,7 @@ export const n5Lesson9: Lesson = {
           kana: 'アニメ',
           partOfSpeech: 'noun',
           romaji: 'anime',
-          meaning: { en: 'animation', vi: 'hoạt hình' }
+          meaning: { en: 'animation (film)', vi: 'phim hoạt hình' }
         },
         {
           kana: 'ドキュメンタリー',
@@ -1706,7 +1706,7 @@ export const n5Lesson9: Lesson = {
           partOfSpeech: 'noun',
           kanji: '戦争',
           romaji: 'sensō',
-          meaning: { en: 'war', vi: 'chiến tranh' },
+          meaning: { en: 'war film', vi: 'phim chiến tranh' },
           ruby: [
             { base: '戦', reading: 'せん' },
             { base: '争', reading: 'そう' }
@@ -1723,7 +1723,7 @@ export const n5Lesson9: Lesson = {
           partOfSpeech: 'noun',
           kanji: '喜劇',
           romaji: 'kigeki',
-          meaning: { en: 'comedy', vi: 'hài kịch' },
+          meaning: { en: 'comedy (film)', vi: 'phim hài, hài kịch' },
           ruby: [
             { base: '喜', reading: 'き' },
             { base: '劇', reading: 'げき' }

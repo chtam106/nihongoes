@@ -471,14 +471,14 @@ export const n5Lesson4: Lesson = {
       partOfSpeech: 'particle',
       romaji: '~kara',
       speech: 'から',
-      meaning: { en: 'from ~', vi: '~ từ' }
+      meaning: { en: 'from ~', vi: 'từ ~' }
     },
     {
       kana: '〜まで',
       partOfSpeech: 'particle',
       romaji: '~made',
       speech: 'まで',
-      meaning: { en: 'until ~, to ~', vi: '~ đến' }
+      meaning: { en: 'until ~, to ~', vi: 'đến ~' }
     },
     {
       kana: '〜と〜',

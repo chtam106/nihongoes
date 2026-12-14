@@ -110,7 +110,7 @@ export const n4Lesson42: Lesson = {
       partOfSpeech: 'noun',
       kanji: '自然',
       romaji: 'shizen',
-      meaning: { en: 'nature', vi: 'tự nhiên' },
+      meaning: { en: 'nature', vi: 'thiên nhiên, tự nhiên' },
       ruby: [
         { base: '自', reading: 'し' },
         { base: '然', reading: 'ぜん' }
