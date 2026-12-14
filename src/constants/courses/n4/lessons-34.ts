@@ -764,7 +764,7 @@ export const n4Lesson34: Lesson = {
       title: { en: 'After something (〜あとで)', vi: 'Sau khi (〜あとで)' },
       explanation: {
         en: 'A あとで、B: A happens first, then B. It is the opposite of まえに. The verb in A is always in the た form (食べた あとで), and a noun takes の (仕事の あとで), whatever the tense at the end. 〜てから says A must be done before B can start; あとで only gives the order, and B may come much later.',
-        vi: 'A あとで、B: A xảy ra trước, B sau. Ngược với まえに. Động từ ở vế A luôn ở thể た (食べた あとで), danh từ thì thêm の (仕事の あとで), bất kể thì ở cuối câu. 〜てから nói phải xong A rồi mới bắt đầu B; còn あとで chỉ nói thứ tự trước sau, và B có thể xảy ra lâu sau A.'
+        vi: 'A あとで、B: A xảy ra trước, B sau. Ngược với まえに. Động từ ở vế A luôn ở thể た (食べた あとで), danh từ thì thêm の (仕事の あとで), bất kể thì ở cuối câu. 〜てから nói phải xong A rồi mới bắt đầu B. Còn あとで chỉ nói thứ tự trước sau, và B có thể xảy ra lâu sau A.'
       },
       explanationRuby: [
         { base: '食', reading: 'た' },

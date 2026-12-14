@@ -764,7 +764,7 @@ export const n5Lesson11: Lesson = {
       title: { en: 'Japanese counters', vi: 'Cách đếm tiếng Nhật' },
       explanation: {
         en: 'Use native counters ひとつ through とお for 1-10 general items. For people use ひとり/ふたり/〜にん; for machines 〜だい; flat things 〜まい; times 〜かい. Put number + counter after the noun phrase.',
-        vi: 'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Người: ひとり/ふたり/〜にん; máy móc, xe: 〜だい; vật mỏng: 〜まい; số lần: 〜かい. Số + đơn vị đếm đứng sau danh từ và trợ từ.'
+        vi: 'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Người đếm bằng ひとり/ふたり/〜にん, máy móc và xe bằng 〜だい, vật mỏng bằng 〜まい, số lần bằng 〜かい. Số + đơn vị đếm đứng sau danh từ và trợ từ.'
       },
       examples: [
         {
@@ -1097,7 +1097,7 @@ export const n5Lesson11: Lesson = {
       title: { en: 'Only (だけ)', vi: 'Chỉ (だけ)' },
       explanation: {
         en: 'N / quantity + だけ: only N, nothing more. だけ goes right after the noun or the amount it limits: 1つだけ (only one), 日曜日だけ (only on Sunday). だけ simply states the fact; to say "only" with a sense of "not enough", Japanese uses しか + negative (Bài 27).',
-        vi: 'N / số lượng + だけ: chỉ N, không hơn. だけ đứng ngay sau danh từ hoặc số lượng mà nó giới hạn: 1つだけ (chỉ một cái), 日曜日だけ (chỉ chủ nhật). だけ chỉ nêu sự thật; muốn nói "chỉ có" với ý chê ít thì tiếng Nhật dùng しか + phủ định (bài 27).'
+        vi: 'N / số lượng + だけ: chỉ N, không hơn. だけ đứng ngay sau danh từ hoặc số lượng mà nó giới hạn: 1つだけ (chỉ một cái), 日曜日だけ (chỉ chủ nhật). だけ chỉ nêu sự thật. Muốn nói "chỉ có" với ý chê ít thì tiếng Nhật dùng しか + phủ định (bài 27).'
       },
       explanationRuby: [
         { base: '日', reading: 'にち' },

@@ -160,7 +160,7 @@ export const n5Lesson25: Lesson = {
       romaji: 'koto',
       meaning: {
         en: 'thing, matter (abstract; nominalizer in grammar)',
-        vi: 'việc, chuyện (trừu tượng; hóa danh từ trong ngữ pháp)'
+        vi: 'việc, chuyện (trừu tượng, cũng dùng để biến động từ thành danh từ)'
       },
       ruby: [{ base: '事', reading: 'こと' }]
     }
@@ -365,7 +365,7 @@ export const n5Lesson25: Lesson = {
       title: { en: 'If / when (V-たら)', vi: 'Nếu / khi (V-たら)' },
       explanation: {
         en: 'A たら、B: if (or once) A happens, then B. A always comes first, B after: 駅に 着いたら 電話を ください means arrive at the station first, then call. When A may not happen, たら means "if"; when A is sure to happen, it means "after A".\n- Verbs: the た form + ら (着いた → 着いたら).\n- い-adjectives: drop い, add かったら (高い → 高かったら).\n- な-adjectives and nouns: add だったら (暇 → 暇だったら, 雨 → 雨だったら).',
-        vi: 'A たら、B: nếu (hoặc khi) A xảy ra thì B. A luôn xảy ra trước, B sau: 駅に 着いたら 電話を ください nghĩa là đến ga trước, rồi mới gọi điện. Khi A có thể không xảy ra thì たら nghĩa là "nếu"; khi A chắc chắn xảy ra thì nghĩa là "sau khi A".\n- Động từ: thể た + ら (着いた → 着いたら).\n- Tính từ い: bỏ い, thêm かったら (高い → 高かったら).\n- Tính từ な và danh từ: thêm だったら (暇 → 暇だったら, 雨 → 雨だったら).'
+        vi: 'A たら、B: nếu (hoặc khi) A xảy ra thì B. A luôn xảy ra trước, B sau: 駅に 着いたら 電話を ください nghĩa là đến ga trước, rồi mới gọi điện. Khi A có thể không xảy ra thì たら nghĩa là "nếu", khi A chắc chắn xảy ra thì nghĩa là "sau khi A".\n- Động từ: thể た + ら (着いた → 着いたら).\n- Tính từ い: bỏ い, thêm かったら (高い → 高かったら).\n- Tính từ な và danh từ: thêm だったら (暇 → 暇だったら, 雨 → 雨だったら).'
       },
       explanationRuby: [
         { base: '駅', reading: 'えき' },

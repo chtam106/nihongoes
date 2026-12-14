@@ -132,7 +132,7 @@ export const n4Lesson28: Lesson = {
       romaji: 'keiken',
       meaning: {
         en: 'experience (~があります: have ~; ~をします: gain ~)',
-        vi: 'kinh nghiệm (~があります: có ~; ~をします: có ~)'
+        vi: 'kinh nghiệm (~が あります hoặc ~を します: có kinh nghiệm ~)'
       },
       ruby: [
         { base: '経', reading: 'けい' },
@@ -709,7 +709,7 @@ export const n4Lesson28: Lesson = {
       title: { en: 'Doing two things at once (V-ながら)', vi: 'Vừa ... vừa ... (V-ながら)' },
       explanation: {
         en: 'Attach ながら to the ます-stem of V1 to show the same person does V2 while doing V1. V2 is the main action. It can also describe two ongoing states over a longer period.',
-        vi: 'Gắn ながら vào gốc ます của V1 để cùng một người vừa làm V1 vừa làm V2; V2 là hành động chính. Cũng dùng cho hai việc làm song song trong một thời gian dài.'
+        vi: 'Gắn ながら vào gốc ます của V1 để cùng một người vừa làm V1 vừa làm V2. V2 là hành động chính. Cũng dùng cho hai việc làm song song trong một thời gian dài.'
       },
       examples: [
         {
@@ -1415,7 +1415,7 @@ export const n4Lesson28: Lesson = {
           jp: 'マンション',
           meaning: {
             en: 'concrete apartment building (アパート = wooden low-rise; 一戸建て = detached house)',
-            vi: 'chung cư bê tông (アパート = nhà gỗ 1-2 tầng; 一戸建て = nhà riêng)'
+            vi: 'chung cư bê tông (アパート là nhà gỗ 1-2 tầng, 一戸建て là nhà riêng)'
           }
         },
         {

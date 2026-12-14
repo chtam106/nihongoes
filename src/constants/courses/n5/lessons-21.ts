@@ -630,7 +630,7 @@ export const n5Lesson21: Lesson = {
       title: { en: 'Reporting speech (〜と言います)', vi: 'Trích dẫn lời nói (〜と言います)' },
       explanation: {
         en: 'Quote directly with 「...」と言います, or use plain form + と言います for indirect speech.',
-        vi: 'Trích dẫn trực tiếp: 「...」と言います; gián tiếp: thể thường + と言います.'
+        vi: 'Trích dẫn trực tiếp: 「...」と言います. Gián tiếp: thể thường + と言います.'
       },
       explanationRuby: [
         { base: '言', reading: 'い' },
@@ -763,7 +763,7 @@ export const n5Lesson21: Lesson = {
       },
       explanation: {
         en: 'N1 で N2 が あります: event N2 takes place at N1. Use で for where an event (a party, a meeting, a festival, an accident) takes place, and に for where a person, animal or thing is. For example: うちで パーティーが あります (we are having a party at home), うちに 犬が います (we have a dog at home).',
-        vi: 'N1 で N2 が あります: sự kiện N2 diễn ra ở N1. Nói sự kiện (bữa tiệc, cuộc họp, lễ hội, tai nạn) diễn ra ở đâu thì dùng で; nói người, con vật hay đồ vật ở đâu thì dùng に. Ví dụ: うちで パーティーが あります (nhà tôi tổ chức tiệc), うちに 犬が います (nhà tôi có nuôi chó).'
+        vi: 'N1 で N2 が あります: sự kiện N2 diễn ra ở N1. Nói sự kiện (bữa tiệc, cuộc họp, lễ hội, tai nạn) diễn ra ở đâu thì dùng で, còn nói người, con vật hay đồ vật ở đâu thì dùng に. Ví dụ: うちで パーティーが あります (nhà tôi tổ chức tiệc), うちに 犬が います (nhà tôi có nuôi chó).'
       },
       explanationRuby: [{ base: '犬', reading: 'いぬ' }],
       examples: [

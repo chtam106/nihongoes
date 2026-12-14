@@ -19,7 +19,7 @@ export const n5Lesson24: Lesson = {
       romaji: 'kuremasu',
       meaning: {
         en: 'to give (to me/us; someone of equal or lower status gives)',
-        vi: 'cho (tôi/chúng tôi; người ngang hoặc dưới cho)'
+        vi: 'cho tôi, cho chúng tôi (người ngang hàng hoặc người dưới cho)'
       }
     },
     {

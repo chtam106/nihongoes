@@ -540,7 +540,7 @@ export const n5Lesson1: Lesson = {
       },
       explanation: {
         en: 'は (read "wa") marks the topic; です ends a polite statement and works like "is/am/are".',
-        vi: 'は (đọc là "wa") đánh dấu chủ đề; です kết thúc câu lịch sự, tương đương "là".'
+        vi: 'は (đọc là "wa") đánh dấu chủ đề. です kết thúc câu lịch sự, tương đương "là".'
       },
       examples: [
         {
@@ -684,7 +684,7 @@ export const n5Lesson1: Lesson = {
         highlights: ['です', 'じゃありません', 'そうです', 'ちがいます'],
         explanation: {
           en: 'Answer はい、そうです ("yes, that\'s right") or いいえ、ちがいます ("no, that\'s wrong"); you can also answer with the full sentence - affirmative (はい、～です) or negative (いいえ、～じゃありません).',
-          vi: 'Trả lời はい、そうです ("vâng, đúng vậy") hoặc いいえ、ちがいます ("không, không phải"); cũng có thể trả lời bằng cả câu - khẳng định (はい、～です) hoặc phủ định (いいえ、～じゃありません).'
+          vi: 'Trả lời はい、そうです ("vâng, đúng vậy") hoặc いいえ、ちがいます ("không, không phải"). Cũng có thể trả lời bằng cả câu - khẳng định (はい、～です) hoặc phủ định (いいえ、～じゃありません).'
         },
         examples: [
           {
@@ -801,7 +801,7 @@ export const n5Lesson1: Lesson = {
       title: { en: 'の (affiliation / belonging)', vi: 'の (nơi trực thuộc / thuộc về)' },
       explanation: {
         en: 'の links two nouns; here the first noun (company, school, country) tells which group the second belongs to.',
-        vi: 'の nối hai danh từ; ở đây danh từ đầu (công ty, trường, quốc gia) cho biết danh từ sau thuộc nhóm nào.'
+        vi: 'の nối hai danh từ. Ở đây danh từ đầu (công ty, trường, quốc gia) cho biết danh từ sau thuộc nhóm nào.'
       },
       examples: [
         {
@@ -1005,7 +1005,7 @@ export const n5Lesson1: Lesson = {
         excludeHighlights: ['はたち'],
         explanation: {
           en: 'Answer with a number + 歳; 20 years old is the special reading はたち.',
-          vi: 'Trả lời bằng số + 歳; 20 tuổi đọc đặc biệt là はたち.'
+          vi: 'Trả lời bằng số + 歳. 20 tuổi đọc đặc biệt là はたち.'
         },
         explanationRuby: [{ base: '歳', reading: 'さい' }],
         examples: [

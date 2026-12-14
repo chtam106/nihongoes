@@ -865,7 +865,7 @@ export const n4Lesson29: Lesson = {
       title: { en: 'Referring back (それ/その/そう)', vi: 'Tham chiếu lại (それ/その/そう)' },
       explanation: {
         en: 'In conversation, それ refers to what the other person just said; その + noun refers to something just mentioned; そう confirms you will act as suggested.',
-        vi: 'Trong hội thoại, それ chỉ điều vừa nói; その + danh từ chỉ điều vừa nhắc; そう xác nhận sẽ làm theo gợi ý.'
+        vi: 'Trong hội thoại, それ chỉ điều vừa nói, その + danh từ chỉ thứ vừa nhắc tới, còn そう dùng để nhận lời làm theo gợi ý.'
       },
       examples: [
         {

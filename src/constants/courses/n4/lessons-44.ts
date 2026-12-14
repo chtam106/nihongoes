@@ -580,7 +580,7 @@ export const n4Lesson44: Lesson = {
       title: { en: 'Easy to ~ (〜やすい)', vi: 'Dễ ~ (〜やすい)' },
       explanation: {
         en: 'Verb masu-stem + やすい means easy to do (volitional verbs) or prone to happen (non-volitional verbs). It conjugates like an i-adjective.',
-        vi: 'Gốc ます + やすい: với động từ ý chí nghĩa "dễ làm"; với động từ không ý chí nghĩa "dễ xảy ra". Chia như tính từ い.'
+        vi: 'Gốc ます + やすい: với động từ ý chí nghĩa "dễ làm", với động từ không ý chí nghĩa "dễ xảy ra". Chia như tính từ い.'
       },
       explanationRuby: [],
       examples: [

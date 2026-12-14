@@ -1033,7 +1033,7 @@ export const n5Lesson16: Lesson = {
       title: { en: 'Part of a whole (N1 は N2 が Adj)', vi: 'Bộ phận của thể (N1 は N2 が Adj)' },
       explanation: {
         en: 'N1 は N2 が Adj: N1 has an Adj N2. は marks the whole person or thing you are talking about, が marks the part or feature, and the adjective describes that part. For example: 田中さんは 髪が 長いです (Tanaka has long hair; literally "as for Tanaka, the hair is long"). It is common with body parts and qualities. For example: 目が 大きい (big eyes), 頭が いい (smart).',
-        vi: 'N1 は N2 が (tính từ): N1 có N2 (tính từ). は đánh dấu người hoặc vật đang được nói tới, が đánh dấu bộ phận hay đặc điểm, và tính từ nói về bộ phận đó. Ví dụ: 田中さんは 髪が 長いです (anh Tanaka có tóc dài; nghĩa đen là "anh Tanaka thì tóc dài"). Hay dùng với bộ phận cơ thể và tính chất. Ví dụ: 目が 大きい (mắt to), 頭が いい (thông minh).'
+        vi: 'N1 は N2 が (tính từ): N1 có N2 (tính từ). は đánh dấu người hoặc vật đang được nói tới, が đánh dấu bộ phận hay đặc điểm, và tính từ nói về bộ phận đó. Ví dụ: 田中さんは 髪が 長いです (anh Tanaka có tóc dài, nghĩa đen là "anh Tanaka thì tóc dài"). Hay dùng với bộ phận cơ thể và tính chất. Ví dụ: 目が 大きい (mắt to), 頭が いい (thông minh).'
       },
       explanationRuby: [
         { base: '田', reading: 'た' },

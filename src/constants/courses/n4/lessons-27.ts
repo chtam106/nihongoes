@@ -848,7 +848,7 @@ export const n4Lesson27: Lesson = {
       title: { en: 'Only ~ (しか + negative)', vi: 'Chỉ ~ (しか + phủ định)' },
       explanation: {
         en: 'しか after a noun or quantity requires a negative predicate and means "only that, nothing else". With が/を objects the particle is dropped; with other particles しか follows them.',
-        vi: 'しか sau danh từ/số lượng đi với vị ngữ phủ định, nghĩa "chỉ có thế". Với が/を thì bỏ trợ từ; trợ từ khác thì しか đứng sau.'
+        vi: 'しか sau danh từ/số lượng đi với vị ngữ phủ định, nghĩa "chỉ có thế". Với が/を thì bỏ trợ từ, với trợ từ khác thì しか đứng sau.'
       },
       examples: [
         {

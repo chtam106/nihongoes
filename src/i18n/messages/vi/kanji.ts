@@ -17,7 +17,7 @@ export const kanji = {
   tipsContext:
     'Học kanji qua từ vựng - các từ thật trong ngữ cảnh - thay vì học thuộc từng chữ rời rạc.',
   tipsRadicals:
-    'Phân tách mỗi kanji thành các bộ thủ (thành phần cấu tạo); nhớ 休 là "người 亻 + cây 木" dễ hơn nhiều so với nhớ từng nét.',
+    'Phân tách mỗi kanji thành các bộ thủ (thành phần cấu tạo). Nhớ 休 là "người 亻 + cây 木" dễ hơn nhiều so với nhớ từng nét.',
   tipsReview:
     'Luyện cả hai chiều - nhận diện nghĩa và nhớ lại chữ - và ôn lại thường xuyên để nhớ cách đọc.',
   lessonsHeading: 'Danh sách bài học',

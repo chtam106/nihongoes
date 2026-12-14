@@ -857,7 +857,7 @@ export const n5Lesson6: Lesson = {
       title: { en: 'When to read なん and なに', vi: 'Khi nào đọc なん, khi nào なに' },
       explanation: {
         en: 'なん and なに are the same word. Read it なん before a word starting with a た / だ / な sound, and before a counter. Read it なに elsewhere. なんで asks the means of transport; use なにで when you need to rule out the "why" reading.',
-        vi: 'なん và なに là cùng một từ. Đọc なん khi đứng trước từ bắt đầu bằng âm hàng た / だ / な và khi đứng trước lượng từ. Các trường hợp khác đọc なに. なんで hỏi phương tiện; khi cần loại bỏ nghĩa "tại sao" thì dùng なにで.'
+        vi: 'なん và なに là cùng một từ. Đọc なん khi đứng trước từ bắt đầu bằng âm hàng た / だ / な và khi đứng trước lượng từ. Các trường hợp khác đọc なに. なんで hỏi phương tiện. Khi cần loại bỏ nghĩa "tại sao" thì dùng なにで.'
       },
       examples: [
         {
@@ -2026,7 +2026,7 @@ export const n5Lesson6: Lesson = {
       title: { en: 'Rice', vi: 'Gạo' },
       intro: {
         en: 'こめ is uncooked rice; ごはん is rice once it is cooked and served.',
-        vi: 'こめ là gạo chưa nấu; ごはん là cơm đã nấu chín.'
+        vi: 'こめ là gạo chưa nấu, còn ごはん là cơm đã nấu chín.'
       },
       items: [
         {

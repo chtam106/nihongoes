@@ -664,7 +664,7 @@ export const n5Lesson10: Lesson = {
       title: { en: 'Something at a place (に)', vi: 'Cái gì ở đâu (に)' },
       explanation: {
         en: 'Add に to mark where something exists. Ask about things with 何が ありますか; ask about people with だれが いますか. Question words take が, not は.',
-        vi: 'Thêm に để chỉ nơi có sự vật. Hỏi đồ vật: 何が ありますか; hỏi người: だれが いますか. Từ nghi vấn đi với が, không dùng は.'
+        vi: 'Thêm に để chỉ nơi có sự vật. Hỏi đồ vật: 何が ありますか, hỏi người: だれが いますか. Từ nghi vấn đi với が, không dùng は.'
       },
       explanationRuby: [
         { base: '何', reading: 'なに' },

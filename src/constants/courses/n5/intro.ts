@@ -50,7 +50,7 @@ const n5IntroArticles: ReferenceArticle[] = [
         paragraphs: [
           {
             en: 'Japanese uses three scripts: hiragana and katakana (syllabaries) and kanji (characters with meaning). Everyday sentences mix all three. Katakana is used for loanwords and foreign names; hiragana also marks grammar (particles, verb endings). Romaji appears mainly for foreign names on signs and forms.',
-            vi: 'Tiếng Nhật dùng ba bảng chữ: hiragana và katakana (âm tiết) cùng kanji (chữ Hán mang nghĩa). Câu thường ngày trộn cả ba. Katakana dùng cho từ mượn và tên nước ngoài; hiragana còn ghi phần ngữ pháp (trợ từ, đuôi động từ). Romaji chủ yếu gặp trên biển báo và tên người nước ngoài.'
+            vi: 'Tiếng Nhật dùng ba bảng chữ: hiragana và katakana (âm tiết) cùng kanji (chữ Hán mang nghĩa). Câu thường ngày trộn cả ba. Katakana dùng cho từ mượn và tên nước ngoài, còn hiragana ghi phần ngữ pháp (trợ từ, đuôi động từ). Romaji chủ yếu gặp trên biển báo và tên người nước ngoài.'
           },
           {
             en: 'Vowel length and pitch accent can change meaning. Use the Alphabet section of this site for kana charts and listening practice.',

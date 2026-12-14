@@ -7,7 +7,7 @@ export const alphabet = {
     'Hiragana (ひらがな) - bảng âm tiết nét tròn gồm 46 âm cơ bản, dùng cho từ thuần Nhật, trợ từ ngữ pháp và đuôi từ.',
   systemKatakana:
     'Katakana (カタカナ) - cùng các âm đó nhưng nét vuông, dùng cho từ ngoại lai, tên nước ngoài và để nhấn mạnh.',
-  systemKanji: 'Kanji (漢字) - chữ biểu nghĩa mượn từ tiếng Hán; bạn sẽ học dần qua các khóa JLPT.',
+  systemKanji: 'Kanji (漢字) - chữ biểu nghĩa mượn từ tiếng Hán. Bạn sẽ học dần qua các khóa JLPT.',
   hiraganaDescription: 'ひらがな - bảng âm tiếng Nhật cơ bản',
   katakanaDescription: 'カタカナ - dùng cho từ ngoại lai và nhấn mạnh',
   combinedDescription: 'So sánh hiragana và katakana của cùng một âm.',

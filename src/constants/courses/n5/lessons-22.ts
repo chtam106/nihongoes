@@ -117,7 +117,7 @@ export const n5Lesson22: Lesson = {
       romaji: 'kochira',
       meaning: {
         en: 'this way; this person (polite, for introductions)',
-        vi: 'phía này; người này (lịch sự, giới thiệu)'
+        vi: 'phía này, người này (lịch sự, giới thiệu)'
       }
     },
     {
