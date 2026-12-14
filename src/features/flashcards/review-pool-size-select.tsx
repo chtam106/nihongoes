@@ -86,8 +86,9 @@ export function ReviewPoolSizeSelect({ kind, onChange }: ReviewPoolSizeSelectPro
       key={steps}
       // Lower in red, higher in matcha, so the two sides read apart.
       color={steps < 0 ? 'error' : 'secondary'}
-      // Off when the whole step does not fit (100 cannot go -100); the end buttons reach the ends.
-      disabled={index + steps < 0 || index + steps > last}
+      // Down: off when the whole step does not fit (100 cannot go -100). Up: on until the
+      // last stop, a step past it landing there (200 of 240 + 100 = 240).
+      disabled={steps < 0 ? index + steps < 0 : index === last}
       onClick={() => moveTo(index + steps)}
       sx={[{ minWidth: 0, px: 1, fontVariantNumeric: 'tabular-nums' }, TOUCH_TARGET_SX]}
     >
