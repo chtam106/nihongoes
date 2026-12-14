@@ -177,7 +177,7 @@ const GRAMMAR_SUBLABEL_SX = {
 
 /** A grammar point: numbered pattern, title, explanation, and speakable examples. */
 export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardProps) {
-  const { locale, t } = useTranslation();
+  const { locale } = useTranslation();
   const patternText = localizeGrammarPattern(point.pattern, locale);
   const showTitle = !isGrammarTitleRedundant(patternText, point.title[locale]);
 
@@ -260,11 +260,12 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
           // `\n` in an explanation starts a new line (one line per word class).
           sx={{
             whiteSpace: 'pre-line',
-            mb: point.examples.length > 0 || point.link || point.formTables ? 1.5 : 0
+            mb:
+              point.examples.length > 0 || point.link || point.formTables || point.answers ? 1.5 : 0
           }}
         />
         {point.formTables && (
-          <Box sx={{ mb: point.examples.length > 0 || point.link ? 2.5 : 0 }}>
+          <Box sx={{ mb: point.examples.length > 0 || point.link || point.answers ? 2.5 : 0 }}>
             <GrammarFormTables tables={point.formTables} />
           </Box>
         )}
@@ -279,15 +280,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
         <ExampleList examples={point.examples} />
 
         {point.answers && (
-          <Box sx={{ mt: 2 }}>
-            <Typography
-              component="h4"
-              variant="body2"
-              color="text.secondary"
-              sx={[GRAMMAR_SUBLABEL_SX, { mb: 0.75 }]}
-            >
-              {t('course.answers')}
-            </Typography>
+          <Box sx={{ mt: point.examples.length > 0 ? 2 : 0 }}>
             {point.answers.explanation && (
               <GrammarHighlightedText
                 text={point.answers.explanation[locale]}

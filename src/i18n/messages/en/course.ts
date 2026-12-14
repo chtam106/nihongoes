@@ -64,7 +64,6 @@ export const course = {
   grammarMiniDialogue: 'Mini dialogue',
   grammarDialogueSpeakerA: 'A',
   grammarDialogueSpeakerB: 'B',
-  answers: 'Answers',
   formTablePolite: 'Polite',
   formTablePlain: 'Plain',
   previousLesson: 'Previous',

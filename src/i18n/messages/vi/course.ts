@@ -63,7 +63,6 @@ export const course = {
   grammarMiniDialogue: 'Hội thoại mini',
   grammarDialogueSpeakerA: 'A',
   grammarDialogueSpeakerB: 'B',
-  answers: 'Cách trả lời',
   formTablePolite: 'Lịch sự',
   formTablePlain: 'Thân mật',
   previousLesson: 'Bài trước',

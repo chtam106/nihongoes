@@ -867,42 +867,49 @@ export const n4Lesson38: Lesson = {
       highlights: ['知', 'て', 'い', 'ます', 'か'],
       title: { en: 'Do you know...? (知っていますか)', vi: 'Anh/chị có biết...? (知っていますか)' },
       explanation: {
-        en: 'Plain form + の を 知っていますか asks whether the listener knows a fact. Answer with はい、知っています or いいえ、知りませんでした.',
-        vi: 'Thể thường + の を 知っていますか hỏi người nghe có biết một sự việc không. Trả lời: はい、知っています hoặc いいえ、知りませんでした.'
+        en: 'Plain form + の を 知っていますか asks whether the listener knows a fact.',
+        vi: 'Thể thường + の を 知っていますか hỏi người nghe có biết một sự việc không.'
       },
-      explanationRuby: [
-        { base: '知', reading: 'し' },
-        { base: '知', reading: 'し' },
-        { base: '知', reading: 'し' }
-      ],
-      examples: [
-        {
-          jp: '宮崎さんが 赤ちゃんを 生んだ ことを 知っていますか。',
-          romaji: 'Miyazaki-san ga akachan o unda koto o shitte imasu ka.',
-          meaning: {
-            en: 'Do you know that Ms. Miyazaki had a baby?',
-            vi: 'Anh/chị có biết chị Miyazaki đã sinh em bé không?'
-          },
-          ruby: [
-            { base: '宮', reading: 'みや' },
-            { base: '崎', reading: 'ざき' },
-            { base: '赤', reading: 'あか' },
-            { base: '生', reading: 'う' },
-            { base: '知', reading: 'し' }
-          ],
-          dialogueGroup: 'baby'
+      explanationRuby: [{ base: '知', reading: 'し' }],
+      examples: [],
+      answers: {
+        explanation: {
+          en: 'Answer with はい、知っています or いいえ、知りませんでした.',
+          vi: 'Trả lời: はい、知っています hoặc いいえ、知りませんでした.'
         },
-        {
-          jp: '……いいえ、知りません。いつですか。',
-          romaji: '……Iie, shirimasen. Itsu desu ka.',
-          meaning: {
-            en: '...No, I did not know. When was it?',
-            vi: '...Không, tôi không biết. Bao giờ cơ?'
+        explanationRuby: [
+          { base: '知', reading: 'し' },
+          { base: '知', reading: 'し' }
+        ],
+        examples: [
+          {
+            jp: '宮崎さんが 赤ちゃんを 生んだ ことを 知っていますか。',
+            romaji: 'Miyazaki-san ga akachan o unda koto o shitte imasu ka.',
+            meaning: {
+              en: 'Do you know that Ms. Miyazaki had a baby?',
+              vi: 'Anh/chị có biết chị Miyazaki đã sinh em bé không?'
+            },
+            ruby: [
+              { base: '宮', reading: 'みや' },
+              { base: '崎', reading: 'ざき' },
+              { base: '赤', reading: 'あか' },
+              { base: '生', reading: 'う' },
+              { base: '知', reading: 'し' }
+            ],
+            dialogueGroup: 'qa-38-4-1'
           },
-          ruby: [{ base: '知', reading: 'し' }],
-          dialogueGroup: 'baby'
-        }
-      ]
+          {
+            jp: '……いいえ、知りません。いつですか。',
+            romaji: '……Iie, shirimasen. Itsu desu ka.',
+            meaning: {
+              en: '...No, I did not know. When was it?',
+              vi: '...Không, tôi không biết. Bao giờ cơ?'
+            },
+            ruby: [{ base: '知', reading: 'し' }],
+            dialogueGroup: 'qa-38-4-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'N / V-plain 時',

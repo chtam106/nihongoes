@@ -860,47 +860,50 @@ export const n5Lesson11: Lesson = {
         { base: '時', reading: 'じ' },
         { base: '間', reading: 'かん' }
       ],
-      examples: [
-        {
-          jp: 'みかんを いくつ 買いましたか。',
-          romaji: 'Mikan o ikutsu kaimashita ka.',
-          meaning: { en: 'How many mandarins did you buy?', vi: 'Anh/Chị mua mấy quả quýt?' },
-          ruby: [{ base: '買', reading: 'か' }],
-          dialogueGroup: 'oranges'
-        },
-        {
-          jp: '8つ 買いました。',
-          romaji: 'Yattsu kaimashita.',
-          meaning: { en: 'I bought eight.', vi: 'Tôi mua 8 quả.' },
-          ruby: [{ base: '買', reading: 'か' }],
-          dialogueGroup: 'oranges'
-        },
-        {
-          jp: 'この 会社に 外国人が 何人 いますか。',
-          romaji: 'Kono kaisha ni gaikokujin ga nan-nin imasu ka.',
-          meaning: {
-            en: 'How many foreign employees are at this company?',
-            vi: 'Công ty này có mấy người nước ngoài?'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'みかんを いくつ 買いましたか。',
+            romaji: 'Mikan o ikutsu kaimashita ka.',
+            meaning: { en: 'How many mandarins did you buy?', vi: 'Anh/Chị mua mấy quả quýt?' },
+            ruby: [{ base: '買', reading: 'か' }],
+            dialogueGroup: 'qa-11-2-1'
           },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '外', reading: 'がい' },
-            { base: '国', reading: 'こく' },
-            { base: '人', reading: 'じん' },
-            { base: '何', reading: 'なん' },
-            { base: '人', reading: 'にん' }
-          ],
-          dialogueGroup: 'staff'
-        },
-        {
-          jp: '5人 います。',
-          romaji: 'Go-nin imasu.',
-          meaning: { en: 'There are five.', vi: 'Có 5 người.' },
-          ruby: [{ base: '人', reading: 'にん' }],
-          dialogueGroup: 'staff'
-        }
-      ]
+          {
+            jp: '8つ 買いました。',
+            romaji: 'Yattsu kaimashita.',
+            meaning: { en: 'I bought eight.', vi: 'Tôi mua 8 quả.' },
+            ruby: [{ base: '買', reading: 'か' }],
+            dialogueGroup: 'qa-11-2-1'
+          },
+          {
+            jp: 'この 会社に 外国人が 何人 いますか。',
+            romaji: 'Kono kaisha ni gaikokujin ga nan-nin imasu ka.',
+            meaning: {
+              en: 'How many foreign employees are at this company?',
+              vi: 'Công ty này có mấy người nước ngoài?'
+            },
+            ruby: [
+              { base: '会', reading: 'かい' },
+              { base: '社', reading: 'しゃ' },
+              { base: '外', reading: 'がい' },
+              { base: '国', reading: 'こく' },
+              { base: '人', reading: 'じん' },
+              { base: '何', reading: 'なん' },
+              { base: '人', reading: 'にん' }
+            ],
+            dialogueGroup: 'qa-11-2-2'
+          },
+          {
+            jp: '5人 います。',
+            romaji: 'Go-nin imasu.',
+            meaning: { en: 'There are five.', vi: 'Có 5 người.' },
+            ruby: [{ base: '人', reading: 'にん' }],
+            dialogueGroup: 'qa-11-2-2'
+          }
+        ]
+      }
     },
     {
       pattern: 'どのくらい / 〜ぐらい / かかります',
@@ -957,71 +960,75 @@ export const n5Lesson11: Lesson = {
       },
       examples: [
         {
-          jp: 'どのくらい 日本語を 勉強しましたか。',
-          romaji: 'Dono kurai nihongo o benkyō shimashita ka.',
-          meaning: {
-            en: 'How long have you studied Japanese?',
-            vi: 'Anh/Chị học tiếng Nhật bao lâu rồi?'
-          },
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '語', reading: 'ご' },
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' }
-          ],
-          dialogueGroup: 'study'
-        },
-        {
-          jp: '3年 勉強しました。',
-          romaji: 'San-nen benkyō shimashita.',
-          meaning: { en: 'I studied for three years.', vi: 'Tôi học 3 năm.' },
-          ruby: [
-            { base: '年', reading: 'ねん' },
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' }
-          ],
-          dialogueGroup: 'study'
-        },
-        {
-          jp: '大阪から 東京まで どのくらい かかりますか。',
-          romaji: 'Ōsaka kara Tōkyō made dono kurai kakarimasu ka.',
-          meaning: {
-            en: 'How long does it take from Osaka to Tokyo?',
-            vi: 'Từ Osaka đến Tokyo mất bao lâu?'
-          },
-          ruby: [
-            { base: '大', reading: 'おお' },
-            { base: '阪', reading: 'さか' },
-            { base: '東', reading: 'とう' },
-            { base: '京', reading: 'きょう' }
-          ],
-          dialogueGroup: 'to-tokyo'
-        },
-        {
-          jp: '新幹線で 2時間半 かかります。',
-          romaji: 'Shinkansen de ni-jikan han kakarimasu.',
-          meaning: {
-            en: 'It takes two and a half hours by Shinkansen.',
-            vi: 'Mất 2 tiếng rưỡi đi bằng tàu Shinkansen.'
-          },
-          ruby: [
-            { base: '新', reading: 'しん' },
-            { base: '幹', reading: 'かん' },
-            { base: '線', reading: 'せん' },
-            { base: '時', reading: 'じ' },
-            { base: '間', reading: 'かん' },
-            { base: '半', reading: 'はん' }
-          ],
-          dialogueGroup: 'to-tokyo'
-        },
-        {
           jp: '15分ぐらい かかります。',
           romaji: 'Jūgo-fun gurai kakarimasu.',
           meaning: { en: 'It takes about 15 minutes.', vi: 'Mất khoảng 15 phút.' },
           ruby: [{ base: '分', reading: 'ふん' }]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: 'どのくらい 日本語を 勉強しましたか。',
+            romaji: 'Dono kurai nihongo o benkyō shimashita ka.',
+            meaning: {
+              en: 'How long have you studied Japanese?',
+              vi: 'Anh/Chị học tiếng Nhật bao lâu rồi?'
+            },
+            ruby: [
+              { base: '日', reading: 'に' },
+              { base: '本', reading: 'ほん' },
+              { base: '語', reading: 'ご' },
+              { base: '勉', reading: 'べん' },
+              { base: '強', reading: 'きょう' }
+            ],
+            dialogueGroup: 'qa-11-3-1'
+          },
+          {
+            jp: '3年 勉強しました。',
+            romaji: 'San-nen benkyō shimashita.',
+            meaning: { en: 'I studied for three years.', vi: 'Tôi học 3 năm.' },
+            ruby: [
+              { base: '年', reading: 'ねん' },
+              { base: '勉', reading: 'べん' },
+              { base: '強', reading: 'きょう' }
+            ],
+            dialogueGroup: 'qa-11-3-1'
+          },
+          {
+            jp: '大阪から 東京まで どのくらい かかりますか。',
+            romaji: 'Ōsaka kara Tōkyō made dono kurai kakarimasu ka.',
+            meaning: {
+              en: 'How long does it take from Osaka to Tokyo?',
+              vi: 'Từ Osaka đến Tokyo mất bao lâu?'
+            },
+            ruby: [
+              { base: '大', reading: 'おお' },
+              { base: '阪', reading: 'さか' },
+              { base: '東', reading: 'とう' },
+              { base: '京', reading: 'きょう' }
+            ],
+            dialogueGroup: 'qa-11-3-2'
+          },
+          {
+            jp: '新幹線で 2時間半 かかります。',
+            romaji: 'Shinkansen de ni-jikan han kakarimasu.',
+            meaning: {
+              en: 'It takes two and a half hours by Shinkansen.',
+              vi: 'Mất 2 tiếng rưỡi đi bằng tàu Shinkansen.'
+            },
+            ruby: [
+              { base: '新', reading: 'しん' },
+              { base: '幹', reading: 'かん' },
+              { base: '線', reading: 'せん' },
+              { base: '時', reading: 'じ' },
+              { base: '間', reading: 'かん' },
+              { base: '半', reading: 'はん' }
+            ],
+            dialogueGroup: 'qa-11-3-2'
+          }
+        ]
+      }
     },
     {
       pattern: 'Period に Number 回',

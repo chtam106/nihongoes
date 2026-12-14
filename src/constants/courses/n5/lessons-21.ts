@@ -672,35 +672,6 @@ export const n5Lesson21: Lesson = {
     },
     {
       pattern: 'Plain form ＋ でしょう',
-      answers: {
-        examples: [
-          {
-            jp: 'パーティーに 行くでしょう？',
-            romaji: 'Pātī ni iku deshō?',
-            meaning: {
-              en: "You're going to the party, right?",
-              vi: 'Bạn sẽ đi dự tiệc đúng không?'
-            },
-            ruby: [{ base: '行', reading: 'い' }]
-          },
-          {
-            jp: 'ええ、行きますよ。',
-            romaji: 'Ee, ikimasu yo.',
-            meaning: { en: 'Yes, I am.', vi: 'Ừ, tôi đi chứ.' },
-            ruby: [{ base: '行', reading: 'い' }]
-          },
-          {
-            jp: 'いいえ、今度は 行きません。',
-            romaji: 'Iie, kondo wa ikimasen.',
-            meaning: { en: 'No, not this time.', vi: 'Không, lần này tôi không đi.' },
-            ruby: [
-              { base: '今', reading: 'こん' },
-              { base: '度', reading: 'ど' },
-              { base: '行', reading: 'い' }
-            ]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'パーティーに 行くでしょう？',
@@ -740,7 +711,28 @@ export const n5Lesson21: Lesson = {
             { base: '行', reading: 'い' }
           ]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: 'パーティーに 行くでしょう？',
+            romaji: 'Pātī ni iku deshō?',
+            meaning: {
+              en: "You're going to the party, right?",
+              vi: 'Bạn sẽ đi dự tiệc đúng không?'
+            },
+            ruby: [{ base: '行', reading: 'い' }],
+            dialogueGroup: 'qa-21-3-1'
+          },
+          {
+            jp: 'ええ、行きますよ。',
+            romaji: 'Ee, ikimasu yo.',
+            meaning: { en: 'Yes, I am.', vi: 'Ừ, tôi đi chứ.' },
+            ruby: [{ base: '行', reading: 'い' }],
+            dialogueGroup: 'qa-21-3-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'N1 で N2 が あります',

@@ -662,43 +662,6 @@ export const n5Lesson18: Lesson = {
           ]
         },
         {
-          jp: '運転が できますか。',
-          romaji: 'Unten ga dekimasu ka.',
-          meaning: { en: 'Can you drive?', vi: 'Anh/Chị biết lái xe không?' },
-          dialogueGroup: 'drive',
-          ruby: [
-            { base: '運', reading: 'うん' },
-            { base: '転', reading: 'てん' }
-          ]
-        },
-        {
-          jp: 'はい、できます。',
-          romaji: 'Hai, dekimasu.',
-          meaning: { en: 'Yes, I can.', vi: 'Có, tôi biết lái.' },
-          dialogueGroup: 'drive'
-        },
-        {
-          jp: 'カードで 払う ことが できますか。',
-          romaji: 'Kādo de harau koto ga dekimasu ka.',
-          meaning: { en: 'Can I pay by card?', vi: 'Tôi có thể trả bằng thẻ được không?' },
-          dialogueGroup: 'pay',
-          ruby: [{ base: '払', reading: 'はら' }]
-        },
-        {
-          jp: 'すみません。現金で 払って ください。',
-          romaji: 'Sumimasen. Genkin de haratte kudasai.',
-          meaning: {
-            en: 'Sorry. Please pay in cash.',
-            vi: 'Xin lỗi, xin anh/chị hãy trả bằng tiền mặt.'
-          },
-          dialogueGroup: 'pay',
-          ruby: [
-            { base: '現', reading: 'げん' },
-            { base: '金', reading: 'きん' },
-            { base: '払', reading: 'はら' }
-          ]
-        },
-        {
           jp: '雪が たくさん 降りましたから、ことしは スキーが できます。',
           romaji: 'Yuki ga takusan furimashita kara, kotoshi wa sukī ga dekimasu.',
           meaning: {
@@ -710,7 +673,48 @@ export const n5Lesson18: Lesson = {
             { base: '降', reading: 'ふ' }
           ]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '運転が できますか。',
+            romaji: 'Unten ga dekimasu ka.',
+            meaning: { en: 'Can you drive?', vi: 'Anh/Chị biết lái xe không?' },
+            ruby: [
+              { base: '運', reading: 'うん' },
+              { base: '転', reading: 'てん' }
+            ],
+            dialogueGroup: 'qa-18-2-1'
+          },
+          {
+            jp: 'はい、できます。',
+            romaji: 'Hai, dekimasu.',
+            meaning: { en: 'Yes, I can.', vi: 'Có, tôi biết lái.' },
+            dialogueGroup: 'qa-18-2-1'
+          },
+          {
+            jp: 'カードで 払う ことが できますか。',
+            romaji: 'Kādo de harau koto ga dekimasu ka.',
+            meaning: { en: 'Can I pay by card?', vi: 'Tôi có thể trả bằng thẻ được không?' },
+            ruby: [{ base: '払', reading: 'はら' }],
+            dialogueGroup: 'qa-18-2-2'
+          },
+          {
+            jp: 'すみません。現金で 払って ください。',
+            romaji: 'Sumimasen. Genkin de haratte kudasai.',
+            meaning: {
+              en: 'Sorry. Please pay in cash.',
+              vi: 'Xin lỗi, xin anh/chị hãy trả bằng tiền mặt.'
+            },
+            ruby: [
+              { base: '現', reading: 'げん' },
+              { base: '金', reading: 'きん' },
+              { base: '払', reading: 'はら' }
+            ],
+            dialogueGroup: 'qa-18-2-2'
+          }
+        ]
+      }
     },
     {
       pattern: '私の 趣味は N / V-こと です',
@@ -784,31 +788,35 @@ export const n5Lesson18: Lesson = {
             { base: '楽', reading: 'がく' },
             { base: '聞', reading: 'き' }
           ]
-        },
-        {
-          jp: '趣味は 何ですか。',
-          romaji: 'Shumi wa nan desu ka.',
-          meaning: { en: 'What is your hobby?', vi: 'Sở thích của anh/chị là gì?' },
-          dialogueGroup: 'hobby',
-          ruby: [
-            { base: '趣', reading: 'しゅ' },
-            { base: '味', reading: 'み' },
-            { base: '何', reading: 'なん' }
-          ]
-        },
-        {
-          jp: '古い 時計を 集める ことです。',
-          romaji: 'Furui tokei o atsumeru koto desu.',
-          meaning: { en: 'Collecting old watches.', vi: 'Là sưu tầm đồng hồ cũ.' },
-          dialogueGroup: 'hobby',
-          ruby: [
-            { base: '古', reading: 'ふる' },
-            { base: '時', reading: 'と' },
-            { base: '計', reading: 'けい' },
-            { base: '集', reading: 'あつ' }
-          ]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '趣味は 何ですか。',
+            romaji: 'Shumi wa nan desu ka.',
+            meaning: { en: 'What is your hobby?', vi: 'Sở thích của anh/chị là gì?' },
+            ruby: [
+              { base: '趣', reading: 'しゅ' },
+              { base: '味', reading: 'み' },
+              { base: '何', reading: 'なん' }
+            ],
+            dialogueGroup: 'qa-18-3-1'
+          },
+          {
+            jp: '古い 時計を 集める ことです。',
+            romaji: 'Furui tokei o atsumeru koto desu.',
+            meaning: { en: 'Collecting old watches.', vi: 'Là sưu tầm đồng hồ cũ.' },
+            ruby: [
+              { base: '古', reading: 'ふる' },
+              { base: '時', reading: 'と' },
+              { base: '計', reading: 'けい' },
+              { base: '集', reading: 'あつ' }
+            ],
+            dialogueGroup: 'qa-18-3-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'V / N の / time まえに',

@@ -644,49 +644,52 @@ export const n5Lesson7: Lesson = {
         en: 'Ask how a word or a sentence is said in another language. The language name plus で marks the language you want it in.',
         vi: 'Hỏi một từ hay một câu được nói thế nào trong ngôn ngữ khác. Tên ngôn ngữ kèm で cho biết bạn muốn nói bằng tiếng nào.'
       },
-      examples: [
-        {
-          jp: '「ありがとう」は 英語で 何ですか。',
-          romaji: '"Arigatō" wa eigo de nan desu ka.',
-          meaning: {
-            en: 'How do you say "arigatou" in English?',
-            vi: '"Arigatou" tiếng Anh nói thế nào?'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: '「ありがとう」は 英語で 何ですか。',
+            romaji: '"Arigatō" wa eigo de nan desu ka.',
+            meaning: {
+              en: 'How do you say "arigatou" in English?',
+              vi: '"Arigatou" tiếng Anh nói thế nào?'
+            },
+            ruby: [
+              { base: '英', reading: 'えい' },
+              { base: '語', reading: 'ご' },
+              { base: '何', reading: 'なん' }
+            ],
+            dialogueGroup: 'qa-7-2-1'
           },
-          dialogueGroup: 'translate-thanks',
-          ruby: [
-            { base: '英', reading: 'えい' },
-            { base: '語', reading: 'ご' },
-            { base: '何', reading: 'なん' }
-          ]
-        },
-        {
-          jp: '「Thank you」です。',
-          romaji: '"Thank you" desu.',
-          meaning: { en: 'It is "thank you".', vi: 'Là "thank you".' },
-          dialogueGroup: 'translate-thanks'
-        },
-        {
-          jp: '「Thank you」は 日本語で 何ですか。',
-          romaji: '"Thank you" wa nihongo de nan desu ka.',
-          meaning: {
-            en: 'How do you say "thank you" in Japanese?',
-            vi: '"Thank you" tiếng Nhật nói thế nào?'
+          {
+            jp: '「Thank you」です。',
+            romaji: '"Thank you" desu.',
+            meaning: { en: 'It is "thank you".', vi: 'Là "thank you".' },
+            dialogueGroup: 'qa-7-2-1'
           },
-          dialogueGroup: 'translate-thanks-jp',
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '語', reading: 'ご' },
-            { base: '何', reading: 'なん' }
-          ]
-        },
-        {
-          jp: '「ありがとう」です。',
-          romaji: '"Arigatō" desu.',
-          meaning: { en: 'It is "arigatou".', vi: 'Là "arigatou".' },
-          dialogueGroup: 'translate-thanks-jp'
-        }
-      ]
+          {
+            jp: '「Thank you」は 日本語で 何ですか。',
+            romaji: '"Thank you" wa nihongo de nan desu ka.',
+            meaning: {
+              en: 'How do you say "thank you" in Japanese?',
+              vi: '"Thank you" tiếng Nhật nói thế nào?'
+            },
+            ruby: [
+              { base: '日', reading: 'に' },
+              { base: '本', reading: 'ほん' },
+              { base: '語', reading: 'ご' },
+              { base: '何', reading: 'なん' }
+            ],
+            dialogueGroup: 'qa-7-2-2'
+          },
+          {
+            jp: '「ありがとう」です。',
+            romaji: '"Arigatō" desu.',
+            meaning: { en: 'It is "arigatou".', vi: 'Là "arigatou".' },
+            dialogueGroup: 'qa-7-2-2'
+          }
+        ]
+      }
     },
     {
       pattern: 'N1 に N2 を あげます',
@@ -919,32 +922,27 @@ export const n5Lesson7: Lesson = {
           en: 'Answer a もう〜ましたか question with はい、もう〜ました, or with いいえ、まだです when it is not done. Do not answer with ませんでした - that would mean you never did it at all.',
           vi: 'Trả lời câu hỏi もう〜ましたか bằng はい、もう〜ました, hoặc いいえ、まだです khi chưa xong. Không trả lời bằng ませんでした - câu đó có nghĩa là bạn chưa từng làm việc ấy.'
         },
-        highlights: ['もう', 'まだ', 'ました', 'です', 'か'],
         examples: [
           {
             jp: 'もう 切符を 買いましたか。',
             romaji: 'Mō kippu o kaimashita ka.',
             meaning: { en: 'Have you bought the ticket yet?', vi: 'Bạn đã mua vé chưa?' },
-            dialogueGroup: 'already-ticket',
             ruby: [
               { base: '切', reading: 'きっ' },
               { base: '符', reading: 'ぷ' },
               { base: '買', reading: 'か' }
-            ]
+            ],
+            dialogueGroup: 'qa-7-5-1'
           },
           {
             jp: 'はい、もう 買いました。',
             romaji: 'Hai, mō kaimashita.',
             meaning: { en: 'Yes, I already bought it.', vi: 'Rồi, tôi đã mua rồi.' },
-            dialogueGroup: 'already-ticket',
-            ruby: [{ base: '買', reading: 'か' }]
-          },
-          {
-            jp: 'いいえ、まだです。',
-            romaji: 'Iie, mada desu.',
-            meaning: { en: 'No, not yet.', vi: 'Chưa, tôi chưa mua.' }
+            ruby: [{ base: '買', reading: 'か' }],
+            dialogueGroup: 'qa-7-5-1'
           }
-        ]
+        ],
+        highlights: ['もう', 'まだ', 'ました', 'です', 'か']
       }
     },
     {

@@ -627,20 +627,6 @@ export const n4Lesson26: Lesson = {
           ]
         },
         {
-          jp: 'どうして 遅れたんですか。',
-          romaji: 'Dōshite okureta n desu ka.',
-          meaning: { en: 'Why are you late?', vi: 'Sao anh/chị đến muộn?' },
-          ruby: [{ base: '遅', reading: 'おく' }],
-          dialogueGroup: 'late'
-        },
-        {
-          jp: 'バスが 来なかったんです。',
-          romaji: 'Basu ga konakatta n desu.',
-          meaning: { en: 'Because the bus did not come.', vi: 'Vì xe buýt không đến.' },
-          ruby: [{ base: '来', reading: 'こ' }],
-          dialogueGroup: 'late'
-        },
-        {
           jp: 'ちょっと 気分が 悪いんです。',
           romaji: 'Chotto kibun ga warui n desu.',
           meaning: { en: 'I feel a bit unwell.', vi: 'Tôi hơi mệt.' },
@@ -659,37 +645,28 @@ export const n4Lesson26: Lesson = {
           },
           ruby: [{ base: '好', reading: 'す' }]
         }
-      ]
-    },
-    {
-      pattern: 'Plain form ＋ んですが',
+      ],
       answers: {
         examples: [
           {
-            jp: 'ええ、いいですよ。お大事に。',
-            romaji: 'Ee, ii desu yo. Odaiji ni.',
-            meaning: { en: 'Sure. Take care.', vi: 'Vâng, được chứ. Giữ gìn sức khỏe nhé.' },
-            ruby: [
-              { base: '大', reading: 'だい' },
-              { base: '事', reading: 'じ' }
-            ]
+            jp: 'どうして 遅れたんですか。',
+            romaji: 'Dōshite okureta n desu ka.',
+            meaning: { en: 'Why are you late?', vi: 'Sao anh/chị đến muộn?' },
+            ruby: [{ base: '遅', reading: 'おく' }],
+            dialogueGroup: 'qa-26-1-1'
           },
           {
-            jp: 'ええ、ぜひ。',
-            romaji: 'Ee, zehi.',
-            meaning: { en: "Yes, I'd love to.", vi: 'Vâng, nhất định rồi.' }
-          },
-          {
-            jp: 'すみません、来週は ちょっと……。',
-            romaji: 'Sumimasen, raishū wa chotto...',
-            meaning: { en: 'Sorry, next week is a bit...', vi: 'Xin lỗi, tuần sau thì hơi khó...' },
-            ruby: [
-              { base: '来', reading: 'らい' },
-              { base: '週', reading: 'しゅう' }
-            ]
+            jp: 'バスが 来なかったんです。',
+            romaji: 'Basu ga konakatta n desu.',
+            meaning: { en: 'Because the bus did not come.', vi: 'Vì xe buýt không đến.' },
+            ruby: [{ base: '来', reading: 'こ' }],
+            dialogueGroup: 'qa-26-1-1'
           }
         ]
-      },
+      }
+    },
+    {
+      pattern: 'Plain form ＋ んですが',
       flashcardSentences: [
         {
           jp: '道に 迷ったんですが、駅は どこですか。',
@@ -711,61 +688,61 @@ export const n4Lesson26: Lesson = {
         en: '〜んですが introduces what you want to say before a request, invitation, or permission question. When the rest is obvious, it may be left unfinished.',
         vi: '〜んですが mở đầu trước lời nhờ, mời, hoặc xin phép. Khi phía sau đã rõ, có thể bỏ lửng.'
       },
-      examples: [
-        {
-          jp: '頭が 痛いんですが、帰っても いいですか。',
-          romaji: 'Atama ga itai n desu ga, kaette mo ii desu ka.',
-          meaning: {
-            en: 'I have a headache - may I go home?',
-            vi: 'Tôi đau đầu - về được không?'
-          },
-          ruby: [
-            { base: '頭', reading: 'あた' },
-            { base: '痛', reading: 'いた' },
-            { base: '帰', reading: 'かえ' }
-          ]
-        },
-        {
-          jp: '来週 友達と スキーに 行くんですが、ミラーさんも いっしょに 行きませんか。',
-          romaji: 'Raishū tomodachi to sukī ni iku n desu ga, Mirā-san mo issho ni ikimasen ka.',
-          meaning: {
-            en: 'I am going skiing with friends next week - would you like to join, Mr. Miller?',
-            vi: 'Tuần sau tôi đi trượt tuyết với bạn - anh Miller đi cùng không?'
-          },
-          ruby: [
-            { base: '来', reading: 'らい' },
-            { base: '週', reading: 'しゅう' },
-            { base: '友', reading: 'とも' },
-            { base: '達', reading: 'だち' },
-            { base: '行', reading: 'い' },
-            { base: '行', reading: 'い' }
-          ]
-        }
-      ]
-    },
-    {
-      pattern: 'V-て いただけませんか',
+      examples: [],
       answers: {
         examples: [
           {
-            jp: 'ええ、いいですよ。',
-            romaji: 'Ee, ii desu yo.',
-            meaning: { en: 'Sure.', vi: 'Vâng, được chứ.' }
-          },
-          {
-            jp: 'すみません、今 ちょっと 忙しいんです。',
-            romaji: 'Sumimasen, ima chotto isogashii n desu.',
+            jp: '頭が 痛いんですが、帰っても いいですか。',
+            romaji: 'Atama ga itai n desu ga, kaette mo ii desu ka.',
             meaning: {
-              en: "Sorry, I'm a bit busy right now.",
-              vi: 'Xin lỗi, bây giờ tôi hơi bận.'
+              en: 'I have a headache - may I go home?',
+              vi: 'Tôi đau đầu - về được không?'
             },
             ruby: [
-              { base: '今', reading: 'いま' },
-              { base: '忙', reading: 'いそが' }
-            ]
+              { base: '頭', reading: 'あた' },
+              { base: '痛', reading: 'いた' },
+              { base: '帰', reading: 'かえ' }
+            ],
+            dialogueGroup: 'qa-26-2-1'
+          },
+          {
+            jp: 'ええ、いいですよ。お大事に。',
+            romaji: 'Ee, ii desu yo. Odaiji ni.',
+            meaning: { en: 'Sure. Take care.', vi: 'Vâng, được chứ. Giữ gìn sức khỏe nhé.' },
+            ruby: [
+              { base: '大', reading: 'だい' },
+              { base: '事', reading: 'じ' }
+            ],
+            dialogueGroup: 'qa-26-2-1'
+          },
+          {
+            jp: '来週 友達と スキーに 行くんですが、ミラーさんも いっしょに 行きませんか。',
+            romaji: 'Raishū tomodachi to sukī ni iku n desu ga, Mirā-san mo issho ni ikimasen ka.',
+            meaning: {
+              en: 'I am going skiing with friends next week - would you like to join, Mr. Miller?',
+              vi: 'Tuần sau tôi đi trượt tuyết với bạn - anh Miller đi cùng không?'
+            },
+            ruby: [
+              { base: '来', reading: 'らい' },
+              { base: '週', reading: 'しゅう' },
+              { base: '友', reading: 'とも' },
+              { base: '達', reading: 'だち' },
+              { base: '行', reading: 'い' },
+              { base: '行', reading: 'い' }
+            ],
+            dialogueGroup: 'qa-26-2-2'
+          },
+          {
+            jp: 'ええ、ぜひ。',
+            romaji: 'Ee, zehi.',
+            meaning: { en: "Yes, I'd love to.", vi: 'Vâng, nhất định rồi.' },
+            dialogueGroup: 'qa-26-2-2'
           }
         ]
-      },
+      }
+    },
+    {
+      pattern: 'V-て いただけませんか',
       flashcardSentences: [
         {
           jp: 'この 漢字の 読み方を 教えて いただけませんか。',
@@ -792,31 +769,55 @@ export const n4Lesson26: Lesson = {
         en: 'V-て いただけませんか is a polite request, literally "could I receive you doing V?". It asks rather than tells, so it is softer than 〜てください; use it with superiors, strangers, or for a big favor. It often follows 〜んですが.',
         vi: 'V-て いただけませんか là lời nhờ lịch sự, nghĩa đen là "tôi có thể được anh/chị làm V cho không?". Đây là hỏi chứ không phải bảo, nên nhẹ hơn 〜てください. Dùng với người trên, người lạ, hoặc khi nhờ việc lớn. Thường đi sau 〜んですが.'
       },
-      examples: [
-        {
-          jp: 'レポートを 見て いただけませんか。',
-          romaji: 'Repōto o mite itadakemasen ka.',
-          meaning: {
-            en: 'Could you please look at my report?',
-            vi: 'Nhờ anh/chị xem giúp báo cáo được không?'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'レポートを 見て いただけませんか。',
+            romaji: 'Repōto o mite itadakemasen ka.',
+            meaning: {
+              en: 'Could you please look at my report?',
+              vi: 'Nhờ anh/chị xem giúp báo cáo được không?'
+            },
+            ruby: [{ base: '見', reading: 'み' }],
+            dialogueGroup: 'qa-26-3-1'
           },
-          ruby: [{ base: '見', reading: 'み' }]
-        },
-        {
-          jp: 'いい 先生を 紹介して いただけませんか。',
-          romaji: 'Ii sensei o shōkai shite itadakemasen ka.',
-          meaning: {
-            en: 'Could you introduce me to a good teacher?',
-            vi: 'Giới thiệu giáo viên tốt được không?'
+          {
+            jp: 'ええ、いいですよ。',
+            romaji: 'Ee, ii desu yo.',
+            meaning: { en: 'Sure.', vi: 'Vâng, được chứ.' },
+            dialogueGroup: 'qa-26-3-1'
           },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '紹', reading: 'しょう' },
-            { base: '介', reading: 'かい' }
-          ]
-        }
-      ]
+          {
+            jp: 'いい 先生を 紹介して いただけませんか。',
+            romaji: 'Ii sensei o shōkai shite itadakemasen ka.',
+            meaning: {
+              en: 'Could you introduce me to a good teacher?',
+              vi: 'Giới thiệu giáo viên tốt được không?'
+            },
+            ruby: [
+              { base: '先', reading: 'せん' },
+              { base: '生', reading: 'せい' },
+              { base: '紹', reading: 'しょう' },
+              { base: '介', reading: 'かい' }
+            ],
+            dialogueGroup: 'qa-26-3-2'
+          },
+          {
+            jp: 'すみません、今 ちょっと 忙しいんです。',
+            romaji: 'Sumimasen, ima chotto isogashii n desu.',
+            meaning: {
+              en: "Sorry, I'm a bit busy right now.",
+              vi: 'Xin lỗi, bây giờ tôi hơi bận.'
+            },
+            ruby: [
+              { base: '今', reading: 'いま' },
+              { base: '忙', reading: 'いそが' }
+            ],
+            dialogueGroup: 'qa-26-3-2'
+          }
+        ]
+      }
     },
     {
       pattern: '疑問詞 ＋ V-たら いいですか',
@@ -854,48 +855,54 @@ export const n4Lesson26: Lesson = {
         vi: 'Hỏi lời khuyên (疑問詞 + V-たら いいですか)'
       },
       explanation: {
-        en: 'Use a question word + V-たら いいですか when you want advice on what to do. The answer often uses V-たら いいですよ.',
-        vi: 'Dùng từ nghi vấn + V-たら いいですか khi muốn được khuyên nên làm gì. Câu trả lời thường dùng V-たら いいですよ.'
+        en: 'Use a question word + V-たら いいですか when you want advice on what to do.',
+        vi: 'Dùng từ nghi vấn + V-たら いいですか khi muốn được khuyên nên làm gì.'
       },
-      explanationRuby: [{ base: '買', reading: 'か' }],
-      examples: [
-        {
-          jp: '国会議事堂を 見学したいんですが、どう したら いいですか。',
-          romaji: 'Kokkai Gijidō o kengaku shitai n desu ga, dō shitara ii desu ka.',
-          meaning: {
-            en: 'I want to tour the Diet Building - what should I do?',
-            vi: 'Tôi muốn tham quan tòa quốc hội - phải làm sao?'
-          },
-          ruby: [
-            { base: '国', reading: 'こっ' },
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '事', reading: 'じ' },
-            { base: '堂', reading: 'どう' },
-            { base: '見', reading: 'けん' },
-            { base: '学', reading: 'がく' }
-          ],
-          dialogueGroup: 'diet'
+      examples: [],
+      answers: {
+        explanation: {
+          en: 'The answer often uses V-たら いいですよ.',
+          vi: 'Câu trả lời thường dùng V-たら いいですよ.'
         },
-        {
-          jp: '……直接 行ったら いいですよ。平日なら いつでも 見学できます。',
-          romaji: '……Chokusetsu ittara ii desu yo. Heijitsu nara itsudemo kengaku dekimasu.',
-          meaning: {
-            en: '...Just go directly. On weekdays you can tour anytime.',
-            vi: '...Cứ đến thẳng đấy. Ngày thường lúc nào cũng tham quan được.'
+        examples: [
+          {
+            jp: '国会議事堂を 見学したいんですが、どう したら いいですか。',
+            romaji: 'Kokkai Gijidō o kengaku shitai n desu ga, dō shitara ii desu ka.',
+            meaning: {
+              en: 'I want to tour the Diet Building - what should I do?',
+              vi: 'Tôi muốn tham quan tòa quốc hội - phải làm sao?'
+            },
+            ruby: [
+              { base: '国', reading: 'こっ' },
+              { base: '会', reading: 'かい' },
+              { base: '議', reading: 'ぎ' },
+              { base: '事', reading: 'じ' },
+              { base: '堂', reading: 'どう' },
+              { base: '見', reading: 'けん' },
+              { base: '学', reading: 'がく' }
+            ],
+            dialogueGroup: 'qa-26-4-1'
           },
-          ruby: [
-            { base: '直', reading: 'ちょく' },
-            { base: '接', reading: 'せつ' },
-            { base: '行', reading: 'い' },
-            { base: '平', reading: 'へい' },
-            { base: '日', reading: 'じつ' },
-            { base: '見', reading: 'けん' },
-            { base: '学', reading: 'がく' }
-          ],
-          dialogueGroup: 'diet'
-        }
-      ]
+          {
+            jp: '……直接 行ったら いいですよ。平日なら いつでも 見学できます。',
+            romaji: '……Chokusetsu ittara ii desu yo. Heijitsu nara itsudemo kengaku dekimasu.',
+            meaning: {
+              en: '...Just go directly. On weekdays you can tour anytime.',
+              vi: '...Cứ đến thẳng đấy. Ngày thường lúc nào cũng tham quan được.'
+            },
+            ruby: [
+              { base: '直', reading: 'ちょく' },
+              { base: '接', reading: 'せつ' },
+              { base: '行', reading: 'い' },
+              { base: '平', reading: 'へい' },
+              { base: '日', reading: 'じつ' },
+              { base: '見', reading: 'けん' },
+              { base: '学', reading: 'がく' }
+            ],
+            dialogueGroup: 'qa-26-4-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'N は',
@@ -927,28 +934,31 @@ export const n4Lesson26: Lesson = {
         { base: '下', reading: 'へ' },
         { base: '手', reading: 'た' }
       ],
-      examples: [
-        {
-          jp: 'よく カラオケに 行きますか。',
-          romaji: 'Yoku karaoke ni ikimasu ka.',
-          meaning: { en: 'Do you often go to karaoke?', vi: 'Anh/chị hay đi karaoke không?' },
-          ruby: [{ base: '行', reading: 'い' }],
-          dialogueGroup: 'karaoke'
-        },
-        {
-          jp: '……いいえ、あまり 行きません。カラオケは 好きじゃ ないんです。',
-          romaji: '……Iie, amari ikimasen. Karaoke wa suki ja nai n desu.',
-          meaning: {
-            en: '...No, not often. I do not like karaoke.',
-            vi: '...Không, ít đi. Tôi không thích karaoke.'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'よく カラオケに 行きますか。',
+            romaji: 'Yoku karaoke ni ikimasu ka.',
+            meaning: { en: 'Do you often go to karaoke?', vi: 'Anh/chị hay đi karaoke không?' },
+            ruby: [{ base: '行', reading: 'い' }],
+            dialogueGroup: 'qa-26-5-1'
           },
-          ruby: [
-            { base: '行', reading: 'い' },
-            { base: '好', reading: 'す' }
-          ],
-          dialogueGroup: 'karaoke'
-        }
-      ]
+          {
+            jp: '……いいえ、あまり 行きません。カラオケは 好きじゃ ないんです。',
+            romaji: '……Iie, amari ikimasen. Karaoke wa suki ja nai n desu.',
+            meaning: {
+              en: '...No, not often. I do not like karaoke.',
+              vi: '...Không, ít đi. Tôi không thích karaoke.'
+            },
+            ruby: [
+              { base: '行', reading: 'い' },
+              { base: '好', reading: 'す' }
+            ],
+            dialogueGroup: 'qa-26-5-1'
+          }
+        ]
+      }
     }
   ],
   reading: [

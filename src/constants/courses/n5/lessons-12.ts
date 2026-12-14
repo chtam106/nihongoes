@@ -716,36 +716,37 @@ export const n5Lesson12: Lesson = {
         {
           jp: 'きのうの 試験は 簡単じゃ ありませんでした。',
           romaji: 'Kinō no shiken wa kantan ja arimasen deshita.',
-          meaning: {
-            en: 'Yesterday\u0027s exam was not easy.',
-            vi: 'Bài thi hôm qua không dễ.'
-          },
+          meaning: { en: "Yesterday's exam was not easy.", vi: 'Bài thi hôm qua không dễ.' },
           ruby: [
             { base: '試', reading: 'し' },
             { base: '験', reading: 'けん' },
             { base: '簡', reading: 'かん' },
             { base: '単', reading: 'たん' }
           ]
-        },
-        {
-          jp: '京都は 静かでしたか。',
-          romaji: 'Kyōto wa shizuka deshita ka.',
-          meaning: { en: 'Was Kyoto quiet?', vi: 'Kyoto có yên tĩnh không?' },
-          dialogueGroup: 'kyoto',
-          ruby: [
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '静', reading: 'しず' }
-          ]
-        },
-        {
-          jp: 'いいえ、静かじゃ ありませんでした。',
-          romaji: 'Iie, shizuka ja arimasen deshita.',
-          meaning: { en: 'No, it was not quiet.', vi: 'Không, không yên tĩnh.' },
-          dialogueGroup: 'kyoto',
-          ruby: [{ base: '静', reading: 'しず' }]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '京都は 静かでしたか。',
+            romaji: 'Kyōto wa shizuka deshita ka.',
+            meaning: { en: 'Was Kyoto quiet?', vi: 'Kyoto có yên tĩnh không?' },
+            ruby: [
+              { base: '京', reading: 'きょう' },
+              { base: '都', reading: 'と' },
+              { base: '静', reading: 'しず' }
+            ],
+            dialogueGroup: 'qa-12-1-1'
+          },
+          {
+            jp: 'いいえ、静かじゃ ありませんでした。',
+            romaji: 'Iie, shizuka ja arimasen deshita.',
+            meaning: { en: 'No, it was not quiet.', vi: 'Không, không yên tĩnh.' },
+            ruby: [{ base: '静', reading: 'しず' }],
+            dialogueGroup: 'qa-12-1-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'i-adj かったです / くなかったです',
@@ -799,37 +800,41 @@ export const n5Lesson12: Lesson = {
           jp: 'きのうの パーティーは あまり 楽しくなかったです。',
           romaji: 'Kinō no pātī wa amari tanoshikunakatta desu.',
           meaning: {
-            en: 'Yesterday\u0027s party was not very fun.',
+            en: "Yesterday's party was not very fun.",
             vi: 'Bữa tiệc hôm qua không vui lắm.'
           },
           ruby: [{ base: '楽', reading: 'たの' }]
-        },
-        {
-          jp: '旅行は 楽しかったですか。',
-          romaji: 'Ryokō wa tanoshikatta desu ka.',
-          meaning: { en: 'Was the trip fun?', vi: 'Chuyến du lịch có vui không?' },
-          dialogueGroup: 'trip',
-          ruby: [
-            { base: '旅', reading: 'りょ' },
-            { base: '行', reading: 'こう' },
-            { base: '楽', reading: 'たの' }
-          ]
-        },
-        {
-          jp: 'はい、とても 楽しかったです。天気も よかったです。',
-          romaji: 'Hai, totemo tanoshikatta desu. Tenki mo yokatta desu.',
-          meaning: {
-            en: 'Yes, very fun. The weather was good too.',
-            vi: 'Vâng, rất vui. Thời tiết cũng đẹp.'
-          },
-          dialogueGroup: 'trip',
-          ruby: [
-            { base: '楽', reading: 'たの' },
-            { base: '天', reading: 'てん' },
-            { base: '気', reading: 'き' }
-          ]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '旅行は 楽しかったですか。',
+            romaji: 'Ryokō wa tanoshikatta desu ka.',
+            meaning: { en: 'Was the trip fun?', vi: 'Chuyến du lịch có vui không?' },
+            ruby: [
+              { base: '旅', reading: 'りょ' },
+              { base: '行', reading: 'こう' },
+              { base: '楽', reading: 'たの' }
+            ],
+            dialogueGroup: 'qa-12-2-1'
+          },
+          {
+            jp: 'はい、とても 楽しかったです。天気も よかったです。',
+            romaji: 'Hai, totemo tanoshikatta desu. Tenki mo yokatta desu.',
+            meaning: {
+              en: 'Yes, very fun. The weather was good too.',
+              vi: 'Vâng, rất vui. Thời tiết cũng đẹp.'
+            },
+            ruby: [
+              { base: '楽', reading: 'たの' },
+              { base: '天', reading: 'てん' },
+              { base: '気', reading: 'き' }
+            ],
+            dialogueGroup: 'qa-12-2-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'N1 は N2 より adj',
@@ -879,29 +884,33 @@ export const n5Lesson12: Lesson = {
             { base: '車', reading: 'くるま' },
             { base: '新', reading: 'あたら' }
           ]
-        },
-        {
-          jp: 'ニューヨークは 大阪より 寒いですか。',
-          romaji: 'Nyū Yōku wa Ōsaka yori samui desu ka.',
-          meaning: {
-            en: 'Is New York colder than Osaka?',
-            vi: 'New York có lạnh hơn Osaka không?'
-          },
-          dialogueGroup: 'cold',
-          ruby: [
-            { base: '大', reading: 'おお' },
-            { base: '阪', reading: 'さか' },
-            { base: '寒', reading: 'さむ' }
-          ]
-        },
-        {
-          jp: 'はい、ずっと 寒いです。',
-          romaji: 'Hai, zutto samui desu.',
-          meaning: { en: 'Yes, much colder.', vi: 'Vâng, lạnh hơn nhiều.' },
-          dialogueGroup: 'cold',
-          ruby: [{ base: '寒', reading: 'さむ' }]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: 'ニューヨークは 大阪より 寒いですか。',
+            romaji: 'Nyū Yōku wa Ōsaka yori samui desu ka.',
+            meaning: {
+              en: 'Is New York colder than Osaka?',
+              vi: 'New York có lạnh hơn Osaka không?'
+            },
+            ruby: [
+              { base: '大', reading: 'おお' },
+              { base: '阪', reading: 'さか' },
+              { base: '寒', reading: 'さむ' }
+            ],
+            dialogueGroup: 'qa-12-3-1'
+          },
+          {
+            jp: 'はい、ずっと 寒いです。',
+            romaji: 'Hai, zutto samui desu.',
+            meaning: { en: 'Yes, much colder.', vi: 'Vâng, lạnh hơn nhiều.' },
+            ruby: [{ base: '寒', reading: 'さむ' }],
+            dialogueGroup: 'qa-12-3-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'N1 と N2 と どちらが / N の ほうが',
@@ -936,52 +945,59 @@ export const n5Lesson12: Lesson = {
       highlights: ['と', 'どちら', 'が', '方', 'が'],
       title: { en: 'Which is more? (どちら)', vi: 'Cái nào hơn? (どちら)' },
       explanation: {
-        en: 'Ask which of two is more with N1 と N2 と どちらが adjective ですか. Answer with N の ほうが adjective です.',
-        vi: 'Hỏi cái nào hơn trong hai cái: N1 と N2 と どちらが tính từ ですか. Trả lời: N の ほうが tính từ です.'
+        en: 'Ask which of two is more with N1 と N2 と どちらが adjective ですか.',
+        vi: 'Hỏi cái nào hơn trong hai cái: N1 と N2 と どちらが tính từ ですか.'
       },
-      examples: [
-        {
-          jp: '海と 山と どちらが 好きですか。',
-          romaji: 'Umi to yama to dochira ga suki desu ka.',
-          meaning: {
-            en: 'Which do you like better, the sea or the mountains?',
-            vi: 'Biển và núi, anh/chị thích nơi nào hơn?'
+      examples: [],
+      answers: {
+        explanation: {
+          en: 'Answer with N の ほうが adjective です. If both are the same, use どちらも.',
+          vi: 'Trả lời bằng N の ほうが tính từ です. Nếu cả hai như nhau thì dùng どちらも.'
+        },
+        examples: [
+          {
+            jp: 'サッカーと 野球と どちらが おもしろいですか。',
+            romaji: 'Sakkā to yakyū to dochira ga omoshiroi desu ka.',
+            meaning: {
+              en: 'Soccer or baseball - which is more interesting?',
+              vi: 'Bóng đá và bóng chày, môn nào thú vị hơn?'
+            },
+            ruby: [
+              { base: '野', reading: 'や' },
+              { base: '球', reading: 'きゅう' }
+            ],
+            dialogueGroup: 'qa-12-4-1'
           },
-          ruby: [
-            { base: '海', reading: 'うみ' },
-            { base: '山', reading: 'やま' },
-            { base: '好', reading: 'す' }
-          ],
-          dialogueGroup: 'sea-mountain'
-        },
-        {
-          jp: 'どちらも 好きです。',
-          romaji: 'Dochira mo suki desu.',
-          meaning: { en: 'I like both.', vi: 'Tôi thích cả hai.' },
-          ruby: [{ base: '好', reading: 'す' }],
-          dialogueGroup: 'sea-mountain'
-        },
-        {
-          jp: 'サッカーと 野球と どちらが おもしろいですか。',
-          romaji: 'Sakkā to yakyū to dochira ga omoshiroi desu ka.',
-          meaning: {
-            en: 'Soccer or baseball - which is more interesting?',
-            vi: 'Bóng đá và bóng chày, môn nào thú vị hơn?'
+          {
+            jp: 'サッカーの ほうが おもしろいです。',
+            romaji: 'Sakkā no hō ga omoshiroi desu.',
+            meaning: { en: 'Soccer is more interesting.', vi: 'Bóng đá thú vị hơn.' },
+            ruby: [{ base: '方', reading: 'ほう' }],
+            dialogueGroup: 'qa-12-4-1'
           },
-          ruby: [
-            { base: '野', reading: 'や' },
-            { base: '球', reading: 'きゅう' }
-          ],
-          dialogueGroup: 'soccer-baseball'
-        },
-        {
-          jp: 'サッカーの ほうが おもしろいです。',
-          romaji: 'Sakkā no hō ga omoshiroi desu.',
-          meaning: { en: 'Soccer is more interesting.', vi: 'Bóng đá thú vị hơn.' },
-          ruby: [{ base: '方', reading: 'ほう' }],
-          dialogueGroup: 'soccer-baseball'
-        }
-      ]
+          {
+            jp: '海と 山と どちらが 好きですか。',
+            romaji: 'Umi to yama to dochira ga suki desu ka.',
+            meaning: {
+              en: 'Which do you like better, the sea or the mountains?',
+              vi: 'Biển và núi, anh/chị thích nơi nào hơn?'
+            },
+            ruby: [
+              { base: '海', reading: 'うみ' },
+              { base: '山', reading: 'やま' },
+              { base: '好', reading: 'す' }
+            ],
+            dialogueGroup: 'qa-12-4-2'
+          },
+          {
+            jp: 'どちらも 好きです。',
+            romaji: 'Dochira mo suki desu.',
+            meaning: { en: 'I like both.', vi: 'Tôi thích cả hai.' },
+            ruby: [{ base: '好', reading: 'す' }],
+            dialogueGroup: 'qa-12-4-2'
+          }
+        ]
+      }
     },
     {
       pattern: 'N [の 中] で 何 / どこ / だれ / いつ が いちばん',
@@ -1024,63 +1040,68 @@ export const n5Lesson12: Lesson = {
       highlights: ['で', 'が', 'いちばん'],
       title: { en: 'Superlative (いちばん)', vi: 'So sánh nhất (いちばん)' },
       explanation: {
-        en: 'Mark the range with で (optional の 中で). Ask with 何/どこ/だれ/いつ + が + いちばん + adjective. Answer: N が いちばん adjective です.',
-        vi: 'Đánh dấu phạm vi bằng で (có thể thêm の 中で). Hỏi: 何/どこ/だれ/いつ + が + いちばん + tính từ. Trả lời: N が いちばん tính từ です.'
+        en: 'Mark the range with で (optional の 中で). Ask with 何/どこ/だれ/いつ + が + いちばん + adjective.',
+        vi: 'Đánh dấu phạm vi bằng で (có thể thêm の 中で). Hỏi: 何/どこ/だれ/いつ + が + いちばん + tính từ.'
       },
       explanationRuby: [
         { base: '中', reading: 'なか' },
-        { base: '何', reading: 'なに' },
-        { base: '一', reading: 'いち' },
-        { base: '番', reading: 'ばん' }
+        { base: '何', reading: 'なに' }
       ],
-      examples: [
-        {
-          jp: '1年で いつが いちばん 寒いですか。',
-          romaji: 'Ichi-nen de itsu ga ichiban samui desu ka.',
-          meaning: {
-            en: 'In a year, when is the coldest?',
-            vi: 'Trong một năm, thời điểm nào lạnh nhất?'
+      examples: [],
+      answers: {
+        explanation: {
+          en: 'Answer with N が いちばん adjective です.',
+          vi: 'Trả lời bằng N が いちばん tính từ です.'
+        },
+        examples: [
+          {
+            jp: '1年で いつが いちばん 寒いですか。',
+            romaji: 'Ichi-nen de itsu ga ichiban samui desu ka.',
+            meaning: {
+              en: 'In a year, when is the coldest?',
+              vi: 'Trong một năm, thời điểm nào lạnh nhất?'
+            },
+            ruby: [
+              { base: '年', reading: 'ねん' },
+              { base: '寒', reading: 'さむ' }
+            ],
+            dialogueGroup: 'qa-12-5-1'
           },
-          ruby: [
-            { base: '年', reading: 'ねん' },
-            { base: '寒', reading: 'さむ' }
-          ],
-          dialogueGroup: 'coldest'
-        },
-        {
-          jp: '2月が いちばん 寒いです。',
-          romaji: 'Ni-gatsu ga ichiban samui desu.',
-          meaning: { en: 'February is the coldest.', vi: 'Tháng 2 lạnh nhất.' },
-          ruby: [
-            { base: '月', reading: 'がつ' },
-            { base: '寒', reading: 'さむ' }
-          ],
-          dialogueGroup: 'coldest'
-        },
-        {
-          jp: '1年で いつが いちばん 好きですか。',
-          romaji: 'Ichi-nen de itsu ga ichiban suki desu ka.',
-          meaning: {
-            en: 'In a year, which season do you like best?',
-            vi: 'Trong một năm, anh/chị thích nhất mùa nào?'
+          {
+            jp: '2月が いちばん 寒いです。',
+            romaji: 'Ni-gatsu ga ichiban samui desu.',
+            meaning: { en: 'February is the coldest.', vi: 'Tháng 2 lạnh nhất.' },
+            ruby: [
+              { base: '月', reading: 'がつ' },
+              { base: '寒', reading: 'さむ' }
+            ],
+            dialogueGroup: 'qa-12-5-1'
           },
-          dialogueGroup: 'season',
-          ruby: [
-            { base: '年', reading: 'ねん' },
-            { base: '好', reading: 'す' }
-          ]
-        },
-        {
-          jp: '夏が いちばん 好きです。',
-          romaji: 'Natsu ga ichiban suki desu.',
-          meaning: { en: 'I like summer best.', vi: 'Tôi thích nhất mùa hè.' },
-          dialogueGroup: 'season',
-          ruby: [
-            { base: '夏', reading: 'なつ' },
-            { base: '好', reading: 'す' }
-          ]
-        }
-      ]
+          {
+            jp: '1年で いつが いちばん 好きですか。',
+            romaji: 'Ichi-nen de itsu ga ichiban suki desu ka.',
+            meaning: {
+              en: 'In a year, which season do you like best?',
+              vi: 'Trong một năm, anh/chị thích nhất mùa nào?'
+            },
+            ruby: [
+              { base: '年', reading: 'ねん' },
+              { base: '好', reading: 'す' }
+            ],
+            dialogueGroup: 'qa-12-5-2'
+          },
+          {
+            jp: '夏が いちばん 好きです。',
+            romaji: 'Natsu ga ichiban suki desu.',
+            meaning: { en: 'I like summer best.', vi: 'Tôi thích nhất mùa hè.' },
+            ruby: [
+              { base: '夏', reading: 'なつ' },
+              { base: '好', reading: 'す' }
+            ],
+            dialogueGroup: 'qa-12-5-2'
+          }
+        ]
+      }
     },
     {
       pattern: 'i-adj の',
@@ -1106,27 +1127,27 @@ export const n5Lesson12: Lesson = {
         vi: 'Sau tính từ い, の thay cho danh từ vừa nói: 大きいの nghĩa "cái lớn".'
       },
       explanationRuby: [{ base: '大', reading: 'おお' }],
-      examples: [
-        {
-          jp: 'カリナさんの かばんは どれですか。',
-          romaji: 'Karina-san no kaban wa dore desu ka.',
-          meaning: {
-            en: 'Which bag is Karina\u0027s?',
-            vi: 'Cặp của chị Karina là cái nào?'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'カリナさんの かばんは どれですか。',
+            romaji: 'Karina-san no kaban wa dore desu ka.',
+            meaning: { en: "Which bag is Karina's?", vi: 'Cặp của chị Karina là cái nào?' },
+            dialogueGroup: 'qa-12-6-1'
           },
-          dialogueGroup: 'karina-bag'
-        },
-        {
-          jp: 'あの 赤くて、大きいのです。',
-          romaji: 'Ano akakute, ōkii no desu.',
-          meaning: { en: 'That big red one.', vi: 'Là cái lớn màu đỏ kia.' },
-          ruby: [
-            { base: '赤', reading: 'あか' },
-            { base: '大', reading: 'おお' }
-          ],
-          dialogueGroup: 'karina-bag'
-        }
-      ]
+          {
+            jp: 'あの 赤くて、大きいのです。',
+            romaji: 'Ano akakute, ōkii no desu.',
+            meaning: { en: 'That big red one.', vi: 'Là cái lớn màu đỏ kia.' },
+            ruby: [
+              { base: '赤', reading: 'あか' },
+              { base: '大', reading: 'おお' }
+            ],
+            dialogueGroup: 'qa-12-6-1'
+          }
+        ]
+      }
     }
   ],
   reading: [

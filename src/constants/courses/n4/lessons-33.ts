@@ -759,16 +759,6 @@ export const n4Lesson33: Lesson = {
     },
     {
       pattern: 'X は Y と 書いて あります / Y と 読みます',
-      answers: {
-        examples: [
-          {
-            jp: '「いりぐち」と 読みます。',
-            romaji: '"Iriguchi" to yomimasu.',
-            meaning: { en: 'It is read "iriguchi".', vi: 'Đọc là "iriguchi".' },
-            ruby: [{ base: '読', reading: 'よ' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'この 漢字は 「やま」と 読みます。',
@@ -809,17 +799,6 @@ export const n4Lesson33: Lesson = {
       ],
       examples: [
         {
-          jp: 'あの 漢字は 何と 読むんですか。',
-          romaji: 'Ano kanji wa nan to yomu n desu ka.',
-          meaning: { en: 'How do you read that kanji?', vi: 'Chữ Hán kia đọc là gì?' },
-          ruby: [
-            { base: '漢', reading: 'かん' },
-            { base: '字', reading: 'じ' },
-            { base: '何', reading: 'なん' },
-            { base: '読', reading: 'よ' }
-          ]
-        },
-        {
           jp: 'あそこに「止まれ」と 書いて あります。',
           romaji: 'Asoko ni "Tomare" to kaite arimasu.',
           meaning: { en: 'It says "Stop" over there.', vi: 'Ở kia có viết "Tomare".' },
@@ -828,7 +807,30 @@ export const n4Lesson33: Lesson = {
             { base: '書', reading: 'か' }
           ]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: 'あの 漢字は 何と 読むんですか。',
+            romaji: 'Ano kanji wa nan to yomu n desu ka.',
+            meaning: { en: 'How do you read that kanji?', vi: 'Chữ Hán kia đọc là gì?' },
+            ruby: [
+              { base: '漢', reading: 'かん' },
+              { base: '字', reading: 'じ' },
+              { base: '何', reading: 'なん' },
+              { base: '読', reading: 'よ' }
+            ],
+            dialogueGroup: 'qa-33-3-1'
+          },
+          {
+            jp: '「いりぐち」と 読みます。',
+            romaji: '"Iriguchi" to yomimasu.',
+            meaning: { en: 'It is read "iriguchi".', vi: 'Đọc là "iriguchi".' },
+            ruby: [{ base: '読', reading: 'よ' }],
+            dialogueGroup: 'qa-33-3-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'X は Y という 意味です',
@@ -867,8 +869,8 @@ export const n4Lesson33: Lesson = {
       highlights: ['と', 'いう', '意', '味'],
       title: { en: 'Meaning (〜という意味です)', vi: 'Nghĩa (〜という意味です)' },
       explanation: {
-        en: 'X は Y という 意味です explains meaning. Ask with どういう.',
-        vi: 'X は Y という 意味です giải thích nghĩa. Hỏi nghĩa thì dùng どういう.'
+        en: 'X は Y という 意味です explains meaning.',
+        vi: 'X は Y という 意味です giải thích nghĩa.'
       },
       explanationRuby: [
         { base: '意', reading: 'い' },
@@ -891,35 +893,43 @@ export const n4Lesson33: Lesson = {
             { base: '意', reading: 'い' },
             { base: '味', reading: 'み' }
           ]
-        },
-        {
-          jp: 'この マークは どういう 意味ですか。',
-          romaji: 'Kono māku wa dō iu imi desu ka.',
-          meaning: { en: 'What does this mark mean?', vi: 'Ký hiệu này nghĩa là gì?' },
-          ruby: [
-            { base: '意', reading: 'い' },
-            { base: '味', reading: 'み' }
-          ],
-          dialogueGroup: 'qa-10-33'
-        },
-        {
-          jp: '洗濯機で 洗える という 意味です。',
-          romaji: 'Sentakuki de araeru to iu imi desu.',
-          meaning: {
-            en: 'It means it can be washed in a washing machine.',
-            vi: 'Nghĩa là giặt được bằng máy giặt.'
-          },
-          ruby: [
-            { base: '洗', reading: 'せん' },
-            { base: '濯', reading: 'たく' },
-            { base: '機', reading: 'き' },
-            { base: '洗', reading: 'あ' },
-            { base: '意', reading: 'い' },
-            { base: '味', reading: 'み' }
-          ],
-          dialogueGroup: 'qa-10-33'
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          en: 'To ask what something means, use どういう.',
+          vi: 'Hỏi nghĩa thì dùng どういう.'
+        },
+        examples: [
+          {
+            jp: 'この マークは どういう 意味ですか。',
+            romaji: 'Kono māku wa dō iu imi desu ka.',
+            meaning: { en: 'What does this mark mean?', vi: 'Ký hiệu này nghĩa là gì?' },
+            ruby: [
+              { base: '意', reading: 'い' },
+              { base: '味', reading: 'み' }
+            ],
+            dialogueGroup: 'qa-33-4-1'
+          },
+          {
+            jp: '洗濯機で 洗える という 意味です。',
+            romaji: 'Sentakuki de araeru to iu imi desu.',
+            meaning: {
+              en: 'It means it can be washed in a washing machine.',
+              vi: 'Nghĩa là giặt được bằng máy giặt.'
+            },
+            ruby: [
+              { base: '洗', reading: 'せん' },
+              { base: '濯', reading: 'たく' },
+              { base: '機', reading: 'き' },
+              { base: '洗', reading: 'あ' },
+              { base: '意', reading: 'い' },
+              { base: '味', reading: 'み' }
+            ],
+            dialogueGroup: 'qa-33-4-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'Plain form + と 言っていました',
@@ -975,16 +985,6 @@ export const n4Lesson33: Lesson = {
     },
     {
       pattern: 'Plain form + と 伝えていただけませんか',
-      answers: {
-        examples: [
-          {
-            jp: 'はい、わかりました。伝えて おきます。',
-            romaji: 'Hai, wakarimashita. Tsutaete okimasu.',
-            meaning: { en: "Sure, I'll pass it on.", vi: 'Vâng, tôi hiểu rồi. Tôi sẽ nhắn lại.' },
-            ruby: [{ base: '伝', reading: 'つた' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '田中さんに 会議は 3時からだと 伝えて いただけませんか。',
@@ -1013,23 +1013,34 @@ export const n4Lesson33: Lesson = {
         en: 'Polite request to relay a message.',
         vi: 'Dùng để lịch sự nhờ người nghe chuyển lời cho người khác.'
       },
-      examples: [
-        {
-          jp: 'すみませんが、渡辺さんに あしたの パーティーは 6時からだと 伝えていただけませんか。',
-          romaji:
-            'Sumimasen ga, Watanabe-san ni ashita no pātī wa rokuji kara da to tsutaete itadakemasen ka.',
-          meaning: {
-            en: 'Excuse me, could you tell Ms. Watanabe that tomorrow party starts at six?',
-            vi: 'Xin lỗi, anh/chị nhắn chị Watanabe bữa tiệc ngày mai bắt đầu từ 6 giờ được không?'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'すみませんが、渡辺さんに あしたの パーティーは 6時からだと 伝えていただけませんか。',
+            romaji:
+              'Sumimasen ga, Watanabe-san ni ashita no pātī wa rokuji kara da to tsutaete itadakemasen ka.',
+            meaning: {
+              en: 'Excuse me, could you tell Ms. Watanabe that tomorrow party starts at six?',
+              vi: 'Xin lỗi, anh/chị nhắn chị Watanabe bữa tiệc ngày mai bắt đầu từ 6 giờ được không?'
+            },
+            ruby: [
+              { base: '渡', reading: 'わた' },
+              { base: '辺', reading: 'なべ' },
+              { base: '時', reading: 'じ' },
+              { base: '伝', reading: 'つた' }
+            ],
+            dialogueGroup: 'qa-33-6-1'
           },
-          ruby: [
-            { base: '渡', reading: 'わた' },
-            { base: '辺', reading: 'なべ' },
-            { base: '時', reading: 'じ' },
-            { base: '伝', reading: 'つた' }
-          ]
-        }
-      ]
+          {
+            jp: 'はい、わかりました。伝えて おきます。',
+            romaji: 'Hai, wakarimashita. Tsutaete okimasu.',
+            meaning: { en: "Sure, I'll pass it on.", vi: 'Vâng, tôi hiểu rồi. Tôi sẽ nhắn lại.' },
+            ruby: [{ base: '伝', reading: 'つた' }],
+            dialogueGroup: 'qa-33-6-1'
+          }
+        ]
+      }
     }
   ],
   reading: [

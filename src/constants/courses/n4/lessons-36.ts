@@ -643,31 +643,35 @@ export const n4Lesson36: Lesson = {
             { base: '車', reading: 'しゃ' },
             { base: '乗', reading: 'の' }
           ]
-        },
-        {
-          jp: 'ショパンの 曲が 弾ける ようになりましたか。',
-          romaji: 'Sho pan no kyoku ga hikeru yō ni narimashita ka.',
-          meaning: {
-            en: 'Have you become able to play Chopin pieces?',
-            vi: 'Anh/chị đã đánh được bản nhạc của Chopin chưa?'
-          },
-          ruby: [
-            { base: '曲', reading: 'きょく' },
-            { base: '弾', reading: 'ひ' }
-          ],
-          dialogueGroup: 'chopin'
-        },
-        {
-          jp: '……いいえ、まだ 弾けません。',
-          romaji: '……Iie, mada hikemasen.',
-          meaning: {
-            en: '...No, I still cannot play them.',
-            vi: '...Chưa, tôi vẫn chưa đánh được.'
-          },
-          ruby: [{ base: '弾', reading: 'ひ' }],
-          dialogueGroup: 'chopin'
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: 'ショパンの 曲が 弾ける ようになりましたか。',
+            romaji: 'Sho pan no kyoku ga hikeru yō ni narimashita ka.',
+            meaning: {
+              en: 'Have you become able to play Chopin pieces?',
+              vi: 'Anh/chị đã đánh được bản nhạc của Chopin chưa?'
+            },
+            ruby: [
+              { base: '曲', reading: 'きょく' },
+              { base: '弾', reading: 'ひ' }
+            ],
+            dialogueGroup: 'qa-36-2-1'
+          },
+          {
+            jp: '……いいえ、まだ 弾けません。',
+            romaji: '……Iie, mada hikemasen.',
+            meaning: {
+              en: '...No, I still cannot play them.',
+              vi: '...Chưa, tôi vẫn chưa đánh được.'
+            },
+            ruby: [{ base: '弾', reading: 'ひ' }],
+            dialogueGroup: 'qa-36-2-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'V-dict / ない ように (request)',

@@ -611,21 +611,6 @@ export const n4Lesson27: Lesson = {
           ]
         },
         {
-          jp: '一人で 病院へ 行けますか。',
-          romaji: 'Hitori de byōin e ikemasu ka.',
-          meaning: {
-            en: 'Can you go to the hospital alone?',
-            vi: 'Một mình đi đến bệnh viện được không?'
-          },
-          ruby: [
-            { base: '一', reading: 'ひと' },
-            { base: '人', reading: 'り' },
-            { base: '病', reading: 'びょう' },
-            { base: '院', reading: 'いん' },
-            { base: '行', reading: 'い' }
-          ]
-        },
-        {
           jp: 'この 銀行で ドルが 換えられます。',
           romaji: 'Kono ginkō de doru ga kaeraremasu.',
           meaning: {
@@ -663,19 +648,38 @@ export const n4Lesson27: Lesson = {
               { base: '新', reading: 'しん' },
               { base: '聞', reading: 'ぶん' },
               { base: '読', reading: 'よ' }
-            ]
+            ],
+            dialogueGroup: 'qa-27-1-1'
           },
           {
             jp: '……いいえ、読めません。',
             romaji: '……Iie, yomemasen.',
             meaning: { en: '...No, I cannot.', vi: '...Không, tôi không đọc được.' },
-            ruby: [{ base: '読', reading: 'よ' }]
+            ruby: [{ base: '読', reading: 'よ' }],
+            dialogueGroup: 'qa-27-1-1'
           },
           {
-            jp: 'はい、読めます。',
-            romaji: 'Hai, yomemasu.',
-            meaning: { en: 'Yes, I can.', vi: 'Có, tôi đọc được.' },
-            ruby: [{ base: '読', reading: 'よ' }]
+            jp: '一人で 病院へ 行けますか。',
+            romaji: 'Hitori de byōin e ikemasu ka.',
+            meaning: {
+              en: 'Can you go to the hospital alone?',
+              vi: 'Một mình đi đến bệnh viện được không?'
+            },
+            ruby: [
+              { base: '一', reading: 'ひと' },
+              { base: '人', reading: 'り' },
+              { base: '病', reading: 'びょう' },
+              { base: '院', reading: 'いん' },
+              { base: '行', reading: 'い' }
+            ],
+            dialogueGroup: 'qa-27-1-2'
+          },
+          {
+            jp: 'はい、行けます。',
+            romaji: 'Hai, ikemasu.',
+            meaning: { en: 'Yes, I can.', vi: 'Được, tôi đi được.' },
+            ruby: [{ base: '行', reading: 'い' }],
+            dialogueGroup: 'qa-27-1-2'
           }
         ]
       }

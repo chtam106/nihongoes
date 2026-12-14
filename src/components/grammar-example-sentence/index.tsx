@@ -36,7 +36,7 @@ export function GrammarExampleSentence({ example }: GrammarExampleSentenceProps)
     <Box sx={EXAMPLE_BORDER_SX}>
       <SpeakableSurface text={example.jp} sx={SPEAKABLE_EXAMPLE_SX}>
         <GrammarHighlightedText
-          text={example.jp}
+          text={example.display ?? example.jp}
           ruby={example.ruby}
           variant="body1"
           lang="ja"

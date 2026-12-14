@@ -63,10 +63,15 @@ export type GrammarExample = {
   ruby?: RubySegment[];
   /** Consecutive examples in the same list that form a mini-dialogue (no separate answers block). */
   dialogueGroup?: string;
+  /**
+   * `jp` as shown on the lesson page, with a dropped particle in 〔〕 (お茶〔を〕 飲む？),
+   * drawn struck through in red. Speech, copy and quizzes use `jp`.
+   */
+  display?: string;
 };
 
 /** A grammar flashcard's sentence: an example with no dialogue context. */
-export type GrammarFlashcardSentence = Omit<GrammarExample, 'dialogueGroup'>;
+export type GrammarFlashcardSentence = Omit<GrammarExample, 'dialogueGroup' | 'display'>;
 
 /** A distinct sub-block inside a grammar point, e.g. how to answer the question it teaches. */
 export type GrammarAnswerBlock = {

@@ -603,7 +603,7 @@ export const n5Lesson13: Lesson = {
       highlights: ['が', '欲しい'],
       title: { en: 'Want a thing (欲しい)', vi: 'Muốn có (欲しい)' },
       explanation: {
-        en: 'Use が with 欲しい to say you want something. It conjugates like an i-adjective. Usually for your own wants or asking the listener - not a third person\u0027s desire.',
+        en: "Use が with 欲しい to say you want something. It conjugates like an i-adjective. Usually for your own wants or asking the listener - not a third person's desire.",
         vi: 'Dùng が với 欲しい để nói muốn có gì. Chia như tính từ い. Thường dùng cho bản thân hoặc để hỏi người đối diện, không dùng để nói mong muốn của người thứ ba.'
       },
       explanationRuby: [{ base: '欲', reading: 'ほ' }],
@@ -618,49 +618,53 @@ export const n5Lesson13: Lesson = {
             { base: '達', reading: 'だち' },
             { base: '欲', reading: 'ほ' }
           ]
-        },
-        {
-          jp: '今 何が いちばん 欲しいですか。',
-          romaji: 'Ima nani ga ichiban hoshii desu ka.',
-          meaning: {
-            en: 'What do you want most right now?',
-            vi: 'Bây giờ anh/chị muốn cái gì nhất?'
-          },
-          dialogueGroup: 'want',
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '何', reading: 'なに' },
-            { base: '欲', reading: 'ほ' }
-          ]
-        },
-        {
-          jp: '新しい パソコンが 欲しいです。',
-          romaji: 'Atarashii pasokon ga hoshii desu.',
-          meaning: { en: 'I want a new computer.', vi: 'Tôi muốn có máy tính mới.' },
-          dialogueGroup: 'want',
-          ruby: [
-            { base: '新', reading: 'あたら' },
-            { base: '欲', reading: 'ほ' }
-          ]
-        },
-        {
-          jp: '子どもが 欲しいですか。',
-          romaji: 'Kodomo ga hoshii desu ka.',
-          meaning: { en: 'Do you want children?', vi: 'Anh/chị muốn có con không?' },
-          dialogueGroup: 'child',
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '欲', reading: 'ほ' }
-          ]
-        },
-        {
-          jp: 'いいえ、欲しくないです。',
-          romaji: 'Iie, hoshikunai desu.',
-          meaning: { en: 'No, I do not want to.', vi: 'Không, tôi không muốn.' },
-          dialogueGroup: 'child',
-          ruby: [{ base: '欲', reading: 'ほ' }]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '今 何が いちばん 欲しいですか。',
+            romaji: 'Ima nani ga ichiban hoshii desu ka.',
+            meaning: {
+              en: 'What do you want most right now?',
+              vi: 'Bây giờ anh/chị muốn cái gì nhất?'
+            },
+            ruby: [
+              { base: '今', reading: 'いま' },
+              { base: '何', reading: 'なに' },
+              { base: '欲', reading: 'ほ' }
+            ],
+            dialogueGroup: 'qa-13-1-1'
+          },
+          {
+            jp: '新しい パソコンが 欲しいです。',
+            romaji: 'Atarashii pasokon ga hoshii desu.',
+            meaning: { en: 'I want a new computer.', vi: 'Tôi muốn có máy tính mới.' },
+            ruby: [
+              { base: '新', reading: 'あたら' },
+              { base: '欲', reading: 'ほ' }
+            ],
+            dialogueGroup: 'qa-13-1-1'
+          },
+          {
+            jp: '子どもが 欲しいですか。',
+            romaji: 'Kodomo ga hoshii desu ka.',
+            meaning: { en: 'Do you want children?', vi: 'Anh/chị muốn có con không?' },
+            ruby: [
+              { base: '子', reading: 'こ' },
+              { base: '欲', reading: 'ほ' }
+            ],
+            dialogueGroup: 'qa-13-1-2'
+          },
+          {
+            jp: 'いいえ、欲しくないです。',
+            romaji: 'Iie, hoshikunai desu.',
+            meaning: { en: 'No, I do not want to.', vi: 'Không, tôi không muốn.' },
+            ruby: [{ base: '欲', reading: 'ほ' }],
+            dialogueGroup: 'qa-13-1-2'
+          }
+        ]
+      }
     },
     {
       pattern: 'V-stem + たい',
@@ -709,28 +713,6 @@ export const n5Lesson13: Lesson = {
           ruby: [{ base: '食', reading: 'た' }]
         },
         {
-          jp: '神戸で 何を 買いたいですか。',
-          romaji: 'Kōbe de nani o kaitai desu ka.',
-          meaning: { en: 'What do you want to buy in Kobe?', vi: 'Anh/chị muốn mua gì ở Kobe?' },
-          dialogueGroup: 'kobe',
-          ruby: [
-            { base: '神', reading: 'こう' },
-            { base: '戸', reading: 'べ' },
-            { base: '何', reading: 'なに' },
-            { base: '買', reading: 'か' }
-          ]
-        },
-        {
-          jp: '靴を 買いたいです。',
-          romaji: 'Kutsu o kaitai desu.',
-          meaning: { en: 'I want to buy shoes.', vi: 'Tôi muốn mua giày.' },
-          dialogueGroup: 'kobe',
-          ruby: [
-            { base: '靴', reading: 'くつ' },
-            { base: '買', reading: 'か' }
-          ]
-        },
-        {
           jp: 'おなかが 痛いですから、何も 食べたくないです。',
           romaji: 'Onaka ga itai desu kara, nani mo tabetakunai desu.',
           meaning: {
@@ -743,7 +725,33 @@ export const n5Lesson13: Lesson = {
             { base: '食', reading: 'た' }
           ]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '神戸で 何を 買いたいですか。',
+            romaji: 'Kōbe de nani o kaitai desu ka.',
+            meaning: { en: 'What do you want to buy in Kobe?', vi: 'Anh/chị muốn mua gì ở Kobe?' },
+            ruby: [
+              { base: '神', reading: 'こう' },
+              { base: '戸', reading: 'べ' },
+              { base: '何', reading: 'なに' },
+              { base: '買', reading: 'か' }
+            ],
+            dialogueGroup: 'qa-13-2-1'
+          },
+          {
+            jp: '靴を 買いたいです。',
+            romaji: 'Kutsu o kaitai desu.',
+            meaning: { en: 'I want to buy shoes.', vi: 'Tôi muốn mua giày.' },
+            ruby: [
+              { base: '靴', reading: 'くつ' },
+              { base: '買', reading: 'か' }
+            ],
+            dialogueGroup: 'qa-13-2-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'Place へ V / N に 行きます',
@@ -897,35 +905,6 @@ export const n5Lesson13: Lesson = {
       explanationRuby: [{ base: '何', reading: 'なに' }],
       examples: [
         {
-          jp: '冬休みは どこか 行きましたか。',
-          romaji: 'Fuyuyasumi wa dokoka ikimashita ka.',
-          meaning: {
-            en: 'Did you go anywhere during winter break?',
-            vi: 'Nghỉ đông anh/chị có đi đâu không?'
-          },
-          ruby: [
-            { base: '冬', reading: 'ふゆ' },
-            { base: '休', reading: 'やす' },
-            { base: '行', reading: 'い' }
-          ],
-          dialogueGroup: 'winter-break'
-        },
-        {
-          jp: 'はい。北海道へ スキーに 行きました。',
-          romaji: 'Hai. Hokkaidō e sukī ni ikimashita.',
-          meaning: {
-            en: 'Yes. I went skiing in Hokkaido.',
-            vi: 'Có. Tôi đi đến Hokkaido trượt tuyết.'
-          },
-          ruby: [
-            { base: '北', reading: 'ほっ' },
-            { base: '海', reading: 'かい' },
-            { base: '道', reading: 'どう' },
-            { base: '行', reading: 'い' }
-          ],
-          dialogueGroup: 'winter-break'
-        },
-        {
           jp: 'のどが かわきましたから、何か 飲みたいです。',
           romaji: 'Nodo ga kawakimashita kara, nanika nomitai desu.',
           meaning: {
@@ -937,7 +916,40 @@ export const n5Lesson13: Lesson = {
             { base: '飲', reading: 'の' }
           ]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '冬休みは どこか 行きましたか。',
+            romaji: 'Fuyuyasumi wa dokoka ikimashita ka.',
+            meaning: {
+              en: 'Did you go anywhere during winter break?',
+              vi: 'Nghỉ đông anh/chị có đi đâu không?'
+            },
+            ruby: [
+              { base: '冬', reading: 'ふゆ' },
+              { base: '休', reading: 'やす' },
+              { base: '行', reading: 'い' }
+            ],
+            dialogueGroup: 'qa-13-4-1'
+          },
+          {
+            jp: 'はい。北海道へ スキーに 行きました。',
+            romaji: 'Hai. Hokkaidō e sukī ni ikimashita.',
+            meaning: {
+              en: 'Yes. I went skiing in Hokkaido.',
+              vi: 'Có. Tôi đi đến Hokkaido trượt tuyết.'
+            },
+            ruby: [
+              { base: '北', reading: 'ほっ' },
+              { base: '海', reading: 'かい' },
+              { base: '道', reading: 'どう' },
+              { base: '行', reading: 'い' }
+            ],
+            dialogueGroup: 'qa-13-4-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'ご～',
@@ -967,29 +979,32 @@ export const n5Lesson13: Lesson = {
         { base: '連', reading: 'れん' },
         { base: '絡', reading: 'らく' }
       ],
-      examples: [
-        {
-          jp: 'ご注文は？',
-          romaji: 'Go-chūmon wa?',
-          meaning: { en: 'Your order?', vi: 'Anh/Chị dùng món gì ạ?' },
-          ruby: [
-            { base: '注', reading: 'ちゅう' },
-            { base: '文', reading: 'もん' }
-          ],
-          dialogueGroup: 'order'
-        },
-        {
-          jp: '少々 お待ちください。',
-          romaji: 'Shōshō omachi kudasai.',
-          meaning: { en: 'Please wait a moment.', vi: 'Xin vui lòng đợi một chút.' },
-          ruby: [
-            { base: '少', reading: 'しょう' },
-            { base: '々', reading: 'しょう' },
-            { base: '待', reading: 'ま' }
-          ],
-          dialogueGroup: 'order'
-        }
-      ]
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'ご注文は？',
+            romaji: 'Go-chūmon wa?',
+            meaning: { en: 'Your order?', vi: 'Anh/Chị dùng món gì ạ?' },
+            ruby: [
+              { base: '注', reading: 'ちゅう' },
+              { base: '文', reading: 'もん' }
+            ],
+            dialogueGroup: 'qa-13-5-1'
+          },
+          {
+            jp: '少々 お待ちください。',
+            romaji: 'Shōshō omachi kudasai.',
+            meaning: { en: 'Please wait a moment.', vi: 'Xin vui lòng đợi một chút.' },
+            ruby: [
+              { base: '少', reading: 'しょう' },
+              { base: '々', reading: 'しょう' },
+              { base: '待', reading: 'ま' }
+            ],
+            dialogueGroup: 'qa-13-5-1'
+          }
+        ]
+      }
     }
   ],
   reading: [

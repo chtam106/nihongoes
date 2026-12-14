@@ -642,25 +642,29 @@ export const n5Lesson2: Lesson = {
             { base: '雑', reading: 'ざっ' },
             { base: '誌', reading: 'し' }
           ]
-        },
-        {
-          jp: 'あれは だれの 傘ですか。',
-          romaji: 'Are wa dare no kasa desu ka.',
-          meaning: { en: 'Whose umbrella is that over there?', vi: 'Cái ô kia là của ai?' },
-          ruby: [{ base: '傘', reading: 'かさ' }],
-          dialogueGroup: 'umbrella'
-        },
-        {
-          jp: '山田さんのです。',
-          romaji: 'Yamada-san no desu.',
-          meaning: { en: "It is Yamada's.", vi: 'Của anh Yamada.' },
-          ruby: [
-            { base: '山', reading: 'やま' },
-            { base: '田', reading: 'だ' }
-          ],
-          dialogueGroup: 'umbrella'
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: 'あれは だれの 傘ですか。',
+            romaji: 'Are wa dare no kasa desu ka.',
+            meaning: { en: 'Whose umbrella is that over there?', vi: 'Cái ô kia là của ai?' },
+            ruby: [{ base: '傘', reading: 'かさ' }],
+            dialogueGroup: 'qa-2-3-1'
+          },
+          {
+            jp: '山田さんのです。',
+            romaji: 'Yamada-san no desu.',
+            meaning: { en: "It is Yamada's.", vi: 'Của anh Yamada.' },
+            ruby: [
+              { base: '山', reading: 'やま' },
+              { base: '田', reading: 'だ' }
+            ],
+            dialogueGroup: 'qa-2-3-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'N は 何 ですか',
@@ -690,40 +694,43 @@ export const n5Lesson2: Lesson = {
         vi: '何 (なん) nghĩa là "cái gì". Đặt vào vị trí danh từ chưa biết để hỏi đó là gì.'
       },
       explanationRuby: [{ base: '何', reading: 'なん' }],
-      examples: [
-        {
-          jp: 'これは 何ですか。',
-          romaji: 'Kore wa nan desu ka.',
-          meaning: { en: 'What is this?', vi: 'Đây là cái gì?' },
-          ruby: [{ base: '何', reading: 'なん' }]
-        },
-        {
-          jp: 'あれは 何ですか。',
-          romaji: 'Are wa nan desu ka.',
-          meaning: { en: 'What is that over there?', vi: 'Cái kia là gì?' },
-          ruby: [{ base: '何', reading: 'なん' }]
-        }
-      ],
+      examples: [],
       answers: {
-        highlights: ['は', 'です'],
         explanation: {
           en: 'Answer by naming the thing with the affirmative sentence: (これ / それ) は ～です.',
           vi: 'Trả lời bằng tên của vật đó: (これ / それ) は ～です.'
         },
         examples: [
           {
+            jp: 'これは 何ですか。',
+            romaji: 'Kore wa nan desu ka.',
+            meaning: { en: 'What is this?', vi: 'Đây là cái gì?' },
+            ruby: [{ base: '何', reading: 'なん' }],
+            dialogueGroup: 'qa-2-4-1'
+          },
+          {
             jp: 'それは 本です。',
             romaji: 'Sore wa hon desu.',
             meaning: { en: 'It is a book.', vi: 'Đó là quyển sách.' },
-            ruby: [{ base: '本', reading: 'ほん' }]
+            ruby: [{ base: '本', reading: 'ほん' }],
+            dialogueGroup: 'qa-2-4-1'
+          },
+          {
+            jp: 'それは 何ですか。',
+            romaji: 'Sore wa nan desu ka.',
+            meaning: { en: 'What is that?', vi: 'Đó là cái gì?' },
+            ruby: [{ base: '何', reading: 'なん' }],
+            dialogueGroup: 'qa-2-4-2'
           },
           {
             jp: 'これは 鍵です。',
             romaji: 'Kore wa kagi desu.',
             meaning: { en: 'This is a key.', vi: 'Đây là chìa khóa.' },
-            ruby: [{ base: '鍵', reading: 'かぎ' }]
+            ruby: [{ base: '鍵', reading: 'かぎ' }],
+            dialogueGroup: 'qa-2-4-2'
           }
-        ]
+        ],
+        highlights: ['は', 'です']
       }
     },
     {
@@ -764,40 +771,43 @@ export const n5Lesson2: Lesson = {
         vi: 'Với câu hỏi có/không về danh từ, nếu đúng thì trả lời はい、そうです. Nếu sai thì ít khi nói そうではありません, mà nói 違います hoặc nêu đúng danh từ đó.'
       },
       explanationRuby: [{ base: '違', reading: 'ちが' }],
-      examples: [
-        {
-          jp: 'それは 辞書ですか。',
-          romaji: 'Sore wa jisho desu ka.',
-          meaning: { en: 'Is that a dictionary?', vi: 'Cái đó là từ điển phải không?' },
-          ruby: [
-            { base: '辞', reading: 'じ' },
-            { base: '書', reading: 'しょ' }
-          ],
-          dialogueGroup: 'dictionary'
-        },
-        {
-          jp: 'はい、そうです。',
-          romaji: 'Hai, sō desu.',
-          meaning: { en: 'Yes, it is.', vi: 'Vâng, đúng rồi.' },
-          dialogueGroup: 'dictionary'
-        },
-        {
-          jp: 'これは シャープペンシルですか。',
-          romaji: 'Kore wa shāpupenshiru desu ka.',
-          meaning: { en: 'Is this a mechanical pencil?', vi: 'Đây là bút chì bấm phải không?' },
-          dialogueGroup: 'pencil'
-        },
-        {
-          jp: 'いいえ、違います。ボールペンです。',
-          romaji: 'Iie, chigaimasu. Bōrupen desu.',
-          meaning: {
-            en: 'No, it is not. It is a ballpoint pen.',
-            vi: 'Không, không phải. Là bút bi.'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'それは 辞書ですか。',
+            romaji: 'Sore wa jisho desu ka.',
+            meaning: { en: 'Is that a dictionary?', vi: 'Cái đó là từ điển phải không?' },
+            ruby: [
+              { base: '辞', reading: 'じ' },
+              { base: '書', reading: 'しょ' }
+            ],
+            dialogueGroup: 'qa-2-5-1'
           },
-          ruby: [{ base: '違', reading: 'ちが' }],
-          dialogueGroup: 'pencil'
-        }
-      ]
+          {
+            jp: 'はい、そうです。',
+            romaji: 'Hai, sō desu.',
+            meaning: { en: 'Yes, it is.', vi: 'Vâng, đúng rồi.' },
+            dialogueGroup: 'qa-2-5-1'
+          },
+          {
+            jp: 'これは シャープペンシルですか。',
+            romaji: 'Kore wa shāpupenshiru desu ka.',
+            meaning: { en: 'Is this a mechanical pencil?', vi: 'Đây là bút chì bấm phải không?' },
+            dialogueGroup: 'qa-2-5-2'
+          },
+          {
+            jp: 'いいえ、違います。ボールペンです。',
+            romaji: 'Iie, chigaimasu. Bōrupen desu.',
+            meaning: {
+              en: 'No, it is not. It is a ballpoint pen.',
+              vi: 'Không, không phải. Là bút bi.'
+            },
+            ruby: [{ base: '違', reading: 'ちが' }],
+            dialogueGroup: 'qa-2-5-2'
+          }
+        ]
+      }
     },
     {
       pattern: '～か、～か',
@@ -822,31 +832,36 @@ export const n5Lesson2: Lesson = {
       highlights: ['か', 'か'],
       title: { en: 'Choosing between two options', vi: 'Chọn một trong hai' },
       explanation: {
-        en: 'Line up two questions with か to make the listener pick one. Answer with the chosen option, not はい or いいえ.',
-        vi: 'Đặt hai câu hỏi có か liền nhau để người nghe chọn một. Trả lời bằng phương án đã chọn, không dùng はい hay いいえ.'
+        en: 'Line up two questions with か to make the listener pick one.',
+        vi: 'Đặt hai câu hỏi có か liền nhau để người nghe chọn một.'
       },
-      examples: [
-        {
-          jp: 'これは 本ですか、雑誌ですか。',
-          romaji: 'Kore wa hon desu ka, zasshi desu ka.',
-          meaning: { en: 'Is this a book or a magazine?', vi: 'Đây là sách hay tạp chí?' },
-          ruby: [
-            { base: '本', reading: 'ほん' },
-            { base: '雑', reading: 'ざっ' },
-            { base: '誌', reading: 'し' }
-          ]
-        }
-      ],
+      examples: [],
       answers: {
-        highlights: ['です'],
+        explanation: {
+          en: 'Answer with the chosen option, not はい or いいえ.',
+          vi: 'Trả lời bằng phương án đã chọn, không dùng はい hay いいえ.'
+        },
         examples: [
+          {
+            jp: 'これは 本ですか、雑誌ですか。',
+            romaji: 'Kore wa hon desu ka, zasshi desu ka.',
+            meaning: { en: 'Is this a book or a magazine?', vi: 'Đây là sách hay tạp chí?' },
+            ruby: [
+              { base: '本', reading: 'ほん' },
+              { base: '雑', reading: 'ざっ' },
+              { base: '誌', reading: 'し' }
+            ],
+            dialogueGroup: 'qa-2-6-1'
+          },
           {
             jp: '本です。',
             romaji: 'Hon desu.',
             meaning: { en: 'It is a book.', vi: 'Là sách.' },
-            ruby: [{ base: '本', reading: 'ほん' }]
+            ruby: [{ base: '本', reading: 'ほん' }],
+            dialogueGroup: 'qa-2-6-1'
           }
-        ]
+        ],
+        highlights: ['です']
       }
     },
     {
@@ -896,32 +911,35 @@ export const n5Lesson2: Lesson = {
         en: 'そうですか shows you heard something new and understood it. Say it with a falling tone.',
         vi: 'そうですか bày tỏ vừa nhận được thông tin mới và đã hiểu. Đọc với giọng xuống.'
       },
-      examples: [
-        {
-          jp: 'この 傘は あなたのですか。',
-          romaji: 'Kono kasa wa anata no desu ka.',
-          meaning: { en: 'Is this umbrella yours?', vi: 'Cái ô này là của bạn phải không?' },
-          ruby: [{ base: '傘', reading: 'かさ' }],
-          dialogueGroup: 'umbrella-owner'
-        },
-        {
-          jp: 'いいえ、違います。山田さんのです。',
-          romaji: 'Iie, chigaimasu. Yamada-san no desu.',
-          meaning: { en: "No. It is Yamada's.", vi: 'Không. Của anh Yamada.' },
-          ruby: [
-            { base: '違', reading: 'ちが' },
-            { base: '山', reading: 'やま' },
-            { base: '田', reading: 'だ' }
-          ],
-          dialogueGroup: 'umbrella-owner'
-        },
-        {
-          jp: 'そうですか。',
-          romaji: 'Sō desu ka.',
-          meaning: { en: 'I see.', vi: 'Vậy à.' },
-          dialogueGroup: 'umbrella-owner'
-        }
-      ]
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'この 傘は あなたのですか。',
+            romaji: 'Kono kasa wa anata no desu ka.',
+            meaning: { en: 'Is this umbrella yours?', vi: 'Cái ô này là của bạn phải không?' },
+            ruby: [{ base: '傘', reading: 'かさ' }],
+            dialogueGroup: 'qa-2-8-1'
+          },
+          {
+            jp: 'いいえ、違います。山田さんのです。',
+            romaji: 'Iie, chigaimasu. Yamada-san no desu.',
+            meaning: { en: "No. It is Yamada's.", vi: 'Không. Của anh Yamada.' },
+            ruby: [
+              { base: '違', reading: 'ちが' },
+              { base: '山', reading: 'やま' },
+              { base: '田', reading: 'だ' }
+            ],
+            dialogueGroup: 'qa-2-8-1'
+          },
+          {
+            jp: 'そうですか。',
+            romaji: 'Sō desu ka.',
+            meaning: { en: 'I see.', vi: 'Vậy à.' },
+            dialogueGroup: 'qa-2-8-1'
+          }
+        ]
+      }
     }
   ],
   reading: [
