@@ -436,7 +436,6 @@ const VI_PATTERN_TERMS: [string, string][] = [
   ['(kenjougo I)', '(khiêm nhường ngữ I)'],
   ['(sonkeigo)', '(tôn kính ngữ)'],
   ['(resulting state)', '(trạng thái kết quả)'],
-  ['(new subject)', '(chủ ngữ mới)'],
   ['(commemorative)', '(để làm quà)'],
   ['(confirmation)', '(xác nhận)'],
   ['(occupation)', '(nghề nghiệp)'],
