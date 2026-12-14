@@ -831,7 +831,7 @@ export const n4Lesson41: Lesson = {
       },
       explanation: {
         en: 'に before てあげる can mark doing something as a gift or memorial.',
-        vi: 'に trước てあげる có thể chỉ làm gì như quà/kỷ niệm.'
+        vi: 'N に nói việc làm giúp hay vật tặng đó là quà gì, nhân dịp gì (quà mừng, quà lưu niệm...).'
       },
       examples: [
         {

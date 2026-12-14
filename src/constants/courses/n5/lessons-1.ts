@@ -876,7 +876,7 @@ export const n5Lesson1: Lesson = {
       title: { en: 'Asking who (だれ / どなた)', vi: 'Hỏi "ai" (だれ / どなた)' },
       explanation: {
         en: 'Ask who someone is with だれ. どなた is the polite version, used with あの方.',
-        vi: 'Hỏi ai đó là ai với だれ. どなた là cách nói lịch sự, dùng với あの方.'
+        vi: 'Dùng だれ để hỏi người đó là ai. どなた là cách nói lịch sự, dùng với あの方.'
       },
       explanationRuby: [{ base: '方', reading: 'かた' }],
       examples: [
@@ -897,7 +897,7 @@ export const n5Lesson1: Lesson = {
         highlights: ['は', 'です'],
         explanation: {
           en: 'Answer by naming the person or their role with N1 は N2 です.',
-          vi: 'Trả lời bằng cách nêu tên hoặc vai trò của người đó với N1 は N2 です.'
+          vi: 'Trả lời bằng N1 は N2 です, nêu tên hoặc vai trò của người đó.'
         },
         examples: [
           {
@@ -978,7 +978,7 @@ export const n5Lesson1: Lesson = {
       ],
       explanation: {
         en: 'Ask age with 何歳. おいくつ is the polite version.',
-        vi: 'Hỏi tuổi với 何歳. おいくつ là cách nói lịch sự.'
+        vi: 'Dùng 何歳 để hỏi tuổi. おいくつ là cách nói lịch sự.'
       },
       explanationRuby: [
         { base: '何', reading: 'なん' },

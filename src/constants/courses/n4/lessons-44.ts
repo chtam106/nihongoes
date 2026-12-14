@@ -580,7 +580,7 @@ export const n4Lesson44: Lesson = {
       title: { en: 'Easy to ~ (〜やすい)', vi: 'Dễ ~ (〜やすい)' },
       explanation: {
         en: 'Verb masu-stem + やすい means easy to do (volitional verbs) or prone to happen (non-volitional verbs). It conjugates like an i-adjective.',
-        vi: 'Động từ thể ます + やすい: với động từ ý chí nghĩa "dễ làm"; với động từ không ý chí nghĩa "dễ xảy ra". Chia như tính từ い.'
+        vi: 'Gốc ます + やすい: với động từ ý chí nghĩa "dễ làm"; với động từ không ý chí nghĩa "dễ xảy ra". Chia như tính từ い.'
       },
       explanationRuby: [],
       examples: [
@@ -699,7 +699,7 @@ export const n4Lesson44: Lesson = {
       },
       explanation: {
         en: 'Unlike 〜く/に なります (the subject changes), N を i-adj く します or N を na-adj に します means you deliberately change something. N を N に します sets an amount.',
-        vi: 'Khác với 〜く/に なります (chủ thể tự đổi), N を tính từ い く します hoặc N を tính từ な に します là làm cho đối tượng thay đổi. N を N に します đặt mức lượng.'
+        vi: 'Khác với 〜く/に なります (chủ thể tự thay đổi), N を tính từ い く します hoặc N を tính từ な に します là làm cho đối tượng thay đổi. N を N に します là đổi thành một mức, một số lượng nào đó.'
       },
       explanationRuby: [],
       examples: [

@@ -455,7 +455,7 @@ export const n4Lesson43: Lesson = {
       title: { en: 'Go and come back (V-te 来ます)', vi: 'Đi làm rồi về (V-te 来ます)' },
       explanation: {
         en: 'V-te 来ます means go somewhere, do the action, and return. Use で for the place of action (スーパーで) and から when bringing something from a place (台所から). N へ 行って 来ます omits the action; 出かけて 来ます omits the destination.',
-        vi: 'V-te 来ます: đi làm việc rồi quay lại. Dùng で cho nơi làm (スーパーで), から khi mang từ nơi đó (台所から). N へ 行って 来ます bỏ hành động; 出かけて 来ます bỏ đích.'
+        vi: 'V-te 来ます: đi làm việc gì rồi quay lại. Dùng で cho nơi làm việc đó (スーパーで), から khi mang thứ gì từ nơi đó về (台所から). Có thể không nói việc gì (N へ 行って 来ます) hoặc không nói nơi đến (出かけて 来ます).'
       },
       explanationRuby: [
         { base: '来', reading: 'き' },

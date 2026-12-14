@@ -665,7 +665,7 @@ export const n4Lesson38: Lesson = {
       title: { en: 'Nominalizing verbs with の', vi: 'Danh từ hóa động từ với の' },
       explanation: {
         en: 'Plain form + の turns an action into a noun phrase. It is more specific than a bare verb as the topic.',
-        vi: 'Nguyên dạng + の biến hành động thành cụm danh từ. Cụ thể hơn khi làm chủ đề so với chỉ dùng động từ.'
+        vi: 'Thể nguyên dạng + の biến hành động thành danh từ, để nó đứng được ở chỗ của danh từ trong câu.'
       },
       examples: [
         {
@@ -729,7 +729,7 @@ export const n4Lesson38: Lesson = {
       title: { en: 'の with skill/like adjectives', vi: 'の với tính từ thích/giỏi/dở' },
       explanation: {
         en: 'Use の when the adjective describes an activity. Adjectives include 好き, 嫌い, 上手, 下手, 得意, 苦手.',
-        vi: 'Dùng の khi tính từ mô tả hoạt động. Gồm 好き, 嫌い, 上手, 下手, 得意, 苦手.'
+        vi: 'Thêm の sau động từ khi tính từ nói về một hoạt động: 好き, 嫌い, 上手, 下手, 得意, 苦手.'
       },
       explanationRuby: [
         { base: '好', reading: 'す' },

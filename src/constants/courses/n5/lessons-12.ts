@@ -937,7 +937,7 @@ export const n5Lesson12: Lesson = {
       title: { en: 'Which is more? (どちら)', vi: 'Cái nào hơn? (どちら)' },
       explanation: {
         en: 'Ask which of two is more with N1 と N2 と どちらが adjective ですか. Answer with N の ほうが adjective です.',
-        vi: 'Hỏi trong hai cái cái nào hơn: N1 と N2 と どちらが tính từ ですか. Trả lời: N の ほうが tính từ です.'
+        vi: 'Hỏi cái nào hơn trong hai cái: N1 と N2 と どちらが tính từ ですか. Trả lời: N の ほうが tính từ です.'
       },
       examples: [
         {

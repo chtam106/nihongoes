@@ -762,13 +762,10 @@ export const n5Lesson21: Lesson = {
         vi: 'Sự kiện ở địa điểm (N で 〜が あります)'
       },
       explanation: {
-        en: 'N1 で N2 が あります: event N2 takes place at N1. When N2 is an event (a party, a meeting, a festival, an accident), the place takes で, not に. Compare うちに 犬が います (a dog is at home) with うちで パーティーが あります (there is a party at home).',
-        vi: 'N1 で N2 が あります: sự kiện N2 diễn ra ở N1. Khi N2 là một sự kiện (bữa tiệc, cuộc họp, lễ hội, tai nạn) thì nơi chốn dùng で, không dùng に. So sánh うちに 犬が います (ở nhà có con chó) với うちで パーティーが あります (ở nhà có tiệc).'
+        en: 'N1 で N2 が あります: event N2 takes place at N1. Use で for where an event (a party, a meeting, a festival, an accident) takes place, and に for where a person, animal or thing is. For example: うちで パーティーが あります (we are having a party at home), うちに 犬が います (we have a dog at home).',
+        vi: 'N1 で N2 が あります: sự kiện N2 diễn ra ở N1. Nói sự kiện (bữa tiệc, cuộc họp, lễ hội, tai nạn) diễn ra ở đâu thì dùng で; nói người, con vật hay đồ vật ở đâu thì dùng に. Ví dụ: うちで パーティーが あります (nhà tôi tổ chức tiệc), うちに 犬が います (nhà tôi có nuôi chó).'
       },
-      explanationRuby: [
-        { base: '犬', reading: 'いぬ' },
-        { base: '犬', reading: 'いぬ' }
-      ],
+      explanationRuby: [{ base: '犬', reading: 'いぬ' }],
       examples: [
         {
           jp: '明日 雪ちゃんの うちで パーティーが あります。',

@@ -604,7 +604,7 @@ export const n5Lesson13: Lesson = {
       title: { en: 'Want a thing (欲しい)', vi: 'Muốn có (欲しい)' },
       explanation: {
         en: 'Use が with 欲しい to say you want something. It conjugates like an i-adjective. Usually for your own wants or asking the listener - not a third person\u0027s desire.',
-        vi: 'Dùng が với 欲しい để nói muốn có gì. Chia như tính từ い. Thường dùng cho bản thân hoặc hỏi người đối thoại - không nói muốn của người thứ ba.'
+        vi: 'Dùng が với 欲しい để nói muốn có gì. Chia như tính từ い. Thường dùng cho bản thân hoặc để hỏi người đối diện, không dùng để nói mong muốn của người thứ ba.'
       },
       explanationRuby: [{ base: '欲', reading: 'ほ' }],
       examples: [

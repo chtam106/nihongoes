@@ -854,7 +854,7 @@ export const n5Lesson8: Lesson = {
       title: { en: 'Contrast with が', vi: 'Tương phản với が' },
       explanation: {
         en: 'が links two clauses with opposite meanings. With the same subject, a positive first clause often pairs with a negative second, or the reverse.',
-        vi: 'が nối hai mệnh đề có nghĩa đối lập. Cùng chủ ngữ thì mệnh đề khẳng định thường đi với mệnh đề phủ định, hoặc ngược lại.'
+        vi: 'が nối hai mệnh đề có nghĩa đối lập. Hai vế thường cùng chủ ngữ, một vế khẳng định và một vế phủ định.'
       },
       examples: [
         {

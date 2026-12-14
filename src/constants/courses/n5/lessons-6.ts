@@ -707,7 +707,7 @@ export const n5Lesson6: Lesson = {
       title: { en: 'Doing an activity (します)', vi: 'Làm một hoạt động (します)' },
       explanation: {
         en: 'します takes a wide range of nouns as its object: sports and games, gatherings and events, and everyday tasks. The sentence then means carrying out whatever the noun names.',
-        vi: 'します nhận rất nhiều danh từ làm tân ngữ: môn thể thao và game, các buổi tụ họp và sự kiện, cùng những việc thường ngày. Câu này diễn tả việc thực hiện đúng nội dung của danh từ đó.'
+        vi: 'します đi với rất nhiều danh từ làm tân ngữ: môn thể thao và game, các buổi tụ họp và sự kiện, cùng những việc thường ngày. N を します nghĩa là làm việc mà danh từ đó chỉ.'
       },
       examples: [
         {
@@ -1057,7 +1057,7 @@ export const n5Lesson6: Lesson = {
       title: { en: 'Inviting with ませんか', vi: 'Mời bằng ませんか' },
       explanation: {
         en: 'A negative question with ませんか invites the listener or suggests doing something. It sounds considerate because the negative form leaves the decision to them.',
-        vi: 'Câu hỏi phủ định với ませんか dùng để mời hoặc đề nghị người nghe làm việc gì. Cách nói này nghe lịch sự vì dạng phủ định để người nghe tự quyết định.'
+        vi: 'Câu hỏi phủ định với ませんか dùng để mời hoặc đề nghị người nghe làm việc gì. Dạng phủ định để người nghe tự quyết định, nên nghe lịch sự.'
       },
       examples: [
         {
@@ -1145,7 +1145,7 @@ export const n5Lesson6: Lesson = {
       title: { en: 'Proposing with ましょう', vi: 'Đề xuất bằng ましょう' },
       explanation: {
         en: "ましょう actively proposes doing something together, and is also how you accept an invitation. Compared with ませんか it pushes the plan more, so ませんか shows more respect for the listener's wishes.",
-        vi: 'ましょう chủ động đề xuất cùng làm việc gì, và cũng là cách nhận lời mời. So với ませんか thì nó thúc đẩy kế hoạch hơn, nên ませんか tôn trọng ý muốn của người nghe hơn.'
+        vi: 'ましょう chủ động rủ cùng làm việc gì, và cũng dùng để nhận lời mời. ませんか để người nghe tự quyết định, còn ましょう đẩy kế hoạch đi tới.'
       },
       examples: [
         {

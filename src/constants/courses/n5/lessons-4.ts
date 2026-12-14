@@ -826,7 +826,7 @@ export const n5Lesson4: Lesson = {
       title: { en: 'Verb questions', vi: 'Câu hỏi với động từ' },
       explanation: {
         en: 'Add か to make a yes/no question; word order stays the same. Put the question word where the answer goes. Repeat the verb in the answer - do not use そうです or ちがいます alone for verb questions.',
-        vi: 'Thêm か để hỏi có/không; trật tự câu giữ nguyên. Đặt từ để hỏi vào vị trí phần cần hỏi. Trả lời lặp lại động từ - không dùng một mình そうです hay ちがいます cho câu hỏi động từ.'
+        vi: 'Thêm か để hỏi có/không; trật tự câu giữ nguyên. Từ để hỏi đặt vào đúng chỗ của phần cần hỏi. Khi trả lời thì nhắc lại động từ; câu hỏi có động từ không trả lời bằng そうです hay ちがいます.'
       },
       examples: [
         {
@@ -963,7 +963,7 @@ export const n5Lesson4: Lesson = {
       title: { en: 'From ~ to ~ (から / まで)', vi: 'Từ ~ đến ~ (から / まで)' },
       explanation: {
         en: 'から marks the start and まで the end of a time or place range. They can be used together or alone. With nouns and です, state opening hours or a time span.',
-        vi: 'から đánh dấu điểm bắt đầu, まで điểm kết thúc (thời gian hoặc nơi chốn). Có thể dùng riêng hoặc kết hợp. Với danh từ + です, nêu giờ mở cửa hoặc khoảng thời gian.'
+        vi: 'から đánh dấu điểm bắt đầu, まで điểm kết thúc (thời gian hoặc nơi chốn). Có thể dùng riêng hoặc kết hợp. Cũng có thể đứng ngay trước です để nói giờ mở cửa hoặc khoảng thời gian.'
       },
       examples: [
         {

@@ -542,7 +542,7 @@ export const n4Lesson42: Lesson = {
           meaning: { en: "Aren't you saving money?", vi: 'Anh không để dành tiền à?' },
           ruby: [
             { base: '貯', reading: 'ちょ' },
-            { base: '金', reading: 'かな' }
+            { base: '金', reading: 'きん' }
           ]
         },
         {
@@ -555,7 +555,7 @@ export const n4Lesson42: Lesson = {
           },
           ruby: [
             { base: '貯', reading: 'ちょ' },
-            { base: '金', reading: 'かな' },
+            { base: '金', reading: 'きん' },
             { base: '考', reading: 'かんが' }
           ]
         },
@@ -569,7 +569,7 @@ export const n4Lesson42: Lesson = {
             { base: '半', reading: 'はん' },
             { base: '分', reading: 'ぶん' },
             { base: '貯', reading: 'ちょ' },
-            { base: '金', reading: 'かな' }
+            { base: '金', reading: 'きん' }
           ]
         },
         {
@@ -584,7 +584,7 @@ export const n4Lesson42: Lesson = {
             { base: '半', reading: 'はん' },
             { base: '分', reading: 'ぶん' },
             { base: '貯', reading: 'ちょ' },
-            { base: '金', reading: 'かな' }
+            { base: '金', reading: 'きん' }
           ]
         },
         {
@@ -637,7 +637,7 @@ export const n4Lesson42: Lesson = {
             { base: '育', reading: 'いく' },
             { base: '費', reading: 'ひ' },
             { base: '貯', reading: 'ちょ' },
-            { base: '金', reading: 'かな' },
+            { base: '金', reading: 'きん' },
             { base: '残', reading: 'のこ' }
           ]
         }
@@ -700,7 +700,7 @@ export const n4Lesson42: Lesson = {
             { base: '店', reading: 'みせ' },
             { base: '持', reading: 'も' },
             { base: '貯', reading: 'ちょ' },
-            { base: '金', reading: 'かな' }
+            { base: '金', reading: 'きん' }
           ]
         },
         {
@@ -807,7 +807,7 @@ export const n4Lesson42: Lesson = {
         { base: '立', reading: 'た' },
         { base: '時', reading: 'じ' },
         { base: '間', reading: 'かん' },
-        { base: '金', reading: 'かな' },
+        { base: '金', reading: 'かね' },
         { base: '適', reading: 'てき' },
         { base: '使', reading: 'つか' },
         { base: '便', reading: 'べん' },
@@ -816,7 +816,7 @@ export const n4Lesson42: Lesson = {
         { base: '立', reading: 'た' },
         { base: '時', reading: 'じ' },
         { base: '間', reading: 'かん' },
-        { base: '金', reading: 'かな' },
+        { base: '金', reading: 'かね' },
         { base: '適', reading: 'てき' }
       ],
       examples: [
@@ -914,25 +914,25 @@ export const n4Lesson42: Lesson = {
       title: { en: 'Quantifier emphasis (は / も)', vi: 'Nhấn mức lượng (は / も)' },
       explanation: {
         en: 'After a quantifier, は marks a minimum amount the speaker emphasizes; も marks that the speaker feels the amount is large: 半分は 貯金する → at least half; 半分も 貯金する → as much as half (surprise).',
-        vi: 'Sau lượng từ, は nhấn mức tối thiểu; も thể hiện người nói cảm thấy số lượng lớn: 半分は 貯金する → ít nhất một nửa; 半分も 貯金する → tới nửa luôn (ngạc nhiên).'
+        vi: 'Sau lượng từ, は nêu mức tối thiểu: 半分は 貯金する (để dành ít nhất một nửa); も cho thấy người nói thấy con số lớn: 半分も 貯金する (để dành tới tận một nửa).'
       },
       explanationRuby: [
         { base: '半', reading: 'はん' },
         { base: '分', reading: 'ぶん' },
         { base: '貯', reading: 'ちょ' },
-        { base: '金', reading: 'かな' },
+        { base: '金', reading: 'きん' },
         { base: '半', reading: 'はん' },
         { base: '分', reading: 'ぶん' },
         { base: '貯', reading: 'ちょ' },
-        { base: '金', reading: 'かな' },
+        { base: '金', reading: 'きん' },
         { base: '半', reading: 'はん' },
         { base: '分', reading: 'ぶん' },
         { base: '貯', reading: 'ちょ' },
-        { base: '金', reading: 'かな' },
+        { base: '金', reading: 'きん' },
         { base: '半', reading: 'はん' },
         { base: '分', reading: 'ぶん' },
         { base: '貯', reading: 'ちょ' },
-        { base: '金', reading: 'かな' }
+        { base: '金', reading: 'きん' }
       ],
       examples: [
         {
@@ -961,7 +961,7 @@ export const n4Lesson42: Lesson = {
             { base: '半', reading: 'はん' },
             { base: '分', reading: 'ぶん' },
             { base: '貯', reading: 'ちょ' },
-            { base: '金', reading: 'かな' }
+            { base: '金', reading: 'きん' }
           ]
         }
       ]

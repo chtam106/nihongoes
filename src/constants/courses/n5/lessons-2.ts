@@ -708,7 +708,7 @@ export const n5Lesson2: Lesson = {
         highlights: ['は', 'です'],
         explanation: {
           en: 'Answer by naming the thing with the affirmative sentence: (これ / それ) は ～です.',
-          vi: 'Trả lời bằng cách gọi tên vật đó với câu khẳng định: (これ / それ) は ～です.'
+          vi: 'Trả lời bằng tên của vật đó: (これ / それ) は ～です.'
         },
         examples: [
           {
@@ -761,7 +761,7 @@ export const n5Lesson2: Lesson = {
       title: { en: 'Yes and no for a noun sentence', vi: 'Trả lời có/không cho câu danh từ' },
       explanation: {
         en: 'Answer a noun yes/no question with はい、そうです. For "no", そうではありません is uncommon; say 違います, or give the right noun.',
-        vi: 'Câu hỏi danh từ đúng/sai thì trả lời はい、そうです. Phủ định ít dùng そうではありません; nói 違います, hoặc nêu đúng danh từ đó.'
+        vi: 'Với câu hỏi có/không về danh từ, nếu đúng thì trả lời はい、そうです. Nếu sai thì ít khi nói そうではありません, mà nói 違います hoặc nêu đúng danh từ đó.'
       },
       explanationRuby: [{ base: '違', reading: 'ちが' }],
       examples: [
@@ -823,7 +823,7 @@ export const n5Lesson2: Lesson = {
       title: { en: 'Choosing between two options', vi: 'Chọn một trong hai' },
       explanation: {
         en: 'Line up two questions with か to make the listener pick one. Answer with the chosen option, not はい or いいえ.',
-        vi: 'Xếp hai câu hỏi với か để người nghe chọn một. Trả lời bằng phương án đã chọn, không dùng はい hay いいえ.'
+        vi: 'Đặt hai câu hỏi có か liền nhau để người nghe chọn một. Trả lời bằng phương án đã chọn, không dùng はい hay いいえ.'
       },
       examples: [
         {
