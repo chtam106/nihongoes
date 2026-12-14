@@ -584,10 +584,17 @@ export const n4Lesson27: Lesson = {
       highlights: ['られる'],
       title: { en: 'Potential verbs', vi: 'Động từ thể khả năng' },
       explanation: {
-        en: 'The potential form means "can do". Group I: change the sound before ます from the い row to the え row: 書きます→書けます, 話します→話せます. Group II: drop ます and add られます: 食べます→食べられます. Group III: 来ます→来られます (read こられます), します→できます. Potential verbs conjugate like Group II. わかります already implies ability, so わかれます is not used.',
-        vi: 'Thể khả năng nghĩa "có thể làm". Nhóm I: đổi âm trước ます từ hàng い sang hàng え: 書きます→書けます, 話します→話せます. Nhóm II: bỏ ます, thêm られます: 食べます→食べられます. Nhóm III: 来ます→来られます (đọc là こられます), します→できます. Động từ thể khả năng chia tiếp như nhóm II. わかります đã mang nghĩa khả năng, không dùng わかれます.'
+        en: 'The potential form means "can do": a person\'s ability (日本語が 話せます) or something possible in a situation (この 銀行で ドルが 換えられます).\n- Group I: change the sound before ます from the い row to the え row (書きます → 書けます, 話します → 話せます).\n- Group II: drop ます, add られます (食べます → 食べられます).\n- Group III: 来ます → 来られます, します → できます.\nPotential verbs then conjugate like Group II (書ける, 書けない, 書けて). The object takes が instead of を (日本語を 話します → 日本語が 話せます); other particles stay the same. わかります already means "can understand", so わかれます is not used.',
+        vi: 'Thể khả năng nghĩa "có thể làm": năng lực của một người (日本語が 話せます) hoặc việc làm được trong một hoàn cảnh (この 銀行で ドルが 換えられます).\n- Nhóm I: đổi âm trước ます từ hàng い sang hàng え (書きます → 書けます, 話します → 話せます).\n- Nhóm II: bỏ ます, thêm られます (食べます → 食べられます).\n- Nhóm III: 来ます → 来られます, します → できます.\nĐộng từ thể khả năng chia tiếp như nhóm II (書ける, 書けない, 書けて). Tân ngữ đổi từ を sang が (日本語を 話します → 日本語が 話せます), các trợ từ khác giữ nguyên. わかります đã mang nghĩa "hiểu được", nên không nói わかれます.'
       },
       explanationRuby: [
+        { base: '日', reading: 'に' },
+        { base: '本', reading: 'ほん' },
+        { base: '語', reading: 'ご' },
+        { base: '話', reading: 'はな' },
+        { base: '銀', reading: 'ぎん' },
+        { base: '行', reading: 'こう' },
+        { base: '換', reading: 'か' },
         { base: '書', reading: 'か' },
         { base: '書', reading: 'か' },
         { base: '話', reading: 'はな' },
@@ -595,7 +602,18 @@ export const n4Lesson27: Lesson = {
         { base: '食', reading: 'た' },
         { base: '食', reading: 'た' },
         { base: '来', reading: 'き' },
-        { base: '来', reading: 'こ' }
+        { base: '来', reading: 'こ' },
+        { base: '書', reading: 'か' },
+        { base: '書', reading: 'か' },
+        { base: '書', reading: 'か' },
+        { base: '日', reading: 'に' },
+        { base: '本', reading: 'ほん' },
+        { base: '語', reading: 'ご' },
+        { base: '話', reading: 'はな' },
+        { base: '日', reading: 'に' },
+        { base: '本', reading: 'ほん' },
+        { base: '語', reading: 'ご' },
+        { base: '話', reading: 'はな' }
       ],
       examples: [
         {
@@ -626,18 +644,12 @@ export const n4Lesson27: Lesson = {
       ],
       answers: {
         explanation: {
-          en: 'With potential verbs the object marker changes from を to が. For example: 日本語を 話します → 日本語が 話せます.',
-          vi: 'Với động từ khả năng, tân ngữ đổi từ を sang が. Ví dụ: 日本語を 話します → 日本語が 話せます.'
+          en: 'Answer with the potential form: はい、読めます / いいえ、読めません.',
+          vi: 'Trả lời bằng thể khả năng: はい、読めます / いいえ、読めません.'
         },
         explanationRuby: [
-          { base: '日', reading: 'に' },
-          { base: '本', reading: 'ほん' },
-          { base: '語', reading: 'ご' },
-          { base: '話', reading: 'はな' },
-          { base: '日', reading: 'に' },
-          { base: '本', reading: 'ほん' },
-          { base: '語', reading: 'ご' },
-          { base: '話', reading: 'はな' }
+          { base: '読', reading: 'よ' },
+          { base: '読', reading: 'よ' }
         ],
         examples: [
           {
@@ -815,21 +827,36 @@ export const n4Lesson27: Lesson = {
           ]
         },
         {
-          jp: '法隆寺は 607年に 建てられました。',
-          romaji: 'Hōryūji wa 607-nen ni tateraremashita.',
-          meaning: {
-            en: 'Hōryūji Temple was built in the year 607.',
-            vi: 'Chùa Hōryūji được xây năm 607.'
-          },
-          ruby: [
-            { base: '法', reading: 'ほう' },
-            { base: '隆', reading: 'りゅう' },
-            { base: '寺', reading: 'じ' },
-            { base: '年', reading: 'ねん' },
-            { base: '建', reading: 'た' }
-          ]
+          jp: '晩ごはんが できましたよ。',
+          romaji: 'Bangohan ga dekimashita yo.',
+          meaning: { en: 'Dinner is ready.', vi: 'Cơm tối xong rồi đấy.' },
+          ruby: [{ base: '晩', reading: 'ばん' }]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: 'クリーニングは いつ できますか。',
+            romaji: 'Kurīningu wa itsu dekimasu ka.',
+            meaning: {
+              en: 'When will the dry cleaning be ready?',
+              vi: 'Đồ giặt khi nào thì xong ạ?'
+            },
+            dialogueGroup: 'qa-27-3-1'
+          },
+          {
+            jp: '……土曜日に できます。',
+            romaji: '...Doyōbi ni dekimasu.',
+            meaning: { en: '...It will be ready on Saturday.', vi: '...Thứ bảy là xong.' },
+            ruby: [
+              { base: '土', reading: 'ど' },
+              { base: '曜', reading: 'よう' },
+              { base: '日', reading: 'び' }
+            ],
+            dialogueGroup: 'qa-27-3-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'N しか V-negative',
@@ -923,17 +950,19 @@ export const n4Lesson27: Lesson = {
           ]
         },
         {
-          jp: 'この マンションでは 鳥や 小さな 魚しか 飼えません。',
-          romaji: 'Kono manshon de wa tori ya chiisana sakana shika kaemasen.',
+          jp: '平日は 忙しいですが、週末は 暇です。',
+          romaji: 'Heijitsu wa isogashii desu ga, shūmatsu wa hima desu.',
           meaning: {
-            en: 'In this apartment building you can only keep birds or small fish.',
-            vi: 'Ở chung cư này chỉ nuôi được chim hoặc cá nhỏ.'
+            en: "I'm busy on weekdays, but free at the weekend.",
+            vi: 'Ngày thường thì tôi bận, còn cuối tuần thì rảnh.'
           },
           ruby: [
-            { base: '鳥', reading: 'とり' },
-            { base: '小', reading: 'ちい' },
-            { base: '魚', reading: 'さかな' },
-            { base: '飼', reading: 'か' }
+            { base: '平', reading: 'へい' },
+            { base: '日', reading: 'じつ' },
+            { base: '忙', reading: 'いそが' },
+            { base: '週', reading: 'しゅう' },
+            { base: '末', reading: 'まつ' },
+            { base: '暇', reading: 'ひま' }
           ]
         }
       ]
@@ -997,6 +1026,20 @@ export const n4Lesson27: Lesson = {
             { base: '東', reading: 'とう' },
             { base: '京', reading: 'きょう' },
             { base: '見', reading: 'み' }
+          ]
+        },
+        {
+          jp: 'この マンションでは 鳥や 小さな 魚しか 飼えません。',
+          romaji: 'Kono manshon de wa tori ya chiisana sakana shika kaemasen.',
+          meaning: {
+            en: 'In this apartment building you can only keep birds or small fish.',
+            vi: 'Ở chung cư này chỉ nuôi được chim hoặc cá nhỏ.'
+          },
+          ruby: [
+            { base: '鳥', reading: 'とり' },
+            { base: '小', reading: 'ちい' },
+            { base: '魚', reading: 'さかな' },
+            { base: '飼', reading: 'か' }
           ]
         }
       ]
