@@ -646,7 +646,7 @@ export const n4Lesson31: Lesson = {
       title: { en: 'Ongoing intention (〜と思っています)', vi: 'Ý định đã có (〜と思っています)' },
       explanation: {
         en: 'Volitional + と思っています expresses a plan formed earlier that continues now. Use と思います for a decision just made.',
-        vi: 'Thể ý định + と思っています diễn tả kế hoạch đã hình thành và vẫn giữ. と思います dùng khi vừa quyết định.'
+        vi: 'Thể ý định + と思っています nói ý định đã có từ trước và vẫn đang giữ. と思います dùng khi vừa mới quyết định.'
       },
       explanationRuby: [
         { base: '思', reading: 'おも' },

@@ -643,7 +643,7 @@ export const n4Lesson46: Lesson = {
       title: { en: 'Should be, expected to (はずです)', vi: 'Chắc là, lẽ ra (はずです)' },
       explanation: {
         en: 'Plain form + はずです expresses a logical expectation based on evidence. Negative: はずがありません / はずが ない.',
-        vi: 'Thể thường + はずです diễn tả kỳ vọng hợp lý dựa trên bằng chứng. Phủ định: はずがありません / はずが ない.'
+        vi: 'Thể thường + はずです: chắc chắn là, lẽ ra là. Người nói suy ra từ căn cứ có sẵn. Phủ định: はずがありません / はずが ない.'
       },
       examples: [
         {

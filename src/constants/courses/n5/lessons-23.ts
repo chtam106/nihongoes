@@ -551,7 +551,7 @@ export const n5Lesson23: Lesson = {
       title: { en: 'Natural result (〜と)', vi: 'Kết quả tất yếu (〜と)' },
       explanation: {
         en: 'Dictionary form + と expresses a natural, automatic result. It is not a personal choice but what always happens.',
-        vi: 'Thể từ điển + と diễn tả kết quả tất yếu. Không phải ý muốn cá nhân mà là điều luôn xảy ra.'
+        vi: 'Thể nguyên dạng + と: hễ A thì B. B là kết quả tất yếu, luôn xảy ra, không phải ý muốn của người nói.'
       },
       examples: [
         {

@@ -663,7 +663,7 @@ export const n4Lesson32: Lesson = {
       title: { en: 'Advice (〜ほうがいいです)', vi: 'Lời khuyên (〜ほうがいいです)' },
       explanation: {
         en: 'Ta-form or nai-form + ほうが いいです gives advice or a warning. For lighter suggestions use 〜たら いいです (Lesson 26).',
-        vi: 'Thể た hoặc ない + ほうが いいです khuyên hoặc cảnh báo. Gợi ý nhẹ hơn dùng 〜たら いいです (Bài 26).'
+        vi: 'Thể た hoặc ない + ほうが いいです khuyên hoặc cảnh báo. Muốn gợi ý nhẹ hơn thì dùng 〜たら いいです (Bài 26).'
       },
       examples: [
         {
@@ -863,7 +863,7 @@ export const n4Lesson32: Lesson = {
       title: { en: 'Let us do (〜ましょう)', vi: 'Hãy làm (〜ましょう)' },
       explanation: {
         en: 'V-ます + ましょう states the speaker will do something (more decisive than 〜ましょうか). For example: ちょっと 調べましょう.',
-        vi: 'V-ます + ましょう nói người nói sẽ làm (quyết đoán hơn 〜ましょうか). Ví dụ: ちょっと 調べましょう.'
+        vi: 'Gốc ます + ましょう còn dùng khi người nói tự nhận sẽ làm việc gì đó, dứt khoát hơn 〜ましょうか. Ví dụ: ちょっと 調べましょう.'
       },
       explanationRuby: [{ base: '調', reading: 'しら' }],
       examples: []

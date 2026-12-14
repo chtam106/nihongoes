@@ -624,7 +624,7 @@ export const n4Lesson37: Lesson = {
       },
       explanation: {
         en: 'Someone does something to something you own. Often implies annoyance; for a favor use てくれる instead.',
-        vi: 'Ai làm gì với đồ bạn sở hữu. Thường mang cảm giác phiền; việc được giúp dùng てくれる.'
+        vi: 'Dùng khi ai đó làm gì với đồ vật hay người thân của mình, thường gây phiền cho mình. Nếu là được giúp thì dùng 〜て くれます.'
       },
       examples: [
         {
@@ -672,7 +672,7 @@ export const n4Lesson37: Lesson = {
       title: { en: 'Passive for events (no agent)', vi: 'Bị động sự kiện (không nêu tác nhân)' },
       explanation: {
         en: 'Focus on the event, not who did it. Natural phenomena and public events fit well.',
-        vi: 'Nhấn sự việc, không nêu ai làm. Hiện tượng tự nhiên và sự kiện công cộng rất phù hợp.'
+        vi: 'Khi chỉ cần nói sự việc, không cần nói ai làm, thì dùng bị động. Hay gặp khi nói về sự kiện, công trình, sản phẩm.'
       },
       examples: [
         {
@@ -789,7 +789,7 @@ export const n4Lesson37: Lesson = {
       title: { en: 'Location particles', vi: 'Trợ từ vị trí' },
       explanation: {
         en: 'の links a place noun to a position. に marks the destination for entering.',
-        vi: 'の nối danh từ địa điểm với vị trí. に chỉ hướng vào.'
+        vi: 'N1 の + từ chỉ vị trí nói vị trí so với N1. Thêm に để chỉ nơi đi vào hoặc đặt vào.'
       },
       examples: [
         {

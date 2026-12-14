@@ -592,7 +592,7 @@ export const n5Lesson7: Lesson = {
       answers: {
         explanation: {
           en: 'Ask which tool or method with 何で. Answer with the tool + で.',
-          vi: 'Hỏi bằng công cụ hay cách thức nào với 何で. Trả lời bằng công cụ + で.'
+          vi: 'Dùng 何で để hỏi làm bằng công cụ hay cách gì. Trả lời bằng công cụ + で.'
         },
         explanationRuby: [{ base: '何', reading: 'なん' }],
         highlights: ['何', 'で', 'か'],
@@ -963,7 +963,7 @@ export const n5Lesson7: Lesson = {
       title: { en: 'Dropping particles in speech', vi: 'Lược trợ từ khi nói' },
       explanation: {
         en: 'In casual conversation は and を are often left out when the link between the sentences already makes the meaning clear.',
-        vi: 'Trong hội thoại thân mật, は và を thường được lược khi quan hệ giữa các câu đã làm rõ ý.'
+        vi: 'Trong hội thoại thân mật, は và を thường được lược khi nghĩa vẫn rõ.'
       },
       examples: [
         {

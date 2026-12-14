@@ -402,7 +402,7 @@ export const n5Lesson22: Lesson = {
       title: { en: 'Relative clauses', vi: 'Mệnh đề quan hệ' },
       explanation: {
         en: 'A clause in plain form before a noun works like "who/which/that" in English.',
-        vi: 'Mệnh đề thể thường đứng trước danh từ tương đương "người/cái mà...".'
+        vi: 'Mệnh đề ở thể thường đứng trước danh từ để bổ nghĩa, giống "người/cái mà..." trong tiếng Việt.'
       },
       examples: [
         {

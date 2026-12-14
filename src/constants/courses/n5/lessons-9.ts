@@ -1043,7 +1043,7 @@ export const n5Lesson9: Lesson = {
       title: { en: 'Asking why (どうして)', vi: 'Hỏi tại sao (どうして)' },
       explanation: {
         en: 'どうして asks for a reason. Answer with a reason clause ending in から. To ask about something just mentioned, use どうしてですか without repeating the statement.',
-        vi: 'どうして hỏi lý do. Trả lời bằng mệnh đề lý do kết thúc bằng から. Hỏi về điều vừa nói, dùng どうしてですか mà không nhắc lại câu.'
+        vi: 'どうして hỏi lý do. Trả lời bằng mệnh đề lý do kết thúc bằng から. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu.'
       },
       examples: [
         {

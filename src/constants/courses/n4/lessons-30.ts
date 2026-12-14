@@ -685,7 +685,7 @@ export const n4Lesson30: Lesson = {
       title: { en: 'Prepare in advance (V-ておきます)', vi: 'Chuẩn bị trước (V-ておきます)' },
       explanation: {
         en: 'V-ておきます means doing something in advance or keeping a state ready. Colloquially contracts to 〜とく/〜どく.',
-        vi: 'V-ておきます: làm trước hoặc giữ trạng thái sẵn sàng. Khẩu ngữ rút thành 〜とく/〜どく.'
+        vi: 'V-ておきます: làm sẵn trước để chuẩn bị, hoặc để nguyên như thế. Khi nói chuyện thường rút gọn thành 〜とく/〜どく.'
       },
       examples: [
         {
@@ -738,7 +738,7 @@ export const n4Lesson30: Lesson = {
       title: { en: 'Still continuing (まだ)', vi: 'Vẫn còn (まだ)' },
       explanation: {
         en: 'まだ before an affirmative verb or 〜ています means the action or state is still continuing.',
-        vi: 'まだ trước khẳng định hoặc 〜ています nghĩa hành động/trạng thái vẫn tiếp diễn.'
+        vi: 'まだ + câu khẳng định (thường là 〜ています): vẫn còn, việc đó vẫn đang tiếp diễn.'
       },
       examples: [
         {
@@ -823,7 +823,7 @@ export const n4Lesson30: Lesson = {
       title: { en: 'Particle + も emphasis', vi: 'Trợ từ + も nhấn mạnh' },
       explanation: {
         en: 'When も combines with a noun that already has a particle, が and を drop but others stay. For example: ほかにも, どこ [へ] も 行きません.',
-        vi: 'Khi も kết hợp với danh từ đã có trợ từ, が và を lược bỏ; trợ từ khác giữ lại. Ví dụ: ほかにも, どこ [へ] も 行きません.'
+        vi: 'Khi thêm も vào danh từ đã có trợ từ: が và を bị bỏ, trợ từ khác giữ lại và も đứng sau. Ví dụ: ほかにも, どこ [へ] も 行きません.'
       },
       explanationRuby: [{ base: '行', reading: 'い' }],
       examples: [

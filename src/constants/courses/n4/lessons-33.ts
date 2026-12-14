@@ -1011,7 +1011,7 @@ export const n4Lesson33: Lesson = {
       },
       explanation: {
         en: 'Polite request to relay a message.',
-        vi: 'Nhờ chuyển lời lịch sự.'
+        vi: 'Dùng để lịch sự nhờ người nghe chuyển lời cho người khác.'
       },
       examples: [
         {

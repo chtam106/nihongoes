@@ -661,7 +661,7 @@ export const n4Lesson29: Lesson = {
       title: { en: 'Resulting states (V-ています)', vi: 'Trạng thái kết quả (V-ています)' },
       explanation: {
         en: 'For intransitive change-of-state verbs, V-ています describes the current result. Use が for immediate observation; は when the topic is already established.',
-        vi: 'Với động từ tự động biểu thị biến đổi, V-ています mô tả trạng thái hiện tại. Dùng が khi quan sát trực tiếp; は khi chủ đề đã rõ.'
+        vi: 'Với nội động từ chỉ sự thay đổi, V-ています tả trạng thái hiện tại. Dùng が khi tả điều đang thấy trước mắt, dùng は khi sự vật đã là chủ đề.'
       },
       examples: [
         {
@@ -741,7 +741,7 @@ export const n4Lesson29: Lesson = {
       },
       explanation: {
         en: 'V-てしまいました can mean finishing completely. It can also express regret or something done unintentionally.',
-        vi: 'V-てしまいました có thể nghĩa làm xong hẳn. Cũng diễn tả tiếc nuối hoặc việc xảy ra ngoài ý muốn.'
+        vi: 'V-てしまいました nghĩa là đã làm xong hẳn. Cũng diễn tả tiếc nuối hoặc việc xảy ra ngoài ý muốn.'
       },
       examples: [
         {
@@ -813,7 +813,7 @@ export const n4Lesson29: Lesson = {
       title: { en: 'Destination with に', vi: 'Đích đến với に' },
       explanation: {
         en: 'に can replace へ to mark a destination with 行きます, 来ます, and 帰ります.',
-        vi: 'に có thể thay へ đánh dấu đích đến với 行きます, 来ます, 帰ります.'
+        vi: 'Với 行きます, 来ます, 帰ります, có thể dùng に thay cho へ để chỉ nơi đến.'
       },
       explanationRuby: [
         { base: '行', reading: 'い' },
@@ -924,7 +924,7 @@ export const n4Lesson29: Lesson = {
       title: { en: 'Discovery (ありました)', vi: 'Tìm thấy (ありました)' },
       explanation: {
         en: 'ありました can report that the speaker has just found something: [かばんが] ありましたよ.',
-        vi: 'ありました báo người nói vừa tìm thấy: [かばんが] ありましたよ.'
+        vi: 'ありました dùng khi vừa tìm thấy thứ đang tìm: [かばんが] ありましたよ.'
       },
       examples: [
         {

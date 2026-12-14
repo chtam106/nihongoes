@@ -464,7 +464,7 @@ export const n4Lesson48: Lesson = {
       },
       explanation: {
         en: 'With an intransitive base verb, mark the person with を. With a transitive base verb, mark the person with に and the object with を. When movement passes through a place marked by を, the causee takes に.',
-        vi: 'Với động từ nội động, đối tượng bị sai khiến dùng を. Với động từ ngoại động, người dùng に, tân ngữ dùng を. Khi di chuyển qua nơi chấm を, người bị sai khiến dùng に.'
+        vi: 'Với nội động từ, người bị sai khiến dùng を. Với ngoại động từ, người dùng に, tân ngữ dùng を. Nếu câu đã có を chỉ nơi đi qua, người bị sai khiến dùng に.'
       },
       examples: [
         {
