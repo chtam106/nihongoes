@@ -787,24 +787,27 @@ export const n4Lesson30: Lesson = {
         en: 'とか lists examples like や but is more colloquial and can follow the last item.',
         vi: 'とか liệt kê ví dụ như や nhưng khẩu ngữ hơn và có thể đứng sau mục cuối.'
       },
-      examples: [
-        {
-          jp: 'どんな スポーツを して いますか。',
-          romaji: 'Donna supōtsu o shite imasu ka.',
-          meaning: { en: 'What sports do you play?', vi: 'Anh/chị chơi môn gì?' },
-          dialogueGroup: 'qa-4-30'
-        },
-        {
-          jp: 'テニスとか 水泳とか……。',
-          romaji: 'Tenisu toka suiei toka…….',
-          meaning: { en: 'Things like tennis and swimming...', vi: 'Ten-nít, bơi lội, v.v...' },
-          ruby: [
-            { base: '水', reading: 'すい' },
-            { base: '泳', reading: 'えい' }
-          ],
-          dialogueGroup: 'qa-4-30'
-        }
-      ]
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'どんな スポーツを して いますか。',
+            romaji: 'Donna supōtsu o shite imasu ka.',
+            meaning: { en: 'What sports do you play?', vi: 'Anh/chị chơi môn gì?' },
+            dialogueGroup: 'qa-30-4-1'
+          },
+          {
+            jp: 'テニスとか 水泳とか……。',
+            romaji: 'Tenisu toka suiei toka…….',
+            meaning: { en: 'Things like tennis and swimming...', vi: 'Ten-nít, bơi lội, v.v...' },
+            ruby: [
+              { base: '水', reading: 'すい' },
+              { base: '泳', reading: 'えい' }
+            ],
+            dialogueGroup: 'qa-30-4-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'Trợ từ + も',

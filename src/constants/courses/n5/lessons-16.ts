@@ -1122,63 +1122,63 @@ export const n5Lesson16: Lesson = {
       highlights: ['どうやって'],
       title: { en: 'How to do (どうやって V)', vi: 'Làm sao để ~ (どうやって V)' },
       explanation: {
-        en: 'どうやって asks about the method or means. Answer with transport or steps.',
-        vi: 'どうやって hỏi cách thức hoặc phương tiện. Trả lời bằng phương tiện hoặc các bước.'
+        en: 'どうやって asks about the method or means.',
+        vi: 'どうやって hỏi cách thức hoặc phương tiện.'
       },
-      explanationRuby: [{ base: '行', reading: 'い' }],
-      examples: [
-        {
-          jp: '大学前まで どうやって 行きますか。',
-          romaji: 'Daigakumae made dō yatte ikimasu ka.',
-          meaning: {
-            en: 'How do you get to Daigakumae?',
-            vi: 'Làm sao để đến Daigakumae?'
-          },
-          dialogueGroup: 'route',
-          ruby: [
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' },
-            { base: '前', reading: 'まえ' },
-            { base: '行', reading: 'い' }
-          ]
+      examples: [],
+      answers: {
+        explanation: {
+          en: 'Answer with transport or steps.',
+          vi: 'Trả lời bằng phương tiện hoặc các bước.'
         },
-        {
-          jp: '電車に 乗って、バスに 乗り換えます。',
-          romaji: 'Densha ni notte, basu ni norikaemasu.',
-          meaning: {
-            en: 'I take a train and transfer to a bus.',
-            vi: 'Tôi lên tàu điện rồi chuyển sang xe buýt.'
+        examples: [
+          {
+            jp: '大学前まで どうやって 行きますか。',
+            romaji: 'Daigakumae made dō yatte ikimasu ka.',
+            meaning: { en: 'How do you get to Daigakumae?', vi: 'Làm sao để đến Daigakumae?' },
+            ruby: [
+              { base: '大', reading: 'だい' },
+              { base: '学', reading: 'がく' },
+              { base: '前', reading: 'まえ' },
+              { base: '行', reading: 'い' }
+            ],
+            dialogueGroup: 'qa-16-6-1'
           },
-          dialogueGroup: 'route',
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '乗', reading: 'の' },
-            { base: '乗', reading: 'の' },
-            { base: '換', reading: 'か' }
-          ]
-        },
-        {
-          jp: 'お金を どうやって 下ろしますか。',
-          romaji: 'Okane o dō yatte oroshimasu ka.',
-          meaning: {
-            en: 'How do you withdraw money?',
-            vi: 'Rút tiền bằng cách nào?'
+          {
+            jp: '電車に 乗って、バスに 乗り換えます。',
+            romaji: 'Densha ni notte, basu ni norikaemasu.',
+            meaning: {
+              en: 'I take a train and transfer to a bus.',
+              vi: 'Tôi lên tàu điện rồi chuyển sang xe buýt.'
+            },
+            ruby: [
+              { base: '電', reading: 'でん' },
+              { base: '車', reading: 'しゃ' },
+              { base: '乗', reading: 'の' },
+              { base: '乗', reading: 'の' },
+              { base: '換', reading: 'か' }
+            ],
+            dialogueGroup: 'qa-16-6-1'
           },
-          dialogueGroup: 'atm',
-          ruby: [
-            { base: '金', reading: 'かね' },
-            { base: '下', reading: 'お' }
-          ]
-        },
-        {
-          jp: 'ATMで 下ろします。',
-          romaji: 'ATM de oroshimasu.',
-          meaning: { en: 'I withdraw it at an ATM.', vi: 'Tôi rút ở máy ATM.' },
-          dialogueGroup: 'atm',
-          ruby: [{ base: '下', reading: 'お' }]
-        }
-      ]
+          {
+            jp: 'お金を どうやって 下ろしますか。',
+            romaji: 'Okane o dō yatte oroshimasu ka.',
+            meaning: { en: 'How do you withdraw money?', vi: 'Rút tiền bằng cách nào?' },
+            ruby: [
+              { base: '金', reading: 'かね' },
+              { base: '下', reading: 'お' }
+            ],
+            dialogueGroup: 'qa-16-6-2'
+          },
+          {
+            jp: 'ATMで 下ろします。',
+            romaji: 'ATM de oroshimasu.',
+            meaning: { en: 'I withdraw it at an ATM.', vi: 'Tôi rút ở máy ATM.' },
+            ruby: [{ base: '下', reading: 'お' }],
+            dialogueGroup: 'qa-16-6-2'
+          }
+        ]
+      }
     },
     {
       pattern: 'どの N / どれ',
@@ -1234,37 +1234,40 @@ export const n5Lesson16: Lesson = {
         en: 'Both ask "which one" when choosing among three or more. どの must come right before a noun (どの バスですか), like この/その/あの. どれ stands alone, like これ/それ/あれ (どれですか). As the subject of a question they take が, not は. To choose between two things, use どちら.',
         vi: 'Cả hai đều hỏi "cái nào" khi chọn trong ba thứ trở lên. どの luôn đứng ngay trước danh từ (どの バスですか), giống この/その/あの. どれ đứng một mình, giống これ/それ/あれ (どれですか). Khi làm chủ ngữ trong câu hỏi thì dùng が, không dùng は. Chọn giữa hai thứ thì dùng どちら.'
       },
-      examples: [
-        {
-          jp: 'どの バスに 乗りますか。',
-          romaji: 'Dono basu ni norimasu ka.',
-          meaning: { en: 'Which bus do you take?', vi: 'Anh/Chị lên xe buýt nào?' },
-          dialogueGroup: 'bus',
-          ruby: [{ base: '乗', reading: 'の' }]
-        },
-        {
-          jp: '8番の バスに 乗ります。',
-          romaji: 'Hachi-ban no basu ni norimasu.',
-          meaning: { en: 'I take bus number 8.', vi: 'Tôi lên xe buýt số 8.' },
-          dialogueGroup: 'bus',
-          ruby: [
-            { base: '番', reading: 'ばん' },
-            { base: '乗', reading: 'の' }
-          ]
-        },
-        {
-          jp: 'どれが あなたの カバンですか。',
-          romaji: 'Dore ga anata no kaban desu ka.',
-          meaning: { en: 'Which one is your bag?', vi: 'Cái nào là túi của anh/chị?' },
-          dialogueGroup: 'bag'
-        },
-        {
-          jp: 'これです。',
-          romaji: 'Kore desu.',
-          meaning: { en: 'This one.', vi: 'Cái này.' },
-          dialogueGroup: 'bag'
-        }
-      ]
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'どの バスに 乗りますか。',
+            romaji: 'Dono basu ni norimasu ka.',
+            meaning: { en: 'Which bus do you take?', vi: 'Anh/Chị lên xe buýt nào?' },
+            ruby: [{ base: '乗', reading: 'の' }],
+            dialogueGroup: 'qa-16-7-1'
+          },
+          {
+            jp: '8番の バスに 乗ります。',
+            romaji: 'Hachi-ban no basu ni norimasu.',
+            meaning: { en: 'I take bus number 8.', vi: 'Tôi lên xe buýt số 8.' },
+            ruby: [
+              { base: '番', reading: 'ばん' },
+              { base: '乗', reading: 'の' }
+            ],
+            dialogueGroup: 'qa-16-7-1'
+          },
+          {
+            jp: 'どれが あなたの カバンですか。',
+            romaji: 'Dore ga anata no kaban desu ka.',
+            meaning: { en: 'Which one is your bag?', vi: 'Cái nào là túi của anh/chị?' },
+            dialogueGroup: 'qa-16-7-2'
+          },
+          {
+            jp: 'これです。',
+            romaji: 'Kore desu.',
+            meaning: { en: 'This one.', vi: 'Cái này.' },
+            dialogueGroup: 'qa-16-7-2'
+          }
+        ]
+      }
     }
   ],
   reading: [

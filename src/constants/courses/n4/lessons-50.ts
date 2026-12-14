@@ -469,16 +469,6 @@ export const n4Lesson50: Lesson = {
   grammar: [
     {
       pattern: 'お/ご 〜 します (kenjougo I)',
-      answers: {
-        examples: [
-          {
-            jp: 'ありがとうございます。お願いします。',
-            romaji: 'Arigatō gozaimasu. Onegai shimasu.',
-            meaning: { en: 'Thank you. Yes, please.', vi: 'Cảm ơn anh. Nhờ anh vậy.' },
-            ruby: [{ base: '願', reading: 'ねが' }]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '荷物を お持ち します。',
@@ -511,18 +501,6 @@ export const n4Lesson50: Lesson = {
       ],
       examples: [
         {
-          jp: '重そうですね。お持ち しましょうか。',
-          romaji: 'Omōsō desu ne. O-mochi shimashō ka.',
-          meaning: {
-            en: 'That looks heavy. Shall I carry it for you?',
-            vi: 'Trông có vẻ nặng quá nhỉ. Để tôi mang giúp anh/chị nhé?'
-          },
-          ruby: [
-            { base: '重', reading: 'おも' },
-            { base: '持', reading: 'も' }
-          ]
-        },
-        {
           jp: '江戸東京 博物館へ ご案内します。',
           romaji: 'Edo-Tōkyō Hakubutsukan e go-annai shimasu.',
           meaning: {
@@ -554,7 +532,31 @@ export const n4Lesson50: Lesson = {
             { base: '明', reading: 'めい' }
           ]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '重そうですね。お持ち しましょうか。',
+            romaji: 'Omōsō desu ne. O-mochi shimashō ka.',
+            meaning: {
+              en: 'That looks heavy. Shall I carry it for you?',
+              vi: 'Trông có vẻ nặng quá nhỉ. Để tôi mang giúp anh/chị nhé?'
+            },
+            ruby: [
+              { base: '重', reading: 'おも' },
+              { base: '持', reading: 'も' }
+            ],
+            dialogueGroup: 'qa-50-1-1'
+          },
+          {
+            jp: 'ありがとうございます。お願いします。',
+            romaji: 'Arigatō gozaimasu. Onegai shimasu.',
+            meaning: { en: 'Thank you. Yes, please.', vi: 'Cảm ơn anh. Nhờ anh vậy.' },
+            ruby: [{ base: '願', reading: 'ねが' }],
+            dialogueGroup: 'qa-50-1-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'Special humble verbs',

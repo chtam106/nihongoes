@@ -769,25 +769,29 @@ export const n5Lesson9: Lesson = {
             { base: '上', reading: 'じょう' },
             { base: '手', reading: 'ず' }
           ]
-        },
-        {
-          jp: 'お酒が 好きですか。',
-          romaji: 'Osake ga suki desu ka.',
-          meaning: { en: 'Do you like alcohol?', vi: 'Anh/Chị có thích rượu không?' },
-          ruby: [
-            { base: '酒', reading: 'さけ' },
-            { base: '好', reading: 'す' }
-          ],
-          dialogueGroup: 'sake'
-        },
-        {
-          jp: 'いいえ、好きじゃ ありません。',
-          romaji: 'Iie, suki ja arimasen.',
-          meaning: { en: 'No, I do not like it.', vi: 'Không, tôi không thích.' },
-          ruby: [{ base: '好', reading: 'す' }],
-          dialogueGroup: 'sake'
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: 'お酒が 好きですか。',
+            romaji: 'Osake ga suki desu ka.',
+            meaning: { en: 'Do you like alcohol?', vi: 'Anh/Chị có thích rượu không?' },
+            ruby: [
+              { base: '酒', reading: 'さけ' },
+              { base: '好', reading: 'す' }
+            ],
+            dialogueGroup: 'qa-9-1-1'
+          },
+          {
+            jp: 'いいえ、好きじゃ ありません。',
+            romaji: 'Iie, suki ja arimasen.',
+            meaning: { en: 'No, I do not like it.', vi: 'Không, tôi không thích.' },
+            ruby: [{ base: '好', reading: 'す' }],
+            dialogueGroup: 'qa-9-1-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'どんな N が 好きですか',
@@ -816,26 +820,33 @@ export const n5Lesson9: Lesson = {
       highlights: ['どんな', 'が', '好き', 'です', 'か'],
       title: { en: 'What kind of ~ do you like?', vi: 'Thích loại ~ nào?' },
       explanation: {
-        en: 'Ask with どんな + noun + が 好きですか. Answer by naming a specific item or category.',
-        vi: 'Hỏi bằng どんな + danh từ + が 好きですか. Trả lời bằng cách nêu một mục hoặc loại cụ thể.'
+        en: 'Ask with どんな + noun + が 好きですか.',
+        vi: 'Hỏi bằng どんな + danh từ + が 好きですか.'
       },
       explanationRuby: [{ base: '好', reading: 'す' }],
-      examples: [
-        {
-          jp: 'どんな スポーツが 好きですか。',
-          romaji: 'Donna supōtsu ga suki desu ka.',
-          meaning: { en: 'What sports do you like?', vi: 'Anh/Chị thích môn thể thao nào?' },
-          ruby: [{ base: '好', reading: 'す' }],
-          dialogueGroup: 'sport'
+      examples: [],
+      answers: {
+        explanation: {
+          en: 'Answer by naming a specific item or category.',
+          vi: 'Trả lời bằng cách nêu một mục hoặc loại cụ thể.'
         },
-        {
-          jp: 'サッカーが 好きです。',
-          romaji: 'Sakkā ga suki desu.',
-          meaning: { en: 'I like soccer.', vi: 'Tôi thích bóng đá.' },
-          ruby: [{ base: '好', reading: 'す' }],
-          dialogueGroup: 'sport'
-        }
-      ]
+        examples: [
+          {
+            jp: 'どんな スポーツが 好きですか。',
+            romaji: 'Donna supōtsu ga suki desu ka.',
+            meaning: { en: 'What sports do you like?', vi: 'Anh/Chị thích môn thể thao nào?' },
+            ruby: [{ base: '好', reading: 'す' }],
+            dialogueGroup: 'qa-9-2-1'
+          },
+          {
+            jp: 'サッカーが 好きです。',
+            romaji: 'Sakkā ga suki desu.',
+            meaning: { en: 'I like soccer.', vi: 'Tôi thích bóng đá.' },
+            ruby: [{ base: '好', reading: 'す' }],
+            dialogueGroup: 'qa-9-2-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'よく / だいたい / たくさん / 少し / あまり / 全然',
@@ -981,38 +992,42 @@ export const n5Lesson9: Lesson = {
             { base: '聞', reading: 'ぶん' },
             { base: '読', reading: 'よ' }
           ]
-        },
-        {
-          jp: '毎朝 新聞を 読みますか。',
-          romaji: 'Maiasa shinbun o yomimasu ka.',
-          meaning: {
-            en: 'Do you read the newspaper every morning?',
-            vi: 'Anh/Chị có đọc báo hàng sáng không?'
-          },
-          dialogueGroup: 'morning-paper',
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '朝', reading: 'あさ' },
-            { base: '新', reading: 'しん' },
-            { base: '聞', reading: 'ぶん' },
-            { base: '読', reading: 'よ' }
-          ]
-        },
-        {
-          jp: 'いいえ、読みません。時間が ありませんから。',
-          romaji: 'Iie, yomimasen. Jikan ga arimasen kara.',
-          meaning: {
-            en: 'No, I do not. Because I do not have time.',
-            vi: 'Không, tôi không đọc. Vì tôi không có thời gian.'
-          },
-          dialogueGroup: 'morning-paper',
-          ruby: [
-            { base: '読', reading: 'よ' },
-            { base: '時', reading: 'じ' },
-            { base: '間', reading: 'かん' }
-          ]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '毎朝 新聞を 読みますか。',
+            romaji: 'Maiasa shinbun o yomimasu ka.',
+            meaning: {
+              en: 'Do you read the newspaper every morning?',
+              vi: 'Anh/Chị có đọc báo hàng sáng không?'
+            },
+            ruby: [
+              { base: '毎', reading: 'まい' },
+              { base: '朝', reading: 'あさ' },
+              { base: '新', reading: 'しん' },
+              { base: '聞', reading: 'ぶん' },
+              { base: '読', reading: 'よ' }
+            ],
+            dialogueGroup: 'qa-9-4-1'
+          },
+          {
+            jp: 'いいえ、読みません。時間が ありませんから。',
+            romaji: 'Iie, yomimasen. Jikan ga arimasen kara.',
+            meaning: {
+              en: 'No, I do not. Because I do not have time.',
+              vi: 'Không, tôi không đọc. Vì tôi không có thời gian.'
+            },
+            ruby: [
+              { base: '読', reading: 'よ' },
+              { base: '時', reading: 'じ' },
+              { base: '間', reading: 'かん' }
+            ],
+            dialogueGroup: 'qa-9-4-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'どうして',
@@ -1042,67 +1057,74 @@ export const n5Lesson9: Lesson = {
       highlights: ['どうして', 'から'],
       title: { en: 'Asking why (どうして)', vi: 'Hỏi tại sao (どうして)' },
       explanation: {
-        en: 'どうして asks for a reason. Answer with a reason clause ending in から. To ask about something just mentioned, use どうしてですか without repeating the statement.',
-        vi: 'どうして hỏi lý do. Trả lời bằng mệnh đề lý do kết thúc bằng から. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu.'
+        en: 'どうして asks for a reason. To ask about something just mentioned, use どうしてですか without repeating the statement.',
+        vi: 'どうして hỏi lý do. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu.'
       },
-      examples: [
-        {
-          jp: 'どうして 朝 新聞を 読みませんか。',
-          romaji: 'Dōshite asa shinbun o yomimasen ka.',
-          meaning: {
-            en: 'Why do you not read the newspaper in the morning?',
-            vi: 'Tại sao anh/chị không đọc báo buổi sáng?'
+      examples: [],
+      answers: {
+        explanation: {
+          en: 'Answer with a reason clause ending in から.',
+          vi: 'Trả lời bằng mệnh đề lý do kết thúc bằng から.'
+        },
+        examples: [
+          {
+            jp: 'どうして 朝 新聞を 読みませんか。',
+            romaji: 'Dōshite asa shinbun o yomimasen ka.',
+            meaning: {
+              en: 'Why do you not read the newspaper in the morning?',
+              vi: 'Tại sao anh/chị không đọc báo buổi sáng?'
+            },
+            ruby: [
+              { base: '朝', reading: 'あさ' },
+              { base: '新', reading: 'しん' },
+              { base: '聞', reading: 'ぶん' },
+              { base: '読', reading: 'よ' }
+            ],
+            dialogueGroup: 'qa-9-5-1'
           },
-          ruby: [
-            { base: '朝', reading: 'あさ' },
-            { base: '新', reading: 'しん' },
-            { base: '聞', reading: 'ぶん' },
-            { base: '読', reading: 'よ' }
-          ],
-          dialogueGroup: 'paper'
-        },
-        {
-          jp: '時間が ありませんから。',
-          romaji: 'Jikan ga arimasen kara.',
-          meaning: { en: 'Because I do not have time.', vi: 'Vì tôi không có thời gian.' },
-          ruby: [
-            { base: '時', reading: 'じ' },
-            { base: '間', reading: 'かん' }
-          ],
-          dialogueGroup: 'paper'
-        },
-        {
-          jp: 'きょうは 早く 帰ります。',
-          romaji: 'Kyō wa hayaku kaerimasu.',
-          meaning: { en: 'I will go home early today.', vi: 'Hôm nay tôi về sớm.' },
-          dialogueGroup: 'leave-early',
-          ruby: [
-            { base: '早', reading: 'はや' },
-            { base: '帰', reading: 'かえ' }
-          ]
-        },
-        {
-          jp: 'どうしてですか。',
-          romaji: 'Dōshite desu ka.',
-          meaning: { en: 'Why is that?', vi: 'Tại sao vậy?' },
-          dialogueGroup: 'leave-early'
-        },
-        {
-          jp: '子どもの 誕生日ですから。',
-          romaji: 'Kodomo no tanjōbi desu kara.',
-          meaning: {
-            en: 'Because it is my child\u0027s birthday.',
-            vi: 'Vì hôm nay sinh nhật con tôi.'
+          {
+            jp: '時間が ありませんから。',
+            romaji: 'Jikan ga arimasen kara.',
+            meaning: { en: 'Because I do not have time.', vi: 'Vì tôi không có thời gian.' },
+            ruby: [
+              { base: '時', reading: 'じ' },
+              { base: '間', reading: 'かん' }
+            ],
+            dialogueGroup: 'qa-9-5-1'
           },
-          dialogueGroup: 'leave-early',
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '誕', reading: 'たん' },
-            { base: '生', reading: 'じょう' },
-            { base: '日', reading: 'び' }
-          ]
-        }
-      ]
+          {
+            jp: 'きょうは 早く 帰ります。',
+            romaji: 'Kyō wa hayaku kaerimasu.',
+            meaning: { en: 'I will go home early today.', vi: 'Hôm nay tôi về sớm.' },
+            ruby: [
+              { base: '早', reading: 'はや' },
+              { base: '帰', reading: 'かえ' }
+            ],
+            dialogueGroup: 'qa-9-5-2'
+          },
+          {
+            jp: 'どうしてですか。',
+            romaji: 'Dōshite desu ka.',
+            meaning: { en: 'Why is that?', vi: 'Tại sao vậy?' },
+            dialogueGroup: 'qa-9-5-2'
+          },
+          {
+            jp: '子どもの 誕生日ですから。',
+            romaji: 'Kodomo no tanjōbi desu kara.',
+            meaning: {
+              en: "Because it is my child's birthday.",
+              vi: 'Vì hôm nay sinh nhật con tôi.'
+            },
+            ruby: [
+              { base: '子', reading: 'こ' },
+              { base: '誕', reading: 'たん' },
+              { base: '生', reading: 'じょう' },
+              { base: '日', reading: 'び' }
+            ],
+            dialogueGroup: 'qa-9-5-2'
+          }
+        ]
+      }
     }
   ],
   reading: [

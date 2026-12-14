@@ -212,12 +212,15 @@ function unique(values: string[]): string[] {
   return Array.from(new Set(values));
 }
 
-/** Build one cloze per fixed grammar piece found in each example sentence. */
+/**
+ * Build one cloze per fixed grammar piece found in each example sentence,
+ * the questions and answers block included (questions live there).
+ */
 export function buildGrammarClozes(lesson: Lesson, locale: Locale): ClozeSeed[] {
   const seeds: ClozeSeed[] = [];
 
   lesson.grammar.forEach((point, pointIndex) => {
-    for (const example of point.examples) {
+    for (const example of [...point.examples, ...(point.answers?.examples ?? [])]) {
       const segments = splitHighlightedText(example.jp, point.highlights);
 
       segments.forEach((segment, index) => {

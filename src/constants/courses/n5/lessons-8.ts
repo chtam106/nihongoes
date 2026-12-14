@@ -673,8 +673,8 @@ export const n5Lesson8: Lesson = {
       highlights: ['は', 'です', 'か', 'じゃ', 'ありません', 'くない'],
       title: { en: 'Adjectives as predicates', vi: 'Tính từ làm vị ngữ' },
       explanation: {
-        en: 'い-adjectives keep い before です; na-adjectives drop な before です. Negative: na-adj + じゃ(では) ありません; i-adj changes い to くないです (いい → よくないです). Add か to ask; answer with the adjective itself, not そうです.',
-        vi: 'Tính từ い giữ い trước です, tính từ な bỏ な trước です. Phủ định: な + じゃ(では) ありません, い đổi い thành くないです (いい → よくないです). Thêm か để hỏi. Trả lời bằng chính tính từ, không dùng そうです.'
+        en: 'い-adjectives keep い before です; na-adjectives drop な before です. Negative: na-adj + じゃ(では) ありません; i-adj changes い to くないです (いい → よくないです).',
+        vi: 'Tính từ い giữ い trước です, tính từ な bỏ な trước です. Phủ định: な + じゃ(では) ありません, い đổi い thành くないです (いい → よくないです).'
       },
       examples: [
         {
@@ -714,48 +714,48 @@ export const n5Lesson8: Lesson = {
       ],
       answers: {
         explanation: {
-          en: 'Ask yes/no about a quality with ～ですか. Answer はい、～です or いいえ、～じゃ ありません / ～くないです.',
-          vi: 'Hỏi có/không về một đặc điểm bằng ～ですか. Trả lời はい、～です hoặc いいえ、～じゃ ありません / ～くないです.'
+          en: 'Add か to ask. Answer with the adjective itself: はい、～です or いいえ、～じゃ ありません / ～くないです, not そうです.',
+          vi: 'Thêm か để hỏi. Trả lời bằng chính tính từ: はい、～です hoặc いいえ、～じゃ ありません / ～くないです, không dùng そうです.'
         },
-        highlights: ['です', 'か'],
         examples: [
           {
             jp: '大阪は にぎやかですか。',
             romaji: 'Ōsaka wa nigiyaka desu ka.',
             meaning: { en: 'Is Osaka lively?', vi: 'Osaka có náo nhiệt không?' },
-            dialogueGroup: 'osaka-lively',
             ruby: [
               { base: '大', reading: 'おお' },
               { base: '阪', reading: 'さか' }
-            ]
+            ],
+            dialogueGroup: 'qa-8-1-1'
           },
           {
             jp: 'はい、にぎやかです。',
             romaji: 'Hai, nigiyaka desu.',
             meaning: { en: 'Yes, it is lively.', vi: 'Có, náo nhiệt lắm.' },
-            dialogueGroup: 'osaka-lively'
+            dialogueGroup: 'qa-8-1-1'
           },
           {
             jp: '奈良公園は 静かですか。',
             romaji: 'Nara-kōen wa shizuka desu ka.',
             meaning: { en: 'Is Nara Park quiet?', vi: 'Công viên Nara có yên tĩnh không?' },
-            dialogueGroup: 'nara-quiet',
             ruby: [
               { base: '奈', reading: 'な' },
               { base: '良', reading: 'ら' },
               { base: '公', reading: 'こう' },
               { base: '園', reading: 'えん' },
               { base: '静', reading: 'しず' }
-            ]
+            ],
+            dialogueGroup: 'qa-8-1-2'
           },
           {
             jp: 'いいえ、静かじゃ ありません。',
             romaji: 'Iie, shizuka ja arimasen.',
             meaning: { en: 'No, it is not quiet.', vi: 'Không, không yên tĩnh.' },
-            dialogueGroup: 'nara-quiet',
-            ruby: [{ base: '静', reading: 'しず' }]
+            ruby: [{ base: '静', reading: 'しず' }],
+            dialogueGroup: 'qa-8-1-2'
           }
-        ]
+        ],
+        highlights: ['です', 'か']
       }
     },
     {
@@ -998,62 +998,51 @@ export const n5Lesson8: Lesson = {
         en: 'どう asks for an impression or opinion about something you experienced, a place you visited, or a person you met.',
         vi: 'どう hỏi cảm nhận hoặc ý kiến về điều đã trải nghiệm, nơi đã đến, hoặc người đã gặp.'
       },
-      examples: [
-        {
-          jp: '日本の 生活は どうですか。',
-          romaji: 'Nihon no seikatsu wa dō desu ka.',
-          meaning: { en: 'How is life in Japan?', vi: 'Cuộc sống ở Nhật thế nào?' },
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '生', reading: 'せい' },
-            { base: '活', reading: 'かつ' }
-          ]
-        },
-        {
-          jp: 'お仕事は どうですか。',
-          romaji: 'O-shigoto wa dō desu ka.',
-          meaning: { en: 'How is work?', vi: 'Công việc thế nào?' },
-          ruby: [
-            { base: '仕', reading: 'し' },
-            { base: '事', reading: 'ごと' }
-          ]
-        }
-      ],
+      examples: [],
       answers: {
         explanation: {
           en: 'Answer with an adjective or a short sentence. そうですね can buy thinking time before you answer.',
           vi: 'Trả lời bằng tính từ hoặc câu ngắn. そうですね có thể dùng để suy nghĩ trước khi trả lời.'
         },
-        highlights: ['そう', 'です', 'ね'],
         examples: [
           {
             jp: 'お仕事は どうですか。',
             romaji: 'O-shigoto wa dō desu ka.',
             meaning: { en: 'How is work?', vi: 'Công việc thế nào?' },
-            dialogueGroup: 'work-how',
             ruby: [
               { base: '仕', reading: 'し' },
               { base: '事', reading: 'ごと' }
-            ]
+            ],
+            dialogueGroup: 'qa-8-5-1'
           },
           {
             jp: 'そうですね。忙しいですが、おもしろいです。',
             romaji: 'Sō desu ne. Isogashii desu ga, omoshiroi desu.',
-            meaning: {
-              en: 'Well... Busy, but interesting.',
-              vi: 'À, vâng. Bận rộn nhưng thú vị.'
-            },
-            dialogueGroup: 'work-how',
-            ruby: [{ base: '忙', reading: 'いそが' }]
+            meaning: { en: 'Well... Busy, but interesting.', vi: 'À, vâng. Bận rộn nhưng thú vị.' },
+            ruby: [{ base: '忙', reading: 'いそが' }],
+            dialogueGroup: 'qa-8-5-1'
+          },
+          {
+            jp: '日本の 生活は どうですか。',
+            romaji: 'Nihon no seikatsu wa dō desu ka.',
+            meaning: { en: 'How is life in Japan?', vi: 'Cuộc sống ở Nhật thế nào?' },
+            ruby: [
+              { base: '日', reading: 'に' },
+              { base: '本', reading: 'ほん' },
+              { base: '生', reading: 'せい' },
+              { base: '活', reading: 'かつ' }
+            ],
+            dialogueGroup: 'qa-8-5-2'
           },
           {
             jp: '……楽しいです。',
             romaji: '......Tanoshii desu.',
             meaning: { en: '...It is fun.', vi: '...Vui ạ.' },
-            ruby: [{ base: '楽', reading: 'たの' }]
+            ruby: [{ base: '楽', reading: 'たの' }],
+            dialogueGroup: 'qa-8-5-2'
           }
-        ]
+        ],
+        highlights: ['そう', 'です', 'ね']
       }
     },
     {
@@ -1085,43 +1074,60 @@ export const n5Lesson8: Lesson = {
         en: 'どんな asks what kind of person, place, or thing something is. It modifies the noun that follows.',
         vi: 'どんな hỏi người, nơi chốn hoặc vật thể thuộc loại nào. Nó bổ nghĩa cho danh từ đứng sau.'
       },
-      examples: [
-        {
-          jp: '奈良は どんな 町ですか。',
-          romaji: 'Nara wa donna machi desu ka.',
-          meaning: { en: 'What kind of town is Nara?', vi: 'Nara là thành phố như thế nào?' },
-          ruby: [
-            { base: '奈', reading: 'な' },
-            { base: '良', reading: 'ら' },
-            { base: '町', reading: 'まち' }
-          ],
-          dialogueGroup: 'nara'
-        },
-        {
-          jp: '……古い 町です。',
-          romaji: '......Furui machi desu.',
-          meaning: { en: '...An old town.', vi: '...Là thành phố cổ.' },
-          ruby: [
-            { base: '古', reading: 'ふる' },
-            { base: '町', reading: 'まち' }
-          ],
-          dialogueGroup: 'nara'
-        },
-        {
-          jp: 'さくら大学は どんな 大学ですか。',
-          romaji: 'Sakura daigaku wa donna daigaku desu ka.',
-          meaning: {
-            en: 'What kind of university is Sakura University?',
-            vi: 'Trường Đại học Sakura là trường như thế nào?'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: '奈良は どんな 町ですか。',
+            romaji: 'Nara wa donna machi desu ka.',
+            meaning: { en: 'What kind of town is Nara?', vi: 'Nara là thành phố như thế nào?' },
+            ruby: [
+              { base: '奈', reading: 'な' },
+              { base: '良', reading: 'ら' },
+              { base: '町', reading: 'まち' }
+            ],
+            dialogueGroup: 'qa-8-6-1'
           },
-          ruby: [
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' },
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' }
-          ]
-        }
-      ]
+          {
+            jp: '……古い 町です。',
+            romaji: '......Furui machi desu.',
+            meaning: { en: '...An old town.', vi: '...Là thành phố cổ.' },
+            ruby: [
+              { base: '古', reading: 'ふる' },
+              { base: '町', reading: 'まち' }
+            ],
+            dialogueGroup: 'qa-8-6-1'
+          },
+          {
+            jp: 'さくら大学は どんな 大学ですか。',
+            romaji: 'Sakura daigaku wa donna daigaku desu ka.',
+            meaning: {
+              en: 'What kind of university is Sakura University?',
+              vi: 'Trường Đại học Sakura là trường như thế nào?'
+            },
+            ruby: [
+              { base: '大', reading: 'だい' },
+              { base: '学', reading: 'がく' },
+              { base: '大', reading: 'だい' },
+              { base: '学', reading: 'がく' }
+            ],
+            dialogueGroup: 'qa-8-6-2'
+          },
+          {
+            jp: '……きれいな 大学です。',
+            romaji: '...Kirei na daigaku desu.',
+            meaning: {
+              en: '...It is a beautiful university.',
+              vi: '...Là một trường đại học đẹp.'
+            },
+            ruby: [
+              { base: '大', reading: 'だい' },
+              { base: '学', reading: 'がく' }
+            ],
+            dialogueGroup: 'qa-8-6-2'
+          }
+        ]
+      }
     }
   ],
   reading: [

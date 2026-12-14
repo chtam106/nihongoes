@@ -512,15 +512,6 @@ export const n4Lesson43: Lesson = {
     },
     {
       pattern: 'V-te くれませんか',
-      answers: {
-        examples: [
-          {
-            jp: 'ええ、いいですよ。',
-            romaji: 'Ee, ii desu yo.',
-            meaning: { en: 'Sure.', vi: 'Ừ, được thôi.' }
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '窓を 閉めて くれませんか。',
@@ -544,22 +535,32 @@ export const n4Lesson43: Lesson = {
         en: 'V-te くれませんか is a polite request, more polite than 〜てください but less than 〜ていただけませんか. Use with peers or people below you in status.',
         vi: 'V-te くれませんか là cách nhờ lịch sự, lịch sự hơn 〜てください nhưng kém hơn 〜ていただけませんか. Dùng với đồng nghiệp hoặc cấp dưới.'
       },
-      examples: [
-        {
-          jp: 'お弁当を 買って 来て くれませんか。',
-          romaji: 'O-bentō o katte kite kuremasen ka.',
-          meaning: {
-            en: 'Could you buy a lunch box for me?',
-            vi: 'Anh/chị làm ơn mua giúp tôi cơm hộp được không?'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'お弁当を 買って 来て くれませんか。',
+            romaji: 'O-bentō o katte kite kuremasen ka.',
+            meaning: {
+              en: 'Could you buy a lunch box for me?',
+              vi: 'Anh/chị làm ơn mua giúp tôi cơm hộp được không?'
+            },
+            ruby: [
+              { base: '弁', reading: 'べん' },
+              { base: '当', reading: 'とう' },
+              { base: '買', reading: 'か' },
+              { base: '来', reading: 'き' }
+            ],
+            dialogueGroup: 'qa-43-3-1'
           },
-          ruby: [
-            { base: '弁', reading: 'べん' },
-            { base: '当', reading: 'とう' },
-            { base: '買', reading: 'か' },
-            { base: '来', reading: 'き' }
-          ]
-        }
-      ]
+          {
+            jp: 'ええ、いいですよ。',
+            romaji: 'Ee, ii desu yo.',
+            meaning: { en: 'Sure.', vi: 'Ừ, được thôi.' },
+            dialogueGroup: 'qa-43-3-1'
+          }
+        ]
+      }
     }
   ],
   reading: [

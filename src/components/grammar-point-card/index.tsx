@@ -8,6 +8,7 @@ import {
   dialogueJapaneseTypographySx
 } from '@/components/dialogue-line-layout';
 import { GrammarExampleSentence } from '@/components/grammar-example-sentence';
+import { GrammarFormTables } from '@/components/grammar-form-table';
 import { GrammarHighlightedText } from '@/components/grammar-highlighted-text';
 import { SpeakerIconColumn } from '@/components/dialogue-speaker-icon';
 import { isGrammarTitleRedundant, localizeGrammarPattern } from '@/utils/grammar-highlight.ts';
@@ -176,7 +177,7 @@ const GRAMMAR_SUBLABEL_SX = {
 
 /** A grammar point: numbered pattern, title, explanation, and speakable examples. */
 export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardProps) {
-  const { locale, t } = useTranslation();
+  const { locale } = useTranslation();
   const patternText = localizeGrammarPattern(point.pattern, locale);
   const showTitle = !isGrammarTitleRedundant(patternText, point.title[locale]);
 
@@ -257,8 +258,17 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
           variant="body2"
           color="text.secondary"
           // `\n` in an explanation starts a new line (one line per word class).
-          sx={{ whiteSpace: 'pre-line', mb: point.examples.length > 0 || point.link ? 1.5 : 0 }}
+          sx={{
+            whiteSpace: 'pre-line',
+            mb:
+              point.examples.length > 0 || point.link || point.formTables || point.answers ? 1.5 : 0
+          }}
         />
+        {point.formTables && (
+          <Box sx={{ mb: point.examples.length > 0 || point.link || point.answers ? 2.5 : 0 }}>
+            <GrammarFormTables tables={point.formTables} />
+          </Box>
+        )}
         {point.link && (
           <Typography variant="body2" sx={{ mb: point.examples.length > 0 ? 1.5 : 0 }}>
             <Link component={LocaleHref} href={point.link.href} color="primary" underline="hover">
@@ -270,15 +280,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
         <ExampleList examples={point.examples} />
 
         {point.answers && (
-          <Box sx={{ mt: 2 }}>
-            <Typography
-              component="h4"
-              variant="body2"
-              color="text.secondary"
-              sx={[GRAMMAR_SUBLABEL_SX, { mb: 0.75 }]}
-            >
-              {t('course.answers')}
-            </Typography>
+          <Box sx={{ mt: point.examples.length > 0 ? 2 : 0 }}>
             {point.answers.explanation && (
               <GrammarHighlightedText
                 text={point.answers.explanation[locale]}

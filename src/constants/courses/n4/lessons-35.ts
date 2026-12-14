@@ -662,37 +662,6 @@ export const n4Lesson35: Lesson = {
       },
       examples: [
         {
-          jp: '温泉に 行きたいんですが、いい 所、知りませんか。',
-          romaji: 'Onsen ni ikitai n desu ga, ii tokoro, shirimasen ka.',
-          meaning: {
-            en: 'I want to go to a hot spring. Do you know a good place?',
-            vi: 'Tôi muốn đi suối nước nóng. Anh/chị có biết chỗ nào hay không?'
-          },
-          dialogueGroup: 'onsen',
-          ruby: [
-            { base: '温', reading: 'おん' },
-            { base: '泉', reading: 'せん' },
-            { base: '行', reading: 'い' },
-            { base: '所', reading: 'ところ' },
-            { base: '知', reading: 'し' }
-          ]
-        },
-        {
-          jp: '……温泉なら、白馬が いいですよ。',
-          romaji: '……Onsen nara, Hakuba ga ii desu yo.',
-          meaning: {
-            en: '...For hot springs, Hakuba is good.',
-            vi: '...Suối nước nóng thì Hakuba được đấy.'
-          },
-          dialogueGroup: 'onsen',
-          ruby: [
-            { base: '温', reading: 'おん' },
-            { base: '泉', reading: 'せん' },
-            { base: '白', reading: 'はく' },
-            { base: '馬', reading: 'ば' }
-          ]
-        },
-        {
           jp: '北海道旅行なら、6月が いいですよ。',
           romaji: 'Hokkaidō ryokō nara, roku-gatsu ga ii desu yo.',
           meaning: {
@@ -708,34 +677,45 @@ export const n4Lesson35: Lesson = {
             { base: '月', reading: 'がつ' }
           ]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '温泉に 行きたいんですが、いい 所、知りませんか。',
+            romaji: 'Onsen ni ikitai n desu ga, ii tokoro, shirimasen ka.',
+            meaning: {
+              en: 'I want to go to a hot spring. Do you know a good place?',
+              vi: 'Tôi muốn đi suối nước nóng. Anh/chị có biết chỗ nào hay không?'
+            },
+            ruby: [
+              { base: '温', reading: 'おん' },
+              { base: '泉', reading: 'せん' },
+              { base: '行', reading: 'い' },
+              { base: '所', reading: 'ところ' },
+              { base: '知', reading: 'し' }
+            ],
+            dialogueGroup: 'qa-35-2-1'
+          },
+          {
+            jp: '……温泉なら、白馬が いいですよ。',
+            romaji: '……Onsen nara, Hakuba ga ii desu yo.',
+            meaning: {
+              en: '...For hot springs, Hakuba is good.',
+              vi: '...Suối nước nóng thì Hakuba được đấy.'
+            },
+            ruby: [
+              { base: '温', reading: 'おん' },
+              { base: '泉', reading: 'せん' },
+              { base: '白', reading: 'はく' },
+              { base: '馬', reading: 'ば' }
+            ],
+            dialogueGroup: 'qa-35-2-1'
+          }
+        ]
+      }
     },
     {
       pattern: '疑問詞 + V-ば いいですか',
-      answers: {
-        explanation: {
-          en: 'Answer with the same V-ば いいです form.',
-          vi: 'Trả lời bằng V-ば いいです.'
-        },
-        examples: [
-          {
-            jp: 'この ボタンを 押せば いいですよ。',
-            romaji: 'Kono botan o oseba ii desu yo.',
-            meaning: { en: 'Just press this button.', vi: 'Bạn bấm nút này là được.' },
-            ruby: [{ base: '押', reading: 'お' }]
-          },
-          {
-            jp: '受付に 出せば いいです。',
-            romaji: 'Uketsuke ni daseba ii desu.',
-            meaning: { en: 'Hand it in at reception.', vi: 'Bạn nộp ở quầy lễ tân là được.' },
-            ruby: [
-              { base: '受', reading: 'うけ' },
-              { base: '付', reading: 'つけ' },
-              { base: '出', reading: 'だ' }
-            ]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '何時に 来れば いいですか。',
@@ -777,30 +757,57 @@ export const n4Lesson35: Lesson = {
         en: 'Ask what you should do with question word + ば form + いいですか. It means the same as ～たら いいですか from Lesson 26.',
         vi: 'Hỏi nên làm thế nào bằng từ nghi vấn + thể ば + いいですか. Nghĩa giống ～たら いいですか ở bài 26.'
       },
-      examples: [
-        {
-          jp: 'パソコンが 動かないんですが、どうすれば いいですか。',
-          romaji: 'Pasokon ga ugokanai n desu ga, dō sureba ii desu ka.',
-          meaning: {
-            en: 'My computer will not work. What should I do?',
-            vi: 'Máy tính không chạy, tôi nên làm thế nào?'
-          },
-          ruby: [{ base: '動', reading: 'うご' }]
+      examples: [],
+      answers: {
+        explanation: {
+          en: 'Answer with the same V-ば いいです form.',
+          vi: 'Trả lời bằng V-ば いいです.'
         },
-        {
-          jp: 'この 書類は だれに 出せば いいですか。',
-          romaji: 'Kono shorui wa dare ni daseba ii desu ka.',
-          meaning: {
-            en: 'Who should I submit this document to?',
-            vi: 'Giấy tờ này tôi nên nộp cho ai?'
+        examples: [
+          {
+            jp: 'パソコンが 動かないんですが、どうすれば いいですか。',
+            romaji: 'Pasokon ga ugokanai n desu ga, dō sureba ii desu ka.',
+            meaning: {
+              en: 'My computer will not work. What should I do?',
+              vi: 'Máy tính không chạy, tôi nên làm thế nào?'
+            },
+            ruby: [{ base: '動', reading: 'うご' }],
+            dialogueGroup: 'qa-35-3-1'
           },
-          ruby: [
-            { base: '書', reading: 'しょ' },
-            { base: '類', reading: 'るい' },
-            { base: '出', reading: 'だ' }
-          ]
-        }
-      ]
+          {
+            jp: 'この ボタンを 押せば いいですよ。',
+            romaji: 'Kono botan o oseba ii desu yo.',
+            meaning: { en: 'Just press this button.', vi: 'Bạn bấm nút này là được.' },
+            ruby: [{ base: '押', reading: 'お' }],
+            dialogueGroup: 'qa-35-3-1'
+          },
+          {
+            jp: 'この 書類は だれに 出せば いいですか。',
+            romaji: 'Kono shorui wa dare ni daseba ii desu ka.',
+            meaning: {
+              en: 'Who should I submit this document to?',
+              vi: 'Giấy tờ này tôi nên nộp cho ai?'
+            },
+            ruby: [
+              { base: '書', reading: 'しょ' },
+              { base: '類', reading: 'るい' },
+              { base: '出', reading: 'だ' }
+            ],
+            dialogueGroup: 'qa-35-3-2'
+          },
+          {
+            jp: '受付に 出せば いいです。',
+            romaji: 'Uketsuke ni daseba ii desu.',
+            meaning: { en: 'Hand it in at reception.', vi: 'Bạn nộp ở quầy lễ tân là được.' },
+            ruby: [
+              { base: '受', reading: 'うけ' },
+              { base: '付', reading: 'つけ' },
+              { base: '出', reading: 'だ' }
+            ],
+            dialogueGroup: 'qa-35-3-2'
+          }
+        ]
+      }
     },
     {
       pattern: '～ば ～ほど',

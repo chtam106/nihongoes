@@ -723,33 +723,30 @@ export const n5Lesson14: Lesson = {
             { base: '電', reading: 'でん' },
             { base: '話', reading: 'わ' }
           ]
-        },
-        {
-          jp: '今 雨が 降っていますか。',
-          romaji: 'Ima ame ga futte imasu ka.',
-          meaning: { en: 'Is it raining now?', vi: 'Bây giờ trời có mưa không?' },
-          dialogueGroup: 'rain',
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '雨', reading: 'あめ' },
-            { base: '降', reading: 'ふ' }
-          ]
-        },
-        {
-          jp: 'はい、降っています。',
-          romaji: 'Hai, futte imasu.',
-          meaning: { en: 'Yes, it is raining.', vi: 'Có, trời đang mưa.' },
-          dialogueGroup: 'rain',
-          ruby: [{ base: '降', reading: 'ふ' }]
-        },
-        {
-          jp: 'いいえ、降っていません。',
-          romaji: 'Iie, futte imasen.',
-          meaning: { en: 'No, it is not raining.', vi: 'Không, trời không mưa.' },
-          dialogueGroup: 'rain',
-          ruby: [{ base: '降', reading: 'ふ' }]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '今 雨が 降っていますか。',
+            romaji: 'Ima ame ga futte imasu ka.',
+            meaning: { en: 'Is it raining now?', vi: 'Bây giờ trời có mưa không?' },
+            ruby: [
+              { base: '今', reading: 'いま' },
+              { base: '雨', reading: 'あめ' },
+              { base: '降', reading: 'ふ' }
+            ],
+            dialogueGroup: 'qa-14-2-1'
+          },
+          {
+            jp: 'はい、降っています。',
+            romaji: 'Hai, futte imasu.',
+            meaning: { en: 'Yes, it is raining.', vi: 'Có, trời đang mưa.' },
+            ruby: [{ base: '降', reading: 'ふ' }],
+            dialogueGroup: 'qa-14-2-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'V-ましょうか',
@@ -784,50 +781,68 @@ export const n5Lesson14: Lesson = {
       highlights: ['ましょうか'],
       title: { en: 'Shall I...? (〜ましょうか)', vi: 'Tôi ~ nhé? (〜ましょうか)' },
       explanation: {
-        en: 'Use the ます-stem + ましょうか to offer to do something for the listener. To accept, say お願いします; to decline politely, say いいえ、けっこうです.',
-        vi: 'Dùng gốc ます + ましょうか để đề nghị làm gì đó giúp người nghe. Nhận lời thì nói お願いします, từ chối lịch sự thì nói いいえ、けっこうです.'
+        en: 'Use the ます-stem + ましょうか to offer to do something for the listener.',
+        vi: 'Dùng gốc ます + ましょうか để đề nghị làm gì đó giúp người nghe.'
       },
-      explanationRuby: [{ base: '願', reading: 'ねが' }],
-      examples: [
-        {
-          jp: '荷物を 持ちましょうか。',
-          romaji: 'Nimotsu o mochimashō ka.',
-          meaning: { en: 'Shall I carry your luggage?', vi: 'Tôi mang hành lý giúp anh/chị nhé?' },
-          ruby: [
-            { base: '荷', reading: 'に' },
-            { base: '物', reading: 'もつ' },
-            { base: '持', reading: 'も' }
-          ],
-          dialogueGroup: 'luggage'
+      examples: [],
+      answers: {
+        explanation: {
+          en: 'To accept, say お願いします. To decline politely, say いいえ、けっこうです.',
+          vi: 'Nhận lời thì nói お願いします, từ chối lịch sự thì nói いいえ、けっこうです.'
         },
-        {
-          jp: 'いいえ、結構です。タクシーで 帰ります。',
-          romaji: 'Iie, kekkō desu. Takushī de kaerimasu.',
-          meaning: {
-            en: 'No thank you. I will go home by taxi.',
-            vi: 'Không, tôi tự mang được. Tôi về bằng taxi.'
+        explanationRuby: [{ base: '願', reading: 'ねが' }],
+        examples: [
+          {
+            jp: '駅まで 迎えに 行きましょうか。',
+            romaji: 'Eki made mukae ni ikimashō ka.',
+            meaning: {
+              en: 'Shall I go to pick you up at the station?',
+              vi: 'Tôi đến ga đón anh/chị nhé?'
+            },
+            ruby: [
+              { base: '駅', reading: 'えき' },
+              { base: '迎', reading: 'むか' },
+              { base: '行', reading: 'い' }
+            ],
+            dialogueGroup: 'qa-14-3-1'
           },
-          ruby: [
-            { base: '結', reading: 'けっ' },
-            { base: '構', reading: 'こう' },
-            { base: '帰', reading: 'かえ' }
-          ],
-          dialogueGroup: 'luggage'
-        },
-        {
-          jp: '駅まで 迎えに 行きましょうか。',
-          romaji: 'Eki made mukae ni ikimashō ka.',
-          meaning: {
-            en: 'Shall I go to pick you up at the station?',
-            vi: 'Tôi đến ga đón anh/chị nhé?'
+          {
+            jp: 'ありがとうございます。お願いします。',
+            romaji: 'Arigatou gozaimasu. Onegai shimasu.',
+            meaning: { en: 'Thank you. Yes, please.', vi: 'Cảm ơn anh/chị. Nhờ anh/chị vậy.' },
+            ruby: [{ base: '願', reading: 'ねが' }],
+            dialogueGroup: 'qa-14-3-1'
           },
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '迎', reading: 'むか' },
-            { base: '行', reading: 'い' }
-          ]
-        }
-      ]
+          {
+            jp: '荷物を 持ちましょうか。',
+            romaji: 'Nimotsu o mochimashō ka.',
+            meaning: {
+              en: 'Shall I carry your luggage?',
+              vi: 'Tôi mang hành lý giúp anh/chị nhé?'
+            },
+            ruby: [
+              { base: '荷', reading: 'に' },
+              { base: '物', reading: 'もつ' },
+              { base: '持', reading: 'も' }
+            ],
+            dialogueGroup: 'qa-14-3-2'
+          },
+          {
+            jp: 'いいえ、結構です。タクシーで 帰ります。',
+            romaji: 'Iie, kekkō desu. Takushī de kaerimasu.',
+            meaning: {
+              en: 'No thank you. I will go home by taxi.',
+              vi: 'Không, tôi tự mang được. Tôi về bằng taxi.'
+            },
+            ruby: [
+              { base: '結', reading: 'けっ' },
+              { base: '構', reading: 'こう' },
+              { base: '帰', reading: 'かえ' }
+            ],
+            dialogueGroup: 'qa-14-3-2'
+          }
+        ]
+      }
     },
     {
       pattern: 'N が V',

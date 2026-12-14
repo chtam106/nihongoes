@@ -504,46 +504,6 @@ export const n5Lesson15: Lesson = {
   grammar: [
     {
       pattern: 'V-ても いいですか / V-ても いいです',
-      answers: {
-        explanation: {
-          en: 'Yes: はい、いいです or ええ、いいですよ. No: すみません、ちょっと…… is the soft, usual refusal; you can also say sorry and give a reason or another way. いいえ、V-ては いけません is strong and states a rule, said by a teacher or staff; to a guest or someone above you it sounds like an order. Do not answer いいえ、よくないです.',
-          vi: 'Đồng ý: はい、いいです hoặc ええ、いいですよ. Không cho phép: すみません、ちょっと…… là cách từ chối mềm, hay dùng nhất. Cũng có thể xin lỗi rồi nêu lý do hoặc cách khác. いいえ、V-ては いけません thì mạnh, nêu quy định, do giáo viên hay nhân viên nói. Nói với khách hay người trên thì nghe như ra lệnh. Không trả lời いいえ、よくないです.'
-        },
-        examples: [
-          {
-            jp: 'ええ、いいですよ。どうぞ。',
-            romaji: 'Ee, ii desu yo. Dōzo.',
-            meaning: { en: 'Sure, go ahead.', vi: 'Vâng, được chứ. Xin mời.' }
-          },
-          {
-            jp: 'すみません、ちょっと……。',
-            romaji: 'Sumimasen, chotto...',
-            meaning: {
-              en: 'Sorry, that is a bit... (a soft no)',
-              vi: 'Xin lỗi, chắc là hơi khó... (từ chối khéo)'
-            }
-          },
-          {
-            jp: 'すみません、あとで 使って ください。',
-            romaji: 'Sumimasen, ato de tsukatte kudasai.',
-            meaning: { en: 'Sorry, please use it later.', vi: 'Xin lỗi, bạn dùng sau nhé.' },
-            ruby: [{ base: '使', reading: 'つか' }]
-          },
-          {
-            jp: 'いいえ、ここで 写真を 撮っては いけません。',
-            romaji: 'Iie, koko de shashin o totte wa ikemasen.',
-            meaning: {
-              en: 'No, you may not take photos here.',
-              vi: 'Không, ở đây không được chụp ảnh.'
-            },
-            ruby: [
-              { base: '写', reading: 'しゃ' },
-              { base: '真', reading: 'しん' },
-              { base: '撮', reading: 'と' }
-            ]
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'ここで 写真を 撮っても いいです。',
@@ -597,40 +557,45 @@ export const n5Lesson15: Lesson = {
         en: 'V-ても いいですか asks whether you may do something. V-ても いいです (without か) gives permission.',
         vi: 'V-ても いいですか hỏi có được làm gì không. V-ても いいです (không có か) cho phép.'
       },
-      examples: [
-        {
-          jp: 'この カタログを 見ても いいですか。',
-          romaji: 'Kono katarogu o mite mo ii desu ka.',
-          meaning: { en: 'May I look at this catalog?', vi: 'Tôi xem ca-ta-lô này được không?' },
-          dialogueGroup: 'catalog',
-          ruby: [{ base: '見', reading: 'み' }]
+      examples: [],
+      answers: {
+        explanation: {
+          en: 'Yes: はい、いいです or ええ、いいですよ. No: すみません、ちょっと…… is the soft, usual refusal; you can also say sorry and give a reason or another way. いいえ、V-ては いけません is strong and states a rule, said by a teacher or staff; to a guest or someone above you it sounds like an order. Do not answer いいえ、よくないです.',
+          vi: 'Đồng ý: はい、いいです hoặc ええ、いいですよ. Không cho phép: すみません、ちょっと…… là cách từ chối mềm, hay dùng nhất. Cũng có thể xin lỗi rồi nêu lý do hoặc cách khác. いいえ、V-ては いけません thì mạnh, nêu quy định, do giáo viên hay nhân viên nói. Nói với khách hay người trên thì nghe như ra lệnh. Không trả lời いいえ、よくないです.'
         },
-        {
-          jp: 'はい、見ても いいですよ。',
-          romaji: 'Hai, mite mo ii desu yo.',
-          meaning: { en: 'Yes, you may.', vi: 'Vâng, xem cũng được.' },
-          dialogueGroup: 'catalog',
-          ruby: [{ base: '見', reading: 'み' }]
-        },
-        {
-          jp: 'ここで 写真を 撮っても いいですか。',
-          romaji: 'Koko de shashin o totte mo ii desu ka.',
-          meaning: { en: 'May I take photos here?', vi: 'Tôi chụp ảnh ở đây được không?' },
-          ruby: [
-            { base: '写', reading: 'しゃ' },
-            { base: '真', reading: 'しん' },
-            { base: '撮', reading: 'と' }
-          ],
-          dialogueGroup: 'photo'
-        },
-        {
-          jp: 'ええ、撮っても いいです。',
-          romaji: 'Ee, totte mo ii desu.',
-          meaning: { en: 'Yes, you may take photos.', vi: 'Ừ, chụp cũng được.' },
-          ruby: [{ base: '撮', reading: 'と' }],
-          dialogueGroup: 'photo'
-        }
-      ]
+        examples: [
+          {
+            jp: 'この カタログを 見ても いいですか。',
+            romaji: 'Kono katarogu o mite mo ii desu ka.',
+            meaning: { en: 'May I look at this catalog?', vi: 'Tôi xem ca-ta-lô này được không?' },
+            ruby: [{ base: '見', reading: 'み' }],
+            dialogueGroup: 'qa-15-1-1'
+          },
+          {
+            jp: 'ええ、いいですよ。どうぞ。',
+            romaji: 'Ee, ii desu yo. Dōzo.',
+            meaning: { en: 'Sure, go ahead.', vi: 'Vâng, được chứ. Xin mời.' },
+            dialogueGroup: 'qa-15-1-1'
+          },
+          {
+            jp: 'ここで 写真を 撮っても いいですか。',
+            romaji: 'Koko de shashin o totte mo ii desu ka.',
+            meaning: { en: 'May I take photos here?', vi: 'Tôi chụp ảnh ở đây được không?' },
+            ruby: [
+              { base: '写', reading: 'しゃ' },
+              { base: '真', reading: 'しん' },
+              { base: '撮', reading: 'と' }
+            ],
+            dialogueGroup: 'qa-15-1-2'
+          },
+          {
+            jp: 'すみません、ちょっと……。',
+            romaji: 'Sumimasen, chotto...',
+            meaning: { en: 'Sorry, that is a bit...', vi: 'Xin lỗi, chắc là hơi khó...' },
+            dialogueGroup: 'qa-15-1-2'
+          }
+        ]
+      }
     },
     {
       pattern: 'V-ては いけません',
@@ -738,31 +703,35 @@ export const n5Lesson15: Lesson = {
             { base: '阪', reading: 'さか' },
             { base: '住', reading: 'す' }
           ]
-        },
-        {
-          jp: '電子辞書を 持っていますか。',
-          romaji: 'Denshi jisho o motte imasu ka.',
-          meaning: {
-            en: 'Do you have an electronic dictionary?',
-            vi: 'Anh/chị có từ điển điện tử không?'
-          },
-          dialogueGroup: 'dict',
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '子', reading: 'し' },
-            { base: '辞', reading: 'じ' },
-            { base: '書', reading: 'しょ' },
-            { base: '持', reading: 'も' }
-          ]
-        },
-        {
-          jp: 'はい、持っています。',
-          romaji: 'Hai, motte imasu.',
-          meaning: { en: 'Yes, I have one.', vi: 'Có, tôi có.' },
-          dialogueGroup: 'dict',
-          ruby: [{ base: '持', reading: 'も' }]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '電子辞書を 持っていますか。',
+            romaji: 'Denshi jisho o motte imasu ka.',
+            meaning: {
+              en: 'Do you have an electronic dictionary?',
+              vi: 'Anh/chị có từ điển điện tử không?'
+            },
+            ruby: [
+              { base: '電', reading: 'でん' },
+              { base: '子', reading: 'し' },
+              { base: '辞', reading: 'じ' },
+              { base: '書', reading: 'しょ' },
+              { base: '持', reading: 'も' }
+            ],
+            dialogueGroup: 'qa-15-3-1'
+          },
+          {
+            jp: 'はい、持っています。',
+            romaji: 'Hai, motte imasu.',
+            meaning: { en: 'Yes, I have one.', vi: 'Có, tôi có.' },
+            ruby: [{ base: '持', reading: 'も' }],
+            dialogueGroup: 'qa-15-3-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'V-ています (occupation)',

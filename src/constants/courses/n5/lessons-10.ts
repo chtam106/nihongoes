@@ -663,13 +663,9 @@ export const n5Lesson10: Lesson = {
       highlights: ['に', 'が', 'あります', 'います', '何', 'だれ', 'か'],
       title: { en: 'Something at a place (に)', vi: 'Cái gì ở đâu (に)' },
       explanation: {
-        en: 'Add に to mark where something exists. Ask about things with 何が ありますか; ask about people with だれが いますか. Question words take が, not は.',
-        vi: 'Thêm に để chỉ nơi có sự vật. Hỏi đồ vật: 何が ありますか, hỏi người: だれが いますか. Từ nghi vấn đi với が, không dùng は.'
+        en: 'Add に to mark where something exists.',
+        vi: 'Thêm に để chỉ nơi có sự vật.'
       },
-      explanationRuby: [
-        { base: '何', reading: 'なに' },
-        { base: '何', reading: 'なに' }
-      ],
       examples: [
         {
           jp: '私の 部屋に 机が あります。',
@@ -691,45 +687,54 @@ export const n5Lesson10: Lesson = {
             { base: '務', reading: 'む' },
             { base: '所', reading: 'しょ' }
           ]
-        },
-        {
-          jp: '地下に 何が ありますか。',
-          romaji: 'Chika ni nani ga arimasu ka.',
-          meaning: { en: 'What is in the basement?', vi: 'Ở tầng hầm có cái gì?' },
-          dialogueGroup: 'basement',
-          ruby: [
-            { base: '地', reading: 'ち' },
-            { base: '下', reading: 'か' },
-            { base: '何', reading: 'なに' }
-          ]
-        },
-        {
-          jp: 'レストランが あります。',
-          romaji: 'Resutoran ga arimasu.',
-          meaning: { en: 'There is a restaurant.', vi: 'Có nhà hàng.' },
-          dialogueGroup: 'basement'
-        },
-        {
-          jp: '受付に だれが いますか。',
-          romaji: 'Uketsuke ni dare ga imasu ka.',
-          meaning: { en: 'Who is at reception?', vi: 'Ở quầy tiếp tân có ai?' },
-          dialogueGroup: 'reception',
-          ruby: [
-            { base: '受', reading: 'う' },
-            { base: '付', reading: 'け' }
-          ]
-        },
-        {
-          jp: '木村さんが います。',
-          romaji: 'Kimura-san ga imasu.',
-          meaning: { en: 'Kimura-san is there.', vi: 'Chị Kimura ở đó.' },
-          dialogueGroup: 'reception',
-          ruby: [
-            { base: '木', reading: 'き' },
-            { base: '村', reading: 'むら' }
-          ]
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          en: 'Ask about things with 何が ありますか and about people with だれが いますか. Question words take が, not は.',
+          vi: 'Hỏi đồ vật: 何が ありますか, hỏi người: だれが いますか. Từ nghi vấn đi với が, không dùng は.'
+        },
+        explanationRuby: [{ base: '何', reading: 'なに' }],
+        examples: [
+          {
+            jp: '地下に 何が ありますか。',
+            romaji: 'Chika ni nani ga arimasu ka.',
+            meaning: { en: 'What is in the basement?', vi: 'Ở tầng hầm có cái gì?' },
+            ruby: [
+              { base: '地', reading: 'ち' },
+              { base: '下', reading: 'か' },
+              { base: '何', reading: 'なに' }
+            ],
+            dialogueGroup: 'qa-10-2-1'
+          },
+          {
+            jp: 'レストランが あります。',
+            romaji: 'Resutoran ga arimasu.',
+            meaning: { en: 'There is a restaurant.', vi: 'Có nhà hàng.' },
+            dialogueGroup: 'qa-10-2-1'
+          },
+          {
+            jp: '受付に だれが いますか。',
+            romaji: 'Uketsuke ni dare ga imasu ka.',
+            meaning: { en: 'Who is at reception?', vi: 'Ở quầy tiếp tân có ai?' },
+            ruby: [
+              { base: '受', reading: 'う' },
+              { base: '付', reading: 'け' }
+            ],
+            dialogueGroup: 'qa-10-2-2'
+          },
+          {
+            jp: '木村さんが います。',
+            romaji: 'Kimura-san ga imasu.',
+            meaning: { en: 'Kimura-san is there.', vi: 'Chị Kimura ở đó.' },
+            ruby: [
+              { base: '木', reading: 'き' },
+              { base: '村', reading: 'むら' }
+            ],
+            dialogueGroup: 'qa-10-2-2'
+          }
+        ]
+      }
     },
     {
       pattern: 'N は Place に あります / います',
@@ -770,8 +775,8 @@ export const n5Lesson10: Lesson = {
       highlights: ['は', 'に', 'あります', 'います', 'どこ', 'か'],
       title: { en: 'Where something is (topic は)', vi: 'Cái đó ở đâu (は làm chủ đề)' },
       explanation: {
-        en: 'When the thing or person is already known, mark it with は and state the place with に. Ask where with どこに ありますか / いますか. You can also answer with どこですか from Lesson 3.',
-        vi: 'Khi sự vật hoặc người đã rõ, đánh dấu bằng は và nói nơi chốn với に. Hỏi vị trí: どこに ありますか / いますか. Cũng có thể hỏi bằng ～は どこですか (bài 3).'
+        en: 'When the thing or person is already known, mark it with は and state the place with に.',
+        vi: 'Khi sự vật hoặc người đã rõ, đánh dấu bằng は và nói nơi chốn với に.'
       },
       examples: [
         {
@@ -798,29 +803,37 @@ export const n5Lesson10: Lesson = {
             { base: '務', reading: 'む' },
             { base: '所', reading: 'しょ' }
           ]
-        },
-        {
-          jp: '東京ディズニーランドは どこに ありますか。',
-          romaji: 'Tōkyō Dizunīrando wa doko ni arimasu ka.',
-          meaning: { en: 'Where is Tokyo Disneyland?', vi: 'Tokyo Disneyland ở đâu?' },
-          dialogueGroup: 'disney',
-          ruby: [
-            { base: '東', reading: 'とう' },
-            { base: '京', reading: 'きょう' }
-          ]
-        },
-        {
-          jp: '千葉県です。',
-          romaji: 'Chiba-ken desu.',
-          meaning: { en: 'In Chiba Prefecture.', vi: 'Ở tỉnh Chiba.' },
-          dialogueGroup: 'disney',
-          ruby: [
-            { base: '千', reading: 'ち' },
-            { base: '葉', reading: 'ば' },
-            { base: '県', reading: 'けん' }
-          ]
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          en: 'Ask where with どこに ありますか / いますか. You can also ask with ～は どこですか from Lesson 3.',
+          vi: 'Hỏi vị trí: どこに ありますか / いますか. Cũng có thể hỏi bằng ～は どこですか (bài 3).'
+        },
+        examples: [
+          {
+            jp: '東京ディズニーランドは どこに ありますか。',
+            romaji: 'Tōkyō Dizunīrando wa doko ni arimasu ka.',
+            meaning: { en: 'Where is Tokyo Disneyland?', vi: 'Tokyo Disneyland ở đâu?' },
+            ruby: [
+              { base: '東', reading: 'とう' },
+              { base: '京', reading: 'きょう' }
+            ],
+            dialogueGroup: 'qa-10-3-1'
+          },
+          {
+            jp: '千葉県です。',
+            romaji: 'Chiba-ken desu.',
+            meaning: { en: 'In Chiba Prefecture.', vi: 'Ở tỉnh Chiba.' },
+            ruby: [
+              { base: '千', reading: 'ち' },
+              { base: '葉', reading: 'ば' },
+              { base: '県', reading: 'けん' }
+            ],
+            dialogueGroup: 'qa-10-3-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'N1 の N2 (position)',
@@ -985,27 +998,30 @@ export const n5Lesson10: Lesson = {
       highlights: ['です', 'か'],
       title: { en: 'Confirming what you heard', vi: 'Xác nhận lại điều vừa nghe' },
       explanation: {
-        en: 'Repeat the key word from the listener\u0027s question with ですか to confirm before you answer.',
+        en: "Repeat the key word from the listener's question with ですか to confirm before you answer.",
         vi: 'Nhắc lại từ then chốt trong câu hỏi của đối phương kèm ですか để xác nhận trước khi trả lời.'
       },
-      examples: [
-        {
-          jp: 'アジアストアは どこですか。',
-          romaji: 'Ajia Sutoa wa doko desu ka.',
-          meaning: { en: 'Where is Asia Store?', vi: 'Siêu thị Asia ở đâu?' },
-          dialogueGroup: 'confirm-store'
-        },
-        {
-          jp: 'アジアストアですか。あの ビルの 中です。',
-          romaji: 'Ajia Sutoa desu ka. Ano biru no naka desu.',
-          meaning: {
-            en: 'Asia Store? It is in that building.',
-            vi: 'Siêu thị Asia ấy à? Ở trong tòa nhà kia.'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'アジアストアは どこですか。',
+            romaji: 'Ajia Sutoa wa doko desu ka.',
+            meaning: { en: 'Where is Asia Store?', vi: 'Siêu thị Asia ở đâu?' },
+            dialogueGroup: 'qa-10-6-1'
           },
-          dialogueGroup: 'confirm-store',
-          ruby: [{ base: '中', reading: 'なか' }]
-        }
-      ]
+          {
+            jp: 'アジアストアですか。あの ビルの 中です。',
+            romaji: 'Ajia Sutoa desu ka. Ano biru no naka desu.',
+            meaning: {
+              en: 'Asia Store? It is in that building.',
+              vi: 'Siêu thị Asia ấy à? Ở trong tòa nhà kia.'
+            },
+            ruby: [{ base: '中', reading: 'なか' }],
+            dialogueGroup: 'qa-10-6-1'
+          }
+        ]
+      }
     }
   ],
   reading: [

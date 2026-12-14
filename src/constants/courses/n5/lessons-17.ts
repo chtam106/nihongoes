@@ -766,75 +766,43 @@ export const n5Lesson17: Lesson = {
             { base: '薬', reading: 'くす' },
             { base: '飲', reading: 'の' }
           ]
-        },
-        {
-          jp: '健康保険証を 持って 来なければ なりませんか。',
-          romaji: 'Kenkō hoken shō o motte konakereba narimasen ka.',
-          meaning: {
-            en: 'Must I bring my health insurance card?',
-            vi: 'Tôi có phải mang thẻ bảo hiểm y tế không?'
-          },
-          dialogueGroup: 'card',
-          ruby: [
-            { base: '健', reading: 'けん' },
-            { base: '康', reading: 'こう' },
-            { base: '保', reading: 'ほ' },
-            { base: '険', reading: 'けん' },
-            { base: '証', reading: 'しょう' },
-            { base: '持', reading: 'も' },
-            { base: '来', reading: 'こ' }
-          ]
-        },
-        {
-          jp: 'はい、持って 来て ください。',
-          romaji: 'Hai, motte kite kudasai.',
-          meaning: { en: 'Yes, please bring it.', vi: 'Vâng, anh/chị mang theo nhé.' },
-          dialogueGroup: 'card',
-          ruby: [
-            { base: '持', reading: 'も' },
-            { base: '来', reading: 'き' }
-          ]
         }
-      ]
-    },
-    {
-      pattern: 'V-なくても いいです',
+      ],
       answers: {
         examples: [
           {
-            jp: '明日 出張しなくても いいですか。',
-            romaji: 'Ashita shutchō shinakute mo ii desu ka.',
+            jp: '健康保険証を 持って 来なければ なりませんか。',
+            romaji: 'Kenkō hoken shō o motte konakereba narimasen ka.',
             meaning: {
-              en: 'Do I not have to go on a business trip tomorrow?',
-              vi: 'Ngày mai tôi không cần đi công tác phải không?'
+              en: 'Must I bring my health insurance card?',
+              vi: 'Tôi có phải mang thẻ bảo hiểm y tế không?'
             },
             ruby: [
-              { base: '明', reading: 'あ' },
-              { base: '日', reading: 'した' },
-              { base: '出', reading: 'しゅっ' },
-              { base: '張', reading: 'ちょう' }
-            ]
+              { base: '健', reading: 'けん' },
+              { base: '康', reading: 'こう' },
+              { base: '保', reading: 'ほ' },
+              { base: '険', reading: 'けん' },
+              { base: '証', reading: 'しょう' },
+              { base: '持', reading: 'も' },
+              { base: '来', reading: 'こ' }
+            ],
+            dialogueGroup: 'qa-17-3-1'
           },
           {
-            jp: 'はい、出張しなくても いいです。',
-            romaji: 'Hai, shutchō shinakute mo ii desu.',
-            meaning: { en: "Yes, you don't have to go.", vi: 'Ừ, không đi công tác cũng được.' },
+            jp: 'はい、持って 来て ください。',
+            romaji: 'Hai, motte kite kudasai.',
+            meaning: { en: 'Yes, please bring it.', vi: 'Vâng, anh/chị mang theo nhé.' },
             ruby: [
-              { base: '出', reading: 'しゅっ' },
-              { base: '張', reading: 'ちょう' }
-            ]
-          },
-          {
-            jp: 'いいえ、出張しなければ なりません。',
-            romaji: 'Iie, shutchō shinakereba narimasen.',
-            meaning: { en: 'No, you have to go.', vi: 'Không, bạn phải đi công tác.' },
-            ruby: [
-              { base: '出', reading: 'しゅっ' },
-              { base: '張', reading: 'ちょう' }
-            ]
+              { base: '持', reading: 'も' },
+              { base: '来', reading: 'き' }
+            ],
+            dialogueGroup: 'qa-17-3-1'
           }
         ]
-      },
+      }
+    },
+    {
+      pattern: 'V-なくても いいです',
       flashcardSentences: [
         {
           jp: 'あしたは 来なくても いいです。',
@@ -852,8 +820,8 @@ export const n5Lesson17: Lesson = {
       highlights: ['なくても', 'いいです'],
       title: { en: 'Do not have to (V-なくてもいいです)', vi: 'Không cần ~ (V-なくてもいいです)' },
       explanation: {
-        en: 'V-なくても いいです means you do not have to do something. Take the ない form, drop the last い and add くても いいです. For example: 書かない -> 書かなくても いいです (you do not have to write). Literally "even if you do not do it, it is fine". It is the answer to "must I?" (〜なければ なりませんか) when the answer is no.',
-        vi: 'V-なくても いいです nghĩa là không cần làm gì. Lấy thể ない, bỏ い cuối rồi thêm くても いいです. Ví dụ: 書かない -> 書かなくても いいです (không cần viết). Nghĩa đen là "dù không làm cũng được". Khi được hỏi 〜なければ なりませんか (có phải làm không?) mà không cần làm, thì trả lời bằng mẫu này.'
+        en: 'V-なくても いいです means you do not have to do something. Take the ない form, drop the last い and add くても いいです. For example: 書かない -> 書かなくても いいです (you do not have to write). Literally "even if you do not do it, it is fine".',
+        vi: 'V-なくても いいです nghĩa là không cần làm gì. Lấy thể ない, bỏ い cuối rồi thêm くても いいです. Ví dụ: 書かない -> 書かなくても いいです (không cần viết). Nghĩa đen là "dù không làm cũng được".'
       },
       explanationRuby: [
         { base: '書', reading: 'か' },
@@ -885,34 +853,41 @@ export const n5Lesson17: Lesson = {
             { base: '答', reading: 'こた' },
             { base: '覚', reading: 'おぼ' }
           ]
-        },
-        {
-          jp: '明日 出張しなくても いいですか。',
-          romaji: 'Ashita shutchō shinakute mo ii desu ka.',
-          meaning: {
-            en: 'Do I not have to go on a business trip tomorrow?',
-            vi: 'Ngày mai tôi không cần đi công tác phải không?'
-          },
-          dialogueGroup: 'trip',
-          ruby: [
-            { base: '明', reading: 'あ' },
-            { base: '日', reading: 'した' },
-            { base: '出', reading: 'しゅっ' },
-            { base: '張', reading: 'ちょう' }
-          ]
-        },
-        {
-          jp: 'はい、大丈夫です。',
-          romaji: 'Hai, daijōbu desu.',
-          meaning: { en: 'Yes, that is fine.', vi: 'Vâng, không sao.' },
-          dialogueGroup: 'trip',
-          ruby: [
-            { base: '大', reading: 'だい' },
-            { base: '丈', reading: 'じょう' },
-            { base: '夫', reading: 'ぶ' }
-          ]
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          en: 'It is the answer to "must I?" (〜なければ なりませんか) when the answer is no. If you do have to, answer いいえ、〜なければ なりません.',
+          vi: 'Khi được hỏi 〜なければ なりませんか (có phải làm không?) mà không cần làm, thì trả lời bằng mẫu này. Nếu phải làm thì trả lời いいえ、〜なければ なりません.'
+        },
+        examples: [
+          {
+            jp: '明日 出張しなくても いいですか。',
+            romaji: 'Ashita shutchō shinakute mo ii desu ka.',
+            meaning: {
+              en: 'Do I not have to go on a business trip tomorrow?',
+              vi: 'Ngày mai tôi không cần đi công tác phải không?'
+            },
+            ruby: [
+              { base: '明', reading: 'あ' },
+              { base: '日', reading: 'した' },
+              { base: '出', reading: 'しゅっ' },
+              { base: '張', reading: 'ちょう' }
+            ],
+            dialogueGroup: 'qa-17-4-1'
+          },
+          {
+            jp: 'はい、出張しなくても いいです。',
+            romaji: 'Hai, shutchō shinakute mo ii desu.',
+            meaning: { en: "Yes, you don't have to go.", vi: 'Ừ, không đi công tác cũng được.' },
+            ruby: [
+              { base: '出', reading: 'しゅっ' },
+              { base: '張', reading: 'ちょう' }
+            ],
+            dialogueGroup: 'qa-17-4-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'Topic は (を→は)',
@@ -1040,36 +1015,40 @@ export const n5Lesson17: Lesson = {
             { base: '前', reading: 'まえ' },
             { base: '飲', reading: 'の' }
           ]
-        },
-        {
-          jp: '病院の 代金は いつ 払わなければ なりませんか。',
-          romaji: 'Byōin no daikin wa itsu harawanakereba narimasen ka.',
-          meaning: {
-            en: 'By when must I pay the hospital bill?',
-            vi: 'Tôi phải trả tiền viện phí trước khi nào?'
-          },
-          dialogueGroup: 'pay',
-          ruby: [
-            { base: '病', reading: 'びょう' },
-            { base: '院', reading: 'いん' },
-            { base: '代', reading: 'だい' },
-            { base: '金', reading: 'きん' },
-            { base: '払', reading: 'はら' }
-          ]
-        },
-        {
-          jp: '今日中に 払って ください。',
-          romaji: 'Kyō-jū ni haratte kudasai.',
-          meaning: { en: 'Please pay by the end of today.', vi: 'Xin trả trong hôm nay.' },
-          dialogueGroup: 'pay',
-          ruby: [
-            { base: '今', reading: 'きょ' },
-            { base: '日', reading: 'う' },
-            { base: '中', reading: 'じゅ' },
-            { base: '払', reading: 'はら' }
-          ]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '病院の 代金は いつ 払わなければ なりませんか。',
+            romaji: 'Byōin no daikin wa itsu harawanakereba narimasen ka.',
+            meaning: {
+              en: 'By when must I pay the hospital bill?',
+              vi: 'Tôi phải trả tiền viện phí trước khi nào?'
+            },
+            ruby: [
+              { base: '病', reading: 'びょう' },
+              { base: '院', reading: 'いん' },
+              { base: '代', reading: 'だい' },
+              { base: '金', reading: 'きん' },
+              { base: '払', reading: 'はら' }
+            ],
+            dialogueGroup: 'qa-17-6-1'
+          },
+          {
+            jp: '今日中に 払って ください。',
+            romaji: 'Kyō-jū ni haratte kudasai.',
+            meaning: { en: 'Please pay by the end of today.', vi: 'Xin trả trong hôm nay.' },
+            ruby: [
+              { base: '今', reading: 'きょ' },
+              { base: '日', reading: 'う' },
+              { base: '中', reading: 'じゅ' },
+              { base: '払', reading: 'はら' }
+            ],
+            dialogueGroup: 'qa-17-6-1'
+          }
+        ]
+      }
     }
   ],
   reading: [

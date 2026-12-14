@@ -645,43 +645,52 @@ export const n5Lesson4: Lesson = {
       highlights: ['時', '分', 'です', '何'],
       title: { en: 'Telling the time', vi: 'Nói giờ' },
       explanation: {
-        en: 'Add 時 (hours) and 分 (minutes) after numbers. 分 is ~fun after 2, 5, 7, 9 and ~pun after 1, 3, 4, 6, 8, 10 (e.g. 10分 = juppun). Ask the time with 今 何時ですか; ask minutes with 何分.',
-        vi: 'Thêm 時 (giờ) và 分 (phút) sau số. 分 đọc ~fun sau 2, 5, 7, 9 và ~pun sau 1, 3, 4, 6, 8, 10 (vd. 10分 = juppun). Hỏi giờ với 今 何時ですか, hỏi phút với 何分.'
+        en: 'Add 時 (hours) and 分 (minutes) after numbers. 分 is ~fun after 2, 5, 7, 9 and ~pun after 1, 3, 4, 6, 8, 10 (e.g. 10分 = juppun).',
+        vi: 'Thêm 時 (giờ) và 分 (phút) sau số. 分 đọc ~fun sau 2, 5, 7, 9 và ~pun sau 1, 3, 4, 6, 8, 10 (vd. 10分 = juppun).'
       },
       explanationRuby: [
         { base: '時', reading: 'じ' },
         { base: '分', reading: 'ふん' },
         { base: '分', reading: 'ふん' },
-        { base: '分', reading: 'ぷん' },
-        { base: '今', reading: 'いま' },
-        { base: '何', reading: 'なん' },
-        { base: '時', reading: 'じ' },
-        { base: '何', reading: 'なん' },
-        { base: '分', reading: 'ふん' }
+        { base: '分', reading: 'ぷん' }
       ],
-      examples: [
-        {
-          jp: '今 何時ですか。',
-          romaji: 'Ima nan-ji desu ka.',
-          meaning: { en: 'What time is it now?', vi: 'Bây giờ là mấy giờ?' },
-          dialogueGroup: 'time-now',
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '何', reading: 'なん' },
-            { base: '時', reading: 'じ' }
-          ]
+      examples: [],
+      answers: {
+        explanation: {
+          en: 'Ask the time with 今 何時ですか and the minutes with 何分.',
+          vi: 'Hỏi giờ với 今 何時ですか, hỏi phút với 何分.'
         },
-        {
-          jp: '7時10分です。',
-          romaji: 'Shichi-ji juppun desu.',
-          meaning: { en: "It's 7:10.", vi: '7 giờ 10 phút.' },
-          dialogueGroup: 'time-now',
-          ruby: [
-            { base: '時', reading: 'じ' },
-            { base: '分', reading: 'ぷん' }
-          ]
-        }
-      ]
+        explanationRuby: [
+          { base: '今', reading: 'いま' },
+          { base: '何', reading: 'なん' },
+          { base: '時', reading: 'じ' },
+          { base: '何', reading: 'なん' },
+          { base: '分', reading: 'ふん' }
+        ],
+        examples: [
+          {
+            jp: '今 何時ですか。',
+            romaji: 'Ima nan-ji desu ka.',
+            meaning: { en: 'What time is it now?', vi: 'Bây giờ là mấy giờ?' },
+            ruby: [
+              { base: '今', reading: 'いま' },
+              { base: '何', reading: 'なん' },
+              { base: '時', reading: 'じ' }
+            ],
+            dialogueGroup: 'qa-4-1-1'
+          },
+          {
+            jp: '7時10分です。',
+            romaji: 'Shichi-ji juppun desu.',
+            meaning: { en: "It's 7:10.", vi: '7 giờ 10 phút.' },
+            ruby: [
+              { base: '時', reading: 'じ' },
+              { base: '分', reading: 'ぷん' }
+            ],
+            dialogueGroup: 'qa-4-1-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'V ます',
@@ -825,42 +834,26 @@ export const n5Lesson4: Lesson = {
       highlights: ['ます', 'か', '何', 'に'],
       title: { en: 'Verb questions', vi: 'Câu hỏi với động từ' },
       explanation: {
-        en: 'Add か to make a yes/no question; word order stays the same. Put the question word where the answer goes. Repeat the verb in the answer - do not use そうです or ちがいます alone for verb questions.',
-        vi: 'Thêm か để hỏi có/không, trật tự câu giữ nguyên. Từ để hỏi đặt vào đúng chỗ của phần cần hỏi. Khi trả lời thì nhắc lại động từ. Câu hỏi có động từ không trả lời bằng そうです hay ちがいます.'
+        en: 'Add か to make a yes/no question; word order stays the same. Put the question word where the answer goes.',
+        vi: 'Thêm か để hỏi có/không, trật tự câu giữ nguyên. Từ để hỏi đặt vào đúng chỗ của phần cần hỏi.'
       },
-      examples: [
-        {
-          jp: 'きのう 勉強しましたか。',
-          romaji: 'Kinō benkyō shimashita ka.',
-          meaning: { en: 'Did you study yesterday?', vi: 'Hôm qua anh/chị có học không?' },
-          ruby: [
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' }
-          ]
-        },
-        {
-          jp: '毎朝 何時に 起きますか。',
-          romaji: 'Maiasa nan-ji ni okimasu ka.',
-          meaning: {
-            en: 'What time do you get up every morning?',
-            vi: 'Mỗi sáng anh/chị dậy lúc mấy giờ?'
-          },
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '朝', reading: 'あさ' },
-            { base: '何', reading: 'なん' },
-            { base: '時', reading: 'じ' },
-            { base: '起', reading: 'お' }
-          ]
-        }
-      ],
+      examples: [],
       answers: {
-        highlights: ['ました', 'ませんでした', 'に', 'ます'],
         explanation: {
-          en: 'Answer はい/いいえ plus the verb form, or give the time with ～に ～ます.',
-          vi: 'Trả lời はい/いいえ kèm động từ, hoặc nêu giờ với ～に ～ます.'
+          en: 'Repeat the verb in the answer: はい/いいえ plus the verb form, or give the time with ～に ～ます. Do not answer a verb question with そうです or ちがいます.',
+          vi: 'Khi trả lời thì nhắc lại động từ: はい/いいえ kèm động từ, hoặc nêu giờ với ～に ～ます. Câu hỏi có động từ không trả lời bằng そうです hay ちがいます.'
         },
         examples: [
+          {
+            jp: 'きのう 勉強しましたか。',
+            romaji: 'Kinō benkyō shimashita ka.',
+            meaning: { en: 'Did you study yesterday?', vi: 'Hôm qua anh/chị có học không?' },
+            ruby: [
+              { base: '勉', reading: 'べん' },
+              { base: '強', reading: 'きょう' }
+            ],
+            dialogueGroup: 'qa-4-3-1'
+          },
           {
             jp: 'はい、勉強しました。',
             romaji: 'Hai, benkyō shimashita.',
@@ -868,16 +861,24 @@ export const n5Lesson4: Lesson = {
             ruby: [
               { base: '勉', reading: 'べん' },
               { base: '強', reading: 'きょう' }
-            ]
+            ],
+            dialogueGroup: 'qa-4-3-1'
           },
           {
-            jp: 'いいえ、勉強しませんでした。',
-            romaji: 'Iie, benkyō shimasen deshita.',
-            meaning: { en: "No, I didn't study.", vi: 'Không, hôm qua tôi không học.' },
+            jp: '毎朝 何時に 起きますか。',
+            romaji: 'Maiasa nan-ji ni okimasu ka.',
+            meaning: {
+              en: 'What time do you get up every morning?',
+              vi: 'Mỗi sáng anh/chị dậy lúc mấy giờ?'
+            },
             ruby: [
-              { base: '勉', reading: 'べん' },
-              { base: '強', reading: 'きょう' }
-            ]
+              { base: '毎', reading: 'まい' },
+              { base: '朝', reading: 'あさ' },
+              { base: '何', reading: 'なん' },
+              { base: '時', reading: 'じ' },
+              { base: '起', reading: 'お' }
+            ],
+            dialogueGroup: 'qa-4-3-2'
           },
           {
             jp: '6時に 起きます。',
@@ -886,9 +887,11 @@ export const n5Lesson4: Lesson = {
             ruby: [
               { base: '時', reading: 'じ' },
               { base: '起', reading: 'お' }
-            ]
+            ],
+            dialogueGroup: 'qa-4-3-2'
           }
-        ]
+        ],
+        highlights: ['ました', 'ませんでした', 'に', 'ます']
       }
     },
     {

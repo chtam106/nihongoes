@@ -508,23 +508,6 @@ export const n4Lesson48: Lesson = {
     },
     {
       pattern: 'V-させて いただけませんか',
-      answers: {
-        examples: [
-          {
-            jp: 'ええ、どうぞ。',
-            romaji: 'Ee, dōzo.',
-            meaning: { en: 'Yes, go ahead.', vi: 'Vâng, xin mời.' }
-          },
-          {
-            jp: 'すみませんが、ここは ちょっと……。',
-            romaji: 'Sumimasen ga, koko wa chotto...',
-            meaning: {
-              en: 'Sorry, but here is not really...',
-              vi: 'Xin lỗi, chỗ này thì hơi khó...'
-            }
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: '少し 休ませて いただけませんか。',
@@ -548,37 +531,57 @@ export const n4Lesson48: Lesson = {
         en: 'V-させて いただけませんか asks a superior for permission to do something yourself. Compare Lesson 26 〜て いただけませんか (please do for me) with this pattern (please let me do).',
         vi: 'V-させて いただけませんか xin phép cấp trên cho mình được làm. So với bài 26 〜て いただけませんか (nhờ người khác làm), đây là xin phép cho bản thân được làm.'
       },
-      examples: [
-        {
-          jp: 'すみません。ここに 車を 止めさせて いただけませんか。',
-          romaji: 'Sumimasen. Koko ni kuruma o tomesasete itadakemasen ka.',
-          meaning: {
-            en: 'Excuse me. May I park here for a while?',
-            vi: 'Xin lỗi, làm ơn cho tôi để xe ở đây một lát có được không ạ?'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            jp: 'すみません。ここに 車を 止めさせて いただけませんか。',
+            romaji: 'Sumimasen. Koko ni kuruma o tomesasete itadakemasen ka.',
+            meaning: {
+              en: 'Excuse me. May I park here for a while?',
+              vi: 'Xin lỗi, làm ơn cho tôi để xe ở đây một lát có được không ạ?'
+            },
+            ruby: [
+              { base: '車', reading: 'くるま' },
+              { base: '止', reading: 'と' }
+            ],
+            dialogueGroup: 'qa-48-3-1'
           },
-          ruby: [
-            { base: '車', reading: 'くるま' },
-            { base: '止', reading: 'と' }
-          ]
-        },
-        {
-          jp: '友達の 結婚式が あるので、早く 帰らせて いただけませんか。',
-          romaji: 'Tomodachi no kekkonshiki ga aru node, hayaku kaerasete itadakemasen ka.',
-          meaning: {
-            en: 'A friend is getting married, so may I leave early?',
-            vi: 'Tôi phải đi dự đám cưới bạn nên cho phép tôi về sớm có được không?'
+          {
+            jp: 'すみませんが、ここは ちょっと……。',
+            romaji: 'Sumimasen ga, koko wa chotto...',
+            meaning: {
+              en: 'Sorry, but here is not really...',
+              vi: 'Xin lỗi, chỗ này thì hơi khó...'
+            },
+            dialogueGroup: 'qa-48-3-1'
           },
-          ruby: [
-            { base: '友', reading: 'とも' },
-            { base: '達', reading: 'だち' },
-            { base: '結', reading: 'けっ' },
-            { base: '婚', reading: 'こん' },
-            { base: '式', reading: 'しき' },
-            { base: '早', reading: 'はや' },
-            { base: '帰', reading: 'かえ' }
-          ]
-        }
-      ]
+          {
+            jp: '友達の 結婚式が あるので、早く 帰らせて いただけませんか。',
+            romaji: 'Tomodachi no kekkonshiki ga aru node, hayaku kaerasete itadakemasen ka.',
+            meaning: {
+              en: 'A friend is getting married, so may I leave early?',
+              vi: 'Tôi phải đi dự đám cưới bạn nên cho phép tôi về sớm có được không?'
+            },
+            ruby: [
+              { base: '友', reading: 'とも' },
+              { base: '達', reading: 'だち' },
+              { base: '結', reading: 'けっ' },
+              { base: '婚', reading: 'こん' },
+              { base: '式', reading: 'しき' },
+              { base: '早', reading: 'はや' },
+              { base: '帰', reading: 'かえ' }
+            ],
+            dialogueGroup: 'qa-48-3-2'
+          },
+          {
+            jp: 'ええ、どうぞ。',
+            romaji: 'Ee, dōzo.',
+            meaning: { en: 'Yes, go ahead.', vi: 'Vâng, xin mời.' },
+            dialogueGroup: 'qa-48-3-2'
+          }
+        ]
+      }
     }
   ],
   reading: [

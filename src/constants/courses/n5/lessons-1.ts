@@ -656,79 +656,53 @@ export const n5Lesson1: Lesson = {
         en: 'Add か to the end to make a yes/no question. No question mark is needed in Japanese.',
         vi: 'Thêm か vào cuối câu để tạo câu hỏi có/không. Tiếng Nhật không cần dấu chấm hỏi.'
       },
-      examples: [
-        {
-          jp: 'あなたは 学生ですか。',
-          romaji: 'Anata wa gakusei desu ka.',
-          meaning: { en: 'Are you a student?', vi: 'Bạn là học sinh phải không?' },
-          ruby: [
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
-        },
-        {
-          jp: 'あの人は 先生ですか。',
-          romaji: 'Ano hito wa sensei desu ka.',
-          meaning: {
-            en: 'Is that person a teacher?',
-            vi: 'Người kia là giáo viên phải không?'
-          },
-          ruby: [
-            { base: '人', reading: 'ひと' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' }
-          ]
-        }
-      ],
+      examples: [],
       answers: {
-        highlights: ['です', 'じゃありません', 'そうです', 'ちがいます'],
         explanation: {
           en: 'Answer はい、そうです ("yes, that\'s right") or いいえ、ちがいます ("no, that\'s wrong"); you can also answer with the full sentence - affirmative (はい、～です) or negative (いいえ、～じゃありません).',
           vi: 'Trả lời はい、そうです ("vâng, đúng vậy") hoặc いいえ、ちがいます ("không, không phải"). Cũng có thể trả lời bằng cả câu - khẳng định (はい、～です) hoặc phủ định (いいえ、～じゃありません).'
         },
         examples: [
           {
+            jp: 'あなたは 学生ですか。',
+            romaji: 'Anata wa gakusei desu ka.',
+            meaning: { en: 'Are you a student?', vi: 'Bạn là học sinh phải không?' },
+            ruby: [
+              { base: '学', reading: 'がく' },
+              { base: '生', reading: 'せい' }
+            ],
+            dialogueGroup: 'qa-1-3-1'
+          },
+          {
             jp: 'はい、学生です。',
             romaji: 'Hai, gakusei desu.',
-            meaning: {
-              en: "Yes, I'm a student. (full affirmative)",
-              vi: 'Vâng, tôi là học sinh. (khẳng định đầy đủ)'
-            },
+            meaning: { en: "Yes, I'm a student.", vi: 'Vâng, tôi là học sinh.' },
             ruby: [
               { base: '学', reading: 'がく' },
               { base: '生', reading: 'せい' }
-            ]
+            ],
+            dialogueGroup: 'qa-1-3-1'
           },
           {
-            jp: 'いいえ、学生じゃありません。',
-            romaji: 'Iie, gakusei ja arimasen.',
-            meaning: {
-              en: "No, I'm not a student. (full negative)",
-              vi: 'Không, tôi không phải học sinh. (phủ định đầy đủ)'
-            },
+            jp: 'あの人は 先生ですか。',
+            romaji: 'Ano hito wa sensei desu ka.',
+            meaning: { en: 'Is that person a teacher?', vi: 'Người kia là giáo viên phải không?' },
             ruby: [
-              { base: '学', reading: 'がく' },
+              { base: '人', reading: 'ひと' },
+              { base: '先', reading: 'せん' },
               { base: '生', reading: 'せい' }
-            ]
-          },
-          {
-            jp: 'はい、そうです。',
-            romaji: 'Hai, sō desu.',
-            meaning: {
-              en: "Yes, that's right. (short affirmative)",
-              vi: 'Vâng, đúng vậy. (khẳng định gọn)'
-            }
+            ],
+            dialogueGroup: 'qa-1-3-2'
           },
           {
             jp: 'いいえ、違います。',
             romaji: 'Iie, chigaimasu.',
-            meaning: {
-              en: "No, that's wrong. (short negative)",
-              vi: 'Không, không phải. (phủ định gọn)'
-            },
-            ruby: [{ base: '違', reading: 'ちが' }]
+            meaning: { en: "No, that's wrong.", vi: 'Không, không phải.' },
+            ruby: [{ base: '違', reading: 'ちが' }],
+            dialogueGroup: 'qa-1-3-2'
           }
-        ]
+        ],
+        highlights: ['です', 'じゃありません', 'そうです', 'ちがいます']
       }
     },
     {
@@ -879,32 +853,33 @@ export const n5Lesson1: Lesson = {
         vi: 'Dùng だれ để hỏi người đó là ai. どなた là cách nói lịch sự, dùng với あの方.'
       },
       explanationRuby: [{ base: '方', reading: 'かた' }],
-      examples: [
-        {
-          jp: 'あの人は だれですか。',
-          romaji: 'Ano hito wa dare desu ka.',
-          meaning: { en: 'Who is that person?', vi: 'Người kia là ai?' },
-          ruby: [{ base: '人', reading: 'ひと' }]
-        },
-        {
-          jp: 'あの方は どなたですか。',
-          romaji: 'Ano kata wa donata desu ka.',
-          meaning: { en: 'Who is that person? (polite)', vi: 'Vị kia là ai? (lịch sự)' },
-          ruby: [{ base: '方', reading: 'かた' }]
-        }
-      ],
+      examples: [],
       answers: {
-        highlights: ['は', 'です'],
         explanation: {
           en: 'Answer by naming the person or their role with N1 は N2 です.',
           vi: 'Trả lời bằng N1 は N2 です, nêu tên hoặc vai trò của người đó.'
         },
         examples: [
           {
+            jp: 'あの人は だれですか。',
+            romaji: 'Ano hito wa dare desu ka.',
+            meaning: { en: 'Who is that person?', vi: 'Người kia là ai?' },
+            ruby: [{ base: '人', reading: 'ひと' }],
+            dialogueGroup: 'qa-1-6-1'
+          },
+          {
             jp: 'あの人は アレックスさんです。',
             romaji: 'Ano hito wa Arekkusu-san desu.',
             meaning: { en: 'That person is Alex.', vi: 'Người kia là anh Alex.' },
-            ruby: [{ base: '人', reading: 'ひと' }]
+            ruby: [{ base: '人', reading: 'ひと' }],
+            dialogueGroup: 'qa-1-6-1'
+          },
+          {
+            jp: 'あの方は どなたですか。',
+            romaji: 'Ano kata wa donata desu ka.',
+            meaning: { en: 'Who is that person? (polite)', vi: 'Vị kia là ai? (lịch sự)' },
+            ruby: [{ base: '方', reading: 'かた' }],
+            dialogueGroup: 'qa-1-6-2'
           },
           {
             jp: 'あの方は やまだ先生です。',
@@ -914,9 +889,11 @@ export const n5Lesson1: Lesson = {
               { base: '方', reading: 'かた' },
               { base: '先', reading: 'せん' },
               { base: '生', reading: 'せい' }
-            ]
+            ],
+            dialogueGroup: 'qa-1-6-2'
           }
-        ]
+        ],
+        highlights: ['は', 'です']
       }
     },
     {
@@ -984,25 +961,8 @@ export const n5Lesson1: Lesson = {
         { base: '何', reading: 'なん' },
         { base: '歳', reading: 'さい' }
       ],
-      examples: [
-        {
-          jp: 'ゆきちゃんは 何歳ですか。',
-          romaji: 'Yuki-chan wa nansai desu ka.',
-          meaning: { en: 'How old is Yuki?', vi: 'Bé Yuki bao nhiêu tuổi?' },
-          ruby: [
-            { base: '何', reading: 'なん' },
-            { base: '歳', reading: 'さい' }
-          ]
-        },
-        {
-          jp: 'おいくつですか。',
-          romaji: 'Oikutsu desu ka.',
-          meaning: { en: 'How old are you? (polite)', vi: 'Anh/chị bao nhiêu tuổi? (lịch sự)' }
-        }
-      ],
+      examples: [],
       answers: {
-        highlights: ['歳', 'です'],
-        excludeHighlights: ['はたち'],
         explanation: {
           en: 'Answer with a number + 歳; 20 years old is the special reading はたち.',
           vi: 'Trả lời bằng số + 歳. 20 tuổi đọc đặc biệt là はたち.'
@@ -1010,10 +970,27 @@ export const n5Lesson1: Lesson = {
         explanationRuby: [{ base: '歳', reading: 'さい' }],
         examples: [
           {
+            jp: 'ゆきちゃんは 何歳ですか。',
+            romaji: 'Yuki-chan wa nansai desu ka.',
+            meaning: { en: 'How old is Yuki?', vi: 'Bé Yuki bao nhiêu tuổi?' },
+            ruby: [
+              { base: '何', reading: 'なん' },
+              { base: '歳', reading: 'さい' }
+            ],
+            dialogueGroup: 'qa-1-7-1'
+          },
+          {
             jp: '9歳です。',
             romaji: 'Kyū-sai desu.',
             meaning: { en: 'She is nine years old.', vi: 'Bé 9 tuổi.' },
-            ruby: [{ base: '歳', reading: 'さい' }]
+            ruby: [{ base: '歳', reading: 'さい' }],
+            dialogueGroup: 'qa-1-7-1'
+          },
+          {
+            jp: 'おいくつですか。',
+            romaji: 'Oikutsu desu ka.',
+            meaning: { en: 'How old are you? (polite)', vi: 'Anh/chị bao nhiêu tuổi? (lịch sự)' },
+            dialogueGroup: 'qa-1-7-2'
           },
           {
             jp: 'はたちです。',
@@ -1021,9 +998,12 @@ export const n5Lesson1: Lesson = {
             meaning: {
               en: "I'm 20 years old. (special reading)",
               vi: 'Tôi 20 tuổi. (cách đọc đặc biệt)'
-            }
+            },
+            dialogueGroup: 'qa-1-7-2'
           }
-        ]
+        ],
+        highlights: ['歳', 'です'],
+        excludeHighlights: ['はたち']
       }
     },
     {

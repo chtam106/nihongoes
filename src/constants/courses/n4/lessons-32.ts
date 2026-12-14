@@ -699,36 +699,6 @@ export const n4Lesson32: Lesson = {
     },
     {
       pattern: 'Plain form + でしょう',
-      answers: {
-        examples: [
-          {
-            jp: 'タワポンさんは 合格するでしょうか。',
-            romaji: 'Tawapon-san wa gōkaku suru deshō ka.',
-            meaning: {
-              en: 'Do you think Thawaphon will pass?',
-              vi: 'Liệu anh Thawaphon có đỗ không?'
-            },
-            ruby: [
-              { base: '合', reading: 'ごう' },
-              { base: '格', reading: 'かく' }
-            ]
-          },
-          {
-            jp: 'ええ、きっと 合格するでしょう。',
-            romaji: 'Ee, kitto gōkaku suru deshō.',
-            meaning: { en: 'Yes, he will surely pass.', vi: 'Vâng, chắc chắn sẽ đỗ.' },
-            ruby: [
-              { base: '合', reading: 'ごう' },
-              { base: '格', reading: 'かく' }
-            ]
-          },
-          {
-            jp: 'さあ、どうでしょうか。',
-            romaji: 'Saa, dō deshō ka.',
-            meaning: { en: 'Hmm, I wonder.', vi: 'Hừm, không biết nữa.' }
-          }
-        ]
-      },
       flashcardSentences: [
         {
           jp: 'あしたは 晴れるでしょう。',
@@ -755,28 +725,32 @@ export const n4Lesson32: Lesson = {
             { base: '雪', reading: 'ゆき' },
             { base: '降', reading: 'ふ' }
           ]
-        },
-        {
-          jp: 'タワポンさんは 合格するでしょうか。',
-          romaji: 'Tawapon-san wa gōkaku suru deshō ka.',
-          meaning: { en: 'Will Mr. Thawaphon pass?', vi: 'Anh Thawaphon có đỗ không?' },
-          ruby: [
-            { base: '合', reading: 'ごう' },
-            { base: '格', reading: 'かく' }
-          ],
-          dialogueGroup: 'qa-8-32'
-        },
-        {
-          jp: 'きっと 合格するでしょう。',
-          romaji: 'Kitto gōkaku suru deshō.',
-          meaning: { en: 'He will surely pass.', vi: 'Chắc là đỗ thôi.' },
-          ruby: [
-            { base: '合', reading: 'ごう' },
-            { base: '格', reading: 'かく' }
-          ],
-          dialogueGroup: 'qa-8-32'
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: 'タワポンさんは 合格するでしょうか。',
+            romaji: 'Tawapon-san wa gōkaku suru deshō ka.',
+            meaning: { en: 'Will Mr. Thawaphon pass?', vi: 'Anh Thawaphon có đỗ không?' },
+            ruby: [
+              { base: '合', reading: 'ごう' },
+              { base: '格', reading: 'かく' }
+            ],
+            dialogueGroup: 'qa-32-2-1'
+          },
+          {
+            jp: 'ええ、きっと 合格するでしょう。',
+            romaji: 'Ee, kitto gōkaku suru deshō.',
+            meaning: { en: 'Yes, he will surely pass.', vi: 'Vâng, chắc chắn sẽ đỗ.' },
+            ruby: [
+              { base: '合', reading: 'ごう' },
+              { base: '格', reading: 'かく' }
+            ],
+            dialogueGroup: 'qa-32-2-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'Plain form + かもしれません',
