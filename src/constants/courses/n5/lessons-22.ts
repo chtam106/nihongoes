@@ -338,8 +338,8 @@ export const n5Lesson22: Lesson = {
       highlights: [],
       title: { en: 'Modifying nouns (普通形＋N)', vi: 'Bổ nghĩa danh từ (普通形＋N)' },
       explanation: {
-        en: 'Place a verb, i-adjective, or na-adjective in plain form directly before a noun to describe it: 読む 本, 高い ビル, 静かな 町.',
-        vi: 'Đặt động từ, tính từ い, hoặc tính từ な ở thể thường ngay trước danh từ để bổ nghĩa: 読む 本, 高い ビル, 静かな 町.'
+        en: 'Place a verb, i-adjective, or na-adjective in plain form directly before a noun to describe it. For example: 読む 本, 高い ビル, 静かな 町.',
+        vi: 'Đặt động từ, tính từ い, hoặc tính từ な ở thể thường ngay trước danh từ để bổ nghĩa. Ví dụ: 読む 本, 高い ビル, 静かな 町.'
       },
       explanationRuby: [
         { base: '読', reading: 'よ' },
@@ -408,8 +408,8 @@ export const n5Lesson22: Lesson = {
       highlights: [],
       title: { en: 'Relative clauses', vi: 'Mệnh đề quan hệ' },
       explanation: {
-        en: 'A clause in plain form before a noun works like "who/which/that" in English: パリで 生まれた 人, 昨日 買った セーター.',
-        vi: 'Mệnh đề thể thường đứng trước danh từ tương đương "người/cái mà...": パリで 生まれた 人, 昨日 買った セーター.'
+        en: 'A clause in plain form before a noun works like "who/which/that" in English. For example: パリで 生まれた 人, 昨日 買った セーター.',
+        vi: 'Mệnh đề thể thường đứng trước danh từ tương đương "người/cái mà...". Ví dụ: パリで 生まれた 人, 昨日 買った セーター.'
       },
       explanationRuby: [
         { base: '生', reading: 'う' },
@@ -490,8 +490,8 @@ export const n5Lesson22: Lesson = {
         vi: 'Thời gian, lời hẹn, việc cần làm (V＋時間/約束/用事)'
       },
       explanation: {
-        en: 'With 時間, 約束, or 用事, use the dictionary form of the verb to say what you will do: 買い物に 行く 時間, 会う 約束, 出張する 用事.',
-        vi: 'Với 時間, 約束, hoặc 用事, dùng thể từ điển của động từ để nói việc sẽ làm: 買い物に 行く 時間, 会う 約束, 出張する 用事.'
+        en: 'With 時間, 約束, or 用事, use the dictionary form of the verb to say what you will do. For example: 買い物に 行く 時間, 会う 約束, 出張する 用事.',
+        vi: 'Với 時間, 約束, hoặc 用事, dùng thể từ điển của động từ để nói việc sẽ làm. Ví dụ: 買い物に 行く 時間, 会う 約束, 出張する 用事.'
       },
       explanationRuby: [
         { base: '時', reading: 'じ' },

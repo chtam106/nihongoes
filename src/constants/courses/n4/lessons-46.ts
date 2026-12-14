@@ -553,8 +553,8 @@ export const n4Lesson46: Lesson = {
       highlights: ['ばかり'],
       title: { en: 'Just did (V-た ばかり)', vi: 'Vừa mới làm (V-た ばかり)' },
       explanation: {
-        en: 'V-た ばかり shows something happened a short time ago and the state still feels fresh: 3月に 卒業した ばかり, 先週 買った ばかり.',
-        vi: 'V-た ばかり cho thấy việc vừa mới xảy ra và trạng thái còn mới: 3月に 卒業した ばかり, 先週 買った ばかり.'
+        en: 'V-た ばかり shows something happened a short time ago and the state still feels fresh. For example: 3月に 卒業した ばかり, 先週 買った ばかり.',
+        vi: 'V-た ばかり cho thấy việc vừa mới xảy ra và trạng thái còn mới. Ví dụ: 3月に 卒業した ばかり, 先週 買った ばかり.'
       },
       explanationRuby: [
         { base: '月', reading: 'げつ' },
@@ -656,8 +656,8 @@ export const n4Lesson46: Lesson = {
       highlights: ['はず'],
       title: { en: 'Should be, expected to (はずです)', vi: 'Chắc là, lẽ ra (はずです)' },
       explanation: {
-        en: 'Plain form + はずです expresses a logical expectation based on evidence: 会議室に いる はずです. Negative: はずがありません / はずが ない.',
-        vi: 'Thể thường + はずです diễn tả kỳ vọng hợp lý dựa trên bằng chứng: 会議室に いる はずです. Phủ định: はずがありません / はずが ない.'
+        en: 'Plain form + はずです expresses a logical expectation based on evidence. For example: 会議室に いる はずです. Negative: はずがありません / はずが ない.',
+        vi: 'Thể thường + はずです diễn tả kỳ vọng hợp lý dựa trên bằng chứng. Ví dụ: 会議室に いる はずです. Phủ định: はずがありません / はずが ない.'
       },
       explanationRuby: [
         { base: '会', reading: 'かい' },

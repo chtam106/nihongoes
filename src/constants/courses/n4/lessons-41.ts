@@ -701,8 +701,8 @@ export const n4Lesson41: Lesson = {
       highlights: ['て', 'あげ', 'もら', 'くれ'],
       title: { en: 'Giving and receiving actions', vi: 'Cho và nhận hành vi' },
       explanation: {
-        en: 'Te-form + あげる / もらう / くれる turns an action into a favor, with the same direction as giving things: あげる = I do it for someone else; もらう = I have someone do it for me (the doer takes に); くれる = someone does it for me (the doer takes が). 部長が 報告書を 直して くれました = 部長に 報告書を 直して もらいました (the manager corrected my report).',
-        vi: 'Thể て + あげる / もらう / くれる biến một hành động thành việc giúp, cùng hướng với động từ cho nhận đồ vật: あげる = tôi làm giúp người khác; もらう = tôi được người khác làm cho (người làm đi với に); くれる = người khác làm cho tôi (người làm đi với が). 部長が 報告書を 直して くれました = 部長に 報告書を 直して もらいました (trưởng phòng đã sửa báo cáo giúp tôi).'
+        en: 'Te-form + あげる / もらう / くれる turns an action into a favor, with the same direction as giving things: あげる = I do it for someone else; もらう = I have someone do it for me (the doer takes に); くれる = someone does it for me (the doer takes が). For example: 部長が 報告書を 直して くれました = 部長に 報告書を 直して もらいました (the manager corrected my report).',
+        vi: 'Thể て + あげる / もらう / くれる biến một hành động thành việc giúp, cùng hướng với động từ cho nhận đồ vật: あげる = tôi làm giúp người khác; もらう = tôi được người khác làm cho (người làm đi với に); くれる = người khác làm cho tôi (người làm đi với が). Ví dụ: 部長が 報告書を 直して くれました = 部長に 報告書を 直して もらいました (trưởng phòng đã sửa báo cáo giúp tôi).'
       },
       explanationRuby: [
         { base: '部', reading: 'ぶ' },
@@ -783,8 +783,8 @@ export const n4Lesson41: Lesson = {
       highlights: ['て', 'ください'],
       title: { en: 'Honorific favors (てください)', vi: 'Nhờ vả kính ngữ (てください)' },
       explanation: {
-        en: '～て ください is an ordinary request or instruction. When asking someone above you, the more polite ～て いただけませんか is better: 新しい コピー機の 使い方を 教えて いただけませんか.',
-        vi: '～て ください là lời nhờ hoặc chỉ dẫn thông thường. Khi nhờ người trên, nên dùng ～て いただけませんか cho lịch sự hơn: 新しい コピー機の 使い方を 教えて いただけませんか.'
+        en: '～て ください is an ordinary request or instruction. When asking someone above you, the more polite ～て いただけませんか is better. For example: 新しい コピー機の 使い方を 教えて いただけませんか.',
+        vi: '～て ください là lời nhờ hoặc chỉ dẫn thông thường. Khi nhờ người trên, nên dùng ～て いただけませんか cho lịch sự hơn. Ví dụ: 新しい コピー機の 使い方を 教えて いただけませんか.'
       },
       explanationRuby: [
         { base: '新', reading: 'あたら' },
@@ -837,8 +837,8 @@ export const n4Lesson41: Lesson = {
         vi: 'Làm quà kỷ niệm (に...てあげる)'
       },
       explanation: {
-        en: 'に before てあげる can mark doing something as a gift or memorial: 結婚の お祝いに 皿を あげます, 北海道旅行の お土産に 人形を 買いました.',
-        vi: 'に trước てあげる có thể chỉ làm gì như quà/kỷ niệm: 結婚の お祝いに 皿を あげます, 北海道旅行の お土産に 人形を 買いました.'
+        en: 'に before てあげる can mark doing something as a gift or memorial. For example: 結婚の お祝いに 皿を あげます, 北海道旅行の お土産に 人形を 買いました.',
+        vi: 'に trước てあげる có thể chỉ làm gì như quà/kỷ niệm. Ví dụ: 結婚の お祝いに 皿を あげます, 北海道旅行の お土産に 人形を 買いました.'
       },
       explanationRuby: [
         { base: '結', reading: 'けっ' },

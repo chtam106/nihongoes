@@ -575,8 +575,8 @@ export const n4Lesson40: Lesson = {
       highlights: ['か'],
       title: { en: 'Embedded questions (か / かどうか)', vi: 'Câu hỏi lồng (か / かどうか)' },
       explanation: {
-        en: 'Embed a question inside a sentence with plain form + か: JL107便が 何時に 着くか 調べて ください. For yes/no, use かどうか: 忘年会に 出られるかどうか 教えて ください.',
-        vi: 'Lồng câu hỏi bằng thể thường + か: JL107便が 何時に 着くか 調べて ください. Có/không dùng かどうか: 忘年会に 出られるかどうか 教えて ください.'
+        en: 'Embed a question inside a sentence with plain form + か. For example: JL107便が 何時に 着くか 調べて ください. For yes/no, use かどうか. For example: 忘年会に 出られるかどうか 教えて ください.',
+        vi: 'Lồng câu hỏi bằng thể thường + か. Ví dụ: JL107便が 何時に 着くか 調べて ください. Câu hỏi có/không thì dùng かどうか. Ví dụ: 忘年会に 出られるかどうか 教えて ください.'
       },
       explanationRuby: [
         { base: '便', reading: 'びん' },
@@ -650,8 +650,8 @@ export const n4Lesson40: Lesson = {
       highlights: ['み'],
       title: { en: 'Try doing (てみます)', vi: 'Thử làm (てみます)' },
       explanation: {
-        en: 'V-て みます: try doing V to see what it is like or how it turns out. It is not "try hard at something difficult"; it is "do it and see": この ズボンを 履いて みます (I will try these trousers on). With たい it means "I would like to try": 北海道へ 行って みたい です.',
-        vi: 'V-て みます: thử làm V xem thế nào, kết quả ra sao. Đây không phải "cố gắng làm việc khó" mà là "làm thử xem sao": この ズボンを 履いて みます (tôi mặc thử cái quần này). Đi với たい thành "muốn thử": 北海道へ 行って みたい です (tôi muốn thử đi đến Hokkaido).'
+        en: 'V-て みます: try doing V to see what it is like or how it turns out. It is not "try hard at something difficult"; it is "do it and see". For example: この ズボンを 履いて みます (I will try these trousers on). With たい it means "I would like to try". For example: 北海道へ 行って みたい です.',
+        vi: 'V-て みます: thử làm V xem thế nào, kết quả ra sao. Đây không phải "cố gắng làm việc khó" mà là "làm thử xem sao". Ví dụ: この ズボンを 履いて みます (tôi mặc thử cái quần này). Đi với たい thành "muốn thử". Ví dụ: 北海道へ 行って みたい です (tôi muốn thử đi đến Hokkaido).'
       },
       explanationRuby: [
         { base: '履', reading: 'は' },
@@ -773,8 +773,8 @@ export const n4Lesson40: Lesson = {
       highlights: ['か', 'な'],
       title: { en: 'Soft wondering (～かな)', vi: 'Tự hỏi nhẹ (～かな)' },
       explanation: {
-        en: 'かな at the end of a question expresses wondering aloud without demanding an answer: ハンスは 元気かな. Softer than a direct question.',
-        vi: 'かな ở cuối câu hỏi thể hiện tự hỏi, không đòi câu trả lời: ハンスは 元気かな. Nhẹ nhàng hơn hỏi trực tiếp.'
+        en: 'かな at the end of a question expresses wondering aloud without demanding an answer. For example: ハンスは 元気かな. Softer than a direct question.',
+        vi: 'かな ở cuối câu hỏi thể hiện tự hỏi, không đòi câu trả lời. Ví dụ: ハンスは 元気かな. Nhẹ nhàng hơn hỏi trực tiếp.'
       },
       explanationRuby: [
         { base: '元', reading: 'げん' },

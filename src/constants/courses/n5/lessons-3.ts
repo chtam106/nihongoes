@@ -555,8 +555,8 @@ export const n5Lesson3: Lesson = {
       highlights: ['は', 'です'],
       title: { en: 'Noun + です for location', vi: 'Danh từ は です (địa điểm)' },
       explanation: {
-        en: 'N は Place です: N is at Place. The thing or person comes first with は, the place goes before です: トイレは あそこです (the toilet is over there). It answers どこですか.',
-        vi: 'N は (nơi chốn) です: N ở (nơi chốn). Vật hoặc người đứng trước với は, nơi chốn đứng trước です: トイレは あそこです (nhà vệ sinh ở đằng kia). Đây là cách trả lời câu hỏi どこですか.'
+        en: 'N は Place です: N is at Place. The thing or person comes first with は, the place goes before です. For example: トイレは あそこです (the toilet is over there). It answers どこですか.',
+        vi: 'N は (nơi chốn) です: N ở (nơi chốn). Vật hoặc người đứng trước với は, nơi chốn đứng trước です. Ví dụ: トイレは あそこです (nhà vệ sinh ở đằng kia). Đây là cách trả lời câu hỏi どこですか.'
       },
       examples: [
         {

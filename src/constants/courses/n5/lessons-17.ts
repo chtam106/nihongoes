@@ -611,17 +611,9 @@ export const n5Lesson17: Lesson = {
       highlights: ['ない'],
       title: { en: 'Negative form (V-ない形)', vi: 'Thể phủ định (V-ない形)' },
       explanation: {
-        en: 'The ない form is the plain (casual) negative, used with friends and family: 書きます→書かない, 食べます→食べない, 来ます→来ない. Polite speech still uses ～ません; this lesson builds ないでください, なければなりません and なくてもいいです on the ない form.',
-        vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà: 書きます→書かない, 食べます→食べない, 来ます→来ない. Khi nói lịch sự vẫn dùng ～ません; thể ない còn là nền để ghép các mẫu ないでください, なければなりません, なくてもいいです trong bài này.'
+        en: 'The ない form is the plain (casual) negative, used with friends and family. Polite speech still uses ～ません; this lesson builds ないでください, なければなりません and なくてもいいです on the ない form.',
+        vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ません; thể ない còn là nền để ghép các mẫu ないでください, なければなりません, なくてもいいです trong bài này.'
       },
-      explanationRuby: [
-        { base: '書', reading: 'か' },
-        { base: '書', reading: 'か' },
-        { base: '食', reading: 'た' },
-        { base: '食', reading: 'た' },
-        { base: '来', reading: 'き' },
-        { base: '来', reading: 'こ' }
-      ],
       link: {
         href: `${routes.practice.verbs.nai}#guide`,
         label: {
@@ -685,13 +677,9 @@ export const n5Lesson17: Lesson = {
       highlights: ['ない', 'で', 'ください'],
       title: { en: 'Please do not (V-ないでください)', vi: 'Xin đừng ~ (V-ないでください)' },
       explanation: {
-        en: 'Take the ない form and add で ください to ask someone politely not to do something: 書かない -> 書かないで ください (please do not write). It is the negative of V-て ください.',
-        vi: 'Lấy thể ない rồi thêm で ください để lịch sự nhờ ai đó đừng làm gì: 書かない -> 書かないで ください (xin đừng viết). Đây là dạng phủ định của V-て ください.'
+        en: 'Take the ない form and add で ください to ask someone politely not to do something. It is the negative of V-て ください.',
+        vi: 'Lấy thể ない rồi thêm で ください để lịch sự nhờ ai đó đừng làm gì. Đây là dạng phủ định của V-て ください.'
       },
-      explanationRuby: [
-        { base: '書', reading: 'か' },
-        { base: '書', reading: 'か' }
-      ],
       examples: [
         {
           jp: 'ここで タバコを 吸わないで ください。',
@@ -743,8 +731,8 @@ export const n5Lesson17: Lesson = {
       highlights: ['なければ', 'なりません'],
       title: { en: 'Must (V-なければなりません)', vi: 'Phải ~ (V-なければなりません)' },
       explanation: {
-        en: 'V-なければ なりません means you must do something. Take the ない form, drop the last い and add ければ なりません: 書かない -> 書かなければ なりません (I must write). Literally "if I do not do it, it will not do". Casual short form: V-なきゃ.',
-        vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません: 書かない -> 書かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được". Dạng rút gọn thân mật: V-なきゃ.'
+        en: 'V-なければ なりません means you must do something. Take the ない form, drop the last い and add ければ なりません. For example: 書かない -> 書かなければ なりません (I must write). Literally "if I do not do it, it will not do". Casual short form: V-なきゃ.',
+        vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません. Ví dụ: 書かない -> 書かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được". Dạng rút gọn thân mật: V-なきゃ.'
       },
       explanationRuby: [
         { base: '書', reading: 'か' },
@@ -864,8 +852,8 @@ export const n5Lesson17: Lesson = {
       highlights: ['なくても', 'いいです'],
       title: { en: 'Do not have to (V-なくてもいいです)', vi: 'Không cần ~ (V-なくてもいいです)' },
       explanation: {
-        en: 'V-なくても いいです means you do not have to do something. Take the ない form, drop the last い and add くても いいです: 書かない -> 書かなくても いいです (you do not have to write). Literally "even if you do not do it, it is fine". It is the answer to "must I?" (〜なければ なりませんか) when the answer is no.',
-        vi: 'V-なくても いいです nghĩa là không cần làm gì. Lấy thể ない, bỏ い cuối rồi thêm くても いいです: 書かない -> 書かなくても いいです (không cần viết). Nghĩa đen là "dù không làm cũng được". Khi được hỏi 〜なければ なりませんか (có phải làm không?) mà không cần làm, thì trả lời bằng mẫu này.'
+        en: 'V-なくても いいです means you do not have to do something. Take the ない form, drop the last い and add くても いいです. For example: 書かない -> 書かなくても いいです (you do not have to write). Literally "even if you do not do it, it is fine". It is the answer to "must I?" (〜なければ なりませんか) when the answer is no.',
+        vi: 'V-なくても いいです nghĩa là không cần làm gì. Lấy thể ない, bỏ い cuối rồi thêm くても いいです. Ví dụ: 書かない -> 書かなくても いいです (không cần viết). Nghĩa đen là "dù không làm cũng được". Khi được hỏi 〜なければ なりませんか (có phải làm không?) mà không cần làm, thì trả lời bằng mẫu này.'
       },
       explanationRuby: [
         { base: '書', reading: 'か' },
@@ -947,8 +935,8 @@ export const n5Lesson17: Lesson = {
       highlights: ['は'],
       title: { en: 'Topic fronting (を→は)', vi: 'Đưa chủ đề lên (を→は)' },
       explanation: {
-        en: 'Replace を with は to front the object as the topic - often for contrast or emphasis. 昼ごはんは うちで 食べます (As for lunch, I eat at home).',
-        vi: 'Thay を bằng は để đưa tân ngữ lên làm chủ đề - thường để tương phản hoặc nhấn mạnh. 昼ごはんは うちで 食べます (Còn bữa trưa thì tôi ăn ở nhà).'
+        en: 'Replace を with は to front the object as the topic - often for contrast or emphasis. For example: 昼ごはんは うちで 食べます (As for lunch, I eat at home).',
+        vi: 'Thay を bằng は để đưa tân ngữ lên làm chủ đề - thường để tương phản hoặc nhấn mạnh. Ví dụ: 昼ごはんは うちで 食べます (Còn bữa trưa thì tôi ăn ở nhà).'
       },
       explanationRuby: [
         { base: '昼', reading: 'ひる' },

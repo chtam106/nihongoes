@@ -963,7 +963,7 @@ export const n5Lesson7: Lesson = {
       title: { en: 'Dropping particles in speech', vi: 'Lược trợ từ khi nói' },
       explanation: {
         en: 'In casual conversation は and を are often left out when the link between the sentences already makes the meaning clear: この スプーン、すてきですね。',
-        vi: 'Trong hội thoại thân mật, は và を thường được lược khi quan hệ giữa các câu đã làm rõ ý: この スプーン、すてきですね。'
+        vi: 'Trong hội thoại thân mật, は và を thường được lược khi quan hệ giữa các câu đã làm rõ ý. Ví dụ: この スプーン、すてきですね。'
       },
       examples: [
         {

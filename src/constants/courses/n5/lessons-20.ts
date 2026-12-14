@@ -439,16 +439,22 @@ export const n5Lesson20: Lesson = {
       highlights: ['plain'],
       title: { en: 'Plain (casual) forms', vi: 'Thể thân mật' },
       explanation: {
-        en: 'With family and close friends, use plain forms instead of ます/です: 書く/書かない/書いた, 高い, 暇だ. Na-adj and nouns use だ (静かだ, 学生だ).',
-        vi: 'Với gia đình và bạn thân, dùng thể thân mật thay ます/です: 書く/書かない/書いた, 高い, 暇だ. Tính từ な và danh từ dùng だ (静かだ, 学生だ).'
+        en: 'With family and close friends, use plain forms instead of ます/です.\n- Verbs: the dictionary form (書きます → 書く), the ない form for the negative (書きません → 書かない), the た form for the past (書きました → 書いた).\n- い-adjectives: drop です (高いです → 高い).\n- な-adjectives and nouns: change です to だ (暇です → 暇だ, 学生です → 学生だ).',
+        vi: 'Với gia đình và bạn thân, dùng thể thân mật thay cho ます/です.\n- Động từ: dùng thể nguyên dạng (書きます → 書く), thể ない khi phủ định (書きません → 書かない), thể た khi nói quá khứ (書きました → 書いた).\n- Tính từ い: bỏ です (高いです → 高い).\n- Tính từ な và danh từ: đổi です thành だ (暇です → 暇だ, 学生です → 学生だ).'
       },
       explanationRuby: [
         { base: '書', reading: 'か' },
         { base: '書', reading: 'か' },
         { base: '書', reading: 'か' },
+        { base: '書', reading: 'か' },
+        { base: '書', reading: 'か' },
+        { base: '書', reading: 'か' },
+        { base: '高', reading: 'たか' },
         { base: '高', reading: 'たか' },
         { base: '暇', reading: 'ひま' },
-        { base: '静', reading: 'しず' },
+        { base: '暇', reading: 'ひま' },
+        { base: '学', reading: 'がく' },
+        { base: '生', reading: 'せい' },
         { base: '学', reading: 'がく' },
         { base: '生', reading: 'せい' }
       ],
@@ -491,8 +497,8 @@ export const n5Lesson20: Lesson = {
       highlights: ['omit'],
       title: { en: 'Dropping particles', vi: 'Lược trợ từ' },
       explanation: {
-        en: 'In casual speech, particles like を、に、は may be dropped when the meaning is clear: ご飯 食べる？, 国 帰るの？',
-        vi: 'Khi nói thân mật, có thể bỏ を、に、は nếu nghĩa vẫn rõ: ご飯 食べる？, 国 帰るの？'
+        en: 'In casual speech, particles like を、に、は may be dropped when the meaning is clear. For example: ご飯 食べる？, 国 帰るの？',
+        vi: 'Khi nói thân mật, có thể bỏ を、に、は nếu nghĩa vẫn rõ. Ví dụ: ご飯 食べる？, 国 帰るの？'
       },
       explanationRuby: [
         { base: '飯', reading: 'はん' },
@@ -546,7 +552,7 @@ export const n5Lesson20: Lesson = {
       title: { en: 'But in casual speech (けど)', vi: 'Nhưng thân mật (けど)' },
       explanation: {
         en: 'けど links two clauses with contrast, like が in polite speech. Attach to plain form: 辛いけど、おいしい.',
-        vi: 'けど nối hai vế với nghĩa tương phản, giống が khi nói lịch sự. Gắn với thể thân mật: 辛いけど、おいしい.'
+        vi: 'けど nối hai vế với nghĩa tương phản, giống が khi nói lịch sự. Gắn với thể thân mật. Ví dụ: 辛いけど、おいしい.'
       },
       explanationRuby: [{ base: '辛', reading: 'から' }],
       examples: [

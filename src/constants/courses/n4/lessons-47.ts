@@ -552,8 +552,8 @@ export const n4Lesson47: Lesson = {
       highlights: ['そう'],
       title: { en: 'I hear that ~ (hearsay そうです)', vi: 'Nghe nói ~ (そうです truyền tin)' },
       explanation: {
-        en: 'Plain form + そうです reports information you heard or read - NOT appearance (that is 〜そうです after masu-stem from Lesson 43). ない → なさそう is different; hearsay keeps ない: 雨が 降らない そうです.',
-        vi: 'Thể thường + そうです truyền tin nghe/đọc được - KHÔNG phải vẻ ngoài (đó là 〜そうです sau thể ます ở Bài 43). Hearsay giữ ない: 雨が 降らない そうです.'
+        en: 'Plain form + そうです reports information you heard or read - NOT appearance (that is 〜そうです after masu-stem from Lesson 43). ない → なさそう is different; hearsay keeps ない. For example: 雨が 降らない そうです.',
+        vi: 'Thể thường + そうです truyền tin nghe/đọc được - KHÔNG phải vẻ ngoài (đó là 〜そうです sau thể ます ở Bài 43). Khi truyền tin, ない vẫn giữ nguyên. Ví dụ: 雨が 降らない そうです.'
       },
       explanationRuby: [
         { base: '雨', reading: 'あめ' },
@@ -634,8 +634,8 @@ export const n4Lesson47: Lesson = {
       highlights: ['よう'],
       title: { en: 'It seems ~ (〜ようです)', vi: 'Hình như ~ (〜ようです)' },
       explanation: {
-        en: 'Plain form + ようです expresses conjecture based on what you see or sense: 隣の 部屋に 人が いる ようです. It is stronger evidence than hearsay そうです.',
-        vi: 'Thể thường + ようです suy đoán dựa trên quan sát/cảm nhận: 隣の 部屋に 人が いる ようです. Bằng chứng mạnh hơn そうです truyền tin.'
+        en: 'Plain form + ようです expresses conjecture based on what you see or sense. For example: 隣の 部屋に 人が いる ようです. It is stronger evidence than hearsay そうです.',
+        vi: 'Thể thường + ようです suy đoán dựa trên quan sát/cảm nhận. Ví dụ: 隣の 部屋に 人が いる ようです. Bằng chứng mạnh hơn そうです truyền tin.'
       },
       explanationRuby: [
         { base: '隣', reading: 'とな' },
