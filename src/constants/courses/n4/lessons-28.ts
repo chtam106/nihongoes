@@ -713,28 +713,27 @@ export const n4Lesson28: Lesson = {
       },
       examples: [
         {
-          jp: '音楽を 聞きながら 食事します。',
-          romaji: 'Ongaku o kikinagara shokuji shimasu.',
-          meaning: { en: 'I eat while listening to music.', vi: 'Tôi vừa ăn vừa nghe nhạc.' },
+          jp: 'テレビを 見ながら 晩ごはんを 食べます。',
+          romaji: 'Terebi o minagara bangohan o tabemasu.',
+          meaning: { en: 'I eat dinner while watching TV.', vi: 'Tôi vừa xem tivi vừa ăn tối.' },
           ruby: [
-            { base: '音', reading: 'おん' },
-            { base: '楽', reading: 'がく' },
-            { base: '聞', reading: 'き' },
-            { base: '食', reading: 'しょく' },
-            { base: '事', reading: 'じ' }
+            { base: '見', reading: 'み' },
+            { base: '晩', reading: 'ばん' },
+            { base: '食', reading: 'た' }
           ]
         },
         {
-          jp: '運転する とき、眠くなったら ガムを かみます。',
-          romaji: 'Unten suru toki, nemukunattara gamu o kamimasu.',
+          jp: 'メモしながら 先生の 話を 聞きます。',
+          romaji: 'Memo shinagara sensei no hanashi o kikimasu.',
           meaning: {
-            en: 'When driving, if I get sleepy I chew gum.',
-            vi: 'Khi lái xe mà buồn ngủ thì tôi nhai kẹo cao su.'
+            en: 'I listen to the teacher while taking notes.',
+            vi: 'Tôi vừa ghi chép vừa nghe thầy giảng.'
           },
           ruby: [
-            { base: '運', reading: 'うん' },
-            { base: '転', reading: 'てん' },
-            { base: '眠', reading: 'ねむ' }
+            { base: '先', reading: 'せん' },
+            { base: '生', reading: 'せい' },
+            { base: '話', reading: 'はなし' },
+            { base: '聞', reading: 'き' }
           ]
         },
         {
@@ -760,34 +759,30 @@ export const n4Lesson28: Lesson = {
         },
         examples: [
           {
-            jp: '音楽を 聞きながら 勉強しますか。',
-            romaji: 'Ongaku o kikinagara benkyō shimasu ka.',
+            jp: 'テレビを 見ながら 宿題を しますか。',
+            romaji: 'Terebi o minagara shukudai o shimasu ka.',
             meaning: {
-              en: 'Do you study while listening to music?',
-              vi: 'Anh/chị vừa nghe nhạc vừa học bài à?'
+              en: 'Do you do your homework while watching TV?',
+              vi: 'Bạn vừa xem tivi vừa làm bài tập à?'
             },
             ruby: [
-              { base: '音', reading: 'おん' },
-              { base: '楽', reading: 'がく' },
-              { base: '聞', reading: 'き' },
-              { base: '勉', reading: 'べん' },
-              { base: '強', reading: 'きょう' }
+              { base: '見', reading: 'み' },
+              { base: '宿', reading: 'しゅく' },
+              { base: '題', reading: 'だい' }
             ],
             dialogueGroup: 'qa-28-1-1'
           },
           {
-            jp: '……いいえ。勉強する ときは、音楽を 聞きません。',
-            romaji: '……Iie. Benkyō suru toki wa, ongaku o kikimasen.',
+            jp: '……いいえ。宿題を する ときは、テレビを 見ません。',
+            romaji: '...Iie. Shukudai o suru toki wa, terebi o mimasen.',
             meaning: {
-              en: '...No. When I study, I do not listen to music.',
-              vi: '...Không. Lúc học bài thì tôi không nghe nhạc.'
+              en: "...No. When I do homework, I don't watch TV.",
+              vi: '...Không. Lúc làm bài tập thì tôi không xem tivi.'
             },
             ruby: [
-              { base: '勉', reading: 'べん' },
-              { base: '強', reading: 'きょう' },
-              { base: '音', reading: 'おん' },
-              { base: '楽', reading: 'がく' },
-              { base: '聞', reading: 'き' }
+              { base: '宿', reading: 'しゅく' },
+              { base: '題', reading: 'だい' },
+              { base: '見', reading: 'み' }
             ],
             dialogueGroup: 'qa-28-1-1'
           }
@@ -883,23 +878,22 @@ export const n4Lesson28: Lesson = {
           ]
         },
         {
-          jp: '将来 小説家に なりたいです。それで 今は アルバイトを しながら 小説を 書いています。',
-          romaji:
-            'Shōrai shōsetsuka ni naritai desu. Sore de ima wa arubaito o shinagara shōsetsu o kaite imasu.',
+          jp: '学生の とき、毎日 図書館で 勉強して いました。',
+          romaji: 'Gakusei no toki, mainichi toshokan de benkyō shite imashita.',
           meaning: {
-            en: 'I want to become a novelist someday. So now I write novels while working part-time.',
-            vi: 'Sau này tôi muốn trở thành tiểu thuyết gia. Vì thế bây giờ vừa viết tiểu thuyết vừa đi làm thêm.'
+            en: 'When I was a student, I studied at the library every day.',
+            vi: 'Hồi còn là sinh viên, ngày nào tôi cũng học ở thư viện.'
           },
           ruby: [
-            { base: '将', reading: 'しょう' },
-            { base: '来', reading: 'らい' },
-            { base: '小', reading: 'しょう' },
-            { base: '説', reading: 'せつ' },
-            { base: '家', reading: 'か' },
-            { base: '今', reading: 'いま' },
-            { base: '小', reading: 'しょう' },
-            { base: '説', reading: 'せつ' },
-            { base: '書', reading: 'か' }
+            { base: '学', reading: 'がく' },
+            { base: '生', reading: 'せい' },
+            { base: '毎', reading: 'まい' },
+            { base: '日', reading: 'にち' },
+            { base: '図', reading: 'と' },
+            { base: '書', reading: 'しょ' },
+            { base: '館', reading: 'かん' },
+            { base: '勉', reading: 'べん' },
+            { base: '強', reading: 'きょう' }
           ]
         }
       ],
@@ -977,39 +971,38 @@ export const n4Lesson28: Lesson = {
       },
       examples: [
         {
-          jp: '田中さんは まじめだし、中国語も 上手だし、それに 経験も あります。',
-          romaji:
-            'Tanaka-san wa majime da shi, Chūgokugo mo jōzu da shi, sore ni keiken mo arimasu.',
+          jp: 'ワンさんは 親切だし、英語も 上手だし、それに 料理も できます。',
+          romaji: 'Wan-san wa shinsetsu da shi, eigo mo jōzu da shi, sore ni ryōri mo dekimasu.',
           meaning: {
-            en: 'Mr. Tanaka is serious, good at Chinese, and furthermore has experience.',
-            vi: 'Anh Tanaka nghiêm túc, tiếng Trung giỏi, hơn nữa lại có kinh nghiệm.'
+            en: 'Mr. Wang is kind, good at English, and on top of that he can cook.',
+            vi: 'Anh Wang tốt bụng, tiếng Anh giỏi, hơn nữa lại biết nấu ăn.'
           },
           ruby: [
-            { base: '田', reading: 'た' },
-            { base: '中', reading: 'なか' },
-            { base: '中', reading: 'ちゅう' },
-            { base: '国', reading: 'ごく' },
+            { base: '親', reading: 'しん' },
+            { base: '切', reading: 'せつ' },
+            { base: '英', reading: 'えい' },
             { base: '語', reading: 'ご' },
             { base: '上', reading: 'じょう' },
             { base: '手', reading: 'ず' },
-            { base: '経', reading: 'けい' },
-            { base: '験', reading: 'けん' }
+            { base: '料', reading: 'りょう' },
+            { base: '理', reading: 'り' }
           ]
         },
         {
-          jp: 'ここは 値段も 安いし、魚も 新しいし、よく 食べに 来ます。',
-          romaji: 'Koko wa nedan mo yasui shi, sakana mo atarashii shi, yoku tabe ni kimasu.',
+          jp: 'この 店は 品物も いいし、値段も 安いし、よく 買いに 来ます。',
+          romaji: 'Kono mise wa shinamono mo ii shi, nedan mo yasui shi, yoku kai ni kimasu.',
           meaning: {
-            en: 'Prices here are cheap and the fish is fresh, so I come here to eat often.',
-            vi: 'Ở đây giá rẻ, cá tươi, nên tôi hay đến ăn.'
+            en: 'This shop has good goods and low prices, so I often come to shop here.',
+            vi: 'Cửa hàng này hàng tốt, giá lại rẻ, nên tôi hay đến mua.'
           },
           ruby: [
+            { base: '店', reading: 'みせ' },
+            { base: '品', reading: 'しな' },
+            { base: '物', reading: 'もの' },
             { base: '値', reading: 'ね' },
             { base: '段', reading: 'だん' },
             { base: '安', reading: 'やす' },
-            { base: '魚', reading: 'さかな' },
-            { base: '新', reading: 'あたら' },
-            { base: '食', reading: 'た' },
+            { base: '買', reading: 'か' },
             { base: '来', reading: 'き' }
           ]
         },
@@ -1037,40 +1030,40 @@ export const n4Lesson28: Lesson = {
       answers: {
         examples: [
           {
-            jp: 'どうして この 店へ 来るんですか。',
-            romaji: 'Dōshite kono mise e kuru n desu ka.',
+            jp: 'どうして この 美容院へ 来るんですか。',
+            romaji: 'Dōshite kono biyōin e kuru n desu ka.',
             meaning: {
-              en: 'Why do you come to this restaurant?',
-              vi: 'Tại sao anh/chị đến quán này?'
+              en: 'Why do you come to this hair salon?',
+              vi: 'Sao bạn hay đến hiệu làm đẹp này thế?'
             },
             ruby: [
-              { base: '店', reading: 'みせ' },
+              { base: '美', reading: 'び' },
+              { base: '容', reading: 'よう' },
+              { base: '院', reading: 'いん' },
               { base: '来', reading: 'く' }
             ],
             dialogueGroup: 'qa-28-3-1'
           },
           {
-            jp: '……ここは 値段も 安いし、魚も 新しいし……。',
-            romaji: '……Koko wa nedan mo yasui shi, sakana mo atarashii shi…….',
+            jp: '……近いし、上手だし……。',
+            romaji: '...Chikai shi, jōzu da shi...',
             meaning: {
-              en: '...Because prices are cheap and the fish is fresh...',
-              vi: '...(Vì) ở đây giá rẻ, cá lại tươi...'
+              en: "...It's close, and they're good at it...",
+              vi: '...Vì gần, lại làm khéo nữa...'
             },
             ruby: [
-              { base: '値', reading: 'ね' },
-              { base: '段', reading: 'だん' },
-              { base: '安', reading: 'やす' },
-              { base: '魚', reading: 'さかな' },
-              { base: '新', reading: 'あたら' }
+              { base: '近', reading: 'ちか' },
+              { base: '上', reading: 'じょう' },
+              { base: '手', reading: 'ず' }
             ],
             dialogueGroup: 'qa-28-3-1'
           },
           {
-            jp: 'どうして 日本の アニメが 好きなのですか。',
-            romaji: 'Dōshite Nihon no anime ga suki na no desu ka.',
+            jp: 'どうして 日本の ドラマが 好きなんですか。',
+            romaji: 'Dōshite Nihon no dorama ga suki na n desu ka.',
             meaning: {
-              en: 'Why do you like Japanese anime?',
-              vi: 'Tại sao anh/chị thích anime Nhật?'
+              en: 'Why do you like Japanese TV dramas?',
+              vi: 'Sao bạn thích phim truyền hình Nhật thế?'
             },
             ruby: [
               { base: '日', reading: 'に' },
@@ -1080,16 +1073,15 @@ export const n4Lesson28: Lesson = {
             dialogueGroup: 'qa-28-3-2'
           },
           {
-            jp: '……話も おもしろいし、音楽も すてきですから。',
-            romaji: '……Hanashi mo omoshiroi shi, ongaku mo suteki desu kara.',
+            jp: '……歌も いいし、話も おもしろいですから。',
+            romaji: '...Uta mo ii shi, hanashi mo omoshiroi desu kara.',
             meaning: {
-              en: '...Because the stories are interesting and the music is wonderful.',
-              vi: '...Vì cốt truyện hấp dẫn, âm nhạc lại hay.'
+              en: '...Because the songs are good and the stories are interesting.',
+              vi: '...Vì bài hát hay, chuyện phim lại thú vị.'
             },
             ruby: [
-              { base: '話', reading: 'はな' },
-              { base: '音', reading: 'おん' },
-              { base: '楽', reading: 'がく' }
+              { base: '歌', reading: 'うた' },
+              { base: '話', reading: 'はなし' }
             ],
             dialogueGroup: 'qa-28-3-2'
           }
@@ -1120,33 +1112,62 @@ export const n4Lesson28: Lesson = {
       highlights: ['それで'],
       title: { en: 'Therefore (それで)', vi: 'Vì thế (それで)' },
       explanation: {
-        en: 'それで connects a result to a cause or reason stated before it.',
-        vi: 'それで: vì lý do vừa nói nên... (nêu kết quả).'
+        en: 'それで joins two sentences: the first gives a cause or reason, the second the result that follows from it, like "so, that is why".',
+        vi: 'それで nối hai câu: câu trước nêu nguyên nhân hay lý do, câu sau nêu kết quả, nghĩa là "vì thế, thế nên".'
       },
       examples: [
         {
-          jp: 'ここは コーヒーも おいしいし、食事も できるし……。',
-          romaji: 'Koko wa kōhī mo oishii shi, shokuji mo dekiru shi…….',
+          jp: '日本の 会社で 働きたいです。それで 毎日 日本語を 勉強して います。',
+          romaji:
+            'Nihon no kaisha de hatarakitai desu. Sorede mainichi Nihongo o benkyō shite imasu.',
           meaning: {
-            en: 'The coffee here is good, and you can eat meals too...',
-            vi: 'Ở đây cà phê ngon, lại có bán cả đồ ăn...'
+            en: 'I want to work at a Japanese company. That is why I study Japanese every day.',
+            vi: 'Tôi muốn làm việc ở công ty Nhật. Vì thế ngày nào tôi cũng học tiếng Nhật.'
           },
           ruby: [
-            { base: '食', reading: 'しょく' },
-            { base: '事', reading: 'じ' }
+            { base: '日', reading: 'に' },
+            { base: '本', reading: 'ほん' },
+            { base: '会', reading: 'かい' },
+            { base: '社', reading: 'しゃ' },
+            { base: '働', reading: 'はたら' },
+            { base: '毎', reading: 'まい' },
+            { base: '日', reading: 'にち' },
+            { base: '日', reading: 'に' },
+            { base: '本', reading: 'ほん' },
+            { base: '語', reading: 'ご' },
+            { base: '勉', reading: 'べん' },
+            { base: '強', reading: 'きょう' }
           ]
         },
         {
-          jp: '……それで 人気が あるんですね。',
-          romaji: '……Sore de ninki ga aru n desu ne.',
+          jp: 'この アパートは 駅から 近いし、家賃も 安いし……。',
+          romaji: 'Kono apāto wa eki kara chikai shi, yachin mo yasui shi...',
           meaning: {
-            en: '...So that is why it is popular.',
-            vi: '...Vì thế mà được ưa chuộng nhỉ.'
+            en: 'This apartment is close to the station, and the rent is cheap...',
+            vi: 'Căn hộ này gần ga, tiền thuê lại rẻ...'
           },
           ruby: [
-            { base: '人', reading: 'にん' },
-            { base: '気', reading: 'き' }
-          ]
+            { base: '駅', reading: 'えき' },
+            { base: '近', reading: 'ちか' },
+            { base: '家', reading: 'や' },
+            { base: '賃', reading: 'ちん' },
+            { base: '安', reading: 'やす' }
+          ],
+          dialogueGroup: 'd-28-4-1'
+        },
+        {
+          jp: '……それで 学生が 多いんですね。',
+          romaji: '...Sorede gakusei ga ōi n desu ne.',
+          meaning: {
+            en: '...So that is why there are so many students.',
+            vi: '...Thế nên nhiều sinh viên ở nhỉ.'
+          },
+          ruby: [
+            { base: '学', reading: 'がく' },
+            { base: '生', reading: 'せい' },
+            { base: '多', reading: 'おお' }
+          ],
+          dialogueGroup: 'd-28-4-1'
         }
       ]
     },
@@ -1176,15 +1197,29 @@ export const n4Lesson28: Lesson = {
       },
       examples: [
         {
-          jp: '勉強する ときは、音楽を 聞きません。',
-          romaji: 'Benkyō suru toki wa, ongaku o kikimasen.',
+          jp: '本を 読む ときは、眼鏡を かけます。',
+          romaji: 'Hon o yomu toki wa, megane o kakemasu.',
           meaning: {
-            en: 'When I study, I do not listen to music.',
-            vi: 'Khi học bài, tôi không nghe nhạc.'
+            en: 'When I read books, I put on my glasses.',
+            vi: 'Khi đọc sách thì tôi đeo kính.'
           },
           ruby: [
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' },
+            { base: '本', reading: 'ほん' },
+            { base: '読', reading: 'よ' },
+            { base: '眼', reading: 'め' },
+            { base: '鏡', reading: 'がね' }
+          ]
+        },
+        {
+          jp: '疲れた ときや 暇な とき、よく 音楽を 聞きます。',
+          romaji: 'Tsukareta toki ya hima na toki, yoku ongaku o kikimasu.',
+          meaning: {
+            en: "When I'm tired or free, I often listen to music.",
+            vi: 'Những lúc mệt hay lúc rảnh, tôi hay nghe nhạc.'
+          },
+          ruby: [
+            { base: '疲', reading: 'つか' },
+            { base: '暇', reading: 'ひま' },
             { base: '音', reading: 'おん' },
             { base: '楽', reading: 'がく' },
             { base: '聞', reading: 'き' }
