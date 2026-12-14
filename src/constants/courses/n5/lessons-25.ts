@@ -110,6 +110,14 @@ export const n5Lesson25: Lesson = {
       ]
     },
     {
+      kana: 'ひま',
+      partOfSpeech: 'noun',
+      kanji: '暇',
+      romaji: 'hima',
+      meaning: { en: 'free time', vi: 'thời gian rảnh' },
+      ruby: [{ base: '暇', reading: 'ひま' }]
+    },
+    {
       kana: 'おく',
       partOfSpeech: 'noun',
       kanji: '億',
@@ -166,6 +174,12 @@ export const n5Lesson25: Lesson = {
     }
   ],
   phrases: [
+    {
+      kana: 'もしもし',
+      partOfSpeech: 'interjection',
+      romaji: 'moshimoshi',
+      meaning: { en: 'hello (on the phone)', vi: 'A lô (khi nghe, gọi điện thoại)' }
+    },
     {
       kana: 'いっぱい のみましょう。',
       partOfSpeech: 'expression',
@@ -359,19 +373,45 @@ export const n5Lesson25: Lesson = {
             { base: '降', reading: 'ふ' },
             { base: '行', reading: 'い' }
           ]
+        },
+        {
+          jp: '天気が よかったら、山に 登ります。',
+          romaji: 'Tenki ga yokattara, yama ni noborimasu.',
+          meaning: {
+            en: 'If the weather is good, I will climb a mountain.',
+            vi: 'Nếu trời đẹp thì tôi sẽ leo núi.'
+          },
+          ruby: [
+            { base: '天', reading: 'てん' },
+            { base: '気', reading: 'き' },
+            { base: '山', reading: 'やま' },
+            { base: '登', reading: 'のぼ' }
+          ]
+        },
+        {
+          jp: '休みだったら、映画を 見に 行きます。',
+          romaji: 'Yasumi dattara, eiga o mi ni ikimasu.',
+          meaning: {
+            en: "If it's a day off, I'll go to see a film.",
+            vi: 'Nếu là ngày nghỉ thì tôi đi xem phim.'
+          },
+          ruby: [
+            { base: '休', reading: 'やす' },
+            { base: '映', reading: 'えい' },
+            { base: '画', reading: 'が' },
+            { base: '見', reading: 'み' },
+            { base: '行', reading: 'い' }
+          ]
         }
       ],
       highlights: ['たら'],
       title: { en: 'If / when (V-たら)', vi: 'Nếu / khi (V-たら)' },
       explanation: {
-        en: 'A たら、B: if (or once) A happens, then B. A always comes first, B after: 駅に 着いたら 電話を ください means arrive at the station first, then call. When A may not happen, たら means "if"; when A is sure to happen, it means "after A".\n- Verbs: the た form + ら (着いた → 着いたら).\n- い-adjectives: drop い, add かったら (高い → 高かったら).\n- な-adjectives and nouns: add だったら (暇 → 暇だったら, 雨 → 雨だったら).',
-        vi: 'A たら、B: nếu (hoặc khi) A xảy ra thì B. A luôn xảy ra trước, B sau: 駅に 着いたら 電話を ください nghĩa là đến ga trước, rồi mới gọi điện. Khi A có thể không xảy ra thì たら nghĩa là "nếu", khi A chắc chắn xảy ra thì nghĩa là "sau khi A".\n- Động từ: thể た + ら (着いた → 着いたら).\n- Tính từ い: bỏ い, thêm かったら (高い → 高かったら).\n- Tính từ な và danh từ: thêm だったら (暇 → 暇だったら, 雨 → 雨だったら).'
+        en: 'A たら、B: if (or once) A happens, then B. A always comes before B. When A may not happen, たら means "if"; when A is sure to happen, it means "when, after A" (10時に なったら). Unlike と in Lesson 23, the part after たら can be a plan, a wish, an invitation or a request.\n- Verbs: the た form + ら (着いた → 着いたら).\n- い-adjectives: drop い, add かったら (高い → 高かったら).\n- な-adjectives and nouns: add だったら (暇 → 暇だったら, 雨 → 雨だったら).',
+        vi: 'A たら、B: nếu (hoặc khi) A xảy ra thì B. A luôn xảy ra trước B. Khi A có thể không xảy ra thì たら nghĩa là "nếu", khi A chắc chắn xảy ra thì nghĩa là "khi, sau khi A" (10時に なったら). Khác với と ở bài 23, vế sau たら có thể là ý định, mong muốn, lời rủ hay lời nhờ.\n- Động từ: thể た + ら (着いた → 着いたら).\n- Tính từ い: bỏ い, thêm かったら (高い → 高かったら).\n- Tính từ な và danh từ: thêm だったら (暇 → 暇だったら, 雨 → 雨だったら).'
       },
       explanationRuby: [
-        { base: '駅', reading: 'えき' },
-        { base: '着', reading: 'つ' },
-        { base: '電', reading: 'でん' },
-        { base: '話', reading: 'わ' },
+        { base: '時', reading: 'じ' },
         { base: '着', reading: 'つ' },
         { base: '着', reading: 'つ' },
         { base: '高', reading: 'たか' },
@@ -419,6 +459,36 @@ export const n5Lesson25: Lesson = {
             { base: '考', reading: 'かんが' },
             { base: '答', reading: 'こた' }
           ]
+        },
+        {
+          jp: '仕事が 終わったら、すぐ 帰ります。',
+          romaji: 'Shigoto ga owattara, sugu kaerimasu.',
+          meaning: {
+            en: "When work is over, I'll go straight home.",
+            vi: 'Xong việc là tôi về nhà ngay.'
+          },
+          ruby: [
+            { base: '仕', reading: 'し' },
+            { base: '事', reading: 'ごと' },
+            { base: '終', reading: 'お' },
+            { base: '帰', reading: 'かえ' }
+          ]
+        },
+        {
+          jp: '暇だったら、一緒に 買い物に 行きましょう。',
+          romaji: 'Hima dattara, issho ni kaimono ni ikimashō.',
+          meaning: {
+            en: "If you're free, let's go shopping together.",
+            vi: 'Nếu rảnh thì mình cùng đi mua sắm nhé.'
+          },
+          ruby: [
+            { base: '暇', reading: 'ひま' },
+            { base: '一', reading: 'いっ' },
+            { base: '緒', reading: 'しょ' },
+            { base: '買', reading: 'か' },
+            { base: '物', reading: 'もの' },
+            { base: '行', reading: 'い' }
+          ]
         }
       ]
     },
@@ -454,17 +524,31 @@ export const n5Lesson25: Lesson = {
             { base: '日', reading: 'び' },
             { base: '働', reading: 'はたら' }
           ]
+        },
+        {
+          jp: '説明しなくても、わかります。',
+          romaji: 'Setsumei shinakute mo, wakarimasu.',
+          meaning: {
+            en: "Even if you don't explain, I understand.",
+            vi: 'Dù anh không giải thích, tôi cũng hiểu.'
+          },
+          ruby: [
+            { base: '説', reading: 'せつ' },
+            { base: '明', reading: 'めい' }
+          ]
         }
       ],
       highlights: ['ても'],
       title: { en: 'Even if (V-ても)', vi: 'Dù / dù cho (V-ても)' },
       explanation: {
-        en: 'A ても、B: even if A, B. B is not what you would expect from A, or A does not change B. It is the opposite of たら: たら says B follows from A, ても says B happens anyway.\n- Verbs: the て form + も (考えて → 考えても).\n- い-adjectives: drop い, add くても (高い → 高くても).\n- な-adjectives and nouns: add でも (暇 → 暇でも, 雨 → 雨でも).',
-        vi: 'A ても、B: dù A thì vẫn B. B không phải kết quả thường thấy của A, hoặc A không làm B thay đổi. Ngược với たら: たら nói A dẫn đến B, còn ても nói dù có A thì B vẫn xảy ra.\n- Động từ: thể て + も (考えて → 考えても).\n- Tính từ い: bỏ い, thêm くても (高い → 高くても).\n- Tính từ な và danh từ: thêm でも (暇 → 暇でも, 雨 → 雨でも).'
+        en: 'A ても、B: even if A, B. B is not what you would expect from A, or A does not change B. It is the opposite of たら: たら says B follows from A, ても says B happens anyway.\n- Verbs: the て form + も (考えて → 考えても).\n- Verbs in the ない form: drop い, add くても (行かない → 行かなくても).\n- い-adjectives: drop い, add くても (高い → 高くても).\n- な-adjectives and nouns: add でも (暇 → 暇でも, 雨 → 雨でも).',
+        vi: 'A ても、B: dù A thì vẫn B. B không phải kết quả thường thấy của A, hoặc A không làm B thay đổi. Ngược với たら: たら nói A dẫn đến B, còn ても nói dù có A thì B vẫn xảy ra.\n- Động từ: thể て + も (考えて → 考えても).\n- Động từ thể ない: bỏ い, thêm くても (行かない → 行かなくても).\n- Tính từ い: bỏ い, thêm くても (高い → 高くても).\n- Tính từ な và danh từ: thêm でも (暇 → 暇でも, 雨 → 雨でも).'
       },
       explanationRuby: [
         { base: '考', reading: 'かんが' },
         { base: '考', reading: 'かんが' },
+        { base: '行', reading: 'い' },
+        { base: '行', reading: 'い' },
         { base: '高', reading: 'たか' },
         { base: '高', reading: 'たか' },
         { base: '暇', reading: 'ひま' },
@@ -587,17 +671,20 @@ export const n5Lesson25: Lesson = {
       pattern: 'Subordinate clause ＋ が',
       flashcardSentences: [
         {
-          jp: '旅行に 行きたいですが、休みが ありません。',
-          romaji: 'Ryokō ni ikitai desu ga, yasumi ga arimasen.',
+          jp: '友達が 来たら、一緒に 晩ごはんを 食べます。',
+          romaji: 'Tomodachi ga kitara, issho ni bangohan o tabemasu.',
           meaning: {
-            en: 'I want to go on a trip, but I have no days off.',
-            vi: 'Tôi muốn đi du lịch nhưng không có ngày nghỉ.'
+            en: 'When my friend comes, we will have dinner together.',
+            vi: 'Khi bạn đến, chúng tôi sẽ cùng ăn tối.'
           },
           ruby: [
-            { base: '旅', reading: 'りょ' },
-            { base: '行', reading: 'こう' },
-            { base: '行', reading: 'い' },
-            { base: '休', reading: 'やす' }
+            { base: '友', reading: 'とも' },
+            { base: '達', reading: 'だち' },
+            { base: '来', reading: 'き' },
+            { base: '一', reading: 'いっ' },
+            { base: '緒', reading: 'しょ' },
+            { base: '晩', reading: 'ばん' },
+            { base: '食', reading: 'た' }
           ]
         }
       ],
@@ -609,18 +696,30 @@ export const n5Lesson25: Lesson = {
       },
       examples: [
         {
-          jp: '留学する ことを 考えていますが、お金が 足りません。',
-          romaji: 'Ryūgaku suru koto o kangaete imasu ga, okane ga tarimasen.',
+          jp: 'バスが 来なかったら、タクシーで 行きます。',
+          romaji: 'Basu ga konakattara, takushī de ikimasu.',
           meaning: {
-            en: 'I am thinking about studying abroad, but I do not have enough money.',
-            vi: 'Tôi đang nghĩ đến du học, nhưng tiền không đủ.'
+            en: "If the bus doesn't come, I'll go by taxi.",
+            vi: 'Nếu xe buýt không đến thì tôi đi bằng taxi.'
           },
           ruby: [
-            { base: '留', reading: 'りゅう' },
-            { base: '学', reading: 'がく' },
-            { base: '考', reading: 'かんが' },
-            { base: '金', reading: 'かね' },
-            { base: '足', reading: 'た' }
+            { base: '来', reading: 'こ' },
+            { base: '行', reading: 'い' }
+          ]
+        },
+        {
+          jp: '雨が 降っても、子どもたちは 外で 遊びます。',
+          romaji: 'Ame ga futte mo, kodomotachi wa soto de asobimasu.',
+          meaning: {
+            en: 'Even if it rains, the children play outside.',
+            vi: 'Dù trời mưa, bọn trẻ vẫn chơi ở ngoài.'
+          },
+          ruby: [
+            { base: '雨', reading: 'あめ' },
+            { base: '降', reading: 'ふ' },
+            { base: '子', reading: 'こ' },
+            { base: '外', reading: 'そと' },
+            { base: '遊', reading: 'あそ' }
           ]
         }
       ]
@@ -892,6 +991,278 @@ export const n5Lesson25: Lesson = {
           partOfSpeech: 'expression',
           romaji: 'Okaerinasai',
           meaning: { en: 'Welcome home.', vi: 'Chào mừng về nhà.' }
+        }
+      ]
+    },
+    {
+      kind: 'vocab',
+      title: { en: "A person's life", vi: 'Cuộc đời một con người' },
+      includeInQuiz: false,
+      items: [
+        {
+          kana: 'あかちゃん',
+          partOfSpeech: 'noun',
+          kanji: '赤ちゃん',
+          romaji: 'akachan',
+          meaning: { en: 'baby (0 years)', vi: 'em bé (0 tuổi)' },
+          ruby: [{ base: '赤', reading: 'あか' }]
+        },
+        {
+          kana: 'こども',
+          partOfSpeech: 'noun',
+          kanji: '子ども',
+          romaji: 'kodomo',
+          meaning: { en: 'child (around 6)', vi: 'trẻ con (khoảng 6 tuổi)' },
+          ruby: [{ base: '子', reading: 'こ' }]
+        },
+        {
+          kana: 'せいねん',
+          partOfSpeech: 'noun',
+          kanji: '青年',
+          romaji: 'seinen',
+          meaning: { en: 'young adult (around 18)', vi: 'thanh niên (khoảng 18 tuổi)' },
+          ruby: [
+            { base: '青', reading: 'せい' },
+            { base: '年', reading: 'ねん' }
+          ]
+        },
+        {
+          kana: 'ちゅうねん',
+          partOfSpeech: 'noun',
+          kanji: '中年',
+          romaji: 'chūnen',
+          meaning: { en: 'middle age (around 40)', vi: 'trung niên (khoảng 40 tuổi)' },
+          ruby: [
+            { base: '中', reading: 'ちゅう' },
+            { base: '年', reading: 'ねん' }
+          ]
+        },
+        {
+          kana: 'ろうじん',
+          partOfSpeech: 'noun',
+          kanji: '老人',
+          romaji: 'rōjin',
+          meaning: { en: 'elderly person (around 70)', vi: 'người già (khoảng 70 tuổi)' },
+          ruby: [
+            { base: '老', reading: 'ろう' },
+            { base: '人', reading: 'じん' }
+          ]
+        },
+        {
+          kana: 'うまれます',
+          partOfSpeech: 'verb',
+          kanji: '生まれます',
+          romaji: 'umaremasu',
+          meaning: { en: 'to be born', vi: 'sinh ra' },
+          ruby: [{ base: '生', reading: 'う' }]
+        },
+        {
+          kana: 'ほいくえん',
+          partOfSpeech: 'noun',
+          kanji: '保育園',
+          romaji: 'hoikuen',
+          meaning: { en: 'nursery, day care', vi: 'nhà trẻ' },
+          ruby: [
+            { base: '保', reading: 'ほ' },
+            { base: '育', reading: 'いく' },
+            { base: '園', reading: 'えん' }
+          ]
+        },
+        {
+          kana: 'ようちえん',
+          partOfSpeech: 'noun',
+          kanji: '幼稚園',
+          romaji: 'yōchien',
+          meaning: { en: 'kindergarten', vi: 'trường mẫu giáo' },
+          ruby: [
+            { base: '幼', reading: 'よう' },
+            { base: '稚', reading: 'ち' },
+            { base: '園', reading: 'えん' }
+          ]
+        },
+        {
+          kana: 'がっこうに はいります',
+          partOfSpeech: 'verb',
+          kanji: '学校に 入ります',
+          romaji: 'gakkō ni hairimasu',
+          meaning: { en: 'to start school', vi: 'vào trường, bắt đầu đi học' },
+          ruby: [
+            { base: '学', reading: 'がっ' },
+            { base: '校', reading: 'こう' },
+            { base: '入', reading: 'はい' }
+          ]
+        },
+        {
+          kana: 'しょうがっこう',
+          partOfSpeech: 'noun',
+          kanji: '小学校',
+          romaji: 'shōgakkō',
+          meaning: { en: 'elementary school (6 years)', vi: 'trường tiểu học (6 năm)' },
+          ruby: [
+            { base: '小', reading: 'しょう' },
+            { base: '学', reading: 'がっ' },
+            { base: '校', reading: 'こう' }
+          ]
+        },
+        {
+          kana: 'ちゅうがっこう',
+          partOfSpeech: 'noun',
+          kanji: '中学校',
+          romaji: 'chūgakkō',
+          meaning: { en: 'junior high school (3 years)', vi: 'trường trung học cơ sở (3 năm)' },
+          ruby: [
+            { base: '中', reading: 'ちゅう' },
+            { base: '学', reading: 'がっ' },
+            { base: '校', reading: 'こう' }
+          ]
+        },
+        {
+          kana: 'こうとうがっこう',
+          partOfSpeech: 'noun',
+          kanji: '高等学校',
+          romaji: 'kōtō gakkō',
+          meaning: { en: 'senior high school (3 years)', vi: 'trường trung học phổ thông (3 năm)' },
+          ruby: [
+            { base: '高', reading: 'こう' },
+            { base: '等', reading: 'とう' },
+            { base: '学', reading: 'がっ' },
+            { base: '校', reading: 'こう' }
+          ]
+        },
+        {
+          kana: 'だいがく',
+          partOfSpeech: 'noun',
+          kanji: '大学',
+          romaji: 'daigaku',
+          meaning: { en: 'university (4 years)', vi: 'trường đại học (4 năm)' },
+          ruby: [
+            { base: '大', reading: 'だい' },
+            { base: '学', reading: 'がく' }
+          ]
+        },
+        {
+          kana: 'たんだい',
+          partOfSpeech: 'noun',
+          kanji: '短大',
+          romaji: 'tandai',
+          meaning: { en: 'junior college (2 years)', vi: 'trường cao đẳng (2 năm)' },
+          ruby: [
+            { base: '短', reading: 'たん' },
+            { base: '大', reading: 'だい' }
+          ]
+        },
+        {
+          kana: 'せんもんがっこう',
+          partOfSpeech: 'noun',
+          kanji: '専門学校',
+          romaji: 'senmon gakkō',
+          meaning: { en: 'vocational school (2 years)', vi: 'trường dạy nghề (2 năm)' },
+          ruby: [
+            { base: '専', reading: 'せん' },
+            { base: '門', reading: 'もん' },
+            { base: '学', reading: 'がっ' },
+            { base: '校', reading: 'こう' }
+          ]
+        },
+        {
+          kana: 'だいがくいん',
+          partOfSpeech: 'noun',
+          kanji: '大学院',
+          romaji: 'daigakuin',
+          meaning: { en: 'graduate school (2-6 years)', vi: 'cao học, sau đại học (2-6 năm)' },
+          ruby: [
+            { base: '大', reading: 'だい' },
+            { base: '学', reading: 'がく' },
+            { base: '院', reading: 'いん' }
+          ]
+        },
+        {
+          kana: 'がっこうを でます',
+          partOfSpeech: 'verb',
+          kanji: '学校を 出ます',
+          romaji: 'gakkō o demasu',
+          meaning: { en: 'to graduate', vi: 'tốt nghiệp, ra trường' },
+          ruby: [
+            { base: '学', reading: 'がっ' },
+            { base: '校', reading: 'こう' },
+            { base: '出', reading: 'で' }
+          ]
+        },
+        {
+          kana: 'しゅうしょくします',
+          partOfSpeech: 'verb',
+          kanji: '就職します',
+          romaji: 'shūshoku shimasu',
+          meaning: { en: 'to get a job', vi: 'đi làm, có việc làm' },
+          ruby: [
+            { base: '就', reading: 'しゅう' },
+            { base: '職', reading: 'しょく' }
+          ]
+        },
+        {
+          kana: 'けっこんします',
+          partOfSpeech: 'verb',
+          kanji: '結婚します',
+          romaji: 'kekkon shimasu',
+          meaning: { en: 'to get married', vi: 'kết hôn, lập gia đình' },
+          ruby: [
+            { base: '結', reading: 'けっ' },
+            { base: '婚', reading: 'こん' }
+          ]
+        },
+        {
+          kana: 'りこんします',
+          partOfSpeech: 'verb',
+          kanji: '離婚します',
+          romaji: 'rikon shimasu',
+          meaning: { en: 'to get divorced', vi: 'ly hôn' },
+          ruby: [
+            { base: '離', reading: 'り' },
+            { base: '婚', reading: 'こん' }
+          ]
+        },
+        {
+          kana: 'さいこんします',
+          partOfSpeech: 'verb',
+          kanji: '再婚します',
+          romaji: 'saikon shimasu',
+          meaning: { en: 'to remarry', vi: 'tái hôn' },
+          ruby: [
+            { base: '再', reading: 'さい' },
+            { base: '婚', reading: 'こん' }
+          ]
+        },
+        {
+          kana: 'しごとを やめます',
+          partOfSpeech: 'verb',
+          kanji: '仕事を やめます',
+          romaji: 'shigoto o yamemasu',
+          meaning: { en: 'to retire, to quit working', vi: 'nghỉ hưu, thôi làm việc' },
+          ruby: [
+            { base: '仕', reading: 'し' },
+            { base: '事', reading: 'ごと' }
+          ]
+        },
+        {
+          kana: 'しにます',
+          partOfSpeech: 'verb',
+          kanji: '死にます',
+          romaji: 'shinimasu',
+          meaning: { en: 'to die', vi: 'chết' },
+          ruby: [{ base: '死', reading: 'し' }]
+        }
+      ]
+    },
+    {
+      kind: 'vocab',
+      title: { en: 'Names in this lesson', vi: 'Tên riêng trong bài' },
+      includeInQuiz: false,
+      items: [
+        {
+          kana: 'ベトナム',
+          partOfSpeech: 'noun',
+          romaji: 'Betonamu',
+          meaning: { en: 'Vietnam', vi: 'Việt Nam' }
         }
       ]
     }
