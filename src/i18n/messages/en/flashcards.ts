@@ -87,7 +87,8 @@ export const flashcards = {
   missesQueued: 'Cards you got wrong come back tomorrow in',
   reviewDueBadge: '{count, plural, one {# card due today} other {# cards due today}}',
   reviewPoolSize: 'Cards per day',
-  reviewPoolSizeUnlimited: 'No limit',
+  reviewPoolSizeFirst: 'Lowest (50)',
+  reviewPoolSizeLast: 'Highest (all cards)',
   reviewDueToday:
     '{count, plural, =0 {No cards due today.} one {# card due today.} other {# cards due today.}}',
   reviewEmptyVocabTitle: 'Your vocabulary review list is empty',

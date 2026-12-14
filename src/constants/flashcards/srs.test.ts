@@ -564,10 +564,10 @@ describe('packPools', () => {
     expect(countByDay(packed, '1:')).toEqual({ [T]: 150 });
   });
 
-  it('keeps only offered pool sizes, with no limit by default', () => {
-    expect(sanitizeReviewPoolSizes({ vocab: 100, kanji: 7, grammar: 0, radical: '50' })).toEqual({
-      vocab: 100
-    });
+  it('keeps only sizes on a 50-card step, with no limit by default', () => {
+    expect(
+      sanitizeReviewPoolSizes({ vocab: 100, kanji: 7, grammar: 0, radical: '50', 'kana-h': 350 })
+    ).toEqual({ vocab: 100, 'kana-h': 350 });
     expect(sanitizeReviewPoolSizes(null)).toEqual({});
   });
 

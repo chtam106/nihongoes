@@ -491,8 +491,8 @@ export function mergeReviewStores(local: ReviewStore, remote: ReviewStore): Revi
  */
 export const REVIEW_POOL_SIZE_KEY = storageKey('REVIEW_POOL_SIZE');
 
-/** Pool sizes offered in the setting. 0 means no limit, the default. */
-export const REVIEW_POOL_SIZES = [0, 50, 100, 150, 200] as const;
+/** The pool size slider steps by this many cards. No stored size means no limit, the default. */
+export const REVIEW_POOL_SIZE_STEP = 50;
 
 export type ReviewPoolSizes = Record<string, number>;
 
@@ -503,7 +503,11 @@ export function sanitizeReviewPoolSizes(value: unknown): ReviewPoolSizes {
 
   return Object.fromEntries(
     Object.entries(value).filter(
-      ([, size]) => size !== 0 && REVIEW_POOL_SIZES.some((option) => option === size)
+      ([, size]) =>
+        typeof size === 'number' &&
+        Number.isInteger(size) &&
+        size > 0 &&
+        size % REVIEW_POOL_SIZE_STEP === 0
     )
   ) as ReviewPoolSizes;
 }

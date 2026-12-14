@@ -1,16 +1,32 @@
 'use client';
 
-import { FormControl, FormControlLabel, FormLabel, Radio, RadioGroup } from '@mui/material';
-import type { ReviewKind } from '@/constants/flashcards/collections.ts';
-import { REVIEW_POOL_SIZES } from '@/constants/flashcards/srs.ts';
+import FirstPageOutlined from '@mui/icons-material/FirstPageOutlined';
+import LastPageOutlined from '@mui/icons-material/LastPageOutlined';
+import { Box, Button, FormControl, FormLabel, IconButton, Tooltip } from '@mui/material';
+import { reviewKindOf, type ReviewKind } from '@/constants/flashcards/collections.ts';
+import { REVIEW_POOL_SIZE_STEP } from '@/constants/flashcards/srs.ts';
 import {
   useFlashcardReviews,
   useReviewPoolSizes
 } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
-/** The numbers first, all (no limit) last. */
-const POOL_SIZE_ORDER = [...REVIEW_POOL_SIZES.filter((size) => size > 0), 0];
+/** Stops every 50 cards, and the last stop is the whole list (no limit). */
+function poolSizeStops(total: number) {
+  const stops: number[] = [];
+
+  for (let size = REVIEW_POOL_SIZE_STEP; size < total; size += REVIEW_POOL_SIZE_STEP) {
+    stops.push(size);
+  }
+  stops.push(total);
+
+  return stops;
+}
+
+/** A finger needs 48px: on a touch screen every button is at least 48x48. */
+const TOUCH_TARGET_SX = {
+  '@media (any-pointer: coarse)': { minWidth: 48, minHeight: 48 }
+} as const;
 
 type ReviewPoolSizeSelectProps = {
   kind: ReviewKind;
@@ -18,20 +34,38 @@ type ReviewPoolSizeSelectProps = {
   onChange?: () => void;
 };
 
-/** How many cards this review page schedules per day (one row of radios); each page keeps its own choice. */
+/**
+ * How many cards this review page schedules per day: buttons that move -100, -50,
+ * +50, +100, to the first stop (50) or to the last (every card of the page on the
+ * list, which is no limit). Each page keeps its own choice. Hidden while the list
+ * holds no more than one step.
+ */
 export function ReviewPoolSizeSelect({ kind, onChange }: ReviewPoolSizeSelectProps) {
   const { t } = useTranslation();
   const [sizes, setSizes] = useReviewPoolSizes();
-  const { releasePools } = useFlashcardReviews();
+  const { store, releasePools } = useFlashcardReviews();
   const labelId = `review-pool-size-${kind}`;
+  const total = Object.keys(store.cards).filter((id) => reviewKindOf(id) === kind).length;
 
-  const handleChange = (value: string) => {
-    const size = Number(value);
+  if (total <= REVIEW_POOL_SIZE_STEP) {
+    return null;
+  }
 
+  const saved = sizes[kind] ?? 0;
+  const stops = poolSizeStops(total);
+  // A saved size between two stops (the list shrank) shows as the stop under it.
+  const value = saved > 0 && saved < total ? saved : total;
+  const index = Math.max(
+    0,
+    stops.findLastIndex((stop) => stop <= value)
+  );
+
+  const commit = (size: number) => {
     setSizes((previous) => {
       const next = { ...previous };
 
-      if (size > 0) {
+      // The whole list is no limit, so cards added later are not held back.
+      if (size < total) {
         next[kind] = size;
       } else {
         delete next[kind];
@@ -43,16 +77,34 @@ export function ReviewPoolSizeSelect({ kind, onChange }: ReviewPoolSizeSelectPro
     releasePools(kind);
     onChange?.();
   };
+  const last = stops.length - 1;
+  /** Moves to a stop, kept within the first and last. */
+  const moveTo = (target: number) => commit(stops[Math.min(last, Math.max(0, target))]);
+  /** -100, -50, +50 or +100: two or one stop down or up. */
+  const stepButton = (steps: number) => (
+    <Button
+      key={steps}
+      // Lower in red, higher in matcha, so the two sides read apart.
+      color={steps < 0 ? 'error' : 'secondary'}
+      // Off when the whole step does not fit (100 cannot go -100); the end buttons reach the ends.
+      disabled={index + steps < 0 || index + steps > last}
+      onClick={() => moveTo(index + steps)}
+      sx={[{ minWidth: 0, px: 1, fontVariantNumeric: 'tabular-nums' }, TOUCH_TARGET_SX]}
+    >
+      {steps < 0 ? '-' : '+'}
+      {Math.abs(steps) * REVIEW_POOL_SIZE_STEP}
+    </Button>
+  );
 
   return (
-    // One outlined box around the whole group, its label sitting on the top border like an outlined field.
+    // One outlined box, its label sitting on the top border like an outlined field.
     <FormControl
       component="fieldset"
       sx={{
         width: '100%',
         m: 0,
         px: 2,
-        pb: 0.5,
+        pb: 1,
         border: 1,
         borderColor: 'divider',
         borderRadius: 2
@@ -68,36 +120,53 @@ export function ReviewPoolSizeSelect({ kind, onChange }: ReviewPoolSizeSelectPro
           '&.Mui-focused': { color: 'text.primary' }
         }}
       >
-        {t('flashcards.reviewPoolSize')}
+        {t('flashcards.reviewPoolSize')}:{' '}
+        <Box component="span" aria-live="polite" sx={{ fontVariantNumeric: 'tabular-nums' }}>
+          {value}
+        </Box>
       </FormLabel>
-      <RadioGroup
-        row
+      {/* The number is in the label; lower buttons first, then higher. */}
+      <Box
+        role="group"
         aria-labelledby={labelId}
-        value={String(sizes[kind] ?? 0)}
-        onChange={(event) => handleChange(event.target.value)}
         sx={{
-          // A phone: 3 even columns. From md: one row.
-          display: { xs: 'grid', md: 'flex' },
-          gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
-          columnGap: { xs: 2, md: 6 }
+          display: 'flex',
+          flexWrap: 'wrap',
+          alignItems: 'center',
+          // A small phone spreads the buttons across the box; wider screens keep them together.
+          justifyContent: { xs: 'space-between', sm: 'flex-start' },
+          gap: { xs: 0, sm: 0.5 }
         }}
       >
-        {POOL_SIZE_ORDER.map((size) => (
-          <FormControlLabel
-            key={size}
-            value={String(size)}
-            control={
-              <Radio
-                color="primary"
-                sx={{ color: 'primary.main', '&:hover': { backgroundColor: 'transparent' } }}
-              />
-            }
-            label={size > 0 ? String(size) : t('flashcards.reviewPoolSizeUnlimited')}
-            // The longer "No limit" label takes the two columns left on the second row.
-            sx={{ mr: 0, minWidth: 0, gridColumn: size > 0 ? undefined : 'span 2' }}
-          />
-        ))}
-      </RadioGroup>
+        <Tooltip title={t('flashcards.reviewPoolSizeFirst')}>
+          <span>
+            <IconButton
+              color="error"
+              aria-label={t('flashcards.reviewPoolSizeFirst')}
+              disabled={index === 0}
+              onClick={() => moveTo(0)}
+              sx={TOUCH_TARGET_SX}
+            >
+              <FirstPageOutlined />
+            </IconButton>
+          </span>
+        </Tooltip>
+        {[-2, -1].map((steps) => stepButton(steps))}
+        {[1, 2].map((steps) => stepButton(steps))}
+        <Tooltip title={t('flashcards.reviewPoolSizeLast')}>
+          <span>
+            <IconButton
+              color="secondary"
+              aria-label={t('flashcards.reviewPoolSizeLast')}
+              disabled={index === last}
+              onClick={() => moveTo(last)}
+              sx={TOUCH_TARGET_SX}
+            >
+              <LastPageOutlined />
+            </IconButton>
+          </span>
+        </Tooltip>
+      </Box>
     </FormControl>
   );
 }
