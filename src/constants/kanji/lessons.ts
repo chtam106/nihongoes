@@ -15,7 +15,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '一',
         meaning: { en: 'one', vi: 'nhất - một (số 1)' },
         onyomi: ['イチ', 'イツ'],
-        kunyomi: ['ひと', 'ひと.つ'],
+        kunyomi: ['ひと'],
         parts: [{ char: '一', role: 'radical' }],
         examples: [
           {
@@ -45,7 +45,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '二',
         meaning: { en: 'two', vi: 'nhị - hai (số 2)' },
         onyomi: ['ニ'],
-        kunyomi: ['ふた', 'ふた.つ'],
+        kunyomi: ['ふた'],
         parts: [{ char: '二', role: 'radical' }],
         examples: [
           {
@@ -75,7 +75,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '三',
         meaning: { en: 'three', vi: 'tam - ba (số 3)' },
         onyomi: ['サン'],
-        kunyomi: ['み', 'み.つ', 'みっ.つ'],
+        kunyomi: ['み', 'みっ.つ'],
         parts: [{ char: '一', role: 'radical' }],
         examples: [
           {
@@ -108,7 +108,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '四',
         meaning: { en: 'four', vi: 'tứ - bốn (số 4)' },
         onyomi: ['シ'],
-        kunyomi: ['よ', 'よ.つ', 'よっ.つ', 'よん'],
+        kunyomi: ['よ', 'よっ.つ', 'よん'],
         parts: [
           { char: '囗', role: 'radical' },
           { char: '儿', role: 'other' }
@@ -148,7 +148,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '五',
         meaning: { en: 'five', vi: 'ngũ - năm (số 5)' },
         onyomi: ['ゴ'],
-        kunyomi: ['いつ', 'いつ.つ'],
+        kunyomi: ['いつ'],
         parts: [{ char: '二', role: 'radical' }],
         examples: [
           {
@@ -181,7 +181,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '六',
         meaning: { en: 'six', vi: 'lục - sáu (số 6)' },
         onyomi: ['ロク'],
-        kunyomi: ['む', 'む.つ', 'むっ.つ', 'むい'],
+        kunyomi: ['む', 'むっ.つ', 'むい'],
         parts: [
           { char: '亠', role: 'other' },
           { char: '八', role: 'radical' }
@@ -210,7 +210,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '七',
         meaning: { en: 'seven', vi: 'thất - bảy (số 7)' },
         onyomi: ['シチ'],
-        kunyomi: ['なな', 'なな.つ', 'なの'],
+        kunyomi: ['なな', 'なの'],
         parts: [
           { char: '一', role: 'radical' },
           { char: '乚', role: 'other' }
@@ -243,7 +243,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '八',
         meaning: { en: 'eight', vi: 'bát - tám (số 8)' },
         onyomi: ['ハチ'],
-        kunyomi: ['や', 'や.つ', 'やっ.つ', 'よう'],
+        kunyomi: ['や', 'やっ.つ', 'よう'],
         parts: [{ char: '八', role: 'radical' }],
         examples: [
           {
@@ -269,7 +269,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '九',
         meaning: { en: 'nine', vi: 'cửu - chín (số 9)' },
         onyomi: ['キュウ', 'ク'],
-        kunyomi: ['ここの', 'ここの.つ'],
+        kunyomi: ['ここの'],
         parts: [{ char: '乙', role: 'radical' }],
         note: {
           en: 'Read きゅう or く; the month uses く (九月 = くがつ).',
@@ -354,7 +354,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '大',
         meaning: { en: 'big', vi: 'đại - to, lớn' },
         onyomi: ['ダイ', 'タイ'],
-        kunyomi: ['おお', 'おお.きい'],
+        kunyomi: ['おお'],
         parts: [{ char: '大', role: 'radical' }],
         examples: [
           {
@@ -1759,7 +1759,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '青',
         meaning: { en: 'blue, green', vi: 'thanh - màu xanh (lam, lục)' },
         onyomi: ['セイ', 'ショウ'],
-        kunyomi: ['あお', 'あお.い'],
+        kunyomi: ['あお'],
         parts: [{ char: '青', role: 'radical' }],
         examples: [
           {
@@ -1782,7 +1782,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '赤',
         meaning: { en: 'red', vi: 'xích - màu đỏ' },
         onyomi: ['セキ', 'シャク'],
-        kunyomi: ['あか', 'あか.い'],
+        kunyomi: ['あか'],
         parts: [{ char: '赤', role: 'radical' }],
         examples: [
           {
@@ -1805,7 +1805,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '白',
         meaning: { en: 'white', vi: 'bạch - màu trắng' },
         onyomi: ['ハク', 'ビャク'],
-        kunyomi: ['しろ', 'しろ.い', 'しら'],
+        kunyomi: ['しろ', 'しら'],
         parts: [{ char: '白', role: 'radical' }],
         examples: [
           {
@@ -5783,7 +5783,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '高',
         meaning: { en: 'tall, high; expensive', vi: 'cao - cao; đắt' },
         onyomi: ['コウ'],
-        kunyomi: ['たか.い', 'たか'],
+        kunyomi: ['たか.い'],
         parts: [{ char: '高', role: 'radical' }],
         examples: [
           {
@@ -6769,7 +6769,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '歌',
         meaning: { en: 'song; to sing', vi: 'ca - bài hát; hát' },
         onyomi: ['カ'],
-        kunyomi: ['うた', 'うた.う'],
+        kunyomi: ['うた'],
         parts: [
           { char: '哥', role: 'phonetic' },
           { char: '欠', role: 'radical' }
@@ -6905,7 +6905,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '黒',
         meaning: { en: 'black', vi: 'hắc - màu đen' },
         onyomi: ['コク'],
-        kunyomi: ['くろ', 'くろ.い'],
+        kunyomi: ['くろ'],
         parts: [{ char: '黒', role: 'radical' }],
         examples: [
           {
@@ -6928,7 +6928,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '丸',
         meaning: { en: 'round, circle; pill', vi: 'hoàn - tròn; viên (thuốc)' },
         onyomi: ['ガン'],
-        kunyomi: ['まる', 'まる.い'],
+        kunyomi: ['まる'],
         parts: [
           { char: '九', role: 'other' },
           { char: '丶', role: 'radical' }
@@ -9014,7 +9014,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '味',
         meaning: { en: 'taste, flavor', vi: 'vị - vị, hương vị' },
         onyomi: ['ミ'],
-        kunyomi: ['あじ', 'あじ.わう'],
+        kunyomi: ['あじ'],
         parts: [
           { char: '口', role: 'radical' },
           { char: '未', role: 'phonetic' }
@@ -13420,7 +13420,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '宿',
         meaning: { en: 'lodging, inn; to stay over', vi: 'túc - chỗ trọ, quán trọ; ở lại' },
         onyomi: ['シュク'],
-        kunyomi: ['やど', 'やど.る'],
+        kunyomi: ['やど'],
         parts: [
           { char: '宀', role: 'radical' },
           { char: '亻', role: 'other' },
@@ -22117,7 +22117,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         char: '逆',
         meaning: { en: 'reverse, opposite', vi: 'nghịch - ngược lại' },
         onyomi: ['ギャク'],
-        kunyomi: ['さか', 'さか.らう'],
+        kunyomi: ['さか'],
         parts: [
           { char: '辶', role: 'radical' },
           { char: '屰', role: 'phonetic' }
