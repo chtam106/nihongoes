@@ -566,8 +566,8 @@ export const n5Lesson21: Lesson = {
       highlights: ['と', '思います'],
       title: { en: 'Expressing opinions (〜と思います)', vi: 'Nói ý kiến (〜と思います)' },
       explanation: {
-        en: "Plain form + と思います states your opinion or judgment: 雨が 降ると思います. For others' opinions, use と言います.",
-        vi: 'Thể thường + と思います nói ý kiến hoặc đoán: 雨が 降ると思います. Với ý kiến người khác dùng と言います.'
+        en: "Plain form + と思います states your opinion or judgment. For example: 雨が 降ると思います. For others' opinions, use と言います.",
+        vi: 'Thể thường + と思います nói ý kiến hoặc đoán. Ví dụ: 雨が 降ると思います. Với ý kiến người khác dùng と言います.'
       },
       explanationRuby: [
         { base: '雨', reading: 'あめ' },
@@ -631,7 +631,7 @@ export const n5Lesson21: Lesson = {
       highlights: ['と', '言います'],
       title: { en: 'Reporting speech (〜と言います)', vi: 'Trích dẫn lời nói (〜と言います)' },
       explanation: {
-        en: 'Quote directly with 「...」と言います, or use plain form + と言います for indirect speech: 首相は 来月 来ると言いました.',
+        en: 'Quote directly with 「...」と言います, or use plain form + と言います for indirect speech. For example: 首相は 来月 来ると言いました.',
         vi: 'Trích dẫn trực tiếp: 「...」と言います; gián tiếp: thể thường + と言います, ví dụ 首相は 来月 来ると言いました.'
       },
       explanationRuby: [
@@ -724,8 +724,8 @@ export const n5Lesson21: Lesson = {
       highlights: ['でしょう'],
       title: { en: 'Seeking agreement (〜でしょう)', vi: 'Xác nhận (〜でしょう)' },
       explanation: {
-        en: 'Plain form + でしょう, said with a rising tone, checks that the listener agrees with something you think they already know, like "..., right?": 日曜日 映画を 見に 行くでしょう (you are going to see a movie on Sunday, right?). With a noun or な-adjective drop だ: 暇でしょう (not 暇だでしょう).',
-        vi: 'Thể thường + でしょう, đọc lên giọng, dùng để xác nhận điều mình nghĩ người nghe cũng biết, giống "... phải không?": 日曜日 映画を 見に 行くでしょう (Chủ nhật bạn đi xem phim phải không?). Với danh từ và tính từ な thì bỏ だ: 暇でしょう (không nói 暇だでしょう).'
+        en: 'Plain form + でしょう, said with a rising tone, checks that the listener agrees with something you think they already know, like "..., right?". For example: 日曜日 映画を 見に 行くでしょう (you are going to see a movie on Sunday, right?). With a noun or な-adjective drop だ. For example: 暇でしょう (not 暇だでしょう).',
+        vi: 'Thể thường + でしょう, đọc lên giọng, dùng để xác nhận điều mình nghĩ người nghe cũng biết, giống "... phải không?". Ví dụ: 日曜日 映画を 見に 行くでしょう (Chủ nhật bạn đi xem phim phải không?). Với danh từ và tính từ な thì bỏ だ. Ví dụ: 暇でしょう (không nói 暇だでしょう).'
       },
       explanationRuby: [
         { base: '日', reading: 'にち' },

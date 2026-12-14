@@ -778,8 +778,8 @@ export const n5Lesson13: Lesson = {
       highlights: ['へ', 'に', '行きます', '来ます', '帰ります'],
       title: { en: 'Go for a purpose (〜に)', vi: 'Đi để làm gì (〜に)' },
       explanation: {
-        en: 'Use verb stem + に or a noun + に before 行きます/来ます/帰ります to state your purpose. With 〜します nouns (買い物, 食事, 散歩), drop します: 買い物に 行きます.',
-        vi: 'Dùng gốc động từ + に hoặc danh từ + に trước 行きます/来ます/帰ります để nói mục đích. Với danh từ 〜します (買い物, 食事, 散歩), bỏ します: 買い物に 行きます.'
+        en: 'Use verb stem + に or a noun + に before 行きます/来ます/帰ります to state your purpose. With 〜します nouns (買い物, 食事, 散歩), drop します. For example: 買い物に 行きます.',
+        vi: 'Dùng gốc động từ + に hoặc danh từ + に trước 行きます/来ます/帰ります để nói mục đích. Với danh từ 〜します (買い物, 食事, 散歩), bỏ します. Ví dụ: 買い物に 行きます.'
       },
       explanationRuby: [
         { base: '行', reading: 'い' },

@@ -708,8 +708,8 @@ export const n4Lesson26: Lesson = {
       highlights: ['ん', 'です', 'が'],
       title: { en: 'Softening before a request (〜んですが)', vi: 'Mở đầu nhẹ nhàng (〜んですが)' },
       explanation: {
-        en: '〜んですが introduces what you want to say before a request, invitation, or permission question. When the rest is obvious, it may be left unfinished: お湯が 出ないんですが…….',
-        vi: '〜んですが mở đầu trước lời nhờ, mời, hoặc xin phép. Khi phía sau đã rõ, có thể bỏ lửng: お湯が 出ないんですが…….'
+        en: '〜んですが introduces what you want to say before a request, invitation, or permission question. When the rest is obvious, it may be left unfinished. For example: お湯が 出ないんですが…….',
+        vi: '〜んですが mở đầu trước lời nhờ, mời, hoặc xin phép. Khi phía sau đã rõ, có thể bỏ lửng. Ví dụ: お湯が 出ないんですが…….'
       },
       explanationRuby: [
         { base: '湯', reading: 'ゆ' },
@@ -793,8 +793,8 @@ export const n4Lesson26: Lesson = {
         vi: 'Nhờ vả lịch sự (〜ていただけませんか)'
       },
       explanation: {
-        en: 'V-て いただけませんか is a polite request, literally "could I receive you doing V?". It asks rather than tells, so it is softer than 〜てください; use it with superiors, strangers, or for a big favor: いい 先生を 紹介して いただけませんか (could you introduce me to a good teacher?). It often follows 〜んですが.',
-        vi: 'V-て いただけませんか là lời nhờ lịch sự, nghĩa đen là "tôi có thể được anh/chị làm V cho không?". Đây là hỏi chứ không phải bảo, nên nhẹ hơn 〜てください; dùng với người trên, người lạ, hoặc khi nhờ việc lớn: いい 先生を 紹介して いただけませんか (anh/chị giới thiệu giúp tôi một thầy giáo giỏi được không?). Thường đi sau 〜んですが.'
+        en: 'V-て いただけませんか is a polite request, literally "could I receive you doing V?". It asks rather than tells, so it is softer than 〜てください; use it with superiors, strangers, or for a big favor. For example: いい 先生を 紹介して いただけませんか (could you introduce me to a good teacher?). It often follows 〜んですが.',
+        vi: 'V-て いただけませんか là lời nhờ lịch sự, nghĩa đen là "tôi có thể được anh/chị làm V cho không?". Đây là hỏi chứ không phải bảo, nên nhẹ hơn 〜てください; dùng với người trên, người lạ, hoặc khi nhờ việc lớn. Ví dụ: いい 先生を 紹介して いただけませんか (anh/chị giới thiệu giúp tôi một thầy giáo giỏi được không?). Thường đi sau 〜んですが.'
       },
       explanationRuby: [
         { base: '先', reading: 'せん' },
@@ -864,8 +864,8 @@ export const n4Lesson26: Lesson = {
         vi: 'Hỏi lời khuyên (疑問詞 + V-たら いいですか)'
       },
       explanation: {
-        en: 'Use a question word + V-たら いいですか when you want advice on what to do: どこで 買ったら いいですか. The answer often uses V-たら いいですよ.',
-        vi: 'Dùng từ nghi vấn + V-たら いいですか khi muốn được khuyên nên làm gì: どこで 買ったら いいですか. Câu trả lời thường dùng V-たら いいですよ.'
+        en: 'Use a question word + V-たら いいですか when you want advice on what to do. For example: どこで 買ったら いいですか. The answer often uses V-たら いいですよ.',
+        vi: 'Dùng từ nghi vấn + V-たら いいですか khi muốn được khuyên nên làm gì. Ví dụ: どこで 買ったら いいですか. Câu trả lời thường dùng V-たら いいですよ.'
       },
       explanationRuby: [{ base: '買', reading: 'か' }],
       examples: [
@@ -926,8 +926,8 @@ export const n4Lesson26: Lesson = {
         vi: 'Chủ đề hóa tân ngữ が (N は 好き/嫌い/上手/下手)'
       },
       explanation: {
-        en: 'A noun that would take が with 好きです, 嫌いです, 上手です, 下手です can become the topic with は: カラオケは 好きじゃ ないんです.',
-        vi: 'Danh từ đi với が trong 好きです, 嫌いです, 上手です, 下手です có thể thành chủ đề với は: カラオケは 好きじゃ ないんです.'
+        en: 'A noun that would take が with 好きです, 嫌いです, 上手です, 下手です can become the topic with は. For example: カラオケは 好きじゃ ないんです.',
+        vi: 'Danh từ đi với が trong 好きです, 嫌いです, 上手です, 下手です có thể thành chủ đề với は. Ví dụ: カラオケは 好きじゃ ないんです.'
       },
       explanationRuby: [
         { base: '好', reading: 'す' },

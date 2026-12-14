@@ -700,8 +700,8 @@ export const n5Lesson15: Lesson = {
       highlights: ['て', 'います', 'いません'],
       title: { en: 'Resultant state (〜ています)', vi: 'Trạng thái kết quả (〜ています)' },
       explanation: {
-        en: 'V-ています can describe a continuing state that resulted from a past action: 知っています (I know), 住んでいます (I live), 持っています (I have). Negative of 知る is 知りません, not 知っていません.',
-        vi: 'V-ています có thể miêu tả trạng thái kéo dài do hành động trước đó: 知っています (tôi biết), 住んでいます (tôi sống), 持っています (tôi có). Phủ định của 知る là 知りません, không phải 知っていません.'
+        en: 'V-ています can describe a continuing state that resulted from a past action. For example: 知っています (I know), 住んでいます (I live), 持っています (I have). Negative of 知る is 知りません, not 知っていません.',
+        vi: 'V-ています có thể miêu tả trạng thái kéo dài do hành động trước đó. Ví dụ: 知っています (tôi biết), 住んでいます (tôi sống), 持っています (tôi có). Phủ định của 知る là 知りません, không phải 知っていません.'
       },
       explanationRuby: [
         { base: '知', reading: 'し' },
@@ -785,8 +785,8 @@ export const n5Lesson15: Lesson = {
       highlights: ['て', 'います'],
       title: { en: 'Occupation (〜ています)', vi: 'Nghề nghiệp (〜ています)' },
       explanation: {
-        en: 'V-ています also describes what someone does for work: 作っています (makes), 働いています (works). Often used with a workplace: 工場で 作っています.',
-        vi: 'V-ています cũng nói nghề nghiệp: 作っています (làm/chế tạo), 働いています (làm việc). Thường kèm nơi làm việc: 工場で 作っています.'
+        en: 'V-ています also describes what someone does for work. For example: 作っています (makes), 働いています (works). Often used with a workplace. For example: 工場で 作っています.',
+        vi: 'V-ています cũng nói nghề nghiệp. Ví dụ: 作っています (làm/chế tạo), 働いています (làm việc). Thường kèm nơi làm việc. Ví dụ: 工場で 作っています.'
       },
       explanationRuby: [
         { base: '作', reading: 'つく' },
@@ -860,8 +860,8 @@ export const n5Lesson15: Lesson = {
       highlights: ['に'],
       title: { en: 'Enter or sit (N に V)', vi: 'Vào hoặc ngồi (N に V)' },
       explanation: {
-        en: 'Use に with verbs of entering or sitting to mark the destination: 喫茶店に 入ります (enter a cafe), いすに 座ります (sit on a chair).',
-        vi: 'Dùng に với động từ vào hoặc ngồi để chỉ đích đến: 喫茶店に 入ります (vào quán giải khát), いすに 座ります (ngồi trên ghế).'
+        en: 'Use に with verbs of entering or sitting to mark the destination. For example: 喫茶店に 入ります (enter a cafe), いすに 座ります (sit on a chair).',
+        vi: 'Dùng に với động từ vào hoặc ngồi để chỉ đích đến. Ví dụ: 喫茶店に 入ります (vào quán giải khát), いすに 座ります (ngồi trên ghế).'
       },
       explanationRuby: [
         { base: '喫', reading: 'きっ' },
@@ -918,8 +918,8 @@ export const n5Lesson15: Lesson = {
       highlights: ['に', 'を'],
       title: { en: 'Place on/in (N1 に N2 を V)', vi: 'Đặt vào/lên (N1 に N2 を V)' },
       explanation: {
-        en: 'N1 に N2 を V marks where something is placed or written: ここに 車を 止めて (park the car here), この 紙に 住所を 書いて (write the address on this paper).',
-        vi: 'N1 に N2 を V chỉ nơi đặt hoặc viết: ここに 車を 止めて (đỗ xe ở đây), この 紙に 住所を 書いて (viết địa chỉ lên giấy này).'
+        en: 'N1 に N2 を V marks where something is placed or written. For example: ここに 車を 止めて (park the car here), この 紙に 住所を 書いて (write the address on this paper).',
+        vi: 'N1 に N2 を V chỉ nơi đặt hoặc viết. Ví dụ: ここに 車を 止めて (đỗ xe ở đây), この 紙に 住所を 書いて (viết địa chỉ lên giấy này).'
       },
       explanationRuby: [
         { base: '車', reading: 'くるま' },

@@ -579,8 +579,8 @@ export const n4Lesson35: Lesson = {
       highlights: ['ば'],
       title: { en: 'Conditional form (V-ば)', vi: 'Thể điều kiện (V-ば)' },
       explanation: {
-        en: 'The ば form states a condition for what follows: 天気が よければ、島が 見えます. From the ます form: Group I: change the sound before ます from the い row to the え row and add ば: 行きます→行けば, 押します→押せば. Group II: drop ます and add れば: 食べます→食べれば. Group III: します→すれば, 来ます→来れば (read くれば). Negative: ない→なければ. い-adjectives: い→ければ (いい→よければ); な-adjectives and nouns use なら.',
-        vi: 'Thể ば (thể điều kiện) nêu điều kiện để vế sau xảy ra: 天気が よければ、島が 見えます. Cách đổi từ thể ます: Nhóm I: đổi âm trước ます từ hàng い sang hàng え rồi thêm ば: 行きます→行けば, 押します→押せば. Nhóm II: bỏ ます, thêm れば: 食べます→食べれば. Nhóm III: します→すれば, 来ます→来れば (đọc là くれば). Phủ định: ない→なければ. Tính từ い: い→ければ (いい→よければ); tính từ な và danh từ dùng なら.'
+        en: 'The ば form states a condition for what follows. For example: 天気が よければ、島が 見えます. From the ます form: Group I: change the sound before ます from the い row to the え row and add ば: 行きます→行けば, 押します→押せば. Group II: drop ます and add れば: 食べます→食べれば. Group III: します→すれば, 来ます→来れば (read くれば). Negative: ない→なければ. い-adjectives: い→ければ (いい→よければ); な-adjectives and nouns use なら.',
+        vi: 'Thể ば (thể điều kiện) nêu điều kiện để vế sau xảy ra. Ví dụ: 天気が よければ、島が 見えます. Cách đổi từ thể ます: Nhóm I: đổi âm trước ます từ hàng い sang hàng え rồi thêm ば: 行きます→行けば, 押します→押せば. Nhóm II: bỏ ます, thêm れば: 食べます→食べれば. Nhóm III: します→すれば, 来ます→来れば (đọc là くれば). Phủ định: ない→なければ. Tính từ い: い→ければ (いい→よければ); tính từ な và danh từ dùng なら.'
       },
       explanationRuby: [
         { base: '天', reading: 'てん' },
@@ -661,8 +661,8 @@ export const n4Lesson35: Lesson = {
       highlights: ['なら'],
       title: { en: 'If it is N (N なら)', vi: 'Nếu là N thì (N なら)' },
       explanation: {
-        en: 'Use N なら to pick up a topic the other person just raised and give advice or information about it: 温泉なら、白馬が いいですよ.',
-        vi: 'N なら dùng khi tiếp lời về điều đối phương vừa nhắc đến, rồi đưa ra lời khuyên hay thông tin về điều đó: 温泉なら、白馬が いいですよ.'
+        en: 'Use N なら to pick up a topic the other person just raised and give advice or information about it. For example: 温泉なら、白馬が いいですよ.',
+        vi: 'N なら dùng khi tiếp lời về điều đối phương vừa nhắc đến, rồi đưa ra lời khuyên hay thông tin về điều đó. Ví dụ: 温泉なら、白馬が いいですよ.'
       },
       explanationRuby: [
         { base: '温', reading: 'おん' },
@@ -784,8 +784,8 @@ export const n4Lesson35: Lesson = {
         vi: 'Nên làm thế nào? (từ nghi vấn + V-ば いいですか)'
       },
       explanation: {
-        en: 'Ask what you should do with question word + ば form + いいですか: 本を 借りたいんですが、どうすれば いいですか. It means the same as ～たら いいですか from Lesson 26.',
-        vi: 'Hỏi nên làm thế nào bằng từ nghi vấn + thể ば + いいですか: 本を 借りたいんですが、どうすれば いいですか. Nghĩa giống ～たら いいですか ở bài 26.'
+        en: 'Ask what you should do with question word + ば form + いいですか. For example: 本を 借りたいんですが、どうすれば いいですか. It means the same as ～たら いいですか from Lesson 26.',
+        vi: 'Hỏi nên làm thế nào bằng từ nghi vấn + thể ば + いいですか. Ví dụ: 本を 借りたいんですが、どうすれば いいですか. Nghĩa giống ～たら いいですか ở bài 26.'
       },
       explanationRuby: [
         { base: '本', reading: 'ほん' },
@@ -837,8 +837,8 @@ export const n4Lesson35: Lesson = {
       highlights: ['ば', 'ほど'],
       title: { en: 'The more..., the more... (～ば ～ほど)', vi: 'Càng... càng... (～ば ～ほど)' },
       explanation: {
-        en: 'Repeat the same word, first in the ば form, then in the dictionary form + ほど, to say "the more..., the more...": 練習すれば するほど 上手に なります. With い-adjectives: 安ければ 安いほど いいです.',
-        vi: 'Lặp lại cùng một từ, lần đầu ở thể ば, lần sau ở thể từ điển + ほど, để nói "càng... càng...": 練習すれば するほど 上手に なります. Với tính từ い: 安ければ 安いほど いいです.'
+        en: 'Repeat the same word, first in the ば form, then in the dictionary form + ほど, to say "the more..., the more...". For example: 練習すれば するほど 上手に なります. An example with an い-adjective: 安ければ 安いほど いいです.',
+        vi: 'Lặp lại cùng một từ, lần đầu ở thể ば, lần sau ở thể từ điển + ほど, để nói "càng... càng...". Ví dụ: 練習すれば するほど 上手に なります. Ví dụ với tính từ い: 安ければ 安いほど いいです.'
       },
       explanationRuby: [
         { base: '練', reading: 'れん' },

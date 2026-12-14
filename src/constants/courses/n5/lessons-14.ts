@@ -637,19 +637,9 @@ export const n5Lesson14: Lesson = {
       highlights: ['て', 'ください'],
       title: { en: 'Please do (〜てください)', vi: 'Hãy ~ (〜てください)' },
       explanation: {
-        en: 'Put the verb in the て form, then add ください to make a polite request or instruction: 書きます→書いて ください, 読みます→読んで ください, 食べます→食べて ください, 来ます→来て ください. How the て form is made depends on the verb group.',
-        vi: 'Chia động từ sang thể て rồi thêm ください để yêu cầu hoặc chỉ thị lịch sự: 書きます→書いて ください, 読みます→読んで ください, 食べます→食べて ください, 来ます→来て ください. Cách đổi sang thể て tùy theo nhóm động từ.'
+        en: 'Put the verb in the て form, then add ください to make a polite request or instruction.',
+        vi: 'Chia động từ sang thể て rồi thêm ください để nhờ hoặc chỉ dẫn lịch sự.'
       },
-      explanationRuby: [
-        { base: '書', reading: 'か' },
-        { base: '書', reading: 'か' },
-        { base: '読', reading: 'よ' },
-        { base: '読', reading: 'よ' },
-        { base: '食', reading: 'た' },
-        { base: '食', reading: 'た' },
-        { base: '来', reading: 'き' },
-        { base: '来', reading: 'き' }
-      ],
       link: {
         href: `${routes.practice.verbs.te}#guide`,
         label: {
@@ -794,8 +784,8 @@ export const n5Lesson14: Lesson = {
       highlights: ['ましょうか'],
       title: { en: 'Shall I...? (〜ましょうか)', vi: 'Tôi ~ nhé? (〜ましょうか)' },
       explanation: {
-        en: 'Use the ます-stem + ましょうか to offer to do something for the listener: 荷物を 持ちましょうか. To accept, say お願いします; to decline politely, say いいえ、けっこうです.',
-        vi: 'Dùng gốc ます + ましょうか để đề nghị làm gì đó giúp người nghe: 荷物を 持ちましょうか. Nhận lời: お願いします; từ chối lịch sự: いいえ、けっこうです.'
+        en: 'Use the ます-stem + ましょうか to offer to do something for the listener. For example: 荷物を 持ちましょうか. To accept, say お願いします; to decline politely, say いいえ、けっこうです.',
+        vi: 'Dùng gốc ます + ましょうか để đề nghị làm gì đó giúp người nghe. Ví dụ: 荷物を 持ちましょうか. Nhận lời: お願いします; từ chối lịch sự: いいえ、けっこうです.'
       },
       explanationRuby: [
         { base: '荷', reading: 'に' },
@@ -857,8 +847,8 @@ export const n5Lesson14: Lesson = {
       highlights: ['が'],
       title: { en: 'Natural phenomena (N が V)', vi: 'Hiện tượng tự nhiên (N が V)' },
       explanation: {
-        en: 'Use が (not は) with natural phenomena or objective facts: 雨が降ります, 風が吹きます. Also for noticing someone is absent: ミラーさんが いませんね.',
-        vi: 'Dùng が (không phải は) với hiện tượng tự nhiên hoặc sự việc khách quan: 雨が降ります, 風が吹きます. Cũng dùng khi nhận ra ai đó vắng mặt: ミラーさんが いませんね.'
+        en: 'Use が (not は) with natural phenomena or objective facts. For example: 雨が降ります, 風が吹きます. Also for noticing someone is absent. For example: ミラーさんが いませんね.',
+        vi: 'Dùng が (không phải は) với hiện tượng tự nhiên hoặc sự việc khách quan. Ví dụ: 雨が降ります, 風が吹きます. Cũng dùng khi nhận ra ai đó vắng mặt. Ví dụ: ミラーさんが いませんね.'
       },
       explanationRuby: [
         { base: '雨', reading: 'あめ' },

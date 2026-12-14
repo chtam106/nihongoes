@@ -585,8 +585,8 @@ export const n4Lesson45: Lesson = {
       highlights: ['の', 'に'],
       title: { en: 'Although ~ (〜のに)', vi: 'Mặc dù ~ (〜のに)' },
       explanation: {
-        en: "A のに、B: A is true, but B is the opposite of what A would lead you to expect, and the speaker feels disappointed, annoyed or surprised: 約束したのに、来ませんでした (he promised, yet he did not come). Use the plain form before のに; a noun or な-adjective takes な (休みなのに, 暇なのに). Unlike が / けど, which only contrast, のに always carries the speaker's feeling, so B cannot be a request or a wish.",
-        vi: 'A のに、B: A là thật, nhưng B lại trái với điều A khiến người ta chờ đợi, và người nói thấy tiếc, bực hoặc bất ngờ: 約束したのに、来ませんでした (đã hứa rồi mà không đến). Trước のに dùng thể thường; danh từ và tính từ な thì thêm な (休みなのに, 暇なのに). Khác với が / けど chỉ nêu tương phản, のに luôn mang cảm xúc của người nói, nên vế B không thể là lời nhờ hay mong muốn.'
+        en: "A のに、B: A is true, but B is the opposite of what A would lead you to expect, and the speaker feels disappointed, annoyed or surprised. For example: 約束したのに、来ませんでした (he promised, yet he did not come). Use the plain form before のに; a noun or な-adjective takes な (休みなのに, 暇なのに). Unlike が / けど, which only contrast, のに always carries the speaker's feeling, so B cannot be a request or a wish.",
+        vi: 'A のに、B: A là thật, nhưng B lại trái với điều A khiến người ta chờ đợi, và người nói thấy tiếc, bực hoặc bất ngờ. Ví dụ: 約束したのに、来ませんでした (đã hứa rồi mà không đến). Trước のに dùng thể thường; danh từ và tính từ な thì thêm な (休みなのに, 暇なのに). Khác với が / けど chỉ nêu tương phản, のに luôn mang cảm xúc của người nói, nên vế B không thể là lời nhờ hay mong muốn.'
       },
       explanationRuby: [
         { base: '約', reading: 'やく' },

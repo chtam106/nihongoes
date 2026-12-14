@@ -677,8 +677,8 @@ export const n4Lesson34: Lesson = {
       highlights: ['とおり', 'に'],
       title: { en: 'Doing as indicated (〜とおりに)', vi: 'Làm theo đúng (〜とおりに)' },
       explanation: {
-        en: 'N の or V-た + とおりに means doing V exactly as shown or as N indicates: 説明書のとおりに、組み立てます. とおり is a noun and can combine with この/その/あの.',
-        vi: 'N の hoặc V-た + とおりに nghĩa là làm V đúng như N chỉ hoặc như đã làm: 説明書のとおりに、組み立てます. とおり là danh từ, có thể kết hợp với この/その/あの.'
+        en: 'N の or V-た + とおりに means doing V exactly as shown or as N indicates. For example: 説明書のとおりに、組み立てます. とおり is a noun and can combine with この/その/あの.',
+        vi: 'N の hoặc V-た + とおりに nghĩa là làm V đúng như N chỉ hoặc như đã làm. Ví dụ: 説明書のとおりに、組み立てます. とおり là danh từ, có thể kết hợp với この/その/あの.'
       },
       explanationRuby: [
         { base: '説', reading: 'せつ' },
@@ -857,8 +857,8 @@ export const n4Lesson34: Lesson = {
       highlights: ['て'],
       title: { en: 'Accompanying action (V-て + V)', vi: 'Hành động kèm theo (V-て + V)' },
       explanation: {
-        en: 'V1-て V2 shows V2 done with V1 as an accompanying action or state. The subject of both verbs is the same: しょうゆを つけて 食べます.',
-        vi: 'V1-て V2 cho biết V2 được thực hiện kèm hành động hoặc trạng thái V1. Chủ thể của cả hai động từ giống nhau: しょうゆを つけて 食べます.'
+        en: 'V1-て V2 shows V2 done with V1 as an accompanying action or state. The subject of both verbs is the same. For example: しょうゆを つけて 食べます.',
+        vi: 'V1-て V2 cho biết V2 được thực hiện kèm hành động hoặc trạng thái V1. Chủ thể của cả hai động từ giống nhau. Ví dụ: しょうゆを つけて 食べます.'
       },
       explanationRuby: [
         { base: '食', reading: 'た' },
@@ -911,8 +911,8 @@ export const n4Lesson34: Lesson = {
       highlights: ['ない', 'で'],
       title: { en: 'Without doing (V-ないで + V)', vi: 'Không làm mà (V-ないで + V)' },
       explanation: {
-        en: 'V-ないで V2 means doing V2 without V1, or choosing V2 instead of V1 when both cannot happen at once: どこも 行かないで、うちで 休みます.',
-        vi: 'V-ないで V2 nghĩa là làm V2 mà không làm V1, hoặc chọn V2 thay V1 khi không thể làm đồng thời: どこも 行かないで、うちで 休みます.'
+        en: 'V-ないで V2 means doing V2 without V1, or choosing V2 instead of V1 when both cannot happen at once. For example: どこも 行かないで、うちで 休みます.',
+        vi: 'V-ないで V2 nghĩa là làm V2 mà không làm V1, hoặc chọn V2 thay V1 khi không thể làm đồng thời. Ví dụ: どこも 行かないで、うちで 休みます.'
       },
       explanationRuby: [
         { base: '行', reading: 'い' },

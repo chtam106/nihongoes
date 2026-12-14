@@ -1051,8 +1051,8 @@ export const n5Lesson5: Lesson = {
       highlights: ['で', ['行きます', '来ます', '帰ります']],
       title: { en: 'Means of transport (で)', vi: 'Phương tiện (で)' },
       explanation: {
-        en: 'で after a transport noun marks the means: 電車で 行きます. For walking, use 歩いて without で.',
-        vi: 'で sau danh từ phương tiện chỉ cách thức: 電車で 行きます. Đi bộ dùng 歩いて, không thêm で.'
+        en: 'で after a transport noun marks the means. For example: 電車で 行きます. For walking, use 歩いて without で.',
+        vi: 'で sau danh từ phương tiện chỉ cách thức. Ví dụ: 電車で 行きます. Đi bộ dùng 歩いて, không thêm で.'
       },
       explanationRuby: [
         { base: '電', reading: 'でん' },

@@ -469,8 +469,8 @@ export const n5Lesson23: Lesson = {
       highlights: ['とき'],
       title: { en: 'When something happens (〜とき)', vi: 'Khi nào (〜とき)' },
       explanation: {
-        en: 'A とき、B: B happens at the time of A. The tense before とき shows whether A is already done when B happens, whatever the tense at the end. 日本へ 行く とき、かばんを 買いました: I bought a bag before going (not in Japan yet). 日本へ 行った とき、かばんを 買いました: I bought it in Japan (already there). A noun takes の (学生の とき: when I was a student), a な-adjective keeps な (暇な とき: when I am free).',
-        vi: 'A とき、B: B xảy ra vào lúc A. Thì của động từ trước とき cho biết lúc B xảy ra thì A đã xong hay chưa, bất kể thì ở cuối câu. 日本へ 行く とき、かばんを 買いました: mua cặp trước khi đi (lúc đó chưa đến Nhật). 日本へ 行った とき、かばんを 買いました: mua cặp ở Nhật (đã đến nơi rồi). Danh từ thì thêm の (学生の とき: hồi còn là sinh viên), tính từ な thì giữ な (暇な とき: lúc rảnh).'
+        en: 'A とき、B: B happens at the time of A. The tense before とき shows whether A is already done when B happens, whatever the tense at the end. For example: 日本へ 行く とき、かばんを 買いました (I bought a bag before going, not in Japan yet); 日本へ 行った とき、かばんを 買いました (I bought it in Japan, already there). A noun takes の (学生の とき: when I was a student), a な-adjective keeps な (暇な とき: when I am free).',
+        vi: 'A とき、B: B xảy ra vào lúc A. Thì của động từ trước とき cho biết lúc B xảy ra thì A đã xong hay chưa, bất kể thì ở cuối câu. Ví dụ: 日本へ 行く とき、かばんを 買いました (mua cặp trước khi đi, lúc đó chưa đến Nhật); 日本へ 行った とき、かばんを 買いました (mua cặp ở Nhật, đã đến nơi rồi). Danh từ thì thêm の (学生の とき: hồi còn là sinh viên), tính từ な thì giữ な (暇な とき: lúc rảnh).'
       },
       explanationRuby: [
         { base: '日', reading: 'に' },
@@ -550,8 +550,8 @@ export const n5Lesson23: Lesson = {
       highlights: ['と'],
       title: { en: 'Natural result (〜と)', vi: 'Kết quả tất yếu (〜と)' },
       explanation: {
-        en: 'Dictionary form + と expresses a natural, automatic result: 右へ 回す と 音が 出ます. It is not a personal choice but what always happens.',
-        vi: 'Thể từ điển + と diễn tả kết quả tất yếu: 右へ 回す と 音が 出ます. Không phải ý muốn cá nhân mà là điều luôn xảy ra.'
+        en: 'Dictionary form + と expresses a natural, automatic result. For example: 右へ 回す と 音が 出ます. It is not a personal choice but what always happens.',
+        vi: 'Thể từ điển + と diễn tả kết quả tất yếu. Ví dụ: 右へ 回す と 音が 出ます. Không phải ý muốn cá nhân mà là điều luôn xảy ra.'
       },
       explanationRuby: [
         { base: '右', reading: 'みぎ' },
@@ -622,8 +622,8 @@ export const n5Lesson23: Lesson = {
       highlights: ['が'],
       title: { en: 'Subject with が (N が 〜)', vi: 'Chủ ngữ với が (N が 〜)' },
       explanation: {
-        en: 'が marks the subject when describing a state or event, especially in the result clause after と: つまみを 回すと、音が 大きく なります, ボタンを 押すと、電気が つきます.',
-        vi: 'が đánh dấu chủ ngữ khi miêu tả trạng thái hay sự việc, nhất là ở vế kết quả sau と: つまみを 回すと、音が 大きく なります, ボタンを 押すと、電気が つきます.'
+        en: 'が marks the subject when describing a state or event, especially in the result clause after と. For example: つまみを 回すと、音が 大きく なります, ボタンを 押すと、電気が つきます.',
+        vi: 'が đánh dấu chủ ngữ khi miêu tả trạng thái hay sự việc, nhất là ở vế kết quả sau と. Ví dụ: つまみを 回すと、音が 大きく なります, ボタンを 押すと、電気が つきます.'
       },
       explanationRuby: [
         { base: '回', reading: 'まわ' },
@@ -676,8 +676,8 @@ export const n5Lesson23: Lesson = {
       highlights: ['を'],
       title: { en: 'Movement through a place (N を V)', vi: 'Di chuyển qua nơi chốn (N を V)' },
       explanation: {
-        en: 'Movement verbs like 歩く, 渡る, 曲がる take を for the path passed: 道を 歩く, 橋を 渡る, 角を 曲がる.',
-        vi: 'Động từ chuyển động như 歩く, 渡る, 曲がる dùng を cho lộ trình: 道を 歩く, 橋を 渡る, 角を 曲がる.'
+        en: 'Movement verbs like 歩く, 渡る, 曲がる take を for the path passed. For example: 道を 歩く, 橋を 渡る, 角を 曲がる.',
+        vi: 'Động từ chuyển động như 歩く, 渡る, 曲がる dùng を cho lộ trình. Ví dụ: 道を 歩く, 橋を 渡る, 角を 曲がる.'
       },
       explanationRuby: [
         { base: '歩', reading: 'ある' },

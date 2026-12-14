@@ -617,8 +617,8 @@ export const n4Lesson44: Lesson = {
       highlights: ['にくい'],
       title: { en: 'Hard to ~ (〜にくい)', vi: 'Khó ~ (〜にくい)' },
       explanation: {
-        en: 'V-ます stem + にくい: hard to do, or unlikely to happen. 読みます -> 読みにくい (hard to read), 割れます -> 割れにくい (hard to break). The opposite is 〜やすい. It conjugates like an い-adjective (読みにくくて, 読みにくかった) and can go before a noun: 使いにくい パソコン (a computer that is hard to use).',
-        vi: 'Gốc ます + にくい: khó làm, hoặc khó xảy ra. 読みます -> 読みにくい (khó đọc), 割れます -> 割れにくい (khó vỡ). Ngược với 〜やすい. Chia như tính từ い (読みにくくて, 読みにくかった) và đứng được trước danh từ: 使いにくい パソコン (máy tính khó dùng).'
+        en: 'V-ます stem + にくい: hard to do, or unlikely to happen. For example: 読みます -> 読みにくい (hard to read), 割れます -> 割れにくい (hard to break). The opposite is 〜やすい. It conjugates like an い-adjective (読みにくくて, 読みにくかった) and can go before a noun. For example: 使いにくい パソコン (a computer that is hard to use).',
+        vi: 'Gốc ます + にくい: khó làm, hoặc khó xảy ra. Ví dụ: 読みます -> 読みにくい (khó đọc), 割れます -> 割れにくい (khó vỡ). Ngược với 〜やすい. Chia như tính từ い (読みにくくて, 読みにくかった) và đứng được trước danh từ. Ví dụ: 使いにくい パソコン (máy tính khó dùng).'
       },
       explanationRuby: [
         { base: '読', reading: 'よ' },
