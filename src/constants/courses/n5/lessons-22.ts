@@ -103,7 +103,7 @@ export const n5Lesson22: Lesson = {
       kana: 'よく',
       partOfSpeech: 'adverb',
       romaji: 'yoku',
-      meaning: { en: 'often', vi: 'thường, hay' }
+      meaning: { en: 'often', vi: 'thường xuyên, hay (làm gì đó)' }
     },
     {
       kana: 'おめでとうございます',
