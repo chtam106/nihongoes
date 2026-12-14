@@ -52,6 +52,12 @@ export const n5Lesson22: Lesson = {
       }
     },
     {
+      kana: 'します',
+      partOfSpeech: 'verb',
+      romaji: 'shimasu',
+      meaning: { en: 'to wear (a tie: ネクタイを～)', vi: 'đeo (cà vạt: ネクタイを～)' }
+    },
+    {
       kana: 'うまれます',
       partOfSpeech: 'verb',
       kanji: '生まれます',
@@ -183,6 +189,32 @@ export const n5Lesson22: Lesson = {
       meaning: { en: 'apartment (wooden or prefab building)', vi: 'căn hộ (nhà gỗ, nhà lắp ghép)' }
     },
     {
+      kana: 'ケーキ',
+      partOfSpeech: 'noun',
+      romaji: 'kēki',
+      meaning: { en: 'cake', vi: 'bánh ngọt, bánh kem' }
+    },
+    {
+      kana: 'ロボット',
+      partOfSpeech: 'noun',
+      romaji: 'robotto',
+      meaning: { en: 'robot', vi: 'rô bốt, người máy' }
+    },
+    {
+      kana: 'つごう',
+      partOfSpeech: 'noun',
+      kanji: '都合',
+      romaji: 'tsugō',
+      meaning: {
+        en: 'convenience (of time or plans)',
+        vi: 'sự thuận tiện (về thời gian, lịch hẹn)'
+      },
+      ruby: [
+        { base: '都', reading: 'つ' },
+        { base: '合', reading: 'ごう' }
+      ]
+    },
+    {
       kana: 'パリ',
       partOfSpeech: 'noun',
       romaji: 'Pari',
@@ -201,6 +233,26 @@ export const n5Lesson22: Lesson = {
       partOfSpeech: 'expression',
       romaji: 'Ūn, dō shiyō.',
       meaning: { en: 'Hmm, what should I do?', vi: 'Ừm, làm sao đây?' }
+    },
+    {
+      kana: 'えーと',
+      partOfSpeech: 'interjection',
+      romaji: 'ēto',
+      meaning: { en: 'um, let me see', vi: 'ừ, à (khi đang nghĩ)' }
+    },
+    {
+      kana: 'おさがしですか。',
+      partOfSpeech: 'expression',
+      kanji: 'お探しですか。',
+      romaji: 'Osagashi desu ka.',
+      meaning: { en: 'Are you looking for something?', vi: 'Anh/chị đang tìm gì ạ?' },
+      ruby: [{ base: '探', reading: 'さが' }]
+    },
+    {
+      kana: 'では',
+      partOfSpeech: 'conjunction',
+      romaji: 'dewa',
+      meaning: { en: 'well then', vi: 'vậy thì, thế thì' }
     }
   ],
   conversation: [
@@ -333,14 +385,52 @@ export const n5Lesson22: Lesson = {
             { base: '母', reading: 'はは' },
             { base: '作', reading: 'つく' }
           ]
+        },
+        {
+          jp: 'パーティーに 来なかった 人に 電話しました。',
+          romaji: 'Pātī ni konakatta hito ni denwa shimashita.',
+          meaning: {
+            en: "I phoned the people who didn't come to the party.",
+            vi: 'Tôi đã gọi điện cho những người không đến bữa tiệc.'
+          },
+          ruby: [
+            { base: '来', reading: 'こ' },
+            { base: '人', reading: 'ひと' },
+            { base: '電', reading: 'でん' },
+            { base: '話', reading: 'わ' }
+          ]
+        },
+        {
+          jp: '10歳の 娘が います。',
+          romaji: 'Jussai no musume ga imasu.',
+          meaning: { en: 'I have a 10-year-old daughter.', vi: 'Tôi có một con gái 10 tuổi.' },
+          ruby: [
+            { base: '歳', reading: 'さい' },
+            { base: '娘', reading: 'むすめ' }
+          ]
         }
       ],
       highlights: [],
       title: { en: 'Modifying nouns (普通形＋N)', vi: 'Bổ nghĩa danh từ (普通形＋N)' },
       explanation: {
-        en: 'Place a verb, i-adjective, or na-adjective in plain form directly before a noun to describe it.',
-        vi: 'Đặt động từ, tính từ い, hoặc tính từ な ở thể thường ngay trước danh từ để bổ nghĩa.'
+        en: 'A word or clause that describes a noun always comes right before it. Inside the clause:\n- Verbs: plain form (行く 人, 行かない 人, 行った 人).\n- い-adjectives: unchanged (高い 人).\n- な-adjectives: だ becomes な (親切な 人).\n- Nouns: だ becomes の (10歳の 人).',
+        vi: 'Từ hay mệnh đề bổ nghĩa luôn đứng ngay trước danh từ. Trong mệnh đề:\n- Động từ: dùng thể thường (行く 人, 行かない 人, 行った 人).\n- Tính từ い: giữ nguyên (高い 人).\n- Tính từ な: đổi だ thành な (親切な 人).\n- Danh từ: đổi だ thành の (10歳の 人).'
       },
+      explanationRuby: [
+        { base: '行', reading: 'い' },
+        { base: '人', reading: 'ひと' },
+        { base: '行', reading: 'い' },
+        { base: '人', reading: 'ひと' },
+        { base: '行', reading: 'い' },
+        { base: '人', reading: 'ひと' },
+        { base: '高', reading: 'たか' },
+        { base: '人', reading: 'ひと' },
+        { base: '親', reading: 'しん' },
+        { base: '切', reading: 'せつ' },
+        { base: '人', reading: 'ひと' },
+        { base: '歳', reading: 'さい' },
+        { base: '人', reading: 'ひと' }
+      ],
       examples: [
         {
           jp: '私が よく 着る コートです。',
@@ -377,6 +467,26 @@ export const n5Lesson22: Lesson = {
             { base: '高', reading: 'たか' },
             { base: '借', reading: 'か' }
           ]
+        },
+        {
+          jp: '親切な 人が 好きです。',
+          romaji: 'Shinsetsu na hito ga suki desu.',
+          meaning: { en: 'I like kind people.', vi: 'Tôi thích người tốt bụng.' },
+          ruby: [
+            { base: '親', reading: 'しん' },
+            { base: '切', reading: 'せつ' },
+            { base: '人', reading: 'ひと' },
+            { base: '好', reading: 'す' }
+          ]
+        },
+        {
+          jp: '10歳の 子どもが います。',
+          romaji: 'Jussai no kodomo ga imasu.',
+          meaning: { en: 'I have a 10-year-old child.', vi: 'Tôi có một đứa con 10 tuổi.' },
+          ruby: [
+            { base: '歳', reading: 'さい' },
+            { base: '子', reading: 'こ' }
+          ]
         }
       ]
     },
@@ -396,14 +506,33 @@ export const n5Lesson22: Lesson = {
             { base: '店', reading: 'みせ' },
             { base: '買', reading: 'か' }
           ]
+        },
+        {
+          jp: '兄が 書いた 本を 読みました。',
+          romaji: 'Ani ga kaita hon o yomimashita.',
+          meaning: {
+            en: 'I read the book my older brother wrote.',
+            vi: 'Tôi đã đọc cuốn sách anh trai tôi viết.'
+          },
+          ruby: [
+            { base: '兄', reading: 'あに' },
+            { base: '書', reading: 'か' },
+            { base: '本', reading: 'ほん' },
+            { base: '読', reading: 'よ' }
+          ]
         }
       ],
       highlights: [],
       title: { en: 'Relative clauses', vi: 'Mệnh đề quan hệ' },
       explanation: {
-        en: 'A clause in plain form before a noun works like "who/which/that" in English.',
-        vi: 'Mệnh đề ở thể thường đứng trước danh từ để bổ nghĩa, giống "người/cái mà..." trong tiếng Việt.'
+        en: 'A noun with a clause in front works like any other noun: as the subject, as the object, or before に and へ. The subject inside the clause takes が, not は (私が 生まれた 町).',
+        vi: 'Danh từ có mệnh đề bổ nghĩa đứng trước dùng như mọi danh từ khác: làm chủ ngữ, tân ngữ, hay đứng trước に, へ. Chủ ngữ trong mệnh đề đánh dấu bằng が, không dùng は (私が 生まれた 町).'
       },
+      explanationRuby: [
+        { base: '私', reading: 'わたし' },
+        { base: '生', reading: 'う' },
+        { base: '町', reading: 'まち' }
+      ],
       examples: [
         {
           jp: 'こちらは 私が 住んで いる アパートです。',
@@ -415,16 +544,6 @@ export const n5Lesson22: Lesson = {
           ruby: [
             { base: '私', reading: 'わたし' },
             { base: '住', reading: 'す' }
-          ]
-        },
-        {
-          jp: '帽子を かぶっている 人は だれですか。',
-          romaji: 'Bōshi o kabutte iru hito wa dare desu ka.',
-          meaning: { en: 'Who is the person wearing a hat?', vi: 'Người đội mũ là ai?' },
-          ruby: [
-            { base: '帽', reading: 'ぼう' },
-            { base: '子', reading: 'し' },
-            { base: '人', reading: 'ひと' }
           ]
         },
         {
@@ -441,8 +560,57 @@ export const n5Lesson22: Lesson = {
             { base: '屋', reading: 'や' },
             { base: '見', reading: 'み' }
           ]
+        },
+        {
+          jp: '私が 生まれた 町は 小さいです。',
+          romaji: 'Watashi ga umareta machi wa chiisai desu.',
+          meaning: {
+            en: 'The town where I was born is small.',
+            vi: 'Thị trấn nơi tôi sinh ra thì nhỏ.'
+          },
+          ruby: [
+            { base: '私', reading: 'わたし' },
+            { base: '生', reading: 'う' },
+            { base: '町', reading: 'まち' },
+            { base: '小', reading: 'ちい' }
+          ]
+        },
+        {
+          jp: 'ミラーさんが 撮った 写真を 見ました。',
+          romaji: 'Mirā-san ga totta shashin o mimashita.',
+          meaning: {
+            en: 'I looked at the photos Mr. Miller took.',
+            vi: 'Tôi đã xem những bức ảnh anh Miller chụp.'
+          },
+          ruby: [
+            { base: '撮', reading: 'と' },
+            { base: '写', reading: 'しゃ' },
+            { base: '真', reading: 'しん' },
+            { base: '見', reading: 'み' }
+          ]
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            jp: '帽子を かぶっている 人は だれですか。',
+            romaji: 'Bōshi o kabutte iru hito wa dare desu ka.',
+            meaning: { en: 'Who is the person wearing a hat?', vi: 'Người đội mũ là ai?' },
+            ruby: [
+              { base: '帽', reading: 'ぼう' },
+              { base: '子', reading: 'し' },
+              { base: '人', reading: 'ひと' }
+            ],
+            dialogueGroup: 'qa-22-2-1'
+          },
+          {
+            jp: '……カリナさんです。',
+            romaji: '...Karina-san desu.',
+            meaning: { en: "...That's Karina.", vi: '...Là chị Karina.' },
+            dialogueGroup: 'qa-22-2-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'V (dictionary form) ＋ 時間／約束／用事',
@@ -633,6 +801,77 @@ export const n5Lesson22: Lesson = {
           ]
         }
       ]
+    },
+    {
+      pattern: 'V-ましょうか (together)',
+      flashcardSentences: [
+        {
+          jp: 'そろそろ 帰りましょうか。',
+          romaji: 'Sorosoro kaerimashō ka.',
+          meaning: {
+            en: 'Shall we head home? (suggesting doing it together)',
+            vi: 'Chúng ta về thôi nhỉ? (rủ cùng làm)'
+          },
+          ruby: [{ base: '帰', reading: 'かえ' }]
+        },
+        {
+          jp: 'ええ、そうしましょう。',
+          romaji: 'Ee, sō shimashō.',
+          meaning: {
+            en: 'Yes, let\'s. (answer to "Shall we head home?")',
+            vi: 'Vâng, làm vậy đi. (trả lời câu "Chúng ta về thôi nhỉ?")'
+          }
+        }
+      ],
+      highlights: ['ましょうか'],
+      title: { en: 'Shall we...?', vi: 'Chúng ta ... nhé?' },
+      explanation: {
+        en: 'In Lesson 14, V-ましょうか offers to do something for the listener. It can also suggest doing something together, like "Shall we ...?".',
+        vi: 'Ở bài 14, V-ましょうか là lời đề nghị làm giúp người nghe. Mẫu này cũng dùng để rủ người nghe cùng làm việc gì đó, giống "mình ... nhé?".'
+      },
+      examples: [],
+      answers: {
+        explanation: {
+          en: 'To agree, say ええ、そうしましょう or repeat the verb with ましょう.',
+          vi: 'Đồng ý thì nói ええ、そうしましょう hoặc nhắc lại động từ với ましょう.'
+        },
+        examples: [
+          {
+            jp: 'そろそろ 帰りましょうか。',
+            romaji: 'Sorosoro kaerimashō ka.',
+            meaning: { en: 'Shall we head home?', vi: 'Chúng ta về thôi nhỉ?' },
+            ruby: [{ base: '帰', reading: 'かえ' }],
+            dialogueGroup: 'qa-22-5-1'
+          },
+          {
+            jp: 'ええ、そうしましょう。',
+            romaji: 'Ee, sō shimashō.',
+            meaning: { en: "Yes, let's.", vi: 'Vâng, về thôi.' },
+            dialogueGroup: 'qa-22-5-1'
+          },
+          {
+            jp: '駅まで タクシーで 行きましょうか。',
+            romaji: 'Eki made takushī de ikimashō ka.',
+            meaning: { en: 'Shall we take a taxi to the station?', vi: 'Mình đi taxi đến ga nhé?' },
+            ruby: [
+              { base: '駅', reading: 'えき' },
+              { base: '行', reading: 'い' }
+            ],
+            dialogueGroup: 'qa-22-5-2'
+          },
+          {
+            jp: '……近いですから、歩いて 行きましょう。',
+            romaji: '...Chikai desu kara, aruite ikimashō.',
+            meaning: { en: "...It's close, so let's walk.", vi: '...Gần mà, mình đi bộ đi.' },
+            ruby: [
+              { base: '近', reading: 'ちか' },
+              { base: '歩', reading: 'ある' },
+              { base: '行', reading: 'い' }
+            ],
+            dialogueGroup: 'qa-22-5-2'
+          }
+        ]
+      }
     }
   ],
   reading: [
@@ -967,6 +1206,226 @@ export const n5Lesson22: Lesson = {
           partOfSpeech: 'noun',
           romaji: 'eakon',
           meaning: { en: 'air conditioner', vi: 'máy lạnh, điều hòa' }
+        }
+      ]
+    },
+    {
+      kind: 'vocab',
+      title: { en: 'Clothes', vi: 'Quần áo' },
+      includeInQuiz: false,
+      items: [
+        {
+          kana: 'スーツ',
+          partOfSpeech: 'noun',
+          romaji: 'sūtsu',
+          meaning: { en: 'suit', vi: 'com lê, bộ vest' }
+        },
+        {
+          kana: 'ワンピース',
+          partOfSpeech: 'noun',
+          romaji: 'wanpīsu',
+          meaning: { en: 'dress', vi: 'váy liền thân' }
+        },
+        {
+          kana: 'うわぎ',
+          partOfSpeech: 'noun',
+          kanji: '上着',
+          romaji: 'uwagi',
+          meaning: { en: 'jacket', vi: 'áo khoác (mặc ngoài)' },
+          ruby: [
+            { base: '上', reading: 'うわ' },
+            { base: '着', reading: 'ぎ' }
+          ]
+        },
+        {
+          kana: 'ズボン',
+          partOfSpeech: 'noun',
+          romaji: 'zubon',
+          meaning: { en: 'trousers', vi: 'quần dài' }
+        },
+        {
+          kana: 'パンツ',
+          partOfSpeech: 'noun',
+          romaji: 'pantsu',
+          meaning: { en: 'trousers, pants', vi: 'quần dài' }
+        },
+        {
+          kana: 'ジーンズ',
+          partOfSpeech: 'noun',
+          romaji: 'jīnzu',
+          meaning: { en: 'jeans', vi: 'quần bò, quần jean' }
+        },
+        {
+          kana: 'スカート',
+          partOfSpeech: 'noun',
+          romaji: 'sukāto',
+          meaning: { en: 'skirt', vi: 'váy, chân váy' }
+        },
+        {
+          kana: 'ブラウス',
+          partOfSpeech: 'noun',
+          romaji: 'burausu',
+          meaning: { en: 'blouse', vi: 'áo sơ mi nữ' }
+        },
+        {
+          kana: 'ワイシャツ',
+          partOfSpeech: 'noun',
+          romaji: 'waishatsu',
+          meaning: { en: 'dress shirt', vi: 'áo sơ mi (thường màu trắng)' }
+        },
+        {
+          kana: 'セーター',
+          partOfSpeech: 'noun',
+          romaji: 'sētā',
+          meaning: { en: 'sweater', vi: 'áo len' }
+        },
+        {
+          kana: 'マフラー',
+          partOfSpeech: 'noun',
+          romaji: 'mafurā',
+          meaning: { en: 'scarf', vi: 'khăn quàng cổ' }
+        },
+        {
+          kana: 'てぶくろ',
+          partOfSpeech: 'noun',
+          kanji: '手袋',
+          romaji: 'tebukuro',
+          meaning: { en: 'gloves', vi: 'găng tay' },
+          ruby: [
+            { base: '手', reading: 'て' },
+            { base: '袋', reading: 'ぶくろ' }
+          ]
+        },
+        {
+          kana: 'したぎ',
+          partOfSpeech: 'noun',
+          kanji: '下着',
+          romaji: 'shitagi',
+          meaning: { en: 'underwear', vi: 'đồ lót' },
+          ruby: [
+            { base: '下', reading: 'した' },
+            { base: '着', reading: 'ぎ' }
+          ]
+        },
+        {
+          kana: 'くつした',
+          partOfSpeech: 'noun',
+          romaji: 'kutsushita',
+          meaning: { en: 'socks', vi: 'tất, vớ' }
+        },
+        {
+          kana: 'パンティーストッキング',
+          partOfSpeech: 'noun',
+          romaji: 'pantī sutokkingu',
+          meaning: { en: 'tights, pantyhose', vi: 'quần tất' }
+        },
+        {
+          kana: 'きもの',
+          partOfSpeech: 'noun',
+          kanji: '着物',
+          romaji: 'kimono',
+          meaning: { en: 'kimono', vi: 'kimono' },
+          ruby: [
+            { base: '着', reading: 'き' },
+            { base: '物', reading: 'もの' }
+          ]
+        },
+        {
+          kana: 'おび',
+          partOfSpeech: 'noun',
+          kanji: '帯',
+          romaji: 'obi',
+          meaning: { en: 'obi (kimono sash)', vi: 'đai (thắt quanh kimono)' },
+          ruby: [{ base: '帯', reading: 'おび' }]
+        },
+        {
+          kana: 'オーバーコート',
+          partOfSpeech: 'noun',
+          romaji: 'ōbākōto',
+          meaning: { en: 'overcoat', vi: 'áo choàng, áo khoác dài' }
+        },
+        {
+          kana: 'レインコート',
+          partOfSpeech: 'noun',
+          romaji: 'reinkōto',
+          meaning: { en: 'raincoat', vi: 'áo mưa' }
+        },
+        {
+          kana: 'ネクタイ',
+          partOfSpeech: 'noun',
+          romaji: 'nekutai',
+          meaning: { en: 'tie', vi: 'cà vạt' }
+        },
+        {
+          kana: 'ベルト',
+          partOfSpeech: 'noun',
+          romaji: 'beruto',
+          meaning: { en: 'belt', vi: 'thắt lưng' }
+        },
+        {
+          kana: 'ハイヒール',
+          partOfSpeech: 'noun',
+          romaji: 'haihīru',
+          meaning: { en: 'high heels', vi: 'giày cao gót' }
+        },
+        {
+          kana: 'ブーツ',
+          partOfSpeech: 'noun',
+          romaji: 'būtsu',
+          meaning: { en: 'boots', vi: 'ủng, giày cao cổ' }
+        },
+        {
+          kana: 'うんどうぐつ',
+          partOfSpeech: 'noun',
+          kanji: '運動靴',
+          romaji: 'undōgutsu',
+          meaning: { en: 'sneakers', vi: 'giày thể thao' },
+          ruby: [
+            { base: '運', reading: 'うん' },
+            { base: '動', reading: 'どう' },
+            { base: '靴', reading: 'ぐつ' }
+          ]
+        },
+        {
+          kana: 'ぞうり',
+          partOfSpeech: 'noun',
+          romaji: 'zōri',
+          meaning: { en: 'zori (sandals worn with a kimono)', vi: 'dép zori (đi với kimono)' }
+        },
+        {
+          kana: 'たび',
+          partOfSpeech: 'noun',
+          romaji: 'tabi',
+          meaning: { en: 'tabi (socks worn with a kimono)', vi: 'tất tabi (đi với kimono)' }
+        }
+      ]
+    },
+    {
+      kind: 'vocab',
+      title: { en: 'Names in this lesson', vi: 'Tên riêng trong bài' },
+      includeInQuiz: false,
+      items: [
+        {
+          kana: 'ばんりのちょうじょう',
+          partOfSpeech: 'noun',
+          kanji: '万里の長城',
+          romaji: 'Banri no Chōjō',
+          meaning: { en: 'the Great Wall of China', vi: 'Vạn Lý Trường Thành' },
+          ruby: [
+            { base: '万', reading: 'ばん' },
+            { base: '里', reading: 'り' },
+            { base: '長', reading: 'ちょう' },
+            { base: '城', reading: 'じょう' }
+          ]
+        },
+        {
+          kana: 'みんなの アンケート',
+          partOfSpeech: 'noun',
+          romaji: 'Minna no ankēto',
+          meaning: {
+            en: '"Everyone\'s Survey" (a made-up survey)',
+            vi: '"Khảo sát của mọi người" (tên một bảng khảo sát giả định)'
+          }
         }
       ]
     }
