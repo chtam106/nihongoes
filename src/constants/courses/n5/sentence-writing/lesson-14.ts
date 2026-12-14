@@ -328,7 +328,10 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
       ]
     },
     {
-      prompt: { en: 'Here is the payment.', vi: 'Gửi anh tiền này.' },
+      prompt: {
+        en: "I'll pay with this, please. (handing over money)",
+        vi: 'Tôi trả bằng tiền này nhé. (khi đưa tiền thanh toán)'
+      },
       jp: 'これで お願いします。',
       ruby: [{ base: '願', reading: 'ねが' }]
     },
