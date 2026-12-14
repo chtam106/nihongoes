@@ -469,7 +469,7 @@ export const n4Lesson26: Lesson = {
             'Hai, daitai owarimashita. Anō, gomi o dashitai n desu ga, doko ni daseba ii desu ka.',
           meaning: {
             en: 'Yes, mostly done. Um, I want to put out the trash - where should I put it?',
-            vi: 'Vâng, phần lớn xong rồi. À, tôi muốn đổ rác - để ở đâu ạ?'
+            vi: 'Vâng, phần lớn xong rồi. À, tôi muốn đổ rác. Tôi phải để rác ở đâu ạ?'
           },
           ruby: [
             { base: '終', reading: 'お' },
@@ -601,15 +601,49 @@ export const n4Lesson26: Lesson = {
             vi: 'Tôi bị cảm. (giải thích lý do, trả lời câu "Bạn sao vậy?")'
           },
           ruby: [{ base: '引', reading: 'ひ' }]
+        },
+        {
+          jp: 'すてきな 時計ですね。どこで 買ったんですか。',
+          romaji: 'Suteki na tokei desu ne. Doko de katta n desu ka.',
+          meaning: {
+            en: 'Nice watch. Where did you buy it? (you saw it and want to know more)',
+            vi: 'Đồng hồ đẹp quá. Bạn mua ở đâu thế? (thấy món đồ, muốn biết thêm)'
+          },
+          ruby: [
+            { base: '時', reading: 'と' },
+            { base: '計', reading: 'けい' },
+            { base: '買', reading: 'か' }
+          ]
+        },
+        {
+          jp: '日曜日は 暇なんです。',
+          romaji: 'Nichiyōbi wa hima na n desu.',
+          meaning: {
+            en: "I'm free on Sunday, you see. (explaining)",
+            vi: 'Chủ nhật tôi rảnh mà. (giải thích)'
+          },
+          ruby: [
+            { base: '日', reading: 'にち' },
+            { base: '曜', reading: 'よう' },
+            { base: '日', reading: 'び' },
+            { base: '暇', reading: 'ひま' }
+          ]
         }
       ],
       highlights: ['ん', 'です'],
       title: { en: 'Explanatory form (〜んです)', vi: 'Thể giải thích (〜んです)' },
       explanation: {
-        en: 'Plain form + んです explains a reason or background. In speech use んです; in writing use のです. Do not use it for simple facts without context (× 私は ミラーなんです).',
-        vi: 'Thể thường + んです giải thích lý do hoặc bối cảnh. Khi nói dùng んです, khi viết dùng のです. Không dùng cho sự thật đơn thuần (× 私は ミラーなんです).'
+        en: 'Plain form + んです explains a reason or background. In speech use んです; in writing use のです. Do not use it for simple facts without context (× 私は ミラーなんです).\n- Verbs: plain form (行くんです, 行ったんです).\n- い-adjectives: unchanged (痛いんです).\n- な-adjectives: keep な (暇なんです).\n- Nouns: add な (休みなんです).',
+        vi: 'Thể thường + んです giải thích lý do hoặc bối cảnh. Khi nói dùng んです, khi viết dùng のです. Không dùng cho sự thật đơn thuần (× 私は ミラーなんです).\n- Động từ: thể thường (行くんです, 行ったんです).\n- Tính từ い: giữ nguyên (痛いんです).\n- Tính từ な: giữ な (暇なんです).\n- Danh từ: thêm な (休みなんです).'
       },
-      explanationRuby: [{ base: '私', reading: 'わたし' }],
+      explanationRuby: [
+        { base: '私', reading: 'わたし' },
+        { base: '行', reading: 'い' },
+        { base: '行', reading: 'い' },
+        { base: '痛', reading: 'いた' },
+        { base: '暇', reading: 'ひま' },
+        { base: '休', reading: 'やす' }
+      ],
       examples: [
         {
           jp: '明日から 旅行に 行くんです。',
@@ -644,9 +678,28 @@ export const n4Lesson26: Lesson = {
             vi: 'Vì tôi không thích karaoke.'
           },
           ruby: [{ base: '好', reading: 'す' }]
+        },
+        {
+          jp: '今日は 休みなんです。',
+          romaji: 'Kyō wa yasumi na n desu.',
+          meaning: { en: 'I have the day off today, you see.', vi: 'Hôm nay tôi được nghỉ mà.' },
+          ruby: [
+            { base: '今日', reading: 'きょう' },
+            { base: '休', reading: 'やす' }
+          ]
         }
       ],
       answers: {
+        explanation: {
+          en: 'Ask with 〜んですか when you want the listener to explain something you have just seen or heard: to check it (雨が 降って いるんですか), to ask for more (どこで 買ったんですか), to ask why (どうして 遅れたんですか), or to ask what is wrong (どう したんですか). Using it when there is no need can sound pushy. Answer with 〜んです to give the reason.',
+          vi: 'Hỏi bằng 〜んですか khi muốn người nghe giải thích điều mình vừa thấy hay nghe: hỏi cho chắc (雨が 降って いるんですか), hỏi thêm (どこで 買ったんですか), hỏi lý do (どうして 遅れたんですか), hay hỏi chuyện gì xảy ra (どう したんですか). Dùng khi không cần thiết dễ làm người nghe khó chịu. Trả lời bằng 〜んです để nêu lý do.'
+        },
+        explanationRuby: [
+          { base: '雨', reading: 'あめ' },
+          { base: '降', reading: 'ふ' },
+          { base: '買', reading: 'か' },
+          { base: '遅', reading: 'おく' }
+        ],
         examples: [
           {
             jp: 'どうして 遅れたんですか。',
@@ -661,6 +714,34 @@ export const n4Lesson26: Lesson = {
             meaning: { en: 'Because the bus did not come.', vi: 'Vì xe buýt không đến.' },
             ruby: [{ base: '来', reading: 'こ' }],
             dialogueGroup: 'qa-26-1-1'
+          },
+          {
+            jp: 'すてきな 靴ですね。どこで 買ったんですか。',
+            romaji: 'Suteki na kutsu desu ne. Doko de katta n desu ka.',
+            meaning: {
+              en: 'Nice shoes. Where did you buy them?',
+              vi: 'Đôi giày đẹp quá. Anh/chị mua ở đâu thế?'
+            },
+            ruby: [
+              { base: '靴', reading: 'くつ' },
+              { base: '買', reading: 'か' }
+            ],
+            dialogueGroup: 'qa-26-1-2'
+          },
+          {
+            jp: '……駅の 前の 店で 買いました。',
+            romaji: '...Eki no mae no mise de kaimashita.',
+            meaning: {
+              en: '...At the shop in front of the station.',
+              vi: '...Tôi mua ở cửa hàng trước nhà ga.'
+            },
+            ruby: [
+              { base: '駅', reading: 'えき' },
+              { base: '前', reading: 'まえ' },
+              { base: '店', reading: 'みせ' },
+              { base: '買', reading: 'か' }
+            ],
+            dialogueGroup: 'qa-26-1-2'
           }
         ]
       }
@@ -688,7 +769,17 @@ export const n4Lesson26: Lesson = {
         en: '〜んですが introduces what you want to say before a request, invitation, or permission question. When the rest is obvious, it may be left unfinished.',
         vi: '〜んですが mở đầu trước lời nhờ, mời, hoặc xin phép. Khi phía sau đã rõ, có thể bỏ lửng.'
       },
-      examples: [],
+      examples: [
+        {
+          jp: 'お湯が 出ないんですが……。',
+          romaji: 'Oyu ga denai n desu ga...',
+          meaning: { en: 'The hot water is not coming out...', vi: 'Nước nóng không chảy ra...' },
+          ruby: [
+            { base: '湯', reading: 'ゆ' },
+            { base: '出', reading: 'で' }
+          ]
+        }
+      ],
       answers: {
         examples: [
           {
@@ -696,7 +787,7 @@ export const n4Lesson26: Lesson = {
             romaji: 'Atama ga itai n desu ga, kaette mo ii desu ka.',
             meaning: {
               en: 'I have a headache - may I go home?',
-              vi: 'Tôi đau đầu - về được không?'
+              vi: 'Tôi đau đầu quá, tôi về trước có được không?'
             },
             ruby: [
               { base: '頭', reading: 'あた' },
@@ -720,7 +811,7 @@ export const n4Lesson26: Lesson = {
             romaji: 'Raishū tomodachi to sukī ni iku n desu ga, Mirā-san mo issho ni ikimasen ka.',
             meaning: {
               en: 'I am going skiing with friends next week - would you like to join, Mr. Miller?',
-              vi: 'Tuần sau tôi đi trượt tuyết với bạn - anh Miller đi cùng không?'
+              vi: 'Tuần sau tôi đi trượt tuyết với bạn, anh Miller đi cùng không?'
             },
             ruby: [
               { base: '来', reading: 'らい' },
@@ -870,7 +961,7 @@ export const n4Lesson26: Lesson = {
             romaji: 'Kokkai Gijidō o kengaku shitai n desu ga, dō shitara ii desu ka.',
             meaning: {
               en: 'I want to tour the Diet Building - what should I do?',
-              vi: 'Tôi muốn tham quan tòa quốc hội - phải làm sao?'
+              vi: 'Tôi muốn tham quan tòa nhà quốc hội, tôi phải làm thế nào?'
             },
             ruby: [
               { base: '国', reading: 'こっ' },
