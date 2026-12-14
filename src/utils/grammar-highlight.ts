@@ -130,7 +130,17 @@ function isJapanesePatternSurface(token: string) {
   return hasJapanese(token) || JAPANESE_SLOT_NAMES.has(token);
 }
 
+/** A word in letters (English or Vietnamese, e.g. "form", "い-adj"), not a slot like N or V. */
+function isLetterWord(token: string) {
+  return /[A-Za-zÀ-ỹĐđ]{2,}/.test(token);
+}
+
 function needsSpaceBetweenPatternTokens(prev: string, token: string) {
+  // Words keep their spaces ("V (dictionary form)", "Lược trợ từ").
+  if (isLetterWord(prev) || isLetterWord(token)) {
+    return true;
+  }
+
   // Give the letter placeholders (N, V, A, B) breathing room so a template reads
   // as "N は N です" rather than "NはNです"; real Japanese morphemes stay attached.
   if (isSingleLetterSlot(prev) || isSingleLetterSlot(token)) {
@@ -403,4 +413,91 @@ function splitByEntries(text: string, entries: TermEntry[]): HighlightSegment[] 
   }
 
   return segments;
+}
+
+/**
+ * English terms in a grammar pattern and their Vietnamese wording, longest first so
+ * "Plain form" wins over "plain". Patterns are one string for both locales; the
+ * Vietnamese page swaps these at display time (the slot letters V, N, Adj stay).
+ */
+const VI_PATTERN_TERMS: [string, string][] = [
+  ['Special honorific verbs', 'Động từ kính ngữ đặc biệt'],
+  ['Special humble verbs', 'Động từ khiêm nhường đặc biệt'],
+  ['Subordinate clause', 'Mệnh đề phụ'],
+  ['Relative clause', 'Mệnh đề bổ nghĩa'],
+  ['Particle omission', 'Lược trợ từ'],
+  ['お/ご prefixes', 'Tiền tố お / ご'],
+  ['V (dictionary form)', 'V (thể nguyên dạng)'],
+  ['V-stem as noun', 'Gốc V-ます làm danh từ'],
+  ['Plain forms', 'Thể thường'],
+  ['Plain form', 'Thể thường'],
+  ['plain form', 'thể thường'],
+  ['Kenjougo II', 'Khiêm nhường ngữ II'],
+  ['(kenjougo I)', '(khiêm nhường ngữ I)'],
+  ['(sonkeigo)', '(tôn kính ngữ)'],
+  ['(resulting state)', '(trạng thái kết quả)'],
+  ['(new subject)', '(chủ ngữ mới)'],
+  ['(commemorative)', '(để làm quà)'],
+  ['(confirmation)', '(xác nhận)'],
+  ['(occupation)', '(nghề nghiệp)'],
+  ['(movement)', '(di chuyển)'],
+  ['(position)', '(vị trí)'],
+  ['(request)', '(lời nhờ)'],
+  ['(causee)', '(người được sai khiến)'],
+  ['(habit)', '(thói quen)'],
+  ['(event)', '(sự việc)'],
+  ['(state)', '(trạng thái)'],
+  ['(place)', '(nơi chốn)'],
+  ['(time)', '(thời gian)'],
+  ['V-ます-stem', 'V-gốc_ます'],
+  ['V-dictionary', 'V-nguyên dạng'],
+  ['V-volitional', 'V-ý định'],
+  ['V-potential', 'V-khả năng'],
+  ['V-negative', 'V-phủ định'],
+  ['V-passive', 'V-bị động'],
+  ['V-plain', 'V-thể thường'],
+  ['V-dict', 'V-nguyên dạng'],
+  ['V-stem', 'V-gốc_ます'],
+  ['V-te', 'V-て'],
+  ['Imperative', 'Mệnh lệnh'],
+  ['Prohibitive', 'Cấm chỉ'],
+  ['Quantifier', 'Lượng từ'],
+  ['Quantity', 'Số lượng'],
+  ['Question', 'Câu hỏi'],
+  ['Sentence', 'Câu'],
+  ['Counter', 'Đơn vị đếm'],
+  ['Period', 'Khoảng thời gian'],
+  ['Number', 'Số'],
+  ['Place', 'Nơi chốn'],
+  ['Topic', 'Chủ đề'],
+  ['affirmative', 'khẳng định'],
+  ['negative', 'phủ định'],
+  ['particle', 'trợ từ'],
+  ['plain', 'thể thường'],
+  ['time', 'thời gian'],
+  ['i-adj', 'い-adj'],
+  ['na-adj', 'な-adj'],
+  ['adj', 'Adj']
+];
+
+/** The few patterns written in Vietnamese, for the English page. */
+const EN_PATTERN_TERMS: [string, string][] = [['Trợ từ', 'Particle']];
+
+function termReplacer(terms: [string, string][]) {
+  const re = new RegExp(
+    terms.map(([from]) => `(?<![A-Za-zÀ-ỹĐđ-])${escapeRegExp(from)}(?![A-Za-zÀ-ỹĐđ])`).join('|'),
+    'g'
+  );
+  const map = new Map(terms);
+  return (text: string) => text.replace(re, (term) => map.get(term) ?? term);
+}
+
+const toViPattern = termReplacer(VI_PATTERN_TERMS);
+const toEnPattern = termReplacer(EN_PATTERN_TERMS);
+
+/** The pattern as the page shows it: Japanese spacing, plus Vietnamese terms on `vi`. */
+export function localizeGrammarPattern(pattern: string, locale: string): string {
+  const text = locale === 'vi' ? toViPattern(pattern) : toEnPattern(pattern);
+  // "_" keeps a multi-word term in one token while formatting ("V-gốc_ます").
+  return formatGrammarPatternDisplay(text).replace(/_/g, ' ');
 }

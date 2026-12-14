@@ -785,16 +785,9 @@ export const n5Lesson15: Lesson = {
       highlights: ['て', 'います'],
       title: { en: 'Occupation (〜ています)', vi: 'Nghề nghiệp (〜ています)' },
       explanation: {
-        en: 'V-ています also describes what someone does for work. For example: 作っています (makes), 働いています (works). Often used with a workplace. For example: 工場で 作っています.',
-        vi: 'V-ています cũng nói nghề nghiệp. Ví dụ: 作っています (làm/chế tạo), 働いています (làm việc). Thường kèm nơi làm việc. Ví dụ: 工場で 作っています.'
+        en: 'V-ています also describes what someone does for work. Often used with a workplace.',
+        vi: 'V-ています cũng nói nghề nghiệp. Thường kèm nơi làm việc.'
       },
-      explanationRuby: [
-        { base: '作', reading: 'つく' },
-        { base: '働', reading: 'はたら' },
-        { base: '工', reading: 'こう' },
-        { base: '場', reading: 'じょう' },
-        { base: '作', reading: 'つく' }
-      ],
       examples: [
         {
           jp: '父は 工場で 服を 作っています。',
@@ -860,16 +853,9 @@ export const n5Lesson15: Lesson = {
       highlights: ['に'],
       title: { en: 'Enter or sit (N に V)', vi: 'Vào hoặc ngồi (N に V)' },
       explanation: {
-        en: 'Use に with verbs of entering or sitting to mark the destination. For example: 喫茶店に 入ります (enter a cafe), いすに 座ります (sit on a chair).',
-        vi: 'Dùng に với động từ vào hoặc ngồi để chỉ đích đến. Ví dụ: 喫茶店に 入ります (vào quán giải khát), いすに 座ります (ngồi trên ghế).'
+        en: 'Use に with verbs of entering or sitting to mark the destination.',
+        vi: 'Dùng に với động từ vào hoặc ngồi để chỉ đích đến.'
       },
-      explanationRuby: [
-        { base: '喫', reading: 'きっ' },
-        { base: '茶', reading: 'さ' },
-        { base: '店', reading: 'てん' },
-        { base: '入', reading: 'はい' },
-        { base: '座', reading: 'すわ' }
-      ],
       examples: [
         {
           jp: '喫茶店に 入ります。',
@@ -918,17 +904,9 @@ export const n5Lesson15: Lesson = {
       highlights: ['に', 'を'],
       title: { en: 'Place on/in (N1 に N2 を V)', vi: 'Đặt vào/lên (N1 に N2 を V)' },
       explanation: {
-        en: 'N1 に N2 を V marks where something is placed or written. For example: ここに 車を 止めて (park the car here), この 紙に 住所を 書いて (write the address on this paper).',
-        vi: 'N1 に N2 を V chỉ nơi đặt hoặc viết. Ví dụ: ここに 車を 止めて (đỗ xe ở đây), この 紙に 住所を 書いて (viết địa chỉ lên giấy này).'
+        en: 'N1 に N2 を V marks where something is placed or written.',
+        vi: 'N1 に N2 を V chỉ nơi đặt hoặc viết.'
       },
-      explanationRuby: [
-        { base: '車', reading: 'くるま' },
-        { base: '止', reading: 'と' },
-        { base: '紙', reading: 'かみ' },
-        { base: '住', reading: 'じゅう' },
-        { base: '所', reading: 'しょ' },
-        { base: '書', reading: 'か' }
-      ],
       examples: [
         {
           jp: 'ここに 車を 止めて ください。',

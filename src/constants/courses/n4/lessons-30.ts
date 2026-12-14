@@ -616,13 +616,10 @@ export const n4Lesson30: Lesson = {
       highlights: ['に', 'が', 'て', 'あり'],
       title: { en: 'Intentional placement (V-てあります)', vi: 'Đặt có chủ ý (V-てあります)' },
       explanation: {
-        en: 'V-て あります with a transitive verb shows a state that someone left on purpose. For example: 机の 上に メモが 置いて あります. Compare 窓が 閉まって います (just a state, intransitive verb) with 窓が 閉めて あります (someone closed it).',
-        vi: 'V-て あります dùng với ngoại động từ, cho biết ai đó đã cố ý làm và để nguyên trạng thái đó. Ví dụ: 机の 上に メモが 置いて あります. So sánh 窓が 閉まって います (chỉ trạng thái, nội động từ) với 窓が 閉めて あります (có người đã đóng).'
+        en: 'V-て あります with a transitive verb shows a state that someone left on purpose. Compare 窓が 閉まって います (just a state, intransitive verb) with 窓が 閉めて あります (someone closed it).',
+        vi: 'V-て あります dùng với ngoại động từ, cho biết ai đó đã cố ý làm và để nguyên trạng thái đó. So sánh 窓が 閉まって います (chỉ trạng thái, nội động từ) với 窓が 閉めて あります (có người đã đóng).'
       },
       explanationRuby: [
-        { base: '机', reading: 'つくえ' },
-        { base: '上', reading: 'うえ' },
-        { base: '置', reading: 'お' },
         { base: '窓', reading: 'まど' },
         { base: '閉', reading: 'し' },
         { base: '窓', reading: 'まど' },
@@ -687,17 +684,9 @@ export const n4Lesson30: Lesson = {
       highlights: ['て', 'お'],
       title: { en: 'Prepare in advance (V-ておきます)', vi: 'Chuẩn bị trước (V-ておきます)' },
       explanation: {
-        en: 'V-ておきます means doing something in advance or keeping a state ready. For example: 切符を 買って おきます, はさみを 元の 所に 戻して おいて ください, いすは この ままに して おいて ください. Colloquially contracts to 〜とく/〜どく.',
-        vi: 'V-ておきます: làm trước hoặc giữ trạng thái sẵn sàng. Ví dụ: 切符を 買って おきます, はさみを 元の 所に 戻して おいて ください, いすは この ままに して おいて ください. Khẩu ngữ rút thành 〜とく/〜どく.'
+        en: 'V-ておきます means doing something in advance or keeping a state ready. Colloquially contracts to 〜とく/〜どく.',
+        vi: 'V-ておきます: làm trước hoặc giữ trạng thái sẵn sàng. Khẩu ngữ rút thành 〜とく/〜どく.'
       },
-      explanationRuby: [
-        { base: '切', reading: 'きっ' },
-        { base: '符', reading: 'ぷ' },
-        { base: '買', reading: 'か' },
-        { base: '元', reading: 'もと' },
-        { base: '所', reading: 'ところ' },
-        { base: '戻', reading: 'もど' }
-      ],
       examples: [
         {
           jp: '旅行の 前に、切符を 買って おきます。',
@@ -748,14 +737,9 @@ export const n4Lesson30: Lesson = {
       highlights: ['まだ'],
       title: { en: 'Still continuing (まだ)', vi: 'Vẫn còn (まだ)' },
       explanation: {
-        en: 'まだ before an affirmative verb or 〜ています means the action or state is still continuing. For example: まだ 雨が 降っています, まだ 使っていますから、その ままに して おいて ください.',
-        vi: 'まだ trước khẳng định hoặc 〜ています nghĩa hành động/trạng thái vẫn tiếp diễn. Ví dụ: まだ 雨が 降っています, まだ 使っていますから、その ままに して おいて ください.'
+        en: 'まだ before an affirmative verb or 〜ています means the action or state is still continuing.',
+        vi: 'まだ trước khẳng định hoặc 〜ています nghĩa hành động/trạng thái vẫn tiếp diễn.'
       },
-      explanationRuby: [
-        { base: '雨', reading: 'あめ' },
-        { base: '降', reading: 'ふ' },
-        { base: '使', reading: 'つか' }
-      ],
       examples: [
         {
           jp: 'まだ 雨が 降っています。',
@@ -800,13 +784,9 @@ export const n4Lesson30: Lesson = {
       highlights: ['と', 'か'],
       title: { en: 'Listing examples (とか)', vi: 'Liệt kê ví dụ (とか)' },
       explanation: {
-        en: 'とか lists examples like や but is more colloquial and can follow the last item. For example: テニスとか 水泳とか.',
-        vi: 'とか liệt kê ví dụ như や nhưng khẩu ngữ hơn và có thể đứng sau mục cuối. Ví dụ: テニスとか 水泳とか.'
+        en: 'とか lists examples like や but is more colloquial and can follow the last item.',
+        vi: 'とか liệt kê ví dụ như や nhưng khẩu ngữ hơn và có thể đứng sau mục cuối.'
       },
-      explanationRuby: [
-        { base: '水', reading: 'すい' },
-        { base: '泳', reading: 'えい' }
-      ],
       examples: [
         {
           jp: 'どんな スポーツを して いますか。',

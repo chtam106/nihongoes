@@ -561,13 +561,10 @@ export const n4Lesson37: Lesson = {
       highlights: ['に', 'が'],
       title: { en: 'Passive with a person agent (に)', vi: 'Bị động với tác nhân người (に)' },
       explanation: {
-        en: 'When someone does something to you, the doer takes に and you are the subject. For example: 先生に 褒められました. Making the passive: Group I: change the sound before ます to the あ row and add れます (い becomes わ): 書きます→書かれます, 言います→言われます. Group II: drop ます and add られます: 褒めます→褒められます. Group III: します→されます, 来ます→来られます (read こられます). The passive verb then conjugates like Group II.',
-        vi: 'Khi ai làm gì với bạn, người làm đi với に, còn bạn là chủ ngữ. Ví dụ: 先生に 褒められました. Cách chia thể bị động: Nhóm I: đổi âm trước ます sang hàng あ rồi thêm れます (い đổi thành わ): 書きます→書かれます, 言います→言われます. Nhóm II: bỏ ます, thêm られます: 褒めます→褒められます. Nhóm III: します→されます, 来ます→来られます (đọc là こられます). Sau đó động từ bị động chia tiếp như nhóm II.'
+        en: 'When someone does something to you, the doer takes に and you are the subject. Making the passive: Group I: change the sound before ます to the あ row and add れます (い becomes わ): 書きます→書かれます, 言います→言われます. Group II: drop ます and add られます: 褒めます→褒められます. Group III: します→されます, 来ます→来られます (read こられます). The passive verb then conjugates like Group II.',
+        vi: 'Khi ai làm gì với bạn, người làm đi với に, còn bạn là chủ ngữ. Cách chia thể bị động: Nhóm I: đổi âm trước ます sang hàng あ rồi thêm れます (い đổi thành わ): 書きます→書かれます, 言います→言われます. Nhóm II: bỏ ます, thêm られます: 褒めます→褒められます. Nhóm III: します→されます, 来ます→来られます (đọc là こられます). Sau đó động từ bị động chia tiếp như nhóm II.'
       },
       explanationRuby: [
-        { base: '先', reading: 'せん' },
-        { base: '生', reading: 'せい' },
-        { base: '褒', reading: 'ほ' },
         { base: '書', reading: 'か' },
         { base: '書', reading: 'か' },
         { base: '言', reading: 'い' },
@@ -626,15 +623,9 @@ export const n4Lesson37: Lesson = {
         vi: 'Bị động: việc bị làm với đồ của mình'
       },
       explanation: {
-        en: 'Someone does something to something you own. For example: 弟に パソコンを 壊されました. Often implies annoyance; for a favor use てくれる instead.',
-        vi: 'Ai làm gì với đồ bạn sở hữu. Ví dụ: 弟に パソコンを 壊されました. Thường mang cảm giác phiền; việc được giúp dùng てくれる.'
+        en: 'Someone does something to something you own. Often implies annoyance; for a favor use てくれる instead.',
+        vi: 'Ai làm gì với đồ bạn sở hữu. Thường mang cảm giác phiền; việc được giúp dùng てくれる.'
       },
-      explanationRuby: [
-        { base: '弟', reading: 'おとうと' },
-        { base: '壊', reading: 'こわ' },
-        { base: '弟', reading: 'おとうと' },
-        { base: '壊', reading: 'こわ' }
-      ],
       examples: [
         {
           jp: '弟に パソコンを 壊されました。',
@@ -680,33 +671,9 @@ export const n4Lesson37: Lesson = {
       highlights: ['が'],
       title: { en: 'Passive for events (no agent)', vi: 'Bị động sự kiện (không nêu tác nhân)' },
       explanation: {
-        en: 'Focus on the event, not who did it. For example: 法隆寺は 607年に 建てられました, 大阪で 展覧会が 開かれます. Natural phenomena and public events fit well.',
-        vi: 'Nhấn sự việc, không nêu ai làm. Ví dụ: 法隆寺は 607年に 建てられました, 大阪で 展覧会が 開かれます. Hiện tượng tự nhiên và sự kiện công cộng rất phù hợp.'
+        en: 'Focus on the event, not who did it. Natural phenomena and public events fit well.',
+        vi: 'Nhấn sự việc, không nêu ai làm. Hiện tượng tự nhiên và sự kiện công cộng rất phù hợp.'
       },
-      explanationRuby: [
-        { base: '法', reading: 'ほう' },
-        { base: '隆', reading: 'りゅう' },
-        { base: '寺', reading: 'じ' },
-        { base: '年', reading: 'ねん' },
-        { base: '建', reading: 'た' },
-        { base: '大', reading: 'だい' },
-        { base: '阪', reading: 'さか' },
-        { base: '展', reading: 'てん' },
-        { base: '覧', reading: 'らん' },
-        { base: '会', reading: 'かい' },
-        { base: '開', reading: 'ひら' },
-        { base: '法', reading: 'ほう' },
-        { base: '隆', reading: 'りゅう' },
-        { base: '寺', reading: 'じ' },
-        { base: '年', reading: 'ねん' },
-        { base: '建', reading: 'た' },
-        { base: '大', reading: 'だい' },
-        { base: '阪', reading: 'さか' },
-        { base: '展', reading: 'てん' },
-        { base: '覧', reading: 'らん' },
-        { base: '会', reading: 'かい' },
-        { base: '開', reading: 'ひら' }
-      ],
       examples: [
         {
           jp: '新しい 星が 見つかりました。',
@@ -768,16 +735,9 @@ export const n4Lesson37: Lesson = {
       highlights: ['から', 'で', '作'],
       title: { en: 'Materials: から and で', vi: 'Nguyên liệu: から và で' },
       explanation: {
-        en: 'から marks a raw material that changes form in the making. For example: ビールは 麦から 作ります. で marks a material you can still see in the product. For example: この 机は 木で 作りました.',
-        vi: 'から chỉ nguyên liệu bị biến đổi khi làm ra sản phẩm. Ví dụ: ビールは 麦から 作ります. で chỉ vật liệu vẫn nhìn thấy được trong sản phẩm. Ví dụ: この 机は 木で 作りました.'
+        en: 'から marks a raw material that changes form in the making. で marks a material you can still see in the product.',
+        vi: 'から chỉ nguyên liệu bị biến đổi khi làm ra sản phẩm. で chỉ vật liệu vẫn nhìn thấy được trong sản phẩm.'
       },
-      explanationRuby: [
-        { base: '麦', reading: 'むぎ' },
-        { base: '作', reading: 'つく' },
-        { base: '机', reading: 'つくえ' },
-        { base: '木', reading: 'き' },
-        { base: '作', reading: 'つく' }
-      ],
       examples: [
         {
           jp: 'ビールは 麦から 作ります。',
@@ -828,27 +788,9 @@ export const n4Lesson37: Lesson = {
       highlights: ['中', '外', '上', '下', '前', '後', '右', '左'],
       title: { en: 'Location particles', vi: 'Trợ từ vị trí' },
       explanation: {
-        en: 'の links a place noun to a position. For example: 箱の 中, 駅の 前, 机の 上. に marks the destination for entering. For example: 中に 入れますか.',
-        vi: 'の nối danh từ địa điểm với vị trí. Ví dụ: 箱の 中, 駅の 前, 机の 上. に chỉ hướng vào. Ví dụ: 中に 入れますか.'
+        en: 'の links a place noun to a position. に marks the destination for entering.',
+        vi: 'の nối danh từ địa điểm với vị trí. に chỉ hướng vào.'
       },
-      explanationRuby: [
-        { base: '箱', reading: 'はこ' },
-        { base: '中', reading: 'じゅう' },
-        { base: '駅', reading: 'えき' },
-        { base: '前', reading: 'まえ' },
-        { base: '机', reading: 'つくえ' },
-        { base: '上', reading: 'うえ' },
-        { base: '中', reading: 'じゅう' },
-        { base: '入', reading: 'はい' },
-        { base: '箱', reading: 'はこ' },
-        { base: '中', reading: 'じゅう' },
-        { base: '駅', reading: 'えき' },
-        { base: '前', reading: 'まえ' },
-        { base: '机', reading: 'つくえ' },
-        { base: '上', reading: 'うえ' },
-        { base: '中', reading: 'じゅう' },
-        { base: '入', reading: 'はい' }
-      ],
       examples: [
         {
           jp: '箱の 中に 何が 入っていますか。',

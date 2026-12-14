@@ -550,15 +550,9 @@ export const n5Lesson23: Lesson = {
       highlights: ['と'],
       title: { en: 'Natural result (〜と)', vi: 'Kết quả tất yếu (〜と)' },
       explanation: {
-        en: 'Dictionary form + と expresses a natural, automatic result. For example: 右へ 回す と 音が 出ます. It is not a personal choice but what always happens.',
-        vi: 'Thể từ điển + と diễn tả kết quả tất yếu. Ví dụ: 右へ 回す と 音が 出ます. Không phải ý muốn cá nhân mà là điều luôn xảy ra.'
+        en: 'Dictionary form + と expresses a natural, automatic result. It is not a personal choice but what always happens.',
+        vi: 'Thể từ điển + と diễn tả kết quả tất yếu. Không phải ý muốn cá nhân mà là điều luôn xảy ra.'
       },
-      explanationRuby: [
-        { base: '右', reading: 'みぎ' },
-        { base: '回', reading: 'まわ' },
-        { base: '音', reading: 'おと' },
-        { base: '出', reading: 'で' }
-      ],
       examples: [
         {
           jp: 'この つまみを 回す と 機械が 動きます。',
@@ -622,17 +616,9 @@ export const n5Lesson23: Lesson = {
       highlights: ['が'],
       title: { en: 'Subject with が (N が 〜)', vi: 'Chủ ngữ với が (N が 〜)' },
       explanation: {
-        en: 'が marks the subject when describing a state or event, especially in the result clause after と. For example: つまみを 回すと、音が 大きく なります, ボタンを 押すと、電気が つきます.',
-        vi: 'が đánh dấu chủ ngữ khi miêu tả trạng thái hay sự việc, nhất là ở vế kết quả sau と. Ví dụ: つまみを 回すと、音が 大きく なります, ボタンを 押すと、電気が つきます.'
+        en: 'が marks the subject when describing a state or event, especially in the result clause after と.',
+        vi: 'が đánh dấu chủ ngữ khi miêu tả trạng thái hay sự việc, nhất là ở vế kết quả sau と.'
       },
-      explanationRuby: [
-        { base: '回', reading: 'まわ' },
-        { base: '音', reading: 'おと' },
-        { base: '大', reading: 'おお' },
-        { base: '押', reading: 'お' },
-        { base: '電', reading: 'でん' },
-        { base: '気', reading: 'き' }
-      ],
       examples: [
         {
           jp: 'この 建物は 古いですが、中は きれいです。',
@@ -676,18 +662,12 @@ export const n5Lesson23: Lesson = {
       highlights: ['を'],
       title: { en: 'Movement through a place (N を V)', vi: 'Di chuyển qua nơi chốn (N を V)' },
       explanation: {
-        en: 'Movement verbs like 歩く, 渡る, 曲がる take を for the path passed. For example: 道を 歩く, 橋を 渡る, 角を 曲がる.',
-        vi: 'Động từ chuyển động như 歩く, 渡る, 曲がる dùng を cho lộ trình. Ví dụ: 道を 歩く, 橋を 渡る, 角を 曲がる.'
+        en: 'Movement verbs like 歩く, 渡る, 曲がる take を for the path passed.',
+        vi: 'Động từ chuyển động như 歩く, 渡る, 曲がる dùng を cho lộ trình.'
       },
       explanationRuby: [
         { base: '歩', reading: 'ある' },
         { base: '渡', reading: 'わた' },
-        { base: '曲', reading: 'ま' },
-        { base: '道', reading: 'みち' },
-        { base: '歩', reading: 'ある' },
-        { base: '橋', reading: 'はし' },
-        { base: '渡', reading: 'わた' },
-        { base: '角', reading: 'かど' },
         { base: '曲', reading: 'ま' }
       ],
       examples: [

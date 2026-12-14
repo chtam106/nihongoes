@@ -717,20 +717,11 @@ export const n4Lesson27: Lesson = {
         vi: 'Nhìn/nghe thấy tự nhiên (見えます/聞こえます)'
       },
       explanation: {
-        en: '見えます and 聞こえます describe what comes into sight or hearing without trying. For example: 新幹線から 富士山が 見えます, ラジオの 音が 聞こえます. For intentional looking/listening use 見られます/聞けます.',
-        vi: '見えます và 聞こえます diễn tả cảnh/tiếng tự nhiên vào tầm nhìn/nghe. Ví dụ: 新幹線から 富士山が 見えます, ラジオの 音が 聞こえます. Cố ý nhìn/nghe dùng 見られます/聞けます.'
+        en: '見えます and 聞こえます describe what comes into sight or hearing without trying. For intentional looking/listening use 見られます/聞けます.',
+        vi: '見えます và 聞こえます diễn tả cảnh/tiếng tự nhiên vào tầm nhìn/nghe. Cố ý nhìn/nghe dùng 見られます/聞けます.'
       },
       explanationRuby: [
         { base: '見', reading: 'み' },
-        { base: '聞', reading: 'き' },
-        { base: '新', reading: 'しん' },
-        { base: '幹', reading: 'かん' },
-        { base: '線', reading: 'せん' },
-        { base: '富', reading: 'ふ' },
-        { base: '士', reading: 'じ' },
-        { base: '山', reading: 'さん' },
-        { base: '見', reading: 'み' },
-        { base: '音', reading: 'おと' },
         { base: '聞', reading: 'き' },
         { base: '見', reading: 'み' },
         { base: '聞', reading: 'き' }
@@ -802,18 +793,9 @@ export const n4Lesson27: Lesson = {
       highlights: ['が', 'できます'],
       title: { en: 'Completion and creation (できます)', vi: 'Hoàn thành, phát sinh (できます)' },
       explanation: {
-        en: 'できます can mean something comes into existence or is completed. For example: 駅の 前に 大きい スーパーが できました, 時計の 修理は いつ できますか.',
-        vi: 'できます có thể nghĩa phát sinh hoặc hoàn thành. Ví dụ: 駅の 前に 大きい スーパーが できました, 時計の 修理は いつ できますか.'
+        en: 'できます can mean something comes into existence or is completed.',
+        vi: 'できます có thể nghĩa phát sinh hoặc hoàn thành.'
       },
-      explanationRuby: [
-        { base: '駅', reading: 'えき' },
-        { base: '前', reading: 'まえ' },
-        { base: '大', reading: 'おお' },
-        { base: '時', reading: 'と' },
-        { base: '計', reading: 'けい' },
-        { base: '修', reading: 'しゅう' },
-        { base: '理', reading: 'り' }
-      ],
       examples: [
         {
           jp: '駅の 前に 大きい スーパーが できました。',
@@ -865,13 +847,9 @@ export const n4Lesson27: Lesson = {
       highlights: ['しか'],
       title: { en: 'Only ~ (しか + negative)', vi: 'Chỉ ~ (しか + phủ định)' },
       explanation: {
-        en: 'しか after a noun or quantity requires a negative predicate and means "only that, nothing else". For example: ローマ字しか 書けません. With が/を objects the particle is dropped; with other particles しか follows them.',
-        vi: 'しか sau danh từ/số lượng đi với vị ngữ phủ định, nghĩa "chỉ có thế". Ví dụ: ローマ字しか 書けません. Với が/を thì bỏ trợ từ; trợ từ khác thì しか đứng sau.'
+        en: 'しか after a noun or quantity requires a negative predicate and means "only that, nothing else". With が/を objects the particle is dropped; with other particles しか follows them.',
+        vi: 'しか sau danh từ/số lượng đi với vị ngữ phủ định, nghĩa "chỉ có thế". Với が/を thì bỏ trợ từ; trợ từ khác thì しか đứng sau.'
       },
-      explanationRuby: [
-        { base: '字', reading: 'じ' },
-        { base: '書', reading: 'か' }
-      ],
       examples: [
         {
           jp: 'ローマ字しか 書けません。',
@@ -924,16 +902,9 @@ export const n4Lesson27: Lesson = {
       highlights: ['は'],
       title: { en: 'Contrastive は', vi: 'は đối lập' },
       explanation: {
-        en: 'は can mark contrast between two items. For example: ワインは 飲みますが、ビールは 飲みません, きのうは 山が 見えましたが、きょうは 見えません.',
-        vi: 'は đánh dấu đối lập. Ví dụ: ワインは 飲みますが、ビールは 飲みません, きのうは 山が 見えましたが、きょうは 見えません.'
+        en: 'は can mark contrast between two items.',
+        vi: 'は đánh dấu đối lập.'
       },
-      explanationRuby: [
-        { base: '飲', reading: 'の' },
-        { base: '飲', reading: 'の' },
-        { base: '山', reading: 'やま' },
-        { base: '見', reading: 'み' },
-        { base: '見', reading: 'み' }
-      ],
       examples: [
         {
           jp: 'ワインは 飲みますが、ビールは 飲みません。',

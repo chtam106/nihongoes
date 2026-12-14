@@ -508,13 +508,10 @@ export const n4Lesson39: Lesson = {
       highlights: ['から'],
       title: { en: 'Reason with から (plain form)', vi: 'Lý do với から (thể thường)' },
       explanation: {
-        en: 'Attach から to the reason clause; the result follows: 道が 込んで いる から、バスが 遅れます. Before から, い-adjectives stay as they are (高いから), and な-adjectives and nouns take だ (静かだから, 雨だから).',
-        vi: 'Gắn から vào mệnh đề lý do, kết quả đứng sau. Ví dụ: 道が 込んで いる から、バスが 遅れます. Trước から, tính từ い giữ nguyên (高いから), tính từ な và danh từ thêm だ (静かだから, 雨だから).'
+        en: 'Attach から to the reason clause; the result follows. Before から, い-adjectives stay as they are (高いから), and な-adjectives and nouns take だ (静かだから, 雨だから).',
+        vi: 'Gắn から vào mệnh đề lý do, kết quả đứng sau. Trước から, tính từ い giữ nguyên (高いから), tính từ な và danh từ thêm だ (静かだから, 雨だから).'
       },
       explanationRuby: [
-        { base: '道', reading: 'みち' },
-        { base: '込', reading: 'こ' },
-        { base: '遅', reading: 'おく' },
         { base: '高', reading: 'たか' },
         { base: '静', reading: 'しず' },
         { base: '雨', reading: 'あめ' }
@@ -580,16 +577,10 @@ export const n4Lesson39: Lesson = {
       highlights: ['ので'],
       title: { en: 'Reason with ので (softer)', vi: 'Lý do với ので (nhẹ nhàng hơn)' },
       explanation: {
-        en: 'ので gives a reason more softly than から, so it suits requests and polite explanations. For example: 用事が ある ので、先に 帰ります. な-adjectives and nouns take な before ので (雨なので).',
-        vi: 'ので nêu lý do nhẹ nhàng hơn から, hợp khi xin phép hay giải thích lịch sự. Ví dụ: 用事が ある ので、先に 帰ります. Tính từ な và danh từ thêm な trước ので (雨なので).'
+        en: 'ので gives a reason more softly than から, so it suits requests and polite explanations. な-adjectives and nouns take な before ので (雨なので).',
+        vi: 'ので nêu lý do nhẹ nhàng hơn から, hợp khi xin phép hay giải thích lịch sự. Tính từ な và danh từ thêm な trước ので (雨なので).'
       },
-      explanationRuby: [
-        { base: '用', reading: 'よう' },
-        { base: '事', reading: 'じ' },
-        { base: '先', reading: 'さき' },
-        { base: '帰', reading: 'かえ' },
-        { base: '雨', reading: 'あめ' }
-      ],
+      explanationRuby: [{ base: '雨', reading: 'あめ' }],
       examples: [
         {
           jp: '日本語が わからない ので、英語で 話して もらえますか。',
@@ -665,17 +656,9 @@ export const n4Lesson39: Lesson = {
       highlights: ['て', 'で'],
       title: { en: 'Emotion and state clauses', vi: 'Mệnh đề cảm xúc và trạng thái' },
       explanation: {
-        en: 'Emotion verbs and adjectives link with て/で to show resulting state. For example: うれしくて 泣きました, 複雑で よく わかりません. Not for volition in the second clause.',
-        vi: 'Động từ/tính từ cảm xúc nối bằng て/で để chỉ trạng thái kết quả. Ví dụ: うれしくて 泣きました, 複雑で よく わかりません. Mệnh đề sau không mang ý chí.'
+        en: 'Emotion verbs and adjectives link with て/で to show resulting state. Not for volition in the second clause.',
+        vi: 'Động từ/tính từ cảm xúc nối bằng て/で để chỉ trạng thái kết quả. Mệnh đề sau không mang ý chí.'
       },
-      explanationRuby: [
-        { base: '泣', reading: 'な' },
-        { base: '複', reading: 'ふく' },
-        { base: '雑', reading: 'ざつ' },
-        { base: '泣', reading: 'な' },
-        { base: '複', reading: 'ふく' },
-        { base: '雑', reading: 'ざつ' }
-      ],
       examples: [
         {
           jp: '紹介された 人は 写真では 魅力的 だった のに、会ったら がっかり しました。',
@@ -728,25 +711,12 @@ export const n4Lesson39: Lesson = {
       highlights: ['途中', 'で'],
       title: { en: 'On the way (途中で)', vi: 'Trên đường (途中で)' },
       explanation: {
-        en: '途中で marks something happening while going somewhere. For example: 来る 途中で 事故が ありました. Similar to 道で but emphasizes mid-route.',
-        vi: '途中で đánh dấu việc xảy ra khi đang đi. Ví dụ: 来る 途中で 事故が ありました. Gần nghĩa 道で nhưng nhấn giữa lộ trình.'
+        en: '途中で marks something happening while going somewhere. Similar to 道で but emphasizes mid-route.',
+        vi: '途中で đánh dấu việc xảy ra khi đang đi. Gần nghĩa 道で nhưng nhấn giữa lộ trình.'
       },
       explanationRuby: [
         { base: '途', reading: 'と' },
         { base: '中', reading: 'ちゅう' },
-        { base: '来', reading: 'く' },
-        { base: '途', reading: 'と' },
-        { base: '中', reading: 'ちゅう' },
-        { base: '事', reading: 'じ' },
-        { base: '故', reading: 'こ' },
-        { base: '道', reading: 'みち' },
-        { base: '途', reading: 'と' },
-        { base: '中', reading: 'ちゅう' },
-        { base: '来', reading: 'く' },
-        { base: '途', reading: 'と' },
-        { base: '中', reading: 'ちゅう' },
-        { base: '事', reading: 'じ' },
-        { base: '故', reading: 'こ' },
         { base: '道', reading: 'みち' }
       ],
       examples: [

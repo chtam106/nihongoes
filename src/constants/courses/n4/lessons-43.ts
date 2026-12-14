@@ -386,14 +386,11 @@ export const n4Lesson43: Lesson = {
       highlights: ['そう'],
       title: { en: 'Looks like (そうです)', vi: 'Có vẻ (~そうです)' },
       explanation: {
-        en: 'ます-stem + そうです says something looks about to happen (often with 今にも or もうすぐ). For example: 今にも 雨が 降りそうです. For い-adjectives drop い (おいしそう; いい becomes よさそう); for な-adjectives add そう to the stem (元気そう). It also describes how someone else seems to feel.',
-        vi: 'Gốc ます + そうです cho thấy việc gì đó sắp xảy ra (thường kèm 今にも, もうすぐ). Ví dụ: 今にも 雨が 降りそうです. Tính từ い bỏ い (おいしそう; riêng いい thành よさそう); tính từ な thêm そう vào thân (元気そう). Cũng dùng để tả cảm xúc trông thấy ở người khác.'
+        en: 'ます-stem + そうです says something looks about to happen (often with 今にも or もうすぐ). For い-adjectives drop い (おいしそう; いい becomes よさそう); for な-adjectives add そう to the stem (元気そう). It also describes how someone else seems to feel.',
+        vi: 'Gốc ます + そうです cho thấy việc gì đó sắp xảy ra (thường kèm 今にも, もうすぐ). Tính từ い bỏ い (おいしそう; riêng いい thành よさそう); tính từ な thêm そう vào thân (元気そう). Cũng dùng để tả cảm xúc trông thấy ở người khác.'
       },
       explanationRuby: [
         { base: '今', reading: 'いま' },
-        { base: '今', reading: 'いま' },
-        { base: '雨', reading: 'あめ' },
-        { base: '降', reading: 'ふ' },
         { base: '元', reading: 'げん' },
         { base: '気', reading: 'き' }
       ],
@@ -457,21 +454,10 @@ export const n4Lesson43: Lesson = {
       highlights: ['来'],
       title: { en: 'Go and come back (V-te 来ます)', vi: 'Đi làm rồi về (V-te 来ます)' },
       explanation: {
-        en: 'V-te 来ます means go somewhere, do the action, and return. For example: たばこを 買って 来ます. Use で for the place of action (スーパーで) and から when bringing something from a place (台所から). N へ 行って 来ます omits the action; 出かけて 来ます omits the destination.',
-        vi: 'V-te 来ます: đi làm việc rồi quay lại. Ví dụ: たばこを 買って 来ます. Dùng で cho nơi làm (スーパーで), から khi mang từ nơi đó (台所から). N へ 行って 来ます bỏ hành động; 出かけて 来ます bỏ đích.'
+        en: 'V-te 来ます means go somewhere, do the action, and return. Use で for the place of action (スーパーで) and から when bringing something from a place (台所から). N へ 行って 来ます omits the action; 出かけて 来ます omits the destination.',
+        vi: 'V-te 来ます: đi làm việc rồi quay lại. Dùng で cho nơi làm (スーパーで), から khi mang từ nơi đó (台所から). N へ 行って 来ます bỏ hành động; 出かけて 来ます bỏ đích.'
       },
       explanationRuby: [
-        { base: '来', reading: 'き' },
-        { base: '買', reading: 'か' },
-        { base: '来', reading: 'き' },
-        { base: '台', reading: 'だい' },
-        { base: '所', reading: 'どころ' },
-        { base: '行', reading: 'い' },
-        { base: '来', reading: 'き' },
-        { base: '出', reading: 'で' },
-        { base: '来', reading: 'き' },
-        { base: '来', reading: 'き' },
-        { base: '買', reading: 'か' },
         { base: '来', reading: 'き' },
         { base: '台', reading: 'だい' },
         { base: '所', reading: 'どころ' },
