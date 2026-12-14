@@ -388,7 +388,10 @@ export const n5Lesson14: Lesson = {
       partOfSpeech: 'expression',
       kanji: 'これで お願いします。',
       romaji: 'Kore de onegaishimasu.',
-      meaning: { en: 'Here is the payment.', vi: 'Gửi anh tiền này.' },
+      meaning: {
+        en: "I'll pay with this, please. (handing over money)",
+        vi: 'Tôi trả bằng tiền này nhé. (khi đưa tiền thanh toán)'
+      },
       ruby: [{ base: '願', reading: 'ねが' }]
     },
     {
@@ -492,7 +495,10 @@ export const n5Lesson14: Lesson = {
           speakerId: 'karina',
           jp: 'はい、これで お願いします。',
           romaji: 'Hai, kore de onegaishimasu.',
-          meaning: { en: 'Yes, here is the payment.', vi: 'Vâng, gửi anh tiền này.' },
+          meaning: {
+            en: "Here you are. I'll pay with this.",
+            vi: 'Vâng, tôi trả bằng tiền này nhé.'
+          },
           ruby: [{ base: '願', reading: 'ねが' }]
         },
         {

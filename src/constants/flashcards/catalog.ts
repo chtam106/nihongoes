@@ -243,7 +243,18 @@ export type ResolvableFlashcard = {
   item: FlashcardItem;
   /** Set on a grammar card. */
   grammar?: GrammarFlashcardData;
+  /** Set on a course vocab or phrase card: the lesson it comes from, noted on the card. */
+  lesson?: FlashcardLesson;
 };
+
+/** A card's lesson: its course, number and page (`/n5/lesson-14`). */
+export type FlashcardLesson = { level: CourseLevel; number: number; path: string };
+
+function flashcardLesson(lessonNumber: number): FlashcardLesson {
+  const level = levelOfLesson(lessonNumber);
+
+  return { level, number: lessonNumber, path: lessonPath(level, `lesson-${lessonNumber}`) };
+}
 
 /**
  * Resolve stored ids to cards. `extra` covers kana, radicals, and kanji, which
@@ -276,14 +287,20 @@ export function createFlashcardResolver(extra: readonly ResolvableFlashcard[]) {
         continue;
       }
 
-      const card = vocab.get(id) ?? extras.get(id);
+      const course = vocab.get(id);
+      const card = course ?? extras.get(id);
 
       if (!card || !flashcardCardType(id)) {
         continue;
       }
 
       seen.add(id);
-      resolved.push({ id: card.id, type: card.type, item: card.item });
+      resolved.push({
+        id: card.id,
+        type: card.type,
+        item: card.item,
+        ...(course && { lesson: flashcardLesson(course.lessonNumber) })
+      });
     }
 
     return resolved;
