@@ -1766,7 +1766,7 @@ export const n5Lesson18: Lesson = {
           romaji: 'hiku',
           meaning: {
             en: 'to pull',
-            vi: 'kéo (hành động kéo vật về phía mình)'
+            vi: 'kéo (hành động kéo)'
           },
           ruby: [{ base: '引', reading: 'ひ' }]
         },
