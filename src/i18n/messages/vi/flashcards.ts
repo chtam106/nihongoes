@@ -127,6 +127,9 @@ export const flashcards = {
   reviewRemoveOneTitle: 'Xóa card này?',
   reviewRemoveOneBody: 'Card này sẽ bị xóa khỏi danh sách ôn tập và mất tiến độ ôn.',
   reviewRemoveConfirm: 'Xóa',
+  reviewRemoveAllTitle: 'Xóa toàn bộ danh sách?',
+  reviewRemoveAllBody:
+    'Toàn bộ danh sách ôn tập ({count} card) sẽ bị xóa sạch và mất hết tiến độ ôn. Không thể hoàn tác.',
   reviewUndo: 'Quay lại card trước',
   studyShortcuts: 'Phím tắt',
   shortcutSpace: 'Space',
