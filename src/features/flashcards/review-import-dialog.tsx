@@ -43,7 +43,6 @@ import { HintText } from '@/components/hint-text';
 import { storageKey } from '@/constants/site.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 
-const MINE_GROUP_KEY = 'mine';
 const DEFAULT_GROUP_KEY = 'n5';
 
 /** The group last picked in this dialog, per review page: `{ vocab: 'n4' }` (synced with the settings). */
@@ -158,20 +157,14 @@ export function ReviewImportDialog({
   );
   const groups = useMemo<DefaultCollectionGroup[]>(() => {
     const withCards = collections.filter((collection) => collection.cards.length > 0);
-    const mine = withCards.filter((collection) => !isDefaultCollectionId(collection.id));
-    // Words come only from the JLPT courses (plus your own collections), not the alphabet.
-    const builtin = groupDefaultCollections(
+
+    // Only built-in lessons are offered. Your own collections cannot go on the review list.
+    // Words come only from the JLPT courses, not the alphabet.
+    return groupDefaultCollections(
       withCards.filter((collection) => isDefaultCollectionId(collection.id)),
       locale
     ).filter((item) => kind !== 'vocab' || isCourseLevel(item.key));
-
-    return mine.length > 0
-      ? [
-          { key: MINE_GROUP_KEY, title: t('flashcards.myCollections'), collections: mine },
-          ...builtin
-        ]
-      : builtin;
-  }, [collections, kind, locale, t]);
+  }, [collections, kind, locale]);
   const [savedGroups, setSavedGroups] = usePersistentState(
     REVIEW_IMPORT_GROUP_KEY,
     NO_IMPORT_GROUPS,
