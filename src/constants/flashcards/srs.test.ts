@@ -344,6 +344,17 @@ describe('reviewSchedule', () => {
     ]);
     expect(reviewSchedule(EMPTY_REVIEW_STORE, TODAY)).toEqual([]);
   });
+
+  it('keeps cards graded today in today, next to the day they moved to', () => {
+    let store = addAllToReview(EMPTY_REVIEW_STORE, ['left', 'done'], TODAY);
+
+    store = applyGrade(store, 'done', 'good', TODAY);
+
+    const days = reviewSchedule(store, TODAY);
+
+    expect(days[0]).toEqual({ day: TODAY, count: 2 });
+    expect(days.at(-1)?.count).toBe(1);
+  });
 });
 
 describe('removeAllFromReview', () => {

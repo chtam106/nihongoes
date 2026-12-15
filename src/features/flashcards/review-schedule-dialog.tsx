@@ -78,7 +78,7 @@ export function ReviewScheduleDialog({ days, today, open, onClose }: ReviewSched
                     alignItems: 'center',
                     justifyContent: 'center',
                     alignSelf: 'stretch',
-                    py: 0.75
+                    py: 1
                   }}
                 >
                   <Typography component="span" sx={{ width: 0, overflow: 'hidden' }}>
@@ -127,12 +127,12 @@ export function ReviewScheduleDialog({ days, today, open, onClose }: ReviewSched
                   alignItems: 'baseline',
                   justifyContent: 'space-between',
                   gap: 2,
-                  py: 0.75
+                  py: 1
                 }}
               >
                 <Typography>{dayLabel(item.day)}</Typography>
                 <Typography sx={{ fontWeight: 700, fontVariantNumeric: 'tabular-nums' }}>
-                  {t('flashcards.reviewScheduleCount', { count: item.count })}
+                  {item.count}
                 </Typography>
               </Box>
             </Box>

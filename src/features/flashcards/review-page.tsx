@@ -8,6 +8,7 @@ import InsightsOutlined from '@mui/icons-material/InsightsOutlined';
 import PlaylistAddOutlined from '@mui/icons-material/PlaylistAddOutlined';
 import PlaylistRemoveOutlined from '@mui/icons-material/PlaylistRemoveOutlined';
 import { Box, Button, Paper, Stack, Typography } from '@mui/material';
+import { DeckProgress } from '@/components/deck-progress';
 import { Heading } from '@/components/heading';
 import { HintText } from '@/components/hint-text';
 import { IconBadge } from '@/components/icon-badge';
@@ -355,6 +356,11 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
                     { count: dueIds.length }
                   )}
                 </Typography>
+                {reviewedToday > 0 && (
+                  <Box sx={{ width: '100%', maxWidth: 360 }}>
+                    <DeckProgress current={reviewedToday} total={reviewedToday + dueIds.length} />
+                  </Box>
+                )}
                 <Button
                   variant="contained"
                   size="large"
