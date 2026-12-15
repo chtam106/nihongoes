@@ -552,7 +552,7 @@ export const n5VerbGroup1Nai: VerbNaiRow[] = [
     ta: 'ひいた',
     meaning: {
       en: 'pull',
-      vi: 'kéo (hành động kéo vật về phía mình)'
+      vi: 'kéo (hành động kéo)'
     },
     lesson: 23
   },
