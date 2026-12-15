@@ -5,6 +5,7 @@ import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
 import PlayArrowRounded from '@mui/icons-material/PlayArrowRounded';
 import InsightsOutlined from '@mui/icons-material/InsightsOutlined';
 import PlaylistAddOutlined from '@mui/icons-material/PlaylistAddOutlined';
+import PlaylistRemoveOutlined from '@mui/icons-material/PlaylistRemoveOutlined';
 import { Box, Button, Paper, Stack, Typography } from '@mui/material';
 import { Heading } from '@/components/heading';
 import { HintText } from '@/components/hint-text';
@@ -43,6 +44,7 @@ import {
   useFlashcardDefaults
 } from '@/features/flashcards/flashcard-defaults.tsx';
 import { ReviewImportDialog } from '@/features/flashcards/review-import-dialog.tsx';
+import { ReviewRemoveDialog } from '@/features/flashcards/review-remove-dialog.tsx';
 import { ReviewStatsDialog } from '@/features/flashcards/review-today-stats.tsx';
 import { ReviewPoolSizeSelect } from '@/features/flashcards/review-pool-size-select.tsx';
 import { ReviewKindIcon } from '@/features/flashcards/review-kind-icon.tsx';
@@ -192,6 +194,7 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   const [round, setRound] = useState(0);
   const [importOpen, setImportOpen] = useState(false);
   const [statsOpen, setStatsOpen] = useState(false);
+  const [removeOpen, setRemoveOpen] = useState(false);
   // The session (first card) opens on Start, not on page load.
   const [sessionOpen, setSessionOpen] = useState(false);
   // The missed cards of the round just finished, practised again: their schedule stays as it is.
@@ -212,6 +215,14 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
     return card !== undefined && isMissed(card);
   }).length;
   const cards = dueReviewCards(practiceIds ?? dueIds, collections, resolveCards);
+  // Only resolved while the remove dialog is open: a list can hold thousands of cards.
+  const listedCards = removeOpen
+    ? dueReviewCards(
+        Object.keys(store.cards).filter((id) => reviewKindOf(id) === kind),
+        collections,
+        resolveCards
+      )
+    : [];
   // A chart page (hiragana, katakana) has its whole chart ready; nothing is scheduled until Start.
   const chartId = REVIEW_KIND_CHART_COLLECTIONS[kind];
   const chartIds = chartId
@@ -287,6 +298,15 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
                 sx={{ textTransform: 'none' }}
               >
                 {t('flashcards.reviewChartAddRest', { count: missingChartIds.length })}
+              </Button>
+            )}
+            {!chartId && (
+              <Button
+                startIcon={<PlaylistRemoveOutlined />}
+                onClick={() => setRemoveOpen(true)}
+                sx={{ textTransform: 'none' }}
+              >
+                {t('flashcards.reviewRemoveOpen')}
               </Button>
             )}
             {/* The numbers (today, total, next review) open in a modal; they update live there too. */}
@@ -372,6 +392,18 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
             left={dueIds.length}
             missed={missedToday}
             next={upcoming && { ...upcoming, days: upcoming.day - dayNumber() }}
+          />
+        )}
+        {!chartId && ready && started && (
+          <ReviewRemoveDialog
+            cards={listedCards}
+            open={removeOpen}
+            onClose={() => setRemoveOpen(false)}
+            onRemoved={() => {
+              setRound((value) => value + 1);
+              setPracticeIds(null);
+              setSessionOpen(false);
+            }}
           />
         )}
         {!chartId && (

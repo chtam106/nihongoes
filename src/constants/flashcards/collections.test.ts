@@ -337,8 +337,8 @@ describe('built-in collections', () => {
       (collection) => collection.id === 'default-grade-1-lesson-1'
     );
 
-    // A kanji lesson holds its kanji and their example words.
-    expect(grade1Lesson1?.cards.some((card) => card.type === 'kanji')).toBe(true);
+    // A kanji that is a word on its own shows only that word, not a second card.
+    expect(grade1Lesson1?.cards.some((card) => card.id === 'kanji:grade-1:一')).toBe(false);
     expect(grade1Lesson1?.cards.some((card) => card.id.startsWith('kanji-word:'))).toBe(true);
     expect(
       grade1Lesson1?.cards.every(
@@ -358,7 +358,8 @@ describe('built-in collections', () => {
       .filter((card) => card.type === 'kanji');
 
     expect(kanken4Lessons.length).toBeGreaterThan(1);
-    expect(kanken4Cards).toHaveLength(313);
+    // A kanji that is a word on its own is represented by its word card instead.
+    expect(kanken4Cards).toHaveLength(312);
     expect(kanken4Lessons[0]?.name.en).toContain('Kanken level 4 kanji');
   });
 });
