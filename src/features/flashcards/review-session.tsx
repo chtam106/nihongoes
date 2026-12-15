@@ -164,9 +164,20 @@ export function ReviewSession({
   const { t } = useTranslation();
   const { store, grade, restore } = useFlashcardReviews();
   // A new order every session, so cards are not learned by their place in the list.
-  const [queue] = useState(() => shuffle(cards));
+  const [shuffled] = useState(() => shuffle(cards));
   const [session, setSession] = useState<SessionState>({ index: 0, history: [], flipped: false });
+  // A card taken off the review list mid-round drops out of the rest of the queue. Cards already
+  // graded this round stay, so the position and the undo history keep lining up.
+  const gradedIds = new Set(session.history.map((entry) => entry.cardId));
+  const queue = shuffled.filter((item) => item.id in store.cards || gradedIds.has(item.id));
   const card = queue[session.index];
+  const [shownId, setShownId] = useState(card?.id);
+
+  // The card on screen was removed: the next one starts on its front face.
+  if (card?.id !== shownId) {
+    setShownId(card?.id);
+    setSession((previous) => ({ ...previous, flipped: false }));
+  }
   // The I shortcut opens a grammar card's grammar point: list it only when the round has some.
   const hasGrammar = queue.some((item) => item.type === 'grammar');
   const finished = !card;

@@ -9,7 +9,16 @@ import {
 } from 'react';
 import CheckOutlined from '@mui/icons-material/CheckOutlined';
 import OpenInNewOutlined from '@mui/icons-material/OpenInNewOutlined';
-import { Menu, MenuItem } from '@mui/material';
+import {
+  Button,
+  Dialog,
+  DialogActions,
+  DialogContent,
+  DialogContentText,
+  DialogTitle,
+  Menu,
+  MenuItem
+} from '@mui/material';
 import {
   clipCard,
   clipPhrase,
@@ -144,6 +153,7 @@ export function SelectionSave() {
   const [meaning, setMeaning] = useState('');
   const [savedCard, setSavedCard] = useState<FlashcardCard | null>(null);
   const [menu, setMenu] = useState<StudyMenuRequest | null>(null);
+  const [confirmRemoveId, setConfirmRemoveId] = useState<string | null>(null);
   const requestId = useRef(0);
   const meaningEdited = useRef(false);
   const clip = clipCard(phrase, meaning);
@@ -331,12 +341,22 @@ export function SelectionSave() {
     }
 
     if (card.id in reviews.cards) {
-      removeFromReview(card.id);
-      notifyReviewRemoved(1);
+      setConfirmRemoveId(card.id);
       return;
     }
 
     addToReview(card.id);
+  };
+
+  const confirmRemove = () => {
+    const id = confirmRemoveId;
+
+    setConfirmRemoveId(null);
+
+    if (id) {
+      removeFromReview(id);
+      notifyReviewRemoved(1);
+    }
   };
 
   const removeFromCollection = () => {
@@ -533,6 +553,30 @@ export function SelectionSave() {
           )}
         </Menu>
       )}
+      <Dialog
+        open={confirmRemoveId !== null}
+        onClose={() => setConfirmRemoveId(null)}
+        maxWidth="xs"
+        fullWidth
+      >
+        <DialogTitle sx={{ fontWeight: 600 }}>{t('flashcards.reviewRemoveOneTitle')}</DialogTitle>
+        <DialogContent>
+          <DialogContentText>{t('flashcards.reviewRemoveOneBody')}</DialogContentText>
+        </DialogContent>
+        <DialogActions sx={{ px: 3, pb: 2 }}>
+          <Button onClick={() => setConfirmRemoveId(null)} sx={{ textTransform: 'none' }}>
+            {t('flashcards.cancel')}
+          </Button>
+          <Button
+            variant="contained"
+            color="error"
+            onClick={confirmRemove}
+            sx={{ textTransform: 'none' }}
+          >
+            {t('flashcards.reviewRemoveConfirm')}
+          </Button>
+        </DialogActions>
+      </Dialog>
       <SaveToCollectionDialogView
         open={dialogOpen}
         cards={dialogCards}
