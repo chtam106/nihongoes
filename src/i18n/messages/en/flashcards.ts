@@ -67,7 +67,7 @@ export const flashcards = {
   reviewHubNotStarted: 'No cards on this review list yet.',
   reviewHubDueGroup: 'Due today',
   reviewHubLaterGroup: 'Not due yet',
-  reviewLater: 'Later',
+  reviewPromptNever: "Don't remind me",
   reviewVocabTitle: 'Vocabulary review',
   reviewKanjiTitle: 'Kanji review',
   reviewRadicalTitle: 'Radical review',

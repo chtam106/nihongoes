@@ -204,6 +204,24 @@ export function AppSettings() {
             />
           </Stack>
 
+          <Divider />
+
+          <Stack spacing={0.5} sx={{ alignItems: 'flex-start', width: '100%' }}>
+            <FormControlLabel
+              sx={CHECKBOX_LABEL_SX}
+              control={
+                <Checkbox
+                  size="small"
+                  checked={preferences.showReviewReminder}
+                  onChange={(_event, checked) =>
+                    setPreferences({ ...preferences, showReviewReminder: checked })
+                  }
+                />
+              }
+              label={t('settings.showReviewReminder')}
+            />
+          </Stack>
+
           {showAudioControls && (
             <>
               <Divider />

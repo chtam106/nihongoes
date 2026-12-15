@@ -23,6 +23,7 @@ import {
   reviewEarly,
   reviewedCardIdsOn,
   reviewListBreakdown,
+  reviewSchedule,
   sanitizeReviewStore,
   type ReviewCard,
   type ReviewStore
@@ -316,6 +317,32 @@ describe('nextReview', () => {
     expect(nextReview(store, TODAY)).toEqual({ day: TODAY + 2, count: 2 });
     expect(nextReview({ cards: {}, newDay: 0, newCount: 0 }, TODAY)).toBeNull();
     expect(nextReview(store, TODAY, (id) => id === 'later')).toEqual({ day: TODAY + 9, count: 1 });
+  });
+});
+
+describe('reviewSchedule', () => {
+  it('counts cards per day, folds overdue cards into today, and filters', () => {
+    const store: ReviewStore = {
+      cards: {
+        overdue: card({ due: TODAY - 4 }),
+        today: card({ due: TODAY }),
+        later2: card({ due: TODAY + 9 }),
+        later1: card({ due: TODAY + 2 }),
+        later3: card({ due: TODAY + 2 })
+      },
+      newDay: 0,
+      newCount: 0
+    };
+
+    expect(reviewSchedule(store, TODAY)).toEqual([
+      { day: TODAY, count: 2 },
+      { day: TODAY + 2, count: 2 },
+      { day: TODAY + 9, count: 1 }
+    ]);
+    expect(reviewSchedule(store, TODAY, (id) => id === 'later2')).toEqual([
+      { day: TODAY + 9, count: 1 }
+    ]);
+    expect(reviewSchedule(EMPTY_REVIEW_STORE, TODAY)).toEqual([]);
   });
 });
 
