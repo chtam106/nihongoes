@@ -281,11 +281,15 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
       </Dialog>
       <Dialog open={confirmOpen} onClose={closeConfirm} maxWidth="xs" fullWidth>
         <DialogTitle sx={{ fontWeight: 600 }}>
-          {t('flashcards.reviewRemoveConfirmTitle')}
+          {everything
+            ? t('flashcards.reviewRemoveAllTitle')
+            : t('flashcards.reviewRemoveConfirmTitle')}
         </DialogTitle>
         <DialogContent>
           <DialogContentText>
-            {t('flashcards.reviewRemoveConfirmBody', { count: removeIds.length })}
+            {everything
+              ? t('flashcards.reviewRemoveAllBody', { count: removeIds.length })
+              : t('flashcards.reviewRemoveConfirmBody', { count: removeIds.length })}
           </DialogContentText>
         </DialogContent>
         <DialogActions sx={{ px: 3, pb: 2 }}>
