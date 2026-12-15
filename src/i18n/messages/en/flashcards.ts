@@ -147,8 +147,6 @@ export const flashcards = {
   reviewDoneTitle: 'Round complete',
   reviewImportAlongGrammar: 'The lesson grammar is added to the grammar review page too.',
   reviewImportAlongVocab: 'The lesson vocabulary is added to the vocabulary review page too.',
-  reviewDueTodayLeft:
-    '{count, plural, =0 {All done for today.} one {# card left today.} other {# cards left today.}}',
   reviewStatsOpen: 'Statistics',
   reviewStatsTitle: 'Statistics',
   reviewScheduleOpen: 'Schedule',
