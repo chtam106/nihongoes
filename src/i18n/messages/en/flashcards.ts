@@ -73,7 +73,6 @@ export const flashcards = {
   reviewVocabTitle: 'Vocabulary review',
   reviewKanjiTitle: 'Kanji review',
   reviewRadicalTitle: 'Radical review',
-  radicalVariant: 'Variant form',
   radicalVariantOf: 'Variant form of {char}',
   reviewHiraganaTitle: 'Hiragana review',
   reviewKatakanaTitle: 'Katakana review',

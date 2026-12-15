@@ -72,7 +72,6 @@ export const flashcards = {
   reviewVocabTitle: 'Ôn từ vựng',
   reviewKanjiTitle: 'Ôn kanji',
   reviewRadicalTitle: 'Ôn bộ thủ',
-  radicalVariant: 'Dạng ghép',
   radicalVariantOf: 'Dạng ghép của {char}',
   reviewHiraganaTitle: 'Ôn hiragana',
   reviewKatakanaTitle: 'Ôn katakana',
