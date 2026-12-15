@@ -1,7 +1,6 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import ExpandMoreOutlined from '@mui/icons-material/ExpandMoreOutlined';
 import {
   Box,
   Button,
@@ -11,6 +10,11 @@ import {
   DialogContent,
   DialogContentText,
   DialogTitle,
+  FormControl,
+  InputLabel,
+  MenuItem,
+  Select,
+  Stack,
   Typography
 } from '@mui/material';
 import type { ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
@@ -30,97 +34,49 @@ type ReviewRemoveDialogProps = {
   onRemoved?: () => void;
 };
 
-type LessonSection = { id: string; title: string; cards: ResolvableFlashcard[] };
+type LessonSection = { id: string; title: string; cardIds: string[] };
 
 type LevelSection = { key: string; title: string; lessons: LessonSection[] };
 
-type TickRowProps = {
-  ids: readonly string[];
-  selected: ReadonlySet<string>;
-  onToggle: (ids: readonly string[], on: boolean) => void;
-  bold?: boolean;
-  children: React.ReactNode;
-};
-
-/** A checkbox row that ticks, or clears, every card id under it. */
-function TickRow({ ids, selected, onToggle, bold = false, children }: TickRowProps) {
-  const count = ids.filter((id) => selected.has(id)).length;
-  const all = ids.length > 0 && count === ids.length;
-
-  return (
-    <Box
-      component="label"
-      sx={{
-        display: 'flex',
-        alignItems: 'center',
-        gap: 1,
-        py: 0.5,
-        minWidth: 0,
-        cursor: 'pointer'
-      }}
-    >
-      <Checkbox
-        checked={all}
-        indeterminate={count > 0 && !all}
-        onChange={() => onToggle(ids, !all)}
-        sx={{ flexShrink: 0 }}
-      />
-      <Typography
-        component="span"
-        sx={{ minWidth: 0, overflowWrap: 'break-word', fontWeight: bold ? 600 : undefined }}
-      >
-        {children}
-      </Typography>
-    </Box>
-  );
-}
-
-/** A built-in name starts with its group (`N5 | Bài 1: ...`), which the level heading shows. */
+/** A built-in name starts with its group (`N5 | Bài 1: ...`), which the level Select shows. */
 function lessonTitle(id: string, name: string) {
   const separator = name.indexOf(' | ');
 
-  return isDefaultCollectionId(id) && separator >= 0 ? name.slice(separator + 3) : name;
+  if (!isDefaultCollectionId(id) || separator < 0) {
+    return name;
+  }
+
+  return id.startsWith('default-radicals') ? name.replace(' | ', ' ') : name.slice(separator + 3);
 }
 
 /**
- * Take cards off the review list: cards are grouped by level and lesson, tick
- * one or more (a lesson, a level, or all), then confirm in a second modal
- * before anything is removed.
+ * Take whole lessons off the review list: pick a level, tick one or more of its
+ * lessons, then confirm in a second modal before anything is removed.
  */
 export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRemoveDialogProps) {
   const { locale, t } = useTranslation();
   const { collections } = useFlashcardCollections();
   const { removeAll } = useFlashcardReviews();
   const [selected, setSelected] = useState<ReadonlySet<string>>(new Set());
-  const [openLevels, setOpenLevels] = useState<ReadonlySet<string>>(new Set());
-  const [openLessons, setOpenLessons] = useState<ReadonlySet<string>>(new Set());
+  const [levelKey, setLevelKey] = useState('');
   const [confirmOpen, setConfirmOpen] = useState(false);
 
+  // Each lesson lists only its cards that are on the review list; a card shows under one lesson.
   const levels = useMemo<LevelSection[]>(() => {
-    const wanted = new Map(cards.map((card) => [card.id, card]));
+    const wanted = new Set(cards.map((card) => card.id));
     const placed = new Set<string>();
-    const take = (collectionCards: readonly { id: string }[]) => {
-      const taken: ResolvableFlashcard[] = [];
-
-      for (const { id } of collectionCards) {
-        const card = wanted.get(id);
-
-        if (card && !placed.has(id)) {
-          placed.add(id);
-          taken.push(card);
-        }
-      }
-
-      return taken;
-    };
     const lessonsOf = (list: typeof collections) =>
       list
-        .map((collection) => ({
-          id: collection.id,
-          title: lessonTitle(collection.id, collection.name),
-          cards: take(collection.cards)
-        }))
-        .filter((lesson) => lesson.cards.length > 0);
+        .map((collection) => {
+          const cardIds = collection.cards
+            .map((card) => card.id)
+            .filter((id) => wanted.has(id) && !placed.has(id));
+
+          cardIds.forEach((id) => placed.add(id));
+
+          return { id: collection.id, title: lessonTitle(collection.id, collection.name), cardIds };
+        })
+        .filter((lesson) => lesson.cardIds.length > 0);
     const builtin = groupDefaultCollections(
       collections.filter((collection) => isDefaultCollectionId(collection.id)),
       locale
@@ -134,7 +90,7 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
     const mine = lessonsOf(
       collections.filter((collection) => !isDefaultCollectionId(collection.id))
     );
-    const rest = cards.filter((card) => !placed.has(card.id));
+    const rest = cards.map((card) => card.id).filter((id) => !placed.has(id));
     const result = [...builtin];
 
     if (mine.length > 0) {
@@ -145,49 +101,24 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
       result.push({
         key: 'rest',
         title: locale === 'vi' ? 'Khác' : 'Other',
-        lessons: [{ id: 'rest', title: '', cards: rest }]
+        lessons: [{ id: 'rest', title: locale === 'vi' ? 'Khác' : 'Other', cardIds: rest }]
       });
     }
 
     return result;
   }, [cards, collections, locale, t]);
 
-  const allIds = cards.map((card) => card.id);
-  const allSelected = allIds.length > 0 && allIds.every((id) => selected.has(id));
-  const someSelected = selected.size > 0 && !allSelected;
+  const level = levels.find((item) => item.key === levelKey) ?? levels[0];
+  const levelIds = level?.lessons.map((lesson) => lesson.id) ?? [];
+  const wholeLevel = levelIds.length > 0 && levelIds.every((id) => selected.has(id));
+  const someOfLevel = levelIds.some((id) => selected.has(id));
+  const removeIds = levels
+    .flatMap((item) => item.lessons)
+    .filter((lesson) => selected.has(lesson.id))
+    .flatMap((lesson) => lesson.cardIds);
 
-  const setIds = (ids: readonly string[], on: boolean) => {
+  const toggle = (id: string) => {
     setSelected((previous) => {
-      const next = new Set(previous);
-
-      for (const id of ids) {
-        if (on) {
-          next.add(id);
-        } else {
-          next.delete(id);
-        }
-      }
-
-      return next;
-    });
-  };
-
-  const toggleLevel = (key: string) => {
-    setOpenLevels((previous) => {
-      const next = new Set(previous);
-
-      if (next.has(key)) {
-        next.delete(key);
-      } else {
-        next.add(key);
-      }
-
-      return next;
-    });
-  };
-
-  const toggleLesson = (id: string) => {
-    setOpenLessons((previous) => {
       const next = new Set(previous);
 
       if (next.has(id)) {
@@ -200,11 +131,25 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
     });
   };
 
-  const handleRemove = () => {
-    const ids = allIds.filter((id) => selected.has(id));
+  const toggleLevel = () => {
+    setSelected((previous) => {
+      const next = new Set(previous);
 
-    removeAll(ids);
-    notifyReviewRemoved(ids.length);
+      for (const id of levelIds) {
+        if (wholeLevel) {
+          next.delete(id);
+        } else {
+          next.add(id);
+        }
+      }
+
+      return next;
+    });
+  };
+
+  const handleRemove = () => {
+    removeAll(removeIds);
+    notifyReviewRemoved(removeIds.length);
     setConfirmOpen(false);
     onClose();
     onRemoved?.();
@@ -215,108 +160,85 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
       <Dialog
         open={open}
         onClose={onClose}
-        slotProps={{
-          transition: {
-            onExited: () => {
-              setSelected(new Set());
-              setOpenLevels(new Set());
-              setOpenLessons(new Set());
-            }
-          }
-        }}
+        slotProps={{ transition: { onExited: () => setSelected(new Set()) } }}
         maxWidth="xs"
         fullWidth
       >
         <DialogTitle sx={{ fontWeight: 600 }}>{t('flashcards.reviewRemoveTitle')}</DialogTitle>
         <DialogContent>
-          <Typography variant="body1" color="text.secondary" sx={{ mb: 1 }}>
-            {t('flashcards.reviewRemoveLead')}
-          </Typography>
-          <Box
-            component="label"
-            sx={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 1,
-              py: 0.5,
-              borderBottom: 1,
-              borderColor: 'divider',
-              cursor: 'pointer'
-            }}
-          >
-            <Checkbox
-              checked={allSelected}
-              indeterminate={someSelected}
-              onChange={() => setIds(allIds, !allSelected)}
-              sx={{ flexShrink: 0 }}
-            />
-            <Typography component="span" sx={{ fontWeight: 600 }}>
-              {t('flashcards.reviewRemoveAll', { count: cards.length })}
+          <Stack spacing={2}>
+            <Typography variant="body1" color="text.secondary">
+              {t('flashcards.reviewRemoveLead')}
             </Typography>
-          </Box>
-          {levels.map((level) => {
-            const levelIds = level.lessons.flatMap((lesson) => lesson.cards.map((card) => card.id));
-            const expanded = openLevels.has(level.key);
-
-            return (
-              <Box key={level.key} sx={{ borderBottom: 1, borderColor: 'divider' }}>
-                <Box sx={{ display: 'flex', alignItems: 'center' }}>
-                  <Box sx={{ flex: 1, minWidth: 0 }}>
-                    <TickRow ids={levelIds} selected={selected} onToggle={setIds} bold>
-                      {level.title} ({levelIds.length})
-                    </TickRow>
-                  </Box>
-                  <Button
-                    aria-expanded={expanded}
-                    aria-label={level.title}
-                    onClick={() => toggleLevel(level.key)}
-                    sx={{ minWidth: 48, minHeight: 48, color: 'text.secondary' }}
-                  >
-                    <ExpandMoreOutlined sx={{ transform: expanded ? 'rotate(180deg)' : 'none' }} />
-                  </Button>
-                </Box>
-                {expanded &&
-                  level.lessons.map((lesson) => (
-                    <Box key={lesson.id} sx={{ pl: 3 }}>
-                      {lesson.title && (
-                        <Box sx={{ display: 'flex', alignItems: 'center' }}>
-                          <Box sx={{ flex: 1, minWidth: 0 }}>
-                            <TickRow
-                              ids={lesson.cards.map((card) => card.id)}
-                              selected={selected}
-                              onToggle={setIds}
-                              bold
-                            >
-                              {lesson.title} ({lesson.cards.length})
-                            </TickRow>
-                          </Box>
-                          <Button
-                            aria-expanded={openLessons.has(lesson.id)}
-                            aria-label={lesson.title}
-                            onClick={() => toggleLesson(lesson.id)}
-                            sx={{ minWidth: 48, minHeight: 48, color: 'text.secondary' }}
-                          >
-                            <ExpandMoreOutlined
-                              sx={{
-                                transform: openLessons.has(lesson.id) ? 'rotate(180deg)' : 'none'
-                              }}
-                            />
-                          </Button>
-                        </Box>
-                      )}
-                      {(!lesson.title || openLessons.has(lesson.id)) &&
-                        lesson.cards.map((card) => (
-                          <Box key={card.id} sx={{ pl: lesson.title ? 3 : 0 }}>
-                            <TickRow ids={[card.id]} selected={selected} onToggle={setIds}>
-                              {card.item.kanji ?? card.item.kana} - {card.item.meaning[locale]}
-                            </TickRow>
-                          </Box>
-                        ))}
-                    </Box>
+            {level && (
+              <FormControl size="small" sx={{ minWidth: 220, alignSelf: 'flex-start' }}>
+                <InputLabel id="review-remove-group-label">
+                  {t('flashcards.reviewImportGroup')}
+                </InputLabel>
+                <Select
+                  labelId="review-remove-group-label"
+                  value={level.key}
+                  label={t('flashcards.reviewImportGroup')}
+                  onChange={(event) => setLevelKey(event.target.value)}
+                >
+                  {levels.map((item) => (
+                    <MenuItem key={item.key} value={item.key}>
+                      {item.title}
+                    </MenuItem>
                   ))}
+                </Select>
+              </FormControl>
+            )}
+            {level && (
+              <Box sx={{ display: 'flex', flexDirection: 'column' }}>
+                <Box
+                  component="label"
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: 1,
+                    py: 0.5,
+                    borderBottom: 1,
+                    borderColor: 'divider',
+                    cursor: 'pointer'
+                  }}
+                >
+                  <Checkbox
+                    checked={wholeLevel}
+                    indeterminate={someOfLevel && !wholeLevel}
+                    onChange={toggleLevel}
+                    sx={{ flexShrink: 0 }}
+                  />
+                  <Typography component="span" sx={{ fontWeight: 600 }}>
+                    {t('flashcards.reviewImportAllGroup')}
+                  </Typography>
+                </Box>
+                {level.lessons.map((lesson) => (
+                  <Box
+                    key={lesson.id}
+                    component="label"
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: 1,
+                      py: 0.5,
+                      minWidth: 0,
+                      cursor: 'pointer'
+                    }}
+                  >
+                    <Checkbox
+                      checked={selected.has(lesson.id)}
+                      onChange={() => toggle(lesson.id)}
+                      sx={{ flexShrink: 0 }}
+                    />
+                    <Typography component="span" sx={{ minWidth: 0, overflowWrap: 'break-word' }}>
+                      {lesson.title}
+                    </Typography>
+                  </Box>
+                ))}
               </Box>
-            );
-          })}
+            )}
+          </Stack>
         </DialogContent>
         <DialogActions sx={{ px: 3, pb: 2 }}>
           <Button onClick={onClose} sx={{ textTransform: 'none' }}>
@@ -325,11 +247,11 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
           <Button
             variant="contained"
             color="error"
-            disabled={selected.size === 0}
+            disabled={removeIds.length === 0}
             onClick={() => setConfirmOpen(true)}
             sx={{ textTransform: 'none' }}
           >
-            {t('flashcards.reviewRemoveAction', { count: selected.size })}
+            {t('flashcards.reviewRemoveAction', { count: removeIds.length })}
           </Button>
         </DialogActions>
       </Dialog>
@@ -339,7 +261,7 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
         </DialogTitle>
         <DialogContent>
           <DialogContentText>
-            {t('flashcards.reviewRemoveConfirmBody', { count: selected.size })}
+            {t('flashcards.reviewRemoveConfirmBody', { count: removeIds.length })}
           </DialogContentText>
         </DialogContent>
         <DialogActions sx={{ px: 3, pb: 2 }}>

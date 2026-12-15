@@ -110,7 +110,7 @@ export const flashcards = {
     'New cards are scheduled from today. If today already has your daily number of cards, the rest move to the following days.',
   reviewImportGroup: 'Group',
   reviewImportAllGroup: 'Whole group',
-  reviewImportAdd: 'Add to review list',
+  reviewImportAction: '{count, plural, =0 {Add} one {Add # card} other {Add # cards}}',
   reviewAdd: 'Add to review list',
   reviewAdded: 'Added to your review list',
   reviewAddedMany:
@@ -122,8 +122,8 @@ export const flashcards = {
   reviewRemoveOpen: 'Remove',
   reviewButtonAdd: 'Add',
   reviewRemoveTitle: 'Remove from review list',
-  reviewRemoveLead: 'Pick the cards to take off this list. Their review progress is lost.',
-  reviewRemoveAll: 'Select all ({count})',
+  reviewRemoveLead:
+    'Pick the lessons to take off this list. Review progress of their cards is lost.',
   reviewRemoveAction: '{count, plural, =0 {Remove} one {Remove # card} other {Remove # cards}}',
   reviewRemoveConfirmTitle: 'Remove these cards?',
   reviewRemoveConfirmBody:
