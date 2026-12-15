@@ -31,7 +31,6 @@ export function DailyReviewPanel() {
       subtitle={t('flashcards.reviewedTodayOf', { count: reviewed, total: reviewed + due })}
       to={routes.review}
       highlight
-      strongSubtitle
     />
   );
 }

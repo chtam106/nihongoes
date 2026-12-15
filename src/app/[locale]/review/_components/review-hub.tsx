@@ -24,8 +24,8 @@ const REVIEW_KIND_CHART_TITLE_KEYS: Partial<Record<ReviewKind, string>> = {
 };
 
 /**
- * The review hub (`/review`): one row per review page, in two groups: due
- * today (highlighted, with the due count) and not due yet, each in menu order.
+ * The review hub (`/review`): one row per review page, grouped by its status
+ * today and kept in menu order.
  * The home row and the daily prompt link here instead of one link per page.
  */
 export default function ReviewHub() {
@@ -51,10 +51,24 @@ export default function ReviewHub() {
   }
   const todayKinds = REVIEW_KINDS.filter((kind) => reviewedOf[kind] + due[kind] > 0);
   const dueKinds = REVIEW_KINDS.filter((kind) => due[kind] > 0);
-  const laterKinds = REVIEW_KINDS.filter((kind) => due[kind] === 0);
+  const completedKinds = REVIEW_KINDS.filter((kind) => due[kind] === 0 && reviewedOf[kind] > 0);
+  const laterKinds = REVIEW_KINDS.filter(
+    (kind) => started.has(kind) && due[kind] === 0 && reviewedOf[kind] === 0
+  );
+  const notStartedKinds = REVIEW_KINDS.filter((kind) => !started.has(kind));
   const groups = [
     { key: 'due', titleKey: 'flashcards.reviewHubDueGroup', kinds: dueKinds },
-    { key: 'later', titleKey: 'flashcards.reviewHubLaterGroup', kinds: laterKinds }
+    {
+      key: 'completed',
+      titleKey: 'flashcards.reviewHubCompletedGroup',
+      kinds: completedKinds
+    },
+    { key: 'later', titleKey: 'flashcards.reviewHubLaterGroup', kinds: laterKinds },
+    {
+      key: 'notStarted',
+      titleKey: 'flashcards.reviewHubNotStartedGroup',
+      kinds: notStartedKinds
+    }
   ].filter((group) => group.kinds.length > 0);
 
   const subtitle = (kind: ReviewKind) => {
@@ -80,7 +94,7 @@ export default function ReviewHub() {
     <PageContainer bottomGutter>
       <Stack spacing={4}>
         <Heading component="h1">{t('flashcards.reviewTitle')}</Heading>
-        {/* Two groups, due today then not due yet, each in menu order; an empty group is left out. */}
+        {/* Groups stay in menu order; empty groups are left out. */}
         {groups.map((group) => (
           <Stack key={group.key} component="section" spacing={1.5}>
             <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
@@ -95,7 +109,6 @@ export default function ReviewHub() {
                   subtitle={subtitle(kind)}
                   to={REVIEW_KIND_PATHS[kind]}
                   highlight={due[kind] > 0}
-                  strongSubtitle={due[kind] > 0}
                 />
               ))}
             </Stack>
