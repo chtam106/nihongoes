@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useSyncExternalStore } from 'react';
+import EventNoteOutlined from '@mui/icons-material/EventNoteOutlined';
 import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
 import PlayArrowRounded from '@mui/icons-material/PlayArrowRounded';
 import InsightsOutlined from '@mui/icons-material/InsightsOutlined';
@@ -35,9 +36,9 @@ import {
   dayNumber,
   dueCardIds,
   isMissed,
-  nextReview,
   reviewedCardIdsOn,
-  reviewListBreakdown
+  reviewListBreakdown,
+  reviewSchedule
 } from '@/constants/flashcards/srs.ts';
 import {
   FlashcardDefaultsProvider,
@@ -45,6 +46,7 @@ import {
 } from '@/features/flashcards/flashcard-defaults.tsx';
 import { ReviewImportDialog } from '@/features/flashcards/review-import-dialog.tsx';
 import { ReviewRemoveDialog } from '@/features/flashcards/review-remove-dialog.tsx';
+import { ReviewScheduleDialog } from '@/features/flashcards/review-schedule-dialog.tsx';
 import { ReviewStatsDialog } from '@/features/flashcards/review-today-stats.tsx';
 import { ReviewPoolSizeSelect } from '@/features/flashcards/review-pool-size-select.tsx';
 import { ReviewKindIcon } from '@/features/flashcards/review-kind-icon.tsx';
@@ -195,6 +197,7 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   const [importOpen, setImportOpen] = useState(false);
   const [statsOpen, setStatsOpen] = useState(false);
   const [removeOpen, setRemoveOpen] = useState(false);
+  const [scheduleOpen, setScheduleOpen] = useState(false);
   // The session (first card) opens on Start, not on page load.
   const [sessionOpen, setSessionOpen] = useState(false);
   // The missed cards of the round just finished, practised again: their schedule stays as it is.
@@ -208,7 +211,6 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   );
   const reviewedToday = reviewedTodayIds.length;
   // The next day after today with cards of this page.
-  const upcoming = nextReview(store, dayNumber(), (id) => reviewKindOf(id) === kind);
   // Of those, the ones whose last grade today was Chưa nhớ.
   const missedToday = reviewedTodayIds.filter((id) => {
     const card = store.cards[id];
@@ -309,6 +311,13 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
                 {t('flashcards.reviewRemoveOpen')}
               </Button>
             )}
+            <Button
+              startIcon={<EventNoteOutlined />}
+              onClick={() => setScheduleOpen(true)}
+              sx={{ textTransform: 'none' }}
+            >
+              {t('flashcards.reviewScheduleOpen')}
+            </Button>
             {/* The numbers (today, total, next review) open in a modal; they update live there too. */}
             <Button
               startIcon={<InsightsOutlined />}
@@ -383,6 +392,14 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
           </>
         )}
         {ready && started && (
+          <ReviewScheduleDialog
+            open={scheduleOpen}
+            onClose={() => setScheduleOpen(false)}
+            today={dayNumber()}
+            days={reviewSchedule(store, dayNumber(), (id) => reviewKindOf(id) === kind)}
+          />
+        )}
+        {ready && started && (
           <ReviewStatsDialog
             open={statsOpen}
             onClose={() => setStatsOpen(false)}
@@ -391,7 +408,6 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
             reviewed={reviewedToday}
             left={dueIds.length}
             missed={missedToday}
-            next={upcoming && { ...upcoming, days: upcoming.day - dayNumber() }}
           />
         )}
         {!chartId && ready && started && (

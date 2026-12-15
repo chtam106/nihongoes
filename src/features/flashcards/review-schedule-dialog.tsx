@@ -1,0 +1,106 @@
+'use client';
+
+import CloseOutlined from '@mui/icons-material/CloseOutlined';
+import { Box, Dialog, DialogContent, DialogTitle, IconButton, Typography } from '@mui/material';
+import { useTranslation } from '@/i18n/use-translation.ts';
+
+type ReviewScheduleDialogProps = {
+  /** Cards per day from today on, earliest first. */
+  days: readonly { day: number; count: number }[];
+  /** Today as a day number, to say how far off each day is. */
+  today: number;
+  open: boolean;
+  onClose: () => void;
+};
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+/** The review schedule of one page as a timeline: each day with its number of cards. */
+export function ReviewScheduleDialog({ days, today, open, onClose }: ReviewScheduleDialogProps) {
+  const { t, locale } = useTranslation();
+  const dateFormat = new Intl.DateTimeFormat(locale, {
+    day: 'numeric',
+    month: 'numeric',
+    // A day number counts UTC midnights, so read it back in UTC.
+    timeZone: 'UTC'
+  });
+
+  const dayLabel = (day: number) => {
+    const away = day - today;
+
+    if (away <= 0) {
+      return t('flashcards.reviewScheduleToday');
+    }
+
+    if (away === 1) {
+      return t('flashcards.reviewNextTomorrow');
+    }
+
+    return t('flashcards.reviewNextDate', {
+      date: dateFormat.format(new Date(day * DAY_MS)),
+      days: away
+    });
+  };
+
+  return (
+    <Dialog open={open} onClose={onClose} maxWidth="xs" fullWidth>
+      <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>
+        {t('flashcards.reviewScheduleTitle')}
+      </DialogTitle>
+      <IconButton
+        aria-label={t('flashcards.close')}
+        onClick={onClose}
+        sx={{ position: 'absolute', top: 12, right: 12 }}
+      >
+        <CloseOutlined />
+      </IconButton>
+      <DialogContent sx={{ pt: 0, overscrollBehavior: 'contain' }}>
+        {days.length === 0 && (
+          <Typography color="text.secondary">{t('flashcards.reviewScheduleEmpty')}</Typography>
+        )}
+        <Box component="ol" sx={{ listStyle: 'none', m: 0, p: 0 }}>
+          {days.map((item, index) => (
+            <Box
+              component="li"
+              key={item.day}
+              sx={{ display: 'flex', alignItems: 'stretch', gap: 2 }}
+            >
+              {/* The dot sits on a line that runs down to the next day. */}
+              <Box
+                aria-hidden
+                sx={{ display: 'flex', flexDirection: 'column', alignItems: 'center', width: 12 }}
+              >
+                <Box
+                  sx={{
+                    width: 12,
+                    height: 12,
+                    mt: 1.25,
+                    borderRadius: '50%',
+                    flexShrink: 0,
+                    bgcolor: index === 0 ? 'primary.main' : 'grey.400'
+                  }}
+                />
+                {index < days.length - 1 && <Box sx={{ flex: 1, width: 2, bgcolor: 'divider' }} />}
+              </Box>
+              <Box
+                sx={{
+                  flex: 1,
+                  display: 'flex',
+                  alignItems: 'baseline',
+                  justifyContent: 'space-between',
+                  gap: 2,
+                  py: 0.75
+                }}
+              >
+                <Typography>{dayLabel(item.day)}</Typography>
+                <Typography sx={{ fontWeight: 700, fontVariantNumeric: 'tabular-nums' }}>
+                  {t('flashcards.reviewScheduleCount', { count: item.count })}
+                </Typography>
+              </Box>
+            </Box>
+          ))}
+        </Box>
+      </DialogContent>
+    </Dialog>
+  );
+}
