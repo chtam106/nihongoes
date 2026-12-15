@@ -149,7 +149,6 @@ export const flashcards = {
   reviewScheduleOpen: 'Lịch ôn',
   reviewScheduleTitle: 'Lịch ôn',
   reviewScheduleToday: 'Hôm nay',
-  reviewScheduleCount: '{count} card',
   reviewScheduleEmpty: 'Chưa có card nào trong danh sách ôn.',
   reviewStatListTitle: 'Toàn bộ danh sách',
   reviewStatTodayTitle: 'Hôm nay',

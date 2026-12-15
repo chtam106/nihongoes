@@ -280,7 +280,8 @@ export function nextReview(
 
 /**
  * Cards per day from today on, earliest first. Cards due today or earlier count
- * as today. `include` limits it to some cards (one review page's kind).
+ * as today, and so do the cards already graded today (they moved to a later day, but were
+ * part of today's round). `include` limits it to some cards (one review page's kind).
  */
 export function reviewSchedule(
   store: ReviewStore,
@@ -294,6 +295,11 @@ export function reviewSchedule(
       const day = Math.max(card.due, today);
 
       counts.set(day, (counts.get(day) ?? 0) + 1);
+
+      // A card graded today has moved on, but it was part of today's round: keep it in today's count.
+      if (day > today && wasGradedOn(card, today)) {
+        counts.set(today, (counts.get(today) ?? 0) + 1);
+      }
     }
   }
 
