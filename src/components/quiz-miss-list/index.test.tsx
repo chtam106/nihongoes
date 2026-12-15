@@ -64,6 +64,7 @@ describe('QuizMissList', () => {
     );
 
     expect(screen.getByRole('heading', { name: 'Missed questions' })).toBeInTheDocument();
+    expect(screen.queryByText(/come back tomorrow/i)).not.toBeInTheDocument();
     const save = screen.getByRole('button', { name: 'Add to flashcards' });
     const prompt = screen.getByText('水');
 

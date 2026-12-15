@@ -84,7 +84,6 @@ export const flashcards = {
   reviewFlipHint: 'Click the card to flip it.',
   reviewHowTo:
     'Tap the card to flip it. Keys: Space flips, 1-2 pick, Z undoes, D reads aloud, C opens ChatGPT, G opens Google Translate. On a phone, swipe right for Got it, left for Not yet.',
-  missesQueued: 'Cards you got wrong come back tomorrow in',
   reviewDueBadge: '{count, plural, one {# card due today} other {# cards due today}}',
   reviewPoolSize: 'Daily maximum',
   reviewPoolSizeValue: '{count} cards',

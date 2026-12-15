@@ -10,7 +10,6 @@ import {
   EMPTY_REVIEW_STORE,
   FLASHCARD_REVIEWS_KEY,
   packPools,
-  recordMiss,
   releasePools,
   removeAllFromReview,
   removeCard,
@@ -67,21 +66,6 @@ export function useFlashcardReviews() {
   const grade = useCallback(
     (cardId: string, value: ReviewGrade) => {
       setStore((previous) => applyGrade(previous, cardId, value, dayNumber()));
-    },
-    [setStore]
-  );
-
-  const recordMisses = useCallback(
-    (cardIds: readonly string[]) => {
-      if (cardIds.length === 0) {
-        return;
-      }
-
-      setStore((previous) => {
-        const today = dayNumber();
-
-        return cardIds.reduce((next, cardId) => recordMiss(next, cardId, today), previous);
-      });
     },
     [setStore]
   );
@@ -151,7 +135,6 @@ export function useFlashcardReviews() {
     store,
     releasePools: releasePoolsOf,
     grade,
-    recordMisses,
     remove,
     add,
     addAll,
