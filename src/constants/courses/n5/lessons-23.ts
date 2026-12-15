@@ -37,7 +37,10 @@ export const n5Lesson23: Lesson = {
       partOfSpeech: 'verb',
       kanji: '引きます',
       romaji: 'hikimasu',
-      meaning: { en: 'to pull', vi: 'kéo' },
+      meaning: {
+        en: 'to pull',
+        vi: 'kéo (hành động kéo vật về phía mình)'
+      },
       ruby: [{ base: '引', reading: 'ひ' }]
     },
     {
