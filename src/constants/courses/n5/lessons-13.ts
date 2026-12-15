@@ -202,7 +202,10 @@ export const n5Lesson13: Lesson = {
       kana: '～ごろ',
       partOfSpeech: 'suffix',
       romaji: '~goro',
-      meaning: { en: 'around (time)', vi: 'khoảng (thời gian)' }
+      meaning: {
+        en: 'around (a specific time point)',
+        vi: 'khoảng (một mốc thời gian cụ thể)'
+      }
     },
     {
       kana: 'なにか',
