@@ -136,7 +136,10 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'あそびます',
       te: 'あそんで',
       nai: 'あそばない',
-      meaning: { en: 'play', vi: 'chơi' }
+      meaning: {
+        en: 'play games or sports, have fun',
+        vi: 'chơi trò chơi, chơi thể thao, đi chơi'
+      }
     },
     {
       dictionary: 'のむ',
