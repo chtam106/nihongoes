@@ -113,10 +113,13 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
   const levelIds = level?.lessons.map((lesson) => lesson.id) ?? [];
   const wholeLevel = levelIds.length > 0 && levelIds.every((id) => selected.has(id));
   const someOfLevel = levelIds.some((id) => selected.has(id));
-  const removeIds = levels
+  const pickedIds = levels
     .flatMap((item) => item.lessons)
-    .filter((lesson) => everything || selected.has(lesson.id))
+    .filter((lesson) => selected.has(lesson.id))
     .flatMap((lesson) => lesson.cardIds);
+  const removeIds = everything
+    ? levels.flatMap((item) => item.lessons).flatMap((lesson) => lesson.cardIds)
+    : pickedIds;
 
   const toggle = (id: string) => {
     setSelected((previous) => {
@@ -268,11 +271,11 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
           <Button
             variant="contained"
             color="error"
-            disabled={removeIds.length === 0}
+            disabled={pickedIds.length === 0}
             onClick={() => setConfirmOpen(true)}
             sx={{ textTransform: 'none' }}
           >
-            {t('flashcards.reviewRemoveAction', { count: removeIds.length })}
+            {t('flashcards.reviewRemoveAction', { count: pickedIds.length })}
           </Button>
         </DialogActions>
       </Dialog>
