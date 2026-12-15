@@ -199,7 +199,10 @@ export const n5Lesson19: Lesson = {
       kana: 'でも',
       partOfSpeech: 'conjunction',
       romaji: 'demo',
-      meaning: { en: 'but', vi: 'nhưng' }
+      meaning: {
+        en: 'but, however (often starts a sentence to introduce a contrast)',
+        vi: 'nhưng, tuy nhiên (thường đứng đầu câu để nêu ý trái ngược)'
+      }
     }
   ],
   phrases: [
