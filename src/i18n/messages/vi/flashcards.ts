@@ -142,8 +142,6 @@ export const flashcards = {
   reviewDoneTitle: 'Hoàn thành lượt ôn',
   reviewImportAlongGrammar: 'Ngữ pháp của bài cũng được thêm vào trang Ôn ngữ pháp.',
   reviewImportAlongVocab: 'Từ vựng của bài cũng được thêm vào trang Ôn từ vựng.',
-  reviewDueTodayLeft:
-    '{count, plural, =0 {Hôm nay đã ôn xong.} other {Hôm nay còn # card cần ôn.}}',
   reviewStatsOpen: 'Thống kê',
   reviewStatsTitle: 'Thống kê',
   reviewScheduleOpen: 'Lịch ôn',

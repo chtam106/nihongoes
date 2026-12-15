@@ -321,14 +321,25 @@ export function ReviewSession({
           <IconBadge>
             <EventAvailableOutlined />
           </IconBadge>
-          <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
-            {t('flashcards.reviewNothing')}
-          </Typography>
+          {reviewedToday === 0 && (
+            <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
+              {t('flashcards.reviewNothing')}
+            </Typography>
+          )}
+          {reviewedToday > 0 && (
+            <Box sx={{ width: '100%', maxWidth: 360 }}>
+              <DeckProgress
+                current={reviewedToday}
+                total={reviewedToday}
+                label={t('flashcards.reviewStatReviewed')}
+              />
+            </Box>
+          )}
           {/* The numbers (today, next review) are in the stats card under this one. */}
           {/* Practise today's cards (all, or only the missed ones) again; grades do not change the schedule. */}
           {/* The note sits in the same 360px column as the buttons, left-aligned, so it does not stick out. */}
           {practiceTodayButton && (
-            <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360 }}>
+            <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360, mt: 3 }}>
               {practiceMissedTodayButton}
               {practiceTodayButton}
               <HintText sx={{ textAlign: 'left' }}>{t('flashcards.reviewPracticeNote')}</HintText>
