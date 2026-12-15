@@ -5,7 +5,6 @@ import type { Locale } from '@/i18n/translations.ts';
 import type { QuizSegmentResult } from '@/components/quiz-progress-bar';
 import type { QuizMiss } from '@/components/quiz-miss-list';
 import { grammarCardId } from '@/constants/flashcards/collections.ts';
-import { useReviewMissedCards } from '@/features/flashcards/use-review-missed-cards.ts';
 import { createGrammarSession, type GrammarQuestion, type GrammarSession } from './grammar-quiz.ts';
 
 function grammarChoice(question: GrammarQuestion, optionId: string) {
@@ -69,8 +68,6 @@ export function useGrammarQuiz({ lesson, level, locale }: UseGrammarQuizOptions)
   const [finished, setFinished] = useState(false);
 
   const isLast = total > 0 && questionNumber >= total - 1;
-
-  useReviewMissedCards(misses);
 
   const handleSelect = (optionId: string) => {
     if (finished || answeredCorrectly || wrongIds.includes(optionId)) {

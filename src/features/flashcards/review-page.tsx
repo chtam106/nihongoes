@@ -279,7 +279,7 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
                 {t(REVIEW_KIND_IMPORT_KEYS[kind])}
               </Button>
             )}
-            {/* Some of the chart is on the list (a quiz miss, a removed card): offer the rest. */}
+            {/* Some of the chart is on the list: offer the rest. */}
             {chartId && missingChartIds.length > 0 && (
               <Button
                 startIcon={<PlaylistAddOutlined />}
