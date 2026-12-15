@@ -209,18 +209,6 @@ function FlashcardFace({
       />
     );
 
-    // A radical variant (亻) says it is a variant form, without naming the radical.
-    if (item.variantOf) {
-      return (
-        <Stack spacing={1} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
-          {headword}
-          <Typography variant="body1" color="text.secondary">
-            {t('flashcards.radicalVariant')}
-          </Typography>
-        </Stack>
-      );
-    }
-
     return headword;
   }
 
