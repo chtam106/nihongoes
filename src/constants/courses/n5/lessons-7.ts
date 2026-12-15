@@ -225,7 +225,7 @@ export const n5Lesson7: Lesson = {
       partOfSpeech: 'noun',
       kanji: '切符',
       romaji: 'kippu',
-      meaning: { en: 'ticket', vi: 'vé' },
+      meaning: { en: 'transport ticket', vi: 'vé tàu, xe' },
       ruby: [
         { base: '切', reading: 'きっ' },
         { base: '符', reading: 'ぷ' }

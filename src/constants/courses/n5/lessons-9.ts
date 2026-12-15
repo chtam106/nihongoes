@@ -254,7 +254,7 @@ export const n5Lesson9: Lesson = {
       kana: 'チケット',
       partOfSpeech: 'noun',
       romaji: 'chiketto',
-      meaning: { en: 'ticket', vi: 'vé' }
+      meaning: { en: 'event ticket', vi: 'vé tham dự sự kiện' }
     },
     {
       kana: 'じかん',
