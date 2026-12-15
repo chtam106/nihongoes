@@ -278,6 +278,28 @@ export function nextReview(
   return count > 0 ? { day, count } : null;
 }
 
+/**
+ * Cards per day from today on, earliest first. Cards due today or earlier count
+ * as today. `include` limits it to some cards (one review page's kind).
+ */
+export function reviewSchedule(
+  store: ReviewStore,
+  today: number,
+  include: (cardId: string) => boolean = () => true
+): { day: number; count: number }[] {
+  const counts = new Map<number, number>();
+
+  for (const [id, card] of Object.entries(store.cards)) {
+    if (include(id)) {
+      const day = Math.max(card.due, today);
+
+      counts.set(day, (counts.get(day) ?? 0) + 1);
+    }
+  }
+
+  return [...counts.entries()].sort(([a], [b]) => a - b).map(([day, count]) => ({ day, count }));
+}
+
 /** Not remembered yet: graded "again" (or missed in a quiz) and not remembered since. */
 export function isMissed(card: ReviewCard) {
   return card.missed === true;

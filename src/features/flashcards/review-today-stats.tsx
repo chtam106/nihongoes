@@ -92,11 +92,7 @@ type ReviewTodayStatsProps = {
   left: number;
   /** Of the cards graded today, those whose last grade was Chưa nhớ. */
   missed: number;
-  /** The next day with cards (its `dayNumber`, days from today, card count), or null. */
-  next: { day: number; days: number; count: number } | null;
 };
-
-const DAY_MS = 24 * 60 * 60 * 1000;
 
 /** Dot colors of the remembered and missed rows. */
 const TODAY_PARTS = ['success.main', 'error.main'] as const;
@@ -111,10 +107,9 @@ export function ReviewTodayStats({
   breakdown,
   reviewed,
   left,
-  missed,
-  next
+  missed
 }: ReviewTodayStatsProps) {
-  const { t, locale } = useTranslation();
+  const { t } = useTranslation();
   const today = reviewed + left;
   const remembered = reviewed - missed;
 
@@ -182,28 +177,6 @@ export function ReviewTodayStats({
           color={left > 0 ? 'primary.main' : 'text.primary'}
         />
       </ReviewStatGroup>
-      {/* What comes next: the day, then how many cards. */}
-      {next && (
-        <ReviewStatGroup title={t('flashcards.reviewNextTitle')}>
-          <ReviewStatRow
-            value={
-              next.days === 1
-                ? t('flashcards.reviewNextTomorrow')
-                : t('flashcards.reviewNextDate', {
-                    date: new Intl.DateTimeFormat(locale, {
-                      day: 'numeric',
-                      month: 'numeric',
-                      // A day number counts UTC midnights, so read it back in UTC.
-                      timeZone: 'UTC'
-                    }).format(new Date(next.day * DAY_MS)),
-                    days: next.days
-                  })
-            }
-            label={t('flashcards.reviewNextDay')}
-          />
-          <ReviewStatRow value={next.count} label={t('flashcards.reviewNextCount')} />
-        </ReviewStatGroup>
-      )}
     </Box>
   );
 }
