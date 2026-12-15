@@ -243,14 +243,14 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
         {/* The tips are about grading cards: shown once the list has some. */}
         {ready && started && (
           <Stack spacing={0.5}>
+            {/* From lg the shortcuts sit in the side panel; the flip tip stays. */}
+            <HintText sx={{ display: { xs: 'none', lg: 'flex' } }}>
+              {t('flashcards.reviewFlipHint')}
+            </HintText>
             <HintText>{t('flashcards.reviewIntro')}</HintText>
             {/* From lg the side panel lists the shortcuts. */}
             <HintText sx={{ display: { xs: 'flex', lg: 'none' } }}>
               {t('flashcards.reviewHowTo')}
-            </HintText>
-            {/* From lg the shortcuts sit in the side panel; the flip tip stays. */}
-            <HintText sx={{ display: { xs: 'none', lg: 'flex' } }}>
-              {t('flashcards.reviewFlipHint')}
             </HintText>
           </Stack>
         )}
