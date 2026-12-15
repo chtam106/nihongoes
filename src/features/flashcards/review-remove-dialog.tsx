@@ -60,6 +60,7 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
   const [selected, setSelected] = useState<ReadonlySet<string>>(new Set());
   const [levelKey, setLevelKey] = useState('');
   const [confirmOpen, setConfirmOpen] = useState(false);
+  const [everything, setEverything] = useState(false);
 
   // Each lesson lists only its cards that are on the review list; a card shows under one lesson.
   const levels = useMemo<LevelSection[]>(() => {
@@ -114,7 +115,7 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
   const someOfLevel = levelIds.some((id) => selected.has(id));
   const removeIds = levels
     .flatMap((item) => item.lessons)
-    .filter((lesson) => selected.has(lesson.id))
+    .filter((lesson) => everything || selected.has(lesson.id))
     .flatMap((lesson) => lesson.cardIds);
 
   const toggle = (id: string) => {
@@ -150,14 +151,19 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
   const allIds = levels.flatMap((item) => item.lessons);
 
   const handleRemoveAll = () => {
-    setSelected(new Set(allIds.map((lesson) => lesson.id)));
+    setEverything(true);
     setConfirmOpen(true);
+  };
+
+  const closeConfirm = () => {
+    setConfirmOpen(false);
+    setEverything(false);
   };
 
   const handleRemove = () => {
     removeAll(removeIds);
     notifyReviewRemoved(removeIds.length);
-    setConfirmOpen(false);
+    closeConfirm();
     onClose();
     onRemoved?.();
   };
@@ -270,7 +276,7 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
           </Button>
         </DialogActions>
       </Dialog>
-      <Dialog open={confirmOpen} onClose={() => setConfirmOpen(false)} maxWidth="xs" fullWidth>
+      <Dialog open={confirmOpen} onClose={closeConfirm} maxWidth="xs" fullWidth>
         <DialogTitle sx={{ fontWeight: 600 }}>
           {t('flashcards.reviewRemoveConfirmTitle')}
         </DialogTitle>
@@ -280,7 +286,7 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
           </DialogContentText>
         </DialogContent>
         <DialogActions sx={{ px: 3, pb: 2 }}>
-          <Button onClick={() => setConfirmOpen(false)} sx={{ textTransform: 'none' }}>
+          <Button onClick={closeConfirm} sx={{ textTransform: 'none' }}>
             {t('flashcards.cancel')}
           </Button>
           <Button
