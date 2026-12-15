@@ -130,7 +130,9 @@ export const flashcards = {
   reviewRemoveConfirmBody:
     '{count, plural, one {# card will be removed from your review list and its progress lost.} other {# cards will be removed from your review list and their progress lost.}}',
   reviewRemoveConfirm: 'Remove',
-  reviewUndo: 'Undo',
+  reviewRemoveOneTitle: 'Remove this card?',
+  reviewRemoveOneBody: 'This card will be removed from your review list and its progress lost.',
+  reviewUndo: 'Previous card',
   studyShortcuts: 'Keyboard shortcuts',
   shortcutSpace: 'Space',
   shortcutFlip: 'Flip the card',
