@@ -348,19 +348,13 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
                 <IconBadge>
                   <EventRepeatOutlined />
                 </IconBadge>
-                <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
-                  {t(
-                    reviewedToday > 0
-                      ? 'flashcards.reviewDueTodayLeft'
-                      : 'flashcards.reviewDueToday',
-                    { count: dueIds.length }
-                  )}
-                </Typography>
-                {reviewedToday > 0 && (
-                  <Box sx={{ width: '100%', maxWidth: 360 }}>
-                    <DeckProgress current={reviewedToday} total={reviewedToday + dueIds.length} />
-                  </Box>
-                )}
+                <Box sx={{ width: '100%', maxWidth: 360 }}>
+                  <DeckProgress
+                    current={reviewedToday}
+                    total={reviewedToday + dueIds.length}
+                    label={t('flashcards.reviewStatReviewed')}
+                  />
+                </Box>
                 <Button
                   variant="contained"
                   size="large"
