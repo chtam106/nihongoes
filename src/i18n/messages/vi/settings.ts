@@ -5,5 +5,6 @@ export const settings = {
   showFurigana: 'Furigana',
   allowTts: 'Đọc văn bản',
   showTranslation: 'Ẩn / hiện bản dịch',
-  showTranslationsByDefault: 'Mặc định hiện bản dịch'
+  showTranslationsByDefault: 'Mặc định hiện bản dịch',
+  showReviewReminder: 'Nhắc ôn tập hằng ngày'
 };

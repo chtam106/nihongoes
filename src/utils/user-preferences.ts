@@ -8,6 +8,7 @@ export type UserPreferences = {
   allowTts: boolean;
   showTranslation: boolean;
   showTranslationsByDefault: boolean;
+  showReviewReminder: boolean;
 };
 
 export const DEFAULT_USER_PREFERENCES: UserPreferences = {
@@ -16,7 +17,8 @@ export const DEFAULT_USER_PREFERENCES: UserPreferences = {
   showFurigana: true,
   allowTts: true,
   showTranslation: true,
-  showTranslationsByDefault: false
+  showTranslationsByDefault: false,
+  showReviewReminder: true
 };
 
 const USER_PREFERENCES_KEY = storageKey('USER_PREFERENCES');
@@ -50,7 +52,11 @@ function sanitizeUserPreferences(value: unknown): UserPreferences {
     showTranslationsByDefault:
       typeof record.showTranslationsByDefault === 'boolean'
         ? record.showTranslationsByDefault
-        : DEFAULT_USER_PREFERENCES.showTranslationsByDefault
+        : DEFAULT_USER_PREFERENCES.showTranslationsByDefault,
+    showReviewReminder:
+      typeof record.showReviewReminder === 'boolean'
+        ? record.showReviewReminder
+        : DEFAULT_USER_PREFERENCES.showReviewReminder
   };
 }
 

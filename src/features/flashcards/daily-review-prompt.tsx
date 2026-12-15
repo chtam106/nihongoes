@@ -1,7 +1,8 @@
 'use client';
 
+import CloseOutlined from '@mui/icons-material/CloseOutlined';
 import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
-import { Box, Button, Dialog, Stack, Typography } from '@mui/material';
+import { Box, Button, Dialog, IconButton, Stack, Typography } from '@mui/material';
 import { IconBadge } from '@/components/icon-badge';
 import { LocaleLink } from '@/components/locale-link';
 import { REVIEW_KINDS, REVIEW_KIND_PATHS } from '@/constants/flashcards/review-kinds.ts';
@@ -10,6 +11,7 @@ import { dayNumber, promptDueCardIds, REVIEW_PROMPT_DAY_KEY } from '@/constants/
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { usePathname } from '@/i18n/navigation.tsx';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { useIsClient } from '@/utils/use-is-client.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 
@@ -54,8 +56,8 @@ export function DailyReviewPrompt() {
       )
     : 0;
   const [promptDay, setPromptDay] = usePersistentState(REVIEW_PROMPT_DAY_KEY, 0, sanitizeDay);
-  const open = total > 0 && promptDay !== today;
-
+  const [preferences, setPreferences] = useUserPreferences();
+  const open = total > 0 && promptDay !== today && preferences.showReviewReminder;
   const close = () => {
     setPromptDay(today);
   };
@@ -70,6 +72,13 @@ export function DailyReviewPrompt() {
       aria-describedby="daily-review-prompt-count"
       slotProps={{ paper: { sx: { borderRadius: 4, m: 2 } } }}
     >
+      <IconButton
+        aria-label={t('flashcards.close')}
+        onClick={close}
+        sx={{ position: 'absolute', top: 12, right: 12 }}
+      >
+        <CloseOutlined />
+      </IconButton>
       <Stack spacing={3} sx={{ p: { xs: 3, sm: 4 }, alignItems: 'center', textAlign: 'center' }}>
         <IconBadge>
           <EventRepeatOutlined />
@@ -108,10 +117,13 @@ export function DailyReviewPrompt() {
           </Button>
           <Button
             size="large"
-            onClick={close}
+            onClick={() => {
+              setPreferences({ ...preferences, showReviewReminder: false });
+              close();
+            }}
             sx={{ minHeight: 48, color: 'text.secondary', textTransform: 'none' }}
           >
-            {t('flashcards.reviewLater')}
+            {t('flashcards.reviewPromptNever')}
           </Button>
         </Stack>
       </Stack>
