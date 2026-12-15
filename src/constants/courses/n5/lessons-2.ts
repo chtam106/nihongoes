@@ -1553,7 +1553,7 @@ export const n5Lesson2: Lesson = {
           kana: 'はさみ',
           partOfSpeech: 'noun',
           romaji: 'hasami',
-          meaning: { en: 'scissors', vi: 'cái kéo' }
+          meaning: { en: 'scissors', vi: 'cái kéo, cây kéo' }
         },
         {
           kana: 'のり',

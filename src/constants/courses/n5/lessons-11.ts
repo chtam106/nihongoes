@@ -456,7 +456,10 @@ export const n5Lesson11: Lesson = {
       kana: 'かしこまりました。',
       partOfSpeech: 'expression',
       romaji: 'Kashikomarimashita.',
-      meaning: { en: 'Certainly. / Understood (polite).', vi: 'Vâng, tôi đã rõ ạ.' }
+      meaning: {
+        en: 'Certainly. / Understood (very formal, accepting a request and confirming you will carry it out).',
+        vi: 'Vâng, tôi đã rõ ạ. (Cách nói rất trang trọng, nhận lời và sẽ làm theo yêu cầu.)'
+      }
     },
     {
       kana: 'いい おてんきですね。',
