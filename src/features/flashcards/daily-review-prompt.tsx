@@ -23,25 +23,38 @@ function sanitizeDay(value: unknown): number {
 const REVIEW_PATHS = [routes.review, ...REVIEW_KINDS.map((kind) => REVIEW_KIND_PATHS[kind])];
 
 /**
- * The due counts read once, when the page first loads in the browser. Later
- * changes in the same page load (adding a card, moving to another page) never
- * reopen the prompt; the next full load reads it again.
+ * The day and due count are read once when the page first loads. Later page
+ * renders never check again, and the prompt stays closed on review routes.
  */
-let dueAtPageOpen: number | null = null;
+type PromptSnapshot = {
+  day: number;
+  due: number;
+};
 
-function readDueAtPageOpen(read: () => number) {
-  if (dueAtPageOpen === null) {
-    dueAtPageOpen = read();
+let promptAtPageOpen: PromptSnapshot | null = null;
+
+export function readPromptAtPageOpen(read: () => PromptSnapshot): PromptSnapshot {
+  if (promptAtPageOpen === null) {
+    promptAtPageOpen = read();
   }
 
-  return dueAtPageOpen;
+  return promptAtPageOpen;
+}
+
+export function shouldOpenDailyReviewPrompt(
+  pathname: string,
+  prompt: PromptSnapshot,
+  promptDay: number,
+  showReminder: boolean
+) {
+  return (
+    !REVIEW_PATHS.includes(pathname) && prompt.due > 0 && promptDay !== prompt.day && showReminder
+  );
 }
 
 /**
- * Once a day, on the first page opened, say how many flashcards are due and
- * offer one button to the review hub (`/review`), which lists the parts due. Checked only once, when the page loads: shown only when
- * cards from before today are due then, and never when the page opened on a
- * review page itself.
+ * Once a day, say how many flashcards are due and offer one button to the
+ * review hub (`/review`), which lists the parts due. Never open on a review page.
  */
 export function DailyReviewPrompt() {
   const { t } = useTranslation();
@@ -50,16 +63,22 @@ export function DailyReviewPrompt() {
   const { store } = useFlashcardReviews();
   const today = dayNumber();
   // Read the stored list only once it is the browser's, not the server's empty copy.
-  const total = isClient
-    ? readDueAtPageOpen(() =>
-        REVIEW_PATHS.includes(pathname) ? 0 : promptDueCardIds(store, today).length
-      )
-    : 0;
+  const prompt = isClient
+    ? readPromptAtPageOpen(() => ({
+        day: today,
+        due: REVIEW_PATHS.includes(pathname) ? 0 : promptDueCardIds(store, today).length
+      }))
+    : { day: 0, due: 0 };
   const [promptDay, setPromptDay] = usePersistentState(REVIEW_PROMPT_DAY_KEY, 0, sanitizeDay);
   const [preferences, setPreferences] = useUserPreferences();
-  const open = total > 0 && promptDay !== today && preferences.showReviewReminder;
+  const open = shouldOpenDailyReviewPrompt(
+    pathname,
+    prompt,
+    promptDay,
+    preferences.showReviewReminder
+  );
   const close = () => {
-    setPromptDay(today);
+    setPromptDay(prompt.day);
   };
 
   return (
@@ -96,10 +115,10 @@ export function DailyReviewPrompt() {
           <Typography id="daily-review-prompt-count" variant="body1" color="text.secondary">
             {/* Two lines: the count, then the nudge. */}
             <Box component="span" sx={{ display: 'block' }}>
-              {t('flashcards.reviewPromptBody', { count: total })}
+              {t('flashcards.reviewPromptBody', { count: prompt.due })}
             </Box>
             <Box component="span" sx={{ display: 'block' }}>
-              {t('flashcards.reviewPromptNudge', { count: total })}
+              {t('flashcards.reviewPromptNudge', { count: prompt.due })}
             </Box>
           </Typography>
         </Stack>
