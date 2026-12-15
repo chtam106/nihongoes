@@ -120,6 +120,7 @@ export const flashcards = {
   reviewRemoveTitle: 'Xóa khỏi danh sách ôn tập',
   reviewRemoveLead:
     'Chọn các bài muốn bỏ khỏi danh sách này. Tiến độ ôn của các card trong bài sẽ mất.',
+  reviewRemoveEverything: 'Xóa toàn bộ',
   reviewRemoveAction: '{count, plural, =0 {Xóa} other {Xóa # card}}',
   reviewRemoveConfirmTitle: 'Xóa các card này?',
   reviewRemoveConfirmBody: '{count} card sẽ bị xóa khỏi danh sách ôn tập và mất tiến độ ôn.',

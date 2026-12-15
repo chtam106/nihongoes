@@ -147,6 +147,13 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
     });
   };
 
+  const allIds = levels.flatMap((item) => item.lessons);
+
+  const handleRemoveAll = () => {
+    setSelected(new Set(allIds.map((lesson) => lesson.id)));
+    setConfirmOpen(true);
+  };
+
   const handleRemove = () => {
     removeAll(removeIds);
     notifyReviewRemoved(removeIds.length);
@@ -241,6 +248,14 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
           </Stack>
         </DialogContent>
         <DialogActions sx={{ px: 3, pb: 2 }}>
+          <Button
+            color="error"
+            disabled={allIds.length === 0}
+            onClick={handleRemoveAll}
+            sx={{ textTransform: 'none', mr: 'auto' }}
+          >
+            {t('flashcards.reviewRemoveEverything')}
+          </Button>
           <Button onClick={onClose} sx={{ textTransform: 'none' }}>
             {t('flashcards.cancel')}
           </Button>

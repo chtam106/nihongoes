@@ -124,6 +124,7 @@ export const flashcards = {
   reviewRemoveTitle: 'Remove from review list',
   reviewRemoveLead:
     'Pick the lessons to take off this list. Review progress of their cards is lost.',
+  reviewRemoveEverything: 'Remove all',
   reviewRemoveAction: '{count, plural, =0 {Remove} one {Remove # card} other {Remove # cards}}',
   reviewRemoveConfirmTitle: 'Remove these cards?',
   reviewRemoveConfirmBody:
