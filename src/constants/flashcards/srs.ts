@@ -38,15 +38,15 @@ export type ReviewCard = {
    */
   planned?: number;
   /**
-   * Not remembered: graded "again" or missed in a quiz, and not remembered
-   * since. A card added to the list but never reviewed is not missed. `false`
+   * Not remembered: graded "again" (or missed in an older quiz), and not
+   * remembered since. A card added to the list but never reviewed is not missed. `false`
    * marks a card added for a later day (a grammar card following its point),
    * so older stores' rule (due after the last review = missed) leaves it alone.
    */
   missed?: boolean;
   /**
-   * Day the learner last graded it on a review page (Đã nhớ or Chưa nhớ). A quiz miss
-   * schedules it the same way but is not a review, so it leaves this as it was.
+   * Day the learner last graded it on a review page (Đã nhớ or Chưa nhớ). Older quiz
+   * misses were not reviews, so they left this as it was.
    */
   graded?: number;
   /**
@@ -154,8 +154,8 @@ export function applyGrade(
 }
 
 /**
- * A quiz answer was wrong: treat it like "again", so the card comes back
- * tomorrow. Unlike a review grade it does not use up one of today's new cards.
+ * Model legacy quiz miss scheduling for review-store tests. Unlike a review
+ * grade it does not use up one of today's new cards.
  */
 export function recordMiss(store: ReviewStore, cardId: string, today: number): ReviewStore {
   const previous = store.cards[cardId];
