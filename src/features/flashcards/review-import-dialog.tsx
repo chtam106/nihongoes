@@ -350,7 +350,7 @@ export function ReviewImportDialog({
           onClick={handleAdd}
           sx={{ textTransform: 'none' }}
         >
-          {t('flashcards.reviewImportAdd')}
+          {t('flashcards.reviewImportAction', { count: newCardIds.length })}
         </Button>
       </DialogActions>
     </Dialog>
