@@ -31,7 +31,7 @@ export const kanji = {
   onReadingDesc:
     "On'yomi (音読み) is the reading borrowed from Chinese, usually used in compound words, e.g. 三月 (さんがつ, March).",
   kunReadingDesc:
-    "Kun'yomi (訓読み) is the native Japanese reading, used when the kanji stands alone or takes kana endings, e.g. 三つ (みっつ, three items).",
+    "Kun'yomi (訓読み) is the native Japanese reading, usually used when the kanji takes kana endings, e.g. 三つ (みっつ, three items). A kanji standing alone can read with kun'yomi (山 - やま) or on'yomi (三 - さん).",
   readingScriptNote:
     "By convention the readings list writes on'yomi in katakana (シュ) and kun'yomi in hiragana (さけ). Example words show furigana in hiragana, so the same on'yomi can look like シュ in the list but しゅ in a word.",
   examples: 'Example words',
