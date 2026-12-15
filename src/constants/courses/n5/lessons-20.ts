@@ -206,7 +206,10 @@ export const n5Lesson20: Lesson = {
       partOfSpeech: 'particle',
       meaningPartOfSpeech: { en: 'conjunction', vi: 'conjunction' },
       romaji: '~kedo',
-      meaning: { en: 'but (informal, = が)', vi: 'nhưng (thân mật, = が)' }
+      meaning: {
+        en: 'but, though (informal, joins contrasting clauses)',
+        vi: 'nhưng mà (cách nói thân mật, nối hai ý trái ngược)'
+      }
     }
   ],
   phrases: [
