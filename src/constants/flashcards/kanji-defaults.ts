@@ -94,7 +94,15 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
           }
 
           seen.add(id);
-          collectionCards.push(card);
+          // A kanji that is also a word on its own shows only that word card, so the deck has no duplicate.
+          const standalone = entry.examples.some(
+            (example) => example.parts.length === 1 && example.parts[0].text === entry.char
+          );
+
+          if (!standalone) {
+            collectionCards.push(card);
+          }
+
           const related: string[] = [];
 
           for (const example of entry.examples) {
