@@ -29,7 +29,10 @@ export const n5Lesson12: Lesson = {
       partOfSpeech: 'adjective',
       kanji: '近い',
       romaji: 'chikai',
-      meaning: { en: 'near, close', vi: 'gần' },
+      meaning: {
+        en: 'near, close (in place or time)',
+        vi: 'gần (địa điểm hoặc thời gian)'
+      },
       ruby: [{ base: '近', reading: 'ちか' }]
     },
     {

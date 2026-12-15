@@ -355,7 +355,7 @@ export const n5Lesson10: Lesson = {
       meaningPartOfSpeech: { en: 'adverb', vi: 'adjective' },
       kanji: '近く',
       romaji: 'chikaku',
-      meaning: { en: 'nearby, the vicinity', vi: 'ở gần, khu vực gần' },
+      meaning: { en: 'nearby, the surrounding area', vi: 'ở gần, khu vực lân cận' },
       ruby: [{ base: '近', reading: 'ちか' }]
     },
     {
