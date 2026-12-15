@@ -19,8 +19,9 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 export function ReviewScheduleDialog({ days, today, open, onClose }: ReviewScheduleDialogProps) {
   const { t, locale } = useTranslation();
   const dateFormat = new Intl.DateTimeFormat(locale, {
-    day: 'numeric',
-    month: 'numeric',
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric',
     // A day number counts UTC midnights, so read it back in UTC.
     timeZone: 'UTC'
   });
@@ -36,10 +37,7 @@ export function ReviewScheduleDialog({ days, today, open, onClose }: ReviewSched
       return t('flashcards.reviewNextTomorrow');
     }
 
-    return t('flashcards.reviewNextDate', {
-      date: dateFormat.format(new Date(day * DAY_MS)),
-      days: away
-    });
+    return dateFormat.format(new Date(day * DAY_MS));
   };
 
   return (
