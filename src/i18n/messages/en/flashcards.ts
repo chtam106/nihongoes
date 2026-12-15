@@ -154,7 +154,6 @@ export const flashcards = {
   reviewScheduleOpen: 'Schedule',
   reviewScheduleTitle: 'Review schedule',
   reviewScheduleToday: 'Today',
-  reviewScheduleCount: '{count, plural, one {# card} other {# cards}}',
   reviewScheduleEmpty: 'No cards on the review list yet.',
   reviewStatListTitle: 'Whole list',
   reviewStatTodayTitle: 'Today',
