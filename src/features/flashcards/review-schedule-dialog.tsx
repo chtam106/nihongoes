@@ -70,16 +70,54 @@ export function ReviewScheduleDialog({ days, today, open, onClose }: ReviewSched
                 aria-hidden
                 sx={{ display: 'flex', flexDirection: 'column', alignItems: 'center', width: 12 }}
               >
+                {/* A blank text line gives this box the height of the text row; the line halves meet at the dot's center. */}
                 <Box
                   sx={{
-                    width: 12,
-                    height: 12,
-                    mt: 1.25,
-                    borderRadius: '50%',
-                    flexShrink: 0,
-                    bgcolor: index === 0 ? 'primary.main' : 'grey.400'
+                    position: 'relative',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    alignSelf: 'stretch',
+                    py: 0.75
                   }}
-                />
+                >
+                  <Typography component="span" sx={{ width: 0, overflow: 'hidden' }}>
+                    &nbsp;
+                  </Typography>
+                  {index > 0 && (
+                    <Box
+                      sx={{
+                        position: 'absolute',
+                        top: 0,
+                        height: '50%',
+                        width: 2,
+                        bgcolor: 'divider'
+                      }}
+                    />
+                  )}
+                  {index < days.length - 1 && (
+                    <Box
+                      sx={{
+                        position: 'absolute',
+                        top: '50%',
+                        bottom: 0,
+                        width: 2,
+                        bgcolor: 'divider'
+                      }}
+                    />
+                  )}
+                  <Box
+                    sx={{
+                      position: 'relative',
+                      top: 1,
+                      width: 12,
+                      height: 12,
+                      borderRadius: '50%',
+                      flexShrink: 0,
+                      bgcolor: index === 0 ? 'primary.main' : 'grey.400'
+                    }}
+                  />
+                </Box>
                 {index < days.length - 1 && <Box sx={{ flex: 1, width: 2, bgcolor: 'divider' }} />}
               </Box>
               <Box
