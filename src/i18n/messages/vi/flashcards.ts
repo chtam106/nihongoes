@@ -66,7 +66,7 @@ export const flashcards = {
   reviewHubNotStarted: 'Chưa có card nào trong danh sách ôn.',
   reviewHubDueGroup: 'Cần ôn hôm nay',
   reviewHubLaterGroup: 'Chưa đến hạn',
-  reviewLater: 'Để sau',
+  reviewPromptNever: 'Không nhắc lại',
   reviewVocabTitle: 'Ôn từ vựng',
   reviewKanjiTitle: 'Ôn kanji',
   reviewRadicalTitle: 'Ôn bộ thủ',
