@@ -131,7 +131,7 @@ export const n5Lesson8: Lesson = {
       romaji: 'furui',
       meaning: {
         en: 'old (not used for a person\u0027s age)',
-        vi: 'cũ (không dùng khi nói về tuổi tác của một người)'
+        vi: 'cũ (đồ vật, nhà cửa)'
       },
       ruby: [{ base: '古', reading: 'ふる' }]
     },
