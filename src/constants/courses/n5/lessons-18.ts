@@ -34,8 +34,8 @@ export const n5Lesson18: Lesson = {
       kanji: '弾きます',
       romaji: 'hikimasu',
       meaning: {
-        en: 'to play (a stringed instrument or piano)',
-        vi: 'chơi (nhạc cụ, piano, v.v.)'
+        en: 'to play a musical instrument (e.g. piano)',
+        vi: 'chơi nhạc cụ (như đàn piano)'
       },
       ruby: [{ base: '弾', reading: 'ひ' }]
     },
@@ -1764,7 +1764,10 @@ export const n5Lesson18: Lesson = {
           partOfSpeech: 'verb',
           kanji: '引く',
           romaji: 'hiku',
-          meaning: { en: 'to pull', vi: 'kéo' },
+          meaning: {
+            en: 'to pull',
+            vi: 'kéo (hành động kéo vật về phía mình)'
+          },
           ruby: [{ base: '引', reading: 'ひ' }]
         },
         {

@@ -130,7 +130,10 @@ export const n5VerbGroup1Nai: VerbNaiRow[] = [
     naiStem: 'あそば',
     nai: 'ない',
     ta: 'あそんだ',
-    meaning: { en: 'play', vi: 'chơi' },
+    meaning: {
+      en: 'play games or sports, have fun',
+      vi: 'chơi trò chơi, chơi thể thao, đi chơi'
+    },
     lesson: 13
   },
   {
@@ -543,7 +546,16 @@ export const n5VerbGroup1Nai: VerbNaiRow[] = [
     meaning: { en: 'play (an instrument)', vi: 'chơi (nhạc cụ, pianô, v.v.)' },
     lesson: 18
   },
-  { naiStem: 'ひか', nai: 'ない', ta: 'ひいた', meaning: { en: 'pull', vi: 'kéo' }, lesson: 23 },
+  {
+    naiStem: 'ひか',
+    nai: 'ない',
+    ta: 'ひいた',
+    meaning: {
+      en: 'pull',
+      vi: 'kéo (hành động kéo vật về phía mình)'
+    },
+    lesson: 23
+  },
   { naiStem: 'ふら', nai: 'ない', ta: 'ふった', meaning: { en: 'rain', vi: 'mưa' }, lesson: 14 },
   {
     naiStem: 'まがら',

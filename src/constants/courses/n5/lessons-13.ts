@@ -18,7 +18,10 @@ export const n5Lesson13: Lesson = {
       partOfSpeech: 'verb',
       kanji: '遊びます',
       romaji: 'asobimasu',
-      meaning: { en: 'to play', vi: 'chơi' },
+      meaning: {
+        en: 'to play games or sports, have fun',
+        vi: 'chơi trò chơi, chơi thể thao, đi chơi'
+      },
       ruby: [{ base: '遊', reading: 'あそ' }]
     },
     {

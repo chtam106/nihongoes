@@ -5393,7 +5393,10 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
       },
       {
         char: '引',
-        meaning: { en: 'to pull; lead', vi: 'dẫn - kéo, lôi; dẫn dắt' },
+        meaning: {
+          en: 'to pull; lead',
+          vi: 'dẫn - kéo (hành động kéo vật về phía mình), lôi; dẫn dắt'
+        },
         onyomi: ['イン'],
         kunyomi: ['ひ.く'],
         parts: [
@@ -5406,7 +5409,10 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '引', reading: 'ひ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to pull, to draw', vi: 'kéo, rút ra; tra (từ điển)' }
+            meaning: {
+              en: 'to pull, to draw',
+              vi: 'kéo (hành động kéo vật về phía mình), rút ra; tra (từ điển)'
+            }
           },
           {
             parts: [

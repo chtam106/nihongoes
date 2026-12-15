@@ -232,7 +232,7 @@ export const n5Lesson8: Lesson = {
       partOfSpeech: 'adjective',
       kanji: '忙しい',
       romaji: 'isogashii',
-      meaning: { en: 'busy', vi: 'bận' },
+      meaning: { en: 'busy, having a lot to do', vi: 'bận rộn, có nhiều việc phải làm' },
       ruby: [{ base: '忙', reading: 'いそが' }]
     },
     {
