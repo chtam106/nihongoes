@@ -161,7 +161,6 @@ export const flashcards = {
   reviewStatReviewed: 'Đã ôn hôm nay',
   reviewStatLeft: 'Còn lại hôm nay',
   reviewNextTomorrow: 'Ngày mai',
-  reviewNextDate: '{date} (sau {days} ngày)',
   reviewedTodayOf: 'Đã ôn hôm nay: {count} / {total} card',
   reviewBack: 'Quay lại',
   reviewPracticeMissed: 'Luyện lại {count} card chưa nhớ',

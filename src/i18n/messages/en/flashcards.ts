@@ -166,7 +166,6 @@ export const flashcards = {
   reviewStatReviewed: 'Reviewed today',
   reviewStatLeft: 'Left today',
   reviewNextTomorrow: 'Tomorrow',
-  reviewNextDate: '{date} (in {days} days)',
   reviewedTodayOf: 'Reviewed today: {count} / {total}',
   reviewBack: 'Back',
   reviewPracticeMissed:
