@@ -333,7 +333,7 @@ export const n5Lesson9: Lesson = {
       partOfSpeech: 'noun',
       kanji: '妻',
       romaji: 'tsuma',
-      meaning: { en: 'my wife (also 家内)', vi: 'vợ của tôi (cũng 家内)' },
+      meaning: { en: 'my wife', vi: 'vợ tôi' },
       ruby: [{ base: '妻', reading: 'つま' }]
     },
     {
