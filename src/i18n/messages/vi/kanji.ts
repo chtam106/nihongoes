@@ -31,7 +31,7 @@ export const kanji = {
   onReadingDesc:
     'Âm ON (音読み) là âm đọc mượn từ tiếng Hán, thường dùng trong từ ghép, vd 三月 (さんがつ, tháng Ba).',
   kunReadingDesc:
-    'Âm KUN (訓読み) là âm đọc thuần Nhật, dùng khi chữ đứng riêng hoặc có đuôi kana, vd 三つ (みっつ, ba cái).',
+    'Âm KUN (訓読み) là âm đọc thuần Nhật, thường dùng khi chữ có đuôi kana, vd 三つ (みっつ, ba cái). Chữ đứng riêng có thể đọc bằng KUN (山 - やま) hoặc bằng ON (三 - さん).',
   readingScriptNote:
     'Theo quy ước, danh sách cách đọc viết âm ON bằng katakana (シュ) và âm KUN bằng hiragana (さけ). Từ ví dụ hiện furigana bằng hiragana, nên cùng một âm ON có thể trông là シュ trong danh sách nhưng しゅ trong từ.',
   examples: 'Từ ví dụ',
