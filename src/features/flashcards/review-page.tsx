@@ -287,7 +287,7 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
                 onClick={() => setImportOpen(true)}
                 sx={{ textTransform: 'none' }}
               >
-                {t(REVIEW_KIND_IMPORT_KEYS[kind])}
+                {t('flashcards.reviewButtonAdd')}
               </Button>
             )}
             {/* Some of the chart is on the list: offer the rest. */}

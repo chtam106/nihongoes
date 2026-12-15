@@ -119,7 +119,8 @@ export const flashcards = {
   reviewRemovedMany:
     '{count, plural, one {Removed # card from your review list} other {Removed # cards from your review list}}',
   reviewRemove: 'Remove from review list',
-  reviewRemoveOpen: 'Remove cards from the review list',
+  reviewRemoveOpen: 'Remove',
+  reviewButtonAdd: 'Add',
   reviewRemoveTitle: 'Remove from review list',
   reviewRemoveLead: 'Pick the cards to take off this list. Their review progress is lost.',
   reviewRemoveAll: 'Select all ({count})',
@@ -145,7 +146,7 @@ export const flashcards = {
   reviewImportAlongVocab: 'The lesson vocabulary is added to the vocabulary review page too.',
   reviewDueTodayLeft:
     '{count, plural, =0 {All done for today.} one {# card left today.} other {# cards left today.}}',
-  reviewStatsOpen: 'View statistics',
+  reviewStatsOpen: 'Statistics',
   reviewStatsTitle: 'Statistics',
   reviewStatListTitle: 'Whole list',
   reviewStatTodayTitle: 'Today',

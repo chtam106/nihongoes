@@ -115,7 +115,8 @@ export const flashcards = {
   reviewRemoved: 'Đã xóa khỏi danh sách ôn tập',
   reviewRemovedMany: 'Đã xóa {count} card khỏi danh sách ôn tập',
   reviewRemove: 'Xóa khỏi danh sách ôn tập',
-  reviewRemoveOpen: 'Xóa card khỏi danh sách ôn tập',
+  reviewRemoveOpen: 'Xóa',
+  reviewButtonAdd: 'Thêm',
   reviewRemoveTitle: 'Xóa khỏi danh sách ôn tập',
   reviewRemoveLead: 'Chọn các card muốn bỏ khỏi danh sách này. Tiến độ ôn của chúng sẽ mất.',
   reviewRemoveAll: 'Chọn tất cả ({count})',
@@ -140,7 +141,7 @@ export const flashcards = {
   reviewImportAlongVocab: 'Từ vựng của bài cũng được thêm vào trang Ôn từ vựng.',
   reviewDueTodayLeft:
     '{count, plural, =0 {Hôm nay đã ôn xong.} other {Hôm nay còn # card cần ôn.}}',
-  reviewStatsOpen: 'Xem thống kê',
+  reviewStatsOpen: 'Thống kê',
   reviewStatsTitle: 'Thống kê',
   reviewStatListTitle: 'Toàn bộ danh sách',
   reviewStatTodayTitle: 'Hôm nay',
