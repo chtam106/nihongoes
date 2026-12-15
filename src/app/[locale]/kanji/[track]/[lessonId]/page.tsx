@@ -12,7 +12,12 @@ import { KanjiReadingsNote } from '@/components/kanji-readings-note';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { PageContainer } from '@/components/page-container';
 import { ScrollButton } from '@/components/scroll-button';
-import { KANJI_BASE_PATH, kanjiLessonPath, kanjiTrackPath } from '@/constants/kanji/index.ts';
+import {
+  KANJI_BASE_PATH,
+  KANJI_SHOW_COMPONENTS,
+  kanjiLessonPath,
+  kanjiTrackPath
+} from '@/constants/kanji/index.ts';
 import { getKanjiLesson, getKanjiTrack } from '@/constants/kanji/tracks.ts';
 import { createMetadata } from '@/i18n/seo-meta.ts';
 import { primePageLocale } from '@/i18n/server.ts';
@@ -78,7 +83,7 @@ export default async function Page({ params }: PageProps<{ track: string; lesson
 
           <KanjiReadingsNote collapsible />
 
-          <KanjiComponentLegend collapsible />
+          {KANJI_SHOW_COMPONENTS && <KanjiComponentLegend collapsible />}
 
           <Stack spacing={5}>
             {lesson.kanji.map((entry, cardIndex) => (

@@ -17,6 +17,7 @@ import {
   formatExampleMeaning,
   formatKanjiMeaning,
   getRadicalByChar,
+  KANJI_SHOW_COMPONENTS,
   KANJI_SHOW_ON_KUN_READINGS,
   type KanjiComponent,
   type KanjiEntry,
@@ -308,7 +309,7 @@ function ComponentsRow({ entry }: ComponentsRowProps) {
           <PartChips parts={radicalParts} />
         </>
       )}
-      {otherParts.length > 0 && (
+      {KANJI_SHOW_COMPONENTS && otherParts.length > 0 && (
         <>
           <RowLabel>{t('kanji.componentsLabel')}</RowLabel>
           <PartChips parts={otherParts} />
@@ -384,7 +385,7 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
               width: { xs: 64, md: 112, lg: 136 },
               textAlign: 'center',
               fontWeight: 600,
-              fontSize: { xs: 56, md: 96, lg: 120 },
+              fontSize: { xs: 56, md: 80, lg: 104 },
               lineHeight: 1
             }}
           >

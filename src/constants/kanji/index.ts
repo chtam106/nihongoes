@@ -27,6 +27,9 @@ export const KANJI_BASE_PATH = '/kanji';
 /** Show the On/Kun reading rows on kanji cards and the readings explainer (set false to hide them). */
 export const KANJI_SHOW_ON_KUN_READINGS = true;
 
+/** Show the non-radical parts row and its lesson legend. */
+export const KANJI_SHOW_COMPONENTS = false;
+
 export const KANJI_RADICALS_PATH = `${KANJI_BASE_PATH}/radicals`;
 
 export const KANJI_RADICALS_QUIZ_PATH = `${KANJI_RADICALS_PATH}/quiz`;
