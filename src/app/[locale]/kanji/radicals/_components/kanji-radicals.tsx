@@ -33,7 +33,7 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { radicalAskContext } from '@/features/flashcards/study-menu.ts';
 import {
   formatRadicalComponentMeaning,
-  formatRadicalMeaning,
+  capitalizeHanViet,
   getRadicalStrokeIndex,
   groupRadicalsByStrokes,
   KANJI_BASE_PATH,
@@ -56,36 +56,24 @@ function sanitizeRadicalSort(value: unknown): RadicalSort {
 const PART_COLORS = {
   number: '#c2185b',
   char: '#1565c0',
-  variant: '#e65100',
-  meaning: '#2e7d32',
-  meaningNote: '#6a1b9a',
-  usage: '#0277bd'
+  variant: '#e65100'
 } as const;
 
-/** Illustrative usage count on the legend sample card (not real frequency data). */
-const LEGEND_SAMPLE_USAGE_COUNT = 42;
-
-/** A color-coded sample card + matching legend explaining each field of a radical card. */
+/** A sample card + color legend for the parts of a radical card that have no label. */
 function RadicalLegend() {
-  const { locale, t } = useTranslation();
+  const { t } = useTranslation();
   const [open, setOpen] = useState(false);
-  // 犬 has a combining variant (犭) and a component-sense note - every card field in one sample.
+  // 犬 has a combining variant (犭), so the sample shows every colored part.
   const sample = radicals.find((radical) => radical.char === '犬');
 
   if (!sample) {
     return null;
   }
 
-  const meaningPrimary = formatRadicalMeaning(sample, locale);
-  const meaningNote = formatRadicalComponentMeaning(sample, locale);
-
   const items = [
     { color: PART_COLORS.number, text: t('kanji.radicalsLegendNumber') },
     { color: PART_COLORS.char, text: t('kanji.radicalsLegendChar') },
-    { color: PART_COLORS.variant, text: t('kanji.radicalsLegendVariant') },
-    { color: PART_COLORS.meaning, text: t('kanji.radicalsLegendMeaning') },
-    { color: PART_COLORS.meaningNote, text: t('kanji.radicalsLegendMeaningNote') },
-    { color: PART_COLORS.usage, text: t('kanji.radicalsLegendUsage') }
+    { color: PART_COLORS.variant, text: t('kanji.radicalsLegendVariant') }
   ];
 
   return (
@@ -115,70 +103,13 @@ function RadicalLegend() {
         <Stack id="radical-legend-content" spacing={2} sx={{ mt: 2 }}>
           <Paper
             elevation={0}
-            sx={[
-              elevatedSurfaceSx,
-              {
-                position: 'relative',
-                p: 1.5,
-                display: 'flex',
-                gap: 1.5,
-                alignItems: 'flex-start',
-                alignSelf: 'flex-start',
-                minWidth: 220
-              }
-            ]}
+            sx={[elevatedSurfaceSx, { p: 2, alignSelf: 'stretch', maxWidth: 560 }]}
           >
-            <Typography
-              component="span"
-              sx={{
-                position: 'absolute',
-                top: 6,
-                left: 8,
-                zIndex: 1,
-                fontSize: 12,
-                lineHeight: 1,
-                fontWeight: 600,
-                color: PART_COLORS.number
-              }}
-            >
-              #{getRadicalStrokeIndex(sample)}
-            </Typography>
-            <Box sx={{ flexShrink: 0, textAlign: 'center', minWidth: 44, pt: 0.5 }}>
-              <Typography
-                lang="ja"
-                sx={{ fontWeight: 600, fontSize: 36, lineHeight: 1.1, color: PART_COLORS.char }}
-              >
-                {sample.char}
-              </Typography>
-              {sample.variants && (
-                <Typography
-                  lang="ja"
-                  variant="body2"
-                  sx={{ lineHeight: 1.2, color: PART_COLORS.variant }}
-                >
-                  {sample.variants.join(' ')}
-                </Typography>
-              )}
-            </Box>
-            <Box sx={{ minWidth: 0, pt: 0.5 }}>
-              <Typography variant="body1" sx={{ fontWeight: 600, color: PART_COLORS.meaning }}>
-                {meaningPrimary}
-              </Typography>
-              {meaningNote && (
-                <Typography
-                  variant="body2"
-                  sx={{ color: PART_COLORS.meaningNote, display: 'block' }}
-                >
-                  {meaningNote}
-                </Typography>
-              )}
-              <Typography
-                variant="caption"
-                sx={{ display: 'block', fontWeight: 600, color: PART_COLORS.usage }}
-              >
-                {t('kanji.radicalsUsageCount', { count: LEGEND_SAMPLE_USAGE_COUNT })}
-              </Typography>
-            </Box>
+            <RadicalCardContent
+              radical={sample}
+              index={getRadicalStrokeIndex(sample)}
+              colors={PART_COLORS}
+            />
           </Paper>
 
           <Stack spacing={1}>
@@ -215,7 +146,7 @@ type RadicalCardProps = {
 };
 
 function RadicalCard({ radical, index, highlighted, usageCount }: RadicalCardProps) {
-  const { locale, t } = useTranslation();
+  const { locale } = useTranslation();
 
   return (
     <SaveableCard
@@ -232,14 +163,7 @@ function RadicalCard({ radical, index, highlighted, usageCount }: RadicalCardPro
           elevatedSurfaceSx,
           {
             height: '100%',
-            // At least two lines of body text (2 x 24px) plus padding, so a
-            // one-line card is as tall as a card with a component meaning.
-            minHeight: 80,
-            position: 'relative',
             p: 2,
-            display: 'flex',
-            gap: 1.5,
-            alignItems: 'center',
             scrollMarginTop: { xs: 72, md: 88 },
             transition: 'outline-color 0.2s, background-color 0.2s'
           },
@@ -251,72 +175,135 @@ function RadicalCard({ radical, index, highlighted, usageCount }: RadicalCardPro
           }
         ]}
       >
-        <Typography
-          component="span"
-          sx={{
-            position: 'absolute',
-            top: 6,
-            left: 8,
-            zIndex: 1,
-            fontSize: 12,
-            lineHeight: 1,
-            fontWeight: 600,
-            color: 'text.secondary'
-          }}
-        >
-          #{index}
-        </Typography>
-        <Box sx={{ flexShrink: 0, textAlign: 'center', minWidth: 44 }}>
-          <Typography lang="ja" sx={{ fontWeight: 600, fontSize: 36, lineHeight: 1.1 }}>
-            {radical.char}
-          </Typography>
-          {radical.variants && (
-            <Typography lang="ja" variant="body2" color="text.secondary" sx={{ lineHeight: 1.2 }}>
-              {radical.variants.join(' ')}
-            </Typography>
-          )}
-        </Box>
-        <Box sx={{ minWidth: 0 }}>
-          <RadicalMeaning radical={radical} />
-          {typeof usageCount === 'number' && (
-            <Typography
-              variant="caption"
-              color="primary.main"
-              sx={{ display: 'block', fontWeight: 600 }}
-            >
-              {t('kanji.radicalsUsageCount', { count: usageCount })}
-            </Typography>
-          )}
-        </Box>
+        <RadicalCardContent radical={radical} index={index} usageCount={usageCount} />
       </Paper>
     </SaveableCard>
   );
 }
 
-type RadicalMeaningProps = {
+type RadicalCardColors = Partial<Record<keyof typeof PART_COLORS, string>>;
+
+type RadicalCardContentProps = {
   radical: Radical;
+  /** 1-based index in default stroke order (the tag in the top-right corner). */
+  index: number;
+  usageCount?: number;
+  /** Part colors, only on the legend sample card. */
+  colors?: RadicalCardColors;
 };
 
 /**
- * The radical's meaning. Bold primary from `formatRadicalMeaning`; optional
- * lighter `componentMeaning` line from `formatRadicalComponentMeaning`.
+ * The body of a radical card: the radical with its combining forms (to its right on a
+ * phone, under it in a left column from `md`), then `Label: text` lines: the Hán-Việt reading (Vietnamese only), the meaning
+ * and the sense as a building block (`formatRadicalComponentMeaning`).
  */
-function RadicalMeaning({ radical }: RadicalMeaningProps) {
-  const { locale } = useTranslation();
-  const primary = formatRadicalMeaning(radical, locale);
-  const note = formatRadicalComponentMeaning(radical, locale);
+function RadicalCardContent({ radical, index, usageCount, colors }: RadicalCardContentProps) {
+  const { locale, t } = useTranslation();
+  const meaning = radical.meaning[locale];
+  const hanViet = locale === 'vi' ? capitalizeHanViet(radical.hanViet) : undefined;
+  const componentMeaning = formatRadicalComponentMeaning(radical, locale);
 
   return (
-    <>
-      <Typography variant="body1" sx={{ fontWeight: 600 }}>
-        {primary}
+    <Box
+      sx={{
+        position: 'relative',
+        display: 'flex',
+        flexDirection: { xs: 'column', md: 'row' },
+        alignItems: { xs: 'flex-start', md: 'center' },
+        gap: { xs: 1.5, md: 3 }
+      }}
+    >
+      <Typography
+        component="span"
+        sx={{
+          position: 'absolute',
+          top: 0,
+          right: 0,
+          fontSize: 12,
+          lineHeight: 1,
+          fontWeight: 600,
+          color: colors?.number ?? 'text.secondary'
+        }}
+      >
+        #{index}
       </Typography>
-      {note && (
-        <Typography variant="body2" color="text.secondary">
-          {note}
+      <Box
+        sx={{
+          flexShrink: 0,
+          display: 'flex',
+          flexDirection: { xs: 'row', md: 'column' },
+          alignItems: { xs: 'baseline', md: 'center' },
+          gap: { xs: 2, md: 0.5 },
+          minWidth: { md: 96 },
+          pr: { xs: 4, md: 0 }
+        }}
+      >
+        <Typography
+          lang="ja"
+          sx={{
+            fontWeight: 600,
+            fontSize: { xs: 40, md: 56 },
+            lineHeight: 1.1,
+            color: colors?.char
+          }}
+        >
+          {radical.char}
         </Typography>
-      )}
-    </>
+        {radical.variants && (
+          <Typography
+            lang="ja"
+            sx={{
+              fontSize: { xs: 28, md: 36 },
+              lineHeight: 1.1,
+              color: colors?.variant ?? 'text.secondary',
+              display: 'flex',
+              justifyContent: 'center',
+              columnGap: 1.5,
+              flexWrap: 'wrap'
+            }}
+          >
+            {radical.variants.map((variant) => (
+              <span key={variant}>{variant}</span>
+            ))}
+          </Typography>
+        )}
+      </Box>
+      <Stack spacing={1} sx={{ flex: 1, minWidth: 0, pr: { md: 4 } }}>
+        {hanViet && <RadicalInfoLine label={t('kanji.radicalHanVietLabel')} text={hanViet} />}
+        <RadicalInfoLine label={t('kanji.radicalMeaningLabel')} text={meaning} />
+        {componentMeaning && (
+          <RadicalInfoLine
+            label={t('kanji.radicalComponentMeaningLabel')}
+            text={componentMeaning}
+          />
+        )}
+        {typeof usageCount === 'number' && (
+          <Typography
+            variant="caption"
+            sx={{ display: 'block', fontWeight: 600, color: 'primary.main' }}
+          >
+            {t('kanji.radicalsUsageCount', { count: usageCount })}
+          </Typography>
+        )}
+      </Stack>
+    </Box>
+  );
+}
+
+type RadicalInfoLineProps = {
+  label: string;
+  text: string;
+};
+
+/** One `Label: text` line on a radical card, the label in bold. */
+function RadicalInfoLine({ label, text }: RadicalInfoLineProps) {
+  return (
+    <Typography variant="body1">
+      <Box component="span" sx={{ fontWeight: 600 }}>
+        {label}:
+      </Box>{' '}
+      {text}
+    </Typography>
   );
 }
 
@@ -328,11 +315,7 @@ type KanjiRadicalsPageProps = {
 
 const radicalCardGridSx = {
   display: 'grid',
-  gridTemplateColumns: {
-    xs: 'repeat(1, 1fr)',
-    sm: 'repeat(2, 1fr)',
-    md: 'repeat(3, 1fr)'
-  },
+  gridTemplateColumns: 'minmax(0, 1fr)',
   gap: 1.5
 } as const;
 

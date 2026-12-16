@@ -30,7 +30,7 @@ const lesson: KanjiLesson = {
     meaning: { en: meaning, vi: meaning },
     onyomi: [],
     kunyomi: [],
-    parts: [{ char: '一', role: 'radical' }],
+    parts: [{ char: '一', role: 'radical', radical: 1 }],
     examples: []
   }))
 };

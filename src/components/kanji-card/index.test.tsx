@@ -26,7 +26,7 @@ describe('KanjiCard', () => {
       onyomi: ['キュウ'],
       kunyomi: ['やす.む'],
       parts: [
-        { char: '亻', role: 'radical' },
+        { char: '亻', role: 'radical', radical: 9 },
         { char: '木', role: 'semantic' }
       ],
       examples: []

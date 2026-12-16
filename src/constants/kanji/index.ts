@@ -8,6 +8,7 @@ import {
   type Radical,
   type RadicalStrokeGroup
 } from './radicals.ts';
+import type { KanjiComponent } from './types.ts';
 
 export * from './types.ts';
 export {
@@ -33,6 +34,21 @@ export const KANJI_SHOW_COMPONENTS = false;
 export const KANJI_RADICALS_PATH = `${KANJI_BASE_PATH}/radicals`;
 
 export const KANJI_RADICALS_QUIZ_PATH = `${KANJI_RADICALS_PATH}/quiz`;
+
+/** The radical with this Kangxi number (1-214). */
+export function getRadicalByNumber(number: number): Radical | undefined {
+  return radicals[number - 1]?.number === number
+    ? radicals[number - 1]
+    : radicals.find((radical) => radical.number === number);
+}
+
+/**
+ * The radical a kanji part stands for: the main radical by its Kangxi number,
+ * any other part by its glyph (阝 alone cannot tell 邑 from 阜).
+ */
+export function getPartRadical(part: KanjiComponent): Radical | undefined {
+  return part.role === 'radical' ? getRadicalByNumber(part.radical) : getRadicalByChar(part.char);
+}
 
 /** Find a radical by its standalone character or any of its combining variants. */
 export function getRadicalByChar(char: string): Radical | undefined {
