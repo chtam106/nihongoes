@@ -2,7 +2,7 @@ import { clipPhrase, type FlashcardCardType } from '@/constants/flashcards/colle
 import type { Locale } from '@/types/i18n.ts';
 import {
   capitalizeHanViet,
-  formatKunReading,
+  formatKunReadings,
   formatRadicalMeaning,
   getPartRadical,
   type Radical
@@ -172,7 +172,7 @@ const PART_ROLE_ORDER: KanjiComponentRole[] = ['radical', 'semantic', 'phonetic'
 export function kanjiReadingsAskContext(onyomi: string[], kunyomi: string[]): AskContext {
   return {
     onyomi: onyomi.length > 0 ? onyomi.join('、') : undefined,
-    kunyomi: kunyomi.length > 0 ? kunyomi.map(formatKunReading).join('、') : undefined
+    kunyomi: kunyomi.length > 0 ? formatKunReadings(kunyomi).join('、') : undefined
   };
 }
 

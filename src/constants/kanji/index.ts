@@ -87,6 +87,21 @@ export function formatKunReading(reading: string): string {
   return okurigana ? `${base}（${okurigana}）` : base;
 }
 
+/**
+ * Kun readings for display: a bare stem is left out when a reading with okurigana
+ * starts with it (`ひと` next to `ひと.つ` shows only `ひと（つ）`), so the card does
+ * not repeat the stem while the data keeps every reading.
+ */
+export function formatKunReadings(kunyomi: string[]): string[] {
+  const withOkurigana = new Set(
+    kunyomi.filter((reading) => reading.includes('.')).map((reading) => reading.split('.')[0])
+  );
+
+  return kunyomi
+    .filter((reading) => reading.includes('.') || !withOkurigana.has(reading))
+    .map(formatKunReading);
+}
+
 /** Capitalize a Hán-Việt reading for display (`nhất nguyệt` -> `Nhất nguyệt`). */
 export function capitalizeHanViet(hanViet: string): string {
   return hanViet.charAt(0).toUpperCase() + hanViet.slice(1);
