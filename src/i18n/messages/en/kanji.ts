@@ -73,7 +73,7 @@ export const kanji = {
   radicalsUsageCount: 'in {count} kanji',
   radicalsLegendHeading: 'How to read a radical card',
   radicalsLegendNumber:
-    "Top-right tag - the radical's index in the default list (1-214), grouped by stroke count. The quiz From/To uses the same indexes.",
+    "Top-left tag - the radical's index in the default list (1-214), grouped by stroke count. The quiz From/To uses the same indexes.",
   radicalsLegendChar: 'Large character - the radical in its standalone form.',
   radicalsLegendVariant:
     'Smaller character(s) to the right of the large one - combining form(s) used inside other kanji when present (e.g. 犬 -> 犭, 人 -> 亻). The quiz also asks these forms.',
