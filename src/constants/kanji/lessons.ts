@@ -16,7 +16,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'one', vi: 'nhất - một (số 1)' },
         onyomi: ['イチ', 'イツ'],
         kunyomi: ['ひと'],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [{ text: '一', reading: 'いち' }],
@@ -50,7 +50,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'two', vi: 'nhị - hai (số 2)' },
         onyomi: ['ニ'],
         kunyomi: ['ふた'],
-        parts: [{ char: '二', role: 'radical' }],
+        parts: [{ char: '二', role: 'radical', radical: 7 }],
         examples: [
           {
             parts: [{ text: '二', reading: 'に' }],
@@ -84,7 +84,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'three', vi: 'tam - ba (số 3)' },
         onyomi: ['サン'],
         kunyomi: ['み', 'みっ.つ'],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [{ text: '三', reading: 'さん' }],
@@ -122,7 +122,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['よ', 'よっ.つ', 'よん'],
         parts: [
-          { char: '囗', role: 'radical' },
+          { char: '囗', role: 'radical', radical: 31 },
           { char: '儿', role: 'other' }
         ],
         note: {
@@ -165,7 +165,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'five', vi: 'ngũ - năm (số 5)' },
         onyomi: ['ゴ'],
         kunyomi: ['いつ'],
-        parts: [{ char: '二', role: 'radical' }],
+        parts: [{ char: '二', role: 'radical', radical: 7 }],
         examples: [
           {
             parts: [{ text: '五', reading: 'ご' }],
@@ -204,7 +204,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['む', 'むっ.つ', 'むい'],
         parts: [
           { char: '亠', role: 'other' },
-          { char: '八', role: 'radical' }
+          { char: '八', role: 'radical', radical: 12 }
         ],
         examples: [
           {
@@ -236,7 +236,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シチ'],
         kunyomi: ['なな', 'なの'],
         parts: [
-          { char: '一', role: 'radical' },
+          { char: '一', role: 'radical', radical: 1 },
           { char: '乚', role: 'other' }
         ],
         note: {
@@ -272,7 +272,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'eight', vi: 'bát - tám (số 8)' },
         onyomi: ['ハチ'],
         kunyomi: ['や', 'やっ.つ', 'よう'],
-        parts: [{ char: '八', role: 'radical' }],
+        parts: [{ char: '八', role: 'radical', radical: 12 }],
         examples: [
           {
             parts: [{ text: '八', reading: 'はち' }],
@@ -302,7 +302,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'nine', vi: 'cửu - chín (số 9)' },
         onyomi: ['キュウ', 'ク'],
         kunyomi: ['ここの'],
-        parts: [{ char: '乙', role: 'radical' }],
+        parts: [{ char: '乙', role: 'radical', radical: 5 }],
         note: {
           en: 'Read きゅう or く; the month uses く (九月 = くがつ).',
           vi: 'Đọc きゅう hoặc く; tên tháng dùng く (九月 = くがつ).'
@@ -336,7 +336,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'ten', vi: 'thập - mười (số 10)' },
         onyomi: ['ジュウ', 'ジッ'],
         kunyomi: ['とお', 'と'],
-        parts: [{ char: '十', role: 'radical' }],
+        parts: [{ char: '十', role: 'radical', radical: 24 }],
         examples: [
           {
             parts: [{ text: '十', reading: 'じゅう' }],
@@ -368,7 +368,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'person', vi: 'nhân - người' },
         onyomi: ['ジン', 'ニン'],
         kunyomi: ['ひと'],
-        parts: [{ char: '人', role: 'radical' }],
+        parts: [{ char: '人', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [{ text: '人', reading: 'ひと' }],
@@ -399,7 +399,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'big', vi: 'đại - to, lớn' },
         onyomi: ['ダイ', 'タイ'],
         kunyomi: ['おお'],
-        parts: [{ char: '大', role: 'radical' }],
+        parts: [{ char: '大', role: 'radical', radical: 37 }],
         examples: [
           {
             parts: [
@@ -426,7 +426,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'small, little', vi: 'tiểu - nhỏ, bé' },
         onyomi: ['ショウ'],
         kunyomi: ['ちい.さい', 'こ', 'お'],
-        parts: [{ char: '小', role: 'radical' }],
+        parts: [{ char: '小', role: 'radical', radical: 42 }],
         examples: [
           {
             parts: [
@@ -449,7 +449,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'mountain', vi: 'sơn - núi' },
         onyomi: ['サン'],
         kunyomi: ['やま'],
-        parts: [{ char: '山', role: 'radical' }],
+        parts: [{ char: '山', role: 'radical', radical: 46 }],
         examples: [
           {
             parts: [{ text: '山', reading: 'やま' }],
@@ -484,7 +484,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'river', vi: 'xuyên - sông' },
         onyomi: ['セン'],
         kunyomi: ['かわ'],
-        parts: [{ char: '川', role: 'radical' }],
+        parts: [{ char: '川', role: 'radical', radical: 47 }],
         examples: [
           {
             parts: [{ text: '川', reading: 'かわ' }],
@@ -511,7 +511,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'tree, wood', vi: 'mộc - cây, gỗ' },
         onyomi: ['モク', 'ボク'],
         kunyomi: ['き', 'こ'],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [{ text: '木', reading: 'き' }],
@@ -547,7 +547,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fire', vi: 'hỏa - lửa' },
         onyomi: ['カ'],
         kunyomi: ['ひ', 'ほ'],
-        parts: [{ char: '火', role: 'radical' }],
+        parts: [{ char: '火', role: 'radical', radical: 86 }],
         examples: [
           {
             parts: [{ text: '火', reading: 'ひ' }],
@@ -581,7 +581,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'water', vi: 'thủy - nước' },
         onyomi: ['スイ'],
         kunyomi: ['みず'],
-        parts: [{ char: '水', role: 'radical' }],
+        parts: [{ char: '水', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [{ text: '水', reading: 'みず' }],
@@ -609,7 +609,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sun, day', vi: 'nhật - mặt trời, ngày' },
         onyomi: ['ニチ', 'ジツ'],
         kunyomi: ['ひ', 'か'],
-        parts: [{ char: '日', role: 'radical' }],
+        parts: [{ char: '日', role: 'radical', radical: 72 }],
         examples: [
           {
             parts: [{ text: '日', reading: 'ひ' }],
@@ -644,7 +644,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'moon, month', vi: 'nguyệt - mặt trăng, tháng' },
         onyomi: ['ゲツ', 'ガツ'],
         kunyomi: ['つき'],
-        parts: [{ char: '月', role: 'radical' }],
+        parts: [{ char: '月', role: 'radical', radical: 74 }],
         examples: [
           {
             parts: [{ text: '月', reading: 'つき' }],
@@ -687,7 +687,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'eye', vi: 'mục - mắt' },
         onyomi: ['モク', 'ボク'],
         kunyomi: ['め', 'ま'],
-        parts: [{ char: '目', role: 'radical' }],
+        parts: [{ char: '目', role: 'radical', radical: 109 }],
         examples: [
           {
             parts: [{ text: '目', reading: 'め' }],
@@ -714,7 +714,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'mouth', vi: 'khẩu - miệng' },
         onyomi: ['コウ', 'ク'],
         kunyomi: ['くち'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [{ text: '口', reading: 'くち' }],
@@ -748,7 +748,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'ear', vi: 'nhĩ - tai' },
         onyomi: ['ジ'],
         kunyomi: ['みみ'],
-        parts: [{ char: '耳', role: 'radical' }],
+        parts: [{ char: '耳', role: 'radical', radical: 128 }],
         examples: [
           {
             parts: [{ text: '耳', reading: 'みみ' }],
@@ -768,7 +768,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'hand', vi: 'thủ - tay' },
         onyomi: ['シュ'],
         kunyomi: ['て', 'た'],
-        parts: [{ char: '手', role: 'radical' }],
+        parts: [{ char: '手', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [{ text: '手', reading: 'て' }],
@@ -792,7 +792,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'foot, leg; be enough', vi: 'túc - chân; đủ' },
         onyomi: ['ソク'],
         kunyomi: ['あし', 'た.りる', 'た.す'],
-        parts: [{ char: '足', role: 'radical' }],
+        parts: [{ char: '足', role: 'radical', radical: 157 }],
         examples: [
           {
             parts: [{ text: '足', reading: 'あし' }],
@@ -826,7 +826,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'power, strength', vi: 'lực - sức mạnh' },
         onyomi: ['リキ', 'リョク'],
         kunyomi: ['ちから'],
-        parts: [{ char: '力', role: 'radical' }],
+        parts: [{ char: '力', role: 'radical', radical: 19 }],
         examples: [
           {
             parts: [{ text: '力', reading: 'ちから' }],
@@ -862,7 +862,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダン', 'ナン'],
         kunyomi: ['おとこ'],
         parts: [
-          { char: '田', role: 'radical' },
+          { char: '田', role: 'radical', radical: 102 },
           { char: '力', role: 'semantic' }
         ],
         examples: [
@@ -892,7 +892,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'woman, female', vi: 'nữ - phụ nữ' },
         onyomi: ['ジョ', 'ニョ'],
         kunyomi: ['おんな', 'め'],
-        parts: [{ char: '女', role: 'radical' }],
+        parts: [{ char: '女', role: 'radical', radical: 38 }],
         examples: [
           {
             parts: [{ text: '女', reading: 'おんな' }],
@@ -920,7 +920,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'child', vi: 'tử - con, trẻ con' },
         onyomi: ['シ', 'ス'],
         kunyomi: ['こ'],
-        parts: [{ char: '子', role: 'radical' }],
+        parts: [{ char: '子', role: 'radical', radical: 39 }],
         examples: [
           {
             parts: [{ text: '子', reading: 'こ' }],
@@ -949,7 +949,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['な'],
         parts: [
           { char: '夕', role: 'semantic' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -988,7 +988,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'up, above', vi: 'thượng - trên, lên' },
         onyomi: ['ジョウ'],
         kunyomi: ['うえ', 'あ.げる', 'あ.がる', 'のぼ.る'],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [{ text: '上', reading: 'うえ' }],
@@ -1019,7 +1019,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'down, below', vi: 'hạ - dưới, xuống' },
         onyomi: ['カ', 'ゲ'],
         kunyomi: ['した', 'さ.げる', 'さ.がる', 'くだ.る', 'お.りる'],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [{ text: '下', reading: 'した' }],
@@ -1055,7 +1055,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['なか'],
         parts: [
           { char: '口', role: 'other' },
-          { char: '丨', role: 'radical' }
+          { char: '丨', role: 'radical', radical: 2 }
         ],
         examples: [
           {
@@ -1091,7 +1091,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'left', vi: 'tả - bên trái' },
         onyomi: ['サ'],
         kunyomi: ['ひだり'],
-        parts: [{ char: '工', role: 'radical' }],
+        parts: [{ char: '工', role: 'radical', radical: 48 }],
         examples: [
           {
             parts: [{ text: '左', reading: 'ひだり' }],
@@ -1111,7 +1111,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'right', vi: 'hữu - bên phải' },
         onyomi: ['ウ', 'ユウ'],
         kunyomi: ['みぎ'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [{ text: '右', reading: 'みぎ' }],
@@ -1140,7 +1140,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あま', 'あめ'],
         parts: [
           { char: '一', role: 'other' },
-          { char: '大', role: 'radical' }
+          { char: '大', role: 'radical', radical: 37 }
         ],
         examples: [
           {
@@ -1158,7 +1158,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['クウ'],
         kunyomi: ['そら', 'あ.く', 'から', 'あ.ける'],
         parts: [
-          { char: '穴', role: 'radical' },
+          { char: '穴', role: 'radical', radical: 116 },
           { char: '工', role: 'phonetic' }
         ],
         examples: [
@@ -1194,7 +1194,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'rice field', vi: 'điền - ruộng' },
         onyomi: ['デン'],
         kunyomi: ['た'],
-        parts: [{ char: '田', role: 'radical' }],
+        parts: [{ char: '田', role: 'radical', radical: 102 }],
         examples: [
           {
             parts: [
@@ -1217,7 +1217,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'earth, soil', vi: 'thổ - đất' },
         onyomi: ['ド', 'ト'],
         kunyomi: ['つち'],
-        parts: [{ char: '土', role: 'radical' }],
+        parts: [{ char: '土', role: 'radical', radical: 32 }],
         examples: [
           {
             parts: [{ text: '土', reading: 'つち' }],
@@ -1252,7 +1252,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'stone', vi: 'thạch - hòn đá, đá' },
         onyomi: ['セキ', 'シャク', 'コク'],
         kunyomi: ['いし'],
-        parts: [{ char: '石', role: 'radical' }],
+        parts: [{ char: '石', role: 'radical', radical: 112 }],
         examples: [
           {
             parts: [{ text: '石', reading: 'いし' }],
@@ -1296,7 +1296,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['まな.ぶ'],
         parts: [
           { char: '冖', role: 'other' },
-          { char: '子', role: 'radical' }
+          { char: '子', role: 'radical', radical: 39 }
         ],
         examples: [
           {
@@ -1328,7 +1328,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '交', role: 'phonetic' }
         ],
         examples: [
@@ -1360,7 +1360,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'before, ahead', vi: 'tiên - trước, phía trước' },
         onyomi: ['セン'],
         kunyomi: ['さき'],
-        parts: [{ char: '儿', role: 'radical' }],
+        parts: [{ char: '儿', role: 'radical', radical: 10 }],
         examples: [
           {
             parts: [
@@ -1390,7 +1390,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'life, be born', vi: 'sinh - sống, sinh' },
         onyomi: ['セイ', 'ショウ'],
         kunyomi: ['い.きる', 'う.まれる', 'なま'],
-        parts: [{ char: '生', role: 'radical' }],
+        parts: [{ char: '生', role: 'radical', radical: 100 }],
         examples: [
           {
             parts: [
@@ -1434,7 +1434,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'year', vi: 'niên - năm (thời gian)' },
         onyomi: ['ネン'],
         kunyomi: ['とし'],
-        parts: [{ char: '干', role: 'radical' }],
+        parts: [{ char: '干', role: 'radical', radical: 51 }],
         examples: [
           {
             parts: [{ text: '年', reading: 'とし' }],
@@ -1465,7 +1465,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'writing, sentence', vi: 'văn - chữ viết' },
         onyomi: ['ブン', 'モン'],
         kunyomi: ['ふみ'],
-        parts: [{ char: '文', role: 'radical' }],
+        parts: [{ char: '文', role: 'radical', radical: 67 }],
         examples: [
           {
             parts: [
@@ -1504,7 +1504,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あざ'],
         parts: [
           { char: '宀', role: 'semantic' },
-          { char: '子', role: 'radical' }
+          { char: '子', role: 'radical', radical: 39 }
         ],
         examples: [
           {
@@ -1540,7 +1540,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホン'],
         kunyomi: ['もと'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '一', role: 'other' }
         ],
         examples: [
@@ -1569,7 +1569,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to see', vi: 'kiến - nhìn, thấy' },
         onyomi: ['ケン'],
         kunyomi: ['み.る', 'み.える', 'み.せる'],
-        parts: [{ char: '見', role: 'radical' }],
+        parts: [{ char: '見', role: 'radical', radical: 147 }],
         examples: [
           {
             parts: [
@@ -1599,7 +1599,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'spirit, energy, air', vi: 'khí - tinh thần, không khí' },
         onyomi: ['キ', 'ケ'],
         kunyomi: [],
-        parts: [{ char: '气', role: 'radical' }],
+        parts: [{ char: '气', role: 'radical', radical: 84 }],
         examples: [
           {
             parts: [
@@ -1638,7 +1638,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['はな'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '化', role: 'phonetic' }
         ],
         examples: [
@@ -1668,7 +1668,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: ['くさ'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '早', role: 'phonetic' }
         ],
         examples: [
@@ -1697,7 +1697,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'bamboo', vi: 'trúc - tre' },
         onyomi: ['チク'],
         kunyomi: ['たけ'],
-        parts: [{ char: '竹', role: 'radical' }],
+        parts: [{ char: '竹', role: 'radical', radical: 118 }],
         examples: [
           {
             parts: [{ text: '竹', reading: 'たけ' }],
@@ -1725,7 +1725,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リン'],
         kunyomi: ['はやし'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '木', role: 'semantic' }
         ],
         examples: [
@@ -1762,7 +1762,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: ['もり'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '木', role: 'semantic' },
           { char: '木', role: 'semantic' }
         ],
@@ -1792,7 +1792,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'dog', vi: 'khuyển - chó' },
         onyomi: ['ケン'],
         kunyomi: ['いぬ'],
-        parts: [{ char: '犬', role: 'radical' }],
+        parts: [{ char: '犬', role: 'radical', radical: 94 }],
         examples: [
           {
             parts: [{ text: '犬', reading: 'いぬ' }],
@@ -1819,7 +1819,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'insect, bug', vi: 'trùng - côn trùng' },
         onyomi: ['チュウ'],
         kunyomi: ['むし'],
-        parts: [{ char: '虫', role: 'radical' }],
+        parts: [{ char: '虫', role: 'radical', radical: 142 }],
         examples: [
           {
             parts: [{ text: '虫', reading: 'むし' }],
@@ -1846,7 +1846,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'shellfish, shell', vi: 'bối - vỏ sò, con sò' },
         onyomi: [],
         kunyomi: ['かい'],
-        parts: [{ char: '貝', role: 'radical' }],
+        parts: [{ char: '貝', role: 'radical', radical: 154 }],
         examples: [
           {
             parts: [{ text: '貝', reading: 'かい' }],
@@ -1866,7 +1866,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'ball, jewel', vi: 'ngọc - viên bi, ngọc' },
         onyomi: ['ギョク'],
         kunyomi: ['たま'],
-        parts: [{ char: '玉', role: 'radical' }],
+        parts: [{ char: '玉', role: 'radical', radical: 96 }],
         examples: [
           {
             parts: [{ text: '玉', reading: 'たま' }],
@@ -1893,7 +1893,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'gold, metal, money', vi: 'kim - vàng, kim loại, tiền' },
         onyomi: ['キン', 'コン'],
         kunyomi: ['かね', 'かな'],
-        parts: [{ char: '金', role: 'radical' }],
+        parts: [{ char: '金', role: 'radical', radical: 167 }],
         examples: [
           {
             parts: [
@@ -1925,7 +1925,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'rain', vi: 'vũ - mưa' },
         onyomi: ['ウ'],
         kunyomi: ['あめ', 'あま'],
-        parts: [{ char: '雨', role: 'radical' }],
+        parts: [{ char: '雨', role: 'radical', radical: 173 }],
         examples: [
           {
             parts: [{ text: '雨', reading: 'あめ' }],
@@ -1952,7 +1952,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'blue, green', vi: 'thanh - màu xanh (lam, lục)' },
         onyomi: ['セイ', 'ショウ'],
         kunyomi: ['あお'],
-        parts: [{ char: '青', role: 'radical' }],
+        parts: [{ char: '青', role: 'radical', radical: 174 }],
         examples: [
           {
             parts: [{ text: '青', reading: 'あお' }],
@@ -1979,7 +1979,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'red', vi: 'xích - màu đỏ' },
         onyomi: ['セキ', 'シャク'],
         kunyomi: ['あか'],
-        parts: [{ char: '赤', role: 'radical' }],
+        parts: [{ char: '赤', role: 'radical', radical: 155 }],
         examples: [
           {
             parts: [{ text: '赤', reading: 'あか' }],
@@ -1999,7 +1999,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'white', vi: 'bạch - màu trắng' },
         onyomi: ['ハク', 'ビャク'],
         kunyomi: ['しろ', 'しら'],
-        parts: [{ char: '白', role: 'radical' }],
+        parts: [{ char: '白', role: 'radical', radical: 106 }],
         examples: [
           {
             parts: [{ text: '白', reading: 'しろ' }],
@@ -2022,7 +2022,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ち'],
         parts: [
           { char: '丿', role: 'other' },
-          { char: '十', role: 'radical' }
+          { char: '十', role: 'radical', radical: 24 }
         ],
         examples: [
           {
@@ -2052,7 +2052,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '一', role: 'other' },
-          { char: '白', role: 'radical' }
+          { char: '白', role: 'radical', radical: 106 }
         ],
         examples: [
           {
@@ -2080,7 +2080,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'yen; circle, round', vi: 'viên - đồng yên; tròn' },
         onyomi: ['エン'],
         kunyomi: ['まる.い'],
-        parts: [{ char: '冂', role: 'radical' }],
+        parts: [{ char: '冂', role: 'radical', radical: 13 }],
         examples: [
           {
             parts: [{ text: '円', reading: 'えん' }],
@@ -2107,7 +2107,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'king', vi: 'vương - vua' },
         onyomi: ['オウ'],
         kunyomi: [],
-        parts: [{ char: '王', role: 'radical' }],
+        parts: [{ char: '王', role: 'radical', radical: 96 }],
         examples: [
           {
             parts: [{ text: '王', reading: 'おう' }],
@@ -2134,7 +2134,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sound', vi: 'âm - âm thanh' },
         onyomi: ['オン', 'イン'],
         kunyomi: ['おと', 'ね'],
-        parts: [{ char: '音', role: 'radical' }],
+        parts: [{ char: '音', role: 'radical', radical: 180 }],
         examples: [
           {
             parts: [{ text: '音', reading: 'おと' }],
@@ -2161,7 +2161,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to stand; to set up, establish', vi: 'lập - đứng; dựng lên, thành lập' },
         onyomi: ['リツ', 'リュウ'],
         kunyomi: ['た.つ', 'た.てる'],
-        parts: [{ char: '立', role: 'radical' }],
+        parts: [{ char: '立', role: 'radical', radical: 117 }],
         examples: [
           {
             parts: [
@@ -2200,7 +2200,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キュウ'],
         kunyomi: ['やす.む', 'やす.まる'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '木', role: 'semantic' }
         ],
         examples: [
@@ -2233,7 +2233,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'thread', vi: 'ti - sợi chỉ, tơ' },
         onyomi: ['シ'],
         kunyomi: ['いと'],
-        parts: [{ char: '糸', role: 'radical' }],
+        parts: [{ char: '糸', role: 'radical', radical: 120 }],
         examples: [
           {
             parts: [{ text: '糸', reading: 'いと' }],
@@ -2253,7 +2253,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'car, vehicle, wheel', vi: 'xa - xe' },
         onyomi: ['シャ'],
         kunyomi: ['くるま'],
-        parts: [{ char: '車', role: 'radical' }],
+        parts: [{ char: '車', role: 'radical', radical: 159 }],
         examples: [
           {
             parts: [{ text: '車', reading: 'くるま' }],
@@ -2288,7 +2288,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'go out, exit', vi: 'xuất - ra, đi ra' },
         onyomi: ['シュツ'],
         kunyomi: ['で.る', 'だ.す'],
-        parts: [{ char: '凵', role: 'radical' }],
+        parts: [{ char: '凵', role: 'radical', radical: 17 }],
         examples: [
           {
             parts: [
@@ -2327,7 +2327,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ただ.しい', 'まさ'],
         parts: [
           { char: '一', role: 'other' },
-          { char: '止', role: 'radical' }
+          { char: '止', role: 'radical', radical: 77 }
         ],
         examples: [
           {
@@ -2358,7 +2358,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'evening', vi: 'tịch - buổi tối, chiều tối' },
         onyomi: ['セキ'],
         kunyomi: ['ゆう'],
-        parts: [{ char: '夕', role: 'radical' }],
+        parts: [{ char: '夕', role: 'radical', radical: 36 }],
         examples: [
           {
             parts: [
@@ -2386,7 +2386,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ', 'サッ'],
         kunyomi: ['はや.い'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '十', role: 'other' }
         ],
         examples: [
@@ -2419,7 +2419,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソン'],
         kunyomi: ['むら'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '寸', role: 'phonetic' }
         ],
         examples: [
@@ -2449,7 +2449,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['まち'],
         parts: [
-          { char: '田', role: 'radical' },
+          { char: '田', role: 'radical', radical: 102 },
           { char: '丁', role: 'phonetic' }
         ],
         examples: [
@@ -2478,7 +2478,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to enter, go in; to put in', vi: 'nhập - vào, đi vào; cho vào' },
         onyomi: ['ニュウ'],
         kunyomi: ['い.る', 'はい.る', 'い.れる'],
-        parts: [{ char: '入', role: 'radical' }],
+        parts: [{ char: '入', role: 'radical', radical: 11 }],
         examples: [
           {
             parts: [
@@ -2530,7 +2530,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'now', vi: 'kim - bây giờ' },
         onyomi: ['コン', 'キン'],
         kunyomi: ['いま'],
-        parts: [{ char: '人', role: 'radical' }],
+        parts: [{ char: '人', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [{ text: '今', reading: 'いま' }],
@@ -2562,7 +2562,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジ'],
         kunyomi: ['とき'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '寺', role: 'phonetic' }
         ],
         examples: [
@@ -2600,7 +2600,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あさ'],
         parts: [
           { char: '日', role: 'semantic' },
-          { char: '月', role: 'radical' }
+          { char: '月', role: 'radical', radical: 74 }
         ],
         examples: [
           {
@@ -2628,7 +2628,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'noon, daytime', vi: 'trú - buổi trưa, ban ngày' },
         onyomi: ['チュウ'],
         kunyomi: ['ひる'],
-        parts: [{ char: '日', role: 'radical' }],
+        parts: [{ char: '日', role: 'radical', radical: 72 }],
         examples: [
           {
             parts: [{ text: '昼', reading: 'ひる' }],
@@ -2655,7 +2655,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'night', vi: 'dạ - ban đêm' },
         onyomi: ['ヤ'],
         kunyomi: ['よる', 'よ'],
-        parts: [{ char: '夕', role: 'radical' }],
+        parts: [{ char: '夕', role: 'radical', radical: 36 }],
         examples: [
           {
             parts: [{ text: '夜', reading: 'よる' }],
@@ -2690,7 +2690,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ'],
         kunyomi: [],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '周', role: 'phonetic' }
         ],
         examples: [
@@ -2722,7 +2722,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'spring', vi: 'xuân - mùa xuân' },
         onyomi: ['シュン'],
         kunyomi: ['はる'],
-        parts: [{ char: '日', role: 'radical' }],
+        parts: [{ char: '日', role: 'radical', radical: 72 }],
         examples: [
           {
             parts: [{ text: '春', reading: 'はる' }],
@@ -2757,7 +2757,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'summer', vi: 'hạ - mùa hè' },
         onyomi: ['カ', 'ゲ'],
         kunyomi: ['なつ'],
-        parts: [{ char: '夊', role: 'radical' }],
+        parts: [{ char: '夊', role: 'radical', radical: 35 }],
         examples: [
           {
             parts: [{ text: '夏', reading: 'なつ' }],
@@ -2786,7 +2786,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ'],
         kunyomi: ['あき'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '火', role: 'semantic' }
         ],
         examples: [
@@ -2824,7 +2824,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ふゆ'],
         parts: [
           { char: '夂', role: 'other' },
-          { char: '冫', role: 'radical' }
+          { char: '冫', role: 'radical', radical: 15 }
         ],
         examples: [
           {
@@ -2861,7 +2861,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'father', vi: 'phụ - cha, bố' },
         onyomi: ['フ'],
         kunyomi: ['ちち'],
-        parts: [{ char: '父', role: 'radical' }],
+        parts: [{ char: '父', role: 'radical', radical: 88 }],
         examples: [
           {
             parts: [{ text: '父', reading: 'ちち' }],
@@ -2896,7 +2896,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'mother', vi: 'mẫu - mẹ' },
         onyomi: ['ボ'],
         kunyomi: ['はは'],
-        parts: [{ char: '母', role: 'radical' }],
+        parts: [{ char: '毋', role: 'radical', radical: 80 }],
         examples: [
           {
             parts: [{ text: '母', reading: 'はは' }],
@@ -2933,7 +2933,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あに'],
         parts: [
           { char: '口', role: 'other' },
-          { char: '儿', role: 'radical' }
+          { char: '儿', role: 'radical', radical: 10 }
         ],
         examples: [
           {
@@ -2969,7 +2969,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'younger brother', vi: 'đệ - em trai' },
         onyomi: ['ダイ', 'テイ'],
         kunyomi: ['おとうと'],
-        parts: [{ char: '弓', role: 'radical' }],
+        parts: [{ char: '弓', role: 'radical', radical: 57 }],
         examples: [
           {
             parts: [{ text: '弟', reading: 'おとうと' }],
@@ -3004,7 +3004,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['あね'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '市', role: 'phonetic' }
         ],
         examples: [
@@ -3042,7 +3042,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['マイ'],
         kunyomi: ['いもうと'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '未', role: 'phonetic' }
         ],
         examples: [
@@ -3071,7 +3071,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'friend', vi: 'hữu - bạn' },
         onyomi: ['ユウ'],
         kunyomi: ['とも'],
-        parts: [{ char: '又', role: 'radical' }],
+        parts: [{ char: '又', role: 'radical', radical: 29 }],
         examples: [
           {
             parts: [
@@ -3097,7 +3097,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [
           { char: '立', role: 'other' },
           { char: '木', role: 'other' },
-          { char: '見', role: 'radical' }
+          { char: '見', role: 'radical', radical: 147 }
         ],
         examples: [
           {
@@ -3132,7 +3132,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'self', vi: 'tự - tự mình' },
         onyomi: ['ジ', 'シ'],
         kunyomi: ['みずか.ら'],
-        parts: [{ char: '自', role: 'radical' }],
+        parts: [{ char: '自', role: 'radical', radical: 132 }],
         examples: [
           {
             parts: [
@@ -3164,7 +3164,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ', 'ケ'],
         kunyomi: ['いえ', 'や'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '豕', role: 'semantic' }
         ],
         examples: [
@@ -3209,7 +3209,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['ひがし'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '日', role: 'semantic' }
         ],
         examples: [
@@ -3245,7 +3245,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'west', vi: 'tây - hướng tây' },
         onyomi: ['セイ', 'サイ'],
         kunyomi: ['にし'],
-        parts: [{ char: '西', role: 'radical' }],
+        parts: [{ char: '襾', role: 'radical', radical: 146 }],
         examples: [
           {
             parts: [{ text: '西', reading: 'にし' }],
@@ -3272,7 +3272,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'south', vi: 'nam - hướng nam' },
         onyomi: ['ナン'],
         kunyomi: ['みなみ'],
-        parts: [{ char: '十', role: 'radical' }],
+        parts: [{ char: '十', role: 'radical', radical: 24 }],
         examples: [
           {
             parts: [{ text: '南', reading: 'みなみ' }],
@@ -3306,7 +3306,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'north', vi: 'bắc - hướng bắc' },
         onyomi: ['ホク'],
         kunyomi: ['きた'],
-        parts: [{ char: '匕', role: 'radical' }],
+        parts: [{ char: '匕', role: 'radical', radical: 21 }],
         examples: [
           {
             parts: [{ text: '北', reading: 'きた' }],
@@ -3341,7 +3341,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'front, before', vi: 'tiền - phía trước; trước' },
         onyomi: ['ゼン'],
         kunyomi: ['まえ'],
-        parts: [{ char: '刂', role: 'radical' }],
+        parts: [{ char: '刂', role: 'radical', radical: 18 }],
         examples: [
           {
             parts: [{ text: '前', reading: 'まえ' }],
@@ -3369,7 +3369,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゴ', 'コウ'],
         kunyomi: ['うし.ろ', 'あと', 'のち'],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '幺', role: 'other' },
           { char: '夂', role: 'other' }
         ],
@@ -3422,7 +3422,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ナイ'],
         kunyomi: ['うち'],
         parts: [
-          { char: '冂', role: 'radical' },
+          { char: '冂', role: 'radical', radical: 13 },
           { char: '人', role: 'other' }
         ],
         examples: [
@@ -3459,7 +3459,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガイ', 'ゲ'],
         kunyomi: ['そと', 'ほか', 'はず.す'],
         parts: [
-          { char: '夕', role: 'radical' },
+          { char: '夕', role: 'radical', radical: 36 },
           { char: '卜', role: 'other' }
         ],
         examples: [
@@ -3496,7 +3496,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エン'],
         kunyomi: ['とお.い'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '袁', role: 'phonetic' }
         ],
         examples: [
@@ -3529,7 +3529,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キン'],
         kunyomi: ['ちか.い'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '斤', role: 'phonetic' }
         ],
         examples: [
@@ -3569,7 +3569,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'say, word', vi: 'ngôn - nói, lời' },
         onyomi: ['ゲン', 'ゴン'],
         kunyomi: ['い.う', 'こと'],
-        parts: [{ char: '言', role: 'radical' }],
+        parts: [{ char: '言', role: 'radical', radical: 149 }],
         examples: [
           {
             parts: [
@@ -3600,7 +3600,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ワ'],
         kunyomi: ['はな.す', 'はなし'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '舌', role: 'other' }
         ],
         examples: [
@@ -3640,7 +3640,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['き.く', 'き.こえる'],
         parts: [
           { char: '門', role: 'phonetic' },
-          { char: '耳', role: 'radical' }
+          { char: '耳', role: 'radical', radical: 128 }
         ],
         examples: [
           {
@@ -3672,7 +3672,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ドク', 'トク'],
         kunyomi: ['よ.む'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '売', role: 'phonetic' }
         ],
         examples: [
@@ -3706,7 +3706,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['か.く'],
         parts: [
           { char: '聿', role: 'other' },
-          { char: '曰', role: 'radical' }
+          { char: '曰', role: 'radical', radical: 73 }
         ],
         examples: [
           {
@@ -3739,7 +3739,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['か.う'],
         parts: [
           { char: '罒', role: 'semantic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -3771,7 +3771,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to sell', vi: 'mại - bán, bán ra' },
         onyomi: ['バイ'],
         kunyomi: ['う.る'],
-        parts: [{ char: '士', role: 'radical' }],
+        parts: [{ char: '士', role: 'radical', radical: 33 }],
         examples: [
           {
             parts: [
@@ -3801,7 +3801,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'go; line', vi: 'hành - đi; hàng' },
         onyomi: ['コウ', 'ギョウ'],
         kunyomi: ['い.く', 'おこな.う'],
-        parts: [{ char: '行', role: 'radical' }],
+        parts: [{ char: '行', role: 'radical', radical: 144 }],
         examples: [
           {
             parts: [
@@ -3831,7 +3831,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'come', vi: 'lai - đến, tới' },
         onyomi: ['ライ'],
         kunyomi: ['く.る', 'きた.る'],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -3861,7 +3861,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'return, go home', vi: 'quy - trở về' },
         onyomi: ['キ'],
         kunyomi: ['かえ.る'],
-        parts: [{ char: '巾', role: 'radical' }],
+        parts: [{ char: '巾', role: 'radical', radical: 50 }],
         examples: [
           {
             parts: [
@@ -3900,7 +3900,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'heart, mind', vi: 'tâm - trái tim, tấm lòng' },
         onyomi: ['シン'],
         kunyomi: ['こころ'],
-        parts: [{ char: '心', role: 'radical' }],
+        parts: [{ char: '心', role: 'radical', radical: 61 }],
         examples: [
           {
             parts: [{ text: '心', reading: 'こころ' }],
@@ -3936,7 +3936,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タイ', 'テイ'],
         kunyomi: ['からだ'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '木', role: 'other' },
           { char: '一', role: 'other' }
         ],
@@ -3975,7 +3975,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あたま'],
         parts: [
           { char: '豆', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         note: {
           en: 'Read あたま for the physical head; in compounds it becomes とう (先頭) or ず (頭痛).',
@@ -4016,7 +4016,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かお'],
         parts: [
           { char: '彦', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -4044,7 +4044,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'neck; head', vi: 'thủ - cái cổ; đầu' },
         onyomi: ['シュ'],
         kunyomi: ['くび'],
-        parts: [{ char: '首', role: 'radical' }],
+        parts: [{ char: '首', role: 'radical', radical: 185 }],
         examples: [
           {
             parts: [{ text: '首', reading: 'くび' }],
@@ -4071,7 +4071,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'hair, fur', vi: 'mao - lông, tóc' },
         onyomi: ['モウ'],
         kunyomi: ['け'],
-        parts: [{ char: '毛', role: 'radical' }],
+        parts: [{ char: '毛', role: 'radical', radical: 82 }],
         examples: [
           {
             parts: [{ text: '毛', reading: 'け' }],
@@ -4098,7 +4098,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'voice', vi: 'thanh - giọng, tiếng' },
         onyomi: ['セイ', 'ショウ'],
         kunyomi: ['こえ'],
-        parts: [{ char: '士', role: 'radical' }],
+        parts: [{ char: '士', role: 'radical', radical: 33 }],
         examples: [
           {
             parts: [{ text: '声', reading: 'こえ' }],
@@ -4127,7 +4127,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['もと'],
         parts: [
           { char: '二', role: 'other' },
-          { char: '儿', role: 'radical' }
+          { char: '儿', role: 'radical', radical: 10 }
         ],
         examples: [
           {
@@ -4156,7 +4156,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タイ', 'タ'],
         kunyomi: ['ふと.い'],
         parts: [
-          { char: '大', role: 'radical' },
+          { char: '大', role: 'radical', radical: 37 },
           { char: '丶', role: 'other' }
         ],
         examples: [
@@ -4189,7 +4189,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ', 'ゴウ'],
         kunyomi: ['つよ.い'],
         parts: [
-          { char: '弓', role: 'radical' },
+          { char: '弓', role: 'radical', radical: 57 },
           { char: '虫', role: 'other' }
         ],
         examples: [
@@ -4229,7 +4229,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'ten thousand', vi: 'vạn - vạn (10.000)' },
         onyomi: ['マン', 'バン'],
         kunyomi: [],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [
@@ -4252,7 +4252,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'half', vi: 'bán - một nửa' },
         onyomi: ['ハン'],
         kunyomi: ['なか.ば'],
-        parts: [{ char: '十', role: 'radical' }],
+        parts: [{ char: '十', role: 'radical', radical: 24 }],
         examples: [
           {
             parts: [
@@ -4284,7 +4284,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['わ.ける', 'わ.かる'],
         parts: [
           { char: '八', role: 'other' },
-          { char: '刀', role: 'radical' }
+          { char: '刀', role: 'radical', radical: 18 }
         ],
         note: {
           en: 'Many readings: ぶん (part/portion), ふん (minute), ぶ (rate/percent).',
@@ -4321,7 +4321,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かず', 'かぞ.える'],
         parts: [
           { char: '婁', role: 'phonetic' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -4356,7 +4356,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'talent; age', vi: 'tài - tài năng; tuổi' },
         onyomi: ['サイ'],
         kunyomi: [],
-        parts: [{ char: '手', role: 'radical' }],
+        parts: [{ char: '手', role: 'radical', radical: 64 }],
         note: {
           en: 'Commonly written for age in place of 歳 (informal), e.g. 五才 = five years old.',
           vi: 'Thường dùng viết tuổi thay cho 歳 (thân mật), vd 五才 = 5 tuổi.'
@@ -4391,7 +4391,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ', 'エ'],
         kunyomi: ['まわ.る', 'まわ.す'],
         parts: [
-          { char: '囗', role: 'radical' },
+          { char: '囗', role: 'radical', radical: 31 },
           { char: '口', role: 'other' }
         ],
         examples: [
@@ -4429,7 +4429,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '釆', role: 'other' },
-          { char: '田', role: 'radical' }
+          { char: '田', role: 'radical', radical: 102 }
         ],
         examples: [
           {
@@ -4465,7 +4465,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['なに', 'なん'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '可', role: 'phonetic' }
         ],
         examples: [
@@ -4501,7 +4501,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'every', vi: 'mỗi - mỗi, hằng' },
         onyomi: ['マイ'],
         kunyomi: [],
-        parts: [{ char: '母', role: 'radical' }],
+        parts: [{ char: '毋', role: 'radical', radical: 80 }],
         examples: [
           {
             parts: [
@@ -4534,7 +4534,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [
           { char: '冂', role: 'other' },
           { char: '一', role: 'other' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -4575,7 +4575,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おし.える', 'おそ.わる'],
         parts: [
           { char: '子', role: 'other' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -4608,7 +4608,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: [],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '斗', role: 'other' }
         ],
         examples: [
@@ -4641,7 +4641,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サン'],
         kunyomi: [],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '目', role: 'other' },
           { char: '廾', role: 'other' }
         ],
@@ -4674,7 +4674,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'diagram, plan', vi: 'đồ - sơ đồ, bản vẽ' },
         onyomi: ['ズ', 'ト'],
         kunyomi: ['はか.る'],
-        parts: [{ char: '囗', role: 'radical' }],
+        parts: [{ char: '囗', role: 'radical', radical: 31 }],
         examples: [
           {
             parts: [{ text: '図', reading: 'ず' }],
@@ -4710,7 +4710,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リ'],
         kunyomi: [],
         parts: [
-          { char: '王', role: 'radical' },
+          { char: '王', role: 'radical', radical: 96 },
           { char: '里', role: 'phonetic' }
         ],
         examples: [
@@ -4742,7 +4742,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to think, consider', vi: 'khảo - suy nghĩ, cân nhắc' },
         onyomi: ['コウ'],
         kunyomi: ['かんが.える'],
-        parts: [{ char: '耂', role: 'radical' }],
+        parts: [{ char: '耂', role: 'radical', radical: 125 }],
         examples: [
           {
             parts: [
@@ -4773,7 +4773,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チ'],
         kunyomi: ['し.る'],
         parts: [
-          { char: '矢', role: 'radical' },
+          { char: '矢', role: 'radical', radical: 111 },
           { char: '口', role: 'other' }
         ],
         examples: [
@@ -4806,7 +4806,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サク', 'サ'],
         kunyomi: ['つく.る'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '乍', role: 'phonetic' }
         ],
         examples: [
@@ -4838,7 +4838,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'craft, construction', vi: 'công - thợ, chế tạo' },
         onyomi: ['コウ', 'ク'],
         kunyomi: [],
-        parts: [{ char: '工', role: 'radical' }],
+        parts: [{ char: '工', role: 'radical', radical: 48 }],
         examples: [
           {
             parts: [
@@ -4871,7 +4871,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['ヨウ'],
         kunyomi: ['もち.いる'],
-        parts: [{ char: '用', role: 'radical' }],
+        parts: [{ char: '用', role: 'radical', radical: 101 }],
         examples: [
           {
             parts: [{ text: '用', reading: 'よう' }],
@@ -4914,7 +4914,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テン'],
         kunyomi: ['みせ'],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '卜', role: 'other' },
           { char: '口', role: 'other' }
         ],
@@ -4952,7 +4952,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シツ'],
         kunyomi: ['むろ'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '至', role: 'phonetic' }
         ],
         examples: [
@@ -4985,7 +4985,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョウ'],
         kunyomi: ['ば'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '日', role: 'other' }
         ],
         examples: [
@@ -5018,7 +5018,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シャ'],
         kunyomi: ['やしろ'],
         parts: [
-          { char: '礻', role: 'radical' },
+          { char: '礻', role: 'radical', radical: 113 },
           { char: '土', role: 'phonetic' }
         ],
         examples: [
@@ -5051,7 +5051,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ', 'エ'],
         kunyomi: ['あ.う'],
         parts: [
-          { char: '人', role: 'radical' },
+          { char: '人', role: 'radical', radical: 9 },
           { char: '云', role: 'other' }
         ],
         examples: [
@@ -5089,7 +5089,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いち'],
         parts: [
           { char: '亠', role: 'other' },
-          { char: '巾', role: 'radical' }
+          { char: '巾', role: 'radical', radical: 50 }
         ],
         examples: [
           {
@@ -5121,7 +5121,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ', 'ケイ'],
         kunyomi: [],
         parts: [
-          { char: '亠', role: 'radical' },
+          { char: '亠', role: 'radical', radical: 8 },
           { char: '口', role: 'other' },
           { char: '小', role: 'other' }
         ],
@@ -5155,7 +5155,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コク'],
         kunyomi: ['くに'],
         parts: [
-          { char: '囗', role: 'radical' },
+          { char: '囗', role: 'radical', radical: 31 },
           { char: '玉', role: 'semantic' }
         ],
         examples: [
@@ -5192,7 +5192,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エン'],
         kunyomi: ['その'],
         parts: [
-          { char: '囗', role: 'radical' },
+          { char: '囗', role: 'radical', radical: 31 },
           { char: '袁', role: 'phonetic' }
         ],
         examples: [
@@ -5226,7 +5226,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ドウ', 'トウ'],
         kunyomi: ['みち'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '首', role: 'semantic' }
         ],
         examples: [
@@ -5270,7 +5270,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to run', vi: 'tẩu - chạy, chạy bộ' },
         onyomi: ['ソウ'],
         kunyomi: ['はし.る'],
-        parts: [{ char: '走', role: 'radical' }],
+        parts: [{ char: '走', role: 'radical', radical: 156 }],
         examples: [
           {
             parts: [
@@ -5300,7 +5300,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to walk', vi: 'bộ - đi bộ, bước đi' },
         onyomi: ['ホ', 'ブ'],
         kunyomi: ['ある.く', 'あゆ.む'],
-        parts: [{ char: '止', role: 'radical' }],
+        parts: [{ char: '止', role: 'radical', radical: 77 }],
         examples: [
           {
             parts: [
@@ -5330,7 +5330,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to stop', vi: 'chỉ - dừng, ngừng lại' },
         onyomi: ['シ'],
         kunyomi: ['と.まる', 'と.める'],
-        parts: [{ char: '止', role: 'radical' }],
+        parts: [{ char: '止', role: 'radical', radical: 77 }],
         examples: [
           {
             parts: [
@@ -5361,7 +5361,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ツウ', 'ツ'],
         kunyomi: ['とお.る', 'かよ.う'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '甬', role: 'phonetic' }
         ],
         examples: [
@@ -5400,7 +5400,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イン'],
         kunyomi: ['ひ.く'],
         parts: [
-          { char: '弓', role: 'radical' },
+          { char: '弓', role: 'radical', radical: 57 },
           { char: '丨', role: 'other' }
         ],
         examples: [
@@ -5435,7 +5435,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to eat; food', vi: 'thực - ăn; thức ăn' },
         onyomi: ['ショク', 'ジキ'],
         kunyomi: ['た.べる', 'く.う'],
-        parts: [{ char: '食', role: 'radical' }],
+        parts: [{ char: '食', role: 'radical', radical: 184 }],
         examples: [
           {
             parts: [
@@ -5465,7 +5465,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'rice; America (abbrev.)', vi: 'mễ - gạo; (viết tắt) nước Mỹ' },
         onyomi: ['ベイ', 'マイ'],
         kunyomi: ['こめ'],
-        parts: [{ char: '米', role: 'radical' }],
+        parts: [{ char: '米', role: 'radical', radical: 119 }],
         note: {
           en: 'Also abbreviates America (アメリカ), e.g. 米国 = the USA.',
           vi: 'Còn là chữ viết tắt của nước Mỹ (アメリカ), vd 米国 = Hoa Kỳ.'
@@ -5503,7 +5503,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'meat, flesh', vi: 'nhục - thịt' },
         onyomi: ['ニク'],
         kunyomi: [],
-        parts: [{ char: '肉', role: 'radical' }],
+        parts: [{ char: '肉', role: 'radical', radical: 130 }],
         examples: [
           {
             parts: [{ text: '肉', reading: 'にく' }],
@@ -5531,7 +5531,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チャ', 'サ'],
         kunyomi: [],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '木', role: 'other' }
         ],
         examples: [
@@ -5563,7 +5563,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'wheat, barley', vi: 'mạch - lúa mì, lúa mạch' },
         onyomi: ['バク'],
         kunyomi: ['むぎ'],
-        parts: [{ char: '麦', role: 'radical' }],
+        parts: [{ char: '麦', role: 'radical', radical: 199 }],
         examples: [
           {
             parts: [{ text: '麦', reading: 'むぎ' }],
@@ -5599,7 +5599,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セツ'],
         kunyomi: ['ゆき'],
         parts: [
-          { char: '雨', role: 'radical' },
+          { char: '雨', role: 'radical', radical: 173 },
           { char: '彐', role: 'other' }
         ],
         examples: [
@@ -5629,7 +5629,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ウン'],
         kunyomi: ['くも'],
         parts: [
-          { char: '雨', role: 'radical' },
+          { char: '雨', role: 'radical', radical: 173 },
           { char: '云', role: 'phonetic' }
         ],
         examples: [
@@ -5666,7 +5666,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'wind; style', vi: 'phong - gió; phong cách' },
         onyomi: ['フウ', 'フ'],
         kunyomi: ['かぜ', 'かざ'],
-        parts: [{ char: '風', role: 'radical' }],
+        parts: [{ char: '風', role: 'radical', radical: 182 }],
         examples: [
           {
             parts: [{ text: '風', reading: 'かぜ' }],
@@ -5701,7 +5701,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['デン'],
         kunyomi: [],
         parts: [
-          { char: '雨', role: 'radical' },
+          { char: '雨', role: 'radical', radical: 173 },
           { char: '电', role: 'other' }
         ],
         examples: [
@@ -5734,7 +5734,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ', 'ショウ'],
         kunyomi: ['ほし'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '生', role: 'phonetic' }
         ],
         examples: [
@@ -5764,7 +5764,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ'],
         kunyomi: ['は.れる'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '青', role: 'phonetic' }
         ],
         examples: [
@@ -5797,7 +5797,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'light; to shine', vi: 'quang - ánh sáng; toả sáng' },
         onyomi: ['コウ'],
         kunyomi: ['ひか.る', 'ひかり'],
-        parts: [{ char: '儿', role: 'radical' }],
+        parts: [{ char: '儿', role: 'radical', radical: 10 }],
         examples: [
           {
             parts: [{ text: '光', reading: 'ひかり' }],
@@ -5833,7 +5833,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: ['うみ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '毎', role: 'phonetic' }
         ],
         examples: [
@@ -5871,7 +5871,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チ'],
         kunyomi: ['いけ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '也', role: 'phonetic' }
         ],
         examples: [
@@ -5900,7 +5900,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'valley', vi: 'cốc - thung lũng, hẻm núi' },
         onyomi: ['コク'],
         kunyomi: ['たに'],
-        parts: [{ char: '谷', role: 'radical' }],
+        parts: [{ char: '谷', role: 'radical', radical: 150 }],
         examples: [
           {
             parts: [{ text: '谷', reading: 'たに' }],
@@ -5935,7 +5935,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'bird', vi: 'điểu - con chim' },
         onyomi: ['チョウ'],
         kunyomi: ['とり'],
-        parts: [{ char: '鳥', role: 'radical' }],
+        parts: [{ char: '鳥', role: 'radical', radical: 196 }],
         examples: [
           {
             parts: [
@@ -5958,7 +5958,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fish', vi: 'ngư - con cá' },
         onyomi: ['ギョ'],
         kunyomi: ['さかな', 'うお'],
-        parts: [{ char: '魚', role: 'radical' }],
+        parts: [{ char: '魚', role: 'radical', radical: 195 }],
         examples: [
           {
             parts: [
@@ -5988,7 +5988,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'horse', vi: 'mã - con ngựa' },
         onyomi: ['バ'],
         kunyomi: ['うま', 'ま'],
-        parts: [{ char: '馬', role: 'radical' }],
+        parts: [{ char: '馬', role: 'radical', radical: 187 }],
         examples: [
           {
             parts: [
@@ -6011,7 +6011,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'cow, cattle', vi: 'ngưu - con bò, trâu' },
         onyomi: ['ギュウ'],
         kunyomi: ['うし'],
-        parts: [{ char: '牛', role: 'radical' }],
+        parts: [{ char: '牛', role: 'radical', radical: 93 }],
         examples: [
           {
             parts: [
@@ -6041,7 +6041,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'feather, wing', vi: 'vũ - lông vũ; cánh' },
         onyomi: ['ウ'],
         kunyomi: ['は', 'はね'],
-        parts: [{ char: '羽', role: 'radical' }],
+        parts: [{ char: '羽', role: 'radical', radical: 124 }],
         note: {
           en: 'Also the counter for birds and rabbits (一羽, 二羽).',
           vi: 'Còn là lượng từ đếm chim và thỏ (一羽, 二羽).'
@@ -6075,7 +6075,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'horn; corner, angle', vi: 'giác - sừng; góc, góc cạnh' },
         onyomi: ['カク'],
         kunyomi: ['つの', 'かど'],
-        parts: [{ char: '角', role: 'radical' }],
+        parts: [{ char: '角', role: 'radical', radical: 148 }],
         examples: [
           {
             parts: [
@@ -6107,7 +6107,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['な.く', 'な.る'],
         parts: [
           { char: '口', role: 'semantic' },
-          { char: '鳥', role: 'radical' }
+          { char: '鳥', role: 'radical', radical: 196 }
         ],
         examples: [
           {
@@ -6140,7 +6140,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヤ'],
         kunyomi: ['の'],
         parts: [
-          { char: '里', role: 'radical' },
+          { char: '里', role: 'radical', radical: 166 },
           { char: '予', role: 'phonetic' }
         ],
         examples: [
@@ -6172,7 +6172,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'village; ri (old distance unit)', vi: 'lý - làng quê; dặm (ri)' },
         onyomi: ['リ'],
         kunyomi: ['さと'],
-        parts: [{ char: '里', role: 'radical' }],
+        parts: [{ char: '里', role: 'radical', radical: 166 }],
         examples: [
           {
             parts: [
@@ -6203,7 +6203,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガン'],
         kunyomi: ['いわ'],
         parts: [
-          { char: '山', role: 'radical' },
+          { char: '山', role: 'radical', radical: 46 },
           { char: '石', role: 'semantic' }
         ],
         examples: [
@@ -6236,7 +6236,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'tall, high; expensive', vi: 'cao - cao; đắt' },
         onyomi: ['コウ'],
         kunyomi: ['たか.い'],
-        parts: [{ char: '高', role: 'radical' }],
+        parts: [{ char: '高', role: 'radical', radical: 189 }],
         examples: [
           {
             parts: [
@@ -6267,7 +6267,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タ'],
         kunyomi: ['おお.い'],
         parts: [
-          { char: '夕', role: 'radical' },
+          { char: '夕', role: 'radical', radical: 36 },
           { char: '夕', role: 'other' }
         ],
         examples: [
@@ -6300,7 +6300,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['すく.ない', 'すこ.し'],
         parts: [
-          { char: '小', role: 'radical' },
+          { char: '小', role: 'radical', radical: 42 },
           { char: '丿', role: 'other' }
         ],
         examples: [
@@ -6334,7 +6334,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジャク'],
         kunyomi: ['よわ.い'],
         parts: [
-          { char: '弓', role: 'radical' },
+          { char: '弓', role: 'radical', radical: 57 },
           { char: '弓', role: 'other' }
         ],
         examples: [
@@ -6367,7 +6367,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['メイ', 'ミョウ'],
         kunyomi: ['あか.るい', 'あ.ける'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '月', role: 'semantic' }
         ],
         examples: [
@@ -6403,7 +6403,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ふる.い'],
         parts: [
           { char: '十', role: 'other' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -6437,7 +6437,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [
           { char: '立', role: 'other' },
           { char: '木', role: 'other' },
-          { char: '斤', role: 'radical' }
+          { char: '斤', role: 'radical', radical: 69 }
         ],
         examples: [
           {
@@ -6469,7 +6469,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'long; chief, head', vi: 'trường/trưởng - dài; người đứng đầu' },
         onyomi: ['チョウ'],
         kunyomi: ['なが.い'],
-        parts: [{ char: '長', role: 'radical' }],
+        parts: [{ char: '長', role: 'radical', radical: 168 }],
         examples: [
           {
             parts: [
@@ -6500,7 +6500,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['ひろ.い'],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '厶', role: 'other' }
         ],
         examples: [
@@ -6533,7 +6533,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サイ'],
         kunyomi: ['ほそ.い', 'こま.かい'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '田', role: 'phonetic' }
         ],
         examples: [
@@ -6576,7 +6576,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゴ'],
         kunyomi: ['かた.る'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '口', role: 'other' }
         ],
         examples: [
@@ -6610,7 +6610,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['しる.す'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '己', role: 'phonetic' }
         ],
         examples: [
@@ -6643,7 +6643,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ'],
         kunyomi: ['はか.る'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '十', role: 'other' }
         ],
         examples: [
@@ -6675,7 +6675,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'picture, drawing; stroke', vi: 'họa/hoạch - tranh vẽ; nét (chữ)' },
         onyomi: ['ガ', 'カク'],
         kunyomi: [],
-        parts: [{ char: '田', role: 'radical' }],
+        parts: [{ char: '田', role: 'radical', radical: 102 }],
         examples: [
           {
             parts: [
@@ -6707,7 +6707,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かた', 'かたち'],
         parts: [
           { char: '开', role: 'phonetic' },
-          { char: '彡', role: 'radical' }
+          { char: '彡', role: 'radical', radical: 59 }
         ],
         examples: [
           {
@@ -6741,7 +6741,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '占', role: 'phonetic' },
-          { char: '灬', role: 'radical' }
+          { char: '灬', role: 'radical', radical: 86 }
         ],
         examples: [
           {
@@ -6767,7 +6767,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['なお.す', 'なお.る'],
         parts: [
           { char: '十', role: 'other' },
-          { char: '目', role: 'radical' }
+          { char: '目', role: 'radical', radical: 109 }
         ],
         examples: [
           {
@@ -6806,7 +6806,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['こた.える', 'こた.え'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '口', role: 'other' }
         ],
         examples: [
@@ -6841,7 +6841,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おも.う'],
         parts: [
           { char: '田', role: 'other' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -6874,7 +6874,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['かみ'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '氏', role: 'phonetic' }
         ],
         examples: [
@@ -6915,7 +6915,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'gate', vi: 'môn - cổng, cửa lớn' },
         onyomi: ['モン'],
         kunyomi: ['かど'],
-        parts: [{ char: '門', role: 'radical' }],
+        parts: [{ char: '門', role: 'radical', radical: 169 }],
         examples: [
           {
             parts: [
@@ -6938,7 +6938,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'door; household', vi: 'hộ - cửa (một cánh); hộ gia đình' },
         onyomi: ['コ'],
         kunyomi: ['と'],
-        parts: [{ char: '戸', role: 'radical' }],
+        parts: [{ char: '戸', role: 'radical', radical: 63 }],
         examples: [
           {
             parts: [
@@ -6963,7 +6963,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '厶', role: 'other' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         note: {
           en: 'Also the counter for machines and vehicles (一台, 二台).',
@@ -6992,7 +6992,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チ', 'ジ'],
         kunyomi: [],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '也', role: 'phonetic' }
         ],
         examples: [
@@ -7025,7 +7025,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゲン'],
         kunyomi: ['はら'],
         parts: [
-          { char: '厂', role: 'radical' },
+          { char: '厂', role: 'radical', radical: 27 },
           { char: '白', role: 'other' },
           { char: '小', role: 'other' }
         ],
@@ -7051,7 +7051,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'direction; way; person (polite)', vi: 'phương - hướng; cách; vị (người)' },
         onyomi: ['ホウ'],
         kunyomi: ['かた'],
-        parts: [{ char: '方', role: 'radical' }],
+        parts: [{ char: '方', role: 'radical', radical: 70 }],
         examples: [
           {
             parts: [
@@ -7082,7 +7082,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['おおやけ'],
         parts: [
-          { char: '八', role: 'radical' },
+          { char: '八', role: 'radical', radical: 12 },
           { char: '厶', role: 'other' }
         ],
         examples: [
@@ -7114,7 +7114,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to fit, to match; to join', vi: 'hợp - hợp, khớp; kết hợp' },
         onyomi: ['ゴウ', 'ガッ'],
         kunyomi: ['あ.う', 'あ.わせる'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -7147,7 +7147,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['コウ'],
         kunyomi: ['まじ.わる', 'ま.ぜる'],
-        parts: [{ char: '亠', role: 'radical' }],
+        parts: [{ char: '亠', role: 'radical', radical: 8 }],
         examples: [
           {
             parts: [
@@ -7179,7 +7179,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: [],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '翟', role: 'phonetic' }
         ],
         examples: [
@@ -7224,7 +7224,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['うた'],
         parts: [
           { char: '哥', role: 'phonetic' },
-          { char: '欠', role: 'radical' }
+          { char: '欠', role: 'radical', radical: 76 }
         ],
         examples: [
           {
@@ -7248,7 +7248,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fun, comfort; music', vi: 'lạc/nhạc - vui, thoải mái; âm nhạc' },
         onyomi: ['ガク', 'ラク'],
         kunyomi: ['たの.しい'],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -7280,7 +7280,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カツ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '舌', role: 'phonetic' }
         ],
         examples: [
@@ -7312,7 +7312,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'color, hue', vi: 'sắc - màu sắc' },
         onyomi: ['ショク', 'シキ'],
         kunyomi: ['いろ'],
-        parts: [{ char: '色', role: 'radical' }],
+        parts: [{ char: '色', role: 'radical', radical: 139 }],
         examples: [
           {
             parts: [
@@ -7335,7 +7335,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'yellow', vi: 'hoàng - màu vàng' },
         onyomi: ['コウ', 'オウ'],
         kunyomi: ['き', 'こ'],
-        parts: [{ char: '黄', role: 'radical' }],
+        parts: [{ char: '黄', role: 'radical', radical: 201 }],
         examples: [
           {
             parts: [
@@ -7358,7 +7358,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'black', vi: 'hắc - màu đen' },
         onyomi: ['コク'],
         kunyomi: ['くろ'],
-        parts: [{ char: '黒', role: 'radical' }],
+        parts: [{ char: '黒', role: 'radical', radical: 203 }],
         examples: [
           {
             parts: [
@@ -7383,7 +7383,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['まる'],
         parts: [
           { char: '九', role: 'other' },
-          { char: '丶', role: 'radical' }
+          { char: '丶', role: 'radical', radical: 3 }
         ],
         examples: [
           {
@@ -7407,7 +7407,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sword, blade', vi: 'đao - dao, kiếm' },
         onyomi: ['トウ'],
         kunyomi: ['かたな'],
-        parts: [{ char: '刀', role: 'radical' }],
+        parts: [{ char: '刀', role: 'radical', radical: 18 }],
         examples: [
           {
             parts: [
@@ -7431,7 +7431,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'bow (for archery)', vi: 'cung - cái cung (bắn tên)' },
         onyomi: ['キュウ'],
         kunyomi: ['ゆみ'],
-        parts: [{ char: '弓', role: 'radical' }],
+        parts: [{ char: '弓', role: 'radical', radical: 57 }],
         examples: [
           {
             parts: [
@@ -7454,7 +7454,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'arrow', vi: 'thỉ - mũi tên' },
         onyomi: ['シ'],
         kunyomi: ['や'],
-        parts: [{ char: '矢', role: 'radical' }],
+        parts: [{ char: '矢', role: 'radical', radical: 111 }],
         examples: [
           {
             parts: [
@@ -7489,7 +7489,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン', 'ケン'],
         kunyomi: ['あいだ', 'ま'],
         parts: [
-          { char: '門', role: 'radical' },
+          { char: '門', role: 'radical', radical: 169 },
           { char: '日', role: 'other' }
         ],
         examples: [
@@ -7522,7 +7522,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '气', role: 'phonetic' }
         ],
         examples: [
@@ -7554,7 +7554,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'noon, midday', vi: 'ngọ - giữa trưa' },
         onyomi: ['ゴ'],
         kunyomi: [],
-        parts: [{ char: '十', role: 'radical' }],
+        parts: [{ char: '十', role: 'radical', radical: 24 }],
         examples: [
           {
             parts: [
@@ -7586,7 +7586,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['てら'],
         parts: [
           { char: '土', role: 'other' },
-          { char: '寸', role: 'radical' }
+          { char: '寸', role: 'radical', radical: 41 }
         ],
         examples: [
           {
@@ -7620,7 +7620,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['き.る', 'き.れる'],
         parts: [
           { char: '七', role: 'phonetic' },
-          { char: '刀', role: 'radical' }
+          { char: '刀', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -7652,7 +7652,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: ['ふね', 'ふな'],
         parts: [
-          { char: '舟', role: 'radical' },
+          { char: '舟', role: 'radical', radical: 137 },
           { char: '八', role: 'other' },
           { char: '口', role: 'other' }
         ],
@@ -7687,7 +7687,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '白', role: 'other' },
           { char: '水', role: 'other' }
         ],
@@ -7721,7 +7721,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソ'],
         kunyomi: ['く.む', 'くみ'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '且', role: 'phonetic' }
         ],
         examples: [
@@ -7758,7 +7758,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['トウ'],
         kunyomi: ['あ.たる', 'あ.てる'],
-        parts: [{ char: '彐', role: 'radical' }],
+        parts: [{ char: '彐', role: 'radical', radical: 58 }],
         examples: [
           {
             parts: [
@@ -7790,7 +7790,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ', 'エ'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '会', role: 'phonetic' }
         ],
         examples: [
@@ -7832,7 +7832,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['わる.い'],
         parts: [
           { char: '亜', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -7864,7 +7864,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['アン'],
         kunyomi: ['やす.い'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '女', role: 'other' }
         ],
         examples: [
@@ -7897,7 +7897,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['アン'],
         kunyomi: ['くら.い'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '音', role: 'phonetic' }
         ],
         examples: [
@@ -7929,7 +7929,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'happiness, good fortune', vi: 'hạnh - hạnh phúc, may mắn' },
         onyomi: ['コウ'],
         kunyomi: ['しあわ.せ', 'さいわ.い'],
-        parts: [{ char: '干', role: 'radical' }],
+        parts: [{ char: '干', role: 'radical', radical: 51 }],
         examples: [
           {
             parts: [
@@ -7961,7 +7961,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かな.しい'],
         parts: [
           { char: '非', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -7996,7 +7996,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '音', role: 'semantic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -8029,7 +8029,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '咸', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -8063,7 +8063,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '相', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -8099,7 +8099,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あい'],
         parts: [
           { char: '木', role: 'other' },
-          { char: '目', role: 'radical' }
+          { char: '目', role: 'radical', radical: 109 }
         ],
         examples: [
           {
@@ -8132,7 +8132,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いき'],
         parts: [
           { char: '自', role: 'semantic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -8172,7 +8172,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ'],
         kunyomi: [],
         parts: [
-          { char: '匸', role: 'radical' },
+          { char: '匸', role: 'radical', radical: 23 },
           { char: '矢', role: 'other' }
         ],
         examples: [
@@ -8206,7 +8206,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ビョウ'],
         kunyomi: ['や.む', 'やまい'],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '丙', role: 'phonetic' }
         ],
         examples: [
@@ -8239,7 +8239,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['し.ぬ'],
         parts: [
-          { char: '歹', role: 'radical' },
+          { char: '歹', role: 'radical', radical: 78 },
           { char: '匕', role: 'other' }
         ],
         examples: [
@@ -8271,7 +8271,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'blood', vi: 'huyết - máu' },
         onyomi: ['ケツ'],
         kunyomi: ['ち'],
-        parts: [{ char: '血', role: 'radical' }],
+        parts: [{ char: '血', role: 'radical', radical: 143 }],
         examples: [
           {
             parts: [
@@ -8302,7 +8302,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヤク'],
         kunyomi: ['くすり'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '楽', role: 'phonetic' }
         ],
         examples: [
@@ -8334,7 +8334,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'nose', vi: 'tị - cái mũi' },
         onyomi: ['ビ'],
         kunyomi: ['はな'],
-        parts: [{ char: '鼻', role: 'radical' }],
+        parts: [{ char: '鼻', role: 'radical', radical: 209 }],
         examples: [
           {
             parts: [
@@ -8357,7 +8357,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'tooth', vi: 'xỉ - răng' },
         onyomi: ['シ'],
         kunyomi: ['は'],
-        parts: [{ char: '歯', role: 'radical' }],
+        parts: [{ char: '歯', role: 'radical', radical: 211 }],
         examples: [
           {
             parts: [
@@ -8382,7 +8382,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['ゆび', 'さ.す'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '旨', role: 'phonetic' }
         ],
         examples: [
@@ -8414,7 +8414,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'skin, hide; peel', vi: 'bì - da; vỏ' },
         onyomi: ['ヒ'],
         kunyomi: ['かわ'],
-        parts: [{ char: '皮', role: 'radical' }],
+        parts: [{ char: '皮', role: 'radical', radical: 107 }],
         examples: [
           {
             parts: [
@@ -8437,7 +8437,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'body; oneself', vi: 'thân - thân thể; bản thân' },
         onyomi: ['シン'],
         kunyomi: ['み'],
-        parts: [{ char: '身', role: 'radical' }],
+        parts: [{ char: '身', role: 'radical', radical: 158 }],
         examples: [
           {
             parts: [
@@ -8470,7 +8470,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '免', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -8495,7 +8495,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ'],
         kunyomi: ['なら.う'],
         parts: [
-          { char: '羽', role: 'radical' },
+          { char: '羽', role: 'radical', radical: 124 },
           { char: '白', role: 'other' }
         ],
         examples: [
@@ -8528,7 +8528,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キュウ'],
         kunyomi: ['きわ.める'],
         parts: [
-          { char: '穴', role: 'radical' },
+          { char: '穴', role: 'radical', radical: 116 },
           { char: '九', role: 'phonetic' }
         ],
         examples: [
@@ -8558,7 +8558,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン'],
         kunyomi: ['と.ぐ'],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '开', role: 'phonetic' }
         ],
         examples: [
@@ -8591,7 +8591,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キュウ'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '及', role: 'phonetic' }
         ],
         examples: [
@@ -8625,7 +8625,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '是', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -8658,7 +8658,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['と.う', 'と.い'],
         parts: [
           { char: '門', role: 'phonetic' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -8690,7 +8690,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: [],
         parts: [
-          { char: '立', role: 'radical' },
+          { char: '立', role: 'radical', radical: 117 },
           { char: '早', role: 'other' }
         ],
         examples: [
@@ -8716,7 +8716,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '寺', role: 'phonetic' }
         ],
         examples: [
@@ -8744,7 +8744,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['ギョウ', 'ゴウ'],
         kunyomi: ['わざ'],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -8783,7 +8783,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ウン'],
         kunyomi: ['はこ.ぶ'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '軍', role: 'phonetic' }
         ],
         examples: [
@@ -8817,7 +8817,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['うご.く'],
         parts: [
           { char: '重', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -8849,7 +8849,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テン'],
         kunyomi: ['ころ.ぶ', 'ころ.がる'],
         parts: [
-          { char: '車', role: 'radical' },
+          { char: '車', role: 'radical', radical: 159 },
           { char: '云', role: 'phonetic' }
         ],
         examples: [
@@ -8883,7 +8883,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: ['すす.む'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '隹', role: 'phonetic' }
         ],
         examples: [
@@ -8915,7 +8915,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to chase, to pursue', vi: 'truy - đuổi theo, truy đuổi' },
         onyomi: ['ツイ'],
         kunyomi: ['お.う'],
-        parts: [{ char: '辶', role: 'radical' }],
+        parts: [{ char: '辶', role: 'radical', radical: 162 }],
         examples: [
           {
             parts: [
@@ -8947,7 +8947,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to send; to see off', vi: 'tống - gửi, đưa tiễn' },
         onyomi: ['ソウ'],
         kunyomi: ['おく.る'],
-        parts: [{ char: '辶', role: 'radical' }],
+        parts: [{ char: '辶', role: 'radical', radical: 162 }],
         examples: [
           {
             parts: [
@@ -8979,7 +8979,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヘン'],
         kunyomi: ['かえ.す', 'かえ.る'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '反', role: 'phonetic' }
         ],
         examples: [
@@ -9012,7 +9012,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユウ'],
         kunyomi: ['あそ.ぶ'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '方', role: 'other' },
           { char: '子', role: 'other' }
         ],
@@ -9047,7 +9047,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エイ'],
         kunyomi: ['およ.ぐ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '永', role: 'phonetic' }
         ],
         examples: [
@@ -9080,7 +9080,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'travel, journey', vi: 'lữ - đi du lịch, hành trình' },
         onyomi: ['リョ'],
         kunyomi: ['たび'],
-        parts: [{ char: '方', role: 'radical' }],
+        parts: [{ char: '方', role: 'radical', radical: 70 }],
         examples: [
           {
             parts: [
@@ -9119,7 +9119,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オン'],
         kunyomi: ['あたた.かい'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '日', role: 'other' },
           { char: '皿', role: 'other' }
         ],
@@ -9154,7 +9154,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['ゆ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '日', role: 'other' }
         ],
         examples: [
@@ -9180,7 +9180,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハ'],
         kunyomi: ['なみ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '皮', role: 'phonetic' }
         ],
         examples: [
@@ -9206,7 +9206,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒョウ'],
         kunyomi: ['こおり', 'ひ'],
         parts: [
-          { char: '水', role: 'radical' },
+          { char: '水', role: 'radical', radical: 85 },
           { char: '丶', role: 'other' }
         ],
         examples: [
@@ -9232,7 +9232,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コ'],
         kunyomi: ['みずうみ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '胡', role: 'phonetic' }
         ],
         examples: [
@@ -9258,7 +9258,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['みなと'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '巷', role: 'phonetic' }
         ],
         examples: [
@@ -9283,7 +9283,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'island', vi: 'đảo - hòn đảo' },
         onyomi: ['トウ'],
         kunyomi: ['しま'],
-        parts: [{ char: '山', role: 'radical' }],
+        parts: [{ char: '山', role: 'radical', radical: 46 }],
         examples: [
           {
             parts: [
@@ -9307,7 +9307,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガン'],
         kunyomi: ['きし'],
         parts: [
-          { char: '山', role: 'radical' },
+          { char: '山', role: 'radical', radical: 46 },
           { char: '厂', role: 'other' }
         ],
         examples: [
@@ -9341,7 +9341,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['すみ'],
         parts: [
           { char: '山', role: 'other' },
-          { char: '火', role: 'radical' }
+          { char: '火', role: 'radical', radical: 86 }
         ],
         examples: [
           {
@@ -9366,7 +9366,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユ'],
         kunyomi: ['あぶら'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '由', role: 'phonetic' }
         ],
         examples: [
@@ -9400,7 +9400,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イン'],
         kunyomi: ['の.む'],
         parts: [
-          { char: '食', role: 'radical' },
+          { char: '食', role: 'radical', radical: 184 },
           { char: '欠', role: 'semantic' }
         ],
         examples: [
@@ -9435,7 +9435,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['さけ', 'さか'],
         parts: [
           { char: '氵', role: 'other' },
-          { char: '酉', role: 'radical' }
+          { char: '酉', role: 'radical', radical: 164 }
         ],
         examples: [
           {
@@ -9468,7 +9468,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ミ'],
         kunyomi: ['あじ'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '未', role: 'phonetic' }
         ],
         examples: [
@@ -9501,7 +9501,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒン'],
         kunyomi: ['しな'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '口', role: 'other' },
           { char: '口', role: 'other' }
         ],
@@ -9539,7 +9539,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '目', role: 'other' },
-          { char: '八', role: 'radical' }
+          { char: '八', role: 'radical', radical: 12 }
         ],
         examples: [
           {
@@ -9571,7 +9571,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['に'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '何', role: 'phonetic' }
         ],
         examples: [
@@ -9597,7 +9597,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['はこ'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '相', role: 'phonetic' }
         ],
         examples: [
@@ -9630,7 +9630,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'plate, dish', vi: 'mãnh - cái đĩa' },
         onyomi: [],
         kunyomi: ['さら'],
-        parts: [{ char: '皿', role: 'radical' }],
+        parts: [{ char: '皿', role: 'radical', radical: 108 }],
         examples: [
           {
             parts: [
@@ -9665,7 +9665,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フク'],
         kunyomi: [],
         parts: [
-          { char: '月', role: 'radical' },
+          { char: '月', role: 'radical', radical: 74 },
           { char: '卩', role: 'other' },
           { char: '又', role: 'other' }
         ],
@@ -9692,7 +9692,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フク'],
         kunyomi: [],
         parts: [
-          { char: '礻', role: 'radical' },
+          { char: '礻', role: 'radical', radical: 113 },
           { char: '畐', role: 'phonetic' }
         ],
         examples: [
@@ -9733,7 +9733,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ', 'ジ'],
         kunyomi: ['つか.える'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '士', role: 'phonetic' }
         ],
         examples: [
@@ -9766,7 +9766,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'matter, thing, affair', vi: 'sự - việc, sự việc' },
         onyomi: ['ジ'],
         kunyomi: ['こと'],
-        parts: [{ char: '亅', role: 'radical' }],
+        parts: [{ char: '亅', role: 'radical', radical: 6 }],
         examples: [
           {
             parts: [
@@ -9797,7 +9797,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['つか.う'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '吏', role: 'phonetic' }
         ],
         examples: [
@@ -9830,7 +9830,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ'],
         kunyomi: ['かかり', 'かか.る'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '系', role: 'phonetic' }
         ],
         examples: [
@@ -9856,7 +9856,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヤク', 'エキ'],
         kunyomi: [],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '殳', role: 'other' }
         ],
         examples: [
@@ -9882,7 +9882,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イン'],
         kunyomi: [],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '貝', role: 'other' }
         ],
         examples: [
@@ -9915,7 +9915,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キャク', 'カク'],
         kunyomi: [],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '口', role: 'other' }
         ],
         examples: [
@@ -9942,7 +9942,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['きみ'],
         parts: [
           { char: '尹', role: 'other' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -9974,7 +9974,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュ'],
         kunyomi: ['ぬし', 'おも'],
         parts: [
-          { char: '丶', role: 'radical' },
+          { char: '丶', role: 'radical', radical: 3 },
           { char: '王', role: 'other' }
         ],
         examples: [
@@ -10008,7 +10008,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シャ'],
         kunyomi: ['もの'],
         parts: [
-          { char: '耂', role: 'radical' },
+          { char: '耂', role: 'radical', radical: 125 },
           { char: '日', role: 'other' }
         ],
         examples: [
@@ -10049,7 +10049,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オク'],
         kunyomi: ['や'],
         parts: [
-          { char: '尸', role: 'radical' },
+          { char: '尸', role: 'radical', radical: 44 },
           { char: '至', role: 'other' }
         ],
         examples: [
@@ -10082,7 +10082,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョク'],
         kunyomi: [],
         parts: [
-          { char: '尸', role: 'radical' },
+          { char: '尸', role: 'radical', radical: 44 },
           { char: '口', role: 'other' }
         ],
         examples: [
@@ -10115,7 +10115,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キュウ', 'グウ'],
         kunyomi: ['みや'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '口', role: 'other' },
           { char: '口', role: 'other' }
         ],
@@ -10149,7 +10149,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['やかた'],
         parts: [
-          { char: '食', role: 'radical' },
+          { char: '食', role: 'radical', radical: 184 },
           { char: '官', role: 'phonetic' }
         ],
         examples: [
@@ -10183,7 +10183,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コ', 'ク'],
         kunyomi: [],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '車', role: 'semantic' }
         ],
         examples: [
@@ -10216,7 +10216,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: ['にわ'],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '廷', role: 'phonetic' }
         ],
         examples: [
@@ -10250,7 +10250,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['みやこ'],
         parts: [
           { char: '者', role: 'phonetic' },
-          { char: '阝', role: 'radical' }
+          { char: '阝', role: 'radical', radical: 163 }
         ],
         examples: [
           {
@@ -10284,7 +10284,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ク'],
         kunyomi: [],
         parts: [
-          { char: '匸', role: 'radical' },
+          { char: '匸', role: 'radical', radical: 23 },
           { char: '乂', role: 'other' }
         ],
         examples: [
@@ -10310,7 +10310,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: [],
         parts: [
-          { char: '田', role: 'radical' },
+          { char: '田', role: 'radical', radical: 102 },
           { char: '介', role: 'phonetic' }
         ],
         examples: [
@@ -10342,7 +10342,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'state, province; sandbar', vi: 'châu - châu, bang; bãi giữa sông' },
         onyomi: ['シュウ'],
         kunyomi: ['す'],
-        parts: [{ char: '川', role: 'radical' }],
+        parts: [{ char: '川', role: 'radical', radical: 47 }],
         examples: [
           {
             parts: [
@@ -10374,7 +10374,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダ'],
         kunyomi: ['う.つ'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '丁', role: 'phonetic' }
         ],
         examples: [
@@ -10407,7 +10407,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['な.げる'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '殳', role: 'phonetic' }
         ],
         examples: [
@@ -10441,7 +10441,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジ'],
         kunyomi: ['も.つ'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '寺', role: 'phonetic' }
         ],
         examples: [
@@ -10476,7 +10476,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['と.る'],
         parts: [
           { char: '耳', role: 'other' },
-          { char: '又', role: 'radical' }
+          { char: '又', role: 'radical', radical: 29 }
         ],
         examples: [
           {
@@ -10514,7 +10514,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [
           { char: '爫', role: 'other' },
           { char: '冖', role: 'other' },
-          { char: '又', role: 'radical' }
+          { char: '又', role: 'radical', radical: 29 }
         ],
         examples: [
           {
@@ -10547,7 +10547,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ', 'ジュウ'],
         kunyomi: ['ひろ.う'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '合', role: 'phonetic' }
         ],
         examples: [
@@ -10574,7 +10574,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['き.える', 'け.す'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '肖', role: 'phonetic' }
         ],
         examples: [
@@ -10609,7 +10609,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['たす.ける', 'たす.かる'],
         parts: [
           { char: '且', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -10642,7 +10642,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケツ'],
         kunyomi: ['き.める', 'き.まる'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '夬', role: 'phonetic' }
         ],
         examples: [
@@ -10676,7 +10676,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['お.きる', 'お.こる'],
         parts: [
-          { char: '走', role: 'radical' },
+          { char: '走', role: 'radical', radical: 156 },
           { char: '己', role: 'phonetic' }
         ],
         examples: [
@@ -10719,7 +10719,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['さむ.い'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '冫', role: 'other' }
         ],
         examples: [
@@ -10752,7 +10752,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショ'],
         kunyomi: ['あつ.い'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '者', role: 'phonetic' }
         ],
         examples: [
@@ -10786,7 +10786,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['むかし'],
         parts: [
           { char: '廿', role: 'other' },
-          { char: '日', role: 'radical' }
+          { char: '日', role: 'radical', radical: 72 }
         ],
         examples: [
           {
@@ -10812,7 +10812,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '其', role: 'phonetic' },
-          { char: '月', role: 'radical' }
+          { char: '月', role: 'radical', radical: 74 }
         ],
         examples: [
           {
@@ -10845,7 +10845,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いそ.ぐ'],
         parts: [
           { char: '彐', role: 'other' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -10877,7 +10877,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソク'],
         kunyomi: ['はや.い'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '束', role: 'phonetic' }
         ],
         examples: [
@@ -10910,7 +10910,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ド', 'ト'],
         kunyomi: ['たび'],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '又', role: 'other' }
         ],
         examples: [
@@ -10943,7 +10943,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ビョウ'],
         kunyomi: [],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '少', role: 'phonetic' }
         ],
         examples: [
@@ -10970,7 +10970,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タン'],
         kunyomi: ['みじか.い'],
         parts: [
-          { char: '矢', role: 'radical' },
+          { char: '矢', role: 'radical', radical: 111 },
           { char: '豆', role: 'phonetic' }
         ],
         examples: [
@@ -11003,7 +11003,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バイ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '咅', role: 'phonetic' }
         ],
         examples: [
@@ -11036,7 +11036,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to raise, to grow up', vi: 'dục - nuôi dưỡng, lớn lên' },
         onyomi: ['イク'],
         kunyomi: ['そだ.てる', 'そだ.つ'],
-        parts: [{ char: '肉', role: 'radical' }],
+        parts: [{ char: '肉', role: 'radical', radical: 130 }],
         examples: [
           {
             parts: [
@@ -11068,7 +11068,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショク'],
         kunyomi: ['う.える'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '直', role: 'phonetic' }
         ],
         examples: [
@@ -11103,7 +11103,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コン'],
         kunyomi: ['ね'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '艮', role: 'phonetic' }
         ],
         examples: [
@@ -11129,7 +11129,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: ['は'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '世', role: 'phonetic' },
           { char: '木', role: 'other' }
         ],
@@ -11163,7 +11163,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fruit, nut; truth, real', vi: 'thực - quả, hạt; sự thật, thực' },
         onyomi: ['ジツ'],
         kunyomi: ['み', 'みの.る'],
-        parts: [{ char: '宀', role: 'radical' }],
+        parts: [{ char: '宀', role: 'radical', radical: 40 }],
         examples: [
           {
             parts: [
@@ -11194,7 +11194,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ラク'],
         kunyomi: ['お.ちる', 'お.とす'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '氵', role: 'other' },
           { char: '各', role: 'phonetic' }
         ],
@@ -11231,7 +11231,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リョク', 'ロク'],
         kunyomi: ['みどり'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '彔', role: 'phonetic' }
         ],
         examples: [
@@ -11258,7 +11258,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['はた', 'はたけ'],
         parts: [
           { char: '火', role: 'semantic' },
-          { char: '田', role: 'radical' }
+          { char: '田', role: 'radical', radical: 102 }
         ],
         note: {
           en: "A kokuji (kanji made in Japan), so it has no on'yomi.",
@@ -11296,7 +11296,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '曲', role: 'other' },
-          { char: '辰', role: 'radical' }
+          { char: '辰', role: 'radical', radical: 161 }
         ],
         examples: [
           {
@@ -11331,7 +11331,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ク'],
         kunyomi: ['くる.しい', 'にが.い'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '古', role: 'phonetic' }
         ],
         examples: [
@@ -11373,7 +11373,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: ['ひら.く', 'あ.ける'],
         parts: [
-          { char: '門', role: 'radical' },
+          { char: '門', role: 'radical', radical: 169 },
           { char: '开', role: 'other' }
         ],
         examples: [
@@ -11407,7 +11407,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: [],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '皆', role: 'phonetic' }
         ],
         examples: [
@@ -11440,7 +11440,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イン'],
         kunyomi: [],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '完', role: 'phonetic' }
         ],
         examples: [
@@ -11474,7 +11474,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エキ'],
         kunyomi: [],
         parts: [
-          { char: '馬', role: 'radical' },
+          { char: '馬', role: 'radical', radical: 187 },
           { char: '尺', role: 'phonetic' }
         ],
         examples: [
@@ -11501,7 +11501,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '冂', role: 'other' },
-          { char: '大', role: 'radical' }
+          { char: '大', role: 'radical', radical: 37 }
         ],
         examples: [
           {
@@ -11527,7 +11527,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オウ'],
         kunyomi: ['よこ'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '黄', role: 'phonetic' }
         ],
         examples: [
@@ -11554,7 +11554,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チュウ'],
         kunyomi: ['はしら'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '主', role: 'phonetic' }
         ],
         examples: [
@@ -11588,7 +11588,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン', 'バン'],
         kunyomi: ['いた'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '反', role: 'phonetic' }
         ],
         examples: [
@@ -11614,7 +11614,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン'],
         kunyomi: ['さか'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '反', role: 'phonetic' }
         ],
         examples: [
@@ -11649,7 +11649,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ'],
         kunyomi: ['はし'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '喬', role: 'phonetic' }
         ],
         examples: [
@@ -11692,7 +11692,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['はじ.める', 'はじ.まる'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '台', role: 'phonetic' }
         ],
         examples: [
@@ -11726,7 +11726,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ'],
         kunyomi: ['お.わる', 'お.える'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '冬', role: 'phonetic' }
         ],
         examples: [
@@ -11760,7 +11760,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ'],
         kunyomi: ['あつ.める', 'あつ.まる'],
         parts: [
-          { char: '隹', role: 'radical' },
+          { char: '隹', role: 'radical', radical: 172 },
           { char: '木', role: 'semantic' }
         ],
         examples: [
@@ -11794,7 +11794,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュウ'],
         kunyomi: ['す.む'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '主', role: 'phonetic' }
         ],
         examples: [
@@ -11827,7 +11827,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュ', 'ス'],
         kunyomi: ['まも.る'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '寸', role: 'other' }
         ],
         examples: [
@@ -11861,7 +11861,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タイ'],
         kunyomi: ['ま.つ'],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '寺', role: 'phonetic' }
         ],
         examples: [
@@ -11895,7 +11895,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ', 'ジョウ'],
         kunyomi: ['さだ.める'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '疋', role: 'other' }
         ],
         examples: [
@@ -11930,7 +11930,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['き.る', 'つ.く'],
         parts: [
           { char: '羊', role: 'other' },
-          { char: '目', role: 'radical' }
+          { char: '目', role: 'radical', radical: 109 }
         ],
         examples: [
           {
@@ -11963,7 +11963,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['はな.す', 'はな.つ'],
         parts: [
           { char: '方', role: 'phonetic' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -11995,7 +11995,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チュウ'],
         kunyomi: ['そそ.ぐ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '主', role: 'phonetic' }
         ],
         examples: [
@@ -12036,7 +12036,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン', 'ジン'],
         kunyomi: ['かみ'],
         parts: [
-          { char: '礻', role: 'radical' },
+          { char: '礻', role: 'radical', radical: 113 },
           { char: '申', role: 'phonetic' }
         ],
         examples: [
@@ -12063,7 +12063,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ま'],
         parts: [
           { char: '十', role: 'other' },
-          { char: '目', role: 'radical' },
+          { char: '目', role: 'radical', radical: 109 },
           { char: '八', role: 'other' }
         ],
         examples: [
@@ -12097,7 +12097,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: ['ふか.い'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '罙', role: 'phonetic' }
         ],
         examples: [
@@ -12129,7 +12129,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to say, to state (humble)', vi: 'thân - thưa, nói (khiêm nhường)' },
         onyomi: ['シン'],
         kunyomi: ['もう.す'],
-        parts: [{ char: '田', role: 'radical' }],
+        parts: [{ char: '田', role: 'radical', radical: 102 }],
         examples: [
           {
             parts: [
@@ -12165,7 +12165,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [
           { char: '夕', role: 'other' },
           { char: '又', role: 'other' },
-          { char: '示', role: 'radical' }
+          { char: '示', role: 'radical', radical: 113 }
         ],
         examples: [
           {
@@ -12198,7 +12198,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['レイ', 'ライ'],
         kunyomi: [],
         parts: [
-          { char: '礻', role: 'radical' },
+          { char: '礻', role: 'radical', radical: 113 },
           { char: '乚', role: 'other' }
         ],
         examples: [
@@ -12223,7 +12223,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'generation; world; age', vi: 'thế - đời, thế giới; thế hệ' },
         onyomi: ['セイ', 'セ'],
         kunyomi: ['よ'],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [
@@ -12262,7 +12262,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゼン'],
         kunyomi: ['すべ.て', 'まった.く'],
         parts: [
-          { char: '入', role: 'radical' },
+          { char: '入', role: 'radical', radical: 11 },
           { char: '王', role: 'other' }
         ],
         examples: [
@@ -12302,7 +12302,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゾク'],
         kunyomi: [],
         parts: [
-          { char: '方', role: 'radical' },
+          { char: '方', role: 'radical', radical: 70 },
           { char: '矢', role: 'other' }
         ],
         examples: [
@@ -12336,7 +12336,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タ'],
         kunyomi: ['ほか'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '也', role: 'phonetic' }
         ],
         examples: [
@@ -12377,7 +12377,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダン'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '炎', role: 'phonetic' }
         ],
         examples: [
@@ -12413,7 +12413,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['しら.べる', 'ととの.える'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '周', role: 'phonetic' }
         ],
         examples: [
@@ -12447,7 +12447,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: [],
         parts: [
-          { char: '巾', role: 'radical' },
+          { char: '巾', role: 'radical', radical: 50 },
           { char: '長', role: 'phonetic' }
         ],
         examples: [
@@ -12481,7 +12481,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '工', role: 'other' },
-          { char: '弋', role: 'radical' }
+          { char: '弋', role: 'radical', radical: 56 }
         ],
         examples: [
           {
@@ -12507,7 +12507,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゴウ'],
         kunyomi: [],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '丂', role: 'other' }
         ],
         examples: [
@@ -12540,7 +12540,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダイ'],
         kunyomi: [],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '弟', role: 'phonetic' }
         ],
         examples: [
@@ -12575,7 +12575,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['チョウ', 'テイ'],
         kunyomi: [],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [
@@ -12608,7 +12608,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['リョウ'],
         kunyomi: [],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [
@@ -12639,7 +12639,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギン'],
         kunyomi: [],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '艮', role: 'phonetic' }
         ],
         examples: [
@@ -12665,7 +12665,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハイ'],
         kunyomi: ['くば.る'],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '己', role: 'other' }
         ],
         examples: [
@@ -12705,7 +12705,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sheep', vi: 'dương - con cừu' },
         onyomi: ['ヨウ'],
         kunyomi: ['ひつじ'],
-        parts: [{ char: '羊', role: 'radical' }],
+        parts: [{ char: '羊', role: 'radical', radical: 123 }],
         examples: [
           {
             parts: [
@@ -12729,7 +12729,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '羊', role: 'phonetic' }
         ],
         examples: [
@@ -12763,7 +12763,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: [],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '昜', role: 'phonetic' }
         ],
         examples: [
@@ -12799,7 +12799,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: ['さま'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '羊', role: 'other' }
         ],
         examples: [
@@ -12832,7 +12832,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リュウ'],
         kunyomi: ['なが.れる', 'なが.す'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '川', role: 'other' }
         ],
         examples: [
@@ -12865,7 +12865,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'flat, level; peaceful', vi: 'bình - bằng phẳng; bình yên' },
         onyomi: ['ヘイ', 'ビョウ'],
         kunyomi: ['たい.ら', 'ひら'],
-        parts: [{ char: '干', role: 'radical' }],
+        parts: [{ char: '干', role: 'radical', radical: 51 }],
         examples: [
           {
             parts: [
@@ -12898,7 +12898,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['ヒョウ'],
         kunyomi: ['おもて', 'あらわ.す'],
-        parts: [{ char: '衣', role: 'radical' }],
+        parts: [{ char: '衣', role: 'radical', radical: 145 }],
         examples: [
           {
             parts: [
@@ -12931,7 +12931,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['そ.る', 'そ.らす'],
         parts: [
           { char: '厂', role: 'other' },
-          { char: '又', role: 'radical' }
+          { char: '又', role: 'radical', radical: 29 }
         ],
         examples: [
           {
@@ -12965,7 +12965,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['ハツ', 'ホツ'],
         kunyomi: [],
-        parts: [{ char: '癶', role: 'radical' }],
+        parts: [{ char: '癶', role: 'radical', radical: 105 }],
         examples: [
           {
             parts: [
@@ -12996,7 +12996,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キュウ'],
         kunyomi: ['たま'],
         parts: [
-          { char: '王', role: 'radical' },
+          { char: '王', role: 'radical', radical: 96 },
           { char: '求', role: 'phonetic' }
         ],
         examples: [
@@ -13037,7 +13037,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒツ'],
         kunyomi: ['ふで'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '聿', role: 'semantic' }
         ],
         examples: [
@@ -13072,7 +13072,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['カン'],
         kunyomi: [],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -13103,7 +13103,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シャ'],
         kunyomi: ['うつ.す', 'うつ.る'],
         parts: [
-          { char: '冖', role: 'radical' },
+          { char: '冖', role: 'radical', radical: 14 },
           { char: '与', role: 'other' }
         ],
         examples: [
@@ -13138,7 +13138,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ドウ'],
         kunyomi: ['わらべ'],
         parts: [
-          { char: '立', role: 'radical' },
+          { char: '立', role: 'radical', radical: 117 },
           { char: '里', role: 'other' }
         ],
         examples: [
@@ -13171,7 +13171,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テキ'],
         kunyomi: ['ふえ'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '由', role: 'phonetic' }
         ],
         examples: [
@@ -13205,7 +13205,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ビ'],
         kunyomi: ['うつく.しい'],
         parts: [
-          { char: '羊', role: 'radical' },
+          { char: '羊', role: 'radical', radical: 123 },
           { char: '大', role: 'other' }
         ],
         examples: [
@@ -13239,7 +13239,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['レン'],
         kunyomi: ['ね.る'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '東', role: 'phonetic' }
         ],
         examples: [
@@ -13273,7 +13273,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '歹', role: 'other' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -13298,7 +13298,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['ひと.しい', 'など'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '寺', role: 'phonetic' }
         ],
         examples: [
@@ -13331,7 +13331,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'reason, cause; via, from', vi: 'do - lý do; từ, bởi' },
         onyomi: ['ユ', 'ユウ', 'ユイ'],
         kunyomi: ['よし'],
-        parts: [{ char: '田', role: 'radical' }],
+        parts: [{ char: '田', role: 'radical', radical: 102 }],
         examples: [
           {
             parts: [
@@ -13371,7 +13371,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あきな.う'],
         parts: [
           { char: '立', role: 'other' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -13404,7 +13404,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '禾', role: 'other' },
-          { char: '女', role: 'radical' }
+          { char: '女', role: 'radical', radical: 38 }
         ],
         examples: [
           {
@@ -13439,7 +13439,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ば.ける'],
         parts: [
           { char: '亻', role: 'other' },
-          { char: '匕', role: 'radical' }
+          { char: '匕', role: 'radical', radical: 21 }
         ],
         examples: [
           {
@@ -13475,7 +13475,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダイ', 'タイ'],
         kunyomi: ['か.わる', 'よ', 'しろ'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '弋', role: 'phonetic' }
         ],
         examples: [
@@ -13511,7 +13511,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '文', role: 'other' },
-          { char: '寸', role: 'radical' }
+          { char: '寸', role: 'radical', radical: 41 }
         ],
         examples: [
           {
@@ -13543,7 +13543,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to lose; to bear; to owe', vi: 'phụ - thua; gánh vác; âm (số)' },
         onyomi: ['フ'],
         kunyomi: ['ま.ける', 'お.う'],
-        parts: [{ char: '貝', role: 'radical' }],
+        parts: [{ char: '貝', role: 'radical', radical: 154 }],
         examples: [
           {
             parts: [
@@ -13576,7 +13576,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '咅', role: 'phonetic' },
-          { char: '阝', role: 'radical' }
+          { char: '阝', role: 'radical', radical: 163 }
         ],
         examples: [
           {
@@ -13609,7 +13609,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['か.つ', 'まさ.る'],
         parts: [
           { char: '月', role: 'other' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -13640,7 +13640,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to ride, to board; to multiply', vi: 'thừa - đi (xe), lên (xe); nhân' },
         onyomi: ['ジョウ'],
         kunyomi: ['の.る', 'の.せる'],
-        parts: [{ char: '丿', role: 'radical' }],
+        parts: [{ char: '丿', role: 'radical', radical: 4 }],
         examples: [
           {
             parts: [
@@ -13670,7 +13670,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to exist, to have', vi: 'hữu - có, tồn tại' },
         onyomi: ['ユウ', 'ウ'],
         kunyomi: ['あ.る'],
-        parts: [{ char: '月', role: 'radical' }],
+        parts: [{ char: '月', role: 'radical', radical: 74 }],
         examples: [
           {
             parts: [
@@ -13710,7 +13710,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['さ.る'],
         parts: [
           { char: '土', role: 'other' },
-          { char: '厶', role: 'radical' }
+          { char: '厶', role: 'radical', radical: 28 }
         ],
         examples: [
           {
@@ -13741,7 +13741,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to bend; crooked; melody', vi: 'khúc - cong, uốn; bản nhạc' },
         onyomi: ['キョク'],
         kunyomi: ['ま.がる', 'ま.げる'],
-        parts: [{ char: '曰', role: 'radical' }],
+        parts: [{ char: '曰', role: 'radical', radical: 73 }],
         examples: [
           {
             parts: [
@@ -13774,7 +13774,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['む.く', 'む.かう', 'む.こう'],
         parts: [
           { char: '冂', role: 'other' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -13808,7 +13808,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['つ.ぐ', 'つぎ'],
         parts: [
           { char: '冫', role: 'other' },
-          { char: '欠', role: 'radical' }
+          { char: '欠', role: 'radical', radical: 76 }
         ],
         examples: [
           {
@@ -13842,7 +13842,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['ジュウ', 'チョウ'],
         kunyomi: ['おも.い', 'かさ.ねる', 'え'],
-        parts: [{ char: '里', role: 'radical' }],
+        parts: [{ char: '里', role: 'radical', radical: 166 }],
         examples: [
           {
             parts: [
@@ -13874,7 +13874,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュク'],
         kunyomi: ['やど'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '亻', role: 'other' },
           { char: '百', role: 'other' }
         ],
@@ -13908,7 +13908,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショ'],
         kunyomi: ['ところ'],
         parts: [
-          { char: '戸', role: 'radical' },
+          { char: '戸', role: 'radical', radical: 63 },
           { char: '斤', role: 'other' }
         ],
         examples: [
@@ -13941,7 +13941,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['メイ', 'ミョウ'],
         kunyomi: ['いのち'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '卩', role: 'other' }
         ],
         examples: [
@@ -13973,7 +13973,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'face; surface; mask', vi: 'diện - mặt; bề mặt; mặt nạ' },
         onyomi: ['メン'],
         kunyomi: ['おも', 'つら'],
-        parts: [{ char: '面', role: 'radical' }],
+        parts: [{ char: '面', role: 'radical', radical: 176 }],
         examples: [
           {
             parts: [
@@ -14002,7 +14002,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['やわ.らぐ', 'なご.む'],
         parts: [
           { char: '禾', role: 'phonetic' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -14042,7 +14042,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ'],
         kunyomi: ['かる.い'],
         parts: [
-          { char: '車', role: 'radical' },
+          { char: '車', role: 'radical', radical: 159 },
           { char: '圣', role: 'phonetic' }
         ],
         examples: [
@@ -14074,7 +14074,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'prefecture', vi: 'huyện - tỉnh (đơn vị hành chính)' },
         onyomi: ['ケン'],
         kunyomi: [],
-        parts: [{ char: '目', role: 'radical' }],
+        parts: [{ char: '目', role: 'radical', radical: 109 }],
         examples: [
           {
             parts: [
@@ -14098,7 +14098,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: [],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '召', role: 'phonetic' }
         ],
         note: {
@@ -14131,7 +14131,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ととの.える', 'ととの.う'],
         parts: [
           { char: '束', role: 'other' },
-          { char: '攵', role: 'radical' },
+          { char: '攵', role: 'radical', radical: 66 },
           { char: '正', role: 'other' }
         ],
         examples: [
@@ -14165,7 +14165,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テツ'],
         kunyomi: [],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '失', role: 'phonetic' }
         ],
         examples: [
@@ -14192,7 +14192,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ', 'ト'],
         kunyomi: ['のぼ.る'],
         parts: [
-          { char: '癶', role: 'radical' },
+          { char: '癶', role: 'radical', radical: 105 },
           { char: '豆', role: 'other' }
         ],
         examples: [
@@ -14225,7 +14225,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ブツ', 'モツ'],
         kunyomi: ['もの'],
         parts: [
-          { char: '牛', role: 'radical' },
+          { char: '牛', role: 'radical', radical: 93 },
           { char: '勿', role: 'phonetic' }
         ],
         examples: [
@@ -14251,7 +14251,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'beforehand, in advance', vi: 'dự - trước, sẵn' },
         onyomi: ['ヨ'],
         kunyomi: [],
-        parts: [{ char: '亅', role: 'radical' }],
+        parts: [{ char: '亅', role: 'radical', radical: 6 }],
         examples: [
           {
             parts: [
@@ -14282,7 +14282,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ロ'],
         kunyomi: ['じ'],
         parts: [
-          { char: '足', role: 'radical' },
+          { char: '足', role: 'radical', radical: 157 },
           { char: '各', role: 'phonetic' }
         ],
         examples: [
@@ -14314,7 +14314,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'bean', vi: 'đậu - hạt đậu' },
         onyomi: ['トウ', 'ズ'],
         kunyomi: ['まめ'],
-        parts: [{ char: '豆', role: 'radical' }],
+        parts: [{ char: '豆', role: 'radical', radical: 151 }],
         examples: [
           {
             parts: [
@@ -14360,7 +14360,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ', 'ハッ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '去', role: 'phonetic' }
         ],
         examples: [
@@ -14394,7 +14394,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '爫', role: 'other' },
-          { char: '心', role: 'radical' },
+          { char: '心', role: 'radical', radical: 61 },
           { char: '夂', role: 'other' }
         ],
         examples: [
@@ -14420,7 +14420,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['この.む', 'す.く'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '子', role: 'semantic' }
         ],
         examples: [
@@ -14453,7 +14453,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キュウ'],
         kunyomi: ['な.く'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '立', role: 'phonetic' }
         ],
         examples: [
@@ -14487,7 +14487,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['わら.う', 'え.む'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '夭', role: 'phonetic' }
         ],
         examples: [
@@ -14522,7 +14522,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['のぞ.む'],
         parts: [
           { char: '亡', role: 'phonetic' },
-          { char: '月', role: 'radical' },
+          { char: '月', role: 'radical', radical: 74 },
           { char: '王', role: 'other' }
         ],
         examples: [
@@ -14556,7 +14556,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ねが.う'],
         parts: [
           { char: '原', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -14588,7 +14588,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'hope; rare, scarce', vi: 'hy - hy vọng; hiếm' },
         onyomi: ['キ'],
         kunyomi: [],
-        parts: [{ char: '巾', role: 'radical' }],
+        parts: [{ char: '巾', role: 'radical', radical: 50 }],
         examples: [
           {
             parts: [
@@ -14611,7 +14611,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to seek, to demand', vi: 'cầu - tìm kiếm, yêu cầu' },
         onyomi: ['キュウ'],
         kunyomi: ['もと.める'],
-        parts: [{ char: '水', role: 'radical' }],
+        parts: [{ char: '水', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -14644,7 +14644,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '今', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -14685,7 +14685,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['は.たす', 'は.てる'],
         parts: [
           { char: '田', role: 'other' },
-          { char: '木', role: 'radical' }
+          { char: '木', role: 'radical', radical: 75 }
         ],
         examples: [
           {
@@ -14718,7 +14718,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガ'],
         kunyomi: ['め'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '牙', role: 'phonetic' }
         ],
         examples: [
@@ -14744,7 +14744,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サイ'],
         kunyomi: ['な'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '采', role: 'phonetic' }
         ],
         examples: [
@@ -14778,7 +14778,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バイ'],
         kunyomi: ['うめ'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '毎', role: 'phonetic' }
         ],
         examples: [
@@ -14801,7 +14801,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュ'],
         kunyomi: ['たね'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '重', role: 'phonetic' }
         ],
         examples: [
@@ -14834,7 +14834,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン'],
         kunyomi: ['めし'],
         parts: [
-          { char: '食', role: 'radical' },
+          { char: '食', role: 'radical', radical: 184 },
           { char: '反', role: 'phonetic' }
         ],
         examples: [
@@ -14866,7 +14866,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'salt', vi: 'diêm - muối' },
         onyomi: ['エン'],
         kunyomi: ['しお'],
-        parts: [{ char: '土', role: 'radical' }],
+        parts: [{ char: '土', role: 'radical', radical: 32 }],
         examples: [
           {
             parts: [
@@ -14891,7 +14891,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '米', role: 'other' },
-          { char: '斗', role: 'radical' }
+          { char: '斗', role: 'radical', radical: 68 }
         ],
         examples: [
           {
@@ -14924,7 +14924,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['やしな.う'],
         parts: [
           { char: '羊', role: 'phonetic' },
-          { char: '食', role: 'radical' }
+          { char: '食', role: 'radical', radical: 184 }
         ],
         examples: [
           {
@@ -14956,7 +14956,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['や.く', 'や.ける'],
         parts: [
-          { char: '火', role: 'radical' },
+          { char: '火', role: 'radical', radical: 86 },
           { char: '尭', role: 'phonetic' }
         ],
         examples: [
@@ -15002,7 +15002,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エイ'],
         kunyomi: [],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '央', role: 'phonetic' }
         ],
         examples: [
@@ -15039,7 +15039,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '果', role: 'phonetic' }
         ],
         examples: [
@@ -15072,7 +15072,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['クン'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '川', role: 'phonetic' }
         ],
         examples: [
@@ -15105,7 +15105,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['こころ.みる', 'ため.す'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '式', role: 'phonetic' }
         ],
         examples: [
@@ -15138,7 +15138,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン', 'ゲン'],
         kunyomi: [],
         parts: [
-          { char: '馬', role: 'radical' },
+          { char: '馬', role: 'radical', radical: 187 },
           { char: '僉', role: 'phonetic' }
         ],
         examples: [
@@ -15173,7 +15173,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['カク'],
         kunyomi: ['おぼ.える', 'さ.める'],
-        parts: [{ char: '見', role: 'radical' }],
+        parts: [{ char: '見', role: 'radical', radical: 147 }],
         examples: [
           {
             parts: [
@@ -15207,7 +15207,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セツ', 'ゼイ'],
         kunyomi: ['と.く'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '兌', role: 'phonetic' }
         ],
         examples: [
@@ -15240,7 +15240,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['レイ'],
         kunyomi: ['たと.える'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '列', role: 'phonetic' }
         ],
         examples: [
@@ -15269,7 +15269,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['テン'],
         kunyomi: [],
-        parts: [{ char: '八', role: 'radical' }],
+        parts: [{ char: '八', role: 'radical', radical: 12 }],
         examples: [
           {
             parts: [
@@ -15300,7 +15300,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: [],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '元', role: 'phonetic' }
         ],
         examples: [
@@ -15340,7 +15340,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'people, populace', vi: 'dân - người dân, dân chúng' },
         onyomi: ['ミン'],
         kunyomi: ['たみ'],
-        parts: [{ char: '氏', role: 'radical' }],
+        parts: [{ char: '氏', role: 'radical', radical: 83 }],
         examples: [
           {
             parts: [
@@ -15370,7 +15370,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'government official; public office', vi: 'quan - quan chức; cơ quan' },
         onyomi: ['カン'],
         kunyomi: [],
-        parts: [{ char: '宀', role: 'radical' }],
+        parts: [{ char: '宀', role: 'radical', radical: 40 }],
         examples: [
           {
             parts: [
@@ -15402,7 +15402,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '冖', role: 'other' },
-          { char: '車', role: 'radical' }
+          { char: '車', role: 'radical', radical: 159 }
         ],
         examples: [
           {
@@ -15428,7 +15428,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '斤', role: 'other' },
-          { char: '八', role: 'radical' }
+          { char: '八', role: 'radical', radical: 12 }
         ],
         examples: [
           {
@@ -15452,7 +15452,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to administer, to manage', vi: 'ty - cai quản, phụ trách' },
         onyomi: ['シ'],
         kunyomi: [],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -15482,7 +15482,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'retainer, subject, minister', vi: 'thần - bề tôi, quan thần' },
         onyomi: ['シン', 'ジン'],
         kunyomi: [],
-        parts: [{ char: '臣', role: 'radical' }],
+        parts: [{ char: '臣', role: 'radical', radical: 131 }],
         examples: [
           {
             parts: [
@@ -15513,7 +15513,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '義', role: 'phonetic' }
         ],
         examples: [
@@ -15547,7 +15547,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '君', role: 'phonetic' },
-          { char: '阝', role: 'radical' }
+          { char: '阝', role: 'radical', radical: 163 }
         ],
         examples: [
           {
@@ -15567,7 +15567,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['サン'],
         kunyomi: ['う.む', 'う.まれる'],
-        parts: [{ char: '生', role: 'radical' }],
+        parts: [{ char: '生', role: 'radical', radical: 100 }],
         examples: [
           {
             parts: [
@@ -15607,7 +15607,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あつ.い'],
         parts: [
           { char: '埶', role: 'phonetic' },
-          { char: '灬', role: 'radical' }
+          { char: '灬', role: 'radical', radical: 86 }
         ],
         examples: [
           {
@@ -15642,7 +15642,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['レイ'],
         kunyomi: ['つめ.たい', 'ひ.える', 'さ.める'],
         parts: [
-          { char: '冫', role: 'radical' },
+          { char: '冫', role: 'radical', radical: 15 },
           { char: '令', role: 'phonetic' }
         ],
         examples: [
@@ -15677,7 +15677,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['ひ'],
         parts: [
-          { char: '火', role: 'radical' },
+          { char: '火', role: 'radical', radical: 86 },
           { char: '丁', role: 'phonetic' }
         ],
         examples: [
@@ -15709,7 +15709,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'full; to fill', vi: 'mãn - đầy, tràn đầy' },
         onyomi: ['マン'],
         kunyomi: ['み.ちる', 'み.たす'],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -15741,7 +15741,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: ['あさ.い'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '戔', role: 'phonetic' }
         ],
         examples: [
@@ -15774,7 +15774,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨク'],
         kunyomi: ['あ.びる'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '谷', role: 'phonetic' }
         ],
         examples: [
@@ -15809,7 +15809,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ', 'ショウ'],
         kunyomi: ['きよ.い'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '青', role: 'phonetic' }
         ],
         examples: [
@@ -15842,7 +15842,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ', 'ジョウ'],
         kunyomi: ['しず.か', 'しず.まる'],
         parts: [
-          { char: '青', role: 'radical' },
+          { char: '青', role: 'radical', radical: 174 },
           { char: '争', role: 'other' }
         ],
         examples: [
@@ -15875,7 +15875,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リク'],
         kunyomi: [],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '坴', role: 'phonetic' }
         ],
         examples: [
@@ -15900,7 +15900,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'health, well-being, peace', vi: 'khang - khỏe mạnh, an khang' },
         onyomi: ['コウ'],
         kunyomi: [],
-        parts: [{ char: '广', role: 'radical' }],
+        parts: [{ char: '广', role: 'radical', radical: 53 }],
         examples: [
           {
             parts: [
@@ -15933,7 +15933,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['つと.める'],
         parts: [
           { char: '奴', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -15961,7 +15961,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['ロウ'],
         kunyomi: [],
-        parts: [{ char: '力', role: 'radical' }],
+        parts: [{ char: '力', role: 'radical', radical: 19 }],
         examples: [
           {
             parts: [
@@ -15993,7 +15993,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '工', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -16025,7 +16025,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ドウ'],
         kunyomi: ['はたら.く'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '動', role: 'phonetic' }
         ],
         note: {
@@ -16066,7 +16066,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セキ'],
         kunyomi: ['つ.む', 'つ.もる'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '責', role: 'phonetic' }
         ],
         examples: [
@@ -16099,7 +16099,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トク'],
         kunyomi: [],
         parts: [
-          { char: '牛', role: 'radical' },
+          { char: '牛', role: 'radical', radical: 93 },
           { char: '寺', role: 'phonetic' }
         ],
         examples: [
@@ -16131,7 +16131,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'single, simple', vi: 'đơn - đơn, đơn giản; đơn lẻ' },
         onyomi: ['タン'],
         kunyomi: [],
-        parts: [{ char: '十', role: 'radical' }],
+        parts: [{ char: '十', role: 'radical', radical: 24 }],
         examples: [
           {
             parts: [
@@ -16162,7 +16162,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['くわ.える', 'くわ.わる'],
         parts: [
-          { char: '力', role: 'radical' },
+          { char: '力', role: 'radical', radical: 19 },
           { char: '口', role: 'other' }
         ],
         examples: [
@@ -16200,7 +16200,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '安', role: 'phonetic' },
-          { char: '木', role: 'radical' }
+          { char: '木', role: 'radical', radical: 75 }
         ],
         examples: [
           {
@@ -16233,7 +16233,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ'],
         kunyomi: ['くらい'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '立', role: 'phonetic' }
         ],
         examples: [
@@ -16267,7 +16267,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: ['ひく.い'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '氐', role: 'phonetic' }
         ],
         examples: [
@@ -16300,7 +16300,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: ['そこ'],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '氐', role: 'phonetic' }
         ],
         examples: [
@@ -16333,7 +16333,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソク'],
         kunyomi: ['がわ', 'かわ'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '則', role: 'phonetic' }
         ],
         examples: [
@@ -16360,7 +16360,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おのおの'],
         parts: [
           { char: '夂', role: 'other' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -16386,7 +16386,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['しるし'],
         parts: [
           { char: '爪', role: 'other' },
-          { char: '卩', role: 'radical' }
+          { char: '卩', role: 'radical', radical: 26 }
         ],
         examples: [
           {
@@ -16418,7 +16418,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒョウ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '票', role: 'phonetic' }
         ],
         examples: [
@@ -16454,7 +16454,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テキ'],
         kunyomi: ['まと'],
         parts: [
-          { char: '白', role: 'radical' },
+          { char: '白', role: 'radical', radical: 106 },
           { char: '勺', role: 'phonetic' }
         ],
         examples: [
@@ -16488,7 +16488,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'bundle; to bind; promise', vi: 'thúc - bó; ràng buộc' },
         onyomi: ['ソク'],
         kunyomi: ['たば'],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -16520,7 +16520,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: ['えら.ぶ'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '巽', role: 'phonetic' }
         ],
         examples: [
@@ -16555,7 +16555,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['キョ'],
         kunyomi: ['あ.げる'],
-        parts: [{ char: '手', role: 'radical' }],
+        parts: [{ char: '手', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -16586,7 +16586,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'difference; to hold out', vi: 'sai - sự khác biệt; chìa ra' },
         onyomi: ['サ'],
         kunyomi: ['さ.す'],
-        parts: [{ char: '工', role: 'radical' }],
+        parts: [{ char: '工', role: 'radical', radical: 48 }],
         examples: [
           {
             parts: [
@@ -16610,7 +16610,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セツ'],
         kunyomi: ['お.る', 'お.れる'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '斤', role: 'phonetic' }
         ],
         examples: [
@@ -16648,7 +16648,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セツ', 'セチ'],
         kunyomi: ['ふし'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '即', role: 'phonetic' }
         ],
         examples: [
@@ -16682,7 +16682,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '畐', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -16713,7 +16713,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'separate, different; to part', vi: 'biệt - riêng, khác; chia tay' },
         onyomi: ['ベツ'],
         kunyomi: ['わか.れる'],
-        parts: [{ char: '刂', role: 'radical' }],
+        parts: [{ char: '刂', role: 'radical', radical: 18 }],
         examples: [
           {
             parts: [
@@ -16737,7 +16737,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to change; strange', vi: 'biến - thay đổi; kỳ lạ' },
         onyomi: ['ヘン'],
         kunyomi: ['か.わる', 'か.える'],
-        parts: [{ char: '夂', role: 'radical' }],
+        parts: [{ char: '夂', role: 'radical', radical: 34 }],
         examples: [
           {
             parts: [
@@ -16769,7 +16769,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゾク'],
         kunyomi: ['つづ.く', 'つづ.ける'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '売', role: 'phonetic' }
         ],
         examples: [
@@ -16805,7 +16805,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['ソウ'],
         kunyomi: ['あらそ.う'],
-        parts: [{ char: '亅', role: 'radical' }],
+        parts: [{ char: '亅', role: 'radical', radical: 6 }],
         examples: [
           {
             parts: [
@@ -16845,7 +16845,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '化', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -16877,7 +16877,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オク'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '意', role: 'phonetic' }
         ],
         examples: [
@@ -16902,7 +16902,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'trillion; omen, sign', vi: 'triệu - nghìn tỷ (10^12); điềm báo' },
         onyomi: ['チョウ'],
         kunyomi: ['きざ.し'],
-        parts: [{ char: '儿', role: 'radical' }],
+        parts: [{ char: '儿', role: 'radical', radical: 10 }],
         examples: [
           {
             parts: [
@@ -16926,7 +16926,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キュウ'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '合', role: 'phonetic' }
         ],
         examples: [
@@ -16960,7 +16960,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['き.く'],
         parts: [
           { char: '禾', role: 'other' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -16995,7 +16995,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ベン', 'ビン'],
         kunyomi: ['たよ.り'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '更', role: 'phonetic' }
         ],
         examples: [
@@ -17027,7 +17027,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'good, fine', vi: 'lương - tốt, tốt đẹp' },
         onyomi: ['リョウ'],
         kunyomi: ['よ.い', 'い.い'],
-        parts: [{ char: '艮', role: 'radical' }],
+        parts: [{ char: '艮', role: 'radical', radical: 138 }],
         examples: [
           {
             parts: [
@@ -17058,7 +17058,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['うつわ'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '犬', role: 'other' }
         ],
         examples: [
@@ -17091,7 +17091,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'clan, surname; Mr.', vi: 'thị - họ; ông (kính)' },
         onyomi: ['シ'],
         kunyomi: ['うじ'],
-        parts: [{ char: '氏', role: 'radical' }],
+        parts: [{ char: '氏', role: 'radical', radical: 83 }],
         examples: [
           {
             parts: [
@@ -17121,7 +17121,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'child, infant', vi: 'nhi - trẻ nhỏ, hài nhi' },
         onyomi: ['ジ', 'ニ'],
         kunyomi: [],
-        parts: [{ char: '儿', role: 'radical' }],
+        parts: [{ char: '儿', role: 'radical', radical: 10 }],
         examples: [
           {
             parts: [
@@ -17153,7 +17153,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソン'],
         kunyomi: ['まご'],
         parts: [
-          { char: '子', role: 'radical' },
+          { char: '子', role: 'radical', radical: 39 },
           { char: '系', role: 'phonetic' }
         ],
         examples: [
@@ -17178,7 +17178,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'husband; man', vi: 'phu - chồng; người đàn ông' },
         onyomi: ['フ', 'フウ'],
         kunyomi: ['おっと'],
-        parts: [{ char: '大', role: 'radical' }],
+        parts: [{ char: '大', role: 'radical', radical: 37 }],
         examples: [
           {
             parts: [
@@ -17202,7 +17202,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チュウ'],
         kunyomi: ['なか'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '中', role: 'phonetic' }
         ],
         examples: [
@@ -17228,7 +17228,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'old, aged; to grow old', vi: 'lão - già, cao tuổi' },
         onyomi: ['ロウ'],
         kunyomi: ['お.いる', 'ふ.ける'],
-        parts: [{ char: '老', role: 'radical' }],
+        parts: [{ char: '老', role: 'radical', radical: 125 }],
         examples: [
           {
             parts: [
@@ -17263,7 +17263,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ト'],
         kunyomi: [],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '走', role: 'phonetic' }
         ],
         examples: [
@@ -17296,7 +17296,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シャク'],
         kunyomi: ['か.りる'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '昔', role: 'phonetic' }
         ],
         examples: [
@@ -17330,7 +17330,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '言', role: 'semantic' }
         ],
         examples: [
@@ -17363,7 +17363,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'together, joint, in common', vi: 'cộng - cùng, chung' },
         onyomi: ['キョウ'],
         kunyomi: ['とも'],
-        parts: [{ char: '八', role: 'radical' }],
+        parts: [{ char: '八', role: 'radical', radical: 12 }],
         examples: [
           {
             parts: [
@@ -17403,7 +17403,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['た.てる', 'た.つ'],
         parts: [
           { char: '聿', role: 'phonetic' },
-          { char: '廴', role: 'radical' }
+          { char: '廴', role: 'radical', radical: 54 }
         ],
         examples: [
           {
@@ -17436,7 +17436,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン'],
         kunyomi: ['すこ.やか'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '建', role: 'phonetic' }
         ],
         examples: [
@@ -17470,7 +17470,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケツ'],
         kunyomi: ['むす.ぶ', 'ゆ.う'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '吉', role: 'phonetic' }
         ],
         examples: [
@@ -17503,7 +17503,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コ'],
         kunyomi: ['かた.い', 'かた.める'],
         parts: [
-          { char: '囗', role: 'radical' },
+          { char: '囗', role: 'radical', radical: 31 },
           { char: '古', role: 'phonetic' }
         ],
         examples: [
@@ -17535,7 +17535,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to become, to achieve, to form', vi: 'thành - trở thành; hoàn thành' },
         onyomi: ['セイ', 'ジョウ'],
         kunyomi: ['な.る', 'な.す'],
-        parts: [{ char: '戈', role: 'radical' }],
+        parts: [{ char: '戈', role: 'radical', radical: 62 }],
         examples: [
           {
             parts: [
@@ -17566,7 +17566,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ザイ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '才', role: 'phonetic' }
         ],
         examples: [
@@ -17599,7 +17599,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '戒', role: 'phonetic' }
         ],
         examples: [
@@ -17628,7 +17628,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['はた'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '幾', role: 'phonetic' }
         ],
         examples: [
@@ -17662,7 +17662,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['くだ'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '官', role: 'phonetic' }
         ],
         examples: [
@@ -17697,7 +17697,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['て.る', 'て.らす'],
         parts: [
           { char: '昭', role: 'phonetic' },
-          { char: '灬', role: 'radical' }
+          { char: '灬', role: 'radical', radical: 86 }
         ],
         examples: [
           {
@@ -17730,7 +17730,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ'],
         kunyomi: [],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '京', role: 'phonetic' }
         ],
         examples: [
@@ -17764,7 +17764,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '雚', role: 'phonetic' },
-          { char: '見', role: 'radical' }
+          { char: '見', role: 'radical', radical: 147 }
         ],
         examples: [
           {
@@ -17796,7 +17796,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ'],
         kunyomi: ['かがみ'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '竟', role: 'phonetic' }
         ],
         examples: [
@@ -17827,7 +17827,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かえり.みる', 'はぶ.く'],
         parts: [
           { char: '少', role: 'phonetic' },
-          { char: '目', role: 'radical' }
+          { char: '目', role: 'radical', radical: 109 }
         ],
         examples: [
           {
@@ -17859,7 +17859,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サツ'],
         kunyomi: [],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '祭', role: 'phonetic' }
         ],
         examples: [
@@ -17896,7 +17896,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョク', 'ゴク'],
         kunyomi: ['きわ.める'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '亟', role: 'phonetic' }
         ],
         examples: [
@@ -17930,7 +17930,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ'],
         kunyomi: [],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '圣', role: 'phonetic' }
         ],
         examples: [
@@ -17963,7 +17963,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゲイ'],
         kunyomi: [],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '云', role: 'phonetic' }
         ],
         examples: [
@@ -17992,7 +17992,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジ', 'チ'],
         kunyomi: ['おさ.める', 'なお.る'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '台', role: 'phonetic' }
         ],
         examples: [
@@ -18036,7 +18036,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['デン'],
         kunyomi: ['つた.える', 'つた.わる'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '云', role: 'phonetic' }
         ],
         examples: [
@@ -18071,7 +18071,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ロク'],
         kunyomi: [],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '彔', role: 'phonetic' }
         ],
         examples: [
@@ -18107,7 +18107,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['とな.える'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '昌', role: 'phonetic' }
         ],
         examples: [
@@ -18140,7 +18140,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'command, order, decree', vi: 'lệnh - mệnh lệnh; ra lệnh' },
         onyomi: ['レイ'],
         kunyomi: [],
-        parts: [{ char: '人', role: 'radical' }],
+        parts: [{ char: '人', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [
@@ -18172,7 +18172,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '覀', role: 'other' },
-          { char: '示', role: 'radical' }
+          { char: '示', role: 'radical', radical: 113 }
         ],
         examples: [
           {
@@ -18205,7 +18205,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '川', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -18238,7 +18238,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['はじ.め', 'はつ', 'そ.める'],
         parts: [
           { char: '衤', role: 'other' },
-          { char: '刀', role: 'radical' }
+          { char: '刀', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -18270,7 +18270,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'circumference, lap, around', vi: 'chu - chu vi; vòng quanh' },
         onyomi: ['シュウ'],
         kunyomi: ['まわ.り'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -18308,7 +18308,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'squad, corps, party', vi: 'đội - đội, đoàn' },
         onyomi: ['タイ'],
         kunyomi: [],
-        parts: [{ char: '阝', role: 'radical' }],
+        parts: [{ char: '阝', role: 'radical', radical: 170 }],
         examples: [
           {
             parts: [
@@ -18339,7 +18339,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タツ'],
         kunyomi: [],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '幸', role: 'phonetic' }
         ],
         examples: [
@@ -18372,7 +18372,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'belt, sash; zone; to wear', vi: 'đới - dây lưng; vùng, đới' },
         onyomi: ['タイ'],
         kunyomi: ['お.びる', 'おび'],
-        parts: [{ char: '巾', role: 'radical' }],
+        parts: [{ char: '巾', role: 'radical', radical: 50 }],
         examples: [
           {
             parts: [
@@ -18405,7 +18405,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['ソツ'],
         kunyomi: [],
-        parts: [{ char: '十', role: 'radical' }],
+        parts: [{ char: '十', role: 'radical', radical: 24 }],
         examples: [
           {
             parts: [
@@ -18439,7 +18439,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['サン'],
         kunyomi: ['まい.る'],
-        parts: [{ char: '厶', role: 'radical' }],
+        parts: [{ char: '厶', role: 'radical', radical: 28 }],
         examples: [
           {
             parts: [
@@ -18469,7 +18469,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to scatter, to disperse', vi: 'tán - phân tán, rải rác' },
         onyomi: ['サン'],
         kunyomi: ['ち.る', 'ち.らす'],
-        parts: [{ char: '攵', role: 'radical' }],
+        parts: [{ char: '攵', role: 'radical', radical: 66 }],
         examples: [
           {
             parts: [
@@ -18500,7 +18500,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チ'],
         kunyomi: ['お.く'],
         parts: [
-          { char: '罒', role: 'radical' },
+          { char: '罒', role: 'radical', radical: 122 },
           { char: '直', role: 'phonetic' }
         ],
         examples: [
@@ -18533,7 +18533,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ザン'],
         kunyomi: ['のこ.る', 'のこ.す'],
         parts: [
-          { char: '歹', role: 'radical' },
+          { char: '歹', role: 'radical', radical: 78 },
           { char: '戔', role: 'phonetic' }
         ],
         examples: [
@@ -18567,7 +18567,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '广', role: 'other' },
-          { char: '巾', role: 'radical' }
+          { char: '巾', role: 'radical', radical: 50 }
         ],
         examples: [
           {
@@ -18592,7 +18592,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: ['す'],
         parts: [
-          { char: '巛', role: 'radical' },
+          { char: '巛', role: 'radical', radical: 47 },
           { char: '木', role: 'other' }
         ],
         examples: [
@@ -18625,7 +18625,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'clothing, garment', vi: 'y - áo, y phục' },
         onyomi: ['イ'],
         kunyomi: ['ころも'],
-        parts: [{ char: '衣', role: 'radical' }],
+        parts: [{ char: '衣', role: 'radical', radical: 145 }],
         examples: [
           {
             parts: [
@@ -18656,7 +18656,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'certain, without fail; necessary', vi: 'tất - tất yếu, chắc chắn' },
         onyomi: ['ヒツ'],
         kunyomi: ['かなら.ず'],
-        parts: [{ char: '心', role: 'radical' }],
+        parts: [{ char: '心', role: 'radical', radical: 61 }],
         examples: [
           {
             parts: [
@@ -18687,7 +18687,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガイ'],
         kunyomi: [],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '口', role: 'other' }
         ],
         examples: [
@@ -18715,7 +18715,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['エイ'],
         kunyomi: ['さか.える', 'は.える'],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -18748,7 +18748,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あらた.める'],
         parts: [
           { char: '己', role: 'other' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -18788,7 +18788,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'not, un- (negative prefix)', vi: 'bất - không, chẳng (phủ định)' },
         onyomi: ['フ', 'ブ'],
         kunyomi: [],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [
@@ -18818,7 +18818,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'not yet, un-', vi: 'vị - chưa (phủ định)' },
         onyomi: ['ミ'],
         kunyomi: [],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -18848,7 +18848,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'end, tip', vi: 'mạt - cuối; ngọn' },
         onyomi: ['マツ', 'バツ'],
         kunyomi: ['すえ'],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -18878,7 +18878,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'nothing, without, un-', vi: 'vô - không, không có' },
         onyomi: ['ム', 'ブ'],
         kunyomi: ['な.い'],
-        parts: [{ char: '灬', role: 'radical' }],
+        parts: [{ char: '灬', role: 'radical', radical: 86 }],
         examples: [
           {
             parts: [
@@ -18909,7 +18909,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ'],
         kunyomi: ['つ.ける', 'つ.く'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '寸', role: 'phonetic' }
         ],
         examples: [
@@ -18946,7 +18946,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ'],
         kunyomi: [],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '付', role: 'phonetic' }
         ],
         examples: [
@@ -18971,7 +18971,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'quantity, amount; to measure', vi: 'lượng - số lượng; đo lường' },
         onyomi: ['リョウ'],
         kunyomi: ['はか.る'],
-        parts: [{ char: '里', role: 'radical' }],
+        parts: [{ char: '里', role: 'radical', radical: 166 }],
         examples: [
           {
             parts: [
@@ -18995,7 +18995,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リン'],
         kunyomi: ['わ'],
         parts: [
-          { char: '車', role: 'radical' },
+          { char: '車', role: 'radical', radical: 159 },
           { char: '侖', role: 'phonetic' }
         ],
         examples: [
@@ -19022,7 +19022,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '米', role: 'other' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -19063,7 +19063,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['たたか.う', 'いくさ'],
         parts: [
           { char: '単', role: 'phonetic' },
-          { char: '戈', role: 'radical' }
+          { char: '戈', role: 'radical', radical: 62 }
         ],
         examples: [
           {
@@ -19096,7 +19096,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['やぶ.れる'],
         parts: [
           { char: '貝', role: 'other' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -19130,7 +19130,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いさ.む'],
         parts: [
           { char: '甬', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -19161,7 +19161,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to lack, to be absent; a gap', vi: 'khiếm - thiếu; vắng' },
         onyomi: ['ケツ'],
         kunyomi: ['か.ける', 'か.く'],
-        parts: [{ char: '欠', role: 'radical' }],
+        parts: [{ char: '欠', role: 'radical', radical: 76 }],
         examples: [
           {
             parts: [
@@ -19192,7 +19192,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to lose, to miss', vi: 'thất - mất, đánh mất' },
         onyomi: ['シツ'],
         kunyomi: ['うしな.う'],
-        parts: [{ char: '大', role: 'radical' }],
+        parts: [{ char: '大', role: 'radical', radical: 37 }],
         examples: [
           {
             parts: [
@@ -19226,7 +19226,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: ['い.る', 'かなめ'],
         parts: [
-          { char: '西', role: 'radical' },
+          { char: '覀', role: 'radical', radical: 146 },
           { char: '女', role: 'other' }
         ],
         examples: [
@@ -19262,7 +19262,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヤク'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '勺', role: 'phonetic' }
         ],
         examples: [
@@ -19304,7 +19304,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['コウ'],
         kunyomi: ['そうろう'],
-        parts: [{ char: '亻', role: 'radical' }],
+        parts: [{ char: '亻', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [
@@ -19342,7 +19342,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to fly, to leap', vi: 'phi - bay; nhảy vọt' },
         onyomi: ['ヒ'],
         kunyomi: ['と.ぶ', 'と.ばす'],
-        parts: [{ char: '飛', role: 'radical' }],
+        parts: [{ char: '飛', role: 'radical', radical: 183 }],
         examples: [
           {
             parts: [
@@ -19377,7 +19377,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['レン'],
         kunyomi: ['つ.れる', 'つら.なる'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '車', role: 'other' }
         ],
         examples: [
@@ -19411,7 +19411,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヘン'],
         kunyomi: ['あた.り', 'べ'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '刀', role: 'other' }
         ],
         examples: [
@@ -19444,7 +19444,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガイ', 'カイ'],
         kunyomi: ['まち'],
         parts: [
-          { char: '行', role: 'radical' },
+          { char: '行', role: 'radical', radical: 144 },
           { char: '圭', role: 'phonetic' }
         ],
         examples: [
@@ -19477,7 +19477,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'by means of; from; than', vi: 'dĩ - bằng, lấy; từ' },
         onyomi: ['イ'],
         kunyomi: [],
-        parts: [{ char: '人', role: 'radical' }],
+        parts: [{ char: '人', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [
@@ -19507,7 +19507,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'barrier, gate; connection', vi: 'quan - cửa ải; liên quan' },
         onyomi: ['カン'],
         kunyomi: ['せき', 'かか.わる'],
-        parts: [{ char: '門', role: 'radical' }],
+        parts: [{ char: '門', role: 'radical', radical: 169 }],
         examples: [
           {
             parts: [
@@ -19539,7 +19539,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギョ', 'リョウ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '魚', role: 'semantic' }
         ],
         examples: [
@@ -19572,7 +19572,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボク'],
         kunyomi: ['まき'],
         parts: [
-          { char: '牛', role: 'radical' },
+          { char: '牛', role: 'radical', radical: 93 },
           { char: '攵', role: 'other' }
         ],
         examples: [
@@ -19605,7 +19605,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: ['つつ.む'],
         parts: [
-          { char: '勹', role: 'radical' },
+          { char: '勹', role: 'radical', radical: 20 },
           { char: '巳', role: 'other' }
         ],
         examples: [
@@ -19647,7 +19647,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '禾', role: 'semantic' },
-          { char: '子', role: 'radical' }
+          { char: '子', role: 'radical', radical: 39 }
         ],
         examples: [
           {
@@ -19679,7 +19679,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サイ'],
         kunyomi: ['もっと.も'],
         parts: [
-          { char: '曰', role: 'radical' },
+          { char: '曰', role: 'radical', radical: 73 },
           { char: '取', role: 'other' }
         ],
         examples: [
@@ -19712,7 +19712,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サク'],
         kunyomi: [],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '乍', role: 'phonetic' }
         ],
         examples: [
@@ -19742,7 +19742,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ'],
         kunyomi: [],
         parts: [
-          { char: '十', role: 'radical' },
+          { char: '十', role: 'radical', radical: 24 },
           { char: '力', role: 'other' }
         ],
         examples: [
@@ -19774,7 +19774,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to compete, to vie', vi: 'cạnh - tranh đua, thi đấu' },
         onyomi: ['キョウ', 'ケイ'],
         kunyomi: ['きそ.う', 'せ.る'],
-        parts: [{ char: '立', role: 'radical' }],
+        parts: [{ char: '立', role: 'radical', radical: 117 }],
         examples: [
           {
             parts: [
@@ -19805,7 +19805,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュク'],
         kunyomi: ['いわ.う'],
         parts: [
-          { char: '礻', role: 'radical' },
+          { char: '礻', role: 'radical', radical: 113 },
           { char: '兄', role: 'phonetic' }
         ],
         examples: [
@@ -19843,7 +19843,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['や.める'],
         parts: [
           { char: '舌', role: 'other' },
-          { char: '辛', role: 'radical' }
+          { char: '辛', role: 'radical', radical: 160 }
         ],
         examples: [
           {
@@ -19876,7 +19876,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サツ'],
         kunyomi: ['ふだ'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '乚', role: 'phonetic' }
         ],
         examples: [
@@ -19909,7 +19909,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to print', vi: 'loát - in ấn' },
         onyomi: ['サツ'],
         kunyomi: ['す.る'],
-        parts: [{ char: '刂', role: 'radical' }],
+        parts: [{ char: '刂', role: 'radical', radical: 18 }],
         examples: [
           {
             parts: [
@@ -19933,7 +19933,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['はた'],
         parts: [
-          { char: '方', role: 'radical' },
+          { char: '方', role: 'radical', radical: 70 },
           { char: '其', role: 'phonetic' }
         ],
         examples: [
@@ -19967,7 +19967,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['まつ'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '公', role: 'phonetic' }
         ],
         examples: [
@@ -19992,7 +19992,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'state, -like, so', vi: 'nhiên - trạng thái; như vậy' },
         onyomi: ['ゼン', 'ネン'],
         kunyomi: [],
-        parts: [{ char: '灬', role: 'radical' }],
+        parts: [{ char: '灬', role: 'radical', radical: 86 }],
         examples: [
           {
             parts: [
@@ -20022,7 +20022,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'warehouse, storehouse', vi: 'thương - kho, nhà kho' },
         onyomi: ['ソウ'],
         kunyomi: ['くら'],
-        parts: [{ char: '人', role: 'radical' }],
+        parts: [{ char: '人', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [
@@ -20046,7 +20046,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハク', 'バク'],
         kunyomi: [],
         parts: [
-          { char: '十', role: 'radical' },
+          { char: '十', role: 'radical', radical: 24 },
           { char: '尃', role: 'phonetic' }
         ],
         examples: [
@@ -20081,7 +20081,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['む.れ', 'むら'],
         parts: [
           { char: '君', role: 'phonetic' },
-          { char: '羊', role: 'radical' }
+          { char: '羊', role: 'radical', radical: 123 }
         ],
         examples: [
           {
@@ -20112,7 +20112,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'well', vi: 'tỉnh - cái giếng' },
         onyomi: ['セイ', 'ショウ'],
         kunyomi: ['い'],
-        parts: [{ char: '二', role: 'radical' }],
+        parts: [{ char: '二', role: 'radical', radical: 7 }],
         examples: [
           {
             parts: [
@@ -20143,7 +20143,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョウ'],
         kunyomi: ['しろ'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '成', role: 'phonetic' }
         ],
         examples: [
@@ -20178,7 +20178,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['いばら'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '次', role: 'phonetic' }
         ],
         examples: [
@@ -20204,7 +20204,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'hill; (place names)', vi: 'cương - gò đồi; (địa danh)' },
         onyomi: ['コウ'],
         kunyomi: ['おか'],
-        parts: [{ char: '山', role: 'radical' }],
+        parts: [{ char: '山', role: 'radical', radical: 46 }],
         examples: [
           {
             parts: [
@@ -20235,7 +20235,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チュウ'],
         kunyomi: ['おき'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '中', role: 'phonetic' }
         ],
         examples: [
@@ -20262,7 +20262,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '加', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -20287,7 +20287,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'lagoon; (Niigata)', vi: 'tích - đầm phá; (Niigata)' },
         onyomi: ['セキ'],
         kunyomi: ['かた'],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -20311,7 +20311,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: [],
         parts: [
-          { char: '山', role: 'radical' },
+          { char: '山', role: 'radical', radical: 46 },
           { char: '支', role: 'phonetic' }
         ],
         examples: [
@@ -20338,7 +20338,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['くま'],
         parts: [
           { char: '能', role: 'phonetic' },
-          { char: '灬', role: 'radical' }
+          { char: '灬', role: 'radical', radical: 86 }
         ],
         examples: [
           {
@@ -20362,7 +20362,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fragrance, incense', vi: 'hương - hương thơm' },
         onyomi: ['コウ', 'キョウ'],
         kunyomi: ['か', 'かお.り', 'かお.る'],
-        parts: [{ char: '香', role: 'radical' }],
+        parts: [{ char: '香', role: 'radical', radical: 186 }],
         examples: [
           {
             parts: [
@@ -20393,7 +20393,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '左', role: 'phonetic' }
         ],
         examples: [
@@ -20419,7 +20419,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン'],
         kunyomi: ['さか'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '反', role: 'phonetic' }
         ],
         examples: [
@@ -20445,7 +20445,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['さき'],
         parts: [
-          { char: '山', role: 'radical' },
+          { char: '山', role: 'radical', radical: 46 },
           { char: '奇', role: 'phonetic' }
         ],
         examples: [
@@ -20479,7 +20479,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['さき'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '奇', role: 'phonetic' }
         ],
         examples: [
@@ -20505,7 +20505,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'nourishing; (Shiga)', vi: 'tư - bồi bổ; (Shiga)' },
         onyomi: ['ジ'],
         kunyomi: [],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -20528,7 +20528,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'deer', vi: 'lộc - con hươu, nai' },
         onyomi: ['ロク'],
         kunyomi: ['しか', 'か'],
-        parts: [{ char: '鹿', role: 'radical' }],
+        parts: [{ char: '鹿', role: 'radical', radical: 198 }],
         examples: [
           {
             parts: [
@@ -20552,7 +20552,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'virtue', vi: 'đức - đức hạnh' },
         onyomi: ['トク'],
         kunyomi: [],
-        parts: [{ char: '彳', role: 'radical' }],
+        parts: [{ char: '彳', role: 'radical', radical: 60 }],
         examples: [
           {
             parts: [
@@ -20575,7 +20575,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'horse chestnut; (Tochigi)', vi: 'lịch - cây dẻ ngựa; (Tochigi)' },
         onyomi: [],
         kunyomi: ['とち'],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -20600,7 +20600,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ナ'],
         kunyomi: [],
         parts: [
-          { char: '大', role: 'radical' },
+          { char: '大', role: 'radical', radical: 37 },
           { char: '示', role: 'other' }
         ],
         examples: [
@@ -20626,7 +20626,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'rope; (Okinawa)', vi: 'thằng - dây thừng; (Okinawa)' },
         onyomi: ['ジョウ'],
         kunyomi: ['なわ'],
-        parts: [{ char: '糸', role: 'radical' }],
+        parts: [{ char: '糸', role: 'radical', radical: 120 }],
         examples: [
           {
             parts: [
@@ -20651,7 +20651,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エン'],
         kunyomi: ['ひめ'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '爰', role: 'phonetic' }
         ],
         examples: [
@@ -20677,7 +20677,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ', 'フウ'],
         kunyomi: ['と.む', 'とみ'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '畐', role: 'phonetic' }
         ],
         examples: [
@@ -20710,7 +20710,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'hill; (Gifu)', vi: 'phụ - gò đất; (Gifu)' },
         onyomi: ['フ'],
         kunyomi: [],
-        parts: [{ char: '阜', role: 'radical' }],
+        parts: [{ char: '阜', role: 'radical', radical: 170 }],
         examples: [
           {
             parts: [
@@ -20736,7 +20736,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['なし'],
         parts: [
           { char: '利', role: 'phonetic' },
-          { char: '木', role: 'radical' }
+          { char: '木', role: 'radical', radical: 75 }
         ],
         examples: [
           {
@@ -20776,7 +20776,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョウ', 'セイ'],
         kunyomi: ['なさ.け'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '青', role: 'phonetic' }
         ],
         examples: [
@@ -20812,7 +20812,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ', 'ショウ'],
         kunyomi: [],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '生', role: 'phonetic' }
         ],
         examples: [
@@ -20845,7 +20845,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: ['こころよ.い'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '夬', role: 'phonetic' }
         ],
         examples: [
@@ -20879,7 +20879,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['こた.える'],
         parts: [
           { char: '广', role: 'other' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -20912,7 +20912,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['な.れる', 'な.らす'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '貫', role: 'phonetic' }
         ],
         examples: [
@@ -20947,7 +20947,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['こころざ.す', 'こころざし'],
         parts: [
           { char: '士', role: 'other' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -20980,7 +20980,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '能', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -21015,7 +21015,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['メイ'],
         kunyomi: ['まよ.う'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '米', role: 'phonetic' }
         ],
         examples: [
@@ -21047,7 +21047,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'dream', vi: 'mộng - giấc mơ' },
         onyomi: ['ム'],
         kunyomi: ['ゆめ'],
-        parts: [{ char: '夕', role: 'radical' }],
+        parts: [{ char: '夕', role: 'radical', radical: 36 }],
         examples: [
           {
             parts: [
@@ -21087,7 +21087,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['まつりごと'],
         parts: [
           { char: '正', role: 'phonetic' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -21120,7 +21120,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '未', role: 'semantic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -21152,7 +21152,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['す.べる'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '充', role: 'phonetic' }
         ],
         examples: [
@@ -21187,7 +21187,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '令', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -21220,7 +21220,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ', 'キョウ'],
         kunyomi: ['へ.る'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '圣', role: 'phonetic' }
         ],
         examples: [
@@ -21254,7 +21254,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いとな.む'],
         parts: [
           { char: '冖', role: 'other' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -21287,7 +21287,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['つい.やす'],
         parts: [
           { char: '弗', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -21319,7 +21319,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゼイ'],
         kunyomi: [],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '兌', role: 'phonetic' }
         ],
         examples: [
@@ -21354,7 +21354,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '尚', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -21394,7 +21394,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エキ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '夜', role: 'phonetic' }
         ],
         examples: [
@@ -21426,7 +21426,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'eternal, long', vi: 'vĩnh - lâu dài, vĩnh viễn' },
         onyomi: ['エイ'],
         kunyomi: ['なが.い'],
-        parts: [{ char: '水', role: 'radical' }],
+        parts: [{ char: '水', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -21457,7 +21457,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['かわ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '可', role: 'phonetic' }
         ],
         examples: [
@@ -21490,7 +21490,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コン'],
         kunyomi: ['ま.じる', 'ま.ぜる', 'こ.む'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '昆', role: 'phonetic' }
         ],
         examples: [
@@ -21523,7 +21523,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケツ'],
         kunyomi: ['いさぎよ.い'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '絜', role: 'phonetic' }
         ],
         examples: [
@@ -21556,7 +21556,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゲン'],
         kunyomi: ['へ.る', 'へ.らす'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '咸', role: 'phonetic' }
         ],
         examples: [
@@ -21589,7 +21589,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソク'],
         kunyomi: ['はか.る'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '則', role: 'phonetic' }
         ],
         examples: [
@@ -21622,7 +21622,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エン'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '寅', role: 'phonetic' }
         ],
         examples: [
@@ -21655,7 +21655,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュン'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '隼', role: 'phonetic' }
         ],
         examples: [
@@ -21689,7 +21689,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '八', role: 'other' },
-          { char: '皿', role: 'radical' }
+          { char: '皿', role: 'radical', radical: 108 }
         ],
         examples: [
           {
@@ -21729,7 +21729,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゾウ'],
         kunyomi: ['つく.る'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '告', role: 'phonetic' }
         ],
         examples: [
@@ -21762,7 +21762,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['かま.える', 'かま.う'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '冓', role: 'phonetic' }
         ],
         examples: [
@@ -21795,7 +21795,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チク'],
         kunyomi: ['きず.く'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '木', role: 'semantic' }
         ],
         examples: [
@@ -21829,7 +21829,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '制', role: 'phonetic' },
-          { char: '衣', role: 'radical' }
+          { char: '衣', role: 'radical', radical: 145 }
         ],
         examples: [
           {
@@ -21862,7 +21862,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショク', 'シキ'],
         kunyomi: ['お.る'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '戠', role: 'phonetic' }
         ],
         examples: [
@@ -21895,7 +21895,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヘン'],
         kunyomi: ['あ.む'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '扁', role: 'phonetic' }
         ],
         examples: [
@@ -21927,7 +21927,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'element; plain, bare', vi: 'tố - yếu tố; mộc mạc' },
         onyomi: ['ソ', 'ス'],
         kunyomi: [],
-        parts: [{ char: '糸', role: 'radical' }],
+        parts: [{ char: '糸', role: 'radical', radical: 120 }],
         examples: [
           {
             parts: [
@@ -21958,7 +21958,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['メン'],
         kunyomi: ['わた'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '白', role: 'other' },
           { char: '巾', role: 'other' }
         ],
@@ -21992,7 +21992,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ドウ'],
         kunyomi: [],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '同', role: 'phonetic' }
         ],
         examples: [
@@ -22025,7 +22025,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: [],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '広', role: 'phonetic' }
         ],
         examples: [
@@ -22058,7 +22058,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フン'],
         kunyomi: ['こ', 'こな'],
         parts: [
-          { char: '米', role: 'radical' },
+          { char: '米', role: 'radical', radical: 119 },
           { char: '分', role: 'phonetic' }
         ],
         examples: [
@@ -22101,7 +22101,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['もと', 'もとい'],
         parts: [
           { char: '其', role: 'phonetic' },
-          { char: '土', role: 'radical' }
+          { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
           {
@@ -22134,7 +22134,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '夫', role: 'other' },
-          { char: '見', role: 'radical' }
+          { char: '見', role: 'radical', radical: 147 }
         ],
         examples: [
           {
@@ -22166,7 +22166,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '僉', role: 'phonetic' }
         ],
         examples: [
@@ -22199,7 +22199,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '冓', role: 'phonetic' }
         ],
         examples: [
@@ -22232,7 +22232,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒョウ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '平', role: 'phonetic' }
         ],
         examples: [
@@ -22265,7 +22265,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シキ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '戠', role: 'phonetic' }
         ],
         examples: [
@@ -22299,7 +22299,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '斦', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -22331,7 +22331,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ', 'シュ'],
         kunyomi: ['おさ.める'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '攵', role: 'other' },
           { char: '彡', role: 'other' }
         ],
@@ -22365,7 +22365,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュツ'],
         kunyomi: ['の.べる'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '朮', role: 'phonetic' }
         ],
         examples: [
@@ -22398,7 +22398,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョ'],
         kunyomi: [],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '予', role: 'phonetic' }
         ],
         examples: [
@@ -22439,7 +22439,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オウ'],
         kunyomi: [],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '主', role: 'phonetic' }
         ],
         examples: [
@@ -22472,7 +22472,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フク'],
         kunyomi: [],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '复', role: 'phonetic' }
         ],
         examples: [
@@ -22505,7 +22505,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ'],
         kunyomi: ['うつ.る', 'うつ.す'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '多', role: 'phonetic' }
         ],
         examples: [
@@ -22538,7 +22538,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['す.ぎる', 'す.ごす', 'あやま.つ'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '咼', role: 'phonetic' }
         ],
         examples: [
@@ -22571,7 +22571,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギャク'],
         kunyomi: ['さか'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '屰', role: 'phonetic' }
         ],
         examples: [
@@ -22605,7 +22605,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゾウ'],
         kunyomi: ['ま.す', 'ふ.える', 'ふ.やす'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '曾', role: 'phonetic' }
         ],
         examples: [
@@ -22639,7 +22639,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['た.つ', 'ことわ.る'],
         parts: [
           { char: '米', role: 'other' },
-          { char: '斤', role: 'radical' }
+          { char: '斤', role: 'radical', radical: 69 }
         ],
         examples: [
           {
@@ -22671,7 +22671,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['は.る'],
         parts: [
-          { char: '弓', role: 'radical' },
+          { char: '弓', role: 'radical', radical: 57 },
           { char: '長', role: 'phonetic' }
         ],
         examples: [
@@ -22704,7 +22704,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '亭', role: 'phonetic' }
         ],
         examples: [
@@ -22737,7 +22737,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: ['さ.げる'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '是', role: 'phonetic' }
         ],
         examples: [
@@ -22770,7 +22770,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: [],
         parts: [
-          { char: '舟', role: 'radical' },
+          { char: '舟', role: 'radical', radical: 137 },
           { char: '亢', role: 'phonetic' }
         ],
         examples: [
@@ -22811,7 +22811,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゴ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '蒦', role: 'phonetic' }
         ],
         examples: [
@@ -22844,7 +22844,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エイ'],
         kunyomi: [],
         parts: [
-          { char: '行', role: 'radical' },
+          { char: '行', role: 'radical', radical: 144 },
           { char: '韋', role: 'phonetic' }
         ],
         examples: [
@@ -22877,7 +22877,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: ['ふせ.ぐ'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '方', role: 'phonetic' }
         ],
         examples: [
@@ -22911,7 +22911,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '戈', role: 'semantic' },
-          { char: '止', role: 'radical' }
+          { char: '止', role: 'radical', radical: 77 }
         ],
         examples: [
           {
@@ -22945,7 +22945,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [
           { char: '矛', role: 'phonetic' },
           { char: '攵', role: 'other' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -22976,7 +22976,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'blame; responsibility', vi: 'trách - trách nhiệm; khiển trách' },
         onyomi: ['セキ'],
         kunyomi: ['せ.める'],
-        parts: [{ char: '貝', role: 'radical' }],
+        parts: [{ char: '貝', role: 'radical', radical: 154 }],
         examples: [
           {
             parts: [
@@ -23007,7 +23007,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ニン'],
         kunyomi: ['まか.せる', 'まか.す'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '壬', role: 'phonetic' }
         ],
         examples: [
@@ -23039,7 +23039,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'approve, support', vi: 'tán - tán thành, ủng hộ' },
         onyomi: ['サン'],
         kunyomi: [],
-        parts: [{ char: '貝', role: 'radical' }],
+        parts: [{ char: '貝', role: 'radical', radical: 154 }],
         examples: [
           {
             parts: [
@@ -23071,7 +23071,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['き.く'],
         parts: [
           { char: '交', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -23104,7 +23104,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '半', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -23135,7 +23135,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'non-, un-; wrong', vi: 'phi - không phải; sai trái' },
         onyomi: ['ヒ'],
         kunyomi: [],
-        parts: [{ char: '非', role: 'radical' }],
+        parts: [{ char: '非', role: 'radical', radical: 175 }],
         examples: [
           {
             parts: [
@@ -23174,7 +23174,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['たがや.す'],
         parts: [
-          { char: '耒', role: 'radical' },
+          { char: '耒', role: 'radical', radical: 127 },
           { char: '井', role: 'phonetic' }
         ],
         examples: [
@@ -23207,7 +23207,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ', 'ケイ'],
         kunyomi: ['さかい'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '竟', role: 'phonetic' }
         ],
         examples: [
@@ -23240,7 +23240,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キン'],
         kunyomi: [],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '勻', role: 'phonetic' }
         ],
         examples: [
@@ -23274,7 +23274,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あ.る'],
         parts: [
           { char: '才', role: 'phonetic' },
-          { char: '土', role: 'radical' }
+          { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
           {
@@ -23306,7 +23306,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョ'],
         kunyomi: ['い.る'],
         parts: [
-          { char: '尸', role: 'radical' },
+          { char: '尸', role: 'radical', radical: 44 },
           { char: '古', role: 'phonetic' }
         ],
         examples: [
@@ -23340,7 +23340,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '尚', role: 'phonetic' },
-          { char: '土', role: 'radical' }
+          { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
           {
@@ -23373,7 +23373,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['みちび.く'],
         parts: [
           { char: '道', role: 'phonetic' },
-          { char: '寸', role: 'radical' }
+          { char: '寸', role: 'radical', radical: 41 }
         ],
         examples: [
           {
@@ -23405,7 +23405,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サイ'],
         kunyomi: ['きわ'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '祭', role: 'phonetic' }
         ],
         examples: [
@@ -23437,7 +23437,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'belong to, genus', vi: 'thuộc - thuộc về' },
         onyomi: ['ゾク'],
         kunyomi: [],
-        parts: [{ char: '尸', role: 'radical' }],
+        parts: [{ char: '尸', role: 'radical', radical: 44 }],
         examples: [
           {
             parts: [
@@ -23468,7 +23468,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソン'],
         kunyomi: ['そこ.なう'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '員', role: 'phonetic' }
         ],
         examples: [
@@ -23501,7 +23501,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ'],
         kunyomi: ['かこ.む'],
         parts: [
-          { char: '囗', role: 'radical' },
+          { char: '囗', role: 'radical', radical: 31 },
           { char: '井', role: 'phonetic' }
         ],
         examples: [
@@ -23543,7 +23543,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['か.す'],
         parts: [
           { char: '代', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -23575,7 +23575,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョ'],
         kunyomi: [],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '宁', role: 'phonetic' }
         ],
         examples: [
@@ -23609,7 +23609,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '卯', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -23643,7 +23643,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ザイ', 'サイ'],
         kunyomi: [],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '才', role: 'phonetic' }
         ],
         examples: [
@@ -23678,7 +23678,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '次', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -23710,7 +23710,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['あたい'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '西', role: 'other' }
         ],
         examples: [
@@ -23743,7 +23743,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '正', role: 'phonetic' }
         ],
         examples: [
@@ -23775,7 +23775,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'support; branch; pay', vi: 'chi - chống đỡ; chi nhánh; chi trả' },
         onyomi: ['シ'],
         kunyomi: ['ささ.える'],
-        parts: [{ char: '支', role: 'radical' }],
+        parts: [{ char: '支', role: 'radical', radical: 65 }],
         examples: [
           {
             parts: [
@@ -23805,7 +23805,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'cloth; spread', vi: 'bố - vải; trải ra' },
         onyomi: ['フ'],
         kunyomi: ['ぬの'],
-        parts: [{ char: '巾', role: 'radical' }],
+        parts: [{ char: '巾', role: 'radical', radical: 50 }],
         examples: [
           {
             parts: [
@@ -23837,7 +23837,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ひたい'],
         parts: [
           { char: '客', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -23876,7 +23876,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'wife', vi: 'thê - vợ' },
         onyomi: ['サイ'],
         kunyomi: ['つま'],
-        parts: [{ char: '女', role: 'radical' }],
+        parts: [{ char: '女', role: 'radical', radical: 38 }],
         examples: [
           {
             parts: [
@@ -23907,7 +23907,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ'],
         kunyomi: [],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '帚', role: 'phonetic' }
         ],
         examples: [
@@ -23940,7 +23940,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソ'],
         kunyomi: [],
         parts: [
-          { char: '礻', role: 'radical' },
+          { char: '礻', role: 'radical', radical: 113 },
           { char: '且', role: 'phonetic' }
         ],
         examples: [
@@ -23972,7 +23972,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'teacher, master', vi: 'sư - thầy, bậc thầy' },
         onyomi: ['シ'],
         kunyomi: [],
-        parts: [{ char: '巾', role: 'radical' }],
+        parts: [{ char: '巾', role: 'radical', radical: 50 }],
         examples: [
           {
             parts: [
@@ -24002,7 +24002,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'gentleman, scholar; expert', vi: 'sĩ - kẻ sĩ; chuyên gia' },
         onyomi: ['シ'],
         kunyomi: [],
-        parts: [{ char: '士', role: 'radical' }],
+        parts: [{ char: '士', role: 'radical', radical: 33 }],
         examples: [
           {
             parts: [
@@ -24031,7 +24031,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジ'],
         kunyomi: ['に.る'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '以', role: 'phonetic' }
         ],
         examples: [
@@ -24065,7 +24065,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '固', role: 'phonetic' }
         ],
         examples: [
@@ -24098,7 +24098,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホ'],
         kunyomi: ['たも.つ'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '呆', role: 'phonetic' }
         ],
         examples: [
@@ -24131,7 +24131,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショク'],
         kunyomi: [],
         parts: [
-          { char: '耳', role: 'radical' },
+          { char: '耳', role: 'radical', radical: 128 },
           { char: '戠', role: 'phonetic' }
         ],
         examples: [
@@ -24164,7 +24164,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シャ'],
         kunyomi: [],
         parts: [
-          { char: '人', role: 'radical' },
+          { char: '人', role: 'radical', radical: 9 },
           { char: '舌', role: 'other' }
         ],
         examples: [
@@ -24204,7 +24204,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'commit (a crime), violate', vi: 'phạm - phạm tội, vi phạm' },
         onyomi: ['ハン'],
         kunyomi: ['おか.す'],
-        parts: [{ char: '犭', role: 'radical' }],
+        parts: [{ char: '犭', role: 'radical', radical: 94 }],
         examples: [
           {
             parts: [
@@ -24235,7 +24235,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ザイ'],
         kunyomi: ['つみ'],
         parts: [
-          { char: '罒', role: 'radical' },
+          { char: '罒', role: 'radical', radical: 122 },
           { char: '非', role: 'semantic' }
         ],
         examples: [
@@ -24269,7 +24269,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['わざわ.い'],
         parts: [
           { char: '巛', role: 'semantic' },
-          { char: '火', role: 'radical' }
+          { char: '火', role: 'radical', radical: 86 }
         ],
         examples: [
           {
@@ -24300,7 +24300,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'kill', vi: 'sát - giết' },
         onyomi: ['サツ', 'サイ'],
         kunyomi: ['ころ.す'],
-        parts: [{ char: '殳', role: 'radical' }],
+        parts: [{ char: '殳', role: 'radical', radical: 79 }],
         examples: [
           {
             parts: [
@@ -24330,7 +24330,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'poison', vi: 'độc - chất độc' },
         onyomi: ['ドク'],
         kunyomi: [],
-        parts: [{ char: '母', role: 'radical' }],
+        parts: [{ char: '毋', role: 'radical', radical: 80 }],
         examples: [
           {
             parts: [
@@ -24361,7 +24361,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハ'],
         kunyomi: ['やぶ.る', 'やぶ.れる'],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '皮', role: 'phonetic' }
         ],
         examples: [
@@ -24394,7 +24394,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン'],
         kunyomi: ['けわ.しい'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '僉', role: 'phonetic' }
         ],
         examples: [
@@ -24428,7 +24428,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '厂', role: 'other' },
-          { char: '土', role: 'radical' }
+          { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
           {
@@ -24461,7 +24461,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['すく.う'],
         parts: [
           { char: '求', role: 'phonetic' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -24493,7 +24493,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゲン'],
         kunyomi: ['かぎ.る'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '艮', role: 'phonetic' }
         ],
         examples: [
@@ -24534,7 +24534,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['まね.く'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '召', role: 'phonetic' }
         ],
         examples: [
@@ -24568,7 +24568,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュ'],
         kunyomi: ['さず.ける'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '受', role: 'phonetic' }
         ],
         examples: [
@@ -24601,7 +24601,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セツ'],
         kunyomi: ['つ.ぐ'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '妾', role: 'phonetic' }
         ],
         examples: [
@@ -24634,7 +24634,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サイ'],
         kunyomi: ['と.る'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '采', role: 'phonetic' }
         ],
         examples: [
@@ -24667,7 +24667,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セツ'],
         kunyomi: ['もう.ける'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '殳', role: 'phonetic' }
         ],
         examples: [
@@ -24700,7 +24700,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゼツ'],
         kunyomi: ['た.える', 'た.やす', 'た.つ'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '色', role: 'phonetic' }
         ],
         examples: [
@@ -24733,7 +24733,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '悤', role: 'phonetic' }
         ],
         examples: [
@@ -24766,7 +24766,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゾウ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '象', role: 'phonetic' }
         ],
         examples: [
@@ -24799,7 +24799,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ', 'ショウ'],
         kunyomi: [],
         parts: [
-          { char: '米', role: 'radical' },
+          { char: '米', role: 'radical', radical: 119 },
           { char: '青', role: 'phonetic' }
         ],
         examples: [
@@ -24833,7 +24833,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いきお.い'],
         parts: [
           { char: '埶', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -24874,7 +24874,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '貝', role: 'other' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -24907,7 +24907,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '夂', role: 'other' },
-          { char: '木', role: 'radical' }
+          { char: '木', role: 'radical', radical: 75 }
         ],
         examples: [
           {
@@ -24939,7 +24939,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '牛', role: 'other' }
         ],
         examples: [
@@ -24972,7 +24972,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カク', 'コウ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '各', role: 'phonetic' }
         ],
         examples: [
@@ -25005,7 +25005,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カク'],
         kunyomi: ['たし.か', 'たし.かめる'],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '隺', role: 'phonetic' }
         ],
         examples: [
@@ -25038,7 +25038,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ', 'ゲ'],
         kunyomi: ['と.く', 'と.ける'],
         parts: [
-          { char: '角', role: 'radical' },
+          { char: '角', role: 'radical', radical: 148 },
           { char: '刀', role: 'semantic' },
           { char: '牛', role: 'semantic' }
         ],
@@ -25072,7 +25072,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テキ'],
         kunyomi: [],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '啇', role: 'phonetic' }
         ],
         examples: [
@@ -25105,7 +25105,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: ['ほど'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '呈', role: 'phonetic' }
         ],
         examples: [
@@ -25138,7 +25138,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エキ', 'イ'],
         kunyomi: ['やさ.しい'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '勿', role: 'other' }
         ],
         examples: [
@@ -25171,7 +25171,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イン'],
         kunyomi: ['よ.る'],
         parts: [
-          { char: '囗', role: 'radical' },
+          { char: '囗', role: 'radical', radical: 31 },
           { char: '大', role: 'other' }
         ],
         examples: [
@@ -25203,7 +25203,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'possible; approve', vi: 'khả - có thể; cho phép' },
         onyomi: ['カ'],
         kunyomi: [],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -25242,7 +25242,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オウ'],
         kunyomi: ['さくら'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '女', role: 'other' }
         ],
         examples: [
@@ -25275,7 +25275,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'trunk, main part', vi: 'cán - thân cây; nòng cốt' },
         onyomi: ['カン'],
         kunyomi: ['みき'],
-        parts: [{ char: '干', role: 'radical' }],
+        parts: [{ char: '干', role: 'radical', radical: 51 }],
         examples: [
           {
             parts: [
@@ -25307,7 +25307,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['えだ'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '支', role: 'phonetic' }
         ],
         examples: [
@@ -25341,7 +25341,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サン'],
         kunyomi: ['す.い'],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '夋', role: 'phonetic' }
         ],
         examples: [
@@ -25374,7 +25374,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガン'],
         kunyomi: ['まなこ'],
         parts: [
-          { char: '目', role: 'radical' },
+          { char: '目', role: 'radical', radical: 109 },
           { char: '艮', role: 'phonetic' }
         ],
         examples: [
@@ -25404,7 +25404,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒ'],
         kunyomi: ['こ.える', 'こ.やす'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '巴', role: 'phonetic' }
         ],
         examples: [
@@ -25437,7 +25437,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ネン'],
         kunyomi: ['も.える', 'も.やす'],
         parts: [
-          { char: '火', role: 'radical' },
+          { char: '火', role: 'radical', radical: 86 },
           { char: '然', role: 'phonetic' }
         ],
         examples: [
@@ -25470,7 +25470,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ドク'],
         kunyomi: ['ひと.り'],
         parts: [
-          { char: '犭', role: 'radical' },
+          { char: '犭', role: 'radical', radical: 94 },
           { char: '虫', role: 'other' }
         ],
         examples: [
@@ -25502,7 +25502,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'ability, be able', vi: 'năng - khả năng' },
         onyomi: ['ノウ'],
         kunyomi: [],
-        parts: [{ char: '肉', role: 'radical' }],
+        parts: [{ char: '肉', role: 'radical', radical: 130 }],
         examples: [
           {
             parts: [
@@ -25533,7 +25533,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゲン'],
         kunyomi: ['あらわ.れる', 'あらわ.す'],
         parts: [
-          { char: '王', role: 'radical' },
+          { char: '王', role: 'radical', radical: 96 },
           { char: '見', role: 'phonetic' }
         ],
         examples: [
@@ -25565,7 +25565,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'pulse, vein', vi: 'mạch - mạch máu; mạch (núi)' },
         onyomi: ['ミャク'],
         kunyomi: [],
-        parts: [{ char: '肉', role: 'radical' }],
+        parts: [{ char: '肉', role: 'radical', radical: 130 }],
         examples: [
           {
             parts: [
@@ -25596,7 +25596,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'rejoice, delight', vi: 'hỉ - vui mừng' },
         onyomi: ['キ'],
         kunyomi: ['よろこ.ぶ'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -25627,7 +25627,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョ'],
         kunyomi: ['ゆる.す'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '午', role: 'phonetic' }
         ],
         examples: [
@@ -25660,7 +25660,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シャ'],
         kunyomi: ['あやま.る'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '射', role: 'phonetic' }
         ],
         examples: [
@@ -25693,7 +25693,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['よ.る', 'よ.せる'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '奇', role: 'phonetic' }
         ],
         examples: [
@@ -25726,7 +25726,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギ'],
         kunyomi: ['わざ'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '支', role: 'phonetic' }
         ],
         examples: [
@@ -25759,7 +25759,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギ'],
         kunyomi: [],
         parts: [
-          { char: '羊', role: 'radical' },
+          { char: '羊', role: 'radical', radical: 123 },
           { char: '我', role: 'other' }
         ],
         examples: [
@@ -25791,7 +25791,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'interest; flourish', vi: 'hưng - hứng thú; hưng thịnh' },
         onyomi: ['コウ', 'キョウ'],
         kunyomi: ['おこ.る', 'おこ.す'],
-        parts: [{ char: '臼', role: 'radical' }],
+        parts: [{ char: '臼', role: 'radical', radical: 134 }],
         examples: [
           {
             parts: [
@@ -25823,7 +25823,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '勹', role: 'other' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -25855,7 +25855,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トク'],
         kunyomi: ['え.る', 'う.る'],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '寸', role: 'other' }
         ],
         examples: [
@@ -25889,7 +25889,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['つね', 'とこ'],
         parts: [
           { char: '尚', role: 'phonetic' },
-          { char: '巾', role: 'radical' }
+          { char: '巾', role: 'radical', radical: 50 }
         ],
         examples: [
           {
@@ -25923,7 +25923,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         },
         onyomi: ['ショウ', 'ゾウ'],
         kunyomi: [],
-        parts: [{ char: '豕', role: 'radical' }],
+        parts: [{ char: '豕', role: 'radical', radical: 152 }],
         examples: [
           {
             parts: [
@@ -25961,7 +25961,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'compare, ratio', vi: 'tỉ - so sánh, tỉ lệ' },
         onyomi: ['ヒ'],
         kunyomi: ['くら.べる'],
-        parts: [{ char: '比', role: 'radical' }],
+        parts: [{ char: '比', role: 'radical', radical: 81 }],
         examples: [
           {
             parts: [
@@ -25991,7 +25991,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'rate, proportion; lead', vi: 'suất - tỉ lệ; (soái) dẫn dắt' },
         onyomi: ['リツ', 'ソツ'],
         kunyomi: ['ひき.いる'],
-        parts: [{ char: '玄', role: 'radical' }],
+        parts: [{ char: '玄', role: 'radical', radical: 95 }],
         examples: [
           {
             parts: [
@@ -26021,7 +26021,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'surplus, remainder', vi: 'dư - thừa, dư ra' },
         onyomi: ['ヨ'],
         kunyomi: ['あま.る', 'あま.す'],
-        parts: [{ char: '人', role: 'radical' }],
+        parts: [{ char: '人', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [
@@ -26052,7 +26052,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: [],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '谷', role: 'phonetic' }
         ],
         examples: [
@@ -26085,7 +26085,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リャク'],
         kunyomi: [],
         parts: [
-          { char: '田', role: 'radical' },
+          { char: '田', role: 'radical', radical: 102 },
           { char: '各', role: 'phonetic' }
         ],
         examples: [
@@ -26117,7 +26117,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'prepare, equip', vi: 'bị - chuẩn bị, trang bị' },
         onyomi: ['ビ'],
         kunyomi: ['そな.える', 'そな.わる'],
-        parts: [{ char: '亻', role: 'radical' }],
+        parts: [{ char: '亻', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [
@@ -26148,7 +26148,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フク'],
         kunyomi: [],
         parts: [
-          { char: '衤', role: 'radical' },
+          { char: '衤', role: 'radical', radical: 145 },
           { char: '复', role: 'phonetic' }
         ],
         examples: [
@@ -26181,7 +26181,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダン', 'トン'],
         kunyomi: [],
         parts: [
-          { char: '囗', role: 'radical' },
+          { char: '囗', role: 'radical', radical: 31 },
           { char: '寸', role: 'other' }
         ],
         examples: [
@@ -26215,7 +26215,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ゆた.か'],
         parts: [
           { char: '曲', role: 'other' },
-          { char: '豆', role: 'radical' }
+          { char: '豆', role: 'radical', radical: 151 }
         ],
         examples: [
           {
@@ -26248,7 +26248,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['まず.しい'],
         parts: [
           { char: '分', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -26288,7 +26288,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン'],
         kunyomi: [],
         parts: [
-          { char: '片', role: 'radical' },
+          { char: '片', role: 'radical', radical: 91 },
           { char: '反', role: 'phonetic' }
         ],
         examples: [
@@ -26322,7 +26322,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '干', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -26353,7 +26353,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'history', vi: 'sử - lịch sử' },
         onyomi: ['シ'],
         kunyomi: [],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -26386,7 +26386,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '爿', role: 'phonetic' },
-          { char: '犬', role: 'radical' }
+          { char: '犬', role: 'radical', radical: 94 }
         ],
         examples: [
           {
@@ -26418,7 +26418,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'show, indicate', vi: 'thị - chỉ ra, biểu thị' },
         onyomi: ['ジ', 'シ'],
         kunyomi: ['しめ.す'],
-        parts: [{ char: '示', role: 'radical' }],
+        parts: [{ char: '示', role: 'radical', radical: 113 }],
         examples: [
           {
             parts: [
@@ -26448,7 +26448,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'report; requite', vi: 'báo - báo cáo; đền đáp' },
         onyomi: ['ホウ'],
         kunyomi: ['むく.いる'],
-        parts: [{ char: '土', role: 'radical' }],
+        parts: [{ char: '土', role: 'radical', radical: 32 }],
         examples: [
           {
             parts: [
@@ -26479,7 +26479,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セキ'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '責', role: 'phonetic' }
         ],
         examples: [
@@ -26512,7 +26512,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '且', role: 'phonetic' }
         ],
         examples: [
@@ -26546,7 +26546,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ゆえ'],
         parts: [
           { char: '古', role: 'phonetic' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -26577,7 +26577,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'again, re-', vi: 'tái - lại, tái' },
         onyomi: ['サイ', 'サ'],
         kunyomi: ['ふたた.び'],
-        parts: [{ char: '冂', role: 'radical' }],
+        parts: [{ char: '冂', role: 'radical', radical: 13 }],
         examples: [
           {
             parts: [
@@ -26609,7 +26609,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['つ.げる'],
         parts: [
           { char: '牛', role: 'other' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -26650,7 +26650,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ', 'ケ'],
         kunyomi: ['かり'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '反', role: 'phonetic' }
         ],
         examples: [
@@ -26682,7 +26682,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'long time', vi: 'cửu - lâu dài' },
         onyomi: ['キュウ', 'ク'],
         kunyomi: ['ひさ.しい'],
-        parts: [{ char: '丿', role: 'radical' }],
+        parts: [{ char: '丿', role: 'radical', radical: 4 }],
         examples: [
           {
             parts: [
@@ -26714,7 +26714,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '丨', role: 'other' },
-          { char: '日', role: 'radical' }
+          { char: '日', role: 'radical', radical: 72 }
         ],
         examples: [
           {
@@ -26747,7 +26747,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '林', role: 'other' },
-          { char: '示', role: 'radical' }
+          { char: '示', role: 'radical', radical: 113 }
         ],
         examples: [
           {
@@ -26778,7 +26778,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'thick; kind', vi: 'hậu - dày; hậu hĩnh' },
         onyomi: ['コウ'],
         kunyomi: ['あつ.い'],
-        parts: [{ char: '厂', role: 'radical' }],
+        parts: [{ char: '厂', role: 'radical', radical: 27 }],
         examples: [
           {
             parts: [
@@ -26810,7 +26810,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '木', role: 'other' },
-          { char: '隹', role: 'radical' }
+          { char: '隹', role: 'radical', radical: 172 }
         ],
         examples: [
           {
@@ -26842,7 +26842,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['か.う'],
         parts: [
-          { char: '食', role: 'radical' },
+          { char: '食', role: 'radical', radical: 184 },
           { char: '司', role: 'phonetic' }
         ],
         examples: [
@@ -26878,7 +26878,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '己', role: 'phonetic' }
         ],
         examples: [
@@ -26915,7 +26915,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '厂', role: 'other' },
-          { char: '止', role: 'radical' }
+          { char: '止', role: 'radical', radical: 77 }
         ],
         examples: [
           {
@@ -26955,7 +26955,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュツ'],
         kunyomi: [],
         parts: [
-          { char: '行', role: 'radical' },
+          { char: '行', role: 'radical', radical: 144 },
           { char: '朮', role: 'phonetic' }
         ],
         examples: [
@@ -26988,7 +26988,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ブツ', 'フツ'],
         kunyomi: ['ほとけ'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '厶', role: 'other' }
         ],
         examples: [
@@ -27022,7 +27022,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '厶', role: 'other' },
-          { char: '廾', role: 'radical' }
+          { char: '廾', role: 'radical', radical: 55 }
         ],
         examples: [
           {
@@ -27055,7 +27055,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['はか'],
         parts: [
           { char: '莫', role: 'phonetic' },
-          { char: '土', role: 'radical' }
+          { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
           {
@@ -27087,7 +27087,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'violent, rampage', vi: 'bạo - bạo lực, hung bạo' },
         onyomi: ['ボウ', 'バク'],
         kunyomi: ['あば.れる'],
-        parts: [{ char: '日', role: 'radical' }],
+        parts: [{ char: '日', role: 'radical', radical: 72 }],
         examples: [
           {
             parts: [
@@ -27118,7 +27118,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユ'],
         kunyomi: [],
         parts: [
-          { char: '車', role: 'radical' },
+          { char: '車', role: 'radical', radical: 159 },
           { char: '兪', role: 'phonetic' }
         ],
         examples: [
@@ -27152,7 +27152,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['と.める', 'と.まる'],
         parts: [
           { char: '卯', role: 'phonetic' },
-          { char: '田', role: 'radical' }
+          { char: '田', role: 'radical', radical: 102 }
         ],
         examples: [
           {
@@ -27185,7 +27185,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かた'],
         parts: [
           { char: '刑', role: 'phonetic' },
-          { char: '土', role: 'radical' }
+          { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
           {
@@ -27233,7 +27233,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '田', role: 'semantic' },
-          { char: '肉', role: 'radical' }
+          { char: '肉', role: 'radical', radical: 130 }
         ],
         examples: [
           {
@@ -27265,7 +27265,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '昜', role: 'phonetic' }
         ],
         examples: [
@@ -27298,7 +27298,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハイ'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '巿', role: 'phonetic' }
         ],
         examples: [
@@ -27333,7 +27333,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['せ', 'せい', 'そむ.く'],
         parts: [
           { char: '北', role: 'phonetic' },
-          { char: '肉', role: 'radical' }
+          { char: '肉', role: 'radical', radical: 130 }
         ],
         examples: [
           {
@@ -27365,7 +27365,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'bone', vi: 'cốt - xương' },
         onyomi: ['コツ'],
         kunyomi: ['ほね'],
-        parts: [{ char: '骨', role: 'radical' }],
+        parts: [{ char: '骨', role: 'radical', radical: 188 }],
         examples: [
           {
             parts: [
@@ -27396,7 +27396,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キン'],
         kunyomi: ['すじ'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '肉', role: 'other' },
           { char: '力', role: 'other' }
         ],
@@ -27429,7 +27429,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'brain', vi: 'não - não bộ' },
         onyomi: ['ノウ'],
         kunyomi: [],
-        parts: [{ char: '肉', role: 'radical' }],
+        parts: [{ char: '肉', role: 'radical', radical: 130 }],
         examples: [
           {
             parts: [
@@ -27461,7 +27461,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ちち', 'ち'],
         parts: [
           { char: '孚', role: 'other' },
-          { char: '乙', role: 'radical' }
+          { char: '乙', role: 'radical', radical: 5 }
         ],
         examples: [
           {
@@ -27493,7 +27493,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ツウ'],
         kunyomi: ['いた.い', 'いた.む'],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '甬', role: 'phonetic' }
         ],
         examples: [
@@ -27526,7 +27526,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コ'],
         kunyomi: ['よ.ぶ'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '乎', role: 'phonetic' }
         ],
         examples: [
@@ -27568,7 +27568,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '因', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -27602,7 +27602,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '中', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -27634,7 +27634,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ'],
         kunyomi: ['まこと'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '成', role: 'phonetic' }
         ],
         examples: [
@@ -27668,7 +27668,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['うやま.う'],
         parts: [
           { char: '苟', role: 'phonetic' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -27701,7 +27701,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '耂', role: 'other' },
-          { char: '子', role: 'radical' }
+          { char: '子', role: 'radical', radical: 39 }
         ],
         examples: [
           {
@@ -27734,7 +27734,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジン', 'ニ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '二', role: 'phonetic' }
         ],
         examples: [
@@ -27768,7 +27768,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['よ.い'],
         parts: [
           { char: '羊', role: 'other' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -27801,7 +27801,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['われ', 'わ'],
         parts: [
           { char: '手', role: 'other' },
-          { char: '戈', role: 'radical' }
+          { char: '戈', role: 'radical', radical: 62 }
         ],
         examples: [
           {
@@ -27832,7 +27832,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'self, oneself', vi: 'kỷ - bản thân' },
         onyomi: ['コ', 'キ'],
         kunyomi: ['おのれ'],
-        parts: [{ char: '己', role: 'radical' }],
+        parts: [{ char: '己', role: 'radical', radical: 49 }],
         examples: [
           {
             parts: [
@@ -27862,7 +27862,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'die; perish; lose', vi: 'vong - chết; mất' },
         onyomi: ['ボウ', 'モウ'],
         kunyomi: ['な.い', 'ほろ.びる'],
-        parts: [{ char: '亠', role: 'radical' }],
+        parts: [{ char: '亠', role: 'radical', radical: 8 }],
         examples: [
           {
             parts: [
@@ -27902,7 +27902,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '宀', role: 'other' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -27934,7 +27934,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン', 'ゴン'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '雚', role: 'phonetic' }
         ],
         examples: [
@@ -27967,7 +27967,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リツ', 'リチ'],
         kunyomi: [],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '聿', role: 'other' }
         ],
         examples: [
@@ -28000,7 +28000,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サイ'],
         kunyomi: ['た.つ', 'さば.く'],
         parts: [
-          { char: '衣', role: 'radical' },
+          { char: '衣', role: 'radical', radical: 145 },
           { char: '戈', role: 'other' }
         ],
         examples: [
@@ -28034,7 +28034,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '尚', role: 'phonetic' },
-          { char: '儿', role: 'radical' }
+          { char: '儿', role: 'radical', radical: 10 }
         ],
         examples: [
           {
@@ -28066,7 +28066,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: [],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '丁', role: 'phonetic' }
         ],
         examples: [
@@ -28100,7 +28100,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショ'],
         kunyomi: [],
         parts: [
-          { char: '罒', role: 'radical' },
+          { char: '罒', role: 'radical', radical: 122 },
           { char: '者', role: 'phonetic' }
         ],
         examples: [
@@ -28134,7 +28134,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サク'],
         kunyomi: [],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '朿', role: 'phonetic' }
         ],
         examples: [
@@ -28167,7 +28167,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ', 'オウ'],
         kunyomi: [],
         parts: [
-          { char: '白', role: 'radical' },
+          { char: '白', role: 'radical', radical: 106 },
           { char: '王', role: 'other' }
         ],
         examples: [
@@ -28199,7 +28199,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'empress, queen', vi: 'hậu - hoàng hậu' },
         onyomi: ['コウ'],
         kunyomi: [],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -28239,7 +28239,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ'],
         kunyomi: ['むね', 'むな'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '匈', role: 'phonetic' }
         ],
         examples: [
@@ -28272,7 +28272,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フク'],
         kunyomi: ['はら'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '复', role: 'phonetic' }
         ],
         examples: [
@@ -28305,7 +28305,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゾウ'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '蔵', role: 'phonetic' }
         ],
         examples: [
@@ -28337,7 +28337,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'tongue', vi: 'thiệt - lưỡi' },
         onyomi: ['ゼツ'],
         kunyomi: ['した'],
-        parts: [{ char: '舌', role: 'radical' }],
+        parts: [{ char: '舌', role: 'radical', radical: 135 }],
         examples: [
           {
             parts: [
@@ -28369,7 +28369,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['すがた'],
         parts: [
           { char: '次', role: 'phonetic' },
-          { char: '女', role: 'radical' }
+          { char: '女', role: 'radical', radical: 38 }
         ],
         examples: [
           {
@@ -28402,7 +28402,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '示', role: 'phonetic' },
-          { char: '見', role: 'radical' }
+          { char: '見', role: 'radical', radical: 147 }
         ],
         examples: [
           {
@@ -28435,7 +28435,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '手', role: 'other' },
-          { char: '目', role: 'radical' }
+          { char: '目', role: 'radical', radical: 109 }
         ],
         examples: [
           {
@@ -28468,7 +28468,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '監', role: 'phonetic' },
-          { char: '見', role: 'radical' }
+          { char: '見', role: 'radical', radical: 147 }
         ],
         examples: [
           {
@@ -28501,7 +28501,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キュウ'],
         kunyomi: ['す.う'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '及', role: 'phonetic' }
         ],
         examples: [
@@ -28534,7 +28534,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エイ'],
         kunyomi: ['うつ.る', 'は.える'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '央', role: 'phonetic' }
         ],
         examples: [
@@ -28575,7 +28575,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: ['ぜに'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '戔', role: 'phonetic' }
         ],
         examples: [
@@ -28609,7 +28609,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '任', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -28641,7 +28641,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サイ'],
         kunyomi: ['す.む'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '斉', role: 'phonetic' }
         ],
         examples: [
@@ -28673,7 +28673,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'obtain; collect; income', vi: 'thu - thu, gom; thu nhập' },
         onyomi: ['シュウ'],
         kunyomi: ['おさ.める'],
-        parts: [{ char: '又', role: 'radical' }],
+        parts: [{ char: '又', role: 'radical', radical: 29 }],
         examples: [
           {
             parts: [
@@ -28704,7 +28704,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ノウ'],
         kunyomi: ['おさ.める'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '内', role: 'phonetic' }
         ],
         examples: [
@@ -28737,7 +28737,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ', 'ク'],
         kunyomi: ['そな.える', 'とも'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '共', role: 'phonetic' }
         ],
         examples: [
@@ -28770,7 +28770,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チ'],
         kunyomi: ['ね', 'あたい'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '直', role: 'phonetic' }
         ],
         examples: [
@@ -28803,7 +28803,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュ'],
         kunyomi: ['かぶ'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '朱', role: 'phonetic' }
         ],
         examples: [
@@ -28835,7 +28835,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'precious, noble', vi: 'quý - quý giá; cao quý' },
         onyomi: ['キ'],
         kunyomi: ['たっと.い', 'とうと.い'],
-        parts: [{ char: '貝', role: 'radical' }],
+        parts: [{ char: '貝', role: 'radical', radical: 154 }],
         examples: [
           {
             parts: [
@@ -28867,7 +28867,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '垂', role: 'other' },
-          { char: '阝', role: 'radical' }
+          { char: '阝', role: 'radical', radical: 163 }
         ],
         examples: [
           {
@@ -28907,7 +28907,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'counter for books; volume', vi: 'sách - cuốn (đếm sách)' },
         onyomi: ['サツ', 'サク'],
         kunyomi: [],
-        parts: [{ char: '冂', role: 'radical' }],
+        parts: [{ char: '冂', role: 'radical', radical: 13 }],
         examples: [
           {
             parts: [
@@ -28937,7 +28937,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'roll up; volume', vi: 'quyển - cuộn; quyển sách' },
         onyomi: ['カン'],
         kunyomi: ['ま.く', 'まき'],
-        parts: [{ char: '己', role: 'radical' }],
+        parts: [{ char: '己', role: 'radical', radical: 49 }],
         examples: [
           {
             parts: [
@@ -28968,7 +28968,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '志', role: 'phonetic' }
         ],
         examples: [
@@ -29001,7 +29001,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '司', role: 'phonetic' }
         ],
         examples: [
@@ -29034,7 +29034,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ロン'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '侖', role: 'phonetic' }
         ],
         examples: [
@@ -29067,7 +29067,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヤク'],
         kunyomi: ['わけ'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '尺', role: 'phonetic' }
         ],
         examples: [
@@ -29101,7 +29101,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゴ'],
         kunyomi: ['あやま.る'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '呉', role: 'phonetic' }
         ],
         examples: [
@@ -29134,7 +29134,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['う.つ'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '寸', role: 'other' }
         ],
         examples: [
@@ -29167,7 +29167,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: [],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '間', role: 'phonetic' }
         ],
         examples: [
@@ -29201,7 +29201,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ほが.らか'],
         parts: [
           { char: '良', role: 'phonetic' },
-          { char: '月', role: 'radical' }
+          { char: '月', role: 'radical', radical: 74 }
         ],
         examples: [
           {
@@ -29241,7 +29241,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タク'],
         kunyomi: [],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '乇', role: 'phonetic' }
         ],
         examples: [
@@ -29274,7 +29274,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チュウ'],
         kunyomi: [],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '由', role: 'phonetic' }
         ],
         examples: [
@@ -29309,7 +29309,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ウ'],
         kunyomi: [],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '于', role: 'phonetic' }
         ],
         examples: [
@@ -29343,7 +29343,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: ['たから'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '玉', role: 'semantic' }
         ],
         examples: [
@@ -29376,7 +29376,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ミツ'],
         kunyomi: [],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '必', role: 'phonetic' },
           { char: '山', role: 'other' }
         ],
@@ -29410,7 +29410,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ', 'ソウ'],
         kunyomi: [],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '示', role: 'semantic' }
         ],
         examples: [
@@ -29443,7 +29443,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ザ'],
         kunyomi: ['すわ.る'],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '坐', role: 'phonetic' }
         ],
         examples: [
@@ -29476,7 +29476,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カク'],
         kunyomi: [],
         parts: [
-          { char: '門', role: 'radical' },
+          { char: '門', role: 'radical', radical: 169 },
           { char: '各', role: 'phonetic' }
         ],
         examples: [
@@ -29510,7 +29510,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: ['まど'],
         parts: [
-          { char: '穴', role: 'radical' },
+          { char: '穴', role: 'radical', radical: 116 },
           { char: '心', role: 'other' }
         ],
         examples: [
@@ -29542,7 +29542,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'hole, cave', vi: 'huyệt - lỗ, hang' },
         onyomi: ['ケツ'],
         kunyomi: ['あな'],
-        parts: [{ char: '穴', role: 'radical' }],
+        parts: [{ char: '穴', role: 'radical', radical: 116 }],
         examples: [
           {
             parts: [
@@ -29582,7 +29582,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カク'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '広', role: 'phonetic' }
         ],
         examples: [
@@ -29615,7 +29615,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '軍', role: 'phonetic' }
         ],
         examples: [
@@ -29648,7 +29648,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シャ'],
         kunyomi: ['す.てる'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '舎', role: 'phonetic' }
         ],
         examples: [
@@ -29683,7 +29683,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タン'],
         kunyomi: ['にな.う', 'かつ.ぐ'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '旦', role: 'phonetic' }
         ],
         examples: [
@@ -29715,7 +29715,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'search, look for', vi: 'tham - tìm, dò' },
         onyomi: ['タン'],
         kunyomi: ['さぐ.る', 'さが.す'],
-        parts: [{ char: '扌', role: 'radical' }],
+        parts: [{ char: '扌', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -29746,7 +29746,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['スイ'],
         kunyomi: ['お.す'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '隹', role: 'phonetic' }
         ],
         examples: [
@@ -29779,7 +29779,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: ['あやつ.る', 'みさお'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '喿', role: 'phonetic' }
         ],
         examples: [
@@ -29811,7 +29811,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'worship, bow; humbly', vi: 'bái - lạy, vái' },
         onyomi: ['ハイ'],
         kunyomi: ['おが.む'],
-        parts: [{ char: '扌', role: 'radical' }],
+        parts: [{ char: '扌', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -29842,7 +29842,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '比', role: 'phonetic' }
         ],
         examples: [
@@ -29876,7 +29876,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['つと.める'],
         parts: [
           { char: '堇', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -29917,7 +29917,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['はい'],
         parts: [
           { char: '厂', role: 'other' },
-          { char: '火', role: 'radical' }
+          { char: '火', role: 'radical', radical: 86 }
         ],
         examples: [
           {
@@ -29949,7 +29949,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サ', 'シャ'],
         kunyomi: ['すな'],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '少', role: 'phonetic' }
         ],
         examples: [
@@ -29983,7 +29983,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いずみ'],
         parts: [
           { char: '白', role: 'other' },
-          { char: '水', role: 'radical' }
+          { char: '水', role: 'radical', radical: 85 }
         ],
         examples: [
           {
@@ -30015,7 +30015,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゲン'],
         kunyomi: ['みなもと'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '原', role: 'phonetic' }
         ],
         examples: [
@@ -30048,7 +30048,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['しお'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '朝', role: 'phonetic' }
         ],
         examples: [
@@ -30081,7 +30081,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョウ'],
         kunyomi: ['む.す'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '烝', role: 'phonetic' }
         ],
         examples: [
@@ -30114,7 +30114,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: ['あら.う'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '先', role: 'phonetic' }
         ],
         examples: [
@@ -30149,7 +30149,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [
           { char: '氵', role: 'other' },
           { char: '九', role: 'other' },
-          { char: '木', role: 'radical' }
+          { char: '木', role: 'radical', radical: 75 }
         ],
         examples: [
           {
@@ -30180,7 +30180,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'dry; low tide', vi: 'can - phơi khô; nước ròng' },
         onyomi: ['カン'],
         kunyomi: ['ほ.す', 'ひ.る'],
-        parts: [{ char: '干', role: 'radical' }],
+        parts: [{ char: '干', role: 'radical', radical: 51 }],
         examples: [
           {
             parts: [
@@ -30211,7 +30211,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダン'],
         kunyomi: ['あたた.かい'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '爰', role: 'phonetic' }
         ],
         examples: [
@@ -30251,7 +30251,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'silk', vi: 'quyên - lụa' },
         onyomi: ['ケン'],
         kunyomi: ['きぬ'],
-        parts: [{ char: '糸', role: 'radical' }],
+        parts: [{ char: '糸', role: 'radical', radical: 120 }],
         examples: [
           {
             parts: [
@@ -30283,7 +30283,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュン'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '屯', role: 'phonetic' }
         ],
         examples: [
@@ -30316,7 +30316,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュウ'],
         kunyomi: ['たて'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '従', role: 'phonetic' }
         ],
         examples: [
@@ -30350,7 +30350,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュク'],
         kunyomi: ['ちぢ.む'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '宿', role: 'phonetic' }
         ],
         examples: [
@@ -30382,7 +30382,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'lineage, system', vi: 'hệ - dòng dõi, hệ thống' },
         onyomi: ['ケイ'],
         kunyomi: [],
-        parts: [{ char: '糸', role: 'radical' }],
+        parts: [{ char: '糸', role: 'radical', radical: 120 }],
         examples: [
           {
             parts: [
@@ -30413,7 +30413,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ', 'ク'],
         kunyomi: ['べに', 'くれない'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '工', role: 'phonetic' }
         ],
         examples: [
@@ -30445,7 +30445,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'leather; reform', vi: 'cách - da thuộc; cải cách' },
         onyomi: ['カク'],
         kunyomi: ['かわ'],
-        parts: [{ char: '革', role: 'radical' }],
+        parts: [{ char: '革', role: 'radical', radical: 177 }],
         examples: [
           {
             parts: [
@@ -30477,7 +30477,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かいこ'],
         parts: [
           { char: '天', role: 'other' },
-          { char: '虫', role: 'radical' }
+          { char: '虫', role: 'radical', radical: 142 }
         ],
         examples: [
           {
@@ -30509,7 +30509,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: [],
         parts: [
-          { char: '米', role: 'radical' },
+          { char: '米', role: 'radical', radical: 119 },
           { char: '唐', role: 'phonetic' }
         ],
         examples: [
@@ -30542,7 +30542,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コク'],
         kunyomi: [],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '殳', role: 'other' }
         ],
         examples: [
@@ -30582,7 +30582,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'danger, peril', vi: 'nguy - nguy hiểm' },
         onyomi: ['キ'],
         kunyomi: ['あぶ.ない', 'あや.うい'],
-        parts: [{ char: '卩', role: 'radical' }],
+        parts: [{ char: '卩', role: 'radical', radical: 26 }],
         examples: [
           {
             parts: [
@@ -30612,7 +30612,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'difficult; hardship', vi: 'nan - khó; tai ương' },
         onyomi: ['ナン'],
         kunyomi: ['むずか.しい', 'かた.い'],
-        parts: [{ char: '隹', role: 'radical' }],
+        parts: [{ char: '隹', role: 'radical', radical: 172 }],
         examples: [
           {
             parts: [
@@ -30642,7 +30642,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'doubt, suspect', vi: 'nghi - nghi ngờ' },
         onyomi: ['ギ'],
         kunyomi: ['うたが.う'],
-        parts: [{ char: '疋', role: 'radical' }],
+        parts: [{ char: '疋', role: 'radical', radical: 103 }],
         examples: [
           {
             parts: [
@@ -30673,7 +30673,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コン'],
         kunyomi: ['こま.る'],
         parts: [
-          { char: '囗', role: 'radical' },
+          { char: '囗', role: 'radical', radical: 31 },
           { char: '木', role: 'semantic' }
         ],
         examples: [
@@ -30705,7 +30705,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'wound, injury', vi: 'thương - vết thương' },
         onyomi: ['ショウ'],
         kunyomi: ['きず', 'いた.む'],
-        parts: [{ char: '亻', role: 'radical' }],
+        parts: [{ char: '亻', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [
@@ -30737,7 +30737,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かたき'],
         parts: [
           { char: '啇', role: 'phonetic' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -30769,7 +30769,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゲキ'],
         kunyomi: ['はげ.しい'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '敫', role: 'phonetic' }
         ],
         examples: [
@@ -30802,7 +30802,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゲン', 'ゴン'],
         kunyomi: ['おごそ.か', 'きび.しい'],
         parts: [
-          { char: '厂', role: 'radical' },
+          { char: '厂', role: 'radical', radical: 27 },
           { char: '敢', role: 'phonetic' }
         ],
         examples: [
@@ -30836,7 +30836,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '豦', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -30869,7 +30869,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いまし.める'],
         parts: [
           { char: '敬', role: 'phonetic' },
-          { char: '言', role: 'radical' }
+          { char: '言', role: 'radical', radical: 149 }
         ],
         examples: [
           {
@@ -30908,7 +30908,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'extend, prolong', vi: 'diên - kéo dài' },
         onyomi: ['エン'],
         kunyomi: ['の.びる', 'の.べる'],
-        parts: [{ char: '廴', role: 'radical' }],
+        parts: [{ char: '廴', role: 'radical', radical: 54 }],
         examples: [
           {
             parts: [
@@ -30938,7 +30938,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'run along, follow', vi: 'duyên - men theo' },
         onyomi: ['エン'],
         kunyomi: ['そ.う'],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -30969,7 +30969,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['お.りる', 'ふ.る'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '夅', role: 'phonetic' }
         ],
         examples: [
@@ -31002,7 +31002,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タイ'],
         kunyomi: ['しりぞ.く'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '艮', role: 'phonetic' }
         ],
         examples: [
@@ -31035,7 +31035,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョ', 'ジ'],
         kunyomi: ['のぞ.く'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '余', role: 'phonetic' }
         ],
         examples: [
@@ -31069,7 +31069,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['わ.る', 'わり'],
         parts: [
           { char: '害', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -31102,7 +31102,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['きざ.む'],
         parts: [
           { char: '亥', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -31135,7 +31135,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['い.る'],
         parts: [
           { char: '身', role: 'semantic' },
-          { char: '寸', role: 'radical' }
+          { char: '寸', role: 'radical', radical: 41 }
         ],
         examples: [
           {
@@ -31166,7 +31166,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'hang down, droop', vi: 'thùy - rủ xuống, thẳng đứng' },
         onyomi: ['スイ'],
         kunyomi: ['た.れる'],
-        parts: [{ char: '土', role: 'radical' }],
+        parts: [{ char: '土', role: 'radical', radical: 32 }],
         examples: [
           {
             parts: [
@@ -31196,7 +31196,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'consent; receive, hear', vi: 'thừa - nhận, vâng' },
         onyomi: ['ショウ'],
         kunyomi: ['うけたまわ.る'],
-        parts: [{ char: '手', role: 'radical' }],
+        parts: [{ char: '手', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -31235,7 +31235,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['わたくし', 'わたし'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '厶', role: 'phonetic' }
         ],
         examples: [
@@ -31267,7 +31267,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'masses, multitude', vi: 'chúng - đông người, quần chúng' },
         onyomi: ['シュウ', 'シュ'],
         kunyomi: [],
-        parts: [{ char: '血', role: 'radical' }],
+        parts: [{ char: '血', role: 'radical', radical: 143 }],
         examples: [
           {
             parts: [
@@ -31297,7 +31297,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'obey, follow; subordinate', vi: 'tùng - theo, tuân theo' },
         onyomi: ['ジュウ'],
         kunyomi: ['したが.う'],
-        parts: [{ char: '彳', role: 'radical' }],
+        parts: [{ char: '彳', role: 'radical', radical: 60 }],
         examples: [
           {
             parts: [
@@ -31330,7 +31330,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['つ.く'],
         parts: [
           { char: '京', role: 'other' },
-          { char: '尤', role: 'radical' }
+          { char: '尢', role: 'radical', radical: 43 }
         ],
         examples: [
           {
@@ -31361,7 +31361,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'hometown, village', vi: 'hương - quê hương' },
         onyomi: ['キョウ', 'ゴウ'],
         kunyomi: ['さと'],
-        parts: [{ char: '阝', role: 'radical' }],
+        parts: [{ char: '阝', role: 'radical', radical: 163 }],
         examples: [
           {
             parts: [
@@ -31393,7 +31393,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['たっと.い', 'とうと.い'],
         parts: [
           { char: '酋', role: 'phonetic' },
-          { char: '寸', role: 'radical' }
+          { char: '寸', role: 'radical', radical: 41 }
         ],
         examples: [
           {
@@ -31425,7 +31425,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ'],
         kunyomi: ['ひじり'],
         parts: [
-          { char: '耳', role: 'radical' },
+          { char: '耳', role: 'radical', radical: 128 },
           { char: '口', role: 'other' },
           { char: '王', role: 'other' }
         ],
@@ -31459,7 +31459,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショ'],
         kunyomi: ['もろ'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '者', role: 'phonetic' }
         ],
         examples: [
@@ -31492,7 +31492,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハイ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '非', role: 'phonetic' }
         ],
         examples: [
@@ -31525,7 +31525,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユウ'],
         kunyomi: ['やさ.しい', 'すぐ.れる'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '憂', role: 'phonetic' }
         ],
         examples: [
@@ -31567,7 +31567,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['つく.る'],
         parts: [
           { char: '倉', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -31598,7 +31598,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'play (music); present', vi: 'tấu - tấu nhạc; trình tấu' },
         onyomi: ['ソウ'],
         kunyomi: ['かな.でる'],
-        parts: [{ char: '大', role: 'radical' }],
+        parts: [{ char: '大', role: 'radical', radical: 37 }],
         examples: [
           {
             parts: [
@@ -31630,7 +31630,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['よそお.う'],
         parts: [
           { char: '壮', role: 'phonetic' },
-          { char: '衣', role: 'radical' }
+          { char: '衣', role: 'radical', radical: 145 }
         ],
         examples: [
           {
@@ -31661,7 +31661,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'unfold, expand; exhibit', vi: 'triển - mở ra; trưng bày' },
         onyomi: ['テン'],
         kunyomi: [],
-        parts: [{ char: '尸', role: 'radical' }],
+        parts: [{ char: '尸', role: 'radical', radical: 44 }],
         examples: [
           {
             parts: [
@@ -31692,7 +31692,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: [],
         parts: [
-          { char: '尸', role: 'radical' },
+          { char: '尸', role: 'radical', radical: 44 },
           { char: '曽', role: 'phonetic' }
         ],
         examples: [
@@ -31725,7 +31725,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゾウ'],
         kunyomi: ['くら'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '臧', role: 'phonetic' }
         ],
         examples: [
@@ -31758,7 +31758,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'exist; know, suppose', vi: 'tồn - tồn tại; biết' },
         onyomi: ['ソン', 'ゾン'],
         kunyomi: [],
-        parts: [{ char: '子', role: 'radical' }],
+        parts: [{ char: '子', role: 'radical', radical: 39 }],
         examples: [
           {
             parts: [
@@ -31790,7 +31790,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['も.る', 'さか.ん'],
         parts: [
           { char: '成', role: 'phonetic' },
-          { char: '皿', role: 'radical' }
+          { char: '皿', role: 'radical', radical: 108 }
         ],
         examples: [
           {
@@ -31821,7 +31821,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'step, grade; means', vi: 'đoạn - bậc, cấp; biện pháp' },
         onyomi: ['ダン'],
         kunyomi: [],
-        parts: [{ char: '殳', role: 'radical' }],
+        parts: [{ char: '殳', role: 'radical', radical: 79 }],
         examples: [
           {
             parts: [
@@ -31851,7 +31851,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'shaku (length unit); scale', vi: 'xích - thước (đơn vị dài)' },
         onyomi: ['シャク'],
         kunyomi: [],
-        parts: [{ char: '尸', role: 'radical' }],
+        parts: [{ char: '尸', role: 'radical', radical: 44 }],
         examples: [
           {
             parts: [
@@ -31890,7 +31890,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['つくえ'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '几', role: 'phonetic' }
         ],
         examples: [
@@ -31925,7 +31925,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '奉', role: 'phonetic' }
         ],
         examples: [
@@ -31959,7 +31959,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '尌', role: 'phonetic' }
         ],
         examples: [
@@ -31993,7 +31993,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['モ', 'ボ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '莫', role: 'phonetic' }
         ],
         examples: [
@@ -32026,7 +32026,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['マイ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '攵', role: 'phonetic' }
         ],
         examples: [
@@ -32059,7 +32059,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['はがね'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '岡', role: 'phonetic' }
         ],
         examples: [
@@ -32092,7 +32092,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: ['はり'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '十', role: 'phonetic' }
         ],
         examples: [
@@ -32125,7 +32125,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジ'],
         kunyomi: [],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '茲', role: 'phonetic' }
         ],
         examples: [
@@ -32160,7 +32160,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '莫', role: 'phonetic' },
-          { char: '巾', role: 'radical' }
+          { char: '巾', role: 'radical', radical: 50 }
         ],
         examples: [
           {
@@ -32191,7 +32191,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'ticket, coupon', vi: 'khoán - vé, phiếu' },
         onyomi: ['ケン'],
         kunyomi: [],
-        parts: [{ char: '刀', role: 'radical' }],
+        parts: [{ char: '刀', role: 'radical', radical: 18 }],
         examples: [
           {
             parts: [
@@ -32233,7 +32233,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ほ.しい'],
         parts: [
           { char: '谷', role: 'phonetic' },
-          { char: '欠', role: 'radical' }
+          { char: '欠', role: 'radical', radical: 76 }
         ],
         examples: [
           {
@@ -32265,7 +32265,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フン'],
         kunyomi: ['ふる.う'],
         parts: [
-          { char: '大', role: 'radical' },
+          { char: '大', role: 'radical', radical: 37 },
           { char: '隹', role: 'other' },
           { char: '田', role: 'other' }
         ],
@@ -32300,7 +32300,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['わす.れる'],
         parts: [
           { char: '亡', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -32334,7 +32334,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒ'],
         kunyomi: ['ひ.める'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '必', role: 'phonetic' }
         ],
         examples: [
@@ -32367,7 +32367,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ニン'],
         kunyomi: ['みと.める'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '忍', role: 'phonetic' }
         ],
         examples: [
@@ -32401,7 +32401,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いな'],
         parts: [
           { char: '不', role: 'phonetic' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -32432,7 +32432,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'specialize; exclusive', vi: 'chuyên - chuyên môn; riêng' },
         onyomi: ['セン'],
         kunyomi: ['もっぱ.ら'],
-        parts: [{ char: '寸', role: 'radical' }],
+        parts: [{ char: '寸', role: 'radical', radical: 41 }],
         examples: [
           {
             parts: [
@@ -32463,7 +32463,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: [],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '亘', role: 'phonetic' }
         ],
         examples: [
@@ -32497,7 +32497,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '爿', role: 'phonetic' },
-          { char: '寸', role: 'radical' }
+          { char: '寸', role: 'radical', radical: 41 }
         ],
         examples: [
           {
@@ -32529,7 +32529,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タン'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '延', role: 'phonetic' }
         ],
         examples: [
@@ -32571,7 +32571,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バン'],
         kunyomi: [],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '免', role: 'phonetic' }
         ],
         examples: [
@@ -32606,7 +32606,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['く.れる', 'く.らす'],
         parts: [
           { char: '莫', role: 'phonetic' },
-          { char: '日', role: 'radical' }
+          { char: '日', role: 'radical', radical: 72 }
         ],
         examples: [
           {
@@ -32638,7 +32638,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨク'],
         kunyomi: [],
         parts: [
-          { char: '羽', role: 'radical' },
+          { char: '羽', role: 'radical', radical: 124 },
           { char: '立', role: 'phonetic' }
         ],
         examples: [
@@ -32671,7 +32671,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: ['おさな.い'],
         parts: [
-          { char: '幺', role: 'radical' },
+          { char: '幺', role: 'radical', radical: 52 },
           { char: '力', role: 'phonetic' }
         ],
         examples: [
@@ -32704,7 +32704,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジャク'],
         kunyomi: ['わか.い'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '右', role: 'phonetic' }
         ],
         examples: [
@@ -32738,7 +32738,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['う.れる'],
         parts: [
           { char: '孰', role: 'phonetic' },
-          { char: '灬', role: 'radical' }
+          { char: '灬', role: 'radical', radical: 86 }
         ],
         examples: [
           {
@@ -32769,7 +32769,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'reach; utmost', vi: 'chí - đến; tột cùng' },
         onyomi: ['シ'],
         kunyomi: ['いた.る'],
-        parts: [{ char: '至', role: 'radical' }],
+        parts: [{ char: '至', role: 'radical', radical: 133 }],
         examples: [
           {
             parts: [
@@ -32801,7 +32801,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いただ.く'],
         parts: [
           { char: '丁', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -32832,7 +32832,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'face, attend; be present', vi: 'lâm - đối mặt; đến dự' },
         onyomi: ['リン'],
         kunyomi: ['のぞ.む'],
-        parts: [{ char: '臣', role: 'radical' }],
+        parts: [{ char: '臣', role: 'radical', radical: 131 }],
         examples: [
           {
             parts: [
@@ -32863,7 +32863,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['とど.く', 'とど.ける'],
         parts: [
-          { char: '尸', role: 'radical' },
+          { char: '尸', role: 'radical', radical: 44 },
           { char: '由', role: 'other' }
         ],
         examples: [
@@ -32906,7 +32906,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'faction, group; send', vi: 'phái - phe nhóm; phái đi' },
         onyomi: ['ハ'],
         kunyomi: [],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -32937,7 +32937,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン'],
         kunyomi: [],
         parts: [
-          { char: '王', role: 'radical' },
+          { char: '王', role: 'radical', radical: 96 },
           { char: '刂', role: 'other' }
         ],
         examples: [
@@ -32972,7 +32972,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '明', role: 'phonetic' },
-          { char: '皿', role: 'radical' }
+          { char: '皿', role: 'radical', radical: 108 }
         ],
         examples: [
           {
@@ -33003,7 +33003,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'line up; ordinary', vi: 'tịnh - xếp hàng; thường' },
         onyomi: ['ヘイ'],
         kunyomi: ['なら.べる', 'な.み'],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [
@@ -33034,7 +33034,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヘイ'],
         kunyomi: [],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '比', role: 'other' },
           { char: '土', role: 'other' }
         ],
@@ -33072,7 +33072,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョ'],
         kunyomi: ['あらわ.す', 'いちじる.しい'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '者', role: 'phonetic' }
         ],
         examples: [
@@ -33105,7 +33105,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: ['おとず.れる', 'たず.ねる'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '方', role: 'phonetic' }
         ],
         examples: [
@@ -33138,7 +33138,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ', 'ユイ'],
         kunyomi: ['のこ.す'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '貴', role: 'phonetic' }
         ],
         examples: [
@@ -33171,7 +33171,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ'],
         kunyomi: ['こと.なる'],
         parts: [
-          { char: '田', role: 'radical' },
+          { char: '田', role: 'radical', radical: 102 },
           { char: '共', role: 'other' }
         ],
         examples: [
@@ -33204,7 +33204,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イキ'],
         kunyomi: [],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '或', role: 'phonetic' }
         ],
         examples: [
@@ -33246,7 +33246,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ところ'],
         parts: [
           { char: '夂', role: 'other' },
-          { char: '几', role: 'radical' }
+          { char: '几', role: 'radical', radical: 16 }
         ],
         examples: [
           {
@@ -33278,7 +33278,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['さわ.る'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '章', role: 'phonetic' }
         ],
         examples: [
@@ -33310,7 +33310,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sun (small unit ~3cm); a little', vi: 'thốn - tấc (đơn vị ~3cm)' },
         onyomi: ['スン'],
         kunyomi: [],
-        parts: [{ char: '寸', role: 'radical' }],
+        parts: [{ char: '寸', role: 'radical', radical: 41 }],
         examples: [
           {
             parts: [
@@ -33341,7 +33341,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒョウ'],
         kunyomi: ['たわら'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '表', role: 'phonetic' }
         ],
         examples: [
@@ -33374,7 +33374,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヘイ'],
         kunyomi: ['と.じる', 'し.める'],
         parts: [
-          { char: '門', role: 'radical' },
+          { char: '門', role: 'radical', radical: 169 },
           { char: '才', role: 'other' }
         ],
         examples: [
@@ -33406,7 +33406,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'piece, fragment; one side', vi: 'phiến - mảnh; một phía' },
         onyomi: ['ヘン'],
         kunyomi: ['かた'],
-        parts: [{ char: '片', role: 'radical' }],
+        parts: [{ char: '片', role: 'radical', radical: 91 }],
         examples: [
           {
             parts: [
@@ -33437,7 +33437,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホ'],
         kunyomi: ['おぎな.う'],
         parts: [
-          { char: '衤', role: 'radical' },
+          { char: '衤', role: 'radical', radical: 145 },
           { char: '甫', role: 'phonetic' }
         ],
         examples: [
@@ -33471,7 +33471,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あず.ける', 'あず.かる'],
         parts: [
           { char: '予', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -33502,7 +33502,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'disorder, chaos', vi: 'loạn - rối loạn' },
         onyomi: ['ラン'],
         kunyomi: ['みだ.れる', 'みだ.す'],
-        parts: [{ char: '乙', role: 'radical' }],
+        parts: [{ char: '乙', role: 'radical', radical: 5 }],
         examples: [
           {
             parts: [
@@ -33532,7 +33532,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'egg', vi: 'noãn - trứng' },
         onyomi: ['ラン'],
         kunyomi: ['たまご'],
-        parts: [{ char: '卩', role: 'radical' }],
+        parts: [{ char: '卩', role: 'radical', radical: 26 }],
         examples: [
           {
             parts: [
@@ -33564,7 +33564,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['うら'],
         parts: [
           { char: '里', role: 'phonetic' },
-          { char: '衣', role: 'radical' }
+          { char: '衣', role: 'radical', radical: 145 }
         ],
         examples: [
           {
@@ -33612,7 +33612,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['あせ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '干', role: 'phonetic' }
         ],
         examples: [
@@ -33645,7 +33645,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['ぬま'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '召', role: 'phonetic' }
         ],
         examples: [
@@ -33677,7 +33677,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'soak, immerse, dip', vi: 'xâm - ngâm, thấm' },
         onyomi: ['シン'],
         kunyomi: ['ひた.す', 'ひた.る'],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -33708,7 +33708,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダク'],
         kunyomi: ['にご.る', 'にご.す'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '蜀', role: 'phonetic' }
         ],
         examples: [
@@ -33741,7 +33741,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タン'],
         kunyomi: ['あわ.い'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '炎', role: 'phonetic' }
         ],
         examples: [
@@ -33774,7 +33774,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['す.む', 'す.ます'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '登', role: 'phonetic' }
         ],
         examples: [
@@ -33807,7 +33807,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sink; be depressed', vi: 'trầm - chìm; trầm lặng' },
         onyomi: ['チン'],
         kunyomi: ['しず.む', 'しず.める'],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -33838,7 +33838,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テキ'],
         kunyomi: ['しずく', 'したた.る'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '啇', role: 'phonetic' }
         ],
         examples: [
@@ -33871,7 +33871,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ノウ'],
         kunyomi: ['こ.い'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '農', role: 'phonetic' }
         ],
         examples: [
@@ -33904,7 +33904,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ルイ'],
         kunyomi: ['なみだ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '戻', role: 'phonetic' }
         ],
         examples: [
@@ -33945,7 +33945,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['アク'],
         kunyomi: ['にぎ.る'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '屋', role: 'phonetic' }
         ],
         examples: [
@@ -33978,7 +33978,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オウ'],
         kunyomi: ['お.す', 'お.さえる'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '甲', role: 'phonetic' }
         ],
         examples: [
@@ -34011,7 +34011,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['クツ'],
         kunyomi: ['ほ.る'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '屈', role: 'phonetic' }
         ],
         examples: [
@@ -34043,7 +34043,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'attack, strike, fire', vi: 'kích - đánh, bắn' },
         onyomi: ['ゲキ'],
         kunyomi: ['う.つ'],
-        parts: [{ char: '手', role: 'radical' }],
+        parts: [{ char: '手', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -34074,7 +34074,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: ['ふ.る', 'ふ.るう'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '辰', role: 'phonetic' }
         ],
         examples: [
@@ -34107,7 +34107,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バツ'],
         kunyomi: ['ぬ.く', 'ぬ.ける'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '犮', role: 'phonetic' }
         ],
         examples: [
@@ -34140,7 +34140,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ビョウ'],
         kunyomi: ['えが.く', 'か.く'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '苗', role: 'phonetic' }
         ],
         examples: [
@@ -34173,7 +34173,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フツ'],
         kunyomi: ['はら.う'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '厶', role: 'phonetic' }
         ],
         examples: [
@@ -34207,7 +34207,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホ'],
         kunyomi: ['と.らえる', 'つか.まえる'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '甫', role: 'phonetic' }
         ],
         examples: [
@@ -34240,7 +34240,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: ['だ.く', 'いだ.く', 'かか.える'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '包', role: 'phonetic' }
         ],
         examples: [
@@ -34282,7 +34282,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おそ.れる', 'こわ.い'],
         parts: [
           { char: '巩', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -34314,7 +34314,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: ['つつし.む'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '真', role: 'phonetic' }
         ],
         examples: [
@@ -34348,7 +34348,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['は.じる', 'は.ずかしい'],
         parts: [
           { char: '耳', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -34381,7 +34381,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いか.る', 'おこ.る'],
         parts: [
           { char: '奴', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -34412,7 +34412,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'be troubled, worry', vi: 'não - phiền muộn' },
         onyomi: ['ノウ'],
         kunyomi: ['なや.む', 'なや.ます'],
-        parts: [{ char: '忄', role: 'radical' }],
+        parts: [{ char: '忄', role: 'radical', radical: 61 }],
         examples: [
           {
             parts: [
@@ -34443,7 +34443,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ'],
         kunyomi: ['こわ.い'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '布', role: 'phonetic' }
         ],
         examples: [
@@ -34476,7 +34476,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: ['いそが.しい'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '亡', role: 'phonetic' }
         ],
         examples: [
@@ -34509,7 +34509,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['マン'],
         kunyomi: [],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '曼', role: 'phonetic' }
         ],
         examples: [
@@ -34541,7 +34541,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'love, romance, yearn', vi: 'luyến - tình yêu' },
         onyomi: ['レン'],
         kunyomi: ['こい', 'こ.う'],
-        parts: [{ char: '心', role: 'radical' }],
+        parts: [{ char: '心', role: 'radical', radical: 61 }],
         examples: [
           {
             parts: [
@@ -34573,7 +34573,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['まど.う'],
         parts: [
           { char: '或', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -34613,7 +34613,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キャク'],
         kunyomi: ['あし'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '却', role: 'phonetic' }
         ],
         examples: [
@@ -34647,7 +34647,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かた'],
         parts: [
           { char: '戸', role: 'other' },
-          { char: '肉', role: 'radical' }
+          { char: '肉', role: 'radical', radical: 130 }
         ],
         examples: [
           {
@@ -34679,7 +34679,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['あぶら'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '旨', role: 'phonetic' }
         ],
         examples: [
@@ -34712,7 +34712,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダツ'],
         kunyomi: ['ぬ.ぐ', 'ぬ.げる'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '兌', role: 'phonetic' }
         ],
         examples: [
@@ -34745,7 +34745,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ドウ'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '同', role: 'phonetic' }
         ],
         examples: [
@@ -34781,7 +34781,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['くさ.る'],
         parts: [
           { char: '府', role: 'phonetic' },
-          { char: '肉', role: 'radical' }
+          { char: '肉', role: 'radical', radical: 130 }
         ],
         examples: [
           {
@@ -34814,7 +34814,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['はだ'],
         parts: [
           { char: '虍', role: 'phonetic' },
-          { char: '肉', role: 'radical' }
+          { char: '肉', role: 'radical', radical: 130 }
         ],
         examples: [
           {
@@ -34847,7 +34847,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '方', role: 'phonetic' }
         ],
         examples: [
@@ -34884,7 +34884,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: ['こし'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '要', role: 'phonetic' }
         ],
         examples: [
@@ -34918,7 +34918,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ワン'],
         kunyomi: ['うで'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '宛', role: 'phonetic' }
         ],
         examples: [
@@ -34959,7 +34959,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ'],
         kunyomi: ['ちが.う', 'ちが.える'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '韋', role: 'phonetic' }
         ],
         examples: [
@@ -34992,7 +34992,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゲイ'],
         kunyomi: ['むか.える'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '卬', role: 'phonetic' }
         ],
         examples: [
@@ -35024,7 +35024,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'dispatch, send', vi: 'khiển - phái đi' },
         onyomi: ['ケン'],
         kunyomi: ['つか.う', 'つか.わす'],
-        parts: [{ char: '辶', role: 'radical' }],
+        parts: [{ char: '辶', role: 'radical', radical: 162 }],
         examples: [
           {
             parts: [
@@ -35057,7 +35057,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['こ.む', 'こ.める'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '入', role: 'other' }
         ],
         examples: [
@@ -35092,7 +35092,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チ'],
         kunyomi: ['おく.れる', 'おそ.い'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '犀', role: 'phonetic' }
         ],
         examples: [
@@ -35125,7 +35125,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ト'],
         kunyomi: [],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '余', role: 'phonetic' }
         ],
         examples: [
@@ -35158,7 +35158,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['に.げる', 'のが.す'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '兆', role: 'phonetic' }
         ],
         examples: [
@@ -35191,7 +35191,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['す.く', 'す.ける'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '秀', role: 'phonetic' }
         ],
         examples: [
@@ -35224,7 +35224,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハク'],
         kunyomi: ['せま.る'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '白', role: 'phonetic' }
         ],
         examples: [
@@ -35257,7 +35257,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒ'],
         kunyomi: ['さ.ける', 'よ.ける'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '辟', role: 'phonetic' }
         ],
         examples: [
@@ -35299,7 +35299,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ふく.む', 'ふく.める'],
         parts: [
           { char: '今', role: 'phonetic' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -35331,7 +35331,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ'],
         kunyomi: ['さけ.ぶ'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '丩', role: 'phonetic' }
         ],
         examples: [
@@ -35364,7 +35364,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['さ.く'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '关', role: 'other' }
         ],
         examples: [
@@ -35400,7 +35400,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['め.す'],
         parts: [
           { char: '刀', role: 'other' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -35434,7 +35434,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['スイ'],
         kunyomi: ['ふ.く'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '欠', role: 'phonetic' }
         ],
         examples: [
@@ -35466,7 +35466,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'grieve, lament, sigh', vi: 'thán - than thở' },
         onyomi: ['タン'],
         kunyomi: ['なげ.く'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -35497,7 +35497,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ト'],
         kunyomi: ['は.く'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '土', role: 'phonetic' }
         ],
         examples: [
@@ -35529,7 +35529,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'Tang (China); Chinese-style', vi: 'đường - nhà Đường; kiểu Trung Hoa' },
         onyomi: ['トウ'],
         kunyomi: ['から'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -35561,7 +35561,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フン'],
         kunyomi: ['ふ.く'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '賁', role: 'phonetic' }
         ],
         examples: [
@@ -35602,7 +35602,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ', 'エ'],
         kunyomi: ['よ.る'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '衣', role: 'phonetic' }
         ],
         examples: [
@@ -35635,7 +35635,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ'],
         kunyomi: ['えら.い'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '韋', role: 'phonetic' }
         ],
         examples: [
@@ -35667,7 +35667,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'mediate; care for; shellfish', vi: 'giới - trung gian; giúp' },
         onyomi: ['カイ'],
         kunyomi: [],
-        parts: [{ char: '人', role: 'radical' }],
+        parts: [{ char: '人', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [
@@ -35698,7 +35698,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '義', role: 'phonetic' }
         ],
         examples: [
@@ -35731,7 +35731,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギョウ', 'コウ'],
         kunyomi: ['あお.ぐ', 'おお.せ'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '卬', role: 'phonetic' }
         ],
         examples: [
@@ -35764,7 +35764,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ'],
         kunyomi: ['かたむ.く', 'かたむ.ける'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '頃', role: 'phonetic' }
         ],
         examples: [
@@ -35797,7 +35797,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['うかが.う'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '司', role: 'phonetic' }
         ],
         examples: [
@@ -35830,7 +35830,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'invade, encroach', vi: 'xâm - xâm phạm' },
         onyomi: ['シン'],
         kunyomi: ['おか.す'],
-        parts: [{ char: '亻', role: 'radical' }],
+        parts: [{ char: '亻', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [
@@ -35861,7 +35861,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '曽', role: 'phonetic' }
         ],
         examples: [
@@ -35894,7 +35894,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゾク'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '谷', role: 'phonetic' }
         ],
         examples: [
@@ -35935,7 +35935,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '隹', role: 'phonetic' }
         ],
         examples: [
@@ -35968,7 +35968,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '韋', role: 'phonetic' }
         ],
         examples: [
@@ -36000,7 +36000,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'edge; connection, fate', vi: 'duyên - rìa; duyên phận' },
         onyomi: ['エン'],
         kunyomi: ['ふち'],
-        parts: [{ char: '糸', role: 'radical' }],
+        parts: [{ char: '糸', role: 'radical', radical: 120 }],
         examples: [
           {
             parts: [
@@ -36030,7 +36030,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'inherit, succeed, continue', vi: 'kế - nối tiếp' },
         onyomi: ['ケイ'],
         kunyomi: ['つ.ぐ'],
-        parts: [{ char: '糸', role: 'radical' }],
+        parts: [{ char: '糸', role: 'radical', radical: 120 }],
         examples: [
           {
             parts: [
@@ -36062,7 +36062,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['むらさき'],
         parts: [
           { char: '此', role: 'phonetic' },
-          { char: '糸', role: 'radical' }
+          { char: '糸', role: 'radical', radical: 120 }
         ],
         examples: [
           {
@@ -36095,7 +36095,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '召', role: 'phonetic' }
         ],
         examples: [
@@ -36132,7 +36132,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['しげ.る'],
         parts: [
           { char: '敏', role: 'phonetic' },
-          { char: '糸', role: 'radical' }
+          { char: '糸', role: 'radical', radical: 120 }
         ],
         examples: [
           {
@@ -36165,7 +36165,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['モウ'],
         kunyomi: ['あみ'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '罔', role: 'phonetic' }
         ],
         examples: [
@@ -36199,7 +36199,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['モン'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '文', role: 'phonetic' }
         ],
         examples: [
@@ -36232,7 +36232,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ラク'],
         kunyomi: ['から.む', 'から.まる'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '各', role: 'phonetic' }
         ],
         examples: [
@@ -36273,7 +36273,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オ'],
         kunyomi: ['けが.す', 'よご.す', 'きたな.い'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '于', role: 'phonetic' }
         ],
         examples: [
@@ -36306,7 +36306,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '兄', role: 'phonetic' }
         ],
         examples: [
@@ -36339,7 +36339,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タク'],
         kunyomi: ['さわ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '尺', role: 'phonetic' }
         ],
         examples: [
@@ -36373,7 +36373,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テン'],
         kunyomi: ['そ.える', 'そ.う'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '忝', role: 'phonetic' }
         ],
         examples: [
@@ -36406,7 +36406,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ト'],
         kunyomi: ['わた.る', 'わた.す'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '度', role: 'phonetic' }
         ],
         examples: [
@@ -36439,7 +36439,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハク'],
         kunyomi: ['と.まる', 'と.める'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '白', role: 'phonetic' }
         ],
         examples: [
@@ -36472,7 +36472,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒン'],
         kunyomi: ['はま'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '兵', role: 'phonetic' }
         ],
         examples: [
@@ -36505,7 +36505,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ'],
         kunyomi: ['う.く', 'う.かぶ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '孚', role: 'phonetic' }
         ],
         examples: [
@@ -36538,7 +36538,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['マン'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '曼', role: 'phonetic' }
         ],
         examples: [
@@ -36571,7 +36571,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: ['と.ける', 'と.かす'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '容', role: 'phonetic' }
         ],
         examples: [
@@ -36612,7 +36612,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キュウ'],
         kunyomi: ['く.ちる'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '丂', role: 'phonetic' }
         ],
         examples: [
@@ -36645,7 +36645,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コ'],
         kunyomi: ['か.れる', 'か.らす'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '古', role: 'phonetic' }
         ],
         examples: [
@@ -36677,7 +36677,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'vermilion, cinnabar red', vi: 'chu - màu son đỏ' },
         onyomi: ['シュ'],
         kunyomi: [],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -36709,7 +36709,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['やわ.らかい'],
         parts: [
           { char: '矛', role: 'phonetic' },
-          { char: '木', role: 'radical' }
+          { char: '木', role: 'radical', radical: 75 }
         ],
         examples: [
           {
@@ -36741,7 +36741,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['もも'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '兆', role: 'phonetic' }
         ],
         examples: [
@@ -36774,7 +36774,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハイ'],
         kunyomi: ['さかずき'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '不', role: 'phonetic' }
         ],
         examples: [
@@ -36807,7 +36807,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヘイ'],
         kunyomi: ['がら', 'え'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '丙', role: 'phonetic' }
         ],
         examples: [
@@ -36840,7 +36840,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ラン'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '闌', role: 'phonetic' }
         ],
         examples: [
@@ -36882,7 +36882,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: ['あつか.う'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '及', role: 'phonetic' }
         ],
         examples: [
@@ -36917,7 +36917,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エン'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '爰', role: 'phonetic' }
         ],
         examples: [
@@ -36950,7 +36950,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョ', 'コ'],
         kunyomi: ['よ.る'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '処', role: 'phonetic' }
         ],
         examples: [
@@ -36983,7 +36983,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['あらが.う'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '亢', role: 'phonetic' }
         ],
         examples: [
@@ -37016,7 +37016,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タク'],
         kunyomi: ['ひら.く'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '石', role: 'phonetic' }
         ],
         examples: [
@@ -37049,7 +37049,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '氐', role: 'phonetic' }
         ],
         examples: [
@@ -37082,7 +37082,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テキ'],
         kunyomi: ['つ.む'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '啇', role: 'phonetic' }
         ],
         examples: [
@@ -37115,7 +37115,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハク', 'ヒョウ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '白', role: 'phonetic' }
         ],
         examples: [
@@ -37148,7 +37148,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '般', role: 'phonetic' }
         ],
         examples: [
@@ -37189,7 +37189,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ウ'],
         kunyomi: ['いも'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '于', role: 'phonetic' }
         ],
         examples: [
@@ -37223,7 +37223,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: [],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '果', role: 'phonetic' }
         ],
         examples: [
@@ -37256,7 +37256,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['あ.れる', 'あら.い'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '巟', role: 'phonetic' }
         ],
         examples: [
@@ -37289,7 +37289,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['しば'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '之', role: 'phonetic' }
         ],
         examples: [
@@ -37322,7 +37322,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: ['たきぎ', 'まき'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '新', role: 'phonetic' }
         ],
         examples: [
@@ -37356,7 +37356,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チク'],
         kunyomi: ['たくわ.える'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '畜', role: 'phonetic' }
         ],
         examples: [
@@ -37389,7 +37389,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハク'],
         kunyomi: ['うす.い'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '溥', role: 'phonetic' }
         ],
         examples: [
@@ -37422,7 +37422,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['モ'],
         kunyomi: ['しげ.る'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '戊', role: 'phonetic' }
         ],
         examples: [
@@ -37463,7 +37463,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キツ'],
         kunyomi: ['つ.める', 'つ.まる'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '吉', role: 'phonetic' }
         ],
         examples: [
@@ -37496,7 +37496,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コ'],
         kunyomi: ['ほこ.る'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '夸', role: 'phonetic' }
         ],
         examples: [
@@ -37529,7 +37529,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['くわ.しい'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '羊', role: 'phonetic' }
         ],
         examples: [
@@ -37562,7 +37562,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソ'],
         kunyomi: ['うった.える'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '斥', role: 'phonetic' }
         ],
         examples: [
@@ -37594,7 +37594,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'honor, reputation, praise', vi: 'dự - danh dự' },
         onyomi: ['ヨ'],
         kunyomi: ['ほま.れ', 'ほ.める'],
-        parts: [{ char: '言', role: 'radical' }],
+        parts: [{ char: '言', role: 'radical', radical: 149 }],
         examples: [
           {
             parts: [
@@ -37625,7 +37625,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: ['うた.う', 'うた.い'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '䍃', role: 'phonetic' }
         ],
         examples: [
@@ -37658,7 +37658,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オク'],
         kunyomi: [],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '意', role: 'phonetic' }
         ],
         examples: [
@@ -37690,7 +37690,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'blessing, favor, grace', vi: 'huệ - ân huệ' },
         onyomi: ['ケイ', 'エ'],
         kunyomi: ['めぐ.む'],
-        parts: [{ char: '心', role: 'radical' }],
+        parts: [{ char: '心', role: 'radical', radical: 61 }],
         examples: [
           {
             parts: [
@@ -37721,7 +37721,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['つね'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '亘', role: 'phonetic' }
         ],
         examples: [
@@ -37754,7 +37754,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サン', 'ザン'],
         kunyomi: ['みじ.め', 'むご.い'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '参', role: 'phonetic' }
         ],
         examples: [
@@ -37788,7 +37788,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おもんぱか.る'],
         parts: [
           { char: '虍', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -37828,7 +37828,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: ['こわ.す', 'こわ.れる'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '褱', role: 'phonetic' }
         ],
         examples: [
@@ -37862,7 +37862,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かた.い'],
         parts: [
           { char: '臤', role: 'phonetic' },
-          { char: '土', role: 'radical' }
+          { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
           {
@@ -37894,7 +37894,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シツ', 'シュウ'],
         kunyomi: ['と.る'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '丸', role: 'other' }
         ],
         examples: [
@@ -37927,7 +37927,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: ['つつみ'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '是', role: 'phonetic' }
         ],
         examples: [
@@ -37961,7 +37961,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: [],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '荅', role: 'phonetic' }
         ],
         examples: [
@@ -37996,7 +37996,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かべ'],
         parts: [
           { char: '辟', role: 'phonetic' },
-          { char: '土', role: 'radical' }
+          { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
           {
@@ -38028,7 +38028,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: [],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '方', role: 'phonetic' }
         ],
         examples: [
@@ -38062,7 +38062,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イン'],
         kunyomi: ['かげ'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '侌', role: 'phonetic' }
         ],
         examples: [
@@ -38095,7 +38095,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イン'],
         kunyomi: ['かく.す', 'かく.れる'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '㥯', role: 'phonetic' }
         ],
         examples: [
@@ -38128,7 +38128,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジン'],
         kunyomi: [],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '車', role: 'other' }
         ],
         examples: [
@@ -38162,7 +38162,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リン'],
         kunyomi: ['とな.る', 'となり'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '粦', role: 'phonetic' }
         ],
         examples: [
@@ -38191,7 +38191,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'mountain pass; peak, crisis', vi: '(kokuji) - đèo; đỉnh điểm' },
         onyomi: [],
         kunyomi: ['とうげ'],
-        parts: [{ char: '山', role: 'radical' }],
+        parts: [{ char: '山', role: 'radical', radical: 46 }],
         examples: [
           {
             parts: [
@@ -38223,7 +38223,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: ['みね'],
         parts: [
-          { char: '山', role: 'radical' },
+          { char: '山', role: 'radical', radical: 46 },
           { char: '夆', role: 'phonetic' }
         ],
         examples: [
@@ -38265,7 +38265,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョ'],
         kunyomi: ['へだ.たる'],
         parts: [
-          { char: '足', role: 'radical' },
+          { char: '足', role: 'radical', radical: 157 },
           { char: '巨', role: 'phonetic' }
         ],
         examples: [
@@ -38300,7 +38300,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セキ'],
         kunyomi: ['あと'],
         parts: [
-          { char: '足', role: 'radical' },
+          { char: '足', role: 'radical', radical: 157 },
           { char: '亦', role: 'phonetic' }
         ],
         examples: [
@@ -38333,7 +38333,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['は.ねる', 'と.ぶ'],
         parts: [
-          { char: '足', role: 'radical' },
+          { char: '足', role: 'radical', radical: 157 },
           { char: '兆', role: 'phonetic' }
         ],
         examples: [
@@ -38366,7 +38366,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['ふ.む', 'ふ.まえる'],
         parts: [
-          { char: '足', role: 'radical' },
+          { char: '足', role: 'radical', radical: 157 },
           { char: '沓', role: 'phonetic' }
         ],
         examples: [
@@ -38399,7 +38399,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヤク'],
         kunyomi: ['おど.る'],
         parts: [
-          { char: '足', role: 'radical' },
+          { char: '足', role: 'radical', radical: 157 },
           { char: '翟', role: 'phonetic' }
         ],
         examples: [
@@ -38432,7 +38432,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: ['おど.る'],
         parts: [
-          { char: '足', role: 'radical' },
+          { char: '足', role: 'radical', radical: 157 },
           { char: '甬', role: 'phonetic' }
         ],
         examples: [
@@ -38465,7 +38465,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'honorific prefix; control', vi: 'ngự - kính ngữ; điều khiển' },
         onyomi: ['ギョ', 'ゴ'],
         kunyomi: ['おん', 'お'],
-        parts: [{ char: '彳', role: 'radical' }],
+        parts: [{ char: '彳', role: 'radical', radical: 60 }],
         examples: [
           {
             parts: [
@@ -38496,7 +38496,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ'],
         kunyomi: [],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '正', role: 'phonetic' }
         ],
         examples: [
@@ -38528,7 +38528,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sign; collect, levy', vi: 'trưng - dấu hiệu; thu' },
         onyomi: ['チョウ'],
         kunyomi: ['しるし'],
-        parts: [{ char: '彳', role: 'radical' }],
+        parts: [{ char: '彳', role: 'radical', radical: 60 }],
         examples: [
           {
             parts: [
@@ -38559,7 +38559,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒ'],
         kunyomi: ['かれ', 'かの'],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '皮', role: 'phonetic' }
         ],
         examples: [
@@ -38591,7 +38591,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'faint, slight, delicate', vi: 'vi - nhỏ, tinh tế' },
         onyomi: ['ビ'],
         kunyomi: ['かす.か'],
-        parts: [{ char: '彳', role: 'radical' }],
+        parts: [{ char: '彳', role: 'radical', radical: 60 }],
         examples: [
           {
             parts: [
@@ -38631,7 +38631,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['ひま', 'いとま'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '叚', role: 'phonetic' }
         ],
         examples: [
@@ -38665,7 +38665,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['むね', 'うま.い'],
         parts: [
           { char: '匕', role: 'other' },
-          { char: '日', role: 'radical' }
+          { char: '日', role: 'radical', radical: 72 }
         ],
         examples: [
           {
@@ -38698,7 +38698,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '勹', role: 'other' },
-          { char: '日', role: 'radical' }
+          { char: '日', role: 'radical', radical: 72 }
         ],
         examples: [
           {
@@ -38730,7 +38730,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゼ'],
         kunyomi: ['これ'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '疋', role: 'other' }
         ],
         examples: [
@@ -38763,7 +38763,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ドン'],
         kunyomi: ['くも.る'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '雲', role: 'phonetic' }
         ],
         examples: [
@@ -38798,7 +38798,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '並', role: 'phonetic' },
-          { char: '日', role: 'radical' }
+          { char: '日', role: 'radical', radical: 72 }
         ],
         examples: [
           {
@@ -38831,7 +38831,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['こよみ'],
         parts: [
           { char: '厂', role: 'other' },
-          { char: '日', role: 'radical' }
+          { char: '日', role: 'radical', radical: 72 }
         ],
         examples: [
           {
@@ -38863,7 +38863,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'do; for the sake of', vi: 'vi - làm; vì' },
         onyomi: ['イ'],
         kunyomi: ['ため', 'な.す'],
-        parts: [{ char: '灬', role: 'radical' }],
+        parts: [{ char: '灬', role: 'radical', radical: 86 }],
         examples: [
           {
             parts: [
@@ -38894,7 +38894,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エン'],
         kunyomi: ['けむり', 'けむ.る'],
         parts: [
-          { char: '火', role: 'radical' },
+          { char: '火', role: 'radical', radical: 86 },
           { char: '垔', role: 'phonetic' }
         ],
         examples: [
@@ -38928,7 +38928,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['に.る', 'に.える'],
         parts: [
           { char: '者', role: 'phonetic' },
-          { char: '灬', role: 'radical' }
+          { char: '灬', role: 'radical', radical: 86 }
         ],
         examples: [
           {
@@ -38960,7 +38960,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: [],
         parts: [
-          { char: '火', role: 'radical' },
+          { char: '火', role: 'radical', radical: 86 },
           { char: '喿', role: 'phonetic' }
         ],
         examples: [
@@ -38994,7 +38994,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バク'],
         kunyomi: [],
         parts: [
-          { char: '火', role: 'radical' },
+          { char: '火', role: 'radical', radical: 86 },
           { char: '暴', role: 'phonetic' }
         ],
         examples: [
@@ -39028,7 +39028,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['はげ.しい'],
         parts: [
           { char: '列', role: 'phonetic' },
-          { char: '灬', role: 'radical' }
+          { char: '灬', role: 'radical', radical: 86 }
         ],
         examples: [
           {
@@ -39069,7 +39069,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おど.す'],
         parts: [
           { char: '戌', role: 'phonetic' },
-          { char: '女', role: 'radical' }
+          { char: '女', role: 'radical', radical: 38 }
         ],
         examples: [
           {
@@ -39101,7 +39101,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コン'],
         kunyomi: [],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '昏', role: 'phonetic' }
         ],
         examples: [
@@ -39134,7 +39134,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ', 'ショウ'],
         kunyomi: [],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '生', role: 'phonetic' }
         ],
         examples: [
@@ -39167,7 +39167,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ド'],
         kunyomi: ['やつ'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '又', role: 'other' }
         ],
         examples: [
@@ -39202,7 +39202,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ミョウ'],
         kunyomi: ['たえ'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '少', role: 'phonetic' }
         ],
         examples: [
@@ -39235,7 +39235,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['むすめ'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '良', role: 'phonetic' }
         ],
         examples: [
@@ -39271,7 +39271,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カク'],
         kunyomi: ['え.る'],
         parts: [
-          { char: '犭', role: 'radical' },
+          { char: '犭', role: 'radical', radical: 94 },
           { char: '蒦', role: 'phonetic' }
         ],
         examples: [
@@ -39304,7 +39304,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ'],
         kunyomi: ['くる.う'],
         parts: [
-          { char: '犭', role: 'radical' },
+          { char: '犭', role: 'radical', radical: 94 },
           { char: '王', role: 'phonetic' }
         ],
         examples: [
@@ -39337,7 +39337,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ'],
         kunyomi: ['せま.い', 'せば.める'],
         parts: [
-          { char: '犭', role: 'radical' },
+          { char: '犭', role: 'radical', radical: 94 },
           { char: '夾', role: 'phonetic' }
         ],
         examples: [
@@ -39370,7 +39370,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュ'],
         kunyomi: ['か.る', 'か.り'],
         parts: [
-          { char: '犭', role: 'radical' },
+          { char: '犭', role: 'radical', radical: 94 },
           { char: '守', role: 'phonetic' }
         ],
         examples: [
@@ -39404,7 +39404,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'beast, animal', vi: 'thú - thú vật' },
         onyomi: ['ジュウ'],
         kunyomi: ['けもの'],
-        parts: [{ char: '犬', role: 'radical' }],
+        parts: [{ char: '犬', role: 'radical', radical: 94 }],
         examples: [
           {
             parts: [
@@ -39435,7 +39435,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['モウ'],
         kunyomi: [],
         parts: [
-          { char: '犭', role: 'radical' },
+          { char: '犭', role: 'radical', radical: 94 },
           { char: '孟', role: 'phonetic' }
         ],
         examples: [
@@ -39476,7 +39476,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エイ'],
         kunyomi: ['するど.い'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '兌', role: 'phonetic' }
         ],
         examples: [
@@ -39509,7 +39509,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エン'],
         kunyomi: ['なまり'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '㕣', role: 'phonetic' }
         ],
         examples: [
@@ -39542,7 +39542,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['かがみ'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '監', role: 'phonetic' }
         ],
         examples: [
@@ -39574,7 +39574,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'chain; lock, close off', vi: 'tỏa - xích; khóa' },
         onyomi: ['サ'],
         kunyomi: ['くさり'],
-        parts: [{ char: '金', role: 'radical' }],
+        parts: [{ char: '金', role: 'radical', radical: 167 }],
         examples: [
           {
             parts: [
@@ -39605,7 +39605,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ドン'],
         kunyomi: ['にぶ.い'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '屯', role: 'phonetic' }
         ],
         examples: [
@@ -39638,7 +39638,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュ'],
         kunyomi: [],
         parts: [
-          { char: '雨', role: 'radical' },
+          { char: '雨', role: 'radical', radical: 173 },
           { char: '而', role: 'phonetic' }
         ],
         examples: [
@@ -39672,7 +39672,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: ['ふる.える'],
         parts: [
-          { char: '雨', role: 'radical' },
+          { char: '雨', role: 'radical', radical: 173 },
           { char: '辰', role: 'phonetic' }
         ],
         examples: [
@@ -39705,7 +39705,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ム'],
         kunyomi: ['きり'],
         parts: [
-          { char: '雨', role: 'radical' },
+          { char: '雨', role: 'radical', radical: 173 },
           { char: '務', role: 'phonetic' }
         ],
         examples: [
@@ -39738,7 +39738,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ライ'],
         kunyomi: ['かみなり'],
         parts: [
-          { char: '雨', role: 'radical' },
+          { char: '雨', role: 'radical', radical: 173 },
           { char: '田', role: 'phonetic' }
         ],
         examples: [
@@ -39771,7 +39771,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ロ'],
         kunyomi: ['つゆ'],
         parts: [
-          { char: '雨', role: 'radical' },
+          { char: '雨', role: 'radical', radical: 173 },
           { char: '路', role: 'phonetic' }
         ],
         examples: [
@@ -39813,7 +39813,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['か.る'],
         parts: [
           { char: '乂', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -39848,7 +39848,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['つるぎ'],
         parts: [
           { char: '僉', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -39881,7 +39881,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '斉', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -39914,7 +39914,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['さ.す', 'とげ'],
         parts: [
           { char: '朿', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -39947,7 +39947,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いた.る'],
         parts: [
           { char: '至', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -39980,7 +39980,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['せ.める'],
         parts: [
           { char: '工', role: 'phonetic' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -40011,7 +40011,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'admonish; guard against', vi: 'giới - răn; đề phòng' },
         onyomi: ['カイ'],
         kunyomi: ['いまし.める'],
-        parts: [{ char: '戈', role: 'radical' }],
+        parts: [{ char: '戈', role: 'radical', radical: 62 }],
         examples: [
           {
             parts: [
@@ -40042,7 +40042,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダン'],
         kunyomi: ['ひ.く', 'たま'],
         parts: [
-          { char: '弓', role: 'radical' },
+          { char: '弓', role: 'radical', radical: 57 },
           { char: '単', role: 'phonetic' }
         ],
         examples: [
@@ -40075,7 +40075,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: [],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '包', role: 'phonetic' }
         ],
         examples: [
@@ -40107,7 +40107,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'halberd, spear', vi: 'mâu - cây giáo' },
         onyomi: ['ム'],
         kunyomi: ['ほこ'],
-        parts: [{ char: '矛', role: 'radical' }],
+        parts: [{ char: '矛', role: 'radical', radical: 110 }],
         examples: [
           {
             parts: [
@@ -40137,7 +40137,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fight, struggle', vi: 'đấu - chiến đấu' },
         onyomi: ['トウ'],
         kunyomi: ['たたか.う'],
-        parts: [{ char: '門', role: 'radical' }],
+        parts: [{ char: '門', role: 'radical', radical: 169 }],
         examples: [
           {
             parts: [
@@ -40168,7 +40168,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バツ'],
         kunyomi: [],
         parts: [
-          { char: '罒', role: 'radical' },
+          { char: '罒', role: 'radical', radical: 122 },
           { char: '言', role: 'other' },
           { char: '刂', role: 'other' }
         ],
@@ -40203,7 +40203,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おそ.う'],
         parts: [
           { char: '龍', role: 'phonetic' },
-          { char: '衣', role: 'radical' }
+          { char: '衣', role: 'radical', radical: 145 }
         ],
         examples: [
           {
@@ -40243,7 +40243,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カク'],
         kunyomi: ['くら.べる'],
         parts: [
-          { char: '車', role: 'radical' },
+          { char: '車', role: 'radical', radical: 159 },
           { char: '交', role: 'phonetic' }
         ],
         examples: [
@@ -40278,7 +40278,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かがや.く'],
         parts: [
           { char: '光', role: 'other' },
-          { char: '車', role: 'radical' }
+          { char: '車', role: 'radical', radical: 159 }
         ],
         examples: [
           {
@@ -40310,7 +40310,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン'],
         kunyomi: ['のき'],
         parts: [
-          { char: '車', role: 'radical' },
+          { char: '車', role: 'radical', radical: 159 },
           { char: '干', role: 'phonetic' }
         ],
         examples: [
@@ -40344,7 +40344,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'load; publish, record', vi: 'tái - chở; đăng tải' },
         onyomi: ['サイ'],
         kunyomi: ['の.せる', 'の.る'],
-        parts: [{ char: '車', role: 'radical' }],
+        parts: [{ char: '車', role: 'radical', radical: 159 }],
         examples: [
           {
             parts: [
@@ -40376,7 +40376,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '非', role: 'phonetic' },
-          { char: '車', role: 'radical' }
+          { char: '車', role: 'radical', radical: 159 }
         ],
         examples: [
           {
@@ -40408,7 +40408,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ク'],
         kunyomi: ['か.ける', 'か.る'],
         parts: [
-          { char: '馬', role: 'radical' },
+          { char: '馬', role: 'radical', radical: 187 },
           { char: '区', role: 'phonetic' }
         ],
         examples: [
@@ -40441,7 +40441,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: ['さわ.ぐ'],
         parts: [
-          { char: '馬', role: 'radical' },
+          { char: '馬', role: 'radical', radical: 187 },
           { char: '蚤', role: 'phonetic' }
         ],
         examples: [
@@ -40475,7 +40475,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おどろ.く'],
         parts: [
           { char: '敬', role: 'phonetic' },
-          { char: '馬', role: 'radical' }
+          { char: '馬', role: 'radical', radical: 187 }
         ],
         examples: [
           {
@@ -40515,7 +40515,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: [],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '高', role: 'phonetic' }
         ],
         examples: [
@@ -40548,7 +40548,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ'],
         kunyomi: ['ひい.でる'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '乃', role: 'other' }
         ],
         examples: [
@@ -40581,7 +40581,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['とな.える'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '尓', role: 'phonetic' }
         ],
         examples: [
@@ -40614,7 +40614,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['いね', 'いな'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '舀', role: 'phonetic' }
         ],
         examples: [
@@ -40646,7 +40646,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'oversee, supervise', vi: 'giám - giám sát' },
         onyomi: ['カン'],
         kunyomi: [],
-        parts: [{ char: '皿', role: 'radical' }],
+        parts: [{ char: '皿', role: 'radical', radical: 108 }],
         examples: [
           {
             parts: [
@@ -40678,7 +40678,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ぬす.む'],
         parts: [
           { char: '次', role: 'phonetic' },
-          { char: '皿', role: 'radical' }
+          { char: '皿', role: 'radical', radical: 108 }
         ],
         examples: [
           {
@@ -40711,7 +40711,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '般', role: 'phonetic' },
-          { char: '皿', role: 'radical' }
+          { char: '皿', role: 'radical', radical: 108 }
         ],
         examples: [
           {
@@ -40744,7 +40744,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '分', role: 'phonetic' },
-          { char: '皿', role: 'radical' }
+          { char: '皿', role: 'radical', radical: 108 }
         ],
         examples: [
           {
@@ -40784,7 +40784,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュン'],
         kunyomi: ['またた.く'],
         parts: [
-          { char: '目', role: 'radical' },
+          { char: '目', role: 'radical', radical: 109 },
           { char: '舜', role: 'phonetic' }
         ],
         examples: [
@@ -40817,7 +40817,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ミン'],
         kunyomi: ['ねむ.る'],
         parts: [
-          { char: '目', role: 'radical' },
+          { char: '目', role: 'radical', radical: 109 },
           { char: '民', role: 'phonetic' }
         ],
         examples: [
@@ -40849,7 +40849,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'shield', vi: 'thuẫn - cái khiên' },
         onyomi: ['ジュン'],
         kunyomi: ['たて'],
-        parts: [{ char: '目', role: 'radical' }],
+        parts: [{ char: '目', role: 'radical', radical: 109 }],
         examples: [
           {
             parts: [
@@ -40881,7 +40881,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sleep, lie down', vi: 'tẩm - ngủ, nằm' },
         onyomi: ['シン'],
         kunyomi: ['ね.る', 'ね.かす'],
-        parts: [{ char: '宀', role: 'radical' }],
+        parts: [{ char: '宀', role: 'radical', radical: 40 }],
         examples: [
           {
             parts: [
@@ -40912,7 +40912,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒ'],
         kunyomi: ['つか.れる'],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '皮', role: 'phonetic' }
         ],
         examples: [
@@ -40945,7 +40945,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショク'],
         kunyomi: ['ふ.れる', 'さわ.る'],
         parts: [
-          { char: '角', role: 'radical' },
+          { char: '角', role: 'radical', radical: 148 },
           { char: '虫', role: 'other' }
         ],
         examples: [
@@ -40977,7 +40977,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'hair (of the head)', vi: 'phát - tóc' },
         onyomi: ['ハツ'],
         kunyomi: ['かみ'],
-        parts: [{ char: '髟', role: 'radical' }],
+        parts: [{ char: '髟', role: 'radical', radical: 190 }],
         examples: [
           {
             parts: [
@@ -41008,7 +41008,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ビ'],
         kunyomi: ['お'],
         parts: [
-          { char: '尸', role: 'radical' },
+          { char: '尸', role: 'radical', radical: 44 },
           { char: '毛', role: 'other' }
         ],
         examples: [
@@ -41048,7 +41048,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'one (formal/legal)', vi: 'nhất - một (dùng trong văn bản)' },
         onyomi: ['イチ'],
         kunyomi: [],
-        parts: [{ char: '士', role: 'radical' }],
+        parts: [{ char: '士', role: 'radical', radical: 33 }],
         examples: [
           {
             parts: [
@@ -41080,7 +41080,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'two (formal/legal)', vi: 'nhị - hai (dùng trong văn bản)' },
         onyomi: ['ニ'],
         kunyomi: [],
-        parts: [{ char: '弋', role: 'radical' }],
+        parts: [{ char: '弋', role: 'radical', radical: 56 }],
         examples: [
           {
             parts: [
@@ -41112,7 +41112,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'length; height; sturdy', vi: 'trượng - chiều dài; bền' },
         onyomi: ['ジョウ'],
         kunyomi: ['たけ'],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [
@@ -41142,7 +41142,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'how many, how much; some', vi: 'ki - bao nhiêu; mấy' },
         onyomi: ['キ'],
         kunyomi: ['いく'],
-        parts: [{ char: '幺', role: 'radical' }],
+        parts: [{ char: '幺', role: 'radical', radical: 52 }],
         examples: [
           {
             parts: [
@@ -41173,7 +41173,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'counter for animals; match', vi: 'thất - con (đếm thú); sánh' },
         onyomi: ['ヒツ'],
         kunyomi: ['ひき'],
-        parts: [{ char: '匸', role: 'radical' }],
+        parts: [{ char: '匸', role: 'radical', radical: 23 }],
         examples: [
           {
             parts: [
@@ -41204,7 +41204,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リュウ'],
         kunyomi: ['つぶ'],
         parts: [
-          { char: '米', role: 'radical' },
+          { char: '米', role: 'radical', radical: 119 },
           { char: '立', role: 'phonetic' }
         ],
         examples: [
@@ -41237,7 +41237,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フク'],
         kunyomi: ['はば'],
         parts: [
-          { char: '巾', role: 'radical' },
+          { char: '巾', role: 'radical', radical: 50 },
           { char: '畐', role: 'phonetic' }
         ],
         examples: [
@@ -41271,7 +41271,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ', 'コ'],
         kunyomi: [],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '固', role: 'phonetic' }
         ],
         examples: [
@@ -41316,7 +41316,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['よろこ.ぶ'],
         parts: [
           { char: '雚', role: 'phonetic' },
-          { char: '欠', role: 'radical' }
+          { char: '欠', role: 'radical', radical: 76 }
         ],
         examples: [
           {
@@ -41349,7 +41349,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['すす.める'],
         parts: [
           { char: '雚', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -41382,7 +41382,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おと.る'],
         parts: [
           { char: '少', role: 'other' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -41413,7 +41413,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sweet; lenient', vi: 'cam - ngọt; dễ dãi' },
         onyomi: ['カン'],
         kunyomi: ['あま.い'],
-        parts: [{ char: '甘', role: 'radical' }],
+        parts: [{ char: '甘', role: 'radical', radical: 99 }],
         examples: [
           {
             parts: [
@@ -41444,7 +41444,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: ['あざ.やか'],
         parts: [
-          { char: '魚', role: 'radical' },
+          { char: '魚', role: 'radical', radical: 195 },
           { char: '羊', role: 'phonetic' }
         ],
         examples: [
@@ -41476,7 +41476,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'beautiful, lovely', vi: 'lệ - đẹp đẽ' },
         onyomi: ['レイ'],
         kunyomi: ['うるわ.しい'],
-        parts: [{ char: '鹿', role: 'radical' }],
+        parts: [{ char: '鹿', role: 'radical', radical: 198 }],
         examples: [
           {
             parts: [
@@ -41508,7 +41508,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['みや.び'],
         parts: [
           { char: '牙', role: 'phonetic' },
-          { char: '隹', role: 'radical' }
+          { char: '隹', role: 'radical', radical: 172 }
         ],
         examples: [
           {
@@ -41540,7 +41540,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チン'],
         kunyomi: ['めずら.しい'],
         parts: [
-          { char: '玉', role: 'radical' },
+          { char: '玉', role: 'radical', radical: 96 },
           { char: '㐱', role: 'phonetic' }
         ],
         examples: [
@@ -41573,7 +41573,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジャク', 'セキ'],
         kunyomi: ['さび.しい'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '叔', role: 'phonetic' }
         ],
         examples: [
@@ -41614,7 +41614,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エツ'],
         kunyomi: ['こ.す', 'こ.える'],
         parts: [
-          { char: '走', role: 'radical' },
+          { char: '走', role: 'radical', radical: 156 },
           { char: '戉', role: 'phonetic' }
         ],
         examples: [
@@ -41647,7 +41647,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュン'],
         kunyomi: ['めぐ.る'],
         parts: [
-          { char: '巛', role: 'radical' },
+          { char: '巛', role: 'radical', radical: 47 },
           { char: '辶', role: 'other' }
         ],
         examples: [
@@ -41679,7 +41679,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'boat', vi: 'chu - thuyền' },
         onyomi: ['シュウ'],
         kunyomi: ['ふね', 'ふな'],
-        parts: [{ char: '舟', role: 'radical' }],
+        parts: [{ char: '舟', role: 'radical', radical: 137 }],
         examples: [
           {
             parts: [
@@ -41710,7 +41710,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'reach, extend to; and', vi: 'cập - đạt tới; và' },
         onyomi: ['キュウ'],
         kunyomi: ['およ.ぶ', 'およ.び'],
-        parts: [{ char: '又', role: 'radical' }],
+        parts: [{ char: '又', role: 'radical', radical: 29 }],
         examples: [
           {
             parts: [
@@ -41742,7 +41742,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '去', role: 'phonetic' },
-          { char: '卩', role: 'radical' }
+          { char: '卩', role: 'radical', radical: 26 }
         ],
         examples: [
           {
@@ -41773,7 +41773,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'immediate, promptly', vi: 'tức - ngay lập tức' },
         onyomi: ['ソク'],
         kunyomi: ['つ.く'],
-        parts: [{ char: '卩', role: 'radical' }],
+        parts: [{ char: '卩', role: 'radical', radical: 26 }],
         examples: [
           {
             parts: [
@@ -41804,7 +41804,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['たお.れる'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '到', role: 'phonetic' }
         ],
         examples: [
@@ -41837,7 +41837,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュ'],
         kunyomi: ['おもむき'],
         parts: [
-          { char: '走', role: 'radical' },
+          { char: '走', role: 'radical', radical: 156 },
           { char: '取', role: 'phonetic' }
         ],
         examples: [
@@ -41879,7 +41879,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '良', role: 'phonetic' },
-          { char: '阝', role: 'radical' }
+          { char: '阝', role: 'radical', radical: 163 }
         ],
         examples: [
           {
@@ -41911,7 +41911,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: ['かたわ.ら'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '旁', role: 'phonetic' }
         ],
         examples: [
@@ -41944,7 +41944,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホ'],
         kunyomi: [],
         parts: [
-          { char: '人', role: 'radical' },
+          { char: '人', role: 'radical', radical: 9 },
           { char: '甫', role: 'phonetic' }
         ],
         examples: [
@@ -41976,7 +41976,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'great, powerful; Australia', vi: 'hào - hào hùng; nước Úc' },
         onyomi: ['ゴウ'],
         kunyomi: [],
-        parts: [{ char: '豕', role: 'radical' }],
+        parts: [{ char: '豕', role: 'radical', radical: 152 }],
         examples: [
           {
             parts: [
@@ -42008,7 +42008,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おす', 'お'],
         parts: [
           { char: '厷', role: 'phonetic' },
-          { char: '隹', role: 'radical' }
+          { char: '隹', role: 'radical', radical: 172 }
         ],
         examples: [
           {
@@ -42041,7 +42041,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['めす', 'め'],
         parts: [
           { char: '此', role: 'phonetic' },
-          { char: '隹', role: 'radical' }
+          { char: '隹', role: 'radical', radical: 172 }
         ],
         examples: [
           {
@@ -42072,7 +42072,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'demon, ogre, ghost', vi: 'quỷ - ma quỷ' },
         onyomi: ['キ'],
         kunyomi: ['おに'],
-        parts: [{ char: '鬼', role: 'radical' }],
+        parts: [{ char: '鬼', role: 'radical', radical: 194 }],
         examples: [
           {
             parts: [
@@ -42102,7 +42102,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'give, grant; take part', vi: 'dữ - cho; tham gia' },
         onyomi: ['ヨ'],
         kunyomi: ['あた.える'],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [
@@ -42132,7 +42132,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'combine, serve concurrently', vi: 'kiêm - kiêm nhiệm' },
         onyomi: ['ケン'],
         kunyomi: ['か.ねる'],
-        parts: [{ char: '八', role: 'radical' }],
+        parts: [{ char: '八', role: 'radical', radical: 12 }],
         examples: [
           {
             parts: [
@@ -42164,7 +42164,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['みな'],
         parts: [
           { char: '比', role: 'other' },
-          { char: '白', role: 'radical' }
+          { char: '白', role: 'radical', radical: 106 }
         ],
         examples: [
           {
@@ -42205,7 +42205,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かげ'],
         parts: [
           { char: '景', role: 'phonetic' },
-          { char: '彡', role: 'radical' }
+          { char: '彡', role: 'radical', radical: 59 }
         ],
         examples: [
           {
@@ -42238,7 +42238,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いろど.る'],
         parts: [
           { char: '采', role: 'phonetic' },
-          { char: '彡', role: 'radical' }
+          { char: '彡', role: 'radical', radical: 59 }
         ],
         examples: [
           {
@@ -42269,7 +42269,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'decorate, adorn', vi: 'sức - trang trí' },
         onyomi: ['ショク'],
         kunyomi: ['かざ.る'],
-        parts: [{ char: '食', role: 'radical' }],
+        parts: [{ char: '食', role: 'radical', radical: 184 }],
         examples: [
           {
             parts: [
@@ -42300,7 +42300,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['わ'],
         parts: [
-          { char: '玉', role: 'radical' },
+          { char: '玉', role: 'radical', radical: 96 },
           { char: '睘', role: 'phonetic' }
         ],
         examples: [
@@ -42333,7 +42333,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: ['おうぎ'],
         parts: [
-          { char: '戸', role: 'radical' },
+          { char: '戸', role: 'radical', radical: 63 },
           { char: '羽', role: 'other' }
         ],
         examples: [
@@ -42367,7 +42367,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: [],
         parts: [
-          { char: '巾', role: 'radical' },
+          { char: '巾', role: 'radical', radical: 50 },
           { char: '冒', role: 'phonetic' }
         ],
         examples: [
@@ -42399,7 +42399,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'tatami mat; fold up', vi: 'điệp - chiếu tatami; gấp' },
         onyomi: ['ジョウ'],
         kunyomi: ['たた.む', 'たたみ'],
-        parts: [{ char: '田', role: 'radical' }],
+        parts: [{ char: '田', role: 'radical', radical: 102 }],
         examples: [
           {
             parts: [
@@ -42430,7 +42430,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['ゆか', 'とこ'],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '木', role: 'other' }
         ],
         examples: [
@@ -42463,7 +42463,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タン'],
         kunyomi: ['はし', 'は'],
         parts: [
-          { char: '立', role: 'radical' },
+          { char: '立', role: 'radical', radical: 117 },
           { char: '耑', role: 'phonetic' }
         ],
         examples: [
@@ -42495,7 +42495,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'interior, depths; inner', vi: 'áo - bên trong sâu' },
         onyomi: ['オウ'],
         kunyomi: ['おく'],
-        parts: [{ char: '大', role: 'radical' }],
+        parts: [{ char: '大', role: 'radical', radical: 37 }],
         examples: [
           {
             parts: [
@@ -42535,7 +42535,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['クツ'],
         kunyomi: ['かが.む'],
         parts: [
-          { char: '尸', role: 'radical' },
+          { char: '尸', role: 'radical', radical: 44 },
           { char: '出', role: 'phonetic' }
         ],
         examples: [
@@ -42568,7 +42568,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['く.る'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '喿', role: 'phonetic' }
         ],
         examples: [
@@ -42604,7 +42604,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'exhaust, use up; devote', vi: 'tận - hết; tận lực' },
         onyomi: ['ジン'],
         kunyomi: ['つ.きる', 'つ.くす'],
-        parts: [{ char: '尸', role: 'radical' }],
+        parts: [{ char: '尸', role: 'radical', radical: 44 }],
         examples: [
           {
             parts: [
@@ -42635,7 +42635,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'inquire, seek, ask', vi: 'tầm - hỏi, tìm' },
         onyomi: ['ジン'],
         kunyomi: ['たず.ねる'],
-        parts: [{ char: '寸', role: 'radical' }],
+        parts: [{ char: '寸', role: 'radical', radical: 41 }],
         examples: [
           {
             parts: [
@@ -42666,7 +42666,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: ['し.める', 'うらな.う'],
         parts: [
-          { char: '卜', role: 'radical' },
+          { char: '卜', role: 'radical', radical: 25 },
           { char: '口', role: 'other' }
         ],
         examples: [
@@ -42698,7 +42698,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'replace, exchange', vi: 'thế - thay đổi' },
         onyomi: ['タイ'],
         kunyomi: ['か.える'],
-        parts: [{ char: '曰', role: 'radical' }],
+        parts: [{ char: '曰', role: 'radical', radical: 73 }],
         examples: [
           {
             parts: [
@@ -42728,7 +42728,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'renew; further, again', vi: 'canh - đổi mới; thêm nữa' },
         onyomi: ['コウ'],
         kunyomi: ['さら', 'ふ.ける'],
-        parts: [{ char: '曰', role: 'radical' }],
+        parts: [{ char: '曰', role: 'radical', radical: 73 }],
         examples: [
           {
             parts: [
@@ -42759,7 +42759,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チ'],
         kunyomi: ['いた.す'],
         parts: [
-          { char: '至', role: 'radical' },
+          { char: '至', role: 'radical', radical: 133 },
           { char: '攵', role: 'other' }
         ],
         examples: [
@@ -42792,7 +42792,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トツ'],
         kunyomi: ['つ.く'],
         parts: [
-          { char: '穴', role: 'radical' },
+          { char: '穴', role: 'radical', radical: 116 },
           { char: '犬', role: 'other' }
         ],
         examples: [
@@ -42826,7 +42826,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['し.く'],
         parts: [
           { char: '尃', role: 'phonetic' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -42865,7 +42865,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'dry', vi: 'can - khô' },
         onyomi: ['カン'],
         kunyomi: ['かわ.く'],
-        parts: [{ char: '乙', role: 'radical' }],
+        parts: [{ char: '乙', role: 'radical', radical: 5 }],
         examples: [
           {
             parts: [
@@ -42896,7 +42896,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['あや.しい'],
         parts: [
-          { char: '大', role: 'radical' },
+          { char: '大', role: 'radical', radical: 37 },
           { char: '可', role: 'phonetic' }
         ],
         examples: [
@@ -42928,7 +42928,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'bad luck; evil, disaster', vi: 'hung - xui xẻo; hung ác' },
         onyomi: ['キョウ'],
         kunyomi: [],
-        parts: [{ char: '凵', role: 'radical' }],
+        parts: [{ char: '凵', role: 'radical', radical: 17 }],
         examples: [
           {
             parts: [
@@ -42958,7 +42958,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'dark, mysterious; profound', vi: 'huyền - đen; huyền diệu' },
         onyomi: ['ゲン'],
         kunyomi: ['くろ'],
-        parts: [{ char: '玄', role: 'radical' }],
+        parts: [{ char: '玄', role: 'radical', radical: 95 }],
         examples: [
           {
             parts: [
@@ -42988,7 +42988,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'cinnabar red; sincerity', vi: 'đan - màu đỏ son; lòng thành' },
         onyomi: ['タン'],
         kunyomi: [],
-        parts: [{ char: '丶', role: 'radical' }],
+        parts: [{ char: '丶', role: 'radical', radical: 3 }],
         examples: [
           {
             parts: [
@@ -43018,7 +43018,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'ordinary, common', vi: 'phàm - tầm thường' },
         onyomi: ['ボン'],
         kunyomi: ['およ.そ'],
-        parts: [{ char: '几', role: 'radical' }],
+        parts: [{ char: '几', role: 'radical', radical: 16 }],
         examples: [
           {
             parts: [
@@ -43049,7 +43049,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['モク'],
         kunyomi: ['だま.る'],
         parts: [
-          { char: '黒', role: 'radical' },
+          { char: '黒', role: 'radical', radical: 203 },
           { char: '犬', role: 'other' }
         ],
         examples: [
@@ -43083,7 +43083,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '毎', role: 'phonetic' },
-          { char: '攵', role: 'radical' }
+          { char: '攵', role: 'radical', radical: 66 }
         ],
         examples: [
           {
@@ -43114,7 +43114,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'huge, gigantic', vi: 'cự - khổng lồ' },
         onyomi: ['キョ'],
         kunyomi: [],
-        parts: [{ char: '工', role: 'radical' }],
+        parts: [{ char: '工', role: 'radical', radical: 48 }],
         examples: [
           {
             parts: [
@@ -43144,7 +43144,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'hill', vi: 'khâu - đồi' },
         onyomi: ['キュウ'],
         kunyomi: ['おか'],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [
@@ -43183,7 +43183,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['いの.る'],
         parts: [
-          { char: '礻', role: 'radical' },
+          { char: '礻', role: 'radical', radical: 113 },
           { char: '斤', role: 'phonetic' }
         ],
         examples: [
@@ -43215,7 +43215,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'play, frolic, joke', vi: 'hí - đùa giỡn' },
         onyomi: ['ギ'],
         kunyomi: ['たわむ.れる'],
-        parts: [{ char: '戈', role: 'radical' }],
+        parts: [{ char: '戈', role: 'radical', radical: 62 }],
         examples: [
           {
             parts: [
@@ -43247,7 +43247,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ひび.く'],
         parts: [
           { char: '郷', role: 'phonetic' },
-          { char: '音', role: 'radical' }
+          { char: '音', role: 'radical', radical: 180 }
         ],
         examples: [
           {
@@ -43279,7 +43279,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン'],
         kunyomi: [],
         parts: [
-          { char: '囗', role: 'radical' },
+          { char: '囗', role: 'radical', radical: 31 },
           { char: '巻', role: 'phonetic' }
         ],
         examples: [
@@ -43313,7 +43313,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'drum; beat, encourage', vi: 'cổ - cái trống' },
         onyomi: ['コ'],
         kunyomi: ['つづみ'],
-        parts: [{ char: '鼓', role: 'radical' }],
+        parts: [{ char: '鼓', role: 'radical', radical: 207 }],
         examples: [
           {
             parts: [
@@ -43343,7 +43343,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'mutual, reciprocal', vi: 'hỗ - lẫn nhau' },
         onyomi: ['ゴ'],
         kunyomi: ['たが.い'],
-        parts: [{ char: '二', role: 'radical' }],
+        parts: [{ char: '二', role: 'radical', radical: 7 }],
         examples: [
           {
             parts: [
@@ -43376,7 +43376,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['うなじ'],
         parts: [
           { char: '工', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -43407,7 +43407,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'age, years old; year', vi: 'tuế - tuổi; năm' },
         onyomi: ['サイ', 'セイ'],
         kunyomi: ['とし'],
-        parts: [{ char: '止', role: 'radical' }],
+        parts: [{ char: '止', role: 'radical', radical: 77 }],
         examples: [
           {
             parts: [
@@ -43440,7 +43440,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['なな.め'],
         parts: [
           { char: '余', role: 'phonetic' },
-          { char: '斗', role: 'radical' }
+          { char: '斗', role: 'radical', radical: 68 }
         ],
         examples: [
           {
@@ -43472,7 +43472,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シャク'],
         kunyomi: [],
         parts: [
-          { char: '釆', role: 'radical' },
+          { char: '釆', role: 'radical', radical: 165 },
           { char: '尺', role: 'phonetic' }
         ],
         examples: [
@@ -43513,7 +43513,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゾウ', 'ソウ'],
         kunyomi: ['おく.る'],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '曽', role: 'phonetic' }
         ],
         examples: [
@@ -43546,7 +43546,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン'],
         kunyomi: [],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '反', role: 'phonetic' }
         ],
         examples: [
@@ -43579,7 +43579,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ'],
         kunyomi: [],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '武', role: 'phonetic' }
         ],
         examples: [
@@ -43612,7 +43612,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン'],
         kunyomi: [],
         parts: [
-          { char: '舟', role: 'radical' },
+          { char: '舟', role: 'radical', radical: 137 },
           { char: '殳', role: 'other' }
         ],
         examples: [
@@ -43645,7 +43645,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショク'],
         kunyomi: ['ふ.える', 'ふ.やす'],
         parts: [
-          { char: '歹', role: 'radical' },
+          { char: '歹', role: 'radical', radical: 78 },
           { char: '直', role: 'phonetic' }
         ],
         examples: [
@@ -43677,7 +43677,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'model, example; extent', vi: 'phạm - khuôn mẫu; phạm vi' },
         onyomi: ['ハン'],
         kunyomi: [],
-        parts: [{ char: '竹', role: 'radical' }],
+        parts: [{ char: '竹', role: 'radical', radical: 118 }],
         examples: [
           {
             parts: [
@@ -43708,7 +43708,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: ['おか.す'],
         parts: [
-          { char: '冂', role: 'radical' },
+          { char: '冂', role: 'radical', radical: 13 },
           { char: '目', role: 'other' }
         ],
         examples: [
@@ -43741,7 +43741,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タイ'],
         kunyomi: ['た.える'],
         parts: [
-          { char: '而', role: 'radical' },
+          { char: '而', role: 'radical', radical: 126 },
           { char: '寸', role: 'other' }
         ],
         examples: [
@@ -43773,7 +43773,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'palace; lord; Mr. (suffix)', vi: 'điện - cung điện; ngài' },
         onyomi: ['デン', 'テン'],
         kunyomi: ['との', 'どの'],
-        parts: [{ char: '殳', role: 'radical' }],
+        parts: [{ char: '殳', role: 'radical', radical: 79 }],
         examples: [
           {
             parts: [
@@ -43812,7 +43812,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒ'],
         kunyomi: ['こうむ.る', 'かぶ.る'],
         parts: [
-          { char: '衤', role: 'radical' },
+          { char: '衤', role: 'radical', radical: 145 },
           { char: '皮', role: 'phonetic' }
         ],
         examples: [
@@ -43844,7 +43844,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'dance; flutter', vi: 'vũ - múa' },
         onyomi: ['ブ'],
         kunyomi: ['ま.う', 'まい'],
-        parts: [{ char: '舛', role: 'radical' }],
+        parts: [{ char: '舛', role: 'radical', radical: 136 }],
         examples: [
           {
             parts: [
@@ -43876,7 +43876,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨク'],
         kunyomi: ['つばさ'],
         parts: [
-          { char: '羽', role: 'radical' },
+          { char: '羽', role: 'radical', radical: 124 },
           { char: '異', role: 'phonetic' }
         ],
         examples: [
@@ -43910,7 +43910,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['たの.む', 'たよ.る'],
         parts: [
           { char: '束', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -43943,7 +43943,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['はな.れる', 'はな.す'],
         parts: [
           { char: '离', role: 'phonetic' },
-          { char: '隹', role: 'radical' }
+          { char: '隹', role: 'radical', radical: 172 }
         ],
         examples: [
           {
@@ -43975,7 +43975,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リョウ'],
         kunyomi: [],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '尞', role: 'phonetic' }
         ],
         examples: [
@@ -44007,7 +44007,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'slave, servant; subordinate', vi: 'lệ - nô lệ; lệ thuộc' },
         onyomi: ['レイ'],
         kunyomi: [],
-        parts: [{ char: '隶', role: 'radical' }],
+        parts: [{ char: '隶', role: 'radical', radical: 171 }],
         examples: [
           {
             parts: [
@@ -44038,7 +44038,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['レイ'],
         kunyomi: ['よわい'],
         parts: [
-          { char: '歯', role: 'radical' },
+          { char: '歯', role: 'radical', radical: 211 },
           { char: '令', role: 'phonetic' }
         ],
         examples: [
@@ -44086,7 +44086,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: ['か.ける'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '卦', role: 'phonetic' }
         ],
         examples: [
@@ -44121,7 +44121,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['か.える'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '奐', role: 'phonetic' }
         ],
         examples: [
@@ -44154,7 +44154,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ'],
         kunyomi: ['かか.げる'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '曷', role: 'phonetic' }
         ],
         examples: [
@@ -44187,7 +44187,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ'],
         kunyomi: ['たずさ.える'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '巂', role: 'phonetic' }
         ],
         examples: [
@@ -44220,7 +44220,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['かか.わる'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '句', role: 'phonetic' }
         ],
         examples: [
@@ -44253,7 +44253,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['ひか.える'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '空', role: 'phonetic' }
         ],
         examples: [
@@ -44286,7 +44286,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サツ'],
         kunyomi: ['と.る'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '最', role: 'phonetic' }
         ],
         examples: [
@@ -44319,7 +44319,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: ['は.く'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '帚', role: 'phonetic' }
         ],
         examples: [
@@ -44352,7 +44352,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タク'],
         kunyomi: ['えら.ぶ'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '尺', role: 'phonetic' }
         ],
         examples: [
@@ -44387,7 +44387,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チュウ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '由', role: 'phonetic' }
         ],
         examples: [
@@ -44429,7 +44429,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['なぐさ.める'],
         parts: [
           { char: '尉', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -44461,7 +44461,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エツ'],
         kunyomi: ['よろこ.ぶ'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '兌', role: 'phonetic' }
         ],
         examples: [
@@ -44494,7 +44494,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: ['あや.しい'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '圣', role: 'phonetic' }
         ],
         examples: [
@@ -44527,7 +44527,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: ['く.やむ', 'く.いる'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '毎', role: 'phonetic' }
         ],
         examples: [
@@ -44560,7 +44560,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガイ'],
         kunyomi: ['なげ.く'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '既', role: 'phonetic' }
         ],
         examples: [
@@ -44594,7 +44594,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['い.む'],
         parts: [
           { char: '己', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -44627,7 +44627,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おろ.か'],
         parts: [
           { char: '禺', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -44659,7 +44659,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゴ'],
         kunyomi: ['さと.る'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '吾', role: 'phonetic' }
         ],
         examples: [
@@ -44692,7 +44692,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['あわ.てる'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '荒', role: 'phonetic' }
         ],
         examples: [
@@ -44725,7 +44725,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コン'],
         kunyomi: ['うら.む'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '艮', role: 'phonetic' }
         ],
         examples: [
@@ -44766,7 +44766,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カツ'],
         kunyomi: ['すべ.る', 'なめ.らか'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '骨', role: 'phonetic' }
         ],
         examples: [
@@ -44799,7 +44799,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シツ'],
         kunyomi: ['しめ.る'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '㬎', role: 'phonetic' }
         ],
         examples: [
@@ -44832,7 +44832,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュン'],
         kunyomi: ['うるお.う'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '閏', role: 'phonetic' }
         ],
         examples: [
@@ -44865,7 +44865,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: ['もぐ.る', 'ひそ.む'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '朁', role: 'phonetic' }
         ],
         examples: [
@@ -44898,7 +44898,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タイ'],
         kunyomi: ['とどこお.る'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '帯', role: 'phonetic' }
         ],
         examples: [
@@ -44931,7 +44931,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['たき'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '竜', role: 'phonetic' }
         ],
         examples: [
@@ -44965,7 +44965,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒョウ'],
         kunyomi: ['ただよ.う'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '票', role: 'phonetic' }
         ],
         examples: [
@@ -44998,7 +44998,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボツ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '殳', role: 'phonetic' }
         ],
         examples: [
@@ -45031,7 +45031,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['メツ'],
         kunyomi: ['ほろ.びる'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '烕', role: 'phonetic' }
         ],
         examples: [
@@ -45064,7 +45064,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ロウ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '良', role: 'phonetic' }
         ],
         examples: [
@@ -45105,7 +45105,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '圭', role: 'phonetic' }
         ],
         examples: [
@@ -45138,7 +45138,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['くわだ.てる'],
         parts: [
-          { char: '人', role: 'radical' },
+          { char: '人', role: 'radical', radical: 9 },
           { char: '止', role: 'phonetic' }
         ],
         examples: [
@@ -45171,7 +45171,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['グウ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '禺', role: 'phonetic' }
         ],
         examples: [
@@ -45205,7 +45205,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サイ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '責', role: 'phonetic' }
         ],
         examples: [
@@ -45238,7 +45238,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サイ'],
         kunyomi: ['もよお.す'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '崔', role: 'phonetic' }
         ],
         examples: [
@@ -45271,7 +45271,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジ'],
         kunyomi: ['さむらい'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '寺', role: 'phonetic' }
         ],
         examples: [
@@ -45304,7 +45304,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: ['の.びる', 'の.ばす'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '申', role: 'phonetic' }
         ],
         examples: [
@@ -45337,7 +45337,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソク'],
         kunyomi: ['うなが.す'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '足', role: 'phonetic' }
         ],
         examples: [
@@ -45370,7 +45370,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン', 'バン'],
         kunyomi: ['ともな.う'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '半', role: 'phonetic' }
         ],
         examples: [
@@ -45403,7 +45403,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フク'],
         kunyomi: ['ふ.せる', 'ふ.す'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '犬', role: 'other' }
         ],
         examples: [
@@ -45444,7 +45444,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['ゆる.い', 'ゆる.やか'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '爰', role: 'phonetic' }
         ],
         examples: [
@@ -45478,7 +45478,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '臤', role: 'phonetic' },
-          { char: '糸', role: 'radical' }
+          { char: '糸', role: 'radical', radical: 120 }
         ],
         examples: [
           {
@@ -45510,7 +45510,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['しぼ.る', 'し.める'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '交', role: 'phonetic' }
         ],
         examples: [
@@ -45544,7 +45544,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['つな'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '岡', role: 'phonetic' }
         ],
         examples: [
@@ -45578,7 +45578,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コン'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '甘', role: 'phonetic' }
         ],
         examples: [
@@ -45611,7 +45611,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゼン'],
         kunyomi: ['つくろ.う'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '善', role: 'phonetic' }
         ],
         examples: [
@@ -45644,7 +45644,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: ['し.める'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '帝', role: 'phonetic' }
         ],
         examples: [
@@ -45677,7 +45677,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バク'],
         kunyomi: ['しば.る'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '尃', role: 'phonetic' }
         ],
         examples: [
@@ -45710,7 +45710,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フン'],
         kunyomi: ['まぎ.れる'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '分', role: 'phonetic' }
         ],
         examples: [
@@ -45743,7 +45743,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: ['ぬ.う'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '逢', role: 'phonetic' }
         ],
         examples: [
@@ -45784,7 +45784,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サク'],
         kunyomi: ['しぼ.る'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '窄', role: 'phonetic' }
         ],
         examples: [
@@ -45817,7 +45817,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サツ'],
         kunyomi: ['す.る', 'す.れる'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '察', role: 'phonetic' }
         ],
         examples: [
@@ -45852,7 +45852,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['てのひら'],
         parts: [
           { char: '尚', role: 'phonetic' },
-          { char: '手', role: 'radical' }
+          { char: '手', role: 'radical', radical: 64 }
         ],
         examples: [
           {
@@ -45883,7 +45883,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'take in, absorb; act for', vi: 'nhiếp - thu nạp; thay quyền' },
         onyomi: ['セツ'],
         kunyomi: ['おさ.める'],
-        parts: [{ char: '扌', role: 'radical' }],
+        parts: [{ char: '扌', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -45914,7 +45914,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソ'],
         kunyomi: ['お.く'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '昔', role: 'phonetic' }
         ],
         examples: [
@@ -45947,7 +45947,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハイ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '非', role: 'phonetic' }
         ],
         examples: [
@@ -45980,7 +45980,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: ['あ.げる'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '昜', role: 'phonetic' }
         ],
         examples: [
@@ -46013,7 +46013,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: ['ゆ.れる', 'ゆ.る'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '䍃', role: 'phonetic' }
         ],
         examples: [
@@ -46046,7 +46046,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '雍', role: 'phonetic' }
         ],
         examples: [
@@ -46079,7 +46079,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨク'],
         kunyomi: ['おさ.える'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '卬', role: 'phonetic' }
         ],
         examples: [
@@ -46120,7 +46120,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エイ'],
         kunyomi: ['よ.む'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '永', role: 'phonetic' }
         ],
         examples: [
@@ -46153,7 +46153,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガイ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '亥', role: 'phonetic' }
         ],
         examples: [
@@ -46186,7 +46186,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['はか.る'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '咨', role: 'phonetic' }
         ],
         examples: [
@@ -46221,7 +46221,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョウ'],
         kunyomi: ['ゆず.る'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '襄', role: 'phonetic' }
         ],
         examples: [
@@ -46254,7 +46254,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ', 'シン'],
         kunyomi: ['う.ける', 'こ.う'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '青', role: 'phonetic' }
         ],
         examples: [
@@ -46288,7 +46288,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タク'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '乇', role: 'phonetic' }
         ],
         examples: [
@@ -46322,7 +46322,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダク'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '若', role: 'phonetic' }
         ],
         examples: [
@@ -46355,7 +46355,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '丁', role: 'phonetic' }
         ],
         examples: [
@@ -46388,7 +46388,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: ['はか.る'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '某', role: 'phonetic' }
         ],
         examples: [
@@ -46421,7 +46421,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユウ'],
         kunyomi: ['さそ.う'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '秀', role: 'phonetic' }
         ],
         examples: [
@@ -46462,7 +46462,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: ['かたまり'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '鬼', role: 'phonetic' }
         ],
         examples: [
@@ -46495,7 +46495,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: [],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '亢', role: 'phonetic' }
         ],
         examples: [
@@ -46527,7 +46527,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'cultivate, reclaim land', vi: 'khẩn - khai khẩn' },
         onyomi: ['コン'],
         kunyomi: [],
-        parts: [{ char: '土', role: 'radical' }],
+        parts: [{ char: '土', role: 'radical', radical: 32 }],
         examples: [
           {
             parts: [
@@ -46558,7 +46558,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダン'],
         kunyomi: [],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '亶', role: 'phonetic' }
         ],
         examples: [
@@ -46590,7 +46590,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fall, crash down', vi: 'trụy - rơi' },
         onyomi: ['ツイ'],
         kunyomi: ['お.ちる'],
-        parts: [{ char: '土', role: 'radical' }],
+        parts: [{ char: '土', role: 'radical', radical: 32 }],
         examples: [
           {
             parts: [
@@ -46621,7 +46621,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ト'],
         kunyomi: ['ぬ.る'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '涂', role: 'phonetic' }
         ],
         examples: [
@@ -46654,7 +46654,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フン'],
         kunyomi: [],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '賁', role: 'phonetic' }
         ],
         examples: [
@@ -46688,7 +46688,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['すみ'],
         parts: [
           { char: '黒', role: 'phonetic' },
-          { char: '土', role: 'radical' }
+          { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
           {
@@ -46721,7 +46721,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['マイ'],
         kunyomi: ['う.める', 'う.まる'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '里', role: 'phonetic' }
         ],
         examples: [
@@ -46761,7 +46761,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sorrow, grief, pity', vi: 'ai - bi ai' },
         onyomi: ['アイ'],
         kunyomi: ['あわ.れ'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -46792,7 +46792,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['わめ.く'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '奐', role: 'phonetic' }
         ],
         examples: [
@@ -46824,7 +46824,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'good luck, auspicious', vi: 'cát - may mắn' },
         onyomi: ['キチ'],
         kunyomi: ['よし'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -46855,7 +46855,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キツ'],
         kunyomi: [],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '契', role: 'phonetic' }
         ],
         examples: [
@@ -46887,7 +46887,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'enlighten, reveal', vi: 'khải - mở mang, khai sáng' },
         onyomi: ['ケイ'],
         kunyomi: ['ひら.く'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -46918,7 +46918,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショク'],
         kunyomi: [],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '属', role: 'phonetic' }
         ],
         examples: [
@@ -46952,7 +46952,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '折', role: 'phonetic' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -46983,7 +46983,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'official, functionary', vi: 'lại - quan lại' },
         onyomi: ['リ'],
         kunyomi: [],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -47022,7 +47022,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['よめ', 'とつ.ぐ'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '家', role: 'phonetic' }
         ],
         examples: [
@@ -47055,7 +47055,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゴ'],
         kunyomi: [],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '呉', role: 'phonetic' }
         ],
         examples: [
@@ -47091,7 +47091,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョ', 'ニョ'],
         kunyomi: ['ごと.し'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '口', role: 'other' }
         ],
         examples: [
@@ -47124,7 +47124,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョウ'],
         kunyomi: [],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '襄', role: 'phonetic' }
         ],
         examples: [
@@ -47158,7 +47158,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ'],
         kunyomi: ['むこ'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '胥', role: 'phonetic' }
         ],
         examples: [
@@ -47193,7 +47193,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ばば'],
         parts: [
           { char: '波', role: 'phonetic' },
-          { char: '女', role: 'radical' }
+          { char: '女', role: 'radical', radical: 38 }
         ],
         examples: [
           {
@@ -47226,7 +47226,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['ひめ'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '臣', role: 'other' }
         ],
         examples: [
@@ -47259,7 +47259,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: ['さまた.げる'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '方', role: 'phonetic' }
         ],
         examples: [
@@ -47300,7 +47300,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カク'],
         kunyomi: ['へだ.てる'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '鬲', role: 'phonetic' }
         ],
         examples: [
@@ -47332,7 +47332,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'follow, comply; at will', vi: 'tùy - đi theo, tùy' },
         onyomi: ['ズイ'],
         kunyomi: ['したが.う'],
-        parts: [{ char: '阝', role: 'radical' }],
+        parts: [{ char: '阝', role: 'radical', radical: 170 }],
         examples: [
           {
             parts: [
@@ -47363,7 +47363,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソ'],
         kunyomi: ['はば.む'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '且', role: 'phonetic' }
         ],
         examples: [
@@ -47396,7 +47396,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チン'],
         kunyomi: [],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '東', role: 'phonetic' }
         ],
         examples: [
@@ -47429,7 +47429,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: [],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '匋', role: 'phonetic' }
         ],
         examples: [
@@ -47462,7 +47462,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バイ'],
         kunyomi: [],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '咅', role: 'phonetic' }
         ],
         examples: [
@@ -47494,7 +47494,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'prosperous; rise, swell', vi: 'long - thịnh vượng; nổi lên' },
         onyomi: ['リュウ'],
         kunyomi: [],
-        parts: [{ char: '阝', role: 'radical' }],
+        parts: [{ char: '阝', role: 'radical', radical: 170 }],
         examples: [
           {
             parts: [
@@ -47525,7 +47525,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リョウ'],
         kunyomi: ['みささぎ'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '夌', role: 'phonetic' }
         ],
         examples: [
@@ -47565,7 +47565,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'rest, relax', vi: 'khế - nghỉ ngơi' },
         onyomi: ['ケイ'],
         kunyomi: ['いこ.う'],
-        parts: [{ char: '心', role: 'radical' }],
+        parts: [{ char: '心', role: 'radical', radical: 61 }],
         examples: [
           {
             parts: [
@@ -47597,7 +47597,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いつく.しむ'],
         parts: [
           { char: '茲', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -47629,7 +47629,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セキ'],
         kunyomi: ['お.しい', 'お.しむ'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '昔', role: 'phonetic' }
         ],
         examples: [
@@ -47662,7 +47662,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゾウ'],
         kunyomi: ['にく.む', 'にく.い'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '曽', role: 'phonetic' }
         ],
         examples: [
@@ -47696,7 +47696,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おこた.る', 'なま.ける'],
         parts: [
           { char: '台', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -47729,7 +47729,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['した.う'],
         parts: [
           { char: '莫', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -47760,7 +47760,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'grieve, worry, anxiety', vi: 'ưu - lo âu' },
         onyomi: ['ユウ'],
         kunyomi: ['うれ.える', 'うれ.い'],
-        parts: [{ char: '心', role: 'radical' }],
+        parts: [{ char: '心', role: 'radical', radical: 61 }],
         examples: [
           {
             parts: [
@@ -47800,7 +47800,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['か.ける'],
         parts: [
           { char: '加', role: 'phonetic' },
-          { char: '木', role: 'radical' }
+          { char: '木', role: 'radical', radical: 75 }
         ],
         examples: [
           {
@@ -47832,7 +47832,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガイ'],
         kunyomi: ['おおむ.ね'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '既', role: 'phonetic' }
         ],
         examples: [
@@ -47865,7 +47865,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '其', role: 'phonetic' }
         ],
         examples: [
@@ -47897,7 +47897,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'abandon, discard', vi: 'khí - vứt bỏ' },
         onyomi: ['キ'],
         kunyomi: ['す.てる'],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -47927,7 +47927,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'mulberry', vi: 'tang - cây dâu' },
         onyomi: ['ソウ'],
         kunyomi: ['くわ'],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -47960,7 +47960,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '甘', role: 'other' },
-          { char: '木', role: 'radical' }
+          { char: '木', role: 'radical', radical: 75 }
         ],
         examples: [
           {
@@ -47992,7 +47992,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ロウ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '婁', role: 'phonetic' }
         ],
         examples: [
@@ -48034,7 +48034,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['きも'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '干', role: 'phonetic' }
         ],
         examples: [
@@ -48069,7 +48069,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おびや.かす', 'おど.す'],
         parts: [
           { char: '劦', role: 'phonetic' },
-          { char: '肉', role: 'radical' }
+          { char: '肉', role: 'radical', radical: 130 }
         ],
         examples: [
           {
@@ -48101,7 +48101,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タイ'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '台', role: 'phonetic' }
         ],
         examples: [
@@ -48134,7 +48134,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タン'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '旦', role: 'phonetic' }
         ],
         examples: [
@@ -48167,7 +48167,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '包', role: 'phonetic' }
         ],
         examples: [
@@ -48200,7 +48200,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: ['ふく.らむ'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '彭', role: 'phonetic' }
         ],
         examples: [
@@ -48233,7 +48233,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['マク'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '莫', role: 'phonetic' }
         ],
         examples: [
@@ -48274,7 +48274,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サク'],
         kunyomi: [],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '昔', role: 'phonetic' }
         ],
         examples: [
@@ -48307,7 +48307,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['かね'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '童', role: 'phonetic' }
         ],
         examples: [
@@ -48340,7 +48340,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョウ'],
         kunyomi: [],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '定', role: 'phonetic' }
         ],
         examples: [
@@ -48373,7 +48373,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タン'],
         kunyomi: ['きた.える'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '段', role: 'phonetic' }
         ],
         examples: [
@@ -48406,7 +48406,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チュウ'],
         kunyomi: ['い.る'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '寿', role: 'phonetic' }
         ],
         examples: [
@@ -48439,7 +48439,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チン'],
         kunyomi: ['しず.める'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '真', role: 'phonetic' }
         ],
         examples: [
@@ -48472,7 +48472,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['レン'],
         kunyomi: ['ね.る'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '柬', role: 'phonetic' }
         ],
         examples: [
@@ -48513,7 +48513,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'flower; splendor; China', vi: 'hoa - lộng lẫy; Trung Hoa' },
         onyomi: ['カ', 'ケ'],
         kunyomi: ['はな'],
-        parts: [{ char: '艹', role: 'radical' }],
+        parts: [{ char: '艹', role: 'radical', radical: 140 }],
         examples: [
           {
             parts: [
@@ -48544,7 +48544,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キク'],
         kunyomi: [],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '匊', role: 'phonetic' }
         ],
         examples: [
@@ -48576,7 +48576,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'bury, entomb, hold a funeral', vi: 'táng - chôn cất' },
         onyomi: ['ソウ'],
         kunyomi: ['ほうむ.る'],
-        parts: [{ char: '艹', role: 'radical' }],
+        parts: [{ char: '艹', role: 'radical', radical: 140 }],
         examples: [
           {
             parts: [
@@ -48607,7 +48607,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン'],
         kunyomi: [],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '潘', role: 'phonetic' }
         ],
         examples: [
@@ -48640,7 +48640,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ビョウ'],
         kunyomi: ['なえ'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '田', role: 'other' }
         ],
         examples: [
@@ -48673,7 +48673,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: ['かんば.しい'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '方', role: 'phonetic' }
         ],
         examples: [
@@ -48706,7 +48706,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オン'],
         kunyomi: ['おだ.やか'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '㥯', role: 'phonetic' }
         ],
         examples: [
@@ -48739,7 +48739,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カク'],
         kunyomi: [],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '蒦', role: 'phonetic' }
         ],
         examples: [
@@ -48774,7 +48774,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['スイ'],
         kunyomi: ['ほ'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '恵', role: 'phonetic' }
         ],
         examples: [
@@ -48807,7 +48807,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チ'],
         kunyomi: [],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '隹', role: 'phonetic' }
         ],
         examples: [
@@ -48848,7 +48848,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['せ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '頼', role: 'phonetic' }
         ],
         examples: [
@@ -48882,7 +48882,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒツ', 'ヒ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '必', role: 'phonetic' }
         ],
         examples: [
@@ -48918,7 +48918,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ラン'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '監', role: 'phonetic' }
         ],
         examples: [
@@ -48951,7 +48951,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ロウ'],
         kunyomi: ['も.る', 'も.れる'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '屚', role: 'phonetic' }
         ],
         examples: [
@@ -48984,7 +48984,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ワン'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '彎', role: 'phonetic' }
         ],
         examples: [
@@ -49017,7 +49017,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['グウ'],
         kunyomi: ['あ.う'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '禺', role: 'phonetic' }
         ],
         examples: [
@@ -49050,7 +49050,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュン'],
         kunyomi: [],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '尊', role: 'phonetic' }
         ],
         examples: [
@@ -49083,7 +49083,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['スイ'],
         kunyomi: ['と.げる'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '㒸', role: 'phonetic' }
         ],
         examples: [
@@ -49116,7 +49116,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: ['あ.う'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '曹', role: 'phonetic' }
         ],
         examples: [
@@ -49149,7 +49149,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タイ'],
         kunyomi: [],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '隶', role: 'phonetic' }
         ],
         examples: [
@@ -49190,7 +49190,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'flame, blaze; inflammation', vi: 'viêm - ngọn lửa; viêm' },
         onyomi: ['エン'],
         kunyomi: ['ほのお'],
-        parts: [{ char: '火', role: 'radical' }],
+        parts: [{ char: '火', role: 'radical', radical: 86 }],
         examples: [
           {
             parts: [
@@ -49222,7 +49222,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['こ.げる', 'あせ.る'],
         parts: [
           { char: '隹', role: 'phonetic' },
-          { char: '灬', role: 'radical' }
+          { char: '灬', role: 'radical', radical: 86 }
         ],
         examples: [
           {
@@ -49254,7 +49254,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['スイ'],
         kunyomi: ['た.く'],
         parts: [
-          { char: '火', role: 'radical' },
+          { char: '火', role: 'radical', radical: 86 },
           { char: '欠', role: 'phonetic' }
         ],
         examples: [
@@ -49288,7 +49288,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ロ'],
         kunyomi: ['いろり'],
         parts: [
-          { char: '火', role: 'radical' },
+          { char: '火', role: 'radical', radical: 86 },
           { char: '戸', role: 'phonetic' }
         ],
         examples: [
@@ -49323,7 +49323,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['スイ'],
         kunyomi: ['いき'],
         parts: [
-          { char: '米', role: 'radical' },
+          { char: '米', role: 'radical', radical: 119 },
           { char: '卒', role: 'phonetic' }
         ],
         examples: [
@@ -49356,7 +49356,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソ'],
         kunyomi: ['あら.い'],
         parts: [
-          { char: '米', role: 'radical' },
+          { char: '米', role: 'radical', radical: 119 },
           { char: '且', role: 'phonetic' }
         ],
         examples: [
@@ -49389,7 +49389,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ネン'],
         kunyomi: ['ねば.る'],
         parts: [
-          { char: '米', role: 'radical' },
+          { char: '米', role: 'radical', radical: 119 },
           { char: '占', role: 'phonetic' }
         ],
         examples: [
@@ -49422,7 +49422,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リョウ'],
         kunyomi: ['かて'],
         parts: [
-          { char: '米', role: 'radical' },
+          { char: '米', role: 'radical', radical: 119 },
           { char: '量', role: 'phonetic' }
         ],
         examples: [
@@ -49463,7 +49463,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['かた.い'],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '更', role: 'phonetic' }
         ],
         examples: [
@@ -49496,7 +49496,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソ'],
         kunyomi: ['いしずえ'],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '楚', role: 'phonetic' }
         ],
         examples: [
@@ -49529,7 +49529,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒ'],
         kunyomi: ['いしぶみ'],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '卑', role: 'phonetic' }
         ],
         examples: [
@@ -49564,7 +49564,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['つらぬ.く'],
         parts: [
           { char: '毌', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -49597,7 +49597,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かしこ.い'],
         parts: [
           { char: '臤', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -49629,7 +49629,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゾク'],
         kunyomi: [],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '戎', role: 'phonetic' }
         ],
         examples: [
@@ -49662,7 +49662,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セキ'],
         kunyomi: [],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '耤', role: 'phonetic' }
         ],
         examples: [
@@ -49695,7 +49695,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トク'],
         kunyomi: [],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '馬', role: 'other' }
         ],
         examples: [
@@ -49728,7 +49728,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ'],
         kunyomi: [],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '付', role: 'phonetic' }
         ],
         examples: [
@@ -49761,7 +49761,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボ'],
         kunyomi: [],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '溥', role: 'phonetic' }
         ],
         examples: [
@@ -49803,7 +49803,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シツ'],
         kunyomi: ['はや.い'],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '矢', role: 'phonetic' }
         ],
         examples: [
@@ -49836,7 +49836,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: [],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '豆', role: 'phonetic' }
         ],
         examples: [
@@ -49870,7 +49870,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヘキ'],
         kunyomi: ['くせ'],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '辟', role: 'phonetic' }
         ],
         examples: [
@@ -49904,7 +49904,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['たましい'],
         parts: [
           { char: '云', role: 'phonetic' },
-          { char: '鬼', role: 'radical' }
+          { char: '鬼', role: 'radical', radical: 194 }
         ],
         examples: [
           {
@@ -49936,7 +49936,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['マ'],
         kunyomi: [],
         parts: [
-          { char: '鬼', role: 'radical' },
+          { char: '鬼', role: 'radical', radical: 194 },
           { char: '麻', role: 'phonetic' }
         ],
         examples: [
@@ -49969,7 +49969,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ミ'],
         kunyomi: [],
         parts: [
-          { char: '鬼', role: 'radical' },
+          { char: '鬼', role: 'radical', radical: 194 },
           { char: '未', role: 'phonetic' }
         ],
         examples: [
@@ -50001,7 +50001,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'decline, weaken, wane', vi: 'suy - suy yếu' },
         onyomi: ['スイ'],
         kunyomi: ['おとろ.える'],
-        parts: [{ char: '衣', role: 'radical' }],
+        parts: [{ char: '衣', role: 'radical', radical: 145 }],
         examples: [
           {
             parts: [
@@ -50033,7 +50033,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ふくろ'],
         parts: [
           { char: '代', role: 'phonetic' },
-          { char: '衣', role: 'radical' }
+          { char: '衣', role: 'radical', radical: 145 }
         ],
         examples: [
           {
@@ -50065,7 +50065,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ラ'],
         kunyomi: ['はだか'],
         parts: [
-          { char: '衤', role: 'radical' },
+          { char: '衤', role: 'radical', radical: 145 },
           { char: '果', role: 'phonetic' }
         ],
         examples: [
@@ -50099,7 +50099,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['さ.く', 'さ.ける'],
         parts: [
           { char: '列', role: 'phonetic' },
-          { char: '衣', role: 'radical' }
+          { char: '衣', role: 'radical', radical: 145 }
         ],
         examples: [
           {
@@ -50140,7 +50140,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '享', role: 'phonetic' },
-          { char: '阝', role: 'radical' }
+          { char: '阝', role: 'radical', radical: 163 }
         ],
         examples: [
           {
@@ -50173,7 +50173,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '交', role: 'phonetic' },
-          { char: '阝', role: 'radical' }
+          { char: '阝', role: 'radical', radical: 163 }
         ],
         examples: [
           {
@@ -50206,7 +50206,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['よこし.ま'],
         parts: [
           { char: '牙', role: 'phonetic' },
-          { char: '阝', role: 'radical' }
+          { char: '阝', role: 'radical', radical: 163 }
         ],
         examples: [
           {
@@ -50237,7 +50237,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'country; Japan', vi: 'bang - nước, quốc gia' },
         onyomi: ['ホウ'],
         kunyomi: ['くに'],
-        parts: [{ char: '阝', role: 'radical' }],
+        parts: [{ char: '阝', role: 'radical', radical: 163 }],
         examples: [
           {
             parts: [
@@ -50268,7 +50268,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'peak, mountain', vi: 'nhạc - núi cao' },
         onyomi: ['ガク'],
         kunyomi: ['たけ'],
-        parts: [{ char: '山', role: 'radical' }],
+        parts: [{ char: '山', role: 'radical', radical: 46 }],
         examples: [
           {
             parts: [
@@ -50299,7 +50299,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ'],
         kunyomi: [],
         parts: [
-          { char: '山', role: 'radical' },
+          { char: '山', role: 'radical', radical: 46 },
           { char: '夾', role: 'phonetic' }
         ],
         examples: [
@@ -50332,7 +50332,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: ['くず.れる'],
         parts: [
-          { char: '山', role: 'radical' },
+          { char: '山', role: 'radical', radical: 46 },
           { char: '朋', role: 'phonetic' }
         ],
         examples: [
@@ -50365,7 +50365,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['レン'],
         kunyomi: [],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '兼', role: 'phonetic' }
         ],
         examples: [
@@ -50399,7 +50399,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ロウ'],
         kunyomi: [],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '郎', role: 'phonetic' }
         ],
         examples: [
@@ -50432,7 +50432,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: ['ふさ'],
         parts: [
-          { char: '戸', role: 'radical' },
+          { char: '戸', role: 'radical', radical: 63 },
           { char: '方', role: 'phonetic' }
         ],
         examples: [
@@ -50473,7 +50473,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '僉', role: 'phonetic' }
         ],
         examples: [
@@ -50506,7 +50506,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バツ'],
         kunyomi: ['き.る'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '戈', role: 'other' }
         ],
         examples: [
@@ -50539,7 +50539,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: ['なら.う'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '放', role: 'phonetic' }
         ],
         examples: [
@@ -50574,7 +50574,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '甚', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -50608,7 +50608,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['つの.る'],
         parts: [
           { char: '莫', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -50641,7 +50641,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['はげ.む'],
         parts: [
           { char: '厉', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -50672,7 +50672,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'pair, both, twin', vi: 'song - đôi, cặp' },
         onyomi: ['ソウ'],
         kunyomi: ['ふた'],
-        parts: [{ char: '又', role: 'radical' }],
+        parts: [{ char: '又', role: 'radical', radical: 29 }],
         examples: [
           {
             parts: [
@@ -50703,7 +50703,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'again; also; moreover', vi: 'hựu - lại; cũng' },
         onyomi: ['ユウ'],
         kunyomi: ['また'],
-        parts: [{ char: '又', role: 'radical' }],
+        parts: [{ char: '又', role: 'radical', radical: 29 }],
         examples: [
           {
             parts: [
@@ -50735,7 +50735,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'wholesale; unload', vi: 'tá - bán buôn; dỡ' },
         onyomi: [],
         kunyomi: ['おろ.す', 'おろし'],
-        parts: [{ char: '卩', role: 'radical' }],
+        parts: [{ char: '卩', role: 'radical', radical: 26 }],
         examples: [
           {
             parts: [
@@ -50767,7 +50767,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョ'],
         kunyomi: ['おもむ.ろに'],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '余', role: 'phonetic' }
         ],
         examples: [
@@ -50808,7 +50808,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'crown, cap', vi: 'quan - mũ, vương miện' },
         onyomi: ['カン'],
         kunyomi: ['かんむり'],
-        parts: [{ char: '冖', role: 'radical' }],
+        parts: [{ char: '冖', role: 'radical', radical: 14 }],
         examples: [
           {
             parts: [
@@ -50840,7 +50840,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'superfluous, redundant', vi: 'nhũng - thừa, rườm' },
         onyomi: ['ジョウ'],
         kunyomi: [],
-        parts: [{ char: '冖', role: 'radical' }],
+        parts: [{ char: '冖', role: 'radical', radical: 14 }],
         examples: [
           {
             parts: [
@@ -50871,7 +50871,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギョウ'],
         kunyomi: ['こ.る'],
         parts: [
-          { char: '冫', role: 'radical' },
+          { char: '冫', role: 'radical', radical: 15 },
           { char: '疑', role: 'phonetic' }
         ],
         examples: [
@@ -50904,7 +50904,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['こお.る', 'こご.える'],
         parts: [
-          { char: '冫', role: 'radical' },
+          { char: '冫', role: 'radical', radical: 15 },
           { char: '東', role: 'phonetic' }
         ],
         examples: [
@@ -50937,7 +50937,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['レイ'],
         kunyomi: ['こぼ.す'],
         parts: [
-          { char: '雨', role: 'radical' },
+          { char: '雨', role: 'radical', radical: 173 },
           { char: '令', role: 'phonetic' }
         ],
         examples: [
@@ -50969,7 +50969,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'spirit, soul', vi: 'linh - linh hồn' },
         onyomi: ['レイ'],
         kunyomi: ['たま'],
-        parts: [{ char: '雨', role: 'radical' }],
+        parts: [{ char: '雨', role: 'radical', radical: 173 }],
         examples: [
           {
             parts: [
@@ -51000,7 +51000,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['のぼ.る'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '升', role: 'phonetic' }
         ],
         examples: [
@@ -51032,7 +51032,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'crystal, sparkle', vi: 'tinh - tinh thể' },
         onyomi: ['ショウ'],
         kunyomi: [],
-        parts: [{ char: '日', role: 'radical' }],
+        parts: [{ char: '日', role: 'radical', radical: 72 }],
         examples: [
           {
             parts: [
@@ -51064,7 +51064,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['しばら.く'],
         parts: [
           { char: '斬', role: 'phonetic' },
-          { char: '日', role: 'radical' }
+          { char: '日', role: 'radical', radical: 72 }
         ],
         examples: [
           {
@@ -51095,7 +51095,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'faint, dim; secluded; ghostly', vi: 'u - mờ ám; u tịch' },
         onyomi: ['ユウ'],
         kunyomi: ['かす.か'],
-        parts: [{ char: '幺', role: 'radical' }],
+        parts: [{ char: '幺', role: 'radical', radical: 52 }],
         examples: [
           {
             parts: [
@@ -51134,7 +51134,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギ'],
         kunyomi: [],
         parts: [
-          { char: '牛', role: 'radical' },
+          { char: '牛', role: 'radical', radical: 93 },
           { char: '義', role: 'phonetic' }
         ],
         examples: [
@@ -51168,7 +51168,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ'],
         kunyomi: [],
         parts: [
-          { char: '牛', role: 'radical' },
+          { char: '牛', role: 'radical', radical: 93 },
           { char: '生', role: 'phonetic' }
         ],
         examples: [
@@ -51203,7 +51203,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゴク'],
         kunyomi: [],
         parts: [
-          { char: '犭', role: 'radical' },
+          { char: '犭', role: 'radical', radical: 94 },
           { char: '言', role: 'other' }
         ],
         examples: [
@@ -51236,7 +51236,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リョウ'],
         kunyomi: [],
         parts: [
-          { char: '犭', role: 'radical' },
+          { char: '犭', role: 'radical', radical: 94 },
           { char: '巤', role: 'phonetic' }
         ],
         examples: [
@@ -51270,7 +51270,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ぶた'],
         parts: [
           { char: '肉', role: 'other' },
-          { char: '豕', role: 'radical' }
+          { char: '豕', role: 'radical', radical: 152 }
         ],
         examples: [
           {
@@ -51302,7 +51302,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゲイ'],
         kunyomi: ['くじら'],
         parts: [
-          { char: '魚', role: 'radical' },
+          { char: '魚', role: 'radical', radical: 195 },
           { char: '京', role: 'phonetic' }
         ],
         examples: [
@@ -51334,7 +51334,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'chicken', vi: 'kê - gà' },
         onyomi: ['ケイ'],
         kunyomi: ['にわとり'],
-        parts: [{ char: '鳥', role: 'radical' }],
+        parts: [{ char: '鳥', role: 'radical', radical: 196 }],
         examples: [
           {
             parts: [
@@ -51365,7 +51365,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガ'],
         kunyomi: ['う.える'],
         parts: [
-          { char: '食', role: 'radical' },
+          { char: '食', role: 'radical', radical: 184 },
           { char: '我', role: 'phonetic' }
         ],
         examples: [
@@ -51398,7 +51398,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: ['あ.きる'],
         parts: [
-          { char: '食', role: 'radical' },
+          { char: '食', role: 'radical', radical: 184 },
           { char: '包', role: 'phonetic' }
         ],
         examples: [
@@ -51431,7 +51431,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: [],
         parts: [
-          { char: '馬', role: 'radical' },
+          { char: '馬', role: 'radical', radical: 187 },
           { char: '奇', role: 'phonetic' }
         ],
         examples: [
@@ -51475,7 +51475,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '开', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -51508,7 +51508,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['けず.る'],
         parts: [
           { char: '肖', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -51539,7 +51539,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'catty (unit of weight); axe', vi: 'cân - cân (đơn vị); rìu' },
         onyomi: ['キン'],
         kunyomi: [],
-        parts: [{ char: '斤', role: 'radical' }],
+        parts: [{ char: '斤', role: 'radical', radical: 69 }],
         examples: [
           {
             parts: [
@@ -51569,7 +51569,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'reject, repel', vi: 'xích - bài xích' },
         onyomi: ['セキ'],
         kunyomi: ['しりぞ.ける'],
-        parts: [{ char: '斤', role: 'radical' }],
+        parts: [{ char: '斤', role: 'radical', radical: 69 }],
         examples: [
           {
             parts: [
@@ -51600,7 +51600,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オウ'],
         kunyomi: ['なぐ.る'],
         parts: [
-          { char: '殳', role: 'radical' },
+          { char: '殳', role: 'radical', radical: 79 },
           { char: '区', role: 'phonetic' }
         ],
         examples: [
@@ -51635,7 +51635,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュ'],
         kunyomi: ['こと'],
         parts: [
-          { char: '歹', role: 'radical' },
+          { char: '歹', role: 'radical', radical: 78 },
           { char: '朱', role: 'phonetic' }
         ],
         examples: [
@@ -51667,7 +51667,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'table; eminent, excellent', vi: 'trác - cái bàn; xuất chúng' },
         onyomi: ['タク'],
         kunyomi: [],
-        parts: [{ char: '十', role: 'radical' }],
+        parts: [{ char: '十', role: 'radical', radical: 24 }],
         examples: [
           {
             parts: [
@@ -51697,7 +51697,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'lowly, base, mean', vi: 'ti - hèn kém' },
         onyomi: ['ヒ'],
         kunyomi: ['いや.しい'],
-        parts: [{ char: '十', role: 'radical' }],
+        parts: [{ char: '十', role: 'radical', radical: 24 }],
         examples: [
           {
             parts: [
@@ -51728,7 +51728,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シャ'],
         kunyomi: [],
         parts: [
-          { char: '赤', role: 'radical' },
+          { char: '赤', role: 'radical', radical: 155 },
           { char: '攵', role: 'other' }
         ],
         examples: [
@@ -51761,7 +51761,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョク'],
         kunyomi: ['はずかし.める'],
         parts: [
-          { char: '辰', role: 'radical' },
+          { char: '辰', role: 'radical', radical: 161 },
           { char: '寸', role: 'other' }
         ],
         examples: [
@@ -51802,7 +51802,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: [],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '孝', role: 'phonetic' }
         ],
         examples: [
@@ -51835,7 +51835,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['スイ'],
         kunyomi: ['よ.う'],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '卒', role: 'phonetic' }
         ],
         examples: [
@@ -51867,7 +51867,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'shell, armor; first (of a series)', vi: 'giáp - mai; thứ nhất' },
         onyomi: ['コウ', 'カン'],
         kunyomi: [],
-        parts: [{ char: '田', role: 'radical' }],
+        parts: [{ char: '田', role: 'radical', radical: 102 }],
         examples: [
           {
             parts: [
@@ -51897,7 +51897,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'livestock, domestic animals', vi: 'súc - gia súc' },
         onyomi: ['チク'],
         kunyomi: [],
-        parts: [{ char: '田', role: 'radical' }],
+        parts: [{ char: '田', role: 'radical', radical: 102 }],
         examples: [
           {
             parts: [
@@ -51928,7 +51928,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン'],
         kunyomi: ['あぜ'],
         parts: [
-          { char: '田', role: 'radical' },
+          { char: '田', role: 'radical', radical: 102 },
           { char: '半', role: 'phonetic' }
         ],
         examples: [
@@ -51960,7 +51960,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'barbarian, savage', vi: 'man - man rợ' },
         onyomi: ['バン'],
         kunyomi: [],
-        parts: [{ char: '虫', role: 'radical' }],
+        parts: [{ char: '虫', role: 'radical', radical: 142 }],
         examples: [
           {
             parts: [
@@ -51991,7 +51991,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ニョウ'],
         kunyomi: [],
         parts: [
-          { char: '尸', role: 'radical' },
+          { char: '尸', role: 'radical', radical: 44 },
           { char: '水', role: 'other' }
         ],
         examples: [
@@ -52024,7 +52024,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'marrow; essence', vi: 'tủy - tủy; tinh túy' },
         onyomi: ['ズイ'],
         kunyomi: [],
-        parts: [{ char: '骨', role: 'radical' }],
+        parts: [{ char: '骨', role: 'radical', radical: 188 }],
         examples: [
           {
             parts: [
@@ -52055,7 +52055,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン'],
         kunyomi: ['ほ'],
         parts: [
-          { char: '巾', role: 'radical' },
+          { char: '巾', role: 'radical', radical: 50 },
           { char: '凡', role: 'phonetic' }
         ],
         examples: [
@@ -52087,7 +52087,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'emperor, sovereign', vi: 'đế - hoàng đế' },
         onyomi: ['テイ'],
         kunyomi: ['みかど'],
-        parts: [{ char: '巾', role: 'radical' }],
+        parts: [{ char: '巾', role: 'radical', radical: 50 }],
         examples: [
           {
             parts: [
@@ -52118,7 +52118,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['たくみ'],
         parts: [
-          { char: '匚', role: 'radical' },
+          { char: '匚', role: 'radical', radical: 22 },
           { char: '斤', role: 'other' }
         ],
         examples: [
@@ -52160,7 +52160,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '区', role: 'phonetic' },
-          { char: '欠', role: 'radical' }
+          { char: '欠', role: 'radical', radical: 76 }
         ],
         examples: [
           {
@@ -52193,7 +52193,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あざむ.く'],
         parts: [
           { char: '其', role: 'phonetic' },
-          { char: '欠', role: 'radical' }
+          { char: '欠', role: 'radical', radical: 76 }
         ],
         examples: [
           {
@@ -52225,7 +52225,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'oppress, tyrannize', vi: 'ngược - ngược đãi' },
         onyomi: ['ギャク'],
         kunyomi: ['しいた.げる'],
-        parts: [{ char: '虍', role: 'radical' }],
+        parts: [{ char: '虍', role: 'radical', radical: 141 }],
         examples: [
           {
             parts: [
@@ -52255,7 +52255,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'empty, void; false', vi: 'hư - trống rỗng; giả' },
         onyomi: ['キョ', 'コ'],
         kunyomi: ['むな.しい'],
-        parts: [{ char: '虍', role: 'radical' }],
+        parts: [{ char: '虍', role: 'radical', radical: 141 }],
         examples: [
           {
             parts: [
@@ -52285,7 +52285,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'illusion, phantom', vi: 'huyễn - ảo ảnh' },
         onyomi: ['ゲン'],
         kunyomi: ['まぼろし'],
-        parts: [{ char: '幺', role: 'radical' }],
+        parts: [{ char: '幺', role: 'radical', radical: 52 }],
         examples: [
           {
             parts: [
@@ -52315,7 +52315,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'second (of a series); B; chic', vi: 'ất - thứ hai; hạng B' },
         onyomi: ['オツ'],
         kunyomi: [],
-        parts: [{ char: '乙', role: 'radical' }],
+        parts: [{ char: '乙', role: 'radical', radical: 5 }],
         examples: [
           {
             parts: [
@@ -52345,7 +52345,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'dare, venture, be bold', vi: 'cảm - dám, gan dạ' },
         onyomi: ['カン'],
         kunyomi: ['あ.えて'],
-        parts: [{ char: '攵', role: 'radical' }],
+        parts: [{ char: '攵', role: 'radical', radical: 66 }],
         examples: [
           {
             parts: [
@@ -52375,7 +52375,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'pledge, promise, contract', vi: 'khế - giao ước' },
         onyomi: ['ケイ'],
         kunyomi: ['ちぎ.る'],
-        parts: [{ char: '大', role: 'radical' }],
+        parts: [{ char: '大', role: 'radical', radical: 37 }],
         examples: [
           {
             parts: [
@@ -52406,7 +52406,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダツ'],
         kunyomi: ['うば.う'],
         parts: [
-          { char: '大', role: 'radical' },
+          { char: '大', role: 'radical', radical: 37 },
           { char: '隹', role: 'other' }
         ],
         examples: [
@@ -52438,7 +52438,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'offer, dedicate, serve', vi: 'phụng - phụng sự, dâng' },
         onyomi: ['ホウ'],
         kunyomi: ['たてまつ.る'],
-        parts: [{ char: '大', role: 'radical' }],
+        parts: [{ char: '大', role: 'radical', radical: 37 }],
         examples: [
           {
             parts: [
@@ -52468,7 +52468,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'scarce, meager', vi: 'phạp - thiếu thốn' },
         onyomi: ['ボウ'],
         kunyomi: ['とぼ.しい'],
-        parts: [{ char: '丿', role: 'radical' }],
+        parts: [{ char: '丿', role: 'radical', radical: 4 }],
         examples: [
           {
             parts: [
@@ -52507,7 +52507,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コ'],
         kunyomi: [],
         parts: [
-          { char: '子', role: 'radical' },
+          { char: '子', role: 'radical', radical: 39 },
           { char: '瓜', role: 'phonetic' }
         ],
         examples: [
@@ -52540,7 +52540,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コ'],
         kunyomi: [],
         parts: [
-          { char: '弓', role: 'radical' },
+          { char: '弓', role: 'radical', radical: 57 },
           { char: '瓜', role: 'phonetic' }
         ],
         examples: [
@@ -52573,7 +52573,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['あな'],
         parts: [
-          { char: '子', role: 'radical' },
+          { char: '子', role: 'radical', radical: 39 },
           { char: '乚', role: 'other' }
         ],
         examples: [
@@ -52606,7 +52606,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['たく.み'],
         parts: [
-          { char: '工', role: 'radical' },
+          { char: '工', role: 'radical', radical: 48 },
           { char: '丂', role: 'phonetic' }
         ],
         examples: [
@@ -52640,7 +52640,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['やと.う'],
         parts: [
           { char: '戸', role: 'other' },
-          { char: '隹', role: 'radical' }
+          { char: '隹', role: 'radical', radical: 172 }
         ],
         examples: [
           {
@@ -52673,7 +52673,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かえり.みる'],
         parts: [
           { char: '雇', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -52705,7 +52705,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セキ'],
         kunyomi: [],
         parts: [
-          { char: '隹', role: 'radical' },
+          { char: '隹', role: 'radical', radical: 172 },
           { char: '又', role: 'other' }
         ],
         examples: [
@@ -52738,7 +52738,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チュウ'],
         kunyomi: [],
         parts: [
-          { char: '馬', role: 'radical' },
+          { char: '馬', role: 'radical', radical: 187 },
           { char: '主', role: 'phonetic' }
         ],
         examples: [
@@ -52771,7 +52771,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: [],
         parts: [
-          { char: '車', role: 'radical' },
+          { char: '車', role: 'radical', radical: 159 },
           { char: '九', role: 'phonetic' }
         ],
         examples: [
@@ -52804,7 +52804,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジク'],
         kunyomi: [],
         parts: [
-          { char: '車', role: 'radical' },
+          { char: '車', role: 'radical', radical: 159 },
           { char: '由', role: 'phonetic' }
         ],
         examples: [
@@ -52837,7 +52837,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'overcome, conquer', vi: 'khắc - khắc phục' },
         onyomi: ['コク'],
         kunyomi: ['か.つ'],
-        parts: [{ char: '儿', role: 'radical' }],
+        parts: [{ char: '儿', role: 'radical', radical: 10 }],
         examples: [
           {
             parts: [
@@ -52876,7 +52876,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エツ'],
         kunyomi: [],
         parts: [
-          { char: '門', role: 'radical' },
+          { char: '門', role: 'radical', radical: 169 },
           { char: '兌', role: 'phonetic' }
         ],
         examples: [
@@ -52909,7 +52909,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エン'],
         kunyomi: ['うたげ'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '妟', role: 'phonetic' }
         ],
         examples: [
@@ -52941,7 +52941,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'examine, judge, hearing', vi: 'thẩm - xét xử, thẩm định' },
         onyomi: ['シン'],
         kunyomi: [],
-        parts: [{ char: '宀', role: 'radical' }],
+        parts: [{ char: '宀', role: 'radical', radical: 40 }],
         examples: [
           {
             parts: [
@@ -52972,7 +52972,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ', 'セ'],
         kunyomi: ['ほどこ.す'],
         parts: [
-          { char: '方', role: 'radical' },
+          { char: '方', role: 'radical', radical: 70 },
           { char: '也', role: 'phonetic' }
         ],
         examples: [
@@ -53005,7 +53005,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: [],
         parts: [
-          { char: '礻', role: 'radical' },
+          { char: '礻', role: 'radical', radical: 113 },
           { char: '止', role: 'phonetic' }
         ],
         examples: [
@@ -53042,7 +53042,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['き.く'],
         parts: [
-          { char: '耳', role: 'radical' },
+          { char: '耳', role: 'radical', radical: 128 },
           { char: '悳', role: 'phonetic' }
         ],
         examples: [
@@ -53075,7 +53075,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['ほ.る'],
         parts: [
-          { char: '彡', role: 'radical' },
+          { char: '彡', role: 'radical', radical: 59 },
           { char: '周', role: 'phonetic' }
         ],
         examples: [
@@ -53108,7 +53108,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['つ.く'],
         parts: [
-          { char: '行', role: 'radical' },
+          { char: '行', role: 'radical', radical: 144 },
           { char: '重', role: 'phonetic' }
         ],
         examples: [
@@ -53141,7 +53141,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['こ.える', 'こ.す'],
         parts: [
-          { char: '走', role: 'radical' },
+          { char: '走', role: 'radical', radical: 156 },
           { char: '召', role: 'phonetic' }
         ],
         examples: [
@@ -53174,7 +53174,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ'],
         kunyomi: ['おもむ.く'],
         parts: [
-          { char: '走', role: 'radical' },
+          { char: '走', role: 'radical', radical: 156 },
           { char: '卜', role: 'phonetic' }
         ],
         examples: [
@@ -53208,7 +53208,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フク'],
         kunyomi: ['おお.う', 'くつがえ.す'],
         parts: [
-          { char: '襾', role: 'radical' },
+          { char: '襾', role: 'radical', radical: 146 },
           { char: '復', role: 'phonetic' }
         ],
         examples: [
@@ -53248,7 +53248,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'already, previously', vi: 'ký - đã, sẵn' },
         onyomi: ['キ'],
         kunyomi: ['すで.に'],
-        parts: [{ char: '无', role: 'radical' }],
+        parts: [{ char: '无', role: 'radical', radical: 71 }],
         examples: [
           {
             parts: [
@@ -53278,7 +53278,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'longevity, long life; congratulations', vi: 'thọ - tuổi thọ; chúc mừng' },
         onyomi: ['ジュ'],
         kunyomi: ['ことぶき'],
-        parts: [{ char: '寸', role: 'radical' }],
+        parts: [{ char: '寸', role: 'radical', radical: 41 }],
         examples: [
           {
             parts: [
@@ -53308,7 +53308,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'spicy, hot; hard, bitter', vi: 'tân - cay; cay đắng' },
         onyomi: ['シン'],
         kunyomi: ['から.い', 'つら.い'],
-        parts: [{ char: '辛', role: 'radical' }],
+        parts: [{ char: '辛', role: 'radical', radical: 160 }],
         examples: [
           {
             parts: [
@@ -53338,7 +53338,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'to (unit of volume); dipper', vi: 'đẩu - đấu (đơn vị); cái đấu' },
         onyomi: ['ト'],
         kunyomi: [],
-        parts: [{ char: '斗', role: 'radical' }],
+        parts: [{ char: '斗', role: 'radical', radical: 68 }],
         examples: [
           {
             parts: [
@@ -53371,7 +53371,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トク'],
         kunyomi: ['かくま.う'],
         parts: [
-          { char: '匸', role: 'radical' },
+          { char: '匸', role: 'radical', radical: 23 },
           { char: '若', role: 'phonetic' }
         ],
         examples: [
@@ -53404,7 +53404,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チツ'],
         kunyomi: [],
         parts: [
-          { char: '穴', role: 'radical' },
+          { char: '穴', role: 'radical', radical: 116 },
           { char: '至', role: 'phonetic' }
         ],
         examples: [
@@ -53439,7 +53439,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フウ', 'ホウ'],
         kunyomi: [],
         parts: [
-          { char: '寸', role: 'radical' },
+          { char: '寸', role: 'radical', radical: 41 },
           { char: '圭', role: 'phonetic' }
         ],
         examples: [
@@ -53473,7 +53473,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ひるがえ.る'],
         parts: [
           { char: '番', role: 'phonetic' },
-          { char: '羽', role: 'radical' }
+          { char: '羽', role: 'radical', radical: 124 }
         ],
         examples: [
           {
@@ -53504,7 +53504,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'exempt, avoid; dismiss; license', vi: 'miễn - miễn; bằng phép' },
         onyomi: ['メン'],
         kunyomi: ['まぬか.れる'],
-        parts: [{ char: '儿', role: 'radical' }],
+        parts: [{ char: '儿', role: 'radical', radical: 10 }],
         examples: [
           {
             parts: [
@@ -53534,7 +53534,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'finish, complete; understand', vi: 'liễu - xong; hiểu' },
         onyomi: ['リョウ'],
         kunyomi: [],
-        parts: [{ char: '亅', role: 'radical' }],
+        parts: [{ char: '亅', role: 'radical', radical: 6 }],
         examples: [
           {
             parts: [
@@ -53565,7 +53565,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リン'],
         kunyomi: [],
         parts: [
-          { char: '厂', role: 'radical' },
+          { char: '厂', role: 'radical', radical: 27 },
           { char: '里', role: 'phonetic' }
         ],
         examples: [
@@ -53615,7 +53615,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホ'],
         kunyomi: ['うら'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '甫', role: 'phonetic' }
         ],
         examples: [
@@ -53650,7 +53650,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['うず'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '咼', role: 'phonetic' }
         ],
         examples: [
@@ -53684,7 +53684,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガイ'],
         kunyomi: ['はて'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '厓', role: 'phonetic' }
         ],
         examples: [
@@ -53717,7 +53717,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カツ'],
         kunyomi: ['かわ.く'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '曷', role: 'phonetic' }
         ],
         examples: [
@@ -53750,7 +53750,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ'],
         kunyomi: ['たに'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '奚', role: 'phonetic' }
         ],
         examples: [
@@ -53783,7 +53783,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['え'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '工', role: 'phonetic' }
         ],
         examples: [
@@ -53817,7 +53817,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '共', role: 'phonetic' }
         ],
         examples: [
@@ -53851,7 +53851,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['みぞ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '冓', role: 'phonetic' }
         ],
         examples: [
@@ -53892,7 +53892,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'kidnap, swindle', vi: 'quải - bắt cóc, lừa' },
         onyomi: ['カイ'],
         kunyomi: [],
-        parts: [{ char: '扌', role: 'radical' }],
+        parts: [{ char: '扌', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -53924,7 +53924,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カツ'],
         kunyomi: ['くく.る'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '舌', role: 'phonetic' }
         ],
         examples: [
@@ -53957,7 +53957,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '疑', role: 'phonetic' }
         ],
         examples: [
@@ -53991,7 +53991,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョ'],
         kunyomi: ['こば.む'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '巨', role: 'phonetic' }
         ],
         examples: [
@@ -54024,7 +54024,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ'],
         kunyomi: ['はさ.む'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '夾', role: 'phonetic' }
         ],
         examples: [
@@ -54057,7 +54057,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゴウ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '考', role: 'phonetic' }
         ],
         examples: [
@@ -54093,7 +54093,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '少', role: 'phonetic' }
         ],
         examples: [
@@ -54126,7 +54126,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョ'],
         kunyomi: ['す.える'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '居', role: 'phonetic' }
         ],
         examples: [
@@ -54162,7 +54162,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セツ'],
         kunyomi: ['つたな.い'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '出', role: 'phonetic' }
         ],
         examples: [
@@ -54195,7 +54195,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: ['さが.す'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '叟', role: 'phonetic' }
         ],
         examples: [
@@ -54236,7 +54236,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギ'],
         kunyomi: ['いつわ.る', 'にせ'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '為', role: 'phonetic' }
         ],
         examples: [
@@ -54269,7 +54269,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケツ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '桀', role: 'phonetic' }
         ],
         examples: [
@@ -54301,7 +54301,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'marquis, feudal lord', vi: 'hầu - tước hầu' },
         onyomi: ['コウ'],
         kunyomi: [],
-        parts: [{ char: '亻', role: 'radical' }],
+        parts: [{ char: '亻', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [
@@ -54331,7 +54331,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'umbrella', vi: 'tản - cái ô' },
         onyomi: ['サン'],
         kunyomi: ['かさ'],
-        parts: [{ char: '人', role: 'radical' }],
+        parts: [{ char: '人', role: 'radical', radical: 9 }],
         examples: [
           {
             parts: [
@@ -54362,7 +54362,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '需', role: 'phonetic' }
         ],
         examples: [
@@ -54395,7 +54395,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュン'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '夋', role: 'phonetic' }
         ],
         examples: [
@@ -54428,7 +54428,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['つぐな.う'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '賞', role: 'phonetic' }
         ],
         examples: [
@@ -54461,7 +54461,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '山', role: 'phonetic' }
         ],
         examples: [
@@ -54494,7 +54494,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タン'],
         kunyomi: ['ただ.し'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '旦', role: 'phonetic' }
         ],
         examples: [
@@ -54537,7 +54537,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: ['ふところ', 'なつ.かしい'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '褱', role: 'phonetic' }
         ],
         examples: [
@@ -54571,7 +54571,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['わずら.う'],
         parts: [
           { char: '串', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -54603,7 +54603,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: [],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '感', role: 'phonetic' }
         ],
         examples: [
@@ -54639,7 +54639,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['うやうや.しい'],
         parts: [
           { char: '共', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -54670,7 +54670,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'congratulate, celebrate', vi: 'khánh - chúc mừng' },
         onyomi: ['ケイ'],
         kunyomi: ['よろこ.び'],
-        parts: [{ char: '心', role: 'radical' }],
+        parts: [{ char: '心', role: 'radical', radical: 61 }],
         examples: [
           {
             parts: [
@@ -54702,7 +54702,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['か.ける'],
         parts: [
           { char: '県', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -54733,7 +54733,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'cordial, kind, earnest', vi: 'khẩn - ân cần' },
         onyomi: ['コン'],
         kunyomi: ['ねんご.ろ'],
-        parts: [{ char: '心', role: 'radical' }],
+        parts: [{ char: '心', role: 'radical', radical: 61 }],
         examples: [
           {
             parts: [
@@ -54765,7 +54765,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['うれ.える'],
         parts: [
           { char: '秋', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -54797,7 +54797,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダ'],
         kunyomi: [],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '墮', role: 'phonetic' }
         ],
         examples: [
@@ -54831,7 +54831,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['こ.りる'],
         parts: [
           { char: '徴', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -54871,7 +54871,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カク'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '亥', role: 'phonetic' }
         ],
         examples: [
@@ -54905,7 +54905,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '官', role: 'phonetic' }
         ],
         examples: [
@@ -54937,7 +54937,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'plant, cultivate', vi: 'tài - trồng' },
         onyomi: ['サイ'],
         kunyomi: [],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -54968,7 +54968,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サン'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '戔', role: 'phonetic' }
         ],
         examples: [
@@ -55001,7 +55001,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['スウ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '区', role: 'phonetic' }
         ],
         examples: [
@@ -55034,7 +55034,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['すぎ'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '彡', role: 'phonetic' }
         ],
         examples: [
@@ -55069,7 +55069,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セキ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '斤', role: 'other' }
         ],
         examples: [
@@ -55102,7 +55102,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '全', role: 'phonetic' }
         ],
         examples: [
@@ -55137,7 +55137,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '曹', role: 'phonetic' }
         ],
         examples: [
@@ -55170,7 +55170,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['たな'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '朋', role: 'phonetic' }
         ],
         examples: [
@@ -55211,7 +55211,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'lacquer, varnish', vi: 'tất - sơn mài' },
         onyomi: ['シツ'],
         kunyomi: ['うるし'],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -55243,7 +55243,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュウ'],
         kunyomi: ['しる'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '十', role: 'phonetic' }
         ],
         examples: [
@@ -55276,7 +55276,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'astringent; hesitate; tasteful', vi: 'sáp - chát; ngập ngừng' },
         onyomi: ['ジュウ'],
         kunyomi: ['しぶ.い'],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -55307,7 +55307,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュク'],
         kunyomi: ['しと.やか'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '叔', role: 'phonetic' }
         ],
         examples: [
@@ -55340,7 +55340,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['わた.る'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '歩', role: 'phonetic' }
         ],
         examples: [
@@ -55373,7 +55373,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョウ'],
         kunyomi: ['きよ.い'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '争', role: 'phonetic' }
         ],
         examples: [
@@ -55406,7 +55406,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: ['つ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '聿', role: 'phonetic' }
         ],
         examples: [
@@ -55443,7 +55443,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゼン'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '斬', role: 'phonetic' }
         ],
         examples: [
@@ -55475,7 +55475,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'calm, peaceful; great', vi: 'thái - an ổn; lớn' },
         onyomi: ['タイ'],
         kunyomi: [],
-        parts: [{ char: '水', role: 'radical' }],
+        parts: [{ char: '水', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -55506,7 +55506,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タク'],
         kunyomi: ['すす.ぐ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '翟', role: 'phonetic' }
         ],
         examples: [
@@ -55548,7 +55548,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エン'],
         kunyomi: ['かき'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '亘', role: 'phonetic' }
         ],
         examples: [
@@ -55581,7 +55581,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン', 'タン'],
         kunyomi: ['た.える'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '甚', role: 'phonetic' }
         ],
         examples: [
@@ -55615,7 +55615,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '孰', role: 'phonetic' },
-          { char: '土', role: 'radical' }
+          { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
           {
@@ -55648,7 +55648,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョウ'],
         kunyomi: [],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '襄', role: 'phonetic' }
         ],
         examples: [
@@ -55684,7 +55684,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '朔', role: 'phonetic' },
-          { char: '土', role: 'radical' }
+          { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
           {
@@ -55716,7 +55716,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fall, degenerate', vi: 'đọa - sa đọa' },
         onyomi: ['ダ'],
         kunyomi: ['お.ちる'],
-        parts: [{ char: '土', role: 'radical' }],
+        parts: [{ char: '土', role: 'radical', radical: 32 }],
         examples: [
           {
             parts: [
@@ -55747,7 +55747,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'mound, hillock, grave', vi: 'trủng - gò, mộ' },
         onyomi: [],
         kunyomi: ['つか'],
-        parts: [{ char: '土', role: 'radical' }],
+        parts: [{ char: '土', role: 'radical', radical: 32 }],
         examples: [
           {
             parts: [
@@ -55779,7 +55779,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['つぼ'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '平', role: 'phonetic' }
         ],
         examples: [
@@ -55812,7 +55812,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バイ'],
         kunyomi: ['つちか.う'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '咅', role: 'phonetic' }
         ],
         examples: [
@@ -55844,7 +55844,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'wall, fence', vi: 'bình - bức tường rào' },
         onyomi: ['ヘイ'],
         kunyomi: [],
-        parts: [{ char: '土', role: 'radical' }],
+        parts: [{ char: '土', role: 'radical', radical: 32 }],
         examples: [
           {
             parts: [
@@ -55883,7 +55883,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エツ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '曷', role: 'phonetic' }
         ],
         examples: [
@@ -55916,7 +55916,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キン'],
         kunyomi: ['つつし.む'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '堇', role: 'phonetic' }
         ],
         examples: [
@@ -55951,7 +55951,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '兼', role: 'phonetic' }
         ],
         examples: [
@@ -55984,7 +55984,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サ'],
         kunyomi: ['いつわ.る'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '乍', role: 'phonetic' }
         ],
         examples: [
@@ -56017,7 +56017,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '公', role: 'phonetic' }
         ],
         examples: [
@@ -56052,7 +56052,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['みことのり'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '召', role: 'phonetic' }
         ],
         examples: [
@@ -56085,7 +56085,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: ['み.る'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '㐱', role: 'phonetic' }
         ],
         examples: [
@@ -56119,7 +56119,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ちか.う'],
         parts: [
           { char: '折', role: 'phonetic' },
-          { char: '言', role: 'radical' }
+          { char: '言', role: 'radical', radical: 149 }
         ],
         examples: [
           {
@@ -56150,7 +56150,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'copy, transcribe', vi: 'đằng - sao chép' },
         onyomi: ['トウ'],
         kunyomi: [],
-        parts: [{ char: '言', role: 'radical' }],
+        parts: [{ char: '言', role: 'radical', radical: 149 }],
         examples: [
           {
             parts: [
@@ -56183,7 +56183,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '普', role: 'phonetic' }
         ],
         examples: [
@@ -56224,7 +56224,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カク'],
         kunyomi: [],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '赫', role: 'phonetic' }
         ],
         examples: [
@@ -56259,7 +56259,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カツ'],
         kunyomi: [],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '曷', role: 'phonetic' }
         ],
         examples: [
@@ -56292,7 +56292,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギン'],
         kunyomi: [],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '今', role: 'phonetic' }
         ],
         examples: [
@@ -56326,7 +56326,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'Wu (ancient China); give', vi: 'ngô - nước Ngô; biếu' },
         onyomi: ['ゴ'],
         kunyomi: ['く.れる'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -56359,7 +56359,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サ'],
         kunyomi: ['そそのか.す'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '夋', role: 'phonetic' }
         ],
         examples: [
@@ -56391,7 +56391,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'heir, succeed', vi: 'tự - kế tự, người nối dõi' },
         onyomi: ['シ'],
         kunyomi: [],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -56423,7 +56423,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['くちびる'],
         parts: [
           { char: '辰', role: 'phonetic' },
-          { char: '口', role: 'radical' }
+          { char: '口', role: 'radical', radical: 30 }
         ],
         examples: [
           {
@@ -56455,7 +56455,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'mourning; loss', vi: 'tang - tang; mất' },
         onyomi: ['ソウ'],
         kunyomi: ['も'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -56486,7 +56486,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: [],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '王', role: 'other' }
         ],
         examples: [
@@ -56519,7 +56519,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユイ', 'イ'],
         kunyomi: ['ただ'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '隹', role: 'phonetic' }
         ],
         examples: [
@@ -56557,7 +56557,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'insert, put in', vi: 'sáp - cắm, chèn' },
         onyomi: ['ソウ'],
         kunyomi: ['さ.す'],
-        parts: [{ char: '扌', role: 'radical' }],
+        parts: [{ char: '扌', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -56588,7 +56588,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['いど.む'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '兆', role: 'phonetic' }
         ],
         examples: [
@@ -56620,7 +56620,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'withdraw, remove', vi: 'triệt - rút, dỡ bỏ' },
         onyomi: ['テツ'],
         kunyomi: [],
-        parts: [{ char: '扌', role: 'radical' }],
+        parts: [{ char: '扌', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -56651,7 +56651,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '荅', role: 'phonetic' }
         ],
         examples: [
@@ -56685,7 +56685,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '巴', role: 'phonetic' }
         ],
         examples: [
@@ -56719,7 +56719,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '皮', role: 'phonetic' }
         ],
         examples: [
@@ -56753,7 +56753,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ'],
         kunyomi: ['たす.ける'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '夫', role: 'phonetic' }
         ],
         examples: [
@@ -56786,7 +56786,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボク'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '菐', role: 'phonetic' }
         ],
         examples: [
@@ -56820,7 +56820,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['さす.る'],
         parts: [
           { char: '麻', role: 'phonetic' },
-          { char: '手', role: 'radical' }
+          { char: '手', role: 'radical', radical: 64 }
         ],
         examples: [
           {
@@ -56853,7 +56853,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['マツ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '末', role: 'phonetic' }
         ],
         examples: [
@@ -56894,7 +56894,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イツ'],
         kunyomi: ['そ.れる'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '兔', role: 'phonetic' }
         ],
         examples: [
@@ -56927,7 +56927,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['かえ.る'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '睘', role: 'phonetic' }
         ],
         examples: [
@@ -56960,7 +56960,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シャ'],
         kunyomi: ['さえぎ.る'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '庶', role: 'phonetic' }
         ],
         examples: [
@@ -56993,7 +56993,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジン'],
         kunyomi: [],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '卂', role: 'phonetic' }
         ],
         examples: [
@@ -57028,7 +57028,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ'],
         kunyomi: ['ゆ.く'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '折', role: 'phonetic' }
         ],
         examples: [
@@ -57061,7 +57061,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: ['うつ.る'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '䙴', role: 'phonetic' }
         ],
         examples: [
@@ -57094,7 +57094,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チク'],
         kunyomi: [],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '豕', role: 'other' }
         ],
         examples: [
@@ -57126,7 +57126,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'relay, convey; gradually', vi: 'đệ - chuyển; dần' },
         onyomi: ['テイ'],
         kunyomi: [],
-        parts: [{ char: '辶', role: 'radical' }],
+        parts: [{ char: '辶', role: 'radical', radical: 162 }],
         examples: [
           {
             parts: [
@@ -57157,7 +57157,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テツ'],
         kunyomi: [],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '失', role: 'phonetic' }
         ],
         examples: [
@@ -57194,7 +57194,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヘン'],
         kunyomi: ['あまね.く'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '扁', role: 'phonetic' }
         ],
         examples: [
@@ -57235,7 +57235,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '貞', role: 'phonetic' }
         ],
         examples: [
@@ -57268,7 +57268,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハク'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '白', role: 'phonetic' }
         ],
         examples: [
@@ -57301,7 +57301,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ブ'],
         kunyomi: ['あなど.る'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '每', role: 'phonetic' }
         ],
         examples: [
@@ -57334,7 +57334,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヘイ'],
         kunyomi: ['あわ.せる'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '并', role: 'phonetic' }
         ],
         examples: [
@@ -57367,7 +57367,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヘン'],
         kunyomi: ['かたよ.る'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '扁', role: 'phonetic' }
         ],
         examples: [
@@ -57400,7 +57400,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '奉', role: 'phonetic' }
         ],
         examples: [
@@ -57433,7 +57433,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボク'],
         kunyomi: ['しもべ'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '菐', role: 'phonetic' }
         ],
         examples: [
@@ -57466,7 +57466,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リョウ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '尞', role: 'phonetic' }
         ],
         examples: [
@@ -57499,7 +57499,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リン'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '侖', role: 'phonetic' }
         ],
         examples: [
@@ -57540,7 +57540,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イン'],
         kunyomi: [],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '因', role: 'phonetic' }
         ],
         examples: [
@@ -57573,7 +57573,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン'],
         kunyomi: ['きら.う', 'いや'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '兼', role: 'phonetic' }
         ],
         examples: [
@@ -57606,7 +57606,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: [],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '辰', role: 'phonetic' }
         ],
         examples: [
@@ -57642,7 +57642,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '爪', role: 'other' },
-          { char: '女', role: 'radical' }
+          { char: '女', role: 'radical', radical: 38 }
         ],
         examples: [
           {
@@ -57674,7 +57674,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チャク'],
         kunyomi: [],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '啇', role: 'phonetic' }
         ],
         examples: [
@@ -57707,7 +57707,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ニン'],
         kunyomi: ['はら.む'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '壬', role: 'phonetic' }
         ],
         examples: [
@@ -57740,7 +57740,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バイ'],
         kunyomi: ['なこうど'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '某', role: 'phonetic' }
         ],
         examples: [
@@ -57773,7 +57773,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒ'],
         kunyomi: ['きさき'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '己', role: 'phonetic' }
         ],
         examples: [
@@ -57810,7 +57810,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['みだ.りに'],
         parts: [
           { char: '亡', role: 'phonetic' },
-          { char: '女', role: 'radical' }
+          { char: '女', role: 'radical', radical: 38 }
         ],
         examples: [
           {
@@ -57850,7 +57850,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キュウ'],
         kunyomi: ['ただ.す'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '丩', role: 'phonetic' }
         ],
         examples: [
@@ -57882,7 +57882,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'cocoon', vi: 'kiển - cái kén' },
         onyomi: ['ケン'],
         kunyomi: ['まゆ'],
-        parts: [{ char: '糸', role: 'radical' }],
+        parts: [{ char: '糸', role: 'radical', radical: 120 }],
         examples: [
           {
             parts: [
@@ -57912,7 +57912,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'search, rope, cord', vi: 'sách - tìm; dây' },
         onyomi: ['サク'],
         kunyomi: [],
-        parts: [{ char: '糸', role: 'radical' }],
+        parts: [{ char: '糸', role: 'radical', radical: 120 }],
         examples: [
           {
             parts: [
@@ -57943,7 +57943,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショ', 'チョ'],
         kunyomi: ['お'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '者', role: 'phonetic' }
         ],
         examples: [
@@ -57976,7 +57976,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '申', role: 'phonetic' }
         ],
         examples: [
@@ -58011,7 +58011,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '韱', role: 'phonetic' }
         ],
         examples: [
@@ -58044,7 +58044,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: ['つむ.ぐ'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '方', role: 'phonetic' }
         ],
         examples: [
@@ -58078,7 +58078,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '田', role: 'phonetic' },
-          { char: '糸', role: 'radical' }
+          { char: '糸', role: 'radical', radical: 120 }
         ],
         examples: [
           {
@@ -58117,7 +58117,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'few; widow', vi: 'quả - ít; góa' },
         onyomi: ['カ'],
         kunyomi: [],
-        parts: [{ char: '宀', role: 'radical' }],
+        parts: [{ char: '宀', role: 'radical', radical: 40 }],
         examples: [
           {
             parts: [
@@ -58147,7 +58147,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'tolerant, generous, relax', vi: 'khoan - khoan dung' },
         onyomi: ['カン'],
         kunyomi: ['くつろ.ぐ'],
-        parts: [{ char: '宀', role: 'radical' }],
+        parts: [{ char: '宀', role: 'radical', radical: 40 }],
         examples: [
           {
             parts: [
@@ -58178,7 +58178,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギ'],
         kunyomi: ['よろ.しい'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '且', role: 'phonetic' }
         ],
         examples: [
@@ -58210,7 +58210,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'manage, superintend, minister', vi: 'tể - cai quản; tể tướng' },
         onyomi: ['サイ'],
         kunyomi: [],
-        parts: [{ char: '宀', role: 'radical' }],
+        parts: [{ char: '宀', role: 'radical', radical: 40 }],
         examples: [
           {
             parts: [
@@ -58241,7 +58241,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['よい'],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '肖', role: 'phonetic' }
         ],
         examples: [
@@ -58274,7 +58274,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'peaceful, calm; rather', vi: 'ninh - yên ổn' },
         onyomi: ['ネイ'],
         kunyomi: ['むし.ろ'],
-        parts: [{ char: '宀', role: 'radical' }],
+        parts: [{ char: '宀', role: 'radical', radical: 40 }],
         examples: [
           {
             parts: [
@@ -58305,7 +58305,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リョウ'],
         kunyomi: [],
         parts: [
-          { char: '宀', role: 'radical' },
+          { char: '宀', role: 'radical', radical: 40 },
           { char: '尞', role: 'phonetic' }
         ],
         examples: [
@@ -58348,7 +58348,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['つ.ける', 'つ.かる'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '責', role: 'phonetic' }
         ],
         examples: [
@@ -58382,7 +58382,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['デイ'],
         kunyomi: ['どろ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '尼', role: 'phonetic' }
         ],
         examples: [
@@ -58415,7 +58415,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ドウ'],
         kunyomi: ['ほら'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '同', role: 'phonetic' }
         ],
         examples: [
@@ -58448,7 +58448,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バク'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '莫', role: 'phonetic' }
         ],
         examples: [
@@ -58481,7 +58481,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フツ'],
         kunyomi: ['わ.く', 'わ.かす'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '弗', role: 'phonetic' }
         ],
         examples: [
@@ -58514,7 +58514,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: ['あわ'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '包', role: 'phonetic' }
         ],
         examples: [
@@ -58547,7 +58547,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リョウ'],
         kunyomi: ['すず.しい', 'すず.む'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '京', role: 'phonetic' }
         ],
         examples: [
@@ -58588,7 +58588,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コク'],
         kunyomi: ['ひど.い'],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '告', role: 'phonetic' }
         ],
         examples: [
@@ -58621,7 +58621,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サク'],
         kunyomi: ['す'],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '乍', role: 'phonetic' }
         ],
         examples: [
@@ -58655,7 +58655,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シャク'],
         kunyomi: ['く.む'],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '勺', role: 'phonetic' }
         ],
         examples: [
@@ -58688,7 +58688,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ'],
         kunyomi: ['むく.いる'],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '州', role: 'phonetic' }
         ],
         examples: [
@@ -58721,7 +58721,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ'],
         kunyomi: ['みにく.い'],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '鬼', role: 'phonetic' }
         ],
         examples: [
@@ -58754,7 +58754,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジョウ'],
         kunyomi: ['かも.す'],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '襄', role: 'phonetic' }
         ],
         examples: [
@@ -58787,7 +58787,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ラク'],
         kunyomi: [],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '各', role: 'phonetic' }
         ],
         examples: [
@@ -58830,7 +58830,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['みつ.ぐ'],
         parts: [
           { char: '工', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -58862,7 +58862,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: [],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '冓', role: 'phonetic' }
         ],
         examples: [
@@ -58895,7 +58895,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['たまわ.る'],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '易', role: 'phonetic' }
         ],
         examples: [
@@ -58927,7 +58927,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'chastity, faithfulness', vi: 'trinh - trung trinh' },
         onyomi: ['テイ'],
         kunyomi: [],
-        parts: [{ char: '貝', role: 'radical' }],
+        parts: [{ char: '貝', role: 'radical', radical: 154 }],
         examples: [
           {
             parts: [
@@ -58958,7 +58958,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バイ'],
         kunyomi: [],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '咅', role: 'phonetic' }
         ],
         examples: [
@@ -58993,7 +58993,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'guest, visitor', vi: 'tân - khách quý' },
         onyomi: ['ヒン'],
         kunyomi: [],
-        parts: [{ char: '貝', role: 'radical' }],
+        parts: [{ char: '貝', role: 'radical', radical: 154 }],
         examples: [
           {
             parts: [
@@ -59024,7 +59024,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ワイ'],
         kunyomi: ['まかな.う'],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '有', role: 'phonetic' }
         ],
         examples: [
@@ -59064,7 +59064,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'go (board game)', vi: 'kỳ - cờ vây' },
         onyomi: ['ゴ'],
         kunyomi: [],
-        parts: [{ char: '石', role: 'radical' }],
+        parts: [{ char: '石', role: 'radical', radical: 112 }],
         examples: [
           {
             parts: [
@@ -59095,7 +59095,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サイ'],
         kunyomi: ['くだ.く'],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '卒', role: 'phonetic' }
         ],
         examples: [
@@ -59128,7 +59128,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: [],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '肖', role: 'phonetic' }
         ],
         examples: [
@@ -59161,7 +59161,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: [],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '焦', role: 'phonetic' }
         ],
         examples: [
@@ -59196,7 +59196,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['みが.く'],
         parts: [
           { char: '麻', role: 'phonetic' },
-          { char: '石', role: 'radical' }
+          { char: '石', role: 'radical', radical: 112 }
         ],
         examples: [
           {
@@ -59228,7 +59228,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リュウ'],
         kunyomi: [],
         parts: [
-          { char: '石', role: 'radical' },
+          { char: '石', role: 'radical', radical: 112 },
           { char: '㐬', role: 'phonetic' }
         ],
         examples: [
@@ -59261,7 +59261,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュウ'],
         kunyomi: [],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '充', role: 'phonetic' }
         ],
         examples: [
@@ -59294,7 +59294,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['つ.る'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '勺', role: 'phonetic' }
         ],
         examples: [
@@ -59330,7 +59330,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハチ'],
         kunyomi: [],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '本', role: 'phonetic' }
         ],
         examples: [
@@ -59365,7 +59365,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['メイ'],
         kunyomi: [],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '名', role: 'phonetic' }
         ],
         examples: [
@@ -59398,7 +59398,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['レイ'],
         kunyomi: ['すず'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '令', role: 'phonetic' }
         ],
         examples: [
@@ -59440,7 +59440,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キン'],
         kunyomi: [],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '囷', role: 'phonetic' }
         ],
         examples: [
@@ -59472,7 +59472,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fragrance; influence', vi: 'huân - hương thơm; cảm hóa' },
         onyomi: ['クン'],
         kunyomi: ['かお.る'],
-        parts: [{ char: '艹', role: 'radical' }],
+        parts: [{ char: '艹', role: 'radical', radical: 140 }],
         examples: [
           {
             parts: [
@@ -59503,7 +59503,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ'],
         kunyomi: ['くき'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '圣', role: 'phonetic' }
         ],
         examples: [
@@ -59536,7 +59536,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'recommend', vi: 'tiến - tiến cử' },
         onyomi: ['セン'],
         kunyomi: ['すす.める'],
-        parts: [{ char: '艹', role: 'radical' }],
+        parts: [{ char: '艹', role: 'radical', radical: 140 }],
         examples: [
           {
             parts: [
@@ -59567,7 +59567,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: [],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '壮', role: 'phonetic' }
         ],
         examples: [
@@ -59600,7 +59600,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: ['も'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '澡', role: 'phonetic' }
         ],
         examples: [
@@ -59633,7 +59633,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エキ'],
         kunyomi: [],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '殳', role: 'phonetic' }
         ],
         examples: [
@@ -59666,7 +59666,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: [],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '正', role: 'phonetic' }
         ],
         examples: [
@@ -59699,7 +59699,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チ'],
         kunyomi: [],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '知', role: 'phonetic' }
         ],
         examples: [
@@ -59732,7 +59732,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユ'],
         kunyomi: ['い.える', 'いや.す'],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '兪', role: 'phonetic' }
         ],
         examples: [
@@ -59765,7 +59765,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リ'],
         kunyomi: [],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '利', role: 'phonetic' }
         ],
         examples: [
@@ -59806,7 +59806,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['いた.む'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '卓', role: 'phonetic' }
         ],
         examples: [
@@ -59840,7 +59840,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['しの.ぶ'],
         parts: [
           { char: '刃', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -59872,7 +59872,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フン'],
         kunyomi: ['いきどお.る'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '賁', role: 'phonetic' }
         ],
         examples: [
@@ -59905,7 +59905,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユ'],
         kunyomi: ['たの.しい'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '兪', role: 'phonetic' }
         ],
         examples: [
@@ -59939,7 +59939,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '攸', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -59971,7 +59971,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カツ'],
         kunyomi: [],
         parts: [
-          { char: '衤', role: 'radical' },
+          { char: '衤', role: 'radical', radical: 145 },
           { char: '曷', role: 'phonetic' }
         ],
         examples: [
@@ -60005,7 +60005,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キン'],
         kunyomi: ['えり'],
         parts: [
-          { char: '衤', role: 'radical' },
+          { char: '衤', role: 'radical', radical: 145 },
           { char: '禁', role: 'phonetic' }
         ],
         examples: [
@@ -60038,7 +60038,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チュウ'],
         kunyomi: [],
         parts: [
-          { char: '衣', role: 'radical' },
+          { char: '衣', role: 'radical', radical: 145 },
           { char: '中', role: 'phonetic' }
         ],
         examples: [
@@ -60070,7 +60070,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'praise, commend', vi: 'bao - khen ngợi' },
         onyomi: ['ホウ'],
         kunyomi: ['ほ.める'],
-        parts: [{ char: '衣', role: 'radical' }],
+        parts: [{ char: '衣', role: 'radical', radical: 145 }],
         examples: [
           {
             parts: [
@@ -60101,7 +60101,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユウ'],
         kunyomi: [],
         parts: [
-          { char: '衤', role: 'radical' },
+          { char: '衤', role: 'radical', radical: 145 },
           { char: '谷', role: 'phonetic' }
         ],
         examples: [
@@ -60134,7 +60134,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['くつ'],
         parts: [
-          { char: '革', role: 'radical' },
+          { char: '革', role: 'radical', radical: 177 },
           { char: '化', role: 'phonetic' }
         ],
         examples: [
@@ -60176,7 +60176,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '岡', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -60209,7 +60209,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '乗', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -60240,7 +60240,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'blade, edge', vi: 'nhận - lưỡi dao' },
         onyomi: ['ジン'],
         kunyomi: ['は', 'やいば'],
-        parts: [{ char: '刀', role: 'radical' }],
+        parts: [{ char: '刀', role: 'radical', radical: 18 }],
         examples: [
           {
             parts: [
@@ -60272,7 +60272,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '咅', role: 'phonetic' },
-          { char: '刂', role: 'radical' }
+          { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
           {
@@ -60306,7 +60306,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['むね'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '東', role: 'phonetic' }
         ],
         examples: [
@@ -60340,7 +60340,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボク'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '卜', role: 'phonetic' }
         ],
         examples: [
@@ -60373,7 +60373,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リュウ'],
         kunyomi: ['やなぎ'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '卯', role: 'phonetic' }
         ],
         examples: [
@@ -60406,7 +60406,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'frame, framework; limit', vi: '(kokuji) - khung' },
         onyomi: [],
         kunyomi: ['わく'],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -60438,7 +60438,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['エン'],
         kunyomi: ['さる'],
         parts: [
-          { char: '犭', role: 'radical' },
+          { char: '犭', role: 'radical', radical: 94 },
           { char: '袁', role: 'phonetic' }
         ],
         examples: [
@@ -60472,7 +60472,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ビョウ'],
         kunyomi: ['ねこ'],
         parts: [
-          { char: '犭', role: 'radical' },
+          { char: '犭', role: 'radical', radical: 94 },
           { char: '苗', role: 'phonetic' }
         ],
         examples: [
@@ -60513,7 +60513,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['スイ'],
         kunyomi: [],
         parts: [
-          { char: '目', role: 'radical' },
+          { char: '目', role: 'radical', radical: 109 },
           { char: '垂', role: 'phonetic' }
         ],
         examples: [
@@ -60546,7 +60546,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['なが.める'],
         parts: [
-          { char: '目', role: 'radical' },
+          { char: '目', role: 'radical', radical: 109 },
           { char: '兆', role: 'phonetic' }
         ],
         examples: [
@@ -60580,7 +60580,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '叔', role: 'phonetic' },
-          { char: '目', role: 'radical' }
+          { char: '目', role: 'radical', radical: 109 }
         ],
         examples: [
           {
@@ -60613,7 +60613,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '亡', role: 'phonetic' },
-          { char: '目', role: 'radical' }
+          { char: '目', role: 'radical', radical: 109 }
         ],
         examples: [
           {
@@ -60646,7 +60646,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '止', role: 'phonetic' },
-          { char: '肉', role: 'radical' }
+          { char: '肉', role: 'radical', radical: 130 }
         ],
         examples: [
           {
@@ -60679,7 +60679,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '支', role: 'phonetic' }
         ],
         examples: [
@@ -60714,7 +60714,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '小', role: 'other' },
-          { char: '肉', role: 'radical' }
+          { char: '肉', role: 'radical', radical: 130 }
         ],
         examples: [
           {
@@ -60747,7 +60747,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['はだ'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '几', role: 'phonetic' }
         ],
         examples: [
@@ -60779,7 +60779,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'offer, present, dedicate', vi: 'hiến - dâng, cống hiến' },
         onyomi: ['ケン', 'コン'],
         kunyomi: [],
-        parts: [{ char: '犬', role: 'radical' }],
+        parts: [{ char: '犬', role: 'radical', radical: 94 }],
         examples: [
           {
             parts: [
@@ -60810,7 +60810,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユウ'],
         kunyomi: ['なお'],
         parts: [
-          { char: '犭', role: 'radical' },
+          { char: '犭', role: 'radical', radical: 94 },
           { char: '酋', role: 'phonetic' }
         ],
         examples: [
@@ -60855,7 +60855,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ブン'],
         kunyomi: ['か'],
         parts: [
-          { char: '虫', role: 'radical' },
+          { char: '虫', role: 'radical', radical: 142 },
           { char: '文', role: 'phonetic' }
         ],
         examples: [
@@ -60890,7 +60890,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'firefly', vi: 'huỳnh - đom đóm' },
         onyomi: ['ケイ'],
         kunyomi: ['ほたる'],
-        parts: [{ char: '虫', role: 'radical' }],
+        parts: [{ char: '虫', role: 'radical', radical: 142 }],
         examples: [
           {
             parts: [
@@ -60923,7 +60923,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジャ', 'ダ'],
         kunyomi: ['へび'],
         parts: [
-          { char: '虫', role: 'radical' },
+          { char: '虫', role: 'radical', radical: 142 },
           { char: '它', role: 'phonetic' }
         ],
         examples: [
@@ -60955,7 +60955,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'melt, dissolve; finance', vi: 'dung - tan chảy; tài chính' },
         onyomi: ['ユウ'],
         kunyomi: ['と.ける'],
-        parts: [{ char: '虫', role: 'radical' }],
+        parts: [{ char: '虫', role: 'radical', radical: 142 }],
         examples: [
           {
             parts: [
@@ -60987,7 +60987,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かたく.な'],
         parts: [
           { char: '元', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -61021,7 +61021,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '㬎', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -61055,7 +61055,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '分', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -61087,7 +61087,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'frequently, repeatedly', vi: 'tần - thường xuyên' },
         onyomi: ['ヒン'],
         kunyomi: ['しき.りに'],
-        parts: [{ char: '頁', role: 'radical' }],
+        parts: [{ char: '頁', role: 'radical', radical: 181 }],
         examples: [
           {
             parts: [
@@ -61118,7 +61118,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イン'],
         kunyomi: [],
         parts: [
-          { char: '音', role: 'radical' },
+          { char: '音', role: 'radical', radical: 180 },
           { char: '員', role: 'phonetic' }
         ],
         examples: [
@@ -61150,7 +61150,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'hemp, flax; numb', vi: 'ma - cây gai; tê' },
         onyomi: ['マ'],
         kunyomi: ['あさ'],
-        parts: [{ char: '麻', role: 'radical' }],
+        parts: [{ char: '麻', role: 'radical', radical: 200 }],
         examples: [
           {
             parts: [
@@ -61188,7 +61188,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'uncle/aunt (younger than parent)', vi: 'thúc - chú, cô' },
         onyomi: ['シュク'],
         kunyomi: [],
-        parts: [{ char: '又', role: 'radical' }],
+        parts: [{ char: '又', role: 'radical', radical: 29 }],
         examples: [
           {
             parts: [
@@ -61218,7 +61218,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'describe, narrate; confer', vi: 'tự - trần thuật; phong' },
         onyomi: ['ジョ'],
         kunyomi: [],
-        parts: [{ char: '又', role: 'radical' }],
+        parts: [{ char: '又', role: 'radical', radical: 29 }],
         examples: [
           {
             parts: [
@@ -61249,7 +61249,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['ほり'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '屈', role: 'phonetic' }
         ],
         examples: [
@@ -61282,7 +61282,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'base (baseball); fort', vi: 'lũy - gôn (bóng chày); lũy' },
         onyomi: ['ルイ'],
         kunyomi: [],
-        parts: [{ char: '土', role: 'radical' }],
+        parts: [{ char: '土', role: 'radical', radical: 32 }],
         examples: [
           {
             parts: [
@@ -61313,7 +61313,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['すす.める'],
         parts: [
-          { char: '大', role: 'radical' },
+          { char: '大', role: 'radical', radical: 37 },
           { char: '将', role: 'phonetic' }
         ],
         examples: [
@@ -61346,7 +61346,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'run, rush; free', vi: 'bôn - chạy vội; phóng túng' },
         onyomi: ['ホン'],
         kunyomi: [],
-        parts: [{ char: '大', role: 'radical' }],
+        parts: [{ char: '大', role: 'radical', radical: 37 }],
         examples: [
           {
             parts: [
@@ -61377,7 +61377,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ニ'],
         kunyomi: ['あま'],
         parts: [
-          { char: '尸', role: 'radical' },
+          { char: '尸', role: 'radical', radical: 44 },
           { char: '匕', role: 'other' }
         ],
         examples: [
@@ -61410,7 +61410,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'put on (footwear); carry out', vi: 'lý - đi (giày); thực hiện' },
         onyomi: ['リ'],
         kunyomi: ['は.く'],
-        parts: [{ char: '尸', role: 'radical' }],
+        parts: [{ char: '尸', role: 'radical', radical: 44 }],
         examples: [
           {
             parts: [
@@ -61441,7 +61441,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['スウ'],
         kunyomi: ['あが.める'],
         parts: [
-          { char: '山', role: 'radical' },
+          { char: '山', role: 'radical', radical: 46 },
           { char: '宗', role: 'phonetic' }
         ],
         examples: [
@@ -61474,7 +61474,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['みさき'],
         parts: [
-          { char: '山', role: 'radical' },
+          { char: '山', role: 'radical', radical: 46 },
           { char: '甲', role: 'phonetic' }
         ],
         examples: [
@@ -61507,7 +61507,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'commander, general', vi: 'suý - thống soái' },
         onyomi: ['スイ'],
         kunyomi: [],
-        parts: [{ char: '巾', role: 'radical' }],
+        parts: [{ char: '巾', role: 'radical', radical: 50 }],
         examples: [
           {
             parts: [
@@ -61547,7 +61547,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '亥', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -61584,7 +61584,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['いさお'],
         parts: [
           { char: '熏', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -61617,7 +61617,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '束', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -61648,7 +61648,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'commoners; illegitimate', vi: 'thứ - dân thường; con thứ' },
         onyomi: ['ショ'],
         kunyomi: [],
-        parts: [{ char: '广', role: 'radical' }],
+        parts: [{ char: '广', role: 'radical', radical: 53 }],
         examples: [
           {
             parts: [
@@ -61679,7 +61679,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハイ'],
         kunyomi: ['すた.れる'],
         parts: [
-          { char: '广', role: 'radical' },
+          { char: '广', role: 'radical', radical: 53 },
           { char: '発', role: 'phonetic' }
         ],
         examples: [
@@ -61711,7 +61711,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'ordinary, mediocre', vi: 'dung - tầm thường' },
         onyomi: ['ヨウ'],
         kunyomi: [],
-        parts: [{ char: '广', role: 'radical' }],
+        parts: [{ char: '广', role: 'radical', radical: 53 }],
         examples: [
           {
             parts: [
@@ -61742,7 +61742,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュン'],
         kunyomi: [],
         parts: [
-          { char: '彳', role: 'radical' },
+          { char: '彳', role: 'radical', radical: 60 },
           { char: '盾', role: 'phonetic' }
         ],
         examples: [
@@ -61776,7 +61776,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'penetrate, be thorough', vi: 'triệt - thấu suốt' },
         onyomi: ['テツ'],
         kunyomi: [],
-        parts: [{ char: '彳', role: 'radical' }],
+        parts: [{ char: '彳', role: 'radical', radical: 60 }],
         examples: [
           {
             parts: [
@@ -61807,7 +61807,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゲン'],
         kunyomi: ['つる'],
         parts: [
-          { char: '弓', role: 'radical' },
+          { char: '弓', role: 'radical', radical: 57 },
           { char: '玄', role: 'phonetic' }
         ],
         examples: [
@@ -61841,7 +61841,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'condole, mourn', vi: 'điếu - viếng, chia buồn' },
         onyomi: ['チョウ'],
         kunyomi: ['とむら.う'],
-        parts: [{ char: '弓', role: 'radical' }],
+        parts: [{ char: '弓', role: 'radical', radical: 57 }],
         examples: [
           {
             parts: [
@@ -61880,7 +61880,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キン'],
         kunyomi: ['こと'],
         parts: [
-          { char: '王', role: 'radical' },
+          { char: '王', role: 'radical', radical: 96 },
           { char: '今', role: 'phonetic' }
         ],
         examples: [
@@ -61912,7 +61912,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'imperial seal', vi: 'tỷ - ấn ngọc của vua' },
         onyomi: ['ジ'],
         kunyomi: [],
-        parts: [{ char: '玉', role: 'radical' }],
+        parts: [{ char: '玉', role: 'radical', radical: 96 }],
         examples: [
           {
             parts: [
@@ -61943,7 +61943,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュ'],
         kunyomi: ['たま'],
         parts: [
-          { char: '王', role: 'radical' },
+          { char: '王', role: 'radical', radical: 96 },
           { char: '朱', role: 'phonetic' }
         ],
         examples: [
@@ -61976,7 +61976,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['わざわい'],
         parts: [
-          { char: '礻', role: 'radical' },
+          { char: '礻', role: 'radical', radical: 113 },
           { char: '咼', role: 'phonetic' }
         ],
         examples: [
@@ -62009,7 +62009,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: [],
         parts: [
-          { char: '礻', role: 'radical' },
+          { char: '礻', role: 'radical', radical: 113 },
           { char: '羊', role: 'phonetic' }
         ],
         examples: [
@@ -62043,7 +62043,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゼン'],
         kunyomi: [],
         parts: [
-          { char: '礻', role: 'radical' },
+          { char: '礻', role: 'radical', radical: 113 },
           { char: '単', role: 'phonetic' }
         ],
         examples: [
@@ -62077,7 +62077,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['かせ.ぐ'],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '家', role: 'phonetic' }
         ],
         examples: [
@@ -62111,7 +62111,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソ'],
         kunyomi: [],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '且', role: 'phonetic' }
         ],
         examples: [
@@ -62144,7 +62144,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チツ'],
         kunyomi: [],
         parts: [
-          { char: '禾', role: 'radical' },
+          { char: '禾', role: 'radical', radical: 115 },
           { char: '失', role: 'phonetic' }
         ],
         examples: [
@@ -62177,7 +62177,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'kiln, furnace', vi: 'diêu - lò nung' },
         onyomi: ['ヨウ'],
         kunyomi: ['かま'],
-        parts: [{ char: '穴', role: 'radical' }],
+        parts: [{ char: '穴', role: 'radical', radical: 116 }],
         examples: [
           {
             parts: [
@@ -62216,7 +62216,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キュウ'],
         kunyomi: ['きわ.める'],
         parts: [
-          { char: '穴', role: 'radical' },
+          { char: '穴', role: 'radical', radical: 116 },
           { char: '躬', role: 'phonetic' }
         ],
         examples: [
@@ -62249,7 +62249,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セツ'],
         kunyomi: [],
         parts: [
-          { char: '穴', role: 'radical' },
+          { char: '穴', role: 'radical', radical: 116 },
           { char: '切', role: 'phonetic' }
         ],
         examples: [
@@ -62282,7 +62282,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: [],
         parts: [
-          { char: '舟', role: 'radical' },
+          { char: '舟', role: 'radical', radical: 137 },
           { char: '監', role: 'phonetic' }
         ],
         examples: [
@@ -62315,7 +62315,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: [],
         parts: [
-          { char: '舟', role: 'radical' },
+          { char: '舟', role: 'radical', radical: 137 },
           { char: '廷', role: 'phonetic' }
         ],
         examples: [
@@ -62349,7 +62349,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハク'],
         kunyomi: [],
         parts: [
-          { char: '舟', role: 'radical' },
+          { char: '舟', role: 'radical', radical: 137 },
           { char: '白', role: 'phonetic' }
         ],
         examples: [
@@ -62382,7 +62382,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: ['おちい.る'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '臽', role: 'phonetic' }
         ],
         examples: [
@@ -62415,7 +62415,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['グウ'],
         kunyomi: ['すみ'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '禺', role: 'phonetic' }
         ],
         examples: [
@@ -62448,7 +62448,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ'],
         kunyomi: ['つ.ける'],
         parts: [
-          { char: '阝', role: 'radical' },
+          { char: '阝', role: 'radical', radical: 170 },
           { char: '付', role: 'phonetic' }
         ],
         examples: [
@@ -62480,7 +62480,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'leisure, quiet', vi: 'nhàn - nhàn rỗi' },
         onyomi: ['カン'],
         kunyomi: [],
-        parts: [{ char: '門', role: 'radical' }],
+        parts: [{ char: '門', role: 'radical', radical: 169 }],
         examples: [
           {
             parts: [
@@ -62511,7 +62511,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バツ'],
         kunyomi: [],
         parts: [
-          { char: '門', role: 'radical' },
+          { char: '門', role: 'radical', radical: 169 },
           { char: '伐', role: 'phonetic' }
         ],
         examples: [
@@ -62551,7 +62551,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'can, tin', vi: 'phữu - lon, hộp' },
         onyomi: ['カン'],
         kunyomi: [],
-        parts: [{ char: '缶', role: 'radical' }],
+        parts: [{ char: '缶', role: 'radical', radical: 121 }],
         examples: [
           {
             parts: [
@@ -62582,7 +62582,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: [],
         parts: [
-          { char: '米', role: 'radical' },
+          { char: '米', role: 'radical', radical: 119 },
           { char: '庄', role: 'phonetic' }
         ],
         examples: [
@@ -62615,7 +62615,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'solemn, quietly', vi: 'túc - nghiêm túc' },
         onyomi: ['シュク'],
         kunyomi: [],
-        parts: [{ char: '聿', role: 'radical' }],
+        parts: [{ char: '聿', role: 'radical', radical: 129 }],
         examples: [
           {
             parts: [
@@ -62645,7 +62645,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'furrow, ridge (in a field)', vi: 'mẫu - luống (ruộng)' },
         onyomi: ['ボウ'],
         kunyomi: ['うね', 'せ'],
-        parts: [{ char: '田', role: 'radical' }],
+        parts: [{ char: '田', role: 'radical', radical: 102 }],
         examples: [
           {
             parts: [
@@ -62677,7 +62677,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒ'],
         kunyomi: ['とびら'],
         parts: [
-          { char: '戸', role: 'radical' },
+          { char: '戸', role: 'radical', radical: 63 },
           { char: '非', role: 'phonetic' }
         ],
         examples: [
@@ -62709,7 +62709,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'return, go back', vi: 'lệ - trở lại' },
         onyomi: ['レイ'],
         kunyomi: ['もど.す', 'もど.る'],
-        parts: [{ char: '戸', role: 'radical' }],
+        parts: [{ char: '戸', role: 'radical', radical: 63 }],
         examples: [
           {
             parts: [
@@ -62743,7 +62743,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヒ'],
         kunyomi: [],
         parts: [
-          { char: '罒', role: 'radical' },
+          { char: '罒', role: 'radical', radical: 122 },
           { char: '能', role: 'phonetic' }
         ],
         examples: [
@@ -62777,7 +62777,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'gauze, net; arrange', vi: 'la - lụa mỏng; bày ra' },
         onyomi: ['ラ'],
         kunyomi: [],
-        parts: [{ char: '罒', role: 'radical' }],
+        parts: [{ char: '罒', role: 'radical', radical: 122 }],
         examples: [
           {
             parts: [
@@ -62809,7 +62809,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fear, apprehension', vi: 'ngu - lo ngại' },
         onyomi: ['グ'],
         kunyomi: ['おそれ'],
-        parts: [{ char: '虍', role: 'radical' }],
+        parts: [{ char: '虍', role: 'radical', radical: 141 }],
         examples: [
           {
             parts: [{ text: '虞', reading: 'おそれ' }],
@@ -62836,7 +62836,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'captive, prisoner', vi: 'lỗ - tù binh' },
         onyomi: ['リョ'],
         kunyomi: ['とりこ'],
-        parts: [{ char: '虍', role: 'radical' }],
+        parts: [{ char: '虍', role: 'radical', radical: 141 }],
         examples: [
           {
             parts: [
@@ -62871,7 +62871,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'moreover, and', vi: 'thả - vả lại' },
         onyomi: ['ショ'],
         kunyomi: ['か.つ'],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [
@@ -62902,7 +62902,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'third (in a series); grade C', vi: 'bính - hạng ba' },
         onyomi: ['ヘイ'],
         kunyomi: ['ひのえ'],
-        parts: [{ char: '一', role: 'radical' }],
+        parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
             parts: [
@@ -62933,7 +62933,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'receive, enjoy', vi: 'hưởng - hưởng thụ' },
         onyomi: ['キョウ'],
         kunyomi: ['う.ける'],
-        parts: [{ char: '亠', role: 'radical' }],
+        parts: [{ char: '亠', role: 'radical', radical: 8 }],
         examples: [
           {
             parts: [
@@ -62964,7 +62964,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: [],
         parts: [
-          { char: '亠', role: 'radical' },
+          { char: '亠', role: 'radical', radical: 8 },
           { char: '丁', role: 'phonetic' }
         ],
         examples: [
@@ -62997,7 +62997,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'concave, hollow', vi: 'ao - lõm' },
         onyomi: ['オウ'],
         kunyomi: ['くぼ.む'],
-        parts: [{ char: '凵', role: 'radical' }],
+        parts: [{ char: '凵', role: 'radical', radical: 17 }],
         examples: [
           {
             parts: [
@@ -63027,7 +63027,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'convex, protruding', vi: 'đột - lồi' },
         onyomi: ['トツ'],
         kunyomi: [],
-        parts: [{ char: '凵', role: 'radical' }],
+        parts: [{ char: '凵', role: 'radical', radical: 17 }],
         examples: [
           {
             parts: [
@@ -63057,7 +63057,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'supremacy, hegemony', vi: 'bá - bá quyền' },
         onyomi: ['ハ'],
         kunyomi: [],
-        parts: [{ char: '襾', role: 'radical' }],
+        parts: [{ char: '襾', role: 'radical', radical: 146 }],
         examples: [
           {
             parts: [
@@ -63087,7 +63087,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'extremely, intense', vi: 'thậm - rất, quá mức' },
         onyomi: ['ジン'],
         kunyomi: ['はなは.だ'],
-        parts: [{ char: '甘', role: 'radical' }],
+        parts: [{ char: '甘', role: 'radical', radical: 99 }],
         examples: [
           {
             parts: [
@@ -63117,7 +63117,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'still, esteem, furthermore', vi: 'thượng - còn; chuộng' },
         onyomi: ['ショウ'],
         kunyomi: ['なお'],
-        parts: [{ char: '小', role: 'radical' }],
+        parts: [{ char: '小', role: 'radical', radical: 42 }],
         examples: [
           {
             parts: [
@@ -63149,7 +63149,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '章', role: 'phonetic' },
-          { char: '彡', role: 'radical' }
+          { char: '彡', role: 'radical', radical: 59 }
         ],
         examples: [
           {
@@ -63189,7 +63189,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sub-, second; Asia', vi: 'á - thứ; châu Á' },
         onyomi: ['ア'],
         kunyomi: [],
-        parts: [{ char: '二', role: 'radical' }],
+        parts: [{ char: '二', role: 'radical', radical: 7 }],
         examples: [
           {
             parts: [
@@ -63220,7 +63220,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'military officer rank', vi: 'úy - cấp úy' },
         onyomi: ['イ'],
         kunyomi: [],
-        parts: [{ char: '寸', role: 'radical' }],
+        parts: [{ char: '寸', role: 'radical', radical: 41 }],
         examples: [
           {
             parts: [
@@ -63252,7 +63252,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おきな'],
         parts: [
           { char: '公', role: 'phonetic' },
-          { char: '羽', role: 'radical' }
+          { char: '羽', role: 'radical', radical: 124 }
         ],
         examples: [
           {
@@ -63285,7 +63285,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'shell, husk, crust', vi: 'xác - vỏ' },
         onyomi: ['カク'],
         kunyomi: ['から'],
-        parts: [{ char: '殳', role: 'radical' }],
+        parts: [{ char: '殳', role: 'radical', radical: 79 }],
         examples: [
           {
             parts: [
@@ -63316,7 +63316,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カツ'],
         kunyomi: [],
         parts: [
-          { char: '車', role: 'radical' },
+          { char: '車', role: 'radical', radical: 159 },
           { char: '害', role: 'phonetic' }
         ],
         examples: [
@@ -63348,7 +63348,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'article, clause; goodwill', vi: 'khoản - điều khoản' },
         onyomi: ['カン'],
         kunyomi: [],
-        parts: [{ char: '欠', role: 'radical' }],
+        parts: [{ char: '欠', role: 'radical', radical: 76 }],
         examples: [
           {
             parts: [
@@ -63379,7 +63379,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キ'],
         kunyomi: ['う.える'],
         parts: [
-          { char: '飠', role: 'radical' },
+          { char: '飠', role: 'radical', radical: 184 },
           { char: '几', role: 'phonetic' }
         ],
         examples: [
@@ -63412,7 +63412,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ'],
         kunyomi: ['た.める'],
         parts: [
-          { char: '矢', role: 'radical' },
+          { char: '矢', role: 'radical', radical: 111 },
           { char: '喬', role: 'phonetic' }
         ],
         examples: [
@@ -63445,7 +63445,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギョウ'],
         kunyomi: ['あかつき'],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '尭', role: 'phonetic' }
         ],
         examples: [
@@ -63477,7 +63477,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'balance, weigh', vi: 'hành - cân bằng' },
         onyomi: ['コウ'],
         kunyomi: [],
-        parts: [{ char: '行', role: 'radical' }],
+        parts: [{ char: '行', role: 'radical', radical: 144 }],
         examples: [
           {
             parts: [
@@ -63508,7 +63508,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'insect; elder brother', vi: 'côn - côn trùng' },
         onyomi: ['コン'],
         kunyomi: [],
-        parts: [{ char: '日', role: 'radical' }],
+        parts: [{ char: '日', role: 'radical', radical: 72 }],
         examples: [
           {
             parts: [
@@ -63548,7 +63548,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'purification; study room', vi: 'trai - phòng đọc; trai giới' },
         onyomi: ['サイ'],
         kunyomi: [],
-        parts: [{ char: '文', role: 'radical' }],
+        parts: [{ char: '文', role: 'radical', radical: 67 }],
         examples: [
           {
             parts: [
@@ -63578,7 +63578,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'peerage, court rank', vi: 'tước - tước vị' },
         onyomi: ['シャク'],
         kunyomi: [],
-        parts: [{ char: '爪', role: 'radical' }],
+        parts: [{ char: '爪', role: 'radical', radical: 87 }],
         examples: [
           {
             parts: [
@@ -63608,7 +63608,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'prisoner, capture', vi: 'tù - tù nhân' },
         onyomi: ['シュウ'],
         kunyomi: [],
-        parts: [{ char: '囗', role: 'radical' }],
+        parts: [{ char: '囗', role: 'radical', radical: 31 }],
         examples: [
           {
             parts: [
@@ -63640,7 +63640,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'smell, stink', vi: 'khứu - mùi hôi' },
         onyomi: ['シュウ'],
         kunyomi: ['くさ.い'],
-        parts: [{ char: '自', role: 'radical' }],
+        parts: [{ char: '自', role: 'radical', radical: 132 }],
         examples: [
           {
             parts: [
@@ -63670,7 +63670,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fill, allot, sufficient', vi: 'sung - bổ sung; đầy đủ' },
         onyomi: ['ジュウ'],
         kunyomi: ['あ.てる'],
-        parts: [{ char: '儿', role: 'radical' }],
+        parts: [{ char: '儿', role: 'radical', radical: 10 }],
         examples: [
           {
             parts: [
@@ -63700,7 +63700,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'quasi-, associate; ratify', vi: 'chuẩn - phó, tương đương' },
         onyomi: ['ジュン'],
         kunyomi: [],
-        parts: [{ char: '冫', role: 'radical' }],
+        parts: [{ char: '冫', role: 'radical', radical: 15 }],
         examples: [
           {
             parts: [
@@ -63732,7 +63732,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジュン'],
         kunyomi: [],
         parts: [
-          { char: '歹', role: 'radical' },
+          { char: '歹', role: 'radical', radical: 78 },
           { char: '旬', role: 'phonetic' }
         ],
         examples: [
@@ -63764,7 +63764,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sho (unit ~1.8L); measuring box', vi: 'thăng - đấu đong' },
         onyomi: ['ショウ'],
         kunyomi: ['ます'],
-        parts: [{ char: '十', role: 'radical' }],
+        parts: [{ char: '十', role: 'radical', radical: 24 }],
         examples: [
           {
             parts: [
@@ -63794,7 +63794,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'even, uniform, all together', vi: 'tề - đều, đồng loạt' },
         onyomi: ['セイ'],
         kunyomi: ['そろ.う'],
-        parts: [{ char: '文', role: 'radical' }],
+        parts: [{ char: '文', role: 'radical', radical: 67 }],
         examples: [
           {
             parts: [
@@ -63824,7 +63824,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'rotate, turn, return', vi: 'toàn - xoay' },
         onyomi: ['セン'],
         kunyomi: [],
-        parts: [{ char: '方', role: 'radical' }],
+        parts: [{ char: '方', role: 'radical', radical: 70 }],
         examples: [
           {
             parts: [
@@ -63855,7 +63855,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: ['ふ.む'],
         parts: [
-          { char: '⻊', role: 'radical' },
+          { char: '⻊', role: 'radical', radical: 157 },
           { char: '戔', role: 'phonetic' }
         ],
         examples: [
@@ -63897,7 +63897,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソ'],
         kunyomi: ['うと.い'],
         parts: [
-          { char: '疋', role: 'radical' },
+          { char: '疋', role: 'radical', radical: 103 },
           { char: '束', role: 'phonetic' }
         ],
         examples: [
@@ -63931,7 +63931,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '爿', role: 'phonetic' },
-          { char: '士', role: 'radical' }
+          { char: '士', role: 'radical', radical: 33 }
         ],
         examples: [
           {
@@ -63962,7 +63962,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'comrade; NCO rank', vi: 'tào - hạ sĩ quan' },
         onyomi: ['ソウ'],
         kunyomi: [],
-        parts: [{ char: '曰', role: 'radical' }],
+        parts: [{ char: '曰', role: 'radical', radical: 73 }],
         examples: [
           {
             parts: [
@@ -63993,7 +63993,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: ['しも'],
         parts: [
-          { char: '雨', role: 'radical' },
+          { char: '雨', role: 'radical', radical: 173 },
           { char: '相', role: 'phonetic' }
         ],
         examples: [
@@ -64026,7 +64026,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダ'],
         kunyomi: [],
         parts: [
-          { char: '馬', role: 'radical' },
+          { char: '馬', role: 'radical', radical: 187 },
           { char: '太', role: 'phonetic' }
         ],
         examples: [
@@ -64058,7 +64058,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'We (imperial first person)', vi: 'trẫm - trẫm' },
         onyomi: ['チン'],
         kunyomi: [],
-        parts: [{ char: '月', role: 'radical' }],
+        parts: [{ char: '月', role: 'radical', radical: 74 }],
         examples: [
           {
             parts: [{ text: '朕', reading: 'ちん' }],
@@ -64087,7 +64087,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'court (of law/palace)', vi: 'đình - triều đình; tòa' },
         onyomi: ['テイ'],
         kunyomi: [],
-        parts: [{ char: '廴', role: 'radical' }],
+        parts: [{ char: '廴', role: 'radical', radical: 54 }],
         examples: [
           {
             parts: [
@@ -64119,7 +64119,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['やしき'],
         parts: [
           { char: '氐', role: 'phonetic' },
-          { char: '邑', role: 'radical' }
+          { char: '邑', role: 'radical', radical: 163 }
         ],
         examples: [
           {
@@ -64151,7 +64151,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['トウ'],
         kunyomi: ['つつ'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '同', role: 'phonetic' }
         ],
         examples: [
@@ -64184,7 +64184,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'rise, soar (prices)', vi: 'đằng - tăng vọt' },
         onyomi: ['トウ'],
         kunyomi: [],
-        parts: [{ char: '馬', role: 'radical' }],
+        parts: [{ char: '馬', role: 'radical', radical: 187 }],
         examples: [
           {
             parts: [
@@ -64214,7 +64214,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'station troops, encamp', vi: 'đồn - đóng quân' },
         onyomi: ['トン'],
         kunyomi: [],
-        parts: [{ char: '屮', role: 'radical' }],
+        parts: [{ char: '屮', role: 'radical', radical: 45 }],
         examples: [
           {
             parts: [
@@ -64252,7 +64252,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'soft, flexible', vi: 'nhuyễn - mềm' },
         onyomi: ['ナン'],
         kunyomi: ['やわ.らか'],
-        parts: [{ char: '車', role: 'radical' }],
+        parts: [{ char: '車', role: 'radical', radical: 159 }],
         examples: [
           {
             parts: [
@@ -64283,7 +64283,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン', 'ボン'],
         kunyomi: ['わずら.う'],
         parts: [
-          { char: '火', role: 'radical' },
+          { char: '火', role: 'radical', radical: 86 },
           { char: '頁', role: 'phonetic' }
         ],
         examples: [
@@ -64317,7 +64317,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '并', role: 'phonetic' },
-          { char: '瓦', role: 'radical' }
+          { char: '瓦', role: 'radical', radical: 98 }
         ],
         examples: [
           {
@@ -64349,7 +64349,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フン'],
         kunyomi: [],
         parts: [
-          { char: '雨', role: 'radical' },
+          { char: '雨', role: 'radical', radical: 173 },
           { char: '分', role: 'phonetic' }
         ],
         examples: [
@@ -64387,7 +64387,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ぬさ'],
         parts: [
           { char: '敝', role: 'phonetic' },
-          { char: '巾', role: 'radical' }
+          { char: '巾', role: 'radical', radical: 50 }
         ],
         examples: [
           {
@@ -64421,7 +64421,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '敝', role: 'phonetic' },
-          { char: '廾', role: 'radical' }
+          { char: '廾', role: 'radical', radical: 55 }
         ],
         examples: [
           {
@@ -64453,7 +64453,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['モウ', 'コウ'],
         kunyomi: [],
         parts: [
-          { char: '耒', role: 'radical' },
+          { char: '耒', role: 'radical', radical: 127 },
           { char: '毛', role: 'phonetic' }
         ],
         examples: [
@@ -64486,7 +64486,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'misfortune, calamity', vi: 'ách - tai ương' },
         onyomi: ['ヤク'],
         kunyomi: [],
-        parts: [{ char: '厂', role: 'radical' }],
+        parts: [{ char: '厂', role: 'radical', radical: 27 }],
         examples: [
           {
             parts: [
@@ -64517,7 +64517,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユ'],
         kunyomi: ['さと.す'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '兪', role: 'phonetic' }
         ],
         examples: [
@@ -64549,7 +64549,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'dragon', vi: 'long - rồng' },
         onyomi: ['リュウ'],
         kunyomi: ['たつ'],
-        parts: [{ char: '立', role: 'radical' }],
+        parts: [{ char: '立', role: 'radical', radical: 117 }],
         examples: [
           {
             parts: [
@@ -64591,7 +64591,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イン'],
         kunyomi: ['むせ.ぶ'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '因', role: 'phonetic' }
         ],
         examples: [
@@ -64624,7 +64624,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バイ'],
         kunyomi: ['うた'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '貝', role: 'phonetic' }
         ],
         examples: [
@@ -64657,7 +64657,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キュウ'],
         kunyomi: ['か.ぐ'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '臭', role: 'phonetic' }
         ],
         examples: [
@@ -64691,7 +64691,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['のど'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '侯', role: 'phonetic' }
         ],
         examples: [
@@ -64723,7 +64723,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'scold, rebuke', vi: 'sất - quở mắng' },
         onyomi: ['シツ'],
         kunyomi: ['しか.る'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -64753,7 +64753,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'curse, spell', vi: 'chú - nguyền rủa; bùa chú' },
         onyomi: ['ジュ'],
         kunyomi: ['のろ.う'],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -64784,7 +64784,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ダ'],
         kunyomi: ['つば'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '垂', role: 'phonetic' }
         ],
         examples: [
@@ -64817,7 +64817,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['あざけ.る'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '朝', role: 'phonetic' }
         ],
         examples: [
@@ -64850,7 +64850,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホ'],
         kunyomi: [],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '甫', role: 'phonetic' }
         ],
         examples: [
@@ -64884,7 +64884,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユ'],
         kunyomi: ['たと.える'],
         parts: [
-          { char: '口', role: 'radical' },
+          { char: '口', role: 'radical', radical: 30 },
           { char: '兪', role: 'phonetic' }
         ],
         examples: [
@@ -64916,7 +64916,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'spine; musical pitch', vi: 'lữ - xương sống; luật âm' },
         onyomi: ['ロ'],
         kunyomi: [],
-        parts: [{ char: '口', role: 'radical' }],
+        parts: [{ char: '口', role: 'radical', radical: 30 }],
         examples: [
           {
             parts: [
@@ -64955,7 +64955,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'push open; greet', vi: 'ai - chào hỏi' },
         onyomi: ['アイ'],
         kunyomi: [],
-        parts: [{ char: '扌', role: 'radical' }],
+        parts: [{ char: '扌', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -64988,7 +64988,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fist', vi: 'quyền - nắm đấm' },
         onyomi: ['ケン'],
         kunyomi: ['こぶし'],
-        parts: [{ char: '手', role: 'radical' }],
+        parts: [{ char: '手', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -65019,7 +65019,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ザ'],
         kunyomi: ['くじ.く'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '坐', role: 'phonetic' }
         ],
         examples: [
@@ -65051,7 +65051,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'approach, press', vi: 'táp - áp sát (trong chào hỏi)' },
         onyomi: ['サツ'],
         kunyomi: [],
-        parts: [{ char: '扌', role: 'radical' }],
+        parts: [{ char: '扌', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -65085,7 +65085,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'sincere, earnest', vi: 'chí - chân thành' },
         onyomi: ['シ'],
         kunyomi: [],
-        parts: [{ char: '手', role: 'radical' }],
+        parts: [{ char: '手', role: 'radical', radical: 64 }],
         examples: [
           {
             parts: [
@@ -65118,7 +65118,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショク'],
         kunyomi: ['ふ.く', 'ぬぐ.う'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '式', role: 'phonetic' }
         ],
         examples: [
@@ -65151,7 +65151,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソク'],
         kunyomi: ['とら.える'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '足', role: 'phonetic' }
         ],
         examples: [
@@ -65184,7 +65184,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョク'],
         kunyomi: ['はかど.る'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '歩', role: 'phonetic' }
         ],
         examples: [
@@ -65218,7 +65218,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ネン'],
         kunyomi: ['ね.じる', 'ひね.る'],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '念', role: 'phonetic' }
         ],
         examples: [
@@ -65251,7 +65251,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ラ'],
         kunyomi: [],
         parts: [
-          { char: '扌', role: 'radical' },
+          { char: '扌', role: 'radical', radical: 64 },
           { char: '立', role: 'phonetic' }
         ],
         examples: [
@@ -65296,7 +65296,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オク'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '意', role: 'phonetic' }
         ],
         examples: [
@@ -65329,7 +65329,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コ'],
         kunyomi: ['また', 'もも'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '殳', role: 'phonetic' }
         ],
         examples: [
@@ -65363,7 +65363,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュ'],
         kunyomi: ['は.れる'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '重', role: 'phonetic' }
         ],
         examples: [
@@ -65395,7 +65395,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'kidney', vi: 'thận - quả thận' },
         onyomi: ['ジン'],
         kunyomi: [],
-        parts: [{ char: '肉', role: 'radical' }],
+        parts: [{ char: '肉', role: 'radical', radical: 130 }],
         examples: [
           {
             parts: [
@@ -65426,7 +65426,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'spine, backbone', vi: 'tích - cột sống' },
         onyomi: ['セキ'],
         kunyomi: [],
-        parts: [{ char: '肉', role: 'radical' }],
+        parts: [{ char: '肉', role: 'radical', radical: 130 }],
         examples: [
           {
             parts: [
@@ -65457,7 +65457,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '泉', role: 'phonetic' }
         ],
         examples: [
@@ -65491,7 +65491,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゼン'],
         kunyomi: [],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '善', role: 'phonetic' }
         ],
         examples: [
@@ -65525,7 +65525,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'knee, lap', vi: 'tất - đầu gối' },
         onyomi: ['シツ'],
         kunyomi: ['ひざ'],
-        parts: [{ char: '肉', role: 'radical' }],
+        parts: [{ char: '肉', role: 'radical', radical: 130 }],
         examples: [
           {
             parts: [
@@ -65557,7 +65557,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チュウ'],
         kunyomi: ['ひじ'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '寸', role: 'phonetic' }
         ],
         examples: [
@@ -65592,7 +65592,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョウ'],
         kunyomi: ['わき'],
         parts: [
-          { char: '肉', role: 'radical' },
+          { char: '肉', role: 'radical', radical: 130 },
           { char: '劦', role: 'phonetic' }
         ],
         examples: [
@@ -65632,7 +65632,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'lewd, excessive', vi: 'dâm - dâm dục; quá độ' },
         onyomi: ['イン'],
         kunyomi: ['みだ.ら'],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -65663,7 +65663,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: ['つぶ.す', 'つぶ.れる'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '貴', role: 'phonetic' }
         ],
         examples: [
@@ -65697,7 +65697,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '少', role: 'phonetic' }
         ],
         examples: [
@@ -65733,7 +65733,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タ'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '太', role: 'phonetic' }
         ],
         examples: [
@@ -65768,7 +65768,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['デキ'],
         kunyomi: ['おぼ.れる'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '弱', role: 'phonetic' }
         ],
         examples: [
@@ -65800,7 +65800,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'overflow, flood', vi: 'phiếm - tràn ngập' },
         onyomi: ['ハン'],
         kunyomi: [],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -65833,7 +65833,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ハン'],
         kunyomi: [],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '凡', role: 'phonetic' }
         ],
         examples: [
@@ -65866,7 +65866,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ユウ'],
         kunyomi: ['わ.く'],
         parts: [
-          { char: '氵', role: 'radical' },
+          { char: '氵', role: 'radical', radical: 85 },
           { char: '勇', role: 'phonetic' }
         ],
         examples: [
@@ -65898,7 +65898,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fertile; irrigate', vi: 'ốc - màu mỡ' },
         onyomi: ['ヨク'],
         kunyomi: [],
-        parts: [{ char: '氵', role: 'radical' }],
+        parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
             parts: [
@@ -65937,7 +65937,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ'],
         kunyomi: ['しお.れる', 'な.える'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '委', role: 'phonetic' }
         ],
         examples: [
@@ -65970,7 +65970,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['いじ.める', 'さいな.む'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '可', role: 'phonetic' }
         ],
         examples: [
@@ -66004,7 +66004,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガイ'],
         kunyomi: ['ふた'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '盍', role: 'phonetic' }
         ],
         examples: [
@@ -66037,7 +66037,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'kudzu vine, arrowroot', vi: 'cát - dây sắn' },
         onyomi: ['カツ'],
         kunyomi: ['くず'],
-        parts: [{ char: '艹', role: 'radical' }],
+        parts: [{ char: '艹', role: 'radical', radical: 140 }],
         examples: [
           {
             parts: [
@@ -66068,7 +66068,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シン'],
         kunyomi: [],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '心', role: 'phonetic' }
         ],
         examples: [
@@ -66101,7 +66101,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'wisteria', vi: 'đằng - cây tử đằng' },
         onyomi: ['トウ'],
         kunyomi: ['ふじ'],
-        parts: [{ char: '艹', role: 'radical' }],
+        parts: [{ char: '艹', role: 'radical', radical: 140 }],
         examples: [
           {
             parts: [
@@ -66132,7 +66132,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヘイ'],
         kunyomi: ['おお.う'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '敝', role: 'phonetic' }
         ],
         examples: [
@@ -66166,7 +66166,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'despise, scorn', vi: 'miệt - khinh miệt' },
         onyomi: ['ベツ'],
         kunyomi: ['ないがし.ろ'],
-        parts: [{ char: '艹', role: 'radical' }],
+        parts: [{ char: '艹', role: 'radical', radical: 140 }],
         examples: [
           {
             parts: [
@@ -66197,7 +66197,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ラン'],
         kunyomi: ['あい'],
         parts: [
-          { char: '艹', role: 'radical' },
+          { char: '艹', role: 'radical', radical: 140 },
           { char: '監', role: 'phonetic' }
         ],
         examples: [
@@ -66239,7 +66239,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '皆', role: 'phonetic' }
         ],
         examples: [
@@ -66272,7 +66272,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ'],
         kunyomi: ['まい.る'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '旨', role: 'phonetic' }
         ],
         examples: [
@@ -66305,7 +66305,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '全', role: 'phonetic' }
         ],
         examples: [
@@ -66338,7 +66338,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['スイ'],
         kunyomi: ['だれ'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '隹', role: 'phonetic' }
         ],
         examples: [
@@ -66368,7 +66368,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テイ'],
         kunyomi: ['あきら.める'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '帝', role: 'phonetic' }
         ],
         examples: [
@@ -66401,7 +66401,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['メイ'],
         kunyomi: ['なぞ'],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '迷', role: 'phonetic' }
         ],
         examples: [
@@ -66435,7 +66435,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['フ'],
         kunyomi: [],
         parts: [
-          { char: '言', role: 'radical' },
+          { char: '言', role: 'radical', radical: 149 },
           { char: '卜', role: 'phonetic' }
         ],
         examples: [
@@ -66469,7 +66469,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あご'],
         parts: [
           { char: '咢', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -66501,7 +66501,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'time, about (when)', vi: 'khoảnh - lúc, khoảng' },
         onyomi: ['ケイ'],
         kunyomi: ['ころ'],
-        parts: [{ char: '頁', role: 'radical' }],
+        parts: [{ char: '頁', role: 'radical', radical: 181 }],
         examples: [
           {
             parts: [
@@ -66531,7 +66531,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'must, necessary', vi: 'tu - cần, phải' },
         onyomi: ['ス'],
         kunyomi: [],
-        parts: [{ char: '頁', role: 'radical' }],
+        parts: [{ char: '頁', role: 'radical', radical: 181 }],
         examples: [
           {
             parts: [
@@ -66563,7 +66563,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '屯', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -66596,7 +66596,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ほお'],
         parts: [
           { char: '夾', role: 'phonetic' },
-          { char: '頁', role: 'radical' }
+          { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
           {
@@ -66637,7 +66637,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['イ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '奇', role: 'phonetic' }
         ],
         examples: [
@@ -66673,7 +66673,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カイ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '皆', role: 'phonetic' }
         ],
         examples: [
@@ -66707,7 +66707,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シ'],
         kunyomi: ['かき'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '市', role: 'phonetic' }
         ],
         examples: [
@@ -66741,7 +66741,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['けた'],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '行', role: 'phonetic' }
         ],
         examples: [
@@ -66776,7 +66776,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '更', role: 'phonetic' }
         ],
         examples: [
@@ -66810,7 +66810,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['サク'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '冊', role: 'phonetic' }
         ],
         examples: [
@@ -66844,7 +66844,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ツイ'],
         kunyomi: [],
         parts: [
-          { char: '木', role: 'radical' },
+          { char: '木', role: 'radical', radical: 75 },
           { char: '隹', role: 'phonetic' }
         ],
         examples: [
@@ -66877,7 +66877,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'pillow', vi: 'chẩm - cái gối' },
         onyomi: ['チン'],
         kunyomi: ['まくら'],
-        parts: [{ char: '木', role: 'radical' }],
+        parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
             parts: [
@@ -66908,7 +66908,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: [],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '戔', role: 'phonetic' }
         ],
         examples: [
@@ -66942,7 +66942,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョ'],
         kunyomi: ['はし'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '者', role: 'phonetic' }
         ],
         examples: [
@@ -66976,7 +66976,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ロウ'],
         kunyomi: ['かご', 'こ.もる'],
         parts: [
-          { char: '竹', role: 'radical' },
+          { char: '竹', role: 'radical', radical: 118 },
           { char: '龍', role: 'phonetic' }
         ],
         examples: [
@@ -67018,7 +67018,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['うら.む'],
         parts: [
           { char: '夗', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -67050,7 +67050,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['グ'],
         kunyomi: ['おそ.れる'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '具', role: 'phonetic' }
         ],
         examples: [
@@ -67086,7 +67086,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケイ'],
         kunyomi: ['あこが.れる'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '景', role: 'phonetic' }
         ],
         examples: [
@@ -67120,7 +67120,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '次', role: 'phonetic' },
-          { char: '心', role: 'radical' }
+          { char: '心', role: 'radical', radical: 61 }
         ],
         examples: [
           {
@@ -67153,7 +67153,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ショウ'],
         kunyomi: ['あこが.れる'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '童', role: 'phonetic' }
         ],
         examples: [
@@ -67186,7 +67186,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リツ'],
         kunyomi: ['ふる.える'],
         parts: [
-          { char: '忄', role: 'radical' },
+          { char: '忄', role: 'radical', radical: 61 },
           { char: '栗', role: 'phonetic' }
         ],
         examples: [
@@ -67220,7 +67220,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ドウ'],
         kunyomi: ['ひとみ'],
         parts: [
-          { char: '目', role: 'radical' },
+          { char: '目', role: 'radical', radical: 109 },
           { char: '童', role: 'phonetic' }
         ],
         examples: [
@@ -67249,7 +67249,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'eyebrow', vi: 'mi - lông mày' },
         onyomi: ['ビ'],
         kunyomi: ['まゆ'],
-        parts: [{ char: '目', role: 'radical' }],
+        parts: [{ char: '目', role: 'radical', radical: 109 }],
         examples: [
           {
             parts: [
@@ -67280,7 +67280,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボク'],
         kunyomi: ['むつ.まじい'],
         parts: [
-          { char: '目', role: 'radical' },
+          { char: '目', role: 'radical', radical: 109 },
           { char: '坴', role: 'phonetic' }
         ],
         examples: [
@@ -67313,7 +67313,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リョウ'],
         kunyomi: [],
         parts: [
-          { char: '目', role: 'radical' },
+          { char: '目', role: 'radical', radical: 109 },
           { char: '尞', role: 'phonetic' }
         ],
         examples: [
@@ -67357,7 +67357,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'iron pot, kettle', vi: 'phủ - nồi, chảo lớn' },
         onyomi: ['フ'],
         kunyomi: ['かま'],
-        parts: [{ char: '金', role: 'radical' }],
+        parts: [{ char: '金', role: 'radical', radical: 167 }],
         examples: [
           {
             parts: [
@@ -67389,7 +67389,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['レン'],
         kunyomi: ['かま'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '兼', role: 'phonetic' }
         ],
         examples: [
@@ -67422,7 +67422,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キン'],
         kunyomi: ['にしき'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '帛', role: 'phonetic' }
         ],
         examples: [
@@ -67455,7 +67455,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ケン'],
         kunyomi: ['かぎ'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '建', role: 'phonetic' }
         ],
         examples: [
@@ -67488,7 +67488,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コ'],
         kunyomi: [],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '固', role: 'phonetic' }
         ],
         examples: [
@@ -67524,7 +67524,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カ'],
         kunyomi: ['なべ'],
         parts: [
-          { char: '金', role: 'radical' },
+          { char: '金', role: 'radical', radical: 167 },
           { char: '咼', role: 'phonetic' }
         ],
         examples: [
@@ -67558,7 +67558,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チョウ'],
         kunyomi: ['は.る'],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '占', role: 'phonetic' }
         ],
         examples: [
@@ -67592,7 +67592,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ト'],
         kunyomi: ['か.ける'],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '者', role: 'phonetic' }
         ],
         examples: [
@@ -67627,7 +67627,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['むさぼ.る'],
         parts: [
           { char: '今', role: 'phonetic' },
-          { char: '貝', role: 'radical' }
+          { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
           {
@@ -67659,7 +67659,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ロ'],
         kunyomi: [],
         parts: [
-          { char: '貝', role: 'radical' },
+          { char: '貝', role: 'radical', radical: 154 },
           { char: '各', role: 'phonetic' }
         ],
         examples: [
@@ -67704,7 +67704,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: [],
         kunyomi: ['おれ'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '奄', role: 'phonetic' }
         ],
         examples: [
@@ -67737,7 +67737,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ギ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '支', role: 'phonetic' }
         ],
         examples: [
@@ -67774,7 +67774,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キン'],
         kunyomi: ['わず.か'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '堇', role: 'phonetic' }
         ],
         examples: [
@@ -67807,7 +67807,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゴウ'],
         kunyomi: ['おご.る'],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '敖', role: 'phonetic' }
         ],
         examples: [
@@ -67840,7 +67840,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リョ'],
         kunyomi: [],
         parts: [
-          { char: '亻', role: 'radical' },
+          { char: '亻', role: 'radical', radical: 9 },
           { char: '呂', role: 'phonetic' }
         ],
         examples: [
@@ -67874,7 +67874,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シツ'],
         kunyomi: ['ねた.む'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '疾', role: 'phonetic' }
         ],
         examples: [
@@ -67907,7 +67907,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ト'],
         kunyomi: ['ねた.む'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '石', role: 'phonetic' }
         ],
         examples: [
@@ -67940,7 +67940,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: ['あや.しい'],
         parts: [
-          { char: '女', role: 'radical' },
+          { char: '女', role: 'radical', radical: 38 },
           { char: '夭', role: 'phonetic' }
         ],
         examples: [
@@ -67973,7 +67973,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コン'],
         kunyomi: ['あと'],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '艮', role: 'phonetic' }
         ],
         examples: [
@@ -68005,7 +68005,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'become thin, lose weight', vi: 'sấu - gầy' },
         onyomi: ['ソウ'],
         kunyomi: ['や.せる'],
-        parts: [{ char: '疒', role: 'radical' }],
+        parts: [{ char: '疒', role: 'radical', radical: 104 }],
         examples: [
           {
             parts: [
@@ -68036,7 +68036,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヨウ'],
         kunyomi: [],
         parts: [
-          { char: '疒', role: 'radical' },
+          { char: '疒', role: 'radical', radical: 104 },
           { char: '昜', role: 'phonetic' }
         ],
         examples: [
@@ -68077,7 +68077,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['アイ'],
         kunyomi: [],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '愛', role: 'phonetic' }
         ],
         examples: [
@@ -68113,7 +68113,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['オウ'],
         kunyomi: [],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '王', role: 'phonetic' }
         ],
         examples: [
@@ -68149,7 +68149,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'daybreak, morning', vi: 'đán - buổi sớm' },
         onyomi: ['タン', 'ダン'],
         kunyomi: [],
-        parts: [{ char: '日', role: 'radical' }],
+        parts: [{ char: '日', role: 'radical', radical: 72 }],
         examples: [
           {
             parts: [
@@ -68180,7 +68180,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['マイ'],
         kunyomi: [],
         parts: [
-          { char: '日', role: 'radical' },
+          { char: '日', role: 'radical', radical: 72 },
           { char: '未', role: 'phonetic' }
         ],
         examples: [
@@ -68213,7 +68213,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガン'],
         kunyomi: [],
         parts: [
-          { char: '王', role: 'radical' },
+          { char: '王', role: 'radical', radical: 96 },
           { char: '元', role: 'phonetic' }
         ],
         examples: [
@@ -68247,7 +68247,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '辟', role: 'phonetic' },
-          { char: '玉', role: 'radical' }
+          { char: '玉', role: 'radical', radical: 96 }
         ],
         examples: [
           {
@@ -68281,7 +68281,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['リ'],
         kunyomi: [],
         parts: [
-          { char: '王', role: 'radical' },
+          { char: '王', role: 'radical', radical: 96 },
           { char: '离', role: 'phonetic' }
         ],
         examples: [
@@ -68315,7 +68315,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ル'],
         kunyomi: [],
         parts: [
-          { char: '王', role: 'radical' },
+          { char: '王', role: 'radical', radical: 96 },
           { char: '留', role: 'phonetic' }
         ],
         examples: [
@@ -68349,7 +68349,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'spot, speckle', vi: 'ban - đốm, vằn' },
         onyomi: ['ハン'],
         kunyomi: ['まだら'],
-        parts: [{ char: '文', role: 'radical' }],
+        parts: [{ char: '文', role: 'radical', radical: 67 }],
         examples: [
           {
             parts: [
@@ -68380,7 +68380,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'take; dice; appearance', vi: 'thải - hái; con xúc xắc' },
         onyomi: ['サイ'],
         kunyomi: [],
-        parts: [{ char: '采', role: 'radical' }],
+        parts: [{ char: '釆', role: 'radical', radical: 165 }],
         examples: [
           {
             parts: [
@@ -68418,7 +68418,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'block up; fortress', vi: 'tắc - bịt; pháo đài' },
         onyomi: ['ソク', 'サイ'],
         kunyomi: ['ふさ.ぐ'],
-        parts: [{ char: '土', role: 'radical' }],
+        parts: [{ char: '土', role: 'radical', radical: 32 }],
         examples: [
           {
             parts: [
@@ -68450,7 +68450,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タイ'],
         kunyomi: ['うずたか.い'],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '隹', role: 'phonetic' }
         ],
         examples: [
@@ -68484,7 +68484,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['テン'],
         kunyomi: [],
         parts: [
-          { char: '土', role: 'radical' },
+          { char: '土', role: 'radical', radical: 32 },
           { char: '眞', role: 'phonetic' }
         ],
         examples: [
@@ -68516,7 +68516,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'storm, tempest', vi: 'lam - bão' },
         onyomi: ['ラン'],
         kunyomi: ['あらし'],
-        parts: [{ char: '山', role: 'radical' }],
+        parts: [{ char: '山', role: 'radical', radical: 46 }],
         examples: [
           {
             parts: [{ text: '嵐', reading: 'あらし' }],
@@ -68544,7 +68544,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガイ'],
         kunyomi: ['がけ'],
         parts: [
-          { char: '山', role: 'radical' },
+          { char: '山', role: 'radical', radical: 46 },
           { char: '厓', role: 'phonetic' }
         ],
         examples: [
@@ -68575,7 +68575,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['にじ'],
         parts: [
-          { char: '虫', role: 'radical' },
+          { char: '虫', role: 'radical', radical: 142 },
           { char: '工', role: 'phonetic' }
         ],
         examples: [
@@ -68605,7 +68605,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ホウ'],
         kunyomi: ['はち'],
         parts: [
-          { char: '虫', role: 'radical' },
+          { char: '虫', role: 'radical', radical: 142 },
           { char: '夆', role: 'phonetic' }
         ],
         examples: [
@@ -68637,7 +68637,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'honey, nectar', vi: 'mật - mật ong, mật' },
         onyomi: ['ミツ'],
         kunyomi: [],
-        parts: [{ char: '虫', role: 'radical' }],
+        parts: [{ char: '虫', role: 'radical', radical: 142 }],
         examples: [
           {
             parts: [
@@ -68667,7 +68667,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fear, revere, awe', vi: 'úy - kính sợ' },
         onyomi: ['イ'],
         kunyomi: ['おそ.れる'],
-        parts: [{ char: '田', role: 'radical' }],
+        parts: [{ char: '田', role: 'radical', radical: 102 }],
         examples: [
           {
             parts: [
@@ -68697,7 +68697,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'capital region', vi: 'kỳ - vùng kinh kỳ' },
         onyomi: ['キ'],
         kunyomi: [],
-        parts: [{ char: '田', role: 'radical' }],
+        parts: [{ char: '田', role: 'radical', radical: 102 }],
         examples: [
           {
             parts: [
@@ -68736,7 +68736,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ'],
         kunyomi: ['そで'],
         parts: [
-          { char: '衤', role: 'radical' },
+          { char: '衤', role: 'radical', radical: 145 },
           { char: '由', role: 'phonetic' }
         ],
         examples: [
@@ -68769,7 +68769,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['キョ'],
         kunyomi: ['すそ'],
         parts: [
-          { char: '衤', role: 'radical' },
+          { char: '衤', role: 'radical', radical: 145 },
           { char: '居', role: 'phonetic' }
         ],
         examples: [
@@ -68800,7 +68800,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['タン'],
         kunyomi: ['ほころ.びる'],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '定', role: 'phonetic' }
         ],
         examples: [
@@ -68835,7 +68835,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チ'],
         kunyomi: [],
         parts: [
-          { char: '糸', role: 'radical' },
+          { char: '糸', role: 'radical', radical: 120 },
           { char: '致', role: 'phonetic' }
         ],
         examples: [
@@ -68867,7 +68867,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'shame, shyness', vi: 'tu - hổ thẹn' },
         onyomi: ['シュウ'],
         kunyomi: ['は.じる'],
-        parts: [{ char: '羊', role: 'radical' }],
+        parts: [{ char: '羊', role: 'radical', radical: 123 }],
         examples: [
           {
             parts: [
@@ -68898,7 +68898,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'envy, covet', vi: 'tiện - ghen tị' },
         onyomi: ['セン'],
         kunyomi: ['うらや.む'],
-        parts: [{ char: '羊', role: 'radical' }],
+        parts: [{ char: '羊', role: 'radical', radical: 123 }],
         examples: [
           {
             parts: [
@@ -68929,7 +68929,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヤ'],
         kunyomi: [],
         parts: [
-          { char: '冫', role: 'radical' },
+          { char: '冫', role: 'radical', radical: 15 },
           { char: '台', role: 'phonetic' }
         ],
         examples: [
@@ -68962,7 +68962,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ'],
         kunyomi: ['すご.い', 'すさ.まじい'],
         parts: [
-          { char: '冫', role: 'radical' },
+          { char: '冫', role: 'radical', radical: 15 },
           { char: '妻', role: 'phonetic' }
         ],
         examples: [
@@ -68994,7 +68994,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'hook, bend; detain', vi: 'câu - móc, cong; câu lưu' },
         onyomi: ['コウ'],
         kunyomi: [],
-        parts: [{ char: '勹', role: 'radical' }],
+        parts: [{ char: '勹', role: 'radical', radical: 20 }],
         examples: [
           {
             parts: [
@@ -69024,7 +69024,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'smell, scent', vi: '(kokuji) - mùi hương' },
         onyomi: [],
         kunyomi: ['にお.う'],
-        parts: [{ char: '勹', role: 'radical' }],
+        parts: [{ char: '勹', role: 'radical', radical: 20 }],
         examples: [
           {
             parts: [
@@ -69064,7 +69064,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ジ'],
         kunyomi: ['え', 'えさ'],
         parts: [
-          { char: '飠', role: 'radical' },
+          { char: '飠', role: 'radical', radical: 184 },
           { char: '耳', role: 'phonetic' }
         ],
         examples: [
@@ -69094,7 +69094,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ヘイ'],
         kunyomi: ['もち'],
         parts: [
-          { char: '飠', role: 'radical' },
+          { char: '飠', role: 'radical', radical: 184 },
           { char: '并', role: 'phonetic' }
         ],
         examples: [
@@ -69124,7 +69124,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セイ'],
         kunyomi: ['さ.める'],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '星', role: 'phonetic' }
         ],
         examples: [
@@ -69158,7 +69158,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['チュウ'],
         kunyomi: [],
         parts: [
-          { char: '酉', role: 'radical' },
+          { char: '酉', role: 'radical', radical: 164 },
           { char: '寸', role: 'phonetic' }
         ],
         examples: [
@@ -69192,7 +69192,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['セン'],
         kunyomi: ['い.る'],
         parts: [
-          { char: '火', role: 'radical' },
+          { char: '火', role: 'radical', radical: 86 },
           { char: '前', role: 'phonetic' }
         ],
         examples: [
@@ -69225,7 +69225,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['メン'],
         kunyomi: [],
         parts: [
-          { char: '麦', role: 'radical' },
+          { char: '麦', role: 'radical', radical: 199 },
           { char: '面', role: 'phonetic' }
         ],
         examples: [
@@ -69257,7 +69257,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'bowl; rice bowl dish', vi: '(donburi) - tô cơm' },
         onyomi: ['トン'],
         kunyomi: ['どんぶり'],
-        parts: [{ char: '丶', role: 'radical' }],
+        parts: [{ char: '丶', role: 'radical', radical: 3 }],
         examples: [
           {
             parts: [{ text: '丼', reading: 'どんぶり' }],
@@ -69284,7 +69284,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'skewer, spit', vi: 'quán - cái xiên' },
         onyomi: ['カン'],
         kunyomi: ['くし'],
-        parts: [{ char: '丨', role: 'radical' }],
+        parts: [{ char: '丨', role: 'radical', radical: 2 }],
         examples: [
           {
             parts: [{ text: '串', reading: 'くし' }],
@@ -69312,7 +69312,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'mortar, mill', vi: 'cữu - cái cối' },
         onyomi: ['キュウ'],
         kunyomi: ['うす'],
-        parts: [{ char: '臼', role: 'radical' }],
+        parts: [{ char: '臼', role: 'radical', radical: 134 }],
         examples: [
           {
             parts: [
@@ -69342,7 +69342,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'refreshing, brisk', vi: 'sảng - sảng khoái' },
         onyomi: ['ソウ'],
         kunyomi: ['さわ.やか'],
-        parts: [{ char: '爻', role: 'radical' }],
+        parts: [{ char: '爻', role: 'radical', radical: 89 }],
         examples: [
           {
             parts: [
@@ -69381,7 +69381,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['シュウ'],
         kunyomi: ['け.る'],
         parts: [
-          { char: '⻊', role: 'radical' },
+          { char: '⻊', role: 'radical', radical: 157 },
           { char: '就', role: 'phonetic' }
         ],
         examples: [
@@ -69414,7 +69414,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソウ'],
         kunyomi: [],
         parts: [
-          { char: '⻊', role: 'radical' },
+          { char: '⻊', role: 'radical', radical: 157 },
           { char: '宗', role: 'phonetic' }
         ],
         examples: [
@@ -69448,7 +69448,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソ'],
         kunyomi: ['さかのぼ.る'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '朔', role: 'phonetic' }
         ],
         examples: [
@@ -69481,7 +69481,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソン'],
         kunyomi: ['へりくだ.る'],
         parts: [
-          { char: '辶', role: 'radical' },
+          { char: '辶', role: 'radical', radical: 162 },
           { char: '孫', role: 'phonetic' }
         ],
         examples: [
@@ -69514,7 +69514,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ソ'],
         kunyomi: ['ねら.う'],
         parts: [
-          { char: '犭', role: 'radical' },
+          { char: '犭', role: 'radical', radical: 94 },
           { char: '且', role: 'phonetic' }
         ],
         examples: [
@@ -69547,7 +69547,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ク'],
         kunyomi: ['こま'],
         parts: [
-          { char: '馬', role: 'radical' },
+          { char: '馬', role: 'radical', radical: 187 },
           { char: '句', role: 'phonetic' }
         ],
         examples: [
@@ -69577,7 +69577,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'fang, tusk', vi: 'nha - răng nanh' },
         onyomi: ['ガ'],
         kunyomi: ['きば'],
-        parts: [{ char: '牙', role: 'radical' }],
+        parts: [{ char: '牙', role: 'radical', radical: 92 }],
         examples: [
           {
             parts: [{ text: '牙', reading: 'きば' }],
@@ -69604,7 +69604,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'tiger', vi: 'hổ - con hổ' },
         onyomi: ['コ'],
         kunyomi: ['とら'],
-        parts: [{ char: '虍', role: 'radical' }],
+        parts: [{ char: '虍', role: 'radical', radical: 141 }],
         examples: [
           {
             parts: [{ text: '虎', reading: 'とら' }],
@@ -69631,7 +69631,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'turtle, tortoise', vi: 'quy - con rùa' },
         onyomi: ['キ'],
         kunyomi: ['かめ'],
-        parts: [{ char: '亀', role: 'radical' }],
+        parts: [{ char: '亀', role: 'radical', radical: 213 }],
         examples: [
           {
             parts: [{ text: '亀', reading: 'かめ' }],
@@ -69658,7 +69658,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'beg, request', vi: 'khất - xin, cầu' },
         onyomi: ['コツ'],
         kunyomi: ['こ.う'],
-        parts: [{ char: '乙', role: 'radical' }],
+        parts: [{ char: '乙', role: 'radical', radical: 5 }],
         examples: [
           {
             parts: [
@@ -69698,7 +69698,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'address to; as if', vi: 'uyển - gửi tới' },
         onyomi: ['エン'],
         kunyomi: ['あ.てる'],
-        parts: [{ char: '宀', role: 'radical' }],
+        parts: [{ char: '宀', role: 'radical', radical: 40 }],
         examples: [
           {
             parts: [
@@ -69728,7 +69728,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'collection, category', vi: 'vị - tập hợp' },
         onyomi: ['イ'],
         kunyomi: [],
-        parts: [{ char: '彐', role: 'radical' }],
+        parts: [{ char: '彐', role: 'radical', radical: 58 }],
         examples: [
           {
             parts: [
@@ -69759,7 +69759,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'gloom, depression', vi: 'uất - u uất' },
         onyomi: ['ウツ'],
         kunyomi: [],
-        parts: [{ char: '鬯', role: 'radical' }],
+        parts: [{ char: '鬯', role: 'radical', radical: 192 }],
         examples: [
           {
             parts: [
@@ -69789,7 +69789,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'glossy, charming', vi: 'diễm - bóng bẩy; kiều diễm' },
         onyomi: ['エン'],
         kunyomi: ['つや'],
-        parts: [{ char: '色', role: 'radical' }],
+        parts: [{ char: '色', role: 'radical', radical: 139 }],
         examples: [
           {
             parts: [
@@ -69819,7 +69819,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'roof tile', vi: 'ngõa - ngói' },
         onyomi: ['ガ'],
         kunyomi: ['かわら'],
-        parts: [{ char: '瓦', role: 'radical' }],
+        parts: [{ char: '瓦', role: 'radical', radical: 98 }],
         examples: [
           {
             parts: [
@@ -69851,7 +69851,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ガイ'],
         kunyomi: [],
         parts: [
-          { char: '骨', role: 'radical' },
+          { char: '骨', role: 'radical', radical: 188 },
           { char: '亥', role: 'phonetic' }
         ],
         examples: [
@@ -69884,7 +69884,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カン'],
         kunyomi: [],
         parts: [
-          { char: '韋', role: 'radical' },
+          { char: '韋', role: 'radical', radical: 178 },
           { char: '倝', role: 'phonetic' }
         ],
         examples: [
@@ -69916,7 +69916,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'destroy, damage', vi: 'hủy - phá hoại' },
         onyomi: ['キ'],
         kunyomi: ['こわ.す'],
-        parts: [{ char: '殳', role: 'radical' }],
+        parts: [{ char: '殳', role: 'radical', radical: 79 }],
         examples: [
           {
             parts: [
@@ -69948,7 +69948,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'cloth, towel', vi: 'cân - khăn' },
         onyomi: ['キン'],
         kunyomi: [],
-        parts: [{ char: '巾', role: 'radical' }],
+        parts: [{ char: '巾', role: 'radical', radical: 50 }],
         examples: [
           {
             parts: [
@@ -69979,7 +69979,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['クツ'],
         kunyomi: [],
         parts: [
-          { char: '穴', role: 'radical' },
+          { char: '穴', role: 'radical', radical: 116 },
           { char: '屈', role: 'phonetic' }
         ],
         examples: [
@@ -70011,7 +70011,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'think, practice; consider', vi: 'kê - suy xét; luyện tập' },
         onyomi: ['ケイ'],
         kunyomi: [],
-        parts: [{ char: '禾', role: 'radical' }],
+        parts: [{ char: '禾', role: 'radical', radical: 115 }],
         examples: [
           {
             parts: [
@@ -70050,7 +70050,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'gap, opening, chance', vi: 'khích - khe hở' },
         onyomi: ['ゲキ'],
         kunyomi: ['すき'],
-        parts: [{ char: '阝', role: 'radical' }],
+        parts: [{ char: '阝', role: 'radical', radical: 170 }],
         examples: [
           {
             parts: [
@@ -70081,7 +70081,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ゲン'],
         kunyomi: [],
         parts: [
-          { char: '舟', role: 'radical' },
+          { char: '舟', role: 'radical', radical: 137 },
           { char: '玄', role: 'phonetic' }
         ],
         examples: [
@@ -70113,7 +70113,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'temple; instant', vi: 'sát - chùa; sát na' },
         onyomi: ['セツ', 'サツ'],
         kunyomi: [],
-        parts: [{ char: '刂', role: 'radical' }],
+        parts: [{ char: '刂', role: 'radical', radical: 18 }],
         examples: [
           {
             parts: [
@@ -70145,7 +70145,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['き.る'],
         parts: [
           { char: '車', role: 'other' },
-          { char: '斤', role: 'radical' }
+          { char: '斤', role: 'radical', radical: 69 }
         ],
         examples: [
           {
@@ -70177,7 +70177,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['コウ'],
         kunyomi: ['しり'],
         parts: [
-          { char: '尸', role: 'radical' },
+          { char: '尸', role: 'radical', radical: 44 },
           { char: '九', role: 'phonetic' }
         ],
         examples: [
@@ -70206,7 +70206,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'relative; grieve', vi: 'thích - họ hàng' },
         onyomi: ['セキ'],
         kunyomi: [],
-        parts: [{ char: '戈', role: 'radical' }],
+        parts: [{ char: '戈', role: 'radical', radical: 62 }],
         examples: [
           {
             parts: [
@@ -70236,7 +70236,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'formerly; great-(grand)', vi: 'tằng - từng; đời tằng' },
         onyomi: ['ソウ', 'ソ'],
         kunyomi: ['かつ.て'],
-        parts: [{ char: '曰', role: 'radical' }],
+        parts: [{ char: '曰', role: 'radical', radical: 73 }],
         examples: [
           {
             parts: [
@@ -70268,7 +70268,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'receive (humbly); wear on head', vi: 'đái - kính nhận; đội' },
         onyomi: ['タイ'],
         kunyomi: ['いただ.く'],
-        parts: [{ char: '戈', role: 'radical' }],
+        parts: [{ char: '戈', role: 'radical', radical: 62 }],
         examples: [
           {
             parts: [
@@ -70298,7 +70298,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'nail, claw', vi: 'trảo - móng' },
         onyomi: ['ソウ'],
         kunyomi: ['つめ'],
-        parts: [{ char: '爪', role: 'radical' }],
+        parts: [{ char: '爪', role: 'radical', radical: 87 }],
         examples: [
           {
             parts: [{ text: '爪', reading: 'つめ' }],
@@ -70326,7 +70326,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['カク'],
         kunyomi: ['つる'],
         parts: [
-          { char: '鳥', role: 'radical' },
+          { char: '鳥', role: 'radical', radical: 196 },
           { char: '隺', role: 'phonetic' }
         ],
         examples: [
@@ -70356,7 +70356,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'what; (phonetic na)', vi: 'na - nào; âm na' },
         onyomi: ['ナ'],
         kunyomi: [],
-        parts: [{ char: '邑', role: 'radical' }],
+        parts: [{ char: '邑', role: 'radical', radical: 163 }],
         examples: [
           {
             parts: [
@@ -70395,7 +70395,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['バ'],
         kunyomi: ['ののし.る'],
         parts: [
-          { char: '罒', role: 'radical' },
+          { char: '罒', role: 'radical', radical: 122 },
           { char: '馬', role: 'phonetic' }
         ],
         examples: [
@@ -70427,7 +70427,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'peel, strip off', vi: 'bác - lột, bóc' },
         onyomi: ['ハク'],
         kunyomi: ['は.がす', 'む.く'],
-        parts: [{ char: '刂', role: 'radical' }],
+        parts: [{ char: '刂', role: 'radical', radical: 18 }],
         examples: [
           {
             parts: [
@@ -70458,7 +70458,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ボウ'],
         kunyomi: [],
         parts: [
-          { char: '豸', role: 'radical' },
+          { char: '豸', role: 'radical', radical: 153 },
           { char: '皃', role: 'phonetic' }
         ],
         examples: [
@@ -70492,7 +70492,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [
           { char: '孛', role: 'phonetic' },
-          { char: '力', role: 'radical' }
+          { char: '力', role: 'radical', radical: 19 }
         ],
         examples: [
           {
@@ -70523,7 +70523,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'dark; the underworld', vi: 'minh - u minh' },
         onyomi: ['メイ', 'ミョウ'],
         kunyomi: ['くら.い'],
-        parts: [{ char: '冖', role: 'radical' }],
+        parts: [{ char: '冖', role: 'radical', radical: 14 }],
         examples: [
           {
             parts: [
@@ -70554,7 +70554,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ミ'],
         kunyomi: ['や'],
         parts: [
-          { char: '弓', role: 'radical' },
+          { char: '弓', role: 'radical', radical: 57 },
           { char: '爾', role: 'phonetic' }
         ],
         examples: [
@@ -70588,7 +70588,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['アン'],
         kunyomi: ['やみ'],
         parts: [
-          { char: '門', role: 'radical' },
+          { char: '門', role: 'radical', radical: 169 },
           { char: '音', role: 'phonetic' }
         ],
         examples: [
@@ -70618,7 +70618,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ラツ'],
         kunyomi: [],
         parts: [
-          { char: '辛', role: 'radical' },
+          { char: '辛', role: 'radical', radical: 160 },
           { char: '剌', role: 'phonetic' }
         ],
         examples: [
@@ -70650,7 +70650,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         meaning: { en: 'toy with, tamper', vi: 'lộng - đùa nghịch' },
         onyomi: ['ロウ'],
         kunyomi: ['もてあそ.ぶ'],
-        parts: [{ char: '廾', role: 'radical' }],
+        parts: [{ char: '廾', role: 'radical', radical: 55 }],
         examples: [
           {
             parts: [
@@ -70681,7 +70681,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         onyomi: ['ロク'],
         kunyomi: ['ふもと'],
         parts: [
-          { char: '鹿', role: 'radical' },
+          { char: '鹿', role: 'radical', radical: 198 },
           { char: '林', role: 'phonetic' }
         ],
         examples: [

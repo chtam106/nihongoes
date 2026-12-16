@@ -67,19 +67,16 @@ export const kanji = {
   radicalsSortLabel: 'Sắp xếp',
   radicalsSortDefault: 'Mặc định',
   radicalsSortUsage: 'Theo độ thông dụng',
+  radicalHanVietLabel: 'Âm Hán Việt',
+  radicalMeaningLabel: 'Nghĩa',
+  radicalComponentMeaningLabel: 'Khi ghép chữ',
   radicalsUsageCount: 'trong {count} kanji',
   radicalsLegendHeading: 'Cách đọc thẻ bộ thủ',
   radicalsLegendNumber:
-    'Nhãn góc trên trái - số thứ tự trong danh sách mặc định (1-214), gom theo số nét. Khoảng Từ/Đến ở trang trắc nghiệm dùng cùng các số này.',
+    'Nhãn góc trên phải - số thứ tự trong danh sách mặc định (1-214), gom theo số nét. Khoảng Từ/Đến ở trang trắc nghiệm dùng cùng các số này.',
   radicalsLegendChar: 'Chữ lớn - bộ thủ ở dạng đứng riêng.',
   radicalsLegendVariant:
-    'Chữ nhỏ dưới chữ lớn - dạng ghép khi bộ nằm trong chữ khác (nếu có), vd 犬 → 犭, 人 → 亻. Bài trắc nghiệm cũng hỏi các dạng này.',
-  radicalsLegendMeaning:
-    'Dòng in đậm - nghĩa chính của bộ thủ (tiếng Việt hiện nhãn [Hán-Việt] riêng, rồi nghĩa).',
-  radicalsLegendMeaningNote:
-    'Dòng nhạt dưới nghĩa - nghĩa thêm khi bộ dùng làm thành phần trong chữ khác (chỉ một số thẻ).',
-  radicalsLegendUsage:
-    'Dòng đếm dưới nghĩa - số kanji trong bài học lấy bộ này làm bộ thủ chính (hiện khi sắp xếp theo độ thông dụng).',
+    'Chữ nhỏ bên phải chữ lớn - dạng ghép khi bộ nằm trong chữ khác (nếu có), ví dụ 犬 -> 犭, 人 -> 亻. Bài trắc nghiệm cũng hỏi các dạng này.',
   radicalsQuizBody: 'Tự kiểm tra nghĩa bộ thủ.',
   radicalsQuizTitle: 'Trắc nghiệm bộ thủ',
   radicalsQuizPrompt: 'Bộ thủ này là gì?',

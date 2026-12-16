@@ -16,7 +16,7 @@ import {
   splitKanjiMeaning,
   formatExampleMeaning,
   formatKanjiMeaning,
-  getRadicalByChar,
+  getPartRadical,
   KANJI_SHOW_COMPONENTS,
   KANJI_SHOW_ON_KUN_READINGS,
   type KanjiComponent,
@@ -211,7 +211,7 @@ function PartChips({ parts }: PartChipsProps) {
   return (
     <Box sx={{ display: 'flex', flexWrap: 'wrap', columnGap: 2, rowGap: 0.5 }}>
       {parts.map((part, partIndex) => {
-        const radical = getRadicalByChar(part.char);
+        const radical = getPartRadical(part);
         const color = COMPONENT_ROLE_COLORS[part.role];
         const hanViet = radical?.hanViet ?? part.hanViet;
         // Hán-Việt is Vietnamese only: English shows the glyph alone (the hover tooltip has the meaning).
