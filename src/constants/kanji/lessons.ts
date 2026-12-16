@@ -32480,6 +32480,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '汗', reading: 'あせ' }],
+            meaning: { en: 'sweat', vi: 'mồ hôi' }
+          },
+          {
             parts: [
               { text: '発', reading: 'はっ' },
               { text: '汗', reading: 'かん' }
@@ -32512,6 +32516,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '召', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '沼', reading: 'ぬま' }],
+            meaning: { en: 'marsh, swamp, pond', vi: 'đầm lầy, cái đầm' }
+          },
           {
             parts: [
               { text: '沼', reading: 'ぬま' },
@@ -32547,7 +32555,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '浸', reading: 'しん' },
               { text: '透', reading: 'とう' }
             ],
-            meaning: { en: 'permeation, infiltration', vi: 'thẩm thấu' }
+            meaning: {
+              en: 'permeation, infiltration',
+              vi: 'thẩm thấu, lan rộng (ý tưởng, thói quen)'
+            }
           },
           {
             parts: [
@@ -32606,7 +32617,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '淡', reading: 'たん' },
               { text: '水', reading: 'すい' }
             ],
-            meaning: { en: 'fresh water', vi: 'nước ngọt' }
+            meaning: { en: 'fresh water', vi: 'nước ngọt (sông hồ, không mặn)' }
           },
           {
             parts: [
@@ -32620,7 +32631,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '淡', reading: 'あわ' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'faint, pale', vi: 'nhạt' }
+            meaning: { en: 'faint, pale', vi: 'nhạt (màu); mong manh (hy vọng)' }
           }
         ]
       },
@@ -32677,7 +32688,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '沈', reading: 'しず' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to sink', vi: 'chìm' }
+            meaning: { en: 'to sink', vi: 'chìm (xuống nước); lặn (mặt trời)' }
           }
         ]
       },
@@ -32691,6 +32702,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '啇', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '滴', reading: 'しずく' }],
+            meaning: { en: 'drop, droplet', vi: 'giọt (nước)' }
+          },
           {
             parts: [
               { text: '水', reading: 'すい' },
@@ -32729,7 +32744,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '濃', reading: 'のう' },
               { text: '厚', reading: 'こう' }
             ],
-            meaning: { en: 'thick, rich', vi: 'đậm đặc' }
+            meaning: { en: 'thick, rich', vi: 'đậm đà, đặc sệt (vị, mùi)' }
           },
           {
             parts: [
@@ -32743,7 +32758,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '濃', reading: 'こ' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'thick, deep (color)', vi: 'đậm' }
+            meaning: { en: 'thick, deep (color)', vi: 'đậm, đặc (màu, vị, cà phê)' }
           }
         ]
       },
@@ -32757,6 +32772,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '戻', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '涙', reading: 'なみだ' }],
+            meaning: { en: 'tears', vi: 'nước mắt' }
+          },
           {
             parts: [
               { text: '感', reading: 'かん' },
@@ -32803,7 +32822,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '握', reading: 'にぎ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to grip, to grasp', vi: 'nắm' }
+            meaning: { en: 'to grip, to grasp', vi: 'nắm chặt, cầm (tay lái, cơm nắm)' }
           }
         ]
       },
@@ -32836,7 +32855,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '押', reading: 'お' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to push', vi: 'đẩy, ấn' }
+            meaning: { en: 'to push', vi: 'đẩy, ấn (nút, cửa)' }
           }
         ]
       },
@@ -32885,14 +32904,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '打', reading: 'だ' },
               { text: '撃', reading: 'げき' }
             ],
-            meaning: { en: 'blow, shock; batting', vi: 'đả kích; đánh bóng' }
+            meaning: { en: 'blow, shock; batting', vi: 'cú đánh, đòn giáng; đánh bóng (bóng chày)' }
           },
           {
             parts: [
               { text: '撃', reading: 'う' },
               { text: 'つ', reading: 'つ' }
             ],
-            meaning: { en: 'to shoot, to strike', vi: 'bắn, đánh' }
+            meaning: { en: 'to shoot, to strike', vi: 'bắn (súng), đánh' }
           }
         ]
       },
@@ -32911,21 +32930,21 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '振', reading: 'しん' },
               { text: '動', reading: 'どう' }
             ],
-            meaning: { en: 'vibration', vi: 'dao động, rung' }
+            meaning: { en: 'vibration', vi: 'sự rung, rung động (máy móc)' }
           },
           {
             parts: [
               { text: '不', reading: 'ふ' },
               { text: '振', reading: 'しん' }
             ],
-            meaning: { en: 'slump, stagnation', vi: 'sa sút' }
+            meaning: { en: 'slump, stagnation', vi: 'sa sút, ế ẩm (kinh doanh, phong độ)' }
           },
           {
             parts: [
               { text: '振', reading: 'ふ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to wave, to shake', vi: 'vẫy, lắc' }
+            meaning: { en: 'to wave, to shake', vi: 'vẫy (tay), lắc' }
           }
         ]
       },
@@ -32958,7 +32977,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '抜', reading: 'ぬ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to pull out', vi: 'rút ra' }
+            meaning: { en: 'to pull out', vi: 'rút ra, nhổ (răng, cỏ); bỏ (bữa ăn)' }
           }
         ]
       },
@@ -33070,7 +33089,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '抱', reading: 'ほう' },
               { text: '負', reading: 'ふ' }
             ],
-            meaning: { en: 'aspiration, ambition', vi: 'hoài bão' }
+            meaning: { en: 'aspiration, ambition', vi: 'hoài bão, dự định (cho năm mới, nhiệm kỳ)' }
           },
           {
             parts: [
@@ -33084,7 +33103,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '抱', reading: 'だ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to hold, to embrace', vi: 'ôm' }
+            meaning: { en: 'to hold, to embrace', vi: 'ôm, bế (em bé)' }
           }
         ]
       }
@@ -33118,7 +33137,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '恐', reading: 'おそ' },
               { text: 'ろしい', reading: 'ろしい' }
             ],
-            meaning: { en: 'frightful, terrible', vi: 'đáng sợ' }
+            meaning: { en: 'frightful, terrible', vi: 'khủng khiếp, ghê sợ' }
           }
         ]
       },
@@ -33159,6 +33178,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '恥', reading: 'はじ' }],
+            meaning: { en: 'shame, disgrace', vi: 'sự xấu hổ, nỗi nhục' }
+          },
+          {
             parts: [
               { text: '無', reading: 'む' },
               { text: '恥', reading: 'ち' }
@@ -33196,7 +33219,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '激', reading: 'げき' },
               { text: '怒', reading: 'ど' }
             ],
-            meaning: { en: 'rage, fury', vi: 'phẫn nộ' }
+            meaning: { en: 'rage, fury', vi: 'giận dữ tột độ' }
           },
           {
             parts: [
@@ -33233,7 +33256,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '悩', reading: 'なや' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to worry, to be troubled', vi: 'phiền lòng' }
+            meaning: { en: 'to worry, to be troubled', vi: 'trăn trở, phiền lòng (vì chuyện gì)' }
           }
         ]
       },
@@ -33252,7 +33275,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '恐', reading: 'きょう' },
               { text: '怖', reading: 'ふ' }
             ],
-            meaning: { en: 'fear, terror', vi: 'sợ hãi' }
+            meaning: { en: 'fear, terror', vi: 'nỗi sợ hãi, khiếp sợ' }
           },
           {
             parts: [
@@ -33285,14 +33308,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '多', reading: 'た' },
               { text: '忙', reading: 'ぼう' }
             ],
-            meaning: { en: 'very busy', vi: 'bận rộn' }
+            meaning: { en: 'very busy', vi: 'rất bận, bận nhiều việc' }
           },
           {
             parts: [
               { text: '繁', reading: 'はん' },
               { text: '忙', reading: 'ぼう' }
             ],
-            meaning: { en: 'busy, pressed', vi: 'bận rộn tấp nập' }
+            meaning: { en: 'busy, pressed', vi: 'bận rộn tấp nập (mùa cao điểm)' }
           },
           {
             parts: [
@@ -33344,6 +33367,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '心', role: 'radical', radical: 61 }],
         examples: [
           {
+            parts: [{ text: '恋', reading: 'こい' }],
+            meaning: { en: 'love (romantic)', vi: 'tình yêu (nam nữ)' }
+          },
+          {
             parts: [
               { text: '恋', reading: 'れん' },
               { text: '愛', reading: 'あい' }
@@ -33388,7 +33415,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '迷', reading: 'めい' },
               { text: '惑', reading: 'わく' }
             ],
-            meaning: { en: 'trouble, nuisance', vi: 'phiền phức' }
+            meaning: { en: 'trouble, nuisance', vi: 'sự phiền hà (gây cho người khác)' }
           }
         ]
       }
@@ -33429,7 +33456,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '三', reading: 'さん' },
               { text: '脚', reading: 'きゃく' }
             ],
-            meaning: { en: 'tripod', vi: 'chân máy ba chân' }
+            meaning: { en: 'tripod', vi: 'giá ba chân (máy ảnh)' }
           }
         ]
       },
@@ -33444,6 +33471,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '肩', reading: 'かた' }],
+            meaning: { en: 'shoulder', vi: 'vai' }
+          },
+          {
             parts: [
               { text: '肩', reading: 'かた' },
               { text: '車', reading: 'ぐるま' }
@@ -33455,7 +33486,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '双', reading: 'そう' },
               { text: '肩', reading: 'けん' }
             ],
-            meaning: { en: 'both shoulders', vi: 'đôi vai' }
+            meaning: { en: 'both shoulders', vi: 'đôi vai (gánh trách nhiệm)' }
           },
           {
             parts: [
@@ -33476,6 +33507,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '旨', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '脂', reading: 'あぶら' }],
+            meaning: { en: 'fat, grease', vi: 'mỡ' }
+          },
           {
             parts: [
               { text: '油', reading: 'ゆ' },
@@ -33507,7 +33542,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '脱', reading: 'だっ' },
               { text: '出', reading: 'しゅつ' }
             ],
-            meaning: { en: 'escape, breakout', vi: 'thoát ra' }
+            meaning: { en: 'escape, breakout', vi: 'thoát ra, trốn thoát (khỏi nơi nguy hiểm)' }
           },
           {
             parts: [
@@ -33521,7 +33556,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '脱', reading: 'ぬ' },
               { text: 'ぐ', reading: 'ぐ' }
             ],
-            meaning: { en: 'to take off (clothes)', vi: 'cởi' }
+            meaning: { en: 'to take off (clothes)', vi: 'cởi (quần áo, giày)' }
           }
         ]
       },
@@ -33548,7 +33583,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '上', reading: 'あ' },
               { text: 'げ', reading: 'げ' }
             ],
-            meaning: { en: 'tossing up in the air', vi: 'tung hô lên' }
+            meaning: { en: 'tossing up in the air', vi: 'tung người lên (ăn mừng chiến thắng)' }
           },
           {
             parts: [
@@ -33653,7 +33688,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '脂', reading: 'し' },
               { text: '肪', reading: 'ぼう' }
             ],
-            meaning: { en: 'neutral fat, triglyceride', vi: 'mỡ trung tính' }
+            meaning: { en: 'neutral fat, triglyceride', vi: 'mỡ máu (triglyceride)' }
           }
         ]
       },
@@ -33668,11 +33703,15 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '腰', reading: 'こし' }],
+            meaning: { en: 'lower back, hips', vi: 'eo, thắt lưng, hông' }
+          },
+          {
             parts: [
               { text: '腰', reading: 'よう' },
               { text: '痛', reading: 'つう' }
             ],
-            meaning: { en: 'lower back pain', vi: 'đau lưng' }
+            meaning: { en: 'lower back pain', vi: 'đau thắt lưng' }
           },
           {
             parts: [
@@ -33694,6 +33733,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '腕', reading: 'うで' }],
+            meaning: { en: 'arm; skill', vi: 'cánh tay; tay nghề' }
+          },
+          {
             parts: [
               { text: '腕', reading: 'わん' },
               { text: '力', reading: 'りょく' }
@@ -33705,14 +33748,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '手', reading: 'しゅ' },
               { text: '腕', reading: 'わん' }
             ],
-            meaning: { en: 'ability, skill', vi: 'tài năng, tay nghề' }
+            meaning: { en: 'ability, skill', vi: 'tài cán, năng lực (điều hành, xử lý)' }
           },
           {
             parts: [
               { text: '腕', reading: 'うで' },
               { text: '前', reading: 'まえ' }
             ],
-            meaning: { en: 'skill, ability', vi: 'tay nghề' }
+            meaning: { en: 'skill, ability', vi: 'tay nghề, tài khéo (nấu ăn, thủ công)' }
           }
         ]
       }
@@ -33746,7 +33789,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '相', reading: 'そう' },
               { text: '違', reading: 'い' }
             ],
-            meaning: { en: 'difference, discrepancy', vi: 'khác biệt' }
+            meaning: { en: 'difference, discrepancy', vi: 'sự khác nhau, sai lệch (giữa hai điều)' }
           },
           {
             parts: [
@@ -33779,7 +33822,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '迎', reading: 'むか' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to welcome, to greet', vi: 'đón tiếp' }
+            meaning: { en: 'to welcome, to greet', vi: 'đón (khách, năm mới)' }
           }
         ]
       },
@@ -33795,7 +33838,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '派', reading: 'は' },
               { text: '遣', reading: 'けん' }
             ],
-            meaning: { en: 'dispatch, sending', vi: 'phái cử' }
+            meaning: { en: 'dispatch, sending', vi: 'phái cử, cử đi (nhân viên, quân đội)' }
           },
           {
             parts: [
@@ -33846,7 +33889,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '込', reading: 'こ' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to be crowded', vi: 'đông đúc' }
+            meaning: { en: 'to be crowded', vi: 'đông, chật (người, xe)' }
           }
         ]
       },
@@ -33865,14 +33908,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '遅', reading: 'ち' },
               { text: '刻', reading: 'こく' }
             ],
-            meaning: { en: 'being late, tardiness', vi: 'đến trễ' }
+            meaning: { en: 'being late, tardiness', vi: 'đến muộn (giờ học, giờ làm)' }
           },
           {
             parts: [
               { text: '遅', reading: 'ち' },
               { text: '延', reading: 'えん' }
             ],
-            meaning: { en: 'delay', vi: 'trì hoãn' }
+            meaning: { en: 'delay', vi: 'sự chậm trễ (tàu, chuyến bay)' }
           },
           {
             parts: [
@@ -33931,21 +33974,21 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '逃', reading: 'とう' },
               { text: '走', reading: 'そう' }
             ],
-            meaning: { en: 'flight, escape', vi: 'chạy trốn' }
+            meaning: { en: 'flight, escape', vi: 'tẩu thoát (khỏi hiện trường, cảnh sát)' }
           },
           {
             parts: [
               { text: '逃', reading: 'とう' },
               { text: '亡', reading: 'ぼう' }
             ],
-            meaning: { en: 'fleeing, escape', vi: 'đào tẩu' }
+            meaning: { en: 'fleeing, escape', vi: 'đào tẩu, trốn đi xa' }
           },
           {
             parts: [
               { text: '逃', reading: 'に' },
               { text: 'げる', reading: 'げる' }
             ],
-            meaning: { en: 'to run away, to flee', vi: 'chạy trốn' }
+            meaning: { en: 'to run away, to flee', vi: 'chạy trốn, bỏ chạy' }
           }
         ]
       },
@@ -33990,14 +34033,17 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '迫', reading: 'はく' },
               { text: '力', reading: 'りょく' }
             ],
-            meaning: { en: 'force, impact (of a scene)', vi: 'sức lôi cuốn' }
+            meaning: {
+              en: 'force, impact (of a scene)',
+              vi: 'sức mạnh lôi cuốn, sự hoành tráng (của cảnh, màn diễn)'
+            }
           },
           {
             parts: [
               { text: '圧', reading: 'あっ' },
               { text: '迫', reading: 'ぱく' }
             ],
-            meaning: { en: 'pressure, oppression', vi: 'áp bức, đè nén' }
+            meaning: { en: 'pressure, oppression', vi: 'đè nén, sức ép (lên ngực, tài chính)' }
           },
           {
             parts: [
@@ -34023,7 +34069,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '避', reading: 'ひ' },
               { text: '難', reading: 'なん' }
             ],
-            meaning: { en: 'evacuation, refuge', vi: 'lánh nạn' }
+            meaning: { en: 'evacuation, refuge', vi: 'lánh nạn, sơ tán' }
           },
           {
             parts: [
@@ -34037,7 +34083,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '避', reading: 'さ' },
               { text: 'ける', reading: 'ける' }
             ],
-            meaning: { en: 'to avoid', vi: 'tránh' }
+            meaning: { en: 'to avoid', vi: 'tránh, né (người, việc)' }
           }
         ]
       }
@@ -34078,7 +34124,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '含', reading: 'ふく' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to contain, to include', vi: 'bao gồm, ngậm' }
+            meaning: { en: 'to contain, to include', vi: 'bao gồm, chứa; ngậm (trong miệng)' }
           }
         ]
       },
@@ -34104,7 +34150,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '叫', reading: 'さけ' },
               { text: 'ぶ', reading: 'ぶ' }
             ],
-            meaning: { en: 'to shout, to cry out', vi: 'la hét' }
+            meaning: { en: 'to shout, to cry out', vi: 'la hét, kêu to' }
           },
           {
             parts: [
@@ -34207,7 +34253,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '吹', reading: 'ふ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to blow', vi: 'thổi' }
+            meaning: { en: 'to blow', vi: 'thổi (gió, sáo)' }
           }
         ]
       },
@@ -34223,14 +34269,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '感', reading: 'かん' },
               { text: '嘆', reading: 'たん' }
             ],
-            meaning: { en: 'admiration; exclamation', vi: 'cảm thán' }
+            meaning: { en: 'admiration; exclamation', vi: 'thán phục, trầm trồ' }
           },
           {
             parts: [
               { text: '悲', reading: 'ひ' },
               { text: '嘆', reading: 'たん' }
             ],
-            meaning: { en: 'grief, lamentation', vi: 'bi thương' }
+            meaning: { en: 'grief, lamentation', vi: 'đau buồn, than khóc' }
           },
           {
             parts: [
@@ -34256,7 +34302,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '吐', reading: 'と' },
               { text: '露', reading: 'ろ' }
             ],
-            meaning: { en: 'expressing (feelings)', vi: 'thổ lộ' }
+            meaning: { en: 'expressing (feelings)', vi: 'thổ lộ, bày tỏ (tâm sự)' }
           },
           {
             parts: [
@@ -34319,7 +34365,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '噴', reading: 'ふん' },
               { text: '出', reading: 'しゅつ' }
             ],
-            meaning: { en: 'gushing out, spewing', vi: 'phun ra' }
+            meaning: { en: 'gushing out, spewing', vi: 'phun trào ra (khí, nước, bất mãn)' }
           },
           {
             parts: [
@@ -34353,14 +34399,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '依', reading: 'い' },
               { text: '頼', reading: 'らい' }
             ],
-            meaning: { en: 'request; reliance', vi: 'nhờ vả, ủy thác' }
+            meaning: { en: 'request; reliance', vi: 'yêu cầu, nhờ làm (công việc)' }
           },
           {
             parts: [
               { text: '依', reading: 'い' },
               { text: '存', reading: 'ぞん' }
             ],
-            meaning: { en: 'dependence', vi: 'lệ thuộc' }
+            meaning: { en: 'dependence', vi: 'phụ thuộc, nghiện (vào điều gì)' }
           },
           {
             parts: [
@@ -34400,7 +34446,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '偉', reading: 'えら' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'great, admirable', vi: 'giỏi, đáng nể' }
+            meaning: { en: 'great, admirable', vi: 'giỏi giang, đáng nể; có địa vị cao' }
           }
         ]
       },
@@ -34416,7 +34462,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '介', reading: 'かい' },
               { text: '護', reading: 'ご' }
             ],
-            meaning: { en: 'nursing care', vi: 'chăm sóc, điều dưỡng' }
+            meaning: { en: 'nursing care', vi: 'chăm sóc (người già, người khuyết tật)' }
           },
           {
             parts: [
@@ -34456,7 +34502,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '行', reading: 'ぎょう' },
               { text: '儀', reading: 'ぎ' }
             ],
-            meaning: { en: 'manners, behavior', vi: 'cách cư xử' }
+            meaning: { en: 'manners, behavior', vi: 'cách cư xử, phép tắc (ăn ngồi)' }
           }
         ]
       },
@@ -34475,14 +34521,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '仰', reading: 'ぎょう' },
               { text: '天', reading: 'てん' }
             ],
-            meaning: { en: 'looking up to heaven; astonishment', vi: 'ngửa mặt kinh ngạc' }
+            meaning: { en: 'looking up to heaven; astonishment', vi: 'kinh ngạc, sửng sốt' }
           },
           {
             parts: [
               { text: '信', reading: 'しん' },
               { text: '仰', reading: 'こう' }
             ],
-            meaning: { en: 'religious faith', vi: 'tín ngưỡng' }
+            meaning: { en: 'religious faith', vi: 'đức tin, tín ngưỡng (tôn giáo)' }
           },
           {
             parts: [
@@ -34515,7 +34561,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '傾', reading: 'かたむ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to lean, to tilt', vi: 'nghiêng' }
+            meaning: { en: 'to lean, to tilt', vi: 'nghiêng, ngả (sang một bên)' }
           }
         ]
       },
@@ -34534,7 +34580,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '伺', reading: 'し' },
               { text: '候', reading: 'こう' }
             ],
-            meaning: { en: 'inquiring after (someone)', vi: 'thăm hỏi (kính)' }
+            meaning: { en: 'inquiring after (someone)', vi: 'đến hầu, chầu (bậc trên)' }
           },
           {
             parts: [
@@ -34579,7 +34625,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '侵', reading: 'おか' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to invade, to violate', vi: 'xâm phạm' }
+            meaning: { en: 'to invade, to violate', vi: 'xâm phạm (quyền, lãnh thổ)' }
           }
         ]
       },
@@ -34624,21 +34670,21 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '風', reading: 'ふう' },
               { text: '俗', reading: 'ぞく' }
             ],
-            meaning: { en: 'customs, manners', vi: 'phong tục' }
+            meaning: { en: 'customs, manners', vi: 'phong tục, tập quán' }
           },
           {
             parts: [
               { text: '俗', reading: 'ぞく' },
               { text: '語', reading: 'ご' }
             ],
-            meaning: { en: 'slang, colloquialism', vi: 'tục ngữ, tiếng lóng' }
+            meaning: { en: 'slang, colloquialism', vi: 'tiếng lóng, khẩu ngữ' }
           },
           {
             parts: [
               { text: '世', reading: 'せ' },
               { text: '俗', reading: 'ぞく' }
             ],
-            meaning: { en: 'worldly affairs', vi: 'thế tục' }
+            meaning: { en: 'worldly affairs', vi: 'thế tục, chuyện đời thường' }
           }
         ]
       }
@@ -34672,7 +34718,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '維', reading: 'い' },
               { text: '新', reading: 'しん' }
             ],
-            meaning: { en: 'restoration (Meiji)', vi: 'duy tân' }
+            meaning: { en: 'restoration (Meiji)', vi: 'cuộc duy tân, cải cách (thời Minh Trị)' }
           }
         ]
       },
@@ -34717,11 +34763,18 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '糸', role: 'radical', radical: 120 }],
         examples: [
           {
+            parts: [{ text: '縁', reading: 'えん' }],
+            meaning: {
+              en: 'fate, bond, connection',
+              vi: 'duyên, mối quan hệ (giữa người với người)'
+            }
+          },
+          {
             parts: [
               { text: '縁', reading: 'えん' },
               { text: '側', reading: 'がわ' }
             ],
-            meaning: { en: 'veranda', vi: 'hiên nhà' }
+            meaning: { en: 'veranda', vi: 'hiên gỗ (nhà kiểu Nhật)' }
           },
           {
             parts: [
@@ -34751,7 +34804,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '継', reading: 'けい' },
               { text: '続', reading: 'ぞく' }
             ],
-            meaning: { en: 'continuation', vi: 'tiếp tục' }
+            meaning: { en: 'continuation', vi: 'sự tiếp tục, duy trì liên tục' }
           },
           {
             parts: [
@@ -34780,6 +34833,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '紫', reading: 'むらさき' }],
+            meaning: { en: 'purple', vi: 'màu tím' }
+          },
+          {
             parts: [
               { text: '紫', reading: 'し' },
               { text: '外', reading: 'がい' },
@@ -34792,7 +34849,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '紫', reading: 'むらさき' },
               { text: '色', reading: 'いろ' }
             ],
-            meaning: { en: 'purple (color)', vi: 'màu tím' }
+            meaning: { en: 'purple (color)', vi: 'sắc tím (nói rõ là màu)' }
           },
           {
             parts: [
@@ -34854,14 +34911,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '繁', reading: 'はん' },
               { text: '栄', reading: 'えい' }
             ],
-            meaning: { en: 'prosperity', vi: 'phồn vinh' }
+            meaning: { en: 'prosperity', vi: 'phồn vinh, thịnh vượng (đất nước, gia tộc)' }
           },
           {
             parts: [
               { text: '繁', reading: 'はん' },
               { text: '盛', reading: 'じょう' }
             ],
-            meaning: { en: 'prosperity, booming', vi: 'phát đạt' }
+            meaning: { en: 'prosperity, booming', vi: 'đông khách, làm ăn phát đạt (cửa hàng)' }
           },
           {
             parts: [
@@ -34883,6 +34940,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '罔', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '網', reading: 'あみ' }],
+            meaning: { en: 'net', vi: 'cái lưới' }
+          },
           {
             parts: [
               { text: '通', reading: 'つう' },
@@ -35003,7 +35064,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '汚', reading: 'きたな' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'dirty', vi: 'bẩn' }
+            meaning: { en: 'dirty', vi: 'bẩn, dơ; hèn hạ (cách làm)' }
           }
         ]
       },
@@ -35036,7 +35097,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '不', reading: 'ふ' },
               { text: '況', reading: 'きょう' }
             ],
-            meaning: { en: 'recession, slump', vi: 'suy thoái' }
+            meaning: { en: 'recession, slump', vi: 'suy thoái kinh tế' }
           }
         ]
       },
@@ -35070,7 +35131,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '登', reading: 'のぼ' },
               { text: 'り', reading: 'り' }
             ],
-            meaning: { en: 'stream climbing', vi: 'leo suối' }
+            meaning: { en: 'stream climbing', vi: 'leo ngược dòng suối (môn leo núi)' }
           }
         ]
       },
@@ -35096,14 +35157,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '添', reading: 'てん' },
               { text: '付', reading: 'ぷ' }
             ],
-            meaning: { en: 'attachment', vi: 'đính kèm' }
+            meaning: { en: 'attachment', vi: 'đính kèm (tệp, tài liệu)' }
           },
           {
             parts: [
               { text: '添', reading: 'そ' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to add, to attach', vi: 'kèm theo' }
+            meaning: { en: 'to add, to attach', vi: 'thêm vào, kèm theo (món, lời)' }
           }
         ]
       },
@@ -35129,7 +35190,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '渡', reading: 'わた' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to cross over', vi: 'băng qua' }
+            meaning: { en: 'to cross over', vi: 'băng qua (đường, sông)' }
           }
         ]
       },
@@ -35148,7 +35209,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '宿', reading: 'しゅく' },
               { text: '泊', reading: 'はく' }
             ],
-            meaning: { en: 'lodging, staying', vi: 'lưu trú' }
+            meaning: { en: 'lodging, staying', vi: 'lưu trú, nghỉ trọ (khách sạn)' }
           },
           {
             parts: [
@@ -35181,7 +35242,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '海', reading: 'かい' },
               { text: '浜', reading: 'ひん' }
             ],
-            meaning: { en: 'seashore, beach', vi: 'bờ biển' }
+            meaning: { en: 'seashore, beach', vi: 'vùng bờ biển (văn viết)' }
           },
           {
             parts: [
@@ -35294,7 +35355,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '溶', reading: 'と' },
               { text: 'ける', reading: 'ける' }
             ],
-            meaning: { en: 'to melt, to dissolve', vi: 'tan ra' }
+            meaning: { en: 'to melt, to dissolve', vi: 'tan chảy, hòa tan (đá, đường)' }
           }
         ]
       }
@@ -35321,7 +35382,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '老', reading: 'ろう' },
               { text: '朽', reading: 'きゅう' }
             ],
-            meaning: { en: 'decrepitude, dilapidation', vi: 'cũ nát' }
+            meaning: { en: 'decrepitude, dilapidation', vi: 'cũ kỹ, xuống cấp (nhà, máy móc)' }
           },
           {
             parts: [
@@ -35335,7 +35396,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '朽', reading: 'く' },
               { text: 'ちる', reading: 'ちる' }
             ],
-            meaning: { en: 'to rot, to decay', vi: 'mục nát' }
+            meaning: { en: 'to rot, to decay', vi: 'mục rữa (gỗ)' }
           }
         ]
       },
@@ -35368,7 +35429,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '枯', reading: 'か' },
               { text: 'れる', reading: 'れる' }
             ],
-            meaning: { en: 'to wither', vi: 'héo, khô' }
+            meaning: { en: 'to wither', vi: 'héo khô (cây, hoa)' }
           }
         ]
       },
@@ -35424,7 +35485,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '柔', reading: 'やわ' },
               { text: 'らかい', reading: 'らかい' }
             ],
-            meaning: { en: 'soft', vi: 'mềm' }
+            meaning: { en: 'soft', vi: 'mềm, mềm mại' }
           }
         ]
       },
@@ -35438,6 +35499,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '兆', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '桃', reading: 'もも' }],
+            meaning: { en: 'peach', vi: 'quả đào' }
+          },
           {
             parts: [
               { text: '白', reading: 'はく' },
@@ -35498,11 +35563,15 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '柄', reading: 'がら' }],
+            meaning: { en: 'pattern, design (on cloth)', vi: 'hoa văn, họa tiết (trên vải)' }
+          },
+          {
             parts: [
               { text: '横', reading: 'おう' },
               { text: '柄', reading: 'へい' }
             ],
-            meaning: { en: 'arrogant, haughty', vi: 'kiêu ngạo' }
+            meaning: { en: 'arrogant, haughty', vi: 'hống hách, xấc xược (thái độ)' }
           },
           {
             parts: [
@@ -35530,6 +35599,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '闌', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '欄', reading: 'らん' }],
+            meaning: { en: 'column, section (of a page or form)', vi: 'mục, cột (báo, biểu mẫu)' }
+          },
           {
             parts: [
               { text: '欄', reading: 'らん' },
@@ -35577,7 +35650,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '扱', reading: 'あつか' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to handle, to deal with', vi: 'xử lý, đối xử' }
+            meaning: {
+              en: 'to handle, to deal with',
+              vi: 'sử dụng, xử lý (đồ vật); đối xử (với người)'
+            }
           },
           {
             parts: [
@@ -35585,7 +35661,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '扱', reading: 'あつか' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'handling, treatment', vi: 'cách xử lý' }
+            meaning: { en: 'handling, treatment', vi: 'cách sử dụng, cách bảo quản (sản phẩm)' }
           },
           {
             parts: [
@@ -35612,14 +35688,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '援', reading: 'えん' },
               { text: '助', reading: 'じょ' }
             ],
-            meaning: { en: 'assistance, aid', vi: 'viện trợ' }
+            meaning: { en: 'assistance, aid', vi: 'viện trợ, giúp đỡ (tiền, vật chất)' }
           },
           {
             parts: [
               { text: '応', reading: 'おう' },
               { text: '援', reading: 'えん' }
             ],
-            meaning: { en: 'cheering, support', vi: 'cổ vũ' }
+            meaning: { en: 'cheering, support', vi: 'cổ vũ (đội, người thi đấu); ủng hộ' }
           },
           {
             parts: [
@@ -35678,14 +35754,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '対', reading: 'たい' },
               { text: '抗', reading: 'こう' }
             ],
-            meaning: { en: 'opposition, rivalry', vi: 'đối kháng' }
+            meaning: { en: 'opposition, rivalry', vi: 'đối đầu, cạnh tranh (với đối thủ)' }
           },
           {
             parts: [
               { text: '抗', reading: 'こう' },
               { text: '議', reading: 'ぎ' }
             ],
-            meaning: { en: 'protest', vi: 'kháng nghị' }
+            meaning: { en: 'protest', vi: 'phản đối, kháng nghị' }
           }
         ]
       },
@@ -35737,7 +35813,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '抵', reading: 'てい' },
               { text: '抗', reading: 'こう' }
             ],
-            meaning: { en: 'resistance', vi: 'kháng cự' }
+            meaning: { en: 'resistance', vi: 'kháng cự, chống cự; điện trở' }
           },
           {
             parts: [
@@ -35751,7 +35827,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '大', reading: 'たい' },
               { text: '抵', reading: 'てい' }
             ],
-            meaning: { en: 'generally, mostly', vi: 'đại để, thường' }
+            meaning: { en: 'generally, mostly', vi: 'thường thì, hầu hết' }
           }
         ]
       },
@@ -35784,7 +35860,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '摘', reading: 'つ' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to pick, to pluck', vi: 'ngắt, hái' }
+            meaning: { en: 'to pick, to pluck', vi: 'hái, ngắt (hoa, chè)' }
           }
         ]
       },
@@ -35836,7 +35912,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '運', reading: 'うん' },
               { text: '搬', reading: 'ぱん' }
             ],
-            meaning: { en: 'transportation, conveyance', vi: 'vận chuyển' }
+            meaning: { en: 'transportation, conveyance', vi: 'vận chuyển, khuân chở (hàng nặng)' }
           },
           {
             parts: [
@@ -35872,6 +35948,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '于', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '芋', reading: 'いも' }],
+            meaning: { en: 'potato, tuber', vi: 'củ khoai (nói chung)' }
+          },
           {
             parts: [
               { text: '里', reading: 'さと' },
@@ -35944,14 +36024,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '荒', reading: 'こう' },
               { text: '野', reading: 'や' }
             ],
-            meaning: { en: 'wilderness', vi: 'hoang dã, đồng hoang' }
+            meaning: { en: 'wilderness', vi: 'đồng hoang, vùng hoang vu' }
           },
           {
             parts: [
               { text: '荒', reading: 'あら' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'rough, wild', vi: 'thô bạo, dữ' }
+            meaning: { en: 'rough, wild', vi: 'dữ dội, thô bạo (sóng, tính khí)' }
           }
         ]
       },
@@ -35977,7 +36057,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '芝', reading: 'しば' },
               { text: '居', reading: 'い' }
             ],
-            meaning: { en: 'play, drama; pretense', vi: 'kịch; giả vờ' }
+            meaning: { en: 'play, drama; pretense', vi: 'vở kịch; màn kịch (giả vờ)' }
           },
           {
             parts: [
@@ -35998,6 +36078,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '新', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '薪', reading: 'まき' }],
+            meaning: { en: 'firewood', vi: 'củi (để đốt)' }
+          },
           {
             parts: [
               { text: '薪', reading: 'しん' },
@@ -36037,7 +36121,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '蓄', reading: 'ちく' },
               { text: '積', reading: 'せき' }
             ],
-            meaning: { en: 'accumulation', vi: 'tích lũy' }
+            meaning: { en: 'accumulation', vi: 'tích tụ, tích lũy (mệt mỏi, kinh nghiệm)' }
           },
           {
             parts: [
@@ -36051,7 +36135,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '蓄', reading: 'たくわ' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to store up, to save', vi: 'tích trữ' }
+            meaning: { en: 'to store up, to save', vi: 'dự trữ, để dành (lương thực, sức lực)' }
           }
         ]
       },
@@ -36084,7 +36168,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '薄', reading: 'うす' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'thin, light (color)', vi: 'mỏng, nhạt' }
+            meaning: { en: 'thin, light (color)', vi: 'mỏng; nhạt (màu, vị)' }
           }
         ]
       },
@@ -36184,14 +36268,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '誇', reading: 'こ' },
               { text: '大', reading: 'だい' }
             ],
-            meaning: { en: 'exaggerated, grandiose', vi: 'khoa trương' }
+            meaning: { en: 'exaggerated, grandiose', vi: 'khoa trương, thổi phồng (quảng cáo)' }
           },
           {
             parts: [
               { text: '誇', reading: 'ほこ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to be proud of', vi: 'tự hào' }
+            meaning: { en: 'to be proud of', vi: 'tự hào, hãnh diện (về điều gì)' }
           }
         ]
       },
@@ -36210,7 +36294,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '詳', reading: 'しょう' },
               { text: '細', reading: 'さい' }
             ],
-            meaning: { en: 'details, particulars', vi: 'chi tiết' }
+            meaning: { en: 'details, particulars', vi: 'chi tiết, cụ thể (thông tin)' }
           },
           {
             parts: [
@@ -36224,7 +36308,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '詳', reading: 'くわ' },
               { text: 'しい', reading: 'しい' }
             ],
-            meaning: { en: 'detailed; well-informed', vi: 'chi tiết; rành' }
+            meaning: {
+              en: 'detailed; well-informed',
+              vi: 'kỹ lưỡng, chi tiết; am hiểu (về điều gì)'
+            }
           }
         ]
       },
@@ -36250,7 +36337,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '訴', reading: 'うった' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to appeal, to sue', vi: 'kiện; kêu gọi' }
+            meaning: { en: 'to appeal, to sue', vi: 'kiện (ra tòa); kêu gọi; than (đau)' }
           }
         ]
       },
@@ -36273,14 +36360,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '栄', reading: 'えい' },
               { text: '誉', reading: 'よ' }
             ],
-            meaning: { en: 'glory, honor', vi: 'vinh dự' }
+            meaning: { en: 'glory, honor', vi: 'vinh dự, vinh quang (giải thưởng)' }
           },
           {
             parts: [
               { text: '誉', reading: 'ほま' },
               { text: 'れ', reading: 'れ' }
             ],
-            meaning: { en: 'honor, glory', vi: 'niềm vinh dự' }
+            meaning: { en: 'honor, glory', vi: 'niềm tự hào (cho gia đình, quê hương)' }
           }
         ]
       },
@@ -36313,7 +36400,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '歌', reading: 'か' },
               { text: '謡', reading: 'よう' }
             ],
-            meaning: { en: 'song, ballad', vi: 'ca dao, ca khúc' }
+            meaning: { en: 'song, ballad', vi: 'bài hát, ca khúc (đại chúng)' }
           }
         ]
       },
@@ -36332,7 +36419,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '記', reading: 'き' },
               { text: '憶', reading: 'おく' }
             ],
-            meaning: { en: 'memory', vi: 'ký ức' }
+            meaning: { en: 'memory', vi: 'trí nhớ, ký ức' }
           },
           {
             parts: [
@@ -36402,14 +36489,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '恒', reading: 'こう' },
               { text: '星', reading: 'せい' }
             ],
-            meaning: { en: 'fixed star', vi: 'hằng tinh' }
+            meaning: { en: 'fixed star', vi: 'hằng tinh (ngôi sao tự phát sáng)' }
           },
           {
             parts: [
               { text: '恒', reading: 'こう' },
               { text: '例', reading: 'れい' }
             ],
-            meaning: { en: 'customary, annual', vi: 'thường lệ' }
+            meaning: { en: 'customary, annual', vi: 'thông lệ (hằng năm)' }
           }
         ]
       },
@@ -36435,7 +36522,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '惨', reading: 'さん' },
               { text: '事', reading: 'じ' }
             ],
-            meaning: { en: 'disaster, tragedy', vi: 'thảm họa' }
+            meaning: { en: 'disaster, tragedy', vi: 'thảm kịch, tai nạn thảm khốc' }
           },
           {
             parts: [
@@ -36461,14 +36548,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '考', reading: 'こう' },
               { text: '慮', reading: 'りょ' }
             ],
-            meaning: { en: 'consideration', vi: 'cân nhắc' }
+            meaning: { en: 'consideration', vi: 'cân nhắc, xét đến' }
           },
           {
             parts: [
               { text: '遠', reading: 'えん' },
               { text: '慮', reading: 'りょ' }
             ],
-            meaning: { en: 'reserve, restraint', vi: 'khách sáo, dè dặt' }
+            meaning: { en: 'reserve, restraint', vi: 'khách sáo, ngại ngần; xin kiêng (hút thuốc)' }
           },
           {
             parts: [
@@ -36542,7 +36629,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '堅', reading: 'かた' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'hard, firm', vi: 'cứng, chắc' }
+            meaning: { en: 'hard, firm', vi: 'chắc chắn; cứng nhắc, nghiêm túc (tính cách)' }
           }
         ]
       },
@@ -36568,14 +36655,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '執', reading: 'しゅう' },
               { text: '念', reading: 'ねん' }
             ],
-            meaning: { en: 'tenacity, obsession', vi: 'sự cố chấp' }
+            meaning: { en: 'tenacity, obsession', vi: 'sự cố chấp, quyết theo đuổi đến cùng' }
           },
           {
             parts: [
               { text: '執', reading: 'しっ' },
               { text: '行', reading: 'こう' }
             ],
-            meaning: { en: 'execution, enforcement', vi: 'thi hành' }
+            meaning: { en: 'execution, enforcement', vi: 'thi hành (án, ngân sách)' }
           }
         ]
       },
@@ -36594,14 +36681,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '堤', reading: 'てい' },
               { text: '防', reading: 'ぼう' }
             ],
-            meaning: { en: 'embankment, levee', vi: 'đê điều' }
+            meaning: { en: 'embankment, levee', vi: 'con đê (ven sông)' }
           },
           {
             parts: [
               { text: '突', reading: 'とっ' },
               { text: '堤', reading: 'てい' }
             ],
-            meaning: { en: 'jetty, breakwater', vi: 'kè chắn sóng' }
+            meaning: { en: 'jetty, breakwater', vi: 'kè nhô ra biển' }
           },
           {
             parts: [
@@ -36623,6 +36710,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '荅', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '塔', reading: 'とう' }],
+            meaning: { en: 'tower, pagoda', vi: 'tòa tháp' }
+          },
           {
             parts: [
               { text: '鉄', reading: 'てっ' },
@@ -36657,6 +36748,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
+          {
+            parts: [{ text: '壁', reading: 'かべ' }],
+            meaning: { en: 'wall', vi: 'bức tường' }
+          },
           {
             parts: [
               { text: '壁', reading: 'へき' },
@@ -36725,6 +36820,13 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '陰', reading: 'かげ' }],
+            meaning: {
+              en: 'shade; behind (something)',
+              vi: 'chỗ khuất, phía sau (vật che); sau lưng (ai)'
+            }
+          },
+          {
             parts: [
               { text: '陰', reading: 'いん' },
               { text: '気', reading: 'き' }
@@ -36769,7 +36871,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '隠', reading: 'かく' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to hide, to conceal', vi: 'giấu' }
+            meaning: { en: 'to hide, to conceal', vi: 'giấu, che giấu' }
           }
         ]
       },
@@ -36845,6 +36947,13 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '山', role: 'radical', radical: 46 }],
         examples: [
           {
+            parts: [{ text: '峠', reading: 'とうげ' }],
+            meaning: {
+              en: 'mountain pass; peak (of a crisis)',
+              vi: 'con đèo; giai đoạn gay go nhất'
+            }
+          },
+          {
             parts: [
               { text: '峠', reading: 'とうげ' },
               { text: '道', reading: 'みち' }
@@ -36878,6 +36987,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '夆', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '峰', reading: 'みね' }],
+            meaning: { en: 'peak, summit', vi: 'đỉnh núi, ngọn núi' }
+          },
           {
             parts: [
               { text: '連', reading: 'れん' },
@@ -36956,11 +37069,15 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '跡', reading: 'あと' }],
+            meaning: { en: 'mark, trace', vi: 'dấu vết, vết (để lại)' }
+          },
+          {
             parts: [
               { text: '追', reading: 'つい' },
               { text: '跡', reading: 'せき' }
             ],
-            meaning: { en: 'pursuit, tracking', vi: 'truy vết' }
+            meaning: { en: 'pursuit, tracking', vi: 'truy đuổi, theo dấu (tội phạm, đơn hàng)' }
           },
           {
             parts: [
@@ -37007,7 +37124,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '跳', reading: 'は' },
               { text: 'ねる', reading: 'ねる' }
             ],
-            meaning: { en: 'to jump, to hop', vi: 'nhảy lên' }
+            meaning: { en: 'to jump, to hop', vi: 'nảy lên, nhảy lên (cá, bóng); bắn (nước)' }
           }
         ]
       },
@@ -37033,14 +37150,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '雑', reading: 'ざっ' },
               { text: '踏', reading: 'とう' }
             ],
-            meaning: { en: 'crowd, congestion', vi: 'chen chúc' }
+            meaning: { en: 'crowd, congestion', vi: 'đám đông chen chúc (phố xá)' }
           },
           {
             parts: [
               { text: '踏', reading: 'ふ' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to step on', vi: 'giẫm, đạp' }
+            meaning: { en: 'to step on', vi: 'giẫm lên, đạp (phanh)' }
           }
         ]
       },
@@ -37059,7 +37176,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '活', reading: 'かつ' },
               { text: '躍', reading: 'やく' }
             ],
-            meaning: { en: 'active role, activity', vi: 'hoạt động sôi nổi' }
+            meaning: {
+              en: 'active role, activity',
+              vi: 'hoạt động tích cực, tỏa sáng (trong vai trò)'
+            }
           },
           {
             parts: [
@@ -37092,14 +37212,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '舞', reading: 'ぶ' },
               { text: '踊', reading: 'よう' }
             ],
-            meaning: { en: 'dance, dancing', vi: 'vũ đạo, múa' }
+            meaning: { en: 'dance, dancing', vi: 'nghệ thuật múa (truyền thống)' }
           },
           {
             parts: [
               { text: '踊', reading: 'おど' },
               { text: 'り', reading: 'り' }
             ],
-            meaning: { en: 'a dance', vi: 'điệu múa' }
+            meaning: { en: 'a dance', vi: 'điệu nhảy, điệu múa' }
           },
           {
             parts: [
@@ -37156,7 +37276,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '遠', reading: 'えん' },
               { text: '征', reading: 'せい' }
             ],
-            meaning: { en: 'expedition, away game', vi: 'viễn chinh' }
+            meaning: { en: 'expedition, away game', vi: 'viễn chinh; thi đấu xa nhà' }
           },
           {
             parts: [
@@ -37208,6 +37328,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '彼', reading: 'かれ' }],
+            meaning: { en: 'he, him; boyfriend', vi: 'anh ấy; bạn trai' }
+          },
+          {
             parts: [
               { text: '彼', reading: 'かの' },
               { text: '女', reading: 'じょ' }
@@ -37242,7 +37366,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '微', reading: 'び' },
               { text: '笑', reading: 'しょう' }
             ],
-            meaning: { en: 'smile', vi: 'mỉm cười' }
+            meaning: { en: 'smile', vi: 'nụ cười mỉm' }
           },
           {
             parts: [
@@ -37273,18 +37397,22 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '暇', reading: 'ひま' }],
+            meaning: { en: 'free time; not busy', vi: 'thời gian rảnh; rảnh rỗi' }
+          },
+          {
             parts: [
               { text: '休', reading: 'きゅう' },
               { text: '暇', reading: 'か' }
             ],
-            meaning: { en: 'holiday, leave', vi: 'kỳ nghỉ' }
+            meaning: { en: 'holiday, leave', vi: 'kỳ nghỉ, ngày nghỉ phép' }
           },
           {
             parts: [
               { text: '余', reading: 'よ' },
               { text: '暇', reading: 'か' }
             ],
-            meaning: { en: 'leisure, spare time', vi: 'thời gian rảnh' }
+            meaning: { en: 'leisure, spare time', vi: 'thời gian rảnh (để giải trí)' }
           },
           {
             parts: [
@@ -37317,7 +37445,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '要', reading: 'よう' },
               { text: '旨', reading: 'し' }
             ],
-            meaning: { en: 'gist, summary', vi: 'ý chính' }
+            meaning: { en: 'gist, summary', vi: 'ý chính, tóm tắt (bài viết)' }
           },
           {
             parts: [
@@ -37338,6 +37466,13 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '日', role: 'radical', radical: 72 }
         ],
         examples: [
+          {
+            parts: [{ text: '旬', reading: 'しゅん' }],
+            meaning: {
+              en: 'season (when a food is at its best)',
+              vi: 'mùa (lúc thực phẩm ngon nhất)'
+            }
+          },
           {
             parts: [
               { text: '上', reading: 'じょう' },
@@ -37443,7 +37578,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '普', reading: 'ふ' },
               { text: '通', reading: 'つう' }
             ],
-            meaning: { en: 'ordinary, usual', vi: 'thông thường' }
+            meaning: { en: 'ordinary, usual', vi: 'bình thường, thông thường' }
           },
           {
             parts: [
@@ -37469,7 +37604,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '西', reading: 'せい' },
               { text: '暦', reading: 'れき' }
             ],
-            meaning: { en: 'Western calendar (AD)', vi: 'dương lịch' }
+            meaning: { en: 'Western calendar (AD)', vi: 'Công lịch (năm tính theo Công nguyên)' }
           },
           {
             parts: [
@@ -37529,6 +37664,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '煙', reading: 'けむり' }],
+            meaning: { en: 'smoke', vi: 'khói' }
+          },
+          {
             parts: [
               { text: '煙', reading: 'えん' },
               { text: '突', reading: 'とつ' }
@@ -37559,7 +37698,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '煮', reading: 'しゃ' },
               { text: '沸', reading: 'ふつ' }
             ],
-            meaning: { en: 'boiling', vi: 'đun sôi' }
+            meaning: { en: 'boiling', vi: 'đun sôi (để khử trùng)' }
           },
           {
             parts: [
@@ -37573,7 +37712,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '煮', reading: 'に' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to boil, to simmer', vi: 'ninh, nấu' }
+            meaning: { en: 'to boil, to simmer', vi: 'ninh, nấu (trong nước, nước dùng)' }
           }
         ]
       },
@@ -37619,7 +37758,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '爆', reading: 'ばく' },
               { text: '発', reading: 'はつ' }
             ],
-            meaning: { en: 'explosion', vi: 'bùng nổ' }
+            meaning: { en: 'explosion', vi: 'vụ nổ, sự bùng nổ' }
           },
           {
             parts: [
@@ -37693,21 +37832,21 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '威', reading: 'い' },
               { text: '力', reading: 'りょく' }
             ],
-            meaning: { en: 'power, might', vi: 'uy lực' }
+            meaning: { en: 'power, might', vi: 'sức mạnh, uy lực (vũ khí, bão)' }
           },
           {
             parts: [
               { text: '権', reading: 'けん' },
               { text: '威', reading: 'い' }
             ],
-            meaning: { en: 'authority', vi: 'quyền uy' }
+            meaning: { en: 'authority', vi: 'uy tín, người có uy tín (trong ngành)' }
           },
           {
             parts: [
               { text: '威', reading: 'い' },
               { text: '圧', reading: 'あつ' }
             ],
-            meaning: { en: 'intimidation, coercion', vi: 'uy hiếp' }
+            meaning: { en: 'intimidation, coercion', vi: 'áp đảo, đè bẹp bằng uy thế' }
           }
         ]
       },
@@ -37740,7 +37879,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '新', reading: 'しん' },
               { text: '婚', reading: 'こん' }
             ],
-            meaning: { en: 'newlywed', vi: 'tân hôn' }
+            meaning: { en: 'newlywed', vi: 'mới cưới, tân hôn' }
           }
         ]
       },
@@ -37787,6 +37926,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '又', role: 'other' }
         ],
         examples: [
+          {
+            parts: [{ text: '奴', reading: 'やつ' }],
+            meaning: { en: 'guy, fellow (rough)', vi: 'gã, thằng (cách nói thô)' }
+          },
           {
             parts: [
               { text: '奴', reading: 'ど' },
@@ -37848,6 +37991,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '良', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '娘', reading: 'むすめ' }],
+            meaning: { en: 'daughter; young woman', vi: 'con gái tôi; cô gái trẻ' }
+          },
           {
             parts: [
               { text: '一人', reading: 'ひとり' },
@@ -37988,7 +38135,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '狩', reading: 'か' },
               { text: 'り', reading: 'り' }
             ],
-            meaning: { en: 'hunting; gathering', vi: 'cuộc săn; hái' }
+            meaning: { en: 'hunting; gathering', vi: 'cuộc săn; đi hái, đi ngắm (nấm, lá đỏ)' }
           },
           {
             parts: [
@@ -38009,6 +38156,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '犬', role: 'radical', radical: 94 }],
         examples: [
           {
+            parts: [{ text: '獣', reading: 'けもの' }],
+            meaning: { en: 'beast, animal', vi: 'con thú, thú vật' }
+          },
+          {
             parts: [
               { text: '獣', reading: 'じゅう' },
               { text: '医', reading: 'い' }
@@ -38020,7 +38171,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '野', reading: 'や' },
               { text: '獣', reading: 'じゅう' }
             ],
-            meaning: { en: 'wild beast', vi: 'dã thú' }
+            meaning: { en: 'wild beast', vi: 'thú hoang, dã thú' }
           }
         ]
       },
@@ -38039,14 +38190,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '猛', reading: 'もう' },
               { text: '烈', reading: 'れつ' }
             ],
-            meaning: { en: 'fierce, violent', vi: 'mãnh liệt' }
+            meaning: { en: 'fierce, violent', vi: 'dữ dội, mãnh liệt' }
           },
           {
             parts: [
               { text: '猛', reading: 'もう' },
               { text: '獣', reading: 'じゅう' }
             ],
-            meaning: { en: 'fierce animal', vi: 'mãnh thú' }
+            meaning: { en: 'fierce animal', vi: 'thú dữ (sư tử, hổ)' }
           },
           {
             parts: [
@@ -38080,7 +38231,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '鋭', reading: 'えい' },
               { text: '利', reading: 'り' }
             ],
-            meaning: { en: 'sharp, keen', vi: 'sắc bén' }
+            meaning: { en: 'sharp, keen', vi: 'sắc bén (lưỡi dao)' }
           },
           {
             parts: [
@@ -38094,7 +38245,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '鋭', reading: 'するど' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'sharp, pointed', vi: 'sắc, nhọn' }
+            meaning: { en: 'sharp, pointed', vi: 'sắc, nhọn; nhạy bén (giác quan)' }
           }
         ]
       },
@@ -38108,6 +38259,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '㕣', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '鉛', reading: 'なまり' }],
+            meaning: { en: 'lead (metal)', vi: 'chì (kim loại)' }
+          },
           {
             parts: [
               { text: '鉛', reading: 'えん' },
@@ -38146,7 +38301,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '鑑', reading: 'かん' },
               { text: '賞', reading: 'しょう' }
             ],
-            meaning: { en: 'appreciation (of art)', vi: 'thưởng thức' }
+            meaning: { en: 'appreciation (of art)', vi: 'thưởng thức (nghệ thuật, phim, nhạc)' }
           },
           {
             parts: [
@@ -38164,6 +38319,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['くさり'],
         parts: [{ char: '金', role: 'radical', radical: 167 }],
         examples: [
+          {
+            parts: [{ text: '鎖', reading: 'くさり' }],
+            meaning: { en: 'chain', vi: 'sợi xích, dây xích' }
+          },
           {
             parts: [
               { text: '閉', reading: 'へい' },
@@ -38216,7 +38375,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '鈍', reading: 'にぶ' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'dull, blunt', vi: 'cùn, chậm chạp' }
+            meaning: { en: 'dull, blunt', vi: 'cùn; chậm chạp, kém nhạy' }
           }
         ]
       },
@@ -38276,14 +38435,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '震', reading: 'しん' },
               { text: '動', reading: 'どう' }
             ],
-            meaning: { en: 'vibration, tremor', vi: 'chấn động' }
+            meaning: { en: 'vibration, tremor', vi: 'rung chuyển (mặt đất, động đất)' }
           },
           {
             parts: [
               { text: '震', reading: 'ふる' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to tremble, to shake', vi: 'run rẩy' }
+            meaning: { en: 'to tremble, to shake', vi: 'run, run rẩy (vì lạnh, sợ)' }
           }
         ]
       },
@@ -38297,6 +38456,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '務', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '霧', reading: 'きり' }],
+            meaning: { en: 'fog, mist', vi: 'sương mù' }
+          },
           {
             parts: [
               { text: '濃', reading: 'のう' },
@@ -38331,6 +38494,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '雷', reading: 'かみなり' }],
+            meaning: { en: 'thunder, lightning', vi: 'sấm sét' }
+          },
+          {
             parts: [
               { text: '雷', reading: 'らい' },
               { text: '鳴', reading: 'めい' }
@@ -38363,6 +38530,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '路', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '露', reading: 'つゆ' }],
+            meaning: { en: 'dew', vi: 'hạt sương, giọt sương' }
+          },
           {
             parts: [
               { text: '露', reading: 'ろ' },
@@ -38425,7 +38596,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '刈', reading: 'か' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to cut, to mow', vi: 'cắt, gặt' }
+            meaning: { en: 'to cut, to mow', vi: 'cắt, gặt (cỏ, lúa, tóc)' }
           }
         ]
       },
@@ -38439,6 +38610,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '刂', role: 'radical', radical: 18 }
         ],
         examples: [
+          {
+            parts: [{ text: '剣', reading: 'けん' }],
+            meaning: { en: 'sword', vi: 'thanh kiếm' }
+          },
           {
             parts: [
               { text: '剣', reading: 'けん' },
@@ -38477,7 +38652,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '薬', reading: 'やく' },
               { text: '剤', reading: 'ざい' }
             ],
-            meaning: { en: 'medicine, drug', vi: 'dược phẩm' }
+            meaning: { en: 'medicine, drug', vi: 'thuốc, dược chất (pha chế)' }
           },
           {
             parts: [
@@ -38517,7 +38692,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '刺', reading: 'さ' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to pierce, to stab', vi: 'đâm, chích' }
+            meaning: { en: 'to pierce, to stab', vi: 'đâm, chích (dao, kim, muỗi)' }
           }
         ]
       },
@@ -38576,7 +38751,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '攻', reading: 'せ' },
               { text: 'める', reading: 'める' }
             ],
-            meaning: { en: 'to attack', vi: 'tấn công' }
+            meaning: { en: 'to attack', vi: 'tấn công, đánh vào (thành, đối thủ)' }
           }
         ]
       },
@@ -38718,14 +38893,17 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '戦', reading: 'せん' },
               { text: '闘', reading: 'とう' }
             ],
-            meaning: { en: 'combat, battle', vi: 'chiến đấu' }
+            meaning: { en: 'combat, battle', vi: 'trận đánh, giao chiến (quân sự)' }
           },
           {
             parts: [
               { text: '闘', reading: 'たたか' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to fight, to struggle', vi: 'chiến đấu' }
+            meaning: {
+              en: 'to fight, to struggle',
+              vi: 'chiến đấu, đấu tranh (với bệnh, khó khăn)'
+            }
           }
         ]
       },
@@ -38740,6 +38918,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '刂', role: 'other' }
         ],
         examples: [
+          {
+            parts: [{ text: '罰', reading: 'ばつ' }],
+            meaning: { en: 'punishment, penalty', vi: 'hình phạt' }
+          },
           {
             parts: [
               { text: '罰', reading: 'ばっ' },
@@ -38778,7 +38960,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '襲', reading: 'しゅう' },
               { text: '撃', reading: 'げき' }
             ],
-            meaning: { en: 'attack, raid', vi: 'tập kích' }
+            meaning: { en: 'attack, raid', vi: 'đột kích, tập kích (bất ngờ)' }
           },
           {
             parts: [
@@ -38860,14 +39042,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '輝', reading: 'かがや' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to shine, to sparkle', vi: 'tỏa sáng' }
+            meaning: { en: 'to shine, to sparkle', vi: 'tỏa sáng, lấp lánh (sao, mắt)' }
           },
           {
             parts: [
               { text: '輝', reading: 'かがや' },
               { text: 'き', reading: 'き' }
             ],
-            meaning: { en: 'brilliance, glitter', vi: 'sự lấp lánh' }
+            meaning: { en: 'brilliance, glitter', vi: 'ánh sáng rực rỡ, vẻ rạng ngời' }
           }
         ]
       },
@@ -38894,7 +39076,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '軒', reading: 'けん' },
               { text: '家', reading: 'や' }
             ],
-            meaning: { en: 'detached house', vi: 'nhà riêng lẻ' }
+            meaning: { en: 'detached house', vi: 'nhà riêng (một căn, không phải chung cư)' }
           },
           {
             parts: [
@@ -38925,7 +39107,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '記', reading: 'き' },
               { text: '載', reading: 'さい' }
             ],
-            meaning: { en: 'mention, statement (in writing)', vi: 'ghi chép' }
+            meaning: {
+              en: 'mention, statement (in writing)',
+              vi: 'ghi, đăng (trong tài liệu, hồ sơ)'
+            }
           }
         ]
       },
@@ -39024,7 +39209,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '騒', reading: 'さわ' },
               { text: 'ぐ', reading: 'ぐ' }
             ],
-            meaning: { en: 'to make noise, to clamor', vi: 'làm ồn' }
+            meaning: { en: 'to make noise, to clamor', vi: 'làm ồn, làm náo loạn' }
           }
         ]
       },
@@ -39043,7 +39228,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '驚', reading: 'きょう' },
               { text: '異', reading: 'い' }
             ],
-            meaning: { en: 'wonder, marvel', vi: 'kinh dị, kỳ diệu' }
+            meaning: { en: 'wonder, marvel', vi: 'điều kỳ diệu, đáng kinh ngạc' }
           },
           {
             parts: [
@@ -39057,7 +39242,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '驚', reading: 'おどろ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to be surprised', vi: 'kinh ngạc' }
+            meaning: { en: 'to be surprised', vi: 'ngạc nhiên, giật mình' }
           }
         ]
       }
@@ -39124,7 +39309,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '秀', reading: 'しゅう' },
               { text: '才', reading: 'さい' }
             ],
-            meaning: { en: 'talented person, genius', vi: 'nhân tài' }
+            meaning: { en: 'talented person, genius', vi: 'người học giỏi, tài năng (về học vấn)' }
           },
           {
             parts: [
@@ -39179,6 +39364,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '稲', reading: 'いね' }],
+            meaning: { en: 'rice plant', vi: 'cây lúa' }
+          },
+          {
             parts: [
               { text: '稲', reading: 'いな' },
               { text: '作', reading: 'さく' }
@@ -39232,14 +39421,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '盗', reading: 'とう' },
               { text: '難', reading: 'なん' }
             ],
-            meaning: { en: 'theft, robbery', vi: 'vụ trộm' }
+            meaning: { en: 'theft, robbery', vi: 'bị mất trộm (đồ đạc)' }
           },
           {
             parts: [
               { text: '強', reading: 'ごう' },
               { text: '盗', reading: 'とう' }
             ],
-            meaning: { en: 'robbery, burglar', vi: 'cướp' }
+            meaning: { en: 'robbery, burglar', vi: 'vụ cướp, kẻ cướp (có vũ lực)' }
           },
           {
             parts: [
@@ -39265,7 +39454,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '基', reading: 'き' },
               { text: '盤', reading: 'ばん' }
             ],
-            meaning: { en: 'foundation, base', vi: 'nền tảng' }
+            meaning: { en: 'foundation, base', vi: 'nền tảng, cơ sở (hạ tầng, kinh tế)' }
           },
           {
             parts: [
@@ -39279,7 +39468,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '地', reading: 'じ' },
               { text: '盤', reading: 'ばん' }
             ],
-            meaning: { en: 'ground, base', vi: 'nền đất, cơ sở' }
+            meaning: { en: 'ground, base', vi: 'nền đất; địa bàn (bầu cử)' }
           }
         ]
       },
@@ -39332,18 +39521,18 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '一', reading: 'いっ' },
               { text: '瞬', reading: 'しゅん' }
             ],
-            meaning: { en: 'an instant', vi: 'một khoảnh khắc' }
+            meaning: { en: 'an instant', vi: 'trong chớp mắt, một thoáng' }
           },
           {
             parts: [
               { text: '瞬', reading: 'しゅん' },
               { text: '間', reading: 'かん' }
             ],
-            meaning: { en: 'moment, instant', vi: 'khoảnh khắc' }
+            meaning: { en: 'moment, instant', vi: 'khoảnh khắc, thời điểm (vừa xảy ra)' }
           },
           {
             parts: [
-              { text: '瞬', reading: 'また' },
+              { text: '瞬', reading: 'またた' },
               { text: 'く', reading: 'く' }
             ],
             meaning: { en: 'to blink, to twinkle', vi: 'chớp mắt, lấp lánh' }
@@ -39372,7 +39561,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '眠', reading: 'ねむ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to sleep', vi: 'ngủ' }
+            meaning: { en: 'to sleep', vi: 'ngủ say, chìm vào giấc ngủ' }
           }
         ]
       },
@@ -39383,6 +39572,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['たて'],
         parts: [{ char: '目', role: 'radical', radical: 109 }],
         examples: [
+          {
+            parts: [{ text: '盾', reading: 'たて' }],
+            meaning: { en: 'shield', vi: 'cái khiên' }
+          },
           {
             parts: [
               { text: '矛', reading: 'む' },
@@ -39434,7 +39627,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '寝', reading: 'ね' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to sleep, to lie down', vi: 'ngủ, nằm' }
+            meaning: { en: 'to sleep, to lie down', vi: 'đi ngủ; nằm' }
           }
         ]
       },
@@ -39453,7 +39646,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '疲', reading: 'ひ' },
               { text: '労', reading: 'ろう' }
             ],
-            meaning: { en: 'fatigue', vi: 'mệt mỏi' }
+            meaning: { en: 'fatigue', vi: 'sự mệt mỏi, kiệt sức' }
           },
           {
             parts: [
@@ -39493,7 +39686,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '触', reading: 'ふ' },
               { text: 'れる', reading: 'れる' }
             ],
-            meaning: { en: 'to touch', vi: 'chạm vào' }
+            meaning: { en: 'to touch', vi: 'chạm vào; đề cập (đến vấn đề)' }
           }
         ]
       },
@@ -39505,18 +39698,22 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '髟', role: 'radical', radical: 190 }],
         examples: [
           {
+            parts: [{ text: '髪', reading: 'かみ' }],
+            meaning: { en: 'hair (on the head)', vi: 'tóc' }
+          },
+          {
             parts: [
               { text: '頭', reading: 'とう' },
               { text: '髪', reading: 'はつ' }
             ],
-            meaning: { en: 'hair (of the head)', vi: 'tóc' }
+            meaning: { en: 'hair (of the head)', vi: 'tóc (trên đầu, văn viết)' }
           },
           {
             parts: [
               { text: '毛', reading: 'もう' },
               { text: '髪', reading: 'はつ' }
             ],
-            meaning: { en: 'hair', vi: 'tóc, lông tóc' }
+            meaning: { en: 'hair', vi: 'lông tóc (nói chung, y học)' }
           },
           {
             parts: [
@@ -39644,7 +39841,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '丈', reading: 'じょう' },
               { text: '夫', reading: 'ぶ' }
             ],
-            meaning: { en: 'sturdy, healthy', vi: 'chắc chắn, khỏe' }
+            meaning: { en: 'sturdy, healthy', vi: 'bền, chắc chắn; khỏe mạnh' }
           },
           {
             parts: [
@@ -39675,14 +39872,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '幾', reading: 'いく' },
               { text: '分', reading: 'ぶん' }
             ],
-            meaning: { en: 'somewhat, to some extent', vi: 'ít nhiều' }
+            meaning: { en: 'somewhat, to some extent', vi: 'phần nào, đôi chút' }
           },
           {
             parts: [
               { text: '幾', reading: 'いく' },
               { text: 'つ', reading: 'つ' }
             ],
-            meaning: { en: 'how many', vi: 'bao nhiêu cái' }
+            meaning: { en: 'how many', vi: 'bao nhiêu cái; mấy tuổi' }
           }
         ]
       },
@@ -39705,7 +39902,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '一', reading: 'いっ' },
               { text: '匹', reading: 'ぴき' }
             ],
-            meaning: { en: 'one animal (counter)', vi: 'một con' }
+            meaning: { en: 'one animal (counter)', vi: 'một con (thú nhỏ, cá)' }
           },
           {
             parts: [
@@ -39726,6 +39923,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '立', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '粒', reading: 'つぶ' }],
+            meaning: { en: 'grain, drop', vi: 'hạt, viên (vật nhỏ tròn)' }
+          },
           {
             parts: [
               { text: '粒', reading: 'りゅう' },
@@ -39760,26 +39961,30 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '幅', reading: 'はば' }],
+            meaning: { en: 'width', vi: 'bề rộng, chiều ngang' }
+          },
+          {
             parts: [
               { text: '幅', reading: 'はば' },
               { text: '広', reading: 'ひろ' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'wide, broad', vi: 'rộng rãi' }
+            meaning: { en: 'wide, broad', vi: 'rộng, đa dạng (phạm vi, lứa tuổi)' }
           },
           {
             parts: [
               { text: '全', reading: 'ぜん' },
               { text: '幅', reading: 'ぷく' }
             ],
-            meaning: { en: 'full, entire', vi: 'toàn bộ' }
+            meaning: { en: 'full, entire', vi: 'hết mực, hoàn toàn (tin tưởng)' }
           },
           {
             parts: [
               { text: '大', reading: 'おお' },
               { text: '幅', reading: 'はば' }
             ],
-            meaning: { en: 'large, substantial', vi: 'lớn, đáng kể' }
+            meaning: { en: 'large, substantial', vi: 'mạnh, đáng kể (tăng, giảm)' }
           }
         ]
       },
@@ -39798,7 +40003,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '箇', reading: 'か' },
               { text: '所', reading: 'しょ' }
             ],
-            meaning: { en: 'place, spot', vi: 'chỗ, điểm' }
+            meaning: { en: 'place, spot', vi: 'chỗ, điểm (trong văn bản, bị hỏng)' }
           },
           {
             parts: [
@@ -39849,7 +40054,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '歓', reading: 'かん' },
               { text: '喜', reading: 'き' }
             ],
-            meaning: { en: 'joy, delight', vi: 'hoan hỉ' }
+            meaning: { en: 'joy, delight', vi: 'niềm vui sướng tột cùng' }
           },
           {
             parts: [
@@ -39882,7 +40087,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '勧', reading: 'すす' },
               { text: 'める', reading: 'める' }
             ],
-            meaning: { en: 'to recommend, to urge', vi: 'khuyên, đề nghị' }
+            meaning: { en: 'to recommend, to urge', vi: 'khuyên, mời (dùng, mua)' }
           }
         ]
       },
@@ -39901,7 +40106,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '劣', reading: 'れつ' },
               { text: '悪', reading: 'あく' }
             ],
-            meaning: { en: 'inferior, bad', vi: 'kém cỏi, tồi' }
+            meaning: { en: 'inferior, bad', vi: 'tồi tệ (điều kiện, môi trường)' }
           },
           {
             parts: [
@@ -39964,21 +40169,21 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '新', reading: 'しん' },
               { text: '鮮', reading: 'せん' }
             ],
-            meaning: { en: 'fresh', vi: 'tươi mới' }
+            meaning: { en: 'fresh', vi: 'tươi (rau, cá); mới mẻ' }
           },
           {
             parts: [
               { text: '鮮', reading: 'せん' },
               { text: '明', reading: 'めい' }
             ],
-            meaning: { en: 'vivid, clear', vi: 'rõ nét' }
+            meaning: { en: 'vivid, clear', vi: 'rõ nét (hình ảnh, ký ức)' }
           },
           {
             parts: [
               { text: '鮮', reading: 'あざ' },
               { text: 'やか', reading: 'やか' }
             ],
-            meaning: { en: 'vivid, brilliant', vi: 'rực rỡ' }
+            meaning: { en: 'vivid, brilliant', vi: 'rực rỡ (màu); điêu luyện (kỹ thuật)' }
           }
         ]
       },
@@ -39994,14 +40199,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '美', reading: 'び' },
               { text: '麗', reading: 'れい' }
             ],
-            meaning: { en: 'beautiful, graceful', vi: 'mỹ lệ' }
+            meaning: { en: 'beautiful, graceful', vi: 'đẹp đẽ, lộng lẫy' }
           },
           {
             parts: [
               { text: '麗', reading: 'うるわ' },
               { text: 'しい', reading: 'しい' }
             ],
-            meaning: { en: 'lovely, graceful', vi: 'diễm lệ' }
+            meaning: { en: 'lovely, graceful', vi: 'xinh đẹp, thanh lịch (văn viết)' }
           }
         ]
       },
@@ -40020,7 +40225,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '優', reading: 'ゆう' },
               { text: '雅', reading: 'が' }
             ],
-            meaning: { en: 'elegant, graceful', vi: 'thanh nhã' }
+            meaning: { en: 'elegant, graceful', vi: 'thanh lịch, tao nhã (cử chỉ, cuộc sống)' }
           },
           {
             parts: [
@@ -40034,7 +40239,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '風', reading: 'ふう' },
               { text: '雅', reading: 'が' }
             ],
-            meaning: { en: 'elegance, refinement', vi: 'phong nhã' }
+            meaning: { en: 'elegance, refinement', vi: 'phong nhã (thú chơi văn thơ)' }
           }
         ]
       },
@@ -40060,7 +40265,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '珍', reading: 'ちん' },
               { text: '重', reading: 'ちょう' }
             ],
-            meaning: { en: 'prizing, valuing', vi: 'trân trọng' }
+            meaning: { en: 'prizing, valuing', vi: 'quý, coi trọng (vì hiếm)' }
           },
           {
             parts: [
@@ -40086,7 +40291,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '静', reading: 'せい' },
               { text: '寂', reading: 'じゃく' }
             ],
-            meaning: { en: 'silence, stillness', vi: 'tĩnh mịch' }
+            meaning: { en: 'silence, stillness', vi: 'sự tĩnh lặng, yên ắng' }
           },
           {
             parts: [
@@ -40134,7 +40339,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '越', reading: 'こ' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to cross, to exceed', vi: 'vượt qua' }
+            meaning: { en: 'to cross, to exceed', vi: 'vượt qua (đèo, mức); qua (năm, mùa đông)' }
           }
         ]
       },
@@ -40153,7 +40358,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '巡', reading: 'じゅん' },
               { text: '回', reading: 'かい' }
             ],
-            meaning: { en: 'patrol, tour', vi: 'tuần hoàn, đi vòng' }
+            meaning: { en: 'patrol, tour', vi: 'đi tuần, đi vòng (các nơi)' }
           },
           {
             parts: [
@@ -40167,7 +40372,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '巡', reading: 'めぐ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to go around', vi: 'đi vòng quanh' }
+            meaning: { en: 'to go around', vi: 'đi vòng quanh (các nơi); xoay vần (mùa)' }
           }
         ]
       },
@@ -40178,6 +40383,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ふね', 'ふな'],
         parts: [{ char: '舟', role: 'radical', radical: 137 }],
         examples: [
+          {
+            parts: [{ text: '舟', reading: 'ふね' }],
+            meaning: { en: 'small boat (rowed)', vi: 'con thuyền nhỏ (chèo tay)' }
+          },
           {
             parts: [
               { text: '舟', reading: 'しゅう' },
@@ -40214,14 +40423,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '普', reading: 'ふ' },
               { text: '及', reading: 'きゅう' }
             ],
-            meaning: { en: 'diffusion, spread', vi: 'phổ cập' }
+            meaning: { en: 'diffusion, spread', vi: 'phổ biến, lan rộng (sản phẩm, kiến thức)' }
           },
           {
             parts: [
               { text: '追', reading: 'つい' },
               { text: '及', reading: 'きゅう' }
             ],
-            meaning: { en: 'pursuing, questioning', vi: 'truy vấn' }
+            meaning: { en: 'pursuing, questioning', vi: 'truy cứu (trách nhiệm)' }
           },
           {
             parts: [
@@ -40247,14 +40456,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '却', reading: 'きゃっ' },
               { text: '下', reading: 'か' }
             ],
-            meaning: { en: 'rejection, dismissal', vi: 'bác bỏ' }
+            meaning: { en: 'rejection, dismissal', vi: 'bác bỏ (đơn, đề nghị)' }
           },
           {
             parts: [
               { text: '返', reading: 'へん' },
               { text: '却', reading: 'きゃく' }
             ],
-            meaning: { en: 'return, giving back', vi: 'trả lại' }
+            meaning: { en: 'return, giving back', vi: 'trả lại (sách, đồ mượn)' }
           },
           {
             parts: [
@@ -40277,7 +40486,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '即', reading: 'そく' },
               { text: '座', reading: 'ざ' }
             ],
-            meaning: { en: 'immediate, on the spot', vi: 'tức khắc' }
+            meaning: { en: 'immediate, on the spot', vi: 'ngay lập tức, tức khắc' }
           },
           {
             parts: [
@@ -40310,7 +40519,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '倒', reading: 'とう' },
               { text: '産', reading: 'さん' }
             ],
-            meaning: { en: 'bankruptcy', vi: 'phá sản' }
+            meaning: { en: 'bankruptcy', vi: 'phá sản (công ty)' }
           },
           {
             parts: [
@@ -40324,7 +40533,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '倒', reading: 'たお' },
               { text: 'れる', reading: 'れる' }
             ],
-            meaning: { en: 'to fall over, to collapse', vi: 'ngã, đổ' }
+            meaning: { en: 'to fall over, to collapse', vi: 'ngã, đổ; ngã bệnh' }
           }
         ]
       },
@@ -40407,14 +40616,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '傍', reading: 'ぼう' },
               { text: '観', reading: 'かん' }
             ],
-            meaning: { en: 'looking on, bystanding', vi: 'bàng quan' }
+            meaning: { en: 'looking on, bystanding', vi: 'đứng ngoài nhìn, bàng quan' }
           },
           {
             parts: [
               { text: '傍', reading: 'ぼう' },
               { text: '聴', reading: 'ちょう' }
             ],
-            meaning: { en: 'listening in, attending', vi: 'dự thính' }
+            meaning: { en: 'listening in, attending', vi: 'dự thính (phiên tòa, cuộc họp)' }
           },
           {
             parts: [
@@ -40470,14 +40679,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '豪', reading: 'ごう' },
               { text: '雨', reading: 'う' }
             ],
-            meaning: { en: 'torrential rain', vi: 'mưa lớn' }
+            meaning: { en: 'torrential rain', vi: 'mưa như trút, mưa lớn' }
           },
           {
             parts: [
               { text: '富', reading: 'ふ' },
               { text: '豪', reading: 'ごう' }
             ],
-            meaning: { en: 'wealthy person', vi: 'phú hào' }
+            meaning: { en: 'wealthy person', vi: 'người giàu có, đại gia' }
           }
         ]
       },
@@ -40491,6 +40700,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '隹', role: 'radical', radical: 172 }
         ],
         examples: [
+          {
+            parts: [{ text: '雄', reading: 'おす' }],
+            meaning: { en: 'male (animal)', vi: 'con đực' }
+          },
           {
             parts: [
               { text: '雄', reading: 'ゆう' },
@@ -40518,6 +40731,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '雌', reading: 'めす' }],
+            meaning: { en: 'female (animal)', vi: 'con cái (động vật)' }
+          },
+          {
             parts: [
               { text: '雌', reading: 'し' },
               { text: '雄', reading: 'ゆう' }
@@ -40536,7 +40753,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '雌', reading: 'めん' },
               { text: '鳥', reading: 'どり' }
             ],
-            meaning: { en: 'hen', vi: 'gà mái' }
+            meaning: { en: 'hen', vi: 'con mái (chim, gà)' }
           }
         ]
       },
@@ -40548,11 +40765,15 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '鬼', role: 'radical', radical: 194 }],
         examples: [
           {
+            parts: [{ text: '鬼', reading: 'おに' }],
+            meaning: { en: 'demon, ogre; it (in tag)', vi: 'con quỷ; người làm quỷ (trò đuổi bắt)' }
+          },
+          {
             parts: [
               { text: '鬼', reading: 'き' },
               { text: '才', reading: 'さい' }
             ],
-            meaning: { en: 'genius, wizard', vi: 'thiên tài' }
+            meaning: { en: 'genius, wizard', vi: 'thiên tài (tài năng khác thường)' }
           },
           {
             parts: [
@@ -40589,7 +40810,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '与', reading: 'あた' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to give, to grant', vi: 'trao, cho' }
+            meaning: { en: 'to give, to grant', vi: 'trao, cho; gây (ảnh hưởng)' }
           }
         ]
       },
@@ -40675,6 +40896,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '影', reading: 'かげ' }],
+            meaning: { en: 'shadow', vi: 'cái bóng (in trên mặt đất)' }
+          },
+          {
             parts: [
               { text: '影', reading: 'えい' },
               { text: '響', reading: 'きょう' }
@@ -40735,7 +40960,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '装', reading: 'そう' },
               { text: '飾', reading: 'しょく' }
             ],
-            meaning: { en: 'decoration, ornament', vi: 'trang hoàng' }
+            meaning: { en: 'decoration, ornament', vi: 'đồ trang trí, trang hoàng' }
           },
           {
             parts: [
@@ -40749,7 +40974,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '飾', reading: 'かざ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to decorate', vi: 'trang trí' }
+            meaning: { en: 'to decorate', vi: 'trang trí, bày (hoa, ảnh)' }
           }
         ]
       },
@@ -40847,6 +41072,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '田', role: 'radical', radical: 102 }],
         examples: [
           {
+            parts: [{ text: '畳', reading: 'たたみ' }],
+            meaning: { en: 'tatami mat', vi: 'chiếu tatami' }
+          },
+          {
             parts: [
               { text: '六', reading: 'ろく' },
               { text: '畳', reading: 'じょう' }
@@ -40879,6 +41108,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '木', role: 'other' }
         ],
         examples: [
+          {
+            parts: [{ text: '床', reading: 'ゆか' }],
+            meaning: { en: 'floor', vi: 'sàn nhà' }
+          },
           {
             parts: [
               { text: '起', reading: 'き' },
@@ -40913,6 +41146,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '端', reading: 'はし' }],
+            meaning: { en: 'edge, end', vi: 'mép, đầu (mút)' }
+          },
+          {
             parts: [
               { text: '端', reading: 'たん' },
               { text: '末', reading: 'まつ' }
@@ -40942,6 +41179,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['おく'],
         parts: [{ char: '大', role: 'radical', radical: 37 }],
         examples: [
+          {
+            parts: [{ text: '奥', reading: 'おく' }],
+            meaning: { en: 'the inner part, the back', vi: 'phía trong cùng, sâu bên trong' }
+          },
           {
             parts: [
               { text: '奥', reading: 'おう' },
@@ -40996,7 +41237,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '退', reading: 'たい' },
               { text: '屈', reading: 'くつ' }
             ],
-            meaning: { en: 'boredom, tedium', vi: 'buồn chán' }
+            meaning: { en: 'boredom, tedium', vi: 'buồn chán, chán ngắt (vì không có gì làm)' }
           },
           {
             parts: [
@@ -41064,14 +41305,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '尽', reading: 'じん' },
               { text: '力', reading: 'りょく' }
             ],
-            meaning: { en: 'effort, endeavor', vi: 'tận lực' }
+            meaning: { en: 'effort, endeavor', vi: 'dốc sức, nỗ lực (giúp đỡ)' }
           },
           {
             parts: [
               { text: '尽', reading: 'つ' },
               { text: 'きる', reading: 'きる' }
             ],
-            meaning: { en: 'to run out, to be exhausted', vi: 'cạn kiệt' }
+            meaning: { en: 'to run out, to be exhausted', vi: 'cạn, hết (sức, tiền)' }
           }
         ]
       },
@@ -41094,14 +41335,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '尋', reading: 'じん' },
               { text: '常', reading: 'じょう' }
             ],
-            meaning: { en: 'ordinary, usual', vi: 'bình thường' }
+            meaning: { en: 'ordinary, usual', vi: 'bình thường (hay dùng ở dạng phủ định)' }
           },
           {
             parts: [
               { text: '尋', reading: 'たず' },
               { text: 'ねる', reading: 'ねる' }
             ],
-            meaning: { en: 'to ask, to inquire', vi: 'hỏi thăm' }
+            meaning: { en: 'to ask, to inquire', vi: 'hỏi (đường, thông tin)' }
           }
         ]
       },
@@ -41127,14 +41368,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '独', reading: 'どく' },
               { text: '占', reading: 'せん' }
             ],
-            meaning: { en: 'monopoly', vi: 'độc chiếm' }
+            meaning: { en: 'monopoly', vi: 'độc chiếm, độc quyền' }
           },
           {
             parts: [
               { text: '占', reading: 'うらな' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to tell fortunes', vi: 'bói toán' }
+            meaning: { en: 'to tell fortunes', vi: 'bói, xem bói' }
           }
         ]
       },
@@ -41150,7 +41391,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '交', reading: 'こう' },
               { text: '替', reading: 'たい' }
             ],
-            meaning: { en: 'alternation, changing', vi: 'thay phiên' }
+            meaning: { en: 'alternation, changing', vi: 'thay ca, thay phiên' }
           },
           {
             parts: [
@@ -41164,7 +41405,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '替', reading: 'か' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to replace, to exchange', vi: 'thay, đổi' }
+            meaning: { en: 'to replace, to exchange', vi: 'thay, đổi (cái mới, tiền)' }
           }
         ]
       },
@@ -41180,14 +41421,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '変', reading: 'へん' },
               { text: '更', reading: 'こう' }
             ],
-            meaning: { en: 'change, alteration', vi: 'thay đổi' }
+            meaning: { en: 'change, alteration', vi: 'thay đổi (kế hoạch, cài đặt)' }
           },
           {
             parts: [
               { text: '更', reading: 'こう' },
               { text: '新', reading: 'しん' }
             ],
-            meaning: { en: 'renewal, update', vi: 'cập nhật' }
+            meaning: { en: 'renewal, update', vi: 'cập nhật; gia hạn (hợp đồng, giấy phép)' }
           },
           {
             parts: [
@@ -41253,7 +41494,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '突', reading: 'つ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to thrust, to poke', vi: 'đâm, chọc' }
+            meaning: { en: 'to thrust, to poke', vi: 'chọc, đâm (bằng que, ngón tay)' }
           }
         ]
       },
@@ -41272,7 +41513,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '敷', reading: 'しき' },
               { text: '地', reading: 'ち' }
             ],
-            meaning: { en: 'site, grounds', vi: 'khu đất' }
+            meaning: { en: 'site, grounds', vi: 'khu đất (của tòa nhà, trường)' }
           },
           {
             parts: [
@@ -41286,7 +41527,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '敷', reading: 'し' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to spread, to lay out', vi: 'trải, lót' }
+            meaning: { en: 'to spread, to lay out', vi: 'trải (nệm, chiếu)' }
           }
         ]
       }
@@ -41317,7 +41558,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '乾', reading: 'かわ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to dry, to become dry', vi: 'khô đi' }
+            meaning: { en: 'to dry, to become dry', vi: 'khô (quần áo); khát (cổ họng)' }
           }
         ]
       },
@@ -41343,7 +41584,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '奇', reading: 'き' },
               { text: '跡', reading: 'せき' }
             ],
-            meaning: { en: 'miracle', vi: 'kỳ tích' }
+            meaning: { en: 'miracle', vi: 'phép màu, kỳ tích' }
           },
           {
             parts: [
@@ -41456,7 +41697,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '平', reading: 'へい' },
               { text: '凡', reading: 'ぼん' }
             ],
-            meaning: { en: 'ordinary, mediocre', vi: 'bình thường' }
+            meaning: { en: 'ordinary, mediocre', vi: 'tầm thường (không có gì nổi bật)' }
           },
           {
             parts: [
@@ -41496,7 +41737,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '黙', reading: 'だま' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to be silent', vi: 'im lặng' }
+            meaning: { en: 'to be silent', vi: 'im lặng, nín (không nói)' }
           }
         ]
       },
@@ -41515,7 +41756,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '敏', reading: 'びん' },
               { text: '感', reading: 'かん' }
             ],
-            meaning: { en: 'sensitive', vi: 'nhạy cảm' }
+            meaning: { en: 'sensitive', vi: 'nhạy cảm (da, phản ứng)' }
           },
           {
             parts: [
@@ -41571,6 +41812,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '一', role: 'radical', radical: 1 }],
         examples: [
           {
+            parts: [{ text: '丘', reading: 'おか' }],
+            meaning: { en: 'hill', vi: 'ngọn đồi' }
+          },
+          {
             parts: [
               { text: '砂', reading: 'さ' },
               { text: '丘', reading: 'きゅう' }
@@ -41582,7 +41827,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '段', reading: 'だん' },
               { text: '丘', reading: 'きゅう' }
             ],
-            meaning: { en: 'terrace, plateau', vi: 'thềm bậc' }
+            meaning: { en: 'terrace, plateau', vi: 'thềm đất dạng bậc (ven sông, biển)' }
           }
         ]
       }
@@ -41609,21 +41854,21 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '祈', reading: 'き' },
               { text: '願', reading: 'がん' }
             ],
-            meaning: { en: 'prayer, supplication', vi: 'cầu nguyện' }
+            meaning: { en: 'prayer, supplication', vi: 'cầu xin (đỗ đạt, bình an)' }
           },
           {
             parts: [
               { text: '祈', reading: 'き' },
               { text: '祷', reading: 'とう' }
             ],
-            meaning: { en: 'prayer', vi: 'cầu khấn' }
+            meaning: { en: 'prayer', vi: 'cầu khấn, làm lễ cầu (của thầy cúng)' }
           },
           {
             parts: [
               { text: '祈', reading: 'いの' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to pray', vi: 'cầu nguyện' }
+            meaning: { en: 'to pray', vi: 'cầu nguyện, cầu mong' }
           }
         ]
       },
@@ -41639,14 +41884,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '遊', reading: 'ゆう' },
               { text: '戯', reading: 'ぎ' }
             ],
-            meaning: { en: 'play, game', vi: 'trò chơi' }
+            meaning: { en: 'play, game', vi: 'trò chơi, vui chơi (trẻ em)' }
           },
           {
             parts: [
               { text: '戯', reading: 'ぎ' },
               { text: '曲', reading: 'きょく' }
             ],
-            meaning: { en: 'drama, play (script)', vi: 'kịch bản' }
+            meaning: { en: 'drama, play (script)', vi: 'kịch bản sân khấu (tác phẩm văn học)' }
           },
           {
             parts: [
@@ -41672,14 +41917,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '音', reading: 'おん' },
               { text: '響', reading: 'きょう' }
             ],
-            meaning: { en: 'sound, acoustics', vi: 'âm thanh' }
+            meaning: { en: 'sound, acoustics', vi: 'âm thanh, âm hưởng (thiết bị, phòng)' }
           },
           {
             parts: [
               { text: '響', reading: 'ひび' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to resound, to echo', vi: 'vang vọng' }
+            meaning: { en: 'to resound, to echo', vi: 'vang, vọng lại; tác động (đến lòng người)' }
           }
         ]
       },
@@ -41744,7 +41989,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '鼓', reading: 'こ' },
               { text: '舞', reading: 'ぶ' }
             ],
-            meaning: { en: 'encouragement, inspiration', vi: 'cổ vũ' }
+            meaning: { en: 'encouragement, inspiration', vi: 'khích lệ, động viên (tinh thần)' }
           }
         ]
       },
@@ -41760,7 +42005,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '相', reading: 'そう' },
               { text: '互', reading: 'ご' }
             ],
-            meaning: { en: 'mutual, reciprocal', vi: 'tương hỗ' }
+            meaning: { en: 'mutual, reciprocal', vi: 'lẫn nhau, tương hỗ' }
           },
           {
             parts: [
@@ -41775,7 +42020,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '互', reading: 'たが' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'each other', vi: 'lẫn nhau' }
+            meaning: { en: 'each other', vi: 'nhau, lẫn nhau (cả hai bên)' }
           }
         ]
       },
@@ -41794,14 +42039,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '項', reading: 'こう' },
               { text: '目', reading: 'もく' }
             ],
-            meaning: { en: 'item, entry', vi: 'hạng mục' }
+            meaning: { en: 'item, entry', vi: 'mục, hạng mục (trong danh sách)' }
           },
           {
             parts: [
               { text: '事', reading: 'じ' },
               { text: '項', reading: 'こう' }
             ],
-            meaning: { en: 'matter, item', vi: 'khoản mục' }
+            meaning: { en: 'matter, item', vi: 'điều, vấn đề (cần lưu ý)' }
           },
           {
             parts: [
@@ -41839,7 +42084,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '歳', reading: 'せい' },
               { text: '暮', reading: 'ぼ' }
             ],
-            meaning: { en: 'year-end gift', vi: 'quà cuối năm' }
+            meaning: { en: 'year-end gift', vi: 'quà biếu cuối năm (gửi người quen, cấp trên)' }
           }
         ]
       },
@@ -41898,7 +42143,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '釈', reading: 'しゃく' },
               { text: '明', reading: 'めい' }
             ],
-            meaning: { en: 'explanation, justification', vi: 'thanh minh' }
+            meaning: { en: 'explanation, justification', vi: 'giải thích, thanh minh (cho lỗi)' }
           },
           {
             parts: [
@@ -41939,14 +42184,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '贈', reading: 'ぞう' },
               { text: '与', reading: 'よ' }
             ],
-            meaning: { en: 'donation, gift', vi: 'tặng cho, biếu' }
+            meaning: { en: 'donation, gift', vi: 'tặng cho (tài sản, pháp lý)' }
           },
           {
             parts: [
               { text: '贈', reading: 'おく' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to give (a gift)', vi: 'tặng' }
+            meaning: { en: 'to give (a gift)', vi: 'tặng (quà, hoa)' }
           }
         ]
       },
@@ -42031,7 +42276,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '一', reading: 'いっ' },
               { text: '般', reading: 'ぱん' }
             ],
-            meaning: { en: 'general, ordinary', vi: 'phổ thông, chung' }
+            meaning: { en: 'general, ordinary', vi: 'chung, phổ thông; người thường' }
           },
           {
             parts: [
@@ -42064,14 +42309,14 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '増', reading: 'ぞう' },
               { text: '殖', reading: 'しょく' }
             ],
-            meaning: { en: 'multiplication, breeding', vi: 'sinh sôi, nhân giống' }
+            meaning: { en: 'multiplication, breeding', vi: 'sinh sôi, nhân lên (vi khuẩn, tế bào)' }
           },
           {
             parts: [
               { text: '養', reading: 'よう' },
               { text: '殖', reading: 'しょく' }
             ],
-            meaning: { en: 'aquaculture, farming', vi: 'nuôi trồng' }
+            meaning: { en: 'aquaculture, farming', vi: 'nuôi trồng (thủy sản)' }
           },
           {
             parts: [
@@ -42141,7 +42386,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '感', reading: 'かん' },
               { text: '冒', reading: 'ぼう' }
             ],
-            meaning: { en: 'common cold', vi: 'cảm cúm' }
+            meaning: { en: 'common cold', vi: 'bệnh cảm (cách nói y học)' }
           }
         ]
       },
@@ -42167,7 +42412,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '耐', reading: 'た' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to endure, to withstand', vi: 'chịu đựng' }
+            meaning: { en: 'to endure, to withstand', vi: 'chịu đựng (đau, nóng)' }
           }
         ]
       },
@@ -42183,7 +42428,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '御', reading: 'ご' },
               { text: '殿', reading: 'てん' }
             ],
-            meaning: { en: 'palace, mansion', vi: 'dinh thự' }
+            meaning: { en: 'palace, mansion', vi: 'dinh thự sang trọng' }
           },
           {
             parts: [
@@ -42238,7 +42483,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '被', reading: 'かぶ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to put on (the head), to wear', vi: 'đội, trùm' }
+            meaning: { en: 'to put on (the head), to wear', vi: 'đội (mũ), trùm' }
           }
         ]
       },
@@ -42262,7 +42507,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '舞', reading: 'ま' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to dance, to flutter', vi: 'múa, bay lượn' }
+            meaning: { en: 'to dance, to flutter', vi: 'múa; bay lượn (lá, tuyết)' }
           }
         ]
       },
@@ -42277,6 +42522,10 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '翼', reading: 'つばさ' }],
+            meaning: { en: 'wing', vi: 'đôi cánh' }
+          },
+          {
             parts: [
               { text: '主', reading: 'しゅ' },
               { text: '翼', reading: 'よく' }
@@ -42288,7 +42537,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '右', reading: 'う' },
               { text: '翼', reading: 'よく' }
             ],
-            meaning: { en: 'right wing', vi: 'cánh hữu' }
+            meaning: { en: 'right wing', vi: 'cánh hữu (chính trị)' }
           },
           {
             parts: [
@@ -42314,7 +42563,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '信', reading: 'しん' },
               { text: '頼', reading: 'らい' }
             ],
-            meaning: { en: 'trust, confidence', vi: 'tin cậy' }
+            meaning: { en: 'trust, confidence', vi: 'sự tin cậy, tin tưởng' }
           },
           {
             parts: [
@@ -42347,7 +42596,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '離', reading: 'はな' },
               { text: 'れる', reading: 'れる' }
             ],
-            meaning: { en: 'to be separated, to leave', vi: 'rời xa' }
+            meaning: { en: 'to be separated, to leave', vi: 'rời xa, cách xa (nơi, người)' }
           }
         ]
       },
@@ -42380,7 +42629,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '療', reading: 'りょう' },
               { text: '養', reading: 'よう' }
             ],
-            meaning: { en: 'recuperation, convalescence', vi: 'điều dưỡng' }
+            meaning: { en: 'recuperation, convalescence', vi: 'tĩnh dưỡng, an dưỡng (sau bệnh)' }
           }
         ]
       },
@@ -42422,7 +42671,7 @@ export const kanken4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '年', reading: 'ねん' },
               { text: '齢', reading: 'れい' }
             ],
-            meaning: { en: 'age', vi: 'tuổi' }
+            meaning: { en: 'age', vi: 'tuổi tác, độ tuổi' }
           },
           {
             parts: [
@@ -42486,7 +42735,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '掛', reading: 'か' },
               { text: 'ける', reading: 'ける' }
             ],
-            meaning: { en: 'to hang; to multiply', vi: 'treo; nhân' }
+            meaning: { en: 'to hang; to multiply', vi: 'treo (lên tường); nhân (phép tính)' }
           }
         ]
       },
@@ -42505,7 +42754,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '交', reading: 'こう' },
               { text: '換', reading: 'かん' }
             ],
-            meaning: { en: 'exchange', vi: 'trao đổi' }
+            meaning: { en: 'exchange', vi: 'trao đổi, đổi (hàng, chỗ)' }
           },
           {
             parts: [
@@ -42519,7 +42768,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '転', reading: 'てん' },
               { text: '換', reading: 'かん' }
             ],
-            meaning: { en: 'conversion, switch', vi: 'chuyển đổi' }
+            meaning: {
+              en: 'conversion, switch',
+              vi: 'chuyển hướng, thay đổi (phương châm, tâm trạng)'
+            }
           }
         ]
       },
@@ -42538,14 +42790,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '掲', reading: 'けい' },
               { text: '示', reading: 'じ' }
             ],
-            meaning: { en: 'notice, posting', vi: 'yết thị, thông báo' }
+            meaning: { en: 'notice, posting', vi: 'thông báo dán lên (bảng tin)' }
           },
           {
             parts: [
               { text: '掲', reading: 'けい' },
               { text: '載', reading: 'さい' }
             ],
-            meaning: { en: 'publication (in print)', vi: 'đăng tải' }
+            meaning: { en: 'publication (in print)', vi: 'đăng (bài, ảnh trên báo)' }
           },
           {
             parts: [
@@ -42604,21 +42856,21 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '拘', reading: 'こう' },
               { text: '束', reading: 'そく' }
             ],
-            meaning: { en: 'restraint, binding', vi: 'ràng buộc, giam giữ' }
+            meaning: { en: 'restraint, binding', vi: 'câu thúc, hạn chế (tự do, thời gian)' }
           },
           {
             parts: [
               { text: '拘', reading: 'こう' },
               { text: '置', reading: 'ち' }
             ],
-            meaning: { en: 'detention, custody', vi: 'giam giữ' }
+            meaning: { en: 'detention, custody', vi: 'tạm giam (trước khi xét xử)' }
           },
           {
             parts: [
               { text: '拘', reading: 'こう' },
               { text: '留', reading: 'りゅう' }
             ],
-            meaning: { en: 'detention, custody', vi: 'câu lưu' }
+            meaning: { en: 'detention, custody', vi: 'giam ngắn ngày (hình phạt nhẹ)' }
           }
         ]
       },
@@ -42651,7 +42903,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '控', reading: 'ひか' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to hold back, to refrain', vi: 'kiềm chế, chờ' }
+            meaning: { en: 'to hold back, to refrain', vi: 'hạn chế, kiêng (rượu); chờ sẵn' }
           }
         ]
       },
@@ -42670,7 +42922,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '撮', reading: 'さつ' },
               { text: '影', reading: 'えい' }
             ],
-            meaning: { en: 'photographing, filming', vi: 'chụp/quay phim' }
+            meaning: { en: 'photographing, filming', vi: 'chụp ảnh, quay phim' }
           },
           {
             parts: [
@@ -42684,7 +42936,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '撮', reading: 'と' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to take (a photo)', vi: 'chụp' }
+            meaning: { en: 'to take (a photo)', vi: 'chụp (ảnh), quay (phim)' }
           }
         ]
       },
@@ -42703,14 +42955,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '清', reading: 'せい' },
               { text: '掃', reading: 'そう' }
             ],
-            meaning: { en: 'cleaning, sweeping', vi: 'quét dọn' }
+            meaning: { en: 'cleaning, sweeping', vi: 'dọn vệ sinh (nơi công cộng)' }
           },
           {
             parts: [
               { text: '掃', reading: 'は' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to sweep', vi: 'quét' }
+            meaning: { en: 'to sweep', vi: 'quét (bằng chổi)' }
           }
         ]
       },
@@ -42736,7 +42988,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '採', reading: 'さい' },
               { text: '択', reading: 'たく' }
             ],
-            meaning: { en: 'adoption, selection', vi: 'thông qua, chọn' }
+            meaning: {
+              en: 'adoption, selection',
+              vi: 'thông qua, chọn dùng (nghị quyết, sách giáo khoa)'
+            }
           },
           {
             parts: [
@@ -42805,7 +43060,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '慰', reading: 'い' },
               { text: '安', reading: 'あん' }
             ],
-            meaning: { en: 'comfort, solace', vi: 'an ủi' }
+            meaning: { en: 'comfort, solace', vi: 'giải khuây, nghỉ ngơi (chuyến đi của công ty)' }
           },
           {
             parts: [
@@ -42819,7 +43074,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '慰', reading: 'なぐさ' },
               { text: 'める', reading: 'める' }
             ],
-            meaning: { en: 'to comfort, to console', vi: 'an ủi' }
+            meaning: { en: 'to comfort, to console', vi: 'an ủi, vỗ về' }
           }
         ]
       },
@@ -42838,14 +43093,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '喜', reading: 'き' },
               { text: '悦', reading: 'えつ' }
             ],
-            meaning: { en: 'joy, delight', vi: 'hoan hỉ' }
+            meaning: { en: 'joy, delight', vi: 'niềm vui sướng (văn viết)' }
           },
           {
             parts: [
               { text: '満', reading: 'まん' },
               { text: '悦', reading: 'えつ' }
             ],
-            meaning: { en: 'great delight', vi: 'mãn nguyện' }
+            meaning: { en: 'great delight', vi: 'rất hài lòng, khoái chí' }
           },
           {
             parts: [
@@ -42930,14 +43185,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '感', reading: 'かん' },
               { text: '慨', reading: 'がい' }
             ],
-            meaning: { en: 'deep emotion', vi: 'cảm khái' }
+            meaning: { en: 'deep emotion', vi: 'xúc động, bồi hồi (khi nhớ lại)' }
           },
           {
             parts: [
               { text: '慨', reading: 'がい' },
               { text: '嘆', reading: 'たん' }
             ],
-            meaning: { en: 'lamentation', vi: 'than thở' }
+            meaning: { en: 'lamentation', vi: 'than thở, bất bình (về thời cuộc)' }
           }
         ]
       },
@@ -42970,7 +43225,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '忌', reading: 'い' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to abhor, to avoid', vi: 'kiêng kỵ' }
+            meaning: { en: 'to abhor, to avoid', vi: 'kiêng, ghét bỏ' }
           }
         ]
       },
@@ -43048,7 +43303,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '恐', reading: 'きょう' },
               { text: '慌', reading: 'こう' }
             ],
-            meaning: { en: 'panic (financial)', vi: 'khủng hoảng' }
+            meaning: { en: 'panic (financial)', vi: 'khủng hoảng (kinh tế), hoảng loạn' }
           },
           {
             parts: [
@@ -43081,7 +43336,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '悔', reading: 'かい' },
               { text: '恨', reading: 'こん' }
             ],
-            meaning: { en: 'regret', vi: 'hối hận' }
+            meaning: { en: 'regret', vi: 'nỗi ân hận (văn viết)' }
           },
           {
             parts: [
@@ -43122,7 +43377,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '滑', reading: 'かっ' },
               { text: '走', reading: 'そう' }
             ],
-            meaning: { en: 'gliding, taxiing', vi: 'trượt (đường băng)' }
+            meaning: { en: 'gliding, taxiing', vi: 'chạy đà, lướt (máy bay trên đường băng)' }
           },
           {
             parts: [
@@ -43136,7 +43391,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '滑', reading: 'すべ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to slip, to slide', vi: 'trượt' }
+            meaning: { en: 'to slip, to slide', vi: 'trượt, trơn trượt (chân, đường)' }
           }
         ]
       },
@@ -43169,7 +43424,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '湿', reading: 'しめ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to become damp', vi: 'ẩm đi' }
+            meaning: { en: 'to become damp', vi: 'bị ẩm, ướt nhẹ' }
           }
         ]
       },
@@ -43195,7 +43450,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '湿', reading: 'しつ' },
               { text: '潤', reading: 'じゅん' }
             ],
-            meaning: { en: 'moist, humid', vi: 'ẩm ướt' }
+            meaning: { en: 'moist, humid', vi: 'ẩm (khí hậu, da)' }
           },
           {
             parts: [
@@ -43221,7 +43476,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '潜', reading: 'せん' },
               { text: '水', reading: 'すい' }
             ],
-            meaning: { en: 'diving', vi: 'lặn' }
+            meaning: { en: 'diving', vi: 'lặn (xuống nước, tàu ngầm)' }
           },
           {
             parts: [
@@ -43261,7 +43516,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '滞', reading: 'たい' },
               { text: '在', reading: 'ざい' }
             ],
-            meaning: { en: 'stay, sojourn', vi: 'lưu trú' }
+            meaning: { en: 'stay, sojourn', vi: 'ở lại, lưu lại (một thời gian)' }
           },
           {
             parts: [
@@ -43282,6 +43537,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '竜', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '滝', reading: 'たき' }],
+            meaning: { en: 'waterfall', vi: 'thác nước' }
+          },
           {
             parts: [
               { text: '滝', reading: 'たき' },
@@ -43321,7 +43580,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '漂', reading: 'ひょう' },
               { text: '流', reading: 'りゅう' }
             ],
-            meaning: { en: 'drifting', vi: 'trôi dạt' }
+            meaning: { en: 'drifting', vi: 'trôi dạt (trên biển)' }
           },
           {
             parts: [
@@ -43361,7 +43620,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '沈', reading: 'ちん' },
               { text: '没', reading: 'ぼつ' }
             ],
-            meaning: { en: 'sinking', vi: 'chìm đắm' }
+            meaning: { en: 'sinking', vi: 'chìm (tàu)' }
           },
           {
             parts: [
@@ -43394,7 +43653,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '全', reading: 'ぜん' },
               { text: '滅', reading: 'めつ' }
             ],
-            meaning: { en: 'annihilation', vi: 'toàn diệt' }
+            meaning: { en: 'annihilation', vi: 'bị tiêu diệt hoàn toàn, mất trắng' }
           },
           {
             parts: [
@@ -43527,7 +43786,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '偶', reading: 'ぐう' },
               { text: '然', reading: 'ぜん' }
             ],
-            meaning: { en: 'by chance, coincidence', vi: 'ngẫu nhiên' }
+            meaning: { en: 'by chance, coincidence', vi: 'tình cờ, ngẫu nhiên' }
           },
           {
             parts: [
@@ -43568,7 +43827,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '負', reading: 'ふ' },
               { text: '債', reading: 'さい' }
             ],
-            meaning: { en: 'liabilities, debt', vi: 'nợ phải trả' }
+            meaning: { en: 'liabilities, debt', vi: 'khoản nợ (trong sổ sách)' }
           },
           {
             parts: [
@@ -43601,14 +43860,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '主', reading: 'しゅ' },
               { text: '催', reading: 'さい' }
             ],
-            meaning: { en: 'sponsorship, organizing', vi: 'chủ trì' }
+            meaning: { en: 'sponsorship, organizing', vi: 'đứng ra tổ chức, đơn vị tổ chức' }
           },
           {
             parts: [
               { text: '催', reading: 'もよお' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to hold (an event)', vi: 'tổ chức' }
+            meaning: { en: 'to hold (an event)', vi: 'tổ chức (tiệc, hội); cảm thấy (buồn ngủ)' }
           }
         ]
       },
@@ -43622,6 +43881,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '寺', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '侍', reading: 'さむらい' }],
+            meaning: { en: 'samurai', vi: 'võ sĩ samurai' }
+          },
           {
             parts: [
               { text: '侍', reading: 'じ' },
@@ -43674,7 +43937,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '伸', reading: 'の' },
               { text: 'びる', reading: 'びる' }
             ],
-            meaning: { en: 'to stretch, to grow', vi: 'vươn dài, tăng' }
+            meaning: { en: 'to stretch, to grow', vi: 'dài ra, cao lên; tăng (doanh số)' }
           }
         ]
       },
@@ -43700,14 +43963,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '催', reading: 'さい' },
               { text: '促', reading: 'そく' }
             ],
-            meaning: { en: 'demand, reminder', vi: 'giục giã' }
+            meaning: { en: 'demand, reminder', vi: 'giục, đòi (trả tiền, trả lời)' }
           },
           {
             parts: [
               { text: '促', reading: 'うなが' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to urge, to prompt', vi: 'thúc giục' }
+            meaning: { en: 'to urge, to prompt', vi: 'thúc giục, khuyến khích' }
           }
         ]
       },
@@ -43833,7 +44096,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '緊', reading: 'きん' },
               { text: '張', reading: 'ちょう' }
             ],
-            meaning: { en: 'tension, nervousness', vi: 'căng thẳng' }
+            meaning: { en: 'tension, nervousness', vi: 'căng thẳng, hồi hộp' }
           },
           {
             parts: [
@@ -43873,7 +44136,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '絞', reading: 'しぼ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to wring, to squeeze', vi: 'vắt, siết' }
+            meaning: { en: 'to wring, to squeeze', vi: 'vắt (khăn); thu hẹp (lựa chọn)' }
           },
           {
             parts: [
@@ -43895,6 +44158,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '岡', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '綱', reading: 'つな' }],
+            meaning: { en: 'rope, cable (thick)', vi: 'dây thừng to, dây chão' }
+          },
           {
             parts: [
               { text: '綱', reading: 'こう' },
@@ -43967,7 +44234,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '修', reading: 'しゅう' },
               { text: '繕', reading: 'ぜん' }
             ],
-            meaning: { en: 'repair, mending', vi: 'sửa chữa' }
+            meaning: { en: 'repair, mending', vi: 'sửa chữa (nhà, đồ cũ)' }
           },
           {
             parts: [
@@ -43981,7 +44248,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '繕', reading: 'つくろ' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to mend, to patch up', vi: 'vá, sửa' }
+            meaning: { en: 'to mend, to patch up', vi: 'vá (quần áo); che đậy (vẻ ngoài)' }
           }
         ]
       },
@@ -44000,21 +44267,21 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '締', reading: 'てい' },
               { text: '結', reading: 'けつ' }
             ],
-            meaning: { en: 'conclusion (of a treaty)', vi: 'ký kết' }
+            meaning: { en: 'conclusion (of a treaty)', vi: 'ký kết (hiệp ước, hợp đồng)' }
           },
           {
             parts: [
               { text: '締', reading: 'てい' },
               { text: '約', reading: 'やく' }
             ],
-            meaning: { en: 'contract, agreement', vi: 'giao kèo' }
+            meaning: { en: 'contract, agreement', vi: 'giao ước (giữa các bên ký hiệp ước)' }
           },
           {
             parts: [
               { text: '締', reading: 'し' },
               { text: 'める', reading: 'める' }
             ],
-            meaning: { en: 'to tighten, to fasten', vi: 'siết, buộc chặt' }
+            meaning: { en: 'to tighten, to fasten', vi: 'thắt (cà vạt, dây an toàn), siết chặt' }
           }
         ]
       },
@@ -44033,7 +44300,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '束', reading: 'そく' },
               { text: '縛', reading: 'ばく' }
             ],
-            meaning: { en: 'restraint, restriction', vi: 'ràng buộc' }
+            meaning: { en: 'restraint, restriction', vi: 'gò bó, kiểm soát (tự do người khác)' }
           },
           {
             parts: [
@@ -44073,7 +44340,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '紛', reading: 'ふん' },
               { text: '失', reading: 'しつ' }
             ],
-            meaning: { en: 'loss (of an item)', vi: 'thất lạc' }
+            meaning: { en: 'loss (of an item)', vi: 'đánh mất, thất lạc (đồ đạc)' }
           },
           {
             parts: [
@@ -44147,14 +44414,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '圧', reading: 'あっ' },
               { text: '搾', reading: 'さく' }
             ],
-            meaning: { en: 'pressing, compression', vi: 'ép, vắt' }
+            meaning: { en: 'pressing, compression', vi: 'nén, ép (khí, dầu)' }
           },
           {
             parts: [
               { text: '搾', reading: 'しぼ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to squeeze, to milk', vi: 'vắt' }
+            meaning: { en: 'to squeeze, to milk', vi: 'vắt (sữa, nước quả)' }
           }
         ]
       },
@@ -44181,7 +44448,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '擦', reading: 'す' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to rub, to scrape', vi: 'chà, cọ' }
+            meaning: { en: 'to rub, to scrape', vi: 'chà, cọ xát (diêm, tay)' }
           }
         ]
       },
@@ -44207,7 +44474,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '掌', reading: 'しょう' },
               { text: '握', reading: 'あく' }
             ],
-            meaning: { en: 'grasp, control', vi: 'nắm giữ' }
+            meaning: { en: 'grasp, control', vi: 'nắm chắc, kiểm soát (tình hình)' }
           },
           {
             parts: [
@@ -44296,7 +44563,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '排', reading: 'はい' },
               { text: '除', reading: 'じょ' }
             ],
-            meaning: { en: 'exclusion, removal', vi: 'loại trừ' }
+            meaning: { en: 'exclusion, removal', vi: 'loại bỏ, gạt ra' }
           },
           {
             parts: [
@@ -44343,7 +44610,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '揚', reading: 'あ' },
               { text: 'げる', reading: 'げる' }
             ],
-            meaning: { en: 'to raise; to deep-fry', vi: 'giương; chiên' }
+            meaning: { en: 'to raise; to deep-fry', vi: 'kéo lên (cờ); chiên ngập dầu' }
           }
         ]
       },
@@ -44362,21 +44629,21 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '動', reading: 'どう' },
               { text: '揺', reading: 'よう' }
             ],
-            meaning: { en: 'agitation, unrest', vi: 'dao động' }
+            meaning: { en: 'agitation, unrest', vi: 'dao động, xao động (tinh thần)' }
           },
           {
             parts: [
               { text: '揺', reading: 'ゆ' },
               { text: 'れる', reading: 'れる' }
             ],
-            meaning: { en: 'to shake, to sway', vi: 'rung lắc' }
+            meaning: { en: 'to shake, to sway', vi: 'rung, lắc lư (đất, tàu)' }
           },
           {
             parts: [
               { text: '揺', reading: 'ゆ' },
               { text: 'さぶる', reading: 'さぶる' }
             ],
-            meaning: { en: 'to shake, to jolt', vi: 'lay, giật' }
+            meaning: { en: 'to shake, to jolt', vi: 'lay mạnh; làm rung động (lòng người)' }
           }
         ]
       },
@@ -44395,7 +44662,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '擁', reading: 'よう' },
               { text: '護', reading: 'ご' }
             ],
-            meaning: { en: 'protection, advocacy', vi: 'ủng hộ, bảo vệ' }
+            meaning: { en: 'protection, advocacy', vi: 'bảo vệ, bênh vực (quyền lợi)' }
           },
           {
             parts: [
@@ -44435,14 +44702,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '抑', reading: 'よく' },
               { text: '圧', reading: 'あつ' }
             ],
-            meaning: { en: 'oppression, suppression', vi: 'áp bức' }
+            meaning: { en: 'oppression, suppression', vi: 'đè nén, áp bức (tự do, cảm xúc)' }
           },
           {
             parts: [
               { text: '抑', reading: 'おさ' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to hold down, to restrain', vi: 'kìm nén' }
+            meaning: { en: 'to hold down, to restrain', vi: 'kìm, giữ lại (cảm xúc, giá cả)' }
           }
         ]
       }
@@ -44469,7 +44736,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '詠', reading: 'えい' },
               { text: '嘆', reading: 'たん' }
             ],
-            meaning: { en: 'exclamation, admiration', vi: 'ngâm vịnh cảm thán' }
+            meaning: { en: 'exclamation, admiration', vi: 'cảm thán, thốt lên (văn viết)' }
           },
           {
             parts: [
@@ -44483,7 +44750,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '詠', reading: 'よ' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to compose (a poem)', vi: 'làm/ngâm thơ' }
+            meaning: { en: 'to compose (a poem)', vi: 'sáng tác (thơ waka, haiku)' }
           }
         ]
       },
@@ -44509,7 +44776,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '当', reading: 'とう' },
               { text: '該', reading: 'がい' }
             ],
-            meaning: { en: 'the said, in question', vi: 'đương sự, nói trên' }
+            meaning: { en: 'the said, in question', vi: '(cái) nói trên, có liên quan' }
           },
           {
             parts: [
@@ -44584,7 +44851,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '譲', reading: 'ゆず' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to give up, to yield', vi: 'nhường' }
+            meaning: { en: 'to give up, to yield', vi: 'nhường (chỗ, đường); nhượng lại' }
           }
         ]
       },
@@ -44603,14 +44870,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '請', reading: 'せい' },
               { text: '求', reading: 'きゅう' }
             ],
-            meaning: { en: 'demand, claim, billing', vi: 'yêu cầu, đòi' }
+            meaning: { en: 'demand, claim, billing', vi: 'yêu cầu thanh toán, đòi (tiền)' }
           },
           {
             parts: [
               { text: '要', reading: 'よう' },
               { text: '請', reading: 'せい' }
             ],
-            meaning: { en: 'request, demand', vi: 'yêu cầu' }
+            meaning: { en: 'request, demand', vi: 'đề nghị, yêu cầu (chính thức)' }
           },
           {
             parts: [
@@ -44637,7 +44904,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '委', reading: 'い' },
               { text: '託', reading: 'たく' }
             ],
-            meaning: { en: 'consignment, entrusting', vi: 'ủy thác' }
+            meaning: { en: 'consignment, entrusting', vi: 'ủy thác, gửi bán (hàng)' }
           },
           {
             parts: [
@@ -44678,7 +44945,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '受', reading: 'じゅ' },
               { text: '諾', reading: 'だく' }
             ],
-            meaning: { en: 'acceptance', vi: 'tiếp nhận' }
+            meaning: { en: 'acceptance', vi: 'chấp nhận (đề nghị, điều kiện)' }
           },
           {
             parts: [
@@ -44704,7 +44971,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '訂', reading: 'てい' },
               { text: '正', reading: 'せい' }
             ],
-            meaning: { en: 'correction', vi: 'đính chính' }
+            meaning: { en: 'correction', vi: 'sửa lại (chỗ sai)' }
           },
           {
             parts: [
@@ -44784,7 +45051,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '誘', reading: 'さそ' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to invite, to tempt', vi: 'rủ, mời' }
+            meaning: { en: 'to invite, to tempt', vi: 'rủ, mời (đi chơi)' }
           }
         ]
       }
@@ -44806,6 +45073,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '鬼', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '塊', reading: 'かたまり' }],
+            meaning: { en: 'lump, mass', vi: 'cục, khối' }
+          },
           {
             parts: [
               { text: '金', reading: 'きん' },
@@ -44937,7 +45208,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '墜', reading: 'つい' },
               { text: '落', reading: 'らく' }
             ],
-            meaning: { en: 'crash, fall', vi: 'rơi, rớt' }
+            meaning: { en: 'crash, fall', vi: 'rơi (máy bay)' }
           },
           {
             parts: [
@@ -44984,7 +45255,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '塗', reading: 'ぬ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to paint, to coat', vi: 'bôi, sơn' }
+            meaning: { en: 'to paint, to coat', vi: 'bôi (thuốc), phết (bơ), sơn' }
           }
         ]
       },
@@ -45032,6 +45303,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '墨', reading: 'すみ' }],
+            meaning: { en: 'ink stick, ink', vi: 'mực tàu (thỏi mực)' }
+          },
+          {
             parts: [
               { text: '水', reading: 'すい' },
               { text: '墨', reading: 'ぼく' },
@@ -45044,7 +45319,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '墨', reading: 'ぼく' },
               { text: '汁', reading: 'じゅう' }
             ],
-            meaning: { en: 'India ink', vi: 'mực tàu' }
+            meaning: { en: 'India ink', vi: 'mực nước (để viết thư pháp)' }
           },
           {
             parts: [
@@ -45108,7 +45383,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '悲', reading: 'ひ' },
               { text: '哀', reading: 'あい' }
             ],
-            meaning: { en: 'sorrow, grief', vi: 'bi ai' }
+            meaning: { en: 'sorrow, grief', vi: 'nỗi buồn thương' }
           },
           {
             parts: [
@@ -45134,7 +45409,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '喚', reading: 'かん' },
               { text: '起', reading: 'き' }
             ],
-            meaning: { en: 'arousing, evoking', vi: 'khơi dậy' }
+            meaning: { en: 'arousing, evoking', vi: 'khơi dậy, gợi lên (sự chú ý)' }
           },
           {
             parts: [
@@ -45148,7 +45423,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '叫', reading: 'きょう' },
               { text: '喚', reading: 'かん' }
             ],
-            meaning: { en: 'shouting, clamor', vi: 'la hét' }
+            meaning: { en: 'shouting, clamor', vi: 'tiếng kêu gào thảm thiết' }
           }
         ]
       },
@@ -45211,7 +45486,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '満', reading: 'まん' },
               { text: '喫', reading: 'きつ' }
             ],
-            meaning: { en: 'fully enjoying', vi: 'tận hưởng' }
+            meaning: { en: 'fully enjoying', vi: 'tận hưởng trọn vẹn' }
           }
         ]
       },
@@ -45260,14 +45535,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '嘱', reading: 'しょく' },
               { text: '託', reading: 'たく' }
             ],
-            meaning: { en: 'part-time commission', vi: 'khoán việc, hợp đồng' }
+            meaning: { en: 'part-time commission', vi: 'nhân viên hợp đồng (làm theo ủy thác)' }
           },
           {
             parts: [
               { text: '委', reading: 'い' },
               { text: '嘱', reading: 'しょく' }
             ],
-            meaning: { en: 'commission, entrusting', vi: 'ủy thác' }
+            meaning: { en: 'commission, entrusting', vi: 'giao nhiệm vụ, mời đảm nhận (chức danh)' }
           },
           {
             parts: [
@@ -45359,6 +45634,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '家', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '嫁', reading: 'よめ' }],
+            meaning: { en: 'bride; daughter-in-law; wife', vi: 'con dâu; vợ (của mình)' }
+          },
           {
             parts: [
               { text: '花', reading: 'はな' },
@@ -45466,7 +45745,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '令', reading: 'れい' },
               { text: '嬢', reading: 'じょう' }
             ],
-            meaning: { en: "someone's daughter (polite)", vi: 'tiểu thư (con gái người khác)' }
+            meaning: {
+              en: "someone's daughter (polite)",
+              vi: 'tiểu thư (con gái nhà giàu, cách nói trang trọng)'
+            }
           },
           {
             parts: [
@@ -45481,7 +45763,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '嬢', reading: 'じょう' },
               { text: 'さん', reading: 'さん' }
             ],
-            meaning: { en: 'young lady (polite)', vi: 'tiểu thư, cô' }
+            meaning: { en: 'young lady (polite)', vi: 'con gái (của người khác), cô gái trẻ' }
           }
         ]
       },
@@ -45549,7 +45831,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '婆', reading: 'ばあ' },
               { text: 'さん', reading: 'さん' }
             ],
-            meaning: { en: 'grandmother, old lady', vi: 'bà cụ, bà' }
+            meaning: { en: 'grandmother, old lady', vi: 'bà cụ; bà (của người khác)' }
           }
         ]
       },
@@ -45564,6 +45846,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '姫', reading: 'ひめ' }],
+            meaning: { en: 'princess', vi: 'công chúa' }
+          },
+          {
             parts: [
               { text: '歌', reading: 'うた' },
               { text: '姫', reading: 'ひめ' }
@@ -45575,7 +45861,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '姫', reading: 'ひめ' },
               { text: '君', reading: 'ぎみ' }
             ],
-            meaning: { en: 'princess (respectful)', vi: 'công chúa' }
+            meaning: { en: 'princess (respectful)', vi: 'công chúa (cách gọi kính trọng, cổ)' }
           },
           {
             parts: [
@@ -45649,7 +45935,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '間', reading: 'かん' },
               { text: '隔', reading: 'かく' }
             ],
-            meaning: { en: 'interval, gap', vi: 'khoảng cách' }
+            meaning: { en: 'interval, gap', vi: 'khoảng cách, khoảng giãn (giữa hai vật, hai lần)' }
           },
           {
             parts: [
@@ -45712,7 +45998,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '阻', reading: 'そ' },
               { text: '害', reading: 'がい' }
             ],
-            meaning: { en: 'hindrance, impediment', vi: 'cản trở' }
+            meaning: { en: 'hindrance, impediment', vi: 'kìm hãm, cản trở (sự phát triển)' }
           },
           {
             parts: [
@@ -45752,7 +46038,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '陳', reading: 'ちん' },
               { text: '謝', reading: 'しゃ' }
             ],
-            meaning: { en: 'apology', vi: 'xin lỗi' }
+            meaning: { en: 'apology', vi: 'tạ lỗi, xin lỗi chính thức' }
           }
         ]
       },
@@ -45778,7 +46064,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '陶', reading: 'とう' },
               { text: '芸', reading: 'げい' }
             ],
-            meaning: { en: 'ceramic art', vi: 'nghề gốm' }
+            meaning: { en: 'ceramic art', vi: 'nghệ thuật làm gốm' }
           }
         ]
       },
@@ -45804,7 +46090,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '陪', reading: 'ばい' },
               { text: '席', reading: 'せき' }
             ],
-            meaning: { en: 'attending (a meeting)', vi: 'dự thính, tháp tùng' }
+            meaning: { en: 'attending (a meeting)', vi: 'ngồi dự cùng (người trên)' }
           },
           {
             parts: [
@@ -45827,7 +46113,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '隆', reading: 'りゅう' },
               { text: '盛', reading: 'せい' }
             ],
-            meaning: { en: 'prosperity', vi: 'hưng thịnh' }
+            meaning: { en: 'prosperity', vi: 'thịnh vượng, cực thịnh' }
           },
           {
             parts: [
@@ -45841,7 +46127,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '興', reading: 'こう' },
               { text: '隆', reading: 'りゅう' }
             ],
-            meaning: { en: 'rise, prosperity', vi: 'hưng thịnh' }
+            meaning: {
+              en: 'rise, prosperity',
+              vi: 'sự trỗi dậy, phát triển hưng thịnh (văn hóa, quốc gia)'
+            }
           }
         ]
       },
@@ -45860,21 +46149,21 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '陵', reading: 'りょう' },
               { text: '墓', reading: 'ぼ' }
             ],
-            meaning: { en: 'imperial mausoleum', vi: 'lăng mộ' }
+            meaning: { en: 'imperial mausoleum', vi: 'lăng mộ (hoàng tộc)' }
           },
           {
             parts: [
               { text: '丘', reading: 'きゅう' },
               { text: '陵', reading: 'りょう' }
             ],
-            meaning: { en: 'hills', vi: 'đồi núi' }
+            meaning: { en: 'hills', vi: 'vùng đồi thấp' }
           },
           {
             parts: [
               { text: '御', reading: 'ご' },
               { text: '陵', reading: 'りょう' }
             ],
-            meaning: { en: 'imperial tomb', vi: 'ngự lăng' }
+            meaning: { en: 'imperial tomb', vi: 'lăng mộ Thiên hoàng' }
           }
         ]
       }
@@ -45905,7 +46194,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '憩', reading: 'いこ' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'rest, relaxation', vi: 'sự nghỉ ngơi' }
+            meaning: { en: 'rest, relaxation', vi: 'sự thư giãn, chốn nghỉ ngơi' }
           },
           {
             parts: [
@@ -45945,7 +46234,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '慈', reading: 'じ' },
               { text: '愛', reading: 'あい' }
             ],
-            meaning: { en: 'affection, love', vi: 'lòng thương yêu' }
+            meaning: { en: 'affection, love', vi: 'lòng yêu thương trìu mến (cha mẹ)' }
           }
         ]
       },
@@ -45978,7 +46267,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '惜', reading: 'お' },
               { text: 'しい', reading: 'しい' }
             ],
-            meaning: { en: 'regrettable, precious', vi: 'đáng tiếc' }
+            meaning: { en: 'regrettable, precious', vi: 'tiếc (vì suýt được); quý, tiếc của' }
           }
         ]
       },
@@ -45997,7 +46286,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '憎', reading: 'ぞう' },
               { text: '悪', reading: 'お' }
             ],
-            meaning: { en: 'hatred', vi: 'căm ghét' }
+            meaning: { en: 'hatred', vi: 'lòng căm thù' }
           },
           {
             parts: [
@@ -46011,7 +46300,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '憎', reading: 'にく' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to hate', vi: 'căm ghét' }
+            meaning: { en: 'to hate', vi: 'ghét, căm ghét (ai)' }
           }
         ]
       },
@@ -46037,7 +46326,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '怠', reading: 'なま' },
               { text: 'ける', reading: 'ける' }
             ],
-            meaning: { en: 'to be lazy', vi: 'lười biếng' }
+            meaning: { en: 'to be lazy', vi: 'lười, biếng nhác (học, làm)' }
           }
         ]
       },
@@ -46056,7 +46345,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '思', reading: 'し' },
               { text: '慕', reading: 'ぼ' }
             ],
-            meaning: { en: 'yearning, longing', vi: 'nhớ nhung' }
+            meaning: { en: 'yearning, longing', vi: 'lòng thương nhớ, tơ tưởng (văn viết)' }
           },
           {
             parts: [
@@ -46070,7 +46359,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '慕', reading: 'した' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to adore, to yearn for', vi: 'mến mộ, nhớ nhung' }
+            meaning: { en: 'to adore, to yearn for', vi: 'mến mộ, quý mến (thầy, người trên)' }
           }
         ]
       },
@@ -46086,14 +46375,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '憂', reading: 'ゆう' },
               { text: '慮', reading: 'りょ' }
             ],
-            meaning: { en: 'anxiety, apprehension', vi: 'ưu lự, lo lắng' }
+            meaning: { en: 'anxiety, apprehension', vi: 'lo ngại (về tình hình)' }
           },
           {
             parts: [
               { text: '憂', reading: 'うれ' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to grieve, to worry', vi: 'ưu tư, lo lắng' }
+            meaning: { en: 'to grieve, to worry', vi: 'lo âu, ưu tư (văn viết)' }
           }
         ]
       }
@@ -46127,7 +46416,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '高', reading: 'こう' },
               { text: '架', reading: 'か' }
             ],
-            meaning: { en: 'elevated (bridge/track)', vi: 'trên cao' }
+            meaning: { en: 'elevated (bridge/track)', vi: 'trên cao (cầu, đường ray)' }
           },
           {
             parts: [
@@ -46160,14 +46449,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '概', reading: 'がい' },
               { text: '要', reading: 'よう' }
             ],
-            meaning: { en: 'outline, summary', vi: 'khái quát' }
+            meaning: { en: 'outline, summary', vi: 'tóm tắt, sơ lược' }
           },
           {
             parts: [
               { text: '大', reading: 'たい' },
               { text: '概', reading: 'がい' }
             ],
-            meaning: { en: 'generally, mostly', vi: 'đại khái' }
+            meaning: { en: 'generally, mostly', vi: 'đại khái, đa phần' }
           }
         ]
       },
@@ -46216,14 +46505,17 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '放', reading: 'ほう' },
               { text: '棄', reading: 'き' }
             ],
-            meaning: { en: 'abandonment, renunciation', vi: 'từ bỏ' }
+            meaning: { en: 'abandonment, renunciation', vi: 'từ bỏ (quyền, trách nhiệm)' }
           },
           {
             parts: [
               { text: '棄', reading: 'き' },
               { text: '権', reading: 'けん' }
             ],
-            meaning: { en: 'abstention (from voting)', vi: 'bỏ quyền, khước quyền' }
+            meaning: {
+              en: 'abstention (from voting)',
+              vi: 'bỏ quyền, không tham gia (bầu cử, thi đấu)'
+            }
           }
         ]
       },
@@ -46273,7 +46565,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '某', reading: 'ぼう' },
               { text: '氏', reading: 'し' }
             ],
-            meaning: { en: 'a certain person, Mr. X', vi: 'ông A nào đó' }
+            meaning: { en: 'a certain person, Mr. X', vi: 'một người nào đó (giấu tên)' }
           },
           {
             parts: [
@@ -46381,14 +46673,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '脅', reading: 'きょう' },
               { text: '迫', reading: 'はく' }
             ],
-            meaning: { en: 'threat, intimidation', vi: 'uy hiếp' }
+            meaning: { en: 'threat, intimidation', vi: 'đe dọa, tống tiền (tội phạm)' }
           },
           {
             parts: [
               { text: '脅', reading: 'おど' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to threaten', vi: 'đe dọa' }
+            meaning: { en: 'to threaten', vi: 'dọa nạt, đe dọa' }
           }
         ]
       },
@@ -46454,7 +46746,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '落', reading: 'らく' },
               { text: '胆', reading: 'たん' }
             ],
-            meaning: { en: 'discouragement', vi: 'nản lòng' }
+            meaning: { en: 'discouragement', vi: 'thất vọng, chán nản' }
           }
         ]
       },
@@ -46513,14 +46805,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '膨', reading: 'ぼう' },
               { text: '大', reading: 'だい' }
             ],
-            meaning: { en: 'enormous, bulky', vi: 'khổng lồ' }
+            meaning: { en: 'enormous, bulky', vi: 'đồ sộ, rất nhiều (số lượng, dữ liệu)' }
           },
           {
             parts: [
               { text: '膨', reading: 'ふく' },
               { text: 'らむ', reading: 'らむ' }
             ],
-            meaning: { en: 'to swell, to expand', vi: 'phồng lên' }
+            meaning: { en: 'to swell, to expand', vi: 'phồng lên, căng (bóng, hy vọng)' }
           }
         ]
       },
@@ -46580,7 +46872,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '錯', reading: 'さっ' },
               { text: '覚', reading: 'かく' }
             ],
-            meaning: { en: 'illusion, misperception', vi: 'ảo giác' }
+            meaning: { en: 'illusion, misperception', vi: 'nhầm tưởng (giác quan bị đánh lừa)' }
           },
           {
             parts: [
@@ -46594,7 +46886,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '錯', reading: 'さく' },
               { text: '誤', reading: 'ご' }
             ],
-            meaning: { en: 'trial and error, mistake', vi: 'sai sót, mò mẫm' }
+            meaning: { en: 'trial and error, mistake', vi: 'sai lầm, nhầm lẫn' }
           }
         ]
       },
@@ -46608,6 +46900,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '童', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '鐘', reading: 'かね' }],
+            meaning: { en: 'bell (large, temple)', vi: 'cái chuông (lớn, ở chùa)' }
+          },
           {
             parts: [
               { text: '警', reading: 'けい' },
@@ -46679,14 +46975,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '鍛', reading: 'たん' },
               { text: '造', reading: 'ぞう' }
             ],
-            meaning: { en: 'forging (metal)', vi: 'rèn đúc' }
+            meaning: { en: 'forging (metal)', vi: 'rèn (kim loại)' }
           },
           {
             parts: [
               { text: '鍛', reading: 'きた' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to forge, to train', vi: 'rèn luyện' }
+            meaning: { en: 'to forge, to train', vi: 'rèn (kim loại); rèn luyện (cơ thể)' }
           }
         ]
       },
@@ -46705,7 +47001,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '鋳', reading: 'ちゅう' },
               { text: '造', reading: 'ぞう' }
             ],
-            meaning: { en: 'casting (metal)', vi: 'đúc' }
+            meaning: { en: 'casting (metal)', vi: 'đúc (kim loại)' }
           },
           {
             parts: [
@@ -46738,7 +47034,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '鎮', reading: 'ちん' },
               { text: '圧', reading: 'あつ' }
             ],
-            meaning: { en: 'suppression, quelling', vi: 'trấn áp' }
+            meaning: { en: 'suppression, quelling', vi: 'dẹp (bạo loạn)' }
           },
           {
             parts: [
@@ -46771,7 +47067,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '鍛', reading: 'たん' },
               { text: '錬', reading: 'れん' }
             ],
-            meaning: { en: 'training, discipline', vi: 'rèn luyện' }
+            meaning: {
+              en: 'training, discipline',
+              vi: 'khổ luyện, tôi luyện (thân thể, tinh thần)'
+            }
           },
           {
             parts: [
@@ -46810,7 +47109,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '華', reading: 'か' },
               { text: '麗', reading: 'れい' }
             ],
-            meaning: { en: 'splendid, gorgeous', vi: 'hoa lệ' }
+            meaning: { en: 'splendid, gorgeous', vi: 'lộng lẫy, hoa mỹ' }
           },
           {
             parts: [
@@ -46824,7 +47123,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '豪', reading: 'ごう' },
               { text: '華', reading: 'か' }
             ],
-            meaning: { en: 'luxurious, gorgeous', vi: 'xa hoa' }
+            meaning: { en: 'luxurious, gorgeous', vi: 'sang trọng, xa hoa' }
           }
         ]
       },
@@ -46839,11 +47138,15 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '菊', reading: 'きく' }],
+            meaning: { en: 'chrysanthemum', vi: 'hoa cúc' }
+          },
+          {
             parts: [
               { text: '菊', reading: 'きっ' },
               { text: '花', reading: 'か' }
             ],
-            meaning: { en: 'chrysanthemum', vi: 'hoa cúc' }
+            meaning: { en: 'chrysanthemum', vi: 'hoa cúc (văn viết, biểu tượng hoàng gia)' }
           },
           {
             parts: [
@@ -46935,6 +47238,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '苗', reading: 'なえ' }],
+            meaning: { en: 'seedling', vi: 'cây con, mạ' }
+          },
+          {
             parts: [
               { text: '苗', reading: 'なえ' },
               { text: '木', reading: 'ぎ' }
@@ -47019,7 +47326,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '穏', reading: 'おだ' },
               { text: 'やか', reading: 'やか' }
             ],
-            meaning: { en: 'calm, gentle', vi: 'ôn hòa, êm ả' }
+            meaning: { en: 'calm, gentle', vi: 'ôn hòa, êm ả (tính tình, thời tiết)' }
           }
         ]
       },
@@ -47069,11 +47376,15 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '穂', reading: 'ほ' }],
+            meaning: { en: 'ear (of grain)', vi: 'bông (lúa, lúa mì)' }
+          },
+          {
             parts: [
               { text: '稲', reading: 'いな' },
               { text: '穂', reading: 'ほ' }
             ],
-            meaning: { en: 'ear of rice', vi: 'bông lúa' }
+            meaning: { en: 'ear of rice', vi: 'bông lúa (lúa gạo)' }
           },
           {
             parts: [
@@ -47113,7 +47424,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '幼', reading: 'よう' },
               { text: '稚', reading: 'ち' }
             ],
-            meaning: { en: 'infantile, childish', vi: 'ấu trĩ' }
+            meaning: { en: 'infantile, childish', vi: 'trẻ con, ấu trĩ' }
           }
         ]
       }
@@ -47265,6 +47576,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '湾', reading: 'わん' }],
+            meaning: { en: 'bay, gulf', vi: 'vịnh' }
+          },
+          {
             parts: [
               { text: '湾', reading: 'わん' },
               { text: '岸', reading: 'がん' }
@@ -47302,7 +47617,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '待', reading: 'たい' },
               { text: '遇', reading: 'ぐう' }
             ],
-            meaning: { en: 'treatment, reception', vi: 'đãi ngộ' }
+            meaning: { en: 'treatment, reception', vi: 'đãi ngộ, chế độ (lương, phúc lợi)' }
           },
           {
             parts: [
@@ -47361,21 +47676,21 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '遂', reading: 'すい' },
               { text: '行', reading: 'こう' }
             ],
-            meaning: { en: 'execution, accomplishment', vi: 'thực thi, hoàn thành' }
+            meaning: { en: 'execution, accomplishment', vi: 'thực hiện (nhiệm vụ)' }
           },
           {
             parts: [
               { text: '完', reading: 'かん' },
               { text: '遂', reading: 'すい' }
             ],
-            meaning: { en: 'accomplishment', vi: 'hoàn thành' }
+            meaning: { en: 'accomplishment', vi: 'hoàn thành trọn vẹn' }
           },
           {
             parts: [
               { text: '遂', reading: 'と' },
               { text: 'げる', reading: 'げる' }
             ],
-            meaning: { en: 'to accomplish, to achieve', vi: 'đạt được, hoàn thành' }
+            meaning: { en: 'to accomplish, to achieve', vi: 'đạt được (mục tiêu), làm nên' }
           }
         ]
       },
@@ -47462,11 +47777,15 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '火', role: 'radical', radical: 86 }],
         examples: [
           {
+            parts: [{ text: '炎', reading: 'ほのお' }],
+            meaning: { en: 'flame', vi: 'ngọn lửa' }
+          },
+          {
             parts: [
               { text: '火', reading: 'か' },
               { text: '炎', reading: 'えん' }
             ],
-            meaning: { en: 'flames, blaze', vi: 'ngọn lửa' }
+            meaning: { en: 'flames, blaze', vi: 'lửa cháy dữ dội' }
           },
           {
             parts: [
@@ -47499,14 +47818,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '焦', reading: 'しょう' },
               { text: '燥', reading: 'そう' }
             ],
-            meaning: { en: 'impatience, fretting', vi: 'sốt ruột' }
+            meaning: { en: 'impatience, fretting', vi: 'nóng ruột, bồn chồn' }
           },
           {
             parts: [
               { text: '焦', reading: 'こ' },
               { text: 'げる', reading: 'げる' }
             ],
-            meaning: { en: 'to burn, to scorch', vi: 'cháy khét' }
+            meaning: { en: 'to burn, to scorch', vi: 'cháy sém, khét (thức ăn)' }
           }
         ]
       },
@@ -47590,6 +47909,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '粋', reading: 'いき' }],
+            meaning: { en: 'chic, stylish', vi: 'sành điệu, lịch lãm' }
+          },
+          {
             parts: [
               { text: '純', reading: 'じゅん' },
               { text: '粋', reading: 'すい' }
@@ -47641,7 +47964,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '粗', reading: 'あら' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'coarse, rough', vi: 'thô, ráp' }
+            meaning: { en: 'coarse, rough', vi: 'thô, ráp (bề mặt); sơ sài' }
           }
         ]
       },
@@ -47674,7 +47997,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '粘', reading: 'ねば' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to be sticky; to persist', vi: 'dính; kiên trì' }
+            meaning: { en: 'to be sticky; to persist', vi: 'dính, dẻo; bám trụ, kiên trì' }
           }
         ]
       },
@@ -47707,7 +48030,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '糧', reading: 'りょう' },
               { text: '食', reading: 'しょく' }
             ],
-            meaning: { en: 'provisions, rations', vi: 'lương thực' }
+            meaning: { en: 'provisions, rations', vi: 'khẩu phần lương thực (mang theo)' }
           }
         ]
       }
@@ -47748,7 +48071,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '硬', reading: 'かた' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'hard, stiff', vi: 'cứng' }
+            meaning: { en: 'hard, stiff', vi: 'cứng (khó uốn: đá, nét mặt)' }
           }
         ]
       },
@@ -47767,7 +48090,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '基', reading: 'き' },
               { text: '礎', reading: 'そ' }
             ],
-            meaning: { en: 'foundation, basis', vi: 'cơ sở, nền móng' }
+            meaning: { en: 'foundation, basis', vi: 'nền móng; kiến thức cơ bản' }
           },
           {
             parts: [
@@ -47881,7 +48204,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '賢', reading: 'かしこ' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'clever, smart', vi: 'thông minh' }
+            meaning: { en: 'clever, smart', vi: 'khôn, thông minh' }
           }
         ]
       },
@@ -47947,7 +48270,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '書', reading: 'しょ' },
               { text: '籍', reading: 'せき' }
             ],
-            meaning: { en: 'books, publications', vi: 'sách vở' }
+            meaning: { en: 'books, publications', vi: 'sách (xuất bản phẩm)' }
           }
         ]
       },
@@ -48074,7 +48397,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '疾', reading: 'しっ' },
               { text: '走', reading: 'そう' }
             ],
-            meaning: { en: 'sprint, dash', vi: 'phóng nhanh' }
+            meaning: { en: 'sprint, dash', vi: 'chạy hết tốc lực' }
           },
           {
             parts: [
@@ -48130,6 +48453,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '癖', reading: 'くせ' }],
+            meaning: { en: 'habit, quirk', vi: 'tật, thói quen' }
+          },
+          {
             parts: [
               { text: '潔', reading: 'けっ' },
               { text: '癖', reading: 'ぺき' }
@@ -48163,6 +48490,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '魂', reading: 'たましい' }],
+            meaning: { en: 'soul, spirit', vi: 'hồn, linh hồn; tâm hồn' }
+          },
+          {
             parts: [
               { text: '精', reading: 'せい' },
               { text: '魂', reading: 'こん' }
@@ -48193,7 +48524,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '魔', reading: 'ま' },
               { text: '法', reading: 'ほう' }
             ],
-            meaning: { en: 'magic', vi: 'ma thuật' }
+            meaning: { en: 'magic', vi: 'phép thuật' }
           },
           {
             parts: [
@@ -48233,14 +48564,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '魅', reading: 'み' },
               { text: '了', reading: 'りょう' }
             ],
-            meaning: { en: 'fascination, captivation', vi: 'quyến rũ' }
+            meaning: { en: 'fascination, captivation', vi: 'mê hoặc, làm say mê' }
           },
           {
             parts: [
               { text: '魅', reading: 'み' },
               { text: '惑', reading: 'わく' }
             ],
-            meaning: { en: 'enchantment, allure', vi: 'mê hoặc' }
+            meaning: { en: 'enchantment, allure', vi: 'sự quyến rũ, cám dỗ' }
           }
         ]
       },
@@ -48256,7 +48587,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '衰', reading: 'すい' },
               { text: '退', reading: 'たい' }
             ],
-            meaning: { en: 'decline, decay', vi: 'suy thoái' }
+            meaning: { en: 'decline, decay', vi: 'suy tàn, đi xuống (ngành, quốc gia)' }
           },
           {
             parts: [
@@ -48270,7 +48601,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '衰', reading: 'おとろ' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to decline, to weaken', vi: 'suy yếu' }
+            meaning: { en: 'to decline, to weaken', vi: 'yếu đi, sút kém (sức khỏe, trí nhớ)' }
           }
         ]
       },
@@ -48284,6 +48615,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '衣', role: 'radical', radical: 145 }
         ],
         examples: [
+          {
+            parts: [{ text: '袋', reading: 'ふくろ' }],
+            meaning: { en: 'bag, sack', vi: 'cái túi' }
+          },
           {
             parts: [
               { text: '手', reading: 'て' },
@@ -48318,6 +48653,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '裸', reading: 'はだか' }],
+            meaning: { en: 'naked', vi: 'trần truồng, không mặc gì' }
+          },
+          {
             parts: [
               { text: '裸', reading: 'ら' },
               { text: '体', reading: 'たい' }
@@ -48329,7 +48668,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '全', reading: 'ぜん' },
               { text: '裸', reading: 'ら' }
             ],
-            meaning: { en: 'completely naked', vi: 'khỏa thân' }
+            meaning: { en: 'completely naked', vi: 'khỏa thân hoàn toàn' }
           },
           {
             parts: [
@@ -48362,7 +48701,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '破', reading: 'は' },
               { text: '裂', reading: 'れつ' }
             ],
-            meaning: { en: 'explosion, bursting', vi: 'nổ tung' }
+            meaning: { en: 'explosion, bursting', vi: 'vỡ, nổ (ống, bóng)' }
           },
           {
             parts: [
@@ -48476,7 +48815,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '風', reading: 'か' },
               { text: '邪', reading: 'ぜ' }
             ],
-            meaning: { en: 'a cold', vi: 'cảm cúm' }
+            meaning: { en: 'a cold', vi: 'bệnh cảm (cảm lạnh)' }
           }
         ]
       },
@@ -48507,7 +48846,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '邦', reading: 'ほう' },
               { text: '人', reading: 'じん' }
             ],
-            meaning: { en: 'foreigner', vi: 'người ngoại quốc' }
+            meaning: { en: 'foreigner', vi: 'người nước ngoài, người xa lạ (văn viết)' }
           }
         ]
       },
@@ -48589,7 +48928,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '崩', reading: 'ほう' },
               { text: '壊', reading: 'かい' }
             ],
-            meaning: { en: 'collapse, breakdown', vi: 'sụp đổ' }
+            meaning: { en: 'collapse, breakdown', vi: 'sụp đổ (chế độ, công trình)' }
           },
           {
             parts: [
@@ -48689,14 +49028,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '冷', reading: 'れい' },
               { text: '房', reading: 'ぼう' }
             ],
-            meaning: { en: 'air conditioning (cooling)', vi: 'máy lạnh' }
+            meaning: { en: 'air conditioning (cooling)', vi: 'làm mát, điều hòa (chế độ lạnh)' }
           },
           {
             parts: [
               { text: '暖', reading: 'だん' },
               { text: '房', reading: 'ぼう' }
             ],
-            meaning: { en: 'heating', vi: 'sưởi ấm' }
+            meaning: { en: 'heating', vi: 'sưởi ấm (máy sưởi)' }
           },
           {
             parts: [
@@ -48730,7 +49069,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '倹', reading: 'けん' },
               { text: '約', reading: 'やく' }
             ],
-            meaning: { en: 'thrift, economy', vi: 'tiết kiệm' }
+            meaning: { en: 'thrift, economy', vi: 'tiết kiệm, chi tiêu dè sẻn' }
           },
           {
             parts: [
@@ -48811,7 +49150,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '倣', reading: 'なら' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to imitate, to follow', vi: 'bắt chước, làm theo' }
+            meaning: { en: 'to imitate, to follow', vi: 'làm theo (mẫu, tiền lệ)' }
           }
         ]
       },
@@ -48864,7 +49203,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '募', reading: 'ぼ' },
               { text: '集', reading: 'しゅう' }
             ],
-            meaning: { en: 'recruitment', vi: 'chiêu mộ, tuyển' }
+            meaning: { en: 'recruitment', vi: 'tuyển (người), kêu gọi (đăng ký)' }
           },
           {
             parts: [
@@ -48904,7 +49243,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '励', reading: 'はげ' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to strive, to work hard', vi: 'gắng sức' }
+            meaning: { en: 'to strive, to work hard', vi: 'chăm chỉ, nỗ lực (học, làm)' }
           }
         ]
       },
@@ -48952,7 +49291,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '聞', reading: 'ぎ' },
               { text: 'き', reading: 'き' }
             ],
-            meaning: { en: 'hearsay, secondhand info', vi: 'nghe lại' }
+            meaning: { en: 'hearsay, secondhand info', vi: 'nghe qua người khác, nghe gián tiếp' }
           },
           {
             parts: [
@@ -49017,7 +49356,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '徐', reading: 'じょ' },
               { text: '行', reading: 'こう' }
             ],
-            meaning: { en: 'going slowly', vi: 'đi chậm' }
+            meaning: { en: 'going slowly', vi: 'chạy chậm (xe, giảm tốc)' }
           },
           {
             parts: [
@@ -49128,14 +49467,17 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '凝', reading: 'ぎょう' },
               { text: '縮', reading: 'しゅく' }
             ],
-            meaning: { en: 'condensation', vi: 'cô đọng' }
+            meaning: { en: 'condensation', vi: 'ngưng tụ, cô đặc; cô đọng' }
           },
           {
             parts: [
               { text: '凝', reading: 'こ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to be absorbed in; to stiffen', vi: 'mê mải; mỏi cứng' }
+            meaning: {
+              en: 'to be absorbed in; to stiffen',
+              vi: 'mê mẩn (sở thích); mỏi cứng (vai)'
+            }
           }
         ]
       },
@@ -49154,7 +49496,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '凍', reading: 'とう' },
               { text: '結', reading: 'けつ' }
             ],
-            meaning: { en: 'freezing', vi: 'đông kết' }
+            meaning: { en: 'freezing', vi: 'đóng băng (nước; tài sản)' }
           },
           {
             parts: [
@@ -49217,7 +49559,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '霊', reading: 'れい' },
               { text: '魂', reading: 'こん' }
             ],
-            meaning: { en: 'soul, spirit', vi: 'linh hồn' }
+            meaning: { en: 'soul, spirit', vi: 'linh hồn (tách khỏi thể xác, của người chết)' }
           },
           {
             parts: [
@@ -49250,14 +49592,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '上', reading: 'じょう' },
               { text: '昇', reading: 'しょう' }
             ],
-            meaning: { en: 'rise, ascent', vi: 'tăng lên' }
+            meaning: { en: 'rise, ascent', vi: 'tăng lên, đi lên (nhiệt độ, giá)' }
           },
           {
             parts: [
               { text: '昇', reading: 'のぼ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to rise (sun)', vi: 'lên (mặt trời)' }
+            meaning: { en: 'to rise (sun)', vi: 'mọc, lên (mặt trời); thăng (chức)' }
           }
         ]
       },
@@ -49280,7 +49622,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '水', reading: 'すい' },
               { text: '晶', reading: 'しょう' }
             ],
-            meaning: { en: 'crystal, quartz', vi: 'thủy tinh, pha lê' }
+            meaning: { en: 'crystal, quartz', vi: 'pha lê, thạch anh' }
           },
           {
             parts: [
@@ -49320,7 +49662,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '暫', reading: 'しばら' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'for a while', vi: 'một lát' }
+            meaning: { en: 'for a while', vi: 'một lúc, một thời gian' }
           }
         ]
       },
@@ -49479,6 +49821,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '豚', reading: 'ぶた' }],
+            meaning: { en: 'pig', vi: 'con lợn' }
+          },
+          {
             parts: [
               { text: '豚', reading: 'ぶた' },
               { text: '肉', reading: 'にく' }
@@ -49512,6 +49858,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '鯨', reading: 'くじら' }],
+            meaning: { en: 'whale', vi: 'cá voi' }
+          },
+          {
             parts: [
               { text: '捕', reading: 'ほ' },
               { text: '鯨', reading: 'げい' }
@@ -49541,6 +49891,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['にわとり'],
         parts: [{ char: '鳥', role: 'radical', radical: 196 }],
         examples: [
+          {
+            parts: [{ text: '鶏', reading: 'にわとり' }],
+            meaning: { en: 'chicken', vi: 'con gà' }
+          },
           {
             parts: [
               { text: '鶏', reading: 'けい' },
@@ -49619,7 +49973,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '飽', reading: 'あ' },
               { text: 'きる', reading: 'きる' }
             ],
-            meaning: { en: 'to get tired of', vi: 'chán' }
+            meaning: { en: 'to get tired of', vi: 'chán, ngán (vì quá nhiều)' }
           }
         ]
       },
@@ -49681,7 +50035,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '刑', reading: 'けい' },
               { text: '罰', reading: 'ばつ' }
             ],
-            meaning: { en: 'penalty, punishment', vi: 'hình phạt' }
+            meaning: { en: 'penalty, punishment', vi: 'hình phạt (theo luật hình sự)' }
           },
           {
             parts: [
@@ -49728,7 +50082,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '削', reading: 'けず' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to scrape, to shave', vi: 'gọt, bào' }
+            meaning: { en: 'to scrape, to shave', vi: 'gọt (bút chì), bào; cắt bớt' }
           }
         ]
       },
@@ -49744,7 +50098,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '一', reading: 'いっ' },
               { text: '斤', reading: 'きん' }
             ],
-            meaning: { en: 'one loaf/catty', vi: 'một cân/ổ' }
+            meaning: { en: 'one loaf/catty', vi: 'một ổ (bánh mì); một cân (đơn vị cổ)' }
           },
           {
             parts: [
@@ -49774,7 +50128,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '排', reading: 'はい' },
               { text: '斥', reading: 'せき' }
             ],
-            meaning: { en: 'rejection, exclusion', vi: 'bài xích' }
+            meaning: { en: 'rejection, exclusion', vi: 'bài xích, tẩy chay' }
           },
           {
             parts: [
@@ -49788,7 +50142,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '斥', reading: 'しりぞ' },
               { text: 'ける', reading: 'ける' }
             ],
-            meaning: { en: 'to reject, to repel', vi: 'bài trừ' }
+            meaning: { en: 'to reject, to repel', vi: 'bác bỏ, đẩy lùi' }
           }
         ]
       },
@@ -49886,7 +50240,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '卓', reading: 'たく' },
               { text: '越', reading: 'えつ' }
             ],
-            meaning: { en: 'excellence, superiority', vi: 'trác việt' }
+            meaning: { en: 'excellence, superiority', vi: 'xuất sắc, vượt trội' }
           }
         ]
       },
@@ -49942,7 +50296,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '容', reading: 'よう' },
               { text: '赦', reading: 'しゃ' }
             ],
-            meaning: { en: 'pardon, mercy', vi: 'khoan dung' }
+            meaning: { en: 'pardon, mercy', vi: 'nương tay, tha thứ' }
           },
           {
             parts: [
@@ -49968,14 +50322,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '恥', reading: 'ち' },
               { text: '辱', reading: 'じょく' }
             ],
-            meaning: { en: 'disgrace, humiliation', vi: 'sỉ nhục' }
+            meaning: { en: 'disgrace, humiliation', vi: 'nỗi nhục nhã' }
           },
           {
             parts: [
               { text: '屈', reading: 'くつ' },
               { text: '辱', reading: 'じょく' }
             ],
-            meaning: { en: 'humiliation, indignity', vi: 'khuất nhục' }
+            meaning: { en: 'humiliation, indignity', vi: 'sự nhục nhã, bẽ mặt (khi thua)' }
           }
         ]
       }
@@ -50035,14 +50389,17 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '陶', reading: 'とう' },
               { text: '酔', reading: 'すい' }
             ],
-            meaning: { en: 'intoxication, being fascinated', vi: 'say mê' }
+            meaning: {
+              en: 'intoxication, being fascinated',
+              vi: 'say sưa, đắm chìm (trong âm nhạc, bản thân)'
+            }
           },
           {
             parts: [
               { text: '酔', reading: 'よ' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to get drunk', vi: 'say' }
+            meaning: { en: 'to get drunk', vi: 'say (rượu); say (tàu xe)' }
           }
         ]
       },
@@ -50088,14 +50445,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '畜', reading: 'ちく' },
               { text: '産', reading: 'さん' }
             ],
-            meaning: { en: 'livestock farming', vi: 'chăn nuôi' }
+            meaning: { en: 'livestock farming', vi: 'ngành chăn nuôi' }
           },
           {
             parts: [
               { text: '牧', reading: 'ぼく' },
               { text: '畜', reading: 'ちく' }
             ],
-            meaning: { en: 'stock raising', vi: 'chăn thả' }
+            meaning: { en: 'stock raising', vi: 'chăn thả gia súc (trên đồng cỏ)' }
           }
         ]
       },
@@ -50230,6 +50587,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '帆', reading: 'ほ' }],
+            meaning: { en: 'sail', vi: 'cánh buồm' }
+          },
+          {
             parts: [
               { text: '帆', reading: 'はん' },
               { text: '船', reading: 'せん' }
@@ -50241,7 +50602,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '出', reading: 'しゅっ' },
               { text: '帆', reading: 'ぱん' }
             ],
-            meaning: { en: 'setting sail', vi: 'nhổ neo' }
+            meaning: { en: 'setting sail', vi: 'ra khơi, nhổ neo' }
           },
           {
             parts: [
@@ -50297,7 +50658,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '巨', reading: 'きょ' },
               { text: '匠', reading: 'しょう' }
             ],
-            meaning: { en: 'master, great figure', vi: 'bậc thầy' }
+            meaning: { en: 'master, great figure', vi: 'bậc thầy (nghệ thuật)' }
           },
           {
             parts: [
@@ -50379,7 +50740,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '欺', reading: 'あざむ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to deceive', vi: 'lừa dối' }
+            meaning: { en: 'to deceive', vi: 'lừa dối, lừa gạt' }
           }
         ]
       },
@@ -50395,7 +50756,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '虐', reading: 'ぎゃく' },
               { text: '待', reading: 'たい' }
             ],
-            meaning: { en: 'abuse, cruelty', vi: 'ngược đãi' }
+            meaning: { en: 'abuse, cruelty', vi: 'ngược đãi, bạo hành (trẻ em, động vật)' }
           },
           {
             parts: [
@@ -50409,7 +50770,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '虐', reading: 'しいた' },
               { text: 'げる', reading: 'げる' }
             ],
-            meaning: { en: 'to oppress, to torment', vi: 'ngược đãi, hành hạ' }
+            meaning: { en: 'to oppress, to torment', vi: 'áp bức, hành hạ (kẻ yếu)' }
           }
         ]
       },
@@ -50451,6 +50812,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '幺', role: 'radical', radical: 52 }],
         examples: [
           {
+            parts: [{ text: '幻', reading: 'まぼろし' }],
+            meaning: { en: 'phantom, illusion', vi: 'ảo ảnh, ảo mộng' }
+          },
+          {
             parts: [
               { text: '幻', reading: 'げん' },
               { text: '想', reading: 'そう' }
@@ -50462,7 +50827,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '幻', reading: 'げん' },
               { text: '覚', reading: 'かく' }
             ],
-            meaning: { en: 'hallucination', vi: 'ảo giác' }
+            meaning: { en: 'hallucination', vi: 'ảo giác (nhìn, nghe thấy thứ không có)' }
           },
           {
             parts: [
@@ -50529,7 +50894,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '敢', reading: 'あ' },
               { text: 'えて', reading: 'えて' }
             ],
-            meaning: { en: 'daringly, deliberately', vi: 'cả gan, cố ý' }
+            meaning: { en: 'daringly, deliberately', vi: 'cố tình, dám (làm điều không cần)' }
           }
         ]
       },
@@ -50592,7 +50957,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '奪', reading: 'うば' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to snatch, to rob', vi: 'cướp, giành' }
+            meaning: { en: 'to snatch, to rob', vi: 'cướp, tước đoạt' }
           }
         ]
       },
@@ -50608,7 +50973,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '奉', reading: 'ほう' },
               { text: '仕', reading: 'し' }
             ],
-            meaning: { en: 'service, dedication', vi: 'phụng sự' }
+            meaning: { en: 'service, dedication', vi: 'phục vụ, làm tình nguyện' }
           },
           {
             parts: [
@@ -50764,7 +51129,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '巧', reading: 'こう' },
               { text: '妙', reading: 'みょう' }
             ],
-            meaning: { en: 'skillful, clever', vi: 'khéo léo' }
+            meaning: { en: 'skillful, clever', vi: 'tinh vi, khéo léo (thủ đoạn)' }
           },
           {
             parts: [
@@ -50778,7 +51143,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '巧', reading: 'たく' },
               { text: 'み', reading: 'み' }
             ],
-            meaning: { en: 'skill, dexterity', vi: 'sự khéo léo' }
+            meaning: { en: 'skill, dexterity', vi: 'khéo léo, điêu luyện' }
           }
         ]
       },
@@ -50797,7 +51162,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '雇', reading: 'こ' },
               { text: '用', reading: 'よう' }
             ],
-            meaning: { en: 'employment', vi: 'tuyển dụng' }
+            meaning: { en: 'employment', vi: 'việc làm, thuê lao động' }
           },
           {
             parts: [
@@ -50811,7 +51176,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '雇', reading: 'やと' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to employ, to hire', vi: 'thuê' }
+            meaning: { en: 'to employ, to hire', vi: 'thuê (người làm)' }
           }
         ]
       },
@@ -50837,7 +51202,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '回', reading: 'かい' },
               { text: '顧', reading: 'こ' }
             ],
-            meaning: { en: 'recollection, retrospect', vi: 'hồi tưởng' }
+            meaning: { en: 'recollection, retrospect', vi: 'nhìn lại, hồi tưởng (quá khứ)' }
           },
           {
             parts: [
@@ -50903,7 +51268,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '駐', reading: 'ちゅう' },
               { text: '在', reading: 'ざい' }
             ],
-            meaning: { en: 'residence, being stationed', vi: 'trú đóng' }
+            meaning: {
+              en: 'residence, being stationed',
+              vi: 'công tác thường trú (ở nơi xa, nước ngoài)'
+            }
           },
           {
             parts: [
@@ -51034,7 +51402,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '閲', reading: 'えつ' },
               { text: '覧', reading: 'らん' }
             ],
-            meaning: { en: 'reading, browsing', vi: 'duyệt xem' }
+            meaning: { en: 'reading, browsing', vi: 'xem, đọc (tài liệu, trang web)' }
           },
           {
             parts: [
@@ -51067,7 +51435,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '宴', reading: 'えん' },
               { text: '会', reading: 'かい' }
             ],
-            meaning: { en: 'banquet, party', vi: 'yến tiệc' }
+            meaning: { en: 'banquet, party', vi: 'tiệc liên hoan' }
           },
           {
             parts: [
@@ -51104,7 +51472,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '不', reading: 'ふ' },
               { text: '審', reading: 'しん' }
             ],
-            meaning: { en: 'suspicious, dubious', vi: 'khả nghi' }
+            meaning: { en: 'suspicious, dubious', vi: 'đáng ngờ, khả nghi (người, hành vi)' }
           }
         ]
       },
@@ -51130,14 +51498,14 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '実', reading: 'じっ' },
               { text: '施', reading: 'し' }
             ],
-            meaning: { en: 'implementation', vi: 'thực thi' }
+            meaning: { en: 'implementation', vi: 'tiến hành, thực hiện (kế hoạch, kỳ thi)' }
           },
           {
             parts: [
               { text: '施', reading: 'ほどこ' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to give, to carry out', vi: 'thực hiện, ban cho' }
+            meaning: { en: 'to give, to carry out', vi: 'ban cho; tiến hành (biện pháp)' }
           }
         ]
       },
@@ -51207,7 +51575,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '聴', reading: 'き' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to listen (attentively)', vi: 'lắng nghe' }
+            meaning: { en: 'to listen (attentively)', vi: 'nghe (nhạc, chăm chú)' }
           }
         ]
       },
@@ -51266,7 +51634,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '衝', reading: 'しょう' },
               { text: '撃', reading: 'げき' }
             ],
-            meaning: { en: 'shock, impact', vi: 'chấn động' }
+            meaning: { en: 'shock, impact', vi: 'cú sốc, va đập' }
           },
           {
             parts: [
@@ -51292,7 +51660,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '超', reading: 'ちょう' },
               { text: '越', reading: 'えつ' }
             ],
-            meaning: { en: 'transcendence', vi: 'siêu việt' }
+            meaning: { en: 'transcendence', vi: 'vượt lên trên (giới hạn)' }
           },
           {
             parts: [
@@ -51306,7 +51674,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '超', reading: 'こ' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to exceed, to surpass', vi: 'vượt qua' }
+            meaning: { en: 'to exceed, to surpass', vi: 'vượt quá (con số, giới hạn)' }
           }
         ]
       },
@@ -51366,7 +51734,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '転', reading: 'てん' },
               { text: '覆', reading: 'ぷく' }
             ],
-            meaning: { en: 'overturning, capsizing', vi: 'lật đổ' }
+            meaning: { en: 'overturning, capsizing', vi: 'lật (tàu, xe); lật đổ (chính quyền)' }
           },
           {
             parts: [
@@ -51457,7 +51825,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '辛', reading: 'しん' },
               { text: '抱', reading: 'ぼう' }
             ],
-            meaning: { en: 'patience, endurance', vi: 'nhẫn nại' }
+            meaning: { en: 'patience, endurance', vi: 'kiên nhẫn chịu đựng' }
           },
           {
             parts: [
@@ -51529,7 +51897,10 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '隠', reading: 'いん' },
               { text: '匿', reading: 'とく' }
             ],
-            meaning: { en: 'concealment, harboring', vi: 'che giấu' }
+            meaning: {
+              en: 'concealment, harboring',
+              vi: 'che giấu, chứa chấp (người, đồ phạm pháp)'
+            }
           },
           {
             parts: [
@@ -51597,7 +51968,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '封', reading: 'ふう' },
               { text: '鎖', reading: 'さ' }
             ],
-            meaning: { en: 'blockade, lockdown', vi: 'phong tỏa' }
+            meaning: { en: 'blockade, lockdown', vi: 'phong tỏa (đường, khu vực)' }
           }
         ]
       },
@@ -51616,7 +51987,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '翻', reading: 'ほん' },
               { text: '訳', reading: 'やく' }
             ],
-            meaning: { en: 'translation', vi: 'phiên dịch' }
+            meaning: { en: 'translation', vi: 'dịch (văn bản)' }
           },
           {
             parts: [
@@ -51683,7 +52054,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '了', reading: 'りょう' },
               { text: '解', reading: 'かい' }
             ],
-            meaning: { en: 'understanding, acknowledgment', vi: 'hiểu, đồng ý' }
+            meaning: { en: 'understanding, acknowledgment', vi: 'hiểu rồi, đã rõ' }
           }
         ]
       },
@@ -51783,12 +52154,16 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '渦', reading: 'うず' }],
+            meaning: { en: 'whirlpool, swirl', vi: 'xoáy nước, vòng xoáy' }
+          },
+          {
             parts: [
               { text: '渦', reading: 'うず' },
               { text: '巻', reading: 'ま' },
               { text: 'き', reading: 'き' }
             ],
-            meaning: { en: 'whirlpool, spiral', vi: 'xoáy nước' }
+            meaning: { en: 'whirlpool, spiral', vi: 'hình xoắn ốc, cuộn xoáy' }
           },
           {
             parts: [
@@ -51887,7 +52262,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '渓', reading: 'けい' },
               { text: '谷', reading: 'こく' }
             ],
-            meaning: { en: 'ravine, gorge', vi: 'khe núi' }
+            meaning: { en: 'ravine, gorge', vi: 'thung lũng suối, khe núi (có suối chảy)' }
           },
           {
             parts: [
@@ -51983,6 +52358,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '冓', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '溝', reading: 'みぞ' }],
+            meaning: { en: 'ditch, gutter; gap', vi: 'rãnh, mương; khoảng cách (giữa hai người)' }
+          },
           {
             parts: [
               { text: '排', reading: 'はい' },
@@ -52094,7 +52473,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '模', reading: 'も' },
               { text: '擬', reading: 'ぎ' }
             ],
-            meaning: { en: 'mock, simulated', vi: 'mô phỏng' }
+            meaning: { en: 'mock, simulated', vi: 'thi thử, mô phỏng (bài thi, diễn tập)' }
           },
           {
             parts: [
@@ -52109,7 +52488,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '擬', reading: 'ぎ' },
               { text: '態', reading: 'たい' }
             ],
-            meaning: { en: 'mimicry, camouflage', vi: 'ngụy trang' }
+            meaning: { en: 'mimicry, camouflage', vi: 'ngụy trang (bắt chước của động vật)' }
           }
         ]
       },
@@ -52128,21 +52507,21 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '拒', reading: 'きょ' },
               { text: '否', reading: 'ひ' }
             ],
-            meaning: { en: 'refusal, denial', vi: 'cự tuyệt' }
+            meaning: { en: 'refusal, denial', vi: 'từ chối, khước từ (yêu cầu)' }
           },
           {
             parts: [
               { text: '拒', reading: 'きょ' },
               { text: '絶', reading: 'ぜつ' }
             ],
-            meaning: { en: 'rejection, rebuff', vi: 'khước từ' }
+            meaning: { en: 'rejection, rebuff', vi: 'cự tuyệt, khước từ thẳng thừng' }
           },
           {
             parts: [
               { text: '拒', reading: 'こば' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to refuse, to decline', vi: 'từ chối' }
+            meaning: { en: 'to refuse, to decline', vi: 'từ chối, chối từ (văn viết)' }
           }
         ]
       },
@@ -52332,21 +52711,21 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '捜', reading: 'そう' },
               { text: '査', reading: 'さ' }
             ],
-            meaning: { en: 'investigation (police)', vi: 'điều tra' }
+            meaning: { en: 'investigation (police)', vi: 'điều tra (của cảnh sát)' }
           },
           {
             parts: [
               { text: '捜', reading: 'そう' },
               { text: '索', reading: 'さく' }
             ],
-            meaning: { en: 'search', vi: 'tìm kiếm' }
+            meaning: { en: 'search', vi: 'lùng sục, tìm kiếm (người mất tích)' }
           },
           {
             parts: [
               { text: '捜', reading: 'さが' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to search for', vi: 'tìm' }
+            meaning: { en: 'to search for', vi: 'tìm (đồ bị mất, người)' }
           }
         ]
       }
@@ -52461,6 +52840,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['かさ'],
         parts: [{ char: '人', role: 'radical', radical: 9 }],
         examples: [
+          {
+            parts: [{ text: '傘', reading: 'かさ' }],
+            meaning: { en: 'umbrella', vi: 'cái ô, cái dù' }
+          },
           {
             parts: [
               { text: '傘', reading: 'さん' },
@@ -52663,6 +53046,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '懐', reading: 'ふところ' }],
+            meaning: { en: "bosom; one's purse", vi: 'lòng ngực áo; túi tiền (tài chính)' }
+          },
+          {
             parts: [
               { text: '懐', reading: 'かい' },
               { text: '中', reading: 'ちゅう' }
@@ -52674,7 +53061,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '述', reading: 'じゅっ' },
               { text: '懐', reading: 'かい' }
             ],
-            meaning: { en: 'recollection, reminiscence', vi: 'hồi tưởng' }
+            meaning: { en: 'recollection, reminiscence', vi: 'tâm sự, kể lại (cảm nghĩ)' }
           },
           {
             parts: [
@@ -52838,7 +53225,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '懸', reading: 'け' },
               { text: '念', reading: 'ねん' }
             ],
-            meaning: { en: 'worry, concern', vi: 'lo ngại' }
+            meaning: { en: 'worry, concern', vi: 'mối lo, điều lo ngại' }
           },
           {
             parts: [
@@ -52868,7 +53255,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '懇', reading: 'こん' },
               { text: '親', reading: 'しん' }
             ],
-            meaning: { en: 'friendship, intimacy', vi: 'thân mật' }
+            meaning: { en: 'friendship, intimacy', vi: 'giao lưu thân mật (tiệc)' }
           },
           {
             parts: [
@@ -52894,14 +53281,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '哀', reading: 'あい' },
               { text: '愁', reading: 'しゅう' }
             ],
-            meaning: { en: 'sorrow, melancholy', vi: 'ai sầu' }
+            meaning: { en: 'sorrow, melancholy', vi: 'nỗi buồn man mác' }
           },
           {
             parts: [
               { text: '憂', reading: 'ゆう' },
               { text: '愁', reading: 'しゅう' }
             ],
-            meaning: { en: 'grief, gloom', vi: 'ưu sầu' }
+            meaning: { en: 'grief, gloom', vi: 'u sầu, buồn rầu' }
           },
           {
             parts: [
@@ -52997,11 +53384,15 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '核', reading: 'かく' }],
+            meaning: { en: 'nucleus; nuclear weapons', vi: 'vũ khí hạt nhân, hạt nhân (nguyên tử)' }
+          },
+          {
             parts: [
               { text: '核', reading: 'かく' },
               { text: '心', reading: 'しん' }
             ],
-            meaning: { en: 'core, kernel', vi: 'hạt nhân, cốt lõi' }
+            meaning: { en: 'core, kernel', vi: 'cốt lõi (vấn đề)' }
           },
           {
             parts: [
@@ -53016,7 +53407,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '中', reading: 'ちゅう' },
               { text: '核', reading: 'かく' }
             ],
-            meaning: { en: 'core, nucleus', vi: 'trung tâm, hạt nhân' }
+            meaning: { en: 'core, nucleus', vi: 'trung tâm, nòng cốt (tổ chức)' }
           }
         ]
       },
@@ -53131,7 +53522,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '中', reading: 'ちゅう' },
               { text: '枢', reading: 'すう' }
             ],
-            meaning: { en: 'center, nucleus', vi: 'trung khu' }
+            meaning: { en: 'center, nucleus', vi: 'trung tâm đầu não' }
           },
           {
             parts: [
@@ -53240,7 +53631,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '血', reading: 'けっ' },
               { text: '栓', reading: 'せん' }
             ],
-            meaning: { en: 'blood clot, thrombus', vi: 'cục máu đông' }
+            meaning: { en: 'blood clot, thrombus', vi: 'huyết khối (cục máu đông trong mạch)' }
           },
           {
             parts: [
@@ -53267,7 +53658,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '水', reading: 'すい' },
               { text: '槽', reading: 'そう' }
             ],
-            meaning: { en: 'water tank, aquarium', vi: 'bể nước' }
+            meaning: { en: 'water tank, aquarium', vi: 'bể nước, bể cá' }
           },
           {
             parts: [
@@ -53295,6 +53686,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '朋', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '棚', reading: 'たな' }],
+            meaning: { en: 'shelf', vi: 'cái kệ, cái giá' }
+          },
           {
             parts: [
               { text: '本', reading: 'ほん' },
@@ -53335,6 +53730,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '氵', role: 'radical', radical: 85 }],
         examples: [
           {
+            parts: [{ text: '漆', reading: 'うるし' }],
+            meaning: { en: 'lacquer; lacquer tree', vi: 'sơn mài; cây sơn' }
+          },
+          {
             parts: [
               { text: '漆', reading: 'しっ' },
               { text: '器', reading: 'き' }
@@ -53368,6 +53767,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '十', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '汁', reading: 'しる' }],
+            meaning: { en: 'soup; juice', vi: 'nước canh; nước (ép từ quả)' }
+          },
           {
             parts: [
               { text: '果', reading: 'か' },
@@ -53411,14 +53814,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '苦', reading: 'く' },
               { text: '渋', reading: 'じゅう' }
             ],
-            meaning: { en: 'distress, difficulty', vi: 'khổ sở' }
+            meaning: { en: 'distress, difficulty', vi: 'cay đắng, day dứt (khi quyết định khó)' }
           },
           {
             parts: [
               { text: '渋', reading: 'しぶ' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'astringent; tasteful', vi: 'chát; trầm đẹp' }
+            meaning: { en: 'astringent; tasteful', vi: 'chát; trang nhã, trầm (màu, gu)' }
           }
         ]
       },
@@ -53510,7 +53913,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '清', reading: 'せい' },
               { text: '浄', reading: 'じょう' }
             ],
-            meaning: { en: 'clean, pure', vi: 'thanh tịnh' }
+            meaning: { en: 'clean, pure', vi: 'trong sạch, tinh khiết' }
           },
           {
             parts: [
@@ -53564,7 +53967,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '漸', reading: 'ぜん' },
               { text: '次', reading: 'じ' }
             ],
-            meaning: { en: 'gradually', vi: 'dần dần' }
+            meaning: { en: 'gradually', vi: 'dần dần, từng bước (văn viết)' }
           },
           {
             parts: [
@@ -53594,14 +53997,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '安', reading: 'あん' },
               { text: '泰', reading: 'たい' }
             ],
-            meaning: { en: 'peace, security', vi: 'an thái' }
+            meaning: { en: 'peace, security', vi: 'yên ổn, an toàn (địa vị, quốc gia)' }
           },
           {
             parts: [
               { text: '泰', reading: 'たい' },
               { text: '然', reading: 'ぜん' }
             ],
-            meaning: { en: 'calm, composed', vi: 'thái nhiên' }
+            meaning: { en: 'calm, composed', vi: 'điềm tĩnh, bình thản' }
           },
           {
             parts: [
@@ -53642,7 +54045,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '濯', reading: 'すす' },
               { text: 'ぐ', reading: 'ぐ' }
             ],
-            meaning: { en: 'to rinse', vi: 'giũ, xả' }
+            meaning: { en: 'to rinse', vi: 'xả nước, giũ (quần áo)' }
           }
         ]
       }
@@ -53669,14 +54072,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '垣', reading: 'かき' },
               { text: '根', reading: 'ね' }
             ],
-            meaning: { en: 'hedge, fence', vi: 'hàng rào' }
+            meaning: { en: 'hedge, fence', vi: 'hàng rào (cây, tre); ranh giới' }
           },
           {
             parts: [
               { text: '石', reading: 'いし' },
               { text: '垣', reading: 'がき' }
             ],
-            meaning: { en: 'stone wall', vi: 'tường đá' }
+            meaning: { en: 'stone wall', vi: 'tường đá xếp (chân thành)' }
           },
           {
             parts: [
@@ -53702,7 +54105,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '堪', reading: 'かん' },
               { text: '忍', reading: 'にん' }
             ],
-            meaning: { en: 'patience, forbearance', vi: 'kiên nhẫn' }
+            meaning: { en: 'patience, forbearance', vi: 'nhẫn nhịn, tha thứ' }
           },
           {
             parts: [
@@ -53731,19 +54134,23 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '塾', reading: 'じゅく' }],
+            meaning: { en: 'cram school', vi: 'trường luyện thi, lớp học thêm' }
+          },
+          {
             parts: [
               { text: '学', reading: 'がく' },
               { text: '習', reading: 'しゅう' },
               { text: '塾', reading: 'じゅく' }
             ],
-            meaning: { en: 'cram school', vi: 'lớp học thêm' }
+            meaning: { en: 'cram school', vi: 'trung tâm học thêm (cho học sinh)' }
           },
           {
             parts: [
               { text: '私', reading: 'し' },
               { text: '塾', reading: 'じゅく' }
             ],
-            meaning: { en: 'private academy', vi: 'tư thục' }
+            meaning: { en: 'private academy', vi: 'trường tư (thời xưa)' }
           },
           {
             parts: [
@@ -53769,7 +54176,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '土', reading: 'ど' },
               { text: '壌', reading: 'じょう' }
             ],
-            meaning: { en: 'soil', vi: 'thổ nhưỡng' }
+            meaning: { en: 'soil', vi: 'đất trồng, thổ nhưỡng' }
           },
           {
             parts: [
@@ -53896,6 +54303,13 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '坪', reading: 'つぼ' }],
+            meaning: {
+              en: 'tsubo (unit of area, about 3.3 m2)',
+              vi: 'tsubo (đơn vị diện tích, khoảng 3,3 m2)'
+            }
+          },
+          {
             parts: [
               { text: '建', reading: 'たて' },
               { text: '坪', reading: 'つぼ' }
@@ -53952,6 +54366,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '土', role: 'radical', radical: 32 }],
         examples: [
           {
+            parts: [{ text: '塀', reading: 'へい' }],
+            meaning: { en: 'wall, fence', vi: 'bức tường rào' }
+          },
+          {
             parts: [
               { text: '板', reading: 'いた' },
               { text: '塀', reading: 'べい' }
@@ -53970,7 +54388,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '石', reading: 'いし' },
               { text: '塀', reading: 'べい' }
             ],
-            meaning: { en: 'stone wall', vi: 'tường đá' }
+            meaning: { en: 'stone wall', vi: 'tường rào bằng đá' }
           }
         ]
       }
@@ -54072,7 +54490,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '謙', reading: 'けん' },
               { text: '譲', reading: 'じょう' }
             ],
-            meaning: { en: 'humbling oneself, deference', vi: 'khiêm nhượng' }
+            meaning: { en: 'humbling oneself, deference', vi: 'khiêm nhường (cách nói hạ mình)' }
           }
         ]
       },
@@ -54218,7 +54636,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '誓', reading: 'せい' },
               { text: '約', reading: 'やく' }
             ],
-            meaning: { en: 'oath, vow', vi: 'lời thề' }
+            meaning: { en: 'oath, vow', vi: 'cam kết, lời thề (bằng văn bản)' }
           },
           {
             parts: [
@@ -54324,7 +54742,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '威', reading: 'い' },
               { text: '嚇', reading: 'かく' }
             ],
-            meaning: { en: 'threat, intimidation', vi: 'uy hiếp' }
+            meaning: { en: 'threat, intimidation', vi: 'đe dọa, dọa (bằng vũ lực)' }
           },
           {
             parts: [
@@ -54340,7 +54758,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '恐', reading: 'きょう' },
               { text: '嚇', reading: 'かく' }
             ],
-            meaning: { en: 'menace, intimidation', vi: 'đe dọa' }
+            meaning: { en: 'menace, intimidation', vi: 'hăm dọa (văn viết)' }
           }
         ]
       },
@@ -54482,21 +54900,21 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '嗣', reading: 'し' },
               { text: '子', reading: 'し' }
             ],
-            meaning: { en: 'heir, successor', vi: 'người nối dõi' }
+            meaning: { en: 'heir, successor', vi: 'con trai nối dõi' }
           },
           {
             parts: [
               { text: '継', reading: 'けい' },
               { text: '嗣', reading: 'し' }
             ],
-            meaning: { en: 'succession, heir', vi: 'kế tự' }
+            meaning: { en: 'succession, heir', vi: 'sự kế tự; người thừa tự' }
           },
           {
             parts: [
               { text: '後', reading: 'こう' },
               { text: '嗣', reading: 'し' }
             ],
-            meaning: { en: 'heir, successor', vi: 'hậu tự' }
+            meaning: { en: 'heir, successor', vi: 'người kế thừa (dòng họ)' }
           }
         ]
       },
@@ -54511,11 +54929,15 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '唇', reading: 'くちびる' }],
+            meaning: { en: 'lips', vi: 'môi' }
+          },
+          {
             parts: [
               { text: '口', reading: 'こう' },
               { text: '唇', reading: 'しん' }
             ],
-            meaning: { en: 'lips', vi: 'môi' }
+            meaning: { en: 'lips', vi: 'môi (thuật ngữ y học)' }
           },
           {
             parts: [
@@ -54546,7 +54968,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '喪', reading: 'そう' },
               { text: '失', reading: 'しつ' }
             ],
-            meaning: { en: 'loss', vi: 'mất mát' }
+            meaning: { en: 'loss', vi: 'mất (ký ức, sự tự tin)' }
           },
           {
             parts: [
@@ -54681,7 +55103,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '挑', reading: 'ちょう' },
               { text: '戦', reading: 'せん' }
             ],
-            meaning: { en: 'challenge', vi: 'thách thức' }
+            meaning: { en: 'challenge', vi: 'thử thách, thách đấu' }
           },
           {
             parts: [
@@ -54695,7 +55117,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '挑', reading: 'いど' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to challenge, to defy', vi: 'thách thức, dấn thân' }
+            meaning: { en: 'to challenge, to defy', vi: 'thách thức, đương đầu (với khó khăn)' }
           }
         ]
       },
@@ -54711,7 +55133,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '撤', reading: 'てっ' },
               { text: '退', reading: 'たい' }
             ],
-            meaning: { en: 'withdrawal, retreat', vi: 'rút lui' }
+            meaning: { en: 'withdrawal, retreat', vi: 'rút khỏi (thị trường, chiến trường)' }
           },
           {
             parts: [
@@ -54778,7 +55200,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '把', reading: 'は' },
               { text: '握', reading: 'あく' }
             ],
-            meaning: { en: 'grasp, comprehension', vi: 'nắm bắt' }
+            meaning: { en: 'grasp, comprehension', vi: 'nắm bắt, hiểu rõ (tình hình, nội dung)' }
           },
           {
             parts: [
@@ -54846,7 +55268,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '扶', reading: 'ふ' },
               { text: '養', reading: 'よう' }
             ],
-            meaning: { en: 'support (a family)', vi: 'phụng dưỡng' }
+            meaning: { en: 'support (a family)', vi: 'nuôi (gia đình), phụng dưỡng' }
           },
           {
             parts: [
@@ -54946,7 +55368,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '抹', reading: 'まっ' },
               { text: '消', reading: 'しょう' }
             ],
-            meaning: { en: 'erasure, deletion', vi: 'xóa bỏ' }
+            meaning: { en: 'erasure, deletion', vi: 'xóa sổ, xóa tên (khỏi danh sách)' }
           },
           {
             parts: [
@@ -55001,7 +55423,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '逸', reading: 'いつ' },
               { text: '脱', reading: 'だつ' }
             ],
-            meaning: { en: 'deviation, departure', vi: 'lệch khỏi' }
+            meaning: { en: 'deviation, departure', vi: 'đi chệch (khỏi quy tắc, chủ đề)' }
           }
         ]
       },
@@ -55020,14 +55442,17 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '還', reading: 'かん' },
               { text: '元', reading: 'げん' }
             ],
-            meaning: { en: 'reduction; giving back', vi: 'hoàn nguyên' }
+            meaning: {
+              en: 'reduction; giving back',
+              vi: 'trả lại (lợi ích cho xã hội); khử (hóa học)'
+            }
           },
           {
             parts: [
               { text: '返', reading: 'へん' },
               { text: '還', reading: 'かん' }
             ],
-            meaning: { en: 'return, restoration', vi: 'hoàn trả' }
+            meaning: { en: 'return, restoration', vi: 'trả lại (đất đai, vật đã mượn)' }
           },
           {
             parts: [
@@ -55053,7 +55478,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '遮', reading: 'しゃ' },
               { text: '断', reading: 'だん' }
             ],
-            meaning: { en: 'interception, blocking', vi: 'ngăn chặn' }
+            meaning: { en: 'interception, blocking', vi: 'chặn, cắt (đường, dòng điện)' }
           },
           {
             parts: [
@@ -55135,7 +55560,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '逝', reading: 'ゆ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to pass away', vi: 'ra đi' }
+            meaning: { en: 'to pass away', vi: 'ra đi, qua đời (văn viết)' }
           }
         ]
       },
@@ -55154,7 +55579,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '変', reading: 'へん' },
               { text: '遷', reading: 'せん' }
             ],
-            meaning: { en: 'change, transition', vi: 'biến thiên' }
+            meaning: { en: 'change, transition', vi: 'đổi thay (qua thời gian)' }
           },
           {
             parts: [
@@ -55187,21 +55612,21 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '駆', reading: 'く' },
               { text: '逐', reading: 'ちく' }
             ],
-            meaning: { en: 'expulsion, driving away', vi: 'khu trục' }
+            meaning: { en: 'expulsion, driving away', vi: 'đánh đuổi, xua đuổi' }
           },
           {
             parts: [
               { text: '逐', reading: 'ちく' },
               { text: '次', reading: 'じ' }
             ],
-            meaning: { en: 'one by one, successively', vi: 'lần lượt' }
+            meaning: { en: 'one by one, successively', vi: 'lần lượt, tuần tự' }
           },
           {
             parts: [
               { text: '逐', reading: 'ちく' },
               { text: '一', reading: 'いち' }
             ],
-            meaning: { en: 'one by one, in detail', vi: 'từng cái một' }
+            meaning: { en: 'one by one, in detail', vi: 'từng chi tiết một' }
           }
         ]
       },
@@ -55224,14 +55649,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '逓', reading: 'てい' },
               { text: '減', reading: 'げん' }
             ],
-            meaning: { en: 'gradual decrease', vi: 'giảm dần' }
+            meaning: { en: 'gradual decrease', vi: 'giảm dần (theo từng bậc)' }
           },
           {
             parts: [
               { text: '逓', reading: 'てい' },
               { text: '増', reading: 'ぞう' }
             ],
-            meaning: { en: 'gradual increase', vi: 'tăng dần' }
+            meaning: { en: 'gradual increase', vi: 'tăng dần (theo từng bậc)' }
           }
         ]
       },
@@ -55250,7 +55675,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '更', reading: 'こう' },
               { text: '迭', reading: 'てつ' }
             ],
-            meaning: { en: 'reshuffle, replacement', vi: 'thay chức' }
+            meaning: { en: 'reshuffle, replacement', vi: 'cách chức, thay người (quan chức)' }
           },
           {
             parts: [
@@ -55294,14 +55719,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '遍', reading: 'へん' },
               { text: '歴', reading: 'れき' }
             ],
-            meaning: { en: 'travels, career', vi: 'trải nghiệm khắp nơi' }
+            meaning: { en: 'travels, career', vi: 'đi khắp nơi, trải qua nhiều (nghề, nơi)' }
           },
           {
             parts: [
               { text: '一', reading: 'いっ' },
               { text: '遍', reading: 'ぺん' }
             ],
-            meaning: { en: 'once, one time', vi: 'một lần' }
+            meaning: { en: 'once, one time', vi: 'một lần, một lượt (khẩu ngữ)' }
           }
         ]
       }
@@ -55335,7 +55760,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '偵', reading: 'てい' },
               { text: '察', reading: 'さつ' }
             ],
-            meaning: { en: 'reconnaissance', vi: 'trinh sát' }
+            meaning: { en: 'reconnaissance', vi: 'do thám, trinh sát (quân sự)' }
           },
           {
             parts: [
@@ -55401,7 +55826,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '侮', reading: 'あなど' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to despise, to look down on', vi: 'coi thường' }
+            meaning: { en: 'to despise, to look down on', vi: 'xem nhẹ, coi thường (đối thủ)' }
           }
         ]
       },
@@ -55420,14 +55845,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '併', reading: 'へい' },
               { text: '合', reading: 'ごう' }
             ],
-            meaning: { en: 'merger, annexation', vi: 'sáp nhập' }
+            meaning: { en: 'merger, annexation', vi: 'sáp nhập (lãnh thổ)' }
           },
           {
             parts: [
               { text: '合', reading: 'がっ' },
               { text: '併', reading: 'ぺい' }
             ],
-            meaning: { en: 'merger, amalgamation', vi: 'hợp nhất' }
+            meaning: { en: 'merger, amalgamation', vi: 'sáp nhập, hợp nhất (công ty, địa phương)' }
           },
           {
             parts: [
@@ -55467,7 +55892,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '偏', reading: 'かたよ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to be biased, to lean', vi: 'thiên lệch' }
+            meaning: { en: 'to be biased, to lean', vi: 'lệch, thiên về một phía' }
           }
         ]
       },
@@ -55515,11 +55940,15 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '僕', reading: 'ぼく' }],
+            meaning: { en: 'I, me (used by males)', vi: 'tôi (nam giới xưng, thân mật)' }
+          },
+          {
             parts: [
               { text: '公', reading: 'こう' },
               { text: '僕', reading: 'ぼく' }
             ],
-            meaning: { en: 'public servant', vi: 'công bộc' }
+            meaning: { en: 'public servant', vi: 'công bộc, người phục vụ nhân dân' }
           },
           {
             parts: [
@@ -55533,7 +55962,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '従', reading: 'じゅう' },
               { text: '僕', reading: 'ぼく' }
             ],
-            meaning: { en: 'attendant, servant', vi: 'tùy bộc' }
+            meaning: { en: 'attendant, servant', vi: 'người hầu (đi theo chủ)' }
           }
         ]
       },
@@ -55592,7 +56021,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '人', reading: 'じん' },
               { text: '倫', reading: 'りん' }
             ],
-            meaning: { en: 'human relations, morality', vi: 'nhân luân' }
+            meaning: { en: 'human relations, morality', vi: 'đạo làm người' }
           },
           {
             parts: [
@@ -55633,7 +56062,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '姻', reading: 'いん' },
               { text: '族', reading: 'ぞく' }
             ],
-            meaning: { en: 'in-laws', vi: 'họ hàng bên vợ/chồng' }
+            meaning: { en: 'in-laws', vi: 'họ hàng bên vợ hoặc bên chồng' }
           }
         ]
       },
@@ -55652,7 +56081,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '嫌', reading: 'けん' },
               { text: '悪', reading: 'お' }
             ],
-            meaning: { en: 'hatred, dislike', vi: 'ghê tởm' }
+            meaning: { en: 'hatred, dislike', vi: 'ghê tởm, căm ghét' }
           },
           {
             parts: [
@@ -55666,7 +56095,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '嫌', reading: 'きら' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'dislike, hate', vi: 'ghét' }
+            meaning: { en: 'dislike, hate', vi: 'ghét, không thích' }
           }
         ]
       },
@@ -55753,21 +56182,21 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '嫡', reading: 'ちゃく' },
               { text: '子', reading: 'し' }
             ],
-            meaning: { en: 'legitimate child, heir', vi: 'con đích' }
+            meaning: { en: 'legitimate child, heir', vi: 'con trưởng của vợ cả, người thừa kế' }
           },
           {
             parts: [
               { text: '嫡', reading: 'ちゃく' },
               { text: '出', reading: 'しゅつ' }
             ],
-            meaning: { en: 'legitimate birth', vi: 'con chính thất' }
+            meaning: { en: 'legitimate birth', vi: 'con sinh ra trong hôn nhân hợp pháp' }
           },
           {
             parts: [
               { text: '嫡', reading: 'ちゃく' },
               { text: '流', reading: 'りゅう' }
             ],
-            meaning: { en: 'main lineage', vi: 'dòng đích' }
+            meaning: { en: 'main lineage', vi: 'dòng chính (của dòng họ)' }
           }
         ]
       },
@@ -55826,7 +56255,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '媒', reading: 'ばい' },
               { text: '体', reading: 'たい' }
             ],
-            meaning: { en: 'medium, vehicle', vi: 'phương tiện truyền' }
+            meaning: { en: 'medium, vehicle', vi: 'phương tiện truyền thông; môi trường truyền' }
           }
         ]
       },
@@ -55888,7 +56317,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '妄', reading: 'もう' },
               { text: '信', reading: 'しん' }
             ],
-            meaning: { en: 'blind belief', vi: 'mê tín, tin mù quáng' }
+            meaning: { en: 'blind belief', vi: 'tin mù quáng' }
           },
           {
             parts: [
@@ -55922,14 +56351,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '糾', reading: 'きゅう' },
               { text: '弾', reading: 'だん' }
             ],
-            meaning: { en: 'denunciation, censure', vi: 'lên án' }
+            meaning: { en: 'denunciation, censure', vi: 'lên án, chỉ trích gay gắt' }
           },
           {
             parts: [
               { text: '紛', reading: 'ふん' },
               { text: '糾', reading: 'きゅう' }
             ],
-            meaning: { en: 'complication, disorder', vi: 'rối ren' }
+            meaning: { en: 'complication, disorder', vi: 'rối ren, bế tắc (cuộc họp, tranh chấp)' }
           },
           {
             parts: [
@@ -55948,6 +56377,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '糸', role: 'radical', radical: 120 }],
         examples: [
           {
+            parts: [{ text: '繭', reading: 'まゆ' }],
+            meaning: { en: 'cocoon', vi: 'cái kén (của sâu, tằm)' }
+          },
+          {
             parts: [
               { text: '繭', reading: 'まゆ' },
               { text: '玉', reading: 'だま' }
@@ -55959,7 +56392,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '蚕', reading: 'さん' },
               { text: '繭', reading: 'けん' }
             ],
-            meaning: { en: 'silkworm cocoon', vi: 'kén tằm' }
+            meaning: { en: 'silkworm cocoon', vi: 'kén tằm (nguyên liệu làm tơ)' }
           },
           {
             parts: [
@@ -55989,14 +56422,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '索', reading: 'さく' },
               { text: '引', reading: 'いん' }
             ],
-            meaning: { en: 'index', vi: 'mục lục tra cứu' }
+            meaning: { en: 'index', vi: 'bảng tra (cuối sách)' }
           },
           {
             parts: [
               { text: '模', reading: 'も' },
               { text: '索', reading: 'さく' }
             ],
-            meaning: { en: 'groping, fumbling', vi: 'mò mẫm' }
+            meaning: { en: 'groping, fumbling', vi: 'tìm tòi, mò mẫm (cách giải quyết)' }
           }
         ]
       },
@@ -56022,7 +56455,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '端', reading: 'たん' },
               { text: '緒', reading: 'しょ' }
             ],
-            meaning: { en: 'beginning, clue', vi: 'đầu mối' }
+            meaning: { en: 'beginning, clue', vi: 'manh mối, bước khởi đầu' }
           },
           {
             parts: [
@@ -56116,7 +56549,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '紡', reading: 'ぼう' },
               { text: '績', reading: 'せき' }
             ],
-            meaning: { en: 'spinning (industry)', vi: 'kéo sợi, dệt' }
+            meaning: { en: 'spinning (industry)', vi: 'ngành kéo sợi' }
           },
           {
             parts: [
@@ -56130,7 +56563,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '紡', reading: 'つむ' },
               { text: 'ぐ', reading: 'ぐ' }
             ],
-            meaning: { en: 'to spin (thread)', vi: 'kéo sợi' }
+            meaning: { en: 'to spin (thread)', vi: 'se sợi, kéo sợi (bằng tay)' }
           }
         ]
       },
@@ -56149,7 +56582,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '累', reading: 'るい' },
               { text: '積', reading: 'せき' }
             ],
-            meaning: { en: 'accumulation', vi: 'tích lũy' }
+            meaning: { en: 'accumulation', vi: 'dồn lại, chồng chất (nợ, thâm hụt)' }
           },
           {
             parts: [
@@ -56201,7 +56634,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '寡', reading: 'か' },
               { text: '婦', reading: 'ふ' }
             ],
-            meaning: { en: 'widow', vi: 'quả phụ' }
+            meaning: { en: 'widow', vi: 'góa phụ' }
           }
         ]
       },
@@ -56231,7 +56664,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '寛', reading: 'くつろ' },
               { text: 'ぐ', reading: 'ぐ' }
             ],
-            meaning: { en: 'to relax', vi: 'thư giãn' }
+            meaning: { en: 'to relax', vi: 'thư giãn, nghỉ ngơi thoải mái (ở nhà)' }
           }
         ]
       },
@@ -56250,14 +56683,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '便', reading: 'べん' },
               { text: '宜', reading: 'ぎ' }
             ],
-            meaning: { en: 'convenience, expediency', vi: 'tiện lợi' }
+            meaning: { en: 'convenience, expediency', vi: 'tạo điều kiện, ưu đãi (cho ai đó)' }
           },
           {
             parts: [
               { text: '適', reading: 'てき' },
               { text: '宜', reading: 'ぎ' }
             ],
-            meaning: { en: 'suitably, as appropriate', vi: 'thích nghi, tùy ý' }
+            meaning: { en: 'suitably, as appropriate', vi: 'tùy tình hình, khi thích hợp' }
           },
           {
             parts: [
@@ -56313,7 +56746,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '徹', reading: 'てっ' },
               { text: '宵', reading: 'しょう' }
             ],
-            meaning: { en: 'staying up all night', vi: 'thức trắng đêm' }
+            meaning: { en: 'staying up all night', vi: 'thức suốt đêm (văn viết)' }
           },
           {
             parts: [
@@ -56344,7 +56777,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '安', reading: 'あん' },
               { text: '寧', reading: 'ねい' }
             ],
-            meaning: { en: 'public peace, tranquility', vi: 'an ninh' }
+            meaning: { en: 'public peace, tranquility', vi: 'yên bình, an ninh trật tự (xã hội)' }
           },
           {
             parts: [
@@ -56372,6 +56805,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '尞', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '寮', reading: 'りょう' }],
+            meaning: { en: 'dormitory', vi: 'ký túc xá (của trường, công ty)' }
+          },
           {
             parts: [
               { text: '寮', reading: 'りょう' },
@@ -56420,7 +56857,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '漬', reading: 'つけ' },
               { text: '物', reading: 'もの' }
             ],
-            meaning: { en: 'pickles', vi: 'đồ muối chua' }
+            meaning: { en: 'pickles', vi: 'dưa muối, đồ muối (kiểu Nhật)' }
           },
           {
             parts: [
@@ -56428,14 +56865,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '漬', reading: 'づ' },
               { text: 'け', reading: 'け' }
             ],
-            meaning: { en: 'salting, pickling in salt', vi: 'muối mặn' }
+            meaning: { en: 'salting, pickling in salt', vi: 'ướp muối (rau, cá)' }
           },
           {
             parts: [
               { text: '漬', reading: 'つ' },
               { text: 'ける', reading: 'ける' }
             ],
-            meaning: { en: 'to soak, to pickle', vi: 'ngâm, muối' }
+            meaning: { en: 'to soak, to pickle', vi: 'ngâm (vào nước); muối (dưa)' }
           }
         ]
       },
@@ -56449,6 +56886,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '尼', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '泥', reading: 'どろ' }],
+            meaning: { en: 'mud', vi: 'bùn' }
+          },
           {
             parts: [
               { text: '泥', reading: 'どろ' },
@@ -56468,7 +56909,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '拘', reading: 'こう' },
               { text: '泥', reading: 'でい' }
             ],
-            meaning: { en: 'adherence, fixation', vi: 'câu nệ' }
+            meaning: { en: 'adherence, fixation', vi: 'câu nệ, chấp nhặt (chuyện nhỏ)' }
           }
         ]
       },
@@ -56487,14 +56928,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '洞', reading: 'どう' },
               { text: '察', reading: 'さつ' }
             ],
-            meaning: { en: 'insight, discernment', vi: 'thấu suốt' }
+            meaning: { en: 'insight, discernment', vi: 'nhìn thấu (bản chất sự việc)' }
           },
           {
             parts: [
               { text: '空', reading: 'くう' },
               { text: '洞', reading: 'どう' }
             ],
-            meaning: { en: 'cavity, hollow', vi: 'lỗ hổng' }
+            meaning: { en: 'cavity, hollow', vi: 'khoảng rỗng (bên trong)' }
           }
         ]
       },
@@ -56539,14 +56980,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '沸', reading: 'ふっ' },
               { text: '騰', reading: 'とう' }
             ],
-            meaning: { en: 'boiling; excitement', vi: 'sôi sục' }
+            meaning: { en: 'boiling; excitement', vi: 'sôi (nước); sôi sục (dư luận)' }
           },
           {
             parts: [
               { text: '沸', reading: 'わ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to boil, to seethe', vi: 'sôi' }
+            meaning: { en: 'to boil, to seethe', vi: 'sôi (nước); náo nức (khán giả)' }
           }
         ]
       },
@@ -56560,6 +57001,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '包', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '泡', reading: 'あわ' }],
+            meaning: { en: 'bubble, foam', vi: 'bọt, bong bóng' }
+          },
           {
             parts: [
               { text: '気', reading: 'き' },
@@ -56598,7 +57043,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '涼', reading: 'りょう' },
               { text: '風', reading: 'ふう' }
             ],
-            meaning: { en: 'cool breeze', vi: 'gió mát' }
+            meaning: { en: 'cool breeze', vi: 'làn gió mát (văn viết)' }
           },
           {
             parts: [
@@ -56646,7 +57091,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '残', reading: 'ざん' },
               { text: '酷', reading: 'こく' }
             ],
-            meaning: { en: 'cruelty, brutality', vi: 'tàn khốc' }
+            meaning: { en: 'cruelty, brutality', vi: 'tàn khốc, dã man' }
           },
           {
             parts: [
@@ -56667,6 +57112,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '乍', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '酢', reading: 'す' }],
+            meaning: { en: 'vinegar', vi: 'giấm' }
+          },
           {
             parts: [
               { text: '酢', reading: 'さく' },
@@ -56706,21 +57155,24 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '酌', reading: 'しゃく' },
               { text: '量', reading: 'りょう' }
             ],
-            meaning: { en: 'consideration, allowance', vi: 'châm chước' }
+            meaning: {
+              en: 'consideration, allowance',
+              vi: 'châm chước, xem xét giảm nhẹ (hình phạt)'
+            }
           },
           {
             parts: [
               { text: '晩', reading: 'ばん' },
               { text: '酌', reading: 'しゃく' }
             ],
-            meaning: { en: 'evening drink (with dinner)', vi: 'nhâm nhi buổi tối' }
+            meaning: { en: 'evening drink (with dinner)', vi: 'nhâm nhi rượu trong bữa tối' }
           },
           {
             parts: [
               { text: '媒', reading: 'ばい' },
               { text: '酌', reading: 'しゃく' }
             ],
-            meaning: { en: 'matchmaking', vi: 'mai mối' }
+            meaning: { en: 'matchmaking', vi: 'làm mai (cho đám cưới)' }
           }
         ]
       },
@@ -56772,14 +57224,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '醜', reading: 'しゅう' },
               { text: '態', reading: 'たい' }
             ],
-            meaning: { en: 'unsightly behavior', vi: 'thái độ xấu xa' }
+            meaning: { en: 'unsightly behavior', vi: 'bộ dạng đáng xấu hổ' }
           },
           {
             parts: [
               { text: '醜', reading: 'しゅう' },
               { text: '聞', reading: 'ぶん' }
             ],
-            meaning: { en: 'scandal', vi: 'tai tiếng' }
+            meaning: { en: 'scandal', vi: 'vụ bê bối, tai tiếng' }
           },
           {
             parts: [
@@ -56812,14 +57264,17 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '醸', reading: 'じょう' },
               { text: '成', reading: 'せい' }
             ],
-            meaning: { en: 'fostering, bringing about', vi: 'gây nên, hun đúc' }
+            meaning: {
+              en: 'fostering, bringing about',
+              vi: 'tạo dựng dần (bầu không khí, dư luận)'
+            }
           },
           {
             parts: [
               { text: '醸', reading: 'かも' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to brew; to cause', vi: 'ủ men; gây ra' }
+            meaning: { en: 'to brew; to cause', vi: 'ủ (rượu); tạo ra (bầu không khí)' }
           }
         ]
       },
@@ -56894,7 +57349,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '貢', reading: 'みつ' },
               { text: 'ぐ', reading: 'ぐ' }
             ],
-            meaning: { en: 'to provide for, to support', vi: 'chu cấp' }
+            meaning: {
+              en: 'to provide for, to support',
+              vi: 'cung phụng, chu cấp (tiền cho người khác)'
+            }
           }
         ]
       },
@@ -56913,7 +57371,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '購', reading: 'こう' },
               { text: '入', reading: 'にゅう' }
             ],
-            meaning: { en: 'purchase', vi: 'mua vào' }
+            meaning: { en: 'purchase', vi: 'mua (hàng, văn viết)' }
           },
           {
             parts: [
@@ -56927,7 +57385,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '購', reading: 'こう' },
               { text: '買', reading: 'ばい' }
             ],
-            meaning: { en: 'purchasing, buying', vi: 'mua sắm' }
+            meaning: { en: 'purchasing, buying', vi: 'việc mua hàng (sức mua)' }
           }
         ]
       },
@@ -56946,14 +57404,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '恩', reading: 'おん' },
               { text: '賜', reading: 'し' }
             ],
-            meaning: { en: 'imperial gift', vi: 'ân tứ' }
+            meaning: { en: 'imperial gift', vi: 'quà vua ban' }
           },
           {
             parts: [
               { text: '下', reading: 'か' },
               { text: '賜', reading: 'し' }
             ],
-            meaning: { en: 'grant (from a superior)', vi: 'ban tặng' }
+            meaning: { en: 'grant (from a superior)', vi: 'ban tặng (từ bề trên)' }
           },
           {
             parts: [
@@ -57035,7 +57493,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '来', reading: 'らい' },
               { text: '賓', reading: 'ひん' }
             ],
-            meaning: { en: 'guest of honor', vi: 'khách mời' }
+            meaning: { en: 'guest of honor', vi: 'khách mời (dự buổi lễ)' }
           },
           {
             parts: [
@@ -57049,7 +57507,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '主', reading: 'しゅ' },
               { text: '賓', reading: 'ひん' }
             ],
-            meaning: { en: 'guest of honor', vi: 'khách chính' }
+            meaning: { en: 'guest of honor', vi: 'khách mời chính (của buổi tiệc)' }
           }
         ]
       },
@@ -57075,7 +57533,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '賄', reading: 'まかな' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to provide, to cover (costs)', vi: 'trang trải, lo liệu' }
+            meaning: { en: 'to provide, to cover (costs)', vi: 'trang trải (chi phí); lo (bữa ăn)' }
           }
         ]
       }
@@ -57146,7 +57604,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '砕', reading: 'くだ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to crush, to break', vi: 'đập vỡ' }
+            meaning: { en: 'to crush, to break', vi: 'đập vỡ, nghiền (đá)' }
           }
         ]
       },
@@ -57239,14 +57697,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '磨', reading: 'ま' },
               { text: '耗', reading: 'もう' }
             ],
-            meaning: { en: 'wear, abrasion', vi: 'hao mòn' }
+            meaning: { en: 'wear, abrasion', vi: 'mài mòn (do cọ xát)' }
           },
           {
             parts: [
               { text: '磨', reading: 'みが' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to polish, to brush', vi: 'đánh bóng, chải' }
+            meaning: { en: 'to polish, to brush', vi: 'đánh bóng; đánh (răng); rèn giũa (kỹ năng)' }
           }
         ]
       },
@@ -57294,6 +57752,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '銃', reading: 'じゅう' }],
+            meaning: { en: 'gun', vi: 'khẩu súng' }
+          },
+          {
             parts: [
               { text: '銃', reading: 'じゅう' },
               { text: '器', reading: 'き' }
@@ -57324,7 +57786,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '釣', reading: 'つ' },
               { text: 'り', reading: 'り' }
             ],
-            meaning: { en: 'fishing', vi: 'câu cá' }
+            meaning: { en: 'fishing', vi: 'câu (cá); tiền thối lại' }
           },
           {
             parts: [
@@ -57356,19 +57818,23 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '鉢', reading: 'はち' }],
+            meaning: { en: 'bowl; flowerpot', vi: 'cái bát to; chậu (trồng cây)' }
+          },
+          {
             parts: [
               { text: '植', reading: 'うえ' },
               { text: '木', reading: 'き' },
               { text: '鉢', reading: 'ばち' }
             ],
-            meaning: { en: 'flower pot', vi: 'chậu cây' }
+            meaning: { en: 'flower pot', vi: 'chậu trồng cây cảnh' }
           },
           {
             parts: [
               { text: '火', reading: 'ひ' },
               { text: '鉢', reading: 'ばち' }
             ],
-            meaning: { en: 'brazier, hibachi', vi: 'lò than' }
+            meaning: { en: 'brazier, hibachi', vi: 'lò sưởi than (kiểu Nhật)' }
           },
           {
             parts: [
@@ -57395,7 +57861,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '銘', reading: 'めい' },
               { text: '柄', reading: 'がら' }
             ],
-            meaning: { en: 'brand, name (of goods)', vi: 'thương hiệu' }
+            meaning: { en: 'brand, name (of goods)', vi: 'nhãn hiệu (rượu, gạo); mã cổ phiếu' }
           },
           {
             parts: [
@@ -57409,7 +57875,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '銘', reading: 'めい' },
               { text: '記', reading: 'き' }
             ],
-            meaning: { en: 'engraving in memory', vi: 'khắc ghi' }
+            meaning: { en: 'engraving in memory', vi: 'khắc ghi trong lòng' }
           }
         ]
       },
@@ -57423,6 +57889,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '令', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '鈴', reading: 'すず' }],
+            meaning: { en: 'small bell', vi: 'cái chuông nhỏ (lắc kêu leng keng)' }
+          },
           {
             parts: [
               { text: '呼', reading: 'よ' },
@@ -57477,14 +57947,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '殺', reading: 'さっ' },
               { text: '菌', reading: 'きん' }
             ],
-            meaning: { en: 'sterilization', vi: 'khử trùng' }
+            meaning: { en: 'sterilization', vi: 'diệt khuẩn, tiệt trùng' }
           },
           {
             parts: [
               { text: '菌', reading: 'きん' },
               { text: '類', reading: 'るい' }
             ],
-            meaning: { en: 'fungi', vi: 'nấm (loại)' }
+            meaning: { en: 'fungi', vi: 'các loài nấm' }
           }
         ]
       },
@@ -57529,6 +57999,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '茎', reading: 'くき' }],
+            meaning: { en: 'stem, stalk', vi: 'thân (cây cỏ), cuống' }
+          },
+          {
             parts: [
               { text: '地', reading: 'ち' },
               { text: '下', reading: 'か' },
@@ -57541,7 +58015,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '歯', reading: 'は' },
               { text: '茎', reading: 'ぐき' }
             ],
-            meaning: { en: 'gums', vi: 'lợi (nướu)' }
+            meaning: { en: 'gums', vi: 'lợi, nướu răng' }
           },
           {
             parts: [
@@ -57564,7 +58038,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '推', reading: 'すい' },
               { text: '薦', reading: 'せん' }
             ],
-            meaning: { en: 'recommendation', vi: 'tiến cử' }
+            meaning: { en: 'recommendation', vi: 'giới thiệu, tiến cử (người, sách)' }
           },
           {
             parts: [
@@ -57663,7 +58137,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '疫', reading: 'えき' },
               { text: '病', reading: 'びょう' }
             ],
-            meaning: { en: 'epidemic, plague', vi: 'dịch bệnh' }
+            meaning: { en: 'epidemic, plague', vi: 'bệnh dịch (lây lan rộng)' }
           },
           {
             parts: [
@@ -57710,7 +58184,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '重', reading: 'じゅう' },
               { text: '症', reading: 'しょう' }
             ],
-            meaning: { en: 'serious illness', vi: 'bệnh nặng' }
+            meaning: { en: 'serious illness', vi: 'bệnh nặng, ca bệnh nặng' }
           }
         ]
       },
@@ -57736,14 +58210,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '愚', reading: 'ぐ' },
               { text: '痴', reading: 'ち' }
             ],
-            meaning: { en: 'complaint, grumbling', vi: 'lời than vãn' }
+            meaning: { en: 'complaint, grumbling', vi: 'than thở, cằn nhằn' }
           },
           {
             parts: [
               { text: '音', reading: 'おん' },
               { text: '痴', reading: 'ち' }
             ],
-            meaning: { en: 'tone-deafness', vi: 'điếc nhạc' }
+            meaning: { en: 'tone-deafness', vi: 'hát lạc giọng, mù âm nhạc' }
           }
         ]
       },
@@ -57762,14 +58236,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '治', reading: 'ち' },
               { text: '癒', reading: 'ゆ' }
             ],
-            meaning: { en: 'healing, cure', vi: 'chữa khỏi' }
+            meaning: { en: 'healing, cure', vi: 'khỏi bệnh, lành (vết thương)' }
           },
           {
             parts: [
               { text: '快', reading: 'かい' },
               { text: '癒', reading: 'ゆ' }
             ],
-            meaning: { en: 'recovery, healing', vi: 'bình phục' }
+            meaning: { en: 'recovery, healing', vi: 'bình phục hoàn toàn' }
           },
           {
             parts: [
@@ -57836,21 +58310,21 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '哀', reading: 'あい' },
               { text: '悼', reading: 'とう' }
             ],
-            meaning: { en: 'condolence, grief', vi: 'thương tiếc' }
+            meaning: { en: 'condolence, grief', vi: 'lòng thương tiếc (người đã mất)' }
           },
           {
             parts: [
               { text: '追', reading: 'つい' },
               { text: '悼', reading: 'とう' }
             ],
-            meaning: { en: 'mourning', vi: 'truy điệu' }
+            meaning: { en: 'mourning', vi: 'tưởng niệm (người đã mất)' }
           },
           {
             parts: [
               { text: '悼', reading: 'いた' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to mourn, to grieve', vi: 'tiếc thương' }
+            meaning: { en: 'to mourn, to grieve', vi: 'đau buồn, thương tiếc (người chết)' }
           }
         ]
       },
@@ -57902,14 +58376,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '憤', reading: 'ふん' },
               { text: '慨', reading: 'がい' }
             ],
-            meaning: { en: 'indignation', vi: 'phẫn nộ' }
+            meaning: { en: 'indignation', vi: 'bất bình, phẫn nộ (trước bất công)' }
           },
           {
             parts: [
               { text: '憤', reading: 'ふん' },
               { text: '怒', reading: 'ぬ' }
             ],
-            meaning: { en: 'rage, fury', vi: 'phẫn nộ' }
+            meaning: { en: 'rage, fury', vi: 'cơn thịnh nộ' }
           },
           {
             parts: [
@@ -57935,14 +58409,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '愉', reading: 'ゆ' },
               { text: '快', reading: 'かい' }
             ],
-            meaning: { en: 'pleasant, cheerful', vi: 'vui vẻ' }
+            meaning: { en: 'pleasant, cheerful', vi: 'vui vẻ, dễ chịu, thú vị' }
           },
           {
             parts: [
               { text: '愉', reading: 'ゆ' },
               { text: '悦', reading: 'えつ' }
             ],
-            meaning: { en: 'joy, delight', vi: 'hoan hỉ' }
+            meaning: { en: 'joy, delight', vi: 'niềm vui sướng' }
           },
           {
             parts: [
@@ -57968,7 +58442,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '悠', reading: 'ゆう' },
               { text: '久', reading: 'きゅう' }
             ],
-            meaning: { en: 'eternity, permanence', vi: 'vĩnh cửu' }
+            meaning: { en: 'eternity, permanence', vi: 'lâu đời, vĩnh hằng' }
           },
           {
             parts: [
@@ -58031,6 +58505,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '襟', reading: 'えり' }],
+            meaning: { en: 'collar', vi: 'cổ áo' }
+          },
+          {
             parts: [
               { text: '襟', reading: 'えり' },
               { text: '元', reading: 'もと' }
@@ -58068,21 +58546,21 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '衷', reading: 'ちゅう' },
               { text: '心', reading: 'しん' }
             ],
-            meaning: { en: 'inmost heart, sincerity', vi: 'thành tâm' }
+            meaning: { en: 'inmost heart, sincerity', vi: 'tự đáy lòng' }
           },
           {
             parts: [
               { text: '苦', reading: 'く' },
               { text: '衷', reading: 'ちゅう' }
             ],
-            meaning: { en: 'difficult decision, anguish', vi: 'khổ tâm' }
+            meaning: { en: 'difficult decision, anguish', vi: 'nỗi khổ tâm (khó nói ra)' }
           },
           {
             parts: [
               { text: '折', reading: 'せっ' },
               { text: '衷', reading: 'ちゅう' }
             ],
-            meaning: { en: 'compromise, blend', vi: 'chiết trung' }
+            meaning: { en: 'compromise, blend', vi: 'dung hòa, kết hợp (hai kiểu)' }
           }
         ]
       },
@@ -58098,7 +58576,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '褒', reading: 'ほう' },
               { text: '美', reading: 'び' }
             ],
-            meaning: { en: 'reward, prize', vi: 'phần thưởng' }
+            meaning: { en: 'reward, prize', vi: 'phần thưởng (cho việc làm tốt)' }
           },
           {
             parts: [
@@ -58112,7 +58590,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '褒', reading: 'ほ' },
               { text: 'める', reading: 'める' }
             ],
-            meaning: { en: 'to praise', vi: 'khen' }
+            meaning: { en: 'to praise', vi: 'khen, khen ngợi' }
           }
         ]
       },
@@ -58159,6 +58637,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '化', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '靴', reading: 'くつ' }],
+            meaning: { en: 'shoes', vi: 'giày' }
+          },
           {
             parts: [
               { text: '靴', reading: 'くつ' },
@@ -58212,7 +58694,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '金', reading: 'こん' },
               { text: '剛', reading: 'ごう' }
             ],
-            meaning: { en: 'adamant, diamond', vi: 'kim cương' }
+            meaning: { en: 'adamant, diamond', vi: 'kim cương (bất hoại, trong Phật giáo)' }
           },
           {
             parts: [
@@ -58238,21 +58720,21 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '剰', reading: 'じょう' },
               { text: '余', reading: 'よ' }
             ],
-            meaning: { en: 'surplus, remainder', vi: 'phần dư' }
+            meaning: { en: 'surplus, remainder', vi: 'số dư (phép chia); thặng dư' }
           },
           {
             parts: [
               { text: '過', reading: 'か' },
               { text: '剰', reading: 'じょう' }
             ],
-            meaning: { en: 'excess, surplus', vi: 'quá thừa' }
+            meaning: { en: 'excess, surplus', vi: 'quá mức, dư thừa quá nhiều' }
           },
           {
             parts: [
               { text: '余', reading: 'よ' },
               { text: '剰', reading: 'じょう' }
             ],
-            meaning: { en: 'surplus, excess', vi: 'dư thừa' }
+            meaning: { en: 'surplus, excess', vi: 'phần dư ra (hàng, tiền)' }
           }
         ]
       },
@@ -58263,6 +58745,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['は', 'やいば'],
         parts: [{ char: '刀', role: 'radical', radical: 18 }],
         examples: [
+          {
+            parts: [{ text: '刃', reading: 'は' }],
+            meaning: { en: 'blade, edge', vi: 'lưỡi (dao, kiếm)' }
+          },
           {
             parts: [
               { text: '刃', reading: 'は' },
@@ -58336,14 +58822,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '病', reading: 'びょう' },
               { text: '棟', reading: 'とう' }
             ],
-            meaning: { en: 'hospital ward', vi: 'khu bệnh viện' }
+            meaning: { en: 'hospital ward', vi: 'khu điều trị (trong bệnh viện)' }
           },
           {
             parts: [
               { text: '別', reading: 'べつ' },
               { text: '棟', reading: 'むね' }
             ],
-            meaning: { en: 'separate building', vi: 'tòa riêng' }
+            meaning: { en: 'separate building', vi: 'tòa nhà riêng (tách khỏi nhà chính)' }
           },
           {
             parts: [
@@ -58370,14 +58856,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '素', reading: 'そ' },
               { text: '朴', reading: 'ぼく' }
             ],
-            meaning: { en: 'simple, naive', vi: 'mộc mạc' }
+            meaning: { en: 'simple, naive', vi: 'mộc mạc, chân chất; đơn giản (câu hỏi)' }
           },
           {
             parts: [
               { text: '純', reading: 'じゅん' },
               { text: '朴', reading: 'ぼく' }
             ],
-            meaning: { en: 'unsophisticated, naive', vi: 'thuần phác' }
+            meaning: { en: 'unsophisticated, naive', vi: 'chất phác, hiền lành (người)' }
           },
           {
             parts: [
@@ -58398,6 +58884,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '卯', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '柳', reading: 'やなぎ' }],
+            meaning: { en: 'willow', vi: 'cây liễu' }
+          },
           {
             parts: [
               { text: '川', reading: 'せん' },
@@ -58430,6 +58920,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
           {
+            parts: [{ text: '枠', reading: 'わく' }],
+            meaning: { en: 'frame; limit', vi: 'khung; khuôn khổ, giới hạn' }
+          },
+          {
             parts: [
               { text: '枠', reading: 'わく' },
               { text: '組', reading: 'ぐ' },
@@ -58449,7 +58943,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '別', reading: 'べつ' },
               { text: '枠', reading: 'わく' }
             ],
-            meaning: { en: 'separate quota/category', vi: 'suất riêng' }
+            meaning: { en: 'separate quota, category', vi: 'suất riêng, hạng mục riêng' }
           }
         ]
       },
@@ -58463,6 +58957,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '袁', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '猿', reading: 'さる' }],
+            meaning: { en: 'monkey', vi: 'con khỉ' }
+          },
           {
             parts: [
               { text: '犬', reading: 'けん' },
@@ -58498,6 +58996,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '猫', reading: 'ねこ' }],
+            meaning: { en: 'cat', vi: 'con mèo' }
+          },
+          {
             parts: [
               { text: '愛', reading: 'あい' },
               { text: '猫', reading: 'びょう' }
@@ -58516,7 +59018,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '猫', reading: 'ねこ' },
               { text: '背', reading: 'ぜ' }
             ],
-            meaning: { en: 'stoop, hunched back', vi: 'lưng gù' }
+            meaning: { en: 'stoop, hunched back', vi: 'dáng lưng còng (ngồi khom)' }
           }
         ]
       }
@@ -58557,7 +59059,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '午', reading: 'ご' },
               { text: '睡', reading: 'すい' }
             ],
-            meaning: { en: 'nap, siesta', vi: 'ngủ trưa' }
+            meaning: { en: 'nap, siesta', vi: 'giấc ngủ trưa (văn viết)' }
           }
         ]
       },
@@ -58576,21 +59078,21 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '眺', reading: 'ちょう' },
               { text: '望', reading: 'ぼう' }
             ],
-            meaning: { en: 'view, prospect', vi: 'quang cảnh' }
+            meaning: { en: 'view, prospect', vi: 'tầm nhìn (từ trên cao)' }
           },
           {
             parts: [
               { text: '眺', reading: 'なが' },
               { text: 'め', reading: 'め' }
             ],
-            meaning: { en: 'view, scene', vi: 'cảnh nhìn' }
+            meaning: { en: 'view, scene', vi: 'cảnh nhìn ra, phong cảnh' }
           },
           {
             parts: [
               { text: '眺', reading: 'なが' },
               { text: 'める', reading: 'める' }
             ],
-            meaning: { en: 'to gaze at, to view', vi: 'ngắm' }
+            meaning: { en: 'to gaze at, to view', vi: 'ngắm nhìn (từ xa)' }
           }
         ]
       },
@@ -58609,14 +59111,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '監', reading: 'かん' },
               { text: '督', reading: 'とく' }
             ],
-            meaning: { en: 'director, supervisor', vi: 'giám đốc, đạo diễn' }
+            meaning: { en: 'director, supervisor', vi: 'đạo diễn; huấn luyện viên; giám sát' }
           },
           {
             parts: [
               { text: '督', reading: 'とく' },
               { text: '促', reading: 'そく' }
             ],
-            meaning: { en: 'urging, demand', vi: 'đốc thúc' }
+            meaning: { en: 'urging, demand', vi: 'thúc giục (trả nợ, nộp)' }
           },
           {
             parts: [
@@ -58690,7 +59192,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '定', reading: 'てい' },
               { text: '的', reading: 'てき' }
             ],
-            meaning: { en: 'affirmative, positive', vi: 'tích cực' }
+            meaning: { en: 'affirmative, positive', vi: 'mang tính khẳng định, tích cực' }
           }
         ]
       },
@@ -58750,7 +59252,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '不', reading: 'ふ' },
               { text: '肖', reading: 'しょう' }
             ],
-            meaning: { en: 'unworthy, incompetent', vi: 'bất tiếu, kém cỏi' }
+            meaning: { en: 'unworthy, incompetent', vi: 'kém cỏi, không xứng (tự khiêm)' }
           },
           {
             parts: [
@@ -58773,11 +59275,15 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '肌', reading: 'はだ' }],
+            meaning: { en: 'skin (surface, complexion)', vi: 'làn da (vẻ ngoài)' }
+          },
+          {
             parts: [
               { text: '肌', reading: 'はだ' },
               { text: '着', reading: 'ぎ' }
             ],
-            meaning: { en: 'underwear', vi: 'áo lót' }
+            meaning: { en: 'underwear', vi: 'đồ lót (mặc sát da)' }
           },
           {
             parts: [
@@ -58814,7 +59320,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '献', reading: 'けん' },
               { text: '金', reading: 'きん' }
             ],
-            meaning: { en: 'donation, offering', vi: 'quyên góp' }
+            meaning: { en: 'donation, offering', vi: 'tiền quyên góp (cho đảng, đền chùa)' }
           }
         ]
       },
@@ -58874,6 +59380,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '蚊', reading: 'か' }],
+            meaning: { en: 'mosquito', vi: 'con muỗi' }
+          },
+          {
             parts: [
               { text: '蚊', reading: 'か' },
               { text: '取', reading: 'と' },
@@ -58906,6 +59416,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ほたる'],
         parts: [{ char: '虫', role: 'radical', radical: 142 }],
         examples: [
+          {
+            parts: [{ text: '蛍', reading: 'ほたる' }],
+            meaning: { en: 'firefly', vi: 'con đom đóm' }
+          },
           {
             parts: [
               { text: '蛍', reading: 'けい' },
@@ -58942,18 +59456,22 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '蛇', reading: 'へび' }],
+            meaning: { en: 'snake', vi: 'con rắn' }
+          },
+          {
             parts: [
               { text: '蛇', reading: 'だ' },
               { text: '行', reading: 'こう' }
             ],
-            meaning: { en: 'meandering, zigzag', vi: 'ngoằn ngoèo' }
+            meaning: { en: 'meandering, zigzag', vi: 'uốn khúc, chạy ngoằn ngoèo' }
           },
           {
             parts: [
               { text: '大', reading: 'だい' },
               { text: '蛇', reading: 'じゃ' }
             ],
-            meaning: { en: 'giant snake', vi: 'mãng xà' }
+            meaning: { en: 'giant snake', vi: 'con rắn lớn, mãng xà' }
           },
           {
             parts: [
@@ -58990,7 +59508,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '融', reading: 'ゆう' },
               { text: '通', reading: 'ずう' }
             ],
-            meaning: { en: 'accommodation, flexibility', vi: 'linh hoạt; cho vay' }
+            meaning: { en: 'accommodation, flexibility', vi: 'xoay xở (tiền); linh hoạt' }
           }
         ]
       },
@@ -59009,14 +59527,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '頑', reading: 'がん' },
               { text: '固', reading: 'こ' }
             ],
-            meaning: { en: 'stubborn, obstinate', vi: 'ngoan cố' }
+            meaning: { en: 'stubborn, obstinate', vi: 'cứng đầu, bướng bỉnh' }
           },
           {
             parts: [
               { text: '頑', reading: 'がん' },
               { text: '丈', reading: 'じょう' }
             ],
-            meaning: { en: 'robust, sturdy', vi: 'chắc chắn' }
+            meaning: { en: 'robust, sturdy', vi: 'chắc chắn, bền (đồ vật, cơ thể)' }
           },
           {
             parts: [
@@ -59069,7 +59587,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '頒', reading: 'はん' },
               { text: '布', reading: 'ぷ' }
             ],
-            meaning: { en: 'distribution', vi: 'phân phát' }
+            meaning: { en: 'distribution', vi: 'phân phát (rộng rãi)' }
           },
           {
             parts: [
@@ -59100,7 +59618,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '頻', reading: 'ひん' },
               { text: '繁', reading: 'ぱん' }
             ],
-            meaning: { en: 'frequent', vi: 'thường xuyên' }
+            meaning: { en: 'frequent', vi: 'thường xuyên, dày đặc (xảy ra liên tục)' }
           },
           {
             parts: [
@@ -59133,7 +59651,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '韻', reading: 'いん' },
               { text: '律', reading: 'りつ' }
             ],
-            meaning: { en: 'rhythm, meter', vi: 'vận luật' }
+            meaning: { en: 'rhythm, meter', vi: 'nhịp điệu (thơ)' }
           },
           {
             parts: [
@@ -59158,6 +59676,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['あさ'],
         parts: [{ char: '麻', role: 'radical', radical: 200 }],
         examples: [
+          {
+            parts: [{ text: '麻', reading: 'あさ' }],
+            meaning: { en: 'hemp; linen', vi: 'cây gai; vải lanh' }
+          },
           {
             parts: [
               { text: '麻', reading: 'ま' },
@@ -59215,7 +59737,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '叔', reading: 'しゅく' },
               { text: '父', reading: 'ふ' }
             ],
-            meaning: { en: 'uncle', vi: 'thúc phụ' }
+            meaning: { en: 'uncle', vi: 'chú (văn viết)' }
           }
         ]
       },
@@ -59231,7 +59753,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '叙', reading: 'じょ' },
               { text: '述', reading: 'じゅつ' }
             ],
-            meaning: { en: 'description, narration', vi: 'trần thuật' }
+            meaning: { en: 'description, narration', vi: 'mô tả, thuật lại' }
           },
           {
             parts: [
@@ -59259,6 +59781,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '屈', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '堀', reading: 'ほり' }],
+            meaning: { en: 'moat, canal', vi: 'hào (quanh thành), kênh đào' }
+          },
           {
             parts: [
               { text: '外', reading: 'そと' },
@@ -59328,7 +59854,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '奨', reading: 'しょう' },
               { text: '励', reading: 'れい' }
             ],
-            meaning: { en: 'encouragement', vi: 'khuyến khích' }
+            meaning: { en: 'encouragement', vi: 'khuyến khích (bằng chính sách)' }
           },
           {
             parts: [
@@ -59343,7 +59869,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '推', reading: 'すい' },
               { text: '奨', reading: 'しょう' }
             ],
-            meaning: { en: 'recommendation', vi: 'đề xuất' }
+            meaning: { en: 'recommendation', vi: 'khuyến nghị (nên dùng)' }
           }
         ]
       },
@@ -59359,7 +59885,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '奔', reading: 'ほん' },
               { text: '走', reading: 'そう' }
             ],
-            meaning: { en: 'running about, efforts', vi: 'bôn ba' }
+            meaning: { en: 'running about, efforts', vi: 'chạy vạy, lo toan (cho việc)' }
           },
           {
             parts: [
@@ -59416,7 +59942,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '履', reading: 'り' },
               { text: '歴', reading: 'れき' }
             ],
-            meaning: { en: 'personal history, resume', vi: 'lý lịch' }
+            meaning: {
+              en: 'personal history, resume',
+              vi: 'lý lịch; lịch sử (duyệt web, cuộc gọi)'
+            }
           },
           {
             parts: [
@@ -59478,6 +60007,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '岬', reading: 'みさき' }],
+            meaning: { en: 'cape, headland', vi: 'mũi đất' }
+          },
+          {
             parts: [
               { text: '潮', reading: 'しおの' },
               { text: '岬', reading: 'みさき' }
@@ -59520,7 +60053,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '統', reading: 'とう' },
               { text: '帥', reading: 'すい' }
             ],
-            meaning: { en: 'supreme command', vi: 'thống soái' }
+            meaning: { en: 'supreme command', vi: 'quyền thống lĩnh quân đội' }
           },
           {
             parts: [
@@ -59554,7 +60087,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '弾', reading: 'だん' },
               { text: '劾', reading: 'がい' }
             ],
-            meaning: { en: 'impeachment', vi: 'luận tội, đàn hặc' }
+            meaning: { en: 'impeachment', vi: 'luận tội, buộc tội (quan chức)' }
           },
           {
             parts: [
@@ -59598,7 +60131,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '勲', reading: 'くん' },
               { text: '功', reading: 'こう' }
             ],
-            meaning: { en: 'distinguished service', vi: 'huân công' }
+            meaning: { en: 'meritorious deeds', vi: 'công lao (với đất nước)' }
           },
           {
             parts: [
@@ -59638,7 +60171,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '詔', reading: 'しょう' },
               { text: '勅', reading: 'ちょく' }
             ],
-            meaning: { en: 'imperial rescript', vi: 'chiếu sắc' }
+            meaning: { en: 'imperial rescript', vi: 'chiếu chỉ của vua' }
           }
         ]
       },
@@ -59661,7 +60194,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '庶', reading: 'しょ' },
               { text: '務', reading: 'む' }
             ],
-            meaning: { en: 'general affairs', vi: 'tổng vụ' }
+            meaning: { en: 'general affairs', vi: 'công việc hành chính chung' }
           },
           {
             parts: [
@@ -59694,14 +60227,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '廃', reading: 'はい' },
               { text: '棄', reading: 'き' }
             ],
-            meaning: { en: 'disposal, abandonment', vi: 'phế bỏ, hủy' }
+            meaning: { en: 'disposal, abandonment', vi: 'vứt bỏ, tiêu hủy (rác, hàng)' }
           },
           {
             parts: [
               { text: '荒', reading: 'こう' },
               { text: '廃', reading: 'はい' }
             ],
-            meaning: { en: 'ruin, dilapidation', vi: 'hoang phế' }
+            meaning: { en: 'ruin, dilapidation', vi: 'hoang tàn, đổ nát' }
           }
         ]
       },
@@ -59731,7 +60264,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '登', reading: 'とう' },
               { text: '庸', reading: 'よう' }
             ],
-            meaning: { en: 'appointment, promotion', vi: 'đề bạt' }
+            meaning: { en: 'appointment, promotion', vi: 'đề bạt, trọng dụng (người tài)' }
           }
         ]
       },
@@ -59796,7 +60329,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '貫', reading: 'かん' },
               { text: '徹', reading: 'てつ' }
             ],
-            meaning: { en: 'accomplishment, carrying through', vi: 'quán triệt' }
+            meaning: { en: 'accomplishment, carrying through', vi: 'theo đuổi đến cùng' }
           }
         ]
       },
@@ -59861,7 +60394,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '弔', reading: 'とむら' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to mourn, to condole', vi: 'viếng, phúng điếu' }
+            meaning: { en: 'to mourn, to condole', vi: 'cúng, làm lễ (cho người chết)' }
           }
         ]
       }
@@ -59884,6 +60417,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '琴', reading: 'こと' }],
+            meaning: { en: 'koto (Japanese zither)', vi: 'đàn koto (đàn tranh Nhật)' }
+          },
+          {
             parts: [
               { text: '木', reading: 'もっ' },
               { text: '琴', reading: 'きん' }
@@ -59895,7 +60432,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '琴', reading: 'きん' },
               { text: '線', reading: 'せん' }
             ],
-            meaning: { en: 'heartstrings', vi: 'sợi tơ lòng' }
+            meaning: { en: 'heartstrings', vi: 'chỗ sâu kín trong lòng (dễ rung động)' }
           },
           {
             parts: [
@@ -59932,7 +60469,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '印', reading: 'いん' },
               { text: '璽', reading: 'じ' }
             ],
-            meaning: { en: 'imperial/state seals', vi: 'ấn tỷ' }
+            meaning: { en: 'imperial and state seals', vi: 'ấn và tỷ (của vua, nhà nước)' }
           }
         ]
       },
@@ -59984,7 +60521,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '禍', reading: 'か' },
               { text: '福', reading: 'ふく' }
             ],
-            meaning: { en: 'weal and woe', vi: 'họa phúc' }
+            meaning: { en: 'weal and woe', vi: 'họa và phúc' }
           },
           {
             parts: [
@@ -59998,7 +60535,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '戦', reading: 'せん' },
               { text: '禍', reading: 'か' }
             ],
-            meaning: { en: 'ravages of war', vi: 'chiến họa' }
+            meaning: { en: 'ravages of war', vi: 'tàn phá của chiến tranh' }
           }
         ]
       },
@@ -60017,7 +60554,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '吉', reading: 'きっ' },
               { text: '祥', reading: 'しょう' }
             ],
-            meaning: { en: 'good omen', vi: 'cát tường' }
+            meaning: { en: 'good omen', vi: 'điềm lành' }
           },
           {
             parts: [
@@ -60179,6 +60716,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '穴', role: 'radical', radical: 116 }],
         examples: [
           {
+            parts: [{ text: '窯', reading: 'かま' }],
+            meaning: { en: 'kiln', vi: 'lò nung (gốm)' }
+          },
+          {
             parts: [
               { text: '窯', reading: 'よう' },
               { text: '業', reading: 'ぎょう' }
@@ -60190,7 +60731,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '窯', reading: 'かま' },
               { text: '元', reading: 'もと' }
             ],
-            meaning: { en: 'pottery workshop', vi: 'lò gốm' }
+            meaning: { en: 'pottery workshop', vi: 'xưởng gốm (nơi nung)' }
           },
           {
             parts: [
@@ -60238,7 +60779,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '困', reading: 'こん' },
               { text: '窮', reading: 'きゅう' }
             ],
-            meaning: { en: 'poverty, distress', vi: 'khốn cùng' }
+            meaning: { en: 'poverty, distress', vi: 'túng quẫn, nghèo khổ' }
           }
         ]
       },
@@ -60397,7 +60938,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '欠', reading: 'けっ' },
               { text: '陥', reading: 'かん' }
             ],
-            meaning: { en: 'defect, flaw', vi: 'khiếm khuyết' }
+            meaning: { en: 'defect, flaw', vi: 'lỗi, khuyết tật (sản phẩm)' }
           },
           {
             parts: [
@@ -60419,6 +60960,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '隅', reading: 'すみ' }],
+            meaning: { en: 'corner (inside)', vi: 'góc (bên trong phòng, hộp)' }
+          },
+          {
             parts: [
               { text: '一', reading: 'いち' },
               { text: '隅', reading: 'ぐう' }
@@ -60430,7 +60975,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '片', reading: 'かた' },
               { text: '隅', reading: 'すみ' }
             ],
-            meaning: { en: 'nook, corner', vi: 'góc khuất' }
+            meaning: { en: 'nook, corner', vi: 'một góc nhỏ, chỗ khuất' }
           },
           {
             parts: [
@@ -60486,7 +61031,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '閑', reading: 'かん' },
               { text: '静', reading: 'せい' }
             ],
-            meaning: { en: 'quiet, peaceful', vi: 'yên tĩnh' }
+            meaning: { en: 'quiet, peaceful', vi: 'yên tĩnh (khu dân cư)' }
           },
           {
             parts: [
@@ -60533,7 +61078,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '学', reading: 'がく' },
               { text: '閥', reading: 'ばつ' }
             ],
-            meaning: { en: 'academic clique', vi: 'phe cánh học phiệt' }
+            meaning: { en: 'academic clique', vi: 'phe cánh cùng trường xuất thân' }
           }
         ]
       }
@@ -60552,6 +61097,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [{ char: '缶', role: 'radical', radical: 121 }],
         examples: [
+          {
+            parts: [{ text: '缶', reading: 'かん' }],
+            meaning: { en: 'can, tin', vi: 'cái lon, hộp thiếc' }
+          },
           {
             parts: [
               { text: '空', reading: 'あき' },
@@ -60614,14 +61163,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '厳', reading: 'げん' },
               { text: '粛', reading: 'しゅく' }
             ],
-            meaning: { en: 'solemn, grave', vi: 'nghiêm túc' }
+            meaning: { en: 'solemn, grave', vi: 'nghiêm trang, trang trọng' }
           },
           {
             parts: [
               { text: '静', reading: 'せい' },
               { text: '粛', reading: 'しゅく' }
             ],
-            meaning: { en: 'quiet, still', vi: 'tĩnh lặng' }
+            meaning: { en: 'quiet, still', vi: 'giữ im lặng, trật tự' }
           },
           {
             parts: [
@@ -60659,7 +61208,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '砂', reading: 'すな' },
               { text: '畝', reading: 'うね' }
             ],
-            meaning: { en: 'sand ripples/dunes', vi: 'gợn cát' }
+            meaning: { en: 'sand ripples, dunes', vi: 'gợn cát' }
           }
         ]
       },
@@ -60673,6 +61222,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '非', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '扉', reading: 'とびら' }],
+            meaning: { en: 'door; title page', vi: 'cánh cửa; trang bìa trong (sách)' }
+          },
           {
             parts: [
               { text: '開', reading: 'かい' },
@@ -60708,7 +61261,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '戻', reading: 'もど' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to return, to go back', vi: 'trở về' }
+            meaning: { en: 'to return, to go back', vi: 'quay lại, trở lại (chỗ cũ)' }
           },
           {
             parts: [
@@ -60776,7 +61329,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '網', reading: 'もう' },
               { text: '羅', reading: 'ら' }
             ],
-            meaning: { en: 'network, comprehensive coverage', vi: 'bao quát' }
+            meaning: { en: 'network, comprehensive coverage', vi: 'bao quát đầy đủ, liệt kê hết' }
           },
           {
             parts: [
@@ -60846,7 +61399,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '虜', reading: 'りょ' },
               { text: '囚', reading: 'しゅう' }
             ],
-            meaning: { en: 'captive, prisoner', vi: 'tù nhân' }
+            meaning: { en: 'captive, prisoner', vi: 'người bị bắt giam (văn viết)' }
           }
         ]
       }
@@ -60932,7 +61485,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '享', reading: 'きょう' },
               { text: '受', reading: 'じゅ' }
             ],
-            meaning: { en: 'enjoyment, receiving', vi: 'hưởng thụ' }
+            meaning: { en: 'enjoyment, receiving', vi: 'được hưởng (quyền lợi, lợi ích)' }
           },
           {
             parts: [
@@ -61116,7 +61669,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '高', reading: 'こう' },
               { text: '尚', reading: 'しょう' }
             ],
-            meaning: { en: 'lofty, noble', vi: 'cao thượng' }
+            meaning: { en: 'lofty, noble', vi: 'cao nhã, thanh cao (sở thích)' }
           },
           {
             parts: [
@@ -61149,14 +61702,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '表', reading: 'ひょう' },
               { text: '彰', reading: 'しょう' }
             ],
-            meaning: { en: 'public commendation', vi: 'biểu dương' }
+            meaning: { en: 'public commendation', vi: 'khen thưởng, tuyên dương (công khai)' }
           },
           {
             parts: [
               { text: '顕', reading: 'けん' },
               { text: '彰', reading: 'しょう' }
             ],
-            meaning: { en: 'honoring publicly', vi: 'tuyên dương' }
+            meaning: { en: 'honoring publicly', vi: 'tôn vinh (công lao)' }
           },
           {
             parts: [
@@ -61252,7 +61805,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '老', reading: 'ろう' },
               { text: '翁', reading: 'おう' }
             ],
-            meaning: { en: 'old man', vi: 'ông lão' }
+            meaning: { en: 'old man', vi: 'ông lão (văn viết)' }
           },
           {
             parts: [
@@ -61314,7 +61867,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '管', reading: 'かん' },
               { text: '轄', reading: 'かつ' }
             ],
-            meaning: { en: 'jurisdiction, control', vi: 'quản hạt, thẩm quyền' }
+            meaning: { en: 'jurisdiction, control', vi: 'thẩm quyền quản lý' }
           },
           {
             parts: [
@@ -61328,7 +61881,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '所', reading: 'しょ' },
               { text: '轄', reading: 'かつ' }
             ],
-            meaning: { en: 'jurisdiction', vi: 'thuộc quyền quản lý' }
+            meaning: { en: 'local jurisdiction', vi: '(cơ quan) phụ trách khu vực đó' }
           }
         ]
       },
@@ -61358,7 +61911,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '落', reading: 'らっ' },
               { text: '款', reading: 'かん' }
             ],
-            meaning: { en: "artist's signature/seal", vi: 'lạc khoản (dấu triện)' }
+            meaning: {
+              en: "artist's signature and seal",
+              vi: 'chữ ký và triện (trên tranh, thư pháp)'
+            }
           }
         ]
       },
@@ -61377,7 +61933,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '飢', reading: 'き' },
               { text: '餓', reading: 'が' }
             ],
-            meaning: { en: 'starvation, famine', vi: 'đói khát' }
+            meaning: { en: 'starvation, famine', vi: 'tình trạng đói ăn, chết đói' }
           },
           {
             parts: [
@@ -61417,7 +61973,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '奇', reading: 'き' },
               { text: '矯', reading: 'きょう' }
             ],
-            meaning: { en: 'eccentric, odd', vi: 'kỳ dị' }
+            meaning: { en: 'eccentric, odd', vi: 'lập dị (hành vi)' }
           },
           {
             parts: [
@@ -61439,11 +61995,18 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '暁', reading: 'あかつき' }],
+            meaning: {
+              en: 'dawn; when (something) comes true',
+              vi: 'rạng đông; khi (điều mong đợi) thành hiện thực'
+            }
+          },
+          {
             parts: [
               { text: '払', reading: 'ふつ' },
               { text: '暁', reading: 'ぎょう' }
             ],
-            meaning: { en: 'dawn, daybreak', vi: 'tảng sáng' }
+            meaning: { en: 'dawn, daybreak', vi: 'lúc tảng sáng (văn viết)' }
           },
           {
             parts: [
@@ -61488,7 +62051,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '量', reading: 'りょう' },
               { text: '衡', reading: 'こう' }
             ],
-            meaning: { en: 'weights and measures', vi: 'đo lường (độ, lượng, hành)' }
+            meaning: {
+              en: 'weights and measures',
+              vi: 'đo lường (chiều dài, dung tích, trọng lượng)'
+            }
           }
         ]
       },
@@ -61551,7 +62117,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '潔', reading: 'けっ' },
               { text: '斎', reading: 'さい' }
             ],
-            meaning: { en: 'ritual purification', vi: 'trai giới' }
+            meaning: { en: 'ritual purification', vi: 'giữ mình thanh tịnh (trước lễ)' }
           }
         ]
       },
@@ -61659,7 +62225,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '充', reading: 'じゅう' },
               { text: '実', reading: 'じつ' }
             ],
-            meaning: { en: 'fullness, completeness', vi: 'sung túc, đầy đủ' }
+            meaning: { en: 'fullness, completeness', vi: 'phong phú, đầy đủ (nội dung, cuộc sống)' }
           },
           {
             parts: [
@@ -61730,7 +62296,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '殉', reading: 'じゅん' },
               { text: '死', reading: 'し' }
             ],
-            meaning: { en: 'following one to the grave', vi: 'tuẫn tiết' }
+            meaning: { en: 'following one to the grave', vi: 'chết theo chủ' }
           },
           {
             parts: [
@@ -61753,14 +62319,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '一', reading: 'いっ' },
               { text: '升', reading: 'しょう' }
             ],
-            meaning: { en: 'one sho (~1.8 liters)', vi: 'một thăng' }
+            meaning: { en: 'one sho (about 1.8 liters)', vi: 'một sho (khoảng 1,8 lít)' }
           },
           {
             parts: [
               { text: '升', reading: 'ます' },
               { text: '目', reading: 'め' }
             ],
-            meaning: { en: 'measure, quantity', vi: 'lượng đong' }
+            meaning: { en: 'measure; grid square', vi: 'lượng đong; ô vuông (trên giấy kẻ)' }
           },
           {
             parts: [
@@ -61790,7 +62356,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '斉', reading: 'せい' },
               { text: '唱', reading: 'しょう' }
             ],
-            meaning: { en: 'singing in unison', vi: 'đồng ca' }
+            meaning: { en: 'singing in unison', vi: 'hát đồng thanh (cùng giai điệu)' }
           },
           {
             parts: [
@@ -61813,7 +62379,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '旋', reading: 'せん' },
               { text: '回', reading: 'かい' }
             ],
-            meaning: { en: 'revolution, turning', vi: 'xoay vòng' }
+            meaning: { en: 'revolution, turning', vi: 'lượn vòng (máy bay, chim)' }
           },
           {
             parts: [
@@ -61846,7 +62412,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '実', reading: 'じっ' },
               { text: '践', reading: 'せん' }
             ],
-            meaning: { en: 'practice, implementation', vi: 'thực tiễn' }
+            meaning: { en: 'practice, implementation', vi: 'thực hành, đưa vào thực tế' }
           },
           {
             parts: [
@@ -61888,14 +62454,14 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '疎', reading: 'そ' },
               { text: '遠', reading: 'えん' }
             ],
-            meaning: { en: 'estrangement, distance', vi: 'xa cách' }
+            meaning: { en: 'estrangement, distance', vi: 'xa cách, ít liên lạc' }
           },
           {
             parts: [
               { text: '過', reading: 'か' },
               { text: '疎', reading: 'そ' }
             ],
-            meaning: { en: 'depopulation', vi: 'thưa dân' }
+            meaning: { en: 'depopulation', vi: 'giảm dân, thưa dân (nông thôn)' }
           },
           {
             parts: [
@@ -61928,7 +62494,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '壮', reading: 'そう' },
               { text: '絶', reading: 'ぜつ' }
             ],
-            meaning: { en: 'heroic, sublime', vi: 'bi tráng' }
+            meaning: { en: 'heroic, sublime', vi: 'dữ dội, khốc liệt' }
           },
           {
             parts: [
@@ -61951,7 +62517,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '法', reading: 'ほう' },
               { text: '曹', reading: 'そう' }
             ],
-            meaning: { en: 'legal profession', vi: 'giới luật (thẩm phán, luật sư)' }
+            meaning: { en: 'legal profession', vi: 'giới luật sư, thẩm phán (ngành tư pháp)' }
           },
           {
             parts: [
@@ -61980,6 +62546,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '霜', reading: 'しも' }],
+            meaning: { en: 'frost', vi: 'sương giá, sương muối' }
+          },
+          {
             parts: [
               { text: '霜', reading: 'そう' },
               { text: '害', reading: 'がい' }
@@ -61991,7 +62561,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '晩', reading: 'ばん' },
               { text: '霜', reading: 'そう' }
             ],
-            meaning: { en: 'late frost', vi: 'sương muộn' }
+            meaning: { en: 'late frost', vi: 'sương giá cuối mùa (cuối xuân)' }
           },
           {
             parts: [
@@ -62076,7 +62646,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '法', reading: 'ほう' },
               { text: '廷', reading: 'てい' }
             ],
-            meaning: { en: 'court of law', vi: 'tòa án' }
+            meaning: { en: 'court of law', vi: 'phòng xử án, tòa' }
           },
           {
             parts: [
@@ -62138,6 +62708,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '筒', reading: 'つつ' }],
+            meaning: { en: 'tube, cylinder', vi: 'ống (hình trụ, bằng tre, giấy)' }
+          },
+          {
             parts: [
               { text: '水', reading: 'すい' },
               { text: '筒', reading: 'とう' }
@@ -62173,7 +62747,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '高', reading: 'こう' },
               { text: '騰', reading: 'とう' }
             ],
-            meaning: { en: 'sharp rise, jump', vi: 'tăng vọt' }
+            meaning: { en: 'sharp rise, jump', vi: 'tăng cao (giá cả)' }
           },
           {
             parts: [
@@ -62267,7 +62841,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '煩', reading: 'はん' },
               { text: '雑', reading: 'ざつ' }
             ],
-            meaning: { en: 'complicated, troublesome', vi: 'phiền phức' }
+            meaning: { en: 'complicated, troublesome', vi: 'rườm rà, phức tạp (thủ tục)' }
           },
           {
             parts: [
@@ -62281,7 +62855,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '煩', reading: 'わずら' },
               { text: 'わしい', reading: 'わしい' }
             ],
-            meaning: { en: 'troublesome, annoying', vi: 'phiền toái' }
+            meaning: { en: 'troublesome, annoying', vi: 'phiền phức, khó chịu (phải bận tâm)' }
           }
         ]
       },
@@ -62295,6 +62869,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '瓦', role: 'radical', radical: 98 }
         ],
         examples: [
+          {
+            parts: [{ text: '瓶', reading: 'びん' }],
+            meaning: { en: 'bottle, jar', vi: 'cái chai, cái lọ' }
+          },
           {
             parts: [
               { text: '花', reading: 'か' },
@@ -62404,7 +62982,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '弊', reading: 'へい' },
               { text: '害', reading: 'がい' }
             ],
-            meaning: { en: 'evil, harmful effect', vi: 'tệ hại' }
+            meaning: { en: 'evil, harmful effect', vi: 'tác hại, tệ nạn' }
           },
           {
             parts: [
@@ -62475,7 +63053,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '災', reading: 'さい' },
               { text: '厄', reading: 'やく' }
             ],
-            meaning: { en: 'disaster, misfortune', vi: 'tai ách' }
+            meaning: { en: 'disaster, misfortune', vi: 'tai ương' }
           },
           {
             parts: [
@@ -62501,7 +63079,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '説', reading: 'せつ' },
               { text: '諭', reading: 'ゆ' }
             ],
-            meaning: { en: 'admonition, persuasion', vi: 'khuyên nhủ' }
+            meaning: {
+              en: 'admonition, persuasion',
+              vi: 'răn dạy, khiển trách (của cấp trên, cảnh sát)'
+            }
           },
           {
             parts: [
@@ -62515,7 +63096,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '諭', reading: 'さと' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to admonish, to persuade', vi: 'khuyên bảo' }
+            meaning: { en: 'to admonish, to persuade', vi: 'khuyên bảo, dạy dỗ (nhẹ nhàng)' }
           }
         ]
       },
@@ -62526,6 +63107,10 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['たつ'],
         parts: [{ char: '立', role: 'radical', radical: 117 }],
         examples: [
+          {
+            parts: [{ text: '竜', reading: 'りゅう' }],
+            meaning: { en: 'dragon', vi: 'con rồng' }
+          },
           {
             parts: [
               { text: '恐', reading: 'きょう' },
@@ -62575,7 +63160,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '咽', reading: 'いん' },
               { text: '喉', reading: 'こう' }
             ],
-            meaning: { en: 'throat', vi: 'yết hầu, cổ họng' }
+            meaning: { en: 'throat', vi: 'họng, yết hầu (thuật ngữ y học)' }
           },
           {
             parts: [
@@ -62604,11 +63189,15 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '唄', reading: 'うた' }],
+            meaning: { en: 'song (folk, traditional)', vi: 'bài hát (dân gian, truyền thống)' }
+          },
+          {
             parts: [
               { text: '小', reading: 'こ' },
               { text: '唄', reading: 'うた' }
             ],
-            meaning: { en: 'ballad, ditty', vi: 'khúc hát ngắn' }
+            meaning: { en: 'ballad, ditty', vi: 'khúc hát ngắn trữ tình (đệm đàn shamisen)' }
           },
           {
             parts: [
@@ -62622,7 +63211,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '端', reading: 'は' },
               { text: '唄', reading: 'うた' }
             ],
-            meaning: { en: 'short lyric song', vi: 'khúc hát nhỏ' }
+            meaning: { en: 'short lyric song', vi: 'khúc hát dân gian ngắn (thời Edo)' }
           }
         ]
       },
@@ -62671,6 +63260,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '喉', reading: 'のど' }],
+            meaning: { en: 'throat', vi: 'cổ họng' }
+          },
+          {
             parts: [
               { text: '喉', reading: 'こう' },
               { text: '頭', reading: 'とう' }
@@ -62682,14 +63275,14 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '喉', reading: 'のど' },
               { text: '元', reading: 'もと' }
             ],
-            meaning: { en: 'throat; critical moment', vi: 'cổ họng; lúc gay cấn' }
+            meaning: { en: 'throat; critical moment', vi: 'phần cổ trước họng; lúc nguy cấp' }
           },
           {
             parts: [
               { text: '喉', reading: 'のど' },
               { text: '仏', reading: 'ぼとけ' }
             ],
-            meaning: { en: "Adam's apple", vi: 'yết hầu' }
+            meaning: { en: "Adam's apple", vi: 'trái cổ (cục yết hầu)' }
           }
         ]
       },
@@ -62719,7 +63312,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '𠮟', reading: 'しっ' },
               { text: '咤', reading: 'た' }
             ],
-            meaning: { en: 'scolding into action', vi: 'quát thúc' }
+            meaning: { en: 'scolding into action', vi: 'quát mắng thúc giục' }
           }
         ]
       },
@@ -62764,11 +63357,15 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '唾', reading: 'つば' }],
+            meaning: { en: 'spit, saliva', vi: 'nước bọt, nước miếng' }
+          },
+          {
             parts: [
               { text: '唾', reading: 'だ' },
               { text: '液', reading: 'えき' }
             ],
-            meaning: { en: 'saliva', vi: 'nước bọt' }
+            meaning: { en: 'saliva', vi: 'nước bọt (thuật ngữ y học)' }
           },
           {
             parts: [
@@ -62801,7 +63398,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '嘲', reading: 'ちょう' },
               { text: '笑', reading: 'しょう' }
             ],
-            meaning: { en: 'ridicule, derision', vi: 'chế nhạo' }
+            meaning: { en: 'ridicule, derision', vi: 'cười nhạo' }
           },
           {
             parts: [
@@ -62849,7 +63446,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '哺', reading: 'ほ' },
               { text: '育', reading: 'いく' }
             ],
-            meaning: { en: 'rearing, nursing', vi: 'nuôi dưỡng' }
+            meaning: { en: 'rearing, nursing', vi: 'cho ăn, nuôi (con non)' }
           }
         ]
       },
@@ -62898,7 +63495,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '風', reading: 'ふ' },
               { text: '呂', reading: 'ろ' }
             ],
-            meaning: { en: 'bath', vi: 'bồn tắm' }
+            meaning: { en: 'bath', vi: 'bồn tắm; việc tắm (ngâm bồn)' }
           },
           {
             parts: [
@@ -62937,7 +63534,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '挨', reading: 'あい' },
               { text: '拶', reading: 'さつ' }
             ],
-            meaning: { en: 'greeting', vi: 'lời chào' }
+            meaning: { en: 'greeting', vi: 'chào hỏi; lời phát biểu (chào mừng)' }
           },
           {
             parts: [
@@ -62965,6 +63562,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['こぶし'],
         parts: [{ char: '手', role: 'radical', radical: 64 }],
         examples: [
+          {
+            parts: [{ text: '拳', reading: 'こぶし' }],
+            meaning: { en: 'fist', vi: 'nắm đấm, nắm tay' }
+          },
           {
             parts: [
               { text: '拳', reading: 'けん' },
@@ -63027,7 +63628,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '拶', reading: 'さつ' },
               { text: '文', reading: 'ぶん' }
             ],
-            meaning: { en: 'greeting message', vi: 'lời chào (văn)' }
+            meaning: { en: 'greeting message', vi: 'đoạn văn chào hỏi (trong thư)' }
           },
           {
             parts: [
@@ -63102,7 +63703,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '拭', reading: 'ぬぐ' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to wipe off', vi: 'lau chùi, xóa' }
+            meaning: { en: 'to wipe off', vi: 'lau đi (mồ hôi, nước mắt); xóa bỏ (nghi ngờ)' }
           }
         ]
       },
@@ -63121,21 +63722,21 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '捕', reading: 'ほ' },
               { text: '捉', reading: 'そく' }
             ],
-            meaning: { en: 'capture, grasp', vi: 'nắm bắt' }
+            meaning: { en: 'capture, grasp', vi: 'bắt được, phát hiện (mục tiêu, tín hiệu)' }
           },
           {
             parts: [
               { text: '捉', reading: 'とら' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to catch, to grasp', vi: 'nắm bắt, hiểu' }
+            meaning: { en: 'to catch, to grasp', vi: 'bắt lấy; nắm bắt (đặc điểm, cơ hội)' }
           },
           {
             parts: [
               { text: '把', reading: 'は' },
               { text: '捉', reading: 'そく' }
             ],
-            meaning: { en: 'grasp, comprehension', vi: 'nắm được' }
+            meaning: { en: 'grasp, comprehension', vi: 'lĩnh hội (ý nghĩa, văn viết)' }
           }
         ]
       },
@@ -63273,7 +63874,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '臆', reading: 'おく' },
               { text: '面', reading: 'めん' }
             ],
-            meaning: { en: 'shame, diffidence', vi: 'sự e ngại' }
+            meaning: {
+              en: 'shame, diffidence',
+              vi: 'vẻ ngượng ngùng (thường nói: không biết ngượng)'
+            }
           }
         ]
       },
@@ -63454,7 +64058,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '配', reading: 'はい' },
               { text: '膳', reading: 'ぜん' }
             ],
-            meaning: { en: 'serving food', vi: 'dọn mâm' }
+            meaning: { en: 'serving food', vi: 'bày, dọn món ăn (ra bàn)' }
           },
           {
             parts: [
@@ -63482,11 +64086,15 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '肉', role: 'radical', radical: 130 }],
         examples: [
           {
+            parts: [{ text: '膝', reading: 'ひざ' }],
+            meaning: { en: 'knee; lap', vi: 'đầu gối; lòng (đùi khi ngồi)' }
+          },
+          {
             parts: [
               { text: '膝', reading: 'ひざ' },
               { text: '頭', reading: 'がしら' }
             ],
-            meaning: { en: 'kneecap', vi: 'đầu gối' }
+            meaning: { en: 'kneecap', vi: 'đầu gối (phần nhô ra)' }
           },
           {
             parts: [
@@ -63515,6 +64123,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '寸', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '肘', reading: 'ひじ' }],
+            meaning: { en: 'elbow', vi: 'khuỷu tay, cùi chỏ' }
+          },
           {
             parts: [
               { text: '肘', reading: 'ひじ' },
@@ -63550,6 +64162,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '劦', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '脇', reading: 'わき' }],
+            meaning: { en: 'armpit; side', vi: 'nách; bên cạnh' }
+          },
           {
             parts: [
               { text: '脇', reading: 'わき' },
@@ -63607,7 +64223,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '荒', reading: 'こう' },
               { text: '淫', reading: 'いん' }
             ],
-            meaning: { en: 'dissipation, debauchery', vi: 'sa đọa' }
+            meaning: { en: 'dissipation, debauchery', vi: 'chìm đắm trong dâm dục' }
           }
         ]
       },
@@ -63626,7 +64242,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '潰', reading: 'つぶ' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to crush, to smash', vi: 'đè bẹp, làm hỏng' }
+            meaning: { en: 'to crush, to smash', vi: 'đè bẹp; giết (thời gian); làm phá sản' }
           },
           {
             parts: [
@@ -63653,7 +64269,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '沙', reading: 'さ' },
               { text: '汰', reading: 'た' }
             ],
-            meaning: { en: 'affair; news; verdict', vi: 'chuyện; tin tức' }
+            meaning: { en: 'affair; news; verdict', vi: 'vụ việc (đến mức ầm ĩ); chỉ thị' }
           },
           {
             parts: [
@@ -63747,7 +64363,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '氾', reading: 'はん' },
               { text: '濫', reading: 'らん' }
             ],
-            meaning: { en: 'flood; overflow', vi: 'tràn ngập, lụt' }
+            meaning: { en: 'flood; overflow', vi: 'nước tràn bờ; tràn lan (thông tin, hàng)' }
           },
           {
             parts: [
@@ -63815,21 +64431,21 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '湧', reading: 'ゆう' },
               { text: '水', reading: 'すい' }
             ],
-            meaning: { en: 'spring water', vi: 'nước suối phun' }
+            meaning: { en: 'spring water', vi: 'nước ngầm chảy ra (mạch nước)' }
           },
           {
             parts: [
               { text: '湧', reading: 'ゆう' },
               { text: '出', reading: 'しゅつ' }
             ],
-            meaning: { en: 'gushing out, welling', vi: 'phun trào' }
+            meaning: { en: 'gushing out, welling', vi: 'tuôn ra (nước, dầu)' }
           },
           {
             parts: [
               { text: '湧', reading: 'わ' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to well up, to gush', vi: 'trào ra, dâng lên' }
+            meaning: { en: 'to well up, to gush', vi: 'trào ra (nước); dâng lên (cảm xúc)' }
           }
         ]
       },
@@ -63949,6 +64565,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '蓋', reading: 'ふた' }],
+            meaning: { en: 'lid, cover', vi: 'cái nắp' }
+          },
+          {
             parts: [
               { text: '頭', reading: 'ず' },
               { text: '蓋', reading: 'がい' },
@@ -63968,7 +64588,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '火', reading: 'ひ' },
               { text: '蓋', reading: 'ぶた' }
             ],
-            meaning: { en: 'start (of a battle)', vi: 'màn mở đầu' }
+            meaning: { en: 'start (of a battle)', vi: 'mở màn (trận đánh, cuộc đua)' }
           }
         ]
       },
@@ -63979,6 +64599,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['くず'],
         parts: [{ char: '艹', role: 'radical', radical: 140 }],
         examples: [
+          {
+            parts: [{ text: '葛', reading: 'くず' }],
+            meaning: { en: 'kudzu', vi: 'cây sắn dây' }
+          },
           {
             parts: [
               { text: '葛', reading: 'かっ' },
@@ -64013,6 +64637,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '芯', reading: 'しん' }],
+            meaning: { en: 'core, wick; pencil lead', vi: 'lõi; ruột (bút chì)' }
+          },
+          {
             parts: [
               { text: '灯', reading: 'とう' },
               { text: '芯', reading: 'しん' }
@@ -64025,7 +64653,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: 'え', reading: 'え' },
               { text: '芯', reading: 'しん' }
             ],
-            meaning: { en: 'refill lead/cartridge', vi: 'ruột thay (bút)' }
+            meaning: { en: 'refill lead, cartridge', vi: 'ruột thay (bút)' }
           },
           {
             parts: [
@@ -64043,6 +64671,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ふじ'],
         parts: [{ char: '艹', role: 'radical', radical: 140 }],
         examples: [
+          {
+            parts: [{ text: '藤', reading: 'ふじ' }],
+            meaning: { en: 'wisteria', vi: 'cây tử đằng, hoa tử đằng' }
+          },
           {
             parts: [
               { text: '藤', reading: 'ふじ' },
@@ -64081,7 +64713,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '隠', reading: 'いん' },
               { text: '蔽', reading: 'ぺい' }
             ],
-            meaning: { en: 'concealment, cover-up', vi: 'che giấu' }
+            meaning: { en: 'concealment, cover-up', vi: 'che giấu, bưng bít (sự thật)' }
           },
           {
             parts: [
@@ -64142,6 +64774,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '藍', reading: 'あい' }],
+            meaning: { en: 'indigo plant', vi: 'cây chàm (để nhuộm)' }
+          },
+          {
             parts: [
               { text: '藍', reading: 'あい' },
               { text: '色', reading: 'いろ' }
@@ -64195,7 +64831,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '俳', reading: 'はい' },
               { text: '諧', reading: 'かい' }
             ],
-            meaning: { en: 'haikai (comic linked verse)', vi: 'thơ hài hước' }
+            meaning: { en: 'haikai (comic linked verse)', vi: 'thơ haikai (thơ liên ngâm vui)' }
           },
           {
             parts: [
@@ -64221,14 +64857,14 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '参', reading: 'さん' },
               { text: '詣', reading: 'けい' }
             ],
-            meaning: { en: 'visiting a shrine/temple', vi: 'đi lễ đền chùa' }
+            meaning: { en: 'visiting a shrine or temple', vi: 'đi lễ đền chùa' }
           },
           {
             parts: [
               { text: '造', reading: 'ぞう' },
               { text: '詣', reading: 'けい' }
             ],
-            meaning: { en: 'scholarship, attainments', vi: 'sự uyên thâm' }
+            meaning: { en: 'scholarship, attainments', vi: 'hiểu biết sâu (về một lĩnh vực)' }
           },
           {
             parts: [
@@ -64254,7 +64890,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '詮', reading: 'せん' },
               { text: '索', reading: 'さく' }
             ],
-            meaning: { en: 'prying, inquiry', vi: 'dò xét' }
+            meaning: { en: 'prying, inquiry', vi: 'tò mò dò hỏi (chuyện người khác)' }
           },
           {
             parts: [
@@ -64324,14 +64960,14 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '諦', reading: 'あきら' },
               { text: 'める', reading: 'める' }
             ],
-            meaning: { en: 'to give up', vi: 'từ bỏ' }
+            meaning: { en: 'to give up', vi: 'từ bỏ, đành bỏ cuộc' }
           },
           {
             parts: [
               { text: '要', reading: 'よう' },
               { text: '諦', reading: 'てい' }
             ],
-            meaning: { en: 'gist, essential point', vi: 'yếu lĩnh' }
+            meaning: { en: 'gist, essential point', vi: 'điểm mấu chốt' }
           }
         ]
       },
@@ -64346,6 +64982,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '謎', reading: 'なぞ' }],
+            meaning: { en: 'riddle; mystery', vi: 'câu đố; điều bí ẩn' }
+          },
+          {
             parts: [
               { text: '謎', reading: 'なぞ' },
               { text: '解', reading: 'と' },
@@ -64358,7 +64998,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '謎', reading: 'なぞ' },
               { text: '謎', reading: 'なぞ' }
             ],
-            meaning: { en: 'riddle, puzzle', vi: 'câu đố' }
+            meaning: { en: 'riddle, puzzle', vi: 'trò đố (câu đố vui)' }
           },
           {
             parts: [
@@ -64413,6 +65053,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '顎', reading: 'あご' }],
+            meaning: { en: 'jaw, chin', vi: 'cằm, hàm' }
+          },
+          {
             parts: [
               { text: '顎', reading: 'がく' },
               { text: '関', reading: 'かん' },
@@ -64444,6 +65088,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '頁', role: 'radical', radical: 181 }],
         examples: [
           {
+            parts: [{ text: '頃', reading: 'ころ' }],
+            meaning: { en: 'time, around (a time)', vi: 'lúc, khoảng (thời gian)' }
+          },
+          {
             parts: [
               { text: '日', reading: 'ひ' },
               { text: '頃', reading: 'ごろ' }
@@ -64462,7 +65110,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '年', reading: 'とし' },
               { text: '頃', reading: 'ごろ' }
             ],
-            meaning: { en: 'marriageable age', vi: 'tuổi cập kê' }
+            meaning: { en: 'marriageable age', vi: 'tuổi cập kê; tầm tuổi' }
           }
         ]
       },
@@ -64525,7 +65173,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '頓', reading: 'とん' },
               { text: '挫', reading: 'ざ' }
             ],
-            meaning: { en: 'setback, standstill', vi: 'đình trệ' }
+            meaning: { en: 'setback, standstill', vi: 'khựng lại giữa chừng, bế tắc' }
           }
         ]
       },
@@ -64540,6 +65188,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '頰', reading: 'ほお' }],
+            meaning: { en: 'cheek', vi: 'má (trên mặt)' }
+          },
+          {
             parts: [
               { text: '頰', reading: 'ほお' },
               { text: '骨', reading: 'ぼね' }
@@ -64552,14 +65204,14 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '張', reading: 'ば' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to stuff cheeks with food', vi: 'nhồm nhoàm nhai' }
+            meaning: { en: 'to stuff cheeks with food', vi: 'nhét đầy miệng (đồ ăn)' }
           },
           {
             parts: [
               { text: '頰', reading: 'ほお' },
               { text: '杖', reading: 'づえ' }
             ],
-            meaning: { en: 'resting chin on hand', vi: 'chống cằm' }
+            meaning: { en: 'resting chin on hand', vi: 'chống má, chống cằm (bằng tay)' }
           }
         ]
       }
@@ -64652,6 +65304,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '柿', reading: 'かき' }],
+            meaning: { en: 'persimmon', vi: 'quả hồng' }
+          },
+          {
             parts: [
               { text: '干', reading: 'ほ' },
               { text: 'し', reading: 'し' },
@@ -64685,6 +65341,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '行', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '桁', reading: 'けた' }],
+            meaning: { en: 'digit; beam', vi: 'hàng (chữ số); xà ngang' }
+          },
           {
             parts: [
               { text: '桁', reading: 'けた' },
@@ -64732,7 +65392,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '梗', reading: 'こう' },
               { text: '概', reading: 'がい' }
             ],
-            meaning: { en: 'outline, synopsis', vi: 'đại cương' }
+            meaning: { en: 'outline, synopsis', vi: 'tóm tắt nội dung (tác phẩm)' }
           }
         ]
       },
@@ -64747,6 +65407,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '柵', reading: 'さく' }],
+            meaning: { en: 'fence, railing', vi: 'hàng rào (cọc, song chắn)' }
+          },
+          {
             parts: [
               { text: '鉄', reading: 'てっ' },
               { text: '柵', reading: 'さく' }
@@ -64758,7 +65422,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '城', reading: 'じょう' },
               { text: '柵', reading: 'さく' }
             ],
-            meaning: { en: 'castle stockade', vi: 'thành lũy' }
+            meaning: { en: 'castle stockade', vi: 'hàng rào gỗ quanh thành' }
           },
           {
             parts: [
@@ -64804,6 +65468,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['まくら'],
         parts: [{ char: '木', role: 'radical', radical: 75 }],
         examples: [
+          {
+            parts: [{ text: '枕', reading: 'まくら' }],
+            meaning: { en: 'pillow', vi: 'cái gối' }
+          },
           {
             parts: [
               { text: '枕', reading: 'まくら' },
@@ -64865,6 +65533,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '箸', reading: 'はし' }],
+            meaning: { en: 'chopsticks', vi: 'đôi đũa' }
+          },
+          {
             parts: [
               { text: '割', reading: 'わ' },
               { text: 'り', reading: 'り' },
@@ -64899,6 +65571,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '籠', reading: 'かご' }],
+            meaning: { en: 'basket, cage', vi: 'cái giỏ, cái lồng' }
+          },
+          {
             parts: [
               { text: '鳥', reading: 'とり' },
               { text: '籠', reading: 'かご' }
@@ -64910,14 +65586,17 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '籠', reading: 'ろう' },
               { text: '城', reading: 'じょう' }
             ],
-            meaning: { en: 'holding a castle under siege', vi: 'cố thủ' }
+            meaning: {
+              en: 'holding a castle under siege',
+              vi: 'cố thủ trong thành; ở lì trong nhà'
+            }
           },
           {
             parts: [
               { text: '灯', reading: 'とう' },
               { text: '籠', reading: 'ろう' }
             ],
-            meaning: { en: 'garden/stone lantern', vi: 'đèn lồng đá' }
+            meaning: { en: 'garden or stone lantern', vi: 'đèn lồng đá (trong vườn, chùa)' }
           }
         ]
       }
@@ -64977,7 +65656,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '危', reading: 'き' },
               { text: '惧', reading: 'ぐ' }
             ],
-            meaning: { en: 'fear, misgivings', vi: 'lo ngại' }
+            meaning: { en: 'fear, misgivings', vi: 'lo sợ (điều xấu xảy ra)' }
           },
           {
             parts: [
@@ -65020,7 +65699,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '憬', reading: 'あこが' },
               { text: 'れ', reading: 'れ' }
             ],
-            meaning: { en: 'yearning, adoration', vi: 'sự ngưỡng mộ' }
+            meaning: { en: 'yearning, adoration', vi: 'niềm mơ ước (cách viết hiếm)' }
           }
         ]
       },
@@ -65181,7 +65860,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '白', reading: 'はく' },
               { text: '眉', reading: 'び' }
             ],
-            meaning: { en: 'the best, finest', vi: 'xuất sắc nhất' }
+            meaning: { en: 'the best, finest', vi: 'người, vật xuất sắc nhất (trong nhóm)' }
           }
         ]
       },
@@ -65200,7 +65879,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '親', reading: 'しん' },
               { text: '睦', reading: 'ぼく' }
             ],
-            meaning: { en: 'friendship, fellowship', vi: 'thân mật, giao hảo' }
+            meaning: { en: 'friendship, fellowship', vi: 'giao lưu thân thiện' }
           },
           {
             parts: [
@@ -65233,7 +65912,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '明', reading: 'めい' },
               { text: '瞭', reading: 'りょう' }
             ],
-            meaning: { en: 'clear, distinct', vi: 'rõ ràng' }
+            meaning: { en: 'clear, distinct', vi: 'rõ ràng, dễ hiểu (lời nói, chữ)' }
           },
           {
             parts: [
@@ -65271,6 +65950,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '金', role: 'radical', radical: 167 }],
         examples: [
           {
+            parts: [{ text: '釜', reading: 'かま' }],
+            meaning: { en: 'iron pot (for rice)', vi: 'nồi lớn (nấu cơm)' }
+          },
+          {
             parts: [
               { text: '茶', reading: 'ちゃ' },
               { text: '釜', reading: 'がま' }
@@ -65304,6 +65987,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '兼', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '鎌', reading: 'かま' }],
+            meaning: { en: 'sickle', vi: 'cái liềm' }
+          },
           {
             parts: [
               { text: '鎌', reading: 'かま' },
@@ -65371,11 +66058,15 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '鍵', reading: 'かぎ' }],
+            meaning: { en: 'key; clue', vi: 'chìa khóa; mấu chốt' }
+          },
+          {
             parts: [
               { text: '鍵', reading: 'けん' },
               { text: '盤', reading: 'ばん' }
             ],
-            meaning: { en: 'keyboard', vi: 'bàn phím' }
+            meaning: { en: 'keyboard', vi: 'bàn phím (đàn piano, máy tính)' }
           },
           {
             parts: [
@@ -65440,6 +66131,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '鍋', reading: 'なべ' }],
+            meaning: { en: 'pot, pan', vi: 'cái nồi' }
+          },
+          {
             parts: [
               { text: '土', reading: 'ど' },
               { text: '鍋', reading: 'なべ' }
@@ -65478,7 +66173,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '貼', reading: 'ちょう' },
               { text: '付', reading: 'ふ' }
             ],
-            meaning: { en: 'affixing, pasting', vi: 'dán vào' }
+            meaning: { en: 'affixing, pasting', vi: 'dán (ảnh, văn bản), đính kèm' }
           },
           {
             parts: [
@@ -65546,7 +66241,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '貪', reading: 'どん' },
               { text: '欲', reading: 'よく' }
             ],
-            meaning: { en: 'greed, avarice', vi: 'tham lam' }
+            meaning: { en: 'greed, avarice', vi: 'tham lam; khao khát (học hỏi)' }
           },
           {
             parts: [
@@ -65619,6 +66314,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '奄', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '俺', reading: 'おれ' }],
+            meaning: { en: 'I, me (male, rough)', vi: 'tôi, tao (nam giới, suồng sã)' }
+          },
           {
             parts: [
               { text: '俺', reading: 'おれ' },
@@ -65752,7 +66451,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '伴', reading: 'はん' },
               { text: '侶', reading: 'りょ' }
             ],
-            meaning: { en: 'companion, spouse', vi: 'bạn đời' }
+            meaning: { en: 'companion, spouse', vi: 'bạn đời; người đồng hành' }
           },
           {
             parts: [
@@ -65885,7 +66584,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '傷', reading: 'きず' },
               { text: '痕', reading: 'あと' }
             ],
-            meaning: { en: 'scar', vi: 'vết sẹo' }
+            meaning: { en: 'scar', vi: 'vết sẹo (để lại sau vết thương)' }
           }
         ]
       },
@@ -66052,7 +66751,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '旦', reading: 'だん' },
               { text: '那', reading: 'な' }
             ],
-            meaning: { en: 'husband; master', vi: 'ông chủ; chồng' }
+            meaning: { en: 'husband; master', vi: 'chồng (của mình); ông chủ (cách gọi)' }
           }
         ]
       },
@@ -66104,14 +66803,14 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '愛', reading: 'あい' },
               { text: '玩', reading: 'がん' }
             ],
-            meaning: { en: 'cherishing, pet', vi: 'nâng niu' }
+            meaning: { en: 'cherishing, pet', vi: 'nuôi làm cảnh, nâng niu (vật nuôi)' }
           },
           {
             parts: [
               { text: '玩', reading: 'がん' },
               { text: '味', reading: 'み' }
             ],
-            meaning: { en: 'appreciation, savoring', vi: 'thưởng thức, ngẫm' }
+            meaning: { en: 'appreciation, savoring', vi: 'nghiền ngẫm (ý nghĩa)' }
           }
         ]
       },
@@ -66137,7 +66836,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '双', reading: 'そう' },
               { text: '璧', reading: 'へき' }
             ],
-            meaning: { en: 'two matchless things', vi: 'song bích (đôi tuyệt vời)' }
+            meaning: { en: 'two matchless things', vi: 'hai người, vật xuất sắc ngang nhau' }
           },
           {
             parts: [
@@ -66173,7 +66872,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '玻', reading: 'は' },
               { text: '璃', reading: 'り' }
             ],
-            meaning: { en: 'crystal, glass', vi: 'pha lê' }
+            meaning: { en: 'crystal, glass', vi: 'thủy tinh, pha lê (văn cổ)' }
           }
         ]
       },
@@ -66216,14 +66915,14 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '斑', reading: 'はん' },
               { text: '点', reading: 'てん' }
             ],
-            meaning: { en: 'spot, speckle', vi: 'đốm' }
+            meaning: { en: 'spot, speckle', vi: 'chấm, đốm nhỏ' }
           },
           {
             parts: [
               { text: '斑', reading: 'はん' },
               { text: '紋', reading: 'もん' }
             ],
-            meaning: { en: 'spots, mottling', vi: 'vằn, đốm' }
+            meaning: { en: 'spots, mottling', vi: 'hoa văn vằn, đốm (trên da thú)' }
           },
           {
             parts: [
@@ -66247,21 +66946,21 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '采', reading: 'さい' },
               { text: '配', reading: 'はい' }
             ],
-            meaning: { en: 'command, direction', vi: 'chỉ huy, điều khiển' }
+            meaning: { en: 'command, direction', vi: 'chỉ đạo, điều hành' }
           },
           {
             parts: [
               { text: '喝', reading: 'かっ' },
               { text: '采', reading: 'さい' }
             ],
-            meaning: { en: 'applause, cheers', vi: 'tán thưởng' }
+            meaning: { en: 'applause, cheers', vi: 'vỗ tay tán thưởng, reo hò' }
           },
           {
             parts: [
               { text: '風', reading: 'ふう' },
               { text: '采', reading: 'さい' }
             ],
-            meaning: { en: 'appearance, bearing', vi: 'phong thái' }
+            meaning: { en: 'appearance, bearing', vi: 'dáng vẻ bề ngoài' }
           }
         ]
       }
@@ -66292,7 +66991,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '閉', reading: 'へい' },
               { text: '塞', reading: 'そく' }
             ],
-            meaning: { en: 'blockage, obstruction', vi: 'bế tắc' }
+            meaning: { en: 'blockage, obstruction', vi: 'tắc nghẽn; bế tắc (tình hình)' }
           },
           {
             parts: [
@@ -66319,7 +67018,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '堆', reading: 'たい' },
               { text: '積', reading: 'せき' }
             ],
-            meaning: { en: 'accumulation, deposit', vi: 'bồi tích' }
+            meaning: { en: 'accumulation, deposit', vi: 'chồng chất, bồi tụ (đất cát)' }
           },
           {
             parts: [
@@ -66353,7 +67052,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '補', reading: 'ほ' },
               { text: '塡', reading: 'てん' }
             ],
-            meaning: { en: 'compensation, filling', vi: 'bù đắp' }
+            meaning: { en: 'compensation, filling', vi: 'bù vào (chỗ thiếu hụt tiền)' }
           },
           {
             parts: [
@@ -66367,7 +67066,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '充', reading: 'じゅう' },
               { text: '塡', reading: 'てん' }
             ],
-            meaning: { en: 'filling up, packing', vi: 'lấp đầy' }
+            meaning: { en: 'filling up, packing', vi: 'nạp, bơm đầy (khí, chất)' }
           }
         ]
       },
@@ -66425,7 +67124,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '崩', reading: 'くず' },
               { text: 'れ', reading: 'れ' }
             ],
-            meaning: { en: 'landslide', vi: 'lở đất' }
+            meaning: { en: 'landslide', vi: 'sạt lở vách núi' }
           }
         ]
       },
@@ -66470,6 +67169,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '蜂', reading: 'はち' }],
+            meaning: { en: 'bee, wasp', vi: 'con ong' }
+          },
+          {
             parts: [
               { text: '蜂', reading: 'はち' },
               { text: '蜜', reading: 'みつ' }
@@ -66500,6 +67203,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '虫', role: 'radical', radical: 142 }],
         examples: [
           {
+            parts: [{ text: '蜜', reading: 'みつ' }],
+            meaning: { en: 'nectar; honey', vi: 'mật (của hoa, ong)' }
+          },
+          {
             parts: [
               { text: '蜜', reading: 'みつ' },
               { text: '月', reading: 'げつ' }
@@ -66527,7 +67234,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '畏', reading: 'い' },
               { text: '敬', reading: 'けい' }
             ],
-            meaning: { en: 'reverence, awe', vi: 'kính nể' }
+            meaning: { en: 'reverence, awe', vi: 'kính sợ, tôn kính' }
           },
           {
             parts: [
@@ -66593,6 +67300,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '由', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '袖', reading: 'そで' }],
+            meaning: { en: 'sleeve', vi: 'tay áo' }
+          },
           {
             parts: [
               { text: '半', reading: 'はん' },
@@ -66662,14 +67373,17 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '破', reading: 'は' },
               { text: '綻', reading: 'たん' }
             ],
-            meaning: { en: 'failure, bankruptcy', vi: 'phá sản, đổ vỡ' }
+            meaning: { en: 'failure, bankruptcy', vi: 'đổ vỡ (kinh doanh, kế hoạch, hôn nhân)' }
           },
           {
             parts: [
               { text: '綻', reading: 'ほころ' },
               { text: 'びる', reading: 'びる' }
             ],
-            meaning: { en: 'to come apart; to smile', vi: 'sờn ra; hé nở' }
+            meaning: {
+              en: 'to come apart; to begin to bloom',
+              vi: 'bung chỉ (đường may); hé nở (hoa)'
+            }
           },
           {
             parts: [
@@ -66711,7 +67425,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '巧', reading: 'こう' },
               { text: '緻', reading: 'ち' }
             ],
-            meaning: { en: 'elaborate, exquisite', vi: 'tinh xảo' }
+            meaning: { en: 'elaborate, exquisite', vi: 'khéo léo tỉ mỉ (văn viết)' }
           }
         ]
       },
@@ -66727,7 +67441,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '羞', reading: 'しゅう' },
               { text: '恥', reading: 'ち' }
             ],
-            meaning: { en: 'shame, bashfulness', vi: 'xấu hổ' }
+            meaning: { en: 'shame, bashfulness', vi: 'sự xấu hổ, ngượng ngùng' }
           },
           {
             parts: [
@@ -66765,7 +67479,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '羨', reading: 'うらや' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to envy', vi: 'ghen tị' }
+            meaning: { en: 'to envy', vi: 'thèm muốn, ghen tị (với điều người khác có)' }
           },
           {
             parts: [
@@ -66831,7 +67545,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '凄', reading: 'せい' },
               { text: '絶', reading: 'ぜつ' }
             ],
-            meaning: { en: 'lurid, extreme', vi: 'khốc liệt' }
+            meaning: { en: 'lurid, extreme', vi: 'thảm khốc, rùng rợn' }
           },
           {
             parts: [
@@ -66930,7 +67644,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '餌', reading: 'え' },
               { text: '食', reading: 'じき' }
             ],
-            meaning: { en: 'prey, victim', vi: 'mồi ngon' }
+            meaning: { en: 'prey, victim', vi: 'con mồi, nạn nhân' }
           },
           {
             parts: [
@@ -66994,14 +67708,14 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '醒', reading: 'せい' },
               { text: '剤', reading: 'ざい' }
             ],
-            meaning: { en: 'stimulant drug', vi: 'chất kích thích' }
+            meaning: { en: 'stimulant drug', vi: 'ma túy đá (chất kích thích)' }
           },
           {
             parts: [
               { text: '醒', reading: 'さ' },
               { text: 'める', reading: 'める' }
             ],
-            meaning: { en: 'to sober up, to awaken', vi: 'tỉnh ra' }
+            meaning: { en: 'to sober up, to awaken', vi: 'tỉnh rượu, tỉnh mộng' }
           }
         ]
       },
@@ -67161,6 +67875,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '臼', role: 'radical', radical: 134 }],
         examples: [
           {
+            parts: [{ text: '臼', reading: 'うす' }],
+            meaning: { en: 'mortar (for pounding)', vi: 'cái cối' }
+          },
+          {
             parts: [
               { text: '石', reading: 'いし' },
               { text: '臼', reading: 'うす' }
@@ -67236,7 +67954,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '蹴', reading: 'しゅう' },
               { text: '球', reading: 'きゅう' }
             ],
-            meaning: { en: 'football, soccer', vi: 'bóng đá' }
+            meaning: { en: 'football, soccer', vi: 'bóng đá (từ cũ)' }
           },
           {
             parts: [
@@ -67310,7 +68028,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '遡', reading: 'そ' },
               { text: '上', reading: 'じょう' }
             ],
-            meaning: { en: 'going upstream', vi: 'ngược dòng' }
+            meaning: { en: 'going upstream', vi: 'bơi ngược dòng (cá hồi)' }
           },
           {
             parts: [
@@ -67336,14 +68054,14 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '謙', reading: 'けん' },
               { text: '遜', reading: 'そん' }
             ],
-            meaning: { en: 'modesty, humility', vi: 'khiêm tốn' }
+            meaning: { en: 'modesty, humility', vi: 'khiêm nhường (tự hạ mình khi được khen)' }
           },
           {
             parts: [
               { text: '不', reading: 'ふ' },
               { text: '遜', reading: 'そん' }
             ],
-            meaning: { en: 'insolence, arrogance', vi: 'ngạo mạn' }
+            meaning: { en: 'insolence, arrogance', vi: 'xấc xược, vô lễ' }
           },
           {
             parts: [
@@ -67399,7 +68117,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         examples: [
           {
             parts: [{ text: '駒', reading: 'こま' }],
-            meaning: { en: 'chess/shogi piece', vi: 'quân cờ' }
+            meaning: { en: 'chess or shogi piece', vi: 'quân cờ' }
           },
           {
             parts: [
@@ -67414,7 +68132,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: 'ち', reading: 'ち' },
               { text: '駒', reading: 'ごま' }
             ],
-            meaning: { en: 'available pieces/resources', vi: 'nguồn lực sẵn có' }
+            meaning: {
+              en: 'available pieces, resources',
+              vi: 'quân cờ trong tay; nguồn lực sẵn có'
+            }
           }
         ]
       },
@@ -67551,7 +68272,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '宛', reading: 'あて' },
               { text: '先', reading: 'さき' }
             ],
-            meaning: { en: 'destination, address', vi: 'nơi nhận' }
+            meaning: { en: 'destination, address', vi: 'địa chỉ người nhận' }
           },
           {
             parts: [
@@ -67581,7 +68302,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '語', reading: 'ご' },
               { text: '彙', reading: 'い' }
             ],
-            meaning: { en: 'vocabulary', vi: 'từ vựng' }
+            meaning: { en: 'vocabulary', vi: 'từ vựng (vốn từ của một ngôn ngữ, một người)' }
           },
           {
             parts: [
@@ -67589,7 +68310,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '彙', reading: 'い' },
               { text: '力', reading: 'りょく' }
             ],
-            meaning: { en: 'vocabulary size', vi: 'vốn từ' }
+            meaning: { en: 'vocabulary size', vi: 'khả năng dùng từ, vốn từ' }
           },
           {
             parts: [
@@ -67612,7 +68333,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '憂', reading: 'ゆう' },
               { text: '鬱', reading: 'うつ' }
             ],
-            meaning: { en: 'depression, melancholy', vi: 'u uất' }
+            meaning: { en: 'depression, melancholy', vi: 'chán nản, nặng nề (tâm trạng)' }
           },
           {
             parts: [
@@ -67668,6 +68389,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '瓦', role: 'radical', radical: 98 }],
         examples: [
           {
+            parts: [{ text: '瓦', reading: 'かわら' }],
+            meaning: { en: 'roof tile', vi: 'viên ngói' }
+          },
+          {
             parts: [
               { text: '瓦', reading: 'かわら' },
               { text: '屋', reading: 'や' },
@@ -67706,7 +68431,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '遺', reading: 'い' },
               { text: '骸', reading: 'がい' }
             ],
-            meaning: { en: 'remains, corpse', vi: 'di hài' }
+            meaning: { en: 'remains, corpse', vi: 'thi hài, di hài' }
           },
           {
             parts: [
@@ -67720,7 +68445,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '形', reading: 'けい' },
               { text: '骸', reading: 'がい' }
             ],
-            meaning: { en: 'mere shell, framework', vi: 'hình hài trống rỗng' }
+            meaning: { en: 'mere shell, framework', vi: 'cái vỏ rỗng (chỉ còn hình thức)' }
           }
         ]
       },
@@ -67769,7 +68494,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '毀', reading: 'き' },
               { text: '損', reading: 'そん' }
             ],
-            meaning: { en: 'damage, defamation', vi: 'hủy hoại' }
+            meaning: { en: 'damage, defamation', vi: 'làm tổn hại (danh dự, tài sản)' }
           },
           {
             parts: [
@@ -67864,7 +68589,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '稽', reading: 'けい' },
               { text: '古', reading: 'こ' }
             ],
-            meaning: { en: 'practice, training', vi: 'luyện tập' }
+            meaning: { en: 'practice, training', vi: 'luyện tập (võ, đàn, nghệ thuật)' }
           },
           {
             parts: [
@@ -67898,6 +68623,10 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['すき'],
         parts: [{ char: '阝', role: 'radical', radical: 170 }],
         examples: [
+          {
+            parts: [{ text: '隙', reading: 'すき' }],
+            meaning: { en: 'gap; unguarded moment', vi: 'sơ hở; lúc rảnh' }
+          },
           {
             parts: [
               { text: '隙', reading: 'すき' },
@@ -67966,7 +68695,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '古', reading: 'こ' },
               { text: '刹', reading: 'さつ' }
             ],
-            meaning: { en: 'ancient temple', vi: 'cổ tự' }
+            meaning: { en: 'ancient temple', vi: 'ngôi chùa cổ' }
           },
           {
             parts: [
@@ -67980,7 +68709,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '刹', reading: 'せつ' },
               { text: '那', reading: 'な' }
             ],
-            meaning: { en: 'moment, instant', vi: 'sát na, khoảnh khắc' }
+            meaning: { en: 'moment, instant', vi: 'khoảnh khắc, tích tắc' }
           }
         ]
       },
@@ -68073,7 +68802,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '外', reading: 'がい' },
               { text: '戚', reading: 'せき' }
             ],
-            meaning: { en: 'maternal relatives', vi: 'ngoại thích' }
+            meaning: { en: 'maternal relatives', vi: 'họ hàng bên ngoại (của vua)' }
           }
         ]
       },
@@ -68135,7 +68864,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '推', reading: 'すい' },
               { text: '戴', reading: 'たい' }
             ],
-            meaning: { en: 'supporting (as a leader)', vi: 'suy tôn' }
+            meaning: { en: 'supporting (as a leader)', vi: 'tôn lên làm (lãnh đạo)' }
           }
         ]
       },
@@ -68162,7 +68891,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '生', reading: 'なま' },
               { text: '爪', reading: 'づめ' }
             ],
-            meaning: { en: 'live nail (quick)', vi: 'móng sống' }
+            meaning: { en: 'live nail (quick)', vi: 'móng tay còn nguyên (trên ngón)' }
           }
         ]
       },
@@ -68306,14 +69035,14 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '容', reading: 'よう' },
               { text: '貌', reading: 'ぼう' }
             ],
-            meaning: { en: 'looks, features', vi: 'dung mạo' }
+            meaning: { en: 'looks, features', vi: 'dung mạo, nét mặt' }
           },
           {
             parts: [
               { text: '全', reading: 'ぜん' },
               { text: '貌', reading: 'ぼう' }
             ],
-            meaning: { en: 'full picture, whole aspect', vi: 'toàn cảnh' }
+            meaning: { en: 'full picture, whole aspect', vi: 'toàn bộ sự thật (vụ việc)' }
           },
           {
             parts: [
@@ -68339,7 +69068,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '勃', reading: 'ぼっ' },
               { text: '発', reading: 'ぱつ' }
             ],
-            meaning: { en: 'outbreak, sudden occurrence', vi: 'bùng nổ' }
+            meaning: { en: 'outbreak, sudden occurrence', vi: 'bùng nổ (chiến tranh, sự cố)' }
           },
           {
             parts: [
@@ -68440,7 +69169,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '暗', reading: 'くら' },
               { text: '闇', reading: 'やみ' }
             ],
-            meaning: { en: 'pitch darkness', vi: 'tối om' }
+            meaning: { en: 'pitch darkness', vi: 'chỗ tối om, bóng tối dày đặc' }
           },
           {
             parts: [
@@ -68533,7 +69262,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '山', reading: 'さん' },
               { text: '麓', reading: 'ろく' }
             ],
-            meaning: { en: 'foot of a mountain', vi: 'sơn lộc' }
+            meaning: { en: 'mountain foot area', vi: 'vùng chân núi' }
           },
           {
             parts: [
