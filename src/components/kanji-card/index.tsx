@@ -10,7 +10,7 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { kanjiPartsAskText, kanjiReadingsAskContext } from '@/features/flashcards/study-menu.ts';
 import {
   capitalizeHanViet,
-  formatKunReading,
+  formatKunReadings,
   formatRadicalComponentMeaning,
   formatRadicalMeaning,
   splitKanjiMeaning,
@@ -413,7 +413,7 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
               {KANJI_SHOW_ON_KUN_READINGS && entry.kunyomi.length > 0 && (
                 <ReadingRow
                   label={t('kanji.kunReading')}
-                  readings={entry.kunyomi.map(formatKunReading)}
+                  readings={formatKunReadings(entry.kunyomi)}
                 />
               )}
             </Box>
