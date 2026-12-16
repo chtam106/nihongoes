@@ -19973,6 +19973,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '情', reading: 'じょう' }],
+            meaning: { en: 'feeling, affection, sympathy', vi: 'tình cảm, lòng thương người' }
+          },
+          {
             parts: [
               { text: '感', reading: 'かん' },
               { text: '情', reading: 'じょう' }
@@ -20008,6 +20012,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '生', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '性', reading: 'せい' }],
+            meaning: { en: 'sex, gender; nature', vi: 'giới tính; bản tính, bản chất' }
+          },
           {
             parts: [
               { text: '性', reading: 'せい' },
@@ -20053,7 +20061,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '快', reading: 'かい' },
               { text: '晴', reading: 'せい' }
             ],
-            meaning: { en: 'clear, fine weather', vi: 'trời quang đãng' }
+            meaning: { en: 'clear, fine weather', vi: 'trời nắng ráo, không một gợn mây' }
           },
           {
             parts: [
@@ -20087,7 +20095,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '応', reading: 'おう' },
               { text: '用', reading: 'よう' }
             ],
-            meaning: { en: 'application, putting to use', vi: 'ứng dụng' }
+            meaning: {
+              en: 'application, putting to use',
+              vi: 'ứng dụng (kiến thức vào thực tế), vận dụng'
+            }
           },
           {
             parts: [
@@ -20114,7 +20125,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: 'れ', reading: 'れ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to get used to', vi: 'quen với' }
+            meaning: { en: 'to get used to', vi: 'quen (với việc gì), thích nghi' }
           },
           {
             parts: [
@@ -20143,11 +20154,18 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '志', reading: 'こころざし' }],
+            meaning: { en: 'ambition, aspiration, resolve', vi: 'chí hướng, hoài bão' }
+          },
+          {
             parts: [
               { text: '志', reading: 'こころざ' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to aspire, set one’s mind on', vi: 'nuôi chí, hướng tới' }
+            meaning: {
+              en: "to aspire, set one's mind on",
+              vi: 'lập chí, quyết chí theo đuổi (nghề, mục tiêu)'
+            }
           },
           {
             parts: [
@@ -20161,7 +20179,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '志', reading: 'し' },
               { text: '望', reading: 'ぼう' }
             ],
-            meaning: { en: 'aspiration, wish (of choice)', vi: 'nguyện vọng' }
+            meaning: {
+              en: 'aspiration, wish (of choice)',
+              vi: 'nguyện vọng (chọn trường, chọn nghề)'
+            }
           }
         ]
       },
@@ -20209,7 +20230,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '迷', reading: 'まよ' },
               { text: 'う', reading: 'う' }
             ],
-            meaning: { en: 'to get lost, to hesitate', vi: 'lạc; phân vân' }
+            meaning: { en: 'to get lost, to hesitate', vi: 'lạc đường; phân vân, do dự' }
           },
           {
             parts: [
@@ -20234,6 +20255,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['ゆめ'],
         parts: [{ char: '夕', role: 'radical', radical: 36 }],
         examples: [
+          {
+            parts: [{ text: '夢', reading: 'ゆめ' }],
+            meaning: { en: 'dream', vi: 'giấc mơ, ước mơ' }
+          },
           {
             parts: [
               { text: '初', reading: 'はつ' },
@@ -20425,14 +20450,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '経', reading: 'けい' },
               { text: '営', reading: 'えい' }
             ],
-            meaning: { en: 'management', vi: 'quản lý, kinh doanh' }
+            meaning: { en: 'management', vi: 'điều hành, quản lý (công ty, cửa hàng)' }
           },
           {
             parts: [
               { text: '営', reading: 'いとな' },
               { text: 'む', reading: 'む' }
             ],
-            meaning: { en: 'to run, to conduct', vi: 'điều hành, tiến hành' }
+            meaning: { en: 'to run, to conduct', vi: 'điều hành, kinh doanh (cửa hàng, nghề)' }
           }
         ]
       },
@@ -20465,7 +20490,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '消', reading: 'しょう' },
               { text: '費', reading: 'ひ' }
             ],
-            meaning: { en: 'consumption', vi: 'tiêu thụ' }
+            meaning: { en: 'consumption', vi: 'tiêu dùng, tiêu thụ' }
           }
         ]
       },
@@ -20513,6 +20538,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '貝', role: 'radical', radical: 154 }
         ],
         examples: [
+          {
+            parts: [{ text: '賞', reading: 'しょう' }],
+            meaning: { en: 'prize, award', vi: 'giải thưởng' }
+          },
           {
             parts: [
               { text: '賞', reading: 'しょう' },
@@ -20596,7 +20625,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '永', reading: 'なが' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'long, everlasting', vi: 'dài lâu' }
+            meaning: { en: 'long, everlasting', vi: 'lâu dài (thời gian)' }
           }
         ]
       },
@@ -20648,7 +20677,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '混', reading: 'こん' },
               { text: '雑', reading: 'ざつ' }
             ],
-            meaning: { en: 'congestion, crowding', vi: 'đông đúc, hỗn tạp' }
+            meaning: { en: 'congestion, crowding', vi: 'đông nghẹt, chen chúc (người, xe)' }
           },
           {
             parts: [
@@ -20707,14 +20736,17 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '減', reading: 'げん' },
               { text: '少', reading: 'しょう' }
             ],
-            meaning: { en: 'decrease, reduction', vi: 'giảm thiểu' }
+            meaning: { en: 'decrease, reduction', vi: 'sự giảm, sụt giảm (số lượng)' }
           },
           {
             parts: [
               { text: '加', reading: 'か' },
               { text: '減', reading: 'げん' }
             ],
-            meaning: { en: 'degree, adjustment', vi: 'mức độ, sự điều chỉnh' }
+            meaning: {
+              en: 'degree, adjustment',
+              vi: 'sự điều chỉnh cho vừa (lượng, độ nóng); mức độ'
+            }
           },
           {
             parts: [
@@ -20747,14 +20779,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '観', reading: 'かん' },
               { text: '測', reading: 'そく' }
             ],
-            meaning: { en: 'observation', vi: 'quan trắc' }
+            meaning: { en: 'observation', vi: 'quan sát, đo đạc (thời tiết, thiên văn)' }
           },
           {
             parts: [
               { text: '測', reading: 'はか' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to measure', vi: 'đo' }
+            meaning: { en: 'to measure', vi: 'đo (độ dài, nhiệt độ, độ sâu)' }
           }
         ]
       },
@@ -20906,7 +20938,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '構', reading: 'こう' },
               { text: '成', reading: 'せい' }
             ],
-            meaning: { en: 'composition, makeup', vi: 'cấu thành' }
+            meaning: { en: 'composition, makeup', vi: 'thành phần, cách cấu thành (bố cục)' }
           },
           {
             parts: [
@@ -20946,7 +20978,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '築', reading: 'きず' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to build up, to establish', vi: 'gây dựng' }
+            meaning: {
+              en: 'to build up, to establish',
+              vi: 'xây dựng, gây dựng (quan hệ, sự nghiệp)'
+            }
           }
         ]
       },
@@ -21092,6 +21127,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '綿', reading: 'わた' }],
+            meaning: { en: 'cotton (raw), cotton wadding', vi: 'bông (sợi bông thô, bông gòn)' }
+          },
+          {
             parts: [
               { text: '木', reading: 'も' },
               { text: '綿', reading: 'めん' }
@@ -21125,6 +21164,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '銅', reading: 'どう' }],
+            meaning: { en: 'copper', vi: 'đồng (kim loại)' }
+          },
+          {
             parts: [
               { text: '銅', reading: 'どう' },
               { text: '像', reading: 'ぞう' }
@@ -21136,7 +21179,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '青', reading: 'せい' },
               { text: '銅', reading: 'どう' }
             ],
-            meaning: { en: 'bronze', vi: 'đồng thau' }
+            meaning: { en: 'bronze', vi: 'đồng thanh (hợp kim đồng và thiếc)' }
           },
           {
             parts: [
@@ -21191,6 +21234,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '粉', reading: 'こな' }],
+            meaning: { en: 'powder, flour', vi: 'bột' }
+          },
+          {
             parts: [
               { text: '粉', reading: 'こな' },
               { text: '薬', reading: 'ぐすり' }
@@ -21244,7 +21291,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '基', reading: 'き' },
               { text: '準', reading: 'じゅん' }
             ],
-            meaning: { en: 'standard, criterion', vi: 'chuẩn mực' }
+            meaning: {
+              en: 'standard, criterion',
+              vi: 'tiêu chuẩn, mức chuẩn (để so sánh, đánh giá)'
+            }
           }
         ]
       },
@@ -21263,7 +21313,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '定', reading: 'じょう' },
               { text: '規', reading: 'ぎ' }
             ],
-            meaning: { en: 'ruler (tool)', vi: 'cây thước' }
+            meaning: { en: 'ruler (tool)', vi: 'thước kẻ' }
           },
           {
             parts: [
@@ -21299,7 +21349,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '点', reading: 'てん' },
               { text: '検', reading: 'けん' }
             ],
-            meaning: { en: 'check-up, inspection', vi: 'kiểm điểm, rà soát' }
+            meaning: {
+              en: 'check-up, inspection',
+              vi: 'kiểm tra định kỳ, rà soát (máy móc, thiết bị)'
+            }
           }
         ]
       },
@@ -21399,6 +21452,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '質', reading: 'しつ' }],
+            meaning: { en: 'quality', vi: 'chất lượng, phẩm chất' }
+          },
+          {
             parts: [
               { text: '質', reading: 'しつ' },
               { text: '問', reading: 'もん' }
@@ -21444,7 +21501,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '修', reading: 'おさ' },
               { text: 'める', reading: 'める' }
             ],
-            meaning: { en: 'to master, to cultivate', vi: 'tu dưỡng, học được' }
+            meaning: { en: 'to master, to cultivate', vi: 'học thành, tu dưỡng (học vấn, đạo đức)' }
           }
         ]
       },
@@ -21463,7 +21520,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '記', reading: 'き' },
               { text: '述', reading: 'じゅつ' }
             ],
-            meaning: { en: 'description, statement', vi: 'ghi chép, thuật' }
+            meaning: { en: 'description, statement', vi: 'sự mô tả, trình bày bằng văn bản' }
           },
           {
             parts: [
@@ -21589,7 +21646,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '移', reading: 'い' },
               { text: '動', reading: 'どう' }
             ],
-            meaning: { en: 'movement, shift', vi: 'di động, di chuyển' }
+            meaning: { en: 'movement, shift', vi: 'sự di chuyển (chỗ, vị trí)' }
           },
           {
             parts: [
@@ -21603,7 +21660,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '移', reading: 'うつ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to move, to shift', vi: 'dời chỗ, chuyển' }
+            meaning: { en: 'to move, to shift', vi: 'chuyển (chỗ, nhà), dời sang' }
           }
         ]
       },
@@ -21636,7 +21693,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '過', reading: 'す' },
               { text: 'ぎる', reading: 'ぎる' }
             ],
-            meaning: { en: 'to pass, to exceed', vi: 'trôi qua, quá' }
+            meaning: { en: 'to pass, to exceed', vi: 'đi qua, trôi qua; quá (mức)' }
           }
         ]
       },
@@ -21650,6 +21707,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '屰', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '逆', reading: 'ぎゃく' }],
+            meaning: { en: 'the reverse, the opposite', vi: 'sự ngược lại, điều trái ngược' }
+          },
           {
             parts: [
               { text: '逆', reading: 'ぎゃく' },
@@ -21722,7 +21783,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '断', reading: 'だん' },
               { text: '定', reading: 'てい' }
             ],
-            meaning: { en: 'conclusion, assertion', vi: 'khẳng định' }
+            meaning: { en: 'conclusion, assertion', vi: 'khẳng định chắc chắn, kết luận dứt khoát' }
           },
           {
             parts: [
@@ -21762,7 +21823,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '張', reading: 'は' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to stretch, to spread', vi: 'căng, giăng' }
+            meaning: { en: 'to stretch, to spread', vi: 'căng, giăng (dây, lều)' }
           }
         ]
       },
@@ -21788,7 +21849,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '停', reading: 'てい' },
               { text: '車', reading: 'しゃ' }
             ],
-            meaning: { en: 'stopping a vehicle', vi: 'đỗ xe, dừng xe' }
+            meaning: { en: 'stopping a vehicle', vi: 'dừng xe, dừng tàu (tạm thời)' }
           },
           {
             parts: [
@@ -21821,7 +21882,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '提', reading: 'てい' },
               { text: '案', reading: 'あん' }
             ],
-            meaning: { en: 'proposal', vi: 'đề án' }
+            meaning: { en: 'proposal', vi: 'đề xuất, đề nghị (ý kiến)' }
           }
         ]
       },
@@ -21881,7 +21942,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '保', reading: 'ほ' },
               { text: '護', reading: 'ご' }
             ],
-            meaning: { en: 'protection', vi: 'bảo hộ' }
+            meaning: { en: 'protection', vi: 'bảo vệ, bảo hộ (người, động vật, môi trường)' }
           },
           {
             parts: [
@@ -21895,7 +21956,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '弁', reading: 'べん' },
               { text: '護', reading: 'ご' }
             ],
-            meaning: { en: 'legal defense', vi: 'biện hộ' }
+            meaning: { en: 'legal defense', vi: 'bào chữa, biện hộ (trước tòa)' }
           }
         ]
       },
@@ -21940,7 +22001,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '防', reading: 'ぼう' },
               { text: '止', reading: 'し' }
             ],
-            meaning: { en: 'prevention', vi: 'ngăn chặn' }
+            meaning: { en: 'prevention', vi: 'ngăn ngừa (tai nạn, sự cố)' }
           },
           {
             parts: [
@@ -21954,7 +22015,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '防', reading: 'ふせ' },
               { text: 'ぐ', reading: 'ぐ' }
             ],
-            meaning: { en: 'to prevent, to defend', vi: 'ngăn, phòng' }
+            meaning: { en: 'to prevent, to defend', vi: 'ngăn ngừa, phòng tránh' }
           }
         ]
       },
@@ -21973,7 +22034,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '武', reading: 'ぶ' },
               { text: '士', reading: 'し' }
             ],
-            meaning: { en: 'samurai, warrior', vi: 'võ sĩ' }
+            meaning: { en: 'samurai, warrior', vi: 'samurai, võ sĩ (Nhật thời xưa)' }
           },
           {
             parts: [
@@ -22007,14 +22068,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '事', reading: 'じ' },
               { text: '務', reading: 'む' }
             ],
-            meaning: { en: 'office work, clerical', vi: 'sự vụ, hành chính' }
+            meaning: { en: 'office work, clerical', vi: 'công việc văn phòng, hành chính' }
           },
           {
             parts: [
               { text: '務', reading: 'つと' },
               { text: 'める', reading: 'める' }
             ],
-            meaning: { en: 'to serve (a role)', vi: 'đảm nhiệm' }
+            meaning: { en: 'to serve (a role)', vi: 'đảm nhiệm (vai trò, chức vụ)' }
           }
         ]
       },
@@ -22133,7 +22194,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '効', reading: 'き' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to take effect, to work', vi: 'có tác dụng' }
+            meaning: { en: 'to take effect, to work', vi: 'có tác dụng, có hiệu nghiệm (thuốc)' }
           }
         ]
       },
@@ -22148,6 +22209,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '判', reading: 'はん' }],
+            meaning: { en: 'seal, stamp (personal seal)', vi: 'con dấu (con dấu cá nhân)' }
+          },
+          {
             parts: [
               { text: '判', reading: 'はん' },
               { text: '断', reading: 'だん' }
@@ -22159,7 +22224,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '判', reading: 'はん' },
               { text: '定', reading: 'てい' }
             ],
-            meaning: { en: 'judgment, verdict', vi: 'phán định' }
+            meaning: {
+              en: 'judgment, verdict',
+              vi: 'phán quyết, xác định (thắng thua, đạt hay không)'
+            }
           },
           {
             parts: [
@@ -22223,7 +22291,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '農', reading: 'のう' },
               { text: '耕', reading: 'こう' }
             ],
-            meaning: { en: 'agriculture, tillage', vi: 'nông canh' }
+            meaning: { en: 'agriculture, tillage', vi: 'việc cày cấy, làm nông' }
           },
           {
             parts: [
@@ -22245,6 +22313,13 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '境', reading: 'さかい' }],
+            meaning: {
+              en: 'border, boundary (between two areas)',
+              vi: 'ranh giới, chỗ giáp ranh (giữa hai vùng)'
+            }
+          },
+          {
             parts: [
               { text: '国', reading: 'こっ' },
               { text: '境', reading: 'きょう' }
@@ -22256,7 +22331,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '境', reading: 'きょう' },
               { text: '界', reading: 'かい' }
             ],
-            meaning: { en: 'boundary', vi: 'ranh giới' }
+            meaning: { en: 'boundary', vi: 'đường ranh giới (đất đai, lĩnh vực)' }
           }
         ]
       },
@@ -22348,7 +22423,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '居', reading: 'い' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to be (present), to exist', vi: 'có mặt, ở' }
+            meaning: { en: 'to be (present), to exist', vi: 'ở, có mặt (người, động vật)' }
           }
         ]
       },
@@ -22407,7 +22482,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '導', reading: 'どう' },
               { text: '入', reading: 'にゅう' }
             ],
-            meaning: { en: 'introduction, adoption', vi: 'đưa vào, áp dụng' }
+            meaning: {
+              en: 'introduction, adoption',
+              vi: 'đưa vào sử dụng, áp dụng (hệ thống, công nghệ)'
+            }
           },
           {
             parts: [
@@ -22463,7 +22541,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '所', reading: 'しょ' },
               { text: '属', reading: 'ぞく' }
             ],
-            meaning: { en: 'belonging (to a group)', vi: 'trực thuộc' }
+            meaning: { en: 'belonging (to a group)', vi: 'trực thuộc, là thành viên (của tổ chức)' }
           },
           {
             parts: [
@@ -22492,6 +22570,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '損', reading: 'そん' }],
+            meaning: { en: 'loss, disadvantage', vi: 'sự lỗ, sự thiệt thòi' }
+          },
+          {
             parts: [
               { text: '損', reading: 'そん' },
               { text: '害', reading: 'がい' }
@@ -22510,7 +22592,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '破', reading: 'は' },
               { text: '損', reading: 'そん' }
             ],
-            meaning: { en: 'breakage, damage', vi: 'hư hỏng' }
+            meaning: { en: 'breakage, damage', vi: 'hư hỏng, bể vỡ (đồ vật)' }
           }
         ]
       },
@@ -22563,7 +22645,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '賃', reading: 'ちん' },
               { text: '貸', reading: 'たい' }
             ],
-            meaning: { en: 'lease, rental', vi: 'cho thuê' }
+            meaning: { en: 'lease, rental', vi: 'việc cho thuê (nhà, phòng)' }
           },
           {
             parts: [
@@ -22603,7 +22685,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '貯', reading: 'ちょ' },
               { text: '水', reading: 'すい' }
             ],
-            meaning: { en: 'water storage', vi: 'trữ nước' }
+            meaning: { en: 'water storage', vi: 'việc trữ nước (hồ, bể chứa)' }
           }
         ]
       },
@@ -22691,7 +22773,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '資', reading: 'し' },
               { text: '料', reading: 'りょう' }
             ],
-            meaning: { en: 'materials, data', vi: 'tư liệu' }
+            meaning: { en: 'materials, data', vi: 'tài liệu, tư liệu' }
           },
           {
             parts: [
@@ -22717,7 +22799,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '物', reading: 'ぶっ' },
               { text: '価', reading: 'か' }
             ],
-            meaning: { en: 'commodity prices', vi: 'vật giá' }
+            meaning: { en: 'commodity prices', vi: 'giá cả hàng hóa, vật giá' }
           },
           {
             parts: [
@@ -22750,7 +22832,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '保', reading: 'ほ' },
               { text: '証', reading: 'しょう' }
             ],
-            meaning: { en: 'guarantee', vi: 'bảo chứng, bảo hành' }
+            meaning: { en: 'guarantee', vi: 'bảo đảm, bảo hành' }
           }
         ]
       },
@@ -22766,7 +22848,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '支', reading: 'し' },
               { text: '持', reading: 'じ' }
             ],
-            meaning: { en: 'support, backing', vi: 'ủng hộ' }
+            meaning: { en: 'support, backing', vi: 'sự ủng hộ (ý kiến, chính đảng)' }
           },
           {
             parts: [
@@ -22792,6 +22874,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '巾', role: 'radical', radical: 50 }],
         examples: [
           {
+            parts: [{ text: '布', reading: 'ぬの' }],
+            meaning: { en: 'cloth', vi: 'vải, mảnh vải' }
+          },
+          {
             parts: [
               { text: '分', reading: 'ぶん' },
               { text: '布', reading: 'ぷ' }
@@ -22803,14 +22889,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '毛', reading: 'もう' },
               { text: '布', reading: 'ふ' }
             ],
-            meaning: { en: 'blanket', vi: 'chăn (len)' }
+            meaning: { en: 'blanket', vi: 'chăn, mền (len)' }
           },
           {
             parts: [
               { text: '布', reading: 'ぬの' },
               { text: '地', reading: 'じ' }
             ],
-            meaning: { en: 'cloth, fabric', vi: 'vải vóc' }
+            meaning: { en: 'cloth, fabric', vi: 'chất vải, vải để may (quần áo)' }
           }
         ]
       },
@@ -22824,6 +22910,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '頁', role: 'radical', radical: 181 }
         ],
         examples: [
+          {
+            parts: [{ text: '額', reading: 'ひたい' }],
+            meaning: { en: 'forehead', vi: 'cái trán' }
+          },
           {
             parts: [
               { text: '金', reading: 'きん' },
@@ -22863,11 +22953,18 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         parts: [{ char: '女', role: 'radical', radical: 38 }],
         examples: [
           {
+            parts: [{ text: '妻', reading: 'つま' }],
+            meaning: { en: '(my) wife', vi: 'vợ tôi' }
+          },
+          {
             parts: [
               { text: '夫', reading: 'ふ' },
               { text: '妻', reading: 'さい' }
             ],
-            meaning: { en: 'husband and wife', vi: 'vợ chồng' }
+            meaning: {
+              en: 'husband and wife (formal)',
+              vi: 'vợ chồng (cách nói trang trọng, dùng sau họ tên)'
+            }
           },
           {
             parts: [
@@ -22881,7 +22978,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '人', reading: 'ひと' },
               { text: '妻', reading: 'づま' }
             ],
-            meaning: { en: 'married woman', vi: 'người có chồng' }
+            meaning: { en: 'married woman', vi: 'người phụ nữ đã có chồng' }
           }
         ]
       },
@@ -22900,7 +22997,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '婦', reading: 'ふ' },
               { text: '人', reading: 'じん' }
             ],
-            meaning: { en: 'lady, woman', vi: 'phụ nữ' }
+            meaning: { en: 'lady, woman', vi: 'phụ nữ, quý bà (lịch sự)' }
           },
           {
             parts: [
@@ -22933,7 +23030,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '祖', reading: 'そ' },
               { text: '父', reading: 'ふ' }
             ],
-            meaning: { en: 'grandfather', vi: 'ông (nội, ngoại)' }
+            meaning: { en: 'grandfather', vi: 'ông tôi (nội hoặc ngoại)' }
           },
           {
             parts: [
@@ -23020,7 +23117,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '似', reading: 'に' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to resemble', vi: 'giống' }
+            meaning: { en: 'to resemble', vi: 'giống (ai, cái gì)' }
           },
           {
             parts: [
@@ -23061,7 +23158,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '一', reading: 'いっ' },
               { text: '個', reading: 'こ' }
             ],
-            meaning: { en: 'one (item)', vi: 'một cái' }
+            meaning: { en: 'one (item)', vi: 'một cái, một chiếc (đồ vật nhỏ)' }
           }
         ]
       },
@@ -23087,7 +23184,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '保', reading: 'たも' },
               { text: 'つ', reading: 'つ' }
             ],
-            meaning: { en: 'to keep, to maintain', vi: 'duy trì, giữ' }
+            meaning: { en: 'to keep, to maintain', vi: 'duy trì, giữ (trạng thái)' }
           }
         ]
       },
@@ -23113,7 +23210,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '職', reading: 'しょく' },
               { text: '員', reading: 'いん' }
             ],
-            meaning: { en: 'staff member', vi: 'nhân viên' }
+            meaning: { en: 'staff member', vi: 'nhân viên, cán bộ (cơ quan, trường học)' }
           }
         ]
       },
@@ -23132,7 +23229,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '校', reading: 'こう' },
               { text: '舎', reading: 'しゃ' }
             ],
-            meaning: { en: 'school building', vi: 'toà nhà trường học' }
+            meaning: { en: 'school building', vi: 'tòa nhà trường học' }
           },
           {
             parts: [
@@ -23146,7 +23243,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '駅', reading: 'えき' },
               { text: '舎', reading: 'しゃ' }
             ],
-            meaning: { en: 'station building', vi: 'nhà ga' }
+            meaning: { en: 'station building', vi: 'tòa nhà ga' }
           }
         ]
       }
@@ -23170,7 +23267,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '犯', reading: 'はん' },
               { text: '罪', reading: 'ざい' }
             ],
-            meaning: { en: 'crime', vi: 'tội phạm' }
+            meaning: { en: 'crime', vi: 'tội ác, hành vi phạm tội' }
           },
           {
             parts: [
@@ -23184,7 +23281,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '犯', reading: 'おか' },
               { text: 'す', reading: 'す' }
             ],
-            meaning: { en: 'to commit, to violate', vi: 'phạm, vi phạm' }
+            meaning: { en: 'to commit, to violate', vi: 'phạm (tội, lỗi), vi phạm (luật)' }
           }
         ]
       },
@@ -23198,6 +23295,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '非', role: 'semantic' }
         ],
         examples: [
+          {
+            parts: [{ text: '罪', reading: 'つみ' }],
+            meaning: { en: 'sin, crime, guilt', vi: 'tội, tội lỗi' }
+          },
           {
             parts: [
               { text: '有', reading: 'ゆう' },
@@ -23229,7 +23330,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '災', reading: 'さい' },
               { text: '害', reading: 'がい' }
             ],
-            meaning: { en: 'disaster, damage', vi: 'thiên tai, tai họa' }
+            meaning: { en: 'disaster, damage', vi: 'thảm họa, tai họa (thiên tai, tai nạn lớn)' }
           },
           {
             parts: [
@@ -23243,7 +23344,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '天', reading: 'てん' },
               { text: '災', reading: 'さい' }
             ],
-            meaning: { en: 'natural disaster', vi: 'thiên tai' }
+            meaning: { en: 'natural disaster', vi: 'thiên tai (do tự nhiên gây ra)' }
           }
         ]
       },
@@ -23259,7 +23360,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '殺', reading: 'さつ' },
               { text: '人', reading: 'じん' }
             ],
-            meaning: { en: 'murder', vi: 'giết người' }
+            meaning: { en: 'murder', vi: 'vụ giết người, tội giết người' }
           },
           {
             parts: [
@@ -23284,6 +23385,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [{ char: '毋', role: 'radical', radical: 80 }],
         examples: [
+          {
+            parts: [{ text: '毒', reading: 'どく' }],
+            meaning: { en: 'poison', vi: 'chất độc' }
+          },
           {
             parts: [
               { text: '毒', reading: 'どく' },
@@ -23329,7 +23434,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '破', reading: 'やぶ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to tear, to break', vi: 'xé, phá' }
+            meaning: { en: 'to tear, to break', vi: 'xé rách, phá vỡ; phá (kỷ lục, lời hứa)' }
           }
         ]
       },
@@ -23374,7 +23479,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '気', reading: 'き' },
               { text: '圧', reading: 'あつ' }
             ],
-            meaning: { en: 'atmospheric pressure', vi: 'khí áp' }
+            meaning: { en: 'atmospheric pressure', vi: 'áp suất không khí, khí áp' }
           },
           {
             parts: [
@@ -23407,7 +23512,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '救', reading: 'きゅう' },
               { text: '助', reading: 'じょ' }
             ],
-            meaning: { en: 'rescue', vi: 'cứu trợ' }
+            meaning: { en: 'rescue', vi: 'cứu hộ, cứu nạn' }
           },
           {
             parts: [
@@ -23447,14 +23552,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '限', reading: 'げん' },
               { text: '界', reading: 'かい' }
             ],
-            meaning: { en: 'limit, boundary', vi: 'giới hạn' }
+            meaning: { en: 'limit, boundary', vi: 'giới hạn (sức chịu đựng, khả năng)' }
           },
           {
             parts: [
               { text: '限', reading: 'かぎ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to limit, to restrict', vi: 'giới hạn' }
+            meaning: { en: 'to limit, to restrict', vi: 'giới hạn, chỉ (trong phạm vi)' }
           }
         ]
       }
@@ -23481,7 +23586,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '招', reading: 'しょう' },
               { text: '待', reading: 'たい' }
             ],
-            meaning: { en: 'invitation', vi: 'mời (dự tiệc)' }
+            meaning: { en: 'invitation', vi: 'lời mời, sự mời (dự tiệc, sự kiện)' }
           },
           {
             parts: [
@@ -23541,7 +23646,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '接', reading: 'せつ' },
               { text: '続', reading: 'ぞく' }
             ],
-            meaning: { en: 'connection', vi: 'kết nối' }
+            meaning: { en: 'connection', vi: 'sự kết nối, nối (mạng, thiết bị, chuyến tàu)' }
           },
           {
             parts: [
@@ -23581,7 +23686,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '採', reading: 'と' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to pick, to take', vi: 'hái, lấy' }
+            meaning: { en: 'to pick, to take', vi: 'hái (rau quả), thu lượm' }
           }
         ]
       },
@@ -23614,7 +23719,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '設', reading: 'もう' },
               { text: 'ける', reading: 'ける' }
             ],
-            meaning: { en: 'to set up, to establish', vi: 'lập ra, đặt' }
+            meaning: { en: 'to set up, to establish', vi: 'lập ra, bố trí (chỗ ngồi, quy định)' }
           }
         ]
       },
@@ -23647,7 +23752,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '絶', reading: 'た' },
               { text: 'える', reading: 'える' }
             ],
-            meaning: { en: 'to die out, to cease', vi: 'dứt, tuyệt chủng' }
+            meaning: { en: 'to die out, to cease', vi: 'dứt, mất hẳn, tuyệt diệt' }
           }
         ]
       },
@@ -23695,6 +23800,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '像', reading: 'ぞう' }],
+            meaning: { en: 'statue', vi: 'bức tượng' }
+          },
+          {
             parts: [
               { text: '想', reading: 'そう' },
               { text: '像', reading: 'ぞう' }
@@ -23706,7 +23815,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '画', reading: 'が' },
               { text: '像', reading: 'ぞう' }
             ],
-            meaning: { en: 'image (picture)', vi: 'hình ảnh' }
+            meaning: { en: 'image (picture)', vi: 'hình ảnh (ảnh trên máy, màn hình)' }
           }
         ]
       },
@@ -23739,7 +23848,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '精', reading: 'せい' },
               { text: '算', reading: 'さん' }
             ],
-            meaning: { en: 'exact settlement (of fare)', vi: 'thanh toán bù trừ' }
+            meaning: {
+              en: 'exact settlement (of fare)',
+              vi: 'trả phần tiền vé còn thiếu, quyết toán'
+            }
           }
         ]
       },
@@ -23806,7 +23918,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '法', reading: 'ほう' },
               { text: '則', reading: 'そく' }
             ],
-            meaning: { en: 'law (of nature)', vi: 'định luật' }
+            meaning: { en: 'law (of nature)', vi: 'định luật, quy luật (tự nhiên)' }
           }
         ]
       },
@@ -23839,7 +23951,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '条', reading: 'じょう' },
               { text: '文', reading: 'ぶん' }
             ],
-            meaning: { en: 'text of a provision', vi: 'điều văn' }
+            meaning: { en: 'text of a provision', vi: 'văn bản điều khoản (luật, hiệp ước)' }
           }
         ]
       },
@@ -23854,11 +23966,15 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '件', reading: 'けん' }],
+            meaning: { en: 'matter, affair (the one mentioned)', vi: 'việc, chuyện (đã nhắc tới)' }
+          },
+          {
             parts: [
               { text: '事', reading: 'じ' },
               { text: '件', reading: 'けん' }
             ],
-            meaning: { en: 'incident, case', vi: 'vụ việc' }
+            meaning: { en: 'incident, case', vi: 'vụ án, sự vụ (tội phạm, tai nạn)' }
           },
           {
             parts: [
@@ -23884,7 +24000,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '合', reading: 'ごう' },
               { text: '格', reading: 'かく' }
             ],
-            meaning: { en: 'passing (an exam)', vi: 'đỗ, hợp cách' }
+            meaning: { en: 'passing (an exam)', vi: 'thi đỗ, đạt (kỳ thi)' }
           },
           {
             parts: [
@@ -23917,7 +24033,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '確', reading: 'たし' },
               { text: 'か', reading: 'か' }
             ],
-            meaning: { en: 'certain, sure', vi: 'chắc chắn' }
+            meaning: { en: 'certain, sure', vi: 'chắc chắn; hình như (nhớ không rõ)' }
           }
         ]
       },
@@ -23944,14 +24060,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '理', reading: 'り' },
               { text: '解', reading: 'かい' }
             ],
-            meaning: { en: 'understanding', vi: 'lý giải, hiểu' }
+            meaning: { en: 'understanding', vi: 'sự hiểu, thấu hiểu' }
           },
           {
             parts: [
               { text: '解', reading: 'と' },
               { text: 'く', reading: 'く' }
             ],
-            meaning: { en: 'to solve, to untie', vi: 'giải, cởi' }
+            meaning: { en: 'to solve, to untie', vi: 'giải (bài toán), cởi (nút buộc)' }
           }
         ]
       },
@@ -23970,14 +24086,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '適', reading: 'てき' },
               { text: '当', reading: 'とう' }
             ],
-            meaning: { en: 'suitable, appropriate', vi: 'thích đáng' }
+            meaning: { en: 'suitable, appropriate', vi: 'thích hợp; qua loa, tùy tiện (khẩu ngữ)' }
           },
           {
             parts: [
               { text: '適', reading: 'てき' },
               { text: '切', reading: 'せつ' }
             ],
-            meaning: { en: 'appropriate, proper', vi: 'thích hợp' }
+            meaning: { en: 'appropriate, proper', vi: 'thích hợp, đúng mực' }
           },
           {
             parts: [
@@ -24043,14 +24159,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '貿', reading: 'ぼう' },
               { text: '易', reading: 'えき' }
             ],
-            meaning: { en: 'trade', vi: 'mậu dịch' }
+            meaning: { en: 'trade', vi: 'thương mại quốc tế, mậu dịch' }
           },
           {
             parts: [
               { text: '易', reading: 'やさ' },
               { text: 'しい', reading: 'しい' }
             ],
-            meaning: { en: 'easy, plain', vi: 'dễ' }
+            meaning: { en: 'easy, plain', vi: 'dễ, dễ hiểu (bài, câu hỏi)' }
           }
         ]
       },
@@ -24136,6 +24252,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '桜', reading: 'さくら' }],
+            meaning: { en: 'cherry tree, cherry blossom', vi: 'cây hoa anh đào, hoa anh đào' }
+          },
+          {
             parts: [
               { text: '桜', reading: 'さくら' },
               { text: '色', reading: 'いろ' }
@@ -24147,7 +24267,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '夜', reading: 'よ' },
               { text: '桜', reading: 'ざくら' }
             ],
-            meaning: { en: 'cherry blossoms at night', vi: 'ngắm anh đào đêm' }
+            meaning: { en: 'cherry blossoms at night', vi: 'hoa anh đào về đêm (ngắm ban đêm)' }
           },
           {
             parts: [
@@ -24155,7 +24275,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '前', reading: 'ぜん' },
               { text: '線', reading: 'せん' }
             ],
-            meaning: { en: 'cherry-blossom front', vi: 'đường ranh hoa nở' }
+            meaning: {
+              en: 'cherry-blossom front',
+              vi: 'đường hoa anh đào nở (dịch dần theo mùa trên bản đồ)'
+            }
           }
         ]
       },
@@ -24166,6 +24289,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: ['みき'],
         parts: [{ char: '干', role: 'radical', radical: 51 }],
         examples: [
+          {
+            parts: [{ text: '幹', reading: 'みき' }],
+            meaning: { en: 'tree trunk', vi: 'thân cây' }
+          },
           {
             parts: [
               { text: '新', reading: 'しん' },
@@ -24179,7 +24306,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '幹', reading: 'かん' },
               { text: '部', reading: 'ぶ' }
             ],
-            meaning: { en: 'executive, cadre', vi: 'cán bộ, ban lãnh đạo' }
+            meaning: { en: 'executive, cadre', vi: 'ban lãnh đạo, cán bộ chủ chốt' }
           },
           {
             parts: [
@@ -24200,6 +24327,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '支', role: 'phonetic' }
         ],
         examples: [
+          {
+            parts: [{ text: '枝', reading: 'えだ' }],
+            meaning: { en: 'branch (of a tree)', vi: 'cành cây' }
+          },
           {
             parts: [
               { text: '枝', reading: 'えだ' },
@@ -24239,7 +24370,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '酸', reading: 'さん' },
               { text: '素', reading: 'そ' }
             ],
-            meaning: { en: 'oxygen', vi: 'oxy' }
+            meaning: { en: 'oxygen', vi: 'khí oxy' }
           },
           {
             parts: [
@@ -24382,7 +24513,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '単', reading: 'たん' },
               { text: '独', reading: 'どく' }
             ],
-            meaning: { en: 'single, sole', vi: 'đơn độc' }
+            meaning: { en: 'single, sole', vi: 'một mình, đơn lẻ (không có ai cùng)' }
           }
         ]
       },
@@ -24393,6 +24524,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [{ char: '肉', role: 'radical', radical: 130 }],
         examples: [
+          {
+            parts: [{ text: '能', reading: 'のう' }],
+            meaning: { en: 'Noh (classical Japanese theater)', vi: 'kịch Nō (kịch cổ điển Nhật)' }
+          },
           {
             parts: [
               { text: '能', reading: 'のう' },
@@ -24449,6 +24584,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [{ char: '肉', role: 'radical', radical: 130 }],
         examples: [
+          {
+            parts: [{ text: '脈', reading: 'みゃく' }],
+            meaning: { en: 'pulse', vi: 'mạch đập' }
+          },
           {
             parts: [
               { text: '山', reading: 'さん' },
@@ -24599,6 +24738,13 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '技', reading: 'わざ' }],
+            meaning: {
+              en: 'technique, move (in sports)',
+              vi: 'kỹ thuật, đòn, miếng (trong võ, thể thao)'
+            }
+          },
+          {
             parts: [
               { text: '技', reading: 'ぎ' },
               { text: '術', reading: 'じゅつ' }
@@ -24666,7 +24812,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '復', reading: 'ふっ' },
               { text: '興', reading: 'こう' }
             ],
-            meaning: { en: 'revival, reconstruction', vi: 'phục hưng' }
+            meaning: { en: 'revival, reconstruction', vi: 'khôi phục, tái thiết (sau thảm họa)' }
           }
         ]
       },
@@ -24707,11 +24853,15 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '得', reading: 'とく' }],
+            meaning: { en: 'profit, advantage', vi: 'lợi, có lời (trái với lỗ)' }
+          },
+          {
             parts: [
               { text: '得', reading: 'とく' },
               { text: '意', reading: 'い' }
             ],
-            meaning: { en: 'proud, one\u2019s forte', vi: 'sở trường, đắc ý' }
+            meaning: { en: "proud, one's forte", vi: 'sở trường, đắc ý' }
           },
           {
             parts: [
@@ -24744,14 +24894,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '常', reading: 'じょう' },
               { text: '識', reading: 'しき' }
             ],
-            meaning: { en: 'common sense', vi: 'thường thức' }
+            meaning: { en: 'common sense', vi: 'lẽ thường, hiểu biết thông thường' }
           },
           {
             parts: [
               { text: '日', reading: 'にち' },
               { text: '常', reading: 'じょう' }
             ],
-            meaning: { en: 'everyday, daily', vi: 'thường nhật' }
+            meaning: { en: 'everyday, daily', vi: 'đời thường, hằng ngày' }
           }
         ]
       },
@@ -24765,6 +24915,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         kunyomi: [],
         parts: [{ char: '豕', role: 'radical', radical: 152 }],
         examples: [
+          {
+            parts: [{ text: '象', reading: 'ぞう' }],
+            meaning: { en: 'elephant', vi: 'con voi' }
+          },
           {
             parts: [
               { text: '子', reading: 'こ' },
@@ -24808,7 +24962,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '比', reading: 'ひ' },
               { text: '例', reading: 'れい' }
             ],
-            meaning: { en: 'proportion', vi: 'tỉ lệ' }
+            meaning: { en: 'proportion', vi: 'tỉ lệ thuận, sự tăng giảm theo tỉ lệ' }
           },
           {
             parts: [
@@ -24894,7 +25048,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '容', reading: 'よう' },
               { text: '器', reading: 'き' }
             ],
-            meaning: { en: 'container', vi: 'vật chứa' }
+            meaning: { en: 'container', vi: 'đồ đựng, hộp đựng' }
           }
         ]
       },
@@ -24920,7 +25074,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '略', reading: 'りゃく' },
               { text: '図', reading: 'ず' }
             ],
-            meaning: { en: 'rough sketch', vi: 'lược đồ' }
+            meaning: { en: 'rough sketch', vi: 'sơ đồ vẽ phác (đường đi)' }
           }
         ]
       },
@@ -24936,7 +25090,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '設', reading: 'せつ' },
               { text: '備', reading: 'び' }
             ],
-            meaning: { en: 'equipment, facilities', vi: 'thiết bị' }
+            meaning: { en: 'equipment, facilities', vi: 'trang thiết bị, cơ sở vật chất' }
           },
           {
             parts: [
@@ -25002,7 +25156,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '集', reading: 'しゅう' },
               { text: '団', reading: 'だん' }
             ],
-            meaning: { en: 'group, mass', vi: 'tập đoàn, nhóm' }
+            meaning: { en: 'group, mass', vi: 'nhóm, tập thể (đông người)' }
           },
           {
             parts: [
@@ -25061,14 +25215,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '貧', reading: 'びん' },
               { text: '乏', reading: 'ぼう' }
             ],
-            meaning: { en: 'poverty, scarcity', vi: 'bần cùng, túng thiếu' }
+            meaning: { en: 'poverty, scarcity', vi: 'nghèo, túng thiếu (khẩu ngữ)' }
           },
           {
             parts: [
               { text: '貧', reading: 'まず' },
               { text: 'しい', reading: 'しい' }
             ],
-            meaning: { en: 'poor', vi: 'nghèo' }
+            meaning: { en: 'poor', vi: 'nghèo, nghèo nàn' }
           }
         ]
       }
@@ -25109,7 +25263,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '初', reading: 'しょ' },
               { text: '版', reading: 'はん' }
             ],
-            meaning: { en: 'first edition', vi: 'bản in đầu' }
+            meaning: { en: 'first edition', vi: 'ấn bản đầu tiên, bản in lần đầu' }
           }
         ]
       },
@@ -25128,14 +25282,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '刊', reading: 'かん' },
               { text: '行', reading: 'こう' }
             ],
-            meaning: { en: 'publication', vi: 'ấn hành' }
+            meaning: { en: 'publication', vi: 'xuất bản, phát hành (sách, tạp chí)' }
           },
           {
             parts: [
               { text: '週', reading: 'しゅう' },
               { text: '刊', reading: 'かん' }
             ],
-            meaning: { en: 'weekly (publication)', vi: 'tuần san' }
+            meaning: { en: 'weekly (publication)', vi: 'tuần san, tạp chí ra hằng tuần' }
           },
           {
             parts: [
@@ -25158,7 +25312,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '史', reading: 'し' },
               { text: '料', reading: 'りょう' }
             ],
-            meaning: { en: 'historical materials', vi: 'sử liệu' }
+            meaning: { en: 'historical materials', vi: 'tư liệu lịch sử' }
           },
           {
             parts: [
@@ -25185,7 +25339,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '状', reading: 'じょう' },
               { text: '態', reading: 'たい' }
             ],
-            meaning: { en: 'condition, state', vi: 'trạng thái' }
+            meaning: { en: 'condition, state', vi: 'trạng thái, tình trạng' }
           },
           {
             parts: [
@@ -25215,7 +25369,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '指', reading: 'し' },
               { text: '示', reading: 'じ' }
             ],
-            meaning: { en: 'instruction, directions', vi: 'chỉ thị' }
+            meaning: {
+              en: 'instruction, directions',
+              vi: 'chỉ thị, hướng dẫn (cho người khác làm)'
+            }
           },
           {
             parts: [
@@ -25304,7 +25461,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '審', reading: 'しん' },
               { text: '査', reading: 'さ' }
             ],
-            meaning: { en: 'screening, review', vi: 'thẩm tra' }
+            meaning: { en: 'screening, review', vi: 'xét duyệt, thẩm định (hồ sơ, bài dự thi)' }
           }
         ]
       },
@@ -25387,7 +25544,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: 'げ', reading: 'げ' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to tell, to inform', vi: 'báo, mách' }
+            meaning: { en: 'to tell, to inform', vi: 'báo cho biết, thông báo (văn viết)' }
           }
         ]
       }
@@ -25444,14 +25601,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '持', reading: 'じ' },
               { text: '久', reading: 'きゅう' }
             ],
-            meaning: { en: 'endurance, persistence', vi: 'bền bỉ, trì cửu' }
+            meaning: { en: 'endurance, persistence', vi: 'sức bền, sự bền bỉ (lâu dài)' }
           },
           {
             parts: [
               { text: '久', reading: 'ひさ' },
               { text: 'しぶり', reading: 'しぶり' }
             ],
-            meaning: { en: 'after a long time', vi: 'lâu rồi mới (gặp)' }
+            meaning: { en: 'after a long time', vi: 'lâu lắm mới (gặp lại, làm lại)' }
           }
         ]
       },
@@ -25477,14 +25634,14 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '新', reading: 'しん' },
               { text: '旧', reading: 'きゅう' }
             ],
-            meaning: { en: 'new and old', vi: 'mới cũ' }
+            meaning: { en: 'new and old', vi: 'cái mới và cái cũ' }
           },
           {
             parts: [
               { text: '復', reading: 'ふっ' },
               { text: '旧', reading: 'きゅう' }
             ],
-            meaning: { en: 'restoration', vi: 'khôi phục (như cũ)' }
+            meaning: { en: 'restoration', vi: 'khôi phục như cũ (đường sá, điện nước)' }
           }
         ]
       },
@@ -25503,7 +25660,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '禁', reading: 'きん' },
               { text: '止', reading: 'し' }
             ],
-            meaning: { en: 'prohibition', vi: 'cấm chỉ' }
+            meaning: { en: 'prohibition', vi: 'sự cấm, nghiêm cấm' }
           },
           {
             parts: [
@@ -25533,21 +25690,21 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '厚', reading: 'こう' },
               { text: '意', reading: 'い' }
             ],
-            meaning: { en: 'kindness, courtesy', vi: 'hảo ý, thịnh tình' }
+            meaning: { en: 'kindness, courtesy', vi: 'lòng tốt, thịnh tình (của người khác)' }
           },
           {
             parts: [
               { text: '温', reading: 'おん' },
               { text: '厚', reading: 'こう' }
             ],
-            meaning: { en: 'gentle, warm-hearted', vi: 'ôn hậu' }
+            meaning: { en: 'gentle, warm-hearted', vi: 'hiền hậu, ôn hòa (tính cách)' }
           },
           {
             parts: [
               { text: '厚', reading: 'あつ' },
               { text: 'い', reading: 'い' }
             ],
-            meaning: { en: 'thick', vi: 'dày' }
+            meaning: { en: 'thick', vi: 'dày (sách, vải)' }
           }
         ]
       },
@@ -25573,7 +25730,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '雑', reading: 'ざつ' },
               { text: '音', reading: 'おん' }
             ],
-            meaning: { en: 'noise', vi: 'tạp âm' }
+            meaning: { en: 'noise', vi: 'tiếng ồn, tạp âm' }
           }
         ]
       },
@@ -25592,7 +25749,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '飼', reading: 'し' },
               { text: '育', reading: 'いく' }
             ],
-            meaning: { en: 'raising, breeding', vi: 'chăn nuôi' }
+            meaning: { en: 'raising, breeding', vi: 'nuôi, chăm sóc (động vật)' }
           },
           {
             parts: [
@@ -25678,7 +25835,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '歴', reading: 'れき' },
               { text: '代', reading: 'だい' }
             ],
-            meaning: { en: 'successive generations', vi: 'các đời, lịch đại' }
+            meaning: { en: 'successive generations', vi: 'các đời (vua, thủ tướng) kế tiếp nhau' }
           }
         ]
       }
@@ -25727,6 +25884,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '仏', reading: 'ほとけ' }],
+            meaning: { en: 'Buddha', vi: 'Phật, đức Phật' }
+          },
+          {
             parts: [
               { text: '仏', reading: 'ぶっ' },
               { text: '教', reading: 'きょう' }
@@ -25771,7 +25932,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '弁', reading: 'べん' },
               { text: '論', reading: 'ろん' }
             ],
-            meaning: { en: 'debate, argument', vi: 'biện luận' }
+            meaning: { en: 'debate, argument', vi: 'hùng biện, tranh luận (trước đám đông)' }
           }
         ]
       },
@@ -25785,6 +25946,10 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
           { char: '土', role: 'radical', radical: 32 }
         ],
         examples: [
+          {
+            parts: [{ text: '墓', reading: 'はか' }],
+            meaning: { en: 'grave, tomb', vi: 'ngôi mộ' }
+          },
           {
             parts: [
               { text: '墓', reading: 'ぼ' },
@@ -25828,7 +25993,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '暴', reading: 'ぼう' },
               { text: '風', reading: 'ふう' }
             ],
-            meaning: { en: 'storm, gale', vi: 'bão tố' }
+            meaning: { en: 'storm, gale', vi: 'gió bão, gió mạnh dữ dội' }
           },
           {
             parts: [
@@ -25894,7 +26059,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '保', reading: 'ほ' },
               { text: '留', reading: 'りゅう' }
             ],
-            meaning: { en: 'reservation, deferment', vi: 'bảo lưu, hoãn lại' }
+            meaning: { en: 'reservation, deferment', vi: 'tạm hoãn, gác lại (chưa quyết)' }
           },
           {
             parts: [
@@ -25916,11 +26081,15 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
         ],
         examples: [
           {
+            parts: [{ text: '型', reading: 'かた' }],
+            meaning: { en: 'mold, pattern, model', vi: 'khuôn, kiểu mẫu' }
+          },
+          {
             parts: [
               { text: '型', reading: 'かた' },
               { text: '紙', reading: 'がみ' }
             ],
-            meaning: { en: 'paper pattern', vi: 'giấy rập (mẫu)' }
+            meaning: { en: 'paper pattern', vi: 'giấy mẫu để cắt may, rập' }
           },
           {
             parts: [
@@ -26282,7 +26451,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '恩', reading: 'おん' },
               { text: '師', reading: 'し' }
             ],
-            meaning: { en: 'one\u2019s (respected) teacher', vi: 'thầy (kính trọng)' }
+            meaning: { en: "one's (respected) teacher", vi: 'thầy (kính trọng)' }
           },
           {
             parts: [
@@ -26482,7 +26651,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '最', reading: 'さい' },
               { text: '善', reading: 'ぜん' }
             ],
-            meaning: { en: 'the best, one\u2019s utmost', vi: 'tốt nhất' }
+            meaning: { en: "the best, one's utmost", vi: 'tốt nhất' }
           }
         ]
       },
@@ -29920,7 +30089,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '郷', reading: 'きょう' },
               { text: '里', reading: 'り' }
             ],
-            meaning: { en: 'one\u2019s hometown', vi: 'quê quán' }
+            meaning: { en: "one's hometown", vi: 'quê quán' }
           }
         ]
       },
@@ -46921,7 +47090,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '境', reading: 'きょう' },
               { text: '遇', reading: 'ぐう' }
             ],
-            meaning: { en: 'circumstances, one\u2019s lot', vi: 'hoàn cảnh' }
+            meaning: { en: "circumstances, one's lot", vi: 'hoàn cảnh' }
           }
         ]
       },
@@ -50945,7 +51114,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '任', reading: 'にん' },
               { text: '先', reading: 'さき' }
             ],
-            meaning: { en: 'one\u2019s new post', vi: 'nơi nhận việc' }
+            meaning: { en: "one's new post", vi: 'nơi nhận việc' }
           },
           {
             parts: [
@@ -51433,7 +51602,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '生', reading: 'しょう' },
               { text: '涯', reading: 'がい' }
             ],
-            meaning: { en: 'one\u2019s whole life', vi: 'cả đời' }
+            meaning: { en: "one's whole life", vi: 'cả đời' }
           },
           {
             parts: [
@@ -52279,7 +52448,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '懐', reading: 'かい' },
               { text: '中', reading: 'ちゅう' }
             ],
-            meaning: { en: 'one\u2019s pocket, carrying', vi: 'trong túi, mang theo' }
+            meaning: { en: "one's pocket, carrying", vi: 'trong túi, mang theo' }
           },
           {
             parts: [
@@ -52443,7 +52612,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '懸', reading: 'けん' },
               { text: '命', reading: 'めい' }
             ],
-            meaning: { en: 'eager, with all one\u2019s might', vi: 'hết mình' }
+            meaning: { en: "eager, with all one's might", vi: 'hết mình' }
           },
           {
             parts: [
@@ -52586,7 +52755,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '懲', reading: 'こ' },
               { text: 'りる', reading: 'りる' }
             ],
-            meaning: { en: 'to learn one\u2019s lesson', vi: 'chừa, rút kinh nghiệm' }
+            meaning: { en: "to learn one's lesson", vi: 'chừa, rút kinh nghiệm' }
           }
         ]
       }
