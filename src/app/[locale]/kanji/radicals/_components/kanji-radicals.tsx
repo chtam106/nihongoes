@@ -210,7 +210,9 @@ function RadicalCardContent({ radical, index, usageCount, colors }: RadicalCardC
         display: 'flex',
         flexDirection: { xs: 'column', md: 'row' },
         alignItems: { xs: 'flex-start', md: 'center' },
-        gap: { xs: 1.5, md: 3 }
+        gap: { xs: 1.5, md: 3 },
+        // Room for the #N tag in the top-left corner.
+        pt: 2.5
       }}
     >
       <Typography
@@ -218,7 +220,7 @@ function RadicalCardContent({ radical, index, usageCount, colors }: RadicalCardC
         sx={{
           position: 'absolute',
           top: 0,
-          right: 0,
+          left: 0,
           fontSize: 12,
           lineHeight: 1,
           fontWeight: 600,
@@ -234,8 +236,7 @@ function RadicalCardContent({ radical, index, usageCount, colors }: RadicalCardC
           flexDirection: { xs: 'row', md: 'column' },
           alignItems: { xs: 'baseline', md: 'center' },
           gap: { xs: 2, md: 0.5 },
-          minWidth: { md: 96 },
-          pr: { xs: 4, md: 0 }
+          minWidth: { md: 96 }
         }}
       >
         <Typography

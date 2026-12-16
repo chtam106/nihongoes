@@ -51,8 +51,8 @@ export const radicals: Radical[] = [
       vi: 'một, số một, thứ nhất, duy nhất, thống nhất, khởi đầu, toàn bộ'
     },
     componentMeaning: {
-      en: 'Shows the number one, a beginning, unity, a flat surface or a line between top and bottom, or serves as a structural or sound stroke.',
-      vi: 'Biểu thị số lượng một, sự khởi đầu, sự thống nhất, mặt phẳng/đường ranh giới trên-dưới, hoặc đóng vai trò nét cấu trúc/gợi âm.'
+      en: 'Shows the number one, a beginning, unity, or a flat surface or line between top and bottom.',
+      vi: 'Biểu thị số lượng một, sự khởi đầu, sự thống nhất, mặt phẳng hoặc đường ranh giới trên-dưới.'
     }
   },
   {
@@ -65,8 +65,8 @@ export const radicals: Radical[] = [
       vi: 'nét sổ thẳng từ trên xuống dưới, cây gậy, trục thẳng đứng, sự thông suốt'
     },
     componentMeaning: {
-      en: 'Usually shows an upright axis, a split or link between top and bottom, or serves as a shaping or sound element.',
-      vi: 'Thường biểu thị trục thẳng đứng, sự phân chia/kết nối giữa trên và dưới, hoặc đóng vai trò thành tố tạo hình/gợi âm.'
+      en: 'Usually a vertical stroke, an upright axis that splits or links top and bottom (as in 中).',
+      vi: 'Thường là nét sổ thẳng, trục dọc chia hoặc nối phần trên và dưới (như trong 中).'
     }
   },
   {
@@ -79,8 +79,8 @@ export const radicals: Radical[] = [
       vi: 'nét chấm, điểm, ngọn đèn/ánh sáng nhỏ, dấu hiệu, trọng tâm'
     },
     componentMeaning: {
-      en: 'Usually marks a point of emphasis, a specific spot, a small drop or ray, or serves as a helper stroke in the character.',
-      vi: 'Thường chỉ một điểm nhấn, vị trí cụ thể, giọt/tia nhỏ, hoặc làm nét phụ trợ cấu tạo chữ.'
+      en: 'Usually a small dot or mark (as in 主, 丸).',
+      vi: 'Thường là nét chấm nhỏ, điểm nhấn (như trong 主, 丸).'
     }
   },
   {
@@ -93,8 +93,8 @@ export const radicals: Radical[] = [
       vi: 'nét phẩy (kéo từ trên phải xuống dưới trái), sự lướt qua, chuyển động nghiêng'
     },
     componentMeaning: {
-      en: 'Usually a stroke that gives direction of movement, a structural stroke, or part of a larger element.',
-      vi: 'Thường là nét tạo hướng chuyển động, nét cấu trúc hoặc một phần của thành tố lớn hơn trong chữ.'
+      en: 'Usually just a falling stroke in the kanji, with no meaning of its own.',
+      vi: 'Thường chỉ là một nét phẩy trong chữ, không mang nghĩa riêng.'
     }
   },
   {
@@ -108,8 +108,8 @@ export const radicals: Radical[] = [
       vi: 'thiên can thứ hai (Ất), vật uốn cong/mầm non uốn lượn, sự chuyển tiếp'
     },
     componentMeaning: {
-      en: 'Usually relates to a winding line, a bent stroke at the bottom, or carries the heavenly stem value or a sound.',
-      vi: 'Thường liên quan đến đường uốn lượn, nét bẻ cong ở đáy chữ, hoặc mang giá trị thiên can/gợi âm.'
+      en: 'Usually a bent, hooked stroke at the bottom or right of a kanji (as in 九, 乳), rarely with a meaning of its own.',
+      vi: 'Thường là nét cong có móc ở đáy hoặc bên phải chữ (như trong 九, 乳), ít khi mang nghĩa riêng.'
     }
   },
   {
@@ -122,8 +122,8 @@ export const radicals: Radical[] = [
       vi: 'nét sổ móc (kéo thẳng xuống rồi hất móc sang trái), cái móc, sự giữ lại/kết thúc'
     },
     componentMeaning: {
-      en: 'Usually appears as a closing stroke, a hooked upright post, or a building block.',
-      vi: 'Thường xuất hiện như nét kết thúc/trụ dọc có móc hoặc thành tố cấu tạo chữ.'
+      en: 'Usually just a hooked vertical stroke (as in 事, 予), with no meaning of its own.',
+      vi: 'Thường chỉ là nét sổ có móc (như trong 事, 予), không mang nghĩa riêng.'
     }
   },
   {
@@ -136,8 +136,8 @@ export const radicals: Radical[] = [
       vi: 'hai, số hai, đôi, hai tầng/hai mặt, sự song song'
     },
     componentMeaning: {
-      en: 'Shows the number two, a pair, two layers (top and bottom, heaven and earth), or serves as a frame or structural stroke.',
-      vi: 'Biểu thị số hai, cặp/đôi, hai tầng (trên-dưới, trời-đất), hoặc đóng vai trò khung/nét cấu trúc.'
+      en: 'Shows the number two, a pair, or two levels (top and bottom, heaven and earth). In 五 and 井 it is only part of the shape.',
+      vi: 'Biểu thị số hai, cặp/đôi, hai tầng (trên-dưới, trời-đất). Trong 五, 井 chỉ là một phần hình dạng.'
     }
   },
   {
@@ -146,8 +146,8 @@ export const radicals: Radical[] = [
     strokes: 2,
     hanViet: 'đầu',
     meaning: {
-      en: 'head, top part or lid on top, a start from above',
-      vi: 'cái đầu, phần đỉnh/nắp đậy phía trên, sự khởi đầu ở trên'
+      en: 'top part, lid or cover on top',
+      vi: 'phần trên, phần đỉnh, nắp đậy phía trên'
     },
     componentMeaning: {
       en: 'Usually serves as the top, head or lid of the character.',
@@ -165,8 +165,8 @@ export const radicals: Radical[] = [
       vi: 'người, con người, nhân loại, thân người, cá nhân'
     },
     componentMeaning: {
-      en: 'Usually refers to people, their actions, states, character or relationships, or serves as a building or sound element.',
-      vi: 'Thường chỉ con người, hành động/trạng thái/tính cách/quan hệ của con người, hoặc làm thành tố cấu tạo/gợi âm.'
+      en: 'Usually refers to people, their actions, states, character or relationships.',
+      vi: 'Thường chỉ con người, hành động/trạng thái/tính cách/quan hệ của con người.'
     }
   },
   {
@@ -179,8 +179,8 @@ export const radicals: Radical[] = [
       vi: 'chân người, người đi, trẻ con (nghĩa phụ)'
     },
     componentMeaning: {
-      en: "Usually shows a person's legs (as in 元, 先, 兄, 光), people or movement, or serves as the supporting legs of the character.",
-      vi: 'Thường chỉ chân người (như trong 元, 先, 兄, 光), con người hoặc sự vận động, hoặc làm phần chân đỡ cấu tạo chữ.'
+      en: 'Usually pictures human legs or a walking person (as in 元, 先, 兄, 光).',
+      vi: 'Thường chỉ chân người, người đang đi (như trong 元, 先, 兄, 光).'
     }
   },
   {
@@ -193,8 +193,8 @@ export const radicals: Radical[] = [
       vi: 'vào, đi vào, đưa vào, nhận vào, thu nạp, hòa vào, thấm vào, nộp/dâng'
     },
     componentMeaning: {
-      en: 'Shows movement inward, receiving, joining or soaking in, or serves as a building or sound element.',
-      vi: 'Biểu thị chuyển động đi vào/hướng vào trong, sự tiếp nhận/gia nhập/thẩm thấu, hoặc làm thành tố cấu tạo/gợi âm.'
+      en: 'Shows movement inward, receiving, joining or soaking in.',
+      vi: 'Biểu thị chuyển động đi vào/hướng vào trong, sự tiếp nhận/gia nhập/thẩm thấu.'
     }
   },
   {
@@ -208,8 +208,8 @@ export const radicals: Radical[] = [
       vi: 'tám, số tám, tách ra, chia đều, phân tán ra hai phía'
     },
     componentMeaning: {
-      en: 'Usually suggests splitting, scattering or opening out to both sides, the number eight, or serves as a structural or sound element.',
-      vi: 'Thường gợi ý chia tách, phân tán, mở rộng ra hai phía, số lượng tám, hoặc làm thành tố cấu trúc/gợi âm.'
+      en: 'Usually suggests splitting, scattering or opening out to both sides, or the number eight.',
+      vi: 'Thường gợi ý chia tách, phân tán, mở rộng ra hai phía, hoặc số lượng tám.'
     }
   },
   {
@@ -218,8 +218,8 @@ export const radicals: Radical[] = [
     strokes: 2,
     hanViet: 'quynh',
     meaning: {
-      en: 'borderland, remote or wild land, frame open at the bottom, outer boundary',
-      vi: 'vùng biên giới, vùng đất xa/hoang dã, khung mở phía dưới, phạm vi bao ngoài'
+      en: 'frame open at the bottom, outer boundary, remote borderland (old sense)',
+      vi: 'khung mở phía dưới, phạm vi bao ngoài, vùng đất xa (nghĩa cổ)'
     },
     componentMeaning: {
       en: 'Usually forms a frame over the top and both sides to hold what is inside, showing a range or an enclosed space.',
@@ -236,8 +236,8 @@ export const radicals: Radical[] = [
       vi: 'khăn trùm/mái che, che phủ, bao trùm từ phía trên'
     },
     componentMeaning: {
-      en: 'Usually shows covering or spreading over from above, or serves as the lid of the character.',
-      vi: 'Thường biểu thị sự che phủ, trùm lên từ trên, hoặc đóng vai trò phần nắp đậy cấu tạo chữ.'
+      en: 'Usually shows covering or something laid over the top (as in 写, 冠).',
+      vi: 'Thường biểu thị sự che phủ, trùm lên từ trên (như trong 写, 冠).'
     }
   },
   {
@@ -264,8 +264,8 @@ export const radicals: Radical[] = [
       vi: 'cái bàn nhỏ/ghế đẩu, bệ đỡ, khung chân'
     },
     componentMeaning: {
-      en: 'Usually relates to a stand or supporting frame, or serves as a frame shape in the character.',
-      vi: 'Thường liên quan đến bệ/khung đỡ hoặc đóng vai trò khung hình trong cấu tạo chữ.'
+      en: 'Usually relates to a stool or stand (as in 机). In 凡 it is only part of the shape.',
+      vi: 'Thường liên quan đến cái ghế, bệ đỡ (như trong 机). Trong 凡 chỉ là một phần hình dạng.'
     }
   },
   {
@@ -278,8 +278,8 @@ export const radicals: Radical[] = [
       vi: 'hố trũng/miệng hố, chỗ lõm xuống, khung mở phía trên, cái hộp/thùng mở miệng'
     },
     componentMeaning: {
-      en: 'Usually relates to a pit, a hollow or an open container, or serves as a building block.',
-      vi: 'Thường liên quan đến hố/chỗ trũng/vật chứa mở miệng, hoặc là bộ phận cấu tạo chữ.'
+      en: 'Usually suggests a pit, a hollow, or a container open at the top (as in 凶). In 出 it is only part of the shape.',
+      vi: 'Thường gợi hố, chỗ trũng, vật chứa mở phía trên (như trong 凶). Trong 出 chỉ là một phần hình dạng.'
     }
   },
   {
@@ -335,8 +335,8 @@ export const radicals: Radical[] = [
       vi: 'cái thìa/muỗng, dao găm nhỏ, vật có đầu mũi/cong'
     },
     componentMeaning: {
-      en: 'Usually relates to small tools, change or transformation (as in 化), or serves as a structural element.',
-      vi: 'Thường liên quan đến vật dụng nhỏ, sự biến đổi/chuyển hóa (như trong 化) hoặc làm thành tố cấu trúc.'
+      en: 'Usually pictures a spoon or a person turned around. In 化 it suggests change. In 北 it is only part of the shape.',
+      vi: 'Thường gợi hình cái thìa hoặc người quay ngược. Trong 化 bộ này gợi sự biến đổi. Trong 北 chỉ là một phần hình dạng.'
     }
   },
   {
@@ -377,8 +377,8 @@ export const radicals: Radical[] = [
       vi: 'mười, số mười, đầy đủ/hoàn chỉnh, giao nhau hình chữ thập'
     },
     componentMeaning: {
-      en: 'Shows the number ten, crossing or meeting, completeness, or serves as a structural or sound element.',
-      vi: 'Biểu thị số mười, sự giao cắt/hội tụ, tính đầy đủ hoặc làm thành tố cấu trúc/gợi âm.'
+      en: 'Shows the number ten, crossing or meeting, or completeness.',
+      vi: 'Biểu thị số mười, sự giao cắt/hội tụ, hoặc tính đầy đủ.'
     }
   },
   {
@@ -391,8 +391,8 @@ export const radicals: Radical[] = [
       vi: 'xem bói, bói toán, dự đoán, vết rạn/dấu hiệu trên mai rùa/xương thú khi bói'
     },
     componentMeaning: {
-      en: 'Usually relates to divination, foretelling, signs, or serves as a building or sound element.',
-      vi: 'Thường liên quan đến bói toán, đoán định, dấu hiệu hoặc đóng vai trò thành tố cấu tạo/gợi âm.'
+      en: 'Usually relates to divination, foretelling or signs (as in 占), and sometimes hints at sound (as in 朴).',
+      vi: 'Thường liên quan đến bói toán, đoán định, dấu hiệu (như trong 占), đôi khi gợi âm (như trong 朴).'
     }
   },
   {
@@ -401,12 +401,12 @@ export const radicals: Radical[] = [
     strokes: 2,
     hanViet: 'tiết',
     meaning: {
-      en: 'bamboo joint, bamboo tally used as a token or seal, joining, restraint',
-      vi: 'đốt tre, thẻ tre làm tín vật/con dấu, sự khớp nối/tiết chế'
+      en: 'kneeling person, seal or tally used as a token, bamboo joint (the sense behind its name)',
+      vi: 'người quỳ, ấn tín/thẻ tín vật, đốt tre (nghĩa của tên gọi Tiết)'
     },
     componentMeaning: {
-      en: 'Usually shows a kneeling person (as in 印, 危, 卵), or relates to seals and authority, joints or links.',
-      vi: 'Thường chỉ người quỳ (như trong 印, 危, 卵), hoặc liên quan đến ấn tín/quyền lực, đốt/khớp nối.'
+      en: 'Usually shows a kneeling person (as in 印, 危, 卵), or relates to seals and authority.',
+      vi: 'Thường chỉ người quỳ (như trong 印, 危, 卵), hoặc liên quan đến ấn tín/quyền lực.'
     }
   },
   {
@@ -433,8 +433,8 @@ export const radicals: Radical[] = [
       vi: 'riêng tư, cá nhân, tự mình'
     },
     componentMeaning: {
-      en: 'Usually serves as a building block, or hints at sound or meaning in compounds.',
-      vi: 'Thường đóng vai trò thành tố cấu tạo hoặc gợi âm/nghĩa trong các chữ ghép.'
+      en: 'Usually just a building block (as in 去, 参), rarely with a meaning of its own.',
+      vi: 'Thường chỉ là thành tố cấu tạo (như trong 去, 参), ít khi mang nghĩa riêng.'
     }
   },
   {
@@ -447,8 +447,8 @@ export const radicals: Radical[] = [
       vi: 'lại, một lần nữa, thêm nữa, bàn tay phải (nghĩa gốc tượng hình)'
     },
     componentMeaning: {
-      en: 'Usually relates to the hand and gripping, repeating or adding, or serves as a building or sound element.',
-      vi: 'Thường liên quan đến bàn tay/thao tác cầm nắm, sự lặp lại/thêm vào, hoặc đóng vai trò thành tố cấu tạo/gợi âm.'
+      en: 'Usually relates to the hand and gripping (as in 取, 受), or repeating and adding.',
+      vi: 'Thường liên quan đến bàn tay/thao tác cầm nắm (như trong 取, 受), hoặc sự lặp lại/thêm vào.'
     }
   },
   {
@@ -461,8 +461,8 @@ export const radicals: Radical[] = [
       vi: 'cái miệng, cửa/lối ra vào, lỗ hổng, lời nói, ăn uống, nhân khẩu'
     },
     componentMeaning: {
-      en: 'Usually relates to the mouth and what it does (eat, drink, speak, cry out, breathe), a doorway or passage, or serves as a building or sound element.',
-      vi: 'Thường liên quan đến miệng, hoạt động của miệng (ăn, uống, nói, kêu, thở), cửa/lối thông, hoặc làm thành tố cấu tạo/gợi âm.'
+      en: 'Usually relates to the mouth and what it does (eat, drink, speak, cry out, breathe), or a doorway or passage.',
+      vi: 'Thường liên quan đến miệng, hoạt động của miệng (ăn, uống, nói, kêu, thở), hoặc cửa/lối thông.'
     }
   },
   {
@@ -503,8 +503,8 @@ export const radicals: Radical[] = [
       vi: 'kẻ sĩ, học trò, người có học thức/tài đức, chiến binh, đàn ông trưởng thành'
     },
     componentMeaning: {
-      en: 'Usually relates to the scholar or warrior class, men, good character, or serves as a building block.',
-      vi: 'Thường liên quan đến tầng lớp trí thức/võ sĩ, nam giới, phẩm chất hoặc làm thành tố cấu tạo chữ.'
+      en: 'Relates to scholars, learned men and men in general. In 仕 it hints at sound. In 売 and 声 it is only a shape left by simplification.',
+      vi: 'Liên quan đến kẻ sĩ, người có học, nam giới. Trong 仕 bộ này gợi âm. Trong 売, 声 chỉ là hình dạng còn lại sau khi chữ được giản hóa.'
     }
   },
   {
@@ -517,8 +517,8 @@ export const radicals: Radical[] = [
       vi: 'đi chậm, bước theo sau, đến sau'
     },
     componentMeaning: {
-      en: 'Usually suggests footsteps or slow movement, or serves as a building block.',
-      vi: 'Thường gợi ý bước chân, sự di chuyển chậm rãi hoặc làm thành tố cấu tạo chữ.'
+      en: 'Usually suggests footsteps or slow movement (as in 夏, 変).',
+      vi: 'Thường gợi bước chân, sự di chuyển chậm rãi (như trong 夏, 変).'
     }
   },
   {
@@ -531,8 +531,8 @@ export const radicals: Radical[] = [
       vi: 'đi chậm rãi, lê bước, bước đi kéo dài'
     },
     componentMeaning: {
-      en: 'Usually relates to footsteps or walking, or serves as the legs of the character.',
-      vi: 'Thường liên quan đến bước chân, sự đi lại hoặc đóng vai trò phần chân cấu tạo chữ.'
+      en: 'Suggests slow footsteps. Rarely seen apart from 夂, which looks almost the same.',
+      vi: 'Gợi bước chân đi chậm. Ít gặp riêng, thường lẫn với bộ 夂 trông gần giống.'
     }
   },
   {
@@ -545,8 +545,8 @@ export const radicals: Radical[] = [
       vi: 'chiều tối, hoàng hôn, ban đêm, trăng khuyết đầu tối'
     },
     componentMeaning: {
-      en: 'Usually relates to evening, night, moonlight, the end of the day, or serves as a building block.',
-      vi: 'Thường liên quan đến buổi tối, ban đêm, ánh trăng, thời gian cuối ngày hoặc làm thành tố cấu tạo.'
+      en: 'Usually relates to evening, night, moonlight, or the end of the day.',
+      vi: 'Thường liên quan đến buổi tối, ban đêm, ánh trăng, thời gian cuối ngày.'
     }
   },
   {
@@ -559,8 +559,8 @@ export const radicals: Radical[] = [
       vi: 'to lớn, rộng lớn, vĩ đại, trưởng thành, người dang tay chân'
     },
     componentMeaning: {
-      en: 'Shows bigness, openness, a high degree, a person with arms spread, or serves as a building block.',
-      vi: 'Biểu thị sự to lớn, rộng mở, mức độ cao, hình dáng con người dang tay, hoặc làm thành tố cấu tạo.'
+      en: 'Shows bigness, openness, a high degree, or a person with arms spread.',
+      vi: 'Biểu thị sự to lớn, rộng mở, mức độ cao, hoặc hình dáng con người dang tay.'
     }
   },
   {
@@ -568,10 +568,10 @@ export const radicals: Radical[] = [
     char: '女',
     strokes: 3,
     hanViet: 'nữ',
-    meaning: { en: 'woman, girl, female, gentleness', vi: 'phụ nữ, con gái, giới nữ, mềm mại' },
+    meaning: { en: 'woman, girl, female', vi: 'phụ nữ, con gái, giới nữ' },
     componentMeaning: {
-      en: 'Usually relates to women, family and marriage ties, clans, gentleness, or hints at sound.',
-      vi: 'Thường liên quan đến phụ nữ, quan hệ gia đình/hôn nhân, họ tộc, tính chất mềm mại hoặc gợi âm.'
+      en: 'Usually relates to women, family and marriage ties, or clans, and sometimes hints at sound (as in 如).',
+      vi: 'Thường liên quan đến phụ nữ, quan hệ gia đình/hôn nhân, họ tộc, đôi khi gợi âm (như trong 如).'
     }
   },
   {
@@ -584,8 +584,8 @@ export const radicals: Radical[] = [
       vi: 'con, trẻ con, con cái, hạt giống, thầy/bậc hiền triết'
     },
     componentMeaning: {
-      en: 'Usually relates to children, descendants, growth or seeds, or serves as a building or sound element.',
-      vi: 'Thường liên quan đến trẻ em, con cháu, sự sinh sôi/hạt giống, hoặc làm thành tố cấu tạo/gợi âm.'
+      en: 'Usually relates to children, descendants, growth or seeds, and hints at sound in 字.',
+      vi: 'Thường liên quan đến trẻ em, con cháu, sự sinh sôi/hạt giống, và gợi âm trong 字.'
     }
   },
   {
@@ -605,12 +605,12 @@ export const radicals: Radical[] = [
     strokes: 3,
     hanViet: 'thốn',
     meaning: {
-      en: 'sun (an old unit of length), hand or wrist (where the pulse is taken), rule, a little',
+      en: 'sun (寸, an old unit of length, about 3 cm), hand or wrist (where the pulse is taken), rule, a little',
       vi: 'tấc (đơn vị đo độ dài), bàn tay/cổ tay (bắt mạch), phép tắc, một chút'
     },
     componentMeaning: {
-      en: 'Usually relates to the hand and handwork, measuring, rules and laws, or serves as a building or sound element.',
-      vi: 'Thường liên quan đến bàn tay/thao tác tay, đo lường, quy tắc/pháp độ, hoặc làm thành tố cấu tạo/gợi âm.'
+      en: 'Usually relates to the hand and handwork (as in 射, 導), measuring, or rules and laws, and hints at sound in 村.',
+      vi: 'Thường liên quan đến bàn tay/thao tác tay (như trong 射, 導), đo lường, quy tắc/pháp độ, và gợi âm trong 村.'
     }
   },
   {
@@ -624,8 +624,8 @@ export const radicals: Radical[] = [
       vi: 'nhỏ, bé, ít, trẻ nhỏ, chi tiết nhỏ'
     },
     componentMeaning: {
-      en: 'Shows small size, a small amount, delicacy, or serves as a building block.',
-      vi: 'Biểu thị kích thước nhỏ, số lượng ít, sự tinh tế hoặc làm thành tố cấu tạo.'
+      en: 'Shows small size, a small amount, or fineness.',
+      vi: 'Biểu thị kích thước nhỏ, số lượng ít, sự tinh tế.'
     }
   },
   {
@@ -635,8 +635,8 @@ export const radicals: Radical[] = [
     hanViet: 'uông',
     meaning: { en: 'lame person, weak, crooked', vi: 'người thọt chân, yếu ớt, cong vẹo' },
     componentMeaning: {
-      en: 'Usually relates to disability or being off balance, or serves as a building block.',
-      vi: 'Thường liên quan đến khuyết tật/sự lệch lạc hoặc đóng vai trò thành tố cấu tạo chữ.'
+      en: 'Usually suggests a lame leg or something crooked. In 就 it is only part of the shape.',
+      vi: 'Thường gợi chân què, sự lệch lạc. Trong 就 chỉ là một phần hình dạng.'
     }
   },
   {
@@ -649,8 +649,8 @@ export const radicals: Radical[] = [
       vi: 'xác chết, thi thể, người ngồi/nằm, mái che/nơi ở'
     },
     componentMeaning: {
-      en: 'Usually relates to the body and its posture, houses or roofs, or serves as a building block.',
-      vi: 'Thường liên quan đến thân thể/tư thế con người, nhà cửa/mái che, hoặc làm thành tố cấu tạo.'
+      en: 'Usually relates to the body and posture (as in 尾, 居), or a house and roof (as in 屋).',
+      vi: 'Thường liên quan đến thân thể/tư thế con người (như trong 尾, 居), hoặc nhà cửa/mái che (như trong 屋).'
     }
   },
   {
@@ -660,8 +660,8 @@ export const radicals: Radical[] = [
     hanViet: 'triệt',
     meaning: { en: 'new sprout, young grass shooting up', vi: 'mầm non mới nhú, cỏ non đâm chồi' },
     componentMeaning: {
-      en: 'Suggests sprouting, young plants, or serves as an old structural element.',
-      vi: 'Gợi ý sự nảy mầm, thực vật non hoặc đóng vai trò nét cấu trúc cổ.'
+      en: 'Suggests sprouting and young plants (as in 屯). Rare in common kanji.',
+      vi: 'Gợi ý sự nảy mầm, cây non (như trong 屯). Ít gặp trong kanji thông dụng.'
     }
   },
   {
@@ -686,8 +686,8 @@ export const radicals: Radical[] = [
       vi: 'sông ngòi, dòng nước chảy, suối'
     },
     componentMeaning: {
-      en: 'Usually relates to rivers and streams, currents, water, or serves as a building or sound element.',
-      vi: 'Thường liên quan đến sông suối, dòng chảy, nước hoặc làm thành tố cấu tạo/gợi âm.'
+      en: 'Usually relates to rivers, streams and flowing water (as in 州, 巡).',
+      vi: 'Thường liên quan đến sông suối, dòng chảy (như trong 州, 巡).'
     }
   },
   {
@@ -696,12 +696,12 @@ export const radicals: Radical[] = [
     strokes: 3,
     hanViet: 'công',
     meaning: {
-      en: "craftsman, work, technique, carpenter's square",
-      vi: 'thợ thủ công, công việc, kỹ thuật, dụng cụ vuông góc'
+      en: "craftsman, work, technique, carpenter's square (old sense)",
+      vi: 'thợ thủ công, công việc, kỹ thuật, thước thợ (nghĩa cổ)'
     },
     componentMeaning: {
-      en: 'Usually relates to labor, making things, skill, tools, or hints at the sound kou.',
-      vi: 'Thường liên quan đến lao động, chế tác, kỹ năng, công cụ hoặc làm thành tố gợi âm (công/khống).'
+      en: 'Usually relates to work, craft and skill (as in 巧), and often hints at sound (as in 江, 紅, 功).',
+      vi: 'Thường liên quan đến lao động, chế tác, kỹ năng (như trong 巧), và hay gợi âm (như trong 江, 紅, 功).'
     }
   },
   {
@@ -710,12 +710,12 @@ export const radicals: Radical[] = [
     strokes: 3,
     hanViet: 'kỷ',
     meaning: {
-      en: 'self, oneself, sixth heavenly stem (Ji), coiled or folded cord',
-      vi: 'bản thân, chính mình, thiên can thứ sáu (Kỷ), sợi dây cuốn/gấp'
+      en: 'self, oneself, sixth heavenly stem (Ji)',
+      vi: 'bản thân, chính mình, thiên can thứ sáu (Kỷ)'
     },
     componentMeaning: {
-      en: 'Usually relates to the self, remembering or writing down, or serves as a sound element.',
-      vi: 'Thường liên quan đến bản thân, sự ghi nhớ/ghi chép, hoặc đóng vai trò thành tố gợi âm.'
+      en: 'Relates to oneself. Often hints at sound (as in 記, 紀, 起).',
+      vi: 'Liên quan đến bản thân. Hay gợi âm (như trong 記, 紀, 起).'
     }
   },
   {
@@ -742,8 +742,8 @@ export const radicals: Radical[] = [
       vi: 'cái khiên/mộc đỡ, can thiệp, phạm vào, khô ráo, thiên can'
     },
     componentMeaning: {
-      en: 'Usually relates to defensive weapons, getting involved, drying up, or serves as a sound element.',
-      vi: 'Thường liên quan đến vũ khí phòng vệ, sự can dự, sự khô/cạn, hoặc làm thành tố gợi âm.'
+      en: 'Usually relates to a shield, meddling, or dryness, and often hints at sound (as in 汗, 刊, 肝). In 平, 年 and 幸 it is only part of the shape.',
+      vi: 'Thường liên quan đến vũ khí phòng vệ, sự can dự, sự khô/cạn, và hay gợi âm (như trong 汗, 刊, 肝). Trong 平, 年, 幸 chỉ là một phần hình dạng.'
     }
   },
   {
@@ -756,8 +756,8 @@ export const radicals: Radical[] = [
       vi: 'nhỏ bé, út, sợi tơ mảnh, non nớt'
     },
     componentMeaning: {
-      en: 'Usually shows smallness, fragility, a fine thread, or serves as a building block.',
-      vi: 'Thường biểu thị sự nhỏ bé, mỏng manh, sợi tơ nhỏ hoặc làm thành tố cấu tạo.'
+      en: 'Usually shows something tiny and delicate, a thin thread (as in 幼, 幽).',
+      vi: 'Thường biểu thị sự nhỏ bé, mỏng manh, sợi tơ nhỏ (như trong 幼, 幽).'
     }
   },
   {
@@ -792,8 +792,8 @@ export const radicals: Radical[] = [
       vi: 'chắp hai tay, dâng lên bằng hai tay'
     },
     componentMeaning: {
-      en: 'Usually shows lifting, offering or holding with both hands, or serves as the legs of the character.',
-      vi: 'Thường biểu thị động tác dùng hai tay nâng/dâng/giữ, hoặc làm chân cấu tạo chữ.'
+      en: 'Usually shows two hands lifting, offering or holding (as in 弄, 弊).',
+      vi: 'Thường biểu thị hai tay nâng, dâng, giữ (như trong 弄, 弊).'
     }
   },
   {
@@ -806,8 +806,8 @@ export const radicals: Radical[] = [
       vi: 'bắn tên có buộc dây, cái cọc gỗ, phép tắc'
     },
     componentMeaning: {
-      en: 'Usually relates to arrows and hunting, standards and patterns, or serves as a building block.',
-      vi: 'Thường liên quan đến mũi tên/săn bắn, quy chuẩn/kiểu mẫu hoặc làm thành tố cấu tạo.'
+      en: 'Usually relates to arrows and hunting, or a wooden stake. Seen in 式 and 弐.',
+      vi: 'Thường liên quan đến mũi tên/săn bắn, cọc gỗ. Gặp trong 式, 弐.'
     }
   },
   {
@@ -831,8 +831,8 @@ export const radicals: Radical[] = [
     hanViet: 'kệ',
     meaning: { en: "pig's or hedgehog's head, gripping hand", vi: 'đầu con lợn/nhím, bàn tay nắm' },
     componentMeaning: {
-      en: 'Usually serves as an old building block (related to an animal head or a hand).',
-      vi: 'Thường đóng vai trò thành tố cấu tạo chữ cổ (liên quan đến đầu thú hoặc bàn tay).'
+      en: 'Usually a form of the hand (as in 争, 事, 君), sometimes an animal head (as in 彙).',
+      vi: 'Thường là dạng bàn tay (như trong 争, 事, 君), có khi gợi hình đầu thú (như trong 彙).'
     }
   },
   {
@@ -841,8 +841,8 @@ export const radicals: Radical[] = [
     strokes: 3,
     hanViet: 'sam',
     meaning: {
-      en: 'long hair, hair, decorative pattern, rays of light or streaks of color',
-      vi: 'lông dài, tóc, hoa văn trang trí, tia sáng/vệt màu'
+      en: 'long hair, hair, decorative pattern',
+      vi: 'lông dài, tóc, hoa văn trang trí'
     },
     componentMeaning: {
       en: 'Usually relates to shapes, patterns, decorative colors, hair, or light and shadow.',
@@ -885,8 +885,8 @@ export const radicals: Radical[] = [
       vi: 'cây qua (vũ khí cổ có lưỡi ngang), chiến tranh, binh đao'
     },
     componentMeaning: {
-      en: 'Usually relates to weapons, fighting, defense, or serves as a building or sound element.',
-      vi: 'Thường liên quan đến vũ khí, chiến đấu, phòng vệ, hoặc làm thành tố cấu tạo/gợi âm.'
+      en: 'Usually relates to weapons, fighting or defense (as in 戦, 戒).',
+      vi: 'Thường liên quan đến vũ khí, chiến đấu, phòng vệ (như trong 戦, 戒).'
     }
   },
   {
@@ -929,8 +929,8 @@ export const radicals: Radical[] = [
       vi: 'cành cây, nhánh, chi nhánh, chống đỡ, chi trả'
     },
     componentMeaning: {
-      en: 'Usually relates to branches, dividing, propping up, or hints at the sounds shi or gi.',
-      vi: 'Thường liên quan đến cành nhánh, sự phân chia, chống đỡ hoặc làm thành tố gợi âm (chi/kỹ).'
+      en: 'Usually relates to branches, dividing or propping up, and often hints at sound (as in 枝, 技).',
+      vi: 'Thường liên quan đến cành nhánh, sự phân chia, chống đỡ, và hay gợi âm (như trong 枝, 技).'
     }
   },
   {
@@ -958,8 +958,8 @@ export const radicals: Radical[] = [
       vi: 'văn chương, chữ viết, hoa văn, văn hóa, vẻ đẹp'
     },
     componentMeaning: {
-      en: 'Usually relates to writing, patterns, learning, culture, or serves as a building block.',
-      vi: 'Thường liên quan đến chữ viết, hoa văn, học vấn, văn hóa hoặc làm thành tố cấu tạo.'
+      en: 'Usually relates to writing, patterns, learning or culture, and hints at sound in 紋 and 蚊.',
+      vi: 'Thường liên quan đến chữ viết, hoa văn, học vấn, văn hóa, và gợi âm trong 紋, 蚊.'
     }
   },
   {
@@ -972,8 +972,8 @@ export const radicals: Radical[] = [
       vi: 'cái đấu (dụng cụ đong lường), chòm sao Bắc Đẩu'
     },
     componentMeaning: {
-      en: 'Usually relates to measuring, dividing, containers, or serves as a building block.',
-      vi: 'Thường liên quan đến việc đong đo, phân chia, vật chứa hoặc làm thành tố cấu tạo.'
+      en: 'Usually relates to measuring out, dividing, or a container (as in 料).',
+      vi: 'Thường liên quan đến việc đong đo, phân chia, vật chứa (như trong 料).'
     }
   },
   {
@@ -986,8 +986,8 @@ export const radicals: Radical[] = [
       vi: 'cái rìu, đơn vị cân nặng (cân/600g)'
     },
     componentMeaning: {
-      en: 'Usually relates to axes, chopping, cutting or breaking off, or serves as a sound element.',
-      vi: 'Thường liên quan đến rìu/búa, hành động chặt/cắt/đứt, hoặc làm thành tố gợi âm.'
+      en: 'Usually relates to axes and chopping, cutting or breaking (as in 新, 断), and hints at sound in 近.',
+      vi: 'Thường liên quan đến rìu/búa, hành động chặt/cắt/đứt (như trong 新, 断), và gợi âm trong 近.'
     }
   },
   {
@@ -1000,8 +1000,8 @@ export const radicals: Radical[] = [
       vi: 'phương hướng, hình vuông, phương pháp, phía/bên'
     },
     componentMeaning: {
-      en: 'Usually relates to directions, flags, areas, ways of doing things, or serves as a sound element.',
-      vi: 'Thường liên quan đến phương hướng, cờ xí, khu vực, cách thức hoặc làm thành tố gợi âm.'
+      en: 'Usually relates to direction, area or way of doing. On the left of 旅, 族 and 旗 it pictures a flag. Often hints at sound (as in 放, 訪, 防).',
+      vi: 'Thường liên quan đến phương hướng, khu vực, cách thức. Ở bên trái chữ như 旅, 族, 旗 thì gợi hình lá cờ. Hay gợi âm (như trong 放, 訪, 防).'
     }
   },
   {
@@ -1015,8 +1015,8 @@ export const radicals: Radical[] = [
       vi: 'không, không có, nghẹn hơi (nghĩa cổ)'
     },
     componentMeaning: {
-      en: 'Usually shows negation or absence, or serves as a building block.',
-      vi: 'Thường biểu thị sự phủ định/không có hoặc đóng vai trò thành tố cấu tạo chữ.'
+      en: 'Usually shows negation or not having. In 既 it is only part of the shape.',
+      vi: 'Thường biểu thị sự phủ định/không có. Trong 既 chỉ là một phần hình dạng.'
     }
   },
   {
@@ -1040,8 +1040,8 @@ export const radicals: Radical[] = [
     hanViet: 'viết',
     meaning: { en: 'say, be called', vi: 'nói rằng, gọi là' },
     componentMeaning: {
-      en: 'Usually relates to speech and saying, or serves as a building block.',
-      vi: 'Thường liên quan đến lời nói, phát biểu hoặc đóng vai trò thành tố cấu tạo chữ.'
+      en: 'Usually relates to speaking. In many kanji (書, 最, 曲) it is only part of the shape.',
+      vi: 'Thường liên quan đến lời nói, phát biểu. Trong nhiều chữ (書, 最, 曲) chỉ là một phần hình dạng.'
     }
   },
   {
@@ -1075,8 +1075,8 @@ export const radicals: Radical[] = [
     strokes: 4,
     hanViet: 'khiếm',
     meaning: {
-      en: 'lack, yawn, open mouth to breathe or sing',
-      vi: 'thiếu thốn, ngáp, há miệng thở/hát'
+      en: 'lack, yawn, open mouth',
+      vi: 'thiếu thốn, ngáp, há miệng'
     },
     componentMeaning: {
       en: 'Usually relates to the mouth and breath (yawning, drinking, singing, blowing) or lacking something.',
@@ -1118,8 +1118,8 @@ export const radicals: Radical[] = [
       vi: 'binh khí dài bằng tre/gỗ, đánh đập, thao tác bằng tay cầm gậy'
     },
     componentMeaning: {
-      en: 'Usually relates to hitting, breaking, killing, forceful action, or serves as a building block.',
-      vi: 'Thường liên quan đến hành động đánh, phá, giết, thao tác mạnh hoặc làm thành tố cấu tạo.'
+      en: 'Usually relates to striking, breaking or forceful action (as in 殴, 段, 殺).',
+      vi: 'Thường liên quan đến hành động đánh, phá, thao tác mạnh (như trong 殴, 段, 殺).'
     }
   },
   {
@@ -1129,8 +1129,8 @@ export const radicals: Radical[] = [
     hanViet: 'vô',
     meaning: { en: 'do not, must not, not allowed', vi: 'chớ, đừng, không được' },
     componentMeaning: {
-      en: 'Usually shows forbidding or negation. In common Japanese kanji it takes the form 母 (mother) or hints at sound, as in 毎, 海, 梅.',
-      vi: 'Thường biểu thị sự cấm đoán/phủ định. Trong các kanji hay gặp, bộ này mang dạng 母 (mẹ) hoặc gợi âm, như trong 毎, 海, 梅.'
+      en: 'Usually shows forbidding or negation. In 毎, 毒 and 母 it is only part of the shape (the 母 part), and 毎 in turn hints at sound in 海 and 梅.',
+      vi: 'Thường biểu thị sự cấm đoán/phủ định. Trong 毎, 毒, 母 bộ này chỉ là một phần hình dạng (phần 母), còn 毎 lại gợi âm trong 海, 梅.'
     }
   },
   {
@@ -1143,8 +1143,8 @@ export const radicals: Radical[] = [
       vi: 'so sánh, sánh ngang, kề cận, theo sát'
     },
     componentMeaning: {
-      en: 'Usually relates to comparing, contrasting, lining up close together, or serves as a sound element.',
-      vi: 'Thường liên quan đến sự so sánh, đối chiếu, xếp hàng sát nhau hoặc làm thành tố gợi âm.'
+      en: 'Usually relates to comparing or lining up side by side, and hints at sound in 批.',
+      vi: 'Thường liên quan đến sự so sánh, xếp hàng sát nhau, và gợi âm trong 批.'
     }
   },
   {
@@ -1168,8 +1168,8 @@ export const radicals: Radical[] = [
       vi: 'họ, dòng họ, thị tộc, danh xưng tôn kính'
     },
     componentMeaning: {
-      en: 'Usually relates to family lines and clans, or serves as a sound element.',
-      vi: 'Thường liên quan đến dòng họ, gia tộc hoặc đóng vai trò thành tố gợi âm (thị/chi/đê).'
+      en: 'Usually relates to family lines and clans. Often hints at sound (as in 紙, and in the form 氐 in 低, 底).',
+      vi: 'Thường liên quan đến dòng họ, gia tộc. Hay gợi âm (như trong 紙, và dạng 氐 trong 低, 底).'
     }
   },
   {
@@ -1246,8 +1246,8 @@ export const radicals: Radical[] = [
       vi: 'hào (vạch trong quẻ Kinh Dịch), đan chéo, giao nhau'
     },
     componentMeaning: {
-      en: 'Usually suggests interweaving, crossing, clarity, or serves as a building block.',
-      vi: 'Thường gợi ý sự đan xen, giao thoa, rõ ràng hoặc làm thành tố cấu tạo.'
+      en: 'Usually suggests crossing and interweaving (as in 爽).',
+      vi: 'Thường gợi ý sự đan xen, giao thoa (như trong 爽).'
     }
   },
   {
@@ -1261,8 +1261,8 @@ export const radicals: Radical[] = [
       vi: 'tấm ván gỗ, mảnh gỗ xẻ, cái giường'
     },
     componentMeaning: {
-      en: 'Usually relates to split wood, beds and furniture, or serves as a sound or structural element.',
-      vi: 'Thường liên quan đến gỗ xẻ, giường/đồ nội thất hoặc đóng vai trò thành tố gợi âm/cấu trúc.'
+      en: 'Usually relates to split wood or a bed. As 丬 it often hints at sound (as in 将, 状).',
+      vi: 'Thường liên quan đến tấm gỗ xẻ, cái giường. Ở dạng 丬 hay gợi âm (như trong 将, 状).'
     }
   },
   {
@@ -1286,8 +1286,8 @@ export const radicals: Radical[] = [
     hanViet: 'nha',
     meaning: { en: 'fang, molar, ivory', vi: 'răng nanh, răng hàm, ngà voi' },
     componentMeaning: {
-      en: 'Usually relates to teeth or tusks, or serves as a sound element.',
-      vi: 'Thường liên quan đến răng/ngà hoặc đóng vai trò thành tố gợi âm (nha/ngã).'
+      en: 'Usually relates to teeth and tusks, and often hints at sound (as in 芽, 雅).',
+      vi: 'Thường liên quan đến răng/ngà, và hay gợi âm (như trong 芽, 雅).'
     }
   },
   {
@@ -1310,8 +1310,8 @@ export const radicals: Radical[] = [
     hanViet: 'khuyển',
     meaning: { en: 'dog', vi: 'con chó' },
     componentMeaning: {
-      en: 'Usually relates to dogs, wild beasts, hunting, or a wild or narrow-minded nature.',
-      vi: 'Thường liên quan đến loài chó, thú hoang, săn bắn, hoặc tính chất hoang dã/hẹp hòi.'
+      en: 'Usually relates to dogs, wild beasts, or hunting.',
+      vi: 'Thường liên quan đến loài chó, thú hoang hoặc săn bắn.'
     }
   },
   {
@@ -1324,8 +1324,8 @@ export const radicals: Radical[] = [
       vi: 'màu đen huyền, sâu xa, huyền bí, thâm thúy'
     },
     componentMeaning: {
-      en: 'Usually suggests depth, mystery, dark color, or serves as a building block.',
-      vi: 'Thường gợi ý sự sâu thẳm, huyền bí, màu tối hoặc làm thành tố cấu tạo.'
+      en: 'Usually suggests depth, mystery or a dark color, and hints at sound in 弦.',
+      vi: 'Thường gợi ý sự sâu thẳm, huyền bí, màu tối, và gợi âm trong 弦.'
     }
   },
   {
@@ -1334,10 +1334,10 @@ export const radicals: Radical[] = [
     variants: ['王'],
     strokes: 5,
     hanViet: 'ngọc',
-    meaning: { en: 'gem, jade, treasure, beauty', vi: 'đá quý, ngọc bích, vật báu, đẹp đẽ' },
+    meaning: { en: 'gem, jade, treasure', vi: 'đá quý, ngọc bích, vật báu' },
     componentMeaning: {
-      en: 'Usually relates to jade, gems, jewelry, treasures, or noble beauty. 王 on the left (as in 球, 理, 現) means jade, not king.',
-      vi: 'Thường liên quan đến ngọc, đá quý, trang sức, vật báu, vẻ đẹp cao quý. 王 đứng bên trái chữ (như 球, 理, 現) nghĩa là ngọc, không phải vua.'
+      en: 'Usually relates to jade, gems, jewelry or treasures. 王 on the left (as in 球, 理, 現) means jade, not king.',
+      vi: 'Thường liên quan đến ngọc, đá quý, trang sức, vật báu. 王 đứng bên trái chữ (như 球, 理, 現) nghĩa là ngọc, không phải vua.'
     }
   },
   {
@@ -1350,8 +1350,8 @@ export const radicals: Radical[] = [
       vi: 'quả dưa, các loài dây leo có quả (dưa, bí)'
     },
     componentMeaning: {
-      en: 'Usually relates to melons and gourds, or serves as a sound element.',
-      vi: 'Thường liên quan đến các loại dưa/bầu bí hoặc làm thành tố gợi âm (qua/cô/hồ).'
+      en: 'Usually relates to melons and gourds, and hints at sound in 孤 and 弧.',
+      vi: 'Thường liên quan đến các loại dưa/bầu bí, và gợi âm trong 孤, 弧.'
     }
   },
   {
@@ -1375,8 +1375,8 @@ export const radicals: Radical[] = [
       vi: 'ngọt, vị ngọt, ngon lành, cam tâm/bằng lòng'
     },
     componentMeaning: {
-      en: 'Usually relates to sweetness, satisfaction, or serves as a sound element.',
-      vi: 'Thường liên quan đến vị ngọt, sự hài lòng hoặc làm thành tố gợi âm.'
+      en: 'Usually relates to sweetness or satisfaction, and hints at sound in 紺.',
+      vi: 'Thường liên quan đến vị ngọt, sự hài lòng, và gợi âm trong 紺.'
     }
   },
   {
@@ -1389,8 +1389,8 @@ export const radicals: Radical[] = [
       vi: 'sống, sinh ra, nảy nở, tươi sống, học sinh, cuộc đời'
     },
     componentMeaning: {
-      en: 'Usually relates to life, growth, birth, nature, or serves as a sound element.',
-      vi: 'Thường liên quan đến sự sống, sinh trưởng, sinh sản, tự nhiên hoặc làm thành tố gợi âm (sinh/tính/tinh).'
+      en: 'Usually relates to life, growth and birth, and often hints at sound (as in 性, 姓, 星).',
+      vi: 'Thường liên quan đến sự sống, sinh trưởng, sinh sản, và hay gợi âm (như trong 性, 姓, 星).'
     }
   },
   {
@@ -1403,8 +1403,8 @@ export const radicals: Radical[] = [
       vi: 'dùng, sử dụng, công dụng, việc cần làm'
     },
     componentMeaning: {
-      en: 'Usually shows use or function, or serves as a building or sound element.',
-      vi: 'Thường biểu thị sự sử dụng, tác dụng hoặc đóng vai trò thành tố cấu tạo/gợi âm.'
+      en: 'Usually shows use or function. Its form 甬 hints at sound in 通 and 痛.',
+      vi: 'Thường biểu thị sự sử dụng, tác dụng. Dạng 甬 gợi âm trong 通, 痛.'
     }
   },
   {
@@ -1429,8 +1429,8 @@ export const radicals: Radical[] = [
       vi: 'tấm vải (đơn vị đo vải), chân (nghĩa cổ)'
     },
     componentMeaning: {
-      en: 'Usually relates to legs and movement, cloth, or serves as a building block.',
-      vi: 'Thường liên quan đến chân/sự di chuyển, tấm vải hoặc làm thành tố cấu tạo.'
+      en: 'Usually pictures a foot or walking (as in 疑, 疎). Standing alone, 疋 is also a counter for bolts of cloth.',
+      vi: 'Thường gợi hình chân, bước đi (như trong 疑, 疎). Khi đứng riêng, 疋 còn là đơn vị đếm tấm vải.'
     }
   },
   {
@@ -1471,8 +1471,8 @@ export const radicals: Radical[] = [
       vi: 'màu trắng, sáng sủa, rõ ràng, trong sạch, nói/trình bày'
     },
     componentMeaning: {
-      en: 'Usually relates to white, light, clarity, or serves as a sound element.',
-      vi: 'Thường liên quan đến màu trắng, ánh sáng, sự rõ ràng, hoặc làm thành tố gợi âm (bạch/bá/phách).'
+      en: 'Usually relates to white, light or clarity, and often hints at sound (as in 拍, 泊, 迫). In 的 and 皆 it is only part of the shape.',
+      vi: 'Thường liên quan đến màu trắng, ánh sáng, sự rõ ràng, và hay gợi âm (như trong 拍, 泊, 迫). Trong 的, 皆 chỉ là một phần hình dạng.'
     }
   },
   {
@@ -1485,8 +1485,8 @@ export const radicals: Radical[] = [
       vi: 'da, lớp vỏ bên ngoài (da người, da thú, vỏ cây)'
     },
     componentMeaning: {
-      en: 'Usually relates to skin, outer coverings, tearing or peeling, or serves as a sound element.',
-      vi: 'Thường liên quan đến da, vỏ bọc bên ngoài, sự rách/tách vỏ hoặc làm thành tố gợi âm (bì/ba/phá).'
+      en: 'Usually relates to skin, an outer covering or peeling, and often hints at sound (as in 彼, 被, 波, 破).',
+      vi: 'Thường liên quan đến da, vỏ bọc bên ngoài, sự tách vỏ, và hay gợi âm (như trong 彼, 被, 波, 破).'
     }
   },
   {
@@ -1521,8 +1521,8 @@ export const radicals: Radical[] = [
     hanViet: 'mâu',
     meaning: { en: 'spear, lance (a thrusting weapon)', vi: 'cây giáo, cây mâu (vũ khí đâm)' },
     componentMeaning: {
-      en: 'Usually relates to spears and weapons, or serves as a building or sound element.',
-      vi: 'Thường liên quan đến vũ khí/giáo mác hoặc làm thành tố cấu tạo/gợi âm.'
+      en: 'Usually relates to spears and weapons, and hints at sound in 務.',
+      vi: 'Thường liên quan đến giáo mác, vũ khí, và gợi âm trong 務.'
     }
   },
   {
@@ -1575,8 +1575,8 @@ export const radicals: Radical[] = [
       vi: 'vết chân thú, dấu chân dẫm lên đất'
     },
     componentMeaning: {
-      en: 'Usually relates to footprints or treading, or serves as the legs of the character.',
-      vi: 'Thường liên quan đến dấu chân, dẫm đạp hoặc đóng vai trò phần chân cấu tạo chữ.'
+      en: 'Usually suggests animal tracks. Rare in common kanji.',
+      vi: 'Thường gợi dấu chân thú. Ít gặp trong kanji thông dụng.'
     }
   },
   {
@@ -1597,8 +1597,8 @@ export const radicals: Radical[] = [
     hanViet: 'huyệt',
     meaning: { en: 'cave, hole, deep pit, grave', vi: 'hang động, cái lỗ, hố sâu, huyệt mộ' },
     componentMeaning: {
-      en: 'Usually relates to caves, holes, empty space, or digging deep and researching.',
-      vi: 'Thường liên quan đến hang hốc, lỗ hổng, khoảng trống, sự đào sâu/nghiên cứu.'
+      en: 'Usually relates to caves, holes, empty space, or digging deep (as in 究, research).',
+      vi: 'Thường liên quan đến hang hốc, lỗ hổng, khoảng trống, hoặc sự đào sâu (như trong 究, nghiên cứu).'
     }
   },
   {
@@ -1611,8 +1611,8 @@ export const radicals: Radical[] = [
       vi: 'đứng, đứng thẳng, thiết lập, dựng lên, lập tức'
     },
     componentMeaning: {
-      en: 'Usually relates to standing, setting up, position, an end point, or serves as a sound element.',
-      vi: 'Thường liên quan đến tư thế đứng, sự dựng lập, vị trí, điểm kết thúc hoặc làm thành tố gợi âm.'
+      en: 'Usually relates to standing, setting up, or a position (as in 位), and hints at sound in 粒. In 章 and 童 it is only part of the shape.',
+      vi: 'Thường liên quan đến tư thế đứng, sự dựng lập, vị trí (như trong 位), và gợi âm trong 粒. Trong 章, 童 chỉ là một phần hình dạng.'
     }
   },
   {
@@ -1725,8 +1725,8 @@ export const radicals: Radical[] = [
       vi: 'mà, và (liên từ), bộ râu cằm (nghĩa gốc tượng hình)'
     },
     componentMeaning: {
-      en: 'Usually serves as a building block, or shows endurance or linking.',
-      vi: 'Thường đóng vai trò thành tố cấu tạo chữ hoặc biểu thị sự chịu đựng/liên kết.'
+      en: 'Rarely carries a meaning of its own in compounds. Seen in 耐 and 需.',
+      vi: 'Ít mang nghĩa riêng khi ghép chữ. Gặp trong 耐, 需.'
     }
   },
   {
@@ -1758,8 +1758,8 @@ export const radicals: Radical[] = [
     hanViet: 'duật',
     meaning: { en: 'writing brush, writing', vi: 'cây bút lông, viết lách' },
     componentMeaning: {
-      en: 'Usually relates to brushes, writing things down, or serves as a building block.',
-      vi: 'Thường liên quan đến bút viết, ghi chép hoặc đóng vai trò thành tố cấu tạo chữ.'
+      en: 'Usually relates to a writing brush and writing (as in 書, 筆).',
+      vi: 'Thường liên quan đến bút viết, ghi chép (như trong 書, 筆).'
     }
   },
   {
@@ -1784,8 +1784,8 @@ export const radicals: Radical[] = [
       vi: 'bề tôi, quan lại, thần dân, con mắt nhìn xuống (tượng hình cổ)'
     },
     componentMeaning: {
-      en: 'Usually relates to officials, retainers, submission, or serves as a building block.',
-      vi: 'Thường liên quan đến quan chức, bề tôi, sự phục tùng hoặc đóng vai trò thành tố cấu tạo.'
+      en: 'Usually relates to officials, subjects or obedience. Seen in 臨 and 臥.',
+      vi: 'Thường liên quan đến quan chức, bề tôi, sự phục tùng. Gặp trong 臨, 臥.'
     }
   },
   {
@@ -1798,8 +1798,8 @@ export const radicals: Radical[] = [
       vi: 'tự mình, bản thân, từ (khởi điểm), cái mũi (nghĩa gốc tượng hình)'
     },
     componentMeaning: {
-      en: 'Usually relates to the self, breath or the nose, a starting point, or serves as a building block.',
-      vi: 'Thường liên quan đến bản thân, hơi thở/mũi, điểm xuất phát hoặc làm thành tố cấu tạo.'
+      en: 'Usually relates to the nose and breath (as in 息, 鼻), oneself, or a starting point.',
+      vi: 'Thường liên quan đến mũi, hơi thở (như trong 息, 鼻), bản thân, điểm xuất phát.'
     }
   },
   {
@@ -1809,8 +1809,8 @@ export const radicals: Radical[] = [
     hanViet: 'chí',
     meaning: { en: 'arrive, reach, utmost, extreme', vi: 'đến, đạt tới, tột cùng, cực điểm' },
     componentMeaning: {
-      en: 'Usually shows arriving or reaching the highest degree, or serves as a sound element.',
-      vi: 'Thường biểu thị sự đến nơi, đạt tới mức độ cao nhất, hoặc làm thành tố gợi âm (chí/trí/đáo).'
+      en: 'Usually shows arriving or reaching (as in 到, 致), and hints at sound in 室.',
+      vi: 'Thường biểu thị sự đến nơi, đạt tới (như trong 到, 致), và gợi âm trong 室.'
     }
   },
   {
@@ -1820,8 +1820,8 @@ export const radicals: Radical[] = [
     hanViet: 'cữu',
     meaning: { en: 'mortar for pounding rice', vi: 'cái cối giã gạo' },
     componentMeaning: {
-      en: 'Usually relates to mortars, lifting with both hands, or serves as a building block.',
-      vi: 'Thường liên quan đến cối giã, nâng đỡ bằng hai tay hoặc làm thành tố cấu tạo.'
+      en: 'Usually relates to a mortar. In 興 it pictures two hands lifting.',
+      vi: 'Thường liên quan đến cối giã. Trong 興 gợi hình hai tay nâng lên.'
     }
   },
   {
@@ -1845,8 +1845,8 @@ export const radicals: Radical[] = [
       vi: 'sai lầm, trái ngược, hai bàn chân quay ngược chiều'
     },
     componentMeaning: {
-      en: 'Usually suggests opposition, dancing steps, or serves as a building block.',
-      vi: 'Thường gợi ý sự đối nghịch, bước chân nhảy múa hoặc làm thành tố cấu tạo.'
+      en: 'Usually suggests two feet turned opposite ways, or opposition (as in 舞).',
+      vi: 'Thường gợi hai bàn chân quay ngược hướng, sự trái ngược (như trong 舞).'
     }
   },
   {
@@ -1866,12 +1866,12 @@ export const radicals: Radical[] = [
     strokes: 6,
     hanViet: 'cấn',
     meaning: {
-      en: 'Gen trigram (mountain), stop, hard, stubborn',
-      vi: 'quẻ Cấn (núi), dừng lại, cứng rắn, ngoan cố'
+      en: 'Gen trigram (mountain), stop, hard',
+      vi: 'quẻ Cấn (núi), dừng lại, cứng rắn'
     },
     componentMeaning: {
-      en: 'Usually relates to stopping, limits, boundaries, or serves as a sound element.',
-      vi: 'Thường liên quan đến sự dừng lại, giới hạn, ranh giới hoặc làm thành tố gợi âm (cấn/ngân/căn/hạn).'
+      en: 'Usually relates to stopping or a limit, and often hints at sound (as in 限, 根, 眼, 銀).',
+      vi: 'Thường liên quan đến sự dừng lại, giới hạn, và hay gợi âm (như trong 限, 根, 眼, 銀).'
     }
   },
   {
@@ -1907,8 +1907,8 @@ export const radicals: Radical[] = [
     hanViet: 'hô, hổ',
     meaning: { en: "tiger stripes, tiger's head or skin", vi: 'vằn con hổ, đầu/da hổ' },
     componentMeaning: {
-      en: 'Usually relates to tigers, ferocity or majesty, or serves as a building block.',
-      vi: 'Thường liên quan đến loài hổ, sự hung dữ/uy nghi hoặc làm thành tố cấu tạo chữ.'
+      en: 'Usually relates to tigers, ferocity or majesty (as in 虎, 虐).',
+      vi: 'Thường liên quan đến loài hổ, sự hung dữ/uy nghi (như trong 虎, 虐).'
     }
   },
   {
@@ -1946,8 +1946,8 @@ export const radicals: Radical[] = [
       vi: 'đi, bước đi, ngã tư đường, hành động, hàng lối'
     },
     componentMeaning: {
-      en: 'Usually relates to streets, traffic, moving, acting, or guarding.',
-      vi: 'Thường liên quan đến đường phố, giao thông, sự di chuyển, hành động, bảo vệ.'
+      en: 'Usually relates to streets, traffic, moving, or acting.',
+      vi: 'Thường liên quan đến đường phố, giao thông, sự di chuyển, hành động.'
     }
   },
   {
@@ -1969,12 +1969,12 @@ export const radicals: Radical[] = [
     strokes: 6,
     hanViet: 'á',
     meaning: {
-      en: 'cover, place over, west (form 西)',
-      vi: 'che đậy, úp lên, phương Tây (biến thể 西)'
+      en: 'cover, place over',
+      vi: 'che đậy, úp lên'
     },
     componentMeaning: {
-      en: 'Usually shows covering from above, or serves as a building block.',
-      vi: 'Thường biểu thị sự che phủ từ trên xuống hoặc làm thành tố cấu tạo chữ.'
+      en: 'Usually shows covering from above (as in 覆). In 要 it is only part of the shape.',
+      vi: 'Thường biểu thị sự che phủ từ trên xuống (như trong 覆). Trong 要 chỉ là một phần hình dạng.'
     }
   },
   {
@@ -2017,8 +2017,8 @@ export const radicals: Radical[] = [
     hanViet: 'cốc',
     meaning: { en: 'valley, ravine', vi: 'thung lũng, khe núi' },
     componentMeaning: {
-      en: 'Usually relates to valleys, hollows that hold things, or serves as a sound element.',
-      vi: 'Thường liên quan đến thung lũng, khoảng trũng/chứa đựng hoặc làm thành tố gợi âm (cốc/dục/tục).'
+      en: 'Usually relates to valleys and hollows, and often hints at sound (as in 浴, 俗, 欲).',
+      vi: 'Thường liên quan đến thung lũng, chỗ trũng, và hay gợi âm (như trong 浴, 俗, 欲).'
     }
   },
   {
@@ -2031,8 +2031,8 @@ export const radicals: Radical[] = [
       vi: 'hạt đậu, cây đậu, cái đài đựng đồ cúng cổ'
     },
     componentMeaning: {
-      en: 'Usually relates to beans, old vessels, or serves as a building or sound element.',
-      vi: 'Thường liên quan đến các loại đậu, vật đựng cổ hoặc đóng vai trò thành tố cấu tạo/gợi âm.'
+      en: 'Usually relates to beans, or an old footed vessel (as in 豊). In 頭 it hints at sound.',
+      vi: 'Thường liên quan đến các loại đậu, hoặc bát đựng cổ có chân (như trong 豊). Trong 頭 bộ này gợi âm.'
     }
   },
   {
@@ -2042,8 +2042,8 @@ export const radicals: Radical[] = [
     hanViet: 'thỉ',
     meaning: { en: 'pig, hog', vi: 'con lợn, con heo' },
     componentMeaning: {
-      en: 'Usually relates to pigs, livestock (as in 家, a pig under a roof), or serves as a building block.',
-      vi: 'Thường liên quan đến loài lợn, chăn nuôi (như chữ 家 là lợn dưới mái nhà) hoặc làm thành tố cấu tạo.'
+      en: 'Usually relates to pigs and raising livestock (as in 家, 豚).',
+      vi: 'Thường liên quan đến loài lợn, chăn nuôi (như trong 家, 豚).'
     }
   },
   {
@@ -2140,8 +2140,8 @@ export const radicals: Radical[] = [
       vi: 'cay, vị cay, vất vả, cay đắng, thiên can Tân'
     },
     componentMeaning: {
-      en: 'Usually relates to spicy taste, hardship, ancient punishment, or serves as a building block.',
-      vi: 'Thường liên quan đến vị cay, sự cực nhọc, hình phạt cổ hoặc làm thành tố cấu tạo.'
+      en: 'Usually relates to a sharp taste, hardship, or old punishments (as in 辞).',
+      vi: 'Thường liên quan đến vị cay, sự cực nhọc, hình phạt cổ (như trong 辞).'
     }
   },
   {
@@ -2154,8 +2154,8 @@ export const radicals: Radical[] = [
       vi: 'chi Thìn (rồng), thời gian, buổi sớm, sao'
     },
     componentMeaning: {
-      en: 'Usually relates to shaking (震), farming (農), early morning (晨), or serves as a sound element.',
-      vi: 'Thường liên quan đến sự rung chuyển (震), nông nghiệp (農), buổi sớm (晨), hoặc làm thành tố gợi âm (thần/chấn).'
+      en: 'Seen in 震 (shaking), 農 (farming) and 晨 (early morning), and often hints at sound (as in 振).',
+      vi: 'Gặp trong 震 (rung chuyển), 農 (nông nghiệp), 晨 (buổi sớm), và hay gợi âm (thần/chấn, như trong 振).'
     }
   },
   {
@@ -2178,8 +2178,8 @@ export const radicals: Radical[] = [
     hanViet: 'ấp',
     meaning: { en: 'town, area of land, city, village', vi: 'ấp, vùng đất, thành thị, làng mạc' },
     componentMeaning: {
-      en: 'Usually relates to place names, cities, villages, or administrative areas.',
-      vi: 'Thường liên quan đến địa danh, thành thị, làng xã, khu vực hành chính.'
+      en: 'Written as 阝 on the right of a kanji (as in 都, 部, 郡). Usually relates to place names, cities, villages, or administrative areas.',
+      vi: 'Khi là 阝 bên phải chữ (như 都, 部, 郡). Thường liên quan đến địa danh, thành thị, làng xã, khu vực hành chính.'
     }
   },
   {
@@ -2220,8 +2220,8 @@ export const radicals: Radical[] = [
       vi: 'làng xóm, quê hương, dặm (đơn vị đo độ dài)'
     },
     componentMeaning: {
-      en: 'Usually relates to the countryside, fields, units of measure, distance, or serves as a sound element.',
-      vi: 'Thường liên quan đến làng quê, đồng ruộng, đơn vị đo lường, khoảng cách hoặc làm thành tố gợi âm.'
+      en: 'Usually relates to villages, fields or a unit of distance, and often hints at sound (as in 理, 裏). In 重 and 量 it is only part of the shape.',
+      vi: 'Thường liên quan đến làng quê, đồng ruộng, đơn vị đo khoảng cách, và hay gợi âm (như trong 理, 裏). Trong 重, 量 chỉ là một phần hình dạng.'
     }
   },
   {
@@ -2245,8 +2245,8 @@ export const radicals: Radical[] = [
       vi: 'dài, lâu dài, trưởng thành, người đứng đầu'
     },
     componentMeaning: {
-      en: 'Usually relates to length, a long time, a leading position, or serves as a sound element.',
-      vi: 'Thường liên quan đến chiều dài, thời gian lâu, vị trí đứng đầu hoặc làm thành tố gợi âm (trường/trương).'
+      en: 'Usually relates to length, a long time or being at the head, and often hints at sound (as in 張, 帳).',
+      vi: 'Thường liên quan đến chiều dài, thời gian lâu, vị trí đứng đầu, và hay gợi âm (như trong 張, 帳).'
     }
   },
   {
@@ -2269,10 +2269,10 @@ export const radicals: Radical[] = [
     variants: ['阝'],
     strokes: 8,
     hanViet: 'phụ',
-    meaning: { en: 'mound, hill, earthen steps', vi: 'gò đất, đồi núi, bậc thang đất' },
+    meaning: { en: 'mound, hill, slope', vi: 'gò đất, đồi, sườn dốc' },
     componentMeaning: {
-      en: 'Usually relates to hills, high and low ground, steps, going up and down, or separation.',
-      vi: 'Thường liên quan đến đồi núi, địa hình cao thấp, bậc thềm, sự lên xuống, ngăn cách.'
+      en: 'Written as 阝 on the left of a kanji (as in 院, 階, 陽). Usually relates to hills, high and low ground, steps, going up and down, or separation.',
+      vi: 'Khi là 阝 bên trái chữ (như 院, 階, 陽). Thường liên quan đến đồi núi, địa hình cao thấp, bậc thềm, sự lên xuống, ngăn cách.'
     }
   },
   {
@@ -2280,10 +2280,13 @@ export const radicals: Radical[] = [
     char: '隶',
     strokes: 8,
     hanViet: 'đãi, lệ',
-    meaning: { en: 'reach, catch up, slave, dependent', vi: 'kịp, đuổi kịp, nô lệ, phụ thuộc' },
+    meaning: {
+      en: 'catch up, reach; slave (as a short form of 隸)',
+      vi: 'đuổi kịp, theo kịp; nô lệ (dạng rút gọn của 隸)'
+    },
     componentMeaning: {
-      en: 'Usually relates to dependence, reaching, or serves as a building block.',
-      vi: 'Thường liên quan đến sự phụ thuộc, đạt tới hoặc đóng vai trò thành tố cấu tạo.'
+      en: 'Usually relates to catching up or reaching. Rare in common kanji.',
+      vi: 'Thường liên quan đến sự đuổi kịp, đạt tới. Ít gặp trong kanji thông dụng.'
     }
   },
   {
@@ -2293,8 +2296,8 @@ export const radicals: Radical[] = [
     hanViet: 'chuy',
     meaning: { en: 'short-tailed bird, birds', vi: 'chim đuôi ngắn, loài chim' },
     componentMeaning: {
-      en: 'Usually relates to birds, gathering (like birds perched on a tree in 集), or serves as a building block.',
-      vi: 'Thường liên quan đến loài chim, sự tụ họp (như chim đậu trên cây trong 集) hoặc làm thành tố cấu tạo.'
+      en: 'Usually relates to birds (as in 集), and often hints at sound (as in 推, 維).',
+      vi: 'Thường liên quan đến loài chim (như trong 集), và hay gợi âm (như trong 推, 維).'
     }
   },
   {
@@ -2319,8 +2322,8 @@ export const radicals: Radical[] = [
       vi: 'màu xanh (xanh lá, xanh trời), trẻ trung, tươi mới'
     },
     componentMeaning: {
-      en: 'Usually relates to blue and green, purity and youth, or serves as a sound element.',
-      vi: 'Thường liên quan đến màu xanh, sự trong sạch/tươi trẻ, hoặc đóng vai trò thành tố gợi âm (thanh/tình/tĩnh/tinh).'
+      en: 'Usually relates to blue-green, purity or freshness, and often hints at sound (as in 清, 晴, 精, 請).',
+      vi: 'Thường liên quan đến màu xanh, sự trong sạch/tươi trẻ, và hay gợi âm (như trong 清, 晴, 精, 請).'
     }
   },
   {
@@ -2333,8 +2336,8 @@ export const radicals: Radical[] = [
       vi: 'không phải, sai trái, trái ngược, phê phán'
     },
     componentMeaning: {
-      en: 'Usually shows negation, opposition, faults, or serves as a sound element.',
-      vi: 'Thường biểu thị sự phủ định, trái ngược, lỗi lầm hoặc làm thành tố gợi âm (phi/bi/bài).'
+      en: 'Usually shows negation, opposition or wrongdoing, and often hints at sound (as in 悲, 排, 俳).',
+      vi: 'Thường biểu thị sự phủ định, trái ngược, lỗi lầm, và hay gợi âm (như trong 悲, 排, 俳).'
     }
   },
   {
@@ -2364,10 +2367,13 @@ export const radicals: Radical[] = [
     char: '韋',
     strokes: 9,
     hanViet: 'vi',
-    meaning: { en: 'soft leather, surround, oppose', vi: 'da mềm, vây quanh, trái ngược' },
+    meaning: {
+      en: 'tanned leather, soft leather, surround, oppose (old sense)',
+      vi: 'da thuộc, da mềm, vây quanh, trái ngược (nghĩa cổ)'
+    },
     componentMeaning: {
-      en: 'Usually serves as a sound element, or relates to soft leather or surrounding.',
-      vi: 'Thường đóng vai trò thành tố gợi âm (vi/vĩ) hoặc liên quan đến da mềm/bao quanh.'
+      en: 'Usually relates to tanned, soft leather, and often hints at sound (as in 偉, 違, 緯).',
+      vi: 'Thường liên quan đến da thuộc, da mềm, và hay gợi âm (như trong 偉, 違, 緯).'
     }
   },
   {
@@ -2388,8 +2394,8 @@ export const radicals: Radical[] = [
     hanViet: 'âm',
     meaning: { en: 'sound, noise, news', vi: 'âm thanh, tiếng động, tin tức' },
     componentMeaning: {
-      en: 'Usually relates to sound, echoes, music, or serves as a sound element.',
-      vi: 'Thường liên quan đến âm thanh, tiếng vang, âm nhạc hoặc làm thành tố gợi âm.'
+      en: 'Usually relates to sound, echoes or music (as in 響, 韻), and hints at sound in 暗.',
+      vi: 'Thường liên quan đến âm thanh, tiếng vang, âm nhạc (như trong 響, 韻), và gợi âm trong 暗.'
     }
   },
   {
@@ -2397,10 +2403,10 @@ export const radicals: Radical[] = [
     char: '頁',
     strokes: 9,
     hanViet: 'hiệt',
-    meaning: { en: 'page, head (old sense)', vi: 'trang sách, cái đầu (nghĩa cổ)' },
+    meaning: { en: 'head (original sense), page', vi: 'cái đầu (nghĩa gốc), trang sách' },
     componentMeaning: {
-      en: 'Usually relates to the head, face, forehead, neck, pages, or headings.',
-      vi: 'Thường liên quan đến đầu, khuôn mặt, trán, cổ, trang giấy, đề mục.'
+      en: 'Usually relates to the head, face, forehead or neck (as in 顔, 頭, 額). The sense of page belongs to 頁 standing alone.',
+      vi: 'Thường liên quan đến đầu, khuôn mặt, trán, cổ (như trong 顔, 頭, 額). Nghĩa trang sách chỉ có khi 頁 đứng riêng.'
     }
   },
   {
@@ -2447,8 +2453,8 @@ export const radicals: Radical[] = [
     hanViet: 'thủ',
     meaning: { en: 'head, neck, leader, beginning', vi: 'cái đầu, cổ, người đứng đầu, khởi đầu' },
     componentMeaning: {
-      en: 'Usually relates to the head, a leading position, or serves as a building block.',
-      vi: 'Thường liên quan đến đầu, vị trí dẫn đầu hoặc làm thành tố cấu tạo.'
+      en: 'Usually relates to the head or leading. Seen in 道.',
+      vi: 'Thường liên quan đến cái đầu, vị trí dẫn đầu. Gặp trong 道.'
     }
   },
   {
@@ -2469,8 +2475,8 @@ export const radicals: Radical[] = [
     hanViet: 'mã',
     meaning: { en: 'horse', vi: 'con ngựa' },
     componentMeaning: {
-      en: 'Usually relates to horses, riding, post stations, travel, or surprise and noise.',
-      vi: 'Thường liên quan đến ngựa, cưỡi ngựa, trạm dịch, giao thông, sự kinh ngạc/ồn ào.'
+      en: 'Usually relates to horses, riding, post stations, or travel. In 驚 and 騒 it shows a startled, restless horse.',
+      vi: 'Thường liên quan đến ngựa, cưỡi ngựa, trạm dịch, đi lại. Trong 驚, 騒, bộ này gợi hình ngựa hoảng sợ, náo động.'
     }
   },
   {
@@ -2541,8 +2547,8 @@ export const radicals: Radical[] = [
       vi: 'cái đỉnh/vạc ba chân bằng đồng hoặc gốm'
     },
     componentMeaning: {
-      en: 'Relates to three-legged cauldrons, or serves as a building block.',
-      vi: 'Liên quan đến nồi vạc ba chân hoặc đóng vai trò thành tố cấu tạo.'
+      en: 'Relates to a three-legged cauldron, and hints at sound in 隔. Rare in common kanji.',
+      vi: 'Liên quan đến nồi vạc ba chân, và gợi âm trong 隔. Ít gặp trong kanji thông dụng.'
     }
   },
   {
@@ -2596,8 +2602,8 @@ export const radicals: Radical[] = [
     hanViet: 'lộc',
     meaning: { en: 'deer', vi: 'con hươu, con nai' },
     componentMeaning: {
-      en: 'Usually relates to deer, graceful beauty (麗), or the foot of a mountain (麓).',
-      vi: 'Thường liên quan đến hươu nai, vẻ đẹp thanh tú (麗), chân núi (麓).'
+      en: 'Usually relates to deer. Also seen in 麗 (graceful beauty) and 麓 (foot of a mountain).',
+      vi: 'Thường liên quan đến hươu nai. Cũng gặp trong 麗 (vẻ đẹp thanh tú) và 麓 (chân núi).'
     }
   },
   {
@@ -2619,8 +2625,8 @@ export const radicals: Radical[] = [
     hanViet: 'ma',
     meaning: { en: 'hemp, hemp fiber, numbness', vi: 'cây gai dầu, sợi gai, tê dại' },
     componentMeaning: {
-      en: 'Usually relates to hemp and hemp cloth, polishing, or hints at the sound ma.',
-      vi: 'Thường liên quan đến cây gai/vải gai, sự mài giũa hoặc làm thành tố gợi âm (ma).'
+      en: 'Usually relates to hemp and hemp cloth, and often hints at sound (as in 摩, 磨, 魔).',
+      vi: 'Thường liên quan đến cây gai, vải gai, và hay gợi âm (như trong 摩, 磨, 魔).'
     }
   },
   {
@@ -2762,8 +2768,8 @@ export const radicals: Radical[] = [
     hanViet: 'long',
     meaning: { en: 'dragon, emperor, extraordinary', vi: 'con rồng, bậc đế vương, phi thường' },
     componentMeaning: {
-      en: 'Usually relates to dragons, majesty, or waterfalls.',
-      vi: 'Thường liên quan đến rồng, sự uy nghiêm, thác nước.'
+      en: 'Usually relates to dragons or majesty.',
+      vi: 'Thường liên quan đến rồng, sự uy nghiêm.'
     }
   },
   {
@@ -2783,7 +2789,10 @@ export const radicals: Radical[] = [
     char: '龠',
     strokes: 17,
     hanViet: 'dược',
-    meaning: { en: 'ancient flute with many holes, harmony', vi: 'ống sáo cổ nhiều lỗ, hòa hợp' },
+    meaning: {
+      en: 'ancient flute with many holes, harmony of sound (as in 龢)',
+      vi: 'ống sáo cổ nhiều lỗ, hòa âm (như trong 龢)'
+    },
     componentMeaning: {
       en: 'Relates to the ancient flute and harmony of sound.',
       vi: 'Liên quan đến nhạc cụ sáo cổ và sự hòa âm.'
