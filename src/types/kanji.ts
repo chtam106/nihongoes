@@ -37,12 +37,22 @@ export type KanjiExample = {
 export type KanjiComponentRole = 'radical' | 'semantic' | 'phonetic' | 'other';
 
 /** One building block of a kanji, tagged with the role it plays. */
-export type KanjiComponent = {
+type KanjiComponentBase = {
+  /** The glyph as it appears inside the kanji (氵, 阝, ⺼...). */
   char: string;
-  role: KanjiComponentRole;
   /** Hán-Việt of the part when it is a kanji with a known one; filled in at load time (`han-viet.ts`). */
   hanViet?: string;
 };
+
+/** The kanji's main radical: `radical` is its Kangxi number (1-214), which every lookup uses. */
+export type KanjiRadicalComponent = KanjiComponentBase & {
+  role: 'radical';
+  radical: number;
+};
+
+export type KanjiComponent =
+  | KanjiRadicalComponent
+  | (KanjiComponentBase & { role: Exclude<KanjiComponentRole, 'radical'> });
 
 export type KanjiEntry = {
   /** The kanji character itself, e.g. 一. */
@@ -56,7 +66,7 @@ export type KanjiEntry = {
    * Full component breakdown with roles (bộ thủ chính / gợi nghĩa / gợi âm / khác).
    * List every building block; exactly one should be `radical` (the dictionary
    * radical). For an atomic kanji that is itself a radical, use a single
-   * `radical` part equal to the character (e.g. 木 -> [{ char: '木', role: 'radical' }]).
+   * `radical` part equal to the character (e.g. 木 -> [{ char: '木', role: 'radical', radical: 75 }]).
    */
   parts: KanjiComponent[];
   /** Optional memory aid, e.g. "person 亻 resting by a tree 木 = rest". Only set when there is a good one. */

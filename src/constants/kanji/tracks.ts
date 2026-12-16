@@ -14,7 +14,6 @@ import type { KanjiLesson } from './types.ts';
 import { buildHanVietMap, withHanViet } from './han-viet.ts';
 import { KANJI_TRACK_META, type KanjiTrackMeta, type KanjiTrackSlug } from './track-meta.ts';
 import {
-  getRadicalByChar,
   kanjiLessonPath,
   kanjiQuizPath,
   kanjiTrackPath,
@@ -70,19 +69,11 @@ export function computeRadicalUsage(): Record<number, number> {
   for (const track of kanjiTracks) {
     for (const lesson of track.lessons) {
       for (const kanji of lesson.kanji) {
-        const radicalPart = kanji.parts.find((part) => part.role === 'radical');
-
-        if (!radicalPart) {
-          continue;
+        for (const part of kanji.parts) {
+          if (part.role === 'radical') {
+            usage[part.radical] = (usage[part.radical] ?? 0) + 1;
+          }
         }
-
-        const radical = getRadicalByChar(radicalPart.char);
-
-        if (!radical) {
-          continue;
-        }
-
-        usage[radical.number] = (usage[radical.number] ?? 0) + 1;
       }
     }
   }

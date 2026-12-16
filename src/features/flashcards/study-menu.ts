@@ -4,7 +4,7 @@ import {
   capitalizeHanViet,
   formatKunReading,
   formatRadicalMeaning,
-  getRadicalByChar,
+  getPartRadical,
   type Radical
 } from '@/constants/kanji/index.ts';
 import type { KanjiComponent, KanjiComponentRole } from '@/types/kanji.ts';
@@ -184,7 +184,7 @@ export function kanjiReadingsAskContext(onyomi: string[], kunyomi: string[]): As
 export function kanjiPartsAskText(parts: KanjiComponent[], locale: Locale) {
   const vi = locale === 'vi';
   const line = (part: KanjiComponent) => {
-    const radical = getRadicalByChar(part.char);
+    const radical = getPartRadical(part);
     const details = [`${part.char}: ${PART_ROLE_LABELS[part.role][locale]}`];
 
     if (radical) {

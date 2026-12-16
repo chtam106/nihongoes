@@ -52,8 +52,9 @@ describe('getRadicalStrokeIndex', () => {
     const ordered = radicalsInStrokeOrder();
 
     expect(getRadicalStrokeIndex(ordered[79]!)).toBe(80);
-    expect(ordered[79]!.char).toBe('比');
-    expect(getRadicalStrokeIndex(80)).toBe(94);
+    expect(ordered[79]!.char).toBe('毋');
+    expect(getRadicalStrokeIndex(80)).toBe(80);
+    expect(getRadicalStrokeIndex(81)).toBe(81);
   });
 });
 
@@ -68,8 +69,8 @@ describe('radicalsForQuizRange', () => {
     const pool = radicalsForQuizRange({ from: 71, to: 80 });
 
     expect(pool).toEqual(pageOrder.slice(70, 80));
-    expect(pool.map((radical) => radical.char)).not.toContain('母');
-    expect(pool.at(-1)?.char).toBe('比');
+    expect(pool.map((radical) => radical.char)).toContain('毋');
+    expect(pool.at(-1)?.char).toBe('毋');
   });
 
   it('uses every radical for the default range', () => {
@@ -83,11 +84,11 @@ describe('radicalQuizPrompts', () => {
     const water = radicals.find((radical) => radical.char === '水');
 
     expect(person?.variants).toEqual(['亻']);
-    expect(water?.variants).toEqual(['氵']);
+    expect(water?.variants).toEqual(['氵', '氺']);
 
     const prompts = radicalQuizPrompts([person!, water!]);
 
-    expect(prompts.map((prompt) => prompt.glyph)).toEqual(['人', '亻', '水', '氵']);
+    expect(prompts.map((prompt) => prompt.glyph)).toEqual(['人', '亻', '水', '氵', '氺']);
     expect(prompts.filter((prompt) => prompt.radical.char === '人')).toHaveLength(2);
     expect(
       prompts.every(
