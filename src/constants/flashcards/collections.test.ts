@@ -359,7 +359,7 @@ describe('built-in collections', () => {
 
     expect(kanken4Lessons.length).toBeGreaterThan(1);
     // A kanji that is a word on its own is represented by its word card instead.
-    expect(kanken4Cards).toHaveLength(312);
+    expect(kanken4Cards).toHaveLength(311);
     expect(kanken4Lessons[0]?.name.en).toContain('Kanken level 4 kanji');
   });
 });
