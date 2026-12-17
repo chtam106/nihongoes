@@ -267,9 +267,20 @@ export function KanjiGlossProvider({ glosses, children }: KanjiGlossProviderProp
   return <KanjiGlossContext.Provider value={glosses}>{children}</KanjiGlossContext.Provider>;
 }
 
-/** True inside a `KanjiGlossProvider`, where `WordKanjiGlossList` has data to list. */
-export function useHasKanjiGlosses(): boolean {
-  return useContext(KanjiGlossContext) !== null;
+/**
+ * True when `WordKanjiGlossList` shows every kanji of the word with its Hán-Việt: inside a
+ * `KanjiGlossProvider`, and no kanji of the word lacks one (a kanji with no card shows its glyph alone).
+ */
+export function useKanjiListHasHanViet(word: string | undefined): boolean {
+  const glosses = useContext(KanjiGlossContext);
+
+  if (!glosses || !word) {
+    return false;
+  }
+
+  return [...word]
+    .filter((char) => char !== '々' && /\p{Script=Han}/u.test(char))
+    .every((char) => Boolean(glosses[char]?.hanViet));
 }
 
 const HAN = /\p{Script=Han}/u;

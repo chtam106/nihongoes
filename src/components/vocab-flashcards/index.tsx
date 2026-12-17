@@ -44,7 +44,7 @@ import { SpeakButton } from '@/components/speak-button';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { FLASHCARD_MAX_WIDTH, FLASHCARD_MIN_HEIGHT } from '@/theme/flashcard.ts';
-import { useHasKanjiGlosses, WordKanjiGlossList } from '@/components/kanji-gloss';
+import { useKanjiListHasHanViet, WordKanjiGlossList } from '@/components/kanji-gloss';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
@@ -413,8 +413,9 @@ export function FlipCard({
       : undefined;
   // With the meaning in front, a kanji card's Hán-Việt moves to the Japanese face (under the word,
   // above its kanji list), where it no longer hints at the answer.
-  // Where the word's kanji list shows (review pages), it already gives each kanji's Hán-Việt.
-  const hasKanjiList = useHasKanjiGlosses() && Boolean(glossWord);
+  // Where the word's kanji list shows (review pages), it already gives each kanji's Hán-Việt,
+  // unless one of its kanji has no Hán-Việt there: then the word's line stays.
+  const hasKanjiList = useKanjiListHasHanViet(glossWord);
   const movedHanViet =
     front === 'meaning' && !hasKanjiList
       ? hanVietOf(item.meaning[locale], locale, type, kanjiWord)
