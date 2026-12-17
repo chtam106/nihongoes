@@ -705,6 +705,10 @@ async function main() {
 
   const entries: ManifestEntry[] = [];
   const cache = readCache();
+  const uploadedPath = join(outDir, 'uploaded.json');
+  const uploaded = existsSync(uploadedPath)
+    ? (JSON.parse(readFileSync(uploadedPath, 'utf8')) as Record<string, string>)
+    : {};
   let made = 0;
 
   /** Clips made or kept in this run, by file: two cards the site speaks the same way share one. */
@@ -732,7 +736,8 @@ async function main() {
     const cacheKey = `${file}|${card.text}|${card.expected}|${speed}|e${ENCODE_VERSION}`;
     const cached = cache[cacheKey];
 
-    if (cached && existsSync(outPath)) {
+    // Made before and still here, or uploaded (the file may be gone after voicevox:upload --restore).
+    if (cached && (existsSync(outPath) || file.slice('audio/'.length) in uploaded)) {
       const entry = { ...card, ...cached, file };
 
       entries.push(entry);

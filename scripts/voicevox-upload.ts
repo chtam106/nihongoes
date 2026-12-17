@@ -3,17 +3,23 @@
  * them from (`NEXT_PUBLIC_VOICEVOX_AUDIO_URL`). Only new or changed files are sent: the sha256 of
  * every uploaded file is kept in `voicevox-out/uploaded.json`.
  *
+ * After each upload the two records (`cache.json`: what pnpm voicevox:audio made, `uploaded.json`:
+ * what is on R2) are backed up to `_meta/` in the bucket. If `voicevox-out/` is lost, `--restore`
+ * brings them back, and pnpm voicevox:audio then skips every clip already on R2 instead of making
+ * them all again.
+ *
  * Needs in `.env.local` (an R2 API token with Object Read & Write on the bucket):
  *   R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET
  * Run with:
  *   pnpm voicevox:upload             (upload what changed)
  *   pnpm voicevox:upload --dry-run   (list what would be uploaded)
  *   pnpm voicevox:upload --force     (upload everything again)
+ *   pnpm voicevox:upload --restore   (download the records from R2 into voicevox-out/)
  *
  * Uses the S3-compatible API with a hand-rolled SigV4 signature, so it needs no AWS SDK.
  */
 import { createHash, createHmac } from 'node:crypto';
-import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -21,12 +27,16 @@ const rootDir = join(dirname(fileURLToPath(import.meta.url)), '..');
 const outDir = join(rootDir, 'voicevox-out');
 const audioDir = join(outDir, 'audio');
 const recordPath = join(outDir, 'uploaded.json');
+const cachePath = join(outDir, 'cache.json');
+/** The local records backed up to the bucket, by file name under `_meta/`. */
+const META_FILES = { 'cache.json': cachePath, 'uploaded.json': recordPath };
 const CONCURRENCY = 8;
 /** A file name is the hash of the text it speaks, so a cached copy is right for as long as it is kept. */
 const CACHE_CONTROL = 'public, max-age=31536000, immutable';
 
 const dryRun = process.argv.includes('--dry-run');
 const force = process.argv.includes('--force');
+const restore = process.argv.includes('--restore');
 
 const sha256 = (data: Buffer | string) => createHash('sha256').update(data).digest('hex');
 const hmac = (key: Buffer | string, data: string) =>
@@ -56,23 +66,28 @@ function listFiles(dir: string): string[] {
 
 type R2Config = { accountId: string; accessKeyId: string; secretAccessKey: string; bucket: string };
 
-/** PUT one object with an AWS Signature V4 header (region `auto`, service `s3`). */
-async function putObject(config: R2Config, key: string, body: Buffer): Promise<void> {
+/** One request signed with AWS Signature V4 (region `auto`, service `s3`). */
+async function r2Request(
+  config: R2Config,
+  method: 'GET' | 'PUT',
+  key: string,
+  body?: Buffer,
+  extraHeaders: Record<string, string> = {}
+): Promise<Response> {
   const host = `${config.accountId}.r2.cloudflarestorage.com`;
   const path = `/${config.bucket}/${key.split('/').map(encodeURIComponent).join('/')}`;
   const amzDate = new Date().toISOString().replace(/[:-]|\.\d{3}/g, '');
   const day = amzDate.slice(0, 8);
-  const payloadHash = sha256(body);
+  const payloadHash = sha256(body ?? '');
   const headers: Record<string, string> = {
-    'cache-control': CACHE_CONTROL,
-    'content-type': 'audio/mp4',
+    ...extraHeaders,
     host,
     'x-amz-content-sha256': payloadHash,
     'x-amz-date': amzDate
   };
   const signedHeaders = Object.keys(headers).sort().join(';');
   const canonicalRequest = [
-    'PUT',
+    method,
     path,
     '',
     ...Object.keys(headers)
@@ -89,13 +104,27 @@ async function putObject(config: R2Config, key: string, body: Buffer): Promise<v
     'aws4_request'
   );
   const signature = createHmac('sha256', signingKey).update(stringToSign).digest('hex');
-  const response = await fetch(`https://${host}${path}`, {
-    method: 'PUT',
+
+  return fetch(`https://${host}${path}`, {
+    method,
     headers: {
       ...headers,
       authorization: `AWS4-HMAC-SHA256 Credential=${config.accessKeyId}/${scope}, SignedHeaders=${signedHeaders}, Signature=${signature}`
     },
-    body: new Uint8Array(body)
+    body: body && new Uint8Array(body)
+  });
+}
+
+async function putObject(
+  config: R2Config,
+  key: string,
+  body: Buffer,
+  contentType = 'audio/mp4',
+  cacheControl = CACHE_CONTROL
+): Promise<void> {
+  const response = await r2Request(config, 'PUT', key, body, {
+    'cache-control': cacheControl,
+    'content-type': contentType
   });
 
   if (!response.ok) {
@@ -103,11 +132,56 @@ async function putObject(config: R2Config, key: string, body: Buffer): Promise<v
   }
 }
 
+/** Copies the local records to `_meta/` in the bucket. */
+async function backupMeta(config: R2Config): Promise<void> {
+  for (const [name, path] of Object.entries(META_FILES)) {
+    if (existsSync(path)) {
+      await putObject(config, `_meta/${name}`, readFileSync(path), 'application/json', 'no-store');
+    }
+  }
+}
+
+/** Downloads the records from `_meta/`; a local copy is kept unless --force. */
+async function restoreMeta(config: R2Config): Promise<void> {
+  mkdirSync(outDir, { recursive: true });
+
+  for (const [name, path] of Object.entries(META_FILES)) {
+    if (existsSync(path) && !force) {
+      console.log(`voicevox-out/${name} already exists: kept (--force to replace it)`);
+      continue;
+    }
+
+    const response = await r2Request(config, 'GET', `_meta/${name}`);
+
+    if (!response.ok) {
+      throw new Error(`GET _meta/${name}: ${response.status} ${await response.text()}`);
+    }
+
+    writeFileSync(path, Buffer.from(await response.arrayBuffer()));
+    console.log(`Restored voicevox-out/${name}`);
+  }
+}
+
+function readConfig(): R2Config {
+  return {
+    accountId: requireEnv('R2_ACCOUNT_ID'),
+    accessKeyId: requireEnv('R2_ACCESS_KEY_ID'),
+    secretAccessKey: requireEnv('R2_SECRET_ACCESS_KEY'),
+    bucket: requireEnv('R2_BUCKET')
+  };
+}
+
 async function main() {
   const envFile = join(rootDir, '.env.local');
 
   if (existsSync(envFile)) {
     process.loadEnvFile(envFile);
+  }
+
+  if (restore) {
+    await restoreMeta(readConfig());
+
+    return;
   }
 
   if (!existsSync(audioDir)) {
@@ -134,12 +208,7 @@ async function main() {
     return;
   }
 
-  const config: R2Config = {
-    accountId: requireEnv('R2_ACCOUNT_ID'),
-    accessKeyId: requireEnv('R2_ACCESS_KEY_ID'),
-    secretAccessKey: requireEnv('R2_SECRET_ACCESS_KEY'),
-    bucket: requireEnv('R2_BUCKET')
-  };
+  const config = readConfig();
   let done = 0;
   let next = 0;
 
@@ -164,6 +233,8 @@ async function main() {
   } finally {
     writeFileSync(recordPath, `${JSON.stringify(record, null, 2)}\n`);
   }
+
+  await backupMeta(config);
 
   console.log(`Done: uploaded ${done} files to ${config.bucket}.`);
 }

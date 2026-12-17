@@ -48,6 +48,8 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { TrackCurrentLesson } from '@/features/course/current-lesson';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { VocabCardGrid } from '@/components/vocab-card-grid';
+import { KanjiGlossProvider, WordKanjiGlossList } from '@/components/kanji-gloss';
+import type { KanjiGlossMap } from '@/constants/kanji/index.ts';
 import { flashcardCardId, type DefaultCollection } from '@/constants/flashcards/collections.ts';
 import { SaveableCard, SaveCardScope } from '@/features/flashcards/save-card-gesture.tsx';
 import { VocabHeadword } from '@/components/vocab-headword';
@@ -126,6 +128,7 @@ function PhrasesSection({ lesson }: PhrasesSectionProps) {
               <Typography variant="body2" sx={{ mt: 0.5 }}>
                 {phrase.meaning[locale]}
               </Typography>
+              <WordKanjiGlossList word={phrase.kanji} />
             </SpeakableSurface>
           </SaveableCard>
         ))}
@@ -407,9 +410,11 @@ function PracticePanel({ level, lesson }: PracticePanelProps) {
 type LessonPageProps = {
   level: CourseLevel;
   defaults: readonly DefaultCollection[];
+  /** Hán-Việt and meaning of the kanji in this lesson's vocabulary (server-built). */
+  kanjiGlosses: KanjiGlossMap;
 };
 
-function LessonPage({ level, defaults }: LessonPageProps) {
+function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
   const { lessonId } = useParams<{ lessonId: string }>();
   const { locale, t } = useTranslation();
 
@@ -427,87 +432,89 @@ function LessonPage({ level, defaults }: LessonPageProps) {
 
   return (
     <SaveCardScope defaults={defaults}>
-      <TrackCurrentLesson
-        trackKey={level}
-        course={{ en: `JLPT ${course.code}`, vi: `JLPT ${course.code}` }}
-        lessonId={lesson.id}
-        number={lesson.number}
-        title={lesson.title}
-        path={lessonPath(level, lesson.id)}
-      />
-      <PageContainer>
-        <Stack spacing={4}>
-          <Box>
-            <PageBreadcrumb
-              title={lesson.title[locale]}
-              items={[
-                { label: `JLPT ${course.code}`, to: coursePath(level) },
-                { label: t('course.lessonLabel', { number: lesson.number }) }
-              ]}
-            />
+      <KanjiGlossProvider glosses={kanjiGlosses}>
+        <TrackCurrentLesson
+          trackKey={level}
+          course={{ en: `JLPT ${course.code}`, vi: `JLPT ${course.code}` }}
+          lessonId={lesson.id}
+          number={lesson.number}
+          title={lesson.title}
+          path={lessonPath(level, lesson.id)}
+        />
+        <PageContainer>
+          <Stack spacing={4}>
+            <Box>
+              <PageBreadcrumb
+                title={lesson.title[locale]}
+                items={[
+                  { label: `JLPT ${course.code}`, to: coursePath(level) },
+                  { label: t('course.lessonLabel', { number: lesson.number }) }
+                ]}
+              />
 
-            <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
-              {lesson.focus[locale]}
-            </Typography>
-          </Box>
-
-          <VocabularySection lesson={lesson} />
-          <PhrasesSection lesson={lesson} />
-          <GrammarSection lesson={lesson} />
-          <ConversationSection lesson={lesson} />
-
-          <PracticePanel level={level} lesson={lesson} />
-
-          <ReferenceSection lesson={lesson} />
-
-          <Stack
-            className="no-print"
-            direction="row"
-            spacing={1.5}
-            sx={{ justifyContent: 'space-between' }}
-          >
-            <Box sx={{ flex: 1, display: 'flex', justifyContent: 'flex-start' }}>
-              {previous && (
-                <Button
-                  component={RouterLink}
-                  to={lessonPath(level, previous.id)}
-                  startIcon={<ArrowBackIcon />}
-                  variant="text"
-                  sx={{ px: 0, textTransform: 'none' }}
-                >
-                  {t('course.previousLesson')}
-                </Button>
-              )}
+              <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
+                {lesson.focus[locale]}
+              </Typography>
             </Box>
-            <Box sx={{ flex: 1, display: 'flex', justifyContent: 'flex-end' }}>
-              {next && (
-                <Button
-                  component={RouterLink}
-                  to={lessonPath(level, next.id)}
-                  endIcon={<ArrowForwardIcon />}
-                  variant="text"
-                  sx={{ px: 0, textTransform: 'none' }}
-                >
-                  {t('course.nextLesson')}
-                </Button>
-              )}
-              {!next && (
-                <Button
-                  component={RouterLink}
-                  to={VOCABULARY_PATH}
-                  endIcon={<ArrowForwardIcon />}
-                  variant="text"
-                  sx={{ px: 0, textTransform: 'none' }}
-                >
-                  {t('course.vocabIndexHeading')}
-                </Button>
-              )}
-            </Box>
+
+            <VocabularySection lesson={lesson} />
+            <PhrasesSection lesson={lesson} />
+            <GrammarSection lesson={lesson} />
+            <ConversationSection lesson={lesson} />
+
+            <PracticePanel level={level} lesson={lesson} />
+
+            <ReferenceSection lesson={lesson} />
+
+            <Stack
+              className="no-print"
+              direction="row"
+              spacing={1.5}
+              sx={{ justifyContent: 'space-between' }}
+            >
+              <Box sx={{ flex: 1, display: 'flex', justifyContent: 'flex-start' }}>
+                {previous && (
+                  <Button
+                    component={RouterLink}
+                    to={lessonPath(level, previous.id)}
+                    startIcon={<ArrowBackIcon />}
+                    variant="text"
+                    sx={{ px: 0, textTransform: 'none' }}
+                  >
+                    {t('course.previousLesson')}
+                  </Button>
+                )}
+              </Box>
+              <Box sx={{ flex: 1, display: 'flex', justifyContent: 'flex-end' }}>
+                {next && (
+                  <Button
+                    component={RouterLink}
+                    to={lessonPath(level, next.id)}
+                    endIcon={<ArrowForwardIcon />}
+                    variant="text"
+                    sx={{ px: 0, textTransform: 'none' }}
+                  >
+                    {t('course.nextLesson')}
+                  </Button>
+                )}
+                {!next && (
+                  <Button
+                    component={RouterLink}
+                    to={VOCABULARY_PATH}
+                    endIcon={<ArrowForwardIcon />}
+                    variant="text"
+                    sx={{ px: 0, textTransform: 'none' }}
+                  >
+                    {t('course.vocabIndexHeading')}
+                  </Button>
+                )}
+              </Box>
+            </Stack>
           </Stack>
-        </Stack>
 
-        <LessonSectionNav lesson={lesson} />
-      </PageContainer>
+          <LessonSectionNav lesson={lesson} />
+        </PageContainer>
+      </KanjiGlossProvider>
     </SaveCardScope>
   );
 }

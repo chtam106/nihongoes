@@ -1,0 +1,284 @@
+'use client';
+
+import {
+  createContext,
+  useContext,
+  useState,
+  type KeyboardEvent,
+  type MouseEvent,
+  type ReactNode,
+  type SyntheticEvent
+} from 'react';
+import CloseOutlined from '@mui/icons-material/CloseOutlined';
+import { Box, Dialog, IconButton, Tooltip, Typography } from '@mui/material';
+import { type Theme } from '@mui/material/styles';
+import {
+  capitalizeHanViet,
+  formatKanjiMeaning,
+  type KanjiExampleKanji,
+  type KanjiGlossMap
+} from '@/constants/kanji/index.ts';
+import { useTranslation } from '@/i18n/use-translation.ts';
+import { focusVisibleSx } from '@/theme/focus.ts';
+import type { Locale } from '@/types/i18n.ts';
+
+/** A glyph followed by its Hán-Việt, as plain inline text. */
+export const GLYPH_TEXT_SX = {
+  display: 'inline-flex',
+  alignItems: 'baseline',
+  gap: 0.5
+} as const;
+
+/** The white card look of a details tooltip (instead of MUI's small dark one). */
+export const DETAILS_TOOLTIP_SX = {
+  bgcolor: 'background.paper',
+  color: 'text.primary',
+  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.08)',
+  borderRadius: 2,
+  p: 1.5,
+  maxWidth: 320
+} as const;
+
+type DetailsTriggerProps = {
+  /** The hover tooltip's content (a mouse only; touch opens the modal instead). */
+  title: ReactNode;
+  onOpen: () => void;
+  children: ReactNode;
+};
+
+/**
+ * Plain inline text that shows details: a white tooltip on mouse hover, and a
+ * modal on a click, tap, Enter or Space (no link). It stops the event so the
+ * card around it does not speak or open its own menu.
+ */
+export function DetailsTrigger({ title, onOpen, children }: DetailsTriggerProps) {
+  const open = (event: MouseEvent | KeyboardEvent) => {
+    if ('key' in event && event.key !== 'Enter' && event.key !== ' ') {
+      return;
+    }
+    event.preventDefault();
+    event.stopPropagation();
+    onOpen();
+  };
+
+  return (
+    <Tooltip
+      title={title}
+      disableTouchListener
+      placement="bottom-start"
+      slotProps={{ tooltip: { sx: DETAILS_TOOLTIP_SX } }}
+    >
+      <Box
+        component="span"
+        role="button"
+        tabIndex={0}
+        aria-haspopup="dialog"
+        onClick={open}
+        onKeyDown={open}
+        sx={[
+          GLYPH_TEXT_SX,
+          (theme: Theme) => ({
+            cursor: 'pointer',
+            '&:focus-visible': focusVisibleSx(theme)
+          })
+        ]}
+      >
+        {children}
+      </Box>
+    </Tooltip>
+  );
+}
+
+type DetailsDialogProps = {
+  open: boolean;
+  onClose: () => void;
+  label?: string;
+  children: ReactNode;
+};
+
+function stopPropagation(event: SyntheticEvent) {
+  event.stopPropagation();
+}
+
+/** The small modal a `DetailsTrigger` opens, with a close button top-right. */
+export function DetailsDialog({ open, onClose, label, children }: DetailsDialogProps) {
+  const { t } = useTranslation();
+
+  return (
+    <Dialog
+      open={open}
+      onClose={onClose}
+      maxWidth="xs"
+      fullWidth
+      aria-label={label}
+      // A portal still bubbles React events to the card around the trigger:
+      // without this, a click or key in the modal (closing it too) speaks the word.
+      onClick={stopPropagation}
+      onPointerDown={stopPropagation}
+      onKeyDown={stopPropagation}
+      onContextMenu={stopPropagation}
+      slotProps={{ paper: { sx: { borderRadius: 4, p: 3, pr: 7, position: 'relative' } } }}
+    >
+      {children}
+      <IconButton
+        aria-label={t('kanji.radicalDetailsClose')}
+        onClick={onClose}
+        sx={{ position: 'absolute', top: 12, right: 12 }}
+      >
+        <CloseOutlined />
+      </IconButton>
+    </Dialog>
+  );
+}
+
+/** A kanji's meaning: `[Hiệu] trường học` in VI, the English card meaning in EN. */
+function glossMeaning(kanji: KanjiExampleKanji, locale: Locale): string | null {
+  if (locale === 'en') {
+    return kanji.meaning?.en ?? null;
+  }
+  if (kanji.meaning) {
+    return formatKanjiMeaning(kanji.meaning.vi);
+  }
+
+  return kanji.hanViet ? `[${capitalizeHanViet(kanji.hanViet)}]` : null;
+}
+
+type KanjiGlossDetailsProps = {
+  char: string;
+  meaning: string;
+  /** The modal's roomier version. */
+  large?: boolean;
+};
+
+/** A kanji's glyph and meaning (hover tooltip and modal). */
+function KanjiGlossDetails({ char, meaning, large = false }: KanjiGlossDetailsProps) {
+  return (
+    <Box sx={{ display: 'flex', gap: large ? 2.5 : 1.5, alignItems: 'center' }}>
+      <Typography
+        lang="ja"
+        sx={{
+          flexShrink: 0,
+          minWidth: large ? 72 : 44,
+          textAlign: 'center',
+          fontWeight: 600,
+          fontSize: large ? 64 : 36,
+          lineHeight: 1.1
+        }}
+      >
+        {char}
+      </Typography>
+      <Typography variant="body1" sx={{ minWidth: 0, fontWeight: 600 }}>
+        {meaning}
+      </Typography>
+    </Box>
+  );
+}
+
+type KanjiGlossListProps = {
+  kanji: KanjiExampleKanji[];
+};
+
+/**
+ * The kanji of a word, each as its glyph and, in VI, its Hán-Việt, under a thin
+ * dashed line that keeps them apart from the word's meaning above. Hover shows a
+ * kanji's own card meaning (not the word's); a click or tap opens it in a modal,
+ * without speaking the word.
+ */
+export function KanjiGlossList({ kanji }: KanjiGlossListProps) {
+  const { locale } = useTranslation();
+  const [open, setOpen] = useState<{ char: string; meaning: string } | null>(null);
+
+  if (kanji.length === 0) {
+    return null;
+  }
+
+  return (
+    <Box
+      sx={{
+        display: 'flex',
+        flexWrap: 'wrap',
+        columnGap: 2,
+        rowGap: 0.5,
+        mt: 1,
+        pt: 1,
+        borderTopWidth: 1,
+        borderTopStyle: 'dashed',
+        borderColor: 'divider'
+      }}
+    >
+      {kanji.map((item) => {
+        const meaning = glossMeaning(item, locale);
+        const label = locale === 'vi' && item.hanViet ? capitalizeHanViet(item.hanViet) : null;
+        const content = (
+          <>
+            <Box component="span" lang="ja" sx={{ fontWeight: 600 }}>
+              {item.char}
+            </Box>
+            {label && (
+              <Box component="span" sx={{ color: 'text.secondary' }}>
+                {label}
+              </Box>
+            )}
+          </>
+        );
+
+        if (!meaning) {
+          return (
+            <Box component="span" key={item.char} sx={GLYPH_TEXT_SX}>
+              {content}
+            </Box>
+          );
+        }
+
+        return (
+          <DetailsTrigger
+            key={item.char}
+            title={<KanjiGlossDetails char={item.char} meaning={meaning} />}
+            onOpen={() => setOpen({ char: item.char, meaning })}
+          >
+            {content}
+          </DetailsTrigger>
+        );
+      })}
+      <DetailsDialog
+        open={open !== null}
+        onClose={() => setOpen(null)}
+        label={open ? `${open.char} ${open.meaning}` : undefined}
+      >
+        {open && <KanjiGlossDetails char={open.char} meaning={open.meaning} large />}
+      </DetailsDialog>
+    </Box>
+  );
+}
+
+const KanjiGlossContext = createContext<KanjiGlossMap>({});
+
+type KanjiGlossProviderProps = {
+  /** Hán-Việt and card meaning of the kanji the page's words use (from `kanjiGlossesFor`, server-side). */
+  glosses: KanjiGlossMap;
+  children: ReactNode;
+};
+
+/** Gives `WordKanjiGlossList` the kanji data, passed down from a server page. */
+export function KanjiGlossProvider({ glosses, children }: KanjiGlossProviderProps) {
+  return <KanjiGlossContext.Provider value={glosses}>{children}</KanjiGlossContext.Provider>;
+}
+
+const HAN = /\p{Script=Han}/u;
+
+type WordKanjiGlossListProps = {
+  /** The word's kanji spelling (`先生`); kana is skipped. */
+  word: string | undefined;
+};
+
+/**
+ * Every kanji of a course word (先 and 生 in 先生), in order without repeats,
+ * looked up in the page's `KanjiGlossProvider`. Renders nothing without one.
+ */
+export function WordKanjiGlossList({ word }: WordKanjiGlossListProps) {
+  const glosses = useContext(KanjiGlossContext);
+  const chars = [...new Set([...(word ?? '')].filter((char) => char !== '々' && HAN.test(char)))];
+  const kanji = chars.flatMap((char) => (glosses[char] ? [glosses[char]] : []));
+
+  return <KanjiGlossList kanji={kanji} />;
+}

@@ -4,6 +4,7 @@ import { Box, Paper, Stack, Typography } from '@mui/material';
 import type { ReferenceBlock, ReferenceTableJpCell } from '@/constants/courses/index.ts';
 import { Heading } from '@/components/heading';
 import { HintText } from '@/components/hint-text';
+import { WordKanjiGlossList } from '@/components/kanji-gloss';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { SpeakableTableText } from '@/components/speakable-table-text';
 import type { Locale } from '@/i18n/translations.ts';
@@ -107,6 +108,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
                 <Typography variant="body2" sx={{ mt: 0.5 }}>
                   {item.meaning[locale]}
                 </Typography>
+                <WordKanjiGlossList word={item.kanji} />
               </SpeakableSurface>
             ))}
           </Box>
@@ -146,11 +148,15 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
         (() => {
           const phraseOnlyRows =
             block.rows.length > 0 && block.rows.every((row) => Boolean(row.jp && !row.number));
-          const gridTemplateColumns = phraseOnlyRows
-            ? { xs: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' }
-            : block.layout === 'stacked-2col'
-              ? { xs: '1fr', md: 'repeat(2, 1fr)' }
-              : '1fr';
+          // Phrases with a culture note are long: half a row on PC, the full row on a phone.
+          const phraseRowsWithNotes = phraseOnlyRows && block.rows.some((row) => row.note);
+          const gridTemplateColumns = phraseRowsWithNotes
+            ? { xs: '1fr', md: 'repeat(2, 1fr)' }
+            : phraseOnlyRows
+              ? { xs: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' }
+              : block.layout === 'stacked-2col'
+                ? { xs: '1fr', md: 'repeat(2, 1fr)' }
+                : '1fr';
 
           return (
             <Stack spacing={1.5}>

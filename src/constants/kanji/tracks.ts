@@ -10,8 +10,8 @@ import {
   kankenPre2Lessons,
   kanken2Lessons
 } from './lessons.ts';
-import type { KanjiLesson } from './types.ts';
-import { buildHanVietMap, buildOnyomiMap, withHanViet } from './han-viet.ts';
+import type { KanjiGlossMap, KanjiLesson } from './types.ts';
+import { buildHanVietMap, buildMeaningMap, withHanViet } from './han-viet.ts';
 import { KANJI_TRACK_META, type KanjiTrackMeta, type KanjiTrackSlug } from './track-meta.ts';
 import {
   kanjiLessonPath,
@@ -49,12 +49,37 @@ const authoredLessonsBySlug: Record<KanjiTrackSlug, KanjiLesson[]> = {
 
 const authoredLessons = Object.values(authoredLessonsBySlug).flat();
 const hanVietMap = buildHanVietMap(authoredLessons);
-const onyomiMap = buildOnyomiMap(authoredLessons);
+const meaningMap = buildMeaningMap(authoredLessons);
 
 export const kanjiTracks: KanjiTrack[] = KANJI_TRACK_META.map((meta) => ({
   ...meta,
-  lessons: withHanViet(authoredLessonsBySlug[meta.slug], hanVietMap, onyomiMap)
+  lessons: withHanViet(authoredLessonsBySlug[meta.slug], hanVietMap, meaningMap)
 }));
+
+/**
+ * Hán-Việt and card meaning of every kanji in the given words (course vocab on a
+ * lesson page, the vocabulary index), for `KanjiGlossProvider`. Server-only: it
+ * reads the whole kanji dataset; the page passes just this small map down.
+ */
+export function kanjiGlossesFor(words: Iterable<string | undefined>): KanjiGlossMap {
+  const glosses: KanjiGlossMap = {};
+
+  for (const word of words) {
+    for (const char of word ?? '') {
+      if (char === '々' || glosses[char] || !/\p{Script=Han}/u.test(char)) {
+        continue;
+      }
+      const hanViet = hanVietMap.get(char);
+      const meaning = meaningMap.get(char);
+
+      if (hanViet || meaning) {
+        glosses[char] = { char, ...(hanViet ? { hanViet } : {}), ...(meaning ? { meaning } : {}) };
+      }
+    }
+  }
+
+  return glosses;
+}
 
 export function getKanjiTrack(slug: string): KanjiTrack | undefined {
   return kanjiTracks.find((track) => track.slug === slug);

@@ -112,14 +112,12 @@ export const flashcards = {
   reviewImportGroup: 'Group',
   reviewImportAllGroup: 'Whole group',
   reviewImportAction: '{count, plural, =0 {Add} one {Add # card} other {Add # cards}}',
-  reviewAdd: 'Add to review list',
   reviewAdded: 'Added to your review list',
   reviewAddedMany:
     '{count, plural, one {Added # card to your review list} other {Added # cards to your review list}}',
   reviewRemoved: 'Removed from your review list',
   reviewRemovedMany:
     '{count, plural, one {Removed # card from your review list} other {Removed # cards from your review list}}',
-  reviewRemove: 'Remove from review list',
   reviewRemoveOpen: 'Remove',
   reviewButtonAdd: 'Add',
   reviewRemoveTitle: 'Remove from review list',
@@ -134,8 +132,6 @@ export const flashcards = {
   reviewRemoveAllTitle: 'Remove everything?',
   reviewRemoveAllBody:
     'Your whole review list ({count, plural, one {# card} other {# cards}}) will be emptied and all review progress lost. This cannot be undone.',
-  reviewRemoveOneTitle: 'Remove this card?',
-  reviewRemoveOneBody: 'This card will be removed from your review list and its progress lost.',
   reviewUndo: 'Previous card',
   studyShortcuts: 'Keyboard shortcuts',
   shortcutSpace: 'Space',

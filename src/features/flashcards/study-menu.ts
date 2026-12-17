@@ -37,8 +37,6 @@ export type StudyMenuRequest = {
   autoSpeak?: { on: boolean; toggle: () => void };
   /** A flashcard has its own ChatGPT and Google Translate buttons, so its menu leaves them out. */
   outsideOnCard?: boolean;
-  /** A collection page is for browsing: its cards' menu has no review list item. */
-  noReviewToggle?: boolean;
 };
 
 export function openStudyMenu(request: StudyMenuRequest) {

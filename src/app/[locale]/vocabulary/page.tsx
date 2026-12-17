@@ -1,5 +1,7 @@
 import { VOCABULARY_PATH } from '@/constants/courses/levels.ts';
+import { getAllCourseLessons, lessonGlossWords } from '@/constants/courses/index.ts';
 import { getKanjiGradeFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
+import { kanjiGlossesFor } from '@/constants/kanji/tracks.ts';
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
 import { createMetadata } from '@/i18n/seo-meta.ts';
 import { localeParams } from '@/i18n/route-helpers.ts';
@@ -19,5 +21,9 @@ export default function Page() {
     ...getKanjiGradeFlashcards().collections
   ];
 
-  return <VocabIndexPage defaults={defaults} />;
+  const kanjiGlosses = kanjiGlossesFor(
+    getAllCourseLessons().flatMap(({ lesson }) => lessonGlossWords(lesson))
+  );
+
+  return <VocabIndexPage defaults={defaults} kanjiGlosses={kanjiGlosses} />;
 }
