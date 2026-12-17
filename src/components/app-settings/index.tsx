@@ -1,20 +1,30 @@
 'use client';
 
 import { useState } from 'react';
+import PlayCircleOutlined from '@mui/icons-material/PlayCircleOutlined';
 import SettingsOutlinedIcon from '@mui/icons-material/SettingsOutlined';
 import {
   Checkbox,
   Divider,
+  FormControl,
   FormControlLabel,
+  FormLabel,
   IconButton,
   Popover,
+  Radio,
+  RadioGroup,
   Stack,
+  Tooltip,
   Typography
 } from '@mui/material';
+import { READING_VOICES, type ReadingVoice } from '@/constants/voicevox.ts';
 import { hoverFillNoneSx } from '@/theme/hover.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
-import { cancelSpeech, useSpeechSupported } from '@/utils/speech.ts';
+import { cancelSpeech, speakJapanese, useSpeechSupported } from '@/utils/speech.ts';
+
+/** Read by the play button next to each voice (an N5 lesson 1 phrase). */
+const VOICE_SAMPLE_TEXT = 'はじめまして。';
 
 const CHECKBOX_LABEL_SX = {
   mx: 0,
@@ -171,6 +181,64 @@ export function AppSettings() {
               label={t('settings.showReviewReminder')}
             />
           </Stack>
+
+          {speechSupported && preferences.allowTts && (
+            <>
+              <Divider />
+              <FormControl>
+                <FormLabel
+                  id="app-settings-voice-label"
+                  sx={{ color: 'text.primary', '&.Mui-focused': { color: 'text.primary' } }}
+                >
+                  {t('settings.readingVoice')}
+                </FormLabel>
+                <RadioGroup
+                  aria-labelledby="app-settings-voice-label"
+                  value={preferences.readingVoice}
+                  onChange={(_event, value) =>
+                    setPreferences({ ...preferences, readingVoice: value as ReadingVoice })
+                  }
+                >
+                  {(Object.keys(READING_VOICES) as ReadingVoice[]).map((voice) => {
+                    const name = t(
+                      voice === 'female'
+                        ? 'settings.readingVoiceFemale'
+                        : 'settings.readingVoiceMale'
+                    );
+                    const sampleLabel = t('settings.readingVoiceSample', {
+                      voice: name.toLowerCase()
+                    });
+
+                    return (
+                      <Stack
+                        key={voice}
+                        direction="row"
+                        sx={{ alignItems: 'center', justifyContent: 'space-between' }}
+                      >
+                        <FormControlLabel
+                          value={voice}
+                          sx={{ my: 0, ml: 0, mr: 0 }}
+                          control={<Radio size="small" sx={{ py: 0.25, ml: '-9px' }} />}
+                          label={name}
+                        />
+                        <Tooltip title={sampleLabel}>
+                          <IconButton
+                            size="small"
+                            sx={{ p: 0.5, mr: -0.5 }}
+                            color="primary"
+                            aria-label={sampleLabel}
+                            onClick={() => speakJapanese(VOICE_SAMPLE_TEXT, READING_VOICES[voice])}
+                          >
+                            <PlayCircleOutlined />
+                          </IconButton>
+                        </Tooltip>
+                      </Stack>
+                    );
+                  })}
+                </RadioGroup>
+              </FormControl>
+            </>
+          )}
         </Stack>
       </Popover>
     </>

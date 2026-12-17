@@ -3,7 +3,9 @@ import { alpha, createTheme } from '@mui/material/styles';
 import {
   CheckboxCheckedIcon,
   CheckboxIndeterminateIcon,
-  CheckboxUncheckedIcon
+  CheckboxUncheckedIcon,
+  RadioCheckedIcon,
+  RadioUncheckedIcon
 } from './checkbox-icons.tsx';
 import { FOCUS_OUTLINE_ALPHA, FOCUS_OUTLINE_WIDTH_PX, focusVisibleSx } from './focus.ts';
 import { FONT_FAMILY_UI } from './fonts.ts';
@@ -122,6 +124,33 @@ export const appTheme = createTheme({
             color: muiTheme.palette.action.disabled
           },
           '&:hover, &.Mui-checked:hover, &.MuiCheckbox-indeterminate:hover': {
+            backgroundColor: 'transparent',
+            '@media (hover: none)': {
+              backgroundColor: 'transparent'
+            }
+          },
+          '&:active': {
+            backgroundColor: 'transparent'
+          }
+        })
+      }
+    },
+    // Radios match the checkboxes: 1px ring, primary at rest, no hover fill.
+    MuiRadio: {
+      defaultProps: {
+        icon: createElement(RadioUncheckedIcon),
+        checkedIcon: createElement(RadioCheckedIcon)
+      },
+      styleOverrides: {
+        root: ({ theme: muiTheme }) => ({
+          color: muiTheme.palette.primary.main,
+          '&.Mui-checked': {
+            color: muiTheme.palette.primary.main
+          },
+          '&.Mui-disabled, &.Mui-disabled.Mui-checked': {
+            color: muiTheme.palette.action.disabled
+          },
+          '&:hover, &.Mui-checked:hover': {
             backgroundColor: 'transparent',
             '@media (hover: none)': {
               backgroundColor: 'transparent'

@@ -32,7 +32,7 @@ Bilingual content (English and Vietnamese), interactive exercises, recorded kana
 - Flashcard collections: add cards to a review list, then review them by spaced repetition on the daily review pages (`/review`)
 - N5 getting-started and reference pages (verb tables and appendix)
 - Show/hide translation and phonetics on example sentences
-- Alphabet audio is recorded. Lesson Japanese (vocabulary, grammar examples, dialogues, reference tables) plays pre-made VOICEVOX clips, with a voice per conversation speaker; text without a clip uses the Web Speech API. Voices are credited on `/credits`
+- Alphabet audio is recorded. Lesson Japanese (vocabulary, grammar examples, dialogues, reference tables) plays pre-made VOICEVOX clips, with a voice per conversation speaker; settings offer a female or male reading voice; text without a clip uses the Web Speech API. Voices are credited on `/credits`
 
 ## Tech Stack
 
