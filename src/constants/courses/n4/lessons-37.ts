@@ -200,14 +200,14 @@ export const n4Lesson37: Lesson = {
       kana: 'インスタントラーメン',
       partOfSpeech: 'noun',
       romaji: 'insutanto rāmen',
-      meaning: { en: 'instant noodles', vi: 'mì ăn liền, mì gói' }
+      meaning: { en: 'instant noodles', vi: 'instant ramen - mì ăn liền, mì gói' }
     },
     {
       kana: 'デート',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
       romaji: 'dēto',
-      meaning: { en: 'date (romantic)', vi: 'hẹn hò' }
+      meaning: { en: 'date (romantic)', vi: 'date - hẹn hò' }
     },
     {
       kana: 'どろぼう',

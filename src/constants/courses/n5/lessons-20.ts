@@ -104,7 +104,7 @@ export const n5Lesson20: Lesson = {
       romaji: 'sararīman',
       meaning: {
         en: 'salaried worker, company employee',
-        vi: 'người làm công ăn lương (thường ở công ty)'
+        vi: 'salaryman - người làm công ăn lương (thường ở công ty)'
       }
     },
     {

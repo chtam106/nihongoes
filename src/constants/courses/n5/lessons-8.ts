@@ -330,7 +330,7 @@ export const n5Lesson8: Lesson = {
       kana: 'レストラン',
       partOfSpeech: 'noun',
       romaji: 'resutoran',
-      meaning: { en: 'restaurant', vi: 'nhà hàng' }
+      meaning: { en: 'restaurant', vi: 'restaurant - nhà hàng' }
     },
     {
       kana: 'せいかつ',
@@ -1675,13 +1675,13 @@ export const n5Lesson8: Lesson = {
           kana: 'ピンク',
           partOfSpeech: 'noun',
           romaji: 'pinku',
-          meaning: { en: 'pink (color)', vi: 'màu hồng' }
+          meaning: { en: 'pink (color)', vi: 'pink - màu hồng' }
         },
         {
           kana: 'オレンジ',
           partOfSpeech: 'noun',
           romaji: 'orenji',
-          meaning: { en: 'orange (color)', vi: 'màu da cam' }
+          meaning: { en: 'orange (color)', vi: 'orange - màu da cam' }
         },
         {
           kana: 'みどり',
@@ -1695,7 +1695,7 @@ export const n5Lesson8: Lesson = {
           kana: 'グレー',
           partOfSpeech: 'noun',
           romaji: 'gurē',
-          meaning: { en: 'gray', vi: 'màu xám' }
+          meaning: { en: 'gray', vi: 'gray - màu xám' }
         },
         {
           kana: 'むらさき',

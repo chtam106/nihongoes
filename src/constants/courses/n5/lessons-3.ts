@@ -126,7 +126,12 @@ export const n5Lesson3: Lesson = {
       ],
       meaning: { en: 'reception', vi: 'quầy tiếp tân' }
     },
-    { kana: 'ロビー', partOfSpeech: 'noun', romaji: 'robī', meaning: { en: 'lobby', vi: 'sảnh' } },
+    {
+      kana: 'ロビー',
+      partOfSpeech: 'noun',
+      romaji: 'robī',
+      meaning: { en: 'lobby', vi: 'lobby - sảnh' }
+    },
     {
       kana: 'へや',
       partOfSpeech: 'noun',
@@ -142,7 +147,7 @@ export const n5Lesson3: Lesson = {
       kana: 'トイレ',
       partOfSpeech: 'noun',
       romaji: 'toire',
-      meaning: { en: 'toilet', vi: 'nhà vệ sinh' }
+      meaning: { en: 'toilet', vi: 'toilet - nhà vệ sinh' }
     },
     {
       kana: 'おてあらい',
@@ -170,13 +175,13 @@ export const n5Lesson3: Lesson = {
       kana: 'エレベーター',
       partOfSpeech: 'noun',
       romaji: 'erebētā',
-      meaning: { en: 'elevator', vi: 'thang máy' }
+      meaning: { en: 'elevator', vi: 'elevator - thang máy' }
     },
     {
       kana: 'エスカレーター',
       partOfSpeech: 'noun',
       romaji: 'esukarētā',
-      meaning: { en: 'escalator', vi: 'thang cuốn' }
+      meaning: { en: 'escalator', vi: 'escalator - thang cuốn' }
     },
     {
       kana: 'じどうはんばいき',
@@ -251,13 +256,13 @@ export const n5Lesson3: Lesson = {
       kana: 'ネクタイ',
       partOfSpeech: 'noun',
       romaji: 'nekutai',
-      meaning: { en: 'necktie', vi: 'cà vạt' }
+      meaning: { en: 'necktie', vi: 'necktie - cà vạt' }
     },
     {
       kana: 'ワイン',
       partOfSpeech: 'noun',
       romaji: 'wain',
-      meaning: { en: 'wine', vi: 'rượu vang' }
+      meaning: { en: 'wine', vi: 'wine - rượu vang' }
     },
     {
       kana: 'うりば',
@@ -1371,13 +1376,13 @@ export const n5Lesson3: Lesson = {
           kana: 'デパート',
           partOfSpeech: 'noun',
           romaji: 'depāto',
-          meaning: { en: 'department store', vi: 'trung tâm thương mại' }
+          meaning: { en: 'department store', vi: 'department store - trung tâm thương mại' }
         },
         {
           kana: 'スーパー',
           partOfSpeech: 'noun',
           romaji: 'sūpā',
-          meaning: { en: 'supermarket', vi: 'siêu thị' }
+          meaning: { en: 'supermarket', vi: 'supermarket - siêu thị' }
         }
       ]
     },

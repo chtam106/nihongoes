@@ -126,7 +126,7 @@ export const n4Lesson26: Lesson = {
       kana: 'フリーマーケット',
       partOfSpeech: 'noun',
       romaji: 'furī māketto',
-      meaning: { en: 'flea market', vi: 'chợ đồ cũ, chợ trời' }
+      meaning: { en: 'flea market', vi: 'flea market - chợ đồ cũ, chợ trời' }
     },
     {
       kana: 'ばしょ',
@@ -143,7 +143,7 @@ export const n4Lesson26: Lesson = {
       kana: 'ボランティア',
       partOfSpeech: 'noun',
       romaji: 'borantia',
-      meaning: { en: 'volunteer', vi: 'tình nguyện viên' }
+      meaning: { en: 'volunteer', vi: 'volunteer - tình nguyện viên' }
     },
     {
       kana: 'さいふ',

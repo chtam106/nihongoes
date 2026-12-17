@@ -193,13 +193,13 @@ export const n4Lesson40: Lesson = {
       kana: 'マラソン',
       partOfSpeech: 'noun',
       romaji: 'marason',
-      meaning: { en: 'marathon', vi: 'ma-ra-tông' }
+      meaning: { en: 'marathon', vi: 'marathon - ma-ra-tông' }
     },
     {
       kana: 'コンテスト',
       partOfSpeech: 'noun',
       romaji: 'kontesuto',
-      meaning: { en: 'contest', vi: 'cuộc thi' }
+      meaning: { en: 'contest', vi: 'contest - cuộc thi' }
     },
     {
       kana: 'おもて',
@@ -368,7 +368,7 @@ export const n4Lesson40: Lesson = {
       kana: 'テスト',
       partOfSpeech: 'noun',
       romaji: 'tesuto',
-      meaning: { en: 'test, exam', vi: 'bài kiểm tra' }
+      meaning: { en: 'test, exam', vi: 'test - bài kiểm tra' }
     },
     {
       kana: 'せいせき',

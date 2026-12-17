@@ -126,19 +126,19 @@ export const n4Lesson50: Lesson = {
       kana: 'ガイド',
       partOfSpeech: 'noun',
       romaji: 'gaido',
-      meaning: { en: 'guide, tour guide', vi: 'hướng dẫn viên du lịch' }
+      meaning: { en: 'guide, tour guide', vi: 'guide - hướng dẫn viên du lịch' }
     },
     {
       kana: 'メールアドレス',
       partOfSpeech: 'noun',
       romaji: 'mēru adoresu',
-      meaning: { en: 'email address', vi: 'địa chỉ email' }
+      meaning: { en: 'email address', vi: 'mail address - địa chỉ email' }
     },
     {
       kana: 'スケジュール',
       partOfSpeech: 'noun',
       romaji: 'sukejūru',
-      meaning: { en: 'schedule', vi: 'lịch làm việc' }
+      meaning: { en: 'schedule', vi: 'schedule - lịch làm việc' }
     },
     {
       kana: 'さらいしゅう',

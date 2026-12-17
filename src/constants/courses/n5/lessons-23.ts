@@ -152,7 +152,7 @@ export const n5Lesson23: Lesson = {
       kana: 'サイズ',
       partOfSpeech: 'noun',
       romaji: 'saizu',
-      meaning: { en: 'size', vi: 'cỡ, kích cỡ' }
+      meaning: { en: 'size', vi: 'size - cỡ, kích cỡ' }
     },
     {
       kana: 'おと',
@@ -1247,7 +1247,7 @@ export const n5Lesson23: Lesson = {
           kana: 'スピード',
           partOfSpeech: 'noun',
           romaji: 'supīdo',
-          meaning: { en: 'speed', vi: 'tốc độ' }
+          meaning: { en: 'speed', vi: 'speed - tốc độ' }
         },
         {
           kana: 'ほどう',
@@ -1332,7 +1332,7 @@ export const n5Lesson23: Lesson = {
           kana: 'ガソリンスタンド',
           partOfSpeech: 'noun',
           romaji: 'gasorin sutando',
-          meaning: { en: 'gas station', vi: 'trạm xăng, cây xăng' }
+          meaning: { en: 'gas station', vi: 'gasoline stand - trạm xăng, cây xăng' }
         },
         {
           kana: 'うせつきんし',

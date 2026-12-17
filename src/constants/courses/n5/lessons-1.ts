@@ -192,7 +192,7 @@ export const n5Lesson1: Lesson = {
       kana: 'エンジニア',
       partOfSpeech: 'noun',
       romaji: 'enjinia',
-      meaning: { en: 'engineer', vi: 'kỹ sư' }
+      meaning: { en: 'engineer', vi: 'engineer - kỹ sư' }
     },
     {
       kana: 'だいがく',

@@ -220,19 +220,19 @@ export const n4Lesson35: Lesson = {
       kana: 'レバー',
       partOfSpeech: 'noun',
       romaji: 'rebā',
-      meaning: { en: 'lever', vi: 'cần, cần gạt' }
+      meaning: { en: 'lever', vi: 'lever - cần, cần gạt' }
     },
     {
       kana: 'キー',
       partOfSpeech: 'noun',
       romaji: 'kī',
-      meaning: { en: 'key (keyboard)', vi: 'phím (bàn phím)' }
+      meaning: { en: 'key (keyboard)', vi: 'key - phím (bàn phím)' }
     },
     {
       kana: 'カーテン',
       partOfSpeech: 'noun',
       romaji: 'kāten',
-      meaning: { en: 'curtain', vi: 'rèm cửa' }
+      meaning: { en: 'curtain', vi: 'curtain - rèm cửa' }
     },
     {
       kana: 'ひも',

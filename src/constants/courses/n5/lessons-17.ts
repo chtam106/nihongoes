@@ -1700,7 +1700,7 @@ export const n5Lesson17: Lesson = {
           kana: 'インフルエンザ',
           partOfSpeech: 'noun',
           romaji: 'infuruenza',
-          meaning: { en: 'influenza, flu', vi: 'cúm' }
+          meaning: { en: 'influenza, flu', vi: 'influenza - cúm' }
         },
         {
           kana: 'かふんしょう',

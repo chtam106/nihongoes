@@ -173,13 +173,13 @@ export const n4Lesson46: Lesson = {
       kana: 'ガスサービスセンター',
       partOfSpeech: 'noun',
       romaji: 'gasu sābisu sentā',
-      meaning: { en: 'gas service center', vi: 'trung tâm dịch vụ ga' }
+      meaning: { en: 'gas service center', vi: 'gas service center - trung tâm dịch vụ ga' }
     },
     {
       kana: 'ガスレンジ',
       partOfSpeech: 'noun',
       romaji: 'gasu renji',
-      meaning: { en: 'gas stove', vi: 'bếp ga' }
+      meaning: { en: 'gas stove', vi: 'gas range - bếp ga' }
     },
     {
       kana: 'ぐあい',
@@ -226,7 +226,7 @@ export const n4Lesson46: Lesson = {
       kana: 'ベル',
       partOfSpeech: 'noun',
       romaji: 'beru',
-      meaning: { en: 'doorbell', vi: 'chuông cửa' }
+      meaning: { en: 'doorbell', vi: 'bell - chuông cửa' }
     },
     {
       kana: 'なります',

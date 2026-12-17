@@ -69,19 +69,19 @@ export const n5Lesson22: Lesson = {
       kana: 'コート',
       partOfSpeech: 'noun',
       romaji: 'kōto',
-      meaning: { en: 'coat', vi: 'áo khoác' }
+      meaning: { en: 'coat', vi: 'coat - áo khoác' }
     },
     {
       kana: 'スーツ',
       partOfSpeech: 'noun',
       romaji: 'sūtsu',
-      meaning: { en: 'suit', vi: 'com lê, bộ vest' }
+      meaning: { en: 'suit', vi: 'suit - com lê, bộ vest' }
     },
     {
       kana: 'セーター',
       partOfSpeech: 'noun',
       romaji: 'sētā',
-      meaning: { en: 'sweater', vi: 'áo len' }
+      meaning: { en: 'sweater', vi: 'sweater - áo len' }
     },
     {
       kana: 'ぼうし',
@@ -147,7 +147,10 @@ export const n5Lesson22: Lesson = {
       kana: 'ダイニングキッチン',
       partOfSpeech: 'noun',
       romaji: 'dainingu kitchin',
-      meaning: { en: 'dining kitchen (combined living and kitchen)', vi: 'bếp kết hợp phòng ăn' }
+      meaning: {
+        en: 'dining kitchen (combined living and kitchen)',
+        vi: 'dining kitchen - bếp kết hợp phòng ăn'
+      }
     },
     {
       kana: 'わしつ',
@@ -186,19 +189,22 @@ export const n5Lesson22: Lesson = {
       kana: 'アパート',
       partOfSpeech: 'noun',
       romaji: 'apāto',
-      meaning: { en: 'apartment (wooden or prefab building)', vi: 'căn hộ (nhà gỗ, nhà lắp ghép)' }
+      meaning: {
+        en: 'apartment (wooden or prefab building)',
+        vi: 'apartment - căn hộ (nhà gỗ, nhà lắp ghép)'
+      }
     },
     {
       kana: 'ケーキ',
       partOfSpeech: 'noun',
       romaji: 'kēki',
-      meaning: { en: 'cake', vi: 'bánh ngọt, bánh kem' }
+      meaning: { en: 'cake', vi: 'cake - bánh ngọt, bánh kem' }
     },
     {
       kana: 'ロボット',
       partOfSpeech: 'noun',
       romaji: 'robotto',
-      meaning: { en: 'robot', vi: 'rô bốt, người máy' }
+      meaning: { en: 'robot', vi: 'robot - rô bốt, người máy' }
     },
     {
       kana: 'つごう',
@@ -1143,7 +1149,7 @@ export const n5Lesson22: Lesson = {
           kana: 'リビング',
           partOfSpeech: 'noun',
           romaji: 'ribingu',
-          meaning: { en: 'living room', vi: 'phòng khách' }
+          meaning: { en: 'living room', vi: 'living - phòng khách' }
         },
         {
           kana: 'しんしつ',
@@ -1182,7 +1188,7 @@ export const n5Lesson22: Lesson = {
           kana: 'トイレ',
           partOfSpeech: 'noun',
           romaji: 'toire',
-          meaning: { en: 'toilet, restroom', vi: 'nhà vệ sinh' }
+          meaning: { en: 'toilet, restroom', vi: 'toilet - nhà vệ sinh' }
         },
         {
           kana: 'げんかん',
@@ -1199,13 +1205,13 @@ export const n5Lesson22: Lesson = {
           kana: 'ベランダ',
           partOfSpeech: 'noun',
           romaji: 'beranda',
-          meaning: { en: 'balcony, veranda', vi: 'ban công' }
+          meaning: { en: 'balcony, veranda', vi: 'veranda - ban công' }
         },
         {
           kana: 'エアコン',
           partOfSpeech: 'noun',
           romaji: 'eakon',
-          meaning: { en: 'air conditioner', vi: 'máy lạnh, điều hòa' }
+          meaning: { en: 'air conditioner', vi: 'air conditioner - máy lạnh, điều hòa' }
         }
       ]
     },
@@ -1218,13 +1224,13 @@ export const n5Lesson22: Lesson = {
           kana: 'スーツ',
           partOfSpeech: 'noun',
           romaji: 'sūtsu',
-          meaning: { en: 'suit', vi: 'com lê, bộ vest' }
+          meaning: { en: 'suit', vi: 'suit - com lê, bộ vest' }
         },
         {
           kana: 'ワンピース',
           partOfSpeech: 'noun',
           romaji: 'wanpīsu',
-          meaning: { en: 'dress', vi: 'váy liền thân' }
+          meaning: { en: 'dress', vi: 'one-piece - váy liền thân' }
         },
         {
           kana: 'うわぎ',
@@ -1247,43 +1253,43 @@ export const n5Lesson22: Lesson = {
           kana: 'パンツ',
           partOfSpeech: 'noun',
           romaji: 'pantsu',
-          meaning: { en: 'trousers, pants', vi: 'quần dài' }
+          meaning: { en: 'trousers, pants', vi: 'pants - quần dài' }
         },
         {
           kana: 'ジーンズ',
           partOfSpeech: 'noun',
           romaji: 'jīnzu',
-          meaning: { en: 'jeans', vi: 'quần bò, quần jean' }
+          meaning: { en: 'jeans', vi: 'jeans - quần bò, quần jean' }
         },
         {
           kana: 'スカート',
           partOfSpeech: 'noun',
           romaji: 'sukāto',
-          meaning: { en: 'skirt', vi: 'váy, chân váy' }
+          meaning: { en: 'skirt', vi: 'skirt - váy, chân váy' }
         },
         {
           kana: 'ブラウス',
           partOfSpeech: 'noun',
           romaji: 'burausu',
-          meaning: { en: 'blouse', vi: 'áo sơ mi nữ' }
+          meaning: { en: 'blouse', vi: 'blouse - áo sơ mi nữ' }
         },
         {
           kana: 'ワイシャツ',
           partOfSpeech: 'noun',
           romaji: 'waishatsu',
-          meaning: { en: 'dress shirt', vi: 'áo sơ mi (thường màu trắng)' }
+          meaning: { en: 'dress shirt', vi: 'white shirt - áo sơ mi (thường màu trắng)' }
         },
         {
           kana: 'セーター',
           partOfSpeech: 'noun',
           romaji: 'sētā',
-          meaning: { en: 'sweater', vi: 'áo len' }
+          meaning: { en: 'sweater', vi: 'sweater - áo len' }
         },
         {
           kana: 'マフラー',
           partOfSpeech: 'noun',
           romaji: 'mafurā',
-          meaning: { en: 'scarf', vi: 'khăn quàng cổ' }
+          meaning: { en: 'scarf', vi: 'muffler - khăn quàng cổ' }
         },
         {
           kana: 'てぶくろ',
@@ -1317,7 +1323,7 @@ export const n5Lesson22: Lesson = {
           kana: 'パンティーストッキング',
           partOfSpeech: 'noun',
           romaji: 'pantī sutokkingu',
-          meaning: { en: 'tights, pantyhose', vi: 'quần tất' }
+          meaning: { en: 'tights, pantyhose', vi: 'panty stocking - quần tất' }
         },
         {
           kana: 'きもの',
@@ -1342,37 +1348,37 @@ export const n5Lesson22: Lesson = {
           kana: 'オーバーコート',
           partOfSpeech: 'noun',
           romaji: 'ōbākōto',
-          meaning: { en: 'overcoat', vi: 'áo choàng, áo khoác dài' }
+          meaning: { en: 'overcoat', vi: 'overcoat - áo choàng, áo khoác dài' }
         },
         {
           kana: 'レインコート',
           partOfSpeech: 'noun',
           romaji: 'reinkōto',
-          meaning: { en: 'raincoat', vi: 'áo mưa' }
+          meaning: { en: 'raincoat', vi: 'raincoat - áo mưa' }
         },
         {
           kana: 'ネクタイ',
           partOfSpeech: 'noun',
           romaji: 'nekutai',
-          meaning: { en: 'tie', vi: 'cà vạt' }
+          meaning: { en: 'tie', vi: 'necktie - cà vạt' }
         },
         {
           kana: 'ベルト',
           partOfSpeech: 'noun',
           romaji: 'beruto',
-          meaning: { en: 'belt', vi: 'thắt lưng' }
+          meaning: { en: 'belt', vi: 'belt - thắt lưng' }
         },
         {
           kana: 'ハイヒール',
           partOfSpeech: 'noun',
           romaji: 'haihīru',
-          meaning: { en: 'high heels', vi: 'giày cao gót' }
+          meaning: { en: 'high heels', vi: 'high heels - giày cao gót' }
         },
         {
           kana: 'ブーツ',
           partOfSpeech: 'noun',
           romaji: 'būtsu',
-          meaning: { en: 'boots', vi: 'ủng, giày cao cổ' }
+          meaning: { en: 'boots', vi: 'boots - ủng, giày cao cổ' }
         },
         {
           kana: 'うんどうぐつ',
