@@ -68,7 +68,7 @@ export const n5Lesson4: Lesson = {
       kana: 'デパート',
       partOfSpeech: 'noun',
       romaji: 'depāto',
-      meaning: { en: 'department store', vi: 'bách hóa' }
+      meaning: { en: 'department store', vi: 'department store - bách hóa' }
     },
     {
       kana: 'ぎんこう',
@@ -1687,7 +1687,7 @@ export const n5Lesson4: Lesson = {
           kana: 'テレホンカード',
           partOfSpeech: 'noun',
           romaji: 'terehon kādo',
-          meaning: { en: 'telephone card', vi: 'thẻ điện thoại' }
+          meaning: { en: 'telephone card', vi: 'telephone card - thẻ điện thoại' }
         }
       ]
     },

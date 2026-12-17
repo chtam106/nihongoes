@@ -98,7 +98,7 @@ export const n4Lesson48: Lesson = {
       kana: 'ファイル',
       partOfSpeech: 'noun',
       romaji: 'fairu',
-      meaning: { en: 'file (folder)', vi: 'fai tài liệu, kẹp tài liệu' }
+      meaning: { en: 'file (folder)', vi: 'file - fai tài liệu, kẹp tài liệu' }
     },
     {
       kana: 'じゆうに',
@@ -169,7 +169,7 @@ export const n4Lesson48: Lesson = {
       kana: 'パーセント',
       partOfSpeech: 'suffix',
       romaji: 'pāsento',
-      meaning: { en: 'percent', vi: 'phần trăm' }
+      meaning: { en: 'percent', vi: 'percent - phần trăm' }
     },
     {
       kana: 'そのつぎ',

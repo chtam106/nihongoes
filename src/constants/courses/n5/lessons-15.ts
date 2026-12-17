@@ -103,7 +103,7 @@ export const n5Lesson15: Lesson = {
       kana: 'カタログ',
       partOfSpeech: 'noun',
       romaji: 'katarogu',
-      meaning: { en: 'catalog', vi: 'ca-ta-lô' }
+      meaning: { en: 'catalog', vi: 'catalog - ca-ta-lô' }
     },
     {
       kana: 'じこくひょう',
@@ -140,7 +140,7 @@ export const n5Lesson15: Lesson = {
       kana: 'ソフト',
       partOfSpeech: 'noun',
       romaji: 'sofuto',
-      meaning: { en: 'software', vi: 'phần mềm' }
+      meaning: { en: 'software', vi: 'software - phần mềm' }
     },
     {
       kana: 'でんしじしょ',
@@ -218,7 +218,7 @@ export const n5Lesson15: Lesson = {
       romaji: 'pureigaido',
       meaning: {
         en: 'ticket agency (concerts, sports)',
-        vi: 'đại lý bán vé (ca nhạc, thể thao)'
+        vi: 'play guide - đại lý bán vé (ca nhạc, thể thao)'
       }
     },
     {
@@ -1731,19 +1731,19 @@ export const n5Lesson15: Lesson = {
           kana: 'エンジニア',
           partOfSpeech: 'noun',
           romaji: 'enjinia',
-          meaning: { en: 'engineer', vi: 'kỹ sư' }
+          meaning: { en: 'engineer', vi: 'engineer - kỹ sư' }
         },
         {
           kana: 'デザイナー',
           partOfSpeech: 'noun',
           romaji: 'dezainā',
-          meaning: { en: 'designer', vi: 'nhà thiết kế' }
+          meaning: { en: 'designer', vi: 'designer - nhà thiết kế' }
         },
         {
           kana: 'ジャーナリスト',
           partOfSpeech: 'noun',
           romaji: 'jānarisuto',
-          meaning: { en: 'journalist', vi: 'nhà báo' }
+          meaning: { en: 'journalist', vi: 'journalist - nhà báo' }
         },
         {
           kana: 'かしゅ',

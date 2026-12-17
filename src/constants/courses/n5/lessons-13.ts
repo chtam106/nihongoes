@@ -139,7 +139,7 @@ export const n5Lesson13: Lesson = {
       kana: 'プール',
       partOfSpeech: 'noun',
       romaji: 'pūru',
-      meaning: { en: 'swimming pool', vi: 'bể bơi' }
+      meaning: { en: 'swimming pool', vi: 'pool - bể bơi' }
     },
     {
       kana: 'かわ',
@@ -174,7 +174,10 @@ export const n5Lesson13: Lesson = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
       romaji: 'sukī',
-      meaning: { en: 'skiing (～を します: go skiing)', vi: 'trượt tuyết (～を します: đi trượt)' }
+      meaning: {
+        en: 'skiing (～を します: go skiing)',
+        vi: 'ski - trượt tuyết (～を します: đi trượt)'
+      }
     },
     {
       kana: 'しゅうまつ',
@@ -1694,19 +1697,19 @@ export const n5Lesson13: Lesson = {
           kana: 'コンビニ',
           partOfSpeech: 'noun',
           romaji: 'konbini',
-          meaning: { en: 'convenience store', vi: 'cửa hàng tiện lợi' }
+          meaning: { en: 'convenience store', vi: 'convenience store - cửa hàng tiện lợi' }
         },
         {
           kana: 'スーパー',
           partOfSpeech: 'noun',
           romaji: 'sūpā',
-          meaning: { en: 'supermarket', vi: 'siêu thị' }
+          meaning: { en: 'supermarket', vi: 'supermarket - siêu thị' }
         },
         {
           kana: 'デパート',
           partOfSpeech: 'noun',
           romaji: 'depāto',
-          meaning: { en: 'department store', vi: 'cửa hàng bách hóa' }
+          meaning: { en: 'department store', vi: 'department store - cửa hàng bách hóa' }
         },
         {
           kana: 'きっさてん',

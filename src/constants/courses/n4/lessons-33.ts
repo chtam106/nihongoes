@@ -158,13 +158,13 @@ export const n4Lesson33: Lesson = {
       kana: 'マーク',
       partOfSpeech: 'noun',
       romaji: 'māku',
-      meaning: { en: 'mark, symbol', vi: 'ký hiệu, biểu tượng' }
+      meaning: { en: 'mark, symbol', vi: 'mark - ký hiệu, biểu tượng' }
     },
     {
       kana: 'ボール',
       partOfSpeech: 'noun',
       romaji: 'bōru',
-      meaning: { en: 'ball', vi: 'quả bóng' }
+      meaning: { en: 'ball', vi: 'ball - quả bóng' }
     },
     {
       kana: 'しめきり',

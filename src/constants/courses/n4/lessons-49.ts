@@ -240,7 +240,7 @@ export const n4Lesson49: Lesson = {
       kana: 'マウス',
       partOfSpeech: 'noun',
       romaji: 'mausu',
-      meaning: { en: 'mouse (animal)', vi: 'con chuột (thí nghiệm)' }
+      meaning: { en: 'mouse (animal)', vi: 'mouse - con chuột (thí nghiệm)' }
     },
     {
       kana: 'ヒト',

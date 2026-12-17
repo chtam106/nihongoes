@@ -245,7 +245,10 @@ export const n4Lesson29: Lesson = {
       kana: 'スピーチ',
       partOfSpeech: 'noun',
       romaji: 'supīchi',
-      meaning: { en: 'speech (~を します: to give a speech)', vi: 'diễn văn (~を します: đọc ~)' }
+      meaning: {
+        en: 'speech (~を します: to give a speech)',
+        vi: 'speech - diễn văn (~を します: đọc ~)'
+      }
     },
     {
       kana: 'へんじ',
@@ -311,7 +314,7 @@ export const n4Lesson29: Lesson = {
       kana: 'ポケット',
       partOfSpeech: 'noun',
       romaji: 'poketto',
-      meaning: { en: 'pocket', vi: 'túi áo, túi quần' }
+      meaning: { en: 'pocket', vi: 'pocket - túi áo, túi quần' }
     },
     {
       kana: '～へん',
@@ -443,7 +446,7 @@ export const n4Lesson29: Lesson = {
       kana: 'レポーター',
       partOfSpeech: 'noun',
       romaji: 'repōtā',
-      meaning: { en: 'reporter', vi: 'phóng viên' }
+      meaning: { en: 'reporter', vi: 'reporter - phóng viên' }
     }
   ],
   phrases: [

@@ -127,7 +127,7 @@ export const n4Lesson43: Lesson = {
       kana: 'ガソリン',
       partOfSpeech: 'noun',
       romaji: 'gasorin',
-      meaning: { en: 'gasoline', vi: 'xăng' }
+      meaning: { en: 'gasoline', vi: 'gasoline - xăng' }
     },
     {
       kana: 'ひ',
@@ -141,7 +141,7 @@ export const n4Lesson43: Lesson = {
       kana: 'パンフレット',
       partOfSpeech: 'noun',
       romaji: 'panfuretto',
-      meaning: { en: 'pamphlet', vi: 'tờ rơi quảng cáo' }
+      meaning: { en: 'pamphlet', vi: 'pamphlet - tờ rơi quảng cáo' }
     },
     {
       kana: 'いまにも',
@@ -171,7 +171,7 @@ export const n4Lesson43: Lesson = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
       romaji: 'doraibu',
-      meaning: { en: 'drive (for pleasure)', vi: 'lái xe ô tô (theo sở thích)' }
+      meaning: { en: 'drive (for pleasure)', vi: 'drive - lái xe ô tô (theo sở thích)' }
     },
     {
       kana: 'りゆう',

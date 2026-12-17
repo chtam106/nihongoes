@@ -210,7 +210,7 @@ export const n5Lesson21: Lesson = {
       kana: 'アニメ',
       partOfSpeech: 'noun',
       romaji: 'anime',
-      meaning: { en: 'anime (Japanese animation)', vi: 'phim hoạt hình (Nhật Bản)' }
+      meaning: { en: 'anime (Japanese animation)', vi: 'animation - phim hoạt hình (Nhật Bản)' }
     },
     {
       kana: 'マンガ',
@@ -275,7 +275,7 @@ export const n5Lesson21: Lesson = {
       kana: 'ニュース',
       partOfSpeech: 'noun',
       romaji: 'nyūsu',
-      meaning: { en: 'news, news broadcast', vi: 'tin tức, bản tin' }
+      meaning: { en: 'news, news broadcast', vi: 'news - tin tức, bản tin' }
     },
     {
       kana: 'スピーチ',
@@ -283,7 +283,7 @@ export const n5Lesson21: Lesson = {
       romaji: 'supīchi',
       meaning: {
         en: 'speech (～を します: make a speech)',
-        vi: 'bài phát biểu (～を します: phát biểu)'
+        vi: 'speech - bài phát biểu (～を します: phát biểu)'
       }
     },
     {
@@ -355,14 +355,14 @@ export const n5Lesson21: Lesson = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'adjective' },
       romaji: 'yūmoa',
-      meaning: { en: 'humor', vi: 'hài hước' }
+      meaning: { en: 'humor', vi: 'humor - hài hước' }
     },
     {
       kana: 'デザイン',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
       romaji: 'dezain',
-      meaning: { en: 'design', vi: 'thiết kế' }
+      meaning: { en: 'design', vi: 'design - thiết kế' }
     },
     {
       kana: 'こうつう',
@@ -379,7 +379,7 @@ export const n5Lesson21: Lesson = {
       kana: 'ラッシュ',
       partOfSpeech: 'noun',
       romaji: 'rasshu',
-      meaning: { en: 'rush hour', vi: 'giờ cao điểm' }
+      meaning: { en: 'rush hour', vi: 'rush - giờ cao điểm' }
     },
     {
       kana: 'さいきん',

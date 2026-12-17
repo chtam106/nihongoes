@@ -107,7 +107,7 @@ export const n4Lesson34: Lesson = {
       kana: 'スポーツクラブ',
       partOfSpeech: 'noun',
       romaji: 'supōtsu kurabu',
-      meaning: { en: 'sports club', vi: 'câu lạc bộ thể thao' }
+      meaning: { en: 'sports club', vi: 'sports club - câu lạc bộ thể thao' }
     },
     {
       kana: 'かぐ',
@@ -124,13 +124,13 @@ export const n4Lesson34: Lesson = {
       kana: 'キー',
       partOfSpeech: 'noun',
       romaji: 'kī',
-      meaning: { en: 'key', vi: 'chìa khóa' }
+      meaning: { en: 'key', vi: 'key - chìa khóa' }
     },
     {
       kana: 'シートベルト',
       partOfSpeech: 'noun',
       romaji: 'shīto beruto',
-      meaning: { en: 'seat belt', vi: 'dây an toàn' }
+      meaning: { en: 'seat belt', vi: 'seat belt - dây an toàn' }
     },
     {
       kana: 'おしろ',
@@ -251,7 +251,7 @@ export const n4Lesson34: Lesson = {
       kana: 'ソース',
       partOfSpeech: 'noun',
       romaji: 'sōsu',
-      meaning: { en: 'sauce, Worcestershire sauce', vi: 'nước sốt' }
+      meaning: { en: 'sauce, Worcestershire sauce', vi: 'sauce - nước sốt' }
     },
     {
       kana: 'おきゃく',

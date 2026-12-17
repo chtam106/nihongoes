@@ -209,13 +209,13 @@ export const n4Lesson44: Lesson = {
       kana: 'シングル',
       partOfSpeech: 'noun',
       romaji: 'shinguru',
-      meaning: { en: 'single (hotel room)', vi: 'phòng đơn' }
+      meaning: { en: 'single (hotel room)', vi: 'single - phòng đơn' }
     },
     {
       kana: 'ツイン',
       partOfSpeech: 'noun',
       romaji: 'tsuin',
-      meaning: { en: 'twin (hotel room)', vi: 'phòng đôi' }
+      meaning: { en: 'twin (hotel room)', vi: 'twin - phòng đôi' }
     },
     {
       kana: 'せんたくもの',
@@ -339,13 +339,16 @@ export const n4Lesson44: Lesson = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
       romaji: 'katto',
-      meaning: { en: 'cut (haircut)', vi: 'cắt tóc' }
+      meaning: { en: 'cut (haircut)', vi: 'cut - cắt tóc' }
     },
     {
       kana: 'シャンプー',
       partOfSpeech: 'noun',
       romaji: 'shanpū',
-      meaning: { en: 'shampoo (～を します: to wash hair)', vi: 'dầu gội (～を します: gội đầu)' }
+      meaning: {
+        en: 'shampoo (～を します: to wash hair)',
+        vi: 'shampoo - dầu gội (～を します: gội đầu)'
+      }
     },
     {
       kana: 'どういう ふうに なさいますか。',
@@ -358,7 +361,7 @@ export const n4Lesson44: Lesson = {
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { vi: 'verb' },
       romaji: 'shōto',
-      meaning: { en: 'short (hair)', vi: 'ngắn (tóc)' }
+      meaning: { en: 'short (hair)', vi: 'short - ngắn (tóc)' }
     },
     {
       kana: '～ みたい に して ください。',

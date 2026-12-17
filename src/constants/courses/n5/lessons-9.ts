@@ -96,7 +96,7 @@ export const n5Lesson9: Lesson = {
       romaji: 'supōtsu',
       meaning: {
         en: 'sport (~を します: to play sports)',
-        vi: 'thể thao (~を します: chơi thể thao)'
+        vi: 'sports - thể thao (~を します: chơi thể thao)'
       }
     },
     {
@@ -120,7 +120,7 @@ export const n5Lesson9: Lesson = {
       romaji: 'dansu',
       meaning: {
         en: 'dance (~を します: to dance)',
-        vi: 'nhảy, khiêu vũ (~を します: nhảy, khiêu vũ)'
+        vi: 'dance - nhảy, khiêu vũ (~を します: nhảy, khiêu vũ)'
       }
     },
     {
@@ -160,7 +160,7 @@ export const n5Lesson9: Lesson = {
       kana: 'クラシック',
       partOfSpeech: 'noun',
       romaji: 'kurashikku',
-      meaning: { en: 'classical music', vi: 'nhạc cổ điển' }
+      meaning: { en: 'classical music', vi: 'classic - nhạc cổ điển' }
     },
     {
       kana: 'ジャズ',
@@ -172,7 +172,7 @@ export const n5Lesson9: Lesson = {
       kana: 'コンサート',
       partOfSpeech: 'noun',
       romaji: 'konsāto',
-      meaning: { en: 'concert', vi: 'buổi hòa nhạc' }
+      meaning: { en: 'concert', vi: 'concert - buổi hòa nhạc' }
     },
     {
       kana: 'カラオケ',
@@ -254,7 +254,7 @@ export const n5Lesson9: Lesson = {
       kana: 'チケット',
       partOfSpeech: 'noun',
       romaji: 'chiketto',
-      meaning: { en: 'event ticket', vi: 'vé tham dự sự kiện' }
+      meaning: { en: 'event ticket', vi: 'ticket - vé tham dự sự kiện' }
     },
     {
       kana: 'じかん',
@@ -1628,7 +1628,7 @@ export const n5Lesson9: Lesson = {
           partOfSpeech: 'noun',
           meaningPartOfSpeech: { en: 'adjective' },
           romaji: 'kurashikku',
-          meaning: { en: 'classical', vi: 'nhạc cổ điển' }
+          meaning: { en: 'classical', vi: 'classic - nhạc cổ điển' }
         },
         {
           kana: 'みんよう',
@@ -1656,7 +1656,7 @@ export const n5Lesson9: Lesson = {
           kana: 'ミュージカル',
           partOfSpeech: 'noun',
           romaji: 'myūjikaru',
-          meaning: { en: 'musical', vi: 'nhạc kịch' }
+          meaning: { en: 'musical', vi: 'musical - nhạc kịch' }
         },
         {
           kana: 'オペラ',
@@ -1681,19 +1681,19 @@ export const n5Lesson9: Lesson = {
           kana: 'ホラー',
           partOfSpeech: 'noun',
           romaji: 'horā',
-          meaning: { en: 'horror (film)', vi: 'phim kinh dị' }
+          meaning: { en: 'horror (film)', vi: 'horror - phim kinh dị' }
         },
         {
           kana: 'アニメ',
           partOfSpeech: 'noun',
           romaji: 'anime',
-          meaning: { en: 'animation (film)', vi: 'phim hoạt hình' }
+          meaning: { en: 'animation (film)', vi: 'animation - phim hoạt hình' }
         },
         {
           kana: 'ドキュメンタリー',
           partOfSpeech: 'noun',
           romaji: 'dokyumentarī',
-          meaning: { en: 'documentary (film)', vi: 'phim tài liệu' }
+          meaning: { en: 'documentary (film)', vi: 'documentary - phim tài liệu' }
         },
         {
           kana: 'れんあい',
@@ -1710,7 +1710,7 @@ export const n5Lesson9: Lesson = {
           kana: 'ミステリー',
           partOfSpeech: 'noun',
           romaji: 'misuterī',
-          meaning: { en: 'mystery (film)', vi: 'phim trinh thám' }
+          meaning: { en: 'mystery (film)', vi: 'mystery - phim trinh thám' }
         },
         {
           kana: 'ぶんげい',
@@ -1738,7 +1738,7 @@ export const n5Lesson9: Lesson = {
           kana: 'アクション',
           partOfSpeech: 'noun',
           romaji: 'akushon',
-          meaning: { en: 'action (film)', vi: 'phim hành động' }
+          meaning: { en: 'action (film)', vi: 'action - phim hành động' }
         },
         {
           kana: 'きげき',
@@ -1768,31 +1768,31 @@ export const n5Lesson9: Lesson = {
           kana: 'サッカー',
           partOfSpeech: 'noun',
           romaji: 'sakkā',
-          meaning: { en: 'soccer', vi: 'bóng đá' }
+          meaning: { en: 'soccer', vi: 'soccer - bóng đá' }
         },
         {
           kana: 'ラグビー',
           partOfSpeech: 'noun',
           romaji: 'ragubī',
-          meaning: { en: 'rugby', vi: 'bóng bầu dục' }
+          meaning: { en: 'rugby', vi: 'rugby - bóng bầu dục' }
         },
         {
           kana: 'バレーボール',
           partOfSpeech: 'noun',
           romaji: 'barēbōru',
-          meaning: { en: 'volleyball', vi: 'bóng chuyền' }
+          meaning: { en: 'volleyball', vi: 'volleyball - bóng chuyền' }
         },
         {
           kana: 'バスケットボール',
           partOfSpeech: 'noun',
           romaji: 'basukettobōru',
-          meaning: { en: 'basketball', vi: 'bóng rổ' }
+          meaning: { en: 'basketball', vi: 'basketball - bóng rổ' }
         },
         {
           kana: 'テニス',
           partOfSpeech: 'noun',
           romaji: 'tenisu',
-          meaning: { en: 'tennis', vi: 'quần vợt' }
+          meaning: { en: 'tennis', vi: 'tennis - quần vợt' }
         },
         {
           kana: 'ボウリング',
@@ -1805,14 +1805,14 @@ export const n5Lesson9: Lesson = {
           partOfSpeech: 'noun',
           meaningPartOfSpeech: { vi: 'verb' },
           romaji: 'sukī',
-          meaning: { en: 'skiing', vi: 'trượt tuyết' }
+          meaning: { en: 'skiing', vi: 'ski - trượt tuyết' }
         },
         {
           kana: 'スケート',
           partOfSpeech: 'noun',
           meaningPartOfSpeech: { vi: 'verb' },
           romaji: 'sukēto',
-          meaning: { en: 'skating', vi: 'trượt băng' }
+          meaning: { en: 'skating', vi: 'skate - trượt băng' }
         },
         {
           kana: 'やきゅう',
@@ -1840,7 +1840,7 @@ export const n5Lesson9: Lesson = {
           kana: 'ピンポン',
           partOfSpeech: 'noun',
           romaji: 'pinpon',
-          meaning: { en: 'ping-pong', vi: 'bóng bàn' }
+          meaning: { en: 'ping-pong', vi: 'ping-pong - bóng bàn' }
         },
         {
           kana: 'すもう',

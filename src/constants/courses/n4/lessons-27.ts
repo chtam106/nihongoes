@@ -81,7 +81,7 @@ export const n4Lesson27: Lesson = {
       kana: 'ペット',
       partOfSpeech: 'noun',
       romaji: 'petto',
-      meaning: { en: 'pet', vi: 'thú cưng' }
+      meaning: { en: 'pet', vi: 'pet - thú cưng' }
     },
     {
       kana: 'とり',
@@ -134,7 +134,7 @@ export const n4Lesson27: Lesson = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
       romaji: 'kurīningu',
-      meaning: { en: 'dry cleaning', vi: 'giặt là' }
+      meaning: { en: 'dry cleaning', vi: 'cleaning - giặt là' }
     },
     {
       kana: 'いえ',
@@ -148,13 +148,13 @@ export const n4Lesson27: Lesson = {
       kana: 'マンション',
       partOfSpeech: 'noun',
       romaji: 'manshon',
-      meaning: { en: 'apartment building', vi: 'chung cư' }
+      meaning: { en: 'apartment building', vi: 'mansion - chung cư' }
     },
     {
       kana: 'キッチン',
       partOfSpeech: 'noun',
       romaji: 'kicchin',
-      meaning: { en: 'kitchen', vi: 'bếp' }
+      meaning: { en: 'kitchen', vi: 'kitchen - bếp' }
     },
     {
       kana: '～きょうしつ',
@@ -171,7 +171,7 @@ export const n4Lesson27: Lesson = {
       kana: 'パーティールーム',
       partOfSpeech: 'noun',
       romaji: 'pātī rūmu',
-      meaning: { en: 'party room', vi: 'phòng tiệc' }
+      meaning: { en: 'party room', vi: 'party room - phòng tiệc' }
     },
     {
       kana: 'かた',
@@ -306,7 +306,7 @@ export const n4Lesson27: Lesson = {
       kana: 'ポケット',
       partOfSpeech: 'noun',
       romaji: 'poketto',
-      meaning: { en: 'pocket', vi: 'túi áo' }
+      meaning: { en: 'pocket', vi: 'pocket - túi áo' }
     },
     {
       kana: 'たとえば',

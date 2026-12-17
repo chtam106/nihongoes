@@ -201,7 +201,7 @@ export const n4Lesson32: Lesson = {
       kana: 'インフルエンザ',
       partOfSpeech: 'noun',
       romaji: 'infuruenza',
-      meaning: { en: 'influenza, flu', vi: 'cúm' }
+      meaning: { en: 'influenza, flu', vi: 'influenza - cúm' }
     },
     {
       kana: 'そら',
@@ -297,13 +297,13 @@ export const n4Lesson32: Lesson = {
       kana: 'エンジン',
       partOfSpeech: 'noun',
       romaji: 'enjin',
-      meaning: { en: 'engine', vi: 'động cơ' }
+      meaning: { en: 'engine', vi: 'engine - động cơ' }
     },
     {
       kana: 'チーム',
       partOfSpeech: 'noun',
       romaji: 'chīmu',
-      meaning: { en: 'team', vi: 'đội' }
+      meaning: { en: 'team', vi: 'team - đội' }
     },
     {
       kana: 'こんや',
@@ -384,7 +384,7 @@ export const n4Lesson32: Lesson = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'adjective' },
       romaji: 'sutoresu',
-      meaning: { en: 'stress', vi: 'căng thẳng' }
+      meaning: { en: 'stress', vi: 'stress - căng thẳng' }
     },
     {
       kana: 'ほしうらない',
@@ -485,7 +485,7 @@ export const n4Lesson32: Lesson = {
       kana: 'ラッキーアイテム',
       partOfSpeech: 'noun',
       romaji: 'rakkī aitemu',
-      meaning: { en: 'lucky charm item', vi: 'vật may mắn (theo bói toán)' }
+      meaning: { en: 'lucky charm item', vi: 'lucky item - vật may mắn (theo bói toán)' }
     },
     {
       kana: 'いし',

@@ -133,7 +133,7 @@ export const n4Lesson30: Lesson = {
       kana: 'ミーティング',
       partOfSpeech: 'noun',
       romaji: 'mītingu',
-      meaning: { en: 'meeting', vi: 'cuộc họp' }
+      meaning: { en: 'meeting', vi: 'meeting - cuộc họp' }
     },
     {
       kana: 'よてい',
@@ -158,13 +158,13 @@ export const n4Lesson30: Lesson = {
       kana: 'ガイドブック',
       partOfSpeech: 'noun',
       romaji: 'gaido bukku',
-      meaning: { en: 'guidebook', vi: 'sách hướng dẫn du lịch' }
+      meaning: { en: 'guidebook', vi: 'guidebook - sách hướng dẫn du lịch' }
     },
     {
       kana: 'カレンダー',
       partOfSpeech: 'noun',
       romaji: 'karendā',
-      meaning: { en: 'calendar', vi: 'lịch' }
+      meaning: { en: 'calendar', vi: 'calendar - lịch' }
     },
     {
       kana: 'ポスター',

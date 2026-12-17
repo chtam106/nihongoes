@@ -207,7 +207,7 @@ export const n5Lesson11: Lesson = {
       kana: 'アイスクリーム',
       partOfSpeech: 'noun',
       romaji: 'aisukurīmu',
-      meaning: { en: 'ice cream', vi: 'kem' }
+      meaning: { en: 'ice cream', vi: 'ice cream - kem' }
     },
     {
       kana: 'きって',
@@ -350,7 +350,7 @@ export const n5Lesson11: Lesson = {
       kana: 'クラス',
       partOfSpeech: 'noun',
       romaji: 'kurasu',
-      meaning: { en: 'class', vi: 'lớp học' }
+      meaning: { en: 'class', vi: 'class - lớp học' }
     },
     {
       kana: '～じかん',
@@ -1655,13 +1655,13 @@ export const n5Lesson11: Lesson = {
           kana: 'カレーライス',
           partOfSpeech: 'noun',
           romaji: 'karēraisu',
-          meaning: { en: 'curry rice', vi: 'cơm cà ri' }
+          meaning: { en: 'curry rice', vi: 'curry rice - cơm cà ri' }
         },
         {
           kana: 'コーヒー',
           partOfSpeech: 'noun',
           romaji: 'kōhī',
-          meaning: { en: 'coffee', vi: 'cà phê' }
+          meaning: { en: 'coffee', vi: 'coffee - cà phê' }
         },
         {
           kana: 'こうちゃ',
@@ -1678,7 +1678,7 @@ export const n5Lesson11: Lesson = {
           kana: 'ジュース',
           partOfSpeech: 'noun',
           romaji: 'jūsu',
-          meaning: { en: 'juice', vi: 'nước ép' }
+          meaning: { en: 'juice', vi: 'juice - nước ép' }
         }
       ]
     },

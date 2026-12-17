@@ -205,13 +205,13 @@ export const n4Lesson41: Lesson = {
       kana: 'ドライバー',
       partOfSpeech: 'noun',
       romaji: 'doraibā',
-      meaning: { en: 'screwdriver', vi: 'tuốc-nơ-vít' }
+      meaning: { en: 'screwdriver', vi: 'driver - tuốc-nơ-vít' }
     },
     {
       kana: 'ハンカチ',
       partOfSpeech: 'noun',
       romaji: 'hankachi',
-      meaning: { en: 'handkerchief', vi: 'khăn tay' }
+      meaning: { en: 'handkerchief', vi: 'handkerchief - khăn tay' }
     },
     {
       kana: 'くつした',
