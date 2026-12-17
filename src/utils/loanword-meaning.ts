@@ -9,6 +9,15 @@ const SOURCE_PREFIX = /^[A-Za-z][A-Za-z .'()/-]* - (?=\S)/;
  * meaning comes back unchanged. On a flashcard whose front is the meaning, the English word would
  * give the katakana answer away.
  */
+/** The English source word that starts a katakana word's meaning (`card - thẻ` -> `card`), else undefined. */
+export function sourceWordOf(kana: string, meaning: string): string | undefined {
+  if (!KATAKANA_ONLY.test(kana)) {
+    return undefined;
+  }
+
+  return SOURCE_PREFIX.exec(meaning)?.[0].replace(/ - $/, '');
+}
+
 export function withoutSourceWord(kana: string, meaning: string): string {
   if (!KATAKANA_ONLY.test(kana)) {
     return meaning;

@@ -49,7 +49,7 @@ import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
 import { speakJapanese } from '@/utils/speech.ts';
-import { withoutSourceWord } from '@/utils/loanword-meaning';
+import { sourceWordOf, withoutSourceWord } from '@/utils/loanword-meaning';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import { hasTextSelection } from '@/utils/text-selection.ts';
 import { useSwipe } from '@/utils/use-swipe.ts';
@@ -419,6 +419,10 @@ export function FlipCard({
     front === 'meaning' && !hasKanjiList
       ? hanVietOf(item.meaning[locale], locale, type, kanjiWord)
       : undefined;
+  // Likewise a loanword's English source word, hidden on the meaning front, shows under the word.
+  const movedSourceWord =
+    front === 'meaning' && !grammar ? sourceWordOf(item.kana, item.meaning[locale]) : undefined;
+  const movedLine = movedHanViet ? `[${movedHanViet}]` : movedSourceWord;
   const backFace = (
     <FlashcardFace
       item={item}
@@ -571,8 +575,8 @@ export function FlipCard({
         ]}
       >
         <FitToCard fitKey={`${fitKey}|${back}|back`}>
-          {!glossWord && !movedHanViet && backFace}
-          {(glossWord || movedHanViet) && (
+          {!glossWord && !movedLine && backFace}
+          {(glossWord || movedLine) && (
             // The answer face only: on the question face the kanji (or their Hán-Việt) would give it away.
             <Box sx={{ width: '100%', minWidth: 0 }}>
               {/* The Japanese face shrinks its word to fit, never the kanji list (the meaning face marks its own). */}
@@ -582,7 +586,7 @@ export function FlipCard({
               >
                 {backFace}
               </Box>
-              {movedHanViet && (
+              {movedLine && (
                 <Typography
                   component="p"
                   color="text.secondary"
@@ -593,7 +597,7 @@ export function FlipCard({
                     fontSize: { xs: '1.125rem', md: '1.25rem' }
                   }}
                 >
-                  [{movedHanViet}]
+                  {movedLine}
                 </Typography>
               )}
               {glossWord && <WordKanjiGlossList word={glossWord} flashcard />}
