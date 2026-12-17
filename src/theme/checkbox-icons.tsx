@@ -56,3 +56,28 @@ export function CheckboxIndeterminateIcon(props: CheckboxIndeterminateIconProps)
     </SvgIcon>
   );
 }
+
+const RING = { cx: 12, cy: 12, r: 7 } as const;
+
+type RadioUncheckedIconProps = SvgIconProps;
+
+/** A 1px ring, matching the thin checkbox box. */
+export function RadioUncheckedIcon(props: RadioUncheckedIconProps) {
+  return (
+    <SvgIcon viewBox="0 0 24 24" {...props}>
+      <circle {...RING} {...stroke} />
+    </SvgIcon>
+  );
+}
+
+type RadioCheckedIconProps = SvgIconProps;
+
+/** The same 1px ring with a small filled dot. */
+export function RadioCheckedIcon(props: RadioCheckedIconProps) {
+  return (
+    <SvgIcon viewBox="0 0 24 24" {...props}>
+      <circle {...RING} {...stroke} />
+      <circle cx={12} cy={12} r={3.5} fill="currentColor" />
+    </SvgIcon>
+  );
+}

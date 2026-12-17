@@ -9,6 +9,8 @@
  *   pnpm voicevox:audio                                          (N5 lessons 1-5)
  *   pnpm voicevox:audio --level n5 --from 1 --to 25 --speed 1
  *   pnpm voicevox:audio --kinds grammar,dialogue   (vocab, grammar, dialogue, conversation, reference)
+ *   pnpm voicevox:audio --level kanji:grade-1 --from 1 --to 7   (a kanji track: readings + example words)
+ *   pnpm voicevox:audio --voice 13          (the male reading voice: every card but dialogue lines)
  *   pnpm voicevox:audio --list-speakers
  *   pnpm voicevox:audio --samples           (one sentence per character; --all-styles for every style)
  *   pnpm voicevox:audio --from 1 --to 1 --limit 5   (first 5 cards only)
@@ -31,6 +33,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import ffmpegInstaller from '@ffmpeg-installer/ffmpeg';
 import { getCourse, isCourseLevel } from '@/constants/courses';
+import { kanjiTracks } from '@/constants/kanji/tracks';
 import {
   conversationVoices,
   miniDialogueVoice,
@@ -48,11 +51,20 @@ type AccentPhrase = { moras: Mora[]; pause_mora: Mora | null };
 type AudioQuery = { accent_phrases: AccentPhrase[]; speedScale: number; [key: string]: unknown };
 type Speaker = { name: string; styles: { name: string; id: number }[] };
 
-const CARD_KINDS = ['vocab', 'grammar', 'dialogue', 'conversation', 'reference'] as const;
+const CARD_KINDS = [
+  'vocab',
+  'grammar',
+  'dialogue',
+  'conversation',
+  'reference',
+  'kanji',
+  'example'
+] as const;
 
 /**
  * vocab + phrases (also what the review flashcards speak), grammar examples + conjugation tables
- * + grammar flashcard sentences, grammar mini dialogues, lesson conversations, reference blocks.
+ * + grammar flashcard sentences, grammar mini dialogues, lesson conversations, reference blocks;
+ * on a kanji track (`--level kanji:<slug>`): each kanji's readings and its example words.
  */
 type CardKind = (typeof CARD_KINDS)[number];
 
@@ -290,7 +302,92 @@ function grammarExampleCards(
   });
 }
 
+/**
+ * A kanji track: what a kanji card, its writing page and its flashcards speak. Every text is kana:
+ * the kanji flashcard reads `kunyomi[0] ?? onyomi[0]` (`kanji-defaults.ts`), the writing page
+ * `onyomi[0] ?? kunyomi[0]` (`kanji-writing.tsx`), an example word (card and `kanji-word:`
+ * flashcard) its joined reading. An example is sent as written first, for a better accent.
+ */
+function collectKanjiCards(slug: string, from: number, to: number, kinds: Set<CardKind>): Card[] {
+  const track = kanjiTracks.find((candidate) => candidate.slug === slug);
+
+  if (!track) {
+    throw new Error(
+      `Unknown kanji track "${slug}": use ${kanjiTracks.map((t) => t.slug).join(', ')}`
+    );
+  }
+
+  const kanaCard = (
+    id: string,
+    kind: CardKind,
+    lesson: number,
+    kanji: string,
+    reading: string,
+    meaning: string,
+    text = reading
+  ): Card => ({
+    id,
+    kind,
+    lesson,
+    kanji,
+    kana: reading,
+    meaning,
+    text,
+    expected: reading,
+    siteText: reading,
+    voice: VOICEVOX_VOCAB_SPEAKER,
+    word: !/[\s、。！？!?]/u.test(reading),
+    fallback: toKatakana(reading)
+  });
+
+  return track.lessons
+    .filter((lesson) => lesson.number >= from && lesson.number <= to)
+    .flatMap((lesson) =>
+      lesson.kanji.flatMap((entry) => {
+        const meaning = entry.meaning.vi;
+        const readings = kinds.has('kanji')
+          ? [
+              (entry.kunyomi[0] ?? entry.onyomi[0] ?? entry.char).replace(/\./g, ''),
+              (entry.onyomi[0] ?? entry.kunyomi[0] ?? entry.char).replace('.', '')
+            ]
+          : [];
+        const readingCards = [...new Set(readings)].map((reading, index) =>
+          kanaCard(
+            `${lesson.number}:${entry.char}:${index}`,
+            'kanji',
+            lesson.number,
+            entry.char,
+            reading,
+            meaning
+          )
+        );
+        const exampleCards = kinds.has('example')
+          ? entry.examples.map((example) => {
+              const word = example.parts.map((part) => part.text).join('');
+              const reading = example.parts.map((part) => part.reading).join('');
+
+              return kanaCard(
+                `${lesson.number}:${entry.char}:${word}`,
+                'example',
+                lesson.number,
+                word,
+                reading,
+                example.meaning.vi,
+                word
+              );
+            })
+          : [];
+
+        return [...readingCards, ...exampleCards];
+      })
+    );
+}
+
 function collectCards(level: string, from: number, to: number, kinds: Set<CardKind>): Card[] {
+  if (level.startsWith('kanji:')) {
+    return collectKanjiCards(level.slice('kanji:'.length), from, to, kinds);
+  }
+
   if (!isCourseLevel(level)) {
     throw new Error(`Unknown level "${level}"`);
   }
@@ -661,7 +758,17 @@ async function main() {
   }
 
   const allCards = collectCards(level, from, to, kinds);
-  const cards = limit > 0 ? allCards.slice(0, limit) : allCards;
+  const readingVoice = Number(argValue('voice', '0'));
+  // The reading voice the learner picks in settings: dialogue lines keep their speaker's voice.
+  const voiced =
+    readingVoice > 0
+      ? allCards.map((card) =>
+          card.kind === 'dialogue' || card.kind === 'conversation'
+            ? card
+            : { ...card, voice: readingVoice }
+        )
+      : allCards;
+  const cards = limit > 0 ? voiced.slice(0, limit) : voiced;
 
   if (hasFlag('check-particles')) {
     let suspects = 0;
@@ -784,7 +891,7 @@ async function main() {
     console.log(`${card.id}\t${spoken}${engineReading ? `\t(engine read ${reading})` : ''}`);
   }
 
-  const runName = `${level}-${from}-${to}${limit > 0 ? `-first${limit}` : ''}-${[...kinds].join('-')}-x${speed}`;
+  const runName = `${level.replace(':', '-')}-${from}-${to}${readingVoice > 0 ? `-v${readingVoice}` : ''}${limit > 0 ? `-first${limit}` : ''}-${[...kinds].join('-')}-x${speed}`;
 
   writeFileSync(join(outDir, `${runName}.json`), `${JSON.stringify(entries, null, 2)}\n`);
   writePreview(

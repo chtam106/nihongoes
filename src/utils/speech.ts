@@ -5,7 +5,7 @@ import {
   type MouseEvent as ReactMouseEvent,
   type PointerEvent as ReactPointerEvent
 } from 'react';
-import { VOICEVOX_VOCAB_SPEAKER } from '@/constants/voicevox.ts';
+import { READING_VOICES, VOICEVOX_VOCAB_SPEAKER } from '@/constants/voicevox.ts';
 import { spokenJapanese } from '@/utils/japanese-display.ts';
 import { stopKanaAudio } from '@/utils/kana-audio.ts';
 import { readUserPreferences, useUserPreferences } from '@/utils/user-preferences.ts';
@@ -63,11 +63,14 @@ export function getDefaultJapaneseVoice(
 }
 
 /**
- * Speaks `text`: the VOICEVOX clip in `voice` when clips are served, else (or when the clip is
- * missing) the browser's Japanese voice.
+ * Speaks `text`: the VOICEVOX clip in `voice` (a dialogue speaker's voice; else the reading voice
+ * picked in settings) when clips are served, else the browser's Japanese voice. A clip missing in
+ * another voice falls back to the default voice's clip first.
  */
-export function speakJapanese(text: string, voice = VOICEVOX_VOCAB_SPEAKER): void {
-  if (typeof window === 'undefined' || !readUserPreferences().allowTts) {
+export function speakJapanese(text: string, voice?: number): void {
+  const preferences = typeof window === 'undefined' ? null : readUserPreferences();
+
+  if (!preferences?.allowTts) {
     return;
   }
 
@@ -78,8 +81,17 @@ export function speakJapanese(text: string, voice = VOICEVOX_VOCAB_SPEAKER): voi
   }
 
   if (isVoicevoxAudioAvailable()) {
-    // A text with no clip yet falls back to the browser voice.
-    playVoicevoxAudio(text, voice, () => speakWithBrowser(text));
+    const speaker = voice ?? READING_VOICES[preferences.readingVoice];
+    const browser = () => speakWithBrowser(text);
+
+    // A text with no clip yet falls back to the default voice, then to the browser voice.
+    playVoicevoxAudio(
+      text,
+      speaker,
+      speaker === VOICEVOX_VOCAB_SPEAKER
+        ? browser
+        : () => playVoicevoxAudio(text, VOICEVOX_VOCAB_SPEAKER, browser)
+    );
 
     return;
   }
