@@ -389,8 +389,8 @@ export const n4Lesson44: Lesson = {
       id: 'conv-lesson44-salon',
       title: { en: 'Like in this photo', vi: 'Cắt như trong ảnh này' },
       speakers: [
-        { id: 'stylist', name: '美容師' },
-        { id: 'lee', name: 'リー' }
+        { id: 'stylist', name: '美容師', gender: 'female' },
+        { id: 'lee', name: 'リー', gender: 'female' }
       ],
       lines: [
         {

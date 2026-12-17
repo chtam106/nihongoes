@@ -370,8 +370,8 @@ export const n4Lesson39: Lesson = {
       id: 'conv-lesson39-late',
       title: { en: 'Sorry for being late', vi: 'Xin lỗi vì đến muộn' },
       speakers: [
-        { id: 'miller', name: 'ミラー' },
-        { id: 'nakamura', name: '中村部長' }
+        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'nakamura', name: '中村部長', gender: 'female' }
       ],
       lines: [
         {

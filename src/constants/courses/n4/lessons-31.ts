@@ -360,8 +360,8 @@ export const n4Lesson31: Lesson = {
       id: 'conv-lesson31-transfer',
       title: { en: 'I plan to learn cooking', vi: 'Tôi định học nấu ăn' },
       speakers: [
-        { id: 'ogawa', name: '小川' },
-        { id: 'miller', name: 'ミラー' }
+        { id: 'ogawa', name: '小川', gender: 'male' },
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {

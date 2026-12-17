@@ -263,8 +263,8 @@ export const n5Lesson20: Lesson = {
       id: 'conv-lesson20-visa',
       title: { en: 'Do you need a visa?', vi: 'Có cần visa không?' },
       speakers: [
-        { id: 'tanaka', name: '田中' },
-        { id: 'miller', name: 'ミラー' }
+        { id: 'tanaka', name: '田中', gender: 'male' },
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {
@@ -311,8 +311,8 @@ export const n5Lesson20: Lesson = {
       id: 'conv-lesson20-lunch',
       title: { en: 'A bit spicy but good', vi: 'Hơi cay nhưng ngon' },
       speakers: [
-        { id: 'kim', name: 'キム' },
-        { id: 'sato', name: '佐藤' }
+        { id: 'kim', name: 'キム', gender: 'female' },
+        { id: 'sato', name: '佐藤', gender: 'female' }
       ],
       lines: [
         {

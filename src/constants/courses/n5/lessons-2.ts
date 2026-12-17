@@ -412,8 +412,8 @@ export const n5Lesson2: Lesson = {
       id: 'conv-lesson2-1',
       title: { en: 'What is this?', vi: 'Đây là cái gì?' },
       speakers: [
-        { id: 'alex', name: 'アレックス' },
-        { id: 'maria', name: 'マリア' }
+        { id: 'alex', name: 'アレックス', gender: 'male' },
+        { id: 'maria', name: 'マリア', gender: 'female' }
       ],
       lines: [
         {
@@ -450,8 +450,8 @@ export const n5Lesson2: Lesson = {
       id: 'conv-lesson2-2',
       title: { en: 'Whose bag is this?', vi: 'Cái cặp này là của ai?' },
       speakers: [
-        { id: 'alex', name: 'アレックス' },
-        { id: 'maria', name: 'マリア' }
+        { id: 'alex', name: 'アレックス', gender: 'male' },
+        { id: 'maria', name: 'マリア', gender: 'female' }
       ],
       lines: [
         {

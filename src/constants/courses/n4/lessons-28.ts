@@ -496,8 +496,8 @@ export const n4Lesson28: Lesson = {
         vi: 'Anh dạy tiếng Anh giúp em được không?'
       },
       speakers: [
-        { id: 'ogawa', name: '小川' },
-        { id: 'miller', name: 'ミラー' }
+        { id: 'ogawa', name: '小川', gender: 'male' },
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {

@@ -3,6 +3,7 @@ import { Box, Card, CardContent, Link, Stack, Typography } from '@mui/material';
 import { Link as LocaleHref } from '@/i18n/navigation.tsx';
 import type { GrammarExample, GrammarPoint } from '@/constants/courses/types.ts';
 import { DIALOGUE_SPEAKER_COLORS } from '@/constants/dialogue-speaker-colors.ts';
+import { miniDialogueVoice } from '@/constants/voicevox.ts';
 import {
   DialogueLineLayout,
   dialogueJapaneseTypographySx
@@ -102,6 +103,7 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
               japanese={
                 <SpeakableSurface
                   text={example.jp}
+                  voice={miniDialogueVoice(lineIndex)}
                   sx={{
                     boxShadow: 'none',
                     bgcolor: 'transparent',

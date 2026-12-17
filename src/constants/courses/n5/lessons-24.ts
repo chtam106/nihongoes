@@ -245,8 +245,8 @@ export const n5Lesson24: Lesson = {
       id: 'conv-lesson24-grandparents',
       title: { en: 'Visiting grandparents', vi: 'Thăm ông bà' },
       speakers: [
-        { id: 'mother', name: '母' },
-        { id: 'child', name: '子供' }
+        { id: 'mother', name: '母', gender: 'female' },
+        { id: 'child', name: '子供', gender: 'female' }
       ],
       lines: [
         {
@@ -290,8 +290,8 @@ export const n5Lesson24: Lesson = {
       id: 'conv-lesson24-help',
       title: { en: 'Helping a friend', vi: 'Giúp bạn' },
       speakers: [
-        { id: 'miller', name: 'ミラー' },
-        { id: 'sato', name: '佐藤' }
+        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'sato', name: '佐藤', gender: 'female' }
       ],
       lines: [
         {

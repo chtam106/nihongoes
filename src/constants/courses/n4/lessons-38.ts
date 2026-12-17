@@ -520,8 +520,8 @@ export const n4Lesson38: Lesson = {
       id: 'conv-lesson38-watt',
       title: { en: 'A tidy professor', vi: 'Giáo sư gọn gàng' },
       speakers: [
-        { id: 'staff', name: '大学職員' },
-        { id: 'watt', name: 'ワット' }
+        { id: 'staff', name: '大学職員', gender: 'female' },
+        { id: 'watt', name: 'ワット', gender: 'male' }
       ],
       lines: [
         {

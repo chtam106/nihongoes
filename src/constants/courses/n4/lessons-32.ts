@@ -509,8 +509,8 @@ export const n4Lesson32: Lesson = {
       id: 'conv-lesson32-overwork',
       title: { en: 'Do not overwork yourself', vi: 'Anh đừng làm việc quá sức' },
       speakers: [
-        { id: 'ogawa', name: '小川' },
-        { id: 'schmidt', name: 'シュミット' }
+        { id: 'ogawa', name: '小川', gender: 'male' },
+        { id: 'schmidt', name: 'シュミット', gender: 'male' }
       ],
       lines: [
         {

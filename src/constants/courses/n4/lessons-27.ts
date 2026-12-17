@@ -406,8 +406,8 @@ export const n4Lesson27: Lesson = {
       id: 'conv-lesson27-apartment',
       title: { en: 'You can do anything', vi: 'Cái gì cũng làm được' },
       speakers: [
-        { id: 'miller', name: 'ミラー' },
-        { id: 'suzuki', name: '鈴木' }
+        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'suzuki', name: '鈴木', gender: 'male' }
       ],
       lines: [
         {

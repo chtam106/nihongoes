@@ -368,8 +368,8 @@ export const n5Lesson7: Lesson = {
       id: 'conv-lesson7-visiting-a-home',
       title: { en: 'Visiting a home', vi: 'Đến thăm nhà' },
       speakers: [
-        { id: 'yuki', name: 'ユキ' },
-        { id: 'tom', name: 'トム' }
+        { id: 'yuki', name: 'ユキ', gender: 'female' },
+        { id: 'tom', name: 'トム', gender: 'male' }
       ],
       lines: [
         {
@@ -420,8 +420,8 @@ export const n5Lesson7: Lesson = {
       id: 'conv-lesson7-a-present',
       title: { en: 'A present', vi: 'Món quà' },
       speakers: [
-        { id: 'mai', name: 'マイ' },
-        { id: 'alex', name: 'アレックス' }
+        { id: 'mai', name: 'マイ', gender: 'female' },
+        { id: 'alex', name: 'アレックス', gender: 'male' }
       ],
       lines: [
         {
@@ -455,8 +455,8 @@ export const n5Lesson7: Lesson = {
       id: 'conv-lesson7-sending-a-package',
       title: { en: 'Sending a package', vi: 'Gửi hành lý' },
       speakers: [
-        { id: 'lin', name: 'リン' },
-        { id: 'ken', name: 'ケン' }
+        { id: 'lin', name: 'リン', gender: 'female' },
+        { id: 'ken', name: 'ケン', gender: 'male' }
       ],
       lines: [
         {

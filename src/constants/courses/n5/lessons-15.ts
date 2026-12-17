@@ -273,8 +273,8 @@ export const n5Lesson15: Lesson = {
       id: 'conv-lesson15-family',
       title: { en: 'After the movie', vi: 'Sau buổi xem phim' },
       speakers: [
-        { id: 'miller', name: 'ミラー' },
-        { id: 'yamada', name: '山田' }
+        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'yamada', name: '山田', gender: 'male' }
       ],
       lines: [
         {
@@ -368,8 +368,8 @@ export const n5Lesson15: Lesson = {
       id: 'conv-lesson15-catalog',
       title: { en: 'At the product booth', vi: 'Ở quầy sản phẩm' },
       speakers: [
-        { id: 'lee', name: 'イー' },
-        { id: 'sato', name: '佐藤' }
+        { id: 'lee', name: 'イー', gender: 'female' },
+        { id: 'sato', name: '佐藤', gender: 'female' }
       ],
       lines: [
         {
@@ -453,8 +453,8 @@ export const n5Lesson15: Lesson = {
       id: 'conv-lesson15-smoking',
       title: { en: 'No smoking here', vi: 'Cấm hút thuốc' },
       speakers: [
-        { id: 'lin', name: 'リン' },
-        { id: 'staff', name: '店員' }
+        { id: 'lin', name: 'リン', gender: 'female' },
+        { id: 'staff', name: '店員', gender: 'female' }
       ],
       lines: [
         {

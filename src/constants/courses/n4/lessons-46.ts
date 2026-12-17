@@ -311,8 +311,8 @@ export const n4Lesson46: Lesson = {
       id: 'conv-lesson46-gas',
       title: { en: 'They fixed it last week, but...', vi: 'Tuần trước mới sửa, vậy mà...' },
       speakers: [
-        { id: 'staff', name: '係員' },
-        { id: 'thawaphon', name: 'タワポン' }
+        { id: 'staff', name: '係員', gender: 'male' },
+        { id: 'thawaphon', name: 'タワポン', gender: 'male' }
       ],
       lines: [
         {

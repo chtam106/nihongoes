@@ -456,9 +456,9 @@ export const n4Lesson42: Lesson = {
       id: 'conv-lesson42-bonus',
       title: { en: 'What will you use the bonus for?', vi: 'Anh sẽ dùng tiền thưởng vào việc gì?' },
       speakers: [
-        { id: 'suzuki', name: '鈴木' },
-        { id: 'hayashi', name: '林' },
-        { id: 'ogawa', name: '小川' }
+        { id: 'suzuki', name: '鈴木', gender: 'male' },
+        { id: 'hayashi', name: '林', gender: 'female' },
+        { id: 'ogawa', name: '小川', gender: 'male' }
       ],
       lines: [
         {

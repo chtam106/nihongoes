@@ -467,8 +467,8 @@ export const n4Lesson29: Lesson = {
       id: 'conv-lesson29-lost-bag',
       title: { en: 'I left something on the train', vi: 'Tôi để quên đồ trên tàu' },
       speakers: [
-        { id: 'lee', name: 'リー' },
-        { id: 'staff', name: '駅員' }
+        { id: 'lee', name: 'リー', gender: 'female' },
+        { id: 'staff', name: '駅員', gender: 'male' }
       ],
       lines: [
         {
