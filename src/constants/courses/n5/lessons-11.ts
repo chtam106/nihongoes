@@ -508,8 +508,8 @@ export const n5Lesson11: Lesson = {
       id: 'conv-lesson11-going-out',
       title: { en: 'Going out', vi: 'Ra ngoài' },
       speakers: [
-        { id: 'boss', name: '部長' },
-        { id: 'wang', name: 'ワン' }
+        { id: 'boss', name: '部長', gender: 'male' },
+        { id: 'wang', name: 'ワン', gender: 'male' }
       ],
       lines: [
         {
@@ -560,8 +560,8 @@ export const n5Lesson11: Lesson = {
       id: 'conv-lesson11-post-office',
       title: { en: 'Sending mail to Australia', vi: 'Gửi thư sang Úc' },
       speakers: [
-        { id: 'wang', name: 'ワン' },
-        { id: 'clerk', name: '店員' }
+        { id: 'wang', name: 'ワン', gender: 'male' },
+        { id: 'clerk', name: '店員', gender: 'female' }
       ],
       lines: [
         {
@@ -657,8 +657,8 @@ export const n5Lesson11: Lesson = {
       id: 'conv-lesson11-family',
       title: { en: 'Brothers and sisters', vi: 'Anh chị em' },
       speakers: [
-        { id: 'yuki', name: 'ユキ' },
-        { id: 'tom', name: 'トム' }
+        { id: 'yuki', name: 'ユキ', gender: 'female' },
+        { id: 'tom', name: 'トム', gender: 'male' }
       ],
       lines: [
         {

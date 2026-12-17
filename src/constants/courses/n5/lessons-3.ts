@@ -376,8 +376,8 @@ export const n5Lesson3: Lesson = {
       id: 'conv-lesson3-shop',
       title: { en: 'At the shop', vi: 'Ở cửa hàng' },
       speakers: [
-        { id: 'clerk', name: '店員' },
-        { id: 'customer', name: 'おきゃくさま' }
+        { id: 'clerk', name: '店員', gender: 'female' },
+        { id: 'customer', name: 'おきゃくさま', gender: 'male' }
       ],
       lines: [
         {
@@ -424,8 +424,8 @@ export const n5Lesson3: Lesson = {
       id: 'conv-lesson3-direction',
       title: { en: 'Asking for directions', vi: 'Hỏi đường' },
       speakers: [
-        { id: 'visitor', name: 'おとこのひと' },
-        { id: 'reception', name: 'うけつけ' }
+        { id: 'visitor', name: 'おとこのひと', gender: 'male' },
+        { id: 'reception', name: 'うけつけ', gender: 'female' }
       ],
       lines: [
         {

@@ -490,8 +490,8 @@ export const n5Lesson21: Lesson = {
       id: 'conv-lesson21-opinion',
       title: { en: 'Who will win?', vi: 'Ai sẽ thắng?' },
       speakers: [
-        { id: 'yamada', name: '山田' },
-        { id: 'miller', name: 'ミラー' }
+        { id: 'yamada', name: '山田', gender: 'male' },
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {

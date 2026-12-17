@@ -340,8 +340,8 @@ export const n5Lesson23: Lesson = {
       id: 'conv-lesson23-appliance',
       title: { en: 'At the electronics store', vi: 'Ở cửa hàng điện máy' },
       speakers: [
-        { id: 'clerk', name: '店員' },
-        { id: 'miller', name: 'ミラー' }
+        { id: 'clerk', name: '店員', gender: 'female' },
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {
@@ -389,8 +389,8 @@ export const n5Lesson23: Lesson = {
       id: 'conv-lesson23-directions',
       title: { en: 'Asking for directions', vi: 'Hỏi đường' },
       speakers: [
-        { id: 'miller', name: 'ミラー' },
-        { id: 'passerby', name: '通行人' }
+        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'passerby', name: '通行人', gender: 'male' }
       ],
       lines: [
         {

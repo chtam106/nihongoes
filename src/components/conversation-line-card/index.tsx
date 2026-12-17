@@ -7,12 +7,15 @@ import {
 import { SpeakerIconColumn, SpeakerIconSpacer } from '@/components/dialogue-speaker-icon';
 import type { ConversationLine, ConversationSpeaker } from '@/constants/courses/index.ts';
 import { SpeakableSurface } from '@/components/speakable-surface';
+import { conversationVoices } from '@/constants/voicevox.ts';
 import { renderJapaneseText } from '@/utils/japanese-text.tsx';
 
 export type ConversationTurn = {
   speakerId: string;
   speakerName: string;
   color: string;
+  /** VOICEVOX voice for this speaker in the scene. */
+  voice?: number;
   lines: ConversationLine[];
 };
 
@@ -24,6 +27,7 @@ export function groupConversationTurns(
   fallbackColor: string
 ): ConversationTurn[] {
   const turns: ConversationTurn[] = [];
+  const voices = conversationVoices([...speakerById.values()], lines);
 
   for (const line of lines) {
     const speaker = speakerById.get(line.speakerId);
@@ -43,6 +47,7 @@ export function groupConversationTurns(
       speakerId: line.speakerId,
       speakerName: speaker.name,
       color: colorMap.get(line.speakerId) ?? fallbackColor,
+      voice: voices.get(line.speakerId),
       lines: [line]
     });
   }
@@ -63,16 +68,23 @@ type ConversationLineRowProps = {
   locale: 'en' | 'vi';
   showTranslation: boolean;
   icon: ReactNode;
+  voice?: number;
 };
 
-function ConversationLineRow({ line, locale, showTranslation, icon }: ConversationLineRowProps) {
+function ConversationLineRow({
+  line,
+  locale,
+  showTranslation,
+  icon,
+  voice
+}: ConversationLineRowProps) {
   const hasRuby = Boolean(line.ruby?.length);
 
   return (
     <DialogueLineLayout
       icon={icon}
       japanese={
-        <SpeakableSurface text={line.jp} sx={speakableSurfaceSx}>
+        <SpeakableSurface text={line.jp} voice={voice} sx={speakableSurfaceSx}>
           <Typography variant="body1" lang="ja" sx={dialogueJapaneseTypographySx(hasRuby)}>
             {renderJapaneseText(line.jp, line.ruby)}
           </Typography>
@@ -109,6 +121,7 @@ export function ConversationTurnGroup({
           line={line}
           locale={locale}
           showTranslation={showTranslation}
+          voice={turn.voice}
           icon={
             index === 0 ? (
               <SpeakerIconColumn

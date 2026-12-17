@@ -1,5 +1,6 @@
 import { Box, Container, Link, Typography } from '@mui/material';
 import { routes } from '@/constants/routes.ts';
+import { VOICEVOX_AUDIO_BASE_URL, VOICEVOX_CREDIT } from '@/constants/voicevox.ts';
 import { Link as LocaleHref } from '@/i18n/navigation.tsx';
 
 // The footer copy stays in English regardless of the selected locale.
@@ -35,6 +36,11 @@ export function Footer() {
             Privacy
           </Link>
         </Typography>
+        {VOICEVOX_AUDIO_BASE_URL !== '' && (
+          <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5, fontSize: '0.875rem' }}>
+            {`Japanese audio: ${VOICEVOX_CREDIT}`}
+          </Typography>
+        )}
         <Typography
           variant="caption"
           color="text.secondary"

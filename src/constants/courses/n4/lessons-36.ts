@@ -396,8 +396,8 @@ export const n4Lesson36: Lesson = {
       id: 'conv-lesson36-radio',
       title: { en: 'Exercise at eighty', vi: 'Vận động lúc 80 tuổi' },
       speakers: [
-        { id: 'host', name: '司会者' },
-        { id: 'yone', name: '小川米' }
+        { id: 'host', name: '司会者', gender: 'female' },
+        { id: 'yone', name: '小川米', gender: 'female' }
       ],
       lines: [
         {

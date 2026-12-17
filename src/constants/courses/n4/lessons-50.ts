@@ -305,8 +305,8 @@ export const n4Lesson50: Lesson = {
       id: 'conv-lesson50-speech',
       title: { en: 'Thanking supporters', vi: 'Cảm ơn từ đáy lòng' },
       speakers: [
-        { id: 'host', name: '司会' },
-        { id: 'miller', name: 'ミラー' }
+        { id: 'host', name: '司会', gender: 'female' },
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {

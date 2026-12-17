@@ -433,10 +433,10 @@ export const n4Lesson41: Lesson = {
       id: 'conv-lesson41-wedding',
       title: { en: 'Wedding toast', vi: 'Chúc mừng đám cưới' },
       speakers: [
-        { id: 'host', name: '司会' },
-        { id: 'guests', name: '皆' },
-        { id: 'watt', name: 'ワット' },
-        { id: 'izumi', name: 'イズミ' }
+        { id: 'host', name: '司会', gender: 'female' },
+        { id: 'guests', name: '皆', gender: 'male' },
+        { id: 'watt', name: 'ワット', gender: 'male' },
+        { id: 'izumi', name: 'イズミ', gender: 'female' }
       ],
       lines: [
         {

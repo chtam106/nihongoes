@@ -509,8 +509,8 @@ export const n5Lesson4: Lesson = {
       id: 'conv-lesson4-phone',
       title: { en: 'Asking for a phone number', vi: 'Hỏi số điện thoại' },
       speakers: [
-        { id: 'alex', name: 'アレックス' },
-        { id: 'yamada', name: 'やまだ' }
+        { id: 'alex', name: 'アレックス', gender: 'male' },
+        { id: 'yamada', name: 'やまだ', gender: 'male' }
       ],
       lines: [
         {
@@ -551,8 +551,8 @@ export const n5Lesson4: Lesson = {
       id: 'conv-lesson4-shop-hours',
       title: { en: 'Calling the shop', vi: 'Gọi điện cho cửa hàng' },
       speakers: [
-        { id: 'clerk', name: '店員' },
-        { id: 'alex', name: 'アレックス' }
+        { id: 'clerk', name: '店員', gender: 'female' },
+        { id: 'alex', name: 'アレックス', gender: 'male' }
       ],
       lines: [
         {

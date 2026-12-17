@@ -290,11 +290,11 @@ export const n4Lesson45: Lesson = {
       id: 'conv-lesson45-marathon',
       title: { en: 'I practiced a lot, but...', vi: 'Tôi đã luyện tập nhiều, thế mà...' },
       speakers: [
-        { id: 'staff', name: '係員' },
-        { id: 'p1', name: '参加者１' },
-        { id: 'p2', name: '参加者２' },
-        { id: 'suzuki', name: '鈴木' },
-        { id: 'miller', name: 'ミラー' }
+        { id: 'staff', name: '係員', gender: 'female' },
+        { id: 'p1', name: '参加者１', gender: 'male' },
+        { id: 'p2', name: '参加者２', gender: 'female' },
+        { id: 'suzuki', name: '鈴木', gender: 'male' },
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {

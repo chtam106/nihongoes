@@ -47,3 +47,6 @@ pdf
 
 # Local scratch / one-off tooling output
 tmp
+
+# VOICEVOX clips before upload (scripts/voicevox-audio.ts)
+voicevox-out

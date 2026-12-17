@@ -442,8 +442,8 @@ export const n4Lesson26: Lesson = {
       id: 'conv-lesson26-trash',
       title: { en: 'Where to put out the trash', vi: 'Đổ rác ở đâu' },
       speakers: [
-        { id: 'manager', name: '管理人' },
-        { id: 'miller', name: 'ミラー' }
+        { id: 'manager', name: '管理人', gender: 'male' },
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {

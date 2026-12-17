@@ -416,8 +416,8 @@ export const n5Lesson10: Lesson = {
       id: 'conv-lesson10-store-directions',
       title: { en: 'Finding the supermarket', vi: 'Hỏi đường đến siêu thị' },
       speakers: [
-        { id: 'tom', name: 'トム' },
-        { id: 'passerby', name: '通行人' }
+        { id: 'tom', name: 'トム', gender: 'male' },
+        { id: 'passerby', name: '通行人', gender: 'male' }
       ],
       lines: [
         {
@@ -464,8 +464,8 @@ export const n5Lesson10: Lesson = {
       id: 'conv-lesson10-nampla',
       title: { en: 'Looking for fish sauce', vi: 'Tìm nước mắm' },
       speakers: [
-        { id: 'tom', name: 'トム' },
-        { id: 'clerk', name: '店員' }
+        { id: 'tom', name: 'トム', gender: 'male' },
+        { id: 'clerk', name: '店員', gender: 'female' }
       ],
       lines: [
         {
@@ -513,8 +513,8 @@ export const n5Lesson10: Lesson = {
       id: 'conv-lesson10-building',
       title: { en: 'ATM in the building', vi: 'ATM trong tòa nhà' },
       speakers: [
-        { id: 'lin', name: 'リン' },
-        { id: 'ken', name: 'ケン' }
+        { id: 'lin', name: 'リン', gender: 'female' },
+        { id: 'ken', name: 'ケン', gender: 'male' }
       ],
       lines: [
         {

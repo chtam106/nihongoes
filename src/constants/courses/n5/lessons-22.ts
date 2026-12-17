@@ -260,8 +260,8 @@ export const n5Lesson22: Lesson = {
       id: 'conv-lesson22-apartment',
       title: { en: 'Looking at an apartment', vi: 'Xem căn hộ' },
       speakers: [
-        { id: 'agent', name: '不動産屋' },
-        { id: 'miller', name: 'ミラー' }
+        { id: 'agent', name: '不動産屋', gender: 'male' },
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {
@@ -329,8 +329,8 @@ export const n5Lesson22: Lesson = {
       id: 'conv-lesson22-birthday',
       title: { en: 'Congratulations', vi: 'Chúc mừng' },
       speakers: [
-        { id: 'sato', name: '佐藤' },
-        { id: 'kim', name: 'キム' }
+        { id: 'sato', name: '佐藤', gender: 'female' },
+        { id: 'kim', name: 'キム', gender: 'female' }
       ],
       lines: [
         {

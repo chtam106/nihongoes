@@ -235,8 +235,8 @@ export const n5Lesson25: Lesson = {
       id: 'conv-lesson25-transfer',
       title: { en: 'Job transfer', vi: 'Chuyển công tác' },
       speakers: [
-        { id: 'miller', name: 'ミラー' },
-        { id: 'yamada', name: '山田' }
+        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'yamada', name: '山田', gender: 'male' }
       ],
       lines: [
         {
@@ -292,8 +292,8 @@ export const n5Lesson25: Lesson = {
       id: 'conv-lesson25-farewell',
       title: { en: 'Saying goodbye', vi: 'Chia tay' },
       speakers: [
-        { id: 'sato', name: '佐藤' },
-        { id: 'kim', name: 'キム' }
+        { id: 'sato', name: '佐藤', gender: 'female' },
+        { id: 'kim', name: 'キム', gender: 'female' }
       ],
       lines: [
         {

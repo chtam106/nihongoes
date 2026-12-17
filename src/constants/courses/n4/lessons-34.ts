@@ -479,9 +479,9 @@ export const n4Lesson34: Lesson = {
       id: 'conv-lesson34-tea',
       title: { en: 'Please do as I do', vi: 'Hãy làm theo đúng như tôi làm' },
       speakers: [
-        { id: 'klara', name: 'クララ' },
-        { id: 'watanabe', name: '渡辺' },
-        { id: 'teacher', name: '茶道の先生' }
+        { id: 'klara', name: 'クララ', gender: 'female' },
+        { id: 'watanabe', name: '渡辺', gender: 'female' },
+        { id: 'teacher', name: '茶道の先生', gender: 'female' }
       ],
       lines: [
         {

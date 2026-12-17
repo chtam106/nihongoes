@@ -627,8 +627,8 @@ export const n5Lesson5: Lesson = {
       id: 'conv-lesson5-weekend-plans',
       title: { en: 'Weekend plans', vi: 'Kế hoạch cuối tuần' },
       speakers: [
-        { id: 'mai', name: 'マイ' },
-        { id: 'ken', name: 'ケン' }
+        { id: 'mai', name: 'マイ', gender: 'female' },
+        { id: 'ken', name: 'ケン', gender: 'male' }
       ],
       lines: [
         {
@@ -697,8 +697,8 @@ export const n5Lesson5: Lesson = {
       id: 'conv-lesson5-birthday',
       title: { en: 'Asking about a birthday', vi: 'Hỏi sinh nhật' },
       speakers: [
-        { id: 'yuki', name: 'ユキ' },
-        { id: 'alex', name: 'アレックス' }
+        { id: 'yuki', name: 'ユキ', gender: 'female' },
+        { id: 'alex', name: 'アレックス', gender: 'male' }
       ],
       lines: [
         {
@@ -744,8 +744,8 @@ export const n5Lesson5: Lesson = {
       id: 'conv-lesson5-at-the-station',
       title: { en: 'At the station', vi: 'Ở nhà ga' },
       speakers: [
-        { id: 'lin', name: 'リン' },
-        { id: 'staff', name: 'えきいん' }
+        { id: 'lin', name: 'リン', gender: 'female' },
+        { id: 'staff', name: 'えきいん', gender: 'male' }
       ],
       lines: [
         {

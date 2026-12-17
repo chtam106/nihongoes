@@ -234,8 +234,8 @@ export const n4Lesson48: Lesson = {
       id: 'conv-lesson48-vacation',
       title: { en: 'Asking for time off', vi: 'Xin phép nghỉ phép' },
       speakers: [
-        { id: 'miller', name: 'ミラー' },
-        { id: 'nakamura', name: '中村' }
+        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'nakamura', name: '中村', gender: 'female' }
       ],
       lines: [
         {
