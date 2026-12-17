@@ -489,7 +489,10 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
       ]
     },
     {
-      prompt: { en: 'next, the following', vi: 'tiếp theo' },
+      prompt: {
+        en: 'next, the following (before a noun)',
+        vi: 'tiếp theo, kế tiếp (đứng trước danh từ)'
+      },
       jp: '次の',
       ruby: [{ base: '次', reading: 'つぎ' }]
     },

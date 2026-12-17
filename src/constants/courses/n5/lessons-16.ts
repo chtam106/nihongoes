@@ -393,7 +393,10 @@ export const n5Lesson16: Lesson = {
       partOfSpeech: 'adverb',
       kanji: '次に',
       romaji: 'tsugi ni',
-      meaning: { en: 'next', vi: 'tiếp theo' },
+      meaning: {
+        en: 'next (the next step, when listing steps)',
+        vi: 'tiếp đến, bước tiếp theo (khi kể các bước)'
+      },
       ruby: [{ base: '次', reading: 'つぎ' }]
     },
     {

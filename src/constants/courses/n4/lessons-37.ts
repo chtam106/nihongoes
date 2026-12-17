@@ -311,7 +311,10 @@ export const n4Lesson37: Lesson = {
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
       kanji: 'その後',
       romaji: 'sono go',
-      meaning: { en: 'after that', vi: 'sau đó' },
+      meaning: {
+        en: 'after that, afterwards (some time later)',
+        vi: 'sau đó, từ đó về sau (một thời gian sau)'
+      },
       ruby: [{ base: '後', reading: 'ご' }]
     },
     {

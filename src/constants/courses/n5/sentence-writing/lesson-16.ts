@@ -476,7 +476,10 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       jp: 'まず。'
     },
     {
-      prompt: { en: 'next', vi: 'tiếp theo' },
+      prompt: {
+        en: 'next (the next step, when listing steps)',
+        vi: 'tiếp đến, bước tiếp theo (khi kể các bước)'
+      },
       jp: '次に。',
       ruby: [{ base: '次', reading: 'つぎ' }]
     },

@@ -378,7 +378,10 @@ export const n5Lesson6: Lesson = {
       partOfSpeech: 'conjunction',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
       romaji: 'sorekara',
-      meaning: { en: 'after that, and then', vi: 'sau đó, tiếp theo' }
+      meaning: {
+        en: 'after that, and then (the next action)',
+        vi: 'sau đó, rồi (làm việc kế tiếp)'
+      }
     },
     {
       kana: 'ええ',

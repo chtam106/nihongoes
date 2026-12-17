@@ -176,7 +176,10 @@ export const n4Lesson48: Lesson = {
       partOfSpeech: 'adverb',
       kanji: 'その次',
       romaji: 'sono tsugi',
-      meaning: { en: 'next, after that', vi: 'tiếp theo đó' },
+      meaning: {
+        en: 'the one after that (in an order)',
+        vi: 'cái kế tiếp sau đó (trong một thứ tự)'
+      },
       ruby: [{ base: '次', reading: 'つぎ' }]
     },
     {
