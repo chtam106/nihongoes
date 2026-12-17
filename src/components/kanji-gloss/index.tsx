@@ -267,6 +267,11 @@ export function KanjiGlossProvider({ glosses, children }: KanjiGlossProviderProp
   return <KanjiGlossContext.Provider value={glosses}>{children}</KanjiGlossContext.Provider>;
 }
 
+/** True inside a `KanjiGlossProvider`, where `WordKanjiGlossList` has data to list. */
+export function useHasKanjiGlosses(): boolean {
+  return useContext(KanjiGlossContext) !== null;
+}
+
 const HAN = /\p{Script=Han}/u;
 
 type WordKanjiGlossListProps = {
