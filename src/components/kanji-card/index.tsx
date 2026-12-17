@@ -1,11 +1,16 @@
 'use client';
 
-import { useState, type KeyboardEvent, type MouseEvent } from 'react';
-import CloseOutlined from '@mui/icons-material/CloseOutlined';
-import { Box, Dialog, IconButton, Paper, Tooltip, Typography } from '@mui/material';
-import { type Theme } from '@mui/material/styles';
+import { useState } from 'react';
+import { Box, Paper, Typography } from '@mui/material';
+import {
+  DetailsDialog,
+  DetailsTrigger,
+  GLYPH_TEXT_SX,
+  KanjiGlossList
+} from '@/components/kanji-gloss';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
+import { kanjiWordCardId } from '@/constants/flashcards/collections.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { kanjiPartsAskText, kanjiReadingsAskContext } from '@/features/flashcards/study-menu.ts';
 import {
@@ -25,7 +30,6 @@ import {
   type KanjiTrackSlug,
   type Radical
 } from '@/constants/kanji/index.ts';
-import { focusVisibleSx } from '@/theme/focus.ts';
 import { COMPONENT_ROLE_COLORS, KANJI_READING_COLORS } from '@/theme/kanji-component-colors.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 import { renderKanjiExampleText } from '@/utils/japanese-text.tsx';
@@ -81,13 +85,6 @@ function InfoRow({ label, value, japanese, emphasize }: InfoRowProps) {
     </>
   );
 }
-
-/** A component on the Bộ thủ / Cấu tạo rows: glyph then Hán-Việt, plain text. */
-const PART_SX = {
-  display: 'inline-flex',
-  alignItems: 'baseline',
-  gap: 0.5
-} as const;
 
 type ReadingRowProps = {
   label: string;
@@ -178,16 +175,6 @@ function RadicalTooltip({ radical, large = false }: RadicalTooltipProps) {
   );
 }
 
-/** The white card look of the radical tooltip (instead of MUI's small dark one). */
-const RADICAL_TOOLTIP_SX = {
-  bgcolor: 'background.paper',
-  color: 'text.primary',
-  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.08)',
-  borderRadius: 2,
-  p: 1.5,
-  maxWidth: 320
-} as const;
-
 /**
  * Component chips colored by role (radical / semantic / phonetic / other), each
  * with the part's Hán-Việt in Vietnamese (no meaning) and the glyph alone in
@@ -195,18 +182,8 @@ const RADICAL_TOOLTIP_SX = {
  * details on a click or tap (no link), and hovering it with a mouse shows the same.
  */
 function PartChips({ parts }: PartChipsProps) {
-  const { locale, t } = useTranslation();
+  const { locale } = useTranslation();
   const [open, setOpen] = useState<Radical | null>(null);
-
-  const openDetails = (radical: Radical) => (event: MouseEvent | KeyboardEvent) => {
-    if ('key' in event && event.key !== 'Enter' && event.key !== ' ') {
-      return;
-    }
-    event.preventDefault();
-    // The card around it may speak or open its own menu on a click.
-    event.stopPropagation();
-    setOpen(radical);
-  };
 
   return (
     <Box sx={{ display: 'flex', flexWrap: 'wrap', columnGap: 2, rowGap: 0.5 }}>
@@ -217,7 +194,7 @@ function PartChips({ parts }: PartChipsProps) {
         // Hán-Việt is Vietnamese only: English shows the glyph alone (the hover tooltip has the meaning).
         const label = locale === 'vi' && hanViet ? capitalizeHanViet(hanViet) : null;
         // Plain text, no fill, border or shadow: the role color alone tells the parts apart.
-        const chipSx = PART_SX;
+        const chipSx = GLYPH_TEXT_SX;
         const content = (
           <>
             <Box component="span" lang="ja" sx={{ fontWeight: 600, color }}>
@@ -242,50 +219,22 @@ function PartChips({ parts }: PartChipsProps) {
         }
 
         return (
-          <Tooltip
+          <DetailsTrigger
             key={key}
             title={<RadicalTooltip radical={radical} />}
-            disableTouchListener
-            placement="bottom-start"
-            slotProps={{ tooltip: { sx: RADICAL_TOOLTIP_SX } }}
+            onOpen={() => setOpen(radical)}
           >
-            <Box
-              component="span"
-              role="button"
-              tabIndex={0}
-              aria-haspopup="dialog"
-              onClick={openDetails(radical)}
-              onKeyDown={openDetails(radical)}
-              sx={[
-                chipSx,
-                (theme: Theme) => ({
-                  cursor: 'pointer',
-                  '&:focus-visible': focusVisibleSx(theme)
-                })
-              ]}
-            >
-              {content}
-            </Box>
-          </Tooltip>
+            {content}
+          </DetailsTrigger>
         );
       })}
-      <Dialog
+      <DetailsDialog
         open={open !== null}
         onClose={() => setOpen(null)}
-        maxWidth="xs"
-        fullWidth
-        aria-label={open ? formatRadicalMeaning(open, locale) : undefined}
-        slotProps={{ paper: { sx: { borderRadius: 4, p: 3, pr: 7, position: 'relative' } } }}
+        label={open ? formatRadicalMeaning(open, locale) : undefined}
       >
         {open && <RadicalTooltip radical={open} large />}
-        <IconButton
-          aria-label={t('kanji.radicalDetailsClose')}
-          onClick={() => setOpen(null)}
-          sx={{ position: 'absolute', top: 12, right: 12 }}
-        >
-          <CloseOutlined />
-        </IconButton>
-      </Dialog>
+      </DetailsDialog>
     </Box>
   );
 }
@@ -335,18 +284,19 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
   const meaningVi = splitKanjiMeaning(entry.meaning.vi);
 
   return (
-    <SaveableCard
-      cardId={`kanji:${trackSlug}:${entry.char}`}
-      cardType="kanji"
-      askText={entry.char}
-      askContext={{
-        meaning: locale === 'vi' ? meaningVi.meaning : entry.meaning.en,
-        hanViet: locale === 'vi' ? (meaningVi.hanViet ?? undefined) : undefined,
-        parts: kanjiPartsAskText(sortedParts(entry), locale),
-        ...kanjiReadingsAskContext(entry.onyomi, entry.kunyomi)
-      }}
-    >
-      <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
+    <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
+      {/* The card menu (right-click, long press) covers the main kanji box only, not the whole lesson block. */}
+      <SaveableCard
+        cardId={`kanji:${trackSlug}:${entry.char}`}
+        cardType="kanji"
+        askText={entry.char}
+        askContext={{
+          meaning: locale === 'vi' ? meaningVi.meaning : entry.meaning.en,
+          hanViet: locale === 'vi' ? (meaningVi.hanViet ?? undefined) : undefined,
+          parts: kanjiPartsAskText(sortedParts(entry), locale),
+          ...kanjiReadingsAskContext(entry.onyomi, entry.kunyomi)
+        }}
+      >
         <Paper
           elevation={0}
           sx={[
@@ -419,60 +369,67 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
             </Box>
           </Box>
         </Paper>
+      </SaveableCard>
 
-        {entry.mnemonic && (
-          <Box sx={{ mt: 2 }}>
-            <Typography variant="overline" color="text.secondary" sx={{ display: 'block' }}>
-              {t('kanji.mnemonic')}
-            </Typography>
-            <Typography variant="body2">{entry.mnemonic[locale]}</Typography>
-          </Box>
-        )}
+      {entry.mnemonic && (
+        <Box sx={{ mt: 2 }}>
+          <Typography variant="overline" color="text.secondary" sx={{ display: 'block' }}>
+            {t('kanji.mnemonic')}
+          </Typography>
+          <Typography variant="body2">{entry.mnemonic[locale]}</Typography>
+        </Box>
+      )}
 
-        {entry.note && (
-          <Box sx={{ mt: 2 }}>
-            <Typography variant="overline" color="text.secondary" sx={{ display: 'block' }}>
-              {t('kanji.note')}
-            </Typography>
-            <Typography variant="body2">{entry.note[locale]}</Typography>
-          </Box>
-        )}
+      {entry.note && (
+        <Box sx={{ mt: 2 }}>
+          <Typography variant="overline" color="text.secondary" sx={{ display: 'block' }}>
+            {t('kanji.note')}
+          </Typography>
+          <Typography variant="body2">{entry.note[locale]}</Typography>
+        </Box>
+      )}
 
-        <Typography
-          variant="overline"
-          color="text.secondary"
-          sx={{ display: 'block', mt: 2, mb: 0.5 }}
-        >
-          {t('kanji.examples')}
-        </Typography>
-        <Box
-          sx={{
-            display: 'grid',
-            gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' },
-            gap: 1
-          }}
-        >
-          {entry.examples.map((example, exampleIndex) => {
-            const isLoneLastOnSmall =
-              entry.examples.length % 2 === 1 && exampleIndex === entry.examples.length - 1;
+      <Typography
+        variant="overline"
+        color="text.secondary"
+        sx={{ display: 'block', mt: 2, mb: 0.5 }}
+      >
+        {t('kanji.examples')}
+      </Typography>
+      <Box
+        sx={{
+          display: 'grid',
+          gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' },
+          gap: 1
+        }}
+      >
+        {entry.examples.map((example, exampleIndex) => {
+          const isLoneLastOnSmall =
+            entry.examples.length % 2 === 1 && exampleIndex === entry.examples.length - 1;
 
-            return (
+          const word = exampleWord(example.parts);
+          const reading = exampleReading(example.parts);
+          const askContext = {
+            meaning: example.meaning[locale],
+            hanViet:
+              locale === 'vi' && example.hanViet ? capitalizeHanViet(example.hanViet) : undefined
+          };
+
+          return (
+            // Each example word has its own card menu, saving the word itself (its `kanji-word:` card).
+            <SaveableCard
+              key={word}
+              cardId={kanjiWordCardId(word, reading)}
+              cardType="vocab"
+              askText={word}
+              askContext={askContext}
+              sx={{ gridColumn: isLoneLastOnSmall ? { sm: '1 / -1', md: 'auto' } : undefined }}
+            >
               <SpeakableSurface
-                key={exampleWord(example.parts)}
-                text={exampleReading(example.parts)}
-                askText={exampleWord(example.parts)}
-                askContext={{
-                  meaning: example.meaning[locale],
-                  hanViet:
-                    locale === 'vi' && example.hanViet
-                      ? capitalizeHanViet(example.hanViet)
-                      : undefined
-                }}
-                sx={{
-                  p: WORD_CARD_PADDING,
-                  height: '100%',
-                  gridColumn: isLoneLastOnSmall ? { sm: '1 / -1', md: 'auto' } : undefined
-                }}
+                text={reading}
+                askText={word}
+                askContext={askContext}
+                sx={{ p: WORD_CARD_PADDING, height: '100%' }}
               >
                 <Typography
                   component="div"
@@ -486,11 +443,12 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
                     ? formatExampleMeaning(example.meaning.vi, example.hanViet)
                     : example.meaning.en}
                 </Typography>
+                {example.otherKanji && <KanjiGlossList kanji={example.otherKanji} />}
               </SpeakableSurface>
-            );
-          })}
-        </Box>
-      </Paper>
-    </SaveableCard>
+            </SaveableCard>
+          );
+        })}
+      </Box>
+    </Paper>
   );
 }

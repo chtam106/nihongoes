@@ -64,6 +64,15 @@ export function referenceVocabItems(
   });
 }
 
+/** The kanji spellings of a lesson's vocab, phrase and reference vocab cards (for their kanji list). */
+export function lessonGlossWords(lesson: Lesson): string[] {
+  return [
+    ...lesson.vocab,
+    ...(lesson.phrases ?? []),
+    ...referenceVocabItems(lesson.reference)
+  ].flatMap((item) => (item.kanji ? [item.kanji] : []));
+}
+
 /** True when the lesson has reference vocab eligible for the optional quiz pool. */
 export function lessonHasReferenceQuizVocab(lesson: Lesson): boolean {
   return referenceVocabItems(lesson.reference, { quizOnly: true }).length > 0;
