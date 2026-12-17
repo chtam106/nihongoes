@@ -1743,7 +1743,7 @@ export const n5Lesson7: Lesson = {
           kana: 'スペイン',
           partOfSpeech: 'noun',
           romaji: 'Supein',
-          meaning: { en: 'Spain', vi: 'Tây Ban Nha' }
+          meaning: { en: 'Spain', vi: 'Spain - Tây Ban Nha' }
         }
       ]
     }

@@ -1469,37 +1469,37 @@ export const n5Lesson3: Lesson = {
           kana: 'イタリア',
           partOfSpeech: 'noun',
           romaji: 'Itaria',
-          meaning: { en: 'Italy', vi: 'Ý' }
+          meaning: { en: 'Italy', vi: 'Italy - Ý' }
         },
         {
           kana: 'スイス',
           partOfSpeech: 'noun',
           romaji: 'Suisu',
-          meaning: { en: 'Switzerland', vi: 'Thụy Sĩ' }
+          meaning: { en: 'Switzerland', vi: 'Switzerland - Thụy Sĩ' }
         },
         {
           kana: 'フランス',
           partOfSpeech: 'noun',
           romaji: 'Furansu',
-          meaning: { en: 'France', vi: 'Pháp' }
+          meaning: { en: 'France', vi: 'France - Pháp' }
         },
         {
           kana: 'ジャカルタ',
           partOfSpeech: 'noun',
           romaji: 'Jakuruta',
-          meaning: { en: 'Jakarta', vi: 'Gia-các-ta' }
+          meaning: { en: 'Jakarta', vi: 'Jakarta - Gia-các-ta' }
         },
         {
           kana: 'バンコク',
           partOfSpeech: 'noun',
           romaji: 'Bankoku',
-          meaning: { en: 'Bangkok', vi: 'Băng-cốc' }
+          meaning: { en: 'Bangkok', vi: 'Bangkok - Băng-cốc' }
         },
         {
           kana: 'ベルリン',
           partOfSpeech: 'noun',
           romaji: 'Berurin',
-          meaning: { en: 'Berlin', vi: 'Béc-lin' }
+          meaning: { en: 'Berlin', vi: 'Berlin - Béc-lin' }
         },
         {
           kana: 'しんおおさか',
