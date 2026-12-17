@@ -106,7 +106,7 @@ export const n5Lesson19: Lesson = {
       kana: 'ゴルフ',
       partOfSpeech: 'noun',
       romaji: 'gorufu',
-      meaning: { en: 'golf (～を します: play golf)', vi: 'gôn (～を します: chơi gôn)' }
+      meaning: { en: 'golf (～を します: play golf)', vi: 'golf - gôn (～を します: chơi gôn)' }
     },
     {
       kana: 'すもう',
@@ -223,7 +223,7 @@ export const n5Lesson19: Lesson = {
       romaji: 'daietto',
       meaning: {
         en: 'diet (～を します: go on a diet)',
-        vi: 'việc ăn kiêng, chế độ giảm cân (～を します: ăn kiêng)'
+        vi: 'diet - việc ăn kiêng, chế độ giảm cân (～を します: ăn kiêng)'
       }
     },
     {

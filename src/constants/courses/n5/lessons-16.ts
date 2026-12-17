@@ -282,20 +282,23 @@ export const n5Lesson16: Lesson = {
       kana: 'サービス',
       partOfSpeech: 'noun',
       romaji: 'sābisu',
-      meaning: { en: 'service', vi: 'dịch vụ' }
+      meaning: { en: 'service', vi: 'service - dịch vụ' }
     },
     {
       kana: 'ジョギング',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
       romaji: 'jogingu',
-      meaning: { en: 'jogging (～を します: go jogging)', vi: 'chạy bộ (～を します: đi chạy bộ)' }
+      meaning: {
+        en: 'jogging (～を します: go jogging)',
+        vi: 'jogging - chạy bộ (～を します: đi chạy bộ)'
+      }
     },
     {
       kana: 'シャワー',
       partOfSpeech: 'noun',
       romaji: 'shawā',
-      meaning: { en: 'shower', vi: 'vòi sen, tắm vòi sen' }
+      meaning: { en: 'shower', vi: 'shower - vòi sen, tắm vòi sen' }
     },
     {
       kana: 'みどり',
@@ -397,7 +400,7 @@ export const n5Lesson16: Lesson = {
       kana: 'キャッシュカード',
       partOfSpeech: 'noun',
       romaji: 'kyasshu kādo',
-      meaning: { en: 'cash card, ATM card', vi: 'thẻ ATM' }
+      meaning: { en: 'cash card, ATM card', vi: 'cash card - thẻ ATM' }
     },
     {
       kana: 'あんしょうばんごう',

@@ -208,13 +208,13 @@ export const n5Lesson14: Lesson = {
       kana: 'エアコン',
       partOfSpeech: 'noun',
       romaji: 'eakon',
-      meaning: { en: 'air conditioner', vi: 'máy điều hòa (nhiệt độ)' }
+      meaning: { en: 'air conditioner', vi: 'air conditioner - máy điều hòa (nhiệt độ)' }
     },
     {
       kana: 'パスポート',
       partOfSpeech: 'noun',
       romaji: 'pasupōto',
-      meaning: { en: 'passport', vi: 'hộ chiếu' }
+      meaning: { en: 'passport', vi: 'passport - hộ chiếu' }
     },
     {
       kana: 'なまえ',
@@ -1337,7 +1337,7 @@ export const n5Lesson14: Lesson = {
           kana: 'ホーム',
           partOfSpeech: 'noun',
           romaji: 'hōmu',
-          meaning: { en: 'platform', vi: 'sân ga' }
+          meaning: { en: 'platform', vi: 'platform - sân ga' }
         },
         {
           kana: 'ばいてん',
@@ -1354,7 +1354,7 @@ export const n5Lesson14: Lesson = {
           kana: 'コインロッカー',
           partOfSpeech: 'noun',
           romaji: 'koin rokkā',
-          meaning: { en: 'coin locker', vi: 'hòm để đồ cho thuê bằng tiền xu' }
+          meaning: { en: 'coin locker', vi: 'coin locker - hòm để đồ cho thuê bằng tiền xu' }
         },
         {
           kana: 'タクシーのりば',
@@ -1371,7 +1371,7 @@ export const n5Lesson14: Lesson = {
           kana: 'バスターミナル',
           partOfSpeech: 'noun',
           romaji: 'basu tāminaru',
-          meaning: { en: 'bus terminal', vi: 'bến xe buýt' }
+          meaning: { en: 'bus terminal', vi: 'bus terminal - bến xe buýt' }
         },
         {
           kana: 'バスてい',

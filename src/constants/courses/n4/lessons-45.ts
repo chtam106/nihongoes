@@ -64,7 +64,7 @@ export const n4Lesson45: Lesson = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
       romaji: 'kyanpu',
-      meaning: { en: 'camp, camping', vi: 'cắm trại' }
+      meaning: { en: 'camp, camping', vi: 'camp - cắm trại' }
     },
     {
       kana: 'ちゅうし',
@@ -156,14 +156,14 @@ export const n4Lesson45: Lesson = {
       kana: 'コース',
       partOfSpeech: 'noun',
       romaji: 'kōsu',
-      meaning: { en: 'course (marathon route)', vi: 'đường chạy ma-ra-tông' }
+      meaning: { en: 'course (marathon route)', vi: 'course - đường chạy ma-ra-tông' }
     },
     {
       kana: 'スタート',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
       romaji: 'sutāto',
-      meaning: { en: 'start', vi: 'xuất phát' }
+      meaning: { en: 'start', vi: 'start - xuất phát' }
     },
     {
       kana: 'いちい',

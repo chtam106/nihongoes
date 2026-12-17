@@ -97,19 +97,19 @@ export const n5Lesson7: Lesson = {
       kana: 'スプーン',
       partOfSpeech: 'noun',
       romaji: 'supūn',
-      meaning: { en: 'spoon', vi: 'thìa' }
+      meaning: { en: 'spoon', vi: 'spoon - thìa' }
     },
     {
       kana: 'ナイフ',
       partOfSpeech: 'noun',
       romaji: 'naifu',
-      meaning: { en: 'knife', vi: 'dao' }
+      meaning: { en: 'knife', vi: 'knife - dao' }
     },
     {
       kana: 'フォーク',
       partOfSpeech: 'noun',
       romaji: 'fōku',
-      meaning: { en: 'fork', vi: 'dĩa, nĩa' }
+      meaning: { en: 'fork', vi: 'fork - dĩa, nĩa' }
     },
     {
       kana: 'はさみ',
@@ -121,7 +121,7 @@ export const n5Lesson7: Lesson = {
       kana: 'パソコン',
       partOfSpeech: 'noun',
       romaji: 'pasokon',
-      meaning: { en: 'personal computer', vi: 'máy vi tính cá nhân' }
+      meaning: { en: 'personal computer', vi: 'personal computer - máy vi tính cá nhân' }
     },
     {
       kana: 'ケータイ',
@@ -133,7 +133,7 @@ export const n5Lesson7: Lesson = {
       kana: 'メール',
       partOfSpeech: 'noun',
       romaji: 'mēru',
-      meaning: { en: 'email', vi: 'thư điện tử, email' }
+      meaning: { en: 'email', vi: 'mail - thư điện tử, email' }
     },
     {
       kana: 'ねんがじょう',
@@ -151,7 +151,7 @@ export const n5Lesson7: Lesson = {
       kana: 'パンチ',
       partOfSpeech: 'noun',
       romaji: 'panchi',
-      meaning: { en: 'hole punch', vi: 'cái đục lỗ' }
+      meaning: { en: 'hole punch', vi: 'punch - cái đục lỗ' }
     },
     {
       kana: 'ホッチキス',
@@ -163,7 +163,7 @@ export const n5Lesson7: Lesson = {
       kana: 'セロテープ',
       partOfSpeech: 'noun',
       romaji: 'serotēpu',
-      meaning: { en: 'adhesive tape', vi: 'băng dính' }
+      meaning: { en: 'adhesive tape', vi: 'cellophane tape - băng dính' }
     },
     {
       kana: 'けしゴム',
@@ -193,13 +193,13 @@ export const n5Lesson7: Lesson = {
       kana: 'シャツ',
       partOfSpeech: 'noun',
       romaji: 'shatsu',
-      meaning: { en: 'shirt', vi: 'áo sơ mi' }
+      meaning: { en: 'shirt', vi: 'shirt - áo sơ mi' }
     },
     {
       kana: 'プレゼント',
       partOfSpeech: 'noun',
       romaji: 'purezento',
-      meaning: { en: 'present, gift', vi: 'quà tặng, tặng phẩm' }
+      meaning: { en: 'present, gift', vi: 'present - quà tặng, tặng phẩm' }
     },
     {
       kana: 'にもつ',
@@ -235,7 +235,7 @@ export const n5Lesson7: Lesson = {
       kana: 'クリスマス',
       partOfSpeech: 'noun',
       romaji: 'kurisumasu',
-      meaning: { en: 'Christmas', vi: 'Giáng sinh' }
+      meaning: { en: 'Christmas', vi: 'Christmas - Giáng sinh' }
     },
     {
       kana: 'ちち',

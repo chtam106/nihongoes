@@ -223,13 +223,13 @@ export const n5Lesson6: Lesson = {
       kana: 'ミルク',
       partOfSpeech: 'noun',
       romaji: 'miruku',
-      meaning: { en: 'milk', vi: 'sữa' }
+      meaning: { en: 'milk', vi: 'milk - sữa' }
     },
     {
       kana: 'ジュース',
       partOfSpeech: 'noun',
       romaji: 'jūsu',
-      meaning: { en: 'juice', vi: 'nước hoa quả' }
+      meaning: { en: 'juice', vi: 'juice - nước hoa quả' }
     },
     {
       kana: 'ビール',
@@ -266,7 +266,7 @@ export const n5Lesson6: Lesson = {
       kana: 'レポート',
       partOfSpeech: 'noun',
       romaji: 'repōto',
-      meaning: { en: 'report', vi: 'báo cáo' }
+      meaning: { en: 'report', vi: 'report - báo cáo' }
     },
     {
       kana: 'しゃしん',
@@ -316,13 +316,13 @@ export const n5Lesson6: Lesson = {
       kana: 'テニス',
       partOfSpeech: 'noun',
       romaji: 'tenisu',
-      meaning: { en: 'tennis', vi: 'quần vợt, ten-nít' }
+      meaning: { en: 'tennis', vi: 'tennis - quần vợt, ten-nít' }
     },
     {
       kana: 'サッカー',
       partOfSpeech: 'noun',
       romaji: 'sakkā',
-      meaning: { en: 'soccer, football', vi: 'bóng đá' }
+      meaning: { en: 'soccer, football', vi: 'soccer - bóng đá' }
     },
     {
       kana: 'おはなみ',
@@ -1717,7 +1717,7 @@ export const n5Lesson6: Lesson = {
           kana: 'トマト',
           partOfSpeech: 'noun',
           romaji: 'tomato',
-          meaning: { en: 'tomato', vi: 'cà chua' }
+          meaning: { en: 'tomato', vi: 'tomato - cà chua' }
         },
         {
           kana: 'なす',
@@ -1737,7 +1737,7 @@ export const n5Lesson6: Lesson = {
           kana: 'キャベツ',
           partOfSpeech: 'noun',
           romaji: 'kyabetsu',
-          meaning: { en: 'cabbage', vi: 'bắp cải' }
+          meaning: { en: 'cabbage', vi: 'cabbage - bắp cải' }
         },
         {
           kana: 'ねぎ',
@@ -1761,7 +1761,7 @@ export const n5Lesson6: Lesson = {
           kana: 'レタス',
           partOfSpeech: 'noun',
           romaji: 'retasu',
-          meaning: { en: 'lettuce', vi: 'rau diếp' }
+          meaning: { en: 'lettuce', vi: 'lettuce - rau diếp' }
         },
         {
           kana: 'じゃがいも',
@@ -1845,7 +1845,7 @@ export const n5Lesson6: Lesson = {
           kana: 'バナナ',
           partOfSpeech: 'noun',
           romaji: 'banana',
-          meaning: { en: 'banana', vi: 'chuối' }
+          meaning: { en: 'banana', vi: 'banana - chuối' }
         }
       ]
     },
@@ -1890,13 +1890,13 @@ export const n5Lesson6: Lesson = {
           kana: 'ソーセージ',
           partOfSpeech: 'noun',
           romaji: 'sōsēji',
-          meaning: { en: 'sausage', vi: 'xúc xích' }
+          meaning: { en: 'sausage', vi: 'sausage - xúc xích' }
         },
         {
           kana: 'ハム',
           partOfSpeech: 'noun',
           romaji: 'hamu',
-          meaning: { en: 'ham', vi: 'giăm bông' }
+          meaning: { en: 'ham', vi: 'ham - giăm bông' }
         }
       ]
     },

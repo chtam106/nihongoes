@@ -99,7 +99,7 @@ export const n5Lesson10: Lesson = {
       kana: 'パンダ',
       partOfSpeech: 'noun',
       romaji: 'panda',
-      meaning: { en: 'panda', vi: 'gấu trúc' }
+      meaning: { en: 'panda', vi: 'panda - gấu trúc' }
     },
     {
       kana: 'ぞう',
@@ -148,7 +148,7 @@ export const n5Lesson10: Lesson = {
       kana: 'スイッチ',
       partOfSpeech: 'noun',
       romaji: 'suitchi',
-      meaning: { en: 'switch', vi: 'công tắc' }
+      meaning: { en: 'switch', vi: 'switch - công tắc' }
     },
     {
       kana: 'れいぞうこ',
@@ -166,13 +166,13 @@ export const n5Lesson10: Lesson = {
       kana: 'テーブル',
       partOfSpeech: 'noun',
       romaji: 'tēburu',
-      meaning: { en: 'table', vi: 'bàn ăn, bàn' }
+      meaning: { en: 'table', vi: 'table - bàn ăn, bàn' }
     },
     {
       kana: 'ベッド',
       partOfSpeech: 'noun',
       romaji: 'beddo',
-      meaning: { en: 'bed', vi: 'giường' }
+      meaning: { en: 'bed', vi: 'bed - giường' }
     },
     {
       kana: 'たな',
@@ -186,7 +186,7 @@ export const n5Lesson10: Lesson = {
       kana: 'ドア',
       partOfSpeech: 'noun',
       romaji: 'doa',
-      meaning: { en: 'door', vi: 'cửa' }
+      meaning: { en: 'door', vi: 'door - cửa' }
     },
     {
       kana: 'まど',
@@ -200,13 +200,13 @@ export const n5Lesson10: Lesson = {
       kana: 'ポスト',
       partOfSpeech: 'noun',
       romaji: 'posuto',
-      meaning: { en: 'mailbox', vi: 'hộp thư, hòm thư' }
+      meaning: { en: 'mailbox', vi: 'post - hộp thư, hòm thư' }
     },
     {
       kana: 'ビル',
       partOfSpeech: 'noun',
       romaji: 'biru',
-      meaning: { en: 'building', vi: 'tòa nhà' }
+      meaning: { en: 'building', vi: 'building - tòa nhà' }
     },
     {
       kana: 'ATM',
@@ -218,7 +218,7 @@ export const n5Lesson10: Lesson = {
       kana: 'コンビニ',
       partOfSpeech: 'noun',
       romaji: 'konbini',
-      meaning: { en: 'convenience store', vi: 'cửa hàng tiện lợi' }
+      meaning: { en: 'convenience store', vi: 'convenience store - cửa hàng tiện lợi' }
     },
     {
       kana: 'こうえん',
@@ -384,7 +384,7 @@ export const n5Lesson10: Lesson = {
       kana: 'コーナー',
       partOfSpeech: 'noun',
       romaji: 'kōnā',
-      meaning: { en: 'corner section (in a store)', vi: 'góc, khu vực (trong siêu thị)' }
+      meaning: { en: 'corner section (in a store)', vi: 'corner - góc, khu vực (trong siêu thị)' }
     }
   ],
   phrases: [
@@ -1554,7 +1554,7 @@ export const n5Lesson10: Lesson = {
           kana: 'ベランダ',
           partOfSpeech: 'noun',
           romaji: 'beranda',
-          meaning: { en: 'balcony', vi: 'ban công' }
+          meaning: { en: 'balcony', vi: 'veranda - ban công' }
         }
       ]
     },

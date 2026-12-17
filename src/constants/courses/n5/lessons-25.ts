@@ -90,13 +90,13 @@ export const n5Lesson25: Lesson = {
       kana: 'グループ',
       partOfSpeech: 'noun',
       romaji: 'gurūpu',
-      meaning: { en: 'group', vi: 'nhóm' }
+      meaning: { en: 'group', vi: 'group - nhóm' }
     },
     {
       kana: 'チャンス',
       partOfSpeech: 'noun',
       romaji: 'chansu',
-      meaning: { en: 'chance, opportunity', vi: 'cơ hội' }
+      meaning: { en: 'chance, opportunity', vi: 'chance - cơ hội' }
     },
     {
       kana: 'いみ',

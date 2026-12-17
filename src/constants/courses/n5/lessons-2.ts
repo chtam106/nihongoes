@@ -94,7 +94,7 @@ export const n5Lesson2: Lesson = {
       kana: 'ノート',
       partOfSpeech: 'noun',
       romaji: 'nōto',
-      meaning: { en: 'notebook', vi: 'vở, sổ tay' }
+      meaning: { en: 'notebook', vi: 'notebook - vở, sổ tay' }
     },
     {
       kana: 'めいし',
@@ -122,13 +122,13 @@ export const n5Lesson2: Lesson = {
       kana: 'カード',
       partOfSpeech: 'noun',
       romaji: 'kādo',
-      meaning: { en: 'card (credit card, etc.)', vi: 'thẻ (thẻ tín dụng, thẻ ngân hàng...)' }
+      meaning: { en: 'card (credit card, etc.)', vi: 'card - thẻ (thẻ tín dụng, thẻ ngân hàng...)' }
     },
     {
       kana: 'テレホンカード',
       partOfSpeech: 'noun',
       romaji: 'terehon kādo',
-      meaning: { en: 'telephone card', vi: 'thẻ điện thoại' }
+      meaning: { en: 'telephone card', vi: 'telephone card - thẻ điện thoại' }
     },
     {
       kana: 'えんぴつ',
@@ -145,13 +145,13 @@ export const n5Lesson2: Lesson = {
       kana: 'ボールペン',
       partOfSpeech: 'noun',
       romaji: 'bōrupen',
-      meaning: { en: 'ballpoint pen', vi: 'bút bi' }
+      meaning: { en: 'ballpoint pen', vi: 'ballpoint pen - bút bi' }
     },
     {
       kana: 'シャープペンシル',
       partOfSpeech: 'noun',
       romaji: 'shāpupenshiru',
-      meaning: { en: 'mechanical pencil', vi: 'bút chì bấm' }
+      meaning: { en: 'mechanical pencil', vi: 'sharp pencil - bút chì bấm' }
     },
     {
       kana: 'かぎ',
@@ -187,7 +187,12 @@ export const n5Lesson2: Lesson = {
       meaning: { en: 'bag', vi: 'cặp, túi xách' }
     },
     { kana: 'CD', partOfSpeech: 'noun', romaji: 'shīdī', meaning: { en: 'CD', vi: 'đĩa CD' } },
-    { kana: 'テレビ', partOfSpeech: 'noun', romaji: 'terebi', meaning: { en: 'TV', vi: 'tivi' } },
+    {
+      kana: 'テレビ',
+      partOfSpeech: 'noun',
+      romaji: 'terebi',
+      meaning: { en: 'TV', vi: 'television - tivi' }
+    },
     {
       kana: 'ラジオ',
       partOfSpeech: 'noun',
@@ -198,25 +203,25 @@ export const n5Lesson2: Lesson = {
       kana: 'カメラ',
       partOfSpeech: 'noun',
       romaji: 'kamera',
-      meaning: { en: 'camera', vi: 'máy ảnh' }
+      meaning: { en: 'camera', vi: 'camera - máy ảnh' }
     },
     {
       kana: 'テープ',
       partOfSpeech: 'noun',
       romaji: 'tēpu',
-      meaning: { en: 'tape (cassette)', vi: 'băng (cát-xét)' }
+      meaning: { en: 'tape (cassette)', vi: 'tape - băng (cát-xét)' }
     },
     {
       kana: 'テープレコーダー',
       partOfSpeech: 'noun',
       romaji: 'tēpu rekōdā',
-      meaning: { en: 'tape recorder', vi: 'máy ghi âm' }
+      meaning: { en: 'tape recorder', vi: 'tape recorder - máy ghi âm' }
     },
     {
       kana: 'コンピューター',
       partOfSpeech: 'noun',
       romaji: 'konpyūtā',
-      meaning: { en: 'computer', vi: 'máy tính' }
+      meaning: { en: 'computer', vi: 'computer - máy tính' }
     },
     {
       kana: 'くるま',
@@ -261,13 +266,13 @@ export const n5Lesson2: Lesson = {
       kana: 'チョコレート',
       partOfSpeech: 'noun',
       romaji: 'chokorēto',
-      meaning: { en: 'chocolate', vi: 'sô-cô-la' }
+      meaning: { en: 'chocolate', vi: 'chocolate - sô-cô-la' }
     },
     {
       kana: 'コーヒー',
       partOfSpeech: 'noun',
       romaji: 'kōhī',
-      meaning: { en: 'coffee', vi: 'cà phê' }
+      meaning: { en: 'coffee', vi: 'coffee - cà phê' }
     },
     {
       kana: 'おみやげ',
@@ -1576,7 +1581,7 @@ export const n5Lesson2: Lesson = {
           kana: 'カレンダー',
           partOfSpeech: 'noun',
           romaji: 'karendā',
-          meaning: { en: 'calendar', vi: 'lịch' }
+          meaning: { en: 'calendar', vi: 'calendar - lịch' }
         }
       ]
     },
@@ -1588,13 +1593,13 @@ export const n5Lesson2: Lesson = {
           kana: 'パソコン',
           partOfSpeech: 'noun',
           romaji: 'pasokon',
-          meaning: { en: 'PC', vi: 'máy tính' }
+          meaning: { en: 'PC', vi: 'personal computer - máy tính' }
         },
         {
           kana: 'スマートフォン',
           partOfSpeech: 'noun',
           romaji: 'sumātofon',
-          meaning: { en: 'smartphone', vi: 'điện thoại thông minh' }
+          meaning: { en: 'smartphone', vi: 'smartphone - điện thoại thông minh' }
         },
         {
           kana: 'でんわ',
@@ -1623,7 +1628,7 @@ export const n5Lesson2: Lesson = {
           kana: 'エアコン',
           partOfSpeech: 'noun',
           romaji: 'eakon',
-          meaning: { en: 'air conditioner', vi: 'máy lạnh' }
+          meaning: { en: 'air conditioner', vi: 'air conditioner - máy lạnh' }
         }
       ]
     },
@@ -1702,7 +1707,7 @@ export const n5Lesson2: Lesson = {
           kana: 'ハンカチ',
           partOfSpeech: 'noun',
           romaji: 'hankachi',
-          meaning: { en: 'handkerchief', vi: 'khăn tay' }
+          meaning: { en: 'handkerchief', vi: 'handkerchief - khăn tay' }
         }
       ]
     }

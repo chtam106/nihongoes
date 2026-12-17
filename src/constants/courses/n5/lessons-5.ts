@@ -52,7 +52,7 @@ export const n5Lesson5: Lesson = {
       kana: 'スーパー',
       partOfSpeech: 'noun',
       romaji: 'sūpā',
-      meaning: { en: 'supermarket', vi: 'siêu thị' }
+      meaning: { en: 'supermarket', vi: 'supermarket - siêu thị' }
     },
     {
       kana: 'えき',
@@ -121,13 +121,13 @@ export const n5Lesson5: Lesson = {
       kana: 'バス',
       partOfSpeech: 'noun',
       romaji: 'basu',
-      meaning: { en: 'bus', vi: 'xe buýt' }
+      meaning: { en: 'bus', vi: 'bus - xe buýt' }
     },
     {
       kana: 'タクシー',
       partOfSpeech: 'noun',
       romaji: 'takushī',
-      meaning: { en: 'taxi', vi: 'tắc-xi' }
+      meaning: { en: 'taxi', vi: 'taxi - tắc-xi' }
     },
     {
       kana: 'じてんしゃ',

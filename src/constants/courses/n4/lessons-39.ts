@@ -248,7 +248,7 @@ export const n4Lesson39: Lesson = {
       kana: 'ハイキング',
       partOfSpeech: 'noun',
       romaji: 'haikingu',
-      meaning: { en: 'hiking', vi: 'dã ngoại' }
+      meaning: { en: 'hiking', vi: 'hiking - dã ngoại' }
     },
     {
       kana: 'おみあい',
@@ -304,7 +304,7 @@ export const n4Lesson39: Lesson = {
       kana: 'フロント',
       partOfSpeech: 'noun',
       romaji: 'furonto',
-      meaning: { en: 'front desk, reception', vi: 'lễ tân' }
+      meaning: { en: 'front desk, reception', vi: 'front - lễ tân' }
     },
     {
       kana: 'とちゅうで',

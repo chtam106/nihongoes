@@ -71,7 +71,7 @@ export const n4Lesson42: Lesson = {
       kana: 'アパート',
       partOfSpeech: 'noun',
       romaji: 'apāto',
-      meaning: { en: 'apartment (room)', vi: 'phòng trọ' }
+      meaning: { en: 'apartment (room)', vi: 'apartment - phòng trọ' }
     },
     {
       kana: 'べんごし',
@@ -227,7 +227,7 @@ export const n4Lesson42: Lesson = {
       kana: 'ミキサー',
       partOfSpeech: 'noun',
       romaji: 'mikisā',
-      meaning: { en: 'mixer, blender', vi: 'máy xay' }
+      meaning: { en: 'mixer, blender', vi: 'mixer - máy xay' }
     },
     {
       kana: 'やかん',
@@ -372,7 +372,7 @@ export const n4Lesson42: Lesson = {
       kana: 'ローン',
       partOfSpeech: 'noun',
       romaji: 'rōn',
-      meaning: { en: 'loan', vi: 'khoản vay ngân hàng' }
+      meaning: { en: 'loan', vi: 'loan - khoản vay ngân hàng' }
     },
     {
       kana: 'カップめん',
@@ -1226,7 +1226,7 @@ export const n4Lesson42: Lesson = {
           kana: 'クリップ',
           partOfSpeech: 'noun',
           romaji: 'kurippu',
-          meaning: { en: 'clip (paper/binder clip)', vi: 'cái kẹp' }
+          meaning: { en: 'clip (paper/binder clip)', vi: 'clip - cái kẹp' }
         },
         {
           kana: 'がびょう',
@@ -1243,7 +1243,7 @@ export const n4Lesson42: Lesson = {
           kana: 'カッター',
           partOfSpeech: 'noun',
           romaji: 'kattā',
-          meaning: { en: 'box cutter', vi: 'cái dao rọc' }
+          meaning: { en: 'box cutter', vi: 'cutter - cái dao rọc' }
         },
         {
           kana: 'はさみ',
@@ -1255,7 +1255,7 @@ export const n4Lesson42: Lesson = {
           kana: 'セロテープ',
           partOfSpeech: 'noun',
           romaji: 'serotēpu',
-          meaning: { en: 'scotch tape', vi: 'băng dính trong suốt' }
+          meaning: { en: 'scotch tape', vi: 'cellophane tape - băng dính trong suốt' }
         },
         {
           kana: 'のり',
@@ -1293,7 +1293,7 @@ export const n4Lesson42: Lesson = {
           kana: 'パンチ',
           partOfSpeech: 'noun',
           romaji: 'panchi',
-          meaning: { en: 'hole punch', vi: 'cái bấm lỗ' }
+          meaning: { en: 'hole punch', vi: 'punch - cái bấm lỗ' }
         },
         {
           kana: 'でんたく',
@@ -1341,7 +1341,7 @@ export const n4Lesson42: Lesson = {
           kana: 'ドライバー',
           partOfSpeech: 'noun',
           romaji: 'doraibā',
-          meaning: { en: 'screwdriver', vi: 'cái tua-vít, tuốc-nơ-vít' }
+          meaning: { en: 'screwdriver', vi: 'driver - cái tua-vít, tuốc-nơ-vít' }
         }
       ]
     },

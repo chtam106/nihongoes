@@ -190,7 +190,7 @@ export const n4Lesson28: Lesson = {
       kana: 'ガム',
       partOfSpeech: 'noun',
       romaji: 'gamu',
-      meaning: { en: 'chewing gum', vi: 'kẹo cao su' }
+      meaning: { en: 'chewing gum', vi: 'gum - kẹo cao su' }
     },
     {
       kana: 'しなもの',
@@ -229,7 +229,7 @@ export const n4Lesson28: Lesson = {
       kana: 'ボーナス',
       partOfSpeech: 'noun',
       romaji: 'bōnasu',
-      meaning: { en: 'bonus', vi: 'tiền thưởng' }
+      meaning: { en: 'bonus', vi: 'bonus - tiền thưởng' }
     },
     {
       kana: 'ゲーム',
@@ -252,7 +252,7 @@ export const n4Lesson28: Lesson = {
       kana: 'ドラマ',
       partOfSpeech: 'noun',
       romaji: 'dorama',
-      meaning: { en: 'TV drama', vi: 'phim truyền hình' }
+      meaning: { en: 'TV drama', vi: 'drama - phim truyền hình' }
     },
     {
       kana: 'かしゅ',
@@ -458,7 +458,7 @@ export const n4Lesson28: Lesson = {
       kana: 'イベント',
       partOfSpeech: 'noun',
       romaji: 'ibento',
-      meaning: { en: 'event', vi: 'sự kiện' }
+      meaning: { en: 'event', vi: 'event - sự kiện' }
     }
   ],
   phrases: [

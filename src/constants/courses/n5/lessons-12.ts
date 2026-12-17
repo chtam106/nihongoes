@@ -230,7 +230,7 @@ export const n5Lesson12: Lesson = {
       kana: 'ホテル',
       partOfSpeech: 'noun',
       romaji: 'hoteru',
-      meaning: { en: 'hotel', vi: 'khách sạn' }
+      meaning: { en: 'hotel', vi: 'hotel - khách sạn' }
     },
     {
       kana: 'くうこう',
@@ -266,7 +266,10 @@ export const n5Lesson12: Lesson = {
       kana: 'パーティー',
       partOfSpeech: 'noun',
       romaji: 'pātī',
-      meaning: { en: 'party (～を します: hold a party)', vi: 'tiệc (～を します: tổ chức tiệc)' }
+      meaning: {
+        en: 'party (～を します: hold a party)',
+        vi: 'party - tiệc (～を します: tổ chức tiệc)'
+      }
     },
     {
       kana: 'おまつり',
@@ -341,7 +344,7 @@ export const n5Lesson12: Lesson = {
       kana: 'レモン',
       partOfSpeech: 'noun',
       romaji: 'remon',
-      meaning: { en: 'lemon', vi: 'chanh' }
+      meaning: { en: 'lemon', vi: 'lemon - chanh' }
     },
     {
       kana: 'いけばな',

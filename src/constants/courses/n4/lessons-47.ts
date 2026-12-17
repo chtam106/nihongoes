@@ -103,7 +103,7 @@ export const n4Lesson47: Lesson = {
       kana: 'データ',
       partOfSpeech: 'noun',
       romaji: 'dēta',
-      meaning: { en: 'data', vi: 'dữ liệu' }
+      meaning: { en: 'data', vi: 'data - dữ liệu' }
     },
     {
       kana: 'じんこう',
@@ -159,7 +159,7 @@ export const n4Lesson47: Lesson = {
       kana: 'パトカー',
       partOfSpeech: 'noun',
       romaji: 'patokā',
-      meaning: { en: 'patrol car', vi: 'xe tuần tra cảnh sát' }
+      meaning: { en: 'patrol car', vi: 'patrol car - xe tuần tra cảnh sát' }
     },
     {
       kana: 'きゅうきゅうしゃ',
