@@ -65,6 +65,22 @@ type ReviewSessionProps = {
   onPracticeMissed?: (cardIds: string[]) => void;
   /** Practice round: grading does not change the schedule, so the cards still come back tomorrow. */
   practice?: boolean;
+  /**
+   * A flashcard collection page: grading never touches the review list (no practice note either),
+   * the round follows the collection's cards (one removed mid-round drops out), and the summary
+   * offers the missed cards (`onPracticeMissed`) or the whole collection (`onRestartAll`) again.
+   */
+  collection?: CollectionRound;
+};
+
+/** A round on a flashcard collection page. */
+type CollectionRound = {
+  /** Set on a custom collection: its cards can be removed from the card menu. */
+  collectionId?: string;
+  /** Studies every card of the collection again, in a new order. */
+  onRestartAll: () => void;
+  /** How many cards the whole collection has, for the restart button. */
+  total: number;
 };
 
 const includeEvery = () => true;
@@ -159,7 +175,8 @@ export function ReviewSession({
   include = includeEvery,
   onPracticeMissed,
   onBack,
-  practice = false
+  practice = false,
+  collection
 }: ReviewSessionProps) {
   const { t } = useTranslation();
   const { store, grade, restore } = useFlashcardReviews();
@@ -169,7 +186,13 @@ export function ReviewSession({
   // A card taken off the review list mid-round drops out of the rest of the queue. Cards already
   // graded this round stay, so the position and the undo history keep lining up.
   const gradedIds = new Set(session.history.map((entry) => entry.cardId));
-  const queue = shuffled.filter((item) => item.id in store.cards || gradedIds.has(item.id));
+  // On a collection page the round follows the collection instead of the review list.
+  const present = new Set(cards.map((item) => item.id));
+  const queue = shuffled.filter(
+    (item) => (collection ? present.has(item.id) : item.id in store.cards) || gradedIds.has(item.id)
+  );
+  // Only a real review round writes grades to the schedule.
+  const schedules = !practice && !collection;
   const card = queue[session.index];
   const [shownId, setShownId] = useState(card?.id);
 
@@ -189,7 +212,7 @@ export function ReviewSession({
 
     const before = store.cards[card.id];
 
-    if (!practice) {
+    if (schedules) {
       grade(card.id, action);
     }
 
@@ -207,7 +230,7 @@ export function ReviewSession({
       return;
     }
 
-    if (!practice) {
+    if (schedules) {
       restore(last.cardId, last.before);
     }
 
@@ -315,6 +338,48 @@ export function ReviewSession({
         {t('flashcards.reviewPracticeMissed', { count: missedIds.length })}
       </Button>
     );
+    if (collection) {
+      const missed = missedIds.length > 0;
+
+      // Missed cards first (contained) with the whole collection next to it, or the whole
+      // collection alone when nothing was missed, as on the quiz result screens.
+      return (
+        <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX]}>
+          <IconBadge>
+            <TaskAltOutlined />
+          </IconBadge>
+          <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
+            {t('flashcards.reviewDoneTitle')}
+          </Typography>
+          <ReviewStatTiles
+            good={countOf(session.history, 'good')}
+            again={countOf(session.history, 'again')}
+            sx={{ maxWidth: 360, mt: 1, mb: 1 }}
+          />
+          <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360 }}>
+            {missed && onPracticeMissed && (
+              <Button
+                variant="contained"
+                fullWidth
+                onClick={() => onPracticeMissed(missedIds)}
+                sx={{ textTransform: 'none' }}
+              >
+                {t('flashcards.reviewPracticeMissed', { count: missedIds.length })}
+              </Button>
+            )}
+            <Button
+              variant={missed ? 'outlined' : 'contained'}
+              fullWidth
+              onClick={collection.onRestartAll}
+              sx={{ textTransform: 'none' }}
+            >
+              {t('flashcards.collectionRestartAll', { count: collection.total })}
+            </Button>
+          </Stack>
+        </Paper>
+      );
+    }
+
     if (reviewed === 0) {
       return (
         <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX]}>
@@ -465,6 +530,8 @@ export function ReviewSession({
             onFrontChange={onFrontChange}
             defaultFront={defaultFront}
             readingOnMeaningFace={readingOnMeaningFace}
+            collectionId={collection?.collectionId}
+            browseOnly={Boolean(collection)}
           />
 
           <Box

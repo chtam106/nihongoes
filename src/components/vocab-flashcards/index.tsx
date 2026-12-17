@@ -14,7 +14,7 @@ import AutoAwesomeOutlined from '@mui/icons-material/AutoAwesomeOutlined';
 import InfoOutlined from '@mui/icons-material/InfoOutlined';
 import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
 import TranslateOutlined from '@mui/icons-material/TranslateOutlined';
-import { Box, Button, IconButton, Paper, Stack, Tooltip, Typography } from '@mui/material';
+import { Box, IconButton, Paper, Stack, Tooltip, Typography } from '@mui/material';
 import {
   DEFAULT_COLLECTION_FRONT,
   FLASHCARD_AUTO_SPEAK_KEY,
@@ -38,9 +38,6 @@ import {
   openOutsideUrl,
   openStudyMenu
 } from '@/features/flashcards/study-menu.ts';
-import { DeckProgress } from '@/components/deck-progress';
-import { FlashcardAsideSection, FlashcardStudyLayout } from '@/components/flashcard-study-layout';
-import { KeyboardShortcutList } from '@/components/keyboard-shortcut-list';
 import { CopyButton } from '@/components/copy-button';
 import { LocaleLink } from '@/components/locale-link';
 import { SpeakButton } from '@/components/speak-button';
@@ -51,7 +48,6 @@ import { WordKanjiGlossList } from '@/components/kanji-gloss';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
-import { shuffle } from '@/utils/shuffle.ts';
 import { speakJapanese } from '@/utils/speech.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import { hasTextSelection } from '@/utils/text-selection.ts';
@@ -138,18 +134,6 @@ function japaneseFaceSx(type?: FlashcardCardType, kanjiWord = false) {
     lineHeight: 1.35
   };
 }
-
-type VocabFlashcardsProps = {
-  cards: VocabFlashcard[];
-  locale: Locale;
-  front: FlashcardFront;
-  /** Custom collection being studied, passed to each card's menu. */
-  collectionId?: string;
-  /** After the last card, reshuffle and start over instead of showing the end screen. */
-  loop?: boolean;
-  /** Set to show the swap-sides button in the card corner. */
-  onFrontChange?: (front: FlashcardFront) => void;
-};
 
 type FlashcardFaceProps = {
   item: FlashcardItem;
@@ -283,17 +267,6 @@ function FlashcardFace({
   }
 
   return meaning;
-}
-
-type FlashcardSession = {
-  deck: VocabFlashcard[];
-  index: number;
-  /** Cards shown so far, across rounds: keys the slide-in of each new card. */
-  step: number;
-};
-
-function startSession(cards: VocabFlashcard[], step = 0): FlashcardSession {
-  return { deck: shuffle(cards), index: 0, step };
 }
 
 /** No readable text shrinks below 1rem. */
@@ -623,7 +596,7 @@ type FlashcardStageProps = {
   defaultFront?: FlashcardFront;
   /** Kanji review: the Japanese face has no furigana and the meaning face shows the reading. */
   readingOnMeaningFace?: boolean;
-  /** Collection page: browsing only, so the card menu has no review list item. */
+  /** Collection page: a built-in collection is one lesson, so its cards leave out their lesson label. */
   browseOnly?: boolean;
 };
 
@@ -1014,171 +987,5 @@ export function FlashcardStage({
         />
       )}
     </SaveableCard>
-  );
-}
-
-export function VocabFlashcards({
-  cards,
-  locale,
-  front,
-  collectionId,
-  loop = false,
-  onFrontChange
-}: VocabFlashcardsProps) {
-  const { t } = useTranslation();
-  const [session, setSession] = useState(() => startSession(cards));
-  const [flipped, setFlipped] = useState(false);
-  // A card removed from the collection mid-session drops out of the deck; the
-  // session keeps its place instead of reshuffling.
-  const present = new Set(cards.map((item) => item.id));
-  const deck = session.deck.filter((item) => present.has(item.id));
-  const index = session.deck.slice(0, session.index).filter((item) => present.has(item.id)).length;
-  const finished = index >= deck.length;
-  const card = deck[index];
-  // The I shortcut opens a grammar card's grammar point: list it only when the deck has some.
-  const hasGrammar = deck.some((item) => item.type === 'grammar');
-
-  const handleNext = () => {
-    setFlipped(false);
-    setSession((previous) => {
-      const at = card ? previous.deck.indexOf(card) : previous.index;
-
-      return loop && index + 1 >= deck.length
-        ? startSession(cards, previous.step + 1)
-        : { ...previous, index: at + 1, step: previous.step + 1 };
-    });
-  };
-
-  const handleRestart = () => {
-    setFlipped(false);
-    setSession((previous) => startSession(cards, previous.step + 1));
-  };
-
-  // Space flips, the right arrow goes to the next card.
-  useEffect(() => {
-    if (finished) {
-      return;
-    }
-
-    const onKeyDown = (event: globalThis.KeyboardEvent) => {
-      if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey) {
-        return;
-      }
-
-      if (isOwnKeyTarget(event.target, event.key)) {
-        return;
-      }
-
-      if (event.key === ' ') {
-        event.preventDefault();
-        setFlipped((previous) => !previous);
-      } else if (event.key === 'ArrowRight') {
-        event.preventDefault();
-        handleNext();
-      }
-    };
-
-    window.addEventListener('keydown', onKeyDown);
-
-    return () => window.removeEventListener('keydown', onKeyDown);
-  });
-
-  const aside = !finished && (
-    <>
-      <FlashcardAsideSection>
-        <DeckProgress current={index + 1} total={deck.length} />
-      </FlashcardAsideSection>
-      <FlashcardAsideSection title={t('flashcards.studyShortcuts')}>
-        <KeyboardShortcutList
-          shortcuts={[
-            { keys: t('flashcards.shortcutSpace'), label: t('flashcards.shortcutFlip') },
-            { keys: '→', label: t('flashcards.shortcutNext') },
-            { keys: 'D', label: t('flashcards.shortcutSpeak') },
-            { keys: 'C', label: t('flashcards.contextChatGpt') },
-            { keys: 'G', label: t('flashcards.contextGoogleTranslate') },
-            ...(hasGrammar ? [{ keys: 'I', label: t('flashcards.grammarDetailsButton') }] : [])
-          ]}
-        />
-      </FlashcardAsideSection>
-    </>
-  );
-
-  return (
-    <FlashcardStudyLayout aside={aside}>
-      <Stack
-        spacing={2}
-        useFlexGap
-        sx={{
-          width: '100%',
-          alignItems: 'center'
-        }}
-      >
-        {finished && (
-          <Typography variant="body1" color="text.secondary" sx={{ textAlign: 'center' }}>
-            {t('course.vocabIndexFlashcardsDone', { count: deck.length })}
-          </Typography>
-        )}
-        {/* From lg the progress sits in the side panel. */}
-        {!finished && (
-          <Box
-            sx={{ width: '100%', display: { xs: 'flex', lg: 'none' }, justifyContent: 'center' }}
-          >
-            <DeckProgress current={index + 1} total={deck.length} />
-          </Box>
-        )}
-
-        {finished && (
-          <Button
-            variant="contained"
-            onClick={handleRestart}
-            sx={{ width: 'auto', px: 2.5, alignSelf: 'center' }}
-          >
-            {t('course.retry')}
-          </Button>
-        )}
-
-        {!finished && card && (
-          <>
-            <FlashcardStage
-              card={card}
-              position={session.step}
-              locale={locale}
-              front={front}
-              flipped={flipped}
-              onFlip={setFlipped}
-              onSwipeLeft={handleNext}
-              collectionId={collectionId}
-              onFrontChange={onFrontChange}
-              browseOnly
-            />
-            <Stack
-              spacing={1}
-              sx={{
-                // 32px above, with the 16px gap.
-                '&&': { mt: 2 },
-                alignItems: 'center',
-                width: '100%',
-                maxWidth: FLASHCARD_MAX_WIDTH
-              }}
-            >
-              <Button
-                variant="contained"
-                onClick={handleNext}
-                fullWidth
-                aria-keyshortcuts="ArrowRight"
-                sx={{
-                  px: 2.5,
-                  minHeight: 48,
-                  textTransform: 'none',
-                  fontWeight: 600
-                }}
-              >
-                {t('course.vocabIndexFlashcardsNext')}
-              </Button>
-            </Stack>
-          </>
-        )}
-      </Stack>
-    </FlashcardStudyLayout>
   );
 }
