@@ -1081,7 +1081,7 @@ export const n4Lesson32: Lesson = {
           kana: 'ヨーロッパ',
           partOfSpeech: 'noun',
           romaji: 'Yōroppa',
-          meaning: { en: 'Europe', vi: 'châu Âu' }
+          meaning: { en: 'Europe', vi: 'Europe - châu Âu' }
         }
       ]
     }

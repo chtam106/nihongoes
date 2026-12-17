@@ -1865,7 +1865,7 @@ export const n5Lesson8: Lesson = {
           kana: 'シャンハイ',
           partOfSpeech: 'noun',
           romaji: 'Shanhai',
-          meaning: { en: 'Shanghai', vi: 'Thượng Hải' }
+          meaning: { en: 'Shanghai', vi: 'Shanghai - Thượng Hải' }
         },
         {
           kana: 'きんかくじ',

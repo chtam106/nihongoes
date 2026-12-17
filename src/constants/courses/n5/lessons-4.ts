@@ -1871,7 +1871,7 @@ export const n5Lesson4: Lesson = {
           kana: 'ペキン',
           partOfSpeech: 'noun',
           romaji: 'Pekin',
-          meaning: { en: 'Beijing', vi: 'Bắc Kinh' }
+          meaning: { en: 'Beijing', vi: 'Beijing - Bắc Kinh' }
         },
         {
           kana: 'ロサンゼルス',
@@ -1883,7 +1883,7 @@ export const n5Lesson4: Lesson = {
           kana: 'ロンドン',
           partOfSpeech: 'noun',
           romaji: 'Rondon',
-          meaning: { en: 'London', vi: 'Luân Đôn' }
+          meaning: { en: 'London', vi: 'London - Luân Đôn' }
         }
       ]
     },
