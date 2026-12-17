@@ -203,8 +203,15 @@ function FlashcardFace({
   const noteMatch = grammar ? /^(.*\S)\s+\(([^()]+)\)$/.exec(item.meaning[locale]) : null;
   // As the front face, a loanword's meaning hides its English source word, which would give the
   // katakana away; as the answer it shows in full.
-  const meaningText =
-    isFront && !grammar ? withoutSourceWord(item.kana, item.meaning[locale]) : item.meaning[locale];
+  // A kanji card's front meaning drops its Hán-Việt, which the Japanese face shows instead.
+  const meaningText = isFront
+    ? withoutHanViet(
+        grammar ? item.meaning[locale] : withoutSourceWord(item.kana, item.meaning[locale]),
+        locale,
+        type,
+        kanjiWord
+      )
+    : item.meaning[locale];
   const showNote = Boolean(noteMatch) && isFront;
   const sentence = (
     <Typography
@@ -404,6 +411,10 @@ export function FlipCard({
     type === 'vocab' && item.kanji && (!kanjiWord || [...item.kanji].length > 1)
       ? item.kanji
       : undefined;
+  // With the meaning in front, a kanji card's Hán-Việt moves to the Japanese face (under the word,
+  // above its kanji list), where it no longer hints at the answer.
+  const movedHanViet =
+    front === 'meaning' ? hanVietOf(item.meaning[locale], locale, type, kanjiWord) : undefined;
   const backFace = (
     <FlashcardFace
       item={item}
@@ -556,8 +567,8 @@ export function FlipCard({
         ]}
       >
         <FitToCard fitKey={`${fitKey}|${back}|back`}>
-          {!glossWord && backFace}
-          {glossWord && (
+          {!glossWord && !movedHanViet && backFace}
+          {(glossWord || movedHanViet) && (
             // The answer face only: on the question face the kanji (or their Hán-Việt) would give it away.
             <Box sx={{ width: '100%', minWidth: 0 }}>
               {/* The Japanese face shrinks its word to fit, never the kanji list (the meaning face marks its own). */}
@@ -567,13 +578,54 @@ export function FlipCard({
               >
                 {backFace}
               </Box>
-              <WordKanjiGlossList word={glossWord} flashcard />
+              {movedHanViet && (
+                <Typography
+                  component="p"
+                  color="text.secondary"
+                  sx={{
+                    mt: 1,
+                    textAlign: 'center',
+                    fontWeight: 600,
+                    fontSize: { xs: '1.125rem', md: '1.25rem' }
+                  }}
+                >
+                  [{movedHanViet}]
+                </Typography>
+              )}
+              {glossWord && <WordKanjiGlossList word={glossWord} flashcard />}
             </Box>
           )}
         </FitToCard>
       </Paper>
     </Box>
   );
+}
+
+const HAN_VIET_PREFIX = /^\[([^\]]+)\]\s+(?=\S)/;
+
+/** True for the cards whose VI meaning starts with the Hán-Việt: kanji cards and kanji example words. */
+function carriesHanViet(locale: Locale, type: FlashcardCardType, kanjiWord: boolean) {
+  return locale === 'vi' && (type === 'kanji' || kanjiWord);
+}
+
+/** `[Nhất nguyệt] tháng Một` -> `tháng Một` on a kanji card; any other meaning is unchanged. */
+function withoutHanViet(
+  meaning: string,
+  locale: Locale,
+  type: FlashcardCardType,
+  kanjiWord: boolean
+): string {
+  return carriesHanViet(locale, type, kanjiWord) ? meaning.replace(HAN_VIET_PREFIX, '') : meaning;
+}
+
+/** `[Nhất nguyệt] tháng Một` -> `Nhất nguyệt` on a kanji card, else undefined. */
+function hanVietOf(
+  meaning: string,
+  locale: Locale,
+  type: FlashcardCardType,
+  kanjiWord: boolean
+): string | undefined {
+  return carriesHanViet(locale, type, kanjiWord) ? HAN_VIET_PREFIX.exec(meaning)?.[1] : undefined;
 }
 
 /** Moving to another card: the old one slides out left as the new one slides in. */
@@ -638,10 +690,13 @@ export function FlashcardStage({
   collectionId,
   onFrontChange,
   defaultFront = DEFAULT_COLLECTION_FRONT,
-  readingOnMeaningFace,
+  readingOnMeaningFace: readingOnMeaningPage,
   browseOnly = false
 }: FlashcardStageProps) {
   const { t } = useTranslation();
+  // Kanji review shows the reading on the meaning face, but only while the Japanese is the front:
+  // with the meaning in front the reading would give the answer away, so it goes back on the word.
+  const readingOnMeaningFace = readingOnMeaningPage && front !== 'meaning';
   const swipe = useSwipe({ onSwipeLeft, onSwipeRight });
   const item = cardItem(card);
   const speech = item.speech ?? item.kana;
