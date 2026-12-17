@@ -1,4 +1,5 @@
 import { storageKey } from '@/constants/site.ts';
+import type { ReadingVoice } from '@/constants/voicevox.ts';
 import { readPersistedValue, usePersistentState } from '@/utils/use-persistent-state.ts';
 
 export type UserPreferences = {
@@ -9,6 +10,8 @@ export type UserPreferences = {
   showTranslation: boolean;
   showTranslationsByDefault: boolean;
   showReviewReminder: boolean;
+  /** VOICEVOX voice for words and plain sentences (dialogue lines keep each speaker's voice). */
+  readingVoice: ReadingVoice;
 };
 
 export const DEFAULT_USER_PREFERENCES: UserPreferences = {
@@ -18,7 +21,8 @@ export const DEFAULT_USER_PREFERENCES: UserPreferences = {
   allowTts: true,
   showTranslation: true,
   showTranslationsByDefault: false,
-  showReviewReminder: true
+  showReviewReminder: true,
+  readingVoice: 'female'
 };
 
 const USER_PREFERENCES_KEY = storageKey('USER_PREFERENCES');
@@ -56,7 +60,11 @@ function sanitizeUserPreferences(value: unknown): UserPreferences {
     showReviewReminder:
       typeof record.showReviewReminder === 'boolean'
         ? record.showReviewReminder
-        : DEFAULT_USER_PREFERENCES.showReviewReminder
+        : DEFAULT_USER_PREFERENCES.showReviewReminder,
+    readingVoice:
+      record.readingVoice === 'male' || record.readingVoice === 'female'
+        ? record.readingVoice
+        : DEFAULT_USER_PREFERENCES.readingVoice
   };
 }
 

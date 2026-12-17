@@ -10,8 +10,17 @@ export const VOICEVOX_AUDIO_BASE_URL = (process.env.NEXT_PUBLIC_VOICEVOX_AUDIO_U
   ''
 );
 
-/** Voice for vocab and phrases: No.7 アナウンス. */
+/** Default voice for vocab, phrases, plain examples and kanji: No.7 アナウンス. */
 export const VOICEVOX_VOCAB_SPEAKER = 30;
+
+/** The reading voice a learner picks in settings: everything but dialogue lines uses it. */
+export type ReadingVoice = 'female' | 'male';
+
+/** Female: No.7 アナウンス (the default). Male: 青山龍星. */
+export const READING_VOICES: Record<ReadingVoice, number> = {
+  female: VOICEVOX_VOCAB_SPEAKER,
+  male: 13
+};
 
 /**
  * Voices for the people in a conversation, by gender, in order of who speaks first:
