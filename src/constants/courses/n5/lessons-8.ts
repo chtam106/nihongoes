@@ -386,7 +386,7 @@ export const n5Lesson8: Lesson = {
       kana: 'そして',
       partOfSpeech: 'conjunction',
       romaji: 'soshite',
-      meaning: { en: 'and, and then', vi: 'và, thêm nữa' }
+      meaning: { en: 'and, and also (linking two sentences)', vi: 'và, thêm nữa (nối hai câu)' }
     }
   ],
   phrases: [

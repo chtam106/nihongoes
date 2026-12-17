@@ -582,7 +582,10 @@ export const n5Lesson5: Lesson = {
       meaningPartOfSpeech: { en: 'adjective', vi: 'adjective' },
       kanji: '次の',
       romaji: 'tsugi no',
-      meaning: { en: 'next, the following', vi: 'tiếp theo' },
+      meaning: {
+        en: 'next, the following (before a noun)',
+        vi: 'tiếp theo, kế tiếp (đứng trước danh từ)'
+      },
       ruby: [{ base: '次', reading: 'つぎ' }]
     },
     {
