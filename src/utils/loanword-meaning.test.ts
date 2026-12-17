@@ -1,6 +1,18 @@
 import { describe, expect, it } from 'vitest';
 
-import { withoutSourceWord } from './loanword-meaning';
+import { sourceWordOf, withoutSourceWord } from './loanword-meaning';
+
+describe('sourceWordOf', () => {
+  it('returns the English source word of a katakana loanword', () => {
+    expect(sourceWordOf('カード', 'card - thẻ (ngân hàng)')).toBe('card');
+    expect(sourceWordOf('フランス', 'France - Pháp')).toBe('France');
+  });
+
+  it('returns nothing without that prefix or for a word that is not katakana only', () => {
+    expect(sourceWordOf('パン', 'bánh mì')).toBeUndefined();
+    expect(sourceWordOf('けしゴム', 'eraser - cục tẩy')).toBeUndefined();
+  });
+});
 
 describe('withoutSourceWord', () => {
   it('drops the English source word of a katakana loanword', () => {
