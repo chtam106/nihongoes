@@ -49,6 +49,7 @@ import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
 import { speakJapanese } from '@/utils/speech.ts';
+import { withoutSourceWord } from '@/utils/loanword-meaning';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import { hasTextSelection } from '@/utils/text-selection.ts';
 import { useSwipe } from '@/utils/use-swipe.ts';
@@ -200,6 +201,10 @@ function FlashcardFace({
   // A grammar sentence may end in a note on its nuance, "(...)". It helps recall the Japanese, so it shows
   // only when the meaning is the front face, on its own quieter line; as the answer the sentence stands alone.
   const noteMatch = grammar ? /^(.*\S)\s+\(([^()]+)\)$/.exec(item.meaning[locale]) : null;
+  // As the front face, a loanword's meaning hides its English source word, which would give the
+  // katakana away; as the answer it shows in full.
+  const meaningText =
+    isFront && !grammar ? withoutSourceWord(item.kana, item.meaning[locale]) : item.meaning[locale];
   const showNote = Boolean(noteMatch) && isFront;
   const sentence = (
     <Typography
@@ -215,7 +220,7 @@ function FlashcardFace({
         fontSize: FLASHCARD_MEANING_FONT_SIZE
       }}
     >
-      {noteMatch ? noteMatch[1] : item.meaning[locale]}
+      {noteMatch ? noteMatch[1] : meaningText}
     </Typography>
   );
   const meaning = showNote ? (
@@ -392,10 +397,13 @@ export function FlipCard({
   const [ownFlipped, setOwnFlipped] = useState(false);
   const flipped = controlledFlipped ?? ownFlipped;
   const back: FlashcardFront = front === 'ja' ? 'meaning' : 'ja';
-  // A word with kanji lists them on its answer face; a phrase (per the user's choice), a lone kanji
-  // card and a word that is one kanji alone (三) do not, since the list would only repeat it.
+  // A word with kanji lists them on its answer face, a course word of one kanji (店) included, for its
+  // Hán-Việt and kanji meaning. A phrase (per the user's choice), a lone kanji card and a kanji example
+  // word of one kanji (三, whose kanji card is in the same deck) do not.
   const glossWord =
-    type === 'vocab' && item.kanji && [...item.kanji].length > 1 ? item.kanji : undefined;
+    type === 'vocab' && item.kanji && (!kanjiWord || [...item.kanji].length > 1)
+      ? item.kanji
+      : undefined;
   const backFace = (
     <FlashcardFace
       item={item}
