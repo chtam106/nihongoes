@@ -1,0 +1,814 @@
+/**
+ * Speaks JLPT lesson vocab + phrases, grammar examples, grammar mini dialogues and lesson
+ * conversations with a local VOICEVOX engine into .m4a clips that the site
+ * plays instead of Web Speech (`src/utils/voicevox-audio.ts`), once uploaded to R2
+ * (`scripts/voicevox-upload.ts`).
+ *
+ * Needs the VOICEVOX app (or engine) running: it serves http://127.0.0.1:50021.
+ * Run with:
+ *   pnpm voicevox:audio                                          (N5 lessons 1-5)
+ *   pnpm voicevox:audio --level n5 --from 1 --to 25 --speed 1
+ *   pnpm voicevox:audio --kinds grammar,dialogue   (vocab, grammar, dialogue, conversation, reference)
+ *   pnpm voicevox:audio --list-speakers
+ *   pnpm voicevox:audio --samples           (one sentence per character; --all-styles for every style)
+ *   pnpm voicevox:audio --from 1 --to 1 --limit 5   (first 5 cards only)
+ *   pnpm voicevox:audio --check-particles   (list texts that may misread は / へ: a particle read ハ / ヘ, a word read ワ / エ)
+ *   pnpm voicevox:audio --dry-run           (print the texts, no engine)
+ *
+ * Output goes to `voicevox-out/` (git-ignored): the clips in `audio/v{speaker}/{hash}.m4a`, laid
+ * out as in the bucket, the hash coming from the text the site speaks (`voicevoxAudioPath`); per
+ * run `{level}-{from}-{to}-{kinds}-x{speed}.json` + `.html`, a page to listen to every card
+ * next to the Web Speech voice. Cards the site speaks the same way (two words with the same kana)
+ * share one clip.
+ *
+ * Reading check: each word is sent as written (kanji), since the engine picks a better
+ * accent when it knows the word. If the reading the engine chose differs from our `kana`
+ * (今日 read こんにち), the word is sent again as kana and marked "kana" on the page.
+ */
+import { execFileSync, spawnSync } from 'node:child_process';
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import ffmpegInstaller from '@ffmpeg-installer/ffmpeg';
+import { getCourse, isCourseLevel } from '@/constants/courses';
+import {
+  AUDIO_SAMPLE_TEXT,
+  conversationVoices,
+  miniDialogueVoice,
+  VOICEVOX_VOCAB_SPEAKER,
+  voicevoxAudioPath
+} from '@/constants/voicevox';
+import { spokenJapanese } from '@/utils/japanese-display';
+import type { GrammarExample, RubySegment, VocabItem } from '@/types/course';
+
+const ENGINE = process.env.VOICEVOX_URL ?? 'http://127.0.0.1:50021';
+const outDir = join(dirname(fileURLToPath(import.meta.url)), '../voicevox-out');
+
+type Mora = { text: string };
+type AccentPhrase = { moras: Mora[]; pause_mora: Mora | null };
+type AudioQuery = { accent_phrases: AccentPhrase[]; speedScale: number; [key: string]: unknown };
+type Speaker = { name: string; styles: { name: string; id: number }[] };
+
+const CARD_KINDS = ['vocab', 'grammar', 'dialogue', 'conversation', 'reference'] as const;
+
+/**
+ * vocab + phrases (also what the review flashcards speak), grammar examples + conjugation tables
+ * + grammar flashcard sentences, grammar mini dialogues, lesson conversations, reference blocks.
+ */
+type CardKind = (typeof CARD_KINDS)[number];
+
+type Card = {
+  id: string;
+  kind: CardKind;
+  lesson: number;
+  kanji?: string;
+  kana: string;
+  meaning: string;
+  /** What the engine is asked to read first. */
+  text: string;
+  /** The reading we expect, in kana. */
+  expected: string;
+  /** What the site passes to `speakJapanese` for this card (`speech ?? kana`): names the file. */
+  siteText: string;
+  /** VOICEVOX speaker id. */
+  voice: number;
+  /** A single word: no particles, so は / へ must be read ハ / ヘ. */
+  word?: boolean;
+  /** Sent instead of `text` after a reading mismatch; `expected` when unset. */
+  fallback?: string;
+};
+
+type ManifestEntry = Card & {
+  file: string;
+  /** The text actually spoken: `text`, or `expected` after a reading mismatch. */
+  spoken: string;
+  /** The engine's reading of `text`, when it did not match `expected`. */
+  engineReading?: string;
+};
+
+function argValue(name: string, fallback: string): string {
+  const index = process.argv.indexOf(`--${name}`);
+
+  return index >= 0 && process.argv[index + 1] ? process.argv[index + 1] : fallback;
+}
+
+const hasFlag = (name: string) => process.argv.includes(`--${name}`);
+
+const stripAffix = (text: string) => text.replace(/[〜～]/g, '').trim();
+
+const toHiragana = (text: string) =>
+  text.replace(/[ァ-ヶ]/g, (char) => String.fromCharCode(char.charCodeAt(0) - 0x60));
+
+const E_ROW = 'えぇけげせぜてでねへべぺめれ';
+const O_ROW = 'おぉこごそぞとどのほぼぽもろよょ';
+
+/** Folds spellings that sound the same (せんせい / せんせー, を / お) so readings compare by sound. */
+/**
+ * `particles`: the text may hold the particles は / へ, which the engine spells as they sound
+ * (ワ / エ); a sentence has no spaces to tell a particle from a word, so は/わ and へ/え compare
+ * equal there. A single word compares them strictly, except a final は (では, 実は, こんにちは are
+ * read わ): the engine reads a lone kana word like はは as ワワ.
+ */
+function soundKey(text: string, particles = true): string {
+  const hiragana = toHiragana(text);
+  const chars = Array.from(
+    (particles
+      ? hiragana.replace(/は/g, 'わ').replace(/へ/g, 'え')
+      : hiragana.replace(/は$/, 'わ').replace(/へ$/, 'え')
+    )
+      .replace(/[、。！？!?\s・「」『』（）()…〜～]/g, '')
+      .replace(/を/g, 'お')
+      .replace(/ぢ/g, 'じ')
+      .replace(/づ/g, 'ず')
+  );
+  const out: string[] = [];
+
+  for (const char of chars) {
+    const previous = out[out.length - 1] ?? '';
+
+    if (char === 'ー' || (char === 'い' && E_ROW.includes(previous))) {
+      out.push(vowelOf(previous) ?? char);
+    } else if (char === 'う' && O_ROW.includes(previous)) {
+      out.push('お');
+    } else {
+      out.push(char);
+    }
+  }
+
+  return out.join('');
+}
+
+const VOWELS: [string, string][] = [
+  ['あぁかがさざただなはばぱまやゃらわ', 'あ'],
+  ['いぃきぎしじちぢにひびぴみり', 'い'],
+  ['うぅくぐすずつづぬふぶぷむゆゅる', 'う'],
+  [E_ROW, 'え'],
+  [O_ROW, 'お']
+];
+
+function vowelOf(char: string): string | undefined {
+  return VOWELS.find(([row]) => row.includes(char))?.[1];
+}
+
+const readingOf = (query: AudioQuery) =>
+  query.accent_phrases.flatMap((phrase) => phrase.moras.map((mora) => mora.text)).join('');
+
+/**
+ * Accent phrases that end in ハ / ヘ while the text has は / へ: a particle は / へ ends its phrase
+ * and should be read ワ / エ, so these may be the particle read as written. The reading check
+ * cannot see it, since it treats は/わ and へ/え alike.
+ */
+function particleSuspects(query: AudioQuery, text: string): string[] {
+  return query.accent_phrases
+    .map((phrase) => phrase.moras.map((mora) => mora.text).join(''))
+    .filter(
+      (phrase) =>
+        phrase.length > 1 &&
+        ((phrase.endsWith('ハ') && text.includes('は')) ||
+          (phrase.endsWith('ヘ') && text.includes('へ')))
+    );
+}
+
+/** fetch, retried a few times: the engine can drop a request while it loads a new voice model. */
+async function fetchWithRetry(url: string, init?: RequestInit): Promise<Response> {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await fetch(url, init);
+    } catch (error) {
+      if (attempt >= 4) {
+        throw error;
+      }
+      await new Promise((resolve) => setTimeout(resolve, 2000 * attempt));
+    }
+  }
+}
+
+async function engine<T>(path: string, init?: RequestInit): Promise<T> {
+  const response = await fetchWithRetry(`${ENGINE}${path}`, init);
+
+  if (!response.ok) {
+    throw new Error(`${path}: ${response.status} ${await response.text()}`);
+  }
+
+  return (path.startsWith('/synthesis') ? response.arrayBuffer() : response.json()) as Promise<T>;
+}
+
+const audioQuery = (text: string, speaker: number) =>
+  engine<AudioQuery>(`/audio_query?text=${encodeURIComponent(text)}&speaker=${speaker}`, {
+    method: 'POST'
+  });
+
+const KANA_ONLY = /^[぀-ヿー\s、。！？!?「」『』（）()・…〜～]*$/u;
+
+/**
+ * The sentence spelled in kana from its per-kanji ruby, or `undefined` when that still leaves
+ * something the reading check cannot compare (a kanji with no ruby, digits, Latin letters).
+ */
+function kanaFromRuby(jp: string, ruby: readonly RubySegment[] = []): string | undefined {
+  const out = replaceRuby(jp, ruby, (reading) => reading);
+
+  return out !== undefined && KANA_ONLY.test(out) ? out : undefined;
+}
+
+const toKatakana = (text: string) =>
+  text.replace(/[ぁ-ゖ]/g, (char) => String.fromCharCode(char.charCodeAt(0) + 0x60));
+
+/** Each ruby base in `jp` replaced by `spell(reading)`, in surface order. */
+function replaceRuby(
+  jp: string,
+  ruby: readonly RubySegment[],
+  spell: (reading: string) => string
+): string | undefined {
+  let out = '';
+  let cursor = 0;
+
+  for (const segment of ruby) {
+    const at = jp.indexOf(segment.base, cursor);
+
+    if (at < 0) {
+      return undefined;
+    }
+
+    out += jp.slice(cursor, at) + spell(segment.reading);
+    cursor = at + segment.base.length;
+  }
+
+  out += jp.slice(cursor);
+
+  return out;
+}
+
+type SentenceSource = Pick<GrammarExample, 'jp' | 'meaning' | 'ruby'>;
+
+function sentenceCard(
+  id: string,
+  kind: CardKind,
+  lesson: number,
+  sentence: SentenceSource,
+  voice: number
+): Card {
+  const text = spokenJapanese(sentence.jp);
+
+  return {
+    id,
+    kind,
+    lesson,
+    kanji: sentence.jp,
+    kana: '',
+    meaning: sentence.meaning.vi,
+    text,
+    // No kana spelling to check against: the engine's reading is taken as is.
+    expected: kanaFromRuby(text, sentence.ruby) ?? '',
+    // Kanji spelled in katakana: the reading is forced, and the rest (particles) keeps its kana.
+    fallback: replaceRuby(text, sentence.ruby ?? [], toKatakana) ?? text,
+    siteText: sentence.jp,
+    voice
+  };
+}
+
+/** Plain examples get the vocab voice; a mini dialogue alternates like the grammar card. */
+function grammarExampleCards(
+  lessonNumber: number,
+  pointIndex: number,
+  listName: string,
+  examples: readonly GrammarExample[]
+): Card[] {
+  let groupLine = 0;
+
+  return examples.map((example, index) => {
+    const group = example.dialogueGroup;
+    const startsGroup = !group || examples[index - 1]?.dialogueGroup !== group;
+
+    groupLine = startsGroup ? 0 : groupLine + 1;
+
+    return sentenceCard(
+      `${lessonNumber}:g${pointIndex}:${listName}${index}`,
+      group ? 'dialogue' : 'grammar',
+      lessonNumber,
+      example,
+      group ? miniDialogueVoice(groupLine) : VOICEVOX_VOCAB_SPEAKER
+    );
+  });
+}
+
+function collectCards(level: string, from: number, to: number, kinds: Set<CardKind>): Card[] {
+  if (!isCourseLevel(level)) {
+    throw new Error(`Unknown level "${level}"`);
+  }
+
+  const lessons = getCourse(level).lessons.filter(
+    (lesson) => lesson.number >= from && lesson.number <= to
+  );
+
+  return lessons.flatMap((lesson) => {
+    const wordCard =
+      (kind: CardKind, prefix: string) =>
+      (item: VocabItem, index: number): Card => {
+        const expected = stripAffix(item.speech ?? item.kana);
+
+        return {
+          id: `${lesson.number}:${prefix}${index}`,
+          kind,
+          lesson: lesson.number,
+          kanji: item.kanji,
+          kana: item.kana,
+          meaning: item.meaning.vi,
+          text: item.speech ? expected : stripAffix(item.kanji ?? item.kana),
+          expected,
+          siteText: item.speech ?? item.kana,
+          voice: VOICEVOX_VOCAB_SPEAKER,
+          // `speech` spells a particle as it sounds (わ), so it is never a word to check strictly.
+          word: !item.speech && !/[\s、。！？!?]/u.test(expected),
+          // Katakana keeps a lone kana word from being read as particles (はは -> ワワ).
+          fallback: toKatakana(expected)
+        };
+      };
+    const vocab = [...lesson.vocab, ...(lesson.phrases ?? [])].map(wordCard('vocab', ''));
+    const plain = (id: string, kind: CardKind, sentence: SentenceSource) =>
+      sentenceCard(`${lesson.number}:${id}`, kind, lesson.number, sentence, VOICEVOX_VOCAB_SPEAKER);
+    const grammar = (lesson.grammar ?? []).flatMap((point, pointIndex) => {
+      const examples = [...point.examples, ...(point.answers?.examples ?? [])];
+
+      return [
+        ...grammarExampleCards(lesson.number, pointIndex, 'e', point.examples),
+        ...grammarExampleCards(lesson.number, pointIndex, 'a', point.answers?.examples ?? []),
+        // The grammar practice page reads every example, mini dialogue lines too, in the vocab voice.
+        ...examples
+          .filter((example) => example.dialogueGroup)
+          .map((example, index) => plain(`g${pointIndex}:q${index}`, 'grammar', example)),
+        ...(point.formTables ?? []).flatMap((table, tableIndex) =>
+          table.rows.flatMap((row, rowIndex) =>
+            [row.polite, row.plain].map((cell, cellIndex) =>
+              plain(`g${pointIndex}:t${tableIndex}.${rowIndex}.${cellIndex}`, 'grammar', {
+                ...cell,
+                meaning: row.label
+              })
+            )
+          )
+        ),
+        ...(point.flashcardSentences ?? []).map((sentence, index) =>
+          plain(`g${pointIndex}:f${index}`, 'grammar', sentence)
+        )
+      ];
+    });
+    const reference = (lesson.reference ?? []).flatMap((block, blockIndex): Card[] => {
+      const id = `r${blockIndex}:`;
+
+      if (block.kind === 'vocab') {
+        return block.items.map(wordCard('reference', id));
+      }
+
+      if (block.kind === 'list') {
+        return block.rows.flatMap((row, index) =>
+          row.jp && !row.number
+            ? [
+                plain(`${id}${index}`, 'reference', {
+                  jp: row.jp,
+                  ruby: row.ruby,
+                  meaning: row.meaning
+                })
+              ]
+            : []
+        );
+      }
+
+      if (block.kind === 'table') {
+        return block.rows.flatMap((row, rowIndex) =>
+          [row.country, row.person, ...row.languages].map((cell, index) =>
+            plain(`${id}${rowIndex}.${index}`, 'reference', {
+              // A cell's `speech` is what the site reads, so it names the clip too.
+              jp: cell.speech ?? cell.jp,
+              ruby: cell.speech ? undefined : cell.ruby,
+              meaning: cell.meaning ?? { en: '', vi: '' }
+            })
+          )
+        );
+      }
+
+      return [];
+    });
+    const conversation = (lesson.conversation ?? []).flatMap((scene) => {
+      const voices = conversationVoices(scene.speakers, scene.lines);
+
+      return scene.lines.map((line, index) =>
+        sentenceCard(
+          `${lesson.number}:${scene.id}:${index}`,
+          'conversation',
+          lesson.number,
+          line,
+          voices.get(line.speakerId) ?? VOICEVOX_VOCAB_SPEAKER
+        )
+      );
+    });
+
+    return [...vocab, ...grammar, ...conversation, ...reference].filter((card) =>
+      kinds.has(card.kind)
+    );
+  });
+}
+
+/** Every clip is brought to this mean volume, so short phrases (9歳です) are not quieter... */
+const TARGET_MEAN_DB = -20;
+/** ...as long as the loudest sample stays under this. */
+const MAX_PEAK_DB = -1;
+/**
+ * Part of the cache key: bump it when the encoding changes, so the next run makes every clip
+ * again. 2: loudness normalized.
+ */
+const ENCODE_VERSION = 2;
+
+/** Gain in dB that brings the clip's mean volume to TARGET_MEAN_DB without clipping. */
+function normalizeGain(wavPath: string): number {
+  // volumedetect reports on stderr.
+  const { stderr } = spawnSync(
+    ffmpegInstaller.path,
+    ['-hide_banner', '-i', wavPath, '-af', 'volumedetect', '-f', 'null', '-'],
+    { encoding: 'utf8' }
+  );
+  const read = (name: string) => Number(new RegExp(`${name}: (-?[\\d.]+) dB`).exec(stderr)?.[1]);
+  const mean = read('mean_volume');
+  const peak = read('max_volume');
+
+  if (!Number.isFinite(mean) || !Number.isFinite(peak)) {
+    return 0;
+  }
+
+  return Math.min(TARGET_MEAN_DB - mean, MAX_PEAK_DB - peak);
+}
+
+/** Encodes to a `.part` file and renames it, so a run stopped midway never leaves a file that looks done. */
+function encodeM4a(wav: ArrayBuffer, outPath: string) {
+  const wavPath = `${outPath}.wav`;
+  const partPath = `${outPath}.part`;
+
+  writeFileSync(wavPath, Buffer.from(wav));
+  const gain = normalizeGain(wavPath);
+
+  execFileSync(
+    ffmpegInstaller.path,
+    [
+      '-y',
+      '-loglevel',
+      'error',
+      '-i',
+      wavPath,
+      '-af',
+      `volume=${gain.toFixed(2)}dB`,
+      '-ac',
+      '1',
+      '-c:a',
+      'aac',
+      '-b:a',
+      '48k',
+      '-f',
+      'mp4',
+      partPath
+    ],
+    { stdio: 'inherit' }
+  );
+  renameSync(partPath, outPath);
+  rmSync(wavPath);
+}
+
+/**
+ * What an earlier run decided for a card, keyed by file + text + expected reading + speed:
+ * a card whose key and file are both there is skipped without asking the engine again.
+ */
+type CacheEntry = { spoken: string; engineReading?: string };
+
+const cachePath = () => join(outDir, 'cache.json');
+
+function readCache(): Record<string, CacheEntry> {
+  return existsSync(cachePath())
+    ? (JSON.parse(readFileSync(cachePath(), 'utf8')) as Record<string, CacheEntry>)
+    : {};
+}
+
+const writeCache = (cache: Record<string, CacheEntry>) =>
+  writeFileSync(cachePath(), `${JSON.stringify(cache, null, 2)}\n`);
+
+const escapeHtml = (text: string) => text.replace(/[&<>"]/g, (char) => `&#${char.charCodeAt(0)};`);
+
+function writePreview(entries: ManifestEntry[], title: string, fileName: string) {
+  const rows = entries
+    .map(
+      (entry) => `<tr${entry.engineReading ? ' class="fallback"' : ''}>
+  <td>${entry.lesson}</td>
+  <td class="jp">${escapeHtml(entry.kanji ?? '')}</td>
+  <td class="jp">${escapeHtml(entry.kana)}</td>
+  <td>${escapeHtml(entry.meaning)}</td>
+  <td><audio controls preload="none" src="${entry.file}"></audio></td>
+  <td><button data-text="${escapeHtml(entry.expected)}">Web Speech</button></td>
+  <td class="jp">${entry.engineReading ? `kana (engine: ${escapeHtml(toHiragana(entry.engineReading))})` : ''}</td>
+</tr>`
+    )
+    .join('\n');
+
+  writeFileSync(
+    join(outDir, fileName),
+    `<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>${escapeHtml(title)}</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 24px; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border-bottom: 1px solid #ddd; padding: 6px 8px; text-align: left; vertical-align: middle; }
+  .jp { font-size: 1.125rem; }
+  .fallback { background: #fff4e5; }
+  audio { height: 32px; }
+</style>
+</head>
+<body>
+<h1>${escapeHtml(title)}</h1>
+<p>${entries.length} card. Orange rows: the engine read the kanji differently from our kana, so the kana was spoken instead.</p>
+<table>
+<thead><tr><th>Bài</th><th>Kanji</th><th>Kana</th><th>Nghĩa</th><th>VOICEVOX</th><th>Trình duyệt</th><th>Ghi chú</th></tr></thead>
+<tbody>
+${rows}
+</tbody>
+</table>
+<script>
+  document.addEventListener('click', (event) => {
+    const text = event.target.dataset && event.target.dataset.text;
+    if (!text) return;
+    speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = 'ja-JP';
+    speechSynthesis.speak(utterance);
+  });
+</script>
+</body>
+</html>
+`
+  );
+}
+
+async function listSpeakers() {
+  const speakers = await engine<Speaker[]>('/speakers');
+
+  for (const speaker of speakers) {
+    console.log(
+      `${speaker.name}: ${speaker.styles.map((style) => `${style.id} ${style.name}`).join(', ')}`
+    );
+  }
+}
+
+const SAMPLE_TEXT = 'はじめまして。わたしは ミラーです。これは 日本語の 本です。';
+
+/** One clip of the same sentence per voice style, on `voicevox-out/samples.html`. */
+async function makeSamples(speed: number, allStyles: boolean) {
+  const speakers = await engine<Speaker[]>('/speakers');
+  const sections: string[] = [];
+
+  mkdirSync(join(outDir, 'samples'), { recursive: true });
+
+  for (const speaker of speakers) {
+    const rows: string[] = [];
+
+    // The first style is each character's base voice (ノーマル / ふつう).
+    for (const style of allStyles ? speaker.styles : speaker.styles.slice(0, 1)) {
+      const file = `samples/${style.id}-${speed}.m4a`;
+      const outPath = join(outDir, file);
+
+      const label = `<span><b>${style.id}</b> ${escapeHtml(style.name)}</span>`;
+
+      try {
+        if (!existsSync(outPath)) {
+          const query = await audioQuery(SAMPLE_TEXT, style.id);
+
+          query.speedScale = speed;
+          const wav = await engine<ArrayBuffer>(`/synthesis?speaker=${style.id}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(query)
+          });
+
+          encodeM4a(wav, outPath);
+        }
+      } catch (error) {
+        // One voice failing (a model the engine cannot load) should not stop the others.
+        console.warn(`${style.id}\t${speaker.name} ${style.name}\tFAILED: ${String(error)}`);
+        rows.push(`<div class="style">${label}<span class="failed">engine lỗi</span></div>`);
+        continue;
+      }
+
+      console.log(`${style.id}\t${speaker.name} ${style.name}`);
+      rows.push(
+        `<div class="style">${label}<audio controls preload="none" src="${file}"></audio></div>`
+      );
+    }
+
+    sections.push(`<section><h2>${escapeHtml(speaker.name)}</h2>${rows.join('')}</section>`);
+  }
+
+  writeFileSync(
+    join(outDir, 'samples.html'),
+    `<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>VOICEVOX - giọng mẫu</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 24px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
+  section { box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15); border-radius: 8px; padding: 12px 16px; }
+  h2 { font-size: 1.125rem; margin: 0 0 8px; }
+  .failed { color: #c62828; }
+  .style { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 0; }
+  audio { height: 32px; }
+</style>
+</head>
+<body>
+<h1>VOICEVOX - giọng mẫu</h1>
+<p class="jp">${escapeHtml(SAMPLE_TEXT)}</p>
+<p>Số in đậm là ID giọng, dùng với <code>--speaker</code>. Tốc độ ${speed}.</p>
+<div class="grid">
+${sections.join('\n')}
+</div>
+</body>
+</html>
+`
+  );
+  console.log('Open voicevox-out/samples.html');
+}
+
+async function main() {
+  if (hasFlag('list-speakers')) {
+    await listSpeakers();
+
+    return;
+  }
+
+  if (hasFlag('samples')) {
+    await makeSamples(Number(argValue('speed', '1')), hasFlag('all-styles'));
+
+    return;
+  }
+
+  const level = argValue('level', 'n5');
+  const from = Number(argValue('from', '1'));
+  const to = Number(argValue('to', '5'));
+  const speed = Number(argValue('speed', '1'));
+  const limit = Number(argValue('limit', '0'));
+  const kindArg = argValue('kinds', CARD_KINDS.join(','));
+  const kinds = new Set(kindArg.split(',') as CardKind[]);
+
+  for (const kind of kinds) {
+    if (!CARD_KINDS.includes(kind)) {
+      throw new Error(`Unknown kind "${kind}": use ${CARD_KINDS.join(', ')}`);
+    }
+  }
+
+  const allCards = collectCards(level, from, to, kinds);
+  // The settings menu plays this sentence when a voice or speed is picked.
+  const sampleCard: Card = {
+    id: 'sample',
+    kind: 'vocab',
+    lesson: 0,
+    kana: AUDIO_SAMPLE_TEXT,
+    meaning: 'Câu nghe thử trong cài đặt',
+    text: AUDIO_SAMPLE_TEXT,
+    expected: AUDIO_SAMPLE_TEXT,
+    siteText: AUDIO_SAMPLE_TEXT,
+    voice: VOICEVOX_VOCAB_SPEAKER
+  };
+  const cards = [sampleCard, ...(limit > 0 ? allCards.slice(0, limit) : allCards)];
+
+  if (hasFlag('check-particles')) {
+    let suspects = 0;
+
+    for (const card of cards) {
+      const query = await audioQuery(card.text, card.voice);
+      const phrases = particleSuspects(query, card.text);
+      const reading = readingOf(query);
+      // A word read with は / へ as ワ / エ: the clip is remade from katakana on the next run.
+      const wordMisread =
+        card.word &&
+        card.expected !== '' &&
+        soundKey(reading, false) !== soundKey(card.expected, false) &&
+        soundKey(reading) === soundKey(card.expected);
+
+      if (phrases.length > 0 || wordMisread) {
+        suspects++;
+        console.log(`${card.id}\t${card.text}\t${wordMisread ? reading : phrases.join(' / ')}`);
+      }
+    }
+    console.log(`${cards.length} cards checked, ${suspects} may misread は / へ`);
+
+    return;
+  }
+
+  if (hasFlag('dry-run')) {
+    for (const card of cards) {
+      console.log(`${card.id}\tv${card.voice}\t${card.text}\t${card.expected}`);
+    }
+    console.log(`${cards.length} cards`);
+
+    return;
+  }
+
+  const version = await engine<string>('/version').catch(() => {
+    throw new Error(`VOICEVOX engine not reachable at ${ENGINE}. Open the VOICEVOX app first.`);
+  });
+
+  console.log(`VOICEVOX ${version}, speed ${speed}, ${cards.length} cards (${kindArg})`);
+  mkdirSync(outDir, { recursive: true });
+
+  const entries: ManifestEntry[] = [];
+  const cache = readCache();
+  let made = 0;
+
+  /** Clips made or kept in this run, by file: two cards the site speaks the same way share one. */
+  const byFile = new Map<string, ManifestEntry>();
+  let shared = 0;
+
+  for (const card of cards) {
+    // Named after the text the site passes to `speakJapanese`, so the player can find it.
+    const speaker = card.voice;
+    const file = `audio/${voicevoxAudioPath(card.siteText, speaker)}`;
+    const outPath = join(outDir, file);
+    const sibling = byFile.get(file);
+
+    if (sibling) {
+      entries.push({ ...card, file, spoken: sibling.spoken, engineReading: sibling.engineReading });
+      if (sibling.text !== card.text) {
+        shared++;
+        console.warn(
+          `${card.id}\t${card.text} shares the clip of ${sibling.id} ${sibling.text} (both spoken as ${card.siteText})`
+        );
+      }
+      continue;
+    }
+
+    const cacheKey = `${file}|${card.text}|${card.expected}|${speed}|e${ENCODE_VERSION}`;
+    const cached = cache[cacheKey];
+
+    if (cached && existsSync(outPath)) {
+      const entry = { ...card, ...cached, file };
+
+      entries.push(entry);
+      byFile.set(file, entry);
+      continue;
+    }
+
+    let spoken = card.text;
+    let query = await audioQuery(spoken, speaker);
+    const reading = readingOf(query);
+    // Sentences with no full kana spelling (digits, Latin, a kanji without ruby) skip the check.
+    const engineReading =
+      card.expected === '' || soundKey(reading, !card.word) === soundKey(card.expected, !card.word)
+        ? undefined
+        : reading;
+
+    if (engineReading && spoken !== (card.fallback ?? card.expected)) {
+      spoken = card.fallback ?? card.expected;
+      query = await audioQuery(spoken, speaker);
+    }
+
+    for (const phrase of particleSuspects(query, spoken)) {
+      console.warn(`${card.id}\t${spoken}\tparticle read as written? ${phrase}`);
+    }
+
+    // Not in the cache (new card, changed text or another speed): (re)make the clip.
+    mkdirSync(dirname(outPath), { recursive: true });
+    query.speedScale = speed;
+    const wav = await engine<ArrayBuffer>(`/synthesis?speaker=${speaker}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(query)
+    });
+
+    encodeM4a(wav, outPath);
+    made++;
+
+    const entry = { ...card, file, spoken, engineReading };
+
+    entries.push(entry);
+    byFile.set(file, entry);
+    cache[cacheKey] = { spoken, engineReading };
+    writeCache(cache);
+    console.log(`${card.id}\t${spoken}${engineReading ? `\t(engine read ${reading})` : ''}`);
+  }
+
+  const runName = `${level}-${from}-${to}${limit > 0 ? `-first${limit}` : ''}-${[...kinds].join('-')}-x${speed}`;
+
+  writeFileSync(join(outDir, `${runName}.json`), `${JSON.stringify(entries, null, 2)}\n`);
+  writePreview(
+    entries,
+    `VOICEVOX ${level.toUpperCase()} bài ${from}-${to} (${kindArg}, tốc độ ${speed})`,
+    `${runName}.html`
+  );
+
+  const fallbacks = entries.filter((entry) => entry.engineReading).length;
+
+  console.log(
+    `Done: ${made} new files, ${byFile.size - made} already there, ${shared} cards sharing another card's clip, ${fallbacks} read from kana. Open voicevox-out/${runName}.html`
+  );
+}
+
+main().catch((error: unknown) => {
+  console.error(error instanceof Error ? error.message : error);
+  process.exit(1);
+});

@@ -15,6 +15,7 @@ import {
   Stack,
   Typography
 } from '@mui/material';
+import { AUDIO_SAMPLE_TEXT, VOICEVOX_VOICE_ID } from '@/constants/voicevox.ts';
 import { hoverFillNoneSx } from '@/theme/hover.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
@@ -30,9 +31,9 @@ import {
   subscribeVoices,
   useSpeechSupported
 } from '@/utils/speech.ts';
+import { isVoicevoxAudioAvailable } from '@/utils/voicevox-audio.ts';
 
 const SPEED_OPTIONS = [0.6, 0.75, 0.9, 1, 1.15];
-const SAMPLE_TEXT = 'こんにちは。はじめまして。';
 
 const CHECKBOX_LABEL_SX = {
   mx: 0,
@@ -74,18 +75,24 @@ export function AppSettings() {
   };
 
   const handleVoiceChange = (uri: string) => {
-    setVoiceURI(uri);
-    setPreferredVoiceURI(uri || null);
-    speakJapanese(SAMPLE_TEXT);
+    // VOICEVOX is the default, so picking it clears the stored browser voice.
+    const stored = uri === VOICEVOX_VOICE_ID ? '' : uri;
+
+    setVoiceURI(stored);
+    setPreferredVoiceURI(stored || null);
+    speakJapanese(AUDIO_SAMPLE_TEXT);
   };
 
   const handleRateChange = (value: number) => {
     setRate(value);
     setSpeechRate(value);
-    speakJapanese(SAMPLE_TEXT, value);
+    speakJapanese(AUDIO_SAMPLE_TEXT, value);
   };
 
-  const defaultVoiceURI = getDefaultJapaneseVoice(voices)?.voiceURI ?? '';
+  const voicevoxAvailable = isVoicevoxAudioAvailable();
+  const defaultVoiceURI = voicevoxAvailable
+    ? VOICEVOX_VOICE_ID
+    : (getDefaultJapaneseVoice(voices)?.voiceURI ?? '');
   const selectedVoice = voices.some((voice) => voice.voiceURI === voiceURI)
     ? voiceURI
     : defaultVoiceURI;
@@ -226,7 +233,11 @@ export function AppSettings() {
             <>
               <Divider />
               <Stack spacing={1.5}>
-                <FormControl size="small" fullWidth disabled={voices.length === 0}>
+                <FormControl
+                  size="small"
+                  fullWidth
+                  disabled={!voicevoxAvailable && voices.length === 0}
+                >
                   <InputLabel id="app-settings-voice-label">{t('audio.voice')}</InputLabel>
                   <Select
                     labelId="app-settings-voice-label"
@@ -234,7 +245,10 @@ export function AppSettings() {
                     value={selectedVoice}
                     onChange={(event) => handleVoiceChange(String(event.target.value))}
                   >
-                    <MenuItem value="">{t('audio.auto')}</MenuItem>
+                    {voicevoxAvailable && (
+                      <MenuItem value={VOICEVOX_VOICE_ID}>{t('audio.voicevox')}</MenuItem>
+                    )}
+                    {!voicevoxAvailable && <MenuItem value="">{t('audio.auto')}</MenuItem>}
                     {voices.map((voice) => (
                       <MenuItem key={voice.voiceURI} value={voice.voiceURI}>
                         {voice.name}
@@ -259,7 +273,7 @@ export function AppSettings() {
                   </Select>
                 </FormControl>
 
-                {voices.length === 0 && (
+                {!voicevoxAvailable && voices.length === 0 && (
                   <Typography color="text.secondary">{t('audio.noVoices')}</Typography>
                 )}
               </Stack>

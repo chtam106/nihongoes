@@ -417,8 +417,8 @@ export const n4Lesson35: Lesson = {
       id: 'conv-lesson35-ski',
       title: { en: 'Planning a ski trip', vi: 'Lên kế hoạch đi trượt tuyết' },
       speakers: [
-        { id: 'thawaphon', name: 'タワポン' },
-        { id: 'suzuki', name: '鈴木' }
+        { id: 'thawaphon', name: 'タワポン', gender: 'male' },
+        { id: 'suzuki', name: '鈴木', gender: 'male' }
       ],
       lines: [
         {

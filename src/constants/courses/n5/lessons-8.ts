@@ -475,8 +475,8 @@ export const n5Lesson8: Lesson = {
       id: 'conv-lesson8-life-in-japan',
       title: { en: 'Life in Japan', vi: 'Cuộc sống ở Nhật' },
       speakers: [
-        { id: 'yuki', name: 'ユキ' },
-        { id: 'tom', name: 'トム' }
+        { id: 'yuki', name: 'ユキ', gender: 'female' },
+        { id: 'tom', name: 'トム', gender: 'male' }
       ],
       lines: [
         {
@@ -527,8 +527,8 @@ export const n5Lesson8: Lesson = {
       id: 'conv-lesson8-coffee',
       title: { en: 'Offering coffee', vi: 'Mời cà phê' },
       speakers: [
-        { id: 'mai', name: 'マイ' },
-        { id: 'alex', name: 'アレックス' }
+        { id: 'mai', name: 'マイ', gender: 'female' },
+        { id: 'alex', name: 'アレックス', gender: 'male' }
       ],
       lines: [
         {
@@ -562,9 +562,9 @@ export const n5Lesson8: Lesson = {
       id: 'conv-lesson8-leaving',
       title: { en: 'Time to leave', vi: 'Đã đến lúc về' },
       speakers: [
-        { id: 'lin', name: 'リン' },
-        { id: 'ken', name: 'ケン' },
-        { id: 'yuki', name: 'ユキ' }
+        { id: 'lin', name: 'リン', gender: 'female' },
+        { id: 'ken', name: 'ケン', gender: 'male' },
+        { id: 'yuki', name: 'ユキ', gender: 'female' }
       ],
       lines: [
         {

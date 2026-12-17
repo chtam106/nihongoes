@@ -458,8 +458,8 @@ export const n4Lesson30: Lesson = {
       id: 'conv-lesson30-emergency-bag',
       title: { en: 'I need an emergency bag too', vi: 'Tôi cũng cần túi khẩn cấp' },
       speakers: [
-        { id: 'miller', name: 'ミラー' },
-        { id: 'suzuki', name: '鈴木' }
+        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'suzuki', name: '鈴木', gender: 'male' }
       ],
       lines: [
         {

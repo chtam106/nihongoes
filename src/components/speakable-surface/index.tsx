@@ -17,6 +17,8 @@ type SpeakableSurfaceProps = {
   askText?: string;
   /** What the surface says about askText (meaning, Hán-Việt), for ChatGPT to compare. */
   askContext?: AskContext;
+  /** VOICEVOX voice of the clip (a dialogue speaker); defaults to the vocab voice. */
+  voice?: number;
   children: ReactNode;
 };
 
@@ -30,13 +32,17 @@ export function SpeakableSurface({
   sx,
   askText,
   askContext,
+  voice,
   children
 }: SpeakableSurfaceProps) {
   const { t } = useTranslation();
   const canSpeak = useSpeechEnabled();
   const spokenText = formatJapaneseDisplay(text);
   const sxOverrides = Array.isArray(sx) ? sx : [sx];
-  const handleSpeak = useCallback(() => speakJapanese(spokenText), [spokenText]);
+  const handleSpeak = useCallback(
+    () => speakJapanese(spokenText, undefined, voice),
+    [spokenText, voice]
+  );
   const speechClick = useSpeechClickHandler(handleSpeak);
 
   return (
@@ -53,7 +59,7 @@ export function SpeakableSurface({
           ? (event) => {
               if (event.key === 'Enter' || event.key === ' ') {
                 event.preventDefault();
-                speakJapanese(spokenText);
+                speakJapanese(spokenText, undefined, voice);
               }
             }
           : undefined

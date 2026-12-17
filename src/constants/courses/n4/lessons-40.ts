@@ -437,8 +437,8 @@ export const n4Lesson40: Lesson = {
       id: 'conv-lesson40-hans',
       title: { en: 'How is Hans at school?', vi: 'Hans ở trường thế nào?' },
       speakers: [
-        { id: 'klara', name: 'クララ' },
-        { id: 'ito', name: '伊藤先生' }
+        { id: 'klara', name: 'クララ', gender: 'female' },
+        { id: 'ito', name: '伊藤先生', gender: 'female' }
       ],
       lines: [
         {

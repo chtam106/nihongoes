@@ -432,8 +432,8 @@ export const n4Lesson37: Lesson = {
       id: 'conv-lesson37-kinkakuji',
       title: { en: 'Visiting Kinkakuji', vi: 'Tham quan Kinkakuji' },
       speakers: [
-        { id: 'guide', name: 'ガイド' },
-        { id: 'karina', name: 'カリナ' }
+        { id: 'guide', name: 'ガイド', gender: 'female' },
+        { id: 'karina', name: 'カリナ', gender: 'female' }
       ],
       lines: [
         {

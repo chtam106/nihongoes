@@ -378,9 +378,9 @@ export const n5Lesson17: Lesson = {
       id: 'conv-lesson17-doctor',
       title: { en: 'At the clinic', vi: 'Ở phòng khám' },
       speakers: [
-        { id: 'nurse', name: '看護師' },
-        { id: 'miller', name: 'ミラー' },
-        { id: 'doctor', name: '先生' }
+        { id: 'nurse', name: '看護師', gender: 'female' },
+        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'doctor', name: '先生', gender: 'male' }
       ],
       lines: [
         {
@@ -475,8 +475,8 @@ export const n5Lesson17: Lesson = {
       id: 'conv-lesson17-office',
       title: { en: 'Rules at work', vi: 'Quy định ở công ty' },
       speakers: [
-        { id: 'boss', name: '課長' },
-        { id: 'miller', name: 'ミラー' }
+        { id: 'boss', name: '課長', gender: 'male' },
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {
@@ -536,8 +536,8 @@ export const n5Lesson17: Lesson = {
       id: 'conv-lesson17-worry',
       title: { en: 'Do not worry', vi: 'Đừng lo' },
       speakers: [
-        { id: 'yamada', name: '山田' },
-        { id: 'lin', name: 'リン' }
+        { id: 'yamada', name: '山田', gender: 'male' },
+        { id: 'lin', name: 'リン', gender: 'female' }
       ],
       lines: [
         {

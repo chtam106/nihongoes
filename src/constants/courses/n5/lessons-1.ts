@@ -326,11 +326,13 @@ export const n5Lesson1: Lesson = {
       speakers: [
         {
           id: 'alex',
-          name: 'アレックス'
+          name: 'アレックス',
+          gender: 'male'
         },
         {
           id: 'yamada',
-          name: 'やまだ'
+          name: 'やまだ',
+          gender: 'male'
         }
       ],
       lines: [
@@ -392,11 +394,13 @@ export const n5Lesson1: Lesson = {
       speakers: [
         {
           id: 'alex',
-          name: 'アレックス'
+          name: 'アレックス',
+          gender: 'male'
         },
         {
           id: 'maria',
-          name: 'マリア'
+          name: 'マリア',
+          gender: 'female'
         }
       ],
       lines: [
@@ -479,15 +483,18 @@ export const n5Lesson1: Lesson = {
       speakers: [
         {
           id: 'maria',
-          name: 'マリア'
+          name: 'マリア',
+          gender: 'female'
         },
         {
           id: 'alex',
-          name: 'アレックス'
+          name: 'アレックス',
+          gender: 'male'
         },
         {
           id: 'yuki',
-          name: 'ゆき'
+          name: 'ゆき',
+          gender: 'female'
         }
       ],
       lines: [

@@ -501,8 +501,8 @@ export const n4Lesson33: Lesson = {
       id: 'conv-lesson33-parking',
       title: { en: 'What does this kanji mean?', vi: 'Chữ Hán này nghĩa là gì?' },
       speakers: [
-        { id: 'watt', name: 'ワット' },
-        { id: 'staff', name: '大学職員' }
+        { id: 'watt', name: 'ワット', gender: 'male' },
+        { id: 'staff', name: '大学職員', gender: 'female' }
       ],
       lines: [
         {

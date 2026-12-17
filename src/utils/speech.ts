@@ -6,6 +6,7 @@ import {
   type PointerEvent as ReactPointerEvent
 } from 'react';
 import { storageKey } from '@/constants/site.ts';
+import { VOICEVOX_VOCAB_SPEAKER, VOICEVOX_VOICE_ID } from '@/constants/voicevox.ts';
 import { spokenJapanese } from '@/utils/japanese-display.ts';
 import { stopKanaAudio } from '@/utils/kana-audio.ts';
 import {
@@ -14,6 +15,11 @@ import {
   writeStorageItem
 } from '@/utils/use-persistent-state.ts';
 import { readUserPreferences, useUserPreferences } from '@/utils/user-preferences.ts';
+import {
+  isVoicevoxAudioAvailable,
+  playVoicevoxAudio,
+  stopVoicevoxAudio
+} from '@/utils/voicevox-audio.ts';
 
 const VOICE_STORAGE_KEY = storageKey('VOICE');
 const RATE_STORAGE_KEY = storageKey('RATE');
@@ -111,12 +117,42 @@ function resolveVoice(): SpeechSynthesisVoice | undefined {
   );
 }
 
-export function speakJapanese(text: string, rate = getSpeechRate()): void {
-  if (!isSpeechSupported() || !readUserPreferences().allowTts) {
+/** VOICEVOX clips are served and the learner has not picked a browser voice instead. */
+export function isVoicevoxSelected(): boolean {
+  const preferred = getPreferredVoiceURI();
+
+  return isVoicevoxAudioAvailable() && (preferred === null || preferred === VOICEVOX_VOICE_ID);
+}
+
+export function speakJapanese(
+  text: string,
+  rate = getSpeechRate(),
+  voice = VOICEVOX_VOCAB_SPEAKER
+): void {
+  if (typeof window === 'undefined' || !readUserPreferences().allowTts) {
     return;
   }
 
-  window.speechSynthesis.cancel();
+  stopVoicevoxAudio();
+
+  if (isSpeechSupported()) {
+    window.speechSynthesis.cancel();
+  }
+
+  if (isVoicevoxSelected()) {
+    // A text with no clip yet falls back to the browser voice.
+    playVoicevoxAudio(text, rate, voice, () => speakWithBrowser(text, rate));
+
+    return;
+  }
+
+  speakWithBrowser(text, rate);
+}
+
+function speakWithBrowser(text: string, rate: number): void {
+  if (!isSpeechSupported()) {
+    return;
+  }
 
   const utterance = new SpeechSynthesisUtterance(spokenJapanese(text));
   utterance.lang = 'ja-JP';
@@ -145,6 +181,7 @@ export function subscribeVoices(callback: () => void): () => void {
 
 export function cancelSpeech(): void {
   stopKanaAudio();
+  stopVoicevoxAudio();
 
   if (isSpeechSupported()) {
     window.speechSynthesis.cancel();

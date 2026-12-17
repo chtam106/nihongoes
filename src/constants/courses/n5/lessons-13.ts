@@ -317,9 +317,9 @@ export const n5Lesson13: Lesson = {
       id: 'conv-lesson13-lunch',
       title: { en: 'Lunch at Tsuru-ya', vi: 'Ăn trưa ở Tsuru-ya' },
       speakers: [
-        { id: 'yamada', name: '山田' },
-        { id: 'miller', name: 'ミラー' },
-        { id: 'staff', name: '店員' }
+        { id: 'yamada', name: '山田', gender: 'male' },
+        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'staff', name: '店員', gender: 'female' }
       ],
       lines: [
         {
@@ -465,8 +465,8 @@ export const n5Lesson13: Lesson = {
       id: 'conv-lesson13-weekend',
       title: { en: 'Weekend plans', vi: 'Kế hoạch cuối tuần' },
       speakers: [
-        { id: 'yuki', name: 'ユキ' },
-        { id: 'tom', name: 'トム' }
+        { id: 'yuki', name: 'ユキ', gender: 'female' },
+        { id: 'tom', name: 'トム', gender: 'male' }
       ],
       lines: [
         {
@@ -533,8 +533,8 @@ export const n5Lesson13: Lesson = {
       id: 'conv-lesson13-thirsty',
       title: { en: 'After a long meeting', vi: 'Sau cuộc họp dài' },
       speakers: [
-        { id: 'lin', name: 'リン' },
-        { id: 'ken', name: 'ケン' }
+        { id: 'lin', name: 'リン', gender: 'female' },
+        { id: 'ken', name: 'ケン', gender: 'male' }
       ],
       lines: [
         {

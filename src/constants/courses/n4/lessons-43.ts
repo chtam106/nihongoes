@@ -239,8 +239,8 @@ export const n4Lesson43: Lesson = {
       id: 'conv-lesson43-hans',
       title: { en: 'Every day looks fun', vi: 'Hàng ngày có vẻ vui lắm' },
       speakers: [
-        { id: 'hayashi', name: '林' },
-        { id: 'schmidt', name: 'シュミット' }
+        { id: 'hayashi', name: '林', gender: 'female' },
+        { id: 'schmidt', name: 'シュミット', gender: 'male' }
       ],
       lines: [
         {

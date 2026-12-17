@@ -382,9 +382,9 @@ export const n4Lesson47: Lesson = {
       id: 'conv-lesson47-engagement',
       title: { en: 'I hear she got engaged', vi: 'Nghe nói chị ấy đính hôn' },
       speakers: [
-        { id: 'watanabe', name: '渡辺' },
-        { id: 'takahashi', name: '高橋' },
-        { id: 'hayashi', name: '林' }
+        { id: 'watanabe', name: '渡辺', gender: 'female' },
+        { id: 'takahashi', name: '高橋', gender: 'male' },
+        { id: 'hayashi', name: '林', gender: 'female' }
       ],
       lines: [
         {

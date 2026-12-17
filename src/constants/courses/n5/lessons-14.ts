@@ -408,8 +408,8 @@ export const n5Lesson14: Lesson = {
       id: 'conv-lesson14-taxi',
       title: { en: 'Taxi to Midoricho', vi: 'Taxi đến Midoricho' },
       speakers: [
-        { id: 'karina', name: 'カリナ' },
-        { id: 'driver', name: '運転手' }
+        { id: 'karina', name: 'カリナ', gender: 'female' },
+        { id: 'driver', name: '運転手', gender: 'male' }
       ],
       lines: [
         {
@@ -520,8 +520,8 @@ export const n5Lesson14: Lesson = {
       id: 'conv-lesson14-office',
       title: { en: 'On the phone', vi: 'Đang gọi điện' },
       speakers: [
-        { id: 'sato', name: '佐藤' },
-        { id: 'colleague', name: '同僚' }
+        { id: 'sato', name: '佐藤', gender: 'female' },
+        { id: 'colleague', name: '同僚', gender: 'male' }
       ],
       lines: [
         {
@@ -569,8 +569,8 @@ export const n5Lesson14: Lesson = {
       id: 'conv-lesson14-help',
       title: { en: 'At the station', vi: 'Ở nhà ga' },
       speakers: [
-        { id: 'lin', name: 'リン' },
-        { id: 'ken', name: 'ケン' }
+        { id: 'lin', name: 'リン', gender: 'female' },
+        { id: 'ken', name: 'ケン', gender: 'male' }
       ],
       lines: [
         {

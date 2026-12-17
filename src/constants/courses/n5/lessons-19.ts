@@ -260,9 +260,9 @@ export const n5Lesson19: Lesson = {
       id: 'conv-lesson19-diet',
       title: { en: 'Starting a diet tomorrow', vi: 'Bắt đầu ăn kiêng từ ngày mai' },
       speakers: [
-        { id: 'group', name: 'みんな' },
-        { id: 'matsumoto', name: '松本' },
-        { id: 'maria', name: 'マリア' }
+        { id: 'group', name: 'みんな', gender: 'male' },
+        { id: 'matsumoto', name: '松本', gender: 'female' },
+        { id: 'maria', name: 'マリア', gender: 'female' }
       ],
       lines: [
         {
@@ -362,8 +362,8 @@ export const n5Lesson19: Lesson = {
       id: 'conv-lesson19-sumou',
       title: { en: 'Have you seen sumo?', vi: 'Anh đã xem vật Sumo chưa?' },
       speakers: [
-        { id: 'kim', name: 'キム' },
-        { id: 'miller', name: 'ミラー' }
+        { id: 'kim', name: 'キム', gender: 'female' },
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {

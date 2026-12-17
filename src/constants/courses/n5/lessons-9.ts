@@ -482,8 +482,8 @@ export const n5Lesson9: Lesson = {
       id: 'conv-lesson9-concert',
       title: { en: 'Concert invitation', vi: 'Mời đi hòa nhạc' },
       speakers: [
-        { id: 'tom', name: 'トム' },
-        { id: 'yuki', name: 'ユキ' }
+        { id: 'tom', name: 'トム', gender: 'male' },
+        { id: 'yuki', name: 'ユキ', gender: 'female' }
       ],
       lines: [
         {
@@ -582,8 +582,8 @@ export const n5Lesson9: Lesson = {
       id: 'conv-lesson9-hobbies',
       title: { en: 'Sports and music', vi: 'Thể thao và âm nhạc' },
       speakers: [
-        { id: 'ken', name: 'ケン' },
-        { id: 'lin', name: 'リン' }
+        { id: 'ken', name: 'ケン', gender: 'male' },
+        { id: 'lin', name: 'リン', gender: 'female' }
       ],
       lines: [
         {
@@ -633,8 +633,8 @@ export const n5Lesson9: Lesson = {
       id: 'conv-lesson9-skills',
       title: { en: 'Drawing and kanji', vi: 'Vẽ và chữ Hán' },
       speakers: [
-        { id: 'mai', name: 'マイ' },
-        { id: 'alex', name: 'アレックス' }
+        { id: 'mai', name: 'マイ', gender: 'female' },
+        { id: 'alex', name: 'アレックス', gender: 'male' }
       ],
       lines: [
         {

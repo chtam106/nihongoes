@@ -269,8 +269,8 @@ export const n5Lesson18: Lesson = {
       id: 'conv-lesson18-hobby',
       title: { en: 'What is your hobby?', vi: 'Sở thích của anh là gì?' },
       speakers: [
-        { id: 'yamada', name: '山田' },
-        { id: 'santos', name: 'サントス' }
+        { id: 'yamada', name: '山田', gender: 'male' },
+        { id: 'santos', name: 'サントス', gender: 'male' }
       ],
       lines: [
         {
@@ -400,8 +400,8 @@ export const n5Lesson18: Lesson = {
       id: 'conv-lesson18-ability',
       title: { en: 'Can you drive?', vi: 'Anh biết lái xe không?' },
       speakers: [
-        { id: 'lin', name: 'リン' },
-        { id: 'miller', name: 'ミラー' }
+        { id: 'lin', name: 'リン', gender: 'female' },
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {
@@ -471,8 +471,8 @@ export const n5Lesson18: Lesson = {
       id: 'conv-lesson18-diary',
       title: { en: 'Before bed', vi: 'Trước khi đi ngủ' },
       speakers: [
-        { id: 'kim', name: 'キム' },
-        { id: 'sato', name: '佐藤' }
+        { id: 'kim', name: 'キム', gender: 'female' },
+        { id: 'sato', name: '佐藤', gender: 'female' }
       ],
       lines: [
         {

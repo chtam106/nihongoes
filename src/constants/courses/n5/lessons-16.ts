@@ -458,8 +458,8 @@ export const n5Lesson16: Lesson = {
       id: 'conv-lesson16-atm',
       title: { en: 'At the ATM', vi: 'Ở máy ATM' },
       speakers: [
-        { id: 'miller', name: 'ミラー' },
-        { id: 'staff', name: '店員' }
+        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'staff', name: '店員', gender: 'female' }
       ],
       lines: [
         {
@@ -561,8 +561,8 @@ export const n5Lesson16: Lesson = {
       id: 'conv-lesson16-bus',
       title: { en: 'Which bus to take', vi: 'Đi xe buýt nào' },
       speakers: [
-        { id: 'lin', name: 'リン' },
-        { id: 'passerby', name: '通行人' }
+        { id: 'lin', name: 'リン', gender: 'female' },
+        { id: 'passerby', name: '通行人', gender: 'male' }
       ],
       lines: [
         {
@@ -656,8 +656,8 @@ export const n5Lesson16: Lesson = {
       id: 'conv-lesson16-praise',
       title: { en: 'After the festival', vi: 'Sau lễ hội' },
       speakers: [
-        { id: 'yuki', name: 'ユキ' },
-        { id: 'tom', name: 'トム' }
+        { id: 'yuki', name: 'ユキ', gender: 'female' },
+        { id: 'tom', name: 'トム', gender: 'male' }
       ],
       lines: [
         {
