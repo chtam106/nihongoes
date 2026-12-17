@@ -25,9 +25,17 @@ const CONVERSATION_VOICES: Record<ConversationSpeaker['gender'], number[]> = {
 /** A grammar mini dialogue (question, then answer): the asker is a man, the one answering a woman. */
 const MINI_DIALOGUE_VOICES = [13, 30];
 
-/** Credit line for every VOICEVOX voice the site uses. */
-export const VOICEVOX_CREDIT =
-  'VOICEVOX:No.7, VOICEVOX:冥鳴ひまり, VOICEVOX:春日部つむぎ, VOICEVOX:青山龍星, VOICEVOX:玄野武宏, VOICEVOX:剣崎雌雄';
+/** Every VOICEVOX voice the site uses, credited in the footer as `VOICEVOX: name, ...`. */
+export const VOICEVOX_CREDIT_NAMES = [
+  'No.7',
+  '冥鳴ひまり',
+  '春日部つむぎ',
+  '青山龍星',
+  '玄野武宏',
+  '剣崎雌雄'
+];
+
+export const VOICEVOX_SITE_URL = 'https://voicevox.hiroshiba.jp/';
 
 /** The voice of each speaker in a scene: first woman to speak 30, second 14, first man 13, ... */
 export function conversationVoices(
@@ -59,12 +67,6 @@ export function conversationVoices(
 export function miniDialogueVoice(index: number): number {
   return MINI_DIALOGUE_VOICES[index % MINI_DIALOGUE_VOICES.length];
 }
-
-/** The voice setting's value for VOICEVOX; it is also the default when no voice is stored. */
-export const VOICEVOX_VOICE_ID = 'voicevox';
-
-/** Played when a voice or speed is picked in the settings; the generator always makes its clip. */
-export const AUDIO_SAMPLE_TEXT = 'こんにちは。はじめまして。';
 
 /** cyrb53: a fast 53-bit string hash, the same in the browser and in Node. */
 function cyrb53(text: string): number {

@@ -5,15 +5,9 @@ import {
   type MouseEvent as ReactMouseEvent,
   type PointerEvent as ReactPointerEvent
 } from 'react';
-import { storageKey } from '@/constants/site.ts';
-import { VOICEVOX_VOCAB_SPEAKER, VOICEVOX_VOICE_ID } from '@/constants/voicevox.ts';
+import { VOICEVOX_VOCAB_SPEAKER } from '@/constants/voicevox.ts';
 import { spokenJapanese } from '@/utils/japanese-display.ts';
 import { stopKanaAudio } from '@/utils/kana-audio.ts';
-import {
-  readStorageItem,
-  removeStorageItem,
-  writeStorageItem
-} from '@/utils/use-persistent-state.ts';
 import { readUserPreferences, useUserPreferences } from '@/utils/user-preferences.ts';
 import {
   isVoicevoxAudioAvailable,
@@ -21,9 +15,8 @@ import {
   stopVoicevoxAudio
 } from '@/utils/voicevox-audio.ts';
 
-const VOICE_STORAGE_KEY = storageKey('VOICE');
-const RATE_STORAGE_KEY = storageKey('RATE');
-const DEFAULT_RATE = 0.9;
+/** Web Speech rate for text with no VOICEVOX clip; VOICEVOX clips play at their own speed. */
+const BROWSER_RATE = 0.9;
 
 export function isSpeechSupported(): boolean {
   return typeof window !== 'undefined' && 'speechSynthesis' in window;
@@ -60,44 +53,6 @@ export function getJapaneseVoices(): SpeechSynthesisVoice[] {
     .sort((a, b) => a.name.localeCompare(b.name));
 }
 
-export function getPreferredVoiceURI(): string | null {
-  if (typeof window === 'undefined') {
-    return null;
-  }
-
-  return readStorageItem(VOICE_STORAGE_KEY);
-}
-
-export function setPreferredVoiceURI(voiceURI: string | null): void {
-  if (typeof window === 'undefined') {
-    return;
-  }
-
-  if (voiceURI) {
-    writeStorageItem(VOICE_STORAGE_KEY, voiceURI);
-  } else {
-    removeStorageItem(VOICE_STORAGE_KEY);
-  }
-}
-
-export function getSpeechRate(): number {
-  if (typeof window === 'undefined') {
-    return DEFAULT_RATE;
-  }
-
-  const stored = Number(readStorageItem(RATE_STORAGE_KEY));
-
-  return Number.isFinite(stored) && stored > 0 ? stored : DEFAULT_RATE;
-}
-
-export function setSpeechRate(rate: number): void {
-  if (typeof window === 'undefined') {
-    return;
-  }
-
-  writeStorageItem(RATE_STORAGE_KEY, String(rate));
-}
-
 export function getDefaultJapaneseVoice(
   voices: SpeechSynthesisVoice[] = getJapaneseVoices()
 ): SpeechSynthesisVoice | undefined {
@@ -107,28 +62,11 @@ export function getDefaultJapaneseVoice(
   return oren ?? voices[0];
 }
 
-function resolveVoice(): SpeechSynthesisVoice | undefined {
-  const voices = getJapaneseVoices();
-  const preferred = getPreferredVoiceURI();
-
-  return (
-    (preferred ? voices.find((voice) => voice.voiceURI === preferred) : undefined) ??
-    getDefaultJapaneseVoice(voices)
-  );
-}
-
-/** VOICEVOX clips are served and the learner has not picked a browser voice instead. */
-export function isVoicevoxSelected(): boolean {
-  const preferred = getPreferredVoiceURI();
-
-  return isVoicevoxAudioAvailable() && (preferred === null || preferred === VOICEVOX_VOICE_ID);
-}
-
-export function speakJapanese(
-  text: string,
-  rate = getSpeechRate(),
-  voice = VOICEVOX_VOCAB_SPEAKER
-): void {
+/**
+ * Speaks `text`: the VOICEVOX clip in `voice` when clips are served, else (or when the clip is
+ * missing) the browser's Japanese voice.
+ */
+export function speakJapanese(text: string, voice = VOICEVOX_VOCAB_SPEAKER): void {
   if (typeof window === 'undefined' || !readUserPreferences().allowTts) {
     return;
   }
@@ -139,44 +77,32 @@ export function speakJapanese(
     window.speechSynthesis.cancel();
   }
 
-  if (isVoicevoxSelected()) {
+  if (isVoicevoxAudioAvailable()) {
     // A text with no clip yet falls back to the browser voice.
-    playVoicevoxAudio(text, rate, voice, () => speakWithBrowser(text, rate));
+    playVoicevoxAudio(text, voice, () => speakWithBrowser(text));
 
     return;
   }
 
-  speakWithBrowser(text, rate);
+  speakWithBrowser(text);
 }
 
-function speakWithBrowser(text: string, rate: number): void {
+function speakWithBrowser(text: string): void {
   if (!isSpeechSupported()) {
     return;
   }
 
   const utterance = new SpeechSynthesisUtterance(spokenJapanese(text));
   utterance.lang = 'ja-JP';
-  utterance.rate = rate;
+  utterance.rate = BROWSER_RATE;
 
-  const voice = resolveVoice();
+  const voice = getDefaultJapaneseVoice();
 
   if (voice) {
     utterance.voice = voice;
   }
 
   window.speechSynthesis.speak(utterance);
-}
-
-export function subscribeVoices(callback: () => void): () => void {
-  if (!isSpeechSupported()) {
-    return () => {};
-  }
-
-  window.speechSynthesis.addEventListener('voiceschanged', callback);
-
-  return () => {
-    window.speechSynthesis.removeEventListener('voiceschanged', callback);
-  };
 }
 
 export function cancelSpeech(): void {

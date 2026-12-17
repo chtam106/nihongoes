@@ -1,7 +1,7 @@
 import type { TranslationTree } from '@/types/i18n.ts';
 import { common } from './common.ts';
+import { credits } from './credits.ts';
 import { errorBoundary } from './error-boundary.ts';
-import { audio } from './audio.ts';
 import { seo } from './seo.ts';
 import { language } from './language.ts';
 import { nav } from './nav.ts';
@@ -21,8 +21,8 @@ import { particlePractice } from './particle-practice.ts';
 /** English messages, composed from one file per namespace (page/feature). */
 export const enMessages = {
   common,
+  credits,
   errorBoundary,
-  audio,
   settings,
   seo,
   language,

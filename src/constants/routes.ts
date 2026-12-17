@@ -16,6 +16,7 @@ type RouteNode = string | { readonly [key: string]: RouteNode };
 export const routes = {
   home: '/',
   privacy: '/privacy',
+  credits: '/credits',
   vocabulary: VOCABULARY_PATH,
   flashcards: FLASHCARDS_PATH,
   review: REVIEW_PATH,

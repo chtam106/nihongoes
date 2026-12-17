@@ -15,6 +15,10 @@ export const seo = {
     title: 'Flashcards',
     description: 'Collection flashcard từ vựng lưu trên trình duyệt.'
   },
+  credits: {
+    title: 'Ghi công',
+    description: 'Phần mềm và giọng đọc tạo nên âm thanh tiếng Nhật trên Nihongoes.'
+  },
   privacy: {
     title: 'Quyền riêng tư',
     description: 'Nihongoes dùng Google Drive để lưu collection flashcard như thế nào.'

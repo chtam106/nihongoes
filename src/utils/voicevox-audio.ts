@@ -19,12 +19,7 @@ export function stopVoicevoxAudio(): void {
  * Plays the pre-generated VOICEVOX clip for `text`. When there is none (404, decode error),
  * remembers it and calls `onMissing`, so the caller can speak with Web Speech instead.
  */
-export function playVoicevoxAudio(
-  text: string,
-  rate: number,
-  voice: number,
-  onMissing: () => void
-): void {
+export function playVoicevoxAudio(text: string, voice: number, onMissing: () => void): void {
   const path = voicevoxAudioPath(text, voice);
 
   stopVoicevoxAudio();
@@ -52,10 +47,6 @@ export function playVoicevoxAudio(
 
   audio.onerror = fail;
   audio.src = `${VOICEVOX_AUDIO_BASE_URL}/${path}`;
-  // Loading a new source resets playbackRate to defaultPlaybackRate, so set both.
-  audio.defaultPlaybackRate = rate;
-  audio.playbackRate = rate;
-  audio.preservesPitch = true;
   audio.play().catch((error: unknown) => {
     const name = error instanceof DOMException ? error.name : '';
 

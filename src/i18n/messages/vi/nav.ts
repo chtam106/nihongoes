@@ -17,6 +17,7 @@ export const nav = {
     writing: 'Luyện viết kana',
     sentence: 'Phiên âm câu',
     practice: 'Luyện tập',
+    credits: 'Ghi công',
     privacy: 'Quyền riêng tư',
     radicals: 'Bộ thủ'
   },
