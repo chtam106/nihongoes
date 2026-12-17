@@ -1,6 +1,7 @@
 'use client';
 
 import { Box, Typography } from '@mui/material';
+import { WordKanjiGlossList } from '@/components/kanji-gloss';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { VocabHeadword } from '@/components/vocab-headword';
 import type { FlashcardCardType } from '@/constants/flashcards/collections.ts';
@@ -45,6 +46,7 @@ export function VocabCardGrid({ cards, locale }: VocabCardGridProps) {
             <Typography variant="body2" sx={{ mt: 0.5 }}>
               {card.item.meaning[locale]}
             </Typography>
+            <WordKanjiGlossList word={card.item.kanji} />
           </SpeakableSurface>
         </SaveableCard>
       ))}

@@ -767,8 +767,7 @@ export function FlashcardStage({
       toggle: () => onFrontChange(front === 'meaning' ? 'ja' : 'meaning')
     },
     autoSpeak: { on: autoSpeak, toggle: () => setAutoSpeak(!autoSpeak) },
-    outsideOnCard: true,
-    noReviewToggle: browseOnly
+    outsideOnCard: true
   };
 
   return (

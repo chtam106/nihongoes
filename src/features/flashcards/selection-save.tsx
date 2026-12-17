@@ -9,16 +9,7 @@ import {
 } from 'react';
 import CheckOutlined from '@mui/icons-material/CheckOutlined';
 import OpenInNewOutlined from '@mui/icons-material/OpenInNewOutlined';
-import {
-  Button,
-  Dialog,
-  DialogActions,
-  DialogContent,
-  DialogContentText,
-  DialogTitle,
-  Menu,
-  MenuItem
-} from '@mui/material';
+import { Menu, MenuItem } from '@mui/material';
 import {
   clipCard,
   clipPhrase,
@@ -44,8 +35,6 @@ import {
   STUDY_MENU_EVENT,
   type StudyMenuRequest
 } from '@/features/flashcards/study-menu.ts';
-import { notifyReviewRemoved } from '@/features/flashcards/review-toast.tsx';
-import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { copyToClipboard } from '@/utils/clipboard.ts';
@@ -143,7 +132,6 @@ const STUDY_MENU_ITEM_SX = {
 
 export function SelectionSave() {
   const { locale, t } = useTranslation();
-  const { store: reviews, add: addToReview, remove: removeFromReview } = useFlashcardReviews();
   const [store, setStore] = usePersistentState(
     FLASHCARD_COLLECTIONS_KEY,
     EMPTY_FLASHCARD_STORE,
@@ -153,7 +141,6 @@ export function SelectionSave() {
   const [meaning, setMeaning] = useState('');
   const [savedCard, setSavedCard] = useState<FlashcardCard | null>(null);
   const [menu, setMenu] = useState<StudyMenuRequest | null>(null);
-  const [confirmRemoveId, setConfirmRemoveId] = useState<string | null>(null);
   const requestId = useRef(0);
   const meaningEdited = useRef(false);
   const clip = clipCard(phrase, meaning);
@@ -330,35 +317,6 @@ export function SelectionSave() {
     }
   };
 
-  /** Adds the card to the review list, or takes it off when it is already there. */
-  const toggleReviewFromMenu = () => {
-    const card = menu?.card;
-
-    setMenu(null);
-
-    if (!card) {
-      return;
-    }
-
-    if (card.id in reviews.cards) {
-      setConfirmRemoveId(card.id);
-      return;
-    }
-
-    addToReview(card.id);
-  };
-
-  const confirmRemove = () => {
-    const id = confirmRemoveId;
-
-    setConfirmRemoveId(null);
-
-    if (id) {
-      removeFromReview(id);
-      notifyReviewRemoved(1);
-    }
-  };
-
   const removeFromCollection = () => {
     const request = menu;
 
@@ -406,14 +364,6 @@ export function SelectionSave() {
   };
 
   const activeCard = savedCard ?? clip;
-  // Only a real card can join the review list; selected text is not a card yet, and a
-  // collection page (browsing only) leaves the item out.
-  const menuCard =
-    menu?.card && !menu.noReviewToggle && flashcardCard(menu.card.id, menu.card.type)
-      ? menu.card
-      : undefined;
-  const menuCardOnList = Boolean(menuCard && menuCard.id in reviews.cards);
-
   // A right-click while the menu is open lands on its invisible backdrop, which would
   // show the browser menu. Pass it on to whatever is under the pointer instead, so
   // the menu opens again there (or just closes when nothing there has a menu).
@@ -512,11 +462,6 @@ export function SelectionSave() {
               {t('flashcards.contextRemoveFromCollection')}
             </MenuItem>
           )}
-          {menuCard && (
-            <MenuItem onClick={toggleReviewFromMenu} sx={STUDY_MENU_ITEM_SX}>
-              {menuCardOnList ? t('flashcards.reviewRemove') : t('flashcards.reviewAdd')}
-            </MenuItem>
-          )}
           {!menu.outsideOnCard && (
             <>
               <MenuItem
@@ -553,30 +498,6 @@ export function SelectionSave() {
           )}
         </Menu>
       )}
-      <Dialog
-        open={confirmRemoveId !== null}
-        onClose={() => setConfirmRemoveId(null)}
-        maxWidth="xs"
-        fullWidth
-      >
-        <DialogTitle sx={{ fontWeight: 600 }}>{t('flashcards.reviewRemoveOneTitle')}</DialogTitle>
-        <DialogContent>
-          <DialogContentText>{t('flashcards.reviewRemoveOneBody')}</DialogContentText>
-        </DialogContent>
-        <DialogActions sx={{ px: 3, pb: 2 }}>
-          <Button onClick={() => setConfirmRemoveId(null)} sx={{ textTransform: 'none' }}>
-            {t('flashcards.cancel')}
-          </Button>
-          <Button
-            variant="contained"
-            color="error"
-            onClick={confirmRemove}
-            sx={{ textTransform: 'none' }}
-          >
-            {t('flashcards.reviewRemoveConfirm')}
-          </Button>
-        </DialogActions>
-      </Dialog>
       <SaveToCollectionDialogView
         open={dialogOpen}
         cards={dialogCards}

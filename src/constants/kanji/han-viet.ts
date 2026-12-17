@@ -1,8 +1,15 @@
-import type { KanjiExample, KanjiLesson, KanjiReadingPart } from '@/types/kanji.ts';
+import type {
+  Bilingual,
+  KanjiExample,
+  KanjiExampleKanji,
+  KanjiLesson,
+  KanjiReadingPart
+} from '@/types/kanji.ts';
 
 /**
  * Hán-Việt for kanji that appear in example words but have no card of their
- * own (every kanji card already stores its Hán-Việt in `meaning.vi`).
+ * own, or that only course vocabulary uses (every kanji card already stores its
+ * Hán-Việt in `meaning.vi`).
  */
 const EXTRA_HAN_VIET: Record<string, string> = {
   吊: 'điếu',
@@ -36,7 +43,20 @@ const EXTRA_HAN_VIET: Record<string, string> = {
   剽: 'phiêu',
   苟: 'cẩu',
   饉: 'cận',
-  祚: 'tộ'
+  祚: 'tộ',
+  伊: 'y',
+  祇: 'kỳ',
+  苑: 'uyển',
+  咳: 'khái',
+  嘘: 'hư',
+  熨: 'uất',
+  彦: 'ngạn',
+  碗: 'oản',
+  牡: 'mẫu',
+  炒: 'sao',
+  諺: 'ngạn',
+  鼠: 'thử',
+  叶: 'hiệp'
 };
 
 /**
@@ -52,12 +72,6 @@ const WORD_HAN_VIET: Record<string, string> = {
   適当: 'thích đáng',
   妥当: 'thỏa đáng'
 };
-
-/**
- * Words read with an on reading the kanji card does not list (a customary
- * reading such as 憧 どう or 融通 ずう), so they keep their Hán-Việt.
- */
-const ON_READING_WORDS = new Set(['憧憬', '嗚咽', '須要', '較差', '融通']);
 
 /**
  * Kanji with more than one Hán-Việt reading: pick one from the kana the
@@ -95,81 +109,6 @@ function hanVietOfMeaning(vi: string): string | null {
   return index === -1 ? null : vi.slice(0, index).trim();
 }
 
-/** Katakana to hiragana. */
-function toHiragana(text: string): string {
-  return text.replace(/[\u30a1-\u30f6]/g, (char) => String.fromCharCode(char.charCodeAt(0) - 0x60));
-}
-
-const VOICED: Record<string, string> = {
-  が: 'か',
-  ぎ: 'き',
-  ぐ: 'く',
-  げ: 'け',
-  ご: 'こ',
-  ざ: 'さ',
-  じ: 'し',
-  ず: 'す',
-  ぜ: 'せ',
-  ぞ: 'そ',
-  だ: 'た',
-  ぢ: 'ち',
-  づ: 'つ',
-  で: 'て',
-  ど: 'と',
-  ば: 'は',
-  び: 'ひ',
-  ぶ: 'ふ',
-  べ: 'へ',
-  ぼ: 'ほ',
-  ぱ: 'は',
-  ぴ: 'ひ',
-  ぷ: 'ふ',
-  ぺ: 'へ',
-  ぽ: 'ほ'
-};
-
-/** な-row kana to the vowel it starts with after ん (天皇 のう, 反応 のう). */
-const LINKED: Record<string, string> = { な: 'あ', に: 'い', ぬ: 'う', ね: 'え', の: 'お' };
-
-/**
- * Whether a kanji's kana in a word is one of its on readings, allowing the
- * usual sound changes: a voiced first kana (会社 しゃ, 一本 ぽん), a vowel
- * linked to the ん before it (天皇 のう), and a final つ / く / き / ち that
- * becomes っ (学校 がっ, 一緒 いっ).
- */
-function isOnReading(reading: string, onyomi: string[], afterN: boolean): boolean {
-  const first = reading.charAt(0);
-  const rest = reading.slice(1);
-  const forms = [
-    reading,
-    (VOICED[first] ?? first) + rest,
-    afterN ? (LINKED[first] ?? first) + rest : reading
-  ];
-
-  return onyomi.some((on) =>
-    forms.some(
-      (form) =>
-        form === on ||
-        (form.endsWith('っ') && /[つくきち]$/.test(on) && form.slice(0, -1) === on.slice(0, -1))
-    )
-  );
-}
-
-/** Every carded kanji's on readings in hiragana. */
-export function buildOnyomiMap(lessons: KanjiLesson[]): Map<string, string[]> {
-  const map = new Map<string, string[]>();
-
-  for (const lesson of lessons) {
-    for (const entry of lesson.kanji) {
-      if (!map.has(entry.char)) {
-        map.set(entry.char, entry.onyomi.map(toHiragana));
-      }
-    }
-  }
-
-  return map;
-}
-
 /** Every kanji's Hán-Việt, from the kanji cards plus `EXTRA_HAN_VIET`. */
 export function buildHanVietMap(lessons: KanjiLesson[]): Map<string, string> {
   const map = new Map<string, string>(Object.entries(EXTRA_HAN_VIET));
@@ -187,18 +126,60 @@ export function buildHanVietMap(lessons: KanjiLesson[]): Map<string, string> {
   return map;
 }
 
+/** Every carded kanji's meaning (the first card wins when a kanji has two). */
+export function buildMeaningMap(lessons: KanjiLesson[]): Map<string, Bilingual> {
+  const map = new Map<string, Bilingual>();
+
+  for (const lesson of lessons) {
+    for (const entry of lesson.kanji) {
+      if (!map.has(entry.char)) {
+        map.set(entry.char, entry.meaning);
+      }
+    }
+  }
+
+  return map;
+}
+
+/**
+ * The kanji of an example word other than the card's own, in surface order
+ * without repeats (々 is skipped), each with its Hán-Việt and card meaning.
+ */
+export function exampleOtherKanji(
+  example: KanjiExample,
+  own: string,
+  hanVietMap: Map<string, string>,
+  meanings: Map<string, Bilingual>
+): KanjiExampleKanji[] {
+  const seen = new Set([own]);
+  const result: KanjiExampleKanji[] = [];
+
+  for (const char of example.parts.map((part) => part.text).join('')) {
+    if (char === '々' || !HAN.test(char) || seen.has(char)) {
+      continue;
+    }
+    seen.add(char);
+    const hanViet = hanVietMap.get(char);
+    const meaning = meanings.get(char);
+
+    result.push({
+      char,
+      ...(hanViet ? { hanViet } : {}),
+      ...(meaning ? { meaning } : {})
+    });
+  }
+
+  return result;
+}
+
 /**
  * The Hán-Việt of an example word, one syllable per kanji in surface order
- * (kana is skipped, 々 repeats the kanji before it). Null when the word has no
- * kanji, one of its kanji has no known Hán-Việt, or one of its kanji is not
- * read with an on reading: a native word (手紙 てがみ, 気持ち きもち) or a
- * whole-word reading (今日 きょう) is not a Hán-Việt word.
+ * (々 repeats the kanji before it), whatever the kanji are read as: 一人
+ * ひとり is `nhất nhân`, 今日 きょう `kim nhật` (per the user's choice). Null
+ * when the word is not kanji only (気持ち, 大きい) or one of its kanji has no
+ * known Hán-Việt.
  */
-export function exampleHanViet(
-  example: KanjiExample,
-  map: Map<string, string>,
-  onyomi: Map<string, string[]>
-): string | null {
+export function exampleHanViet(example: KanjiExample, map: Map<string, string>): string | null {
   if (example.hanViet) {
     return example.hanViet;
   }
@@ -210,22 +191,17 @@ export function exampleHanViet(
     return override;
   }
 
-  const kanjiCount = [...word].filter((char) => HAN.test(char) || char === '々').length;
+  const chars = [...word];
+
+  if (chars.length === 0 || !chars.every((char) => HAN.test(char))) {
+    return null;
+  }
+
+  const kanjiCount = chars.length;
   const syllables: string[] = [];
   let seen = 0;
-  let before = '';
 
   for (const part of example.parts) {
-    const partKanji = [...part.text].filter((char) => HAN.test(char));
-    const ons = partKanji.length === 1 ? onyomi.get(partKanji[0]) : undefined;
-    const notOn = ons !== undefined && !isOnReading(part.reading, ons, before.endsWith('ん'));
-
-    if (!ON_READING_WORDS.has(word) && (partKanji.length > 1 || notOn)) {
-      return null;
-    }
-
-    before = part.reading;
-
     for (const char of part.text) {
       if (char === '々') {
         const previous = syllables[syllables.length - 1];
@@ -261,12 +237,13 @@ export function exampleHanViet(
 
 /**
  * Each lesson with `hanViet` filled in on every example word and every
- * component part that has one.
+ * component part that has one, and `otherKanji` on every example word that
+ * holds a kanji besides the card's own.
  */
 export function withHanViet(
   lessons: KanjiLesson[],
   map: Map<string, string>,
-  onyomi: Map<string, string[]>
+  meanings: Map<string, Bilingual>
 ) {
   return lessons.map((lesson) => ({
     ...lesson,
@@ -278,9 +255,14 @@ export function withHanViet(
         return hanViet && !part.hanViet ? { ...part, hanViet } : part;
       }),
       examples: entry.examples.map((example) => {
-        const hanViet = exampleHanViet(example, map, onyomi);
+        const hanViet = exampleHanViet(example, map);
+        const otherKanji = exampleOtherKanji(example, entry.char, map, meanings);
 
-        return hanViet ? { ...example, hanViet } : example;
+        return {
+          ...example,
+          ...(hanViet ? { hanViet } : {}),
+          ...(otherKanji.length > 0 ? { otherKanji } : {})
+        };
       })
     }))
   }));

@@ -14,6 +14,21 @@ export type KanjiReadingPart = {
   reading: string;
 };
 
+/**
+ * A kanji in an example word other than the card's own kanji (校 in 学校 on the
+ * 学 card), with its own card meaning so a learner can look it up.
+ */
+export type KanjiExampleKanji = {
+  char: string;
+  /** Hán-Việt of the kanji (lowercase), when known. */
+  hanViet?: string;
+  /** The kanji's card meaning (`meaning.vi` is `hán-việt - nghĩa`); missing for a kanji with no card. */
+  meaning?: Bilingual;
+};
+
+/** Kanji (char) to its Hán-Việt and card meaning, for the kanji a page's words use. */
+export type KanjiGlossMap = Record<string, KanjiExampleKanji>;
+
 /** A sample word illustrating one of a kanji's readings. */
 export type KanjiExample = {
   /** The word split into kanji/kana runs, each with its reading. */
@@ -25,6 +40,11 @@ export type KanjiExample = {
    * (`han-viet.ts`). Set it by hand only to override a wrong derived reading.
    */
   hanViet?: string;
+  /**
+   * The word's other kanji, in surface order without repeats. Leave it out in
+   * `lessons.ts`: `tracks.ts` fills it in at load time (`han-viet.ts`).
+   */
+  otherKanji?: KanjiExampleKanji[];
 };
 
 /**
