@@ -47,6 +47,7 @@ import { SpeakButton } from '@/components/speak-button';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { FLASHCARD_MAX_WIDTH, FLASHCARD_MIN_HEIGHT } from '@/theme/flashcard.ts';
+import { WordKanjiGlossList } from '@/components/kanji-gloss';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
@@ -418,6 +419,21 @@ export function FlipCard({
   const [ownFlipped, setOwnFlipped] = useState(false);
   const flipped = controlledFlipped ?? ownFlipped;
   const back: FlashcardFront = front === 'ja' ? 'meaning' : 'ja';
+  // A word with kanji lists them on its answer face; a phrase (per the user's choice), a lone kanji
+  // card and a word that is one kanji alone (三) do not, since the list would only repeat it.
+  const glossWord =
+    type === 'vocab' && item.kanji && [...item.kanji].length > 1 ? item.kanji : undefined;
+  const backFace = (
+    <FlashcardFace
+      item={item}
+      locale={locale}
+      side={back}
+      type={type}
+      grammar={grammar}
+      readingOnMeaningFace={readingOnMeaningFace}
+      kanjiWord={kanjiWord}
+    />
+  );
   // Anything that changes what a face shows, so it fits its text again.
   const fitKey = [
     locale,
@@ -559,15 +575,20 @@ export function FlipCard({
         ]}
       >
         <FitToCard fitKey={`${fitKey}|${back}|back`}>
-          <FlashcardFace
-            item={item}
-            locale={locale}
-            side={back}
-            type={type}
-            grammar={grammar}
-            readingOnMeaningFace={readingOnMeaningFace}
-            kanjiWord={kanjiWord}
-          />
+          {!glossWord && backFace}
+          {glossWord && (
+            // The answer face only: on the question face the kanji (or their Hán-Việt) would give it away.
+            <Box sx={{ width: '100%', minWidth: 0 }}>
+              {/* The Japanese face shrinks its word to fit, never the kanji list (the meaning face marks its own). */}
+              <Box
+                data-fit-text={back === 'ja' ? '' : undefined}
+                sx={{ width: '100%', minWidth: 0 }}
+              >
+                {backFace}
+              </Box>
+              <WordKanjiGlossList word={glossWord} flashcard />
+            </Box>
+          )}
         </FitToCard>
       </Paper>
     </Box>
