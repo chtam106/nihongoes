@@ -1691,7 +1691,7 @@ export const n5Lesson11: Lesson = {
           kana: 'オーストラリア',
           partOfSpeech: 'noun',
           romaji: 'Ōsutoraria',
-          meaning: { en: 'Australia', vi: 'Úc' }
+          meaning: { en: 'Australia', vi: 'Australia - Úc' }
         }
       ]
     }
