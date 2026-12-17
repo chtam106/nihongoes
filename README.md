@@ -4,7 +4,7 @@ A free Japanese learning app.
 
 **Live site: [nihongoes.com](https://nihongoes.com)**
 
-Bilingual content (English and Vietnamese), interactive exercises, recorded kana audio plus Web Speech API playback, and per-page pre-rendered content for SEO.
+Bilingual content (English and Vietnamese), interactive exercises, recorded kana audio, VOICEVOX voices for lesson Japanese (Web Speech API as fallback), and per-page pre-rendered content for SEO.
 
 ## Learning Tracks
 
@@ -29,10 +29,10 @@ Bilingual content (English and Vietnamese), interactive exercises, recorded kana
 - Grammar points with highlighted patterns and speakable examples
 - Per lesson: vocabulary quiz (match and multiple choice), grammar quiz, reading, and kanji writing
 - A vocabulary index per level, with printable duplex flashcards
-- Flashcard collections: add cards to a review list, then review them by spaced repetition on the daily review page (`/flashcards/review`)
+- Flashcard collections: add cards to a review list, then review them by spaced repetition on the daily review pages (`/review`)
 - N5 getting-started and reference pages (verb tables and appendix)
 - Show/hide translation and phonetics on example sentences
-- Alphabet audio is recorded; other Japanese text uses the Web Speech API (voice and speed are configurable)
+- Alphabet audio is recorded. Lesson Japanese (vocabulary, grammar examples, dialogues, reference tables) plays pre-made VOICEVOX clips, with a voice per conversation speaker; text without a clip uses the Web Speech API. Voices are credited on `/credits`
 
 ## Tech Stack
 
@@ -80,6 +80,9 @@ It opens `http://localhost:3000` in your browser (set `NO_OPEN=1` to skip).
 | `pnpm lighthouse:desktop` | Lighthouse desktop audit                    |
 | `pnpm storybook`          | Storybook dev server                        |
 | `pnpm download:audio`     | Download kana audio assets                  |
+| `pnpm voicevox:audio`     | Make VOICEVOX clips for lesson Japanese     |
+| `pnpm voicevox:upload`    | Upload new or changed clips to R2           |
+| `pnpm voicevox:serve`     | Serve the clips locally on port 5055        |
 
 ## Project Structure
 
@@ -170,6 +173,20 @@ The public privacy policy is `https://nihongoes.com/privacy`.
 Collections are saved in the browser. `/sync` connects Google Drive. Sync opens a dialog with three radio choices. Merge is selected by default. The other choices replace this browser with the Drive copy, or replace the Drive copy with this browser. The signed-in account email is shown inside the Sync button. The browser talks to Drive directly. There is no app backend.
 
 Set `NEXT_PUBLIC_GOOGLE_CLIENT_ID` to a Google OAuth web client, enable the Drive API, and add each site origin (`http://localhost:3000`, `https://stg.nihongoes.com`, and `https://nihongoes.com`) as an authorized JavaScript origin. Sign-in requests Drive app data (`drive.appdata`) and the account email (`userinfo.email`).
+
+### VOICEVOX audio (Cloudflare R2)
+
+Lesson audio is made ahead of time with a local [VOICEVOX](https://voicevox.hiroshiba.jp/) engine and served from the R2 bucket `nihongoes-audio` at `https://audio.nihongoes.com`. The site reads `NEXT_PUBLIC_VOICEVOX_AUDIO_URL`; when it is unset, or a clip is missing, it speaks with the Web Speech API. Each clip is named after the text it speaks (`v{voice}/{hash}.m4a`), so no manifest is needed.
+
+To add or refresh audio after a content change:
+
+1. Open the VOICEVOX app (its engine listens on `127.0.0.1:50021`).
+2. `pnpm voicevox:audio --level n5 --from 1 --to 25` (and `--level n4 --from 26 --to 50`). Clips go to the git-ignored `voicevox-out/`; unchanged clips are skipped.
+3. `pnpm voicevox:upload` sends new or changed clips. It needs `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` and `R2_BUCKET` in `.env.local` (an R2 Account API token with Object Read & Write on the bucket; see `.env.example`). Never put these on Vercel.
+
+To listen locally before uploading, run `pnpm voicevox:serve` and set `NEXT_PUBLIC_VOICEVOX_AUDIO_URL=http://localhost:5055` in `.env.local`. On Vercel, set it to `https://audio.nihongoes.com` and redeploy (it is read at build time).
+
+Cloudflare setup on `audio.nihongoes.com`: a Cache Rule makes the clips eligible for cache (Cloudflare does not cache `.m4a` by default), a custom WAF rule blocks requests whose referer is not `nihongoes.com`, and a rate limiting rule on `.m4a` paths limits each IP. The r2.dev URL is off.
 
 ## Error Monitoring (Sentry)
 

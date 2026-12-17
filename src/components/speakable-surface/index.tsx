@@ -39,10 +39,7 @@ export function SpeakableSurface({
   const canSpeak = useSpeechEnabled();
   const spokenText = formatJapaneseDisplay(text);
   const sxOverrides = Array.isArray(sx) ? sx : [sx];
-  const handleSpeak = useCallback(
-    () => speakJapanese(spokenText, undefined, voice),
-    [spokenText, voice]
-  );
+  const handleSpeak = useCallback(() => speakJapanese(spokenText, voice), [spokenText, voice]);
   const speechClick = useSpeechClickHandler(handleSpeak);
 
   return (
@@ -59,7 +56,7 @@ export function SpeakableSurface({
           ? (event) => {
               if (event.key === 'Enter' || event.key === ' ') {
                 event.preventDefault();
-                speakJapanese(spokenText, undefined, voice);
+                speakJapanese(spokenText, voice);
               }
             }
           : undefined

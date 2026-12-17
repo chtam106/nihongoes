@@ -3,12 +3,11 @@ import { storageKey } from '@/constants/site.ts';
 /**
  * Settings that travel in the Google Drive file next to the flashcards: the
  * header settings, the flashcard and review choices, and each exercise's saved
- * options. The voice stays per device (each device has its own voices), and so
- * do page state like the last page and the current lessons.
+ * options. Page state like the last page and the current lessons stays per
+ * browser.
  */
 export const SYNCED_SETTING_KEYS = [
   storageKey('USER_PREFERENCES'),
-  storageKey('RATE'),
   storageKey('FLASHCARD_COLLECTIONS_FRONT'),
   storageKey('SCRIPT_REVIEW_FRONT'),
   storageKey('FLASHCARD_AUTO_SPEAK'),

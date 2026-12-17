@@ -32,7 +32,6 @@ import { fileURLToPath } from 'node:url';
 import ffmpegInstaller from '@ffmpeg-installer/ffmpeg';
 import { getCourse, isCourseLevel } from '@/constants/courses';
 import {
-  AUDIO_SAMPLE_TEXT,
   conversationVoices,
   miniDialogueVoice,
   VOICEVOX_VOCAB_SPEAKER,
@@ -662,19 +661,7 @@ async function main() {
   }
 
   const allCards = collectCards(level, from, to, kinds);
-  // The settings menu plays this sentence when a voice or speed is picked.
-  const sampleCard: Card = {
-    id: 'sample',
-    kind: 'vocab',
-    lesson: 0,
-    kana: AUDIO_SAMPLE_TEXT,
-    meaning: 'Câu nghe thử trong cài đặt',
-    text: AUDIO_SAMPLE_TEXT,
-    expected: AUDIO_SAMPLE_TEXT,
-    siteText: AUDIO_SAMPLE_TEXT,
-    voice: VOICEVOX_VOCAB_SPEAKER
-  };
-  const cards = [sampleCard, ...(limit > 0 ? allCards.slice(0, limit) : allCards)];
+  const cards = limit > 0 ? allCards.slice(0, limit) : allCards;
 
   if (hasFlag('check-particles')) {
     let suspects = 0;
