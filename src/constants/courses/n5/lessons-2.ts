@@ -122,7 +122,7 @@ export const n5Lesson2: Lesson = {
       kana: 'カード',
       partOfSpeech: 'noun',
       romaji: 'kādo',
-      meaning: { en: 'card (credit card, etc.)', vi: 'thẻ (tín dụng), các' }
+      meaning: { en: 'card (credit card, etc.)', vi: 'thẻ (thẻ tín dụng, thẻ ngân hàng...)' }
     },
     {
       kana: 'テレホンカード',

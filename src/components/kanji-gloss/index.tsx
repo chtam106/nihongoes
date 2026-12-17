@@ -176,6 +176,8 @@ function KanjiGlossDetails({ char, meaning, large = false }: KanjiGlossDetailsPr
 
 type KanjiGlossListProps = {
   kanji: KanjiExampleKanji[];
+  /** On a flashcard's answer face: centered, with no dashed line (per the user's choice). */
+  flashcard?: boolean;
 };
 
 /**
@@ -184,7 +186,7 @@ type KanjiGlossListProps = {
  * kanji's own card meaning (not the word's); a click or tap opens it in a modal,
  * without speaking the word.
  */
-export function KanjiGlossList({ kanji }: KanjiGlossListProps) {
+export function KanjiGlossList({ kanji, flashcard = false }: KanjiGlossListProps) {
   const { locale } = useTranslation();
   const [open, setOpen] = useState<{ char: string; meaning: string } | null>(null);
 
@@ -197,11 +199,12 @@ export function KanjiGlossList({ kanji }: KanjiGlossListProps) {
       sx={{
         display: 'flex',
         flexWrap: 'wrap',
+        justifyContent: flashcard ? 'center' : 'flex-start',
         columnGap: 2,
         rowGap: 0.5,
-        mt: 1,
-        pt: 1,
-        borderTopWidth: 1,
+        mt: flashcard ? 1.5 : 1,
+        pt: flashcard ? 0 : 1,
+        borderTopWidth: flashcard ? 0 : 1,
         borderTopStyle: 'dashed',
         borderColor: 'divider'
       }}
@@ -251,7 +254,7 @@ export function KanjiGlossList({ kanji }: KanjiGlossListProps) {
   );
 }
 
-const KanjiGlossContext = createContext<KanjiGlossMap>({});
+const KanjiGlossContext = createContext<KanjiGlossMap | null>(null);
 
 type KanjiGlossProviderProps = {
   /** Hán-Việt and card meaning of the kanji the page's words use (from `kanjiGlossesFor`, server-side). */
@@ -269,16 +272,24 @@ const HAN = /\p{Script=Han}/u;
 type WordKanjiGlossListProps = {
   /** The word's kanji spelling (`先生`); kana is skipped. */
   word: string | undefined;
+  flashcard?: boolean;
 };
 
 /**
  * Every kanji of a course word (先 and 生 in 先生), in order without repeats,
- * looked up in the page's `KanjiGlossProvider`. Renders nothing without one.
+ * looked up in the page's `KanjiGlossProvider`. A kanji it does not know shows as
+ * its glyph alone, so the list is never missing one. Renders nothing without a provider.
  */
-export function WordKanjiGlossList({ word }: WordKanjiGlossListProps) {
+export function WordKanjiGlossList({ word, flashcard }: WordKanjiGlossListProps) {
   const glosses = useContext(KanjiGlossContext);
-  const chars = [...new Set([...(word ?? '')].filter((char) => char !== '々' && HAN.test(char)))];
-  const kanji = chars.flatMap((char) => (glosses[char] ? [glosses[char]] : []));
 
-  return <KanjiGlossList kanji={kanji} />;
+  if (!glosses) {
+    return null;
+  }
+
+  const chars = [...new Set([...(word ?? '')].filter((char) => char !== '々' && HAN.test(char)))];
+
+  return (
+    <KanjiGlossList kanji={chars.map((char) => glosses[char] ?? { char })} flashcard={flashcard} />
+  );
 }
