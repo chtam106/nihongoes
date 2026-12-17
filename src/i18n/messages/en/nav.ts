@@ -17,6 +17,7 @@ export const nav = {
     writing: 'Kana writing',
     sentence: 'Sentence romaji',
     practice: 'Practice',
+    credits: 'Credits',
     privacy: 'Privacy',
     radicals: 'Radicals'
   },

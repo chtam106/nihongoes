@@ -208,6 +208,8 @@ export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale):
     labels = [kind ? t(REVIEW_KIND_TITLE_KEYS[kind]) : t('flashcards.reviewTitle')];
   } else if (first === 'sync') {
     labels = [t('nav.pages.sync')];
+  } else if (first === 'credits') {
+    labels = [t('nav.pages.credits')];
   } else if (first === 'privacy') {
     labels = [t('nav.pages.privacy')];
   } else {

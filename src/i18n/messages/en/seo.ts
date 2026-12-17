@@ -15,6 +15,10 @@ export const seo = {
     title: 'Flashcards',
     description: 'Collections of vocabulary flashcards saved in your browser.'
   },
+  credits: {
+    title: 'Credits',
+    description: 'The software and voices behind the Japanese audio on Nihongoes.'
+  },
   privacy: {
     title: 'Privacy',
     description: 'How Nihongoes uses Google Drive to store your flashcard collections.'
