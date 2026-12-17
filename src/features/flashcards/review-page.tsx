@@ -1,6 +1,8 @@
 'use client';
 
 import { useState, useSyncExternalStore } from 'react';
+import { KanjiGlossProvider } from '@/components/kanji-gloss';
+import type { KanjiGlossMap } from '@/constants/kanji/index.ts';
 import EventNoteOutlined from '@mui/icons-material/EventNoteOutlined';
 import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
 import PlayArrowRounded from '@mui/icons-material/PlayArrowRounded';
@@ -67,6 +69,8 @@ type ReviewPageProps = {
   extraCards: readonly ResolvableFlashcard[];
   /** Cards added along with a card on import (a kanji's example words). */
   relatedCardIds?: Readonly<Record<string, readonly string[]>>;
+  /** Hán-Việt and meaning of the kanji in this page's words, for the answer face's kanji list (server-built). */
+  kanjiGlosses?: KanjiGlossMap;
 };
 
 type EmptyReviewListProps = {
@@ -162,11 +166,20 @@ export function dueReviewCards(
   return dueIds.flatMap((id) => byId.get(id) ?? []);
 }
 
-export function ReviewPage({ kind, defaults, extraCards, relatedCardIds }: ReviewPageProps) {
+export function ReviewPage({
+  kind,
+  defaults,
+  extraCards,
+  relatedCardIds,
+  kanjiGlosses
+}: ReviewPageProps) {
+  const review = <DailyReview kind={kind} relatedCardIds={relatedCardIds} />;
+
   return (
     <FlashcardDefaultsProvider defaults={defaults} extraCards={extraCards}>
       <SaveCardProvider>
-        <DailyReview kind={kind} relatedCardIds={relatedCardIds} />
+        {kanjiGlosses && <KanjiGlossProvider glosses={kanjiGlosses}>{review}</KanjiGlossProvider>}
+        {!kanjiGlosses && review}
       </SaveCardProvider>
     </FlashcardDefaultsProvider>
   );

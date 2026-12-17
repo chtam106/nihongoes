@@ -1,5 +1,6 @@
 import { Suspense } from 'react';
 import { routes } from '@/constants/routes.ts';
+import { kanjiGlossesFor } from '@/constants/kanji/tracks.ts';
 import { getKanjiGradeFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
 import { ReviewPage } from '@/features/flashcards/review-page.tsx';
@@ -25,6 +26,7 @@ export default function Page() {
         defaults={[...light.collections, ...kanji.collections]}
         extraCards={[...light.cards, ...kanji.cards, ...kanji.wordCards]}
         relatedCardIds={kanji.relatedCardIds}
+        kanjiGlosses={kanjiGlossesFor(kanji.wordCards.map((card) => card.item.kanji))}
       />
     </Suspense>
   );
