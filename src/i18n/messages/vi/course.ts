@@ -46,7 +46,6 @@ export const course = {
   vocabIndexCount: '{count} từ',
   vocabIndexFlashcardsProgress: '{current} / {total}',
   deckProgressLabel: 'Tiến độ',
-  vocabIndexFlashcardsDone: 'Đã hết {count} từ.',
   vocabIndexFlashcardsHint: 'Bấm vào card để lật mặt.',
   vocabIndexFlashcardsNext: 'Card tiếp theo',
   sentences: 'Viết câu',

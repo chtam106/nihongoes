@@ -47,7 +47,6 @@ export const course = {
   vocabIndexCount: '{count} words',
   vocabIndexFlashcardsProgress: '{current} / {total}',
   deckProgressLabel: 'Progress',
-  vocabIndexFlashcardsDone: 'You finished all {count} words.',
   vocabIndexFlashcardsHint: 'Tap the card to flip it.',
   vocabIndexFlashcardsNext: 'Next card',
   sentences: 'Sentence writing',
