@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useSyncExternalStore } from 'react';
+import { useMemo, useState, useSyncExternalStore } from 'react';
 import { useSearchParams } from 'next/navigation';
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
@@ -27,7 +27,7 @@ import {
   FlashcardDefaultsProvider,
   useFlashcardDefaults
 } from '@/features/flashcards/flashcard-defaults.tsx';
-import { VocabFlashcards } from '@/components/vocab-flashcards';
+import { ReviewSession } from '@/features/flashcards/review-session.tsx';
 import { SaveCardProvider } from '@/features/flashcards/save-card-gesture.tsx';
 import { useFlashcardCollections } from '@/features/flashcards/use-flashcard-collections.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -84,6 +84,9 @@ function CollectionStudy({ collectionId }: CollectionStudyProps) {
     () => (collection ? studyFlashcards(collection.cards, resolveCards) : []),
     [collection, resolveCards]
   );
+  // The current round: every card, or only the ones missed last round. A new key starts it over.
+  const [round, setRound] = useState<{ key: number; ids: string[] | null }>({ key: 0, ids: null });
+  const roundCards = round.ids ? cards.filter((card) => round.ids?.includes(card.id)) : cards;
   const { previous, next } = adjacentDefaultCollections(collections, collectionId, locale);
 
   return (
@@ -99,14 +102,20 @@ function CollectionStudy({ collectionId }: CollectionStudyProps) {
           </Typography>
         )}
         {collection && cards.length > 0 && ready && (
-          <VocabFlashcards
-            key={collection.id}
-            cards={cards}
+          // Got it / Not yet as on the review pages, but nothing goes on the review list.
+          <ReviewSession
+            key={`${collection.id}:${round.key}`}
+            cards={roundCards}
             locale={locale}
             front={front}
             onFrontChange={setFront}
-            collectionId={isDefaultCollectionId(collection.id) ? undefined : collection.id}
-            loop
+            defaultFront={DEFAULT_COLLECTION_FRONT}
+            onPracticeMissed={(ids) => setRound((previous) => ({ key: previous.key + 1, ids }))}
+            collection={{
+              collectionId: isDefaultCollectionId(collection.id) ? undefined : collection.id,
+              total: cards.length,
+              onRestartAll: () => setRound((previous) => ({ key: previous.key + 1, ids: null }))
+            }}
           />
         )}
         {!collection && ready && (

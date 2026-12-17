@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { getKanjiTrack, kanjiTracks } from './tracks.ts';
+import { getAllCourseLessons, lessonGlossWords } from '@/constants/courses/index.ts';
+import { getKanjiTrack, kanjiGlossesFor, kanjiTracks } from './tracks.ts';
 
 function exampleOf(track: string, char: string, word: string) {
   const entry = getKanjiTrack(track)
@@ -66,5 +67,29 @@ describe('example other kanji', () => {
         }
       }
     }
+  });
+});
+
+describe('word kanji list', () => {
+  it('has a meaning for every kanji of an example or course word (add one to EXTRA_KANJI_MEANINGS)', () => {
+    const words = [
+      ...kanjiTracks
+        .flatMap((track) => track.lessons.flatMap((lesson) => lesson.kanji))
+        .flatMap((entry) => entry.examples)
+        .map((example) => example.parts.map((part) => part.text).join('')),
+      ...getAllCourseLessons().flatMap(({ lesson }) => lessonGlossWords(lesson))
+    ];
+    const glosses = kanjiGlossesFor(words);
+    const missing = [
+      ...new Set(
+        words.flatMap((word) =>
+          [...(word ?? '')].filter(
+            (char) => char !== '々' && /\p{Script=Han}/u.test(char) && !glosses[char]?.meaning
+          )
+        )
+      )
+    ];
+
+    expect(missing).toEqual([]);
   });
 });
