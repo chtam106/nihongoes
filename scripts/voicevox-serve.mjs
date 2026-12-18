@@ -22,10 +22,36 @@ createServer((request, response) => {
     return;
   }
 
-  response.writeHead(200, {
+  const size = statSync(path).size;
+  const headers = {
     'Content-Type': 'audio/mp4',
-    'Content-Length': statSync(path).size,
+    'Accept-Ranges': 'bytes',
     'Cache-Control': 'no-cache'
-  });
+  };
+  // Byte ranges, as R2 serves them: without them the browser cannot seek in a clip, so a resumed
+  // clip (which steps back a little) would start over.
+  const range = /^bytes=(\d*)-(\d*)$/.exec(request.headers.range ?? '');
+
+  if (range && (range[1] || range[2])) {
+    const start = range[1] ? Number(range[1]) : Math.max(0, size - Number(range[2]));
+    const end = range[1] && range[2] ? Math.min(Number(range[2]), size - 1) : size - 1;
+
+    if (start > end || start >= size) {
+      response.writeHead(416, { 'Content-Range': `bytes */${size}` }).end();
+
+      return;
+    }
+
+    response.writeHead(206, {
+      ...headers,
+      'Content-Range': `bytes ${start}-${end}/${size}`,
+      'Content-Length': end - start + 1
+    });
+    createReadStream(path, { start, end }).pipe(response);
+
+    return;
+  }
+
+  response.writeHead(200, { ...headers, 'Content-Length': size });
   createReadStream(path).pipe(response);
 }).listen(port, () => console.log(`VOICEVOX clips on http://localhost:${port}`));

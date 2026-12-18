@@ -38,7 +38,12 @@ export function DialoguePlayButton({ status, onToggle }: DialoguePlayButtonProps
   );
 }
 
-/** The line being read aloud: a light sakura tint behind it. */
+/**
+ * The line being read aloud: a light sakura tint behind its text only, not the whole row (the box
+ * shrinks to the text; a wrapped line still fills the width it wraps at; per the user's choice).
+ */
 export const playingLineSx = {
-  bgcolor: (theme: Theme) => alpha(theme.palette.primary.main, 0.08)
+  bgcolor: (theme: Theme) => alpha(theme.palette.primary.main, 0.08),
+  width: 'fit-content',
+  maxWidth: '100%'
 };
