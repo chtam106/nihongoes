@@ -2,7 +2,13 @@ const JAPANESE_CHAR = /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/;
 
 /** Learner spacing: a run of spaces with the character before it and the one after it (if any). */
 const SPACE_RUN = /(\S?)[ \u3000]+(?=(\S?))/gu;
-const LATIN_LETTER = /^[A-Za-z]$/;
+/** A Latin letter, Vietnamese ones included (ể, đ): a space between two of them always stays. */
+const LATIN_LETTER = /^[A-Za-z\u00C0-\u1EF9]$/;
+/** Kana, kanji, Japanese punctuation and full-width forms. */
+const JAPANESE_SIDE = /^[\u3000-\u30FF\u4E00-\u9FFF\uFF00-\uFFEF]$/;
+/** Words of two or more letters: three of them make a text prose (an explanation), not a sentence. */
+const LATIN_WORD = /[A-Za-z\u00C0-\u1EF9]{2,}/g;
+const PROSE_MIN_WORDS = 3;
 
 /**
  * Strip learner spacing from Japanese surface text (この かばん -> このかばん, 毎朝 6時 -> 毎朝6時,
@@ -15,12 +21,18 @@ export function formatJapaneseDisplay(text: string): string {
     return text;
   }
 
+  // Prose with Japanese in it (a grammar explanation) keeps its own spacing: only a space between
+  // two Japanese characters goes (私は ミラーです -> 私はミラーです, "dùng んです" stays).
+  const prose = (text.match(LATIN_WORD)?.length ?? 0) >= PROSE_MIN_WORDS;
+
   return text
-    .replace(SPACE_RUN, (_, before: string, after: string) =>
-      (LATIN_LETTER.test(before) && LATIN_LETTER.test(after)) || after === '['
-        ? `${before} `
-        : before
-    )
+    .replace(SPACE_RUN, (_, before: string, after: string) => {
+      const keep = prose
+        ? !(JAPANESE_SIDE.test(before) && JAPANESE_SIDE.test(after))
+        : (LATIN_LETTER.test(before) && LATIN_LETTER.test(after)) || after === '[';
+
+      return keep ? `${before} ` : before;
+    })
     .trim();
 }
 

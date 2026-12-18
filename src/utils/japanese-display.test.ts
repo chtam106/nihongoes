@@ -25,6 +25,17 @@ describe('formatJapaneseDisplay', () => {
     expect(formatJapaneseDisplay('New York に 行きます。')).toBe('New Yorkに行きます。');
   });
 
+  it('keeps the spacing of prose with Japanese in it, but joins Japanese words', () => {
+    expect(
+      formatJapaneseDisplay(
+        'Thể thường + んです giải thích lý do. Khi nói dùng んです (×私は ミラーなんです).'
+      )
+    ).toBe('Thể thường + んです giải thích lý do. Khi nói dùng んです (×私はミラーなんです).');
+    expect(formatJapaneseDisplay('Plain form + んです explains a reason (行く んです).')).toBe(
+      'Plain form + んです explains a reason (行くんです).'
+    );
+  });
+
   it('passes through text without Japanese', () => {
     expect(formatJapaneseDisplay('hello world')).toBe('hello world');
   });

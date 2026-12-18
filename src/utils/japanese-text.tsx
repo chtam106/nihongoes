@@ -17,6 +17,11 @@ function rubySegmentRtStyle(toneIndex: number): CSSProperties {
 type RenderJapaneseTextOptions = {
   /** When false, keep furigana plain. Default: blue for singles, two-tone alternation for adjacent runs. */
   colorizeRuby?: boolean;
+  /**
+   * Keep the text's own spaces: grammar patterns, titles and explanations are written spaced to
+   * explain (per the user's choice). Words, phrases and sentences drop them.
+   */
+  keepSpaces?: boolean;
 };
 
 type RubyMatch = {
@@ -162,7 +167,7 @@ export function renderJapaneseText(
   ruby?: RubySegment[],
   options?: RenderJapaneseTextOptions
 ): ReactNode {
-  const text = formatJapaneseDisplay(jp);
+  const text = options?.keepSpaces ? jp : formatJapaneseDisplay(jp);
 
   if (!ruby?.length) {
     return japaneseLangSpan(text);

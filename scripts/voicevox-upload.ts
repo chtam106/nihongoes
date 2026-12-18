@@ -23,6 +23,14 @@
  *   pnpm voicevox:upload --restore   (download the records from R2 into voicevox-out/)
  *   pnpm voicevox:upload --headers   (set CACHE_CONTROL again on every clip already on R2)
  *   ... --over-free                  (go on even when the run would pass the free Class A operations)
+ *   pnpm voicevox:prune              (list clips the site can no longer play, on R2 and in voicevox-out/)
+ *   pnpm voicevox:prune --delete     (delete them: from R2, voicevox-out/ and the records)
+ *
+ * A clip goes stale when the text the site speaks changes (a new hash, a new file: an edited
+ * sentence, or a kanji example word, which is named after its kana reading) or a voice stops being
+ * used for it. A sentence reading fix keeps the file name (ruby is not part of it), so it leaves
+ * nothing stale. `pnpm voicevox:prune` first
+ * writes every clip the site can play (`voicevox:audio --list-paths`), then compares.
  *
  * `voicevox-out/r2-usage.json` keeps what the free tier limits: every request by UTC month (a PUT
  * is a Class A operation, a GET Class B; retries count too, since R2 bills every request) and the
@@ -32,7 +40,15 @@
  * Uses the S3-compatible API with a hand-rolled SigV4 signature, so it needs no AWS SDK.
  */
 import { createHash, createHmac } from 'node:crypto';
-import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import {
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  statSync,
+  writeFileSync
+} from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -63,6 +79,9 @@ const force = process.argv.includes('--force');
 const restore = process.argv.includes('--restore');
 const headers = process.argv.includes('--headers');
 const overFree = process.argv.includes('--over-free');
+const prune = process.argv.includes('--prune');
+const deleteStale = process.argv.includes('--delete');
+const expectedPath = join(outDir, 'expected-paths.json');
 
 type MonthOperations = { classA: number; classB: number };
 type R2Usage = {
@@ -157,7 +176,7 @@ type R2Config = { accountId: string; accessKeyId: string; secretAccessKey: strin
 /** One request signed with AWS Signature V4 (region `auto`, service `s3`). */
 async function r2Request(
   config: R2Config,
-  method: 'GET' | 'PUT',
+  method: 'GET' | 'PUT' | 'DELETE',
   key: string,
   body?: Buffer,
   extraHeaders: Record<string, string> = {}
@@ -193,7 +212,10 @@ async function r2Request(
   );
   const signature = createHmac('sha256', signingKey).update(stringToSign).digest('hex');
 
-  runOperations[method === 'PUT' ? 'classA' : 'classB']++;
+  // R2 does not bill a DELETE.
+  if (method !== 'DELETE') {
+    runOperations[method === 'PUT' ? 'classA' : 'classB']++;
+  }
 
   return fetch(`https://${host}${path}`, {
     method,
@@ -350,6 +372,12 @@ async function main() {
     return;
   }
 
+  if (prune) {
+    await pruneStale();
+
+    return;
+  }
+
   if (!existsSync(audioDir)) {
     throw new Error('voicevox-out/audio is empty: run pnpm voicevox:audio first.');
   }
@@ -436,7 +464,98 @@ async function main() {
 }
 
 /**
- * Adds this run's requests to its UTC month in r2-usage.json, measures the storage again, and
+ * Clips on R2 (`uploaded.json`) or in voicevox-out/audio that the site can no longer play: listed,
+ * and with --delete removed from R2, from disk, and from the records (uploaded, cache, revisions).
+ */
+async function pruneStale(): Promise<void> {
+  if (!existsSync(expectedPath)) {
+    throw new Error('No expected-paths.json: run pnpm voicevox:prune (it lists them first).');
+  }
+
+  const expected = new Set(JSON.parse(readFileSync(expectedPath, 'utf8')) as string[]);
+  const record: Record<string, string> = existsSync(recordPath)
+    ? (JSON.parse(readFileSync(recordPath, 'utf8')) as Record<string, string>)
+    : {};
+  const local = existsSync(audioDir)
+    ? listFiles(audioDir).map((path) => relative(audioDir, path).split(sep).join('/'))
+    : [];
+  const known = new Set([...Object.keys(record), ...local]);
+  const stale = [...known].filter((key) => !expected.has(key)).sort();
+  const onR2 = stale.filter((key) => key in record);
+  const byVoice = new Map<string, number>();
+
+  for (const key of stale) {
+    const voice = key.split('/')[0];
+
+    byVoice.set(voice, (byVoice.get(voice) ?? 0) + 1);
+  }
+
+  console.log(
+    `${expected.size} clips the site can play; ${stale.length} of ${known.size} clips are stale (${onR2.length} on R2, ${formatBytes(clipBytes(stale))} on disk): ${[
+      ...byVoice
+    ]
+      .map(([voice, count]) => `${voice} ${count}`)
+      .join(', ')}`
+  );
+  stale.slice(0, 20).forEach((key) => console.log(`  ${key}`));
+
+  if (!deleteStale || stale.length === 0) {
+    if (stale.length > 0) {
+      console.log('Run pnpm voicevox:prune --delete to delete them.');
+    }
+
+    return;
+  }
+
+  // A wrong expected list would delete clips the site still plays: refuse a sweep that big.
+  if (stale.length > known.size / 4 && !force) {
+    throw new Error(
+      `${stale.length} of ${known.size} clips would go: check expected-paths.json, or pass --force.`
+    );
+  }
+
+  const config = readConfig();
+  const cache = existsSync(cachePath)
+    ? (JSON.parse(readFileSync(cachePath, 'utf8')) as Record<string, unknown>)
+    : {};
+  const revisions: Record<string, number> = existsSync(revisionsPath)
+    ? (JSON.parse(readFileSync(revisionsPath, 'utf8')) as Record<string, number>)
+    : {};
+  const staleSet = new Set(stale);
+
+  await runAll(onR2, async (key) => {
+    const response = await r2Request(config, 'DELETE', key);
+
+    if (!response.ok && response.status !== 404) {
+      throw new Error(`DELETE ${key}: ${response.status} ${await response.text()}`);
+    }
+
+    delete record[key];
+  });
+
+  for (const key of stale) {
+    rmSync(join(audioDir, key), { force: true });
+    delete revisions[key];
+  }
+
+  for (const cacheKey of Object.keys(cache)) {
+    if (staleSet.has(cacheKey.split('|')[0].slice('audio/'.length))) {
+      delete cache[cacheKey];
+    }
+  }
+
+  writeFileSync(recordPath, `${JSON.stringify(record, null, 2)}\n`);
+  writeFileSync(cachePath, `${JSON.stringify(cache, null, 2)}\n`);
+  writeFileSync(revisionsPath, `${JSON.stringify(revisions, null, 2)}\n`);
+  await backupMeta(config);
+  console.log(
+    `Done: deleted ${onR2.length} clips from ${config.bucket} and ${stale.length} from voicevox-out.`
+  );
+}
+
+/**
+ * Adds this run's requests`);
+ to its UTC month in r2-usage.json, measures the storage again, and
  * prints both against the free allowance.
  */
 function recordOperations(): void {
