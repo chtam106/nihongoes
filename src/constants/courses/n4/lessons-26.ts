@@ -810,7 +810,7 @@ export const n4Lesson26: Lesson = {
             romaji: 'Raishū tomodachi to sukī ni iku n desu ga, Mirā-san mo issho ni ikimasen ka.',
             meaning: {
               en: 'I am going skiing with friends next week - would you like to join, Mr. Miller?',
-              vi: 'Tuần sau tôi đi trượt tuyết với bạn, anh Miller đi cùng không?'
+              vi: 'Tuần sau tôi đi trượt tuyết với bạn bè, anh Miller đi cùng không?'
             },
             ruby: [
               { base: '来', reading: 'らい' },

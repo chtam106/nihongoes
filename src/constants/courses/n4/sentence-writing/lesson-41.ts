@@ -131,7 +131,7 @@ export const n4Lesson41SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'A friend teaches me grammar.',
-            vi: 'Bạn dạy ngữ pháp cho tôi.'
+            vi: 'Bạn tôi dạy ngữ pháp cho tôi.'
           },
           jp: '友達が 文法を 教えて くれます。',
           ruby: [

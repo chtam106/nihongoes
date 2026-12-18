@@ -61,7 +61,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
           ]
         },
         {
-          prompt: { en: 'I meet a friend at 10.', vi: 'Tôi gặp bạn lúc 10 giờ.' },
+          prompt: { en: 'I meet a friend at 10.', vi: 'Tôi gặp một người bạn lúc 10 giờ.' },
           jp: '10時に 友達に 会います。',
           ruby: [
             { base: '時', reading: 'じ' },
@@ -119,7 +119,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'I went cherry-blossom viewing with friends on Sunday.',
-            vi: 'Chủ nhật tôi đi ngắm hoa anh đào với bạn.'
+            vi: 'Chủ nhật tôi đi ngắm hoa anh đào với bạn bè.'
           },
           jp: '日曜日に 友達と お花見を しました。',
           ruby: [
@@ -412,7 +412,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'I am meeting a friend in Osaka this weekend. ...In Osaka?',
-            vi: 'Cuối tuần tôi gặp bạn ở Osaka. ...Ở Osaka à?'
+            vi: 'Cuối tuần tôi gặp một người bạn ở Osaka. ...Ở Osaka à?'
           },
           jp: '週末 大阪で 友達に 会います。……大阪ですか。',
           ruby: [

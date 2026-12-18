@@ -655,7 +655,7 @@ export const n5Lesson5: Lesson = {
           romaji: 'Kyōto e ikimasu. Tomodachi to ikimasu.',
           meaning: {
             en: "I'm going to Kyoto. I'm going with a friend.",
-            vi: 'Tôi đi đến Kyoto. Đi với bạn.'
+            vi: 'Tôi đi đến Kyoto. Đi với bạn bè.'
           },
           ruby: [
             { base: '京', reading: 'きょう' },
@@ -1135,7 +1135,7 @@ export const n5Lesson5: Lesson = {
           romaji: 'Tomodachi to eigakan e ikimashita.',
           meaning: {
             en: 'I went to the cinema with a friend.',
-            vi: 'Tôi đã đi đến rạp chiếu phim với bạn.'
+            vi: 'Tôi đã đi đến rạp chiếu phim với bạn bè.'
           },
           ruby: [
             { base: '友', reading: 'とも' },
@@ -1490,7 +1490,7 @@ export const n5Lesson5: Lesson = {
           romaji: 'Tomodachi to shinkansen de ikimasu.',
           meaning: {
             en: 'I will go with a friend by Shinkansen.',
-            vi: 'Tôi đi với bạn bằng Shinkansen.'
+            vi: 'Tôi đi với bạn bè bằng Shinkansen.'
           },
           ruby: [
             { base: '友', reading: 'とも' },

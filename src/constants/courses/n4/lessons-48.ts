@@ -564,7 +564,7 @@ export const n4Lesson48: Lesson = {
             romaji: 'Tomodachi no kekkonshiki ga aru node, hayaku kaerasete itadakemasen ka.',
             meaning: {
               en: 'A friend is getting married, so may I leave early?',
-              vi: 'Tôi phải đi dự đám cưới bạn nên cho phép tôi về sớm có được không?'
+              vi: 'Tôi phải đi dự đám cưới của một người bạn nên cho phép tôi về sớm có được không?'
             },
             ruby: [
               { base: '友', reading: 'とも' },
