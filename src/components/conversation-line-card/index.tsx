@@ -8,7 +8,7 @@ import { SpeakerIconColumn, SpeakerIconSpacer } from '@/components/dialogue-spea
 import type { ConversationLine, ConversationSpeaker } from '@/constants/courses/index.ts';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { playingLineSx } from '@/components/dialogue-play-button';
-import { conversationVoices, type MainDialogueVoices } from '@/constants/voicevox.ts';
+import { conversationVoices, type DialogueVoiceOrder } from '@/constants/voicevox.ts';
 import { renderJapaneseText } from '@/utils/japanese-text.tsx';
 
 export type ConversationTurn = {
@@ -26,7 +26,7 @@ export function groupConversationTurns(
   speakerById: Map<string, ConversationSpeaker>,
   colorMap: Map<string, string>,
   fallbackColor: string,
-  mainVoices: MainDialogueVoices
+  mainVoices: DialogueVoiceOrder
 ): ConversationTurn[] {
   const turns: ConversationTurn[] = [];
   const voices = conversationVoices([...speakerById.values()], lines, mainVoices);

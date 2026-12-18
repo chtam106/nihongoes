@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import PlayCircleOutlined from '@mui/icons-material/PlayCircleOutlined';
+import RecordVoiceOverOutlined from '@mui/icons-material/RecordVoiceOverOutlined';
 import RestartAltOutlined from '@mui/icons-material/RestartAltOutlined';
 import SettingsOutlinedIcon from '@mui/icons-material/SettingsOutlined';
 import {
@@ -17,13 +18,14 @@ import {
   Tooltip,
   Typography
 } from '@mui/material';
+import { DialogueVoiceOrderDialog, VOICE_SAMPLE_TEXT } from '@/components/dialogue-voice-order';
 import {
-  effectiveOtherVoice,
-  GENDER_VOICE_OPTIONS,
-  otherVoiceGender,
+  READING_VOICE_GENDER,
   READING_VOICE_OPTIONS,
   READING_VOICES,
-  type ReadingVoice
+  type ReadingVoice,
+  VOICE_NAMES,
+  withVoiceFirst
 } from '@/constants/voicevox.ts';
 import { hoverFillNoneSx } from '@/theme/hover.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -43,16 +45,6 @@ const SETTINGS_FONT_SX = {
     {
       fontSize: '0.875rem'
     }
-};
-
-/** Read when a voice is picked and by the play button next to it (an N5 lesson 1 phrase). */
-const VOICE_SAMPLE_TEXT = 'はじめまして。';
-
-const VOICE_LABEL_KEYS: Record<ReadingVoice, string> = {
-  female: 'settings.readingVoiceFemale',
-  female2: 'settings.readingVoiceFemale2',
-  male: 'settings.readingVoiceMale',
-  male2: 'settings.readingVoiceMale2'
 };
 
 /** A setting row: its label on the left, its switch at the right edge (per the user's choice). */
@@ -102,7 +94,7 @@ function VoiceSelect({ label, value, options, disabled, onChange }: VoiceSelectP
       >
         {options.map((voice) => (
           <MenuItem key={voice} value={voice}>
-            {t(VOICE_LABEL_KEYS[voice])}
+            {VOICE_NAMES[READING_VOICES[voice]]}
           </MenuItem>
         ))}
       </TextField>
@@ -126,8 +118,7 @@ function VoiceSelect({ label, value, options, disabled, onChange }: VoiceSelectP
 export function AppSettings() {
   const { t } = useTranslation();
   const [preferences, setPreferences] = useUserPreferences();
-  const otherGender = otherVoiceGender(preferences.readingVoice);
-  const otherVoice = effectiveOtherVoice(preferences.readingVoice, preferences.otherVoice);
+  const [orderOpen, setOrderOpen] = useState(false);
   const speechSupported = useSpeechSupported();
   const [anchorEl, setAnchorEl] = useState<HTMLElement | null>(null);
   const handleClose = () => {
@@ -286,19 +277,38 @@ export function AppSettings() {
                   value={preferences.readingVoice}
                   options={READING_VOICE_OPTIONS}
                   disabled={!preferences.allowTts}
-                  onChange={(voice) => setPreferences({ ...preferences, readingVoice: voice })}
+                  // The picked voice also leads its gender in dialogues (mini dialogues use it).
+                  onChange={(voice) => {
+                    const gender = READING_VOICE_GENDER[voice];
+
+                    setPreferences({
+                      ...preferences,
+                      readingVoice: voice,
+                      dialogueVoiceOrder: {
+                        ...preferences.dialogueVoiceOrder,
+                        [gender]: withVoiceFirst(
+                          preferences.dialogueVoiceOrder[gender],
+                          READING_VOICES[voice]
+                        )
+                      }
+                    });
+                  }}
                 />
-                {/* The other gender's main voice, for dialogues (per the user's choice). */}
-                <VoiceSelect
-                  label={t(
-                    otherGender === 'male'
-                      ? 'settings.dialogueVoiceMale'
-                      : 'settings.dialogueVoiceFemale'
-                  )}
-                  value={otherVoice}
-                  options={GENDER_VOICE_OPTIONS[otherGender]}
+                <Button
+                  startIcon={<RecordVoiceOverOutlined />}
                   disabled={!preferences.allowTts}
-                  onChange={(voice) => setPreferences({ ...preferences, otherVoice: voice })}
+                  onClick={() => setOrderOpen(true)}
+                  sx={{ alignSelf: 'flex-start', ml: -1 }}
+                >
+                  {t('settings.dialogueVoiceOrder')}
+                </Button>
+                <DialogueVoiceOrderDialog
+                  open={orderOpen}
+                  order={preferences.dialogueVoiceOrder}
+                  onChange={(order) =>
+                    setPreferences({ ...preferences, dialogueVoiceOrder: order })
+                  }
+                  onClose={() => setOrderOpen(false)}
                 />
               </Stack>
             </>
@@ -309,7 +319,8 @@ export function AppSettings() {
           <Button
             startIcon={<RestartAltOutlined />}
             disabled={(Object.keys(DEFAULT_USER_PREFERENCES) as (keyof UserPreferences)[]).every(
-              (key) => preferences[key] === DEFAULT_USER_PREFERENCES[key]
+              (key) =>
+                JSON.stringify(preferences[key]) === JSON.stringify(DEFAULT_USER_PREFERENCES[key])
             )}
             onClick={() => {
               if (!DEFAULT_USER_PREFERENCES.allowTts) {

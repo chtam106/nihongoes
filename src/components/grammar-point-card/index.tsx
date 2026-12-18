@@ -19,7 +19,7 @@ import { DialoguePlayButton, playingLineSx } from '@/components/dialogue-play-bu
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import { useMainDialogueVoices, useUserPreferences } from '@/utils/user-preferences.ts';
+import { useDialogueVoiceOrder, useUserPreferences } from '@/utils/user-preferences.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 
 type ExampleSegment =
@@ -65,7 +65,7 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
   const speakerLabels = [t('course.grammarDialogueSpeakerA'), t('course.grammarDialogueSpeakerB')];
   const revealTranslation = showTranslation;
-  const mainVoices = useMainDialogueVoices();
+  const mainVoices = useDialogueVoiceOrder();
   const player = useDialoguePlayer(
     examples.map((example, lineIndex) => ({
       text: formatJapaneseDisplay(example.jp),
