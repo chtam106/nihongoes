@@ -448,7 +448,9 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
                     ? formatExampleMeaning(example.meaning.vi, example.hanViet)
                     : example.meaning.en}
                 </Typography>
-                {example.otherKanji && <KanjiGlossList kanji={example.otherKanji} />}
+                {example.otherKanji && (
+                  <KanjiGlossList kanji={example.otherKanji} cardPadding={WORD_CARD_PADDING} />
+                )}
               </SpeakableSurface>
             </SaveableCard>
           );
