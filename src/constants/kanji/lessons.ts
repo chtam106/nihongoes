@@ -30113,7 +30113,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '砂', reading: 'さ' },
               { text: '糖', reading: 'とう' }
             ],
-            meaning: { en: 'sugar', vi: 'đường ăn' }
+            meaning: { en: 'sugar', vi: 'đường (gia vị)' }
           },
           {
             parts: [

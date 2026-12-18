@@ -227,7 +227,7 @@ export const n5Lesson4: Lesson = {
       kana: 'おととい',
       partOfSpeech: 'noun',
       romaji: 'ototoi',
-      meaning: { en: 'the day before yesterday', vi: 'hôm kia' }
+      meaning: { en: 'the day before yesterday', vi: 'hôm kia (hai ngày trước)' }
     },
     {
       kana: 'きのう',
