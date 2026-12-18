@@ -227,15 +227,17 @@ export function flashcardRefsForLesson(lesson: Lesson): FlashcardCard[] {
 export type FlashcardItem = Pick<
   VocabItem,
   'kana' | 'kanji' | 'romaji' | 'speech' | 'ruby' | 'meaning'
-> & {
-  /** On a radical variant card (亻): the radical it is a form of (人), noted on the card. */
-  variantOf?: string;
-  /** On a kanji card: its components, for the ChatGPT prompt to compare (`kanjiPartsAskText`). */
-  askParts?: Bilingual;
-  /** On a kanji card: its readings, for the ChatGPT prompt (`kanjiReadingsAskContext`). */
-  askOnyomi?: string;
-  askKunyomi?: string;
-};
+> &
+  /** On a course vocab or phrase card: tells a one-word phrase (定食) from a set expression. */
+  Partial<Pick<VocabItem, 'partOfSpeech'>> & {
+    /** On a radical variant card (亻): the radical it is a form of (人), noted on the card. */
+    variantOf?: string;
+    /** On a kanji card: its components, for the ChatGPT prompt to compare (`kanjiPartsAskText`). */
+    askParts?: Bilingual;
+    /** On a kanji card: its readings, for the ChatGPT prompt (`kanjiReadingsAskContext`). */
+    askOnyomi?: string;
+    askKunyomi?: string;
+  };
 
 export type ResolvableFlashcard = {
   id: string;
