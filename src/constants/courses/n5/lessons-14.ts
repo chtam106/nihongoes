@@ -262,7 +262,7 @@ export const n5Lesson14: Lesson = {
       partOfSpeech: 'noun',
       kanji: '砂糖',
       romaji: 'satō',
-      meaning: { en: 'sugar', vi: 'đường ăn' },
+      meaning: { en: 'sugar', vi: 'đường (gia vị)' },
       ruby: [
         { base: '砂', reading: 'さ' },
         { base: '糖', reading: 'とう' }
