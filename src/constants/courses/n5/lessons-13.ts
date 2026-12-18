@@ -215,7 +215,7 @@ export const n5Lesson13: Lesson = {
       partOfSpeech: 'pronoun',
       kanji: '何か',
       romaji: 'nanika',
-      meaning: { en: 'something', vi: 'cái gì đó' },
+      meaning: { en: 'something', vi: 'một thứ gì đó (không nói rõ là gì)' },
       ruby: [{ base: '何', reading: 'なに' }]
     },
     {
@@ -223,7 +223,7 @@ export const n5Lesson13: Lesson = {
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
       romaji: 'dokoka',
-      meaning: { en: 'somewhere', vi: 'đâu đó' }
+      meaning: { en: 'somewhere', vi: 'một nơi nào đó (không nói rõ là đâu)' }
     }
   ],
   phrases: [
@@ -571,7 +571,7 @@ export const n5Lesson13: Lesson = {
           romaji: 'Nodo ga kawakimashita. Nanika nomitai desu.',
           meaning: {
             en: 'I am thirsty. I want to drink something.',
-            vi: 'Khát rồi. Muốn uống cái gì đó.'
+            vi: 'Khát rồi. Muốn uống thứ gì đó.'
           },
           ruby: [
             { base: '何', reading: 'なに' },
@@ -906,10 +906,10 @@ export const n5Lesson13: Lesson = {
       ],
       patternRuby: [{ base: '何', reading: 'なに' }],
       highlights: ['どこか', '何か'],
-      title: { en: 'Somewhere / something (どこか / 何か)', vi: 'Đâu đó / cái gì đó' },
+      title: { en: 'Somewhere / something (どこか / 何か)', vi: 'Nơi nào đó / thứ gì đó' },
       explanation: {
         en: 'どこか means somewhere; 何か means something. Particles へ and を are often dropped after them.',
-        vi: 'どこか nghĩa là đâu đó, 何か nghĩa là cái gì đó. Trợ từ へ và を thường được lược bỏ sau chúng.'
+        vi: 'どこか nghĩa là một nơi nào đó, 何か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.'
       },
       explanationRuby: [{ base: '何', reading: 'なに' }],
       examples: [
@@ -918,7 +918,7 @@ export const n5Lesson13: Lesson = {
           romaji: 'Nodo ga kawakimashita kara, nanika nomitai desu.',
           meaning: {
             en: 'I am thirsty, so I want to drink something.',
-            vi: 'Khát nên tôi muốn uống cái gì đó.'
+            vi: 'Khát nên tôi muốn uống thứ gì đó.'
           },
           ruby: [
             { base: '何', reading: 'なに' },
