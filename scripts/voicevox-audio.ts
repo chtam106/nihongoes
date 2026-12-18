@@ -121,14 +121,15 @@ const O_ROW = 'おぉこごそぞとどのほぼぽもろよょ';
  * `particles`: the text may hold the particles は / へ, which the engine spells as they sound
  * (ワ / エ); a sentence has no spaces to tell a particle from a word, so は/わ and へ/え compare
  * equal there. A single word compares them strictly, except a final は (では, 実は, こんにちは are
- * read わ): the engine reads a lone kana word like はは as ワワ.
+ * read わ), but not
+ * when the word is that kana alone (歯 は, read ハ): the engine reads a lone kana word like はは as ワワ.
  */
 function soundKey(text: string, particles = true): string {
   const hiragana = toHiragana(text);
   const chars = Array.from(
     (particles
       ? hiragana.replace(/は/g, 'わ').replace(/へ/g, 'え')
-      : hiragana.replace(/は$/, 'わ').replace(/へ$/, 'え')
+      : hiragana.replace(/(?<=.)は$/, 'わ').replace(/(?<=.)へ$/, 'え')
     )
       .replace(/[、。！？!?\s・「」『』（）()…〜～]/g, '')
       .replace(/を/g, 'お')
