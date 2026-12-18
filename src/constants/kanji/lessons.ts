@@ -12139,7 +12139,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: 'け', reading: 'け' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to open (something)', vi: 'mở (cái gì đó)' }
+            meaning: { en: 'to open (something)', vi: 'mở (cửa, hộp)' }
           },
           {
             parts: [

@@ -29,6 +29,11 @@ const RULES = [
   },
   { id: 'di-dest', re: DI_DEST, hint: 'Add "đến" after "đi" for destinations' },
   {
+    id: 'cai-gi-do',
+    re: /cái gì đó/i,
+    hint: 'Write "thứ gì đó": "cái gì đó" reads like the question "what is that?"'
+  },
+  {
     id: 'cam-on',
     re: /cám ơn/i,
     hint: 'Write "cảm ơn" (one spelling site-wide)'
