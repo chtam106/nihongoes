@@ -102,7 +102,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
               <SpeakableSurface
                 key={`ref-vocab-${index}-${item.kana}`}
                 text={item.speech ?? item.kana}
-                sx={{ p: 1.5 }}
+                sx={{ p: 1.5, display: 'flex', flexDirection: 'column' }}
               >
                 <VocabHeadword item={item} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
                 <Typography variant="body2" sx={{ mt: 0.5 }}>

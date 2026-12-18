@@ -123,7 +123,10 @@ function PhrasesSection({ lesson }: PhrasesSectionProps) {
             askText={phrase.kanji ?? phrase.kana}
             askContext={{ meaning: phrase.meaning[locale] }}
           >
-            <SpeakableSurface text={phrase.speech ?? phrase.kana} sx={{ p: 1.5, height: '100%' }}>
+            <SpeakableSurface
+              text={phrase.speech ?? phrase.kana}
+              sx={{ p: 1.5, height: '100%', display: 'flex', flexDirection: 'column' }}
+            >
               <VocabHeadword item={phrase} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
               <Typography variant="body2" sx={{ mt: 0.5 }}>
                 {phrase.meaning[locale]}
