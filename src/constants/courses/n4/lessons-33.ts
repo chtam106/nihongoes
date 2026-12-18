@@ -922,7 +922,7 @@ export const n4Lesson33: Lesson = {
               { base: '洗', reading: 'せん' },
               { base: '濯', reading: 'たく' },
               { base: '機', reading: 'き' },
-              { base: '洗', reading: 'あ' },
+              { base: '洗', reading: 'あら' },
               { base: '意', reading: 'い' },
               { base: '味', reading: 'み' }
             ],

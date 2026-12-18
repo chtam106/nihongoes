@@ -411,7 +411,7 @@ export const n4Lesson49: Lesson = {
           romaji: 'Sore wa taihen desu ne.',
           meaning: { en: 'That is tough.', vi: 'Thế thì gay nhỉ.' },
           ruby: [
-            { base: '大', reading: 'おお' },
+            { base: '大', reading: 'たい' },
             { base: '変', reading: 'へん' }
           ]
         },
@@ -424,7 +424,7 @@ export const n4Lesson49: Lesson = {
             vi: 'Vì thế hôm nay tôi cho cháu nghỉ ở nhà, nhờ thầy nhắn lại với cô Ito giúp.'
           },
           ruby: [
-            { base: '学', reading: 'がく' },
+            { base: '学', reading: 'がっ' },
             { base: '校', reading: 'こう' },
             { base: '休', reading: 'やす' },
             { base: '伝', reading: 'つた' }
@@ -439,7 +439,7 @@ export const n4Lesson49: Lesson = {
             vi: 'Vâng, được rồi ạ. Mong cháu mau khỏe bệnh.'
           },
           ruby: [
-            { base: '大', reading: 'おお' },
+            { base: '大', reading: 'だい' },
             { base: '事', reading: 'じ' }
           ]
         },
@@ -512,7 +512,7 @@ export const n4Lesson49: Lesson = {
             { base: '長', reading: 'ちょう' },
             { base: '奥', reading: 'おく' },
             { base: '様', reading: 'さま' },
-            { base: '行', reading: 'ぎょう' }
+            { base: '行', reading: 'い' }
           ]
         }
       ]
@@ -650,7 +650,7 @@ export const n4Lesson49: Lesson = {
           romaji: 'O-namae wa nan to osshaimasu ka.',
           meaning: { en: 'What is your name?', vi: 'Anh/Chị tên là gì ạ?' },
           ruby: [
-            { base: '名', reading: 'めい' },
+            { base: '名', reading: 'な' },
             { base: '前', reading: 'まえ' },
             { base: '何', reading: 'なん' }
           ]

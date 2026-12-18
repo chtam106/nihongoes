@@ -308,11 +308,10 @@ export const n4Lesson45: Lesson = {
           },
           ruby: [
             { base: '皆', reading: 'みな' },
-            { base: '今', reading: 'きょう' },
-            { base: '日', reading: 'にち' },
+            { base: '今日', reading: 'きょう' },
             { base: '健', reading: 'けん' },
             { base: '康', reading: 'こう' },
-            { base: '大', reading: 'だい' },
+            { base: '大', reading: 'たい' },
             { base: '会', reading: 'かい' },
             { base: '無', reading: 'む' },
             { base: '理', reading: 'り' },
@@ -320,9 +319,9 @@ export const n4Lesson45: Lesson = {
             { base: '体', reading: 'たい' },
             { base: '調', reading: 'ちょう' },
             { base: '悪', reading: 'わる' },
-            { base: '場', reading: 'ばあい' },
-            { base: '合', reading: 'ばあい' },
-            { base: '係', reading: 'かか' },
+            { base: '場', reading: 'ば' },
+            { base: '合', reading: 'あい' },
+            { base: '係', reading: 'かかり' },
             { base: '員', reading: 'いん' },
             { base: '知', reading: 'し' }
           ]
@@ -338,8 +337,8 @@ export const n4Lesson45: Lesson = {
           ruby: [
             { base: '間', reading: 'ま' },
             { base: '違', reading: 'ちが' },
-            { base: '場', reading: 'ばあい' },
-            { base: '合', reading: 'ばあい' }
+            { base: '場', reading: 'ば' },
+            { base: '合', reading: 'あい' }
           ]
         },
         {
@@ -351,8 +350,8 @@ export const n4Lesson45: Lesson = {
             vi: 'Trường hợp đó thì hãy quay lại chỗ nhầm và tiếp tục chạy.'
           },
           ruby: [
-            { base: '場', reading: 'ばあい' },
-            { base: '合', reading: 'ばあい' },
+            { base: '場', reading: 'ば' },
+            { base: '合', reading: 'あい' },
             { base: '間', reading: 'ま' },
             { base: '違', reading: 'ちが' },
             { base: '所', reading: 'ところ' },
@@ -370,9 +369,9 @@ export const n4Lesson45: Lesson = {
           },
           ruby: [
             { base: '途', reading: 'と' },
-            { base: '中', reading: 'なか' },
-            { base: '場', reading: 'ばあい' },
-            { base: '合', reading: 'ばあい' }
+            { base: '中', reading: 'ちゅう' },
+            { base: '場', reading: 'ば' },
+            { base: '合', reading: 'あい' }
           ]
         },
         {
@@ -385,10 +384,10 @@ export const n4Lesson45: Lesson = {
             vi: 'Trường hợp đó thì hãy nói tên với người phụ trách gần nhất rồi về. Bây giờ xuất phát.'
           },
           ruby: [
-            { base: '場', reading: 'ばあい' },
-            { base: '合', reading: 'ばあい' },
+            { base: '場', reading: 'ば' },
+            { base: '合', reading: 'あい' },
             { base: '近', reading: 'ちか' },
-            { base: '係', reading: 'かか' },
+            { base: '係', reading: 'かかり' },
             { base: '員', reading: 'いん' },
             { base: '名', reading: 'な' },
             { base: '前', reading: 'まえ' },
@@ -439,7 +438,7 @@ export const n4Lesson45: Lesson = {
           romaji: 'Rainen mata arimasu yo.',
           meaning: { en: 'There will be another one next year.', vi: 'Sang năm lại có nữa mà.' },
           ruby: [
-            { base: '来', reading: 'き' },
+            { base: '来', reading: 'らい' },
             { base: '年', reading: 'ねん' }
           ]
         }
@@ -492,13 +491,13 @@ export const n4Lesson45: Lesson = {
             vi: 'Trường hợp tàu điện không hoạt động do động đất thì đừng cố về nhà mà hãy ở lại công ty.'
           },
           ruby: [
-            { base: '地', reading: 'じしん' },
-            { base: '震', reading: 'じしん' },
+            { base: '地', reading: 'じ' },
+            { base: '震', reading: 'しん' },
             { base: '電', reading: 'でん' },
             { base: '車', reading: 'しゃ' },
             { base: '動', reading: 'うご' },
-            { base: '場', reading: 'ばあい' },
-            { base: '合', reading: 'ばあい' },
+            { base: '場', reading: 'ば' },
+            { base: '合', reading: 'あい' },
             { base: '無', reading: 'む' },
             { base: '理', reading: 'り' },
             { base: '帰', reading: 'かえ' },
@@ -518,10 +517,10 @@ export const n4Lesson45: Lesson = {
             { base: '保', reading: 'ほ' },
             { base: '証', reading: 'しょう' },
             { base: '書', reading: 'しょ' },
-            { base: '故', reading: 'こしょう' },
-            { base: '障', reading: 'こしょう' },
-            { base: '場', reading: 'ばあい' },
-            { base: '合', reading: 'ばあい' },
+            { base: '故', reading: 'こ' },
+            { base: '障', reading: 'しょう' },
+            { base: '場', reading: 'ば' },
+            { base: '合', reading: 'あい' },
             { base: '番', reading: 'ばん' },
             { base: '号', reading: 'ごう' },
             { base: '電', reading: 'でん' },
@@ -538,10 +537,10 @@ export const n4Lesson45: Lesson = {
           ruby: [
             { base: '火', reading: 'か' },
             { base: '事', reading: 'じ' },
-            { base: '地', reading: 'じしん' },
-            { base: '震', reading: 'じしん' },
-            { base: '場', reading: 'ばあい' },
-            { base: '合', reading: 'ばあい' },
+            { base: '地', reading: 'じ' },
+            { base: '震', reading: 'しん' },
+            { base: '場', reading: 'ば' },
+            { base: '合', reading: 'あい' },
             { base: '使', reading: 'つか' }
           ]
         }
@@ -607,7 +606,7 @@ export const n4Lesson45: Lesson = {
             { base: '練', reading: 'れん' },
             { base: '習', reading: 'しゅう' },
             { base: '途', reading: 'と' },
-            { base: '中', reading: 'なか' },
+            { base: '中', reading: 'ちゅう' },
             { base: '忘', reading: 'わす' }
           ]
         },

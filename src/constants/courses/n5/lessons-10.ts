@@ -718,8 +718,8 @@ export const n5Lesson10: Lesson = {
             romaji: 'Uketsuke ni dare ga imasu ka.',
             meaning: { en: 'Who is at reception?', vi: 'Ở quầy tiếp tân có ai?' },
             ruby: [
-              { base: '受', reading: 'う' },
-              { base: '付', reading: 'け' }
+              { base: '受', reading: 'うけ' },
+              { base: '付', reading: 'つけ' }
             ],
             dialogueGroup: 'qa-10-2-2'
           },

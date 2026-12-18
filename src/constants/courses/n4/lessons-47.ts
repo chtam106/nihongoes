@@ -434,11 +434,11 @@ export const n4Lesson47: Lesson = {
             { base: '渡', reading: 'わた' },
             { base: '辺', reading: 'なべ' },
             { base: '最', reading: 'さい' },
-            { base: '近', reading: 'さい' },
+            { base: '近', reading: 'きん' },
             { base: '早', reading: 'はや' },
             { base: '帰', reading: 'かえ' },
             { base: '恋', reading: 'こい' },
-            { base: '人', reading: 'ひと' }
+            { base: '人', reading: 'びと' }
           ]
         },
         {
@@ -452,7 +452,7 @@ export const n4Lesson47: Lesson = {
           ruby: [
             { base: '知', reading: 'し' },
             { base: '最', reading: 'さい' },
-            { base: '近', reading: 'さい' },
+            { base: '近', reading: 'きん' },
             { base: '婚', reading: 'こん' },
             { base: '約', reading: 'やく' }
           ]
@@ -520,7 +520,7 @@ export const n4Lesson47: Lesson = {
             { base: '仕', reading: 'し' },
             { base: '事', reading: 'ごと' },
             { base: '恋', reading: 'こい' },
-            { base: '人', reading: 'ひと' }
+            { base: '人', reading: 'びと' }
           ]
         }
       ]
@@ -598,7 +598,7 @@ export const n4Lesson47: Lesson = {
             { base: '渡', reading: 'わた' },
             { base: '辺', reading: 'なべ' },
             { base: '最', reading: 'さい' },
-            { base: '近', reading: 'さい' },
+            { base: '近', reading: 'きん' },
             { base: '婚', reading: 'こん' },
             { base: '約', reading: 'やく' }
           ]
@@ -642,7 +642,7 @@ export const n4Lesson47: Lesson = {
             vi: 'Hình như ở phòng bên cạnh có ai đó.'
           },
           ruby: [
-            { base: '隣', reading: 'とな' },
+            { base: '隣', reading: 'となり' },
             { base: '部', reading: 'へ' },
             { base: '屋', reading: 'や' },
             { base: '人', reading: 'ひと' }
@@ -657,7 +657,7 @@ export const n4Lesson47: Lesson = {
           },
           ruby: [
             { base: '恋', reading: 'こい' },
-            { base: '人', reading: 'ひと' }
+            { base: '人', reading: 'びと' }
           ]
         },
         {
@@ -670,8 +670,8 @@ export const n4Lesson47: Lesson = {
           ruby: [
             { base: '人', reading: 'ひと' },
             { base: '集', reading: 'あつ' },
-            { base: '事', reading: 'ごと' },
-            { base: '故', reading: 'じ' }
+            { base: '事', reading: 'じ' },
+            { base: '故', reading: 'こ' }
           ]
         }
       ]

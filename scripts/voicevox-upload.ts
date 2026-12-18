@@ -22,11 +22,17 @@
  *   pnpm voicevox:upload --force     (upload everything again)
  *   pnpm voicevox:upload --restore   (download the records from R2 into voicevox-out/)
  *   pnpm voicevox:upload --headers   (set CACHE_CONTROL again on every clip already on R2)
+ *   ... --over-free                  (go on even when the run would pass the free Class A operations)
+ *
+ * `voicevox-out/r2-usage.json` keeps what the free tier limits: every request by UTC month (a PUT
+ * is a Class A operation, a GET Class B; retries count too, since R2 bills every request) and the
+ * size of the clips on R2 now (storage is a level, not a monthly count). Each run prints both
+ * against the free allowance and stops before going past it (see checkFreeTier).
  *
  * Uses the S3-compatible API with a hand-rolled SigV4 signature, so it needs no AWS SDK.
  */
 import { createHash, createHmac } from 'node:crypto';
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -35,9 +41,19 @@ const outDir = join(rootDir, 'voicevox-out');
 const audioDir = join(outDir, 'audio');
 const recordPath = join(outDir, 'uploaded.json');
 const cachePath = join(outDir, 'cache.json');
+const usagePath = join(outDir, 'r2-usage.json');
 const revisionsPath = join(rootDir, 'src', 'constants', 'voicevox-revisions.json');
 /** The local records backed up to the bucket, by file name under `_meta/`. */
-const META_FILES = { 'cache.json': cachePath, 'uploaded.json': recordPath };
+const META_FILES = {
+  'cache.json': cachePath,
+  'uploaded.json': recordPath,
+  'r2-usage.json': usagePath
+};
+/**
+ * The R2 free allowance: Class A operations (writes, copies) and Class B (reads) each month, and
+ * storage (10 GB-month: under 10 GB stored all month is free; counted in decimal GB to be safe).
+ */
+const FREE_TIER = { classA: 1_000_000, classB: 10_000_000, storageBytes: 10_000_000_000 };
 const CONCURRENCY = 8;
 /** A clip never changes under its URL: a remade one gets a new `?v=N` (see the top of this file). */
 const CACHE_CONTROL = 'public, max-age=31536000, immutable';
@@ -46,6 +62,69 @@ const dryRun = process.argv.includes('--dry-run');
 const force = process.argv.includes('--force');
 const restore = process.argv.includes('--restore');
 const headers = process.argv.includes('--headers');
+const overFree = process.argv.includes('--over-free');
+
+type MonthOperations = { classA: number; classB: number };
+type R2Usage = {
+  /** Size of the clips on R2 when last measured (the clips in uploaded.json, from their local files). */
+  storage?: { bytes: number; measuredAt: string };
+  /** Requests by UTC month (`2026-12`). */
+  months: Record<string, MonthOperations>;
+};
+
+function readUsage(): R2Usage {
+  return existsSync(usagePath)
+    ? (JSON.parse(readFileSync(usagePath, 'utf8')) as R2Usage)
+    : { months: {} };
+}
+
+const currentMonth = () => new Date().toISOString().slice(0, 7);
+const formatCount = (value: number) => value.toLocaleString('en-US');
+const formatBytes = (bytes: number) => `${(bytes / 1_000_000).toFixed(1)} MB`;
+
+/** Total size of these clips, from their local files; a clip whose file is gone counts as 0. */
+function clipBytes(keys: string[]): number {
+  return keys.reduce((sum, key) => {
+    const path = join(audioDir, key);
+
+    return sum + (existsSync(path) ? statSync(path).size : 0);
+  }, 0);
+}
+
+/**
+ * Stops before a run that would take this month's Class A operations, or the storage, past the free
+ * allowance, unless --over-free: going over is billed, so the user decides first (per the user's
+ * choice).
+ */
+function checkFreeTier(plannedWrites: number, storageAfter?: number): void {
+  if (overFree) {
+    return;
+  }
+
+  const used = readUsage().months[currentMonth()]?.classA ?? 0;
+  const problems: string[] = [];
+
+  if (used + plannedWrites > FREE_TIER.classA) {
+    problems.push(
+      `about ${formatCount(plannedWrites)} writes on top of ${formatCount(used)} this month, past the ${formatCount(FREE_TIER.classA)} free Class A operations`
+    );
+  }
+
+  if (storageAfter !== undefined && storageAfter > FREE_TIER.storageBytes) {
+    problems.push(
+      `${formatBytes(storageAfter)} stored afterwards, past the ${formatBytes(FREE_TIER.storageBytes)} free storage`
+    );
+  }
+
+  if (problems.length > 0) {
+    throw new Error(
+      `This run would make ${problems.join(', and ')}. Run again with --over-free to go on anyway.`
+    );
+  }
+}
+
+/** Requests sent by this run, added to the month's total at the end. */
+const runOperations = { classA: 0, classB: 0 };
 
 const sha256 = (data: Buffer | string) => createHash('sha256').update(data).digest('hex');
 const hmac = (key: Buffer | string, data: string) =>
@@ -113,6 +192,8 @@ async function r2Request(
     'aws4_request'
   );
   const signature = createHmac('sha256', signingKey).update(stringToSign).digest('hex');
+
+  runOperations[method === 'PUT' ? 'classA' : 'classB']++;
 
   return fetch(`https://${host}${path}`, {
     method,
@@ -261,6 +342,7 @@ async function main() {
     console.log(`${keys.length} clips to update`);
 
     if (!dryRun) {
+      checkFreeTier(keys.length);
       await runAll(keys, (key) => resetHeaders(config, key));
       console.log(`Done: cache-control is now "${CACHE_CONTROL}".`);
     }
@@ -305,6 +387,16 @@ async function main() {
     return;
   }
 
+  // Each clip is one write, plus the records backed up to _meta/ afterwards; the storage is the
+  // clips that stay as they are plus the new and replaced ones.
+  const pendingKeys = new Set(pending.map((file) => file.key));
+
+  checkFreeTier(
+    pending.length + Object.keys(META_FILES).length,
+    clipBytes(Object.keys(record).filter((key) => !pendingKeys.has(key))) +
+      pending.reduce((sum, file) => sum + file.body.length, 0)
+  );
+
   const config = readConfig();
   let done: number;
 
@@ -343,7 +435,43 @@ async function main() {
   }
 }
 
-main().catch((error: unknown) => {
+/**
+ * Adds this run's requests to its UTC month in r2-usage.json, measures the storage again, and
+ * prints both against the free allowance.
+ */
+function recordOperations(): void {
+  if (runOperations.classA === 0 && runOperations.classB === 0) {
+    return;
+  }
+
+  const usage = readUsage();
+  const month = currentMonth();
+  const total = usage.months[month] ?? { classA: 0, classB: 0 };
+
+  total.classA += runOperations.classA;
+  total.classB += runOperations.classB;
+  usage.months[month] = total;
+
+  if (existsSync(recordPath)) {
+    usage.storage = {
+      bytes: clipBytes(Object.keys(JSON.parse(readFileSync(recordPath, 'utf8')) as object)),
+      measuredAt: new Date().toISOString()
+    };
+  }
+
+  mkdirSync(outDir, { recursive: true });
+  writeFileSync(usagePath, `${JSON.stringify(usage, null, 2)}\n`);
+
+  const share = (used: number, free: number, format = formatCount) =>
+    `${format(used)} / ${format(free)} free (${((used / free) * 100).toFixed(1)}%)`;
+
+  console.log(
+    `R2 in ${month} (UTC): Class A ${share(total.classA, FREE_TIER.classA)}, Class B ${share(total.classB, FREE_TIER.classB)}${usage.storage ? `, storage ${share(usage.storage.bytes, FREE_TIER.storageBytes, formatBytes)}` : ''}`
+  );
+}
+
+main().then(recordOperations, (error: unknown) => {
+  recordOperations();
   console.error(error instanceof Error ? error.message : error);
   process.exit(1);
 });

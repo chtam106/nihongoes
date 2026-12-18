@@ -354,7 +354,7 @@ export const n4Lesson48: Lesson = {
           ruby: [
             { base: '大', reading: 'だい' },
             { base: '丈', reading: 'じょう' },
-            { base: '夫', reading: 'ふ' }
+            { base: '夫', reading: 'ぶ' }
           ]
         },
         {
@@ -795,7 +795,7 @@ export const n4Lesson48: Lesson = {
         {
           jp: '自然の中で 遊ぶ',
           ruby: [
-            { base: '自', reading: 'じ' },
+            { base: '自', reading: 'し' },
             { base: '然', reading: 'ぜん' },
             { base: '中', reading: 'なか' },
             { base: '遊', reading: 'あそ' }
@@ -837,7 +837,7 @@ export const n4Lesson48: Lesson = {
           ruby: [
             { base: '年', reading: 'とし' },
             { base: '寄', reading: 'よ' },
-            { base: '話', reading: 'わ' },
+            { base: '話', reading: 'はなし' },
             { base: '聞', reading: 'き' }
           ],
           meaning: { en: 'listen to older people', vi: 'nghe chuyện của người già' }
@@ -922,7 +922,7 @@ export const n4Lesson48: Lesson = {
           jp: '塾へ 行く',
           ruby: [
             { base: '塾', reading: 'じゅく' },
-            { base: '行', reading: 'こう' }
+            { base: '行', reading: 'い' }
           ],
           meaning: { en: 'go to cram school', vi: 'đi học thêm' }
         },

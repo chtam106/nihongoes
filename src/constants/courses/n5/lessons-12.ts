@@ -491,7 +491,7 @@ export const n5Lesson12: Lesson = {
           ruby: [
             { base: '祇', reading: 'ぎ' },
             { base: '園', reading: 'おん' },
-            { base: '祭', reading: 'まつ' }
+            { base: '祭', reading: 'まつり' }
           ]
         },
         {
@@ -514,7 +514,7 @@ export const n5Lesson12: Lesson = {
           ruby: [
             { base: '祇', reading: 'ぎ' },
             { base: '園', reading: 'おん' },
-            { base: '祭', reading: 'まつ' },
+            { base: '祭', reading: 'まつり' },
             { base: '京', reading: 'きょう' },
             { base: '都', reading: 'と' },
             { base: '祭', reading: 'まつ' },
@@ -658,7 +658,7 @@ export const n5Lesson12: Lesson = {
           ruby: [
             { base: '焼', reading: 'や' },
             { base: '刺', reading: 'さ' },
-            { base: '身', reading: 'し' }
+            { base: '身', reading: 'み' }
           ]
         },
         {

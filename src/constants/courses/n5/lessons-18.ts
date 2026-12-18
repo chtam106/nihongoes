@@ -985,7 +985,7 @@ export const n5Lesson18: Lesson = {
             vi: 'Bận nên khó mà đi xem phim.'
           },
           ruby: [
-            { base: '忙', reading: 'いそ' },
+            { base: '忙', reading: 'いそが' },
             { base: '映', reading: 'えい' },
             { base: '画', reading: 'が' },
             { base: '見', reading: 'み' },

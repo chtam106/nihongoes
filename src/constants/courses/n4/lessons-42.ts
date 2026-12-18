@@ -497,8 +497,7 @@ export const n4Lesson42: Lesson = {
           romaji: 'Ashita desu. Tanoshimi desu ne.',
           meaning: { en: 'Tomorrow. Looking forward to it.', vi: 'Ngày mai. Mong phết nhỉ.' },
           ruby: [
-            { base: '明', reading: 'めい' },
-            { base: '日', reading: 'にち' },
+            { base: '明日', reading: 'あした' },
             { base: '楽', reading: 'たの' }
           ]
         },
@@ -528,11 +527,11 @@ export const n4Lesson42: Lesson = {
           ruby: [
             { base: '自', reading: 'じ' },
             { base: '転', reading: 'てん' },
-            { base: '車', reading: 'くる' },
+            { base: '車', reading: 'しゃ' },
             { base: '買', reading: 'か' },
             { base: '旅', reading: 'りょ' },
             { base: '行', reading: 'こう' },
-            { base: '行', reading: 'こう' }
+            { base: '行', reading: 'い' }
           ]
         },
         {
@@ -710,7 +709,7 @@ export const n4Lesson42: Lesson = {
           ruby: [
             { base: '引', reading: 'ひ' },
             { base: '越', reading: 'こ' },
-            { base: '車', reading: 'くる' },
+            { base: '車', reading: 'くるま' },
             { base: '借', reading: 'か' }
           ]
         },
@@ -871,10 +870,10 @@ export const n4Lesson42: Lesson = {
           },
           ruby: [
             { base: '電', reading: 'でん' },
-            { base: '話', reading: 'はな' },
+            { base: '話', reading: 'わ' },
             { base: '番', reading: 'ばん' },
             { base: '号', reading: 'ごう' },
-            { base: '調', reading: 'ちょう' },
+            { base: '調', reading: 'しら' },
             { base: '時', reading: 'じ' },
             { base: '間', reading: 'かん' }
           ]
