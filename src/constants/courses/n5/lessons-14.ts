@@ -348,7 +348,10 @@ export const n5Lesson14: Lesson = {
       kana: 'もう ～',
       partOfSpeech: 'adverb',
       romaji: 'mō ~',
-      meaning: { en: 'another ~, more ~', vi: 'thêm ~' }
+      meaning: {
+        en: 'another ~, ~ more (e.g. one more, once more)',
+        vi: 'thêm ~ nữa (ví dụ: thêm một cái nữa, thêm một lần nữa)'
+      }
     }
   ],
   phrases: [
