@@ -543,7 +543,7 @@ export const n4Lesson28: Lesson = {
           romaji: 'Ima, tomodachi to Eigo o benkyō shite iru n desu ga, amari jōtatsu shimasen.',
           meaning: {
             en: 'I am studying English with a friend now, but I am not improving much.',
-            vi: 'Bây giờ em đang học tiếng Anh với bạn, nhưng không tiến bộ lắm.'
+            vi: 'Bây giờ em đang học tiếng Anh với một người bạn, nhưng không tiến bộ lắm.'
           },
           ruby: [
             { base: '今', reading: 'いま' },
@@ -1292,7 +1292,7 @@ export const n4Lesson28: Lesson = {
             'Watashi wa tomodachi o sasotte sanka shimashita. Taitei uchi de gēmu o shite imasu ga, kyō wa soto de odorimashita.',
           meaning: {
             en: 'I invited a friend and took part. I usually play games at home, but today we danced outside.',
-            vi: 'Tôi rủ bạn tham gia. Thường ở nhà chơi game, nhưng hôm nay ra ngoài múa.'
+            vi: 'Tôi rủ bạn bè tham gia. Thường ở nhà chơi game, nhưng hôm nay ra ngoài múa.'
           },
           ruby: [
             { base: '私', reading: 'わたし' },

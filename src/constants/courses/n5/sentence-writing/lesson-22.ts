@@ -111,7 +111,7 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'This is the apartment a friend is renting.',
-            vi: 'Đây là căn hộ bạn đang thuê.'
+            vi: 'Đây là căn hộ bạn tôi đang thuê.'
           },
           jp: 'こちらは 友達が 借りて いる アパートです。',
           ruby: [
@@ -213,7 +213,7 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'On Saturday I have plans to see a movie with a friend.',
-            vi: 'Thứ Bảy tôi có hẹn đi xem phim với bạn.'
+            vi: 'Thứ Bảy tôi có hẹn đi xem phim với bạn bè.'
           },
           jp: '土曜日は 友達と 映画を 見る 約束が あります。',
           ruby: [

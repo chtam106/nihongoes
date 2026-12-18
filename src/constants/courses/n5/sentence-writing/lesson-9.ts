@@ -404,7 +404,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'Why are you going home early? ...Because I have plans with a friend.',
-            vi: 'Sao anh về sớm vậy? ...Vì tôi có hẹn với bạn.'
+            vi: 'Sao anh về sớm vậy? ...Vì tôi có hẹn với bạn bè.'
           },
           jp: 'どうして 早く 帰りますか。……友達と 約束が ありますから。',
           ruby: [

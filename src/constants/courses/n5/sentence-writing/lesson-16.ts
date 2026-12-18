@@ -68,7 +68,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'I visit a temple, go to a shrine, and call a friend.',
-            vi: 'Tôi tham quan chùa, đến đền, rồi gọi điện cho bạn.'
+            vi: 'Tôi tham quan chùa, đến đền, rồi gọi điện cho một người bạn.'
           },
           jp: 'お寺を 見学して、神社へ 行って、友達に 電話します。',
           ruby: [

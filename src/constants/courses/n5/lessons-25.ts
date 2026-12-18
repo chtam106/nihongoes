@@ -675,7 +675,7 @@ export const n5Lesson25: Lesson = {
           romaji: 'Tomodachi ga kitara, issho ni bangohan o tabemasu.',
           meaning: {
             en: 'When my friend comes, we will have dinner together.',
-            vi: 'Khi bạn đến, chúng tôi sẽ cùng ăn tối.'
+            vi: 'Khi bạn tôi đến, chúng tôi sẽ cùng ăn tối.'
           },
           ruby: [
             { base: '友', reading: 'とも' },

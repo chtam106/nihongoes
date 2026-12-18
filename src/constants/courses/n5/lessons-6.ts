@@ -1384,7 +1384,7 @@ export const n5Lesson6: Lesson = {
           romaji: 'Doyōbi tomodachi to tenisu o shimashita.',
           meaning: {
             en: 'On Saturday I played tennis with a friend.',
-            vi: 'Thứ bảy tôi đã chơi quần vợt với bạn.'
+            vi: 'Thứ bảy tôi đã chơi quần vợt với bạn bè.'
           },
           ruby: [
             { base: '土', reading: 'ど' },

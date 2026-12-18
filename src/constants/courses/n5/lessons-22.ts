@@ -683,7 +683,7 @@ export const n5Lesson22: Lesson = {
           romaji: 'Tomodachi to eiga o miru yakusoku o shimashita.',
           meaning: {
             en: 'I made a promise to watch a movie with a friend.',
-            vi: 'Tôi hẹn với bạn xem phim.'
+            vi: 'Tôi hẹn với bạn bè xem phim.'
           },
           ruby: [
             { base: '友', reading: 'とも' },

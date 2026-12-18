@@ -392,7 +392,7 @@ export const n5Lesson24: Lesson = {
         {
           jp: '友達が 弁当を くれました。',
           romaji: 'Tomodachi ga bentō o kuremashita.',
-          meaning: { en: 'A friend gave me a boxed lunch.', vi: 'Bạn cho tôi cơm hộp.' },
+          meaning: { en: 'A friend gave me a boxed lunch.', vi: 'Bạn tôi cho tôi cơm hộp.' },
           ruby: [
             { base: '友', reading: 'とも' },
             { base: '達', reading: 'だち' },
@@ -435,7 +435,7 @@ export const n5Lesson24: Lesson = {
           romaji: 'Watashi wa tomodachi ni machi o annaishite agemashita.',
           meaning: {
             en: 'I showed my friend around town.',
-            vi: 'Tôi hướng dẫn bạn tham quan thị trấn.'
+            vi: 'Tôi hướng dẫn bạn tôi tham quan thị trấn.'
           },
           ruby: [
             { base: '私', reading: 'わたし' },
@@ -471,7 +471,7 @@ export const n5Lesson24: Lesson = {
           romaji: 'Watashi wa tomodachi ni hikkoshi o tetsudatte moraimashita.',
           meaning: {
             en: 'My friend helped me move house. (I am the subject and receive the help)',
-            vi: 'Tôi đã được bạn giúp chuyển nhà. (tôi là chủ ngữ, tôi nhận được sự giúp đỡ)'
+            vi: 'Tôi đã được bạn tôi giúp chuyển nhà. (tôi là chủ ngữ, tôi nhận được sự giúp đỡ)'
           },
           ruby: [
             { base: '私', reading: 'わたし' },
@@ -717,7 +717,7 @@ export const n5Lesson24: Lesson = {
           romaji: 'Nichiyōbi tomodachi to kōen e ikimashita.',
           meaning: {
             en: 'On Sunday I went to the park with friends.',
-            vi: 'Chủ nhật tôi đi đến công viên với bạn.'
+            vi: 'Chủ nhật tôi đi đến công viên với bạn bè.'
           },
           ruby: [
             { base: '日', reading: 'にち' },

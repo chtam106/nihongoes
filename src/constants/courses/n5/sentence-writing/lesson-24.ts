@@ -229,7 +229,7 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'Yuki brought a friend along for us.',
-            vi: 'Yuki dẫn bạn đến giúp chúng tôi.'
+            vi: 'Yuki dẫn bạn của mình đến giúp chúng tôi.'
           },
           jp: 'ゆきさんが 友達を 連れて 来て くれました。',
           ruby: [

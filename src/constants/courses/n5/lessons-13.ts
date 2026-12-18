@@ -620,7 +620,7 @@ export const n5Lesson13: Lesson = {
         {
           jp: '私は 友達が 欲しいです。',
           romaji: 'Watashi wa tomodachi ga hoshii desu.',
-          meaning: { en: 'I want friends.', vi: 'Tôi muốn có bạn.' },
+          meaning: { en: 'I want friends.', vi: 'Tôi muốn có bạn bè.' },
           ruby: [
             { base: '私', reading: 'わたし' },
             { base: '友', reading: 'とも' },
