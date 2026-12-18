@@ -1,15 +1,20 @@
 import type { KanjiComponentRole } from '@/constants/kanji/index.ts';
 
-/** Accent color for each kanji component role (shared by the card and the legend). */
+/**
+ * Accent color for each kanji component role (shared by the card and the legend): the main radical
+ * on the Bộ thủ row is plain black, the parts take the Okabe-Ito bluish green and vermillion of the
+ * speaker icons and furigana (per the user's choice).
+ */
 export const COMPONENT_ROLE_COLORS: Record<KanjiComponentRole, string> = {
-  radical: '#1565c0',
-  semantic: '#2e7d32',
-  phonetic: '#e65100',
+  radical: 'rgba(0, 0, 0, 0.87)',
+  semantic: '#009e73',
+  phonetic: '#d55e00',
   other: '#616161'
 };
 
 /**
- * Alternating text colors for the On/Kun readings on a kanji card, so several
- * readings stay apart without chips (black and orange, per the user's choice).
+ * Text colors for the On/Kun readings on a kanji card, in turn, so several readings stay apart
+ * without chips: black first (a lone reading stays black), then vermillion and blue
+ * (per the user's choice).
  */
-export const KANJI_READING_COLORS = ['rgba(0, 0, 0, 0.87)', '#e65100'] as const;
+export const KANJI_READING_COLORS = ['rgba(0, 0, 0, 0.87)', '#d55e00', '#0072b2'] as const;

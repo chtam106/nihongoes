@@ -49,7 +49,7 @@ import { PageContainer } from '@/components/page-container';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { TrackCurrentLesson } from '@/features/course/current-lesson';
-import { useMainDialogueVoices, useUserPreferences } from '@/utils/user-preferences.ts';
+import { useDialogueVoiceOrder, useUserPreferences } from '@/utils/user-preferences.ts';
 import { VocabCardGrid } from '@/components/vocab-card-grid';
 import { KanjiGlossProvider, WordKanjiGlossList } from '@/components/kanji-gloss';
 import type { KanjiGlossMap } from '@/constants/kanji/index.ts';
@@ -172,7 +172,7 @@ function ConversationSceneBlock({
   onToggleTranslation
 }: ConversationSceneBlockProps) {
   const [preferences] = useUserPreferences();
-  const mainVoices = useMainDialogueVoices();
+  const mainVoices = useDialogueVoiceOrder();
   const speakerById = new Map(scene.speakers.map((speaker) => [speaker.id, speaker]));
   const turns = groupConversationTurns(
     scene.lines,

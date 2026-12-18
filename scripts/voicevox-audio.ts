@@ -35,10 +35,10 @@ import ffmpegInstaller from '@ffmpeg-installer/ffmpeg';
 import { COURSE_LEVELS, getCourse, isCourseLevel } from '@/constants/courses';
 import { kanjiTracks } from '@/constants/kanji/tracks';
 import {
-  ALL_MAIN_DIALOGUE_VOICES,
+  DIALOGUE_VOICE_POOL,
   conversationVoices,
   READING_VOICES,
-  type MainDialogueVoices,
+  type Gender,
   miniDialogueVoice,
   VOICEVOX_VOCAB_SPEAKER,
   voicevoxAudioPath
@@ -280,11 +280,13 @@ function sentenceCard(
   };
 }
 
-/** Every voice a dialogue line may get over the voice settings a learner can pick, without repeats. */
-function dialogueVoiceVariants(
-  voiceFor: (main: MainDialogueVoices, mainIndex: number) => number
-): number[] {
-  return [...new Set(ALL_MAIN_DIALOGUE_VOICES.map(voiceFor))];
+/**
+ * Every voice a dialogue line may get: a learner can order the voices of a gender any way, so a
+ * line of a speaker of that gender is made in all of them, the voice of the default order first (its
+ * card keeps the plain id).
+ */
+function dialogueVoiceVariants(gender: Gender, defaultVoice: number): number[] {
+  return [defaultVoice, ...DIALOGUE_VOICE_POOL[gender].filter((voice) => voice !== defaultVoice)];
 }
 
 /** Plain examples get the vocab voice; a mini dialogue alternates like the grammar card. */
@@ -309,9 +311,10 @@ function grammarExampleCards(
 
     const line = groupLine;
 
-    // The voices follow the learner's two voice settings: make the line in each voice it may get.
-    return dialogueVoiceVariants((main) => miniDialogueVoice(line, main)).map((voice, variant) =>
-      sentenceCard(variant ? `${id}@v${voice}` : id, 'dialogue', lessonNumber, example, voice)
+    // The voices follow the learner's voice order: make the line in each voice it may get.
+    return dialogueVoiceVariants(line % 2 === 0 ? 'male' : 'female', miniDialogueVoice(line)).map(
+      (voice, variant) =>
+        sentenceCard(variant ? `${id}@v${voice}` : id, 'dialogue', lessonNumber, example, voice)
     );
   });
 }
@@ -498,16 +501,16 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
       return [];
     });
     const conversation = (lesson.conversation ?? []).flatMap((scene) => {
-      const voicesByMain = ALL_MAIN_DIALOGUE_VOICES.map((main) =>
-        conversationVoices(scene.speakers, scene.lines, main)
-      );
+      const voices = conversationVoices(scene.speakers, scene.lines);
 
       return scene.lines.flatMap((line, index) => {
         const id = `${lesson.number}:${scene.id}:${index}`;
 
-        return dialogueVoiceVariants(
-          (_main, mainIndex) =>
-            voicesByMain[mainIndex].get(line.speakerId) ?? VOICEVOX_VOCAB_SPEAKER
+        const gender = scene.speakers.find((speaker) => speaker.id === line.speakerId)?.gender;
+        const voice = voices.get(line.speakerId);
+
+        return (
+          gender && voice ? dialogueVoiceVariants(gender, voice) : [VOICEVOX_VOCAB_SPEAKER]
         ).map((voice, variant) =>
           sentenceCard(variant ? `${id}@v${voice}` : id, 'conversation', lesson.number, line, voice)
         );

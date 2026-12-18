@@ -6,7 +6,7 @@ import type { KanjiReadingPart } from '@/types/kanji.ts';
 const kanjiChar = /[\u4e00-\u9fff]/;
 
 /** Blue + orange alternate on consecutive kanji; singles use blue. */
-const RUBY_SEGMENT_COLORS = ['#1565c0', '#e65100'] as const;
+const RUBY_SEGMENT_COLORS = ['#0072b2', '#d55e00'] as const;
 
 function rubySegmentRtStyle(toneIndex: number): CSSProperties {
   return {
