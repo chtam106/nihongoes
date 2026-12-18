@@ -44,11 +44,16 @@ import { SpeakButton } from '@/components/speak-button';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { FLASHCARD_MAX_WIDTH, FLASHCARD_MIN_HEIGHT } from '@/theme/flashcard.ts';
-import { useKanjiListHasHanViet, WordKanjiGlossList } from '@/components/kanji-gloss';
+import {
+  useKanjiListHasHanViet,
+  useSingleKanjiHanViet,
+  WordKanjiGlossList
+} from '@/components/kanji-gloss';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
 import { speakJapanese } from '@/utils/speech.ts';
+import { formatExampleMeaning, isSingleKanjiWord } from '@/constants/kanji/index.ts';
 import { sourceWordOf, withoutSourceWord } from '@/utils/loanword-meaning';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import { hasTextSelection } from '@/utils/text-selection.ts';
@@ -149,6 +154,8 @@ type FlashcardFaceProps = {
   isFront?: boolean;
   /** A kanji example word: drawn at the kanji word size, near the kanji it comes from. */
   kanjiWord?: boolean;
+  /** The VI meaning starts with a `[Hán-Việt]` (a kanji card, a word that is one kanji). */
+  hanVietPrefixed?: boolean;
 };
 
 function FlashcardFace({
@@ -159,6 +166,7 @@ function FlashcardFace({
   grammar,
   readingOnMeaningFace,
   kanjiWord = false,
+  hanVietPrefixed = false,
   isFront = false
 }: FlashcardFaceProps) {
   const { t } = useTranslation();
@@ -207,9 +215,7 @@ function FlashcardFace({
   const meaningText = isFront
     ? withoutHanViet(
         grammar ? item.meaning[locale] : withoutSourceWord(item.kana, item.meaning[locale]),
-        locale,
-        type,
-        kanjiWord
+        hanVietPrefixed
       )
     : item.meaning[locale];
   const showNote = Boolean(noteMatch) && isFront;
@@ -258,20 +264,29 @@ function FlashcardFace({
   }
 
   // The reading sits above the meaning, so the learner can check how the kanji is read.
+  // Kanji review: above the meaning, the word again with its reading as furigana, so the learner
+  // checks the reading against the kanji (per the user's choice). A lone kanji card has no ruby of
+  // its own, so its reading goes over the glyph.
   if (readingOnMeaningFace && item.kana) {
+    const ruby =
+      item.ruby ??
+      (item.kanji && [...item.kanji].length === 1
+        ? [{ base: item.kanji, reading: item.kana }]
+        : undefined);
+
     return (
       <Stack spacing={1} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
         <Typography
           component="p"
           lang="ja"
-          color="text.secondary"
           sx={{
             fontFamily: FONT_FAMILY_JP,
             fontSize: '1.5rem',
+            fontWeight: 600,
             textAlign: 'center'
           }}
         >
-          {item.kana}
+          <FuriganaText text={item.kanji ?? item.kana} ruby={ruby} />
         </Typography>
         {meaning}
       </Stack>
@@ -390,7 +405,7 @@ type FlipCardProps = {
 };
 
 export function FlipCard({
-  item,
+  item: rawItem,
   locale,
   front,
   type,
@@ -401,20 +416,35 @@ export function FlipCard({
   onFlip
 }: FlipCardProps) {
   const { t } = useTranslation();
+  // A course word that is one kanji (店) shows its Hán-Việt with the VI meaning, `[Điếm] cửa hàng`,
+  // instead of a kanji list (per the user's choice); a kanji example word of one kanji has it in its data.
+  const singleHanViet = useSingleKanjiHanViet()(
+    locale === 'vi' && type === 'vocab' && !kanjiWord ? rawItem.kanji : undefined
+  );
+  const item = singleHanViet
+    ? {
+        ...rawItem,
+        meaning: {
+          ...rawItem.meaning,
+          vi: formatExampleMeaning(rawItem.meaning.vi, singleHanViet)
+        }
+      }
+    : rawItem;
+  const hanVietPrefixed =
+    locale === 'vi' && (type === 'kanji' || Boolean(kanjiWord) || Boolean(singleHanViet));
   const [ownFlipped, setOwnFlipped] = useState(false);
   const flipped = controlledFlipped ?? ownFlipped;
   const back: FlashcardFront = front === 'ja' ? 'meaning' : 'ja';
-  // A word with kanji lists them on its answer face, a course word of one kanji (店) included, for its
-  // Hán-Việt and kanji meaning, and so does a phrase that is one word (定食, 別々に). A set expression
-  // (ご注文は？, per the user's choice), a lone kanji card and a kanji example word of one kanji
-  // (三, whose kanji card is in the same deck) do not.
+  // A word with kanji lists them on its answer face, for its Hán-Việt and kanji meaning; so does a
+  // phrase that is one word (定食, 別々に). A word that is one kanji (店, 七), whose meaning starts with
+  // its [Hán-Việt], a set expression (ご注文は？) and a lone kanji card do not (per the user's choice).
   const oneWordPhrase =
     type === 'phrase' &&
     item.partOfSpeech !== undefined &&
     item.partOfSpeech !== 'expression' &&
     item.partOfSpeech !== 'interjection';
   const glossWord =
-    (type === 'vocab' || oneWordPhrase) && item.kanji && (!kanjiWord || [...item.kanji].length > 1)
+    (type === 'vocab' || oneWordPhrase) && item.kanji && !isSingleKanjiWord(item.kanji)
       ? item.kanji
       : undefined;
   // With the meaning in front, a kanji card's Hán-Việt moves to the Japanese face (under the word,
@@ -424,7 +454,7 @@ export function FlipCard({
   const hasKanjiList = useKanjiListHasHanViet(glossWord);
   const movedHanViet =
     front === 'meaning' && !hasKanjiList
-      ? hanVietOf(item.meaning[locale], locale, type, kanjiWord)
+      ? hanVietOf(item.meaning[locale], hanVietPrefixed)
       : undefined;
   // Likewise a loanword's English source word, hidden on the meaning front, shows under the word.
   const movedSourceWord =
@@ -439,6 +469,7 @@ export function FlipCard({
       grammar={grammar}
       readingOnMeaningFace={readingOnMeaningFace}
       kanjiWord={kanjiWord}
+      hanVietPrefixed={hanVietPrefixed}
     />
   );
   // Anything that changes what a face shows, so it fits its text again.
@@ -565,6 +596,7 @@ export function FlipCard({
             grammar={grammar}
             readingOnMeaningFace={readingOnMeaningFace}
             kanjiWord={kanjiWord}
+            hanVietPrefixed={hanVietPrefixed}
             isFront
           />
         </FitToCard>
@@ -618,29 +650,14 @@ export function FlipCard({
 
 const HAN_VIET_PREFIX = /^\[([^\]]+)\]\s+(?=\S)/;
 
-/** True for the cards whose VI meaning starts with the Hán-Việt: kanji cards and kanji example words. */
-function carriesHanViet(locale: Locale, type: FlashcardCardType, kanjiWord: boolean) {
-  return locale === 'vi' && (type === 'kanji' || kanjiWord);
+/** `[Nhất nguyệt] tháng Một` -> `tháng Một` when the meaning carries a Hán-Việt prefix. */
+function withoutHanViet(meaning: string, prefixed: boolean): string {
+  return prefixed ? meaning.replace(HAN_VIET_PREFIX, '') : meaning;
 }
 
-/** `[Nhất nguyệt] tháng Một` -> `tháng Một` on a kanji card; any other meaning is unchanged. */
-function withoutHanViet(
-  meaning: string,
-  locale: Locale,
-  type: FlashcardCardType,
-  kanjiWord: boolean
-): string {
-  return carriesHanViet(locale, type, kanjiWord) ? meaning.replace(HAN_VIET_PREFIX, '') : meaning;
-}
-
-/** `[Nhất nguyệt] tháng Một` -> `Nhất nguyệt` on a kanji card, else undefined. */
-function hanVietOf(
-  meaning: string,
-  locale: Locale,
-  type: FlashcardCardType,
-  kanjiWord: boolean
-): string | undefined {
-  return carriesHanViet(locale, type, kanjiWord) ? HAN_VIET_PREFIX.exec(meaning)?.[1] : undefined;
+/** `[Nhất nguyệt] tháng Một` -> `Nhất nguyệt` when the meaning carries a Hán-Việt prefix. */
+function hanVietOf(meaning: string, prefixed: boolean): string | undefined {
+  return prefixed ? HAN_VIET_PREFIX.exec(meaning)?.[1] : undefined;
 }
 
 /** Moving to another card: the old one slides out left as the new one slides in. */

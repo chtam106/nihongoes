@@ -15,6 +15,7 @@ import { type Theme } from '@mui/material/styles';
 import {
   capitalizeHanViet,
   formatKanjiMeaning,
+  isSingleKanjiWord,
   type KanjiExampleKanji,
   type KanjiGlossMap
 } from '@/constants/kanji/index.ts';
@@ -323,6 +324,20 @@ type WordKanjiGlossListProps = {
  * looked up in the page's `KanjiGlossProvider`. A kanji it does not know shows as
  * its glyph alone, so the list is never missing one. Renders nothing without a provider.
  */
+/**
+ * The Hán-Việt of a word that is one kanji (店 -> `điếm`), from the page's `KanjiGlossProvider`
+ * (the first reading when the kanji has several), else undefined. Such a word shows it with its
+ * meaning, `[Điếm] cửa hàng`, and no kanji list on a flashcard (per the user's choice).
+ */
+export function useSingleKanjiHanViet(): (word: string | undefined) => string | undefined {
+  const glosses = useContext(KanjiGlossContext);
+
+  return (word) =>
+    glosses && word && isSingleKanjiWord(word)
+      ? glosses[word]?.hanViet?.split(/[/,]/)[0].trim() || undefined
+      : undefined;
+}
+
 export function WordKanjiGlossList({ word, flashcard, cardPadding }: WordKanjiGlossListProps) {
   const glosses = useContext(KanjiGlossContext);
 

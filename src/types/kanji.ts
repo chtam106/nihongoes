@@ -41,10 +41,10 @@ export type KanjiExample = {
    */
   hanViet?: string;
   /**
-   * The word's other kanji, in surface order without repeats. Leave it out in
-   * `lessons.ts`: `tracks.ts` fills it in at load time (`han-viet.ts`).
+   * Every kanji of the word, the card's own included, in surface order without repeats. Leave it
+   * out in `lessons.ts`: `tracks.ts` fills it in at load time (`han-viet.ts`).
    */
-  otherKanji?: KanjiExampleKanji[];
+  wordKanji?: KanjiExampleKanji[];
 };
 
 /**
