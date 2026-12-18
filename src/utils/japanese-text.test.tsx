@@ -51,7 +51,7 @@ describe('renderJapaneseText', () => {
       <>{renderJapaneseText('日本語', [{ base: '日', reading: 'に' }])}</>
     );
 
-    expect(rendered).toContain('<ruby lang="ja">日<rt style="color:#1565c0">に</rt></ruby>');
+    expect(rendered).toContain('<ruby lang="ja">日<rt style="color:#0072b2">に</rt></ruby>');
     expect(rendered).toContain('<span lang="ja">本語</span>');
   });
 
@@ -65,8 +65,8 @@ describe('renderJapaneseText', () => {
       </>
     );
 
-    expect(rendered).toContain('<ruby lang="ja">定<rt style="color:#1565c0">じょう</rt></ruby>');
-    expect(rendered).toContain('<ruby lang="ja">規<rt style="color:#e65100">ぎ</rt></ruby>');
+    expect(rendered).toContain('<ruby lang="ja">定<rt style="color:#0072b2">じょう</rt></ruby>');
+    expect(rendered).toContain('<ruby lang="ja">規<rt style="color:#d55e00">ぎ</rt></ruby>');
   });
 
   it('colors separated ruby segments each with the default blue tone', () => {
@@ -79,9 +79,9 @@ describe('renderJapaneseText', () => {
       </>
     );
 
-    expect(rendered).toContain('<ruby lang="ja">日<rt style="color:#1565c0">に</rt></ruby>');
+    expect(rendered).toContain('<ruby lang="ja">日<rt style="color:#0072b2">に</rt></ruby>');
     expect(rendered).toContain('<span lang="ja">本</span>');
-    expect(rendered).toContain('<ruby lang="ja">人<rt style="color:#1565c0">じん</rt></ruby>');
+    expect(rendered).toContain('<ruby lang="ja">人<rt style="color:#0072b2">じん</rt></ruby>');
   });
 
   it('can disable furigana colors explicitly', () => {

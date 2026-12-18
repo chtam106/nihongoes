@@ -1,9 +1,11 @@
 import { storageKey } from '@/constants/site.ts';
 import {
+  DEFAULT_DIALOGUE_VOICE_ORDER,
+  type DialogueVoiceOrder,
   isReadingVoice,
-  mainDialogueVoices,
-  type MainDialogueVoices,
-  type ReadingVoice
+  legacyVoiceOrder,
+  type ReadingVoice,
+  sanitizeVoiceOrder
 } from '@/constants/voicevox.ts';
 import { readPersistedValue, usePersistentState } from '@/utils/use-persistent-state.ts';
 
@@ -17,12 +19,8 @@ export type UserPreferences = {
   showReviewReminder: boolean;
   /** VOICEVOX voice for words and plain sentences (dialogue lines keep each speaker's voice). */
   readingVoice: ReadingVoice;
-  /**
-   * Main voice of the other gender, for dialogues: Nam 1 / Nam 2 while the reading voice is a
-   * woman's, Nữ 1 / Nữ 2 while it is a man's (a stored voice of the wrong gender is read as that
-   * gender's default, `effectiveOtherVoice`).
-   */
-  otherVoice: ReadingVoice;
+  /** Which voice the 1st, 2nd... woman and man of a dialogue get (`DialogueVoiceOrder`). */
+  dialogueVoiceOrder: DialogueVoiceOrder;
 };
 
 export const DEFAULT_USER_PREFERENCES: UserPreferences = {
@@ -34,7 +32,7 @@ export const DEFAULT_USER_PREFERENCES: UserPreferences = {
   showTranslationsByDefault: false,
   showReviewReminder: true,
   readingVoice: 'female2',
-  otherVoice: 'male2'
+  dialogueVoiceOrder: DEFAULT_DIALOGUE_VOICE_ORDER
 };
 
 const USER_PREFERENCES_KEY = storageKey('USER_PREFERENCES');
@@ -45,6 +43,10 @@ function sanitizeUserPreferences(value: unknown): UserPreferences {
   }
 
   const record = value as Record<string, unknown>;
+  const readingVoice = isReadingVoice(record.readingVoice)
+    ? record.readingVoice
+    : DEFAULT_USER_PREFERENCES.readingVoice;
+  const storedOrder = record.dialogueVoiceOrder as Record<string, unknown> | undefined;
 
   return {
     showScrollToTop:
@@ -73,12 +75,15 @@ function sanitizeUserPreferences(value: unknown): UserPreferences {
       typeof record.showReviewReminder === 'boolean'
         ? record.showReviewReminder
         : DEFAULT_USER_PREFERENCES.showReviewReminder,
-    readingVoice: isReadingVoice(record.readingVoice)
-      ? record.readingVoice
-      : DEFAULT_USER_PREFERENCES.readingVoice,
-    otherVoice: isReadingVoice(record.otherVoice)
-      ? record.otherVoice
-      : DEFAULT_USER_PREFERENCES.otherVoice
+    readingVoice,
+    // Settings saved before the order existed: start it from the old reading and other-gender voices.
+    dialogueVoiceOrder:
+      storedOrder && typeof storedOrder === 'object'
+        ? {
+            female: sanitizeVoiceOrder('female', storedOrder.female),
+            male: sanitizeVoiceOrder('male', storedOrder.male)
+          }
+        : legacyVoiceOrder(readingVoice, record.otherVoice)
   };
 }
 
@@ -98,9 +103,9 @@ export function useUserPreferences() {
   );
 }
 
-/** The female and male main voices dialogues use, from the two voice settings. */
-export function useMainDialogueVoices(): MainDialogueVoices {
+/** The voice order dialogues use, from the settings. */
+export function useDialogueVoiceOrder(): DialogueVoiceOrder {
   const [preferences] = useUserPreferences();
 
-  return mainDialogueVoices(preferences.readingVoice, preferences.otherVoice);
+  return preferences.dialogueVoiceOrder;
 }

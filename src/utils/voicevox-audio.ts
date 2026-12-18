@@ -40,12 +40,16 @@ export function pauseVoicevoxAudio(): boolean {
   return true;
 }
 
-/** Plays a paused clip on from where it stopped. */
+/** How far a resumed clip steps back, so the listener catches the words cut off by the pause. */
+export const RESUME_REWIND_SECONDS = 0.5;
+
+/** Plays a paused clip on from RESUME_REWIND_SECONDS before where it stopped (or its start). */
 export function resumeVoicevoxAudio(): boolean {
   if (!audioElement || !audioElement.paused || audioElement.ended) {
     return false;
   }
 
+  audioElement.currentTime = Math.max(0, audioElement.currentTime - RESUME_REWIND_SECONDS);
   audioElement.play().catch(() => {});
 
   return true;
