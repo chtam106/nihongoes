@@ -5,7 +5,11 @@ import {
   type DefaultCollection,
   type FlashcardCard
 } from '@/constants/flashcards/collections.ts';
-import { formatExampleMeaning, formatKanjiMeaning } from '@/constants/kanji/index.ts';
+import {
+  formatExampleMeaning,
+  formatKanjiMeaning,
+  isSingleKanjiWord
+} from '@/constants/kanji/index.ts';
 import { kanjiTracks } from '@/constants/kanji/tracks.ts';
 import { kanjiPartsAskText, kanjiReadingsAskContext } from '@/features/flashcards/study-menu.ts';
 import type { RubySegment } from '@/types/course.ts';
@@ -47,10 +51,14 @@ function exampleWordCard(example: KanjiExample): ResolvableFlashcard | null {
       kana: reading,
       romaji: reading,
       ruby,
-      meaning: {
-        en: example.meaning.en,
-        vi: formatExampleMeaning(example.meaning.vi, example.hanViet)
-      }
+      // No [Hán-Việt] prefix: the card's kanji list gives each kanji's, except on a word that is one
+      // kanji (七), which has no list (per the user's choice).
+      meaning: isSingleKanjiWord(word)
+        ? {
+            en: example.meaning.en,
+            vi: formatExampleMeaning(example.meaning.vi, example.hanViet)
+          }
+        : example.meaning
     }
   };
 }

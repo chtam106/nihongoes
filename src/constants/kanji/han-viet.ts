@@ -210,16 +210,15 @@ export function buildMeaningMap(lessons: KanjiLesson[]): Map<string, Bilingual> 
 }
 
 /**
- * The kanji of an example word other than the card's own, in surface order
- * without repeats (々 is skipped), each with its Hán-Việt and card meaning.
+ * Every kanji of an example word, the card's own included (per the user's choice), in surface
+ * order without repeats (々 is skipped), each with its Hán-Việt and card meaning.
  */
-export function exampleOtherKanji(
+export function exampleKanji(
   example: KanjiExample,
-  own: string,
   hanVietMap: Map<string, string>,
   meanings: Map<string, Bilingual>
 ): KanjiExampleKanji[] {
-  const seen = new Set([own]);
+  const seen = new Set<string>();
   const result: KanjiExampleKanji[] = [];
 
   for (const char of example.parts.map((part) => part.text).join('')) {
@@ -305,8 +304,7 @@ export function exampleHanViet(example: KanjiExample, map: Map<string, string>):
 
 /**
  * Each lesson with `hanViet` filled in on every example word and every
- * component part that has one, and `otherKanji` on every example word that
- * holds a kanji besides the card's own.
+ * component part that has one, and `wordKanji` (every kanji of the word) on every example word.
  */
 export function withHanViet(
   lessons: KanjiLesson[],
@@ -324,12 +322,12 @@ export function withHanViet(
       }),
       examples: entry.examples.map((example) => {
         const hanViet = exampleHanViet(example, map);
-        const otherKanji = exampleOtherKanji(example, entry.char, map, meanings);
+        const wordKanji = exampleKanji(example, map, meanings);
 
         return {
           ...example,
           ...(hanViet ? { hanViet } : {}),
-          ...(otherKanji.length > 0 ? { otherKanji } : {})
+          ...(wordKanji.length > 0 ? { wordKanji } : {})
         };
       })
     }))

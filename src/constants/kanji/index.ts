@@ -125,16 +125,17 @@ export function splitKanjiMeaning(value: string): { hanViet: string | null; mean
 }
 
 /**
- * `[Nhất nguyệt] tháng Một`: a kanji example word's Vietnamese meaning with the
- * word's Hán-Việt (`KanjiExample.hanViet`) in front, capitalized like
- * `formatKanjiMeaning`. Without a Hán-Việt the meaning is returned unchanged.
+ * `[Thất] bảy (số 7)`: a Vietnamese word meaning with the Hán-Việt in front, capitalized like
+ * `formatKanjiMeaning`. Used for a word that is one kanji, which shows no kanji list (per the
+ * user's choice). Without a Hán-Việt the meaning is returned unchanged.
  */
 export function formatExampleMeaning(meaning: string, hanViet: string | undefined): string {
-  if (!hanViet) {
-    return meaning;
-  }
+  return hanViet ? `[${capitalizeHanViet(hanViet)}] ${meaning}` : meaning;
+}
 
-  return `[${hanViet.charAt(0).toUpperCase()}${hanViet.slice(1)}] ${meaning}`;
+/** True for a word that is a single kanji (七, 店): it shows its Hán-Việt with the meaning instead of a kanji list. */
+export function isSingleKanjiWord(word: string | undefined): boolean {
+  return Boolean(word && /^\p{Script=Han}$/u.test(word));
 }
 
 export function kanjiTrackPath(trackSlug: string): string {
