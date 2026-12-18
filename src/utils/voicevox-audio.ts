@@ -1,4 +1,18 @@
+import revisions from '@/constants/voicevox-revisions.json';
 import { VOICEVOX_AUDIO_BASE_URL, voicevoxAudioPath } from '@/constants/voicevox.ts';
+
+/**
+ * Clips remade after they were first uploaded (`v30/abc.m4a` -> 2), written by pnpm voicevox:upload.
+ * Clips are cached for a year, so a remade one is asked for as `?v=N`, a URL no cache has yet.
+ */
+const clipRevisions: Record<string, number> = revisions;
+
+/** The URL of a clip, with `?v=N` once it has been remade. */
+export function voicevoxAudioUrl(path: string): string {
+  const revision = clipRevisions[path];
+
+  return `${VOICEVOX_AUDIO_BASE_URL}/${path}${revision ? `?v=${revision}` : ''}`;
+}
 
 /** Clips that failed to load this session (not generated yet): go straight to Web Speech. */
 const missingPaths = new Set<string>();
@@ -46,7 +60,7 @@ export function playVoicevoxAudio(text: string, voice: number, onMissing: () => 
   };
 
   audio.onerror = fail;
-  audio.src = `${VOICEVOX_AUDIO_BASE_URL}/${path}`;
+  audio.src = voicevoxAudioUrl(path);
   audio.play().catch((error: unknown) => {
     const name = error instanceof DOMException ? error.name : '';
 
