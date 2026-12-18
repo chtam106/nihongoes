@@ -3,6 +3,12 @@
  * them from (`NEXT_PUBLIC_VOICEVOX_AUDIO_URL`). Only new or changed files are sent: the sha256 of
  * every uploaded file is kept in `voicevox-out/uploaded.json`.
  *
+ * A file name is the hash of the text it speaks, not of its reading, so a clip remade after a
+ * reading fix keeps its name. When an upload replaces a clip that was already on R2 with other
+ * bytes, its revision in `src/constants/voicevox-revisions.json` goes up by one, and the site asks
+ * for it as `?v=N`: browsers and the Cloudflare cache see a new URL and fetch the new clip, while
+ * every other clip stays cached for a year. Upload first, then deploy the site with that file.
+ *
  * After each upload the two records (`cache.json`: what pnpm voicevox:audio made, `uploaded.json`:
  * what is on R2) are backed up to `_meta/` in the bucket. If `voicevox-out/` is lost, `--restore`
  * brings them back, and pnpm voicevox:audio then skips every clip already on R2 instead of making
@@ -15,6 +21,7 @@
  *   pnpm voicevox:upload --dry-run   (list what would be uploaded)
  *   pnpm voicevox:upload --force     (upload everything again)
  *   pnpm voicevox:upload --restore   (download the records from R2 into voicevox-out/)
+ *   pnpm voicevox:upload --headers   (set CACHE_CONTROL again on every clip already on R2)
  *
  * Uses the S3-compatible API with a hand-rolled SigV4 signature, so it needs no AWS SDK.
  */
@@ -28,15 +35,17 @@ const outDir = join(rootDir, 'voicevox-out');
 const audioDir = join(outDir, 'audio');
 const recordPath = join(outDir, 'uploaded.json');
 const cachePath = join(outDir, 'cache.json');
+const revisionsPath = join(rootDir, 'src', 'constants', 'voicevox-revisions.json');
 /** The local records backed up to the bucket, by file name under `_meta/`. */
 const META_FILES = { 'cache.json': cachePath, 'uploaded.json': recordPath };
 const CONCURRENCY = 8;
-/** A file name is the hash of the text it speaks, so a cached copy is right for as long as it is kept. */
+/** A clip never changes under its URL: a remade one gets a new `?v=N` (see the top of this file). */
 const CACHE_CONTROL = 'public, max-age=31536000, immutable';
 
 const dryRun = process.argv.includes('--dry-run');
 const force = process.argv.includes('--force');
 const restore = process.argv.includes('--restore');
+const headers = process.argv.includes('--headers');
 
 const sha256 = (data: Buffer | string) => createHash('sha256').update(data).digest('hex');
 const hmac = (key: Buffer | string, data: string) =>
@@ -132,6 +141,65 @@ async function putObject(
   }
 }
 
+/** Sets CACHE_CONTROL on a clip already on R2 by copying it onto itself (no re-upload). */
+async function resetHeaders(config: R2Config, key: string): Promise<void> {
+  const source = `/${config.bucket}/${key.split('/').map(encodeURIComponent).join('/')}`;
+  let response: Response | undefined;
+
+  // R2 answers 429 when one object is written too often (for example during an upload run), and a
+  // long run meets the odd dropped connection: wait and try again.
+  for (let attempt = 0; ; attempt++) {
+    try {
+      response = await r2Request(config, 'PUT', key, undefined, {
+        'cache-control': CACHE_CONTROL,
+        'content-type': 'audio/mp4',
+        'x-amz-copy-source': source,
+        'x-amz-metadata-directive': 'REPLACE'
+      });
+    } catch (error) {
+      if (attempt === 5) {
+        throw error;
+      }
+    }
+
+    if ((response && response.status !== 429) || attempt === 5) {
+      break;
+    }
+
+    response = undefined;
+    await new Promise((resolve) => setTimeout(resolve, 1000 * 2 ** attempt));
+  }
+
+  if (!response) {
+    throw new Error(`COPY ${key}: no response`);
+  }
+
+  if (!response.ok) {
+    throw new Error(`COPY ${key}: ${response.status} ${await response.text()}`);
+  }
+}
+
+/** Runs task on every item, CONCURRENCY at a time, logging progress. */
+async function runAll<T>(items: T[], task: (item: T) => Promise<void>, onProgress?: () => void) {
+  let next = 0;
+  let done = 0;
+  const worker = async () => {
+    while (next < items.length) {
+      await task(items[next++]);
+      done++;
+
+      if (done % 50 === 0 || done === items.length) {
+        onProgress?.();
+        console.log(`${done} / ${items.length}`);
+      }
+    }
+  };
+
+  await Promise.all(Array.from({ length: CONCURRENCY }, worker));
+
+  return done;
+}
+
 /** Copies the local records to `_meta/` in the bucket. */
 async function backupMeta(config: R2Config): Promise<void> {
   for (const [name, path] of Object.entries(META_FILES)) {
@@ -184,23 +252,52 @@ async function main() {
     return;
   }
 
+  if (headers) {
+    const keys = Object.keys(
+      JSON.parse(readFileSync(recordPath, 'utf8')) as Record<string, string>
+    );
+    const config = readConfig();
+
+    console.log(`${keys.length} clips to update`);
+
+    if (!dryRun) {
+      await runAll(keys, (key) => resetHeaders(config, key));
+      console.log(`Done: cache-control is now "${CACHE_CONTROL}".`);
+    }
+
+    return;
+  }
+
   if (!existsSync(audioDir)) {
     throw new Error('voicevox-out/audio is empty: run pnpm voicevox:audio first.');
   }
 
-  const record: Record<string, string> =
-    existsSync(recordPath) && !force
-      ? (JSON.parse(readFileSync(recordPath, 'utf8')) as Record<string, string>)
-      : {};
+  // Read even with --force, so a clip that comes back with other bytes still gets a new revision.
+  const record: Record<string, string> = existsSync(recordPath)
+    ? (JSON.parse(readFileSync(recordPath, 'utf8')) as Record<string, string>)
+    : {};
+  const revisions: Record<string, number> = existsSync(revisionsPath)
+    ? (JSON.parse(readFileSync(revisionsPath, 'utf8')) as Record<string, number>)
+    : {};
   const pending = listFiles(audioDir)
     .map((path) => {
       const body = readFileSync(path);
 
       return { key: relative(audioDir, path).split(sep).join('/'), body, hash: sha256(body) };
     })
-    .filter((file) => record[file.key] !== file.hash);
+    .filter((file) => force || record[file.key] !== file.hash);
+  const replaced = pending.filter((file) => record[file.key] && record[file.key] !== file.hash);
+  const saveRevisions = () => {
+    const sorted = Object.fromEntries(
+      Object.entries(revisions).sort(([a], [b]) => a.localeCompare(b))
+    );
 
-  console.log(`${pending.length} files to upload`);
+    writeFileSync(revisionsPath, `${JSON.stringify(sorted, null, 2)}\n`);
+  };
+
+  console.log(
+    `${pending.length} files to upload, ${replaced.length} of them replacing an older clip`
+  );
 
   if (dryRun || pending.length === 0) {
     pending.slice(0, 20).forEach((file) => console.log(`  ${file.key}`));
@@ -209,34 +306,41 @@ async function main() {
   }
 
   const config = readConfig();
-  let done = 0;
-  let next = 0;
-
-  const worker = async () => {
-    while (next < pending.length) {
-      const file = pending[next++];
-
-      await putObject(config, file.key, file.body);
-      record[file.key] = file.hash;
-      done++;
-
-      if (done % 50 === 0 || done === pending.length) {
-        // Save as we go, so a stopped run does not upload the same files again.
-        writeFileSync(recordPath, `${JSON.stringify(record, null, 2)}\n`);
-        console.log(`${done} / ${pending.length}`);
-      }
-    }
-  };
+  let done: number;
 
   try {
-    await Promise.all(Array.from({ length: CONCURRENCY }, worker));
+    done = await runAll(
+      pending,
+      async (file) => {
+        await putObject(config, file.key, file.body);
+
+        // A clip that was on R2 with other bytes: a new revision, so caches fetch it again.
+        if (record[file.key] && record[file.key] !== file.hash) {
+          revisions[file.key] = (revisions[file.key] ?? 1) + 1;
+        }
+
+        record[file.key] = file.hash;
+      },
+      // Save as we go, so a stopped run does not upload the same files again.
+      () => {
+        writeFileSync(recordPath, `${JSON.stringify(record, null, 2)}\n`);
+        saveRevisions();
+      }
+    );
   } finally {
     writeFileSync(recordPath, `${JSON.stringify(record, null, 2)}\n`);
+    saveRevisions();
   }
 
   await backupMeta(config);
 
   console.log(`Done: uploaded ${done} files to ${config.bucket}.`);
+
+  if (replaced.length > 0) {
+    console.log(
+      `${replaced.length} clips have a new revision in src/constants/voicevox-revisions.json: deploy the site so it asks for them.`
+    );
+  }
 }
 
 main().catch((error: unknown) => {
