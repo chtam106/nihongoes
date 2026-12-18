@@ -534,7 +534,7 @@ export const n4Lesson38: Lesson = {
           },
           ruby: [
             { base: '先', reading: 'せん' },
-            { base: '生', reading: 'う' },
+            { base: '生', reading: 'せい' },
             { base: '回', reading: 'かい' },
             { base: '覧', reading: 'らん' }
           ]
@@ -569,8 +569,8 @@ export const n4Lesson38: Lesson = {
             { base: '室', reading: 'しつ' },
             { base: '整', reading: 'せい' },
             { base: '理', reading: 'り' },
-            { base: '上', reading: 'うえ' },
-            { base: '手', reading: 'て' }
+            { base: '上', reading: 'じょう' },
+            { base: '手', reading: 'ず' }
           ]
         },
         {
@@ -598,8 +598,8 @@ export const n4Lesson38: Lesson = {
             vi: 'Nghe nói thầy đã viết cuốn "Phương pháp sắp xếp khéo léo".'
           },
           ruby: [
-            { base: '上', reading: 'うえ' },
-            { base: '手', reading: 'て' },
+            { base: '上', reading: 'じょう' },
+            { base: '手', reading: 'ず' },
             { base: '整', reading: 'せい' },
             { base: '理', reading: 'り' },
             { base: '方', reading: 'ほう' },

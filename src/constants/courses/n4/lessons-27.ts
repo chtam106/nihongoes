@@ -433,7 +433,7 @@ export const n4Lesson27: Lesson = {
             { base: '天', reading: 'てん' },
             { base: '気', reading: 'き' },
             { base: '日', reading: 'ひ' },
-            { base: '海', reading: 'う' },
+            { base: '海', reading: 'うみ' },
             { base: '見', reading: 'み' }
           ]
         },
@@ -1011,7 +1011,7 @@ export const n4Lesson27: Lesson = {
             { base: '天', reading: 'てん' },
             { base: '気', reading: 'き' },
             { base: '日', reading: 'ひ' },
-            { base: '海', reading: 'う' },
+            { base: '海', reading: 'うみ' },
             { base: '見', reading: 'み' }
           ]
         },

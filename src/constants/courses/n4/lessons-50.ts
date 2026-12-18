@@ -356,7 +356,7 @@ export const n4Lesson50: Lesson = {
           ruby: [
             { base: '練', reading: 'れん' },
             { base: '習', reading: 'しゅう' },
-            { base: '大', reading: 'おお' },
+            { base: '大', reading: 'たい' },
             { base: '変', reading: 'へん' }
           ]
         },
@@ -428,7 +428,7 @@ export const n4Lesson50: Lesson = {
             { base: '自', reading: 'し' },
             { base: '然', reading: 'ぜん' },
             { base: '中', reading: 'なか' },
-            { base: '見', reading: 'けん' }
+            { base: '見', reading: 'み' }
           ]
         },
         {

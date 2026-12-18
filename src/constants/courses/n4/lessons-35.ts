@@ -435,8 +435,8 @@ export const n4Lesson35: Lesson = {
             { base: '冬', reading: 'ふゆ' },
             { base: '休', reading: 'やす' },
             { base: '行', reading: 'い' },
-            { base: '所', reading: 'じょ' },
-            { base: '知', reading: 'ち' }
+            { base: '所', reading: 'ところ' },
+            { base: '知', reading: 'し' }
           ]
         },
         {
@@ -446,7 +446,7 @@ export const n4Lesson35: Lesson = {
           meaning: { en: 'About how many days do you plan to go?', vi: 'Anh định đi mấy ngày?' },
           ruby: [
             { base: '何', reading: 'なん' },
-            { base: '日', reading: 'にっ' },
+            { base: '日', reading: 'にち' },
             { base: '行', reading: 'い' }
           ]
         },

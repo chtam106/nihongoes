@@ -583,7 +583,7 @@ export const n5Lesson17: Lesson = {
           },
           ruby: [
             { base: '私', reading: 'わたし' },
-            { base: '薬', reading: 'くす' },
+            { base: '薬', reading: 'くすり' },
             { base: '持', reading: 'も' },
             { base: '行', reading: 'い' }
           ]
@@ -763,7 +763,7 @@ export const n5Lesson17: Lesson = {
           ruby: [
             { base: '病', reading: 'びょう' },
             { base: '気', reading: 'き' },
-            { base: '薬', reading: 'くす' },
+            { base: '薬', reading: 'くすり' },
             { base: '飲', reading: 'の' }
           ]
         }
@@ -938,7 +938,7 @@ export const n5Lesson17: Lesson = {
             vi: 'Thuốc thì tôi uống rồi. Còn nước thì chưa uống.'
           },
           ruby: [
-            { base: '薬', reading: 'くす' },
+            { base: '薬', reading: 'くすり' },
             { base: '飲', reading: 'の' },
             { base: '水', reading: 'みず' },
             { base: '飲', reading: 'の' }
@@ -1040,9 +1040,8 @@ export const n5Lesson17: Lesson = {
             romaji: 'Kyō-jū ni haratte kudasai.',
             meaning: { en: 'Please pay by the end of today.', vi: 'Xin trả trong hôm nay.' },
             ruby: [
-              { base: '今', reading: 'きょ' },
-              { base: '日', reading: 'う' },
-              { base: '中', reading: 'じゅ' },
+              { base: '今日', reading: 'きょう' },
+              { base: '中', reading: 'じゅう' },
               { base: '払', reading: 'はら' }
             ],
             dialogueGroup: 'qa-17-6-1'

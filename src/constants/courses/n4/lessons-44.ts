@@ -404,10 +404,7 @@ export const n4Lesson44: Lesson = {
             en: 'Welcome. What would you like today?',
             vi: 'Xin chào. Hôm nay chị muốn làm gì ạ?'
           },
-          ruby: [
-            { base: '今', reading: 'きょう' },
-            { base: '日', reading: 'にち' }
-          ]
+          ruby: [{ base: '今日', reading: 'きょう' }]
         },
         {
           speakerId: 'lee',
@@ -651,7 +648,7 @@ export const n4Lesson44: Lesson = {
           },
           ruby: [
             { base: '雨', reading: 'あめ' },
-            { base: '日', reading: 'にち' },
+            { base: '日', reading: 'ひ' },
             { base: '洗', reading: 'せん' },
             { base: '濯', reading: 'たく' },
             { base: '物', reading: 'もの' },

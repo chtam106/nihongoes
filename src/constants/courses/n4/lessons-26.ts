@@ -653,8 +653,7 @@ export const n4Lesson26: Lesson = {
             vi: 'Từ ngày mai tôi đi du lịch. (giải thích kế hoạch)'
           },
           ruby: [
-            { base: '明', reading: 'あ' },
-            { base: '日', reading: 'し' },
+            { base: '明日', reading: 'あした' },
             { base: '旅', reading: 'りょ' },
             { base: '行', reading: 'こう' },
             { base: '行', reading: 'い' }
@@ -790,7 +789,7 @@ export const n4Lesson26: Lesson = {
               vi: 'Tôi đau đầu quá, tôi về trước có được không?'
             },
             ruby: [
-              { base: '頭', reading: 'あた' },
+              { base: '頭', reading: 'あたま' },
               { base: '痛', reading: 'いた' },
               { base: '帰', reading: 'かえ' }
             ],
