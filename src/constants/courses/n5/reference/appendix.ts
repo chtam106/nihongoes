@@ -118,7 +118,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
     ],
     rows: [
       [
-        { jp: 'おととい', meaning: { en: 'day before yesterday', vi: 'hôm kia' } },
+        { jp: 'おととい', meaning: { en: 'day before yesterday', vi: 'hôm kia (hai ngày trước)' } },
         { jp: 'おとといの あさ', meaning: { en: 'morning before yesterday', vi: 'sáng hôm kia' } },
         { jp: 'おとといの ばん', meaning: { en: 'evening before yesterday', vi: 'tối hôm kia' } }
       ],
