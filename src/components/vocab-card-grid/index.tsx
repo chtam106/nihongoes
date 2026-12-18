@@ -40,7 +40,7 @@ export function VocabCardGrid({ cards, locale }: VocabCardGridProps) {
         >
           <SpeakableSurface
             text={card.item.speech ?? card.item.kana}
-            sx={{ p: WORD_CARD_PADDING, height: '100%' }}
+            sx={{ p: WORD_CARD_PADDING, height: '100%', display: 'flex', flexDirection: 'column' }}
           >
             <VocabHeadword item={card.item} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
             <Typography variant="body2" sx={{ mt: 0.5 }}>

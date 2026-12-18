@@ -182,7 +182,8 @@ type KanjiGlossListProps = {
 
 /**
  * The kanji of a word, each as its glyph and, in VI, its Hán-Việt, under a thin
- * dashed line that keeps them apart from the word's meaning above. Hover shows a
+ * dashed line that keeps them apart from the word's meaning above. On a word card it sits at
+ * the card's foot (`mt: 'auto'`, the card being a flex column), so the lists of a grid row line up. Hover shows a
  * kanji's own card meaning (not the word's); a click or tap opens it in a modal,
  * without speaking the word.
  */
@@ -195,61 +196,64 @@ export function KanjiGlossList({ kanji, flashcard = false }: KanjiGlossListProps
   }
 
   return (
-    <Box
-      sx={{
-        display: 'flex',
-        flexWrap: 'wrap',
-        justifyContent: flashcard ? 'center' : 'flex-start',
-        columnGap: 2,
-        rowGap: 0.5,
-        mt: flashcard ? 1.5 : 1,
-        pt: flashcard ? 0 : 1,
-        borderTopWidth: flashcard ? 0 : 1,
-        borderTopStyle: 'dashed',
-        borderColor: 'divider'
-      }}
-    >
-      {kanji.map((item) => {
-        const meaning = glossMeaning(item, locale);
-        const label = locale === 'vi' && item.hanViet ? capitalizeHanViet(item.hanViet) : null;
-        const content = (
-          <>
-            <Box component="span" lang="ja" sx={{ fontWeight: 600 }}>
-              {item.char}
-            </Box>
-            {label && (
-              <Box component="span" sx={{ color: 'text.secondary' }}>
-                {label}
-              </Box>
-            )}
-          </>
-        );
-
-        if (!meaning) {
-          return (
-            <Box component="span" key={item.char} sx={GLYPH_TEXT_SX}>
-              {content}
-            </Box>
-          );
-        }
-
-        return (
-          <DetailsTrigger
-            key={item.char}
-            title={<KanjiGlossDetails char={item.char} meaning={meaning} />}
-            onOpen={() => setOpen({ char: item.char, meaning })}
-          >
-            {content}
-          </DetailsTrigger>
-        );
-      })}
-      <DetailsDialog
-        open={open !== null}
-        onClose={() => setOpen(null)}
-        label={open ? `${open.char} ${open.meaning}` : undefined}
+    // On a word card the outer box takes the free room above (`mt: 'auto'`) and keeps at least
+    // the old gap (`pt: 1`) between the meaning and the dashed line.
+    <Box sx={flashcard ? { mt: 1.5 } : { mt: 'auto', pt: 1 }}>
+      <Box
+        sx={{
+          display: 'flex',
+          flexWrap: 'wrap',
+          justifyContent: flashcard ? 'center' : 'flex-start',
+          columnGap: 2,
+          rowGap: 0.5,
+          pt: flashcard ? 0 : 1,
+          borderTopWidth: flashcard ? 0 : 1,
+          borderTopStyle: 'dashed',
+          borderColor: 'divider'
+        }}
       >
-        {open && <KanjiGlossDetails char={open.char} meaning={open.meaning} large />}
-      </DetailsDialog>
+        {kanji.map((item) => {
+          const meaning = glossMeaning(item, locale);
+          const label = locale === 'vi' && item.hanViet ? capitalizeHanViet(item.hanViet) : null;
+          const content = (
+            <>
+              <Box component="span" lang="ja" sx={{ fontWeight: 600 }}>
+                {item.char}
+              </Box>
+              {label && (
+                <Box component="span" sx={{ color: 'text.secondary' }}>
+                  {label}
+                </Box>
+              )}
+            </>
+          );
+
+          if (!meaning) {
+            return (
+              <Box component="span" key={item.char} sx={GLYPH_TEXT_SX}>
+                {content}
+              </Box>
+            );
+          }
+
+          return (
+            <DetailsTrigger
+              key={item.char}
+              title={<KanjiGlossDetails char={item.char} meaning={meaning} />}
+              onOpen={() => setOpen({ char: item.char, meaning })}
+            >
+              {content}
+            </DetailsTrigger>
+          );
+        })}
+        <DetailsDialog
+          open={open !== null}
+          onClose={() => setOpen(null)}
+          label={open ? `${open.char} ${open.meaning}` : undefined}
+        >
+          {open && <KanjiGlossDetails char={open.char} meaning={open.meaning} large />}
+        </DetailsDialog>
+      </Box>
     </Box>
   );
 }
