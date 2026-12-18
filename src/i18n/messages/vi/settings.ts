@@ -5,10 +5,13 @@ export const settings = {
   showFurigana: 'Furigana',
   allowTts: 'Đọc văn bản',
   readingVoice: 'Giọng đọc',
-  readingVoiceFemale: 'Nữ',
-  readingVoiceMale: 'Nam',
-  readingVoiceSample: 'Nghe thử giọng {voice}',
+  readingVoiceFemale: 'Nữ 1',
+  readingVoiceFemale2: 'Nữ 2',
+  readingVoiceMale: 'Nam 1',
+  readingVoiceMale2: 'Nam 2',
+  readingVoiceSample: 'Nghe thử giọng đang chọn',
   showTranslation: 'Ẩn / hiện bản dịch',
   showTranslationsByDefault: 'Mặc định hiện bản dịch',
-  showReviewReminder: 'Nhắc ôn tập hằng ngày'
+  showReviewReminder: 'Nhắc ôn tập hằng ngày',
+  resetDefaults: 'Khôi phục mặc định'
 };

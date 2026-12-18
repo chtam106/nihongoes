@@ -13,14 +13,28 @@ export const VOICEVOX_AUDIO_BASE_URL = (process.env.NEXT_PUBLIC_VOICEVOX_AUDIO_U
 /** Default voice for vocab, phrases, plain examples and kanji: No.7 アナウンス. */
 export const VOICEVOX_VOCAB_SPEAKER = 30;
 
-/** The reading voice a learner picks in settings: everything but dialogue lines uses it. */
-export type ReadingVoice = 'female' | 'male';
+/**
+ * The reading voice a learner picks in settings: everything but dialogue lines uses it. `female`
+ * and `male` keep their old stored values (now Nữ 1 / Nam 1).
+ */
+export type ReadingVoice = 'female' | 'female2' | 'male' | 'male2';
 
-/** Female: No.7 アナウンス (the default). Male: 青山龍星. */
+/**
+ * In settings order: Nữ 1 No.7 アナウンス, Nữ 2 冥鳴ひまり, Nam 1 青山龍星 (the default), Nam 2 玄野武宏.
+ */
 export const READING_VOICES: Record<ReadingVoice, number> = {
   female: VOICEVOX_VOCAB_SPEAKER,
-  male: 13
+  female2: 14,
+  male: 13,
+  male2: 11
 };
+
+/** Every reading voice, in settings order. */
+export const READING_VOICE_OPTIONS = Object.keys(READING_VOICES) as ReadingVoice[];
+
+export function isReadingVoice(value: unknown): value is ReadingVoice {
+  return typeof value === 'string' && value in READING_VOICES;
+}
 
 /**
  * Voices for the people in a conversation, by gender, in order of who speaks first:

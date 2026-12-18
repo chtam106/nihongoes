@@ -2,41 +2,61 @@
 
 import { useState } from 'react';
 import PlayCircleOutlined from '@mui/icons-material/PlayCircleOutlined';
+import RestartAltOutlined from '@mui/icons-material/RestartAltOutlined';
 import SettingsOutlinedIcon from '@mui/icons-material/SettingsOutlined';
 import {
-  Checkbox,
+  Button,
   Divider,
-  FormControl,
   FormControlLabel,
-  FormLabel,
   IconButton,
+  MenuItem,
   Popover,
-  Radio,
-  RadioGroup,
   Stack,
+  Switch,
+  TextField,
   Tooltip,
   Typography
 } from '@mui/material';
-import { READING_VOICES, type ReadingVoice } from '@/constants/voicevox.ts';
+import { READING_VOICE_OPTIONS, READING_VOICES, type ReadingVoice } from '@/constants/voicevox.ts';
 import { hoverFillNoneSx } from '@/theme/hover.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import { useUserPreferences } from '@/utils/user-preferences.ts';
+import {
+  DEFAULT_USER_PREFERENCES,
+  type UserPreferences,
+  useUserPreferences
+} from '@/utils/user-preferences.ts';
 import { cancelSpeech, speakJapanese, useSpeechSupported } from '@/utils/speech.ts';
 
-/** Read by the play button next to each voice (an N5 lesson 1 phrase). */
+/**
+ * Settings text is 14px, an allowed exception to the 16px floor (per the user's choice): every
+ * label, the select and its menu items.
+ */
+const SETTINGS_FONT_SX = {
+  '& .MuiTypography-root, & .MuiInputBase-root, & .MuiInputLabel-root, & .MuiMenuItem-root, & .MuiButton-root':
+    {
+      fontSize: '0.875rem'
+    }
+};
+
+/** Read when a voice is picked and by the play button next to it (an N5 lesson 1 phrase). */
 const VOICE_SAMPLE_TEXT = 'はじめまして。';
 
-const CHECKBOX_LABEL_SX = {
+const VOICE_LABEL_KEYS: Record<ReadingVoice, string> = {
+  female: 'settings.readingVoiceFemale',
+  female2: 'settings.readingVoiceFemale2',
+  male: 'settings.readingVoiceMale',
+  male2: 'settings.readingVoiceMale2'
+};
+
+/** A setting row: its label on the left, its switch at the right edge (per the user's choice). */
+const SWITCH_LABEL_SX = {
   mx: 0,
-  ml: 0,
-  pl: 0,
   my: 0,
   width: '100%',
   alignItems: 'center',
-  justifyContent: 'flex-start',
-  '& .MuiCheckbox-root': {
-    py: 0.25,
-    ml: '-9px'
+  justifyContent: 'space-between',
+  '& .MuiSwitch-root': {
+    mr: '-6px'
   }
 } as const;
 
@@ -68,34 +88,17 @@ export function AppSettings() {
         anchorOrigin={{ vertical: 'bottom', horizontal: 'right' }}
         transformOrigin={{ vertical: 'top', horizontal: 'right' }}
       >
-        <Stack spacing={2} sx={{ p: 2, width: 280 }}>
+        <Stack spacing={2} sx={[{ p: 2, width: 280 }, SETTINGS_FONT_SX]}>
           <Typography variant="subtitle2" sx={{ fontWeight: 600 }}>
             {t('settings.title')}
           </Typography>
 
           <Stack spacing={0.5} sx={{ alignItems: 'flex-start', width: '100%' }}>
-            {speechSupported && (
-              <FormControlLabel
-                sx={CHECKBOX_LABEL_SX}
-                control={
-                  <Checkbox
-                    size="small"
-                    checked={preferences.allowTts}
-                    onChange={(_event, checked) => {
-                      if (!checked) {
-                        cancelSpeech();
-                      }
-                      setPreferences({ ...preferences, allowTts: checked });
-                    }}
-                  />
-                }
-                label={t('settings.allowTts')}
-              />
-            )}
             <FormControlLabel
-              sx={CHECKBOX_LABEL_SX}
+              sx={SWITCH_LABEL_SX}
+              labelPlacement="start"
               control={
-                <Checkbox
+                <Switch
                   size="small"
                   checked={preferences.showTranslation}
                   onChange={(_event, checked) =>
@@ -105,10 +108,14 @@ export function AppSettings() {
               }
               label={t('settings.showTranslation')}
             />
+            {/* Only means something while the translation toggles are shown: disabled, not hidden, so
+                the menu does not shift (per the user's choice). */}
             <FormControlLabel
-              sx={CHECKBOX_LABEL_SX}
+              sx={SWITCH_LABEL_SX}
+              labelPlacement="start"
+              disabled={!preferences.showTranslation}
               control={
-                <Checkbox
+                <Switch
                   size="small"
                   checked={preferences.showTranslationsByDefault}
                   onChange={(_event, checked) =>
@@ -119,9 +126,10 @@ export function AppSettings() {
               label={t('settings.showTranslationsByDefault')}
             />
             <FormControlLabel
-              sx={CHECKBOX_LABEL_SX}
+              sx={SWITCH_LABEL_SX}
+              labelPlacement="start"
               control={
-                <Checkbox
+                <Switch
                   size="small"
                   checked={preferences.showFurigana}
                   onChange={(_event, checked) =>
@@ -137,9 +145,10 @@ export function AppSettings() {
 
           <Stack spacing={0.5} sx={{ alignItems: 'flex-start', width: '100%' }}>
             <FormControlLabel
-              sx={CHECKBOX_LABEL_SX}
+              sx={SWITCH_LABEL_SX}
+              labelPlacement="start"
               control={
-                <Checkbox
+                <Switch
                   size="small"
                   checked={preferences.showScrollToTop}
                   onChange={(_event, checked) =>
@@ -150,9 +159,10 @@ export function AppSettings() {
               label={t('settings.showScrollToTop')}
             />
             <FormControlLabel
-              sx={CHECKBOX_LABEL_SX}
+              sx={SWITCH_LABEL_SX}
+              labelPlacement="start"
               control={
-                <Checkbox
+                <Switch
                   size="small"
                   checked={preferences.showSectionNav}
                   onChange={(_event, checked) =>
@@ -168,9 +178,10 @@ export function AppSettings() {
 
           <Stack spacing={0.5} sx={{ alignItems: 'flex-start', width: '100%' }}>
             <FormControlLabel
-              sx={CHECKBOX_LABEL_SX}
+              sx={SWITCH_LABEL_SX}
+              labelPlacement="start"
               control={
-                <Checkbox
+                <Switch
                   size="small"
                   checked={preferences.showReviewReminder}
                   onChange={(_event, checked) =>
@@ -182,63 +193,92 @@ export function AppSettings() {
             />
           </Stack>
 
-          {speechSupported && preferences.allowTts && (
+          {/* Sound settings together: reading aloud, then the voice while it is on (per the user's choice). */}
+          {speechSupported && (
             <>
               <Divider />
-              <FormControl>
-                <FormLabel
-                  id="app-settings-voice-label"
-                  sx={{ color: 'text.primary', '&.Mui-focused': { color: 'text.primary' } }}
-                >
-                  {t('settings.readingVoice')}
-                </FormLabel>
-                <RadioGroup
-                  aria-labelledby="app-settings-voice-label"
-                  value={preferences.readingVoice}
-                  onChange={(_event, value) =>
-                    setPreferences({ ...preferences, readingVoice: value as ReadingVoice })
+              <Stack spacing={1} sx={{ width: '100%' }}>
+                <FormControlLabel
+                  sx={SWITCH_LABEL_SX}
+                  labelPlacement="start"
+                  control={
+                    <Switch
+                      size="small"
+                      checked={preferences.allowTts}
+                      onChange={(_event, checked) => {
+                        if (!checked) {
+                          cancelSpeech();
+                        }
+                        setPreferences({ ...preferences, allowTts: checked });
+                      }}
+                    />
                   }
-                >
-                  {(Object.keys(READING_VOICES) as ReadingVoice[]).map((voice) => {
-                    const name = t(
-                      voice === 'female'
-                        ? 'settings.readingVoiceFemale'
-                        : 'settings.readingVoiceMale'
-                    );
-                    const sampleLabel = t('settings.readingVoiceSample', {
-                      voice: name.toLowerCase()
-                    });
+                  label={t('settings.allowTts')}
+                />
+                {/* Disabled, not hidden, while reading aloud is off, so the menu does not shift. */}
+                <Stack direction="row" spacing={0.5} sx={{ alignItems: 'center', pt: 1 }}>
+                  {/* The label sits on the outline, like the other selects (per the user's choice). */}
+                  <TextField
+                    select
+                    disabled={!preferences.allowTts}
+                    size="small"
+                    fullWidth
+                    label={t('settings.readingVoice')}
+                    // The voice menu opens in its own popover, outside the settings box.
+                    slotProps={{ select: { MenuProps: { sx: SETTINGS_FONT_SX } } }}
+                    value={preferences.readingVoice}
+                    onChange={(event) => {
+                      const voice = event.target.value as ReadingVoice;
 
-                    return (
-                      <Stack
-                        key={voice}
-                        direction="row"
-                        sx={{ alignItems: 'center', justifyContent: 'space-between' }}
+                      // Picking a voice reads the sample in it at once (per the user's choice).
+                      setPreferences({ ...preferences, readingVoice: voice });
+                      speakJapanese(VOICE_SAMPLE_TEXT, READING_VOICES[voice]);
+                    }}
+                  >
+                    {READING_VOICE_OPTIONS.map((voice) => (
+                      <MenuItem key={voice} value={voice}>
+                        {t(VOICE_LABEL_KEYS[voice])}
+                      </MenuItem>
+                    ))}
+                  </TextField>
+                  <Tooltip title={t('settings.readingVoiceSample')}>
+                    {/* A disabled button fires no events, so the tooltip listens on this span. */}
+                    <span>
+                      <IconButton
+                        disabled={!preferences.allowTts}
+                        color="primary"
+                        aria-label={t('settings.readingVoiceSample')}
+                        onClick={() =>
+                          speakJapanese(VOICE_SAMPLE_TEXT, READING_VOICES[preferences.readingVoice])
+                        }
                       >
-                        <FormControlLabel
-                          value={voice}
-                          sx={{ my: 0, ml: 0, mr: 0 }}
-                          control={<Radio size="small" sx={{ py: 0.25, ml: '-9px' }} />}
-                          label={name}
-                        />
-                        <Tooltip title={sampleLabel}>
-                          <IconButton
-                            size="small"
-                            sx={{ p: 0.5, mr: -0.5 }}
-                            color="primary"
-                            aria-label={sampleLabel}
-                            onClick={() => speakJapanese(VOICE_SAMPLE_TEXT, READING_VOICES[voice])}
-                          >
-                            <PlayCircleOutlined />
-                          </IconButton>
-                        </Tooltip>
-                      </Stack>
-                    );
-                  })}
-                </RadioGroup>
-              </FormControl>
+                        <PlayCircleOutlined />
+                      </IconButton>
+                    </span>
+                  </Tooltip>
+                </Stack>
+              </Stack>
             </>
           )}
+
+          <Divider />
+          {/* Back to the defaults; off while nothing differs from them. */}
+          <Button
+            startIcon={<RestartAltOutlined />}
+            disabled={(Object.keys(DEFAULT_USER_PREFERENCES) as (keyof UserPreferences)[]).every(
+              (key) => preferences[key] === DEFAULT_USER_PREFERENCES[key]
+            )}
+            onClick={() => {
+              if (!DEFAULT_USER_PREFERENCES.allowTts) {
+                cancelSpeech();
+              }
+
+              setPreferences(DEFAULT_USER_PREFERENCES);
+            }}
+            sx={{ alignSelf: 'flex-start', ml: -1 }}
+          >
+            {t('settings.resetDefaults')}
+          </Button>
         </Stack>
       </Popover>
     </>
