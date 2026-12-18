@@ -39,6 +39,9 @@ import {
 import { DIALOGUE_SPEAKER_COLORS } from '@/constants/dialogue-speaker-colors.ts';
 import { ConversationTurnGroup, groupConversationTurns } from '@/components/conversation-line-card';
 import { SectionHeaderWithTranslationToggle } from '@/components/section-header-with-translation';
+import { DialoguePlayButton } from '@/components/dialogue-play-button';
+import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
+import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { GrammarPointCard } from '@/components/grammar-point-card';
 import { Heading } from '@/components/heading';
 import { LessonSectionNav } from '@/components/lesson-section-nav';
@@ -46,7 +49,7 @@ import { PageContainer } from '@/components/page-container';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { TrackCurrentLesson } from '@/features/course/current-lesson';
-import { useUserPreferences } from '@/utils/user-preferences.ts';
+import { useMainDialogueVoices, useUserPreferences } from '@/utils/user-preferences.ts';
 import { VocabCardGrid } from '@/components/vocab-card-grid';
 import { KanjiGlossProvider, WordKanjiGlossList } from '@/components/kanji-gloss';
 import type { KanjiGlossMap } from '@/constants/kanji/index.ts';
@@ -169,33 +172,40 @@ function ConversationSceneBlock({
   onToggleTranslation
 }: ConversationSceneBlockProps) {
   const [preferences] = useUserPreferences();
+  const mainVoices = useMainDialogueVoices();
   const speakerById = new Map(scene.speakers.map((speaker) => [speaker.id, speaker]));
   const turns = groupConversationTurns(
     scene.lines,
     speakerById,
     colorMap,
-    DIALOGUE_SPEAKER_COLORS[0]
+    DIALOGUE_SPEAKER_COLORS[0],
+    mainVoices
   );
   const revealTranslation = showTranslation;
+  const playLines = turns.flatMap((turn) =>
+    turn.lines.map((line) => ({ line, voice: turn.voice, speaker: turn.speakerId }))
+  );
+  const player = useDialoguePlayer(
+    playLines.map(({ line, voice, speaker }) => ({
+      text: formatJapaneseDisplay(line.jp),
+      voice,
+      speaker
+    }))
+  );
+  const playingLine = player.index === null ? undefined : playLines[player.index]?.line;
 
   return (
     <Box>
-      {preferences.showTranslation && (
-        <SectionHeaderWithTranslationToggle
-          showTranslation={showTranslation}
-          onToggle={onToggleTranslation}
-          title={
-            <Heading scale="subsection" component="h3" sx={{ mb: 0 }}>
-              {scene.title[locale]}
-            </Heading>
-          }
-        />
-      )}
-      {!preferences.showTranslation && (
-        <Heading scale="subsection" component="h3" sx={{ mb: 1.5 }}>
-          {scene.title[locale]}
-        </Heading>
-      )}
+      <SectionHeaderWithTranslationToggle
+        showTranslation={showTranslation}
+        onToggle={preferences.showTranslation ? onToggleTranslation : undefined}
+        action={<DialoguePlayButton status={player.status} onToggle={player.toggle} />}
+        title={
+          <Heading scale="subsection" component="h3" sx={{ mb: 0 }}>
+            {scene.title[locale]}
+          </Heading>
+        }
+      />
       <Stack spacing={1}>
         {turns.map((turn, index) => (
           <ConversationTurnGroup
@@ -203,6 +213,7 @@ function ConversationSceneBlock({
             turn={turn}
             locale={locale}
             showTranslation={revealTranslation}
+            playingLine={playingLine}
           />
         ))}
       </Stack>

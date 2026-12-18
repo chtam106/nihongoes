@@ -32,10 +32,13 @@ import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync 
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import ffmpegInstaller from '@ffmpeg-installer/ffmpeg';
-import { getCourse, isCourseLevel } from '@/constants/courses';
+import { COURSE_LEVELS, getCourse, isCourseLevel } from '@/constants/courses';
 import { kanjiTracks } from '@/constants/kanji/tracks';
 import {
+  ALL_MAIN_DIALOGUE_VOICES,
   conversationVoices,
+  READING_VOICES,
+  type MainDialogueVoices,
   miniDialogueVoice,
   VOICEVOX_VOCAB_SPEAKER,
   voicevoxAudioPath
@@ -277,6 +280,13 @@ function sentenceCard(
   };
 }
 
+/** Every voice a dialogue line may get over the voice settings a learner can pick, without repeats. */
+function dialogueVoiceVariants(
+  voiceFor: (main: MainDialogueVoices, mainIndex: number) => number
+): number[] {
+  return [...new Set(ALL_MAIN_DIALOGUE_VOICES.map(voiceFor))];
+}
+
 /** Plain examples get the vocab voice; a mini dialogue alternates like the grammar card. */
 function grammarExampleCards(
   lessonNumber: number,
@@ -286,18 +296,22 @@ function grammarExampleCards(
 ): Card[] {
   let groupLine = 0;
 
-  return examples.map((example, index) => {
+  return examples.flatMap((example, index) => {
     const group = example.dialogueGroup;
     const startsGroup = !group || examples[index - 1]?.dialogueGroup !== group;
+    const id = `${lessonNumber}:g${pointIndex}:${listName}${index}`;
 
     groupLine = startsGroup ? 0 : groupLine + 1;
 
-    return sentenceCard(
-      `${lessonNumber}:g${pointIndex}:${listName}${index}`,
-      group ? 'dialogue' : 'grammar',
-      lessonNumber,
-      example,
-      group ? miniDialogueVoice(groupLine) : VOICEVOX_VOCAB_SPEAKER
+    if (!group) {
+      return [sentenceCard(id, 'grammar', lessonNumber, example, VOICEVOX_VOCAB_SPEAKER)];
+    }
+
+    const line = groupLine;
+
+    // The voices follow the learner's two voice settings: make the line in each voice it may get.
+    return dialogueVoiceVariants((main) => miniDialogueVoice(line, main)).map((voice, variant) =>
+      sentenceCard(variant ? `${id}@v${voice}` : id, 'dialogue', lessonNumber, example, voice)
     );
   });
 }
@@ -484,17 +498,20 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
       return [];
     });
     const conversation = (lesson.conversation ?? []).flatMap((scene) => {
-      const voices = conversationVoices(scene.speakers, scene.lines);
-
-      return scene.lines.map((line, index) =>
-        sentenceCard(
-          `${lesson.number}:${scene.id}:${index}`,
-          'conversation',
-          lesson.number,
-          line,
-          voices.get(line.speakerId) ?? VOICEVOX_VOCAB_SPEAKER
-        )
+      const voicesByMain = ALL_MAIN_DIALOGUE_VOICES.map((main) =>
+        conversationVoices(scene.speakers, scene.lines, main)
       );
+
+      return scene.lines.flatMap((line, index) => {
+        const id = `${lesson.number}:${scene.id}:${index}`;
+
+        return dialogueVoiceVariants(
+          (_main, mainIndex) =>
+            voicesByMain[mainIndex].get(line.speakerId) ?? VOICEVOX_VOCAB_SPEAKER
+        ).map((voice, variant) =>
+          sentenceCard(variant ? `${id}@v${voice}` : id, 'conversation', lesson.number, line, voice)
+        );
+      });
     });
 
     return [...vocab, ...grammar, ...conversation, ...reference].filter((card) =>
@@ -730,7 +747,45 @@ ${sections.join('\n')}
   console.log('Open voicevox-out/samples.html');
 }
 
+/**
+ * Every clip the site can play: each JLPT and kanji lesson, every kind of card, in the default
+ * voice and in each reading voice a learner can pick (dialogue lines in each voice they may get).
+ * Written to `voicevox-out/expected-paths.json` for `pnpm voicevox:prune`.
+ */
+function listExpectedPaths() {
+  const kinds = new Set(CARD_KINDS);
+  const levels = [
+    ...COURSE_LEVELS.map((level) => `${level}`),
+    ...kanjiTracks.map((track) => `kanji:${track.slug}`)
+  ];
+  const readingVoices = [...new Set(Object.values(READING_VOICES))];
+  const paths = new Set<string>();
+
+  for (const level of levels) {
+    for (const card of collectCards(level, 1, Number.MAX_SAFE_INTEGER, kinds)) {
+      const voices =
+        card.kind === 'dialogue' || card.kind === 'conversation'
+          ? [card.voice]
+          : [card.voice, ...readingVoices];
+
+      for (const voice of voices) {
+        paths.add(voicevoxAudioPath(card.siteText, voice));
+      }
+    }
+  }
+
+  mkdirSync(outDir, { recursive: true });
+  writeFileSync(join(outDir, 'expected-paths.json'), JSON.stringify([...paths].sort()));
+  console.log(`${paths.size} clips the site can play (${levels.join(', ')})`);
+}
+
 async function main() {
+  if (hasFlag('list-paths')) {
+    listExpectedPaths();
+
+    return;
+  }
+
   if (hasFlag('list-speakers')) {
     await listSpeakers();
 

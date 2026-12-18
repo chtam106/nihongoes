@@ -36,17 +36,77 @@ export function isReadingVoice(value: unknown): value is ReadingVoice {
   return typeof value === 'string' && value in READING_VOICES;
 }
 
-/**
- * Voices for the people in a conversation, by gender, in order of who speaks first:
- * No.7 アナウンス, 冥鳴ひまり, 春日部つむぎ / 青山龍星, 玄野武宏, 剣崎雌雄.
- */
-const CONVERSATION_VOICES: Record<ConversationSpeaker['gender'], number[]> = {
-  female: [30, 14, 8],
-  male: [13, 11, 21]
+type Gender = ConversationSpeaker['gender'];
+
+export const READING_VOICE_GENDER: Record<ReadingVoice, Gender> = {
+  female: 'female',
+  female2: 'female',
+  male: 'male',
+  male2: 'male'
 };
 
-/** A grammar mini dialogue (question, then answer): the asker is a man, the one answering a woman. */
-const MINI_DIALOGUE_VOICES = [13, 30];
+/** The two settings voices of each gender, in settings order. */
+export const GENDER_VOICE_OPTIONS: Record<Gender, readonly ReadingVoice[]> = {
+  female: ['female', 'female2'],
+  male: ['male', 'male2']
+};
+
+/** A gender's main voice when the settings do not name one: Nữ 2, Nam 2 (per the user's choice). */
+const DEFAULT_GENDER_VOICE: Record<Gender, ReadingVoice> = { female: 'female2', male: 'male2' };
+
+/** The gender of the second voice setting: the one the reading voice is not. */
+export function otherVoiceGender(readingVoice: ReadingVoice): Gender {
+  return READING_VOICE_GENDER[readingVoice] === 'female' ? 'male' : 'female';
+}
+
+/** The second voice setting as it applies: a stored voice of the wrong gender reads as the default. */
+export function effectiveOtherVoice(
+  readingVoice: ReadingVoice,
+  otherVoice: ReadingVoice
+): ReadingVoice {
+  const gender = otherVoiceGender(readingVoice);
+
+  return READING_VOICE_GENDER[otherVoice] === gender ? otherVoice : DEFAULT_GENDER_VOICE[gender];
+}
+
+/** The main female and male voices of dialogues (VOICEVOX ids). */
+export type MainDialogueVoices = Record<Gender, number>;
+
+/** Main voices from the two voice settings: the reading voice for its gender, the other setting for the other. */
+export function mainDialogueVoices(
+  readingVoice: ReadingVoice,
+  otherVoice: ReadingVoice
+): MainDialogueVoices {
+  const other = effectiveOtherVoice(readingVoice, otherVoice);
+  const voices = {
+    [READING_VOICE_GENDER[readingVoice]]: readingVoice,
+    [READING_VOICE_GENDER[other]]: other
+  };
+
+  return { female: READING_VOICES[voices.female], male: READING_VOICES[voices.male] };
+}
+
+/** The settings defaults: Nữ 2 and Nam 2. */
+export const DEFAULT_MAIN_DIALOGUE_VOICES: MainDialogueVoices = {
+  female: READING_VOICES[DEFAULT_GENDER_VOICE.female],
+  male: READING_VOICES[DEFAULT_GENDER_VOICE.male]
+};
+
+/** Every pair of main voices a learner can pick, for making every clip a dialogue may play. */
+export const ALL_MAIN_DIALOGUE_VOICES: MainDialogueVoices[] = GENDER_VOICE_OPTIONS.female.flatMap(
+  (female) =>
+    GENDER_VOICE_OPTIONS.male.map((male) => ({
+      female: READING_VOICES[female],
+      male: READING_VOICES[male]
+    }))
+);
+
+/**
+ * Voices of a third and a fourth person of the same gender in a conversation: 春日部つむぎ / 剣崎雌雄,
+ * then もち子さん / 麒ヶ島宗麟 (no lesson has a fourth yet, so it has no clips until one does). The first
+ * two get the main voice and the other settings voice of their gender; a fifth starts over.
+ */
+const EXTRA_VOICES: Record<Gender, number[]> = { female: [8, 20], male: [21, 53] };
 
 /** Every VOICEVOX voice the site uses, credited in the footer as `VOICEVOX: name, ...`. */
 export const VOICEVOX_CREDIT_NAMES = [
@@ -55,15 +115,21 @@ export const VOICEVOX_CREDIT_NAMES = [
   '春日部つむぎ',
   '青山龍星',
   '玄野武宏',
-  '剣崎雌雄'
+  '剣崎雌雄',
+  'もち子(cv 明日葉よもぎ)',
+  '麒ヶ島宗麟'
 ];
 
 export const VOICEVOX_SITE_URL = 'https://voicevox.hiroshiba.jp/';
 
-/** The voice of each speaker in a scene: first woman to speak 30, second 14, first man 13, ... */
+/**
+ * The voice of each speaker in a scene: the first woman to speak gets the main female voice, the
+ * second the other female settings voice, the third 春日部つむぎ; men the same (per the user's choice).
+ */
 export function conversationVoices(
   speakers: readonly ConversationSpeaker[],
-  lines: readonly Pick<ConversationLine, 'speakerId'>[]
+  lines: readonly Pick<ConversationLine, 'speakerId'>[],
+  main: MainDialogueVoices = DEFAULT_MAIN_DIALOGUE_VOICES
 ): Map<string, number> {
   const order = [
     ...new Set([...lines.map((line) => line.speakerId), ...speakers.map((speaker) => speaker.id)])
@@ -78,7 +144,13 @@ export function conversationVoices(
       continue;
     }
 
-    const list = CONVERSATION_VOICES[speaker.gender];
+    const gender = speaker.gender;
+    const pair = GENDER_VOICE_OPTIONS[gender].map((voice) => READING_VOICES[voice]);
+    const list = [
+      main[gender],
+      ...pair.filter((voice) => voice !== main[gender]),
+      ...EXTRA_VOICES[gender]
+    ];
 
     voices.set(id, list[used[speaker.gender]++ % list.length]);
   }
@@ -86,9 +158,15 @@ export function conversationVoices(
   return voices;
 }
 
-/** The voice of line `index` (0 = the question) of a grammar mini dialogue. */
-export function miniDialogueVoice(index: number): number {
-  return MINI_DIALOGUE_VOICES[index % MINI_DIALOGUE_VOICES.length];
+/**
+ * The voice of line `index` of a grammar mini dialogue: the question in the main male voice, the
+ * answer in the main female voice.
+ */
+export function miniDialogueVoice(
+  index: number,
+  main: MainDialogueVoices = DEFAULT_MAIN_DIALOGUE_VOICES
+): number {
+  return index % 2 === 0 ? main.male : main.female;
 }
 
 /** cyrb53: a fast 53-bit string hash, the same in the browser and in Node. */

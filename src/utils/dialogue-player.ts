@@ -1,0 +1,166 @@
+import { useEffect, useState } from 'react';
+import { cancelSpeech, pauseSpeech, resumeSpeech, speakJapanese } from '@/utils/speech.ts';
+
+/** Silence between two lines of the same speaker. */
+export const DIALOGUE_LINE_PAUSE_MS = 500;
+/** Silence before another speaker answers. */
+export const DIALOGUE_SPEAKER_PAUSE_MS = 1000;
+
+export type DialoguePlayLine = {
+  /** The text exactly as the line's own speak button passes it, so the same clip plays. */
+  text: string;
+  voice?: number;
+  /** Who says it: a change of speaker gets the longer pause. */
+  speaker: string;
+};
+
+export type DialoguePlayerStatus = 'idle' | 'playing' | 'paused';
+
+export type DialoguePlayerState = {
+  status: DialoguePlayerStatus;
+  /** The line being read (or paused on). */
+  index: number | null;
+};
+
+const IDLE: DialoguePlayerState = { status: 'idle', index: null };
+
+/**
+ * Reads a dialogue line by line with a pause between lines. Any other speech (a line's own speak
+ * button, another dialogue) or turning reading off stops it.
+ */
+function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
+  let lines: DialoguePlayLine[] = [];
+  let status: DialoguePlayerStatus = 'idle';
+  let index: number | null = null;
+  let timer: ReturnType<typeof setTimeout> | null = null;
+  /** How resume goes on: play the paused clip on, read the line again, or start the next one. */
+  let resumeBy: 'clip' | 'line' | 'next' = 'line';
+
+  const publish = () => onChange({ status, index });
+
+  const clearTimer = () => {
+    if (timer !== null) {
+      clearTimeout(timer);
+      timer = null;
+    }
+  };
+
+  const reset = () => {
+    clearTimer();
+    status = 'idle';
+    index = null;
+    publish();
+  };
+
+  const interrupt = () => {
+    if (status !== 'idle') {
+      reset();
+    }
+  };
+
+  const playLine = (lineIndex: number) => {
+    const line = lines[lineIndex];
+
+    if (!line) {
+      reset();
+
+      return;
+    }
+
+    status = 'playing';
+    index = lineIndex;
+    publish();
+    speakJapanese(line.text, line.voice, {
+      onInterrupt: interrupt,
+      onEnd: () => finishLine(lineIndex)
+    });
+  };
+
+  const finishLine = (lineIndex: number) => {
+    if (status !== 'playing' || index !== lineIndex) {
+      return;
+    }
+
+    const next = lines[lineIndex + 1];
+
+    if (!next) {
+      reset();
+
+      return;
+    }
+
+    const gap =
+      next.speaker === lines[lineIndex].speaker
+        ? DIALOGUE_LINE_PAUSE_MS
+        : DIALOGUE_SPEAKER_PAUSE_MS;
+
+    timer = setTimeout(() => {
+      timer = null;
+      playLine(lineIndex + 1);
+    }, gap);
+  };
+
+  return {
+    setLines(next: DialoguePlayLine[]) {
+      lines = next;
+    },
+
+    /** Play from the start, pause, or go on from where it paused. */
+    toggle() {
+      if (status === 'playing') {
+        if (timer !== null) {
+          clearTimer();
+          resumeBy = 'next';
+        } else {
+          resumeBy = pauseSpeech() === 'paused' ? 'clip' : 'line';
+        }
+
+        status = 'paused';
+        publish();
+
+        return;
+      }
+
+      if (status === 'paused' && index !== null) {
+        if (resumeBy === 'clip' && resumeSpeech()) {
+          status = 'playing';
+          publish();
+
+          return;
+        }
+
+        playLine(resumeBy === 'next' ? index + 1 : index);
+
+        return;
+      }
+
+      playLine(0);
+    },
+
+    stop() {
+      if (status === 'idle') {
+        return;
+      }
+
+      clearTimer();
+      status = 'idle';
+      index = null;
+      cancelSpeech();
+    }
+  };
+}
+
+/** Read-all control for one dialogue: its state and the play / pause / resume toggle. */
+export function useDialoguePlayer(lines: DialoguePlayLine[]) {
+  const [state, setState] = useState<DialoguePlayerState>(IDLE);
+  const [player] = useState(() => createDialoguePlayer(setState));
+
+  useEffect(() => {
+    player.setLines(lines);
+  });
+
+  // Leaving the page (or the dialogue) stops the reading.
+  useEffect(() => () => player.stop(), [player]);
+
+  return { ...state, toggle: player.toggle };
+}

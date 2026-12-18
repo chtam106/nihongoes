@@ -11,7 +11,9 @@ import { stopKanaAudio } from '@/utils/kana-audio.ts';
 import { readUserPreferences, useUserPreferences } from '@/utils/user-preferences.ts';
 import {
   isVoicevoxAudioAvailable,
+  pauseVoicevoxAudio,
   playVoicevoxAudio,
+  resumeVoicevoxAudio,
   stopVoicevoxAudio
 } from '@/utils/voicevox-audio.ts';
 
@@ -62,27 +64,77 @@ export function getDefaultJapaneseVoice(
   return oren ?? voices[0];
 }
 
+type SpeakOptions = {
+  /** Called once the text has been spoken to the end (not when it is stopped). */
+  onEnd?: () => void;
+  /** Called when other speech takes over or speech is cancelled (the dialogue player stops). */
+  onInterrupt?: () => void;
+};
+
+/** The interrupt callback of whoever speaks now (a dialogue being read through). */
+let interruptCurrent: (() => void) | null = null;
+/** Bumped whenever browser speech is cancelled, so its late `end` event is ignored. */
+let browserToken = 0;
+
+function takeOverSpeech(next: (() => void) | null): void {
+  const previous = interruptCurrent;
+
+  interruptCurrent = next;
+
+  if (previous && previous !== next) {
+    previous();
+  }
+}
+
+function stopAllAudio(): void {
+  stopKanaAudio();
+  stopVoicevoxAudio();
+  browserToken++;
+
+  if (isSpeechSupported()) {
+    window.speechSynthesis.cancel();
+  }
+}
+
+/**
+ * Pauses the speech playing now. A VOICEVOX clip keeps its place (`paused`); browser speech,
+ * whose pause is unreliable, is stopped (`stopped`) and has to start that text again.
+ */
+export function pauseSpeech(): 'paused' | 'stopped' {
+  if (pauseVoicevoxAudio()) {
+    return 'paused';
+  }
+
+  stopAllAudio();
+
+  return 'stopped';
+}
+
+/** Plays a clip paused by `pauseSpeech` on from where it stopped. */
+export function resumeSpeech(): boolean {
+  return resumeVoicevoxAudio();
+}
+
 /**
  * Speaks `text`: the VOICEVOX clip in `voice` (a dialogue speaker's voice; else the reading voice
  * picked in settings) when clips are served, else the browser's Japanese voice. A clip missing in
  * another voice falls back to the default voice's clip first.
  */
-export function speakJapanese(text: string, voice?: number): void {
+export function speakJapanese(text: string, voice?: number, options: SpeakOptions = {}): void {
   const preferences = typeof window === 'undefined' ? null : readUserPreferences();
 
   if (!preferences?.allowTts) {
     return;
   }
 
-  stopVoicevoxAudio();
+  takeOverSpeech(options.onInterrupt ?? null);
+  stopAllAudio();
 
-  if (isSpeechSupported()) {
-    window.speechSynthesis.cancel();
-  }
+  const { onEnd } = options;
 
   if (isVoicevoxAudioAvailable()) {
     const speaker = voice ?? READING_VOICES[preferences.readingVoice];
-    const browser = () => speakWithBrowser(text);
+    const browser = () => speakWithBrowser(text, onEnd);
 
     // A text with no clip yet falls back to the default voice, then to the browser voice.
     playVoicevoxAudio(
@@ -90,21 +142,33 @@ export function speakJapanese(text: string, voice?: number): void {
       speaker,
       speaker === VOICEVOX_VOCAB_SPEAKER
         ? browser
-        : () => playVoicevoxAudio(text, VOICEVOX_VOCAB_SPEAKER, browser)
+        : () => playVoicevoxAudio(text, VOICEVOX_VOCAB_SPEAKER, browser, onEnd),
+      onEnd
     );
 
     return;
   }
 
-  speakWithBrowser(text);
+  speakWithBrowser(text, onEnd);
 }
 
-function speakWithBrowser(text: string): void {
+function speakWithBrowser(text: string, onEnd?: () => void): void {
   if (!isSpeechSupported()) {
+    onEnd?.();
+
     return;
   }
 
+  const token = browserToken;
+  const finished = () => {
+    if (token === browserToken) {
+      onEnd?.();
+    }
+  };
   const utterance = new SpeechSynthesisUtterance(spokenJapanese(text));
+
+  utterance.onend = finished;
+  utterance.onerror = finished;
   utterance.lang = 'ja-JP';
   utterance.rate = BROWSER_RATE;
 
@@ -118,12 +182,8 @@ function speakWithBrowser(text: string): void {
 }
 
 export function cancelSpeech(): void {
-  stopKanaAudio();
-  stopVoicevoxAudio();
-
-  if (isSpeechSupported()) {
-    window.speechSynthesis.cancel();
-  }
+  takeOverSpeech(null);
+  stopAllAudio();
 }
 
 const SPEECH_DRAG_THRESHOLD_PX = 5;

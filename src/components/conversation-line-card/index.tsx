@@ -7,7 +7,8 @@ import {
 import { SpeakerIconColumn, SpeakerIconSpacer } from '@/components/dialogue-speaker-icon';
 import type { ConversationLine, ConversationSpeaker } from '@/constants/courses/index.ts';
 import { SpeakableSurface } from '@/components/speakable-surface';
-import { conversationVoices } from '@/constants/voicevox.ts';
+import { playingLineSx } from '@/components/dialogue-play-button';
+import { conversationVoices, type MainDialogueVoices } from '@/constants/voicevox.ts';
 import { renderJapaneseText } from '@/utils/japanese-text.tsx';
 
 export type ConversationTurn = {
@@ -24,10 +25,11 @@ export function groupConversationTurns(
   lines: ConversationLine[],
   speakerById: Map<string, ConversationSpeaker>,
   colorMap: Map<string, string>,
-  fallbackColor: string
+  fallbackColor: string,
+  mainVoices: MainDialogueVoices
 ): ConversationTurn[] {
   const turns: ConversationTurn[] = [];
-  const voices = conversationVoices([...speakerById.values()], lines);
+  const voices = conversationVoices([...speakerById.values()], lines, mainVoices);
 
   for (const line of lines) {
     const speaker = speakerById.get(line.speakerId);
@@ -69,6 +71,8 @@ type ConversationLineRowProps = {
   showTranslation: boolean;
   icon: ReactNode;
   voice?: number;
+  /** The line is being read by the scene's read-all button. */
+  playing: boolean;
 };
 
 function ConversationLineRow({
@@ -76,7 +80,8 @@ function ConversationLineRow({
   locale,
   showTranslation,
   icon,
-  voice
+  voice,
+  playing
 }: ConversationLineRowProps) {
   const hasRuby = Boolean(line.ruby?.length);
 
@@ -84,7 +89,11 @@ function ConversationLineRow({
     <DialogueLineLayout
       icon={icon}
       japanese={
-        <SpeakableSurface text={line.jp} voice={voice} sx={speakableSurfaceSx}>
+        <SpeakableSurface
+          text={line.jp}
+          voice={voice}
+          sx={[speakableSurfaceSx, playing && playingLineSx]}
+        >
           <Typography variant="body1" lang="ja" sx={dialogueJapaneseTypographySx(hasRuby)}>
             {renderJapaneseText(line.jp, line.ruby)}
           </Typography>
@@ -105,13 +114,16 @@ type ConversationTurnGroupProps = {
   turn: ConversationTurn;
   locale: 'en' | 'vi';
   showTranslation: boolean;
+  /** The line being read by the scene's read-all button, if it is in this turn. */
+  playingLine?: ConversationLine;
 };
 
 /** One speaker turn: consecutive lines with a colored speaker icon. */
 export function ConversationTurnGroup({
   turn,
   locale,
-  showTranslation
+  showTranslation,
+  playingLine
 }: ConversationTurnGroupProps) {
   return (
     <Stack spacing={1}>
@@ -122,6 +134,7 @@ export function ConversationTurnGroup({
           locale={locale}
           showTranslation={showTranslation}
           voice={turn.voice}
+          playing={line === playingLine}
           icon={
             index === 0 ? (
               <SpeakerIconColumn

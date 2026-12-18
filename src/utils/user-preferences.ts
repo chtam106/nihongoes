@@ -1,5 +1,10 @@
 import { storageKey } from '@/constants/site.ts';
-import { isReadingVoice, type ReadingVoice } from '@/constants/voicevox.ts';
+import {
+  isReadingVoice,
+  mainDialogueVoices,
+  type MainDialogueVoices,
+  type ReadingVoice
+} from '@/constants/voicevox.ts';
 import { readPersistedValue, usePersistentState } from '@/utils/use-persistent-state.ts';
 
 export type UserPreferences = {
@@ -12,6 +17,12 @@ export type UserPreferences = {
   showReviewReminder: boolean;
   /** VOICEVOX voice for words and plain sentences (dialogue lines keep each speaker's voice). */
   readingVoice: ReadingVoice;
+  /**
+   * Main voice of the other gender, for dialogues: Nam 1 / Nam 2 while the reading voice is a
+   * woman's, Nữ 1 / Nữ 2 while it is a man's (a stored voice of the wrong gender is read as that
+   * gender's default, `effectiveOtherVoice`).
+   */
+  otherVoice: ReadingVoice;
 };
 
 export const DEFAULT_USER_PREFERENCES: UserPreferences = {
@@ -22,7 +33,8 @@ export const DEFAULT_USER_PREFERENCES: UserPreferences = {
   showTranslation: true,
   showTranslationsByDefault: false,
   showReviewReminder: true,
-  readingVoice: 'female2'
+  readingVoice: 'female2',
+  otherVoice: 'male2'
 };
 
 const USER_PREFERENCES_KEY = storageKey('USER_PREFERENCES');
@@ -63,7 +75,10 @@ function sanitizeUserPreferences(value: unknown): UserPreferences {
         : DEFAULT_USER_PREFERENCES.showReviewReminder,
     readingVoice: isReadingVoice(record.readingVoice)
       ? record.readingVoice
-      : DEFAULT_USER_PREFERENCES.readingVoice
+      : DEFAULT_USER_PREFERENCES.readingVoice,
+    otherVoice: isReadingVoice(record.otherVoice)
+      ? record.otherVoice
+      : DEFAULT_USER_PREFERENCES.otherVoice
   };
 }
 
@@ -81,4 +96,11 @@ export function useUserPreferences() {
     DEFAULT_USER_PREFERENCES,
     sanitizeUserPreferences
   );
+}
+
+/** The female and male main voices dialogues use, from the two voice settings. */
+export function useMainDialogueVoices(): MainDialogueVoices {
+  const [preferences] = useUserPreferences();
+
+  return mainDialogueVoices(preferences.readingVoice, preferences.otherVoice);
 }
