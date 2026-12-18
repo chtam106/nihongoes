@@ -302,7 +302,7 @@ export const n4Lesson43: Lesson = {
             { base: '友', reading: 'とも' },
             { base: '達', reading: 'だち' },
             { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'に' },
+            { base: '日', reading: 'にち' },
             { base: '楽', reading: 'たの' }
           ]
         },

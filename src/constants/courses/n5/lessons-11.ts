@@ -552,7 +552,7 @@ export const n5Lesson11: Lesson = {
           jp: '行ってきます。',
           romaji: 'Itte kimasu.',
           meaning: { en: 'I will be back.', vi: 'Vâng, tôi đi đây.' },
-          ruby: [{ base: '行', reading: 'いっ' }]
+          ruby: [{ base: '行', reading: 'い' }]
         }
       ]
     },

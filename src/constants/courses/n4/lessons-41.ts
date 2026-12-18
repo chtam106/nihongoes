@@ -758,7 +758,7 @@ export const n4Lesson41: Lesson = {
             { base: '子', reading: 'こ' },
             { base: '紙', reading: 'かみ' },
             { base: '飛', reading: 'ひ' },
-            { base: '行', reading: 'い' },
+            { base: '行', reading: 'こう' },
             { base: '機', reading: 'き' },
             { base: '作', reading: 'つく' }
           ]
@@ -1052,7 +1052,7 @@ export const n4Lesson41: Lesson = {
         {
           jp: '貸衣装',
           ruby: [
-            { base: '貸', reading: 'か' },
+            { base: '貸', reading: 'かし' },
             { base: '衣', reading: 'い' },
             { base: '装', reading: 'しょう' }
           ],

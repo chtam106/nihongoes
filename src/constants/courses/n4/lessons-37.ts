@@ -521,7 +521,7 @@ export const n4Lesson37: Lesson = {
           romaji: 'Naka ni hairemasu ka.',
           meaning: { en: 'Can we go inside?', vi: 'Có vào được bên trong không?' },
           ruby: [
-            { base: '中', reading: 'じゅう' },
+            { base: '中', reading: 'なか' },
             { base: '入', reading: 'はい' }
           ]
         },
@@ -534,8 +534,8 @@ export const n4Lesson37: Lesson = {
             vi: 'Không vào được bên trong. Chi hãy đi quanh hồ và ngắm xem nhé.'
           },
           ruby: [
-            { base: '中', reading: 'じゅう' },
-            { base: '見', reading: 'み' },
+            { base: '中', reading: 'なか' },
+            { base: '見', reading: 'けん' },
             { base: '学', reading: 'がく' },
             { base: '池', reading: 'いけ' },
             { base: '周', reading: 'まわ' },

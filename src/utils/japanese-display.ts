@@ -1,23 +1,27 @@
 const JAPANESE_CHAR = /[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF]/;
 
-const BETWEEN_JP_SPACES =
-  /([\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF])[ \u3000]+([\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF])/gu;
+/** Learner spacing: a run of spaces with the character before it and the one after it (if any). */
+const SPACE_RUN = /(\S?)[ \u3000]+(?=(\S?))/gu;
+const LATIN_LETTER = /^[A-Za-z]$/;
 
-/** Strip learner spacing from Japanese surface text (e.g. この かばん -> このかばん). */
+/**
+ * Strip learner spacing from Japanese surface text (この かばん -> このかばん, 毎朝 6時 -> 毎朝6時,
+ * 時々 お茶 -> 時々お茶), keeping only a space between two Latin letters (New York) and before a
+ * word-class tag (すき [な]). The same text
+ * is spoken, so no stray space reads as a pause, and it names the audio clip.
+ */
 export function formatJapaneseDisplay(text: string): string {
   if (!JAPANESE_CHAR.test(text)) {
     return text;
   }
 
-  let result = text;
-  let previous = '';
-
-  while (result !== previous) {
-    previous = result;
-    result = result.replace(BETWEEN_JP_SPACES, '$1$2');
-  }
-
-  return result;
+  return text
+    .replace(SPACE_RUN, (_, before: string, after: string) =>
+      (LATIN_LETTER.test(before) && LATIN_LETTER.test(after)) || after === '['
+        ? `${before} `
+        : before
+    )
+    .trim();
 }
 
 const NA_ADJ_MARKER = / ?\[な\]/g;

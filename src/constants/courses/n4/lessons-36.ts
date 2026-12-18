@@ -455,7 +455,7 @@ export const n4Lesson36: Lesson = {
             { base: '運', reading: 'うん' },
             { base: '動', reading: 'どう' },
             { base: '水', reading: 'すい' },
-            { base: '泳', reading: 'およ' },
+            { base: '泳', reading: 'えい' },
             { base: '剣', reading: 'けん' },
             { base: '道', reading: 'どう' }
           ]
@@ -527,7 +527,7 @@ export const n4Lesson36: Lesson = {
             { base: '強', reading: 'きょう' },
             { base: '気', reading: 'き' },
             { base: '持', reading: 'も' },
-            { base: '大', reading: 'おお' },
+            { base: '大', reading: 'たい' },
             { base: '切', reading: 'せつ' }
           ]
         }
@@ -733,7 +733,7 @@ export const n4Lesson36: Lesson = {
           ruby: [
             { base: '野', reading: 'や' },
             { base: '菜', reading: 'さい' },
-            { base: '食', reading: 'しょく' }
+            { base: '食', reading: 'た' }
           ]
         }
       ]
@@ -1009,7 +1009,7 @@ export const n4Lesson36: Lesson = {
           meaning: { en: 'Regular daily rhythm', vi: 'Sinh hoạt đúng giờ giấc' }
         },
         {
-          jp: '早寝 早起',
+          jp: '早寝 早起き',
           ruby: [
             { base: '早', reading: 'はや' },
             { base: '寝', reading: 'ね' },

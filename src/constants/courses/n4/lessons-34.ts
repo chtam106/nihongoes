@@ -495,7 +495,7 @@ export const n4Lesson34: Lesson = {
           ruby: [
             { base: '茶', reading: 'ちゃ' },
             { base: '道', reading: 'どう' },
-            { base: '一', reading: 'いっ' },
+            { base: '一', reading: 'いち' },
             { base: '度', reading: 'ど' },
             { base: '見', reading: 'み' }
           ]
@@ -533,7 +533,7 @@ export const n4Lesson34: Lesson = {
             { base: '茶', reading: 'ちゃ' },
             { base: '点', reading: 'た' },
             { base: '菓', reading: 'か' },
-            { base: '子', reading: 'こ' }
+            { base: '子', reading: 'し' }
           ]
         },
         {
@@ -543,7 +543,7 @@ export const n4Lesson34: Lesson = {
           meaning: { en: 'Oh, do we eat sweets first?', vi: 'Ôi, bánh ăn trước ạ?' },
           ruby: [
             { base: '菓', reading: 'か' },
-            { base: '子', reading: 'こ' },
+            { base: '子', reading: 'し' },
             { base: '先', reading: 'さき' }
           ]
         },
@@ -558,7 +558,7 @@ export const n4Lesson34: Lesson = {
           ruby: [
             { base: '甘', reading: 'あま' },
             { base: '菓', reading: 'か' },
-            { base: '子', reading: 'こ' },
+            { base: '子', reading: 'し' },
             { base: '食', reading: 'た' },
             { base: '茶', reading: 'ちゃ' },
             { base: '飲', reading: 'の' }
@@ -710,7 +710,7 @@ export const n4Lesson34: Lesson = {
           ruby: [
             { base: '説', reading: 'せつ' },
             { base: '明', reading: 'めい' },
-            { base: '書', reading: 'か' },
+            { base: '書', reading: 'しょ' },
             { base: '家', reading: 'か' },
             { base: '具', reading: 'ぐ' },
             { base: '組', reading: 'く' },
@@ -781,7 +781,7 @@ export const n4Lesson34: Lesson = {
           },
           ruby: [
             { base: '仕', reading: 'し' },
-            { base: '事', reading: 'じ' },
+            { base: '事', reading: 'ごと' },
             { base: '飲', reading: 'の' },
             { base: '行', reading: 'い' }
           ]
@@ -791,7 +791,7 @@ export const n4Lesson34: Lesson = {
           romaji: 'Shokuji no ato de, ha o migakimasu.',
           meaning: { en: 'I brush my teeth after meals.', vi: 'Sau khi ăn cơm tôi đánh răng.' },
           ruby: [
-            { base: '食', reading: 'た' },
+            { base: '食', reading: 'しょく' },
             { base: '事', reading: 'じ' },
             { base: '歯', reading: 'は' },
             { base: '磨', reading: 'みが' }
@@ -924,7 +924,7 @@ export const n4Lesson34: Lesson = {
             vi: 'Chủ nhật tôi không đi đâu mà ở nhà nghỉ ngơi.'
           },
           ruby: [
-            { base: '日', reading: 'び' },
+            { base: '日', reading: 'にち' },
             { base: '曜', reading: 'よう' },
             { base: '日', reading: 'び' },
             { base: '行', reading: 'い' },

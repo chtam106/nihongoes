@@ -866,7 +866,7 @@ export const n5Lesson16: Lesson = {
           },
           ruby: [
             { base: '道', reading: 'みち' },
-            { base: '暗', reading: 'く' },
+            { base: '暗', reading: 'くら' },
             { base: '少', reading: 'すこ' }
           ]
         }

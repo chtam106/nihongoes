@@ -334,11 +334,11 @@ export const n5Lesson20: Lesson = {
             vi: 'Ừ. Giá cả cao nhưng đồ ăn ngon.'
           },
           ruby: [
-            { base: '物', reading: 'ぶつ' },
+            { base: '物', reading: 'ぶっ' },
             { base: '価', reading: 'か' },
             { base: '高', reading: 'たか' },
             { base: '食', reading: 'た' },
-            { base: '物', reading: 'べ' }
+            { base: '物', reading: 'もの' }
           ]
         },
         {
@@ -793,7 +793,7 @@ export const n5Lesson20: Lesson = {
           romaji: 'Isogashii kedo, tanoshii.',
           meaning: { en: 'I am busy, but it is fun.', vi: 'Bận nhưng vui.' },
           ruby: [
-            { base: '忙', reading: 'いそ' },
+            { base: '忙', reading: 'いそが' },
             { base: '楽', reading: 'たの' }
           ]
         }

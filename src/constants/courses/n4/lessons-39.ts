@@ -385,7 +385,7 @@ export const n4Lesson39: Lesson = {
           ruby: [
             { base: '部', reading: 'ぶ' },
             { base: '長', reading: 'ちょう' },
-            { base: '遅', reading: 'おく' },
+            { base: '遅', reading: 'ち' },
             { base: '刻', reading: 'こく' }
           ]
         },
@@ -479,7 +479,7 @@ export const n4Lesson39: Lesson = {
             vi: 'Được rồi. Thôi, chúng ta bắt đầu cuộc họp thôi.'
           },
           ruby: [
-            { base: '会', reading: 'あ' },
+            { base: '会', reading: 'かい' },
             { base: '議', reading: 'ぎ' },
             { base: '始', reading: 'はじ' }
           ]

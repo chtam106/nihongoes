@@ -9,8 +9,20 @@ describe('formatJapaneseDisplay', () => {
     expect(formatJapaneseDisplay('これは ほんです。')).toBe('これはほんです。');
   });
 
-  it('leaves non-Japanese pattern notation unchanged', () => {
-    expect(formatJapaneseDisplay('N は N です')).toBe('N は N です');
+  it('removes spaces next to digits, 々, brackets and ～ too', () => {
+    expect(formatJapaneseDisplay('毎朝 6時に 起きます。')).toBe('毎朝6時に起きます。');
+    expect(formatJapaneseDisplay('わたしは 1999年に 生まれました。')).toBe(
+      'わたしは1999年に生まれました。'
+    );
+    expect(formatJapaneseDisplay('時々 お茶を 飲みます。')).toBe('時々お茶を飲みます。');
+    expect(formatJapaneseDisplay('先生は 「はい」 と 言いました。')).toBe(
+      '先生は「はい」と言いました。'
+    );
+    expect(formatJapaneseDisplay('iPS 細胞')).toBe('iPS細胞');
+  });
+
+  it('keeps a space between two Latin letters', () => {
+    expect(formatJapaneseDisplay('New York に 行きます。')).toBe('New Yorkに行きます。');
   });
 
   it('passes through text without Japanese', () => {
