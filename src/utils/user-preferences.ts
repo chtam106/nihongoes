@@ -22,7 +22,7 @@ export const DEFAULT_USER_PREFERENCES: UserPreferences = {
   showTranslation: true,
   showTranslationsByDefault: false,
   showReviewReminder: true,
-  readingVoice: 'male'
+  readingVoice: 'female2'
 };
 
 const USER_PREFERENCES_KEY = storageKey('USER_PREFERENCES');

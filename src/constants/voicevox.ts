@@ -20,7 +20,7 @@ export const VOICEVOX_VOCAB_SPEAKER = 30;
 export type ReadingVoice = 'female' | 'female2' | 'male' | 'male2';
 
 /**
- * In settings order: Nữ 1 No.7 アナウンス, Nữ 2 冥鳴ひまり, Nam 1 青山龍星 (the default), Nam 2 玄野武宏.
+ * In settings order: Nữ 1 No.7 アナウンス, Nữ 2 冥鳴ひまり (the default), Nam 1 青山龍星, Nam 2 玄野武宏.
  */
 export const READING_VOICES: Record<ReadingVoice, number> = {
   female: VOICEVOX_VOCAB_SPEAKER,
