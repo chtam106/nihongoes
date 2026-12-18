@@ -178,7 +178,22 @@ type KanjiGlossListProps = {
   kanji: KanjiExampleKanji[];
   /** On a flashcard's answer face: centered, with no dashed line (per the user's choice). */
   flashcard?: boolean;
+  /**
+   * The word card's padding. The list pulls the card's bottom edge up to 8px under the kanji, the
+   * same gap as between the dashed line and the kanji (per the user's choice).
+   */
+  cardPadding?: ResponsiveSpacing;
 };
+
+/** A spacing value, or one per breakpoint (`{ xs: 1.5, md: 2 }`). */
+type ResponsiveSpacing = number | Readonly<Record<string, number>>;
+
+/** The negative bottom margin that leaves a gap of 1 (8px) under the list instead of the padding. */
+function pullToGap(padding: ResponsiveSpacing): ResponsiveSpacing {
+  return typeof padding === 'number'
+    ? 1 - padding
+    : Object.fromEntries(Object.entries(padding).map(([key, value]) => [key, 1 - value]));
+}
 
 /**
  * The kanji of a word, each as its glyph and, in VI, its Hán-Việt, under a thin
@@ -187,7 +202,11 @@ type KanjiGlossListProps = {
  * kanji's own card meaning (not the word's); a click or tap opens it in a modal,
  * without speaking the word.
  */
-export function KanjiGlossList({ kanji, flashcard = false }: KanjiGlossListProps) {
+export function KanjiGlossList({
+  kanji,
+  flashcard = false,
+  cardPadding = 1.5
+}: KanjiGlossListProps) {
   const { locale } = useTranslation();
   const [open, setOpen] = useState<{ char: string; meaning: string } | null>(null);
 
@@ -198,7 +217,7 @@ export function KanjiGlossList({ kanji, flashcard = false }: KanjiGlossListProps
   return (
     // On a word card the outer box takes the free room above (`mt: 'auto'`) and keeps at least
     // the old gap (`pt: 1`) between the meaning and the dashed line.
-    <Box sx={flashcard ? { mt: 1.5 } : { mt: 'auto', pt: 1 }}>
+    <Box sx={flashcard ? { mt: 1.5 } : { mt: 'auto', pt: 1, mb: pullToGap(cardPadding) }}>
       <Box
         sx={{
           display: 'flex',
@@ -207,6 +226,9 @@ export function KanjiGlossList({ kanji, flashcard = false }: KanjiGlossListProps
           columnGap: 2,
           rowGap: 0.5,
           pt: flashcard ? 0 : 1,
+          // On a word card the list is 13px, under the 16px floor (per the user's choice); a flashcard
+          // keeps its size.
+          fontSize: flashcard ? undefined : '0.8125rem',
           borderTopWidth: flashcard ? 0 : 1,
           borderTopStyle: 'dashed',
           borderColor: 'divider'
@@ -293,6 +315,7 @@ type WordKanjiGlossListProps = {
   /** The word's kanji spelling (`先生`); kana is skipped. */
   word: string | undefined;
   flashcard?: boolean;
+  cardPadding?: ResponsiveSpacing;
 };
 
 /**
@@ -300,7 +323,7 @@ type WordKanjiGlossListProps = {
  * looked up in the page's `KanjiGlossProvider`. A kanji it does not know shows as
  * its glyph alone, so the list is never missing one. Renders nothing without a provider.
  */
-export function WordKanjiGlossList({ word, flashcard }: WordKanjiGlossListProps) {
+export function WordKanjiGlossList({ word, flashcard, cardPadding }: WordKanjiGlossListProps) {
   const glosses = useContext(KanjiGlossContext);
 
   if (!glosses) {
@@ -310,6 +333,10 @@ export function WordKanjiGlossList({ word, flashcard }: WordKanjiGlossListProps)
   const chars = [...new Set([...(word ?? '')].filter((char) => char !== '々' && HAN.test(char)))];
 
   return (
-    <KanjiGlossList kanji={chars.map((char) => glosses[char] ?? { char })} flashcard={flashcard} />
+    <KanjiGlossList
+      kanji={chars.map((char) => glosses[char] ?? { char })}
+      flashcard={flashcard}
+      cardPadding={cardPadding}
+    />
   );
 }
