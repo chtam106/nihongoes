@@ -120,7 +120,10 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
           ]
         },
         {
-          prompt: { en: 'Maria is talking with a friend.', vi: 'Maria đang nói chuyện với bạn.' },
+          prompt: {
+            en: 'Maria is talking with a friend.',
+            vi: 'Maria đang nói chuyện với bạn bè.'
+          },
           jp: 'マリアさんは 友達と 話しています。',
           ruby: [
             { base: '友', reading: 'とも' },

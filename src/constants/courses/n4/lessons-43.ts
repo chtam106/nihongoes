@@ -288,7 +288,7 @@ export const n4Lesson43: Lesson = {
             'Ee. Hansu wa hayaku hashirimasu. Nihon no shōgakkō ni mo narete, tomodachi mo dekite, mainichi tanoshisō desu.',
           meaning: {
             en: 'Yes. Hans runs fast. He got used to his Japanese elementary school, made friends, and every day looks fun.',
-            vi: 'Vâng. Hans chạy rất nhanh đấy. Cháu đã quen với trường tiểu học của Nhật, đã có bạn, nên hàng ngày có vẻ vui lắm.'
+            vi: 'Vâng. Hans chạy rất nhanh đấy. Cháu đã quen với trường tiểu học của Nhật, đã có bạn bè, nên hàng ngày có vẻ vui lắm.'
           },
           ruby: [
             { base: '速', reading: 'はや' },
@@ -575,7 +575,7 @@ export const n4Lesson43: Lesson = {
           romaji: 'Nichiyōbi, tomodachi to doraibu ni ikimashita.',
           meaning: {
             en: 'On Sunday I went for a drive with a friend.',
-            vi: 'Chủ nhật tôi đi lái xe dạo chơi với bạn.'
+            vi: 'Chủ nhật tôi đi lái xe dạo chơi với bạn bè.'
           },
           ruby: [
             { base: '日', reading: 'にち' },

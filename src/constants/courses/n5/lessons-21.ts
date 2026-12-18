@@ -1133,7 +1133,7 @@ export const n5Lesson21: Lesson = {
           romaji: 'Saikin tomodachi to seiji ni tsuite hanashimashita.',
           meaning: {
             en: 'Recently I talked about politics with a friend.',
-            vi: 'Gần đây tôi nói chuyện chính trị với bạn.'
+            vi: 'Gần đây tôi nói chuyện chính trị với bạn bè.'
           },
           ruby: [
             { base: '最', reading: 'さい' },

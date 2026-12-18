@@ -381,7 +381,7 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'When there is an event, I invite friends.',
-            vi: 'Khi có sự kiện, tôi rủ bạn.'
+            vi: 'Khi có sự kiện, tôi rủ bạn bè.'
           },
           jp: 'イベントが ある とき、友達を 誘います。',
           ruby: [

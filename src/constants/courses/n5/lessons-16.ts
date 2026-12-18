@@ -1661,7 +1661,7 @@ export const n5Lesson16: Lesson = {
           romaji: 'Sorekara tomodachi ni denwa shite, byōin no basho o kikimasu.',
           meaning: {
             en: 'Then he calls a friend and asks where the hospital is.',
-            vi: 'Sau đó anh gọi điện cho bạn và hỏi bệnh viện ở đâu.'
+            vi: 'Sau đó anh gọi điện cho một người bạn và hỏi bệnh viện ở đâu.'
           },
           ruby: [
             { base: '友', reading: 'とも' },

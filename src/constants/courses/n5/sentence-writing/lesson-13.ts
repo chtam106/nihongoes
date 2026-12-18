@@ -60,7 +60,7 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'I want to hang out with friends this weekend.',
-            vi: 'Cuối tuần tôi muốn đi chơi với bạn.'
+            vi: 'Cuối tuần tôi muốn đi chơi với bạn bè.'
           },
           jp: '週末は 友達と 遊びたいです。',
           ruby: [
@@ -86,7 +86,7 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'I want to go to the airport tomorrow to meet a friend.',
-            vi: 'Ngày mai tôi muốn ra sân bay đón bạn.'
+            vi: 'Ngày mai tôi muốn ra sân bay đón một người bạn.'
           },
           jp: 'あした 空港へ 友達を 迎えに 行きたいです。',
           ruby: [

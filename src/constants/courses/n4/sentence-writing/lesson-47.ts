@@ -86,7 +86,7 @@ export const n4Lesson47SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: "I hear the two of them met at a friend's wedding.",
-            vi: 'Nghe nói hai người quen nhau ở đám cưới của bạn.'
+            vi: 'Nghe nói hai người quen nhau ở đám cưới của một người bạn.'
           },
           jp: '二人は 友達の 結婚式で 知り合った そうです。',
           ruby: [

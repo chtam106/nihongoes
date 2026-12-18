@@ -198,7 +198,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'Tomorrow I am going to the art museum with a friend.',
-            vi: 'Ngày mai tôi đi bảo tàng mỹ thuật với bạn.'
+            vi: 'Ngày mai tôi đi bảo tàng mỹ thuật với bạn bè.'
           },
           jp: 'あした 友達と 美術館へ 行きます。',
           ruby: [

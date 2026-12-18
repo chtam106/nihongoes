@@ -386,7 +386,7 @@ export const n5Lesson19: Lesson = {
           romaji: 'Hai, ichido arimasu. Ni-nen mae ni tomodachi to issho ni ikimashita.',
           meaning: {
             en: 'Yes, once. I went with a friend two years ago.',
-            vi: 'Rồi, tôi đã đi một lần. Hai năm trước tôi đi cùng với bạn.'
+            vi: 'Rồi, tôi đã đi một lần. Hai năm trước tôi đi cùng với bạn bè.'
           },
           ruby: [
             { base: '一', reading: 'いち' },
@@ -436,7 +436,7 @@ export const n5Lesson19: Lesson = {
           romaji: 'Kinō tomodachi ni atta.',
           meaning: {
             en: 'I met a friend yesterday. (casual)',
-            vi: 'Hôm qua tôi đã gặp bạn. (nói thân mật)'
+            vi: 'Hôm qua tôi đã gặp một người bạn. (nói thân mật)'
           },
           ruby: [
             { base: '友', reading: 'とも' },
