@@ -102,10 +102,11 @@ export const ALL_MAIN_DIALOGUE_VOICES: MainDialogueVoices[] = GENDER_VOICE_OPTIO
 );
 
 /**
- * Voices of a third person of the same gender in a conversation: 春日部つむぎ, 剣崎雌雄. The first two
- * get the main voice and the other settings voice of their gender.
+ * Voices of a third and a fourth person of the same gender in a conversation: 春日部つむぎ / 剣崎雌雄,
+ * then もち子さん / 麒ヶ島宗麟 (no lesson has a fourth yet, so it has no clips until one does). The first
+ * two get the main voice and the other settings voice of their gender; a fifth starts over.
  */
-const THIRD_VOICE: Record<Gender, number> = { female: 8, male: 21 };
+const EXTRA_VOICES: Record<Gender, number[]> = { female: [8, 20], male: [21, 53] };
 
 /** Every VOICEVOX voice the site uses, credited in the footer as `VOICEVOX: name, ...`. */
 export const VOICEVOX_CREDIT_NAMES = [
@@ -114,7 +115,9 @@ export const VOICEVOX_CREDIT_NAMES = [
   '春日部つむぎ',
   '青山龍星',
   '玄野武宏',
-  '剣崎雌雄'
+  '剣崎雌雄',
+  'もち子(cv 明日葉よもぎ)',
+  '麒ヶ島宗麟'
 ];
 
 export const VOICEVOX_SITE_URL = 'https://voicevox.hiroshiba.jp/';
@@ -146,7 +149,7 @@ export function conversationVoices(
     const list = [
       main[gender],
       ...pair.filter((voice) => voice !== main[gender]),
-      THIRD_VOICE[gender]
+      ...EXTRA_VOICES[gender]
     ];
 
     voices.set(id, list[used[speaker.gender]++ % list.length]);
