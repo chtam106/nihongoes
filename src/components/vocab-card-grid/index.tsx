@@ -46,7 +46,7 @@ export function VocabCardGrid({ cards, locale }: VocabCardGridProps) {
             <Typography variant="body2" sx={{ mt: 0.5 }}>
               {card.item.meaning[locale]}
             </Typography>
-            <WordKanjiGlossList word={card.item.kanji} />
+            <WordKanjiGlossList word={card.item.kanji} cardPadding={WORD_CARD_PADDING} />
           </SpeakableSurface>
         </SaveableCard>
       ))}
