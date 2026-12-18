@@ -19,7 +19,6 @@ import {
   formatRadicalComponentMeaning,
   formatRadicalMeaning,
   splitKanjiMeaning,
-  formatExampleMeaning,
   formatKanjiMeaning,
   getPartRadical,
   KANJI_SHOW_COMPONENTS,
@@ -444,12 +443,11 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
                   {renderKanjiExampleText(example.parts)}
                 </Typography>
                 <Typography variant="body2" sx={{ mt: 0.25 }}>
-                  {locale === 'vi'
-                    ? formatExampleMeaning(example.meaning.vi, example.hanViet)
-                    : example.meaning.en}
+                  {/* No Hán-Việt here: the kanji list below gives each kanji's (per the user's choice). */}
+                  {example.meaning[locale]}
                 </Typography>
-                {example.otherKanji && (
-                  <KanjiGlossList kanji={example.otherKanji} cardPadding={WORD_CARD_PADDING} />
+                {example.wordKanji && (
+                  <KanjiGlossList kanji={example.wordKanji} cardPadding={WORD_CARD_PADDING} />
                 )}
               </SpeakableSurface>
             </SaveableCard>

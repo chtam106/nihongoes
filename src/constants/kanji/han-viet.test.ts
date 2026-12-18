@@ -44,25 +44,26 @@ describe('example word Hán-Việt', () => {
   });
 });
 
-describe('example other kanji', () => {
-  it('lists the other kanji with its own card meaning, not the word meaning', () => {
+describe('example word kanji', () => {
+  it('lists every kanji with its own card meaning, the card kanji first here', () => {
     const example = exampleOf('grade-1', '学', '学校');
 
-    expect(example?.otherKanji).toEqual([
+    expect(example?.wordKanji?.map((kanji) => kanji.char)).toEqual(['学', '校']);
+    expect(example?.wordKanji?.[1]).toEqual(
       expect.objectContaining({ char: '校', hanViet: 'hiệu', meaning: expect.any(Object) })
-    ]);
-    expect(example?.otherKanji?.[0].meaning?.vi.startsWith('hiệu - ')).toBe(true);
+    );
+    expect(example?.wordKanji?.[1].meaning?.vi.startsWith('hiệu - ')).toBe(true);
   });
 
-  it('skips the card kanji itself and the iteration mark', () => {
+  it('skips the iteration mark and repeats', () => {
     for (const track of ['grade-1', 'grade-2']) {
       for (const lesson of getKanjiTrack(track)?.lessons ?? []) {
         for (const entry of lesson.kanji) {
           for (const example of entry.examples) {
-            for (const other of example.otherKanji ?? []) {
-              expect(other.char).not.toBe(entry.char);
-              expect(other.char).not.toBe('々');
-            }
+            const chars = (example.wordKanji ?? []).map((kanji) => kanji.char);
+
+            expect(chars).not.toContain('々');
+            expect(new Set(chars).size).toBe(chars.length);
           }
         }
       }
