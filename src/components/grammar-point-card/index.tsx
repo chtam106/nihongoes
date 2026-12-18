@@ -15,8 +15,11 @@ import { SpeakerIconColumn } from '@/components/dialogue-speaker-icon';
 import { isGrammarTitleRedundant, localizeGrammarPattern } from '@/utils/grammar-highlight.ts';
 import { SectionHeaderWithTranslationToggle } from '@/components/section-header-with-translation';
 import { SpeakableSurface } from '@/components/speakable-surface';
+import { DialoguePlayButton, playingLineSx } from '@/components/dialogue-play-button';
+import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
+import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import { useUserPreferences } from '@/utils/user-preferences.ts';
+import { useMainDialogueVoices, useUserPreferences } from '@/utils/user-preferences.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 
 type ExampleSegment =
@@ -62,28 +65,34 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
   const speakerLabels = [t('course.grammarDialogueSpeakerA'), t('course.grammarDialogueSpeakerB')];
   const revealTranslation = showTranslation;
+  const mainVoices = useMainDialogueVoices();
+  const player = useDialoguePlayer(
+    examples.map((example, lineIndex) => ({
+      text: formatJapaneseDisplay(example.jp),
+      voice: miniDialogueVoice(lineIndex, mainVoices),
+      speaker: String(lineIndex % speakerLabels.length)
+    }))
+  );
 
   return (
     <Box
       key={String(preferences.showTranslationsByDefault)}
       sx={[subtleSurfaceSx, { px: 1.5, py: 1.5 }]}
     >
-      {preferences.showTranslation && (
-        <SectionHeaderWithTranslationToggle
-          showTranslation={showTranslation}
-          onToggle={() => setShowTranslation((previous) => !previous)}
-          title={
-            <Typography variant="body2" color="text.secondary" sx={{ fontWeight: 600 }}>
-              {t('course.grammarMiniDialogue')}
-            </Typography>
-          }
-        />
-      )}
-      {!preferences.showTranslation && (
-        <Typography variant="body2" color="text.secondary" sx={{ fontWeight: 600, mb: 1.5 }}>
-          {t('course.grammarMiniDialogue')}
-        </Typography>
-      )}
+      <SectionHeaderWithTranslationToggle
+        showTranslation={showTranslation}
+        onToggle={
+          preferences.showTranslation
+            ? () => setShowTranslation((previous) => !previous)
+            : undefined
+        }
+        action={<DialoguePlayButton status={player.status} onToggle={player.toggle} />}
+        title={
+          <Typography variant="body2" color="text.secondary" sx={{ fontWeight: 600 }}>
+            {t('course.grammarMiniDialogue')}
+          </Typography>
+        }
+      />
       <Stack spacing={1.5}>
         {examples.map((example, lineIndex) => {
           const speakerIndex = lineIndex % speakerLabels.length;
@@ -103,14 +112,17 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
               japanese={
                 <SpeakableSurface
                   text={example.jp}
-                  voice={miniDialogueVoice(lineIndex)}
-                  sx={{
-                    boxShadow: 'none',
-                    bgcolor: 'transparent',
-                    borderRadius: 1,
-                    px: 0.5,
-                    mx: -0.5
-                  }}
+                  voice={miniDialogueVoice(lineIndex, mainVoices)}
+                  sx={[
+                    {
+                      boxShadow: 'none',
+                      bgcolor: 'transparent',
+                      borderRadius: 1,
+                      px: 0.5,
+                      mx: -0.5
+                    },
+                    player.index === lineIndex && playingLineSx
+                  ]}
                 >
                   <GrammarHighlightedText
                     text={example.jp}
@@ -229,6 +241,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
               <GrammarHighlightedText
                 text={patternText}
                 ruby={point.patternRuby}
+                keepSpaces
                 component="span"
                 variant="inherit"
                 lang="ja"
@@ -246,6 +259,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
             <GrammarHighlightedText
               text={point.title[locale]}
               ruby={point.titleRuby}
+              keepSpaces
               component="p"
               variant="body2"
               color="text.secondary"
@@ -257,6 +271,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
         <GrammarHighlightedText
           text={point.explanation[locale]}
           ruby={point.explanationRuby}
+          keepSpaces
           variant="body2"
           color="text.secondary"
           // `\n` in an explanation starts a new line (one line per word class).
@@ -287,6 +302,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
               <GrammarHighlightedText
                 text={point.answers.explanation[locale]}
                 ruby={point.answers.explanationRuby}
+                keepSpaces
                 variant="body2"
                 color="text.secondary"
                 sx={{ mb: 1.5 }}

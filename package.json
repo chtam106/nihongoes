@@ -29,6 +29,7 @@
     "download:audio:force": "node scripts/download-kana-audio.mjs --force",
     "voicevox:audio": "tsx scripts/voicevox-audio.ts",
     "voicevox:upload": "tsx scripts/voicevox-upload.ts",
+    "voicevox:prune": "tsx scripts/voicevox-audio.ts --list-paths && tsx scripts/voicevox-upload.ts --prune",
     "voicevox:serve": "node scripts/voicevox-serve.mjs",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"

@@ -17,7 +17,14 @@ import {
   Tooltip,
   Typography
 } from '@mui/material';
-import { READING_VOICE_OPTIONS, READING_VOICES, type ReadingVoice } from '@/constants/voicevox.ts';
+import {
+  effectiveOtherVoice,
+  GENDER_VOICE_OPTIONS,
+  otherVoiceGender,
+  READING_VOICE_OPTIONS,
+  READING_VOICES,
+  type ReadingVoice
+} from '@/constants/voicevox.ts';
 import { hoverFillNoneSx } from '@/theme/hover.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import {
@@ -60,9 +67,67 @@ const SWITCH_LABEL_SX = {
   }
 } as const;
 
+type VoiceSelectProps = {
+  label: string;
+  value: ReadingVoice;
+  options: readonly ReadingVoice[];
+  disabled: boolean;
+  onChange: (voice: ReadingVoice) => void;
+};
+
+/**
+ * An outlined voice select (label on the border) with a play button to its right; picking a voice
+ * reads the sample in it at once (per the user's choice).
+ */
+function VoiceSelect({ label, value, options, disabled, onChange }: VoiceSelectProps) {
+  const { t } = useTranslation();
+
+  return (
+    <Stack direction="row" spacing={0.5} sx={{ alignItems: 'center', pt: 1 }}>
+      <TextField
+        select
+        disabled={disabled}
+        size="small"
+        fullWidth
+        label={label}
+        // The voice menu opens in its own popover, outside the settings box.
+        slotProps={{ select: { MenuProps: { sx: SETTINGS_FONT_SX } } }}
+        value={value}
+        onChange={(event) => {
+          const voice = event.target.value as ReadingVoice;
+
+          onChange(voice);
+          speakJapanese(VOICE_SAMPLE_TEXT, READING_VOICES[voice]);
+        }}
+      >
+        {options.map((voice) => (
+          <MenuItem key={voice} value={voice}>
+            {t(VOICE_LABEL_KEYS[voice])}
+          </MenuItem>
+        ))}
+      </TextField>
+      <Tooltip title={t('settings.readingVoiceSample')}>
+        {/* A disabled button fires no events, so the tooltip listens on this span. */}
+        <span>
+          <IconButton
+            disabled={disabled}
+            color="primary"
+            aria-label={t('settings.readingVoiceSample')}
+            onClick={() => speakJapanese(VOICE_SAMPLE_TEXT, READING_VOICES[value])}
+          >
+            <PlayCircleOutlined />
+          </IconButton>
+        </span>
+      </Tooltip>
+    </Stack>
+  );
+}
+
 export function AppSettings() {
   const { t } = useTranslation();
   const [preferences, setPreferences] = useUserPreferences();
+  const otherGender = otherVoiceGender(preferences.readingVoice);
+  const otherVoice = effectiveOtherVoice(preferences.readingVoice, preferences.otherVoice);
   const speechSupported = useSpeechSupported();
   const [anchorEl, setAnchorEl] = useState<HTMLElement | null>(null);
   const handleClose = () => {
@@ -216,47 +281,25 @@ export function AppSettings() {
                   label={t('settings.allowTts')}
                 />
                 {/* Disabled, not hidden, while reading aloud is off, so the menu does not shift. */}
-                <Stack direction="row" spacing={0.5} sx={{ alignItems: 'center', pt: 1 }}>
-                  {/* The label sits on the outline, like the other selects (per the user's choice). */}
-                  <TextField
-                    select
-                    disabled={!preferences.allowTts}
-                    size="small"
-                    fullWidth
-                    label={t('settings.readingVoice')}
-                    // The voice menu opens in its own popover, outside the settings box.
-                    slotProps={{ select: { MenuProps: { sx: SETTINGS_FONT_SX } } }}
-                    value={preferences.readingVoice}
-                    onChange={(event) => {
-                      const voice = event.target.value as ReadingVoice;
-
-                      // Picking a voice reads the sample in it at once (per the user's choice).
-                      setPreferences({ ...preferences, readingVoice: voice });
-                      speakJapanese(VOICE_SAMPLE_TEXT, READING_VOICES[voice]);
-                    }}
-                  >
-                    {READING_VOICE_OPTIONS.map((voice) => (
-                      <MenuItem key={voice} value={voice}>
-                        {t(VOICE_LABEL_KEYS[voice])}
-                      </MenuItem>
-                    ))}
-                  </TextField>
-                  <Tooltip title={t('settings.readingVoiceSample')}>
-                    {/* A disabled button fires no events, so the tooltip listens on this span. */}
-                    <span>
-                      <IconButton
-                        disabled={!preferences.allowTts}
-                        color="primary"
-                        aria-label={t('settings.readingVoiceSample')}
-                        onClick={() =>
-                          speakJapanese(VOICE_SAMPLE_TEXT, READING_VOICES[preferences.readingVoice])
-                        }
-                      >
-                        <PlayCircleOutlined />
-                      </IconButton>
-                    </span>
-                  </Tooltip>
-                </Stack>
+                <VoiceSelect
+                  label={t('settings.readingVoice')}
+                  value={preferences.readingVoice}
+                  options={READING_VOICE_OPTIONS}
+                  disabled={!preferences.allowTts}
+                  onChange={(voice) => setPreferences({ ...preferences, readingVoice: voice })}
+                />
+                {/* The other gender's main voice, for dialogues (per the user's choice). */}
+                <VoiceSelect
+                  label={t(
+                    otherGender === 'male'
+                      ? 'settings.dialogueVoiceMale'
+                      : 'settings.dialogueVoiceFemale'
+                  )}
+                  value={otherVoice}
+                  options={GENDER_VOICE_OPTIONS[otherGender]}
+                  disabled={!preferences.allowTts}
+                  onChange={(voice) => setPreferences({ ...preferences, otherVoice: voice })}
+                />
               </Stack>
             </>
           )}

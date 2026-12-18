@@ -29,11 +29,38 @@ export function stopVoicevoxAudio(): void {
   audioElement?.pause();
 }
 
+/** Pauses the clip playing now, keeping its place; false when no clip is playing. */
+export function pauseVoicevoxAudio(): boolean {
+  if (!audioElement || audioElement.paused || audioElement.ended) {
+    return false;
+  }
+
+  audioElement.pause();
+
+  return true;
+}
+
+/** Plays a paused clip on from where it stopped. */
+export function resumeVoicevoxAudio(): boolean {
+  if (!audioElement || !audioElement.paused || audioElement.ended) {
+    return false;
+  }
+
+  audioElement.play().catch(() => {});
+
+  return true;
+}
+
 /**
- * Plays the pre-generated VOICEVOX clip for `text`. When there is none (404, decode error),
- * remembers it and calls `onMissing`, so the caller can speak with Web Speech instead.
+ * Plays the pre-generated VOICEVOX clip for `text`, then calls `onEnd`. When there is none (404,
+ * decode error), remembers it and calls `onMissing`, so the caller can speak with Web Speech instead.
  */
-export function playVoicevoxAudio(text: string, voice: number, onMissing: () => void): void {
+export function playVoicevoxAudio(
+  text: string,
+  voice: number,
+  onMissing: () => void,
+  onEnd?: () => void
+): void {
   const path = voicevoxAudioPath(text, voice);
 
   stopVoicevoxAudio();
@@ -60,6 +87,11 @@ export function playVoicevoxAudio(text: string, voice: number, onMissing: () => 
   };
 
   audio.onerror = fail;
+  audio.onended = () => {
+    if (token === playToken) {
+      onEnd?.();
+    }
+  };
   audio.src = voicevoxAudioUrl(path);
   audio.play().catch((error: unknown) => {
     const name = error instanceof DOMException ? error.name : '';
