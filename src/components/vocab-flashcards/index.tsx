@@ -405,10 +405,16 @@ export function FlipCard({
   const flipped = controlledFlipped ?? ownFlipped;
   const back: FlashcardFront = front === 'ja' ? 'meaning' : 'ja';
   // A word with kanji lists them on its answer face, a course word of one kanji (店) included, for its
-  // Hán-Việt and kanji meaning. A phrase (per the user's choice), a lone kanji card and a kanji example
-  // word of one kanji (三, whose kanji card is in the same deck) do not.
+  // Hán-Việt and kanji meaning, and so does a phrase that is one word (定食, 別々に). A set expression
+  // (ご注文は？, per the user's choice), a lone kanji card and a kanji example word of one kanji
+  // (三, whose kanji card is in the same deck) do not.
+  const oneWordPhrase =
+    type === 'phrase' &&
+    item.partOfSpeech !== undefined &&
+    item.partOfSpeech !== 'expression' &&
+    item.partOfSpeech !== 'interjection';
   const glossWord =
-    type === 'vocab' && item.kanji && (!kanjiWord || [...item.kanji].length > 1)
+    (type === 'vocab' || oneWordPhrase) && item.kanji && (!kanjiWord || [...item.kanji].length > 1)
       ? item.kanji
       : undefined;
   // With the meaning in front, a kanji card's Hán-Việt moves to the Japanese face (under the word,
