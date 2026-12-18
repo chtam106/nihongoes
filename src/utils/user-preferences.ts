@@ -1,5 +1,5 @@
 import { storageKey } from '@/constants/site.ts';
-import type { ReadingVoice } from '@/constants/voicevox.ts';
+import { isReadingVoice, type ReadingVoice } from '@/constants/voicevox.ts';
 import { readPersistedValue, usePersistentState } from '@/utils/use-persistent-state.ts';
 
 export type UserPreferences = {
@@ -61,10 +61,9 @@ function sanitizeUserPreferences(value: unknown): UserPreferences {
       typeof record.showReviewReminder === 'boolean'
         ? record.showReviewReminder
         : DEFAULT_USER_PREFERENCES.showReviewReminder,
-    readingVoice:
-      record.readingVoice === 'male' || record.readingVoice === 'female'
-        ? record.readingVoice
-        : DEFAULT_USER_PREFERENCES.readingVoice
+    readingVoice: isReadingVoice(record.readingVoice)
+      ? record.readingVoice
+      : DEFAULT_USER_PREFERENCES.readingVoice
   };
 }
 
