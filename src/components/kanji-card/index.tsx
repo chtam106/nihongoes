@@ -429,7 +429,12 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
                 text={reading}
                 askText={word}
                 askContext={askContext}
-                sx={{ p: WORD_CARD_PADDING, height: '100%' }}
+                sx={{
+                  p: WORD_CARD_PADDING,
+                  height: '100%',
+                  display: 'flex',
+                  flexDirection: 'column'
+                }}
               >
                 <Typography
                   component="div"
