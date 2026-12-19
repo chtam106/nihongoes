@@ -44,11 +44,7 @@ import { RadicalInfoLines } from '@/components/radical-info-lines';
 import { SpeakButton } from '@/components/speak-button';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import {
-  FLASHCARD_MAX_WIDTH,
-  FLASHCARD_MIN_HEIGHT,
-  FLASHCARD_RADICAL_MIN_HEIGHT
-} from '@/theme/flashcard.ts';
+import { FLASHCARD_MAX_WIDTH, FLASHCARD_MIN_HEIGHT } from '@/theme/flashcard.ts';
 import {
   useKanjiListHasHanViet,
   useSingleKanjiHanViet,
@@ -596,7 +592,7 @@ export function FlipCard({
         position: 'relative',
         display: 'grid',
         gridTemplateColumns: 'minmax(0, 1fr)',
-        minHeight: type === 'radical' ? FLASHCARD_RADICAL_MIN_HEIGHT : FLASHCARD_MIN_HEIGHT,
+        minHeight: FLASHCARD_MIN_HEIGHT,
         transformStyle: 'preserve-3d',
         cursor: 'pointer',
         // A tap or swipe flips or moves the card; a mouse can select the text of the face showing.

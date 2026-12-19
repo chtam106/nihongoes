@@ -16,7 +16,7 @@ type FlashcardAsideSectionProps = {
 };
 
 /** Width of the side panel next to a flashcard. */
-const ASIDE_WIDTH = 300;
+const ASIDE_WIDTH = 250;
 
 /**
  * A flashcard session on a wide screen: the card in the main column and one
@@ -43,8 +43,6 @@ export function FlashcardStudyLayout({ children, aside }: FlashcardStudyLayoutPr
           elevatedSurfaceSx,
           {
             display: { xs: 'none', lg: 'block' },
-            position: 'sticky',
-            top: 88,
             minWidth: 0,
             borderRadius: 3,
             p: 2.5
