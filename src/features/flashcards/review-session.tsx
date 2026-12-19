@@ -125,7 +125,13 @@ function ReviewStatTiles({ good, again, sx }: ReviewStatTilesProps) {
   return (
     <Box
       sx={[
-        { width: '100%', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 1.5 },
+        {
+          width: '100%',
+          minWidth: 0,
+          display: 'grid',
+          gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+          gap: 1
+        },
         ...(Array.isArray(sx) ? sx : [sx])
       ]}
     >
@@ -134,8 +140,9 @@ function ReviewStatTiles({ good, again, sx }: ReviewStatTilesProps) {
           key={value}
           sx={(theme) => ({
             borderRadius: 3,
-            py: 2,
-            px: 1,
+            minWidth: 0,
+            py: 1.5,
+            px: 0.5,
             textAlign: 'center',
             bgcolor: alpha(theme.palette[GRADE_COLORS[value]].main, 0.08)
           })}
@@ -143,7 +150,7 @@ function ReviewStatTiles({ good, again, sx }: ReviewStatTilesProps) {
           <Typography
             component="p"
             sx={{
-              fontSize: '2rem',
+              fontSize: '1.75rem',
               fontWeight: 700,
               lineHeight: 1.2,
               fontVariantNumeric: 'tabular-nums',
@@ -152,7 +159,11 @@ function ReviewStatTiles({ good, again, sx }: ReviewStatTilesProps) {
           >
             <RollingNumber value={counts[value]} />
           </Typography>
-          <Typography variant="body1" color="text.secondary">
+          <Typography
+            variant="body1"
+            color="text.secondary"
+            sx={{ fontSize: '0.875rem', lineHeight: 1.25, overflowWrap: 'anywhere' }}
+          >
             {t(GRADE_LABEL_KEYS[value])}
           </Typography>
         </Box>
@@ -460,20 +471,30 @@ export function ReviewSession({
           again={countOf(session.history, 'again')}
         />
       </FlashcardAsideSection>
-      <FlashcardAsideSection title={t('flashcards.studyShortcuts')}>
-        <KeyboardShortcutList
-          shortcuts={[
-            { keys: t('flashcards.shortcutSpace'), label: t('flashcards.shortcutFlip') },
-            { keys: '1', label: t('flashcards.reviewGood') },
-            { keys: '2', label: t('flashcards.reviewAgain') },
-            { keys: 'Z', label: t('flashcards.reviewUndo') },
-            { keys: 'D', label: t('flashcards.shortcutSpeak') },
-            { keys: 'C', label: t('flashcards.contextChatGpt') },
-            { keys: 'G', label: t('flashcards.contextGoogleTranslate') },
-            ...(hasGrammar ? [{ keys: 'I', label: t('flashcards.grammarDetailsButton') }] : [])
-          ]}
-        />
-      </FlashcardAsideSection>
+      <Box
+        sx={{
+          mt: 1.75,
+          pt: 1.75,
+          borderTop: 1,
+          borderColor: 'divider',
+          '@media (pointer: coarse)': { display: 'none' }
+        }}
+      >
+        <FlashcardAsideSection>
+          <KeyboardShortcutList
+            shortcuts={[
+              { keys: t('flashcards.shortcutSpace'), label: t('flashcards.shortcutFlip') },
+              { keys: '1', label: t('flashcards.reviewGood') },
+              { keys: '2', label: t('flashcards.reviewAgain') },
+              { keys: 'Z', label: t('flashcards.reviewUndo') },
+              { keys: 'D', label: t('flashcards.shortcutSpeak') },
+              { keys: 'C', label: t('flashcards.contextChatGpt') },
+              { keys: 'G', label: t('flashcards.contextGoogleTranslate') },
+              ...(hasGrammar ? [{ keys: 'I', label: t('flashcards.grammarDetailsButton') }] : [])
+            ]}
+          />
+        </FlashcardAsideSection>
+      </Box>
     </>
   );
 
