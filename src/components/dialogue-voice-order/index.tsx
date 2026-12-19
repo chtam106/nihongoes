@@ -133,15 +133,6 @@ function VoiceOrderList({ gender, order, onChange }: VoiceOrderListProps) {
               <Typography sx={{ flex: 1, minWidth: 0, fontWeight: index === 0 ? 600 : 400 }}>
                 {label}
               </Typography>
-              <Tooltip title={t('settings.voiceSample')}>
-                <IconButton
-                  color="primary"
-                  aria-label={`${t('settings.voiceSample')}: ${label}`}
-                  onClick={() => speakJapanese(VOICE_SAMPLE_TEXT, voice)}
-                >
-                  <PlayCircleOutlined />
-                </IconButton>
-              </Tooltip>
               <Tooltip title={t('settings.moveVoiceUp')}>
                 <span>
                   <IconButton
@@ -163,6 +154,15 @@ function VoiceOrderList({ gender, order, onChange }: VoiceOrderListProps) {
                     <KeyboardArrowDown />
                   </IconButton>
                 </span>
+              </Tooltip>
+              <Tooltip title={t('settings.voiceSample')}>
+                <IconButton
+                  color="primary"
+                  aria-label={`${t('settings.voiceSample')}: ${label}`}
+                  onClick={() => speakJapanese(VOICE_SAMPLE_TEXT, voice)}
+                >
+                  <PlayCircleOutlined />
+                </IconButton>
               </Tooltip>
             </Box>
           );

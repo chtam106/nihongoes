@@ -19,5 +19,5 @@ export const settings = {
   showTranslation: 'Show / hide translation',
   showTranslationsByDefault: 'Show translations by default',
   showReviewReminder: 'Daily review reminder',
-  resetDefaults: 'Reset to defaults'
+  resetDefaults: 'Reset'
 };

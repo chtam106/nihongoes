@@ -36,17 +36,6 @@ import {
 } from '@/utils/user-preferences.ts';
 import { cancelSpeech, speakJapanese, useSpeechSupported } from '@/utils/speech.ts';
 
-/**
- * Settings text is 14px, an allowed exception to the 16px floor (per the user's choice): every
- * label, the select and its menu items.
- */
-const SETTINGS_FONT_SX = {
-  '& .MuiTypography-root, & .MuiInputBase-root, & .MuiInputLabel-root, & .MuiMenuItem-root, & .MuiButton-root':
-    {
-      fontSize: '0.875rem'
-    }
-};
-
 /** A setting row: its label on the left, its switch at the right edge (per the user's choice). */
 const SWITCH_LABEL_SX = {
   mx: 0,
@@ -82,8 +71,6 @@ function VoiceSelect({ label, value, options, disabled, onChange }: VoiceSelectP
         size="small"
         fullWidth
         label={label}
-        // The voice menu opens in its own popover, outside the settings box.
-        slotProps={{ select: { MenuProps: { sx: SETTINGS_FONT_SX } } }}
         value={value}
         onChange={(event) => {
           const voice = event.target.value as ReadingVoice;
@@ -106,6 +93,8 @@ function VoiceSelect({ label, value, options, disabled, onChange }: VoiceSelectP
             color="primary"
             aria-label={t('settings.readingVoiceSample')}
             onClick={() => speakJapanese(VOICE_SAMPLE_TEXT, READING_VOICES[value])}
+            // The play circle ends where the switch tracks above do.
+            sx={{ mr: '-9px' }}
           >
             <PlayCircleOutlined />
           </IconButton>
@@ -144,10 +133,31 @@ export function AppSettings() {
         anchorOrigin={{ vertical: 'bottom', horizontal: 'right' }}
         transformOrigin={{ vertical: 'top', horizontal: 'right' }}
       >
-        <Stack spacing={2} sx={[{ p: 2, width: 280 }, SETTINGS_FONT_SX]}>
-          <Typography variant="subtitle2" sx={{ fontWeight: 600 }}>
-            {t('settings.title')}
-          </Typography>
+        <Stack spacing={2} sx={{ p: 2, width: 304 }}>
+          {/* The title, with the reset button on the same line (per the user's choice). */}
+          <Stack direction="row" sx={{ alignItems: 'center', justifyContent: 'space-between' }}>
+            <Typography variant="subtitle2" sx={{ fontWeight: 600 }}>
+              {t('settings.title')}
+            </Typography>
+            {/* Back to the defaults; off while nothing differs from them. */}
+            <Button
+              startIcon={<RestartAltOutlined />}
+              disabled={(Object.keys(DEFAULT_USER_PREFERENCES) as (keyof UserPreferences)[]).every(
+                (key) =>
+                  JSON.stringify(preferences[key]) === JSON.stringify(DEFAULT_USER_PREFERENCES[key])
+              )}
+              onClick={() => {
+                if (!DEFAULT_USER_PREFERENCES.allowTts) {
+                  cancelSpeech();
+                }
+
+                setPreferences(DEFAULT_USER_PREFERENCES);
+              }}
+              sx={{ mr: -1 }}
+            >
+              {t('settings.resetDefaults')}
+            </Button>
+          </Stack>
 
           <Stack spacing={0.5} sx={{ alignItems: 'flex-start', width: '100%' }}>
             <FormControlLabel
@@ -313,26 +323,6 @@ export function AppSettings() {
               </Stack>
             </>
           )}
-
-          <Divider />
-          {/* Back to the defaults; off while nothing differs from them. */}
-          <Button
-            startIcon={<RestartAltOutlined />}
-            disabled={(Object.keys(DEFAULT_USER_PREFERENCES) as (keyof UserPreferences)[]).every(
-              (key) =>
-                JSON.stringify(preferences[key]) === JSON.stringify(DEFAULT_USER_PREFERENCES[key])
-            )}
-            onClick={() => {
-              if (!DEFAULT_USER_PREFERENCES.allowTts) {
-                cancelSpeech();
-              }
-
-              setPreferences(DEFAULT_USER_PREFERENCES);
-            }}
-            sx={{ alignSelf: 'flex-start', ml: -1 }}
-          >
-            {t('settings.resetDefaults')}
-          </Button>
         </Stack>
       </Popover>
     </>
