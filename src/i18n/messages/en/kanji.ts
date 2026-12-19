@@ -76,7 +76,7 @@ export const kanji = {
     "Top-left tag - the radical's index in the default list (1-214), grouped by stroke count. The quiz From/To uses the same indexes.",
   radicalsLegendChar: 'Large character - the radical in its standalone form.',
   radicalsLegendVariant:
-    'Smaller character(s) to the right of the large one - combining form(s) used inside other kanji when present (e.g. 犬 -> 犭, 人 -> 亻). The quiz also asks these forms.',
+    'Smaller character(s) to the right of the large one - variant forms of the radical when present: the form used inside other kanji (犬 -> 犭, 人 -> 亻) or a simplified form (龜 -> 亀). The quiz also asks these forms.',
   radicalsQuizBody: 'Test yourself on radical meanings.',
   radicalsQuizTitle: 'Radical quiz',
   radicalsQuizPrompt: 'What is this radical?',
