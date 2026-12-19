@@ -39,7 +39,7 @@ export const seo = {
   reviewRadicals: {
     title: 'Ôn bộ thủ',
     description:
-      'Ôn bộ thủ kanji và các dạng ghép đến hạn hôm nay theo phương pháp lặp lại ngắt quãng.'
+      'Ôn bộ thủ kanji và các biến thể đến hạn hôm nay theo phương pháp lặp lại ngắt quãng.'
   },
   reviewHiragana: {
     title: 'Ôn hiragana',
