@@ -565,7 +565,8 @@ export function ReviewSession({
               width: '100%',
               maxWidth: FLASHCARD_MAX_WIDTH,
               display: 'grid',
-              gridTemplateColumns: '1fr',
+              gridTemplateColumns: { xs: '1fr', lg: 'repeat(2, minmax(0, 1fr))' },
+              gridTemplateAreas: { xs: '"good" "again"', lg: '"again good"' },
               gap: 2
             }}
           >
@@ -577,7 +578,7 @@ export function ReviewSession({
                 color={GRADE_COLORS[value]}
                 onClick={() => act(value)}
                 aria-keyshortcuts={String(index + 1)}
-                sx={buttonSx}
+                sx={{ ...buttonSx, gridArea: value }}
               >
                 {t(GRADE_LABEL_KEYS[value])}
               </Button>
