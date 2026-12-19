@@ -76,7 +76,7 @@ export const kanji = {
     'Nhãn góc trên trái - số thứ tự trong danh sách mặc định (1-214), gom theo số nét. Khoảng Từ/Đến ở trang trắc nghiệm dùng cùng các số này.',
   radicalsLegendChar: 'Chữ lớn - bộ thủ ở dạng đứng riêng.',
   radicalsLegendVariant:
-    'Chữ nhỏ bên phải chữ lớn - dạng ghép khi bộ nằm trong chữ khác (nếu có), ví dụ 犬 -> 犭, 人 -> 亻. Bài trắc nghiệm cũng hỏi các dạng này.',
+    'Chữ nhỏ bên phải chữ lớn - biến thể của bộ (nếu có): dạng khi nằm trong chữ khác (犬 -> 犭, 人 -> 亻) hoặc dạng giản thể (龜 -> 亀). Bài trắc nghiệm cũng hỏi các dạng này.',
   radicalsQuizBody: 'Tự kiểm tra nghĩa bộ thủ.',
   radicalsQuizTitle: 'Trắc nghiệm bộ thủ',
   radicalsQuizPrompt: 'Bộ thủ này là gì?',

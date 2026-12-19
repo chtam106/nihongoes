@@ -157,7 +157,7 @@ export const radicals: Radical[] = [
   {
     number: 9,
     char: '人',
-    variants: ['亻'],
+    variants: ['亻', '𠆢'],
     strokes: 2,
     hanViet: 'nhân',
     meaning: {
@@ -398,6 +398,7 @@ export const radicals: Radical[] = [
   {
     number: 26,
     char: '卩',
+    variants: ['⺋'],
     strokes: 2,
     hanViet: 'tiết',
     meaning: {
@@ -892,7 +893,6 @@ export const radicals: Radical[] = [
   {
     number: 63,
     char: '戸',
-    variants: ['戶'],
     strokes: 4,
     hanViet: 'hộ',
     meaning: {
@@ -1293,7 +1293,7 @@ export const radicals: Radical[] = [
   {
     number: 93,
     char: '牛',
-    variants: ['牜'],
+    variants: ['牜', '⺧'],
     strokes: 4,
     hanViet: 'ngưu',
     meaning: { en: 'cow, ox, large cattle', vi: 'con trâu, con bò, gia súc lớn' },
@@ -1678,6 +1678,7 @@ export const radicals: Radical[] = [
   {
     number: 123,
     char: '羊',
+    variants: ['⺶'],
     strokes: 6,
     hanViet: 'dương',
     meaning: {
@@ -1754,6 +1755,7 @@ export const radicals: Radical[] = [
   {
     number: 129,
     char: '聿',
+    variants: ['⺻'],
     strokes: 6,
     hanViet: 'duật',
     meaning: { en: 'writing brush, writing', vi: 'cây bút lông, viết lách' },
