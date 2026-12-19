@@ -19,5 +19,5 @@ export const settings = {
   showTranslation: 'Ẩn / hiện bản dịch',
   showTranslationsByDefault: 'Mặc định hiện bản dịch',
   showReviewReminder: 'Nhắc ôn tập hằng ngày',
-  resetDefaults: 'Khôi phục mặc định'
+  resetDefaults: 'Reset'
 };

@@ -17,14 +17,18 @@ export const VOICEVOX_VOCAB_SPEAKER = 30;
  * The reading voice a learner picks in settings: everything but dialogue lines uses it. `female`
  * and `male` keep their old stored values (now Nữ 1 / Nam 1).
  */
-export type ReadingVoice = 'female' | 'female2' | 'male' | 'male2';
+export type ReadingVoice = 'female' | 'female2' | 'female3' | 'female4' | 'male' | 'male2';
 
 /**
- * In settings order: Nữ 1 No.7 アナウンス, Nữ 2 冥鳴ひまり (the default), Nam 1 青山龍星, Nam 2 玄野武宏.
+ * In settings order: Nữ 1 No.7 アナウンス, Nữ 2 冥鳴ひまり (the default), Nữ 3 春日部つむぎ, Nữ 4
+ * もち子さん, Nam 1 青山龍星, Nam 2 玄野武宏. Nam 3 剣崎雌雄 (21) and Nam 4 麒ヶ島宗麟 (53) join once
+ * their clips are made.
  */
 export const READING_VOICES: Record<ReadingVoice, number> = {
   female: VOICEVOX_VOCAB_SPEAKER,
   female2: 14,
+  female3: 8,
+  female4: 20,
   male: 13,
   male2: 11
 };
@@ -41,6 +45,8 @@ export type Gender = ConversationSpeaker['gender'];
 export const READING_VOICE_GENDER: Record<ReadingVoice, Gender> = {
   female: 'female',
   female2: 'female',
+  female3: 'female',
+  female4: 'female',
   male: 'male',
   male2: 'male'
 };
@@ -51,7 +57,12 @@ export const READING_VOICE_GENDER: Record<ReadingVoice, Gender> = {
  * 麒ヶ島宗麟.
  */
 export const DIALOGUE_VOICE_POOL: Record<Gender, readonly number[]> = {
-  female: [READING_VOICES.female, READING_VOICES.female2, 8, 20],
+  female: [
+    READING_VOICES.female,
+    READING_VOICES.female2,
+    READING_VOICES.female3,
+    READING_VOICES.female4
+  ],
   male: [READING_VOICES.male, READING_VOICES.male2, 21, 53]
 };
 
