@@ -40,10 +40,15 @@ import {
 } from '@/features/flashcards/study-menu.ts';
 import { CopyButton } from '@/components/copy-button';
 import { LocaleLink } from '@/components/locale-link';
+import { RadicalInfoLines } from '@/components/radical-info-lines';
 import { SpeakButton } from '@/components/speak-button';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import { FLASHCARD_MAX_WIDTH, FLASHCARD_MIN_HEIGHT } from '@/theme/flashcard.ts';
+import {
+  FLASHCARD_MAX_WIDTH,
+  FLASHCARD_MIN_HEIGHT,
+  FLASHCARD_RADICAL_MIN_HEIGHT
+} from '@/theme/flashcard.ts';
 import {
   useKanjiListHasHanViet,
   useSingleKanjiHanViet,
@@ -51,9 +56,13 @@ import {
 } from '@/components/kanji-gloss';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
-import { FONT_FAMILY_JP } from '@/theme/fonts.ts';
+import { FONT_FAMILY_JP, preloadFontsFor } from '@/theme/fonts.ts';
 import { speakJapanese } from '@/utils/speech.ts';
-import { formatExampleMeaning, isSingleKanjiWord } from '@/constants/kanji/index.ts';
+import {
+  formatExampleMeaning,
+  getRadicalByNumber,
+  isSingleKanjiWord
+} from '@/constants/kanji/index.ts';
 import { sourceWordOf, withoutSourceWord } from '@/utils/loanword-meaning';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import { hasTextSelection } from '@/utils/text-selection.ts';
@@ -202,6 +211,26 @@ function FlashcardFace({
         hideFurigana={readingOnMeaningFace}
       />
     );
+    // A glyph two radicals share (阝) says which one the card asks, on the front face only.
+    const glyphNote =
+      isFront && item.radicalNumber
+        ? getRadicalByNumber(item.radicalNumber)?.variantNotes?.[item.kana]?.[locale]
+        : undefined;
+
+    if (glyphNote) {
+      return (
+        <Stack spacing={1} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
+          {headword}
+          <Typography
+            variant="body1"
+            color="text.secondary"
+            sx={{ textAlign: 'center', fontSize: { xs: '1.125rem', md: '1.25rem' } }}
+          >
+            ({glyphNote})
+          </Typography>
+        </Stack>
+      );
+    }
 
     return headword;
   }
@@ -251,14 +280,18 @@ function FlashcardFace({
     sentence
   );
 
-  // A radical variant names the radical it is a form of, above the meaning.
-  if (item.variantOf) {
+  // A radical shows the same lines as its radical card (Hán-Việt, meaning, sense as a part,
+  // variants), left-aligned at the card's size; a variant first names the radical it is a form of.
+  const radical = item.radicalNumber ? getRadicalByNumber(item.radicalNumber) : undefined;
+  if (radical) {
     return (
-      <Stack spacing={1} sx={{ width: '100%', minWidth: 0, alignItems: 'center' }}>
-        <Typography variant="body1" color="text.secondary" sx={{ textAlign: 'center' }}>
-          {t('flashcards.radicalVariantOf', { char: item.variantOf })}
-        </Typography>
-        {meaning}
+      <Stack spacing={1} data-fit-text sx={{ width: '100%', minWidth: 0, textAlign: 'left' }}>
+        {item.variantOf && (
+          <Typography variant="body1" color="text.secondary">
+            {t('flashcards.radicalVariantOf', { char: item.variantOf })}
+          </Typography>
+        )}
+        <RadicalInfoLines radical={radical} showVariants shownGlyph={item.kana} />
       </Stack>
     );
   }
@@ -563,7 +596,7 @@ export function FlipCard({
         position: 'relative',
         display: 'grid',
         gridTemplateColumns: 'minmax(0, 1fr)',
-        minHeight: FLASHCARD_MIN_HEIGHT,
+        minHeight: type === 'radical' ? FLASHCARD_RADICAL_MIN_HEIGHT : FLASHCARD_MIN_HEIGHT,
         transformStyle: 'preserve-3d',
         cursor: 'pointer',
         // A tap or swipe flips or moves the card; a mouse can select the text of the face showing.
@@ -690,7 +723,20 @@ type FlashcardStageProps = {
   readingOnMeaningFace?: boolean;
   /** Collection page: a built-in collection is one lesson, so its cards leave out their lesson label. */
   browseOnly?: boolean;
+  /** The next cards: their font subsets load ahead, so a rare glyph does not jump in. */
+  upcoming?: VocabFlashcard[];
 };
+
+/** Everything a card's faces can show, for preloading its font subsets. */
+function cardFaceText(card: VocabFlashcard, locale: Locale) {
+  const item = cardItem(card);
+  const variants = item.radicalNumber
+    ? getRadicalByNumber(item.radicalNumber)?.variants
+    : undefined;
+  return [item.kanji, item.kana, item.meaning[locale], item.variantOf, ...(variants ?? [])].join(
+    ''
+  );
+}
 
 /** True when a key press belongs to a field or a focused control, not to the card. */
 export function isOwnKeyTarget(target: EventTarget | null, key: string) {
@@ -723,9 +769,17 @@ export function FlashcardStage({
   onFrontChange,
   defaultFront = DEFAULT_COLLECTION_FRONT,
   readingOnMeaningFace: readingOnMeaningPage,
-  browseOnly = false
+  browseOnly = false,
+  upcoming
 }: FlashcardStageProps) {
   const { t } = useTranslation();
+  const preloadText = [card, ...(upcoming ?? [])]
+    .map((next) => cardFaceText(next, locale))
+    .join('');
+
+  useEffect(() => {
+    preloadFontsFor(preloadText);
+  }, [preloadText]);
   // Kanji review shows the reading on the meaning face, but only while the Japanese is the front:
   // with the meaning in front the reading would give the answer away, so it goes back on the word.
   const readingOnMeaningFace = readingOnMeaningPage && front !== 'meaning';
