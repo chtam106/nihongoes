@@ -20,7 +20,12 @@ export function KeyboardShortcutList({ shortcuts }: KeyboardShortcutListProps) {
         // A div may group a dt with its dd inside a dl.
         <Box
           key={shortcut.keys}
-          sx={{ display: 'grid', gridTemplateColumns: '72px minmax(0, 1fr)', alignItems: 'center', columnGap: 1 }}
+          sx={{
+            display: 'grid',
+            gridTemplateColumns: '72px minmax(0, 1fr)',
+            alignItems: 'center',
+            columnGap: 1
+          }}
         >
           <Box component="dt" sx={{ m: 0, display: 'flex' }}>
             <Box
