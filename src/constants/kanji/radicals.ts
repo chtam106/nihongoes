@@ -1666,7 +1666,7 @@ export const radicals: Radical[] = [
   {
     number: 122,
     char: '网',
-    variants: ['罒', '⺲'],
+    variants: ['罒'],
     strokes: 6,
     hanViet: 'võng',
     meaning: { en: 'net, network, snare', vi: 'cái lưới, mạng lưới, bẫy lưới' },
