@@ -532,6 +532,7 @@ export function ReviewSession({
             readingOnMeaningFace={readingOnMeaningFace}
             collectionId={collection?.collectionId}
             browseOnly={Boolean(collection)}
+            upcoming={queue.slice(session.index + 1, session.index + 3)}
           />
 
           <Box

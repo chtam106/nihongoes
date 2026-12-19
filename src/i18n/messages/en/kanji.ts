@@ -70,6 +70,8 @@ export const kanji = {
   radicalHanVietLabel: 'Sino-Vietnamese',
   radicalMeaningLabel: 'Meaning',
   radicalComponentMeaningLabel: 'As a part',
+  radicalVariantsLabel: 'Variant forms',
+  radicalOtherVariantsLabel: 'Other variant forms',
   radicalsUsageCount: 'in {count} kanji',
   radicalsLegendHeading: 'How to read a radical card',
   radicalsLegendNumber:

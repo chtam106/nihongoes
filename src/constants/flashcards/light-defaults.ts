@@ -61,6 +61,7 @@ function radicalCardGroups(): ResolvableFlashcard[][] {
         kana: glyph,
         romaji: radical.hanViet,
         meaning,
+        radicalNumber: radical.number,
         ...(index > 0 && { variantOf: radical.char })
       }
     }));

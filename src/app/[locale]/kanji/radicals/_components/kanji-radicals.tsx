@@ -26,14 +26,13 @@ import { LocaleLink as RouterLink } from '@/components/locale-link';
 import { Heading } from '@/components/heading';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { PageContainer } from '@/components/page-container';
+import { RadicalInfoLines } from '@/components/radical-info-lines';
 import type { DefaultCollection } from '@/constants/flashcards/collections.ts';
 import { SaveableCard, SaveCardScope } from '@/features/flashcards/save-card-gesture.tsx';
 import { ScrollButton } from '@/components/scroll-button';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { radicalAskContext } from '@/features/flashcards/study-menu.ts';
 import {
-  formatRadicalComponentMeaning,
-  capitalizeHanViet,
   getRadicalStrokeIndex,
   groupRadicalsByStrokes,
   KANJI_BASE_PATH,
@@ -198,10 +197,7 @@ type RadicalCardContentProps = {
  * and the sense as a building block (`formatRadicalComponentMeaning`).
  */
 function RadicalCardContent({ radical, index, usageCount, colors }: RadicalCardContentProps) {
-  const { locale, t } = useTranslation();
-  const meaning = radical.meaning[locale];
-  const hanViet = locale === 'vi' ? capitalizeHanViet(radical.hanViet) : undefined;
-  const componentMeaning = formatRadicalComponentMeaning(radical, locale);
+  const { t } = useTranslation();
 
   return (
     <Box
@@ -270,14 +266,7 @@ function RadicalCardContent({ radical, index, usageCount, colors }: RadicalCardC
         )}
       </Box>
       <Stack spacing={1} sx={{ flex: 1, minWidth: 0, pr: { md: 4 } }}>
-        {hanViet && <RadicalInfoLine label={t('kanji.radicalHanVietLabel')} text={hanViet} />}
-        <RadicalInfoLine label={t('kanji.radicalMeaningLabel')} text={meaning} />
-        {componentMeaning && (
-          <RadicalInfoLine
-            label={t('kanji.radicalComponentMeaningLabel')}
-            text={componentMeaning}
-          />
-        )}
+        <RadicalInfoLines radical={radical} />
         {typeof usageCount === 'number' && (
           <Typography
             variant="caption"
@@ -288,23 +277,6 @@ function RadicalCardContent({ radical, index, usageCount, colors }: RadicalCardC
         )}
       </Stack>
     </Box>
-  );
-}
-
-type RadicalInfoLineProps = {
-  label: string;
-  text: string;
-};
-
-/** One `Label: text` line on a radical card, the label in bold. */
-function RadicalInfoLine({ label, text }: RadicalInfoLineProps) {
-  return (
-    <Typography variant="body1">
-      <Box component="span" sx={{ fontWeight: 600 }}>
-        {label}:
-      </Box>{' '}
-      {text}
-    </Typography>
   );
 }
 
