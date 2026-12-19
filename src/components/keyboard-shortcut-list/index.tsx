@@ -27,8 +27,12 @@ export function KeyboardShortcutList({ shortcuts }: KeyboardShortcutListProps) {
               component="kbd"
               sx={{
                 width: '100%',
+                height: 32,
                 px: 0.75,
                 boxSizing: 'border-box',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
                 borderRadius: 1,
                 border: 1,
                 borderColor: 'divider',
@@ -37,7 +41,7 @@ export function KeyboardShortcutList({ shortcuts }: KeyboardShortcutListProps) {
                 fontFamily: 'inherit',
                 fontSize: '1rem',
                 fontWeight: 600,
-                lineHeight: 1.5,
+                lineHeight: 1,
                 textAlign: 'center',
                 color: 'text.primary'
               }}
