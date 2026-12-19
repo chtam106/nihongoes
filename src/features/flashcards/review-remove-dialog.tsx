@@ -17,7 +17,6 @@ import {
   Stack,
   Typography
 } from '@mui/material';
-import type { ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
 import { isDefaultCollectionId } from '@/constants/flashcards/collections.ts';
 import { groupDefaultCollections } from '@/constants/flashcards/default-collection-groups.ts';
 import { notifyReviewRemoved } from '@/features/flashcards/review-toast.tsx';
@@ -26,8 +25,11 @@ import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews
 import { useTranslation } from '@/i18n/use-translation.ts';
 
 type ReviewRemoveDialogProps = {
-  /** Every card of this review page that is on the list. */
-  cards: readonly ResolvableFlashcard[];
+  /**
+   * Every card id of this review page on the list, including ids nothing resolves any more
+   * (a card from a deleted collection or a course change), so Remove all clears the page.
+   */
+  cardIds: readonly string[];
   open: boolean;
   onClose: () => void;
   /** Called after the cards are off the review list, so the session can start over. */
@@ -53,7 +55,7 @@ function lessonTitle(id: string, name: string) {
  * Take whole lessons off the review list: pick a level, tick one or more of its
  * lessons, then confirm in a second modal before anything is removed.
  */
-export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRemoveDialogProps) {
+export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: ReviewRemoveDialogProps) {
   const { locale, t } = useTranslation();
   const { collections } = useFlashcardCollections();
   const { removeAll } = useFlashcardReviews();
@@ -64,7 +66,7 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
 
   // Each lesson lists only its cards that are on the review list; a card shows under one lesson.
   const levels = useMemo<LevelSection[]>(() => {
-    const wanted = new Set(cards.map((card) => card.id));
+    const wanted = new Set(cardIds);
     const placed = new Set<string>();
     const lessonsOf = (list: typeof collections) =>
       list
@@ -91,7 +93,7 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
     const mine = lessonsOf(
       collections.filter((collection) => !isDefaultCollectionId(collection.id))
     );
-    const rest = cards.map((card) => card.id).filter((id) => !placed.has(id));
+    const rest = cardIds.filter((id) => !placed.has(id));
     const result = [...builtin];
 
     if (mine.length > 0) {
@@ -107,7 +109,7 @@ export function ReviewRemoveDialog({ cards, open, onClose, onRemoved }: ReviewRe
     }
 
     return result;
-  }, [cards, collections, locale, t]);
+  }, [cardIds, collections, locale, t]);
 
   const level = levels.find((item) => item.key === levelKey) ?? levels[0];
   const levelIds = level?.lessons.map((lesson) => lesson.id) ?? [];
