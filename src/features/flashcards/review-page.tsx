@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useSyncExternalStore } from 'react';
+import { useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import { KanjiGlossProvider } from '@/components/kanji-gloss';
 import type { KanjiGlossMap } from '@/constants/kanji/index.ts';
 import EventNoteOutlined from '@mui/icons-material/EventNoteOutlined';
@@ -166,6 +166,21 @@ export function dueReviewCards(
   return dueIds.flatMap((id) => byId.get(id) ?? []);
 }
 
+/**
+ * The ids on the review list that nothing resolves any more: a card from a
+ * deleted collection, or one the course or kanji data dropped. They can never
+ * be shown, so a review page takes them off the list.
+ */
+export function unresolvedCardIds(
+  ids: readonly string[],
+  collections: readonly FlashcardCollection[],
+  resolveCards: (ids: readonly string[]) => ResolvableFlashcard[]
+): string[] {
+  const resolved = new Set(dueReviewCards(ids, collections, resolveCards).map((card) => card.id));
+
+  return ids.filter((id) => !resolved.has(id));
+}
+
 export function ReviewPage({
   kind,
   defaults,
@@ -190,7 +205,7 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   const ready = useClientReady();
   const { collections } = useFlashcardCollections();
   const { resolveCards } = useFlashcardDefaults();
-  const { store, addAll } = useFlashcardReviews();
+  const { store, addAll, removeAll } = useFlashcardReviews();
   const [sharedFront, setSharedFront] = usePersistentState<FlashcardFront>(
     FLASHCARD_COLLECTIONS_FRONT_KEY,
     DEFAULT_COLLECTION_FRONT,
@@ -217,7 +232,25 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   // The missed cards of the round just finished, practised again: their schedule stays as it is.
   const [practiceIds, setPracticeIds] = useState<string[] | null>(null);
   // Every card of this page on the review list, due or not.
-  const listCount = Object.keys(store.cards).filter((id) => reviewKindOf(id) === kind).length;
+  const listIds = Object.keys(store.cards).filter((id) => reviewKindOf(id) === kind);
+  const listCount = listIds.length;
+  // Cards this page can never show (see `unresolvedCardIds`). Only once the stored
+  // collections and list are read: before that, a saved phrase would look unresolved.
+  const unresolved = useMemo(
+    () => (ready ? unresolvedCardIds(listIds, collections, resolveCards) : []),
+    // listIds is derived from store.cards.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [ready, store.cards, kind, collections, resolveCards]
+  );
+  const unresolvedKey = unresolved.join(' ');
+
+  useEffect(() => {
+    if (unresolved.length > 0) {
+      removeAll(unresolved);
+    }
+    // Only a change in which ids are unresolved needs a new removal.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [unresolvedKey]);
   const started = listCount > 0;
   const dueIds = dueCardIds(store, dayNumber()).filter((id) => reviewKindOf(id) === kind);
   const reviewedTodayIds = reviewedCardIdsOn(store, dayNumber()).filter(
@@ -231,14 +264,6 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
     return card !== undefined && isMissed(card);
   }).length;
   const cards = dueReviewCards(practiceIds ?? dueIds, collections, resolveCards);
-  // Only resolved while the remove dialog is open: a list can hold thousands of cards.
-  const listedCards = removeOpen
-    ? dueReviewCards(
-        Object.keys(store.cards).filter((id) => reviewKindOf(id) === kind),
-        collections,
-        resolveCards
-      )
-    : [];
   // A chart page (hiragana, katakana) has its whole chart ready; nothing is scheduled until Start.
   const chartId = REVIEW_KIND_CHART_COLLECTIONS[kind];
   const chartIds = chartId
@@ -425,7 +450,7 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
         )}
         {!chartId && ready && started && (
           <ReviewRemoveDialog
-            cards={listedCards}
+            cardIds={listIds}
             open={removeOpen}
             onClose={() => setRemoveOpen(false)}
             onRemoved={() => {
