@@ -11,21 +11,33 @@ type KeyboardShortcutListProps = {
 };
 
 /**
- * Keyboard shortcuts as key caps, each with what it does, flowing side by side and
- * wrapping to the next line when the row is full, so the list stays a few lines short.
+ * Keyboard shortcuts as equal-width key caps, with each shortcut on its own line.
  */
 export function KeyboardShortcutList({ shortcuts }: KeyboardShortcutListProps) {
   return (
-    <Box component="dl" sx={{ m: 0, display: 'flex', flexWrap: 'wrap', columnGap: 2, rowGap: 1 }}>
+    <Box component="dl" sx={{ m: 0, display: 'flex', flexDirection: 'column', rowGap: 0.75 }}>
       {shortcuts.map((shortcut) => (
         // A div may group a dt with its dd inside a dl.
-        <Box key={shortcut.keys} sx={{ display: 'flex', alignItems: 'center', gap: 0.75 }}>
+        <Box
+          key={shortcut.keys}
+          sx={{
+            display: 'grid',
+            gridTemplateColumns: '72px minmax(0, 1fr)',
+            alignItems: 'center',
+            columnGap: 1
+          }}
+        >
           <Box component="dt" sx={{ m: 0, display: 'flex' }}>
             <Box
               component="kbd"
               sx={{
-                minWidth: 28,
+                width: '100%',
+                height: 32,
                 px: 0.75,
+                boxSizing: 'border-box',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
                 borderRadius: 1,
                 border: 1,
                 borderColor: 'divider',
@@ -34,7 +46,7 @@ export function KeyboardShortcutList({ shortcuts }: KeyboardShortcutListProps) {
                 fontFamily: 'inherit',
                 fontSize: '1rem',
                 fontWeight: 600,
-                lineHeight: 1.5,
+                lineHeight: 1,
                 textAlign: 'center',
                 color: 'text.primary'
               }}

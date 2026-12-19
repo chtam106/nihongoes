@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react';
-import { Box, Paper, Typography } from '@mui/material';
-import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
+import { Box, Typography } from '@mui/material';
 
 type FlashcardStudyLayoutProps = {
   /** The card and its controls. */
@@ -20,7 +19,7 @@ const ASIDE_WIDTH = 250;
 
 /**
  * A flashcard session on a wide screen: the card in the main column and one
- * side panel card on the right (progress, review list, shortcuts). Below `lg`
+ * side panel on the right (progress, review list, shortcuts). Below `lg`
  * the panel is hidden by CSS and the card keeps the whole width, so nothing
  * jumps on load.
  */
@@ -36,26 +35,20 @@ export function FlashcardStudyLayout({ children, aside }: FlashcardStudyLayoutPr
       }}
     >
       <Box sx={{ minWidth: 0 }}>{children}</Box>
-      <Paper
+      <Box
         component="aside"
-        elevation={0}
-        sx={[
-          elevatedSurfaceSx,
-          {
-            display: { xs: 'none', lg: 'block' },
-            minWidth: 0,
-            borderRadius: 3,
-            p: 2.5
-          }
-        ]}
+        sx={{
+          display: { xs: 'none', lg: 'block' },
+          minWidth: 0
+        }}
       >
         {aside}
-      </Paper>
+      </Box>
     </Box>
   );
 }
 
-/** One part of the side panel card, set off from the one above by a thin line. */
+/** One part of the side panel, set off from the one above by a thin line. */
 export function FlashcardAsideSection({ title, children }: FlashcardAsideSectionProps) {
   return (
     <Box
