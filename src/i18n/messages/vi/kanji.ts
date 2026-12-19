@@ -70,6 +70,8 @@ export const kanji = {
   radicalHanVietLabel: 'Âm Hán Việt',
   radicalMeaningLabel: 'Nghĩa',
   radicalComponentMeaningLabel: 'Khi ghép chữ',
+  radicalVariantsLabel: 'Biến thể',
+  radicalOtherVariantsLabel: 'Biến thể khác',
   radicalsUsageCount: 'trong {count} kanji',
   radicalsLegendHeading: 'Cách đọc thẻ bộ thủ',
   radicalsLegendNumber:

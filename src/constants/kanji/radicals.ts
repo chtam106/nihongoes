@@ -8,6 +8,11 @@ export type Radical = {
   char: string;
   /** Common combining forms (e.g. 人 -> 亻). Shown on the card, asked in the quiz, and made into flashcards. */
   variants?: string[];
+  /**
+   * A short note under a variant glyph on a flashcard's Japanese front face, for a glyph that two
+   * radicals share (阝 is 邑 on the right, 阜 on the left), so the card says which one it asks.
+   */
+  variantNotes?: Record<string, Bilingual>;
   /** Stroke count of the radical. */
   strokes: number;
   /** Sino-Vietnamese reading (Hán-Việt), e.g. `khuyển`. */
@@ -2176,6 +2181,7 @@ export const radicals: Radical[] = [
     number: 163,
     char: '邑',
     variants: ['阝'],
+    variantNotes: { 阝: { en: 'on the right of a kanji', vi: 'bên phải chữ' } },
     strokes: 7,
     hanViet: 'ấp',
     meaning: { en: 'town, area of land, city, village', vi: 'ấp, vùng đất, thành thị, làng mạc' },
@@ -2269,6 +2275,7 @@ export const radicals: Radical[] = [
     number: 170,
     char: '阜',
     variants: ['阝'],
+    variantNotes: { 阝: { en: 'on the left of a kanji', vi: 'bên trái chữ' } },
     strokes: 8,
     hanViet: 'phụ',
     meaning: { en: 'mound, hill, slope', vi: 'gò đất, đồi, sườn dốc' },
