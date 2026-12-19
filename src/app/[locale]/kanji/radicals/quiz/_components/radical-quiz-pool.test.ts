@@ -83,13 +83,13 @@ describe('radicalQuizPrompts', () => {
     const person = radicals.find((radical) => radical.char === '人');
     const water = radicals.find((radical) => radical.char === '水');
 
-    expect(person?.variants).toEqual(['亻']);
+    expect(person?.variants).toEqual(['亻', '𠆢']);
     expect(water?.variants).toEqual(['氵', '氺']);
 
     const prompts = radicalQuizPrompts([person!, water!]);
 
-    expect(prompts.map((prompt) => prompt.glyph)).toEqual(['人', '亻', '水', '氵', '氺']);
-    expect(prompts.filter((prompt) => prompt.radical.char === '人')).toHaveLength(2);
+    expect(prompts.map((prompt) => prompt.glyph)).toEqual(['人', '亻', '𠆢', '水', '氵', '氺']);
+    expect(prompts.filter((prompt) => prompt.radical.char === '人')).toHaveLength(3);
     expect(
       prompts.every(
         (prompt) =>
