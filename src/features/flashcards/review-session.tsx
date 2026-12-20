@@ -321,30 +321,27 @@ export function ReviewSession({
     });
     const practiceTodayButton = onPracticeMissed && reviewedToday > 0 && (
       <Button
-        variant="outlined"
-        fullWidth
+        variant="text"
         onClick={() => onPracticeMissed(reviewedTodayIds)}
-        sx={{ textTransform: 'none' }}
+        sx={{ alignSelf: 'flex-start', justifyContent: 'flex-start', minWidth: 0, px: 0 }}
       >
         {t('flashcards.reviewPracticeToday', { count: reviewedToday })}
       </Button>
     );
     const practiceMissedTodayButton = onPracticeMissed && missedTodayIds.length > 0 && (
       <Button
-        variant="outlined"
-        fullWidth
+        variant="text"
         onClick={() => onPracticeMissed(missedTodayIds)}
-        sx={{ textTransform: 'none' }}
+        sx={{ alignSelf: 'flex-start', justifyContent: 'flex-start', minWidth: 0, px: 0 }}
       >
         {t('flashcards.reviewPracticeTodayMissed', { count: missedTodayIds.length })}
       </Button>
     );
     const practiceButton = onPracticeMissed && missedIds.length > 0 && (
       <Button
-        variant="outlined"
-        fullWidth
+        variant="text"
         onClick={() => onPracticeMissed(missedIds)}
-        sx={{ textTransform: 'none' }}
+        sx={{ alignSelf: 'flex-start', justifyContent: 'flex-start', minWidth: 0, px: 0 }}
       >
         {t('flashcards.reviewPracticeMissed', { count: missedIds.length })}
       </Button>
@@ -405,7 +402,7 @@ export function ReviewSession({
           {/* The numbers (today, next review) are in the stats card under this one. */}
           {/* Practise today's cards (all, or only the missed ones) again; grades do not change the schedule. */}
           {(reviewedToday > 0 || practiceTodayButton) && (
-            <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 432, mt: 3 }}>
+            <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360, mt: 3 }}>
               {reviewedToday > 0 && (
                 <DeckProgress
                   current={reviewedToday}
@@ -439,7 +436,7 @@ export function ReviewSession({
         />
         {/* The summary is about this round only: tomorrow is on the page it goes back to. */}
         {practiceButton && (
-          <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 432 }}>
+          <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360 }}>
             {practiceButton}
             <HintText sx={{ textAlign: 'left' }}>{t('flashcards.reviewPracticeNote')}</HintText>
           </Stack>
