@@ -46,3 +46,16 @@ export const coarsePressResetSx = {
     }
   }
 } as const;
+
+/** A brief press response shared by every MUI button style. */
+export const buttonPressFeedbackSx = {
+  transition: 'transform 120ms ease, filter 120ms ease',
+  '&:active:not(.Mui-disabled)': {
+    transform: 'scale(0.97)',
+    filter: 'brightness(0.94)'
+  },
+  '@media (prefers-reduced-motion: reduce)': {
+    transition: 'none',
+    transform: 'none'
+  }
+} as const;

@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import ArrowBackOutlined from '@mui/icons-material/ArrowBackOutlined';
 import EventAvailableOutlined from '@mui/icons-material/EventAvailableOutlined';
 import ReplayOutlined from '@mui/icons-material/ReplayOutlined';
@@ -194,6 +194,12 @@ export function ReviewSession({
   // A new order every session, so cards are not learned by their place in the list.
   const [shuffled] = useState(() => shuffle(cards));
   const [session, setSession] = useState<SessionState>({ index: 0, history: [], flipped: false });
+  const [swipeFeedback, setSwipeFeedback] = useState<{
+    grade: ReviewGrade;
+    run: number;
+  } | null>(null);
+  const swipeFeedbackTimer = useRef<number | null>(null);
+  const swipeFeedbackRun = useRef(0);
   // A card taken off the review list mid-round drops out of the rest of the queue. Cards already
   // graded this round stay, so the position and the undo history keep lining up.
   const gradedIds = new Set(session.history.map((entry) => entry.cardId));
@@ -233,6 +239,31 @@ export function ReviewSession({
       flipped: false
     }));
   };
+
+  const actFromSwipe = (action: ReviewGrade) => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      act(action);
+      return;
+    }
+    setSwipeFeedback({ grade: action, run: ++swipeFeedbackRun.current });
+    if (swipeFeedbackTimer.current !== null) {
+      window.clearTimeout(swipeFeedbackTimer.current);
+    }
+    swipeFeedbackTimer.current = window.setTimeout(() => {
+      setSwipeFeedback(null);
+      swipeFeedbackTimer.current = null;
+    }, 150);
+    act(action);
+  };
+
+  useEffect(
+    () => () => {
+      if (swipeFeedbackTimer.current !== null) {
+        window.clearTimeout(swipeFeedbackTimer.current);
+      }
+    },
+    []
+  );
 
   const undo = () => {
     const last = session.history.at(-1);
@@ -321,30 +352,27 @@ export function ReviewSession({
     });
     const practiceTodayButton = onPracticeMissed && reviewedToday > 0 && (
       <Button
-        variant="outlined"
-        fullWidth
+        variant="text"
         onClick={() => onPracticeMissed(reviewedTodayIds)}
-        sx={{ textTransform: 'none' }}
+        sx={{ alignSelf: 'flex-start', justifyContent: 'flex-start', minWidth: 0, px: 0 }}
       >
         {t('flashcards.reviewPracticeToday', { count: reviewedToday })}
       </Button>
     );
     const practiceMissedTodayButton = onPracticeMissed && missedTodayIds.length > 0 && (
       <Button
-        variant="outlined"
-        fullWidth
+        variant="text"
         onClick={() => onPracticeMissed(missedTodayIds)}
-        sx={{ textTransform: 'none' }}
+        sx={{ alignSelf: 'flex-start', justifyContent: 'flex-start', minWidth: 0, px: 0 }}
       >
         {t('flashcards.reviewPracticeTodayMissed', { count: missedTodayIds.length })}
       </Button>
     );
     const practiceButton = onPracticeMissed && missedIds.length > 0 && (
       <Button
-        variant="outlined"
-        fullWidth
+        variant="text"
         onClick={() => onPracticeMissed(missedIds)}
-        sx={{ textTransform: 'none' }}
+        sx={{ alignSelf: 'flex-start', justifyContent: 'flex-start', minWidth: 0, px: 0 }}
       >
         {t('flashcards.reviewPracticeMissed', { count: missedIds.length })}
       </Button>
@@ -402,23 +430,26 @@ export function ReviewSession({
               {t('flashcards.reviewNothing')}
             </Typography>
           )}
-          {reviewedToday > 0 && (
-            <Box sx={{ width: '100%', maxWidth: 360 }}>
-              <DeckProgress
-                current={reviewedToday}
-                total={reviewedToday}
-                label={t('flashcards.reviewStatReviewed')}
-              />
-            </Box>
-          )}
           {/* The numbers (today, next review) are in the stats card under this one. */}
           {/* Practise today's cards (all, or only the missed ones) again; grades do not change the schedule. */}
-          {/* The note sits in the same 360px column as the buttons, left-aligned, so it does not stick out. */}
-          {practiceTodayButton && (
+          {(reviewedToday > 0 || practiceTodayButton) && (
             <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360, mt: 3 }}>
-              {practiceMissedTodayButton}
-              {practiceTodayButton}
-              <HintText sx={{ textAlign: 'left' }}>{t('flashcards.reviewPracticeNote')}</HintText>
+              {reviewedToday > 0 && (
+                <DeckProgress
+                  current={reviewedToday}
+                  total={reviewedToday}
+                  label={t('flashcards.reviewStatReviewed')}
+                />
+              )}
+              {practiceTodayButton && (
+                <Stack spacing={0.5} sx={{ alignItems: 'flex-start' }}>
+                  {practiceTodayButton}
+                  {practiceMissedTodayButton}
+                </Stack>
+              )}
+              {practiceTodayButton && (
+                <HintText sx={{ textAlign: 'left' }}>{t('flashcards.reviewPracticeNote')}</HintText>
+              )}
             </Stack>
           )}
         </Paper>
@@ -546,8 +577,8 @@ export function ReviewSession({
             front={front}
             flipped={session.flipped}
             onFlip={(flipped) => setSession((previous) => ({ ...previous, flipped }))}
-            onSwipeLeft={() => act('again')}
-            onSwipeRight={() => act('good')}
+            onSwipeLeft={() => actFromSwipe('again')}
+            onSwipeRight={() => actFromSwipe('good')}
             onFrontChange={onFrontChange}
             defaultFront={defaultFront}
             readingOnMeaningFace={readingOnMeaningFace}
@@ -565,20 +596,32 @@ export function ReviewSession({
               width: '100%',
               maxWidth: FLASHCARD_MAX_WIDTH,
               display: 'grid',
-              gridTemplateColumns: { xs: '1fr', lg: 'repeat(2, minmax(0, 1fr))' },
-              gridTemplateAreas: { xs: '"good" "again"', lg: '"again good"' },
+              gridTemplateColumns: { xs: 'repeat(2, minmax(0, 1fr))' },
+              gridTemplateAreas: { xs: '"again good"' },
               gap: 2
             }}
           >
-            {/* "Got it" on top; keys follow the button order (1 = got it, 2 = not yet). */}
+            {/* Keyboard shortcuts remain 1 = got it, 2 = not yet. */}
             {GRADE_KEY_ORDER.map((value, index) => (
               <Button
-                key={value}
+                key={swipeFeedback?.grade === value ? `${value}-${swipeFeedback.run}` : value}
                 variant="outlined"
                 color={GRADE_COLORS[value]}
                 onClick={() => act(value)}
                 aria-keyshortcuts={String(index + 1)}
-                sx={{ ...buttonSx, gridArea: value }}
+                sx={{
+                  ...buttonSx,
+                  gridArea: value,
+                  animation:
+                    swipeFeedback?.grade === value
+                      ? 'reviewGradeSwipePress 150ms ease-out'
+                      : 'none',
+                  '@keyframes reviewGradeSwipePress': {
+                    '0%, 100%': { transform: 'scale(1)', filter: 'brightness(1)' },
+                    '40%': { transform: 'scale(0.97)', filter: 'brightness(0.94)' }
+                  },
+                  '@media (prefers-reduced-motion: reduce)': { animation: 'none' }
+                }}
               >
                 {t(GRADE_LABEL_KEYS[value])}
               </Button>
