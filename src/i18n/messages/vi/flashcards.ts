@@ -160,11 +160,11 @@ export const flashcards = {
   reviewNextTomorrow: 'Ngày mai',
   reviewedTodayOf: 'Đã ôn hôm nay: {count} / {total}',
   reviewBack: 'Quay lại',
-  reviewPracticeMissed: 'Ôn lại {count} card chưa nhớ',
+  reviewPracticeMissed: 'Ôn lại card chưa nhớ',
   collectionRestartAll: 'Học lại toàn bộ {count} card',
   reviewPracticeTitle: 'Lượt luyện thêm',
   reviewPracticeBody: 'Lượt này chọn Đã nhớ hay Chưa nhớ cũng không đổi lịch ôn.',
   reviewPracticeNote: 'Chỉ để luyện thêm: chọn Đã nhớ hay Chưa nhớ cũng không đổi lịch ôn.',
-  reviewPracticeTodayMissed: 'Ôn lại {count} card chưa nhớ',
-  reviewPracticeToday: 'Ôn lại {count} card hôm nay'
+  reviewPracticeTodayMissed: 'Ôn lại card chưa nhớ',
+  reviewPracticeToday: 'Ôn lại'
 };

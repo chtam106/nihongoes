@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import ArrowBackOutlined from '@mui/icons-material/ArrowBackOutlined';
 import EventAvailableOutlined from '@mui/icons-material/EventAvailableOutlined';
 import ReplayOutlined from '@mui/icons-material/ReplayOutlined';
@@ -194,6 +194,12 @@ export function ReviewSession({
   // A new order every session, so cards are not learned by their place in the list.
   const [shuffled] = useState(() => shuffle(cards));
   const [session, setSession] = useState<SessionState>({ index: 0, history: [], flipped: false });
+  const [swipeFeedback, setSwipeFeedback] = useState<{
+    grade: ReviewGrade;
+    run: number;
+  } | null>(null);
+  const swipeFeedbackTimer = useRef<number | null>(null);
+  const swipeFeedbackRun = useRef(0);
   // A card taken off the review list mid-round drops out of the rest of the queue. Cards already
   // graded this round stay, so the position and the undo history keep lining up.
   const gradedIds = new Set(session.history.map((entry) => entry.cardId));
@@ -233,6 +239,31 @@ export function ReviewSession({
       flipped: false
     }));
   };
+
+  const actFromSwipe = (action: ReviewGrade) => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      act(action);
+      return;
+    }
+    setSwipeFeedback({ grade: action, run: ++swipeFeedbackRun.current });
+    if (swipeFeedbackTimer.current !== null) {
+      window.clearTimeout(swipeFeedbackTimer.current);
+    }
+    swipeFeedbackTimer.current = window.setTimeout(() => {
+      setSwipeFeedback(null);
+      swipeFeedbackTimer.current = null;
+    }, 150);
+    act(action);
+  };
+
+  useEffect(
+    () => () => {
+      if (swipeFeedbackTimer.current !== null) {
+        window.clearTimeout(swipeFeedbackTimer.current);
+      }
+    },
+    []
+  );
 
   const undo = () => {
     const last = session.history.at(-1);
@@ -410,8 +441,12 @@ export function ReviewSession({
                   label={t('flashcards.reviewStatReviewed')}
                 />
               )}
-              {practiceMissedTodayButton}
-              {practiceTodayButton}
+              {practiceTodayButton && (
+                <Stack spacing={0.5} sx={{ alignItems: 'flex-start' }}>
+                  {practiceTodayButton}
+                  {practiceMissedTodayButton}
+                </Stack>
+              )}
               {practiceTodayButton && (
                 <HintText sx={{ textAlign: 'left' }}>{t('flashcards.reviewPracticeNote')}</HintText>
               )}
@@ -542,8 +577,8 @@ export function ReviewSession({
             front={front}
             flipped={session.flipped}
             onFlip={(flipped) => setSession((previous) => ({ ...previous, flipped }))}
-            onSwipeLeft={() => act('again')}
-            onSwipeRight={() => act('good')}
+            onSwipeLeft={() => actFromSwipe('again')}
+            onSwipeRight={() => actFromSwipe('good')}
             onFrontChange={onFrontChange}
             defaultFront={defaultFront}
             readingOnMeaningFace={readingOnMeaningFace}
@@ -569,12 +604,22 @@ export function ReviewSession({
             {/* Keyboard shortcuts remain 1 = got it, 2 = not yet. */}
             {GRADE_KEY_ORDER.map((value, index) => (
               <Button
-                key={value}
+                key={swipeFeedback?.grade === value ? `${value}-${swipeFeedback.run}` : value}
                 variant="outlined"
                 color={GRADE_COLORS[value]}
                 onClick={() => act(value)}
                 aria-keyshortcuts={String(index + 1)}
-                sx={{ ...buttonSx, gridArea: value }}
+                sx={{
+                  ...buttonSx,
+                  gridArea: value,
+                  animation:
+                    swipeFeedback?.grade === value ? 'reviewGradeSwipePress 150ms ease-out' : 'none',
+                  '@keyframes reviewGradeSwipePress': {
+                    '0%, 100%': { transform: 'scale(1)', filter: 'brightness(1)' },
+                    '40%': { transform: 'scale(0.97)', filter: 'brightness(0.94)' }
+                  },
+                  '@media (prefers-reduced-motion: reduce)': { animation: 'none' }
+                }}
               >
                 {t(GRADE_LABEL_KEYS[value])}
               </Button>

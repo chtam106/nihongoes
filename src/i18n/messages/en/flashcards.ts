@@ -166,13 +166,10 @@ export const flashcards = {
   reviewNextTomorrow: 'Tomorrow',
   reviewedTodayOf: 'Reviewed today: {count} / {total}',
   reviewBack: 'Back',
-  reviewPracticeMissed:
-    '{count, plural, one {Review the missed card again} other {Review the # missed cards again}}',
+  reviewPracticeMissed: 'Review missed cards again',
   reviewPracticeTitle: 'Practice round',
   reviewPracticeBody: 'In this round, Got it or Not yet does not change the schedule.',
   reviewPracticeNote: 'Practice only: Got it or Not yet does not change the schedule.',
-  reviewPracticeTodayMissed:
-    '{count, plural, one {Review the # missed card again} other {Review the # missed cards again}}',
-  reviewPracticeToday:
-    '{count, plural, one {Review the # card again} other {Review the # cards again}}'
+  reviewPracticeTodayMissed: 'Review missed cards again',
+  reviewPracticeToday: 'Review again'
 };
