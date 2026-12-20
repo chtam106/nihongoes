@@ -578,19 +578,7 @@ export function ReviewSession({
                 color={GRADE_COLORS[value]}
                 onClick={() => act(value)}
                 aria-keyshortcuts={String(index + 1)}
-                sx={(theme) => ({
-                  ...buttonSx,
-                  gridArea: value,
-                  transition: 'transform 120ms ease, background-color 120ms ease',
-                  '&:active': {
-                    transform: 'scale(0.97)',
-                    backgroundColor: alpha(theme.palette[GRADE_COLORS[value]].main, 0.12)
-                  },
-                  '@media (prefers-reduced-motion: reduce)': {
-                    transition: 'none',
-                    transform: 'none'
-                  }
-                })}
+                sx={{ ...buttonSx, gridArea: value }}
               >
                 {t(GRADE_LABEL_KEYS[value])}
               </Button>

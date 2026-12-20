@@ -9,7 +9,7 @@ import {
 } from './checkbox-icons.tsx';
 import { FOCUS_OUTLINE_ALPHA, FOCUS_OUTLINE_WIDTH_PX, focusVisibleSx } from './focus.ts';
 import { FONT_FAMILY_UI } from './fonts.ts';
-import { coarsePressResetSx, hoverFillSx } from './hover.ts';
+import { buttonPressFeedbackSx, coarsePressResetSx, hoverFillSx } from './hover.ts';
 
 // The smallest text in the app must never render below body1 (16px), on mobile
 // and desktop alike. MUI's default small variants are smaller than 1rem, so we
@@ -51,7 +51,8 @@ export const appTheme = createTheme({
       styleOverrides: {
         root: ({ theme: muiTheme }) => ({
           ...hoverFillSx(muiTheme),
-          ...coarsePressResetSx
+          ...coarsePressResetSx,
+          ...buttonPressFeedbackSx
         })
       }
     },
@@ -60,6 +61,7 @@ export const appTheme = createTheme({
         // Sentence case everywhere: MUI's all-caps labels shout and read badly in Vietnamese.
         root: ({ theme: muiTheme }) => ({
           textTransform: 'none',
+          ...buttonPressFeedbackSx,
           '@media (pointer: coarse)': {
             '&&.MuiButton-containedPrimary:hover, &&.MuiButton-containedPrimary:active': {
               backgroundColor: muiTheme.palette.primary.main,
@@ -91,6 +93,7 @@ export const appTheme = createTheme({
           lineHeight: 1.25,
           padding: '10px 12px',
           textTransform: 'none',
+          ...buttonPressFeedbackSx,
           '@media (pointer: coarse)': {
             '&&:hover:not(.Mui-selected), &&:active:not(.Mui-selected)': {
               backgroundColor: 'transparent'
@@ -105,6 +108,11 @@ export const appTheme = createTheme({
           fontSize: MIN_FONT_SIZE,
           padding: '12px 14px'
         }
+      }
+    },
+    MuiFab: {
+      styleOverrides: {
+        root: buttonPressFeedbackSx
       }
     },
     MuiCheckbox: {
