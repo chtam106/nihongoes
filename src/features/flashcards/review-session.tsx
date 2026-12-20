@@ -613,7 +613,9 @@ export function ReviewSession({
                   ...buttonSx,
                   gridArea: value,
                   animation:
-                    swipeFeedback?.grade === value ? 'reviewGradeSwipePress 150ms ease-out' : 'none',
+                    swipeFeedback?.grade === value
+                      ? 'reviewGradeSwipePress 150ms ease-out'
+                      : 'none',
                   '@keyframes reviewGradeSwipePress': {
                     '0%, 100%': { transform: 'scale(1)', filter: 'brightness(1)' },
                     '40%': { transform: 'scale(0.97)', filter: 'brightness(0.94)' }
