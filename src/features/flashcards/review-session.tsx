@@ -339,10 +339,9 @@ export function ReviewSession({
     );
     const practiceButton = onPracticeMissed && missedIds.length > 0 && (
       <Button
-        variant="outlined"
-        fullWidth
+        variant="text"
         onClick={() => onPracticeMissed(missedIds)}
-        sx={{ textTransform: 'none' }}
+        sx={{ alignSelf: 'flex-start', minWidth: 0, px: 0 }}
       >
         {t('flashcards.reviewPracticeMissed', { count: missedIds.length })}
       </Button>
@@ -437,7 +436,7 @@ export function ReviewSession({
         />
         {/* The summary is about this round only: tomorrow is on the page it goes back to. */}
         {practiceButton && (
-          <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360 }}>
+          <Stack spacing={1.5} sx={{ width: '100%' }}>
             {practiceButton}
             <HintText sx={{ textAlign: 'left' }}>{t('flashcards.reviewPracticeNote')}</HintText>
           </Stack>
