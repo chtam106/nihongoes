@@ -321,27 +321,30 @@ export function ReviewSession({
     });
     const practiceTodayButton = onPracticeMissed && reviewedToday > 0 && (
       <Button
-        variant="text"
+        variant="outlined"
+        fullWidth
         onClick={() => onPracticeMissed(reviewedTodayIds)}
-        sx={{ alignSelf: 'flex-start', minWidth: 0, px: 0, textAlign: 'left' }}
+        sx={{ textTransform: 'none' }}
       >
         {t('flashcards.reviewPracticeToday', { count: reviewedToday })}
       </Button>
     );
     const practiceMissedTodayButton = onPracticeMissed && missedTodayIds.length > 0 && (
       <Button
-        variant="text"
+        variant="outlined"
+        fullWidth
         onClick={() => onPracticeMissed(missedTodayIds)}
-        sx={{ alignSelf: 'flex-start', minWidth: 0, px: 0, textAlign: 'left' }}
+        sx={{ textTransform: 'none' }}
       >
         {t('flashcards.reviewPracticeTodayMissed', { count: missedTodayIds.length })}
       </Button>
     );
     const practiceButton = onPracticeMissed && missedIds.length > 0 && (
       <Button
-        variant="text"
+        variant="outlined"
+        fullWidth
         onClick={() => onPracticeMissed(missedIds)}
-        sx={{ alignSelf: 'flex-start', minWidth: 0, px: 0, textAlign: 'left' }}
+        sx={{ textTransform: 'none' }}
       >
         {t('flashcards.reviewPracticeMissed', { count: missedIds.length })}
       </Button>
