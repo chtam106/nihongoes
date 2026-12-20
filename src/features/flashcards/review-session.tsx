@@ -565,12 +565,12 @@ export function ReviewSession({
               width: '100%',
               maxWidth: FLASHCARD_MAX_WIDTH,
               display: 'grid',
-              gridTemplateColumns: { xs: '1fr', lg: 'repeat(2, minmax(0, 1fr))' },
-              gridTemplateAreas: { xs: '"good" "again"', lg: '"again good"' },
+              gridTemplateColumns: { xs: 'repeat(2, minmax(0, 1fr))' },
+              gridTemplateAreas: { xs: '"again good"' },
               gap: 2
             }}
           >
-            {/* "Got it" on top; keys follow the button order (1 = got it, 2 = not yet). */}
+            {/* Keyboard shortcuts remain 1 = got it, 2 = not yet. */}
             {GRADE_KEY_ORDER.map((value, index) => (
               <Button
                 key={value}
