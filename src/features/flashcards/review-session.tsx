@@ -582,11 +582,9 @@ export function ReviewSession({
                   ...buttonSx,
                   gridArea: value,
                   transition: 'transform 120ms ease, background-color 120ms ease',
-                  '@media (pointer: coarse)': {
-                    '&:active': {
-                      transform: 'scale(0.97)',
-                      backgroundColor: alpha(theme.palette[GRADE_COLORS[value]].main, 0.12)
-                    }
+                  '&:active': {
+                    transform: 'scale(0.97)',
+                    backgroundColor: alpha(theme.palette[GRADE_COLORS[value]].main, 0.12)
                   },
                   '@media (prefers-reduced-motion: reduce)': {
                     transition: 'none',
