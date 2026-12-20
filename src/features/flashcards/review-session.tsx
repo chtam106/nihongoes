@@ -321,27 +321,30 @@ export function ReviewSession({
     });
     const practiceTodayButton = onPracticeMissed && reviewedToday > 0 && (
       <Button
-        variant="text"
+        variant="outlined"
+        fullWidth
         onClick={() => onPracticeMissed(reviewedTodayIds)}
-        sx={{ alignSelf: 'flex-start', minWidth: 0, px: 0 }}
+        sx={{ textTransform: 'none' }}
       >
         {t('flashcards.reviewPracticeToday', { count: reviewedToday })}
       </Button>
     );
     const practiceMissedTodayButton = onPracticeMissed && missedTodayIds.length > 0 && (
       <Button
-        variant="text"
+        variant="outlined"
+        fullWidth
         onClick={() => onPracticeMissed(missedTodayIds)}
-        sx={{ alignSelf: 'flex-start', minWidth: 0, px: 0 }}
+        sx={{ textTransform: 'none' }}
       >
         {t('flashcards.reviewPracticeTodayMissed', { count: missedTodayIds.length })}
       </Button>
     );
     const practiceButton = onPracticeMissed && missedIds.length > 0 && (
       <Button
-        variant="text"
+        variant="outlined"
+        fullWidth
         onClick={() => onPracticeMissed(missedIds)}
-        sx={{ alignSelf: 'flex-start', minWidth: 0, px: 0 }}
+        sx={{ textTransform: 'none' }}
       >
         {t('flashcards.reviewPracticeMissed', { count: missedIds.length })}
       </Button>
@@ -411,7 +414,7 @@ export function ReviewSession({
           {/* The numbers (today, next review) are in the stats card under this one. */}
           {/* Practise today's cards (all, or only the missed ones) again; grades do not change the schedule. */}
           {practiceTodayButton && (
-            <Stack spacing={1.5} sx={{ width: '100%', mt: 3 }}>
+            <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 432, mt: 3 }}>
               {practiceMissedTodayButton}
               {practiceTodayButton}
               <HintText sx={{ textAlign: 'left' }}>{t('flashcards.reviewPracticeNote')}</HintText>
@@ -436,7 +439,7 @@ export function ReviewSession({
         />
         {/* The summary is about this round only: tomorrow is on the page it goes back to. */}
         {practiceButton && (
-          <Stack spacing={1.5} sx={{ width: '100%' }}>
+          <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 432 }}>
             {practiceButton}
             <HintText sx={{ textAlign: 'left' }}>{t('flashcards.reviewPracticeNote')}</HintText>
           </Stack>
