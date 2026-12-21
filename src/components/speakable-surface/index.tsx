@@ -5,7 +5,12 @@ import type { SxProps, Theme } from '@mui/material';
 import { Paper } from '@mui/material';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
-import { speakJapanese, useSpeechClickHandler, useSpeechEnabled } from '@/utils/speech.ts';
+import {
+  speakJapanese,
+  usePreloadJapaneseAudio,
+  useSpeechClickHandler,
+  useSpeechEnabled
+} from '@/utils/speech.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import { askDataAttributes, type AskContext } from '@/features/flashcards/study-menu.ts';
 
@@ -41,9 +46,11 @@ export function SpeakableSurface({
   const sxOverrides = Array.isArray(sx) ? sx : [sx];
   const handleSpeak = useCallback(() => speakJapanese(spokenText, voice), [spokenText, voice]);
   const speechClick = useSpeechClickHandler(handleSpeak);
+  const preloadRef = usePreloadJapaneseAudio<HTMLDivElement>(spokenText, voice);
 
   return (
     <Paper
+      ref={preloadRef}
       elevation={0}
       {...askDataAttributes(askText, askContext)}
       role={canSpeak ? 'button' : undefined}

@@ -19,6 +19,38 @@ Entry template / Mẫu một mục:
 
 ---
 
+## 2026-12-21 - Preload VOICEVOX audio clips when elements enter the viewport
+
+### Cause / Nguyên nhân
+
+- **EN:** VOICEVOX clips were fetched only when the user clicked/tapped a speak control or flipped a flashcard with auto-speak on, adding a network wait before playback started. The grammar cloze page (`grammar-page.tsx`) also wired unused speech handlers that were unreachable in practice because the quiz auto-advances 300 ms after a correct answer.
+- **VI:** Clip VOICEVOX trước đây chỉ được tải khi người dùng bấm nghe hoặc lật flashcard có bật tự đọc, gây độ trễ mạng trước khi âm thanh phát. Trang bài tập ngữ pháp (`grammar-page.tsx`) cũng gắn handler đọc nhưng thực tế gần như không bấm kịp vì quiz tự chuyển câu sau 300 ms.
+
+### Fix / Cách sửa
+
+- **EN:**
+  - Added `preloadVoicevoxAudio(text, voice)` in `src/utils/voicevox-audio.ts` using `new Audio()` (`preload = 'auto'`, `load()`) so no CORS headers are required.
+  - Added a shared `requestedPaths` `Set` across both preloads and plays (plus `missingPaths`) so each `v{speaker}/{hash}.m4a` clip is requested at most once per session. Failed preloads are recorded in `missingPaths`; the voice 30 fallback is not preloaded to avoid doubling requests.
+  - Added `usePreloadJapaneseAudio` in `src/utils/speech.ts` backed by a single shared `IntersectionObserver` (`WeakMap<Element, () => void>`) and wired it into `SpeakButton` (including flashcards before flipping), `SpeakableSurface`, and `SpeakableTableText`. Re-observes when `text`, active voice, or `allowTts` changes.
+  - Removed the unreachable speech wiring from `grammar-page.tsx`.
+- **VI:**
+  - Thêm `preloadVoicevoxAudio(text, voice)` trong `src/utils/voicevox-audio.ts` dùng `new Audio()` (`preload = 'auto'`, `load()`), không cần header CORS.
+  - Dùng chung `requestedPaths` (`Set`) cho cả preload lẫn play (kết hợp `missingPaths`) để mỗi clip `v{speaker}/{hash}.m4a` chỉ tải tối đa 1 lần trong phiên. Clip lỗi được ghi vào `missingPaths`; không preload bản fallback voice 30 để tránh gấp đôi request.
+  - Thêm `usePreloadJapaneseAudio` trong `src/utils/speech.ts` dùng 1 `IntersectionObserver` duy nhất (`WeakMap<Element, () => void>`) và gắn vào `SpeakButton` (gồm cả nút loa cố định trên flashcard khi chưa lật mặt), `SpeakableSurface`, và `SpeakableTableText`. Tự quan sát lại khi `text`, giọng đọc hoặc `allowTts` thay đổi.
+  - Gỡ phần gắn audio không dùng đến trong `grammar-page.tsx`.
+
+### Why it works / Vì sao hiệu quả
+
+- **EN:** On production (R2), clips are served with `Cache-Control: public, max-age=31536000, immutable`, so warming them when their element enters the viewport lets subsequent clicks and flashcard flips play from the browser cache immediately.
+- **VI:** Trên production (R2), clip có header `Cache-Control: public, max-age=31536000, immutable`, nên việc tải trước khi element vào viewport giúp các lần bấm nghe hoặc lật flashcard sau đó phát ngay từ cache trình duyệt.
+
+### Metrics / Số liệu (before -> after)
+
+- **EN:** Not measured yet (no deploy/Lighthouse run yet). Trade-off: increases Cloudflare R2 Class B reads (free tier: 10M/month) when learners scroll past items without playing them. Note: local dev (`scripts/voicevox-serve.mjs`) serves `Cache-Control: no-cache`, so browsers may revalidate locally.
+- **VI:** Chưa đo số liệu thực tế (chưa deploy/chạy Lighthouse). Đánh đổi: tăng lượt đọc Class B trên Cloudflare R2 (hạn mức miễn phí: 10M/tháng) khi người dùng cuộn qua mà không bấm nghe. Lưu ý: server local (`scripts/voicevox-serve.mjs`) đang trả `Cache-Control: no-cache` nên trình duyệt có thể re-validate khi test local.
+
+---
+
 ## 2026-07-20 - Preload the primary Latin UI font (PR #169)
 
 ### Cause / Nguyên nhân
