@@ -5,8 +5,8 @@ export const n4Lesson26: Lesson = {
   id: 'lesson-26',
   number: 26,
   title: {
-    en: 'Explaining and asking why',
-    vi: 'Giải thích và hỏi lý do'
+    en: 'Why are you late?',
+    vi: 'Sao bạn đến muộn thế?'
   },
   focus: {
     en: 'Explain reasons with 〜んです, make polite requests with 〜ていただけませんか, and ask for advice with 〜たら いいですか.',
@@ -321,7 +321,7 @@ export const n4Lesson26: Lesson = {
       partOfSpeech: 'noun',
       kanji: '瓶',
       romaji: 'bin',
-      meaning: { en: 'bottle', vi: 'chai' },
+      meaning: { en: 'bottle', vi: 'cái chai, chai lọ' },
       ruby: [{ base: '瓶', reading: 'びん' }]
     },
     {
@@ -329,7 +329,7 @@ export const n4Lesson26: Lesson = {
       partOfSpeech: 'noun',
       kanji: '缶',
       romaji: 'kan',
-      meaning: { en: 'can', vi: 'lon' },
+      meaning: { en: 'can', vi: 'lon (nước, đồ hộp)' },
       ruby: [{ base: '缶', reading: 'かん' }]
     },
     {

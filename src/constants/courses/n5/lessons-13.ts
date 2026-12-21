@@ -5,8 +5,8 @@ export const n5Lesson13: Lesson = {
   id: 'lesson-13',
   number: 13,
   title: {
-    en: 'Wants and plans',
-    vi: 'Muốn và dự định'
+    en: 'I want to go to Japan',
+    vi: 'Tôi muốn đi Nhật Bản'
   },
   focus: {
     en: 'Say what you want with 欲しい and 〜たい, and explain where you go with 〜に 行きます for a purpose.',
@@ -37,7 +37,7 @@ export const n5Lesson13: Lesson = {
       partOfSpeech: 'verb',
       kanji: '迎えます',
       romaji: 'mukaemasu',
-      meaning: { en: 'to pick up, to meet (someone arriving)', vi: 'đón' },
+      meaning: { en: 'to pick up, to meet (someone arriving)', vi: 'đón (người)' },
       ruby: [{ base: '迎', reading: 'むか' }]
     },
     {
@@ -195,7 +195,7 @@ export const n5Lesson13: Lesson = {
       partOfSpeech: 'noun',
       kanji: 'お正月',
       romaji: 'oshōgatsu',
-      meaning: { en: 'New Year', vi: 'Tết' },
+      meaning: { en: 'New Year', vi: 'Tết Dương lịch, năm mới' },
       ruby: [
         { base: '正', reading: 'しょう' },
         { base: '月', reading: 'がつ' }

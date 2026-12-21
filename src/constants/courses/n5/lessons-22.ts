@@ -5,8 +5,8 @@ export const n5Lesson22: Lesson = {
   id: 'lesson-22',
   number: 22,
   title: {
-    en: 'Describing people and things',
-    vi: 'Mô tả người và vật'
+    en: 'The cake my mother made',
+    vi: 'Cái bánh mẹ tôi làm'
   },
   focus: {
     en: 'Modify nouns with plain-form verbs and adjectives, use relative clauses, and talk about time, promises, and errands with dictionary-form verbs.',

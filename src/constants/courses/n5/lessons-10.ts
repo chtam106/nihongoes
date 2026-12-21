@@ -5,8 +5,8 @@ export const n5Lesson10: Lesson = {
   id: 'lesson-10',
   number: 10,
   title: {
-    en: 'Things and places',
-    vi: 'Sự vật và vị trí'
+    en: 'There is a cat under the desk',
+    vi: 'Có con mèo ở dưới bàn'
   },
   focus: {
     en: 'Say what or who exists somewhere with あります/います, and describe where things are with location words.',
@@ -1500,7 +1500,7 @@ export const n5Lesson10: Lesson = {
           partOfSpeech: 'noun',
           kanji: '台所',
           romaji: 'daidokoro',
-          meaning: { en: 'kitchen', vi: 'bếp' },
+          meaning: { en: 'kitchen', vi: 'nhà bếp' },
           ruby: [
             { base: '台', reading: 'だい' },
             { base: '所', reading: 'どころ' }

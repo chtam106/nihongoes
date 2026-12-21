@@ -5,8 +5,8 @@ export const n4Lesson39: Lesson = {
   id: 'lesson-39',
   number: 39,
   title: {
-    en: 'Reasons and feelings',
-    vi: 'Lý do và cảm xúc'
+    en: 'I was late because of the rain',
+    vi: 'Vì trời mưa nên tôi đến muộn'
   },
   focus: {
     en: 'Give reasons with から and ので, explain delays with 途中で, and describe emotions with ～て form adjectives.',
@@ -219,7 +219,7 @@ export const n4Lesson39: Lesson = {
       partOfSpeech: 'noun',
       kanji: '雷',
       romaji: 'kaminari',
-      meaning: { en: 'thunder, lightning', vi: 'sấm' },
+      meaning: { en: 'thunder, lightning', vi: 'sấm, sấm sét' },
       ruby: [{ base: '雷', reading: 'かみなり' }]
     },
     {

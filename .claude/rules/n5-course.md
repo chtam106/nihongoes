@@ -17,7 +17,7 @@ All course levels share ONE engine. Adding/extending a level = editing data file
 
 ## Lesson `title` (EN + VI)
 
-- Short theme label for nav/chips - NOT a grammar dump. Use `[chủ đề 1] và [chủ đề 2]` when the lesson has two main points; each side must be a complete noun phrase (no dangling fragments like `Vừa làm vừa và …` or `Quá mức`). Prefer plain meaning over pattern names or jargon (`Dùng の làm danh từ`, not `Danh từ hóa với の`). Save pattern labels for grammar-point `title` fields. Keep EN/VI parallel.
+- Short, natural example sentence (or phrase) illustrating the lesson's key grammar pattern - NOT a grammar label/summary (e.g. `What is this?` / `Cái này là gì?`, `May I take a photo here?` / `Tôi chụp ảnh ở đây được không?`, `Even if it rains, I will go` / `Dù trời mưa tôi vẫn đi`). Save grammar descriptions for `focus` and pattern labels for grammar-point `title` fields. Keep EN/VI parallel and concise for nav/chips/SEO.
 
 ## Content completeness (IMPORTANT)
 

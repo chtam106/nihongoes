@@ -5,8 +5,8 @@ export const n5Lesson9: Lesson = {
   id: 'lesson-9',
   number: 9,
   title: {
-    en: 'Likes and skills',
-    vi: 'Sở thích và kỹ năng'
+    en: 'I like Japanese food',
+    vi: 'Tôi thích món ăn Nhật Bản'
   },
   focus: {
     en: 'Say what you like, dislike, or are good at with が, and give reasons with から and どうして.',
@@ -205,7 +205,7 @@ export const n5Lesson9: Lesson = {
       partOfSpeech: 'noun',
       kanji: '字',
       romaji: 'ji',
-      meaning: { en: 'character (writing)', vi: 'chữ' },
+      meaning: { en: 'character (writing)', vi: 'chữ viết' },
       ruby: [{ base: '字', reading: 'じ' }]
     },
     {

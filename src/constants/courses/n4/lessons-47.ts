@@ -5,8 +5,8 @@ export const n4Lesson47: Lesson = {
   id: 'lesson-47',
   number: 47,
   title: {
-    en: 'Hearsay and conjecture',
-    vi: 'Nghe nói và suy đoán'
+    en: 'I heard it will snow tomorrow',
+    vi: 'Nghe nói ngày mai tuyết rơi'
   },
   focus: {
     en: 'Report what you heard with plain form + そうです, infer from evidence with 〜ようです, and describe senses with 〜がします.',

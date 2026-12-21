@@ -5,8 +5,8 @@ export const n5Lesson7: Lesson = {
   id: 'lesson-7',
   number: 7,
   title: {
-    en: 'Giving and receiving',
-    vi: 'Cho và nhận'
+    en: 'I got a gift from a friend',
+    vi: 'Tôi nhận quà từ một người bạn'
   },
   focus: {
     en: 'Say what you do something with, who you give to or receive from, and whether it is done already.',
@@ -291,7 +291,7 @@ export const n5Lesson7: Lesson = {
       kana: 'まだ',
       partOfSpeech: 'adverb',
       romaji: 'mada',
-      meaning: { en: 'not yet', vi: 'chưa' }
+      meaning: { en: 'not yet', vi: 'vẫn chưa' }
     },
     {
       kana: 'これから',

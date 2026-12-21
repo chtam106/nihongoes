@@ -5,8 +5,8 @@ export const n5Lesson20: Lesson = {
   id: 'lesson-20',
   number: 20,
   title: {
-    en: 'Casual speech',
-    vi: 'Nói thân mật'
+    en: 'Want to grab coffee tomorrow?',
+    vi: 'Mai đi uống cà phê không?'
   },
   focus: {
     en: 'Use plain (casual) verb and adjective forms with close friends and family, drop particles when clear, and link with けど.',

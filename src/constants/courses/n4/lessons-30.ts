@@ -5,8 +5,8 @@ export const n4Lesson30: Lesson = {
   id: 'lesson-30',
   number: 30,
   title: {
-    en: 'Left in place and prepared ahead',
-    vi: 'Đặt sẵn chỗ và chuẩn bị trước'
+    en: 'I already bought the tickets',
+    vi: 'Tôi đã mua sẵn vé rồi'
   },
   focus: {
     en: 'Describe intentional placement with V-てあります, prepare in advance with V-ておきます, keep something ongoing with まだ, list examples with とか, and emphasize with particle + も.',
@@ -17,14 +17,14 @@ export const n4Lesson30: Lesson = {
       kana: 'はります',
       partOfSpeech: 'verb',
       romaji: 'harimasu',
-      meaning: { en: 'to paste, to stick', vi: 'dán' }
+      meaning: { en: 'to paste, to stick', vi: 'dán (giấy, áp phích)' }
     },
     {
       kana: 'かけます',
       partOfSpeech: 'verb',
       kanji: '掛けます',
       romaji: 'kakemasu',
-      meaning: { en: 'to hang', vi: 'treo' },
+      meaning: { en: 'to hang', vi: 'treo (lên tường, giá)' },
       ruby: [{ base: '掛', reading: 'か' }]
     },
     {
@@ -314,7 +314,7 @@ export const n4Lesson30: Lesson = {
       kana: 'まだ',
       partOfSpeech: 'adverb',
       romaji: 'mada',
-      meaning: { en: 'still', vi: 'vẫn' }
+      meaning: { en: 'still', vi: 'vẫn còn' }
     },
     {
       kana: 'リュック',

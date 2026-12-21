@@ -5,8 +5,8 @@ export const n4Lesson42: Lesson = {
   id: 'lesson-42',
   number: 42,
   title: {
-    en: 'Purpose and use',
-    vi: 'Mục đích và công dụng'
+    en: 'I am saving money for a trip',
+    vi: 'Tôi tiết kiệm tiền để đi du lịch'
   },
   focus: {
     en: 'State purpose with 〜ために, describe use or suitability with 〜のに, add nuance with quantifier は/も, and mark a passive agent with 〜によって.',
@@ -239,7 +239,7 @@ export const n4Lesson42: Lesson = {
       kana: 'ふた',
       partOfSpeech: 'noun',
       romaji: 'futa',
-      meaning: { en: 'lid', vi: 'nắp' }
+      meaning: { en: 'lid', vi: 'cái nắp, nắp đậy' }
     },
     {
       kana: 'せんぬき',

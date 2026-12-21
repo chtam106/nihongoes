@@ -5,8 +5,8 @@ export const n5Lesson2: Lesson = {
   id: 'lesson-2',
   number: 2,
   title: {
-    en: 'Things around you',
-    vi: 'Đồ vật xung quanh'
+    en: 'What is this?',
+    vi: 'Cái này là gì?'
   },
   focus: {
     en: 'Point out and identify objects with これ/それ/あれ, この/その/あの, and の, and answer with そうです / ちがいます.',

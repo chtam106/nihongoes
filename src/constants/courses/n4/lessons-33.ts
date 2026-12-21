@@ -5,8 +5,8 @@ export const n4Lesson33: Lesson = {
   id: 'lesson-33',
   number: 33,
   title: {
-    en: 'Commands and signs',
-    vi: 'Mệnh lệnh và biển báo'
+    en: 'It says "Do not enter"',
+    vi: 'Biển ghi "Cấm vào"'
   },
   focus: {
     en: 'Use imperative and prohibitive forms, explain meanings with 〜という意味です, relay messages with 〜と言っていました and 〜と伝えていただけませんか.',
@@ -439,7 +439,7 @@ export const n4Lesson33: Lesson = {
       kana: 'もっと',
       partOfSpeech: 'adverb',
       romaji: 'motto',
-      meaning: { en: 'more', vi: 'hơn, thêm' }
+      meaning: { en: 'more', vi: 'hơn nữa, thêm nữa' }
     },
     {
       kana: 'あいさつ',

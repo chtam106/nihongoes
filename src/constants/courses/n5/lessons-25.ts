@@ -5,8 +5,8 @@ export const n5Lesson25: Lesson = {
   id: 'lesson-25',
   number: 25,
   title: {
-    en: 'If and even if',
-    vi: 'Nếu và dù'
+    en: 'Even if it rains, I will go',
+    vi: 'Dù trời mưa tôi vẫn đi'
   },
   focus: {
     en: 'Express conditions with 〜たら, concessions with 〜ても, and emphasize hypotheticals with もし and いくら.',
@@ -60,7 +60,7 @@ export const n5Lesson25: Lesson = {
       meaningPartOfSpeech: { vi: 'adjective' },
       kanji: '足ります',
       romaji: 'tarimasu',
-      meaning: { en: 'to be enough, to be sufficient', vi: 'đủ' },
+      meaning: { en: 'to be enough, to be sufficient', vi: 'đủ, đủ dùng' },
       ruby: [{ base: '足', reading: 'た' }]
     },
     {

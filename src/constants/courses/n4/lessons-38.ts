@@ -5,8 +5,8 @@ export const n4Lesson38: Lesson = {
   id: 'lesson-38',
   number: 38,
   title: {
-    en: 'Turning actions into nouns with の',
-    vi: 'Dùng の làm danh từ'
+    en: 'I forgot to turn off the light',
+    vi: 'Tôi quên tắt đèn mất rồi'
   },
   focus: {
     en: 'Turn actions into topics with の, ask whether someone knows with 知っていますか, state when with 時, and express contrast with ～のに.',
@@ -396,7 +396,7 @@ export const n4Lesson38: Lesson = {
       partOfSpeech: 'verb',
       kanji: '似ています',
       romaji: 'nite imasu',
-      meaning: { en: 'to resemble, to look like', vi: 'giống' },
+      meaning: { en: 'to resemble, to look like', vi: 'giống nhau, trông giống' },
       ruby: [{ base: '似', reading: 'に' }]
     },
     {

@@ -6,8 +6,8 @@ export const n5Lesson17: Lesson = {
   id: 'lesson-17',
   number: 17,
   title: {
-    en: 'At the doctor',
-    vi: 'Đi khám bác sĩ'
+    en: 'You must take your medicine',
+    vi: 'Bạn phải uống thuốc'
   },
   focus: {
     en: 'Describe symptoms, use the nai-form for negatives and obligations, and set deadlines with 〜までに.',
@@ -247,7 +247,7 @@ export const n5Lesson17: Lesson = {
       partOfSpeech: 'noun',
       kanji: '熱',
       romaji: 'netsu',
-      meaning: { en: 'fever, heat', vi: 'sốt, nhiệt' },
+      meaning: { en: 'fever, heat', vi: 'cơn sốt, nhiệt độ' },
       ruby: [{ base: '熱', reading: 'ねつ' }]
     },
     {

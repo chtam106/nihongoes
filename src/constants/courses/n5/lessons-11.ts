@@ -5,8 +5,8 @@ export const n5Lesson11: Lesson = {
   id: 'lesson-11',
   number: 11,
   title: {
-    en: 'Counting and duration',
-    vi: 'Đếm và thời gian'
+    en: 'How long does it take?',
+    vi: 'Mất bao lâu?'
   },
   focus: {
     en: 'Count things and people, say how long something takes, and use だけ for "only".',
@@ -183,13 +183,13 @@ export const n5Lesson11: Lesson = {
       kana: 'りんご',
       partOfSpeech: 'noun',
       romaji: 'ringo',
-      meaning: { en: 'apple', vi: 'táo' }
+      meaning: { en: 'apple', vi: 'quả táo' }
     },
     {
       kana: 'みかん',
       partOfSpeech: 'noun',
       romaji: 'mikan',
-      meaning: { en: 'mandarin orange', vi: 'quýt' }
+      meaning: { en: 'mandarin orange', vi: 'quả quýt' }
     },
     {
       kana: 'サンドイッチ',
@@ -214,7 +214,7 @@ export const n5Lesson11: Lesson = {
       partOfSpeech: 'noun',
       kanji: '切手',
       romaji: 'kitte',
-      meaning: { en: 'postage stamp', vi: 'tem' },
+      meaning: { en: 'postage stamp', vi: 'tem thư' },
       ruby: [
         { base: '切', reading: 'きっ' },
         { base: '手', reading: 'て' }
