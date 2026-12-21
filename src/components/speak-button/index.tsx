@@ -5,7 +5,7 @@ import VolumeUpIcon from '@mui/icons-material/VolumeUpOutlined';
 import { IconButton } from '@mui/material';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
-import { speakJapanese, useSpeechEnabled } from '@/utils/speech.ts';
+import { speakJapanese, usePreloadJapaneseAudio, useSpeechEnabled } from '@/utils/speech.ts';
 
 type SpeakButtonProps = {
   text: string;
@@ -15,6 +15,8 @@ type SpeakButtonProps = {
 export function SpeakButton({ text, size = 'small' }: SpeakButtonProps) {
   const { t } = useTranslation();
   const speechEnabled = useSpeechEnabled();
+  const spokenText = formatJapaneseDisplay(text);
+  const preloadRef = usePreloadJapaneseAudio<HTMLButtonElement>(spokenText);
 
   if (!speechEnabled) {
     return null;
@@ -23,11 +25,12 @@ export function SpeakButton({ text, size = 'small' }: SpeakButtonProps) {
   const handleClick = (event: MouseEvent<HTMLButtonElement>) => {
     event.preventDefault();
     event.stopPropagation();
-    speakJapanese(formatJapaneseDisplay(text));
+    speakJapanese(spokenText);
   };
 
   return (
     <IconButton
+      ref={preloadRef}
       className="no-print"
       onClick={handleClick}
       size={size}

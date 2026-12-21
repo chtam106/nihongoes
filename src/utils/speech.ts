@@ -1,9 +1,11 @@
 import {
   useCallback,
+  useEffect,
   useRef,
   useSyncExternalStore,
   type MouseEvent as ReactMouseEvent,
-  type PointerEvent as ReactPointerEvent
+  type PointerEvent as ReactPointerEvent,
+  type RefObject
 } from 'react';
 import { READING_VOICES, VOICEVOX_VOCAB_SPEAKER } from '@/constants/voicevox.ts';
 import { spokenJapanese } from '@/utils/japanese-display.ts';
@@ -13,6 +15,7 @@ import {
   isVoicevoxAudioAvailable,
   pauseVoicevoxAudio,
   playVoicevoxAudio,
+  preloadVoicevoxAudio,
   resumeVoicevoxAudio,
   stopVoicevoxAudio
 } from '@/utils/voicevox-audio.ts';
@@ -246,4 +249,72 @@ export function useSpeechClickHandler(onSpeak: () => void) {
   );
 
   return { onPointerDown, onClick };
+}
+
+/** Shared observer so a lesson page with dozens of speakable elements uses one instance. */
+let preloadObserver: IntersectionObserver | null = null;
+const preloadCallbacks = new WeakMap<Element, () => void>();
+
+function getPreloadObserver(): IntersectionObserver | null {
+  if (typeof window === 'undefined' || typeof IntersectionObserver === 'undefined') {
+    return null;
+  }
+
+  if (!preloadObserver) {
+    preloadObserver = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) {
+          continue;
+        }
+
+        const callback = preloadCallbacks.get(entry.target);
+
+        if (callback) {
+          preloadCallbacks.delete(entry.target);
+          preloadObserver?.unobserve(entry.target);
+          callback();
+        }
+      }
+    });
+  }
+
+  return preloadObserver;
+}
+
+/**
+ * Preloads the VOICEVOX clip for `text` once the returned ref's element enters the viewport.
+ * Re-observes whenever `text`, the active voice, or `allowTts` changes (e.g. next flashcard).
+ */
+export function usePreloadJapaneseAudio<T extends HTMLElement = HTMLElement>(
+  text: string,
+  voice?: number
+): RefObject<T | null> {
+  const ref = useRef<T | null>(null);
+  const canSpeak = useSpeechEnabled();
+  const [preferences] = useUserPreferences();
+  const speaker = voice ?? READING_VOICES[preferences.readingVoice];
+
+  useEffect(() => {
+    const element = ref.current;
+
+    if (!element || !canSpeak || !isVoicevoxAudioAvailable()) {
+      return;
+    }
+
+    const observer = getPreloadObserver();
+
+    if (!observer) {
+      return;
+    }
+
+    preloadCallbacks.set(element, () => preloadVoicevoxAudio(text, speaker));
+    observer.observe(element);
+
+    return () => {
+      preloadCallbacks.delete(element);
+      observer.unobserve(element);
+    };
+  }, [text, speaker, canSpeak]);
+
+  return ref;
 }

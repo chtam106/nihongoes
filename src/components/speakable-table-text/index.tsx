@@ -4,7 +4,12 @@ import { useCallback, type KeyboardEvent, type ReactNode } from 'react';
 import { Box } from '@mui/material';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
-import { speakJapanese, useSpeechClickHandler, useSpeechEnabled } from '@/utils/speech.ts';
+import {
+  speakJapanese,
+  usePreloadJapaneseAudio,
+  useSpeechClickHandler,
+  useSpeechEnabled
+} from '@/utils/speech.ts';
 
 type SpeakableTableTextProps = {
   text: string;
@@ -18,6 +23,7 @@ export function SpeakableTableText({ text, children }: SpeakableTableTextProps) 
   const spokenText = formatJapaneseDisplay(text);
   const handleSpeak = useCallback(() => speakJapanese(spokenText), [spokenText]);
   const speechClick = useSpeechClickHandler(handleSpeak);
+  const preloadRef = usePreloadJapaneseAudio<HTMLDivElement>(spokenText);
 
   const handleKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
     if (event.key === 'Enter' || event.key === ' ') {
@@ -28,6 +34,7 @@ export function SpeakableTableText({ text, children }: SpeakableTableTextProps) 
 
   return (
     <Box
+      ref={preloadRef}
       role={canSpeak ? 'button' : undefined}
       tabIndex={canSpeak ? 0 : undefined}
       aria-label={canSpeak ? t('common.playAudio') : undefined}

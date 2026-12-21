@@ -29,7 +29,7 @@ export type GrammarQuestion = {
   /** The grammar piece that fills the blank (the correct answer). */
   answer: string;
   answerRuby?: RubySegment[];
-  /** The complete sentence, for text-to-speech once solved. */
+  /** The complete sentence reconstructed with the answer (used in tests). */
   fullText: string;
   meaning: string;
   options: GrammarOption[];
