@@ -1,6 +1,5 @@
 'use client';
 
-import { useCallback } from 'react';
 import { useParams } from 'next/navigation';
 import { Box, Paper, Stack, Typography } from '@mui/material';
 import { getLesson, type CourseLevel, type Lesson } from '@/constants/courses/index.ts';
@@ -9,7 +8,6 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import type { Locale } from '@/i18n/translations.ts';
 import { FuriganaText } from '@/components/furigana-text';
 import { QuizProgressBar } from '@/components/quiz-progress-bar';
-import { speakJapanese, useSpeechClickHandler, useSpeechEnabled } from '@/utils/speech.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import { ChoiceButton } from '@/features/course/choice-button';
 import { LessonNotFound, LessonQuizHeader, ResultScreen } from '@/features/course/shared';
@@ -24,7 +22,6 @@ type GrammarQuizProps = {
 /** Fill-in-the-blank panel: a sentence with one grammar gap + choices. */
 function GrammarQuiz({ lesson, level, locale }: GrammarQuizProps) {
   const { t } = useTranslation();
-  const canSpeak = useSpeechEnabled();
   const {
     question,
     questionNumber,
@@ -43,11 +40,6 @@ function GrammarQuiz({ lesson, level, locale }: GrammarQuizProps) {
     level,
     locale
   });
-
-  // Only reveal audio once solved, so it never speaks the answer beforehand.
-  const canPlay = canSpeak && answeredCorrectly;
-  const handleSpeak = useCallback(() => speakJapanese(question.fullText), [question.fullText]);
-  const speechClick = useSpeechClickHandler(handleSpeak);
 
   if (finished) {
     return (
@@ -87,25 +79,7 @@ function GrammarQuiz({ lesson, level, locale }: GrammarQuizProps) {
         </Typography>
         <Paper
           elevation={0}
-          onPointerDown={canPlay ? speechClick.onPointerDown : undefined}
-          onClick={canPlay ? speechClick.onClick : undefined}
-          role={canPlay ? 'button' : undefined}
-          tabIndex={canPlay ? 0 : undefined}
-          aria-label={canPlay ? t('common.playAudio') : undefined}
-          onKeyDown={
-            canPlay
-              ? (event) => {
-                  if (event.key === 'Enter' || event.key === ' ') {
-                    event.preventDefault();
-                    speakJapanese(question.fullText);
-                  }
-                }
-              : undefined
-          }
-          sx={[
-            elevatedSurfaceSx,
-            { p: { xs: 2.5, md: 3 }, textAlign: 'center', cursor: canPlay ? 'pointer' : undefined }
-          ]}
+          sx={[elevatedSurfaceSx, { p: { xs: 2.5, md: 3 }, textAlign: 'center' }]}
         >
           <Typography variant="h5" component="p" lang="ja" sx={{ fontWeight: 600 }}>
             <FuriganaText text={question.before} ruby={question.beforeRuby} />

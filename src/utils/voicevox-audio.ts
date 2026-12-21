@@ -16,6 +16,10 @@ export function voicevoxAudioUrl(path: string): string {
 
 /** Clips that failed to load this session (not generated yet): go straight to Web Speech. */
 const missingPaths = new Set<string>();
+/** Clips already requested (preloaded or played) this session, so each clip is fetched once. */
+const requestedPaths = new Set<string>();
+/** Keeps in-flight preload Audio elements alive until settled so GC does not cancel them. */
+const pendingPreloads = new Set<HTMLAudioElement>();
 let audioElement: HTMLAudioElement | null = null;
 /** Bumped on every play and stop, so a late error from an older clip is ignored. */
 let playToken = 0;
@@ -56,6 +60,43 @@ export function resumeVoicevoxAudio(): boolean {
 }
 
 /**
+ * Warms the browser cache for the VOICEVOX clip of `text` in `voice`. Deduped per session across
+ * both preloads and plays, and uses an `<audio>` element so CORS headers are not required.
+ */
+export function preloadVoicevoxAudio(text: string, voice: number): void {
+  if (typeof window === 'undefined' || !isVoicevoxAudioAvailable()) {
+    return;
+  }
+
+  const path = voicevoxAudioPath(text, voice);
+
+  if (requestedPaths.has(path) || missingPaths.has(path)) {
+    return;
+  }
+
+  requestedPaths.add(path);
+
+  const audio = new Audio();
+  const settle = () => {
+    pendingPreloads.delete(audio);
+    audio.oncanplaythrough = null;
+    audio.onabort = null;
+    audio.onerror = null;
+  };
+
+  pendingPreloads.add(audio);
+  audio.preload = 'auto';
+  audio.oncanplaythrough = settle;
+  audio.onabort = settle;
+  audio.onerror = () => {
+    missingPaths.add(path);
+    settle();
+  };
+  audio.src = voicevoxAudioUrl(path);
+  audio.load();
+}
+
+/**
  * Plays the pre-generated VOICEVOX clip for `text`, then calls `onEnd`. When there is none (404,
  * decode error), remembers it and calls `onMissing`, so the caller can speak with Web Speech instead.
  */
@@ -74,6 +115,8 @@ export function playVoicevoxAudio(
 
     return;
   }
+
+  requestedPaths.add(path);
 
   const token = playToken;
   const audio = audioElement ?? new Audio();
