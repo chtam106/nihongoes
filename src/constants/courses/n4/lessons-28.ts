@@ -5,8 +5,8 @@ export const n4Lesson28: Lesson = {
   id: 'lesson-28',
   number: 28,
   title: {
-    en: 'Simultaneous actions and listing reasons',
-    vi: 'Làm đồng thời và liệt kê lý do'
+    en: 'Reading while drinking coffee',
+    vi: 'Vừa uống cà phê vừa đọc sách'
   },
   focus: {
     en: 'Describe simultaneous actions with V-ながら, habitual routines with 〜ています, list qualities or reasons with 〜し〜し, connect results with それで, and use particles after とき.',
@@ -29,7 +29,7 @@ export const n4Lesson28: Lesson = {
       partOfSpeech: 'verb',
       kanji: '踊ります',
       romaji: 'odorimasu',
-      meaning: { en: 'to dance', vi: 'múa' },
+      meaning: { en: 'to dance', vi: 'nhảy múa' },
       ruby: [{ base: '踊', reading: 'おど' }]
     },
     {

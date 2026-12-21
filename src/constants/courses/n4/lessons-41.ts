@@ -5,8 +5,8 @@ export const n4Lesson41: Lesson = {
   id: 'lesson-41',
   number: 41,
   title: {
-    en: 'Giving and receiving',
-    vi: 'Cho và nhận'
+    en: 'My teacher checked my essay',
+    vi: 'Thầy đã sửa giúp bài cho tôi'
   },
   focus: {
     en: 'Express giving and receiving with あげる/くれる/もらう and ～てあげる/もらう/くれる, including honorific ください and humble いただき.',

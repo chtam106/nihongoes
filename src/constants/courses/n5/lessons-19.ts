@@ -6,8 +6,8 @@ export const n5Lesson19: Lesson = {
   id: 'lesson-19',
   number: 19,
   title: {
-    en: 'Have you ever...?',
-    vi: 'Đã từng chưa?'
+    en: 'Have you ever climbed Mt. Fuji?',
+    vi: 'Bạn đã từng leo núi Phú Sĩ chưa?'
   },
   focus: {
     en: 'Talk about past experiences with 〜たことがあります, list activities with 〜たり〜たり, and describe change with 〜く/〜に なります.',
@@ -135,7 +135,7 @@ export const n5Lesson19: Lesson = {
       partOfSpeech: 'noun',
       kanji: '日',
       romaji: 'hi',
-      meaning: { en: 'day, date', vi: 'ngày' },
+      meaning: { en: 'day, date', vi: 'ngày, ngày tháng' },
       ruby: [{ base: '日', reading: 'ひ' }]
     },
     {

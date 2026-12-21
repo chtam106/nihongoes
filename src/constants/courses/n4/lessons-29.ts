@@ -5,8 +5,8 @@ export const n4Lesson29: Lesson = {
   id: 'lesson-29',
   number: 29,
   title: {
-    en: 'States and things left behind',
-    vi: 'Trạng thái và quên đồ'
+    en: 'Oh no, I left my umbrella',
+    vi: 'Chết rồi, tôi quên ô mất rồi'
   },
   focus: {
     en: 'Describe resulting states with V-ています, express completion or regret with V-てしまいました, refer back with それ/その/そう, and report discovery with ありました.',
@@ -439,7 +439,7 @@ export const n4Lesson29: Lesson = {
       partOfSpeech: 'verb',
       kanji: '燃えます',
       romaji: 'moemasu',
-      meaning: { en: 'to burn', vi: 'cháy' },
+      meaning: { en: 'to burn', vi: 'bốc cháy, cháy' },
       ruby: [{ base: '燃', reading: 'も' }]
     },
     {

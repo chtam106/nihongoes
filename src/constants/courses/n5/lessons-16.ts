@@ -5,8 +5,8 @@ export const n5Lesson16: Lesson = {
   id: 'lesson-16',
   number: 16,
   title: {
-    en: 'Chaining actions and asking how',
-    vi: 'Nối hành động và hỏi cách'
+    en: 'I wake up, eat, and go to work',
+    vi: 'Sáng dậy, ăn rồi đi làm'
   },
   focus: {
     en: 'Chain actions with the て-form, ask how with どうやって, choose with どの/どれ, and describe parts of the body.',
@@ -237,7 +237,7 @@ export const n5Lesson16: Lesson = {
       partOfSpeech: 'noun',
       kanji: '耳',
       romaji: 'mimi',
-      meaning: { en: 'ear', vi: 'tai' },
+      meaning: { en: 'ear', vi: 'tai (cơ thể)' },
       ruby: [{ base: '耳', reading: 'みみ' }]
     },
     {

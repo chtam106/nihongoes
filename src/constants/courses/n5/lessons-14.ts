@@ -6,8 +6,8 @@ export const n5Lesson14: Lesson = {
   id: 'lesson-14',
   number: 14,
   title: {
-    en: 'Requests and directions',
-    vi: 'Yêu cầu và chỉ đường'
+    en: 'Please turn right here',
+    vi: 'Hãy rẽ phải ở đây'
   },
   focus: {
     en: 'Make polite requests with 〜てください, describe ongoing actions with 〜ています, and offer help with 〜ましょうか.',

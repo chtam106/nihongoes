@@ -5,8 +5,8 @@ export const n4Lesson36: Lesson = {
   id: 'lesson-36',
   number: 36,
   title: {
-    en: 'Goals and effort',
-    vi: 'Mục tiêu và nỗ lực'
+    en: 'I became able to read kanji',
+    vi: 'Tôi đã đọc được chữ kanji rồi'
   },
   focus: {
     en: 'State purpose with V-dictionary ように, describe change with ようになりました, make gentle requests with ように, and give reasons with na-adj ～から.',
@@ -154,7 +154,7 @@ export const n4Lesson36: Lesson = {
       kana: 'かなり',
       partOfSpeech: 'adverb',
       romaji: 'kanari',
-      meaning: { en: 'fairly, quite', vi: 'khá' }
+      meaning: { en: 'fairly, quite', vi: 'khá (mức độ), tương đối' }
     },
     {
       kana: 'かならず',

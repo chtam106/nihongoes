@@ -5,8 +5,8 @@ export const n4Lesson49: Lesson = {
   id: 'lesson-49',
   number: 49,
   title: {
-    en: 'Respectful language',
-    vi: 'Kính ngữ tôn trọng'
+    en: 'The president is arriving soon',
+    vi: 'Giám đốc sắp tới nơi ạ'
   },
   focus: {
     en: 'Honor actions of others with passive-form sonkeigo, おV-ます-stem になる, special honorific verbs, and お/ご 〜 ください plus お/ご prefixes.',
@@ -246,7 +246,7 @@ export const n4Lesson49: Lesson = {
       kana: 'ヒト',
       partOfSpeech: 'noun',
       romaji: 'hito',
-      meaning: { en: 'human (scientific term)', vi: 'người' }
+      meaning: { en: 'human (scientific term)', vi: 'con người, loài người (khoa học)' }
     },
     {
       kana: 'じゅしょうします',

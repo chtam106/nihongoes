@@ -5,8 +5,8 @@ export const n5Lesson1: Lesson = {
   id: 'lesson-1',
   number: 1,
   title: {
-    en: 'Introductions',
-    vi: 'Giới thiệu bản thân'
+    en: 'I am Tanaka',
+    vi: 'Tôi là Tanaka'
   },
   focus: {
     en: 'Introduce yourself and others: state nationality, job, and affiliation with は, です, も, and の.',
@@ -261,7 +261,7 @@ export const n5Lesson1: Lesson = {
       kana: 'いいえ',
       partOfSpeech: 'interjection',
       romaji: 'iie',
-      meaning: { en: 'no', vi: 'không' }
+      meaning: { en: 'no', vi: 'không, không phải' }
     }
   ],
   phrases: [

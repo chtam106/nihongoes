@@ -5,8 +5,8 @@ export const n4Lesson37: Lesson = {
   id: 'lesson-37',
   number: 37,
   title: {
-    en: 'Passive voice',
-    vi: 'Thể bị động'
+    en: 'I got scolded by the teacher',
+    vi: 'Tôi bị thầy mắng'
   },
   focus: {
     en: 'Use passive for actions received, things done to you, events without a named agent, materials with から/で, and location relations with 中/外/上/下/前/後/右/左.',
@@ -76,7 +76,7 @@ export const n4Lesson37: Lesson = {
       partOfSpeech: 'verb',
       kanji: '踏みます',
       romaji: 'fumimasu',
-      meaning: { en: 'to step on', vi: 'dẫm' },
+      meaning: { en: 'to step on', vi: 'dẫm, giẫm lên' },
       ruby: [{ base: '踏', reading: 'ふ' }]
     },
     {

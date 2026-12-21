@@ -5,8 +5,8 @@ export const n5Lesson15: Lesson = {
   id: 'lesson-15',
   number: 15,
   title: {
-    en: 'How is your family?',
-    vi: 'Gia đình anh thế nào?'
+    en: 'May I take a photo here?',
+    vi: 'Tôi chụp ảnh ở đây được không?'
   },
   focus: {
     en: 'Ask permission with 〜ても いいですか, express prohibition with 〜ては いけません, and describe states and occupations with 〜ています.',

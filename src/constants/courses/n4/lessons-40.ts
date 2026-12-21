@@ -5,8 +5,8 @@ export const n4Lesson40: Lesson = {
   id: 'lesson-40',
   number: 40,
   title: {
-    en: 'Embedded questions and trying things',
-    vi: 'Câu hỏi lồng nhau và thử làm'
+    en: 'I will try asking the staff',
+    vi: 'Tôi thử hỏi nhân viên xem sao'
   },
   focus: {
     en: 'Embed questions with か/かどうか, try actions with てみます, nominalize adjectives with ～さ, and wonder softly with ～かな.',
@@ -65,7 +65,7 @@ export const n4Lesson40: Lesson = {
       partOfSpeech: 'verb',
       kanji: '到着します',
       romaji: 'tōchaku shimasu',
-      meaning: { en: 'to arrive', vi: 'đến' },
+      meaning: { en: 'to arrive', vi: 'đến nơi, tới nơi' },
       ruby: [
         { base: '到', reading: 'とう' },
         { base: '着', reading: 'ちゃく' }
@@ -334,7 +334,7 @@ export const n4Lesson40: Lesson = {
       kana: '～グラム',
       partOfSpeech: 'suffix',
       romaji: '~guramu',
-      meaning: { en: 'gram', vi: 'gam' }
+      meaning: { en: 'gram', vi: 'gam (đơn vị khối lượng)' }
     },
     {
       kana: '～いじょう',

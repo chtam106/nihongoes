@@ -5,8 +5,8 @@ export const n5Lesson12: Lesson = {
   id: 'lesson-12',
   number: 12,
   title: {
-    en: 'Past tense and comparisons',
-    vi: 'Quá khứ và so sánh'
+    en: 'Which is faster, train or bus?',
+    vi: 'Tàu hay xe buýt nhanh hơn?'
   },
   focus: {
     en: 'Talk about the past with でした and 〜かったです, compare two things with より and どちら, and pick the best with いちばん.',

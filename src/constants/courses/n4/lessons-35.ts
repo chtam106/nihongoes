@@ -5,8 +5,8 @@ export const n4Lesson35: Lesson = {
   id: 'lesson-35',
   number: 35,
   title: {
-    en: 'When and if',
-    vi: 'Khi và nếu'
+    en: 'The more you practice, the better',
+    vi: 'Càng luyện tập càng giỏi'
   },
   focus: {
     en: 'Make conditions with the ば form, pick up a topic with N なら, ask what to do with question word + V-ば いいですか, and say "the more..., the more..." with ～ば ～ほど.',
@@ -106,7 +106,7 @@ export const n4Lesson35: Lesson = {
       partOfSpeech: 'noun',
       kanji: '港',
       romaji: 'minato',
-      meaning: { en: 'port, harbor', vi: 'cảng' },
+      meaning: { en: 'port, harbor', vi: 'bến cảng, hải cảng' },
       ruby: [{ base: '港', reading: 'みなと' }]
     },
     {

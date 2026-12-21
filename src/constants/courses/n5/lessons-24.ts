@@ -5,8 +5,8 @@ export const n5Lesson24: Lesson = {
   id: 'lesson-24',
   number: 24,
   title: {
-    en: 'Giving and receiving favors',
-    vi: 'Cho, nhận và giúp đỡ'
+    en: 'A friend carried my bag for me',
+    vi: 'Một người bạn đã xách túi giúp tôi'
   },
   focus: {
     en: 'Express giving and receiving with 〜てあげます, 〜てもらいます, and 〜てくれます, and say who did something to a thing with N1 は N2 が V.',

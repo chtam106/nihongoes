@@ -5,8 +5,8 @@ export const n5Lesson3: Lesson = {
   id: 'lesson-3',
   number: 3,
   title: {
-    en: 'Places & shopping',
-    vi: 'Nơi chốn & mua sắm'
+    en: 'Where is the restroom?',
+    vi: 'Nhà vệ sinh ở đâu?'
   },
   focus: {
     en: 'Point out places with ここ/そこ/あそこ, ask where things are, and talk about prices.',

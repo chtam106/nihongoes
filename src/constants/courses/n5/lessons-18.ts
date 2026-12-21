@@ -6,8 +6,8 @@ export const n5Lesson18: Lesson = {
   id: 'lesson-18',
   number: 18,
   title: {
-    en: 'What you can do',
-    vi: 'Có thể làm gì'
+    en: 'Can you swim?',
+    vi: 'Bạn có biết bơi không?'
   },
   focus: {
     en: 'Use the dictionary form, express ability with 〜ことができます, talk about hobbies, and say "before" with 〜まえに.',
@@ -1731,7 +1731,7 @@ export const n5Lesson18: Lesson = {
           partOfSpeech: 'verb',
           kanji: '振る',
           romaji: 'furu',
-          meaning: { en: 'to wave, to shake', vi: 'vẫy' },
+          meaning: { en: 'to wave, to shake', vi: 'vẫy (tay), lắc' },
           ruby: [{ base: '振', reading: 'ふ' }]
         },
         {
