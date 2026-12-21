@@ -5,8 +5,8 @@ export const n5Lesson21: Lesson = {
   id: 'lesson-21',
   number: 21,
   title: {
-    en: 'What do you think?',
-    vi: 'Anh nghĩ sao?'
+    en: 'I think it will rain tomorrow',
+    vi: 'Tôi nghĩ ngày mai trời sẽ mưa'
   },
   focus: {
     en: 'Share opinions with 〜と思います, report speech with 〜と言います, and seek agreement with 〜でしょう.',
@@ -35,7 +35,7 @@ export const n5Lesson21: Lesson = {
       meaningPartOfSpeech: { vi: 'adjective' },
       kanji: '足ります',
       romaji: 'tarimasu',
-      meaning: { en: 'to be enough, to be sufficient', vi: 'đủ' },
+      meaning: { en: 'to be enough, to be sufficient', vi: 'đủ, đủ dùng' },
       ruby: [{ base: '足', reading: 'た' }]
     },
     {

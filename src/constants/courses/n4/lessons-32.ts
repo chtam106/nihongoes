@@ -5,8 +5,8 @@ export const n4Lesson32: Lesson = {
   id: 'lesson-32',
   number: 32,
   title: {
-    en: 'Advice and guessing',
-    vi: 'Lời khuyên và suy đoán'
+    en: 'You had better go to bed early',
+    vi: 'Bạn nên đi ngủ sớm'
   },
   focus: {
     en: 'Give advice with 〜ほうがいいです, guess outcomes with 〜でしょう and 〜かもしれません, offer to act with 〜ましょう, and set limits with quantifier + で.',
@@ -148,7 +148,7 @@ export const n4Lesson32: Lesson = {
       partOfSpeech: 'adjective',
       kanji: '十分 [な]',
       romaji: 'jūbun [na]',
-      meaning: { en: 'enough', vi: 'đủ' },
+      meaning: { en: 'enough', vi: 'đầy đủ, đủ' },
       ruby: [
         { base: '十', reading: 'じゅう' },
         { base: '分', reading: 'ぶん' }
@@ -339,7 +339,7 @@ export const n4Lesson32: Lesson = {
       partOfSpeech: 'adverb',
       kanji: '遅く',
       romaji: 'osoku',
-      meaning: { en: 'late', vi: 'muộn' },
+      meaning: { en: 'late', vi: 'muộn, trễ' },
       ruby: [{ base: '遅', reading: 'おそ' }]
     },
     {

@@ -5,8 +5,8 @@ export const n4Lesson50: Lesson = {
   id: 'lesson-50',
   number: 50,
   title: {
-    en: 'Humble language',
-    vi: 'Kính ngữ khiêm nhường'
+    en: 'Allow me to carry your bag',
+    vi: 'Để tôi xách giúp túi cho ạ'
   },
   focus: {
     en: 'Lower your own actions with お/ご 〜 します, special humble verbs, and kenjougo II forms such as 参る and 申す.',

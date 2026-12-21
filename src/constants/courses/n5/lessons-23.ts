@@ -5,8 +5,8 @@ export const n5Lesson23: Lesson = {
   id: 'lesson-23',
   number: 23,
   title: {
-    en: 'When and if',
-    vi: 'Khi nào và nếu'
+    en: 'Press this button and the door opens',
+    vi: 'Bấm nút này là cửa mở'
   },
   focus: {
     en: 'Describe when something happens with 〜とき, express natural results with と, and use movement verbs with を and が.',

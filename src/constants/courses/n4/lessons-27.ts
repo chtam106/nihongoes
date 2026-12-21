@@ -5,8 +5,8 @@ export const n4Lesson27: Lesson = {
   id: 'lesson-27',
   number: 27,
   title: {
-    en: 'Can and cannot',
-    vi: 'Có thể và không thể'
+    en: 'I can speak a little Japanese',
+    vi: 'Tôi nói được một chút tiếng Nhật'
   },
   focus: {
     en: 'Express ability with potential verbs, natural perception with 見えます/聞こえます, and limits with しか.',
@@ -104,7 +104,7 @@ export const n4Lesson27: Lesson = {
       partOfSpeech: 'noun',
       kanji: '波',
       romaji: 'nami',
-      meaning: { en: 'wave', vi: 'sóng' },
+      meaning: { en: 'wave', vi: 'sóng (biển, nước)' },
       ruby: [{ base: '波', reading: 'なみ' }]
     },
     {
@@ -200,7 +200,7 @@ export const n4Lesson27: Lesson = {
       partOfSpeech: 'determiner',
       meaningPartOfSpeech: { vi: 'adjective' },
       romaji: 'hoka no',
-      meaning: { en: 'other', vi: 'khác' }
+      meaning: { en: 'other', vi: 'khác (cái khác, người khác)' }
     },
     {
       kana: 'はっきり',
@@ -241,7 +241,7 @@ export const n4Lesson27: Lesson = {
       partOfSpeech: 'verb',
       kanji: '建てます',
       romaji: 'tatemasu',
-      meaning: { en: 'to build', vi: 'xây' },
+      meaning: { en: 'to build', vi: 'xây dựng, xây (nhà)' },
       ruby: [{ base: '建', reading: 'た' }]
     },
     {

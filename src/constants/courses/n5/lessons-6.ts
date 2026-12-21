@@ -5,8 +5,8 @@ export const n5Lesson6: Lesson = {
   id: 'lesson-6',
   number: 6,
   title: {
-    en: 'Everyday actions',
-    vi: 'Hành động hằng ngày'
+    en: "Won't you go with me?",
+    vi: 'Cùng đi với tôi nhé?'
   },
   focus: {
     en: 'Mark what you act on with を, say where with で, and invite with ませんか / ましょう.',
@@ -256,7 +256,7 @@ export const n5Lesson6: Lesson = {
       partOfSpeech: 'noun',
       kanji: '手紙',
       romaji: 'tegami',
-      meaning: { en: 'letter', vi: 'thư' },
+      meaning: { en: 'letter', vi: 'lá thư' },
       ruby: [
         { base: '手', reading: 'て' },
         { base: '紙', reading: 'がみ' }
@@ -273,7 +273,7 @@ export const n5Lesson6: Lesson = {
       partOfSpeech: 'noun',
       kanji: '写真',
       romaji: 'shashin',
-      meaning: { en: 'photograph', vi: 'ảnh' },
+      meaning: { en: 'photograph', vi: 'ảnh chụp' },
       ruby: [
         { base: '写', reading: 'しゃ' },
         { base: '真', reading: 'しん' }
@@ -1818,7 +1818,7 @@ export const n5Lesson6: Lesson = {
           kana: 'ぶどう',
           partOfSpeech: 'noun',
           romaji: 'budō',
-          meaning: { en: 'grapes', vi: 'nho' }
+          meaning: { en: 'grapes', vi: 'quả nho' }
         },
         {
           kana: 'なし',
@@ -1836,13 +1836,13 @@ export const n5Lesson6: Lesson = {
           kana: 'みかん',
           partOfSpeech: 'noun',
           romaji: 'mikan',
-          meaning: { en: 'mandarin orange', vi: 'quýt' }
+          meaning: { en: 'mandarin orange', vi: 'quả quýt' }
         },
         {
           kana: 'りんご',
           partOfSpeech: 'noun',
           romaji: 'ringo',
-          meaning: { en: 'apple', vi: 'táo' }
+          meaning: { en: 'apple', vi: 'quả táo' }
         },
         {
           kana: 'バナナ',

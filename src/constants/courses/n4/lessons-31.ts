@@ -5,8 +5,8 @@ export const n4Lesson31: Lesson = {
   id: 'lesson-31',
   number: 31,
   title: {
-    en: 'Plans and intentions',
-    vi: 'Dự định và ý định'
+    en: 'I plan to visit Tokyo next year',
+    vi: 'Năm sau tôi định đi đến Tokyo'
   },
   focus: {
     en: 'Suggest casually with the volitional form, express ongoing plans with 〜と思っています and つもりです, state schedules with 予定です, and say something is not done yet with まだ〜ていません.',

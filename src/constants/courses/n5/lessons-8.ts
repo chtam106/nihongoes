@@ -5,8 +5,8 @@ export const n5Lesson8: Lesson = {
   id: 'lesson-8',
   number: 8,
   title: {
-    en: 'Describing things',
-    vi: 'Miêu tả sự vật'
+    en: 'Kyoto is quiet and beautiful',
+    vi: 'Kyoto yên tĩnh và đẹp'
   },
   focus: {
     en: 'Describe people and things with い-adjectives and な-adjectives, and ask impressions with どう and どんな.',
@@ -148,7 +148,7 @@ export const n5Lesson8: Lesson = {
       partOfSpeech: 'adjective',
       kanji: '悪い',
       romaji: 'warui',
-      meaning: { en: 'bad', vi: 'xấu' },
+      meaning: { en: 'bad', vi: 'xấu, tệ' },
       ruby: [{ base: '悪', reading: 'わる' }]
     },
     {
@@ -1795,7 +1795,7 @@ export const n5Lesson8: Lesson = {
           partOfSpeech: 'adjective',
           kanji: '濃い',
           romaji: 'koi',
-          meaning: { en: 'strong, thick (flavor)', vi: 'đậm' },
+          meaning: { en: 'strong, thick (flavor)', vi: 'đậm (vị)' },
           ruby: [{ base: '濃', reading: 'こ' }]
         },
         {
@@ -1803,7 +1803,7 @@ export const n5Lesson8: Lesson = {
           partOfSpeech: 'adjective',
           kanji: '薄い',
           romaji: 'usui',
-          meaning: { en: 'weak, thin (flavor)', vi: 'nhạt' },
+          meaning: { en: 'weak, thin (flavor)', vi: 'nhạt (vị)' },
           ruby: [{ base: '薄', reading: 'うす' }]
         }
       ]

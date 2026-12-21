@@ -5,8 +5,8 @@ export const n4Lesson46: Lesson = {
   id: 'lesson-46',
   number: 46,
   title: {
-    en: 'About to, just finished, and ought to be',
-    vi: 'Sắp làm, vừa xong và chắc là'
+    en: 'I just got home',
+    vi: 'Tôi vừa mới về đến nhà'
   },
   focus: {
     en: 'Say something is about to happen, in progress, or just finished with V ところです, that it just happened with V-た ばかり, and that something is expected with はずです.',
@@ -78,7 +78,7 @@ export const n4Lesson46: Lesson = {
       partOfSpeech: 'verb',
       kanji: '焼きます',
       romaji: 'yakimasu',
-      meaning: { en: 'to bake, to grill, to roast', vi: 'nướng' },
+      meaning: { en: 'to bake, to grill, to roast', vi: 'nướng, quay, đốt' },
       ruby: [{ base: '焼', reading: 'や' }]
     },
     {

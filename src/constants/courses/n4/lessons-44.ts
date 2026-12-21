@@ -5,8 +5,8 @@ export const n4Lesson44: Lesson = {
   id: 'lesson-44',
   number: 44,
   title: {
-    en: 'Overdoing and easy or hard',
-    vi: 'Làm quá và dễ hay khó'
+    en: 'I ate too much cake',
+    vi: 'Tôi ăn nhiều bánh quá'
   },
   focus: {
     en: 'Say something is excessive with 〜すぎます, describe ease or difficulty with 〜やすい/にくい, change something with Nを Adj く/に します, and state a choice with Nに します.',
@@ -58,7 +58,7 @@ export const n4Lesson44: Lesson = {
       partOfSpeech: 'verb',
       kanji: '滑ります',
       romaji: 'suberimasu',
-      meaning: { en: 'to slip', vi: 'trượt' },
+      meaning: { en: 'to slip', vi: 'bị trượt, trượt chân' },
       ruby: [{ base: '滑', reading: 'すべ' }]
     },
     {

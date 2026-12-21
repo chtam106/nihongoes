@@ -5,8 +5,8 @@ export const n4Lesson34: Lesson = {
   id: 'lesson-34',
   number: 34,
   title: {
-    en: 'Following instructions',
-    vi: 'Làm theo hướng dẫn'
+    en: 'Do it just as I showed you',
+    vi: 'Làm theo đúng như tôi đã chỉ'
   },
   focus: {
     en: 'Follow steps with 〜とおりに, sequence actions with 〜あとで, combine actions with V-て, and choose alternatives with V-ないで.',
@@ -357,7 +357,7 @@ export const n4Lesson34: Lesson = {
       kana: '～グラム',
       partOfSpeech: 'suffix',
       romaji: '~guramu',
-      meaning: { en: '-gram', vi: 'gam' }
+      meaning: { en: '-gram', vi: 'gam (đơn vị khối lượng)' }
     },
     {
       kana: '～こ',
@@ -1169,7 +1169,7 @@ export const n4Lesson34: Lesson = {
           partOfSpeech: 'verb',
           kanji: '揚げる',
           romaji: 'ageru',
-          meaning: { en: 'to deep-fry', vi: 'chiên' },
+          meaning: { en: 'to deep-fry', vi: 'chiên ngập dầu, rán' },
           ruby: [{ base: '揚', reading: 'あ' }]
         },
         {
@@ -1191,7 +1191,7 @@ export const n4Lesson34: Lesson = {
           partOfSpeech: 'verb',
           kanji: '蒸す',
           romaji: 'musu',
-          meaning: { en: 'to steam', vi: 'hấp' },
+          meaning: { en: 'to steam', vi: 'hấp (đồ ăn)' },
           ruby: [{ base: '蒸', reading: 'む' }]
         },
         {

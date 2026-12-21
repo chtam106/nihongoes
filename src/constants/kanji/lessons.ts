@@ -18487,7 +18487,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '要', reading: 'い' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: { en: 'to need, to require', vi: 'cần' }
+            meaning: { en: 'to need, to require', vi: 'cần, cần thiết' }
           }
         ]
       },
@@ -29493,7 +29493,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '石', reading: 'せっ' },
               { text: '灰', reading: 'かい' }
             ],
-            meaning: { en: 'lime (mineral)', vi: 'vôi' }
+            meaning: { en: 'lime (mineral)', vi: 'vôi (khoáng chất)' }
           },
           {
             parts: [
@@ -44091,7 +44091,7 @@ export const kanken3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '酵', reading: 'こう' },
               { text: '素', reading: 'そ' }
             ],
-            meaning: { en: 'enzyme', vi: 'enzym' }
+            meaning: { en: 'enzyme', vi: 'enzym (men)' }
           }
         ]
       },
@@ -54433,7 +54433,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '炎', reading: 'えん' },
               { text: '症', reading: 'しょう' }
             ],
-            meaning: { en: 'inflammation', vi: 'viêm' }
+            meaning: { en: 'inflammation', vi: 'chứng viêm, viêm' }
           },
           {
             parts: [
@@ -56387,7 +56387,7 @@ export const kankenPre2Lessons: KanjiLesson[] = withSequentialNumbers([
         examples: [
           {
             parts: [{ text: '朕', reading: 'ちん' }],
-            meaning: { en: 'We (the Emperor)', vi: 'trẫm' }
+            meaning: { en: 'We (the Emperor)', vi: 'trẫm (vua tự xưng)' }
           },
           {
             parts: [
@@ -68802,7 +68802,7 @@ export const kanken2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '曽', reading: 'そう' },
               { text: '孫', reading: 'そん' }
             ],
-            meaning: { en: 'great-grandchild', vi: 'chắt' }
+            meaning: { en: 'great-grandchild', vi: 'chắt (con của cháu)' }
           }
         ]
       },

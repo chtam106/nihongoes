@@ -5,8 +5,8 @@ export const n4Lesson45: Lesson = {
   id: 'lesson-45',
   number: 45,
   title: {
-    en: 'In case and although',
-    vi: 'Trong trường hợp và mặc dù'
+    en: 'Even though I studied, I forgot',
+    vi: 'Học rồi mà vẫn quên'
   },
   focus: {
     en: 'Give instructions for a situation with 〜場合は and express contrast between expectation and result with 〜のに.',
@@ -25,7 +25,7 @@ export const n4Lesson45: Lesson = {
       kana: 'キャンセルします',
       partOfSpeech: 'verb',
       romaji: 'kyanseru shimasu',
-      meaning: { en: 'to cancel', vi: 'hủy' }
+      meaning: { en: 'to cancel', vi: 'hủy bỏ' }
     },
     {
       kana: 'しらせます',

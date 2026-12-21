@@ -5,8 +5,8 @@ export const n4Lesson48: Lesson = {
   id: 'lesson-48',
   number: 48,
   title: {
-    en: 'Making someone do and asking permission',
-    vi: 'Sai khiến và xin phép'
+    en: 'Could you let me take a day off?',
+    vi: 'Cho phép tôi nghỉ một hôm nhé?'
   },
   focus: {
     en: 'Make or let someone act with V-させる, mark the causee with を or に, and ask permission with V-させて いただけませんか.',
