@@ -462,6 +462,29 @@ export const n5Lesson9: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'わたしは イタリア{料|りょう}{理|り}',
+          answer: 'が',
+          after: ' {好|す}きです。',
+          distractors: ['を', 'に', 'で'],
+          meaning: { en: 'I like Italian food.', vi: 'Tôi thích món Ý.' }
+        },
+        {
+          before: 'わたしは {日|に}{本|ほん}{語|ご}',
+          answer: 'が',
+          after: ' わかります。',
+          distractors: ['を', 'に', 'で'],
+          meaning: { en: 'I understand Japanese.', vi: 'Tôi hiểu tiếng Nhật.' }
+        },
+        {
+          before: 'カリナさんは {絵|え}',
+          answer: 'が',
+          after: ' {上|じょう}{手|ず}です。',
+          distractors: ['を', 'に', 'で'],
+          meaning: { en: 'Karina is good at painting.', vi: 'Chị Karina vẽ giỏi.' }
+        }
+      ],
       highlights: ['が', 'あります', 'わかります', '好き', '嫌い', '上手', '下手', 'です'],
       title: {
         en: 'Object marker が with certain verbs and adjectives',
@@ -523,6 +546,36 @@ export const n5Lesson9: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '',
+          answer: 'どんな',
+          after: ' スポーツが {好|す}きですか。',
+          distractors: ['どう', 'どれ', 'どこ'],
+          meaning: {
+            en: 'What kind of sports do you like?',
+            vi: 'Bạn thích những môn thể thao nào?'
+          }
+        },
+        {
+          before: 'どんな {音|おん}{楽|がく}',
+          answer: 'が',
+          after: ' {好|す}きですか。',
+          distractors: ['を', 'に', 'で'],
+          meaning: { en: 'What kind of music do you like?', vi: 'Bạn thích loại nhạc nào?' }
+        },
+        {
+          before:
+            '「どんな {料|りょう}{理|り}が {好|す}きですか。」「{日|に}{本|ほん}{料|りょう}{理|り}が ',
+          answer: '{好|す}きです',
+          after: '。」',
+          distractors: ['{嫌|きら}いです', '{好|す}きじゃ ありません', '{上|じょう}{手|ず}です'],
+          meaning: {
+            en: 'What kind of food do you like? - I like Japanese food.',
+            vi: 'Bạn thích món ăn nào? - Tôi thích món Nhật.'
+          }
+        }
+      ],
       highlights: ['どんな', 'が', '好き', 'です', 'か'],
       title: { en: 'What kind of ~ do you like?', vi: 'Thích loại ~ nào?' },
       explanation: {
@@ -572,6 +625,32 @@ export const n5Lesson9: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{英|えい}{語|ご}が ',
+          answer: 'よく',
+          after: ' わかります。',
+          distractors: ['あまり', '{全|ぜん}{然|ぜん}', 'たくさん'],
+          meaning: { en: 'I understand English well.', vi: 'Tôi hiểu tiếng Anh rõ.' }
+        },
+        {
+          before: '{英|えい}{語|ご}が ',
+          answer: '{全|ぜん}{然|ぜん}',
+          after: ' わかりません。',
+          distractors: ['よく', '{少|すこ}し', 'たくさん'],
+          meaning: {
+            en: "I don't understand English at all.",
+            vi: 'Tôi hoàn toàn không hiểu tiếng Anh.'
+          }
+        },
+        {
+          before: 'お{金|かね}が ',
+          answer: 'たくさん',
+          after: ' あります。',
+          distractors: ['あまり', '{全|ぜん}{然|ぜん}', 'よく'],
+          meaning: { en: 'I have a lot of money.', vi: 'Tôi có nhiều tiền.' }
+        }
+      ],
       highlights: ['よく', 'だいたい', 'たくさん', '少し', 'あまり', '全然'],
       title: { en: 'Degree and quantity adverbs', vi: 'Phó từ mức độ và số lượng' },
       explanation: {
@@ -613,6 +692,39 @@ export const n5Lesson9: Lesson = {
           meaning: {
             en: "I have something to do, so I'll go home early. (direct, personal reason)",
             vi: 'Tôi có việc nên sẽ về sớm. (nêu lý do trực tiếp, chủ quan)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{時|じ}{間|かん}が ありません',
+          answer: 'から',
+          after: '、{新|しん}{聞|ぶん}を {読|よ}みません。',
+          distractors: ['が', 'と', 'も'],
+          meaning: {
+            en: "I don't read the newspaper because I have no time.",
+            vi: 'Vì không có thời gian nên tôi không đọc báo.'
+          }
+        },
+        {
+          before: '{用|よう}{事|じ}が あります',
+          answer: 'から',
+          after: '、{早|はや}く {帰|かえ}ります。',
+          distractors: ['が', 'と', 'も'],
+          meaning: {
+            en: 'I am going home early because I have something to do.',
+            vi: 'Vì có việc bận nên tôi về sớm.'
+          }
+        },
+        {
+          before:
+            '「{毎|まい}{朝|あさ} {新|しん}{聞|ぶん}を {読|よ}みますか。」「いいえ、{読|よ}みません。{時|じ}{間|かん}が ありません',
+          answer: 'から',
+          after: '。」',
+          distractors: ['が', 'ね', 'よ'],
+          meaning: {
+            en: "Do you read the newspaper every morning? - No, I don't. Because I have no time.",
+            vi: 'Sáng nào bạn cũng đọc báo à? - Không, tôi không đọc. Vì không có thời gian.'
           }
         }
       ],
@@ -669,6 +781,39 @@ export const n5Lesson9: Lesson = {
           meaning: {
             en: 'Because I had something to do. (answer to "Why didn\'t you come yesterday?")',
             vi: 'Vì tôi có việc bận. (trả lời câu "Sao hôm qua bạn không đến?")'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '',
+          answer: 'どうして',
+          after: ' {朝|あさ} {新|しん}{聞|ぶん}を {読|よ}みませんか。',
+          distractors: ['どう', 'どんな', 'どこ'],
+          meaning: {
+            en: "Why don't you read the newspaper in the morning?",
+            vi: 'Tại sao buổi sáng bạn không đọc báo?'
+          }
+        },
+        {
+          before: '「きょうは {早|はや}く {帰|かえ}ります。」「',
+          answer: 'どうして',
+          after: 'ですか。」',
+          distractors: ['どう', 'どこ', 'いつ'],
+          meaning: {
+            en: "I'm going home early today. - Why?",
+            vi: 'Hôm nay tôi về sớm. - Tại sao vậy?'
+          }
+        },
+        {
+          before:
+            '「どうして {早|はや}く {帰|かえ}りますか。」「{子|こ}どもの {誕|たん}{生|じょう}{日|び}です',
+          answer: 'から',
+          after: '。」',
+          distractors: ['が', 'ね', 'と'],
+          meaning: {
+            en: "Why are you going home early? - Because it's my child's birthday.",
+            vi: 'Tại sao bạn về sớm? - Vì hôm nay là sinh nhật con tôi.'
           }
         }
       ],

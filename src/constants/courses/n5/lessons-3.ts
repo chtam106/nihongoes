@@ -351,6 +351,38 @@ export const n5Lesson3: Lesson = {
         }
       ],
       highlights: [['ここ', 'そこ', 'あそこ'], ['こちら', 'そちら', 'あちら'], 'は', 'です'],
+      clozes: [
+        {
+          before: '',
+          answer: 'ここ',
+          after: 'は {教|きょう}{室|しつ}です。',
+          distractors: ['そこ', 'あそこ', 'これ'],
+          meaning: {
+            en: 'This place is the classroom. (where the speaker is)',
+            vi: 'Đây là phòng học. (chỗ người nói đang đứng)'
+          }
+        },
+        {
+          before: '',
+          answer: 'あそこ',
+          after: 'は {食|しょく}{堂|どう}です。',
+          distractors: ['ここ', 'そこ', 'あれ'],
+          meaning: {
+            en: 'Over there is the cafeteria. (far from both)',
+            vi: 'Chỗ kia là nhà ăn. (xa cả hai người)'
+          }
+        },
+        {
+          before: 'エレベーターは ',
+          answer: 'こちら',
+          after: 'です。',
+          distractors: ['そちら', 'あちら', 'これ'],
+          meaning: {
+            en: 'The elevator is this way. (polite)',
+            vi: 'Thang máy ở phía này ạ. (nói lịch sự)'
+          }
+        }
+      ],
       title: {
         en: 'ここ / そこ / あそこ / こちら / そちら / あちら',
         vi: 'ここ / そこ / あそこ / こちら / そちら / あちら'
@@ -387,6 +419,29 @@ export const n5Lesson3: Lesson = {
         }
       ],
       highlights: ['は', 'です'],
+      clozes: [
+        {
+          before: 'お{手|て}{洗|あら}い',
+          answer: 'は',
+          after: ' あそこです。',
+          distractors: ['も', 'の', 'と'],
+          meaning: { en: 'The restroom is over there.', vi: 'Nhà vệ sinh ở đằng kia.' }
+        },
+        {
+          before: '{電|でん}{話|わ}',
+          answer: 'は',
+          after: ' 2{階|かい}です。',
+          distractors: ['も', 'の', 'と'],
+          meaning: { en: 'The phone is on the second floor.', vi: 'Điện thoại ở tầng 2.' }
+        },
+        {
+          before: '{山|やま}{田|だ}さん',
+          answer: 'は',
+          after: ' {事|じ}{務|む}{所|しょ}です。',
+          distractors: ['も', 'の', 'と'],
+          meaning: { en: 'Mr. Yamada is in the office.', vi: 'Anh Yamada đang ở văn phòng.' }
+        }
+      ],
       title: { en: 'Noun + です for location', vi: 'Danh từ は です (địa điểm)' },
       explanation: {
         en: 'N は Place です: N is at Place. The thing or person comes first with は, the place goes before です. It answers どこですか.',
@@ -437,6 +492,32 @@ export const n5Lesson3: Lesson = {
         }
       ],
       highlights: [['どこ', 'どちら'], 'は', 'です', 'か'],
+      clozes: [
+        {
+          before: 'お{手|て}{洗|あら}いは ',
+          answer: 'どこ',
+          after: 'ですか。',
+          distractors: ['だれ', '{何|なん}', 'いくら'],
+          meaning: { en: 'Where is the restroom?', vi: 'Nhà vệ sinh ở đâu?' }
+        },
+        {
+          before: 'エレベーターは ',
+          answer: 'どちら',
+          after: 'ですか。',
+          distractors: ['だれ', '{何|なん}', 'いくら'],
+          meaning: {
+            en: 'Which way is the elevator? (polite)',
+            vi: 'Thang máy ở phía nào ạ? (hỏi lịch sự)'
+          }
+        },
+        {
+          before: '{会|かい}{議|ぎ}{室|しつ}は ',
+          answer: 'どこ',
+          after: 'ですか。',
+          distractors: ['だれ', '{何|なん}', 'いくら'],
+          meaning: { en: 'Where is the meeting room?', vi: 'Phòng họp ở đâu?' }
+        }
+      ],
       title: { en: 'どこ / どちら (questions)', vi: 'どこ / どちら (câu hỏi)' },
       explanation: {
         en: 'どこ asks where a place or thing is. どちら is more polite and can ask direction or location. When asking the name of a school, company, or similar organization, use どこ or どちら instead of なん.',
@@ -485,6 +566,32 @@ export const n5Lesson3: Lesson = {
         }
       ],
       highlights: ['どこ', 'の', 'です'],
+      clozes: [
+        {
+          before: 'これは ',
+          answer: 'どこの',
+          after: ' コンピューターですか。',
+          distractors: ['だれの', '{何|なん}の', 'どこ'],
+          meaning: {
+            en: 'Which company is this computer from?',
+            vi: 'Máy tính này là của hãng nào?'
+          }
+        },
+        {
+          before: 'それは ',
+          answer: 'どこの',
+          after: ' {車|くるま}ですか。',
+          distractors: ['だれの', '{何|なん}の', 'どこ'],
+          meaning: { en: 'Which country is that car from?', vi: 'Xe đó là xe của nước nào?' }
+        },
+        {
+          before: 'これは ',
+          answer: 'どこの',
+          after: ' ワインですか。',
+          distractors: ['だれの', '{何|なん}の', 'どこ'],
+          meaning: { en: 'Which country is this wine from?', vi: 'Đây là rượu vang của nước nào?' }
+        }
+      ],
       title: { en: 'Where it is from (どこの)', vi: 'Xuất xứ (どこの)' },
       explanation: {
         en: 'When N1 is a country or company and N2 is a product, の links the maker or origin to the item. どこの asks which country or company it is from.',
@@ -537,6 +644,29 @@ export const n5Lesson3: Lesson = {
         }
       ],
       highlights: ['お', 'どちら', 'です', 'か'],
+      clozes: [
+        {
+          before: '',
+          answer: 'お',
+          after: '{国|くに}は どちらですか。',
+          distractors: ['ご', 'の', 'も'],
+          meaning: { en: 'Which country are you from?', vi: 'Anh/chị đến từ nước nào ạ?' }
+        },
+        {
+          before: '',
+          answer: 'お',
+          after: '{手|て}{洗|あら}いは あそこです。',
+          distractors: ['ご', 'の', 'も'],
+          meaning: { en: 'The restroom is over there.', vi: 'Nhà vệ sinh ở đằng kia.' }
+        },
+        {
+          before: '',
+          answer: 'お',
+          after: '{国|くに}は アメリカですか。',
+          distractors: ['ご', 'の', 'も'],
+          meaning: { en: 'Are you from America?', vi: 'Anh/chị là người Mỹ phải không ạ?' }
+        }
+      ],
       title: { en: 'Honorific prefix お', vi: 'Tiền tố lịch sự お' },
       explanation: {
         en: 'Add お before a word related to the listener or a third person to show respect.',

@@ -375,6 +375,38 @@ export const n5Lesson2: Lesson = {
         }
       ],
       highlights: [['これ', 'それ', 'あれ'], 'は', 'です'],
+      clozes: [
+        {
+          before: '',
+          answer: 'これ',
+          after: 'は {辞|じ}{書|しょ}です。',
+          distractors: ['それ', 'あれ', 'この'],
+          meaning: {
+            en: 'This is a dictionary. (near the speaker)',
+            vi: 'Đây là từ điển. (vật ở gần người nói)'
+          }
+        },
+        {
+          before: '',
+          answer: 'それ',
+          after: 'は {私|わたし}の {傘|かさ}です。',
+          distractors: ['これ', 'あれ', 'その'],
+          meaning: {
+            en: 'That is my umbrella. (near the listener)',
+            vi: 'Cái đó là ô của tôi. (vật ở gần người nghe)'
+          }
+        },
+        {
+          before: '',
+          answer: 'あれ',
+          after: 'は {時|と}{計|けい}です。',
+          distractors: ['これ', 'それ', 'あの'],
+          meaning: {
+            en: 'That over there is a clock. (far from both)',
+            vi: 'Cái kia là đồng hồ. (vật ở xa cả hai người)'
+          }
+        }
+      ],
       title: {
         en: 'これ / それ / あれ (this / that / that over there)',
         vi: 'これ / それ / あれ (cái này / cái đó / cái kia)'
@@ -407,6 +439,29 @@ export const n5Lesson2: Lesson = {
         }
       ],
       highlights: [['この', 'その', 'あの']],
+      clozes: [
+        {
+          before: '',
+          answer: 'この',
+          after: ' かばんは {私|わたし}のです。',
+          distractors: ['その', 'あの', 'これ'],
+          meaning: { en: 'This bag is mine.', vi: 'Cái cặp này là của tôi.' }
+        },
+        {
+          before: '',
+          answer: 'その',
+          after: ' {時|と}{計|けい}は {日|に}{本|ほん}のです。',
+          distractors: ['この', 'あの', 'それ'],
+          meaning: { en: 'That watch is a Japanese one.', vi: 'Cái đồng hồ đó là hàng Nhật.' }
+        },
+        {
+          before: '',
+          answer: 'あの',
+          after: ' {人|ひと}は だれですか。',
+          distractors: ['この', 'その', 'あれ'],
+          meaning: { en: 'Who is that person over there?', vi: 'Người kia là ai?' }
+        }
+      ],
       title: { en: 'この / その / あの + noun', vi: 'この / その / あの + danh từ' },
       explanation: {
         en: 'Unlike これ/それ/あれ, these always come right before a noun: この{本|ほん} = "this book". Never say これ{本|ほん}.',
@@ -437,6 +492,32 @@ export const n5Lesson2: Lesson = {
         }
       ],
       highlights: ['の'],
+      clozes: [
+        {
+          before: 'これは {私|わたし}',
+          answer: 'の',
+          after: ' {本|ほん}です。',
+          distractors: ['は', 'も', 'と'],
+          meaning: { en: 'This is my book.', vi: 'Đây là sách của tôi.' }
+        },
+        {
+          before: 'それは {日|に}{本|ほん}{語|ご}',
+          answer: 'の',
+          after: ' {雑|ざっ}{誌|し}です。',
+          distractors: ['は', 'も', 'と'],
+          meaning: {
+            en: 'That is a Japanese-language magazine.',
+            vi: 'Cái đó là tạp chí tiếng Nhật.'
+          }
+        },
+        {
+          before: 'あれは だれ',
+          answer: 'の',
+          after: ' {傘|かさ}ですか。',
+          distractors: ['は', 'も', 'と'],
+          meaning: { en: 'Whose umbrella is that over there?', vi: 'Cái ô kia là của ai?' }
+        }
+      ],
       title: { en: 'の (possession / content)', vi: 'の (sở hữu / nội dung)' },
       explanation: {
         en: 'の links two nouns to show an owner ("my book") or the content/type ("Japanese book"). Once the thing is clear, の can stand in for it: {山|やま}{田|だ}さんのです = "Yamada\'s". Use this only for things, not for people.',
@@ -487,6 +568,29 @@ export const n5Lesson2: Lesson = {
       ],
 
       highlights: ['は', '何', 'です', 'か'],
+      clozes: [
+        {
+          before: 'これは ',
+          answer: '{何|なん}',
+          after: 'ですか。',
+          distractors: ['だれ', 'どなた', '{何|なん}{歳|さい}'],
+          meaning: { en: 'What is this?', vi: 'Đây là cái gì?' }
+        },
+        {
+          before: 'あれは ',
+          answer: '{何|なん}',
+          after: 'の {雑|ざっ}{誌|し}ですか。',
+          distractors: ['だれ', 'どなた', 'おいくつ'],
+          meaning: { en: 'What kind of magazine is that?', vi: 'Cái kia là tạp chí về gì?' }
+        },
+        {
+          before: 'お{名|な}{前|まえ}は ',
+          answer: '{何|なん}',
+          after: 'ですか。',
+          distractors: ['だれ', 'どなた', 'おいくつ'],
+          meaning: { en: 'What is your name?', vi: 'Tên của bạn là gì?' }
+        }
+      ],
       title: { en: 'Asking "what is it?" with {何|なん}', vi: 'Hỏi "là cái gì?" với {何|なん}' },
 
       explanation: {
@@ -556,6 +660,38 @@ export const n5Lesson2: Lesson = {
       ],
 
       highlights: ['はい', 'そうです', 'いいえ', '違います'],
+      clozes: [
+        {
+          before: '「それは {辞|じ}{書|しょ}ですか。」「はい、',
+          answer: 'そうです',
+          after: '。」',
+          distractors: ['{違|ちが}います', 'そうですか', 'じゃありません'],
+          meaning: {
+            en: 'Is that a dictionary? - Yes, it is.',
+            vi: 'Đó là từ điển phải không? - Vâng, đúng vậy.'
+          }
+        },
+        {
+          before: '「これは シャープペンシルですか。」「いいえ、',
+          answer: '{違|ちが}います',
+          after: '。ボールペンです。」',
+          distractors: ['そうです', 'そうですか', 'ですか'],
+          meaning: {
+            en: 'Is this a mechanical pencil? - No, it is not. It is a ballpoint pen.',
+            vi: 'Đây là bút chì bấm phải không? - Không, không phải. Là bút bi.'
+          }
+        },
+        {
+          before: '「これは あなたの {鍵|かぎ}ですか。」「はい、',
+          answer: 'そうです',
+          after: '。」',
+          distractors: ['{違|ちが}います', 'そうですか', 'ですか'],
+          meaning: {
+            en: 'Is this your key? - Yes, it is.',
+            vi: 'Đây là chìa khóa của bạn phải không? - Vâng, đúng vậy.'
+          }
+        }
+      ],
       title: { en: 'Yes and no for a noun sentence', vi: 'Trả lời có/không cho câu danh từ' },
       explanation: {
         en: 'Answer a noun yes/no question with はい、そうです. For "no", そうではありません is uncommon; say {違|ちが}います, or give the right noun.',
@@ -612,6 +748,35 @@ export const n5Lesson2: Lesson = {
         }
       ],
       highlights: ['か', 'か'],
+      clozes: [
+        {
+          before: 'これは {本|ほん}です',
+          answer: 'か',
+          after: '、{雑|ざっ}{誌|し}ですか。',
+          distractors: ['ね', 'よ', 'と'],
+          meaning: { en: 'Is this a book or a magazine?', vi: 'Đây là sách hay tạp chí?' }
+        },
+        {
+          before: 'それは ボールペンです',
+          answer: 'か',
+          after: '、シャープペンシルですか。',
+          distractors: ['ね', 'よ', 'と'],
+          meaning: {
+            en: 'Is that a ballpoint pen or a mechanical pencil?',
+            vi: 'Cái đó là bút bi hay bút chì bấm?'
+          }
+        },
+        {
+          before: 'あの{人|ひと}は {先|せん}{生|せい}です',
+          answer: 'か',
+          after: '、{学|がく}{生|せい}ですか。',
+          distractors: ['ね', 'よ', 'と'],
+          meaning: {
+            en: 'Is that person a teacher or a student?',
+            vi: 'Người kia là giáo viên hay sinh viên?'
+          }
+        }
+      ],
       title: { en: 'Choosing between two options', vi: 'Chọn một trong hai' },
       explanation: {
         en: 'Line up two questions with か to make the listener pick one.',
@@ -649,6 +814,32 @@ export const n5Lesson2: Lesson = {
         }
       ],
       highlights: ['お'],
+      clozes: [
+        {
+          before: 'これは ',
+          answer: 'お',
+          after: '{土|み}{産|やげ}です。',
+          distractors: ['ご', 'の', 'も'],
+          meaning: { en: 'This is a souvenir.', vi: 'Đây là quà đặc sản.' }
+        },
+        {
+          before: '',
+          answer: 'お',
+          after: '{名|な}{前|まえ}は {何|なん}ですか。',
+          distractors: ['ご', 'の', 'も'],
+          meaning: { en: 'What is your name?', vi: 'Tên của bạn là gì?' }
+        },
+        {
+          before: 'これは {山|やま}{田|だ}さんの ',
+          answer: 'お',
+          after: '{土|み}{産|やげ}です。',
+          distractors: ['ご', 'の', 'も'],
+          meaning: {
+            en: "This is Mr. Yamada's souvenir.",
+            vi: 'Đây là quà đặc sản của anh Yamada.'
+          }
+        }
+      ],
       title: { en: 'Polite prefix お', vi: 'Tiền tố lịch sự お' },
       explanation: {
         en: 'お before a noun adds politeness, as in お{土|み}{産|やげ}.',
@@ -671,6 +862,39 @@ export const n5Lesson2: Lesson = {
         }
       ],
       highlights: ['そう', 'です', 'か'],
+      clozes: [
+        {
+          before: '「この {傘|かさ}は {山|やま}{田|だ}さんのです。」「',
+          answer: 'そうですか',
+          after: '。」',
+          distractors: ['そうです', '{違|ちが}います', 'ですか'],
+          meaning: {
+            en: "This umbrella is Mr. Yamada's. - I see.",
+            vi: 'Cái ô này là của anh Yamada. - Vậy à.'
+          }
+        },
+        {
+          before:
+            '「あの{人|ひと}は {先|せん}{生|せい}じゃありません。{学|がく}{生|せい}です。」「',
+          answer: 'そうですか',
+          after: '。」',
+          distractors: ['そうです', '{違|ちが}います', 'ですか'],
+          meaning: {
+            en: 'That person is not a teacher. A student. - Oh, I see.',
+            vi: 'Người kia không phải là giáo viên. Là sinh viên. - Thế à.'
+          }
+        },
+        {
+          before: '「これは {日|に}{本|ほん}の チョコレートです。」「あ、',
+          answer: 'そうですか',
+          after: '。」',
+          distractors: ['そうです', '{違|ちが}います', 'ですか'],
+          meaning: {
+            en: 'This is Japanese chocolate. - Oh, I see.',
+            vi: 'Đây là sô-cô-la của Nhật. - À, vậy à.'
+          }
+        }
+      ],
       title: { en: 'Acknowledging new information', vi: 'Xác nhận thông tin mới' },
       explanation: {
         en: 'そうですか shows you heard something new and understood it. Say it with a falling tone.',

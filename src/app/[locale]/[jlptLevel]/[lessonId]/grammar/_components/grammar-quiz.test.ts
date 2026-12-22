@@ -68,25 +68,25 @@ describe('createGrammarSession', () => {
     ).toBe(true);
   });
 
-  it('attaches furigana to movement-verb options such as 帰ります', () => {
+  it('attaches furigana to written verb choices such as 行きません', () => {
     const lesson5 = getCourse('n5').lessons.find((item) => item.id === 'lesson-5')!;
     const session = createGrammarSession(lesson5, 'en');
-    const kaerimasu: { ruby?: { base: string; reading: string }[] }[] = [];
+    const ikimasen: { ruby?: { base: string; reading: string }[] }[] = [];
 
     for (let i = 0; i < session.total; i += 1) {
       const question = session.next();
 
       for (const option of question.options) {
-        if (option.label === '帰ります') {
-          kaerimasu.push(option);
+        if (option.label === '行きません') {
+          ikimasen.push(option);
         }
       }
     }
 
-    expect(kaerimasu.length).toBeGreaterThan(0);
+    expect(ikimasen.length).toBeGreaterThan(0);
     expect(
-      kaerimasu.every((option) =>
-        option.ruby?.some((segment) => segment.base === '帰' && segment.reading === 'かえ')
+      ikimasen.every((option) =>
+        option.ruby?.some((segment) => segment.base === '行' && segment.reading === 'い')
       )
     ).toBe(true);
   });
@@ -215,5 +215,58 @@ describe('createGrammarSession', () => {
     }
 
     expect(missing).toEqual([]);
+  });
+});
+
+describe('written grammar quiz questions (clozes)', () => {
+  const lessonsWithClozes = (['n5', 'n4'] as const).flatMap((level) =>
+    getCourse(level)
+      .lessons.filter((item) => item.grammar.some((point) => point.clozes))
+      .map((item) => ({ item, level }))
+  );
+
+  it('gives every grammar point of such a lesson exactly three questions', () => {
+    expect(lessonsWithClozes.length).toBeGreaterThan(0);
+    for (const { item } of lessonsWithClozes) {
+      for (const point of item.grammar) {
+        expect(point.clozes?.length, `${item.id} ${point.pattern}`).toBe(3);
+      }
+    }
+  });
+
+  it('offers three distinct wrong choices, none equal to the answer', () => {
+    for (const { item } of lessonsWithClozes) {
+      for (const point of item.grammar) {
+        for (const cloze of point.clozes ?? []) {
+          const label = `${item.id} ${cloze.before}[${cloze.answer}]${cloze.after}`;
+
+          expect(cloze.distractors.length, label).toBe(3);
+          expect(new Set([cloze.answer, ...cloze.distractors]).size, label).toBe(4);
+          expect(cloze.meaning.en && cloze.meaning.vi, label).toBeTruthy();
+        }
+      }
+    }
+  });
+
+  it('asks every written question once, with the answer among four choices', () => {
+    for (const { item, level } of lessonsWithClozes) {
+      const session = createGrammarSession(item, 'vi', level);
+      const expected = item.grammar.reduce((sum, point) => sum + (point.clozes?.length ?? 0), 0);
+
+      expect(session.total).toBe(expected);
+      const seen = new Set<string>();
+      for (let index = 0; index < session.total; index += 1) {
+        const question = session.next();
+        seen.add(question.fullText + question.answer);
+        expect(question.options).toHaveLength(4);
+        expect(question.options.filter((option) => option.id === question.correctId)).toHaveLength(
+          1
+        );
+        expect(question.options.find((option) => option.id === question.correctId)!.label).toBe(
+          question.answer
+        );
+      }
+      expect(seen.size).toBe(expected);
+    }
   });
 });

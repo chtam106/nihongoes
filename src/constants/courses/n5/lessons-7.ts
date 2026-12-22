@@ -393,6 +393,29 @@ export const n5Lesson7: Lesson = {
           meaning: { en: 'What do you eat this with?', vi: 'Bạn ăn món này bằng gì?' }
         }
       ],
+      clozes: [
+        {
+          before: 'はし',
+          answer: 'で',
+          after: ' {食|た}べます。',
+          distractors: ['を', 'に', 'と'],
+          meaning: { en: 'I eat with chopsticks.', vi: 'Tôi ăn bằng đũa.' }
+        },
+        {
+          before: '{日|に}{本|ほん}{語|ご}',
+          answer: 'で',
+          after: ' メールを {書|か}きます。',
+          distractors: ['を', 'に', 'と'],
+          meaning: { en: 'I write emails in Japanese.', vi: 'Tôi viết email bằng tiếng Nhật.' }
+        },
+        {
+          before: 'はさみ',
+          answer: 'で',
+          after: ' {紙|かみ}を {切|き}ります。',
+          distractors: ['を', 'に', 'と'],
+          meaning: { en: 'I cut paper with scissors.', vi: 'Tôi cắt giấy bằng kéo.' }
+        }
+      ],
       highlights: ['で'],
       title: { en: 'Tool or method (で)', vi: 'Công cụ hoặc cách thức (で)' },
       explanation: {
@@ -453,6 +476,38 @@ export const n5Lesson7: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '「ありがとう」は {英|えい}{語|ご}',
+          answer: 'で',
+          after: ' {何|なん}ですか。',
+          distractors: ['に', 'を', 'と'],
+          meaning: {
+            en: 'How do you say "arigatou" in English?',
+            vi: '"Arigatou" tiếng Anh là gì?'
+          }
+        },
+        {
+          before: '「Thank you」は {日|に}{本|ほん}{語|ご}で ',
+          answer: '{何|なん}',
+          after: 'ですか。',
+          distractors: ['だれ', 'どこ', 'いつ'],
+          meaning: {
+            en: 'How do you say "thank you" in Japanese?',
+            vi: '"Thank you" tiếng Nhật là gì?'
+          }
+        },
+        {
+          before: '「すみません」',
+          answer: 'は',
+          after: ' {英|えい}{語|ご}で {何|なん}ですか。',
+          distractors: ['を', 'に', 'で'],
+          meaning: {
+            en: 'How do you say "sumimasen" in English?',
+            vi: '"Sumimasen" tiếng Anh là gì?'
+          }
+        }
+      ],
       highlights: ['は', 'で', '何', 'です', 'か'],
       title: { en: 'Asking for a translation', vi: 'Hỏi cách nói ở tiếng khác' },
       explanation: {
@@ -501,6 +556,29 @@ export const n5Lesson7: Lesson = {
           meaning: { en: 'I gave my mother flowers.', vi: 'Tôi đã tặng hoa cho mẹ.' }
         }
       ],
+      clozes: [
+        {
+          before: '{山|やま}{田|だ}さんに {花|はな}を ',
+          answer: 'あげました',
+          after: '。',
+          distractors: ['もらいました', 'あげます', 'あげませんでした'],
+          meaning: { en: 'I gave Mr. Yamada flowers.', vi: 'Tôi đã tặng hoa cho anh Yamada.' }
+        },
+        {
+          before: '{山|やま}{田|だ}さん',
+          answer: 'に',
+          after: ' プレゼントを あげました。',
+          distractors: ['を', 'で', 'と'],
+          meaning: { en: 'I gave Mr. Yamada a present.', vi: 'Tôi đã tặng quà cho anh Yamada.' }
+        },
+        {
+          before: 'リンさんに {本|ほん}を ',
+          answer: '{貸|か}しました',
+          after: '。',
+          distractors: ['{借|か}りました', '{貸|か}します', '{借|か}ります'],
+          meaning: { en: 'I lent Ms. Lin a book.', vi: 'Tôi đã cho chị Lin mượn sách.' }
+        }
+      ],
       highlights: ['に', 'を', ['あげます', 'あげました', '貸しました', '教えます']],
       title: { en: 'Giving to someone (に)', vi: 'Cho ai đó (に)' },
       explanation: {
@@ -541,6 +619,32 @@ export const n5Lesson7: Lesson = {
           meaning: {
             en: 'I got a dictionary from my school.',
             vi: 'Tôi đã nhận được từ nhà trường một cuốn từ điển.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{山|やま}{田|だ}さんに {花|はな}を ',
+          answer: 'もらいました',
+          after: '。',
+          distractors: ['あげました', 'もらいます', 'もらいませんでした'],
+          meaning: { en: 'I got flowers from Mr. Yamada.', vi: 'Tôi đã nhận hoa từ anh Yamada.' }
+        },
+        {
+          before: '{銀|ぎん}{行|こう}',
+          answer: 'から',
+          after: ' お{金|かね}を {借|か}りました。',
+          distractors: ['で', 'を', 'と'],
+          meaning: { en: 'I borrowed money from the bank.', vi: 'Tôi đã vay tiền từ ngân hàng.' }
+        },
+        {
+          before: '{先|せん}{生|せい}に {日|に}{本|ほん}{語|ご}を ',
+          answer: '{習|なら}います',
+          after: '。',
+          distractors: ['{教|おし}えます', '{習|なら}いました', '{教|おし}えました'],
+          meaning: {
+            en: 'I learn Japanese from my teacher.',
+            vi: 'Tôi học tiếng Nhật với thầy giáo.'
           }
         }
       ],
@@ -608,6 +712,32 @@ export const n5Lesson7: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'もう {荷|に}{物|もつ}を {送|おく}り',
+          answer: 'ました',
+          after: '。',
+          distractors: ['ます', 'ません', 'ませんでした'],
+          meaning: { en: 'I have already sent the luggage.', vi: 'Tôi đã gửi hành lý rồi.' }
+        },
+        {
+          before: '',
+          answer: 'もう',
+          after: ' {昼|ひる}ごはんを {食|た}べました。',
+          distractors: ['まだ', 'いつも', '{時|とき}{々|どき}'],
+          meaning: { en: 'I have already had lunch.', vi: 'Tôi đã ăn trưa rồi.' }
+        },
+        {
+          before: '「もう {切|きっ}{符|ぷ}を {買|か}いましたか。」「いいえ、',
+          answer: 'まだ',
+          after: 'です。」',
+          distractors: ['もう', 'いつも', '{時|とき}{々|どき}'],
+          meaning: {
+            en: 'Have you bought the ticket yet? - No, not yet.',
+            vi: 'Bạn đã mua vé chưa? - Chưa, tôi vẫn chưa mua.'
+          }
+        }
+      ],
       highlights: ['もう', 'ました'],
       title: { en: 'Already done (もう)', vi: 'Đã làm rồi (もう)' },
       explanation: {
@@ -654,6 +784,38 @@ export const n5Lesson7: Lesson = {
           meaning: {
             en: 'Would you like some coffee? (polite offer)',
             vi: 'Bạn có muốn uống cà phê không? (mời một cách lịch sự)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'この スプーン',
+          answer: 'は',
+          after: ' すてきですね。',
+          distractors: ['を', 'に', 'で'],
+          meaning: {
+            en: 'This spoon is lovely. (the full sentence, no particle dropped)',
+            vi: 'Cái thìa này đẹp nhỉ. (câu đầy đủ, không lược trợ từ)'
+          }
+        },
+        {
+          before: 'お{茶|ちゃ}',
+          answer: 'は',
+          after: ' いかがですか。',
+          distractors: ['を', 'に', 'で'],
+          meaning: {
+            en: 'Would you like some tea? (the full sentence, no particle dropped)',
+            vi: 'Anh/chị dùng trà nhé? (câu đầy đủ, không lược trợ từ)'
+          }
+        },
+        {
+          before: '{年|ねん}{賀|が}{状|じょう}',
+          answer: 'を',
+          after: ' {書|か}きますか。',
+          distractors: ['が', 'に', 'で'],
+          meaning: {
+            en: "Do you write New Year's cards? (the full sentence, no particle dropped)",
+            vi: 'Bạn có viết thiếp mừng năm mới không? (câu đầy đủ, không lược trợ từ)'
           }
         }
       ],
