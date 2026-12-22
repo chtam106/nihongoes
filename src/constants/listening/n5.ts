@@ -1123,5 +1123,544 @@ export const N5_LISTENING: ListeningExercise[] = [
         answer: 2
       }
     ]
+  },
+  {
+    id: 'kyoto-trip',
+    kind: 'dialogue',
+    title: { en: 'A trip to Kyoto', vi: 'Chuyến đi Kyoto' },
+    intro: {
+      en: 'Back at work after the holidays, Wang tells Suzuki about his trip to Kyoto.',
+      vi: 'Sau kỳ nghỉ, Wang kể cho đồng nghiệp Suzuki nghe về chuyến đi Kyoto.'
+    },
+    speakers: [
+      { id: 'suzuki', name: '{鈴|すず}{木|き}', gender: 'female', voice: 46 },
+      { id: 'wang', name: 'ワン', gender: 'male', voice: 51 }
+    ],
+    lines: [
+      {
+        speakerId: 'suzuki',
+        ja: 'ワンさん、お{休|やす}みは どうでしたか。',
+        translation: { en: 'Wang, how was your holiday?', vi: 'Anh Wang, kỳ nghỉ của anh thế nào?' }
+      },
+      {
+        speakerId: 'wang',
+        ja: 'とても たのしかったです。かぞくと きょうとへ {行|い}きました。',
+        translation: {
+          en: 'It was a lot of fun. I went to Kyoto with my family.',
+          vi: 'Vui lắm. Tôi đã đi Kyoto cùng gia đình.'
+        }
+      },
+      {
+        speakerId: 'suzuki',
+        ja: 'いいですね。{何|なん}で {行|い}きましたか。',
+        translation: { en: 'Nice. How did you get there?', vi: 'Thích thế. Anh đi bằng gì?' }
+      },
+      {
+        speakerId: 'wang',
+        ja: 'しんかんせんで {行|い}きました。{東|とう}{京|きょう}から {二|に}{時|じ}{間|かん}ぐらいでした。',
+        translation: {
+          en: 'By shinkansen. It took about two hours from Tokyo.',
+          vi: 'Tôi đi bằng tàu shinkansen. Từ Tokyo mất khoảng 2 tiếng.'
+        }
+      },
+      {
+        speakerId: 'suzuki',
+        ja: 'きょうとは いい {天|てん}{気|き}でしたか。',
+        translation: { en: 'Was the weather good in Kyoto?', vi: 'Ở Kyoto trời có đẹp không?' }
+      },
+      {
+        speakerId: 'wang',
+        ja: '{一|いち}{日|にち}{目|め}は {雨|あめ}でしたが、{二|ふつ}{日|か}{目|め}は とても いい {天|てん}{気|き}でした。',
+        translation: {
+          en: 'It rained on the first day, but the second day was really fine.',
+          vi: 'Ngày đầu trời mưa, nhưng ngày thứ hai thì trời rất đẹp.'
+        }
+      },
+      {
+        speakerId: 'suzuki',
+        ja: 'どこへ {行|い}きましたか。',
+        translation: { en: 'Where did you go?', vi: 'Anh đã đi những đâu?' }
+      },
+      {
+        speakerId: 'wang',
+        ja: '{雨|あめ}の {日|ひ}は はくぶつかんへ {行|い}きました。つぎの {日|ひ}は おてらを {三|みっ}つ {見|み}ました。',
+        translation: {
+          en: 'On the rainy day we went to a museum. The next day we saw three temples.',
+          vi: 'Hôm mưa thì chúng tôi đi bảo tàng. Hôm sau thì đi xem ba ngôi chùa.'
+        }
+      },
+      {
+        speakerId: 'wang',
+        ja: 'きんかくじが いちばん きれいでした。',
+        translation: {
+          en: 'Kinkaku-ji was the most beautiful.',
+          vi: 'Chùa Vàng Kinkaku-ji là đẹp nhất.'
+        }
+      },
+      {
+        speakerId: 'suzuki',
+        ja: 'たべものは どうでしたか。',
+        translation: { en: 'How was the food?', vi: 'Đồ ăn thì sao?' }
+      },
+      {
+        speakerId: 'wang',
+        ja: 'とうふの りょうりを {食|た}べました。ちょっと {高|たか}かったですが、とても おいしかったです。',
+        translation: {
+          en: 'We had a tofu dish. It was a little expensive, but very good.',
+          vi: 'Chúng tôi đã ăn món đậu phụ. Hơi đắt một chút nhưng rất ngon.'
+        }
+      },
+      {
+        speakerId: 'suzuki',
+        ja: 'おみやげは {買|か}いましたか。',
+        translation: { en: 'Did you buy any souvenirs?', vi: 'Anh có mua quà không?' }
+      },
+      {
+        speakerId: 'wang',
+        ja: 'はい、おかしを {買|か}いました。これ、どうぞ。',
+        translation: {
+          en: 'Yes, I bought some sweets. Here, these are for you.',
+          vi: 'Có, tôi mua bánh kẹo. Đây, tặng chị.'
+        }
+      },
+      {
+        speakerId: 'suzuki',
+        ja: 'わあ、ありがとうございます。',
+        translation: { en: 'Oh, thank you so much.', vi: 'Ôi, cảm ơn anh nhiều.' }
+      },
+      {
+        speakerId: 'suzuki',
+        ja: 'じつは、わたしも {来|らい}{月|げつ} {友|とも}だちと きょうとへ {行|い}きます。',
+        translation: {
+          en: 'Actually, I am going to Kyoto with friends next month too.',
+          vi: 'Thật ra tháng sau tôi cũng đi Kyoto với bạn bè.'
+        }
+      },
+      {
+        speakerId: 'wang',
+        ja: 'そうですか。おてらは {朝|あさ} はやく {行|い}って ください。{人|ひと}が すくないですから。',
+        translation: {
+          en: 'Really? Go to the temples early in the morning. There are fewer people then.',
+          vi: 'Vậy à. Chị nên đến chùa vào sáng sớm nhé. Lúc đó ít người.'
+        }
+      },
+      {
+        speakerId: 'suzuki',
+        ja: 'わかりました。ありがとうございます。',
+        translation: { en: 'Got it. Thank you.', vi: 'Tôi hiểu rồi. Cảm ơn anh.' }
+      }
+    ],
+    questions: [
+      {
+        id: 'kyoto-trip-1',
+        prompt: 'ワンさんは だれと きょうとへ {行|い}きましたか。',
+        choices: ['ひとりで', 'かぞくと', '{友|とも}だちと', '{鈴|すず}{木|き}さんと'],
+        answer: 1
+      },
+      {
+        id: 'kyoto-trip-2',
+        prompt: 'ワンさんは {何|なん}で きょうとへ {行|い}きましたか。',
+        choices: ['バスで', 'しんかんせんで', 'ひこうきで', 'くるまで'],
+        answer: 1
+      },
+      {
+        id: 'kyoto-trip-3',
+        prompt: '{雨|あめ}の {日|ひ}に どこへ {行|い}きましたか。',
+        choices: ['おてら', 'はくぶつかん', 'デパート', 'こうえん'],
+        answer: 1
+      },
+      {
+        id: 'kyoto-trip-4',
+        prompt: 'とうふの りょうりは どうでしたか。',
+        choices: [
+          'やすくて おいしかったです。',
+          '{高|たか}くて おいしくなかったです。',
+          '{高|たか}かったですが、おいしかったです。',
+          'やすかったですが、おいしくなかったです。'
+        ],
+        answer: 2
+      },
+      {
+        id: 'kyoto-trip-5',
+        prompt: 'ワンさんは おてらに いつ {行|い}くのが いいと {言|い}いましたか。',
+        choices: ['{朝|あさ} はやく', 'ひるごはんの あと', 'ゆうがた', '{雨|あめ}の {日|ひ}'],
+        answer: 0
+      }
+    ]
+  },
+  {
+    id: 'umbrella-story',
+    kind: 'story',
+    title: { en: 'The borrowed umbrella', vi: 'Chiếc ô cho mượn' },
+    intro: {
+      en: 'A short story: Maria is caught in the rain without an umbrella, and an old man helps her.',
+      vi: 'Một câu chuyện ngắn: Maria gặp mưa mà không mang ô, và một ông cụ đã giúp cô.'
+    },
+    speakers: [
+      { id: 'narrator', name: 'ナレーター', gender: 'female', voice: 31 },
+      { id: 'maria', name: 'マリア', gender: 'female', voice: 54 },
+      { id: 'grandpa', name: 'おじいさん', gender: 'male', voice: 42 }
+    ],
+    lines: [
+      {
+        speakerId: 'narrator',
+        ja: 'マリアさんは {大|だい}{学|がく}の {学|がく}{生|せい}です。',
+        translation: {
+          en: 'Maria is a university student.',
+          vi: 'Maria là sinh viên đại học.'
+        }
+      },
+      {
+        speakerId: 'narrator',
+        ja: 'きのうの {朝|あさ}は とても いい {天|てん}{気|き}でした。',
+        translation: {
+          en: 'Yesterday morning the weather was very fine.',
+          vi: 'Sáng hôm qua trời rất đẹp.'
+        }
+      },
+      {
+        speakerId: 'narrator',
+        ja: 'マリアさんは かさを {持|も}たないで、うちを {出|で}ました。',
+        translation: {
+          en: 'Maria left home without taking an umbrella.',
+          vi: 'Maria ra khỏi nhà mà không mang theo ô.'
+        }
+      },
+      {
+        speakerId: 'narrator',
+        ja: 'でも、{午|ご}{後|ご} {三|さん}{時|じ}ごろ、{雨|あめ}が {降|ふ}りはじめました。',
+        translation: {
+          en: 'But at around three in the afternoon, it started to rain.',
+          vi: 'Nhưng khoảng 3 giờ chiều thì trời bắt đầu mưa.'
+        }
+      },
+      {
+        speakerId: 'narrator',
+        ja: '{学|がっ}{校|こう}の あと、マリアさんは {駅|えき}の {前|まえ}で こまって いました。',
+        translation: {
+          en: 'After school, Maria was standing in front of the station, not knowing what to do.',
+          vi: 'Tan học, Maria đứng trước nhà ga, không biết phải làm sao.'
+        }
+      },
+      {
+        speakerId: 'maria',
+        ja: 'どうしよう。かさが ない……。',
+        translation: {
+          en: 'What do I do? I have no umbrella...',
+          vi: 'Làm sao bây giờ. Mình không có ô...'
+        }
+      },
+      {
+        speakerId: 'narrator',
+        ja: 'その とき、となりに いた おじいさんが {言|い}いました。',
+        translation: {
+          en: 'Just then, an old man standing next to her spoke.',
+          vi: 'Đúng lúc đó, một ông cụ đứng bên cạnh lên tiếng.'
+        }
+      },
+      {
+        speakerId: 'grandpa',
+        ja: 'これ、どうぞ。わたしは かさを {二|に}{本|ほん} {持|も}って いますから。',
+        translation: {
+          en: 'Here, take this. I have two umbrellas.',
+          vi: 'Cháu cầm cái này đi. Ông có hai cái ô mà.'
+        }
+      },
+      {
+        speakerId: 'maria',
+        ja: 'えっ、いいんですか。ありがとうございます。あした かえします。',
+        translation: {
+          en: 'Oh, are you sure? Thank you very much. I will give it back tomorrow.',
+          vi: 'Ơ, thật ạ? Cháu cảm ơn ông nhiều. Mai cháu sẽ trả lại ạ.'
+        }
+      },
+      {
+        speakerId: 'grandpa',
+        ja: 'いいですよ。わたしは {毎|まい}{朝|あさ}、{駅|えき}の {前|まえ}の きっさてんに いますから。',
+        translation: {
+          en: 'That is fine. I am at the coffee shop in front of the station every morning.',
+          vi: 'Được thôi. Sáng nào ông cũng ở quán cà phê trước nhà ga.'
+        }
+      },
+      {
+        speakerId: 'narrator',
+        ja: 'つぎの {日|ひ}の {朝|あさ}、マリアさんは かさと クッキーを {持|も}って、きっさてんへ {行|い}きました。',
+        translation: {
+          en: 'The next morning, Maria went to the coffee shop with the umbrella and some cookies.',
+          vi: 'Sáng hôm sau, Maria mang chiếc ô và ít bánh quy đến quán cà phê.'
+        }
+      },
+      {
+        speakerId: 'narrator',
+        ja: 'おじいさんは まどの ちかくで コーヒーを {飲|の}んで いました。',
+        translation: {
+          en: 'The old man was drinking coffee near the window.',
+          vi: 'Ông cụ đang ngồi uống cà phê gần cửa sổ.'
+        }
+      },
+      {
+        speakerId: 'maria',
+        ja: 'きのうは ほんとうに ありがとうございました。これ、わたしが {作|つく}った クッキーです。',
+        translation: {
+          en: 'Thank you so much for yesterday. These are cookies I made.',
+          vi: 'Cảm ơn ông nhiều vì chuyện hôm qua ạ. Đây là bánh quy cháu tự làm.'
+        }
+      },
+      {
+        speakerId: 'grandpa',
+        ja: 'わあ、ありがとう。いっしょに {食|た}べましょう。',
+        translation: {
+          en: 'Oh, thank you. Let us eat them together.',
+          vi: 'Ồ, cảm ơn cháu. Mình cùng ăn nhé.'
+        }
+      },
+      {
+        speakerId: 'narrator',
+        ja: 'ふたりは いっしょに コーヒーを {飲|の}んで、クッキーを {食|た}べました。',
+        translation: {
+          en: 'The two of them drank coffee and ate the cookies together.',
+          vi: 'Hai người cùng uống cà phê và ăn bánh quy.'
+        }
+      },
+      {
+        speakerId: 'narrator',
+        ja: 'それから、マリアさんは {毎|まい}{週|しゅう} {土|ど}{曜|よう}{日|び}に その きっさてんへ {行|い}きます。',
+        translation: {
+          en: 'Since then, Maria goes to that coffee shop every Saturday.',
+          vi: 'Từ đó, thứ Bảy nào Maria cũng đến quán cà phê ấy.'
+        }
+      },
+      {
+        speakerId: 'narrator',
+        ja: 'そして、おじいさんと {日|に}{本|ほん}{語|ご}で いろいろ {話|はな}します。',
+        translation: {
+          en: 'And she talks with the old man about all sorts of things in Japanese.',
+          vi: 'Cô trò chuyện với ông cụ đủ thứ chuyện bằng tiếng Nhật.'
+        }
+      },
+      {
+        speakerId: 'narrator',
+        ja: '{今|いま}、おじいさんは マリアさんの いい {友|とも}だちです。',
+        translation: {
+          en: 'Now the old man is a good friend of Maria.',
+          vi: 'Giờ đây, ông cụ là một người bạn thân của Maria.'
+        }
+      }
+    ],
+    questions: [
+      {
+        id: 'umbrella-story-1',
+        prompt: 'きのうの {朝|あさ}、マリアさんは どうして かさを {持|も}って いきませんでしたか。',
+        choices: [
+          'いい {天|てん}{気|き}だったから',
+          'かさが こわれて いたから',
+          'いそいで いたから',
+          'かさを なくしたから'
+        ],
+        answer: 0
+      },
+      {
+        id: 'umbrella-story-2',
+        prompt: '{雨|あめ}が {降|ふ}った とき、マリアさんは どこに いましたか。',
+        choices: ['{学|がっ}{校|こう}の {中|なか}', '{駅|えき}の {前|まえ}', 'きっさてん', 'うち'],
+        answer: 1
+      },
+      {
+        id: 'umbrella-story-3',
+        prompt: 'おじいさんは どうして マリアさんに かさを かしましたか。',
+        choices: [
+          'かさを {二|に}{本|ほん} {持|も}って いたから',
+          'マリアさんの {友|とも}だちだったから',
+          '{雨|あめ}が やんだから',
+          'うちが {近|ちか}かったから'
+        ],
+        answer: 0
+      },
+      {
+        id: 'umbrella-story-4',
+        prompt: 'つぎの {日|ひ}、マリアさんは きっさてんへ {何|なに}を {持|も}って いきましたか。',
+        choices: ['かさと クッキー', 'かさと コーヒー', 'かさだけ', 'クッキーだけ'],
+        answer: 0
+      },
+      {
+        id: 'umbrella-story-5',
+        prompt: 'マリアさんは {今|いま}、{毎|まい}{週|しゅう} {何|なに}を しますか。',
+        choices: [
+          '{土|ど}{曜|よう}{日|び}に きっさてんへ {行|い}きます。',
+          '{毎|まい}{朝|あさ} {駅|えき}で かさを かします。',
+          '{日|に}{曜|よう}{日|び}に クッキーを {売|う}ります。',
+          '{毎|まい}{日|にち} コーヒーを {作|つく}ります。'
+        ],
+        answer: 0
+      }
+    ]
+  },
+  {
+    id: 'store-announcement',
+    kind: 'announcement',
+    title: { en: 'A department store announcement', vi: 'Thông báo ở cửa hàng bách hóa' },
+    intro: {
+      en: 'An announcement over the speakers of Sakura Department Store on a Saturday.',
+      vi: 'Thông báo trên loa của cửa hàng bách hóa Sakura vào một ngày thứ Bảy.'
+    },
+    speakers: [{ id: 'announcer', name: 'アナウンス', gender: 'female', voice: 10 }],
+    lines: [
+      {
+        speakerId: 'announcer',
+        ja: 'みなさま、こんにちは。さくらデパートへ ようこそ。',
+        translation: {
+          en: 'Hello, everyone. Welcome to Sakura Department Store.',
+          vi: 'Xin chào quý khách. Chào mừng quý khách đến với cửa hàng bách hóa Sakura.'
+        }
+      },
+      {
+        speakerId: 'announcer',
+        ja: 'きょうは {土|ど}{曜|よう}{日|び}ですから、いろいろな ものが {安|やす}いです。',
+        translation: {
+          en: 'Today is Saturday, so many things are cheap.',
+          vi: 'Hôm nay là thứ Bảy nên nhiều món hàng đang giảm giá.'
+        }
+      },
+      {
+        speakerId: 'announcer',
+        ja: '{一|いっ}{階|かい}の くつは、きょう ぜんぶ {千|せん}{円|えん}です。',
+        translation: {
+          en: 'All shoes on the first floor are 1,000 yen today.',
+          vi: 'Hôm nay toàn bộ giày ở tầng 1 đồng giá 1.000 yên.'
+        }
+      },
+      {
+        speakerId: 'announcer',
+        ja: '{二|に}{階|かい}では {女|おんな}の {人|ひと}の ふくを うって います。あたたかい セーターが {安|やす}いですよ。',
+        translation: {
+          en: "On the second floor we sell women's clothes. Warm sweaters are cheap.",
+          vi: 'Tầng 2 bán quần áo nữ. Áo len ấm đang có giá rẻ.'
+        }
+      },
+      {
+        speakerId: 'announcer',
+        ja: '{三|さん}{階|がい}は {子|こ}どもの ふくと おもちゃです。',
+        translation: {
+          en: "The third floor has children's clothes and toys.",
+          vi: 'Tầng 3 là quần áo trẻ em và đồ chơi.'
+        }
+      },
+      {
+        speakerId: 'announcer',
+        ja: '{午|ご}{後|ご} {二|に}{時|じ}から、{三|さん}{階|がい}で {子|こ}どもの ための ピアノの コンサートが あります。',
+        translation: {
+          en: 'From 2 p.m. there is a piano concert for children on the third floor.',
+          vi: 'Từ 2 giờ chiều, ở tầng 3 có buổi hòa nhạc piano dành cho trẻ em.'
+        }
+      },
+      {
+        speakerId: 'announcer',
+        ja: '{四|よん}{階|かい}は レストランです。{午|ご}{前|ぜん} {十|じゅう}{一|いち}{時|じ}から {夜|よる} {九|く}{時|じ}まで あいて います。',
+        translation: {
+          en: 'The fourth floor is restaurants. They are open from 11 a.m. to 9 p.m.',
+          vi: 'Tầng 4 là khu nhà hàng, mở cửa từ 11 giờ sáng đến 9 giờ tối.'
+        }
+      },
+      {
+        speakerId: 'announcer',
+        ja: 'きょうは {四|よん}{階|かい}の きっさてんの コーヒーが {百|ひゃく}{円|えん}です。',
+        translation: {
+          en: 'Today the coffee at the fourth-floor coffee shop is 100 yen.',
+          vi: 'Hôm nay cà phê ở quán cà phê tầng 4 chỉ 100 yên.'
+        }
+      },
+      {
+        speakerId: 'announcer',
+        ja: '{五|ご}{階|かい}は ほんやです。',
+        translation: {
+          en: 'The fifth floor is a bookshop.',
+          vi: 'Tầng 5 là hiệu sách.'
+        }
+      },
+      {
+        speakerId: 'announcer',
+        ja: 'それから、おしらせです。あおい かさを {一|いっ}{階|かい}の トイレの {前|まえ}で {見|み}つけました。',
+        translation: {
+          en: 'And now a notice. We found a blue umbrella in front of the first-floor toilets.',
+          vi: 'Sau đây là một thông báo. Chúng tôi tìm thấy một chiếc ô màu xanh trước nhà vệ sinh tầng 1.'
+        }
+      },
+      {
+        speakerId: 'announcer',
+        ja: 'かさを なくした かたは、{一|いっ}{階|かい}の うけつけへ {来|き}て ください。',
+        translation: {
+          en: 'If you lost an umbrella, please come to the information desk on the first floor.',
+          vi: 'Quý khách nào bị mất ô, xin mời đến quầy lễ tân ở tầng 1.'
+        }
+      },
+      {
+        speakerId: 'announcer',
+        ja: 'デパートは {夜|よる} {八|はち}{時|じ}までです。',
+        translation: {
+          en: 'The department store is open until 8 p.m.',
+          vi: 'Cửa hàng bách hóa mở cửa đến 8 giờ tối.'
+        }
+      },
+      {
+        speakerId: 'announcer',
+        ja: 'どうぞ ゆっくり かいものを たのしんで ください。',
+        translation: {
+          en: 'Please take your time and enjoy your shopping.',
+          vi: 'Chúc quý khách mua sắm vui vẻ.'
+        }
+      }
+    ],
+    questions: [
+      {
+        id: 'store-announcement-1',
+        prompt: 'きょう、{一|いっ}{階|かい}の くつは いくらですか。',
+        choices: [
+          '{百|ひゃく}{円|えん}',
+          '{千|せん}{円|えん}',
+          '{二|に}{千|せん}{円|えん}',
+          '{八|はっ}{千|せん}{円|えん}'
+        ],
+        answer: 1
+      },
+      {
+        id: 'store-announcement-2',
+        prompt: 'ピアノの コンサートは {何|なん}{階|がい}で ありますか。',
+        choices: [
+          '{二|に}{階|かい}',
+          '{三|さん}{階|がい}',
+          '{四|よん}{階|かい}',
+          '{五|ご}{階|かい}'
+        ],
+        answer: 1
+      },
+      {
+        id: 'store-announcement-3',
+        prompt: 'きょう {百|ひゃく}{円|えん}の ものは {何|なん}ですか。',
+        choices: ['コーヒー', 'セーター', 'ほん', 'おもちゃ'],
+        answer: 0
+      },
+      {
+        id: 'store-announcement-4',
+        prompt: 'かさを なくした {人|ひと}は どこへ {行|い}きますか。',
+        choices: [
+          '{一|いっ}{階|かい}の トイレ',
+          '{一|いっ}{階|かい}の うけつけ',
+          '{四|よん}{階|かい}の きっさてん',
+          '{五|ご}{階|かい}の ほんや'
+        ],
+        answer: 1
+      },
+      {
+        id: 'store-announcement-5',
+        prompt: 'レストランは {何|なん}{時|じ}まで あいて いますか。',
+        choices: [
+          '{夜|よる} {八|はち}{時|じ}',
+          '{夜|よる} {九|く}{時|じ}',
+          '{夜|よる} {十|じゅう}{時|じ}',
+          '{午|ご}{前|ぜん} {十|じゅう}{一|いち}{時|じ}'
+        ],
+        answer: 1
+      }
+    ]
   }
 ];

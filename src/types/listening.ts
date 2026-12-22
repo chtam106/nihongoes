@@ -8,7 +8,8 @@ export type ListeningKind =
   | 'dialogue'
   | 'phone'
   | 'directions'
-  | 'group';
+  | 'group'
+  | 'story';
 
 /** A character of an exercise, read in one fixed VOICEVOX voice for every learner. */
 export type ListeningSpeaker = {

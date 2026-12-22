@@ -1,5 +1,5 @@
 import { getTranslations } from 'next-intl/server';
-import { Box, Card, CardActionArea, CardContent, Chip, Stack, Typography } from '@mui/material';
+import { Box, Card, CardActionArea, CardContent, Stack, Typography } from '@mui/material';
 import { Heading } from '@/components/heading';
 import { LocaleLink as RouterLink } from '@/components/locale-link';
 import { PageContainer } from '@/components/page-container';
@@ -63,22 +63,21 @@ export default async function Page({ params }: PageProps) {
                     sx={{ userSelect: 'text', height: '100%' }}
                   >
                     <CardContent>
-                      <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, mb: 0.5 }}>
-                        <Chip
-                          size="small"
-                          variant="outlined"
-                          color="primary"
-                          label={t(`kinds.${exercise.kind}`)}
-                        />
-                      </Box>
                       <Heading component="h3" scale="subsection">
                         {index + 1}. {exercise.title[locale]}
                       </Heading>
-                      <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
+                      <Typography
+                        variant="body2"
+                        color="text.secondary"
+                        sx={{
+                          mt: 0.5,
+                          display: '-webkit-box',
+                          WebkitBoxOrient: 'vertical',
+                          WebkitLineClamp: 2,
+                          overflow: 'hidden'
+                        }}
+                      >
                         {exercise.intro[locale]}
-                      </Typography>
-                      <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
-                        {t('questionCount', { count: exercise.questions.length })}
                       </Typography>
                     </CardContent>
                   </CardActionArea>

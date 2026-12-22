@@ -3,14 +3,14 @@ export const listening = {
   hubIntro:
     'Nghe hiểu là một phần thi riêng của JLPT, chiếm một phần ba tổng điểm. Mỗi bài có câu hỏi trắc nghiệm và lời thoại đánh dấu từng chữ đang đọc, để nghe lại và đối chiếu chỗ chưa nghe ra.',
   levelHeading: '{level} ({count})',
-  questionCount: '{count} câu hỏi',
   kinds: {
     monologue: 'Độc thoại',
     announcement: 'Thông báo',
     dialogue: 'Hội thoại',
     phone: 'Điện thoại',
     directions: 'Hỏi đường',
-    group: 'Hội thoại nhóm'
+    group: 'Hội thoại nhóm',
+    story: 'Kể chuyện'
   },
   questionsHeading: 'Câu hỏi',
   transcriptHeading: 'Lời thoại',
@@ -21,6 +21,7 @@ export const listening = {
   previousLine: 'Câu trước',
   nextLine: 'Câu sau',
   replayLine: 'Nghe lại câu này',
+  speed: 'Tốc độ phát: {speed}. Bấm để đổi.',
   ready: 'Chưa bắt đầu',
   done: 'Đã nghe hết',
   speechOff: 'Bật Đọc văn bản trong cài đặt để nghe bài này.',

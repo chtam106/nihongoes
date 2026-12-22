@@ -72,6 +72,8 @@ type SpeakOptions = {
   onEnd?: () => void;
   /** Called when other speech takes over or speech is cancelled (the dialogue player stops). */
   onInterrupt?: () => void;
+  /** Playback speed (1: normal), only the listening exercises change it. */
+  rate?: number;
 };
 
 /** The interrupt callback of whoever speaks now (a dialogue being read through). */
@@ -133,11 +135,11 @@ export function speakJapanese(text: string, voice?: number, options: SpeakOption
   takeOverSpeech(options.onInterrupt ?? null);
   stopAllAudio();
 
-  const { onEnd } = options;
+  const { onEnd, rate = 1 } = options;
 
   if (isVoicevoxAudioAvailable()) {
     const speaker = voice ?? READING_VOICES[preferences.readingVoice];
-    const browser = () => speakWithBrowser(text, onEnd);
+    const browser = () => speakWithBrowser(text, onEnd, rate);
 
     // A text with no clip yet falls back to the default voice, then to the browser voice.
     playVoicevoxAudio(
@@ -145,17 +147,18 @@ export function speakJapanese(text: string, voice?: number, options: SpeakOption
       speaker,
       speaker === VOICEVOX_VOCAB_SPEAKER
         ? browser
-        : () => playVoicevoxAudio(text, VOICEVOX_VOCAB_SPEAKER, browser, onEnd),
-      onEnd
+        : () => playVoicevoxAudio(text, VOICEVOX_VOCAB_SPEAKER, browser, onEnd, rate),
+      onEnd,
+      rate
     );
 
     return;
   }
 
-  speakWithBrowser(text, onEnd);
+  speakWithBrowser(text, onEnd, rate);
 }
 
-function speakWithBrowser(text: string, onEnd?: () => void): void {
+function speakWithBrowser(text: string, onEnd?: () => void, rate = 1): void {
   if (!isSpeechSupported()) {
     onEnd?.();
 
@@ -173,7 +176,7 @@ function speakWithBrowser(text: string, onEnd?: () => void): void {
   utterance.onend = finished;
   utterance.onerror = finished;
   utterance.lang = 'ja-JP';
-  utterance.rate = BROWSER_RATE;
+  utterance.rate = BROWSER_RATE * rate;
 
   const voice = getDefaultJapaneseVoice();
 
