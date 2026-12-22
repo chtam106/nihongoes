@@ -1,6 +1,11 @@
 import { useEffect, useState } from 'react';
 import { cancelSpeech, pauseSpeech, resumeSpeech, speakJapanese } from '@/utils/speech.ts';
-import { setVoicevoxPlaybackRate } from '@/utils/voicevox-audio.ts';
+import {
+  preloadVoicevoxAudio,
+  setVoicevoxPlaybackRate,
+  voicevoxClipSeconds,
+  voicevoxPlayedShare
+} from '@/utils/voicevox-audio.ts';
 
 /** Silence between two lines of the same speaker. */
 export const DIALOGUE_LINE_PAUSE_MS = 500;
@@ -45,10 +50,30 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
   let resumeBy: 'clip' | 'line' | 'next' = 'line';
   /** Playback speed: the clips play at it and the pauses between lines shrink or grow with it. */
   let rate = 1;
+  /** When the pause after the current line began (performance.now), null while a line is read. */
+  let gapStartedAt: number | null = null;
+
+  /** The pause after line `lineIndex` in real ms (0 after the last line). */
+  const gapAfter = (lineIndex: number) => {
+    const line = lines[lineIndex];
+    const next = lines[lineIndex + 1];
+
+    if (!line || !next) {
+      return 0;
+    }
+
+    const gap =
+      line.pauseAfterMs ??
+      (next.speaker === line.speaker ? DIALOGUE_LINE_PAUSE_MS : DIALOGUE_SPEAKER_PAUSE_MS);
+
+    return gap / rate;
+  };
 
   const publish = () => onChange({ status, index, last });
 
   const clearTimer = () => {
+    gapStartedAt = null;
+
     if (timer !== null) {
       clearTimeout(timer);
       timer = null;
@@ -85,6 +110,13 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     index = lineIndex;
     last = lineIndex;
     publish();
+    // Fetch the next clip now, so it starts right after the pause instead of after a download.
+    const next = lines[lineIndex + 1];
+
+    if (next?.voice !== undefined) {
+      preloadVoicevoxAudio(next.text, next.voice);
+    }
+
     speakJapanese(line.text, line.voice, {
       rate,
       onInterrupt: interrupt,
@@ -109,16 +141,11 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
       return;
     }
 
-    const gap =
-      lines[lineIndex].pauseAfterMs ??
-      (next.speaker === lines[lineIndex].speaker
-        ? DIALOGUE_LINE_PAUSE_MS
-        : DIALOGUE_SPEAKER_PAUSE_MS);
-
+    gapStartedAt = performance.now();
     timer = setTimeout(() => {
       timer = null;
       playLine(lineIndex + 1);
-    }, gap / rate);
+    }, gapAfter(lineIndex));
   };
 
   return {
@@ -172,6 +199,42 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
       playLine(Math.max(0, Math.min(lineIndex, lines.length - 1)));
     },
 
+    /**
+     * How far through its slot (the line's clip and the pause after it) the current line is, 0 to
+     * 1, by time: the progress bar grows through the pauses and answer times too. A line with no
+     * clip position (Web Speech) counts its reading as half the slot.
+     */
+    slotShare(): number {
+      if (index === null) {
+        return 0;
+      }
+
+      const line = lines[index];
+      const gapMs = gapAfter(index);
+      const seconds =
+        line?.voice === undefined ? undefined : voicevoxClipSeconds(line.text, line.voice);
+      const clipMs = seconds === undefined ? gapMs || 1 : (seconds * 1000) / rate;
+      const slotMs = clipMs + gapMs;
+
+      if (gapStartedAt !== null) {
+        return Math.min(1, (clipMs + performance.now() - gapStartedAt) / slotMs);
+      }
+
+      const played =
+        line?.voice === undefined ? undefined : voicevoxPlayedShare(line.text, line.voice);
+
+      return ((played ?? 0) * clipMs) / slotMs;
+    },
+
+    /**
+     * Where the reading is, in lines: the current line's index plus how far through its slot it
+     * is (`slotShare`), read live (React state can lag a frame behind a line change); null when
+     * no line is current.
+     */
+    position(): number | null {
+      return index === null ? null : index + this.slotShare();
+    },
+
     stop() {
       if (status === 'idle') {
         return;
@@ -183,6 +246,32 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
       cancelSpeech();
     }
   };
+}
+
+/**
+ * Fetches the clip of every line once the page opens (a listening exercise, the mock test tape),
+ * so the reading never waits on a download between lines. Each clip is fetched once a session.
+ */
+export function usePreloadLines(
+  lines: readonly { text: string; voice?: number }[],
+  enabled = true
+) {
+  const key = lines.map((line) => `${line.voice ?? ''}:${line.text}`).join('\n');
+
+  useEffect(() => {
+    if (!enabled) {
+      return;
+    }
+
+    for (const line of key.split('\n')) {
+      const split = line.indexOf(':');
+      const voice = Number(line.slice(0, split));
+
+      if (split > 0 && Number.isFinite(voice)) {
+        preloadVoicevoxAudio(line.slice(split + 1), voice);
+      }
+    }
+  }, [key, enabled]);
 }
 
 /** Read-all control for one dialogue: its state and the play / pause / resume toggle. */
@@ -201,5 +290,11 @@ export function useDialoguePlayer(lines: DialoguePlayLine[], rate = 1) {
   // Leaving the page (or the dialogue) stops the reading.
   useEffect(() => () => player.stop(), [player]);
 
-  return { ...state, toggle: player.toggle, playFrom: player.playFrom };
+  return {
+    ...state,
+    toggle: player.toggle,
+    playFrom: player.playFrom,
+    slotShare: player.slotShare,
+    position: () => player.position()
+  };
 }

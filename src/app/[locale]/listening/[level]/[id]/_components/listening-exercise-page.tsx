@@ -26,8 +26,7 @@ import {
   nextListeningSpeed
 } from '@/constants/listening/speed.ts';
 import type { ListeningExercise } from '@/types/listening.ts';
-import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
-import { usePlayedShare } from '@/utils/played-share.ts';
+import { useDialoguePlayer, usePreloadLines } from '@/utils/dialogue-player.ts';
 import type { MoraTime } from '@/utils/kana-timing.ts';
 import { useSpeechEnabled } from '@/utils/speech.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
@@ -80,6 +79,7 @@ function ExercisePage({
     spoken.map((line, index) => ({ ...line, speaker: exercise.lines[index].speakerId })),
     speed
   );
+  usePreloadLines(spoken, canSpeak);
   const speedLabel = t('listening.speed', { speed: formatListeningSpeed(speed) });
   const total = exercise.lines.length;
   const at = player.index ?? player.last;
@@ -94,7 +94,6 @@ function ExercisePage({
         ? t('listening.restart')
         : t('listening.resume');
   const current = at ?? 0;
-  const lineShare = usePlayedShare(playing, at, spoken[current]);
 
   return (
     <PageContainer>
@@ -140,6 +139,7 @@ function ExercisePage({
             {exercise.lines.map((line, index) => (
               <TranscriptLine
                 key={index}
+                index={index}
                 exercise={exercise}
                 line={line}
                 spoken={spoken[index]}
@@ -147,7 +147,7 @@ function ExercisePage({
                 active={player.index === index}
                 showTranslation={showTranslation && preferences.showTranslation}
                 showIcon={index === 0 || exercise.lines[index - 1].speakerId !== line.speakerId}
-                onPlay={() => player.playFrom(index)}
+                onPlay={player.playFrom}
               />
             ))}
           </Stack>
@@ -225,7 +225,9 @@ function ExercisePage({
                   </Button>
                 </Tooltip>
               }
-              progress={ready ? 0 : done ? 100 : ((current + lineShare) / total) * 100}
+              progress={() =>
+                ready ? 0 : done ? 100 : ((player.position() ?? current + 1) / total) * 100
+              }
               status={
                 <>
                   {ready && t('listening.ready')}

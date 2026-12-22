@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState, type KeyboardEvent } from 'react';
+import { memo, useEffect, useMemo, useState, type KeyboardEvent } from 'react';
 import { Box, Typography } from '@mui/material';
 import {
   DialogueLineLayout,
@@ -35,6 +35,8 @@ type SpokenLine = {
 };
 
 type TranscriptLineProps = {
+  /** The line's place in the exercise, passed back to `onPlay`. */
+  index: number;
   exercise: ListeningExercise;
   line: ListeningLine;
   spoken: SpokenLine;
@@ -44,7 +46,7 @@ type TranscriptLineProps = {
   showTranslation: boolean;
   /** The first line of a turn shows the speaker's icon; the rest of the turn keeps its space. */
   showIcon: boolean;
-  onPlay: () => void;
+  onPlay: (index: number) => void;
 };
 
 /**
@@ -102,7 +104,9 @@ function rubyColors(units: readonly TimedUnit[]): (string | undefined)[] {
  * read, only the piece being said turns sakura, on a light sakura background (per the user's choice).
  * A click or Enter plays from this line.
  */
-export function TranscriptLine({
+/** Memoized: a line change re-renders only the line that stops and the one that starts. */
+export const TranscriptLine = memo(function TranscriptLine({
+  index,
   exercise,
   line,
   spoken,
@@ -125,14 +129,14 @@ export function TranscriptLine({
 
   const play = () => {
     if (!hasTextSelection()) {
-      onPlay();
+      onPlay(index);
     }
   };
 
   const onKeyDown = (event: KeyboardEvent) => {
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault();
-      onPlay();
+      onPlay(index);
     }
   };
 
@@ -206,4 +210,4 @@ export function TranscriptLine({
       />
     </Box>
   );
-}
+});
