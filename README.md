@@ -59,6 +59,16 @@ pnpm dev
 
 It opens `http://localhost:3000` in your browser (set `NO_OPEN=1` to skip).
 
+### Environment variables
+
+Put them in `.env.local` (git-ignored; never commit real values). All are optional: without them the feature is off.
+
+| Variable                                                                 | Where                           | What                                                                                                                                                                                                               |
+| ------------------------------------------------------------------------ | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `NEXT_PUBLIC_VOICEVOX_AUDIO_URL`                                         | `.env.local`, Vercel            | Public URL of the audio clips, no trailing slash: `https://audio.nihongoes.com`, or `http://localhost:5055` with `pnpm voicevox:serve`. Unset: the site speaks with the browser voice.                             |
+| `NEXT_PUBLIC_GOOGLE_CLIENT_ID`                                           | `.env.local`, Vercel            | Google OAuth web client for the flashcard sync (see below).                                                                                                                                                        |
+| `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` | `.env.local` only, never Vercel | For `pnpm voicevox:upload`: an R2 Account API token with Object Read & Write on the bucket (`nihongoes-audio`). `R2_ACCOUNT_ID` is the code in its S3 endpoint `https://<R2_ACCOUNT_ID>.r2.cloudflarestorage.com`. |
+
 ## Available Scripts
 
 | Script                    | Description                                 |
@@ -182,7 +192,7 @@ To add or refresh audio after a content change:
 
 1. Open the VOICEVOX app (its engine listens on `127.0.0.1:50021`).
 2. `pnpm voicevox:audio --level n5 --from 1 --to 25` (and `--level n4 --from 26 --to 50`). Clips go to the git-ignored `voicevox-out/`; unchanged clips are skipped.
-3. `pnpm voicevox:upload` sends new or changed clips. It needs `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` and `R2_BUCKET` in `.env.local` (an R2 Account API token with Object Read & Write on the bucket; see `.env.example`). Never put these on Vercel. Each upload also backs up `voicevox-out/cache.json` (what was made) and `uploaded.json` (what is on R2) to `_meta/` in the bucket. If `voicevox-out/` is lost, run `pnpm voicevox:upload --restore`: `pnpm voicevox:audio` then skips every clip already on R2.
+3. `pnpm voicevox:upload` sends new or changed clips. It needs `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` and `R2_BUCKET` in `.env.local` (see Environment variables). Never put these on Vercel. Each upload also backs up `voicevox-out/cache.json` (what was made) and `uploaded.json` (what is on R2) to `_meta/` in the bucket. If `voicevox-out/` is lost, run `pnpm voicevox:upload --restore`: `pnpm voicevox:audio` then skips every clip already on R2.
 4. If the upload replaced clips already on R2 (a reading fix remakes a clip under the same name), it bumps their revision in `src/constants/voicevox-revisions.json`. Commit that file and deploy: the site then asks for those clips as `?v=N`, so browsers and Cloudflare fetch the new ones. Clips are cached for a year (`public, max-age=31536000, immutable`), so there is nothing to purge. Each upload counts its R2 requests by month in `voicevox-out/r2-usage.json`, keeps the size of the clips on R2, prints both against the free allowance (1M Class A and 10M Class B a month, 10 GB stored), and stops before a run that would pass it unless you add `--over-free`. `pnpm voicevox:upload --headers` sets that header again on every clip already on R2.
 
 To listen locally before uploading, run `pnpm voicevox:serve` and set `NEXT_PUBLIC_VOICEVOX_AUDIO_URL=http://localhost:5055` in `.env.local`. On Vercel, set it to `https://audio.nihongoes.com` and redeploy (it is read at build time).
