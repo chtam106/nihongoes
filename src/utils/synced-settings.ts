@@ -11,6 +11,7 @@ export const SYNCED_SETTING_KEYS = [
   storageKey('FLASHCARD_COLLECTIONS_FRONT'),
   storageKey('SCRIPT_REVIEW_FRONT'),
   storageKey('FLASHCARD_AUTO_SPEAK'),
+  storageKey('FLASHCARD_LAYOUT'),
   storageKey('REVIEW_POOL_SIZE'),
   storageKey('EXERCISE_ROMAJI'),
   storageKey('EXERCISE_CHARACTER'),

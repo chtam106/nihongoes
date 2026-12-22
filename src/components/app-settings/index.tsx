@@ -35,19 +35,9 @@ import {
   useUserPreferences
 } from '@/utils/user-preferences.ts';
 import { cancelSpeech, speakJapanese, useSpeechSupported } from '@/utils/speech.ts';
+import { SWITCH_LABEL_SX } from '@/theme/switch-row.ts';
 
 /** A setting row: its label on the left, its switch at the right edge (per the user's choice). */
-const SWITCH_LABEL_SX = {
-  mx: 0,
-  my: 0,
-  width: '100%',
-  alignItems: 'center',
-  justifyContent: 'space-between',
-  '& .MuiSwitch-root': {
-    mr: '-6px'
-  }
-} as const;
-
 type VoiceSelectProps = {
   label: string;
   value: ReadingVoice;
