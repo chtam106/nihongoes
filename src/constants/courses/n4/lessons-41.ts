@@ -331,6 +331,38 @@ export const n4Lesson41: Lesson = {
           meaning: { en: 'I feed the dog every morning.', vi: 'Sáng nào tôi cũng cho chó ăn.' }
         }
       ],
+      clozes: [
+        {
+          before: '{社|しゃ}{長|ちょう}が {私|わたし}に お{土|み}{産|やげ}を ',
+          answer: 'くださいました',
+          after: '。',
+          distractors: ['いただきました', 'さしあげました', 'くれさいました'],
+          meaning: {
+            en: 'The company president gave me a souvenir. (honorific)',
+            vi: 'Giám đốc đã cho tôi quà lưu niệm. (kính ngữ)'
+          }
+        },
+        {
+          before: '{私|わたし}は {先|せん}{生|せい}に {本|ほん}を ',
+          answer: 'いただきました',
+          after: '。',
+          distractors: ['くださいました', 'さしあげました', 'やりました'],
+          meaning: {
+            en: 'I received a book from my teacher. (humble)',
+            vi: 'Tôi đã được thầy giáo tặng sách. (khiêm nhường)'
+          }
+        },
+        {
+          before: '{毎|まい}{朝|あさ} {犬|いぬ}に えさを ',
+          answer: 'やります',
+          after: '。',
+          distractors: ['くれます', 'くださいます', 'いただきます'],
+          meaning: {
+            en: 'I feed the dog every morning. (giving to an animal)',
+            vi: 'Sáng nào tôi cũng cho chó ăn. (cho con vật)'
+          }
+        }
+      ],
       highlights: ['を', 'あげ', 'くれ', 'もら'],
       title: { en: 'Giving and receiving things', vi: 'Cho và nhận đồ vật' },
       explanation: {
@@ -402,6 +434,38 @@ export const n4Lesson41: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{私|わたし}は {先|せん}{生|せい}に {作|さく}{文|ぶん}を {直|なお}して ',
+          answer: 'いただきました',
+          after: '。',
+          distractors: ['くださいました', 'さしあげました', 'くれました'],
+          meaning: {
+            en: 'My teacher kindly corrected my composition. (humble)',
+            vi: 'Tôi được thầy giáo sửa giúp bài văn. (khiêm nhường)'
+          }
+        },
+        {
+          before: '{課|か}{長|ちょう}が {車|くるま}を {直|なお}して ',
+          answer: 'くださいました',
+          after: '。',
+          distractors: ['いただきました', 'さしあげました', 'やりました'],
+          meaning: {
+            en: 'The section chief kindly fixed my car. (honorific)',
+            vi: 'Trưởng ban đã sửa xe giúp tôi. (kính ngữ)'
+          }
+        },
+        {
+          before: '{息|むす}{子|こ}に {紙|かみ}の {飛|ひ}{行|こう}{機|き}を {作|つく}って ',
+          answer: 'やりました',
+          after: '。',
+          distractors: ['くださいました', 'いただきました', 'くれました'],
+          meaning: {
+            en: 'I made a paper airplane for my son. (for someone younger)',
+            vi: 'Tôi đã làm máy bay giấy cho con trai. (cho người dưới)'
+          }
+        }
+      ],
       highlights: ['て', 'あげ', 'もら', 'くれ'],
       title: { en: 'Giving and receiving actions', vi: 'Cho và nhận hành vi' },
       explanation: {
@@ -441,6 +505,39 @@ export const n4Lesson41: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before:
+            'すみませんが、{新|あたら}しい コピー{機|き}の {使|つか}い{方|かた}を {教|おし}えて ',
+          answer: 'くださいませんか',
+          after: '。',
+          distractors: ['くださいましたか', 'いただきませんか', 'さしあげませんか'],
+          meaning: {
+            en: 'Excuse me, could you show me how to use the new copier?',
+            vi: 'Xin lỗi, anh/chị chỉ giúp tôi cách dùng máy photocopy mới được không ạ?'
+          }
+        },
+        {
+          before: '{先|せん}{生|せい}、レポートを ',
+          answer: '{見|み}て',
+          after: ' くださいませんか。',
+          distractors: ['{見|み}って', '{見|み}る', '{見|み}た'],
+          meaning: {
+            en: 'Professor, could you look at my report?',
+            vi: 'Thưa thầy, thầy xem giúp em bài báo cáo được không ạ?'
+          }
+        },
+        {
+          before: '{駅|えき}までの {道|みち}を {教|おし}えて ',
+          answer: 'いただけませんか',
+          after: '。',
+          distractors: ['いただきませんか', 'くださいましたか', 'もらいましたか'],
+          meaning: {
+            en: 'Could you tell me the way to the station?',
+            vi: 'Anh/chị chỉ giúp tôi đường đến ga được không ạ?'
+          }
+        }
+      ],
       highlights: ['て', 'ください'],
       title: { en: 'Honorific favors (てください)', vi: 'Nhờ vả kính ngữ (てください)' },
       explanation: {
@@ -465,6 +562,38 @@ export const n4Lesson41: Lesson = {
           meaning: {
             en: 'I got a watch as a birthday present.',
             vi: 'Tôi được tặng đồng hồ nhân dịp sinh nhật.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{田|た}{中|なか}さんが {結|けっ}{婚|こん}の お{祝|いわ}い',
+          answer: 'に',
+          after: ' この {皿|さら}を くださいました。',
+          distractors: ['で', 'を', 'が'],
+          meaning: {
+            en: 'Mr. Tanaka gave me this plate as a wedding present.',
+            vi: 'Anh Tanaka đã tặng tôi cái đĩa này làm quà mừng cưới.'
+          }
+        },
+        {
+          before: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}の お{土|み}{産|やげ}',
+          answer: 'に',
+          after: ' チョコレートを {買|か}いました。',
+          distractors: ['で', 'を', 'が'],
+          meaning: {
+            en: 'I bought chocolate as a souvenir of my Hokkaido trip.',
+            vi: 'Tôi đã mua sô-cô-la làm quà chuyến đi Hokkaido.'
+          }
+        },
+        {
+          before: '{父|ちち}の {誕|たん}{生|じょう}{日|び}の プレゼント',
+          answer: 'に',
+          after: ' ネクタイを あげました。',
+          distractors: ['で', 'を', 'が'],
+          meaning: {
+            en: 'I gave my father a tie as a birthday present.',
+            vi: 'Tôi đã tặng bố cà vạt làm quà sinh nhật.'
           }
         }
       ],

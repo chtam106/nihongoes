@@ -416,6 +416,35 @@ export const n4Lesson28: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'テレビを ',
+          answer: '{見|み}',
+          after: 'ながら {晩|ばん}ごはんを {食|た}べます。',
+          distractors: ['{見|み}る', '{見|み}て', '{見|み}た'],
+          meaning: { en: 'I eat dinner while watching TV.', vi: 'Tôi vừa xem tivi vừa ăn tối.' }
+        },
+        {
+          before: 'メモし',
+          answer: 'ながら',
+          after: ' {先|せん}{生|せい}の {話|はなし}を {聞|き}きます。',
+          distractors: ['て', 'たり', 'てから'],
+          meaning: {
+            en: 'I listen to the teacher while taking notes.',
+            vi: 'Tôi vừa ghi chép vừa nghe thầy giáo nói.'
+          }
+        },
+        {
+          before: '{彼|かれ}は {大|だい}{学|がく}に ',
+          answer: '{通|かよ}い',
+          after: 'ながら {働|はたら}いています。',
+          distractors: ['{通|かよ}う', '{通|かよ}って', '{通|かよ}わ'],
+          meaning: {
+            en: 'He works while attending university.',
+            vi: 'Anh ấy vừa đi học đại học vừa đi làm.'
+          }
+        }
+      ],
       highlights: ['ながら'],
       title: { en: 'Doing two things at once (V-ながら)', vi: 'Vừa ... vừa ... (V-ながら)' },
       explanation: {
@@ -498,6 +527,39 @@ export const n4Lesson28: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{毎|まい}{朝|あさ} ジョギングを ',
+          answer: 'しています',
+          after: '。',
+          distractors: ['していました', 'してあります', 'しましょう'],
+          meaning: {
+            en: 'I go jogging every morning. (a current habit)',
+            vi: 'Sáng nào tôi cũng chạy bộ. (thói quen hiện nay)'
+          }
+        },
+        {
+          before:
+            '{学|がく}{生|せい}の とき、{毎|まい}{日|にち} {図|と}{書|しょ}{館|かん}で {勉|べん}{強|きょう}して ',
+          answer: 'いました',
+          after: '。',
+          distractors: ['います', 'あります', 'いましょう'],
+          meaning: {
+            en: 'When I was a student, I studied at the library every day.',
+            vi: 'Hồi là sinh viên, ngày nào tôi cũng học ở thư viện.'
+          }
+        },
+        {
+          before: '{休|やす}みの {日|ひ}は たいてい {絵|え}を ',
+          answer: '{描|か}いています',
+          after: '。',
+          distractors: ['{描|か}きています', '{描|か}いてあります', '{描|か}いていました'],
+          meaning: {
+            en: 'On my days off I usually paint. (a current habit)',
+            vi: 'Ngày nghỉ tôi thường vẽ tranh. (thói quen hiện nay)'
+          }
+        }
+      ],
       highlights: ['て', 'い', 'ます'],
       title: { en: 'Habitual actions (〜ています)', vi: 'Thói quen (〜ています)' },
       explanation: {
@@ -563,6 +625,39 @@ export const n4Lesson28: Lesson = {
         {
           ja: '{新|あたら}しい アパートは どうですか。',
           meaning: { en: 'How is your new apartment?', vi: 'Căn hộ mới thế nào?' }
+        }
+      ],
+      clozes: [
+        {
+          before: 'ワンさんは {親|しん}{切|せつ}',
+          answer: 'だし',
+          after:
+            '、{英|えい}{語|ご}も {上|じょう}{手|ず}だし、それに {料|りょう}{理|り}も できます。',
+          distractors: ['し', 'なし', 'で'],
+          meaning: {
+            en: 'Mr. Wang is kind, good at English, and he can cook too.',
+            vi: 'Anh Wang vừa tốt bụng, vừa giỏi tiếng Anh, lại còn biết nấu ăn.'
+          }
+        },
+        {
+          before: 'この {店|みせ}は {品|しな}{物|もの}も いい',
+          answer: 'し',
+          after: '、{値|ね}{段|だん}も {安|やす}いし、よく {買|か}いに {来|き}ます。',
+          distractors: ['だし', 'くし', 'から'],
+          meaning: {
+            en: 'This shop has good goods and low prices, so I often come here.',
+            vi: 'Cửa hàng này hàng tốt mà giá cũng rẻ, nên tôi hay đến mua.'
+          }
+        },
+        {
+          before: '「どうして この {美|び}{容|よう}{院|いん}へ {来|く}るんですか。」「{近|ちか}い',
+          answer: 'し',
+          after: '、{上|じょう}{手|ず}だし……。」',
+          distractors: ['だし', 'くて', 'なし'],
+          meaning: {
+            en: 'Why do you come to this salon? - It is close, and they are skilled...',
+            vi: 'Sao bạn hay đến tiệm làm đẹp này? - Vì gần, lại làm khéo nữa...'
+          }
         }
       ],
       highlights: ['し'],
@@ -649,6 +744,39 @@ export const n4Lesson28: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{日|に}{本|ほん}の {会|かい}{社|しゃ}で {働|はたら}きたいです。',
+          answer: 'それで',
+          after: ' {毎|まい}{日|にち} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}して います。',
+          distractors: ['それに', 'それから', 'でも'],
+          meaning: {
+            en: 'I want to work at a Japanese company. That is why I study Japanese every day.',
+            vi: 'Tôi muốn làm việc ở công ty Nhật. Vì thế ngày nào tôi cũng học tiếng Nhật.'
+          }
+        },
+        {
+          before:
+            '「この アパートは {駅|えき}から {近|ちか}いし、{家|や}{賃|ちん}も {安|やす}いし……。」「',
+          answer: 'それで',
+          after: ' {学|がく}{生|せい}が {多|おお}いんですね。」',
+          distractors: ['それに', 'それから', 'でも'],
+          meaning: {
+            en: 'This apartment is close to the station and the rent is low... - So that is why there are many students.',
+            vi: 'Căn hộ này gần ga, tiền thuê lại rẻ... - Vì thế nên nhiều sinh viên ở nhỉ.'
+          }
+        },
+        {
+          before: 'ワンさんは {親|しん}{切|せつ}だし、{英|えい}{語|ご}も {上|じょう}{手|ず}です。',
+          answer: 'それに',
+          after: ' {料|りょう}{理|り}も できます。',
+          distractors: ['それで', 'それから', 'でも'],
+          meaning: {
+            en: 'Mr. Wang is kind and good at English. On top of that, he can cook.',
+            vi: 'Anh Wang tốt bụng, giỏi tiếng Anh. Hơn nữa còn biết nấu ăn.'
+          }
+        }
+      ],
       highlights: ['それで'],
       title: { en: 'Therefore (それで)', vi: 'Vì thế (それで)' },
       explanation: {
@@ -691,6 +819,35 @@ export const n4Lesson28: Lesson = {
           meaning: {
             en: 'When I go to bed, I turn off the light.',
             vi: 'Khi đi ngủ thì tôi tắt đèn.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{本|ほん}を {読|よ}む とき',
+          answer: 'は',
+          after: '、{眼|め}{鏡|がね}を かけます。',
+          distractors: ['が', 'を', 'で'],
+          meaning: { en: 'When I read, I wear glasses.', vi: 'Khi đọc sách thì tôi đeo kính.' }
+        },
+        {
+          before: '{疲|つか}れた とき',
+          answer: 'や',
+          after: ' {暇|ひま}な とき、よく {音|おん}{楽|がく}を {聞|き}きます。',
+          distractors: ['の', 'も', 'が'],
+          meaning: {
+            en: "When I'm tired or free, I often listen to music.",
+            vi: 'Những lúc mệt hay lúc rảnh, tôi thường nghe nhạc.'
+          }
+        },
+        {
+          before: '{時|じ}{間|かん}',
+          answer: 'の',
+          after: ' ある とき、{美|び}{容|よう}{院|いん}へ {行|い}きます。',
+          distractors: ['を', 'で', 'に'],
+          meaning: {
+            en: 'When I have time, I go to the beauty salon.',
+            vi: 'Lúc có thời gian, tôi đi tiệm làm đẹp.'
           }
         }
       ],

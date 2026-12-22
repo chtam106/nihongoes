@@ -378,6 +378,32 @@ export const n5Lesson21: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{明|あ}{日|した} {雨|あめ}が ',
+          answer: '{降|ふ}る',
+          after: 'と {思|おも}います。',
+          distractors: ['{降|ふ}ります', '{降|ふ}って', '{降|ふ}りる'],
+          meaning: { en: 'I think it will rain tomorrow.', vi: 'Tôi nghĩ ngày mai trời sẽ mưa.' }
+        },
+        {
+          before: '{山|やま}{田|だ}さんは パーティーに {来|こ}ない',
+          answer: 'と',
+          after: ' {思|おも}います。',
+          distractors: ['を', 'に', 'が'],
+          meaning: {
+            en: "I don't think Mr. Yamada will come to the party.",
+            vi: 'Tôi nghĩ anh Yamada sẽ không đến bữa tiệc.'
+          }
+        },
+        {
+          before: 'この {町|まち}は にぎやか',
+          answer: 'だ',
+          after: 'と {思|おも}います。',
+          distractors: ['な', 'です', 'の'],
+          meaning: { en: 'I think this town is lively.', vi: 'Tôi nghĩ thị trấn này náo nhiệt.' }
+        }
+      ],
       highlights: ['と', '思います'],
       title: { en: 'Expressing opinions (〜と思います)', vi: 'Nói ý kiến (〜と思います)' },
       explanation: {
@@ -468,6 +494,38 @@ export const n5Lesson21: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{先|せん}{生|せい}は 「{頑|がん}{張|ば}って ください」',
+          answer: 'と',
+          after: ' {言|い}いました。',
+          distractors: ['を', 'に', 'が'],
+          meaning: {
+            en: 'The teacher said, "Do your best."',
+            vi: 'Thầy giáo đã nói: "Hãy cố gắng lên."'
+          }
+        },
+        {
+          before: 'ミラーさんは {来|らい}{週|しゅう} {試|し}{合|あい}に ',
+          answer: '{行|い}く',
+          after: 'と {言|い}いました。',
+          distractors: ['{行|い}って', '{行|い}きる', '{行|い}った'],
+          meaning: {
+            en: 'Mr. Miller said he will go to the match next week.',
+            vi: 'Anh Miller nói tuần sau sẽ đi xem trận đấu.'
+          }
+        },
+        {
+          before: '{母|はは}',
+          answer: 'に',
+          after: ' {日|に}{本|ほん}で {働|はたら}きたいと {言|い}いました。',
+          distractors: ['を', 'が', 'で'],
+          meaning: {
+            en: 'I told my mother that I want to work in Japan.',
+            vi: 'Tôi đã nói với mẹ là tôi muốn làm việc ở Nhật.'
+          }
+        }
+      ],
       highlights: ['と', '言います'],
       title: { en: 'Reporting speech (〜と言います)', vi: 'Trích dẫn lời nói (〜と言います)' },
       explanation: {
@@ -514,6 +572,38 @@ export const n5Lesson21: Lesson = {
           meaning: {
             en: "It was hot yesterday, wasn't it? (checking, with rising intonation)",
             vi: 'Hôm qua trời nóng lắm đúng không? (hỏi để xác nhận, lên giọng cuối câu)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'パーティーに {行|い}く',
+          answer: 'でしょう',
+          after: '？',
+          distractors: ['ですか', 'ましょう', 'ません'],
+          meaning: {
+            en: "You're going to the party, right? (checking)",
+            vi: 'Bạn sẽ đi dự tiệc chứ? (hỏi để xác nhận)'
+          }
+        },
+        {
+          before: 'きのうは ',
+          answer: '{暑|あつ}かった',
+          after: 'でしょう？',
+          distractors: ['{暑|あつ}いだった', '{暑|あつ}かったです', '{暑|あつ}く'],
+          meaning: {
+            en: 'It was hot yesterday, right? (checking)',
+            vi: 'Hôm qua trời nóng nhỉ? (hỏi để xác nhận)'
+          }
+        },
+        {
+          before: '「パーティーに {行|い}くでしょう？」「ええ、',
+          answer: '{行|い}きます',
+          after: 'よ。」',
+          distractors: ['{行|い}くでしょう', '{行|い}きましょう', '{行|い}きません'],
+          meaning: {
+            en: "You're going to the party, right? - Yes, I am.",
+            vi: 'Bạn sẽ đi dự tiệc chứ? - Vâng, tôi đi chứ.'
           }
         }
       ],
@@ -576,6 +666,38 @@ export const n5Lesson21: Lesson = {
           meaning: { en: "There's a concert at the gym.", vi: 'Có buổi hòa nhạc ở nhà thi đấu.' }
         }
       ],
+      clozes: [
+        {
+          before: '{明|あ}{日|した} {雪|ゆき}ちゃんの うち',
+          answer: 'で',
+          after: ' パーティーが あります。',
+          distractors: ['に', 'を', 'へ'],
+          meaning: {
+            en: "There is a party at Yuki's house tomorrow.",
+            vi: 'Ngày mai có bữa tiệc ở nhà bé Yuki.'
+          }
+        },
+        {
+          before: '{大|だい}{学|がく}',
+          answer: 'で',
+          after: ' {試|し}{合|あい}が あります。',
+          distractors: ['に', 'を', 'へ'],
+          meaning: {
+            en: 'There is a match at the university.',
+            vi: 'Ở trường đại học có trận đấu.'
+          }
+        },
+        {
+          before: '{日|にち}{曜|よう}{日|び}に {公|こう}{園|えん}で お{祭|まつ}りが ',
+          answer: 'あります',
+          after: '。',
+          distractors: ['います', 'ありました', 'します'],
+          meaning: {
+            en: 'There is a festival in the park on Sunday.',
+            vi: 'Chủ nhật này có lễ hội ở công viên.'
+          }
+        }
+      ],
       highlights: ['で', 'が', 'あります'],
       title: {
         en: 'Events at a place (N で 〜が あります)',
@@ -604,6 +726,35 @@ export const n5Lesson21: Lesson = {
           meaning: {
             en: "I didn't say anything in the meeting.",
             vi: 'Trong cuộc họp, tôi không nói gì cả.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'スピーチ',
+          answer: 'で',
+          after: ' {夢|ゆめ}の {話|はなし}を しました。',
+          distractors: ['に', 'を', 'が'],
+          meaning: {
+            en: 'In my speech, I talked about my dream.',
+            vi: 'Trong bài phát biểu, tôi đã nói về ước mơ của mình.'
+          }
+        },
+        {
+          before: 'きのうの {試|し}{合|あい}',
+          answer: 'で',
+          after: ' {負|ま}けました。',
+          distractors: ['を', 'が', 'へ'],
+          meaning: { en: "I lost in yesterday's match.", vi: 'Tôi đã thua ở trận đấu hôm qua.' }
+        },
+        {
+          before: '{会|かい}{議|ぎ}',
+          answer: 'で',
+          after: ' {意|い}{見|けん}を {言|い}いました。',
+          distractors: ['に', 'を', 'が'],
+          meaning: {
+            en: 'I gave my opinion at the meeting.',
+            vi: 'Tôi đã nêu ý kiến trong cuộc họp.'
           }
         }
       ],
@@ -652,6 +803,38 @@ export const n5Lesson21: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'お{茶|ちゃ}',
+          answer: 'でも',
+          after: ' {飲|の}みませんか。',
+          distractors: ['も', 'だけ', 'を'],
+          meaning: {
+            en: 'How about some tea or something? (a light suggestion)',
+            vi: 'Uống trà hay gì đó không? (gợi ý nhẹ nhàng)'
+          }
+        },
+        {
+          before: '{週|しゅう}{末|まつ}は {映|えい}{画|が}',
+          answer: 'でも',
+          after: ' {見|み}たいです。',
+          distractors: ['も', 'だけ', 'まで'],
+          meaning: {
+            en: "This weekend I'd like to see a movie or something. (a light suggestion)",
+            vi: 'Cuối tuần tôi muốn xem phim hay gì đó. (gợi ý nhẹ nhàng)'
+          }
+        },
+        {
+          before: '「コーヒーでも {飲|の}みませんか。」「ええ、',
+          answer: 'いいですね',
+          after: '。」',
+          distractors: ['いいですか', 'いけません', 'そうですか'],
+          meaning: {
+            en: 'How about a coffee or something? - Sure, sounds good.',
+            vi: 'Uống cà phê hay gì đó không? - Vâng, hay đấy.'
+          }
+        }
+      ],
       highlights: ['でも'],
       title: { en: 'Suggesting one example (N でも)', vi: 'Gợi ý một ví dụ (N でも)' },
       explanation: {
@@ -692,6 +875,29 @@ export const n5Lesson21: Lesson = {
             en: 'I have to go to bed now. (casual)',
             vi: 'Phải đi ngủ thôi. (nói thân mật)'
           }
+        }
+      ],
+      clozes: [
+        {
+          before: 'あしたは {早|はや}く ',
+          answer: '{起|お}きないと',
+          after: '……。',
+          distractors: ['{起|お}きると', '{起|お}かないと', '{起|お}きなくても'],
+          meaning: { en: 'I have to get up early tomorrow...', vi: 'Ngày mai tôi phải dậy sớm...' }
+        },
+        {
+          before: '{宿|しゅく}{題|だい}を ',
+          answer: 'しないと',
+          after: '……。',
+          distractors: ['すると', 'さないと', 'しなくても'],
+          meaning: { en: 'I have to do my homework...', vi: 'Tôi phải làm bài tập...' }
+        },
+        {
+          before: 'もう ',
+          answer: '{帰|かえ}らないと',
+          after: '……。',
+          distractors: ['{帰|かえ}りないと', '{帰|かえ}ると', '{帰|かえ}らなくても'],
+          meaning: { en: 'I have to go home now...', vi: 'Tôi phải về rồi...' }
         }
       ],
       highlights: ['ないと'],

@@ -413,6 +413,35 @@ export const n4Lesson34: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{線|せん}',
+          answer: 'の',
+          after: ' とおりに、{紙|かみ}を {切|き}って ください。',
+          distractors: ['な', 'に', 'を'],
+          meaning: {
+            en: 'Please cut the paper along the line.',
+            vi: 'Hãy cắt giấy theo đúng đường kẻ.'
+          }
+        },
+        {
+          before: '{私|わたし}が ',
+          answer: 'やった',
+          after: ' とおりに、やって ください。',
+          distractors: ['やる', 'やって', 'やりた'],
+          meaning: { en: 'Please do it exactly as I did.', vi: 'Hãy làm đúng như tôi đã làm.' }
+        },
+        {
+          before: '{説|せつ}{明|めい}{書|しょ}の ',
+          answer: 'とおりに',
+          after: '、{家|か}{具|ぐ}を {組|く}み{立|た}てました。',
+          distractors: ['ために', 'あとで', 'まえに'],
+          meaning: {
+            en: 'I assembled the furniture following the instructions.',
+            vi: 'Tôi đã lắp đồ nội thất theo đúng sách hướng dẫn.'
+          }
+        }
+      ],
       highlights: ['とおり', 'に'],
       title: { en: 'Doing as indicated (〜とおりに)', vi: 'Làm theo đúng (〜とおりに)' },
       explanation: {
@@ -462,6 +491,38 @@ export const n4Lesson34: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{仕|し}{事|ごと}',
+          answer: 'の',
+          after: ' あとで、{飲|の}みに {行|い}きませんか。',
+          distractors: ['な', 'に', 'を'],
+          meaning: {
+            en: 'Shall we go for a drink after work?',
+            vi: 'Sau giờ làm, đi uống một chút không?'
+          }
+        },
+        {
+          before: '{新|あたら}しい のを ',
+          answer: '{買|か}った',
+          after: ' あとで、なくした {時|と}{計|けい}が {見|み}つかりました。',
+          distractors: ['{買|か}う', '{買|か}って', '{買|か}わない'],
+          meaning: {
+            en: 'After I bought a new one, I found the watch I had lost.',
+            vi: 'Sau khi mua cái mới thì tôi lại tìm thấy cái đồng hồ bị mất.'
+          }
+        },
+        {
+          before: 'しょうゆは {砂|さ}{糖|とう}を {入|い}れた ',
+          answer: 'あとで',
+          after: '、{入|い}れるんですよ。',
+          distractors: ['まえに', 'とおりに', 'ながら'],
+          meaning: {
+            en: 'You add the soy sauce after the sugar.',
+            vi: 'Xì dầu thì cho vào sau khi đã cho đường nhé.'
+          }
+        }
+      ],
       highlights: ['あと', 'で'],
       title: { en: 'After something (〜あとで)', vi: 'Sau khi (〜あとで)' },
       explanation: {
@@ -505,6 +566,29 @@ export const n4Lesson34: Lesson = {
           meaning: { en: 'I take an umbrella when I go out.', vi: 'Tôi mang ô theo khi ra ngoài.' }
         }
       ],
+      clozes: [
+        {
+          before: 'しょうゆを ',
+          answer: 'つけて',
+          after: ' {食|た}べます。',
+          distractors: ['つけないで', 'つけた', 'つける'],
+          meaning: { en: 'I eat it dipped in soy sauce.', vi: 'Tôi chấm xì dầu rồi ăn.' }
+        },
+        {
+          before: '{砂|さ}{糖|とう}を ',
+          answer: '{入|い}れて',
+          after: ' {飲|の}みます。',
+          distractors: ['{入|い}って', '{入|い}れった', '{入|い}れないで'],
+          meaning: { en: 'I drink it with sugar.', vi: 'Tôi cho đường vào rồi uống.' }
+        },
+        {
+          before: 'シートベルトを ',
+          answer: 'して',
+          after: ' {運|うん}{転|てん}します。',
+          distractors: ['しって', 'すて', 'しないで'],
+          meaning: { en: 'I drive with my seat belt on.', vi: 'Tôi thắt dây an toàn rồi lái xe.' }
+        }
+      ],
       highlights: ['て'],
       title: { en: 'Accompanying action (V-て + V)', vi: 'Hành động kèm theo (V-て + V)' },
       explanation: {
@@ -532,6 +616,35 @@ export const n4Lesson34: Lesson = {
         {
           ja: '{砂|さ}{糖|とう}を {入|い}れないで コーヒーを {飲|の}みます。',
           meaning: { en: 'I drink coffee without sugar.', vi: 'Tôi uống cà phê không cho đường.' }
+        }
+      ],
+      clozes: [
+        {
+          before: 'しょうゆを ',
+          answer: 'つけないで',
+          after: ' {食|た}べます。',
+          distractors: ['つけなくて', 'つけて', 'つけなかった'],
+          meaning: { en: 'I eat it without soy sauce.', vi: 'Tôi ăn mà không chấm xì dầu.' }
+        },
+        {
+          before: '{日|にち}{曜|よう}{日|び}は どこも ',
+          answer: '{行|い}かないで',
+          after: '、うちで ゆっくり {休|やす}みます。',
+          distractors: ['{行|い}きないで', '{行|い}かなくて', '{行|い}って'],
+          meaning: {
+            en: "On Sundays I don't go anywhere and rest at home.",
+            vi: 'Chủ nhật tôi không đi đâu mà ở nhà nghỉ ngơi thong thả.'
+          }
+        },
+        {
+          before: '{最|さい}{近|きん} エレベーターに ',
+          answer: '{乗|の}らないで',
+          after: '、{階|かい}{段|だん}を {使|つか}って います。',
+          distractors: ['{乗|の}りないで', '{乗|の}らなくて', '{乗|の}って'],
+          meaning: {
+            en: 'Lately I use the stairs instead of the elevator.',
+            vi: 'Dạo này tôi không đi thang máy mà đi cầu thang bộ.'
+          }
         }
       ],
       highlights: ['ない', 'で'],

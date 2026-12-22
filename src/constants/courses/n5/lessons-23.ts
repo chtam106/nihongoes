@@ -309,6 +309,38 @@ export const n5Lesson23: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{機|き}{械|かい}を ',
+          answer: '{触|さわ}る',
+          after: ' とき {気|き}を つけて ください。',
+          distractors: ['{触|さわ}ります', '{触|さわ}って', '{触|さわ}り'],
+          meaning: {
+            en: 'Be careful when you touch the machine.',
+            vi: 'Khi chạm vào máy, hãy cẩn thận.'
+          }
+        },
+        {
+          before: '{子|こ}ども',
+          answer: 'の',
+          after: ' とき、よく {川|かわ}で {遊|あそ}びました。',
+          distractors: ['な', 'だ', 'が'],
+          meaning: {
+            en: 'When I was a child, I often played in the river.',
+            vi: 'Hồi nhỏ, tôi hay chơi ở sông.'
+          }
+        },
+        {
+          before: '{日|に}{本|ほん}へ ',
+          answer: '{行|い}く',
+          after: ' とき、かばんを {買|か}いました。',
+          distractors: ['{行|い}った', '{行|い}きます', '{行|い}って'],
+          meaning: {
+            en: 'I bought a bag before going to Japan. (bought before leaving, at home)',
+            vi: 'Trước khi đi Nhật, tôi đã mua cặp. (mua trước khi đi, ở nước mình)'
+          }
+        }
+      ],
       highlights: ['とき'],
       title: { en: 'When something happens (〜とき)', vi: 'Khi nào (〜とき)' },
       explanation: {
@@ -372,6 +404,35 @@ export const n5Lesson23: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'この つまみを {回|まわ}す',
+          answer: 'と',
+          after: ' {機|き}{械|かい}が {動|うご}きます。',
+          distractors: ['が', 'から', 'に'],
+          meaning: {
+            en: 'If you turn this knob, the machine starts.',
+            vi: 'Hễ vặn cái núm này là máy chạy.'
+          }
+        },
+        {
+          before: '{春|はる}に なる',
+          answer: 'と',
+          after: ' {暖|あたた}かく なります。',
+          distractors: ['が', 'から', 'に'],
+          meaning: { en: 'When spring comes, it gets warm.', vi: 'Cứ đến mùa xuân là trời ấm lên.' }
+        },
+        {
+          before: 'お{金|かね}を ',
+          answer: '{入|い}れる',
+          after: 'と お{釣|つ}りが {出|で}ます。',
+          distractors: ['{入|い}れます', '{入|い}れて', '{入|い}れた'],
+          meaning: {
+            en: 'When you put money in, the change comes out.',
+            vi: 'Hễ bỏ tiền vào là tiền thừa sẽ ra.'
+          }
+        }
+      ],
       highlights: ['と'],
       title: { en: 'Natural result (〜と)', vi: 'Kết quả tất yếu (〜と)' },
       explanation: {
@@ -413,6 +474,29 @@ export const n5Lesson23: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'お{湯|ゆ}',
+          answer: 'が',
+          after: ' {熱|あつ}いですから、{気|き}を つけて ください。',
+          distractors: ['を', 'で', 'に'],
+          meaning: { en: 'The water is hot, so be careful.', vi: 'Nước nóng lắm nên hãy cẩn thận.' }
+        },
+        {
+          before: '{信|しん}{号|ごう}',
+          answer: 'が',
+          after: ' {赤|あか}に なりました。',
+          distractors: ['を', 'で', 'に'],
+          meaning: { en: 'The traffic light turned red.', vi: 'Đèn giao thông đã chuyển sang đỏ.' }
+        },
+        {
+          before: '{道|みち}',
+          answer: 'が',
+          after: ' {暗|くら}いですから、{気|き}を つけて ください。',
+          distractors: ['を', 'で', 'に'],
+          meaning: { en: 'The road is dark, so be careful.', vi: 'Đường tối nên hãy cẩn thận.' }
+        }
+      ],
       highlights: ['が'],
       title: { en: 'Subject with が (N が 〜)', vi: 'Chủ ngữ với が (N が 〜)' },
       explanation: {
@@ -446,6 +530,38 @@ export const n5Lesson23: Lesson = {
           meaning: {
             en: 'I turn right at the second intersection.',
             vi: 'Tôi rẽ phải ở ngã tư thứ hai.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'この {道|みち}',
+          answer: 'を',
+          after: ' {歩|ある}いて {交|こう}{差|さ}{点|てん}まで {行|い}きます。',
+          distractors: ['に', 'で', 'へ'],
+          meaning: {
+            en: 'I walk along this road to the intersection.',
+            vi: 'Tôi đi bộ theo con đường này đến ngã tư.'
+          }
+        },
+        {
+          before: '{橋|はし}',
+          answer: 'を',
+          after: ' {渡|わた}って {駐|ちゅう}{車|しゃ}{場|じょう}に {行|い}きました。',
+          distractors: ['に', 'で', 'へ'],
+          meaning: {
+            en: 'I crossed the bridge and went to the parking lot.',
+            vi: 'Tôi đã qua cầu rồi đi đến bãi đỗ xe.'
+          }
+        },
+        {
+          before: '{次|つぎ}の {角|かど}',
+          answer: 'を',
+          after: ' {左|ひだり}へ {曲|ま}がって ください。',
+          distractors: ['に', 'で', 'が'],
+          meaning: {
+            en: 'Please turn left at the next corner.',
+            vi: 'Hãy rẽ trái ở góc đường tiếp theo.'
           }
         }
       ],

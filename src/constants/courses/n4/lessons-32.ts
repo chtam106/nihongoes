@@ -401,6 +401,35 @@ export const n4Lesson32: Lesson = {
           meaning: { en: "You'd better not smoke.", vi: 'Bạn không nên hút thuốc.' }
         }
       ],
+      clozes: [
+        {
+          before: '{毎|まい}{日|にち} {運|うん}{動|どう}',
+          answer: 'した',
+          after: ' ほうが いいです。',
+          distractors: ['する', 'して', 'しない'],
+          meaning: { en: 'You should exercise every day.', vi: 'Bạn nên vận động mỗi ngày.' }
+        },
+        {
+          before: '{熱|ねつ}が あるなら、お{風|ふ}{呂|ろ}に ',
+          answer: '{入|はい}らない',
+          after: ' ほうが いいですよ。',
+          distractors: ['{入|はい}った', '{入|はい}らなかった', '{入|はい}りない'],
+          meaning: {
+            en: "If you have a fever, you'd better not take a bath.",
+            vi: 'Nếu bị sốt thì bạn không nên tắm bồn.'
+          }
+        },
+        {
+          before: '{風|か}{邪|ぜ}を ひいたんです。……じゃ、{無|む}{理|り}を ',
+          answer: 'しない',
+          after: ' ほうが いいですよ。',
+          distractors: ['した', 'しなかった', 'さない'],
+          meaning: {
+            en: "I've caught a cold. - Then you'd better not push yourself.",
+            vi: 'Tôi bị cảm rồi. - Vậy bạn đừng gắng sức thì hơn.'
+          }
+        }
+      ],
       highlights: ['ほう', 'が', 'いい'],
       title: { en: 'Advice (〜ほうがいいです)', vi: 'Lời khuyên (〜ほうがいいです)' },
       explanation: {
@@ -434,6 +463,35 @@ export const n4Lesson32: Lesson = {
           meaning: {
             en: 'It will probably be sunny tomorrow. (fairly sure, like a forecast)',
             vi: 'Ngày mai có lẽ trời sẽ nắng. (khá chắc chắn, như dự báo thời tiết)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'あしたは {雪|ゆき}が ',
+          answer: '{降|ふ}る',
+          after: 'でしょう。',
+          distractors: ['{降|ふ}ります', '{降|ふ}って', '{降|ふ}り'],
+          meaning: { en: 'It will probably snow tomorrow.', vi: 'Có lẽ ngày mai trời sẽ có tuyết.' }
+        },
+        {
+          before: 'タワポンさんは {合|ごう}{格|かく}する',
+          answer: 'でしょうか',
+          after: '。',
+          distractors: ['ましょうか', 'ですか', 'かもしれませんか'],
+          meaning: {
+            en: 'Do you think Thawaphon will pass?',
+            vi: 'Liệu anh Thawaphon có đỗ không nhỉ?'
+          }
+        },
+        {
+          before: 'あしたは いい {天|てん}{気|き}',
+          answer: 'でしょう',
+          after: '。',
+          distractors: ['だでしょう', 'なでしょう', 'ましょう'],
+          meaning: {
+            en: 'It will probably be fine weather tomorrow.',
+            vi: 'Có lẽ ngày mai trời sẽ đẹp.'
           }
         }
       ],
@@ -474,6 +532,42 @@ export const n4Lesson32: Lesson = {
           meaning: {
             en: 'It might rain in the afternoon. (just a possibility)',
             vi: 'Buổi chiều có thể trời sẽ mưa. (chỉ là có khả năng, không chắc)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{約|やく}{束|そく}の {時|じ}{間|かん}に ',
+          answer: '{間|ま}に{合|あ}わない',
+          after: 'かも しれません。',
+          distractors: [
+            '{間|ま}に{合|あ}いません',
+            '{間|ま}に{合|あ}わなくて',
+            '{間|ま}に{合|あ}いない'
+          ],
+          meaning: {
+            en: 'I might not make it in time for the appointment.',
+            vi: 'Có thể tôi sẽ không kịp giờ hẹn.'
+          }
+        },
+        {
+          before: 'エンジンの {音|おと}が おかしいですね。{故|こ}{障|しょう}',
+          answer: 'かも',
+          after: ' しれません。',
+          distractors: ['だかも', 'なかも', 'のかも'],
+          meaning: {
+            en: 'The engine sounds strange. It might be broken.',
+            vi: 'Tiếng động cơ lạ nhỉ. Có thể bị hỏng rồi.'
+          }
+        },
+        {
+          before: '{夕|ゆう}{方|がた}から {雨|あめ}が {降|ふ}る',
+          answer: 'かも しれません',
+          after: '。',
+          distractors: ['でしょうか', 'ほうが いいです', 'つもりです'],
+          meaning: {
+            en: 'It might rain from this evening. (not very sure)',
+            vi: 'Có thể từ chiều tối trời sẽ mưa. (không chắc lắm)'
           }
         }
       ],
@@ -520,6 +614,38 @@ export const n4Lesson32: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{故|こ}{障|しょう}かも しれません。ちょっと {調|しら}べ',
+          answer: 'ましょう',
+          after: '。',
+          distractors: ['ませんか', 'ますか', 'ました'],
+          meaning: {
+            en: "It might be broken. I'll check it. (deciding to do it)",
+            vi: 'Có thể bị hỏng rồi. Để tôi kiểm tra một chút. (quyết định sẽ làm)'
+          }
+        },
+        {
+          before: '{重|おも}いですね。{私|わたし}が {持|も}ち',
+          answer: 'ましょう',
+          after: '。',
+          distractors: ['ませんか', 'ますか', 'ました'],
+          meaning: {
+            en: "That's heavy. I'll carry it. (deciding, not asking)",
+            vi: 'Nặng nhỉ. Để tôi xách cho. (quyết định sẽ làm, không hỏi ý)'
+          }
+        },
+        {
+          before: 'じゃ、{私|わたし}が {先|せん}{生|せい}に {連|れん}{絡|らく}し',
+          answer: 'ましょう',
+          after: '。',
+          distractors: ['ませんか', 'ますか', 'ました'],
+          meaning: {
+            en: "Then I'll contact the teacher. (deciding, not asking)",
+            vi: 'Vậy để tôi liên lạc với thầy giáo. (quyết định sẽ làm, không hỏi ý)'
+          }
+        }
+      ],
       highlights: ['ましょう'],
       title: { en: 'Let us do (〜ましょう)', vi: 'Hãy làm (〜ましょう)' },
       explanation: {
@@ -538,6 +664,35 @@ export const n4Lesson32: Lesson = {
             en: 'This work will be done in an hour.',
             vi: 'Công việc này một tiếng là xong.'
           }
+        }
+      ],
+      clozes: [
+        {
+          before: '{駅|えき}まで 30{分|ぷん}',
+          answer: 'で',
+          after: ' {行|い}けますか。',
+          distractors: ['に', 'を', 'が'],
+          meaning: {
+            en: 'Can you get to the station in thirty minutes?',
+            vi: 'Đi đến ga trong 30 phút có kịp không?'
+          }
+        },
+        {
+          before: 'この {仕|し}{事|ごと}は 1{時|じ}{間|かん}',
+          answer: 'で',
+          after: ' {終|お}わります。',
+          distractors: ['に', 'から', 'まで'],
+          meaning: {
+            en: 'This work will be done in an hour.',
+            vi: 'Công việc này sẽ xong trong 1 tiếng.'
+          }
+        },
+        {
+          before: '{全|ぜん}{部|ぶ}',
+          answer: 'で',
+          after: ' いくらですか。',
+          distractors: ['に', 'を', 'が'],
+          meaning: { en: 'How much is it altogether?', vi: 'Tất cả là bao nhiêu tiền?' }
         }
       ],
       highlights: ['で'],
@@ -562,6 +717,29 @@ export const n4Lesson32: Lesson = {
         {
           ja: '{何|なに}か {楽|たの}しい ことが ありましたか。',
           meaning: { en: 'Did something fun happen?', vi: 'Có chuyện gì vui à?' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{何|なに}か {心|しん}{配|ぱい}',
+          answer: 'な',
+          after: ' ことが あるんですか。',
+          distractors: ['の', 'だ', 'に'],
+          meaning: { en: 'Is something worrying you?', vi: 'Bạn có chuyện gì lo lắng à?' }
+        },
+        {
+          before: '{何|なに}か ',
+          answer: 'おもしろい',
+          after: ' ことが ありましたか。',
+          distractors: ['おもしろいな', 'おもしろくて', 'おもしろの'],
+          meaning: { en: 'Did anything interesting happen?', vi: 'Có chuyện gì vui không?' }
+        },
+        {
+          before: '',
+          answer: '{何|なに}か',
+          after: ' {冷|つめ}たい ものが {飲|の}みたいです。',
+          distractors: ['{何|なに}が', '{何|なに}も', '{何|なん}で'],
+          meaning: { en: 'I want to drink something cold.', vi: 'Tôi muốn uống thứ gì đó lạnh.' }
         }
       ],
       highlights: ['なに', 'か', 'こと'],

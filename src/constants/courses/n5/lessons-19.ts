@@ -293,6 +293,35 @@ export const n5Lesson19: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{相|す}{撲|もう}を ',
+          answer: '{見|み}た',
+          after: '。',
+          distractors: ['{見|み}った', '{見|み}て', '{見|み}る'],
+          meaning: { en: 'I watched sumo. (casual)', vi: 'Tôi đã xem sumo. (nói thân mật)' }
+        },
+        {
+          before: 'きのう {友|とも}{達|だち}に ',
+          answer: '{会|あ}った',
+          after: '。',
+          distractors: ['{会|あ}いた', '{会|あ}んだ', '{会|あ}う'],
+          meaning: {
+            en: 'I met a friend yesterday. (casual)',
+            vi: 'Hôm qua tôi đã gặp một người bạn. (nói thân mật)'
+          }
+        },
+        {
+          before: 'きのう この {本|ほん}を ',
+          answer: '{読|よ}んだ',
+          after: '。',
+          distractors: ['{読|よ}みた', '{読|よ}った', '{読|よ}むた'],
+          meaning: {
+            en: 'I read this book yesterday. (casual)',
+            vi: 'Hôm qua tôi đã đọc cuốn sách này. (nói thân mật)'
+          }
+        }
+      ],
       highlights: ['た'],
       title: { en: 'Past plain form (V-た形)', vi: 'Thể た (quá khứ thân mật)' },
       explanation: {
@@ -348,6 +377,35 @@ export const n5Lesson19: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{北|ほっ}{海|かい}{道|どう}へ ',
+          answer: '{行|い}った',
+          after: ' ことが ありますか。',
+          distractors: ['{行|い}いた', '{行|い}きた', '{行|い}く'],
+          meaning: {
+            en: 'Have you ever been to Hokkaido?',
+            vi: 'Bạn đã từng đi đến Hokkaido chưa?'
+          }
+        },
+        {
+          before: '{馬|うま}に {乗|の}った ',
+          answer: 'こと',
+          after: 'が ありますか。',
+          distractors: ['の', 'もの', 'が'],
+          meaning: { en: 'Have you ever ridden a horse?', vi: 'Bạn đã từng cưỡi ngựa chưa?' }
+        },
+        {
+          before: '「{馬|うま}に {乗|の}った ことが ありますか。」「いいえ、',
+          answer: '{一|いち}{度|ど}も',
+          after: ' ありません。」',
+          distractors: ['{一|いち}{度|ど}', 'もう', 'まだ'],
+          meaning: {
+            en: 'Have you ever ridden a horse? - No, never.',
+            vi: 'Bạn đã từng cưỡi ngựa chưa? - Chưa, chưa lần nào.'
+          }
+        }
+      ],
       highlights: ['た', 'が', 'あります', 'か'],
       title: {
         en: 'Past experience (〜たことがあります)',
@@ -414,6 +472,39 @@ export const n5Lesson19: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{休|やす}みの {日|ひ}は テニスを ',
+          answer: 'したり',
+          after: '、{散|さん}{歩|ぽ}を したり します。',
+          distractors: ['して', 'した', 'しり'],
+          meaning: {
+            en: 'On my days off I play tennis, go for walks and so on.',
+            vi: 'Ngày nghỉ tôi chơi tennis, đi dạo...'
+          }
+        },
+        {
+          before:
+            '{冬|ふゆ}{休|やす}みは お{寺|てら}を {見|み}たり、{友|とも}{達|だち}と パーティーを したり ',
+          answer: 'しました',
+          after: '。',
+          distractors: ['します', 'しませんでした', 'して'],
+          meaning: {
+            en: 'During the winter holidays I visited temples, had parties with friends and so on.',
+            vi: 'Kỳ nghỉ đông tôi đã đi xem chùa, dự tiệc với bạn bè...'
+          }
+        },
+        {
+          before: '{日|にち}{曜|よう}{日|び}は {掃|そう}{除|じ}を したり、{洗|せん}{濯|たく}を ',
+          answer: 'したり',
+          after: ' します。',
+          distractors: ['して', 'した', 'しったり'],
+          meaning: {
+            en: 'On Sundays I clean, do the laundry and so on.',
+            vi: 'Chủ nhật tôi dọn dẹp, giặt giũ...'
+          }
+        }
+      ],
       highlights: ['たり', 'します'],
       title: { en: 'Listing activities (〜たり〜たり)', vi: 'Liệt kê hoạt động (〜たり〜たり)' },
       explanation: {
@@ -461,6 +552,32 @@ export const n5Lesson19: Lesson = {
         {
           ja: '{部|へ}{屋|や}が きれいに なりました。',
           meaning: { en: 'The room has become clean.', vi: 'Căn phòng đã trở nên sạch sẽ.' }
+        }
+      ],
+      clozes: [
+        {
+          before: 'だんだん ',
+          answer: '{暖|あたた}かく',
+          after: ' なります。',
+          distractors: ['{暖|あたた}かい', '{暖|あたた}かに', '{暖|あたた}かくて'],
+          meaning: { en: 'It is getting warmer little by little.', vi: 'Trời dần dần ấm lên.' }
+        },
+        {
+          before: 'おかげさまで、もう ',
+          answer: '{元|げん}{気|き}に',
+          after: ' なりました。',
+          distractors: ['{元|げん}{気|き}く', '{元|げん}{気|き}な', '{元|げん}{気|き}で'],
+          meaning: {
+            en: "Thanks to you, I'm well again now.",
+            vi: 'Nhờ trời, tôi đã khỏe lại rồi.'
+          }
+        },
+        {
+          before: '{医|い}{者|しゃ}',
+          answer: 'に',
+          after: ' なりたいです。',
+          distractors: ['を', 'が', 'く'],
+          meaning: { en: 'I want to become a doctor.', vi: 'Tôi muốn trở thành bác sĩ.' }
         }
       ],
       highlights: ['に', 'なります'],

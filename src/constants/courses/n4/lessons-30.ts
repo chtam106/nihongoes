@@ -363,6 +363,35 @@ export const n4Lesson30: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{机|つくえ}の {上|うえ}に メモが {置|お}いて ',
+          answer: 'あります',
+          after: '。',
+          distractors: ['います', 'おきます', 'しまいます'],
+          meaning: {
+            en: 'There is a memo left on the desk.',
+            vi: 'Trên bàn có để sẵn mẩu ghi chú.'
+          }
+        },
+        {
+          before: 'カレンダーに {今|こん}{月|げつ}の {予|よ}{定|てい}が ',
+          answer: '{書|か}いて',
+          after: ' あります。',
+          distractors: ['{書|か}かれて', '{書|か}けて', '{書|か}きて'],
+          meaning: {
+            en: "This month's plans are written on the calendar.",
+            vi: 'Kế hoạch tháng này được ghi sẵn trên tờ lịch.'
+          }
+        },
+        {
+          before: 'カレンダーは {壁|かべ}',
+          answer: 'に',
+          after: ' {掛|か}けて あります。',
+          distractors: ['を', 'で', 'が'],
+          meaning: { en: 'The calendar is hung on the wall.', vi: 'Tờ lịch được treo trên tường.' }
+        }
+      ],
       highlights: ['に', 'が', 'て', 'あり'],
       title: { en: 'Intentional placement (V-てあります)', vi: 'Đặt có chủ ý (V-てあります)' },
       explanation: {
@@ -399,6 +428,38 @@ export const n4Lesson30: Lesson = {
           meaning: { en: 'Please leave the window open.', vi: 'Cứ để cửa sổ mở nhé.' }
         }
       ],
+      clozes: [
+        {
+          before: '{旅|りょ}{行|こう}の {前|まえ}に、{切|きっ}{符|ぷ}を {買|か}って ',
+          answer: 'おきます',
+          after: '。',
+          distractors: ['あります', 'しまいます', 'います'],
+          meaning: {
+            en: 'Before the trip, I buy the tickets in advance.',
+            vi: 'Trước chuyến du lịch, tôi mua sẵn vé.'
+          }
+        },
+        {
+          before: 'はさみを {使|つか}ったら、{元|もと}の {所|ところ}に ',
+          answer: '{戻|もど}して',
+          after: ' おいて ください。',
+          distractors: ['{戻|もど}って', '{戻|もど}しって', '{戻|もど}した'],
+          meaning: {
+            en: 'After using the scissors, please put them back where they were.',
+            vi: 'Dùng kéo xong thì hãy để lại chỗ cũ.'
+          }
+        },
+        {
+          before: '{授|じゅ}{業|ぎょう}の {前|まえ}に ',
+          answer: '{予|よ}{習|しゅう}して',
+          after: ' おきます。',
+          distractors: ['{予|よ}{習|しゅう}し', '{予|よ}{習|しゅう}する', '{予|よ}{習|しゅう}した'],
+          meaning: {
+            en: 'I prepare for the lesson before class.',
+            vi: 'Trước giờ học, tôi chuẩn bị bài sẵn.'
+          }
+        }
+      ],
       highlights: ['て', 'お'],
       title: { en: 'Prepare in advance (V-ておきます)', vi: 'Chuẩn bị trước (V-ておきます)' },
       explanation: {
@@ -430,6 +491,35 @@ export const n4Lesson30: Lesson = {
           meaning: { en: 'The kids are still asleep.', vi: 'Bọn trẻ vẫn còn đang ngủ.' }
         }
       ],
+      clozes: [
+        {
+          before: '',
+          answer: 'まだ',
+          after: ' {雨|あめ}が {降|ふ}っています。',
+          distractors: ['もう', 'また', 'まで'],
+          meaning: { en: 'It is still raining.', vi: 'Trời vẫn còn đang mưa.' }
+        },
+        {
+          before: 'まだ {使|つか}っていますから、その ままに して ',
+          answer: 'おいて',
+          after: ' ください。',
+          distractors: ['あって', 'しまって', 'いて'],
+          meaning: {
+            en: "I'm still using it, so please leave it as it is.",
+            vi: 'Tôi vẫn còn đang dùng nên cứ để nguyên đấy nhé.'
+          }
+        },
+        {
+          before: '「もう {晩|ばん}ごはんを {食|た}べましたか。」「いいえ、まだ ',
+          answer: '{食|た}べていません',
+          after: '。」',
+          distractors: ['{食|た}べませんでした', '{食|た}べました', '{食|た}べています'],
+          meaning: {
+            en: 'Have you had dinner yet? - No, not yet.',
+            vi: 'Bạn đã ăn tối chưa? - Chưa, tôi chưa ăn.'
+          }
+        }
+      ],
       highlights: ['まだ'],
       title: { en: 'Still continuing (まだ)', vi: 'Vẫn còn (まだ)' },
       explanation: {
@@ -458,6 +548,38 @@ export const n4Lesson30: Lesson = {
           meaning: {
             en: 'On my days off I do things like cleaning and laundry. (list noun examples, conversational)',
             vi: 'Ngày nghỉ tôi làm những việc như dọn dẹp, giặt giũ. (liệt kê ví dụ bằng danh từ, kiểu nói chuyện)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '「どんな スポーツを して いますか。」「テニス',
+          answer: 'とか',
+          after: ' {水|すい}{泳|えい}とか……。」',
+          distractors: ['など', 'も', 'は'],
+          meaning: {
+            en: 'What sports do you do? - Things like tennis and swimming...',
+            vi: 'Bạn chơi môn thể thao nào? - Như tennis, bơi lội...'
+          }
+        },
+        {
+          before: '「どんな {料|りょう}{理|り}が {作|つく}れますか。」「カレー',
+          answer: 'とか',
+          after: ' てんぷらとか……。」',
+          distractors: ['など', 'も', 'は'],
+          meaning: {
+            en: 'What dishes can you make? - Things like curry and tempura...',
+            vi: 'Bạn nấu được món gì? - Như cà ri, tempura...'
+          }
+        },
+        {
+          before: 'ビール',
+          answer: 'とか',
+          after: ' ワインとか、いろいろ あります。',
+          distractors: ['など', 'も', 'は'],
+          meaning: {
+            en: 'There are all sorts of things, like beer and wine.',
+            vi: 'Có nhiều thứ như bia, rượu vang...'
           }
         }
       ],
@@ -492,6 +614,35 @@ export const n4Lesson30: Lesson = {
           meaning: {
             en: "I didn't talk to anyone yesterday.",
             vi: 'Hôm qua tôi không nói chuyện với ai cả.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'ほか',
+          answer: 'にも',
+          after: ' {質|しつ}{問|もん}が ありますか。',
+          distractors: ['でも', 'には', 'も'],
+          meaning: { en: 'Are there any other questions?', vi: 'Còn câu hỏi nào khác nữa không?' }
+        },
+        {
+          before: '{連|れん}{休|きゅう}は どこ',
+          answer: 'へも',
+          after: ' {行|い}きません。',
+          distractors: ['へ', 'かへ', 'でも'],
+          meaning: {
+            en: "I'm not going anywhere during the long weekend.",
+            vi: 'Kỳ nghỉ dài này tôi không đi đâu cả.'
+          }
+        },
+        {
+          before: 'この ことは だれ',
+          answer: 'にも',
+          after: ' {言|い}わないで ください。',
+          distractors: ['も', 'がも', 'でも'],
+          meaning: {
+            en: "Please don't tell anyone about this.",
+            vi: 'Chuyện này xin đừng nói với ai cả.'
           }
         }
       ],

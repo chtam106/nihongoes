@@ -412,6 +412,29 @@ export const n4Lesson29: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{窓|まど}が ',
+          answer: '{割|わ}れて',
+          after: ' います。',
+          distractors: ['{割|わ}って', '{割|わ}られて', '{割|わ}れって'],
+          meaning: { en: 'The window is broken.', vi: 'Cửa sổ đang bị vỡ.' }
+        },
+        {
+          before: '{電|でん}{気|き}が ',
+          answer: 'ついて',
+          after: ' います。',
+          distractors: ['つけて', 'つって', 'ついって'],
+          meaning: { en: 'The light is on.', vi: 'Đèn đang sáng.' }
+        },
+        {
+          before: '{会|かい}{議|ぎ}{室|しつ}の ドアが ',
+          answer: '{閉|し}まって',
+          after: ' います。',
+          distractors: ['{閉|し}めて', '{閉|し}まりて', '{閉|し}めって'],
+          meaning: { en: 'The meeting room door is closed.', vi: 'Cửa phòng họp đang đóng.' }
+        }
+      ],
       highlights: ['て', 'い', 'ます'],
       title: { en: 'Resulting states (V-ています)', vi: 'Trạng thái kết quả (V-ています)' },
       explanation: {
@@ -460,6 +483,38 @@ export const n4Lesson29: Lesson = {
           meaning: {
             en: "I'll finish reading this book by tomorrow.",
             vi: 'Tôi sẽ đọc xong cuốn sách này trước ngày mai.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'どこかで {財|さい}{布|ふ}を {落|お}として ',
+          answer: 'しまいました',
+          after: '。',
+          distractors: ['しまいます', 'おきました', 'ありました'],
+          meaning: {
+            en: 'I dropped my wallet somewhere. (regret)',
+            vi: 'Tôi đánh rơi ví ở đâu đó mất rồi. (tiếc nuối)'
+          }
+        },
+        {
+          before: '{漢|かん}{字|じ}の {宿|しゅく}{題|だい}は もう ',
+          answer: 'やって',
+          after: ' しまいました。',
+          distractors: ['やりて', 'やった', 'やる'],
+          meaning: {
+            en: 'I have already finished the kanji homework.',
+            vi: 'Bài tập chữ Hán thì tôi đã làm xong hết rồi.'
+          }
+        },
+        {
+          before: '{昼|ひる}ごはんまでに レポートを {書|か}いて ',
+          answer: 'しまいます',
+          after: '。',
+          distractors: ['しまいました', 'います', 'あります'],
+          meaning: {
+            en: 'I will finish writing the report by lunch.',
+            vi: 'Tôi sẽ viết xong báo cáo trước bữa trưa.'
           }
         }
       ],
@@ -513,6 +568,35 @@ export const n4Lesson29: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'すぐ {交|こう}{番|ばん}',
+          answer: 'に',
+          after: ' {行|い}かないと。',
+          distractors: ['で', 'を', 'が'],
+          meaning: {
+            en: 'I have to go to the police box right away.',
+            vi: 'Phải đi đến đồn cảnh sát ngay thôi.'
+          }
+        },
+        {
+          before: 'あした {病|びょう}{院|いん}',
+          answer: 'に',
+          after: ' {行|い}きます。',
+          distractors: ['で', 'を', 'が'],
+          meaning: {
+            en: "I'm going to the hospital tomorrow.",
+            vi: 'Ngày mai tôi đi đến bệnh viện.'
+          }
+        },
+        {
+          before: '{今|こん}{晩|ばん}は {早|はや}く うち',
+          answer: 'に',
+          after: ' {帰|かえ}ります。',
+          distractors: ['で', 'を', 'が'],
+          meaning: { en: "I'm going home early tonight.", vi: 'Tối nay tôi về nhà sớm.' }
+        }
+      ],
       highlights: ['に'],
       title: { en: 'Destination with に', vi: 'Đích đến với に' },
       explanation: {
@@ -546,6 +630,38 @@ export const n4Lesson29: Lesson = {
           meaning: {
             en: 'That\'s a problem. (reply to "I\'ve lost my key.")',
             vi: 'Vậy thì phiền quá nhỉ. (đáp lại câu "Tôi làm mất chìa khóa rồi.")'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '「{財|さい}{布|ふ}を {落|お}として しまったんです。」「',
+          answer: 'それ',
+          after: 'は {大|たい}{変|へん}ですね。」',
+          distractors: ['その', 'そう', 'あれ'],
+          meaning: {
+            en: "I dropped my wallet. - That's terrible.",
+            vi: 'Tôi đánh rơi ví mất rồi. - Thế thì gay quá nhỉ.'
+          }
+        },
+        {
+          before: '「{早|はや}く {帰|かえ}ったら どうですか。」「ええ、',
+          answer: 'そう',
+          after: ' します。」',
+          distractors: ['それ', 'その', 'ああ'],
+          meaning: {
+            en: "Why don't you go home early? - Yes, I'll do that.",
+            vi: 'Bạn về sớm đi thì hơn? - Vâng, tôi sẽ làm vậy.'
+          }
+        },
+        {
+          before: '「{駅|えき}の {前|まえ}に {新|あたら}しい パン{屋|や}が できましたよ。」「',
+          answer: 'その',
+          after: ' {店|みせ}、もう {行|い}きました。」',
+          distractors: ['それ', 'そう', 'この'],
+          meaning: {
+            en: 'A new bakery opened in front of the station. - I have already been to that shop.',
+            vi: 'Trước ga mới mở một tiệm bánh mì đấy. - Tiệm đó tôi đến rồi.'
           }
         }
       ],
@@ -604,6 +720,35 @@ export const n4Lesson29: Lesson = {
           meaning: { en: 'Oh, here are my glasses!', vi: 'À, kính đây rồi.' }
         }
       ],
+      clozes: [
+        {
+          before: 'かばん、',
+          answer: 'ありました',
+          after: 'よ。',
+          distractors: ['いました', 'ありません', 'あります'],
+          meaning: { en: 'I found the bag.', vi: 'Tìm thấy cái cặp rồi đấy.' }
+        },
+        {
+          before: '「{財|さい}{布|ふ}は ありましたか。」「はい、{交|こう}{番|ばん}に ',
+          answer: 'ありました',
+          after: '。」',
+          distractors: ['いました', 'ありません', 'あります'],
+          meaning: {
+            en: 'Did you find your wallet? - Yes, it was at the police box.',
+            vi: 'Tìm thấy ví chưa? - Rồi, nó ở đồn cảnh sát.'
+          }
+        },
+        {
+          before: '「ミラーさんは？」「あ、あそこに ',
+          answer: 'いました',
+          after: '。」',
+          distractors: ['ありました', 'います', 'いません'],
+          meaning: {
+            en: 'Where is Mr. Miller? - Oh, there he is, over there.',
+            vi: 'Anh Miller đâu rồi? - À, thấy anh ấy ở đằng kia rồi.'
+          }
+        }
+      ],
       highlights: ['あり', 'ました'],
       title: { en: 'Discovery (ありました)', vi: 'Tìm thấy (ありました)' },
       explanation: {
@@ -630,6 +775,32 @@ export const n4Lesson29: Lesson = {
         {
           ja: '{鍵|かぎ}を どこかに {置|お}いて しまいました。',
           meaning: { en: "I've left my key somewhere.", vi: 'Tôi lỡ để chìa khóa ở đâu đó rồi.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '',
+          answer: 'どこかで',
+          after: ' {財|さい}{布|ふ}を {落|お}として しまいました。',
+          distractors: ['どこかに', 'どこでも', 'どこで'],
+          meaning: { en: 'I dropped my wallet somewhere.', vi: 'Tôi đánh rơi ví ở đâu đó mất rồi.' }
+        },
+        {
+          before: '',
+          answer: 'どこかに',
+          after: ' {電|でん}{話|わ}が ありますか。',
+          distractors: ['どこかで', 'どこにも', 'どこでも'],
+          meaning: { en: 'Is there a phone somewhere?', vi: 'Ở đâu đó có điện thoại không?' }
+        },
+        {
+          before: '「{休|やす}みは どこかへ {行|い}きましたか。」「いいえ、',
+          answer: 'どこへも',
+          after: ' {行|い}きませんでした。」',
+          distractors: ['どこかへ', 'どこへ', 'どこでも'],
+          meaning: {
+            en: "Did you go anywhere during the holidays? - No, I didn't go anywhere.",
+            vi: 'Kỳ nghỉ bạn có đi đâu không? - Không, tôi không đi đâu cả.'
+          }
         }
       ],
       highlights: ['どこ', 'か'],

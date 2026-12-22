@@ -377,6 +377,35 @@ export const n4Lesson42: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{私|わたし}は {自|じ}{分|ぶん}の {店|みせ}を {持|も}つ ',
+          answer: 'ために',
+          after: '、{貯|ちょ}{金|きん}しています。',
+          distractors: ['ように', 'のに', 'ので'],
+          meaning: {
+            en: 'I am saving money to have my own shop. (a deliberate goal)',
+            vi: 'Tôi đang tiết kiệm tiền để có cửa hàng riêng. (mục đích có chủ ý)'
+          }
+        },
+        {
+          before: '{引|ひ}っ{越|こ}し',
+          answer: 'の',
+          after: ' ために、{車|くるま}を {借|か}ります。',
+          distractors: ['な', 'に', 'する'],
+          meaning: { en: 'I will rent a car for the move.', vi: 'Tôi thuê xe để chuyển nhà.' }
+        },
+        {
+          before: '{弁|べん}{護|ご}{士|し}に ',
+          answer: 'なる',
+          after: ' ために、{法|ほう}{律|りつ}を {勉|べん}{強|きょう}しています。',
+          distractors: ['なれる', 'なった', 'なり'],
+          meaning: {
+            en: 'I am studying law to become a lawyer.',
+            vi: 'Tôi đang học luật để trở thành luật sư.'
+          }
+        }
+      ],
       highlights: ['ために'],
       title: { en: 'Purpose (〜ために)', vi: 'Mục đích (〜ために)' },
       explanation: {
@@ -429,6 +458,38 @@ export const n4Lesson42: Lesson = {
         {
           ja: 'この {部|へ}{屋|や}は {会|かい}{議|ぎ}に {使|つか}います。',
           meaning: { en: 'This room is used for meetings.', vi: 'Căn phòng này dùng để họp.' }
+        }
+      ],
+      clozes: [
+        {
+          before: 'この はさみは {花|はな}を {切|き}る',
+          answer: 'のに',
+          after: ' {使|つか}います。',
+          distractors: ['ので', 'のは', 'ように'],
+          meaning: {
+            en: 'These scissors are used for cutting flowers.',
+            vi: 'Cái kéo này dùng để cắt hoa.'
+          }
+        },
+        {
+          before: 'この かばんは {大|おお}きくて、{旅|りょ}{行|こう}',
+          answer: 'に',
+          after: ' {便|べん}{利|り}です。',
+          distractors: ['で', 'のに', 'を'],
+          meaning: {
+            en: 'This bag is big and handy for travel.',
+            vi: 'Cái túi này to nên tiện cho việc đi du lịch.'
+          }
+        },
+        {
+          before: '{電|でん}{話|わ}{番|ばん}{号|ごう}を {調|しら}べる',
+          answer: 'のに',
+          after: ' {時|じ}{間|かん}が かかりました。',
+          distractors: ['ので', 'のは', 'から'],
+          meaning: {
+            en: 'It took time to look up the phone number.',
+            vi: 'Tôi mất nhiều thời gian để tra số điện thoại.'
+          }
         }
       ],
       highlights: ['に'],
@@ -490,6 +551,38 @@ export const n4Lesson42: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{私|わたし}は ボーナスの {半|はん}{分|ぶん}',
+          answer: 'は',
+          after: ' {貯|ちょ}{金|きん}する つもりです。',
+          distractors: ['も', 'が', 'を'],
+          meaning: {
+            en: 'I intend to save at least half of my bonus. (a minimum)',
+            vi: 'Tôi định để dành ít nhất một nửa tiền thưởng. (mức tối thiểu)'
+          }
+        },
+        {
+          before: 'えっ、{半|はん}{分|ぶん}',
+          answer: 'も',
+          after: ' {貯|ちょ}{金|きん}するんですか。',
+          distractors: ['は', 'が', 'を'],
+          meaning: {
+            en: 'What, you are saving as much as half? (surprised at how much)',
+            vi: 'Hả, bạn để dành những một nửa cơ à? (ngạc nhiên vì nhiều)'
+          }
+        },
+        {
+          before: 'この {仕|し}{事|ごと}は {少|すく}なくても 1{週|しゅう}{間|かん}',
+          answer: 'は',
+          after: ' かかります。',
+          distractors: ['も', 'が', 'を'],
+          meaning: {
+            en: 'This job will take at least a week.',
+            vi: 'Công việc này ít nhất cũng mất 1 tuần.'
+          }
+        }
+      ],
       highlights: ['は', 'も'],
       title: { en: 'Quantifier emphasis (は / も)', vi: 'Nhấn mức lượng (は / も)' },
       explanation: {
@@ -522,6 +615,39 @@ export const n4Lesson42: Lesson = {
           meaning: {
             en: 'This picture was painted by Picasso.',
             vi: 'Bức tranh này do Picasso vẽ.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'チキンラーメンは 1958{年|ねん}に {安|あん}{藤|どう}{百|もも}{福|ふく}',
+          answer: 'によって',
+          after: ' {発|はつ}{明|めい}されました。',
+          distractors: ['に', 'から', 'で'],
+          meaning: {
+            en: 'Chicken Ramen was invented by Momofuku Ando in 1958.',
+            vi: 'Mì gà ăn liền được Ando Momofuku phát minh năm 1958.'
+          }
+        },
+        {
+          before:
+            '「{源|げん}{氏|じ}{物|もの}{語|がたり}」は {紫|むらさき}{式|しき}{部|ぶ}によって ',
+          answer: '{書|か}かれました',
+          after: '。',
+          distractors: ['{書|か}きました', '{書|か}けました', '{書|か}かせました'],
+          meaning: {
+            en: 'The Tale of Genji was written by Murasaki Shikibu.',
+            vi: 'Truyện Genji do Murasaki Shikibu viết.'
+          }
+        },
+        {
+          before: '{電|でん}{話|わ}は ベル',
+          answer: 'によって',
+          after: ' {発|はつ}{明|めい}されました。',
+          distractors: ['に', 'から', 'で'],
+          meaning: {
+            en: 'The telephone was invented by Bell.',
+            vi: 'Điện thoại được Bell phát minh.'
           }
         }
       ],

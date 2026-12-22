@@ -238,6 +238,32 @@ export const n4Lesson43: Lesson = {
           meaning: { en: "It looks like it's going to rain.", vi: 'Trời có vẻ sắp mưa.' }
         }
       ],
+      clozes: [
+        {
+          before: '{今|いま}にも {雨|あめ}が ',
+          answer: '{降|ふ}り',
+          after: 'そうです。',
+          distractors: ['{降|ふ}る', '{降|ふ}って', '{降|ふ}った'],
+          meaning: {
+            en: 'It looks like it will rain any moment.',
+            vi: 'Trời trông như sắp mưa đến nơi.'
+          }
+        },
+        {
+          before: 'この {料|りょう}{理|り}は ',
+          answer: '{辛|から}',
+          after: 'そうです。',
+          distractors: ['{辛|から}い', '{辛|から}く', '{辛|から}いな'],
+          meaning: { en: 'This dish looks spicy.', vi: 'Món này trông có vẻ cay.' }
+        },
+        {
+          before: 'ワンさんは ',
+          answer: '{元|げん}{気|き}',
+          after: 'そうです。',
+          distractors: ['{元|げん}{気|き}な', '{元|げん}{気|き}だ', '{元|げん}{気|き}の'],
+          meaning: { en: 'Mr. Wang looks well.', vi: 'Anh Wang trông có vẻ khỏe.' }
+        }
+      ],
       highlights: ['そう'],
       title: { en: 'Looks like (そうです)', vi: 'Có vẻ (~そうです)' },
       explanation: {
@@ -278,6 +304,38 @@ export const n4Lesson43: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'ちょっと たばこを ',
+          answer: '{買|か}って',
+          after: ' {来|き}ます。',
+          distractors: ['{買|か}いて', '{買|か}う', '{買|か}った'],
+          meaning: {
+            en: "I'll go buy some cigarettes and come back.",
+            vi: 'Tôi đi mua thuốc lá một chút rồi về.'
+          }
+        },
+        {
+          before: '{郵|ゆう}{便|びん}{局|きょく}へ {行|い}って ',
+          answer: '{来|き}ます',
+          after: '。',
+          distractors: ['{来|き}ました', 'います', '{行|い}きます'],
+          meaning: {
+            en: "I'll go to the post office and come back.",
+            vi: 'Tôi đi đến bưu điện rồi về.'
+          }
+        },
+        {
+          before: 'スーパーで {牛|ぎゅう}{乳|にゅう}を {買|か}って ',
+          answer: '{来|き}ます',
+          after: '。',
+          distractors: ['あります', 'おきます', 'います'],
+          meaning: {
+            en: "I'll go buy some milk at the supermarket and come back.",
+            vi: 'Tôi đi đến siêu thị mua sữa rồi về.'
+          }
+        }
+      ],
       highlights: ['来'],
       title: { en: 'Go and come back (V-te 来ます)', vi: 'Đi làm rồi về (V-te 来ます)' },
       explanation: {
@@ -317,6 +375,38 @@ export const n4Lesson43: Lesson = {
           meaning: {
             en: 'Could you close the window? (asking someone you know, moderately polite)',
             vi: 'Bạn đóng cửa sổ giúp tôi được không? (nhờ người quen, lịch sự vừa phải)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'お{弁|べん}{当|とう}を {買|か}って {来|き}て ',
+          answer: 'くれませんか',
+          after: '。',
+          distractors: ['くれましたか', 'あげませんか', 'もらいませんか'],
+          meaning: {
+            en: 'Could you go buy me a boxed lunch? (asking a colleague)',
+            vi: 'Bạn mua giúp tôi hộp cơm được không? (nhờ đồng nghiệp)'
+          }
+        },
+        {
+          before: 'ちょっと {手|て}{伝|つだ}って ',
+          answer: 'くれませんか',
+          after: '。',
+          distractors: ['くれましたか', 'あげませんか', 'もらいませんか'],
+          meaning: {
+            en: 'Could you help me a bit? (asking a colleague)',
+            vi: 'Bạn giúp tôi một chút được không? (nhờ đồng nghiệp)'
+          }
+        },
+        {
+          before: 'その {窓|まど}を ',
+          answer: '{閉|し}めて',
+          after: ' くれませんか。',
+          distractors: ['{閉|し}まって', '{閉|し}めって', '{閉|し}めた'],
+          meaning: {
+            en: 'Could you close that window?',
+            vi: 'Bạn đóng giúp tôi cái cửa sổ đó được không?'
           }
         }
       ],

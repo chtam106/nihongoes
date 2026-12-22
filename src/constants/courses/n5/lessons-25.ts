@@ -240,6 +240,35 @@ export const n5Lesson25: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{田|いな}{舎|か}に ',
+          answer: '{帰|かえ}ったら',
+          after: '、おじいちゃんに {会|あ}います。',
+          distractors: ['{帰|かえ}りたら', '{帰|かえ}っても', '{帰|かえ}ったり'],
+          meaning: {
+            en: "When I go back to the countryside, I'll see my grandpa.",
+            vi: 'Khi về quê, tôi sẽ gặp ông.'
+          }
+        },
+        {
+          before: '{仕|し}{事|ごと}が ',
+          answer: '{終|お}わったら',
+          after: '、すぐ {帰|かえ}ります。',
+          distractors: ['{終|お}わりたら', '{終|お}わっても', '{終|お}わったり'],
+          meaning: { en: "As soon as work is over, I'll go home.", vi: 'Xong việc là tôi về ngay.' }
+        },
+        {
+          before: '',
+          answer: '{暇|ひま}だったら',
+          after: '、{一|いっ}{緒|しょ}に {買|か}い{物|もの}に {行|い}きましょう。',
+          distractors: ['{暇|ひま}かったら', '{暇|ひま}なたら', '{暇|ひま}でも'],
+          meaning: {
+            en: "If you're free, let's go shopping together.",
+            vi: 'Nếu rảnh thì cùng đi mua sắm nhé.'
+          }
+        }
+      ],
       highlights: ['たら'],
       title: { en: 'If / when (V-たら)', vi: 'Nếu / khi (V-たら)' },
       explanation: {
@@ -308,6 +337,38 @@ export const n5Lesson25: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{雨|あめ}が ',
+          answer: '{降|ふ}っても',
+          after: '、{試|し}{合|あい}は あります。',
+          distractors: ['{降|ふ}ったら', '{降|ふ}りても', '{降|ふ}っては'],
+          meaning: {
+            en: 'Even if it rains, the match will be held.',
+            vi: 'Dù trời mưa, trận đấu vẫn diễn ra.'
+          }
+        },
+        {
+          before: 'いくら {練|れん}{習|しゅう}し',
+          answer: 'ても',
+          after: '、まだ {上|じょう}{手|ず}じゃ ありません。',
+          distractors: ['たら', 'て', 'ては'],
+          meaning: {
+            en: "No matter how much I practice, I'm still not good.",
+            vi: 'Dù luyện tập bao nhiêu, tôi vẫn chưa giỏi.'
+          }
+        },
+        {
+          before: 'この {本|ほん}は ',
+          answer: '{高|たか}くても',
+          after: '、{買|か}いたいです。',
+          distractors: ['{高|たか}いても', '{高|たか}かったら', '{高|たか}でも'],
+          meaning: {
+            en: 'Even if this book is expensive, I want to buy it.',
+            vi: 'Cuốn sách này dù đắt tôi vẫn muốn mua.'
+          }
+        }
+      ],
       highlights: ['ても'],
       title: { en: 'Even if (V-ても)', vi: 'Dù / dù cho (V-ても)' },
       explanation: {
@@ -343,6 +404,38 @@ export const n5Lesson25: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '',
+          answer: 'もし',
+          after: ' {時|じ}{間|かん}が あったら、{旅|りょ}{行|こう}したいです。',
+          distractors: ['いくら', 'たぶん', 'きっと'],
+          meaning: {
+            en: 'If I had time, I would like to travel.',
+            vi: 'Nếu có thời gian, tôi muốn đi du lịch.'
+          }
+        },
+        {
+          before: 'もし チャンスが ',
+          answer: 'あったら',
+          after: '、{留|りゅう}{学|がく}したいです。',
+          distractors: ['あっても', 'あると', 'あったり'],
+          meaning: {
+            en: 'If I get the chance, I want to study abroad.',
+            vi: 'Nếu có cơ hội, tôi muốn đi du học.'
+          }
+        },
+        {
+          before: 'もし {雨|あめ}が ',
+          answer: '{降|ふ}ったら',
+          after: '、どこも {行|い}きません。',
+          distractors: ['{降|ふ}っても', '{降|ふ}りたら', '{降|ふ}ったり'],
+          meaning: {
+            en: "If it rains, I won't go anywhere.",
+            vi: 'Nếu trời mưa thì tôi không đi đâu cả.'
+          }
+        }
+      ],
       highlights: ['もし', 'たら'],
       title: {
         en: 'Emphasizing a hypothetical (もし〜たら)',
@@ -374,6 +467,38 @@ export const n5Lesson25: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '',
+          answer: 'いくら',
+          after: ' {年|とし}を {取|と}っても、{元|げん}{気|き}で いたいです。',
+          distractors: ['もし', 'たぶん', 'なかなか'],
+          meaning: {
+            en: 'No matter how old I get, I want to stay healthy.',
+            vi: 'Dù có già đi bao nhiêu, tôi vẫn muốn khỏe mạnh.'
+          }
+        },
+        {
+          before: 'いくら {考|かんが}え',
+          answer: 'ても',
+          after: '、わかりません。',
+          distractors: ['たら', 'て', 'ては'],
+          meaning: {
+            en: "No matter how much I think, I don't understand.",
+            vi: 'Dù nghĩ bao nhiêu tôi cũng không hiểu.'
+          }
+        },
+        {
+          before: 'いくら {電|でん}{話|わ}を ',
+          answer: 'かけても',
+          after: '、だれも {出|で}ません。',
+          distractors: ['かけたら', 'かけて', 'かけては'],
+          meaning: {
+            en: 'No matter how many times I call, nobody answers.',
+            vi: 'Dù gọi điện bao nhiêu lần cũng không ai nghe máy.'
+          }
+        }
+      ],
       highlights: ['いくら', 'ても'],
       title: { en: 'No matter how much (いくら〜ても)', vi: 'Dù bao nhiêu (いくら〜ても)' },
       explanation: {
@@ -398,6 +523,38 @@ export const n5Lesson25: Lesson = {
           meaning: {
             en: 'When my friend comes, we will have dinner together.',
             vi: 'Khi bạn tôi đến, chúng tôi sẽ cùng ăn tối.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'バス',
+          answer: 'が',
+          after: ' {来|こ}なかったら、タクシーで {行|い}きます。',
+          distractors: ['は', 'を', 'で'],
+          meaning: {
+            en: "If the bus doesn't come, I'll take a taxi.",
+            vi: 'Nếu xe buýt không đến, tôi sẽ đi taxi.'
+          }
+        },
+        {
+          before: '{雨|あめ}',
+          answer: 'が',
+          after: ' {降|ふ}っても、{子|こ}どもたちは {外|そと}で {遊|あそ}びます。',
+          distractors: ['は', 'を', 'に'],
+          meaning: {
+            en: 'Even if it rains, the children play outside.',
+            vi: 'Dù trời mưa, bọn trẻ vẫn chơi ở ngoài.'
+          }
+        },
+        {
+          before: '{友|とも}{達|だち}',
+          answer: 'が',
+          after: ' {来|き}たら、{一|いっ}{緒|しょ}に {食|しょく}{事|じ}します。',
+          distractors: ['は', 'を', 'に'],
+          meaning: {
+            en: 'When my friend comes, we will eat together.',
+            vi: 'Khi bạn tôi đến, chúng tôi sẽ cùng ăn cơm.'
           }
         }
       ],
@@ -432,6 +589,38 @@ export const n5Lesson25: Lesson = {
           meaning: {
             en: 'Exercising every day is important.',
             vi: 'Tập thể dục mỗi ngày là điều quan trọng.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'グループで {働|はたら}く ',
+          answer: 'こと',
+          after: 'は {大|たい}{変|へん}ですが、チャンスも {多|おお}いです。',
+          distractors: ['もの', 'とき', 'が'],
+          meaning: {
+            en: 'Working in a group is hard, but there are many chances.',
+            vi: 'Làm việc theo nhóm thì vất vả nhưng cũng nhiều cơ hội.'
+          }
+        },
+        {
+          before: '{日|に}{本|ほん}{語|ご}を {話|はな}す ',
+          answer: 'こと',
+          after: 'は {難|むずか}しくないです。',
+          distractors: ['もの', 'とき', 'が'],
+          meaning: {
+            en: 'Speaking Japanese is not difficult.',
+            vi: 'Nói tiếng Nhật thì không khó.'
+          }
+        },
+        {
+          before: '{毎|まい}{朝|あさ} {散|さん}{歩|ぽ}する ',
+          answer: 'こと',
+          after: 'は {体|からだ}に いいです。',
+          distractors: ['もの', 'とき', 'が'],
+          meaning: {
+            en: 'Taking a walk every morning is good for your health.',
+            vi: 'Đi dạo mỗi sáng thì tốt cho sức khỏe.'
           }
         }
       ],

@@ -333,6 +333,38 @@ export const n4Lesson40: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'JL107{便|びん}が {何|なん}{時|じ}に {着|つ}く',
+          answer: 'か',
+          after: '、{調|しら}べて ください。',
+          distractors: ['かどうか', 'のを', 'と'],
+          meaning: {
+            en: 'Please find out what time flight JL107 arrives.',
+            vi: 'Hãy kiểm tra xem chuyến bay JL107 đến lúc mấy giờ.'
+          }
+        },
+        {
+          before: '{台|たい}{風|ふう}が {東|とう}{京|きょう}に {来|く}る',
+          answer: 'かどうか',
+          after: '、まだ わかりません。',
+          distractors: ['かな', 'のを', 'と'],
+          meaning: {
+            en: "We don't know yet whether the typhoon will come to Tokyo.",
+            vi: 'Vẫn chưa biết bão có đến Tokyo hay không.'
+          }
+        },
+        {
+          before: 'パーティーに {行|い}く かどうか、',
+          answer: 'まだ',
+          after: ' {決|き}めて いません。',
+          distractors: ['もう', 'また', 'ずっと'],
+          meaning: {
+            en: "I haven't decided yet whether to go to the party.",
+            vi: 'Tôi vẫn chưa quyết định có đi dự tiệc hay không.'
+          }
+        }
+      ],
       highlights: ['か'],
       title: { en: 'Embedded questions (か / かどうか)', vi: 'Câu hỏi lồng (か / かどうか)' },
       explanation: {
@@ -364,6 +396,32 @@ export const n4Lesson40: Lesson = {
           meaning: { en: 'May I try on these clothes?', vi: 'Tôi mặc thử bộ đồ này được không?' }
         }
       ],
+      clozes: [
+        {
+          before: 'もう {一|いち}{度|ど} {試|ため}しに やって ',
+          answer: 'みます',
+          after: '。',
+          distractors: ['みせます', 'おきます', 'しまいます'],
+          meaning: { en: "I'll try doing it once more.", vi: 'Tôi sẽ thử làm lại một lần nữa.' }
+        },
+        {
+          before: '{長|なが}{崎|さき}へ {行|い}った ことが ありませんが、{一|いち}{度|ど} ',
+          answer: '{行|い}って',
+          after: ' みたいです。',
+          distractors: ['{行|い}き', '{行|い}く', '{行|い}った'],
+          meaning: {
+            en: "I've never been to Nagasaki, but I'd like to go once.",
+            vi: 'Tôi chưa từng đi Nagasaki, tôi muốn đi thử một lần.'
+          }
+        },
+        {
+          before: 'この {服|ふく}を {着|き}て ',
+          answer: 'みても',
+          after: ' いいですか。',
+          distractors: ['みせても', 'おいても', 'いても'],
+          meaning: { en: 'May I try this on?', vi: 'Tôi mặc thử bộ đồ này được không?' }
+        }
+      ],
       highlights: ['み'],
       title: { en: 'Try doing (てみます)', vi: 'Thử làm (てみます)' },
       explanation: {
@@ -393,6 +451,38 @@ export const n4Lesson40: Lesson = {
         {
           ja: 'この {箱|はこ}の {重|おも}さを {量|はか}って ください。',
           meaning: { en: 'Please weigh this box.', vi: 'Hãy cân xem cái hộp này nặng bao nhiêu.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{山|やま}の ',
+          answer: '{高|たか}さ',
+          after: 'は どうやって {測|はか}るか、{知|し}っていますか。',
+          distractors: ['{高|たか}い', '{高|たか}く', '{高|たか}いさ'],
+          meaning: {
+            en: 'Do you know how the height of a mountain is measured?',
+            vi: 'Bạn có biết người ta đo độ cao của núi bằng cách nào không?'
+          }
+        },
+        {
+          before: '{新|あたら}しい {橋|はし}の ',
+          answer: '{長|なが}さ',
+          after: 'は 3,911メートルです。',
+          distractors: ['{長|なが}い', '{長|なが}く', '{長|なが}いさ'],
+          meaning: {
+            en: 'The new bridge is 3,911 meters long.',
+            vi: 'Chiều dài của cây cầu mới là 3.911 mét.'
+          }
+        },
+        {
+          before: '{親|おや}の {愛|あい}{情|じょう}の ',
+          answer: '{大|たい}{切|せつ}さ',
+          after: 'が わかりました。',
+          distractors: ['{大|たい}{切|せつ}な', '{大|たい}{切|せつ}なさ', '{大|たい}{切|せつ}に'],
+          meaning: {
+            en: "I came to understand how precious parents' love is.",
+            vi: 'Tôi đã hiểu được sự quý giá của tình thương cha mẹ.'
+          }
         }
       ],
       highlights: ['さ'],
@@ -427,6 +517,38 @@ export const n4Lesson40: Lesson = {
           meaning: {
             en: "I wonder if it'll be sunny tomorrow. (casual)",
             vi: 'Không biết ngày mai trời có nắng không nhỉ. (nói thân mật)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'ハンスは {学|がっ}{校|こう}で {元|げん}{気|き}',
+          answer: 'かな',
+          after: '。',
+          distractors: ['だかな', 'なかな', 'ですかな'],
+          meaning: {
+            en: 'I wonder if Hans is doing okay at school. (casual)',
+            vi: 'Không biết Hans ở trường có khỏe không nhỉ. (tự hỏi, nói thân mật)'
+          }
+        },
+        {
+          before: 'あした {雨|あめ}が {降|ふ}る',
+          answer: 'かな',
+          after: '。',
+          distractors: ['ですかな', 'ましょうか', 'かどうか'],
+          meaning: {
+            en: 'I wonder if it will rain tomorrow. (casual)',
+            vi: 'Không biết mai có mưa không nhỉ. (tự hỏi, nói thân mật)'
+          }
+        },
+        {
+          before: 'この ケーキ、おいしい',
+          answer: 'かな',
+          after: '。',
+          distractors: ['だかな', 'なかな', 'ですかな'],
+          meaning: {
+            en: 'I wonder if this cake is tasty. (casual)',
+            vi: 'Không biết cái bánh này có ngon không nhỉ. (tự hỏi, nói thân mật)'
           }
         }
       ],
