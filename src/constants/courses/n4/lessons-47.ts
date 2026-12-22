@@ -314,6 +314,38 @@ export const n4Lesson47: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{天|てん}{気|き}{予|よ}{報|ほう}に よると、あした ',
+          answer: '{寒|さむ}くなる',
+          after: ' そうです。',
+          distractors: ['{寒|さむ}くなり', '{寒|さむ}くなります', '{寒|さむ}くなって'],
+          meaning: {
+            en: 'According to the forecast, it will get cold tomorrow.',
+            vi: 'Theo dự báo thời tiết thì nghe nói ngày mai trời trở lạnh.'
+          }
+        },
+        {
+          before: '{渡|わた}{辺|なべ}さんは {最|さい}{近|きん} {婚|こん}{約|やく}',
+          answer: 'した',
+          after: ' そうです。',
+          distractors: ['し', 'する', 'して'],
+          meaning: {
+            en: 'I hear Ms. Watanabe recently got engaged. (heard from others)',
+            vi: 'Nghe nói chị Watanabe mới đính hôn. (nghe người khác kể)'
+          }
+        },
+        {
+          before: 'あの {店|みせ}の ケーキは とても {有|ゆう}{名|めい}',
+          answer: 'だ',
+          after: ' そうです。',
+          distractors: ['な', 'です', 'の'],
+          meaning: {
+            en: "I hear that shop's cakes are very famous. (heard from others)",
+            vi: 'Nghe nói bánh của tiệm kia rất nổi tiếng. (nghe người khác kể)'
+          }
+        }
+      ],
       highlights: ['そう'],
       title: { en: 'I hear that ~ (hearsay そうです)', vi: 'Nghe nói ~ (そうです truyền tin)' },
       explanation: {
@@ -356,6 +388,38 @@ export const n4Lesson47: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{隣|となり}の {部|へ}{屋|や}に {人|ひと}が いる ',
+          answer: 'ようです',
+          after: '。',
+          distractors: ['そうです', 'ばかりです', 'ところです'],
+          meaning: {
+            en: 'There seems to be someone in the next room. (judging from the sounds)',
+            vi: 'Hình như có người ở phòng bên cạnh. (đoán từ tiếng động)'
+          }
+        },
+        {
+          before: '{人|ひと}が たくさん {集|あつ}まっている から、{事|じ}{故|こ}',
+          answer: 'が',
+          after: ' あった ようです。',
+          distractors: ['を', 'に', 'で'],
+          meaning: {
+            en: 'A lot of people have gathered, so there seems to have been an accident.',
+            vi: 'Nhiều người tụ tập nên hình như đã có tai nạn.'
+          }
+        },
+        {
+          before: '{田|た}{中|なか}さんは きょう {休|やす}み',
+          answer: 'の',
+          after: ' ようです。',
+          distractors: ['な', 'だ', 'に'],
+          meaning: {
+            en: 'It seems Mr. Tanaka is off today.',
+            vi: 'Hình như hôm nay anh Tanaka nghỉ.'
+          }
+        }
+      ],
       highlights: ['よう'],
       title: { en: 'It seems ~ (〜ようです)', vi: 'Hình như ~ (〜ようです)' },
       explanation: {
@@ -395,6 +459,32 @@ export const n4Lesson47: Lesson = {
             en: "There's a nice smell coming from the kitchen.",
             vi: 'Từ bếp tỏa ra mùi thơm.'
           }
+        }
+      ],
+      clozes: [
+        {
+          before: '{隣|となり}の {部|へ}{屋|や}から ピアノの {音|おと}',
+          answer: 'が',
+          after: ' しますね。',
+          distractors: ['を', 'に', 'で'],
+          meaning: {
+            en: 'I can hear a piano from the next room.',
+            vi: 'Có tiếng đàn piano từ phòng bên cạnh nhỉ.'
+          }
+        },
+        {
+          before: 'いい {花|はな}の においが ',
+          answer: 'します',
+          after: '。',
+          distractors: ['なります', 'できます', 'つきます'],
+          meaning: { en: 'There is a nice smell of flowers.', vi: 'Có mùi hoa thơm.' }
+        },
+        {
+          before: 'この スープは {少|すこ}し {辛|から}い {味|あじ}が ',
+          answer: 'します',
+          after: '。',
+          distractors: ['なります', 'できます', 'つきます'],
+          meaning: { en: 'This soup tastes a little spicy.', vi: 'Món súp này có vị hơi cay.' }
         }
       ],
       highlights: ['が', 'し'],

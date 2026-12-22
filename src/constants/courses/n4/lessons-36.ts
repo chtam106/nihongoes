@@ -313,6 +313,38 @@ export const n4Lesson36: Lesson = {
           meaning: { en: "I take notes so I won't forget.", vi: 'Tôi ghi chú lại để không quên.' }
         }
       ],
+      clozes: [
+        {
+          before: '{忘|わす}れない ',
+          answer: 'ように',
+          after: ' メモします。',
+          distractors: ['ために', 'のに', 'ことに'],
+          meaning: {
+            en: "I take notes so that I won't forget.",
+            vi: 'Tôi ghi chú lại để khỏi quên.'
+          }
+        },
+        {
+          before: '{毎|まい}{日|にち} {練|れん}{習|しゅう}して ',
+          answer: '{泳|およ}げる',
+          after: ' ように しています。',
+          distractors: ['{泳|およ}ぐ', '{泳|およ}げた', '{泳|およ}ぎ'],
+          meaning: {
+            en: 'I practice every day so that I can swim.',
+            vi: 'Ngày nào tôi cũng luyện tập để bơi được.'
+          }
+        },
+        {
+          before: '{後|うし}ろの {人|ひと}にも {聞|き}こえる ように、{大|おお}きい {声|こえ}で ',
+          answer: '{話|はな}して',
+          after: ' ください。',
+          distractors: ['{話|はな}す', '{話|はな}せる', '{話|はな}した'],
+          meaning: {
+            en: 'Please speak loudly so the people at the back can hear too.',
+            vi: 'Hãy nói to để người ngồi sau cũng nghe thấy.'
+          }
+        }
+      ],
       highlights: ['ように'],
       title: {
         en: 'Purpose with ように (V-dictionary)',
@@ -348,6 +380,39 @@ export const n4Lesson36: Lesson = {
           meaning: {
             en: "Lately I've stopped eating breakfast.",
             vi: 'Dạo này tôi không còn ăn sáng nữa.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'やっと {自|じ}{転|てん}{車|しゃ}に ',
+          answer: '{乗|の}れる',
+          after: ' ように なりました。',
+          distractors: ['{乗|の}る', '{乗|の}られる', '{乗|の}れた'],
+          meaning: {
+            en: 'At last I can ride a bicycle.',
+            vi: 'Cuối cùng tôi cũng đã đi được xe đạp.'
+          }
+        },
+        {
+          before:
+            '{日|に}{本|ほん}に {来|き}てから、{毎|まい}{朝|あさ} {朝|あさ}ごはんを {食|た}べる ように ',
+          answer: 'なりました',
+          after: '。',
+          distractors: ['しました', 'しています', 'ありました'],
+          meaning: {
+            en: 'Since coming to Japan, I have started eating breakfast every morning. (a change that came about, not an effort)',
+            vi: 'Từ khi sang Nhật, tôi đã thành thói quen ăn sáng mỗi ngày. (tự nhiên thay đổi, không phải do cố gắng)'
+          }
+        },
+        {
+          before: '{子|こ}どもは {野|や}{菜|さい}を ',
+          answer: '{食|た}べなく',
+          after: ' なりました。',
+          distractors: ['{食|た}べない', '{食|た}べないで', '{食|た}べなくて'],
+          meaning: {
+            en: 'My child stopped eating vegetables.',
+            vi: 'Con tôi không còn ăn rau nữa.'
           }
         }
       ],
@@ -411,6 +476,36 @@ export const n4Lesson36: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '',
+          answer: '{遅|ち}{刻|こく}しない',
+          after: ' ように して ください。',
+          distractors: [
+            '{遅|ち}{刻|こく}しなく',
+            '{遅|ち}{刻|こく}すない',
+            '{遅|ち}{刻|こく}しないで'
+          ],
+          meaning: { en: 'Please try not to be late.', vi: 'Xin cố gắng đừng đến muộn.' }
+        },
+        {
+          before: 'もっと {野|や}{菜|さい}を {食|た}べる ように ',
+          answer: 'して',
+          after: ' ください。',
+          distractors: ['なって', 'いて', 'あって'],
+          meaning: { en: 'Please try to eat more vegetables.', vi: 'Hãy cố gắng ăn nhiều rau hơn.' }
+        },
+        {
+          before: '{夜|よる} {遅|おそ}くまで ゲームを しない ',
+          answer: 'ように',
+          after: ' して ください。',
+          distractors: ['ために', 'のに', 'ないで'],
+          meaning: {
+            en: 'Please try not to play games until late at night.',
+            vi: 'Hãy cố gắng đừng chơi game đến khuya.'
+          }
+        }
+      ],
       highlights: ['ように'],
       title: { en: 'Gentle request with ように', vi: 'Nhờ nhẹ nhàng với ように' },
       explanation: {
@@ -439,6 +534,38 @@ export const n4Lesson36: Lesson = {
           meaning: {
             en: "It's Sunday today, so the bank is closed.",
             vi: 'Hôm nay là Chủ nhật nên ngân hàng nghỉ.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'この {図|と}{書|しょ}{館|かん}は {静|しず}か',
+          answer: 'だから',
+          after: '、よく ここで {勉|べん}{強|きょう}します。',
+          distractors: ['から', 'なから', 'のから'],
+          meaning: {
+            en: 'This library is quiet, so I often study here.',
+            vi: 'Thư viện này yên tĩnh nên tôi hay học ở đây.'
+          }
+        },
+        {
+          before: 'あしたは {休|やす}み',
+          answer: 'だから',
+          after: '、ゆっくり {寝|ね}よう。',
+          distractors: ['から', 'なから', 'のから'],
+          meaning: {
+            en: "Tomorrow is a day off, so let's sleep in. (casual)",
+            vi: 'Mai là ngày nghỉ nên ngủ cho thoải mái thôi. (nói thân mật)'
+          }
+        },
+        {
+          before: '{外|そと}は ',
+          answer: '{寒|さむ}い',
+          after: 'から、コートを {着|き}て {行|い}きなさい。',
+          distractors: ['{寒|さむ}いだ', '{寒|さむ}', '{寒|さむ}いな'],
+          meaning: {
+            en: "It's cold outside, so put on a coat before you go.",
+            vi: 'Ngoài trời lạnh nên hãy mặc áo khoác vào rồi đi.'
           }
         }
       ],

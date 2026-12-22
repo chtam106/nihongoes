@@ -369,6 +369,38 @@ export const n4Lesson26: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{明日|あした}から {旅|りょ}{行|こう}に {行|い}く',
+          answer: 'んです',
+          after: '。',
+          distractors: ['なんです', 'んですか', 'ます'],
+          meaning: {
+            en: "I'm going on a trip from tomorrow, you see. (explaining)",
+            vi: 'Từ mai tôi đi du lịch đấy. (giải thích)'
+          }
+        },
+        {
+          before: '{今日|きょう}は {休|やす}み',
+          answer: 'なん',
+          after: 'です。',
+          distractors: ['ん', 'だん', 'の'],
+          meaning: {
+            en: 'Today is a day off, you see. (explaining)',
+            vi: 'Hôm nay là ngày nghỉ mà. (giải thích)'
+          }
+        },
+        {
+          before: '「どうして {遅|おく}れたんですか。」「バスが ',
+          answer: '{来|こ}なかった',
+          after: 'んです。」',
+          distractors: ['{来|こ}ない', '{来|こ}なかったです', '{来|き}ませんでした'],
+          meaning: {
+            en: "Why were you late? - The bus didn't come.",
+            vi: 'Sao bạn đến muộn vậy? - Vì xe buýt không đến.'
+          }
+        }
+      ],
       highlights: ['ん', 'です'],
       title: { en: 'Explanatory form (〜んです)', vi: 'Thể giải thích (〜んです)' },
       explanation: {
@@ -451,6 +483,38 @@ export const n4Lesson26: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'お{湯|ゆ}が {出|で}ない',
+          answer: 'んですが',
+          after: '……。',
+          distractors: ['んですから', 'ですが', 'んですか'],
+          meaning: {
+            en: "The hot water isn't coming out... (leading into a request)",
+            vi: 'Nước nóng không chảy ra ạ... (mở đầu để nhờ giúp)'
+          }
+        },
+        {
+          before: '{頭|あたま}が ',
+          answer: '{痛|いた}い',
+          after: 'んですが、{帰|かえ}っても いいですか。',
+          distractors: ['{痛|いた}いな', '{痛|いた}かった', '{痛|いた}くて'],
+          meaning: {
+            en: 'I have a headache. May I go home?',
+            vi: 'Tôi bị đau đầu, tôi về được không ạ?'
+          }
+        },
+        {
+          before: '{来|らい}{週|しゅう} {友|とも}{達|だち}と スキーに {行|い}く',
+          answer: 'んですが',
+          after: '、ミラーさんも いっしょに {行|い}きませんか。',
+          distractors: ['んですから', 'んですか', 'ですが'],
+          meaning: {
+            en: "I'm going skiing with friends next week. Would you like to come too, Mr. Miller?",
+            vi: 'Tuần sau tôi đi trượt tuyết với bạn bè, anh Miller có muốn đi cùng không?'
+          }
+        }
+      ],
       highlights: ['ん', 'です', 'が'],
       title: { en: 'Softening before a request (〜んですが)', vi: 'Mở đầu nhẹ nhàng (〜んですが)' },
       explanation: {
@@ -505,6 +569,42 @@ export const n4Lesson26: Lesson = {
           meaning: {
             en: 'Could you tell me how to read this kanji? (very polite request)',
             vi: 'Anh có thể chỉ cho tôi cách đọc chữ kanji này được không? (nhờ rất lịch sự)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'レポートを {見|み}て ',
+          answer: 'いただけませんか',
+          after: '。',
+          distractors: ['いただきませんか', 'もらいませんか', 'あげませんか'],
+          meaning: {
+            en: 'Could you please look at my report?',
+            vi: 'Anh/chị xem giúp tôi bản báo cáo được không ạ?'
+          }
+        },
+        {
+          before: 'いい {先|せん}{生|せい}を ',
+          answer: '{紹|しょう}{介|かい}して',
+          after: ' いただけませんか。',
+          distractors: [
+            '{紹|しょう}{介|かい}し',
+            '{紹|しょう}{介|かい}する',
+            '{紹|しょう}{介|かい}した'
+          ],
+          meaning: {
+            en: 'Could you introduce me to a good teacher?',
+            vi: 'Anh/chị giới thiệu giúp tôi một giáo viên giỏi được không ạ?'
+          }
+        },
+        {
+          before: '{日|に}{本|ほん}{語|ご}の {手|て}{紙|がみ}を ',
+          answer: '{直|なお}して',
+          after: ' いただけませんか。',
+          distractors: ['{直|なお}しって', '{直|なお}すて', '{直|なお}した'],
+          meaning: {
+            en: 'Could you correct my letter in Japanese?',
+            vi: 'Anh/chị sửa giúp tôi lá thư tiếng Nhật được không ạ?'
           }
         }
       ],
@@ -574,6 +674,36 @@ export const n4Lesson26: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{国|こっ}{会|かい}{議|ぎ}{事|じ}{堂|どう}を {見|けん}{学|がく}したいんですが、',
+          answer: 'どう',
+          after: ' したら いいですか。',
+          distractors: ['どこ', 'どうして', 'どの'],
+          meaning: {
+            en: 'I want to visit the Diet Building. What should I do?',
+            vi: 'Tôi muốn tham quan tòa nhà quốc hội, tôi nên làm thế nào?'
+          }
+        },
+        {
+          before: 'どう ',
+          answer: 'したら',
+          after: ' いいですか。',
+          distractors: ['しても', 'しては', 'して'],
+          meaning: { en: 'What should I do?', vi: 'Tôi nên làm thế nào?' }
+        },
+        {
+          before:
+            '「どこで {切|きっ}{符|ぷ}を {買|か}ったら いいですか。」「あの {機|き}{械|かい}で ',
+          answer: '{買|か}ったら',
+          after: ' いいですよ。」',
+          distractors: ['{買|か}いたら', '{買|か}っても', '{買|か}ったり'],
+          meaning: {
+            en: 'Where should I buy a ticket? - You can buy one at that machine.',
+            vi: 'Tôi nên mua vé ở đâu? - Bạn mua ở cái máy kia là được.'
+          }
+        }
+      ],
       highlights: ['たら', 'いい', 'です', 'か'],
       title: {
         en: 'Asking for advice (疑問詞 + V-たら いいですか)',
@@ -617,6 +747,38 @@ export const n4Lesson26: Lesson = {
         {
           ja: '{魚|さかな}は あまり {食|た}べないんです。',
           meaning: { en: "I don't really eat fish.", vi: 'Cá thì tôi không ăn mấy.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '「よく カラオケに {行|い}きますか。」「いいえ。カラオケ',
+          answer: 'は',
+          after: ' {好|す}きじゃ ないんです。」',
+          distractors: ['を', 'も', 'に'],
+          meaning: {
+            en: "Do you often go to karaoke? - No. Karaoke, I don't like. (about what was just asked)",
+            vi: 'Bạn có hay đi karaoke không? - Không. Karaoke thì tôi không thích. (nói về điều vừa được hỏi)'
+          }
+        },
+        {
+          before: '「お{酒|さけ}は {飲|の}みますか。」「いいえ、お{酒|さけ}',
+          answer: 'は',
+          after: ' {好|す}きじゃ ないんです。」',
+          distractors: ['を', 'も', 'に'],
+          meaning: {
+            en: "Do you drink? - No, alcohol, I don't like. (about what was just asked)",
+            vi: 'Bạn có uống rượu không? - Không, rượu thì tôi không thích. (nói về điều vừa được hỏi)'
+          }
+        },
+        {
+          before: '「テニスは {上|じょう}{手|ず}ですか。」「いいえ、テニス',
+          answer: 'は',
+          after: ' {下|へ}{手|た}なんです。」',
+          distractors: ['を', 'も', 'に'],
+          meaning: {
+            en: "Are you good at tennis? - No, tennis, I'm bad at. (about what was just asked)",
+            vi: 'Bạn chơi tennis giỏi không? - Không, tennis thì tôi chơi dở. (nói về điều vừa được hỏi)'
+          }
         }
       ],
       highlights: ['は'],

@@ -474,6 +474,39 @@ export const n5Lesson16: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'シャワーを ',
+          answer: '{浴|あ}びて',
+          after: '、{朝|あさ}ごはんを {食|た}べて、{会|かい}{社|しゃ}へ {行|い}きます。',
+          distractors: ['{浴|あ}びって', '{浴|あ}びます', '{浴|あ}びで'],
+          meaning: {
+            en: 'I take a shower, eat breakfast and go to work.',
+            vi: 'Tôi tắm, ăn sáng rồi đi làm.'
+          }
+        },
+        {
+          before: '{電|でん}{車|しゃ}に ',
+          answer: '{乗|の}って',
+          after: '、{梅|うめ}{田|だ}で {乗|の}り{換|か}えて、8{番|ばん}の バスに {乗|の}ります。',
+          distractors: ['{乗|の}りて', '{乗|の}んで', '{乗|の}ります'],
+          meaning: {
+            en: 'I take the train, change at Umeda and take the number 8 bus.',
+            vi: 'Tôi lên tàu điện, đổi tàu ở Umeda rồi đi xe buýt số 8.'
+          }
+        },
+        {
+          before:
+            'カードを {入|い}れて、{暗|あん}{証|しょう}{番|ばん}{号|ごう}を {入|い}れて、{金|きん}{額|がく}を ',
+          answer: '{押|お}します',
+          after: '。',
+          distractors: ['{押|お}して', '{押|お}しって', '{押|お}しました'],
+          meaning: {
+            en: 'Insert the card, enter the PIN and press the amount.',
+            vi: 'Đưa thẻ vào, nhập mã PIN rồi bấm số tiền.'
+          }
+        }
+      ],
       highlights: ['て'],
       title: { en: 'Action sequence (V-て、V-て、V)', vi: 'Chuỗi hành động (V-て、V-て、V)' },
       explanation: {
@@ -510,6 +543,29 @@ export const n5Lesson16: Lesson = {
         {
           ja: 'この カメラは {小|ちい}さくて、{軽|かる}いです。',
           meaning: { en: 'This camera is small and light.', vi: 'Chiếc máy ảnh này nhỏ và nhẹ.' }
+        }
+      ],
+      clozes: [
+        {
+          before: 'この {部|へ}{屋|や}は ',
+          answer: '{明|あか}るくて',
+          after: '、{広|ひろ}いです。',
+          distractors: ['{明|あか}るいで', '{明|あか}るいて', '{明|あか}るで'],
+          meaning: { en: 'This room is bright and spacious.', vi: 'Căn phòng này sáng và rộng.' }
+        },
+        {
+          before: '{髪|かみ}が ',
+          answer: '{長|なが}くて',
+          after: '、{目|め}が {大|おお}きいです。',
+          distractors: ['{長|なが}いで', '{長|なが}いくて', '{長|なが}いて'],
+          meaning: { en: 'She has long hair and big eyes.', vi: 'Tóc dài và mắt to.' }
+        },
+        {
+          before: '{道|みち}が ',
+          answer: '{暗|くら}くて',
+          after: '、{少|すこ}し こわいです。',
+          distractors: ['{暗|くら}いで', '{暗|くら}いて', '{暗|くら}で'],
+          meaning: { en: 'The road is dark and a little scary.', vi: 'Đường tối nên hơi sợ.' }
         }
       ],
       highlights: ['くて'],
@@ -560,6 +616,32 @@ export const n5Lesson16: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'ミラーさんは {会|かい}{社|しゃ}{員|いん}',
+          answer: 'で',
+          after: '、28{歳|さい}です。',
+          distractors: ['て', 'くて', 'が'],
+          meaning: {
+            en: 'Mr. Miller is a company employee and is 28.',
+            vi: 'Anh Miller là nhân viên công ty, 28 tuổi.'
+          }
+        },
+        {
+          before: 'この {町|まち}は ',
+          answer: '{静|しず}かで',
+          after: '、きれいです。',
+          distractors: ['{静|しず}かくて', '{静|しず}かな', '{静|しず}かて'],
+          meaning: { en: 'This town is quiet and pretty.', vi: 'Thị trấn này yên tĩnh và đẹp.' }
+        },
+        {
+          before: '{私|わたし}の {友|とも}{達|だち}は {学|がく}{生|せい}',
+          answer: 'で',
+          after: '、{若|わか}いです。',
+          distractors: ['て', 'くて', 'の'],
+          meaning: { en: 'My friend is a student and young.', vi: 'Bạn tôi là sinh viên, còn trẻ.' }
+        }
+      ],
       highlights: ['で'],
       title: {
         en: 'Na-adjective/noun chain (N/な-adj で、～)',
@@ -604,6 +686,35 @@ export const n5Lesson16: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'シャワーを {浴|あ}び',
+          answer: 'てから',
+          after: '、ジョギングを します。',
+          distractors: ['から', 'ますから', 'てまで'],
+          meaning: { en: 'I go jogging after taking a shower.', vi: 'Tắm xong tôi mới đi chạy bộ.' }
+        },
+        {
+          before: '{大|だい}{学|がく}を {出|で}',
+          answer: 'てから',
+          after: '、この {会|かい}{社|しゃ}で {働|はたら}いています。',
+          distractors: ['から', 'ますから', 'てまで'],
+          meaning: {
+            en: 'Since graduating from university, I have worked at this company.',
+            vi: 'Sau khi tốt nghiệp đại học, tôi làm việc ở công ty này.'
+          }
+        },
+        {
+          before: 'お{寺|てら}を {見|けん}{学|がく}し',
+          answer: 'てから',
+          after: '、{神|じん}{社|じゃ}へ {行|い}きます。',
+          distractors: ['から', 'ますから', 'てまで'],
+          meaning: {
+            en: 'After visiting the temple, we go to the shrine.',
+            vi: 'Tham quan chùa xong rồi đi đến đền thờ.'
+          }
+        }
+      ],
       highlights: ['て', 'から'],
       title: { en: 'After doing (V-てから、V)', vi: 'Sau khi ~ (V-てから、V)' },
       explanation: {
@@ -640,6 +751,32 @@ export const n5Lesson16: Lesson = {
         {
           ja: '{東|とう}{京|きょう}は {人|ひと}が {多|おお}いです。',
           meaning: { en: 'Tokyo has a lot of people.', vi: 'Tokyo đông người.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{田|た}{中|なか}さんは {髪|かみ}',
+          answer: 'が',
+          after: ' {長|なが}いです。',
+          distractors: ['を', 'で', 'に'],
+          meaning: { en: 'Ms. Tanaka has long hair.', vi: 'Chị Tanaka tóc dài.' }
+        },
+        {
+          before: '{私|わたし}は {背|せ}',
+          answer: 'が',
+          after: ' {高|たか}くないです。',
+          distractors: ['を', 'で', 'に'],
+          meaning: { en: 'I am not tall.', vi: 'Tôi không cao.' }
+        },
+        {
+          before: 'この {子|こ}は {目|め}が {大|おお}きくて、{口|くち}',
+          answer: 'が',
+          after: ' {小|ちい}さいです。',
+          distractors: ['を', 'で', 'に'],
+          meaning: {
+            en: 'This child has big eyes and a small mouth.',
+            vi: 'Đứa bé này mắt to, miệng nhỏ.'
+          }
         }
       ],
       highlights: ['は', 'が'],
@@ -682,6 +819,32 @@ export const n5Lesson16: Lesson = {
           meaning: {
             en: 'Take a train at Tokyo Station and get off at the airport. (answer to "How do I get to the airport?")',
             vi: 'Lên tàu điện ở ga Tokyo rồi xuống ở sân bay. (trả lời câu "Đi đến sân bay bằng cách nào?")'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{大|だい}{学|がく}{前|まえ}まで ',
+          answer: 'どうやって',
+          after: ' {行|い}きますか。',
+          distractors: ['どう', 'どうして', 'どこで'],
+          meaning: { en: 'How do I get to Daigakumae?', vi: 'Đi đến Daigakumae bằng cách nào?' }
+        },
+        {
+          before: 'お{金|かね}を ',
+          answer: 'どうやって',
+          after: ' {下|お}ろしますか。',
+          distractors: ['どう', 'どうして', 'いつ'],
+          meaning: { en: 'How do I withdraw money?', vi: 'Rút tiền bằng cách nào?' }
+        },
+        {
+          before: '「どうやって {下|お}ろしますか。」「ATM',
+          answer: 'で',
+          after: ' {下|お}ろします。」',
+          distractors: ['に', 'を', 'から'],
+          meaning: {
+            en: 'How do you withdraw money? - At the ATM.',
+            vi: 'Rút tiền bằng cách nào? - Rút ở máy ATM.'
           }
         }
       ],
@@ -755,6 +918,29 @@ export const n5Lesson16: Lesson = {
             en: 'It\'s that blue umbrella. (answer to "Which umbrella is Mr. Miller\'s?")',
             vi: 'Là cái ô màu xanh đó. (trả lời câu "Cái ô của anh Miller là cái nào?")'
           }
+        }
+      ],
+      clozes: [
+        {
+          before: '',
+          answer: 'どの',
+          after: ' バスに {乗|の}りますか。',
+          distractors: ['どれ', 'どちら', 'どんな'],
+          meaning: { en: 'Which bus do you take?', vi: 'Bạn đi xe buýt nào?' }
+        },
+        {
+          before: '',
+          answer: 'どれ',
+          after: 'が あなたの カバンですか。',
+          distractors: ['どの', 'どんな', 'どう'],
+          meaning: { en: 'Which one is your bag?', vi: 'Cái nào là cặp của bạn?' }
+        },
+        {
+          before: '',
+          answer: 'どの',
+          after: ' {人|ひと}が {田|た}{中|なか}さんですか。',
+          distractors: ['どれ', 'どんな', 'どう'],
+          meaning: { en: 'Which person is Mr. Tanaka?', vi: 'Người nào là anh Tanaka?' }
         }
       ],
       highlights: ['どの', 'どれ'],

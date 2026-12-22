@@ -324,6 +324,38 @@ export const n5Lesson18: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{毎|まい}{朝|あさ} {新|しん}{聞|ぶん}を ',
+          answer: '{読|よ}む',
+          after: '。',
+          distractors: ['{読|よ}みる', '{読|よ}る', '{読|よ}ぬ'],
+          meaning: {
+            en: 'I read the newspaper every morning. (casual)',
+            vi: 'Sáng nào tôi cũng đọc báo. (nói thân mật)'
+          }
+        },
+        {
+          before: 'あした {京|きょう}{都|と}へ ',
+          answer: '{行|い}く',
+          after: '。',
+          distractors: ['{行|い}きる', '{行|い}る', '{行|い}つ'],
+          meaning: {
+            en: "I'm going to Kyoto tomorrow. (casual)",
+            vi: 'Ngày mai tôi đi đến Kyoto. (nói thân mật)'
+          }
+        },
+        {
+          before: '{毎|まい}{晩|ばん} 11{時|じ}に ',
+          answer: '{寝|ね}る',
+          after: '。',
+          distractors: ['{寝|ね}む', '{寝|ね}く', '{寝|ね}ます'],
+          meaning: {
+            en: 'I go to bed at 11 every night. (casual)',
+            vi: 'Tối nào tôi cũng đi ngủ lúc 11 giờ. (nói thân mật)'
+          }
+        }
+      ],
       highlights: ['dictionary form'],
       title: { en: 'Dictionary form (plain form)', vi: 'Thể nguyên dạng' },
       explanation: {
@@ -368,6 +400,29 @@ export const n5Lesson18: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'ミラーさんは {漢|かん}{字|じ}を {読|よ}む ',
+          answer: 'こと',
+          after: 'が できます。',
+          distractors: ['の', 'もの', 'が'],
+          meaning: { en: 'Mr. Miller can read kanji.', vi: 'Anh Miller có thể đọc chữ Hán.' }
+        },
+        {
+          before: 'カードで ',
+          answer: '{払|はら}う',
+          after: ' ことが できますか。',
+          distractors: ['{払|はら}い', '{払|はら}って', '{払|はら}わ'],
+          meaning: { en: 'Can I pay by card?', vi: 'Có thể trả bằng thẻ không?' }
+        },
+        {
+          before: '{運|うん}{転|てん}',
+          answer: 'が',
+          after: ' できますか。',
+          distractors: ['を', 'に', 'で'],
+          meaning: { en: 'Can you drive?', vi: 'Bạn có biết lái xe không?' }
+        }
+      ],
       highlights: ['が', 'できます', 'か'],
       title: {
         en: 'Expressing ability (〜ことができます)',
@@ -435,6 +490,32 @@ export const n5Lesson18: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{私|わたし}の {趣|しゅ}{味|み}は {音|おん}{楽|がく}を {聞|き}く ',
+          answer: 'こと',
+          after: 'です。',
+          distractors: ['もの', 'が', 'を'],
+          meaning: { en: 'My hobby is listening to music.', vi: 'Sở thích của tôi là nghe nhạc.' }
+        },
+        {
+          before: '{趣|しゅ}{味|み}は {古|ふる}い {時|と}{計|けい}を ',
+          answer: '{集|あつ}める',
+          after: ' ことです。',
+          distractors: ['{集|あつ}めます', '{集|あつ}めて', '{集|あつ}めり'],
+          meaning: {
+            en: 'My hobby is collecting old clocks.',
+            vi: 'Sở thích của tôi là sưu tầm đồng hồ cổ.'
+          }
+        },
+        {
+          before: '{私|わたし}の {趣|しゅ}{味|み}は ピアノを ',
+          answer: '{弾|ひ}く',
+          after: ' ことです。',
+          distractors: ['{弾|ひ}きます', '{弾|ひ}いて', '{弾|ひ}かない'],
+          meaning: { en: 'My hobby is playing the piano.', vi: 'Sở thích của tôi là chơi piano.' }
+        }
+      ],
       highlights: ['私', '趣味', 'は', 'です', 'か'],
       title: { en: 'Talking about hobbies', vi: 'Nói về sở thích' },
       explanation: {
@@ -494,6 +575,32 @@ export const n5Lesson18: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{日|に}{本|ほん}に ',
+          answer: '{来|く}る',
+          after: ' {前|まえ}に、{日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}しました。',
+          distractors: ['{来|き}ます', '{来|き}て', '{来|こ}ない'],
+          meaning: {
+            en: 'Before coming to Japan, I studied Japanese.',
+            vi: 'Trước khi đến Nhật, tôi đã học tiếng Nhật.'
+          }
+        },
+        {
+          before: '',
+          answer: '{寝|ね}る',
+          after: ' {前|まえ}に、{本|ほん}を {読|よ}みます。',
+          distractors: ['{寝|ね}ます', '{寝|ね}て', '{寝|ね}ない'],
+          meaning: { en: 'I read a book before going to bed.', vi: 'Trước khi ngủ, tôi đọc sách.' }
+        },
+        {
+          before: '{食|しょく}{事|じ}',
+          answer: 'の',
+          after: ' {前|まえ}に、{手|て}を {洗|あら}います。',
+          distractors: ['が', 'を', 'に'],
+          meaning: { en: 'I wash my hands before meals.', vi: 'Trước bữa ăn, tôi rửa tay.' }
+        }
+      ],
       highlights: ['まえに'],
       title: { en: 'Before doing something (〜まえに)', vi: 'Trước khi (〜まえに)' },
       explanation: {
@@ -537,6 +644,35 @@ export const n5Lesson18: Lesson = {
           meaning: { en: "The bus just won't come.", vi: 'Mãi mà xe buýt không đến.' }
         }
       ],
+      clozes: [
+        {
+          before: '{日|に}{本|ほん}では ',
+          answer: 'なかなか',
+          after: ' {馬|うま}を {見|み}る ことが できません。',
+          distractors: ['ぜひ', 'よく', 'たくさん'],
+          meaning: {
+            en: 'In Japan you rarely get to see horses.',
+            vi: 'Ở Nhật khó mà thấy được ngựa.'
+          }
+        },
+        {
+          before: '{忙|いそが}しくて、なかなか {映|えい}{画|が}を {見|み}に {行|い}け',
+          answer: 'ません',
+          after: '。',
+          distractors: ['ます', 'ました', 'ましょう'],
+          meaning: {
+            en: "I'm so busy I can hardly ever go to the movies.",
+            vi: 'Bận quá nên mãi mà không đi xem phim được.'
+          }
+        },
+        {
+          before: 'バスが なかなか ',
+          answer: '{来|き}ません',
+          after: '。',
+          distractors: ['{来|き}ます', '{来|き}ました', '{来|き}て ください'],
+          meaning: { en: "The bus just isn't coming.", vi: 'Xe buýt mãi mà không đến.' }
+        }
+      ],
       highlights: ['なかなか'],
       title: { en: 'Not easily (なかなか)', vi: 'Khó mà (なかなか)' },
       explanation: {
@@ -568,6 +704,39 @@ export const n5Lesson18: Lesson = {
           meaning: {
             en: 'Please be sure to come to Japan sometime.',
             vi: 'Nhất định hãy đến Nhật Bản một lần nhé.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '',
+          answer: 'ぜひ',
+          after: ' {北|ほっ}{海|かい}{道|どう}へ {行|い}きたいです。',
+          distractors: ['なかなか', 'あまり', '{全|ぜん}{然|ぜん}'],
+          meaning: {
+            en: 'I really want to go to Hokkaido.',
+            vi: 'Tôi nhất định muốn đi đến Hokkaido.'
+          }
+        },
+        {
+          before: '',
+          answer: 'ぜひ',
+          after: ' {遊|あそ}びに {来|き}て ください。',
+          distractors: ['なかなか', 'あまり', 'もう'],
+          meaning: { en: 'Please do come and visit.', vi: 'Nhất định hãy đến chơi nhé.' }
+        },
+        {
+          before: 'ぜひ {私|わたし}の うちへ {遊|あそ}びに ',
+          answer: '{来|き}て ください',
+          after: '。',
+          distractors: [
+            '{来|こ}ないで ください',
+            '{来|こ}なければ なりません',
+            '{来|こ}なくても いいです'
+          ],
+          meaning: {
+            en: 'Please do come and visit my home.',
+            vi: 'Nhất định hãy đến nhà tôi chơi nhé.'
           }
         }
       ],

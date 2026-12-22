@@ -239,6 +239,35 @@ export const n4Lesson48: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{部|ぶ}{長|ちょう}は ミラーさんを アメリカへ {出|しゅっ}{張|ちょう}',
+          answer: 'させます',
+          after: '。',
+          distractors: ['されます', 'しせます', 'させられます'],
+          meaning: {
+            en: 'The manager has Mr. Miller go on a business trip to America.',
+            vi: 'Trưởng phòng cho anh Miller đi công tác ở Mỹ.'
+          }
+        },
+        {
+          before: 'わたしは {娘|むすめ}を {自|じ}{由|ゆう}に ',
+          answer: '{遊|あそ}ばせました',
+          after: '。',
+          distractors: ['{遊|あそ}びせました', '{遊|あそ}ばれました', '{遊|あそ}ばさせました'],
+          meaning: { en: 'I let my daughter play freely.', vi: 'Tôi để con gái chơi thoải mái.' }
+        },
+        {
+          before: '{母|はは}は {弟|おとうと}に {野|や}{菜|さい}を ',
+          answer: '{食|た}べさせました',
+          after: '。',
+          distractors: ['{食|た}べせました', '{食|た}べられました', '{食|た}べさせられました'],
+          meaning: {
+            en: 'My mother made my younger brother eat vegetables.',
+            vi: 'Mẹ bắt em trai tôi ăn rau.'
+          }
+        }
+      ],
       highlights: ['させ'],
       title: { en: 'Causative form (V-させる)', vi: 'Thể sai khiến (V-させる)' },
       explanation: {
@@ -271,6 +300,38 @@ export const n4Lesson48: Lesson = {
           meaning: {
             en: 'The teacher made the students stand up.',
             vi: 'Thầy giáo bắt học sinh đứng dậy.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{娘|むすめ}',
+          answer: 'に',
+          after: ' {朝|あさ}ごはんの {準|じゅん}{備|び}を {手|て}{伝|つだ}わせます。',
+          distractors: ['を', 'が', 'で'],
+          meaning: {
+            en: 'I have my daughter help prepare breakfast.',
+            vi: 'Tôi cho con gái phụ chuẩn bị bữa sáng.'
+          }
+        },
+        {
+          before: '{部|ぶ}{長|ちょう}は ミラーさん',
+          answer: 'を',
+          after: ' {大|おお}{阪|さか}へ {出|しゅっ}{張|ちょう}させました。',
+          distractors: ['が', 'で', 'へ'],
+          meaning: {
+            en: 'The manager had Mr. Miller go to Osaka on business.',
+            vi: 'Trưởng phòng cho anh Miller đi công tác ở Osaka.'
+          }
+        },
+        {
+          before: '{先|せん}{生|せい}は {生|せい}{徒|と}に {自|じ}{由|ゆう}に {意|い}{見|けん}',
+          answer: 'を',
+          after: ' {言|い}わせました。',
+          distractors: ['に', 'が', 'で'],
+          meaning: {
+            en: 'The teacher let the students give their opinions freely.',
+            vi: 'Thầy giáo cho học sinh tự do nêu ý kiến.'
           }
         }
       ],
@@ -308,6 +369,38 @@ export const n4Lesson48: Lesson = {
           meaning: {
             en: 'Could you let me rest a little?',
             vi: 'Cho phép tôi nghỉ một chút được không ạ?'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'すみません。ここに {車|くるま}を {止|と}め',
+          answer: 'させて',
+          after: ' いただけませんか。',
+          distractors: ['て', 'られて', 'せて'],
+          meaning: {
+            en: 'Excuse me, may I park my car here?',
+            vi: 'Xin lỗi, cho phép tôi đỗ xe ở đây được không ạ?'
+          }
+        },
+        {
+          before: '{友|とも}{達|だち}の {結|けっ}{婚|こん}{式|しき}が あるので、{早|はや}く ',
+          answer: '{帰|かえ}らせて',
+          after: ' いただけませんか。',
+          distractors: ['{帰|かえ}って', '{帰|かえ}らせられて', '{帰|かえ}させて'],
+          meaning: {
+            en: "I have a friend's wedding, so may I leave early?",
+            vi: 'Tôi có đám cưới của bạn nên cho tôi về sớm được không ạ?'
+          }
+        },
+        {
+          before: '{熱|ねつ}が あるので、きょうは {休|やす}ませて ',
+          answer: 'いただけませんか',
+          after: '。',
+          distractors: ['いただきませんか', 'くださいましたか', 'さしあげませんか'],
+          meaning: {
+            en: 'I have a fever, so may I take today off?',
+            vi: 'Tôi bị sốt nên hôm nay cho tôi nghỉ được không ạ?'
           }
         }
       ],

@@ -301,6 +301,38 @@ export const n4Lesson39: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{体|たい}{調|ちょう}が ',
+          answer: 'よくない',
+          after: ' から、{病|びょう}{院|いん}へ {行|い}きます。',
+          distractors: ['いくない', 'よくなく', 'よいない'],
+          meaning: {
+            en: "I'm not feeling well, so I'm going to the hospital.",
+            vi: 'Vì sức khỏe không tốt nên tôi đi đến bệnh viện.'
+          }
+        },
+        {
+          before: 'もう {遅|おそ}い',
+          answer: 'から',
+          after: '、{帰|かえ}りましょう。',
+          distractors: ['ので', 'のに', 'でも'],
+          meaning: {
+            en: "It's late, so let's go home. (a direct reason)",
+            vi: 'Muộn rồi, chúng ta về thôi. (rủ, nêu lý do trực tiếp)'
+          }
+        },
+        {
+          before: 'きょうは {雨|あめ}',
+          answer: 'だ',
+          after: 'から、タクシーで {行|い}こう。',
+          distractors: ['な', 'の', 'に'],
+          meaning: {
+            en: "It's raining today, so let's take a taxi. (casual)",
+            vi: 'Hôm nay trời mưa nên đi taxi thôi. (nói thân mật)'
+          }
+        }
+      ],
       highlights: ['から'],
       title: { en: 'Reason with から (plain form)', vi: 'Lý do với から (thể thường)' },
       explanation: {
@@ -337,6 +369,38 @@ export const n4Lesson39: Lesson = {
           meaning: {
             en: "I have a fever, so I'll stay home from school. (soft, polite reason)",
             vi: 'Tôi bị sốt nên sẽ nghỉ học. (nêu lý do nhẹ nhàng, lịch sự)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{日|に}{本|ほん}{語|ご}が わからない ',
+          answer: 'ので',
+          after: '、{英|えい}{語|ご}で {話|はな}して もらえますか。',
+          distractors: ['のに', 'のは', 'ても'],
+          meaning: {
+            en: "I don't understand Japanese, so could you speak in English? (a polite, soft reason)",
+            vi: 'Tôi không hiểu tiếng Nhật nên anh/chị nói bằng tiếng Anh được không ạ? (nêu lý do nhẹ nhàng, lịch sự)'
+          }
+        },
+        {
+          before: '{用|よう}{事|じ}が ある ',
+          answer: 'ので',
+          after: '、{先|さき}に {失|しつ}{礼|れい}します。',
+          distractors: ['のに', 'のは', 'ても'],
+          meaning: {
+            en: 'I have something to do, so I will leave first. (a polite, soft reason)',
+            vi: 'Tôi có việc bận nên xin phép về trước. (nêu lý do nhẹ nhàng, lịch sự)'
+          }
+        },
+        {
+          before: '{熱|ねつ}が ある ので、きょうは {休|やす}ませて ',
+          answer: 'いただけませんか',
+          after: '。',
+          distractors: ['いただきませんか', 'あげませんか', 'くれましたか'],
+          meaning: {
+            en: 'I have a fever, so may I take today off?',
+            vi: 'Tôi bị sốt nên hôm nay cho tôi nghỉ được không ạ?'
           }
         }
       ],
@@ -389,6 +453,38 @@ export const n4Lesson39: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'お{知|し}らせを ',
+          answer: '{聞|き}いて',
+          after: '、びっくり しました。',
+          distractors: ['{聞|き}って', '{聞|き}きて', '{聞|き}くて'],
+          meaning: {
+            en: 'I was surprised to hear the news.',
+            vi: 'Nghe thông báo xong tôi giật mình.'
+          }
+        },
+        {
+          before: '{話|はなし}が ',
+          answer: '{難|むずか}しくて',
+          after: '、よく わかりませんでした。',
+          distractors: ['{難|むずか}しいで', '{難|むずか}しで', '{難|むずか}しいて'],
+          meaning: {
+            en: "The talk was difficult, so I didn't understand it well.",
+            vi: 'Câu chuyện khó quá nên tôi không hiểu lắm.'
+          }
+        },
+        {
+          before: '{地|じ}{震|しん}',
+          answer: 'で',
+          after: ' ビルが {倒|たお}れました。',
+          distractors: ['に', 'を', 'から'],
+          meaning: {
+            en: 'The building collapsed in the earthquake.',
+            vi: 'Tòa nhà bị đổ vì động đất.'
+          }
+        }
+      ],
       highlights: ['て', 'で'],
       title: { en: 'Emotion and state clauses', vi: 'Mệnh đề cảm xúc và trạng thái' },
       explanation: {
@@ -417,6 +513,38 @@ export const n4Lesson39: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'マラソンの {途|と}{中|ちゅう}',
+          answer: 'で',
+          after: ' {足|あし}が {痛|いた}く なりました。',
+          distractors: ['に', 'を', 'から'],
+          meaning: {
+            en: 'My leg started to hurt in the middle of the marathon.',
+            vi: 'Đang chạy marathon thì chân tôi bị đau.'
+          }
+        },
+        {
+          before: '{会|かい}{社|しゃ}へ ',
+          answer: '{行|い}く',
+          after: ' {途|と}{中|ちゅう}で {財|さい}{布|ふ}を {落|お}としました。',
+          distractors: ['{行|い}った', '{行|い}って', '{行|い}き'],
+          meaning: {
+            en: 'I dropped my wallet on the way to work.',
+            vi: 'Trên đường đi làm tôi đã đánh rơi ví.'
+          }
+        },
+        {
+          before: '{映|えい}{画|が}',
+          answer: 'の',
+          after: ' {途|と}{中|ちゅう}で {寝|ね}て しまいました。',
+          distractors: ['な', 'に', 'で'],
+          meaning: {
+            en: 'I fell asleep in the middle of the movie.',
+            vi: 'Đang xem phim thì tôi ngủ mất.'
+          }
+        }
+      ],
       highlights: ['途中', 'で'],
       title: { en: 'On the way (途中で)', vi: 'Trên đường (途中で)' },
       explanation: {

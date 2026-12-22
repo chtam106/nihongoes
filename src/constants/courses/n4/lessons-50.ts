@@ -296,6 +296,38 @@ export const n4Lesson50: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{江|え}{戸|ど}{東|とう}{京|きょう}{博|はく}{物|ぶつ}{館|かん}へ ',
+          answer: 'ご',
+          after: '{案|あん}{内|ない}します。',
+          distractors: ['お', 'おご', 'おん'],
+          meaning: {
+            en: 'I will show you to the Edo-Tokyo Museum. (humble)',
+            vi: 'Tôi xin dẫn quý khách đến bảo tàng Edo-Tokyo. (khiêm nhường)'
+          }
+        },
+        {
+          before: '{重|おも}そうですね。お',
+          answer: '{持|も}ち',
+          after: ' しましょうか。',
+          distractors: ['{持|も}って', '{持|も}つ', '{持|も}た'],
+          meaning: {
+            en: 'That looks heavy. Shall I carry it for you? (humble)',
+            vi: 'Trông nặng nhỉ. Để tôi xách giúp nhé? (khiêm nhường)'
+          }
+        },
+        {
+          before: '{初|はじ}めに、きょうの スケジュールを ご{説|せつ}{明|めい}',
+          answer: 'します',
+          after: '。',
+          distractors: ['なります', 'ください', 'されます'],
+          meaning: {
+            en: "First, I'll explain today's schedule. (humble)",
+            vi: 'Trước tiên, tôi xin giải thích lịch trình hôm nay. (khiêm nhường)'
+          }
+        }
+      ],
       highlights: ['お', 'ご', 'し'],
       title: { en: 'Humble verbs (お/ご 〜 します)', vi: 'Khiêm nhường ngữ I (お/ご 〜 します)' },
       explanation: {
@@ -357,6 +389,42 @@ export const n4Lesson50: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{社|しゃ}{長|ちょう}の {奥|おく}{様|さま}に お{目|め}に ',
+          answer: 'かかりました',
+          after: '。',
+          distractors: ['なりました', 'いたしました', 'いらっしゃいました'],
+          meaning: {
+            en: "I met the president's wife. (humble)",
+            vi: 'Tôi đã được gặp phu nhân giám đốc. (khiêm nhường)'
+          }
+        },
+        {
+          before: 'あした {手|て}{伝|つだ}いに ',
+          answer: '{伺|うかが}います',
+          after: '。',
+          distractors: ['いらっしゃいます', 'おいでに なります', '{召|め}し{上|あ}がります'],
+          meaning: {
+            en: "I'll come to help tomorrow. (humble)",
+            vi: 'Ngày mai tôi sẽ đến giúp ạ. (khiêm nhường)'
+          }
+        },
+        {
+          before: '{先|せん}{生|せい}の {本|ほん}を ',
+          answer: '{拝|はい}{見|けん}しました',
+          after: '。',
+          distractors: [
+            'ご{覧|らん}に なりました',
+            '{見|み}られました',
+            'お{見|み}えに なりました'
+          ],
+          meaning: {
+            en: "I had a look at the professor's book. (humble)",
+            vi: 'Tôi đã được xem sách của thầy. (khiêm nhường)'
+          }
+        }
+      ],
       highlights: ['目', 'かか', '伺', '拝', '存'],
       title: { en: 'Special humble verbs', vi: 'Động từ khiêm nhường đặc biệt' },
       explanation: {
@@ -398,6 +466,32 @@ export const n4Lesson50: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'わたくしは ミラーと ',
+          answer: '{申|もう}します',
+          after: '。',
+          distractors: ['おっしゃいます', '{言|い}われます', 'いたします'],
+          meaning: { en: 'My name is Miller. (humble)', vi: 'Tôi tên là Miller. (khiêm nhường)' }
+        },
+        {
+          before: 'アメリカから ',
+          answer: '{参|まい}りました',
+          after: '。',
+          distractors: ['いらっしゃいました', '{来|こ}られました', 'おいでに なりました'],
+          meaning: { en: 'I came from America. (humble)', vi: 'Tôi đến từ Mỹ. (khiêm nhường)' }
+        },
+        {
+          before: '{父|ちち}は いま {大|おお}{阪|さか}に ',
+          answer: 'おります',
+          after: '。',
+          distractors: ['いらっしゃいます', 'ございます', 'まいります'],
+          meaning: {
+            en: 'My father is in Osaka now. (humble)',
+            vi: 'Bố tôi hiện đang ở Osaka. (khiêm nhường)'
+          }
+        }
+      ],
       highlights: ['参', '申', 'いた', 'おり'],
       title: { en: 'Humble verbs II (参る, 申す)', vi: 'Khiêm nhường ngữ II (参る, 申す)' },
       explanation: {

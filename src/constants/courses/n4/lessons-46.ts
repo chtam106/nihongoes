@@ -288,6 +288,32 @@ export const n4Lesson46: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{会|かい}{議|ぎ}は これから ',
+          answer: '{始|はじ}める',
+          after: ' ところです。',
+          distractors: ['{始|はじ}めた', '{始|はじ}めている', '{始|はじ}めて'],
+          meaning: { en: 'The meeting is just about to start.', vi: 'Cuộc họp sắp bắt đầu đây.' }
+        },
+        {
+          before: '{今|いま} {原|げん}{因|いん}を ',
+          answer: '{調|しら}べている',
+          after: ' ところです。',
+          distractors: ['{調|しら}べる', '{調|しら}べた', '{調|しら}べて'],
+          meaning: {
+            en: "I'm looking into the cause right now.",
+            vi: 'Bây giờ tôi đang tìm hiểu nguyên nhân.'
+          }
+        },
+        {
+          before: 'たった{今|いま} ',
+          answer: '{帰|かえ}った',
+          after: ' ところです。',
+          distractors: ['{帰|かえ}る', '{帰|かえ}っている', '{帰|かえ}って'],
+          meaning: { en: 'I have just got home.', vi: 'Tôi vừa mới về đến nhà.' }
+        }
+      ],
       highlights: ['ところ'],
       title: {
         en: 'About to / in progress / just done (V ところです)',
@@ -329,6 +355,42 @@ export const n4Lesson46: Lesson = {
         {
           ja: '{日|に}{本|ほん}に {来|き}た ばかりです。',
           meaning: { en: "I've only just come to Japan.", vi: 'Tôi vừa mới đến Nhật.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '3{月|がつ}に {大|だい}{学|がく}を ',
+          answer: '{卒|そつ}{業|ぎょう}した',
+          after: ' ばかりです。',
+          distractors: [
+            '{卒|そつ}{業|ぎょう}する',
+            '{卒|そつ}{業|ぎょう}して',
+            '{卒|そつ}{業|ぎょう}し'
+          ],
+          meaning: {
+            en: 'I just graduated from university in March.',
+            vi: 'Tôi vừa mới tốt nghiệp đại học hồi tháng 3.'
+          }
+        },
+        {
+          before: '{先|せん}{月|げつ} {会|かい}{社|しゃ}に {入|はい}った ばかり',
+          answer: 'なので',
+          after: '、まだ よく わかりません。',
+          distractors: ['ので', 'だので', 'なのに'],
+          meaning: {
+            en: "I only joined the company last month, so I don't know much yet.",
+            vi: 'Tôi mới vào công ty tháng trước nên vẫn chưa rõ lắm.'
+          }
+        },
+        {
+          before: '{先|せん}{週|しゅう} {買|か}った ',
+          answer: 'ばかり',
+          after: ' なのに、もう {壊|こわ}れました。',
+          distractors: ['ところ', 'はず', 'つもり'],
+          meaning: {
+            en: 'I bought it only last week, but it is already broken.',
+            vi: 'Mới mua tuần trước vậy mà đã hỏng rồi.'
+          }
         }
       ],
       highlights: ['ばかり'],
@@ -380,6 +442,38 @@ export const n4Lesson46: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'ミラーさんは {会|かい}{議|ぎ}{室|しつ}に いる ',
+          answer: 'はず',
+          after: 'です。',
+          distractors: ['ばかり', 'ところ', 'つもり'],
+          meaning: {
+            en: 'Mr. Miller should be in the meeting room. (a reasoned guess)',
+            vi: 'Anh Miller chắc chắn đang ở phòng họp. (suy luận có căn cứ)'
+          }
+        },
+        {
+          before: 'さっき {駅|えき}から {電|でん}{話|わ}が あった から、もうすぐ ',
+          answer: '{着|つ}く',
+          after: ' はずです。',
+          distractors: ['{着|つ}きます', '{着|つ}いて', '{着|つ}き'],
+          meaning: {
+            en: 'There was a call from the station a moment ago, so he should arrive soon.',
+            vi: 'Lúc nãy có điện thoại từ ga gọi đến nên chắc là sắp tới rồi.'
+          }
+        },
+        {
+          before: 'きょうは {日|にち}{曜|よう}{日|び}だから、{銀|ぎん}{行|こう}は {休|やす}み',
+          answer: 'の',
+          after: ' はずです。',
+          distractors: ['な', 'だ', 'に'],
+          meaning: {
+            en: "It's Sunday, so the bank should be closed.",
+            vi: 'Hôm nay là chủ nhật nên chắc ngân hàng nghỉ.'
+          }
+        }
+      ],
       highlights: ['はず'],
       title: { en: 'Should be, expected to (はずです)', vi: 'Chắc là, lẽ ra (はずです)' },
       explanation: {
