@@ -11,6 +11,7 @@ import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 import { translationToggleSx } from '@/theme/translation-toggle.ts';
 import { ListeningPlayer } from './listening-player.tsx';
 import { MockChoice } from './mock-choice.tsx';
+import { MockPictureView, MockSceneView } from './mock-picture.tsx';
 import { MockText } from './mock-text.tsx';
 
 export type MockMode = 'answer' | 'review';
@@ -118,10 +119,19 @@ function MockQuestionView({
   const choices = printed ?? question.spokenChoices ?? [];
   // Spoken-only choices are just numbers while the test runs; the review prints them.
   const showChoiceText = Boolean(printed) || mode === 'review';
+  const pictures = question.choicePictures;
 
   return (
     <Box component="section" aria-label={example ? 'れい' : String(number)}>
-      <Box sx={{ display: 'flex', gap: 1.5, alignItems: 'baseline', mb: 1.5 }}>
+      <Box
+        sx={{
+          display: 'flex',
+          gap: 1.5,
+          // Beside a picture the number sits at its top, beside text on the first line.
+          alignItems: question.situationPicture ? 'flex-start' : 'baseline',
+          mb: 1.5
+        }}
+      >
         <Box
           component="span"
           sx={{
@@ -139,7 +149,11 @@ function MockQuestionView({
           {example ? 'れい' : number}
         </Box>
         <Stack spacing={1.5} sx={{ flex: 1, minWidth: 0 }}>
-          {question.situation && (
+          {/* The booklet draws the scene; its words show only in the review. */}
+          {question.situationPicture && (
+            <MockSceneView scene={question.situationPicture} label={question.situation ?? ''} />
+          )}
+          {question.situation && (!question.situationPicture || mode === 'review') && (
             <Typography component="div" lang="ja" sx={{ fontSize: '1.125rem', lineHeight: 1.9 }}>
               <MockText text={question.situation} />
             </Typography>
@@ -162,13 +176,25 @@ function MockQuestionView({
         sx={{
           display: 'grid',
           gap: 1.5,
-          gridTemplateColumns: showChoiceText
-            ? { xs: 'minmax(0, 1fr)', sm: 'repeat(2, minmax(0, 1fr))' }
-            : 'repeat(3, minmax(0, 1fr))'
+          gridTemplateColumns: pictures
+            ? { xs: 'repeat(2, minmax(0, 1fr))', md: 'repeat(4, minmax(0, 1fr))' }
+            : showChoiceText
+              ? { xs: 'minmax(0, 1fr)', sm: 'repeat(2, minmax(0, 1fr))' }
+              : 'repeat(3, minmax(0, 1fr))'
         }}
       >
         {choices.map((choice, index) => {
-          const text = showChoiceText ? <MockText text={choice} /> : undefined;
+          const picture = pictures?.[index];
+          const words = showChoiceText ? <MockText text={choice} /> : undefined;
+          // A picture choice shows only its picture while the test runs, its words under it in the review.
+          const text = picture ? (
+            <Stack spacing={0.5} sx={{ alignItems: 'center', width: '100%' }}>
+              <MockPictureView picture={picture} label={choice} />
+              {mode === 'review' && words}
+            </Stack>
+          ) : (
+            words
+          );
 
           if (example) {
             return (

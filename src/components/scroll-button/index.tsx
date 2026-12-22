@@ -37,7 +37,12 @@ export function ScrollButton() {
       const footerOverlap = footer
         ? Math.max(0, window.innerHeight - footer.getBoundingClientRect().top)
         : 0;
-      const next = footerOverlap + gap;
+      // A bar stuck to the bottom of the screen (a mock test's timer and submit) stays clear too.
+      const bar = document.querySelector('[data-bottom-bar]');
+      const barOverlap = bar
+        ? Math.max(0, window.innerHeight - bar.getBoundingClientRect().top)
+        : 0;
+      const next = Math.max(footerOverlap, barOverlap) + gap;
       setBottom((current) => (current === next ? current : next));
     };
 

@@ -56,6 +56,20 @@ describe('n5 mock test data', () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
+  it('draws one picture per printed choice, and every 発話表現 scene', () => {
+    for (const item of mondai) {
+      for (const question of [...item.questions, ...(item.example ? [item.example] : [])]) {
+        if (question.choicePictures) {
+          expect(question.choicePictures.length, question.id).toBe(question.choices?.length);
+        }
+
+        if (item.kind === 'utteranceListening') {
+          expect(question.situationPicture, question.id).toBeDefined();
+        }
+      }
+    }
+  });
+
   it('gives each listening mondai an example (れい), like the real tape', () => {
     for (const item of mondai.filter((entry) => entry.speakers)) {
       expect(item.example, item.id).toBeDefined();
