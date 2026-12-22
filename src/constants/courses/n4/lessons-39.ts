@@ -342,13 +342,6 @@ export const n4Lesson39: Lesson = {
 
       examples: [
         {
-          ja: 'お{知|し}らせを {聞|き}いて、びっくり しました。',
-          meaning: {
-            en: 'I was surprised when I heard the news.',
-            vi: 'Tôi ngạc nhiên khi nghe tin.'
-          }
-        },
-        {
           ja: '{体|たい}{調|ちょう}が よくない から、{病|びょう}{院|いん}へ {行|い}きます。',
           meaning: {
             en: 'Because I do not feel well, I am going to the hospital.',
@@ -356,8 +349,18 @@ export const n4Lesson39: Lesson = {
           }
         },
         {
-          ja: '{地|じ}{震|しん}で ビルが {倒|たお}れました。',
-          meaning: { en: 'A building collapsed in the earthquake.', vi: 'Tòa nhà đổ do động đất.' }
+          ja: 'この {店|みせ}は {安|やす}い から、よく {来|き}ます。',
+          meaning: {
+            en: 'This shop is cheap, so I come here often.',
+            vi: 'Cửa hàng này rẻ nên tôi hay đến.'
+          }
+        },
+        {
+          ja: 'あしたは {休|やす}みだ から、{映|えい}{画|が}を {見|み}に {行|い}きます。',
+          meaning: {
+            en: "Tomorrow is a day off, so I'm going to see a movie.",
+            vi: 'Mai là ngày nghỉ nên tôi sẽ đi xem phim.'
+          }
         }
       ]
     },
@@ -492,6 +495,17 @@ export const n4Lesson39: Lesson = {
         vi: 'Thể て/で của động từ, tính từ chỉ cảm xúc hay trạng thái nêu nguyên nhân cho vế sau. Vế sau không phải hành động có chủ ý (không dùng lời nhờ, lời mời).'
       },
       examples: [
+        {
+          ja: 'お{知|し}らせを {聞|き}いて、びっくり しました。',
+          meaning: {
+            en: 'I was surprised when I heard the news.',
+            vi: 'Tôi ngạc nhiên khi nghe tin.'
+          }
+        },
+        {
+          ja: '{地|じ}{震|しん}で ビルが {倒|たお}れました。',
+          meaning: { en: 'A building collapsed in the earthquake.', vi: 'Tòa nhà đổ do động đất.' }
+        },
         {
           ja: '{紹|しょう}{介|かい}された {人|ひと}は {写|しゃ}{真|しん}では {魅|み}{力|りょく}{的|てき} だった のに、{会|あ}ったら がっかり しました。',
           meaning: {

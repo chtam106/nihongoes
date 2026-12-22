@@ -407,7 +407,7 @@ export const n4Lesson38: Lesson = {
       ]
     },
     {
-      pattern: 'V-plain の が {好|す}き / {上|うえ}{手|て} / {下|へ}{手|て}',
+      pattern: 'V-plain の が {好|す}き / {上|じょう}{手|ず} / {下|へ}{手|た}',
       flashcardSentences: [
         {
           ja: '{妹|いもうと}は {絵|え}を {描|か}く のが {上|じょう}{手|ず}です。',
