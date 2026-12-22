@@ -187,7 +187,7 @@ export const n4Lesson37SentenceWriting: LessonSentenceWriting = {
     },
     {
       pattern:
-        'N の {中|なか} / {外|そと} / {上|うえ} / {下|した} / {前|まえ} / {後|うし} / {右|みぎ} / {左|ひだ}',
+        'N の {中|なか} / {外|そと} / {上|うえ} / {下|した} / {前|まえ} / {後|うし}ろ / {右|みぎ} / {左|ひだり}',
 
       items: [
         {
