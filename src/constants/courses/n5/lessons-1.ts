@@ -376,6 +376,32 @@ export const n5Lesson1: Lesson = {
         }
       ],
       highlights: ['は', 'です'],
+      clozes: [
+        {
+          before: '{私|わたし}',
+          answer: 'は',
+          after: ' {学|がく}{生|せい}です。',
+          distractors: ['も', 'の', 'と'],
+          meaning: { en: 'I am a student.', vi: 'Tôi là sinh viên.' }
+        },
+        {
+          before: 'ワンさん',
+          answer: 'は',
+          after: ' {医|い}{者|しゃ}です。',
+          distractors: ['も', 'の', 'と'],
+          meaning: { en: 'Mr. Wang is a doctor.', vi: 'Anh Wang là bác sĩ.' }
+        },
+        {
+          before: '{山|やま}{田|だ}さん',
+          answer: 'は',
+          after: ' {銀|ぎん}{行|こう}{員|いん}です。',
+          distractors: ['も', 'の', 'と'],
+          meaning: {
+            en: 'Mr. Yamada is a bank employee.',
+            vi: 'Anh Yamada là nhân viên ngân hàng.'
+          }
+        }
+      ],
       title: {
         en: 'N1 is N2 (statement with です)',
         vi: 'N1 là N2 (câu khẳng định với です)'
@@ -407,6 +433,29 @@ export const n5Lesson1: Lesson = {
         }
       ],
       highlights: ['は', 'じゃありません'],
+      clozes: [
+        {
+          before: '{私|わたし}は {先|せん}{生|せい}',
+          answer: 'じゃありません',
+          after: '。',
+          distractors: ['です', 'でした', 'じゃありませんでした'],
+          meaning: { en: 'I am not a teacher.', vi: 'Tôi không phải là giáo viên.' }
+        },
+        {
+          before: 'ワンさんは {学|がく}{生|せい}',
+          answer: 'じゃありません',
+          after: '。',
+          distractors: ['です', 'ですか', 'じゃありませんでした'],
+          meaning: { en: 'Mr. Wang is not a student.', vi: 'Anh Wang không phải là sinh viên.' }
+        },
+        {
+          before: 'あの{人|ひと}は {医|い}{者|しゃ}',
+          answer: 'じゃありません',
+          after: '。',
+          distractors: ['です', 'でした', 'ですか'],
+          meaning: { en: 'That person is not a doctor.', vi: 'Người kia không phải là bác sĩ.' }
+        }
+      ],
       title: { en: 'N1 is not N2 (negative)', vi: 'N1 không phải là N2 (phủ định)' },
       explanation: {
         en: 'Replace です with じゃありません (or the more formal ではありません) to make it negative.',
@@ -446,6 +495,29 @@ export const n5Lesson1: Lesson = {
         }
       ],
       highlights: ['は', 'です', 'か'],
+      clozes: [
+        {
+          before: 'あなたは {学|がく}{生|せい}',
+          answer: 'ですか',
+          after: '。',
+          distractors: ['です', 'じゃありません', 'でした'],
+          meaning: { en: 'Are you a student?', vi: 'Bạn là sinh viên phải không?' }
+        },
+        {
+          before: 'あの{人|ひと}は {先|せん}{生|せい}',
+          answer: 'ですか',
+          after: '。',
+          distractors: ['です', 'じゃありません', 'でしたか'],
+          meaning: { en: 'Is that person a teacher?', vi: 'Người kia là giáo viên phải không?' }
+        },
+        {
+          before: 'ワンさんは エンジニア',
+          answer: 'ですか',
+          after: '。',
+          distractors: ['です', 'じゃありません', 'でしたか'],
+          meaning: { en: 'Is Mr. Wang an engineer?', vi: 'Anh Wang là kỹ sư phải không?' }
+        }
+      ],
       title: {
         en: 'Yes/no question with か',
         vi: 'Câu hỏi có/không với か'
@@ -498,6 +570,35 @@ export const n5Lesson1: Lesson = {
         }
       ],
       highlights: ['も'],
+      clozes: [
+        {
+          before: '{私|わたし}',
+          answer: 'も',
+          after: ' {学|がく}{生|せい}です。',
+          distractors: ['は', 'の', 'と'],
+          meaning: { en: 'I am a student too.', vi: 'Tôi cũng là sinh viên.' }
+        },
+        {
+          before: 'アレックスさん',
+          answer: 'も',
+          after: ' {会|かい}{社|しゃ}{員|いん}です。',
+          distractors: ['は', 'の', 'と'],
+          meaning: {
+            en: 'Alex is a company employee too.',
+            vi: 'Anh Alex cũng là nhân viên công ty.'
+          }
+        },
+        {
+          before: 'ワンさん',
+          answer: 'も',
+          after: ' {医|い}{者|しゃ}じゃありません。',
+          distractors: ['は', 'の', 'と'],
+          meaning: {
+            en: 'Mr. Wang is not a doctor either.',
+            vi: 'Anh Wang cũng không phải là bác sĩ.'
+          }
+        }
+      ],
       title: { en: 'も (also, too)', vi: 'も (cũng)' },
       explanation: {
         en: 'も replaces は to say the same thing is also true for another topic ("...too").',
@@ -529,6 +630,38 @@ export const n5Lesson1: Lesson = {
         }
       ],
       highlights: ['の'],
+      clozes: [
+        {
+          before: '{私|わたし}は さくら{大|だい}{学|がく}',
+          answer: 'の',
+          after: ' {学|がく}{生|せい}です。',
+          distractors: ['は', 'も', 'と'],
+          meaning: {
+            en: 'I am a student at Sakura University.',
+            vi: 'Tôi là sinh viên trường đại học Sakura.'
+          }
+        },
+        {
+          before: 'ワンさんは さくら{病|びょう}{院|いん}',
+          answer: 'の',
+          after: ' {医|い}{者|しゃ}です。',
+          distractors: ['は', 'も', 'と'],
+          meaning: {
+            en: 'Mr. Wang is a doctor at Sakura Hospital.',
+            vi: 'Anh Wang là bác sĩ của bệnh viện Sakura.'
+          }
+        },
+        {
+          before: 'ミラーさんは IMC',
+          answer: 'の',
+          after: ' {社|しゃ}{員|いん}です。',
+          distractors: ['は', 'も', 'と'],
+          meaning: {
+            en: 'Mr. Miller is an IMC employee.',
+            vi: 'Anh Miller là nhân viên của công ty IMC.'
+          }
+        }
+      ],
       excludeHighlights: ['この', 'その', 'あの', 'どの'],
       title: { en: 'の (affiliation / belonging)', vi: 'の (nơi trực thuộc / thuộc về)' },
       explanation: {
@@ -578,6 +711,29 @@ export const n5Lesson1: Lesson = {
         }
       ],
       highlights: ['は', 'だれ', 'どなた', 'です', 'か'],
+      clozes: [
+        {
+          before: 'あの{人|ひと}は ',
+          answer: 'だれ',
+          after: 'ですか。',
+          distractors: ['{何|なん}', '{何|なん}{歳|さい}', 'おいくつ'],
+          meaning: { en: 'Who is that person?', vi: 'Người kia là ai?' }
+        },
+        {
+          before: 'あの{方|かた}は ',
+          answer: 'どなた',
+          after: 'ですか。',
+          distractors: ['{何|なん}', '{何|なん}{歳|さい}', 'おいくつ'],
+          meaning: { en: 'Who is that person? (polite)', vi: 'Vị kia là ai ạ? (hỏi lịch sự)' }
+        },
+        {
+          before: 'IMCの {社|しゃ}{員|いん}は ',
+          answer: 'だれ',
+          after: 'ですか。',
+          distractors: ['{何|なん}', '{何|なん}{歳|さい}', 'おいくつ'],
+          meaning: { en: 'Who is the IMC employee?', vi: 'Nhân viên của công ty IMC là ai?' }
+        }
+      ],
       excludeHighlights: ['あの方'],
       title: { en: 'Asking who (だれ / どなた)', vi: 'Hỏi "ai" (だれ / どなた)' },
       explanation: {
@@ -654,6 +810,32 @@ export const n5Lesson1: Lesson = {
       ],
 
       highlights: ['は', '何', '歳', 'おいくつ', 'です', 'か'],
+      clozes: [
+        {
+          before: 'ゆきちゃんは ',
+          answer: '{何|なん}{歳|さい}',
+          after: 'ですか。',
+          distractors: ['だれ', 'どなた', '{何|なん}'],
+          meaning: { en: 'How old is Yuki?', vi: 'Bé Yuki mấy tuổi?' }
+        },
+        {
+          before: '{山|やま}{田|だ}さんは ',
+          answer: 'おいくつ',
+          after: 'ですか。',
+          distractors: ['だれ', 'どなた', '{何|なん}'],
+          meaning: {
+            en: 'How old is Mr. Yamada? (polite)',
+            vi: 'Anh Yamada bao nhiêu tuổi ạ? (hỏi lịch sự)'
+          }
+        },
+        {
+          before: 'たろう{君|くん}は ',
+          answer: '{何|なん}{歳|さい}',
+          after: 'ですか。',
+          distractors: ['だれ', 'どなた', '{何|なん}'],
+          meaning: { en: 'How old is Taro?', vi: 'Bé Taro mấy tuổi?' }
+        }
+      ],
       title: {
         en: 'Asking age ({何|なん}{歳|さい} / おいくつ)',
         vi: 'Hỏi tuổi ({何|なん}{歳|さい} / おいくつ)'
@@ -711,6 +893,29 @@ export const n5Lesson1: Lesson = {
         }
       ],
       highlights: ['さん'],
+      clozes: [
+        {
+          before: 'あの{人|ひと}は アレックス',
+          answer: 'さん',
+          after: 'です。',
+          distractors: ['ちゃん', '{君|くん}', '{人|じん}'],
+          meaning: { en: 'That person is Mr. Alex.', vi: 'Người kia là anh Alex.' }
+        },
+        {
+          before: '{山|やま}{田|だ}',
+          answer: 'さん',
+          after: 'は {先|せん}{生|せい}です。',
+          distractors: ['ちゃん', '{君|くん}', '{人|じん}'],
+          meaning: { en: 'Mr. Yamada is a teacher.', vi: 'Anh Yamada là giáo viên.' }
+        },
+        {
+          before: 'ミラー',
+          answer: 'さん',
+          after: 'は アメリカ{人|じん}です。',
+          distractors: ['ちゃん', '{君|くん}', '{人|じん}'],
+          meaning: { en: 'Mr. Miller is American.', vi: 'Anh Miller là người Mỹ.' }
+        }
+      ],
       title: { en: 'Polite name suffix さん', vi: 'Hậu tố lịch sự さん' },
       explanation: {
         en: "Add さん after the other person's name. Do not add it to your own name. For a small child, use ちゃん instead. Once you know the name, say that name plus さん, not あなた.",

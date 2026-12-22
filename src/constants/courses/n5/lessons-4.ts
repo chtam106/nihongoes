@@ -374,6 +374,29 @@ export const n5Lesson4: Lesson = {
       ],
 
       highlights: ['時', '分', 'です', '何'],
+      clozes: [
+        {
+          before: '{今|いま} ',
+          answer: '{何|なん}{時|じ}',
+          after: 'ですか。',
+          distractors: ['{何|なん}{分|ぷん}', '{何|なん}{歳|さい}', '{何|なん}{曜|よう}{日|び}'],
+          meaning: { en: 'What time is it now?', vi: 'Bây giờ là mấy giờ?' }
+        },
+        {
+          before: '7',
+          answer: '{時|じ}',
+          after: '10{分|ぷん}です。',
+          distractors: ['{分|ふん}', '{歳|さい}', '{階|かい}'],
+          meaning: { en: 'It is 7:10.', vi: 'Bây giờ là 7 giờ 10 phút.' }
+        },
+        {
+          before: '{今|いま} 9{時|じ}',
+          answer: '{半|はん}',
+          after: 'です。',
+          distractors: ['{分|ふん}', '{時|じ}', '{歳|さい}'],
+          meaning: { en: 'It is half past nine.', vi: 'Bây giờ là 9 giờ rưỡi.' }
+        }
+      ],
       title: { en: 'Telling the time', vi: 'Nói giờ' },
       explanation: {
         en: 'Add {時|じ} (hours) and {分|ふん} (minutes) after numbers. {分|ふん} is ~fun after 2, 5, 7, 9 and ~pun after 1, 3, 4, 6, 8, 10 (e.g. 10{分|ぷん} = juppun).',
@@ -427,6 +450,29 @@ export const n5Lesson4: Lesson = {
         }
       ],
       highlights: ['ます', 'ません', 'ました', 'ませんでした'],
+      clozes: [
+        {
+          before: '{毎|まい}{日|にち} {勉|べん}{強|きょう}し',
+          answer: 'ます',
+          after: '。',
+          distractors: ['ません', 'ました', 'ませんでした'],
+          meaning: { en: 'I study every day.', vi: 'Tôi học mỗi ngày.' }
+        },
+        {
+          before: 'けさ 6{時|じ}に {起|お}き',
+          answer: 'ました',
+          after: '。',
+          distractors: ['ます', 'ません', 'ませんでした'],
+          meaning: { en: 'I got up at 6 this morning.', vi: 'Sáng nay tôi đã dậy lúc 6 giờ.' }
+        },
+        {
+          before: 'きのう {働|はたら}き',
+          answer: 'ませんでした',
+          after: '。',
+          distractors: ['ます', 'ません', 'ました'],
+          meaning: { en: 'I did not work yesterday.', vi: 'Hôm qua tôi đã không làm việc.' }
+        }
+      ],
       title: { en: 'Verb ます forms', vi: 'Động từ thể ます' },
       explanation: {
         en: 'The ます form is the polite predicate: ます (present/future), ません (negative), ました (past), ませんでした (past negative). It states habits, general truths, or future actions.',
@@ -484,6 +530,32 @@ export const n5Lesson4: Lesson = {
         }
       ],
       highlights: ['ます', 'か', '何', 'に'],
+      clozes: [
+        {
+          before: 'きのう {勉|べん}{強|きょう}し',
+          answer: 'ましたか',
+          after: '。',
+          distractors: ['ますか', 'ました', 'ませんでした'],
+          meaning: { en: 'Did you study yesterday?', vi: 'Hôm qua bạn có học không?' }
+        },
+        {
+          before: '{毎|まい}{朝|あさ} {何|なん}{時|じ}に {起|お}き',
+          answer: 'ますか',
+          after: '。',
+          distractors: ['ます', 'ましたか', 'ません'],
+          meaning: {
+            en: 'What time do you get up every morning?',
+            vi: 'Mỗi sáng bạn dậy lúc mấy giờ?'
+          }
+        },
+        {
+          before: 'あした {働|はたら}き',
+          answer: 'ますか',
+          after: '。',
+          distractors: ['ます', 'ましたか', 'ません'],
+          meaning: { en: 'Will you work tomorrow?', vi: 'Ngày mai bạn có làm việc không?' }
+        }
+      ],
       title: { en: 'Verb questions', vi: 'Câu hỏi với động từ' },
       explanation: {
         en: 'Add か to make a yes/no question; word order stays the same. Put the question word where the answer goes.',
@@ -536,6 +608,29 @@ export const n5Lesson4: Lesson = {
         }
       ],
       highlights: ['に'],
+      clozes: [
+        {
+          before: '6{時|じ}{半|はん}',
+          answer: 'に',
+          after: ' {起|お}きます。',
+          distractors: ['から', 'まで', 'と'],
+          meaning: { en: 'I get up at 6:30.', vi: 'Tôi dậy lúc 6 giờ rưỡi.' }
+        },
+        {
+          before: '{日|にち}{曜|よう}{日|び}',
+          answer: 'に',
+          after: ' {休|やす}みます。',
+          distractors: ['から', 'まで', 'と'],
+          meaning: { en: 'I rest on Sunday.', vi: 'Tôi nghỉ vào chủ nhật.' }
+        },
+        {
+          before: '{毎|まい}{晩|ばん} 11{時|じ}',
+          answer: 'に',
+          after: ' {寝|ね}ます。',
+          distractors: ['から', 'まで', 'と'],
+          meaning: { en: 'I go to bed at 11 every night.', vi: 'Mỗi tối tôi đi ngủ lúc 11 giờ.' }
+        }
+      ],
       title: { en: 'Time + に + verb', vi: 'Thời gian + に + động từ' },
       explanation: {
         en: 'Put に after a time noun for when an action happens (6{時|じ}{半|はん}に {起|お}きます). Do NOT use に after きょう, あした, きのう, けさ, こんばん, いま, {毎|まい}{朝|あさ}, etc. に is optional after days of the week and あさ/ひる/ばん.',
@@ -565,6 +660,29 @@ export const n5Lesson4: Lesson = {
         }
       ],
       highlights: ['から', 'まで'],
+      clozes: [
+        {
+          before: '9{時|じ}',
+          answer: 'から',
+          after: ' 5{時|じ}まで {働|はたら}きます。',
+          distractors: ['まで', 'に', 'と'],
+          meaning: { en: 'I work from 9 to 5.', vi: 'Tôi làm việc từ 9 giờ đến 5 giờ.' }
+        },
+        {
+          before: '9{時|じ}から 5{時|じ}',
+          answer: 'まで',
+          after: ' {勉|べん}{強|きょう}します。',
+          distractors: ['から', 'に', 'と'],
+          meaning: { en: 'I study from 9 to 5.', vi: 'Tôi học từ 9 giờ đến 5 giờ.' }
+        },
+        {
+          before: '{銀|ぎん}{行|こう}は 3{時|じ}',
+          answer: 'まで',
+          after: 'です。',
+          distractors: ['から', 'に', 'と'],
+          meaning: { en: 'The bank is open until 3.', vi: 'Ngân hàng mở cửa đến 3 giờ.' }
+        }
+      ],
       title: { en: 'From ~ to ~ (から / まで)', vi: 'Từ ~ đến ~ (から / まで)' },
       explanation: {
         en: 'から marks the start and まで the end of a time or place range. They can be used together or alone. With nouns and です, state opening hours or a time span.',
@@ -607,6 +725,38 @@ export const n5Lesson4: Lesson = {
         }
       ],
       highlights: ['と'],
+      clozes: [
+        {
+          before: '{休|やす}みは {土|ど}{曜|よう}{日|び}',
+          answer: 'と',
+          after: ' {日|にち}{曜|よう}{日|び}です。',
+          distractors: ['の', 'も', 'に'],
+          meaning: {
+            en: 'The days off are Saturday and Sunday.',
+            vi: 'Ngày nghỉ là thứ bảy và chủ nhật.'
+          }
+        },
+        {
+          before: '{図|と}{書|しょ}{館|かん}の {休|やす}みは {月|げつ}{曜|よう}{日|び}',
+          answer: 'と',
+          after: ' {火|か}{曜|よう}{日|び}です。',
+          distractors: ['の', 'も', 'に'],
+          meaning: {
+            en: 'The library is closed on Monday and Tuesday.',
+            vi: 'Thư viện nghỉ vào thứ hai và thứ ba.'
+          }
+        },
+        {
+          before: '{試|し}{験|けん}は {水|すい}{曜|よう}{日|び}',
+          answer: 'と',
+          after: ' {金|きん}{曜|よう}{日|び}です。',
+          distractors: ['の', 'も', 'に'],
+          meaning: {
+            en: 'The exams are on Wednesday and Friday.',
+            vi: 'Kỳ thi vào thứ tư và thứ sáu.'
+          }
+        }
+      ],
       title: { en: 'と (and, linking nouns)', vi: 'と (và, nối danh từ)' },
       explanation: {
         en: 'と connects two nouns of equal status, like "and" in English. It joins nouns only: do not use it to join two verbs or two sentences.',
@@ -631,6 +781,35 @@ export const n5Lesson4: Lesson = {
         }
       ],
       highlights: ['ね'],
+      clozes: [
+        {
+          before: '{大|たい}{変|へん}です',
+          answer: 'ね',
+          after: '。',
+          distractors: ['か', 'よ', 'も'],
+          meaning: {
+            en: "That's tough, isn't it? (sympathizing)",
+            vi: 'Vất vả quá nhỉ. (đồng cảm với người nghe)'
+          }
+        },
+        {
+          before: '871の 6813です',
+          answer: 'ね',
+          after: '。',
+          distractors: ['か', 'よ', 'も'],
+          meaning: {
+            en: '871-6813, right? (repeating to confirm)',
+            vi: 'Số 871-6813, đúng không ạ? (nhắc lại để xác nhận)'
+          }
+        },
+        {
+          before: 'あしたは {日|にち}{曜|よう}{日|び}です',
+          answer: 'ね',
+          after: '。',
+          distractors: ['か', 'よ', 'も'],
+          meaning: { en: "Tomorrow is Sunday, isn't it?", vi: 'Ngày mai là chủ nhật nhỉ.' }
+        }
+      ],
       title: { en: "Sentence-ending ね (isn't it?)", vi: 'ね (nhỉ / đúng không ạ)' },
       explanation: {
         en: 'ね at the end seeks agreement, sympathy, or confirms what was just said.',

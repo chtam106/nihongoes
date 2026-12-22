@@ -480,6 +480,29 @@ export const n5Lesson5: Lesson = {
       ],
 
       highlights: ['へ', ['行きます', '来ます', '帰ります']],
+      clozes: [
+        {
+          before: '{京|きょう}{都|と}',
+          answer: 'へ',
+          after: ' {行|い}きます。',
+          distractors: ['で', 'と', 'を'],
+          meaning: { en: 'I go to Kyoto.', vi: 'Tôi đi đến Kyoto.' }
+        },
+        {
+          before: 'うち',
+          answer: 'へ',
+          after: ' {帰|かえ}ります。',
+          distractors: ['で', 'と', 'を'],
+          meaning: { en: 'I go home.', vi: 'Tôi về nhà.' }
+        },
+        {
+          before: '{日|に}{本|ほん}',
+          answer: 'へ',
+          after: ' {来|き}ました。',
+          distractors: ['で', 'と', 'を'],
+          meaning: { en: 'I came to Japan.', vi: 'Tôi đã đến Nhật Bản.' }
+        }
+      ],
       title: { en: 'Destination with へ', vi: 'Điểm đến với へ' },
       explanation: {
         en: 'With movement verbs, へ marks the direction. It is pronounced "e", not "he". Common verbs: {行|い}きます (go), {来|き}ます (come), {帰|かえ}ります (return / go home).',
@@ -533,6 +556,32 @@ export const n5Lesson5: Lesson = {
       ],
 
       highlights: ['どこ', 'へ', 'も', ['行きません', '行きませんでした']],
+      clozes: [
+        {
+          before: 'どこも ',
+          answer: '{行|い}きません',
+          after: '。',
+          distractors: ['{行|い}きます', '{行|い}きました', '{行|い}きますか'],
+          meaning: { en: 'I am not going anywhere.', vi: 'Tôi không đi đâu cả.' }
+        },
+        {
+          before: '{日|にち}{曜|よう}{日|び} どこへも ',
+          answer: '{行|い}きませんでした',
+          after: '。',
+          distractors: ['{行|い}きました', '{行|い}きます', '{行|い}きません'],
+          meaning: {
+            en: 'I did not go anywhere on Sunday.',
+            vi: 'Chủ nhật tôi đã không đi đâu cả.'
+          }
+        },
+        {
+          before: 'だれ',
+          answer: 'も',
+          after: ' {来|き}ませんでした。',
+          distractors: ['は', 'と', 'で'],
+          meaning: { en: 'No one came.', vi: 'Không có ai đến cả.' }
+        }
+      ],
       title: { en: 'Total negation (どこも)', vi: 'Phủ định toàn bộ (どこも)' },
       explanation: {
         en: 'To negate a question word completely, add も after it (どこも, なにも, だれも) and use the negative verb. へ after どこ is optional: どこへも / どこも.',
@@ -585,6 +634,29 @@ export const n5Lesson5: Lesson = {
       ],
 
       highlights: ['で', ['行きます', '来ます', '帰ります']],
+      clozes: [
+        {
+          before: '{電|でん}{車|しゃ}',
+          answer: 'で',
+          after: ' {行|い}きます。',
+          distractors: ['へ', 'と', 'に'],
+          meaning: { en: 'I go by train.', vi: 'Tôi đi bằng tàu điện.' }
+        },
+        {
+          before: 'タクシー',
+          answer: 'で',
+          after: ' {来|き}ました。',
+          distractors: ['へ', 'と', 'に'],
+          meaning: { en: 'I came by taxi.', vi: 'Tôi đã đến bằng tắc-xi.' }
+        },
+        {
+          before: '{自|じ}{転|てん}{車|しゃ}',
+          answer: 'で',
+          after: ' {学|がっ}{校|こう}へ {行|い}きます。',
+          distractors: ['へ', 'と', 'に'],
+          meaning: { en: 'I go to school by bicycle.', vi: 'Tôi đi học bằng xe đạp.' }
+        }
+      ],
       title: { en: 'Means of transport (で)', vi: 'Phương tiện (で)' },
       explanation: {
         en: 'で after a transport noun marks the means. For walking, use {歩|ある}いて without で.',
@@ -656,6 +728,32 @@ export const n5Lesson5: Lesson = {
         }
       ],
       highlights: ['と'],
+      clozes: [
+        {
+          before: '{家|か}{族|ぞく}',
+          answer: 'と',
+          after: ' {日|に}{本|ほん}へ {来|き}ました。',
+          distractors: ['で', 'へ', 'の'],
+          meaning: {
+            en: 'I came to Japan with my family.',
+            vi: 'Tôi đã đến Nhật Bản cùng gia đình.'
+          }
+        },
+        {
+          before: '{友|とも}{達|だち}',
+          answer: 'と',
+          after: ' {京|きょう}{都|と}へ {行|い}きます。',
+          distractors: ['で', 'へ', 'の'],
+          meaning: { en: 'I go to Kyoto with friends.', vi: 'Tôi đi đến Kyoto với bạn bè.' }
+        },
+        {
+          before: 'だれ',
+          answer: 'と',
+          after: ' {東|とう}{京|きょう}へ {行|い}きますか。',
+          distractors: ['で', 'へ', 'の'],
+          meaning: { en: 'Who are you going to Tokyo with?', vi: 'Bạn đi đến Tokyo với ai?' }
+        }
+      ],
       title: { en: 'Companion with と', vi: 'Người đi cùng với と' },
       explanation: {
         en: 'と after a person (or animal) marks who you do the action with. To say you act alone, use {一|ひと}{人|り}で - do not use と.',
@@ -718,6 +816,29 @@ export const n5Lesson5: Lesson = {
         }
       ],
       highlights: ['いつ'],
+      clozes: [
+        {
+          before: '',
+          answer: 'いつ',
+          after: ' {日|に}{本|ほん}へ {来|き}ましたか。',
+          distractors: ['どこ', 'だれ', '{何|なん}'],
+          meaning: { en: 'When did you come to Japan?', vi: 'Bạn đến Nhật Bản khi nào?' }
+        },
+        {
+          before: '{誕|たん}{生|じょう}{日|び}は ',
+          answer: 'いつ',
+          after: 'ですか。',
+          distractors: ['どこ', 'だれ', '{何|なん}'],
+          meaning: { en: 'When is your birthday?', vi: 'Sinh nhật của bạn là khi nào?' }
+        },
+        {
+          before: '',
+          answer: 'いつ',
+          after: ' {京|きょう}{都|と}へ {行|い}きますか。',
+          distractors: ['どこ', 'だれ', '{何|なん}'],
+          meaning: { en: 'When are you going to Kyoto?', vi: 'Khi nào bạn đi đến Kyoto?' }
+        }
+      ],
       title: { en: 'Asking when (いつ)', vi: 'Hỏi khi nào (いつ)' },
       explanation: {
         en: 'いつ asks about time in a broad way (alongside {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}). Do not put に after いつ.',
@@ -772,6 +893,38 @@ export const n5Lesson5: Lesson = {
         }
       ],
       highlights: ['よ'],
+      clozes: [
+        {
+          before: 'いいえ、{行|い}きません。{次|つぎ}の「{普|ふ}{通|つう}」です',
+          answer: 'よ',
+          after: '。',
+          distractors: ['ね', 'か', 'も'],
+          meaning: {
+            en: 'No, it does not. The next local train does. (telling the listener something new)',
+            vi: 'Không, tàu này không đi. Chuyến tàu thường tiếp theo mới đi đấy. (cho biết điều người nghe chưa biết)'
+          }
+        },
+        {
+          before: 'あの バスは {駅|えき}へ {行|い}きます',
+          answer: 'よ',
+          after: '。',
+          distractors: ['ね', 'か', 'も'],
+          meaning: {
+            en: 'That bus goes to the station, you know. (telling the listener something new)',
+            vi: 'Xe buýt kia có đi đến ga đấy. (cho biết điều người nghe chưa biết)'
+          }
+        },
+        {
+          before: 'あしたは {休|やす}みです',
+          answer: 'よ',
+          after: '。',
+          distractors: ['ね', 'か', 'も'],
+          meaning: {
+            en: 'Tomorrow is a day off, you know. (telling the listener something new)',
+            vi: 'Ngày mai là ngày nghỉ đấy. (cho biết điều người nghe chưa biết)'
+          }
+        }
+      ],
       title: { en: 'Sentence-ending よ', vi: 'Trợ từ cuối câu よ' },
       explanation: {
         en: "よ at the end of a sentence emphasizes information the listener may not know, or softens the speaker's judgment / advice.",
@@ -813,6 +966,38 @@ export const n5Lesson5: Lesson = {
         }
       ],
       highlights: ['そうですね'],
+      clozes: [
+        {
+          before: '「あしたは {日|にち}{曜|よう}{日|び}ですね。」「あ、',
+          answer: 'そうですね',
+          after: '。」',
+          distractors: ['そうですか', 'そうです', '{違|ちが}います'],
+          meaning: {
+            en: "Tomorrow is Sunday, isn't it? - Oh, that's right. (agreeing)",
+            vi: 'Ngày mai là chủ nhật nhỉ. - À, ừ nhỉ. (đồng ý với người nói)'
+          }
+        },
+        {
+          before: '「きょうは {休|やす}みですね。」「',
+          answer: 'そうですね',
+          after: '。」',
+          distractors: ['そうですか', 'そうです', '{違|ちが}います'],
+          meaning: {
+            en: "Today is a day off, isn't it? - Yes, it is. (agreeing)",
+            vi: 'Hôm nay là ngày nghỉ nhỉ. - Ừ nhỉ. (đồng ý với người nói)'
+          }
+        },
+        {
+          before: '「{次|つぎ}の {電|でん}{車|しゃ}は 9{時|じ}ですね。」「はい、',
+          answer: 'そうですね',
+          after: '。」',
+          distractors: ['そうですか', 'そうです', '{違|ちが}います'],
+          meaning: {
+            en: "The next train is at 9, isn't it? - Yes, that's right. (agreeing)",
+            vi: 'Chuyến tàu tiếp theo lúc 9 giờ nhỉ. - Vâng, đúng thế nhỉ. (đồng ý với người nói)'
+          }
+        }
+      ],
       title: { en: 'そうですね (agreement)', vi: 'そうですね (đồng ý)' },
       explanation: {
         en: 'そうですね shows agreement or shared feeling with what the other person said. It differs from そうですか (Lesson 2), which marks new information you did not know.',

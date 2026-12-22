@@ -422,6 +422,29 @@ export const n5Lesson6: Lesson = {
           meaning: { en: 'I eat bread every morning.', vi: 'Sáng nào tôi cũng ăn bánh mì.' }
         }
       ],
+      clozes: [
+        {
+          before: 'ジュース',
+          answer: 'を',
+          after: ' {飲|の}みます。',
+          distractors: ['が', 'に', 'で'],
+          meaning: { en: 'I drink juice.', vi: 'Tôi uống nước hoa quả.' }
+        },
+        {
+          before: '{手|て}{紙|がみ}',
+          answer: 'を',
+          after: ' {書|か}きます。',
+          distractors: ['が', 'に', 'で'],
+          meaning: { en: 'I write a letter.', vi: 'Tôi viết thư.' }
+        },
+        {
+          before: '{写|しゃ}{真|しん}',
+          answer: 'を',
+          after: ' {撮|と}ります。',
+          distractors: ['が', 'に', 'で'],
+          meaning: { en: 'I take photos.', vi: 'Tôi chụp ảnh.' }
+        }
+      ],
       highlights: ['を'],
       title: { en: 'Object with を', vi: 'Tân ngữ với を' },
       explanation: {
@@ -457,6 +480,32 @@ export const n5Lesson6: Lesson = {
         {
           ja: '{週|しゅう}{末|まつ} テニスを します。',
           meaning: { en: 'I play tennis on weekends.', vi: 'Cuối tuần tôi chơi quần vợt.' }
+        }
+      ],
+      clozes: [
+        {
+          before: 'サッカー',
+          answer: 'を',
+          after: ' します。',
+          distractors: ['が', 'に', 'で'],
+          meaning: { en: 'I play soccer.', vi: 'Tôi chơi bóng đá.' }
+        },
+        {
+          before: '{毎|まい}{晩|ばん} {宿|しゅく}{題|だい}を ',
+          answer: 'します',
+          after: '。',
+          distractors: ['しません', 'しました', 'しませんでした'],
+          meaning: {
+            en: 'I do my homework every evening.',
+            vi: 'Tối nào tôi cũng làm bài tập về nhà.'
+          }
+        },
+        {
+          before: 'きのう テニスを ',
+          answer: 'しました',
+          after: '。',
+          distractors: ['します', 'しません', 'しませんでした'],
+          meaning: { en: 'I played tennis yesterday.', vi: 'Hôm qua tôi đã chơi tennis.' }
         }
       ],
       highlights: ['を', 'します'],
@@ -510,6 +559,32 @@ export const n5Lesson6: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'きのう ',
+          answer: '{何|なに}',
+          after: 'を しましたか。',
+          distractors: ['だれ', 'どこ', 'いつ'],
+          meaning: { en: 'What did you do yesterday?', vi: 'Hôm qua bạn đã làm gì?' }
+        },
+        {
+          before: '{月|げつ}{曜|よう}{日|び} {何|なに}を ',
+          answer: 'しますか',
+          after: '。',
+          distractors: ['しましたか', 'します', 'しませんか'],
+          meaning: { en: 'What will you do on Monday?', vi: 'Thứ hai bạn sẽ làm gì?' }
+        },
+        {
+          before: '「きのう {何|なに}を しましたか。」「{何|なに}',
+          answer: 'も',
+          after: ' しませんでした。」',
+          distractors: ['を', 'は', 'が'],
+          meaning: {
+            en: 'What did you do yesterday? - I did not do anything.',
+            vi: 'Hôm qua bạn đã làm gì? - Tôi đã không làm gì cả.'
+          }
+        }
+      ],
       highlights: ['何', 'を', ['します', 'しました'], 'か'],
       title: { en: 'Asking what someone does', vi: 'Hỏi ai đó làm gì' },
       explanation: {
@@ -567,6 +642,29 @@ export const n5Lesson6: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'それは ',
+          answer: 'なん',
+          after: 'ですか。',
+          distractors: ['なに', 'だれ', 'どこ'],
+          meaning: { en: 'What is that?', vi: 'Đó là cái gì?' }
+        },
+        {
+          before: '',
+          answer: 'なに',
+          after: 'を {食|た}べますか。',
+          distractors: ['なん', 'だれ', 'どこ'],
+          meaning: { en: 'What will you eat?', vi: 'Bạn ăn gì?' }
+        },
+        {
+          before: '',
+          answer: 'なん',
+          after: 'の {本|ほん}ですか。',
+          distractors: ['なに', 'だれ', 'どこ'],
+          meaning: { en: 'What is the book about?', vi: 'Đó là sách về gì?' }
+        }
+      ],
       highlights: ['何', 'です', 'か', 'の', 'で', 'を'],
       title: { en: 'When to read なん and なに', vi: 'Khi nào đọc なん, khi nào なに' },
       explanation: {
@@ -616,6 +714,29 @@ export const n5Lesson6: Lesson = {
         {
           ja: 'これは どこで {買|か}いましたか。',
           meaning: { en: 'Where did you buy this?', vi: 'Bạn mua cái này ở đâu?' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{駅|えき}',
+          answer: 'で',
+          after: ' {新|しん}{聞|ぶん}を {買|か}います。',
+          distractors: ['に', 'を', 'へ'],
+          meaning: { en: 'I buy a newspaper at the station.', vi: 'Tôi mua báo ở nhà ga.' }
+        },
+        {
+          before: '{庭|にわ}',
+          answer: 'で',
+          after: ' {写|しゃ}{真|しん}を {撮|と}ります。',
+          distractors: ['に', 'を', 'へ'],
+          meaning: { en: 'I take photos in the garden.', vi: 'Tôi chụp ảnh ở ngoài vườn.' }
+        },
+        {
+          before: 'どこ',
+          answer: 'で',
+          after: ' {写|しゃ}{真|しん}を {撮|と}りましたか。',
+          distractors: ['に', 'を', 'へ'],
+          meaning: { en: 'Where did you take the photos?', vi: 'Bạn đã chụp ảnh ở đâu?' }
         }
       ],
       highlights: ['で'],
@@ -690,6 +811,38 @@ export const n5Lesson6: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'いっしょに テニスを ',
+          answer: 'しませんか',
+          after: '。',
+          distractors: ['しません', 'しましたか', 'しませんでしたか'],
+          meaning: {
+            en: 'Would you like to play tennis together? (an invitation)',
+            vi: 'Bạn có muốn cùng chơi tennis không? (lời mời)'
+          }
+        },
+        {
+          before: 'いっしょに {昼|ひる}ごはんを {食|た}べ',
+          answer: 'ませんか',
+          after: '。',
+          distractors: ['ません', 'ましたか', 'ませんでしたか'],
+          meaning: {
+            en: 'Would you like to have lunch together? (an invitation)',
+            vi: 'Bạn có muốn cùng ăn trưa không? (lời mời)'
+          }
+        },
+        {
+          before: '{日|にち}{曜|よう}{日|び} いっしょに {京|きょう}{都|と}へ {行|い}き',
+          answer: 'ませんか',
+          after: '。',
+          distractors: ['ません', 'ましたか', 'ます'],
+          meaning: {
+            en: 'Would you like to go to Kyoto together on Sunday? (an invitation)',
+            vi: 'Chủ nhật bạn có muốn cùng đi đến Kyoto không? (lời mời)'
+          }
+        }
+      ],
       highlights: ['ません', 'か'],
       title: { en: 'Inviting with ませんか', vi: 'Mời bằng ませんか' },
       explanation: {
@@ -736,6 +889,38 @@ export const n5Lesson6: Lesson = {
           meaning: { en: "Let's meet at the station.", vi: 'Mình gặp nhau ở nhà ga nhé.' }
         }
       ],
+      clozes: [
+        {
+          before: 'ちょっと {休|やす}み',
+          answer: 'ましょう',
+          after: '。',
+          distractors: ['ます', 'ません', 'ました'],
+          meaning: {
+            en: "Let's take a short break. (a suggestion)",
+            vi: 'Chúng ta nghỉ một chút đi. (rủ, đề xuất)'
+          }
+        },
+        {
+          before: '10{時|じ}に {駅|えき}で {会|あ}い',
+          answer: 'ましょう',
+          after: '。',
+          distractors: ['ます', 'ました', 'ませんでした'],
+          meaning: {
+            en: "Let's meet at the station at 10. (a suggestion)",
+            vi: 'Mình gặp nhau ở ga lúc 10 giờ nhé. (rủ, đề xuất)'
+          }
+        },
+        {
+          before: '「いっしょに テニスを しませんか。」「ええ、',
+          answer: 'しましょう',
+          after: '。」',
+          distractors: ['します', 'しません', 'しました'],
+          meaning: {
+            en: "Would you like to play tennis together? - Sure, let's. (accepting)",
+            vi: 'Bạn có muốn cùng chơi tennis không? - Ừ, chơi thôi. (nhận lời và rủ lại)'
+          }
+        }
+      ],
       highlights: ['ましょう'],
       title: { en: 'Proposing with ましょう', vi: 'Đề xuất bằng ましょう' },
       explanation: {
@@ -766,6 +951,39 @@ export const n5Lesson6: Lesson = {
         {
           ja: 'ハワイですか。いいですね。',
           meaning: { en: 'Hawaii? That sounds nice.', vi: 'Hawaii à? Hay quá nhỉ.' }
+        }
+      ],
+      clozes: [
+        {
+          before:
+            '「{日|にち}{曜|よう}{日|び} {京|きょう}{都|と}へ {行|い}きました。」「{京|きょう}{都|と}',
+          answer: 'ですか',
+          after: '。いいですね。」',
+          distractors: ['です', 'でした', 'じゃありません'],
+          meaning: {
+            en: 'I went to Kyoto on Sunday. - Kyoto? How nice.',
+            vi: 'Chủ nhật tôi đã đi đến Kyoto. - Kyoto à? Hay quá nhỉ.'
+          }
+        },
+        {
+          before: '「あした お{花|はな}{見|み}を します。」「お{花|はな}{見|み}',
+          answer: 'ですか',
+          after: '。いいですね。」',
+          distractors: ['です', 'でした', 'じゃありません'],
+          meaning: {
+            en: "I'm going cherry-blossom viewing tomorrow. - Cherry-blossom viewing? How nice.",
+            vi: 'Ngày mai tôi đi ngắm hoa anh đào. - Ngắm hoa à? Hay quá nhỉ.'
+          }
+        },
+        {
+          before: '「きのう {友|とも}{達|だち}と テニスを しました。」「テニス',
+          answer: 'ですか',
+          after: '。いいですね。」',
+          distractors: ['です', 'でした', 'じゃありません'],
+          meaning: {
+            en: 'I played tennis with friends yesterday. - Tennis? How nice.',
+            vi: 'Hôm qua tôi đã chơi tennis với bạn bè. - Tennis à? Hay quá nhỉ.'
+          }
         }
       ],
       highlights: ['です', 'か'],

@@ -402,6 +402,29 @@ export const n5Lesson10: Lesson = {
           meaning: { en: "Oh, there's a convenience store.", vi: 'Ồ, có cửa hàng tiện lợi kìa.' }
         }
       ],
+      clozes: [
+        {
+          before: '{公|こう}{園|えん}に {木|き}が ',
+          answer: 'あります',
+          after: '。',
+          distractors: ['います', 'いません', 'ありません'],
+          meaning: { en: 'There are trees in the park.', vi: 'Trong công viên có cây.' }
+        },
+        {
+          before: 'あそこに {男|おとこ}の {人|ひと}が ',
+          answer: 'います',
+          after: '。',
+          distractors: ['あります', 'ありません', 'いません'],
+          meaning: { en: 'There is a man over there.', vi: 'Ở đằng kia có một người đàn ông.' }
+        },
+        {
+          before: '{庭|にわ}に {猫|ねこ}が ',
+          answer: 'います',
+          after: '。',
+          distractors: ['あります', 'ありません', 'いません'],
+          meaning: { en: 'There is a cat in the garden.', vi: 'Ngoài vườn có một con mèo.' }
+        }
+      ],
       highlights: ['が', 'あります', 'います'],
       title: { en: 'Existence (あります / います)', vi: 'Sự tồn tại (あります / います)' },
       explanation: {
@@ -445,6 +468,29 @@ export const n5Lesson10: Lesson = {
         {
           ja: '{教|きょう}{室|しつ}に だれが いますか。',
           meaning: { en: 'Who is in the classroom?', vi: 'Trong lớp học có ai?' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{私|わたし}の {部|へ}{屋|や}',
+          answer: 'に',
+          after: ' {机|つくえ}が あります。',
+          distractors: ['で', 'を', 'へ'],
+          meaning: { en: 'There is a desk in my room.', vi: 'Trong phòng tôi có một cái bàn.' }
+        },
+        {
+          before: '{地|ち}{下|か}に {何|なに}',
+          answer: 'が',
+          after: ' ありますか。',
+          distractors: ['を', 'は', 'に'],
+          meaning: { en: 'What is in the basement?', vi: 'Ở tầng hầm có gì?' }
+        },
+        {
+          before: '{受|うけ}{付|つけ}に ',
+          answer: 'だれ',
+          after: 'が いますか。',
+          distractors: ['{何|なに}', 'どこ', 'いつ'],
+          meaning: { en: 'Who is at the reception?', vi: 'Ở quầy lễ tân có ai?' }
         }
       ],
       highlights: ['に', 'が', 'あります', 'います', '何', 'だれ', 'か'],
@@ -512,6 +558,29 @@ export const n5Lesson10: Lesson = {
           meaning: { en: 'Where is Mr. Tanaka?', vi: 'Anh Tanaka đang ở đâu?' }
         }
       ],
+      clozes: [
+        {
+          before: 'ミラーさんは {事|じ}{務|む}{所|しょ}',
+          answer: 'に',
+          after: ' います。',
+          distractors: ['で', 'へ', 'が'],
+          meaning: { en: 'Mr. Miller is in the office.', vi: 'Anh Miller đang ở văn phòng.' }
+        },
+        {
+          before: '{東|とう}{京|きょう}ディズニーランドは ',
+          answer: 'どこ',
+          after: 'に ありますか。',
+          distractors: ['{何|なに}', 'だれ', 'いつ'],
+          meaning: { en: 'Where is Tokyo Disneyland?', vi: 'Tokyo Disneyland ở đâu?' }
+        },
+        {
+          before: '{猫|ねこ}は {机|つくえ}の {下|した}に ',
+          answer: 'います',
+          after: '。',
+          distractors: ['あります', 'いません', 'ありません'],
+          meaning: { en: 'The cat is under the desk.', vi: 'Con mèo ở dưới bàn.' }
+        }
+      ],
       highlights: ['は', 'に', 'あります', 'います', 'どこ', 'か'],
       title: { en: 'Where something is (topic は)', vi: 'Cái đó ở đâu (は làm chủ đề)' },
       explanation: {
@@ -564,6 +633,35 @@ export const n5Lesson10: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{机|つくえ}の ',
+          answer: '{上|うえ}',
+          after: 'に {写|しゃ}{真|しん}が あります。',
+          distractors: ['{下|した}', '{中|なか}', '{前|まえ}'],
+          meaning: { en: 'There is a photo on the desk.', vi: 'Có tấm ảnh ở trên bàn.' }
+        },
+        {
+          before: '{郵|ゆう}{便|びん}{局|きょく}は {銀|ぎん}{行|こう}',
+          answer: 'の',
+          after: ' {隣|となり}に あります。',
+          distractors: ['に', 'が', 'と'],
+          meaning: {
+            en: 'The post office is next to the bank.',
+            vi: 'Bưu điện ở bên cạnh ngân hàng.'
+          }
+        },
+        {
+          before: '{本|ほん}{屋|や}は {花|はな}{屋|や}と スーパーの ',
+          answer: '{間|あいだ}',
+          after: 'に あります。',
+          distractors: ['{隣|となり}', '{前|まえ}', '{中|なか}'],
+          meaning: {
+            en: 'The bookshop is between the flower shop and the supermarket.',
+            vi: 'Hiệu sách ở giữa tiệm hoa và siêu thị.'
+          }
+        }
+      ],
       highlights: ['の', 'に', 'あります'],
       title: { en: 'Relative position (N1 の N2)', vi: 'Vị trí tương đối (N1 の N2)' },
       explanation: {
@@ -600,6 +698,38 @@ export const n5Lesson10: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{箱|はこ}の {中|なか}に {手|て}{紙|がみ}',
+          answer: 'や',
+          after: ' {写|しゃ}{真|しん}が あります。',
+          distractors: ['の', 'も', 'を'],
+          meaning: {
+            en: 'There are letters, photos and other things in the box.',
+            vi: 'Trong hộp có thư, ảnh và vài thứ khác.'
+          }
+        },
+        {
+          before: '{箱|はこ}の {中|なか}に {手|て}{紙|がみ}や {写|しゃ}{真|しん}',
+          answer: 'など',
+          after: 'が あります。',
+          distractors: ['や', 'も', 'の'],
+          meaning: {
+            en: 'There are things like letters and photos in the box.',
+            vi: 'Trong hộp có những thứ như thư, ảnh...'
+          }
+        },
+        {
+          before: '{冷|れい}{蔵|ぞう}{庫|こ}の {中|なか}に {卵|たまご}',
+          answer: 'や',
+          after: ' {肉|にく}などが あります。',
+          distractors: ['の', 'も', 'を'],
+          meaning: {
+            en: 'There are eggs, meat and other things in the fridge.',
+            vi: 'Trong tủ lạnh có trứng, thịt và vài thứ khác.'
+          }
+        }
+      ],
       highlights: ['や', 'など', 'が', 'あります'],
       title: { en: 'Partial listing (や / など)', vi: 'Liệt kê một phần (や / など)' },
       explanation: {
@@ -631,6 +761,38 @@ export const n5Lesson10: Lesson = {
           meaning: {
             en: "The post office? It's next to that bank.",
             vi: 'Bưu điện à? Ở cạnh ngân hàng kia.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '「アジアストアは どこですか。」「アジアストア',
+          answer: 'ですか',
+          after: '。あの ビルの {中|なか}です。」',
+          distractors: ['です', 'でした', 'じゃありません'],
+          meaning: {
+            en: 'Where is Asia Store? - Asia Store? It is in that building.',
+            vi: 'Cửa hàng Asia Store ở đâu ạ? - Asia Store à? Ở trong tòa nhà kia.'
+          }
+        },
+        {
+          before: '「ATMは どこですか。」「ATM',
+          answer: 'ですか',
+          after: '。あそこです。」',
+          distractors: ['です', 'でした', 'じゃありません'],
+          meaning: {
+            en: 'Where is the ATM? - The ATM? Over there.',
+            vi: 'Máy rút tiền ở đâu ạ? - Máy rút tiền à? Ở đằng kia.'
+          }
+        },
+        {
+          before: '「ナンプラーは ありますか。」「ナンプラー',
+          answer: 'ですか',
+          after: '。あの コーナーに あります。」',
+          distractors: ['です', 'でした', 'じゃありません'],
+          meaning: {
+            en: 'Do you have fish sauce? - Fish sauce? It is in that corner.',
+            vi: 'Ở đây có nước mắm không ạ? - Nước mắm à? Ở khu vực kia.'
           }
         }
       ],

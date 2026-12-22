@@ -92,6 +92,24 @@ export type GrammarAnswerBlock = {
   excludeHighlights?: string[];
 };
 
+/** One grammar quiz question: a sentence with one blank. */
+export type GrammarCloze = {
+  /** Text before the blank (ruby markup, learner spaces). */
+  before: RubyText;
+  /** What fills the blank: the piece of the point's pattern (`は`, `{起|お}きました`). */
+  answer: RubyText;
+  /** Text after the blank. */
+  after: RubyText;
+  /**
+   * Three wrong choices of the same kind as the answer: other particles for a particle,
+   * other forms of the same word for a verb or です (affirmative, negative, past...).
+   * The meaning must rule each one out.
+   */
+  distractors: RubyText[];
+  /** The whole sentence's meaning, shown with the question. */
+  meaning: Bilingual;
+};
+
 /** One Japanese form in a `GrammarFormTable` cell. */
 export type GrammarFormCell = {
   ja: RubyText;
@@ -137,6 +155,12 @@ export type GrammarPoint = {
   highlights: HighlightTerm[];
   /** Words to protect from highlighting (e.g. は inside はたち). */
   excludeHighlights?: string[];
+  /**
+   * The grammar quiz questions of this point, written for the quiz (three per point): a
+   * sentence with one blank, the piece of this point's pattern that fills it, and three
+   * wrong choices of the same kind. A lesson whose points have them uses only these.
+   */
+  clozes?: GrammarCloze[];
   /** Optional companion block rendered separately (e.g. sample answers to this question). */
   answers?: GrammarAnswerBlock;
 };

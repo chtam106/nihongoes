@@ -217,9 +217,44 @@ function unique(values: string[]): string[] {
   return Array.from(new Set(values));
 }
 
+/** Lessons whose grammar points carry written quiz questions (`clozes`). */
+export function usesAuthoredClozes(lesson: Lesson): boolean {
+  return lesson.grammar.some((point) => point.clozes !== undefined);
+}
+
+/** The written questions of a lesson, shuffled choices included. */
+function authoredQuestions(lesson: Lesson, locale: Locale): GrammarQuestion[] {
+  return lesson.grammar.flatMap((point, pointIndex) =>
+    (point.clozes ?? []).map((cloze) => {
+      const before = parseRubyText(cloze.before);
+      const answer = parseRubyText(cloze.answer);
+      const after = parseRubyText(cloze.after);
+      const options = shuffle([cloze.answer, ...cloze.distractors]).map((markup, index) => {
+        const { text, ruby } = parseRubyText(markup);
+
+        return { id: `opt-${index}`, label: text, ruby: ruby.length ? ruby : undefined };
+      });
+
+      return {
+        before: before.text,
+        beforeRuby: before.ruby.length ? before.ruby : undefined,
+        after: after.text,
+        afterRuby: after.ruby.length ? after.ruby : undefined,
+        answer: answer.text,
+        answerRuby: answer.ruby.length ? answer.ruby : undefined,
+        fullText: before.text + answer.text + after.text,
+        meaning: cloze.meaning[locale],
+        options,
+        correctId: options.find((option) => option.label === answer.text)!.id,
+        pointIndex
+      };
+    })
+  );
+}
+
 /**
- * Build one cloze per fixed grammar piece found in each example sentence,
- * the questions and answers block included (questions live there).
+ * For a lesson with no written questions: one cloze per fixed grammar piece found in each
+ * example sentence, the questions and answers block included (questions live there).
  */
 export function buildGrammarClozes(lesson: Lesson, locale: Locale): ClozeSeed[] {
   const seeds: ClozeSeed[] = [];
@@ -267,7 +302,6 @@ export function buildGrammarClozes(lesson: Lesson, locale: Locale): ClozeSeed[] 
 function grammarTermPool(lesson: Lesson): string[] {
   return unique(lesson.grammar.flatMap((point) => flattenHighlights(point.highlights)));
 }
-
 function recordCover(
   map: Map<string, RubySegment[]>,
   term: string,
@@ -432,6 +466,22 @@ export function createGrammarSession(
   locale: Locale,
   level?: CourseLevel
 ): GrammarSession {
+  if (usesAuthoredClozes(lesson)) {
+    const questions = authoredQuestions(lesson, locale);
+    let order = shuffle(questions);
+
+    return {
+      total: questions.length,
+      next() {
+        if (order.length === 0) {
+          order = shuffle(questions);
+        }
+
+        return order.pop()!;
+      }
+    };
+  }
+
   const seeds = buildGrammarClozes(lesson, locale);
   const pool = grammarTermPool(lesson);
   const termRuby = grammarTermRuby(lesson, level);

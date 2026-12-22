@@ -81,7 +81,10 @@ function scanChunk(chunk, label) {
     issues.push({ file: label, kind: 'markup-malformed', [field]: markup });
 
   // Sentences and other Japanese lines: every kanji needs ruby.
-  for (const m of chunk.matchAll(new RegExp(`\\b(ja|display|titleJa):\\s*${STRING}`, 'g'))) {
+  // Grammar quiz questions (`clozes`) split a sentence into before / answer / after.
+  for (const m of chunk.matchAll(
+    new RegExp(`\\b(ja|display|titleJa|before|answer|after):\\s*${STRING}`, 'g')
+  )) {
     const markup = unescape(m[2]);
     const { text, malformed: bad } = parseMarkup(markup);
     if (bad) {
@@ -92,6 +95,20 @@ function scanChunk(chunk, label) {
       issues.push({ file: label, kind: 'kana-jp', jp: text });
     const miss = misses(markup);
     if (miss.length) issues.push({ file: label, kind: 'ruby-mismatch', [m[1]]: text, miss });
+  }
+
+  // Grammar quiz wrong choices: every kanji needs ruby too.
+  for (const list of chunk.matchAll(/\bdistractors:\s*\[([^\]]*)\]/g)) {
+    for (const m of list[1].matchAll(new RegExp(STRING, 'g'))) {
+      const markup = unescape(m[1]);
+      const { text, malformed: bad } = parseMarkup(markup);
+      if (bad) {
+        malformed('distractor', markup);
+        continue;
+      }
+      const miss = misses(markup);
+      if (miss.length) issues.push({ file: label, kind: 'ruby-mismatch', distractor: text, miss });
+    }
   }
 
   // Vocab headwords.
