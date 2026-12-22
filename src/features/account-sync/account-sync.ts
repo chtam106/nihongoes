@@ -3,34 +3,63 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { storageKey } from '@/constants/site.ts';
 import { SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from '@/constants/supabase.ts';
+import { newerCard, type ReviewCard } from '@/constants/flashcards/srs.ts';
 import {
+  fingerprint,
   mergeAccountData,
   parseAccountData,
+  parseRemoteCard,
   planSync,
   readLocalAccountData,
+  readLocalCards,
+  reconcileCards,
   writeLocalAccountData,
-  type AccountData
+  type AccountData,
+  type ParsedAccountData,
+  type RemoteCard
 } from '@/features/account-sync/account-data.ts';
 import { onSyncedChange } from '@/utils/sync-events.ts';
 
 /**
  * Account sync (Supabase): while signed in, this browser's flashcard
- * collections, review list and synced settings are kept in one row of
- * `user_data`. Opening a page checks the account version (a few bytes) and
- * downloads the data only when another device changed it; a change here is
- * sent a few seconds later. Nothing is loaded for a learner who never signed in.
+ * collections and synced settings are kept in one row of `user_data`, and
+ * each review card in its own row of `review_cards`. Opening a page checks
+ * the account version (a few bytes) and downloads the row only when another
+ * device changed it, plus the cards changed since the last sync; a change
+ * here is sent a few seconds later, the changed cards only. Nothing is loaded
+ * for a learner who never signed in.
  */
 
 const SUPABASE_KEY = SUPABASE_PUBLISHABLE_KEY;
 const TABLE = 'user_data';
+const CARD_TABLE = 'review_cards';
+/** Rows per request (the Supabase API returns at most 1000). */
+const CARD_PAGE = 1000;
+const CARD_PUSH_CHUNK = 500;
+/** Cards are fetched from a little before the last one seen, so a write that committed late is not missed. */
+const CARD_OVERLAP_MS = 5 * 60_000;
 const PUSH_DELAY_MS = 4000;
 const RECHECK_MS = 60_000;
 const MAX_ATTEMPTS = 3;
 
-/** Per browser: which account it last matched, at which version, and whether it changed since. */
+/**
+ * Per browser: which account it last matched, at which version, the
+ * fingerprint of the row data it then held (`blob`; a different one now means
+ * a change here), and the newest card change it has seen (`cardsAt`).
+ * `dirty` is the change flag of states written before `blob`.
+ */
 const SYNC_STATE_KEY = storageKey('ACCOUNT_SYNC');
+/** Per browser: the fingerprint of each review card the account holds, as of the last sync. */
+const SYNC_CARDS_KEY = storageKey('ACCOUNT_SYNC_CARDS');
 
-type SyncState = { userId: string; version: number; dirty: boolean; at: number };
+type SyncState = {
+  userId: string;
+  version: number;
+  blob: string | null;
+  dirty: boolean;
+  cardsAt: string | null;
+  at: number;
+};
 
 export type AccountSyncStatus =
   | 'unconfigured'
@@ -96,7 +125,9 @@ function readSyncState(): SyncState | null {
       ? {
           userId: record.userId,
           version: record.version,
+          blob: typeof record.blob === 'string' ? record.blob : null,
           dirty: record.dirty === true,
+          cardsAt: typeof record.cardsAt === 'string' ? record.cardsAt : null,
           at: typeof record.at === 'number' ? record.at : 0
         }
       : null;
@@ -113,7 +144,43 @@ function writeSyncState(state: SyncState | null) {
       window.localStorage.removeItem(SYNC_STATE_KEY);
     }
   } catch {
-    // Best effort: the next sync merges instead.
+    // Best effort: the next sync starts over from the account.
+  }
+}
+
+type KnownCards = { userId: string; known: Record<string, string> };
+
+function readKnownCards(id: string): Record<string, string> | null {
+  try {
+    const parsed: unknown = JSON.parse(window.localStorage.getItem(SYNC_CARDS_KEY) ?? 'null');
+
+    if (!parsed || typeof parsed !== 'object') {
+      return null;
+    }
+
+    const record = parsed as Partial<KnownCards>;
+
+    if (record.userId !== id || !record.known || typeof record.known !== 'object') {
+      return null;
+    }
+
+    return Object.fromEntries(
+      Object.entries(record.known).filter(([, value]) => typeof value === 'string')
+    );
+  } catch {
+    return null;
+  }
+}
+
+function writeKnownCards(value: KnownCards | null) {
+  try {
+    if (value) {
+      window.localStorage.setItem(SYNC_CARDS_KEY, JSON.stringify(value));
+    } else {
+      window.localStorage.removeItem(SYNC_CARDS_KEY);
+    }
+  } catch {
+    // Best effort: the next sync compares every card with the account again.
   }
 }
 
@@ -150,11 +217,6 @@ let lastCheck = 0;
 
 function markDirty() {
   changeSeq += 1;
-  const state = readSyncState();
-
-  if (state && !state.dirty) {
-    writeSyncState({ ...state, dirty: true });
-  }
 
   if (!userId) {
     return;
@@ -198,6 +260,96 @@ async function readRemoteData(client: SupabaseClient, id: string) {
   return data ? { data: parseAccountData(data.data), version: data.version } : null;
 }
 
+function laterOf(left: string | null, right: string | null) {
+  if (!left || !right) {
+    return left ?? right;
+  }
+
+  return Date.parse(right) > Date.parse(left) ? right : left;
+}
+
+/** The account's review cards changed after `since` (all of them when null), and the newest change seen. */
+async function readRemoteCards(client: SupabaseClient, id: string, since: string | null) {
+  const cards: RemoteCard[] = [];
+  let newest: string | null = null;
+  const after = since ? new Date(Date.parse(since) - CARD_OVERLAP_MS).toISOString() : null;
+
+  for (let from = 0; ; from += CARD_PAGE) {
+    let query = client.from(CARD_TABLE).select('card_id, card, updated_at').eq('user_id', id);
+
+    if (after) {
+      query = query.gt('updated_at', after);
+    }
+
+    const { data, error } = await query
+      .order('updated_at')
+      .order('card_id')
+      .range(from, from + CARD_PAGE - 1)
+      .returns<{ card_id: string; card: unknown; updated_at: string }[]>();
+
+    if (error) {
+      throw error;
+    }
+
+    for (const row of data) {
+      const card = parseRemoteCard(row);
+
+      if (card) {
+        cards.push(card);
+      }
+
+      newest = laterOf(newest, row.updated_at);
+    }
+
+    if (data.length < CARD_PAGE) {
+      return { cards, newest };
+    }
+  }
+}
+
+/** Sends the changed cards (null: off the list); returns the newest change time the server gave them. */
+async function writeRemoteCards(client: SupabaseClient, id: string, cards: RemoteCard[]) {
+  let newest: string | null = null;
+
+  for (let from = 0; from < cards.length; from += CARD_PUSH_CHUNK) {
+    const rows = cards
+      .slice(from, from + CARD_PUSH_CHUNK)
+      .map((entry) => ({ user_id: id, card_id: entry.id, card: entry.card }));
+    const { data, error } = await client
+      .from(CARD_TABLE)
+      .upsert(rows, { onConflict: 'user_id,card_id' })
+      .select('updated_at')
+      .returns<{ updated_at: string }[]>();
+
+    if (error) {
+      throw error;
+    }
+
+    for (const row of data) {
+      newest = laterOf(newest, row.updated_at);
+    }
+  }
+
+  return newest;
+}
+
+/** The row data without the cards an older row still holds. */
+function rowData({ store, settings, reviewMeta }: ParsedAccountData): AccountData {
+  return { store, settings, reviewMeta };
+}
+
+/** Per card, the copy reviewed most recently. */
+function joinCards(left: Record<string, ReviewCard>, right: Record<string, ReviewCard>) {
+  const cards = { ...right };
+
+  for (const [id, card] of Object.entries(left)) {
+    const other = cards[id];
+    cards[id] = other ? newerCard(card, other) : card;
+  }
+
+  return cards;
+}
+
 /** Writes the row only if it is still at `from` (null: no row yet). False when another device got there first. */
 async function writeRemote(
   client: SupabaseClient,
@@ -236,27 +388,52 @@ async function writeRemote(
 async function syncOnce(client: SupabaseClient, id: string): Promise<boolean> {
   const startSeq = changeSeq;
   const state = readSyncState();
-  const synced = state?.userId === id ? state.version : null;
-  const dirty = synced == null || state?.dirty === true;
+  const same = state?.userId === id ? state : null;
+  const localData = readLocalAccountData();
+  const dirty =
+    same == null || (same.blob == null ? same.dirty : same.blob !== fingerprint(localData));
   const remoteVersion = await readRemoteVersion(client, id);
-  const plan = planSync(synced, remoteVersion, dirty);
+  const plan = planSync(same?.version ?? null, remoteVersion, dirty);
+  let remote = plan === 'pull' || plan === 'merge' ? await readRemoteData(client, id) : null;
 
-  if (plan === 'nothing') {
-    return true;
+  if ((plan === 'pull' || plan === 'merge') && (!remote || remote.version !== remoteVersion)) {
+    return false;
   }
 
-  let next: AccountData;
+  // Review cards: only those changed since the last sync, or all of them the
+  // first time this browser syncs cards with this account.
+  const known = same?.cardsAt ? readKnownCards(id) : null;
+  const fetched = await readRemoteCards(client, id, known ? (same?.cardsAt ?? null) : null);
+  let localCards = readLocalCards();
+  let pushAll = false;
 
-  if (plan === 'push') {
-    next = readLocalAccountData();
-  } else {
-    const remote = await readRemoteData(client, id);
+  // A sign-in to an account that has data: the account replaces this browser's cards.
+  if (!known && same == null && remoteVersion != null) {
+    localCards = {};
+  }
 
-    if (!remote || remote.version !== remoteVersion) {
-      return false;
+  // An account row from before `review_cards` holds its cards itself: move them over.
+  if (!known && fetched.cards.length === 0 && remoteVersion != null) {
+    remote ??= await readRemoteData(client, id);
+    const legacy = remote?.data.legacyCards;
+
+    if (legacy) {
+      localCards = joinCards(localCards, legacy);
+      pushAll = true;
     }
+  }
 
-    next = plan === 'pull' ? remote.data : mergeAccountData(readLocalAccountData(), remote.data);
+  const cardSync = reconcileCards(localCards, known ?? {}, fetched.cards);
+  const pushCards = pushAll
+    ? Object.entries(cardSync.cards).map(([cardId, card]) => ({ id: cardId, card }))
+    : cardSync.push;
+
+  let next: AccountData = localData;
+
+  if (plan === 'pull' && remote) {
+    next = rowData(remote.data);
+  } else if (plan === 'merge' && remote) {
+    next = mergeAccountData(localData, rowData(remote.data));
   }
 
   // A change made while the account was being read: start over so it is not lost.
@@ -264,18 +441,35 @@ async function syncOnce(client: SupabaseClient, id: string): Promise<boolean> {
     return false;
   }
 
-  if (plan !== 'push') {
-    writeLocalAccountData(next);
+  writeLocalAccountData(next, cardSync.cards);
+  const blob = fingerprint(readLocalAccountData());
+
+  const pushedAt = await writeRemoteCards(client, id, pushCards);
+  const knownNext = { ...cardSync.known };
+
+  for (const entry of pushCards) {
+    if (entry.card) {
+      knownNext[entry.id] = fingerprint(entry.card);
+    } else {
+      delete knownNext[entry.id];
+    }
   }
 
-  const version =
-    plan === 'pull' ? remoteVersion : await writeRemote(client, id, next, remoteVersion);
+  writeKnownCards({ userId: id, known: knownNext });
+  const cardsAt =
+    laterOf(laterOf(same?.cardsAt ?? null, fetched.newest), pushedAt) ?? new Date(0).toISOString();
+
+  // The row is written when this browser changed it, or to drop the cards an older row still holds.
+  const writeRow = plan === 'push' || plan === 'merge' || remote?.data.legacyCards != null;
+  const version = writeRow ? await writeRemote(client, id, next, remoteVersion) : remoteVersion;
 
   if (version == null) {
+    // The row moved on meanwhile: the cards are sent; keep what is known of them and try again.
+    writeSyncState(same ? { ...same, cardsAt, at: Date.now() } : null);
     return false;
   }
 
-  writeSyncState({ userId: id, version, dirty: changeSeq !== startSeq, at: Date.now() });
+  writeSyncState({ userId: id, version, blob, dirty: false, cardsAt, at: Date.now() });
 
   return changeSeq === startSeq;
 }
@@ -440,6 +634,7 @@ export async function signOut() {
   const client = await loadClient();
   userId = null;
   writeSyncState(null);
+  writeKnownCards(null);
   await client.auth.signOut({ scope: 'local' });
   setSnapshot({ status: 'signed-out', email: null, avatar: null });
 }
