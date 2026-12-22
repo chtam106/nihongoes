@@ -536,3 +536,64 @@ describe('radical variant cards', () => {
     });
   });
 });
+
+describe('mergeFlashcardStores against the last sync', () => {
+  const vocab = (id: string) => ({ id, type: 'vocab' as const });
+  const base = {
+    overrides: [
+      { id: 'a', name: 'A', cards: [vocab('1:0'), vocab('1:1')] },
+      { id: 'b', name: 'B', cards: [vocab('2:0')] }
+    ],
+    hidden: ['default-x']
+  };
+
+  it('keeps a collection deleted on this device deleted', () => {
+    const local = { overrides: [base.overrides[1]!], hidden: base.hidden };
+    const remote = {
+      overrides: [...base.overrides, { id: 'c', name: 'C', cards: [] }],
+      hidden: base.hidden
+    };
+
+    expect(mergeFlashcardStores(local, remote, base).overrides.map((item) => item.id)).toEqual([
+      'b',
+      'c'
+    ]);
+  });
+
+  it('keeps a collection deleted on the other device deleted', () => {
+    const local = {
+      overrides: [...base.overrides, { id: 'd', name: 'D', cards: [] }],
+      hidden: base.hidden
+    };
+    const remote = { overrides: [base.overrides[0]!], hidden: base.hidden };
+
+    expect(mergeFlashcardStores(local, remote, base).overrides.map((item) => item.id)).toEqual([
+      'a',
+      'd'
+    ]);
+  });
+
+  it('keeps a collection deleted elsewhere when it was changed here since', () => {
+    const changed = { id: 'b', name: 'B', cards: [vocab('2:0'), vocab('2:1')] };
+    const local = { overrides: [base.overrides[0]!, changed], hidden: base.hidden };
+    const remote = { overrides: [base.overrides[0]!], hidden: base.hidden };
+
+    expect(mergeFlashcardStores(local, remote, base).overrides[1]).toEqual(changed);
+  });
+
+  it('applies card removals and additions from both sides, and a rename from either', () => {
+    const local = {
+      overrides: [{ id: 'a', name: 'A', cards: [vocab('1:1'), vocab('1:2')] }, base.overrides[1]!],
+      hidden: []
+    };
+    const remote = {
+      overrides: [{ id: 'a', name: 'Renamed', cards: [vocab('1:0'), vocab('1:1'), vocab('1:3')] }],
+      hidden: ['default-x', 'default-y']
+    };
+
+    expect(mergeFlashcardStores(local, remote, base)).toEqual({
+      overrides: [{ id: 'a', name: 'Renamed', cards: [vocab('1:1'), vocab('1:2'), vocab('1:3')] }],
+      hidden: ['default-y']
+    });
+  });
+});
