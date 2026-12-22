@@ -84,6 +84,10 @@ description: Core dev workflow, i18n, audio and lint conventions for Nihongoes
 - Do NOT run `pnpm build` / `pnpm start` while a `next dev` server is running: they share the `.next` folder and clobber each other (chunks start returning 500 -> blank pages). To run a prod build alongside dev, build into a SEPARATE output dir (add a temporary `distDir: process.env.NEXT_DIST_DIR || '.next'` to `next.config.ts`, then `NEXT_DIST_DIR=.next-prod pnpm build && NEXT_DIST_DIR=.next-prod pnpm start --port <p>`), or just stop dev first. Also add such a temp dir to `.gitignore`/eslint/tsconfig ignores, and note Next auto-adds `.next*/types` includes to `tsconfig.json` (revert with `git checkout tsconfig.json`).
 - `pnpm start`/`pnpm dev` spawn a CHILD `next-server`; killing the pnpm PID does NOT free the port (next-server keeps listening -> `EADDRINUSE` / you silently keep hitting the OLD server). Always free a port with `lsof -ti tcp:<port> | xargs kill -9`.
 
+## Secrets (IMPORTANT)
+
+- Never write a real secret (API key, token, secret key, account id from `.env.local`) into a tracked file: `.env.example`, docs, tests, comments or commit messages. `.env.example` holds names and empty or placeholder values only (`R2_SECRET_ACCESS_KEY=`). Before committing, check the diff for anything copied from `.env.local`. The repo is public. (Real R2 keys once sat in `.env.example` from commit `b590cc2`; the token had to be rotated.)
+
 ## Free tiers (IMPORTANT)
 
 - Before any action that uses a metered service with a free monthly allowance, estimate what it will use on top of what this month has used, and if it may pass the free allowance, stop and ask the user first, with the estimate (per the user's choice). This covers every limited resource, not only writes: Cloudflare R2 (1M Class A writes, 10M Class B reads, 10 GB storage a month), Vercel Hobby (build minutes, bandwidth, function invocations), GitHub Actions minutes, Google API quotas, and the like. When the current usage is unknown, say so and point to the provider's usage page rather than guessing it is fine.
