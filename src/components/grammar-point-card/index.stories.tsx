@@ -19,13 +19,11 @@ const meta = {
       },
       examples: [
         {
-          jp: '私は学生です。',
-          romaji: 'Watashi wa gakusei desu.',
+          ja: '私は学生です。',
           meaning: { en: 'I am a student.', vi: 'Tôi là học sinh.' }
         },
         {
-          jp: 'これは本です。',
-          romaji: 'Kore wa hon desu.',
+          ja: 'これは本です。',
           meaning: { en: 'This is a book.', vi: 'Đây là quyển sách.' }
         }
       ]
@@ -52,8 +50,7 @@ export const RedundantTitleHidden: Story = {
       },
       examples: [
         {
-          jp: 'お手洗いは どこですか。',
-          romaji: 'Otearai wa doko desu ka.',
+          ja: 'お手洗いは どこですか。',
           meaning: { en: 'Where is the restroom?', vi: 'Nhà vệ sinh ở đâu?' }
         }
       ]
@@ -74,20 +71,17 @@ export const MiniDialogue: Story = {
       },
       examples: [
         {
-          jp: '毎日 10時まで 勉強します。',
-          romaji: 'Mainichi jū-ji made benkyō shimasu.',
+          ja: '毎日 10時まで 勉強します。',
           meaning: { en: 'I study until 10 every day.', vi: 'Hàng ngày tôi học đến 10 giờ.' },
           dialogueGroup: 'sympathy'
         },
         {
-          jp: '大変ですね。',
-          romaji: 'Taihen desu ne.',
+          ja: '大変ですね。',
           meaning: { en: "That's tough, isn't it?", vi: 'Vất vả quá nhỉ.' },
           dialogueGroup: 'sympathy'
         },
         {
-          jp: '山田さんの 電話番号は 871 の 6813 です。',
-          romaji: 'Yamada-san no denwa bangō wa hachihyaku nanajū no roppesen jūsan desu.',
+          ja: '山田さんの 電話番号は 871 の 6813 です。',
           meaning: {
             en: "Mr. Yamada's phone number is 871-6813.",
             vi: 'Số điện thoại của anh Yamada là 871-6813.'
@@ -95,8 +89,7 @@ export const MiniDialogue: Story = {
           dialogueGroup: 'confirm'
         },
         {
-          jp: '871 の 6813 ですね。',
-          romaji: 'Hachihyaku nanajū no roppesen jūsan desu ne.',
+          ja: '871 の 6813 ですね。',
           meaning: { en: '871-6813, right?', vi: '871-6813, đúng không ạ.' },
           dialogueGroup: 'confirm'
         }

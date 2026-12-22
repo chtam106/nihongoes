@@ -14,454 +14,286 @@ export const n4Lesson29: Lesson = {
   },
   vocab: [
     {
-      kana: 'あきます',
+      word: '{開|あ}きます',
       partOfSpeech: 'verb',
-      kanji: '開きます',
-      romaji: 'akimasu',
-      meaning: { en: 'to open [ドアが～: a door]', vi: 'mở [ドアが～: cửa]' },
-      ruby: [{ base: '開', reading: 'あ' }]
+      meaning: { en: 'to open [ドアが～: a door]', vi: 'mở [ドアが～: cửa]' }
     },
     {
-      kana: 'しまります',
+      word: '{閉|し}まります',
       partOfSpeech: 'verb',
-      kanji: '閉まります',
-      romaji: 'shimarimasu',
-      meaning: { en: 'to close, to shut [ドアが～: a door]', vi: 'đóng [ドアが～: cửa]' },
-      ruby: [{ base: '閉', reading: 'し' }]
+      meaning: { en: 'to close, to shut [ドアが～: a door]', vi: 'đóng [ドアが～: cửa]' }
     },
     {
-      kana: 'つきます',
+      word: 'つきます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      romaji: 'tsukimasu',
       meaning: { en: 'to turn on [でんきが～: lights]', vi: 'sáng [でんきが～: đèn]' }
     },
     {
-      kana: 'きえます',
+      word: '{消|き}えます',
       partOfSpeech: 'verb',
-      kanji: '消えます',
-      romaji: 'kiemasu',
-      meaning: { en: 'to go off, to go out [でんきが～: lights]', vi: 'tắt [でんきが～: đèn]' },
-      ruby: [{ base: '消', reading: 'き' }]
+      meaning: { en: 'to go off, to go out [でんきが～: lights]', vi: 'tắt [でんきが～: đèn]' }
     },
     {
-      kana: 'こわれます',
+      word: '{壊|こわ}れます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: '壊れます',
-      romaji: 'kowaremasu',
-      meaning: { en: 'to break [いすが～: a chair]', vi: 'hỏng [いすが～: ghế]' },
-      ruby: [{ base: '壊', reading: 'こわ' }]
+      meaning: { en: 'to break [いすが～: a chair]', vi: 'hỏng [いすが～: ghế]' }
     },
     {
-      kana: 'われます',
+      word: '{割|わ}れます',
       partOfSpeech: 'verb',
-      kanji: '割れます',
-      romaji: 'waremasu',
-      meaning: { en: 'to break, to crack [コップが～: a glass]', vi: 'vỡ [コップが～: cốc]' },
-      ruby: [{ base: '割', reading: 'わ' }]
+      meaning: { en: 'to break, to crack [コップが～: a glass]', vi: 'vỡ [コップが～: cốc]' }
     },
     {
-      kana: 'おれます',
+      word: '{折|お}れます',
       partOfSpeech: 'verb',
-      kanji: '折れます',
-      romaji: 'oremasu',
-      meaning: { en: 'to break, to snap [木が～: a tree/branch]', vi: 'gãy [木が～: cây/cành]' },
-      ruby: [{ base: '折', reading: 'お' }]
+      meaning: { en: 'to break, to snap [木が～: a tree/branch]', vi: 'gãy [木が～: cây/cành]' }
     },
     {
-      kana: 'やぶれます',
+      word: '{破|やぶ}れます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: '破れます',
-      romaji: 'yaburemasu',
-      meaning: { en: 'to tear [かみが～: paper]', vi: 'rách [かみが～: giấy]' },
-      ruby: [{ base: '破', reading: 'やぶ' }]
+      meaning: { en: 'to tear [かみが～: paper]', vi: 'rách [かみが～: giấy]' }
     },
     {
-      kana: 'よごれます',
+      word: '{汚|よご}れます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: '汚れます',
-      romaji: 'yogoremasu',
-      meaning: { en: 'to get dirty [ふくが～: clothes]', vi: 'bẩn [ふくが～: quần áo]' },
-      ruby: [{ base: '汚', reading: 'よご' }]
+      meaning: { en: 'to get dirty [ふくが～: clothes]', vi: 'bẩn [ふくが～: quần áo]' }
     },
     {
-      kana: 'つきます',
+      word: '{付|つ}きます',
       partOfSpeech: 'verb',
-      kanji: '付きます',
-      romaji: 'tsukimasu',
       meaning: {
         en: 'to have, to be attached [ポケットが～: a pocket]',
         vi: 'có, dính [ポケットが～: túi]'
-      },
-      ruby: [{ base: '付', reading: 'つ' }]
+      }
     },
     {
-      kana: 'はずれます',
+      word: '{外|はず}れます',
       partOfSpeech: 'verb',
-      kanji: '外れます',
-      romaji: 'hazuremasu',
-      meaning: { en: 'to come off [ボタンが～: a button]', vi: 'rơi, bung [ボタンが～: nút]' },
-      ruby: [{ base: '外', reading: 'はず' }]
+      meaning: { en: 'to come off [ボタンが～: a button]', vi: 'rơi, bung [ボタンが～: nút]' }
     },
     {
-      kana: 'とまります',
+      word: '{止|と}まります',
       partOfSpeech: 'verb',
-      kanji: '止まります',
-      romaji: 'tomarimasu',
-      meaning: { en: 'to stop [くるまが～: a car]', vi: 'dừng, đỗ [くるまが～: xe]' },
-      ruby: [{ base: '止', reading: 'と' }]
+      meaning: { en: 'to stop [くるまが～: a car]', vi: 'dừng, đỗ [くるまが～: xe]' }
     },
     {
-      kana: 'まちがえます',
+      word: 'まちがえます',
       partOfSpeech: 'verb',
-      romaji: 'machigaemasu',
       meaning: { en: 'to make a mistake', vi: 'nhầm, làm sai' }
     },
     {
-      kana: 'おとします',
+      word: '{落|お}とします',
       partOfSpeech: 'verb',
-      kanji: '落とします',
-      romaji: 'otoshimasu',
-      meaning: { en: 'to drop, to lose (something)', vi: 'làm rơi, đánh rơi' },
-      ruby: [{ base: '落', reading: 'お' }]
+      meaning: { en: 'to drop, to lose (something)', vi: 'làm rơi, đánh rơi' }
     },
     {
-      kana: 'かかります',
+      word: '{掛|か}かります',
       partOfSpeech: 'verb',
-      kanji: '掛かります',
-      romaji: 'kakarimasu',
-      meaning: { en: 'to lock [かぎが～: a key/lock]', vi: 'khóa [かぎが～: khóa]' },
-      ruby: [{ base: '掛', reading: 'か' }]
+      meaning: { en: 'to lock [かぎが～: a key/lock]', vi: 'khóa [かぎが～: khóa]' }
     },
     {
-      kana: 'ふきます',
+      word: 'ふきます',
       partOfSpeech: 'verb',
-      romaji: 'fukimasu',
       meaning: { en: 'to wipe, to dry', vi: 'lau, chùi' }
     },
     {
-      kana: 'とりかえます',
+      word: '{取|と}り{替|か}えます',
       partOfSpeech: 'verb',
-      kanji: '取り替えます',
-      romaji: 'torikaemasu',
-      meaning: { en: 'to replace, to change', vi: 'thay, thay thế' },
-      ruby: [
-        { base: '取', reading: 'と' },
-        { base: '替', reading: 'か' }
-      ]
+      meaning: { en: 'to replace, to change', vi: 'thay, thay thế' }
     },
     {
-      kana: 'かたづけます',
+      word: '{片|かた}づけます',
       partOfSpeech: 'verb',
-      kanji: '片づけます',
-      romaji: 'katazukemasu',
-      meaning: { en: 'to tidy up, to put in order', vi: 'dọn dẹp' },
-      ruby: [{ base: '片', reading: 'かた' }]
+      meaning: { en: 'to tidy up, to put in order', vi: 'dọn dẹp' }
     },
     {
-      kana: 'おさら',
+      word: 'お{皿|さら}',
       partOfSpeech: 'noun',
-      kanji: 'お皿',
-      romaji: 'osara',
-      meaning: { en: 'plate, dish', vi: 'cái đĩa (đựng thức ăn)' },
-      ruby: [{ base: '皿', reading: 'さら' }]
+      meaning: { en: 'plate, dish', vi: 'cái đĩa (đựng thức ăn)' }
     },
     {
-      kana: 'おちゃわん',
+      word: 'お{茶|ちゃ}{碗|わん}',
       partOfSpeech: 'noun',
-      kanji: 'お茶碗',
-      romaji: 'ochawan',
-      meaning: { en: 'rice bowl', vi: 'bát cơm, chén' },
-      ruby: [
-        { base: '茶', reading: 'ちゃ' },
-        { base: '碗', reading: 'わん' }
-      ]
+      meaning: { en: 'rice bowl', vi: 'bát cơm, chén' }
     },
     {
-      kana: 'コップ',
+      word: 'コップ',
       partOfSpeech: 'noun',
-      romaji: 'koppu',
       meaning: { en: 'glass, cup', vi: 'cốc, ly' }
     },
     {
-      kana: 'ガラス',
+      word: 'ガラス',
       partOfSpeech: 'noun',
-      romaji: 'garasu',
       meaning: { en: 'glass (material)', vi: 'thủy tinh, ly' }
     },
     {
-      kana: 'ふくろ',
+      word: '{袋|ふくろ}',
       partOfSpeech: 'noun',
-      kanji: '袋',
-      romaji: 'fukuro',
-      meaning: { en: 'bag', vi: 'túi, bao' },
-      ruby: [{ base: '袋', reading: 'ふくろ' }]
+      meaning: { en: 'bag', vi: 'túi, bao' }
     },
     {
-      kana: 'しょるい',
+      word: '{書|しょ}{類|るい}',
       partOfSpeech: 'noun',
-      kanji: '書類',
-      romaji: 'shorui',
-      meaning: { en: 'documents, papers', vi: 'giấy tờ, tài liệu' },
-      ruby: [
-        { base: '書', reading: 'しょ' },
-        { base: '類', reading: 'るい' }
-      ]
+      meaning: { en: 'documents, papers', vi: 'giấy tờ, tài liệu' }
     },
     {
-      kana: 'えだ',
+      word: '{枝|えだ}',
       partOfSpeech: 'noun',
-      kanji: '枝',
-      romaji: 'eda',
-      meaning: { en: 'branch, twig', vi: 'cành cây' },
-      ruby: [{ base: '枝', reading: 'えだ' }]
+      meaning: { en: 'branch, twig', vi: 'cành cây' }
     },
     {
-      kana: 'えきいん',
+      word: '{駅|えき}{員|いん}',
       partOfSpeech: 'noun',
-      kanji: '駅員',
-      romaji: 'ekiin',
-      meaning: { en: 'station staff', vi: 'nhân viên nhà ga' },
-      ruby: [
-        { base: '駅', reading: 'えき' },
-        { base: '員', reading: 'いん' }
-      ]
+      meaning: { en: 'station staff', vi: 'nhân viên nhà ga' }
     },
     {
-      kana: 'こうばん',
+      word: '{交|こう}{番|ばん}',
       partOfSpeech: 'noun',
-      kanji: '交番',
-      romaji: 'kōban',
-      meaning: { en: 'police box', vi: 'đồn cảnh sát, bốt cảnh sát' },
-      ruby: [
-        { base: '交', reading: 'こう' },
-        { base: '番', reading: 'ばん' }
-      ]
+      meaning: { en: 'police box', vi: 'đồn cảnh sát, bốt cảnh sát' }
     },
     {
-      kana: 'スピーチ',
+      word: 'スピーチ',
       partOfSpeech: 'noun',
-      romaji: 'supīchi',
       meaning: {
         en: 'speech (~を します: to give a speech)',
         vi: 'speech - diễn văn (~を します: đọc ~)'
       }
     },
     {
-      kana: 'へんじ',
+      word: '{返|へん}{事|じ}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      kanji: '返事',
-      romaji: 'henji',
-      meaning: { en: 'reply (~を します: to reply)', vi: 'trả lời (~を します: trả lời)' },
-      ruby: [
-        { base: '返', reading: 'へん' },
-        { base: '事', reading: 'じ' }
-      ]
+      meaning: { en: 'reply (~を します: to reply)', vi: 'trả lời (~を します: trả lời)' }
     },
     {
-      kana: 'おさきに どうぞ',
+      word: 'お{先|さき}に どうぞ',
       partOfSpeech: 'expression',
-      kanji: 'お先に どうぞ',
-      romaji: 'osaki ni dōzo',
       meaning: {
         en: 'Please go ahead (I will stay a bit longer).',
         vi: 'Mời anh/chị cứ về trước.'
-      },
-      ruby: [{ base: '先', reading: 'さき' }]
+      }
     },
     {
-      kana: 'いまの でんしゃ',
+      word: '{今|いま}の {電|でん}{車|しゃ}',
       partOfSpeech: 'noun',
-      kanji: '今の 電車',
-      romaji: 'ima no densha',
-      meaning: { en: 'the train that just left', vi: '(chuyến) tàu điện vừa chạy' },
-      ruby: [
-        { base: '今', reading: 'いま' },
-        { base: '電', reading: 'でん' },
-        { base: '車', reading: 'しゃ' }
-      ]
+      meaning: { en: 'the train that just left', vi: '(chuyến) tàu điện vừa chạy' }
     },
     {
-      kana: 'わすれもの',
+      word: '{忘|わす}れ{物|もの}',
       partOfSpeech: 'noun',
-      kanji: '忘れ物',
-      romaji: 'wasuremono',
-      meaning: { en: 'something left behind, forgotten item', vi: 'đồ bỏ quên' },
-      ruby: [
-        { base: '忘', reading: 'わす' },
-        { base: '物', reading: 'もの' }
-      ]
+      meaning: { en: 'something left behind, forgotten item', vi: 'đồ bỏ quên' }
     },
     {
-      kana: 'このくらい',
+      word: 'このくらい',
       partOfSpeech: 'adverb',
-      romaji: 'kono kurai',
       meaning: { en: 'about this size', vi: 'cỡ tầm này, khoảng chừng này' }
     },
     {
-      kana: '～がわ',
+      word: '～{側|がわ}',
       partOfSpeech: 'suffix',
-      kanji: '～側',
-      romaji: '~gawa',
-      meaning: { en: 'the ~ side', vi: 'phía ~' },
-      ruby: [{ base: '側', reading: 'がわ' }]
+      meaning: { en: 'the ~ side', vi: 'phía ~' }
     },
     {
-      kana: 'ポケット',
+      word: 'ポケット',
       partOfSpeech: 'noun',
-      romaji: 'poketto',
       meaning: { en: 'pocket', vi: 'pocket - túi áo, túi quần' }
     },
     {
-      kana: '～へん',
+      word: '～{辺|へん}',
       partOfSpeech: 'suffix',
-      kanji: '～辺',
-      romaji: '~hen',
-      meaning: { en: 'around ~, in the area of ~', vi: 'chỗ ~, khu vực ~' },
-      ruby: [{ base: '辺', reading: 'へん' }]
+      meaning: { en: 'around ~, in the area of ~', vi: 'chỗ ~, khu vực ~' }
     },
     {
-      kana: 'おぼえていません',
+      word: '{覚|おぼ}えていません',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { en: 'expression', vi: 'expression' },
-      kanji: '覚えていません',
-      romaji: 'oboete imasen',
-      meaning: { en: 'I do not remember.', vi: 'Tôi không nhớ.' },
-      ruby: [{ base: '覚', reading: 'おぼ' }]
+      meaning: { en: 'I do not remember.', vi: 'Tôi không nhớ.' }
     },
     {
-      kana: 'あみだな',
+      word: '{網|あみ}{棚|だな}',
       partOfSpeech: 'noun',
-      kanji: '網棚',
-      romaji: 'amidana',
-      meaning: { en: 'overhead luggage rack', vi: 'giá để hành lý' },
-      ruby: [
-        { base: '網', reading: 'あみ' },
-        { base: '棚', reading: 'だな' }
-      ]
+      meaning: { en: 'overhead luggage rack', vi: 'giá để hành lý' }
     },
     {
-      kana: 'たしか',
+      word: '{確|たし}か',
       partOfSpeech: 'adverb',
-      kanji: '確か',
-      romaji: 'tashika',
-      meaning: { en: 'if I remember correctly, probably', vi: 'chắc là, nếu không nhầm' },
-      ruby: [{ base: '確', reading: 'たし' }]
+      meaning: { en: 'if I remember correctly, probably', vi: 'chắc là, nếu không nhầm' }
     },
     {
-      kana: 'よかった',
+      word: 'よかった',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { en: 'expression', vi: 'expression' },
-      romaji: 'Yokatta',
       meaning: {
         en: 'Thank goodness. (relief)',
         vi: '[Ôi,] tốt quá. (an tâm)'
       }
     },
     {
-      kana: 'じしん',
+      word: '{地|じ}{震|しん}',
       partOfSpeech: 'noun',
-      kanji: '地震',
-      romaji: 'jishin',
-      meaning: { en: 'earthquake', vi: 'động đất' },
-      ruby: [
-        { base: '地', reading: 'じ' },
-        { base: '震', reading: 'しん' }
-      ]
+      meaning: { en: 'earthquake', vi: 'động đất' }
     },
     {
-      kana: 'かべ',
+      word: '{壁|かべ}',
       partOfSpeech: 'noun',
-      kanji: '壁',
-      romaji: 'kabe',
-      meaning: { en: 'wall', vi: 'tường' },
-      ruby: [{ base: '壁', reading: 'かべ' }]
+      meaning: { en: 'wall', vi: 'tường' }
     },
     {
-      kana: 'はり',
+      word: '{針|はり}',
       partOfSpeech: 'noun',
-      kanji: '針',
-      romaji: 'hari',
-      meaning: { en: 'hand (of a clock), needle', vi: 'kim đồng hồ' },
-      ruby: [{ base: '針', reading: 'はり' }]
+      meaning: { en: 'hand (of a clock), needle', vi: 'kim đồng hồ' }
     },
     {
-      kana: 'さします',
+      word: '{指|さ}します',
       partOfSpeech: 'verb',
-      kanji: '指します',
-      romaji: 'sashimasu',
-      meaning: { en: 'to point (at)', vi: 'chỉ vào, trỏ' },
-      ruby: [{ base: '指', reading: 'さ' }]
+      meaning: { en: 'to point (at)', vi: 'chỉ vào, trỏ' }
     },
     {
-      kana: 'えきまえ',
+      word: '{駅|えき}{前|まえ}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
-      kanji: '駅前',
-      romaji: 'ekimae',
-      meaning: { en: 'in front of the station', vi: 'trước ga' },
-      ruby: [
-        { base: '駅', reading: 'えき' },
-        { base: '前', reading: 'まえ' }
-      ]
+      meaning: { en: 'in front of the station', vi: 'trước ga' }
     },
     {
-      kana: 'たおれます',
+      word: '{倒|たお}れます',
       partOfSpeech: 'verb',
-      kanji: '倒れます',
-      romaji: 'taoremasu',
-      meaning: { en: 'to fall over, to collapse', vi: 'đổ, ngã' },
-      ruby: [{ base: '倒', reading: 'たお' }]
+      meaning: { en: 'to fall over, to collapse', vi: 'đổ, ngã' }
     },
     {
-      kana: 'にし',
+      word: '{西|にし}',
       partOfSpeech: 'noun',
-      kanji: '西',
-      romaji: 'nishi',
-      meaning: { en: 'west (direction)', vi: 'phía tây, hướng tây' },
-      ruby: [{ base: '西', reading: 'にし' }]
+      meaning: { en: 'west (direction)', vi: 'phía tây, hướng tây' }
     },
     {
-      kana: '～のほう',
+      word: '～の{方|ほう}',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: { en: 'noun', vi: 'noun' },
-      kanji: '～の方',
-      romaji: '~no hō',
-      meaning: { en: 'the ~ side, direction of ~', vi: 'bên ~, phía ~' },
-      ruby: [{ base: '方', reading: 'ほう' }]
+      meaning: { en: 'the ~ side, direction of ~', vi: 'bên ~, phía ~' }
     },
     {
-      kana: 'もえます',
+      word: '{燃|も}えます',
       partOfSpeech: 'verb',
-      kanji: '燃えます',
-      romaji: 'moemasu',
-      meaning: { en: 'to burn', vi: 'bốc cháy, cháy' },
-      ruby: [{ base: '燃', reading: 'も' }]
+      meaning: { en: 'to burn', vi: 'bốc cháy, cháy' }
     },
     {
-      kana: 'レポーター',
+      word: 'レポーター',
       partOfSpeech: 'noun',
-      romaji: 'repōtā',
       meaning: { en: 'reporter', vi: 'reporter - phóng viên' }
     }
   ],
   phrases: [
     {
-      kana: 'おさきに どうぞ。',
+      word: 'お{先|さき}に どうぞ。',
       partOfSpeech: 'expression',
-      kanji: 'お先に どうぞ。',
-      romaji: 'Osaki ni dōzo.',
-      meaning: { en: 'Please go ahead.', vi: 'Mời anh/chị cứ về trước.' },
-      ruby: [{ base: '先', reading: 'さき' }]
+      meaning: { en: 'Please go ahead.', vi: 'Mời anh/chị cứ về trước.' }
     },
     {
-      kana: 'ああ、よかった。',
+      word: 'ああ、よかった。',
       partOfSpeech: 'expression',
-      romaji: 'Aa, yokatta.',
       meaning: { en: 'Oh, thank goodness.', vi: 'Ôi, may quá.' }
     }
   ],
@@ -476,171 +308,93 @@ export const n4Lesson29: Lesson = {
       lines: [
         {
           speakerId: 'lee',
-          jp: 'すみません。今の 電車に 忘れ物を したんですが……。',
-          romaji: 'Sumimasen. Ima no densha ni wasuremono o shita n desu ga…….',
+          ja: 'すみません。{今|いま}の {電|でん}{車|しゃ}に {忘|わす}れ{物|もの}を したんですが……。',
           meaning: {
             en: 'Excuse me. I left something on the train that just departed...',
             vi: 'Xin lỗi. Tôi để quên đồ trên chuyến tàu vừa rồi...'
-          },
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '忘', reading: 'わす' },
-            { base: '物', reading: 'もの' }
-          ]
+          }
         },
         {
           speakerId: 'staff',
-          jp: '何を 忘れましたか。',
-          romaji: 'Nani o wasuremashita ka.',
-          meaning: { en: 'What did you forget?', vi: 'Anh/chị để quên cái gì?' },
-          ruby: [
-            { base: '何', reading: 'なに' },
-            { base: '忘', reading: 'わす' }
-          ]
+          ja: '{何|なに}を {忘|わす}れましたか。',
+          meaning: { en: 'What did you forget?', vi: 'Anh/chị để quên cái gì?' }
         },
         {
           speakerId: 'lee',
-          jp: '青い かばんです。この くらいの 大きさで、外側に 大きな ポケットが 付いています。',
-          romaji:
-            'Aoi kaban desu. Kono kurai no ōkisa de, sotogawa ni ōkina poketto ga tsuite imasu.',
+          ja: '{青|あお}い かばんです。この くらいの {大|おお}きさで、{外|そと}{側|がわ}に {大|おお}きな ポケットが {付|つ}いています。',
           meaning: {
             en: 'A blue bag. About this size, with a big pocket on the outside.',
             vi: 'Cái cặp màu xanh. Cỡ khoảng như thế này, bên ngoài có ngăn túi lớn.'
-          },
-          ruby: [
-            { base: '青', reading: 'あお' },
-            { base: '大', reading: 'おお' },
-            { base: '外', reading: 'そと' },
-            { base: '側', reading: 'がわ' },
-            { base: '大', reading: 'おお' },
-            { base: '付', reading: 'つ' }
-          ]
+          }
         },
         {
           speakerId: 'staff',
-          jp: 'どこに 置きましたか。',
-          romaji: 'Doko ni okimashita ka.',
-          meaning: { en: 'Where did you put it?', vi: 'Anh/chị để ở đâu?' },
-          ruby: [{ base: '置', reading: 'お' }]
+          ja: 'どこに {置|お}きましたか。',
+          meaning: { en: 'Where did you put it?', vi: 'Anh/chị để ở đâu?' }
         },
         {
           speakerId: 'lee',
-          jp: 'はっきり 覚えていません。でも、網棚の 上に 置いたと 思います。',
-          romaji: 'Hakkiri oboete imasen. Demo, amidana no ue ni oita to omoimasu.',
+          ja: 'はっきり {覚|おぼ}えていません。でも、{網|あみ}{棚|だな}の {上|うえ}に {置|お}いたと {思|おも}います。',
           meaning: {
             en: 'I do not remember clearly. But I think I put it on the overhead rack.',
             vi: 'Tôi không nhớ rõ. Nhưng tôi nghĩ để trên giá hành lý.'
-          },
-          ruby: [
-            { base: '覚', reading: 'おぼ' },
-            { base: '網', reading: 'あみ' },
-            { base: '棚', reading: 'だな' },
-            { base: '上', reading: 'うえ' },
-            { base: '置', reading: 'お' },
-            { base: '思', reading: 'おも' }
-          ]
+          }
         },
         {
           speakerId: 'staff',
-          jp: '中に 何が 入っていますか。',
-          romaji: 'Naka ni nani ga haitte imasu ka.',
-          meaning: { en: 'What is inside?', vi: 'Trong có gì?' },
-          ruby: [
-            { base: '中', reading: 'なか' },
-            { base: '何', reading: 'なに' },
-            { base: '入', reading: 'はい' }
-          ]
+          ja: '{中|なか}に {何|なに}が {入|はい}っていますか。',
+          meaning: { en: 'What is inside?', vi: 'Trong có gì?' }
         },
         {
           speakerId: 'lee',
-          jp: '確か、本と 傘が 入っていたと 思います。',
-          romaji: 'Tashika, hon to kasa ga haitte ita to omoimasu.',
+          ja: '{確|たし}か、{本|ほん}と {傘|かさ}が {入|はい}っていたと {思|おも}います。',
           meaning: {
             en: 'If I remember correctly, I think there was a book and an umbrella.',
             vi: 'Nếu không nhầm thì có sách và ô.'
-          },
-          ruby: [
-            { base: '確', reading: 'たし' },
-            { base: '本', reading: 'ほん' },
-            { base: '傘', reading: 'かさ' },
-            { base: '入', reading: 'はい' },
-            { base: '思', reading: 'おも' }
-          ]
+          }
         },
         {
           speakerId: 'staff',
-          jp: 'では、調べますから、少々 お待ちください。',
-          romaji: 'Dewa, shirabemasu kara, shōshō omachi kudasai.',
+          ja: 'では、{調|しら}べますから、{少|しょう}{々|しょう} お{待|ま}ちください。',
           meaning: {
             en: 'Well then, I will check, so please wait a moment.',
             vi: 'Vậy tôi sẽ kiểm tra, anh/chị đợi một chút.'
-          },
-          ruby: [
-            { base: '調', reading: 'しら' },
-            { base: '少', reading: 'しょう' },
-            { base: '々', reading: 'しょう' },
-            { base: '待', reading: 'ま' }
-          ]
+          }
         },
         {
           speakerId: 'staff',
-          jp: 'ありましたよ。',
-          romaji: 'Arimashita yo.',
+          ja: 'ありましたよ。',
           meaning: { en: 'We found it.', vi: 'Có rồi đấy.' }
         },
         {
           speakerId: 'lee',
-          jp: 'ああ、よかった。',
-          romaji: 'Aa, yokatta.',
+          ja: 'ああ、よかった。',
           meaning: { en: 'Oh, thank goodness.', vi: 'Ôi, may quá.' }
         },
         {
           speakerId: 'staff',
-          jp: 'かばんは 今 新宿に あります。どう なさいますか。',
-          romaji: 'Kaban wa ima Shinjuku ni arimasu. Dō nasaimasu ka.',
+          ja: 'かばんは {今|いま} {新|しん}{宿|じゅく}に あります。どう なさいますか。',
           meaning: {
             en: 'The bag is in Shinjuku now. What will you do?',
             vi: 'Cặp bây giờ ở ga Shinjuku. Anh/chị định thế nào?'
-          },
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '新', reading: 'しん' },
-            { base: '宿', reading: 'じゅく' }
-          ]
+          }
         },
         {
           speakerId: 'lee',
-          jp: 'すぐ 取りに 行きます。',
-          romaji: 'Sugu tori ni ikimasu.',
-          meaning: { en: 'I will go get it right away.', vi: 'Tôi sẽ đi lấy ngay.' },
-          ruby: [
-            { base: '取', reading: 'と' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: 'すぐ {取|と}りに {行|い}きます。',
+          meaning: { en: 'I will go get it right away.', vi: 'Tôi sẽ đi lấy ngay.' }
         },
         {
           speakerId: 'staff',
-          jp: 'では、新宿の 駅務室へ 行って ください。',
-          romaji: 'Dewa, Shinjuku no ekimushitsu e itte kudasai.',
+          ja: 'では、{新|しん}{宿|じゅく}の {駅|えき}{務|む}{室|しつ}へ {行|い}って ください。',
           meaning: {
             en: 'Then please go to the Shinjuku station office.',
             vi: 'Vậy anh/chị hãy đến văn phòng ga Shinjuku.'
-          },
-          ruby: [
-            { base: '新', reading: 'しん' },
-            { base: '宿', reading: 'じゅく' },
-            { base: '駅', reading: 'えき' },
-            { base: '務', reading: 'む' },
-            { base: '室', reading: 'しつ' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
           speakerId: 'lee',
-          jp: 'はい。ありがとう ございます。',
-          romaji: 'Hai. Arigatō gozaimasu.',
+          ja: 'はい。ありがとう ございます。',
           meaning: { en: 'Yes. Thank you very much.', vi: 'Vâng. Xin cảm ơn anh.' }
         }
       ]
@@ -651,63 +405,36 @@ export const n4Lesson29: Lesson = {
       pattern: 'V-ています (resulting state)',
       flashcardSentences: [
         {
-          jp: 'ドアが 開いて います。',
-          romaji: 'Doa ga aite imasu.',
+          ja: 'ドアが {開|あ}いて います。',
           meaning: {
             en: 'The door is open. (describe the state, not who opened it)',
             vi: 'Cửa đang mở. (tả trạng thái, không nói ai mở)'
-          },
-          ruby: [{ base: '開', reading: 'あ' }]
+          }
         }
       ],
       highlights: ['て', 'い', 'ます'],
       title: { en: 'Resulting states (V-ています)', vi: 'Trạng thái kết quả (V-ています)' },
       explanation: {
-        en: 'For intransitive change-of-state verbs, V-ています describes the current result. Use が for immediate observation; は when the topic is already established. Verbs used this way include 開きます, 閉まります, つきます, 消えます, 壊れます and 割れます.',
-        vi: 'Với nội động từ chỉ sự thay đổi, V-ています tả trạng thái hiện tại. Dùng が khi tả điều đang thấy trước mắt, dùng は khi sự vật đã là chủ đề. Các động từ hay dùng như vậy: 開きます, 閉まります, つきます, 消えます, 壊れます, 割れます.'
+        en: 'For intransitive change-of-state verbs, V-ています describes the current result. Use が for immediate observation; は when the topic is already established. Verbs used this way include {開|あ}きます, {閉|し}まります, つきます, {消|き}えます, {壊|こわ}れます and {割|わ}れます.',
+        vi: 'Với nội động từ chỉ sự thay đổi, V-ています tả trạng thái hiện tại. Dùng が khi tả điều đang thấy trước mắt, dùng は khi sự vật đã là chủ đề. Các động từ hay dùng như vậy: {開|あ}きます, {閉|し}まります, つきます, {消|き}えます, {壊|こわ}れます, {割|わ}れます.'
       },
-      explanationRuby: [
-        { base: '開', reading: 'あ' },
-        { base: '閉', reading: 'し' },
-        { base: '消', reading: 'き' },
-        { base: '壊', reading: 'こわ' },
-        { base: '割', reading: 'わ' }
-      ],
+
       examples: [
         {
-          jp: '窓が 割れています。',
-          romaji: 'Mado ga warete imasu.',
-          meaning: { en: 'The window is broken.', vi: 'Cửa sổ bị vỡ.' },
-          ruby: [
-            { base: '窓', reading: 'まど' },
-            { base: '割', reading: 'わ' }
-          ]
+          ja: '{窓|まど}が {割|わ}れています。',
+          meaning: { en: 'The window is broken.', vi: 'Cửa sổ bị vỡ.' }
         },
         {
-          jp: '電気が ついています。',
-          romaji: 'Denki ga tsuite imasu.',
-          meaning: { en: 'The light is on.', vi: 'Đèn sáng.' },
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '気', reading: 'き' }
-          ]
+          ja: '{電|でん}{気|き}が ついています。',
+          meaning: { en: 'The light is on.', vi: 'Đèn sáng.' }
         },
         {
-          jp: '会議室の ドアが 閉まっています。',
-          romaji: 'Kaigishitsu no doa ga shimatte imasu.',
-          meaning: { en: 'The meeting room door is closed.', vi: 'Cửa phòng họp đóng.' },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '室', reading: 'しつ' },
-            { base: '閉', reading: 'し' }
-          ]
+          ja: '{会|かい}{議|ぎ}{室|しつ}の ドアが {閉|し}まっています。',
+          meaning: { en: 'The meeting room door is closed.', vi: 'Cửa phòng họp đóng.' }
         },
         {
-          jp: 'この いすは 壊れて います。',
-          romaji: 'Kono isu wa kowarete imasu.',
-          meaning: { en: 'This chair is broken.', vi: 'Cái ghế này bị hỏng.' },
-          ruby: [{ base: '壊', reading: 'こわ' }]
+          ja: 'この いすは {壊|こわ}れて います。',
+          meaning: { en: 'This chair is broken.', vi: 'Cái ghế này bị hỏng.' }
         }
       ]
     },
@@ -715,39 +442,25 @@ export const n4Lesson29: Lesson = {
       pattern: 'V-て しまいました / しまいます',
       flashcardSentences: [
         {
-          jp: '電車に 傘を 忘れて しまいました。',
-          romaji: 'Densha ni kasa o wasurete shimaimashita.',
+          ja: '{電|でん}{車|しゃ}に {傘|かさ}を {忘|わす}れて しまいました。',
           meaning: {
             en: 'I left my umbrella on the train.',
             vi: 'Tôi lỡ để quên ô trên tàu điện.'
-          },
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '傘', reading: 'かさ' },
-            { base: '忘', reading: 'わす' }
-          ]
+          }
         },
         {
-          jp: 'レポートは もう 書いて しまいました。',
-          romaji: 'Repōto wa mō kaite shimaimashita.',
+          ja: 'レポートは もう {書|か}いて しまいました。',
           meaning: {
             en: "I've already finished writing the report.",
             vi: 'Tôi đã viết xong bản báo cáo rồi.'
-          },
-          ruby: [{ base: '書', reading: 'か' }]
+          }
         },
         {
-          jp: 'あしたまでに この 本を 読んで しまいます。',
-          romaji: 'Ashita made ni kono hon o yonde shimaimasu.',
+          ja: 'あしたまでに この {本|ほん}を {読|よ}んで しまいます。',
           meaning: {
             en: "I'll finish reading this book by tomorrow.",
             vi: 'Tôi sẽ đọc xong cuốn sách này trước ngày mai.'
-          },
-          ruby: [
-            { base: '本', reading: 'ほん' },
-            { base: '読', reading: 'よ' }
-          ]
+          }
         }
       ],
       highlights: ['て', 'しまい'],
@@ -756,126 +469,71 @@ export const n4Lesson29: Lesson = {
         vi: 'Hoàn thành hoặc tiếc nuối (V-てしまいました)'
       },
       explanation: {
-        en: 'V-てしまいました can mean finishing completely. It can also express regret or something done unintentionally. V-てしまいます means you will finish something by a certain time (昼ごはんまでに 書いて しまいます).',
-        vi: 'V-てしまいました nghĩa là đã làm xong hẳn. Cũng diễn tả tiếc nuối hoặc việc xảy ra ngoài ý muốn. V-てしまいます nghĩa là sẽ làm xong hẳn trước một thời điểm (昼ごはんまでに 書いて しまいます).'
+        en: 'V-てしまいました can mean finishing completely. It can also express regret or something done unintentionally. V-てしまいます means you will finish something by a certain time ({昼|ひる}ごはんまでに {書|か}いて しまいます).',
+        vi: 'V-てしまいました nghĩa là đã làm xong hẳn. Cũng diễn tả tiếc nuối hoặc việc xảy ra ngoài ý muốn. V-てしまいます nghĩa là sẽ làm xong hẳn trước một thời điểm ({昼|ひる}ごはんまでに {書|か}いて しまいます).'
       },
-      explanationRuby: [
-        { base: '昼', reading: 'ひる' },
-        { base: '書', reading: 'か' }
-      ],
+
       examples: [
         {
-          jp: '昼ごはんまでに レポートを 書いて しまいます。',
-          romaji: 'Hirugohan made ni repōto o kaite shimaimasu.',
+          ja: '{昼|ひる}ごはんまでに レポートを {書|か}いて しまいます。',
           meaning: {
             en: "I'll finish writing the report by lunch.",
             vi: 'Trước giờ cơm trưa, tôi sẽ viết xong bản báo cáo.'
-          },
-          ruby: [
-            { base: '昼', reading: 'ひる' },
-            { base: '書', reading: 'か' }
-          ]
+          }
         },
         {
-          jp: '持って 来た ワインは みんなで 飲んで しまいました。',
-          romaji: 'Motte kita wain wa minna de nonde shimaimashita.',
+          ja: '{持|も}って {来|き}た ワインは みんなで {飲|の}んで しまいました。',
           meaning: {
             en: 'We drank all the wine that was brought.',
             vi: 'Mọi người uống hết rượu mang đến.'
-          },
-          ruby: [
-            { base: '持', reading: 'も' },
-            { base: '来', reading: 'き' },
-            { base: '飲', reading: 'の' }
-          ]
+          }
         },
         {
-          jp: '漢字の 宿題は もう やって しまいました。',
-          romaji: 'Kanji no shukudai wa mō yatte shimaimashita.',
+          ja: '{漢|かん}{字|じ}の {宿|しゅく}{題|だい}は もう やって しまいました。',
           meaning: {
             en: 'I have already finished my kanji homework.',
             vi: 'Bài tập kanji tôi làm xong rồi.'
-          },
-          ruby: [
-            { base: '漢', reading: 'かん' },
-            { base: '字', reading: 'じ' },
-            { base: '宿', reading: 'しゅく' },
-            { base: '題', reading: 'だい' }
-          ]
+          }
         },
         {
-          jp: 'どこかで 財布を 落として しまいました。',
-          romaji: 'Dokoka de saifu o otoshite shimaimashita.',
-          meaning: { en: 'I dropped my wallet somewhere.', vi: 'Tôi đánh rơi ví ở đâu đó.' },
-          ruby: [
-            { base: '財', reading: 'さい' },
-            { base: '布', reading: 'ふ' },
-            { base: '落', reading: 'お' }
-          ]
+          ja: 'どこかで {財|さい}{布|ふ}を {落|お}として しまいました。',
+          meaning: { en: 'I dropped my wallet somewhere.', vi: 'Tôi đánh rơi ví ở đâu đó.' }
         }
       ]
     },
     {
-      pattern: 'N (place) に 行きます / 来ます / 帰ります',
+      pattern: 'N (place) に {行|い}きます / {来|き}ます / {帰|かえ}ります',
       flashcardSentences: [
         {
-          jp: '忘れ物を 取りに 事務所に 行きます。',
-          romaji: 'Wasuremono o tori ni jimusho ni ikimasu.',
+          ja: '{忘|わす}れ{物|もの}を {取|と}りに {事|じ}{務|む}{所|しょ}に {行|い}きます。',
           meaning: {
             en: "I'm going to the office to pick up something I left. (stress the destination)",
             vi: 'Tôi đến văn phòng để lấy đồ để quên. (nhấn vào nơi đến)'
-          },
-          ruby: [
-            { base: '忘', reading: 'わす' },
-            { base: '物', reading: 'もの' },
-            { base: '取', reading: 'と' },
-            { base: '事', reading: 'じ' },
-            { base: '務', reading: 'む' },
-            { base: '所', reading: 'しょ' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         }
       ],
-      patternRuby: [
-        { base: '行', reading: 'い' },
-        { base: '来', reading: 'き' },
-        { base: '帰', reading: 'かえ' }
-      ],
+
       highlights: ['に'],
       title: { en: 'Destination with に', vi: 'Đích đến với に' },
       explanation: {
-        en: 'に can replace へ to mark a destination with 行きます, 来ます, and 帰ります.',
-        vi: 'Với 行きます, 来ます, 帰ります, có thể dùng に thay cho へ để chỉ nơi đến.'
+        en: 'に can replace へ to mark a destination with {行|い}きます, {来|き}ます, and {帰|かえ}ります.',
+        vi: 'Với {行|い}きます, {来|き}ます, {帰|かえ}ります, có thể dùng に thay cho へ để chỉ nơi đến.'
       },
-      explanationRuby: [
-        { base: '行', reading: 'い' },
-        { base: '来', reading: 'き' },
-        { base: '帰', reading: 'かえ' }
-      ],
+
       examples: [
         {
-          jp: '財布を 落として しまったんです。',
-          romaji: 'Saifu o otoshite shimatta n desu.',
+          ja: '{財|さい}{布|ふ}を {落|お}として しまったんです。',
           meaning: { en: 'I lost my wallet.', vi: 'Tôi mất ví rồi.' },
-          ruby: [
-            { base: '財', reading: 'さい' },
-            { base: '布', reading: 'ふ' },
-            { base: '落', reading: 'お' }
-          ],
+
           dialogueGroup: 'qa-3-29'
         },
         {
-          jp: 'すぐ 交番に 行かないと。',
-          romaji: 'Sugu kōban ni ikanai to.',
+          ja: 'すぐ {交|こう}{番|ばん}に {行|い}かないと。',
           meaning: {
             en: 'You must go to the police box right away.',
             vi: 'Phải đi đồn cảnh sát ngay.'
           },
-          ruby: [
-            { base: '交', reading: 'こう' },
-            { base: '番', reading: 'ばん' },
-            { base: '行', reading: 'い' }
-          ],
+
           dialogueGroup: 'qa-3-29'
         }
       ]
@@ -884,13 +542,11 @@ export const n4Lesson29: Lesson = {
       pattern: 'それ / その / そう',
       flashcardSentences: [
         {
-          jp: 'それは 困りましたね。',
-          romaji: 'Sore wa komarimashita ne.',
+          ja: 'それは {困|こま}りましたね。',
           meaning: {
             en: 'That\'s a problem. (reply to "I\'ve lost my key.")',
             vi: 'Vậy thì phiền quá nhỉ. (đáp lại câu "Tôi làm mất chìa khóa rồi.")'
-          },
-          ruby: [{ base: '困', reading: 'こま' }]
+          }
         }
       ],
       highlights: ['それ', 'その', 'そう'],
@@ -901,65 +557,41 @@ export const n4Lesson29: Lesson = {
       },
       examples: [
         {
-          jp: '財布を 落として しまったんです。',
-          romaji: 'Saifu o otoshite shimatta n desu.',
+          ja: '{財|さい}{布|ふ}を {落|お}として しまったんです。',
           meaning: { en: 'I lost my wallet.', vi: 'Tôi mất ví.' },
-          ruby: [
-            { base: '財', reading: 'さい' },
-            { base: '布', reading: 'ふ' },
-            { base: '落', reading: 'お' }
-          ],
+
           dialogueGroup: 'qa-1-29'
         },
         {
-          jp: 'それは 大変ですね。',
-          romaji: 'Sore wa taihen desu ne.',
+          ja: 'それは {大|たい}{変|へん}ですね。',
           meaning: { en: 'That is terrible.', vi: 'Thế thì gay nhỉ.' },
-          ruby: [
-            { base: '大', reading: 'たい' },
-            { base: '変', reading: 'へん' }
-          ],
+
           dialogueGroup: 'qa-1-29'
         },
         {
-          jp: 'うちへ 帰って、休んだ ほうが いいですよ。',
-          romaji: 'Uchi e kaette, yasunda hō ga ii desu yo.',
+          ja: 'うちへ {帰|かえ}って、{休|やす}んだ ほうが いいですよ。',
           meaning: { en: 'You should go home and rest.', vi: 'Anh/chị nên về nghỉ.' },
-          ruby: [
-            { base: '帰', reading: 'かえ' },
-            { base: '休', reading: 'やす' }
-          ],
+
           dialogueGroup: 'qa-0-29'
         },
         {
-          jp: 'ええ、そう します。',
-          romaji: 'Ee, sō shimasu.',
+          ja: 'ええ、そう します。',
           meaning: { en: 'Yes, I will do that.', vi: 'Vâng, tôi sẽ làm vậy.' },
           dialogueGroup: 'qa-0-29'
         },
         {
-          jp: '駅の 前に 新しい パン屋が できましたよ。',
-          romaji: "Eki no mae ni atarashii pan'ya ga dekimashita yo.",
+          ja: '{駅|えき}の {前|まえ}に {新|あたら}しい パン{屋|や}が できましたよ。',
           meaning: {
             en: 'A new bakery has opened in front of the station.',
             vi: 'Trước ga mới mở một tiệm bánh mì đấy.'
           },
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '前', reading: 'まえ' },
-            { base: '新', reading: 'あたら' },
-            { base: '屋', reading: 'や' }
-          ],
+
           dialogueGroup: 'qa-2-29'
         },
         {
-          jp: '……その 店、もう 行きました。',
-          romaji: '...Sono mise, mō ikimashita.',
+          ja: '……その {店|みせ}、もう {行|い}きました。',
           meaning: { en: "...I've already been to that shop.", vi: '...Tiệm đó tôi đi rồi.' },
-          ruby: [
-            { base: '店', reading: 'みせ' },
-            { base: '行', reading: 'い' }
-          ],
+
           dialogueGroup: 'qa-2-29'
         }
       ]
@@ -968,13 +600,8 @@ export const n4Lesson29: Lesson = {
       pattern: 'ありました',
       flashcardSentences: [
         {
-          jp: 'あ、眼鏡、ありました。',
-          romaji: 'A, megane, arimashita.',
-          meaning: { en: 'Oh, here are my glasses!', vi: 'À, kính đây rồi.' },
-          ruby: [
-            { base: '眼', reading: 'め' },
-            { base: '鏡', reading: 'がね' }
-          ]
+          ja: 'あ、{眼|め}{鏡|がね}、ありました。',
+          meaning: { en: 'Oh, here are my glasses!', vi: 'À, kính đây rồi.' }
         }
       ],
       highlights: ['あり', 'ました'],
@@ -985,8 +612,7 @@ export const n4Lesson29: Lesson = {
       },
       examples: [
         {
-          jp: 'かばん、ありましたよ。',
-          romaji: 'Kaban, arimashita yo.',
+          ja: 'かばん、ありましたよ。',
           meaning: { en: 'We found your bag.', vi: 'Tìm thấy cặp rồi đấy.' }
         }
       ]
@@ -995,22 +621,15 @@ export const n4Lesson29: Lesson = {
       pattern: 'どこかで / どこかに',
       flashcardSentences: [
         {
-          jp: 'どこかで 会った ことが ありますね。',
-          romaji: 'Dokoka de atta koto ga arimasu ne.',
+          ja: 'どこかで {会|あ}った ことが ありますね。',
           meaning: {
             en: "We've met somewhere before, haven't we?",
             vi: 'Hình như chúng ta đã gặp nhau ở đâu đó rồi nhỉ.'
-          },
-          ruby: [{ base: '会', reading: 'あ' }]
+          }
         },
         {
-          jp: '鍵を どこかに 置いて しまいました。',
-          romaji: 'Kagi o dokoka ni oite shimaimashita.',
-          meaning: { en: "I've left my key somewhere.", vi: 'Tôi lỡ để chìa khóa ở đâu đó rồi.' },
-          ruby: [
-            { base: '鍵', reading: 'かぎ' },
-            { base: '置', reading: 'お' }
-          ]
+          ja: '{鍵|かぎ}を どこかに {置|お}いて しまいました。',
+          meaning: { en: "I've left my key somewhere.", vi: 'Tôi lỡ để chìa khóa ở đâu đó rồi.' }
         }
       ],
       highlights: ['どこ', 'か'],
@@ -1021,23 +640,12 @@ export const n4Lesson29: Lesson = {
       },
       examples: [
         {
-          jp: 'どこかで 財布を 落として しまいました。',
-          romaji: 'Dokoka de saifu o otoshite shimaimashita.',
-          meaning: { en: 'I dropped my wallet somewhere.', vi: 'Tôi đánh rơi ví ở đâu đó.' },
-          ruby: [
-            { base: '財', reading: 'さい' },
-            { base: '布', reading: 'ふ' },
-            { base: '落', reading: 'お' }
-          ]
+          ja: 'どこかで {財|さい}{布|ふ}を {落|お}として しまいました。',
+          meaning: { en: 'I dropped my wallet somewhere.', vi: 'Tôi đánh rơi ví ở đâu đó.' }
         },
         {
-          jp: 'どこかに 電話が ありますか。',
-          romaji: 'Dokoka ni denwa ga arimasu ka.',
-          meaning: { en: 'Is there a phone somewhere?', vi: 'Có chỗ nào có điện thoại không?' },
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '話', reading: 'わ' }
-          ]
+          ja: 'どこかに {電|でん}{話|わ}が ありますか。',
+          meaning: { en: 'Is there a phone somewhere?', vi: 'Có chỗ nào có điện thoại không?' }
         }
       ]
     }
@@ -1046,107 +654,61 @@ export const n4Lesson29: Lesson = {
     {
       id: 'reading-lesson29-earthquake',
       title: { en: 'After the earthquake', vi: 'Sau cơn động đất' },
-      titleJp: '地震の あと',
-      titleRuby: [
-        { base: '地', reading: 'じ' },
-        { base: '震', reading: 'しん' }
-      ],
+      titleJa: '{地|じ}{震|しん}の あと',
+
       lines: [
         {
-          jp: '大きな 地震が ありました。',
-          romaji: 'Ōkina jishin ga arimashita.',
-          meaning: { en: 'There was a big earthquake.', vi: 'Có trận động đất lớn.' },
-          ruby: [
-            { base: '大', reading: 'おお' },
-            { base: '地', reading: 'じ' },
-            { base: '震', reading: 'しん' }
-          ]
+          ja: '{大|おお}きな {地|じ}{震|しん}が ありました。',
+          meaning: { en: 'There was a big earthquake.', vi: 'Có trận động đất lớn.' }
         },
         {
-          jp: '壁の 時計の 針が 止まっていました。',
-          romaji: 'Kabe no tokei no hari ga tomatte imashita.',
+          ja: '{壁|かべ}の {時|と}{計|けい}の {針|はり}が {止|と}まっていました。',
           meaning: {
             en: 'The clock hand on the wall had stopped.',
             vi: 'Kim đồng hồ trên tường dừng lại.'
-          },
-          ruby: [
-            { base: '壁', reading: 'かべ' },
-            { base: '時', reading: 'と' },
-            { base: '計', reading: 'けい' },
-            { base: '針', reading: 'はり' },
-            { base: '止', reading: 'と' }
-          ]
+          }
         },
         {
-          jp: '駅前の 建物が 倒れ、西の 方から 黒い 煙が 上がっていました。',
-          romaji: 'Ekimae no tatemono ga taore, nishi no hō kara kuroi kemuri ga agatte imashita.',
+          ja: '{駅|えき}{前|まえ}の {建|たて}{物|もの}が {倒|たお}れ、{西|にし}の {方|ほう}から {黒|くろ}い {煙|けむり}が {上|あ}がっていました。',
           meaning: {
             en: 'A building in front of the station collapsed, and black smoke was rising from the west.',
             vi: 'Nhà trước ga đổ, khói đen bốc lên từ phía tây.'
-          },
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '前', reading: 'まえ' },
-            { base: '建', reading: 'たて' },
-            { base: '物', reading: 'もの' },
-            { base: '倒', reading: 'たお' },
-            { base: '西', reading: 'にし' },
-            { base: '方', reading: 'ほう' },
-            { base: '黒', reading: 'くろ' },
-            { base: '煙', reading: 'けむり' },
-            { base: '上', reading: 'あ' }
-          ]
+          }
         },
         {
-          jp: 'レポーターは カメラを 指して 説明しました。',
-          romaji: 'Repōtā wa kamera o sashite setsumei shimashita.',
+          ja: 'レポーターは カメラを {指|さ}して {説|せつ}{明|めい}しました。',
           meaning: {
             en: 'The reporter pointed at the camera and explained.',
             vi: 'Phóng viên chỉ vào máy quay và giải thích.'
-          },
-          ruby: [
-            { base: '指', reading: 'さ' },
-            { base: '説', reading: 'せつ' },
-            { base: '明', reading: 'めい' }
-          ]
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'What happened to the clock?', vi: 'Đồng hồ thế nào?' },
-          jp: '時計は どう なりましたか。',
-          ruby: [
-            { base: '時', reading: 'と' },
-            { base: '計', reading: 'けい' }
-          ],
+          ja: '{時|と}{計|けい}は どう なりましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'It stopped', vi: 'Dừng lại' },
-              jp: '止まりました',
-              ruby: [{ base: '止', reading: 'と' }]
+              ja: '{止|と}まりました'
             },
             {
               id: 'b',
               label: { en: 'It fell off the wall', vi: 'Rơi khỏi tường' },
-              jp: '壁から 落ちました',
-              ruby: [
-                { base: '壁', reading: 'かべ' },
-                { base: '落', reading: 'お' }
-              ]
+              ja: '{壁|かべ}から {落|お}ちました'
             },
             {
               id: 'c',
               label: { en: 'It was on fire', vi: 'Bị cháy' },
-              jp: '燃えて いました',
-              ruby: [{ base: '燃', reading: 'も' }]
+              ja: '{燃|も}えて いました'
             },
             {
               id: 'd',
               label: { en: 'It was broken into pieces', vi: 'Vỡ tan' },
-              jp: '壊れました',
-              ruby: [{ base: '壊', reading: 'こわ' }]
+              ja: '{壊|こわ}れました'
             }
           ],
           correctId: 'a'
@@ -1154,43 +716,28 @@ export const n4Lesson29: Lesson = {
         {
           id: 'q2',
           question: { en: 'What was rising from the west?', vi: 'Phía tây có gì bốc lên?' },
-          jp: '西の 方から 何が 上がっていましたか。',
-          ruby: [
-            { base: '西', reading: 'にし' },
-            { base: '方', reading: 'ほう' },
-            { base: '何', reading: 'なに' },
-            { base: '上', reading: 'あ' }
-          ],
+          ja: '{西|にし}の {方|ほう}から {何|なに}が {上|あ}がっていましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Black smoke', vi: 'Khói đen' },
-              jp: '黒い 煙',
-              ruby: [
-                { base: '黒', reading: 'くろ' },
-                { base: '煙', reading: 'けむり' }
-              ]
+              ja: '{黒|くろ}い {煙|けむり}'
             },
             {
               id: 'b',
               label: { en: 'White clouds', vi: 'Mây trắng' },
-              jp: '白い 雲',
-              ruby: [
-                { base: '白', reading: 'しろ' },
-                { base: '雲', reading: 'くも' }
-              ]
+              ja: '{白|しろ}い {雲|くも}'
             },
             {
               id: 'c',
               label: { en: 'Rain', vi: 'Mưa' },
-              jp: '雨',
-              ruby: [{ base: '雨', reading: 'あめ' }]
+              ja: '{雨|あめ}'
             },
             {
               id: 'd',
               label: { en: 'Snow', vi: 'Tuyết' },
-              jp: '雪',
-              ruby: [{ base: '雪', reading: 'ゆき' }]
+              ja: '{雪|ゆき}'
             }
           ],
           correctId: 'a'
@@ -1203,82 +750,73 @@ export const n4Lesson29: Lesson = {
       kind: 'list',
       title: { en: 'States and appearance', vi: 'Trạng thái và vẻ ngoài' },
       introTerm: {
-        jp: '状態・様子',
-        ruby: [
-          { base: '状', reading: 'じょう' },
-          { base: '態', reading: 'たい' },
-          { base: '様', reading: 'よう' },
-          { base: '子', reading: 'す' }
-        ]
+        ja: '{状|じょう}{態|たい}・{様|よう}{子|す}'
       },
       layout: 'stacked',
       rows: [
         {
-          jp: '太っている',
-          ruby: [{ base: '太', reading: 'ふと' }],
+          ja: '{太|ふと}っている',
+
           meaning: { en: 'to be overweight', vi: 'béo' }
         },
         {
-          jp: 'やせている',
+          ja: 'やせている',
           meaning: { en: 'to be thin', vi: 'gầy' }
         },
         {
-          jp: '膨らんでいる',
-          ruby: [{ base: '膨', reading: 'ふく' }],
+          ja: '{膨|ふく}らんでいる',
+
           meaning: { en: 'to be bulging', vi: 'phồng' }
         },
         {
-          jp: '穴が 開いている',
-          ruby: [
-            { base: '穴', reading: 'あな' },
-            { base: '開', reading: 'あ' }
-          ],
+          ja: '{穴|あな}が {開|あ}いている',
+
           meaning: { en: 'to have a hole', vi: 'thủng lỗ' }
         },
         {
-          jp: '曲がっている',
-          ruby: [{ base: '曲', reading: 'ま' }],
+          ja: '{曲|ま}がっている',
+
           meaning: { en: 'to be bent, curved', vi: 'cong' }
         },
         {
-          jp: 'ゆがんでいる',
+          ja: 'ゆがんでいる',
           meaning: { en: 'to be warped, distorted', vi: 'méo' }
         },
         {
-          jp: 'へこんでいる',
+          ja: 'へこんでいる',
           meaning: { en: 'to be dented', vi: 'lõm' }
         },
         {
-          jp: 'ねじれている',
+          ja: 'ねじれている',
           meaning: { en: 'to be twisted', vi: 'xoắn' }
         },
         {
-          jp: '欠けている',
-          ruby: [{ base: '欠', reading: 'か' }],
+          ja: '{欠|か}けている',
+
           meaning: { en: 'to be chipped', vi: 'sứt' }
         },
         {
-          jp: 'ひびが 入っている',
-          ruby: [{ base: '入', reading: 'はい' }],
+          ja: 'ひびが {入|はい}っている',
+
           meaning: { en: 'to be cracked', vi: 'nứt' }
         },
         {
-          jp: '腐っている',
-          ruby: [{ base: '腐', reading: 'くさ' }],
+          ja: '{腐|くさ}っている',
+
           meaning: { en: 'to be rotten', vi: 'thiu' }
         },
         {
-          jp: '乾いている',
-          ruby: [{ base: '乾', reading: 'かわ' }],
+          ja: '{乾|かわ}いている',
+
           meaning: { en: 'to be dry', vi: 'khô' }
         },
         {
-          jp: 'ぬれている',
+          ja: 'ぬれている',
           meaning: { en: 'to be wet', vi: 'ướt' }
         },
         {
-          jp: '凍っている',
-          ruby: [{ base: '凍', reading: 'こお' }],
+          ja: '{凍|こお}っている',
+
           meaning: { en: 'to be frozen', vi: 'đóng băng' }
         }
       ]
@@ -1289,31 +827,17 @@ export const n4Lesson29: Lesson = {
       includeInQuiz: false,
       items: [
         {
-          kana: 'げんじものがたり',
+          word: '{源|げん}{氏|じ}{物|もの}{語|がたり}',
           partOfSpeech: 'noun',
-          kanji: '源氏物語',
-          romaji: 'Genji Monogatari',
           meaning: {
             en: 'The Tale of Genji (Heian novel by Murasaki Shikibu)',
             vi: 'Truyện Genji (tiểu thuyết thời Heian của Murasaki Shikibu)'
-          },
-          ruby: [
-            { base: '源', reading: 'げん' },
-            { base: '氏', reading: 'じ' },
-            { base: '物', reading: 'もの' },
-            { base: '語', reading: 'がたり' }
-          ]
+          }
         },
         {
-          kana: 'しんじゅく',
+          word: '{新|しん}{宿|じゅく}',
           partOfSpeech: 'noun',
-          kanji: '新宿',
-          romaji: 'Shinjuku',
-          meaning: { en: 'Shinjuku (Tokyo)', vi: 'Shinjuku (Tokyo)' },
-          ruby: [
-            { base: '新', reading: 'しん' },
-            { base: '宿', reading: 'じゅく' }
-          ]
+          meaning: { en: 'Shinjuku (Tokyo)', vi: 'Shinjuku (Tokyo)' }
         }
       ]
     }

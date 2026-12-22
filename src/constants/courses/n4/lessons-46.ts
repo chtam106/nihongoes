@@ -14,296 +14,177 @@ export const n4Lesson46: Lesson = {
   },
   vocab: [
     {
-      kana: 'わたします',
+      word: '{渡|わた}します',
       partOfSpeech: 'verb',
-      kanji: '渡します',
-      romaji: 'watashimasu',
-      meaning: { en: 'to hand over', vi: 'đưa, trao' },
-      ruby: [{ base: '渡', reading: 'わた' }]
+      meaning: { en: 'to hand over', vi: 'đưa, trao' }
     },
     {
-      kana: 'かえって きます',
+      word: '{帰|かえ}って {来|き}ます',
       partOfSpeech: 'verb',
-      kanji: '帰って 来ます',
-      romaji: 'kaette kimasu',
-      meaning: { en: 'to come back, to return', vi: 'trở về' },
-      ruby: [
-        { base: '帰', reading: 'かえ' },
-        { base: '来', reading: 'き' }
-      ]
+      meaning: { en: 'to come back, to return', vi: 'trở về' }
     },
     {
-      kana: 'でます',
+      word: '{出|で}ます',
       partOfSpeech: 'verb',
-      kanji: '出ます',
-      romaji: 'demasu',
       meaning: {
         en: 'to leave, to depart [バスが～: a bus]',
         vi: 'xuất phát, rời bến [xe buýt ~]'
-      },
-      ruby: [{ base: '出', reading: 'で' }]
+      }
     },
     {
-      kana: 'とどきます',
+      word: '{届|とど}きます',
       partOfSpeech: 'verb',
-      kanji: '届きます',
-      romaji: 'todokimasu',
-      meaning: { en: 'to be delivered [荷物が～: a package]', vi: 'đến, được giao [hành lý ~]' },
-      ruby: [{ base: '届', reading: 'とど' }]
+      meaning: { en: 'to be delivered [荷物が～: a package]', vi: 'đến, được giao [hành lý ~]' }
     },
     {
-      kana: 'にゅうがくします',
+      word: '{入|にゅう}{学|がく}します',
       partOfSpeech: 'verb',
-      kanji: '入学します',
-      romaji: 'nyūgaku shimasu',
-      meaning: { en: 'to enter [大学に～: a university]', vi: 'nhập học [đại học ~]' },
-      ruby: [
-        { base: '入', reading: 'にゅう' },
-        { base: '学', reading: 'がく' }
-      ]
+      meaning: { en: 'to enter [大学に～: a university]', vi: 'nhập học [đại học ~]' }
     },
     {
-      kana: 'そつぎょうします',
+      word: '{卒|そつ}{業|ぎょう}します',
       partOfSpeech: 'verb',
-      kanji: '卒業します',
-      romaji: 'sotsugyō shimasu',
-      meaning: { en: 'to graduate [大学を～: from a university]', vi: 'tốt nghiệp [đại học ~]' },
-      ruby: [
-        { base: '卒', reading: 'そつ' },
-        { base: '業', reading: 'ぎょう' }
-      ]
+      meaning: { en: 'to graduate [大学を～: from a university]', vi: 'tốt nghiệp [đại học ~]' }
     },
     {
-      kana: 'やきます',
+      word: '{焼|や}きます',
       partOfSpeech: 'verb',
-      kanji: '焼きます',
-      romaji: 'yakimasu',
-      meaning: { en: 'to bake, to grill, to roast', vi: 'nướng, quay, đốt' },
-      ruby: [{ base: '焼', reading: 'や' }]
+      meaning: { en: 'to bake, to grill, to roast', vi: 'nướng, quay, đốt' }
     },
     {
-      kana: 'やけます',
+      word: '{焼|や}けます',
       partOfSpeech: 'verb',
-      kanji: '焼けます',
-      romaji: 'yakemasu',
       meaning: {
         en: 'to be baked/burned [パンが～/肉が～: bread/meat]',
         vi: 'nướng chín, cháy [bánh mì ~ / thịt ~]'
-      },
-      ruby: [{ base: '焼', reading: 'や' }]
+      }
     },
     {
-      kana: 'るす',
+      word: '{留|る}{守|す}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: '留守',
-      romaji: 'rusu',
-      meaning: { en: 'absence from home', vi: 'vắng nhà, đi vắng' },
-      ruby: [
-        { base: '留', reading: 'る' },
-        { base: '守', reading: 'す' }
-      ]
+      meaning: { en: 'absence from home', vi: 'vắng nhà, đi vắng' }
     },
     {
-      kana: 'たくはいびん',
+      word: '{宅|たく}{配|はい}{便|びん}',
       partOfSpeech: 'noun',
-      kanji: '宅配便',
-      romaji: 'takhaibin',
-      meaning: { en: 'home delivery service', vi: 'dịch vụ chuyển phát tận nhà' },
-      ruby: [
-        { base: '宅', reading: 'たく' },
-        { base: '配', reading: 'はい' },
-        { base: '便', reading: 'びん' }
-      ]
+      meaning: { en: 'home delivery service', vi: 'dịch vụ chuyển phát tận nhà' }
     },
     {
-      kana: 'げんいん',
+      word: '{原|げん}{因|いん}',
       partOfSpeech: 'noun',
-      kanji: '原因',
-      romaji: 'genin',
-      meaning: { en: 'cause, reason', vi: 'nguyên nhân' },
-      ruby: [
-        { base: '原', reading: 'げん' },
-        { base: '因', reading: 'いん' }
-      ]
+      meaning: { en: 'cause, reason', vi: 'nguyên nhân' }
     },
     {
-      kana: 'こちら',
+      word: 'こちら',
       partOfSpeech: 'pronoun',
-      romaji: 'kochira',
       meaning: { en: 'this way, here, I (polite)', vi: 'phía tôi, đây, tôi (kính ngữ)' }
     },
     {
-      kana: '～の ところ',
+      word: '～の {所|ところ}',
       partOfSpeech: 'expression',
-      kanji: '～の 所',
-      romaji: '~ no tokoro',
-      meaning: { en: 'around ~, near ~', vi: 'chỗ ~, gần ~' },
-      ruby: [{ base: '所', reading: 'ところ' }]
+      meaning: { en: 'around ~, near ~', vi: 'chỗ ~, gần ~' }
     },
     {
-      kana: 'はんとし',
+      word: '{半|はん}{年|とし}',
       partOfSpeech: 'noun',
-      kanji: '半年',
-      romaji: 'hantoshi',
-      meaning: { en: 'half a year', vi: 'nửa năm' },
-      ruby: [
-        { base: '半', reading: 'はん' },
-        { base: '年', reading: 'とし' }
-      ]
+      meaning: { en: 'half a year', vi: 'nửa năm' }
     },
     {
-      kana: 'ちょうど',
+      word: 'ちょうど',
       partOfSpeech: 'adverb',
-      romaji: 'chōdo',
       meaning: { en: 'exactly, just', vi: 'vừa đúng, đúng' }
     },
     {
-      kana: 'たったいま',
+      word: 'たった{今|いま}',
       partOfSpeech: 'adverb',
-      kanji: 'たった今',
-      romaji: 'tattaima',
       meaning: {
         en: 'just now (with past tense for something just completed)',
         vi: 'vừa mới (dùng với thể quá khứ, biểu thị vừa hoàn thành)'
-      },
-      ruby: [{ base: '今', reading: 'いま' }]
+      }
     },
     {
-      kana: 'ガスサービスセンター',
+      word: 'ガスサービスセンター',
       partOfSpeech: 'noun',
-      romaji: 'gasu sābisu sentā',
       meaning: { en: 'gas service center', vi: 'gas service center - trung tâm dịch vụ ga' }
     },
     {
-      kana: 'ガスレンジ',
+      word: 'ガスレンジ',
       partOfSpeech: 'noun',
-      romaji: 'gasu renji',
       meaning: { en: 'gas stove', vi: 'gas range - bếp ga' }
     },
     {
-      kana: 'ぐあい',
+      word: '{具|ぐ}{合|あい}',
       partOfSpeech: 'noun',
-      kanji: '具合',
-      romaji: 'guai',
-      meaning: { en: 'condition, state', vi: 'tình trạng, trạng thái' },
-      ruby: [
-        { base: '具', reading: 'ぐ' },
-        { base: '合', reading: 'あい' }
-      ]
+      meaning: { en: 'condition, state', vi: 'tình trạng, trạng thái' }
     },
     {
-      kana: 'むかいます',
+      word: '{向|む}かいます',
       partOfSpeech: 'verb',
-      kanji: '向かいます',
-      romaji: 'mukaimasu',
-      meaning: { en: 'to head for, to go toward', vi: 'hướng tới, đi về phía' },
-      ruby: [{ base: '向', reading: 'む' }]
+      meaning: { en: 'to head for, to go toward', vi: 'hướng tới, đi về phía' }
     },
     {
-      kana: 'ついて います',
+      word: 'ついて います',
       partOfSpeech: 'verb',
-      romaji: 'tsuite imasu',
       meaning: { en: 'to be attached, to be on (a light)', vi: 'được gắn, đang bật (đèn)' }
     },
     {
-      kana: 'ゆか',
+      word: '{床|ゆか}',
       partOfSpeech: 'noun',
-      kanji: '床',
-      romaji: 'yuka',
-      meaning: { en: 'floor', vi: 'sàn nhà' },
-      ruby: [{ base: '床', reading: 'ゆか' }]
+      meaning: { en: 'floor', vi: 'sàn nhà' }
     },
     {
-      kana: 'ころびます',
+      word: '{転|ころ}びます',
       partOfSpeech: 'verb',
-      kanji: '転びます',
-      romaji: 'korobimasu',
-      meaning: { en: 'to fall down', vi: 'ngã' },
-      ruby: [{ base: '転', reading: 'ころ' }]
+      meaning: { en: 'to fall down', vi: 'ngã' }
     },
     {
-      kana: 'ベル',
+      word: 'ベル',
       partOfSpeech: 'noun',
-      romaji: 'beru',
       meaning: { en: 'doorbell', vi: 'bell - chuông cửa' }
     },
     {
-      kana: 'なります',
+      word: '{鳴|な}ります',
       partOfSpeech: 'verb',
-      kanji: '鳴ります',
-      romaji: 'narimasu',
-      meaning: { en: 'to ring, to sound (a bell, a phone)', vi: 'reo, kêu (chuông, điện thoại)' },
-      ruby: [{ base: '鳴', reading: 'な' }]
+      meaning: { en: 'to ring, to sound (a bell, a phone)', vi: 'reo, kêu (chuông, điện thoại)' }
     },
     {
-      kana: 'あわてて',
+      word: '{慌|あわ}てて',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adjective' },
-      kanji: '慌てて',
-      romaji: 'awatete',
-      meaning: { en: 'hurriedly, in a panic', vi: 'vội vàng, hoảng hốt' },
-      ruby: [{ base: '慌', reading: 'あわ' }]
+      meaning: { en: 'hurriedly, in a panic', vi: 'vội vàng, hoảng hốt' }
     },
     {
-      kana: 'じゅんばんに',
+      word: '{順|じゅん}{番|ばん}に',
       partOfSpeech: 'adverb',
-      kanji: '順番に',
-      romaji: 'junban ni',
-      meaning: { en: 'in order', vi: 'theo thứ tự' },
-      ruby: [
-        { base: '順', reading: 'じゅん' },
-        { base: '番', reading: 'ばん' }
-      ]
+      meaning: { en: 'in order', vi: 'theo thứ tự' }
     },
     {
-      kana: 'できごと',
+      word: '{出|で}{来|き}{事|ごと}',
       partOfSpeech: 'noun',
-      kanji: '出来事',
-      romaji: 'dekigoto',
-      meaning: { en: 'event, incident', vi: 'sự việc' },
-      ruby: [
-        { base: '出', reading: 'で' },
-        { base: '来', reading: 'き' },
-        { base: '事', reading: 'ごと' }
-      ]
+      meaning: { en: 'event, incident', vi: 'sự việc' }
     }
   ],
   phrases: [
     {
-      kana: 'もうしわけありません。',
+      word: '{申|もう}し{訳|わけ}ありません。',
       partOfSpeech: 'expression',
-      kanji: '申し訳ありません。',
-      romaji: 'Mōshiwake arimasen.',
-      meaning: { en: 'I am sorry.', vi: 'Xin lỗi.' },
-      ruby: [
-        { base: '申', reading: 'もう' },
-        { base: '訳', reading: 'わけ' }
-      ]
+      meaning: { en: 'I am sorry.', vi: 'Xin lỗi.' }
     },
     {
-      kana: 'どちらさまでしょうか。',
+      word: 'どちら{様|さま}でしょうか。',
       partOfSpeech: 'expression',
-      kanji: 'どちら様でしょうか。',
-      romaji: 'Dochira-sama deshō ka.',
-      meaning: { en: 'May I ask who is calling?', vi: 'Ai đấy ạ?' },
-      ruby: [{ base: '様', reading: 'さま' }]
+      meaning: { en: 'May I ask who is calling?', vi: 'Ai đấy ạ?' }
     },
     {
-      kana: 'おまたせしました。',
+      word: 'お{待|ま}たせしました。',
       partOfSpeech: 'expression',
-      kanji: 'お待たせしました。',
-      romaji: 'Omatase shimashita.',
-      meaning: { en: 'Sorry to keep you waiting.', vi: 'Xin lỗi đã bắt anh/chị chờ lâu.' },
-      ruby: [{ base: '待', reading: 'ま' }]
+      meaning: { en: 'Sorry to keep you waiting.', vi: 'Xin lỗi đã bắt anh/chị chờ lâu.' }
     },
     {
-      kana: 'いま いいですか。',
+      word: '{今|いま} いいですか。',
       partOfSpeech: 'expression',
-      kanji: '今 いいですか。',
-      romaji: 'Ima ii desu ka.',
-      meaning: { en: 'Is now a good time?', vi: 'Bây giờ có nói chuyện được không?' },
-      ruby: [{ base: '今', reading: 'いま' }]
+      meaning: { en: 'Is now a good time?', vi: 'Bây giờ có nói chuyện được không?' }
     }
   ],
   conversation: [
@@ -317,122 +198,66 @@ export const n4Lesson46: Lesson = {
       lines: [
         {
           speakerId: 'staff',
-          jp: 'ガスサービスセンターです。',
-          romaji: 'Gasu sābisu sentā desu.',
+          ja: 'ガスサービスセンターです。',
           meaning: { en: 'Gas service center.', vi: 'Trung tâm dịch vụ ga nghe đây ạ.' }
         },
         {
           speakerId: 'thawaphon',
-          jp: 'すみません。うちの ガスレンジの 具合が 悪いんですが……',
-          romaji: 'Sumimasen. Uchi no gasu renji no guai ga warui n desu ga...',
+          ja: 'すみません。うちの ガスレンジの {具|ぐ}{合|あい}が {悪|わる}いんですが……',
           meaning: {
             en: 'Excuse me. Our gas stove is not working properly...',
             vi: 'Xin lỗi, cái bếp ga nhà tôi bị trục trặc...'
-          },
-          ruby: [
-            { base: '具', reading: 'ぐ' },
-            { base: '合', reading: 'あい' },
-            { base: '悪', reading: 'わる' }
-          ]
+          }
         },
         {
           speakerId: 'staff',
-          jp: 'どんな 具合ですか。',
-          romaji: 'Donna guai desu ka.',
-          meaning: { en: 'What seems to be wrong?', vi: 'Cụ thể như thế nào ạ?' },
-          ruby: [
-            { base: '具', reading: 'ぐ' },
-            { base: '合', reading: 'あい' }
-          ]
+          ja: 'どんな {具|ぐ}{合|あい}ですか。',
+          meaning: { en: 'What seems to be wrong?', vi: 'Cụ thể như thế nào ạ?' }
         },
         {
           speakerId: 'thawaphon',
-          jp: '先週 修理して もらった ばかり なのに、火が つきません。危ない ので、すぐ 来て ください。',
-          romaji:
-            'Senshū shūri shite moratta bakari na noni, hi ga tsukimasen. Abunai node, sugu kite kudasai.',
+          ja: '{先|せん}{週|しゅう} {修|しゅう}{理|り}して もらった ばかり なのに、{火|ひ}が つきません。{危|あぶ}ない ので、すぐ {来|き}て ください。',
           meaning: {
             en: 'We just had it repaired last week, yet the flame will not light. It is dangerous, so please come right away.',
             vi: 'Tuần trước mới nhờ sửa thế mà lửa không lên. Nguy hiểm nên nhờ các anh đến ngay.'
-          },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '週', reading: 'しゅう' },
-            { base: '修', reading: 'しゅう' },
-            { base: '理', reading: 'り' },
-            { base: '火', reading: 'ひ' },
-            { base: '危', reading: 'あぶ' },
-            { base: '来', reading: 'き' }
-          ]
+          }
         },
         {
           speakerId: 'staff',
-          jp: 'かしこまりました。5時ごろ 向かいます。お名前と 住所を 教えて ください。',
-          romaji: 'Kashikomarimashita. Go-ji goro mukaimasu. Onamae to jūsho o oshiete kudasai.',
+          ja: 'かしこまりました。5{時|じ}ごろ {向|む}かいます。お{名|な}{前|まえ}と {住|じゅう}{所|しょ}を {教|おし}えて ください。',
           meaning: {
             en: 'Certainly. We will head over around five. Please tell me your name and address.',
             vi: 'Vâng ạ. Khoảng 5 giờ chúng tôi sẽ đến. Xin cho biết tên và địa chỉ.'
-          },
-          ruby: [
-            { base: '時', reading: 'じ' },
-            { base: '向', reading: 'む' },
-            { base: '名', reading: 'な' },
-            { base: '前', reading: 'まえ' },
-            { base: '住', reading: 'じゅう' },
-            { base: '所', reading: 'しょ' },
-            { base: '教', reading: 'おし' }
-          ]
+          }
         },
         {
           speakerId: 'thawaphon',
-          jp: 'もしもし。5時に 来る はず だったんですが、まだ 来ません。',
-          romaji: 'Moshimoshi. Go-ji ni kuru hazu datta n desu ga, mada kimasen.',
+          ja: 'もしもし。5{時|じ}に {来|く}る はず だったんですが、まだ {来|き}ません。',
           meaning: {
             en: 'Hello. They were supposed to come at five, but they still have not arrived.',
             vi: 'A-lô, đáng lẽ 5 giờ người ta đến, thế mà vẫn chưa thấy đến.'
-          },
-          ruby: [
-            { base: '時', reading: 'じ' },
-            { base: '来', reading: 'く' },
-            { base: '来', reading: 'き' }
-          ]
+          }
         },
         {
           speakerId: 'staff',
-          jp: '申し訳ありません。お名前を 教えて ください。',
-          romaji: 'Mōshiwake arimasen. Onamae o oshiete kudasai.',
+          ja: '{申|もう}し{訳|わけ}ありません。お{名|な}{前|まえ}を {教|おし}えて ください。',
           meaning: {
             en: 'I am sorry. Please tell me your name.',
             vi: 'Xin lỗi. Anh cho tôi xin tên.'
-          },
-          ruby: [
-            { base: '申', reading: 'もう' },
-            { base: '訳', reading: 'わけ' },
-            { base: '名', reading: 'な' },
-            { base: '前', reading: 'まえ' },
-            { base: '教', reading: 'おし' }
-          ]
+          }
         },
         {
           speakerId: 'thawaphon',
-          jp: 'タワポンです。',
-          romaji: 'Tawapon desu.',
+          ja: 'タワポンです。',
           meaning: { en: 'This is Thawaphon.', vi: 'Tôi là Thawaphon.' }
         },
         {
           speakerId: 'staff',
-          jp: 'お待たせしました。今 向かっている ところです。あと 10分 お待ち ください。',
-          romaji: 'Omatase shimashita. Ima mukatte iru tokoro desu. Ato juppun omachi kudasai.',
+          ja: 'お{待|ま}たせしました。{今|いま} {向|む}かっている ところです。あと 10{分|ぷん} お{待|ま}ち ください。',
           meaning: {
             en: 'Sorry for the wait. We are on our way now. Please wait another ten minutes.',
             vi: 'Xin lỗi vì để anh chờ. Bây giờ nhân viên đang trên đường đến. Xin đợi thêm 10 phút nữa.'
-          },
-          ruby: [
-            { base: '待', reading: 'ま' },
-            { base: '今', reading: 'いま' },
-            { base: '向', reading: 'む' },
-            { base: '分', reading: 'ぷん' },
-            { base: '待', reading: 'ま' }
-          ]
+          }
         }
       ]
     }
@@ -442,39 +267,25 @@ export const n4Lesson46: Lesson = {
       pattern: 'V-る/ている/た ところです',
       flashcardSentences: [
         {
-          jp: '今 ご飯を 食べて いる ところです。',
-          romaji: 'Ima gohan o tabete iru tokoro desu.',
+          ja: '{今|いま} ご{飯|はん}を {食|た}べて いる ところです。',
           meaning: {
             en: "I'm in the middle of eating right now. (stress being right in the middle of it)",
             vi: 'Bây giờ tôi đang ăn cơm. (nhấn mạnh đang ngay giữa lúc làm)'
-          },
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '飯', reading: 'はん' },
-            { base: '食', reading: 'た' }
-          ]
+          }
         },
         {
-          jp: 'これから 出かける ところです。',
-          romaji: 'Korekara dekakeru tokoro desu.',
+          ja: 'これから {出|で}かける ところです。',
           meaning: {
             en: "I'm just about to go out. (about to start)",
             vi: 'Tôi chuẩn bị ra ngoài đây. (sắp làm ngay)'
-          },
-          ruby: [{ base: '出', reading: 'で' }]
+          }
         },
         {
-          jp: '今 家に 帰った ところです。',
-          romaji: 'Ima uchi ni kaetta tokoro desu.',
+          ja: '{今|いま} {家|うち}に {帰|かえ}った ところです。',
           meaning: {
             en: "I've just got home. (this very moment)",
             vi: 'Tôi vừa về đến nhà. (ngay lúc vừa xong)'
-          },
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '家', reading: 'うち' },
-            { base: '帰', reading: 'かえ' }
-          ]
+          }
         }
       ],
       highlights: ['ところ'],
@@ -486,53 +297,29 @@ export const n4Lesson46: Lesson = {
         en: 'V-る ところです = about to do; V-ている ところです = in the middle of doing; V-た ところです = just finished. ところ literally means "point/ stage".',
         vi: 'V-る ところです là sắp làm, V-ている ところです là đang làm dở, V-た ところです là vừa làm xong. ところ nghĩa là "giai đoạn/lúc".'
       },
-      explanationRuby: [],
+
       examples: [
         {
-          jp: '会議は これから 始める ところです。',
-          romaji: 'Kaigi wa korekara hajimeru tokoro desu.',
+          ja: '{会|かい}{議|ぎ}は これから {始|はじ}める ところです。',
           meaning: {
             en: 'The meeting is about to start now.',
             vi: 'Cuộc họp sắp bắt đầu bây giờ.'
-          },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '始', reading: 'はじ' }
-          ]
+          }
         },
         {
-          jp: '今 電車に 乗っている ところです。',
-          romaji: 'Ima densha ni notte iru tokoro desu.',
+          ja: '{今|いま} {電|でん}{車|しゃ}に {乗|の}っている ところです。',
           meaning: {
             en: 'I am getting on the train right now.',
             vi: 'Bây giờ tôi đang chuẩn bị lên tàu.'
-          },
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '乗', reading: 'の' }
-          ]
+          }
         },
         {
-          jp: '原因を 調べている ところです。',
-          romaji: "Gen'in o shirabete iru tokoro desu.",
-          meaning: { en: 'I am checking the cause now.', vi: 'Bây giờ tôi đang xem nguyên nhân.' },
-          ruby: [
-            { base: '原', reading: 'げん' },
-            { base: '因', reading: 'いん' },
-            { base: '調', reading: 'しら' }
-          ]
+          ja: '{原|げん}{因|いん}を {調|しら}べている ところです。',
+          meaning: { en: 'I am checking the cause now.', vi: 'Bây giờ tôi đang xem nguyên nhân.' }
         },
         {
-          jp: 'たった今 帰った ところです。',
-          romaji: 'Tattaima kaetta tokoro desu.',
-          meaning: { en: 'I just got back.', vi: 'Tôi vừa mới về xong.' },
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '帰', reading: 'かえ' }
-          ]
+          ja: 'たった{今|いま} {帰|かえ}った ところです。',
+          meaning: { en: 'I just got back.', vi: 'Tôi vừa mới về xong.' }
         }
       ]
     },
@@ -540,14 +327,8 @@ export const n4Lesson46: Lesson = {
       pattern: 'V-た ばかり',
       flashcardSentences: [
         {
-          jp: '日本に 来た ばかりです。',
-          romaji: 'Nihon ni kita bakari desu.',
-          meaning: { en: "I've only just come to Japan.", vi: 'Tôi vừa mới đến Nhật.' },
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '来', reading: 'き' }
-          ]
+          ja: '{日|に}{本|ほん}に {来|き}た ばかりです。',
+          meaning: { en: "I've only just come to Japan.", vi: 'Tôi vừa mới đến Nhật.' }
         }
       ],
       highlights: ['ばかり'],
@@ -558,87 +339,47 @@ export const n4Lesson46: Lesson = {
       },
       examples: [
         {
-          jp: '3月に 大学を 卒業した ばかりです。',
-          romaji: 'Sangatsu ni daigaku o sotsugyō shita bakari desu.',
+          ja: '3{月|げつ}に {大|たい}{学|がく}を {卒|そつ}{業|ぎょう}した ばかりです。',
           meaning: {
             en: 'I just graduated from university in March.',
             vi: 'Tôi vừa mới tốt nghiệp đại học vào tháng 3.'
-          },
-          ruby: [
-            { base: '月', reading: 'げつ' },
-            { base: '大', reading: 'たい' },
-            { base: '学', reading: 'がく' },
-            { base: '卒', reading: 'そつ' },
-            { base: '業', reading: 'ぎょう' }
-          ]
+          }
         },
         {
-          jp: '先月 会社に 入った ばかり なので、まだ よく わかりません。',
-          romaji: 'Sengetsu kaisha ni haitta bakari na node, mada yoku wakarimasen.',
+          ja: '{先|せん}{月|げつ} {会|かい}{社|しゃ}に {入|はい}った ばかり なので、まだ よく わかりません。',
           meaning: {
             en: 'I just joined the company last month, so I still do not understand everything.',
             vi: 'Tôi mới vào công ty tháng trước nên vẫn chưa nắm được hết.'
-          },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '月', reading: 'げつ' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '入', reading: 'はい' }
-          ]
+          }
         },
         {
-          jp: '先週 買った ばかり なのに、もう 壊れました。',
-          romaji: 'Senshū katta bakari na noni, mō kowaremashita.',
+          ja: '{先|せん}{週|しゅう} {買|か}った ばかり なのに、もう {壊|こわ}れました。',
           meaning: {
             en: 'I just bought it last week, yet it already broke.',
             vi: 'Tôi mới mua tuần trước, thế mà đã hỏng rồi.'
-          },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '週', reading: 'しゅう' },
-            { base: '買', reading: 'か' },
-            { base: '壊', reading: 'こわ' }
-          ]
+          }
         }
       ]
     },
     {
-      pattern: 'N / Adj / V 普通形 はずです',
+      pattern: 'N / Adj / V {普|ふ}{通|つう}{形|けい} はずです',
       flashcardSentences: [
         {
-          jp: '田中さんは もう 家に 着いた はずです。',
-          romaji: 'Tanaka-san wa mō ie ni tsuita hazu desu.',
+          ja: '{田|た}{中|なか}さんは もう {家|いえ}に {着|つ}いた はずです。',
           meaning: {
             en: 'Mr. Tanaka should be home by now. (sure, based on evidence)',
             vi: 'Chắc chắn anh Tanaka đã về đến nhà rồi. (chắc chắn dựa trên căn cứ)'
-          },
-          ruby: [
-            { base: '田', reading: 'た' },
-            { base: '中', reading: 'なか' },
-            { base: '家', reading: 'いえ' },
-            { base: '着', reading: 'つ' }
-          ]
+          }
         },
         {
-          jp: '田中さんが 遅れる はずが ありません。',
-          romaji: 'Tanaka-san ga okureru hazu ga arimasen.',
+          ja: '{田|た}{中|なか}さんが {遅|おく}れる はずが ありません。',
           meaning: {
             en: "There's no way Mr. Tanaka will be late. (sure, based on what you know)",
             vi: 'Anh Tanaka không thể nào đến muộn được. (chắc chắn dựa trên căn cứ)'
-          },
-          ruby: [
-            { base: '田', reading: 'た' },
-            { base: '中', reading: 'なか' },
-            { base: '遅', reading: 'おく' }
-          ]
+          }
         }
       ],
-      patternRuby: [
-        { base: '普', reading: 'ふ' },
-        { base: '通', reading: 'つう' },
-        { base: '形', reading: 'けい' }
-      ],
+
       highlights: ['はず'],
       title: { en: 'Should be, expected to (はずです)', vi: 'Chắc là, lẽ ra (はずです)' },
       explanation: {
@@ -647,31 +388,18 @@ export const n4Lesson46: Lesson = {
       },
       examples: [
         {
-          jp: 'ミラーさんは 会議室に いる はずです。',
-          romaji: 'Mirā-san wa kaigishitsu ni iru hazu desu.',
+          ja: 'ミラーさんは {会|かい}{議|ぎ}{室|しつ}に いる はずです。',
           meaning: {
             en: 'Mr. Miller should be in the meeting room.',
             vi: 'Anh Miller chắc chắn là có ở phòng họp.'
-          },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '室', reading: 'しつ' }
-          ]
+          }
         },
         {
-          jp: 'さっき 駅から 電話が あった から、もうすぐ 着く はずです。',
-          romaji: 'Sakki eki kara denwa ga atta kara, mōsugu tsuku hazu desu.',
+          ja: 'さっき {駅|えき}から {電|でん}{話|わ}が あった から、もうすぐ {着|つ}く はずです。',
           meaning: {
             en: 'He called from the station earlier, so he should arrive soon.',
             vi: 'Lúc nãy anh ấy gọi từ ga, nên chắc chắn sẽ đến ngay bây giờ.'
-          },
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '電', reading: 'でん' },
-            { base: '話', reading: 'わ' },
-            { base: '着', reading: 'つ' }
-          ]
+          }
         }
       ]
     }
@@ -680,80 +408,43 @@ export const n4Lesson46: Lesson = {
     {
       id: 'reading-lesson46-bell',
       title: { en: 'When the doorbell rang', vi: 'Khi chuông cửa reo' },
-      titleJp: 'ベルが 鳴った とき',
-      titleRuby: [{ base: '鳴', reading: 'な' }],
+      titleJa: 'ベルが {鳴|な}った とき',
+
       lines: [
         {
-          jp: 'きのうの 夕方、宅配便が 届く はずでした。',
-          romaji: 'Kinō no yūgata, takuhaibin ga todoku hazu deshita.',
+          ja: 'きのうの {夕|ゆう}{方|がた}、{宅|たく}{配|はい}{便|びん}が {届|とど}く はずでした。',
           meaning: {
             en: 'A parcel was supposed to arrive yesterday evening.',
             vi: 'Chiều tối hôm qua đáng lẽ hàng chuyển phát sẽ đến.'
-          },
-          ruby: [
-            { base: '夕', reading: 'ゆう' },
-            { base: '方', reading: 'がた' },
-            { base: '宅', reading: 'たく' },
-            { base: '配', reading: 'はい' },
-            { base: '便', reading: 'びん' },
-            { base: '届', reading: 'とど' }
-          ]
+          }
         },
         {
-          jp: 'でも、6時に なっても 来ませんでした。',
-          romaji: 'Demo, roku-ji ni natte mo kimasen deshita.',
+          ja: 'でも、6{時|じ}に なっても {来|き}ませんでした。',
           meaning: {
             en: 'But even at six it had not come.',
             vi: 'Nhưng đến 6 giờ vẫn chưa thấy đến.'
-          },
-          ruby: [
-            { base: '時', reading: 'じ' },
-            { base: '来', reading: 'き' }
-          ]
+          }
         },
         {
-          jp: 'シャワーを 浴びて いる ところに、玄関の ベルが 鳴りました。',
-          romaji: 'Shawā o abite iru tokoro ni, genkan no beru ga narimashita.',
+          ja: 'シャワーを {浴|あ}びて いる ところに、{玄|げん}{関|かん}の ベルが {鳴|な}りました。',
           meaning: {
             en: 'Just as I was taking a shower, the doorbell rang.',
             vi: 'Đúng lúc tôi đang tắm thì chuông cửa reo.'
-          },
-          ruby: [
-            { base: '浴', reading: 'あ' },
-            { base: '玄', reading: 'げん' },
-            { base: '関', reading: 'かん' },
-            { base: '鳴', reading: 'な' }
-          ]
+          }
         },
         {
-          jp: '慌てて 出ましたが、宅配便の 人は 帰った ばかりでした。',
-          romaji: 'Awatete demashita ga, takuhaibin no hito wa kaetta bakari deshita.',
+          ja: '{慌|あわ}てて {出|で}ましたが、{宅|たく}{配|はい}{便|びん}の {人|ひと}は {帰|かえ}った ばかりでした。',
           meaning: {
             en: 'I rushed out, but the delivery person had just left.',
             vi: 'Tôi vội chạy ra, nhưng người giao hàng vừa mới đi.'
-          },
-          ruby: [
-            { base: '慌', reading: 'あわ' },
-            { base: '出', reading: 'で' },
-            { base: '宅', reading: 'たく' },
-            { base: '配', reading: 'はい' },
-            { base: '便', reading: 'びん' },
-            { base: '人', reading: 'ひと' },
-            { base: '帰', reading: 'かえ' }
-          ]
+          }
         },
         {
-          jp: 'ドアに「不在票」が はって ありました。',
-          romaji: 'Doa ni "fuzaihyō" ga hatte arimashita.',
+          ja: 'ドアに「{不|ふ}{在|ざい}{票|ひょう}」が はって ありました。',
           meaning: {
             en: 'A "missed delivery" notice was stuck on the door.',
             vi: 'Trên cửa có dán tờ "phiếu báo vắng nhà".'
-          },
-          ruby: [
-            { base: '不', reading: 'ふ' },
-            { base: '在', reading: 'ざい' },
-            { base: '票', reading: 'ひょう' }
-          ]
+          }
         }
       ],
       questions: [
@@ -763,42 +454,28 @@ export const n4Lesson46: Lesson = {
             en: 'What was the writer doing when the bell rang?',
             vi: 'Khi chuông reo, người viết đang làm gì?'
           },
-          jp: 'ベルが 鳴った とき、何を していましたか。',
-          ruby: [
-            { base: '鳴', reading: 'な' },
-            { base: '何', reading: 'なに' }
-          ],
+          ja: 'ベルが {鳴|な}った とき、{何|なに}を していましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Taking a shower', vi: 'Đang tắm' },
-              jp: 'シャワーを 浴びて いた',
-              ruby: [{ base: '浴', reading: 'あ' }]
+              ja: 'シャワーを {浴|あ}びて いた'
             },
             {
               id: 'b',
               label: { en: 'Cooking', vi: 'Đang nấu ăn' },
-              jp: '料理を 作って いた',
-              ruby: [
-                { base: '料', reading: 'りょう' },
-                { base: '理', reading: 'り' },
-                { base: '作', reading: 'つく' }
-              ]
+              ja: '{料|りょう}{理|り}を {作|つく}って いた'
             },
             {
               id: 'c',
               label: { en: 'Sleeping', vi: 'Đang ngủ' },
-              jp: '寝て いた',
-              ruby: [{ base: '寝', reading: 'ね' }]
+              ja: '{寝|ね}て いた'
             },
             {
               id: 'd',
               label: { en: 'On the phone', vi: 'Đang gọi điện' },
-              jp: '電話を して いた',
-              ruby: [
-                { base: '電', reading: 'でん' },
-                { base: '話', reading: 'わ' }
-              ]
+              ja: '{電|でん}{話|わ}を して いた'
             }
           ],
           correctId: 'a'
@@ -806,45 +483,28 @@ export const n4Lesson46: Lesson = {
         {
           id: 'q2',
           question: { en: 'What was stuck on the door?', vi: 'Trên cửa có dán cái gì?' },
-          jp: 'ドアに 何が はって ありましたか。',
-          ruby: [{ base: '何', reading: 'なに' }],
+          ja: 'ドアに {何|なに}が はって ありましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'A missed-delivery notice', vi: 'Phiếu báo vắng nhà' },
-              jp: '不在票',
-              ruby: [
-                { base: '不', reading: 'ふ' },
-                { base: '在', reading: 'ざい' },
-                { base: '票', reading: 'ひょう' }
-              ]
+              ja: '{不|ふ}{在|ざい}{票|ひょう}'
             },
             {
               id: 'b',
               label: { en: 'A map', vi: 'Bản đồ' },
-              jp: '地図',
-              ruby: [
-                { base: '地', reading: 'ち' },
-                { base: '図', reading: 'ず' }
-              ]
+              ja: '{地|ち}{図|ず}'
             },
             {
               id: 'c',
               label: { en: 'A letter', vi: 'Lá thư' },
-              jp: '手紙',
-              ruby: [
-                { base: '手', reading: 'て' },
-                { base: '紙', reading: 'がみ' }
-              ]
+              ja: '{手|て}{紙|がみ}'
             },
             {
               id: 'd',
               label: { en: 'A photo', vi: 'Tấm ảnh' },
-              jp: '写真',
-              ruby: [
-                { base: '写', reading: 'しゃ' },
-                { base: '真', reading: 'しん' }
-              ]
+              ja: '{写|しゃ}{真|しん}'
             }
           ],
           correctId: 'a'
@@ -862,13 +522,13 @@ export const n4Lesson46: Lesson = {
       },
       layout: 'stacked',
       rows: [
-        { jp: 'ジャム', meaning: { en: 'jam', vi: 'mứt' } },
-        { jp: 'クッキー', meaning: { en: 'cookie', vi: 'bánh quy' } },
-        { jp: 'スカート', meaning: { en: 'skirt', vi: 'váy' } },
-        { jp: 'スーツ', meaning: { en: 'suit', vi: 'com-lê' } },
-        { jp: 'ストレス', meaning: { en: 'stress', vi: 'căng thẳng' } },
-        { jp: 'スケジュール', meaning: { en: 'schedule', vi: 'lịch làm việc' } },
-        { jp: 'トラブル', meaning: { en: 'trouble', vi: 'rắc rối' } }
+        { ja: 'ジャム', meaning: { en: 'jam', vi: 'mứt' } },
+        { ja: 'クッキー', meaning: { en: 'cookie', vi: 'bánh quy' } },
+        { ja: 'スカート', meaning: { en: 'skirt', vi: 'váy' } },
+        { ja: 'スーツ', meaning: { en: 'suit', vi: 'com-lê' } },
+        { ja: 'ストレス', meaning: { en: 'stress', vi: 'căng thẳng' } },
+        { ja: 'スケジュール', meaning: { en: 'schedule', vi: 'lịch làm việc' } },
+        { ja: 'トラブル', meaning: { en: 'trouble', vi: 'rắc rối' } }
       ]
     },
     {
@@ -880,27 +540,27 @@ export const n4Lesson46: Lesson = {
       layout: 'stacked',
       rows: [
         {
-          jp: 'ビール',
+          ja: 'ビール',
           meaning: { en: 'beer (Dutch)', vi: 'bia (tiếng Hà Lan)' }
         },
         {
-          jp: 'コーヒー',
+          ja: 'コーヒー',
           meaning: { en: 'coffee (Dutch)', vi: 'cà-phê (tiếng Hà Lan)' }
         },
         {
-          jp: 'パン',
+          ja: 'パン',
           meaning: { en: 'bread (Portuguese)', vi: 'bánh mì (tiếng Bồ Đào Nha)' }
         },
         {
-          jp: 'レントゲン',
+          ja: 'レントゲン',
           meaning: { en: 'X-ray (German)', vi: 'X-quang (tiếng Đức)' }
         },
         {
-          jp: 'ズボン',
+          ja: 'ズボン',
           meaning: { en: 'trousers (French)', vi: 'quần dài (tiếng Pháp)' }
         },
         {
-          jp: 'パスタ',
+          ja: 'パスタ',
           meaning: { en: 'pasta (Italian)', vi: 'mì pasta (tiếng Ý)' }
         }
       ]

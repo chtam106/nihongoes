@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { getAllCourseLessons } from '@/constants/courses/index.ts';
 import { createFlashcardResolver, flashcardRefsForLesson } from '@/constants/flashcards/catalog.ts';
 import { flashcardCard, grammarCardId } from '@/constants/flashcards/collections.ts';
+import { rubyPlain } from '@/utils/ruby-text.ts';
 
 const firstLesson = getAllCourseLessons()[0]!.lesson;
 
@@ -42,7 +43,9 @@ describe('grammar flashcards', () => {
       sentences.map((_, index) => grammarCardId(firstLesson.number, 0, index))
     );
 
-    expect(cards.map((card) => card.item.kana)).toEqual(sentences.map((sentence) => sentence.jp));
+    expect(cards.map((card) => card.item.kana)).toEqual(
+      sentences.map((sentence) => rubyPlain(sentence.ja))
+    );
     expect(cards[0]?.grammar?.point.pattern).toBe(point.pattern);
   });
 
@@ -61,7 +64,7 @@ describe('grammar flashcards', () => {
     const seen = new Set<string>();
     const repeated = allCardSentences().flatMap(({ lesson, sentence }) =>
       [
-        `${lesson} ${sentence.jp}`,
+        `${lesson} ${rubyPlain(sentence.ja)}`,
         `${lesson} ${sentence.meaning.vi}`,
         `${lesson} ${sentence.meaning.en}`
       ].filter((key) => (seen.has(key) ? true : (seen.add(key), false)))
@@ -76,14 +79,14 @@ describe('grammar flashcards', () => {
     const polite =
       /(?:(ます|ました|ません|ませんでした|ましょう|です|でした|ください|でしょう|なさい)(から)?(か|ね|よ|よね)?|……)[。？！]*$/;
     const unmarked = allCardSentences()
-      .filter(({ sentence }) => !polite.test(sentence.jp.trim()))
+      .filter(({ sentence }) => !polite.test(rubyPlain(sentence.ja).trim()))
       .filter(
         ({ sentence }) =>
           // The note may also name the question it answers: (trả lời câu "...", nói thân mật).
           !/[(,] ?nói thân mật\)$/.test(sentence.meaning.vi) ||
           !/[(,] ?casual\)$/.test(sentence.meaning.en)
       )
-      .map(({ lesson, sentence }) => `L${lesson} ${sentence.jp}`);
+      .map(({ lesson, sentence }) => `L${lesson} ${rubyPlain(sentence.ja)}`);
 
     expect(unmarked).toEqual([]);
   });

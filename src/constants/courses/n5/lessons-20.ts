@@ -14,198 +14,131 @@ export const n5Lesson20: Lesson = {
   },
   vocab: [
     {
-      kana: 'いります',
+      word: '{要|い}ります',
       partOfSpeech: 'verb',
-      kanji: '要ります',
-      romaji: 'irimasu',
       meaning: {
         en: 'to need, to require (ビザが～: need a visa)',
         vi: 'cần (ビザが～: cần visa)'
-      },
-      ruby: [{ base: '要', reading: 'い' }]
+      }
     },
     {
-      kana: 'しらべます',
+      word: '{調|しら}べます',
       partOfSpeech: 'verb',
-      kanji: '調べます',
-      romaji: 'shirabemasu',
-      meaning: { en: 'to look into, to check, to investigate', vi: 'tìm hiểu, kiểm tra, điều tra' },
-      ruby: [{ base: '調', reading: 'しら' }]
+      meaning: { en: 'to look into, to check, to investigate', vi: 'tìm hiểu, kiểm tra, điều tra' }
     },
     {
-      kana: 'なおします',
+      word: '{直|なお}します',
       partOfSpeech: 'verb',
-      kanji: '直します',
-      romaji: 'naoshimasu',
-      meaning: { en: 'to repair, to fix', vi: 'sửa chữa, tu sửa' },
-      ruby: [{ base: '直', reading: 'なお' }]
+      meaning: { en: 'to repair, to fix', vi: 'sửa chữa, tu sửa' }
     },
     {
-      kana: 'しゅうりします',
+      word: '{修|しゅう}{理|り}します',
       partOfSpeech: 'verb',
-      kanji: '修理します',
-      romaji: 'shūri shimasu',
-      meaning: { en: 'to repair', vi: 'sửa chữa' },
-      ruby: [
-        { base: '修', reading: 'しゅう' },
-        { base: '理', reading: 'り' }
-      ]
+      meaning: { en: 'to repair', vi: 'sửa chữa' }
     },
     {
-      kana: 'でんわします',
+      word: '{電|でん}{話|わ}します',
       partOfSpeech: 'verb',
-      kanji: '電話します',
-      romaji: 'denwa shimasu',
-      meaning: { en: 'to telephone, to call', vi: 'gọi điện' },
-      ruby: [
-        { base: '電', reading: 'でん' },
-        { base: '話', reading: 'わ' }
-      ]
+      meaning: { en: 'to telephone, to call', vi: 'gọi điện' }
     },
     {
-      kana: 'ぼく',
+      word: '{僕|ぼく}',
       partOfSpeech: 'pronoun',
-      kanji: '僕',
-      romaji: 'boku',
-      meaning: { en: 'I (informal, used by men)', vi: 'tôi (thân mật, nam giới)' },
-      ruby: [{ base: '僕', reading: 'ぼく' }]
+      meaning: { en: 'I (informal, used by men)', vi: 'tôi (thân mật, nam giới)' }
     },
     {
-      kana: 'きみ',
+      word: '{君|きみ}',
       partOfSpeech: 'pronoun',
-      kanji: '君',
-      romaji: 'kimi',
-      meaning: { en: 'you (informal, often used by men)', vi: 'cậu/bạn (thân mật)' },
-      ruby: [{ base: '君', reading: 'きみ' }]
+      meaning: { en: 'you (informal, often used by men)', vi: 'cậu/bạn (thân mật)' }
     },
     {
-      kana: '～くん',
+      word: '～{君|くん}',
       partOfSpeech: 'suffix',
-      kanji: '～君',
-      romaji: '~kun',
-      meaning: { en: 'Mr. (informal suffix for boys/men)', vi: 'anh (hậu tố thân mật cho nam)' },
-      ruby: [{ base: '君', reading: 'くん' }]
+      meaning: { en: 'Mr. (informal suffix for boys/men)', vi: 'anh (hậu tố thân mật cho nam)' }
     },
     {
-      kana: 'うん',
+      word: 'うん',
       partOfSpeech: 'interjection',
-      romaji: 'un',
       meaning: { en: 'yes (informal)', vi: 'ừ, vâng (thân mật)' }
     },
     {
-      kana: 'ううん',
+      word: 'ううん',
       partOfSpeech: 'interjection',
-      romaji: 'ūn',
       meaning: { en: 'no (informal)', vi: 'không (thân mật)' }
     },
     {
-      kana: 'サラリーマン',
+      word: 'サラリーマン',
       partOfSpeech: 'noun',
-      romaji: 'sararīman',
       meaning: {
         en: 'salaried worker, company employee',
         vi: 'salaryman - người làm công ăn lương (thường ở công ty)'
       }
     },
     {
-      kana: 'ことば',
+      word: '{言|こと}{葉|ば}',
       partOfSpeech: 'noun',
-      kanji: '言葉',
-      romaji: 'kotoba',
-      meaning: { en: 'word, language', vi: 'từ ngữ, ngôn ngữ' },
-      ruby: [
-        { base: '言', reading: 'こと' },
-        { base: '葉', reading: 'ば' }
-      ]
+      meaning: { en: 'word, language', vi: 'từ ngữ, ngôn ngữ' }
     },
     {
-      kana: 'ぶっか',
+      word: '{物|ぶっ}{価|か}',
       partOfSpeech: 'noun',
-      kanji: '物価',
-      romaji: 'bukka',
-      meaning: { en: 'prices, cost of living', vi: 'giá cả, mức giá' },
-      ruby: [
-        { base: '物', reading: 'ぶっ' },
-        { base: '価', reading: 'か' }
-      ]
+      meaning: { en: 'prices, cost of living', vi: 'giá cả, mức giá' }
     },
     {
-      kana: 'きもの',
+      word: '{着|き}{物|もの}',
       partOfSpeech: 'noun',
-      kanji: '着物',
-      romaji: 'kimono',
-      meaning: { en: 'kimono', vi: 'kimono' },
-      ruby: [
-        { base: '着', reading: 'き' },
-        { base: '物', reading: 'もの' }
-      ]
+      meaning: { en: 'kimono', vi: 'kimono' }
     },
     {
-      kana: 'ビザ',
+      word: 'ビザ',
       partOfSpeech: 'noun',
-      romaji: 'biza',
       meaning: { en: 'visa', vi: 'visa' }
     },
     {
-      kana: 'はじめ',
+      word: '{初|はじ}め',
       partOfSpeech: 'noun',
-      kanji: '初め',
-      romaji: 'hajime',
-      meaning: { en: 'the beginning', vi: 'phần đầu, lúc đầu' },
-      ruby: [{ base: '初', reading: 'はじ' }]
+      meaning: { en: 'the beginning', vi: 'phần đầu, lúc đầu' }
     },
     {
-      kana: 'おわり',
+      word: '{終|お}わり',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      kanji: '終わり',
-      romaji: 'owari',
-      meaning: { en: 'the end', vi: 'kết thúc, phần cuối' },
-      ruby: [{ base: '終', reading: 'お' }]
+      meaning: { en: 'the end', vi: 'kết thúc, phần cuối' }
     },
     {
-      kana: 'こっち',
+      word: 'こっち',
       partOfSpeech: 'pronoun',
-      romaji: 'kocchi',
       meaning: { en: 'this way, here (informal)', vi: 'phía này, đằng này (thân mật)' }
     },
     {
-      kana: 'そっち',
+      word: 'そっち',
       partOfSpeech: 'pronoun',
-      romaji: 'socchi',
       meaning: { en: 'that way, there (informal)', vi: 'phía đó, đằng đó (thân mật)' }
     },
     {
-      kana: 'あっち',
+      word: 'あっち',
       partOfSpeech: 'pronoun',
-      romaji: 'acchi',
       meaning: { en: 'that way over there (informal)', vi: 'phía kia, đằng kia (thân mật)' }
     },
     {
-      kana: 'どっち',
+      word: 'どっち',
       partOfSpeech: 'pronoun',
-      romaji: 'docchi',
       meaning: { en: 'which way, which one (informal)', vi: 'phía nào, cái nào (thân mật)' }
     },
     {
-      kana: 'このあいだ',
+      word: 'この{間|あいだ}',
       partOfSpeech: 'noun',
-      kanji: 'この間',
-      romaji: 'kono aida',
-      meaning: { en: 'the other day', vi: 'hôm nọ, hôm trước' },
-      ruby: [{ base: '間', reading: 'あいだ' }]
+      meaning: { en: 'the other day', vi: 'hôm nọ, hôm trước' }
     },
     {
-      kana: 'みんなで',
+      word: 'みんなで',
       partOfSpeech: 'adverb',
-      romaji: 'minna de',
       meaning: { en: 'all together', vi: 'cùng nhau, tất cả cùng' }
     },
     {
-      kana: '～けど',
+      word: '～けど',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: { en: 'conjunction', vi: 'conjunction' },
-      romaji: '~kedo',
       meaning: {
         en: 'but, though (informal, joins contrasting clauses)',
         vi: 'nhưng mà (cách nói thân mật, nối hai ý trái ngược)'
@@ -214,48 +147,35 @@ export const n5Lesson20: Lesson = {
   ],
   phrases: [
     {
-      kana: 'くにへ かえるの？',
+      word: '{国|くに}へ {帰|かえ}るの？',
       partOfSpeech: 'expression',
-      kanji: '国へ 帰るの？',
-      romaji: 'Kuni e kaeru no?',
-      meaning: { en: 'Are you going back to your country?', vi: 'Về nước à?' },
-      ruby: [
-        { base: '国', reading: 'くに' },
-        { base: '帰', reading: 'かえ' }
-      ]
+      meaning: { en: 'Are you going back to your country?', vi: 'Về nước à?' }
     },
     {
-      kana: 'どうするの？',
+      word: 'どうするの？',
       partOfSpeech: 'expression',
-      romaji: 'Dō suru no?',
       meaning: { en: 'What will you do?', vi: 'Làm sao đây? / Sao?' }
     },
     {
-      kana: 'どうしようかな。',
+      word: 'どうしようかな。',
       partOfSpeech: 'expression',
-      romaji: 'Dō shiyō kana.',
       meaning: { en: 'What shall I do?', vi: 'Làm gì bây giờ nhỉ?' }
     },
     {
-      kana: 'よかったら',
+      word: 'よかったら',
       partOfSpeech: 'expression',
-      romaji: 'yokattara',
       meaning: { en: 'if you like', vi: 'nếu anh/chị thích thì' }
     },
     {
-      kana: 'いろいろ',
+      word: 'いろいろ',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { vi: 'noun' },
-      romaji: 'iroiro',
       meaning: { en: 'various, various things', vi: 'nhiều thứ, đủ thứ' }
     },
     {
-      kana: 'おなかが いっぱい です。',
+      word: 'お{腹|なか}が いっぱい です。',
       partOfSpeech: 'expression',
-      kanji: 'お腹が いっぱい です。',
-      romaji: 'Onaka ga ippai desu.',
-      meaning: { en: 'I am full.', vi: 'No bụng rồi.' },
-      ruby: [{ base: '腹', reading: 'なか' }]
+      meaning: { en: 'I am full.', vi: 'No bụng rồi.' }
     }
   ],
   conversation: [
@@ -269,41 +189,26 @@ export const n5Lesson20: Lesson = {
       lines: [
         {
           speakerId: 'tanaka',
-          jp: 'ミラーくん、国 帰るの？',
-          romaji: 'Mirā-kun, kuni kaeru no?',
-          meaning: { en: 'Miller, are you going back home?', vi: 'Miller, về nước à?' },
-          ruby: [
-            { base: '国', reading: 'くに' },
-            { base: '帰', reading: 'かえ' }
-          ]
+          ja: 'ミラーくん、{国|くに} {帰|かえ}るの？',
+          meaning: { en: 'Miller, are you going back home?', vi: 'Miller, về nước à?' }
         },
         {
           speakerId: 'miller',
-          jp: 'うん。来月 帰る。',
-          romaji: 'Un. Raigetsu kaeru.',
-          meaning: { en: 'Yeah. I am going back next month.', vi: 'Ừ. Tháng sau về.' },
-          ruby: [
-            { base: '来', reading: 'らい' },
-            { base: '月', reading: 'げつ' },
-            { base: '帰', reading: 'かえ' }
-          ]
+          ja: 'うん。{来|らい}{月|げつ} {帰|かえ}る。',
+          meaning: { en: 'Yeah. I am going back next month.', vi: 'Ừ. Tháng sau về.' }
         },
         {
           speakerId: 'tanaka',
-          jp: 'ビザ 要る？',
-          romaji: 'Biza iru?',
-          meaning: { en: 'Do you need a visa?', vi: 'Cần visa không?' },
-          ruby: [{ base: '要', reading: 'い' }]
+          ja: 'ビザ {要|い}る？',
+          meaning: { en: 'Do you need a visa?', vi: 'Cần visa không?' }
         },
         {
           speakerId: 'miller',
-          jp: 'ううん、要らない。パスポート あれば いい。',
-          romaji: 'Ūn, iranai. Pasupōto areba ii.',
+          ja: 'ううん、{要|い}らない。パスポート あれば いい。',
           meaning: {
             en: 'No, I do not need one. A passport is enough.',
             vi: 'Không, không cần. Có hộ chiếu là được.'
-          },
-          ruby: [{ base: '要', reading: 'い' }]
+          }
         }
       ]
     },
@@ -317,46 +222,32 @@ export const n5Lesson20: Lesson = {
       lines: [
         {
           speakerId: 'kim',
-          jp: 'この ラーメン、ちょっと 辛いけど、おいしいね。',
-          romaji: 'Kono rāmen, chotto karai kedo, oishii ne.',
+          ja: 'この ラーメン、ちょっと {辛|から}いけど、おいしいね。',
           meaning: {
             en: 'This ramen is a bit spicy, but it is delicious.',
             vi: 'Mì ramen này hơi cay nhưng ngon nhỉ.'
-          },
-          ruby: [{ base: '辛', reading: 'から' }]
+          }
         },
         {
           speakerId: 'sato',
-          jp: 'うん。物価 高いけど、食べ物は おいしいよ。',
-          romaji: 'Un. Bukka takai kedo, tabemono wa oishii yo.',
+          ja: 'うん。{物|ぶっ}{価|か} {高|たか}いけど、{食|た}べ{物|もの}は おいしいよ。',
           meaning: {
             en: 'Yeah. Prices are high, but the food is good.',
             vi: 'Ừ. Giá cả cao nhưng đồ ăn ngon.'
-          },
-          ruby: [
-            { base: '物', reading: 'ぶっ' },
-            { base: '価', reading: 'か' },
-            { base: '高', reading: 'たか' },
-            { base: '食', reading: 'た' },
-            { base: '物', reading: 'もの' }
-          ]
+          }
         },
         {
           speakerId: 'kim',
-          jp: 'もう お腹 いっぱい。どうしようかな。',
-          romaji: 'Mō onaka ippai. Dō shiyō kana.',
+          ja: 'もう お{腹|なか} いっぱい。どうしようかな。',
           meaning: {
             en: 'I am already full. What shall I do?',
             vi: 'No bụng rồi. Làm sao bây giờ nhỉ.'
-          },
-          ruby: [{ base: '腹', reading: 'なか' }]
+          }
         },
         {
           speakerId: 'sato',
-          jp: 'よかったら、デザート 食べない？',
-          romaji: 'Yokattara, dezāto tabenai?',
-          meaning: { en: 'If you like, want some dessert?', vi: 'Nếu muốn, ăn tráng miệng không?' },
-          ruby: [{ base: '食', reading: 'た' }]
+          ja: 'よかったら、デザート {食|た}べない？',
+          meaning: { en: 'If you like, want some dessert?', vi: 'Nếu muốn, ăn tráng miệng không?' }
         }
       ]
     }
@@ -366,75 +257,60 @@ export const n5Lesson20: Lesson = {
       pattern: 'Plain forms (V / Adj / N だ)',
       flashcardSentences: [
         {
-          jp: 'あした 暇？',
-          romaji: 'Ashita hima?',
+          ja: 'あした {暇|ひま}？',
           meaning: {
             en: 'Are you free tomorrow? (casual)',
             vi: 'Mai rảnh không? (nói thân mật)'
-          },
-          ruby: [{ base: '暇', reading: 'ひま' }]
+          }
         },
         {
-          jp: 'あした 来る？',
-          romaji: 'Ashita kuru?',
+          ja: 'あした {来|く}る？',
           meaning: {
             en: 'Are you coming tomorrow? (casual)',
             vi: 'Mai cậu có đến không? (nói thân mật)'
-          },
-          ruby: [{ base: '来', reading: 'く' }]
+          }
         },
         {
-          jp: 'その 本、おもしろい？',
-          romaji: 'Sono hon, omoshiroi?',
+          ja: 'その {本|ほん}、おもしろい？',
           meaning: {
             en: 'Is that book interesting? (casual)',
             vi: 'Cuốn sách đó hay không? (nói thân mật)'
-          },
-          ruby: [{ base: '本', reading: 'ほん' }]
+          }
         },
         {
-          jp: 'うん、暇だよ。',
-          romaji: 'Un, hima da yo.',
+          ja: 'うん、{暇|ひま}だよ。',
           meaning: {
             en: 'Yeah, I\'m free. (answer to "Are you free tomorrow?", casual)',
             vi: 'Ừ, rảnh. (trả lời câu "Mai rảnh không?", nói thân mật)'
-          },
-          ruby: [{ base: '暇', reading: 'ひま' }]
+          }
         },
         {
-          jp: 'うん、行く。',
-          romaji: 'Un, iku.',
+          ja: 'うん、{行|い}く。',
           meaning: {
             en: 'Yeah, I\'ll go. (answer to "Are you coming tomorrow?", casual)',
             vi: 'Ừ, tớ sẽ đi. (trả lời câu "Mai cậu có đến không?", nói thân mật)'
-          },
-          ruby: [{ base: '行', reading: 'い' }]
+          }
         },
         {
-          jp: 'ううん、あまり おもしろくない。',
-          romaji: 'Uun, amari omoshirokunai.',
+          ja: 'ううん、あまり おもしろくない。',
           meaning: {
             en: 'No, not very. (answer to "Is that book interesting?", casual)',
             vi: 'Không, không hay lắm. (trả lời câu "Cuốn sách đó hay không?", nói thân mật)'
           }
         },
         {
-          jp: 'きのう どこか 行った？',
-          romaji: 'Kinō dokoka itta?',
+          ja: 'きのう どこか {行|い}った？',
           meaning: {
             en: 'Did you go anywhere yesterday? (casual)',
             vi: 'Hôm qua cậu có đi đâu không? (nói thân mật)'
-          },
-          ruby: [{ base: '行', reading: 'い' }]
+          }
         },
         {
-          jp: 'ううん、どこも 行かなかった。',
-          romaji: 'Uun, doko mo ikanakatta.',
+          ja: 'ううん、どこも {行|い}かなかった。',
           meaning: {
             en: 'No, I didn\'t go anywhere. (answer to "Did you go anywhere yesterday?", casual)',
             vi: 'Không, tớ không đi đâu cả. (trả lời câu "Hôm qua cậu có đi đâu không?", nói thân mật)'
-          },
-          ruby: [{ base: '行', reading: 'い' }]
+          }
         }
       ],
       highlights: ['plain'],
@@ -450,23 +326,23 @@ export const n5Lesson20: Lesson = {
           rows: [
             {
               label: { en: 'Affirmative', vi: 'Khẳng định' },
-              polite: { jp: '書きます', ruby: [{ base: '書', reading: 'か' }] },
-              plain: { jp: '書く', ruby: [{ base: '書', reading: 'か' }] }
+              polite: { ja: '{書|か}きます' },
+              plain: { ja: '{書|か}く' }
             },
             {
               label: { en: 'Negative', vi: 'Phủ định' },
-              polite: { jp: '書きません', ruby: [{ base: '書', reading: 'か' }] },
-              plain: { jp: '書かない', ruby: [{ base: '書', reading: 'か' }] }
+              polite: { ja: '{書|か}きません' },
+              plain: { ja: '{書|か}かない' }
             },
             {
               label: { en: 'Past', vi: 'Quá khứ' },
-              polite: { jp: '書きました', ruby: [{ base: '書', reading: 'か' }] },
-              plain: { jp: '書いた', ruby: [{ base: '書', reading: 'か' }] }
+              polite: { ja: '{書|か}きました' },
+              plain: { ja: '{書|か}いた' }
             },
             {
               label: { en: 'Past negative', vi: 'Quá khứ phủ định' },
-              polite: { jp: '書きませんでした', ruby: [{ base: '書', reading: 'か' }] },
-              plain: { jp: '書かなかった', ruby: [{ base: '書', reading: 'か' }] }
+              polite: { ja: '{書|か}きませんでした' },
+              plain: { ja: '{書|か}かなかった' }
             }
           ]
         },
@@ -479,23 +355,23 @@ export const n5Lesson20: Lesson = {
           rows: [
             {
               label: { en: 'Affirmative', vi: 'Khẳng định' },
-              polite: { jp: '高いです', ruby: [{ base: '高', reading: 'たか' }] },
-              plain: { jp: '高い', ruby: [{ base: '高', reading: 'たか' }] }
+              polite: { ja: '{高|たか}いです' },
+              plain: { ja: '{高|たか}い' }
             },
             {
               label: { en: 'Negative', vi: 'Phủ định' },
-              polite: { jp: '高くないです', ruby: [{ base: '高', reading: 'たか' }] },
-              plain: { jp: '高くない', ruby: [{ base: '高', reading: 'たか' }] }
+              polite: { ja: '{高|たか}くないです' },
+              plain: { ja: '{高|たか}くない' }
             },
             {
               label: { en: 'Past', vi: 'Quá khứ' },
-              polite: { jp: '高かったです', ruby: [{ base: '高', reading: 'たか' }] },
-              plain: { jp: '高かった', ruby: [{ base: '高', reading: 'たか' }] }
+              polite: { ja: '{高|たか}かったです' },
+              plain: { ja: '{高|たか}かった' }
             },
             {
               label: { en: 'Past negative', vi: 'Quá khứ phủ định' },
-              polite: { jp: '高くなかったです', ruby: [{ base: '高', reading: 'たか' }] },
-              plain: { jp: '高くなかった', ruby: [{ base: '高', reading: 'たか' }] }
+              polite: { ja: '{高|たか}くなかったです' },
+              plain: { ja: '{高|たか}くなかった' }
             }
           ]
         },
@@ -508,23 +384,23 @@ export const n5Lesson20: Lesson = {
           rows: [
             {
               label: { en: 'Affirmative', vi: 'Khẳng định' },
-              polite: { jp: '暇です', ruby: [{ base: '暇', reading: 'ひま' }] },
-              plain: { jp: '暇だ', ruby: [{ base: '暇', reading: 'ひま' }] }
+              polite: { ja: '{暇|ひま}です' },
+              plain: { ja: '{暇|ひま}だ' }
             },
             {
               label: { en: 'Negative', vi: 'Phủ định' },
-              polite: { jp: '暇じゃありません', ruby: [{ base: '暇', reading: 'ひま' }] },
-              plain: { jp: '暇じゃない', ruby: [{ base: '暇', reading: 'ひま' }] }
+              polite: { ja: '{暇|ひま}じゃありません' },
+              plain: { ja: '{暇|ひま}じゃない' }
             },
             {
               label: { en: 'Past', vi: 'Quá khứ' },
-              polite: { jp: '暇でした', ruby: [{ base: '暇', reading: 'ひま' }] },
-              plain: { jp: '暇だった', ruby: [{ base: '暇', reading: 'ひま' }] }
+              polite: { ja: '{暇|ひま}でした' },
+              plain: { ja: '{暇|ひま}だった' }
             },
             {
               label: { en: 'Past negative', vi: 'Quá khứ phủ định' },
-              polite: { jp: '暇じゃありませんでした', ruby: [{ base: '暇', reading: 'ひま' }] },
-              plain: { jp: '暇じゃなかった', ruby: [{ base: '暇', reading: 'ひま' }] }
+              polite: { ja: '{暇|ひま}じゃありませんでした' },
+              plain: { ja: '{暇|ひま}じゃなかった' }
             }
           ]
         },
@@ -538,69 +414,37 @@ export const n5Lesson20: Lesson = {
             {
               label: { en: 'Affirmative', vi: 'Khẳng định' },
               polite: {
-                jp: '学生です',
-                ruby: [
-                  { base: '学', reading: 'がく' },
-                  { base: '生', reading: 'せい' }
-                ]
+                ja: '{学|がく}{生|せい}です'
               },
               plain: {
-                jp: '学生だ',
-                ruby: [
-                  { base: '学', reading: 'がく' },
-                  { base: '生', reading: 'せい' }
-                ]
+                ja: '{学|がく}{生|せい}だ'
               }
             },
             {
               label: { en: 'Negative', vi: 'Phủ định' },
               polite: {
-                jp: '学生じゃありません',
-                ruby: [
-                  { base: '学', reading: 'がく' },
-                  { base: '生', reading: 'せい' }
-                ]
+                ja: '{学|がく}{生|せい}じゃありません'
               },
               plain: {
-                jp: '学生じゃない',
-                ruby: [
-                  { base: '学', reading: 'がく' },
-                  { base: '生', reading: 'せい' }
-                ]
+                ja: '{学|がく}{生|せい}じゃない'
               }
             },
             {
               label: { en: 'Past', vi: 'Quá khứ' },
               polite: {
-                jp: '学生でした',
-                ruby: [
-                  { base: '学', reading: 'がく' },
-                  { base: '生', reading: 'せい' }
-                ]
+                ja: '{学|がく}{生|せい}でした'
               },
               plain: {
-                jp: '学生だった',
-                ruby: [
-                  { base: '学', reading: 'がく' },
-                  { base: '生', reading: 'せい' }
-                ]
+                ja: '{学|がく}{生|せい}だった'
               }
             },
             {
               label: { en: 'Past negative', vi: 'Quá khứ phủ định' },
               polite: {
-                jp: '学生じゃありませんでした',
-                ruby: [
-                  { base: '学', reading: 'がく' },
-                  { base: '生', reading: 'せい' }
-                ]
+                ja: '{学|がく}{生|せい}じゃありませんでした'
               },
               plain: {
-                jp: '学生じゃなかった',
-                ruby: [
-                  { base: '学', reading: 'がく' },
-                  { base: '生', reading: 'せい' }
-                ]
+                ja: '{学|がく}{生|せい}じゃなかった'
               }
             }
           ]
@@ -612,55 +456,41 @@ export const n5Lesson20: Lesson = {
       },
       examples: [
         {
-          jp: 'この りんご おいしいね。',
-          romaji: 'Kono ringo oishii ne.',
+          ja: 'この りんご おいしいね。',
           meaning: { en: 'This apple is delicious.', vi: 'Táo này ngon nhỉ.' }
         },
         {
-          jp: '僕は サラリーマンだ。',
-          romaji: 'Boku wa sararīman da.',
-          meaning: { en: "I'm a salaried worker.", vi: 'Tôi là người làm công ăn lương.' },
-          ruby: [{ base: '僕', reading: 'ぼく' }]
+          ja: '{僕|ぼく}は サラリーマンだ。',
+          meaning: { en: "I'm a salaried worker.", vi: 'Tôi là người làm công ăn lương.' }
         }
       ],
       answers: {
         explanation: {
-          en: 'A casual question has no か: just raise your voice at the end. With nouns and な-adjectives, drop だ as well (暇？). Casual answers use うん (yes) and ううん (no) with the plain form. With nouns and な-adjectives a bare だ sounds blunt, so drop it or add よ (うん、暇だよ).',
-          vi: 'Câu hỏi thân mật không thêm か, chỉ lên giọng ở cuối câu. Với danh từ và tính từ な thì bỏ luôn だ (暇？). Trả lời thân mật dùng うん (ừ) và ううん (không) kèm thể thường. Với danh từ và tính từ な, nói だ trơn nghe nặng, nên thường bỏ だ hoặc thêm よ (うん、暇だよ).'
+          en: 'A casual question has no か: just raise your voice at the end. With nouns and な-adjectives, drop だ as well ({暇|ひま}？). Casual answers use うん (yes) and ううん (no) with the plain form. With nouns and な-adjectives a bare だ sounds blunt, so drop it or add よ (うん、{暇|ひま}だよ).',
+          vi: 'Câu hỏi thân mật không thêm か, chỉ lên giọng ở cuối câu. Với danh từ và tính từ な thì bỏ luôn だ ({暇|ひま}？). Trả lời thân mật dùng うん (ừ) và ううん (không) kèm thể thường. Với danh từ và tính từ な, nói だ trơn nghe nặng, nên thường bỏ だ hoặc thêm よ (うん、{暇|ひま}だよ).'
         },
-        explanationRuby: [
-          { base: '暇', reading: 'ひま' },
-          { base: '暇', reading: 'ひま' }
-        ],
+
         examples: [
           {
-            jp: '今晩 暇？',
-            romaji: 'Konban hima?',
+            ja: '{今|こん}{晩|ばん} {暇|ひま}？',
             meaning: { en: 'Are you free tonight?', vi: 'Tối nay rảnh không?' },
-            ruby: [
-              { base: '今', reading: 'こん' },
-              { base: '晩', reading: 'ばん' },
-              { base: '暇', reading: 'ひま' }
-            ],
+
             dialogueGroup: 'qa-20-1-1'
           },
           {
-            jp: 'うん、暇だよ。',
-            romaji: 'Un, hima da yo.',
+            ja: 'うん、{暇|ひま}だよ。',
             meaning: { en: "Yeah, I'm free.", vi: 'Ừ, rảnh.' },
-            ruby: [{ base: '暇', reading: 'ひま' }],
+
             dialogueGroup: 'qa-20-1-1'
           },
           {
-            jp: 'その 本、おもしろい？',
-            romaji: 'Sono hon, omoshiroi?',
+            ja: 'その {本|ほん}、おもしろい？',
             meaning: { en: 'Is that book interesting?', vi: 'Cuốn sách đó hay không?' },
-            ruby: [{ base: '本', reading: 'ほん' }],
+
             dialogueGroup: 'qa-20-1-2'
           },
           {
-            jp: 'ううん、あまり おもしろくない。',
-            romaji: 'Uun, amari omoshirokunai.',
+            ja: 'ううん、あまり おもしろくない。',
             meaning: { en: 'No, not very.', vi: 'Không, không hay lắm.' },
             dialogueGroup: 'qa-20-1-2'
           }
@@ -671,17 +501,11 @@ export const n5Lesson20: Lesson = {
       pattern: 'Particle omission',
       flashcardSentences: [
         {
-          jp: 'お茶 飲む？',
-          romaji: 'Ocha nomu?',
-          meaning: { en: 'Want some tea? (casual)', vi: 'Uống trà không? (nói thân mật)' },
-          ruby: [
-            { base: '茶', reading: 'ちゃ' },
-            { base: '飲', reading: 'の' }
-          ]
+          ja: 'お{茶|ちゃ} {飲|の}む？',
+          meaning: { en: 'Want some tea? (casual)', vi: 'Uống trà không? (nói thân mật)' }
         },
         {
-          jp: 'そこに はさみ ある？',
-          romaji: 'Soko ni hasami aru?',
+          ja: 'そこに はさみ ある？',
           meaning: {
             en: 'Are there any scissors there? (casual)',
             vi: 'Ở đó có cái kéo không? (nói thân mật)'
@@ -696,60 +520,38 @@ export const n5Lesson20: Lesson = {
       },
       examples: [
         {
-          jp: 'お茶 飲む？',
-          display: 'お茶〔を〕 飲む？',
-          romaji: 'Ocha nomu?',
-          meaning: { en: 'Want some tea?', vi: 'Uống trà không?' },
-          ruby: [
-            { base: '茶', reading: 'ちゃ' },
-            { base: '飲', reading: 'の' }
-          ]
+          ja: 'お{茶|ちゃ} {飲|の}む？',
+          display: 'お{茶|ちゃ}〔を〕 {飲|の}む？',
+          meaning: { en: 'Want some tea?', vi: 'Uống trà không?' }
         },
         {
-          jp: 'どっち 行く？',
-          display: 'どっち〔へ〕 行く？',
-          romaji: 'Docchi iku?',
-          meaning: { en: 'Which way are we going?', vi: 'Đi phía nào?' },
-          ruby: [{ base: '行', reading: 'い' }]
+          ja: 'どっち {行|い}く？',
+          display: 'どっち〔へ〕 {行|い}く？',
+          meaning: { en: 'Which way are we going?', vi: 'Đi phía nào?' }
         },
         {
-          jp: 'あした 京都 行かない？',
-          display: 'あした 京都〔へ〕 行かない？',
-          romaji: 'Ashita Kyōto ikanai?',
+          ja: 'あした {京|きょう}{都|と} {行|い}かない？',
+          display: 'あした {京|きょう}{都|と}〔へ〕 {行|い}かない？',
           meaning: {
             en: 'Do you want to go to Kyoto tomorrow?',
             vi: 'Mai đi đến Kyoto với tớ không?'
-          },
-          ruby: [
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: 'そこに はさみ ある？',
+          ja: 'そこに はさみ ある？',
           display: 'そこ《に》 はさみ〔が〕 ある？',
-          romaji: 'Soko ni hasami aru?',
           meaning: {
             en: 'Are there any scissors there?',
             vi: 'Ở đó có cái kéo không?'
           }
         },
         {
-          jp: 'この 間、田中さんに 電話した？',
-          display: 'この 間、田中さん《に》 電話した？',
-          romaji: 'Kono aida, Tanaka-san ni denwa shita?',
+          ja: 'この {間|あいだ}、{田|た}{中|なか}さんに {電|でん}{話|わ}した？',
+          display: 'この {間|あいだ}、{田|た}{中|なか}さん《に》 {電|でん}{話|わ}した？',
           meaning: {
             en: 'Did you call Mr. Tanaka the other day?',
             vi: 'Hôm trước cậu gọi cho anh Tanaka chưa?'
-          },
-          ruby: [
-            { base: '間', reading: 'あいだ' },
-            { base: '田', reading: 'た' },
-            { base: '中', reading: 'なか' },
-            { base: '電', reading: 'でん' },
-            { base: '話', reading: 'わ' }
-          ]
+          }
         }
       ]
     },
@@ -757,18 +559,11 @@ export const n5Lesson20: Lesson = {
       pattern: 'Plain form ＋ けど',
       flashcardSentences: [
         {
-          jp: 'この 部屋は 狭いけど、明るい。',
-          romaji: 'Kono heya wa semai kedo, akarui.',
+          ja: 'この {部|へ}{屋|や}は {狭|せま}いけど、{明|あか}るい。',
           meaning: {
             en: 'This room is small, but bright. (casual)',
             vi: 'Phòng này chật nhưng sáng sủa. (nói thân mật)'
-          },
-          ruby: [
-            { base: '部', reading: 'へ' },
-            { base: '屋', reading: 'や' },
-            { base: '狭', reading: 'せま' },
-            { base: '明', reading: 'あか' }
-          ]
+          }
         }
       ],
       highlights: ['けど'],
@@ -777,25 +572,18 @@ export const n5Lesson20: Lesson = {
         en: 'けど links two clauses with contrast, like が in polite speech. Attach it to the plain form.',
         vi: 'けど nối hai vế với nghĩa tương phản, giống が khi nói lịch sự. Gắn với thể thân mật.'
       },
-      explanationRuby: [{ base: '辛', reading: 'から' }],
+
       examples: [
         {
-          jp: 'ちょっと 辛いけど、おいしい。',
-          romaji: 'Chotto karai kedo, oishii.',
+          ja: 'ちょっと {辛|から}いけど、おいしい。',
           meaning: {
             en: 'It is a bit spicy, but it is good.',
             vi: 'Hơi cay nhưng ngon.'
-          },
-          ruby: [{ base: '辛', reading: 'から' }]
+          }
         },
         {
-          jp: '忙しいけど、楽しい。',
-          romaji: 'Isogashii kedo, tanoshii.',
-          meaning: { en: 'I am busy, but it is fun.', vi: 'Bận nhưng vui.' },
-          ruby: [
-            { base: '忙', reading: 'いそが' },
-            { base: '楽', reading: 'たの' }
-          ]
+          ja: '{忙|いそが}しいけど、{楽|たの}しい。',
+          meaning: { en: 'I am busy, but it is fun.', vi: 'Bận nhưng vui.' }
         }
       ]
     },
@@ -803,84 +591,58 @@ export const n5Lesson20: Lesson = {
       pattern: 'V-て(い)る',
       flashcardSentences: [
         {
-          jp: '辞書、持ってる？',
-          romaji: 'Jisho, motteru?',
+          ja: '{辞|じ}{書|しょ}、{持|も}ってる？',
           meaning: {
             en: 'Do you have a dictionary? (casual)',
             vi: 'Cậu có từ điển không? (nói thân mật)'
-          },
-          ruby: [
-            { base: '辞', reading: 'じ' },
-            { base: '書', reading: 'しょ' },
-            { base: '持', reading: 'も' }
-          ]
+          }
         },
         {
-          jp: 'うん、持ってる。',
-          romaji: 'Un, motteru.',
+          ja: 'うん、{持|も}ってる。',
           meaning: {
             en: 'Yeah, I do. (answer to "Do you have a dictionary?", casual)',
             vi: 'Ừ, có. (trả lời câu "Cậu có từ điển không?", nói thân mật)'
-          },
-          ruby: [{ base: '持', reading: 'も' }]
+          }
         },
         {
-          jp: 'ううん、持ってない。',
-          romaji: 'Uun, mottenai.',
+          ja: 'ううん、{持|も}ってない。',
           meaning: {
             en: 'No, I don\'t. (answer to "Do you have a dictionary?", casual)',
             vi: 'Không, tớ không có. (trả lời câu "Cậu có từ điển không?", nói thân mật)'
-          },
-          ruby: [{ base: '持', reading: 'も' }]
+          }
         },
         {
-          jp: '今 何 してる？',
-          romaji: 'Ima nani shiteru?',
+          ja: '{今|いま} {何|なに} してる？',
           meaning: {
             en: 'What are you doing now? (casual)',
             vi: 'Giờ cậu đang làm gì đấy? (nói thân mật)'
-          },
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '何', reading: 'なに' }
-          ]
+          }
         }
       ],
       answers: {
         examples: [
           {
-            jp: '辞書、持ってる？',
-            romaji: 'Jisho, motteru?',
+            ja: '{辞|じ}{書|しょ}、{持|も}ってる？',
             meaning: { en: 'Do you have a dictionary?', vi: 'Cậu có từ điển không?' },
-            ruby: [
-              { base: '辞', reading: 'じ' },
-              { base: '書', reading: 'しょ' },
-              { base: '持', reading: 'も' }
-            ],
+
             dialogueGroup: 'jisho'
           },
           {
-            jp: 'ううん、持ってない。',
-            romaji: 'Uun, mottenai.',
+            ja: 'ううん、{持|も}ってない。',
             meaning: { en: "No, I don't.", vi: 'Không, tớ không có.' },
-            ruby: [{ base: '持', reading: 'も' }],
+
             dialogueGroup: 'jisho'
           },
           {
-            jp: '今 何 してる？',
-            romaji: 'Ima nani shiteru?',
+            ja: '{今|いま} {何|なに} してる？',
             meaning: { en: 'What are you doing now?', vi: 'Giờ cậu đang làm gì đấy?' },
-            ruby: [
-              { base: '今', reading: 'いま' },
-              { base: '何', reading: 'なに' }
-            ],
+
             dialogueGroup: 'now'
           },
           {
-            jp: 'テレビ 見てる。',
-            romaji: 'Terebi miteru.',
+            ja: 'テレビ {見|み}てる。',
             meaning: { en: "I'm watching TV.", vi: 'Tớ đang xem tivi.' },
-            ruby: [{ base: '見', reading: 'み' }],
+
             dialogueGroup: 'now'
           }
         ],
@@ -889,34 +651,18 @@ export const n5Lesson20: Lesson = {
       highlights: ['てる', 'てない'],
       title: { en: 'Dropping い in V-ている', vi: 'Lược い trong V-ている' },
       explanation: {
-        en: 'In casual speech the い in V-ている is often dropped: 持っている → 持ってる, 持っていない → 持ってない.',
-        vi: 'Khi nói thân mật, い trong V-ている thường được lược: 持っている → 持ってる, 持っていない → 持ってない.'
+        en: 'In casual speech the い in V-ている is often dropped: {持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない.',
+        vi: 'Khi nói thân mật, い trong V-ている thường được lược: {持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない.'
       },
-      explanationRuby: [
-        { base: '持', reading: 'も' },
-        { base: '持', reading: 'も' },
-        { base: '持', reading: 'も' },
-        { base: '持', reading: 'も' }
-      ],
+
       examples: [
         {
-          jp: '雨、降ってる。',
-          romaji: 'Ame, futteru.',
-          meaning: { en: "It's raining.", vi: 'Trời đang mưa.' },
-          ruby: [
-            { base: '雨', reading: 'あめ' },
-            { base: '降', reading: 'ふ' }
-          ]
+          ja: '{雨|あめ}、{降|ふ}ってる。',
+          meaning: { en: "It's raining.", vi: 'Trời đang mưa.' }
         },
         {
-          jp: 'ミラーさんは 東京に 住んでる。',
-          romaji: 'Mirā-san wa Tōkyō ni sunderu.',
-          meaning: { en: 'Mr. Miller lives in Tokyo.', vi: 'Anh Miller sống ở Tokyo.' },
-          ruby: [
-            { base: '東', reading: 'とう' },
-            { base: '京', reading: 'きょう' },
-            { base: '住', reading: 'す' }
-          ]
+          ja: 'ミラーさんは {東|とう}{京|きょう}に {住|す}んでる。',
+          meaning: { en: 'Mr. Miller lives in Tokyo.', vi: 'Anh Miller sống ở Tokyo.' }
         }
       ]
     }
@@ -925,86 +671,50 @@ export const n5Lesson20: Lesson = {
     {
       id: 'reading-lesson20-casual',
       title: { en: 'Talking with a friend', vi: 'Nói chuyện với bạn' },
-      titleJp: '友達と 話す',
-      titleRuby: [
-        { base: '友', reading: 'とも' },
-        { base: '達', reading: 'だち' },
-        { base: '話', reading: 'はな' }
-      ],
+      titleJa: '{友|とも}{達|だち}と {話|はな}す',
+
       lines: [
         {
-          jp: '田中くんは ミラーくんに 「国 帰るの？」 と 聞きました。',
-          romaji: 'Tanaka-kun wa Mirā-kun ni "Kuni kaeru no?" to kikimashita.',
+          ja: '{田|た}{中|なか}くんは ミラーくんに 「{国|くに} {帰|かえ}るの？」 と {聞|き}きました。',
           meaning: {
             en: 'Tanaka asked Miller, "Are you going home?"',
             vi: 'Tanaka hỏi Miller: "Về nước à?"'
-          },
-          ruby: [
-            { base: '田', reading: 'た' },
-            { base: '中', reading: 'なか' },
-            { base: '国', reading: 'くに' },
-            { base: '帰', reading: 'かえ' },
-            { base: '聞', reading: 'き' }
-          ]
+          }
         },
         {
-          jp: 'ミラーさんは 「うん、来月 帰る。ビザ 要らないよ」 と 答えました。',
-          romaji: 'Mirā-san wa "Un, raigetsu kaeru. Biza iranai yo" to kotaemashita.',
+          ja: 'ミラーさんは 「うん、{来|らい}{月|げつ} {帰|かえ}る。ビザ {要|い}らないよ」 と {答|こた}えました。',
           meaning: {
             en: 'Miller answered, "Yeah, I go back next month. I do not need a visa."',
             vi: 'Miller trả lời: "Ừ, tháng sau về. Không cần visa đâu."'
-          },
-          ruby: [
-            { base: '来', reading: 'らい' },
-            { base: '月', reading: 'げつ' },
-            { base: '帰', reading: 'かえ' },
-            { base: '要', reading: 'い' },
-            { base: '答', reading: 'こた' }
-          ]
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'When will Miller go home?', vi: 'Miller về khi nào?' },
-          jp: 'ミラーさんは いつ 国へ 帰りますか。',
-          ruby: [
-            { base: '国', reading: 'くに' },
-            { base: '帰', reading: 'かえ' }
-          ],
+          ja: 'ミラーさんは いつ {国|くに}へ {帰|かえ}りますか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Next month', vi: 'Tháng sau' },
-              jp: '来月',
-              ruby: [
-                { base: '来', reading: 'らい' },
-                { base: '月', reading: 'げつ' }
-              ]
+              ja: '{来|らい}{月|げつ}'
             },
             {
               id: 'b',
               label: { en: 'This week', vi: 'Tuần này' },
-              jp: '今週',
-              ruby: [
-                { base: '今', reading: 'こん' },
-                { base: '週', reading: 'しゅう' }
-              ]
+              ja: '{今|こん}{週|しゅう}'
             },
             {
               id: 'c',
               label: { en: 'Next year', vi: 'Năm sau' },
-              jp: '来年',
-              ruby: [
-                { base: '来', reading: 'らい' },
-                { base: '年', reading: 'ねん' }
-              ]
+              ja: '{来|らい}{年|ねん}'
             },
             {
               id: 'd',
               label: { en: 'He is not going', vi: 'Không về' },
-              jp: '帰りません',
-              ruby: [{ base: '帰', reading: 'かえ' }]
+              ja: '{帰|かえ}りません'
             }
           ],
           correctId: 'a'
@@ -1012,18 +722,17 @@ export const n5Lesson20: Lesson = {
         {
           id: 'q2',
           question: { en: 'Does he need a visa?', vi: 'Anh ấy cần visa không?' },
-          jp: 'ビザは 要りますか。',
-          ruby: [{ base: '要', reading: 'い' }],
+          ja: 'ビザは {要|い}りますか。',
+
           choices: [
-            { id: 'a', label: { en: 'No', vi: 'Không' }, jp: 'いいえ' },
-            { id: 'b', label: { en: 'Yes', vi: 'Có' }, jp: 'はい' },
+            { id: 'a', label: { en: 'No', vi: 'Không' }, ja: 'いいえ' },
+            { id: 'b', label: { en: 'Yes', vi: 'Có' }, ja: 'はい' },
             {
               id: 'c',
               label: { en: 'Not said', vi: 'Không nói' },
-              jp: '書いて ありません',
-              ruby: [{ base: '書', reading: 'か' }]
+              ja: '{書|か}いて ありません'
             },
-            { id: 'd', label: { en: 'Maybe', vi: 'Có thể' }, jp: 'たぶん' }
+            { id: 'd', label: { en: 'Maybe', vi: 'Có thể' }, ja: 'たぶん' }
           ],
           correctId: 'a'
         }
@@ -1041,108 +750,76 @@ export const n5Lesson20: Lesson = {
       includeInQuiz: false,
       items: [
         {
-          kana: 'おにいちゃん',
+          word: 'お{兄|にい}ちゃん',
           partOfSpeech: 'noun',
-          kanji: 'お兄ちゃん',
-          romaji: 'oniichan',
           meaning: {
             en: 'big brother (what the whole family, parents too, calls the eldest son)',
             vi: 'anh (cả nhà, kể cả bố mẹ, gọi con trai lớn như vậy)'
-          },
-          ruby: [{ base: '兄', reading: 'にい' }]
+          }
         },
         {
-          kana: 'おねえちゃん',
+          word: 'お{姉|ねえ}ちゃん',
           partOfSpeech: 'noun',
-          kanji: 'お姉ちゃん',
-          romaji: 'oneechan',
           meaning: {
             en: 'big sister (what the whole family, parents too, calls the eldest daughter)',
             vi: 'chị (cả nhà, kể cả bố mẹ, gọi con gái lớn như vậy)'
-          },
-          ruby: [{ base: '姉', reading: 'ねえ' }]
+          }
         },
         {
-          kana: 'おかあさん',
+          word: 'お{母|かあ}さん',
           partOfSpeech: 'noun',
-          kanji: 'お母さん',
-          romaji: 'okaasan',
           meaning: {
             en: 'mom (how a husband calls his wife in front of the children)',
             vi: 'mẹ (chồng gọi vợ như vậy trước mặt con)'
-          },
-          ruby: [{ base: '母', reading: 'かあ' }]
+          }
         },
         {
-          kana: 'ママ',
+          word: 'ママ',
           partOfSpeech: 'noun',
-          romaji: 'mama',
           meaning: {
             en: 'mama (how a husband calls his wife in front of the children)',
             vi: 'mẹ, mama (chồng gọi vợ như vậy trước mặt con)'
           }
         },
         {
-          kana: 'おとうさん',
+          word: 'お{父|とう}さん',
           partOfSpeech: 'noun',
-          kanji: 'お父さん',
-          romaji: 'otousan',
           meaning: {
             en: 'dad (how a wife calls her husband in front of the children)',
             vi: 'bố (vợ gọi chồng như vậy trước mặt con)'
-          },
-          ruby: [{ base: '父', reading: 'とう' }]
+          }
         },
         {
-          kana: 'パパ',
+          word: 'パパ',
           partOfSpeech: 'noun',
-          romaji: 'papa',
           meaning: {
             en: 'papa (how a wife calls her husband in front of the children)',
             vi: 'bố, papa (vợ gọi chồng như vậy trước mặt con)'
           }
         },
         {
-          kana: 'ぶちょう',
+          word: '{部|ぶ}{長|ちょう}',
           partOfSpeech: 'noun',
-          kanji: '部長',
-          romaji: 'buchou',
           meaning: {
             en: 'department head (staff call their boss by title)',
             vi: 'trưởng phòng (cấp dưới gọi cấp trên bằng chức danh)'
-          },
-          ruby: [
-            { base: '部', reading: 'ぶ' },
-            { base: '長', reading: 'ちょう' }
-          ]
+          }
         },
         {
-          kana: 'おきゃくさま',
+          word: 'お{客|きゃく}{様|さま}',
           partOfSpeech: 'noun',
-          kanji: 'お客様',
-          romaji: 'okyakusama',
           meaning: {
             en: 'dear customer (how shop staff address a customer)',
             vi: 'quý khách (nhân viên bán hàng gọi khách)'
-          },
-          ruby: [
-            { base: '客', reading: 'きゃく' },
-            { base: '様', reading: 'さま' }
-          ]
+          }
         },
         {
-          kana: 'せんせい',
+          word: '{先|せん}{生|せい}',
           partOfSpeech: 'noun',
-          kanji: '先生',
-          romaji: 'sensei',
           meaning: {
             en: 'doctor (how a patient addresses a doctor)',
             vi: 'bác sĩ (bệnh nhân gọi bác sĩ như vậy)'
-          },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' }
-          ]
+          }
         }
       ]
     }

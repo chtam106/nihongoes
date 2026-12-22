@@ -14,305 +14,189 @@ export const n5Lesson13: Lesson = {
   },
   vocab: [
     {
-      kana: 'あそびます',
+      word: '{遊|あそ}びます',
       partOfSpeech: 'verb',
-      kanji: '遊びます',
-      romaji: 'asobimasu',
       meaning: {
         en: 'to play games or sports, have fun',
         vi: 'chơi trò chơi, chơi thể thao, đi chơi'
-      },
-      ruby: [{ base: '遊', reading: 'あそ' }]
+      }
     },
     {
-      kana: 'およぎます',
+      word: '{泳|およ}ぎます',
       partOfSpeech: 'verb',
-      kanji: '泳ぎます',
-      romaji: 'oyogimasu',
-      meaning: { en: 'to swim', vi: 'bơi' },
-      ruby: [{ base: '泳', reading: 'およ' }]
+      meaning: { en: 'to swim', vi: 'bơi' }
     },
     {
-      kana: 'むかえます',
+      word: '{迎|むか}えます',
       partOfSpeech: 'verb',
-      kanji: '迎えます',
-      romaji: 'mukaemasu',
-      meaning: { en: 'to pick up, to meet (someone arriving)', vi: 'đón (người)' },
-      ruby: [{ base: '迎', reading: 'むか' }]
+      meaning: { en: 'to pick up, to meet (someone arriving)', vi: 'đón (người)' }
     },
     {
-      kana: 'つかれます',
+      word: '{疲|つか}れます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: '疲れます',
-      romaji: 'tsukaremasu',
       meaning: {
         en: 'to get tired (state: つかれました)',
         vi: 'mệt (trạng thái: つかれました)'
-      },
-      ruby: [{ base: '疲', reading: 'つか' }]
+      }
     },
     {
-      kana: 'けっこんします',
+      word: '{結|けっ}{婚|こん}します',
       partOfSpeech: 'verb',
-      kanji: '結婚します',
-      romaji: 'kekkon shimasu',
-      meaning: { en: 'to get married', vi: 'kết hôn, lập gia đình, cưới' },
-      ruby: [
-        { base: '結', reading: 'けっ' },
-        { base: '婚', reading: 'こん' }
-      ]
+      meaning: { en: 'to get married', vi: 'kết hôn, lập gia đình, cưới' }
     },
     {
-      kana: 'かいものします',
+      word: '{買|か}い{物|もの}します',
       partOfSpeech: 'verb',
-      kanji: '買い物します',
-      romaji: 'kaimono shimasu',
-      meaning: { en: 'to shop', vi: 'mua sắm, mua hàng' },
-      ruby: [
-        { base: '買', reading: 'か' },
-        { base: '物', reading: 'もの' }
-      ]
+      meaning: { en: 'to shop', vi: 'mua sắm, mua hàng' }
     },
     {
-      kana: 'しょくじします',
+      word: '{食|しょく}{事|じ}します',
       partOfSpeech: 'verb',
-      kanji: '食事します',
-      romaji: 'shokuji shimasu',
-      meaning: { en: 'to have a meal', vi: 'ăn cơm, dùng bữa' },
-      ruby: [
-        { base: '食', reading: 'しょく' },
-        { base: '事', reading: 'じ' }
-      ]
+      meaning: { en: 'to have a meal', vi: 'ăn cơm, dùng bữa' }
     },
     {
-      kana: 'さんぽします',
+      word: '{散|さん}{歩|ぽ}します',
       partOfSpeech: 'verb',
-      kanji: '散歩します',
-      romaji: 'sanpo shimasu',
       meaning: {
         en: 'to take a walk (公園を～: walk in the park)',
         vi: 'đi dạo (公園を～: dạo ở công viên)'
-      },
-      ruby: [
-        { base: '散', reading: 'さん' },
-        { base: '歩', reading: 'ぽ' }
-      ]
+      }
     },
     {
-      kana: 'たいへん [な]',
+      word: '{大|たい}{変|へん} [な]',
       partOfSpeech: 'adjective',
-      kanji: '大変 [な]',
-      romaji: 'taihen [na]',
-      meaning: { en: 'tough, hard', vi: 'vất vả, khó khăn, khổ' },
-      ruby: [
-        { base: '大', reading: 'たい' },
-        { base: '変', reading: 'へん' }
-      ]
+      meaning: { en: 'tough, hard', vi: 'vất vả, khó khăn, khổ' }
     },
     {
-      kana: 'ほしい',
+      word: '{欲|ほ}しい',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { en: 'verb', vi: 'verb' },
-      kanji: '欲しい',
-      romaji: 'hoshii',
-      meaning: { en: 'to want (a thing)', vi: 'muốn có' },
-      ruby: [{ base: '欲', reading: 'ほ' }]
+      meaning: { en: 'to want (a thing)', vi: 'muốn có' }
     },
     {
-      kana: 'ひろい',
+      word: '{広|ひろ}い',
       partOfSpeech: 'adjective',
-      kanji: '広い',
-      romaji: 'hiroi',
-      meaning: { en: 'spacious, wide', vi: 'rộng' },
-      ruby: [{ base: '広', reading: 'ひろ' }]
+      meaning: { en: 'spacious, wide', vi: 'rộng' }
     },
     {
-      kana: 'せまい',
+      word: '{狭|せま}い',
       partOfSpeech: 'adjective',
-      kanji: '狭い',
-      romaji: 'semai',
-      meaning: { en: 'narrow, cramped', vi: 'chật, hẹp' },
-      ruby: [{ base: '狭', reading: 'せま' }]
+      meaning: { en: 'narrow, cramped', vi: 'chật, hẹp' }
     },
     {
-      kana: 'プール',
+      word: 'プール',
       partOfSpeech: 'noun',
-      romaji: 'pūru',
       meaning: { en: 'swimming pool', vi: 'pool - bể bơi' }
     },
     {
-      kana: 'かわ',
+      word: '{川|かわ}',
       partOfSpeech: 'noun',
-      kanji: '川',
-      romaji: 'kawa',
-      meaning: { en: 'river', vi: 'sông' },
-      ruby: [{ base: '川', reading: 'かわ' }]
+      meaning: { en: 'river', vi: 'sông' }
     },
     {
-      kana: 'びじゅつ',
+      word: '{美|び}{術|じゅつ}',
       partOfSpeech: 'noun',
-      kanji: '美術',
-      romaji: 'bijutsu',
-      meaning: { en: 'fine arts', vi: 'mỹ thuật' },
-      ruby: [
-        { base: '美', reading: 'び' },
-        { base: '術', reading: 'じゅつ' }
-      ]
+      meaning: { en: 'fine arts', vi: 'mỹ thuật' }
     },
     {
-      kana: 'つり',
+      word: '{釣|つ}り',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      kanji: '釣り',
-      romaji: 'tsuri',
-      meaning: { en: 'fishing (～を します: go fishing)', vi: 'câu cá (～を します: đi câu)' },
-      ruby: [{ base: '釣', reading: 'つ' }]
+      meaning: { en: 'fishing (～を します: go fishing)', vi: 'câu cá (～を します: đi câu)' }
     },
     {
-      kana: 'スキー',
+      word: 'スキー',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      romaji: 'sukī',
       meaning: {
         en: 'skiing (～を します: go skiing)',
         vi: 'ski - trượt tuyết (～を します: đi trượt)'
       }
     },
     {
-      kana: 'しゅうまつ',
+      word: '{週|しゅう}{末|まつ}',
       partOfSpeech: 'noun',
-      kanji: '週末',
-      romaji: 'shūmatsu',
-      meaning: { en: 'weekend', vi: 'cuối tuần' },
-      ruby: [
-        { base: '週', reading: 'しゅう' },
-        { base: '末', reading: 'まつ' }
-      ]
+      meaning: { en: 'weekend', vi: 'cuối tuần' }
     },
     {
-      kana: 'おしょうがつ',
+      word: 'お{正|しょう}{月|がつ}',
       partOfSpeech: 'noun',
-      kanji: 'お正月',
-      romaji: 'oshōgatsu',
-      meaning: { en: 'New Year', vi: 'Tết Dương lịch, năm mới' },
-      ruby: [
-        { base: '正', reading: 'しょう' },
-        { base: '月', reading: 'がつ' }
-      ]
+      meaning: { en: 'New Year', vi: 'Tết Dương lịch, năm mới' }
     },
     {
-      kana: '～ごろ',
+      word: '～ごろ',
       partOfSpeech: 'suffix',
-      romaji: '~goro',
       meaning: {
         en: 'around (a specific time point)',
         vi: 'khoảng (một mốc thời gian cụ thể)'
       }
     },
     {
-      kana: 'なにか',
+      word: '{何|なに}か',
       partOfSpeech: 'pronoun',
-      kanji: '何か',
-      romaji: 'nanika',
-      meaning: { en: 'something', vi: 'một thứ gì đó (không nói rõ là gì)' },
-      ruby: [{ base: '何', reading: 'なに' }]
+      meaning: { en: 'something', vi: 'một thứ gì đó (không nói rõ là gì)' }
     },
     {
-      kana: 'どこか',
+      word: 'どこか',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
-      romaji: 'dokoka',
       meaning: { en: 'somewhere', vi: 'một nơi nào đó (không nói rõ là đâu)' }
     }
   ],
   phrases: [
     {
-      kana: 'のどが かわきます。',
+      word: 'のどが {渇|かわ}きます。',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: 'のどが 渇きます。',
-      romaji: 'Nodo ga kawakimasu.',
       meaning: {
         en: 'I get thirsty. (state: のどが かわきました)',
         vi: 'Khát. (trạng thái: のどが かわきました)'
-      },
-      ruby: [{ base: '渇', reading: 'かわ' }]
+      }
     },
     {
-      kana: 'おなかが すきます。',
+      word: 'おなかが すきます。',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: { vi: 'adjective' },
-      romaji: 'Onaka ga sukimasu.',
       meaning: {
         en: 'I get hungry. (state: おなかが すきました)',
         vi: 'Đói. (trạng thái: おなかが すきました)'
       }
     },
     {
-      kana: 'そう しましょう。',
+      word: 'そう しましょう。',
       partOfSpeech: 'expression',
-      romaji: 'Sō shimashō.',
       meaning: { en: 'Let\u0027s do that.', vi: 'Nhất trí. / Hãy làm vậy đi.' }
     },
     {
-      kana: 'ごちゅうもんは？',
+      word: 'ご{注|ちゅう}{文|もん}は？',
       partOfSpeech: 'expression',
-      kanji: 'ご注文は？',
-      romaji: 'Go-chūmon wa?',
-      meaning: { en: 'Your order?', vi: 'Anh/Chị dùng món gì ạ?' },
-      ruby: [
-        { base: '注', reading: 'ちゅう' },
-        { base: '文', reading: 'もん' }
-      ]
+      meaning: { en: 'Your order?', vi: 'Anh/Chị dùng món gì ạ?' }
     },
     {
-      kana: 'ていしょく',
+      word: '{定|てい}{食|しょく}',
       partOfSpeech: 'noun',
-      kanji: '定食',
-      romaji: 'teishoku',
-      meaning: { en: 'set meal', vi: 'cơm suất' },
-      ruby: [
-        { base: '定', reading: 'てい' },
-        { base: '食', reading: 'しょく' }
-      ]
+      meaning: { en: 'set meal', vi: 'cơm suất' }
     },
     {
-      kana: 'ぎゅうどん',
+      word: '{牛|ぎゅう}どん',
       partOfSpeech: 'noun',
-      kanji: '牛どん',
-      romaji: 'gyūdon',
-      meaning: { en: 'beef bowl', vi: 'cơm thịt bò (gyudon)' },
-      ruby: [{ base: '牛', reading: 'ぎゅう' }]
+      meaning: { en: 'beef bowl', vi: 'cơm thịt bò (gyudon)' }
     },
     {
-      kana: 'しょうしょう おまちください。',
+      word: '{少|しょう}{々|しょう} お{待|ま}ちください。',
       partOfSpeech: 'expression',
-      kanji: '少々 お待ちください。',
-      romaji: 'Shōshō omachi kudasai.',
-      meaning: { en: 'Please wait a moment.', vi: 'Xin vui lòng đợi một chút.' },
-      ruby: [
-        { base: '少', reading: 'しょう' },
-        { base: '々', reading: 'しょう' },
-        { base: '待', reading: 'ま' }
-      ]
+      meaning: { en: 'Please wait a moment.', vi: 'Xin vui lòng đợi một chút.' }
     },
     {
-      kana: '～で ございます。',
+      word: '～で ございます。',
       partOfSpeech: 'expression',
-      romaji: '~ de gozaimasu.',
       meaning: { en: 'Polite form of です.', vi: 'Cách nói lịch sự của です.' }
     },
     {
-      kana: 'べつべつに',
+      word: '{別|べつ}{々|べつ}に',
       partOfSpeech: 'adverb',
-      kanji: '別々に',
-      romaji: 'betsubetsu ni',
-      meaning: { en: 'separately', vi: 'riêng, riêng ra' },
-      ruby: [
-        { base: '別', reading: 'べつ' },
-        { base: '々', reading: 'べつ' }
-      ]
+      meaning: { en: 'separately', vi: 'riêng, riêng ra' }
     }
   ],
   conversation: [
@@ -327,140 +211,81 @@ export const n5Lesson13: Lesson = {
       lines: [
         {
           speakerId: 'yamada',
-          jp: 'もう 12時ですね。ランチに 行きませんか。',
-          romaji: 'Mō jū-niji desu ne. Ranchi ni ikimasen ka.',
+          ja: 'もう 12{時|じ}ですね。ランチに {行|い}きませんか。',
           meaning: {
             en: 'It is already 12. Shall we go for lunch?',
             vi: 'Đã 12 giờ rồi đấy. Anh có đi ăn trưa không?'
-          },
-          ruby: [
-            { base: '時', reading: 'じ' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
           speakerId: 'miller',
-          jp: '行きましょう。',
-          romaji: 'Ikimashō.',
-          meaning: { en: 'Let\u0027s go.', vi: 'Đi thôi.' },
-          ruby: [{ base: '行', reading: 'い' }]
+          ja: '{行|い}きましょう。',
+          meaning: { en: 'Let\u0027s go.', vi: 'Đi thôi.' }
         },
         {
           speakerId: 'yamada',
-          jp: 'どこへ 行きますか。',
-          romaji: 'Doko e ikimasu ka.',
-          meaning: { en: 'Where shall we go?', vi: 'Chúng ta đi đâu?' },
-          ruby: [{ base: '行', reading: 'い' }]
+          ja: 'どこへ {行|い}きますか。',
+          meaning: { en: 'Where shall we go?', vi: 'Chúng ta đi đâu?' }
         },
         {
           speakerId: 'miller',
-          jp: 'ええと……。きょうは 日本料理が 食べたいです。',
-          romaji: 'Eeto... Kyō wa nihon ryōri ga tabetai desu.',
+          ja: 'ええと……。きょうは {日|に}{本|ほん}{料|りょう}{理|り}が {食|た}べたいです。',
           meaning: {
             en: 'Um... Today I want to eat Japanese food.',
             vi: 'À... Hôm nay tôi muốn ăn món Nhật.'
-          },
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '料', reading: 'りょう' },
-            { base: '理', reading: 'り' },
-            { base: '食', reading: 'た' }
-          ]
+          }
         },
         {
           speakerId: 'yamada',
-          jp: 'じゃ、つるや へ 行きましょう。',
-          romaji: 'Ja, Tsuruya e ikimashō.',
+          ja: 'じゃ、つるや へ {行|い}きましょう。',
           meaning: {
             en: 'Then let\u0027s go to Tsuru-ya.',
             vi: 'Thế thì chúng ta đến nhà hàng Tsuru-ya đi.'
-          },
-          ruby: [{ base: '行', reading: 'い' }]
+          }
         },
         {
           speakerId: 'staff',
-          jp: 'ご注文は？',
-          romaji: 'Go-chūmon wa?',
-          meaning: { en: 'Your order?', vi: 'Các anh dùng gì ạ?' },
-          ruby: [
-            { base: '注', reading: 'ちゅう' },
-            { base: '文', reading: 'もん' }
-          ]
+          ja: 'ご{注|ちゅう}{文|もん}は？',
+          meaning: { en: 'Your order?', vi: 'Các anh dùng gì ạ?' }
         },
         {
           speakerId: 'miller',
-          jp: '天ぷら定食。',
-          romaji: 'Tenpura teishoku.',
-          meaning: { en: 'Tempura set meal.', vi: 'Tôi ăn cơm suất tempura.' },
-          ruby: [
-            { base: '天', reading: 'てん' },
-            { base: '定', reading: 'てい' },
-            { base: '食', reading: 'しょく' }
-          ]
+          ja: '{天|てん}ぷら{定|てい}{食|しょく}。',
+          meaning: { en: 'Tempura set meal.', vi: 'Tôi ăn cơm suất tempura.' }
         },
         {
           speakerId: 'yamada',
-          jp: '牛どん。',
-          romaji: 'Gyūdon.',
-          meaning: { en: 'Beef bowl.', vi: 'Tôi ăn cơm thịt bò.' },
-          ruby: [{ base: '牛', reading: 'ぎゅう' }]
+          ja: '{牛|ぎゅう}どん。',
+          meaning: { en: 'Beef bowl.', vi: 'Tôi ăn cơm thịt bò.' }
         },
         {
           speakerId: 'staff',
-          jp: '天ぷら定食と 牛どんですね。少々 お待ちください。',
-          romaji: 'Tenpura teishoku to gyūdon desu ne. Shōshō omachi kudasai.',
+          ja: '{天|てん}ぷら{定|てい}{食|しょく}と {牛|ぎゅう}どんですね。{少|しょう}{々|しょう} お{待|ま}ちください。',
           meaning: {
             en: 'One tempura set and one beef bowl. Please wait a moment.',
             vi: 'Hai anh dùng cơm suất tempura và cơm thịt bò nhỉ? Xin vui lòng đợi một chút.'
-          },
-          ruby: [
-            { base: '天', reading: 'てん' },
-            { base: '定', reading: 'てい' },
-            { base: '食', reading: 'しょく' },
-            { base: '牛', reading: 'ぎゅう' },
-            { base: '少', reading: 'しょう' },
-            { base: '々', reading: 'しょう' },
-            { base: '待', reading: 'ま' }
-          ]
+          }
         },
         {
           speakerId: 'staff',
-          jp: '1,680円です。',
-          romaji: 'Sen roppyaku hachi-jū en desu.',
-          meaning: { en: 'That is 1,680 yen.', vi: 'Hết 1.680 yen ạ.' },
-          ruby: [{ base: '円', reading: 'えん' }]
+          ja: '1,680{円|えん}です。',
+          meaning: { en: 'That is 1,680 yen.', vi: 'Hết 1.680 yen ạ.' }
         },
         {
           speakerId: 'miller',
-          jp: 'すみません、別々に お願いします。',
-          romaji: 'Sumimasen, betsubetsu ni onegaishimasu.',
+          ja: 'すみません、{別|べつ}{々|べつ}に お{願|ねが}いします。',
           meaning: {
             en: 'Excuse me, please bill us separately.',
             vi: 'Xin lỗi, nhờ chị tính riêng ra cho ạ.'
-          },
-          ruby: [
-            { base: '別', reading: 'べつ' },
-            { base: '々', reading: 'べつ' },
-            { base: '願', reading: 'ねが' }
-          ]
+          }
         },
         {
           speakerId: 'staff',
-          jp: 'はい。天ぷら定食は 980円、牛どんは 700円です。',
-          romaji: 'Hai. Tenpura teishoku wa kyū-hyaku hachi-jū en, gyūdon wa nana-hyaku en desu.',
+          ja: 'はい。{天|てん}ぷら{定|てい}{食|しょく}は 980{円|えん}、{牛|ぎゅう}どんは 700{円|えん}です。',
           meaning: {
             en: 'Certainly. The tempura set is 980 yen; the beef bowl is 700 yen.',
             vi: 'Vâng. Cơm suất tempura 980 yen, cơm thịt bò 700 yen.'
-          },
-          ruby: [
-            { base: '天', reading: 'てん' },
-            { base: '定', reading: 'てい' },
-            { base: '食', reading: 'しょく' },
-            { base: '円', reading: 'えん' },
-            { base: '牛', reading: 'ぎゅう' },
-            { base: '円', reading: 'えん' }
-          ]
+          }
         }
       ]
     },
@@ -474,60 +299,33 @@ export const n5Lesson13: Lesson = {
       lines: [
         {
           speakerId: 'yuki',
-          jp: '週末 何を しますか。',
-          romaji: 'Shūmatsu nani o shimasu ka.',
-          meaning: { en: 'What will you do this weekend?', vi: 'Cuối tuần anh sẽ làm gì?' },
-          ruby: [
-            { base: '週', reading: 'しゅう' },
-            { base: '末', reading: 'まつ' },
-            { base: '何', reading: 'なに' }
-          ]
+          ja: '{週|しゅう}{末|まつ} {何|なに}を しますか。',
+          meaning: { en: 'What will you do this weekend?', vi: 'Cuối tuần anh sẽ làm gì?' }
         },
         {
           speakerId: 'tom',
-          jp: '子どもと 神戸へ 船を 見に 行きます。',
-          romaji: 'Kodomo to Kōbe e fune o mi ni ikimasu.',
+          ja: '{子|こ}どもと {神|こう}{戸|べ}へ {船|ふね}を {見|み}に {行|い}きます。',
           meaning: {
             en: 'I am going to Kobe with my child to look at boats.',
             vi: 'Tôi đi đến Kobe với con để ngắm thuyền.'
-          },
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '神', reading: 'こう' },
-            { base: '戸', reading: 'べ' },
-            { base: '船', reading: 'ふね' },
-            { base: '見', reading: 'み' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
           speakerId: 'yuki',
-          jp: 'いいですね。私も どこか 行きたいです。',
-          romaji: 'Ii desu ne. Watashi mo dokoka ikitai desu.',
+          ja: 'いいですね。{私|わたし}も どこか {行|い}きたいです。',
           meaning: {
             en: 'That sounds nice. I want to go somewhere too.',
             vi: 'Hay quá. Tôi cũng muốn đi đâu đó.'
-          },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
           speakerId: 'tom',
-          jp: '一緒に 行きませんか。',
-          romaji: 'Issho ni ikimasen ka.',
-          meaning: { en: 'Shall we go together?', vi: 'Đi cùng không?' },
-          ruby: [
-            { base: '一', reading: 'いっ' },
-            { base: '緒', reading: 'しょ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{一|いっ}{緒|しょ}に {行|い}きませんか。',
+          meaning: { en: 'Shall we go together?', vi: 'Đi cùng không?' }
         },
         {
           speakerId: 'yuki',
-          jp: 'ええ、そう しましょう。',
-          romaji: 'Ee, sō shimashō.',
+          ja: 'ええ、そう しましょう。',
           meaning: { en: 'Yes, let\u0027s do that.', vi: 'Ừ, nhất trí.' }
         }
       ]
@@ -542,134 +340,86 @@ export const n5Lesson13: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          jp: 'きょうは 何も したくないです。つかれました。',
-          romaji: 'Kyō wa nani mo shitakunai desu. Tsukaremashita.',
+          ja: 'きょうは {何|なに}も したくないです。つかれました。',
           meaning: {
             en: 'I do not want to do anything today. I am tired.',
             vi: 'Hôm nay chẳng muốn làm gì cả. Mệt rồi.'
-          },
-          ruby: [{ base: '何', reading: 'なに' }]
+          }
         },
         {
           speakerId: 'ken',
-          jp: 'そうですね。会議は 大変でしたね。',
-          romaji: 'Sō desu ne. Kaigi wa taihen deshita ne.',
+          ja: 'そうですね。{会|かい}{議|ぎ}は {大|たい}{変|へん}でしたね。',
           meaning: {
             en: 'I agree. The meeting was tough, was it not?',
             vi: 'Ừ nhỉ. Cuộc họp vất vả quá nhỉ.'
-          },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '大', reading: 'たい' },
-            { base: '変', reading: 'へん' }
-          ]
+          }
         },
         {
           speakerId: 'lin',
-          jp: 'のどが かわきました。何か 飲みたいです。',
-          romaji: 'Nodo ga kawakimashita. Nanika nomitai desu.',
+          ja: 'のどが かわきました。{何|なに}か {飲|の}みたいです。',
           meaning: {
             en: 'I am thirsty. I want to drink something.',
             vi: 'Khát rồi. Muốn uống thứ gì đó.'
-          },
-          ruby: [
-            { base: '何', reading: 'なに' },
-            { base: '飲', reading: 'の' }
-          ]
+          }
         },
         {
           speakerId: 'ken',
-          jp: 'じゃ、喫茶店へ 行きましょう。',
-          romaji: 'Ja, kissaten e ikimashō.',
-          meaning: { en: 'Then let\u0027s go to a cafe.', vi: 'Vậy ra quán cà phê đi.' },
-          ruby: [
-            { base: '喫', reading: 'きっ' },
-            { base: '茶', reading: 'さ' },
-            { base: '店', reading: 'てん' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: 'じゃ、{喫|きっ}{茶|さ}{店|てん}へ {行|い}きましょう。',
+          meaning: { en: 'Then let\u0027s go to a cafe.', vi: 'Vậy ra quán cà phê đi.' }
         }
       ]
     }
   ],
   grammar: [
     {
-      pattern: 'N が 欲しい',
+      pattern: 'N が {欲|ほ}しい',
       flashcardSentences: [
         {
-          jp: '私は 新しい パソコンが 欲しいです。',
-          romaji: 'Watashi wa atarashii pasokon ga hoshii desu.',
-          meaning: { en: 'I want a new computer.', vi: 'Tôi muốn có một chiếc máy tính mới.' },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '新', reading: 'あたら' },
-            { base: '欲', reading: 'ほ' }
-          ]
+          ja: '{私|わたし}は {新|あたら}しい パソコンが {欲|ほ}しいです。',
+          meaning: { en: 'I want a new computer.', vi: 'Tôi muốn có một chiếc máy tính mới.' }
         }
       ],
-      patternRuby: [{ base: '欲', reading: 'ほ' }],
+
       highlights: ['が', '欲しい'],
       title: { en: 'Want a thing (欲しい)', vi: 'Muốn có (欲しい)' },
       explanation: {
-        en: "Use が with 欲しい to say you want something. It conjugates like an i-adjective. Usually for your own wants or asking the listener - not a third person's desire.",
-        vi: 'Dùng が với 欲しい để nói muốn có gì. Chia như tính từ い. Thường dùng cho bản thân hoặc để hỏi người đối diện, không dùng để nói mong muốn của người thứ ba.'
+        en: "Use が with {欲|ほ}しい to say you want something. It conjugates like an i-adjective. Usually for your own wants or asking the listener - not a third person's desire.",
+        vi: 'Dùng が với {欲|ほ}しい để nói muốn có gì. Chia như tính từ い. Thường dùng cho bản thân hoặc để hỏi người đối diện, không dùng để nói mong muốn của người thứ ba.'
       },
-      explanationRuby: [{ base: '欲', reading: 'ほ' }],
+
       examples: [
         {
-          jp: '私は 友達が 欲しいです。',
-          romaji: 'Watashi wa tomodachi ga hoshii desu.',
-          meaning: { en: 'I want friends.', vi: 'Tôi muốn có bạn bè.' },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '友', reading: 'とも' },
-            { base: '達', reading: 'だち' },
-            { base: '欲', reading: 'ほ' }
-          ]
+          ja: '{私|わたし}は {友|とも}{達|だち}が {欲|ほ}しいです。',
+          meaning: { en: 'I want friends.', vi: 'Tôi muốn có bạn bè.' }
         }
       ],
       answers: {
         examples: [
           {
-            jp: '今 何が いちばん 欲しいですか。',
-            romaji: 'Ima nani ga ichiban hoshii desu ka.',
+            ja: '{今|いま} {何|なに}が いちばん {欲|ほ}しいですか。',
             meaning: {
               en: 'What do you want most right now?',
               vi: 'Bây giờ anh/chị muốn cái gì nhất?'
             },
-            ruby: [
-              { base: '今', reading: 'いま' },
-              { base: '何', reading: 'なに' },
-              { base: '欲', reading: 'ほ' }
-            ],
+
             dialogueGroup: 'qa-13-1-1'
           },
           {
-            jp: '新しい パソコンが 欲しいです。',
-            romaji: 'Atarashii pasokon ga hoshii desu.',
+            ja: '{新|あたら}しい パソコンが {欲|ほ}しいです。',
             meaning: { en: 'I want a new computer.', vi: 'Tôi muốn có máy tính mới.' },
-            ruby: [
-              { base: '新', reading: 'あたら' },
-              { base: '欲', reading: 'ほ' }
-            ],
+
             dialogueGroup: 'qa-13-1-1'
           },
           {
-            jp: '子どもが 欲しいですか。',
-            romaji: 'Kodomo ga hoshii desu ka.',
+            ja: '{子|こ}どもが {欲|ほ}しいですか。',
             meaning: { en: 'Do you want children?', vi: 'Anh/chị muốn có con không?' },
-            ruby: [
-              { base: '子', reading: 'こ' },
-              { base: '欲', reading: 'ほ' }
-            ],
+
             dialogueGroup: 'qa-13-1-2'
           },
           {
-            jp: 'いいえ、欲しくないです。',
-            romaji: 'Iie, hoshikunai desu.',
+            ja: 'いいえ、{欲|ほ}しくないです。',
             meaning: { en: 'No, I do not want to.', vi: 'Không, tôi không muốn.' },
-            ruby: [{ base: '欲', reading: 'ほ' }],
+
             dialogueGroup: 'qa-13-1-2'
           }
         ]
@@ -679,282 +429,163 @@ export const n5Lesson13: Lesson = {
       pattern: 'V-stem + たい',
       flashcardSentences: [
         {
-          jp: '冷たい ビールを 飲みたいです。',
-          romaji: 'Tsumetai bīru o nomitai desu.',
-          meaning: { en: 'I want to drink a cold beer.', vi: 'Tôi muốn uống bia lạnh.' },
-          ruby: [
-            { base: '冷', reading: 'つめ' },
-            { base: '飲', reading: 'の' }
-          ]
+          ja: '{冷|つめ}たい ビールを {飲|の}みたいです。',
+          meaning: { en: 'I want to drink a cold beer.', vi: 'Tôi muốn uống bia lạnh.' }
         },
         {
-          jp: 'きょうは どこへも 行きたくないです。',
-          romaji: 'Kyō wa doko e mo ikitakunai desu.',
+          ja: 'きょうは どこへも {行|い}きたくないです。',
           meaning: {
             en: "I don't want to go anywhere today.",
             vi: 'Hôm nay tôi không muốn đi đâu cả.'
-          },
-          ruby: [{ base: '行', reading: 'い' }]
+          }
         }
       ],
       highlights: ['たい'],
       title: { en: 'Want to do (〜たい)', vi: 'Muốn làm (〜たい)' },
       explanation: {
-        en: 'Drop ます and add たい to say you want to do something. The object can take を or が. Conjugates like an i-adjective (食べたくない). For your own wants or asking the listener.',
-        vi: 'Bỏ ます, thêm たい để nói muốn làm gì. Tân ngữ có thể dùng を hoặc が. Chia như tính từ い (食べたくない). Dùng cho bản thân hoặc hỏi người đối thoại.'
+        en: 'Drop ます and add たい to say you want to do something. The object can take を or が. Conjugates like an i-adjective ({食|た}べたくない). For your own wants or asking the listener.',
+        vi: 'Bỏ ます, thêm たい để nói muốn làm gì. Tân ngữ có thể dùng を hoặc が. Chia như tính từ い ({食|た}べたくない). Dùng cho bản thân hoặc hỏi người đối thoại.'
       },
-      explanationRuby: [{ base: '食', reading: 'た' }],
+
       examples: [
         {
-          jp: '沖縄へ 行きたいです。',
-          romaji: 'Okinawa e ikitai desu.',
-          meaning: { en: 'I want to go to Okinawa.', vi: 'Tôi muốn đi đến Okinawa.' },
-          ruby: [
-            { base: '沖', reading: 'おき' },
-            { base: '縄', reading: 'なわ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{沖|おき}{縄|なわ}へ {行|い}きたいです。',
+          meaning: { en: 'I want to go to Okinawa.', vi: 'Tôi muốn đi đến Okinawa.' }
         },
         {
-          jp: 'てんぷらを 食べたいです。',
-          romaji: 'Tenpura o tabetai desu.',
-          meaning: { en: 'I want to eat tempura.', vi: 'Tôi muốn ăn tempura.' },
-          ruby: [{ base: '食', reading: 'た' }]
+          ja: 'てんぷらを {食|た}べたいです。',
+          meaning: { en: 'I want to eat tempura.', vi: 'Tôi muốn ăn tempura.' }
         },
         {
-          jp: 'おなかが 痛いですから、何も 食べたくないです。',
-          romaji: 'Onaka ga itai desu kara, nani mo tabetakunai desu.',
+          ja: 'おなかが {痛|いた}いですから、{何|なに}も {食|た}べたくないです。',
           meaning: {
             en: 'My stomach hurts, so I do not want to eat anything.',
             vi: 'Đau bụng nên tôi không muốn ăn gì.'
-          },
-          ruby: [
-            { base: '痛', reading: 'いた' },
-            { base: '何', reading: 'なに' },
-            { base: '食', reading: 'た' }
-          ]
+          }
         }
       ],
       answers: {
         examples: [
           {
-            jp: '神戸で 何を 買いたいですか。',
-            romaji: 'Kōbe de nani o kaitai desu ka.',
+            ja: '{神|こう}{戸|べ}で {何|なに}を {買|か}いたいですか。',
             meaning: { en: 'What do you want to buy in Kobe?', vi: 'Anh/chị muốn mua gì ở Kobe?' },
-            ruby: [
-              { base: '神', reading: 'こう' },
-              { base: '戸', reading: 'べ' },
-              { base: '何', reading: 'なに' },
-              { base: '買', reading: 'か' }
-            ],
+
             dialogueGroup: 'qa-13-2-1'
           },
           {
-            jp: '靴を 買いたいです。',
-            romaji: 'Kutsu o kaitai desu.',
+            ja: '{靴|くつ}を {買|か}いたいです。',
             meaning: { en: 'I want to buy shoes.', vi: 'Tôi muốn mua giày.' },
-            ruby: [
-              { base: '靴', reading: 'くつ' },
-              { base: '買', reading: 'か' }
-            ],
+
             dialogueGroup: 'qa-13-2-1'
           }
         ]
       }
     },
     {
-      pattern: 'Place へ V / N に 行きます',
+      pattern: 'Place へ V / N に {行|い}きます',
       flashcardSentences: [
         {
-          jp: 'デパートへ 靴を 買いに 行きます。',
-          romaji: 'Depāto e kutsu o kai ni ikimasu.',
+          ja: 'デパートへ {靴|くつ}を {買|か}いに {行|い}きます。',
           meaning: {
             en: "I'm going to the department store to buy shoes. (everyday way to give the purpose of going)",
             vi: 'Tôi đi đến cửa hàng bách hóa để mua giày. (nói mục đích của việc đi, cách nói hằng ngày)'
-          },
-          ruby: [
-            { base: '靴', reading: 'くつ' },
-            { base: '買', reading: 'か' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '公園へ 散歩に 行きます。',
-          romaji: 'Kōen e sanpo ni ikimasu.',
-          meaning: { en: 'I go to the park for a walk.', vi: 'Tôi đi đến công viên để đi dạo.' },
-          ruby: [
-            { base: '公', reading: 'こう' },
-            { base: '園', reading: 'えん' },
-            { base: '散', reading: 'さん' },
-            { base: '歩', reading: 'ぽ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{公|こう}{園|えん}へ {散|さん}{歩|ぽ}に {行|い}きます。',
+          meaning: { en: 'I go to the park for a walk.', vi: 'Tôi đi đến công viên để đi dạo.' }
         }
       ],
-      patternRuby: [{ base: '行', reading: 'い' }],
+
       highlights: ['へ', 'に', '行きます', '来ます', '帰ります'],
       title: { en: 'Go for a purpose (〜に)', vi: 'Đi để làm gì (〜に)' },
       explanation: {
-        en: 'Use verb stem + に or a noun + に before 行きます/来ます/帰ります to state your purpose. With 〜します nouns (買い物, 食事, 散歩), drop します.',
-        vi: 'Dùng gốc động từ + に hoặc danh từ + に trước 行きます/来ます/帰ります để nói mục đích. Với danh từ 〜します (買い物, 食事, 散歩), bỏ します.'
+        en: 'Use verb stem + に or a noun + に before {行|い}きます/{来|き}ます/{帰|かえ}ります to state your purpose. With 〜します nouns ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), drop します.',
+        vi: 'Dùng gốc động từ + に hoặc danh từ + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります để nói mục đích. Với danh từ 〜します ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), bỏ します.'
       },
-      explanationRuby: [
-        { base: '行', reading: 'い' },
-        { base: '来', reading: 'き' },
-        { base: '帰', reading: 'かえ' },
-        { base: '買', reading: 'か' },
-        { base: '物', reading: 'もの' },
-        { base: '食', reading: 'しょく' },
-        { base: '事', reading: 'じ' },
-        { base: '散', reading: 'さん' },
-        { base: '歩', reading: 'ぽ' }
-      ],
+
       examples: [
         {
-          jp: '神戸へ 買い物に 行きます。',
-          romaji: 'Kōbe e kaimono ni ikimasu.',
-          meaning: { en: 'I go to Kobe to shop.', vi: 'Tôi đi đến Kobe để mua sắm.' },
-          ruby: [
-            { base: '神', reading: 'こう' },
-            { base: '戸', reading: 'べ' },
-            { base: '買', reading: 'か' },
-            { base: '物', reading: 'もの' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{神|こう}{戸|べ}へ {買|か}い{物|もの}に {行|い}きます。',
+          meaning: { en: 'I go to Kobe to shop.', vi: 'Tôi đi đến Kobe để mua sắm.' }
         },
         {
-          jp: '日本へ 美術の 勉強に 来ました。',
-          romaji: 'Nihon e bijutsu no benkyō ni kimashita.',
+          ja: '{日|に}{本|ほん}へ {美|び}{術|じゅつ}の {勉|べん}{強|きょう}に {来|き}ました。',
           meaning: {
             en: 'I came to Japan to study art.',
             vi: 'Tôi đến Nhật để học mỹ thuật.'
-          },
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '美', reading: 'び' },
-            { base: '術', reading: 'じゅつ' },
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' },
-            { base: '来', reading: 'き' }
-          ]
+          }
         },
         {
-          jp: 'あした 京都の お祭りに 行きます。',
-          romaji: 'Ashita Kyōto no omatsuri ni ikimasu.',
+          ja: 'あした {京|きょう}{都|と}の お{祭|まつ}りに {行|い}きます。',
           meaning: {
             en: 'Tomorrow I am going to Kyoto for the festival.',
             vi: 'Ngày mai tôi đi đến Kyoto xem lễ hội.'
-          },
-          ruby: [
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '祭', reading: 'まつ' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '冬休みに 北海道へ スキーに 行きました。',
-          romaji: 'Fuyuyasumi ni Hokkaidō e sukī ni ikimashita.',
+          ja: '{冬|ふゆ}{休|やす}みに {北|ほっ}{海|かい}{道|どう}へ スキーに {行|い}きました。',
           meaning: {
             en: 'During winter break I went to Hokkaido to ski.',
             vi: 'Nghỉ đông tôi đi đến Hokkaido trượt tuyết.'
-          },
-          ruby: [
-            { base: '冬', reading: 'ふゆ' },
-            { base: '休', reading: 'やす' },
-            { base: '北', reading: 'ほっ' },
-            { base: '海', reading: 'かい' },
-            { base: '道', reading: 'どう' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         }
       ]
     },
     {
-      pattern: 'どこか / 何か',
+      pattern: 'どこか / {何|なに}か',
       flashcardSentences: [
         {
-          jp: '何か 食べたいです。',
-          romaji: 'Nanika tabetai desu.',
-          meaning: { en: 'I want to eat something.', vi: 'Tôi muốn ăn gì đó.' },
-          ruby: [
-            { base: '何', reading: 'なに' },
-            { base: '食', reading: 'た' }
-          ]
+          ja: '{何|なに}か {食|た}べたいです。',
+          meaning: { en: 'I want to eat something.', vi: 'Tôi muốn ăn gì đó.' }
         },
         {
-          jp: '日曜日 どこか 行きましたか。',
-          romaji: 'Nichiyōbi dokoka ikimashita ka.',
-          meaning: { en: 'Did you go anywhere on Sunday?', vi: 'Chủ nhật bạn có đi đâu không?' },
-          ruby: [
-            { base: '日', reading: 'にち' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{日|にち}{曜|よう}{日|び} どこか {行|い}きましたか。',
+          meaning: { en: 'Did you go anywhere on Sunday?', vi: 'Chủ nhật bạn có đi đâu không?' }
         },
         {
-          jp: 'はい、デパートへ 行きました。',
-          romaji: 'Hai, depāto e ikimashita.',
+          ja: 'はい、デパートへ {行|い}きました。',
           meaning: {
             en: 'Yes, I went to a department store. (answer to "Did you go anywhere on Sunday?")',
             vi: 'Có, tôi đã đi đến cửa hàng bách hóa. (trả lời câu "Chủ nhật bạn có đi đâu không?")'
-          },
-          ruby: [{ base: '行', reading: 'い' }]
+          }
         }
       ],
-      patternRuby: [{ base: '何', reading: 'なに' }],
+
       highlights: ['どこか', '何か'],
       title: { en: 'Somewhere / something (どこか / 何か)', vi: 'Nơi nào đó / thứ gì đó' },
       explanation: {
-        en: 'どこか means somewhere; 何か means something. Particles へ and を are often dropped after them.',
-        vi: 'どこか nghĩa là một nơi nào đó, 何か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.'
+        en: 'どこか means somewhere; {何|なに}か means something. Particles へ and を are often dropped after them.',
+        vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.'
       },
-      explanationRuby: [{ base: '何', reading: 'なに' }],
+
       examples: [
         {
-          jp: 'のどが かわきましたから、何か 飲みたいです。',
-          romaji: 'Nodo ga kawakimashita kara, nanika nomitai desu.',
+          ja: 'のどが かわきましたから、{何|なに}か {飲|の}みたいです。',
           meaning: {
             en: 'I am thirsty, so I want to drink something.',
             vi: 'Khát nên tôi muốn uống thứ gì đó.'
-          },
-          ruby: [
-            { base: '何', reading: 'なに' },
-            { base: '飲', reading: 'の' }
-          ]
+          }
         }
       ],
       answers: {
         examples: [
           {
-            jp: '冬休みは どこか 行きましたか。',
-            romaji: 'Fuyuyasumi wa dokoka ikimashita ka.',
+            ja: '{冬|ふゆ}{休|やす}みは どこか {行|い}きましたか。',
             meaning: {
               en: 'Did you go anywhere during winter break?',
               vi: 'Nghỉ đông anh/chị có đi đâu không?'
             },
-            ruby: [
-              { base: '冬', reading: 'ふゆ' },
-              { base: '休', reading: 'やす' },
-              { base: '行', reading: 'い' }
-            ],
+
             dialogueGroup: 'qa-13-4-1'
           },
           {
-            jp: 'はい。北海道へ スキーに 行きました。',
-            romaji: 'Hai. Hokkaidō e sukī ni ikimashita.',
+            ja: 'はい。{北|ほっ}{海|かい}{道|どう}へ スキーに {行|い}きました。',
             meaning: {
               en: 'Yes. I went skiing in Hokkaido.',
               vi: 'Có. Tôi đi đến Hokkaido trượt tuyết.'
             },
-            ruby: [
-              { base: '北', reading: 'ほっ' },
-              { base: '海', reading: 'かい' },
-              { base: '道', reading: 'どう' },
-              { base: '行', reading: 'い' }
-            ],
+
             dialogueGroup: 'qa-13-4-1'
           }
         ]
@@ -964,52 +595,33 @@ export const n5Lesson13: Lesson = {
       pattern: 'ご～',
       flashcardSentences: [
         {
-          jp: 'ご住所は どちらですか。',
-          romaji: 'Gojūsho wa dochira desu ka.',
+          ja: 'ご{住|じゅう}{所|しょ}は どちらですか。',
           meaning: {
             en: 'What is your address? (polite question)',
             vi: 'Địa chỉ của bạn ở đâu? (hỏi lịch sự)'
-          },
-          ruby: [
-            { base: '住', reading: 'じゅう' },
-            { base: '所', reading: 'しょ' }
-          ]
+          }
         }
       ],
       highlights: ['ご'],
       title: { en: 'Polite prefix (ご～)', vi: 'Tiền tố lịch sự (ご～)' },
       explanation: {
-        en: 'Attach ご before certain words in polite service settings (ご注文, ご連絡). It shows respect toward the listener or their belongings.',
-        vi: 'Gắn ご trước một số từ trong tình huống phục vụ lịch sự (ご注文, ご連絡). Thể hiện kính trọng đối với người nghe hoặc đồ của họ.'
+        en: 'Attach ご before certain words in polite service settings (ご{注|ちゅう}{文|もん}, ご{連|れん}{絡|らく}). It shows respect toward the listener or their belongings.',
+        vi: 'Gắn ご trước một số từ trong tình huống phục vụ lịch sự (ご{注|ちゅう}{文|もん}, ご{連|れん}{絡|らく}). Thể hiện kính trọng đối với người nghe hoặc đồ của họ.'
       },
-      explanationRuby: [
-        { base: '注', reading: 'ちゅう' },
-        { base: '文', reading: 'もん' },
-        { base: '連', reading: 'れん' },
-        { base: '絡', reading: 'らく' }
-      ],
+
       examples: [],
       answers: {
         examples: [
           {
-            jp: 'ご注文は？',
-            romaji: 'Go-chūmon wa?',
+            ja: 'ご{注|ちゅう}{文|もん}は？',
             meaning: { en: 'Your order?', vi: 'Anh/Chị dùng món gì ạ?' },
-            ruby: [
-              { base: '注', reading: 'ちゅう' },
-              { base: '文', reading: 'もん' }
-            ],
+
             dialogueGroup: 'qa-13-5-1'
           },
           {
-            jp: '少々 お待ちください。',
-            romaji: 'Shōshō omachi kudasai.',
+            ja: '{少|しょう}{々|しょう} お{待|ま}ちください。',
             meaning: { en: 'Please wait a moment.', vi: 'Xin vui lòng đợi một chút.' },
-            ruby: [
-              { base: '少', reading: 'しょう' },
-              { base: '々', reading: 'しょう' },
-              { base: '待', reading: 'ま' }
-            ],
+
             dialogueGroup: 'qa-13-5-1'
           }
         ]
@@ -1020,99 +632,53 @@ export const n5Lesson13: Lesson = {
     {
       id: 'reading-lesson13-japan',
       title: { en: 'Why I came to Japan', vi: 'Vì sao đến Nhật' },
-      titleJp: '日本へ 来た 理由',
-      titleRuby: [
-        { base: '日', reading: 'に' },
-        { base: '本', reading: 'ほん' },
-        { base: '来', reading: 'き' },
-        { base: '理', reading: 'り' },
-        { base: '由', reading: 'ゆう' }
-      ],
+      titleJa: '{日|に}{本|ほん}へ {来|き}た {理|り}{由|ゆう}',
+
       lines: [
         {
-          jp: 'トムさんは 日本へ 美術の 勉強に 来ました。',
-          romaji: 'Tomu-san wa Nihon e bijutsu no benkyō ni kimashita.',
+          ja: 'トムさんは {日|に}{本|ほん}へ {美|び}{術|じゅつ}の {勉|べん}{強|きょう}に {来|き}ました。',
           meaning: {
             en: 'Tom came to Japan to study art.',
             vi: 'Tom đến Nhật để học mỹ thuật.'
-          },
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '美', reading: 'び' },
-            { base: '術', reading: 'じゅつ' },
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' },
-            { base: '来', reading: 'き' }
-          ]
+          }
         },
         {
-          jp: '週末は 美術館へ 行きたいです。',
-          romaji: 'Shūmatsu wa bijutsukan e ikitai desu.',
+          ja: '{週|しゅう}{末|まつ}は {美|び}{術|じゅつ}{館|かん}へ {行|い}きたいです。',
           meaning: {
             en: 'On weekends he wants to go to art museums.',
             vi: 'Cuối tuần anh ấy muốn đi bảo tàng mỹ thuật.'
-          },
-          ruby: [
-            { base: '週', reading: 'しゅう' },
-            { base: '末', reading: 'まつ' },
-            { base: '美', reading: 'び' },
-            { base: '術', reading: 'じゅつ' },
-            { base: '館', reading: 'かん' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '新しい 絵の 本も 欲しいです。',
-          romaji: 'Atarashii e no hon mo hoshii desu.',
+          ja: '{新|あたら}しい {絵|え}の {本|ほん}も {欲|ほ}しいです。',
           meaning: {
             en: 'He also wants a new book about painting.',
             vi: 'Anh ấy cũng muốn có sách vẽ mới.'
-          },
-          ruby: [
-            { base: '新', reading: 'あたら' },
-            { base: '絵', reading: 'え' },
-            { base: '本', reading: 'ほん' },
-            { base: '欲', reading: 'ほ' }
-          ]
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'Why did Tom come to Japan?', vi: 'Tom đến Nhật để làm gì?' },
-          jp: 'トムさんは 何の 勉強に 来ましたか。',
-          ruby: [
-            { base: '何', reading: 'なん' },
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' },
-            { base: '来', reading: 'き' }
-          ],
+          ja: 'トムさんは {何|なん}の {勉|べん}{強|きょう}に {来|き}ましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'To study art', vi: 'Học mỹ thuật' },
-              jp: '美術',
-              ruby: [
-                { base: '美', reading: 'び' },
-                { base: '術', reading: 'じゅつ' }
-              ]
+              ja: '{美|び}{術|じゅつ}'
             },
-            { id: 'b', label: { en: 'To ski', vi: 'Trượt tuyết' }, jp: 'スキー' },
+            { id: 'b', label: { en: 'To ski', vi: 'Trượt tuyết' }, ja: 'スキー' },
             {
               id: 'c',
               label: { en: 'To shop', vi: 'Mua sắm' },
-              jp: '買い物',
-              ruby: [
-                { base: '買', reading: 'か' },
-                { base: '物', reading: 'もの' }
-              ]
+              ja: '{買|か}い{物|もの}'
             },
             {
               id: 'd',
               label: { en: 'To swim', vi: 'Bơi' },
-              jp: '泳ぎ',
-              ruby: [{ base: '泳', reading: 'およ' }]
+              ja: '{泳|およ}ぎ'
             }
           ],
           correctId: 'a'
@@ -1123,38 +689,24 @@ export const n5Lesson13: Lesson = {
             en: 'Where does he want to go on weekends?',
             vi: 'Cuối tuần anh ấy muốn đi đâu?'
           },
-          jp: '週末は どこへ 行きたいですか。',
-          ruby: [
-            { base: '週', reading: 'しゅう' },
-            { base: '末', reading: 'まつ' },
-            { base: '行', reading: 'い' }
-          ],
+          ja: '{週|しゅう}{末|まつ}は どこへ {行|い}きたいですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Art museums', vi: 'Bảo tàng mỹ thuật' },
-              jp: '美術館',
-              ruby: [
-                { base: '美', reading: 'び' },
-                { base: '術', reading: 'じゅつ' },
-                { base: '館', reading: 'かん' }
-              ]
+              ja: '{美|び}{術|じゅつ}{館|かん}'
             },
             {
               id: 'b',
               label: { en: 'The airport', vi: 'Sân bay' },
-              jp: '空港',
-              ruby: [
-                { base: '空', reading: 'くう' },
-                { base: '港', reading: 'こう' }
-              ]
+              ja: '{空|くう}{港|こう}'
             },
-            { id: 'c', label: { en: 'A pool', vi: 'Bể bơi' }, jp: 'プール' },
+            { id: 'c', label: { en: 'A pool', vi: 'Bể bơi' }, ja: 'プール' },
             {
               id: 'd',
               label: { en: 'A river', vi: 'Sông' },
-              jp: '川',
-              ruby: [{ base: '川', reading: 'かわ' }]
+              ja: '{川|かわ}'
             }
           ],
           correctId: 'a'
@@ -1162,45 +714,28 @@ export const n5Lesson13: Lesson = {
         {
           id: 'q3',
           question: { en: 'What else does he want?', vi: 'Anh ấy còn muốn gì?' },
-          jp: 'ほかに 何が 欲しいですか。',
-          ruby: [
-            { base: '何', reading: 'なに' },
-            { base: '欲', reading: 'ほ' }
-          ],
+          ja: 'ほかに {何|なに}が {欲|ほ}しいですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'A new art book', vi: 'Sách vẽ mới' },
-              jp: '新しい 絵の 本',
-              ruby: [
-                { base: '新', reading: 'あたら' },
-                { base: '絵', reading: 'え' },
-                { base: '本', reading: 'ほん' }
-              ]
+              ja: '{新|あたら}しい {絵|え}の {本|ほん}'
             },
             {
               id: 'b',
               label: { en: 'A car', vi: 'Xe ô tô' },
-              jp: '車',
-              ruby: [{ base: '車', reading: 'くるま' }]
+              ja: '{車|くるま}'
             },
             {
               id: 'c',
               label: { en: 'Beef bowl', vi: 'Cơm thịt bò' },
-              jp: '牛丼',
-              ruby: [
-                { base: '牛', reading: 'ぎゅう' },
-                { base: '丼', reading: 'どん' }
-              ]
+              ja: '{牛|ぎゅう}{丼|どん}'
             },
             {
               id: 'd',
               label: { en: 'Ski equipment', vi: 'Đồ trượt tuyết' },
-              jp: 'スキーの 道具',
-              ruby: [
-                { base: '道', reading: 'どう' },
-                { base: '具', reading: 'ぐ' }
-              ]
+              ja: 'スキーの {道|どう}{具|ぐ}'
             }
           ],
           correctId: 'a'
@@ -1210,54 +745,29 @@ export const n5Lesson13: Lesson = {
     {
       id: 'reading-lesson13-winter',
       title: { en: 'Winter break trip', vi: 'Chuyến đi nghỉ đông' },
-      titleJp: '冬休みの 旅行',
-      titleRuby: [
-        { base: '冬', reading: 'ふゆ' },
-        { base: '休', reading: 'やす' },
-        { base: '旅', reading: 'りょ' },
-        { base: '行', reading: 'こう' }
-      ],
+      titleJa: '{冬|ふゆ}{休|やす}みの {旅|りょ}{行|こう}',
+
       lines: [
         {
-          jp: 'マイさんは 冬休みに どこか 行きましたか。',
-          romaji: 'Mai-san wa fuyuyasumi ni dokoka ikimashita ka.',
+          ja: 'マイさんは {冬|ふゆ}{休|やす}みに どこか {行|い}きましたか。',
           meaning: {
             en: 'Did Mai go anywhere during winter break?',
             vi: 'Mai có đi đâu trong nghỉ đông không?'
-          },
-          ruby: [
-            { base: '冬', reading: 'ふゆ' },
-            { base: '休', reading: 'やす' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: 'はい。北海道へ スキーに 行きました。',
-          romaji: 'Hai. Hokkaidō e sukī ni ikimashita.',
+          ja: 'はい。{北|ほっ}{海|かい}{道|どう}へ スキーに {行|い}きました。',
           meaning: {
             en: 'Yes. She went to Hokkaido to ski.',
             vi: 'Có. Cô ấy đi đến Hokkaido trượt tuyết.'
-          },
-          ruby: [
-            { base: '北', reading: 'ほっ' },
-            { base: '海', reading: 'かい' },
-            { base: '道', reading: 'どう' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: 'とても 楽しかったです。来年も 行きたいです。',
-          romaji: 'Totemo tanoshikatta desu. Rainen mo ikitai desu.',
+          ja: 'とても {楽|たの}しかったです。{来|らい}{年|ねん}も {行|い}きたいです。',
           meaning: {
             en: 'It was very fun. She wants to go again next year too.',
             vi: 'Rất vui. Năm sau cô ấy cũng muốn đi.'
-          },
-          ruby: [
-            { base: '楽', reading: 'たの' },
-            { base: '来', reading: 'らい' },
-            { base: '年', reading: 'ねん' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         }
       ],
       questions: [
@@ -1267,67 +777,45 @@ export const n5Lesson13: Lesson = {
             en: 'Did Mai travel during winter break?',
             vi: 'Mai có đi chơi nghỉ đông không?'
           },
-          jp: '冬休みに どこか 行きましたか。',
-          ruby: [
-            { base: '冬', reading: 'ふゆ' },
-            { base: '休', reading: 'やす' },
-            { base: '行', reading: 'い' }
-          ],
+          ja: '{冬|ふゆ}{休|やす}みに どこか {行|い}きましたか。',
+
           choices: [
-            { id: 'a', label: { en: 'Yes', vi: 'Có' }, jp: 'はい' },
-            { id: 'b', label: { en: 'No', vi: 'Không' }, jp: 'いいえ' },
+            { id: 'a', label: { en: 'Yes', vi: 'Có' }, ja: 'はい' },
+            { id: 'b', label: { en: 'No', vi: 'Không' }, ja: 'いいえ' },
             {
               id: 'c',
               label: { en: 'Not said', vi: 'Không nói' },
-              jp: '書いて ありません',
-              ruby: [{ base: '書', reading: 'か' }]
+              ja: '{書|か}いて ありません'
             },
-            { id: 'd', label: { en: 'She stayed home', vi: 'Ở nhà' }, jp: 'うちに いました' }
+            { id: 'd', label: { en: 'She stayed home', vi: 'Ở nhà' }, ja: 'うちに いました' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
           question: { en: 'Where did she go?', vi: 'Cô ấy đi đâu?' },
-          jp: 'どこへ 行きましたか。',
-          ruby: [{ base: '行', reading: 'い' }],
+          ja: 'どこへ {行|い}きましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Hokkaido', vi: 'Hokkaido' },
-              jp: '北海道',
-              ruby: [
-                { base: '北', reading: 'ほっ' },
-                { base: '海', reading: 'かい' },
-                { base: '道', reading: 'どう' }
-              ]
+              ja: '{北|ほっ}{海|かい}{道|どう}'
             },
             {
               id: 'b',
               label: { en: 'Okinawa', vi: 'Okinawa' },
-              jp: '沖縄',
-              ruby: [
-                { base: '沖', reading: 'おき' },
-                { base: '縄', reading: 'なわ' }
-              ]
+              ja: '{沖|おき}{縄|なわ}'
             },
             {
               id: 'c',
               label: { en: 'Kobe', vi: 'Kobe' },
-              jp: '神戸',
-              ruby: [
-                { base: '神', reading: 'こう' },
-                { base: '戸', reading: 'べ' }
-              ]
+              ja: '{神|こう}{戸|べ}'
             },
             {
               id: 'd',
               label: { en: 'Kyoto', vi: 'Kyoto' },
-              jp: '京都',
-              ruby: [
-                { base: '京', reading: 'きょう' },
-                { base: '都', reading: 'と' }
-              ]
+              ja: '{京|きょう}{都|と}'
             }
           ],
           correctId: 'a'
@@ -1335,30 +823,24 @@ export const n5Lesson13: Lesson = {
         {
           id: 'q3',
           question: { en: 'What did she do there?', vi: 'Cô ấy làm gì ở đó?' },
-          jp: 'そこで 何を しましたか。',
-          ruby: [{ base: '何', reading: 'なに' }],
+          ja: 'そこで {何|なに}を しましたか。',
+
           choices: [
-            { id: 'a', label: { en: 'Skiing', vi: 'Trượt tuyết' }, jp: 'スキー' },
+            { id: 'a', label: { en: 'Skiing', vi: 'Trượt tuyết' }, ja: 'スキー' },
             {
               id: 'b',
               label: { en: 'Swimming', vi: 'Bơi' },
-              jp: '泳ぎ',
-              ruby: [{ base: '泳', reading: 'およ' }]
+              ja: '{泳|およ}ぎ'
             },
             {
               id: 'c',
               label: { en: 'Fishing', vi: 'Câu cá' },
-              jp: '釣り',
-              ruby: [{ base: '釣', reading: 'つ' }]
+              ja: '{釣|つ}り'
             },
             {
               id: 'd',
               label: { en: 'Shopping only', vi: 'Chỉ mua sắm' },
-              jp: '買い物だけ',
-              ruby: [
-                { base: '買', reading: 'か' },
-                { base: '物', reading: 'もの' }
-              ]
+              ja: '{買|か}い{物|もの}だけ'
             }
           ],
           correctId: 'a'
@@ -1368,106 +850,54 @@ export const n5Lesson13: Lesson = {
     {
       id: 'reading-lesson13-park',
       title: { en: 'A walk in the park', vi: 'Dạo công viên' },
-      titleJp: '公園を 歩く',
-      titleRuby: [
-        { base: '公', reading: 'こう' },
-        { base: '園', reading: 'えん' },
-        { base: '歩', reading: 'ある' }
-      ],
+      titleJa: '{公|こう}{園|えん}を {歩|ある}く',
+
       lines: [
         {
-          jp: '日曜日、家族と 公園へ 散歩に 行きました。',
-          romaji: 'Nichiyōbi, kazoku to kōen e sanpo ni ikimashita.',
+          ja: '{日|にち}{曜|よう}{日|び}、{家|か}{族|ぞく}と {公|こう}{園|えん}へ {散|さん}{歩|ぽ}に {行|い}きました。',
           meaning: {
             en: 'On Sunday I went to the park with my family for a walk.',
             vi: 'Chủ nhật tôi đi đến công viên với gia đình để dạo.'
-          },
-          ruby: [
-            { base: '日', reading: 'にち' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' },
-            { base: '家', reading: 'か' },
-            { base: '族', reading: 'ぞく' },
-            { base: '公', reading: 'こう' },
-            { base: '園', reading: 'えん' },
-            { base: '散', reading: 'さん' },
-            { base: '歩', reading: 'ぽ' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '公園は 広くて、きれいでした。',
-          romaji: 'Kōen wa hirokute, kirei deshita.',
+          ja: '{公|こう}{園|えん}は {広|ひろ}くて、きれいでした。',
           meaning: {
             en: 'The park was spacious and beautiful.',
             vi: 'Công viên rộng và đẹp.'
-          },
-          ruby: [
-            { base: '公', reading: 'こう' },
-            { base: '園', reading: 'えん' },
-            { base: '広', reading: 'ひろ' }
-          ]
+          }
         },
         {
-          jp: '子どもは プールの 近くで 遊びました。',
-          romaji: 'Kodomo wa pūru no chikaku de asobimashita.',
-          meaning: { en: 'The children played near the pool.', vi: 'Bọn trẻ chơi gần hồ bơi.' },
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '近', reading: 'ちか' },
-            { base: '遊', reading: 'あそ' }
-          ]
+          ja: '{子|こ}どもは プールの {近|ちか}くで {遊|あそ}びました。',
+          meaning: { en: 'The children played near the pool.', vi: 'Bọn trẻ chơi gần hồ bơi.' }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'When did they go to the park?', vi: 'Họ đi đến công viên khi nào?' },
-          jp: 'いつ 公園へ 行きましたか。',
-          ruby: [
-            { base: '公', reading: 'こう' },
-            { base: '園', reading: 'えん' },
-            { base: '行', reading: 'い' }
-          ],
+          ja: 'いつ {公|こう}{園|えん}へ {行|い}きましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Sunday', vi: 'Chủ nhật' },
-              jp: '日曜日',
-              ruby: [
-                { base: '日', reading: 'にち' },
-                { base: '曜', reading: 'よう' },
-                { base: '日', reading: 'び' }
-              ]
+              ja: '{日|にち}{曜|よう}{日|び}'
             },
             {
               id: 'b',
               label: { en: 'Monday', vi: 'Thứ hai' },
-              jp: '月曜日',
-              ruby: [
-                { base: '月', reading: 'げつ' },
-                { base: '曜', reading: 'よう' },
-                { base: '日', reading: 'び' }
-              ]
+              ja: '{月|げつ}{曜|よう}{日|び}'
             },
             {
               id: 'c',
               label: { en: 'New Year', vi: 'Tết' },
-              jp: 'お正月',
-              ruby: [
-                { base: '正', reading: 'しょう' },
-                { base: '月', reading: 'がつ' }
-              ]
+              ja: 'お{正|しょう}{月|がつ}'
             },
             {
               id: 'd',
               label: { en: 'Weekend evening only', vi: 'Chỉ tối cuối tuần' },
-              jp: '週末の 夜だけ',
-              ruby: [
-                { base: '週', reading: 'しゅう' },
-                { base: '末', reading: 'まつ' },
-                { base: '夜', reading: 'よる' }
-              ]
+              ja: '{週|しゅう}{末|まつ}の {夜|よる}だけ'
             }
           ],
           correctId: 'a'
@@ -1475,35 +905,28 @@ export const n5Lesson13: Lesson = {
         {
           id: 'q2',
           question: { en: 'How was the park?', vi: 'Công viên thế nào?' },
-          jp: '公園は どうでしたか。',
-          ruby: [
-            { base: '公', reading: 'こう' },
-            { base: '園', reading: 'えん' }
-          ],
+          ja: '{公|こう}{園|えん}は どうでしたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Spacious and beautiful', vi: 'Rộng và đẹp' },
-              jp: '広くて、きれいでした',
-              ruby: [{ base: '広', reading: 'ひろ' }]
+              ja: '{広|ひろ}くて、きれいでした'
             },
             {
               id: 'b',
               label: { en: 'Narrow and dirty', vi: 'Chật và bẩn' },
-              jp: '狭くて、きたなかったです',
-              ruby: [{ base: '狭', reading: 'せま' }]
+              ja: '{狭|せま}くて、きたなかったです'
             },
             {
               id: 'c',
               label: { en: 'Empty', vi: 'Vắng' },
-              jp: '人が いませんでした',
-              ruby: [{ base: '人', reading: 'ひと' }]
+              ja: '{人|ひと}が いませんでした'
             },
             {
               id: 'd',
               label: { en: 'Closed', vi: 'Đóng cửa' },
-              jp: '閉まって いました',
-              ruby: [{ base: '閉', reading: 'し' }]
+              ja: '{閉|し}まって いました'
             }
           ],
           correctId: 'a'
@@ -1511,47 +934,28 @@ export const n5Lesson13: Lesson = {
         {
           id: 'q3',
           question: { en: 'What did the children do?', vi: 'Bọn trẻ đã làm gì?' },
-          jp: '子どもは 何を しましたか。',
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '何', reading: 'なに' }
-          ],
+          ja: '{子|こ}どもは {何|なに}を しましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Play near the pool', vi: 'Chơi gần bể bơi' },
-              jp: 'プールの 近くで 遊ぶ',
-              ruby: [
-                { base: '近', reading: 'ちか' },
-                { base: '遊', reading: 'あそ' }
-              ]
+              ja: 'プールの {近|ちか}くで {遊|あそ}ぶ'
             },
             {
               id: 'b',
               label: { en: 'Go skiing', vi: 'Trượt tuyết' },
-              jp: 'スキーに 行く',
-              ruby: [{ base: '行', reading: 'い' }]
+              ja: 'スキーに {行|い}く'
             },
             {
               id: 'c',
               label: { en: 'Eat beef bowl', vi: 'Ăn cơm thịt bò' },
-              jp: '牛丼を 食べる',
-              ruby: [
-                { base: '牛', reading: 'ぎゅう' },
-                { base: '丼', reading: 'どん' },
-                { base: '食', reading: 'た' }
-              ]
+              ja: '{牛|ぎゅう}{丼|どん}を {食|た}べる'
             },
             {
               id: 'd',
               label: { en: 'Study art', vi: 'Học mỹ thuật' },
-              jp: '美術を 勉強する',
-              ruby: [
-                { base: '美', reading: 'び' },
-                { base: '術', reading: 'じゅつ' },
-                { base: '勉', reading: 'べん' },
-                { base: '強', reading: 'きょう' }
-              ]
+              ja: '{美|び}{術|じゅつ}を {勉|べん}{強|きょう}する'
             }
           ],
           correctId: 'a'
@@ -1570,158 +974,79 @@ export const n5Lesson13: Lesson = {
       },
       items: [
         {
-          kana: 'はくぶつかん',
+          word: '{博|はく}{物|ぶつ}{館|かん}',
           partOfSpeech: 'noun',
-          kanji: '博物館',
-          romaji: 'hakubutsukan',
-          meaning: { en: 'museum', vi: 'bảo tàng' },
-          ruby: [
-            { base: '博', reading: 'はく' },
-            { base: '物', reading: 'ぶつ' },
-            { base: '館', reading: 'かん' }
-          ]
+          meaning: { en: 'museum', vi: 'bảo tàng' }
         },
         {
-          kana: 'びじゅつかん',
+          word: '{美|び}{術|じゅつ}{館|かん}',
           partOfSpeech: 'noun',
-          kanji: '美術館',
-          romaji: 'bijutsukan',
-          meaning: { en: 'art museum', vi: 'bảo tàng mỹ thuật' },
-          ruby: [
-            { base: '美', reading: 'び' },
-            { base: '術', reading: 'じゅつ' },
-            { base: '館', reading: 'かん' }
-          ]
+          meaning: { en: 'art museum', vi: 'bảo tàng mỹ thuật' }
         },
         {
-          kana: 'としょかん',
+          word: '{図|と}{書|しょ}{館|かん}',
           partOfSpeech: 'noun',
-          kanji: '図書館',
-          romaji: 'toshokan',
-          meaning: { en: 'library', vi: 'thư viện' },
-          ruby: [
-            { base: '図', reading: 'と' },
-            { base: '書', reading: 'しょ' },
-            { base: '館', reading: 'かん' }
-          ]
+          meaning: { en: 'library', vi: 'thư viện' }
         },
         {
-          kana: 'えいがかん',
+          word: '{映|えい}{画|が}{館|かん}',
           partOfSpeech: 'noun',
-          kanji: '映画館',
-          romaji: 'eigakan',
-          meaning: { en: 'movie theater', vi: 'rạp chiếu phim' },
-          ruby: [
-            { base: '映', reading: 'えい' },
-            { base: '画', reading: 'が' },
-            { base: '館', reading: 'かん' }
-          ]
+          meaning: { en: 'movie theater', vi: 'rạp chiếu phim' }
         },
         {
-          kana: 'こうえん',
+          word: '{公|こう}{園|えん}',
           partOfSpeech: 'noun',
-          kanji: '公園',
-          romaji: 'kōen',
-          meaning: { en: 'park', vi: 'công viên' },
-          ruby: [
-            { base: '公', reading: 'こう' },
-            { base: '園', reading: 'えん' }
-          ]
+          meaning: { en: 'park', vi: 'công viên' }
         },
         {
-          kana: 'ゆうえんち',
+          word: '{遊|ゆう}{園|えん}{地|ち}',
           partOfSpeech: 'noun',
-          kanji: '遊園地',
-          romaji: 'yūenchi',
-          meaning: { en: 'amusement park', vi: 'công viên giải trí' },
-          ruby: [
-            { base: '遊', reading: 'ゆう' },
-            { base: '園', reading: 'えん' },
-            { base: '地', reading: 'ち' }
-          ]
+          meaning: { en: 'amusement park', vi: 'công viên giải trí' }
         },
         {
-          kana: 'おてら',
+          word: 'お{寺|てら}',
           partOfSpeech: 'noun',
-          kanji: 'お寺',
-          romaji: 'otera',
-          meaning: { en: 'Buddhist temple', vi: 'chùa' },
-          ruby: [{ base: '寺', reading: 'てら' }]
+          meaning: { en: 'Buddhist temple', vi: 'chùa' }
         },
         {
-          kana: 'じんじゃ',
+          word: '{神|じん}{社|じゃ}',
           partOfSpeech: 'noun',
-          kanji: '神社',
-          romaji: 'jinja',
-          meaning: { en: 'Shinto shrine', vi: 'đền thờ đạo Thần' },
-          ruby: [
-            { base: '神', reading: 'じん' },
-            { base: '社', reading: 'じゃ' }
-          ]
+          meaning: { en: 'Shinto shrine', vi: 'đền thờ đạo Thần' }
         },
         {
-          kana: 'だいがく',
+          word: '{大|だい}{学|がく}',
           partOfSpeech: 'noun',
-          kanji: '大学',
-          romaji: 'daigaku',
-          meaning: { en: 'university', vi: 'trường đại học' },
-          ruby: [
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' }
-          ]
+          meaning: { en: 'university', vi: 'trường đại học' }
         },
         {
-          kana: 'けいさつしょ',
+          word: '{警|けい}{察|さつ}{署|しょ}',
           partOfSpeech: 'noun',
-          kanji: '警察署',
-          romaji: 'keisatsusho',
-          meaning: { en: 'police station', vi: 'đồn cảnh sát' },
-          ruby: [
-            { base: '警', reading: 'けい' },
-            { base: '察', reading: 'さつ' },
-            { base: '署', reading: 'しょ' }
-          ]
+          meaning: { en: 'police station', vi: 'đồn cảnh sát' }
         },
         {
-          kana: 'こうばん',
+          word: '{交|こう}{番|ばん}',
           partOfSpeech: 'noun',
-          kanji: '交番',
-          romaji: 'kōban',
-          meaning: { en: 'police box', vi: 'bốt cảnh sát' },
-          ruby: [
-            { base: '交', reading: 'こう' },
-            { base: '番', reading: 'ばん' }
-          ]
+          meaning: { en: 'police box', vi: 'bốt cảnh sát' }
         },
         {
-          kana: 'コンビニ',
+          word: 'コンビニ',
           partOfSpeech: 'noun',
-          romaji: 'konbini',
           meaning: { en: 'convenience store', vi: 'convenience store - cửa hàng tiện lợi' }
         },
         {
-          kana: 'スーパー',
+          word: 'スーパー',
           partOfSpeech: 'noun',
-          romaji: 'sūpā',
           meaning: { en: 'supermarket', vi: 'supermarket - siêu thị' }
         },
         {
-          kana: 'デパート',
+          word: 'デパート',
           partOfSpeech: 'noun',
-          romaji: 'depāto',
           meaning: { en: 'department store', vi: 'department store - cửa hàng bách hóa' }
         },
         {
-          kana: 'きっさてん',
+          word: '{喫|きっ}{茶|さ}{店|てん}',
           partOfSpeech: 'noun',
-          kanji: '喫茶店',
-          romaji: 'kissaten',
-          meaning: { en: 'coffee shop, cafe', vi: 'quán giải khát' },
-          ruby: [
-            { base: '喫', reading: 'きっ' },
-            { base: '茶', reading: 'さ' },
-            { base: '店', reading: 'てん' }
-          ]
+          meaning: { en: 'coffee shop, cafe', vi: 'quán giải khát' }
         }
       ]
     },
@@ -1731,21 +1056,18 @@ export const n5Lesson13: Lesson = {
       includeInQuiz: false,
       items: [
         {
-          kana: 'つるや',
+          word: 'つるや',
           partOfSpeech: 'noun',
-          romaji: 'Tsuruya',
           meaning: { en: 'Tsuru-ya (fictional restaurant)', vi: 'Nhà hàng Tsuru-ya (giả định)' }
         },
         {
-          kana: 'アキックス',
+          word: 'アキックス',
           partOfSpeech: 'noun',
-          romaji: 'Akikkusu',
           meaning: { en: 'Akix (fictional company)', vi: 'Công ty Akix (giả định)' }
         },
         {
-          kana: 'おはようテレビ',
+          word: 'おはようテレビ',
           partOfSpeech: 'noun',
-          romaji: 'Ohayō Terebi',
           meaning: {
             en: 'Ohayou TV (fictional TV program)',
             vi: 'Chương trình Ohayou TV (giả định)'

@@ -31,7 +31,6 @@ function kanaCards(script: 'hiragana' | 'katakana', mark: 'h' | 'k'): Resolvable
       type: 'kana',
       item: {
         kana: cell.char,
-        romaji: cell.romaji,
         meaning: { en: cell.romaji, vi: cell.romaji }
       }
     });
@@ -59,7 +58,6 @@ function radicalCardGroups(): ResolvableFlashcard[][] {
       type: 'radical' as const,
       item: {
         kana: glyph,
-        romaji: radical.hanViet,
         meaning,
         radicalNumber: radical.number,
         ...(index > 0 && { variantOf: radical.char })

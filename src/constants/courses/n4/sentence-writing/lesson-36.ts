@@ -10,107 +10,56 @@ export const n4Lesson36SentenceWriting: LessonSentenceWriting = {
             en: 'I try to save money every month.',
             vi: 'Tôi cố gắng tiết kiệm tiền hàng tháng.'
           },
-          jp: '毎月 貯金する ように しています。',
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '月', reading: 'つき' },
-            { base: '貯', reading: 'ちょ' },
-            { base: '金', reading: 'きん' }
-          ]
+          ja: '{毎|まい}{月|つき} {貯|ちょ}{金|きん}する ように しています。'
         },
         {
           prompt: {
             en: 'I try to do kendo every week.',
             vi: 'Tôi cố gắng tập kiếm đạo hàng tuần.'
           },
-          jp: '毎週 剣道を する ように しています。',
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '週', reading: 'しゅう' },
-            { base: '剣', reading: 'けん' },
-            { base: '道', reading: 'どう' }
-          ]
+          ja: '{毎|まい}{週|しゅう} {剣|けん}{道|どう}を する ように しています。'
         },
         {
           prompt: {
             en: 'I make a point of walking for 30 minutes every morning.',
             vi: 'Tôi cố gắng đi bộ 30 phút mỗi sáng.'
           },
-          jp: '毎朝 30分 歩く ように しています。',
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '朝', reading: 'あさ' },
-            { base: '分', reading: 'ぷん' },
-            { base: '歩', reading: 'ある' }
-          ]
+          ja: '{毎|まい}{朝|あさ} 30{分|ぷん} {歩|ある}く ように しています。'
         },
         {
           prompt: {
             en: 'I put food in the fridge so it will not go bad.',
             vi: 'Tôi cho thức ăn vào tủ lạnh để không bị thiu.'
           },
-          jp: '食べ物が 腐らない ように 冷蔵庫に 入れます。',
-          ruby: [
-            { base: '食', reading: 'た' },
-            { base: '物', reading: 'もの' },
-            { base: '腐', reading: 'くさ' },
-            { base: '冷', reading: 'れい' },
-            { base: '蔵', reading: 'ぞう' },
-            { base: '庫', reading: 'こ' },
-            { base: '入', reading: 'い' }
-          ]
+          ja: '{食|た}べ{物|もの}が {腐|くさ}らない ように {冷|れい}{蔵|ぞう}{庫|こ}に {入|い}れます。'
         },
         {
           prompt: {
             en: 'I leave early so I will not hit rush hour.',
             vi: 'Tôi ra sớm để không mắc kẹt giờ cao điểm.'
           },
-          jp: 'ラッシュに 入らない ように 早く 出ます。',
-          ruby: [
-            { base: '入', reading: 'はい' },
-            { base: '早', reading: 'はや' },
-            { base: '出', reading: 'で' }
-          ]
+          ja: 'ラッシュに {入|はい}らない ように {早|はや}く {出|で}ます。'
         },
         {
           prompt: {
             en: 'I speak Japanese as much as possible.',
             vi: 'Tôi nói tiếng Nhật trong mức có thể.'
           },
-          jp: 'できるだけ 日本語を 話す ように しています。',
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '語', reading: 'ご' },
-            { base: '話', reading: 'はな' }
-          ]
+          ja: 'できるだけ {日|に}{本|ほん}{語|ご}を {話|はな}す ように しています。'
         },
         {
           prompt: {
             en: 'I read books so I can talk about space.',
             vi: 'Tôi đọc sách để nói được về vũ trụ.'
           },
-          jp: '宇宙の 話が できる ように 本を 読みます。',
-          ruby: [
-            { base: '宇', reading: 'う' },
-            { base: '宙', reading: 'ちゅう' },
-            { base: '話', reading: 'はな' },
-            { base: '本', reading: 'ほん' },
-            { base: '読', reading: 'よ' }
-          ]
+          ja: '{宇|う}{宙|ちゅう}の {話|はな}が できる ように {本|ほん}を {読|よ}みます。'
         },
         {
           prompt: {
             en: 'I try to take the stairs instead of the elevator.',
             vi: 'Tôi cố gắng đi cầu thang thay vì dùng thang máy.'
           },
-          jp: 'エレベーターを 使わないで、階段を 使う ように しています。',
-          ruby: [
-            { base: '使', reading: 'つか' },
-            { base: '階', reading: 'かい' },
-            { base: '段', reading: 'だん' },
-            { base: '使', reading: 'つか' }
-          ]
+          ja: 'エレベーターを {使|つか}わないで、{階|かい}{段|だん}を {使|つか}う ように しています。'
         }
       ]
     },
@@ -122,90 +71,49 @@ export const n4Lesson36SentenceWriting: LessonSentenceWriting = {
             en: 'I have finally become able to swim.',
             vi: 'Cuối cùng tôi đã bơi được.'
           },
-          jp: 'やっと 水泳が できる ようになりました。',
-          ruby: [
-            { base: '水', reading: 'すい' },
-            { base: '泳', reading: 'えい' }
-          ]
+          ja: 'やっと {水|すい}{泳|えい}が できる ようになりました。'
         },
         {
           prompt: {
             en: 'These days I have become fairly used to work.',
             vi: 'Dạo này tôi đã khá quen với công việc.'
           },
-          jp: 'このごろ 仕事に かなり 慣れる ようになりました。',
-          ruby: [
-            { base: '仕', reading: 'し' },
-            { base: '事', reading: 'ごと' },
-            { base: '慣', reading: 'な' }
-          ]
+          ja: 'このごろ {仕|し}{事|ごと}に かなり {慣|な}れる ようになりました。'
         },
         {
           prompt: {
             en: 'I have become able to play that song well.',
             vi: 'Tôi đã chơi giỏi được bản nhạc đó.'
           },
-          jp: 'あの 曲が 上手に 弾ける ようになりました。',
-          ruby: [
-            { base: '曲', reading: 'きょく' },
-            { base: '上', reading: 'じょう' },
-            { base: '手', reading: 'ず' },
-            { base: '弾', reading: 'ひ' }
-          ]
+          ja: 'あの {曲|きょく}が {上|じょう}{手|ず}に {弾|ひ}ける ようになりました。'
         },
         {
           prompt: {
             en: 'I have started taking on new challenges more than before.',
             vi: 'Tôi đã bắt đầu thử sức với những điều mới nhiều hơn trước.'
           },
-          jp: '前より 新しい ことに チャレンジする ようになりました。',
-          ruby: [
-            { base: '前', reading: 'まえ' },
-            { base: '新', reading: 'あたら' }
-          ]
+          ja: '{前|まえ}より {新|あたら}しい ことに チャレンジする ようになりました。'
         },
         {
           prompt: {
             en: 'These days many people have started reading books on their phones.',
             vi: 'Gần đây nhiều người đã chuyển sang đọc sách trên điện thoại.'
           },
-          jp: '最近は 多くの 人が スマホで 本を 読む ようになりました。',
-          ruby: [
-            { base: '最', reading: 'さい' },
-            { base: '近', reading: 'きん' },
-            { base: '多', reading: 'おお' },
-            { base: '人', reading: 'ひと' },
-            { base: '本', reading: 'ほん' },
-            { base: '読', reading: 'よ' }
-          ]
+          ja: '{最|さい}{近|きん}は {多|おお}くの {人|ひと}が スマホで {本|ほん}を {読|よ}む ようになりました。'
         },
         {
           prompt: {
             en: 'I can finally read Japanese newspapers.',
             vi: 'Cuối cùng tôi cũng đọc được báo tiếng Nhật.'
           },
-          jp: 'やっと 日本語の 新聞が 読める ようになりました。',
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '語', reading: 'ご' },
-            { base: '新', reading: 'しん' },
-            { base: '聞', reading: 'ぶん' },
-            { base: '読', reading: 'よ' }
-          ]
+          ja: 'やっと {日|に}{本|ほん}{語|ご}の {新|しん}{聞|ぶん}が {読|よ}める ようになりました。'
         },
         {
           prompt: {
             en: 'My child has started eating vegetables.',
             vi: 'Con tôi đã chịu ăn rau rồi.'
           },
-          jp: '子どもが 野菜を 食べる ようになりました。',
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '野', reading: 'や' },
-            { base: '菜', reading: 'さい' },
-            { base: '食', reading: 'た' }
-          ]
+          ja: '{子|こ}どもが {野|や}{菜|さい}を {食|た}べる ようになりました。'
         }
       ]
     },
@@ -217,62 +125,35 @@ export const n4Lesson36SentenceWriting: LessonSentenceWriting = {
             en: 'Please be careful so you do not get into an accident.',
             vi: 'Hãy cẩn thận để không gặp tai nạn.'
           },
-          jp: '事故に あわない ように、気を つけて ください。',
-          ruby: [
-            { base: '事', reading: 'じ' },
-            { base: '故', reading: 'こ' },
-            { base: '気', reading: 'き' }
-          ]
+          ja: '{事|じ}{故|こ}に あわない ように、{気|き}を つけて ください。'
         },
         {
           prompt: {
             en: 'Please make sure you are not late for the meeting.',
             vi: 'Hãy cố gắng đừng đến họp muộn.'
           },
-          jp: '会議には 遅れない ように して ください。',
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '遅', reading: 'おく' }
-          ]
+          ja: '{会|かい}{議|ぎ}には {遅|おく}れない ように して ください。'
         },
         {
           prompt: {
             en: 'Please be sure to come by eight tomorrow.',
             vi: 'Ngày mai hãy đến trước 8 giờ nhé.'
           },
-          jp: 'あしたは 8時までに 来る ように して ください。',
-          ruby: [
-            { base: '時', reading: 'じ' },
-            { base: '来', reading: 'く' }
-          ]
+          ja: 'あしたは 8{時|じ}までに {来|く}る ように して ください。'
         },
         {
           prompt: {
             en: 'Please make sure not to forget the important documents.',
             vi: 'Hãy nhớ đừng quên giấy tờ quan trọng.'
           },
-          jp: '大切な 書類を 忘れない ように して ください。',
-          ruby: [
-            { base: '大', reading: 'たい' },
-            { base: '切', reading: 'せつ' },
-            { base: '書', reading: 'しょ' },
-            { base: '類', reading: 'るい' },
-            { base: '忘', reading: 'わす' }
-          ]
+          ja: '{大|たい}{切|せつ}な {書|しょ}{類|るい}を {忘|わす}れない ように して ください。'
         },
         {
           prompt: {
             en: 'Please make sure to take your medicine before bed.',
             vi: 'Hãy nhớ uống thuốc trước khi ngủ.'
           },
-          jp: '寝る 前に 薬を 飲む ように して ください。',
-          ruby: [
-            { base: '寝', reading: 'ね' },
-            { base: '前', reading: 'まえ' },
-            { base: '薬', reading: 'くすり' },
-            { base: '飲', reading: 'の' }
-          ]
+          ja: '{寝|ね}る {前|まえ}に {薬|くすり}を {飲|の}む ように して ください。'
         }
       ]
     },
@@ -284,102 +165,49 @@ export const n4Lesson36SentenceWriting: LessonSentenceWriting = {
             en: 'I am free today, so let us go see a movie or something.',
             vi: 'Hôm nay rảnh nên đi xem phim đi.'
           },
-          jp: '今日は 暇だから、映画でも 見に 行こう。',
-          ruby: [
-            { base: '今', reading: 'きょ' },
-            { base: '日', reading: 'う' },
-            { base: '暇', reading: 'ひま' },
-            { base: '映', reading: 'えい' },
-            { base: '画', reading: 'が' },
-            { base: '見', reading: 'み' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{今|きょ}{日|う}は {暇|ひま}だから、{映|えい}{画|が}でも {見|み}に {行|い}こう。'
         },
         {
           prompt: {
             en: 'It is quiet here, so let us study here.',
             vi: 'Chỗ này yên tĩnh nên mình học ở đây nhé.'
           },
-          jp: 'ここは 静かだから、ここで 勉強しましょう。',
-          ruby: [
-            { base: '静', reading: 'しず' },
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' }
-          ]
+          ja: 'ここは {静|しず}かだから、ここで {勉|べん}{強|きょう}しましょう。'
         },
         {
           prompt: {
             en: 'Trains are convenient, so I use them every day.',
             vi: 'Tàu điện tiện nên ngày nào tôi cũng đi.'
           },
-          jp: '電車は 便利だから、毎日 使っています。',
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '便', reading: 'べん' },
-            { base: '利', reading: 'り' },
-            { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'にち' },
-            { base: '使', reading: 'つか' }
-          ]
+          ja: '{電|でん}{車|しゃ}は {便|べん}{利|り}だから、{毎|まい}{日|にち} {使|つか}っています。'
         },
         {
           prompt: {
             en: 'This river is dangerous, so please do not swim in it.',
             vi: 'Con sông này nguy hiểm, xin đừng bơi.'
           },
-          jp: 'この 川は 危険ですから、泳がないで ください。',
-          ruby: [
-            { base: '川', reading: 'かわ' },
-            { base: '危', reading: 'き' },
-            { base: '険', reading: 'けん' },
-            { base: '泳', reading: 'およ' }
-          ]
+          ja: 'この {川|かわ}は {危|き}{険|けん}ですから、{泳|およ}がないで ください。'
         },
         {
           prompt: {
             en: 'My grandmother is in good health, so she goes swimming every morning.',
             vi: 'Bà tôi khỏe nên sáng nào cũng đi bơi.'
           },
-          jp: '祖母は 元気だから、毎朝 プールへ 泳ぎに 行きます。',
-          ruby: [
-            { base: '祖', reading: 'そ' },
-            { base: '母', reading: 'ぼ' },
-            { base: '元', reading: 'げん' },
-            { base: '気', reading: 'き' },
-            { base: '毎', reading: 'まい' },
-            { base: '朝', reading: 'あさ' },
-            { base: '泳', reading: 'およ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{祖|そ}{母|ぼ}は {元|げん}{気|き}だから、{毎|まい}{朝|あさ} プールへ {泳|およ}ぎに {行|い}きます。'
         },
         {
           prompt: {
             en: 'It is far from the station and inconvenient, so I want to move.',
             vi: 'Xa ga, bất tiện nên tôi muốn chuyển nhà.'
           },
-          jp: '駅から 遠くて 不便だから、引っ越したいです。',
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '遠', reading: 'とお' },
-            { base: '不', reading: 'ふ' },
-            { base: '便', reading: 'べん' },
-            { base: '引', reading: 'ひ' },
-            { base: '越', reading: 'こ' }
-          ]
+          ja: '{駅|えき}から {遠|とお}くて {不|ふ}{便|べん}だから、{引|ひ}っ{越|こ}したいです。'
         },
         {
           prompt: {
             en: 'It is going to rain tomorrow, so take an umbrella.',
             vi: 'Mai trời mưa nên nhớ mang ô.'
           },
-          jp: 'あしたは 雨だから、傘を 持って 行って ください。',
-          ruby: [
-            { base: '雨', reading: 'あめ' },
-            { base: '傘', reading: 'かさ' },
-            { base: '持', reading: 'も' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: 'あしたは {雨|あめ}だから、{傘|かさ}を {持|も}って {行|い}って ください。'
         }
       ]
     }
@@ -390,28 +218,14 @@ export const n4Lesson36SentenceWriting: LessonSentenceWriting = {
         en: 'Guest, are you doing something special today?',
         vi: 'Quý khách hôm nay có làm điều gì đặc biệt không?'
       },
-      jp: 'お客様、今日は 特別な ことを していらっしゃいますか。',
-      ruby: [
-        { base: '客', reading: 'きゃく' },
-        { base: '様', reading: 'さま' },
-        { base: '今', reading: 'きょ' },
-        { base: '日', reading: 'う' },
-        { base: '特', reading: 'とく' },
-        { base: '別', reading: 'べつ' }
-      ]
+      ja: 'お{客|きゃく}{様|さま}、{今|きょ}{日|う}は {特|とく}{別|べつ}な ことを していらっしゃいますか。'
     },
     {
       prompt: {
         en: 'I make an effort to exercise every day.',
         vi: 'Tôi cố gắng vận động mỗi ngày.'
       },
-      jp: '毎日 運動する ように しています。',
-      ruby: [
-        { base: '毎', reading: 'まい' },
-        { base: '日', reading: 'にち' },
-        { base: '運', reading: 'うん' },
-        { base: '動', reading: 'どう' }
-      ]
+      ja: '{毎|まい}{日|にち} {運|うん}{動|どう}する ように しています。'
     }
   ]
 };

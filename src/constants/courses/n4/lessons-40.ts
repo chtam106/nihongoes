@@ -14,422 +14,244 @@ export const n4Lesson40: Lesson = {
   },
   vocab: [
     {
-      kana: 'かぞえます',
+      word: '{数|かぞ}えます',
       partOfSpeech: 'verb',
-      kanji: '数えます',
-      romaji: 'kazoemasu',
-      meaning: { en: 'to count', vi: 'đếm' },
-      ruby: [{ base: '数', reading: 'かぞ' }]
+      meaning: { en: 'to count', vi: 'đếm' }
     },
     {
-      kana: 'はかります',
+      word: '{測|はか}ります、{量|はか}ります',
+      reading: 'はかります',
       partOfSpeech: 'verb',
-      kanji: '測ります、量ります',
-      romaji: 'hakarimasu',
-      meaning: { en: 'to measure, to weigh', vi: 'đo, cân' },
-      ruby: [
-        { base: '測', reading: 'はか' },
-        { base: '量', reading: 'はか' }
-      ]
+      meaning: { en: 'to measure, to weigh', vi: 'đo, cân' }
     },
     {
-      kana: 'たしかめます',
+      word: '{確|たし}かめます',
       partOfSpeech: 'verb',
-      kanji: '確かめます',
-      romaji: 'tashikamemasu',
-      meaning: { en: 'to confirm, to verify', vi: 'xác nhận' },
-      ruby: [{ base: '確', reading: 'たし' }]
+      meaning: { en: 'to confirm, to verify', vi: 'xác nhận' }
     },
     {
-      kana: 'あいます',
+      word: '{合|あ}います',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: '合います',
-      romaji: 'aimasu',
-      meaning: { en: 'to fit [サイズが～: size]', vi: 'vừa [cỡ ~]' },
-      ruby: [{ base: '合', reading: 'あ' }]
+      meaning: { en: 'to fit [サイズが～: size]', vi: 'vừa [cỡ ~]' }
     },
     {
-      kana: 'しゅっぱつします',
+      word: '{出|しゅっ}{発|ぱつ}します',
       partOfSpeech: 'verb',
-      kanji: '出発します',
-      romaji: 'shuppatsu shimasu',
-      meaning: { en: 'to depart', vi: 'xuất phát' },
-      ruby: [
-        { base: '出', reading: 'しゅっ' },
-        { base: '発', reading: 'ぱつ' }
-      ]
+      meaning: { en: 'to depart', vi: 'xuất phát' }
     },
     {
-      kana: 'とうちゃくします',
+      word: '{到|とう}{着|ちゃく}します',
       partOfSpeech: 'verb',
-      kanji: '到着します',
-      romaji: 'tōchaku shimasu',
-      meaning: { en: 'to arrive', vi: 'đến nơi, tới nơi' },
-      ruby: [
-        { base: '到', reading: 'とう' },
-        { base: '着', reading: 'ちゃく' }
-      ]
+      meaning: { en: 'to arrive', vi: 'đến nơi, tới nơi' }
     },
     {
-      kana: 'よいます',
+      word: '{酔|よ}います',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: '酔います',
-      romaji: 'yoimasu',
-      meaning: { en: 'to get drunk', vi: 'say rượu' },
-      ruby: [{ base: '酔', reading: 'よ' }]
+      meaning: { en: 'to get drunk', vi: 'say rượu' }
     },
     {
-      kana: 'うまくいきます',
+      word: 'うまくいきます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      romaji: 'umaku ikimasu',
       meaning: { en: 'to go well, to succeed', vi: 'thuận lợi, suôn sẻ' }
     },
     {
-      kana: 'でます',
+      word: '{出|で}ます',
       partOfSpeech: 'verb',
-      kanji: '出ます',
-      romaji: 'demasu',
-      meaning: { en: 'to appear [問題が～: a problem on a test]', vi: 'có [nội dung câu hỏi thi]' },
-      ruby: [{ base: '出', reading: 'で' }]
+      meaning: { en: 'to appear [問題が～: a problem on a test]', vi: 'có [nội dung câu hỏi thi]' }
     },
     {
-      kana: 'そうだんします',
+      word: '{相|そう}{談|だん}します',
       partOfSpeech: 'verb',
-      kanji: '相談します',
-      romaji: 'sōdan shimasu',
-      meaning: { en: 'to consult, to discuss', vi: 'nói chuyện, thảo luận' },
-      ruby: [
-        { base: '相', reading: 'そう' },
-        { base: '談', reading: 'だん' }
-      ]
+      meaning: { en: 'to consult, to discuss', vi: 'nói chuyện, thảo luận' }
     },
     {
-      kana: 'ひつよう [な]',
+      word: '{必|ひつ}{要|よう} [な]',
       partOfSpeech: 'adjective',
-      kanji: '必要 [な]',
-      romaji: 'hitsuyō [na]',
-      meaning: { en: 'necessary', vi: 'cần thiết' },
-      ruby: [
-        { base: '必', reading: 'ひつ' },
-        { base: '要', reading: 'よう' }
-      ]
+      meaning: { en: 'necessary', vi: 'cần thiết' }
     },
     {
-      kana: 'てんきよほう',
+      word: '{天|てん}{気|き}{予|よ}{報|ほう}',
       partOfSpeech: 'noun',
-      kanji: '天気予報',
-      romaji: 'tenki yohō',
-      meaning: { en: 'weather forecast', vi: 'dự báo thời tiết' },
-      ruby: [
-        { base: '天', reading: 'てん' },
-        { base: '気', reading: 'き' },
-        { base: '予', reading: 'よ' },
-        { base: '報', reading: 'ほう' }
-      ]
+      meaning: { en: 'weather forecast', vi: 'dự báo thời tiết' }
     },
     {
-      kana: 'ぼうねんかい',
+      word: '{忘|ぼう}{年|ねん}{会|かい}',
       partOfSpeech: 'noun',
-      kanji: '忘年会',
-      romaji: 'bōnenkai',
-      meaning: { en: 'year-end party', vi: 'tiệc cuối năm, tiệc tất niên' },
-      ruby: [
-        { base: '忘', reading: 'ぼう' },
-        { base: '年', reading: 'ねん' },
-        { base: '会', reading: 'かい' }
-      ]
+      meaning: { en: 'year-end party', vi: 'tiệc cuối năm, tiệc tất niên' }
     },
     {
-      kana: 'しんねんかい',
+      word: '{新|しん}{年|ねん}{会|かい}',
       partOfSpeech: 'noun',
-      kanji: '新年会',
-      romaji: 'shinnenkai',
-      meaning: { en: 'New Year party', vi: 'tiệc đầu năm' },
-      ruby: [
-        { base: '新', reading: 'しん' },
-        { base: '年', reading: 'ねん' },
-        { base: '会', reading: 'かい' }
-      ]
+      meaning: { en: 'New Year party', vi: 'tiệc đầu năm' }
     },
     {
-      kana: 'にじかい',
+      word: '{二|に}{次|じ}{会|かい}',
       partOfSpeech: 'noun',
-      kanji: '二次会',
-      romaji: 'nijikai',
-      meaning: { en: 'after-party (second round)', vi: 'tăng hai, hiệp hai' },
-      ruby: [
-        { base: '二', reading: 'に' },
-        { base: '次', reading: 'じ' },
-        { base: '会', reading: 'かい' }
-      ]
+      meaning: { en: 'after-party (second round)', vi: 'tăng hai, hiệp hai' }
     },
     {
-      kana: 'はっぴょうかい',
+      word: '{発|はっ}{表|ぴょう}{会|かい}',
       partOfSpeech: 'noun',
-      kanji: '発表会',
-      romaji: 'happyōkai',
-      meaning: { en: 'presentation event, recital', vi: 'buổi phát biểu' },
-      ruby: [
-        { base: '発', reading: 'はっ' },
-        { base: '表', reading: 'ぴょう' },
-        { base: '会', reading: 'かい' }
-      ]
+      meaning: { en: 'presentation event, recital', vi: 'buổi phát biểu' }
     },
     {
-      kana: 'たいかい',
+      word: '{大|たい}{会|かい}',
       partOfSpeech: 'noun',
-      kanji: '大会',
-      romaji: 'taikai',
-      meaning: { en: 'tournament, convention', vi: 'hội thi, cuộc thi' },
-      ruby: [
-        { base: '大', reading: 'たい' },
-        { base: '会', reading: 'かい' }
-      ]
+      meaning: { en: 'tournament, convention', vi: 'hội thi, cuộc thi' }
     },
     {
-      kana: 'マラソン',
+      word: 'マラソン',
       partOfSpeech: 'noun',
-      romaji: 'marason',
       meaning: { en: 'marathon', vi: 'marathon - ma-ra-tông' }
     },
     {
-      kana: 'コンテスト',
+      word: 'コンテスト',
       partOfSpeech: 'noun',
-      romaji: 'kontesuto',
       meaning: { en: 'contest', vi: 'contest - cuộc thi' }
     },
     {
-      kana: 'おもて',
+      word: '{表|おもて}',
       partOfSpeech: 'noun',
-      kanji: '表',
-      romaji: 'omote',
-      meaning: { en: 'front, right side', vi: 'mặt phải, mặt trước' },
-      ruby: [{ base: '表', reading: 'おもて' }]
+      meaning: { en: 'front, right side', vi: 'mặt phải, mặt trước' }
     },
     {
-      kana: 'うら',
+      word: '{裏|うら}',
       partOfSpeech: 'noun',
-      kanji: '裏',
-      romaji: 'ura',
-      meaning: { en: 'back, reverse side', vi: 'mặt trái, mặt sau' },
-      ruby: [{ base: '裏', reading: 'うら' }]
+      meaning: { en: 'back, reverse side', vi: 'mặt trái, mặt sau' }
     },
     {
-      kana: 'まちがい',
+      word: 'まちがい',
       partOfSpeech: 'noun',
-      romaji: 'machigai',
       meaning: { en: 'mistake, error', vi: 'sai sót' }
     },
     {
-      kana: 'きず',
+      word: '{傷|きず}',
       partOfSpeech: 'noun',
-      kanji: '傷',
-      romaji: 'kizu',
-      meaning: { en: 'injury, scratch', vi: 'vết thương, vết trầy, vết xước' },
-      ruby: [{ base: '傷', reading: 'きず' }]
+      meaning: { en: 'injury, scratch', vi: 'vết thương, vết trầy, vết xước' }
     },
     {
-      kana: 'ズボン',
+      word: 'ズボン',
       partOfSpeech: 'noun',
-      romaji: 'zubon',
       meaning: { en: 'trousers, pants', vi: 'quần' }
     },
     {
-      kana: 'おとしより',
+      word: 'お{年|とし}{寄|よ}り',
       partOfSpeech: 'noun',
-      kanji: 'お年寄り',
-      romaji: 'o-toshiyori',
-      meaning: { en: 'elderly person (polite)', vi: 'người già, người cao tuổi' },
-      ruby: [
-        { base: '年', reading: 'とし' },
-        { base: '寄', reading: 'よ' }
-      ]
+      meaning: { en: 'elderly person (polite)', vi: 'người già, người cao tuổi' }
     },
     {
-      kana: 'ながさ',
+      word: '{長|なが}さ',
       partOfSpeech: 'noun',
-      kanji: '長さ',
-      romaji: 'nagasa',
-      meaning: { en: 'length', vi: 'chiều dài' },
-      ruby: [{ base: '長', reading: 'なが' }]
+      meaning: { en: 'length', vi: 'chiều dài' }
     },
     {
-      kana: 'おもさ',
+      word: '{重|おも}さ',
       partOfSpeech: 'noun',
-      kanji: '重さ',
-      romaji: 'omosa',
-      meaning: { en: 'weight', vi: 'trọng lượng' },
-      ruby: [{ base: '重', reading: 'おも' }]
+      meaning: { en: 'weight', vi: 'trọng lượng' }
     },
     {
-      kana: 'たかさ',
+      word: '{高|たか}{さ|さ}',
       partOfSpeech: 'noun',
-      kanji: '高さ',
-      romaji: 'takasa',
-      meaning: { en: 'height', vi: 'chiều cao' },
-      ruby: [
-        { base: '高', reading: 'たか' },
-        { base: 'さ', reading: 'さ' }
-      ]
+      meaning: { en: 'height', vi: 'chiều cao' }
     },
     {
-      kana: 'おおきさ',
+      word: '{大|おお}きさ',
       partOfSpeech: 'noun',
-      kanji: '大きさ',
-      romaji: 'ōkisa',
-      meaning: { en: 'size', vi: 'kích thước, độ lớn' },
-      ruby: [{ base: '大', reading: 'おお' }]
+      meaning: { en: 'size', vi: 'kích thước, độ lớn' }
     },
     {
-      kana: '～びん',
+      word: '～{便|びん}',
       partOfSpeech: 'suffix',
-      kanji: '～便',
-      romaji: '~bin',
-      meaning: { en: 'flight (counter for services)', vi: 'chuyến ~' },
-      ruby: [{ base: '便', reading: 'びん' }]
+      meaning: { en: 'flight (counter for services)', vi: 'chuyến ~' }
     },
     {
-      kana: '～こ',
+      word: '～{個|こ}',
       partOfSpeech: 'suffix',
-      kanji: '～個',
-      romaji: '~ko',
-      meaning: { en: 'counter for small items', vi: 'cái, chiếc (đếm vật nhỏ)' },
-      ruby: [{ base: '個', reading: 'こ' }]
+      meaning: { en: 'counter for small items', vi: 'cái, chiếc (đếm vật nhỏ)' }
     },
     {
-      kana: '～ほん',
+      word: '～{本|ほん}',
       partOfSpeech: 'suffix',
-      kanji: '～本',
-      romaji: '~hon',
       meaning: {
         en: 'counter for long cylindrical objects',
         vi: 'cái, cây, chiếc (vật dạng dài)'
-      },
-      ruby: [{ base: '本', reading: 'ほん' }]
+      }
     },
     {
-      kana: '～はい',
+      word: '～{杯|はい}',
       partOfSpeech: 'suffix',
-      kanji: '～杯',
-      romaji: '~hai',
-      meaning: { en: 'counter for cupfuls', vi: 'cốc, ly (đồ uống)' },
-      ruby: [{ base: '杯', reading: 'はい' }]
+      meaning: { en: 'counter for cupfuls', vi: 'cốc, ly (đồ uống)' }
     },
     {
-      kana: '～センチ',
+      word: '～センチ',
       partOfSpeech: 'suffix',
-      romaji: '~senchi',
       meaning: { en: 'centimeter', vi: 'xăng-ti-mét' }
     },
     {
-      kana: '～ミリ',
+      word: '～ミリ',
       partOfSpeech: 'suffix',
-      romaji: '~miri',
       meaning: { en: 'millimeter', vi: 'mi-li-mét' }
     },
     {
-      kana: '～グラム',
+      word: '～グラム',
       partOfSpeech: 'suffix',
-      romaji: '~guramu',
       meaning: { en: 'gram', vi: 'gam (đơn vị khối lượng)' }
     },
     {
-      kana: '～いじょう',
+      word: '～{以|い}{上|じょう}',
       partOfSpeech: 'suffix',
-      kanji: '～以上',
-      romaji: '~ijō',
-      meaning: { en: 'more than ~, above ~', vi: 'trên ~' },
-      ruby: [
-        { base: '以', reading: 'い' },
-        { base: '上', reading: 'じょう' }
-      ]
+      meaning: { en: 'more than ~, above ~', vi: 'trên ~' }
     },
     {
-      kana: '～いか',
+      word: '～{以|い}{下|か}',
       partOfSpeech: 'suffix',
-      kanji: '～以下',
-      romaji: '~ika',
-      meaning: { en: 'less than ~, below ~', vi: 'dưới ~' },
-      ruby: [
-        { base: '以', reading: 'い' },
-        { base: '下', reading: 'か' }
-      ]
+      meaning: { en: 'less than ~, below ~', vi: 'dưới ~' }
     },
     {
-      kana: 'どうでしょうか',
+      word: 'どうでしょうか',
       partOfSpeech: 'expression',
-      romaji: 'Dō deshō ka',
       meaning: { en: 'How is it? (polite)', vi: 'Như thế nào ạ?' }
     },
     {
-      kana: 'テスト',
+      word: 'テスト',
       partOfSpeech: 'noun',
-      romaji: 'tesuto',
       meaning: { en: 'test, exam', vi: 'test - bài kiểm tra' }
     },
     {
-      kana: 'せいせき',
+      word: '{成|せい}{績|せき}',
       partOfSpeech: 'noun',
-      kanji: '成績',
-      romaji: 'seiseki',
-      meaning: { en: 'grades, results', vi: 'thành tích' },
-      ruby: [
-        { base: '成', reading: 'せい' },
-        { base: '績', reading: 'せき' }
-      ]
+      meaning: { en: 'grades, results', vi: 'thành tích' }
     },
     {
-      kana: 'ところで',
+      word: 'ところで',
       partOfSpeech: 'conjunction',
-      romaji: 'tokorode',
       meaning: { en: 'by the way', vi: 'nhân tiện' }
     },
     {
-      kana: 'ようす',
+      word: '{様|よう}{子|す}',
       partOfSpeech: 'noun',
-      kanji: '様子',
-      romaji: 'yōsu',
-      meaning: { en: 'appearance, situation', vi: 'bộ dạng, tình hình' },
-      ruby: [
-        { base: '様', reading: 'よう' },
-        { base: '子', reading: 'す' }
-      ]
+      meaning: { en: 'appearance, situation', vi: 'bộ dạng, tình hình' }
     }
   ],
   phrases: [
     {
-      kana: 'JL107びんが なんじに つくか、しらべて ください。',
+      word: 'JL107{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。',
       partOfSpeech: 'expression',
-      kanji: 'JL107便が 何時に 着くか、調べて ください。',
-      romaji: 'JL107-bin ga nan-ji ni tsuku ka, shirabete kudasai.',
       meaning: {
         en: 'Please check what time JL107 arrives.',
         vi: 'Anh/chị hãy kiểm tra xem chuyến bay JL107 đến lúc mấy giờ.'
-      },
-      ruby: [
-        { base: '便', reading: 'びん' },
-        { base: '何', reading: 'なん' },
-        { base: '時', reading: 'じ' },
-        { base: '着', reading: 'つ' },
-        { base: '調', reading: 'しら' }
-      ]
+      }
     },
     {
-      kana: 'この ズボン、ためしに はいて みて も いいですか。',
+      word: 'この ズボン、{試|ため}しに {履|は}いて みて も いいですか。',
       partOfSpeech: 'expression',
-      kanji: 'この ズボン、試しに 履いて みて も いいですか。',
-      romaji: 'Kono zubon, tameshi ni haite mite mo ii desu ka.',
       meaning: {
         en: 'May I try on these pants?',
         vi: 'Tôi mặc thử cái quần này được không?'
-      },
-      ruby: [
-        { base: '試', reading: 'ため' },
-        { base: '履', reading: 'は' }
-      ]
+      }
     }
   ],
   conversation: [
@@ -443,102 +265,51 @@ export const n4Lesson40: Lesson = {
       lines: [
         {
           speakerId: 'klara',
-          jp: '先生、ハンスは 学校で どうですか。友だちが できるか 心配 なんです。',
-          romaji: 'Sensei, Hansu wa gakkō de dō desu ka. Tomodachi ga dekiru ka shinpai nan desu.',
+          ja: '{先|せん}{生|せい}、ハンスは {学|がっ}{校|こう}で どうですか。{友|とも}だちが できるか {心|しん}{配|ぱい} なんです。',
           meaning: {
             en: 'Teacher, how is Hans at school? I worry whether he can make friends.',
             vi: 'Thưa cô, Hans ở trường như thế nào ạ? Tôi lo không biết nó có kết bạn được không.'
-          },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '学', reading: 'がっ' },
-            { base: '校', reading: 'こう' },
-            { base: '友', reading: 'とも' },
-            { base: '心', reading: 'しん' },
-            { base: '配', reading: 'ぱい' }
-          ]
+          }
         },
         {
           speakerId: 'ito',
-          jp: '心配しないで ください。クラスで とても 人気ですよ。',
-          romaji: 'Shinpai shinaide kudasai. Kurasu de totemo ninki desu yo.',
+          ja: '{心|しん}{配|ぱい}しないで ください。クラスで とても {人|にん}{気|き}ですよ。',
           meaning: {
             en: 'Please do not worry. He is very popular in class.',
             vi: 'Đừng lo. Ở lớp em Hans rất được các bạn quý.'
-          },
-          ruby: [
-            { base: '心', reading: 'しん' },
-            { base: '配', reading: 'ぱい' },
-            { base: '人', reading: 'にん' },
-            { base: '気', reading: 'き' }
-          ]
+          }
         },
         {
           speakerId: 'klara',
-          jp: 'それなら 安心です。勉強は どうですか。',
-          romaji: 'Sorenara anshin desu. Benkyō wa dō desu ka.',
+          ja: 'それなら {安|あん}{心|しん}です。{勉|べん}{強|きょう}は どうですか。',
           meaning: {
             en: 'That is a relief. How about his studies?',
             vi: 'Thế thì tôi yên tâm rồi. Việc học tập thì sao ạ?'
-          },
-          ruby: [
-            { base: '安', reading: 'あん' },
-            { base: '心', reading: 'しん' },
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' }
-          ]
+          }
         },
         {
           speakerId: 'ito',
-          jp: '毎日 テストが あって、成績も いいです。算数が 特に 上手ですね。',
-          romaji: 'Mainichi tesuto ga atte, seiseki mo ii desu. Sansū ga tokuni jōzu desu ne.',
+          ja: '{毎|まい}{日|にち} テストが あって、{成|せい}{績|せき}も いいです。{算|さん}{数|すう}が {特|とく}に {上|じょう}{手|ず}ですね。',
           meaning: {
             en: 'There are tests every day, and his grades are good. He is especially good at math.',
             vi: 'Hàng ngày có bài kiểm tra, kết quả của em cũng tốt. Đặc biệt giỏi toán.'
-          },
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'にち' },
-            { base: '成', reading: 'せい' },
-            { base: '績', reading: 'せき' },
-            { base: '算', reading: 'さん' },
-            { base: '数', reading: 'すう' },
-            { base: '特', reading: 'とく' },
-            { base: '上', reading: 'じょう' },
-            { base: '手', reading: 'ず' }
-          ]
+          }
         },
         {
           speakerId: 'klara',
-          jp: 'ありがとう ございます。ところで、運動会に 父も 来られますか。',
-          romaji: 'Arigatō gozaimasu. Tokorode, undōkai ni chichi mo koraremasu ka.',
+          ja: 'ありがとう ございます。ところで、{運|うん}{動|どう}{会|かい}に {父|ちち}も {来|こ}られますか。',
           meaning: {
             en: 'Thank you. By the way, can his father also come to sports day?',
             vi: 'Cảm ơn cô. Nhân tiện, bố em có đến được ngày hội thể thao không?'
-          },
-          ruby: [
-            { base: '運', reading: 'うん' },
-            { base: '動', reading: 'どう' },
-            { base: '会', reading: 'かい' },
-            { base: '父', reading: 'ちち' },
-            { base: '来', reading: 'こ' }
-          ]
+          }
         },
         {
           speakerId: 'ito',
-          jp: 'もちろんです。ぜひ 来て ハンスの 様子を 見て ください。',
-          romaji: 'Mochiron desu. Zehi kite Hansu no yōsu o mite kudasai.',
+          ja: 'もちろんです。ぜひ {来|き}て ハンスの {様|よう}{子|す}を {見|み}て ください。',
           meaning: {
             en: 'Of course. Please do come and see how Hans is doing.',
             vi: 'Tất nhiên. Xin mời đến xem em Hans thế nào nhé.'
-          },
-          ruby: [
-            { base: '来', reading: 'き' },
-            { base: '様', reading: 'よう' },
-            { base: '子', reading: 'す' },
-            { base: '見', reading: 'み' }
-          ]
+          }
         }
       ]
     }
@@ -548,28 +319,18 @@ export const n4Lesson40: Lesson = {
       pattern: 'Question + か / かどうか',
       flashcardSentences: [
         {
-          jp: 'パーティーに 行くか どうか、まだ わかりません。',
-          romaji: 'Pātī ni iku ka dō ka, mada wakarimasen.',
+          ja: 'パーティーに {行|い}くか どうか、まだ わかりません。',
           meaning: {
             en: "I don't know yet whether I'll go to the party.",
             vi: 'Tôi vẫn chưa biết có đi dự tiệc hay không.'
-          },
-          ruby: [{ base: '行', reading: 'い' }]
+          }
         },
         {
-          jp: '会議が 何時に 終わるか、わかりません。',
-          romaji: 'Kaigi ga nanji ni owaru ka, wakarimasen.',
+          ja: '{会|かい}{議|ぎ}が {何|なん}{時|じ}に {終|お}わるか、わかりません。',
           meaning: {
             en: "I don't know what time the meeting will end.",
             vi: 'Tôi không biết mấy giờ cuộc họp kết thúc.'
-          },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '何', reading: 'なん' },
-            { base: '時', reading: 'じ' },
-            { base: '終', reading: 'お' }
-          ]
+          }
         }
       ],
       highlights: ['か'],
@@ -580,35 +341,18 @@ export const n4Lesson40: Lesson = {
       },
       examples: [
         {
-          jp: 'JL107便が 何時に 着くか、調べて ください。',
-          romaji: 'JL107-bin ga nan-ji ni tsuku ka, shirabete kudasai.',
+          ja: 'JL107{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。',
           meaning: {
             en: 'Please check what time JL107 arrives.',
             vi: 'Hãy kiểm tra chuyến JL107 đến lúc mấy giờ.'
-          },
-          ruby: [
-            { base: '便', reading: 'びん' },
-            { base: '何', reading: 'なん' },
-            { base: '時', reading: 'じ' },
-            { base: '着', reading: 'つ' },
-            { base: '調', reading: 'しら' }
-          ]
+          }
         },
         {
-          jp: '9号台風が 東京に 来るかどうか、まだ わかりません。',
-          romaji: 'Kyū-gō taifū ga Tōkyō ni kuru ka dō ka, mada wakarimasen.',
+          ja: '9{号|ごう}{台|たい}{風|ふう}が {東|とう}{京|きょう}に {来|く}るかどうか、まだ わかりません。',
           meaning: {
             en: 'We still do not know whether Typhoon No. 9 will come to Tokyo.',
             vi: 'Chưa biết bão số 9 có đến Tokyo hay không.'
-          },
-          ruby: [
-            { base: '号', reading: 'ごう' },
-            { base: '台', reading: 'たい' },
-            { base: '風', reading: 'ふう' },
-            { base: '東', reading: 'とう' },
-            { base: '京', reading: 'きょう' },
-            { base: '来', reading: 'く' }
-          ]
+          }
         }
       ]
     },
@@ -616,13 +360,8 @@ export const n4Lesson40: Lesson = {
       pattern: 'V-て みます',
       flashcardSentences: [
         {
-          jp: 'この 服を 着て みても いいですか。',
-          romaji: 'Kono fuku o kite mite mo ii desu ka.',
-          meaning: { en: 'May I try on these clothes?', vi: 'Tôi mặc thử bộ đồ này được không?' },
-          ruby: [
-            { base: '服', reading: 'ふく' },
-            { base: '着', reading: 'き' }
-          ]
+          ja: 'この {服|ふく}を {着|き}て みても いいですか。',
+          meaning: { en: 'May I try on these clothes?', vi: 'Tôi mặc thử bộ đồ này được không?' }
         }
       ],
       highlights: ['み'],
@@ -633,33 +372,18 @@ export const n4Lesson40: Lesson = {
       },
       examples: [
         {
-          jp: 'もう 一度 試しに やって みます。',
-          romaji: 'Mō ichido tameshi ni yatte mimasu.',
+          ja: 'もう {一|いち}{度|ど} {試|ため}しに やって みます。',
           meaning: {
             en: 'I will try doing it once more.',
             vi: 'Tôi sẽ thử nghiệm lại một lần nữa.'
-          },
-          ruby: [
-            { base: '一', reading: 'いち' },
-            { base: '度', reading: 'ど' },
-            { base: '試', reading: 'ため' }
-          ]
+          }
         },
         {
-          jp: '長崎へ 行った ことが ありませんが、一度 行って みたいです。',
-          romaji: 'Nagasaki e itta koto ga arimasen ga, ichido itte mitai desu.',
+          ja: '{長|なが}{崎|さき}へ {行|い}った ことが ありませんが、{一|いち}{度|ど} {行|い}って みたいです。',
           meaning: {
             en: 'I have never been to Nagasaki, but I want to try going once.',
             vi: 'Tôi chưa đi đến Nagasaki, nhưng nhất định muốn đi thử một lần.'
-          },
-          ruby: [
-            { base: '長', reading: 'なが' },
-            { base: '崎', reading: 'さき' },
-            { base: '行', reading: 'い' },
-            { base: '一', reading: 'いち' },
-            { base: '度', reading: 'ど' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         }
       ]
     },
@@ -667,59 +391,31 @@ export const n4Lesson40: Lesson = {
       pattern: 'i-adj さ / na-adj さ',
       flashcardSentences: [
         {
-          jp: 'この 箱の 重さを 量って ください。',
-          romaji: 'Kono hako no omosa o hakatte kudasai.',
-          meaning: { en: 'Please weigh this box.', vi: 'Hãy cân xem cái hộp này nặng bao nhiêu.' },
-          ruby: [
-            { base: '箱', reading: 'はこ' },
-            { base: '重', reading: 'おも' },
-            { base: '量', reading: 'はか' }
-          ]
+          ja: 'この {箱|はこ}の {重|おも}さを {量|はか}って ください。',
+          meaning: { en: 'Please weigh this box.', vi: 'Hãy cân xem cái hộp này nặng bao nhiêu.' }
         }
       ],
       highlights: ['さ'],
       title: { en: 'Nominalizing with ～さ', vi: 'Danh từ hóa với ～さ' },
       explanation: {
-        en: 'Drop the final い of an い-adjective (or take the stem of a な-adjective) and add さ to make a noun of degree: 高い→高さ, 大きい→大きさ, 便利→便利さ. いい becomes よさ.',
-        vi: 'Bỏ い của tính từ い (hoặc lấy thân tính từ な) rồi thêm さ để tạo danh từ chỉ mức độ: 高い→高さ, 大きい→大きさ, 便利→便利さ. いい thành よさ.'
+        en: 'Drop the final い of an い-adjective (or take the stem of a な-adjective) and add さ to make a noun of degree: {高|たか}い→{高|たか}さ, {大|おお}きい→{大|おお}きさ, {便|べん}{利|り}→{便|べん}{利|り}さ. いい becomes よさ.',
+        vi: 'Bỏ い của tính từ い (hoặc lấy thân tính từ な) rồi thêm さ để tạo danh từ chỉ mức độ: {高|たか}い→{高|たか}さ, {大|おお}きい→{大|おお}きさ, {便|べん}{利|り}→{便|べん}{利|り}さ. いい thành よさ.'
       },
-      explanationRuby: [
-        { base: '高', reading: 'たか' },
-        { base: '高', reading: 'たか' },
-        { base: '大', reading: 'おお' },
-        { base: '大', reading: 'おお' },
-        { base: '便', reading: 'べん' },
-        { base: '利', reading: 'り' },
-        { base: '便', reading: 'べん' },
-        { base: '利', reading: 'り' }
-      ],
+
       examples: [
         {
-          jp: '山の 高さは どうやって 測るか、知っていますか。',
-          romaji: 'Yama no takasa wa dō yatte hakaru ka, shitte imasu ka.',
+          ja: '{山|やま}の {高|たか}さは どうやって {測|はか}るか、{知|し}っていますか。',
           meaning: {
             en: 'Do you know how they measure the height of mountains?',
             vi: 'Anh/chị có biết người ta đo chiều cao núi như thế nào không?'
-          },
-          ruby: [
-            { base: '山', reading: 'やま' },
-            { base: '高', reading: 'たか' },
-            { base: '測', reading: 'はか' },
-            { base: '知', reading: 'し' }
-          ]
+          }
         },
         {
-          jp: '新しい 橋の 長さは 3,911メートルです。',
-          romaji: 'Atarashii hashi no nagasa wa san-sen-kyū-hyaku jū-ichi mētoru desu.',
+          ja: '{新|あたら}しい {橋|はし}の {長|なが}さは 3,911メートルです。',
           meaning: {
             en: 'The new bridge is 3,911 meters long.',
             vi: 'Chiều dài cây cầu mới là 3.911 mét.'
-          },
-          ruby: [
-            { base: '新', reading: 'あたら' },
-            { base: '橋', reading: 'はし' },
-            { base: '長', reading: 'なが' }
-          ]
+          }
         }
       ]
     },
@@ -727,13 +423,11 @@ export const n4Lesson40: Lesson = {
       pattern: '～かな',
       flashcardSentences: [
         {
-          jp: 'あした 晴れるかな。',
-          romaji: 'Ashita hareru kana.',
+          ja: 'あした {晴|は}れるかな。',
           meaning: {
             en: "I wonder if it'll be sunny tomorrow. (casual)",
             vi: 'Không biết ngày mai trời có nắng không nhỉ. (nói thân mật)'
-          },
-          ruby: [{ base: '晴', reading: 'は' }]
+          }
         }
       ],
       highlights: ['か', 'な'],
@@ -744,18 +438,11 @@ export const n4Lesson40: Lesson = {
       },
       examples: [
         {
-          jp: 'ハンスは 学校で 元気かな。',
-          romaji: 'Hansu wa gakkō de genki ka na.',
+          ja: 'ハンスは {学|がっ}{校|こう}で {元|げん}{気|き}かな。',
           meaning: {
             en: 'I wonder if Hans is doing well at school.',
             vi: 'Không biết Hans ở trường có khỏe không nhỉ.'
-          },
-          ruby: [
-            { base: '学', reading: 'がっ' },
-            { base: '校', reading: 'こう' },
-            { base: '元', reading: 'げん' },
-            { base: '気', reading: 'き' }
-          ]
+          }
         }
       ]
     }
@@ -764,107 +451,57 @@ export const n4Lesson40: Lesson = {
     {
       id: 'reading-lesson40-measure',
       title: { en: 'Measuring the world', vi: 'Đo lường thế giới' },
-      titleJp: '世界を 測る',
-      titleRuby: [
-        { base: '世', reading: 'せ' },
-        { base: '界', reading: 'かい' },
-        { base: '測', reading: 'はか' }
-      ],
+      titleJa: '{世|せ}{界|かい}を {測|はか}る',
+
       lines: [
         {
-          jp: '子どもたちは 教室で 物の 長さや 重さを 測りました。',
-          romaji: 'Kodomotachi wa kyōshitsu de mono no nagasa ya omosa o hakarimashita.',
+          ja: '{子|こ}どもたちは {教|きょう}{室|しつ}で {物|もの}の {長|なが}さや {重|おも}さを {測|はか}りました。',
           meaning: {
             en: 'The children measured the length and weight of things in the classroom.',
             vi: 'Các em trong lớp đo chiều dài và trọng lượng đồ vật.'
-          },
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '教', reading: 'きょう' },
-            { base: '室', reading: 'しつ' },
-            { base: '物', reading: 'もの' },
-            { base: '長', reading: 'なが' },
-            { base: '重', reading: 'おも' },
-            { base: '測', reading: 'はか' }
-          ]
+          }
         },
         {
-          jp: '先生は 「この 机の 高さは 何センチか」 と 聞きました。',
-          romaji: 'Sensei wa 「Kono tsukue no takasa wa nan-senchi ka」 to kikimashita.',
+          ja: '{先|せん}{生|せい}は 「この {机|つくえ}の {高|たか}さは {何|なん}センチか」 と {聞|き}きました。',
           meaning: {
             en: 'The teacher asked, "What is the height of this desk in centimeters?"',
             vi: 'Cô hỏi: "Chiều cao cái bàn này là bao nhiêu xăng-ti-mét?"'
-          },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '机', reading: 'つくえ' },
-            { base: '高', reading: 'たか' },
-            { base: '何', reading: 'なん' },
-            { base: '聞', reading: 'き' }
-          ]
+          }
         },
         {
-          jp: 'みんな 答えを 確かめて から、発表しました。',
-          romaji: 'Minna kotae o tashikamete kara, happyō shimashita.',
+          ja: 'みんな {答|こた}えを {確|たし}かめて から、{発|はっ}{表|ぴょう}しました。',
           meaning: {
             en: 'Everyone confirmed their answers before presenting.',
             vi: 'Mọi người xác nhận đáp án rồi mới phát biểu.'
-          },
-          ruby: [
-            { base: '答', reading: 'こた' },
-            { base: '確', reading: 'たし' },
-            { base: '発', reading: 'はっ' },
-            { base: '表', reading: 'ぴょう' }
-          ]
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'What did the children measure?', vi: 'Các em đo gì?' },
-          jp: '子どもたちは 何を 測りましたか。',
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '何', reading: 'なに' },
-            { base: '測', reading: 'はか' }
-          ],
+          ja: '{子|こ}どもたちは {何|なに}を {測|はか}りましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Length and weight', vi: 'Chiều dài và trọng lượng' },
-              jp: '長さと 重さ',
-              ruby: [
-                { base: '長', reading: 'なが' },
-                { base: '重', reading: 'おも' }
-              ]
+              ja: '{長|なが}さと {重|おも}さ'
             },
             {
               id: 'b',
               label: { en: 'Weather forecasts', vi: 'Dự báo thời tiết' },
-              jp: '天気予報',
-              ruby: [
-                { base: '天', reading: 'てん' },
-                { base: '気', reading: 'き' },
-                { base: '予', reading: 'よ' },
-                { base: '報', reading: 'ほう' }
-              ]
+              ja: '{天|てん}{気|き}{予|よ}{報|ほう}'
             },
             {
               id: 'c',
               label: { en: 'Flight times only', vi: 'Chỉ giờ bay' },
-              jp: '飛行時間だけ',
-              ruby: [
-                { base: '飛', reading: 'ひ' },
-                { base: '行', reading: 'こう' },
-                { base: '時', reading: 'じ' },
-                { base: '間', reading: 'かん' }
-              ]
+              ja: '{飛|ひ}{行|こう}{時|じ}{間|かん}だけ'
             },
             {
               id: 'd',
               label: { en: 'Wine at a party', vi: 'Rượu ở tiệc' },
-              jp: 'パーティーの ワイン'
+              ja: 'パーティーの ワイン'
             }
           ],
           correctId: 'a'
@@ -875,44 +512,28 @@ export const n4Lesson40: Lesson = {
             en: 'What did they do before presenting?',
             vi: 'Trước khi phát biểu họ làm gì?'
           },
-          jp: '発表する 前に 何を しましたか。',
-          ruby: [
-            { base: '発', reading: 'はっ' },
-            { base: '表', reading: 'ぴょう' },
-            { base: '前', reading: 'まえ' },
-            { base: '何', reading: 'なに' }
-          ],
+          ja: '{発|はっ}{表|ぴょう}する {前|まえ}に {何|なに}を しましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Confirmed their answers', vi: 'Xác nhận đáp án' },
-              jp: '答えを 確かめました',
-              ruby: [
-                { base: '答', reading: 'こた' },
-                { base: '確', reading: 'たし' }
-              ]
+              ja: '{答|こた}えを {確|たし}かめました'
             },
             {
               id: 'b',
               label: { en: 'Got drunk', vi: 'Say rượu' },
-              jp: '酔いました',
-              ruby: [{ base: '酔', reading: 'よ' }]
+              ja: '{酔|よ}いました'
             },
             {
               id: 'c',
               label: { en: 'Left the hospital', vi: 'Ra viện' },
-              jp: '病院を 出ました',
-              ruby: [
-                { base: '病', reading: 'びょう' },
-                { base: '院', reading: 'いん' },
-                { base: '出', reading: 'で' }
-              ]
+              ja: '{病|びょう}{院|いん}を {出|で}ました'
             },
             {
               id: 'd',
               label: { en: 'Ran a marathon', vi: 'Chạy ma-ra-tông' },
-              jp: 'マラソンを 走りました',
-              ruby: [{ base: '走', reading: 'はし' }]
+              ja: 'マラソンを {走|はし}りました'
             }
           ],
           correctId: 'a'
@@ -927,48 +548,42 @@ export const n4Lesson40: Lesson = {
       layout: 'stacked-2col',
       rows: [
         {
-          jp: 'mm',
+          ja: 'mm',
           meaning: { en: 'millimeter', vi: 'mi-li-mét' }
         },
         {
-          jp: 'cm',
+          ja: 'cm',
           meaning: { en: 'centimeter', vi: 'xăng-ti-mét' }
         },
         {
-          jp: 'm',
+          ja: 'm',
           meaning: { en: 'meter', vi: 'mét' }
         },
         {
-          jp: 'g',
+          ja: 'g',
           meaning: { en: 'gram', vi: 'gam' }
         },
         {
-          jp: 'kg',
+          ja: 'kg',
           meaning: { en: 'kilogram', vi: 'ki-lô-gam' }
         },
         {
-          jp: 't',
+          ja: 't',
           meaning: { en: 'ton', vi: 'tấn' }
         },
         {
-          jp: '円',
-          ruby: [{ base: '円', reading: 'えん' }],
+          ja: '{円|えん}',
+
           meaning: { en: 'circle', vi: 'Hình tròn' }
         },
         {
-          jp: '三角',
-          ruby: [
-            { base: '三', reading: 'さん' },
-            { base: '角', reading: 'かく' }
-          ],
+          ja: '{三|さん}{角|かく}',
+
           meaning: { en: 'triangle', vi: 'Hình tam giác' }
         },
         {
-          jp: '四角',
-          ruby: [
-            { base: '四', reading: 'し' },
-            { base: '角', reading: 'かく' }
-          ],
+          ja: '{四|し}{角|かく}',
+
           meaning: { en: 'square', vi: 'Hình tứ giác' }
         }
       ]

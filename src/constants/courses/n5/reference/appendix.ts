@@ -33,10 +33,10 @@ function counterRows(
   }
 
   for (let i = 0; i < 10; i++) {
-    rows.push([{ label: String(i + 1) }, { jp: readings[i] }]);
+    rows.push([{ label: String(i + 1) }, { ja: readings[i] }]);
   }
 
-  rows.push([{ labelKey: 'referenceTableHowMany' }, { jp: question }]);
+  rows.push([{ labelKey: 'referenceTableHowMany' }, { ja: question }]);
 
   return rows;
 }
@@ -67,22 +67,22 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
     ],
     rowLabelColumn: true,
     rows: [
-      [{ label: '0' }, { jp: 'ゼロ、れい' }],
-      [{ label: '1' }, { jp: 'いち' }],
-      [{ label: '2' }, { jp: 'に' }],
-      [{ label: '3' }, { jp: 'さん' }],
-      [{ label: '4' }, { jp: 'よん、し' }],
-      [{ label: '5' }, { jp: 'ご' }],
-      [{ label: '6' }, { jp: 'ろく' }],
-      [{ label: '7' }, { jp: 'なな、しち' }],
-      [{ label: '8' }, { jp: 'はち' }],
-      [{ label: '9' }, { jp: 'きゅう、く' }],
-      [{ label: '10' }, { jp: 'じゅう' }],
-      [{ label: '11' }, { jp: 'じゅういち' }],
-      [{ label: '12' }, { jp: 'じゅうに' }],
-      [{ label: '20' }, { jp: 'にじゅう' }],
-      [{ label: '30' }, { jp: 'さんじゅう' }],
-      [{ label: '90' }, { jp: 'きゅうじゅう' }]
+      [{ label: '0' }, { ja: 'ゼロ、れい' }],
+      [{ label: '1' }, { ja: 'いち' }],
+      [{ label: '2' }, { ja: 'に' }],
+      [{ label: '3' }, { ja: 'さん' }],
+      [{ label: '4' }, { ja: 'よん、し' }],
+      [{ label: '5' }, { ja: 'ご' }],
+      [{ label: '6' }, { ja: 'ろく' }],
+      [{ label: '7' }, { ja: 'なな、しち' }],
+      [{ label: '8' }, { ja: 'はち' }],
+      [{ label: '9' }, { ja: 'きゅう、く' }],
+      [{ label: '10' }, { ja: 'じゅう' }],
+      [{ label: '11' }, { ja: 'じゅういち' }],
+      [{ label: '12' }, { ja: 'じゅうに' }],
+      [{ label: '20' }, { ja: 'にじゅう' }],
+      [{ label: '30' }, { ja: 'さんじゅう' }],
+      [{ label: '90' }, { ja: 'きゅうじゅう' }]
     ]
   },
   {
@@ -94,18 +94,18 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
     ],
     rowLabelColumn: true,
     rows: [
-      [{ label: '100' }, { jp: 'ひゃく' }],
-      [{ label: '300' }, { jp: 'さんびゃく' }],
-      [{ label: '600' }, { jp: 'ろっぴゃく' }],
-      [{ label: '800' }, { jp: 'はっぴゃく' }],
-      [{ label: '1,000' }, { jp: 'せん' }],
-      [{ label: '3,000' }, { jp: 'さんぜん' }],
-      [{ label: '8,000' }, { jp: 'はっせん' }],
-      [{ label: '10,000' }, { jp: 'いちまん' }],
-      [{ label: '100,000,000' }, { jp: 'いちおく' }],
-      [{ label: '17.5' }, { jp: 'じゅうななてんご' }],
-      [{ label: '1/2' }, { jp: 'にぶんの いち' }],
-      [{ label: '3/4' }, { jp: 'よんぶんの さん' }]
+      [{ label: '100' }, { ja: 'ひゃく' }],
+      [{ label: '300' }, { ja: 'さんびゃく' }],
+      [{ label: '600' }, { ja: 'ろっぴゃく' }],
+      [{ label: '800' }, { ja: 'はっぴゃく' }],
+      [{ label: '1,000' }, { ja: 'せん' }],
+      [{ label: '3,000' }, { ja: 'さんぜん' }],
+      [{ label: '8,000' }, { ja: 'はっせん' }],
+      [{ label: '10,000' }, { ja: 'いちまん' }],
+      [{ label: '100,000,000' }, { ja: 'いちおく' }],
+      [{ label: '17.5' }, { ja: 'じゅうななてんご' }],
+      [{ label: '1/2' }, { ja: 'にぶんの いち' }],
+      [{ label: '3/4' }, { ja: 'よんぶんの さん' }]
     ]
   },
   {
@@ -118,29 +118,29 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
     ],
     rows: [
       [
-        { jp: 'おととい', meaning: { en: 'day before yesterday', vi: 'hôm kia (hai ngày trước)' } },
-        { jp: 'おとといの あさ', meaning: { en: 'morning before yesterday', vi: 'sáng hôm kia' } },
-        { jp: 'おとといの ばん', meaning: { en: 'evening before yesterday', vi: 'tối hôm kia' } }
+        { ja: 'おととい', meaning: { en: 'day before yesterday', vi: 'hôm kia (hai ngày trước)' } },
+        { ja: 'おとといの あさ', meaning: { en: 'morning before yesterday', vi: 'sáng hôm kia' } },
+        { ja: 'おとといの ばん', meaning: { en: 'evening before yesterday', vi: 'tối hôm kia' } }
       ],
       [
-        { jp: 'きのう', meaning: { en: 'yesterday', vi: 'hôm qua' } },
-        { jp: 'きのうの あさ', meaning: { en: 'yesterday morning', vi: 'sáng hôm qua' } },
-        { jp: 'きのうの ばん', meaning: { en: 'yesterday evening', vi: 'tối hôm qua' } }
+        { ja: 'きのう', meaning: { en: 'yesterday', vi: 'hôm qua' } },
+        { ja: 'きのうの あさ', meaning: { en: 'yesterday morning', vi: 'sáng hôm qua' } },
+        { ja: 'きのうの ばん', meaning: { en: 'yesterday evening', vi: 'tối hôm qua' } }
       ],
       [
-        { jp: 'きょう', meaning: { en: 'today', vi: 'hôm nay' } },
-        { jp: 'けさ', meaning: { en: 'this morning', vi: 'sáng nay' } },
-        { jp: 'こんばん', meaning: { en: 'this evening', vi: 'tối nay' } }
+        { ja: 'きょう', meaning: { en: 'today', vi: 'hôm nay' } },
+        { ja: 'けさ', meaning: { en: 'this morning', vi: 'sáng nay' } },
+        { ja: 'こんばん', meaning: { en: 'this evening', vi: 'tối nay' } }
       ],
       [
-        { jp: 'あした', meaning: { en: 'tomorrow', vi: 'ngày mai' } },
-        { jp: 'あしたの あさ', meaning: { en: 'tomorrow morning', vi: 'sáng ngày mai' } },
-        { jp: 'あしたの ばん', meaning: { en: 'tomorrow evening', vi: 'tối ngày mai' } }
+        { ja: 'あした', meaning: { en: 'tomorrow', vi: 'ngày mai' } },
+        { ja: 'あしたの あさ', meaning: { en: 'tomorrow morning', vi: 'sáng ngày mai' } },
+        { ja: 'あしたの ばん', meaning: { en: 'tomorrow evening', vi: 'tối ngày mai' } }
       ],
       [
-        { jp: 'まいにち', meaning: { en: 'every day', vi: 'hàng ngày' } },
-        { jp: 'まいあさ', meaning: { en: 'every morning', vi: 'hàng sáng' } },
-        { jp: 'まいばん', meaning: { en: 'every evening', vi: 'hàng tối' } }
+        { ja: 'まいにち', meaning: { en: 'every day', vi: 'hàng ngày' } },
+        { ja: 'まいあさ', meaning: { en: 'every morning', vi: 'hàng sáng' } },
+        { ja: 'まいばん', meaning: { en: 'every evening', vi: 'hàng tối' } }
       ]
     ]
   },
@@ -154,24 +154,24 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
     ],
     rows: [
       [
-        { jp: 'せんしゅう', meaning: { en: 'week before last', vi: 'tuần trước nữa' } },
-        { jp: 'せんげつ', meaning: { en: 'month before last', vi: 'tháng trước nữa' } },
-        { jp: 'おととし', meaning: { en: 'year before last', vi: 'năm kia' } }
+        { ja: 'せんしゅう', meaning: { en: 'week before last', vi: 'tuần trước nữa' } },
+        { ja: 'せんげつ', meaning: { en: 'month before last', vi: 'tháng trước nữa' } },
+        { ja: 'おととし', meaning: { en: 'year before last', vi: 'năm kia' } }
       ],
       [
-        { jp: 'こんしゅう', meaning: { en: 'this week', vi: 'tuần này' } },
-        { jp: 'こんげつ', meaning: { en: 'this month', vi: 'tháng này' } },
-        { jp: 'ことし', meaning: { en: 'this year', vi: 'năm nay' } }
+        { ja: 'こんしゅう', meaning: { en: 'this week', vi: 'tuần này' } },
+        { ja: 'こんげつ', meaning: { en: 'this month', vi: 'tháng này' } },
+        { ja: 'ことし', meaning: { en: 'this year', vi: 'năm nay' } }
       ],
       [
-        { jp: 'らいしゅう', meaning: { en: 'next week', vi: 'tuần sau' } },
-        { jp: 'らいげつ', meaning: { en: 'next month', vi: 'tháng sau' } },
-        { jp: 'らいねん', meaning: { en: 'next year', vi: 'năm sau' } }
+        { ja: 'らいしゅう', meaning: { en: 'next week', vi: 'tuần sau' } },
+        { ja: 'らいげつ', meaning: { en: 'next month', vi: 'tháng sau' } },
+        { ja: 'らいねん', meaning: { en: 'next year', vi: 'năm sau' } }
       ],
       [
-        { jp: 'まいしゅう', meaning: { en: 'every week', vi: 'hàng tuần' } },
-        { jp: 'まいつき', meaning: { en: 'every month', vi: 'hàng tháng' } },
-        { jp: 'まいとし', meaning: { en: 'every year', vi: 'hàng năm' } }
+        { ja: 'まいしゅう', meaning: { en: 'every week', vi: 'hàng tuần' } },
+        { ja: 'まいつき', meaning: { en: 'every month', vi: 'hàng tháng' } },
+        { ja: 'まいとし', meaning: { en: 'every year', vi: 'hàng năm' } }
       ]
     ]
   },
@@ -184,12 +184,12 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
     ],
     rowLabelColumn: true,
     rows: [
-      [{ label: '1' }, { jp: 'いちじ' }],
-      [{ label: '4' }, { jp: 'よじ' }],
-      [{ label: '7' }, { jp: 'しちじ' }],
-      [{ label: '9' }, { jp: 'くじ' }],
-      [{ label: '12' }, { jp: 'じゅうにじ' }],
-      [{ labelKey: 'referenceTableWhatTime' }, { jp: 'なんじ' }]
+      [{ label: '1' }, { ja: 'いちじ' }],
+      [{ label: '4' }, { ja: 'よじ' }],
+      [{ label: '7' }, { ja: 'しちじ' }],
+      [{ label: '9' }, { ja: 'くじ' }],
+      [{ label: '12' }, { ja: 'じゅうにじ' }],
+      [{ labelKey: 'referenceTableWhatTime' }, { ja: 'なんじ' }]
     ]
   },
   {
@@ -201,13 +201,13 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
     ],
     rowLabelColumn: true,
     rows: [
-      [{ label: '1' }, { jp: 'いっぷん' }],
-      [{ label: '3' }, { jp: 'さんぷん' }],
-      [{ label: '6' }, { jp: 'ろっぷん' }],
-      [{ label: '8' }, { jp: 'はっぷん' }],
-      [{ label: '10' }, { jp: 'じゅっぷん' }],
-      [{ label: '30' }, { jp: 'さんじゅっぷん、はん' }],
-      [{ labelKey: 'referenceTableHowManyMinutes' }, { jp: 'なんぷん' }]
+      [{ label: '1' }, { ja: 'いっぷん' }],
+      [{ label: '3' }, { ja: 'さんぷん' }],
+      [{ label: '6' }, { ja: 'ろっぷん' }],
+      [{ label: '8' }, { ja: 'はっぷん' }],
+      [{ label: '10' }, { ja: 'じゅっぷん' }],
+      [{ label: '30' }, { ja: 'さんじゅっぷん、はん' }],
+      [{ labelKey: 'referenceTableHowManyMinutes' }, { ja: 'なんぷん' }]
     ]
   },
   {
@@ -218,14 +218,14 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       { en: 'Meaning', vi: 'Nghĩa' }
     ],
     rows: [
-      [{ jp: 'にちようび' }, { meaning: { en: 'Sunday', vi: 'chủ nhật' } }],
-      [{ jp: 'げつようび' }, { meaning: { en: 'Monday', vi: 'thứ hai' } }],
-      [{ jp: 'かようび' }, { meaning: { en: 'Tuesday', vi: 'thứ ba' } }],
-      [{ jp: 'すいようび' }, { meaning: { en: 'Wednesday', vi: 'thứ tư' } }],
-      [{ jp: 'もくようび' }, { meaning: { en: 'Thursday', vi: 'thứ năm' } }],
-      [{ jp: 'きんようび' }, { meaning: { en: 'Friday', vi: 'thứ sáu' } }],
-      [{ jp: 'どようび' }, { meaning: { en: 'Saturday', vi: 'thứ bảy' } }],
-      [{ jp: 'なんようび' }, { meaning: { en: 'which day?', vi: 'thứ mấy (hỏi ngày trong tuần)' } }]
+      [{ ja: 'にちようび' }, { meaning: { en: 'Sunday', vi: 'chủ nhật' } }],
+      [{ ja: 'げつようび' }, { meaning: { en: 'Monday', vi: 'thứ hai' } }],
+      [{ ja: 'かようび' }, { meaning: { en: 'Tuesday', vi: 'thứ ba' } }],
+      [{ ja: 'すいようび' }, { meaning: { en: 'Wednesday', vi: 'thứ tư' } }],
+      [{ ja: 'もくようび' }, { meaning: { en: 'Thursday', vi: 'thứ năm' } }],
+      [{ ja: 'きんようび' }, { meaning: { en: 'Friday', vi: 'thứ sáu' } }],
+      [{ ja: 'どようび' }, { meaning: { en: 'Saturday', vi: 'thứ bảy' } }],
+      [{ ja: 'なんようび' }, { meaning: { en: 'which day?', vi: 'thứ mấy (hỏi ngày trong tuần)' } }]
     ]
   },
   {
@@ -237,12 +237,12 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
     ],
     rowLabelColumn: true,
     rows: [
-      [{ label: '1' }, { jp: 'いちがつ' }],
-      [{ label: '4' }, { jp: 'しがつ' }],
-      [{ label: '7' }, { jp: 'しちがつ' }],
-      [{ label: '9' }, { jp: 'くがつ' }],
-      [{ label: '12' }, { jp: 'じゅうにがつ' }],
-      [{ labelKey: 'referenceTableWhichMonth' }, { jp: 'なんがつ' }]
+      [{ label: '1' }, { ja: 'いちがつ' }],
+      [{ label: '4' }, { ja: 'しがつ' }],
+      [{ label: '7' }, { ja: 'しちがつ' }],
+      [{ label: '9' }, { ja: 'くがつ' }],
+      [{ label: '12' }, { ja: 'じゅうにがつ' }],
+      [{ labelKey: 'referenceTableWhichMonth' }, { ja: 'なんがつ' }]
     ]
   },
   {
@@ -259,17 +259,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
     ],
     rowLabelColumn: true,
     rows: [
-      [{ label: '1' }, { jp: 'いちじかん' }, { jp: 'いっぷん' }],
-      [{ label: '2' }, { jp: 'にじかん' }, { jp: 'にふん' }],
-      [{ label: '3' }, { jp: 'さんじかん' }, { jp: 'さんぷん' }],
-      [{ label: '4' }, { jp: 'よじかん' }, { jp: 'よんぷん' }],
-      [{ label: '5' }, { jp: 'ごじかん' }, { jp: 'ごふん' }],
-      [{ label: '6' }, { jp: 'ろくじかん' }, { jp: 'ろっぷん' }],
-      [{ label: '7' }, { jp: 'ななじかん、しちじかん' }, { jp: 'ななふん' }],
-      [{ label: '8' }, { jp: 'はちじかん' }, { jp: 'はっぷん' }],
-      [{ label: '9' }, { jp: 'くじかん' }, { jp: 'きゅうふん' }],
-      [{ label: '10' }, { jp: 'じゅうじかん' }, { jp: 'じゅっぷん、じっぷん' }],
-      [{ labelKey: 'referenceTableHowMany' }, { jp: 'なんじかん' }, { jp: 'なんぷん' }]
+      [{ label: '1' }, { ja: 'いちじかん' }, { ja: 'いっぷん' }],
+      [{ label: '2' }, { ja: 'にじかん' }, { ja: 'にふん' }],
+      [{ label: '3' }, { ja: 'さんじかん' }, { ja: 'さんぷん' }],
+      [{ label: '4' }, { ja: 'よじかん' }, { ja: 'よんぷん' }],
+      [{ label: '5' }, { ja: 'ごじかん' }, { ja: 'ごふん' }],
+      [{ label: '6' }, { ja: 'ろくじかん' }, { ja: 'ろっぷん' }],
+      [{ label: '7' }, { ja: 'ななじかん、しちじかん' }, { ja: 'ななふん' }],
+      [{ label: '8' }, { ja: 'はちじかん' }, { ja: 'はっぷん' }],
+      [{ label: '9' }, { ja: 'くじかん' }, { ja: 'きゅうふん' }],
+      [{ label: '10' }, { ja: 'じゅうじかん' }, { ja: 'じゅっぷん、じっぷん' }],
+      [{ labelKey: 'referenceTableHowMany' }, { ja: 'なんじかん' }, { ja: 'なんぷん' }]
     ]
   },
   {
@@ -289,80 +289,80 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
     rows: [
       [
         { label: '1' },
-        { jp: 'いちにち' },
-        { jp: 'いっしゅうかん' },
-        { jp: 'いっかげつ' },
-        { jp: 'いちねん' }
+        { ja: 'いちにち' },
+        { ja: 'いっしゅうかん' },
+        { ja: 'いっかげつ' },
+        { ja: 'いちねん' }
       ],
       [
         { label: '2' },
-        { jp: 'ふつか' },
-        { jp: 'にしゅうかん' },
-        { jp: 'にかげつ' },
-        { jp: 'にねん' }
+        { ja: 'ふつか' },
+        { ja: 'にしゅうかん' },
+        { ja: 'にかげつ' },
+        { ja: 'にねん' }
       ],
       [
         { label: '3' },
-        { jp: 'みっか' },
-        { jp: 'さんしゅうかん' },
-        { jp: 'さんかげつ' },
-        { jp: 'さんねん' }
+        { ja: 'みっか' },
+        { ja: 'さんしゅうかん' },
+        { ja: 'さんかげつ' },
+        { ja: 'さんねん' }
       ],
       [
         { label: '4' },
-        { jp: 'よっか' },
-        { jp: 'よんしゅうかん' },
-        { jp: 'よんかげつ' },
-        { jp: 'よねん' }
+        { ja: 'よっか' },
+        { ja: 'よんしゅうかん' },
+        { ja: 'よんかげつ' },
+        { ja: 'よねん' }
       ],
       [
         { label: '5' },
-        { jp: 'いつか' },
-        { jp: 'ごしゅうかん' },
-        { jp: 'ごかげつ' },
-        { jp: 'ごねん' }
+        { ja: 'いつか' },
+        { ja: 'ごしゅうかん' },
+        { ja: 'ごかげつ' },
+        { ja: 'ごねん' }
       ],
       [
         { label: '6' },
-        { jp: 'むいか' },
-        { jp: 'ろくしゅうかん' },
-        { jp: 'ろっかげつ、はんとし' },
-        { jp: 'ろくねん' }
+        { ja: 'むいか' },
+        { ja: 'ろくしゅうかん' },
+        { ja: 'ろっかげつ、はんとし' },
+        { ja: 'ろくねん' }
       ],
       [
         { label: '7' },
-        { jp: 'なのか' },
-        { jp: 'ななしゅうかん' },
-        { jp: 'ななかげつ' },
-        { jp: 'ななねん、しちねん' }
+        { ja: 'なのか' },
+        { ja: 'ななしゅうかん' },
+        { ja: 'ななかげつ' },
+        { ja: 'ななねん、しちねん' }
       ],
       [
         { label: '8' },
-        { jp: 'ようか' },
-        { jp: 'はっしゅうかん' },
-        { jp: 'はちかげつ、はっかげつ' },
-        { jp: 'はちねん' }
+        { ja: 'ようか' },
+        { ja: 'はっしゅうかん' },
+        { ja: 'はちかげつ、はっかげつ' },
+        { ja: 'はちねん' }
       ],
       [
         { label: '9' },
-        { jp: 'ここのか' },
-        { jp: 'きゅうしゅうかん' },
-        { jp: 'きゅうかげつ' },
-        { jp: 'きゅうねん' }
+        { ja: 'ここのか' },
+        { ja: 'きゅうしゅうかん' },
+        { ja: 'きゅうかげつ' },
+        { ja: 'きゅうねん' }
       ],
       [
         { label: '10' },
-        { jp: 'とおか' },
-        { jp: 'じゅうしゅうかん、じっしゅうかん' },
-        { jp: 'じゅうかげつ、じっかげつ' },
-        { jp: 'じゅうねん' }
+        { ja: 'とおか' },
+        { ja: 'じゅうしゅうかん、じっしゅうかん' },
+        { ja: 'じゅうかげつ、じっかげつ' },
+        { ja: 'じゅうねん' }
       ],
       [
         { labelKey: 'referenceTableHowMany' },
-        { jp: 'なんにち' },
-        { jp: 'なんしゅうかん' },
-        { jp: 'なんかげつ' },
-        { jp: 'なんねん' }
+        { ja: 'なんにち' },
+        { ja: 'なんしゅうかん' },
+        { ja: 'なんかげつ' },
+        { ja: 'なんねん' }
       ]
     ]
   },
@@ -385,7 +385,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
         'とお'
       ],
       'いくつ',
-      { jp: 'ひとつ', meaning: { en: 'one (thing)', vi: 'một cái' } }
+      { ja: 'ひとつ', meaning: { en: 'one (thing)', vi: 'một cái' } }
     )
   },
   counterSection(
@@ -404,7 +404,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅうにん'
     ],
     'なんにん',
-    { jp: '一人', ruby: [{ base: '人', reading: 'にん' }], speech: 'ひとり' }
+    { ja: '一{人|にん}', speech: 'ひとり' }
   ),
   counterSection(
     'counters-ordinal',
@@ -422,7 +422,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅうばん'
     ],
     'なんばん',
-    { jp: '一番', ruby: [{ base: '番', reading: 'ばん' }], speech: 'いちばん' }
+    { ja: '一{番|ばん}', speech: 'いちばん' }
   ),
   counterSection(
     'counters-flat',
@@ -440,7 +440,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅうまい'
     ],
     'なんまい',
-    { jp: '一枚', ruby: [{ base: '枚', reading: 'まい' }], speech: 'いちまい' }
+    { ja: '一{枚|まい}', speech: 'いちまい' }
   ),
   counterSection(
     'counters-machines',
@@ -458,7 +458,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅうだい'
     ],
     'なんだい',
-    { jp: '一台', ruby: [{ base: '台', reading: 'だい' }], speech: 'いちだい' }
+    { ja: '一{台|だい}', speech: 'いちだい' }
   ),
   counterSection(
     'counters-age',
@@ -476,7 +476,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっさい、じっさい'
     ],
     'なんさい',
-    { jp: '一歳', ruby: [{ base: '歳', reading: 'さい' }], speech: 'いっさい' }
+    { ja: '一{歳|さい}', speech: 'いっさい' }
   ),
   counterSection(
     'counters-books',
@@ -494,7 +494,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっさつ、じっさつ'
     ],
     'なんさつ',
-    { jp: '一冊', ruby: [{ base: '冊', reading: 'さつ' }], speech: 'いっさつ' }
+    { ja: '一{冊|さつ}', speech: 'いっさつ' }
   ),
   counterSection(
     'counters-clothes',
@@ -512,7 +512,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっちゃく、じっちゃく'
     ],
     'なんちゃく',
-    { jp: '一着', ruby: [{ base: '着', reading: 'ちゃく' }], speech: 'いっちゃく' }
+    { ja: '一{着|ちゃく}', speech: 'いっちゃく' }
   ),
   counterSection(
     'counters-times',
@@ -530,7 +530,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっかい、じっかい'
     ],
     'なんかい',
-    { jp: '一回', ruby: [{ base: '回', reading: 'かい' }], speech: 'いっかい' }
+    { ja: '一{回|かい}', speech: 'いっかい' }
   ),
   counterSection(
     'counters-small-objects',
@@ -548,7 +548,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっこ、じっこ'
     ],
     'なんこ',
-    { jp: '一個', ruby: [{ base: '個', reading: 'こ' }], speech: 'いっこ' }
+    { ja: '一{個|こ}', speech: 'いっこ' }
   ),
   counterSection(
     'counters-footwear',
@@ -566,7 +566,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっそく、じっそく'
     ],
     'なんぞく',
-    { jp: '一足', ruby: [{ base: '足', reading: 'そく' }], speech: 'いっそく' }
+    { ja: '一{足|そく}', speech: 'いっそく' }
   ),
   counterSection(
     'counters-houses',
@@ -584,7 +584,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっけん、じっけん'
     ],
     'なんげん',
-    { jp: '一軒', ruby: [{ base: '軒', reading: 'けん' }], speech: 'いっけん' }
+    { ja: '一{軒|けん}', speech: 'いっけん' }
   ),
   counterSection(
     'counters-floors',
@@ -602,7 +602,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっかい、じっかい'
     ],
     'なんがい',
-    { jp: '一階', ruby: [{ base: '階', reading: 'かい' }], speech: 'いっかい' }
+    { ja: '一{階|かい}', speech: 'いっかい' }
   ),
   counterSection(
     'counters-long',
@@ -620,7 +620,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっぽん、じっぽん'
     ],
     'なんぼん',
-    { jp: '一本', ruby: [{ base: '本', reading: 'ぽん' }], speech: 'いっぽん' }
+    { ja: '一{本|ぽん}', speech: 'いっぽん' }
   ),
   counterSection(
     'counters-cups',
@@ -638,7 +638,7 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっぱい、じっぱい'
     ],
     'なんばい',
-    { jp: '一杯', ruby: [{ base: '杯', reading: 'はい' }], speech: 'いっぱい' }
+    { ja: '一{杯|はい}', speech: 'いっぱい' }
   ),
   counterSection(
     'counters-animals',
@@ -656,6 +656,6 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっぴき、じっぴき'
     ],
     'なんびき',
-    { jp: '一匹', ruby: [{ base: '匹', reading: 'ひき' }], speech: 'いっぴき' }
+    { ja: '一{匹|ひき}', speech: 'いっぴき' }
   )
 ];

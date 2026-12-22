@@ -3,6 +3,7 @@ import { COURSE_LEVELS } from '@/constants/courses/levels.ts';
 import { getCourse } from '@/constants/courses/index.ts';
 import { getSentenceWriting } from '@/constants/courses/sentence-writing.ts';
 import type { RubySegment } from '@/types/course.ts';
+import { parseRubyText } from '@/utils/ruby-text.ts';
 
 /**
  * 来る changes its reading by form (来ます き, 来る く, 来ない こ), which the
@@ -45,35 +46,24 @@ function kuruMismatches(text: string, ruby: RubySegment[]): string[] {
   return issues;
 }
 
-type RubyCarrier = Record<string, unknown>;
-
-/** Every (text, ruby) pair in a lesson-shaped object: jp+ruby, explanation+explanationRuby, … */
+/** Every string with ruby markup in a lesson-shaped object (`ja`, `word`, patterns, explanations, ...). */
 function collectIssues(node: unknown, where: string, issues: string[]): void {
+  if (typeof node === 'string') {
+    if (!node.includes('{')) return;
+    const { text, ruby } = parseRubyText(node);
+    for (const issue of kuruMismatches(text, ruby)) {
+      issues.push(`${where}: ${issue}`);
+    }
+    return;
+  }
   if (Array.isArray(node)) {
     node.forEach((child, index) => collectIssues(child, `${where}[${index}]`, issues));
     return;
   }
   if (!node || typeof node !== 'object') return;
 
-  const record = node as RubyCarrier;
-  const pairs: [unknown, unknown][] = [
-    [record.jp, record.ruby],
-    [record.pattern, record.patternRuby],
-    [(record.explanation as RubyCarrier | undefined)?.en, record.explanationRuby],
-    [(record.explanation as RubyCarrier | undefined)?.vi, record.explanationRuby],
-    [(record.title as RubyCarrier | undefined)?.en, record.titleRuby],
-    [(record.title as RubyCarrier | undefined)?.vi, record.titleRuby]
-  ];
-  for (const [text, ruby] of pairs) {
-    if (typeof text === 'string' && Array.isArray(ruby)) {
-      for (const issue of kuruMismatches(text, ruby as RubySegment[])) {
-        issues.push(`${where}: ${issue}`);
-      }
-    }
-  }
-
-  for (const [key, child] of Object.entries(record)) {
-    if (child && typeof child === 'object') collectIssues(child, `${where}.${key}`, issues);
+  for (const [key, child] of Object.entries(node)) {
+    collectIssues(child, `${where}.${key}`, issues);
   }
 }
 

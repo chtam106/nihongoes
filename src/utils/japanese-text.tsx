@@ -2,6 +2,7 @@ import { Fragment, type CSSProperties, type ReactNode } from 'react';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import type { RubySegment } from '@/types/course.ts';
 import type { KanjiReadingPart } from '@/types/kanji.ts';
+import { parseRubyText, type RubyText } from '@/utils/ruby-text.ts';
 
 const kanjiChar = /[\u4e00-\u9fff]/;
 
@@ -211,4 +212,11 @@ export function renderJapaneseText(
   }
 
   return rendered;
+}
+
+/** Render ruby markup (`{本|ほん}です`, see `RubyText`) with its furigana. */
+export function renderRubyText(markup: RubyText, options?: RenderJapaneseTextOptions): ReactNode {
+  const { text, ruby } = parseRubyText(markup);
+
+  return renderJapaneseText(text, ruby, options);
 }

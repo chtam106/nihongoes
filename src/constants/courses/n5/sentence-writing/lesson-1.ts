@@ -7,43 +7,23 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'I am a student.', vi: 'Tôi là học sinh.' },
-          jp: '私は 学生です。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: '{私|わたし}は {学|がく}{生|せい}です。'
         },
         {
           prompt: { en: 'Alex is a company employee.', vi: 'Anh Alex là nhân viên công ty.' },
-          jp: 'アレックスさんは 会社員です。',
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' }
-          ]
+          ja: 'アレックスさんは {会|かい}{社|しゃ}{員|いん}です。'
         },
         {
           prompt: { en: 'I am an engineer.', vi: 'Tôi là kỹ sư.' },
-          jp: '私は エンジニアです。',
-          ruby: [{ base: '私', reading: 'わたし' }]
+          ja: '{私|わたし}は エンジニアです。'
         },
         {
           prompt: { en: 'Mr. Wang is a doctor.', vi: 'Anh Wang là bác sĩ.' },
-          jp: 'ワンさんは 医者です。',
-          ruby: [
-            { base: '医', reading: 'い' },
-            { base: '者', reading: 'しゃ' }
-          ]
+          ja: 'ワンさんは {医|い}{者|しゃ}です。'
         },
         {
           prompt: { en: 'Maria is a researcher.', vi: 'Maria là nhà nghiên cứu.' },
-          jp: 'マリアさんは 研究者です。',
-          ruby: [
-            { base: '研', reading: 'けん' },
-            { base: '究', reading: 'きゅう' },
-            { base: '者', reading: 'しゃ' }
-          ]
+          ja: 'マリアさんは {研|けん}{究|きゅう}{者|しゃ}です。'
         }
       ]
     },
@@ -55,52 +35,26 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
             en: 'I am not a teacher (occupation).',
             vi: 'Tôi không phải là giáo viên (nghề).'
           },
-          jp: '私は 教師じゃありません。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '教', reading: 'きょう' },
-            { base: '師', reading: 'し' }
-          ]
+          ja: '{私|わたし}は {教|きょう}{師|し}じゃありません。'
         },
         {
           prompt: { en: 'I am not a doctor.', vi: 'Tôi không phải là bác sĩ.' },
-          jp: '私は 医者じゃありません。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '医', reading: 'い' },
-            { base: '者', reading: 'しゃ' }
-          ]
+          ja: '{私|わたし}は {医|い}{者|しゃ}じゃありません。'
         },
         {
           prompt: {
             en: 'That person is not a researcher.',
             vi: 'Người kia không phải là nhà nghiên cứu.'
           },
-          jp: 'あの人は 研究者じゃありません。',
-          ruby: [
-            { base: '人', reading: 'ひと' },
-            { base: '研', reading: 'けん' },
-            { base: '究', reading: 'きゅう' },
-            { base: '者', reading: 'しゃ' }
-          ]
+          ja: 'あの{人|ひと}は {研|けん}{究|きゅう}{者|しゃ}じゃありません。'
         },
         {
           prompt: { en: 'I am not a bank employee.', vi: 'Tôi không phải là nhân viên ngân hàng.' },
-          jp: '私は 銀行員じゃありません。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '銀', reading: 'ぎん' },
-            { base: '行', reading: 'こう' },
-            { base: '員', reading: 'いん' }
-          ]
+          ja: '{私|わたし}は {銀|ぎん}{行|こう}{員|いん}じゃありません。'
         },
         {
           prompt: { en: 'Alex is not a teacher.', vi: 'Anh Alex không phải là giáo viên.' },
-          jp: 'アレックスさんは 先生じゃありません。',
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: 'アレックスさんは {先|せん}{生|せい}じゃありません。'
         }
       ]
     },
@@ -109,61 +63,32 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'Are you a student?', vi: 'Bạn là học sinh phải không?' },
-          jp: 'あなたは 学生ですか。',
-          ruby: [
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: 'あなたは {学|がく}{生|せい}ですか。'
         },
         {
           prompt: {
             en: 'Is Mr. Wang a doctor? ...Yes, he is.',
             vi: 'Anh Wang là bác sĩ à? ...Vâng, anh ấy là bác sĩ.'
           },
-          jp: 'ワンさんは 医者ですか。……はい、医者です。',
-          ruby: [
-            { base: '医', reading: 'い' },
-            { base: '者', reading: 'しゃ' },
-            { base: '医', reading: 'い' },
-            { base: '者', reading: 'しゃ' }
-          ]
+          ja: 'ワンさんは {医|い}{者|しゃ}ですか。……はい、{医|い}{者|しゃ}です。'
         },
         {
           prompt: {
             en: 'Is Maria a teacher? ...No, she is not. She is a researcher.',
             vi: 'Chị Maria là giáo viên à? ...Không, không phải giáo viên. Chị ấy là nhà nghiên cứu.'
           },
-          jp: 'マリアさんは 先生ですか。……いいえ、先生じゃありません。研究者です。',
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '研', reading: 'けん' },
-            { base: '究', reading: 'きゅう' },
-            { base: '者', reading: 'しゃ' }
-          ]
+          ja: 'マリアさんは {先|せん}{生|せい}ですか。……いいえ、{先|せん}{生|せい}じゃありません。{研|けん}{究|きゅう}{者|しゃ}です。'
         },
         {
           prompt: { en: 'Is that person a teacher?', vi: 'Người kia là giáo viên phải không?' },
-          jp: 'あの人は 先生ですか。',
-          ruby: [
-            { base: '人', reading: 'ひと' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: 'あの{人|ひと}は {先|せん}{生|せい}ですか。'
         },
         {
           prompt: {
             en: 'Is Alex a bank employee?',
             vi: 'Anh Alex là nhân viên ngân hàng phải không?'
           },
-          jp: 'アレックスさんは 銀行員ですか。',
-          ruby: [
-            { base: '銀', reading: 'ぎん' },
-            { base: '行', reading: 'こう' },
-            { base: '員', reading: 'いん' }
-          ]
+          ja: 'アレックスさんは {銀|ぎん}{行|こう}{員|いん}ですか。'
         }
       ]
     },
@@ -172,46 +97,26 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'I am a student too.', vi: 'Tôi cũng là học sinh.' },
-          jp: '私も 学生です。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: '{私|わたし}も {学|がく}{生|せい}です。'
         },
         {
           prompt: { en: 'We are students too.', vi: 'Chúng tôi cũng là học sinh.' },
-          jp: '私たちも 学生です。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: '{私|わたし}たちも {学|がく}{生|せい}です。'
         },
         {
           prompt: { en: 'Alex is an engineer too.', vi: 'Anh Alex cũng là kỹ sư.' },
-          jp: 'アレックスさんも エンジニアです。'
+          ja: 'アレックスさんも エンジニアです。'
         },
         {
           prompt: { en: 'Yuki is a student too.', vi: 'Bé Yuki cũng là học sinh.' },
-          jp: 'ゆきちゃんも 学生です。',
-          ruby: [
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: 'ゆきちゃんも {学|がく}{生|せい}です。'
         },
         {
           prompt: {
             en: 'That person is a company employee too.',
             vi: 'Người kia cũng là nhân viên công ty.'
           },
-          jp: 'あの人も 会社員です。',
-          ruby: [
-            { base: '人', reading: 'ひと' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' }
-          ]
+          ja: 'あの{人|ひと}も {会|かい}{社|しゃ}{員|いん}です。'
         }
       ]
     },
@@ -223,58 +128,29 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
             en: 'I am a student at Sakura University.',
             vi: 'Tôi là sinh viên trường đại học Sakura.'
           },
-          jp: '私は さくら大学の 学生です。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' },
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: '{私|わたし}は さくら{大|だい}{学|がく}の {学|がく}{生|せい}です。'
         },
         {
           prompt: {
             en: 'That person is a doctor at the hospital.',
             vi: 'Người kia là bác sĩ ở bệnh viện.'
           },
-          jp: 'あの人は 病院の 医者です。',
-          ruby: [
-            { base: '人', reading: 'ひと' },
-            { base: '病', reading: 'びょう' },
-            { base: '院', reading: 'いん' },
-            { base: '医', reading: 'い' },
-            { base: '者', reading: 'しゃ' }
-          ]
+          ja: 'あの{人|ひと}は {病|びょう}{院|いん}の {医|い}{者|しゃ}です。'
         },
         {
           prompt: { en: 'I am American.', vi: 'Tôi là người Mỹ.' },
-          jp: '私は アメリカ人です。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '人', reading: 'じん' }
-          ]
+          ja: '{私|わたし}は アメリカ{人|じん}です。'
         },
         {
           prompt: { en: 'Yamada is an IMC employee.', vi: 'Anh Yamada là nhân viên IMC.' },
-          jp: 'やまださんは IMCの 社員です。',
-          ruby: [
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' }
-          ]
+          ja: 'やまださんは IMCの {社|しゃ}{員|いん}です。'
         },
         {
           prompt: {
             en: 'That person is a university teacher (occupation).',
             vi: 'Người kia là giáo viên đại học (nghề).'
           },
-          jp: 'あの人は 大学の 教師です。',
-          ruby: [
-            { base: '人', reading: 'ひと' },
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' },
-            { base: '教', reading: 'きょう' },
-            { base: '師', reading: 'し' }
-          ]
+          ja: 'あの{人|ひと}は {大|だい}{学|がく}の {教|きょう}{師|し}です。'
         }
       ]
     },
@@ -283,88 +159,61 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'Who is that person?', vi: 'Người kia là ai?' },
-          jp: 'あの人は だれですか。',
-          ruby: [{ base: '人', reading: 'ひと' }]
+          ja: 'あの{人|ひと}は だれですか。'
         },
         {
           prompt: { en: 'Who is that person? (polite)', vi: 'Vị kia là ai? (lịch sự)' },
-          jp: 'あの方は どなたですか。',
-          ruby: [{ base: '方', reading: 'かた' }]
+          ja: 'あの{方|かた}は どなたですか。'
         },
         {
           prompt: { en: 'That person is Alex.', vi: 'Người kia là anh Alex.' },
-          jp: 'あの人は アレックスさんです。',
-          ruby: [{ base: '人', reading: 'ひと' }]
+          ja: 'あの{人|ひと}は アレックスさんです。'
         },
         {
           prompt: { en: 'That person is Professor Yamada.', vi: 'Vị kia là thầy Yamada.' },
-          jp: 'あの方は やまだ先生です。',
-          ruby: [
-            { base: '方', reading: 'かた' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: 'あの{方|かた}は やまだ{先|せん}{生|せい}です。'
         },
         {
           prompt: {
             en: 'Who is that person? ...That is Maria.',
             vi: 'Người kia là ai vậy? ...Là chị Maria.'
           },
-          jp: 'あの 人は だれですか。……マリアさんです。',
-          ruby: [{ base: '人', reading: 'ひと' }]
+          ja: 'あの {人|ひと}は だれですか。……マリアさんです。'
         }
       ]
     },
     {
-      pattern: 'N は 何歳 ですか',
-      patternRuby: [
-        { base: '何', reading: 'なん' },
-        { base: '歳', reading: 'さい' }
-      ],
+      pattern: 'N は {何|なん}{歳|さい} ですか',
+
       items: [
         {
           prompt: { en: 'How old is Yuki?', vi: 'Bé Yuki bao nhiêu tuổi?' },
-          jp: 'ゆきちゃんは 何歳ですか。',
-          ruby: [
-            { base: '何', reading: 'なん' },
-            { base: '歳', reading: 'さい' }
-          ]
+          ja: 'ゆきちゃんは {何|なん}{歳|さい}ですか。'
         },
         {
           prompt: { en: 'How old are you? (polite)', vi: 'Anh/chị bao nhiêu tuổi? (lịch sự)' },
-          jp: 'おいくつですか。'
+          ja: 'おいくつですか。'
         },
         {
           prompt: {
             en: 'How old is Teresa? ...She is nine.',
             vi: 'Bé Teresa mấy tuổi? ...9 tuổi.'
           },
-          jp: 'テレサちゃんは 何歳ですか。……9歳です。',
-          ruby: [
-            { base: '何', reading: 'なん' },
-            { base: '歳', reading: 'さい' },
-            { base: '歳', reading: 'さい' }
-          ]
+          ja: 'テレサちゃんは {何|なん}{歳|さい}ですか。……9{歳|さい}です。'
         },
         {
           prompt: {
             en: 'How old is Mr. Miller? ...He is 28.',
             vi: 'Anh Miller bao nhiêu tuổi? ...28 tuổi.'
           },
-          jp: 'ミラーさんは おいくつですか。……28歳です。',
-          ruby: [{ base: '歳', reading: 'さい' }]
+          ja: 'ミラーさんは おいくつですか。……28{歳|さい}です。'
         },
         {
           prompt: {
             en: 'How old is that person? (plain)',
             vi: 'Người kia bao nhiêu tuổi? (thường)'
           },
-          jp: 'あの人は 何歳ですか。',
-          ruby: [
-            { base: '人', reading: 'ひと' },
-            { base: '何', reading: 'なん' },
-            { base: '歳', reading: 'さい' }
-          ]
+          ja: 'あの{人|ひと}は {何|なん}{歳|さい}ですか。'
         }
       ]
     },
@@ -373,41 +222,26 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'That person is Alex.', vi: 'Người kia là anh Alex.' },
-          jp: 'あの人は アレックスさんです。',
-          ruby: [{ base: '人', reading: 'ひと' }]
+          ja: 'あの{人|ひと}は アレックスさんです。'
         },
         {
           prompt: {
             en: 'I am Alex. (no さん on yourself)',
             vi: 'Tôi là Alex. (không dùng さん với mình)'
           },
-          jp: '私は アレックスです。',
-          ruby: [{ base: '私', reading: 'わたし' }]
+          ja: '{私|わたし}は アレックスです。'
         },
         {
           prompt: { en: 'Yuki is a student.', vi: 'Bé Yuki là học sinh.' },
-          jp: 'ゆきちゃんは 学生です。',
-          ruby: [
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: 'ゆきちゃんは {学|がく}{生|せい}です。'
         },
         {
           prompt: { en: 'Taro is a student.', vi: 'Taro là học sinh.' },
-          jp: 'たろう君は 学生です。',
-          ruby: [
-            { base: '君', reading: 'くん' },
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: 'たろう{君|くん}は {学|がく}{生|せい}です。'
         },
         {
           prompt: { en: 'Ms. Yamada is a teacher.', vi: 'Cô Yamada là giáo viên.' },
-          jp: 'やまださんは 先生です。',
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: 'やまださんは {先|せん}{生|せい}です。'
         }
       ]
     }
@@ -415,43 +249,33 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
   phrases: [
     {
       prompt: { en: 'How do you do? (first meeting)', vi: 'Rất hân hạnh (lần đầu gặp).' },
-      jp: 'はじめまして。'
+      ja: 'はじめまして。'
     },
     {
       prompt: {
         en: 'Nice to meet you; I look forward to your kindness.',
         vi: 'Rất mong được giúp đỡ.'
       },
-      jp: 'どうぞ よろしくお願いします。',
-      ruby: [{ base: '願', reading: 'ねが' }]
+      ja: 'どうぞ よろしくお{願|ねが}いします。'
     },
     {
       prompt: { en: 'What is your name?', vi: 'Bạn tên là gì?' },
-      jp: 'お名前は何ですか。',
-      ruby: [
-        { base: '名', reading: 'な' },
-        { base: '前', reading: 'まえ' },
-        { base: '何', reading: 'なん' }
-      ]
+      ja: 'お{名|な}{前|まえ}は{何|なん}ですか。'
     },
     {
       prompt: {
         en: 'Excuse me, but... (polite lead-in)',
         vi: 'Xin lỗi, cho hỏi... (mở đầu lịch sự)'
       },
-      jp: '失礼ですが。',
-      ruby: [
-        { base: '失', reading: 'しつ' },
-        { base: '礼', reading: 'れい' }
-      ]
+      ja: '{失|しつ}{礼|れい}ですが。'
     },
     {
       prompt: { en: 'I came from America.', vi: 'Tôi đến từ Mỹ.' },
-      jp: 'アメリカから きました。'
+      ja: 'アメリカから きました。'
     },
     {
       prompt: { en: 'This is Alex.', vi: 'Đây là anh Alex.' },
-      jp: 'こちらは アレックスさんです。'
+      ja: 'こちらは アレックスさんです。'
     }
   ]
 };

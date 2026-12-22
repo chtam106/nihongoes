@@ -1,3 +1,4 @@
+import { rubyParts, rubyPlain } from '@/utils/ruby-text.ts';
 import { useState, type ReactNode } from 'react';
 import { Box, Card, CardContent, Link, Stack, Typography } from '@mui/material';
 import { Link as LocaleHref } from '@/i18n/navigation.tsx';
@@ -68,7 +69,7 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
   const mainVoices = useDialogueVoiceOrder();
   const player = useDialoguePlayer(
     examples.map((example, lineIndex) => ({
-      text: formatJapaneseDisplay(example.jp),
+      text: formatJapaneseDisplay(rubyPlain(example.ja)),
       voice: miniDialogueVoice(lineIndex, mainVoices),
       speaker: String(lineIndex % speakerLabels.length)
     }))
@@ -97,11 +98,12 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
         {examples.map((example, lineIndex) => {
           const speakerIndex = lineIndex % speakerLabels.length;
           const label = speakerLabels[speakerIndex] ?? String(lineIndex + 1);
-          const hasRuby = Boolean(example.ruby?.length);
+          const sentence = rubyParts(example.ja);
+          const hasRuby = Boolean(sentence.ruby);
 
           return (
             <DialogueLineLayout
-              key={`${example.jp}-${lineIndex}`}
+              key={`${example.ja}-${lineIndex}`}
               icon={
                 <SpeakerIconColumn
                   color={DIALOGUE_SPEAKER_COLORS[speakerIndex]}
@@ -111,7 +113,7 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
               }
               japanese={
                 <SpeakableSurface
-                  text={example.jp}
+                  text={sentence.jp}
                   voice={miniDialogueVoice(lineIndex, mainVoices)}
                   sx={[
                     {
@@ -125,8 +127,8 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
                   ]}
                 >
                   <GrammarHighlightedText
-                    text={example.jp}
-                    ruby={example.ruby}
+                    text={sentence.jp}
+                    ruby={sentence.ruby}
                     variant="body1"
                     lang="ja"
                     sx={dialogueJapaneseTypographySx(hasRuby)}
@@ -160,7 +162,7 @@ function ExampleList({ examples }: ExampleListProps) {
     <Stack spacing={2}>
       {segments.map((segment, index) => {
         if (segment.kind === 'single') {
-          return <GrammarExampleSentence key={segment.example.jp} example={segment.example} />;
+          return <GrammarExampleSentence key={segment.example.ja} example={segment.example} />;
         }
 
         return (
@@ -192,8 +194,15 @@ const GRAMMAR_SUBLABEL_SX = {
 /** A grammar point: numbered pattern, title, explanation, and speakable examples. */
 export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardProps) {
   const { locale } = useTranslation();
-  const patternText = localizeGrammarPattern(point.pattern, locale);
-  const showTitle = !isGrammarTitleRedundant(patternText, point.title[locale]);
+  // Pattern, title and explanations carry their furigana as ruby markup.
+  const pattern = rubyParts(point.pattern);
+  const patternText = localizeGrammarPattern(pattern.jp, locale);
+  const title = rubyParts(point.title[locale]);
+  const explanation = rubyParts(point.explanation[locale]);
+  const answersExplanation = point.answers?.explanation
+    ? rubyParts(point.answers.explanation[locale])
+    : undefined;
+  const showTitle = !isGrammarTitleRedundant(patternText, title.jp);
 
   return (
     <Card elevation={0} sx={elevatedSurfaceSx}>
@@ -240,7 +249,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
             >
               <GrammarHighlightedText
                 text={patternText}
-                ruby={point.patternRuby}
+                ruby={pattern.ruby}
                 keepSpaces
                 component="span"
                 variant="inherit"
@@ -257,8 +266,8 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
           </Box>
           {showTitle && (
             <GrammarHighlightedText
-              text={point.title[locale]}
-              ruby={point.titleRuby}
+              text={title.jp}
+              ruby={title.ruby}
               keepSpaces
               component="p"
               variant="body2"
@@ -269,8 +278,8 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
           {afterTitle && <Box sx={{ mt: 0.5 }}>{afterTitle}</Box>}
         </Box>
         <GrammarHighlightedText
-          text={point.explanation[locale]}
-          ruby={point.explanationRuby}
+          text={explanation.jp}
+          ruby={explanation.ruby}
           keepSpaces
           variant="body2"
           color="text.secondary"
@@ -298,10 +307,10 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
 
         {point.answers && (
           <Box sx={{ mt: point.examples.length > 0 ? 2 : 0 }}>
-            {point.answers.explanation && (
+            {answersExplanation && (
               <GrammarHighlightedText
-                text={point.answers.explanation[locale]}
-                ruby={point.answers.explanationRuby}
+                text={answersExplanation.jp}
+                ruby={answersExplanation.ruby}
                 keepSpaces
                 variant="body2"
                 color="text.secondary"

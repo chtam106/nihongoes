@@ -14,381 +14,214 @@ export const n4Lesson36: Lesson = {
   },
   vocab: [
     {
-      kana: 'あいます',
+      word: 'あいます',
       partOfSpeech: 'verb',
-      romaji: 'aimasu',
       meaning: { en: 'to meet with [事故に～: an accident]', vi: 'gặp [tai nạn]' }
     },
     {
-      kana: 'ちょきんします',
+      word: '{貯|ちょ}{金|きん}します',
       partOfSpeech: 'verb',
-      kanji: '貯金します',
-      romaji: 'chokin shimasu',
-      meaning: { en: 'to save money', vi: 'tiết kiệm tiền' },
-      ruby: [
-        { base: '貯', reading: 'ちょ' },
-        { base: '金', reading: 'きん' }
-      ]
+      meaning: { en: 'to save money', vi: 'tiết kiệm tiền' }
     },
     {
-      kana: 'すぎます',
+      word: '{過|す}ぎます',
       partOfSpeech: 'verb',
-      kanji: '過ぎます',
-      romaji: 'sugimasu',
-      meaning: { en: "to pass, to exceed [7時を～: 7 o'clock]", vi: 'quá [7 giờ]' },
-      ruby: [{ base: '過', reading: 'す' }]
+      meaning: { en: "to pass, to exceed [7時を～: 7 o'clock]", vi: 'quá [7 giờ]' }
     },
     {
-      kana: 'なれます',
+      word: '{慣|な}れます',
       partOfSpeech: 'verb',
-      kanji: '慣れます',
-      romaji: 'naremasu',
-      meaning: { en: 'to get used to [仕事に～: work]', vi: 'quen với [công việc]' },
-      ruby: [{ base: '慣', reading: 'な' }]
+      meaning: { en: 'to get used to [仕事に～: work]', vi: 'quen với [công việc]' }
     },
     {
-      kana: 'くさります',
+      word: '{腐|くさ}ります',
       partOfSpeech: 'verb',
-      kanji: '腐ります',
-      romaji: 'kusarimasu',
       meaning: {
         en: 'to rot, to go bad [食べ物が～: food]',
         vi: 'bị hỏng, bị thiu [thức ăn ~]'
-      },
-      ruby: [{ base: '腐', reading: 'くさ' }]
+      }
     },
     {
-      kana: 'けんどう',
+      word: '{剣|けん}{道|どう}',
       partOfSpeech: 'noun',
-      kanji: '剣道',
-      romaji: 'kendō',
-      meaning: { en: 'kendo (Japanese fencing)', vi: 'kiếm đạo' },
-      ruby: [
-        { base: '剣', reading: 'けん' },
-        { base: '道', reading: 'どう' }
-      ]
+      meaning: { en: 'kendo (Japanese fencing)', vi: 'kiếm đạo' }
     },
     {
-      kana: 'じゅうどう',
+      word: '{柔|じゅう}{道|どう}',
       partOfSpeech: 'noun',
-      kanji: '柔道',
-      romaji: 'jūdō',
-      meaning: { en: 'judo', vi: 'judo' },
-      ruby: [
-        { base: '柔', reading: 'じゅう' },
-        { base: '道', reading: 'どう' }
-      ]
+      meaning: { en: 'judo', vi: 'judo' }
     },
     {
-      kana: 'ラッシュ',
+      word: 'ラッシュ',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      romaji: 'rasshu',
       meaning: { en: 'rush hour, traffic jam', vi: 'rush - giờ cao điểm' }
     },
     {
-      kana: 'うちゅう',
+      word: '{宇|う}{宙|ちゅう}',
       partOfSpeech: 'noun',
-      kanji: '宇宙',
-      romaji: 'uchū',
-      meaning: { en: 'space, universe', vi: 'vũ trụ' },
-      ruby: [
-        { base: '宇', reading: 'う' },
-        { base: '宙', reading: 'ちゅう' }
-      ]
+      meaning: { en: 'space, universe', vi: 'vũ trụ' }
     },
     {
-      kana: 'きょく',
+      word: '{曲|きょく}',
       partOfSpeech: 'noun',
-      kanji: '曲',
-      romaji: 'kyoku',
-      meaning: { en: 'piece of music, song', vi: 'ca khúc, bản nhạc' },
-      ruby: [{ base: '曲', reading: 'きょく' }]
+      meaning: { en: 'piece of music, song', vi: 'ca khúc, bản nhạc' }
     },
     {
-      kana: 'まいしゅう',
+      word: '{毎|まい}{週|しゅう}',
       partOfSpeech: 'noun',
-      kanji: '毎週',
-      romaji: 'maishū',
-      meaning: { en: 'every week', vi: 'hàng tuần' },
-      ruby: [
-        { base: '毎', reading: 'まい' },
-        { base: '週', reading: 'しゅう' }
-      ]
+      meaning: { en: 'every week', vi: 'hàng tuần' }
     },
     {
-      kana: 'まいつき',
+      word: '{毎|まい}{月|つき}',
       partOfSpeech: 'noun',
-      kanji: '毎月',
-      romaji: 'maitsuki',
-      meaning: { en: 'every month', vi: 'hàng tháng' },
-      ruby: [
-        { base: '毎', reading: 'まい' },
-        { base: '月', reading: 'つき' }
-      ]
+      meaning: { en: 'every month', vi: 'hàng tháng' }
     },
     {
-      kana: 'まいとし',
+      word: '{毎|まい}{年|とし}',
       partOfSpeech: 'noun',
-      kanji: '毎年',
-      romaji: 'maitoshi',
-      meaning: { en: 'every year', vi: 'hàng năm' },
-      ruby: [
-        { base: '毎', reading: 'まい' },
-        { base: '年', reading: 'とし' }
-      ]
+      meaning: { en: 'every year', vi: 'hàng năm' }
     },
     {
-      kana: 'このごろ',
+      word: 'このごろ',
       partOfSpeech: 'noun',
-      romaji: 'kono goro',
       meaning: { en: 'these days', vi: 'dạo này' }
     },
     {
-      kana: 'やっと',
+      word: 'やっと',
       partOfSpeech: 'adverb',
-      romaji: 'yatto',
       meaning: { en: 'finally, at last', vi: 'cuối cùng thì cũng' }
     },
     {
-      kana: 'かなり',
+      word: 'かなり',
       partOfSpeech: 'adverb',
-      romaji: 'kanari',
       meaning: { en: 'fairly, quite', vi: 'khá (mức độ), tương đối' }
     },
     {
-      kana: 'かならず',
+      word: '{必|かなら}ず',
       partOfSpeech: 'adverb',
-      kanji: '必ず',
-      romaji: 'kanarazu',
-      meaning: { en: 'without fail, certainly', vi: 'nhất định' },
-      ruby: [{ base: '必', reading: 'かなら' }]
+      meaning: { en: 'without fail, certainly', vi: 'nhất định' }
     },
     {
-      kana: 'ぜったいに',
+      word: '{絶|ぜっ}{対|たい}に',
       partOfSpeech: 'adverb',
-      kanji: '絶対に',
-      romaji: 'zettai ni',
-      meaning: { en: 'absolutely, definitely', vi: 'tuyệt đối' },
-      ruby: [
-        { base: '絶', reading: 'ぜっ' },
-        { base: '対', reading: 'たい' }
-      ]
+      meaning: { en: 'absolutely, definitely', vi: 'tuyệt đối' }
     },
     {
-      kana: 'じょうずに',
+      word: '{上|じょう}{手|ず}に',
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: '上手に',
-      romaji: 'jōzu ni',
-      meaning: { en: 'skillfully, well', vi: 'giỏi, khéo' },
-      ruby: [
-        { base: '上', reading: 'じょう' },
-        { base: '手', reading: 'ず' }
-      ]
+      meaning: { en: 'skillfully, well', vi: 'giỏi, khéo' }
     },
     {
-      kana: 'できるだけ',
+      word: 'できるだけ',
       partOfSpeech: 'adverb',
-      romaji: 'dekiru dake',
       meaning: { en: 'as much as possible', vi: 'trong khả năng có thể' }
     },
     {
-      kana: 'ほとんど',
+      word: 'ほとんど',
       partOfSpeech: 'adverb',
-      romaji: 'hotondo',
       meaning: {
         en: 'most, almost (affirmative); hardly any (negative)',
         vi: 'hầu hết, phần lớn (khẳng định); gần như hoàn toàn (phủ định)'
       }
     },
     {
-      kana: 'おきゃくさま',
+      word: 'お{客|きゃく}{様|さま}',
       partOfSpeech: 'noun',
-      kanji: 'お客様',
-      romaji: 'o-kyaku-sama',
-      meaning: { en: 'guest, customer (honorific)', vi: 'quý khách' },
-      ruby: [
-        { base: '客', reading: 'きゃく' },
-        { base: '様', reading: 'さま' }
-      ]
+      meaning: { en: 'guest, customer (honorific)', vi: 'quý khách' }
     },
     {
-      kana: 'とくべつ [な]',
+      word: '{特|とく}{別|べつ} [な]',
       partOfSpeech: 'adjective',
-      kanji: '特別 [な]',
-      romaji: 'tokubetsu [na]',
-      meaning: { en: 'special', vi: 'đặc biệt' },
-      ruby: [
-        { base: '特', reading: 'とく' },
-        { base: '別', reading: 'べつ' }
-      ]
+      meaning: { en: 'special', vi: 'đặc biệt' }
     },
     {
-      kana: 'すいえい',
+      word: '{水|すい}{泳|えい}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      kanji: '水泳',
-      romaji: 'suiei',
-      meaning: { en: 'swimming', vi: 'bơi lội' },
-      ruby: [
-        { base: '水', reading: 'すい' },
-        { base: '泳', reading: 'えい' }
-      ]
+      meaning: { en: 'swimming', vi: 'bơi lội' }
     },
     {
-      kana: 'ちがいます',
+      word: '{違|ちが}います',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: '違います',
-      romaji: 'chigaimasu',
-      meaning: { en: 'to differ, to be different', vi: 'khác nhau' },
-      ruby: [{ base: '違', reading: 'ちが' }]
+      meaning: { en: 'to differ, to be different', vi: 'khác nhau' }
     },
     {
-      kana: 'チャレンジします',
+      word: 'チャレンジします',
       partOfSpeech: 'verb',
-      romaji: 'charenji shimasu',
       meaning: { en: 'to challenge oneself, to try', vi: 'thử sức, thử làm' }
     },
     {
-      kana: 'きもち',
+      word: '{気|き}{持|も}ち',
       partOfSpeech: 'noun',
-      kanji: '気持ち',
-      romaji: 'kimochi',
-      meaning: { en: 'feeling, mood', vi: 'tâm thế, cảm giác' },
-      ruby: [
-        { base: '気', reading: 'き' },
-        { base: '持', reading: 'も' }
-      ]
+      meaning: { en: 'feeling, mood', vi: 'tâm thế, cảm giác' }
     },
     {
-      kana: 'のりもの',
+      word: '{乗|の}り{物|もの}',
       partOfSpeech: 'noun',
-      kanji: '乗り物',
-      romaji: 'norimono',
-      meaning: { en: 'vehicle, means of transport', vi: 'phương tiện đi lại' },
-      ruby: [
-        { base: '乗', reading: 'の' },
-        { base: '物', reading: 'もの' }
-      ]
+      meaning: { en: 'vehicle, means of transport', vi: 'phương tiện đi lại' }
     },
     {
-      kana: 'とおく',
+      word: '{遠|とお}く',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { en: 'adverb' },
-      kanji: '遠く',
-      romaji: 'tōku',
-      meaning: { en: 'far away, distant place', vi: 'nơi xa' },
-      ruby: [{ base: '遠', reading: 'とお' }]
+      meaning: { en: 'far away, distant place', vi: 'nơi xa' }
     },
     {
-      kana: 'めずらしい',
+      word: '{珍|めずら}しい',
       partOfSpeech: 'adjective',
-      kanji: '珍しい',
-      romaji: 'mezurashii',
-      meaning: { en: 'rare, unusual', vi: 'hiếm' },
-      ruby: [{ base: '珍', reading: 'めずら' }]
+      meaning: { en: 'rare, unusual', vi: 'hiếm' }
     },
     {
-      kana: 'きしゃ',
+      word: '{汽|き}{車|しゃ}',
       partOfSpeech: 'noun',
-      kanji: '汽車',
-      romaji: 'kisha',
-      meaning: { en: 'steam train', vi: 'tàu lửa chạy bằng hơi nước' },
-      ruby: [
-        { base: '汽', reading: 'き' },
-        { base: '車', reading: 'しゃ' }
-      ]
+      meaning: { en: 'steam train', vi: 'tàu lửa chạy bằng hơi nước' }
     },
     {
-      kana: 'きせん',
+      word: '{汽|き}{船|せん}',
       partOfSpeech: 'noun',
-      kanji: '汽船',
-      romaji: 'kisen',
-      meaning: { en: 'steamship', vi: 'tàu thủy chạy bằng hơi nước' },
-      ruby: [
-        { base: '汽', reading: 'き' },
-        { base: '船', reading: 'せん' }
-      ]
+      meaning: { en: 'steamship', vi: 'tàu thủy chạy bằng hơi nước' }
     },
     {
-      kana: 'おおぜい',
+      word: '{大|おお}{勢|ぜい}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { en: 'determiner', vi: 'adjective' },
-      kanji: '大勢',
-      romaji: 'ōzei',
-      meaning: { en: 'many (people)', vi: 'nhiều (người)' },
-      ruby: [
-        { base: '大', reading: 'おお' },
-        { base: '勢', reading: 'ぜい' }
-      ]
+      meaning: { en: 'many (people)', vi: 'nhiều (người)' }
     },
     {
-      kana: 'はこびます',
+      word: '{運|はこ}びます',
       partOfSpeech: 'verb',
-      kanji: '運びます',
-      romaji: 'hakobimasu',
-      meaning: { en: 'to carry, to transport', vi: 'vận chuyển' },
-      ruby: [{ base: '運', reading: 'はこ' }]
+      meaning: { en: 'to carry, to transport', vi: 'vận chuyển' }
     },
     {
-      kana: 'りようします',
+      word: '{利|り}{用|よう}します',
       partOfSpeech: 'verb',
-      kanji: '利用します',
-      romaji: 'riyō shimasu',
-      meaning: { en: 'to use, to utilize', vi: 'sử dụng' },
-      ruby: [
-        { base: '利', reading: 'り' },
-        { base: '用', reading: 'よう' }
-      ]
+      meaning: { en: 'to use, to utilize', vi: 'sử dụng' }
     },
     {
-      kana: 'じゆうに',
+      word: '{自|じ}{由|ゆう}に',
       partOfSpeech: 'adverb',
-      kanji: '自由に',
-      romaji: 'jiyū ni',
-      meaning: { en: 'freely', vi: 'thoải mái, tự do' },
-      ruby: [
-        { base: '自', reading: 'じ' },
-        { base: '由', reading: 'ゆう' }
-      ]
+      meaning: { en: 'freely', vi: 'thoải mái, tự do' }
     }
   ],
   phrases: [
     {
-      kana: 'おきゃくさま、きょうは とくべつな ことを していらっしゃいますか。',
+      word: 'お{客|きゃく}{様|さま}、{今|きょ}{日|う}は {特|とく}{別|べつ}な ことを していらっしゃいますか。',
       partOfSpeech: 'expression',
-      kanji: 'お客様、今日は 特別な ことを していらっしゃいますか。',
-      romaji: 'O-kyaku-sama, kyō wa tokubetsu na koto o shite irasshaimasu ka.',
       meaning: {
         en: 'Guest, are you doing something special today?',
         vi: 'Quý khách hôm nay có làm điều gì đặc biệt không?'
-      },
-      ruby: [
-        { base: '客', reading: 'きゃく' },
-        { base: '様', reading: 'さま' },
-        { base: '今', reading: 'きょ' },
-        { base: '日', reading: 'う' },
-        { base: '特', reading: 'とく' },
-        { base: '別', reading: 'べつ' }
-      ]
+      }
     },
     {
-      kana: 'まいにち うんどう する ように しています。',
+      word: '{毎|まい}{日|にち} {運|うん}{動|どう} する ように しています。',
       partOfSpeech: 'expression',
-      kanji: '毎日 運動 する ように しています。',
-      romaji: 'Mainichi undō suru yō ni shite imasu.',
       meaning: {
         en: 'I make an effort to exercise every day.',
         vi: 'Tôi cố gắng vận động mỗi ngày.'
-      },
-      ruby: [
-        { base: '毎', reading: 'まい' },
-        { base: '日', reading: 'にち' },
-        { base: '運', reading: 'うん' },
-        { base: '動', reading: 'どう' }
-      ]
+      }
     }
   ],
   conversation: [
@@ -402,134 +235,64 @@ export const n4Lesson36: Lesson = {
       lines: [
         {
           speakerId: 'host',
-          jp: '今日の お客様は 小川米 さん、80歳です。',
-          romaji: 'Kyō no o-kyaku-sama wa Ogawa Yone-san, hachijū-sai desu.',
+          ja: '{今|きょ}{日|う}の お{客|きゃく}{様|さま}は {小|お}{川|がわ}{米|よね} さん、80{歳|さい}です。',
           meaning: {
             en: "Today's guest is Ms. Ogawa Yone, 80 years old.",
             vi: 'Khách mời hôm nay là bà Ogawa Yone, 80 tuổi.'
-          },
-          ruby: [
-            { base: '今', reading: 'きょ' },
-            { base: '日', reading: 'う' },
-            { base: '客', reading: 'きゃく' },
-            { base: '様', reading: 'さま' },
-            { base: '小', reading: 'お' },
-            { base: '川', reading: 'がわ' },
-            { base: '米', reading: 'よね' },
-            { base: '歳', reading: 'さい' }
-          ]
+          }
         },
         {
           speakerId: 'yone',
-          jp: 'こんにちは。',
-          romaji: 'Konnichiwa.',
+          ja: 'こんにちは。',
           meaning: { en: 'Hello.', vi: 'Xin chào quý vị.' }
         },
         {
           speakerId: 'host',
-          jp: '毎日 何か 特別な ことを されていますか。',
-          romaji: 'Mainichi nanika tokubetsu na koto o sarete imasu ka.',
+          ja: '{毎|まい}{日|にち} {何|なに}か {特|とく}{別|べつ}な ことを されていますか。',
           meaning: {
             en: 'Do you do anything special every day?',
             vi: 'Ba có làm điều gì đặc biệt mỗi ngày không?'
-          },
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'にち' },
-            { base: '何', reading: 'なに' },
-            { base: '特', reading: 'とく' },
-            { base: '別', reading: 'べつ' }
-          ]
+          }
         },
         {
           speakerId: 'yone',
-          jp: '毎日 運動する ように しています。水泳や 剣道などです。',
-          romaji: 'Mainichi undō suru yō ni shite imasu. Suiei ya kendō nado desu.',
+          ja: '{毎|まい}{日|にち} {運|うん}{動|どう}する ように しています。{水|すい}{泳|えい}や {剣|けん}{道|どう}などです。',
           meaning: {
             en: 'I make an effort to exercise every day - swimming, kendo, and so on.',
             vi: 'Tôi cố gắng vận động mỗi ngày. Bơi, kiếm đạo, v.v.'
-          },
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'にち' },
-            { base: '運', reading: 'うん' },
-            { base: '動', reading: 'どう' },
-            { base: '水', reading: 'すい' },
-            { base: '泳', reading: 'えい' },
-            { base: '剣', reading: 'けん' },
-            { base: '道', reading: 'どう' }
-          ]
+          }
         },
         {
           speakerId: 'host',
-          jp: '最近 500メートル 泳げる ように なりました。',
-          romaji: 'Saikin go-hyaku mētoru oyogeru yō ni narimashita.',
+          ja: '{最|さい}{近|きん} 500メートル {泳|およ}げる ように なりました。',
           meaning: {
             en: 'Recently you have become able to swim 500 meters.',
             vi: 'Gần đây bà đã có thể bơi xa được 500 mét.'
-          },
-          ruby: [
-            { base: '最', reading: 'さい' },
-            { base: '近', reading: 'きん' },
-            { base: '泳', reading: 'およ' }
-          ]
+          }
         },
         {
           speakerId: 'yone',
-          jp: '食事も 大切に しています。何でも 食べますが、特に 魚が 好きです。',
-          romaji:
-            'Shokuji mo taisetsu ni shite imasu. Nan demo tabemasu ga, toku ni sakana ga suki desu.',
+          ja: '{食|しょく}{事|じ}も {大|たい}{切|せつ}に しています。{何|なん}でも {食|た}べますが、{特|とく}に {魚|さかな}が {好|す}きです。',
           meaning: {
             en: 'I also take care with my meals. I eat everything, but I especially like fish.',
             vi: 'Tôi cũng chú ý chuyện ăn uống. Món gì tôi cũng ăn, nhưng đặc biệt thích cá.'
-          },
-          ruby: [
-            { base: '食', reading: 'しょく' },
-            { base: '事', reading: 'じ' },
-            { base: '大', reading: 'たい' },
-            { base: '切', reading: 'せつ' },
-            { base: '何', reading: 'なん' },
-            { base: '食', reading: 'た' },
-            { base: '特', reading: 'とく' },
-            { base: '魚', reading: 'さかな' },
-            { base: '好', reading: 'す' }
-          ]
+          }
         },
         {
           speakerId: 'host',
-          jp: '本当に すごいですね。来年 フランスへ 行くんですか。',
-          romaji: 'Hontō ni sugoi desu ne. Rainen Furansu e iku n desu ka.',
+          ja: '{本|ほん}{当|とう}に すごいですね。{来|らい}{年|ねん} フランスへ {行|い}くんですか。',
           meaning: {
             en: 'That is truly amazing. Are you going to France next year?',
             vi: 'Thật đáng khâm phục. Sang năm bà định đi đến Pháp à?'
-          },
-          ruby: [
-            { base: '本', reading: 'ほん' },
-            { base: '当', reading: 'とう' },
-            { base: '来', reading: 'らい' },
-            { base: '年', reading: 'ねん' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
           speakerId: 'yone',
-          jp: 'はい。フランス語が 話せる ように 勉強しています。「チャレンジする 気持ち」が 大切です。',
-          romaji:
-            'Hai. Furansugo ga hanaseru yō ni benkyō shite imasu. 「Charenji suru kimochi」 ga taisetsu desu.',
+          ja: 'はい。フランス{語|ご}が {話|はな}せる ように {勉|べん}{強|きょう}しています。「チャレンジする {気|き}{持|も}ち」が {大|たい}{切|せつ}です。',
           meaning: {
             en: 'Yes. I am studying so I can speak French. A spirit of challenge is important.',
             vi: 'Vâng. Tôi đang học để nói được tiếng Pháp. Tinh thần "cái gì cũng thử làm" rất quan trọng.'
-          },
-          ruby: [
-            { base: '語', reading: 'ご' },
-            { base: '話', reading: 'はな' },
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' },
-            { base: '気', reading: 'き' },
-            { base: '持', reading: 'も' },
-            { base: '大', reading: 'たい' },
-            { base: '切', reading: 'せつ' }
-          ]
+          }
         }
       ]
     }
@@ -539,23 +302,15 @@ export const n4Lesson36: Lesson = {
       pattern: 'V-dict ように',
       flashcardSentences: [
         {
-          jp: 'よく 見える ように、前に 座ります。',
-          romaji: 'Yoku mieru yō ni, mae ni suwarimasu.',
+          ja: 'よく {見|み}える ように、{前|まえ}に {座|すわ}ります。',
           meaning: {
             en: 'I sit at the front so I can see well. (the goal is a state or ability, not a deliberate action)',
             vi: 'Tôi ngồi phía trước để nhìn cho rõ. (mục đích là một trạng thái hay khả năng, không phải hành động chủ ý)'
-          },
-          ruby: [
-            { base: '見', reading: 'み' },
-            { base: '前', reading: 'まえ' },
-            { base: '座', reading: 'すわ' }
-          ]
+          }
         },
         {
-          jp: '忘れない ように、メモします。',
-          romaji: 'Wasurenai yō ni, memo shimasu.',
-          meaning: { en: "I take notes so I won't forget.", vi: 'Tôi ghi chú lại để không quên.' },
-          ruby: [{ base: '忘', reading: 'わす' }]
+          ja: '{忘|わす}れない ように、メモします。',
+          meaning: { en: "I take notes so I won't forget.", vi: 'Tôi ghi chú lại để không quên.' }
         }
       ],
       highlights: ['ように'],
@@ -569,25 +324,15 @@ export const n4Lesson36: Lesson = {
       },
       examples: [
         {
-          jp: '毎日 練習して 泳げる ように しています。',
-          romaji: 'Mainichi renshū shite oyogeru yō ni shite imasu.',
+          ja: '{毎|まい}{日|にち} {練|れん}{習|しゅう}して {泳|およ}げる ように しています。',
           meaning: {
             en: 'I practice every day so I can swim well.',
             vi: 'Hàng ngày tôi luyện tập để có thể bơi được.'
-          },
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'にち' },
-            { base: '練', reading: 'れん' },
-            { base: '習', reading: 'しゅう' },
-            { base: '泳', reading: 'およ' }
-          ]
+          }
         },
         {
-          jp: '忘れない ように メモします。',
-          romaji: 'Wasurenai yō ni memo shimasu.',
-          meaning: { en: 'I take notes so I will not forget.', vi: 'Tôi ghi chú để không quên.' },
-          ruby: [{ base: '忘', reading: 'わす' }]
+          ja: '{忘|わす}れない ように メモします。',
+          meaning: { en: 'I take notes so I will not forget.', vi: 'Tôi ghi chú để không quên.' }
         }
       ]
     },
@@ -595,29 +340,15 @@ export const n4Lesson36: Lesson = {
       pattern: 'V-dict / ない ようになりました',
       flashcardSentences: [
         {
-          jp: '日本語が 話せる ように なりました。',
-          romaji: 'Nihongo ga hanaseru yō ni narimashita.',
-          meaning: { en: "I've become able to speak Japanese.", vi: 'Tôi đã nói được tiếng Nhật.' },
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '語', reading: 'ご' },
-            { base: '話', reading: 'はな' }
-          ]
+          ja: '{日|に}{本|ほん}{語|ご}が {話|はな}せる ように なりました。',
+          meaning: { en: "I've become able to speak Japanese.", vi: 'Tôi đã nói được tiếng Nhật.' }
         },
         {
-          jp: '最近 朝ごはんを 食べなく なりました。',
-          romaji: 'Saikin asagohan o tabenaku narimashita.',
+          ja: '{最|さい}{近|きん} {朝|あさ}ごはんを {食|た}べなく なりました。',
           meaning: {
             en: "Lately I've stopped eating breakfast.",
             vi: 'Dạo này tôi không còn ăn sáng nữa.'
-          },
-          ruby: [
-            { base: '最', reading: 'さい' },
-            { base: '近', reading: 'きん' },
-            { base: '朝', reading: 'あさ' },
-            { base: '食', reading: 'た' }
-          ]
+          }
         }
       ],
       highlights: ['ように', 'なり', 'ました'],
@@ -631,43 +362,31 @@ export const n4Lesson36: Lesson = {
       },
       examples: [
         {
-          jp: 'やっと 自転車に 乗れる ようになりました。',
-          romaji: 'Yatto jitensha ni noreru yō ni narimashita.',
+          ja: 'やっと {自|じ}{転|てん}{車|しゃ}に {乗|の}れる ようになりました。',
           meaning: {
             en: 'I have finally become able to ride a bicycle.',
             vi: 'Cuối cùng tôi cũng đi được xe đạp.'
-          },
-          ruby: [
-            { base: '自', reading: 'じ' },
-            { base: '転', reading: 'てん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '乗', reading: 'の' }
-          ]
+          }
         }
       ],
       answers: {
         examples: [
           {
-            jp: 'ショパンの 曲が 弾ける ようになりましたか。',
-            romaji: 'Sho pan no kyoku ga hikeru yō ni narimashita ka.',
+            ja: 'ショパンの {曲|きょく}が {弾|ひ}ける ようになりましたか。',
             meaning: {
               en: 'Have you become able to play Chopin pieces?',
               vi: 'Anh/chị đã đánh được bản nhạc của Chopin chưa?'
             },
-            ruby: [
-              { base: '曲', reading: 'きょく' },
-              { base: '弾', reading: 'ひ' }
-            ],
+
             dialogueGroup: 'qa-36-2-1'
           },
           {
-            jp: '……いいえ、まだ 弾けません。',
-            romaji: '……Iie, mada hikemasen.',
+            ja: '……いいえ、まだ {弾|ひ}けません。',
             meaning: {
               en: '...No, I still cannot play them.',
               vi: '...Chưa, tôi vẫn chưa đánh được.'
             },
-            ruby: [{ base: '弾', reading: 'ひ' }],
+
             dialogueGroup: 'qa-36-2-1'
           }
         ]
@@ -677,34 +396,19 @@ export const n4Lesson36: Lesson = {
       pattern: 'V-dict / ない ように (request)',
       flashcardSentences: [
         {
-          jp: '甘い ものを 食べない ように して います。',
-          romaji: 'Amai mono o tabenai yō ni shite imasu.',
-          meaning: { en: 'I try not to eat sweets.', vi: 'Tôi cố gắng không ăn đồ ngọt.' },
-          ruby: [
-            { base: '甘', reading: 'あま' },
-            { base: '食', reading: 'た' }
-          ]
+          ja: '{甘|あま}い ものを {食|た}べない ように して います。',
+          meaning: { en: 'I try not to eat sweets.', vi: 'Tôi cố gắng không ăn đồ ngọt.' }
         },
         {
-          jp: '毎日 野菜を 食べる ように して います。',
-          romaji: 'Mainichi yasai o taberu yō ni shite imasu.',
-          meaning: { en: 'I try to eat vegetables every day.', vi: 'Tôi cố gắng ăn rau mỗi ngày.' },
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'にち' },
-            { base: '野', reading: 'や' },
-            { base: '菜', reading: 'さい' },
-            { base: '食', reading: 'た' }
-          ]
+          ja: '{毎|まい}{日|にち} {野|や}{菜|さい}を {食|た}べる ように して います。',
+          meaning: { en: 'I try to eat vegetables every day.', vi: 'Tôi cố gắng ăn rau mỗi ngày.' }
         },
         {
-          jp: 'あしたは 遅れない ように して ください。',
-          romaji: 'Ashita wa okurenai yō ni shite kudasai.',
+          ja: 'あしたは {遅|おく}れない ように して ください。',
           meaning: {
             en: 'Please try not to be late tomorrow. (a gentle request to make an effort)',
             vi: 'Ngày mai cố gắng đừng đến muộn nhé. (nhờ nhẹ nhàng, mong người nghe cố gắng)'
-          },
-          ruby: [{ base: '遅', reading: 'おく' }]
+          }
         }
       ],
       highlights: ['ように'],
@@ -715,26 +419,15 @@ export const n4Lesson36: Lesson = {
       },
       examples: [
         {
-          jp: '遅刻しない ように してください。',
-          romaji: 'Chikoku shinai yō ni shite kudasai.',
-          meaning: { en: 'Please try not to be late.', vi: 'Xin đừng đến muộn.' },
-          ruby: [
-            { base: '遅', reading: 'ち' },
-            { base: '刻', reading: 'こく' }
-          ]
+          ja: '{遅|ち}{刻|こく}しない ように してください。',
+          meaning: { en: 'Please try not to be late.', vi: 'Xin đừng đến muộn.' }
         },
         {
-          jp: 'もっと 野菜を 食べる ように してください。',
-          romaji: 'Motto yasai o taberu yō ni shite kudasai.',
+          ja: 'もっと {野|や}{菜|さい}を {食|た}べる ように してください。',
           meaning: {
             en: 'Please try to eat more vegetables.',
             vi: 'Anh/chị cố gắng ăn nhiều rau hơn.'
-          },
-          ruby: [
-            { base: '野', reading: 'や' },
-            { base: '菜', reading: 'さい' },
-            { base: '食', reading: 'た' }
-          ]
+          }
         }
       ]
     },
@@ -742,20 +435,11 @@ export const n4Lesson36: Lesson = {
       pattern: 'na-adj / N + だから',
       flashcardSentences: [
         {
-          jp: 'きょうは 日曜日だから、銀行は 休みです。',
-          romaji: 'Kyō wa nichiyōbi da kara, ginkō wa yasumi desu.',
+          ja: 'きょうは {日|にち}{曜|よう}{日|び}だから、{銀|ぎん}{行|こう}は {休|やす}みです。',
           meaning: {
             en: "It's Sunday today, so the bank is closed.",
             vi: 'Hôm nay là Chủ nhật nên ngân hàng nghỉ.'
-          },
-          ruby: [
-            { base: '日', reading: 'にち' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' },
-            { base: '銀', reading: 'ぎん' },
-            { base: '行', reading: 'こう' },
-            { base: '休', reading: 'やす' }
-          ]
+          }
         }
       ],
       highlights: ['だから', 'ですから'],
@@ -764,45 +448,24 @@ export const n4Lesson36: Lesson = {
         vi: 'Nêu lý do với tính từ な và danh từ (だから)'
       },
       explanation: {
-        en: 'A na-adjective or noun takes だ before から in plain speech and です in polite speech. For example: 静かだから / 静かですから, 雨だから / 雨ですから. Do not say 静かなから. An い-adjective goes straight before から (高いから).',
-        vi: 'Tính từ な và danh từ thêm だ trước から khi nói thân mật, thêm です khi nói lịch sự. Ví dụ: 静かだから / 静かですから, 雨だから / 雨ですから. Không nói 静かなから. Tính từ い thì đặt thẳng trước から (高いから).'
+        en: 'A na-adjective or noun takes だ before から in plain speech and です in polite speech. For example: {静|しず}かだから / {静|しず}かですから, {雨|あめ}だから / {雨|あめ}ですから. Do not say {静|しず}かなから. An い-adjective goes straight before から ({高|たか}いから).',
+        vi: 'Tính từ な và danh từ thêm だ trước から khi nói thân mật, thêm です khi nói lịch sự. Ví dụ: {静|しず}かだから / {静|しず}かですから, {雨|あめ}だから / {雨|あめ}ですから. Không nói {静|しず}かなから. Tính từ い thì đặt thẳng trước から ({高|たか}いから).'
       },
-      explanationRuby: [
-        { base: '静', reading: 'しず' },
-        { base: '静', reading: 'しず' },
-        { base: '雨', reading: 'あめ' },
-        { base: '雨', reading: 'あめ' },
-        { base: '静', reading: 'しず' },
-        { base: '高', reading: 'たか' }
-      ],
+
       examples: [
         {
-          jp: 'この 図書館は 静かだから、よく ここで 勉強します。',
-          romaji: 'Kono toshokan wa shizuka da kara, yoku koko de benkyō shimasu.',
+          ja: 'この {図|と}{書|しょ}{館|かん}は {静|しず}かだから、よく ここで {勉|べん}{強|きょう}します。',
           meaning: {
             en: 'This library is quiet, so I often study here.',
             vi: 'Thư viện này yên tĩnh nên tôi hay học ở đây.'
-          },
-          ruby: [
-            { base: '図', reading: 'と' },
-            { base: '書', reading: 'しょ' },
-            { base: '館', reading: 'かん' },
-            { base: '静', reading: 'しず' },
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' }
-          ]
+          }
         },
         {
-          jp: 'あしたは 休みですから、ゆっくり 寝ます。',
-          romaji: 'Ashita wa yasumi desu kara, yukkuri nemasu.',
+          ja: 'あしたは {休|やす}みですから、ゆっくり {寝|ね}ます。',
           meaning: {
             en: 'Tomorrow is a day off, so I will sleep in.',
             vi: 'Ngày mai được nghỉ nên tôi sẽ ngủ thoải mái.'
-          },
-          ruby: [
-            { base: '休', reading: 'やす' },
-            { base: '寝', reading: 'ね' }
-          ]
+          }
         }
       ]
     }
@@ -811,65 +474,29 @@ export const n4Lesson36: Lesson = {
     {
       id: 'reading-lesson36-transport',
       title: { en: 'How people traveled long ago', vi: 'Ngày xưa người ta đi lại thế nào' },
-      titleJp: '昔の 乗り物',
-      titleRuby: [
-        { base: '昔', reading: 'むかし' },
-        { base: '乗', reading: 'の' },
-        { base: '物', reading: 'もの' }
-      ],
+      titleJa: '{昔|むかし}の {乗|の}り{物|もの}',
+
       lines: [
         {
-          jp: '昔は 汽車や 汽船が 大勢の 人を 運びました。',
-          romaji: 'Mukashi wa kisha ya kisen ga ōzei no hito o hakobimashita.',
+          ja: '{昔|むかし}は {汽|き}{車|しゃ}や {汽|き}{船|せん}が {大|おお}{勢|ぜい}の {人|ひと}を {運|うん}びました。',
           meaning: {
             en: 'Long ago, steam trains and ships carried many people.',
             vi: 'Ngày xưa tàu hỏa và tàu thủy vận chuyển rất đông người.'
-          },
-          ruby: [
-            { base: '昔', reading: 'むかし' },
-            { base: '汽', reading: 'き' },
-            { base: '車', reading: 'しゃ' },
-            { base: '汽', reading: 'き' },
-            { base: '船', reading: 'せん' },
-            { base: '大', reading: 'おお' },
-            { base: '勢', reading: 'ぜい' },
-            { base: '人', reading: 'ひと' },
-            { base: '運', reading: 'うん' }
-          ]
+          }
         },
         {
-          jp: '今は 新しい 乗り物を 自由に 利用できます。',
-          romaji: 'Ima wa atarashii norimono o jiyū ni riyō dekimasu.',
+          ja: '{今|いま}は {新|あたら}しい {乗|の}り{物|もの}を {自|じ}{由|ゆう}に {利|り}{用|よう}できます。',
           meaning: {
             en: 'Now we can use new vehicles freely.',
             vi: 'Bây giờ có thể sử dụng phương tiện mới một cách thoải mái.'
-          },
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '新', reading: 'あたら' },
-            { base: '乗', reading: 'の' },
-            { base: '物', reading: 'もの' },
-            { base: '自', reading: 'じ' },
-            { base: '由', reading: 'ゆう' },
-            { base: '利', reading: 'り' },
-            { base: '用', reading: 'よう' }
-          ]
+          }
         },
         {
-          jp: '遠くへ 行きたい 人は できるだけ 早く 出発する ように しています。',
-          romaji: 'Tōku e ikitai hito wa dekiru dake hayaku shuppatsu suru yō ni shite imasu.',
+          ja: '{遠|とお}くへ {行|い}きたい {人|ひと}は できるだけ {早|はや}く {出|しゅっ}{発|ぱつ}する ように しています。',
           meaning: {
             en: 'People who want to go far try to leave as early as they can.',
             vi: 'Người muốn đi xa cố gắng xuất phát sớm nhất có thể.'
-          },
-          ruby: [
-            { base: '遠', reading: 'とお' },
-            { base: '行', reading: 'い' },
-            { base: '人', reading: 'ひと' },
-            { base: '早', reading: 'はや' },
-            { base: '出', reading: 'しゅっ' },
-            { base: '発', reading: 'ぱつ' }
-          ]
+          }
         }
       ],
       questions: [
@@ -879,51 +506,28 @@ export const n4Lesson36: Lesson = {
             en: 'What carried many people long ago?',
             vi: 'Ngày xưa phương tiện nào chở nhiều người?'
           },
-          jp: '昔は 何が 大勢の 人を 運びましたか。',
-          ruby: [
-            { base: '昔', reading: 'むかし' },
-            { base: '何', reading: 'なに' },
-            { base: '大', reading: 'おお' },
-            { base: '勢', reading: 'ぜい' },
-            { base: '人', reading: 'ひと' },
-            { base: '運', reading: 'はこ' }
-          ],
+          ja: '{昔|むかし}は {何|なに}が {大|おお}{勢|ぜい}の {人|ひと}を {運|はこ}びましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Steam trains and ships', vi: 'Tàu hỏa và tàu thủy' },
-              jp: '汽車や 汽船',
-              ruby: [
-                { base: '汽', reading: 'き' },
-                { base: '車', reading: 'しゃ' },
-                { base: '汽', reading: 'き' },
-                { base: '船', reading: 'せん' }
-              ]
+              ja: '{汽|き}{車|しゃ}や {汽|き}{船|せん}'
             },
             {
               id: 'b',
               label: { en: 'Overnight buses only', vi: 'Chỉ xe buýt đêm' },
-              jp: '夜行バスだけ',
-              ruby: [
-                { base: '夜', reading: 'や' },
-                { base: '行', reading: 'こう' }
-              ]
+              ja: '{夜|や}{行|こう}バスだけ'
             },
             {
               id: 'c',
               label: { en: 'Rice cookers', vi: 'Nồi cơm điện' },
-              jp: '炊飯器',
-              ruby: [
-                { base: '炊', reading: 'すい' },
-                { base: '飯', reading: 'はん' },
-                { base: '器', reading: 'き' }
-              ]
+              ja: '{炊|すい}{飯|はん}{器|き}'
             },
             {
               id: 'd',
               label: { en: 'Ski resorts', vi: 'Khu trượt tuyết' },
-              jp: 'スキー場',
-              ruby: [{ base: '場', reading: 'じょう' }]
+              ja: 'スキー{場|じょう}'
             }
           ],
           correctId: 'a'
@@ -934,52 +538,28 @@ export const n4Lesson36: Lesson = {
             en: 'What do people who want to go far try to do?',
             vi: 'Người muốn đi xa cố gắng làm gì?'
           },
-          jp: '遠くへ 行きたい 人は どう しますか。',
-          ruby: [
-            { base: '遠', reading: 'とお' },
-            { base: '行', reading: 'い' },
-            { base: '人', reading: 'ひと' }
-          ],
+          ja: '{遠|とお}くへ {行|い}きたい {人|ひと}は どう しますか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Leave as early as possible', vi: 'Xuất phát sớm nhất có thể' },
-              jp: 'できるだけ 早く 出発します',
-              ruby: [
-                { base: '早', reading: 'はや' },
-                { base: '出', reading: 'しゅっ' },
-                { base: '発', reading: 'ぱつ' }
-              ]
+              ja: 'できるだけ {早|はや}く {出|しゅっ}{発|ぱつ}します'
             },
             {
               id: 'b',
               label: { en: 'Save money every week', vi: 'Tiết kiệm tiền mỗi tuần' },
-              jp: '毎週 お金を ためます',
-              ruby: [
-                { base: '毎', reading: 'まい' },
-                { base: '週', reading: 'しゅう' },
-                { base: '金', reading: 'かね' }
-              ]
+              ja: '{毎|まい}{週|しゅう} お{金|かね}を ためます'
             },
             {
               id: 'c',
               label: { en: 'Eat rotten food', vi: 'Ăn thức ăn hỏng' },
-              jp: '腐った 物を 食べます',
-              ruby: [
-                { base: '腐', reading: 'くさ' },
-                { base: '物', reading: 'もの' },
-                { base: '食', reading: 'た' }
-              ]
+              ja: '{腐|くさ}った {物|もの}を {食|た}べます'
             },
             {
               id: 'd',
               label: { en: 'Study French', vi: 'Học tiếng Pháp' },
-              jp: 'フランス語を 勉強します',
-              ruby: [
-                { base: '語', reading: 'ご' },
-                { base: '勉', reading: 'べん' },
-                { base: '強', reading: 'きょう' }
-              ]
+              ja: 'フランス{語|ご}を {勉|べん}{強|きょう}します'
             }
           ],
           correctId: 'a'
@@ -992,51 +572,33 @@ export const n4Lesson36: Lesson = {
       kind: 'list',
       title: { en: 'Healthy habits', vi: 'Sinh hoạt lành mạnh' },
       introTerm: {
-        jp: '健康',
-        ruby: [
-          { base: '健', reading: 'けん' },
-          { base: '康', reading: 'こう' }
-        ]
+        ja: '{健|けん}{康|こう}'
       },
       layout: 'stacked',
       rows: [
         {
-          jp: '生活 リズム',
-          ruby: [
-            { base: '生', reading: 'せい' },
-            { base: '活', reading: 'かつ' }
-          ],
+          ja: '{生|せい}{活|かつ} リズム',
+
           meaning: { en: 'Regular daily rhythm', vi: 'Sinh hoạt đúng giờ giấc' }
         },
         {
-          jp: '早寝 早起き',
-          ruby: [
-            { base: '早', reading: 'はや' },
-            { base: '寝', reading: 'ね' },
-            { base: '早', reading: 'はや' },
-            { base: '起', reading: 'お' }
-          ],
+          ja: '{早|はや}{寝|ね} {早|はや}{起|お}き',
+
           meaning: { en: 'Early to bed, early to rise', vi: 'Ngủ sớm, dậy sớm' }
         },
         {
-          jp: '運動・スポーツ',
-          ruby: [
-            { base: '運', reading: 'うん' },
-            { base: '動', reading: 'どう' }
-          ],
+          ja: '{運|うん}{動|どう}・スポーツ',
+
           meaning: { en: 'Exercise and sports', vi: 'Vận động / chơi thể thao' }
         },
         {
-          jp: 'よく 歩く',
-          ruby: [{ base: '歩', reading: 'ある' }],
+          ja: 'よく {歩|ある}く',
+
           meaning: { en: 'Walk a lot', vi: 'Đi bộ nhiều' }
         },
         {
-          jp: 'バランスの いい 食事',
-          ruby: [
-            { base: '食', reading: 'しょく' },
-            { base: '事', reading: 'じ' }
-          ],
+          ja: 'バランスの いい {食|しょく}{事|じ}',
+
           meaning: { en: 'Balanced meals', vi: 'Ăn đảm bảo cân bằng dinh dưỡng' }
         }
       ]
@@ -1047,9 +609,8 @@ export const n4Lesson36: Lesson = {
       includeInQuiz: false,
       items: [
         {
-          kana: 'ショパン',
+          word: 'ショパン',
           partOfSpeech: 'noun',
-          romaji: 'Sho pan',
           meaning: {
             en: 'Chopin (Polish composer, 1810-1849)',
             vi: 'Chopin, nhà soạn nhạc người Ba Lan (1810-1849)'

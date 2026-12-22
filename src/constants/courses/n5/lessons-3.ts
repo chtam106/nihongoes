@@ -14,365 +14,250 @@ export const n5Lesson3: Lesson = {
   },
   vocab: [
     {
-      kana: 'ここ',
+      word: 'ここ',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
-      romaji: 'koko',
       meaning: { en: 'here', vi: 'ở đây' }
     },
     {
-      kana: 'そこ',
+      word: 'そこ',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
-      romaji: 'soko',
       meaning: { en: 'there', vi: 'ở đó' }
     },
     {
-      kana: 'あそこ',
+      word: 'あそこ',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
-      romaji: 'asoko',
       meaning: { en: 'over there', vi: 'ở kia' }
     },
     {
-      kana: 'こちら',
+      word: 'こちら',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'noun', vi: 'noun' },
-      romaji: 'kochira',
       meaning: { en: 'this way, here (polite)', vi: 'phía này, ở đây (lịch sự)' }
     },
     {
-      kana: 'そちら',
+      word: 'そちら',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'noun', vi: 'noun' },
-      romaji: 'sochira',
       meaning: { en: 'that way, there (polite)', vi: 'phía đó (lịch sự)' }
     },
     {
-      kana: 'あちら',
+      word: 'あちら',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'noun', vi: 'noun' },
-      romaji: 'achira',
       meaning: { en: 'that way over there (polite)', vi: 'phía kia (lịch sự)' }
     },
     {
-      kana: 'どこ',
+      word: 'どこ',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
-      romaji: 'doko',
       meaning: { en: 'where', vi: 'ở đâu' }
     },
     {
-      kana: 'どちら',
+      word: 'どちら',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'noun' },
-      romaji: 'dochira',
       meaning: { en: 'where, which (polite)', vi: 'phía nào (lịch sự)' }
     },
     {
-      kana: 'きょうしつ',
+      word: '{教|きょう}{室|しつ}',
       partOfSpeech: 'noun',
-      kanji: '教室',
-      romaji: 'kyōshitsu',
-      ruby: [
-        { base: '教', reading: 'きょう' },
-        { base: '室', reading: 'しつ' }
-      ],
+
       meaning: { en: 'classroom', vi: 'phòng học' }
     },
     {
-      kana: 'しょくどう',
+      word: '{食|しょく}{堂|どう}',
       partOfSpeech: 'noun',
-      kanji: '食堂',
-      romaji: 'shokudō',
-      ruby: [
-        { base: '食', reading: 'しょく' },
-        { base: '堂', reading: 'どう' }
-      ],
+
       meaning: { en: 'cafeteria, dining hall', vi: 'nhà ăn, căng tin' }
     },
     {
-      kana: 'じむしょ',
+      word: '{事|じ}{務|む}{所|しょ}',
       partOfSpeech: 'noun',
-      kanji: '事務所',
-      romaji: 'jimusho',
-      meaning: { en: 'office', vi: 'văn phòng' },
-      ruby: [
-        { base: '事', reading: 'じ' },
-        { base: '務', reading: 'む' },
-        { base: '所', reading: 'しょ' }
-      ]
+      meaning: { en: 'office', vi: 'văn phòng' }
     },
     {
-      kana: 'かいぎしつ',
+      word: '{会|かい}{議|ぎ}{室|しつ}',
       partOfSpeech: 'noun',
-      kanji: '会議室',
-      romaji: 'kaigishitsu',
-      ruby: [
-        { base: '会', reading: 'かい' },
-        { base: '議', reading: 'ぎ' },
-        { base: '室', reading: 'しつ' }
-      ],
+
       meaning: { en: 'meeting room', vi: 'phòng họp' }
     },
     {
-      kana: 'うけつけ',
+      word: '{受|うけ}{付|つけ}',
       partOfSpeech: 'noun',
-      kanji: '受付',
-      romaji: 'uketsuke',
-      ruby: [
-        { base: '受', reading: 'うけ' },
-        { base: '付', reading: 'つけ' }
-      ],
+
       meaning: { en: 'reception', vi: 'quầy tiếp tân' }
     },
     {
-      kana: 'ロビー',
+      word: 'ロビー',
       partOfSpeech: 'noun',
-      romaji: 'robī',
       meaning: { en: 'lobby', vi: 'lobby - sảnh' }
     },
     {
-      kana: 'へや',
+      word: '{部|へ}{屋|や}',
       partOfSpeech: 'noun',
-      kanji: '部屋',
-      romaji: 'heya',
-      ruby: [
-        { base: '部', reading: 'へ' },
-        { base: '屋', reading: 'や' }
-      ],
+
       meaning: { en: 'room', vi: 'phòng' }
     },
     {
-      kana: 'トイレ',
+      word: 'トイレ',
       partOfSpeech: 'noun',
-      romaji: 'toire',
       meaning: { en: 'toilet', vi: 'toilet - nhà vệ sinh' }
     },
     {
-      kana: 'おてあらい',
+      word: 'お{手|て}{洗|あら}い',
       partOfSpeech: 'noun',
-      kanji: 'お手洗い',
-      romaji: 'otearai',
-      ruby: [
-        { base: '手', reading: 'て' },
-        { base: '洗', reading: 'あら' }
-      ],
+
       meaning: { en: 'restroom (polite)', vi: 'nhà vệ sinh (lịch sự)' }
     },
     {
-      kana: 'かいだん',
+      word: '{階|かい}{段|だん}',
       partOfSpeech: 'noun',
-      kanji: '階段',
-      romaji: 'kaidan',
-      ruby: [
-        { base: '階', reading: 'かい' },
-        { base: '段', reading: 'だん' }
-      ],
+
       meaning: { en: 'stairs', vi: 'cầu thang' }
     },
     {
-      kana: 'エレベーター',
+      word: 'エレベーター',
       partOfSpeech: 'noun',
-      romaji: 'erebētā',
       meaning: { en: 'elevator', vi: 'elevator - thang máy' }
     },
     {
-      kana: 'エスカレーター',
+      word: 'エスカレーター',
       partOfSpeech: 'noun',
-      romaji: 'esukarētā',
       meaning: { en: 'escalator', vi: 'escalator - thang cuốn' }
     },
     {
-      kana: 'じどうはんばいき',
+      word: '{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}',
       partOfSpeech: 'noun',
-      kanji: '自動販売機',
-      romaji: 'jidōhanbaiki',
-      ruby: [
-        { base: '自', reading: 'じ' },
-        { base: '動', reading: 'どう' },
-        { base: '販', reading: 'はん' },
-        { base: '売', reading: 'ばい' },
-        { base: '機', reading: 'き' }
-      ],
+
       meaning: { en: 'vending machine', vi: 'máy bán hàng tự động' }
     },
     {
-      kana: 'でんわ',
+      word: '{電|でん}{話|わ}',
       partOfSpeech: 'noun',
-      kanji: '電話',
-      romaji: 'denwa',
-      ruby: [
-        { base: '電', reading: 'でん' },
-        { base: '話', reading: 'わ' }
-      ],
+
       meaning: { en: 'telephone', vi: 'điện thoại' }
     },
     {
-      kana: 'くに',
+      word: '{国|くに}',
       partOfSpeech: 'noun',
-      kanji: '国',
-      romaji: 'kuni',
-      ruby: [{ base: '国', reading: 'くに' }],
+
       meaning: { en: 'country', vi: 'đất nước' }
     },
     {
-      kana: 'がっこう',
+      word: '{学|がっ}{校|こう}',
       partOfSpeech: 'noun',
-      kanji: '学校',
-      romaji: 'gakkō',
-      meaning: { en: 'school', vi: 'trường học' },
-      ruby: [
-        { base: '学', reading: 'がっ' },
-        { base: '校', reading: 'こう' }
-      ]
+      meaning: { en: 'school', vi: 'trường học' }
     },
     {
-      kana: 'かいしゃ',
+      word: '{会|かい}{社|しゃ}',
       partOfSpeech: 'noun',
-      kanji: '会社',
-      romaji: 'kaisha',
-      meaning: { en: 'company', vi: 'công ty' },
-      ruby: [
-        { base: '会', reading: 'かい' },
-        { base: '社', reading: 'しゃ' }
-      ]
+      meaning: { en: 'company', vi: 'công ty' }
     },
     {
-      kana: 'うち',
+      word: 'うち',
       partOfSpeech: 'noun',
-      romaji: 'uchi',
       meaning: { en: 'home, house', vi: 'nhà' }
     },
     {
-      kana: 'くつ',
+      word: '{靴|くつ}',
       partOfSpeech: 'noun',
-      kanji: '靴',
-      romaji: 'kutsu',
-      ruby: [{ base: '靴', reading: 'くつ' }],
+
       meaning: { en: 'shoes', vi: 'giày' }
     },
     {
-      kana: 'ネクタイ',
+      word: 'ネクタイ',
       partOfSpeech: 'noun',
-      romaji: 'nekutai',
       meaning: { en: 'necktie', vi: 'necktie - cà vạt' }
     },
     {
-      kana: 'ワイン',
+      word: 'ワイン',
       partOfSpeech: 'noun',
-      romaji: 'wain',
       meaning: { en: 'wine', vi: 'wine - rượu vang' }
     },
     {
-      kana: 'うりば',
+      word: '{売|う}り{場|ば}',
       partOfSpeech: 'noun',
-      kanji: '売り場',
-      romaji: 'uriba',
-      ruby: [
-        { base: '売', reading: 'う' },
-        { base: '場', reading: 'ば' }
-      ],
+
       meaning: { en: 'sales floor, department', vi: 'quầy hàng, khu bán' }
     },
     {
-      kana: 'ちか',
+      word: '{地|ち}{下|か}',
       partOfSpeech: 'noun',
-      kanji: '地下',
-      romaji: 'chika',
-      ruby: [
-        { base: '地', reading: 'ち' },
-        { base: '下', reading: 'か' }
-      ],
+
       meaning: { en: 'underground level, basement', vi: 'tầng hầm, dưới mặt đất' }
     },
     {
-      kana: '〜かい',
+      word: '〜{階|かい}',
       partOfSpeech: 'suffix',
-      kanji: '〜階',
-      romaji: 'kai',
       speech: 'かい',
-      ruby: [{ base: '階', reading: 'かい' }],
+
       meaning: { en: '~th floor (counter)', vi: 'tầng thứ ~' }
     },
     {
-      kana: 'なんかい',
+      word: '{何|なん}{階|かい}',
       partOfSpeech: 'noun',
-      kanji: '何階',
-      romaji: 'nankai',
-      ruby: [
-        { base: '何', reading: 'なん' },
-        { base: '階', reading: 'かい' }
-      ],
+
       meaning: { en: 'what floor', vi: 'tầng mấy' }
     },
     {
-      kana: '〜えん',
+      word: '〜{円|えん}',
       partOfSpeech: 'suffix',
-      kanji: '〜円',
-      romaji: 'en',
       speech: 'えん',
-      ruby: [{ base: '円', reading: 'えん' }],
+
       meaning: { en: '~ yen', vi: '~ yên' }
     },
     {
-      kana: 'いくら',
+      word: 'いくら',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { vi: 'noun' },
-      romaji: 'ikura',
       meaning: { en: 'how much', vi: 'bao nhiêu tiền' }
     }
   ],
   phrases: [
     {
-      kana: 'いらっしゃいませ。',
+      word: 'いらっしゃいませ。',
       partOfSpeech: 'expression',
-      romaji: 'Irasshaimase.',
       meaning: { en: 'Welcome. (in a shop)', vi: 'Xin chào quý khách. (trong cửa hàng)' }
     },
     {
-      kana: 'これを ください。',
+      word: 'これを ください。',
       partOfSpeech: 'expression',
-      romaji: 'Kore o kudasai.',
       meaning: { en: "I'll take this, please.", vi: 'Cho tôi cái này.' }
     },
     {
-      kana: 'これは いくらですか。',
+      word: 'これは いくらですか。',
       partOfSpeech: 'expression',
-      romaji: 'Kore wa ikura desu ka.',
       meaning: { en: 'How much is this?', vi: 'Cái này bao nhiêu tiền?' }
     },
     {
-      kana: 'ちょっと みせて ください。',
+      word: 'ちょっと みせて ください。',
       partOfSpeech: 'expression',
-      romaji: 'Chotto misete kudasai.',
       meaning: { en: 'Please show me for a moment.', vi: 'Cho tôi xem một chút.' }
     },
     {
-      kana: 'おねがいします。',
+      word: 'おねがいします。',
       partOfSpeech: 'expression',
-      romaji: 'Onegaishimasu.',
       meaning: { en: 'Please. (making a request)', vi: 'Làm ơn / nhờ bạn.' }
     },
     {
-      kana: 'すみません。',
+      word: 'すみません。',
       partOfSpeech: 'expression',
-      romaji: 'Sumimasen.',
       meaning: { en: 'Excuse me. / I am sorry.', vi: 'Xin lỗi. / Làm phiền.' }
     },
     {
-      kana: 'どうも。',
+      word: 'どうも。',
       partOfSpeech: 'interjection',
-      romaji: 'Dōmo.',
       meaning: {
         en: 'Thanks. (short for どうもありがとうございます)',
         vi: 'Cảm ơn. (rút gọn của どうもありがとうございます)'
       }
     },
     {
-      kana: 'じゃ。',
+      word: 'じゃ。',
       partOfSpeech: 'conjunction',
-      romaji: 'Ja.',
       meaning: { en: 'Well then. / In that case.', vi: 'Thế thì. / Vậy thì.' }
     }
   ],
@@ -387,40 +272,32 @@ export const n5Lesson3: Lesson = {
       lines: [
         {
           speakerId: 'clerk',
-          jp: 'いらっしゃいませ。',
-          romaji: 'Irasshaimase.',
+          ja: 'いらっしゃいませ。',
           meaning: { en: 'Welcome.', vi: 'Xin chào quý khách.' }
         },
         {
           speakerId: 'customer',
-          jp: 'これは いくらですか。',
-          romaji: 'Kore wa ikura desu ka.',
+          ja: 'これは いくらですか。',
           meaning: { en: 'How much is this?', vi: 'Cái này bao nhiêu tiền?' }
         },
         {
           speakerId: 'clerk',
-          jp: 'それは 3000円です。',
-          romaji: 'Sore wa sanzen en desu.',
-          meaning: { en: 'That is 3000 yen.', vi: 'Cái đó 3000 yên.' },
-          ruby: [{ base: '円', reading: 'えん' }]
+          ja: 'それは 3000{円|えん}です。',
+          meaning: { en: 'That is 3000 yen.', vi: 'Cái đó 3000 yên.' }
         },
         {
           speakerId: 'customer',
-          jp: 'ちょっと 見せて ください。',
-          romaji: 'Chotto misete kudasai.',
-          meaning: { en: 'Please show me it for a moment.', vi: 'Cho tôi xem một chút.' },
-          ruby: [{ base: '見', reading: 'み' }]
+          ja: 'ちょっと {見|み}せて ください。',
+          meaning: { en: 'Please show me it for a moment.', vi: 'Cho tôi xem một chút.' }
         },
         {
           speakerId: 'clerk',
-          jp: 'はい、どうぞ。',
-          romaji: 'Hai, dōzo.',
+          ja: 'はい、どうぞ。',
           meaning: { en: 'Here you are.', vi: 'Đây, mời bạn.' }
         },
         {
           speakerId: 'customer',
-          jp: 'これを ください。',
-          romaji: 'Kore o kudasai.',
+          ja: 'これを ください。',
           meaning: { en: "I'll take this, please.", vi: 'Cho tôi cái này.' }
         }
       ]
@@ -435,37 +312,23 @@ export const n5Lesson3: Lesson = {
       lines: [
         {
           speakerId: 'visitor',
-          jp: 'すみません。トイレは どこですか。',
-          romaji: 'Sumimasen. Toire wa doko desu ka.',
+          ja: 'すみません。トイレは どこですか。',
           meaning: { en: 'Excuse me. Where is the toilet?', vi: 'Xin lỗi. Nhà vệ sinh ở đâu?' }
         },
         {
           speakerId: 'reception',
-          jp: 'あちらです。',
-          romaji: 'Achira desu.',
+          ja: 'あちらです。',
           meaning: { en: 'It is over there.', vi: 'Ở phía kia.' }
         },
         {
           speakerId: 'visitor',
-          jp: '会議室は どちらですか。',
-          romaji: 'Kaigishitsu wa dochira desu ka.',
-          meaning: { en: 'Where is the meeting room?', vi: 'Phòng họp ở đâu?' },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '室', reading: 'しつ' }
-          ]
+          ja: '{会|かい}{議|ぎ}{室|しつ}は どちらですか。',
+          meaning: { en: 'Where is the meeting room?', vi: 'Phòng họp ở đâu?' }
         },
         {
           speakerId: 'reception',
-          jp: '会議室は そちらです。',
-          romaji: 'Kaigishitsu wa sochira desu.',
-          meaning: { en: 'The meeting room is there.', vi: 'Phòng họp ở phía đó.' },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '室', reading: 'しつ' }
-          ]
+          ja: '{会|かい}{議|ぎ}{室|しつ}は そちらです。',
+          meaning: { en: 'The meeting room is there.', vi: 'Phòng họp ở phía đó.' }
         }
       ]
     }
@@ -475,26 +338,15 @@ export const n5Lesson3: Lesson = {
       pattern: 'ここ / そこ / あそこ / こちら / そちら / あちら',
       flashcardSentences: [
         {
-          jp: '受付は こちらです。',
-          romaji: 'Uketsuke wa kochira desu.',
-          meaning: { en: 'The reception desk is this way.', vi: 'Quầy lễ tân ở phía này.' },
-          ruby: [
-            { base: '受', reading: 'うけ' },
-            { base: '付', reading: 'つけ' }
-          ]
+          ja: '{受|うけ}{付|つけ}は こちらです。',
+          meaning: { en: 'The reception desk is this way.', vi: 'Quầy lễ tân ở phía này.' }
         },
         {
-          jp: 'ここは 食堂です。',
-          romaji: 'Koko wa shokudō desu.',
-          meaning: { en: 'This place is the cafeteria.', vi: 'Chỗ này là nhà ăn.' },
-          ruby: [
-            { base: '食', reading: 'しょく' },
-            { base: '堂', reading: 'どう' }
-          ]
+          ja: 'ここは {食|しょく}{堂|どう}です。',
+          meaning: { en: 'This place is the cafeteria.', vi: 'Chỗ này là nhà ăn.' }
         },
         {
-          jp: 'トイレは あそこです。',
-          romaji: 'Toire wa asoko desu.',
+          ja: 'トイレは あそこです。',
           meaning: { en: 'The toilet is over there.', vi: 'Nhà vệ sinh ở đằng kia.' }
         }
       ],
@@ -509,36 +361,19 @@ export const n5Lesson3: Lesson = {
       },
       examples: [
         {
-          jp: 'ここは 教室です。',
-          romaji: 'Koko wa kyōshitsu desu.',
-          meaning: { en: 'This place is the classroom.', vi: 'Đây là phòng học.' },
-          ruby: [
-            { base: '教', reading: 'きょう' },
-            { base: '室', reading: 'しつ' }
-          ]
+          ja: 'ここは {教|きょう}{室|しつ}です。',
+          meaning: { en: 'This place is the classroom.', vi: 'Đây là phòng học.' }
         },
         {
-          jp: 'そこは 事務所です。',
-          romaji: 'Soko wa jimusho desu.',
-          meaning: { en: 'That place is the office.', vi: 'Đó là văn phòng.' },
-          ruby: [
-            { base: '事', reading: 'じ' },
-            { base: '務', reading: 'む' },
-            { base: '所', reading: 'しょ' }
-          ]
+          ja: 'そこは {事|じ}{務|む}{所|しょ}です。',
+          meaning: { en: 'That place is the office.', vi: 'Đó là văn phòng.' }
         },
         {
-          jp: 'あそこは 食堂です。',
-          romaji: 'Asoko wa shokudō desu.',
-          meaning: { en: 'Over there is the cafeteria.', vi: 'Kia là nhà ăn.' },
-          ruby: [
-            { base: '食', reading: 'しょく' },
-            { base: '堂', reading: 'どう' }
-          ]
+          ja: 'あそこは {食|しょく}{堂|どう}です。',
+          meaning: { en: 'Over there is the cafeteria.', vi: 'Kia là nhà ăn.' }
         },
         {
-          jp: 'エレベーターは こちらです。',
-          romaji: 'Erebētā wa kochira desu.',
+          ja: 'エレベーターは こちらです。',
           meaning: { en: 'The elevator is this way.', vi: 'Thang máy ở phía này.' }
         }
       ]
@@ -547,14 +382,8 @@ export const n5Lesson3: Lesson = {
       pattern: 'N は 〜です',
       flashcardSentences: [
         {
-          jp: '食堂は 2階です。',
-          romaji: 'Shokudō wa nikai desu.',
-          meaning: { en: 'The cafeteria is on the second floor.', vi: 'Nhà ăn ở tầng 2.' },
-          ruby: [
-            { base: '食', reading: 'しょく' },
-            { base: '堂', reading: 'どう' },
-            { base: '階', reading: 'かい' }
-          ]
+          ja: '{食|しょく}{堂|どう}は 2{階|かい}です。',
+          meaning: { en: 'The cafeteria is on the second floor.', vi: 'Nhà ăn ở tầng 2.' }
         }
       ],
       highlights: ['は', 'です'],
@@ -565,35 +394,16 @@ export const n5Lesson3: Lesson = {
       },
       examples: [
         {
-          jp: 'お手洗いは あそこです。',
-          romaji: 'Otearai wa asoko desu.',
-          meaning: { en: 'The restroom is over there.', vi: 'Nhà vệ sinh ở đằng kia.' },
-          ruby: [
-            { base: '手', reading: 'て' },
-            { base: '洗', reading: 'あら' }
-          ]
+          ja: 'お{手|て}{洗|あら}いは あそこです。',
+          meaning: { en: 'The restroom is over there.', vi: 'Nhà vệ sinh ở đằng kia.' }
         },
         {
-          jp: '電話は ２階です。',
-          romaji: 'Denwa wa nikai desu.',
-          meaning: { en: 'The phone is on the second floor.', vi: 'Điện thoại ở tầng hai.' },
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '話', reading: 'わ' },
-            { base: '階', reading: 'かい' }
-          ]
+          ja: '{電|でん}{話|わ}は ２{階|かい}です。',
+          meaning: { en: 'The phone is on the second floor.', vi: 'Điện thoại ở tầng hai.' }
         },
         {
-          jp: '山田さんは 事務所です。',
-          romaji: 'Yamada-san wa jimusho desu.',
-          meaning: { en: 'Mr. Yamada is in the office.', vi: 'Anh Yamada ở văn phòng.' },
-          ruby: [
-            { base: '山', reading: 'やま' },
-            { base: '田', reading: 'だ' },
-            { base: '事', reading: 'じ' },
-            { base: '務', reading: 'む' },
-            { base: '所', reading: 'しょ' }
-          ]
+          ja: '{山|やま}{田|だ}さんは {事|じ}{務|む}{所|しょ}です。',
+          meaning: { en: 'Mr. Yamada is in the office.', vi: 'Anh Yamada ở văn phòng.' }
         }
       ]
     },
@@ -601,34 +411,25 @@ export const n5Lesson3: Lesson = {
       pattern: 'N は どこ / どちら ですか',
       flashcardSentences: [
         {
-          jp: '会議室は どこですか。',
-          romaji: 'Kaigishitsu wa doko desu ka.',
+          ja: '{会|かい}{議|ぎ}{室|しつ}は どこですか。',
           meaning: {
             en: 'Where is the meeting room? (everyday question, not the more polite way)',
             vi: 'Phòng họp ở đâu? (hỏi bình thường, không phải cách hỏi lịch sự hơn)'
-          },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '室', reading: 'しつ' }
-          ]
+          }
         },
         {
-          jp: 'エレベーターは どちらですか。',
-          romaji: 'Erebētā wa dochira desu ka.',
+          ja: 'エレベーターは どちらですか。',
           meaning: { en: 'Where is the elevator? (polite)', vi: 'Thang máy ở đâu ạ? (hỏi lịch sự)' }
         },
         {
-          jp: 'あそこです。',
-          romaji: 'Asoko desu.',
+          ja: 'あそこです。',
           meaning: {
             en: 'It\'s over there. (answer to "Where is the meeting room?")',
             vi: 'Ở đằng kia. (trả lời câu "Phòng họp ở đâu?")'
           }
         },
         {
-          jp: 'あちらです。',
-          romaji: 'Achira desu.',
+          ja: 'あちらです。',
           meaning: {
             en: 'It\'s that way. (answer to "Where is the elevator? (polite)")',
             vi: 'Ở phía kia ạ. (trả lời câu "Thang máy ở đâu ạ?")'
@@ -645,30 +446,23 @@ export const n5Lesson3: Lesson = {
       answers: {
         examples: [
           {
-            jp: 'お手洗いは どこですか。',
-            romaji: 'Otearai wa doko desu ka.',
+            ja: 'お{手|て}{洗|あら}いは どこですか。',
             meaning: { en: 'Where is the restroom?', vi: 'Nhà vệ sinh ở đâu?' },
-            ruby: [
-              { base: '手', reading: 'て' },
-              { base: '洗', reading: 'あら' }
-            ],
+
             dialogueGroup: 'qa-3-3-1'
           },
           {
-            jp: 'あそこです。',
-            romaji: 'Asoko desu.',
+            ja: 'あそこです。',
             meaning: { en: 'Over there.', vi: 'Ở đằng kia.' },
             dialogueGroup: 'qa-3-3-1'
           },
           {
-            jp: 'エレベーターは どちらですか。',
-            romaji: 'Erebētā wa dochira desu ka.',
+            ja: 'エレベーターは どちらですか。',
             meaning: { en: 'Which way is the elevator?', vi: 'Thang máy ở chỗ nào vậy?' },
             dialogueGroup: 'qa-3-3-2'
           },
           {
-            jp: 'あちらです。',
-            romaji: 'Achira desu.',
+            ja: 'あちらです。',
             meaning: { en: 'Over there (polite).', vi: 'Ở phía kia ạ.' },
             dialogueGroup: 'qa-3-3-2'
           }
@@ -679,13 +473,11 @@ export const n5Lesson3: Lesson = {
       pattern: 'どこ の N です',
       flashcardSentences: [
         {
-          jp: 'それは どこの ワインですか。',
-          romaji: 'Sore wa doko no wain desu ka.',
+          ja: 'それは どこの ワインですか。',
           meaning: { en: 'Where is that wine from?', vi: 'Rượu vang đó của nước nào?' }
         },
         {
-          jp: 'フランスの ワインです。',
-          romaji: 'Furansu no wain desu.',
+          ja: 'フランスの ワインです。',
           meaning: {
             en: 'It\'s French wine. (answer to "Where is that wine from?")',
             vi: 'Là rượu vang của Pháp. (trả lời câu "Rượu vang đó của nước nào?")'
@@ -702,8 +494,7 @@ export const n5Lesson3: Lesson = {
       answers: {
         examples: [
           {
-            jp: 'これは どこの コンピューターですか。',
-            romaji: 'Kore wa doko no konpyūtā desu ka.',
+            ja: 'これは どこの コンピューターですか。',
             meaning: {
               en: 'Which country or company is this computer from?',
               vi: 'Máy tính này của nước/hãng nào?'
@@ -711,34 +502,24 @@ export const n5Lesson3: Lesson = {
             dialogueGroup: 'qa-3-4-1'
           },
           {
-            jp: 'さくら 電気の コンピューターです。',
-            romaji: 'Sakura denki no konpyūtā desu.',
+            ja: 'さくら {電|でん}{気|き}の コンピューターです。',
             meaning: {
               en: 'It is a computer from Sakura Electric.',
               vi: 'Là máy tính của công ty điện Sakura.'
             },
-            ruby: [
-              { base: '電', reading: 'でん' },
-              { base: '気', reading: 'き' }
-            ],
+
             dialogueGroup: 'qa-3-4-1'
           },
           {
-            jp: 'これは どこの 車ですか。',
-            romaji: 'Kore wa doko no kuruma desu ka.',
+            ja: 'これは どこの {車|くるま}ですか。',
             meaning: { en: 'Which country is this car from?', vi: 'Xe này của nước nào?' },
-            ruby: [{ base: '車', reading: 'くるま' }],
+
             dialogueGroup: 'qa-3-4-2'
           },
           {
-            jp: '日本の 車です。',
-            romaji: 'Nihon no kuruma desu.',
+            ja: '{日|に}{本|ほん}の {車|くるま}です。',
             meaning: { en: 'It is a Japanese car.', vi: 'Là xe của Nhật.' },
-            ruby: [
-              { base: '日', reading: 'に' },
-              { base: '本', reading: 'ほん' },
-              { base: '車', reading: 'くるま' }
-            ],
+
             dialogueGroup: 'qa-3-4-2'
           }
         ]
@@ -748,17 +529,11 @@ export const n5Lesson3: Lesson = {
       pattern: 'お + N',
       flashcardSentences: [
         {
-          jp: 'お名前は 何ですか。',
-          romaji: 'Onamae wa nan desu ka.',
+          ja: 'お{名|な}{前|まえ}は {何|なん}ですか。',
           meaning: {
             en: 'What is your name? (polite question)',
             vi: 'Tên của bạn là gì? (hỏi lịch sự)'
-          },
-          ruby: [
-            { base: '名', reading: 'な' },
-            { base: '前', reading: 'まえ' },
-            { base: '何', reading: 'なん' }
-          ]
+          }
         }
       ],
       highlights: ['お', 'どちら', 'です', 'か'],
@@ -769,10 +544,8 @@ export const n5Lesson3: Lesson = {
       },
       examples: [
         {
-          jp: 'お国は どちらですか。',
-          romaji: 'O-kuni wa dochira desu ka.',
-          meaning: { en: 'What country are you from?', vi: 'Anh/Chị là người nước nào?' },
-          ruby: [{ base: '国', reading: 'くに' }]
+          ja: 'お{国|くに}は どちらですか。',
+          meaning: { en: 'What country are you from?', vi: 'Anh/Chị là người nước nào?' }
         }
       ]
     }
@@ -781,32 +554,26 @@ export const n5Lesson3: Lesson = {
     {
       id: 'reading-1',
       title: { en: 'At the shop', vi: 'Ở cửa hàng' },
-      titleJp: '店で',
-      titleRuby: [{ base: '店', reading: 'みせ' }],
+      titleJa: '{店|みせ}で',
+
       lines: [
         {
-          jp: 'すみません、その 靴は いくらですか。',
-          romaji: 'Sumimasen, sono kutsu wa ikura desu ka.',
+          ja: 'すみません、その {靴|くつ}は いくらですか。',
           meaning: {
             en: 'Excuse me, how much are those shoes?',
             vi: 'Xin lỗi, đôi giày đó bao nhiêu tiền?'
-          },
-          ruby: [{ base: '靴', reading: 'くつ' }]
+          }
         },
         {
-          jp: 'これですか。8000円です。',
-          romaji: 'Kore desu ka. Hassen en desu.',
-          meaning: { en: 'These? They are 8000 yen.', vi: 'Đôi này à? 8000 yên.' },
-          ruby: [{ base: '円', reading: 'えん' }]
+          ja: 'これですか。8000{円|えん}です。',
+          meaning: { en: 'These? They are 8000 yen.', vi: 'Đôi này à? 8000 yên.' }
         },
         {
-          jp: 'じゃ、これを ください。',
-          romaji: 'Ja, kore o kudasai.',
+          ja: 'じゃ、これを ください。',
           meaning: { en: "Then I'll take them, please.", vi: 'Vậy cho tôi đôi này.' }
         },
         {
-          jp: 'ありがとうございます。',
-          romaji: 'Arigatō gozaimasu.',
+          ja: 'ありがとうございます。',
           meaning: { en: 'Thank you.', vi: 'Cảm ơn quý khách.' }
         }
       ],
@@ -814,32 +581,28 @@ export const n5Lesson3: Lesson = {
         {
           id: 'q1',
           question: { en: 'How much are the shoes?', vi: 'Đôi giày bao nhiêu tiền?' },
-          jp: '靴は いくらですか。',
-          ruby: [{ base: '靴', reading: 'くつ' }],
+          ja: '{靴|くつ}は いくらですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: '8000 yen', vi: '8000 yên' },
-              jp: '8000円',
-              ruby: [{ base: '円', reading: 'えん' }]
+              ja: '8000{円|えん}'
             },
             {
               id: 'b',
               label: { en: '5000 yen', vi: '5000 yên' },
-              jp: '5000円',
-              ruby: [{ base: '円', reading: 'えん' }]
+              ja: '5000{円|えん}'
             },
             {
               id: 'c',
               label: { en: '3000 yen', vi: '3000 yên' },
-              jp: '3000円',
-              ruby: [{ base: '円', reading: 'えん' }]
+              ja: '3000{円|えん}'
             },
             {
               id: 'd',
               label: { en: '1000 yen', vi: '1000 yên' },
-              jp: '1000円',
-              ruby: [{ base: '円', reading: 'えん' }]
+              ja: '1000{円|えん}'
             }
           ],
           correctId: 'a'
@@ -847,31 +610,24 @@ export const n5Lesson3: Lesson = {
         {
           id: 'q2',
           question: { en: 'What does the customer decide?', vi: 'Khách quyết định thế nào?' },
-          jp: 'お客さんは どう しますか。',
-          ruby: [{ base: '客', reading: 'きゃく' }],
+          ja: 'お{客|きゃく}さんは どう しますか。',
+
           choices: [
-            { id: 'a', label: { en: 'To buy them', vi: 'Mua đôi giày' }, jp: 'これを ください' },
+            { id: 'a', label: { en: 'To buy them', vi: 'Mua đôi giày' }, ja: 'これを ください' },
             {
               id: 'b',
               label: { en: 'Not to buy', vi: 'Không mua' },
-              jp: '買いません',
-              ruby: [{ base: '買', reading: 'か' }]
+              ja: '{買|か}いません'
             },
             {
               id: 'c',
               label: { en: 'To come back later', vi: 'Quay lại sau' },
-              jp: 'あとで 来ます',
-              ruby: [{ base: '来', reading: 'き' }]
+              ja: 'あとで {来|き}ます'
             },
             {
               id: 'd',
               label: { en: 'To ask the price again', vi: 'Hỏi lại giá' },
-              jp: 'もう 一度 聞きます',
-              ruby: [
-                { base: '一', reading: 'いち' },
-                { base: '度', reading: 'ど' },
-                { base: '聞', reading: 'き' }
-              ]
+              ja: 'もう {一|いち}{度|ど} {聞|き}きます'
             }
           ],
           correctId: 'a'
@@ -881,41 +637,24 @@ export const n5Lesson3: Lesson = {
     {
       id: 'reading-2',
       title: { en: 'Asking for directions', vi: 'Hỏi đường' },
-      titleJp: '道を 聞きます',
-      titleRuby: [
-        { base: '道', reading: 'みち' },
-        { base: '聞', reading: 'き' }
-      ],
+      titleJa: '{道|みち}を {聞|き}きます',
+
       lines: [
         {
-          jp: 'すみません。トイレは どこですか。',
-          romaji: 'Sumimasen. Toire wa doko desu ka.',
+          ja: 'すみません。トイレは どこですか。',
           meaning: { en: 'Excuse me. Where is the toilet?', vi: 'Xin lỗi. Nhà vệ sinh ở đâu?' }
         },
         {
-          jp: 'あちらです。',
-          romaji: 'Achira desu.',
+          ja: 'あちらです。',
           meaning: { en: 'It is over there.', vi: 'Ở phía kia.' }
         },
         {
-          jp: '会議室は どちらですか。',
-          romaji: 'Kaigishitsu wa dochira desu ka.',
-          meaning: { en: 'Where is the meeting room?', vi: 'Phòng họp ở đâu?' },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '室', reading: 'しつ' }
-          ]
+          ja: '{会|かい}{議|ぎ}{室|しつ}は どちらですか。',
+          meaning: { en: 'Where is the meeting room?', vi: 'Phòng họp ở đâu?' }
         },
         {
-          jp: '会議室は そちらです。',
-          romaji: 'Kaigishitsu wa sochira desu.',
-          meaning: { en: 'The meeting room is there.', vi: 'Phòng họp ở phía đó.' },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '室', reading: 'しつ' }
-          ]
+          ja: '{会|かい}{議|ぎ}{室|しつ}は そちらです。',
+          meaning: { en: 'The meeting room is there.', vi: 'Phòng họp ở phía đó.' }
         }
       ],
       questions: [
@@ -925,59 +664,45 @@ export const n5Lesson3: Lesson = {
             en: 'What place did the visitor ask about first?',
             vi: 'Người hỏi hỏi địa điểm nào trước?'
           },
-          jp: 'はじめに どこを 聞きましたか。',
-          ruby: [{ base: '聞', reading: 'き' }],
+          ja: 'はじめに どこを {聞|き}きましたか。',
+
           choices: [
-            { id: 'a', label: { en: 'The toilet', vi: 'Nhà vệ sinh' }, jp: 'トイレ' },
+            { id: 'a', label: { en: 'The toilet', vi: 'Nhà vệ sinh' }, ja: 'トイレ' },
             {
               id: 'b',
               label: { en: 'The meeting room', vi: 'Phòng họp' },
-              jp: '会議室',
-              ruby: [
-                { base: '会', reading: 'かい' },
-                { base: '議', reading: 'ぎ' },
-                { base: '室', reading: 'しつ' }
-              ]
+              ja: '{会|かい}{議|ぎ}{室|しつ}'
             },
             {
               id: 'c',
               label: { en: 'The cafeteria', vi: 'Nhà ăn' },
-              jp: '食堂',
-              ruby: [
-                { base: '食', reading: 'しょく' },
-                { base: '堂', reading: 'どう' }
-              ]
+              ja: '{食|しょく}{堂|どう}'
             },
-            { id: 'd', label: { en: 'The elevator', vi: 'Thang máy' }, jp: 'エレベーター' }
+            { id: 'd', label: { en: 'The elevator', vi: 'Thang máy' }, ja: 'エレベーター' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
           question: { en: 'Where is the meeting room?', vi: 'Phòng họp ở đâu?' },
-          jp: '会議室は どこですか。',
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '室', reading: 'しつ' }
-          ],
+          ja: '{会|かい}{議|ぎ}{室|しつ}は どこですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Over there (そちら)', vi: 'Phía đó (そちら)' },
-              jp: 'そちらです'
+              ja: 'そちらです'
             },
             {
               id: 'b',
               label: { en: 'Over there (あちら)', vi: 'Phía kia (あちら)' },
-              jp: 'あちらです'
+              ja: 'あちらです'
             },
-            { id: 'c', label: { en: 'Here (ここ)', vi: 'Ở đây (ここ)' }, jp: 'ここです' },
+            { id: 'c', label: { en: 'Here (ここ)', vi: 'Ở đây (ここ)' }, ja: 'ここです' },
             {
               id: 'd',
               label: { en: 'On the 2nd floor', vi: 'Tầng 2' },
-              jp: '2階です',
-              ruby: [{ base: '階', reading: 'かい' }]
+              ja: '2{階|かい}です'
             }
           ],
           correctId: 'a'
@@ -987,40 +712,23 @@ export const n5Lesson3: Lesson = {
     {
       id: 'reading-3',
       title: { en: 'Inside the building', vi: 'Trong tòa nhà' },
-      titleJp: 'ビルの 中',
-      titleRuby: [{ base: '中', reading: 'なか' }],
+      titleJa: 'ビルの {中|なか}',
+
       lines: [
         {
-          jp: 'ここは 受付です。',
-          romaji: 'Koko wa uketsuke desu.',
-          meaning: { en: 'This is the reception.', vi: 'Đây là quầy tiếp tân.' },
-          ruby: [
-            { base: '受', reading: 'う' },
-            { base: '付', reading: 'け' }
-          ]
+          ja: 'ここは {受|う}{付|け}です。',
+          meaning: { en: 'This is the reception.', vi: 'Đây là quầy tiếp tân.' }
         },
         {
-          jp: '食堂は あそこです。',
-          romaji: 'Shokudō wa asoko desu.',
-          meaning: { en: 'The cafeteria is over there.', vi: 'Nhà ăn ở đằng kia.' },
-          ruby: [
-            { base: '食', reading: 'しょく' },
-            { base: '堂', reading: 'どう' }
-          ]
+          ja: '{食|しょく}{堂|どう}は あそこです。',
+          meaning: { en: 'The cafeteria is over there.', vi: 'Nhà ăn ở đằng kia.' }
         },
         {
-          jp: '教室は 2階です。',
-          romaji: 'Kyōshitsu wa nikai desu.',
-          meaning: { en: 'The classroom is on the 2nd floor.', vi: 'Phòng học ở tầng 2.' },
-          ruby: [
-            { base: '教', reading: 'きょう' },
-            { base: '室', reading: 'しつ' },
-            { base: '階', reading: 'かい' }
-          ]
+          ja: '{教|きょう}{室|しつ}は 2{階|かい}です。',
+          meaning: { en: 'The classroom is on the 2nd floor.', vi: 'Phòng học ở tầng 2.' }
         },
         {
-          jp: 'エレベーターは こちらです。',
-          romaji: 'Erebētā wa kochira desu.',
+          ja: 'エレベーターは こちらです。',
           meaning: { en: 'The elevator is this way.', vi: 'Thang máy ở phía này.' }
         }
       ],
@@ -1028,28 +736,24 @@ export const n5Lesson3: Lesson = {
         {
           id: 'q1',
           question: { en: 'Where is the cafeteria?', vi: 'Nhà ăn ở đâu?' },
-          jp: '食堂は どこですか。',
-          ruby: [
-            { base: '食', reading: 'しょく' },
-            { base: '堂', reading: 'どう' }
-          ],
+          ja: '{食|しょく}{堂|どう}は どこですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Over there (あそこ)', vi: 'Đằng kia (あそこ)' },
-              jp: 'あそこです'
+              ja: 'あそこです'
             },
-            { id: 'b', label: { en: 'Here (ここ)', vi: 'Ở đây (ここ)' }, jp: 'ここです' },
+            { id: 'b', label: { en: 'Here (ここ)', vi: 'Ở đây (ここ)' }, ja: 'ここです' },
             {
               id: 'c',
               label: { en: 'This way (こちら)', vi: 'Phía này (こちら)' },
-              jp: 'こちらです'
+              ja: 'こちらです'
             },
             {
               id: 'd',
               label: { en: 'On the 2nd floor', vi: 'Tầng 2' },
-              jp: '2階です',
-              ruby: [{ base: '階', reading: 'かい' }]
+              ja: '2{階|かい}です'
             }
           ],
           correctId: 'a'
@@ -1057,40 +761,28 @@ export const n5Lesson3: Lesson = {
         {
           id: 'q2',
           question: { en: 'What floor is the classroom on?', vi: 'Phòng học ở tầng mấy?' },
-          jp: '教室は 何階ですか。',
-          ruby: [
-            { base: '教', reading: 'きょう' },
-            { base: '室', reading: 'しつ' },
-            { base: '何', reading: 'なん' },
-            { base: '階', reading: 'かい' }
-          ],
+          ja: '{教|きょう}{室|しつ}は {何|なん}{階|かい}ですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: '2nd floor', vi: 'Tầng 2' },
-              jp: '2階',
-              ruby: [{ base: '階', reading: 'かい' }]
+              ja: '2{階|かい}'
             },
             {
               id: 'b',
               label: { en: '1st floor', vi: 'Tầng 1' },
-              jp: '1階',
-              ruby: [{ base: '階', reading: 'かい' }]
+              ja: '1{階|かい}'
             },
             {
               id: 'c',
               label: { en: 'Basement', vi: 'Tầng hầm' },
-              jp: '地下',
-              ruby: [
-                { base: '地', reading: 'ち' },
-                { base: '下', reading: 'か' }
-              ]
+              ja: '{地|ち}{下|か}'
             },
             {
               id: 'd',
               label: { en: '3rd floor', vi: 'Tầng 3' },
-              jp: '3階',
-              ruby: [{ base: '階', reading: 'かい' }]
+              ja: '3{階|かい}'
             }
           ],
           correctId: 'a'
@@ -1109,174 +801,106 @@ export const n5Lesson3: Lesson = {
       },
       rows: [
         {
-          number: '屋上',
+          number: '{屋|おく}{上|じょう}',
           numberMeaning: { en: 'Rooftop', vi: 'Tầng thượng' },
-          numberRuby: [
-            { base: '屋', reading: 'おく' },
-            { base: '上', reading: 'じょう' }
-          ],
-          jp: '遊園地',
-          ruby: [
-            { base: '遊', reading: 'ゆう' },
-            { base: '園', reading: 'えん' },
-            { base: '地', reading: 'ち' }
-          ],
+
+          ja: '{遊|ゆう}{園|えん}{地|ち}',
+
           meaning: { en: 'Amusement park', vi: 'Công viên giải trí' }
         },
         {
-          number: '8階',
+          number: '8{階|かい}',
           numberMeaning: { en: '8th floor', vi: 'Tầng 8' },
-          numberRuby: [{ base: '階', reading: 'かい' }],
-          jp: 'レストラン・催し物会場',
-          ruby: [
-            { base: '催', reading: 'もよお' },
-            { base: '物', reading: 'もの' },
-            { base: '会', reading: 'かい' },
-            { base: '場', reading: 'じょう' }
-          ],
+
+          ja: 'レストラン・{催|もよお}し{物|もの}{会|かい}{場|じょう}',
+
           meaning: {
             en: 'Restaurants, event hall',
             vi: 'Nhà hàng, phòng tổ chức sự kiện'
           }
         },
         {
-          number: '7階',
+          number: '7{階|かい}',
           numberMeaning: { en: '7th floor', vi: 'Tầng 7' },
-          numberRuby: [{ base: '階', reading: 'かい' }],
-          jp: '時計・眼鏡',
-          ruby: [
-            { base: '時', reading: 'と' },
-            { base: '計', reading: 'けい' },
-            { base: '眼', reading: 'め' },
-            { base: '鏡', reading: 'がね' }
-          ],
+
+          ja: '{時|と}{計|けい}・{眼|め}{鏡|がね}',
+
           meaning: { en: 'Watches, eyeglasses', vi: 'Đồng hồ, kính mắt' }
         },
         {
-          number: '6階',
+          number: '6{階|かい}',
           numberMeaning: { en: '6th floor', vi: 'Tầng 6' },
-          numberRuby: [{ base: '階', reading: 'かい' }],
-          jp: 'スポーツ用品・旅行用品',
-          ruby: [
-            { base: '用', reading: 'よう' },
-            { base: '品', reading: 'ひん' },
-            { base: '旅', reading: 'りょ' },
-            { base: '行', reading: 'こう' },
-            { base: '用', reading: 'よう' },
-            { base: '品', reading: 'ひん' }
-          ],
+
+          ja: 'スポーツ{用|よう}{品|ひん}・{旅|りょ}{行|こう}{用|よう}{品|ひん}',
+
           meaning: {
             en: 'Sports goods, travel goods',
             vi: 'Dụng cụ thể thao, đồ du lịch'
           }
         },
         {
-          number: '5階',
+          number: '5{階|かい}',
           numberMeaning: { en: '5th floor', vi: 'Tầng 5' },
-          numberRuby: [{ base: '階', reading: 'かい' }],
-          jp: '子ども服・おもちゃ・本・文房具',
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '服', reading: 'ふく' },
-            { base: '本', reading: 'ほん' },
-            { base: '文', reading: 'ぶん' },
-            { base: '房', reading: 'ぼう' },
-            { base: '具', reading: 'ぐ' }
-          ],
+
+          ja: '{子|こ}ども{服|ふく}・おもちゃ・{本|ほん}・{文|ぶん}{房|ぼう}{具|ぐ}',
+
           meaning: {
             en: "Children's clothes, toys, books, stationery",
             vi: 'Quần áo trẻ em, đồ chơi, sách, văn phòng phẩm'
           }
         },
         {
-          number: '4階',
+          number: '4{階|かい}',
           numberMeaning: { en: '4th floor', vi: 'Tầng 4' },
-          numberRuby: [{ base: '階', reading: 'かい' }],
-          jp: '家具・食器・電化製品',
-          ruby: [
-            { base: '家', reading: 'か' },
-            { base: '具', reading: 'ぐ' },
-            { base: '食', reading: 'しょ' },
-            { base: '器', reading: 'き' },
-            { base: '電', reading: 'でん' },
-            { base: '化', reading: 'か' },
-            { base: '製', reading: 'せい' },
-            { base: '品', reading: 'ひん' }
-          ],
+
+          ja: '{家|か}{具|ぐ}・{食|しょ}{器|き}・{電|でん}{化|か}{製|せい}{品|ひん}',
+
           meaning: {
             en: 'Furniture, tableware, home appliances',
             vi: 'Nội thất, bát đũa, đồ điện gia dụng'
           }
         },
         {
-          number: '3階',
+          number: '3{階|がい}',
           numberMeaning: { en: '3rd floor', vi: 'Tầng 3' },
-          numberRuby: [{ base: '階', reading: 'がい' }],
-          jp: '紳士服',
-          ruby: [
-            { base: '紳', reading: 'しん' },
-            { base: '士', reading: 'し' },
-            { base: '服', reading: 'ふく' }
-          ],
+
+          ja: '{紳|しん}{士|し}{服|ふく}',
+
           meaning: { en: "Men's clothing", vi: 'Quần áo nam' }
         },
         {
-          number: '2階',
+          number: '2{階|かい}',
           numberMeaning: { en: '2nd floor', vi: 'Tầng 2' },
-          numberRuby: [{ base: '階', reading: 'かい' }],
-          jp: '婦人服',
-          ruby: [
-            { base: '婦', reading: 'ふ' },
-            { base: '人', reading: 'じん' },
-            { base: '服', reading: 'ふく' }
-          ],
+
+          ja: '{婦|ふ}{人|じん}{服|ふく}',
+
           meaning: { en: "Women's clothing", vi: 'Quần áo nữ' }
         },
         {
-          number: '1階',
+          number: '1{階|かい}',
           numberMeaning: { en: '1st floor', vi: 'Tầng 1' },
-          numberRuby: [{ base: '階', reading: 'かい' }],
-          jp: '靴・かばん・アクセサリー・化粧品',
-          ruby: [
-            { base: '靴', reading: 'くつ' },
-            { base: '化', reading: 'け' },
-            { base: '粧', reading: 'しょう' },
-            { base: '品', reading: 'ひん' }
-          ],
+
+          ja: '{靴|くつ}・かばん・アクセサリー・{化|け}{粧|しょう}{品|ひん}',
+
           meaning: {
             en: 'Shoes, bags, accessories, cosmetics',
             vi: 'Giày, túi xách, phụ kiện, mỹ phẩm'
           }
         },
         {
-          number: '地下1階',
+          number: '{地|ち}{下|か}1{階|かい}',
           numberMeaning: { en: 'Basement 1', vi: 'Tầng hầm 1' },
-          numberRuby: [
-            { base: '地', reading: 'ち' },
-            { base: '下', reading: 'か' },
-            { base: '階', reading: 'かい' }
-          ],
-          jp: '食品',
-          ruby: [
-            { base: '食', reading: 'しょく' },
-            { base: '品', reading: 'ひん' }
-          ],
+
+          ja: '{食|しょく}{品|ひん}',
+
           meaning: { en: 'Food', vi: 'Thực phẩm' }
         },
         {
-          number: '地下2階',
+          number: '{地|ち}{下|か}2{階|かい}',
           numberMeaning: { en: 'Basement 2', vi: 'Tầng hầm 2' },
-          numberRuby: [
-            { base: '地', reading: 'ち' },
-            { base: '下', reading: 'か' },
-            { base: '階', reading: 'かい' }
-          ],
-          jp: '駐車場',
-          ruby: [
-            { base: '駐', reading: 'ちゅう' },
-            { base: '車', reading: 'しゃ' },
-            { base: '場', reading: 'じょう' }
-          ],
+
+          ja: '{駐|ちゅう}{車|しゃ}{場|じょう}',
+
           meaning: { en: 'Parking lot', vi: 'Bãi đỗ xe' }
         }
       ]
@@ -1286,41 +910,29 @@ export const n5Lesson3: Lesson = {
       title: { en: 'Floor terms', vi: 'Tầng (thuật ngữ)' },
       items: [
         {
-          kana: 'おくじょう',
+          word: '{屋|おく}{上|じょう}',
           partOfSpeech: 'noun',
-          kanji: '屋上',
-          romaji: 'okujō',
-          ruby: [
-            { base: '屋', reading: 'おく' },
-            { base: '上', reading: 'じょう' }
-          ],
+
           meaning: { en: 'rooftop, top floor', vi: 'tầng thượng, sân thượng' }
         },
         {
-          kana: 'ちか',
+          word: '{地|ち}{下|か}',
           partOfSpeech: 'noun',
-          kanji: '地下',
-          romaji: 'chika',
-          ruby: [
-            { base: '地', reading: 'ち' },
-            { base: '下', reading: 'か' }
-          ],
+
           meaning: { en: 'basement, underground level', vi: 'tầng hầm, dưới mặt đất' }
         },
         {
-          kana: 'にかい',
+          word: '2{階|かい}',
+          reading: 'にかい',
           partOfSpeech: 'noun',
-          kanji: '2階',
-          romaji: 'nikai',
-          ruby: [{ base: '階', reading: 'かい' }],
+
           meaning: { en: '2nd floor', vi: 'tầng 2' }
         },
         {
-          kana: 'さんがい',
+          word: '3{階|がい}',
+          reading: 'さんがい',
           partOfSpeech: 'noun',
-          kanji: '3階',
-          romaji: 'sangai',
-          ruby: [{ base: '階', reading: 'がい' }],
+
           meaning: { en: '3rd floor', vi: 'tầng 3' }
         }
       ]
@@ -1330,58 +942,37 @@ export const n5Lesson3: Lesson = {
       title: { en: 'Around town', vi: 'Địa điểm quanh phố' },
       items: [
         {
-          kana: 'ぎんこう',
+          word: '{銀|ぎん}{行|こう}',
           partOfSpeech: 'noun',
-          kanji: '銀行',
-          romaji: 'ginkō',
-          ruby: [
-            { base: '銀', reading: 'ぎん' },
-            { base: '行', reading: 'こう' }
-          ],
+
           meaning: { en: 'bank', vi: 'ngân hàng' }
         },
         {
-          kana: 'ゆうびんきょく',
+          word: '{郵|ゆう}{便|びん}{局|きょく}',
           partOfSpeech: 'noun',
-          kanji: '郵便局',
-          romaji: 'yūbinkyoku',
-          ruby: [
-            { base: '郵', reading: 'ゆう' },
-            { base: '便', reading: 'びん' },
-            { base: '局', reading: 'きょく' }
-          ],
+
           meaning: { en: 'post office', vi: 'bưu điện' }
         },
         {
-          kana: 'えき',
+          word: '{駅|えき}',
           partOfSpeech: 'noun',
-          kanji: '駅',
-          romaji: 'eki',
-          ruby: [{ base: '駅', reading: 'えき' }],
+
           meaning: { en: 'station', vi: 'nhà ga' }
         },
         {
-          kana: 'としょかん',
+          word: '{図|と}{書|しょ}{館|かん}',
           partOfSpeech: 'noun',
-          kanji: '図書館',
-          romaji: 'toshokan',
-          ruby: [
-            { base: '図', reading: 'と' },
-            { base: '書', reading: 'しょ' },
-            { base: '館', reading: 'かん' }
-          ],
+
           meaning: { en: 'library', vi: 'thư viện' }
         },
         {
-          kana: 'デパート',
+          word: 'デパート',
           partOfSpeech: 'noun',
-          romaji: 'depāto',
           meaning: { en: 'department store', vi: 'department store - trung tâm thương mại' }
         },
         {
-          kana: 'スーパー',
+          word: 'スーパー',
           partOfSpeech: 'noun',
-          romaji: 'sūpā',
           meaning: { en: 'supermarket', vi: 'supermarket - siêu thị' }
         }
       ]
@@ -1391,71 +982,45 @@ export const n5Lesson3: Lesson = {
       title: { en: 'Big numbers (for prices)', vi: 'Số lớn (cho giá tiền)' },
       items: [
         {
-          kana: 'ひゃく',
+          word: '{百|ひゃく}',
           partOfSpeech: 'noun',
-          kanji: '百',
-          romaji: 'hyaku',
-          ruby: [{ base: '百', reading: 'ひゃく' }],
+
           meaning: { en: '100', vi: '100' }
         },
         {
-          kana: 'さんびゃく',
+          word: '{三|さん}{百|びゃく}',
           partOfSpeech: 'noun',
-          kanji: '三百',
-          romaji: 'sanbyaku',
-          ruby: [
-            { base: '三', reading: 'さん' },
-            { base: '百', reading: 'びゃく' }
-          ],
+
           meaning: { en: '300', vi: '300' }
         },
         {
-          kana: 'ろっぴゃく',
+          word: '{六|ろっ}{百|ぴゃく}',
           partOfSpeech: 'noun',
-          kanji: '六百',
-          romaji: 'roppyaku',
-          ruby: [
-            { base: '六', reading: 'ろっ' },
-            { base: '百', reading: 'ぴゃく' }
-          ],
+
           meaning: { en: '600', vi: '600' }
         },
         {
-          kana: 'はっぴゃく',
+          word: '{八|はっ}{百|ぴゃく}',
           partOfSpeech: 'noun',
-          kanji: '八百',
-          romaji: 'happyaku',
-          ruby: [
-            { base: '八', reading: 'はっ' },
-            { base: '百', reading: 'ぴゃく' }
-          ],
+
           meaning: { en: '800', vi: '800' }
         },
         {
-          kana: 'せん',
+          word: '{千|せん}',
           partOfSpeech: 'noun',
-          kanji: '千',
-          romaji: 'sen',
-          ruby: [{ base: '千', reading: 'せん' }],
+
           meaning: { en: '1,000', vi: '1.000' }
         },
         {
-          kana: 'はっせん',
+          word: '{八|はっ}{千|せん}',
           partOfSpeech: 'noun',
-          kanji: '八千',
-          romaji: 'hassen',
-          ruby: [
-            { base: '八', reading: 'はっ' },
-            { base: '千', reading: 'せん' }
-          ],
+
           meaning: { en: '8,000', vi: '8.000' }
         },
         {
-          kana: 'まん',
+          word: '{万|まん}',
           partOfSpeech: 'noun',
-          kanji: '万',
-          romaji: 'man',
-          ruby: [{ base: '万', reading: 'まん' }],
+
           meaning: { en: '10,000', vi: '10.000' }
         }
       ]
@@ -1466,51 +1031,39 @@ export const n5Lesson3: Lesson = {
       includeInQuiz: false,
       items: [
         {
-          kana: 'イタリア',
+          word: 'イタリア',
           partOfSpeech: 'noun',
-          romaji: 'Itaria',
           meaning: { en: 'Italy', vi: 'Italy - Ý' }
         },
         {
-          kana: 'スイス',
+          word: 'スイス',
           partOfSpeech: 'noun',
-          romaji: 'Suisu',
           meaning: { en: 'Switzerland', vi: 'Switzerland - Thụy Sĩ' }
         },
         {
-          kana: 'フランス',
+          word: 'フランス',
           partOfSpeech: 'noun',
-          romaji: 'Furansu',
           meaning: { en: 'France', vi: 'France - Pháp' }
         },
         {
-          kana: 'ジャカルタ',
+          word: 'ジャカルタ',
           partOfSpeech: 'noun',
-          romaji: 'Jakuruta',
           meaning: { en: 'Jakarta', vi: 'Jakarta - Gia-các-ta' }
         },
         {
-          kana: 'バンコク',
+          word: 'バンコク',
           partOfSpeech: 'noun',
-          romaji: 'Bankoku',
           meaning: { en: 'Bangkok', vi: 'Bangkok - Băng-cốc' }
         },
         {
-          kana: 'ベルリン',
+          word: 'ベルリン',
           partOfSpeech: 'noun',
-          romaji: 'Berurin',
           meaning: { en: 'Berlin', vi: 'Berlin - Béc-lin' }
         },
         {
-          kana: 'しんおおさか',
+          word: '{新|しん}{大|おお}{阪|さか}',
           partOfSpeech: 'noun',
-          kanji: '新大阪',
-          romaji: 'Shin-Ōsaka',
-          ruby: [
-            { base: '新', reading: 'しん' },
-            { base: '大', reading: 'おお' },
-            { base: '阪', reading: 'さか' }
-          ],
+
           meaning: { en: 'Shin-Osaka (station in Osaka)', vi: 'Shin-Osaka (ga ở Osaka)' }
         }
       ]

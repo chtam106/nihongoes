@@ -14,493 +14,302 @@ export const n4Lesson32: Lesson = {
   },
   vocab: [
     {
-      kana: 'うんどうします',
+      word: '{運|うん}{動|どう}します',
       partOfSpeech: 'verb',
-      kanji: '運動します',
-      romaji: 'undō shimasu',
-      meaning: { en: 'to exercise', vi: 'vận động, tập thể dục' },
-      ruby: [
-        { base: '運', reading: 'うん' },
-        { base: '動', reading: 'どう' }
-      ]
+      meaning: { en: 'to exercise', vi: 'vận động, tập thể dục' }
     },
     {
-      kana: 'せいこうします',
+      word: '{成|せい}{功|こう}します',
       partOfSpeech: 'verb',
-      kanji: '成功します',
-      romaji: 'seikō shimasu',
-      meaning: { en: 'to succeed', vi: 'thành công' },
-      ruby: [
-        { base: '成', reading: 'せい' },
-        { base: '功', reading: 'こう' }
-      ]
+      meaning: { en: 'to succeed', vi: 'thành công' }
     },
     {
-      kana: 'しっぱいします',
+      word: '{失|しっ}{敗|ぱい}します',
       partOfSpeech: 'verb',
-      kanji: '失敗します',
-      romaji: 'shippai shimasu',
-      meaning: { en: 'to fail [試験に～: an exam]', vi: 'thất bại, trượt [試験に～: kỳ thi]' },
-      ruby: [
-        { base: '失', reading: 'しっ' },
-        { base: '敗', reading: 'ぱい' }
-      ]
+      meaning: { en: 'to fail [試験に～: an exam]', vi: 'thất bại, trượt [試験に～: kỳ thi]' }
     },
     {
-      kana: 'ごうかくします',
+      word: '{合|ごう}{格|かく}します',
       partOfSpeech: 'verb',
-      kanji: '合格します',
-      romaji: 'gōkaku shimasu',
-      meaning: { en: 'to pass [試験に～: an exam]', vi: 'đỗ [試験に～: kỳ thi]' },
-      ruby: [
-        { base: '合', reading: 'ごう' },
-        { base: '格', reading: 'かく' }
-      ]
+      meaning: { en: 'to pass [試験に～: an exam]', vi: 'đỗ [試験に～: kỳ thi]' }
     },
     {
-      kana: 'やみます',
+      word: 'やみます',
       partOfSpeech: 'verb',
-      romaji: 'yamimasu',
       meaning: { en: 'to stop [雨が～: rain]', vi: 'tạnh [雨が～: mưa]' }
     },
     {
-      kana: 'はれます',
+      word: '{晴|は}れます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: '晴れます',
-      romaji: 'haremasu',
-      meaning: { en: 'to clear up (weather)', vi: 'quang đãng, nắng' },
-      ruby: [{ base: '晴', reading: 'は' }]
+      meaning: { en: 'to clear up (weather)', vi: 'quang đãng, nắng' }
     },
     {
-      kana: 'くもります',
+      word: '{曇|くも}ります',
       partOfSpeech: 'verb',
-      kanji: '曇ります',
-      romaji: 'kumorimasu',
-      meaning: { en: 'to become cloudy', vi: 'có mây' },
-      ruby: [{ base: '曇', reading: 'くも' }]
+      meaning: { en: 'to become cloudy', vi: 'có mây' }
     },
     {
-      kana: 'つづきます',
+      word: '{続|つづ}きます',
       partOfSpeech: 'verb',
-      kanji: '続きます',
-      romaji: 'tsuzukimasu',
-      meaning: { en: 'to continue [熱が～: a fever]', vi: 'kéo dài [熱が～: sốt]' },
-      ruby: [{ base: '続', reading: 'つづ' }]
+      meaning: { en: 'to continue [熱が～: a fever]', vi: 'kéo dài [熱が～: sốt]' }
     },
     {
-      kana: 'ひきます',
+      word: 'ひきます',
       partOfSpeech: 'verb',
-      romaji: 'hikimasu',
       meaning: { en: 'to catch [風邪を～: a cold]', vi: 'bị cảm [風邪を～: cảm]' }
     },
     {
-      kana: 'ひやします',
+      word: '{冷|ひ}やします',
       partOfSpeech: 'verb',
-      kanji: '冷やします',
-      romaji: 'hiyashimasu',
-      meaning: { en: 'to chill, to cool', vi: 'làm mát, làm lạnh' },
-      ruby: [{ base: '冷', reading: 'ひ' }]
+      meaning: { en: 'to chill, to cool', vi: 'làm mát, làm lạnh' }
     },
     {
-      kana: 'こみます',
+      word: '{込|こ}みます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: '込みます',
-      romaji: 'komimasu',
-      meaning: { en: 'to be crowded [道が～: a road]', vi: 'đông [道が～: đường]' },
-      ruby: [{ base: '込', reading: 'こ' }]
+      meaning: { en: 'to be crowded [道が～: a road]', vi: 'đông [道が～: đường]' }
     },
     {
-      kana: 'すきます',
+      word: 'すきます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      romaji: 'sukimasu',
       meaning: { en: 'to be empty [道が～: a road]', vi: 'vắng [道が～: đường]' }
     },
     {
-      kana: 'でます',
+      word: '{出|で}ます',
       partOfSpeech: 'verb',
-      kanji: '出ます',
-      romaji: 'demasu',
       meaning: {
         en: 'to attend [試合に～: a match; パーティーに～: a party]',
         vi: 'tham gia [試合に～: trận đấu, パーティーに～: tiệc]'
-      },
-      ruby: [{ base: '出', reading: 'で' }]
+      }
     },
     {
-      kana: 'むりをします',
+      word: '{無|む}{理|り}をします',
       partOfSpeech: 'verb',
-      kanji: '無理をします',
-      romaji: 'muri o shimasu',
       meaning: {
         en: 'to overdo it, to push oneself too hard',
         vi: 'gắng sức quá, làm việc quá sức'
-      },
-      ruby: [
-        { base: '無', reading: 'む' },
-        { base: '理', reading: 'り' }
-      ]
+      }
     },
     {
-      kana: 'じゅうぶん [な]',
+      word: '{十|じゅう}{分|ぶん} [な]',
       partOfSpeech: 'adjective',
-      kanji: '十分 [な]',
-      romaji: 'jūbun [na]',
-      meaning: { en: 'enough', vi: 'đầy đủ, đủ' },
-      ruby: [
-        { base: '十', reading: 'じゅう' },
-        { base: '分', reading: 'ぶん' }
-      ]
+      meaning: { en: 'enough', vi: 'đầy đủ, đủ' }
     },
     {
-      kana: 'おかしい',
+      word: 'おかしい',
       partOfSpeech: 'adjective',
-      romaji: 'okashii',
       meaning: { en: 'strange, odd', vi: '(kỳ) lạ, thú vị' }
     },
     {
-      kana: 'うるさい',
+      word: 'うるさい',
       partOfSpeech: 'adjective',
-      romaji: 'urusai',
       meaning: { en: 'noisy', vi: 'ồn ào' }
     },
     {
-      kana: 'せんせい',
+      word: '{先|せん}{生|せい}',
       partOfSpeech: 'noun',
-      kanji: '先生',
-      romaji: 'sensei',
-      meaning: { en: 'doctor (medical)', vi: 'bác sĩ (cách gọi khi đi khám)' },
-      ruby: [
-        { base: '先', reading: 'せん' },
-        { base: '生', reading: 'せい' }
-      ]
+      meaning: { en: 'doctor (medical)', vi: 'bác sĩ (cách gọi khi đi khám)' }
     },
     {
-      kana: 'やけど',
+      word: 'やけど',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      romaji: 'yakedo',
       meaning: { en: 'burn (~を します: to get burned)', vi: 'bỏng (~を します: bị ~)' }
     },
     {
-      kana: 'けが',
+      word: 'けが',
       partOfSpeech: 'noun',
-      romaji: 'kega',
       meaning: { en: 'injury (~を します: to get injured)', vi: 'thương tích (~を します: bị ~)' }
     },
     {
-      kana: 'せき',
+      word: 'せき',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      romaji: 'seki',
       meaning: { en: 'cough (~を します: to cough)', vi: 'ho (~を します: ho)' }
     },
     {
-      kana: 'インフルエンザ',
+      word: 'インフルエンザ',
       partOfSpeech: 'noun',
-      romaji: 'infuruenza',
       meaning: { en: 'influenza, flu', vi: 'influenza - cúm' }
     },
     {
-      kana: 'そら',
+      word: '{空|そら}',
       partOfSpeech: 'noun',
-      kanji: '空',
-      romaji: 'sora',
-      meaning: { en: 'sky', vi: 'bầu trời' },
-      ruby: [{ base: '空', reading: 'そら' }]
+      meaning: { en: 'sky', vi: 'bầu trời' }
     },
     {
-      kana: 'たいよう',
+      word: '{太|たい}{陽|よう}',
       partOfSpeech: 'noun',
-      kanji: '太陽',
-      romaji: 'taiyō',
-      meaning: { en: 'sun', vi: 'mặt trời' },
-      ruby: [
-        { base: '太', reading: 'たい' },
-        { base: '陽', reading: 'よう' }
-      ]
+      meaning: { en: 'sun', vi: 'mặt trời' }
     },
     {
-      kana: 'ほし',
+      word: '{星|ほし}',
       partOfSpeech: 'noun',
-      kanji: '星',
-      romaji: 'hoshi',
-      meaning: { en: 'star', vi: 'ngôi sao' },
-      ruby: [{ base: '星', reading: 'ほし' }]
+      meaning: { en: 'star', vi: 'ngôi sao' }
     },
     {
-      kana: 'かぜ',
+      word: '{風|かぜ}',
       partOfSpeech: 'noun',
-      kanji: '風',
-      romaji: 'kaze',
-      meaning: { en: 'wind; cold (illness)', vi: 'gió; cảm (bệnh)' },
-      ruby: [{ base: '風', reading: 'かぜ' }]
+      meaning: { en: 'wind; cold (illness)', vi: 'gió; cảm (bệnh)' }
     },
     {
-      kana: 'ひがし',
+      word: '{東|ひがし}',
       partOfSpeech: 'noun',
-      kanji: '東',
-      romaji: 'higashi',
-      meaning: { en: 'east (direction)', vi: 'phía đông, hướng đông' },
-      ruby: [{ base: '東', reading: 'ひがし' }]
+      meaning: { en: 'east (direction)', vi: 'phía đông, hướng đông' }
     },
     {
-      kana: 'にし',
+      word: '{西|にし}',
       partOfSpeech: 'noun',
-      kanji: '西',
-      romaji: 'nishi',
-      meaning: { en: 'west (direction)', vi: 'phía tây, hướng tây' },
-      ruby: [{ base: '西', reading: 'にし' }]
+      meaning: { en: 'west (direction)', vi: 'phía tây, hướng tây' }
     },
     {
-      kana: 'みなみ',
+      word: '{南|みなみ}',
       partOfSpeech: 'noun',
-      kanji: '南',
-      romaji: 'minami',
-      meaning: { en: 'south (direction)', vi: 'phía nam, hướng nam' },
-      ruby: [{ base: '南', reading: 'みなみ' }]
+      meaning: { en: 'south (direction)', vi: 'phía nam, hướng nam' }
     },
     {
-      kana: 'きた',
+      word: '{北|きた}',
       partOfSpeech: 'noun',
-      kanji: '北',
-      romaji: 'kita',
-      meaning: { en: 'north (direction)', vi: 'phía bắc, hướng bắc' },
-      ruby: [{ base: '北', reading: 'きた' }]
+      meaning: { en: 'north (direction)', vi: 'phía bắc, hướng bắc' }
     },
     {
-      kana: 'こくさい～',
+      word: '{国|こく}{際|さい}～',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { en: 'adjective', vi: 'adjective' },
-      kanji: '国際～',
-      romaji: 'kokusai~',
-      meaning: { en: 'international ~', vi: '~ quốc tế' },
-      ruby: [
-        { base: '国', reading: 'こく' },
-        { base: '際', reading: 'さい' }
-      ]
+      meaning: { en: 'international ~', vi: '~ quốc tế' }
     },
     {
-      kana: 'すいどう',
+      word: '{水|すい}{道|どう}',
       partOfSpeech: 'noun',
-      kanji: '水道',
-      romaji: 'suidō',
-      meaning: { en: 'water supply, tap water', vi: 'nước máy' },
-      ruby: [
-        { base: '水', reading: 'すい' },
-        { base: '道', reading: 'どう' }
-      ]
+      meaning: { en: 'water supply, tap water', vi: 'nước máy' }
     },
     {
-      kana: 'エンジン',
+      word: 'エンジン',
       partOfSpeech: 'noun',
-      romaji: 'enjin',
       meaning: { en: 'engine', vi: 'engine - động cơ' }
     },
     {
-      kana: 'チーム',
+      word: 'チーム',
       partOfSpeech: 'noun',
-      romaji: 'chīmu',
       meaning: { en: 'team', vi: 'team - đội' }
     },
     {
-      kana: 'こんや',
+      word: '{今|こん}{夜|や}',
       partOfSpeech: 'noun',
-      kanji: '今夜',
-      romaji: 'konnya',
-      meaning: { en: 'tonight', vi: 'tối nay' },
-      ruby: [
-        { base: '今', reading: 'こん' },
-        { base: '夜', reading: 'や' }
-      ]
+      meaning: { en: 'tonight', vi: 'tối nay' }
     },
     {
-      kana: 'ゆうがた',
+      word: '{夕|ゆう}{方|がた}',
       partOfSpeech: 'noun',
-      kanji: '夕方',
-      romaji: 'yūgata',
-      meaning: { en: 'evening', vi: 'chiều tối' },
-      ruby: [
-        { base: '夕', reading: 'ゆう' },
-        { base: '方', reading: 'がた' }
-      ]
+      meaning: { en: 'evening', vi: 'chiều tối' }
     },
     {
-      kana: 'まえ',
+      word: 'まえ',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
-      romaji: 'mae',
       meaning: { en: 'before, ago (time)', vi: 'trước (thời gian), cách đây' }
     },
     {
-      kana: 'おそく',
+      word: '{遅|おそ}く',
       partOfSpeech: 'adverb',
-      kanji: '遅く',
-      romaji: 'osoku',
-      meaning: { en: 'late', vi: 'muộn, trễ' },
-      ruby: [{ base: '遅', reading: 'おそ' }]
+      meaning: { en: 'late', vi: 'muộn, trễ' }
     },
     {
-      kana: 'こんなに',
+      word: 'こんなに',
       partOfSpeech: 'adverb',
-      romaji: 'konna ni',
       meaning: { en: 'this much, like this', vi: 'như thế này' }
     },
     {
-      kana: 'そんなに',
+      word: 'そんなに',
       partOfSpeech: 'adverb',
-      romaji: 'sonna ni',
       meaning: { en: 'that much (near listener)', vi: 'như thế đó' }
     },
     {
-      kana: 'あんなに',
+      word: 'あんなに',
       partOfSpeech: 'adverb',
-      romaji: 'anna ni',
       meaning: { en: 'that much (remote)', vi: 'như thế kia' }
     },
     {
-      kana: 'げんき',
+      word: '{元|げん}{気|き}',
       partOfSpeech: 'adjective',
-      kanji: '元気',
-      romaji: 'genki',
-      meaning: { en: 'healthy, well', vi: 'khỏe' },
-      ruby: [
-        { base: '元', reading: 'げん' },
-        { base: '気', reading: 'き' }
-      ]
+      meaning: { en: 'healthy, well', vi: 'khỏe' }
     },
     {
-      kana: 'い',
+      word: '{胃|い}',
       partOfSpeech: 'noun',
-      kanji: '胃',
-      romaji: 'i',
-      meaning: { en: 'stomach', vi: 'dạ dày' },
-      ruby: [{ base: '胃', reading: 'い' }]
+      meaning: { en: 'stomach', vi: 'dạ dày' }
     },
     {
-      kana: 'ストレス',
+      word: 'ストレス',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'adjective' },
-      romaji: 'sutoresu',
       meaning: { en: 'stress', vi: 'stress - căng thẳng' }
     },
     {
-      kana: 'ほしうらない',
+      word: '{星|ほし}{占|うらな}い',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      kanji: '星占い',
-      romaji: 'hoshiuranai',
-      meaning: { en: 'horoscope, fortune-telling by stars', vi: 'bói sao' },
-      ruby: [
-        { base: '星', reading: 'ほし' },
-        { base: '占', reading: 'うらな' }
-      ]
+      meaning: { en: 'horoscope, fortune-telling by stars', vi: 'bói sao' }
     },
     {
-      kana: 'おうしざ',
+      word: '{牡|おう}{牛|し}{座|ざ}',
       partOfSpeech: 'noun',
-      kanji: '牡牛座',
-      romaji: 'Oushiza',
-      meaning: { en: 'Taurus (zodiac)', vi: 'cung Kim Ngưu' },
-      ruby: [
-        { base: '牡', reading: 'おう' },
-        { base: '牛', reading: 'し' },
-        { base: '座', reading: 'ざ' }
-      ]
+      meaning: { en: 'Taurus (zodiac)', vi: 'cung Kim Ngưu' }
     },
     {
-      kana: 'はたらきすぎ',
+      word: '{働|はたら}きすぎ',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      kanji: '働きすぎ',
-      romaji: 'hatarakisugi',
-      meaning: { en: 'overworking', vi: 'làm việc quá sức' },
-      ruby: [{ base: '働', reading: 'はたら' }]
+      meaning: { en: 'overworking', vi: 'làm việc quá sức' }
     },
     {
-      kana: 'こまります',
+      word: '{困|こま}ります',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      kanji: '困ります',
-      romaji: 'komarimasu',
-      meaning: { en: 'to be troubled, to have difficulty', vi: 'khó khăn, lúng túng' },
-      ruby: [{ base: '困', reading: 'こま' }]
+      meaning: { en: 'to be troubled, to have difficulty', vi: 'khó khăn, lúng túng' }
     },
     {
-      kana: 'たからくじ',
+      word: '{宝|たから}{く|く}{じ|じ}',
       partOfSpeech: 'noun',
-      kanji: '宝くじ',
-      romaji: 'takarakuji',
-      meaning: { en: 'lottery', vi: 'vé số, xổ số' },
-      ruby: [
-        { base: '宝', reading: 'たから' },
-        { base: 'く', reading: 'く' },
-        { base: 'じ', reading: 'じ' }
-      ]
+      meaning: { en: 'lottery', vi: 'vé số, xổ số' }
     },
     {
-      kana: 'あたります',
+      word: '{当|あ}たります',
       partOfSpeech: 'verb',
-      kanji: '当たります',
-      romaji: 'atarimasu',
-      meaning: { en: 'to win [宝くじが～: the lottery]', vi: 'trúng [宝くじが～: xổ số]' },
-      ruby: [{ base: '当', reading: 'あ' }]
+      meaning: { en: 'to win [宝くじが～: the lottery]', vi: 'trúng [宝くじが～: xổ số]' }
     },
     {
-      kana: 'けんこう',
+      word: '{健|けん}{康|こう}',
       partOfSpeech: 'noun',
-      kanji: '健康',
-      romaji: 'kenkō',
-      meaning: { en: 'health', vi: 'sức khỏe' },
-      ruby: [
-        { base: '健', reading: 'けん' },
-        { base: '康', reading: 'こう' }
-      ]
+      meaning: { en: 'health', vi: 'sức khỏe' }
     },
     {
-      kana: 'れんあい',
+      word: '{恋|れん}{愛|あい}',
       partOfSpeech: 'noun',
-      kanji: '恋愛',
-      romaji: 'renai',
-      meaning: { en: 'love, romance', vi: 'tình yêu' },
-      ruby: [
-        { base: '恋', reading: 'れん' },
-        { base: '愛', reading: 'あい' }
-      ]
+      meaning: { en: 'love, romance', vi: 'tình yêu' }
     },
     {
-      kana: 'こいびと',
+      word: '{恋|こい}{人|びと}',
       partOfSpeech: 'noun',
-      kanji: '恋人',
-      romaji: 'koibito',
-      meaning: { en: 'boyfriend/girlfriend, lover', vi: 'người yêu' },
-      ruby: [
-        { base: '恋', reading: 'こい' },
-        { base: '人', reading: 'びと' }
-      ]
+      meaning: { en: 'boyfriend/girlfriend, lover', vi: 'người yêu' }
     },
     {
-      kana: 'ラッキーアイテム',
+      word: 'ラッキーアイテム',
       partOfSpeech: 'noun',
-      romaji: 'rakkī aitemu',
       meaning: { en: 'lucky charm item', vi: 'lucky item - vật may mắn (theo bói toán)' }
     },
     {
-      kana: 'いし',
+      word: '{石|いし}',
       partOfSpeech: 'noun',
-      kanji: '石',
-      romaji: 'ishi',
-      meaning: { en: 'stone', vi: 'hòn đá, viên đá' },
-      ruby: [{ base: '石', reading: 'いし' }]
+      meaning: { en: 'stone', vi: 'hòn đá, viên đá' }
     }
   ],
   phrases: [
     {
-      kana: 'それは いけませんね。',
+      word: 'それは いけませんね。',
       partOfSpeech: 'expression',
-      romaji: 'Sore wa ikemasen ne.',
       meaning: { en: 'That is not good.', vi: 'Thế thì thật không tốt.' }
     }
   ],
@@ -515,125 +324,65 @@ export const n4Lesson32: Lesson = {
       lines: [
         {
           speakerId: 'ogawa',
-          jp: 'シュミットさん、元気が ないですね。どう しましたか。',
-          romaji: 'Shumitto-san, genki ga nai desu ne. Dō shimashita ka.',
+          ja: 'シュミットさん、{元|げん}{気|き}が ないですね。どう しましたか。',
           meaning: {
             en: 'Mr. Schmidt, you do not look well. What happened?',
             vi: 'Anh Schmidt, anh có vẻ không khỏe. Anh bị sao?'
-          },
-          ruby: [
-            { base: '元', reading: 'げん' },
-            { base: '気', reading: 'き' }
-          ]
+          }
         },
         {
           speakerId: 'schmidt',
-          jp: 'このごろ 体調が よく ありません。時々 頭が 痛くなったり、胃が 痛くなったり します。',
-          romaji:
-            'Kono goro taichō ga yoku arimasen. Tokidoki atama ga itaku nattari, i ga itaku nattari shimasu.',
+          ja: 'このごろ {体|たい}{調|ちょう}が よく ありません。{時|とき}{々|どき} {頭|あたま}が {痛|いた}くなったり、{胃|い}が {痛|いた}くなったり します。',
           meaning: {
             en: 'Lately I have not been feeling well. Sometimes my head hurts and my stomach hurts.',
             vi: 'Gần đây sức khỏe không tốt. Thỉnh thoảng đau đầu, đau dạ dày.'
-          },
-          ruby: [
-            { base: '体', reading: 'たい' },
-            { base: '調', reading: 'ちょう' },
-            { base: '時', reading: 'とき' },
-            { base: '々', reading: 'どき' },
-            { base: '頭', reading: 'あたま' },
-            { base: '痛', reading: 'いた' },
-            { base: '胃', reading: 'い' },
-            { base: '痛', reading: 'いた' }
-          ]
+          }
         },
         {
           speakerId: 'ogawa',
-          jp: 'それは いけませんね。仕事が 忙しいんですか。',
-          romaji: 'Sore wa ikemasen ne. Shigoto ga isogashii n desu ka.',
+          ja: 'それは いけませんね。{仕|し}{事|ごと}が {忙|いそが}しいんですか。',
           meaning: {
             en: 'That is not good. Is work busy?',
             vi: 'Thế thì không tốt. Công việc bận lắm à?'
-          },
-          ruby: [
-            { base: '仕', reading: 'し' },
-            { base: '事', reading: 'ごと' },
-            { base: '忙', reading: 'いそが' }
-          ]
+          }
         },
         {
           speakerId: 'schmidt',
-          jp: 'はい。残業が 多いんです。',
-          romaji: 'Hai. Zangyō ga ōi n desu.',
-          meaning: { en: 'Yes. I have a lot of overtime.', vi: 'Vâng. Tôi làm thêm giờ nhiều.' },
-          ruby: [
-            { base: '残', reading: 'ざん' },
-            { base: '業', reading: 'ぎょう' },
-            { base: '多', reading: 'おお' }
-          ]
+          ja: 'はい。{残|ざん}{業|ぎょう}が {多|おお}いんです。',
+          meaning: { en: 'Yes. I have a lot of overtime.', vi: 'Vâng. Tôi làm thêm giờ nhiều.' }
         },
         {
           speakerId: 'ogawa',
-          jp: 'ストレスが 原因かも しれませんね。一度 病院で 先生に 診て もらった ほうが いいですよ。',
-          romaji:
-            'Sutoresu ga genin kamoshiremasen ne. Ichido byōin de sensei ni mite moratta hō ga ii desu yo.',
+          ja: 'ストレスが {原|げん}{因|いん}かも しれませんね。{一|いち}{度|ど} {病|びょう}{院|いん}で {先|せん}{生|せい}に {診|み}て もらった ほうが いいですよ。',
           meaning: {
             en: 'Stress might be the cause. You should see a doctor at the hospital once.',
             vi: 'Có lẽ do căng thẳng. Anh nên đi đến bệnh viện khám một lần.'
-          },
-          ruby: [
-            { base: '原', reading: 'げん' },
-            { base: '因', reading: 'いん' },
-            { base: '一', reading: 'いち' },
-            { base: '度', reading: 'ど' },
-            { base: '病', reading: 'びょう' },
-            { base: '院', reading: 'いん' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '診', reading: 'み' }
-          ]
+          }
         },
         {
           speakerId: 'schmidt',
-          jp: 'はい、そう します。',
-          romaji: 'Hai, sō shimasu.',
+          ja: 'はい、そう します。',
           meaning: { en: 'Yes, I will do that.', vi: 'Vâng, chắc phải vậy.' }
         },
         {
           speakerId: 'ogawa',
-          jp: '無理を しない ほうが いいですよ。',
-          romaji: 'Muri o shinai hō ga ii desu yo.',
+          ja: '{無|む}{理|り}を しない ほうが いいですよ。',
           meaning: {
             en: 'You should not overwork yourself.',
             vi: 'Anh không nên làm việc quá sức.'
-          },
-          ruby: [
-            { base: '無', reading: 'む' },
-            { base: '理', reading: 'り' }
-          ]
+          }
         },
         {
           speakerId: 'schmidt',
-          jp: '今 担当している 仕事が 終わったら、休みを 取る つもりです。',
-          romaji: 'Ima tantō shite iru shigoto ga owattara, yasumi o toru tsumori desu.',
+          ja: '{今|いま} {担|たん}{当|とう}している {仕|し}{事|ごと}が {終|お}わったら、{休|やす}みを {取|と}る つもりです。',
           meaning: {
             en: 'After I finish the work I am in charge of now, I plan to take time off.',
             vi: 'Sau khi xong việc đang phụ trách, tôi định xin nghỉ phép.'
-          },
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '担', reading: 'たん' },
-            { base: '当', reading: 'とう' },
-            { base: '仕', reading: 'し' },
-            { base: '事', reading: 'ごと' },
-            { base: '終', reading: 'お' },
-            { base: '休', reading: 'やす' },
-            { base: '取', reading: 'と' }
-          ]
+          }
         },
         {
           speakerId: 'ogawa',
-          jp: 'それが いいですね。',
-          romaji: 'Sore ga ii desu ne.',
+          ja: 'それが いいですね。',
           meaning: { en: 'That would be good.', vi: 'Như thế thì tốt đấy.' }
         }
       ]
@@ -644,19 +393,12 @@ export const n4Lesson32: Lesson = {
       pattern: 'V-た / V-ない + ほうが いいです',
       flashcardSentences: [
         {
-          jp: '早く 寝た ほうが いいですよ。',
-          romaji: 'Hayaku neta hō ga ii desu yo.',
-          meaning: { en: "You'd better go to bed early.", vi: 'Bạn nên đi ngủ sớm.' },
-          ruby: [
-            { base: '早', reading: 'はや' },
-            { base: '寝', reading: 'ね' }
-          ]
+          ja: '{早|はや}く {寝|ね}た ほうが いいですよ。',
+          meaning: { en: "You'd better go to bed early.", vi: 'Bạn nên đi ngủ sớm.' }
         },
         {
-          jp: 'たばこを 吸わない ほうが いいですよ。',
-          romaji: 'Tabako o suwanai hō ga ii desu yo.',
-          meaning: { en: "You'd better not smoke.", vi: 'Bạn không nên hút thuốc.' },
-          ruby: [{ base: '吸', reading: 'す' }]
+          ja: 'たばこを {吸|す}わない ほうが いいですよ。',
+          meaning: { en: "You'd better not smoke.", vi: 'Bạn không nên hút thuốc.' }
         }
       ],
       highlights: ['ほう', 'が', 'いい'],
@@ -667,32 +409,19 @@ export const n4Lesson32: Lesson = {
       },
       examples: [
         {
-          jp: '毎日 運動した ほうが いいです。',
-          romaji: 'Mainichi undō shita hō ga ii desu.',
-          meaning: { en: 'You should exercise every day.', vi: 'Hàng ngày nên vận động.' },
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'にち' },
-            { base: '運', reading: 'うん' },
-            { base: '動', reading: 'どう' }
-          ]
+          ja: '{毎|まい}{日|にち} {運|うん}{動|どう}した ほうが いいです。',
+          meaning: { en: 'You should exercise every day.', vi: 'Hàng ngày nên vận động.' }
         },
         {
-          jp: '熱が あるんです。',
-          romaji: 'Netsu ga aru n desu.',
+          ja: '{熱|ねつ}が あるんです。',
           meaning: { en: 'I have a fever.', vi: 'Tôi bị sốt.' },
-          ruby: [{ base: '熱', reading: 'ねつ' }],
+
           dialogueGroup: 'qa-9-32'
         },
         {
-          jp: 'じゃ、お風呂に 入らない ほうが いいですよ。',
-          romaji: 'Ja, ofuro ni hairanai hō ga ii desu yo.',
+          ja: 'じゃ、お{風|ふ}{呂|ろ}に {入|はい}らない ほうが いいですよ。',
           meaning: { en: 'Then you should not take a bath.', vi: 'Thế thì không nên tắm.' },
-          ruby: [
-            { base: '風', reading: 'ふ' },
-            { base: '呂', reading: 'ろ' },
-            { base: '入', reading: 'はい' }
-          ],
+
           dialogueGroup: 'qa-9-32'
         }
       ]
@@ -701,13 +430,11 @@ export const n4Lesson32: Lesson = {
       pattern: 'Plain form + でしょう',
       flashcardSentences: [
         {
-          jp: 'あしたは 晴れるでしょう。',
-          romaji: 'Ashita wa hareru deshō.',
+          ja: 'あしたは {晴|は}れるでしょう。',
           meaning: {
             en: 'It will probably be sunny tomorrow. (fairly sure, like a forecast)',
             vi: 'Ngày mai có lẽ trời sẽ nắng. (khá chắc chắn, như dự báo thời tiết)'
-          },
-          ruby: [{ base: '晴', reading: 'は' }]
+          }
         }
       ],
       highlights: ['でしょう'],
@@ -718,35 +445,22 @@ export const n4Lesson32: Lesson = {
       },
       examples: [
         {
-          jp: 'あしたは 雪が 降るでしょう。',
-          romaji: 'Ashita wa yuki ga furu deshō.',
-          meaning: { en: 'It will probably snow tomorrow.', vi: 'Ngày mai chắc có tuyết.' },
-          ruby: [
-            { base: '雪', reading: 'ゆき' },
-            { base: '降', reading: 'ふ' }
-          ]
+          ja: 'あしたは {雪|ゆき}が {降|ふ}るでしょう。',
+          meaning: { en: 'It will probably snow tomorrow.', vi: 'Ngày mai chắc có tuyết.' }
         }
       ],
       answers: {
         examples: [
           {
-            jp: 'タワポンさんは 合格するでしょうか。',
-            romaji: 'Tawapon-san wa gōkaku suru deshō ka.',
+            ja: 'タワポンさんは {合|ごう}{格|かく}するでしょうか。',
             meaning: { en: 'Will Mr. Thawaphon pass?', vi: 'Anh Thawaphon có đỗ không?' },
-            ruby: [
-              { base: '合', reading: 'ごう' },
-              { base: '格', reading: 'かく' }
-            ],
+
             dialogueGroup: 'qa-32-2-1'
           },
           {
-            jp: 'ええ、きっと 合格するでしょう。',
-            romaji: 'Ee, kitto gōkaku suru deshō.',
+            ja: 'ええ、きっと {合|ごう}{格|かく}するでしょう。',
             meaning: { en: 'Yes, he will surely pass.', vi: 'Vâng, chắc chắn sẽ đỗ.' },
-            ruby: [
-              { base: '合', reading: 'ごう' },
-              { base: '格', reading: 'かく' }
-            ],
+
             dialogueGroup: 'qa-32-2-1'
           }
         ]
@@ -756,63 +470,41 @@ export const n4Lesson32: Lesson = {
       pattern: 'Plain form + かもしれません',
       flashcardSentences: [
         {
-          jp: '午後は 雨が 降るかも しれません。',
-          romaji: 'Gogo wa ame ga furu kamo shiremasen.',
+          ja: '{午|ご}{後|ご}は {雨|あめ}が {降|ふ}るかも しれません。',
           meaning: {
             en: 'It might rain in the afternoon. (just a possibility)',
             vi: 'Buổi chiều có thể trời sẽ mưa. (chỉ là có khả năng, không chắc)'
-          },
-          ruby: [
-            { base: '午', reading: 'ご' },
-            { base: '後', reading: 'ご' },
-            { base: '雨', reading: 'あめ' },
-            { base: '降', reading: 'ふ' }
-          ]
+          }
         }
       ],
       highlights: ['か', 'も', 'し', 'れ'],
       title: { en: 'Possibility (〜かもしれません)', vi: 'Khả năng (〜かもしれません)' },
       explanation: {
-        en: 'Plain form + かもしれません means "might": the speaker thinks it is possible, but is less sure than with でしょう. With a noun or な-adjective drop だ. For example: 雨かもしれません.',
-        vi: 'Thể thường + かもしれません nghĩa là "có thể", "biết đâu": người nói thấy có khả năng nhưng kém chắc chắn hơn でしょう. Với danh từ và tính từ な thì bỏ だ. Ví dụ: 雨かもしれません.'
+        en: 'Plain form + かもしれません means "might": the speaker thinks it is possible, but is less sure than with でしょう. With a noun or な-adjective drop だ. For example: {雨|あめ}かもしれません.',
+        vi: 'Thể thường + かもしれません nghĩa là "có thể", "biết đâu": người nói thấy có khả năng nhưng kém chắc chắn hơn でしょう. Với danh từ và tính từ な thì bỏ だ. Ví dụ: {雨|あめ}かもしれません.'
       },
-      explanationRuby: [{ base: '雨', reading: 'あめ' }],
+
       examples: [
         {
-          jp: '約束の 時間に 間に 合わないかも しれません。',
-          romaji: 'Yakusoku no jikan ni ma ni awanai kamo shiremasen.',
+          ja: '{約|やく}{束|そく}の {時|じ}{間|かん}に {間|ま}に {合|あ}わないかも しれません。',
           meaning: {
             en: 'I might not make it in time for the appointment.',
             vi: 'Có thể tôi không kịp giờ hẹn.'
-          },
-          ruby: [
-            { base: '約', reading: 'やく' },
-            { base: '束', reading: 'そく' },
-            { base: '時', reading: 'じ' },
-            { base: '間', reading: 'かん' },
-            { base: '間', reading: 'ま' },
-            { base: '合', reading: 'あ' }
-          ]
+          }
         },
         {
-          jp: 'エンジンの 音が おかしいんですが。',
-          romaji: 'Enjin no oto ga okashii n desu ga.',
+          ja: 'エンジンの {音|おと}が おかしいんですが。',
           meaning: { en: 'The engine sounds strange.', vi: 'Tiếng động cơ lạ quá.' },
-          ruby: [{ base: '音', reading: 'おと' }],
+
           dialogueGroup: 'qa-7-32'
         },
         {
-          jp: '故障かも しれません。ちょっと 調べましょう。',
-          romaji: 'Koshō kamo shiremasen. Chotto shirabemashō.',
+          ja: '{故|こ}{障|しょう}かも しれません。ちょっと {調|しら}べましょう。',
           meaning: {
             en: 'It might be broken. Let me check.',
             vi: 'Có thể hỏng rồi. Để tôi xem thử.'
           },
-          ruby: [
-            { base: '故', reading: 'こ' },
-            { base: '障', reading: 'しょう' },
-            { base: '調', reading: 'しら' }
-          ],
+
           dialogueGroup: 'qa-7-32'
         }
       ]
@@ -821,44 +513,31 @@ export const n4Lesson32: Lesson = {
       pattern: 'V-ます + ましょう',
       flashcardSentences: [
         {
-          jp: 'じゃ、私が 調べましょう。',
-          romaji: 'Ja, watashi ga shirabemashō.',
+          ja: 'じゃ、{私|わたし}が {調|しら}べましょう。',
           meaning: {
             en: "Then I'll look it up. (deciding to do it, not offering)",
             vi: 'Vậy để tôi tra cho. (quyết định sẽ làm, không hỏi ý)'
-          },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '調', reading: 'しら' }
-          ]
+          }
         }
       ],
       highlights: ['ましょう'],
       title: { en: 'Let us do (〜ましょう)', vi: 'Hãy làm (〜ましょう)' },
       explanation: {
-        en: 'V-ます + ましょう states the speaker will do something (more decisive than 〜ましょうか). For example: ちょっと 調べましょう.',
-        vi: 'Gốc ます + ましょう còn dùng khi người nói tự nhận sẽ làm việc gì đó, dứt khoát hơn 〜ましょうか. Ví dụ: ちょっと 調べましょう.'
+        en: 'V-ます + ましょう states the speaker will do something (more decisive than 〜ましょうか). For example: ちょっと {調|しら}べましょう.',
+        vi: 'Gốc ます + ましょう còn dùng khi người nói tự nhận sẽ làm việc gì đó, dứt khoát hơn 〜ましょうか. Ví dụ: ちょっと {調|しら}べましょう.'
       },
-      explanationRuby: [{ base: '調', reading: 'しら' }],
+
       examples: []
     },
     {
       pattern: 'Quantifier + で',
       flashcardSentences: [
         {
-          jp: 'この 仕事は 1時間で 終わります。',
-          romaji: 'Kono shigoto wa ichijikan de owarimasu.',
+          ja: 'この {仕|し}{事|ごと}は 1{時|じ}{間|かん}で {終|お}わります。',
           meaning: {
             en: 'This work will be done in an hour.',
             vi: 'Công việc này một tiếng là xong.'
-          },
-          ruby: [
-            { base: '仕', reading: 'し' },
-            { base: '事', reading: 'ごと' },
-            { base: '時', reading: 'じ' },
-            { base: '間', reading: 'かん' },
-            { base: '終', reading: 'お' }
-          ]
+          }
         }
       ],
       highlights: ['で'],
@@ -869,17 +548,11 @@ export const n4Lesson32: Lesson = {
       },
       examples: [
         {
-          jp: '駅まで 30分で 行けますか。',
-          romaji: 'Eki made sanjuppun de ikemasu ka.',
+          ja: '{駅|えき}まで 30{分|ぷん}で {行|い}けますか。',
           meaning: {
             en: 'Can we get to the station in 30 minutes?',
             vi: '30 phút có tới ga được không?'
-          },
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '分', reading: 'ぷん' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         }
       ]
     },
@@ -887,38 +560,21 @@ export const n4Lesson32: Lesson = {
       pattern: 'なにか + Adj + こと',
       flashcardSentences: [
         {
-          jp: '何か 楽しい ことが ありましたか。',
-          romaji: 'Nanika tanoshii koto ga arimashita ka.',
-          meaning: { en: 'Did something fun happen?', vi: 'Có chuyện gì vui à?' },
-          ruby: [
-            { base: '何', reading: 'なに' },
-            { base: '楽', reading: 'たの' }
-          ]
+          ja: '{何|なに}か {楽|たの}しい ことが ありましたか。',
+          meaning: { en: 'Did something fun happen?', vi: 'Có chuyện gì vui à?' }
         }
       ],
       highlights: ['なに', 'か', 'こと'],
       title: { en: 'Something + adjective + こと', vi: 'なにか + tính từ + こと' },
       explanation: {
-        en: 'Use 何か + adjective + こと (not 心配な 何か). Similar: 何か ～もの, どこか ～ところ.',
-        vi: 'Dùng 何か + tính từ + こと (không nói 心配な 何か). Tương tự: 何か ～もの, どこか ～ところ.'
+        en: 'Use {何|なに}か + adjective + こと (not {心|しん}{配|ぱい}な {何|なに}か). Similar: {何|なに}か ～もの, どこか ～ところ.',
+        vi: 'Dùng {何|なに}か + tính từ + こと (không nói {心|しん}{配|ぱい}な {何|なに}か). Tương tự: {何|なに}か ～もの, どこか ～ところ.'
       },
-      explanationRuby: [
-        { base: '何', reading: 'なに' },
-        { base: '心', reading: 'しん' },
-        { base: '配', reading: 'ぱい' },
-        { base: '何', reading: 'なに' },
-        { base: '何', reading: 'なに' }
-      ],
+
       examples: [
         {
-          jp: '何か 心配な ことが あるんですか。',
-          romaji: 'Nanika shinpai na koto ga aru n desu ka.',
-          meaning: { en: 'Is something worrying you?', vi: 'Anh/chị có gì lo lắng à?' },
-          ruby: [
-            { base: '何', reading: 'なに' },
-            { base: '心', reading: 'しん' },
-            { base: '配', reading: 'ぱい' }
-          ]
+          ja: '{何|なに}か {心|しん}{配|ぱい}な ことが あるんですか。',
+          meaning: { en: 'Is something worrying you?', vi: 'Anh/chị có gì lo lắng à?' }
         }
       ]
     }
@@ -927,99 +583,50 @@ export const n4Lesson32: Lesson = {
     {
       id: 'reading-lesson32-horoscope',
       title: { en: 'This week horoscope', vi: 'Bói sao tuần này' },
-      titleJp: '今週の 星占い',
-      titleRuby: [
-        { base: '今', reading: 'こん' },
-        { base: '週', reading: 'しゅう' },
-        { base: '星', reading: 'ほし' },
-        { base: '占', reading: 'うらな' }
-      ],
+      titleJa: '{今|こん}{週|しゅう}の {星|ほし}{占|うらな}い',
+
       lines: [
         {
-          jp: '今週の 牡牛座は 働きすぎに 注意です。',
-          romaji: 'Konshū no Oushiza wa hatarakisugi ni chūi desu.',
+          ja: '{今|こん}{週|しゅう}の {牡|おう}{牛|し}{座|ざ}は {働|はたら}きすぎに {注|ちゅう}{意|い}です。',
           meaning: {
             en: 'This week Taurus should watch out for overworking.',
             vi: 'Tuần này cung Kim Ngưu cần chú ý làm việc quá sức.'
-          },
-          ruby: [
-            { base: '今', reading: 'こん' },
-            { base: '週', reading: 'しゅう' },
-            { base: '牡', reading: 'おう' },
-            { base: '牛', reading: 'し' },
-            { base: '座', reading: 'ざ' },
-            { base: '働', reading: 'はたら' },
-            { base: '注', reading: 'ちゅう' },
-            { base: '意', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '健康運は 普通ですが、恋愛運は いいかも しれません。ラッキーアイテムは 石です。',
-          romaji:
-            'Kenkō-un wa futsū desu ga, renai-un wa ii kamo shiremasen. Rakkī aitemu wa ishi desu.',
+          ja: '{健|けん}{康|こう}{運|うん}は {普|ふ}{通|つう}ですが、{恋|れん}{愛|あい}{運|うん}は いいかも しれません。ラッキーアイテムは {石|いし}です。',
           meaning: {
             en: 'Health luck is average, but romance luck might be good. The lucky item is a stone.',
             vi: 'Vận sức khỏe bình thường, vận tình yêu có thể tốt. Vật may mắn là hòn đá.'
-          },
-          ruby: [
-            { base: '健', reading: 'けん' },
-            { base: '康', reading: 'こう' },
-            { base: '運', reading: 'うん' },
-            { base: '普', reading: 'ふ' },
-            { base: '通', reading: 'つう' },
-            { base: '恋', reading: 'れん' },
-            { base: '愛', reading: 'あい' },
-            { base: '運', reading: 'うん' },
-            { base: '石', reading: 'いし' }
-          ]
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'What should Taurus watch out for?', vi: 'Kim Ngưu cần chú ý gì?' },
-          jp: '牡牛座は 何に 注意ですか。',
-          ruby: [
-            { base: '牡', reading: 'おう' },
-            { base: '牛', reading: 'し' },
-            { base: '座', reading: 'ざ' },
-            { base: '何', reading: 'なに' },
-            { base: '注', reading: 'ちゅう' },
-            { base: '意', reading: 'い' }
-          ],
+          ja: '{牡|おう}{牛|し}{座|ざ}は {何|なに}に {注|ちゅう}{意|い}ですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Overworking', vi: 'Làm việc quá sức' },
-              jp: '働きすぎ',
-              ruby: [{ base: '働', reading: 'はたら' }]
+              ja: '{働|はたら}きすぎ'
             },
             {
               id: 'b',
               label: { en: 'Buying lottery tickets', vi: 'Mua vé số' },
-              jp: '宝くじ',
-              ruby: [{ base: '宝', reading: 'たから' }]
+              ja: '{宝|たから}くじ'
             },
             {
               id: 'c',
               label: { en: 'Traveling abroad', vi: 'Du lịch nước ngoài' },
-              jp: '海外旅行',
-              ruby: [
-                { base: '海', reading: 'かい' },
-                { base: '外', reading: 'がい' },
-                { base: '旅', reading: 'りょ' },
-                { base: '行', reading: 'こう' }
-              ]
+              ja: '{海|かい}{外|がい}{旅|りょ}{行|こう}'
             },
             {
               id: 'd',
               label: { en: 'Skipping meals', vi: 'Bỏ bữa' },
-              jp: '食事を 抜く',
-              ruby: [
-                { base: '食', reading: 'しょく' },
-                { base: '事', reading: 'じ' },
-                { base: '抜', reading: 'ぬ' }
-              ]
+              ja: '{食|しょく}{事|じ}を {抜|ぬ}く'
             }
           ],
           correctId: 'a'
@@ -1032,42 +639,28 @@ export const n4Lesson32: Lesson = {
       kind: 'list',
       title: { en: 'Weather forecast terms', vi: 'Thuật ngữ dự báo thời tiết' },
       introTerm: {
-        jp: '天気予報',
-        ruby: [
-          { base: '天', reading: 'てん' },
-          { base: '気', reading: 'き' },
-          { base: '予', reading: 'よ' },
-          { base: '報', reading: 'ほう' }
-        ]
+        ja: '{天|てん}{気|き}{予|よ}{報|ほう}'
       },
       layout: 'stacked',
       rows: [
         {
-          jp: '晴れ',
-          ruby: [{ base: '晴', reading: 'は' }],
+          ja: '{晴|は}れ',
+
           meaning: { en: 'clear, sunny', vi: 'nắng, quang' }
         },
         {
-          jp: '曇り',
-          ruby: [{ base: '曇', reading: 'くも' }],
+          ja: '{曇|くも}り',
+
           meaning: { en: 'cloudy', vi: 'có mây' }
         },
         {
-          jp: '降水確率',
-          ruby: [
-            { base: '降', reading: 'こう' },
-            { base: '水', reading: 'すい' },
-            { base: '確', reading: 'かく' },
-            { base: '率', reading: 'りつ' }
-          ],
+          ja: '{降|こう}{水|すい}{確|かく}{率|りつ}',
+
           meaning: { en: 'probability of precipitation', vi: 'xác suất mưa' }
         },
         {
-          jp: '台風',
-          ruby: [
-            { base: '台', reading: 'たい' },
-            { base: '風', reading: 'ふう' }
-          ],
+          ja: '{台|たい}{風|ふう}',
+
           meaning: { en: 'typhoon', vi: 'bão' }
         }
       ]
@@ -1078,9 +671,8 @@ export const n4Lesson32: Lesson = {
       includeInQuiz: false,
       items: [
         {
-          kana: 'ヨーロッパ',
+          word: 'ヨーロッパ',
           partOfSpeech: 'noun',
-          romaji: 'Yōroppa',
           meaning: { en: 'Europe', vi: 'Europe - châu Âu' }
         }
       ]

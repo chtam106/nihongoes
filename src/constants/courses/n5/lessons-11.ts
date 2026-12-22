@@ -14,493 +14,307 @@ export const n5Lesson11: Lesson = {
   },
   vocab: [
     {
-      kana: 'います',
+      word: 'います',
       partOfSpeech: 'verb',
-      romaji: 'imasu',
       meaning: {
         en: 'to be (people); to live (e.g. 日本に います)',
         vi: 'có (người); sống, ở (vd. 日本に います)'
       }
     },
     {
-      kana: 'かかります',
+      word: 'かかります',
       partOfSpeech: 'verb',
-      romaji: 'kakarimasu',
       meaning: { en: 'to take (time or money)', vi: 'mất, tốn (thời gian, tiền)' }
     },
     {
-      kana: 'やすみます',
+      word: '{休|やす}みます',
       partOfSpeech: 'verb',
-      kanji: '休みます',
-      romaji: 'yasumimasu',
       meaning: {
         en: 'to take time off (~会社を 休みます)',
         vi: 'nghỉ (~会社を 休みます: nghỉ làm)'
-      },
-      ruby: [{ base: '休', reading: 'やす' }]
+      }
     },
     {
-      kana: 'ひとつ',
+      word: '{一|ひと}つ',
       partOfSpeech: 'suffix',
-      kanji: '一つ',
-      romaji: 'hitotsu',
-      meaning: { en: 'one (general counter)', vi: 'một cái' },
-      ruby: [{ base: '一', reading: 'ひと' }]
+      meaning: { en: 'one (general counter)', vi: 'một cái' }
     },
     {
-      kana: 'ふたつ',
+      word: '{二|ふた}つ',
       partOfSpeech: 'suffix',
-      kanji: '二つ',
-      romaji: 'futatsu',
-      meaning: { en: 'two (general counter)', vi: 'hai cái' },
-      ruby: [{ base: '二', reading: 'ふた' }]
+      meaning: { en: 'two (general counter)', vi: 'hai cái' }
     },
     {
-      kana: 'みっつ',
+      word: '{三|みっ}つ',
       partOfSpeech: 'suffix',
-      kanji: '三つ',
-      romaji: 'mittsu',
-      meaning: { en: 'three (general counter)', vi: 'ba cái' },
-      ruby: [{ base: '三', reading: 'みっ' }]
+      meaning: { en: 'three (general counter)', vi: 'ba cái' }
     },
     {
-      kana: 'よっつ',
+      word: '{四|よっ}つ',
       partOfSpeech: 'suffix',
-      kanji: '四つ',
-      romaji: 'yottsu',
-      meaning: { en: 'four (general counter)', vi: 'bốn cái' },
-      ruby: [{ base: '四', reading: 'よっ' }]
+      meaning: { en: 'four (general counter)', vi: 'bốn cái' }
     },
     {
-      kana: 'いつつ',
+      word: '{五|いつ}つ',
       partOfSpeech: 'suffix',
-      kanji: '五つ',
-      romaji: 'itsutsu',
-      meaning: { en: 'five (general counter)', vi: 'năm cái' },
-      ruby: [{ base: '五', reading: 'いつ' }]
+      meaning: { en: 'five (general counter)', vi: 'năm cái' }
     },
     {
-      kana: 'むっつ',
+      word: '{六|むっ}つ',
       partOfSpeech: 'suffix',
-      kanji: '六つ',
-      romaji: 'muttsu',
-      meaning: { en: 'six (general counter)', vi: 'sáu cái' },
-      ruby: [{ base: '六', reading: 'むっ' }]
+      meaning: { en: 'six (general counter)', vi: 'sáu cái' }
     },
     {
-      kana: 'ななつ',
+      word: '{七|なな}つ',
       partOfSpeech: 'suffix',
-      kanji: '七つ',
-      romaji: 'nanatsu',
-      meaning: { en: 'seven (general counter)', vi: 'bảy cái' },
-      ruby: [{ base: '七', reading: 'なな' }]
+      meaning: { en: 'seven (general counter)', vi: 'bảy cái' }
     },
     {
-      kana: 'やっつ',
+      word: '{八|やっ}つ',
       partOfSpeech: 'suffix',
-      kanji: '八つ',
-      romaji: 'yattsu',
-      meaning: { en: 'eight (general counter)', vi: 'tám cái' },
-      ruby: [{ base: '八', reading: 'やっ' }]
+      meaning: { en: 'eight (general counter)', vi: 'tám cái' }
     },
     {
-      kana: 'ここのつ',
+      word: '{九|ここの}つ',
       partOfSpeech: 'suffix',
-      kanji: '九つ',
-      romaji: 'kokonotsu',
-      meaning: { en: 'nine (general counter)', vi: 'chín cái' },
-      ruby: [{ base: '九', reading: 'ここの' }]
+      meaning: { en: 'nine (general counter)', vi: 'chín cái' }
     },
     {
-      kana: 'とお',
+      word: '{十|とお}',
       partOfSpeech: 'suffix',
-      kanji: '十',
-      romaji: 'tō',
-      meaning: { en: 'ten (general counter)', vi: 'mười cái' },
-      ruby: [{ base: '十', reading: 'とお' }]
+      meaning: { en: 'ten (general counter)', vi: 'mười cái' }
     },
     {
-      kana: 'いくつ',
+      word: 'いくつ',
       partOfSpeech: 'suffix',
-      romaji: 'ikutsu',
       meaning: { en: 'how many (general counter)', vi: 'mấy cái, bao nhiêu cái' }
     },
     {
-      kana: 'ひとり',
+      word: '{一|ひと}{人|り}',
       partOfSpeech: 'suffix',
-      kanji: '一人',
-      romaji: 'hitori',
-      meaning: { en: 'one person', vi: 'một người' },
-      ruby: [
-        { base: '一', reading: 'ひと' },
-        { base: '人', reading: 'り' }
-      ]
+      meaning: { en: 'one person', vi: 'một người' }
     },
     {
-      kana: 'ふたり',
+      word: '{二|ふた}{人|り}',
       partOfSpeech: 'suffix',
-      kanji: '二人',
-      romaji: 'futari',
-      meaning: { en: 'two people', vi: 'hai người' },
-      ruby: [
-        { base: '二', reading: 'ふた' },
-        { base: '人', reading: 'り' }
-      ]
+      meaning: { en: 'two people', vi: 'hai người' }
     },
     {
-      kana: '～にん',
+      word: '～{人|にん}',
       partOfSpeech: 'suffix',
-      kanji: '～人',
-      romaji: '~nin',
-      meaning: { en: 'counter for people', vi: 'đơn vị đếm người' },
-      ruby: [{ base: '人', reading: 'にん' }]
+      meaning: { en: 'counter for people', vi: 'đơn vị đếm người' }
     },
     {
-      kana: '～だい',
+      word: '～{台|だい}',
       partOfSpeech: 'suffix',
-      kanji: '～台',
-      romaji: '~dai',
-      meaning: { en: 'counter for machines, vehicles', vi: 'đơn vị đếm máy móc, xe cộ' },
-      ruby: [{ base: '台', reading: 'だい' }]
+      meaning: { en: 'counter for machines, vehicles', vi: 'đơn vị đếm máy móc, xe cộ' }
     },
     {
-      kana: '～まい',
+      word: '～{枚|まい}',
       partOfSpeech: 'suffix',
-      kanji: '～枚',
-      romaji: '~mai',
-      meaning: { en: 'counter for flat objects', vi: 'đơn vị đếm vật mỏng (giấy, tem)' },
-      ruby: [{ base: '枚', reading: 'まい' }]
+      meaning: { en: 'counter for flat objects', vi: 'đơn vị đếm vật mỏng (giấy, tem)' }
     },
     {
-      kana: '～かい',
+      word: '～{回|かい}',
       partOfSpeech: 'suffix',
-      kanji: '～回',
-      romaji: '~kai',
-      meaning: { en: 'counter for times, occurrences', vi: 'đơn vị đếm số lần' },
-      ruby: [{ base: '回', reading: 'かい' }]
+      meaning: { en: 'counter for times, occurrences', vi: 'đơn vị đếm số lần' }
     },
     {
-      kana: 'りんご',
+      word: 'りんご',
       partOfSpeech: 'noun',
-      romaji: 'ringo',
       meaning: { en: 'apple', vi: 'quả táo' }
     },
     {
-      kana: 'みかん',
+      word: 'みかん',
       partOfSpeech: 'noun',
-      romaji: 'mikan',
       meaning: { en: 'mandarin orange', vi: 'quả quýt' }
     },
     {
-      kana: 'サンドイッチ',
+      word: 'サンドイッチ',
       partOfSpeech: 'noun',
-      romaji: 'sandoitchi',
       meaning: { en: 'sandwich', vi: 'bánh sandwich' }
     },
     {
-      kana: 'カレー[ライス]',
+      word: 'カレー[ライス]',
       partOfSpeech: 'noun',
-      romaji: 'karē [raisu]',
       meaning: { en: 'curry [rice]', vi: 'cà ri [cơm]' }
     },
     {
-      kana: 'アイスクリーム',
+      word: 'アイスクリーム',
       partOfSpeech: 'noun',
-      romaji: 'aisukurīmu',
       meaning: { en: 'ice cream', vi: 'ice cream - kem' }
     },
     {
-      kana: 'きって',
+      word: '{切|きっ}{手|て}',
       partOfSpeech: 'noun',
-      kanji: '切手',
-      romaji: 'kitte',
-      meaning: { en: 'postage stamp', vi: 'tem thư' },
-      ruby: [
-        { base: '切', reading: 'きっ' },
-        { base: '手', reading: 'て' }
-      ]
+      meaning: { en: 'postage stamp', vi: 'tem thư' }
     },
     {
-      kana: 'はがき',
+      word: 'はがき',
       partOfSpeech: 'noun',
-      romaji: 'hagaki',
       meaning: { en: 'postcard', vi: 'bưu thiếp' }
     },
     {
-      kana: 'ふうとう',
+      word: '{封|ふう}{筒|とう}',
       partOfSpeech: 'noun',
-      kanji: '封筒',
-      romaji: 'fūtō',
-      meaning: { en: 'envelope', vi: 'phong bì' },
-      ruby: [
-        { base: '封', reading: 'ふう' },
-        { base: '筒', reading: 'とう' }
-      ]
+      meaning: { en: 'envelope', vi: 'phong bì' }
     },
     {
-      kana: 'りょうしん',
+      word: '{両|りょう}{親|しん}',
       partOfSpeech: 'noun',
-      kanji: '両親',
-      romaji: 'ryōshin',
-      meaning: { en: 'parents', vi: 'bố mẹ' },
-      ruby: [
-        { base: '両', reading: 'りょう' },
-        { base: '親', reading: 'しん' }
-      ]
+      meaning: { en: 'parents', vi: 'bố mẹ' }
     },
     {
-      kana: 'きょうだい',
+      word: '{兄|きょう}{弟|だい}',
       partOfSpeech: 'noun',
-      kanji: '兄弟',
-      romaji: 'kyōdai',
-      meaning: { en: 'siblings', vi: 'anh chị em' },
-      ruby: [
-        { base: '兄', reading: 'きょう' },
-        { base: '弟', reading: 'だい' }
-      ]
+      meaning: { en: 'siblings', vi: 'anh chị em' }
     },
     {
-      kana: 'あに',
+      word: '{兄|あに}',
       partOfSpeech: 'noun',
-      kanji: '兄',
-      romaji: 'ani',
-      meaning: { en: 'my older brother', vi: 'anh trai (của tôi)' },
-      ruby: [{ base: '兄', reading: 'あに' }]
+      meaning: { en: 'my older brother', vi: 'anh trai (của tôi)' }
     },
     {
-      kana: 'おにいさん',
+      word: 'お{兄|にい}さん',
       partOfSpeech: 'noun',
-      kanji: 'お兄さん',
-      romaji: 'onīsan',
-      meaning: { en: "someone else's older brother", vi: 'anh trai (của người khác)' },
-      ruby: [{ base: '兄', reading: 'にい' }]
+      meaning: { en: "someone else's older brother", vi: 'anh trai (của người khác)' }
     },
     {
-      kana: 'あね',
+      word: '{姉|あね}',
       partOfSpeech: 'noun',
-      kanji: '姉',
-      romaji: 'ane',
-      meaning: { en: 'my older sister', vi: 'chị gái (của tôi)' },
-      ruby: [{ base: '姉', reading: 'あね' }]
+      meaning: { en: 'my older sister', vi: 'chị gái (của tôi)' }
     },
     {
-      kana: 'おねえさん',
+      word: 'お{姉|ねえ}さん',
       partOfSpeech: 'noun',
-      kanji: 'お姉さん',
-      romaji: 'onēsan',
-      meaning: { en: "someone else's older sister", vi: 'chị gái (của người khác)' },
-      ruby: [{ base: '姉', reading: 'ねえ' }]
+      meaning: { en: "someone else's older sister", vi: 'chị gái (của người khác)' }
     },
     {
-      kana: 'おとうと',
+      word: '{弟|おとうと}',
       partOfSpeech: 'noun',
-      kanji: '弟',
-      romaji: 'otōto',
-      meaning: { en: 'my younger brother', vi: 'em trai (của tôi)' },
-      ruby: [{ base: '弟', reading: 'おとうと' }]
+      meaning: { en: 'my younger brother', vi: 'em trai (của tôi)' }
     },
     {
-      kana: 'おとうとさん',
+      word: '{弟|おとうと}さん',
       partOfSpeech: 'noun',
-      kanji: '弟さん',
-      romaji: 'otōtosan',
-      meaning: { en: "someone else's younger brother", vi: 'em trai (của người khác)' },
-      ruby: [{ base: '弟', reading: 'おとうと' }]
+      meaning: { en: "someone else's younger brother", vi: 'em trai (của người khác)' }
     },
     {
-      kana: 'いもうと',
+      word: '{妹|いもうと}',
       partOfSpeech: 'noun',
-      kanji: '妹',
-      romaji: 'imōto',
-      meaning: { en: 'my younger sister', vi: 'em gái (của tôi)' },
-      ruby: [{ base: '妹', reading: 'いもうと' }]
+      meaning: { en: 'my younger sister', vi: 'em gái (của tôi)' }
     },
     {
-      kana: 'いもうとさん',
+      word: '{妹|いもうと}さん',
       partOfSpeech: 'noun',
-      kanji: '妹さん',
-      romaji: 'imōtosan',
-      meaning: { en: "someone else's younger sister", vi: 'em gái (của người khác)' },
-      ruby: [{ base: '妹', reading: 'いもうと' }]
+      meaning: { en: "someone else's younger sister", vi: 'em gái (của người khác)' }
     },
     {
-      kana: 'がいこく',
+      word: '{外|がい}{国|こく}',
       partOfSpeech: 'noun',
-      kanji: '外国',
-      romaji: 'gaikoku',
-      meaning: { en: 'foreign country', vi: 'nước ngoài' },
-      ruby: [
-        { base: '外', reading: 'がい' },
-        { base: '国', reading: 'こく' }
-      ]
+      meaning: { en: 'foreign country', vi: 'nước ngoài' }
     },
     {
-      kana: 'りゅうがくせい',
+      word: '{留|りゅう}{学|がく}{生|せい}',
       partOfSpeech: 'noun',
-      kanji: '留学生',
-      romaji: 'ryūgakusei',
-      meaning: { en: 'international student', vi: 'du học sinh' },
-      ruby: [
-        { base: '留', reading: 'りゅう' },
-        { base: '学', reading: 'がく' },
-        { base: '生', reading: 'せい' }
-      ]
+      meaning: { en: 'international student', vi: 'du học sinh' }
     },
     {
-      kana: 'クラス',
+      word: 'クラス',
       partOfSpeech: 'noun',
-      romaji: 'kurasu',
       meaning: { en: 'class', vi: 'class - lớp học' }
     },
     {
-      kana: '～じかん',
+      word: '～{時|じ}{間|かん}',
       partOfSpeech: 'suffix',
-      kanji: '～時間',
-      romaji: '~jikan',
-      meaning: { en: 'counter for hours (duration)', vi: 'đơn vị đếm số giờ' },
-      ruby: [
-        { base: '時', reading: 'じ' },
-        { base: '間', reading: 'かん' }
-      ]
+      meaning: { en: 'counter for hours (duration)', vi: 'đơn vị đếm số giờ' }
     },
     {
-      kana: '～しゅうかん',
+      word: '～{週|しゅう}{間|かん}',
       partOfSpeech: 'suffix',
-      kanji: '～週間',
-      romaji: '~shūkan',
-      meaning: { en: 'counter for weeks', vi: 'đơn vị đếm số tuần' },
-      ruby: [
-        { base: '週', reading: 'しゅう' },
-        { base: '間', reading: 'かん' }
-      ]
+      meaning: { en: 'counter for weeks', vi: 'đơn vị đếm số tuần' }
     },
     {
-      kana: '～かげつ',
+      word: '～か{月|げつ}',
       partOfSpeech: 'suffix',
-      kanji: '～か月',
-      romaji: '~kagetsu',
-      meaning: { en: 'counter for months', vi: 'đơn vị đếm số tháng' },
-      ruby: [{ base: '月', reading: 'げつ' }]
+      meaning: { en: 'counter for months', vi: 'đơn vị đếm số tháng' }
     },
     {
-      kana: '～ねん',
+      word: '～{年|ねん}',
       partOfSpeech: 'suffix',
-      kanji: '～年',
-      romaji: '~nen',
-      meaning: { en: 'counter for years', vi: 'đơn vị đếm số năm' },
-      ruby: [{ base: '年', reading: 'ねん' }]
+      meaning: { en: 'counter for years', vi: 'đơn vị đếm số năm' }
     },
     {
-      kana: '～ぐらい',
+      word: '～ぐらい',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
-      romaji: '~gurai',
       meaning: { en: 'about ~, approximately', vi: 'khoảng ~' }
     },
     {
-      kana: 'どのくらい',
+      word: 'どのくらい',
       partOfSpeech: 'adverb',
-      romaji: 'dono kurai',
       meaning: { en: 'how long; how much', vi: 'bao lâu; bao nhiêu' }
     },
     {
-      kana: 'ぜんぶで',
+      word: '{全|ぜん}{部|ぶ}で',
       partOfSpeech: 'adverb',
-      kanji: '全部で',
-      romaji: 'zenbu de',
-      meaning: { en: 'in total', vi: 'tổng cộng' },
-      ruby: [
-        { base: '全', reading: 'ぜん' },
-        { base: '部', reading: 'ぶ' }
-      ]
+      meaning: { en: 'in total', vi: 'tổng cộng' }
     },
     {
-      kana: 'みんな',
+      word: 'みんな',
       partOfSpeech: 'pronoun',
-      romaji: 'minna',
       meaning: { en: 'everyone; all', vi: 'tất cả, mọi người' }
     },
     {
-      kana: '～だけ',
+      word: '～だけ',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
-      romaji: '~dake',
       meaning: { en: 'only ~', vi: 'chỉ ~' }
     },
     {
-      kana: 'ふなびん',
+      word: '{船|ふな}{便|びん}',
       partOfSpeech: 'noun',
-      kanji: '船便',
-      romaji: 'funabin',
-      meaning: { en: 'surface mail (by sea)', vi: 'thư đường biển' },
-      ruby: [
-        { base: '船', reading: 'ふな' },
-        { base: '便', reading: 'びん' }
-      ]
+      meaning: { en: 'surface mail (by sea)', vi: 'thư đường biển' }
     },
     {
-      kana: 'こうくうびん',
+      word: '{航|こう}{空|くう}{便|びん}',
       partOfSpeech: 'noun',
-      kanji: '航空便',
-      romaji: 'kōkūbin',
-      meaning: { en: 'airmail', vi: 'thư đường hàng không' },
-      ruby: [
-        { base: '航', reading: 'こう' },
-        { base: '空', reading: 'くう' },
-        { base: '便', reading: 'びん' }
-      ]
+      meaning: { en: 'airmail', vi: 'thư đường hàng không' }
     }
   ],
   phrases: [
     {
-      kana: 'かしこまりました。',
+      word: 'かしこまりました。',
       partOfSpeech: 'expression',
-      romaji: 'Kashikomarimashita.',
       meaning: {
         en: 'Certainly. / Understood (very formal, accepting a request and confirming you will carry it out).',
         vi: 'Vâng, tôi đã rõ ạ. (Cách nói rất trang trọng, nhận lời và sẽ làm theo yêu cầu.)'
       }
     },
     {
-      kana: 'いい おてんきですね。',
+      word: 'いい お{天|てん}{気|き}ですね。',
       partOfSpeech: 'expression',
-      kanji: 'いい お天気ですね。',
-      romaji: 'Ii o-tenki desu ne.',
-      meaning: { en: 'Nice weather, is it not?', vi: 'Trời đẹp nhỉ.' },
-      ruby: [
-        { base: '天', reading: 'てん' },
-        { base: '気', reading: 'き' }
-      ]
+      meaning: { en: 'Nice weather, is it not?', vi: 'Trời đẹp nhỉ.' }
     },
     {
-      kana: 'おでかけですか。',
+      word: 'お{出|で}かけですか。',
       partOfSpeech: 'expression',
-      kanji: 'お出かけですか。',
-      romaji: 'O-dekake desu ka.',
-      meaning: { en: 'Are you going out?', vi: 'Anh/Chị đi ra ngoài đấy à?' },
-      ruby: [{ base: '出', reading: 'で' }]
+      meaning: { en: 'Are you going out?', vi: 'Anh/Chị đi ra ngoài đấy à?' }
     },
     {
-      kana: 'ちょっと ～まで。',
+      word: 'ちょっと ～まで。',
       partOfSpeech: 'expression',
-      romaji: 'Chotto ~ made.',
       meaning: { en: 'Just to ~ for a bit.', vi: 'Tôi đi ~ một chút.' }
     },
     {
-      kana: 'いってらっしゃい。',
+      word: '{行|い}ってらっしゃい。',
       partOfSpeech: 'expression',
-      kanji: '行ってらっしゃい。',
-      romaji: 'Itterasshai.',
-      meaning: { en: 'See you. / Take care (to someone leaving).', vi: 'Anh/Chị đi nhé.' },
-      ruby: [{ base: '行', reading: 'い' }]
+      meaning: { en: 'See you. / Take care (to someone leaving).', vi: 'Anh/Chị đi nhé.' }
     },
     {
-      kana: 'いってきます。',
+      word: '{行|い}ってきます。',
       partOfSpeech: 'expression',
-      kanji: '行ってきます。',
-      romaji: 'Itte kimasu.',
-      meaning: { en: 'I am off. / I will be back.', vi: 'Tôi đi đây.' },
-      ruby: [{ base: '行', reading: 'い' }]
+      meaning: { en: 'I am off. / I will be back.', vi: 'Tôi đi đây.' }
     }
   ],
   conversation: [
@@ -514,45 +328,28 @@ export const n5Lesson11: Lesson = {
       lines: [
         {
           speakerId: 'boss',
-          jp: 'きょうは いい お天気ですね。',
-          romaji: 'Kyō wa ii o-tenki desu ne.',
-          meaning: { en: 'Nice weather today, is it not?', vi: 'Hôm nay trời đẹp nhỉ.' },
-          ruby: [
-            { base: '天', reading: 'てん' },
-            { base: '気', reading: 'き' }
-          ]
+          ja: 'きょうは いい お{天|てん}{気|き}ですね。',
+          meaning: { en: 'Nice weather today, is it not?', vi: 'Hôm nay trời đẹp nhỉ.' }
         },
         {
           speakerId: 'boss',
-          jp: 'お出かけですか。',
-          romaji: 'O-dekake desu ka.',
-          meaning: { en: 'Are you going out?', vi: 'Anh đi ra ngoài đấy à?' },
-          ruby: [{ base: '出', reading: 'で' }]
+          ja: 'お{出|で}かけですか。',
+          meaning: { en: 'Are you going out?', vi: 'Anh đi ra ngoài đấy à?' }
         },
         {
           speakerId: 'wang',
-          jp: 'はい、ちょっと ゆうびんきょくまで。',
-          romaji: 'Hai, chotto yūbinkyoku made.',
-          meaning: { en: 'Yes, just to the post office.', vi: 'Vâng, tôi ra bưu điện một chút.' },
-          ruby: [
-            { base: '郵', reading: 'ゆう' },
-            { base: '便', reading: 'びん' },
-            { base: '局', reading: 'きょく' }
-          ]
+          ja: 'はい、ちょっと ゆうびんきょくまで。',
+          meaning: { en: 'Yes, just to the post office.', vi: 'Vâng, tôi ra bưu điện một chút.' }
         },
         {
           speakerId: 'boss',
-          jp: 'そうですか。行ってらっしゃい。',
-          romaji: 'Sō desu ka. Itterasshai.',
-          meaning: { en: 'I see. Take care.', vi: 'Thế à. Anh đi nhé.' },
-          ruby: [{ base: '行', reading: 'いっ' }]
+          ja: 'そうですか。{行|いっ}ってらっしゃい。',
+          meaning: { en: 'I see. Take care.', vi: 'Thế à. Anh đi nhé.' }
         },
         {
           speakerId: 'wang',
-          jp: '行ってきます。',
-          romaji: 'Itte kimasu.',
-          meaning: { en: 'I will be back.', vi: 'Vâng, tôi đi đây.' },
-          ruby: [{ base: '行', reading: 'い' }]
+          ja: '{行|い}ってきます。',
+          meaning: { en: 'I will be back.', vi: 'Vâng, tôi đi đây.' }
         }
       ]
     },
@@ -566,90 +363,50 @@ export const n5Lesson11: Lesson = {
       lines: [
         {
           speakerId: 'wang',
-          jp: 'これを オーストラリアに 送りたいんですが。',
-          romaji: 'Kore o Ōsutoraria ni okuritain desu ga.',
+          ja: 'これを オーストラリアに {送|おく}りたいんですが。',
           meaning: {
             en: 'I would like to send this to Australia.',
             vi: 'Tôi muốn gửi cái này sang Úc.'
-          },
-          ruby: [{ base: '送', reading: 'おく' }]
+          }
         },
         {
           speakerId: 'clerk',
-          jp: '船便と 航空便、どちらに なさいますか。',
-          romaji: 'Funabin to kōkūbin, dochira ni nasaimasu ka.',
+          ja: '{船|ふな}{便|びん}と {航|こう}{空|くう}{便|びん}、どちらに なさいますか。',
           meaning: {
             en: 'Surface mail or airmail?',
             vi: 'Anh gửi đường biển hay đường hàng không?'
-          },
-          ruby: [
-            { base: '船', reading: 'ふな' },
-            { base: '便', reading: 'びん' },
-            { base: '航', reading: 'こう' },
-            { base: '空', reading: 'くう' },
-            { base: '便', reading: 'びん' }
-          ]
+          }
         },
         {
           speakerId: 'wang',
-          jp: '航空便は いくらですか。',
-          romaji: 'Kōkūbin wa ikura desu ka.',
-          meaning: { en: 'How much is airmail?', vi: 'Gửi đường hàng không mất bao nhiêu?' },
-          ruby: [
-            { base: '航', reading: 'こう' },
-            { base: '空', reading: 'くう' },
-            { base: '便', reading: 'びん' }
-          ]
+          ja: '{航|こう}{空|くう}{便|びん}は いくらですか。',
+          meaning: { en: 'How much is airmail?', vi: 'Gửi đường hàng không mất bao nhiêu?' }
         },
         {
           speakerId: 'clerk',
-          jp: '7,600円です。船便は 3,450円です。',
-          romaji: 'Nana-sen roppyaku en desu. Funabin wa san-zen yon-hyaku gojū en desu.',
+          ja: '7,600{円|えん}です。{船|ふな}{便|びん}は 3,450{円|えん}です。',
           meaning: {
             en: '7,600 yen. Surface mail is 3,450 yen.',
             vi: '7.600 yen. Đường biển là 3.450 yen.'
-          },
-          ruby: [
-            { base: '円', reading: 'えん' },
-            { base: '船', reading: 'ふな' },
-            { base: '便', reading: 'びん' },
-            { base: '円', reading: 'えん' }
-          ]
+          }
         },
         {
           speakerId: 'wang',
-          jp: 'どのくらい かかりますか。',
-          romaji: 'Dono kurai kakarimasu ka.',
+          ja: 'どのくらい かかりますか。',
           meaning: { en: 'How long does it take?', vi: 'Mất khoảng bao lâu?' }
         },
         {
           speakerId: 'clerk',
-          jp: '航空便は 7日、船便は 2か月ぐらいです。',
-          romaji: 'Kōkūbin wa nana-nichi, funabin wa ni-kagetsu gurai desu.',
+          ja: '{航|こう}{空|くう}{便|びん}は 7{日|にち}、{船|ふな}{便|びん}は 2か{月|げつ}ぐらいです。',
           meaning: {
             en: 'Airmail takes 7 days; surface mail about 2 months.',
             vi: 'Đường hàng không mất 7 ngày, đường biển khoảng 2 tháng.'
-          },
-          ruby: [
-            { base: '航', reading: 'こう' },
-            { base: '空', reading: 'くう' },
-            { base: '便', reading: 'びん' },
-            { base: '日', reading: 'にち' },
-            { base: '船', reading: 'ふな' },
-            { base: '便', reading: 'びん' },
-            { base: '月', reading: 'げつ' }
-          ]
+          }
         },
         {
           speakerId: 'wang',
-          jp: 'じゃ、船便で お願いします。',
-          romaji: 'Ja, funabin de onegaishimasu.',
-          meaning: { en: 'Then by surface mail, please.', vi: 'Vậy cho tôi gửi bằng đường biển.' },
-          ruby: [
-            { base: '船', reading: 'ふな' },
-            { base: '便', reading: 'びん' },
-            { base: '願', reading: 'ねが' }
-          ]
+          ja: 'じゃ、{船|ふな}{便|びん}で お{願|ねが}いします。',
+          meaning: { en: 'Then by surface mail, please.', vi: 'Vậy cho tôi gửi bằng đường biển.' }
         }
       ]
     },
@@ -663,50 +420,28 @@ export const n5Lesson11: Lesson = {
       lines: [
         {
           speakerId: 'yuki',
-          jp: 'トムさんの 家族は 何人ですか。',
-          romaji: 'Tomu-san no kazoku wa nan-nin desu ka.',
+          ja: 'トムさんの {家|か}{族|ぞく}は {何|なん}{人|にん}ですか。',
           meaning: {
             en: 'How many people are in your family, Tom?',
             vi: 'Gia đình Tom có mấy người?'
-          },
-          ruby: [
-            { base: '家', reading: 'か' },
-            { base: '族', reading: 'ぞく' },
-            { base: '何', reading: 'なん' },
-            { base: '人', reading: 'にん' }
-          ]
+          }
         },
         {
           speakerId: 'tom',
-          jp: '4人です。父と 母と 姉と 私です。',
-          romaji: 'Yon-nin desu. Chichi to haha to ane to watashi desu.',
+          ja: '4{人|にん}です。{父|ちち}と {母|はは}と {姉|あね}と {私|わたし}です。',
           meaning: {
             en: 'Four people: my father, mother, older sister and me.',
             vi: '4 người: bố, mẹ, chị gái và tôi.'
-          },
-          ruby: [
-            { base: '人', reading: 'にん' },
-            { base: '父', reading: 'ちち' },
-            { base: '母', reading: 'はは' },
-            { base: '姉', reading: 'あね' },
-            { base: '私', reading: 'わたし' }
-          ]
+          }
         },
         {
           speakerId: 'yuki',
-          jp: 'お姉さんは 日本に いますか。',
-          romaji: 'Onēsan wa Nihon ni imasu ka.',
-          meaning: { en: 'Is your older sister in Japan?', vi: 'Chị gái ở Nhật không?' },
-          ruby: [
-            { base: '姉', reading: 'ねえ' },
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' }
-          ]
+          ja: 'お{姉|ねえ}さんは {日|に}{本|ほん}に いますか。',
+          meaning: { en: 'Is your older sister in Japan?', vi: 'Chị gái ở Nhật không?' }
         },
         {
           speakerId: 'tom',
-          jp: 'いいえ、アメリカに います。',
-          romaji: 'Iie, Amerika ni imasu.',
+          ja: 'いいえ、アメリカに います。',
           meaning: { en: 'No, she is in America.', vi: 'Không, chị ấy ở Mỹ.' }
         }
       ]
@@ -717,52 +452,26 @@ export const n5Lesson11: Lesson = {
       pattern: 'ひとつ … とお / 〜にん / 〜だい / 〜まい / 〜かい',
       flashcardSentences: [
         {
-          jp: 'みかんを 3つ ください。',
-          romaji: 'Mikan o mittsu kudasai.',
+          ja: 'みかんを 3つ ください。',
           meaning: { en: 'Three mandarins, please.', vi: 'Cho tôi 3 quả quýt.' }
         },
         {
-          jp: '切手を 5枚 ください。',
-          romaji: 'Kitte o go-mai kudasai.',
-          meaning: { en: 'Five stamps, please.', vi: 'Cho tôi 5 cái tem.' },
-          ruby: [
-            { base: '切', reading: 'きっ' },
-            { base: '手', reading: 'て' },
-            { base: '枚', reading: 'まい' }
-          ]
+          ja: '{切|きっ}{手|て}を 5{枚|まい} ください。',
+          meaning: { en: 'Five stamps, please.', vi: 'Cho tôi 5 cái tem.' }
         },
         {
-          jp: '車が 2台 あります。',
-          romaji: 'Kuruma ga ni-dai arimasu.',
-          meaning: { en: 'I have two cars.', vi: 'Tôi có 2 chiếc ô tô.' },
-          ruby: [
-            { base: '車', reading: 'くるま' },
-            { base: '台', reading: 'だい' }
-          ]
+          ja: '{車|くるま}が 2{台|だい} あります。',
+          meaning: { en: 'I have two cars.', vi: 'Tôi có 2 chiếc ô tô.' }
         },
         {
-          jp: '教室に 学生が 8人 います。',
-          romaji: 'Kyōshitsu ni gakusei ga hachi-nin imasu.',
+          ja: '{教|きょう}{室|しつ}に {学|がく}{生|せい}が 8{人|にん} います。',
           meaning: {
             en: 'There are eight students in the classroom.',
             vi: 'Trong lớp học có 8 sinh viên.'
-          },
-          ruby: [
-            { base: '教', reading: 'きょう' },
-            { base: '室', reading: 'しつ' },
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' },
-            { base: '人', reading: 'にん' }
-          ]
+          }
         }
       ],
-      patternRuby: [
-        { base: '一', reading: 'ひと' },
-        { base: '人', reading: 'にん' },
-        { base: '台', reading: 'だい' },
-        { base: '枚', reading: 'まい' },
-        { base: '回', reading: 'かい' }
-      ],
+
       highlights: ['つ', '人', '台', '枚', '回'],
       title: { en: 'Japanese counters', vi: 'Cách đếm tiếng Nhật' },
       explanation: {
@@ -771,138 +480,84 @@ export const n5Lesson11: Lesson = {
       },
       examples: [
         {
-          jp: 'りんごを 4つ 買いました。',
-          romaji: 'Ringo o yottsu kaimashita.',
-          meaning: { en: 'I bought four apples.', vi: 'Tôi đã mua 4 quả táo.' },
-          ruby: [{ base: '買', reading: 'か' }]
+          ja: 'りんごを 4つ {買|か}いました。',
+          meaning: { en: 'I bought four apples.', vi: 'Tôi đã mua 4 quả táo.' }
         },
         {
-          jp: '切手を 5枚 と はがきを 2枚 ください。',
-          romaji: 'Kitte o go-mai to hagaki o ni-mai kudasai.',
+          ja: '{切|きっ}{手|て}を 5{枚|まい} と はがきを 2{枚|まい} ください。',
           meaning: {
             en: 'Five stamps and two postcards, please.',
             vi: 'Cho tôi 5 tem và 2 bưu thiếp.'
-          },
-          ruby: [
-            { base: '切', reading: 'きっ' },
-            { base: '手', reading: 'て' },
-            { base: '枚', reading: 'まい' },
-            { base: '枚', reading: 'まい' }
-          ]
+          }
         },
         {
-          jp: '外国人の 学生が 2人 います。',
-          romaji: 'Gaikokujin no gakusei ga futari imasu.',
-          meaning: { en: 'There are two international students.', vi: 'Có 2 du học sinh.' },
-          ruby: [
-            { base: '外', reading: 'がい' },
-            { base: '国', reading: 'こく' },
-            { base: '人', reading: 'じん' },
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' },
-            { base: '人', reading: 'り' }
-          ]
+          ja: '{外|がい}{国|こく}{人|じん}の {学|がく}{生|せい}が 2{人|り} います。',
+          meaning: { en: 'There are two international students.', vi: 'Có 2 du học sinh.' }
         }
       ]
     },
     {
-      pattern: 'いくつ / 何 + Counter',
+      pattern: 'いくつ / {何|なん} + Counter',
       flashcardSentences: [
         {
-          jp: '子供が 何人 いますか。',
-          romaji: 'Kodomo ga nannin imasu ka.',
-          meaning: { en: 'How many children do you have?', vi: 'Bạn có mấy đứa con?' },
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '供', reading: 'ども' },
-            { base: '何', reading: 'なん' },
-            { base: '人', reading: 'にん' }
-          ]
+          ja: '{子|こ}{供|ども}が {何|なん}{人|にん} いますか。',
+          meaning: { en: 'How many children do you have?', vi: 'Bạn có mấy đứa con?' }
         },
         {
-          jp: 'りんごを いくつ 買いましたか。',
-          romaji: 'Ringo o ikutsu kaimashita ka.',
-          meaning: { en: 'How many apples did you buy?', vi: 'Bạn đã mua mấy quả táo?' },
-          ruby: [{ base: '買', reading: 'か' }]
+          ja: 'りんごを いくつ {買|か}いましたか。',
+          meaning: { en: 'How many apples did you buy?', vi: 'Bạn đã mua mấy quả táo?' }
         },
         {
-          jp: '二人 います。',
-          romaji: 'Futari imasu.',
+          ja: '{二|ふた}{人|り} います。',
           meaning: {
             en: 'I have two. (answer to "How many children do you have?")',
             vi: 'Tôi có 2 đứa. (trả lời câu "Bạn có mấy đứa con?")'
-          },
-          ruby: [
-            { base: '二', reading: 'ふた' },
-            { base: '人', reading: 'り' }
-          ]
+          }
         },
         {
-          jp: '5つ 買いました。',
-          romaji: 'Itsutsu kaimashita.',
+          ja: '5つ {買|か}いました。',
           meaning: {
             en: 'I bought five. (answer to "How many apples did you buy?")',
             vi: 'Tôi đã mua 5 quả. (trả lời câu "Bạn đã mua mấy quả táo?")'
-          },
-          ruby: [{ base: '買', reading: 'か' }]
+          }
         }
       ],
-      patternRuby: [{ base: '何', reading: 'なん' }],
+
       highlights: ['いくつ', '何', 'か'],
       title: { en: 'Asking how many', vi: 'Hỏi số lượng' },
       explanation: {
-        en: 'Ask about general items with いくつ. With a specific counter, use なん + counter (e.g. 何人, 何枚, 何時間).',
-        vi: 'Đếm đồ vật nói chung thì hỏi bằng いくつ. Với đơn vị đếm cụ thể dùng なん + đơn vị đếm (vd. 何人, 何枚, 何時間).'
+        en: 'Ask about general items with いくつ. With a specific counter, use なん + counter (e.g. {何|なん}{人|にん}, {何|なん}{枚|まい}, {何|なん}{時|じ}{間|かん}).',
+        vi: 'Đếm đồ vật nói chung thì hỏi bằng いくつ. Với đơn vị đếm cụ thể dùng なん + đơn vị đếm (vd. {何|なん}{人|にん}, {何|なん}{枚|まい}, {何|なん}{時|じ}{間|かん}).'
       },
-      explanationRuby: [
-        { base: '何', reading: 'なん' },
-        { base: '人', reading: 'にん' },
-        { base: '何', reading: 'なん' },
-        { base: '枚', reading: 'まい' },
-        { base: '何', reading: 'なん' },
-        { base: '時', reading: 'じ' },
-        { base: '間', reading: 'かん' }
-      ],
+
       examples: [],
       answers: {
         examples: [
           {
-            jp: 'みかんを いくつ 買いましたか。',
-            romaji: 'Mikan o ikutsu kaimashita ka.',
+            ja: 'みかんを いくつ {買|か}いましたか。',
             meaning: { en: 'How many mandarins did you buy?', vi: 'Anh/Chị mua mấy quả quýt?' },
-            ruby: [{ base: '買', reading: 'か' }],
+
             dialogueGroup: 'qa-11-2-1'
           },
           {
-            jp: '8つ 買いました。',
-            romaji: 'Yattsu kaimashita.',
+            ja: '8つ {買|か}いました。',
             meaning: { en: 'I bought eight.', vi: 'Tôi mua 8 quả.' },
-            ruby: [{ base: '買', reading: 'か' }],
+
             dialogueGroup: 'qa-11-2-1'
           },
           {
-            jp: 'この 会社に 外国人が 何人 いますか。',
-            romaji: 'Kono kaisha ni gaikokujin ga nan-nin imasu ka.',
+            ja: 'この {会|かい}{社|しゃ}に {外|がい}{国|こく}{人|じん}が {何|なん}{人|にん} いますか。',
             meaning: {
               en: 'How many foreign employees are at this company?',
               vi: 'Công ty này có mấy người nước ngoài?'
             },
-            ruby: [
-              { base: '会', reading: 'かい' },
-              { base: '社', reading: 'しゃ' },
-              { base: '外', reading: 'がい' },
-              { base: '国', reading: 'こく' },
-              { base: '人', reading: 'じん' },
-              { base: '何', reading: 'なん' },
-              { base: '人', reading: 'にん' }
-            ],
+
             dialogueGroup: 'qa-11-2-2'
           },
           {
-            jp: '5人 います。',
-            romaji: 'Go-nin imasu.',
+            ja: '5{人|にん} います。',
             meaning: { en: 'There are five.', vi: 'Có 5 người.' },
-            ruby: [{ base: '人', reading: 'にん' }],
+
             dialogueGroup: 'qa-11-2-2'
           }
         ]
@@ -912,47 +567,25 @@ export const n5Lesson11: Lesson = {
       pattern: 'どのくらい / 〜ぐらい / かかります',
       flashcardSentences: [
         {
-          jp: '家から 駅まで 10分ぐらい かかります。',
-          romaji: 'Ie kara eki made juppun gurai kakarimasu.',
+          ja: '{家|いえ}から {駅|えき}まで 10{分|ぷん}ぐらい かかります。',
           meaning: {
             en: 'It takes about 10 minutes from my house to the station.',
             vi: 'Từ nhà tôi đến nhà ga mất khoảng 10 phút.'
-          },
-          ruby: [
-            { base: '家', reading: 'いえ' },
-            { base: '駅', reading: 'えき' },
-            { base: '分', reading: 'ぷん' }
-          ]
+          }
         },
         {
-          jp: '東京から 大阪まで 新幹線で どのくらい かかりますか。',
-          romaji: 'Tōkyō kara Ōsaka made shinkansen de dono kurai kakarimasu ka.',
+          ja: '{東|とう}{京|きょう}から {大|おお}{阪|さか}まで {新|しん}{幹|かん}{線|せん}で どのくらい かかりますか。',
           meaning: {
             en: 'How long does it take from Tokyo to Osaka by Shinkansen?',
             vi: 'Từ Tokyo đến Osaka đi bằng tàu Shinkansen mất bao lâu?'
-          },
-          ruby: [
-            { base: '東', reading: 'とう' },
-            { base: '京', reading: 'きょう' },
-            { base: '大', reading: 'おお' },
-            { base: '阪', reading: 'さか' },
-            { base: '新', reading: 'しん' },
-            { base: '幹', reading: 'かん' },
-            { base: '線', reading: 'せん' }
-          ]
+          }
         },
         {
-          jp: '2時間半ぐらい かかります。',
-          romaji: 'Ni-jikan han gurai kakarimasu.',
+          ja: '2{時|じ}{間|かん}{半|はん}ぐらい かかります。',
           meaning: {
             en: 'It takes about two and a half hours. (answer to "How long does it take from Tokyo to Osaka by Shinkansen?")',
             vi: 'Mất khoảng 2 tiếng rưỡi. (trả lời câu "Từ Tokyo đến Osaka đi bằng tàu Shinkansen mất bao lâu?")'
-          },
-          ruby: [
-            { base: '時', reading: 'じ' },
-            { base: '間', reading: 'かん' },
-            { base: '半', reading: 'はん' }
-          ]
+          }
         }
       ],
       highlights: ['どのくらい', 'ぐらい', 'かかります'],
@@ -963,125 +596,72 @@ export const n5Lesson11: Lesson = {
       },
       examples: [
         {
-          jp: '15分ぐらい かかります。',
-          romaji: 'Jūgo-fun gurai kakarimasu.',
-          meaning: { en: 'It takes about 15 minutes.', vi: 'Mất khoảng 15 phút.' },
-          ruby: [{ base: '分', reading: 'ふん' }]
+          ja: '15{分|ふん}ぐらい かかります。',
+          meaning: { en: 'It takes about 15 minutes.', vi: 'Mất khoảng 15 phút.' }
         }
       ],
       answers: {
         examples: [
           {
-            jp: 'どのくらい 日本語を 勉強しましたか。',
-            romaji: 'Dono kurai nihongo o benkyō shimashita ka.',
+            ja: 'どのくらい {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}しましたか。',
             meaning: {
               en: 'How long have you studied Japanese?',
               vi: 'Anh/Chị học tiếng Nhật bao lâu rồi?'
             },
-            ruby: [
-              { base: '日', reading: 'に' },
-              { base: '本', reading: 'ほん' },
-              { base: '語', reading: 'ご' },
-              { base: '勉', reading: 'べん' },
-              { base: '強', reading: 'きょう' }
-            ],
+
             dialogueGroup: 'qa-11-3-1'
           },
           {
-            jp: '3年 勉強しました。',
-            romaji: 'San-nen benkyō shimashita.',
+            ja: '3{年|ねん} {勉|べん}{強|きょう}しました。',
             meaning: { en: 'I studied for three years.', vi: 'Tôi học 3 năm.' },
-            ruby: [
-              { base: '年', reading: 'ねん' },
-              { base: '勉', reading: 'べん' },
-              { base: '強', reading: 'きょう' }
-            ],
+
             dialogueGroup: 'qa-11-3-1'
           },
           {
-            jp: '大阪から 東京まで どのくらい かかりますか。',
-            romaji: 'Ōsaka kara Tōkyō made dono kurai kakarimasu ka.',
+            ja: '{大|おお}{阪|さか}から {東|とう}{京|きょう}まで どのくらい かかりますか。',
             meaning: {
               en: 'How long does it take from Osaka to Tokyo?',
               vi: 'Từ Osaka đến Tokyo mất bao lâu?'
             },
-            ruby: [
-              { base: '大', reading: 'おお' },
-              { base: '阪', reading: 'さか' },
-              { base: '東', reading: 'とう' },
-              { base: '京', reading: 'きょう' }
-            ],
+
             dialogueGroup: 'qa-11-3-2'
           },
           {
-            jp: '新幹線で 2時間半 かかります。',
-            romaji: 'Shinkansen de ni-jikan han kakarimasu.',
+            ja: '{新|しん}{幹|かん}{線|せん}で 2{時|じ}{間|かん}{半|はん} かかります。',
             meaning: {
               en: 'It takes two and a half hours by Shinkansen.',
               vi: 'Mất 2 tiếng rưỡi đi bằng tàu Shinkansen.'
             },
-            ruby: [
-              { base: '新', reading: 'しん' },
-              { base: '幹', reading: 'かん' },
-              { base: '線', reading: 'せん' },
-              { base: '時', reading: 'じ' },
-              { base: '間', reading: 'かん' },
-              { base: '半', reading: 'はん' }
-            ],
+
             dialogueGroup: 'qa-11-3-2'
           }
         ]
       }
     },
     {
-      pattern: 'Period に Number 回',
+      pattern: 'Period に Number {回|かい}',
       flashcardSentences: [
         {
-          jp: '1週間に 3回 泳ぎます。',
-          romaji: 'Isshūkan ni sankai oyogimasu.',
-          meaning: { en: 'I swim three times a week.', vi: 'Một tuần tôi đi bơi 3 lần.' },
-          ruby: [
-            { base: '週', reading: 'しゅう' },
-            { base: '間', reading: 'かん' },
-            { base: '回', reading: 'かい' },
-            { base: '泳', reading: 'およ' }
-          ]
+          ja: '1{週|しゅう}{間|かん}に 3{回|かい} {泳|およ}ぎます。',
+          meaning: { en: 'I swim three times a week.', vi: 'Một tuần tôi đi bơi 3 lần.' }
         }
       ],
-      patternRuby: [{ base: '回', reading: 'かい' }],
+
       highlights: ['に', '回'],
       title: { en: 'Frequency (に ... 回)', vi: 'Tần suất (に ... 回)' },
       explanation: {
-        en: 'Say how often with a time period + に + number + 回 + verb, e.g. 1か月に 2回 (twice a month).',
-        vi: 'Nói tần suất bằng khoảng thời gian + に + số + 回 + động từ, vd. 1か月に 2回 (một tháng 2 lần).'
+        en: 'Say how often with a time period + に + number + {回|かい} + verb, e.g. 1か{月|げつ}に 2{回|かい} (twice a month).',
+        vi: 'Nói tần suất bằng khoảng thời gian + に + số + {回|かい} + động từ, vd. 1か{月|げつ}に 2{回|かい} (một tháng 2 lần).'
       },
-      explanationRuby: [
-        { base: '回', reading: 'かい' },
-        { base: '月', reading: 'げつ' },
-        { base: '回', reading: 'かい' }
-      ],
+
       examples: [
         {
-          jp: '1か月に 2回 映画を 見ます。',
-          romaji: 'Ikkagetsu ni ni-kai eiga o mimasu.',
-          meaning: { en: 'I watch movies twice a month.', vi: 'Tháng tôi xem phim 2 lần.' },
-          ruby: [
-            { base: '月', reading: 'げつ' },
-            { base: '回', reading: 'かい' },
-            { base: '映', reading: 'えい' },
-            { base: '画', reading: 'が' },
-            { base: '見', reading: 'み' }
-          ]
+          ja: '1か{月|げつ}に 2{回|かい} {映|えい}{画|が}を {見|み}ます。',
+          meaning: { en: 'I watch movies twice a month.', vi: 'Tháng tôi xem phim 2 lần.' }
         },
         {
-          jp: '1週間に 3回 テニスを します。',
-          romaji: 'Isshuukan ni san-kai tenisu o shimasu.',
-          meaning: { en: 'I play tennis three times a week.', vi: 'Tuần tôi chơi quần vợt 3 lần.' },
-          ruby: [
-            { base: '週', reading: 'しゅう' },
-            { base: '間', reading: 'かん' },
-            { base: '回', reading: 'かい' }
-          ]
+          ja: '1{週|しゅう}{間|かん}に 3{回|かい} テニスを します。',
+          meaning: { en: 'I play tennis three times a week.', vi: 'Tuần tôi chơi quần vợt 3 lần.' }
         }
       ]
     },
@@ -1089,58 +669,31 @@ export const n5Lesson11: Lesson = {
       pattern: 'N / Quantity だけ',
       flashcardSentences: [
         {
-          jp: '休みは 日曜日だけです。',
-          romaji: 'Yasumi wa nichiyōbi dake desu.',
+          ja: '{休|やす}みは {日|にち}{曜|よう}{日|び}だけです。',
           meaning: {
             en: 'My only day off is Sunday. (affirmative sentence)',
             vi: 'Tôi chỉ được nghỉ ngày Chủ nhật. (câu khẳng định)'
-          },
-          ruby: [
-            { base: '休', reading: 'やす' },
-            { base: '日', reading: 'にち' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' }
-          ]
+          }
         }
       ],
       highlights: ['だけ'],
       title: { en: 'Only (だけ)', vi: 'Chỉ (だけ)' },
       explanation: {
-        en: 'N / quantity + だけ: only N, nothing more. だけ goes right after the noun or the amount it limits: 1つだけ (only one), 日曜日だけ (only on Sunday). だけ simply states the fact; to say "only" with a sense of "not enough", Japanese uses しか + negative (Bài 27).',
-        vi: 'N / số lượng + だけ: chỉ N, không hơn. だけ đứng ngay sau danh từ hoặc số lượng mà nó giới hạn: 1つだけ (chỉ một cái), 日曜日だけ (chỉ chủ nhật). だけ chỉ nêu sự thật. Muốn nói "chỉ có" với ý chê ít thì tiếng Nhật dùng しか + phủ định (bài 27).'
+        en: 'N / quantity + だけ: only N, nothing more. だけ goes right after the noun or the amount it limits: 1つだけ (only one), {日|にち}{曜|よう}{日|び}だけ (only on Sunday). だけ simply states the fact; to say "only" with a sense of "not enough", Japanese uses しか + negative (Bài 27).',
+        vi: 'N / số lượng + だけ: chỉ N, không hơn. だけ đứng ngay sau danh từ hoặc số lượng mà nó giới hạn: 1つだけ (chỉ một cái), {日|にち}{曜|よう}{日|び}だけ (chỉ chủ nhật). だけ chỉ nêu sự thật. Muốn nói "chỉ có" với ý chê ít thì tiếng Nhật dùng しか + phủ định (bài 27).'
       },
-      explanationRuby: [
-        { base: '日', reading: 'にち' },
-        { base: '曜', reading: 'よう' },
-        { base: '日', reading: 'び' }
-      ],
+
       examples: [
         {
-          jp: '外国人の 社員が 1人だけ います。',
-          romaji: 'Gaikokujin no shain ga hitori dake imasu.',
+          ja: '{外|がい}{国|こく}{人|じん}の {社|しゃ}{員|いん}が 1{人|り}だけ います。',
           meaning: {
             en: 'There is only one foreign employee.',
             vi: 'Chỉ có một nhân viên người nước ngoài.'
-          },
-          ruby: [
-            { base: '外', reading: 'がい' },
-            { base: '国', reading: 'こく' },
-            { base: '人', reading: 'じん' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' },
-            { base: '人', reading: 'り' }
-          ]
+          }
         },
         {
-          jp: '休みは 日曜日だけです。',
-          romaji: 'Yasumi wa nichiyōbi dake desu.',
-          meaning: { en: 'My day off is only Sunday.', vi: 'Ngày nghỉ của tôi chỉ có chủ nhật.' },
-          ruby: [
-            { base: '休', reading: 'やす' },
-            { base: '日', reading: 'にち' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' }
-          ]
+          ja: '{休|やす}みは {日|にち}{曜|よう}{日|び}だけです。',
+          meaning: { en: 'My day off is only Sunday.', vi: 'Ngày nghỉ của tôi chỉ có chủ nhật.' }
         }
       ]
     }
@@ -1149,78 +702,61 @@ export const n5Lesson11: Lesson = {
     {
       id: 'reading-lesson11-shopping',
       title: { en: 'At the shop', vi: 'Ở cửa hàng' },
-      titleJp: '店で',
-      titleRuby: [{ base: '店', reading: 'みせ' }],
+      titleJa: '{店|みせ}で',
+
       lines: [
         {
-          jp: 'マイさんは りんごを 3つ 買いました。',
-          romaji: 'Mai-san wa ringo o mittsu kaimashita.',
-          meaning: { en: 'Mai bought three apples.', vi: 'Mai mua 3 quả táo.' },
-          ruby: [{ base: '買', reading: 'か' }]
+          ja: 'マイさんは りんごを 3つ {買|か}いました。',
+          meaning: { en: 'Mai bought three apples.', vi: 'Mai mua 3 quả táo.' }
         },
         {
-          jp: '全部で 450円でした。',
-          romaji: 'Zenbu de yon-hyaku gojū en deshita.',
-          meaning: { en: 'The total was 450 yen.', vi: 'Tổng cộng 450 yen.' },
-          ruby: [
-            { base: '全', reading: 'ぜん' },
-            { base: '部', reading: 'ぶ' },
-            { base: '円', reading: 'えん' }
-          ]
+          ja: '{全|ぜん}{部|ぶ}で 450{円|えん}でした。',
+          meaning: { en: 'The total was 450 yen.', vi: 'Tổng cộng 450 yen.' }
         },
         {
-          jp: 'カレーも 1つ 買いました。',
-          romaji: 'Karē mo hitotsu kaimashita.',
-          meaning: { en: 'She also bought one curry.', vi: 'Cô ấy cũng mua 1 phần cà ri.' },
-          ruby: [{ base: '買', reading: 'か' }]
+          ja: 'カレーも 1つ {買|か}いました。',
+          meaning: { en: 'She also bought one curry.', vi: 'Cô ấy cũng mua 1 phần cà ri.' }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'How many apples did Mai buy?', vi: 'Mai mua mấy quả táo?' },
-          jp: 'りんごを いくつ 買いましたか。',
-          ruby: [{ base: '買', reading: 'か' }],
+          ja: 'りんごを いくつ {買|か}いましたか。',
+
           choices: [
-            { id: 'a', label: { en: '3', vi: '3 quả' }, jp: '3つ' },
-            { id: 'b', label: { en: '4', vi: '4 quả' }, jp: '4つ' },
-            { id: 'c', label: { en: '8', vi: '8 quả' }, jp: '8つ' },
-            { id: 'd', label: { en: '1', vi: '1 quả' }, jp: '1つ' }
+            { id: 'a', label: { en: '3', vi: '3 quả' }, ja: '3つ' },
+            { id: 'b', label: { en: '4', vi: '4 quả' }, ja: '4つ' },
+            { id: 'c', label: { en: '8', vi: '8 quả' }, ja: '8つ' },
+            { id: 'd', label: { en: '1', vi: '1 quả' }, ja: '1つ' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
           question: { en: 'What was the total for the apples?', vi: 'Táo tổng cộng bao nhiêu?' },
-          jp: 'りんごは 全部で いくらでしたか。',
-          ruby: [
-            { base: '全', reading: 'ぜん' },
-            { base: '部', reading: 'ぶ' }
-          ],
+          ja: 'りんごは {全|ぜん}{部|ぶ}で いくらでしたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: '450 yen', vi: '450 yen' },
-              jp: '450円',
-              ruby: [{ base: '円', reading: 'えん' }]
+              ja: '450{円|えん}'
             },
             {
               id: 'b',
               label: { en: '500 yen', vi: '500 yen' },
-              jp: '500円',
-              ruby: [{ base: '円', reading: 'えん' }]
+              ja: '500{円|えん}'
             },
             {
               id: 'c',
               label: { en: '7600 yen', vi: '7600 yen' },
-              jp: '7600円',
-              ruby: [{ base: '円', reading: 'えん' }]
+              ja: '7600{円|えん}'
             },
             {
               id: 'd',
               label: { en: '3450 yen', vi: '3450 yen' },
-              jp: '3450円',
-              ruby: [{ base: '円', reading: 'えん' }]
+              ja: '3450{円|えん}'
             }
           ],
           correctId: 'a'
@@ -1230,91 +766,54 @@ export const n5Lesson11: Lesson = {
     {
       id: 'reading-lesson11-study',
       title: { en: 'Studying in Japan', vi: 'Học ở Nhật' },
-      titleJp: '日本で 勉強する',
-      titleRuby: [
-        { base: '日', reading: 'に' },
-        { base: '本', reading: 'ほん' },
-        { base: '勉', reading: 'べん' },
-        { base: '強', reading: 'きょう' }
-      ],
+      titleJa: '{日|に}{本|ほん}で {勉|べん}{強|きょう}する',
+
       lines: [
         {
-          jp: 'トムさんは 日本に 1年 います。',
-          romaji: 'Tomu-san wa Nihon ni ichinen imasu.',
-          meaning: { en: 'Tom has been in Japan for one year.', vi: 'Tom ở Nhật 1 năm.' },
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '年', reading: 'ねん' }
-          ]
+          ja: 'トムさんは {日|に}{本|ほん}に 1{年|ねん} います。',
+          meaning: { en: 'Tom has been in Japan for one year.', vi: 'Tom ở Nhật 1 năm.' }
         },
         {
-          jp: '毎日 2時間 日本語を 勉強します。',
-          romaji: 'Mainichi ni-jikan nihongo o benkyō shimasu.',
+          ja: '{毎|まい}{日|にち} 2{時|じ}{間|かん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します。',
           meaning: {
             en: 'He studies Japanese two hours every day.',
             vi: 'Anh ấy học tiếng Nhật 2 tiếng mỗi ngày.'
-          },
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'にち' },
-            { base: '時', reading: 'じ' },
-            { base: '間', reading: 'かん' },
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '語', reading: 'ご' },
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' }
-          ]
+          }
         },
         {
-          jp: 'クラスに 留学生が 10人ぐらい います。',
-          romaji: 'Kurasu ni ryūgakusei ga jū-nin gurai imasu.',
+          ja: 'クラスに {留|りゅう}{学|がく}{生|せい}が 10{人|にん}ぐらい います。',
           meaning: {
             en: 'There are about ten international students in the class.',
             vi: 'Lớp có khoảng 10 du học sinh.'
-          },
-          ruby: [
-            { base: '留', reading: 'りゅう' },
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' },
-            { base: '人', reading: 'にん' }
-          ]
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'How long has Tom been in Japan?', vi: 'Tom ở Nhật bao lâu?' },
-          jp: 'トムさんは 日本に どのくらい いますか。',
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' }
-          ],
+          ja: 'トムさんは {日|に}{本|ほん}に どのくらい いますか。',
+
           choices: [
             {
               id: 'a',
               label: { en: '1 year', vi: '1 năm' },
-              jp: '1年',
-              ruby: [{ base: '年', reading: 'ねん' }]
+              ja: '1{年|ねん}'
             },
             {
               id: 'b',
               label: { en: '3 years', vi: '3 năm' },
-              jp: '3年',
-              ruby: [{ base: '年', reading: 'ねん' }]
+              ja: '3{年|ねん}'
             },
             {
               id: 'c',
               label: { en: '2 months', vi: '2 tháng' },
-              jp: '2か月',
-              ruby: [{ base: '月', reading: 'げつ' }]
+              ja: '2か{月|げつ}'
             },
             {
               id: 'd',
               label: { en: '7 days', vi: '7 ngày' },
-              jp: '7日',
-              ruby: [{ base: '日', reading: 'にち' }]
+              ja: '7{日|にち}'
             }
           ],
           correctId: 'a'
@@ -1325,52 +824,28 @@ export const n5Lesson11: Lesson = {
             en: 'How many hours does he study Japanese daily?',
             vi: 'Mỗi ngày học mấy tiếng?'
           },
-          jp: '毎日 日本語を 何時間 勉強しますか。',
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'にち' },
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '語', reading: 'ご' },
-            { base: '何', reading: 'なん' },
-            { base: '時', reading: 'じ' },
-            { base: '間', reading: 'かん' },
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' }
-          ],
+          ja: '{毎|まい}{日|にち} {日|に}{本|ほん}{語|ご}を {何|なん}{時|じ}{間|かん} {勉|べん}{強|きょう}しますか。',
+
           choices: [
             {
               id: 'a',
               label: { en: '2 hours', vi: '2 tiếng' },
-              jp: '2時間',
-              ruby: [
-                { base: '時', reading: 'じ' },
-                { base: '間', reading: 'かん' }
-              ]
+              ja: '2{時|じ}{間|かん}'
             },
             {
               id: 'b',
               label: { en: '30 minutes', vi: '30 phút' },
-              jp: '30分',
-              ruby: [{ base: '分', reading: 'ぷん' }]
+              ja: '30{分|ぷん}'
             },
             {
               id: 'c',
               label: { en: '5 hours', vi: '5 tiếng' },
-              jp: '5時間',
-              ruby: [
-                { base: '時', reading: 'じ' },
-                { base: '間', reading: 'かん' }
-              ]
+              ja: '5{時|じ}{間|かん}'
             },
             {
               id: 'd',
               label: { en: 'None', vi: 'Không học' },
-              jp: '勉強しません',
-              ruby: [
-                { base: '勉', reading: 'べん' },
-                { base: '強', reading: 'きょう' }
-              ]
+              ja: '{勉|べん}{強|きょう}しません'
             }
           ],
           correctId: 'a'
@@ -1380,127 +855,78 @@ export const n5Lesson11: Lesson = {
     {
       id: 'reading-lesson11-post',
       title: { en: 'Sending a package', vi: 'Gửi bưu phẩm' },
-      titleJp: '荷物を 送る',
-      titleRuby: [
-        { base: '荷', reading: 'に' },
-        { base: '物', reading: 'もつ' },
-        { base: '送', reading: 'おく' }
-      ],
+      titleJa: '{荷|に}{物|もつ}を {送|おく}る',
+
       lines: [
         {
-          jp: 'リンさんは 封筒と 手紙を 箱に 入れました。',
-          romaji: 'Rin-san wa fūtō to tegami o hako ni iremashita.',
+          ja: 'リンさんは {封|ふう}{筒|とう}と {手|て}{紙|がみ}を {箱|はこ}に {入|い}れました。',
           meaning: {
             en: 'Lin put an envelope and letters in a box.',
             vi: 'Lin bỏ phong bì và thư vào hộp.'
-          },
-          ruby: [
-            { base: '封', reading: 'ふう' },
-            { base: '筒', reading: 'とう' },
-            { base: '手', reading: 'て' },
-            { base: '紙', reading: 'がみ' },
-            { base: '箱', reading: 'はこ' },
-            { base: '入', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '船便で 送ります。2か月ぐらい かかります。',
-          romaji: 'Funabin de okurimasu. Ni-kagetsu gurai kakarimasu.',
+          ja: '{船|ふな}{便|びん}で {送|おく}ります。2か{月|げつ}ぐらい かかります。',
           meaning: {
             en: 'She sends it by surface mail. It takes about two months.',
             vi: 'Cô ấy gửi đường biển. Mất khoảng 2 tháng.'
-          },
-          ruby: [
-            { base: '船', reading: 'ふな' },
-            { base: '便', reading: 'びん' },
-            { base: '送', reading: 'おく' },
-            { base: '月', reading: 'げつ' }
-          ]
+          }
         },
         {
-          jp: '航空便は 高いですが、7日だけ かかります。',
-          romaji: 'Kōkūbin wa takai desu ga, nana-nichi dake kakarimasu.',
+          ja: '{航|こう}{空|くう}{便|びん}は {高|たか}いですが、7{日|にち}だけ かかります。',
           meaning: {
             en: 'Airmail is expensive, but takes only seven days.',
             vi: 'Đường hàng không đắt, nhưng chỉ mất 7 ngày.'
-          },
-          ruby: [
-            { base: '航', reading: 'こう' },
-            { base: '空', reading: 'くう' },
-            { base: '便', reading: 'びん' },
-            { base: '高', reading: 'たか' },
-            { base: '日', reading: 'にち' }
-          ]
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'What did Lin put in the box?', vi: 'Lin bỏ gì vào hộp?' },
-          jp: '箱に 何を 入れましたか。',
-          ruby: [
-            { base: '箱', reading: 'はこ' },
-            { base: '何', reading: 'なに' },
-            { base: '入', reading: 'い' }
-          ],
+          ja: '{箱|はこ}に {何|なに}を {入|い}れましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Letters and an envelope', vi: 'Thư và phong bì' },
-              jp: '手紙と 封筒',
-              ruby: [
-                { base: '手', reading: 'て' },
-                { base: '紙', reading: 'がみ' },
-                { base: '封', reading: 'ふう' },
-                { base: '筒', reading: 'とう' }
-              ]
+              ja: '{手|て}{紙|がみ}と {封|ふう}{筒|とう}'
             },
-            { id: 'b', label: { en: 'Apples', vi: 'Táo' }, jp: 'りんご' },
+            { id: 'b', label: { en: 'Apples', vi: 'Táo' }, ja: 'りんご' },
             {
               id: 'c',
               label: { en: 'Stamps only', vi: 'Chỉ tem' },
-              jp: '切手だけ',
-              ruby: [
-                { base: '切', reading: 'きっ' },
-                { base: '手', reading: 'て' }
-              ]
+              ja: '{切|きっ}{手|て}だけ'
             },
-            { id: 'd', label: { en: 'A curry', vi: 'Cà ri' }, jp: 'カレー' }
+            { id: 'd', label: { en: 'A curry', vi: 'Cà ri' }, ja: 'カレー' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
           question: { en: 'How long does surface mail take?', vi: 'Đường biển mất bao lâu?' },
-          jp: '船便は どのくらい かかりますか。',
-          ruby: [
-            { base: '船', reading: 'ふな' },
-            { base: '便', reading: 'びん' }
-          ],
+          ja: '{船|ふな}{便|びん}は どのくらい かかりますか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'About 2 months', vi: 'Khoảng 2 tháng' },
-              jp: '2か月ぐらい',
-              ruby: [{ base: '月', reading: 'げつ' }]
+              ja: '2か{月|げつ}ぐらい'
             },
             {
               id: 'b',
               label: { en: '7 days', vi: '7 ngày' },
-              jp: '7日',
-              ruby: [{ base: '日', reading: 'にち' }]
+              ja: '7{日|にち}'
             },
             {
               id: 'c',
               label: { en: '1 year', vi: '1 năm' },
-              jp: '1年',
-              ruby: [{ base: '年', reading: 'ねん' }]
+              ja: '1{年|ねん}'
             },
             {
               id: 'd',
               label: { en: '15 minutes', vi: '15 phút' },
-              jp: '15分',
-              ruby: [{ base: '分', reading: 'ぷん' }]
+              ja: '15{分|ぷん}'
             }
           ],
           correctId: 'a'
@@ -1508,40 +934,28 @@ export const n5Lesson11: Lesson = {
         {
           id: 'q3',
           question: { en: 'How long does airmail take?', vi: 'Đường hàng không mất bao lâu?' },
-          jp: '航空便は どのくらい かかりますか。',
-          ruby: [
-            { base: '航', reading: 'こう' },
-            { base: '空', reading: 'くう' },
-            { base: '便', reading: 'びん' }
-          ],
+          ja: '{航|こう}{空|くう}{便|びん}は どのくらい かかりますか。',
+
           choices: [
             {
               id: 'a',
               label: { en: '7 days', vi: '7 ngày' },
-              jp: '7日',
-              ruby: [{ base: '日', reading: 'にち' }]
+              ja: '7{日|にち}'
             },
             {
               id: 'b',
               label: { en: '2 months', vi: '2 tháng' },
-              jp: '2か月',
-              ruby: [{ base: '月', reading: 'げつ' }]
+              ja: '2か{月|げつ}'
             },
             {
               id: 'c',
               label: { en: '3 years', vi: '3 năm' },
-              jp: '3年',
-              ruby: [{ base: '年', reading: 'ねん' }]
+              ja: '3{年|ねん}'
             },
             {
               id: 'd',
               label: { en: 'Only Sunday', vi: 'Chỉ chủ nhật' },
-              jp: '日曜日だけ',
-              ruby: [
-                { base: '日', reading: 'にち' },
-                { base: '曜', reading: 'よう' },
-                { base: '日', reading: 'び' }
-              ]
+              ja: '{日|にち}{曜|よう}{日|び}だけ'
             }
           ],
           correctId: 'a'
@@ -1560,124 +974,78 @@ export const n5Lesson11: Lesson = {
       },
       items: [
         {
-          kana: 'ていしょく',
+          word: '{定|てい}{食|しょく}',
           partOfSpeech: 'noun',
-          kanji: '定食',
-          romaji: 'teishoku',
-          meaning: { en: 'set meal', vi: 'cơm suất' },
-          ruby: [
-            { base: '定', reading: 'てい' },
-            { base: '食', reading: 'しょく' }
-          ]
+          meaning: { en: 'set meal', vi: 'cơm suất' }
         },
         {
-          kana: 'てんどん',
+          word: '{天|てん}どん',
           partOfSpeech: 'noun',
-          kanji: '天どん',
-          romaji: 'tendon',
-          meaning: { en: 'tempura rice bowl', vi: 'cơm tôm chiên' },
-          ruby: [{ base: '天', reading: 'てん' }]
+          meaning: { en: 'tempura rice bowl', vi: 'cơm tôm chiên' }
         },
         {
-          kana: 'おやこどん',
+          word: '{親|おや}{子|こ}どん',
           partOfSpeech: 'noun',
-          kanji: '親子どん',
-          romaji: 'oyakodon',
-          meaning: { en: 'chicken and egg rice bowl', vi: 'cơm gà trứng' },
-          ruby: [
-            { base: '親', reading: 'おや' },
-            { base: '子', reading: 'こ' }
-          ]
+          meaning: { en: 'chicken and egg rice bowl', vi: 'cơm gà trứng' }
         },
         {
-          kana: 'ぎゅうどん',
+          word: '{牛|ぎゅう}どん',
           partOfSpeech: 'noun',
-          kanji: '牛どん',
-          romaji: 'gyūdon',
-          meaning: { en: 'beef rice bowl', vi: 'cơm thịt bò' },
-          ruby: [{ base: '牛', reading: 'ぎゅう' }]
+          meaning: { en: 'beef rice bowl', vi: 'cơm thịt bò' }
         },
         {
-          kana: 'やきにく',
+          word: '{焼|や}き{肉|にく}',
           partOfSpeech: 'noun',
-          kanji: '焼き肉',
-          romaji: 'yakiniku',
-          meaning: { en: 'grilled meat', vi: 'thịt nướng' },
-          ruby: [
-            { base: '焼', reading: 'や' },
-            { base: '肉', reading: 'にく' }
-          ]
+          meaning: { en: 'grilled meat', vi: 'thịt nướng' }
         },
         {
-          kana: 'みそしる',
+          word: 'みそ{汁|しる}',
           partOfSpeech: 'noun',
-          kanji: 'みそ汁',
-          romaji: 'misoshiru',
-          meaning: { en: 'miso soup', vi: 'súp miso' },
-          ruby: [{ base: '汁', reading: 'しる' }]
+          meaning: { en: 'miso soup', vi: 'súp miso' }
         },
         {
-          kana: 'おにぎり',
+          word: 'おにぎり',
           partOfSpeech: 'noun',
-          romaji: 'onigiri',
           meaning: { en: 'rice ball', vi: 'cơm nắm' }
         },
         {
-          kana: 'すし',
+          word: '{寿|す}{司|し}',
           partOfSpeech: 'noun',
-          kanji: '寿司',
-          romaji: 'sushi',
-          meaning: { en: 'sushi', vi: 'sushi' },
-          ruby: [
-            { base: '寿', reading: 'す' },
-            { base: '司', reading: 'し' }
-          ]
+          meaning: { en: 'sushi', vi: 'sushi' }
         },
         {
-          kana: 'うどん',
+          word: 'うどん',
           partOfSpeech: 'noun',
-          romaji: 'udon',
           meaning: { en: 'udon noodles', vi: 'mì udon' }
         },
         {
-          kana: 'そば',
+          word: 'そば',
           partOfSpeech: 'noun',
-          romaji: 'soba',
           meaning: { en: 'soba noodles', vi: 'mì soba' }
         },
         {
-          kana: 'ラーメン',
+          word: 'ラーメン',
           partOfSpeech: 'noun',
-          romaji: 'rāmen',
           meaning: { en: 'ramen', vi: 'mì ramen' }
         },
         {
-          kana: 'カレーライス',
+          word: 'カレーライス',
           partOfSpeech: 'noun',
-          romaji: 'karēraisu',
           meaning: { en: 'curry rice', vi: 'curry rice - cơm cà ri' }
         },
         {
-          kana: 'コーヒー',
+          word: 'コーヒー',
           partOfSpeech: 'noun',
-          romaji: 'kōhī',
           meaning: { en: 'coffee', vi: 'coffee - cà phê' }
         },
         {
-          kana: 'こうちゃ',
+          word: '{紅|こう}{茶|ちゃ}',
           partOfSpeech: 'noun',
-          kanji: '紅茶',
-          romaji: 'kōcha',
-          meaning: { en: 'black tea', vi: 'trà đen' },
-          ruby: [
-            { base: '紅', reading: 'こう' },
-            { base: '茶', reading: 'ちゃ' }
-          ]
+          meaning: { en: 'black tea', vi: 'trà đen' }
         },
         {
-          kana: 'ジュース',
+          word: 'ジュース',
           partOfSpeech: 'noun',
-          romaji: 'jūsu',
           meaning: { en: 'juice', vi: 'juice - nước ép' }
         }
       ]
@@ -1688,9 +1056,8 @@ export const n5Lesson11: Lesson = {
       includeInQuiz: false,
       items: [
         {
-          kana: 'オーストラリア',
+          word: 'オーストラリア',
           partOfSpeech: 'noun',
-          romaji: 'Ōsutoraria',
           meaning: { en: 'Australia', vi: 'Australia - Úc' }
         }
       ]

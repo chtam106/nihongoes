@@ -1,13 +1,13 @@
-import type { VocabItem } from '@/types/course.ts';
+import type { FlashcardItem } from '@/constants/flashcards/catalog.ts';
 
 export const VOCAB_PRINT_COLS = 3;
 export const VOCAB_PRINT_ROWS = 8;
 export const VOCAB_PRINT_CELLS = VOCAB_PRINT_COLS * VOCAB_PRINT_ROWS;
 
-export type VocabPrintCell = VocabItem | null;
+export type VocabPrintCell = FlashcardItem | null;
 
 export function chunkVocabPrintSheets(
-  items: VocabItem[],
+  items: FlashcardItem[],
   cellsPerSheet = VOCAB_PRINT_CELLS
 ): VocabPrintCell[][] {
   if (items.length === 0) {

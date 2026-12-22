@@ -10,132 +10,80 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
             en: 'I climbed Mt. Fuji last year. (plain)',
             vi: 'Năm ngoái tôi đã leo núi Phú Sĩ. (thể thường)'
           },
-          jp: '去年 富士山に 登った。',
-          ruby: [
-            { base: '去', reading: 'きょ' },
-            { base: '年', reading: 'ねん' },
-            { base: '富', reading: 'ふ' },
-            { base: '士', reading: 'じ' },
-            { base: '山', reading: 'さん' },
-            { base: '登', reading: 'のぼ' }
-          ]
+          ja: '{去|きょ}{年|ねん} {富|ふ}{士|じ}{山|さん}に {登|のぼ}った。'
         },
         {
           prompt: {
             en: 'Last night I stayed at a hotel in front of the station. (plain)',
             vi: 'Tối qua tôi ở khách sạn trước ga. (thể thường)'
           },
-          jp: 'ゆうべは 駅前の ホテルに 泊まった。',
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '前', reading: 'まえ' },
-            { base: '泊', reading: 'と' }
-          ]
+          ja: 'ゆうべは {駅|えき}{前|まえ}の ホテルに {泊|と}まった。'
         },
         {
           prompt: {
             en: 'I cleaned my room yesterday. (plain)',
             vi: 'Hôm qua tôi đã dọn phòng. (thể thường)'
           },
-          jp: 'きのう 部屋を 掃除した。',
-          ruby: [
-            { base: '部', reading: 'へ' },
-            { base: '屋', reading: 'や' },
-            { base: '掃', reading: 'そう' },
-            { base: '除', reading: 'じ' }
-          ]
+          ja: 'きのう {部|へ}{屋|や}を {掃|そう}{除|じ}した。'
         },
         {
           prompt: {
             en: 'I did the laundry this morning. (plain)',
             vi: 'Sáng nay tôi đã giặt đồ. (thể thường)'
           },
-          jp: '今朝 洗濯した。',
-          ruby: [
-            { base: '今', reading: 'け' },
-            { base: '朝', reading: 'さ' },
-            { base: '洗', reading: 'せん' },
-            { base: '濯', reading: 'たく' }
-          ]
+          ja: '{今|け}{朝|さ} {洗|せん}{濯|たく}した。'
         },
         {
           prompt: {
             en: 'I played golf yesterday. (plain)',
             vi: 'Hôm qua tôi chơi gôn. (thân mật)'
           },
-          jp: 'きのう ゴルフを した。'
+          ja: 'きのう ゴルフを した。'
         }
       ]
     },
     {
-      pattern: 'V-た ことが あります',
-      patternRuby: [{ base: 'こと', reading: 'こと' }],
+      pattern: 'V-た {こと|こと}が あります',
+
       items: [
         {
           prompt: {
             en: 'Have you ever climbed Mt. Fuji?',
             vi: 'Anh/chị đã từng leo núi Phú Sĩ chưa?'
           },
-          jp: '富士山に 登った ことが ありますか。',
-          ruby: [
-            { base: '富', reading: 'ふ' },
-            { base: '士', reading: 'じ' },
-            { base: '山', reading: 'さん' },
-            { base: '登', reading: 'のぼ' }
-          ]
+          ja: '{富|ふ}{士|じ}{山|さん}に {登|のぼ}った ことが ありますか。'
         },
         {
           prompt: {
             en: 'Have you ever been skiing? ...Yes, once.',
             vi: 'Anh đã từng trượt tuyết chưa? ...Rồi, một lần.'
           },
-          jp: 'スキーを した ことが ありますか。……はい、一度 あります。',
-          ruby: [
-            { base: '一', reading: 'いち' },
-            { base: '度', reading: 'ど' }
-          ]
+          ja: 'スキーを した ことが ありますか。……はい、{一|いち}{度|ど} あります。'
         },
         {
           prompt: {
             en: 'Have you ever stayed at a hotel in Kyoto?',
             vi: 'Anh/chị đã từng ở khách sạn ở Kyoto chưa?'
           },
-          jp: '京都の ホテルに 泊まった ことが ありますか。',
-          ruby: [
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '泊', reading: 'と' }
-          ]
+          ja: '{京|きょう}{都|と}の ホテルに {泊|と}まった ことが ありますか。'
         },
         {
           prompt: { en: 'Have you ever watched sumo?', vi: 'Anh/chị đã từng xem vật Sumo chưa?' },
-          jp: '相撲を 見た ことが ありますか。',
-          ruby: [
-            { base: '相', reading: 'す' },
-            { base: '撲', reading: 'もう' },
-            { base: '見', reading: 'み' }
-          ]
+          ja: '{相|す}{撲|もう}を {見|み}た ことが ありますか。'
         },
         {
           prompt: {
             en: 'Have you ever done tea ceremony?',
             vi: 'Anh/chị đã từng làm trà đạo chưa?'
           },
-          jp: 'お茶を した ことが ありますか。',
-          ruby: [{ base: '茶', reading: 'ちゃ' }]
+          ja: 'お{茶|ちゃ}を した ことが ありますか。'
         },
         {
           prompt: {
             en: 'Have you ever ridden a horse? ...No, never.',
             vi: 'Anh đã từng cưỡi ngựa chưa? ...Chưa, chưa lần nào.'
           },
-          jp: '馬に 乗った ことが ありますか。……いいえ、一度も ありません。',
-          ruby: [
-            { base: '馬', reading: 'うま' },
-            { base: '乗', reading: 'の' },
-            { base: '一', reading: 'いち' },
-            { base: '度', reading: 'ど' }
-          ]
+          ja: '{馬|うま}に {乗|の}った ことが ありますか。……いいえ、{一|いち}{度|ど}も ありません。'
         }
       ]
     },
@@ -147,76 +95,35 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
             en: 'On days off I do things like clean and do laundry.',
             vi: 'Ngày nghỉ thì tôi dọn nhà, giặt quần áo, v.v.'
           },
-          jp: '休みの 日は 掃除を したり、洗濯を したり します。',
-          ruby: [
-            { base: '休', reading: 'やす' },
-            { base: '日', reading: 'ひ' },
-            { base: '掃', reading: 'そう' },
-            { base: '除', reading: 'じ' },
-            { base: '洗', reading: 'せん' },
-            { base: '濯', reading: 'たく' }
-          ]
+          ja: '{休|やす}みの {日|ひ}は {掃|そう}{除|じ}を したり、{洗|せん}{濯|たく}を したり します。'
         },
         {
           prompt: {
             en: 'On the weekend I do things like play golf and do tea ceremony.',
             vi: 'Cuối tuần tôi chơi gôn, làm trà đạo, v.v.'
           },
-          jp: '週末は ゴルフを したり、お茶を したり します。',
-          ruby: [
-            { base: '週', reading: 'しゅう' },
-            { base: '末', reading: 'まつ' },
-            { base: '茶', reading: 'ちゃ' }
-          ]
+          ja: '{週|しゅう}{末|まつ}は ゴルフを したり、お{茶|ちゃ}を したり します。'
         },
         {
           prompt: {
             en: 'During summer vacation I did things like swim in the sea and climb mountains.',
             vi: 'Kỳ nghỉ hè tôi đã đi bơi ở biển, leo núi...'
           },
-          jp: '夏休みは 海で 泳いだり、山に 登ったり しました。',
-          ruby: [
-            { base: '夏', reading: 'なつ' },
-            { base: '休', reading: 'やす' },
-            { base: '海', reading: 'うみ' },
-            { base: '泳', reading: 'およ' },
-            { base: '山', reading: 'やま' },
-            { base: '登', reading: 'のぼ' }
-          ]
+          ja: '{夏|なつ}{休|やす}みは {海|うみ}で {泳|およ}いだり、{山|やま}に {登|のぼ}ったり しました。'
         },
         {
           prompt: {
             en: 'Yesterday I did things like watch sumo and practice Japanese.',
             vi: 'Hôm qua tôi xem vật Sumo, luyện tiếng Nhật, v.v.'
           },
-          jp: 'きのう 相撲を 見たり、日本語の 練習を したり しました。',
-          ruby: [
-            { base: '相', reading: 'す' },
-            { base: '撲', reading: 'もう' },
-            { base: '見', reading: 'み' },
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '語', reading: 'ご' },
-            { base: '練', reading: 'れん' },
-            { base: '習', reading: 'しゅう' }
-          ]
+          ja: 'きのう {相|す}{撲|もう}を {見|み}たり、{日|に}{本|ほん}{語|ご}の {練|れん}{習|しゅう}を したり しました。'
         },
         {
           prompt: {
             en: 'On Sundays I do things like read books and listen to music.',
             vi: 'Chủ nhật tôi đọc sách, nghe nhạc...'
           },
-          jp: '日曜日は 本を 読んだり、音楽を 聞いたり します。',
-          ruby: [
-            { base: '日', reading: 'にち' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' },
-            { base: '本', reading: 'ほん' },
-            { base: '読', reading: 'よ' },
-            { base: '音', reading: 'おん' },
-            { base: '楽', reading: 'がく' },
-            { base: '聞', reading: 'き' }
-          ]
+          ja: '{日|にち}{曜|よう}{日|び}は {本|ほん}を {読|よ}んだり、{音|おん}{楽|がく}を {聞|き}いたり します。'
         }
       ]
     },
@@ -225,65 +132,36 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'I ate lunch and got sleepy.', vi: 'Ăn trưa xong tôi buồn ngủ.' },
-          jp: '昼ごはんを 食べて、眠く なりました。',
-          ruby: [
-            { base: '昼', reading: 'ひる' },
-            { base: '食', reading: 'た' },
-            { base: '眠', reading: 'ねむ' }
-          ]
+          ja: '{昼|ひる}ごはんを {食|た}べて、{眠|ねむ}く なりました。'
         },
         {
           prompt: {
             en: 'I practiced every day and got stronger.',
             vi: 'Ngày nào cũng luyện tập nên tôi đã mạnh lên.'
           },
-          jp: '毎日 練習して、強く なりました。',
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'にち' },
-            { base: '練', reading: 'れん' },
-            { base: '習', reading: 'しゅう' },
-            { base: '強', reading: 'つよ' }
-          ]
+          ja: '{毎|まい}{日|にち} {練|れん}{習|しゅう}して、{強|つよ}く なりました。'
         },
         {
           prompt: { en: 'My eyesight has gotten worse lately.', vi: 'Dạo này mắt tôi kém đi.' },
-          jp: '最近 目が 悪く なりました。',
-          ruby: [
-            { base: '最', reading: 'さい' },
-            { base: '近', reading: 'きん' },
-            { base: '目', reading: 'め' },
-            { base: '悪', reading: 'わる' }
-          ]
+          ja: '{最|さい}{近|きん} {目|め}が {悪|わる}く なりました。'
         },
         {
           prompt: { en: 'It will soon become summer.', vi: 'Sắp đến mùa hè.' },
-          jp: 'もうすぐ 夏に なります。',
-          ruby: [{ base: '夏', reading: 'なつ' }]
+          ja: 'もうすぐ {夏|なつ}に なります。'
         },
         {
           prompt: {
             en: 'My condition is gradually getting better.',
             vi: 'Tình trạng của tôi dần tốt lên.'
           },
-          jp: '調子が だんだん よく なります。',
-          ruby: [
-            { base: '調', reading: 'ちょう' },
-            { base: '子', reading: 'し' }
-          ]
+          ja: '{調|ちょう}{子|し}が だんだん よく なります。'
         },
         {
           prompt: {
             en: 'I took the medicine and got better.',
             vi: 'Uống thuốc xong tôi đã khỏe lại.'
           },
-          jp: '薬を 飲んで、元気に なりました。',
-          ruby: [
-            { base: '薬', reading: 'くすり' },
-            { base: '飲', reading: 'の' },
-            { base: '元', reading: 'げん' },
-            { base: '気', reading: 'き' }
-          ]
+          ja: '{薬|くすり}を {飲|の}んで、{元|げん}{気|き}に なりました。'
         }
       ]
     }
@@ -291,35 +169,26 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
   phrases: [
     {
       prompt: { en: 'Cheers!', vi: 'Cạn chén! / Nâng cốc!' },
-      jp: '乾杯',
-      ruby: [
-        { base: '乾', reading: 'かん' },
-        { base: '杯', reading: 'ぱい' }
-      ]
+      ja: '{乾|かん}{杯|ぱい}'
     },
     {
       prompt: {
         en: 'diet (go on a diet)',
         vi: 'việc ăn kiêng, chế độ giảm cân'
       },
-      jp: 'ダイエット'
+      ja: 'ダイエット'
     },
     {
       prompt: { en: 'excessive, impossible', vi: 'không thể, quá sức' },
-      jp: '無理です。',
-      ruby: [
-        { base: '無', reading: 'む' },
-        { base: '理', reading: 'り' }
-      ]
+      ja: '{無|む}{理|り}です。'
     },
     {
       prompt: { en: "good for one's health", vi: 'tốt cho sức khỏe' },
-      jp: '体に いい',
-      ruby: [{ base: '体', reading: 'からだ' }]
+      ja: '{体|からだ}に いい'
     },
     {
       prompt: { en: 'Yes, that is right. / I agree.', vi: 'Đúng thế ạ. / Vâng, phải.' },
-      jp: 'そうですね。'
+      ja: 'そうですね。'
     }
   ]
 };

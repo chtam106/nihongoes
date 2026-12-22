@@ -1,5 +1,7 @@
 'use client';
 
+import { vocabFlashcardItem } from '@/constants/flashcards/catalog.ts';
+import { rubyPlain, vocabHeadwordParts } from '@/utils/ruby-text.ts';
 import { useState } from 'react';
 import { useParams } from 'next/navigation';
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
@@ -85,7 +87,7 @@ function VocabularySection({ lesson }: VocabularySectionProps) {
         cards={lesson.vocab.map((item, index) => ({
           id: flashcardCardId(lesson.number, index),
           type: 'vocab',
-          item
+          item: vocabFlashcardItem(item)
         }))}
         locale={locale}
       />
@@ -118,26 +120,30 @@ function PhrasesSection({ lesson }: PhrasesSectionProps) {
           gap: 1.5
         }}
       >
-        {lesson.phrases.map((phrase, index) => (
-          <SaveableCard
-            key={`phrase-${index}-${phrase.kana}`}
-            cardId={flashcardCardId(lesson.number, lesson.vocab.length + index)}
-            cardType="phrase"
-            askText={phrase.kanji ?? phrase.kana}
-            askContext={{ meaning: phrase.meaning[locale] }}
-          >
-            <SpeakableSurface
-              text={phrase.speech ?? phrase.kana}
-              sx={{ p: 1.5, height: '100%', display: 'flex', flexDirection: 'column' }}
+        {lesson.phrases.map((phrase, index) => {
+          const headword = vocabHeadwordParts(phrase);
+
+          return (
+            <SaveableCard
+              key={`phrase-${index}-${headword.kana}`}
+              cardId={flashcardCardId(lesson.number, lesson.vocab.length + index)}
+              cardType="phrase"
+              askText={headword.kanji ?? headword.kana}
+              askContext={{ meaning: phrase.meaning[locale] }}
             >
-              <VocabHeadword item={phrase} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
-              <Typography variant="body2" sx={{ mt: 0.5 }}>
-                {phrase.meaning[locale]}
-              </Typography>
-              <WordKanjiGlossList word={phrase.kanji} />
-            </SpeakableSurface>
-          </SaveableCard>
-        ))}
+              <SpeakableSurface
+                text={phrase.speech ?? headword.kana}
+                sx={{ p: 1.5, height: '100%', display: 'flex', flexDirection: 'column' }}
+              >
+                <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
+                <Typography variant="body2" sx={{ mt: 0.5 }}>
+                  {phrase.meaning[locale]}
+                </Typography>
+                <WordKanjiGlossList word={headword.kanji} />
+              </SpeakableSurface>
+            </SaveableCard>
+          );
+        })}
       </Box>
     </Box>
   );
@@ -187,7 +193,7 @@ function ConversationSceneBlock({
   );
   const player = useDialoguePlayer(
     playLines.map(({ line, voice, speaker }) => ({
-      text: formatJapaneseDisplay(line.jp),
+      text: formatJapaneseDisplay(rubyPlain(line.ja)),
       voice,
       speaker
     }))

@@ -1,80 +1,55 @@
 import fs from 'fs';
 import path from 'path';
 
+/**
+ * Ruby audit for course data. Japanese text carries its furigana inline as ruby
+ * markup (`{田|た}{中|なか}さん`, see `src/utils/ruby-text.ts`), so the checks are:
+ * every kanji sits inside a `{base|reading}`, the markup is well formed, one
+ * segment covers one kanji, and a vocab `reading` override agrees with its word.
+ */
+
 const kanji = /[\u4e00-\u9fff]/;
 /** Iteration mark 々 needs its own ruby segment (same as a kanji) for display. */
 const needsRuby = /[\u4e00-\u9fff々]/;
 const kanaWord =
   /(?:がくせい|せんせい|かいしゃいん|なんですか|なんさい|おなまえ|しつれい|にほんご|にほんの|わたしの|あのひと|あのかた|ほん|じしょ|とけい|かさ|かぎ|えんぴつ|ざっし|きょうしつ|じむしょ|しょくどう|かいぎしつ|うけつけ|べんきょう|でんわ|なんじ)/;
 
-function parseBases(s) {
-  return s ? [...s.matchAll(/base:\s*'([^']+)'/g)].map((m) => m[1]) : [];
+const SEGMENT = /\{([^{}|]+)\|([^{}|]+)\}/g;
+/** A single- or double-quoted string literal (Prettier picks double quotes when the text has a '). */
+const STRING = `('(?:\\\\.|[^'\\\\])*'|"(?:\\\\.|[^"\\\\])*")`;
+/** The text of a literal matched by `STRING`. */
+const unescape = (literal) =>
+  literal.slice(1, -1).replace(/\\(.)/g, (_m, char) => (char === 'n' ? '\n' : char));
+
+/** Surface text, segments, and whether braces or bars are left over. */
+function parseMarkup(markup) {
+  const segments = [];
+  const text = markup.replace(SEGMENT, (_m, base, reading) => {
+    segments.push({ base, reading });
+    return base;
+  });
+  return { text, segments, malformed: /[{}|]/.test(text) };
 }
 
-function parseSegments(s) {
-  return s
-    ? [...s.matchAll(/base:\s*'([^']+)',\s*reading:\s*'([^']+)'/g)].map((m) => ({
-        base: m[1],
-        reading: m[2]
-      }))
-    : [];
+/** Kanji / 々 left outside any `{base|reading}`. */
+function misses(markup) {
+  const outside = markup.replace(SEGMENT, '');
+  return [...new Set([...outside].filter((char) => needsRuby.test(char)))];
 }
 
-/**
- * Rebuild a word's reading by swapping each rubied kanji/々 for its reading and
- * keeping the kana in between. Catches a truncated reading (間 as あい instead
- * of あいだ) that a base-coverage check cannot see. Author an explicit
- * `{ base: '々', reading }` segment (rendaku e.g. 時々 -> とき/どき); do not
- * rely on auto-repeat here.
- */
-function spellOut(surface, segments) {
-  let out = '';
-  let pos = 0;
-  let si = 0;
-  while (pos < surface.length) {
-    const seg = segments[si];
-    if (seg && surface.startsWith(seg.base, pos)) {
-      out += seg.reading;
-      pos += seg.base.length;
-      si += 1;
-      continue;
-    }
-    out += surface[pos];
-    pos += 1;
-  }
-  return out;
-}
+/** The text spelled in kana, every segment's reading in place of its kanji. */
+const spell = (markup) => markup.replace(SEGMENT, (_m, _base, reading) => reading);
 
 const digit = /[0-9\uff10-\uff19]/;
 const stripSpace = (s) => s.replace(/[\s\u3000]/g, '');
 
 /**
- * A headword may list interchangeable kanji forms (速い、早い) while `kana`
- * holds the single shared reading, so accept any one alternative.
+ * A headword may list interchangeable kanji forms (速い、早い) while `reading`
+ * holds the single shared kana, so accept any one alternative.
  */
-function readingMatches(surface, kana, segments) {
-  const want = stripSpace(kana);
-  const candidates = [surface, ...surface.split('、')];
-  return candidates.some((candidate) => stripSpace(spellOut(candidate, segments)) === want);
-}
-
-function auditJp(text, bases) {
-  const miss = [];
-  const stuck = [];
-  let pos = 0;
-  let si = 0;
-  while (pos < text.length) {
-    const seg = bases[si];
-    if (seg && text.startsWith(seg, pos)) {
-      pos += seg.length;
-      si += 1;
-      continue;
-    }
-    if (needsRuby.test(text[pos])) miss.push(text[pos]);
-    pos += 1;
-  }
-  for (; si < bases.length; si += 1) stuck.push(bases[si]);
-  return { miss: [...new Set(miss)], stuck };
+function readingMatches(markup, reading) {
+  const want = stripSpace(reading);
+  return [markup, ...markup.split('、')].some((candidate) => stripSpace(spell(candidate)) === want);
 }
 
 function objectBounds(text, fromIndex) {
@@ -92,127 +67,111 @@ function objectBounds(text, fromIndex) {
   return [objStart, text.length];
 }
 
-function objectBoundsContaining(text, fromIndex, needle) {
-  let searchFrom = fromIndex;
-  while (searchFrom >= 0) {
-    let i = searchFrom;
-    while (i >= 0 && text[i] !== '{') i -= 1;
-    if (i < 0) break;
-    const bounds = objectBounds(text, i);
-    const obj = text.slice(bounds[0], bounds[1]);
-    if (obj.includes(needle)) return bounds;
-    searchFrom = i - 1;
-  }
-  return objectBounds(text, fromIndex);
+/** The object literal holding the property at `index` (braces inside strings are markup, so skip them). */
+function enclosingObject(text, index) {
+  // Blank every string literal first: ruby markup braces would throw the depth count off.
+  const blanked = text.replace(new RegExp(STRING, 'g'), (s) => `'${' '.repeat(s.length - 2)}'`);
+  const [start, end] = objectBounds(blanked, index);
+  return text.slice(start, end);
 }
 
 function scanChunk(chunk, label) {
   const issues = [];
+  const malformed = (field, markup) =>
+    issues.push({ file: label, kind: 'markup-malformed', [field]: markup });
 
-  for (const m of chunk.matchAll(/jp:\s*'((?:\\'|[^'])*)'/g)) {
-    const jp = m[1].replace(/\\'/g, "'");
-    const needle = m[0];
-    const [objStart, objEnd] = objectBoundsContaining(chunk, m.index, needle);
-    const obj = chunk.slice(objStart, objEnd);
-
-    if (kanaWord.test(jp)) issues.push({ file: label, kind: 'kana-jp', jp });
-    if (!kanji.test(jp)) continue;
-
-    const rm = obj.match(/ruby:\s*\[([\s\S]*?)\]/);
-    const bases = parseBases(rm?.[1]);
-    if (!bases.length) issues.push({ file: label, kind: 'kanji-no-ruby', jp });
-    else {
-      const { miss, stuck } = auditJp(jp, bases);
-      if (miss.length || stuck.length) {
-        issues.push({ file: label, kind: 'ruby-mismatch', jp, miss, stuck });
-      }
-    }
-  }
-
-  for (const m of chunk.matchAll(/kanji:\s*'((?:\\'|[^'])*)'/g)) {
-    const surface = m[1].replace(/\\'/g, "'");
-    if (!kanji.test(surface)) continue;
-
-    const needle = m[0];
-    const [objStart, objEnd] = objectBoundsContaining(chunk, m.index, needle);
-    const obj = chunk.slice(objStart, objEnd);
-    const kanaM = obj.match(/kana:\s*'((?:\\'|[^'])*)'/);
-    const kana = kanaM ? kanaM[1].replace(/\\'/g, "'") : '';
-    // VocabHeadword skips furigana when kanji === kana; kana must be pure kana.
-    if (kana && surface === kana) {
-      issues.push({ file: label, kind: 'kanji-eq-kana', kanji: surface, kana });
+  // Sentences and other Japanese lines: every kanji needs ruby.
+  for (const m of chunk.matchAll(new RegExp(`\\b(ja|display|titleJa):\\s*${STRING}`, 'g'))) {
+    const markup = unescape(m[2]);
+    const { text, malformed: bad } = parseMarkup(markup);
+    if (bad) {
+      malformed(m[1], markup);
       continue;
     }
+    if (m[1] === 'ja' && kanaWord.test(text))
+      issues.push({ file: label, kind: 'kana-jp', jp: text });
+    const miss = misses(markup);
+    if (miss.length) issues.push({ file: label, kind: 'ruby-mismatch', [m[1]]: text, miss });
+  }
 
-    const rm = obj.match(/ruby:\s*\[([\s\S]*?)\]/);
-    const bases = parseBases(rm?.[1]);
-    if (!bases.length) issues.push({ file: label, kind: 'kanji-no-ruby', kanji: surface });
-    else {
-      const { miss, stuck } = auditJp(surface, bases);
-      if (miss.length || stuck.length) {
-        issues.push({ file: label, kind: 'ruby-mismatch', kanji: surface, miss, stuck });
-        continue;
-      }
-
-      if (kanji.test(kana)) {
-        issues.push({ file: label, kind: 'kana-has-kanji', kanji: surface, kana });
-        continue;
-      }
-
-      // A digit is spelled out in `kana` (2階 -> にかい), so the surface cannot
-      // be reconstructed from ruby alone.
-      if (digit.test(surface)) continue;
-
-      const segments = parseSegments(rm?.[1]);
-      if (kana && !readingMatches(surface, kana, segments)) {
-        issues.push({
-          file: label,
-          kind: 'reading-mismatch',
-          kanji: surface,
-          kana,
-          spelled: spellOut(surface, segments)
-        });
-      }
+  // Vocab headwords.
+  for (const m of chunk.matchAll(new RegExp(`\\bword:\\s*${STRING}`, 'g'))) {
+    const markup = unescape(m[1]);
+    const { text: surface, malformed: bad } = parseMarkup(markup);
+    if (bad) {
+      malformed('word', markup);
+      continue;
+    }
+    const miss = misses(markup);
+    if (miss.length) {
+      issues.push({ file: label, kind: 'ruby-mismatch', word: surface, miss });
+      continue;
+    }
+    const readingM = enclosingObject(chunk, m.index).match(new RegExp(`\\breading:\\s*${STRING}`));
+    if (!readingM) continue;
+    const reading = unescape(readingM[1]);
+    if (kanji.test(reading)) {
+      issues.push({ file: label, kind: 'kana-has-kanji', word: surface, reading });
+      continue;
+    }
+    if (spell(markup) === reading) {
+      // `vocabKana` spells this already: the override only repeats it.
+      issues.push({ file: label, kind: 'redundant-reading', word: surface, reading });
+      continue;
+    }
+    // A digit is spelled out in the reading (2階 -> にかい), so it cannot be rebuilt from ruby.
+    if (digit.test(surface)) continue;
+    if (!readingMatches(markup, reading)) {
+      issues.push({
+        file: label,
+        kind: 'reading-mismatch',
+        word: surface,
+        reading,
+        spelled: spell(markup)
+      });
     }
   }
 
-  for (const m of chunk.matchAll(/pattern:\s*'([^']*)'/g)) {
-    const pattern = m[1];
-    const [objStart, objEnd] = objectBounds(chunk, m.index);
-    const obj = chunk.slice(objStart, objEnd);
+  for (const m of chunk.matchAll(new RegExp(`\\bpattern:\\s*${STRING}`, 'g'))) {
+    const markup = unescape(m[1]);
+    const { text: pattern, malformed: bad } = parseMarkup(markup);
+    if (bad) {
+      malformed('pattern', markup);
+      continue;
+    }
     const contrastsNanReadings = pattern.includes('なん') && pattern.includes('なに');
-    if (/なん[^']/.test(pattern) && !contrastsNanReadings) {
+    if (/なん./.test(pattern) && !contrastsNanReadings) {
       issues.push({ file: label, kind: 'pattern-kana', pattern });
     }
-    if (kanji.test(pattern) && !obj.includes('patternRuby')) {
-      issues.push({ file: label, kind: 'pattern-no-ruby', pattern });
-    }
+    const miss = misses(markup);
+    if (miss.length) issues.push({ file: label, kind: 'pattern-no-ruby', pattern, miss });
   }
 
+  // Grammar titles and explanations quote Japanese inside en / vi prose.
   for (const m of chunk.matchAll(
-    /explanation:\s*\{\s*en:\s*'((?:\\'|[^'])*)',\s*vi:\s*'((?:\\'|[^'])*)'\s*\}/g
+    new RegExp(
+      `\\b(explanation|title):\\s*\\{\\s*en:\\s*${STRING},\\s*vi:\\s*${STRING}\\s*\\}`,
+      'g'
+    )
   )) {
-    const after = chunk.slice(m.index + m[0].length);
     for (const [loc, raw] of [
-      ['en', m[1]],
-      ['vi', m[2]]
+      ['en', m[2]],
+      ['vi', m[3]]
     ]) {
-      const text = raw.replace(/\\'/g, "'");
-      if (!kanji.test(text)) continue;
-      const rm = after.match(/^\s*,\s*explanationRuby:\s*\[([\s\S]*?)\]/);
-      if (!rm) {
-        issues.push({ file: label, kind: 'explanation-no-ruby', loc, text: text.slice(0, 100) });
-      } else {
-        const { miss } = auditJp(text, parseBases(rm[1]));
-        if (miss.length) {
-          issues.push({
-            file: label,
-            kind: 'explanation-ruby-mismatch',
-            loc,
-            text: text.slice(0, 100),
-            miss
-          });
-        }
+      const markup = unescape(raw);
+      if (parseMarkup(markup).malformed) {
+        malformed(`${m[1]}.${loc}`, markup.slice(0, 100));
+        continue;
+      }
+      const miss = misses(markup);
+      if (miss.length && m[1] === 'explanation') {
+        issues.push({
+          file: label,
+          kind: 'explanation-ruby-mismatch',
+          loc,
+          text: parseMarkup(markup).text.slice(0, 100),
+          miss
+        });
       }
     }
   }
@@ -220,126 +179,27 @@ function scanChunk(chunk, label) {
   return issues;
 }
 
-const l1 = fs.readFileSync('src/constants/courses/n5/lessons-1.ts', 'utf8');
-const l2 = fs.readFileSync('src/constants/courses/n5/lessons-2.ts', 'utf8');
-const l3 = fs.readFileSync('src/constants/courses/n5/lessons-3.ts', 'utf8');
-const l4 = fs.readFileSync('src/constants/courses/n5/lessons-4.ts', 'utf8');
-const l5 = fs.readFileSync('src/constants/courses/n5/lessons-5.ts', 'utf8');
-const l6 = fs.readFileSync('src/constants/courses/n5/lessons-6.ts', 'utf8');
-const l7 = fs.readFileSync('src/constants/courses/n5/lessons-7.ts', 'utf8');
-const l8 = fs.readFileSync('src/constants/courses/n5/lessons-8.ts', 'utf8');
-const l9 = fs.readFileSync('src/constants/courses/n5/lessons-9.ts', 'utf8');
-const l10 = fs.readFileSync('src/constants/courses/n5/lessons-10.ts', 'utf8');
-const l11 = fs.readFileSync('src/constants/courses/n5/lessons-11.ts', 'utf8');
-const l12 = fs.readFileSync('src/constants/courses/n5/lessons-12.ts', 'utf8');
-const l13 = fs.readFileSync('src/constants/courses/n5/lessons-13.ts', 'utf8');
-const l14 = fs.readFileSync('src/constants/courses/n5/lessons-14.ts', 'utf8');
-const l15 = fs.readFileSync('src/constants/courses/n5/lessons-15.ts', 'utf8');
-const l16 = fs.readFileSync('src/constants/courses/n5/lessons-16.ts', 'utf8');
-const l17 = fs.readFileSync('src/constants/courses/n5/lessons-17.ts', 'utf8');
-const l18 = fs.readFileSync('src/constants/courses/n5/lessons-18.ts', 'utf8');
-const l19 = fs.readFileSync('src/constants/courses/n5/lessons-19.ts', 'utf8');
-const l20 = fs.readFileSync('src/constants/courses/n5/lessons-20.ts', 'utf8');
-const l21 = fs.readFileSync('src/constants/courses/n5/lessons-21.ts', 'utf8');
-const l22 = fs.readFileSync('src/constants/courses/n5/lessons-22.ts', 'utf8');
-const l23 = fs.readFileSync('src/constants/courses/n5/lessons-23.ts', 'utf8');
-const l24 = fs.readFileSync('src/constants/courses/n5/lessons-24.ts', 'utf8');
-const l25 = fs.readFileSync('src/constants/courses/n5/lessons-25.ts', 'utf8');
-const l26 = fs.readFileSync('src/constants/courses/n4/lessons-26.ts', 'utf8');
-const l27 = fs.readFileSync('src/constants/courses/n4/lessons-27.ts', 'utf8');
-const l28 = fs.readFileSync('src/constants/courses/n4/lessons-28.ts', 'utf8');
-const l29 = fs.readFileSync('src/constants/courses/n4/lessons-29.ts', 'utf8');
-const l30 = fs.readFileSync('src/constants/courses/n4/lessons-30.ts', 'utf8');
-const l31 = fs.readFileSync('src/constants/courses/n4/lessons-31.ts', 'utf8');
-const l32 = fs.readFileSync('src/constants/courses/n4/lessons-32.ts', 'utf8');
-const l33 = fs.readFileSync('src/constants/courses/n4/lessons-33.ts', 'utf8');
-const l34 = fs.readFileSync('src/constants/courses/n4/lessons-34.ts', 'utf8');
-const l35 = fs.readFileSync('src/constants/courses/n4/lessons-35.ts', 'utf8');
-const l36 = fs.readFileSync('src/constants/courses/n4/lessons-36.ts', 'utf8');
-const l37 = fs.readFileSync('src/constants/courses/n4/lessons-37.ts', 'utf8');
-const l38 = fs.readFileSync('src/constants/courses/n4/lessons-38.ts', 'utf8');
-const l39 = fs.readFileSync('src/constants/courses/n4/lessons-39.ts', 'utf8');
-const l40 = fs.readFileSync('src/constants/courses/n4/lessons-40.ts', 'utf8');
-const l41 = fs.readFileSync('src/constants/courses/n4/lessons-41.ts', 'utf8');
-const l42 = fs.readFileSync('src/constants/courses/n4/lessons-42.ts', 'utf8');
-const l43 = fs.readFileSync('src/constants/courses/n4/lessons-43.ts', 'utf8');
-const l44 = fs.readFileSync('src/constants/courses/n4/lessons-44.ts', 'utf8');
-const l45 = fs.readFileSync('src/constants/courses/n4/lessons-45.ts', 'utf8');
-const l46 = fs.readFileSync('src/constants/courses/n4/lessons-46.ts', 'utf8');
-const l47 = fs.readFileSync('src/constants/courses/n4/lessons-47.ts', 'utf8');
-const l48 = fs.readFileSync('src/constants/courses/n4/lessons-48.ts', 'utf8');
-const l49 = fs.readFileSync('src/constants/courses/n4/lessons-49.ts', 'utf8');
-const l50 = fs.readFileSync('src/constants/courses/n4/lessons-50.ts', 'utf8');
-const all = [
-  ...scanChunk(l1, 'L1'),
-  ...scanChunk(l2, 'L2'),
-  ...scanChunk(l3, 'L3'),
-  ...scanChunk(l4, 'L4'),
-  ...scanChunk(l5, 'L5'),
-  ...scanChunk(l6, 'L6'),
-  ...scanChunk(l7, 'L7'),
-  ...scanChunk(l8, 'L8'),
-  ...scanChunk(l9, 'L9'),
-  ...scanChunk(l10, 'L10'),
-  ...scanChunk(l11, 'L11'),
-  ...scanChunk(l12, 'L12'),
-  ...scanChunk(l13, 'L13'),
-  ...scanChunk(l14, 'L14'),
-  ...scanChunk(l15, 'L15'),
-  ...scanChunk(l16, 'L16'),
-  ...scanChunk(l17, 'L17'),
-  ...scanChunk(l18, 'L18'),
-  ...scanChunk(l19, 'L19'),
-  ...scanChunk(l20, 'L20'),
-  ...scanChunk(l21, 'L21'),
-  ...scanChunk(l22, 'L22'),
-  ...scanChunk(l23, 'L23'),
-  ...scanChunk(l24, 'L24'),
-  ...scanChunk(l25, 'L25'),
-  ...scanChunk(l26, 'L26'),
-  ...scanChunk(l27, 'L27'),
-  ...scanChunk(l28, 'L28'),
-  ...scanChunk(l29, 'L29'),
-  ...scanChunk(l30, 'L30'),
-  ...scanChunk(l31, 'L31'),
-  ...scanChunk(l32, 'L32'),
-  ...scanChunk(l33, 'L33'),
-  ...scanChunk(l34, 'L34'),
-  ...scanChunk(l35, 'L35'),
-  ...scanChunk(l36, 'L36'),
-  ...scanChunk(l37, 'L37'),
-  ...scanChunk(l38, 'L38'),
-  ...scanChunk(l39, 'L39'),
-  ...scanChunk(l40, 'L40'),
-  ...scanChunk(l41, 'L41'),
-  ...scanChunk(l42, 'L42'),
-  ...scanChunk(l43, 'L43'),
-  ...scanChunk(l44, 'L44'),
-  ...scanChunk(l45, 'L45'),
-  ...scanChunk(l46, 'L46'),
-  ...scanChunk(l47, 'L47'),
-  ...scanChunk(l48, 'L48'),
-  ...scanChunk(l49, 'L49'),
-  ...scanChunk(l50, 'L50'),
-  ...fs
-    .readdirSync('src/constants/courses/n5/sentence-writing')
-    .filter((file) => file.startsWith('lesson-') && file.endsWith('.ts'))
-    .flatMap((file) =>
-      scanChunk(
-        fs.readFileSync(path.join('src/constants/courses/n5/sentence-writing', file), 'utf8'),
-        `n5/sw/${file}`
-      )
-    ),
-  ...fs
-    .readdirSync('src/constants/courses/n4/sentence-writing')
-    .filter((file) => file.startsWith('lesson-') && file.endsWith('.ts'))
-    .flatMap((file) =>
-      scanChunk(
-        fs.readFileSync(path.join('src/constants/courses/n4/sentence-writing', file), 'utf8'),
-        `n4/sw/${file}`
-      )
-    )
+const lessonFiles = [
+  ...Array.from({ length: 25 }, (_, i) => [
+    `src/constants/courses/n5/lessons-${i + 1}.ts`,
+    `L${i + 1}`
+  ]),
+  ...Array.from({ length: 25 }, (_, i) => [
+    `src/constants/courses/n4/lessons-${i + 26}.ts`,
+    `L${i + 26}`
+  ])
 ];
+const sentenceFiles = ['n5', 'n4'].flatMap((level) => {
+  const dir = `src/constants/courses/${level}/sentence-writing`;
+  return fs
+    .readdirSync(dir)
+    .filter((file) => file.startsWith('lesson-') && file.endsWith('.ts'))
+    .map((file) => [path.join(dir, file), `${level}/sw/${file}`]);
+});
+const all = [...lessonFiles, ...sentenceFiles].flatMap(([file, label]) =>
+  scanChunk(fs.readFileSync(file, 'utf8'), label)
+);
+
 /**
  * One ruby segment per kanji, so adjacent readings alternate colors: a segment
  * covering several kanji (学生 = がくせい) shows one color. Only whole-word
@@ -374,10 +234,18 @@ const walkTs = (dir) =>
           : []
     );
 for (const file of walkTs('src/constants/courses')) {
-  for (const { base, reading } of parseSegments(fs.readFileSync(file, 'utf8'))) {
-    const chars = [...base].filter((char) => needsRuby.test(char));
-    if (chars.length > 1 && !JUKUJIKUN.has(base)) {
-      all.push({ file, kind: 'compound-segment', base, reading });
+  for (const m of fs.readFileSync(file, 'utf8').matchAll(new RegExp(STRING, 'g'))) {
+    const markup = unescape(m[1]);
+    if (!markup.includes('{')) continue;
+    const { segments, malformed } = parseMarkup(markup);
+    if (malformed && /\{[^{}]*\|/.test(markup)) {
+      all.push({ file, kind: 'markup-malformed', text: markup.slice(0, 100) });
+    }
+    for (const { base, reading } of segments) {
+      const chars = [...base].filter((char) => needsRuby.test(char));
+      if (chars.length > 1 && !JUKUJIKUN.has(base)) {
+        all.push({ file, kind: 'compound-segment', base, reading });
+      }
     }
   }
 }

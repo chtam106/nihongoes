@@ -10,112 +10,49 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
             en: 'I take a shower, eat breakfast, and go to the office.',
             vi: 'Tôi tắm vòi sen, ăn sáng, rồi đi làm.'
           },
-          jp: 'シャワーを 浴びて、朝ごはんを 食べて、会社へ 行きます。',
-          ruby: [
-            { base: '浴', reading: 'あ' },
-            { base: '朝', reading: 'あさ' },
-            { base: '食', reading: 'た' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: 'シャワーを {浴|あ}びて、{朝|あさ}ごはんを {食|た}べて、{会|かい}{社|しゃ}へ {行|い}きます。'
         },
         {
           prompt: {
             en: 'I get on a train, transfer at Umeda, and take bus number 8.',
             vi: 'Tôi lên tàu điện, chuyển tàu ở Umeda, rồi lên xe buýt số 8.'
           },
-          jp: '電車に 乗って、梅田で 乗り換えて、8番の バスに 乗ります。',
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '乗', reading: 'の' },
-            { base: '梅', reading: 'うめ' },
-            { base: '田', reading: 'だ' },
-            { base: '乗', reading: 'の' },
-            { base: '換', reading: 'か' },
-            { base: '番', reading: 'ばん' },
-            { base: '乗', reading: 'の' }
-          ]
+          ja: '{電|でん}{車|しゃ}に {乗|の}って、{梅|うめ}{田|だ}で {乗|の}り{換|か}えて、8{番|ばん}の バスに {乗|の}ります。'
         },
         {
           prompt: {
             en: 'I enter the bank, withdraw money, and leave.',
             vi: 'Tôi vào ngân hàng, rút tiền, rồi ra.'
           },
-          jp: '銀行に 入って、お金を 下ろして、出ます。',
-          ruby: [
-            { base: '銀', reading: 'ぎん' },
-            { base: '行', reading: 'こう' },
-            { base: '入', reading: 'はい' },
-            { base: '金', reading: 'かね' },
-            { base: '下', reading: 'お' },
-            { base: '出', reading: 'で' }
-          ]
+          ja: '{銀|ぎん}{行|こう}に {入|はい}って、お{金|かね}を {下|お}ろして、{出|で}ます。'
         },
         {
           prompt: {
             en: 'I go jogging, take a shower, and drink tea.',
             vi: 'Tôi chạy bộ, tắm vòi sen, rồi uống trà.'
           },
-          jp: 'ジョギングを して、シャワーを 浴びて、お茶を 飲みます。',
-          ruby: [
-            { base: '浴', reading: 'あ' },
-            { base: '茶', reading: 'ちゃ' },
-            { base: '飲', reading: 'の' }
-          ]
+          ja: 'ジョギングを して、シャワーを {浴|あ}びて、お{茶|ちゃ}を {飲|の}みます。'
         },
         {
           prompt: {
             en: 'I visit a temple, go to a shrine, and call a friend.',
             vi: 'Tôi tham quan chùa, đến đền, rồi gọi điện cho một người bạn.'
           },
-          jp: 'お寺を 見学して、神社へ 行って、友達に 電話します。',
-          ruby: [
-            { base: '寺', reading: 'てら' },
-            { base: '見', reading: 'けん' },
-            { base: '学', reading: 'がく' },
-            { base: '神', reading: 'じん' },
-            { base: '社', reading: 'じゃ' },
-            { base: '行', reading: 'い' },
-            { base: '友', reading: 'とも' },
-            { base: '達', reading: 'だち' },
-            { base: '電', reading: 'でん' },
-            { base: '話', reading: 'わ' }
-          ]
+          ja: 'お{寺|てら}を {見|けん}{学|がく}して、{神|じん}{社|じゃ}へ {行|い}って、{友|とも}{達|だち}に {電|でん}{話|わ}します。'
         },
         {
           prompt: {
             en: 'Insert the card, enter your PIN, and withdraw the money.',
             vi: 'Cho thẻ vào, bấm mã số rồi rút tiền.'
           },
-          jp: 'カードを 入れて、番号を 押して、お金を 下ろします。',
-          ruby: [
-            { base: '入', reading: 'い' },
-            { base: '番', reading: 'ばん' },
-            { base: '号', reading: 'ごう' },
-            { base: '押', reading: 'お' },
-            { base: '金', reading: 'かね' },
-            { base: '下', reading: 'お' }
-          ]
+          ja: 'カードを {入|い}れて、{番|ばん}{号|ごう}を {押|お}して、お{金|かね}を {下|お}ろします。'
         },
         {
           prompt: {
             en: 'I arrive at the university, go into the classroom, and attend class.',
             vi: 'Tôi đến trường, vào lớp rồi học.'
           },
-          jp: '大学に 着いて、教室に 入って、授業を 受けます。',
-          ruby: [
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' },
-            { base: '着', reading: 'つ' },
-            { base: '教', reading: 'きょう' },
-            { base: '室', reading: 'しつ' },
-            { base: '入', reading: 'はい' },
-            { base: '授', reading: 'じゅ' },
-            { base: '業', reading: 'ぎょう' },
-            { base: '受', reading: 'う' }
-          ]
+          ja: '{大|だい}{学|がく}に {着|つ}いて、{教|きょう}{室|しつ}に {入|はい}って、{授|じゅ}{業|ぎょう}を {受|う}けます。'
         }
       ]
     },
@@ -124,51 +61,23 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'This road is long and dark.', vi: 'Con đường này dài và tối.' },
-          jp: 'この 道は 長くて、暗いです。',
-          ruby: [
-            { base: '道', reading: 'みち' },
-            { base: '長', reading: 'なが' },
-            { base: '暗', reading: 'くら' }
-          ]
+          ja: 'この {道|みち}は {長|なが}くて、{暗|くら}いです。'
         },
         {
           prompt: { en: 'He is young and tall.', vi: 'Anh ấy trẻ và cao.' },
-          jp: '彼は 若くて、背が 高いです。',
-          ruby: [
-            { base: '彼', reading: 'かれ' },
-            { base: '若', reading: 'わか' },
-            { base: '背', reading: 'せ' },
-            { base: '高', reading: 'たか' }
-          ]
+          ja: '{彼|かれ}は {若|わか}くて、{背|せ}が {高|たか}いです。'
         },
         {
           prompt: { en: 'The room is bright and wide.', vi: 'Căn phòng sáng và rộng.' },
-          jp: '部屋は 明るくて、広いです。',
-          ruby: [
-            { base: '部', reading: 'へ' },
-            { base: '屋', reading: 'や' },
-            { base: '明', reading: 'あか' },
-            { base: '広', reading: 'ひろ' }
-          ]
+          ja: '{部|へ}{屋|や}は {明|あか}るくて、{広|ひろ}いです。'
         },
         {
           prompt: { en: 'This skirt is short and cheap.', vi: 'Váy này ngắn và rẻ.' },
-          jp: 'この スカートは 短くて、安いです。',
-          ruby: [
-            { base: '短', reading: 'みじか' },
-            { base: '安', reading: 'やす' }
-          ]
+          ja: 'この スカートは {短|みじか}くて、{安|やす}いです。'
         },
         {
           prompt: { en: 'Her hair is long and black.', vi: 'Tóc cô ấy dài và đen.' },
-          jp: '彼女の 髪は 長くて、黒いです。',
-          ruby: [
-            { base: '彼', reading: 'かの' },
-            { base: '女', reading: 'じょ' },
-            { base: '髪', reading: 'かみ' },
-            { base: '長', reading: 'なが' },
-            { base: '黒', reading: 'くろ' }
-          ]
+          ja: '{彼|かの}{女|じょ}の {髪|かみ}は {長|なが}くて、{黒|くろ}いです。'
         }
       ]
     },
@@ -180,61 +89,32 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
             en: 'This shop is convenient and the service is good.',
             vi: 'Cửa hàng này tiện và dịch vụ tốt.'
           },
-          jp: 'この 店は 便利で、サービスが いいです。',
-          ruby: [
-            { base: '店', reading: 'みせ' },
-            { base: '便', reading: 'べん' },
-            { base: '利', reading: 'り' }
-          ]
+          ja: 'この {店|みせ}は {便|べん}{利|り}で、サービスが いいです。'
         },
         {
           prompt: {
             en: 'This place is quiet and there is a lot of greenery.',
             vi: 'Chỗ này yên tĩnh và nhiều cây xanh.'
           },
-          jp: 'ここは 静かで、緑が 多いです。',
-          ruby: [
-            { base: '静', reading: 'しず' },
-            { base: '緑', reading: 'みどり' },
-            { base: '多', reading: 'おお' }
-          ]
+          ja: 'ここは {静|しず}かで、{緑|みどり}が {多|おお}いです。'
         },
         {
           prompt: { en: 'The shrine is famous and beautiful.', vi: 'Ngôi đền nổi tiếng và đẹp.' },
-          jp: '神社は 有名で、きれいです。',
-          ruby: [
-            { base: '神', reading: 'じん' },
-            { base: '社', reading: 'じゃ' },
-            { base: '有', reading: 'ゆう' },
-            { base: '名', reading: 'めい' }
-          ]
+          ja: '{神|じん}{社|じゃ}は {有|ゆう}{名|めい}で、きれいです。'
         },
         {
           prompt: {
             en: 'The temple is quiet and very beautiful.',
             vi: 'Ngôi chùa yên tĩnh và rất đẹp.'
           },
-          jp: 'お寺は 静かで、とても きれいです。',
-          ruby: [
-            { base: '寺', reading: 'てら' },
-            { base: '静', reading: 'しず' }
-          ]
+          ja: 'お{寺|てら}は {静|しず}かで、とても きれいです。'
         },
         {
           prompt: {
             en: 'Yuki is a student and is good at Japanese.',
             vi: 'Yuki là học sinh và giỏi tiếng Nhật.'
           },
-          jp: 'ゆきさんは 学生で、日本語が 上手です。',
-          ruby: [
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' },
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '語', reading: 'ご' },
-            { base: '上', reading: 'じょう' },
-            { base: '手', reading: 'ず' }
-          ]
+          ja: 'ゆきさんは {学|がく}{生|せい}で、{日|に}{本|ほん}{語|ご}が {上|じょう}{手|ず}です。'
         }
       ]
     },
@@ -246,68 +126,35 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
             en: 'After I take a shower, I eat breakfast.',
             vi: 'Sau khi tắm vòi sen, tôi ăn sáng.'
           },
-          jp: 'シャワーを 浴びてから、朝ごはんを 食べます。',
-          ruby: [
-            { base: '浴', reading: 'あ' },
-            { base: '朝', reading: 'あさ' },
-            { base: '食', reading: 'た' }
-          ]
+          ja: 'シャワーを {浴|あ}びてから、{朝|あさ}ごはんを {食|た}べます。'
         },
         {
           prompt: {
             en: 'After I withdraw money, I go shopping.',
             vi: 'Sau khi rút tiền, tôi đi mua sắm.'
           },
-          jp: 'お金を 下ろしてから、買い物を します。',
-          ruby: [
-            { base: '金', reading: 'かね' },
-            { base: '下', reading: 'お' },
-            { base: '買', reading: 'か' },
-            { base: '物', reading: 'もの' }
-          ]
+          ja: 'お{金|かね}を {下|お}ろしてから、{買|か}い{物|もの}を します。'
         },
         {
           prompt: {
             en: 'After I graduate from university, I will enter a company.',
             vi: 'Sau khi tốt nghiệp đại học, tôi sẽ vào công ty.'
           },
-          jp: '大学を 出てから、会社に 入ります。',
-          ruby: [
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' },
-            { base: '出', reading: 'で' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '入', reading: 'はい' }
-          ]
+          ja: '{大|だい}{学|がく}を {出|で}てから、{会|かい}{社|しゃ}に {入|はい}ります。'
         },
         {
           prompt: {
             en: 'After I make a phone call, I start work.',
             vi: 'Sau khi gọi điện, tôi bắt đầu làm việc.'
           },
-          jp: '電話してから、仕事を 始めます。',
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '話', reading: 'わ' },
-            { base: '仕', reading: 'し' },
-            { base: '事', reading: 'ごと' },
-            { base: '始', reading: 'はじ' }
-          ]
+          ja: '{電|でん}{話|わ}してから、{仕|し}{事|ごと}を {始|はじ}めます。'
         },
         {
           prompt: {
             en: 'After I get off the bus, I visit the shrine.',
             vi: 'Sau khi xuống xe buýt, tôi tham quan đền.'
           },
-          jp: 'バスを 降りてから、神社を 見学します。',
-          ruby: [
-            { base: '降', reading: 'お' },
-            { base: '神', reading: 'じん' },
-            { base: '社', reading: 'じゃ' },
-            { base: '見', reading: 'けん' },
-            { base: '学', reading: 'がく' }
-          ]
+          ja: 'バスを {降|お}りてから、{神|じん}{社|じゃ}を {見|けん}{学|がく}します。'
         }
       ]
     },
@@ -316,47 +163,23 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'Yuki has long hair.', vi: 'Yuki tóc dài.' },
-          jp: 'ゆきさんは 髪が 長いです。',
-          ruby: [
-            { base: '髪', reading: 'かみ' },
-            { base: '長', reading: 'なが' }
-          ]
+          ja: 'ゆきさんは {髪|かみ}が {長|なが}いです。'
         },
         {
           prompt: { en: 'I have small eyes.', vi: 'Tôi mắt nhỏ.' },
-          jp: '私は 目が 小さいです。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '目', reading: 'め' },
-            { base: '小', reading: 'ちい' }
-          ]
+          ja: '{私|わたし}は {目|め}が {小|ちい}さいです。'
         },
         {
           prompt: { en: 'My older brother is tall.', vi: 'Anh trai tôi cao.' },
-          jp: '兄は 背が 高いです。',
-          ruby: [
-            { base: '兄', reading: 'あに' },
-            { base: '背', reading: 'せ' },
-            { base: '高', reading: 'たか' }
-          ]
+          ja: '{兄|あに}は {背|せ}が {高|たか}いです。'
         },
         {
           prompt: { en: 'Tanaka has long legs.', vi: 'Anh Tanaka chân dài.' },
-          jp: '田中さんは 足が 長いです。',
-          ruby: [
-            { base: '田', reading: 'た' },
-            { base: '中', reading: 'なか' },
-            { base: '足', reading: 'あし' },
-            { base: '長', reading: 'なが' }
-          ]
+          ja: '{田|た}{中|なか}さんは {足|あし}が {長|なが}いです。'
         },
         {
           prompt: { en: 'Maria has a round face.', vi: 'Maria mặt tròn.' },
-          jp: 'マリアさんは 顔が 丸いです。',
-          ruby: [
-            { base: '顔', reading: 'かお' },
-            { base: '丸', reading: 'まる' }
-          ]
+          ja: 'マリアさんは {顔|かお}が {丸|まる}いです。'
         }
       ]
     },
@@ -365,53 +188,29 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'How do you go to the station?', vi: 'Đến ga bằng cách nào?' },
-          jp: '駅へ どうやって 行きますか。',
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{駅|えき}へ どうやって {行|い}きますか。'
         },
         {
           prompt: { en: 'How do you withdraw money?', vi: 'Rút tiền bằng cách nào?' },
-          jp: 'お金を どうやって 下ろしますか。',
-          ruby: [
-            { base: '金', reading: 'かね' },
-            { base: '下', reading: 'お' }
-          ]
+          ja: 'お{金|かね}を どうやって {下|お}ろしますか。'
         },
         {
           prompt: { en: 'How do you go to the temple?', vi: 'Đến chùa bằng cách nào?' },
-          jp: 'お寺へ どうやって 行きますか。',
-          ruby: [
-            { base: '寺', reading: 'てら' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: 'お{寺|てら}へ どうやって {行|い}きますか。'
         },
         {
           prompt: {
             en: 'How do you make a phone call in Japan?',
             vi: 'Ở Nhật gọi điện bằng cách nào?'
           },
-          jp: '日本で どうやって 電話しますか。',
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '電', reading: 'でん' },
-            { base: '話', reading: 'わ' }
-          ]
+          ja: '{日|に}{本|ほん}で どうやって {電|でん}{話|わ}しますか。'
         },
         {
           prompt: {
             en: 'How do you get to the university? ...By bus.',
             vi: 'Anh đến trường bằng cách nào? ...Bằng xe buýt.'
           },
-          jp: '大学まで どうやって 来ますか。……バスで 来ます。',
-          ruby: [
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' },
-            { base: '来', reading: 'き' },
-            { base: '来', reading: 'き' }
-          ]
+          ja: '{大|だい}{学|がく}まで どうやって {来|き}ますか。……バスで {来|き}ます。'
         }
       ]
     },
@@ -420,33 +219,23 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'Which bus do you take?', vi: 'Anh/chị lên xe buýt nào?' },
-          jp: 'どの バスに 乗りますか。',
-          ruby: [{ base: '乗', reading: 'の' }]
+          ja: 'どの バスに {乗|の}りますか。'
         },
         {
           prompt: { en: 'Which one is your bag?', vi: 'Cái nào là túi của anh/chị?' },
-          jp: 'どれが あなたのかばんですか。'
+          ja: 'どれが あなたのかばんですか。'
         },
         {
           prompt: { en: 'Which temple will you visit?', vi: 'Anh/chị sẽ tham quan chùa nào?' },
-          jp: 'どの お寺を 見学しますか。',
-          ruby: [
-            { base: '寺', reading: 'てら' },
-            { base: '見', reading: 'けん' },
-            { base: '学', reading: 'がく' }
-          ]
+          ja: 'どの お{寺|てら}を {見|けん}{学|がく}しますか。'
         },
         {
           prompt: { en: 'Which station do you get off at?', vi: 'Anh xuống ở ga nào?' },
-          jp: 'どの 駅で 降りますか。',
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '降', reading: 'お' }
-          ]
+          ja: 'どの {駅|えき}で {降|お}りますか。'
         },
         {
           prompt: { en: 'Which one is the coffee?', vi: 'Cà phê là cái nào?' },
-          jp: 'コーヒーは どれですか。'
+          ja: 'コーヒーは どれですか。'
         }
       ]
     }
@@ -454,76 +243,53 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
   phrases: [
     {
       prompt: { en: 'That is amazing!', vi: 'Tuyệt quá!' },
-      jp: 'すごいですね。'
+      ja: 'すごいですね。'
     },
     {
       prompt: {
         en: 'No, I still have a long way to go. (humble reply to praise)',
         vi: 'Không, còn kém lắm. (khiêm tốn khi được khen)'
       },
-      jp: 'いいえ、まだまだです。'
+      ja: 'いいえ、まだまだです。'
     },
     {
       prompt: { en: 'Are you withdrawing money?', vi: 'Anh/Chị rút tiền phải không?' },
-      jp: 'お引き出しですか。',
-      ruby: [
-        { base: '引', reading: 'ひ' },
-        { base: '出', reading: 'だ' }
-      ]
+      ja: 'お{引|ひ}き{出|だ}しですか。'
     },
     {
       prompt: { en: 'first (of all)', vi: 'trước hết, đầu tiên' },
-      jp: 'まず。'
+      ja: 'まず。'
     },
     {
       prompt: {
         en: 'next (the next step, when listing steps)',
         vi: 'tiếp đến, bước tiếp theo (khi kể các bước)'
       },
-      jp: '次に。',
-      ruby: [{ base: '次', reading: 'つぎ' }]
+      ja: '{次|つぎ}に。'
     },
     {
       prompt: { en: 'cash card, ATM card', vi: 'thẻ ATM' },
-      jp: 'キャッシュカード'
+      ja: 'キャッシュカード'
     },
     {
       prompt: { en: 'PIN (personal identification number)', vi: 'mã PIN' },
-      jp: '暗証番号',
-      ruby: [
-        { base: '暗', reading: 'あん' },
-        { base: '証', reading: 'しょう' },
-        { base: '番', reading: 'ばん' },
-        { base: '号', reading: 'ごう' }
-      ]
+      ja: '{暗|あん}{証|しょう}{番|ばん}{号|ごう}'
     },
     {
       prompt: { en: 'amount of money', vi: 'số tiền' },
-      jp: '金額',
-      ruby: [
-        { base: '金', reading: 'きん' },
-        { base: '額', reading: 'がく' }
-      ]
+      ja: '{金|きん}{額|がく}'
     },
     {
       prompt: { en: 'confirmation', vi: 'xác nhận' },
-      jp: '確認',
-      ruby: [
-        { base: '確', reading: 'かく' },
-        { base: '認', reading: 'にん' }
-      ]
+      ja: '{確|かく}{認|にん}'
     },
     {
       prompt: { en: 'to confirm', vi: 'xác nhận' },
-      jp: '確認します。',
-      ruby: [
-        { base: '確', reading: 'かく' },
-        { base: '認', reading: 'にん' }
-      ]
+      ja: '{確|かく}{認|にん}します。'
     },
     {
       prompt: { en: 'button', vi: 'nút bấm' },
-      jp: 'ボタン'
+      ja: 'ボタン'
     }
   ]
 };

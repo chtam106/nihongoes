@@ -14,615 +14,323 @@ export const n5Lesson5: Lesson = {
   },
   vocab: [
     {
-      kana: 'いきます',
+      word: '{行|い}きます',
       partOfSpeech: 'verb',
-      kanji: '行きます',
-      romaji: 'ikimasu',
-      meaning: { en: 'to go', vi: 'đi' },
-      ruby: [{ base: '行', reading: 'い' }]
+      meaning: { en: 'to go', vi: 'đi' }
     },
     {
-      kana: 'きます',
+      word: '{来|き}ます',
       partOfSpeech: 'verb',
-      kanji: '来ます',
-      romaji: 'kimasu',
-      meaning: { en: 'to come', vi: 'đến (đi đến)' },
-      ruby: [{ base: '来', reading: 'き' }]
+      meaning: { en: 'to come', vi: 'đến (đi đến)' }
     },
     {
-      kana: 'かえります',
+      word: '{帰|かえ}ります',
       partOfSpeech: 'verb',
-      kanji: '帰ります',
-      romaji: 'kaerimasu',
-      meaning: { en: 'to return, go home', vi: 'về (nhà, nước)' },
-      ruby: [{ base: '帰', reading: 'かえ' }]
+      meaning: { en: 'to return, go home', vi: 'về (nhà, nước)' }
     },
     {
-      kana: 'がっこう',
+      word: '{学|がっ}{校|こう}',
       partOfSpeech: 'noun',
-      kanji: '学校',
-      romaji: 'gakkō',
-      meaning: { en: 'school', vi: 'trường học' },
-      ruby: [
-        { base: '学', reading: 'がっ' },
-        { base: '校', reading: 'こう' }
-      ]
+      meaning: { en: 'school', vi: 'trường học' }
     },
     {
-      kana: 'スーパー',
+      word: 'スーパー',
       partOfSpeech: 'noun',
-      romaji: 'sūpā',
       meaning: { en: 'supermarket', vi: 'supermarket - siêu thị' }
     },
     {
-      kana: 'えき',
+      word: '{駅|えき}',
       partOfSpeech: 'noun',
-      kanji: '駅',
-      romaji: 'eki',
-      meaning: { en: 'station', vi: 'ga, nhà ga' },
-      ruby: [{ base: '駅', reading: 'えき' }]
+      meaning: { en: 'station', vi: 'ga, nhà ga' }
     },
     {
-      kana: 'ひこうき',
+      word: '{飛|ひ}{行|こう}{機|き}',
       partOfSpeech: 'noun',
-      kanji: '飛行機',
-      romaji: 'hikōki',
-      meaning: { en: 'airplane', vi: 'máy bay' },
-      ruby: [
-        { base: '飛', reading: 'ひ' },
-        { base: '行', reading: 'こう' },
-        { base: '機', reading: 'き' }
-      ]
+      meaning: { en: 'airplane', vi: 'máy bay' }
     },
     {
-      kana: 'ふね',
+      word: '{船|ふね}',
       partOfSpeech: 'noun',
-      kanji: '船',
-      romaji: 'fune',
-      meaning: { en: 'ship, boat', vi: 'thuyền, tàu thủy' },
-      ruby: [{ base: '船', reading: 'ふね' }]
+      meaning: { en: 'ship, boat', vi: 'thuyền, tàu thủy' }
     },
     {
-      kana: 'でんしゃ',
+      word: '{電|でん}{車|しゃ}',
       partOfSpeech: 'noun',
-      kanji: '電車',
-      romaji: 'densha',
-      meaning: { en: 'train (electric)', vi: 'tàu điện' },
-      ruby: [
-        { base: '電', reading: 'でん' },
-        { base: '車', reading: 'しゃ' }
-      ]
+      meaning: { en: 'train (electric)', vi: 'tàu điện' }
     },
     {
-      kana: 'ちかてつ',
+      word: '{地|ち}{下|か}{鉄|てつ}',
       partOfSpeech: 'noun',
-      kanji: '地下鉄',
-      romaji: 'chikatetsu',
-      meaning: { en: 'subway, underground', vi: 'tàu điện ngầm' },
-      ruby: [
-        { base: '地', reading: 'ち' },
-        { base: '下', reading: 'か' },
-        { base: '鉄', reading: 'てつ' }
-      ]
+      meaning: { en: 'subway, underground', vi: 'tàu điện ngầm' }
     },
     {
-      kana: 'しんかんせん',
+      word: '{新|しん}{幹|かん}{線|せん}',
       partOfSpeech: 'noun',
-      kanji: '新幹線',
-      romaji: 'shinkansen',
-      meaning: { en: 'Shinkansen (bullet train)', vi: 'tàu Shinkansen (tàu cao tốc Nhật)' },
-      ruby: [
-        { base: '新', reading: 'しん' },
-        { base: '幹', reading: 'かん' },
-        { base: '線', reading: 'せん' }
-      ]
+      meaning: { en: 'Shinkansen (bullet train)', vi: 'tàu Shinkansen (tàu cao tốc Nhật)' }
     },
     {
-      kana: 'バス',
+      word: 'バス',
       partOfSpeech: 'noun',
-      romaji: 'basu',
       meaning: { en: 'bus', vi: 'bus - xe buýt' }
     },
     {
-      kana: 'タクシー',
+      word: 'タクシー',
       partOfSpeech: 'noun',
-      romaji: 'takushī',
       meaning: { en: 'taxi', vi: 'taxi - tắc-xi' }
     },
     {
-      kana: 'じてんしゃ',
+      word: '{自|じ}{転|てん}{車|しゃ}',
       partOfSpeech: 'noun',
-      kanji: '自転車',
-      romaji: 'jitensha',
-      meaning: { en: 'bicycle', vi: 'xe đạp' },
-      ruby: [
-        { base: '自', reading: 'じ' },
-        { base: '転', reading: 'てん' },
-        { base: '車', reading: 'しゃ' }
-      ]
+      meaning: { en: 'bicycle', vi: 'xe đạp' }
     },
     {
-      kana: 'あるいて',
+      word: '{歩|ある}いて',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { en: 'adverb' },
-      kanji: '歩いて',
-      romaji: 'aruite',
-      meaning: { en: 'on foot, by walking', vi: 'đi bộ' },
-      ruby: [{ base: '歩', reading: 'ある' }]
+      meaning: { en: 'on foot, by walking', vi: 'đi bộ' }
     },
     {
-      kana: 'ひと',
+      word: '{人|ひと}',
       partOfSpeech: 'noun',
-      kanji: '人',
-      romaji: 'hito',
-      meaning: { en: 'person, people', vi: 'người' },
-      ruby: [{ base: '人', reading: 'ひと' }]
+      meaning: { en: 'person, people', vi: 'người' }
     },
     {
-      kana: 'ともだち',
+      word: '{友|とも}{達|だち}',
       partOfSpeech: 'noun',
-      kanji: '友達',
-      romaji: 'tomodachi',
-      meaning: { en: 'friend', vi: 'bạn, bạn bè' },
-      ruby: [
-        { base: '友', reading: 'とも' },
-        { base: '達', reading: 'だち' }
-      ]
+      meaning: { en: 'friend', vi: 'bạn, bạn bè' }
     },
     {
-      kana: 'かれ',
+      word: '{彼|かれ}',
       partOfSpeech: 'pronoun',
-      kanji: '彼',
-      romaji: 'kare',
-      meaning: { en: 'he, boyfriend', vi: 'anh ấy, bạn trai' },
-      ruby: [{ base: '彼', reading: 'かれ' }]
+      meaning: { en: 'he, boyfriend', vi: 'anh ấy, bạn trai' }
     },
     {
-      kana: 'かのじょ',
+      word: '{彼|かの}{女|じょ}',
       partOfSpeech: 'pronoun',
-      kanji: '彼女',
-      romaji: 'kanojo',
-      meaning: { en: 'she, girlfriend', vi: 'chị ấy, bạn gái' },
-      ruby: [
-        { base: '彼', reading: 'かの' },
-        { base: '女', reading: 'じょ' }
-      ]
+      meaning: { en: 'she, girlfriend', vi: 'chị ấy, bạn gái' }
     },
     {
-      kana: 'かぞく',
+      word: '{家|か}{族|ぞく}',
       partOfSpeech: 'noun',
-      kanji: '家族',
-      romaji: 'kazoku',
-      meaning: { en: 'family', vi: 'gia đình' },
-      ruby: [
-        { base: '家', reading: 'か' },
-        { base: '族', reading: 'ぞく' }
-      ]
+      meaning: { en: 'family', vi: 'gia đình' }
     },
     {
-      kana: 'ひとりで',
+      word: '{一|ひと}{人|り}で',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
-      kanji: '一人で',
-      romaji: 'hitori de',
-      meaning: { en: 'alone, by oneself', vi: 'một mình' },
-      ruby: [
-        { base: '一', reading: 'ひと' },
-        { base: '人', reading: 'り' }
-      ]
+      meaning: { en: 'alone, by oneself', vi: 'một mình' }
     },
     {
-      kana: 'せんしゅう',
+      word: '{先|せん}{週|しゅう}',
       partOfSpeech: 'noun',
-      kanji: '先週',
-      romaji: 'senshū',
-      meaning: { en: 'last week', vi: 'tuần trước' },
-      ruby: [
-        { base: '先', reading: 'せん' },
-        { base: '週', reading: 'しゅう' }
-      ]
+      meaning: { en: 'last week', vi: 'tuần trước' }
     },
     {
-      kana: 'こんしゅう',
+      word: '{今|こん}{週|しゅう}',
       partOfSpeech: 'noun',
-      kanji: '今週',
-      romaji: 'konshū',
-      meaning: { en: 'this week', vi: 'tuần này' },
-      ruby: [
-        { base: '今', reading: 'こん' },
-        { base: '週', reading: 'しゅう' }
-      ]
+      meaning: { en: 'this week', vi: 'tuần này' }
     },
     {
-      kana: 'らいしゅう',
+      word: '{来|らい}{週|しゅう}',
       partOfSpeech: 'noun',
-      kanji: '来週',
-      romaji: 'raishū',
-      meaning: { en: 'next week', vi: 'tuần sau' },
-      ruby: [
-        { base: '来', reading: 'らい' },
-        { base: '週', reading: 'しゅう' }
-      ]
+      meaning: { en: 'next week', vi: 'tuần sau' }
     },
     {
-      kana: 'せんげつ',
+      word: '{先|せん}{月|げつ}',
       partOfSpeech: 'noun',
-      kanji: '先月',
-      romaji: 'sengetsu',
-      meaning: { en: 'last month', vi: 'tháng trước' },
-      ruby: [
-        { base: '先', reading: 'せん' },
-        { base: '月', reading: 'げつ' }
-      ]
+      meaning: { en: 'last month', vi: 'tháng trước' }
     },
     {
-      kana: 'こんげつ',
+      word: '{今|こん}{月|げつ}',
       partOfSpeech: 'noun',
-      kanji: '今月',
-      romaji: 'kongetsu',
-      meaning: { en: 'this month', vi: 'tháng này' },
-      ruby: [
-        { base: '今', reading: 'こん' },
-        { base: '月', reading: 'げつ' }
-      ]
+      meaning: { en: 'this month', vi: 'tháng này' }
     },
     {
-      kana: 'らいげつ',
+      word: '{来|らい}{月|げつ}',
       partOfSpeech: 'noun',
-      kanji: '来月',
-      romaji: 'raigetsu',
-      meaning: { en: 'next month', vi: 'tháng sau' },
-      ruby: [
-        { base: '来', reading: 'らい' },
-        { base: '月', reading: 'げつ' }
-      ]
+      meaning: { en: 'next month', vi: 'tháng sau' }
     },
     {
-      kana: 'きょねん',
+      word: '{去|きょ}{年|ねん}',
       partOfSpeech: 'noun',
-      kanji: '去年',
-      romaji: 'kyonen',
-      meaning: { en: 'last year', vi: 'năm ngoái' },
-      ruby: [
-        { base: '去', reading: 'きょ' },
-        { base: '年', reading: 'ねん' }
-      ]
+      meaning: { en: 'last year', vi: 'năm ngoái' }
     },
     {
-      kana: 'ことし',
+      word: '{今|こ}{年|とし}',
       partOfSpeech: 'noun',
-      kanji: '今年',
-      romaji: 'kotoshi',
-      meaning: { en: 'this year', vi: 'năm nay' },
-      ruby: [
-        { base: '今', reading: 'こ' },
-        { base: '年', reading: 'とし' }
-      ]
+      meaning: { en: 'this year', vi: 'năm nay' }
     },
     {
-      kana: 'らいねん',
+      word: '{来|らい}{年|ねん}',
       partOfSpeech: 'noun',
-      kanji: '来年',
-      romaji: 'rainen',
-      meaning: { en: 'next year', vi: 'sang năm' },
-      ruby: [
-        { base: '来', reading: 'らい' },
-        { base: '年', reading: 'ねん' }
-      ]
+      meaning: { en: 'next year', vi: 'sang năm' }
     },
     {
-      kana: '〜ねん',
+      word: '〜{年|ねん}',
       partOfSpeech: 'suffix',
-      kanji: '〜年',
-      romaji: '~nen',
       speech: 'ねん',
-      meaning: { en: '~ year(s)', vi: '~ năm' },
-      ruby: [{ base: '年', reading: 'ねん' }]
+      meaning: { en: '~ year(s)', vi: '~ năm' }
     },
     {
-      kana: 'なんねん',
+      word: '{何|なん}{年|ねん}',
       partOfSpeech: 'noun',
-      kanji: '何年',
-      romaji: 'nannen',
-      meaning: { en: 'what year, how many years', vi: 'mấy năm, năm bao nhiêu' },
-      ruby: [
-        { base: '何', reading: 'なん' },
-        { base: '年', reading: 'ねん' }
-      ]
+      meaning: { en: 'what year, how many years', vi: 'mấy năm, năm bao nhiêu' }
     },
     {
-      kana: '〜がつ',
+      word: '〜{月|がつ}',
       partOfSpeech: 'suffix',
-      kanji: '〜月',
-      romaji: '~gatsu',
       speech: 'がつ',
-      meaning: { en: '~ month (name of a month)', vi: 'tháng ~' },
-      ruby: [{ base: '月', reading: 'がつ' }]
+      meaning: { en: '~ month (name of a month)', vi: 'tháng ~' }
     },
     {
-      kana: 'なんがつ',
+      word: '{何|なん}{月|がつ}',
       partOfSpeech: 'noun',
-      kanji: '何月',
-      romaji: 'nangatsu',
-      meaning: { en: 'what month', vi: 'tháng mấy' },
-      ruby: [
-        { base: '何', reading: 'なん' },
-        { base: '月', reading: 'がつ' }
-      ]
+      meaning: { en: 'what month', vi: 'tháng mấy' }
     },
     {
-      kana: 'ついたち',
+      word: '{一|つい}{日|たち}',
       partOfSpeech: 'noun',
-      kanji: '一日',
-      romaji: 'tsuitachi',
-      meaning: { en: 'the 1st of the month', vi: 'ngày mồng 1' },
-      ruby: [
-        { base: '一', reading: 'つい' },
-        { base: '日', reading: 'たち' }
-      ]
+      meaning: { en: 'the 1st of the month', vi: 'ngày mồng 1' }
     },
     {
-      kana: 'ふつか',
+      word: '{二|ふつ}{日|か}',
       partOfSpeech: 'noun',
-      kanji: '二日',
-      romaji: 'futsuka',
-      meaning: { en: 'the 2nd; 2 days', vi: 'ngày mồng 2, 2 ngày' },
-      ruby: [
-        { base: '二', reading: 'ふつ' },
-        { base: '日', reading: 'か' }
-      ]
+      meaning: { en: 'the 2nd; 2 days', vi: 'ngày mồng 2, 2 ngày' }
     },
     {
-      kana: 'みっか',
+      word: '{三|みっ}{日|か}',
       partOfSpeech: 'noun',
-      kanji: '三日',
-      romaji: 'mikka',
-      meaning: { en: 'the 3rd; 3 days', vi: 'ngày mồng 3, 3 ngày' },
-      ruby: [
-        { base: '三', reading: 'みっ' },
-        { base: '日', reading: 'か' }
-      ]
+      meaning: { en: 'the 3rd; 3 days', vi: 'ngày mồng 3, 3 ngày' }
     },
     {
-      kana: 'よっか',
+      word: '{四|よっ}{日|か}',
       partOfSpeech: 'noun',
-      kanji: '四日',
-      romaji: 'yokka',
-      meaning: { en: 'the 4th; 4 days', vi: 'ngày mồng 4, 4 ngày' },
-      ruby: [
-        { base: '四', reading: 'よっ' },
-        { base: '日', reading: 'か' }
-      ]
+      meaning: { en: 'the 4th; 4 days', vi: 'ngày mồng 4, 4 ngày' }
     },
     {
-      kana: 'いつか',
+      word: '{五|いつ}{日|か}',
       partOfSpeech: 'noun',
-      kanji: '五日',
-      romaji: 'itsuka',
-      meaning: { en: 'the 5th; 5 days', vi: 'ngày mồng 5, 5 ngày' },
-      ruby: [
-        { base: '五', reading: 'いつ' },
-        { base: '日', reading: 'か' }
-      ]
+      meaning: { en: 'the 5th; 5 days', vi: 'ngày mồng 5, 5 ngày' }
     },
     {
-      kana: 'むいか',
+      word: '{六|むい}{日|か}',
       partOfSpeech: 'noun',
-      kanji: '六日',
-      romaji: 'muika',
-      meaning: { en: 'the 6th; 6 days', vi: 'ngày mồng 6, 6 ngày' },
-      ruby: [
-        { base: '六', reading: 'むい' },
-        { base: '日', reading: 'か' }
-      ]
+      meaning: { en: 'the 6th; 6 days', vi: 'ngày mồng 6, 6 ngày' }
     },
     {
-      kana: 'なのか',
+      word: '{七|なの}{日|か}',
       partOfSpeech: 'noun',
-      kanji: '七日',
-      romaji: 'nanoka',
-      meaning: { en: 'the 7th; 7 days', vi: 'ngày mồng 7, 7 ngày' },
-      ruby: [
-        { base: '七', reading: 'なの' },
-        { base: '日', reading: 'か' }
-      ]
+      meaning: { en: 'the 7th; 7 days', vi: 'ngày mồng 7, 7 ngày' }
     },
     {
-      kana: 'ようか',
+      word: '{八|よう}{日|か}',
       partOfSpeech: 'noun',
-      kanji: '八日',
-      romaji: 'yōka',
-      meaning: { en: 'the 8th; 8 days', vi: 'ngày mồng 8, 8 ngày' },
-      ruby: [
-        { base: '八', reading: 'よう' },
-        { base: '日', reading: 'か' }
-      ]
+      meaning: { en: 'the 8th; 8 days', vi: 'ngày mồng 8, 8 ngày' }
     },
     {
-      kana: 'ここのか',
+      word: '{九|ここの}{日|か}',
       partOfSpeech: 'noun',
-      kanji: '九日',
-      romaji: 'kokonoka',
-      meaning: { en: 'the 9th; 9 days', vi: 'ngày mồng 9, 9 ngày' },
-      ruby: [
-        { base: '九', reading: 'ここの' },
-        { base: '日', reading: 'か' }
-      ]
+      meaning: { en: 'the 9th; 9 days', vi: 'ngày mồng 9, 9 ngày' }
     },
     {
-      kana: 'とおか',
+      word: '{十|とお}{日|か}',
       partOfSpeech: 'noun',
-      kanji: '十日',
-      romaji: 'tōka',
-      meaning: { en: 'the 10th; 10 days', vi: 'ngày mồng 10, 10 ngày' },
-      ruby: [
-        { base: '十', reading: 'とお' },
-        { base: '日', reading: 'か' }
-      ]
+      meaning: { en: 'the 10th; 10 days', vi: 'ngày mồng 10, 10 ngày' }
     },
     {
-      kana: 'じゅうよっか',
+      word: '{十|じゅう}{四|よっ}{日|か}',
       partOfSpeech: 'noun',
-      kanji: '十四日',
-      romaji: 'jūyokka',
-      meaning: { en: 'the 14th; 14 days', vi: 'ngày 14, 14 ngày' },
-      ruby: [
-        { base: '十', reading: 'じゅう' },
-        { base: '四', reading: 'よっ' },
-        { base: '日', reading: 'か' }
-      ]
+      meaning: { en: 'the 14th; 14 days', vi: 'ngày 14, 14 ngày' }
     },
     {
-      kana: 'はつか',
+      word: '{二|は}{十|つ}{日|か}',
       partOfSpeech: 'noun',
-      kanji: '二十日',
-      romaji: 'hatsuka',
-      meaning: { en: 'the 20th; 20 days', vi: 'ngày 20, 20 ngày' },
-      ruby: [
-        { base: '二', reading: 'は' },
-        { base: '十', reading: 'つ' },
-        { base: '日', reading: 'か' }
-      ]
+      meaning: { en: 'the 20th; 20 days', vi: 'ngày 20, 20 ngày' }
     },
     {
-      kana: 'にじゅうよっか',
+      word: '{二|に}{十|じゅう}{四|よっ}{日|か}',
       partOfSpeech: 'noun',
-      kanji: '二十四日',
-      romaji: 'nijūyokka',
-      meaning: { en: 'the 24th; 24 days', vi: 'ngày 24, 24 ngày' },
-      ruby: [
-        { base: '二', reading: 'に' },
-        { base: '十', reading: 'じゅう' },
-        { base: '四', reading: 'よっ' },
-        { base: '日', reading: 'か' }
-      ]
+      meaning: { en: 'the 24th; 24 days', vi: 'ngày 24, 24 ngày' }
     },
     {
-      kana: '〜にち',
+      word: '〜{日|にち}',
       partOfSpeech: 'suffix',
-      kanji: '〜日',
-      romaji: '~nichi',
       speech: 'にち',
-      meaning: { en: 'the ~th day; ~ days', vi: 'ngày ~, ~ ngày' },
-      ruby: [{ base: '日', reading: 'にち' }]
+      meaning: { en: 'the ~th day; ~ days', vi: 'ngày ~, ~ ngày' }
     },
     {
-      kana: 'なんにち',
+      word: '{何|なん}{日|にち}',
       partOfSpeech: 'noun',
-      kanji: '何日',
-      romaji: 'nannichi',
       meaning: {
         en: 'what day of the month; how many days',
         vi: 'ngày mấy, ngày bao nhiêu, mấy ngày'
-      },
-      ruby: [
-        { base: '何', reading: 'なん' },
-        { base: '日', reading: 'にち' }
-      ]
+      }
     },
     {
-      kana: 'いつ',
+      word: 'いつ',
       partOfSpeech: 'adverb',
-      romaji: 'itsu',
       meaning: { en: 'when', vi: 'bao giờ, khi nào' }
     },
     {
-      kana: 'たんじょうび',
+      word: '{誕|たん}{生|じょう}{日|び}',
       partOfSpeech: 'noun',
-      kanji: '誕生日',
-      romaji: 'tanjōbi',
-      meaning: { en: 'birthday', vi: 'sinh nhật' },
-      ruby: [
-        { base: '誕', reading: 'たん' },
-        { base: '生', reading: 'じょう' },
-        { base: '日', reading: 'び' }
-      ]
+      meaning: { en: 'birthday', vi: 'sinh nhật' }
     }
   ],
   phrases: [
     {
-      kana: 'そうですね。',
+      word: 'そうですね。',
       partOfSpeech: 'expression',
-      romaji: 'sō desu ne.',
       meaning: {
         en: "That's right. / Yes, that's true. (agreement)",
         vi: 'Ừ, nhỉ. (đồng ý, đồng cảm)'
       }
     },
     {
-      kana: 'ありがとうございました。',
+      word: 'ありがとうございました。',
       partOfSpeech: 'expression',
-      romaji: 'arigatō gozaimashita.',
       meaning: {
         en: 'Thank you very much. (often with どうも)',
         vi: 'Xin cảm ơn anh/chị rất nhiều. (thường kèm どうも)'
       }
     },
     {
-      kana: 'どういたしまして。',
+      word: 'どういたしまして。',
       partOfSpeech: 'expression',
-      romaji: 'dō itashimashite.',
       meaning: { en: "You're welcome.", vi: 'Không có gì đâu (đừng bận tâm).' }
     },
     {
-      kana: '〜ばんせん',
+      word: '〜{番|ばん}{線|せん}',
       partOfSpeech: 'suffix',
-      kanji: '〜番線',
-      romaji: '~bansen',
       speech: 'ばんせん',
-      meaning: { en: 'platform ~', vi: 'sân ga số ~' },
-      ruby: [
-        { base: '番', reading: 'ばん' },
-        { base: '線', reading: 'せん' }
-      ]
+      meaning: { en: 'platform ~', vi: 'sân ga số ~' }
     },
     {
-      kana: 'つぎの',
+      word: '{次|つぎ}の',
       partOfSpeech: 'determiner',
       meaningPartOfSpeech: { en: 'adjective', vi: 'adjective' },
-      kanji: '次の',
-      romaji: 'tsugi no',
       meaning: {
         en: 'next, the following (before a noun)',
         vi: 'tiếp theo, kế tiếp (đứng trước danh từ)'
-      },
-      ruby: [{ base: '次', reading: 'つぎ' }]
+      }
     },
     {
-      kana: 'ふつう',
+      word: '{普|ふ}{通|つう}',
       partOfSpeech: 'noun',
-      kanji: '普通',
-      romaji: 'futsū',
       meaning: {
         en: 'local train (stops at every station)',
         vi: 'tàu thường (dừng cả ở các ga lẻ)'
-      },
-      ruby: [
-        { base: '普', reading: 'ふ' },
-        { base: '通', reading: 'つう' }
-      ]
+      }
     },
     {
-      kana: 'きゅうこう',
+      word: '{急|きゅう}{行|こう}',
       partOfSpeech: 'noun',
-      kanji: '急行',
-      romaji: 'kyūkō',
-      meaning: { en: 'express train', vi: 'tàu tốc hành' },
-      ruby: [
-        { base: '急', reading: 'きゅう' },
-        { base: '行', reading: 'こう' }
-      ]
+      meaning: { en: 'express train', vi: 'tàu tốc hành' }
     },
     {
-      kana: 'とっきゅう',
+      word: '{特|とっ}{急|きゅう}',
       partOfSpeech: 'noun',
-      kanji: '特急',
-      romaji: 'tokkyū',
-      meaning: { en: 'limited express', vi: 'tàu tốc hành đặc biệt' },
-      ruby: [
-        { base: '特', reading: 'とっ' },
-        { base: '急', reading: 'きゅう' }
-      ]
+      meaning: { en: 'limited express', vi: 'tàu tốc hành đặc biệt' }
     }
   ],
   conversation: [
@@ -636,62 +344,33 @@ export const n5Lesson5: Lesson = {
       lines: [
         {
           speakerId: 'mai',
-          jp: 'ケンさん、日曜日 どこへ 行きますか。',
-          romaji: 'Ken-san, nichiyōbi doko e ikimasu ka.',
+          ja: 'ケンさん、{日|にち}{曜|よう}{日|び} どこへ {行|い}きますか。',
           meaning: {
             en: 'Ken, where are you going on Sunday?',
             vi: 'Ken, chủ nhật bạn đi đâu?'
-          },
-          ruby: [
-            { base: '日', reading: 'にち' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
           speakerId: 'ken',
-          jp: '京都へ 行きます。友達と 行きます。',
-          romaji: 'Kyōto e ikimasu. Tomodachi to ikimasu.',
+          ja: '{京|きょう}{都|と}へ {行|い}きます。{友|とも}{達|だち}と {行|い}きます。',
           meaning: {
             en: "I'm going to Kyoto. I'm going with a friend.",
             vi: 'Tôi đi đến Kyoto. Đi với bạn bè.'
-          },
-          ruby: [
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '行', reading: 'い' },
-            { base: '友', reading: 'とも' },
-            { base: '達', reading: 'だち' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
           speakerId: 'mai',
-          jp: '何で 行きますか。',
-          romaji: 'Nan de ikimasu ka.',
-          meaning: { en: 'How are you going?', vi: 'Đi bằng gì?' },
-          ruby: [
-            { base: '何', reading: 'なん' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{何|なん}で {行|い}きますか。',
+          meaning: { en: 'How are you going?', vi: 'Đi bằng gì?' }
         },
         {
           speakerId: 'ken',
-          jp: '新幹線で 行きます。',
-          romaji: 'Shinkansen de ikimasu.',
-          meaning: { en: "I'm going by Shinkansen.", vi: 'Đi bằng Shinkansen.' },
-          ruby: [
-            { base: '新', reading: 'しん' },
-            { base: '幹', reading: 'かん' },
-            { base: '線', reading: 'せん' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{新|しん}{幹|かん}{線|せん}で {行|い}きます。',
+          meaning: { en: "I'm going by Shinkansen.", vi: 'Đi bằng Shinkansen.' }
         },
         {
           speakerId: 'mai',
-          jp: 'いいですね。',
-          romaji: 'Ii desu ne.',
+          ja: 'いいですね。',
           meaning: { en: 'Nice.', vi: 'Hay quá nhỉ.' }
         }
       ]
@@ -706,39 +385,22 @@ export const n5Lesson5: Lesson = {
       lines: [
         {
           speakerId: 'yuki',
-          jp: 'アレックスさん、誕生日は いつですか。',
-          romaji: 'Arekkusu-san, tanjōbi wa itsu desu ka.',
-          meaning: { en: 'Alex, when is your birthday?', vi: 'Alex, sinh nhật bạn khi nào?' },
-          ruby: [
-            { base: '誕', reading: 'たん' },
-            { base: '生', reading: 'じょう' },
-            { base: '日', reading: 'び' }
-          ]
+          ja: 'アレックスさん、{誕|たん}{生|じょう}{日|び}は いつですか。',
+          meaning: { en: 'Alex, when is your birthday?', vi: 'Alex, sinh nhật bạn khi nào?' }
         },
         {
           speakerId: 'alex',
-          jp: '9月1日です。',
-          romaji: 'Ku-gatsu tsuitachi desu.',
-          meaning: { en: 'September 1st.', vi: 'Ngày mồng 1 tháng 9.' },
-          ruby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ]
+          ja: '9{月|がつ}1{日|にち}です。',
+          meaning: { en: 'September 1st.', vi: 'Ngày mồng 1 tháng 9.' }
         },
         {
           speakerId: 'yuki',
-          jp: 'そうですか。来週ですね。',
-          romaji: 'Sō desu ka. Raishū desu ne.',
-          meaning: { en: 'I see. That is next week.', vi: 'Thế à. Là tuần sau nhỉ.' },
-          ruby: [
-            { base: '来', reading: 'らい' },
-            { base: '週', reading: 'しゅう' }
-          ]
+          ja: 'そうですか。{来|らい}{週|しゅう}ですね。',
+          meaning: { en: 'I see. That is next week.', vi: 'Thế à. Là tuần sau nhỉ.' }
         },
         {
           speakerId: 'alex',
-          jp: 'あ、そうですね。',
-          romaji: 'A, sō desu ne.',
+          ja: 'あ、そうですね。',
           meaning: { en: 'Oh, that is right.', vi: 'À, ừ nhỉ.' }
         }
       ]
@@ -753,73 +415,41 @@ export const n5Lesson5: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          jp: 'すみません。大阪城は 何番線ですか。',
-          romaji: 'Sumimasen. Ōsakajō wa nan-bansen desu ka.',
+          ja: 'すみません。{大|おお}{阪|さか}{城|じょう}は {何|なん}{番|ばん}{線|せん}ですか。',
           meaning: {
             en: 'Excuse me. Which platform for Osaka Castle?',
             vi: 'Xin lỗi. Osaka Castle là sân ga số mấy?'
-          },
-          ruby: [
-            { base: '大', reading: 'おお' },
-            { base: '阪', reading: 'さか' },
-            { base: '城', reading: 'じょう' },
-            { base: '何', reading: 'なん' },
-            { base: '番', reading: 'ばん' },
-            { base: '線', reading: 'せん' }
-          ]
+          }
         },
         {
           speakerId: 'staff',
-          jp: '3番線です。',
-          romaji: 'San-bansen desu.',
-          meaning: { en: 'Platform 3.', vi: 'Sân ga số 3.' },
-          ruby: [
-            { base: '番', reading: 'ばん' },
-            { base: '線', reading: 'せん' }
-          ]
+          ja: '3{番|ばん}{線|せん}です。',
+          meaning: { en: 'Platform 3.', vi: 'Sân ga số 3.' }
         },
         {
           speakerId: 'lin',
-          jp: 'この 電車は 大阪城へ 行きますか。',
-          romaji: 'Kono densha wa Ōsakajō e ikimasu ka.',
+          ja: 'この {電|でん}{車|しゃ}は {大|おお}{阪|さか}{城|じょう}へ {行|い}きますか。',
           meaning: {
             en: 'Does this train go to Osaka Castle?',
             vi: 'Tàu này có chạy đến Osaka Castle không?'
-          },
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '大', reading: 'おお' },
-            { base: '阪', reading: 'さか' },
-            { base: '城', reading: 'じょう' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
           speakerId: 'staff',
-          jp: 'いいえ、行きません。次の「普通」ですよ。',
-          romaji: 'Iie, ikimasen. Tsugi no "futsū" desu yo.',
+          ja: 'いいえ、{行|い}きません。{次|つぎ}の「{普|ふ}{通|つう}」ですよ。',
           meaning: {
             en: 'No, it does not. The next local train does.',
             vi: 'Không, không đi. Chuyến tàu thường tiếp theo mới đi cơ.'
-          },
-          ruby: [
-            { base: '行', reading: 'い' },
-            { base: '次', reading: 'つぎ' },
-            { base: '普', reading: 'ふ' },
-            { base: '通', reading: 'つう' }
-          ]
+          }
         },
         {
           speakerId: 'lin',
-          jp: 'そうですか。どうも ありがとう ございました。',
-          romaji: 'Sō desu ka. Dōmo arigatō gozaimashita.',
+          ja: 'そうですか。どうも ありがとう ございました。',
           meaning: { en: 'I see. Thank you very much.', vi: 'Thế à. Cảm ơn rất nhiều.' }
         },
         {
           speakerId: 'staff',
-          jp: 'どういたしまして。',
-          romaji: 'Dō itashimashite.',
+          ja: 'どういたしまして。',
           meaning: { en: "You're welcome.", vi: 'Không có gì.' }
         }
       ]
@@ -827,83 +457,47 @@ export const n5Lesson5: Lesson = {
   ],
   grammar: [
     {
-      pattern: 'N へ 行きます / 来ます / 帰ります',
+      pattern: 'N へ {行|い}きます / {来|き}ます / {帰|かえ}ります',
       flashcardSentences: [
         {
-          jp: 'あした 大阪へ 行きます。',
-          romaji: 'Ashita Ōsaka e ikimasu.',
+          ja: 'あした {大|おお}{阪|さか}へ {行|い}きます。',
           meaning: {
             en: "I'm going to Osaka tomorrow. (stress the direction)",
             vi: 'Ngày mai tôi đi đến Osaka. (nhấn vào hướng đi)'
-          },
-          ruby: [
-            { base: '大', reading: 'おお' },
-            { base: '阪', reading: 'さか' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '京都へ 行きます。',
-          romaji: 'Kyōto e ikimasu.',
+          ja: '{京|きょう}{都|と}へ {行|い}きます。',
           meaning: {
             en: 'I\'m going to Kyoto. (answer to "Where are you going tomorrow?")',
             vi: 'Tôi đi đến Kyoto. (trả lời câu "Ngày mai bạn đi đâu?")'
-          },
-          ruby: [
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: 'あした どこへ 行きますか。',
-          romaji: 'Ashita doko e ikimasu ka.',
-          meaning: { en: 'Where are you going tomorrow?', vi: 'Ngày mai bạn đi đâu?' },
-          ruby: [{ base: '行', reading: 'い' }]
+          ja: 'あした どこへ {行|い}きますか。',
+          meaning: { en: 'Where are you going tomorrow?', vi: 'Ngày mai bạn đi đâu?' }
         }
       ],
-      patternRuby: [
-        { base: '行', reading: 'い' },
-        { base: '来', reading: 'き' },
-        { base: '帰', reading: 'かえ' }
-      ],
+
       highlights: ['へ', ['行きます', '来ます', '帰ります']],
       title: { en: 'Destination with へ', vi: 'Điểm đến với へ' },
       explanation: {
-        en: 'With movement verbs, へ marks the direction. It is pronounced "e", not "he". Common verbs: 行きます (go), 来ます (come), 帰ります (return / go home).',
-        vi: 'Với động từ di chuyển, へ chỉ hướng đi. Đọc là "e", không phải "he". Các động từ thường gặp: 行きます (đi), 来ます (đến), 帰ります (về).'
+        en: 'With movement verbs, へ marks the direction. It is pronounced "e", not "he". Common verbs: {行|い}きます (go), {来|き}ます (come), {帰|かえ}ります (return / go home).',
+        vi: 'Với động từ di chuyển, へ chỉ hướng đi. Đọc là "e", không phải "he". Các động từ thường gặp: {行|い}きます (đi), {来|き}ます (đến), {帰|かえ}ります (về).'
       },
-      explanationRuby: [
-        { base: '行', reading: 'い' },
-        { base: '来', reading: 'き' },
-        { base: '帰', reading: 'かえ' }
-      ],
+
       examples: [
         {
-          jp: '京都へ 行きます。',
-          romaji: 'Kyōto e ikimasu.',
-          meaning: { en: 'I go to Kyoto.', vi: 'Tôi đi đến Kyoto.' },
-          ruby: [
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{京|きょう}{都|と}へ {行|い}きます。',
+          meaning: { en: 'I go to Kyoto.', vi: 'Tôi đi đến Kyoto.' }
         },
         {
-          jp: '日本へ 来ました。',
-          romaji: 'Nihon e kimashita.',
-          meaning: { en: 'I came to Japan.', vi: 'Tôi đã đến Nhật Bản.' },
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '来', reading: 'き' }
-          ]
+          ja: '{日|に}{本|ほん}へ {来|き}ました。',
+          meaning: { en: 'I came to Japan.', vi: 'Tôi đã đến Nhật Bản.' }
         },
         {
-          jp: 'うちへ 帰ります。',
-          romaji: 'Uchi e kaerimasu.',
-          meaning: { en: 'I go home.', vi: 'Tôi về nhà.' },
-          ruby: [{ base: '帰', reading: 'かえ' }]
+          ja: 'うちへ {帰|かえ}ります。',
+          meaning: { en: 'I go home.', vi: 'Tôi về nhà.' }
         }
       ],
       answers: {
@@ -914,45 +508,30 @@ export const n5Lesson5: Lesson = {
         highlights: ['どこ', 'へ', 'か'],
         examples: [
           {
-            jp: 'あした どこへ 行きますか。',
-            romaji: 'Ashita doko e ikimasu ka.',
+            ja: 'あした どこへ {行|い}きますか。',
             meaning: { en: 'Where are you going tomorrow?', vi: 'Ngày mai bạn đi đâu?' },
-            dialogueGroup: 'where-go',
-            ruby: [{ base: '行', reading: 'い' }]
+            dialogueGroup: 'where-go'
           },
           {
-            jp: '奈良へ 行きます。',
-            romaji: 'Nara e ikimasu.',
+            ja: '{奈|な}{良|ら}へ {行|い}きます。',
             meaning: { en: 'I am going to Nara.', vi: 'Tôi đi đến Nara.' },
-            dialogueGroup: 'where-go',
-            ruby: [
-              { base: '奈', reading: 'な' },
-              { base: '良', reading: 'ら' },
-              { base: '行', reading: 'い' }
-            ]
+            dialogueGroup: 'where-go'
           }
         ]
       }
     },
     {
-      pattern: 'どこ [へ] も 行きません',
+      pattern: 'どこ [へ] も {行|い}きません',
       flashcardSentences: [
         {
-          jp: '日曜日は どこへも 行きませんでした。',
-          romaji: 'Nichiyōbi wa doko e mo ikimasen deshita.',
+          ja: '{日|にち}{曜|よう}{日|び}は どこへも {行|い}きませんでした。',
           meaning: {
             en: "I didn't go anywhere on Sunday. (stress the direction)",
             vi: 'Chủ nhật tôi không đi đâu cả. (nhấn vào hướng đi)'
-          },
-          ruby: [
-            { base: '日', reading: 'にち' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         }
       ],
-      patternRuby: [{ base: '行', reading: 'い' }],
+
       highlights: ['どこ', 'へ', 'も', ['行きません', '行きませんでした']],
       title: { en: 'Total negation (どこも)', vi: 'Phủ định toàn bộ (どこも)' },
       explanation: {
@@ -961,168 +540,91 @@ export const n5Lesson5: Lesson = {
       },
       examples: [
         {
-          jp: 'どこも 行きません。',
-          romaji: 'Doko mo ikimasen.',
-          meaning: { en: 'I am not going anywhere.', vi: 'Tôi không đi đâu cả.' },
-          ruby: [{ base: '行', reading: 'い' }]
+          ja: 'どこも {行|い}きません。',
+          meaning: { en: 'I am not going anywhere.', vi: 'Tôi không đi đâu cả.' }
         },
         {
-          jp: '日曜日 どこへも 行きませんでした。',
-          romaji: 'Nichiyōbi doko e mo ikimasen deshita.',
+          ja: '{日|にち}{曜|よう}{日|び} どこへも {行|い}きませんでした。',
           meaning: {
             en: 'I did not go anywhere on Sunday.',
             vi: 'Chủ nhật tôi không đi đâu cả.'
-          },
-          ruby: [
-            { base: '日', reading: 'にち' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '何も 食べません。',
-          romaji: 'Nani mo tabemasen.',
-          meaning: { en: 'I do not eat anything.', vi: 'Tôi không ăn gì cả.' },
-          ruby: [
-            { base: '何', reading: 'なに' },
-            { base: '食', reading: 'た' }
-          ]
+          ja: '{何|なに}も {食|た}べません。',
+          meaning: { en: 'I do not eat anything.', vi: 'Tôi không ăn gì cả.' }
         },
         {
-          jp: 'だれも 来ませんでした。',
-          romaji: 'Dare mo kimasen deshita.',
-          meaning: { en: 'No one came.', vi: 'Không có ai đến cả.' },
-          ruby: [{ base: '来', reading: 'き' }]
+          ja: 'だれも {来|き}ませんでした。',
+          meaning: { en: 'No one came.', vi: 'Không có ai đến cả.' }
         }
       ]
     },
     {
-      pattern: 'N で 行きます / 来ます / 帰ります',
+      pattern: 'N で {行|い}きます / {来|き}ます / {帰|かえ}ります',
       flashcardSentences: [
         {
-          jp: '私は バスで 会社へ 行きます。',
-          romaji: 'Watashi wa basu de kaisha e ikimasu.',
-          meaning: { en: 'I go to the office by bus.', vi: 'Tôi đi làm bằng xe buýt.' },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{私|わたし}は バスで {会|かい}{社|しゃ}へ {行|い}きます。',
+          meaning: { en: 'I go to the office by bus.', vi: 'Tôi đi làm bằng xe buýt.' }
         },
         {
-          jp: '電車で 行きます。',
-          romaji: 'Densha de ikimasu.',
+          ja: '{電|でん}{車|しゃ}で {行|い}きます。',
           meaning: {
             en: 'I go by train.',
             vi: 'Tôi đi bằng tàu điện.'
-          },
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '東京へ 何で 行きますか。',
-          romaji: 'Tōkyō e nan de ikimasu ka.',
-          meaning: { en: 'How do you go to Tokyo?', vi: 'Bạn đi đến Tokyo bằng gì?' },
-          ruby: [
-            { base: '東', reading: 'とう' },
-            { base: '京', reading: 'きょう' },
-            { base: '何', reading: 'なん' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{東|とう}{京|きょう}へ {何|なん}で {行|い}きますか。',
+          meaning: { en: 'How do you go to Tokyo?', vi: 'Bạn đi đến Tokyo bằng gì?' }
         },
         {
-          jp: '駅まで 歩いて 行きます。',
-          romaji: 'Eki made aruite ikimasu.',
-          meaning: { en: 'I walk to the station.', vi: 'Tôi đi bộ đến nhà ga.' },
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '歩', reading: 'ある' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{駅|えき}まで {歩|ある}いて {行|い}きます。',
+          meaning: { en: 'I walk to the station.', vi: 'Tôi đi bộ đến nhà ga.' }
         }
       ],
-      patternRuby: [
-        { base: '行', reading: 'い' },
-        { base: '来', reading: 'き' },
-        { base: '帰', reading: 'かえ' }
-      ],
+
       highlights: ['で', ['行きます', '来ます', '帰ります']],
       title: { en: 'Means of transport (で)', vi: 'Phương tiện (で)' },
       explanation: {
-        en: 'で after a transport noun marks the means. For walking, use 歩いて without で.',
-        vi: 'で sau danh từ phương tiện chỉ cách thức. Đi bộ dùng 歩いて, không thêm で.'
+        en: 'で after a transport noun marks the means. For walking, use {歩|ある}いて without で.',
+        vi: 'で sau danh từ phương tiện chỉ cách thức. Đi bộ dùng {歩|ある}いて, không thêm で.'
       },
-      explanationRuby: [{ base: '歩', reading: 'ある' }],
+
       examples: [
         {
-          jp: '電車で 行きます。',
-          romaji: 'Densha de ikimasu.',
-          meaning: { en: 'I go by train.', vi: 'Tôi đi bằng tàu điện.' },
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{電|でん}{車|しゃ}で {行|い}きます。',
+          meaning: { en: 'I go by train.', vi: 'Tôi đi bằng tàu điện.' }
         },
         {
-          jp: 'タクシーで 来ました。',
-          romaji: 'Takushī de kimashita.',
-          meaning: { en: 'I came by taxi.', vi: 'Tôi đã đến bằng tắc-xi.' },
-          ruby: [{ base: '来', reading: 'き' }]
+          ja: 'タクシーで {来|き}ました。',
+          meaning: { en: 'I came by taxi.', vi: 'Tôi đã đến bằng tắc-xi.' }
         },
         {
-          jp: '駅から 歩いて 帰りました。',
-          romaji: 'Eki kara aruite kaerimashita.',
+          ja: '{駅|えき}から {歩|ある}いて {帰|かえ}りました。',
           meaning: {
             en: 'I walked home from the station.',
             vi: 'Tôi đã đi bộ từ ga về nhà.'
-          },
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '歩', reading: 'ある' },
-            { base: '帰', reading: 'かえ' }
-          ]
+          }
         }
       ],
       answers: {
         explanation: {
-          en: 'Ask the means with 何で. Answer with transport + で, or 歩いて.',
-          vi: 'Hỏi phương tiện bằng 何で. Trả lời bằng phương tiện + で, hoặc 歩いて.'
+          en: 'Ask the means with {何|なん}で. Answer with transport + で, or {歩|ある}いて.',
+          vi: 'Hỏi phương tiện bằng {何|なん}で. Trả lời bằng phương tiện + で, hoặc {歩|ある}いて.'
         },
-        explanationRuby: [
-          { base: '何', reading: 'なん' },
-          { base: '歩', reading: 'ある' }
-        ],
+
         highlights: ['何', 'で', 'か'],
         examples: [
           {
-            jp: '何で 東京へ 行きますか。',
-            romaji: 'Nan de Tōkyō e ikimasu ka.',
+            ja: '{何|なん}で {東|とう}{京|きょう}へ {行|い}きますか。',
             meaning: { en: 'How are you going to Tokyo?', vi: 'Bạn đi đến Tokyo bằng gì?' },
-            dialogueGroup: 'how-go',
-            ruby: [
-              { base: '何', reading: 'なん' },
-              { base: '東', reading: 'とう' },
-              { base: '京', reading: 'きょう' },
-              { base: '行', reading: 'い' }
-            ]
+            dialogueGroup: 'how-go'
           },
           {
-            jp: '新幹線で 行きます。',
-            romaji: 'Shinkansen de ikimasu.',
+            ja: '{新|しん}{幹|かん}{線|せん}で {行|い}きます。',
             meaning: { en: 'I am going by Shinkansen.', vi: 'Tôi đi bằng Shinkansen.' },
-            dialogueGroup: 'how-go',
-            ruby: [
-              { base: '新', reading: 'しん' },
-              { base: '幹', reading: 'かん' },
-              { base: '線', reading: 'せん' },
-              { base: '行', reading: 'い' }
-            ]
+            dialogueGroup: 'how-go'
           }
         ]
       }
@@ -1131,88 +633,46 @@ export const n5Lesson5: Lesson = {
       pattern: 'N と V',
       flashcardSentences: [
         {
-          jp: '友達と 映画館へ 行きました。',
-          romaji: 'Tomodachi to eigakan e ikimashita.',
+          ja: '{友|とも}{達|だち}と {映|えい}{画|が}{館|かん}へ {行|い}きました。',
           meaning: {
             en: 'I went to the cinema with a friend.',
             vi: 'Tôi đã đi đến rạp chiếu phim với bạn bè.'
-          },
-          ruby: [
-            { base: '友', reading: 'とも' },
-            { base: '達', reading: 'だち' },
-            { base: '映', reading: 'えい' },
-            { base: '画', reading: 'が' },
-            { base: '館', reading: 'かん' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '家族と 行きます。',
-          romaji: 'Kazoku to ikimasu.',
+          ja: '{家|か}{族|ぞく}と {行|い}きます。',
           meaning: {
             en: "I'm going with my family.",
             vi: 'Tôi đi với gia đình.'
-          },
-          ruby: [
-            { base: '家', reading: 'か' },
-            { base: '族', reading: 'ぞく' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: 'だれと 行きますか。',
-          romaji: 'Dare to ikimasu ka.',
-          meaning: { en: 'Who are you going with?', vi: 'Bạn đi với ai?' },
-          ruby: [{ base: '行', reading: 'い' }]
+          ja: 'だれと {行|い}きますか。',
+          meaning: { en: 'Who are you going with?', vi: 'Bạn đi với ai?' }
         },
         {
-          jp: '一人で 行きます。',
-          romaji: 'Hitori de ikimasu.',
-          meaning: { en: 'I am going alone.', vi: 'Tôi đi một mình.' },
-          ruby: [
-            { base: '一', reading: 'ひと' },
-            { base: '人', reading: 'り' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{一|ひと}{人|り}で {行|い}きます。',
+          meaning: { en: 'I am going alone.', vi: 'Tôi đi một mình.' }
         }
       ],
       highlights: ['と'],
       title: { en: 'Companion with と', vi: 'Người đi cùng với と' },
       explanation: {
-        en: 'と after a person (or animal) marks who you do the action with. To say you act alone, use 一人で - do not use と.',
-        vi: 'と sau người (hoặc động vật) chỉ người cùng thực hiện hành động. Nếu làm một mình, dùng 一人で - không dùng と.'
+        en: 'と after a person (or animal) marks who you do the action with. To say you act alone, use {一|ひと}{人|り}で - do not use と.',
+        vi: 'と sau người (hoặc động vật) chỉ người cùng thực hiện hành động. Nếu làm một mình, dùng {一|ひと}{人|り}で - không dùng と.'
       },
-      explanationRuby: [
-        { base: '一', reading: 'ひと' },
-        { base: '人', reading: 'り' }
-      ],
+
       examples: [
         {
-          jp: '家族と 日本へ 来ました。',
-          romaji: 'Kazoku to Nihon e kimashita.',
+          ja: '{家|か}{族|ぞく}と {日|に}{本|ほん}へ {来|き}ました。',
           meaning: {
             en: 'I came to Japan with my family.',
             vi: 'Tôi đã đến Nhật Bản cùng gia đình.'
-          },
-          ruby: [
-            { base: '家', reading: 'か' },
-            { base: '族', reading: 'ぞく' },
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '来', reading: 'き' }
-          ]
+          }
         },
         {
-          jp: '一人で 東京へ 行きます。',
-          romaji: 'Hitori de Tōkyō e ikimasu.',
-          meaning: { en: 'I am going to Tokyo alone.', vi: 'Tôi đi đến Tokyo một mình.' },
-          ruby: [
-            { base: '一', reading: 'ひと' },
-            { base: '人', reading: 'り' },
-            { base: '東', reading: 'とう' },
-            { base: '京', reading: 'きょう' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{一|ひと}{人|り}で {東|とう}{京|きょう}へ {行|い}きます。',
+          meaning: { en: 'I am going to Tokyo alone.', vi: 'Tôi đi đến Tokyo một mình.' }
         }
       ],
       answers: {
@@ -1223,29 +683,17 @@ export const n5Lesson5: Lesson = {
         highlights: ['だれ', 'と', 'か'],
         examples: [
           {
-            jp: 'だれと 東京へ 行きますか。',
-            romaji: 'Dare to Tōkyō e ikimasu ka.',
+            ja: 'だれと {東|とう}{京|きょう}へ {行|い}きますか。',
             meaning: {
               en: 'Who are you going to Tokyo with?',
               vi: 'Bạn đi đến Tokyo với ai?'
             },
-            dialogueGroup: 'who-with',
-            ruby: [
-              { base: '東', reading: 'とう' },
-              { base: '京', reading: 'きょう' },
-              { base: '行', reading: 'い' }
-            ]
+            dialogueGroup: 'who-with'
           },
           {
-            jp: '山田さんと 行きます。',
-            romaji: 'Yamada-san to ikimasu.',
+            ja: '{山|やま}{田|だ}さんと {行|い}きます。',
             meaning: { en: 'I am going with Yamada-san.', vi: 'Tôi đi với anh/chị Yamada.' },
-            dialogueGroup: 'who-with',
-            ruby: [
-              { base: '山', reading: 'やま' },
-              { base: '田', reading: 'だ' },
-              { base: '行', reading: 'い' }
-            ]
+            dialogueGroup: 'who-with'
           }
         ]
       }
@@ -1254,108 +702,58 @@ export const n5Lesson5: Lesson = {
       pattern: 'いつ',
       flashcardSentences: [
         {
-          jp: 'いつ 国へ 帰りますか。',
-          romaji: 'Itsu kuni e kaerimasu ka.',
-          meaning: { en: 'When are you going back to your country?', vi: 'Khi nào bạn về nước?' },
-          ruby: [
-            { base: '国', reading: 'くに' },
-            { base: '帰', reading: 'かえ' }
-          ]
+          ja: 'いつ {国|くに}へ {帰|かえ}りますか。',
+          meaning: { en: 'When are you going back to your country?', vi: 'Khi nào bạn về nước?' }
         },
         {
-          jp: '5月3日です。',
-          romaji: 'Go-gatsu mikka desu.',
+          ja: '5{月|がつ}3{日|か}です。',
           meaning: {
             en: 'It\'s May 3. (answer to "When is your birthday?")',
             vi: 'Ngày 3 tháng 5. (trả lời câu "Sinh nhật bạn là khi nào?")'
-          },
-          ruby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'か' }
-          ]
+          }
         },
         {
-          jp: '誕生日は いつですか。',
-          romaji: 'Tanjōbi wa itsu desu ka.',
-          meaning: { en: 'When is your birthday?', vi: 'Sinh nhật bạn là khi nào?' },
-          ruby: [
-            { base: '誕', reading: 'たん' },
-            { base: '生', reading: 'じょう' },
-            { base: '日', reading: 'び' }
-          ]
+          ja: '{誕|たん}{生|じょう}{日|び}は いつですか。',
+          meaning: { en: 'When is your birthday?', vi: 'Sinh nhật bạn là khi nào?' }
         }
       ],
       highlights: ['いつ'],
       title: { en: 'Asking when (いつ)', vi: 'Hỏi khi nào (いつ)' },
       explanation: {
-        en: 'いつ asks about time in a broad way (alongside 何時, 何曜日, 何月何日). Do not put に after いつ.',
-        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng 何時, 何曜日, 何月何日. Không thêm に sau いつ.'
+        en: 'いつ asks about time in a broad way (alongside {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}). Do not put に after いつ.',
+        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}. Không thêm に sau いつ.'
       },
-      explanationRuby: [
-        { base: '何', reading: 'なん' },
-        { base: '時', reading: 'じ' },
-        { base: '何', reading: 'なん' },
-        { base: '曜', reading: 'よう' },
-        { base: '日', reading: 'び' },
-        { base: '何', reading: 'なん' },
-        { base: '月', reading: 'がつ' },
-        { base: '何', reading: 'なん' },
-        { base: '日', reading: 'にち' }
-      ],
+
       examples: [],
       answers: {
         explanation: {
-          en: 'Specific dates in the answer often take に (3月25日に). For birthdays and calendar dates, answer with month + day (〜月〜日).',
-          vi: 'Ngày cụ thể trong câu trả lời thường có に (3月25日に). Với sinh nhật và ngày lịch, trả lời bằng tháng + ngày (〜月〜日).'
+          en: 'Specific dates in the answer often take に (3{月|がつ}25{日|にち}に). For birthdays and calendar dates, answer with month + day (〜{月|がつ}〜{日|にち}).',
+          vi: 'Ngày cụ thể trong câu trả lời thường có に (3{月|がつ}25{日|にち}に). Với sinh nhật và ngày lịch, trả lời bằng tháng + ngày (〜{月|がつ}〜{日|にち}).'
         },
-        explanationRuby: [
-          { base: '月', reading: 'がつ' },
-          { base: '日', reading: 'にち' },
-          { base: '月', reading: 'がつ' },
-          { base: '日', reading: 'にち' }
-        ],
+
         examples: [
           {
-            jp: 'いつ 日本へ 来ましたか。',
-            romaji: 'Itsu Nihon e kimashita ka.',
+            ja: 'いつ {日|に}{本|ほん}へ {来|き}ましたか。',
             meaning: { en: 'When did you come to Japan?', vi: 'Bạn đến Nhật bao giờ?' },
-            ruby: [
-              { base: '日', reading: 'に' },
-              { base: '本', reading: 'ほん' },
-              { base: '来', reading: 'き' }
-            ],
+
             dialogueGroup: 'qa-5-5-1'
           },
           {
-            jp: '3月25日に 来ました。',
-            romaji: 'San-gatsu nijūgo-nichi ni kimashita.',
+            ja: '3{月|がつ}25{日|にち}に {来|き}ました。',
             meaning: { en: 'I came on March 25th.', vi: 'Tôi đến ngày 25 tháng 3.' },
-            ruby: [
-              { base: '月', reading: 'がつ' },
-              { base: '日', reading: 'にち' },
-              { base: '来', reading: 'き' }
-            ],
+
             dialogueGroup: 'qa-5-5-1'
           },
           {
-            jp: '誕生日は いつですか。',
-            romaji: 'Tanjōbi wa itsu desu ka.',
+            ja: '{誕|たん}{生|じょう}{日|び}は いつですか。',
             meaning: { en: 'When is your birthday?', vi: 'Sinh nhật bạn khi nào?' },
-            ruby: [
-              { base: '誕', reading: 'たん' },
-              { base: '生', reading: 'じょう' },
-              { base: '日', reading: 'び' }
-            ],
+
             dialogueGroup: 'qa-5-5-2'
           },
           {
-            jp: '6月13日です。',
-            romaji: 'Roku-gatsu jūsan-nichi desu.',
+            ja: '6{月|がつ}13{日|にち}です。',
             meaning: { en: 'It is June 13th.', vi: 'Ngày 13 tháng 6.' },
-            ruby: [
-              { base: '月', reading: 'がつ' },
-              { base: '日', reading: 'にち' }
-            ],
+
             dialogueGroup: 'qa-5-5-2'
           }
         ],
@@ -1366,16 +764,11 @@ export const n5Lesson5: Lesson = {
       pattern: '～ よ',
       flashcardSentences: [
         {
-          jp: 'この バスは 駅へ 行きますよ。',
-          romaji: 'Kono basu wa eki e ikimasu yo.',
+          ja: 'この バスは {駅|えき}へ {行|い}きますよ。',
           meaning: {
             en: 'This bus goes to the station, you know.',
             vi: 'Xe buýt này đi đến nhà ga đấy.'
-          },
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         }
       ],
       highlights: ['よ'],
@@ -1388,35 +781,21 @@ export const n5Lesson5: Lesson = {
       answers: {
         examples: [
           {
-            jp: 'この 電車は 甲子園へ 行きますか。',
-            romaji: 'Kono densha wa Kōshien e ikimasu ka.',
+            ja: 'この {電|でん}{車|しゃ}は {甲|こう}{子|し}{園|えん}へ {行|い}きますか。',
             meaning: {
               en: 'Does this train go to Koshien?',
               vi: 'Tàu điện này có chạy đến Koshien không?'
             },
-            ruby: [
-              { base: '電', reading: 'でん' },
-              { base: '車', reading: 'しゃ' },
-              { base: '甲', reading: 'こう' },
-              { base: '子', reading: 'し' },
-              { base: '園', reading: 'えん' },
-              { base: '行', reading: 'い' }
-            ],
+
             dialogueGroup: 'qa-5-6-1'
           },
           {
-            jp: 'いいえ、行きません。次の「普通」ですよ。',
-            romaji: 'Iie, ikimasen. Tsugi no "futsū" desu yo.',
+            ja: 'いいえ、{行|い}きません。{次|つぎ}の「{普|ふ}{通|つう}」ですよ。',
             meaning: {
               en: 'No, it does not. The next local train does, you know.',
               vi: 'Không, không đi. Chuyến tàu thường tiếp theo mới đi cơ.'
             },
-            ruby: [
-              { base: '行', reading: 'い' },
-              { base: '次', reading: 'つぎ' },
-              { base: '普', reading: 'ふ' },
-              { base: '通', reading: 'つう' }
-            ],
+
             dialogueGroup: 'qa-5-6-1'
           }
         ]
@@ -1426,13 +805,11 @@ export const n5Lesson5: Lesson = {
       pattern: 'そうですね',
       flashcardSentences: [
         {
-          jp: 'きょうは 寒いですね。……そうですね。',
-          romaji: 'Kyō wa samui desu ne. ...Sō desu ne.',
+          ja: 'きょうは {寒|さむ}いですね。……そうですね。',
           meaning: {
             en: "It's cold today, isn't it? ...Yes, it is.",
             vi: 'Hôm nay lạnh nhỉ. ...Ừ, đúng vậy.'
-          },
-          ruby: [{ base: '寒', reading: 'さむ' }]
+          }
         }
       ],
       highlights: ['そうですね'],
@@ -1443,19 +820,12 @@ export const n5Lesson5: Lesson = {
       },
       examples: [
         {
-          jp: 'あしたは 日曜日ですね。',
-          romaji: 'Ashita wa nichiyōbi desu ne.',
+          ja: 'あしたは {日|にち}{曜|よう}{日|び}ですね。',
           meaning: { en: "Tomorrow is Sunday, isn't it?", vi: 'Ngày mai là chủ nhật nhỉ?' },
-          dialogueGroup: 'sou-desu-ne',
-          ruby: [
-            { base: '日', reading: 'にち' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' }
-          ]
+          dialogueGroup: 'sou-desu-ne'
         },
         {
-          jp: 'あ、そうですね。',
-          romaji: 'A, sō desu ne.',
+          ja: 'あ、そうですね。',
           meaning: { en: "Oh, that's right.", vi: 'À, ừ nhỉ.' },
           dialogueGroup: 'sou-desu-ne'
         }
@@ -1466,58 +836,30 @@ export const n5Lesson5: Lesson = {
     {
       id: 'reading-lesson5-trip',
       title: { en: 'A trip to Kyoto', vi: 'Chuyến đi Kyoto' },
-      titleJp: '京都へ',
-      titleRuby: [
-        { base: '京', reading: 'きょう' },
-        { base: '都', reading: 'と' }
-      ],
+      titleJa: '{京|きょう}{都|と}へ',
+
       lines: [
         {
-          jp: '来週 私は 京都へ 行きます。',
-          romaji: 'Raishū watashi wa Kyōto e ikimasu.',
-          meaning: { en: 'Next week I am going to Kyoto.', vi: 'Tuần sau tôi đi đến Kyoto.' },
-          ruby: [
-            { base: '来', reading: 'らい' },
-            { base: '週', reading: 'しゅう' },
-            { base: '私', reading: 'わたし' },
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{来|らい}{週|しゅう} {私|わたし}は {京|きょう}{都|と}へ {行|い}きます。',
+          meaning: { en: 'Next week I am going to Kyoto.', vi: 'Tuần sau tôi đi đến Kyoto.' }
         },
         {
-          jp: '友達と 新幹線で 行きます。',
-          romaji: 'Tomodachi to shinkansen de ikimasu.',
+          ja: '{友|とも}{達|だち}と {新|しん}{幹|かん}{線|せん}で {行|い}きます。',
           meaning: {
             en: 'I will go with a friend by Shinkansen.',
             vi: 'Tôi đi với bạn bè bằng Shinkansen.'
-          },
-          ruby: [
-            { base: '友', reading: 'とも' },
-            { base: '達', reading: 'だち' },
-            { base: '新', reading: 'しん' },
-            { base: '幹', reading: 'かん' },
-            { base: '線', reading: 'せん' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: 'きのうは どこも 行きませんでした。',
-          romaji: 'Kinō wa doko mo ikimasen deshita.',
+          ja: 'きのうは どこも {行|い}きませんでした。',
           meaning: {
             en: 'Yesterday I did not go anywhere.',
             vi: 'Hôm qua tôi không đi đâu cả.'
-          },
-          ruby: [{ base: '行', reading: 'い' }]
+          }
         },
         {
-          jp: 'うちで 勉強しました。',
-          romaji: 'Uchi de benkyō shimashita.',
-          meaning: { en: 'I studied at home.', vi: 'Tôi học ở nhà.' },
-          ruby: [
-            { base: '勉', reading: 'べん' },
-            { base: '強', reading: 'きょう' }
-          ]
+          ja: 'うちで {勉|べん}{強|きょう}しました。',
+          meaning: { en: 'I studied at home.', vi: 'Tôi học ở nhà.' }
         }
       ],
       questions: [
@@ -1527,79 +869,49 @@ export const n5Lesson5: Lesson = {
             en: 'Where is the speaker going next week?',
             vi: 'Tuần sau người nói đi đâu?'
           },
-          jp: '来週 どこへ 行きますか。',
-          ruby: [
-            { base: '来', reading: 'らい' },
-            { base: '週', reading: 'しゅう' },
-            { base: '行', reading: 'い' }
-          ],
+          ja: '{来|らい}{週|しゅう} どこへ {行|い}きますか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Kyoto', vi: 'Kyoto' },
-              jp: '京都',
-              ruby: [
-                { base: '京', reading: 'きょう' },
-                { base: '都', reading: 'と' }
-              ]
+              ja: '{京|きょう}{都|と}'
             },
             {
               id: 'b',
               label: { en: 'Tokyo', vi: 'Tokyo' },
-              jp: '東京',
-              ruby: [
-                { base: '東', reading: 'とう' },
-                { base: '京', reading: 'きょう' }
-              ]
+              ja: '{東|とう}{京|きょう}'
             },
             {
               id: 'c',
               label: { en: 'Osaka', vi: 'Osaka' },
-              jp: '大阪',
-              ruby: [
-                { base: '大', reading: 'おお' },
-                { base: '阪', reading: 'さか' }
-              ]
+              ja: '{大|おお}{阪|さか}'
             },
-            { id: 'd', label: { en: 'Home only', vi: 'Chỉ ở nhà' }, jp: 'うちだけ' }
+            { id: 'd', label: { en: 'Home only', vi: 'Chỉ ở nhà' }, ja: 'うちだけ' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
           question: { en: 'How will they go?', vi: 'Họ đi bằng gì?' },
-          jp: '何で 行きますか。',
-          ruby: [
-            { base: '何', reading: 'なん' },
-            { base: '行', reading: 'い' }
-          ],
+          ja: '{何|なん}で {行|い}きますか。',
+
           choices: [
-            { id: 'a', label: { en: 'By bus', vi: 'Xe buýt' }, jp: 'バスで' },
+            { id: 'a', label: { en: 'By bus', vi: 'Xe buýt' }, ja: 'バスで' },
             {
               id: 'b',
               label: { en: 'By Shinkansen', vi: 'Shinkansen' },
-              jp: '新幹線で',
-              ruby: [
-                { base: '新', reading: 'しん' },
-                { base: '幹', reading: 'かん' },
-                { base: '線', reading: 'せん' }
-              ]
+              ja: '{新|しん}{幹|かん}{線|せん}で'
             },
             {
               id: 'c',
               label: { en: 'By bicycle', vi: 'Xe đạp' },
-              jp: '自転車で',
-              ruby: [
-                { base: '自', reading: 'じ' },
-                { base: '転', reading: 'てん' },
-                { base: '車', reading: 'しゃ' }
-              ]
+              ja: '{自|じ}{転|てん}{車|しゃ}で'
             },
             {
               id: 'd',
               label: { en: 'On foot', vi: 'Đi bộ' },
-              jp: '歩いて',
-              ruby: [{ base: '歩', reading: 'ある' }]
+              ja: '{歩|ある}いて'
             }
           ],
           correctId: 'b'
@@ -1607,43 +919,28 @@ export const n5Lesson5: Lesson = {
         {
           id: 'q3',
           question: { en: 'What did the speaker do yesterday?', vi: 'Hôm qua người nói làm gì?' },
-          jp: 'きのう 何を しましたか。',
-          ruby: [{ base: '何', reading: 'なに' }],
+          ja: 'きのう {何|なに}を しましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Went to Kyoto', vi: 'Đi đến Kyoto' },
-              jp: '京都へ 行きました',
-              ruby: [
-                { base: '京', reading: 'きょう' },
-                { base: '都', reading: 'と' },
-                { base: '行', reading: 'い' }
-              ]
+              ja: '{京|きょう}{都|と}へ {行|い}きました'
             },
             {
               id: 'b',
               label: { en: 'Studied at home', vi: 'Học ở nhà' },
-              jp: 'うちで 勉強しました',
-              ruby: [
-                { base: '勉', reading: 'べん' },
-                { base: '強', reading: 'きょう' }
-              ]
+              ja: 'うちで {勉|べん}{強|きょう}しました'
             },
             {
               id: 'c',
               label: { en: 'Came by taxi', vi: 'Đến bằng tắc-xi' },
-              jp: 'タクシーで 来ました',
-              ruby: [{ base: '来', reading: 'き' }]
+              ja: 'タクシーで {来|き}ました'
             },
             {
               id: 'd',
               label: { en: 'Met family', vi: 'Gặp gia đình' },
-              jp: '家族に 会いました',
-              ruby: [
-                { base: '家', reading: 'か' },
-                { base: '族', reading: 'ぞく' },
-                { base: '会', reading: 'あ' }
-              ]
+              ja: '{家|か}{族|ぞく}に {会|あ}いました'
             }
           ],
           correctId: 'b'
@@ -1653,64 +950,30 @@ export const n5Lesson5: Lesson = {
     {
       id: 'reading-lesson5-birthday',
       title: { en: 'Birthdays', vi: 'Sinh nhật' },
-      titleJp: '誕生日',
-      titleRuby: [
-        { base: '誕', reading: 'たん' },
-        { base: '生', reading: 'じょう' },
-        { base: '日', reading: 'び' }
-      ],
+      titleJa: '{誕|たん}{生|じょう}{日|び}',
+
       lines: [
         {
-          jp: '私の 誕生日は 5月5日です。',
-          romaji: 'Watashi no tanjōbi wa go-gatsu itsuka desu.',
+          ja: '{私|わたし}の {誕|たん}{生|じょう}{日|び}は 5{月|がつ}5{日|にち}です。',
           meaning: {
             en: 'My birthday is May 5th.',
             vi: 'Sinh nhật tôi là ngày mồng 5 tháng 5.'
-          },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '誕', reading: 'たん' },
-            { base: '生', reading: 'じょう' },
-            { base: '日', reading: 'び' },
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ]
+          }
         },
         {
-          jp: '子どもの日です。',
-          romaji: 'Kodomo no hi desu.',
-          meaning: { en: "It is Children's Day.", vi: 'Đó là Ngày Trẻ em.' },
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '日', reading: 'ひ' }
-          ]
+          ja: '{子|こ}どもの{日|ひ}です。',
+          meaning: { en: "It is Children's Day.", vi: 'Đó là Ngày Trẻ em.' }
         },
         {
-          jp: '彼女の 誕生日は 11月3日です。',
-          romaji: 'Kanojo no tanjōbi wa jūichi-gatsu mikka desu.',
+          ja: '{彼|かの}{女|じょ}の {誕|たん}{生|じょう}{日|び}は 11{月|がつ}3{日|にち}です。',
           meaning: {
             en: 'Her birthday is November 3rd.',
             vi: 'Sinh nhật bạn gái/cô ấy là ngày mồng 3 tháng 11.'
-          },
-          ruby: [
-            { base: '彼', reading: 'かの' },
-            { base: '女', reading: 'じょ' },
-            { base: '誕', reading: 'たん' },
-            { base: '生', reading: 'じょう' },
-            { base: '日', reading: 'び' },
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ]
+          }
         },
         {
-          jp: '文化の日ですよ。',
-          romaji: 'Bunka no hi desu yo.',
-          meaning: { en: 'It is Culture Day, you know.', vi: 'Đó là Ngày Văn hóa đấy.' },
-          ruby: [
-            { base: '文', reading: 'ぶん' },
-            { base: '化', reading: 'か' },
-            { base: '日', reading: 'ひ' }
-          ]
+          ja: '{文|ぶん}{化|か}の{日|ひ}ですよ。',
+          meaning: { en: 'It is Culture Day, you know.', vi: 'Đó là Ngày Văn hóa đấy.' }
         }
       ],
       questions: [
@@ -1720,49 +983,28 @@ export const n5Lesson5: Lesson = {
             en: "When is the speaker's birthday?",
             vi: 'Sinh nhật người nói là khi nào?'
           },
-          jp: '私の 誕生日は いつですか。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '誕', reading: 'たん' },
-            { base: '生', reading: 'じょう' },
-            { base: '日', reading: 'び' }
-          ],
+          ja: '{私|わたし}の {誕|たん}{生|じょう}{日|び}は いつですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'May 5th', vi: '5 tháng 5' },
-              jp: '5月5日',
-              ruby: [
-                { base: '月', reading: 'がつ' },
-                { base: '日', reading: 'にち' }
-              ]
+              ja: '5{月|がつ}5{日|にち}'
             },
             {
               id: 'b',
               label: { en: 'November 3rd', vi: '3 tháng 11' },
-              jp: '11月3日',
-              ruby: [
-                { base: '月', reading: 'がつ' },
-                { base: '日', reading: 'にち' }
-              ]
+              ja: '11{月|がつ}3{日|にち}'
             },
             {
               id: 'c',
               label: { en: 'January 1st', vi: '1 tháng 1' },
-              jp: '1月1日',
-              ruby: [
-                { base: '月', reading: 'がつ' },
-                { base: '日', reading: 'にち' }
-              ]
+              ja: '1{月|がつ}1{日|にち}'
             },
             {
               id: 'd',
               label: { en: 'Next week', vi: 'Tuần sau' },
-              jp: '来週',
-              ruby: [
-                { base: '来', reading: 'らい' },
-                { base: '週', reading: 'しゅう' }
-              ]
+              ja: '{来|らい}{週|しゅう}'
             }
           ],
           correctId: 'a'
@@ -1773,50 +1015,28 @@ export const n5Lesson5: Lesson = {
             en: 'When is her birthday?',
             vi: 'Sinh nhật của cô ấy / bạn gái là khi nào?'
           },
-          jp: '彼女の 誕生日は いつですか。',
-          ruby: [
-            { base: '彼', reading: 'かの' },
-            { base: '女', reading: 'じょ' },
-            { base: '誕', reading: 'たん' },
-            { base: '生', reading: 'じょう' },
-            { base: '日', reading: 'び' }
-          ],
+          ja: '{彼|かの}{女|じょ}の {誕|たん}{生|じょう}{日|び}は いつですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'May 5th', vi: '5 tháng 5' },
-              jp: '5月5日',
-              ruby: [
-                { base: '月', reading: 'がつ' },
-                { base: '日', reading: 'にち' }
-              ]
+              ja: '5{月|がつ}5{日|にち}'
             },
             {
               id: 'b',
               label: { en: 'November 3rd', vi: '3 tháng 11' },
-              jp: '11月3日',
-              ruby: [
-                { base: '月', reading: 'がつ' },
-                { base: '日', reading: 'にち' }
-              ]
+              ja: '11{月|がつ}3{日|にち}'
             },
             {
               id: 'c',
               label: { en: 'December 23rd', vi: '23 tháng 12' },
-              jp: '12月23日',
-              ruby: [
-                { base: '月', reading: 'がつ' },
-                { base: '日', reading: 'にち' }
-              ]
+              ja: '12{月|がつ}23{日|にち}'
             },
             {
               id: 'd',
               label: { en: 'April 29th', vi: '29 tháng 4' },
-              jp: '4月29日',
-              ruby: [
-                { base: '月', reading: 'がつ' },
-                { base: '日', reading: 'にち' }
-              ]
+              ja: '4{月|がつ}29{日|にち}'
             }
           ],
           correctId: 'b'
@@ -1826,63 +1046,30 @@ export const n5Lesson5: Lesson = {
     {
       id: 'reading-lesson5-commute',
       title: { en: 'How I go to school', vi: 'Tôi đi học thế nào' },
-      titleJp: '学校へ 行く',
-      titleRuby: [
-        { base: '学', reading: 'がっ' },
-        { base: '校', reading: 'こう' },
-        { base: '行', reading: 'い' }
-      ],
+      titleJa: '{学|がっ}{校|こう}へ {行|い}く',
+
       lines: [
         {
-          jp: '私は 毎朝 学校へ 行きます。',
-          romaji: 'Watashi wa maiasa gakkō e ikimasu.',
+          ja: '{私|わたし}は {毎|まい}{朝|あさ} {学|がっ}{校|こう}へ {行|い}きます。',
           meaning: {
             en: 'I go to school every morning.',
             vi: 'Tôi đi học hàng sáng.'
-          },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '毎', reading: 'まい' },
-            { base: '朝', reading: 'あさ' },
-            { base: '学', reading: 'がっ' },
-            { base: '校', reading: 'こう' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '駅から 歩いて 行きます。',
-          romaji: 'Eki kara aruite ikimasu.',
+          ja: '{駅|えき}から {歩|ある}いて {行|い}きます。',
           meaning: {
             en: 'I walk from the station.',
             vi: 'Tôi đi bộ từ ga.'
-          },
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '歩', reading: 'ある' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '彼は 自転車で 来ます。',
-          romaji: 'Kare wa jitensha de kimasu.',
-          meaning: { en: 'He comes by bicycle.', vi: 'Anh ấy đến bằng xe đạp.' },
-          ruby: [
-            { base: '彼', reading: 'かれ' },
-            { base: '自', reading: 'じ' },
-            { base: '転', reading: 'てん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '来', reading: 'き' }
-          ]
+          ja: '{彼|かれ}は {自|じ}{転|てん}{車|しゃ}で {来|き}ます。',
+          meaning: { en: 'He comes by bicycle.', vi: 'Anh ấy đến bằng xe đạp.' }
         },
         {
-          jp: '一人で 帰ります。',
-          romaji: 'Hitori de kaerimasu.',
-          meaning: { en: 'I go home alone.', vi: 'Tôi về một mình.' },
-          ruby: [
-            { base: '一', reading: 'ひと' },
-            { base: '人', reading: 'り' },
-            { base: '帰', reading: 'かえ' }
-          ]
+          ja: '{一|ひと}{人|り}で {帰|かえ}ります。',
+          meaning: { en: 'I go home alone.', vi: 'Tôi về một mình.' }
         }
       ],
       questions: [
@@ -1892,29 +1079,20 @@ export const n5Lesson5: Lesson = {
             en: 'How does the speaker go from the station?',
             vi: 'Người nói đi từ ga bằng cách nào?'
           },
-          jp: '駅から どう 行きますか。',
-          ruby: [
-            { base: '駅', reading: 'えき' },
-            { base: '行', reading: 'い' }
-          ],
+          ja: '{駅|えき}から どう {行|い}きますか。',
+
           choices: [
-            { id: 'a', label: { en: 'By bus', vi: 'Xe buýt' }, jp: 'バスで' },
+            { id: 'a', label: { en: 'By bus', vi: 'Xe buýt' }, ja: 'バスで' },
             {
               id: 'b',
               label: { en: 'On foot', vi: 'Đi bộ' },
-              jp: '歩いて',
-              ruby: [{ base: '歩', reading: 'ある' }]
+              ja: '{歩|ある}いて'
             },
-            { id: 'c', label: { en: 'By taxi', vi: 'Tắc-xi' }, jp: 'タクシーで' },
+            { id: 'c', label: { en: 'By taxi', vi: 'Tắc-xi' }, ja: 'タクシーで' },
             {
               id: 'd',
               label: { en: 'By subway', vi: 'Tàu điện ngầm' },
-              jp: '地下鉄で',
-              ruby: [
-                { base: '地', reading: 'ち' },
-                { base: '下', reading: 'か' },
-                { base: '鉄', reading: 'てつ' }
-              ]
+              ja: '{地|ち}{下|か}{鉄|てつ}で'
             }
           ],
           correctId: 'b'
@@ -1922,46 +1100,28 @@ export const n5Lesson5: Lesson = {
         {
           id: 'q2',
           question: { en: 'How does he come?', vi: 'Anh ấy đến bằng gì?' },
-          jp: '彼は 何で 来ますか。',
-          ruby: [
-            { base: '彼', reading: 'かれ' },
-            { base: '何', reading: 'なん' },
-            { base: '来', reading: 'き' }
-          ],
+          ja: '{彼|かれ}は {何|なん}で {来|き}ますか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'By bicycle', vi: 'Xe đạp' },
-              jp: '自転車で',
-              ruby: [
-                { base: '自', reading: 'じ' },
-                { base: '転', reading: 'てん' },
-                { base: '車', reading: 'しゃ' }
-              ]
+              ja: '{自|じ}{転|てん}{車|しゃ}で'
             },
             {
               id: 'b',
               label: { en: 'On foot', vi: 'Đi bộ' },
-              jp: '歩いて',
-              ruby: [{ base: '歩', reading: 'ある' }]
+              ja: '{歩|ある}いて'
             },
             {
               id: 'c',
               label: { en: 'By train', vi: 'Tàu điện' },
-              jp: '電車で',
-              ruby: [
-                { base: '電', reading: 'でん' },
-                { base: '車', reading: 'しゃ' }
-              ]
+              ja: '{電|でん}{車|しゃ}で'
             },
             {
               id: 'd',
               label: { en: 'Alone by taxi', vi: 'Một mình bằng tắc-xi' },
-              jp: '一人で タクシーで',
-              ruby: [
-                { base: '一', reading: 'ひと' },
-                { base: '人', reading: 'り' }
-              ]
+              ja: '{一|ひと}{人|り}で タクシーで'
             }
           ],
           correctId: 'a'
@@ -1978,248 +1138,123 @@ export const n5Lesson5: Lesson = {
         vi: 'Các ngày nghỉ quốc gia của Nhật. * đổi theo năm, ** thứ hai tuần thứ 2, *** thứ hai tuần thứ 3.'
       },
       introTerm: {
-        jp: '祝祭日',
-        ruby: [
-          { base: '祝', reading: 'しゅく' },
-          { base: '祭', reading: 'さい' },
-          { base: '日', reading: 'じつ' }
-        ]
+        ja: '{祝|しゅく}{祭|さい}{日|じつ}'
       },
       layout: 'stacked-2col',
       rows: [
         {
-          number: '1月1日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '元日',
-          ruby: [
-            { base: '元', reading: 'がん' },
-            { base: '日', reading: 'じつ' }
-          ],
+          number: '1{月|がつ}1{日|にち}',
+
+          ja: '{元|がん}{日|じつ}',
+
           meaning: { en: "New Year's Day", vi: 'Ngày mồng 1 Tết' }
         },
         {
-          number: '1月第2月曜日 **',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '第', reading: 'だい' },
-            { base: '月', reading: 'げつ' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' }
-          ],
-          jp: '成人の日',
-          ruby: [
-            { base: '成', reading: 'せい' },
-            { base: '人', reading: 'じん' },
-            { base: '日', reading: 'ひ' }
-          ],
+          number: '1{月|がつ}{第|だい}2{月|げつ}{曜|よう}{日|び} **',
+
+          ja: '{成|せい}{人|じん}の{日|ひ}',
+
           meaning: { en: 'Coming of Age Day', vi: 'Ngày Trưởng thành, Lễ thành nhân' }
         },
         {
-          number: '2月11日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '建国記念の日',
-          ruby: [
-            { base: '建', reading: 'けん' },
-            { base: '国', reading: 'こく' },
-            { base: '記', reading: 'き' },
-            { base: '念', reading: 'ねん' },
-            { base: '日', reading: 'ひ' }
-          ],
+          number: '2{月|がつ}11{日|にち}',
+
+          ja: '{建|けん}{国|こく}{記|き}{念|ねん}の{日|ひ}',
+
           meaning: {
             en: 'National Foundation Day',
             vi: 'Ngày Quốc khánh (kỷ niệm kiến quốc)'
           }
         },
         {
-          number: '2月23日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '天皇誕生日',
-          ruby: [
-            { base: '天', reading: 'てん' },
-            { base: '皇', reading: 'のう' },
-            { base: '誕', reading: 'たん' },
-            { base: '生', reading: 'じょう' },
-            { base: '日', reading: 'び' }
-          ],
+          number: '2{月|がつ}23{日|にち}',
+
+          ja: '{天|てん}{皇|のう}{誕|たん}{生|じょう}{日|び}',
+
           meaning: { en: "Emperor's Birthday", vi: 'Sinh nhật Thiên hoàng' }
         },
         {
-          number: '3月20日 *',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '春分の日',
-          ruby: [
-            { base: '春', reading: 'しゅん' },
-            { base: '分', reading: 'ぶん' },
-            { base: '日', reading: 'ひ' }
-          ],
+          number: '3{月|がつ}20{日|にち} *',
+
+          ja: '{春|しゅん}{分|ぶん}の{日|ひ}',
+
           meaning: { en: 'Vernal Equinox Day', vi: 'Ngày Xuân phân' }
         },
         {
-          number: '4月29日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '昭和の日',
-          ruby: [
-            { base: '昭', reading: 'しょう' },
-            { base: '和', reading: 'わ' },
-            { base: '日', reading: 'ひ' }
-          ],
+          number: '4{月|がつ}29{日|にち}',
+
+          ja: '{昭|しょう}{和|わ}の{日|ひ}',
+
           meaning: { en: 'Showa Day', vi: 'Ngày Kỷ niệm Thiên hoàng Showa' }
         },
         {
-          number: '5月3日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '憲法記念日',
-          ruby: [
-            { base: '憲', reading: 'けん' },
-            { base: '法', reading: 'ぽう' },
-            { base: '記', reading: 'き' },
-            { base: '念', reading: 'ねん' },
-            { base: '日', reading: 'び' }
-          ],
+          number: '5{月|がつ}3{日|にち}',
+
+          ja: '{憲|けん}{法|ぽう}{記|き}{念|ねん}{日|び}',
+
           meaning: { en: 'Constitution Memorial Day', vi: 'Ngày Kỷ niệm Hiến pháp' }
         },
         {
-          number: '5月4日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: 'みどりの日',
-          ruby: [{ base: '日', reading: 'ひ' }],
+          number: '5{月|がつ}4{日|にち}',
+
+          ja: 'みどりの{日|ひ}',
+
           meaning: { en: 'Greenery Day', vi: 'Ngày Màu xanh' }
         },
         {
-          number: '5月5日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '子どもの日',
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '日', reading: 'ひ' }
-          ],
+          number: '5{月|がつ}5{日|にち}',
+
+          ja: '{子|こ}どもの{日|ひ}',
+
           meaning: { en: "Children's Day", vi: 'Ngày Trẻ em' }
         },
         {
-          number: '7月第3月曜日 ***',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '第', reading: 'だい' },
-            { base: '月', reading: 'げつ' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' }
-          ],
-          jp: '海の日',
-          ruby: [
-            { base: '海', reading: 'うみ' },
-            { base: '日', reading: 'ひ' }
-          ],
+          number: '7{月|がつ}{第|だい}3{月|げつ}{曜|よう}{日|び} ***',
+
+          ja: '{海|うみ}の{日|ひ}',
+
           meaning: { en: 'Marine Day', vi: 'Ngày Biển' }
         },
         {
-          number: '8月11日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '山の日',
-          ruby: [
-            { base: '山', reading: 'やま' },
-            { base: '日', reading: 'ひ' }
-          ],
+          number: '8{月|がつ}11{日|にち}',
+
+          ja: '{山|やま}の{日|ひ}',
+
           meaning: { en: 'Mountain Day', vi: 'Ngày Núi' }
         },
         {
-          number: '9月第3月曜日 ***',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '第', reading: 'だい' },
-            { base: '月', reading: 'げつ' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' }
-          ],
-          jp: '敬老の日',
-          ruby: [
-            { base: '敬', reading: 'けい' },
-            { base: '老', reading: 'ろう' },
-            { base: '日', reading: 'ひ' }
-          ],
+          number: '9{月|がつ}{第|だい}3{月|げつ}{曜|よう}{日|び} ***',
+
+          ja: '{敬|けい}{老|ろう}の{日|ひ}',
+
           meaning: { en: 'Respect for the Aged Day', vi: 'Ngày Kính lão' }
         },
         {
-          number: '9月23日 *',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '秋分の日',
-          ruby: [
-            { base: '秋', reading: 'しゅう' },
-            { base: '分', reading: 'ぶん' },
-            { base: '日', reading: 'ひ' }
-          ],
+          number: '9{月|がつ}23{日|にち} *',
+
+          ja: '{秋|しゅう}{分|ぶん}の{日|ひ}',
+
           meaning: { en: 'Autumnal Equinox Day', vi: 'Ngày Thu phân' }
         },
         {
-          number: '10月第2月曜日 **',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '第', reading: 'だい' },
-            { base: '月', reading: 'げつ' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' }
-          ],
-          jp: 'スポーツの日',
-          ruby: [{ base: '日', reading: 'ひ' }],
+          number: '10{月|がつ}{第|だい}2{月|げつ}{曜|よう}{日|び} **',
+
+          ja: 'スポーツの{日|ひ}',
+
           meaning: { en: 'Sports Day', vi: 'Ngày Thể thao' }
         },
         {
-          number: '11月3日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '文化の日',
-          ruby: [
-            { base: '文', reading: 'ぶん' },
-            { base: '化', reading: 'か' },
-            { base: '日', reading: 'ひ' }
-          ],
+          number: '11{月|がつ}3{日|にち}',
+
+          ja: '{文|ぶん}{化|か}の{日|ひ}',
+
           meaning: { en: 'Culture Day', vi: 'Ngày Văn hóa' }
         },
         {
-          number: '11月23日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '勤労感謝の日',
-          ruby: [
-            { base: '勤', reading: 'きん' },
-            { base: '労', reading: 'ろう' },
-            { base: '感', reading: 'かん' },
-            { base: '謝', reading: 'しゃ' },
-            { base: '日', reading: 'ひ' }
-          ],
+          number: '11{月|がつ}23{日|にち}',
+
+          ja: '{勤|きん}{労|ろう}{感|かん}{謝|しゃ}の{日|ひ}',
+
           meaning: { en: 'Labor Thanksgiving Day', vi: 'Ngày Cảm tạ lao động' }
         }
       ],
@@ -2240,31 +1275,17 @@ export const n5Lesson5: Lesson = {
       includeInQuiz: false,
       items: [
         {
-          kana: 'こうしえん',
+          word: '{甲|こう}{子|し}{園|えん}',
           partOfSpeech: 'noun',
-          kanji: '甲子園',
-          romaji: 'Kōshien',
           meaning: {
             en: 'Koshien (area near Osaka)',
             vi: 'Koshien (khu phố gần Osaka)'
-          },
-          ruby: [
-            { base: '甲', reading: 'こう' },
-            { base: '子', reading: 'し' },
-            { base: '園', reading: 'えん' }
-          ]
+          }
         },
         {
-          kana: 'おおさかじょう',
+          word: '{大|おお}{阪|さか}{城|じょう}',
           partOfSpeech: 'noun',
-          kanji: '大阪城',
-          romaji: 'Ōsakajō',
-          meaning: { en: 'Osaka Castle', vi: 'Lâu đài Osaka' },
-          ruby: [
-            { base: '大', reading: 'おお' },
-            { base: '阪', reading: 'さか' },
-            { base: '城', reading: 'じょう' }
-          ]
+          meaning: { en: 'Osaka Castle', vi: 'Lâu đài Osaka' }
         }
       ]
     }

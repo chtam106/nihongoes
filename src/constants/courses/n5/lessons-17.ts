@@ -15,362 +15,206 @@ export const n5Lesson17: Lesson = {
   },
   vocab: [
     {
-      kana: 'おぼえます',
+      word: '{覚|おぼ}えます',
       partOfSpeech: 'verb',
-      kanji: '覚えます',
-      romaji: 'oboemasu',
-      meaning: { en: 'to memorize, to remember', vi: 'ghi nhớ, học thuộc' },
-      ruby: [{ base: '覚', reading: 'おぼ' }]
+      meaning: { en: 'to memorize, to remember', vi: 'ghi nhớ, học thuộc' }
     },
     {
-      kana: 'わすれます',
+      word: '{忘|わす}れます',
       partOfSpeech: 'verb',
-      kanji: '忘れます',
-      romaji: 'wasuremasu',
-      meaning: { en: 'to forget', vi: 'quên' },
-      ruby: [{ base: '忘', reading: 'わす' }]
+      meaning: { en: 'to forget', vi: 'quên' }
     },
     {
-      kana: 'なくします',
+      word: '{無|な}くします',
       partOfSpeech: 'verb',
-      kanji: '無くします',
-      romaji: 'nakushimasu',
-      meaning: { en: 'to lose (something)', vi: 'làm mất' },
-      ruby: [{ base: '無', reading: 'な' }]
+      meaning: { en: 'to lose (something)', vi: 'làm mất' }
     },
     {
-      kana: 'だします',
+      word: '{出|だ}します',
       partOfSpeech: 'verb',
-      kanji: '出します',
-      romaji: 'dashimasu',
       meaning: {
         en: 'to hand in, to submit (レポートを～: submit a report)',
         vi: 'nộp (レポートを～: nộp báo cáo)'
-      },
-      ruby: [{ base: '出', reading: 'だ' }]
+      }
     },
     {
-      kana: 'はらいます',
+      word: '{払|はら}います',
       partOfSpeech: 'verb',
-      kanji: '払います',
-      romaji: 'haraimasu',
-      meaning: { en: 'to pay', vi: 'trả tiền, thanh toán' },
-      ruby: [{ base: '払', reading: 'はら' }]
+      meaning: { en: 'to pay', vi: 'trả tiền, thanh toán' }
     },
     {
-      kana: 'かえします',
+      word: '{返|かえ}します',
       partOfSpeech: 'verb',
-      kanji: '返します',
-      romaji: 'kaeshimasu',
-      meaning: { en: 'to return (something)', vi: 'trả lại' },
-      ruby: [{ base: '返', reading: 'かえ' }]
+      meaning: { en: 'to return (something)', vi: 'trả lại' }
     },
     {
-      kana: 'でかけます',
+      word: '{出|で}かけます',
       partOfSpeech: 'verb',
-      kanji: '出かけます',
-      romaji: 'dekakemasu',
-      meaning: { en: 'to go out', vi: 'ra ngoài, đi ra' },
-      ruby: [{ base: '出', reading: 'で' }]
+      meaning: { en: 'to go out', vi: 'ra ngoài, đi ra' }
     },
     {
-      kana: 'ぬぎます',
+      word: '{脱|ぬ}ぎます',
       partOfSpeech: 'verb',
-      kanji: '脱ぎます',
-      romaji: 'nugimasu',
-      meaning: { en: 'to take off (clothes)', vi: 'cởi (quần áo)' },
-      ruby: [{ base: '脱', reading: 'ぬ' }]
+      meaning: { en: 'to take off (clothes)', vi: 'cởi (quần áo)' }
     },
     {
-      kana: 'もっていきます',
+      word: '{持|も}っていきます',
       partOfSpeech: 'verb',
-      kanji: '持っていきます',
-      romaji: 'motte ikimasu',
-      meaning: { en: 'to take (something along)', vi: 'mang theo, mang đi' },
-      ruby: [{ base: '持', reading: 'も' }]
+      meaning: { en: 'to take (something along)', vi: 'mang theo, mang đi' }
     },
     {
-      kana: 'もってきます',
+      word: '{持|も}って{来|き}ます',
       partOfSpeech: 'verb',
-      kanji: '持って来ます',
-      romaji: 'motte kimasu',
-      meaning: { en: 'to bring (something)', vi: 'mang đến, mang theo đến' },
-      ruby: [
-        { base: '持', reading: 'も' },
-        { base: '来', reading: 'き' }
-      ]
+      meaning: { en: 'to bring (something)', vi: 'mang đến, mang theo đến' }
     },
     {
-      kana: 'しんぱいします',
+      word: '{心|しん}{配|ぱい}します',
       partOfSpeech: 'verb',
-      kanji: '心配します',
-      romaji: 'shinpai shimasu',
-      meaning: { en: 'to worry', vi: 'lo lắng' },
-      ruby: [
-        { base: '心', reading: 'しん' },
-        { base: '配', reading: 'ぱい' }
-      ]
+      meaning: { en: 'to worry', vi: 'lo lắng' }
     },
     {
-      kana: 'ざんぎょうします',
+      word: '{残|ざん}{業|ぎょう}します',
       partOfSpeech: 'verb',
-      kanji: '残業します',
-      romaji: 'zangyō shimasu',
-      meaning: { en: 'to work overtime', vi: 'làm thêm giờ' },
-      ruby: [
-        { base: '残', reading: 'ざん' },
-        { base: '業', reading: 'ぎょう' }
-      ]
+      meaning: { en: 'to work overtime', vi: 'làm thêm giờ' }
     },
     {
-      kana: 'しゅっちょうします',
+      word: '{出|しゅっ}{張|ちょう}します',
       partOfSpeech: 'verb',
-      kanji: '出張します',
-      romaji: 'shutchō shimasu',
-      meaning: { en: 'to go on a business trip', vi: 'đi công tác' },
-      ruby: [
-        { base: '出', reading: 'しゅっ' },
-        { base: '張', reading: 'ちょう' }
-      ]
+      meaning: { en: 'to go on a business trip', vi: 'đi công tác' }
     },
     {
-      kana: 'のみます',
+      word: '{飲|の}みます',
       partOfSpeech: 'verb',
-      kanji: '飲みます',
-      romaji: 'nomimasu',
       meaning: {
         en: 'to take (medicine) (薬を～: take medicine)',
         vi: 'uống (thuốc) (薬を～: uống thuốc)'
-      },
-      ruby: [{ base: '飲', reading: 'の' }]
+      }
     },
     {
-      kana: 'はいります',
+      word: '{入|はい}ります',
       partOfSpeech: 'verb',
-      kanji: '入ります',
-      romaji: 'hairimasu',
       meaning: {
         en: 'to enter, to go into (お風呂に～: take a bath)',
         vi: 'vào (お風呂に～: tắm bồn)'
-      },
-      ruby: [{ base: '入', reading: 'はい' }]
+      }
     },
     {
-      kana: 'たいせつ [な]',
+      word: '{大|たい}{切|せつ} [な]',
       partOfSpeech: 'adjective',
-      kanji: '大切 [な]',
-      romaji: 'taisetsu [na]',
-      meaning: { en: 'important, precious', vi: 'quan trọng' },
-      ruby: [
-        { base: '大', reading: 'たい' },
-        { base: '切', reading: 'せつ' }
-      ]
+      meaning: { en: 'important, precious', vi: 'quan trọng' }
     },
     {
-      kana: 'だいじょうぶ [な]',
+      word: '{大|だい}{丈|じょう}{夫|ぶ} [な]',
       partOfSpeech: 'adjective',
-      kanji: '大丈夫 [な]',
-      romaji: 'daijōbu [na]',
-      meaning: { en: 'all right, fine', vi: 'ổn, không sao' },
-      ruby: [
-        { base: '大', reading: 'だい' },
-        { base: '丈', reading: 'じょう' },
-        { base: '夫', reading: 'ぶ' }
-      ]
+      meaning: { en: 'all right, fine', vi: 'ổn, không sao' }
     },
     {
-      kana: 'あぶない',
+      word: '{危|あぶ}ない',
       partOfSpeech: 'adjective',
-      kanji: '危ない',
-      romaji: 'abunai',
-      meaning: { en: 'dangerous', vi: 'nguy hiểm' },
-      ruby: [{ base: '危', reading: 'あぶ' }]
+      meaning: { en: 'dangerous', vi: 'nguy hiểm' }
     },
     {
-      kana: 'もんだい',
+      word: '{問|もん}{題|だい}',
       partOfSpeech: 'noun',
-      kanji: '問題',
-      romaji: 'mondai',
-      meaning: { en: 'problem, question', vi: 'vấn đề, câu hỏi' },
-      ruby: [
-        { base: '問', reading: 'もん' },
-        { base: '題', reading: 'だい' }
-      ]
+      meaning: { en: 'problem, question', vi: 'vấn đề, câu hỏi' }
     },
     {
-      kana: 'こたえ',
+      word: '{答|こた}え',
       partOfSpeech: 'noun',
-      kanji: '答え',
-      romaji: 'kotae',
-      meaning: { en: 'answer', vi: 'câu trả lời' },
-      ruby: [{ base: '答', reading: 'こた' }]
+      meaning: { en: 'answer', vi: 'câu trả lời' }
     },
     {
-      kana: 'きんえん',
+      word: '{禁|きん}{煙|えん}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      kanji: '禁煙',
-      romaji: "kin'en",
-      meaning: { en: 'no smoking', vi: 'cấm hút thuốc' },
-      ruby: [
-        { base: '禁', reading: 'きん' },
-        { base: '煙', reading: 'えん' }
-      ]
+      meaning: { en: 'no smoking', vi: 'cấm hút thuốc' }
     },
     {
-      kana: 'けんこうほけんしょう',
+      word: '{健|けん}{康|こう}{保|ほ}{険|けん}{証|しょう}',
       partOfSpeech: 'noun',
-      kanji: '健康保険証',
-      romaji: 'kenkō hoken shō',
-      meaning: { en: 'health insurance card', vi: 'thẻ bảo hiểm y tế' },
-      ruby: [
-        { base: '健', reading: 'けん' },
-        { base: '康', reading: 'こう' },
-        { base: '保', reading: 'ほ' },
-        { base: '険', reading: 'けん' },
-        { base: '証', reading: 'しょう' }
-      ]
+      meaning: { en: 'health insurance card', vi: 'thẻ bảo hiểm y tế' }
     },
     {
-      kana: 'かぜ',
+      word: '{風|か}{邪|ぜ}',
       partOfSpeech: 'noun',
-      kanji: '風邪',
-      romaji: 'kaze',
-      meaning: { en: 'cold (illness)', vi: 'cảm, cảm cúm' },
-      ruby: [
-        { base: '風', reading: 'か' },
-        { base: '邪', reading: 'ぜ' }
-      ]
+      meaning: { en: 'cold (illness)', vi: 'cảm, cảm cúm' }
     },
     {
-      kana: 'ねつ',
+      word: '{熱|ねつ}',
       partOfSpeech: 'noun',
-      kanji: '熱',
-      romaji: 'netsu',
-      meaning: { en: 'fever, heat', vi: 'cơn sốt, nhiệt độ' },
-      ruby: [{ base: '熱', reading: 'ねつ' }]
+      meaning: { en: 'fever, heat', vi: 'cơn sốt, nhiệt độ' }
     },
     {
-      kana: 'びょうき',
+      word: '{病|びょう}{気|き}',
       partOfSpeech: 'noun',
-      kanji: '病気',
-      romaji: 'byōki',
-      meaning: { en: 'illness, sickness', vi: 'bệnh, ốm' },
-      ruby: [
-        { base: '病', reading: 'びょう' },
-        { base: '気', reading: 'き' }
-      ]
+      meaning: { en: 'illness, sickness', vi: 'bệnh, ốm' }
     },
     {
-      kana: 'くすり',
+      word: '{薬|くすり}',
       partOfSpeech: 'noun',
-      kanji: '薬',
-      romaji: 'kusuri',
-      meaning: { en: 'medicine', vi: 'thuốc (chữa bệnh)' },
-      ruby: [{ base: '薬', reading: 'くすり' }]
+      meaning: { en: 'medicine', vi: 'thuốc (chữa bệnh)' }
     },
     {
-      kana: 'おふろ',
+      word: 'お{風|ふ}{呂|ろ}',
       partOfSpeech: 'noun',
-      kanji: 'お風呂',
-      romaji: 'ofuro',
-      meaning: { en: 'bath', vi: 'bồn tắm, tắm' },
-      ruby: [
-        { base: '風', reading: 'ふ' },
-        { base: '呂', reading: 'ろ' }
-      ]
+      meaning: { en: 'bath', vi: 'bồn tắm, tắm' }
     },
     {
-      kana: 'うわぎ',
+      word: '{上|うわ}{着|ぎ}',
       partOfSpeech: 'noun',
-      kanji: '上着',
-      romaji: 'uwagi',
-      meaning: { en: 'jacket, outerwear', vi: 'áo khoác, áo ngoài' },
-      ruby: [
-        { base: '上', reading: 'うわ' },
-        { base: '着', reading: 'ぎ' }
-      ]
+      meaning: { en: 'jacket, outerwear', vi: 'áo khoác, áo ngoài' }
     },
     {
-      kana: 'したぎ',
+      word: '{下|した}{着|ぎ}',
       partOfSpeech: 'noun',
-      kanji: '下着',
-      romaji: 'shitagi',
-      meaning: { en: 'underwear', vi: 'đồ lót' },
-      ruby: [
-        { base: '下', reading: 'した' },
-        { base: '着', reading: 'ぎ' }
-      ]
+      meaning: { en: 'underwear', vi: 'đồ lót' }
     },
     {
-      kana: 'せんせい',
+      word: '{先|せん}{生|せい}',
       partOfSpeech: 'noun',
-      kanji: '先生',
-      romaji: 'sensei',
-      meaning: { en: 'doctor (at a clinic)', vi: 'bác sĩ (cách gọi khi đi khám)' },
-      ruby: [
-        { base: '先', reading: 'せん' },
-        { base: '生', reading: 'せい' }
-      ]
+      meaning: { en: 'doctor (at a clinic)', vi: 'bác sĩ (cách gọi khi đi khám)' }
     },
     {
-      kana: '2、3にち',
+      word: '2、3{日|にち}',
       partOfSpeech: 'noun',
-      kanji: '2、3日',
-      romaji: 'ni, san-nichi',
-      meaning: { en: 'two or three days', vi: 'hai, ba ngày' },
-      ruby: [{ base: '日', reading: 'にち' }]
+      meaning: { en: 'two or three days', vi: 'hai, ba ngày' }
     },
     {
-      kana: '2、3～',
+      word: '2、3～',
       partOfSpeech: 'determiner',
-      romaji: 'ni, san ~',
       meaning: { en: 'two or three ~', vi: 'hai, ba ~' }
     },
     {
-      kana: '～までに',
+      word: '～までに',
       partOfSpeech: 'particle',
-      romaji: '~made ni',
       meaning: { en: 'by (deadline)', vi: 'trước, trước khi (hạn)' }
     },
     {
-      kana: 'ですから',
+      word: 'ですから',
       partOfSpeech: 'conjunction',
-      romaji: 'desu kara',
       meaning: { en: 'so, therefore', vi: 'vì vậy, cho nên' }
     }
   ],
   phrases: [
     {
-      kana: 'どうしましたか。',
+      word: 'どうしましたか。',
       partOfSpeech: 'expression',
-      romaji: 'Dō shimashita ka.',
       meaning: { en: 'What is the matter?', vi: 'Anh/Chị bị sao ạ?' }
     },
     {
-      kana: 'のど',
+      word: 'のど',
       partOfSpeech: 'noun',
-      romaji: 'nodo',
       meaning: { en: 'throat', vi: 'họng' }
     },
     {
-      kana: '～が いたいです。',
+      word: '～が {痛|いた}いです。',
       partOfSpeech: 'expression',
-      kanji: '～が 痛いです。',
-      romaji: '~ ga itai desu.',
-      meaning: { en: '~ hurts.', vi: 'Đau ~.' },
-      ruby: [{ base: '痛', reading: 'いた' }]
+      meaning: { en: '~ hurts.', vi: 'Đau ~.' }
     },
     {
-      kana: 'おだいじに。',
+      word: 'お{大|だい}{事|じ}に。',
       partOfSpeech: 'expression',
-      kanji: 'お大事に。',
-      romaji: 'O-daiji ni.',
-      meaning: { en: 'Take care of yourself.', vi: 'Giữ gìn sức khỏe nhé.' },
-      ruby: [
-        { base: '大', reading: 'だい' },
-        { base: '事', reading: 'じ' }
-      ]
+      meaning: { en: 'Take care of yourself.', vi: 'Giữ gìn sức khỏe nhé.' }
     }
   ],
   conversation: [
@@ -385,89 +229,50 @@ export const n5Lesson17: Lesson = {
       lines: [
         {
           speakerId: 'nurse',
-          jp: 'どうしましたか。',
-          romaji: 'Dō shimashita ka.',
+          ja: 'どうしましたか。',
           meaning: { en: 'What is the matter?', vi: 'Anh bị sao ạ?' }
         },
         {
           speakerId: 'miller',
-          jp: 'のどが 痛いです。熱も あります。',
-          romaji: 'Nodo ga itai desu. Netsu mo arimasu.',
+          ja: 'のどが {痛|いた}いです。{熱|ねつ}も あります。',
           meaning: {
             en: 'My throat hurts. I also have a fever.',
             vi: 'Tôi đau họng. Tôi cũng bị sốt.'
-          },
-          ruby: [
-            { base: '痛', reading: 'いた' },
-            { base: '熱', reading: 'ねつ' }
-          ]
+          }
         },
         {
           speakerId: 'nurse',
-          jp: '健康保険証を 見せて ください。',
-          romaji: 'Kenkō hoken shō o misete kudasai.',
+          ja: '{健|けん}{康|こう}{保|ほ}{険|けん}{証|しょう}を {見|み}せて ください。',
           meaning: {
             en: 'Please show me your health insurance card.',
             vi: 'Anh cho xem thẻ bảo hiểm y tế.'
-          },
-          ruby: [
-            { base: '健', reading: 'けん' },
-            { base: '康', reading: 'こう' },
-            { base: '保', reading: 'ほ' },
-            { base: '険', reading: 'けん' },
-            { base: '証', reading: 'しょう' },
-            { base: '見', reading: 'み' }
-          ]
+          }
         },
         {
           speakerId: 'miller',
-          jp: 'はい、どうぞ。',
-          romaji: 'Hai, dōzo.',
+          ja: 'はい、どうぞ。',
           meaning: { en: 'Yes, here you are.', vi: 'Vâng, mời xem.' }
         },
         {
           speakerId: 'doctor',
-          jp: '風邪ですね。薬を 飲んで、2、3日 休んで ください。',
-          romaji: 'Kaze desu ne. Kusuri o nonde, ni, san-nichi yasunde kudasai.',
+          ja: '{風|か}{邪|ぜ}ですね。{薬|くす}を {飲|の}んで、2、3{日|にち} {休|やす}んで ください。',
           meaning: {
             en: 'It is a cold. Please take medicine and rest for two or three days.',
             vi: 'Anh bị cảm. Anh uống thuốc và nghỉ hai, ba ngày nhé.'
-          },
-          ruby: [
-            { base: '風', reading: 'か' },
-            { base: '邪', reading: 'ぜ' },
-            { base: '薬', reading: 'くす' },
-            { base: '飲', reading: 'の' },
-            { base: '日', reading: 'にち' },
-            { base: '休', reading: 'やす' }
-          ]
+          }
         },
         {
           speakerId: 'miller',
-          jp: 'お風呂に 入っても いいですか。',
-          romaji: 'Ofuro ni haitte mo ii desu ka.',
-          meaning: { en: 'May I take a bath?', vi: 'Tôi tắm bồn được không?' },
-          ruby: [
-            { base: '風', reading: 'ふ' },
-            { base: '呂', reading: 'ろ' },
-            { base: '入', reading: 'はい' }
-          ]
+          ja: 'お{風|ふ}{呂|ろ}に {入|はい}っても いいですか。',
+          meaning: { en: 'May I take a bath?', vi: 'Tôi tắm bồn được không?' }
         },
         {
           speakerId: 'doctor',
-          jp: 'いいえ、今日は 入らないで ください。お大事に。',
-          romaji: 'Iie, kyō wa hairanai de kudasai. O-daiji ni.',
+          ja: 'いいえ、{今|きょ}{日|う}は {入|はい}らないで ください。お{大|だい}{事|じ}に。',
           meaning: {
             en: 'No, please do not take a bath today. Take care.',
             vi: 'Không, hôm nay đừng tắm bồn. Giữ gìn sức khỏe nhé.'
-          },
-          ruby: [
-            { base: '今', reading: 'きょ' },
-            { base: '日', reading: 'う' },
-            { base: '入', reading: 'はい' },
-            { base: '大', reading: 'だい' },
-            { base: '事', reading: 'じ' }
-          ]
+          }
         }
       ]
     },
@@ -481,54 +286,32 @@ export const n5Lesson17: Lesson = {
       lines: [
         {
           speakerId: 'boss',
-          jp: 'レポートは 金曜日までに 出さなければ なりません。',
-          romaji: "Repōto wa kin'yōbi made ni dasanakereba narimasen.",
+          ja: 'レポートは {金|きん}{曜|よう}{日|び}までに {出|だ}さなければ なりません。',
           meaning: {
             en: 'You must submit the report by Friday.',
             vi: 'Báo cáo phải nộp trước thứ Sáu.'
-          },
-          ruby: [
-            { base: '金', reading: 'きん' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' },
-            { base: '出', reading: 'だ' }
-          ]
+          }
         },
         {
           speakerId: 'miller',
-          jp: 'はい、わかりました。',
-          romaji: 'Hai, wakarimashita.',
-          meaning: { en: 'Yes, understood.', vi: 'Vâng, tôi hiểu rồi.' },
-          ruby: [{ base: '分', reading: 'わ' }]
+          ja: 'はい、わかりました。',
+          meaning: { en: 'Yes, understood.', vi: 'Vâng, tôi hiểu rồi.' }
         },
         {
           speakerId: 'boss',
-          jp: 'ここは 禁煙です。タバコを 吸わないで ください。',
-          romaji: "Koko wa kin'en desu. Tabako o suwanai de kudasai.",
+          ja: 'ここは {禁|きん}{煙|えん}です。タバコを {吸|す}わないで ください。',
           meaning: {
             en: 'Smoking is not allowed here. Please do not smoke.',
             vi: 'Ở đây cấm hút thuốc. Anh đừng hút thuốc.'
-          },
-          ruby: [
-            { base: '禁', reading: 'きん' },
-            { base: '煙', reading: 'えん' },
-            { base: '吸', reading: 'す' }
-          ]
+          }
         },
         {
           speakerId: 'boss',
-          jp: 'きょうは 残業しなくても いいです。早く 帰って ください。',
-          romaji: 'Kyō wa zangyō shinakute mo ii desu. Hayaku kaette kudasai.',
+          ja: 'きょうは {残|ざん}{業|ぎょう}しなくても いいです。{早|はや}く {帰|かえ}って ください。',
           meaning: {
             en: 'You do not have to work overtime today. Please go home early.',
             vi: 'Hôm nay anh không cần làm thêm giờ. Anh về sớm đi.'
-          },
-          ruby: [
-            { base: '残', reading: 'ざん' },
-            { base: '業', reading: 'ぎょう' },
-            { base: '早', reading: 'はや' },
-            { base: '帰', reading: 'かえ' }
-          ]
+          }
         }
       ]
     },
@@ -542,51 +325,27 @@ export const n5Lesson17: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          jp: 'ミラーさんは 病気です。心配です。',
-          romaji: 'Mirā-san wa byōki desu. Shinpai desu.',
+          ja: 'ミラーさんは {病|びょう}{気|き}です。{心|しん}{配|ぱい}です。',
           meaning: {
             en: 'Mr. Miller is sick. I am worried.',
             vi: 'Anh Miller bị ốm. Tôi lo lắm.'
-          },
-          ruby: [
-            { base: '病', reading: 'びょう' },
-            { base: '気', reading: 'き' },
-            { base: '心', reading: 'しん' },
-            { base: '配', reading: 'ぱい' }
-          ]
+          }
         },
         {
           speakerId: 'yamada',
-          jp: '心配しないで ください。2、3日 休めば 大丈夫です。',
-          romaji: 'Shinpai shinaide kudasai. Ni, san-nichi yasumeba daijōbu desu.',
+          ja: '{心|しん}{配|ぱい}しないで ください。2、3{日|にち} {休|やす}めば {大|だい}{丈|じょう}{夫|ぶ}です。',
           meaning: {
             en: 'Please do not worry. If he rests two or three days, he will be fine.',
             vi: 'Đừng lo. Anh ấy nghỉ hai, ba ngày là ổn thôi.'
-          },
-          ruby: [
-            { base: '心', reading: 'しん' },
-            { base: '配', reading: 'ぱい' },
-            { base: '日', reading: 'にち' },
-            { base: '休', reading: 'やす' },
-            { base: '大', reading: 'だい' },
-            { base: '丈', reading: 'じょう' },
-            { base: '夫', reading: 'ぶ' }
-          ]
+          }
         },
         {
           speakerId: 'lin',
-          jp: 'そうですか。じゃ、私は 薬を 持って 行きます。',
-          romaji: 'Sō desu ka. Ja, watashi wa kusuri o motte ikimasu.',
+          ja: 'そうですか。じゃ、{私|わたし}は {薬|くすり}を {持|も}って {行|い}きます。',
           meaning: {
             en: 'I see. Then I will take medicine to him.',
             vi: 'Vậy à. Thế tôi mang thuốc đến cho anh ấy.'
-          },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '薬', reading: 'くすり' },
-            { base: '持', reading: 'も' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         }
       ]
     }
@@ -596,16 +355,11 @@ export const n5Lesson17: Lesson = {
       pattern: 'V-ない',
       flashcardSentences: [
         {
-          jp: 'きょうは お酒を 飲まない。',
-          romaji: 'Kyō wa osake o nomanai.',
+          ja: 'きょうは お{酒|さけ}を {飲|の}まない。',
           meaning: {
             en: "I'm not drinking today. (casual)",
             vi: 'Hôm nay tôi không uống rượu. (nói thân mật)'
-          },
-          ruby: [
-            { base: '酒', reading: 'さけ' },
-            { base: '飲', reading: 'の' }
-          ]
+          }
         }
       ],
       highlights: ['ない'],
@@ -623,41 +377,22 @@ export const n5Lesson17: Lesson = {
       },
       examples: [
         {
-          jp: '今日は 会社へ 行かない。',
-          romaji: 'Kyō wa kaisha e ikanai.',
+          ja: '{今|きょ}{日|う}は {会|かい}{社|しゃ}へ {行|い}かない。',
           meaning: {
             en: 'I am not going to the office today.',
             vi: 'Hôm nay tôi không đi làm.'
-          },
-          ruby: [
-            { base: '今', reading: 'きょ' },
-            { base: '日', reading: 'う' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '朝ごはんを 食べない。',
-          romaji: 'Asagohan o tabenai.',
-          meaning: { en: 'I do not eat breakfast.', vi: 'Tôi không ăn sáng.' },
-          ruby: [
-            { base: '朝', reading: 'あさ' },
-            { base: '食', reading: 'た' }
-          ]
+          ja: '{朝|あさ}ごはんを {食|た}べない。',
+          meaning: { en: 'I do not eat breakfast.', vi: 'Tôi không ăn sáng.' }
         },
         {
-          jp: '田中さんは パーティーに 来ない。',
-          romaji: 'Tanaka-san wa pātī ni konai.',
+          ja: '{田|た}{中|なか}さんは パーティーに {来|こ}ない。',
           meaning: {
             en: 'Mr. Tanaka is not coming to the party.',
             vi: 'Anh Tanaka không đến bữa tiệc.'
-          },
-          ruby: [
-            { base: '田', reading: 'た' },
-            { base: '中', reading: 'なか' },
-            { base: '来', reading: 'こ' }
-          ]
+          }
         }
       ]
     },
@@ -665,13 +400,8 @@ export const n5Lesson17: Lesson = {
       pattern: 'V-ないで ください',
       flashcardSentences: [
         {
-          jp: '心配しないで ください。',
-          romaji: 'Shinpai shinaide kudasai.',
-          meaning: { en: "Please don't worry.", vi: 'Bạn đừng lo.' },
-          ruby: [
-            { base: '心', reading: 'しん' },
-            { base: '配', reading: 'ぱい' }
-          ]
+          ja: '{心|しん}{配|ぱい}しないで ください。',
+          meaning: { en: "Please don't worry.", vi: 'Bạn đừng lo.' }
         }
       ],
       highlights: ['ない', 'で', 'ください'],
@@ -682,31 +412,16 @@ export const n5Lesson17: Lesson = {
       },
       examples: [
         {
-          jp: 'ここで タバコを 吸わないで ください。',
-          romaji: 'Koko de tabako o suwanai de kudasai.',
-          meaning: { en: 'Please do not smoke here.', vi: 'Xin đừng hút thuốc ở đây.' },
-          ruby: [{ base: '吸', reading: 'す' }]
+          ja: 'ここで タバコを {吸|す}わないで ください。',
+          meaning: { en: 'Please do not smoke here.', vi: 'Xin đừng hút thuốc ở đây.' }
         },
         {
-          jp: '心配しないで ください。',
-          romaji: 'Shinpai shinaide kudasai.',
-          meaning: { en: 'Please do not worry.', vi: 'Xin đừng lo.' },
-          ruby: [
-            { base: '心', reading: 'しん' },
-            { base: '配', reading: 'ぱい' }
-          ]
+          ja: '{心|しん}{配|ぱい}しないで ください。',
+          meaning: { en: 'Please do not worry.', vi: 'Xin đừng lo.' }
         },
         {
-          jp: '今日は お風呂に 入らないで ください。',
-          romaji: 'Kyō wa ofuro ni hairanai de kudasai.',
-          meaning: { en: 'Please do not take a bath today.', vi: 'Hôm nay xin đừng tắm bồn.' },
-          ruby: [
-            { base: '今', reading: 'きょ' },
-            { base: '日', reading: 'う' },
-            { base: '風', reading: 'ふ' },
-            { base: '呂', reading: 'ろ' },
-            { base: '入', reading: 'はい' }
-          ]
+          ja: '{今|きょ}{日|う}は お{風|ふ}{呂|ろ}に {入|はい}らないで ください。',
+          meaning: { en: 'Please do not take a bath today.', vi: 'Hôm nay xin đừng tắm bồn.' }
         }
       ]
     },
@@ -714,88 +429,51 @@ export const n5Lesson17: Lesson = {
       pattern: 'V-なければ なりません',
       flashcardSentences: [
         {
-          jp: '毎日 薬を 飲まなければ なりません。',
-          romaji: 'Mainichi kusuri o nomanakereba narimasen.',
+          ja: '{毎|まい}{日|にち} {薬|くすり}を {飲|の}まなければ なりません。',
           meaning: {
             en: 'I have to take medicine every day. (obligation, formal)',
             vi: 'Tôi phải uống thuốc mỗi ngày. (nghĩa vụ, nói trang trọng)'
-          },
-          ruby: [
-            { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'にち' },
-            { base: '薬', reading: 'くすり' },
-            { base: '飲', reading: 'の' }
-          ]
+          }
         }
       ],
       highlights: ['なければ', 'なりません'],
       title: { en: 'Must (V-なければなりません)', vi: 'Phải ~ (V-なければなりません)' },
       explanation: {
-        en: 'V-なければ なりません means you must do something. Take the ない form, drop the last い and add ければ なりません. For example: 書かない -> 書かなければ なりません (I must write). Literally "if I do not do it, it will not do". Casual short form: V-なきゃ.',
-        vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません. Ví dụ: 書かない -> 書かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được". Dạng rút gọn thân mật: V-なきゃ.'
+        en: 'V-なければ なりません means you must do something. Take the ない form, drop the last い and add ければ なりません. For example: {書|か}かない -> {書|か}かなければ なりません (I must write). Literally "if I do not do it, it will not do". Casual short form: V-なきゃ.',
+        vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません. Ví dụ: {書|か}かない -> {書|か}かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được". Dạng rút gọn thân mật: V-なきゃ.'
       },
-      explanationRuby: [
-        { base: '書', reading: 'か' },
-        { base: '書', reading: 'か' }
-      ],
+
       examples: [
         {
-          jp: 'レポートは 金曜日までに 出さなければ なりません。',
-          romaji: "Repōto wa kin'yōbi made ni dasanakereba narimasen.",
+          ja: 'レポートは {金|きん}{曜|よう}{日|び}までに {出|だ}さなければ なりません。',
           meaning: {
             en: 'You must submit the report by Friday.',
             vi: 'Báo cáo phải nộp trước thứ Sáu.'
-          },
-          ruby: [
-            { base: '金', reading: 'きん' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' },
-            { base: '出', reading: 'だ' }
-          ]
+          }
         },
         {
-          jp: '病気ですから、薬を 飲まなければ なりません。',
-          romaji: 'Byōki desu kara, kusuri o nomanakereba narimasen.',
+          ja: '{病|びょう}{気|き}ですから、{薬|くすり}を {飲|の}まなければ なりません。',
           meaning: {
             en: 'You are sick, so you must take medicine.',
             vi: 'Bị bệnh nên phải uống thuốc.'
-          },
-          ruby: [
-            { base: '病', reading: 'びょう' },
-            { base: '気', reading: 'き' },
-            { base: '薬', reading: 'くすり' },
-            { base: '飲', reading: 'の' }
-          ]
+          }
         }
       ],
       answers: {
         examples: [
           {
-            jp: '健康保険証を 持って 来なければ なりませんか。',
-            romaji: 'Kenkō hoken shō o motte konakereba narimasen ka.',
+            ja: '{健|けん}{康|こう}{保|ほ}{険|けん}{証|しょう}を {持|も}って {来|こ}なければ なりませんか。',
             meaning: {
               en: 'Must I bring my health insurance card?',
               vi: 'Tôi có phải mang thẻ bảo hiểm y tế không?'
             },
-            ruby: [
-              { base: '健', reading: 'けん' },
-              { base: '康', reading: 'こう' },
-              { base: '保', reading: 'ほ' },
-              { base: '険', reading: 'けん' },
-              { base: '証', reading: 'しょう' },
-              { base: '持', reading: 'も' },
-              { base: '来', reading: 'こ' }
-            ],
+
             dialogueGroup: 'qa-17-3-1'
           },
           {
-            jp: 'はい、持って 来て ください。',
-            romaji: 'Hai, motte kite kudasai.',
+            ja: 'はい、{持|も}って {来|き}て ください。',
             meaning: { en: 'Yes, please bring it.', vi: 'Vâng, anh/chị mang theo nhé.' },
-            ruby: [
-              { base: '持', reading: 'も' },
-              { base: '来', reading: 'き' }
-            ],
+
             dialogueGroup: 'qa-17-3-1'
           }
         ]
@@ -805,54 +483,35 @@ export const n5Lesson17: Lesson = {
       pattern: 'V-なくても いいです',
       flashcardSentences: [
         {
-          jp: 'あしたは 来なくても いいです。',
-          romaji: 'Ashita wa konakute mo ii desu.',
-          meaning: { en: "You don't have to come tomorrow.", vi: 'Ngày mai bạn không cần đến.' },
-          ruby: [{ base: '来', reading: 'こ' }]
+          ja: 'あしたは {来|こ}なくても いいです。',
+          meaning: { en: "You don't have to come tomorrow.", vi: 'Ngày mai bạn không cần đến.' }
         },
         {
-          jp: 'あした 来なければ なりませんか。',
-          romaji: 'Ashita konakereba narimasen ka.',
-          meaning: { en: 'Do I have to come tomorrow?', vi: 'Ngày mai tôi có phải đến không?' },
-          ruby: [{ base: '来', reading: 'こ' }]
+          ja: 'あした {来|こ}なければ なりませんか。',
+          meaning: { en: 'Do I have to come tomorrow?', vi: 'Ngày mai tôi có phải đến không?' }
         }
       ],
       highlights: ['なくても', 'いいです'],
       title: { en: 'Do not have to (V-なくてもいいです)', vi: 'Không cần ~ (V-なくてもいいです)' },
       explanation: {
-        en: 'V-なくても いいです means you do not have to do something. Take the ない form, drop the last い and add くても いいです. For example: 書かない -> 書かなくても いいです (you do not have to write). Literally "even if you do not do it, it is fine".',
-        vi: 'V-なくても いいです nghĩa là không cần làm gì. Lấy thể ない, bỏ い cuối rồi thêm くても いいです. Ví dụ: 書かない -> 書かなくても いいです (không cần viết). Nghĩa đen là "dù không làm cũng được".'
+        en: 'V-なくても いいです means you do not have to do something. Take the ない form, drop the last い and add くても いいです. For example: {書|か}かない -> {書|か}かなくても いいです (you do not have to write). Literally "even if you do not do it, it is fine".',
+        vi: 'V-なくても いいです nghĩa là không cần làm gì. Lấy thể ない, bỏ い cuối rồi thêm くても いいです. Ví dụ: {書|か}かない -> {書|か}かなくても いいです (không cần viết). Nghĩa đen là "dù không làm cũng được".'
       },
-      explanationRuby: [
-        { base: '書', reading: 'か' },
-        { base: '書', reading: 'か' }
-      ],
+
       examples: [
         {
-          jp: 'きょうは 残業しなくても いいです。',
-          romaji: 'Kyō wa zangyō shinakute mo ii desu.',
+          ja: 'きょうは {残|ざん}{業|ぎょう}しなくても いいです。',
           meaning: {
             en: 'You do not have to work overtime today.',
             vi: 'Hôm nay anh/chị không cần làm thêm giờ.'
-          },
-          ruby: [
-            { base: '残', reading: 'ざん' },
-            { base: '業', reading: 'ぎょう' }
-          ]
+          }
         },
         {
-          jp: '問題の 答えは 覚えなくても いいです。',
-          romaji: 'Mondai no kotae wa oboenakute mo ii desu.',
+          ja: '{問|もん}{題|だい}の {答|こた}えは {覚|おぼ}えなくても いいです。',
           meaning: {
             en: 'You do not have to memorize the answers to the questions.',
             vi: 'Không cần nhớ câu trả lời của các câu hỏi.'
-          },
-          ruby: [
-            { base: '問', reading: 'もん' },
-            { base: '題', reading: 'だい' },
-            { base: '答', reading: 'こた' },
-            { base: '覚', reading: 'おぼ' }
-          ]
+          }
         }
       ],
       answers: {
@@ -862,28 +521,18 @@ export const n5Lesson17: Lesson = {
         },
         examples: [
           {
-            jp: '明日 出張しなくても いいですか。',
-            romaji: 'Ashita shutchō shinakute mo ii desu ka.',
+            ja: '{明|あ}{日|した} {出|しゅっ}{張|ちょう}しなくても いいですか。',
             meaning: {
               en: 'Do I not have to go on a business trip tomorrow?',
               vi: 'Ngày mai tôi không cần đi công tác phải không?'
             },
-            ruby: [
-              { base: '明', reading: 'あ' },
-              { base: '日', reading: 'した' },
-              { base: '出', reading: 'しゅっ' },
-              { base: '張', reading: 'ちょう' }
-            ],
+
             dialogueGroup: 'qa-17-4-1'
           },
           {
-            jp: 'はい、出張しなくても いいです。',
-            romaji: 'Hai, shutchō shinakute mo ii desu.',
+            ja: 'はい、{出|しゅっ}{張|ちょう}しなくても いいです。',
             meaning: { en: "Yes, you don't have to go.", vi: 'Ừ, không đi công tác cũng được.' },
-            ruby: [
-              { base: '出', reading: 'しゅっ' },
-              { base: '張', reading: 'ちょう' }
-            ],
+
             dialogueGroup: 'qa-17-4-1'
           }
         ]
@@ -893,18 +542,11 @@ export const n5Lesson17: Lesson = {
       pattern: 'Topic は (を→は)',
       flashcardSentences: [
         {
-          jp: '肉は 食べますが、魚は 食べません。',
-          romaji: 'Niku wa tabemasu ga, sakana wa tabemasen.',
+          ja: '{肉|にく}は {食|た}べますが、{魚|さかな}は {食|た}べません。',
           meaning: {
             en: "I eat meat, but I don't eat fish.",
             vi: 'Thịt thì tôi ăn, nhưng cá thì không.'
-          },
-          ruby: [
-            { base: '肉', reading: 'にく' },
-            { base: '食', reading: 'た' },
-            { base: '魚', reading: 'さかな' },
-            { base: '食', reading: 'た' }
-          ]
+          }
         }
       ],
       highlights: ['は'],
@@ -915,49 +557,25 @@ export const n5Lesson17: Lesson = {
       },
       examples: [
         {
-          jp: '私は 毎日 コーヒーを 飲みます。お茶は 飲みません。',
-          romaji: 'Watashi wa mainichi kōhī o nomimasu. Ocha wa nomimasen.',
+          ja: '{私|わたし}は {毎|まい}{日|にち} コーヒーを {飲|の}みます。お{茶|ちゃ}は {飲|の}みません。',
           meaning: {
             en: 'I drink coffee every day. As for tea, I do not drink it.',
             vi: 'Tôi uống cà phê mỗi ngày. Còn trà thì không uống.'
-          },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '毎', reading: 'まい' },
-            { base: '日', reading: 'にち' },
-            { base: '飲', reading: 'の' },
-            { base: '茶', reading: 'ちゃ' },
-            { base: '飲', reading: 'の' }
-          ]
+          }
         },
         {
-          jp: '薬は もう 飲みました。水は まだ 飲んで いません。',
-          romaji: 'Kusuri wa mō nomimashita. Mizu wa mada nonde imasen.',
+          ja: '{薬|くすり}は もう {飲|の}みました。{水|みず}は まだ {飲|の}んで いません。',
           meaning: {
             en: 'I already took the medicine. As for water, I have not drunk any yet.',
             vi: 'Thuốc thì tôi uống rồi. Còn nước thì chưa uống.'
-          },
-          ruby: [
-            { base: '薬', reading: 'くすり' },
-            { base: '飲', reading: 'の' },
-            { base: '水', reading: 'みず' },
-            { base: '飲', reading: 'の' }
-          ]
+          }
         },
         {
-          jp: '上着は 脱いで ください。下着は そのままで いいです。',
-          romaji: 'Uwagi wa nuide kudasai. Shitagi wa sono mama de ii desu.',
+          ja: '{上|うわ}{着|ぎ}は {脱|ぬ}いで ください。{下|した}{着|ぎ}は そのままで いいです。',
           meaning: {
             en: 'Please take off your jacket. Your underwear can stay as is.',
             vi: 'Anh/chị cởi áo khoác. Đồ lót cứ để nguyên.'
-          },
-          ruby: [
-            { base: '上', reading: 'うわ' },
-            { base: '着', reading: 'ぎ' },
-            { base: '脱', reading: 'ぬ' },
-            { base: '下', reading: 'した' },
-            { base: '着', reading: 'ぎ' }
-          ]
+          }
         }
       ]
     },
@@ -965,85 +583,51 @@ export const n5Lesson17: Lesson = {
       pattern: 'N までに V',
       flashcardSentences: [
         {
-          jp: '6時までに 帰らなければ なりません。',
-          romaji: 'Rokuji made ni kaeranakereba narimasen.',
+          ja: '6{時|じ}までに {帰|かえ}らなければ なりません。',
           meaning: {
             en: 'I have to be home by six. (obligation, formal)',
             vi: 'Tôi phải về nhà trước 6 giờ. (nghĩa vụ, nói trang trọng)'
-          },
-          ruby: [
-            { base: '時', reading: 'じ' },
-            { base: '帰', reading: 'かえ' }
-          ]
+          }
         }
       ],
       highlights: ['までに'],
       title: { en: 'By a deadline (N までに V)', vi: 'Trước hạn (N までに V)' },
       explanation: {
-        en: 'N までに V states that something must be done by a time or date. までに marks the deadline; まで alone marks an endpoint in time.',
-        vi: 'N までに V nói việc phải hoàn thành trước một thời điểm hoặc ngày. までに đánh dấu hạn chót, còn まで một mình chỉ điểm kết thúc.'
+        en: 'N {まで|まで}に V states that something must be done by a time or date. までに marks the deadline; まで alone marks an endpoint in time.',
+        vi: 'N {まで|まで}に V nói việc phải hoàn thành trước một thời điểm hoặc ngày. までに đánh dấu hạn chót, còn まで một mình chỉ điểm kết thúc.'
       },
-      explanationRuby: [{ base: 'まで', reading: 'まで' }],
+
       examples: [
         {
-          jp: 'レポートは 来週の 月曜日までに 出してください。',
-          romaji: 'Repōto wa raishū no getsuyōbi made ni dashite kudasai.',
+          ja: 'レポートは {来|らい}{週|しゅう}の {月|げつ}{曜|よう}{日|び}までに {出|だ}してください。',
           meaning: {
             en: 'Please submit the report by next Monday.',
             vi: 'Xin nộp báo cáo trước thứ Hai tuần sau.'
-          },
-          ruby: [
-            { base: '来', reading: 'らい' },
-            { base: '週', reading: 'しゅう' },
-            { base: '月', reading: 'げつ' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' },
-            { base: '出', reading: 'だ' }
-          ]
+          }
         },
         {
-          jp: '薬は 食事の 前に 飲んで ください。',
-          romaji: 'Kusuri wa shokuji no mae ni nonde kudasai.',
+          ja: '{薬|くすり}は {食|しょく}{事|じ}の {前|まえ}に {飲|の}んで ください。',
           meaning: {
             en: 'Please take the medicine before meals.',
             vi: 'Hãy uống thuốc trước bữa ăn.'
-          },
-          ruby: [
-            { base: '薬', reading: 'くすり' },
-            { base: '食', reading: 'しょく' },
-            { base: '事', reading: 'じ' },
-            { base: '前', reading: 'まえ' },
-            { base: '飲', reading: 'の' }
-          ]
+          }
         }
       ],
       answers: {
         examples: [
           {
-            jp: '病院の 代金は いつ 払わなければ なりませんか。',
-            romaji: 'Byōin no daikin wa itsu harawanakereba narimasen ka.',
+            ja: '{病|びょう}{院|いん}の {代|だい}{金|きん}は いつ {払|はら}わなければ なりませんか。',
             meaning: {
               en: 'By when must I pay the hospital bill?',
               vi: 'Tôi phải trả tiền viện phí trước khi nào?'
             },
-            ruby: [
-              { base: '病', reading: 'びょう' },
-              { base: '院', reading: 'いん' },
-              { base: '代', reading: 'だい' },
-              { base: '金', reading: 'きん' },
-              { base: '払', reading: 'はら' }
-            ],
+
             dialogueGroup: 'qa-17-6-1'
           },
           {
-            jp: '今日中に 払って ください。',
-            romaji: 'Kyō-jū ni haratte kudasai.',
+            ja: '{今日|きょう}{中|じゅう}に {払|はら}って ください。',
             meaning: { en: 'Please pay by the end of today.', vi: 'Xin trả trong hôm nay.' },
-            ruby: [
-              { base: '今日', reading: 'きょう' },
-              { base: '中', reading: 'じゅう' },
-              { base: '払', reading: 'はら' }
-            ],
+
             dialogueGroup: 'qa-17-6-1'
           }
         ]
@@ -1054,98 +638,56 @@ export const n5Lesson17: Lesson = {
     {
       id: 'reading-lesson17-sick',
       title: { en: 'Calling in sick', vi: 'Báo nghỉ vì ốm' },
-      titleJp: '病気で 休む',
-      titleRuby: [
-        { base: '病', reading: 'びょう' },
-        { base: '気', reading: 'き' },
-        { base: '休', reading: 'やす' }
-      ],
+      titleJa: '{病|びょう}{気|き}で {休|やす}む',
+
       lines: [
         {
-          jp: 'ミラーさんは きのう 熱が ありました。',
-          romaji: 'Mirā-san wa kinō netsu ga arimashita.',
+          ja: 'ミラーさんは きのう {熱|ねつ}が ありました。',
           meaning: {
             en: 'Mr. Miller had a fever yesterday.',
             vi: 'Hôm qua anh Miller bị sốt.'
-          },
-          ruby: [{ base: '熱', reading: 'ねつ' }]
+          }
         },
         {
-          jp: 'のども 痛かったですから、会社へ 行きませんでした。',
-          romaji: 'Nodo mo itakatta desu kara, kaisha e ikimasen deshita.',
+          ja: 'のども {痛|いた}かったですから、{会|かい}{社|しゃ}へ {行|い}きませんでした。',
           meaning: {
             en: 'His throat hurt too, so he did not go to the office.',
             vi: 'Họng cũng đau nên anh ấy không đi làm.'
-          },
-          ruby: [
-            { base: '痛', reading: 'いた' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '課長に 電話を しました。「きょうは 休みます。レポートは 金曜日までに 出します」',
-          romaji:
-            'Kachō ni denwa o shimashita. "Kyō wa yasumimasu. Repōto wa kin\'yōbi made ni dashimasu."',
+          ja: '{課|か}{長|ちょう}に {電|でん}{話|わ}を しました。「きょうは {休|やす}みます。レポートは {金|きん}{曜|よう}{日|び}までに {出|だ}します」',
           meaning: {
             en: 'He called his section chief: "I am taking today off. I will submit the report by Friday."',
             vi: 'Anh ấy gọi trưởng phòng: "Hôm nay tôi nghỉ. Báo cáo tôi nộp trước thứ Sáu."'
-          },
-          ruby: [
-            { base: '課', reading: 'か' },
-            { base: '長', reading: 'ちょう' },
-            { base: '電', reading: 'でん' },
-            { base: '話', reading: 'わ' },
-            { base: '休', reading: 'やす' },
-            { base: '金', reading: 'きん' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' },
-            { base: '出', reading: 'だ' }
-          ]
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'What was wrong with Mr. Miller?', vi: 'Anh Miller bị sao?' },
-          jp: 'ミラーさんは どう しましたか。',
+          ja: 'ミラーさんは どう しましたか。',
           choices: [
             {
               id: 'a',
               label: { en: 'Fever and sore throat', vi: 'Sốt và đau họng' },
-              jp: '熱が あって、のどが 痛かったです',
-              ruby: [
-                { base: '熱', reading: 'ねつ' },
-                { base: '痛', reading: 'いた' }
-              ]
+              ja: '{熱|ねつ}が あって、のどが {痛|いた}かったです'
             },
             {
               id: 'b',
               label: { en: 'Broken leg', vi: 'Gãy chân' },
-              jp: '足を 折りました',
-              ruby: [
-                { base: '足', reading: 'あし' },
-                { base: '折', reading: 'お' }
-              ]
+              ja: '{足|あし}を {折|お}りました'
             },
             {
               id: 'c',
               label: { en: 'Lost wallet', vi: 'Mất ví' },
-              jp: '財布を なくしました',
-              ruby: [
-                { base: '財', reading: 'さい' },
-                { base: '布', reading: 'ふ' }
-              ]
+              ja: '{財|さい}{布|ふ}を なくしました'
             },
             {
               id: 'd',
               label: { en: 'Business trip', vi: 'Đi công tác' },
-              jp: '出張しました',
-              ruby: [
-                { base: '出', reading: 'しゅっ' },
-                { base: '張', reading: 'ちょう' }
-              ]
+              ja: '{出|しゅっ}{張|ちょう}しました'
             }
           ],
           correctId: 'a'
@@ -1153,29 +695,20 @@ export const n5Lesson17: Lesson = {
         {
           id: 'q2',
           question: { en: 'Did he go to the office?', vi: 'Anh ấy có đi làm không?' },
-          jp: '会社へ 行きましたか。',
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '行', reading: 'い' }
-          ],
+          ja: '{会|かい}{社|しゃ}へ {行|い}きましたか。',
+
           choices: [
-            { id: 'a', label: { en: 'No', vi: 'Không' }, jp: 'いいえ' },
-            { id: 'b', label: { en: 'Yes', vi: 'Có' }, jp: 'はい' },
+            { id: 'a', label: { en: 'No', vi: 'Không' }, ja: 'いいえ' },
+            { id: 'b', label: { en: 'Yes', vi: 'Có' }, ja: 'はい' },
             {
               id: 'c',
               label: { en: 'Only in the afternoon', vi: 'Chỉ buổi chiều' },
-              jp: '午後だけ',
-              ruby: [
-                { base: '午', reading: 'ご' },
-                { base: '後', reading: 'ご' }
-              ]
+              ja: '{午|ご}{後|ご}だけ'
             },
             {
               id: 'd',
               label: { en: 'Not said', vi: 'Không nói' },
-              jp: '書いて ありません',
-              ruby: [{ base: '書', reading: 'か' }]
+              ja: '{書|か}いて ありません'
             }
           ],
           correctId: 'a'
@@ -1186,39 +719,28 @@ export const n5Lesson17: Lesson = {
             en: 'When will he submit the report?',
             vi: 'Anh ấy nộp báo cáo khi nào?'
           },
-          jp: 'レポートは いつ 出しますか。',
-          ruby: [{ base: '出', reading: 'だ' }],
+          ja: 'レポートは いつ {出|だ}しますか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'By Friday', vi: 'Trước thứ Sáu' },
-              jp: '金曜日までに',
-              ruby: [
-                { base: '金', reading: 'きん' },
-                { base: '曜', reading: 'よう' },
-                { base: '日', reading: 'び' }
-              ]
+              ja: '{金|きん}{曜|よう}{日|び}までに'
             },
             {
               id: 'b',
               label: { en: 'Today', vi: 'Hôm nay' },
-              jp: '今日',
-              ruby: [{ base: '今日', reading: 'きょう' }]
+              ja: '{今日|きょう}'
             },
             {
               id: 'c',
               label: { en: 'Next month', vi: 'Tháng sau' },
-              jp: '来月',
-              ruby: [
-                { base: '来', reading: 'らい' },
-                { base: '月', reading: 'げつ' }
-              ]
+              ja: '{来|らい}{月|げつ}'
             },
             {
               id: 'd',
               label: { en: 'He will not submit it', vi: 'Không nộp' },
-              jp: '出しません',
-              ruby: [{ base: '出', reading: 'だ' }]
+              ja: '{出|だ}しません'
             }
           ],
           correctId: 'a'
@@ -1228,110 +750,53 @@ export const n5Lesson17: Lesson = {
     {
       id: 'reading-lesson17-clinic',
       title: { en: 'After the checkup', vi: 'Sau khi khám' },
-      titleJp: '診察の あと',
-      titleRuby: [
-        { base: '診', reading: 'しん' },
-        { base: '察', reading: 'さつ' }
-      ],
+      titleJa: '{診|しん}{察|さつ}の あと',
+
       lines: [
         {
-          jp: '先生は 「風邪です。大事に してください」 と 言いました。',
-          romaji: 'Sensei wa "Kaze desu. Daiji ni shite kudasai." to iimashita.',
+          ja: '{先|せん}{生|せい}は 「{風|か}{邪|ぜ}です。{大|だい}{事|じ}に してください」 と {言|い}いました。',
           meaning: {
             en: 'The doctor said, "It is a cold. Please take care of yourself."',
             vi: 'Bác sĩ nói: "Anh bị cảm. Anh giữ gìn sức khỏe nhé."'
-          },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '風', reading: 'か' },
-            { base: '邪', reading: 'ぜ' },
-            { base: '大', reading: 'だい' },
-            { base: '事', reading: 'じ' },
-            { base: '言', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: '薬は 1日 3回、食後に 飲みます。お風呂は 2、3日 入りません。',
-          romaji:
-            'Kusuri wa ichinichi san-kai, shokugo ni nomimasu. Ofuro wa ni, san-nichi hairimasen.',
+          ja: '{薬|くす}は 1{日|にち} 3{回|かい}、{食|しょく}{後|ご}に {飲|の}みます。お{風|ふ}{呂|ろ}は 2、3{日|にち} {入|はい}りません。',
           meaning: {
             en: 'Take medicine three times a day after meals. Do not bathe for two or three days.',
             vi: 'Uống thuốc ngày ba lần sau bữa ăn. Hai, ba ngày không tắm bồn.'
-          },
-          ruby: [
-            { base: '薬', reading: 'くす' },
-            { base: '日', reading: 'にち' },
-            { base: '回', reading: 'かい' },
-            { base: '食', reading: 'しょく' },
-            { base: '後', reading: 'ご' },
-            { base: '飲', reading: 'の' },
-            { base: '風', reading: 'ふ' },
-            { base: '呂', reading: 'ろ' },
-            { base: '日', reading: 'にち' },
-            { base: '入', reading: 'はい' }
-          ]
+          }
         },
         {
-          jp: '代金は 3,200円です。今日中に 払わなければ なりません。',
-          romaji: 'Daikin wa san-zen nihyaku en desu. Kyō-jū ni harawanakereba narimasen.',
+          ja: '{代|だい}{金|きん}は 3,200{円|えん}です。{今|きょ}{日|う}{中|じゅ}に {払|はら}わなければ なりません。',
           meaning: {
             en: 'The bill is 3,200 yen. It must be paid by the end of today.',
             vi: 'Tiền viện phí 3.200 yen. Phải trả trong hôm nay.'
-          },
-          ruby: [
-            { base: '代', reading: 'だい' },
-            { base: '金', reading: 'きん' },
-            { base: '円', reading: 'えん' },
-            { base: '今', reading: 'きょ' },
-            { base: '日', reading: 'う' },
-            { base: '中', reading: 'じゅ' },
-            { base: '払', reading: 'はら' }
-          ]
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'What illness did the doctor say it was?', vi: 'Bác sĩ nói bệnh gì?' },
-          jp: '先生は 何の 病気だ と言いましたか。',
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '何', reading: 'なん' },
-            { base: '病', reading: 'びょう' },
-            { base: '気', reading: 'き' },
-            { base: '言', reading: 'い' }
-          ],
+          ja: '{先|せん}{生|せい}は {何|なん}の {病|びょう}{気|き}だ と{言|い}いましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'A cold', vi: 'Cảm' },
-              jp: '風邪',
-              ruby: [
-                { base: '風', reading: 'か' },
-                { base: '邪', reading: 'ぜ' }
-              ]
+              ja: '{風|か}{邪|ぜ}'
             },
-            { id: 'b', label: { en: 'The flu', vi: 'Cúm' }, jp: 'インフルエンザ' },
+            { id: 'b', label: { en: 'The flu', vi: 'Cúm' }, ja: 'インフルエンザ' },
             {
               id: 'c',
               label: { en: 'Food poisoning', vi: 'Ngộ độc thức ăn' },
-              jp: '食中毒',
-              ruby: [
-                { base: '食', reading: 'しょく' },
-                { base: '中', reading: 'ちゅう' },
-                { base: '毒', reading: 'どく' }
-              ]
+              ja: '{食|しょく}{中|ちゅう}{毒|どく}'
             },
             {
               id: 'd',
               label: { en: 'A broken bone', vi: 'Gãy xương' },
-              jp: '骨を 折った',
-              ruby: [
-                { base: '骨', reading: 'ほね' },
-                { base: '折', reading: 'お' }
-              ]
+              ja: '{骨|ほね}を {折|お}った'
             }
           ],
           correctId: 'a'
@@ -1339,46 +804,28 @@ export const n5Lesson17: Lesson = {
         {
           id: 'q2',
           question: { en: 'When should he take the medicine?', vi: 'Uống thuốc khi nào?' },
-          jp: '薬は いつ 飲みますか。',
-          ruby: [
-            { base: '薬', reading: 'くすり' },
-            { base: '飲', reading: 'の' }
-          ],
+          ja: '{薬|くすり}は いつ {飲|の}みますか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'After meals, three times a day', vi: 'Sau bữa ăn, ngày ba lần' },
-              jp: '食後に、1日 3回',
-              ruby: [
-                { base: '食', reading: 'しょく' },
-                { base: '後', reading: 'ご' },
-                { base: '日', reading: 'にち' },
-                { base: '回', reading: 'かい' }
-              ]
+              ja: '{食|しょく}{後|ご}に、1{日|にち} 3{回|かい}'
             },
             {
               id: 'b',
               label: { en: 'Before breakfast only', vi: 'Chỉ trước sáng' },
-              jp: '朝ごはんの 前だけ',
-              ruby: [
-                { base: '朝', reading: 'あさ' },
-                { base: '前', reading: 'まえ' }
-              ]
+              ja: '{朝|あさ}ごはんの {前|まえ}だけ'
             },
             {
               id: 'c',
               label: { en: 'At bedtime only', vi: 'Chỉ trước khi ngủ' },
-              jp: '寝る 前だけ',
-              ruby: [
-                { base: '寝', reading: 'ね' },
-                { base: '前', reading: 'まえ' }
-              ]
+              ja: '{寝|ね}る {前|まえ}だけ'
             },
             {
               id: 'd',
               label: { en: 'He should not take it', vi: 'Không uống' },
-              jp: '飲みません',
-              ruby: [{ base: '飲', reading: 'の' }]
+              ja: '{飲|の}みません'
             }
           ],
           correctId: 'a'
@@ -1386,42 +833,28 @@ export const n5Lesson17: Lesson = {
         {
           id: 'q3',
           question: { en: 'When must he pay?', vi: 'Phải trả tiền khi nào?' },
-          jp: '代金は いつ 払いますか。',
-          ruby: [
-            { base: '代', reading: 'だい' },
-            { base: '金', reading: 'きん' },
-            { base: '払', reading: 'はら' }
-          ],
+          ja: '{代|だい}{金|きん}は いつ {払|はら}いますか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'By the end of today', vi: 'Trong hôm nay' },
-              jp: '今日中',
-              ruby: [
-                { base: '今日', reading: 'きょう' },
-                { base: '中', reading: 'じゅう' }
-              ]
+              ja: '{今日|きょう}{中|じゅう}'
             },
             {
               id: 'b',
               label: { en: 'Next week', vi: 'Tuần sau' },
-              jp: '来週',
-              ruby: [
-                { base: '来', reading: 'らい' },
-                { base: '週', reading: 'しゅう' }
-              ]
+              ja: '{来|らい}{週|しゅう}'
             },
             {
               id: 'c',
               label: { en: 'In three days', vi: 'Sau ba ngày' },
-              jp: '3日 あと',
-              ruby: [{ base: '日', reading: 'か' }]
+              ja: '3{日|か} あと'
             },
             {
               id: 'd',
               label: { en: 'No payment needed', vi: 'Không cần trả' },
-              jp: '払わなくて いいです',
-              ruby: [{ base: '払', reading: 'はら' }]
+              ja: '{払|はら}わなくて いいです'
             }
           ],
           correctId: 'a'
@@ -1431,62 +864,29 @@ export const n5Lesson17: Lesson = {
     {
       id: 'reading-lesson17-rules',
       title: { en: 'Hospital rules', vi: 'Quy định bệnh viện' },
-      titleJp: '病院の 規則',
-      titleRuby: [
-        { base: '病', reading: 'びょう' },
-        { base: '院', reading: 'いん' },
-        { base: '規', reading: 'き' },
-        { base: '則', reading: 'そく' }
-      ],
+      titleJa: '{病|びょう}{院|いん}の {規|き}{則|そく}',
+
       lines: [
         {
-          jp: 'この 病院は 禁煙です。廊下で タバコを 吸わないで ください。',
-          romaji: "Kono byōin wa kin'en desu. Rōka de tabako o suwanai de kudasai.",
+          ja: 'この {病|びょう}{院|いん}は {禁|きん}{煙|えん}です。{廊|ろう}{下|か}で タバコを {吸|す}わないで ください。',
           meaning: {
             en: 'This hospital is non-smoking. Please do not smoke in the hallway.',
             vi: 'Bệnh viện này cấm hút thuốc. Xin đừng hút thuốc ở hành lang.'
-          },
-          ruby: [
-            { base: '病', reading: 'びょう' },
-            { base: '院', reading: 'いん' },
-            { base: '禁', reading: 'きん' },
-            { base: '煙', reading: 'えん' },
-            { base: '廊', reading: 'ろう' },
-            { base: '下', reading: 'か' },
-            { base: '吸', reading: 'す' }
-          ]
+          }
         },
         {
-          jp: '健康保険証を 忘れた 人は 全額 払わなければ なりません。',
-          romaji: 'Kenkō hoken shō o wasureta hito wa zengaku harawanakereba narimasen.',
+          ja: '{健|けん}{康|こう}{保|ほ}{険|けん}{証|しょう}を {忘|わす}れた {人|ひと}は {全|ぜん}{額|がく} {払|はら}わなければ なりません。',
           meaning: {
             en: 'People who forgot their health insurance card must pay the full amount.',
             vi: 'Người quên thẻ bảo hiểm y tế phải trả toàn bộ.'
-          },
-          ruby: [
-            { base: '健', reading: 'けん' },
-            { base: '康', reading: 'こう' },
-            { base: '保', reading: 'ほ' },
-            { base: '険', reading: 'けん' },
-            { base: '証', reading: 'しょう' },
-            { base: '忘', reading: 'わす' },
-            { base: '人', reading: 'ひと' },
-            { base: '全', reading: 'ぜん' },
-            { base: '額', reading: 'がく' },
-            { base: '払', reading: 'はら' }
-          ]
+          }
         },
         {
-          jp: '危ないですから、走らないで ください。',
-          romaji: 'Abunai desu kara, hashiranai de kudasai.',
+          ja: '{危|あぶ}ないですから、{走|はし}らないで ください。',
           meaning: {
             en: 'It is dangerous, so please do not run.',
             vi: 'Nguy hiểm nên xin đừng chạy.'
-          },
-          ruby: [
-            { base: '危', reading: 'あぶ' },
-            { base: '走', reading: 'はし' }
-          ]
+          }
         }
       ],
       questions: [
@@ -1496,26 +896,20 @@ export const n5Lesson17: Lesson = {
             en: 'Is smoking allowed in the hospital?',
             vi: 'Bệnh viện có cho hút thuốc không?'
           },
-          jp: '病院で タバコを 吸っても いいですか。',
-          ruby: [
-            { base: '病', reading: 'びょう' },
-            { base: '院', reading: 'いん' },
-            { base: '吸', reading: 'す' }
-          ],
+          ja: '{病|びょう}{院|いん}で タバコを {吸|す}っても いいですか。',
+
           choices: [
-            { id: 'a', label: { en: 'No', vi: 'Không' }, jp: 'いいえ' },
-            { id: 'b', label: { en: 'Yes, anywhere', vi: 'Có, mọi nơi' }, jp: 'はい、どこでも' },
+            { id: 'a', label: { en: 'No', vi: 'Không' }, ja: 'いいえ' },
+            { id: 'b', label: { en: 'Yes, anywhere', vi: 'Có, mọi nơi' }, ja: 'はい、どこでも' },
             {
               id: 'c',
               label: { en: 'Only outside', vi: 'Chỉ ngoài trời' },
-              jp: '外だけ',
-              ruby: [{ base: '外', reading: 'そと' }]
+              ja: '{外|そと}だけ'
             },
             {
               id: 'd',
               label: { en: 'Not said', vi: 'Không nói' },
-              jp: '書いて ありません',
-              ruby: [{ base: '書', reading: 'か' }]
+              ja: '{書|か}いて ありません'
             }
           ],
           correctId: 'a'
@@ -1526,39 +920,24 @@ export const n5Lesson17: Lesson = {
             en: 'What happens if you forget your insurance card?',
             vi: 'Quên thẻ bảo hiểm thì sao?'
           },
-          jp: '保険証を 忘れたら どう なりますか。',
-          ruby: [
-            { base: '保', reading: 'ほ' },
-            { base: '険', reading: 'けん' },
-            { base: '証', reading: 'しょう' },
-            { base: '忘', reading: 'わす' }
-          ],
+          ja: '{保|ほ}{険|けん}{証|しょう}を {忘|わす}れたら どう なりますか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Pay the full amount', vi: 'Trả toàn bộ' },
-              jp: '全額 払います',
-              ruby: [
-                { base: '全', reading: 'ぜん' },
-                { base: '額', reading: 'がく' },
-                { base: '払', reading: 'はら' }
-              ]
+              ja: '{全|ぜん}{額|がく} {払|はら}います'
             },
-            { id: 'b', label: { en: 'Free treatment', vi: 'Miễn phí' }, jp: 'ただです' },
+            { id: 'b', label: { en: 'Free treatment', vi: 'Miễn phí' }, ja: 'ただです' },
             {
               id: 'c',
               label: { en: 'Cannot enter', vi: 'Không vào được' },
-              jp: '入れません',
-              ruby: [{ base: '入', reading: 'はい' }]
+              ja: '{入|はい}れません'
             },
             {
               id: 'd',
               label: { en: 'No problem', vi: 'Không sao' },
-              jp: '問題 ありません',
-              ruby: [
-                { base: '問', reading: 'もん' },
-                { base: '題', reading: 'だい' }
-              ]
+              ja: '{問|もん}{題|だい} ありません'
             }
           ],
           correctId: 'a'
@@ -1566,35 +945,28 @@ export const n5Lesson17: Lesson = {
         {
           id: 'q3',
           question: { en: 'Why should you not run?', vi: 'Vì sao không nên chạy?' },
-          jp: 'どうして 走っては いけませんか。',
-          ruby: [{ base: '走', reading: 'はし' }],
+          ja: 'どうして {走|はし}っては いけませんか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'It is dangerous', vi: 'Nguy hiểm' },
-              jp: '危ないですから',
-              ruby: [{ base: '危', reading: 'あぶ' }]
+              ja: '{危|あぶ}ないですから'
             },
             {
               id: 'b',
               label: { en: 'It is too cold', vi: 'Quá lạnh' },
-              jp: '寒いですから',
-              ruby: [{ base: '寒', reading: 'さむ' }]
+              ja: '{寒|さむ}いですから'
             },
             {
               id: 'c',
               label: { en: 'Doctors forbid exercise', vi: 'Bác sĩ cấm vận động' },
-              jp: '運動は だめですから',
-              ruby: [
-                { base: '運', reading: 'うん' },
-                { base: '動', reading: 'どう' }
-              ]
+              ja: '{運|うん}{動|どう}は だめですから'
             },
             {
               id: 'd',
               label: { en: 'The floor is wet only', vi: 'Chỉ vì sàn ướt' },
-              jp: '床が ぬれているからです',
-              ruby: [{ base: '床', reading: 'ゆか' }]
+              ja: '{床|ゆか}が ぬれているからです'
             }
           ],
           correctId: 'a'
@@ -1613,151 +985,85 @@ export const n5Lesson17: Lesson = {
       },
       items: [
         {
-          kana: 'あたまが いたい',
+          word: '{頭|あたま}が {痛|いた}い',
           partOfSpeech: 'expression',
           meaningPartOfSpeech: { en: 'noun', vi: 'adjective' },
-          kanji: '頭が 痛い',
-          romaji: 'atama ga itai',
-          meaning: { en: 'headache', vi: 'đau đầu' },
-          ruby: [
-            { base: '頭', reading: 'あたま' },
-            { base: '痛', reading: 'いた' }
-          ]
+          meaning: { en: 'headache', vi: 'đau đầu' }
         },
         {
-          kana: 'おなかが いたい',
+          word: 'おなかが {痛|いた}い',
           partOfSpeech: 'expression',
           meaningPartOfSpeech: { en: 'noun', vi: 'adjective' },
-          kanji: 'おなかが 痛い',
-          romaji: 'onaka ga itai',
-          meaning: { en: 'stomachache', vi: 'đau bụng' },
-          ruby: [{ base: '痛', reading: 'いた' }]
+          meaning: { en: 'stomachache', vi: 'đau bụng' }
         },
         {
-          kana: 'はが いたい',
+          word: '{歯|は}が {痛|いた}い',
           partOfSpeech: 'expression',
           meaningPartOfSpeech: { en: 'noun', vi: 'adjective' },
-          kanji: '歯が 痛い',
-          romaji: 'ha ga itai',
-          meaning: { en: 'toothache', vi: 'đau răng' },
-          ruby: [
-            { base: '歯', reading: 'は' },
-            { base: '痛', reading: 'いた' }
-          ]
+          meaning: { en: 'toothache', vi: 'đau răng' }
         },
         {
-          kana: 'のどが いたい',
+          word: 'のどが {痛|いた}い',
           partOfSpeech: 'expression',
           meaningPartOfSpeech: { en: 'noun', vi: 'adjective' },
-          kanji: 'のどが 痛い',
-          romaji: 'nodo ga itai',
-          meaning: { en: 'sore throat', vi: 'đau họng' },
-          ruby: [{ base: '痛', reading: 'いた' }]
+          meaning: { en: 'sore throat', vi: 'đau họng' }
         },
         {
-          kana: 'ねつが ある',
+          word: '{熱|ねつ}が ある',
           partOfSpeech: 'expression',
           meaningPartOfSpeech: { en: 'verb', vi: 'verb' },
-          kanji: '熱が ある',
-          romaji: 'netsu ga aru',
-          meaning: { en: 'to have a fever', vi: 'bị sốt' },
-          ruby: [{ base: '熱', reading: 'ねつ' }]
+          meaning: { en: 'to have a fever', vi: 'bị sốt' }
         },
         {
-          kana: 'せき',
+          word: '{咳|せき}',
           partOfSpeech: 'noun',
           meaningPartOfSpeech: { vi: 'verb' },
-          kanji: '咳',
-          romaji: 'seki',
-          meaning: { en: 'cough', vi: 'cơn ho' },
-          ruby: [{ base: '咳', reading: 'せき' }]
+          meaning: { en: 'cough', vi: 'cơn ho' }
         },
         {
-          kana: 'はなみず',
+          word: '{鼻|はな}{水|みず}',
           partOfSpeech: 'noun',
           meaningPartOfSpeech: { vi: 'verb' },
-          kanji: '鼻水',
-          romaji: 'hanamizu',
-          meaning: { en: 'runny nose', vi: 'sổ mũi' },
-          ruby: [
-            { base: '鼻', reading: 'はな' },
-            { base: '水', reading: 'みず' }
-          ]
+          meaning: { en: 'runny nose', vi: 'sổ mũi' }
         },
         {
-          kana: 'かぜ',
+          word: '{風|か}{邪|ぜ}',
           partOfSpeech: 'noun',
-          kanji: '風邪',
-          romaji: 'kaze',
-          meaning: { en: 'cold (illness)', vi: 'bệnh cảm' },
-          ruby: [
-            { base: '風', reading: 'か' },
-            { base: '邪', reading: 'ぜ' }
-          ]
+          meaning: { en: 'cold (illness)', vi: 'bệnh cảm' }
         },
         {
-          kana: 'インフルエンザ',
+          word: 'インフルエンザ',
           partOfSpeech: 'noun',
-          romaji: 'infuruenza',
           meaning: { en: 'influenza, flu', vi: 'influenza - cúm' }
         },
         {
-          kana: 'かふんしょう',
+          word: '{花|か}{粉|ふん}{症|しょう}',
           partOfSpeech: 'noun',
           meaningPartOfSpeech: { vi: 'verb' },
-          kanji: '花粉症',
-          romaji: 'kafun-shō',
-          meaning: { en: 'hay fever, pollen allergy', vi: 'dị ứng phấn hoa' },
-          ruby: [
-            { base: '花', reading: 'か' },
-            { base: '粉', reading: 'ふん' },
-            { base: '症', reading: 'しょう' }
-          ]
+          meaning: { en: 'hay fever, pollen allergy', vi: 'dị ứng phấn hoa' }
         },
         {
-          kana: 'せなかが いたい',
+          word: '{背|せ}{中|なか}が {痛|いた}い',
           partOfSpeech: 'expression',
           meaningPartOfSpeech: { en: 'noun', vi: 'adjective' },
-          kanji: '背中が 痛い',
-          romaji: 'senaka ga itai',
-          meaning: { en: 'backache', vi: 'đau lưng' },
-          ruby: [
-            { base: '背', reading: 'せ' },
-            { base: '中', reading: 'なか' },
-            { base: '痛', reading: 'いた' }
-          ]
+          meaning: { en: 'backache', vi: 'đau lưng' }
         },
         {
-          kana: 'めが いたい',
+          word: '{目|め}が {痛|いた}い',
           partOfSpeech: 'expression',
           meaningPartOfSpeech: { en: 'noun', vi: 'adjective' },
-          kanji: '目が 痛い',
-          romaji: 'me ga itai',
-          meaning: { en: 'eye pain', vi: 'đau mắt' },
-          ruby: [
-            { base: '目', reading: 'め' },
-            { base: '痛', reading: 'いた' }
-          ]
+          meaning: { en: 'eye pain', vi: 'đau mắt' }
         },
         {
-          kana: 'みみが いたい',
+          word: '{耳|みみ}が {痛|いた}い',
           partOfSpeech: 'expression',
           meaningPartOfSpeech: { en: 'noun', vi: 'adjective' },
-          kanji: '耳が 痛い',
-          romaji: 'mimi ga itai',
-          meaning: { en: 'earache', vi: 'đau tai' },
-          ruby: [
-            { base: '耳', reading: 'みみ' },
-            { base: '痛', reading: 'いた' }
-          ]
+          meaning: { en: 'earache', vi: 'đau tai' }
         },
         {
-          kana: 'くすり',
+          word: '{薬|くすり}',
           partOfSpeech: 'noun',
-          kanji: '薬',
-          romaji: 'kusuri',
-          meaning: { en: 'medicine', vi: 'thuốc (chữa bệnh)' },
-          ruby: [{ base: '薬', reading: 'くすり' }]
+          meaning: { en: 'medicine', vi: 'thuốc (chữa bệnh)' }
         }
       ]
     }
