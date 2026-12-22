@@ -57,13 +57,13 @@ const nextConfig: NextConfig = {
         permanent: true
       },
       {
-        source: '/drive',
-        destination: '/sync',
+        source: '/:path(drive|sync)',
+        destination: '/',
         permanent: true
       },
       {
-        source: '/vi/drive',
-        destination: '/vi/sync',
+        source: '/vi/:path(drive|sync)',
+        destination: '/vi',
         permanent: true
       }
     ];

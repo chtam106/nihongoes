@@ -21,7 +21,7 @@ export const seo = {
   },
   privacy: {
     title: 'Privacy',
-    description: 'How Nihongoes uses Google Drive to store your flashcard collections.'
+    description: 'What Nihongoes stores when you sign in to sync, and how it is used.'
   },
   review: {
     title: 'Daily review',
@@ -51,10 +51,6 @@ export const seo = {
   reviewGrammar: {
     title: 'Grammar review',
     description: 'Recall the grammar patterns due today from an example sentence.'
-  },
-  flashcardDrive: {
-    title: 'Sync',
-    description: 'Connect Google Drive and sync flashcard collections saved on this device.'
   },
   kanji: {
     title: 'Learn Jōyō Kanji Step by Step',

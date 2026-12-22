@@ -206,8 +206,6 @@ export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale):
   } else if (first === 'review') {
     const kind = REVIEW_KINDS.find((item) => REVIEW_KIND_PATHS[item] === `/review/${segments[1]}`);
     labels = [kind ? t(REVIEW_KIND_TITLE_KEYS[kind]) : t('flashcards.reviewTitle')];
-  } else if (first === 'sync') {
-    labels = [t('nav.pages.sync')];
   } else if (first === 'credits') {
     labels = [t('nav.pages.credits')];
   } else if (first === 'privacy') {

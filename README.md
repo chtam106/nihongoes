@@ -66,7 +66,6 @@ Put them in `.env.local` (git-ignored; never commit real values). All are option
 | Variable                                                                 | Where                           | What                                                                                                                                                                                                               |
 | ------------------------------------------------------------------------ | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `NEXT_PUBLIC_VOICEVOX_AUDIO_URL`                                         | `.env.local`, Vercel            | Public URL of the audio clips, no trailing slash: `https://audio.nihongoes.com`, or `http://localhost:5055` with `pnpm voicevox:serve`. Unset: the site speaks with the browser voice.                             |
-| `NEXT_PUBLIC_GOOGLE_CLIENT_ID`                                           | `.env.local`, Vercel            | Google OAuth web client for the flashcard sync (see below).                                                                                                                                                        |
 | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` | `.env.local` only, never Vercel | For `pnpm voicevox:upload`: an R2 Account API token with Object Read & Write on the bucket (`nihongoes-audio`). `R2_ACCOUNT_ID` is the code in its S3 endpoint `https://<R2_ACCOUNT_ID>.r2.cloudflarestorage.com`. |
 
 ## Available Scripts
@@ -178,11 +177,16 @@ Preview/staging uses Git branch **`release-staging`** (domain **`stg.nihongoes.c
 
 The public privacy policy is `https://nihongoes.com/privacy`.
 
-### Flashcard Google Drive
+### Account sync (Supabase)
 
-Collections are saved in the browser. `/sync` connects Google Drive. Sync opens a dialog with three radio choices. Merge is selected by default. The other choices replace this browser with the Drive copy, or replace the Drive copy with this browser. The signed-in account email is shown inside the Sync button. The browser talks to Drive directly. There is no app backend.
+Flashcards, the review list and settings are saved in the browser. Signing in from the account button in the header (Google, through Supabase Auth) keeps them in one row of the `user_data` table of the Supabase project `nihongoes-backend` and syncs on its own: a change is sent a few seconds later, and opening a page downloads the data only when another device changed it. A learner who never signed in loads no Supabase code.
 
-Set `NEXT_PUBLIC_GOOGLE_CLIENT_ID` to a Google OAuth web client, enable the Drive API, and add each site origin (`http://localhost:3000`, `https://stg.nihongoes.com`, and `https://nihongoes.com`) as an authorized JavaScript origin. Sign-in requests Drive app data (`drive.appdata`) and the account email (`userinfo.email`).
+Setup:
+
+1. Run `supabase/migrations/0001_user_data.sql` in the Supabase SQL editor (the table and its row level security: each account reads and writes only its own row).
+2. Authentication > Providers > Google: turn it on with a Google OAuth web client, whose authorized redirect URI is the callback URL Supabase shows there.
+3. Authentication > URL Configuration: Site URL `https://nihongoes.com`, Redirect URLs `http://localhost:3000/**`, `https://stg.nihongoes.com/**`, `https://nihongoes.com/**`.
+4. The project URL and publishable key (both public) are in `src/constants/supabase.ts`. Never put the service_role / secret key in the site.
 
 ### VOICEVOX audio (Cloudflare R2)
 

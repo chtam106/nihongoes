@@ -6,7 +6,7 @@ export type FlashcardButtonRowPosition = 'left' | 'center' | 'right';
 /** The two grade buttons (Got it / Not yet) side by side, or one above the other. */
 export type FlashcardGradeLayout = 'row' | 'column';
 
-/** The learner's flashcard layout, set from the card's settings button; synced with Drive. */
+/** The learner's flashcard layout, set from the card's settings button; synced with the account. */
 export type FlashcardLayout = {
   buttonRow: FlashcardButtonRowPosition;
   gradeButtons: FlashcardGradeLayout;
