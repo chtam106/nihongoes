@@ -449,6 +449,36 @@ export const n5Lesson8: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'この {本|ほん}は ',
+          answer: 'おもしろくないです',
+          after: '。',
+          distractors: ['おもしろいです', 'おもしろじゃ ありません', 'おもしろいじゃ ありません'],
+          meaning: { en: 'This book is not interesting.', vi: 'Cuốn sách này không thú vị.' }
+        },
+        {
+          before: 'あそこは ',
+          answer: '{静|しず}かじゃ ありません',
+          after: '。',
+          distractors: [
+            '{静|しず}かです',
+            '{静|しず}かくないです',
+            '{静|しず}かな じゃ ありません'
+          ],
+          meaning: { en: 'It is not quiet over there.', vi: 'Chỗ kia không yên tĩnh.' }
+        },
+        {
+          before: '「{大|おお}{阪|さか}は にぎやかですか。」「はい、',
+          answer: 'にぎやかです',
+          after: '。」',
+          distractors: ['にぎやかいです', 'にぎやかな です', 'にぎやかじゃ ありません'],
+          meaning: {
+            en: 'Is Osaka lively? - Yes, it is.',
+            vi: 'Osaka có náo nhiệt không? - Có, náo nhiệt lắm.'
+          }
+        }
+      ],
       highlights: ['は', 'です', 'か', 'じゃ', 'ありません', 'くない'],
       title: { en: 'Adjectives as predicates', vi: 'Tính từ làm vị ngữ' },
       explanation: {
@@ -521,6 +551,32 @@ export const n5Lesson8: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{桜|さくら}は きれい',
+          answer: 'な',
+          after: ' {花|はな}です。',
+          distractors: ['の', 'い', 'で'],
+          meaning: {
+            en: 'Cherry blossoms are beautiful flowers.',
+            vi: 'Hoa anh đào là loài hoa đẹp.'
+          }
+        },
+        {
+          before: '{富|ふ}{士|じ}{山|さん}は ',
+          answer: '{高|たか}い',
+          after: ' {山|やま}です。',
+          distractors: ['{高|たか}いな', '{高|たか}な', '{高|たか}くない'],
+          meaning: { en: 'Mt. Fuji is a high mountain.', vi: 'Núi Phú Sĩ là ngọn núi cao.' }
+        },
+        {
+          before: 'ワット{先|せん}{生|せい}は ',
+          answer: '{親|しん}{切|せつ}な',
+          after: ' {先|せん}{生|せい}です。',
+          distractors: ['{親|しん}{切|せつ}', '{親|しん}{切|せつ}の', '{親|しん}{切|せつ}い'],
+          meaning: { en: 'Mr. Watt is a kind teacher.', vi: 'Thầy Watt là một giáo viên tốt bụng.' }
+        }
+      ],
       highlights: ['な'],
       title: { en: 'Adjectives before nouns', vi: 'Tính từ đứng trước danh từ' },
       explanation: {
@@ -551,6 +607,32 @@ export const n5Lesson8: Lesson = {
         {
           ja: 'この {部|へ}{屋|や}は {広|ひろ}いですが、{暗|くら}いです。',
           meaning: { en: 'This room is spacious, but dark.', vi: 'Phòng này rộng nhưng tối.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{日|に}{本|ほん}の {食|た}べ{物|もの}は おいしいです',
+          answer: 'が',
+          after: '、{高|たか}いです。',
+          distractors: ['から', 'と', 'も'],
+          meaning: { en: 'Japanese food is tasty but expensive.', vi: 'Đồ ăn Nhật ngon nhưng đắt.' }
+        },
+        {
+          before: '{寮|りょう}は {古|ふる}いです',
+          answer: 'が',
+          after: '、{便|べん}{利|り}です。',
+          distractors: ['から', 'と', 'も'],
+          meaning: {
+            en: 'The dormitory is old but convenient.',
+            vi: 'Ký túc xá thì cũ nhưng tiện lợi.'
+          }
+        },
+        {
+          before: '{仕|し}{事|ごと}は {忙|いそが}しいです',
+          answer: 'が',
+          after: '、おもしろいです。',
+          distractors: ['から', 'と', 'も'],
+          meaning: { en: 'Work is busy but interesting.', vi: 'Công việc bận nhưng thú vị.' }
         }
       ],
       highlights: ['が'],
@@ -589,6 +671,29 @@ export const n5Lesson8: Lesson = {
         {
           ja: 'この {本|ほん}は とても おもしろいです。',
           meaning: { en: 'This book is very interesting.', vi: 'Cuốn sách này rất thú vị.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{北|ぺ}{京|きん}は ',
+          answer: 'とても',
+          after: ' {寒|さむ}いです。',
+          distractors: ['あまり', 'ちょっと', 'いつも'],
+          meaning: { en: 'Beijing is very cold.', vi: 'Bắc Kinh rất lạnh.' }
+        },
+        {
+          before: '{上|シャン}{海|ハイ}は ',
+          answer: 'あまり',
+          after: ' {寒|さむ}くないです。',
+          distractors: ['とても', 'ちょっと', 'いつも'],
+          meaning: { en: 'Shanghai is not very cold.', vi: 'Thượng Hải không lạnh lắm.' }
+        },
+        {
+          before: 'この {町|まち}は あまり ',
+          answer: 'にぎやかじゃ ありません',
+          after: '。',
+          distractors: ['にぎやかです', 'にぎやかくないです', 'にぎやかな じゃ ありません'],
+          meaning: { en: 'This town is not very lively.', vi: 'Thị trấn này không náo nhiệt lắm.' }
         }
       ],
       highlights: ['とても', 'あまり'],
@@ -638,6 +743,29 @@ export const n5Lesson8: Lesson = {
             en: 'It\'s a lot of fun. (answer to "How is your new job?")',
             vi: 'Rất vui. (trả lời câu "Công việc mới thế nào?")'
           }
+        }
+      ],
+      clozes: [
+        {
+          before: 'お{仕|し}{事|ごと}は ',
+          answer: 'どう',
+          after: 'ですか。',
+          distractors: ['どんな', 'どれ', 'どこ'],
+          meaning: { en: 'How is your work?', vi: 'Công việc của anh/chị thế nào?' }
+        },
+        {
+          before: '{日|に}{本|ほん}の {生|せい}{活|かつ}は ',
+          answer: 'どう',
+          after: 'ですか。',
+          distractors: ['どんな', 'どれ', 'どこ'],
+          meaning: { en: 'How is life in Japan?', vi: 'Cuộc sống ở Nhật thế nào?' }
+        },
+        {
+          before: '{寮|りょう}は ',
+          answer: 'どう',
+          after: 'ですか。',
+          distractors: ['どんな', 'どれ', 'どこ'],
+          meaning: { en: 'How is the dormitory?', vi: 'Ký túc xá thế nào?' }
         }
       ],
       highlights: ['どう', 'です', 'か'],
@@ -693,6 +821,35 @@ export const n5Lesson8: Lesson = {
           meaning: {
             en: 'It\'s a lively city. (answer to "What kind of city is Tokyo?")',
             vi: 'Là một thành phố náo nhiệt. (trả lời câu "Tokyo là thành phố như thế nào?")'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{奈|な}{良|ら}は ',
+          answer: 'どんな',
+          after: ' {町|まち}ですか。',
+          distractors: ['どう', 'どれ', 'どの'],
+          meaning: { en: 'What kind of town is Nara?', vi: 'Nara là thành phố như thế nào?' }
+        },
+        {
+          before: 'ワット{先|せん}{生|せい}は ',
+          answer: 'どんな',
+          after: ' {先|せん}{生|せい}ですか。',
+          distractors: ['どう', 'どれ', 'どの'],
+          meaning: {
+            en: 'What kind of teacher is Mr. Watt?',
+            vi: 'Thầy Watt là giáo viên như thế nào?'
+          }
+        },
+        {
+          before: '「{奈|な}{良|ら}は どんな {町|まち}ですか。」「',
+          answer: '{古|ふる}い',
+          after: ' {町|まち}です。」',
+          distractors: ['{古|ふる}いな', '{古|ふる}な', '{古|ふる}くない'],
+          meaning: {
+            en: 'What kind of town is Nara? - An old town.',
+            vi: 'Nara là thành phố như thế nào? - Là một thành phố cổ.'
           }
         }
       ],
