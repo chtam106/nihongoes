@@ -12,6 +12,8 @@ export type DialoguePlayLine = {
   voice?: number;
   /** Who says it: a change of speaker gets the longer pause. */
   speaker: string;
+  /** Silence after this line in place of the usual pause (a mock test's answer time). */
+  pauseAfterMs?: number;
 };
 
 export type DialoguePlayerStatus = 'idle' | 'playing' | 'paused';
@@ -20,9 +22,11 @@ export type DialoguePlayerState = {
   status: DialoguePlayerStatus;
   /** The line being read (or paused on). */
   index: number | null;
+  /** The last line read, kept once the reading ends (a tape's skip buttons go on from it). */
+  last: number | null;
 };
 
-const IDLE: DialoguePlayerState = { status: 'idle', index: null };
+const IDLE: DialoguePlayerState = { status: 'idle', index: null, last: null };
 
 /**
  * Reads a dialogue line by line with a pause between lines. Any other speech (a line's own speak
@@ -32,11 +36,14 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
   let lines: DialoguePlayLine[] = [];
   let status: DialoguePlayerStatus = 'idle';
   let index: number | null = null;
+  let last: number | null = null;
+  /** Bumped per line started, so the end of a line skipped away from is ignored. */
+  let generation = 0;
   let timer: ReturnType<typeof setTimeout> | null = null;
   /** How resume goes on: play the paused clip on, read the line again, or start the next one. */
   let resumeBy: 'clip' | 'line' | 'next' = 'line';
 
-  const publish = () => onChange({ status, index });
+  const publish = () => onChange({ status, index, last });
 
   const clearTimer = () => {
     if (timer !== null) {
@@ -67,12 +74,21 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
       return;
     }
 
+    clearTimer();
+    generation++;
+    const lineGeneration = generation;
+
     status = 'playing';
     index = lineIndex;
+    last = lineIndex;
     publish();
     speakJapanese(line.text, line.voice, {
       onInterrupt: interrupt,
-      onEnd: () => finishLine(lineIndex)
+      onEnd: () => {
+        if (lineGeneration === generation) {
+          finishLine(lineIndex);
+        }
+      }
     });
   };
 
@@ -90,9 +106,10 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     }
 
     const gap =
-      next.speaker === lines[lineIndex].speaker
+      lines[lineIndex].pauseAfterMs ??
+      (next.speaker === lines[lineIndex].speaker
         ? DIALOGUE_LINE_PAUSE_MS
-        : DIALOGUE_SPEAKER_PAUSE_MS;
+        : DIALOGUE_SPEAKER_PAUSE_MS);
 
     timer = setTimeout(() => {
       timer = null;
@@ -137,6 +154,11 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
       playLine(0);
     },
 
+    /** Read on from a given line (a tape's previous / next / replay), whatever the state. */
+    playFrom(lineIndex: number) {
+      playLine(Math.max(0, Math.min(lineIndex, lines.length - 1)));
+    },
+
     stop() {
       if (status === 'idle') {
         return;
@@ -162,5 +184,5 @@ export function useDialoguePlayer(lines: DialoguePlayLine[]) {
   // Leaving the page (or the dialogue) stops the reading.
   useEffect(() => () => player.stop(), [player]);
 
-  return { ...state, toggle: player.toggle };
+  return { ...state, toggle: player.toggle, playFrom: player.playFrom };
 }

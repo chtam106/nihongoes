@@ -10,6 +10,7 @@
  *   pnpm voicevox:audio --level n5 --from 1 --to 25 --speed 1
  *   pnpm voicevox:audio --kinds grammar,dialogue   (vocab, grammar, dialogue, conversation, reference)
  *   pnpm voicevox:audio --level kanji:grade-1 --from 1 --to 7   (a kanji track: readings + example words)
+ *   pnpm voicevox:audio --level mock        (the JLPT mock tests' listening: one clip per tape line, fixed voices)
  *   pnpm voicevox:audio --voice 13          (the male reading voice: every card but dialogue lines)
  *   pnpm voicevox:audio --list-speakers
  *   pnpm voicevox:audio --samples           (one sentence per character; --all-styles for every style)
@@ -34,6 +35,8 @@ import { fileURLToPath } from 'node:url';
 import ffmpegInstaller from '@ffmpeg-installer/ffmpeg';
 import { COURSE_LEVELS, getCourse, isCourseLevel } from '@/constants/courses';
 import { kanjiTracks } from '@/constants/kanji/tracks';
+import { MOCK_LEVELS, MOCK_TESTS } from '@/constants/mock-tests';
+import { mockTestClips } from '@/constants/mock-tests/tape';
 import {
   DIALOGUE_VOICE_POOL,
   conversationVoices,
@@ -62,7 +65,8 @@ const CARD_KINDS = [
   'conversation',
   'reference',
   'kanji',
-  'example'
+  'example',
+  'mock'
 ] as const;
 
 /**
@@ -403,7 +407,34 @@ function collectKanjiCards(slug: string, from: number, to: number, kinds: Set<Ca
     );
 }
 
+/**
+ * The JLPT mock tests' listening (`--level mock`): every tape line is its own clip in its fixed voice
+ * (`MOCK_TEST_VOICES`), so the silences between lines stay in code. The texts are kana, so the
+ * reading check is skipped (`expected` empty); particle warnings still show.
+ */
+function collectMockCards(): Card[] {
+  return MOCK_LEVELS.flatMap((level) =>
+    MOCK_TESTS[level].flatMap((test) =>
+      mockTestClips(test).map((clip, index) => ({
+        id: `mock:${level}:${test.id}:${index + 1}`,
+        kind: 'mock' as const,
+        lesson: 0,
+        kana: clip.text,
+        meaning: '',
+        text: clip.text,
+        expected: '',
+        siteText: clip.text,
+        voice: clip.voice
+      }))
+    )
+  );
+}
+
 function collectCards(level: string, from: number, to: number, kinds: Set<CardKind>): Card[] {
+  if (level === 'mock') {
+    return kinds.has('mock') ? collectMockCards() : [];
+  }
+
   if (level.startsWith('kanji:')) {
     return collectKanjiCards(level.slice('kanji:'.length), from, to, kinds);
   }
@@ -763,7 +794,8 @@ function listExpectedPaths() {
   const kinds = new Set(CARD_KINDS);
   const levels = [
     ...COURSE_LEVELS.map((level) => `${level}`),
-    ...kanjiTracks.map((track) => `kanji:${track.slug}`)
+    ...kanjiTracks.map((track) => `kanji:${track.slug}`),
+    'mock'
   ];
   const readingVoices = [...new Set(Object.values(READING_VOICES))];
   const paths = new Set<string>();
@@ -771,7 +803,7 @@ function listExpectedPaths() {
   for (const level of levels) {
     for (const card of collectCards(level, 1, Number.MAX_SAFE_INTEGER, kinds)) {
       const voices =
-        card.kind === 'dialogue' || card.kind === 'conversation'
+        card.kind === 'dialogue' || card.kind === 'conversation' || card.kind === 'mock'
           ? [card.voice]
           : [card.voice, ...readingVoices];
 
@@ -825,7 +857,7 @@ async function main() {
   const voiced =
     readingVoice > 0
       ? allCards.map((card) =>
-          card.kind === 'dialogue' || card.kind === 'conversation'
+          card.kind === 'dialogue' || card.kind === 'conversation' || card.kind === 'mock'
             ? card
             : { ...card, voice: readingVoice }
         )
@@ -930,6 +962,16 @@ async function main() {
 
     for (const phrase of particleSuspects(query, spoken)) {
       console.warn(`${card.id}\t${spoken}\tparticle read as written? ${phrase}`);
+    }
+
+    // A mock test line that is also a lesson word (いち, れい) keeps the lesson clip, which went
+    // through the reading check: never remake it under the same name.
+    if (card.kind === 'mock' && (existsSync(outPath) || file.slice('audio/'.length) in uploaded)) {
+      const entry = { ...card, file, spoken: card.text };
+
+      entries.push(entry);
+      byFile.set(file, entry);
+      continue;
     }
 
     // Not in the cache (new card, changed text or another speed): (re)make the clip.

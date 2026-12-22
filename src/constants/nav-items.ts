@@ -9,6 +9,7 @@ import CloudSyncOutlinedIcon from '@mui/icons-material/CloudSyncOutlined';
 import StyleOutlinedIcon from '@mui/icons-material/StyleOutlined';
 import EventRepeatOutlinedIcon from '@mui/icons-material/EventRepeatOutlined';
 import ReplayOutlinedIcon from '@mui/icons-material/ReplayOutlined';
+import AssignmentOutlinedIcon from '@mui/icons-material/AssignmentOutlined';
 import type { ComponentType } from 'react';
 import type { SvgIconProps } from '@mui/material';
 import {
@@ -28,6 +29,7 @@ import {
   KANJI_RADICALS_PATH
 } from '@/constants/kanji/index.ts';
 import { routes } from '@/constants/routes.ts';
+import { MOCK_TEST_PATH } from '@/constants/mock-tests/paths.ts';
 
 export type NavItem = {
   labelKey?: 'nav.hiragana' | 'nav.katakana' | 'nav.combined' | 'nav.exercise';
@@ -145,6 +147,12 @@ export const navGroups: NavGroup[] = [
   },
   kanjiGroup,
   ...courseGroups,
+  {
+    label: { en: 'JLPT mock tests', vi: 'Thi thử JLPT' },
+    path: MOCK_TEST_PATH,
+    icon: AssignmentOutlinedIcon,
+    children: []
+  },
   {
     label: { en: 'Practice', vi: 'Luyện tập' },
     path: '/practice',

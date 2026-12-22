@@ -17,6 +17,7 @@ import { flashcards } from './flashcards.ts';
 import { privacy } from './privacy.ts';
 import { verbPractice } from './verb-practice.ts';
 import { particlePractice } from './particle-practice.ts';
+import { mockTest } from './mock-test.ts';
 
 /** English messages, composed from one file per namespace (page/feature). */
 export const enMessages = {
@@ -37,5 +38,6 @@ export const enMessages = {
   flashcards,
   privacy,
   verbPractice,
-  particlePractice
+  particlePractice,
+  mockTest
 } satisfies TranslationTree;

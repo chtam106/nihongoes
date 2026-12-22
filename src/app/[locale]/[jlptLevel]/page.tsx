@@ -13,6 +13,7 @@ import {
   type CourseLevel,
   type Lesson
 } from '@/constants/courses/index.ts';
+import { MOCK_TEST_PATH, mockLevelAnchor, mockLevelName } from '@/constants/mock-tests/paths.ts';
 import { createMetadata } from '@/i18n/seo-meta.ts';
 import { primePageLocale } from '@/i18n/server.ts';
 import { courseLevelParams, type PageProps } from '@/i18n/route-helpers.ts';
@@ -132,6 +133,25 @@ export default async function Page({ params }: PageProps<{ jlptLevel: string }>)
                   <Heading component="h3">{t('course.referencePageTitle')}</Heading>
                   <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
                     {t('course.referencePageIntro')}
+                  </Typography>
+                </CardContent>
+              </CardActionArea>
+            </Card>
+          )}
+
+          {level === 'n5' && (
+            <Card elevation={0} sx={[interactiveSurfaceSx, { mt: 2 }]}>
+              <CardActionArea
+                component={RouterLink}
+                to={`${MOCK_TEST_PATH}#${mockLevelAnchor(level)}`}
+                sx={{ userSelect: 'text' }}
+              >
+                <CardContent>
+                  <Heading component="h3">
+                    {t('mockTest.levelTitle', { level: mockLevelName(level) })}
+                  </Heading>
+                  <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
+                    {t('mockTest.levelIntro')}
                   </Typography>
                 </CardContent>
               </CardActionArea>
