@@ -142,6 +142,7 @@ export function ListeningTapeControl({ section }: ListeningTapeControlProps) {
   return (
     <AudioTransport
       playing={playing}
+      started={!ready}
       main={{ label: mainLabel, onClick: tape.toggle }}
       previous={{
         label: t('mockTest.tapePrevious'),
@@ -153,7 +154,6 @@ export function ListeningTapeControl({ section }: ListeningTapeControlProps) {
       progress={progress}
       status={
         <>
-          {ready && t('mockTest.tapeReady')}
           {done && t('mockTest.tapeDone')}
           {!ready && !done && tape.current === null && t('mockTest.tapeInstruction')}
           {!ready && !done && tape.current !== null && (

@@ -67,7 +67,6 @@ export const mockTest = {
   submitCancel: 'Keep going',
   submitConfirm: 'Hand it in',
   tapeStart: 'Start listening',
-  tapeReady: 'Not started',
   tapeInstruction: 'Instructions',
   tapeDone: 'Finished',
   tapeHint:

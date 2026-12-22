@@ -17,6 +17,8 @@ type TransportAction = {
 
 type AudioTransportProps = {
   playing: boolean;
+  /** Whether the audio has been started; the progress bar stays hidden (its space kept) until then. */
+  started: boolean;
   /** The main button: play, pause, resume or start over. */
   main: TransportAction;
   previous: TransportAction;
@@ -96,6 +98,7 @@ function useLiveWidth(progress: () => number) {
 
 export function AudioTransport({
   playing,
+  started,
   main,
   previous,
   next,
@@ -117,14 +120,16 @@ export function AudioTransport({
             <IconButton
               aria-label={main.label}
               onClick={main.onClick}
-              sx={{
+              sx={(theme) => ({
+                // Without this, touch resets the pressed button to transparent: white on white.
+                '--button-rest-bg': theme.palette.primary.main,
                 width: 40,
                 height: 40,
                 bgcolor: 'primary.main',
                 color: 'primary.contrastText',
                 '&:hover': { bgcolor: 'primary.dark' },
                 '@media (hover: none)': { '&:hover': { bgcolor: 'primary.main' } }
-              }}
+              })}
             >
               {playing && <PauseRounded />}
               {!playing && <PlayArrowRounded />}
@@ -145,6 +150,7 @@ export function AudioTransport({
       <Box
         aria-hidden
         sx={(theme) => ({
+          visibility: started ? 'visible' : 'hidden',
           mt: 1,
           height: 4,
           borderRadius: 2,

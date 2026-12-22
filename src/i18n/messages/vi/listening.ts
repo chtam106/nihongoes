@@ -22,7 +22,6 @@ export const listening = {
   nextLine: 'Câu sau',
   replayLine: 'Nghe lại câu này',
   speed: 'Tốc độ phát: {speed}. Bấm để đổi.',
-  ready: 'Chưa bắt đầu',
   done: 'Đã nghe hết',
   speechOff: 'Bật Đọc văn bản trong cài đặt để nghe bài này.',
   previousExercise: 'Bài trước',
