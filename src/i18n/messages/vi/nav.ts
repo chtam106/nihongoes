@@ -10,15 +10,14 @@ export const nav = {
   mainNavigation: 'Điều hướng chính',
   lastPage: 'Restore previous session',
   pages: {
-    sync: 'Đồng bộ',
     romaji: 'Điền romaji',
     character: 'Chọn chữ kana',
     scriptPair: 'Ghép hiragana và katakana',
     writing: 'Luyện viết kana',
     sentence: 'Phiên âm câu',
     practice: 'Luyện tập',
-    credits: 'Ghi công',
     privacy: 'Quyền riêng tư',
+    credits: 'Ghi công',
     radicals: 'Bộ thủ'
   },
   collapse: 'Thu gọn {label}',

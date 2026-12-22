@@ -707,7 +707,7 @@ function unionCards(primary: readonly FlashcardCard[], extra: readonly Flashcard
   return [...byId.values()];
 }
 
-/** Combine a device store with a Drive store. The device copy wins on name and card type. */
+/** Combine this device's store with the account's. The device copy wins on name and card type. */
 export function mergeFlashcardStores(local: FlashcardStore, drive: FlashcardStore): FlashcardStore {
   const driveById = new Map(drive.overrides.map((collection) => [collection.id, collection]));
   const seen = new Set<string>();

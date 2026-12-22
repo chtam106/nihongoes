@@ -36,7 +36,6 @@ export const routes = {
     },
     particles: '/practice/particles'
   },
-  flashcardDrive: '/sync',
   mockTest: MOCK_TEST_PATH,
   listening: LISTENING_PATH,
   n5: {
@@ -120,10 +119,6 @@ export function getSeoRouteKey(pathname: string): SeoRouteKey {
 
   if (pathname.startsWith(`${routes.listening}/`)) {
     return 'listening' as SeoRouteKey;
-  }
-
-  if (pathname === routes.flashcardDrive) {
-    return 'flashcardDrive' as SeoRouteKey;
   }
 
   if (pathname === routes.flashcards || pathname.startsWith(`${routes.flashcards}/`)) {

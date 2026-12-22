@@ -65,7 +65,7 @@ describe('synced settings', () => {
     });
   });
 
-  it('drops unknown keys and bad values from the Drive copy', () => {
+  it('drops unknown keys and bad values from the account copy', () => {
     expect(
       sanitizeSyncedSettings({
         [FLASHCARD_AUTO_SPEAK_KEY]: { value: 'true', at: 'soon' },
@@ -75,7 +75,7 @@ describe('synced settings', () => {
     ).toEqual({ [FLASHCARD_AUTO_SPEAK_KEY]: { value: 'true', at: 0 } });
   });
 
-  it('writes Drive settings with their own change time', () => {
+  it('writes account settings with their own change time', () => {
     window.localStorage.setItem(REVIEW_POOL_SIZE_KEY, '{"vocab":50}');
 
     const changed = writeLocalSettings({

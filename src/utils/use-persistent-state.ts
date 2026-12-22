@@ -1,4 +1,5 @@
 import { useCallback, useSyncExternalStore } from 'react';
+import { emitSyncedChange } from '@/utils/sync-events.ts';
 import { markSettingChanged } from '@/utils/synced-settings.ts';
 
 /**
@@ -80,6 +81,7 @@ export function writeStorageItem(key: string, value: string) {
     window.localStorage.setItem(key, value);
     dropLegacyStorageKey(key);
     markSettingChanged(key);
+    emitSyncedChange(key);
   } catch {
     // Ignore quota/availability errors - persistence is best-effort.
   }
@@ -94,6 +96,7 @@ export function removeStorageItem(key: string) {
     window.localStorage.removeItem(key);
     dropLegacyStorageKey(key);
     markSettingChanged(key);
+    emitSyncedChange(key);
   } catch {
     // Ignore quota/availability errors - persistence is best-effort.
   }

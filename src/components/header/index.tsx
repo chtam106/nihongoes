@@ -8,13 +8,11 @@ import { LastPageSaver } from '@/components/history-button';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { useDueReviewCount } from '@/features/flashcards/use-due-review-count.ts';
 
+const AccountButton = lazy(() =>
+  import('@/components/account-button').then((module) => ({ default: module.AccountButton }))
+);
 const AppSettings = lazy(() =>
   import('@/components/app-settings').then((module) => ({ default: module.AppSettings }))
-);
-const LanguageSwitcher = lazy(() =>
-  import('@/components/language-switcher').then((module) => ({
-    default: module.LanguageSwitcher
-  }))
 );
 
 type HeaderProps = {
@@ -85,10 +83,10 @@ export function Header({ drawerWidth, mobileOpen, onToggleMobile }: HeaderProps)
             <Brand showTagline={false} showLogo={false} />
             <Box sx={{ flexGrow: 1 }} />
             <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
-              <Suspense fallback={<Box sx={{ width: 80, height: 40 }} aria-hidden />}>
+              <Suspense fallback={<Box sx={{ width: 92, height: 40 }} aria-hidden />}>
                 <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
                   <AppSettings />
-                  <LanguageSwitcher />
+                  <AccountButton />
                 </Box>
               </Suspense>
             </Box>
