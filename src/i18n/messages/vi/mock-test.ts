@@ -63,7 +63,6 @@ export const mockTest = {
   submitCancel: 'Làm tiếp',
   submitConfirm: 'Nộp bài',
   tapeStart: 'Bắt đầu nghe',
-  tapeReady: 'Chưa bắt đầu',
   tapeInstruction: 'Hướng dẫn',
   tapeDone: 'Đã nghe hết',
   tapeHint:

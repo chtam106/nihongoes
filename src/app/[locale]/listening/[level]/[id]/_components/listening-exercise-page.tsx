@@ -193,6 +193,7 @@ function ExercisePage({
           <Box sx={{ flex: 1, minWidth: 0 }}>
             <AudioTransport
               playing={playing}
+              started={!ready}
               main={{ label: mainLabel, onClick: done ? () => player.playFrom(0) : player.toggle }}
               previous={{
                 label: t('listening.previousLine'),
@@ -228,12 +229,7 @@ function ExercisePage({
               progress={() =>
                 ready ? 0 : done ? 100 : ((player.position() ?? current + 1) / total) * 100
               }
-              status={
-                <>
-                  {ready && t('listening.ready')}
-                  {done && t('listening.done')}
-                </>
-              }
+              status={done && t('listening.done')}
             />
           </Box>
         </BottomBar>

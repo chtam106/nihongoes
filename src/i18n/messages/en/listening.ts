@@ -22,7 +22,6 @@ export const listening = {
   nextLine: 'Next line',
   replayLine: 'Replay this line',
   speed: 'Playback speed: {speed}. Click to change.',
-  ready: 'Not started',
   done: 'Finished',
   speechOff: 'Turn on Text-to-speech in the settings to listen to this exercise.',
   previousExercise: 'Previous exercise',
