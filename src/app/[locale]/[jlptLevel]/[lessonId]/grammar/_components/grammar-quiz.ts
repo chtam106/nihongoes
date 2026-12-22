@@ -1,3 +1,4 @@
+import { parseRubyText, rubyParts, vocabKanji, vocabRuby } from '@/utils/ruby-text.ts';
 import {
   getCourse,
   referenceVocabItems,
@@ -153,7 +154,11 @@ function rubyCoveringTerm(
 }
 
 function normalizedVocabKanji(kanji: string): string {
-  return kanji.replace(/\s*\[[^\]]+\]/g, '').trim();
+  // A suffix word (～台) covers the bare term (台).
+  return kanji
+    .replace(/\s*\[[^\]]+\]/g, '')
+    .replace(/^[～〜]/, '')
+    .trim();
 }
 
 /** 行きます also covers 行きません; ご存じです covers the highlight ご存じ. */
@@ -221,7 +226,8 @@ export function buildGrammarClozes(lesson: Lesson, locale: Locale): ClozeSeed[] 
 
   lesson.grammar.forEach((point, pointIndex) => {
     for (const example of [...point.examples, ...(point.answers?.examples ?? [])]) {
-      const segments = splitHighlightedText(example.jp, point.highlights);
+      const { jp, ruby } = rubyParts(example.ja);
+      const segments = splitHighlightedText(jp, point.highlights);
 
       segments.forEach((segment, index) => {
         if (segment.termIndex === null) {
@@ -245,8 +251,8 @@ export function buildGrammarClozes(lesson: Lesson, locale: Locale): ClozeSeed[] 
           before,
           after,
           answer: segment.text,
-          fullText: example.jp,
-          ruby: example.ruby,
+          fullText: jp,
+          ruby,
           meaning: example.meaning[locale],
           pointIndex
         });
@@ -282,28 +288,34 @@ type RubySurface = {
 function lessonRubySurfaces(lesson: Lesson): RubySurface[] {
   const surfaces: RubySurface[] = [];
 
-  const pushText = (text: string | undefined, ruby: RubySegment[] | undefined) => {
-    if (text && ruby?.length) {
+  const pushText = (markup: string | undefined) => {
+    if (!markup) {
+      return;
+    }
+
+    const { text, ruby } = parseRubyText(markup);
+
+    if (ruby.length) {
       surfaces.push({ text, ruby });
     }
   };
 
   for (const point of lesson.grammar) {
     for (const example of point.examples) {
-      pushText(example.jp, example.ruby);
+      pushText(example.ja);
     }
 
     for (const example of point.answers?.examples ?? []) {
-      pushText(example.jp, example.ruby);
+      pushText(example.ja);
     }
 
-    pushText(point.pattern, point.patternRuby);
-    pushText(point.explanation.en, point.explanationRuby);
-    pushText(point.explanation.vi, point.explanationRuby);
-    pushText(point.title.en, point.titleRuby);
-    pushText(point.title.vi, point.titleRuby);
-    pushText(point.answers?.explanation?.en, point.answers?.explanationRuby);
-    pushText(point.answers?.explanation?.vi, point.answers?.explanationRuby);
+    pushText(point.pattern);
+    pushText(point.explanation.en);
+    pushText(point.explanation.vi);
+    pushText(point.title.en);
+    pushText(point.title.vi);
+    pushText(point.answers?.explanation?.en);
+    pushText(point.answers?.explanation?.vi);
   }
 
   return surfaces;
@@ -340,12 +352,14 @@ function grammarTermRuby(lesson: Lesson, level?: CourseLevel): Map<string, RubyS
     }
 
     for (const item of vocabItems) {
-      if (!item.kanji || !vocabMatchesTerm(item.kanji, term)) {
+      const kanji = vocabKanji(item);
+
+      if (!kanji || !vocabMatchesTerm(kanji, term)) {
         continue;
       }
 
-      const surface = normalizedVocabKanji(item.kanji);
-      recordCover(map, term, rubyInRange(surface, item.ruby, 0, surface.length));
+      const surface = normalizedVocabKanji(kanji);
+      recordCover(map, term, rubyInRange(surface, vocabRuby(item), 0, surface.length));
     }
   }
 

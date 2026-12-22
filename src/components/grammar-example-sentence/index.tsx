@@ -1,5 +1,6 @@
 'use client';
 
+import { rubyParts, rubyPlain } from '@/utils/ruby-text.ts';
 import { Box, Stack } from '@mui/material';
 import type { GrammarExample } from '@/types/course.ts';
 import { GrammarHighlightedText } from '@/components/grammar-highlighted-text';
@@ -31,13 +32,15 @@ type GrammarExampleSentenceProps = {
 export function GrammarExampleSentence({ example }: GrammarExampleSentenceProps) {
   const { locale } = useTranslation();
   const [preferences] = useUserPreferences();
+  // `display` (with 〔〕 for a dropped particle) carries its own ruby markup.
+  const shown = rubyParts(example.display ?? example.ja);
 
   return (
     <Box sx={EXAMPLE_BORDER_SX}>
-      <SpeakableSurface text={example.jp} sx={SPEAKABLE_EXAMPLE_SX}>
+      <SpeakableSurface text={rubyPlain(example.ja)} sx={SPEAKABLE_EXAMPLE_SX}>
         <GrammarHighlightedText
-          text={example.display ?? example.jp}
-          ruby={example.ruby}
+          text={shown.jp}
+          ruby={shown.ruby}
           variant="body1"
           lang="ja"
           sx={{ fontWeight: 500 }}
@@ -60,7 +63,7 @@ export function GrammarExampleList({ examples }: GrammarExampleListProps) {
   return (
     <Stack spacing={2}>
       {examples.map((example, index) => (
-        <GrammarExampleSentence key={`${example.jp}-${index}`} example={example} />
+        <GrammarExampleSentence key={`${example.ja}-${index}`} example={example} />
       ))}
     </Stack>
   );

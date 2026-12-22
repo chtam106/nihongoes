@@ -19,7 +19,7 @@ function item(
   meaning: string,
   partOfSpeech: VocabItem['partOfSpeech']
 ): VocabItem {
-  return { kana: surface, romaji: surface, meaning: { en: meaning, vi: meaning }, partOfSpeech };
+  return { word: surface, meaning: { en: meaning, vi: meaning }, partOfSpeech };
 }
 
 describe('buildVocabEntries', () => {
@@ -382,13 +382,11 @@ describe('createVocabSession', () => {
       vocab: [
         {
           ...item('first-reading', 'first meaning', 'noun'),
-          kanji: 'X',
-          ruby: [{ base: 'X', reading: 'first-reading' }]
+          word: '{X|first-reading}'
         },
         {
           ...item('second-reading', 'second meaning', 'noun'),
-          kanji: 'X',
-          ruby: [{ base: 'X', reading: 'second-reading' }]
+          word: '{X|second-reading}'
         }
       ],
       phrases: [],

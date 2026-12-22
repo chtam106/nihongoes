@@ -14,62 +14,49 @@ export const n5Lesson1: Lesson = {
   },
   vocab: [
     {
-      kana: 'わたし',
+      word: '{私|わたし}',
       partOfSpeech: 'pronoun',
-      kanji: '私',
-      romaji: 'watashi',
-      ruby: [{ base: '私', reading: 'わたし' }],
+
       meaning: { en: 'I, me', vi: 'tôi' }
     },
     {
-      kana: 'わたしたち',
+      word: '{私|わたし}たち',
       partOfSpeech: 'pronoun',
-      kanji: '私たち',
-      romaji: 'watashitachi',
-      ruby: [{ base: '私', reading: 'わたし' }],
+
       meaning: { en: 'we, us', vi: 'chúng tôi, chúng ta' }
     },
     {
-      kana: 'あなた',
+      word: 'あなた',
       partOfSpeech: 'pronoun',
-      romaji: 'anata',
       meaning: { en: 'you', vi: 'bạn, anh/chị' }
     },
     {
-      kana: 'あのひと',
+      word: 'あの{人|ひと}',
       partOfSpeech: 'noun',
-      kanji: 'あの人',
-      romaji: 'ano hito',
-      ruby: [{ base: '人', reading: 'ひと' }],
+
       meaning: { en: 'that person, he/she', vi: 'người kia, người đó' }
     },
     {
-      kana: 'あのかた',
+      word: 'あの{方|かた}',
       partOfSpeech: 'noun',
-      kanji: 'あの方',
-      romaji: 'ano kata',
-      ruby: [{ base: '方', reading: 'かた' }],
+
       meaning: { en: 'that person (polite)', vi: 'vị kia (lịch sự)' }
     },
     {
-      kana: 'みなさん',
+      word: '{皆|みな}さん',
       partOfSpeech: 'pronoun',
-      kanji: '皆さん',
-      romaji: 'minasan',
-      ruby: [{ base: '皆', reading: 'みな' }],
+
       meaning: { en: 'everyone, all of you', vi: 'mọi người, các bạn' }
     },
     {
-      kana: '〜さん',
+      word: '〜さん',
       partOfSpeech: 'suffix',
-      romaji: 'san',
       speech: 'さん',
       meaning: { en: 'Mr./Ms. (polite suffix)', vi: 'anh/chị/ông/bà (hậu tố lịch sự)' }
     },
     {
-      kana: '〜ちゃん',
+      word: '〜ちゃん',
       partOfSpeech: 'suffix',
-      romaji: 'chan',
       speech: 'ちゃん',
       meaning: {
         en: '~chan (affectionate suffix, especially for little girls)',
@@ -77,245 +64,160 @@ export const n5Lesson1: Lesson = {
       }
     },
     {
-      kana: '〜くん',
+      word: '〜{君|くん}',
       partOfSpeech: 'suffix',
-      kanji: '〜君',
-      romaji: 'kun',
       speech: 'くん',
-      ruby: [{ base: '君', reading: 'くん' }],
+
       meaning: {
         en: '~kun (familiar suffix, especially for boys)',
         vi: '~kun (hậu tố thân mật, nhất là với bé trai)'
       }
     },
     {
-      kana: '〜じん',
+      word: '〜{人|じん}',
       partOfSpeech: 'suffix',
-      kanji: '〜人',
-      romaji: 'jin',
       speech: 'じん',
-      ruby: [{ base: '人', reading: 'じん' }],
+
       meaning: { en: '~ people (nationality suffix)', vi: 'người ~ (hậu tố quốc tịch)' }
     },
     {
-      kana: 'せんせい',
+      word: '{先|せん}{生|せい}',
       partOfSpeech: 'noun',
-      kanji: '先生',
-      romaji: 'sensei',
-      ruby: [
-        { base: '先', reading: 'せん' },
-        { base: '生', reading: 'せい' }
-      ],
+
       meaning: { en: 'teacher (also a title)', vi: 'giáo viên (cũng dùng làm kính ngữ)' }
     },
     {
-      kana: 'きょうし',
+      word: '{教|きょう}{師|し}',
       partOfSpeech: 'noun',
-      kanji: '教師',
-      romaji: 'kyōshi',
-      ruby: [
-        { base: '教', reading: 'きょう' },
-        { base: '師', reading: 'し' }
-      ],
+
       meaning: { en: 'teacher (occupation)', vi: 'giáo viên (nghề nghiệp)' }
     },
     {
-      kana: 'がくせい',
+      word: '{学|がく}{生|せい}',
       partOfSpeech: 'noun',
-      kanji: '学生',
-      romaji: 'gakusei',
-      ruby: [
-        { base: '学', reading: 'がく' },
-        { base: '生', reading: 'せい' }
-      ],
+
       meaning: { en: 'student', vi: 'học sinh, sinh viên' }
     },
     {
-      kana: 'かいしゃいん',
+      word: '{会|かい}{社|しゃ}{員|いん}',
       partOfSpeech: 'noun',
-      kanji: '会社員',
-      romaji: 'kaishain',
-      ruby: [
-        { base: '会', reading: 'かい' },
-        { base: '社', reading: 'しゃ' },
-        { base: '員', reading: 'いん' }
-      ],
+
       meaning: { en: 'company employee', vi: 'nhân viên công ty' }
     },
     {
-      kana: 'しゃいん',
+      word: '{社|しゃ}{員|いん}',
       partOfSpeech: 'noun',
-      kanji: '社員',
-      romaji: 'shain',
-      ruby: [
-        { base: '社', reading: 'しゃ' },
-        { base: '員', reading: 'いん' }
-      ],
+
       meaning: { en: 'employee (of ~ company)', vi: 'nhân viên (của công ty ~)' }
     },
     {
-      kana: 'ぎんこういん',
+      word: '{銀|ぎん}{行|こう}{員|いん}',
       partOfSpeech: 'noun',
-      kanji: '銀行員',
-      romaji: 'ginkōin',
-      ruby: [
-        { base: '銀', reading: 'ぎん' },
-        { base: '行', reading: 'こう' },
-        { base: '員', reading: 'いん' }
-      ],
+
       meaning: { en: 'bank employee', vi: 'nhân viên ngân hàng' }
     },
     {
-      kana: 'いしゃ',
+      word: '{医|い}{者|しゃ}',
       partOfSpeech: 'noun',
-      kanji: '医者',
-      romaji: 'isha',
-      ruby: [
-        { base: '医', reading: 'い' },
-        { base: '者', reading: 'しゃ' }
-      ],
+
       meaning: { en: 'doctor', vi: 'bác sĩ' }
     },
     {
-      kana: 'けんきゅうしゃ',
+      word: '{研|けん}{究|きゅう}{者|しゃ}',
       partOfSpeech: 'noun',
-      kanji: '研究者',
-      romaji: 'kenkyūsha',
-      ruby: [
-        { base: '研', reading: 'けん' },
-        { base: '究', reading: 'きゅう' },
-        { base: '者', reading: 'しゃ' }
-      ],
+
       meaning: { en: 'researcher', vi: 'nhà nghiên cứu' }
     },
     {
-      kana: 'エンジニア',
+      word: 'エンジニア',
       partOfSpeech: 'noun',
-      romaji: 'enjinia',
       meaning: { en: 'engineer', vi: 'engineer - kỹ sư' }
     },
     {
-      kana: 'だいがく',
+      word: '{大|だい}{学|がく}',
       partOfSpeech: 'noun',
-      kanji: '大学',
-      romaji: 'daigaku',
-      ruby: [
-        { base: '大', reading: 'だい' },
-        { base: '学', reading: 'がく' }
-      ],
+
       meaning: { en: 'university', vi: 'trường đại học' }
     },
     {
-      kana: 'びょういん',
+      word: '{病|びょう}{院|いん}',
       partOfSpeech: 'noun',
-      kanji: '病院',
-      romaji: 'byōin',
-      ruby: [
-        { base: '病', reading: 'びょう' },
-        { base: '院', reading: 'いん' }
-      ],
+
       meaning: { en: 'hospital', vi: 'bệnh viện' }
     },
-    { kana: 'だれ', partOfSpeech: 'pronoun', romaji: 'dare', meaning: { en: 'who', vi: 'ai' } },
+    { word: 'だれ', partOfSpeech: 'pronoun', meaning: { en: 'who', vi: 'ai' } },
     {
-      kana: 'どなた',
+      word: 'どなた',
       partOfSpeech: 'pronoun',
-      romaji: 'donata',
       meaning: { en: 'who (polite)', vi: 'vị nào (lịch sự)' }
     },
     {
-      kana: '〜さい',
+      word: '〜{歳|さい}',
       partOfSpeech: 'suffix',
-      kanji: '〜歳',
-      romaji: 'sai',
       speech: 'さい',
-      ruby: [{ base: '歳', reading: 'さい' }],
+
       meaning: { en: '~ years old', vi: '~ tuổi' }
     },
     {
-      kana: 'なんさい',
+      word: '{何|なん}{歳|さい}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { en: 'adjective' },
-      kanji: '何歳',
-      romaji: 'nansai',
-      ruby: [
-        { base: '何', reading: 'なん' },
-        { base: '歳', reading: 'さい' }
-      ],
+
       meaning: { en: 'how old (plain)', vi: 'mấy tuổi (thường)' }
     },
     {
-      kana: 'おいくつ',
+      word: 'おいくつ',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'adjective', vi: 'noun' },
-      romaji: 'oikutsu',
       meaning: { en: 'how old (polite)', vi: 'bao nhiêu tuổi (lịch sự)' }
     },
     {
-      kana: 'はい',
+      word: 'はい',
       partOfSpeech: 'interjection',
-      romaji: 'hai',
       meaning: { en: 'yes', vi: 'vâng, đúng' }
     },
     {
-      kana: 'いいえ',
+      word: 'いいえ',
       partOfSpeech: 'interjection',
-      romaji: 'iie',
       meaning: { en: 'no', vi: 'không, không phải' }
     }
   ],
   phrases: [
     {
-      kana: 'はじめまして。',
+      word: 'はじめまして。',
       partOfSpeech: 'expression',
-      romaji: 'Hajimemashite.',
       meaning: { en: 'How do you do? (first meeting)', vi: 'Rất hân hạnh (lần đầu gặp).' }
     },
     {
-      kana: 'どうぞ よろしく おねがいします。',
+      word: 'どうぞ よろしく おねがいします。',
       partOfSpeech: 'expression',
-      romaji: 'Dōzo yoroshiku onegaishimasu.',
       meaning: {
         en: 'Nice to meet you; I look forward to your kindness.',
         vi: 'Rất mong được giúp đỡ.'
       }
     },
     {
-      kana: 'おなまえは なんですか。',
+      word: 'お{名|な}{前|まえ}は{何|なん}ですか。',
+      reading: 'おなまえは なんですか。',
       partOfSpeech: 'expression',
-      kanji: 'お名前は何ですか。',
-      romaji: 'Onamae wa nan desu ka.',
-      meaning: { en: 'What is your name?', vi: 'Bạn tên là gì?' },
-      ruby: [
-        { base: '名', reading: 'な' },
-        { base: '前', reading: 'まえ' },
-        { base: '何', reading: 'なん' }
-      ]
+      meaning: { en: 'What is your name?', vi: 'Bạn tên là gì?' }
     },
     {
-      kana: 'しつれいですが。',
+      word: '{失|しつ}{礼|れい}ですが。',
       partOfSpeech: 'expression',
-      kanji: '失礼ですが。',
-      romaji: 'Shitsurei desu ga.',
       meaning: {
         en: 'Excuse me, but... (polite lead-in)',
         vi: 'Xin lỗi, cho hỏi... (mở đầu lịch sự)'
-      },
-      ruby: [
-        { base: '失', reading: 'しつ' },
-        { base: '礼', reading: 'れい' }
-      ]
+      }
     },
     {
-      kana: 'アメリカから きました。',
+      word: 'アメリカから きました。',
       partOfSpeech: 'expression',
-      romaji: 'Amerika kara kimashita.',
       meaning: { en: 'I came from America.', vi: 'Tôi đến từ Mỹ.' }
     },
     {
-      kana: 'こちらは アレックスさんです。',
+      word: 'こちらは アレックスさんです。',
       partOfSpeech: 'expression',
-      romaji: 'Kochira wa Arekkusu-san desu.',
       meaning: { en: 'This is Alex.', vi: 'Đây là anh Alex.' }
     }
   ],
@@ -338,53 +240,32 @@ export const n5Lesson1: Lesson = {
       lines: [
         {
           speakerId: 'alex',
-          jp: 'はじめまして。私は アレックス・リバラです。',
-          romaji: 'Hajimemashite. Watashi wa Arekkusu Ribara desu.',
+          ja: 'はじめまして。{私|わたし}は アレックス・リバラです。',
           meaning: {
             en: 'Nice to meet you. I am Alex Rivera.',
             vi: 'Rất vui được gặp. Tôi là Alex Rivera.'
-          },
-          ruby: [{ base: '私', reading: 'わたし' }]
+          }
         },
         {
           speakerId: 'alex',
-          jp: 'アメリカから 来ました。',
-          romaji: 'Amerika kara kimashita.',
-          meaning: { en: 'I came from America.', vi: 'Tôi đến từ Mỹ.' },
-          ruby: [{ base: '来', reading: 'き' }]
+          ja: 'アメリカから {来|き}ました。',
+          meaning: { en: 'I came from America.', vi: 'Tôi đến từ Mỹ.' }
         },
         {
           speakerId: 'alex',
-          jp: 'さくら商事の 会社員です。どうぞ よろしく お願いします。',
-          romaji: 'Sakura shōji no kaishain desu. Dōzo yoroshiku onegaishimasu.',
+          ja: 'さくら{商|しょう}{事|じ}の {会|かい}{社|しゃ}{員|いん}です。どうぞ よろしく お{願|ねが}いします。',
           meaning: {
             en: 'I am an employee at Sakura Trading. Pleased to meet you.',
             vi: 'Tôi là nhân viên công ty Sakura. Rất mong được giúp đỡ.'
-          },
-          ruby: [
-            { base: '商', reading: 'しょう' },
-            { base: '事', reading: 'じ' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' },
-            { base: '願', reading: 'ねが' }
-          ]
+          }
         },
         {
           speakerId: 'yamada',
-          jp: 'やまだです。日本語の 先生です。',
-          romaji: 'Yamada desu. Nihongo no sensei desu.',
+          ja: 'やまだです。{日|に}{本|ほん}{語|ご}の {先|せん}{生|せい}です。',
           meaning: {
             en: 'I am Yamada. I am a Japanese teacher.',
             vi: 'Tôi là Yamada. Tôi là giáo viên tiếng Nhật.'
-          },
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '語', reading: 'ご' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' }
-          ]
+          }
         }
       ]
     },
@@ -406,74 +287,43 @@ export const n5Lesson1: Lesson = {
       lines: [
         {
           speakerId: 'alex',
-          jp: '失礼ですが、お名前は 何ですか。',
-          romaji: 'Shitsurei desu ga, onamae wa nan desu ka.',
+          ja: '{失|しつ}{礼|れい}ですが、お{名|な}{前|まえ}は {何|なん}ですか。',
           meaning: {
             en: 'Excuse me, but what is your name?',
             vi: 'Xin lỗi, cho hỏi bạn tên là gì?'
-          },
-          ruby: [
-            { base: '失', reading: 'しつ' },
-            { base: '礼', reading: 'れい' },
-            { base: '名', reading: 'な' },
-            { base: '前', reading: 'まえ' },
-            { base: '何', reading: 'なん' }
-          ]
+          }
         },
         {
           speakerId: 'maria',
-          jp: 'マリア・コスタです。ブラジルから 来ました。',
-          romaji: 'Maria Kosta desu. Burajiru kara kimashita.',
+          ja: 'マリア・コスタです。ブラジルから {来|き}ました。',
           meaning: {
             en: 'I am Maria Costa. I came from Brazil.',
             vi: 'Tôi là Maria Costa. Tôi đến từ Brazil.'
-          },
-          ruby: [{ base: '来', reading: 'き' }]
+          }
         },
         {
           speakerId: 'alex',
-          jp: 'マリアさんも 会社員ですか。',
-          romaji: 'Maria-san mo kaishain desu ka.',
+          ja: 'マリアさんも {会|かい}{社|しゃ}{員|いん}ですか。',
           meaning: {
             en: 'Are you a company employee too, Maria?',
             vi: 'Chị Maria cũng là nhân viên công ty phải không?'
-          },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' }
-          ]
+          }
         },
         {
           speakerId: 'maria',
-          jp: 'はい、さくら商事の 会社員です。',
-          romaji: 'Hai, Sakura shōji no kaishain desu.',
+          ja: 'はい、さくら{商|しょう}{事|じ}の {会|かい}{社|しゃ}{員|いん}です。',
           meaning: {
             en: 'Yes, I am an employee at Sakura Trading.',
             vi: 'Vâng, tôi là nhân viên công ty Sakura.'
-          },
-          ruby: [
-            { base: '商', reading: 'しょう' },
-            { base: '事', reading: 'じ' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' }
-          ]
+          }
         },
         {
           speakerId: 'alex',
-          jp: '私も 会社員です。',
-          romaji: 'Watashi mo kaishain desu.',
+          ja: '{私|わたし}も {会|かい}{社|しゃ}{員|いん}です。',
           meaning: {
             en: 'I am a company employee too.',
             vi: 'Tôi cũng là nhân viên công ty.'
-          },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' }
-          ]
+          }
         }
       ]
     },
@@ -500,26 +350,18 @@ export const n5Lesson1: Lesson = {
       lines: [
         {
           speakerId: 'maria',
-          jp: 'こちらは ゆきちゃんです。',
-          romaji: 'Kochira wa Yuki-chan desu.',
+          ja: 'こちらは ゆきちゃんです。',
           meaning: { en: 'This is Yuki.', vi: 'Đây là bé Yuki.' }
         },
         {
           speakerId: 'alex',
-          jp: 'ゆきちゃんは 何歳ですか。',
-          romaji: 'Yuki-chan wa nansai desu ka.',
-          meaning: { en: 'How old is Yuki?', vi: 'Bé Yuki bao nhiêu tuổi?' },
-          ruby: [
-            { base: '何', reading: 'なん' },
-            { base: '歳', reading: 'さい' }
-          ]
+          ja: 'ゆきちゃんは {何|なん}{歳|さい}ですか。',
+          meaning: { en: 'How old is Yuki?', vi: 'Bé Yuki bao nhiêu tuổi?' }
         },
         {
           speakerId: 'maria',
-          jp: '9歳です。',
-          romaji: 'Kyū-sai desu.',
-          meaning: { en: 'She is nine years old.', vi: 'Bé 9 tuổi.' },
-          ruby: [{ base: '歳', reading: 'さい' }]
+          ja: '9{歳|さい}です。',
+          meaning: { en: 'She is nine years old.', vi: 'Bé 9 tuổi.' }
         }
       ]
     }
@@ -529,15 +371,8 @@ export const n5Lesson1: Lesson = {
       pattern: 'N1 は N2 です',
       flashcardSentences: [
         {
-          jp: '田中さんは 先生です。',
-          romaji: 'Tanaka-san wa sensei desu.',
-          meaning: { en: 'Mr. Tanaka is a teacher.', vi: 'Anh Tanaka là giáo viên.' },
-          ruby: [
-            { base: '田', reading: 'た' },
-            { base: '中', reading: 'なか' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: '{田|た}{中|なか}さんは {先|せん}{生|せい}です。',
+          meaning: { en: 'Mr. Tanaka is a teacher.', vi: 'Anh Tanaka là giáo viên.' }
         }
       ],
       highlights: ['は', 'です'],
@@ -551,27 +386,15 @@ export const n5Lesson1: Lesson = {
       },
       examples: [
         {
-          jp: '私は 学生です。',
-          romaji: 'Watashi wa gakusei desu.',
-          meaning: { en: 'I am a student.', vi: 'Tôi là học sinh.' },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: '{私|わたし}は {学|がく}{生|せい}です。',
+          meaning: { en: 'I am a student.', vi: 'Tôi là học sinh.' }
         },
         {
-          jp: 'アレックスさんは 会社員です。',
-          romaji: 'Arekkusu-san wa kaishain desu.',
+          ja: 'アレックスさんは {会|かい}{社|しゃ}{員|いん}です。',
           meaning: {
             en: 'Alex is a company employee.',
             vi: 'Anh Alex là nhân viên công ty.'
-          },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' }
-          ]
+          }
         }
       ]
     },
@@ -579,14 +402,8 @@ export const n5Lesson1: Lesson = {
       pattern: 'N1 は N2 じゃありません',
       flashcardSentences: [
         {
-          jp: '私は 医者じゃ ありません。',
-          romaji: 'Watashi wa isha ja arimasen.',
-          meaning: { en: 'I am not a doctor.', vi: 'Tôi không phải là bác sĩ.' },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '医', reading: 'い' },
-            { base: '者', reading: 'しゃ' }
-          ]
+          ja: '{私|わたし}は {医|い}{者|しゃ}じゃ ありません。',
+          meaning: { en: 'I am not a doctor.', vi: 'Tôi không phải là bác sĩ.' }
         }
       ],
       highlights: ['は', 'じゃありません'],
@@ -597,23 +414,12 @@ export const n5Lesson1: Lesson = {
       },
       examples: [
         {
-          jp: '私は 先生じゃありません。',
-          romaji: 'Watashi wa sensei ja arimasen.',
-          meaning: { en: 'I am not a teacher.', vi: 'Tôi không phải là giáo viên.' },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: '{私|わたし}は {先|せん}{生|せい}じゃありません。',
+          meaning: { en: 'I am not a teacher.', vi: 'Tôi không phải là giáo viên.' }
         },
         {
-          jp: 'アレックスさんは 医者じゃありません。',
-          romaji: 'Arekkusu-san wa isha ja arimasen.',
-          meaning: { en: 'Alex is not a doctor.', vi: 'Anh Alex không phải là bác sĩ.' },
-          ruby: [
-            { base: '医', reading: 'い' },
-            { base: '者', reading: 'しゃ' }
-          ]
+          ja: 'アレックスさんは {医|い}{者|しゃ}じゃありません。',
+          meaning: { en: 'Alex is not a doctor.', vi: 'Anh Alex không phải là bác sĩ.' }
         }
       ]
     },
@@ -621,37 +427,22 @@ export const n5Lesson1: Lesson = {
       pattern: 'N1 は N2 ですか',
       flashcardSentences: [
         {
-          jp: 'マリアさんは 学生ですか。',
-          romaji: 'Maria-san wa gakusei desu ka.',
-          meaning: { en: 'Is Maria a student?', vi: 'Chị Maria có phải là sinh viên không?' },
-          ruby: [
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: 'マリアさんは {学|がく}{生|せい}ですか。',
+          meaning: { en: 'Is Maria a student?', vi: 'Chị Maria có phải là sinh viên không?' }
         },
         {
-          jp: 'はい、学生です。',
-          romaji: 'Hai, gakusei desu.',
+          ja: 'はい、{学|がく}{生|せい}です。',
           meaning: {
             en: "Yes, I'm a student.",
             vi: 'Vâng, tôi là sinh viên.'
-          },
-          ruby: [
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          }
         },
         {
-          jp: 'いいえ、学生じゃ ありません。',
-          romaji: 'Iie, gakusei ja arimasen.',
+          ja: 'いいえ、{学|がく}{生|せい}じゃ ありません。',
           meaning: {
             en: "No, I'm not a student.",
             vi: 'Không, tôi không phải là sinh viên.'
-          },
-          ruby: [
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          }
         }
       ],
       highlights: ['は', 'です', 'か'],
@@ -671,41 +462,27 @@ export const n5Lesson1: Lesson = {
         },
         examples: [
           {
-            jp: 'あなたは 学生ですか。',
-            romaji: 'Anata wa gakusei desu ka.',
+            ja: 'あなたは {学|がく}{生|せい}ですか。',
             meaning: { en: 'Are you a student?', vi: 'Bạn là học sinh phải không?' },
-            ruby: [
-              { base: '学', reading: 'がく' },
-              { base: '生', reading: 'せい' }
-            ],
+
             dialogueGroup: 'qa-1-3-1'
           },
           {
-            jp: 'はい、学生です。',
-            romaji: 'Hai, gakusei desu.',
+            ja: 'はい、{学|がく}{生|せい}です。',
             meaning: { en: "Yes, I'm a student.", vi: 'Vâng, tôi là học sinh.' },
-            ruby: [
-              { base: '学', reading: 'がく' },
-              { base: '生', reading: 'せい' }
-            ],
+
             dialogueGroup: 'qa-1-3-1'
           },
           {
-            jp: 'あの人は 先生ですか。',
-            romaji: 'Ano hito wa sensei desu ka.',
+            ja: 'あの{人|ひと}は {先|せん}{生|せい}ですか。',
             meaning: { en: 'Is that person a teacher?', vi: 'Người kia là giáo viên phải không?' },
-            ruby: [
-              { base: '人', reading: 'ひと' },
-              { base: '先', reading: 'せん' },
-              { base: '生', reading: 'せい' }
-            ],
+
             dialogueGroup: 'qa-1-3-2'
           },
           {
-            jp: 'いいえ、違います。',
-            romaji: 'Iie, chigaimasu.',
+            ja: 'いいえ、{違|ちが}います。',
             meaning: { en: "No, that's wrong.", vi: 'Không, không phải.' },
-            ruby: [{ base: '違', reading: 'ちが' }],
+
             dialogueGroup: 'qa-1-3-2'
           }
         ],
@@ -716,15 +493,8 @@ export const n5Lesson1: Lesson = {
       pattern: 'N も',
       flashcardSentences: [
         {
-          jp: '私も 会社員です。',
-          romaji: 'Watashi mo kaishain desu.',
-          meaning: { en: 'I am a company employee too.', vi: 'Tôi cũng là nhân viên công ty.' },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' }
-          ]
+          ja: '{私|わたし}も {会|かい}{社|しゃ}{員|いん}です。',
+          meaning: { en: 'I am a company employee too.', vi: 'Tôi cũng là nhân viên công ty.' }
         }
       ],
       highlights: ['も'],
@@ -735,27 +505,15 @@ export const n5Lesson1: Lesson = {
       },
       examples: [
         {
-          jp: 'アレックスさんも 会社員です。',
-          romaji: 'Arekkusu-san mo kaishain desu.',
+          ja: 'アレックスさんも {会|かい}{社|しゃ}{員|いん}です。',
           meaning: {
             en: 'Alex is a company employee too.',
             vi: 'Anh Alex cũng là nhân viên công ty.'
-          },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' }
-          ]
+          }
         },
         {
-          jp: '私も 学生です。',
-          romaji: 'Watashi mo gakusei desu.',
-          meaning: { en: 'I am a student too.', vi: 'Tôi cũng là học sinh.' },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: '{私|わたし}も {学|がく}{生|せい}です。',
+          meaning: { en: 'I am a student too.', vi: 'Tôi cũng là học sinh.' }
         }
       ]
     },
@@ -763,18 +521,11 @@ export const n5Lesson1: Lesson = {
       pattern: 'N1 の N2',
       flashcardSentences: [
         {
-          jp: 'ミラーさんは さくら銀行の 社員です。',
-          romaji: 'Mirā-san wa Sakura Ginkō no shain desu.',
+          ja: 'ミラーさんは さくら{銀|ぎん}{行|こう}の {社|しゃ}{員|いん}です。',
           meaning: {
             en: 'Mr. Miller works for Sakura Bank.',
             vi: 'Anh Miller là nhân viên của ngân hàng Sakura.'
-          },
-          ruby: [
-            { base: '銀', reading: 'ぎん' },
-            { base: '行', reading: 'こう' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' }
-          ]
+          }
         }
       ],
       highlights: ['の'],
@@ -786,35 +537,18 @@ export const n5Lesson1: Lesson = {
       },
       examples: [
         {
-          jp: '私は さくら大学の 学生です。',
-          romaji: 'Watashi wa Sakura daigaku no gakusei desu.',
+          ja: '{私|わたし}は さくら{大|だい}{学|がく}の {学|がく}{生|せい}です。',
           meaning: {
             en: 'I am a student at Sakura University.',
             vi: 'Tôi là sinh viên trường đại học Sakura.'
-          },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' },
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          }
         },
         {
-          jp: 'あの人は 日本語の 先生です。',
-          romaji: 'Ano hito wa nihongo no sensei desu.',
+          ja: 'あの{人|ひと}は {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい}です。',
           meaning: {
             en: 'That person is a Japanese teacher.',
             vi: 'Người kia là giáo viên tiếng Nhật.'
-          },
-          ruby: [
-            { base: '人', reading: 'ひと' },
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '語', reading: 'ご' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' }
-          ]
+          }
         }
       ]
     },
@@ -822,44 +556,35 @@ export const n5Lesson1: Lesson = {
       pattern: 'N は だれ ですか',
       flashcardSentences: [
         {
-          jp: 'あの 学生は だれですか。',
-          romaji: 'Ano gakusei wa dare desu ka.',
+          ja: 'あの {学|がく}{生|せい}は だれですか。',
           meaning: {
             en: 'Who is that student? (plain question, not the respectful word)',
             vi: 'Sinh viên kia là ai? (hỏi bình thường, không phải cách hỏi kính trọng)'
-          },
-          ruby: [
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          }
         },
         {
-          jp: 'あの 方は どなたですか。',
-          romaji: 'Ano kata wa donata desu ka.',
+          ja: 'あの {方|かた}は どなたですか。',
           meaning: {
             en: 'Who is that person? (respectful)',
             vi: 'Vị kia là ai ạ? (hỏi kính trọng)'
-          },
-          ruby: [{ base: '方', reading: 'かた' }]
+          }
         },
         {
-          jp: 'あの 人は ミラーさんです。',
-          romaji: 'Ano hito wa Mirā-san desu.',
+          ja: 'あの {人|ひと}は ミラーさんです。',
           meaning: {
             en: 'That person is Mr. Miller.',
             vi: 'Người kia là anh Miller.'
-          },
-          ruby: [{ base: '人', reading: 'ひと' }]
+          }
         }
       ],
       highlights: ['は', 'だれ', 'どなた', 'です', 'か'],
       excludeHighlights: ['あの方'],
       title: { en: 'Asking who (だれ / どなた)', vi: 'Hỏi "ai" (だれ / どなた)' },
       explanation: {
-        en: 'Ask who someone is with だれ. どなた is the polite version, used with あの方.',
-        vi: 'Dùng だれ để hỏi người đó là ai. どなた là cách nói lịch sự, dùng với あの方.'
+        en: 'Ask who someone is with だれ. どなた is the polite version, used with あの{方|かた}.',
+        vi: 'Dùng だれ để hỏi người đó là ai. どなた là cách nói lịch sự, dùng với あの{方|かた}.'
       },
-      explanationRuby: [{ base: '方', reading: 'かた' }],
+
       examples: [],
       answers: {
         explanation: {
@@ -868,35 +593,27 @@ export const n5Lesson1: Lesson = {
         },
         examples: [
           {
-            jp: 'あの人は だれですか。',
-            romaji: 'Ano hito wa dare desu ka.',
+            ja: 'あの{人|ひと}は だれですか。',
             meaning: { en: 'Who is that person?', vi: 'Người kia là ai?' },
-            ruby: [{ base: '人', reading: 'ひと' }],
+
             dialogueGroup: 'qa-1-6-1'
           },
           {
-            jp: 'あの人は アレックスさんです。',
-            romaji: 'Ano hito wa Arekkusu-san desu.',
+            ja: 'あの{人|ひと}は アレックスさんです。',
             meaning: { en: 'That person is Alex.', vi: 'Người kia là anh Alex.' },
-            ruby: [{ base: '人', reading: 'ひと' }],
+
             dialogueGroup: 'qa-1-6-1'
           },
           {
-            jp: 'あの方は どなたですか。',
-            romaji: 'Ano kata wa donata desu ka.',
+            ja: 'あの{方|かた}は どなたですか。',
             meaning: { en: 'Who is that person? (polite)', vi: 'Vị kia là ai? (lịch sự)' },
-            ruby: [{ base: '方', reading: 'かた' }],
+
             dialogueGroup: 'qa-1-6-2'
           },
           {
-            jp: 'あの方は やまだ先生です。',
-            romaji: 'Ano kata wa Yamada-sensei desu.',
+            ja: 'あの{方|かた}は やまだ{先|せん}{生|せい}です。',
             meaning: { en: 'That person is Professor Yamada.', vi: 'Vị kia là thầy Yamada.' },
-            ruby: [
-              { base: '方', reading: 'かた' },
-              { base: '先', reading: 'せん' },
-              { base: '生', reading: 'せい' }
-            ],
+
             dialogueGroup: 'qa-1-6-2'
           }
         ],
@@ -904,104 +621,76 @@ export const n5Lesson1: Lesson = {
       }
     },
     {
-      pattern: 'N は 何歳 ですか',
+      pattern: 'N は {何|なん}{歳|さい} ですか',
       flashcardSentences: [
         {
-          jp: '田中さんは 何歳ですか。',
-          romaji: 'Tanaka-san wa nansai desu ka.',
+          ja: '{田|た}{中|なか}さんは {何|なん}{歳|さい}ですか。',
           meaning: {
             en: 'How old is Mr. Tanaka? (direct question, not the respectful way)',
             vi: 'Anh Tanaka bao nhiêu tuổi? (hỏi thẳng tuổi, không phải cách hỏi kính trọng)'
-          },
-          ruby: [
-            { base: '田', reading: 'た' },
-            { base: '中', reading: 'なか' },
-            { base: '何', reading: 'なん' },
-            { base: '歳', reading: 'さい' }
-          ]
+          }
         },
         {
-          jp: '山田さんは おいくつですか。',
-          romaji: 'Yamada-san wa oikutsu desu ka.',
+          ja: '{山|やま}{田|だ}さんは おいくつですか。',
           meaning: {
             en: 'How old is Mr. Yamada? (polite, respectful)',
             vi: 'Anh Yamada bao nhiêu tuổi ạ? (hỏi lịch sự, kính trọng)'
-          },
-          ruby: [
-            { base: '山', reading: 'やま' },
-            { base: '田', reading: 'だ' }
-          ]
+          }
         },
         {
-          jp: '26歳です。',
-          romaji: 'Nijūroku-sai desu.',
+          ja: '26{歳|さい}です。',
           meaning: {
             en: "I'm 26.",
             vi: 'Tôi 26 tuổi.'
-          },
-          ruby: [{ base: '歳', reading: 'さい' }]
+          }
         },
         {
-          jp: 'はたちです。',
-          romaji: 'Hatachi desu.',
+          ja: 'はたちです。',
           meaning: {
             en: "I'm 20.",
             vi: 'Tôi 20 tuổi.'
           }
         }
       ],
-      patternRuby: [
-        { base: '何', reading: 'なん' },
-        { base: '歳', reading: 'さい' }
-      ],
+
       highlights: ['は', '何', '歳', 'おいくつ', 'です', 'か'],
-      title: { en: 'Asking age (何歳 / おいくつ)', vi: 'Hỏi tuổi (何歳 / おいくつ)' },
-      titleRuby: [
-        { base: '何', reading: 'なん' },
-        { base: '歳', reading: 'さい' }
-      ],
-      explanation: {
-        en: 'Ask age with 何歳. おいくつ is the polite version.',
-        vi: 'Dùng 何歳 để hỏi tuổi. おいくつ là cách nói lịch sự.'
+      title: {
+        en: 'Asking age ({何|なん}{歳|さい} / おいくつ)',
+        vi: 'Hỏi tuổi ({何|なん}{歳|さい} / おいくつ)'
       },
-      explanationRuby: [
-        { base: '何', reading: 'なん' },
-        { base: '歳', reading: 'さい' }
-      ],
+
+      explanation: {
+        en: 'Ask age with {何|なん}{歳|さい}. おいくつ is the polite version.',
+        vi: 'Dùng {何|なん}{歳|さい} để hỏi tuổi. おいくつ là cách nói lịch sự.'
+      },
+
       examples: [],
       answers: {
         explanation: {
-          en: 'Answer with a number + 歳; 20 years old is the special reading はたち.',
-          vi: 'Trả lời bằng số + 歳. 20 tuổi đọc đặc biệt là はたち.'
+          en: 'Answer with a number + {歳|さい}; 20 years old is the special reading はたち.',
+          vi: 'Trả lời bằng số + {歳|さい}. 20 tuổi đọc đặc biệt là はたち.'
         },
-        explanationRuby: [{ base: '歳', reading: 'さい' }],
+
         examples: [
           {
-            jp: 'ゆきちゃんは 何歳ですか。',
-            romaji: 'Yuki-chan wa nansai desu ka.',
+            ja: 'ゆきちゃんは {何|なん}{歳|さい}ですか。',
             meaning: { en: 'How old is Yuki?', vi: 'Bé Yuki bao nhiêu tuổi?' },
-            ruby: [
-              { base: '何', reading: 'なん' },
-              { base: '歳', reading: 'さい' }
-            ],
+
             dialogueGroup: 'qa-1-7-1'
           },
           {
-            jp: '9歳です。',
-            romaji: 'Kyū-sai desu.',
+            ja: '9{歳|さい}です。',
             meaning: { en: 'She is nine years old.', vi: 'Bé 9 tuổi.' },
-            ruby: [{ base: '歳', reading: 'さい' }],
+
             dialogueGroup: 'qa-1-7-1'
           },
           {
-            jp: 'おいくつですか。',
-            romaji: 'Oikutsu desu ka.',
+            ja: 'おいくつですか。',
             meaning: { en: 'How old are you? (polite)', vi: 'Anh/chị bao nhiêu tuổi? (lịch sự)' },
             dialogueGroup: 'qa-1-7-2'
           },
           {
-            jp: 'はたちです。',
-            romaji: 'Hatachi desu.',
+            ja: 'はたちです。',
             meaning: {
               en: "I'm 20 years old. (special reading)",
               vi: 'Tôi 20 tuổi. (cách đọc đặc biệt)'
@@ -1017,13 +706,8 @@ export const n5Lesson1: Lesson = {
       pattern: '〜さん',
       flashcardSentences: [
         {
-          jp: 'こちらは 山田さんです。',
-          romaji: 'Kochira wa Yamada-san desu.',
-          meaning: { en: 'This is Mr. Yamada.', vi: 'Đây là anh Yamada.' },
-          ruby: [
-            { base: '山', reading: 'やま' },
-            { base: '田', reading: 'だ' }
-          ]
+          ja: 'こちらは {山|やま}{田|だ}さんです。',
+          meaning: { en: 'This is Mr. Yamada.', vi: 'Đây là anh Yamada.' }
         }
       ],
       highlights: ['さん'],
@@ -1034,25 +718,16 @@ export const n5Lesson1: Lesson = {
       },
       examples: [
         {
-          jp: 'あの人は アレックスさんです。',
-          romaji: 'Ano hito wa Arekkusu-san desu.',
-          meaning: { en: 'That person is Alex.', vi: 'Người kia là anh Alex.' },
-          ruby: [{ base: '人', reading: 'ひと' }]
+          ja: 'あの{人|ひと}は アレックスさんです。',
+          meaning: { en: 'That person is Alex.', vi: 'Người kia là anh Alex.' }
         },
         {
-          jp: '私は アレックスです。',
-          romaji: 'Watashi wa Arekkusu desu.',
-          meaning: { en: 'I am Alex.', vi: 'Tôi là Alex.' },
-          ruby: [{ base: '私', reading: 'わたし' }]
+          ja: '{私|わたし}は アレックスです。',
+          meaning: { en: 'I am Alex.', vi: 'Tôi là Alex.' }
         },
         {
-          jp: 'ゆきちゃんは 学生です。',
-          romaji: 'Yuki-chan wa gakusei desu.',
-          meaning: { en: 'Yuki is a student.', vi: 'Bé Yuki là học sinh.' },
-          ruby: [
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: 'ゆきちゃんは {学|がく}{生|せい}です。',
+          meaning: { en: 'Yuki is a student.', vi: 'Bé Yuki là học sinh.' }
         }
       ]
     }
@@ -1061,116 +736,74 @@ export const n5Lesson1: Lesson = {
     {
       id: 'reading-1',
       title: { en: 'Nice to meet you', vi: 'Rất vui được gặp' },
-      titleJp: 'はじめまして',
+      titleJa: 'はじめまして',
       lines: [
         {
-          jp: 'はじめまして。私は アレックス・リバラです。',
-          romaji: 'Hajimemashite. Watashi wa Arekkusu Ribara desu.',
+          ja: 'はじめまして。{私|わたし}は アレックス・リバラです。',
           meaning: {
             en: 'Nice to meet you. I am Alex Rivera.',
             vi: 'Rất vui được gặp. Tôi là Alex Rivera.'
-          },
-          ruby: [{ base: '私', reading: 'わたし' }]
+          }
         },
         {
-          jp: 'アメリカから 来ました。',
-          romaji: 'Amerika kara kimashita.',
-          meaning: { en: 'I came from America.', vi: 'Tôi đến từ Mỹ.' },
-          ruby: [{ base: '来', reading: 'き' }]
+          ja: 'アメリカから {来|き}ました。',
+          meaning: { en: 'I came from America.', vi: 'Tôi đến từ Mỹ.' }
         },
         {
-          jp: 'さくら商事の 会社員です。どうぞ よろしく お願いします。',
-          romaji: 'Sakura shōji no kaishain desu. Dōzo yoroshiku onegaishimasu.',
+          ja: 'さくら{商|しょう}{事|じ}の {会|かい}{社|しゃ}{員|いん}です。どうぞ よろしく お{願|ねが}いします。',
           meaning: {
             en: 'I am an employee at Sakura Trading. Pleased to meet you.',
             vi: 'Tôi là nhân viên công ty Sakura. Rất mong được giúp đỡ.'
-          },
-          ruby: [
-            { base: '商', reading: 'しょう' },
-            { base: '事', reading: 'じ' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' },
-            { base: '願', reading: 'ねが' }
-          ]
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'Where did Alex come from?', vi: 'Anh Alex đến từ đâu?' },
-          jp: 'アレックスさんは どこから 来ましたか。',
-          ruby: [{ base: '来', reading: 'き' }],
+          ja: 'アレックスさんは どこから {来|き}ましたか。',
+
           choices: [
-            { id: 'a', label: { en: 'America', vi: 'Mỹ' }, jp: 'アメリカ' },
+            { id: 'a', label: { en: 'America', vi: 'Mỹ' }, ja: 'アメリカ' },
             {
               id: 'b',
               label: { en: 'Japan', vi: 'Nhật Bản' },
-              jp: '日本',
-              ruby: [
-                { base: '日', reading: 'に' },
-                { base: '本', reading: 'ほん' }
-              ]
+              ja: '{日|に}{本|ほん}'
             },
             {
               id: 'c',
               label: { en: 'China', vi: 'Trung Quốc' },
-              jp: '中国',
-              ruby: [
-                { base: '中', reading: 'ちゅう' },
-                { base: '国', reading: 'ごく' }
-              ]
+              ja: '{中|ちゅう}{国|ごく}'
             },
-            { id: 'd', label: { en: 'Vietnam', vi: 'Việt Nam' }, jp: 'ベトナム' }
+            { id: 'd', label: { en: 'Vietnam', vi: 'Việt Nam' }, ja: 'ベトナム' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
           question: { en: "What is Alex's job?", vi: 'Anh Alex làm nghề gì?' },
-          jp: 'アレックスさんは 何の 仕事ですか。',
-          ruby: [
-            { base: '何', reading: 'なん' },
-            { base: '仕', reading: 'し' },
-            { base: '事', reading: 'ごと' }
-          ],
+          ja: 'アレックスさんは {何|なん}の {仕|し}{事|ごと}ですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Student', vi: 'Học sinh' },
-              jp: '学生',
-              ruby: [
-                { base: '学', reading: 'がく' },
-                { base: '生', reading: 'せい' }
-              ]
+              ja: '{学|がく}{生|せい}'
             },
             {
               id: 'b',
               label: { en: 'Company employee', vi: 'Nhân viên công ty' },
-              jp: '会社員',
-              ruby: [
-                { base: '会', reading: 'かい' },
-                { base: '社', reading: 'しゃ' },
-                { base: '員', reading: 'いん' }
-              ]
+              ja: '{会|かい}{社|しゃ}{員|いん}'
             },
             {
               id: 'c',
               label: { en: 'Teacher', vi: 'Giáo viên' },
-              jp: '先生',
-              ruby: [
-                { base: '先', reading: 'せん' },
-                { base: '生', reading: 'せい' }
-              ]
+              ja: '{先|せん}{生|せい}'
             },
             {
               id: 'd',
               label: { en: 'Doctor', vi: 'Bác sĩ' },
-              jp: '医者',
-              ruby: [
-                { base: '医', reading: 'い' },
-                { base: '者', reading: 'しゃ' }
-              ]
+              ja: '{医|い}{者|しゃ}'
             }
           ],
           correctId: 'b'
@@ -1180,68 +813,43 @@ export const n5Lesson1: Lesson = {
     {
       id: 'reading-2',
       title: { en: 'Colleagues at Sakura', vi: 'Đồng nghiệp ở Sakura' },
-      titleJp: 'さくら商事の 人',
-      titleRuby: [
-        { base: '商', reading: 'しょう' },
-        { base: '事', reading: 'じ' },
-        { base: '人', reading: 'ひと' }
-      ],
+      titleJa: 'さくら{商|しょう}{事|じ}の {人|ひと}',
+
       lines: [
         {
-          jp: 'マリア・コスタさんは ブラジルから 来ました。',
-          romaji: 'Maria Kosta-san wa Burajiru kara kimashita.',
+          ja: 'マリア・コスタさんは ブラジルから {来|き}ました。',
           meaning: {
             en: 'Maria Costa came from Brazil.',
             vi: 'Chị Maria Costa đến từ Brazil.'
-          },
-          ruby: [{ base: '来', reading: 'き' }]
+          }
         },
         {
-          jp: 'マリアさんも さくら商事の 会社員です。',
-          romaji: 'Maria-san mo Sakura shōji no kaishain desu.',
+          ja: 'マリアさんも さくら{商|しょう}{事|じ}の {会|かい}{社|しゃ}{員|いん}です。',
           meaning: {
             en: 'Maria is also an employee at Sakura Trading.',
             vi: 'Chị Maria cũng là nhân viên công ty Sakura.'
-          },
-          ruby: [
-            { base: '商', reading: 'しょう' },
-            { base: '事', reading: 'じ' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' }
-          ]
+          }
         },
         {
-          jp: '私も 会社員です。',
-          romaji: 'Watashi mo kaishain desu.',
-          meaning: { en: 'I am a company employee too.', vi: 'Tôi cũng là nhân viên công ty.' },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '員', reading: 'いん' }
-          ]
+          ja: '{私|わたし}も {会|かい}{社|しゃ}{員|いん}です。',
+          meaning: { en: 'I am a company employee too.', vi: 'Tôi cũng là nhân viên công ty.' }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'Where is Maria from?', vi: 'Chị Maria đến từ đâu?' },
-          jp: 'マリアさんは どこから 来ましたか。',
-          ruby: [{ base: '来', reading: 'き' }],
+          ja: 'マリアさんは どこから {来|き}ましたか。',
+
           choices: [
-            { id: 'a', label: { en: 'Brazil', vi: 'Brazil' }, jp: 'ブラジル' },
-            { id: 'b', label: { en: 'America', vi: 'Mỹ' }, jp: 'アメリカ' },
+            { id: 'a', label: { en: 'Brazil', vi: 'Brazil' }, ja: 'ブラジル' },
+            { id: 'b', label: { en: 'America', vi: 'Mỹ' }, ja: 'アメリカ' },
             {
               id: 'c',
               label: { en: 'Japan', vi: 'Nhật Bản' },
-              jp: '日本',
-              ruby: [
-                { base: '日', reading: 'に' },
-                { base: '本', reading: 'ほん' }
-              ]
+              ja: '{日|に}{本|ほん}'
             },
-            { id: 'd', label: { en: 'Vietnam', vi: 'Việt Nam' }, jp: 'ベトナム' }
+            { id: 'd', label: { en: 'Vietnam', vi: 'Việt Nam' }, ja: 'ベトナム' }
           ],
           correctId: 'a'
         },
@@ -1251,49 +859,28 @@ export const n5Lesson1: Lesson = {
             en: 'Where do Maria and the speaker work?',
             vi: 'Chị Maria và người nói làm ở đâu?'
           },
-          jp: 'マリアさんと 私は どこの 会社の 人ですか。',
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '人', reading: 'ひと' }
-          ],
+          ja: 'マリアさんと {私|わたし}は どこの {会|かい}{社|しゃ}の {人|ひと}ですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Sakura Trading', vi: 'Công ty Sakura' },
-              jp: 'さくら商事',
-              ruby: [
-                { base: '商', reading: 'しょう' },
-                { base: '事', reading: 'じ' }
-              ]
+              ja: 'さくら{商|しょう}{事|じ}'
             },
             {
               id: 'b',
               label: { en: 'A hospital', vi: 'Bệnh viện' },
-              jp: '病院',
-              ruby: [
-                { base: '病', reading: 'びょう' },
-                { base: '院', reading: 'いん' }
-              ]
+              ja: '{病|びょう}{院|いん}'
             },
             {
               id: 'c',
               label: { en: 'A university', vi: 'Trường đại học' },
-              jp: '大学',
-              ruby: [
-                { base: '大', reading: 'だい' },
-                { base: '学', reading: 'がく' }
-              ]
+              ja: '{大|だい}{学|がく}'
             },
             {
               id: 'd',
               label: { en: 'A bank', vi: 'Ngân hàng' },
-              jp: '銀行',
-              ruby: [
-                { base: '銀', reading: 'ぎん' },
-                { base: '行', reading: 'こう' }
-              ]
+              ja: '{銀|ぎん}{行|こう}'
             }
           ],
           correctId: 'a'
@@ -1303,74 +890,59 @@ export const n5Lesson1: Lesson = {
     {
       id: 'reading-3',
       title: { en: 'Introducing Yuki', vi: 'Giới thiệu Yuki' },
-      titleJp: 'ゆきちゃん',
+      titleJa: 'ゆきちゃん',
       lines: [
         {
-          jp: 'こちらは ゆきちゃんです。',
-          romaji: 'Kochira wa Yuki-chan desu.',
+          ja: 'こちらは ゆきちゃんです。',
           meaning: { en: 'This is Yuki.', vi: 'Đây là bé Yuki.' }
         },
         {
-          jp: 'ゆきちゃんは 9歳です。',
-          romaji: 'Yuki-chan wa kyū-sai desu.',
-          meaning: { en: 'Yuki is nine years old.', vi: 'Bé Yuki 9 tuổi.' },
-          ruby: [{ base: '歳', reading: 'さい' }]
+          ja: 'ゆきちゃんは 9{歳|さい}です。',
+          meaning: { en: 'Yuki is nine years old.', vi: 'Bé Yuki 9 tuổi.' }
         },
         {
-          jp: 'ゆきちゃんは 学生じゃありません。',
-          romaji: 'Yuki-chan wa gakusei ja arimasen.',
-          meaning: { en: 'Yuki is not a student.', vi: 'Bé Yuki không phải là sinh viên.' },
-          ruby: [
-            { base: '学', reading: 'がく' },
-            { base: '生', reading: 'せい' }
-          ]
+          ja: 'ゆきちゃんは {学|がく}{生|せい}じゃありません。',
+          meaning: { en: 'Yuki is not a student.', vi: 'Bé Yuki không phải là sinh viên.' }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'Who is being introduced?', vi: 'Người được giới thiệu là ai?' },
-          jp: 'こちらは だれですか。',
+          ja: 'こちらは だれですか。',
           choices: [
-            { id: 'a', label: { en: 'Yuki', vi: 'Yuki' }, jp: 'ゆき' },
-            { id: 'b', label: { en: 'Maria', vi: 'Maria' }, jp: 'マリア' },
-            { id: 'c', label: { en: 'Alex', vi: 'Alex' }, jp: 'アレックス' },
-            { id: 'd', label: { en: 'Yamada', vi: 'Yamada' }, jp: 'やまだ' }
+            { id: 'a', label: { en: 'Yuki', vi: 'Yuki' }, ja: 'ゆき' },
+            { id: 'b', label: { en: 'Maria', vi: 'Maria' }, ja: 'マリア' },
+            { id: 'c', label: { en: 'Alex', vi: 'Alex' }, ja: 'アレックス' },
+            { id: 'd', label: { en: 'Yamada', vi: 'Yamada' }, ja: 'やまだ' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
           question: { en: 'How old is Yuki?', vi: 'Bé Yuki bao nhiêu tuổi?' },
-          jp: 'ゆきちゃんは 何歳ですか。',
-          ruby: [
-            { base: '何', reading: 'なん' },
-            { base: '歳', reading: 'さい' }
-          ],
+          ja: 'ゆきちゃんは {何|なん}{歳|さい}ですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: '9 years old', vi: '9 tuổi' },
-              jp: '9歳',
-              ruby: [{ base: '歳', reading: 'さい' }]
+              ja: '9{歳|さい}'
             },
             {
               id: 'b',
               label: { en: '20 years old', vi: '20 tuổi' },
-              jp: '20歳',
-              ruby: [{ base: '歳', reading: 'さい' }]
+              ja: '20{歳|さい}'
             },
             {
               id: 'c',
               label: { en: '25 years old', vi: '25 tuổi' },
-              jp: '25歳',
-              ruby: [{ base: '歳', reading: 'さい' }]
+              ja: '25{歳|さい}'
             },
             {
               id: 'd',
               label: { en: '8 years old', vi: '8 tuổi' },
-              jp: '8歳',
-              ruby: [{ base: '歳', reading: 'さい' }]
+              ja: '8{歳|さい}'
             }
           ],
           correctId: 'a'
@@ -1393,162 +965,150 @@ export const n5Lesson1: Lesson = {
       },
       rows: [
         {
-          country: { jp: 'アメリカ', meaning: { en: 'USA', vi: 'Mỹ' } },
+          country: { ja: 'アメリカ', meaning: { en: 'USA', vi: 'Mỹ' } },
           person: {
-            jp: 'アメリカ人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'アメリカ{人|じん}',
+
             speech: 'アメリカじん'
           },
           languages: [
             {
-              jp: '英語',
-              ruby: [
-                { base: '英', reading: 'えい' },
-                { base: '語', reading: 'ご' }
-              ],
+              ja: '{英|えい}{語|ご}',
+
               meaning: { en: 'English', vi: 'tiếng Anh' },
               speech: 'えいご'
             }
           ]
         },
         {
-          country: { jp: 'イギリス', meaning: { en: 'UK', vi: 'Anh' } },
+          country: { ja: 'イギリス', meaning: { en: 'UK', vi: 'Anh' } },
           person: {
-            jp: 'イギリス人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'イギリス{人|じん}',
+
             speech: 'イギリスじん'
           },
           languages: [
             {
-              jp: '英語',
-              ruby: [
-                { base: '英', reading: 'えい' },
-                { base: '語', reading: 'ご' }
-              ],
+              ja: '{英|えい}{語|ご}',
+
               meaning: { en: 'English', vi: 'tiếng Anh' },
               speech: 'えいご'
             }
           ]
         },
         {
-          country: { jp: 'イタリア', meaning: { en: 'Italy', vi: 'Ý' } },
+          country: { ja: 'イタリア', meaning: { en: 'Italy', vi: 'Ý' } },
           person: {
-            jp: 'イタリア人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'イタリア{人|じん}',
+
             speech: 'イタリアじん'
           },
           languages: [
             {
-              jp: 'イタリア語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'イタリア{語|ご}',
+
               meaning: { en: 'Italian', vi: 'tiếng Ý' },
               speech: 'イタリアご'
             }
           ]
         },
         {
-          country: { jp: 'イラン', meaning: { en: 'Iran', vi: 'Iran' } },
+          country: { ja: 'イラン', meaning: { en: 'Iran', vi: 'Iran' } },
           person: {
-            jp: 'イラン人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'イラン{人|じん}',
+
             speech: 'イランじん'
           },
           languages: [
             {
-              jp: 'ペルシア語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'ペルシア{語|ご}',
+
               meaning: { en: 'Persian', vi: 'tiếng Ba Tư' },
               speech: 'ペルシアご'
             }
           ]
         },
         {
-          country: { jp: 'インド', meaning: { en: 'India', vi: 'Ấn Độ' } },
+          country: { ja: 'インド', meaning: { en: 'India', vi: 'Ấn Độ' } },
           person: {
-            jp: 'インド人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'インド{人|じん}',
+
             speech: 'インドじん'
           },
           languages: [
             {
-              jp: 'ヒンディー語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'ヒンディー{語|ご}',
+
               meaning: { en: 'Hindi', vi: 'tiếng Hin-đi' },
               speech: 'ヒンディーご'
             }
           ]
         },
         {
-          country: { jp: 'インドネシア', meaning: { en: 'Indonesia', vi: 'In-đô-nê-xi-a' } },
+          country: { ja: 'インドネシア', meaning: { en: 'Indonesia', vi: 'In-đô-nê-xi-a' } },
           person: {
-            jp: 'インドネシア人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'インドネシア{人|じん}',
+
             speech: 'インドネシアじん'
           },
           languages: [
             {
-              jp: 'インドネシア語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'インドネシア{語|ご}',
+
               meaning: { en: 'Indonesian', vi: 'tiếng In-đô-nê-xi-a' },
               speech: 'インドネシアご'
             }
           ]
         },
         {
-          country: { jp: 'エジプト', meaning: { en: 'Egypt', vi: 'Ai Cập' } },
+          country: { ja: 'エジプト', meaning: { en: 'Egypt', vi: 'Ai Cập' } },
           person: {
-            jp: 'エジプト人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'エジプト{人|じん}',
+
             speech: 'エジプトじん'
           },
           languages: [
             {
-              jp: 'アラビア語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'アラビア{語|ご}',
+
               meaning: { en: 'Arabic', vi: 'tiếng Ả-rập' },
               speech: 'アラビアご'
             }
           ]
         },
         {
-          country: { jp: 'オーストラリア', meaning: { en: 'Australia', vi: 'Úc' } },
+          country: { ja: 'オーストラリア', meaning: { en: 'Australia', vi: 'Úc' } },
           person: {
-            jp: 'オーストラリア人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'オーストラリア{人|じん}',
+
             speech: 'オーストラリアじん'
           },
           languages: [
             {
-              jp: '英語',
-              ruby: [
-                { base: '英', reading: 'えい' },
-                { base: '語', reading: 'ご' }
-              ],
+              ja: '{英|えい}{語|ご}',
+
               meaning: { en: 'English', vi: 'tiếng Anh' },
               speech: 'えいご'
             }
           ]
         },
         {
-          country: { jp: 'カナダ', meaning: { en: 'Canada', vi: 'Canada' } },
+          country: { ja: 'カナダ', meaning: { en: 'Canada', vi: 'Canada' } },
           person: {
-            jp: 'カナダ人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'カナダ{人|じん}',
+
             speech: 'カナダじん'
           },
           languages: [
             {
-              jp: '英語',
-              ruby: [
-                { base: '英', reading: 'えい' },
-                { base: '語', reading: 'ご' }
-              ],
+              ja: '{英|えい}{語|ご}',
+
               meaning: { en: 'English', vi: 'tiếng Anh' },
               speech: 'えいご'
             },
             {
-              jp: 'フランス語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'フランス{語|ご}',
+
               meaning: { en: 'French', vi: 'tiếng Pháp' },
               speech: 'フランスご'
             }
@@ -1556,94 +1116,80 @@ export const n5Lesson1: Lesson = {
         },
         {
           country: {
-            jp: '韓国',
-            ruby: [
-              { base: '韓', reading: 'かん' },
-              { base: '国', reading: 'こく' }
-            ],
+            ja: '{韓|かん}{国|こく}',
+
             meaning: { en: 'South Korea', vi: 'Hàn Quốc' },
             speech: 'かんこく'
           },
           person: {
-            jp: '韓国人',
-            ruby: [
-              { base: '韓', reading: 'かん' },
-              { base: '国', reading: 'こく' },
-              { base: '人', reading: 'じん' }
-            ],
+            ja: '{韓|かん}{国|こく}{人|じん}',
+
             speech: 'かんこくじん'
           },
           languages: [
             {
-              jp: '韓国語',
-              ruby: [
-                { base: '韓', reading: 'かん' },
-                { base: '国', reading: 'こく' },
-                { base: '語', reading: 'ご' }
-              ],
+              ja: '{韓|かん}{国|こく}{語|ご}',
+
               meaning: { en: 'Korean', vi: 'tiếng Hàn Quốc' },
               speech: 'かんこくご'
             }
           ]
         },
         {
-          country: { jp: 'サウジアラビア', meaning: { en: 'Saudi Arabia', vi: 'Ả-rập Xê-út' } },
+          country: { ja: 'サウジアラビア', meaning: { en: 'Saudi Arabia', vi: 'Ả-rập Xê-út' } },
           person: {
-            jp: 'サウジアラビア人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'サウジアラビア{人|じん}',
+
             speech: 'サウジアラビアじん'
           },
           languages: [
             {
-              jp: 'アラビア語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'アラビア{語|ご}',
+
               meaning: { en: 'Arabic', vi: 'tiếng Ả-rập' },
               speech: 'アラビアご'
             }
           ]
         },
         {
-          country: { jp: 'シンガポール', meaning: { en: 'Singapore', vi: 'Singapore' } },
+          country: { ja: 'シンガポール', meaning: { en: 'Singapore', vi: 'Singapore' } },
           person: {
-            jp: 'シンガポール人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'シンガポール{人|じん}',
+
             speech: 'シンガポールじん'
           },
           languages: [
             {
-              jp: '英語',
-              ruby: [
-                { base: '英', reading: 'えい' },
-                { base: '語', reading: 'ご' }
-              ],
+              ja: '{英|えい}{語|ご}',
+
               meaning: { en: 'English', vi: 'tiếng Anh' },
               speech: 'えいご'
             }
           ]
         },
         {
-          country: { jp: 'スペイン', meaning: { en: 'Spain', vi: 'Tây Ban Nha' } },
+          country: { ja: 'スペイン', meaning: { en: 'Spain', vi: 'Tây Ban Nha' } },
           person: {
-            jp: 'スペイン人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'スペイン{人|じん}',
+
             speech: 'スペインじん'
           },
           languages: [
             {
-              jp: 'スペイン語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'スペイン{語|ご}',
+
               meaning: { en: 'Spanish', vi: 'tiếng Tây Ban Nha' },
               speech: 'スペインご'
             }
           ]
         },
         {
-          country: { jp: 'タイ', meaning: { en: 'Thailand', vi: 'Thái Lan' } },
-          person: { jp: 'タイ人', ruby: [{ base: '人', reading: 'じん' }], speech: 'タイじん' },
+          country: { ja: 'タイ', meaning: { en: 'Thailand', vi: 'Thái Lan' } },
+          person: { ja: 'タイ{人|じん}', speech: 'タイじん' },
           languages: [
             {
-              jp: 'タイ語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'タイ{語|ご}',
+
               meaning: { en: 'Thai', vi: 'tiếng Thái' },
               speech: 'タイご'
             }
@@ -1651,47 +1197,36 @@ export const n5Lesson1: Lesson = {
         },
         {
           country: {
-            jp: '中国',
-            ruby: [
-              { base: '中', reading: 'ちゅう' },
-              { base: '国', reading: 'ごく' }
-            ],
+            ja: '{中|ちゅう}{国|ごく}',
+
             meaning: { en: 'China', vi: 'Trung Quốc' },
             speech: 'ちゅうごく'
           },
           person: {
-            jp: '中国人',
-            ruby: [
-              { base: '中', reading: 'ちゅう' },
-              { base: '国', reading: 'ごく' },
-              { base: '人', reading: 'じん' }
-            ],
+            ja: '{中|ちゅう}{国|ごく}{人|じん}',
+
             speech: 'ちゅうごくじん'
           },
           languages: [
             {
-              jp: '中国語',
-              ruby: [
-                { base: '中', reading: 'ちゅう' },
-                { base: '国', reading: 'ごく' },
-                { base: '語', reading: 'ご' }
-              ],
+              ja: '{中|ちゅう}{国|ごく}{語|ご}',
+
               meaning: { en: 'Chinese', vi: 'tiếng Trung Quốc' },
               speech: 'ちゅうごくご'
             }
           ]
         },
         {
-          country: { jp: 'ドイツ', meaning: { en: 'Germany', vi: 'Đức' } },
+          country: { ja: 'ドイツ', meaning: { en: 'Germany', vi: 'Đức' } },
           person: {
-            jp: 'ドイツ人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'ドイツ{人|じん}',
+
             speech: 'ドイツじん'
           },
           languages: [
             {
-              jp: 'ドイツ語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'ドイツ{語|ご}',
+
               meaning: { en: 'German', vi: 'tiếng Đức' },
               speech: 'ドイツご'
             }
@@ -1699,143 +1234,132 @@ export const n5Lesson1: Lesson = {
         },
         {
           country: {
-            jp: '日本',
-            ruby: [
-              { base: '日', reading: 'に' },
-              { base: '本', reading: 'ほん' }
-            ],
+            ja: '{日|に}{本|ほん}',
+
             meaning: { en: 'Japan', vi: 'Nhật Bản' },
             speech: 'にほん'
           },
           person: {
-            jp: '日本人',
-            ruby: [
-              { base: '日', reading: 'に' },
-              { base: '本', reading: 'ほん' },
-              { base: '人', reading: 'じん' }
-            ],
+            ja: '{日|に}{本|ほん}{人|じん}',
+
             speech: 'にほんじん'
           },
           languages: [
             {
-              jp: '日本語',
-              ruby: [
-                { base: '日', reading: 'に' },
-                { base: '本', reading: 'ほん' },
-                { base: '語', reading: 'ご' }
-              ],
+              ja: '{日|に}{本|ほん}{語|ご}',
+
               meaning: { en: 'Japanese', vi: 'tiếng Nhật' },
               speech: 'にほんご'
             }
           ]
         },
         {
-          country: { jp: 'フランス', meaning: { en: 'France', vi: 'Pháp' } },
+          country: { ja: 'フランス', meaning: { en: 'France', vi: 'Pháp' } },
           person: {
-            jp: 'フランス人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'フランス{人|じん}',
+
             speech: 'フランスじん'
           },
           languages: [
             {
-              jp: 'フランス語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'フランス{語|ご}',
+
               meaning: { en: 'French', vi: 'tiếng Pháp' },
               speech: 'フランスご'
             }
           ]
         },
         {
-          country: { jp: 'フィリピン', meaning: { en: 'Philippines', vi: 'Philippine' } },
+          country: { ja: 'フィリピン', meaning: { en: 'Philippines', vi: 'Philippine' } },
           person: {
-            jp: 'フィリピン人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'フィリピン{人|じん}',
+
             speech: 'フィリピンじん'
           },
           languages: [
             {
-              jp: 'フィリピノ語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'フィリピノ{語|ご}',
+
               meaning: { en: 'Filipino', vi: 'tiếng Philippine' },
               speech: 'フィリピノご'
             }
           ]
         },
         {
-          country: { jp: 'ブラジル', meaning: { en: 'Brazil', vi: 'Brazil' } },
+          country: { ja: 'ブラジル', meaning: { en: 'Brazil', vi: 'Brazil' } },
           person: {
-            jp: 'ブラジル人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'ブラジル{人|じん}',
+
             speech: 'ブラジルじん'
           },
           languages: [
             {
-              jp: 'ポルトガル語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'ポルトガル{語|ご}',
+
               meaning: { en: 'Portuguese', vi: 'tiếng Bồ Đào Nha' },
               speech: 'ポルトガルご'
             }
           ]
         },
         {
-          country: { jp: 'ベトナム', meaning: { en: 'Vietnam', vi: 'Việt Nam' } },
+          country: { ja: 'ベトナム', meaning: { en: 'Vietnam', vi: 'Việt Nam' } },
           person: {
-            jp: 'ベトナム人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'ベトナム{人|じん}',
+
             speech: 'ベトナムじん'
           },
           languages: [
             {
-              jp: 'ベトナム語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'ベトナム{語|ご}',
+
               meaning: { en: 'Vietnamese', vi: 'tiếng Việt' },
               speech: 'ベトナムご'
             }
           ]
         },
         {
-          country: { jp: 'マレーシア', meaning: { en: 'Malaysia', vi: 'Malaysia' } },
+          country: { ja: 'マレーシア', meaning: { en: 'Malaysia', vi: 'Malaysia' } },
           person: {
-            jp: 'マレーシア人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'マレーシア{人|じん}',
+
             speech: 'マレーシアじん'
           },
           languages: [
             {
-              jp: 'マレーシア語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'マレーシア{語|ご}',
+
               meaning: { en: 'Malay', vi: 'tiếng Mã Lai' },
               speech: 'マレーシアご'
             }
           ]
         },
         {
-          country: { jp: 'メキシコ', meaning: { en: 'Mexico', vi: 'Mexico' } },
+          country: { ja: 'メキシコ', meaning: { en: 'Mexico', vi: 'Mexico' } },
           person: {
-            jp: 'メキシコ人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'メキシコ{人|じん}',
+
             speech: 'メキシコじん'
           },
           languages: [
             {
-              jp: 'スペイン語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'スペイン{語|ご}',
+
               meaning: { en: 'Spanish', vi: 'tiếng Tây Ban Nha' },
               speech: 'スペインご'
             }
           ]
         },
         {
-          country: { jp: 'ロシア', meaning: { en: 'Russia', vi: 'Nga' } },
+          country: { ja: 'ロシア', meaning: { en: 'Russia', vi: 'Nga' } },
           person: {
-            jp: 'ロシア人',
-            ruby: [{ base: '人', reading: 'じん' }],
+            ja: 'ロシア{人|じん}',
+
             speech: 'ロシアじん'
           },
           languages: [
             {
-              jp: 'ロシア語',
-              ruby: [{ base: '語', reading: 'ご' }],
+              ja: 'ロシア{語|ご}',
+
               meaning: { en: 'Russian', vi: 'tiếng Nga' },
               speech: 'ロシアご'
             }
@@ -1849,62 +1373,33 @@ export const n5Lesson1: Lesson = {
       title: { en: 'More occupations', vi: 'Nghề nghiệp khác' },
       items: [
         {
-          kana: 'こうむいん',
+          word: '{公|こう}{務|む}{員|いん}',
           partOfSpeech: 'noun',
-          kanji: '公務員',
-          romaji: 'kōmuin',
-          ruby: [
-            { base: '公', reading: 'こう' },
-            { base: '務', reading: 'む' },
-            { base: '員', reading: 'いん' }
-          ],
+
           meaning: { en: 'civil servant', vi: 'công chức' }
         },
         {
-          kana: 'べんごし',
+          word: '{弁|べん}{護|ご}{士|し}',
           partOfSpeech: 'noun',
-          kanji: '弁護士',
-          romaji: 'bengoshi',
-          ruby: [
-            { base: '弁', reading: 'べん' },
-            { base: '護', reading: 'ご' },
-            { base: '士', reading: 'し' }
-          ],
+
           meaning: { en: 'lawyer', vi: 'luật sư' }
         },
         {
-          kana: 'かんごし',
+          word: '{看|かん}{護|ご}{師|し}',
           partOfSpeech: 'noun',
-          kanji: '看護師',
-          romaji: 'kangoshi',
-          ruby: [
-            { base: '看', reading: 'かん' },
-            { base: '護', reading: 'ご' },
-            { base: '師', reading: 'し' }
-          ],
+
           meaning: { en: 'nurse', vi: 'y tá' }
         },
         {
-          kana: 'しゅふ',
+          word: '{主|しゅ}{婦|ふ}',
           partOfSpeech: 'noun',
-          kanji: '主婦',
-          romaji: 'shufu',
-          ruby: [
-            { base: '主', reading: 'しゅ' },
-            { base: '婦', reading: 'ふ' }
-          ],
+
           meaning: { en: 'homemaker', vi: 'người nội trợ' }
         },
         {
-          kana: 'けいさつかん',
+          word: '{警|けい}{察|さつ}{官|かん}',
           partOfSpeech: 'noun',
-          kanji: '警察官',
-          romaji: 'keisatsukan',
-          ruby: [
-            { base: '警', reading: 'けい' },
-            { base: '察', reading: 'さつ' },
-            { base: '官', reading: 'かん' }
-          ],
+
           meaning: { en: 'police officer', vi: 'cảnh sát' }
         }
       ]
@@ -1919,69 +1414,42 @@ export const n5Lesson1: Lesson = {
       },
       items: [
         {
-          kana: 'IMC',
+          word: 'IMC',
           partOfSpeech: 'noun',
-          romaji: 'Ai-emu-shī',
           meaning: { en: 'IMC (fictional company)', vi: 'IMC (công ty giả định)' }
         },
         {
-          kana: 'パワーでんき',
+          word: 'パワー{電|でん}{気|き}',
           partOfSpeech: 'noun',
-          kanji: 'パワー電気',
-          romaji: 'Pawā denki',
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '気', reading: 'き' }
-          ],
+
           meaning: { en: 'Power Electric (fictional company)', vi: 'Điện Power (công ty giả định)' }
         },
         {
-          kana: 'ブラジルエアー',
+          word: 'ブラジルエアー',
           partOfSpeech: 'noun',
-          romaji: 'Burajiru eā',
           meaning: { en: 'Brazil Air (fictional airline)', vi: 'Brazil Air (hãng bay giả định)' }
         },
         {
-          kana: 'AKC',
+          word: 'AKC',
           partOfSpeech: 'noun',
-          romaji: 'Ē-kē-shī',
           meaning: { en: 'AKC (fictional organization)', vi: 'AKC (tổ chức giả định)' }
         },
         {
-          kana: 'こうべびょういん',
+          word: '{神|こう}{戸|べ}{病|びょう}{院|いん}',
           partOfSpeech: 'noun',
-          kanji: '神戸病院',
-          romaji: 'Kōbe byōin',
-          ruby: [
-            { base: '神', reading: 'こう' },
-            { base: '戸', reading: 'べ' },
-            { base: '病', reading: 'びょう' },
-            { base: '院', reading: 'いん' }
-          ],
+
           meaning: { en: 'Kobe Hospital (fictional)', vi: 'Bệnh viện Kobe (giả định)' }
         },
         {
-          kana: 'さくらだいがく',
+          word: 'さくら{大|だい}{学|がく}',
           partOfSpeech: 'noun',
-          kanji: 'さくら大学',
-          romaji: 'Sakura daigaku',
-          ruby: [
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' }
-          ],
+
           meaning: { en: 'Sakura University (fictional)', vi: 'Đại học Sakura (giả định)' }
         },
         {
-          kana: 'ふじだいがく',
+          word: '{富|ふ}{士|じ}{大|だい}{学|がく}',
           partOfSpeech: 'noun',
-          kanji: '富士大学',
-          romaji: 'Fuji daigaku',
-          ruby: [
-            { base: '富', reading: 'ふ' },
-            { base: '士', reading: 'じ' },
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' }
-          ],
+
           meaning: { en: 'Fuji University (fictional)', vi: 'Đại học Fuji (giả định)' }
         }
       ]

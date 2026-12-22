@@ -3,13 +3,14 @@
 import type { ReactNode } from 'react';
 import { Typography, type TypographyProps } from '@mui/material';
 import type { SxProps, Theme } from '@mui/material/styles';
-import type { VocabItem } from '@/types/course.ts';
+import type { HeadwordParts } from '@/utils/ruby-text.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { renderJapaneseText } from '@/utils/japanese-text.tsx';
 
 type VocabHeadwordProps = {
-  item: Pick<VocabItem, 'kana' | 'kanji' | 'ruby'>;
+  /** A course word passes `vocabHeadwordParts(item)`; a flashcard item fits as it is. */
+  item: HeadwordParts;
   variant?: TypographyProps['variant'];
   sx?: TypographyProps['sx'];
   /** Show the kanji bare, whatever the furigana preference (kanji review). */

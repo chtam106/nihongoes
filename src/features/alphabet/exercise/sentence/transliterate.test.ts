@@ -65,3 +65,11 @@ describe('canonicalizeRomaji', () => {
     expect(canonicalizeRomaji('fu')).toBe('hu');
   });
 });
+
+describe('a particle at the end of the text', () => {
+  it('still accepts its spoken reading', () => {
+    expect(
+      isSentenceAnswerCorrect('konnichiwa', transliterateSentence('こんにちは').accepted)
+    ).toBe(true);
+  });
+});

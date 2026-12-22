@@ -1,3 +1,4 @@
+import { vocabHeadwordParts } from '@/utils/ruby-text.ts';
 import { getAllCourseLessons, referenceVocabItems } from '@/constants/courses/index.ts';
 import type {
   Lesson,
@@ -162,8 +163,9 @@ export function buildVocabEntries(
   for (const tagged of collectItems(lesson, includeReference)) {
     const { item } = tagged;
     const meaning = item.meaning[locale];
-    const speech = item.speech ?? item.kana;
-    const hasKanji = Boolean(item.kanji && item.kanji !== item.kana);
+    const { kana, kanji, ruby } = vocabHeadwordParts(item);
+    const speech = item.speech ?? kana;
+    const hasKanji = Boolean(kanji && kanji !== kana);
     const save = {
       cardId: tagged.cardId,
       cardType: tagged.cardType,
@@ -173,14 +175,14 @@ export function buildVocabEntries(
 
     if (hasKanji) {
       entries.push({
-        surface: item.kanji!,
+        surface: kanji!,
         speech,
         meaning,
-        ruby: item.ruby,
+        ruby,
         ...save
       });
     } else {
-      entries.push({ surface: item.kana, speech, meaning, ...save });
+      entries.push({ surface: kana, speech, meaning, ...save });
     }
   }
 

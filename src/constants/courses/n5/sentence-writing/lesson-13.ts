@@ -3,54 +3,28 @@ import type { LessonSentenceWriting } from '@/types/course.ts';
 export const n5Lesson13SentenceWriting: LessonSentenceWriting = {
   grammar: [
     {
-      pattern: 'N が 欲しい',
-      patternRuby: [{ base: '欲', reading: 'ほ' }],
+      pattern: 'N が {欲|ほ}しい',
+
       items: [
         {
           prompt: { en: 'I want a spacious room.', vi: 'Tôi muốn phòng rộng.' },
-          jp: '広い 部屋が 欲しいです。',
-          ruby: [
-            { base: '広', reading: 'ひろ' },
-            { base: '部', reading: 'へ' },
-            { base: '屋', reading: 'や' },
-            { base: '欲', reading: 'ほ' }
-          ]
+          ja: '{広|ひろ}い {部|へ}{屋|や}が {欲|ほ}しいです。'
         },
         {
           prompt: { en: 'I do not want a cramped room.', vi: 'Tôi không muốn phòng chật.' },
-          jp: '狭い 部屋は 欲しくないです。',
-          ruby: [
-            { base: '狭', reading: 'せま' },
-            { base: '部', reading: 'へ' },
-            { base: '屋', reading: 'や' },
-            { base: '欲', reading: 'ほ' }
-          ]
+          ja: '{狭|せま}い {部|へ}{屋|や}は {欲|ほ}しくないです。'
         },
         {
           prompt: { en: 'I want a book on fine arts.', vi: 'Tôi muốn sách mỹ thuật.' },
-          jp: '美術の 本が 欲しいです。',
-          ruby: [
-            { base: '美', reading: 'び' },
-            { base: '術', reading: 'じゅつ' },
-            { base: '本', reading: 'ほん' },
-            { base: '欲', reading: 'ほ' }
-          ]
+          ja: '{美|び}{術|じゅつ}の {本|ほん}が {欲|ほ}しいです。'
         },
         {
           prompt: { en: 'What do you want?', vi: 'Bạn muốn gì?' },
-          jp: '何が 欲しいですか。',
-          ruby: [
-            { base: '何', reading: 'なに' },
-            { base: '欲', reading: 'ほ' }
-          ]
+          ja: '{何|なに}が {欲|ほ}しいですか。'
         },
         {
           prompt: { en: 'I want a new camera.', vi: 'Tôi muốn máy ảnh mới.' },
-          jp: '新しい カメラが 欲しいです。',
-          ruby: [
-            { base: '新', reading: 'あたら' },
-            { base: '欲', reading: 'ほ' }
-          ]
+          ja: '{新|あたら}しい カメラが {欲|ほ}しいです。'
         }
       ]
     },
@@ -62,169 +36,90 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting = {
             en: 'I want to hang out with friends this weekend.',
             vi: 'Cuối tuần tôi muốn đi chơi với bạn bè.'
           },
-          jp: '週末は 友達と 遊びたいです。',
-          ruby: [
-            { base: '週', reading: 'しゅう' },
-            { base: '末', reading: 'まつ' },
-            { base: '友', reading: 'とも' },
-            { base: '達', reading: 'だち' },
-            { base: '遊', reading: 'あそ' }
-          ]
+          ja: '{週|しゅう}{末|まつ}は {友|とも}{達|だち}と {遊|あそ}びたいです。'
         },
         {
           prompt: {
             en: 'It is hot. I want to swim in the sea.',
             vi: 'Nóng quá nhỉ. Tôi muốn bơi ở biển.'
           },
-          jp: '暑いですね。海で 泳ぎたいです。',
-          ruby: [
-            { base: '暑', reading: 'あつ' },
-            { base: '海', reading: 'うみ' },
-            { base: '泳', reading: 'およ' }
-          ]
+          ja: '{暑|あつ}いですね。{海|うみ}で {泳|およ}ぎたいです。'
         },
         {
           prompt: {
             en: 'I want to go to the airport tomorrow to meet a friend.',
             vi: 'Ngày mai tôi muốn ra sân bay đón một người bạn.'
           },
-          jp: 'あした 空港へ 友達を 迎えに 行きたいです。',
-          ruby: [
-            { base: '空', reading: 'くう' },
-            { base: '港', reading: 'こう' },
-            { base: '友', reading: 'とも' },
-            { base: '達', reading: 'だち' },
-            { base: '迎', reading: 'むか' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: 'あした {空|くう}{港|こう}へ {友|とも}{達|だち}を {迎|むか}えに {行|い}きたいです。'
         },
         {
           prompt: { en: 'When do you want to get married?', vi: 'Anh muốn kết hôn khi nào?' },
-          jp: 'いつ 結婚したいですか。',
-          ruby: [
-            { base: '結', reading: 'けっ' },
-            { base: '婚', reading: 'こん' }
-          ]
+          ja: 'いつ {結|けっ}{婚|こん}したいですか。'
         },
         {
           prompt: {
             en: 'I want to go shopping in Shinjuku.',
             vi: 'Tôi muốn đi mua sắm ở Shinjuku.'
           },
-          jp: '新宿で 買い物したいです。',
-          ruby: [
-            { base: '新', reading: 'しん' },
-            { base: '宿', reading: 'じゅく' },
-            { base: '買', reading: 'か' },
-            { base: '物', reading: 'もの' }
-          ]
+          ja: '{新|しん}{宿|じゅく}で {買|か}い{物|もの}したいです。'
         }
       ]
     },
     {
-      pattern: 'Place へ V / N に 行きます',
-      patternRuby: [{ base: '行', reading: 'い' }],
+      pattern: 'Place へ V / N に {行|い}きます',
+
       items: [
         {
           prompt: { en: 'I go to the pool to swim.', vi: 'Tôi đi đến bể bơi để bơi.' },
-          jp: 'プールへ 泳ぎに 行きます。',
-          ruby: [
-            { base: '泳', reading: 'およ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: 'プールへ {泳|およ}ぎに {行|い}きます。'
         },
         {
           prompt: { en: 'I go to the river to fish.', vi: 'Tôi đi đến sông để câu.' },
-          jp: '川へ 釣りに 行きます。',
-          ruby: [
-            { base: '川', reading: 'かわ' },
-            { base: '釣', reading: 'つ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{川|かわ}へ {釣|つ}りに {行|い}きます。'
         },
         {
           prompt: { en: 'I go skiing on the weekend.', vi: 'Cuối tuần tôi đi trượt tuyết.' },
-          jp: '週末 スキーに 行きます。',
-          ruby: [
-            { base: '週', reading: 'しゅう' },
-            { base: '末', reading: 'まつ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{週|しゅう}{末|まつ} スキーに {行|い}きます。'
         },
         {
           prompt: { en: 'At New Year I go to a shrine.', vi: 'Tết tôi đi đền.' },
-          jp: 'お正月に 神社へ 行きます。',
-          ruby: [
-            { base: '正', reading: 'しょう' },
-            { base: '月', reading: 'がつ' },
-            { base: '神', reading: 'じん' },
-            { base: '社', reading: 'じゃ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: 'お{正|しょう}{月|がつ}に {神|じん}{社|じゃ}へ {行|い}きます。'
         },
         {
           prompt: {
             en: "I go to the park for a walk around 3 o'clock.",
             vi: 'Khoảng 3 giờ tôi đi đến công viên dạo.'
           },
-          jp: '3時ごろ 公園へ 散歩に 行きます。',
-          ruby: [
-            { base: '時', reading: 'じ' },
-            { base: '公', reading: 'こう' },
-            { base: '園', reading: 'えん' },
-            { base: '散', reading: 'さん' },
-            { base: '歩', reading: 'ぽ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '3{時|じ}ごろ {公|こう}{園|えん}へ {散|さん}{歩|ぽ}に {行|い}きます。'
         }
       ]
     },
     {
-      pattern: 'どこか / 何か',
-      patternRuby: [{ base: '何', reading: 'なに' }],
+      pattern: 'どこか / {何|なに}か',
+
       items: [
         {
           prompt: { en: 'Shall we go somewhere?', vi: 'Chúng ta đi đâu đó nhé?' },
-          jp: 'どこかへ 行きませんか。',
-          ruby: [{ base: '行', reading: 'い' }]
+          ja: 'どこかへ {行|い}きませんか。'
         },
         {
           prompt: { en: 'I want to eat something.', vi: 'Tôi muốn ăn gì đó.' },
-          jp: '何か 食べたいです。',
-          ruby: [
-            { base: '何', reading: 'なに' },
-            { base: '食', reading: 'た' }
-          ]
+          ja: '{何|なに}か {食|た}べたいです。'
         },
         {
           prompt: { en: 'Do you want to drink something?', vi: 'Bạn muốn uống gì đó không?' },
-          jp: '何か 飲みたいですか。',
-          ruby: [
-            { base: '何', reading: 'なに' },
-            { base: '飲', reading: 'の' }
-          ]
+          ja: '{何|なに}か {飲|の}みたいですか。'
         },
         {
           prompt: {
             en: 'I will go somewhere this weekend.',
             vi: 'Cuối tuần này tôi sẽ đi đâu đó.'
           },
-          jp: '今週の 週末 どこかへ 行きます。',
-          ruby: [
-            { base: '今', reading: 'こん' },
-            { base: '週', reading: 'しゅう' },
-            { base: '週', reading: 'しゅう' },
-            { base: '末', reading: 'まつ' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: '{今|こん}{週|しゅう}の {週|しゅう}{末|まつ} どこかへ {行|い}きます。'
         },
         {
           prompt: { en: 'I want to buy something.', vi: 'Tôi muốn mua gì đó.' },
-          jp: '何か 買いたいです。',
-          ruby: [
-            { base: '何', reading: 'なに' },
-            { base: '買', reading: 'か' }
-          ]
+          ja: '{何|なに}か {買|か}いたいです。'
         }
       ]
     },
@@ -233,53 +128,26 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'Your order?', vi: 'Anh/Chị dùng món gì ạ?' },
-          jp: 'ご注文は 何ですか。',
-          ruby: [
-            { base: '注', reading: 'ちゅう' },
-            { base: '文', reading: 'もん' },
-            { base: '何', reading: 'なん' }
-          ]
+          ja: 'ご{注|ちゅう}{文|もん}は {何|なん}ですか。'
         },
         {
           prompt: { en: 'How is your family?', vi: 'Gia đình anh/chị thế nào?' },
-          jp: 'ご家族は 元気ですか。',
-          ruby: [
-            { base: '家', reading: 'か' },
-            { base: '族', reading: 'ぞく' },
-            { base: '元', reading: 'げん' },
-            { base: '気', reading: 'き' }
-          ]
+          ja: 'ご{家|か}{族|ぞく}は {元|げん}{気|き}ですか。'
         },
         {
           prompt: { en: 'How is your husband?', vi: 'Chồng chị thế nào?' },
-          jp: 'ご主人は お元気ですか。',
-          ruby: [
-            { base: '主', reading: 'しゅ' },
-            { base: '人', reading: 'じん' },
-            { base: '元', reading: 'げん' },
-            { base: '気', reading: 'き' }
-          ]
+          ja: 'ご{主|しゅ}{人|じん}は お{元|げん}{気|き}ですか。'
         },
         {
           prompt: { en: 'Where are you from?', vi: 'Anh quê ở đâu ạ?' },
-          jp: 'ご出身は どちらですか。',
-          ruby: [
-            { base: '出', reading: 'しゅっ' },
-            { base: '身', reading: 'しん' }
-          ]
+          ja: 'ご{出|しゅっ}{身|しん}は どちらですか。'
         },
         {
           prompt: {
             en: 'How many siblings do you have (polite)?',
             vi: 'Anh chị em nhà mình có mấy người?'
           },
-          jp: 'ご兄弟は 何人ですか。',
-          ruby: [
-            { base: '兄', reading: 'きょう' },
-            { base: '弟', reading: 'だい' },
-            { base: '何', reading: 'なん' },
-            { base: '人', reading: 'にん' }
-          ]
+          ja: 'ご{兄|きょう}{弟|だい}は {何|なん}{人|にん}ですか。'
         }
       ]
     }
@@ -290,68 +158,45 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting = {
         en: 'I get thirsty. (state: のどが かわきました)',
         vi: 'Khát. (trạng thái: のどが かわきました)'
       },
-      jp: 'のどが 渇きます。',
-      ruby: [{ base: '渇', reading: 'かわ' }]
+      ja: 'のどが {渇|かわ}きます。'
     },
     {
       prompt: {
         en: 'I get hungry. (state: おなかが すきました)',
         vi: 'Đói. (trạng thái: おなかが すきました)'
       },
-      jp: 'おなかが すきます。'
+      ja: 'おなかが すきます。'
     },
     {
       prompt: { en: "Let's do that.", vi: 'Nhất trí. / Hãy làm vậy đi.' },
-      jp: 'そう しましょう。'
+      ja: 'そう しましょう。'
     },
     {
       prompt: { en: 'Your order?', vi: 'Anh/Chị dùng món gì ạ?' },
-      jp: 'ご注文は？',
-      ruby: [
-        { base: '注', reading: 'ちゅう' },
-        { base: '文', reading: 'もん' }
-      ]
+      ja: 'ご{注|ちゅう}{文|もん}は？'
     },
     {
       prompt: { en: 'set meal', vi: 'cơm suất' },
-      jp: '定食',
-      ruby: [
-        { base: '定', reading: 'てい' },
-        { base: '食', reading: 'しょく' }
-      ]
+      ja: '{定|てい}{食|しょく}'
     },
     {
       prompt: { en: 'beef bowl', vi: 'cơm thịt bò (gyudon)' },
-      jp: '牛どん',
-      ruby: [{ base: '牛', reading: 'ぎゅう' }]
+      ja: '{牛|ぎゅう}どん'
     },
     {
       prompt: { en: 'Please wait a moment.', vi: 'Xin vui lòng đợi một chút.' },
-      jp: '少々 お待ちください。',
-      ruby: [
-        { base: '少', reading: 'しょう' },
-        { base: '々', reading: 'しょう' },
-        { base: '待', reading: 'ま' }
-      ]
+      ja: '{少|しょう}{々|しょう} お{待|ま}ちください。'
     },
     {
       prompt: {
         en: 'Polite form of です. (It is a set meal.)',
         vi: 'Cách nói lịch sự của です. (Đây là cơm suất.)'
       },
-      jp: '定食で ございます。',
-      ruby: [
-        { base: '定', reading: 'てい' },
-        { base: '食', reading: 'しょく' }
-      ]
+      ja: '{定|てい}{食|しょく}で ございます。'
     },
     {
       prompt: { en: 'separately', vi: 'riêng, riêng ra' },
-      jp: '別々に',
-      ruby: [
-        { base: '別', reading: 'べつ' },
-        { base: '々', reading: 'べつ' }
-      ]
+      ja: '{別|べつ}{々|べつ}に'
     }
   ]
 };

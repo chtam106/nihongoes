@@ -1,5 +1,6 @@
 'use client';
 
+import { vocabHeadwordParts } from '@/utils/ruby-text.ts';
 import { useMemo, useState } from 'react';
 import { useParams } from 'next/navigation';
 import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
@@ -43,7 +44,14 @@ type KanjiWritingProps = {
 
 function KanjiWriting({ level, lesson }: KanjiWritingProps) {
   const { locale, t } = useTranslation();
-  const words = useMemo(() => lessonKanjiWords(lesson), [lesson]);
+  const words = useMemo(
+    () =>
+      lessonKanjiWords(lesson).map((item) => ({
+        ...vocabHeadwordParts(item),
+        meaning: item.meaning
+      })),
+    [lesson]
+  );
   const [index, setIndex] = useState(0);
   const [showGuide, setShowGuide] = useState(true);
 

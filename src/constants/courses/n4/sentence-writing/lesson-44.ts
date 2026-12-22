@@ -10,83 +10,49 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting = {
             en: 'I drank too much last night, and my head hurts.',
             vi: 'Tối qua uống quá chén nên giờ đau đầu.'
           },
-          jp: 'ゆうべ 飲みすぎて、頭が 痛いです。',
-          ruby: [
-            { base: '飲', reading: 'の' },
-            { base: '頭', reading: 'あたま' },
-            { base: '痛', reading: 'いた' }
-          ]
+          ja: 'ゆうべ {飲|の}みすぎて、{頭|あたま}が {痛|いた}いです。'
         },
         {
           prompt: {
             en: 'I laughed so much that my stomach hurt.',
             vi: 'Cười nhiều quá đến đau cả bụng.'
           },
-          jp: '笑いすぎて、おなかが 痛く なりました。',
-          ruby: [
-            { base: '笑', reading: 'わら' },
-            { base: '痛', reading: 'いた' }
-          ]
+          ja: '{笑|わら}いすぎて、おなかが {痛|いた}く なりました。'
         },
         {
           prompt: {
             en: 'I slept too much on the weekend and actually felt more tired.',
             vi: 'Cuối tuần ngủ nhiều quá nên lại thấy mệt hơn.'
           },
-          jp: '週末に 寝すぎて、かえって 疲れました。',
-          ruby: [
-            { base: '週', reading: 'しゅう' },
-            { base: '末', reading: 'まつ' },
-            { base: '寝', reading: 'ね' },
-            { base: '疲', reading: 'つか' }
-          ]
+          ja: '{週|しゅう}{末|まつ}に {寝|ね}すぎて、かえって {疲|つか}れました。'
         },
         {
           prompt: {
             en: 'This coffee is too strong to drink.',
             vi: 'Cà phê này đặc quá, không uống được.'
           },
-          jp: 'この コーヒーは 濃すぎて 飲めません。',
-          ruby: [
-            { base: '濃', reading: 'こ' },
-            { base: '飲', reading: 'の' }
-          ]
+          ja: 'この コーヒーは {濃|こ}すぎて {飲|の}めません。'
         },
         {
           prompt: {
             en: 'This soup is a bit too bland, is it not?',
             vi: 'Món canh này hơi nhạt quá nhỉ.'
           },
-          jp: 'この スープは 少し 薄すぎますね。',
-          ruby: [
-            { base: '少', reading: 'すこ' },
-            { base: '薄', reading: 'うす' }
-          ]
+          ja: 'この スープは {少|すこ}し {薄|うす}すぎますね。'
         },
         {
           prompt: {
             en: 'This book is too thick to fit in my bag.',
             vi: 'Quyển sách này dày quá, không vừa cặp.'
           },
-          jp: 'この 本は 厚すぎて、かばんに 入りません。',
-          ruby: [
-            { base: '本', reading: 'ほん' },
-            { base: '厚', reading: 'あつ' },
-            { base: '入', reading: 'はい' }
-          ]
+          ja: 'この {本|ほん}は {厚|あつ}すぎて、かばんに {入|はい}りません。'
         },
         {
           prompt: {
             en: 'This room is too small to fit a bed.',
             vi: 'Phòng này chật quá, không kê được giường.'
           },
-          jp: 'この 部屋は 狭すぎて、ベッドが 置けません。',
-          ruby: [
-            { base: '部', reading: 'へ' },
-            { base: '屋', reading: 'や' },
-            { base: '狭', reading: 'せま' },
-            { base: '置', reading: 'お' }
-          ]
+          ja: 'この {部|へ}{屋|や}は {狭|せま}すぎて、ベッドが {置|お}けません。'
         }
       ]
     },
@@ -98,65 +64,35 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting = {
             en: 'This shirt is thin and dries quickly.',
             vi: 'Áo sơ mi này mỏng nên mau khô.'
           },
-          jp: 'この シャツは 薄くて 乾きやすいです。',
-          ruby: [
-            { base: '薄', reading: 'うす' },
-            { base: '乾', reading: 'かわ' }
-          ]
+          ja: 'この シャツは {薄|うす}くて {乾|かわ}きやすいです。'
         },
         {
           prompt: {
             en: 'The floor gets slippery on rainy days, so please be careful.',
             vi: 'Ngày mưa sàn dễ trơn, hãy cẩn thận.'
           },
-          jp: '雨の 日は 床が 滑りやすいですから、気を つけて ください。',
-          ruby: [
-            { base: '雨', reading: 'あめ' },
-            { base: '日', reading: 'ひ' },
-            { base: '床', reading: 'ゆか' },
-            { base: '滑', reading: 'すべ' },
-            { base: '気', reading: 'き' }
-          ]
+          ja: '{雨|あめ}の {日|ひ}は {床|ゆか}が {滑|すべ}りやすいですから、{気|き}を つけて ください。'
         },
         {
           prompt: {
             en: 'Accidents happen easily at this intersection.',
             vi: 'Ngã tư này dễ xảy ra tai nạn.'
           },
-          jp: 'この 交差点は 事故が 起きやすいです。',
-          ruby: [
-            { base: '交', reading: 'こう' },
-            { base: '差', reading: 'さ' },
-            { base: '点', reading: 'てん' },
-            { base: '事', reading: 'じ' },
-            { base: '故', reading: 'こ' },
-            { base: '起', reading: 'お' }
-          ]
+          ja: 'この {交|こう}{差|さ}{点|てん}は {事|じ}{故|こ}が {起|お}きやすいです。'
         },
         {
           prompt: {
             en: 'This pen is light and easy to write with.',
             vi: 'Cây bút này nhẹ nên dễ viết.'
           },
-          jp: 'この ペンは 軽くて 書きやすいです。',
-          ruby: [
-            { base: '軽', reading: 'かる' },
-            { base: '書', reading: 'か' }
-          ]
+          ja: 'この ペンは {軽|かる}くて {書|か}きやすいです。'
         },
         {
           prompt: {
             en: 'This map has large print and is easy to read.',
             vi: 'Tấm bản đồ này chữ to nên dễ xem.'
           },
-          jp: 'この 地図は 字が 大きくて 見やすいです。',
-          ruby: [
-            { base: '地', reading: 'ち' },
-            { base: '図', reading: 'ず' },
-            { base: '字', reading: 'じ' },
-            { base: '大', reading: 'おお' },
-            { base: '見', reading: 'み' }
-          ]
+          ja: 'この {地|ち}{図|ず}は {字|じ}が {大|おお}きくて {見|み}やすいです。'
         }
       ]
     },
@@ -168,50 +104,29 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting = {
             en: 'This coat does not get wet easily in the rain.',
             vi: 'Chiếc áo khoác này khó bị ướt khi mưa.'
           },
-          jp: 'この コートは 雨に ぬれにくいです。',
-          ruby: [{ base: '雨', reading: 'あめ' }]
+          ja: 'この コートは {雨|あめ}に ぬれにくいです。'
         },
         {
           prompt: { en: 'These scissors are hard to use.', vi: 'Cái kéo này khó dùng.' },
-          jp: 'この はさみは 使いにくいです。',
-          ruby: [{ base: '使', reading: 'つか' }]
+          ja: 'この はさみは {使|つか}いにくいです。'
         },
         {
           prompt: { en: 'Japanese names are hard to remember.', vi: 'Tên người Nhật khó nhớ.' },
-          jp: '日本人の 名前は 覚えにくいです。',
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '人', reading: 'じん' },
-            { base: '名', reading: 'な' },
-            { base: '前', reading: 'まえ' },
-            { base: '覚', reading: 'おぼ' }
-          ]
+          ja: '{日|に}{本|ほん}{人|じん}の {名|な}{前|まえ}は {覚|おぼ}えにくいです。'
         },
         {
           prompt: {
             en: 'This cup is hard to break, so it is safe.',
             vi: 'Cốc này khó vỡ nên an toàn.'
           },
-          jp: 'この コップは 割れにくくて、安全です。',
-          ruby: [
-            { base: '割', reading: 'わ' },
-            { base: '安', reading: 'あん' },
-            { base: '全', reading: 'ぜん' }
-          ]
+          ja: 'この コップは {割|わ}れにくくて、{安|あん}{全|ぜん}です。'
         },
         {
           prompt: {
             en: 'This road is hard to walk on, so it is dangerous.',
             vi: 'Đường này khó đi nên nguy hiểm.'
           },
-          jp: 'この 道は 歩きにくくて、危険です。',
-          ruby: [
-            { base: '道', reading: 'みち' },
-            { base: '歩', reading: 'ある' },
-            { base: '危', reading: 'き' },
-            { base: '険', reading: 'けん' }
-          ]
+          ja: 'この {道|みち}は {歩|ある}きにくくて、{危|き}{険|けん}です。'
         }
       ]
     },
@@ -223,58 +138,32 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting = {
             en: 'I made the room comfortable with the air conditioner.',
             vi: 'Tôi bật điều hòa cho phòng dễ chịu.'
           },
-          jp: 'エアコンで 部屋を 快適に しました。',
-          ruby: [
-            { base: '部', reading: 'へ' },
-            { base: '屋', reading: 'や' },
-            { base: '快', reading: 'かい' },
-            { base: '適', reading: 'てき' }
-          ]
+          ja: 'エアコンで {部|へ}{屋|や}を {快|かい}{適|てき}に しました。'
         },
         {
           prompt: {
             en: 'I will double the amount of side dishes.',
             vi: 'Tôi sẽ tăng lượng thức ăn lên gấp đôi.'
           },
-          jp: 'おかずの 量を 2倍に します。',
-          ruby: [
-            { base: '量', reading: 'りょう' },
-            { base: '倍', reading: 'ばい' }
-          ]
+          ja: 'おかずの {量|りょう}を 2{倍|ばい}に します。'
         },
         {
           prompt: {
             en: 'Please make the coffee a little weaker.',
             vi: 'Pha cà phê loãng hơn một chút giúp tôi.'
           },
-          jp: 'コーヒーを もう 少し 薄く して ください。',
-          ruby: [
-            { base: '少', reading: 'すこ' },
-            { base: '薄', reading: 'うす' }
-          ]
+          ja: 'コーヒーを もう {少|すこ}し {薄|うす}く して ください。'
         },
         {
           prompt: { en: 'Please turn the TV down.', vi: 'Hãy vặn nhỏ tiếng ti vi.' },
-          jp: 'テレビの 音を 小さく して ください。',
-          ruby: [
-            { base: '音', reading: 'おと' },
-            { base: '小', reading: 'ちい' }
-          ]
+          ja: 'テレビの {音|おと}を {小|ちい}さく して ください。'
         },
         {
           prompt: {
             en: 'Our baby is coming, so we made the room safe.',
             vi: 'Sắp có em bé nên chúng tôi đã làm cho căn phòng an toàn.'
           },
-          jp: '子どもが 生まれるので、部屋を 安全に しました。',
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '生', reading: 'う' },
-            { base: '部', reading: 'へ' },
-            { base: '屋', reading: 'や' },
-            { base: '安', reading: 'あん' },
-            { base: '全', reading: 'ぜん' }
-          ]
+          ja: '{子|こ}どもが {生|う}まれるので、{部|へ}{屋|や}を {安|あん}{全|ぜん}に しました。'
         }
       ]
     },
@@ -286,59 +175,32 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting = {
             en: 'I will take a single room.',
             vi: 'Tôi chọn phòng đơn.'
           },
-          jp: '部屋は シングルに します。',
-          ruby: [
-            { base: '部', reading: 'へ' },
-            { base: '屋', reading: 'や' }
-          ]
+          ja: '{部|へ}{屋|や}は シングルに します。'
         },
         {
           prompt: {
             en: 'I will take a twin room.',
             vi: 'Tôi chọn phòng đôi.'
           },
-          jp: '部屋は ツインに します。',
-          ruby: [
-            { base: '部', reading: 'へ' },
-            { base: '屋', reading: 'や' }
-          ]
+          ja: '{部|へ}{屋|や}は ツインに します。'
         },
         {
           prompt: { en: 'I will have coffee to drink.', vi: 'Đồ uống thì tôi chọn cà phê.' },
-          jp: '飲み物は コーヒーに します。',
-          ruby: [
-            { base: '飲', reading: 'の' },
-            { base: '物', reading: 'もの' }
-          ]
+          ja: '{飲|の}み{物|もの}は コーヒーに します。'
         },
         {
           prompt: {
             en: 'We will hold the wedding on a lucky day.',
             vi: 'Đám cưới sẽ tổ chức vào ngày tốt.'
           },
-          jp: '結婚式は 縁起の いい 日に します。',
-          ruby: [
-            { base: '結', reading: 'けっ' },
-            { base: '婚', reading: 'こん' },
-            { base: '式', reading: 'しき' },
-            { base: '縁', reading: 'えん' },
-            { base: '起', reading: 'ぎ' },
-            { base: '日', reading: 'ひ' }
-          ]
+          ja: '{結|けっ}{婚|こん}{式|しき}は {縁|えん}{起|ぎ}の いい {日|ひ}に します。'
         },
         {
           prompt: {
             en: 'Then let us make the meeting Friday.',
             vi: 'Vậy thì họp vào thứ Sáu nhé.'
           },
-          jp: 'じゃ、会議は 金曜日に しましょう。',
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '金', reading: 'きん' },
-            { base: '曜', reading: 'よう' },
-            { base: '日', reading: 'び' }
-          ]
+          ja: 'じゃ、{会|かい}{議|ぎ}は {金|きん}{曜|よう}{日|び}に しましょう。'
         }
       ]
     }
@@ -349,63 +211,56 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting = {
         en: 'What would you like to have done?',
         vi: 'Chị muốn làm gì?'
       },
-      jp: 'どう なさいますか。'
+      ja: 'どう なさいますか。'
     },
     {
       prompt: {
         en: 'A haircut.',
         vi: 'Cắt tóc.'
       },
-      jp: 'カットをお願いします。',
-      ruby: [{ base: '願', reading: 'ねが' }]
+      ja: 'カットをお{願|ねが}いします。'
     },
     {
       prompt: {
         en: 'Please shampoo my hair.',
         vi: 'Xin gội đầu giúp.'
       },
-      jp: 'シャンプーを お願いします。',
-      ruby: [{ base: '願', reading: 'ねが' }]
+      ja: 'シャンプーを お{願|ねが}いします。'
     },
     {
       prompt: {
         en: 'How would you like it done?',
         vi: 'Chị muốn cắt như thế nào?'
       },
-      jp: 'どういう ふうに なさいますか。'
+      ja: 'どういう ふうに なさいますか。'
     },
     {
       prompt: {
         en: 'Please make it short.',
         vi: 'Xin cắt ngắn.'
       },
-      jp: 'ショートに してください。'
+      ja: 'ショートに してください。'
     },
     {
       prompt: {
         en: 'Please make it like this photo.',
         vi: 'Xin cắt như tấm ảnh này.'
       },
-      jp: 'この 写真みたいに して ください。',
-      ruby: [
-        { base: '写', reading: 'しゃ' },
-        { base: '真', reading: 'しん' }
-      ]
+      ja: 'この {写|しゃ}{真|しん}みたいに して ください。'
     },
     {
       prompt: {
         en: 'Is this alright?',
         vi: 'Như thế này được chưa ạ?'
       },
-      jp: 'これで よろしいでしょうか。'
+      ja: 'これで よろしいでしょうか。'
     },
     {
       prompt: {
         en: 'Thank you, we are finished.',
         vi: 'Xong rồi ạ, cảm ơn chị.'
       },
-      jp: '［どうも］ お疲れさまでした。',
-      ruby: [{ base: '疲', reading: 'つか' }]
+      ja: '［どうも］ お{疲|つか}れさまでした。'
     }
   ]
 };

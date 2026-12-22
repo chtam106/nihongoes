@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { VocabItem } from '@/types/course.ts';
+import type { FlashcardItem } from '@/constants/flashcards/catalog.ts';
 import {
   VOCAB_PRINT_CELLS,
   VOCAB_PRINT_COLS,
@@ -7,10 +7,9 @@ import {
   mirrorVocabPrintRows
 } from './vocab-print-layout.ts';
 
-function word(kana: string): VocabItem {
+function word(kana: string): FlashcardItem {
   return {
     kana,
-    romaji: kana,
     partOfSpeech: 'noun',
     meaning: { en: `${kana}-en`, vi: `${kana}-vi` }
   };

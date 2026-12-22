@@ -10,7 +10,8 @@ import { SpeakableTableText } from '@/components/speakable-table-text';
 import type { Locale } from '@/i18n/translations.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 import { VocabHeadword } from '@/components/vocab-headword';
-import { renderJapaneseText } from '@/utils/japanese-text.tsx';
+import { renderRubyText } from '@/utils/japanese-text.tsx';
+import { rubyPlain, vocabHeadwordParts } from '@/utils/ruby-text.ts';
 import { WORD_CARD_JA_FONT_SIZE } from '@/theme/word-card.ts';
 
 type ReferenceTableCellProps = {
@@ -27,7 +28,7 @@ function ReferenceTableCell({ cell, locale, speak }: ReferenceTableCellProps) {
         lang="ja"
         sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE, overflowWrap: 'break-word' }}
       >
-        {renderJapaneseText(cell.jp, cell.ruby)}
+        {renderRubyText(cell.ja)}
       </Typography>
       {cell.meaning && (
         <Typography variant="body2" sx={{ mt: 0.25, overflowWrap: 'break-word' }}>
@@ -38,7 +39,9 @@ function ReferenceTableCell({ cell, locale, speak }: ReferenceTableCellProps) {
   );
 
   if (speak) {
-    return <SpeakableTableText text={cell.speech ?? cell.jp}>{content}</SpeakableTableText>;
+    return (
+      <SpeakableTableText text={cell.speech ?? rubyPlain(cell.ja)}>{content}</SpeakableTableText>
+    );
   }
 
   return content;
@@ -53,13 +56,13 @@ function ReferenceTableLanguages({ cells, locale }: ReferenceTableLanguagesProps
   return (
     <Stack spacing={0.75}>
       {cells.map((cell, index) => (
-        <SpeakableTableText key={index} text={cell.speech ?? cell.jp}>
+        <SpeakableTableText key={index} text={cell.speech ?? rubyPlain(cell.ja)}>
           <Typography
             variant="body1"
             lang="ja"
             sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE, overflowWrap: 'break-word' }}
           >
-            {renderJapaneseText(cell.jp, cell.ruby)}
+            {renderRubyText(cell.ja)}
           </Typography>
           {cell.meaning && (
             <Typography variant="body2" sx={{ mt: 0.25, overflowWrap: 'break-word' }}>
@@ -98,19 +101,23 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
               gap: 1.5
             }}
           >
-            {block.items.map((item, index) => (
-              <SpeakableSurface
-                key={`ref-vocab-${index}-${item.kana}`}
-                text={item.speech ?? item.kana}
-                sx={{ p: 1.5, display: 'flex', flexDirection: 'column' }}
-              >
-                <VocabHeadword item={item} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
-                <Typography variant="body2" sx={{ mt: 0.5 }}>
-                  {item.meaning[locale]}
-                </Typography>
-                <WordKanjiGlossList word={item.kanji} />
-              </SpeakableSurface>
-            ))}
+            {block.items.map((item, index) => {
+              const headword = vocabHeadwordParts(item);
+
+              return (
+                <SpeakableSurface
+                  key={`ref-vocab-${index}-${headword.kana}`}
+                  text={item.speech ?? headword.kana}
+                  sx={{ p: 1.5, display: 'flex', flexDirection: 'column' }}
+                >
+                  <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
+                  <Typography variant="body2" sx={{ mt: 0.5 }}>
+                    {item.meaning[locale]}
+                  </Typography>
+                  <WordKanjiGlossList word={headword.kanji} />
+                </SpeakableSurface>
+              );
+            })}
           </Box>
           {block.notes?.map((note, index) => (
             <HintText key={index} sx={{ display: 'block' }}>
@@ -147,7 +154,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
       {block.kind === 'list' &&
         (() => {
           const phraseOnlyRows =
-            block.rows.length > 0 && block.rows.every((row) => Boolean(row.jp && !row.number));
+            block.rows.length > 0 && block.rows.every((row) => Boolean(row.ja && !row.number));
           // Phrases with a culture note are long: half a row on PC, the full row on a phone.
           const phraseRowsWithNotes = phraseOnlyRows && block.rows.some((row) => row.note);
           const gridTemplateColumns = phraseRowsWithNotes
@@ -169,7 +176,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
                         lang="ja"
                         sx={{ fontWeight: 600, color: 'text.primary' }}
                       >
-                        {renderJapaneseText(block.introTerm.jp, block.introTerm.ruby)}
+                        {renderRubyText(block.introTerm.ja)}
                       </Box>
                       {': '}
                     </>
@@ -185,20 +192,20 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
                 }}
               >
                 {block.rows.map((row, index) => {
-                  const isPhraseRow = Boolean(row.jp && !row.number);
+                  const isPhraseRow = Boolean(row.ja && !row.number);
                   const isStackedRow =
                     (block.layout === 'stacked' || block.layout === 'stacked-2col') &&
                     Boolean(row.number);
 
                   if (isPhraseRow) {
                     return (
-                      <SpeakableSurface key={index} text={row.jp!} sx={{ p: 1.5 }}>
+                      <SpeakableSurface key={index} text={rubyPlain(row.ja!)} sx={{ p: 1.5 }}>
                         <Typography
                           variant="body1"
                           lang="ja"
                           sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE }}
                         >
-                          {renderJapaneseText(row.jp!, row.ruby)}
+                          {renderRubyText(row.ja!)}
                         </Typography>
                         <Typography variant="body2" sx={{ mt: 0.5, fontWeight: 500 }}>
                           {row.meaning[locale]}
@@ -232,11 +239,11 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
                             }}
                           >
                             <Box component="span" lang="ja">
-                              {renderJapaneseText(row.number!, row.numberRuby)}
+                              {renderRubyText(row.number!)}
                             </Box>
-                            {row.jp && (
+                            {row.ja && (
                               <Box component="span" lang="ja">
-                                {renderJapaneseText(row.jp, row.ruby)}
+                                {renderRubyText(row.ja)}
                               </Box>
                             )}
                           </Typography>
@@ -269,16 +276,16 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
                               variant="body1"
                               sx={{ fontWeight: 700, fontVariantNumeric: 'tabular-nums' }}
                             >
-                              {row.number}
+                              {rubyPlain(row.number)}
                             </Typography>
                           )}
-                          {row.jp && (
+                          {row.ja && (
                             <Typography
                               variant="body1"
                               lang="ja"
                               sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE }}
                             >
-                              {renderJapaneseText(row.jp, row.ruby)}
+                              {renderRubyText(row.ja)}
                             </Typography>
                           )}
                           <Typography
@@ -325,7 +332,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
               lang="ja"
               sx={{ fontWeight: 500, fontSize: WORD_CARD_JA_FONT_SIZE, whiteSpace: 'pre-line' }}
             >
-              {renderJapaneseText(block.sample.jp, block.sample.ruby)}
+              {renderRubyText(block.sample.ja)}
             </Typography>
           </Paper>
           <Box
@@ -347,7 +354,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
                   {part.label[locale]}
                 </Typography>
                 <Typography variant="body1" lang="ja">
-                  {renderJapaneseText(part.text, part.ruby)}
+                  {renderRubyText(part.ja)}
                 </Typography>
               </Box>
             ))}

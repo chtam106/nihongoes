@@ -1,3 +1,4 @@
+import { rubyPlain, rubySegments } from '@/utils/ruby-text.ts';
 import type { ReactNode } from 'react';
 import { Stack, Typography } from '@mui/material';
 import {
@@ -9,7 +10,7 @@ import type { ConversationLine, ConversationSpeaker } from '@/constants/courses/
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { playingLineSx } from '@/components/dialogue-play-button';
 import { conversationVoices, type DialogueVoiceOrder } from '@/constants/voicevox.ts';
-import { renderJapaneseText } from '@/utils/japanese-text.tsx';
+import { renderRubyText } from '@/utils/japanese-text.tsx';
 
 export type ConversationTurn = {
   speakerId: string;
@@ -83,19 +84,19 @@ function ConversationLineRow({
   voice,
   playing
 }: ConversationLineRowProps) {
-  const hasRuby = Boolean(line.ruby?.length);
+  const hasRuby = Boolean(rubySegments(line.ja));
 
   return (
     <DialogueLineLayout
       icon={icon}
       japanese={
         <SpeakableSurface
-          text={line.jp}
+          text={rubyPlain(line.ja)}
           voice={voice}
           sx={[speakableSurfaceSx, playing && playingLineSx]}
         >
           <Typography variant="body1" lang="ja" sx={dialogueJapaneseTypographySx(hasRuby)}>
-            {renderJapaneseText(line.jp, line.ruby)}
+            {renderRubyText(line.ja)}
           </Typography>
         </SpeakableSurface>
       }
@@ -129,7 +130,7 @@ export function ConversationTurnGroup({
     <Stack spacing={1}>
       {turn.lines.map((line, index) => (
         <ConversationLineRow
-          key={`${line.jp}-${index}`}
+          key={`${line.ja}-${index}`}
           line={line}
           locale={locale}
           showTranslation={showTranslation}
@@ -140,7 +141,7 @@ export function ConversationTurnGroup({
               <SpeakerIconColumn
                 color={turn.color}
                 label={turn.speakerName}
-                hasRuby={Boolean(line.ruby?.length)}
+                hasRuby={Boolean(rubySegments(line.ja))}
               />
             ) : (
               <SpeakerIconSpacer />

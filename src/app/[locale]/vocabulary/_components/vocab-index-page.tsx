@@ -28,6 +28,7 @@ import { SaveCardProvider } from '@/features/flashcards/save-card-gesture.tsx';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { useVocabIndexPreferences } from './use-vocab-index-preferences.ts';
 import { VocabPrintSheets } from './vocab-print-sheets.tsx';
+import { matchesRomaji, romajiKeys, romajiQuery } from './romaji-search.ts';
 
 type VocabIndexPageProps = {
   defaults: readonly DefaultCollection[];
@@ -36,6 +37,18 @@ type VocabIndexPageProps = {
 };
 
 /** Lowercase, without Vietnamese tone marks, so "truong" finds "trường". */
+/** Each word's romaji spellings, worked out once per kana. */
+const romajiKeysByKana = new Map<string, string[]>();
+
+function cachedRomajiKeys(kana: string): string[] {
+  let keys = romajiKeysByKana.get(kana);
+  if (!keys) {
+    keys = romajiKeys(kana);
+    romajiKeysByKana.set(kana, keys);
+  }
+  return keys;
+}
+
 function searchKey(text: string) {
   return text
     .normalize('NFD')
@@ -58,19 +71,17 @@ export function VocabIndexPage({ defaults, kanjiGlosses }: VocabIndexPageProps) 
   const { prefs, setRange } = useVocabIndexPreferences(lessonNumbers);
   const [query, setQuery] = useState('');
   const needle = searchKey(query.trim());
-  // Search kana, kanji, romaji and both meanings, inside the From/To range.
+  const romajiNeedle = romajiQuery(query);
+  // Search kana, kanji, romaji (spelled from the kana) and both meanings, inside the From/To range.
   const visibleCards = allFlashcards().filter(
     (card) =>
       card.lessonNumber >= prefs.from &&
       card.lessonNumber <= prefs.to &&
       (!needle ||
-        [
-          card.item.kana,
-          card.item.kanji ?? '',
-          card.item.romaji,
-          card.item.meaning.vi,
-          card.item.meaning.en
-        ].some((text) => searchKey(text).includes(needle)))
+        [card.item.kana, card.item.kanji ?? '', card.item.meaning.vi, card.item.meaning.en].some(
+          (text) => searchKey(text).includes(needle)
+        ) ||
+        matchesRomaji(cachedRomajiKeys(card.item.kana), romajiNeedle))
   );
   const visibleItems = visibleCards.map((card) => card.item);
   const visibleCount = visibleItems.length;

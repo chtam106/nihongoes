@@ -1,4 +1,4 @@
-import type { Bilingual, GrammarExample, RubySegment } from '@/types/course.ts';
+import type { Bilingual, GrammarExample, RubyText } from '@/types/course.ts';
 
 export type ReferenceArticle = {
   id: string;
@@ -16,8 +16,7 @@ export type ReferenceArticleSubsection = {
 };
 
 export type ReferenceTableCell = {
-  jp?: string;
-  ruby?: RubySegment[];
+  ja?: RubyText;
   meaning?: Bilingual;
   speech?: string;
   text?: Bilingual;
