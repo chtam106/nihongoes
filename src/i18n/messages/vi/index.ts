@@ -1,4 +1,5 @@
 import type { TranslationTree } from '@/types/i18n.ts';
+import { account } from './account.ts';
 import { common } from './common.ts';
 import { credits } from './credits.ts';
 import { errorBoundary } from './error-boundary.ts';
@@ -22,6 +23,7 @@ import { listening } from './listening.ts';
 
 /** Vietnamese messages, composed from one file per namespace (page/feature). */
 export const viMessages = {
+  account,
   common,
   credits,
   errorBoundary,

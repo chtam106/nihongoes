@@ -21,7 +21,7 @@ export const seo = {
   },
   privacy: {
     title: 'Quyền riêng tư',
-    description: 'Nihongoes dùng Google Drive để lưu collection flashcard như thế nào.'
+    description: 'Nihongoes lưu gì khi bạn đăng nhập để đồng bộ, và dùng dữ liệu đó thế nào.'
   },
   review: {
     title: 'Ôn tập hằng ngày',
@@ -52,10 +52,6 @@ export const seo = {
   reviewGrammar: {
     title: 'Ôn ngữ pháp',
     description: 'Nhớ lại các mẫu ngữ pháp đến hạn hôm nay qua câu ví dụ.'
-  },
-  flashcardDrive: {
-    title: 'Đồng bộ',
-    description: 'Kết nối Google Drive và đồng bộ collection flashcard đang lưu trên thiết bị.'
   },
   kanji: {
     title: 'Học Kanji thông dụng (Jōyō) từng bước',

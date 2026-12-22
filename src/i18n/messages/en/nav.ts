@@ -10,7 +10,6 @@ export const nav = {
   mainNavigation: 'Main navigation',
   lastPage: 'Restore previous session',
   pages: {
-    sync: 'Sync',
     romaji: 'Romaji quiz',
     character: 'Pick the kana',
     scriptPair: 'Hiragana and katakana pairs',

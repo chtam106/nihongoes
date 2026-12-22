@@ -604,7 +604,7 @@ function wasGradedOn(card: ReviewCard, day: number) {
  * (`pulledOn`) use up part of today's pool, so changing the size after a finished
  * round adds nothing today; a pulled card itself always stays today. A page with
  * size 0 (no limit) puts every card a pool moved back on its own day, so a limit set
- * on another device (synced through Drive) does not hold here.
+ * on another device (synced through the account) does not hold here.
  */
 export function packPools(
   store: ReviewStore,

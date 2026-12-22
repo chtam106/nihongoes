@@ -35,7 +35,7 @@ export function useReviewPoolSizes() {
 /**
  * Spaced-repetition state for every flashcard, kept in localStorage. Every
  * read and write goes through `packPools`, so each review page sees at most
- * one daily pool due today, also right after a Drive sync wrote the store.
+ * one daily pool due today, also right after an account sync wrote the store.
  */
 export function useFlashcardReviews() {
   const [savedStore, setSavedStore] = usePersistentState(

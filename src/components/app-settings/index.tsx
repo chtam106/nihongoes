@@ -18,6 +18,7 @@ import {
   Tooltip,
   Typography
 } from '@mui/material';
+import { LanguageSwitcher } from '@/components/language-switcher';
 import { DialogueVoiceOrderDialog, VOICE_SAMPLE_TEXT } from '@/components/dialogue-voice-order';
 import {
   READING_VOICE_GENDER,
@@ -148,6 +149,9 @@ export function AppSettings() {
               {t('settings.resetDefaults')}
             </Button>
           </Stack>
+
+          <LanguageSwitcher />
+          <Divider />
 
           <Stack spacing={0.5} sx={{ alignItems: 'flex-start', width: '100%' }}>
             <FormControlLabel

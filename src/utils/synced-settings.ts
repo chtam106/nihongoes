@@ -1,7 +1,7 @@
 import { storageKey } from '@/constants/site.ts';
 
 /**
- * Settings that travel in the Google Drive file next to the flashcards: the
+ * Settings that travel with the account next to the flashcards: the
  * header settings, the flashcard and review choices, and each exercise's saved
  * options. Page state like the last page and the current lessons stays per
  * browser.

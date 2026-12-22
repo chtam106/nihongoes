@@ -3,7 +3,6 @@
 import { useEffect, useMemo, useState, type SyntheticEvent } from 'react';
 import { useSearchParams } from 'next/navigation';
 import AddOutlined from '@mui/icons-material/AddOutlined';
-import SyncOutlined from '@mui/icons-material/SyncOutlined';
 import DeleteOutlined from '@mui/icons-material/DeleteOutlined';
 import EditOutlined from '@mui/icons-material/EditOutlined';
 import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
@@ -42,7 +41,6 @@ import {
   type FlashcardCollection
 } from '@/constants/flashcards/collections.ts';
 import { groupDefaultCollections } from '@/constants/flashcards/default-collection-groups.ts';
-import { routes } from '@/constants/routes.ts';
 import {
   FlashcardDefaultsProvider,
   useFlashcardDefaults
@@ -382,16 +380,6 @@ function FlashcardsView() {
         >
           <Heading component="h1">{t('flashcards.title')}</Heading>
           <Stack direction="row" spacing={1} sx={{ alignItems: 'center', ml: 'auto' }}>
-            <Tooltip title={t('flashcards.driveSync')}>
-              <IconButton
-                component={RouterLink}
-                to={routes.flashcardDrive}
-                color="primary"
-                aria-label={t('flashcards.driveSync')}
-              >
-                <SyncOutlined />
-              </IconButton>
-            </Tooltip>
             <Tooltip title={t('flashcards.newCollection')}>
               <IconButton
                 color="primary"

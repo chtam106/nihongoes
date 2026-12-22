@@ -6,6 +6,7 @@ import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 import { Menu } from '@/components/menu';
 import { ScrollManager } from '@/components/scroll-manager';
+import { AccountSyncRunner } from '@/features/account-sync/account-sync-runner.tsx';
 import { DailyReviewPrompt } from '@/features/flashcards/daily-review-prompt.tsx';
 import { GrammarCardSync } from '@/features/flashcards/grammar-card-sync.tsx';
 import { ReviewToast } from '@/features/flashcards/review-toast.tsx';
@@ -37,6 +38,7 @@ function AppLayout({ children }: AppLayoutProps) {
   return (
     <Box sx={{ display: 'flex', minHeight: '100svh', '@media print': { minHeight: 'auto' } }}>
       <ScrollManager />
+      <AccountSyncRunner />
       <DailyReviewPrompt />
       <GrammarCardSync />
       <ReviewToast />

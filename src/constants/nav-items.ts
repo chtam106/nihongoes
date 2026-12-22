@@ -5,7 +5,6 @@ import QuizOutlinedIcon from '@mui/icons-material/QuizOutlined';
 import HistoryEduOutlinedIcon from '@mui/icons-material/HistoryEduOutlined';
 import BrushOutlinedIcon from '@mui/icons-material/BrushOutlined';
 import MenuBookOutlinedIcon from '@mui/icons-material/MenuBookOutlined';
-import CloudSyncOutlinedIcon from '@mui/icons-material/CloudSyncOutlined';
 import StyleOutlinedIcon from '@mui/icons-material/StyleOutlined';
 import EventRepeatOutlinedIcon from '@mui/icons-material/EventRepeatOutlined';
 import ReplayOutlinedIcon from '@mui/icons-material/ReplayOutlined';
@@ -195,12 +194,6 @@ export const navGroups: NavGroup[] = [
     label: { en: 'Flashcards', vi: 'Flashcards' },
     path: routes.flashcards,
     icon: StyleOutlinedIcon,
-    children: []
-  },
-  {
-    label: { en: 'Sync', vi: 'Đồng bộ' },
-    path: routes.flashcardDrive,
-    icon: CloudSyncOutlinedIcon,
     children: []
   }
 ];
