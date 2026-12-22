@@ -11,6 +11,7 @@
  *   pnpm voicevox:audio --kinds grammar,dialogue   (vocab, grammar, dialogue, conversation, reference)
  *   pnpm voicevox:audio --level kanji:grade-1 --from 1 --to 7   (a kanji track: readings + example words)
  *   pnpm voicevox:audio --level mock        (the JLPT mock tests' listening: one clip per tape line, fixed voices)
+ *   pnpm voicevox:audio --level listening   (the listening exercises: one clip per line, fixed voices, mora timings)
  *   pnpm voicevox:audio --voice 13          (the male reading voice: every card but dialogue lines)
  *   pnpm voicevox:audio --list-speakers
  *   pnpm voicevox:audio --samples           (one sentence per character; --all-styles for every style)
@@ -37,6 +38,8 @@ import { COURSE_LEVELS, getCourse, isCourseLevel } from '@/constants/courses';
 import { kanjiTracks } from '@/constants/kanji/tracks';
 import { MOCK_LEVELS, MOCK_TESTS } from '@/constants/mock-tests';
 import { mockTestClips } from '@/constants/mock-tests/tape';
+import { LISTENING_EXERCISES, LISTENING_LEVELS, listeningLineVoice } from '@/constants/listening';
+import { moraTimings, type MoraQuery, type MoraTime } from '@/utils/kana-timing';
 import {
   DIALOGUE_VOICE_POOL,
   conversationVoices,
@@ -66,7 +69,8 @@ const CARD_KINDS = [
   'reference',
   'kanji',
   'example',
-  'mock'
+  'mock',
+  'listening'
 ] as const;
 
 /**
@@ -430,9 +434,44 @@ function collectMockCards(): Card[] {
   );
 }
 
+/**
+ * The listening exercises (`--level listening`): one clip per line in its speaker's fixed voice.
+ * Each line's mora timings go to `src/constants/listening/timings.json` so the transcript can mark
+ * the character being read.
+ */
+function collectListeningCards(): Card[] {
+  return LISTENING_LEVELS.flatMap((level) =>
+    LISTENING_EXERCISES[level].flatMap((exercise) =>
+      exercise.lines.map((line, index) =>
+        sentenceCard(
+          `listening:${level}:${exercise.id}:${index + 1}`,
+          'listening',
+          0,
+          { ja: line.ja, meaning: line.translation },
+          listeningLineVoice(exercise, line)
+        )
+      )
+    )
+  );
+}
+
+/** Kinds whose lines keep their own fixed voice: never remade in a learner's reading voice. */
+function keepsOwnVoice(kind: CardKind): boolean {
+  return kind === 'dialogue' || kind === 'conversation' || kind === 'mock' || kind === 'listening';
+}
+
+const TIMINGS_PATH = join(
+  dirname(fileURLToPath(import.meta.url)),
+  '../src/constants/listening/timings.json'
+);
+
 function collectCards(level: string, from: number, to: number, kinds: Set<CardKind>): Card[] {
   if (level === 'mock') {
     return kinds.has('mock') ? collectMockCards() : [];
+  }
+
+  if (level === 'listening') {
+    return kinds.has('listening') ? collectListeningCards() : [];
   }
 
   if (level.startsWith('kanji:')) {
@@ -795,17 +834,15 @@ function listExpectedPaths() {
   const levels = [
     ...COURSE_LEVELS.map((level) => `${level}`),
     ...kanjiTracks.map((track) => `kanji:${track.slug}`),
-    'mock'
+    'mock',
+    'listening'
   ];
   const readingVoices = [...new Set(Object.values(READING_VOICES))];
   const paths = new Set<string>();
 
   for (const level of levels) {
     for (const card of collectCards(level, 1, Number.MAX_SAFE_INTEGER, kinds)) {
-      const voices =
-        card.kind === 'dialogue' || card.kind === 'conversation' || card.kind === 'mock'
-          ? [card.voice]
-          : [card.voice, ...readingVoices];
+      const voices = keepsOwnVoice(card.kind) ? [card.voice] : [card.voice, ...readingVoices];
 
       for (const voice of voices) {
         paths.add(voicevoxAudioPath(card.siteText, voice));
@@ -816,6 +853,24 @@ function listExpectedPaths() {
   mkdirSync(outDir, { recursive: true });
   writeFileSync(join(outDir, 'expected-paths.json'), JSON.stringify([...paths].sort()));
   console.log(`${paths.size} clips the site can play (${levels.join(', ')})`);
+}
+
+/**
+ * Mora timings of every listening line, from the same audio query its clip was made from (`spoken`,
+ * the katakana copy when the reading check fell back to it), keyed by clip path.
+ */
+async function writeListeningTimings(entries: ManifestEntry[], speed: number) {
+  const timings: Record<string, MoraTime[]> = {};
+
+  for (const entry of entries) {
+    const query = await audioQuery(entry.spoken, entry.voice);
+
+    query.speedScale = speed;
+    timings[entry.file.slice('audio/'.length)] = moraTimings(query as unknown as MoraQuery);
+  }
+
+  writeFileSync(TIMINGS_PATH, `${JSON.stringify(timings)}\n`);
+  console.log(`Mora timings of ${entries.length} lines in src/constants/listening/timings.json`);
 }
 
 async function main() {
@@ -856,11 +911,7 @@ async function main() {
   // The reading voice the learner picks in settings: dialogue lines keep their speaker's voice.
   const voiced =
     readingVoice > 0
-      ? allCards.map((card) =>
-          card.kind === 'dialogue' || card.kind === 'conversation' || card.kind === 'mock'
-            ? card
-            : { ...card, voice: readingVoice }
-        )
+      ? allCards.map((card) => (keepsOwnVoice(card.kind) ? card : { ...card, voice: readingVoice }))
       : allCards;
   const cards = limit > 0 ? voiced.slice(0, limit) : voiced;
 
@@ -993,6 +1044,10 @@ async function main() {
     cache[cacheKey] = { spoken, engineReading };
     writeCache(cache);
     console.log(`${card.id}\t${spoken}${engineReading ? `\t(engine read ${reading})` : ''}`);
+  }
+
+  if (level === 'listening') {
+    await writeListeningTimings(entries, speed);
   }
 
   const runName = `${level.replace(':', '-')}-${from}-${to}${readingVoice > 0 ? `-v${readingVoice}` : ''}${limit > 0 ? `-first${limit}` : ''}-${[...kinds].join('-')}-x${speed}`;

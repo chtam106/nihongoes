@@ -85,6 +85,11 @@ export const seo = {
         'Fill in は, が, を, に, で, へ and other N5 particles, with a short note on each answer.'
     }
   },
+  listening: {
+    title: 'Japanese listening practice',
+    description:
+      'Japanese listening exercises by JLPT level: monologues, dialogues, phone calls and directions, with questions and a transcript that marks each character as it is read.'
+  },
   mockTest: {
     title: 'JLPT mock tests',
     description:

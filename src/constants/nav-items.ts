@@ -10,6 +10,7 @@ import StyleOutlinedIcon from '@mui/icons-material/StyleOutlined';
 import EventRepeatOutlinedIcon from '@mui/icons-material/EventRepeatOutlined';
 import ReplayOutlinedIcon from '@mui/icons-material/ReplayOutlined';
 import AssignmentOutlinedIcon from '@mui/icons-material/AssignmentOutlined';
+import HeadphonesOutlinedIcon from '@mui/icons-material/HeadphonesOutlined';
 import type { ComponentType } from 'react';
 import type { SvgIconProps } from '@mui/material';
 import {
@@ -30,6 +31,7 @@ import {
 } from '@/constants/kanji/index.ts';
 import { routes } from '@/constants/routes.ts';
 import { MOCK_TEST_PATH } from '@/constants/mock-tests/paths.ts';
+import { LISTENING_PATH } from '@/constants/listening/paths.ts';
 
 export type NavItem = {
   labelKey?: 'nav.hiragana' | 'nav.katakana' | 'nav.combined' | 'nav.exercise';
@@ -147,6 +149,12 @@ export const navGroups: NavGroup[] = [
   },
   kanjiGroup,
   ...courseGroups,
+  {
+    label: { en: 'Listening practice', vi: 'Luyện nghe' },
+    path: LISTENING_PATH,
+    icon: HeadphonesOutlinedIcon,
+    children: []
+  },
   {
     label: { en: 'JLPT mock tests', vi: 'Thi thử JLPT' },
     path: MOCK_TEST_PATH,

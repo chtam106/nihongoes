@@ -86,6 +86,11 @@ export const seo = {
         'Điền は, が, を, に, で, へ và các trợ từ N5 khác, có giải thích ngắn cho từng câu.'
     }
   },
+  listening: {
+    title: 'Luyện nghe tiếng Nhật',
+    description:
+      'Bài nghe tiếng Nhật theo cấp JLPT: độc thoại, hội thoại, gọi điện, hỏi đường, có câu hỏi và lời thoại đánh dấu từng chữ đang đọc.'
+  },
   mockTest: {
     title: 'Thi thử JLPT',
     description:

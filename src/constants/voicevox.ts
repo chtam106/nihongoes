@@ -171,7 +171,13 @@ export const VOICEVOX_CREDIT_NAMES = [
   '麒ヶ島宗麟',
   // The JLPT mock tests' listening tape (MOCK_TEST_VOICES).
   '九州そら',
-  '雀松朱司'
+  '雀松朱司',
+  // The listening exercises' characters (each one's fixed voice, src/constants/listening).
+  '白上虎太郎',
+  '東北イタコ',
+  '四国めたん',
+  '東北ずん子',
+  'ちび式じい'
 ];
 
 export const VOICEVOX_SITE_URL = 'https://voicevox.hiroshiba.jp/';
