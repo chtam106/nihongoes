@@ -12,9 +12,9 @@ export function mockQuestionAnchor(questionId: string): string {
   return `mock-question-${questionId}`;
 }
 
-/** `もんだい１`, with a full-width number like the paper. */
+/** `問１`: a short label for a mondai, with a full-width number like the paper (per the user's choice). */
 function mondaiLabel(number: number): string {
-  return `もんだい${String(number).replace(/\d/g, (digit) => String.fromCharCode(0xff10 + Number(digit)))}`;
+  return `問${String(number).replace(/\d/g, (digit) => String.fromCharCode(0xff10 + Number(digit)))}`;
 }
 
 type QuestionNavigatorProps = {
@@ -25,7 +25,7 @@ type QuestionNavigatorProps = {
 /**
  * Every question of the paper as a numbered circle, filled once it has an answer; a click scrolls
  * to that question (per the user's choice). Evenly spaced; grouped by mondai with a label only
- * where the numbers start again in each one (listening). One row that scrolls sideways, so the bottom bar stays short.
+ * where the numbers start again in each one (listening). Wraps to as many rows as it needs: every circle shows, never a scroll.
  */
 export function QuestionNavigator({ section, answers }: QuestionNavigatorProps) {
   const { t } = useTranslation();
@@ -44,20 +44,27 @@ export function QuestionNavigator({ section, answers }: QuestionNavigatorProps) 
       component="nav"
       aria-label={t('mockTest.questionList')}
       sx={{
-        flexBasis: '100%',
-        display: 'flex',
+        order: 0,
+        flexBasis: { xs: '100%', sm: 0 },
+        flexGrow: 1,
+        minWidth: 0,
+        // No circles on a phone (per the user's choice): the bar keeps only the time and submit.
+        display: { xs: 'none', sm: 'flex' },
+        flexWrap: 'wrap',
         alignItems: 'center',
         // Even spacing between every circle; only listening, whose numbers start again in each
-        // mondai, sets its groups apart (behind their もんだいN label).
+        // mondai, sets its groups apart (behind their 問N label).
         columnGap: restarts ? 2 : 0.5,
-        overflowX: 'auto',
+        // The listening groups spread across the row (per the user's choice).
+        justifyContent: restarts ? 'space-between' : 'flex-start',
+        rowGap: 0.5,
         py: 0.5
       }}
     >
       {section.mondai.map((mondai, mondaiIndex) => (
         <Box
           key={mondai.id}
-          sx={{ display: 'flex', alignItems: 'center', gap: 0.5, flexShrink: 0 }}
+          sx={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 0.5 }}
         >
           {restarts && (
             <Typography

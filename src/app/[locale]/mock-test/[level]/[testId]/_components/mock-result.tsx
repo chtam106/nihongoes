@@ -49,7 +49,7 @@ export function MockResult({ test, rule, answers, onRetake }: MockResultProps) {
           sx={{ fontSize: '2.5rem', fontWeight: 700, fontVariantNumeric: 'tabular-nums' }}
         >
           {score.total}
-          <Box component="span" sx={{ color: 'text.secondary', fontSize: '1.5rem' }}>
+          <Box component="span" sx={{ color: 'text.secondary' }}>
             {' '}
             / {score.max}
           </Box>
@@ -85,7 +85,7 @@ export function MockResult({ test, rule, answers, onRetake }: MockResultProps) {
                 sx={{ fontSize: '1.5rem', fontWeight: 700, fontVariantNumeric: 'tabular-nums' }}
               >
                 {part.score}
-                <Box component="span" sx={{ color: 'text.secondary', fontSize: '1.125rem' }}>
+                <Box component="span" sx={{ color: 'text.secondary' }}>
                   {' '}
                   / {part.max}
                 </Box>

@@ -61,11 +61,8 @@ export const mockTest = {
     'The listening paper is read aloud in the site voices, so turn on your speakers or headphones.',
   sectionProgress: 'Paper {number} / {total}',
   timeLeft: 'Time left',
-  answered: 'Answered {done} / {total}',
   submitSection: 'Hand in this paper',
   submitConfirmTitle: 'Hand in this paper?',
-  submitConfirmUnanswered:
-    '{count, plural, one {# question is} other {# questions are}} still unanswered. Once handed in, you cannot come back to this paper.',
   submitConfirmAll: 'Once handed in, you cannot come back to this paper.',
   submitCancel: 'Keep going',
   submitConfirm: 'Hand it in',
