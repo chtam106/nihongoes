@@ -9,7 +9,8 @@ export function UserPreferencesDocument() {
 
   useEffect(() => {
     document.documentElement.dataset.showFurigana = preferences.showFurigana ? 'true' : 'false';
-  }, [preferences.showFurigana]);
+    document.documentElement.dataset.colorFurigana = preferences.colorFurigana ? 'true' : 'false';
+  }, [preferences.showFurigana, preferences.colorFurigana]);
 
   return null;
 }

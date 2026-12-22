@@ -25,6 +25,22 @@ export const N5_LISTENING: ListeningExercise[] = [
       },
       {
         speakerId: 'lee',
+        ja: '{日|に}{本|ほん}に {来|き}て、まだ {三|さん}か{月|げつ}です。',
+        translation: {
+          en: 'I came to Japan only three months ago.',
+          vi: 'Tôi mới sang Nhật được ba tháng.'
+        }
+      },
+      {
+        speakerId: 'lee',
+        ja: '{国|くに}には {父|ちち}と {母|はは}と いもうとが います。',
+        translation: {
+          en: 'Back home I have my father, my mother and a younger sister.',
+          vi: 'Ở quê nhà tôi có bố, mẹ và một em gái.'
+        }
+      },
+      {
+        speakerId: 'lee',
         ja: '{今|いま}、{東|とう}{京|きょう}の {日|に}{本|ほん}{語|ご}{学|がっ}{校|こう}で {日|に}{本|ほん}{語|ご}を べんきょうして います。',
         translation: {
           en: 'I am now studying Japanese at a Japanese language school in Tokyo.',
@@ -33,10 +49,34 @@ export const N5_LISTENING: ListeningExercise[] = [
       },
       {
         speakerId: 'lee',
+        ja: 'わたしの アパートは {学|がっ}{校|こう}から {近|ちか}いですから、{毎|まい}{朝|あさ} じてんしゃで {行|い}きます。',
+        translation: {
+          en: 'My apartment is close to the school, so I go there by bicycle every morning.',
+          vi: 'Căn hộ của tôi gần trường nên sáng nào tôi cũng đạp xe đi học.'
+        }
+      },
+      {
+        speakerId: 'lee',
         ja: '{学|がっ}{校|こう}は {毎|まい}{日|にち} {九|く}{時|じ}から {三|さん}{時|じ}までです。',
         translation: {
           en: 'School is from nine to three every day.',
           vi: 'Ngày nào trường cũng học từ 9 giờ đến 3 giờ.'
+        }
+      },
+      {
+        speakerId: 'lee',
+        ja: '{月|げつ}{曜|よう}{日|び}と {水|すい}{曜|よう}{日|び}は、{学|がっ}{校|こう}の あとで コンビニの アルバイトを して います。',
+        translation: {
+          en: 'On Mondays and Wednesdays I work part-time at a convenience store after school.',
+          vi: 'Thứ Hai và thứ Tư, sau giờ học tôi làm thêm ở một cửa hàng tiện lợi.'
+        }
+      },
+      {
+        speakerId: 'lee',
+        ja: 'アルバイトは {四|よ}{時|じ}から {八|はち}{時|じ}までです。すこし たいへんですが、たのしいです。',
+        translation: {
+          en: 'The job is from four to eight. It is a little hard, but it is fun.',
+          vi: 'Giờ làm thêm từ 4 giờ đến 8 giờ. Hơi vất vả một chút nhưng vui.'
         }
       },
       {
@@ -57,10 +97,26 @@ export const N5_LISTENING: ListeningExercise[] = [
       },
       {
         speakerId: 'lee',
+        ja: '{先|せん}{週|しゅう}、{友|とも}だちと すしを {作|つく}りましたが、あまり おいしくなかったです。',
+        translation: {
+          en: 'Last week I made sushi with friends, but it was not very good.',
+          vi: 'Tuần trước tôi làm sushi với bạn bè nhưng không ngon lắm.'
+        }
+      },
+      {
+        speakerId: 'lee',
         ja: 'らいねん、{日|に}{本|ほん}の {大|だい}{学|がく}に {入|はい}りたいです。',
         translation: {
           en: 'Next year I want to enter a Japanese university.',
           vi: 'Năm sau tôi muốn vào một trường đại học ở Nhật.'
+        }
+      },
+      {
+        speakerId: 'lee',
+        ja: '{大|だい}{学|がく}では コンピューターの べんきょうを したいです。',
+        translation: {
+          en: 'At university I want to study computers.',
+          vi: 'Lên đại học tôi muốn học về máy tính.'
         }
       },
       {
@@ -76,33 +132,50 @@ export const N5_LISTENING: ListeningExercise[] = [
       {
         id: 'self-introduction-1',
         prompt: 'リーさんの {学|がっ}{校|こう}は {何|なん}{時|じ}に おわりますか。',
+        choices: ['{九|く}{時|じ}', '{三|さん}{時|じ}', '{四|よ}{時|じ}', '{八|はち}{時|じ}'],
+        answer: 1
+      },
+      {
+        id: 'self-introduction-2',
+        prompt: 'リーさんは {何|なん}で {学|がっ}{校|こう}へ {行|い}きますか。',
         choices: [
-          '{九|く}{時|じ}',
-          '{十|じゅう}{二|に}{時|じ}',
-          '{三|さん}{時|じ}',
-          '{四|よ}{時|じ}'
+          '{歩|ある}いて {行|い}きます。',
+          'バスで {行|い}きます。',
+          'じてんしゃで {行|い}きます。',
+          '{電|でん}{車|しゃ}で {行|い}きます。'
         ],
         answer: 2
       },
       {
-        id: 'self-introduction-2',
-        prompt: 'リーさんは {土|ど}{曜|よう}{日|び}に よく {何|なに}を しますか。',
+        id: 'self-introduction-3',
+        prompt: 'リーさんは {何|なん}{曜|よう}{日|び}に アルバイトを しますか。',
         choices: [
-          '{日|に}{本|ほん}の りょうりを {作|つく}ります。',
-          '{大|だい}{学|がく}で べんきょうします。',
-          '{友|とも}だちと {日|に}{本|ほん}{語|ご}を {話|はな}します。',
-          '{中|ちゅう}{国|ごく}の りょうりを {作|つく}ります。'
+          '{月|げつ}{曜|よう}{日|び}と {木|もく}{曜|よう}{日|び}',
+          '{火|か}{曜|よう}{日|び}と {水|すい}{曜|よう}{日|び}',
+          '{土|ど}{曜|よう}{日|び}と {日|にち}{曜|よう}{日|び}',
+          '{月|げつ}{曜|よう}{日|び}と {水|すい}{曜|よう}{日|び}'
         ],
         answer: 3
       },
       {
-        id: 'self-introduction-3',
+        id: 'self-introduction-4',
+        prompt: 'リーさんは {土|ど}{曜|よう}{日|び}に よく {何|なに}を しますか。',
+        choices: [
+          '{日|に}{本|ほん}の りょうりを {作|つく}ります。',
+          'コンビニで アルバイトを します。',
+          '{中|ちゅう}{国|ごく}の りょうりを {作|つく}ります。',
+          '{友|とも}だちと すしを {食|た}べに {行|い}きます。'
+        ],
+        answer: 2
+      },
+      {
+        id: 'self-introduction-5',
         prompt: 'リーさんは らいねん {何|なに}を したいですか。',
         choices: [
           '{日|に}{本|ほん}の {大|だい}{学|がく}に {入|はい}りたいです。',
           '{中|ちゅう}{国|ごく}へ {帰|かえ}りたいです。',
           'りょうりの {学|がっ}{校|こう}に {入|はい}りたいです。',
-          '{日|に}{本|ほん}{語|ご}を おしえたいです。'
+          'コンピューターの {会|かい}{社|しゃ}で はたらきたいです。'
         ],
         answer: 0
       }
@@ -144,10 +217,42 @@ export const N5_LISTENING: ListeningExercise[] = [
       },
       {
         speakerId: 'teacher',
+        ja: '{山|やま}の {下|した}まで バスで {一|いち}{時|じ}{間|かん}ぐらい かかります。',
+        translation: {
+          en: 'It takes about an hour by bus to the foot of the mountain.',
+          vi: 'Đi xe buýt đến chân núi mất khoảng một tiếng.'
+        }
+      },
+      {
+        speakerId: 'teacher',
+        ja: 'それから、みんなで {二|に}{時|じ}{間|かん}ぐらい {歩|ある}いて、{山|やま}の {上|うえ}まで {行|い}きます。',
+        translation: {
+          en: 'Then we will all walk for about two hours to the top of the mountain.',
+          vi: 'Sau đó cả lớp sẽ đi bộ khoảng hai tiếng lên đến đỉnh núi.'
+        }
+      },
+      {
+        speakerId: 'teacher',
+        ja: '{山|やま}の {上|うえ}で、{十|じゅう}{二|に}{時|じ}ごろ おべんとうを {食|た}べます。',
+        translation: {
+          en: 'We will eat our packed lunch at the top at around twelve.',
+          vi: 'Khoảng 12 giờ cả lớp sẽ ăn cơm hộp trên đỉnh núi.'
+        }
+      },
+      {
+        speakerId: 'teacher',
         ja: 'おべんとうと {水|みず}を もって {来|き}て ください。',
         translation: {
           en: 'Please bring a packed lunch and water.',
           vi: 'Các em mang theo cơm hộp và nước uống.'
+        }
+      },
+      {
+        speakerId: 'teacher',
+        ja: 'おかしも すこし もって {来|き}て いいですよ。でも、ゲームは もって {来|こ}ないで ください。',
+        translation: {
+          en: 'You may bring a few sweets too. But please do not bring games.',
+          vi: 'Các em có thể mang theo một ít bánh kẹo. Nhưng đừng mang máy chơi game.'
         }
       },
       {
@@ -160,10 +265,26 @@ export const N5_LISTENING: ListeningExercise[] = [
       },
       {
         speakerId: 'teacher',
+        ja: '{学|がっ}{校|こう}には {四|よ}{時|じ}ごろ {帰|かえ}ります。',
+        translation: {
+          en: 'We will be back at school at around four.',
+          vi: 'Khoảng 4 giờ cả lớp sẽ về đến trường.'
+        }
+      },
+      {
+        speakerId: 'teacher',
         ja: '{雨|あめ}の ときは、{山|やま}へ {行|い}きません。{学|がっ}{校|こう}で えいがを {見|み}ます。',
         translation: {
           en: 'If it rains, we will not go to the mountains. We will watch a film at school.',
           vi: 'Nếu trời mưa thì không đi núi nữa. Cả lớp sẽ xem phim ở trường.'
+        }
+      },
+      {
+        speakerId: 'teacher',
+        ja: '{行|い}くか どうかは、あしたの {朝|あさ} {七|しち}{時|じ}に メールで しらせます。',
+        translation: {
+          en: 'I will let you know by email at seven tomorrow morning whether we are going.',
+          vi: 'Có đi hay không, 7 giờ sáng mai cô sẽ báo cho các em qua email.'
         }
       },
       {
@@ -189,7 +310,7 @@ export const N5_LISTENING: ListeningExercise[] = [
         prompt:
           'あした {学|がく}{生|せい}は {何|なん}{時|じ}に {学|がっ}{校|こう}に {来|き}ますか。',
         choices: [
-          '{八|はち}{時|じ}',
+          '{七|しち}{時|じ}',
           '{八|はち}{時|じ}{半|はん}',
           '{九|く}{時|じ}',
           '{九|く}{時|じ}{半|はん}'
@@ -198,17 +319,34 @@ export const N5_LISTENING: ListeningExercise[] = [
       },
       {
         id: 'class-notice-2',
+        prompt: '{山|やま}の {上|うえ}で {何|なん}{時|じ}ごろ おべんとうを {食|た}べますか。',
+        choices: [
+          '{十|じゅう}{時|じ}ごろ',
+          '{十|じゅう}{一|いち}{時|じ}ごろ',
+          '{十|じゅう}{二|に}{時|じ}ごろ',
+          '{四|よ}{時|じ}ごろ'
+        ],
+        answer: 2
+      },
+      {
+        id: 'class-notice-3',
         prompt: 'あした {何|なに}を もって {行|い}きますか。',
         choices: [
           'おべんとうと {水|みず}',
           'おべんとうと {水|みず}と セーター',
-          '{水|みず}と セーター',
+          '{水|みず}と セーターと ゲーム',
           'おべんとうと えいがの きっぷ'
         ],
         answer: 1
       },
       {
-        id: 'class-notice-3',
+        id: 'class-notice-4',
+        prompt: 'あした {何|なに}を もって {行|い}きませんか。',
+        choices: ['おかし', 'セーター', 'ゲーム', '{水|みず}'],
+        answer: 2
+      },
+      {
+        id: 'class-notice-5',
         prompt: '{雨|あめ}の ときは どう しますか。',
         choices: [
           '{学|がっ}{校|こう}を {休|やす}みます。',
@@ -282,15 +420,78 @@ export const N5_LISTENING: ListeningExercise[] = [
       },
       {
         speakerId: 'anna',
-        ja: 'じゃあ、あおいのを ください。',
-        translation: { en: 'Then the blue ones, please.', vi: 'Vậy cho tôi đôi màu xanh.' }
+        ja: 'じゃあ、あおいのを はいて みても いいですか。',
+        translation: {
+          en: 'Then may I try on the blue ones?',
+          vi: 'Vậy tôi đi thử đôi màu xanh được không ạ?'
+        }
       },
       {
         speakerId: 'clerk',
-        ja: 'はい。{五|ご}{千|せん}{円|えん}です。ありがとうございます。',
+        ja: 'はい、どうぞ。サイズは いくつですか。',
         translation: {
-          en: 'Certainly. That is 5,000 yen. Thank you.',
-          vi: 'Vâng. Của quý khách 5.000 yên. Cảm ơn quý khách.'
+          en: 'Of course. What size are you?',
+          vi: 'Vâng, mời quý khách. Quý khách đi cỡ bao nhiêu ạ?'
+        }
+      },
+      {
+        speakerId: 'anna',
+        ja: '{二|に}{十|じゅう}{四|よん}です。',
+        translation: { en: 'Twenty-four.', vi: 'Cỡ 24 ạ.' }
+      },
+      {
+        speakerId: 'anna',
+        ja: 'うーん、ちょっと {小|ちい}さいですね。{二|に}{十|じゅう}{五|ご}は ありますか。',
+        translation: {
+          en: 'Hmm, they are a little small. Do you have a twenty-five?',
+          vi: 'Ừm, hơi chật một chút. Có cỡ 25 không ạ?'
+        }
+      },
+      {
+        speakerId: 'clerk',
+        ja: 'はい、ありますよ。どうぞ。',
+        translation: { en: 'Yes, we do. Here you are.', vi: 'Vâng, có ạ. Mời quý khách.' }
+      },
+      {
+        speakerId: 'anna',
+        ja: 'あ、これは ちょうど いいです。これを ください。それから、この くつしたも ください。',
+        translation: {
+          en: 'Oh, these fit just right. I will take them. And these socks too, please.',
+          vi: 'À, đôi này vừa khít. Cho tôi đôi này. Cho tôi cả đôi tất này nữa.'
+        }
+      },
+      {
+        speakerId: 'clerk',
+        ja: 'くつしたは {三|さん}{百|びゃく}{円|えん}です。ぜんぶで {五|ご}{千|せん}{三|さん}{百|びゃく}{円|えん}です。',
+        translation: {
+          en: 'The socks are 300 yen. That is 5,300 yen altogether.',
+          vi: 'Đôi tất 300 yên ạ. Tất cả là 5.300 yên.'
+        }
+      },
+      {
+        speakerId: 'anna',
+        ja: 'カードで いいですか。',
+        translation: { en: 'Can I pay by card?', vi: 'Tôi trả bằng thẻ được không ạ?' }
+      },
+      {
+        speakerId: 'clerk',
+        ja: 'すみません、カードは つかえません。',
+        translation: {
+          en: 'Sorry, we do not take cards.',
+          vi: 'Xin lỗi, cửa hàng không nhận thẻ ạ.'
+        }
+      },
+      {
+        speakerId: 'anna',
+        ja: 'そうですか。じゃあ、げんきんで はらいます。',
+        translation: { en: 'I see. Then I will pay in cash.', vi: 'Vậy à. Thế tôi trả tiền mặt.' }
+      },
+      {
+        speakerId: 'clerk',
+        ja: 'ありがとうございます。また どうぞ。',
+        translation: {
+          en: 'Thank you. Please come again.',
+          vi: 'Cảm ơn quý khách. Hẹn gặp lại quý khách.'
         }
       }
     ],
@@ -314,6 +515,28 @@ export const N5_LISTENING: ListeningExercise[] = [
           '{高|たか}かったから',
           '{小|ちい}さかったから',
           '{店|みせ}に なかったから'
+        ],
+        answer: 1
+      },
+      {
+        id: 'shopping-3',
+        prompt: 'アンナさんが {買|か}った くつの サイズは いくつですか。',
+        choices: [
+          '{二|に}{十|じゅう}{三|さん}',
+          '{二|に}{十|じゅう}{四|よん}',
+          '{二|に}{十|じゅう}{五|ご}',
+          '{二|に}{十|じゅう}{六|ろく}'
+        ],
+        answer: 2
+      },
+      {
+        id: 'shopping-4',
+        prompt: 'アンナさんは ぜんぶで いくら はらいましたか。',
+        choices: [
+          '{五|ご}{千|せん}{円|えん}',
+          '{五|ご}{千|せん}{三|さん}{百|びゃく}{円|えん}',
+          '{八|はっ}{千|せん}{円|えん}',
+          '{八|はっ}{千|せん}{三|さん}{百|びゃく}{円|えん}'
         ],
         answer: 1
       }
@@ -392,10 +615,76 @@ export const N5_LISTENING: ListeningExercise[] = [
       },
       {
         speakerId: 'tanaka',
-        ja: 'わかりました。じゃあ、あした {一|いち}{時|じ}{半|はん}に {東|ひがし}{口|ぐち}で。',
+        ja: 'あ、{東|ひがし}{口|ぐち}は {今|いま} こうじを して いますから、ちょっと わかりにくいですよ。{西|にし}{口|ぐち}は どうですか。',
         translation: {
-          en: 'Got it. Then tomorrow at half past one at the east exit.',
-          vi: 'Tôi hiểu rồi. Vậy 1 giờ rưỡi mai gặp ở cửa đông nhé.'
+          en: 'Oh, there is construction work at the east exit now, so it is a bit hard to find each other. How about the west exit?',
+          vi: 'À, cửa đông đang sửa chữa nên hơi khó tìm nhau. Cửa tây thì sao?'
+        }
+      },
+      {
+        speakerId: 'yamashita',
+        ja: 'そうですか。じゃあ、{西|にし}{口|ぐち}に しましょう。',
+        translation: {
+          en: "I see. Then let's make it the west exit.",
+          vi: 'Vậy à. Thế mình gặp ở cửa tây nhé.'
+        }
+      },
+      {
+        speakerId: 'yamashita',
+        ja: 'それから、きっぷは もう {買|か}いましたか。',
+        translation: {
+          en: 'Also, have you bought the tickets yet?',
+          vi: 'Còn nữa, cậu mua vé chưa?'
+        }
+      },
+      {
+        speakerId: 'tanaka',
+        ja: 'いいえ、まだです。わたしが インターネットで ふたりの きっぷを {買|か}って おきます。',
+        translation: {
+          en: 'No, not yet. I will buy tickets for both of us online.',
+          vi: 'Chưa, tôi chưa mua. Để tôi mua vé cho cả hai trên mạng.'
+        }
+      },
+      {
+        speakerId: 'yamashita',
+        ja: 'ありがとうございます。いくらですか。',
+        translation: { en: 'Thank you. How much are they?', vi: 'Cảm ơn nhé. Vé bao nhiêu tiền?' }
+      },
+      {
+        speakerId: 'tanaka',
+        ja: 'ひとり {千|せん}{八|はっ}{百|ぴゃく}{円|えん}です。',
+        translation: { en: '1,800 yen each.', vi: 'Mỗi người 1.800 yên.' }
+      },
+      {
+        speakerId: 'yamashita',
+        ja: 'じゃあ、あした お{金|かね}を わたしますね。',
+        translation: {
+          en: 'Then I will give you the money tomorrow.',
+          vi: 'Vậy mai tôi đưa tiền cho cậu nhé.'
+        }
+      },
+      {
+        speakerId: 'tanaka',
+        ja: 'えいがの あとで、いっしょに ばんごはんを {食|た}べませんか。',
+        translation: {
+          en: 'Shall we have dinner together after the film?',
+          vi: 'Xem phim xong mình đi ăn tối cùng nhau không?'
+        }
+      },
+      {
+        speakerId: 'yamashita',
+        ja: 'いいですね。{駅|えき}の {近|ちか}くに おいしい ラーメンやが ありますよ。',
+        translation: {
+          en: 'Sounds good. There is a good ramen shop near the station.',
+          vi: 'Hay đấy. Gần nhà ga có một quán mì ramen ngon lắm.'
+        }
+      },
+      {
+        speakerId: 'tanaka',
+        ja: 'じゃあ、あした {一|いち}{時|じ}{半|はん}に {西|にし}{口|ぐち}で。',
+        translation: {
+          en: 'Then tomorrow at half past one at the west exit.',
+          vi: 'Vậy 1 giờ rưỡi mai gặp ở cửa tây nhé.'
         }
       },
       {
@@ -423,9 +712,9 @@ export const N5_LISTENING: ListeningExercise[] = [
           '{駅|えき}の {東|ひがし}{口|ぐち}',
           '{駅|えき}の {西|にし}{口|ぐち}',
           'えいがかんの {前|まえ}',
-          'アルバイトの {店|みせ}'
+          'ラーメンやの {前|まえ}'
         ],
-        answer: 0
+        answer: 1
       },
       {
         id: 'phone-call-3',
@@ -433,10 +722,32 @@ export const N5_LISTENING: ListeningExercise[] = [
         choices: [
           'えいがが {二|に}{時|じ}からだから',
           '{午|ご}{前|ぜん}に アルバイトが あるから',
-          '{駅|えき}が {遠|とお}いから',
+          '{駅|えき}が こうじを して いるから',
           '{田|た}{中|なか}さんが いそがしいから'
         ],
         answer: 1
+      },
+      {
+        id: 'phone-call-4',
+        prompt: 'きっぷは だれが {買|か}いますか。',
+        choices: [
+          '{田|た}{中|なか}さんが {買|か}います。',
+          '{山|やま}{下|した}さんが {買|か}います。',
+          'ふたりで えいがかんで {買|か}います。',
+          'まだ きめて いません。'
+        ],
+        answer: 0
+      },
+      {
+        id: 'phone-call-5',
+        prompt: 'ふたりは えいがの あとで {何|なに}を しますか。',
+        choices: [
+          'べつの えいがを {見|み}ます。',
+          'うちで ばんごはんを {作|つく}ります。',
+          'ラーメンやで ばんごはんを {食|た}べます。',
+          'アルバイトに {行|い}きます。'
+        ],
+        answer: 2
       }
     ]
   },
@@ -479,6 +790,14 @@ export const N5_LISTENING: ListeningExercise[] = [
       },
       {
         speakerId: 'grandpa',
+        ja: '{二|ふた}つ{目|め}の かどには {花|はな}やが ありますから、すぐ わかりますよ。',
+        translation: {
+          en: 'There is a flower shop on the second corner, so you will spot it at once.',
+          vi: 'Ở góc phố thứ hai có một tiệm hoa nên cháu sẽ nhận ra ngay.'
+        }
+      },
+      {
+        speakerId: 'grandpa',
         ja: 'すこし {行|い}くと、{左|ひだり}に {大|おお}きい スーパーが あります。ゆうびんきょくは その となりです。',
         translation: {
           en: 'A little further on there is a big supermarket on the left. The post office is next to it.',
@@ -503,8 +822,53 @@ export const N5_LISTENING: ListeningExercise[] = [
       },
       {
         speakerId: 'john',
+        ja: 'ゆうびんきょくは {何|なん}{時|じ}まで やって いますか。',
+        translation: {
+          en: 'Until what time is the post office open?',
+          vi: 'Bưu điện mở cửa đến mấy giờ ạ?'
+        }
+      },
+      {
+        speakerId: 'grandpa',
+        ja: '{五|ご}{時|じ}までですよ。{今|いま} {四|よ}{時|じ}{半|はん}ですから、いそいだ ほうが いいですね。',
+        translation: {
+          en: 'Until five. It is half past four now, so you had better hurry.',
+          vi: 'Đến 5 giờ đấy. Bây giờ là 4 giờ rưỡi rồi nên cháu đi nhanh lên thì hơn.'
+        }
+      },
+      {
+        speakerId: 'john',
+        ja: 'あ、それから、この {近|ちか}くに ぎんこうも ありますか。',
+        translation: {
+          en: 'Oh, and is there a bank near here too?',
+          vi: 'À, còn nữa, gần đây có ngân hàng không ạ?'
+        }
+      },
+      {
+        speakerId: 'grandpa',
+        ja: 'ぎんこうは {駅|えき}の {前|まえ}に ありますが、{三|さん}{時|じ}までですから、きょうは もう しまって いますよ。',
+        translation: {
+          en: 'There is a bank in front of the station, but it is open until three, so it is already closed today.',
+          vi: 'Ngân hàng ở trước nhà ga, nhưng chỉ mở đến 3 giờ nên hôm nay đóng cửa rồi.'
+        }
+      },
+      {
+        speakerId: 'john',
+        ja: 'そうですか。じゃあ、ぎんこうは あした {行|い}きます。',
+        translation: {
+          en: 'I see. Then I will go to the bank tomorrow.',
+          vi: 'Vậy ạ. Thế mai cháu sẽ đi ngân hàng.'
+        }
+      },
+      {
+        speakerId: 'john',
         ja: 'どうも ありがとうございました。',
         translation: { en: 'Thank you very much.', vi: 'Cháu cảm ơn ông nhiều ạ.' }
+      },
+      {
+        speakerId: 'grandpa',
+        ja: 'いいえ。{気|き}を つけて。',
+        translation: { en: 'Not at all. Take care.', vi: 'Không có gì. Đi cẩn thận nhé.' }
       }
     ],
     questions: [
@@ -512,8 +876,8 @@ export const N5_LISTENING: ListeningExercise[] = [
         id: 'directions-1',
         prompt: 'ゆうびんきょくは どこに ありますか。',
         choices: [
-          '{一|ひと}つ{目|め}の かどの {右|みぎ}',
-          '{駅|えき}の となり',
+          '{花|はな}やの となり',
+          '{駅|えき}の {前|まえ}',
           'スーパーの {前|まえ}',
           'スーパーの となり'
         ],
@@ -540,6 +904,28 @@ export const N5_LISTENING: ListeningExercise[] = [
           '{歩|ある}いて {十|じゅう}{五|ご}{分|ふん}ぐらい'
         ],
         answer: 1
+      },
+      {
+        id: 'directions-4',
+        prompt: 'ゆうびんきょくは {何|なん}{時|じ}まで やって いますか。',
+        choices: [
+          '{三|さん}{時|じ}',
+          '{四|よ}{時|じ}',
+          '{四|よ}{時|じ}{半|はん}',
+          '{五|ご}{時|じ}'
+        ],
+        answer: 3
+      },
+      {
+        id: 'directions-5',
+        prompt: 'ジョンさんは いつ ぎんこうへ {行|い}きますか。',
+        choices: [
+          'きょう、ゆうびんきょくの あとで',
+          'きょう、{三|さん}{時|じ}までに',
+          'あした',
+          'きょう、{五|ご}{時|じ}までに'
+        ],
+        answer: 2
       }
     ]
   },
@@ -624,6 +1010,43 @@ export const N5_LISTENING: ListeningExercise[] = [
         }
       },
       {
+        speakerId: 'kim',
+        ja: 'すみません、{日|にち}{曜|よう}{日|び}の {午|ご}{前|ぜん}は テニスの れんしゅうが あります。{十|じゅう}{二|に}{時|じ}でも いいですか。',
+        translation: {
+          en: 'Sorry, I have tennis practice on Sunday morning. Is twelve all right?',
+          vi: 'Xin lỗi, sáng Chủ nhật tôi phải tập tennis. 12 giờ có được không?'
+        }
+      },
+      {
+        speakerId: 'sato',
+        ja: 'いいですよ。じゃあ、{十|じゅう}{二|に}{時|じ}に しましょう。',
+        translation: {
+          en: "That's fine. Let's make it twelve, then.",
+          vi: 'Được thôi. Vậy mình gặp lúc 12 giờ nhé.'
+        }
+      },
+      {
+        speakerId: 'miller',
+        ja: 'こうえんまで どうやって {行|い}きますか。',
+        translation: {
+          en: 'How do we get to the park?',
+          vi: 'Đến công viên thì đi bằng gì?'
+        }
+      },
+      {
+        speakerId: 'sato',
+        ja: '{駅|えき}から バスで {十|じゅっ}{分|ぷん}ぐらいです。',
+        translation: {
+          en: 'It is about ten minutes by bus from the station.',
+          vi: 'Từ nhà ga đi xe buýt khoảng 10 phút.'
+        }
+      },
+      {
+        speakerId: 'kim',
+        ja: 'ぼくは じてんしゃで {行|い}きます。',
+        translation: { en: 'I will go by bicycle.', vi: 'Tôi sẽ đi xe đạp.' }
+      },
+      {
         speakerId: 'miller',
         ja: 'でも、{雨|あめ}の ときは どう しますか。',
         translation: { en: 'But what if it rains?', vi: 'Nhưng nếu trời mưa thì sao?' }
@@ -634,6 +1057,27 @@ export const N5_LISTENING: ListeningExercise[] = [
         translation: {
           en: "If it rains, let's watch a film at my place.",
           vi: 'Nếu mưa thì cả nhóm đến nhà tôi xem phim.'
+        }
+      },
+      {
+        speakerId: 'miller',
+        ja: 'キムさんの うちは どこですか。',
+        translation: { en: 'Where is your place, Kim?', vi: 'Nhà Kim ở đâu vậy?' }
+      },
+      {
+        speakerId: 'kim',
+        ja: '{駅|えき}の すぐ {近|ちか}くです。{雨|あめ}の ときは、{十|じゅう}{二|に}{時|じ}に {駅|えき}で {会|あ}いましょう。',
+        translation: {
+          en: "It is right by the station. If it rains, let's meet at the station at twelve.",
+          vi: 'Ngay gần nhà ga thôi. Nếu mưa thì 12 giờ mình gặp nhau ở nhà ga nhé.'
+        }
+      },
+      {
+        speakerId: 'sato',
+        ja: 'わかりました。じゃあ、{土|ど}{曜|よう}{日|び}の よる、みんなに メールしますね。',
+        translation: {
+          en: 'Got it. Then I will email everyone on Saturday evening.',
+          vi: 'Hiểu rồi. Vậy tối thứ Bảy tôi sẽ nhắn email cho mọi người nhé.'
         }
       }
     ],
@@ -652,6 +1096,28 @@ export const N5_LISTENING: ListeningExercise[] = [
       },
       {
         id: 'weekend-plans-3',
+        prompt: 'みんなは {何|なん}{時|じ}に {会|あ}いますか。',
+        choices: [
+          '{十|じゅう}{時|じ}',
+          '{十|じゅう}{一|いち}{時|じ}',
+          '{十|じゅう}{二|に}{時|じ}',
+          '{一|いち}{時|じ}'
+        ],
+        answer: 2
+      },
+      {
+        id: 'weekend-plans-4',
+        prompt: 'キムさんは どうして {十|じゅう}{一|いち}{時|じ}は だめですか。',
+        choices: [
+          'アルバイトが あるから',
+          'テニスの れんしゅうが あるから',
+          'うちが {遠|とお}いから',
+          'のみものを {買|か}うから'
+        ],
+        answer: 1
+      },
+      {
+        id: 'weekend-plans-5',
         prompt: '{雨|あめ}の ときは どこへ {行|い}きますか。',
         choices: ['{佐|さ}{藤|とう}さんの うち', 'えいがかん', 'キムさんの うち', 'こうえん'],
         answer: 2

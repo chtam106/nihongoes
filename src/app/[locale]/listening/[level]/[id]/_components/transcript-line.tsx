@@ -99,7 +99,7 @@ function rubyColors(units: readonly TimedUnit[]): (string | undefined)[] {
 /**
  * A transcript line laid out like a lesson dialogue: the speaker's icon in their color (no name),
  * then the line, piece by piece. While it is
- * read, the pieces already said turn sakura and the one being said gets a light sakura background.
+ * read, only the piece being said turns sakura, on a light sakura background (per the user's choice).
  * A click or Enter plays from this line.
  */
 export function TranscriptLine({
@@ -167,7 +167,7 @@ export function TranscriptLine({
         japanese={
           <Typography variant="body1" lang="ja" sx={dialogueJapaneseTypographySx(hasRuby)}>
             {units.map((unit, index) => {
-              const said = current >= 0 && index <= current;
+              const said = current === WHOLE_LINE;
               const now = index === current;
 
               return (
@@ -176,7 +176,7 @@ export function TranscriptLine({
                   component="span"
                   sx={(theme) => ({
                     borderRadius: 0.5,
-                    color: said || current === WHOLE_LINE ? 'primary.main' : 'text.primary',
+                    color: now || said ? 'primary.main' : 'text.primary',
                     bgcolor: now ? alpha(theme.palette.primary.main, 0.16) : 'transparent',
                     transition: 'color 80ms linear',
                     '@media (prefers-reduced-motion: reduce)': { transition: 'none' }
