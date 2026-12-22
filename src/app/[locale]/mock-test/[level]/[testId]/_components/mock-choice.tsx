@@ -100,7 +100,7 @@ export function MockChoice({
         {number}
       </Box>
       {children && (
-        <Box component="span" lang="ja" sx={{ overflow: 'visible' }}>
+        <Box component="span" lang="ja" sx={{ flex: 1, minWidth: 0, overflow: 'visible' }}>
           {children}
         </Box>
       )}

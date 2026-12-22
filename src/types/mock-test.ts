@@ -56,9 +56,36 @@ export type MockQuestion = {
   script?: MockScriptLine[];
   /** Listening: the question asked again after the talk, as in the real test. */
   scriptQuestion?: RubyText;
-  /** 発話表現: the picture of the real test, told in words (Japanese, like the rest of the paper). */
+  /** 発話表現: the scene, in words (Japanese). The test shows `situationPicture`, the review both. */
   situation?: RubyText;
+  /** 発話表現: the scene drawn as in the real booklet, an arrow on the person who speaks. */
+  situationPicture?: MockScene;
+  /**
+   * Listening: the choices drawn as in the real booklet, one per entry of `choices` (which stay
+   * as their words, the picture's label, and are printed under each picture in the review).
+   */
+  choicePictures?: MockPicture[];
 };
+
+/** Things drawn in a picture choice. */
+export type MockItem = 'juice' | 'beer' | 'tea' | 'bento' | 'fruit' | 'drink';
+
+/** The scenes of 発話表現. */
+export type MockScene =
+  | 'greetTeacher'
+  | 'borrowPen'
+  | 'comeHome'
+  | 'finishMeal'
+  | 'shopSweater'
+  | 'heavyBag';
+
+/** One picture choice of a listening question, drawn by `MockPictureView`. */
+export type MockPicture =
+  | { kind: 'items'; items: MockItem[] }
+  | { kind: 'clock'; hour: number; minute: number }
+  | { kind: 'bus'; number: number }
+  | { kind: 'place'; place: 'tvSide' | 'table' | 'window' | 'tvTop' }
+  | { kind: 'calendar'; week: 'this' | 'next'; day: 'sat' | 'sun' };
 
 /** A reading text (読解) or a text with blanks (文章の文法) shared by several questions. */
 export type MockPassage = {
