@@ -159,7 +159,7 @@ export const VOICE_NAMES: Record<number, string> = {
   53: 'Kigashima Sorin'
 };
 
-/** Every VOICEVOX voice the site uses, credited in the footer as `VOICEVOX: name, ...`. */
+/** Every VOICEVOX voice the site uses, credited on the /credits page as `VOICEVOX:name`. */
 export const VOICEVOX_CREDIT_NAMES = [
   'No.7',
   '冥鳴ひまり',
@@ -168,7 +168,10 @@ export const VOICEVOX_CREDIT_NAMES = [
   '玄野武宏',
   '剣崎雌雄',
   'もち子(cv 明日葉よもぎ)',
-  '麒ヶ島宗麟'
+  '麒ヶ島宗麟',
+  // The JLPT mock tests' listening tape (MOCK_TEST_VOICES).
+  '九州そら',
+  '雀松朱司'
 ];
 
 export const VOICEVOX_SITE_URL = 'https://voicevox.hiroshiba.jp/';

@@ -97,6 +97,8 @@ screen"; a future improvement is to make the boundary rely on
 | `/:level/intro`                                  | `.../[jlptLevel]/intro/page.tsx`                                    |
 | `/vocabulary`                                    | `src/app/[locale]/vocabulary/_components/vocab-index-page.tsx`      |
 | `/:level/reference`                              | `.../[jlptLevel]/reference/page.tsx`                                |
+| `/mock-test`                                     | inlined in `src/app/[locale]/mock-test/page.tsx` (Server Component) |
+| `/mock-test/:level/:testId`                      | `.../mock-test/[level]/[testId]/_components/mock-test-page.tsx`     |
 | `/:level/:lessonId`                              | `.../[jlptLevel]/[lessonId]/_components/lesson-page.tsx`            |
 | `/:level/:lessonId/vocabulary`                   | `.../[lessonId]/vocabulary/_components/exercise-page.tsx`           |
 | `/:level/:lessonId/{grammar,reading,writing}`    | `.../[lessonId]/<kind>/_components/<kind>-page.tsx`                 |

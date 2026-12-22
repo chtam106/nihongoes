@@ -1,0 +1,60 @@
+import { describe, expect, it } from 'vitest';
+import { MOCK_TESTS } from '@/constants/mock-tests/index.ts';
+import {
+  listeningTapeLines,
+  MOCK_TEST_VOICES,
+  mockTestClips,
+  READ_CHOICES_PAUSE_MS,
+  tapeSegmentStarts
+} from './tape.ts';
+
+const listening = MOCK_TESTS.n5[0].sections.find((section) => section.score === 'listening');
+
+describe('listeningTapeLines', () => {
+  if (!listening) {
+    throw new Error('N5 test 1 has no listening paper');
+  }
+
+  const { lines, labels } = listeningTapeLines(listening);
+
+  it('opens and closes like the real tape', () => {
+    expect(lines[0].text).toContain('ちょうかいのしけんをはじめます');
+    expect(lines.at(-1)?.text).toContain('ちょうかいのしけんをおわります');
+  });
+
+  it('plays each example (れい) with its answer before 1ばん', () => {
+    for (const [index, mondai] of listening.mondai.entries()) {
+      const example = labels.indexOf(`もんだい${index + 1} れい`);
+      const first = labels.indexOf(`もんだい${index + 1} 1ばん`);
+      const answer = lines[first - 1].text;
+
+      expect(example, mondai.id).toBeGreaterThan(-1);
+      expect(example, mondai.id).toBeLessThan(first);
+      expect(answer, mondai.id).toContain(`${(mondai.example?.answer ?? 0) + 1}ばんです`);
+    }
+  });
+
+  it('leaves time to read the choices after a ポイント理解 question', () => {
+    const point = listening.mondai.findIndex((mondai) => mondai.kind === 'pointListening');
+    const start = labels.indexOf(`もんだい${point + 1} 1ばん`);
+
+    // The number, then the scene and question, then the reading pause.
+    expect(lines[start + 1].pauseAfterMs).toBe(READ_CHOICES_PAUSE_MS);
+  });
+
+  it('reads every line in one of the three tape voices', () => {
+    const voices = new Set<number>(Object.values(MOCK_TEST_VOICES));
+
+    for (const line of lines) {
+      expect(voices.has(line.voice ?? 0), line.text).toBe(true);
+    }
+
+    expect(mockTestClips(MOCK_TESTS.n5[0]).length).toBeLessThanOrEqual(lines.length);
+  });
+});
+
+describe('tapeSegmentStarts', () => {
+  it('starts a part at each announcement and each new question', () => {
+    expect(tapeSegmentStarts([null, null, 'a', 'a', 'b', null])).toEqual([0, 1, 2, 4, 5]);
+  });
+});

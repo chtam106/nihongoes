@@ -85,6 +85,11 @@ export const seo = {
         'Fill in は, が, を, に, で, へ and other N5 particles, with a short note on each answer.'
     }
   },
+  mockTest: {
+    title: 'JLPT mock tests',
+    description:
+      'JLPT mock tests laid out like the real exam, each paper timed, scored, with an explanation for every question.'
+  },
   n5: {
     intro: {
       title: 'N5 Getting Started - Japanese Basics & Classroom Phrases',

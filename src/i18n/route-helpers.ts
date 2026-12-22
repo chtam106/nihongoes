@@ -7,6 +7,7 @@ import {
 import { COURSE_LEVELS } from '@/constants/courses/levels.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 import { kanjiTracks } from '@/constants/kanji/tracks.ts';
+import { MOCK_LEVELS_WITH_TESTS, MOCK_TEST_IDS } from '@/constants/mock-tests/paths.ts';
 import { routing } from '@/i18n/routing.ts';
 import type { Locale } from '@/i18n/translations.ts';
 
@@ -53,6 +54,15 @@ export function courseLevelParams() {
 /** `{ locale, jlptLevel }` for course intro pages (N5 only for now). */
 export function courseIntroParams() {
   return LOCALES.flatMap((locale) => [{ locale, jlptLevel: 'n5' }]);
+}
+
+/** `{ locale, level, testId }` for each mock test. */
+export function mockTestParams() {
+  return LOCALES.flatMap((locale) =>
+    MOCK_LEVELS_WITH_TESTS.flatMap((level) =>
+      MOCK_TEST_IDS[level].map((testId) => ({ locale, level, testId }))
+    )
+  );
 }
 
 /** `{ locale, jlptLevel }` for course reference pages (N5 only for now). */

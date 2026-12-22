@@ -86,6 +86,11 @@ export const seo = {
         'Điền は, が, を, に, で, へ và các trợ từ N5 khác, có giải thích ngắn cho từng câu.'
     }
   },
+  mockTest: {
+    title: 'Thi thử JLPT',
+    description:
+      'Đề thi thử JLPT theo đúng cấu trúc đề thật, có giờ cho từng phần, chấm điểm và giải thích từng câu.'
+  },
   n5: {
     intro: {
       title: 'N5 Mở đầu - Cơ bản tiếng Nhật & câu lớp học',

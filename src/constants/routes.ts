@@ -11,6 +11,7 @@ import {
   REVIEW_RADICALS_PATH,
   REVIEW_VOCABULARY_PATH
 } from '@/constants/courses/levels.ts';
+import { MOCK_TEST_PATH } from '@/constants/mock-tests/paths.ts';
 type RouteNode = string | { readonly [key: string]: RouteNode };
 
 export const routes = {
@@ -35,6 +36,7 @@ export const routes = {
     particles: '/practice/particles'
   },
   flashcardDrive: '/sync',
+  mockTest: MOCK_TEST_PATH,
   n5: {
     index: '/n5',
     intro: '/n5/intro',
@@ -108,6 +110,10 @@ export function getSeoRouteKey(pathname: string): SeoRouteKey {
 
   if (pathname === routes.kanji.index || pathname.startsWith(`${routes.kanji.index}/`)) {
     return 'kanji' as SeoRouteKey;
+  }
+
+  if (pathname.startsWith(`${routes.mockTest}/`)) {
+    return 'mockTest' as SeoRouteKey;
   }
 
   if (pathname === routes.flashcardDrive) {

@@ -87,6 +87,8 @@ const REPRESENTATIVE_PAGES: { name: string; path: string }[] = [
   { name: 'verb practice', path: '/practice/verbs/te' },
   { name: 'particle practice', path: '/practice/particles' },
   { name: 'course reference', path: '/n5/reference' },
+  { name: 'mock test hub', path: '/mock-test' },
+  { name: 'mock test', path: '/mock-test/n5/test-1' },
   { name: 'lesson detail', path: '/n5/lesson-1' },
   { name: 'lesson vocabulary', path: '/n5/lesson-1/vocabulary' },
   { name: 'lesson grammar', path: '/n5/lesson-1/grammar' },
@@ -120,6 +122,10 @@ function routeType(logicalPath: string): string {
   const generic = segments.map((segment) => {
     if (/^lesson-\d+$/.test(segment)) {
       return ':lesson';
+    }
+
+    if (/^test-\d+$/.test(segment)) {
+      return ':test';
     }
 
     if (/^(n[1-5]|frontend)$/.test(segment)) {

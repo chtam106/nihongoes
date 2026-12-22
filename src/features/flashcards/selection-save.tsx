@@ -59,6 +59,16 @@ function dialogBlocksMenu(target: EventTarget | null) {
   return hasOpenDialog() && !element?.closest('[data-selection-menu]');
 }
 
+/**
+ * Inside `[data-no-study-menu]` (the mock test and its hub: no ChatGPT or Translate mid-test)
+ * neither the right-click menu nor the S key opens.
+ */
+function inNoMenuZone(node: Node | null | undefined) {
+  const element = node instanceof Element ? node : node?.parentElement;
+
+  return Boolean(element?.closest('[data-no-study-menu]'));
+}
+
 function askOf(ask: ReturnType<typeof cardAsk>) {
   return { askText: ask.text, askContext: ask.context };
 }
@@ -195,7 +205,13 @@ export function SelectionSave() {
         return;
       }
 
-      if (phrase || savedCard || isTypingTarget(event.target) || hasOpenDialog()) {
+      if (
+        phrase ||
+        savedCard ||
+        isTypingTarget(event.target) ||
+        hasOpenDialog() ||
+        inNoMenuZone(window.getSelection()?.anchorNode)
+      ) {
         return;
       }
 
@@ -215,7 +231,8 @@ export function SelectionSave() {
       if (
         event.defaultPrevented ||
         isTypingTarget(event.target) ||
-        dialogBlocksMenu(event.target)
+        dialogBlocksMenu(event.target) ||
+        inNoMenuZone(event.target as Node | null)
       ) {
         return;
       }
