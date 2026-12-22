@@ -102,5 +102,8 @@ export const mockTest = {
   narrator: 'Narrator',
   speakerMale: 'Man',
   speakerFemale: 'Woman',
-  retakeTest: 'Take the test again'
+  retakeTest: 'Take the test again',
+  questionList: 'Questions',
+  goToQuestion: 'Go to question {number} (not answered)',
+  goToAnswered: 'Go to question {number} (answered)'
 };

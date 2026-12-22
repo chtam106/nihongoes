@@ -89,6 +89,8 @@ const REPRESENTATIVE_PAGES: { name: string; path: string }[] = [
   { name: 'course reference', path: '/n5/reference' },
   { name: 'mock test hub', path: '/mock-test' },
   { name: 'mock test', path: '/mock-test/n5/test-1' },
+  { name: 'listening hub', path: '/listening' },
+  { name: 'listening exercise', path: '/listening/n5/phone-call' },
   { name: 'lesson detail', path: '/n5/lesson-1' },
   { name: 'lesson vocabulary', path: '/n5/lesson-1/vocabulary' },
   { name: 'lesson grammar', path: '/n5/lesson-1/grammar' },
