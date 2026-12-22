@@ -9,6 +9,8 @@ export type FlashcardGradeLayout = 'row' | 'column';
 /** The learner's flashcard layout, set from the card's settings button; synced with the account. */
 export type FlashcardLayout = {
   buttonRow: FlashcardButtonRowPosition;
+  /** The button row in the opposite order: speaker first, settings last. */
+  reverseButtonRow: boolean;
   gradeButtons: FlashcardGradeLayout;
   /** The `N5 / Bài 14` lesson link in the card's corner (review and custom collection pages). */
   showLessonLabel: boolean;
@@ -26,6 +28,7 @@ export const GRADE_LAYOUTS: readonly FlashcardGradeLayout[] = ['row', 'column'];
 
 export const DEFAULT_FLASHCARD_LAYOUT: FlashcardLayout = {
   buttonRow: 'right',
+  reverseButtonRow: false,
   gradeButtons: 'row',
   showLessonLabel: true
 };
@@ -38,6 +41,10 @@ export function sanitizeFlashcardLayout(value: unknown): FlashcardLayout {
     buttonRow: BUTTON_ROW_POSITIONS.includes(stored.buttonRow as FlashcardButtonRowPosition)
       ? (stored.buttonRow as FlashcardButtonRowPosition)
       : DEFAULT_FLASHCARD_LAYOUT.buttonRow,
+    reverseButtonRow:
+      typeof stored.reverseButtonRow === 'boolean'
+        ? stored.reverseButtonRow
+        : DEFAULT_FLASHCARD_LAYOUT.reverseButtonRow,
     gradeButtons: GRADE_LAYOUTS.includes(stored.gradeButtons as FlashcardGradeLayout)
       ? (stored.gradeButtons as FlashcardGradeLayout)
       : DEFAULT_FLASHCARD_LAYOUT.gradeButtons,
