@@ -1,13 +1,16 @@
 'use client';
 
-import GraphicEqOutlined from '@mui/icons-material/GraphicEqOutlined';
+import HeadphonesOutlined from '@mui/icons-material/HeadphonesOutlined';
 import PauseCircleOutlined from '@mui/icons-material/PauseCircleOutlined';
+import PauseRounded from '@mui/icons-material/PauseRounded';
+import PlayArrowRounded from '@mui/icons-material/PlayArrowRounded';
 import PlayCircleOutlined from '@mui/icons-material/PlayCircleOutlined';
-import ReplayOutlined from '@mui/icons-material/ReplayOutlined';
-import SkipNextOutlined from '@mui/icons-material/SkipNextOutlined';
-import SkipPreviousOutlined from '@mui/icons-material/SkipPreviousOutlined';
+import ReplayRounded from '@mui/icons-material/ReplayRounded';
+import SkipNextRounded from '@mui/icons-material/SkipNextRounded';
+import SkipPreviousRounded from '@mui/icons-material/SkipPreviousRounded';
 import type { ReactNode } from 'react';
 import { Box, Button, IconButton, Tooltip, Typography } from '@mui/material';
+import { alpha } from '@mui/material/styles';
 import { HintText } from '@/components/hint-text';
 import type { MockMondai, MockQuestion, MockSection } from '@/types/mock-test.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -78,6 +81,9 @@ export function useListeningTape(section: MockSection) {
     canSpeak,
     status,
     current: at === null ? null : labels[at],
+    /** The part being played (0-based, -1 before the start) and how many there are. */
+    part,
+    parts: starts.length,
     hasPrevious: part > 0,
     hasNext: part >= 0 && part < starts.length - 1,
     toggle: player.toggle,
@@ -110,7 +116,11 @@ type ListeningTapeControlProps = {
   section: MockSection;
 };
 
-/** In the timer bar of the listening paper: start the tape, then where it is and its controls. */
+/**
+ * The listening tape's player, in the bottom bar: one layout from the start to the end (the big
+ * play / pause button between previous and next, then replay), where the tape is, and a thin bar
+ * of the parts played.
+ */
 export function ListeningTapeControl({ section }: ListeningTapeControlProps) {
   const { t } = useTranslation();
   const tape = useListeningTape(section);
@@ -123,56 +133,88 @@ export function ListeningTapeControl({ section }: ListeningTapeControlProps) {
     );
   }
 
-  if (tape.status === 'ready') {
-    return (
-      <Button variant="outlined" startIcon={<PlayCircleOutlined />} onClick={tape.toggle}>
-        {t('mockTest.tapeStart')}
-      </Button>
-    );
-  }
-
   const playing = tape.status === 'playing';
-  const toggleLabel = playing
+  const ready = tape.status === 'ready';
+  const done = tape.status === 'done';
+  const mainLabel = playing
     ? t('mockTest.tapePause')
-    : tape.status === 'done'
-      ? t('mockTest.tapeRestart')
-      : t('mockTest.tapeResume');
+    : ready
+      ? t('mockTest.tapeStart')
+      : done
+        ? t('mockTest.tapeRestart')
+        : t('mockTest.tapeResume');
+  const progress = done ? 100 : ((tape.part + 1) / tape.parts) * 100;
 
   return (
-    <Box sx={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', columnGap: 1 }}>
-      <Box sx={{ display: 'flex', alignItems: 'center' }}>
-        <TapeButton
-          label={t('mockTest.tapePrevious')}
-          onClick={tape.previous}
-          disabled={!tape.hasPrevious}
-        >
-          <SkipPreviousOutlined />
-        </TapeButton>
-        <TapeButton label={toggleLabel} onClick={tape.toggle}>
-          {playing && <PauseCircleOutlined />}
-          {!playing && <PlayCircleOutlined />}
-        </TapeButton>
-        <TapeButton label={t('mockTest.tapeReplay')} onClick={tape.replay}>
-          <ReplayOutlined />
-        </TapeButton>
-        <TapeButton label={t('mockTest.tapeNext')} onClick={tape.next} disabled={!tape.hasNext}>
-          <SkipNextOutlined />
-        </TapeButton>
+    <Box>
+      <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, flexWrap: 'wrap' }}>
+        <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.5 }}>
+          <TapeButton
+            label={t('mockTest.tapePrevious')}
+            onClick={tape.previous}
+            disabled={!tape.hasPrevious}
+          >
+            <SkipPreviousRounded />
+          </TapeButton>
+          <Tooltip title={mainLabel}>
+            <IconButton
+              aria-label={mainLabel}
+              onClick={tape.toggle}
+              sx={{
+                width: 40,
+                height: 40,
+                bgcolor: 'primary.main',
+                color: 'primary.contrastText',
+                '&:hover': { bgcolor: 'primary.dark' },
+                '@media (hover: none)': { '&:hover': { bgcolor: 'primary.main' } }
+              }}
+            >
+              {playing && <PauseRounded />}
+              {!playing && <PlayArrowRounded />}
+            </IconButton>
+          </Tooltip>
+          <TapeButton label={t('mockTest.tapeNext')} onClick={tape.next} disabled={!tape.hasNext}>
+            <SkipNextRounded />
+          </TapeButton>
+          <TapeButton label={t('mockTest.tapeReplay')} onClick={tape.replay} disabled={ready}>
+            <ReplayRounded />
+          </TapeButton>
+        </Box>
+        <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, minWidth: 0 }}>
+          <HeadphonesOutlined aria-hidden color={playing ? 'primary' : 'disabled'} />
+          <Typography variant="body1" role="status" sx={{ fontWeight: 600 }}>
+            {ready && t('mockTest.tapeReady')}
+            {done && t('mockTest.tapeDone')}
+            {!ready && !done && tape.current === null && t('mockTest.tapeInstruction')}
+            {!ready && !done && tape.current !== null && (
+              <Box component="span" lang="ja">
+                {tape.current}
+              </Box>
+            )}
+          </Typography>
+        </Box>
       </Box>
-      <Typography
-        variant="body1"
-        role="status"
-        sx={{ display: 'flex', alignItems: 'center', gap: 0.75, fontWeight: 600 }}
+      <Box
+        aria-hidden
+        sx={(theme) => ({
+          mt: 1,
+          height: 4,
+          borderRadius: 2,
+          overflow: 'hidden',
+          bgcolor: alpha(theme.palette.primary.main, 0.12)
+        })}
       >
-        {playing && <GraphicEqOutlined aria-hidden color="primary" />}
-        {tape.status === 'done' && t('mockTest.tapeDone')}
-        {tape.status !== 'done' && tape.current === null && t('mockTest.tapeInstruction')}
-        {tape.status !== 'done' && tape.current !== null && (
-          <Box component="span" lang="ja">
-            {tape.current}
-          </Box>
-        )}
-      </Typography>
+        <Box
+          sx={{
+            height: '100%',
+            width: `${progress}%`,
+            bgcolor: 'primary.main',
+            borderRadius: 2,
+            transition: 'width 300ms ease',
+            '@media (prefers-reduced-motion: reduce)': { transition: 'none' }
+          }}
+        />
+      </Box>
     </Box>
   );
 }

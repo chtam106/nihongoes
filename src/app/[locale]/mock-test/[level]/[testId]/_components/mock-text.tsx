@@ -1,7 +1,7 @@
 'use client';
 
+import type { ReactNode } from 'react';
 import { Box } from '@mui/material';
-import { FuriganaText } from '@/components/furigana-text';
 import { rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
 
 const UNDERLINED = /(\[\[[^\]]*\]\])/;
@@ -22,6 +22,47 @@ const BLANK_SX = {
   lineHeight: 1.4,
   verticalAlign: 'baseline'
 } as const;
+
+/** Furigana as the real paper prints it: small, in the text color, so a kanji keeps its width. */
+const RT_SX = { '& rt': { fontSize: '0.5em', color: 'inherit', fontWeight: 400 } } as const;
+
+type MockRubyProps = {
+  text: RubyText;
+};
+
+/**
+ * Text with its furigana like the printed paper: every kanji always carries its reading (the
+ * furigana setting does not apply), and the learner spaces stay, as the real N5 paper spaces words.
+ */
+function MockRuby({ text }: MockRubyProps) {
+  const { text: plain, ruby = [] } = rubyTextParts(text);
+  const nodes: ReactNode[] = [];
+  let cursor = 0;
+
+  ruby.forEach((segment, index) => {
+    const at = plain.indexOf(segment.base, cursor);
+
+    if (at < 0) {
+      return;
+    }
+
+    nodes.push(plain.slice(cursor, at));
+    nodes.push(
+      <ruby key={index}>
+        {segment.base}
+        <rt>{segment.reading}</rt>
+      </ruby>
+    );
+    cursor = at + segment.base.length;
+  });
+  nodes.push(plain.slice(cursor));
+
+  return (
+    <Box component="span" sx={RT_SX}>
+      {nodes}
+    </Box>
+  );
+}
 
 type MockTextProps = {
   text: RubyText;
@@ -60,9 +101,7 @@ function MockRun({ text, blanks }: MockRunProps) {
       );
     }
 
-    const parts = rubyTextParts(piece);
-
-    return <FuriganaText key={index} text={parts.text} ruby={parts.ruby} />;
+    return <MockRuby key={index} text={piece} />;
   });
 }
 
