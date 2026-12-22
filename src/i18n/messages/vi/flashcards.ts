@@ -26,6 +26,7 @@ export const flashcards = {
   cardSettings: 'Cài đặt card',
   cardSettingsClose: 'Đóng',
   layoutShowLessonLabel: 'Hiện tên bài học trên card',
+  layoutReverseButtonRow: 'Đảo thứ tự các nút trên card',
   layoutButtonRow: 'Vị trí hàng nút',
   layoutButtonRowLeft: 'Bên trái',
   layoutButtonRowCenter: 'Ở giữa',

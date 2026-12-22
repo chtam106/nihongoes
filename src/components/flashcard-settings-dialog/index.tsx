@@ -1,17 +1,16 @@
 'use client';
 
-import type { MouseEvent, PointerEvent, KeyboardEvent } from 'react';
+import { useId, type KeyboardEvent, type MouseEvent, type PointerEvent } from 'react';
 import CloseOutlined from '@mui/icons-material/CloseOutlined';
 import {
-  Box,
   Dialog,
   Divider,
   FormControlLabel,
   IconButton,
+  Radio,
+  RadioGroup,
   Stack,
   Switch,
-  ToggleButton,
-  ToggleButtonGroup,
   Typography
 } from '@mui/material';
 import {
@@ -50,6 +49,50 @@ export function useFlashcardLayout() {
   );
 }
 
+type LayoutRadioGroupProps<T extends string> = {
+  legend: string;
+  value: T;
+  options: readonly T[];
+  labelKeys: Record<T, string>;
+  onChange: (value: T) => void;
+};
+
+/** One layout choice: a bold legend, then its options as radios on one line. */
+function LayoutRadioGroup<T extends string>({
+  legend,
+  value,
+  options,
+  labelKeys,
+  onChange
+}: LayoutRadioGroupProps<T>) {
+  const { t } = useTranslation();
+  const legendId = useId();
+
+  return (
+    <Stack>
+      <Typography id={legendId} sx={{ fontWeight: 600 }}>
+        {legend}
+      </Typography>
+      <RadioGroup
+        row
+        value={value}
+        aria-labelledby={legendId}
+        onChange={(event) => onChange(event.target.value as T)}
+      >
+        {options.map((option) => (
+          <FormControlLabel
+            key={option}
+            value={option}
+            label={t(labelKeys[option])}
+            control={<Radio size="small" />}
+            sx={{ mx: 0, ml: -1, mr: 2 }}
+          />
+        ))}
+      </RadioGroup>
+    </Stack>
+  );
+}
+
 type FlashcardSettingsDialogProps = {
   open: boolean;
   onClose: () => void;
@@ -66,8 +109,8 @@ function stop(event: MouseEvent | PointerEvent | KeyboardEvent) {
 
 /**
  * Every flashcard setting in one modal, opened from the card's settings button:
- * which face shows first, reading aloud on flip, the lesson label, where the card's button row
- * sits, and how the two grade buttons are laid out. Each change applies at once.
+ * which face shows first, reading aloud on flip, the lesson label, the order and place of the
+ * card's button row, and how the two grade buttons are laid out. Each change applies at once.
  */
 export function FlashcardSettingsDialog({
   open,
@@ -132,51 +175,38 @@ export function FlashcardSettingsDialog({
           }
           label={t('flashcards.layoutShowLessonLabel')}
         />
+        <FormControlLabel
+          labelPlacement="start"
+          sx={SWITCH_LABEL_SX}
+          control={
+            <Switch
+              size="small"
+              checked={layout.reverseButtonRow}
+              onChange={() => setLayout({ ...layout, reverseButtonRow: !layout.reverseButtonRow })}
+            />
+          }
+          label={t('flashcards.layoutReverseButtonRow')}
+        />
       </Stack>
 
       <Divider sx={{ my: 2.5 }} />
 
-      <Box component="fieldset" sx={{ border: 0, p: 0, m: 0 }}>
-        <Typography component="legend" sx={{ fontWeight: 600, mb: 1 }}>
-          {t('flashcards.layoutButtonRow')}
-        </Typography>
-        <ToggleButtonGroup
-          exclusive
-          fullWidth
-          color="primary"
+      <Stack spacing={1.5}>
+        <LayoutRadioGroup
+          legend={t('flashcards.layoutButtonRow')}
           value={layout.buttonRow}
-          onChange={(_event, value: FlashcardButtonRowPosition | null) => {
-            if (value) setLayout({ ...layout, buttonRow: value });
-          }}
-        >
-          {BUTTON_ROW_POSITIONS.map((value) => (
-            <ToggleButton key={value} value={value}>
-              {t(BUTTON_ROW_LABEL_KEYS[value])}
-            </ToggleButton>
-          ))}
-        </ToggleButtonGroup>
-      </Box>
-
-      <Box component="fieldset" sx={{ border: 0, p: 0, m: 0, mt: 2.5 }}>
-        <Typography component="legend" sx={{ fontWeight: 600, mb: 1 }}>
-          {t('flashcards.layoutGradeButtons')}
-        </Typography>
-        <ToggleButtonGroup
-          exclusive
-          fullWidth
-          color="primary"
+          options={BUTTON_ROW_POSITIONS}
+          labelKeys={BUTTON_ROW_LABEL_KEYS}
+          onChange={(buttonRow) => setLayout({ ...layout, buttonRow })}
+        />
+        <LayoutRadioGroup
+          legend={t('flashcards.layoutGradeButtons')}
           value={layout.gradeButtons}
-          onChange={(_event, value: FlashcardGradeLayout | null) => {
-            if (value) setLayout({ ...layout, gradeButtons: value });
-          }}
-        >
-          {GRADE_LAYOUTS.map((value) => (
-            <ToggleButton key={value} value={value}>
-              {t(GRADE_LAYOUT_LABEL_KEYS[value])}
-            </ToggleButton>
-          ))}
-        </ToggleButtonGroup>
-      </Box>
+          options={GRADE_LAYOUTS}
+          labelKeys={GRADE_LAYOUT_LABEL_KEYS}
+          onChange={(gradeButtons) => setLayout({ ...layout, gradeButtons })}
+        />
+      </Stack>
     </Dialog>
   );
 }
