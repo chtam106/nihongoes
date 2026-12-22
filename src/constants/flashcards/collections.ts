@@ -707,8 +707,49 @@ function unionCards(primary: readonly FlashcardCard[], extra: readonly Flashcard
   return [...byId.values()];
 }
 
-/** Combine this device's store with the account's. The device copy wins on name and card type. */
-export function mergeFlashcardStores(local: FlashcardStore, drive: FlashcardStore): FlashcardStore {
+/**
+ * Kept by a three-way merge: what both sides still hold, plus what either side
+ * added since `base` (what both held at the last sync). Something one side
+ * removed is gone, so a removal is never undone by the other side's copy.
+ */
+function keptSince(base: ReadonlySet<string>, inLocal: boolean, inRemote: boolean, id: string) {
+  return (inLocal && inRemote) || (!base.has(id) && (inLocal || inRemote));
+}
+
+function mergeCardsSince(
+  base: readonly FlashcardCard[],
+  local: readonly FlashcardCard[],
+  remote: readonly FlashcardCard[]
+) {
+  const baseIds = new Set(base.map((card) => card.id));
+  const localIds = new Set(local.map((card) => card.id));
+  const remoteIds = new Set(remote.map((card) => card.id));
+
+  // This device's cards in its order, then the ones the other side added.
+  const cards = [...local, ...remote.filter((card) => !localIds.has(card.id))];
+
+  return cards.filter((card) =>
+    keptSince(baseIds, localIds.has(card.id), remoteIds.has(card.id), card.id)
+  );
+}
+
+/**
+ * Combine this device's store with the account's when both changed since the
+ * last sync, `base` being what both held then: a collection, card or hidden
+ * built-in removed on one side stays removed (unless the other side changed
+ * that collection since), anything added on either side is kept, and a name
+ * changed on one side only takes that change. With no `base` (an older
+ * browser) the two are joined. The device copy wins on name and card type.
+ */
+export function mergeFlashcardStores(
+  local: FlashcardStore,
+  drive: FlashcardStore,
+  base?: FlashcardStore | null
+): FlashcardStore {
+  if (base) {
+    return mergeFlashcardStoresSince(local, drive, base);
+  }
+
   const driveById = new Map(drive.overrides.map((collection) => [collection.id, collection]));
   const seen = new Set<string>();
   const overrides: FlashcardCollection[] = [];
@@ -740,6 +781,57 @@ export function mergeFlashcardStores(local: FlashcardStore, drive: FlashcardStor
   return sanitizeFlashcardStore({
     overrides,
     hidden: [...local.hidden, ...drive.hidden]
+  });
+}
+
+function mergeFlashcardStoresSince(
+  local: FlashcardStore,
+  remote: FlashcardStore,
+  base: FlashcardStore
+): FlashcardStore {
+  const baseById = new Map(base.overrides.map((collection) => [collection.id, collection]));
+  const localById = new Map(local.overrides.map((collection) => [collection.id, collection]));
+  const remoteById = new Map(remote.overrides.map((collection) => [collection.id, collection]));
+  const ids = [...new Set([...localById.keys(), ...remoteById.keys()])];
+  const overrides: FlashcardCollection[] = [];
+
+  for (const id of ids) {
+    const mine = localById.get(id);
+    const theirs = remoteById.get(id);
+    const before = baseById.get(id);
+
+    if (mine && theirs) {
+      const name =
+        before && mine.name === before.name
+          ? theirs.name
+          : mine.name.trim()
+            ? mine.name
+            : theirs.name;
+      overrides.push({
+        id,
+        name,
+        cards: mergeCardsSince(before?.cards ?? [], mine.cards, theirs.cards)
+      });
+      continue;
+    }
+
+    const kept = mine ?? theirs;
+
+    // Added on one side, or removed on the other but changed on this one since.
+    if (kept && (!before || JSON.stringify(kept) !== JSON.stringify(before))) {
+      overrides.push(kept);
+    }
+  }
+
+  const baseHidden = new Set(base.hidden);
+  const localHidden = new Set(local.hidden);
+  const remoteHidden = new Set(remote.hidden);
+
+  return sanitizeFlashcardStore({
+    overrides,
+    hidden: [...new Set([...local.hidden, ...remote.hidden])].filter((id) =>
+      keptSince(baseHidden, localHidden.has(id), remoteHidden.has(id), id)
+    )
   });
 }
 

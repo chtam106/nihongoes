@@ -95,10 +95,18 @@ function mergeReviewMeta(local: ReviewMeta, remote: ReviewMeta): ReviewMeta {
   };
 }
 
-/** Both copies changed: collections are joined, each setting keeps its newest value. */
-export function mergeAccountData(local: AccountData, remote: AccountData): AccountData {
+/**
+ * Both copies changed: collections are merged against `baseStore` (what both
+ * held at the last sync, so a removal on either side stays), each setting
+ * keeps its newest value.
+ */
+export function mergeAccountData(
+  local: AccountData,
+  remote: AccountData,
+  baseStore?: FlashcardStore | null
+): AccountData {
   return {
-    store: mergeFlashcardStores(local.store, remote.store),
+    store: mergeFlashcardStores(local.store, remote.store, baseStore),
     settings: mergeSyncedSettings(local.settings, remote.settings),
     reviewMeta: mergeReviewMeta(local.reviewMeta, remote.reviewMeta)
   };
