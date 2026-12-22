@@ -472,6 +472,29 @@ export const n5Lesson11: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'りんごを ',
+          answer: '4つ',
+          after: ' {買|か}いました。',
+          distractors: ['4{枚|まい}', '4{人|にん}', '4{台|だい}'],
+          meaning: { en: 'I bought four apples.', vi: 'Tôi đã mua 4 quả táo.' }
+        },
+        {
+          before: '{切|きっ}{手|て}を 5',
+          answer: '{枚|まい}',
+          after: ' ください。',
+          distractors: ['つ', '{台|だい}', '{回|かい}'],
+          meaning: { en: 'Five stamps, please.', vi: 'Cho tôi 5 con tem.' }
+        },
+        {
+          before: 'うちに {車|くるま}が 2',
+          answer: '{台|だい}',
+          after: ' あります。',
+          distractors: ['{枚|まい}', '{人|にん}', 'つ'],
+          meaning: { en: 'We have two cars at home.', vi: 'Nhà tôi có 2 chiếc ô tô.' }
+        }
+      ],
       highlights: ['つ', '人', '台', '枚', '回'],
       title: { en: 'Japanese counters', vi: 'Cách đếm tiếng Nhật' },
       explanation: {
@@ -523,6 +546,35 @@ export const n5Lesson11: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'みかんを ',
+          answer: 'いくつ',
+          after: ' {買|か}いましたか。',
+          distractors: ['{何|なん}{枚|まい}', '{何|なん}{人|にん}', '{何|なん}{台|だい}'],
+          meaning: { en: 'How many mandarins did you buy?', vi: 'Bạn đã mua mấy quả quýt?' }
+        },
+        {
+          before: 'この {会|かい}{社|しゃ}に {外|がい}{国|こく}{人|じん}が ',
+          answer: '{何|なん}{人|にん}',
+          after: ' いますか。',
+          distractors: ['いくつ', '{何|なん}{台|だい}', '{何|なん}{枚|まい}'],
+          meaning: {
+            en: 'How many foreigners are there in this company?',
+            vi: 'Công ty này có bao nhiêu người nước ngoài?'
+          }
+        },
+        {
+          before: 'この {事|じ}{務|む}{所|しょ}に コンピューターが ',
+          answer: '{何|なん}{台|だい}',
+          after: ' ありますか。',
+          distractors: ['{何|なん}{人|にん}', '{何|なん}{枚|まい}', '{何|なん}{回|かい}'],
+          meaning: {
+            en: 'How many computers are there in this office?',
+            vi: 'Văn phòng này có bao nhiêu chiếc máy tính?'
+          }
+        }
+      ],
       highlights: ['いくつ', '何', 'か'],
       title: { en: 'Asking how many', vi: 'Hỏi số lượng' },
       explanation: {
@@ -588,6 +640,35 @@ export const n5Lesson11: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{大|おお}{阪|さか}から {東|とう}{京|きょう}まで ',
+          answer: 'どのくらい',
+          after: ' かかりますか。',
+          distractors: ['いくら', 'いくつ', '{何|なん}{時|じ}'],
+          meaning: {
+            en: 'How long does it take from Osaka to Tokyo?',
+            vi: 'Từ Osaka đến Tokyo mất bao lâu?'
+          }
+        },
+        {
+          before: '15{分|ふん}',
+          answer: 'ぐらい',
+          after: ' かかります。',
+          distractors: ['だけ', 'ごろ', 'まで'],
+          meaning: { en: 'It takes about 15 minutes.', vi: 'Mất khoảng 15 phút.' }
+        },
+        {
+          before: '{新|しん}{幹|かん}{線|せん}で 2{時|じ}{間|かん}{半|はん} ',
+          answer: 'かかります',
+          after: '。',
+          distractors: ['かかりました', 'かかりません', 'かかりませんでした'],
+          meaning: {
+            en: 'It takes two and a half hours by Shinkansen.',
+            vi: 'Đi bằng tàu Shinkansen mất 2 tiếng rưỡi.'
+          }
+        }
+      ],
       highlights: ['どのくらい', 'ぐらい', 'かかります'],
       title: { en: 'Duration and cost (どのくらい)', vi: 'Thời gian và chi phí (どのくらい)' },
       explanation: {
@@ -647,6 +728,35 @@ export const n5Lesson11: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '1か{月|げつ}',
+          answer: 'に',
+          after: ' 2{回|かい} {映|えい}{画|が}を {見|み}ます。',
+          distractors: ['で', 'を', 'が'],
+          meaning: { en: 'I see a movie twice a month.', vi: 'Mỗi tháng tôi xem phim 2 lần.' }
+        },
+        {
+          before: '1{週|しゅう}{間|かん}に 3',
+          answer: '{回|かい}',
+          after: ' テニスを します。',
+          distractors: ['{枚|まい}', '{台|だい}', '{人|にん}'],
+          meaning: {
+            en: 'I play tennis three times a week.',
+            vi: 'Mỗi tuần tôi chơi tennis 3 lần.'
+          }
+        },
+        {
+          before: '1{年|ねん}に ',
+          answer: '{何|なん}{回|かい}',
+          after: ' {国|くに}へ {帰|かえ}りますか。',
+          distractors: ['{何|なん}{人|にん}', '{何|なん}{台|だい}', 'いくつ'],
+          meaning: {
+            en: 'How many times a year do you go back to your country?',
+            vi: 'Mỗi năm bạn về nước mấy lần?'
+          }
+        }
+      ],
       highlights: ['に', '回'],
       title: { en: 'Frequency (に ... 回)', vi: 'Tần suất (に ... 回)' },
       explanation: {
@@ -673,6 +783,35 @@ export const n5Lesson11: Lesson = {
           meaning: {
             en: 'My only day off is Sunday. (affirmative sentence)',
             vi: 'Tôi chỉ được nghỉ ngày Chủ nhật. (câu khẳng định)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{外|がい}{国|こく}{人|じん}の {社|しゃ}{員|いん}が 1{人|り}',
+          answer: 'だけ',
+          after: ' います。',
+          distractors: ['ぐらい', 'も', 'まで'],
+          meaning: {
+            en: 'There is only one foreign employee.',
+            vi: 'Chỉ có 1 nhân viên người nước ngoài.'
+          }
+        },
+        {
+          before: '{休|やす}みは {日|にち}{曜|よう}{日|び}',
+          answer: 'だけ',
+          after: 'です。',
+          distractors: ['も', 'まで', 'ぐらい'],
+          meaning: { en: 'The only day off is Sunday.', vi: 'Ngày nghỉ chỉ có chủ nhật.' }
+        },
+        {
+          before: '{冷|れい}{蔵|ぞう}{庫|こ}に {卵|たまご}が 1つ',
+          answer: 'だけ',
+          after: ' あります。',
+          distractors: ['ぐらい', 'も', 'ごろ'],
+          meaning: {
+            en: 'There is only one egg in the fridge.',
+            vi: 'Trong tủ lạnh chỉ còn 1 quả trứng.'
           }
         }
       ],

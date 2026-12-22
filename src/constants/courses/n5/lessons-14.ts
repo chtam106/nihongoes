@@ -417,6 +417,35 @@ export const n5Lesson14: Lesson = {
           meaning: { en: 'Please write your name here.', vi: 'Vui lòng viết tên vào đây.' }
         }
       ],
+      clozes: [
+        {
+          before: 'ちょっと ',
+          answer: '{待|ま}って',
+          after: ' ください。',
+          distractors: ['{待|ま}ちて', '{待|ま}いて', '{待|ま}んで'],
+          meaning: { en: 'Please wait a moment.', vi: 'Xin đợi một chút.' }
+        },
+        {
+          before: 'ボールペンで {名|な}{前|まえ}を ',
+          answer: '{書|か}いて',
+          after: ' ください。',
+          distractors: ['{書|か}きて', '{書|か}って', '{書|か}んで'],
+          meaning: {
+            en: 'Please write your name with a ballpoint pen.',
+            vi: 'Hãy viết tên bằng bút bi.'
+          }
+        },
+        {
+          before: 'すみませんが、この {漢|かん}{字|じ}の {読|よ}み{方|かた}を ',
+          answer: '{教|おし}えて',
+          after: ' ください。',
+          distractors: ['{教|おし}えって', '{教|おし}えいて', '{教|おし}えんで'],
+          meaning: {
+            en: 'Excuse me, please tell me how to read this kanji.',
+            vi: 'Xin lỗi, hãy cho tôi biết cách đọc chữ Hán này.'
+          }
+        }
+      ],
       highlights: ['て', 'ください'],
       title: { en: 'Please do (〜てください)', vi: 'Hãy ~ (〜てください)' },
       explanation: {
@@ -459,6 +488,32 @@ export const n5Lesson14: Lesson = {
           meaning: {
             en: 'The children are playing in the park.',
             vi: 'Bọn trẻ đang chơi ở công viên.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'ミラーさんは {今|いま} {電|でん}{話|わ}を かけて ',
+          answer: 'います',
+          after: '。',
+          distractors: ['ください', 'あります', 'いません'],
+          meaning: { en: 'Mr. Miller is on the phone now.', vi: 'Anh Miller đang gọi điện thoại.' }
+        },
+        {
+          before: '{今|いま} {雨|あめ}が ',
+          answer: '{降|ふ}って',
+          after: ' いますか。',
+          distractors: ['{降|ふ}りて', '{降|ふ}いて', '{降|ふ}んで'],
+          meaning: { en: 'Is it raining now?', vi: 'Bây giờ trời có đang mưa không?' }
+        },
+        {
+          before: '「{今|いま} {何|なに}を して いますか。」「{本|ほん}を ',
+          answer: '{読|よ}んで',
+          after: ' います。」',
+          distractors: ['{読|よ}みて', '{読|よ}って', '{読|よ}いて'],
+          meaning: {
+            en: 'What are you doing now? - I am reading a book.',
+            vi: 'Bạn đang làm gì vậy? - Tôi đang đọc sách.'
           }
         }
       ],
@@ -511,6 +566,38 @@ export const n5Lesson14: Lesson = {
           meaning: {
             en: 'No, thank you. (answer to "Shall I open the window?")',
             vi: 'Không, không cần đâu ạ. (trả lời câu "Tôi mở cửa sổ nhé?")'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{駅|えき}まで {迎|むか}えに {行|い}き',
+          answer: 'ましょうか',
+          after: '。',
+          distractors: ['ましょう', 'ませんか', 'ます'],
+          meaning: {
+            en: 'Shall I come to the station to pick you up? (an offer)',
+            vi: 'Để tôi ra ga đón bạn nhé? (đề nghị giúp)'
+          }
+        },
+        {
+          before: '{荷|に}{物|もつ}を {持|も}ち',
+          answer: 'ましょうか',
+          after: '。',
+          distractors: ['ましょう', 'ませんか', 'ました'],
+          meaning: {
+            en: 'Shall I carry your luggage? (an offer)',
+            vi: 'Để tôi mang hành lý giúp bạn nhé? (đề nghị giúp)'
+          }
+        },
+        {
+          before: 'エアコンを {付|つ}け',
+          answer: 'ましょうか',
+          after: '。',
+          distractors: ['ましょう', 'ませんか', 'ます'],
+          meaning: {
+            en: 'Shall I turn on the air conditioner? (an offer)',
+            vi: 'Để tôi bật điều hòa nhé? (đề nghị giúp)'
           }
         }
       ],
@@ -572,6 +659,29 @@ export const n5Lesson14: Lesson = {
           meaning: { en: 'Oh, the bus is here.', vi: 'À, xe buýt đến rồi.' }
         }
       ],
+      clozes: [
+        {
+          before: '{雨|あめ}',
+          answer: 'が',
+          after: ' {降|ふ}っています。',
+          distractors: ['を', 'に', 'で'],
+          meaning: { en: 'It is raining.', vi: 'Trời đang mưa.' }
+        },
+        {
+          before: '{雪|ゆき}',
+          answer: 'が',
+          after: ' {降|ふ}っています。',
+          distractors: ['を', 'に', 'で'],
+          meaning: { en: 'It is snowing.', vi: 'Tuyết đang rơi.' }
+        },
+        {
+          before: 'あれ？ ミラーさん',
+          answer: 'が',
+          after: ' いませんね。',
+          distractors: ['を', 'に', 'で'],
+          meaning: { en: "Huh? Mr. Miller isn't here.", vi: 'Ơ? Anh Miller không có ở đây nhỉ.' }
+        }
+      ],
       highlights: ['が'],
       title: { en: 'Natural phenomena (N が V)', vi: 'Hiện tượng tự nhiên (N が V)' },
       explanation: {
@@ -597,6 +707,42 @@ export const n5Lesson14: Lesson = {
           meaning: {
             en: 'Excuse me, could you lend me a pen?',
             vi: 'Xin lỗi, làm ơn cho tôi mượn cây bút.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '',
+          answer: 'すみませんが',
+          after: '、{塩|しお}を {取|と}って ください。',
+          distractors: ['すみませんでした', '{失|しつ}{礼|れい}します', 'ありがとうございます'],
+          meaning: {
+            en: 'Excuse me, could you pass the salt?',
+            vi: 'Xin lỗi, lấy giúp tôi lọ muối.'
+          }
+        },
+        {
+          before: '',
+          answer: '{失|しつ}{礼|れい}ですが',
+          after: '、お{名|な}{前|まえ}は？',
+          distractors: [
+            '{失|しつ}{礼|れい}します',
+            '{失|しつ}{礼|れい}しました',
+            'すみませんでした'
+          ],
+          meaning: {
+            en: 'Excuse me, may I ask your name? (asking politely about something personal)',
+            vi: 'Xin lỗi, anh/chị tên là gì ạ? (hỏi thông tin riêng một cách lịch sự)'
+          }
+        },
+        {
+          before: 'すみません',
+          answer: 'が',
+          after: '、もう {少|すこ}し ゆっくり {話|はな}して ください。',
+          distractors: ['から', 'と', 'ね'],
+          meaning: {
+            en: 'Excuse me, could you speak a little more slowly?',
+            vi: 'Xin lỗi, anh/chị nói chậm hơn một chút được không?'
           }
         }
       ],
