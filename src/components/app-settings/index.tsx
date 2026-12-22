@@ -195,6 +195,21 @@ export function AppSettings() {
               }
               label={t('settings.showFurigana')}
             />
+            <FormControlLabel
+              sx={SWITCH_LABEL_SX}
+              labelPlacement="start"
+              disabled={!preferences.showFurigana}
+              control={
+                <Switch
+                  size="small"
+                  checked={preferences.colorFurigana}
+                  onChange={(_event, checked) =>
+                    setPreferences({ ...preferences, colorFurigana: checked })
+                  }
+                />
+              }
+              label={t('settings.colorFurigana')}
+            />
           </Stack>
 
           <Divider />

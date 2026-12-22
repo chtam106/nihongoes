@@ -3,6 +3,7 @@ export const settings = {
   showScrollToTop: 'Nút cuộn trang',
   showSectionNav: 'Menu chuyển phần bài học',
   showFurigana: 'Furigana',
+  colorFurigana: 'Furigana có màu',
   allowTts: 'Đọc văn bản',
   readingVoice: 'Giọng đọc mặc định',
   readingVoiceSample: 'Nghe thử giọng đang chọn',
