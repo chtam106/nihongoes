@@ -2,9 +2,7 @@
 
 import { useEffect, useState, type ReactNode } from 'react';
 import { Box, GlobalStyles } from '@mui/material';
-
-/** The left edge of the content from `md`, where the menu drawer stays open (`AppLayout`). */
-const DRAWER_WIDTH = 320;
+import { DRAWER_WIDTH } from '@/theme/drawer.ts';
 
 type BottomBarProps = {
   children: ReactNode;

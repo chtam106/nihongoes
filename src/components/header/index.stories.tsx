@@ -9,7 +9,7 @@ const meta = {
     layout: 'fullscreen'
   },
   args: {
-    drawerWidth: 320,
+    drawerWidth: 310,
     mobileOpen: false,
     onToggleMobile: fn()
   }

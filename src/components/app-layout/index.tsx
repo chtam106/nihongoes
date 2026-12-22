@@ -11,8 +11,9 @@ import { GrammarCardSync } from '@/features/flashcards/grammar-card-sync.tsx';
 import { ReviewToast } from '@/features/flashcards/review-toast.tsx';
 import { loadJapaneseUiFont } from '@/theme/fonts.ts';
 import { installRubyAwareCopyHandler } from '@/utils/ruby-selection.ts';
+import { DRAWER_WIDTH } from '@/theme/drawer.ts';
 
-const drawerWidth = 320;
+const drawerWidth = DRAWER_WIDTH;
 
 type AppLayoutProps = {
   children?: ReactNode;
