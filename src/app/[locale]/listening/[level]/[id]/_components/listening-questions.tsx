@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { memo, useState } from 'react';
 import { Box, Paper, Stack, Typography } from '@mui/material';
 import { FuriganaText } from '@/components/furigana-text';
 import { ChoiceButton } from '@/features/course/choice-button';
@@ -77,7 +77,10 @@ function QuestionCard({ question, number }: QuestionCardProps) {
 }
 
 /** The exercise's multiple-choice questions, each answered on its own. */
-export function ListeningQuestions({ questions }: ListeningQuestionsProps) {
+/** Memoized: the player re-renders the page on every line, the questions never change. */
+export const ListeningQuestions = memo(function ListeningQuestions({
+  questions
+}: ListeningQuestionsProps) {
   return (
     <Stack spacing={2}>
       {questions.map((question, index) => (
@@ -85,4 +88,4 @@ export function ListeningQuestions({ questions }: ListeningQuestionsProps) {
       ))}
     </Stack>
   );
-}
+});

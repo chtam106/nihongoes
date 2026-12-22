@@ -51,6 +51,17 @@ export function voicevoxPlayedShare(text: string, voice: number): number | undef
   return Math.min(1, ms / 1000 / duration);
 }
 
+/** The length of the clip of `text` in `voice` in seconds, while it is the one loaded. */
+export function voicevoxClipSeconds(text: string, voice: number): number | undefined {
+  const duration = audioElement?.duration;
+
+  if (voicevoxPlaybackMs(text, voice) === undefined || !duration || !Number.isFinite(duration)) {
+    return undefined;
+  }
+
+  return duration;
+}
+
 export function isVoicevoxAudioAvailable(): boolean {
   return VOICEVOX_AUDIO_BASE_URL !== '';
 }
