@@ -13,17 +13,29 @@ import type {
   GrammarExample,
   GrammarPoint,
   Lesson,
+  RubySegment,
   VocabItem
 } from '@/types/course.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { grammarPointAnchor, lessonPath } from '@/constants/courses/levels.ts';
+import { rubyParts, vocabHeadwordParts } from '@/utils/ruby-text.ts';
 
 export type FlashcardEntry = {
   id: string;
   type: FlashcardCardType;
   lessonNumber: number;
-  item: VocabItem;
+  item: FlashcardItem;
 };
+
+/** A course word as a flashcard item: `word` split into its kana, kanji and ruby. */
+export function vocabFlashcardItem(item: VocabItem): FlashcardItem {
+  return {
+    ...vocabHeadwordParts(item),
+    ...(item.speech !== undefined && { speech: item.speech }),
+    meaning: item.meaning,
+    partOfSpeech: item.partOfSpeech
+  };
+}
 
 function lessonFlashcards(lesson: Lesson): FlashcardEntry[] {
   const items = [
@@ -35,7 +47,7 @@ function lessonFlashcards(lesson: Lesson): FlashcardEntry[] {
     id: flashcardCardId(lesson.number, index),
     type,
     lessonNumber: lesson.number,
-    item
+    item: vocabFlashcardItem(item)
   }));
 }
 
@@ -71,10 +83,11 @@ export type GrammarFlashcardEntry = {
 };
 
 function sentenceItem(example: GrammarExample): FlashcardItem {
+  const { jp, ruby } = rubyParts(example.ja);
+
   return {
-    kana: example.jp,
-    romaji: example.romaji,
-    ruby: example.ruby,
+    kana: jp,
+    ruby,
     meaning: example.meaning
   };
 }
@@ -130,7 +143,7 @@ function compactLookupKey(text: string) {
 }
 
 /** Chrome puts each furigana reading right after its kanji in a selection. */
-function rubySelection(kanji: string, ruby: VocabItem['ruby']) {
+function rubySelection(kanji: string, ruby: FlashcardItem['ruby']) {
   if (!ruby?.length) {
     return '';
   }
@@ -224,12 +237,21 @@ export function flashcardRefsForLesson(lesson: Lesson): FlashcardCard[] {
   }));
 }
 
-export type FlashcardItem = Pick<
-  VocabItem,
-  'kana' | 'kanji' | 'romaji' | 'speech' | 'ruby' | 'meaning'
-> &
-  /** On a course vocab or phrase card: tells a one-word phrase (定食) from a set expression. */
-  Partial<Pick<VocabItem, 'partOfSpeech'>> & {
+/**
+ * What a flashcard shows: course words (split from their `word` markup), grammar
+ * sentences, kana, radicals and kanji all take this one shape.
+ */
+export type FlashcardItem = {
+  kana: string;
+  kanji?: string;
+  /** Override the spoken text when the glyph's reading differs (e.g. particle は -> わ). */
+  speech?: string;
+  /** Per-kanji ruby for the kanji form (or the sentence), in surface order. */
+  ruby?: RubySegment[];
+  meaning: Bilingual;
+} /** On a course vocab or phrase card: tells a one-word phrase (定食) from a set expression. */ & Partial<
+  Pick<VocabItem, 'partOfSpeech'>
+> & {
     /** On a radical variant card (亻): the radical it is a form of (人), noted on the card. */
     variantOf?: string;
     /** On a radical card (and its variants): the Kangxi number, so the meaning face can show the radical card lines. */
@@ -331,7 +353,7 @@ export function studyFlashcards(
       cards.push({
         id: card.id,
         type: 'phrase',
-        item: { kana: card.text, romaji: '', meaning: { en: meaning, vi: meaning } }
+        item: { kana: card.text, meaning: { en: meaning, vi: meaning } }
       });
       continue;
     }

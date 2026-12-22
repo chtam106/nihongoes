@@ -14,6 +14,8 @@ import {
   lessonWritingPath
 } from './levels.ts';
 
+import { vocabKanji } from '@/utils/ruby-text.ts';
+
 const KANJI_RE = /[\u4E00-\u9FFF]/;
 
 export * from './types.ts';
@@ -70,7 +72,10 @@ export function lessonGlossWords(lesson: Lesson): string[] {
     ...lesson.vocab,
     ...(lesson.phrases ?? []),
     ...referenceVocabItems(lesson.reference)
-  ].flatMap((item) => (item.kanji ? [item.kanji] : []));
+  ].flatMap((item) => {
+    const kanji = vocabKanji(item);
+    return kanji ? [kanji] : [];
+  });
 }
 
 /** True when the lesson has reference vocab eligible for the optional quiz pool. */
@@ -97,7 +102,7 @@ export function lessonKanjiWords(lesson: Lesson): VocabItem[] {
   const result: VocabItem[] = [];
 
   for (const item of sources) {
-    const kanji = item.kanji;
+    const kanji = vocabKanji(item);
 
     if (kanji && KANJI_RE.test(kanji) && !seen.has(kanji)) {
       seen.add(kanji);

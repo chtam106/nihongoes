@@ -1,5 +1,6 @@
 'use client';
 
+import { rubyTextParts } from '@/utils/ruby-text.ts';
 import { useState } from 'react';
 import CheckRounded from '@mui/icons-material/CheckRounded';
 import CloseRounded from '@mui/icons-material/CloseRounded';
@@ -52,7 +53,7 @@ function AnswerLine({ item }: AnswerLineProps) {
       component="p"
       sx={{ fontFamily: FONT_FAMILY_JP, fontWeight: 500 }}
     >
-      <FuriganaText text={item.jp} ruby={item.ruby} />
+      <FuriganaText {...rubyTextParts(item.ja)} />
     </Typography>
   );
 }
@@ -80,7 +81,8 @@ export function SentenceWritingPrompt({
       return;
     }
 
-    setStatus(isSentenceCorrect(value, item.jp, item.ruby) ? 'correct' : 'wrong');
+    const { text, ruby } = rubyTextParts(item.ja);
+    setStatus(isSentenceCorrect(value, text, ruby) ? 'correct' : 'wrong');
   };
 
   return (

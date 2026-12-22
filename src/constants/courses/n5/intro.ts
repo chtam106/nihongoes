@@ -59,17 +59,11 @@ const n5IntroArticles: ReferenceArticle[] = [
         ],
         examples: [
           {
-            jp: '田中さんは デパートへ 行きます。',
-            romaji: 'Tanaka-san wa depāto e ikimasu.',
+            ja: '{田|た}{中|なか}さんは デパートへ {行|い}きます。',
             meaning: {
               en: 'Mr. Tanaka goes to the department store.',
               vi: 'Anh Tanaka đi cửa hàng bách hóa.'
-            },
-            ruby: [
-              { base: '田', reading: 'た' },
-              { base: '中', reading: 'なか' },
-              { base: '行', reading: 'い' }
-            ]
+            }
           }
         ]
       }
@@ -85,88 +79,52 @@ const n5IntroArticles: ReferenceArticle[] = [
     paragraphs: [],
     examples: [
       {
-        jp: 'はじめましょう。',
-        romaji: 'Hajimemashō.',
+        ja: 'はじめましょう。',
         meaning: { en: "Let's begin.", vi: 'Chúng ta (hay) bắt đầu.' }
       },
       {
-        jp: '終わりましょう。',
-        romaji: 'Owarimashō.',
-        meaning: { en: "Let's stop here.", vi: 'Chúng ta (hay) dừng ở đây.' },
-        ruby: [{ base: '終', reading: 'お' }]
+        ja: '{終|お}わりましょう。',
+        meaning: { en: "Let's stop here.", vi: 'Chúng ta (hay) dừng ở đây.' }
       },
       {
-        jp: '休みましょう。',
-        romaji: 'Yasumimashō.',
-        meaning: { en: "Let's take a break.", vi: 'Chúng ta (hay) nghỉ.' },
-        ruby: [{ base: '休', reading: 'やす' }]
+        ja: '{休|やす}みましょう。',
+        meaning: { en: "Let's take a break.", vi: 'Chúng ta (hay) nghỉ.' }
       },
       {
-        jp: '分かりますか。',
-        romaji: 'Wakarimasu ka.',
-        meaning: { en: 'Do you understand?', vi: 'Anh/chị có hiểu không?' },
-        ruby: [{ base: '分', reading: 'わ' }]
+        ja: '{分|わ}かりますか。',
+        meaning: { en: 'Do you understand?', vi: 'Anh/chị có hiểu không?' }
       },
       {
-        jp: 'はい、分かります。',
-        romaji: 'Hai, wakarimasu.',
-        meaning: { en: 'Yes, I understand.', vi: 'Vâng, tôi hiểu.' },
-        ruby: [{ base: '分', reading: 'わ' }]
+        ja: 'はい、{分|わ}かります。',
+        meaning: { en: 'Yes, I understand.', vi: 'Vâng, tôi hiểu.' }
       },
       {
-        jp: 'いいえ、分かりません。',
-        romaji: 'Iie, wakarimasen.',
-        meaning: { en: "No, I don't understand.", vi: 'Không, tôi không hiểu.' },
-        ruby: [{ base: '分', reading: 'わ' }]
+        ja: 'いいえ、{分|わ}かりません。',
+        meaning: { en: "No, I don't understand.", vi: 'Không, tôi không hiểu.' }
       },
       {
-        jp: 'もう一度 お願いします。',
-        romaji: 'Mō ichido onegaishimasu.',
-        meaning: { en: 'Once more, please.', vi: 'Làm ơn nhắc lại một lần nữa.' },
-        ruby: [
-          { base: '一', reading: 'いち' },
-          { base: '度', reading: 'ど' },
-          { base: '願', reading: 'ねが' }
-        ]
+        ja: 'もう{一|いち}{度|ど} お{願|ねが}いします。',
+        meaning: { en: 'Once more, please.', vi: 'Làm ơn nhắc lại một lần nữa.' }
       },
       {
-        jp: 'はい。',
-        romaji: 'Hai.',
+        ja: 'はい。',
         meaning: { en: 'Yes. (correct)', vi: 'Vâng. (đúng)' }
       },
       {
-        jp: 'いいえ。',
-        romaji: 'Iie.',
+        ja: 'いいえ。',
         meaning: { en: 'No. (incorrect)', vi: 'Không. (sai)' }
       },
       {
-        jp: '試験',
-        romaji: 'shiken',
-        meaning: { en: 'test, exam', vi: 'bài thi' },
-        ruby: [
-          { base: '試', reading: 'し' },
-          { base: '験', reading: 'けん' }
-        ]
+        ja: '{試|し}{験|けん}',
+        meaning: { en: 'test, exam', vi: 'bài thi' }
       },
       {
-        jp: '宿題',
-        romaji: 'shukudai',
-        meaning: { en: 'homework', vi: 'bài tập về nhà' },
-        ruby: [
-          { base: '宿', reading: 'しゅく' },
-          { base: '題', reading: 'だい' }
-        ]
+        ja: '{宿|しゅく}{題|だい}',
+        meaning: { en: 'homework', vi: 'bài tập về nhà' }
       },
       {
-        jp: '例、質問、答え',
-        romaji: 'rei, shitsumon, kotae',
-        meaning: { en: 'example; question; answer', vi: 'ví dụ; câu hỏi; câu trả lời' },
-        ruby: [
-          { base: '例', reading: 'れい' },
-          { base: '質', reading: 'しつ' },
-          { base: '問', reading: 'もん' },
-          { base: '答', reading: 'こた' }
-        ]
+        ja: '{例|れい}、{質|しつ}{問|もん}、{答|こた}え',
+        meaning: { en: 'example; question; answer', vi: 'ví dụ; câu hỏi; câu trả lời' }
       }
     ]
   },
@@ -176,45 +134,36 @@ const n5IntroArticles: ReferenceArticle[] = [
     paragraphs: [],
     examples: [
       {
-        jp: 'おはようございます。',
-        romaji: 'Ohayō gozaimasu.',
+        ja: 'おはようございます。',
         meaning: { en: 'Good morning.', vi: 'Chào buổi sáng.' }
       },
       {
-        jp: 'こんにちは。',
-        romaji: 'Konnichiwa.',
+        ja: 'こんにちは。',
         meaning: { en: 'Hello. (daytime)', vi: 'Xin chào. (ban ngày)' }
       },
       {
-        jp: 'こんばんは。',
-        romaji: 'Konbanwa.',
+        ja: 'こんばんは。',
         meaning: { en: 'Good evening.', vi: 'Chào buổi tối.' }
       },
       {
-        jp: 'おやすみなさい。',
-        romaji: 'Oyasuminasai.',
+        ja: 'おやすみなさい。',
         meaning: { en: 'Good night.', vi: 'Chúc ngủ ngon.' }
       },
       {
-        jp: 'さようなら。',
-        romaji: 'Sayōnara.',
+        ja: 'さようなら。',
         meaning: { en: 'Goodbye.', vi: 'Tạm biệt.' }
       },
       {
-        jp: 'ありがとうございます。',
-        romaji: 'Arigatō gozaimasu.',
+        ja: 'ありがとうございます。',
         meaning: { en: 'Thank you.', vi: 'Cảm ơn.' }
       },
       {
-        jp: 'すみません。',
-        romaji: 'Sumimasen.',
+        ja: 'すみません。',
         meaning: { en: 'Excuse me. / Sorry.', vi: 'Xin lỗi.' }
       },
       {
-        jp: 'お願いします。',
-        romaji: 'Onegaishimasu.',
-        meaning: { en: 'Please. (request)', vi: 'Làm ơn.' },
-        ruby: [{ base: '願', reading: 'ねが' }]
+        ja: 'お{願|ねが}いします。',
+        meaning: { en: 'Please. (request)', vi: 'Làm ơn.' }
       }
     ]
   }

@@ -4,7 +4,8 @@ import { Box, Typography } from '@mui/material';
 import type { GrammarFormCell, GrammarFormTable } from '@/types/course.ts';
 import { SpeakableTableText } from '@/components/speakable-table-text';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import { renderJapaneseText } from '@/utils/japanese-text.tsx';
+import { renderRubyText } from '@/utils/japanese-text.tsx';
+import { rubyPlain } from '@/utils/ruby-text.ts';
 
 type GrammarFormTablesProps = {
   tables: GrammarFormTable[];
@@ -25,9 +26,9 @@ const CELL_SX = {
 
 function FormCell({ cell }: FormCellProps) {
   return (
-    <SpeakableTableText text={cell.jp}>
+    <SpeakableTableText text={rubyPlain(cell.ja)}>
       <Typography variant="body1" lang="ja" sx={{ fontWeight: 600 }}>
-        {renderJapaneseText(cell.jp, cell.ruby)}
+        {renderRubyText(cell.ja)}
       </Typography>
     </SpeakableTableText>
   );

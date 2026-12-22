@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react';
 import { Box, Typography } from '@mui/material';
 import { VocabHeadword } from '@/components/vocab-headword';
 import type { Locale } from '@/types/i18n.ts';
-import type { VocabItem } from '@/types/course.ts';
+import type { FlashcardItem } from '@/constants/flashcards/catalog.ts';
 import {
   VOCAB_PRINT_COLS,
   VOCAB_PRINT_ROWS,
@@ -12,7 +12,7 @@ import {
 } from './vocab-print-layout.ts';
 
 type VocabPrintSheetsProps = {
-  items: VocabItem[];
+  items: FlashcardItem[];
   locale: Locale;
 };
 

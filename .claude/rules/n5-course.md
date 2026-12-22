@@ -29,32 +29,31 @@ All course levels share ONE engine. Adding/extending a level = editing data file
 - `GrammarPointCard` (`groupExamples`) shows a point's standalone example sentences first and its short dialogues (examples sharing a `dialogueGroup`) after them, whatever the order in `examples`. Do not reorder data for this.
 - Only the word/phrase/pattern LISTS must match the textbook. A short grammar example (a point's `examples` / `answers.examples`) may be the textbook's own sentence, per the user's choice: do not rewrite one only because it matches the book. 会話 dialogues and reading passages stay ORIGINAL - never copy the textbook's longer texts.
 - When adding/reviewing a lesson, cross-check the textbook's full vocab + expression + grammar lists before finishing; a missing item is a bug.
-- Ruby in authored sentences: every kanji in a `GrammarExample`, `ConversationLine`, or `ReadingLine` `jp` string needs a `ruby` segment in surface order - including question words (何, 何時), verbs (行, 食), and holiday names. Partial ruby (e.g. only 行 in 何で 行きますか) is a bug.
-- Every `VocabItem` (and reference `kind: 'vocab'` item) with a `kanji` form needs authored `ruby` - one segment per kanji, not a compound `{ base:'教室', ... }` - for `<VocabHeadword>` and the kanji-script vocab quiz.
-- Iteration mark `々` needs its OWN ruby segment (same as a kanji): e.g. 別々 -> `別/べつ` + `々/べつ`, 時々 -> `時/とき` + `々/どき`, 少々 -> `少/しょう` + `々/しょう`. Do NOT leave 々 unrubied (furigana will not show on it).
-- Na-adjectives: always mark the class the same way, on the headword only. `kana` and `kanji` end with ` [な]`, `romaji` with ` [na]` (`好き [な]` / `すき [な]` / `suki [na]`). Do NOT also write `(na-adj)` or `(tính từ な)` in the meaning. Do NOT put that な into `speech`. TTS strips `[な]` via `spokenJapanese` so the tag is visible but not pronounced.
-- Ruby audit is ONLY `scripts/audit-ruby.mjs` (`jp:`, `kanji:`, patterns, explanations). Extend that file when a new field needs coverage. Do NOT add a second `audit-*-ruby.mjs`.
-- When a word has a standard kanji form taught in the lesson, write it as kanji in `jp` (with `ruby`) - not kana-only (e.g. 何ですか not なんですか, 本 not ほん). Keep title, explanation, and examples consistent. Grammar `pattern` strings follow the same rule (e.g. `N は 何 ですか` not `N は なん ですか`); add `patternRuby` when the pattern chip shows kanji.
-- Grammar `explanation` / `answers.explanation` strings that cite Japanese (e.g. 何時, 3月25日に) need matching `explanationRuby` on the point or answers block (same segment order in en + vi).
-- Grammar `title` copy that embeds kanji (e.g. `Hỏi "là cái gì?" với 何`) needs `titleRuby` on the point.
-- Reference list rows with a Japanese `number` date (e.g. 5月3日, 7月第3月曜日) need matching `numberRuby` for every kanji in that string, same as `ruby` on `jp`. A list `introTerm` (e.g. 祝祭日) needs `introTerm.ruby` too.
+- Ruby is INLINE MARKUP in the string itself: `{漢|かん}`, one `{base|reading}` per kanji in surface order (`{田|た}{中|なか}さん`). Every kanji in a `ja` string (`GrammarExample`, `ConversationLine`, `ReadingLine`, reading questions and choices, `SentenceWritingItem`, form-table cells, reference rows) is inside one, including question words (`{何|なん}`, `{何|なん}{時|じ}`), verbs and holiday names. A bare kanji (only 行 marked in 何で 行きますか) is a bug. Never write a stray `{`, `}` or `|`: `parseRubyText` (`src/utils/ruby-text.ts`) throws on it.
+- A vocab item stores ONE field `word` (`'{教|きょう}{室|しつ}'`, `'のみもの'`), never `kana` / `kanji` / `ruby`. Read it only through the accessors in `@/utils/ruby-text.ts`: `vocabKana` (the reading spelled from the markup), `vocabKanji` (plain surface, `undefined` for a kana-only word), `vocabRuby`, `vocabHeadwordParts`; `vocabFlashcardItem` (`catalog.ts`) for a flashcard. Add `reading` only when spelling the markup out gives the wrong kana (a digit like 2階, a jukujikun segment, a headword listing alternatives like 速い、早い); the audit fails a `reading` that repeats the spelled one.
+- Iteration mark `々` gets its OWN segment (same as a kanji): `{別|べつ}{々|べつ}`, `{時|とき}{々|どき}`, `{少|しょう}{々|しょう}`. Do NOT leave 々 bare (furigana will not show on it).
+- Na-adjectives: always mark the class the same way, on the headword only. `word` ends with ` [な]` (`'{好|す}き [な]'`). Do NOT also write `(na-adj)` or `(tính từ な)` in the meaning. Do NOT put that な into `speech`. TTS strips `[な]` via `spokenJapanese` so the tag is visible but not pronounced.
+- Ruby audit is ONLY `scripts/audit-ruby.mjs` (`ja`, `word` + `reading`, `display`, `titleJa`, patterns, title and explanation strings, malformed markup, one kanji per segment). Extend that file when a new field needs coverage. Do NOT add a second `audit-*-ruby.mjs`.
+- When a word has a standard kanji form taught in the lesson, write it as kanji in `ja` (with markup) - not kana-only (e.g. 何ですか not なんですか, 本 not ほん). Keep title, explanation, and examples consistent. Grammar `pattern` strings follow the same rule (`N は {何|なん} ですか` not `N は なん ですか`) and carry their markup inline; a point's `highlights` must match how the examples write the word (`ほう` when every example writes ほう, not `方`).
+- Grammar `title`, `explanation` and `answers.explanation` strings that cite Japanese (`{何|なん}{時|じ}`, `3{月|がつ}25{日|にち}に`) carry the markup inside both the `en` and `vi` text; there are no `titleRuby` / `explanationRuby` / `patternRuby` fields any more.
+- Reference list rows with a Japanese `number` date (`5{月|がつ}3{日|か}`) mark every kanji in it, same as `ja`. A list `introTerm` (`{ ja: '{祝|しゅく}{祭|さい}{日|じつ}' }`) too.
 
 ## Reference section (IMPORTANT)
 
 - `reference?: ReferenceBlock[]` is NOT limited to vocabulary. Each block has a `kind`:
   - `vocab` - titled word grid (included in vocabulary quiz + kanji writing pools via `referenceVocabItems()` when `includeInQuiz` is not false; quiz uses core vocab plus phrases by default, with an optional toggle for reference vocab).
   - `steps` - numbered how-to with optional `notes` footnotes (e.g. public phone use).
-  - `list` - labelled rows (e.g. emergency numbers: `number`, optional `jp` + `ruby`, `meaning`; optional `note` on its own row). Use `layout: 'stacked'` for floor guides; optional `numberMeaning` + `numberRuby` translate the row label.
-  - `address` - sample multi-line `jp` address + `parts[]` with bilingual labels.
-  - `table` - three-column rows (e.g. country · nationality · language) with optional ruby and `speech` for TTS.
+  - `list` - labelled rows (e.g. emergency numbers: `number`, optional `ja`, `meaning`; optional `note` on its own row). Use `layout: 'stacked'` for floor guides; optional `numberMeaning` translates the row label.
+  - `address` - sample multi-line `ja` address + `parts[]` with bilingual labels.
+  - `table` - three-column rows (e.g. country · nationality · language) with `ja` cells (markup) and optional `speech` for TTS.
 - Author as many blocks as the textbook reference section needs; render via `<ReferenceBlockView>` on the lesson page.
 
 ## Reading passages (IMPORTANT)
 
 - Each lesson may have **zero or more** `reading: ReadingPassage[]` entries - no fixed count per lesson or per passage.
 - Author as many passages (and as many comprehension questions per passage) as needed so reading practice covers **most of the lesson's vocab themes, grammar patterns, and conversation topics**. Split by theme when one passage would cram too much (e.g. shop hours vs daily schedule vs telling the time).
-- Passage text must be **original** (not copied from the textbook) and use only vocabulary/grammar from that lesson (or earlier levels when natural). Optional `ruby` on `ReadingLine` where kanji appear.
-- Reading quiz titles, questions, and answer choices have a Japanese surface (`titleJp` / `titleRuby`, and `jp` / `ruby` on each question and choice). The question section has a show/hide translation control that reveals the selected locale (en or vi) for the title, the question, and the choices. Kanji in those Japanese strings need ruby, same as passage lines.
+- Passage text must be **original** (not copied from the textbook) and use only vocabulary/grammar from that lesson (or earlier levels when natural). Mark kanji in each `ReadingLine.ja` with ruby markup.
+- Reading quiz titles, questions, and answer choices have a Japanese surface (`titleJa`, and `ja` on each question and choice, all ruby markup). The question section has a show/hide translation control that reveals the selected locale (en or vi) for the title, the question, and the choices. Kanji in those Japanese strings need ruby, same as passage lines.
 - `reading-page.tsx` renders **every** passage on the page and quizzes through **all** questions across all passages in one session.
 
 ## Data (`src/constants/courses/`)
@@ -65,9 +64,9 @@ All course levels share ONE engine. Adding/extending a level = editing data file
 - `levels.ts` – `COURSE_LEVELS`, `isCourseLevel`, shared `VOCABULARY_PATH` / `SENTENCES_PATH` (legacy redirect), and path helpers (`coursePath`, `lessonPath`, `lessonVocabularyPath`, `lessonGrammarPath`, `lessonReadingPath`, `lessonWritingPath`, `lessonSentencesPath`).
 - `index.ts` – registry + helpers: `courses`, `courseList`, `getCourse`, `getLesson`, `lessonHasReading`, `COURSE_SITEMAP_PATHS` (appended to `SITEMAP_PATHS` in `routes.ts`); re-exports `types.ts`, `levels.ts`, `summaries.ts`, `seo.ts`. Each `Course` has `level`, `code`, `name`/`subtitle`/`intro`/`seoTitle`/`seoDescription` (all `Bilingual`) and a `lessons` array. Each lesson has `vocab`, `grammar`, and optional `reading` (`ReadingPassage[]` with `lines` + multiple-choice `questions`).
 
-## Quizzes: NO romaji (IMPORTANT)
+## No romaji in course data (IMPORTANT)
 
-- Do NOT show romaji/phonetic transcription in the quiz surfaces (vocabulary / grammar / reading). Quiz prompts and reading passages display Japanese (and meanings) only — no romaji helper line. Romaji stays on the lesson detail page only.
+- Course data has NO `romaji` field (vocab, examples, conversation and reading lines, flashcard sentences), per the user's choice: nothing showed it. Do not add one back, and show no romaji or phonetic line anywhere in the course. The `/vocabulary` search spells each word's kana in romaji at runtime instead (`romaji-search.ts`).
 - For every course and level, including future N3, N2, and N1 courses, multiple-choice distractors must match the word class of the displayed answer. Prefer the current lesson, then nearby lessons in course order when needed, rather than mixing word classes.
 - Every `VocabItem`, including phrases and reference vocabulary in all current and future courses, must declare its Japanese `partOfSpeech`. When an EN or VI gloss has a different class, record that locale in `meaningPartOfSpeech`.
 - Show Japanese word-class labels in English only on vocabulary, phrase, and reference vocabulary cards, regardless of the interface language.

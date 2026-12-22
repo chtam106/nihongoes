@@ -14,439 +14,272 @@ export const n5Lesson12: Lesson = {
   },
   vocab: [
     {
-      kana: 'かんたん [な]',
+      word: '{簡|かん}{単|たん} [な]',
       partOfSpeech: 'adjective',
-      kanji: '簡単 [な]',
-      romaji: 'kantan [na]',
-      meaning: { en: 'simple, easy', vi: 'đơn giản, dễ' },
-      ruby: [
-        { base: '簡', reading: 'かん' },
-        { base: '単', reading: 'たん' }
-      ]
+      meaning: { en: 'simple, easy', vi: 'đơn giản, dễ' }
     },
     {
-      kana: 'ちかい',
+      word: '{近|ちか}い',
       partOfSpeech: 'adjective',
-      kanji: '近い',
-      romaji: 'chikai',
       meaning: {
         en: 'near, close (in place or time)',
         vi: 'gần (địa điểm hoặc thời gian)'
-      },
-      ruby: [{ base: '近', reading: 'ちか' }]
+      }
     },
     {
-      kana: 'とおい',
+      word: '{遠|とお}い',
       partOfSpeech: 'adjective',
-      kanji: '遠い',
-      romaji: 'tōi',
-      meaning: { en: 'far, distant', vi: 'xa' },
-      ruby: [{ base: '遠', reading: 'とお' }]
+      meaning: { en: 'far, distant', vi: 'xa' }
     },
     {
-      kana: 'はやい',
+      word: '{速|はや}い、{早|はや}い',
+      reading: 'はやい',
       partOfSpeech: 'adjective',
-      kanji: '速い、早い',
-      romaji: 'hayai',
-      meaning: { en: 'fast; early', vi: 'nhanh; sớm' },
-      ruby: [
-        { base: '速', reading: 'はや' },
-        { base: '早', reading: 'はや' }
-      ]
+      meaning: { en: 'fast; early', vi: 'nhanh; sớm' }
     },
     {
-      kana: 'おそい',
+      word: '{遅|おそ}い',
       partOfSpeech: 'adjective',
-      kanji: '遅い',
-      romaji: 'osoi',
-      meaning: { en: 'slow; late', vi: 'chậm; muộn' },
-      ruby: [{ base: '遅', reading: 'おそ' }]
+      meaning: { en: 'slow; late', vi: 'chậm; muộn' }
     },
     {
-      kana: 'おおい [ひとが～]',
+      word: '{多|おお}い [{人|ひと}が～]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { en: 'determiner', vi: 'determiner' },
-      kanji: '多い [人が～]',
-      romaji: 'ōi [hito ga ~]',
-      meaning: { en: 'many (people)', vi: 'nhiều (người)' },
-      ruby: [
-        { base: '多', reading: 'おお' },
-        { base: '人', reading: 'ひと' }
-      ]
+      meaning: { en: 'many (people)', vi: 'nhiều (người)' }
     },
     {
-      kana: 'すくない [ひとが～]',
+      word: '{少|すく}ない [{人|ひと}が～]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { en: 'determiner', vi: 'determiner' },
-      kanji: '少ない [人が～]',
-      romaji: 'sukunai [hito ga ~]',
-      meaning: { en: 'few (people)', vi: 'ít (người)' },
-      ruby: [
-        { base: '少', reading: 'すく' },
-        { base: '人', reading: 'ひと' }
-      ]
+      meaning: { en: 'few (people)', vi: 'ít (người)' }
     },
     {
-      kana: 'あたたかい',
+      word: '{暖|あたた}かい、{温|あたた}かい',
+      reading: 'あたたかい',
       partOfSpeech: 'adjective',
-      kanji: '暖かい、温かい',
-      romaji: 'atatakai',
-      meaning: { en: 'warm', vi: 'ấm' },
-      ruby: [
-        { base: '暖', reading: 'あたた' },
-        { base: '温', reading: 'あたた' }
-      ]
+      meaning: { en: 'warm', vi: 'ấm' }
     },
     {
-      kana: 'すずしい',
+      word: '{涼|すず}しい',
       partOfSpeech: 'adjective',
-      kanji: '涼しい',
-      romaji: 'suzushii',
-      meaning: { en: 'cool (weather)', vi: 'mát (thời tiết)' },
-      ruby: [{ base: '涼', reading: 'すず' }]
+      meaning: { en: 'cool (weather)', vi: 'mát (thời tiết)' }
     },
     {
-      kana: 'あまい',
+      word: '{甘|あま}い',
       partOfSpeech: 'adjective',
-      kanji: '甘い',
-      romaji: 'amai',
-      meaning: { en: 'sweet', vi: 'ngọt' },
-      ruby: [{ base: '甘', reading: 'あま' }]
+      meaning: { en: 'sweet', vi: 'ngọt' }
     },
     {
-      kana: 'からい',
+      word: '{辛|から}い',
       partOfSpeech: 'adjective',
-      kanji: '辛い',
-      romaji: 'karai',
-      meaning: { en: 'spicy, hot (food)', vi: 'cay' },
-      ruby: [{ base: '辛', reading: 'から' }]
+      meaning: { en: 'spicy, hot (food)', vi: 'cay' }
     },
     {
-      kana: 'おもい',
+      word: '{重|おも}い',
       partOfSpeech: 'adjective',
-      kanji: '重い',
-      romaji: 'omoi',
-      meaning: { en: 'heavy', vi: 'nặng' },
-      ruby: [{ base: '重', reading: 'おも' }]
+      meaning: { en: 'heavy', vi: 'nặng' }
     },
     {
-      kana: 'かるい',
+      word: '{軽|かる}い',
       partOfSpeech: 'adjective',
-      kanji: '軽い',
-      romaji: 'karui',
-      meaning: { en: 'light (weight)', vi: 'nhẹ' },
-      ruby: [{ base: '軽', reading: 'かる' }]
+      meaning: { en: 'light (weight)', vi: 'nhẹ' }
     },
     {
-      kana: 'いい [コーヒーが～]',
+      word: 'いい [コーヒーが～]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { vi: 'verb' },
-      romaji: 'ii [kōhī ga ~]',
       meaning: {
         en: 'preferred (choose or use, e.g. coffee)',
         vi: 'thích, chọn, dùng (vd. cà phê)'
       }
     },
     {
-      kana: 'きせつ',
+      word: '{季|き}{節|せつ}',
       partOfSpeech: 'noun',
-      kanji: '季節',
-      romaji: 'kisetsu',
-      meaning: { en: 'season', vi: 'mùa' },
-      ruby: [
-        { base: '季', reading: 'き' },
-        { base: '節', reading: 'せつ' }
-      ]
+      meaning: { en: 'season', vi: 'mùa' }
     },
     {
-      kana: 'はる',
+      word: '{春|はる}',
       partOfSpeech: 'noun',
-      kanji: '春',
-      romaji: 'haru',
-      meaning: { en: 'spring', vi: 'mùa xuân' },
-      ruby: [{ base: '春', reading: 'はる' }]
+      meaning: { en: 'spring', vi: 'mùa xuân' }
     },
     {
-      kana: 'なつ',
+      word: '{夏|なつ}',
       partOfSpeech: 'noun',
-      kanji: '夏',
-      romaji: 'natsu',
-      meaning: { en: 'summer', vi: 'mùa hè' },
-      ruby: [{ base: '夏', reading: 'なつ' }]
+      meaning: { en: 'summer', vi: 'mùa hè' }
     },
     {
-      kana: 'あき',
+      word: '{秋|あき}',
       partOfSpeech: 'noun',
-      kanji: '秋',
-      romaji: 'aki',
-      meaning: { en: 'autumn', vi: 'mùa thu' },
-      ruby: [{ base: '秋', reading: 'あき' }]
+      meaning: { en: 'autumn', vi: 'mùa thu' }
     },
     {
-      kana: 'ふゆ',
+      word: '{冬|ふゆ}',
       partOfSpeech: 'noun',
-      kanji: '冬',
-      romaji: 'fuyu',
-      meaning: { en: 'winter', vi: 'mùa đông' },
-      ruby: [{ base: '冬', reading: 'ふゆ' }]
+      meaning: { en: 'winter', vi: 'mùa đông' }
     },
     {
-      kana: 'てんき',
+      word: '{天|てん}{気|き}',
       partOfSpeech: 'noun',
-      kanji: '天気',
-      romaji: 'tenki',
-      meaning: { en: 'weather', vi: 'thời tiết' },
-      ruby: [
-        { base: '天', reading: 'てん' },
-        { base: '気', reading: 'き' }
-      ]
+      meaning: { en: 'weather', vi: 'thời tiết' }
     },
     {
-      kana: 'あめ',
+      word: '{雨|あめ}',
       partOfSpeech: 'noun',
-      kanji: '雨',
-      romaji: 'ame',
-      meaning: { en: 'rain', vi: 'mưa' },
-      ruby: [{ base: '雨', reading: 'あめ' }]
+      meaning: { en: 'rain', vi: 'mưa' }
     },
     {
-      kana: 'ゆき',
+      word: '{雪|ゆき}',
       partOfSpeech: 'noun',
-      kanji: '雪',
-      romaji: 'yuki',
-      meaning: { en: 'snow', vi: 'tuyết' },
-      ruby: [{ base: '雪', reading: 'ゆき' }]
+      meaning: { en: 'snow', vi: 'tuyết' }
     },
     {
-      kana: 'くもり',
+      word: '{曇|くも}り',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { en: 'adjective', vi: 'verb' },
-      kanji: '曇り',
-      romaji: 'kumori',
-      meaning: { en: 'cloudy', vi: 'có mây, u ám' },
-      ruby: [{ base: '曇', reading: 'くも' }]
+      meaning: { en: 'cloudy', vi: 'có mây, u ám' }
     },
     {
-      kana: 'ホテル',
+      word: 'ホテル',
       partOfSpeech: 'noun',
-      romaji: 'hoteru',
       meaning: { en: 'hotel', vi: 'hotel - khách sạn' }
     },
     {
-      kana: 'くうこう',
+      word: '{空|くう}{港|こう}',
       partOfSpeech: 'noun',
-      kanji: '空港',
-      romaji: 'kūkō',
-      meaning: { en: 'airport', vi: 'sân bay' },
-      ruby: [
-        { base: '空', reading: 'くう' },
-        { base: '港', reading: 'こう' }
-      ]
+      meaning: { en: 'airport', vi: 'sân bay' }
     },
     {
-      kana: 'うみ',
+      word: '{海|うみ}',
       partOfSpeech: 'noun',
-      kanji: '海',
-      romaji: 'umi',
-      meaning: { en: 'sea, ocean', vi: 'biển, đại dương' },
-      ruby: [{ base: '海', reading: 'うみ' }]
+      meaning: { en: 'sea, ocean', vi: 'biển, đại dương' }
     },
     {
-      kana: 'せかい',
+      word: '{世|せ}{界|かい}',
       partOfSpeech: 'noun',
-      kanji: '世界',
-      romaji: 'sekai',
-      meaning: { en: 'world', vi: 'thế giới' },
-      ruby: [
-        { base: '世', reading: 'せ' },
-        { base: '界', reading: 'かい' }
-      ]
+      meaning: { en: 'world', vi: 'thế giới' }
     },
     {
-      kana: 'パーティー',
+      word: 'パーティー',
       partOfSpeech: 'noun',
-      romaji: 'pātī',
       meaning: {
         en: 'party (～を します: hold a party)',
         vi: 'party - tiệc (～を します: tổ chức tiệc)'
       }
     },
     {
-      kana: 'おまつり',
+      word: 'お{祭|まつ}り',
       partOfSpeech: 'noun',
-      kanji: 'お祭り',
-      romaji: 'omatsuri',
-      meaning: { en: 'festival', vi: 'lễ hội' },
-      ruby: [{ base: '祭', reading: 'まつ' }]
+      meaning: { en: 'festival', vi: 'lễ hội' }
     },
     {
-      kana: 'すきやき',
+      word: 'すき{焼|や}き',
       partOfSpeech: 'noun',
-      kanji: 'すき焼き',
-      romaji: 'sukiyaki',
-      meaning: { en: 'sukiyaki (beef hot pot)', vi: 'lẩu thịt bò sukiyaki' },
-      ruby: [{ base: '焼', reading: 'や' }]
+      meaning: { en: 'sukiyaki (beef hot pot)', vi: 'lẩu thịt bò sukiyaki' }
     },
     {
-      kana: 'さしみ',
+      word: '{刺|さし}{身|み}',
       partOfSpeech: 'noun',
-      kanji: '刺身',
-      romaji: 'sashimi',
-      meaning: { en: 'sashimi (raw fish)', vi: 'sashimi, gỏi cá sống' },
-      ruby: [
-        { base: '刺', reading: 'さし' },
-        { base: '身', reading: 'み' }
-      ]
+      meaning: { en: 'sashimi (raw fish)', vi: 'sashimi, gỏi cá sống' }
     },
     {
-      kana: 'おすし',
+      word: 'おすし',
       partOfSpeech: 'noun',
-      romaji: 'osushi',
       meaning: { en: 'sushi', vi: 'sushi' }
     },
     {
-      kana: 'てんぷら',
+      word: 'てんぷら',
       partOfSpeech: 'noun',
-      romaji: 'tenpura',
       meaning: { en: 'tempura', vi: 'tempura, tôm rau chiên' }
     },
     {
-      kana: 'ぶたにく',
+      word: '{豚|ぶた}{肉|にく}',
       partOfSpeech: 'noun',
-      kanji: '豚肉',
-      romaji: 'butaniku',
-      meaning: { en: 'pork', vi: 'thịt heo, thịt lợn' },
-      ruby: [
-        { base: '豚', reading: 'ぶた' },
-        { base: '肉', reading: 'にく' }
-      ]
+      meaning: { en: 'pork', vi: 'thịt heo, thịt lợn' }
     },
     {
-      kana: 'とりにく',
+      word: 'とり{肉|にく}',
       partOfSpeech: 'noun',
-      kanji: 'とり肉',
-      romaji: 'toriniku',
-      meaning: { en: 'chicken (meat)', vi: 'thịt gà' },
-      ruby: [{ base: '肉', reading: 'にく' }]
+      meaning: { en: 'chicken (meat)', vi: 'thịt gà' }
     },
     {
-      kana: 'ぎゅうにく',
+      word: '{牛|ぎゅう}{肉|にく}',
       partOfSpeech: 'noun',
-      kanji: '牛肉',
-      romaji: 'gyūniku',
-      meaning: { en: 'beef', vi: 'thịt bò' },
-      ruby: [
-        { base: '牛', reading: 'ぎゅう' },
-        { base: '肉', reading: 'にく' }
-      ]
+      meaning: { en: 'beef', vi: 'thịt bò' }
     },
     {
-      kana: 'レモン',
+      word: 'レモン',
       partOfSpeech: 'noun',
-      romaji: 'remon',
       meaning: { en: 'lemon', vi: 'lemon - chanh' }
     },
     {
-      kana: 'いけばな',
+      word: '{生|い}け{花|ばな}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      kanji: '生け花',
-      romaji: 'ikebana',
       meaning: {
         en: 'flower arranging (～を します: do ikebana)',
         vi: 'cắm hoa (～を します: cắm hoa)'
-      },
-      ruby: [
-        { base: '生', reading: 'い' },
-        { base: '花', reading: 'ばな' }
-      ]
+      }
     },
     {
-      kana: 'もみじ',
+      word: '{紅|もみ}{葉|じ}',
       partOfSpeech: 'noun',
-      kanji: '紅葉',
-      romaji: 'momiji',
-      meaning: { en: 'red maple leaves', vi: 'lá đỏ, lá phong' },
-      ruby: [
-        { base: '紅', reading: 'もみ' },
-        { base: '葉', reading: 'じ' }
-      ]
+      meaning: { en: 'red maple leaves', vi: 'lá đỏ, lá phong' }
     },
     {
-      kana: 'どちら',
+      word: 'どちら',
       partOfSpeech: 'pronoun',
-      romaji: 'dochira',
       meaning: { en: 'which (of two)', vi: 'cái nào (trong hai)' }
     },
     {
-      kana: 'どちらも',
+      word: 'どちらも',
       partOfSpeech: 'pronoun',
-      romaji: 'dochira mo',
       meaning: { en: 'both (of two)', vi: 'cả hai' }
     },
     {
-      kana: 'いちばん',
+      word: '{一|いち}{番|ばん}',
       partOfSpeech: 'adverb',
-      kanji: '一番',
-      romaji: 'ichiban',
-      meaning: { en: 'most, best, number one', vi: 'nhất, đầu tiên' },
-      ruby: [
-        { base: '一', reading: 'いち' },
-        { base: '番', reading: 'ばん' }
-      ]
+      meaning: { en: 'most, best, number one', vi: 'nhất, đầu tiên' }
     },
     {
-      kana: 'ずっと',
+      word: 'ずっと',
       partOfSpeech: 'adverb',
-      romaji: 'zutto',
       meaning: { en: 'much more, by far', vi: 'hơn hẳn, suốt' }
     },
     {
-      kana: 'はじめて',
+      word: '{初|はじ}めて',
       partOfSpeech: 'adverb',
-      kanji: '初めて',
-      romaji: 'hajimete',
-      meaning: { en: 'for the first time', vi: 'lần đầu tiên' },
-      ruby: [{ base: '初', reading: 'はじ' }]
+      meaning: { en: 'for the first time', vi: 'lần đầu tiên' }
     }
   ],
   phrases: [
     {
-      kana: 'ただいま。',
+      word: 'ただいま。',
       partOfSpeech: 'interjection',
       meaningPartOfSpeech: { en: 'expression', vi: 'expression' },
-      romaji: 'Tadaima.',
       meaning: {
         en: 'I am home. (said when arriving home)',
         vi: 'Tôi về rồi. (nói khi về nhà)'
       }
     },
     {
-      kana: 'おかえりなさい。',
+      word: 'お{帰|かえ}りなさい。',
       partOfSpeech: 'expression',
-      kanji: 'お帰りなさい。',
-      romaji: 'Okaerinasai.',
       meaning: {
         en: 'Welcome back. (to someone returning home)',
         vi: 'Anh/Chị về rồi đấy à. (nói với người vừa về nhà)'
-      },
-      ruby: [{ base: '帰', reading: 'かえ' }]
+      }
     },
     {
-      kana: 'わあ、すごい ひとですね。',
+      word: 'わあ、すごい {人|ひと}ですね。',
       partOfSpeech: 'expression',
-      kanji: 'わあ、すごい 人ですね。',
-      romaji: 'Wā, sugoi hito desu ne.',
-      meaning: { en: 'Wow, what a crowd!', vi: 'Ôi, đông người quá nhỉ!' },
-      ruby: [{ base: '人', reading: 'ひと' }]
+      meaning: { en: 'Wow, what a crowd!', vi: 'Ôi, đông người quá nhỉ!' }
     },
     {
-      kana: 'つかれました。',
+      word: '{疲|つか}れました。',
       partOfSpeech: 'expression',
-      kanji: '疲れました。',
-      romaji: 'Tsukaremashita.',
-      meaning: { en: 'I am tired.', vi: 'Tôi mệt rồi.' },
-      ruby: [{ base: '疲', reading: 'つか' }]
+      meaning: { en: 'I am tired.', vi: 'Tôi mệt rồi.' }
     }
   ],
   conversation: [
@@ -460,44 +293,30 @@ export const n5Lesson12: Lesson = {
       lines: [
         {
           speakerId: 'miller',
-          jp: 'ただいま。',
-          romaji: 'Tadaima.',
+          ja: 'ただいま。',
           meaning: { en: 'I am home.', vi: 'Cháu về rồi đây.' }
         },
         {
           speakerId: 'manager',
-          jp: 'おかえりなさい。',
-          romaji: 'Okaerinasai.',
+          ja: 'おかえりなさい。',
           meaning: { en: 'Welcome back.', vi: 'Anh về rồi đấy à.' }
         },
         {
           speakerId: 'miller',
-          jp: 'これ、京都の おみやげです。',
-          romaji: 'Kore, Kyōto no omiyage desu.',
-          meaning: { en: 'This is a souvenir from Kyoto.', vi: 'Đây là quà Kyoto ạ.' },
-          ruby: [
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' }
-          ]
+          ja: 'これ、{京|きょう}{都|と}の おみやげです。',
+          meaning: { en: 'This is a souvenir from Kyoto.', vi: 'Đây là quà Kyoto ạ.' }
         },
         {
           speakerId: 'manager',
-          jp: 'どうも ありがとう。祇園祭は どうでしたか。',
-          romaji: 'Dōmo arigatō. Gion Matsuri wa dō deshita ka.',
+          ja: 'どうも ありがとう。{祇|ぎ}{園|おん}{祭|まつり}は どうでしたか。',
           meaning: {
             en: 'Thank you. How was the Gion Festival?',
             vi: 'Cảm ơn cháu. Lễ hội Gion thế nào?'
-          },
-          ruby: [
-            { base: '祇', reading: 'ぎ' },
-            { base: '園', reading: 'おん' },
-            { base: '祭', reading: 'まつり' }
-          ]
+          }
         },
         {
           speakerId: 'miller',
-          jp: 'おもしろかったです。とても にぎやかでした。',
-          romaji: 'Omoshirokatta desu. Totemo nigiyaka deshita.',
+          ja: 'おもしろかったです。とても にぎやかでした。',
           meaning: {
             en: 'It was interesting. It was very lively.',
             vi: 'Thú vị ạ. Rất náo nhiệt.'
@@ -505,48 +324,29 @@ export const n5Lesson12: Lesson = {
         },
         {
           speakerId: 'manager',
-          jp: '祇園祭は 京都の お祭りの 中で いちばん ゆうめいですからね。',
-          romaji: 'Gion Matsuri wa Kyōto no omatsuri no naka de ichiban yūmei desu kara ne.',
+          ja: '{祇|ぎ}{園|おん}{祭|まつり}は {京|きょう}{都|と}の お{祭|まつ}りの {中|なか}で いちばん ゆうめいですからね。',
           meaning: {
             en: 'The Gion Festival is the most famous festival in Kyoto, you know.',
             vi: 'Lễ hội Gion nổi tiếng nhất trong các lễ hội ở Kyoto mà.'
-          },
-          ruby: [
-            { base: '祇', reading: 'ぎ' },
-            { base: '園', reading: 'おん' },
-            { base: '祭', reading: 'まつり' },
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '祭', reading: 'まつ' },
-            { base: '中', reading: 'なか' }
-          ]
+          }
         },
         {
           speakerId: 'miller',
-          jp: 'そうですか。写真を たくさん とりました。こちら、どうぞ。',
-          romaji: 'Sō desu ka. Shashin o takusan torimashita. Kochira, dōzo.',
+          ja: 'そうですか。{写|しゃ}{真|しん}を たくさん とりました。こちら、どうぞ。',
           meaning: {
             en: 'Is that so? I took many photos. Here, please look.',
             vi: 'Thế ạ. Cháu chụp rất nhiều ảnh. Đây này bác.'
-          },
-          ruby: [
-            { base: '写', reading: 'しゃ' },
-            { base: '真', reading: 'しん' }
-          ]
+          }
         },
         {
           speakerId: 'manager',
-          jp: 'わあ、すごい 人ですね。',
-          romaji: 'Wā, sugoi hito desu ne.',
-          meaning: { en: 'Wow, what a crowd!', vi: 'Ôi, đông người quá nhỉ!' },
-          ruby: [{ base: '人', reading: 'ひと' }]
+          ja: 'わあ、すごい {人|ひと}ですね。',
+          meaning: { en: 'Wow, what a crowd!', vi: 'Ôi, đông người quá nhỉ!' }
         },
         {
           speakerId: 'miller',
-          jp: 'ええ。少し つかれました。',
-          romaji: 'Ee. Sukoshi tsukaremashita.',
-          meaning: { en: 'Yes. I am a little tired.', vi: 'Vâng. Cháu hơi mệt ạ.' },
-          ruby: [{ base: '少', reading: 'すこ' }]
+          ja: 'ええ。{少|すこ}し つかれました。',
+          meaning: { en: 'Yes. I am a little tired.', vi: 'Vâng. Cháu hơi mệt ạ.' }
         }
       ]
     },
@@ -560,59 +360,34 @@ export const n5Lesson12: Lesson = {
       lines: [
         {
           speakerId: 'yuki',
-          jp: '空港まで バスと 電車と どちらが はやいですか。',
-          romaji: 'Kūkō made basu to densha to dochira ga hayai desu ka.',
+          ja: '{空|くう}{港|こう}まで バスと {電|でん}{車|しゃ}と どちらが はやいですか。',
           meaning: {
             en: 'To the airport, which is faster, the bus or the train?',
             vi: 'Đến sân bay thì xe buýt và tàu điện, cái nào nhanh hơn?'
-          },
-          ruby: [
-            { base: '空', reading: 'くう' },
-            { base: '港', reading: 'こう' },
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' }
-          ]
+          }
         },
         {
           speakerId: 'tom',
-          jp: '電車の ほうが はやいです。',
-          romaji: 'Densha no hō ga hayai desu.',
-          meaning: { en: 'The train is faster.', vi: 'Tàu điện nhanh hơn.' },
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' }
-          ]
+          ja: '{電|でん}{車|しゃ}の ほうが はやいです。',
+          meaning: { en: 'The train is faster.', vi: 'Tàu điện nhanh hơn.' }
         },
         {
           speakerId: 'yuki',
-          jp: 'バスは いくらですか。',
-          romaji: 'Basu wa ikura desu ka.',
+          ja: 'バスは いくらですか。',
           meaning: { en: 'How much is the bus?', vi: 'Xe buýt bao nhiêu tiền?' }
         },
         {
           speakerId: 'tom',
-          jp: '900円です。電車は 1,200円です。',
-          romaji: 'Kyū-hyaku en desu. Densha wa sen ni-hyaku en desu.',
+          ja: '900{円|えん}です。{電|でん}{車|しゃ}は 1,200{円|えん}です。',
           meaning: {
             en: '900 yen. The train is 1,200 yen.',
             vi: '900 yen. Tàu điện 1.200 yen.'
-          },
-          ruby: [
-            { base: '円', reading: 'えん' },
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' },
-            { base: '円', reading: 'えん' }
-          ]
+          }
         },
         {
           speakerId: 'yuki',
-          jp: 'じゃ、電車に します。',
-          romaji: 'Ja, densha ni shimasu.',
-          meaning: { en: 'Then I will take the train.', vi: 'Vậy tôi đi tàu điện.' },
-          ruby: [
-            { base: '電', reading: 'でん' },
-            { base: '車', reading: 'しゃ' }
-          ]
+          ja: 'じゃ、{電|でん}{車|しゃ}に します。',
+          meaning: { en: 'Then I will take the train.', vi: 'Vậy tôi đi tàu điện.' }
         }
       ]
     },
@@ -626,47 +401,29 @@ export const n5Lesson12: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          jp: '日本料理の 中で 何が いちばん おいしいですか。',
-          romaji: 'Nihon ryōri no naka de nani ga ichiban oishii desu ka.',
+          ja: '{日|に}{本|ほん}{料|りょう}{理|り}の {中|なか}で {何|なに}が いちばん おいしいですか。',
           meaning: {
             en: 'Among Japanese dishes, which is the tastiest?',
             vi: 'Trong các món ăn Nhật, món nào ngon nhất?'
-          },
-          ruby: [
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '料', reading: 'りょう' },
-            { base: '理', reading: 'り' },
-            { base: '中', reading: 'なか' },
-            { base: '何', reading: 'なに' }
-          ]
+          }
         },
         {
           speakerId: 'ken',
-          jp: 'てんぷらが いちばん おいしいです。',
-          romaji: 'Tenpura ga ichiban oishii desu.',
+          ja: 'てんぷらが いちばん おいしいです。',
           meaning: { en: 'Tempura is the best.', vi: 'Tempura ngon nhất.' }
         },
         {
           speakerId: 'lin',
-          jp: 'すき焼きと 刺身と どちらが すきですか。',
-          romaji: 'Sukiyaki to sashimi to dochira ga suki desu ka.',
+          ja: 'すき{焼|や}きと {刺|さ}{身|み}と どちらが すきですか。',
           meaning: {
             en: 'Which do you like better, sukiyaki or sashimi?',
             vi: 'Sukiyaki và sashimi, anh thích cái nào hơn?'
-          },
-          ruby: [
-            { base: '焼', reading: 'や' },
-            { base: '刺', reading: 'さ' },
-            { base: '身', reading: 'み' }
-          ]
+          }
         },
         {
           speakerId: 'ken',
-          jp: 'どちらも 好きです。',
-          romaji: 'Dochira mo suki desu.',
-          meaning: { en: 'I like both.', vi: 'Tôi thích cả hai.' },
-          ruby: [{ base: '好', reading: 'す' }]
+          ja: 'どちらも {好|す}きです。',
+          meaning: { en: 'I like both.', vi: 'Tôi thích cả hai.' }
         }
       ]
     }
@@ -676,34 +433,23 @@ export const n5Lesson12: Lesson = {
       pattern: 'N / na-adj でした / じゃありませんでした',
       flashcardSentences: [
         {
-          jp: '先週は 暇じゃ ありませんでした。',
-          romaji: 'Senshū wa hima ja arimasen deshita.',
-          meaning: { en: "I wasn't free last week.", vi: 'Tuần trước tôi không rảnh.' },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '週', reading: 'しゅう' },
-            { base: '暇', reading: 'ひま' }
-          ]
+          ja: '{先|せん}{週|しゅう}は {暇|ひま}じゃ ありませんでした。',
+          meaning: { en: "I wasn't free last week.", vi: 'Tuần trước tôi không rảnh.' }
         },
         {
-          jp: 'きのうは 雨でした。',
-          romaji: 'Kinō wa ame deshita.',
-          meaning: { en: 'It rained yesterday.', vi: 'Hôm qua trời mưa.' },
-          ruby: [{ base: '雨', reading: 'あめ' }]
+          ja: 'きのうは {雨|あめ}でした。',
+          meaning: { en: 'It rained yesterday.', vi: 'Hôm qua trời mưa.' }
         },
         {
-          jp: 'きのうの パーティーは にぎやかでした。',
-          romaji: 'Kinō no pātī wa nigiyaka deshita.',
+          ja: 'きのうの パーティーは にぎやかでした。',
           meaning: { en: "Yesterday's party was lively.", vi: 'Bữa tiệc hôm qua náo nhiệt.' }
         },
         {
-          jp: 'おとといは 休みじゃ ありませんでした。',
-          romaji: 'Ototoi wa yasumi ja arimasen deshita.',
+          ja: 'おとといは {休|やす}みじゃ ありませんでした。',
           meaning: {
             en: "The day before yesterday wasn't a day off.",
             vi: 'Hôm kia không phải ngày nghỉ.'
-          },
-          ruby: [{ base: '休', reading: 'やす' }]
+          }
         }
       ],
       highlights: ['でした', 'じゃ', 'ありませんでした'],
@@ -714,41 +460,26 @@ export const n5Lesson12: Lesson = {
       },
       examples: [
         {
-          jp: 'きのうは 雨でした。',
-          romaji: 'Kinō wa ame deshita.',
-          meaning: { en: 'It rained yesterday.', vi: 'Hôm qua trời mưa.' },
-          ruby: [{ base: '雨', reading: 'あめ' }]
+          ja: 'きのうは {雨|あめ}でした。',
+          meaning: { en: 'It rained yesterday.', vi: 'Hôm qua trời mưa.' }
         },
         {
-          jp: 'きのうの 試験は 簡単じゃ ありませんでした。',
-          romaji: 'Kinō no shiken wa kantan ja arimasen deshita.',
-          meaning: { en: "Yesterday's exam was not easy.", vi: 'Bài thi hôm qua không dễ.' },
-          ruby: [
-            { base: '試', reading: 'し' },
-            { base: '験', reading: 'けん' },
-            { base: '簡', reading: 'かん' },
-            { base: '単', reading: 'たん' }
-          ]
+          ja: 'きのうの {試|し}{験|けん}は {簡|かん}{単|たん}じゃ ありませんでした。',
+          meaning: { en: "Yesterday's exam was not easy.", vi: 'Bài thi hôm qua không dễ.' }
         }
       ],
       answers: {
         examples: [
           {
-            jp: '京都は 静かでしたか。',
-            romaji: 'Kyōto wa shizuka deshita ka.',
+            ja: '{京|きょう}{都|と}は {静|しず}かでしたか。',
             meaning: { en: 'Was Kyoto quiet?', vi: 'Kyoto có yên tĩnh không?' },
-            ruby: [
-              { base: '京', reading: 'きょう' },
-              { base: '都', reading: 'と' },
-              { base: '静', reading: 'しず' }
-            ],
+
             dialogueGroup: 'qa-12-1-1'
           },
           {
-            jp: 'いいえ、静かじゃ ありませんでした。',
-            romaji: 'Iie, shizuka ja arimasen deshita.',
+            ja: 'いいえ、{静|しず}かじゃ ありませんでした。',
             meaning: { en: 'No, it was not quiet.', vi: 'Không, không yên tĩnh.' },
-            ruby: [{ base: '静', reading: 'しず' }],
+
             dialogueGroup: 'qa-12-1-1'
           }
         ]
@@ -758,85 +489,53 @@ export const n5Lesson12: Lesson = {
       pattern: 'i-adj かったです / くなかったです',
       flashcardSentences: [
         {
-          jp: '旅行は 楽しかったです。',
-          romaji: 'Ryokō wa tanoshikatta desu.',
-          meaning: { en: 'The trip was fun.', vi: 'Chuyến du lịch rất vui.' },
-          ruby: [
-            { base: '旅', reading: 'りょ' },
-            { base: '行', reading: 'こう' },
-            { base: '楽', reading: 'たの' }
-          ]
+          ja: '{旅|りょ}{行|こう}は {楽|たの}しかったです。',
+          meaning: { en: 'The trip was fun.', vi: 'Chuyến du lịch rất vui.' }
         },
         {
-          jp: 'きのうは あまり 寒くなかったです。',
-          romaji: 'Kinō wa amari samukunakatta desu.',
-          meaning: { en: "It wasn't very cold yesterday.", vi: 'Hôm qua trời không lạnh lắm.' },
-          ruby: [{ base: '寒', reading: 'さむ' }]
+          ja: 'きのうは あまり {寒|さむ}くなかったです。',
+          meaning: { en: "It wasn't very cold yesterday.", vi: 'Hôm qua trời không lạnh lắm.' }
         },
         {
-          jp: 'きのうは 天気が よかったです。',
-          romaji: 'Kinō wa tenki ga yokatta desu.',
-          meaning: { en: 'The weather was nice yesterday.', vi: 'Hôm qua trời đẹp.' },
-          ruby: [
-            { base: '天', reading: 'てん' },
-            { base: '気', reading: 'き' }
-          ]
+          ja: 'きのうは {天|てん}{気|き}が よかったです。',
+          meaning: { en: 'The weather was nice yesterday.', vi: 'Hôm qua trời đẹp.' }
         }
       ],
       highlights: ['かった', 'です', 'く', 'なかった', 'です'],
       title: { en: 'Past tense (i-adjectives)', vi: 'Quá khứ (tính từ い)' },
       explanation: {
-        en: 'Drop the last い, then add かったです for past affirmative (暑い -> 暑かったです) or くなかったです for past negative (暑くなかったです). Do not use でした with an い-adjective (not 暑いでした). いい changes to よ: よかったです, よくなかったです.',
-        vi: 'Bỏ い cuối, rồi thêm かったです cho khẳng định quá khứ (暑い -> 暑かったです) hoặc くなかったです cho phủ định quá khứ (暑くなかったです). Không dùng でした với tính từ い (không nói 暑いでした). いい đổi thành よ: よかったです, よくなかったです.'
+        en: 'Drop the last い, then add かったです for past affirmative ({暑|あつ}い -> {暑|あつ}かったです) or くなかったです for past negative ({暑|あつ}くなかったです). Do not use でした with an い-adjective (not {暑|あつ}いでした). いい changes to よ: よかったです, よくなかったです.',
+        vi: 'Bỏ い cuối, rồi thêm かったです cho khẳng định quá khứ ({暑|あつ}い -> {暑|あつ}かったです) hoặc くなかったです cho phủ định quá khứ ({暑|あつ}くなかったです). Không dùng でした với tính từ い (không nói {暑|あつ}いでした). いい đổi thành よ: よかったです, よくなかったです.'
       },
-      explanationRuby: [
-        { base: '暑', reading: 'あつ' },
-        { base: '暑', reading: 'あつ' },
-        { base: '暑', reading: 'あつ' },
-        { base: '暑', reading: 'あつ' }
-      ],
+
       examples: [
         {
-          jp: 'きのうは 暑かったです。',
-          romaji: 'Kinō wa atsukatta desu.',
-          meaning: { en: 'It was hot yesterday.', vi: 'Hôm qua trời nóng.' },
-          ruby: [{ base: '暑', reading: 'あつ' }]
+          ja: 'きのうは {暑|あつ}かったです。',
+          meaning: { en: 'It was hot yesterday.', vi: 'Hôm qua trời nóng.' }
         },
         {
-          jp: 'きのうの パーティーは あまり 楽しくなかったです。',
-          romaji: 'Kinō no pātī wa amari tanoshikunakatta desu.',
+          ja: 'きのうの パーティーは あまり {楽|たの}しくなかったです。',
           meaning: {
             en: "Yesterday's party was not very fun.",
             vi: 'Bữa tiệc hôm qua không vui lắm.'
-          },
-          ruby: [{ base: '楽', reading: 'たの' }]
+          }
         }
       ],
       answers: {
         examples: [
           {
-            jp: '旅行は 楽しかったですか。',
-            romaji: 'Ryokō wa tanoshikatta desu ka.',
+            ja: '{旅|りょ}{行|こう}は {楽|たの}しかったですか。',
             meaning: { en: 'Was the trip fun?', vi: 'Chuyến du lịch có vui không?' },
-            ruby: [
-              { base: '旅', reading: 'りょ' },
-              { base: '行', reading: 'こう' },
-              { base: '楽', reading: 'たの' }
-            ],
+
             dialogueGroup: 'qa-12-2-1'
           },
           {
-            jp: 'はい、とても 楽しかったです。天気も よかったです。',
-            romaji: 'Hai, totemo tanoshikatta desu. Tenki mo yokatta desu.',
+            ja: 'はい、とても {楽|たの}しかったです。{天|てん}{気|き}も よかったです。',
             meaning: {
               en: 'Yes, very fun. The weather was good too.',
               vi: 'Vâng, rất vui. Thời tiết cũng đẹp.'
             },
-            ruby: [
-              { base: '楽', reading: 'たの' },
-              { base: '天', reading: 'てん' },
-              { base: '気', reading: 'き' }
-            ],
+
             dialogueGroup: 'qa-12-2-1'
           }
         ]
@@ -846,16 +545,8 @@ export const n5Lesson12: Lesson = {
       pattern: 'N1 は N2 より adj',
       flashcardSentences: [
         {
-          jp: '東京は 大阪より 大きいです。',
-          romaji: 'Tōkyō wa Ōsaka yori ōkii desu.',
-          meaning: { en: 'Tokyo is bigger than Osaka.', vi: 'Tokyo lớn hơn Osaka.' },
-          ruby: [
-            { base: '東', reading: 'とう' },
-            { base: '京', reading: 'きょう' },
-            { base: '大', reading: 'おお' },
-            { base: '阪', reading: 'さか' },
-            { base: '大', reading: 'おお' }
-          ]
+          ja: '{東|とう}{京|きょう}は {大|おお}{阪|さか}より {大|おお}きいです。',
+          meaning: { en: 'Tokyo is bigger than Osaka.', vi: 'Tokyo lớn hơn Osaka.' }
         }
       ],
       highlights: ['は', 'より'],
@@ -866,53 +557,32 @@ export const n5Lesson12: Lesson = {
       },
       examples: [
         {
-          jp: '北海道は 九州より 大きいです。',
-          romaji: 'Hokkaidō wa Kyūshū yori ōkii desu.',
-          meaning: { en: 'Hokkaido is larger than Kyushu.', vi: 'Hokkaido lớn hơn Kyushu.' },
-          ruby: [
-            { base: '北', reading: 'ほっ' },
-            { base: '海', reading: 'かい' },
-            { base: '道', reading: 'どう' },
-            { base: '九', reading: 'きゅう' },
-            { base: '州', reading: 'しゅう' },
-            { base: '大', reading: 'おお' }
-          ]
+          ja: '{北|ほっ}{海|かい}{道|どう}は {九|きゅう}{州|しゅう}より {大|おお}きいです。',
+          meaning: { en: 'Hokkaido is larger than Kyushu.', vi: 'Hokkaido lớn hơn Kyushu.' }
         },
         {
-          jp: 'この 車は あの 車より 新しいです。',
-          romaji: 'Kono kuruma wa ano kuruma yori atarashii desu.',
+          ja: 'この {車|くるま}は あの {車|くるま}より {新|あたら}しいです。',
           meaning: {
             en: 'This car is newer than that one.',
             vi: 'Chiếc xe này mới hơn chiếc xe kia.'
-          },
-          ruby: [
-            { base: '車', reading: 'くるま' },
-            { base: '車', reading: 'くるま' },
-            { base: '新', reading: 'あたら' }
-          ]
+          }
         }
       ],
       answers: {
         examples: [
           {
-            jp: 'ニューヨークは 大阪より 寒いですか。',
-            romaji: 'Nyū Yōku wa Ōsaka yori samui desu ka.',
+            ja: 'ニューヨークは {大|おお}{阪|さか}より {寒|さむ}いですか。',
             meaning: {
               en: 'Is New York colder than Osaka?',
               vi: 'New York có lạnh hơn Osaka không?'
             },
-            ruby: [
-              { base: '大', reading: 'おお' },
-              { base: '阪', reading: 'さか' },
-              { base: '寒', reading: 'さむ' }
-            ],
+
             dialogueGroup: 'qa-12-3-1'
           },
           {
-            jp: 'はい、ずっと 寒いです。',
-            romaji: 'Hai, zutto samui desu.',
+            ja: 'はい、ずっと {寒|さむ}いです。',
             meaning: { en: 'Yes, much colder.', vi: 'Vâng, lạnh hơn nhiều.' },
-            ruby: [{ base: '寒', reading: 'さむ' }],
+
             dialogueGroup: 'qa-12-3-1'
           }
         ]
@@ -922,33 +592,21 @@ export const n5Lesson12: Lesson = {
       pattern: 'N1 と N2 と どちらが / N の ほうが',
       flashcardSentences: [
         {
-          jp: 'コーヒーと 紅茶と どちらが 好きですか。',
-          romaji: 'Kōhī to kōcha to dochira ga suki desu ka.',
+          ja: 'コーヒーと {紅|こう}{茶|ちゃ}と どちらが {好|す}きですか。',
           meaning: {
             en: 'Which do you like better, coffee or tea?',
             vi: 'Bạn thích cà phê hay trà hơn?'
-          },
-          ruby: [
-            { base: '紅', reading: 'こう' },
-            { base: '茶', reading: 'ちゃ' },
-            { base: '好', reading: 'す' }
-          ]
+          }
         },
         {
-          jp: '紅茶の ほうが 好きです。',
-          romaji: 'Kōcha no hō ga suki desu.',
+          ja: '{紅|こう}{茶|ちゃ}の ほうが {好|す}きです。',
           meaning: {
             en: 'I like tea better. (answer to "Which do you like better, coffee or tea?")',
             vi: 'Tôi thích trà hơn. (trả lời câu "Bạn thích cà phê hay trà hơn?")'
-          },
-          ruby: [
-            { base: '紅', reading: 'こう' },
-            { base: '茶', reading: 'ちゃ' },
-            { base: '好', reading: 'す' }
-          ]
+          }
         }
       ],
-      highlights: ['と', 'どちら', 'が', '方', 'が'],
+      highlights: ['と', 'どちら', 'が', 'ほう', 'が'],
       title: { en: 'Which is more? (どちら)', vi: 'Cái nào hơn? (どちら)' },
       explanation: {
         en: 'Ask which of two is more with N1 と N2 と どちらが adjective ですか.',
@@ -962,97 +620,64 @@ export const n5Lesson12: Lesson = {
         },
         examples: [
           {
-            jp: 'サッカーと 野球と どちらが おもしろいですか。',
-            romaji: 'Sakkā to yakyū to dochira ga omoshiroi desu ka.',
+            ja: 'サッカーと {野|や}{球|きゅう}と どちらが おもしろいですか。',
             meaning: {
               en: 'Soccer or baseball - which is more interesting?',
               vi: 'Bóng đá và bóng chày, môn nào thú vị hơn?'
             },
-            ruby: [
-              { base: '野', reading: 'や' },
-              { base: '球', reading: 'きゅう' }
-            ],
+
             dialogueGroup: 'qa-12-4-1'
           },
           {
-            jp: 'サッカーの ほうが おもしろいです。',
-            romaji: 'Sakkā no hō ga omoshiroi desu.',
+            ja: 'サッカーの ほうが おもしろいです。',
             meaning: { en: 'Soccer is more interesting.', vi: 'Bóng đá thú vị hơn.' },
-            ruby: [{ base: '方', reading: 'ほう' }],
+
             dialogueGroup: 'qa-12-4-1'
           },
           {
-            jp: '海と 山と どちらが 好きですか。',
-            romaji: 'Umi to yama to dochira ga suki desu ka.',
+            ja: '{海|うみ}と {山|やま}と どちらが {好|す}きですか。',
             meaning: {
               en: 'Which do you like better, the sea or the mountains?',
               vi: 'Biển và núi, anh/chị thích nơi nào hơn?'
             },
-            ruby: [
-              { base: '海', reading: 'うみ' },
-              { base: '山', reading: 'やま' },
-              { base: '好', reading: 'す' }
-            ],
+
             dialogueGroup: 'qa-12-4-2'
           },
           {
-            jp: 'どちらも 好きです。',
-            romaji: 'Dochira mo suki desu.',
+            ja: 'どちらも {好|す}きです。',
             meaning: { en: 'I like both.', vi: 'Tôi thích cả hai.' },
-            ruby: [{ base: '好', reading: 'す' }],
+
             dialogueGroup: 'qa-12-4-2'
           }
         ]
       }
     },
     {
-      pattern: 'N [の 中] で 何 / どこ / だれ / いつ が いちばん',
+      pattern: 'N [の {中|なか}] で {何|なに} / どこ / だれ / いつ が いちばん',
       flashcardSentences: [
         {
-          jp: '家族の 中で だれが いちばん 背が 高いですか。',
-          romaji: 'Kazoku no naka de dare ga ichiban se ga takai desu ka.',
+          ja: '{家|か}{族|ぞく}の {中|なか}で だれが いちばん {背|せ}が {高|たか}いですか。',
           meaning: {
             en: 'Who is the tallest in your family?',
             vi: 'Trong gia đình bạn, ai cao nhất?'
-          },
-          ruby: [
-            { base: '家', reading: 'か' },
-            { base: '族', reading: 'ぞく' },
-            { base: '中', reading: 'なか' },
-            { base: '背', reading: 'せ' },
-            { base: '高', reading: 'たか' }
-          ]
+          }
         },
         {
-          jp: '父が いちばん 背が 高いです。',
-          romaji: 'Chichi ga ichiban se ga takai desu.',
+          ja: '{父|ちち}が いちばん {背|せ}が {高|たか}いです。',
           meaning: {
             en: 'My father is the tallest.',
             vi: 'Bố tôi cao nhất.'
-          },
-          ruby: [
-            { base: '父', reading: 'ちち' },
-            { base: '背', reading: 'せ' },
-            { base: '高', reading: 'たか' }
-          ]
+          }
         }
       ],
-      patternRuby: [
-        { base: '中', reading: 'なか' },
-        { base: '何', reading: 'なに' },
-        { base: '一', reading: 'いち' },
-        { base: '番', reading: 'ばん' }
-      ],
+
       highlights: ['で', 'が', 'いちばん'],
       title: { en: 'Superlative (いちばん)', vi: 'So sánh nhất (いちばん)' },
       explanation: {
-        en: 'Mark the range with で (optional の 中で). Ask with 何/どこ/だれ/いつ + が + いちばん + adjective.',
-        vi: 'Đánh dấu phạm vi bằng で (có thể thêm の 中で). Hỏi: 何/どこ/だれ/いつ + が + いちばん + tính từ.'
+        en: 'Mark the range with で (optional の {中|なか}で). Ask with {何|なに}/どこ/だれ/いつ + が + いちばん + adjective.',
+        vi: 'Đánh dấu phạm vi bằng で (có thể thêm の {中|なか}で). Hỏi: {何|なに}/どこ/だれ/いつ + が + いちばん + tính từ.'
       },
-      explanationRuby: [
-        { base: '中', reading: 'なか' },
-        { base: '何', reading: 'なに' }
-      ],
+
       examples: [],
       answers: {
         explanation: {
@@ -1061,49 +686,33 @@ export const n5Lesson12: Lesson = {
         },
         examples: [
           {
-            jp: '1年で いつが いちばん 寒いですか。',
-            romaji: 'Ichi-nen de itsu ga ichiban samui desu ka.',
+            ja: '1{年|ねん}で いつが いちばん {寒|さむ}いですか。',
             meaning: {
               en: 'In a year, when is the coldest?',
               vi: 'Trong một năm, thời điểm nào lạnh nhất?'
             },
-            ruby: [
-              { base: '年', reading: 'ねん' },
-              { base: '寒', reading: 'さむ' }
-            ],
+
             dialogueGroup: 'qa-12-5-1'
           },
           {
-            jp: '2月が いちばん 寒いです。',
-            romaji: 'Ni-gatsu ga ichiban samui desu.',
+            ja: '2{月|がつ}が いちばん {寒|さむ}いです。',
             meaning: { en: 'February is the coldest.', vi: 'Tháng 2 lạnh nhất.' },
-            ruby: [
-              { base: '月', reading: 'がつ' },
-              { base: '寒', reading: 'さむ' }
-            ],
+
             dialogueGroup: 'qa-12-5-1'
           },
           {
-            jp: '1年で いつが いちばん 好きですか。',
-            romaji: 'Ichi-nen de itsu ga ichiban suki desu ka.',
+            ja: '1{年|ねん}で いつが いちばん {好|す}きですか。',
             meaning: {
               en: 'In a year, which season do you like best?',
               vi: 'Trong một năm, anh/chị thích nhất mùa nào?'
             },
-            ruby: [
-              { base: '年', reading: 'ねん' },
-              { base: '好', reading: 'す' }
-            ],
+
             dialogueGroup: 'qa-12-5-2'
           },
           {
-            jp: '夏が いちばん 好きです。',
-            romaji: 'Natsu ga ichiban suki desu.',
+            ja: '{夏|なつ}が いちばん {好|す}きです。',
             meaning: { en: 'I like summer best.', vi: 'Tôi thích nhất mùa hè.' },
-            ruby: [
-              { base: '夏', reading: 'なつ' },
-              { base: '好', reading: 'す' }
-            ],
+
             dialogueGroup: 'qa-12-5-2'
           }
         ]
@@ -1113,43 +722,32 @@ export const n5Lesson12: Lesson = {
       pattern: 'i-adj の',
       flashcardSentences: [
         {
-          jp: '私の 傘は あの 黒いのです。',
-          romaji: 'Watashi no kasa wa ano kuroi no desu.',
+          ja: '{私|わたし}の {傘|かさ}は あの {黒|くろ}いのです。',
           meaning: {
             en: 'My umbrella is that black one.',
             vi: 'Cái ô của tôi là cái màu đen kia.'
-          },
-          ruby: [
-            { base: '私', reading: 'わたし' },
-            { base: '傘', reading: 'かさ' },
-            { base: '黒', reading: 'くろ' }
-          ]
+          }
         }
       ],
       highlights: ['の'],
       title: { en: 'Adjective + の (one)', vi: 'Tính từ い + の (cái nào)' },
       explanation: {
-        en: 'After an i-adjective, の stands in for a noun just mentioned: 大きいの means "the big one".',
-        vi: 'Sau tính từ い, の thay cho danh từ vừa nói: 大きいの nghĩa "cái lớn".'
+        en: 'After an i-adjective, の stands in for a noun just mentioned: {大|おお}きいの means "the big one".',
+        vi: 'Sau tính từ い, の thay cho danh từ vừa nói: {大|おお}きいの nghĩa "cái lớn".'
       },
-      explanationRuby: [{ base: '大', reading: 'おお' }],
+
       examples: [],
       answers: {
         examples: [
           {
-            jp: 'カリナさんの かばんは どれですか。',
-            romaji: 'Karina-san no kaban wa dore desu ka.',
+            ja: 'カリナさんの かばんは どれですか。',
             meaning: { en: "Which bag is Karina's?", vi: 'Cặp của chị Karina là cái nào?' },
             dialogueGroup: 'qa-12-6-1'
           },
           {
-            jp: 'あの 赤くて、大きいのです。',
-            romaji: 'Ano akakute, ōkii no desu.',
+            ja: 'あの {赤|あか}くて、{大|おお}きいのです。',
             meaning: { en: 'That big red one.', vi: 'Là cái lớn màu đỏ kia.' },
-            ruby: [
-              { base: '赤', reading: 'あか' },
-              { base: '大', reading: 'おお' }
-            ],
+
             dialogueGroup: 'qa-12-6-1'
           }
         ]
@@ -1160,90 +758,51 @@ export const n5Lesson12: Lesson = {
     {
       id: 'reading-lesson12-weather',
       title: { en: 'Yesterday\u0027s weather', vi: 'Thời tiết hôm qua' },
-      titleJp: 'きのうの 天気',
-      titleRuby: [
-        { base: '天', reading: 'てん' },
-        { base: '気', reading: 'き' }
-      ],
+      titleJa: 'きのうの {天|てん}{気|き}',
+
       lines: [
         {
-          jp: 'きのう 京都に 行きました。',
-          romaji: 'Kinō Kyōto ni ikimashita.',
-          meaning: { en: 'I went to Kyoto yesterday.', vi: 'Hôm qua tôi đi đến Kyoto.' },
-          ruby: [
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '行', reading: 'い' }
-          ]
+          ja: 'きのう {京|きょう}{都|と}に {行|い}きました。',
+          meaning: { en: 'I went to Kyoto yesterday.', vi: 'Hôm qua tôi đi đến Kyoto.' }
         },
         {
-          jp: '午前は 雨でした。午後は くもりでした。',
-          romaji: 'Gozen wa ame deshita. Gogo wa kumori deshita.',
+          ja: '{午|ご}{前|ぜん}は {雨|あめ}でした。{午|ご}{後|ご}は くもりでした。',
           meaning: {
             en: 'In the morning it rained. In the afternoon it was cloudy.',
             vi: 'Buổi sáng trời mưa. Buổi chiều trời có mây.'
-          },
-          ruby: [
-            { base: '午', reading: 'ご' },
-            { base: '前', reading: 'ぜん' },
-            { base: '雨', reading: 'あめ' },
-            { base: '午', reading: 'ご' },
-            { base: '後', reading: 'ご' }
-          ]
+          }
         },
         {
-          jp: '夜は 少し 寒かったです。',
-          romaji: 'Yoru wa sukoshi samukatta desu.',
-          meaning: { en: 'At night it was a little cold.', vi: 'Buổi tối hơi lạnh.' },
-          ruby: [
-            { base: '夜', reading: 'よる' },
-            { base: '少', reading: 'すこ' },
-            { base: '寒', reading: 'さむ' }
-          ]
+          ja: '{夜|よる}は {少|すこ}し {寒|さむ}かったです。',
+          meaning: { en: 'At night it was a little cold.', vi: 'Buổi tối hơi lạnh.' }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'Where did the speaker go yesterday?', vi: 'Hôm qua người nói đi đâu?' },
-          jp: 'きのう どこへ 行きましたか。',
-          ruby: [{ base: '行', reading: 'い' }],
+          ja: 'きのう どこへ {行|い}きましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Kyoto', vi: 'Kyoto' },
-              jp: '京都',
-              ruby: [
-                { base: '京', reading: 'きょう' },
-                { base: '都', reading: 'と' }
-              ]
+              ja: '{京|きょう}{都|と}'
             },
             {
               id: 'b',
               label: { en: 'Osaka', vi: 'Osaka' },
-              jp: '大阪',
-              ruby: [
-                { base: '大', reading: 'おお' },
-                { base: '阪', reading: 'さか' }
-              ]
+              ja: '{大|おお}{阪|さか}'
             },
             {
               id: 'c',
               label: { en: 'Tokyo', vi: 'Tokyo' },
-              jp: '東京',
-              ruby: [
-                { base: '東', reading: 'とう' },
-                { base: '京', reading: 'きょう' }
-              ]
+              ja: '{東|とう}{京|きょう}'
             },
             {
               id: 'd',
               label: { en: 'Hong Kong', vi: 'Hồng Kông' },
-              jp: '香港',
-              ruby: [
-                { base: '香', reading: 'ホン' },
-                { base: '港', reading: 'コン' }
-              ]
+              ja: '{香|ホン}{港|コン}'
             }
           ],
           correctId: 'a'
@@ -1254,37 +813,28 @@ export const n5Lesson12: Lesson = {
             en: 'What was the weather in the morning?',
             vi: 'Buổi sáng thời tiết thế nào?'
           },
-          jp: '午前は どんな 天気でしたか。',
-          ruby: [
-            { base: '午', reading: 'ご' },
-            { base: '前', reading: 'ぜん' },
-            { base: '天', reading: 'てん' },
-            { base: '気', reading: 'き' }
-          ],
+          ja: '{午|ご}{前|ぜん}は どんな {天|てん}{気|き}でしたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Rain', vi: 'Mưa' },
-              jp: '雨',
-              ruby: [{ base: '雨', reading: 'あめ' }]
+              ja: '{雨|あめ}'
             },
             {
               id: 'b',
               label: { en: 'Snow', vi: 'Tuyết' },
-              jp: '雪',
-              ruby: [{ base: '雪', reading: 'ゆき' }]
+              ja: '{雪|ゆき}'
             },
             {
               id: 'c',
               label: { en: 'Sunny', vi: 'Nắng' },
-              jp: '晴れ',
-              ruby: [{ base: '晴', reading: 'は' }]
+              ja: '{晴|は}れ'
             },
             {
               id: 'd',
               label: { en: 'Windy', vi: 'Gió' },
-              jp: '風',
-              ruby: [{ base: '風', reading: 'かぜ' }]
+              ja: '{風|かぜ}'
             }
           ],
           correctId: 'a'
@@ -1292,35 +842,28 @@ export const n5Lesson12: Lesson = {
         {
           id: 'q3',
           question: { en: 'How was the weather at night?', vi: 'Buổi tối thời tiết thế nào?' },
-          jp: '夜は どうでしたか。',
-          ruby: [{ base: '夜', reading: 'よる' }],
+          ja: '{夜|よる}は どうでしたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'A little cold', vi: 'Hơi lạnh' },
-              jp: '少し 寒かったです',
-              ruby: [
-                { base: '少', reading: 'すこ' },
-                { base: '寒', reading: 'さむ' }
-              ]
+              ja: '{少|すこ}し {寒|さむ}かったです'
             },
             {
               id: 'b',
               label: { en: 'Very hot', vi: 'Rất nóng' },
-              jp: 'とても 暑かったです',
-              ruby: [{ base: '暑', reading: 'あつ' }]
+              ja: 'とても {暑|あつ}かったです'
             },
             {
               id: 'c',
               label: { en: 'Rainy', vi: 'Mưa' },
-              jp: '雨でした',
-              ruby: [{ base: '雨', reading: 'あめ' }]
+              ja: '{雨|あめ}でした'
             },
             {
               id: 'd',
               label: { en: 'Warm', vi: 'Ấm' },
-              jp: '暖かかったです',
-              ruby: [{ base: '暖', reading: 'あたた' }]
+              ja: '{暖|あたた}かかったです'
             }
           ],
           correctId: 'a'
@@ -1330,44 +873,28 @@ export const n5Lesson12: Lesson = {
     {
       id: 'reading-lesson12-party',
       title: { en: 'The party yesterday', vi: 'Bữa tiệc hôm qua' },
-      titleJp: 'きのうの パーティー',
+      titleJa: 'きのうの パーティー',
       lines: [
         {
-          jp: 'きのう 会社の パーティーに 行きました。',
-          romaji: 'Kinō kaisha no pātī ni ikimashita.',
+          ja: 'きのう {会|かい}{社|しゃ}の パーティーに {行|い}きました。',
           meaning: {
             en: 'I went to the company party yesterday.',
             vi: 'Hôm qua tôi đi tiệc công ty.'
-          },
-          ruby: [
-            { base: '会', reading: 'かい' },
-            { base: '社', reading: 'しゃ' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         },
         {
-          jp: 'とても にぎやかでした。人が たくさん いました。',
-          romaji: 'Totemo nigiyaka deshita. Hito ga takusan imashita.',
+          ja: 'とても にぎやかでした。{人|ひと}が たくさん いました。',
           meaning: {
             en: 'It was very lively. There were many people.',
             vi: 'Rất náo nhiệt. Có rất nhiều người.'
-          },
-          ruby: [{ base: '人', reading: 'ひと' }]
+          }
         },
         {
-          jp: '食べ物も おいしかったです。初めて すき焼きを 食べました。',
-          romaji: 'Tabemono mo oishikatta desu. Hajimete sukiyaki o tabemashita.',
+          ja: '{食|た}べ{物|べ}も おいしかったです。{初|はじ}めて すき{焼|や}きを {食|た}べました。',
           meaning: {
             en: 'The food was delicious too. I ate sukiyaki for the first time.',
             vi: 'Đồ ăn cũng ngon. Lần đầu tôi ăn sukiyaki.'
-          },
-          ruby: [
-            { base: '食', reading: 'た' },
-            { base: '物', reading: 'べ' },
-            { base: '初', reading: 'はじ' },
-            { base: '焼', reading: 'や' },
-            { base: '食', reading: 'た' }
-          ]
+          }
         }
       ],
       questions: [
@@ -1377,45 +904,28 @@ export const n5Lesson12: Lesson = {
             en: 'What event did the speaker attend?',
             vi: 'Người nói tham dự sự kiện gì?'
           },
-          jp: '何の パーティーに 行きましたか。',
-          ruby: [
-            { base: '何', reading: 'なん' },
-            { base: '行', reading: 'い' }
-          ],
+          ja: '{何|なん}の パーティーに {行|い}きましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'A company party', vi: 'Tiệc công ty' },
-              jp: '会社の パーティー',
-              ruby: [
-                { base: '会', reading: 'かい' },
-                { base: '社', reading: 'しゃ' }
-              ]
+              ja: '{会|かい}{社|しゃ}の パーティー'
             },
             {
               id: 'b',
               label: { en: 'A festival', vi: 'Lễ hội' },
-              jp: '祭り',
-              ruby: [{ base: '祭', reading: 'まつ' }]
+              ja: '{祭|まつ}り'
             },
             {
               id: 'c',
               label: { en: 'A wedding', vi: 'Đám cưới' },
-              jp: '結婚式',
-              ruby: [
-                { base: '結', reading: 'けっ' },
-                { base: '婚', reading: 'こん' },
-                { base: '式', reading: 'しき' }
-              ]
+              ja: '{結|けっ}{婚|こん}{式|しき}'
             },
             {
               id: 'd',
               label: { en: 'A class', vi: 'Lớp học' },
-              jp: '授業',
-              ruby: [
-                { base: '授', reading: 'じゅ' },
-                { base: '業', reading: 'ぎょう' }
-              ]
+              ja: '{授|じゅ}{業|ぎょう}'
             }
           ],
           correctId: 'a'
@@ -1423,28 +933,23 @@ export const n5Lesson12: Lesson = {
         {
           id: 'q2',
           question: { en: 'How was the party?', vi: 'Bữa tiệc thế nào?' },
-          jp: 'パーティーは どうでしたか。',
+          ja: 'パーティーは どうでしたか。',
           choices: [
             {
               id: 'a',
               label: { en: 'Very lively', vi: 'Rất náo nhiệt' },
-              jp: 'とても にぎやかでした'
+              ja: 'とても にぎやかでした'
             },
             {
               id: 'b',
               label: { en: 'Very quiet', vi: 'Rất yên tĩnh' },
-              jp: 'とても 静かでした',
-              ruby: [{ base: '静', reading: 'しず' }]
+              ja: 'とても {静|しず}かでした'
             },
-            { id: 'c', label: { en: 'Boring', vi: 'Chán' }, jp: 'つまらなかったです' },
+            { id: 'c', label: { en: 'Boring', vi: 'Chán' }, ja: 'つまらなかったです' },
             {
               id: 'd',
               label: { en: 'Empty', vi: 'Vắng' },
-              jp: '人が 少なかったです',
-              ruby: [
-                { base: '人', reading: 'ひと' },
-                { base: '少', reading: 'すく' }
-              ]
+              ja: '{人|ひと}が {少|すく}なかったです'
             }
           ],
           correctId: 'a'
@@ -1455,22 +960,17 @@ export const n5Lesson12: Lesson = {
             en: 'What did the speaker try for the first time?',
             vi: 'Người nói thử lần đầu món gì?'
           },
-          jp: '初めて 何を 食べましたか。',
-          ruby: [
-            { base: '初', reading: 'はじ' },
-            { base: '何', reading: 'なに' },
-            { base: '食', reading: 'た' }
-          ],
+          ja: '{初|はじ}めて {何|なに}を {食|た}べましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Sukiyaki', vi: 'Sukiyaki' },
-              jp: 'すき焼き',
-              ruby: [{ base: '焼', reading: 'や' }]
+              ja: 'すき{焼|や}き'
             },
-            { id: 'b', label: { en: 'Tempura', vi: 'Tempura' }, jp: 'てんぷら' },
-            { id: 'c', label: { en: 'Sushi', vi: 'Sushi' }, jp: 'すし' },
-            { id: 'd', label: { en: 'Curry', vi: 'Cà ri' }, jp: 'カレー' }
+            { id: 'b', label: { en: 'Tempura', vi: 'Tempura' }, ja: 'てんぷら' },
+            { id: 'c', label: { en: 'Sushi', vi: 'Sushi' }, ja: 'すし' },
+            { id: 'd', label: { en: 'Curry', vi: 'Cà ri' }, ja: 'カレー' }
           ],
           correctId: 'a'
         }
@@ -1479,59 +979,29 @@ export const n5Lesson12: Lesson = {
     {
       id: 'reading-lesson12-travel',
       title: { en: 'Comparing cities', vi: 'So sánh các thành phố' },
-      titleJp: '町を 比べる',
-      titleRuby: [
-        { base: '町', reading: 'まち' },
-        { base: '比', reading: 'くら' }
-      ],
+      titleJa: '{町|まち}を {比|くら}べる',
+
       lines: [
         {
-          jp: 'トムさんは 初めて 日本に 来ました。',
-          romaji: 'Tomu-san wa hajimete Nihon ni kimashita.',
+          ja: 'トムさんは {初|はじ}めて {日|に}{本|ほん}に {来|き}ました。',
           meaning: {
             en: 'Tom came to Japan for the first time.',
             vi: 'Tom đến Nhật lần đầu tiên.'
-          },
-          ruby: [
-            { base: '初', reading: 'はじ' },
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '来', reading: 'き' }
-          ]
+          }
         },
         {
-          jp: '大阪と 京都と どちらが 好きですか。',
-          romaji: 'Ōsaka to Kyōto to dochira ga suki desu ka.',
+          ja: '{大|おお}{阪|さか}と {京|きょう}{都|と}と どちらが {好|す}きですか。',
           meaning: {
             en: 'Which do you like better, Osaka or Kyoto?',
             vi: 'Osaka và Kyoto, anh thích thành phố nào hơn?'
-          },
-          ruby: [
-            { base: '大', reading: 'おお' },
-            { base: '阪', reading: 'さか' },
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '好', reading: 'す' }
-          ]
+          }
         },
         {
-          jp: '京都の ほうが 静かですから、好きです。でも 大阪の ほうが 食べ物が おいしいです。',
-          romaji:
-            'Kyōto no hō ga shizuka desu kara, suki desu. Demo Ōsaka no hō ga tabemono ga oishii desu.',
+          ja: '{京|きょう}{都|と}の ほうが {静|しず}かですから、{好|す}きです。でも {大|おお}{阪|さか}の ほうが {食|た}べ{物|もの}が おいしいです。',
           meaning: {
             en: 'Kyoto is quieter, so I like it. But the food is better in Osaka.',
             vi: 'Kyoto yên tĩnh hơn nên tôi thích. Nhưng đồ ăn ở Osaka ngon hơn.'
-          },
-          ruby: [
-            { base: '京', reading: 'きょう' },
-            { base: '都', reading: 'と' },
-            { base: '静', reading: 'しず' },
-            { base: '好', reading: 'す' },
-            { base: '大', reading: 'おお' },
-            { base: '阪', reading: 'さか' },
-            { base: '食', reading: 'た' },
-            { base: '物', reading: 'もの' }
-          ]
+          }
         }
       ],
       questions: [
@@ -1541,31 +1011,20 @@ export const n5Lesson12: Lesson = {
             en: 'Is this Tom\u0027s first visit to Japan?',
             vi: 'Đây có phải lần đầu Tom đến Nhật?'
           },
-          jp: 'トムさんは 初めて 日本に 来ましたか。',
-          ruby: [
-            { base: '初', reading: 'はじ' },
-            { base: '日', reading: 'に' },
-            { base: '本', reading: 'ほん' },
-            { base: '来', reading: 'き' }
-          ],
+          ja: 'トムさんは {初|はじ}めて {日|に}{本|ほん}に {来|き}ましたか。',
+
           choices: [
-            { id: 'a', label: { en: 'Yes', vi: 'Đúng' }, jp: 'はい' },
-            { id: 'b', label: { en: 'No', vi: 'Không' }, jp: 'いいえ' },
+            { id: 'a', label: { en: 'Yes', vi: 'Đúng' }, ja: 'はい' },
+            { id: 'b', label: { en: 'No', vi: 'Không' }, ja: 'いいえ' },
             {
               id: 'c',
               label: { en: 'Not said', vi: 'Không nói' },
-              jp: '書いて ありません',
-              ruby: [{ base: '書', reading: 'か' }]
+              ja: '{書|か}いて ありません'
             },
             {
               id: 'd',
               label: { en: 'He lives there', vi: 'Anh ấy sống ở đó' },
-              jp: '日本に 住んでいます',
-              ruby: [
-                { base: '日', reading: 'に' },
-                { base: '本', reading: 'ほん' },
-                { base: '住', reading: 'す' }
-              ]
+              ja: '{日|に}{本|ほん}に {住|す}んでいます'
             }
           ],
           correctId: 'a'
@@ -1573,77 +1032,53 @@ export const n5Lesson12: Lesson = {
         {
           id: 'q2',
           question: { en: 'Which city is quieter?', vi: 'Thành phố nào yên tĩnh hơn?' },
-          jp: 'どちらの ほうが 静かですか。',
-          ruby: [{ base: '静', reading: 'しず' }],
+          ja: 'どちらの ほうが {静|しず}かですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Kyoto', vi: 'Kyoto' },
-              jp: '京都',
-              ruby: [
-                { base: '京', reading: 'きょう' },
-                { base: '都', reading: 'と' }
-              ]
+              ja: '{京|きょう}{都|と}'
             },
             {
               id: 'b',
               label: { en: 'Osaka', vi: 'Osaka' },
-              jp: '大阪',
-              ruby: [
-                { base: '大', reading: 'おお' },
-                { base: '阪', reading: 'さか' }
-              ]
+              ja: '{大|おお}{阪|さか}'
             },
             {
               id: 'c',
               label: { en: 'Tokyo', vi: 'Tokyo' },
-              jp: '東京',
-              ruby: [
-                { base: '東', reading: 'とう' },
-                { base: '京', reading: 'きょう' }
-              ]
+              ja: '{東|とう}{京|きょう}'
             },
-            { id: 'd', label: { en: 'Both', vi: 'Cả hai' }, jp: 'どちらも' }
+            { id: 'd', label: { en: 'Both', vi: 'Cả hai' }, ja: 'どちらも' }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
           question: { en: 'Which city has better food?', vi: 'Thành phố nào ngon hơn về đồ ăn?' },
-          jp: '食べ物は どちらの ほうが おいしいですか。',
-          ruby: [
-            { base: '食', reading: 'た' },
-            { base: '物', reading: 'もの' }
-          ],
+          ja: '{食|た}べ{物|もの}は どちらの ほうが おいしいですか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'Osaka', vi: 'Osaka' },
-              jp: '大阪',
-              ruby: [
-                { base: '大', reading: 'おお' },
-                { base: '阪', reading: 'さか' }
-              ]
+              ja: '{大|おお}{阪|さか}'
             },
             {
               id: 'b',
               label: { en: 'Kyoto', vi: 'Kyoto' },
-              jp: '京都',
-              ruby: [
-                { base: '京', reading: 'きょう' },
-                { base: '都', reading: 'と' }
-              ]
+              ja: '{京|きょう}{都|と}'
             },
             {
               id: 'c',
               label: { en: 'Neither', vi: 'Không city nào' },
-              jp: 'どちらも おいしくないです'
+              ja: 'どちらも おいしくないです'
             },
             {
               id: 'd',
               label: { en: 'Same', vi: 'Như nhau' },
-              jp: '同じです',
-              ruby: [{ base: '同', reading: 'おな' }]
+              ja: '{同|おな}じです'
             }
           ],
           correctId: 'a'
@@ -1662,122 +1097,54 @@ export const n5Lesson12: Lesson = {
       },
       items: [
         {
-          kana: 'ぎおんまつり',
+          word: '{祇|ぎ}{園|おん}{祭|まつり}',
           partOfSpeech: 'noun',
-          kanji: '祇園祭',
-          romaji: 'Gion Matsuri',
-          meaning: { en: 'Gion Festival (Kyoto)', vi: 'Lễ hội Gion (Kyoto)' },
-          ruby: [
-            { base: '祇', reading: 'ぎ' },
-            { base: '園', reading: 'おん' },
-            { base: '祭', reading: 'まつり' }
-          ]
+          meaning: { en: 'Gion Festival (Kyoto)', vi: 'Lễ hội Gion (Kyoto)' }
         },
         {
-          kana: 'かんだまつり',
+          word: '{神|かん}{田|だ}{祭|まつり}',
           partOfSpeech: 'noun',
-          kanji: '神田祭',
-          romaji: 'Kanda Matsuri',
-          meaning: { en: 'Kanda Festival (Tokyo)', vi: 'Lễ hội Kanda (Tokyo)' },
-          ruby: [
-            { base: '神', reading: 'かん' },
-            { base: '田', reading: 'だ' },
-            { base: '祭', reading: 'まつり' }
-          ]
+          meaning: { en: 'Kanda Festival (Tokyo)', vi: 'Lễ hội Kanda (Tokyo)' }
         },
         {
-          kana: 'てんじんまつり',
+          word: '{天|てん}{神|じん}{祭|まつり}',
           partOfSpeech: 'noun',
-          kanji: '天神祭',
-          romaji: 'Tenjin Matsuri',
-          meaning: { en: 'Tenjin Festival (Osaka)', vi: 'Lễ hội Tenjin (Osaka)' },
-          ruby: [
-            { base: '天', reading: 'てん' },
-            { base: '神', reading: 'じん' },
-            { base: '祭', reading: 'まつり' }
-          ]
+          meaning: { en: 'Tenjin Festival (Osaka)', vi: 'Lễ hội Tenjin (Osaka)' }
         },
         {
-          kana: 'ろくおんじ',
+          word: '{鹿|ろく}{苑|おん}{寺|じ}',
           partOfSpeech: 'noun',
-          kanji: '鹿苑寺',
-          romaji: 'Rokuon-ji',
-          meaning: { en: 'Rokuon-ji (Golden Pavilion, Kyoto)', vi: 'Chùa Rokuon (Kinkaku, Kyoto)' },
-          ruby: [
-            { base: '鹿', reading: 'ろく' },
-            { base: '苑', reading: 'おん' },
-            { base: '寺', reading: 'じ' }
-          ]
+          meaning: { en: 'Rokuon-ji (Golden Pavilion, Kyoto)', vi: 'Chùa Rokuon (Kinkaku, Kyoto)' }
         },
         {
-          kana: 'ふじさん',
+          word: '{富|ふ}{士|じ}{山|さん}',
           partOfSpeech: 'noun',
-          kanji: '富士山',
-          romaji: 'Fuji-san',
-          meaning: { en: 'Mount Fuji', vi: 'Núi Phú Sĩ' },
-          ruby: [
-            { base: '富', reading: 'ふ' },
-            { base: '士', reading: 'じ' },
-            { base: '山', reading: 'さん' }
-          ]
+          meaning: { en: 'Mount Fuji', vi: 'Núi Phú Sĩ' }
         },
         {
-          kana: 'とうしょうぐう',
+          word: '{東|とう}{照|しょう}{宮|ぐう}',
           partOfSpeech: 'noun',
-          kanji: '東照宮',
-          romaji: 'Tōshō-gū',
-          meaning: { en: 'Tōshō-gū Shrine (Nikko)', vi: 'Đền Tōshō-gū (Nikko)' },
-          ruby: [
-            { base: '東', reading: 'とう' },
-            { base: '照', reading: 'しょう' },
-            { base: '宮', reading: 'ぐう' }
-          ]
+          meaning: { en: 'Tōshō-gū Shrine (Nikko)', vi: 'Đền Tōshō-gū (Nikko)' }
         },
         {
-          kana: 'こうきょ',
+          word: '{皇|こう}{居|きょ}',
           partOfSpeech: 'noun',
-          kanji: '皇居',
-          romaji: 'Kōkyo',
-          meaning: { en: 'Imperial Palace (Tokyo)', vi: 'Hoàng cung (Tokyo)' },
-          ruby: [
-            { base: '皇', reading: 'こう' },
-            { base: '居', reading: 'きょ' }
-          ]
+          meaning: { en: 'Imperial Palace (Tokyo)', vi: 'Hoàng cung (Tokyo)' }
         },
         {
-          kana: 'とうだいじ',
+          word: '{東|とう}{大|だい}{寺|じ}',
           partOfSpeech: 'noun',
-          kanji: '東大寺',
-          romaji: 'Tōdai-ji',
-          meaning: { en: 'Tōdai-ji Temple (Nara)', vi: 'Chùa Tōdai-ji (Nara)' },
-          ruby: [
-            { base: '東', reading: 'とう' },
-            { base: '大', reading: 'だい' },
-            { base: '寺', reading: 'じ' }
-          ]
+          meaning: { en: 'Tōdai-ji Temple (Nara)', vi: 'Chùa Tōdai-ji (Nara)' }
         },
         {
-          kana: 'げんばくドーム',
+          word: '{原|げん}{爆|ばく}ドーム',
           partOfSpeech: 'noun',
-          kanji: '原爆ドーム',
-          romaji: 'Genbaku Dōmu',
-          meaning: { en: 'Atomic Bomb Dome (Hiroshima)', vi: 'Nhà dom Genbaku (Hiroshima)' },
-          ruby: [
-            { base: '原', reading: 'げん' },
-            { base: '爆', reading: 'ばく' }
-          ]
+          meaning: { en: 'Atomic Bomb Dome (Hiroshima)', vi: 'Nhà dom Genbaku (Hiroshima)' }
         },
         {
-          kana: 'ひめじじょう',
+          word: '{姫|ひめ}{路|じ}{城|じょう}',
           partOfSpeech: 'noun',
-          kanji: '姫路城',
-          romaji: 'Himeji-jō',
-          meaning: { en: 'Himeji Castle', vi: 'Lâu đài Himeji' },
-          ruby: [
-            { base: '姫', reading: 'ひめ' },
-            { base: '路', reading: 'じ' },
-            { base: '城', reading: 'じょう' }
-          ]
+          meaning: { en: 'Himeji Castle', vi: 'Lâu đài Himeji' }
         }
       ]
     },
@@ -1787,32 +1154,23 @@ export const n5Lesson12: Lesson = {
       includeInQuiz: false,
       items: [
         {
-          kana: 'ホンコン',
+          word: '{香|ホン}{港|コン}',
           partOfSpeech: 'noun',
-          kanji: '香港',
-          romaji: 'Honkon',
-          meaning: { en: 'Hong Kong', vi: 'Hồng Kông' },
-          ruby: [
-            { base: '香', reading: 'ホン' },
-            { base: '港', reading: 'コン' }
-          ]
+          meaning: { en: 'Hong Kong', vi: 'Hồng Kông' }
         },
         {
-          kana: 'シンガポール',
+          word: 'シンガポール',
           partOfSpeech: 'noun',
-          romaji: 'Shingapōru',
           meaning: { en: 'Singapore', vi: 'Singapore' }
         },
         {
-          kana: 'エービーシーストア',
+          word: 'エービーシーストア',
           partOfSpeech: 'noun',
-          romaji: 'Ēbī Shī Sutoa',
           meaning: { en: 'ABC Store (fictional supermarket)', vi: 'Siêu thị ABC (giả định)' }
         },
         {
-          kana: 'ジャパン',
+          word: 'ジャパン',
           partOfSpeech: 'noun',
-          romaji: 'Japan',
           meaning: { en: 'Japan Store (fictional supermarket)', vi: 'Siêu thị Japan (giả định)' }
         }
       ]

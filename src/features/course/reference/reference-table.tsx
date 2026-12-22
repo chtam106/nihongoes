@@ -10,7 +10,8 @@ import { SpeakableTableText } from '@/components/speakable-table-text';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
-import { renderJapaneseText } from '@/utils/japanese-text.tsx';
+import { renderRubyText } from '@/utils/japanese-text.tsx';
+import { rubyPlain } from '@/utils/ruby-text.ts';
 
 type ReferenceTableCellViewProps = {
   cell: ReferenceTableCell;
@@ -34,21 +35,23 @@ function ReferenceTableCellView({ cell, locale }: ReferenceTableCellViewProps) {
 
   const content = (
     <>
-      {cell.jp && (
+      {cell.ja && (
         <Typography variant="body1" lang="ja" sx={{ fontWeight: 600 }}>
-          {renderJapaneseText(cell.jp, cell.ruby)}
+          {renderRubyText(cell.ja)}
         </Typography>
       )}
       {cell.meaning && (
-        <Typography variant="body2" color="text.secondary" sx={{ mt: cell.jp ? 0.25 : 0 }}>
+        <Typography variant="body2" color="text.secondary" sx={{ mt: cell.ja ? 0.25 : 0 }}>
           {cell.meaning[locale]}
         </Typography>
       )}
     </>
   );
 
-  if (cell.jp) {
-    return <SpeakableTableText text={cell.speech ?? cell.jp}>{content}</SpeakableTableText>;
+  if (cell.ja) {
+    return (
+      <SpeakableTableText text={cell.speech ?? rubyPlain(cell.ja)}>{content}</SpeakableTableText>
+    );
   }
 
   if (cell.label) {

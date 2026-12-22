@@ -10,138 +10,76 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
             en: 'This road has a lot of cars, so you cannot run on it.',
             vi: 'Con đường này nhiều xe nên không chạy bộ được.'
           },
-          jp: 'この 道は 車が 多くて、走れません。',
-          ruby: [
-            { base: '道', reading: 'みち' },
-            { base: '車', reading: 'くるま' },
-            { base: '多', reading: 'おお' },
-            { base: '走', reading: 'はし' }
-          ]
+          ja: 'この {道|みち}は {車|くるま}が {多|おお}くて、{走|はし}れません。'
         },
         {
           prompt: {
             en: 'Can you make furniture yourself?',
             vi: 'Anh có tự làm được đồ nội thất không?'
           },
-          jp: '自分で 家具が 作れますか。',
-          ruby: [
-            { base: '自', reading: 'じ' },
-            { base: '分', reading: 'ぶん' },
-            { base: '家', reading: 'か' },
-            { base: '具', reading: 'ぐ' },
-            { base: '作', reading: 'つく' }
-          ]
+          ja: '{自|じ}{分|ぶん}で {家|か}{具|ぐ}が {作|つく}れますか。'
         },
         {
           prompt: {
             en: 'Someday I want to fly freely in the sky. But people cannot fly.',
             vi: 'Một ngày nào đó tôi muốn bay tự do trên bầu trời. Nhưng con người không bay được.'
           },
-          jp: 'いつか 空を 自由に 飛びたいです。でも、人は 飛べません。',
-          ruby: [
-            { base: '空', reading: 'そら' },
-            { base: '自', reading: 'じ' },
-            { base: '由', reading: 'ゆう' },
-            { base: '飛', reading: 'と' },
-            { base: '人', reading: 'ひと' },
-            { base: '飛', reading: 'と' }
-          ]
+          ja: 'いつか {空|そら}を {自|じ}{由|ゆう}に {飛|と}びたいです。でも、{人|ひと}は {飛|と}べません。'
         },
         {
           prompt: {
             en: 'You can attach a pocket to this bag.',
             vi: 'Có thể gắn thêm túi vào cái cặp này.'
           },
-          jp: 'この かばんには ポケットが 付けられます。',
-          ruby: [{ base: '付', reading: 'つ' }]
+          ja: 'この かばんには ポケットが {付|つ}けられます。'
         },
         {
           prompt: {
             en: 'You can hold a cooking class in this room.',
             vi: 'Có thể mở lớp dạy nấu ăn trong phòng này.'
           },
-          jp: 'この 部屋で 料理教室が 開けます。',
-          ruby: [
-            { base: '部', reading: 'へ' },
-            { base: '屋', reading: 'や' },
-            { base: '料', reading: 'りょう' },
-            { base: '理', reading: 'り' },
-            { base: '教', reading: 'きょう' },
-            { base: '室', reading: 'しつ' },
-            { base: '開', reading: 'ひら' }
-          ]
+          ja: 'この {部|へ}{屋|や}で {料|りょう}{理|り}{教|きょう}{室|しつ}が {開|ひら}けます。'
         }
       ]
     },
     {
-      pattern: 'N が 見えます / 聞こえます',
-      patternRuby: [
-        { base: '見', reading: 'み' },
-        { base: '聞', reading: 'き' }
-      ],
+      pattern: 'N が {見|み}えます / {聞|き}こえます',
+
       items: [
         {
           prompt: {
             en: 'The waves are clearly visible.',
             vi: 'Nhìn thấy sóng rất rõ.'
           },
-          jp: '波が はっきり 見えます。',
-          ruby: [
-            { base: '波', reading: 'なみ' },
-            { base: '見', reading: 'み' }
-          ]
+          ja: '{波|なみ}が はっきり {見|み}えます。'
         },
         {
           prompt: {
             en: 'I can hear the children voices.',
             vi: 'Nghe thấy giọng bọn trẻ.'
           },
-          jp: '子どもたちの 声が 聞こえます。',
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '声', reading: 'こえ' },
-            { base: '聞', reading: 'き' }
-          ]
+          ja: '{子|こ}どもたちの {声|こえ}が {聞|き}こえます。'
         },
         {
           prompt: {
             en: 'Fireworks can be seen from the apartment.',
             vi: 'Từ chung cư nhìn thấy pháo hoa.'
           },
-          jp: 'マンションから 花火が 見えます。',
-          ruby: [
-            { base: '花', reading: 'はな' },
-            { base: '火', reading: 'び' },
-            { base: '見', reading: 'み' }
-          ]
+          ja: 'マンションから {花|はな}{火|び}が {見|み}えます。'
         },
         {
           prompt: {
             en: 'Birdsong can be heard from the house.',
             vi: 'Từ nhà nghe thấy tiếng chim.'
           },
-          jp: '家から 鳥の 声が 聞こえます。',
-          ruby: [
-            { base: '家', reading: 'いえ' },
-            { base: '鳥', reading: 'とり' },
-            { base: '声', reading: 'こえ' },
-            { base: '聞', reading: 'き' }
-          ]
+          ja: '{家|いえ}から {鳥|とり}の {声|こえ}が {聞|き}こえます。'
         },
         {
           prompt: {
             en: 'The mysterious shape is visible in the sky.',
             vi: 'Hình dạng kỳ lạ nhìn thấy trên trời.'
           },
-          jp: '空に 不思議な 形が 見えます。',
-          ruby: [
-            { base: '空', reading: 'そら' },
-            { base: '不', reading: 'ふ' },
-            { base: '思', reading: 'し' },
-            { base: '議', reading: 'ぎ' },
-            { base: '形', reading: 'かたち' },
-            { base: '見', reading: 'み' }
-          ]
+          ja: '{空|そら}に {不|ふ}{思|し}{議|ぎ}な {形|かたち}が {見|み}えます。'
         }
       ]
     },
@@ -153,64 +91,35 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
             en: 'A party room was built in this building.',
             vi: 'Tòa nhà này có phòng tiệc được xây.'
           },
-          jp: 'この ビルに パーティールームが できました。'
+          ja: 'この ビルに パーティールームが できました。'
         },
         {
           prompt: {
             en: 'A new kitchen will be finished in our home next month.',
             vi: 'Tháng sau nhà tôi sẽ làm xong bếp mới.'
           },
-          jp: '来月 うちに 新しい キッチンが できます。',
-          ruby: [
-            { base: '来', reading: 'らい' },
-            { base: '月', reading: 'げつ' },
-            { base: '新', reading: 'あたら' }
-          ]
+          ja: '{来|らい}{月|げつ} うちに {新|あたら}しい キッチンが できます。'
         },
         {
           prompt: {
             en: 'The furniture I ordered will be ready in a week.',
             vi: 'Đồ nội thất tôi đặt sẽ xong sau một tuần.'
           },
-          jp: '注文した 家具は 1週間後に できます。',
-          ruby: [
-            { base: '注', reading: 'ちゅう' },
-            { base: '文', reading: 'もん' },
-            { base: '家', reading: 'か' },
-            { base: '具', reading: 'ぐ' },
-            { base: '週', reading: 'しゅう' },
-            { base: '間', reading: 'かん' },
-            { base: '後', reading: 'ご' }
-          ]
+          ja: '{注|ちゅう}{文|もん}した {家|か}{具|ぐ}は 1{週|しゅう}{間|かん}{後|ご}に できます。'
         },
         {
           prompt: {
             en: 'The bookshelf my father made is finally finished.',
             vi: 'Cái giá sách bố tôi làm cuối cùng cũng xong.'
           },
-          jp: '父が 作った 本棚が やっと できました。',
-          ruby: [
-            { base: '父', reading: 'ちち' },
-            { base: '作', reading: 'つく' },
-            { base: '本', reading: 'ほん' },
-            { base: '棚', reading: 'だな' }
-          ]
+          ja: '{父|ちち}が {作|つく}った {本|ほん}{棚|だな}が やっと できました。'
         },
         {
           prompt: {
             en: 'We are building a new house now. It will be finished next spring.',
             vi: 'Bây giờ chúng tôi đang xây nhà mới. Mùa xuân năm sau sẽ xong.'
           },
-          jp: '今 新しい 家を 建てています。来年の 春に できます。',
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '新', reading: 'あたら' },
-            { base: '家', reading: 'いえ' },
-            { base: '建', reading: 'た' },
-            { base: '来', reading: 'らい' },
-            { base: '年', reading: 'ねん' },
-            { base: '春', reading: 'はる' }
-          ]
+          ja: '{今|いま} {新|あたら}しい {家|いえ}を {建|た}てています。{来|らい}{年|ねん}の {春|はる}に できます。'
         }
       ]
     },
@@ -222,63 +131,32 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
             en: 'I want to keep a pet, but in this apartment you can only keep birds.',
             vi: 'Tôi muốn nuôi thú cưng, nhưng chung cư này chỉ được nuôi chim.'
           },
-          jp: 'ペットを 飼いたいんですが、この マンションでは 鳥しか 飼えません。',
-          ruby: [
-            { base: '飼', reading: 'か' },
-            { base: '鳥', reading: 'とり' },
-            { base: '飼', reading: 'か' }
-          ]
+          ja: 'ペットを {飼|か}いたいんですが、この マンションでは {鳥|とり}しか {飼|か}えません。'
         },
         {
           prompt: { en: 'There is only a dry cleaner nearby.', vi: 'Gần đây chỉ có tiệm giặt là.' },
-          jp: '近くには クリーニングの 店しか ありません。',
-          ruby: [
-            { base: '近', reading: 'ちか' },
-            { base: '店', reading: 'みせ' }
-          ]
+          ja: '{近|ちか}くには クリーニングの {店|みせ}しか ありません。'
         },
         {
           prompt: {
             en: 'I only have this tool right now. Is that all right?',
             vi: 'Bây giờ tôi chỉ có dụng cụ này thôi, có được không?'
           },
-          jp: '今 この 道具しか ありませんが、大丈夫ですか。',
-          ruby: [
-            { base: '今', reading: 'いま' },
-            { base: '道', reading: 'どう' },
-            { base: '具', reading: 'ぐ' },
-            { base: '大', reading: 'だい' },
-            { base: '丈', reading: 'じょう' },
-            { base: '夫', reading: 'ぶ' }
-          ]
+          ja: '{今|いま} この {道|どう}{具|ぐ}しか ありませんが、{大|だい}{丈|じょう}{夫|ぶ}ですか。'
         },
         {
           prompt: {
             en: 'Only that person has the key to this room.',
             vi: 'Chỉ có vị kia giữ chìa khóa phòng này.'
           },
-          jp: 'この 部屋の 鍵は あの 方しか 持っていません。',
-          ruby: [
-            { base: '部', reading: 'へ' },
-            { base: '屋', reading: 'や' },
-            { base: '鍵', reading: 'かぎ' },
-            { base: '方', reading: 'かた' },
-            { base: '持', reading: 'も' }
-          ]
+          ja: 'この {部|へ}{屋|や}の {鍵|かぎ}は あの {方|かた}しか {持|も}っていません。'
         },
         {
           prompt: {
             en: 'I only watched the end of this movie.',
             vi: 'Bộ phim này tôi chỉ xem đoạn cuối.'
           },
-          jp: 'この 映画は 最後しか 見ませんでした。',
-          ruby: [
-            { base: '映', reading: 'えい' },
-            { base: '画', reading: 'が' },
-            { base: '最', reading: 'さい' },
-            { base: '後', reading: 'ご' },
-            { base: '見', reading: 'み' }
-          ]
+          ja: 'この {映|えい}{画|が}は {最|さい}{後|ご}しか {見|み}ませんでした。'
         }
       ]
     },
@@ -290,76 +168,35 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
             en: 'I used to worry about the future, but now I do not.',
             vi: 'Trước đây tôi lo về tương lai, nhưng bây giờ thì không.'
           },
-          jp: '昔は 将来が 心配でしたが、今は 心配じゃ ありません。',
-          ruby: [
-            { base: '昔', reading: 'むかし' },
-            { base: '将', reading: 'しょう' },
-            { base: '来', reading: 'らい' },
-            { base: '心', reading: 'しん' },
-            { base: '配', reading: 'ぱい' },
-            { base: '今', reading: 'いま' },
-            { base: '心', reading: 'しん' },
-            { base: '配', reading: 'ぱい' }
-          ]
+          ja: '{昔|むかし}は {将|しょう}{来|らい}が {心|しん}{配|ぱい}でしたが、{今|いま}は {心|しん}{配|ぱい}じゃ ありません。'
         },
         {
           prompt: {
             en: 'I like birds, but I do not like fish.',
             vi: 'Chim thì thích, còn cá thì không.'
           },
-          jp: '鳥は 好きですが、魚は 好きじゃ ありません。',
-          ruby: [
-            { base: '鳥', reading: 'とり' },
-            { base: '好', reading: 'す' },
-            { base: '魚', reading: 'さかな' },
-            { base: '好', reading: 'す' }
-          ]
+          ja: '{鳥|とり}は {好|す}きですが、{魚|さかな}は {好|す}きじゃ ありません。'
         },
         {
           prompt: {
             en: 'The scenery is wonderful, but getting there is inconvenient.',
             vi: 'Phong cảnh thì tuyệt đẹp, nhưng giao thông thì bất tiện.'
           },
-          jp: '景色は すばらしいですが、交通は 不便です。',
-          ruby: [
-            { base: '景', reading: 'け' },
-            { base: '色', reading: 'しき' },
-            { base: '交', reading: 'こう' },
-            { base: '通', reading: 'つう' },
-            { base: '不', reading: 'ふ' },
-            { base: '便', reading: 'べん' }
-          ]
+          ja: '{景|け}{色|しき}は すばらしいですが、{交|こう}{通|つう}は {不|ふ}{便|べん}です。'
         },
         {
           prompt: {
             en: 'I love the main character, but I do not really like the other characters.',
             vi: 'Nhân vật chính thì tôi rất thích, nhưng các nhân vật khác thì không thích lắm.'
           },
-          jp: '主人公は 大好きですが、ほかの 人物は あまり 好きじゃ ありません。',
-          ruby: [
-            { base: '主', reading: 'しゅ' },
-            { base: '人', reading: 'じん' },
-            { base: '公', reading: 'こう' },
-            { base: '大', reading: 'だい' },
-            { base: '好', reading: 'す' },
-            { base: '人', reading: 'じん' },
-            { base: '物', reading: 'ぶつ' },
-            { base: '好', reading: 'す' }
-          ]
+          ja: '{主|しゅ}{人|じん}{公|こう}は {大|だい}{好|す}きですが、ほかの {人|じん}{物|ぶつ}は あまり {好|す}きじゃ ありません。'
         },
         {
           prompt: {
             en: 'For example, you can keep dogs, but you cannot keep cats.',
             vi: 'Ví dụ, chó thì được nuôi, còn mèo thì không.'
           },
-          jp: '例えば、犬は 飼えますが、猫は 飼えません。',
-          ruby: [
-            { base: '例', reading: 'たと' },
-            { base: '犬', reading: 'いぬ' },
-            { base: '飼', reading: 'か' },
-            { base: '猫', reading: 'ねこ' },
-            { base: '飼', reading: 'か' }
-          ]
+          ja: '{例|たと}えば、{犬|いぬ}は {飼|か}えますが、{猫|ねこ}は {飼|か}えません。'
         }
       ]
     },
@@ -371,63 +208,35 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
             en: 'In this apartment you cannot keep dogs.',
             vi: 'Ở chung cư này không nuôi chó được.'
           },
-          jp: 'この マンションでは 犬が 飼えません。',
-          ruby: [
-            { base: '犬', reading: 'いぬ' },
-            { base: '飼', reading: 'か' }
-          ]
+          ja: 'この マンションでは {犬|いぬ}が {飼|か}えません。'
         },
         {
           prompt: {
             en: 'On a clear day the sea is visible from here.',
             vi: 'Ngày đẹp trời thì từ đây nhìn thấy biển.'
           },
-          jp: '天気の いい 日には 海が 見えます。',
-          ruby: [
-            { base: '天', reading: 'てん' },
-            { base: '気', reading: 'き' },
-            { base: '日', reading: 'ひ' },
-            { base: '海', reading: 'う' },
-            { base: '見', reading: 'み' }
-          ]
+          ja: '{天|てん}{気|き}の いい {日|ひ}には {海|う}が {見|み}えます。'
         },
         {
           prompt: {
             en: 'At this dry cleaner, your clothes are ready two days later.',
             vi: 'Ở tiệm giặt là này, quần áo xong sau hai ngày.'
           },
-          jp: 'この クリーニング屋では 2日後に 服が できます。',
-          ruby: [
-            { base: '屋', reading: 'や' },
-            { base: '日', reading: 'ふつか' },
-            { base: '後', reading: 'ご' },
-            { base: '服', reading: 'ふく' }
-          ]
+          ja: 'この クリーニング{屋|や}では 2{日|ふつか}{後|ご}に {服|ふく}が できます。'
         },
         {
           prompt: {
             en: 'For children, fireworks are the most fun.',
             vi: 'Với bọn trẻ thì pháo hoa là vui nhất.'
           },
-          jp: '子どもたちには 花火が いちばん 楽しいです。',
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '花', reading: 'はな' },
-            { base: '火', reading: 'び' },
-            { base: '楽', reading: 'たの' }
-          ]
+          ja: '{子|こ}どもたちには {花|はな}{火|び}が いちばん {楽|たの}しいです。'
         },
         {
           prompt: {
             en: 'Here you can clearly hear the sound of the waves.',
             vi: 'Ở đây nghe rõ tiếng sóng.'
           },
-          jp: 'ここでは 波の 音が はっきり 聞こえます。',
-          ruby: [
-            { base: '波', reading: 'なみ' },
-            { base: '音', reading: 'おと' },
-            { base: '聞', reading: 'き' }
-          ]
+          ja: 'ここでは {波|なみ}の {音|おと}が はっきり {聞|き}こえます。'
         }
       ]
     }
@@ -435,13 +244,11 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
   phrases: [
     {
       prompt: { en: 'You can do anything.', vi: 'Anh/chị cái gì cũng làm được nhỉ.' },
-      jp: '何でも できますね。',
-      ruby: [{ base: '何', reading: 'なん' }]
+      ja: '{何|なん}でも できますね。'
     },
     {
       prompt: { en: 'What a wonderful dream.', vi: 'Một ước mơ tuyệt vời nhỉ.' },
-      jp: 'すばらしい 夢ですね。',
-      ruby: [{ base: '夢', reading: 'ゆめ' }]
+      ja: 'すばらしい {夢|ゆめ}ですね。'
     }
   ]
 };

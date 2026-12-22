@@ -14,310 +14,187 @@ export const n4Lesson49: Lesson = {
   },
   vocab: [
     {
-      kana: 'りようします',
+      word: '{利|り}{用|よう}します',
       partOfSpeech: 'verb',
-      kanji: '利用します',
-      romaji: 'riyō shimasu',
-      meaning: { en: 'to use, to utilize', vi: 'sử dụng' },
-      ruby: [
-        { base: '利', reading: 'り' },
-        { base: '用', reading: 'よう' }
-      ]
+      meaning: { en: 'to use, to utilize', vi: 'sử dụng' }
     },
     {
-      kana: 'つとめます',
+      word: '{勤|つと}めます',
       partOfSpeech: 'verb',
-      kanji: '勤めます',
-      romaji: 'tsutomemasu',
-      meaning: { en: 'to work [at a company]', vi: 'làm việc [ở công ty]' },
-      ruby: [{ base: '勤', reading: 'つと' }]
+      meaning: { en: 'to work [at a company]', vi: 'làm việc [ở công ty]' }
     },
     {
-      kana: 'かけます',
+      word: '{掛|か}けます',
       partOfSpeech: 'verb',
-      kanji: '掛けます',
-      romaji: 'kakemasu',
-      meaning: { en: 'to sit [on a chair]', vi: 'ngồi xuống [ghế]' },
-      ruby: [{ base: '掛', reading: 'か' }]
+      meaning: { en: 'to sit [on a chair]', vi: 'ngồi xuống [ghế]' }
     },
     {
-      kana: 'すごします',
+      word: '{過|す}ごします',
       partOfSpeech: 'verb',
-      kanji: '過ごします',
-      romaji: 'sugoshimasu',
-      meaning: { en: 'to spend (time)', vi: 'trải qua, sống qua' },
-      ruby: [{ base: '過', reading: 'す' }]
+      meaning: { en: 'to spend (time)', vi: 'trải qua, sống qua' }
     },
     {
-      kana: 'いらっしゃいます',
+      word: 'いらっしゃいます',
       partOfSpeech: 'verb',
-      romaji: 'irasshaimasu',
       meaning: {
         en: 'to be, to go, to come (honorific of います/いきます/きます)',
         vi: 'ở, đi, đến (kính ngữ của います, いきます, きます)'
       }
     },
     {
-      kana: 'めしあがります',
+      word: '{召|め}し{上|あ}がります',
       partOfSpeech: 'verb',
-      kanji: '召し上がります',
-      romaji: 'meshiagarimasu',
       meaning: {
         en: 'to eat, to drink (honorific of たべます/のみます)',
         vi: 'ăn, uống (kính ngữ của たべます, のみます)'
-      },
-      ruby: [
-        { base: '召', reading: 'め' },
-        { base: '上', reading: 'あ' }
-      ]
+      }
     },
     {
-      kana: 'おっしゃいます',
+      word: 'おっしゃいます',
       partOfSpeech: 'verb',
-      romaji: 'osshaimasu',
       meaning: {
         en: 'to say, to be called ~ (honorific of いいます)',
         vi: 'nói, tên là ~ (kính ngữ của いいます)'
       }
     },
     {
-      kana: 'なさいます',
+      word: 'なさいます',
       partOfSpeech: 'verb',
-      romaji: 'nasaimasu',
       meaning: { en: 'to do (honorific of します)', vi: 'làm (kính ngữ của します)' }
     },
     {
-      kana: 'ごらんになります',
+      word: 'ご{覧|らん}になります',
       partOfSpeech: 'verb',
-      kanji: 'ご覧になります',
-      romaji: 'goran ni narimasu',
-      meaning: { en: 'to see, to look (honorific of みます)', vi: 'xem (kính ngữ của みます)' },
-      ruby: [{ base: '覧', reading: 'らん' }]
+      meaning: { en: 'to see, to look (honorific of みます)', vi: 'xem (kính ngữ của みます)' }
     },
     {
-      kana: 'ごぞんじです',
+      word: 'ご{存|ぞん}じです',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: { en: 'verb', vi: 'verb' },
-      kanji: 'ご存じです',
-      romaji: 'go-zonji desu',
       meaning: {
         en: 'to know (honorific of しっています)',
         vi: 'biết (kính ngữ của しっています)'
-      },
-      ruby: [{ base: '存', reading: 'ぞん' }]
+      }
     },
     {
-      kana: 'あいさつ',
+      word: 'あいさつ',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      romaji: 'aisatsu',
       meaning: { en: 'greeting (~ を します: to greet)', vi: 'chào hỏi, lời chào mừng' }
     },
     {
-      kana: 'りょかん',
+      word: '{旅|りょ}{館|かん}',
       partOfSpeech: 'noun',
-      kanji: '旅館',
-      romaji: 'ryokan',
-      meaning: { en: 'Japanese-style inn', vi: 'nhà khách kiểu Nhật truyền thống' },
-      ruby: [
-        { base: '旅', reading: 'りょ' },
-        { base: '館', reading: 'かん' }
-      ]
+      meaning: { en: 'Japanese-style inn', vi: 'nhà khách kiểu Nhật truyền thống' }
     },
     {
-      kana: 'バスてい',
+      word: 'バス{停|てい}',
       partOfSpeech: 'noun',
-      kanji: 'バス停',
-      romaji: 'basutei',
-      meaning: { en: 'bus stop', vi: 'bến xe buýt' },
-      ruby: [{ base: '停', reading: 'てい' }]
+      meaning: { en: 'bus stop', vi: 'bến xe buýt' }
     },
     {
-      kana: 'おくさま',
+      word: '{奥|おく}{様|さま}',
       partOfSpeech: 'noun',
-      kanji: '奥様',
-      romaji: 'okusama',
       meaning: {
         en: "someone else's wife (honorific of おくさん)",
         vi: 'vợ của người khác (kính ngữ của おくさん)'
-      },
-      ruby: [
-        { base: '奥', reading: 'おく' },
-        { base: '様', reading: 'さま' }
-      ]
+      }
     },
     {
-      kana: '〜さま',
+      word: '〜{様|さま}',
       partOfSpeech: 'suffix',
-      kanji: '〜様',
-      romaji: '~sama',
-      meaning: { en: 'Mr./Ms. ~ (honorific of 〜さん)', vi: 'kính ngữ của 〜さん' },
-      ruby: [{ base: '様', reading: 'さま' }]
+      meaning: { en: 'Mr./Ms. ~ (honorific of 〜さん)', vi: 'kính ngữ của 〜さん' }
     },
     {
-      kana: 'たまに',
+      word: 'たまに',
       partOfSpeech: 'adverb',
-      romaji: 'tamani',
       meaning: { en: 'occasionally', vi: 'thi thoảng' }
     },
     {
-      kana: 'どなたでも',
+      word: 'どなたでも',
       partOfSpeech: 'pronoun',
-      romaji: 'donata demo',
       meaning: { en: 'anyone (honorific of だれでも)', vi: 'vị nào cũng (kính ngữ của だれでも)' }
     },
     {
-      kana: '〜といいます',
+      word: '〜といいます',
       partOfSpeech: 'verb',
-      romaji: '~ to iimasu',
       meaning: { en: 'is called ~, is named ~', vi: 'tên là ~' }
     },
     {
-      kana: 'けいれき',
+      word: '{経|けい}{歴|れき}',
       partOfSpeech: 'noun',
-      kanji: '経歴',
-      romaji: 'keireki',
-      meaning: { en: 'career history, background', vi: 'lí lịch' },
-      ruby: [
-        { base: '経', reading: 'けい' },
-        { base: '歴', reading: 'れき' }
-      ]
+      meaning: { en: 'career history, background', vi: 'lí lịch' }
     },
     {
-      kana: 'いがくぶ',
+      word: '{医|い}{学|がく}{部|ぶ}',
       partOfSpeech: 'noun',
-      kanji: '医学部',
-      romaji: 'igakubu',
-      meaning: { en: 'medical school, faculty of medicine', vi: 'khoa y' },
-      ruby: [
-        { base: '医', reading: 'い' },
-        { base: '学', reading: 'がく' },
-        { base: '部', reading: 'ぶ' }
-      ]
+      meaning: { en: 'medical school, faculty of medicine', vi: 'khoa y' }
     },
     {
-      kana: 'めざします',
+      word: '{目|め}{指|ざ}します',
       partOfSpeech: 'verb',
-      kanji: '目指します',
-      romaji: 'mezashimasu',
-      meaning: { en: 'to aim for, to aspire to', vi: 'hướng đến, muốn trở thành' },
-      ruby: [
-        { base: '目', reading: 'め' },
-        { base: '指', reading: 'ざ' }
-      ]
+      meaning: { en: 'to aim for, to aspire to', vi: 'hướng đến, muốn trở thành' }
     },
     {
-      kana: 'すすみます',
+      word: '{進|すす}みます',
       partOfSpeech: 'verb',
-      kanji: '進みます',
-      romaji: 'susumimasu',
-      meaning: { en: 'to advance, to proceed [to the next grade]', vi: 'học lên, tiến lên' },
-      ruby: [{ base: '進', reading: 'すす' }]
+      meaning: { en: 'to advance, to proceed [to the next grade]', vi: 'học lên, tiến lên' }
     },
     {
-      kana: 'iPS さいぼう',
+      word: 'iPS {細|さい}{胞|ぼう}',
       partOfSpeech: 'noun',
-      kanji: 'iPS 細胞',
-      romaji: 'iPS saibō',
-      meaning: { en: 'iPS cell', vi: 'tế bào iPS' },
-      ruby: [
-        { base: '細', reading: 'さい' },
-        { base: '胞', reading: 'ぼう' }
-      ]
+      meaning: { en: 'iPS cell', vi: 'tế bào iPS' }
     },
     {
-      kana: 'かいはつします',
+      word: '{開|かい}{発|はつ}します',
       partOfSpeech: 'verb',
-      kanji: '開発します',
-      romaji: 'kaihatsu shimasu',
-      meaning: { en: 'to develop', vi: 'phát triển' },
-      ruby: [
-        { base: '開', reading: 'かい' },
-        { base: '発', reading: 'はつ' }
-      ]
+      meaning: { en: 'to develop', vi: 'phát triển' }
     },
     {
-      kana: 'マウス',
+      word: 'マウス',
       partOfSpeech: 'noun',
-      romaji: 'mausu',
       meaning: { en: 'mouse (animal)', vi: 'mouse - con chuột (thí nghiệm)' }
     },
     {
-      kana: 'ヒト',
+      word: 'ヒト',
       partOfSpeech: 'noun',
-      romaji: 'hito',
       meaning: { en: 'human (scientific term)', vi: 'con người, loài người (khoa học)' }
     },
     {
-      kana: 'じゅしょうします',
+      word: '{受|じゅ}{賞|しょう}します',
       partOfSpeech: 'verb',
-      kanji: '受賞します',
-      romaji: 'jushō shimasu',
-      meaning: { en: 'to receive a prize or award', vi: 'nhận giải thưởng' },
-      ruby: [
-        { base: '受', reading: 'じゅ' },
-        { base: '賞', reading: 'しょう' }
-      ]
+      meaning: { en: 'to receive a prize or award', vi: 'nhận giải thưởng' }
     },
     {
-      kana: 'こうえんかい',
+      word: '{講|こう}{演|えん}{会|かい}',
       partOfSpeech: 'noun',
-      kanji: '講演会',
-      romaji: 'kōenkai',
-      meaning: { en: 'lecture, public talk', vi: 'buổi nói chuyện' },
-      ruby: [
-        { base: '講', reading: 'こう' },
-        { base: '演', reading: 'えん' },
-        { base: '会', reading: 'かい' }
-      ]
+      meaning: { en: 'lecture, public talk', vi: 'buổi nói chuyện' }
     }
   ],
   phrases: [
     {
-      kana: 'いちねん いっくみ',
+      word: '{一|いち}{年|ねん}{一|いっ}{組|くみ}',
+      reading: 'いちねん いっくみ',
       partOfSpeech: 'noun',
-      kanji: '一年一組',
-      romaji: 'Ichi-nen ik-kumi',
-      meaning: { en: 'Class 1, Year 1', vi: 'tổ 1 năm thứ 1' },
-      ruby: [
-        { base: '一', reading: 'いち' },
-        { base: '年', reading: 'ねん' },
-        { base: '一', reading: 'いっ' },
-        { base: '組', reading: 'くみ' }
-      ]
+      meaning: { en: 'Class 1, Year 1', vi: 'tổ 1 năm thứ 1' }
     },
     {
-      kana: 'ねつを だします',
+      word: '{熱|ねつ}を {出|だ}します',
       partOfSpeech: 'verb',
-      kanji: '熱を 出します',
-      romaji: 'Netsu o dashimasu',
-      meaning: { en: 'to have a fever', vi: 'bị sốt' },
-      ruby: [
-        { base: '熱', reading: 'ねつ' },
-        { base: '出', reading: 'だ' }
-      ]
+      meaning: { en: 'to have a fever', vi: 'bị sốt' }
     },
     {
-      kana: 'よろしく おつたえ ください。',
+      word: 'よろしく お{伝|つた}え ください。',
       partOfSpeech: 'expression',
-      kanji: 'よろしく お伝え ください。',
-      romaji: 'Yoroshiku otsutae kudasai.',
-      meaning: { en: 'Please give my regards.', vi: 'Cho tôi gửi lời hỏi thăm.' },
-      ruby: [{ base: '伝', reading: 'つた' }]
+      meaning: { en: 'Please give my regards.', vi: 'Cho tôi gửi lời hỏi thăm.' }
     },
     {
-      kana: 'しつれい いたします。',
+      word: '{失|しつ}{礼|れい} いたします。',
       partOfSpeech: 'expression',
-      kanji: '失礼 いたします。',
-      romaji: 'Shitsurei itashimasu.',
       meaning: {
         en: 'Excuse me for ending the call. (humble of 失礼します)',
         vi: 'Xin phép thầy tôi cúp máy ạ.'
-      },
-      ruby: [
-        { base: '失', reading: 'しつ' },
-        { base: '礼', reading: 'れい' }
-      ]
+      }
     }
   ],
   conversation: [
@@ -331,127 +208,71 @@ export const n4Lesson49: Lesson = {
       lines: [
         {
           speakerId: 'teacher',
-          jp: 'はい、ひまわり 小学校です。',
-          romaji: 'Hai, Himawari shōgakkō desu.',
+          ja: 'はい、ひまわり {小|しょう}{学|がっ}{校|こう}です。',
           meaning: {
             en: 'Hello, Himawari Elementary School.',
             vi: 'Vâng, trường Tiểu học Himawari nghe đây ạ.'
-          },
-          ruby: [
-            { base: '小', reading: 'しょう' },
-            { base: '学', reading: 'がっ' },
-            { base: '校', reading: 'こう' }
-          ]
+          }
         },
         {
           speakerId: 'klara',
-          jp: 'もしもし。5年 2組の ハンス・シュミットの 母です。伊藤 先生 いらっしゃいますか。',
-          romaji:
-            'Moshimoshi. Go-nen ni-kumi no Hansu Shumitto no haha desu. Itō-sensei irasshaimasu ka.',
+          ja: 'もしもし。5{年|ねん} 2{組|く}の ハンス・シュミットの {母|はは}です。{伊|い}{藤|とう} {先|せん}{生|せい} いらっしゃいますか。',
           meaning: {
             en: 'Hello. I am the mother of Hans Schmidt in Class 2, Year 5. Is Ms. Ito there?',
             vi: 'Xin chào. Tôi là mẹ của Hans Schmidt ở tổ 2 năm thứ 5, xin hỏi cô Ito có ở đó không ạ?'
-          },
-          ruby: [
-            { base: '年', reading: 'ねん' },
-            { base: '組', reading: 'く' },
-            { base: '母', reading: 'はは' },
-            { base: '伊', reading: 'い' },
-            { base: '藤', reading: 'とう' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' }
-          ]
+          }
         },
         {
           speakerId: 'teacher',
-          jp: 'まだ 来て いらっしゃいません……',
-          romaji: 'Mada kite irasshaimasen....',
-          meaning: { en: 'She has not arrived yet...', vi: 'Cô ấy chưa đến ạ...' },
-          ruby: [{ base: '来', reading: 'き' }]
+          ja: 'まだ {来|き}て いらっしゃいません……',
+          meaning: { en: 'She has not arrived yet...', vi: 'Cô ấy chưa đến ạ...' }
         },
         {
           speakerId: 'klara',
-          jp: 'それでは 伊藤 先生に お伝え いただけませんか。',
-          romaji: 'Sore de wa Itō-sensei ni otsutae itadakemasen ka.',
+          ja: 'それでは {伊|い}{藤|とう} {先|せん}{生|せい}に お{伝|つた}え いただけませんか。',
           meaning: {
             en: 'Then could you please pass a message to Ms. Ito?',
             vi: 'Thế thì nhờ thầy nhắn lại với cô Ito có được không ạ?'
-          },
-          ruby: [
-            { base: '伊', reading: 'い' },
-            { base: '藤', reading: 'とう' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '伝', reading: 'つた' }
-          ]
+          }
         },
         {
           speakerId: 'teacher',
-          jp: 'はい。どう なさいましたか。',
-          romaji: 'Hai. Dō nasaimashita ka.',
+          ja: 'はい。どう なさいましたか。',
           meaning: { en: 'Yes. What happened?', vi: 'Vâng. Có gì thế ạ?' }
         },
         {
           speakerId: 'klara',
-          jp: 'ゆうべ ハンスが 熱を 出しまして、けさも まだ 下がりません。',
-          romaji: 'Yūbe Hansu ga netsu o dashimashite, kesa mo mada sagarimasen.',
+          ja: 'ゆうべ ハンスが {熱|ねつ}を {出|だ}しまして、けさも まだ {下|さ}がりません。',
           meaning: {
             en: 'Hans had a fever last night, and it still has not gone down this morning.',
             vi: 'Tối qua Hans bị sốt, đến sáng nay nhiệt độ vẫn chưa hạ.'
-          },
-          ruby: [
-            { base: '熱', reading: 'ねつ' },
-            { base: '出', reading: 'だ' },
-            { base: '下', reading: 'さ' }
-          ]
+          }
         },
         {
           speakerId: 'teacher',
-          jp: 'それは 大変ですね。',
-          romaji: 'Sore wa taihen desu ne.',
-          meaning: { en: 'That is tough.', vi: 'Thế thì gay nhỉ.' },
-          ruby: [
-            { base: '大', reading: 'たい' },
-            { base: '変', reading: 'へん' }
-          ]
+          ja: 'それは {大|たい}{変|へん}ですね。',
+          meaning: { en: 'That is tough.', vi: 'Thế thì gay nhỉ.' }
         },
         {
           speakerId: 'klara',
-          jp: 'きょうは 学校を 休ませますので、よろしく お伝え ください。',
-          romaji: 'Kyō wa gakkō o yasumasemasu node, yoroshiku otsutae kudasai.',
+          ja: 'きょうは {学|がっ}{校|こう}を {休|やす}ませますので、よろしく お{伝|つた}え ください。',
           meaning: {
             en: 'I am keeping him home today, so please give my regards to the teacher.',
             vi: 'Vì thế hôm nay tôi cho cháu nghỉ ở nhà, nhờ thầy nhắn lại với cô Ito giúp.'
-          },
-          ruby: [
-            { base: '学', reading: 'がっ' },
-            { base: '校', reading: 'こう' },
-            { base: '休', reading: 'やす' },
-            { base: '伝', reading: 'つた' }
-          ]
+          }
         },
         {
           speakerId: 'teacher',
-          jp: 'わかりました。お大事に。',
-          romaji: 'Wakarimashita. Odaiji ni.',
+          ja: 'わかりました。お{大|だい}{事|じ}に。',
           meaning: {
             en: 'Understood. Take care.',
             vi: 'Vâng, được rồi ạ. Mong cháu mau khỏe bệnh.'
-          },
-          ruby: [
-            { base: '大', reading: 'だい' },
-            { base: '事', reading: 'じ' }
-          ]
+          }
         },
         {
           speakerId: 'klara',
-          jp: 'ありがとう ございます。失礼 いたします。',
-          romaji: 'Arigatō gozaimasu. Shitsurei itashimasu.',
-          meaning: { en: 'Thank you. Goodbye.', vi: 'Cảm ơn thầy. Chào thầy.' },
-          ruby: [
-            { base: '失', reading: 'しつ' },
-            { base: '礼', reading: 'れい' }
-          ]
+          ja: 'ありがとう ございます。{失|しつ}{礼|れい} いたします。',
+          meaning: { en: 'Thank you. Goodbye.', vi: 'Cảm ơn thầy. Chào thầy.' }
         }
       ]
     }
@@ -461,59 +282,31 @@ export const n4Lesson49: Lesson = {
       pattern: 'V-られます (sonkeigo)',
       flashcardSentences: [
         {
-          jp: '部長は もう 帰られました。',
-          romaji: 'Buchō wa mō kaeraremashita.',
+          ja: '{部|ぶ}{長|ちょう}は もう {帰|かえ}られました。',
           meaning: {
             en: 'The manager has already gone home. (honorific)',
             vi: 'Trưởng phòng đã về rồi. (kính ngữ)'
-          },
-          ruby: [
-            { base: '部', reading: 'ぶ' },
-            { base: '長', reading: 'ちょう' },
-            { base: '帰', reading: 'かえ' }
-          ]
+          }
         }
       ],
       highlights: ['られ'],
       title: { en: 'Passive as honorific (sonkeigo)', vi: 'Thể bị động làm kính ngữ' },
       explanation: {
         en: 'The passive form can honor the person who performs the action. It conjugates like a Group II verb. This lesson covers sonkeigo; Lesson 50 covers kenjougo.',
-        vi: 'Thể bị động còn dùng làm kính ngữ, để tỏ lòng tôn trọng người làm hành động. Chia như động từ nhóm II. Bài này học 尊敬語, bài 50 học 謙譲語.'
+        vi: 'Thể bị động còn dùng làm kính ngữ, để tỏ lòng tôn trọng người làm hành động. Chia như động từ nhóm II. Bài này học {尊|そん}{敬|けい}{語|ご}, bài 50 học {謙|けん}{譲|じょう}{語|ご}.'
       },
-      explanationRuby: [
-        { base: '尊', reading: 'そん' },
-        { base: '敬', reading: 'けい' },
-        { base: '語', reading: 'ご' },
-        { base: '謙', reading: 'けん' },
-        { base: '譲', reading: 'じょう' },
-        { base: '語', reading: 'ご' }
-      ],
+
       examples: [
         {
-          jp: '中村さんは 7時に 来られます。',
-          romaji: 'Nakamura-san wa shichi-ji ni koraremasu.',
-          meaning: { en: 'Mr. Nakamura will come at seven.', vi: 'Anh Nakamura sẽ đến lúc 7 giờ.' },
-          ruby: [
-            { base: '中', reading: 'なか' },
-            { base: '村', reading: 'むら' },
-            { base: '時', reading: 'じ' },
-            { base: '来', reading: 'こ' }
-          ]
+          ja: '{中|なか}{村|むら}さんは 7{時|じ}に {来|こ}られます。',
+          meaning: { en: 'Mr. Nakamura will come at seven.', vi: 'Anh Nakamura sẽ đến lúc 7 giờ.' }
         },
         {
-          jp: '部長の 奥様も ごいっしょに ゴルフに 行かれます。',
-          romaji: 'Buchō no okusama mo go-issho ni gorufu ni ikaremasu.',
+          ja: '{部|ぶ}{長|ちょう}の {奥|おく}{様|さま}も ごいっしょに ゴルフに {行|い}かれます。',
           meaning: {
             en: 'The department manager and his wife are also going golfing.',
             vi: 'Vợ trưởng phòng cũng đi chơi gôn cùng.'
-          },
-          ruby: [
-            { base: '部', reading: 'ぶ' },
-            { base: '長', reading: 'ちょう' },
-            { base: '奥', reading: 'おく' },
-            { base: '様', reading: 'さま' },
-            { base: '行', reading: 'い' }
-          ]
+          }
         }
       ]
     },
@@ -521,19 +314,11 @@ export const n4Lesson49: Lesson = {
       pattern: 'お V-ます-stem になります',
       flashcardSentences: [
         {
-          jp: '先生は 何時に お戻りに なりますか。',
-          romaji: 'Sensei wa nanji ni omodori ni narimasu ka.',
+          ja: '{先|せん}{生|せい}は {何|なん}{時|じ}に お{戻|もど}りに なりますか。',
           meaning: {
             en: 'What time will the teacher be back? (honorific, more formal)',
             vi: 'Mấy giờ thầy sẽ quay lại ạ? (kính ngữ, trang trọng hơn)'
-          },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '何', reading: 'なん' },
-            { base: '時', reading: 'じ' },
-            { base: '戻', reading: 'もど' }
-          ]
+          }
         }
       ],
       highlights: ['お', 'に', 'なり'],
@@ -542,23 +327,15 @@ export const n4Lesson49: Lesson = {
         en: 'お + verb masu-stem + になります is a highly respectful form. Do not use it with one-syllable stems (みます, ねます), Group III verbs, or verbs that already have a special honorific form.',
         vi: 'お + thân ます + になります là cách kính ngữ cao. Không dùng với thân một âm tiết (みます, ねます), động từ nhóm III, hoặc động từ đã có dạng kính ngữ riêng.'
       },
-      explanationRuby: [],
+
       examples: [
         {
-          jp: '社長は もう お帰りに なりました。',
-          romaji: 'Shachō wa mō o-kaeri ni narimashita.',
-          meaning: { en: 'The president has already gone home.', vi: 'Giám đốc đã về nhà rồi.' },
-          ruby: [
-            { base: '社', reading: 'しゃ' },
-            { base: '長', reading: 'ちょう' },
-            { base: '帰', reading: 'かえ' }
-          ]
+          ja: '{社|しゃ}{長|ちょう}は もう お{帰|かえ}りに なりました。',
+          meaning: { en: 'The president has already gone home.', vi: 'Giám đốc đã về nhà rồi.' }
         },
         {
-          jp: 'どうぞ お入り ください。',
-          romaji: 'Dōzo o-hairi kudasai.',
-          meaning: { en: 'Please come in.', vi: 'Xin mời vào.' },
-          ruby: [{ base: '入', reading: 'はい' }]
+          ja: 'どうぞ お{入|はい}り ください。',
+          meaning: { en: 'Please come in.', vi: 'Xin mời vào.' }
         }
       ]
     },
@@ -566,94 +343,43 @@ export const n4Lesson49: Lesson = {
       pattern: 'Special honorific verbs',
       flashcardSentences: [
         {
-          jp: '社長は いま 会議室に いらっしゃいます。',
-          romaji: 'Shachō wa ima kaigishitsu ni irasshaimasu.',
+          ja: '{社|しゃ}{長|ちょう}は いま {会|かい}{議|ぎ}{室|しつ}に いらっしゃいます。',
           meaning: {
             en: 'The president is in the meeting room now. (honorific)',
             vi: 'Giám đốc hiện đang ở phòng họp. (kính ngữ)'
-          },
-          ruby: [
-            { base: '社', reading: 'しゃ' },
-            { base: '長', reading: 'ちょう' },
-            { base: '会', reading: 'かい' },
-            { base: '議', reading: 'ぎ' },
-            { base: '室', reading: 'しつ' }
-          ]
+          }
         },
         {
-          jp: '先生は 何と おっしゃいましたか。',
-          romaji: 'Sensei wa nan to osshaimashita ka.',
+          ja: '{先|せん}{生|せい}は {何|なん}と おっしゃいましたか。',
           meaning: {
             en: 'What did the teacher say? (honorific)',
             vi: 'Thầy đã nói gì ạ? (kính ngữ)'
-          },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '何', reading: 'なん' }
-          ]
+          }
         },
         {
-          jp: 'どうぞ 召し上がって ください。',
-          romaji: 'Dōzo meshiagatte kudasai.',
-          meaning: { en: 'Please help yourself. (honorific)', vi: 'Xin mời dùng bữa. (kính ngữ)' },
-          ruby: [
-            { base: '召', reading: 'め' },
-            { base: '上', reading: 'あ' }
-          ]
+          ja: 'どうぞ {召|め}し{上|あ}がって ください。',
+          meaning: { en: 'Please help yourself. (honorific)', vi: 'Xin mời dùng bữa. (kính ngữ)' }
         }
       ],
       highlights: ['いらっしゃ', '召し上が', 'おっしゃ', 'なさ', 'ご覧', 'ご存じ'],
       title: { en: 'Special honorific verbs', vi: 'Động từ kính ngữ đặc biệt' },
       explanation: {
-        en: 'Some verbs have dedicated honorific forms: います/行きます/来ます→いらっしゃいます, たべます/のみます→召し上がります, いいます→おっしゃいます, します→なさいます, みます→ご覧になります, しっています→ご存じです. いらっしゃる conjugates irregularly (いらっしゃいます, not いらっしゃります).',
-        vi: 'Một số động từ có dạng kính ngữ riêng: います/行きます/来ます→いらっしゃいます, たべます/のみます→召し上がります, いいます→おっしゃいます, します→なさいます, みます→ご覧になります, しっています→ご存じです. いらっしゃる chia bất quy tắc (いらっしゃいます, không いらっしゃります).'
+        en: 'Some verbs have dedicated honorific forms: います/{行|ぎょう}きます/{来|き}ます→いらっしゃいます, たべます/のみます→{召|め}し{上|あ}がります, いいます→おっしゃいます, します→なさいます, みます→ご{覧|らん}になります, しっています→ご{存|ぞん}じです. いらっしゃる conjugates irregularly (いらっしゃいます, not いらっしゃります).',
+        vi: 'Một số động từ có dạng kính ngữ riêng: います/{行|ぎょう}きます/{来|き}ます→いらっしゃいます, たべます/のみます→{召|め}し{上|あ}がります, いいます→おっしゃいます, します→なさいます, みます→ご{覧|らん}になります, しっています→ご{存|ぞん}じです. いらっしゃる chia bất quy tắc (いらっしゃいます, không いらっしゃります).'
       },
-      explanationRuby: [
-        { base: '行', reading: 'ぎょう' },
-        { base: '来', reading: 'き' },
-        { base: '召', reading: 'め' },
-        { base: '上', reading: 'あ' },
-        { base: '覧', reading: 'らん' },
-        { base: '存', reading: 'ぞん' },
-        { base: '行', reading: 'ぎょう' },
-        { base: '来', reading: 'き' },
-        { base: '召', reading: 'め' },
-        { base: '上', reading: 'あ' },
-        { base: '覧', reading: 'らん' },
-        { base: '存', reading: 'ぞん' }
-      ],
+
       examples: [
         {
-          jp: 'ワット先生は 研究室に いらっしゃいます。',
-          romaji: 'Watto-sensei wa kenkyūshitsu ni irasshaimasu.',
-          meaning: { en: 'Mr. Watt is in the research room.', vi: 'Thầy Watt ở phòng nghiên cứu.' },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '研', reading: 'けん' },
-            { base: '究', reading: 'きゅう' },
-            { base: '室', reading: 'しつ' }
-          ]
+          ja: 'ワット{先|せん}{生|せい}は {研|けん}{究|きゅう}{室|しつ}に いらっしゃいます。',
+          meaning: { en: 'Mr. Watt is in the research room.', vi: 'Thầy Watt ở phòng nghiên cứu.' }
         },
         {
-          jp: 'どうぞ 召し上がって ください。',
-          romaji: 'Dōzo meshiagatte kudasai.',
-          meaning: { en: 'Please help yourself.', vi: 'Xin mời anh/chị dùng.' },
-          ruby: [
-            { base: '召', reading: 'め' },
-            { base: '上', reading: 'あ' }
-          ]
+          ja: 'どうぞ {召|め}し{上|あ}がって ください。',
+          meaning: { en: 'Please help yourself.', vi: 'Xin mời anh/chị dùng.' }
         },
         {
-          jp: 'お名前は 何と おっしゃいますか。',
-          romaji: 'O-namae wa nan to osshaimasu ka.',
-          meaning: { en: 'What is your name?', vi: 'Anh/Chị tên là gì ạ?' },
-          ruby: [
-            { base: '名', reading: 'な' },
-            { base: '前', reading: 'まえ' },
-            { base: '何', reading: 'なん' }
-          ]
+          ja: 'お{名|な}{前|まえ}は {何|なん}と おっしゃいますか。',
+          meaning: { en: 'What is your name?', vi: 'Anh/Chị tên là gì ạ?' }
         }
       ]
     },
@@ -661,13 +387,11 @@ export const n4Lesson49: Lesson = {
       pattern: 'お/ご 〜 ください',
       flashcardSentences: [
         {
-          jp: 'どうぞ お座り ください。',
-          romaji: 'Dōzo osuwari kudasai.',
+          ja: 'どうぞ お{座|すわ}り ください。',
           meaning: {
             en: 'Please have a seat. (honorific)',
             vi: 'Xin mời ngồi. (kính ngữ)'
-          },
-          ruby: [{ base: '座', reading: 'すわ' }]
+          }
         }
       ],
       highlights: ['ください'],
@@ -676,28 +400,15 @@ export const n4Lesson49: Lesson = {
         en: 'More polite than 〜てください: Group I/II verbs use お + masu-stem + ください; Group III noun+します uses ご + noun + ください. Verbs with special honorific forms use those instead.',
         vi: 'Lịch sự hơn 〜てください. Nhóm I/II dùng お + thân ます + ください, nhóm III (N+します) dùng ご + N + ください. Động từ kính ngữ đặc biệt dùng dạng riêng.'
       },
-      explanationRuby: [],
+
       examples: [
         {
-          jp: 'こちらで 少々 お待ち ください。',
-          romaji: 'Kochira de shōshō o-machi kudasai.',
-          meaning: { en: 'Please wait here a moment.', vi: 'Xin vui lòng đợi ở đây một chút.' },
-          ruby: [
-            { base: '少', reading: 'しょう' },
-            { base: '々', reading: 'しょう' },
-            { base: '待', reading: 'ま' }
-          ]
+          ja: 'こちらで {少|しょう}{々|しょう} お{待|ま}ち ください。',
+          meaning: { en: 'Please wait here a moment.', vi: 'Xin vui lòng đợi ở đây một chút.' }
         },
         {
-          jp: '忘れ物に ご注意 ください。',
-          romaji: 'Wasuremono ni go-chūi kudasai.',
-          meaning: { en: 'Please watch your belongings.', vi: 'Xin chú ý không để quên đồ.' },
-          ruby: [
-            { base: '忘', reading: 'わす' },
-            { base: '物', reading: 'もの' },
-            { base: '注', reading: 'ちゅう' },
-            { base: '意', reading: 'い' }
-          ]
+          ja: '{忘|わす}れ{物|もの}に ご{注|ちゅう}{意|い} ください。',
+          meaning: { en: 'Please watch your belongings.', vi: 'Xin chú ý không để quên đồ.' }
         }
       ]
     },
@@ -705,74 +416,28 @@ export const n4Lesson49: Lesson = {
       pattern: 'お/ご prefixes',
       flashcardSentences: [
         {
-          jp: 'お子さんは お元気ですか。',
-          romaji: 'Okosan wa ogenki desu ka.',
-          meaning: { en: 'How are your children?', vi: 'Các cháu nhà anh có khỏe không?' },
-          ruby: [
-            { base: '子', reading: 'こ' },
-            { base: '元', reading: 'げん' },
-            { base: '気', reading: 'き' }
-          ]
+          ja: 'お{子|こ}さんは お{元|げん}{気|き}ですか。',
+          meaning: { en: 'How are your children?', vi: 'Các cháu nhà anh có khỏe không?' }
         }
       ],
       highlights: ['お', 'ご'],
       title: { en: 'Honorific お/ご prefixes', vi: 'Tiền tố kính ngữ お/ご' },
       explanation: {
-        en: 'Attach お (native words) or ご (Sino-Japanese) to nouns, na-adjectives, and some i-adjectives to show respect. For example: お国, お名前, お元気, お忙しい; ご家族, ご意見, ご自由に.',
-        vi: 'Gắn お (từ thuần Nhật) hoặc ご (Hán-Nhật) vào danh từ, tính từ な, một số tính từ い để thể hiện kính trọng. Ví dụ với お: お国, お名前, お元気, お忙しい. Với ご: ご家族, ご意見, ご自由に.'
+        en: 'Attach お (native words) or ご (Sino-Japanese) to nouns, na-adjectives, and some i-adjectives to show respect. For example: お{国|くに}, お{名|めい}{前|まえ}, お{元|げん}{気|き}, お{忙|いそが}しい; ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{自|じ}{由|ゆう}に.',
+        vi: 'Gắn お (từ thuần Nhật) hoặc ご (Hán-Nhật) vào danh từ, tính từ な, một số tính từ い để thể hiện kính trọng. Ví dụ với お: お{国|くに}, お{名|めい}{前|まえ}, お{元|げん}{気|き}, お{忙|いそが}しい. Với ご: ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{自|じ}{由|ゆう}に.'
       },
-      explanationRuby: [
-        { base: '国', reading: 'くに' },
-        { base: '名', reading: 'めい' },
-        { base: '前', reading: 'まえ' },
-        { base: '元', reading: 'げん' },
-        { base: '気', reading: 'き' },
-        { base: '忙', reading: 'いそが' },
-        { base: '家', reading: 'か' },
-        { base: '族', reading: 'ぞく' },
-        { base: '意', reading: 'い' },
-        { base: '見', reading: 'けん' },
-        { base: '自', reading: 'じ' },
-        { base: '由', reading: 'ゆう' },
-        { base: '国', reading: 'くに' },
-        { base: '名', reading: 'めい' },
-        { base: '前', reading: 'まえ' },
-        { base: '元', reading: 'げん' },
-        { base: '気', reading: 'き' },
-        { base: '忙', reading: 'いそが' },
-        { base: '家', reading: 'か' },
-        { base: '族', reading: 'ぞく' },
-        { base: '意', reading: 'い' },
-        { base: '見', reading: 'けん' },
-        { base: '自', reading: 'じ' },
-        { base: '由', reading: 'ゆう' }
-      ],
+
       examples: [
         {
-          jp: 'ご両親は お元気ですか。',
-          romaji: 'Go-ryōshin wa o-genki desu ka.',
-          meaning: { en: 'Are your parents well?', vi: 'Bố mẹ anh có khỏe không ạ?' },
-          ruby: [
-            { base: '両', reading: 'りょう' },
-            { base: '親', reading: 'しん' },
-            { base: '元', reading: 'げん' },
-            { base: '気', reading: 'き' }
-          ]
+          ja: 'ご{両|りょう}{親|しん}は お{元|げん}{気|き}ですか。',
+          meaning: { en: 'Are your parents well?', vi: 'Bố mẹ anh có khỏe không ạ?' }
         },
         {
-          jp: 'お名前と ご住所を 書いて ください。',
-          romaji: 'O-namae to go-jūsho o kaite kudasai.',
+          ja: 'お{名|な}{前|まえ}と ご{住|じゅう}{所|しょ}を {書|か}いて ください。',
           meaning: {
             en: 'Please write your name and address.',
             vi: 'Xin vui lòng ghi họ tên và địa chỉ.'
-          },
-          ruby: [
-            { base: '名', reading: 'な' },
-            { base: '前', reading: 'まえ' },
-            { base: '住', reading: 'じゅう' },
-            { base: '所', reading: 'しょ' },
-            { base: '書', reading: 'か' }
-          ]
+          }
         }
       ]
     }
@@ -781,108 +446,43 @@ export const n4Lesson49: Lesson = {
     {
       id: 'reading-lesson49-yamanaka',
       title: { en: 'Professor Shinya Yamanaka', vi: 'Giáo sư Yamanaka Shinya' },
-      titleJp: '山中伸弥先生',
-      titleRuby: [
-        { base: '山', reading: 'やま' },
-        { base: '中', reading: 'なか' },
-        { base: '伸', reading: 'しん' },
-        { base: '弥', reading: 'や' },
-        { base: '先', reading: 'せん' },
-        { base: '生', reading: 'せい' }
-      ],
+      titleJa: '{山|やま}{中|なか}{伸|しん}{弥|や}{先|せん}{生|せい}',
+
       lines: [
         {
-          jp: '山中伸弥先生は 1962年に 大阪で お生まれに なりました。',
-          romaji:
-            "Yamanaka Shin'ya sensei wa sen kyūhyaku rokujūni-nen ni Ōsaka de o-umare ni narimashita.",
+          ja: '{山|やま}{中|なか}{伸|しん}{弥|や}{先|せん}{生|せい}は 1962{年|ねん}に {大|おお}{阪|さか}で お{生|う}まれに なりました。',
           meaning: {
             en: 'Professor Shinya Yamanaka was born in Osaka in 1962.',
             vi: 'Giáo sư Yamanaka Shinya sinh năm 1962 tại Osaka.'
-          },
-          ruby: [
-            { base: '山', reading: 'やま' },
-            { base: '中', reading: 'なか' },
-            { base: '伸', reading: 'しん' },
-            { base: '弥', reading: 'や' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '年', reading: 'ねん' },
-            { base: '大', reading: 'おお' },
-            { base: '阪', reading: 'さか' },
-            { base: '生', reading: 'う' }
-          ]
+          }
         },
         {
-          jp: '神戸大学の 医学部を 卒業されて、最初は 病院で 働かれました。',
-          romaji:
-            'Kōbe daigaku no igakubu o sotsugyō sarete, saisho wa byōin de hatarakaremashita.',
+          ja: '{神|こう}{戸|べ}{大|だい}{学|がく}の {医|い}{学|がく}{部|ぶ}を {卒|そつ}{業|ぎょう}されて、{最|さい}{初|しょ}は {病|びょう}{院|いん}で {働|はたら}かれました。',
           meaning: {
             en: 'He graduated from the Kobe University School of Medicine and first worked at a hospital.',
             vi: 'Ông tốt nghiệp khoa Y Đại học Kobe và lúc đầu làm việc ở bệnh viện.'
-          },
-          ruby: [
-            { base: '神', reading: 'こう' },
-            { base: '戸', reading: 'べ' },
-            { base: '大', reading: 'だい' },
-            { base: '学', reading: 'がく' },
-            { base: '医', reading: 'い' },
-            { base: '学', reading: 'がく' },
-            { base: '部', reading: 'ぶ' },
-            { base: '卒', reading: 'そつ' },
-            { base: '業', reading: 'ぎょう' },
-            { base: '最', reading: 'さい' },
-            { base: '初', reading: 'しょ' },
-            { base: '病', reading: 'びょう' },
-            { base: '院', reading: 'いん' },
-            { base: '働', reading: 'はたら' }
-          ]
+          }
         },
         {
-          jp: 'その 後、研究者に なられて、iPS細胞を 作られました。',
-          romaji: 'Sono ato, kenkyūsha ni nararete, aipīesu saibō o tsukuraremashita.',
+          ja: 'その {後|あと}、{研|けん}{究|きゅう}{者|しゃ}に なられて、iPS{細|さい}{胞|ぼう}を {作|つく}られました。',
           meaning: {
             en: 'Later he became a researcher and created iPS cells.',
             vi: 'Sau đó ông trở thành nhà nghiên cứu và đã tạo ra tế bào iPS.'
-          },
-          ruby: [
-            { base: '後', reading: 'あと' },
-            { base: '研', reading: 'けん' },
-            { base: '究', reading: 'きゅう' },
-            { base: '者', reading: 'しゃ' },
-            { base: '細', reading: 'さい' },
-            { base: '胞', reading: 'ぼう' },
-            { base: '作', reading: 'つく' }
-          ]
+          }
         },
         {
-          jp: '2012年に ノーベル賞を 受賞されました。',
-          romaji: 'Ni-sen jūni-nen ni Nōberu-shō o jushō saremashita.',
+          ja: '2012{年|ねん}に ノーベル{賞|しょう}を {受|じゅ}{賞|しょう}されました。',
           meaning: {
             en: 'In 2012 he received the Nobel Prize.',
             vi: 'Năm 2012 ông được trao giải Nobel.'
-          },
-          ruby: [
-            { base: '年', reading: 'ねん' },
-            { base: '賞', reading: 'しょう' },
-            { base: '受', reading: 'じゅ' },
-            { base: '賞', reading: 'しょう' }
-          ]
+          }
         },
         {
-          jp: '先生は マラソンも なさって、研究の ための お金を 集めて いらっしゃいます。',
-          romaji: 'Sensei wa marason mo nasatte, kenkyū no tame no okane o atsumete irasshaimasu.',
+          ja: '{先|せん}{生|せい}は マラソンも なさって、{研|けん}{究|きゅう}の ための お{金|かね}を {集|あつ}めて いらっしゃいます。',
           meaning: {
             en: 'He also runs marathons to raise money for research.',
             vi: 'Ông còn chạy marathon để quyên góp tiền cho nghiên cứu.'
-          },
-          ruby: [
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '研', reading: 'けん' },
-            { base: '究', reading: 'きゅう' },
-            { base: '金', reading: 'かね' },
-            { base: '集', reading: 'あつ' }
-          ]
+          }
         }
       ],
       questions: [
@@ -892,47 +492,28 @@ export const n4Lesson49: Lesson = {
             en: 'What did Professor Yamanaka create?',
             vi: 'Giáo sư Yamanaka đã tạo ra gì?'
           },
-          jp: '山中先生は 何を 作られましたか。',
-          ruby: [
-            { base: '山', reading: 'やま' },
-            { base: '中', reading: 'なか' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '何', reading: 'なに' },
-            { base: '作', reading: 'つく' }
-          ],
+          ja: '{山|やま}{中|なか}{先|せん}{生|せい}は {何|なに}を {作|つく}られましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'iPS cells', vi: 'Tế bào iPS' },
-              jp: 'iPS細胞',
-              ruby: [
-                { base: '細', reading: 'さい' },
-                { base: '胞', reading: 'ぼう' }
-              ]
+              ja: 'iPS{細|さい}{胞|ぼう}'
             },
             {
               id: 'b',
               label: { en: 'A new medicine', vi: 'Một loại thuốc mới' },
-              jp: '新しい 薬',
-              ruby: [
-                { base: '新', reading: 'あたら' },
-                { base: '薬', reading: 'くすり' }
-              ]
+              ja: '{新|あたら}しい {薬|くすり}'
             },
             {
               id: 'c',
               label: { en: 'A robot', vi: 'Một con robot' },
-              jp: 'ロボット'
+              ja: 'ロボット'
             },
             {
               id: 'd',
               label: { en: 'A university', vi: 'Một trường đại học' },
-              jp: '大学',
-              ruby: [
-                { base: '大', reading: 'だい' },
-                { base: '学', reading: 'がく' }
-              ]
+              ja: '{大|だい}{学|がく}'
             }
           ],
           correctId: 'a'
@@ -943,40 +524,28 @@ export const n4Lesson49: Lesson = {
             en: 'When did he receive the Nobel Prize?',
             vi: 'Ông nhận giải Nobel khi nào?'
           },
-          jp: '山中先生は いつ ノーベル賞を 受賞されましたか。',
-          ruby: [
-            { base: '山', reading: 'やま' },
-            { base: '中', reading: 'なか' },
-            { base: '先', reading: 'せん' },
-            { base: '生', reading: 'せい' },
-            { base: '賞', reading: 'しょう' },
-            { base: '受', reading: 'じゅ' },
-            { base: '賞', reading: 'しょう' }
-          ],
+          ja: '{山|やま}{中|なか}{先|せん}{生|せい}は いつ ノーベル{賞|しょう}を {受|じゅ}{賞|しょう}されましたか。',
+
           choices: [
             {
               id: 'a',
               label: { en: 'In 2012', vi: 'Năm 2012' },
-              jp: '2012年',
-              ruby: [{ base: '年', reading: 'ねん' }]
+              ja: '2012{年|ねん}'
             },
             {
               id: 'b',
               label: { en: 'In 1962', vi: 'Năm 1962' },
-              jp: '1962年',
-              ruby: [{ base: '年', reading: 'ねん' }]
+              ja: '1962{年|ねん}'
             },
             {
               id: 'c',
               label: { en: 'In 1987', vi: 'Năm 1987' },
-              jp: '1987年',
-              ruby: [{ base: '年', reading: 'ねん' }]
+              ja: '1987{年|ねん}'
             },
             {
               id: 'd',
               label: { en: 'In 2020', vi: 'Năm 2020' },
-              jp: '2020年',
-              ruby: [{ base: '年', reading: 'ねん' }]
+              ja: '2020{年|ねん}'
             }
           ],
           correctId: 'a'
@@ -989,27 +558,15 @@ export const n4Lesson49: Lesson = {
       kind: 'list',
       title: { en: 'Seasonal events in Japan', vi: 'Sự kiện theo mùa ở Nhật' },
       introTerm: {
-        jp: '季節の行事',
-        ruby: [
-          { base: '季', reading: 'き' },
-          { base: '節', reading: 'せつ' },
-          { base: '行', reading: 'ぎょう' },
-          { base: '事', reading: 'じ' }
-        ]
+        ja: '{季|き}{節|せつ}の{行|ぎょう}{事|じ}'
       },
       layout: 'stacked',
       rows: [
         {
-          number: '1月1日〜3日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: 'お正月',
-          ruby: [
-            { base: '正', reading: 'しょう' },
-            { base: '月', reading: 'がつ' }
-          ],
+          number: '1{月|がつ}1{日|にち}〜3日',
+
+          ja: 'お{正|しょう}{月|がつ}',
+
           meaning: { en: 'New Year', vi: 'Tết' },
           note: {
             en: 'People visit shrines and temples; New Year cards arrive on January 1.',
@@ -1017,13 +574,10 @@ export const n4Lesson49: Lesson = {
           }
         },
         {
-          number: '2月3日ごろ',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '豆まき',
-          ruby: [{ base: '豆', reading: 'まめ' }],
+          number: '2{月|がつ}3{日|にち}ごろ',
+
+          ja: '{豆|まめ}まき',
+
           meaning: { en: 'Bean-throwing festival', vi: 'Tục lệ vãi đậu trừ tà' },
           note: {
             en: 'On the eve of spring, people shout "Demons out, fortune in" and throw beans.',
@@ -1031,13 +585,10 @@ export const n4Lesson49: Lesson = {
           }
         },
         {
-          number: '3月3日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: 'ひな祭り',
-          ruby: [{ base: '祭', reading: 'まつ' }],
+          number: '3{月|がつ}3{日|にち}',
+
+          ja: 'ひな{祭|まつ}り',
+
           meaning: { en: 'Doll Festival', vi: 'Lễ hội búp-bê' },
           note: {
             en: 'Families with daughters display hina dolls.',
@@ -1045,13 +596,10 @@ export const n4Lesson49: Lesson = {
           }
         },
         {
-          number: '5月5日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: 'こどもの日',
-          ruby: [{ base: '日', reading: 'にち' }],
+          number: '5{月|がつ}5{日|にち}',
+
+          ja: 'こどもの{日|にち}',
+
           meaning: { en: "Children's Day", vi: 'Ngày Trẻ em' },
           note: {
             en: 'Celebrates child growth and health; carp streamers are flown.',
@@ -1059,16 +607,10 @@ export const n4Lesson49: Lesson = {
           }
         },
         {
-          number: '7月7日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '七夕',
-          ruby: [
-            { base: '七', reading: 'しち' },
-            { base: '夕', reading: 'たな' }
-          ],
+          number: '7{月|がつ}7{日|にち}',
+
+          ja: '{七|しち}{夕|たな}',
+
           meaning: { en: 'Star Festival (Tanabata)', vi: 'Tanabata' },
           note: {
             en: 'Based on the legend of two stars meeting once a year across the Milky Way.',
@@ -1076,13 +618,10 @@ export const n4Lesson49: Lesson = {
           }
         },
         {
-          number: '8月13日〜15日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: 'お盆',
-          ruby: [{ base: '盆', reading: 'ぼん' }],
+          number: '8{月|がつ}13{日|にち}〜15日',
+
+          ja: 'お{盆|ぼん}',
+
           meaning: { en: 'Obon', vi: 'Lễ hội Bon (Lễ Vu lan)' },
           note: {
             en: 'Buddhist custom to welcome ancestral spirits and visit graves.',
@@ -1090,16 +629,10 @@ export const n4Lesson49: Lesson = {
           }
         },
         {
-          number: '9月15日ごろ',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: 'お月見',
-          ruby: [
-            { base: '月', reading: 'がつ' },
-            { base: '見', reading: 'けん' }
-          ],
+          number: '9{月|がつ}15{日|にち}ごろ',
+
+          ja: 'お{月|がつ}{見|けん}',
+
           meaning: { en: 'Moon viewing', vi: 'Hội ngắm trăng' },
           note: {
             en: 'People enjoy viewing the full autumn moon.',
@@ -1107,13 +640,10 @@ export const n4Lesson49: Lesson = {
           }
         },
         {
-          number: '12月31日',
-          numberRuby: [
-            { base: '月', reading: 'がつ' },
-            { base: '日', reading: 'にち' }
-          ],
-          jp: '大みそか',
-          ruby: [{ base: '大', reading: 'おお' }],
+          number: '12{月|がつ}31{日|にち}',
+
+          ja: '{大|おお}みそか',
+
           meaning: { en: "New Year's Eve", vi: 'Đêm Giao thừa' },
           note: {
             en: 'Last day of the year; temple bells ring at midnight.',
@@ -1128,43 +658,25 @@ export const n4Lesson49: Lesson = {
       includeInQuiz: false,
       items: [
         {
-          kana: 'ひまわり しょうがっこう',
+          word: 'ひまわり {小|しょう}{学|がっ}{校|こう}',
           partOfSpeech: 'noun',
-          kanji: 'ひまわり 小学校',
-          romaji: 'Himawari Shōgakkō',
           meaning: {
             en: 'Himawari Elementary (fictional school)',
             vi: 'Trường tiểu học Himawari (giả định)'
-          },
-          ruby: [
-            { base: '小', reading: 'しょう' },
-            { base: '学', reading: 'がっ' },
-            { base: '校', reading: 'こう' }
-          ]
+          }
         },
         {
-          kana: 'やまなか しんや',
+          word: '{山|やま}{中|なか} {伸|しん}{弥|や}',
           partOfSpeech: 'noun',
-          kanji: '山中 伸弥',
-          romaji: 'Yamanaka Shinya',
           meaning: {
             en: 'Shinya Yamanaka (Japanese researcher, b. 1962)',
             vi: 'Yamanaka Shinya (1962 - )'
-          },
-          ruby: [
-            { base: '山', reading: 'やま' },
-            { base: '中', reading: 'なか' },
-            { base: '伸', reading: 'しん' },
-            { base: '弥', reading: 'や' }
-          ]
+          }
         },
         {
-          kana: 'ノーベルしょう',
+          word: 'ノーベル{賞|しょう}',
           partOfSpeech: 'noun',
-          kanji: 'ノーベル賞',
-          romaji: 'Nōberu-shō',
-          meaning: { en: 'Nobel Prize', vi: 'Giải Nobel' },
-          ruby: [{ base: '賞', reading: 'しょう' }]
+          meaning: { en: 'Nobel Prize', vi: 'Giải Nobel' }
         }
       ]
     }

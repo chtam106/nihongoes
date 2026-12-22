@@ -1,5 +1,6 @@
 'use client';
 
+import { rubyTextParts } from '@/utils/ruby-text.ts';
 import { useEffect, useRef, useState } from 'react';
 import { useParams } from 'next/navigation';
 import { Box, Collapse, Link, Paper, Stack, Typography } from '@mui/material';
@@ -19,7 +20,7 @@ import { PageContainer } from '@/components/page-container';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { FuriganaText } from '@/components/furigana-text';
-import { renderJapaneseText } from '@/utils/japanese-text.tsx';
+import { renderRubyText } from '@/utils/japanese-text.tsx';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 import { ChoiceButton } from '@/features/course/choice-button';
 import { translationToggleSx } from '@/theme/translation-toggle.ts';
@@ -51,10 +52,9 @@ function flattenQuestions(passages: ReadingPassage[]): FlatQuestion[] {
 function readingChoice(question: FlatQuestion, choiceId: string, locale: Locale) {
   const choice = question.choices.find((item) => item.id === choiceId);
 
-  if (choice?.jp) {
+  if (choice?.ja) {
     return {
-      text: choice.jp,
-      ruby: choice.ruby,
+      ...rubyTextParts(choice.ja),
       japanese: true,
       note: choice.label[locale]
     };
@@ -64,12 +64,12 @@ function readingChoice(question: FlatQuestion, choiceId: string, locale: Locale)
 }
 
 function readingMiss(question: FlatQuestion, index: number, locale: Locale): QuizMiss {
-  const promptJp = question.jp;
+  const promptJp = question.ja;
 
   return {
     id: `${index}:${question.flatId}`,
     prompt: promptJp
-      ? [{ text: promptJp, ruby: question.ruby, japanese: true }]
+      ? [{ ...rubyTextParts(promptJp), japanese: true }]
       : [{ text: question.question[locale] }],
     note: promptJp ? question.question[locale] : undefined,
     answer: readingChoice(question, question.correctId, locale)
@@ -92,7 +92,7 @@ function PassageCard({ passage, showTitleTranslation }: PassageCardProps) {
   const { locale, t } = useTranslation();
   const [preferences] = useUserPreferences();
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
-  const japaneseTitle = Boolean(passage.titleJp);
+  const japaneseTitle = Boolean(passage.titleJa);
 
   return (
     <Paper
@@ -107,7 +107,7 @@ function PassageCard({ passage, showTitleTranslation }: PassageCardProps) {
       >
         <Box sx={{ minWidth: 0 }}>
           <Heading scale="subsection" component="h2" lang={japaneseTitle ? 'ja' : undefined}>
-            {japaneseTitle && <FuriganaText text={passage.titleJp!} ruby={passage.titleRuby} />}
+            {japaneseTitle && <FuriganaText {...rubyTextParts(passage.titleJa!)} />}
             {!japaneseTitle && passage.title[locale]}
           </Heading>
           {showTitleTranslation && japaneseTitle && (
@@ -132,9 +132,9 @@ function PassageCard({ passage, showTitleTranslation }: PassageCardProps) {
 
       <Stack spacing={1.5}>
         {passage.lines.map((line) => (
-          <Box key={line.jp}>
+          <Box key={line.ja}>
             <Typography variant="body1" lang="ja" sx={{ fontWeight: 500 }}>
-              {renderJapaneseText(line.jp, line.ruby)}
+              {renderRubyText(line.ja)}
             </Typography>
             <Collapse in={showTranslation}>
               <Typography variant="body2" color="text.secondary" sx={{ mt: 0.25 }}>
@@ -301,17 +301,17 @@ function ReadingQuiz({ level, lesson }: ReadingQuizProps) {
               elevation={0}
               sx={[subtleSurfaceSx, { p: { xs: 2.5, md: 3 }, textAlign: 'center' }]}
             >
-              {question.jp && (
+              {question.ja && (
                 <Typography variant="h6" component="p" lang="ja" sx={{ fontWeight: 600 }}>
-                  <FuriganaText text={question.jp} ruby={question.ruby} />
+                  <FuriganaText {...rubyTextParts(question.ja)} />
                 </Typography>
               )}
-              {!question.jp && (
+              {!question.ja && (
                 <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
                   {question.question[locale]}
                 </Typography>
               )}
-              {question.jp && (
+              {question.ja && (
                 <Link
                   className="no-print"
                   component="button"
@@ -329,7 +329,7 @@ function ReadingQuiz({ level, lesson }: ReadingQuizProps) {
                     : t('course.showTranslation')}
                 </Link>
               )}
-              {showQuestionTranslation && question.jp && (
+              {showQuestionTranslation && question.ja && (
                 <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
                   {question.question[locale]}
                 </Typography>
@@ -355,9 +355,9 @@ function ReadingQuiz({ level, lesson }: ReadingQuizProps) {
                     onClick={() => handleSelect(choice.id)}
                     dimmed={locked}
                     state={showCorrect ? 'correct' : showWrong ? 'wrong' : 'default'}
-                    lang={choice.jp ? 'ja' : undefined}
+                    lang={choice.ja ? 'ja' : undefined}
                   >
-                    {choice.jp && (
+                    {choice.ja && (
                       <Box
                         component="span"
                         sx={{
@@ -368,7 +368,7 @@ function ReadingQuiz({ level, lesson }: ReadingQuizProps) {
                         }}
                       >
                         <Box component="span">
-                          <FuriganaText text={choice.jp} ruby={choice.ruby} />
+                          <FuriganaText {...rubyTextParts(choice.ja)} />
                         </Box>
                         {showQuestionTranslation && (
                           <Typography component="span" variant="body1" color="text.secondary">
@@ -377,7 +377,7 @@ function ReadingQuiz({ level, lesson }: ReadingQuizProps) {
                         )}
                       </Box>
                     )}
-                    {!choice.jp && choice.label[locale]}
+                    {!choice.ja && choice.label[locale]}
                   </ChoiceButton>
                 );
               })}

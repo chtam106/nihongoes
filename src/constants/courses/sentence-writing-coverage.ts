@@ -4,45 +4,21 @@ import type {
   SentenceWritingItem,
   VocabItem
 } from '@/types/course.ts';
-import type { RubySegment } from '@/types/course.ts';
+import { rubyPlain, rubyReading, vocabKana } from '@/utils/ruby-text.ts';
 
 const MIN_ITEMS_PER_GRAMMAR = 5;
-
-function spellJapanese(surface: string, segments: RubySegment[] = []): string {
-  let out = '';
-  let pos = 0;
-  let si = 0;
-
-  while (pos < surface.length) {
-    const seg = segments[si];
-
-    if (seg && surface.startsWith(seg.base, pos)) {
-      out += seg.reading;
-      pos += seg.base.length;
-      si += 1;
-      continue;
-    }
-
-    out += surface[pos];
-    pos += 1;
-  }
-
-  return out;
-}
 
 function stripNeedle(value: string): string {
   return value.replace(/[〜～。、\s\u3000]/g, '').replace(/\[な\]/g, '');
 }
 
 function spelledItems(items: SentenceWritingItem[]): string {
-  return items
-    .map((item) => spellJapanese(item.jp, item.ruby).replace(/[。、\s\u3000]/g, ''))
-    .join('\n');
+  return items.map((item) => rubyReading(item.ja).replace(/[。、\s\u3000]/g, '')).join('\n');
 }
 
 /** A useful phrase counts as covered when its kana appears in some phrase prompt answer. */
 export function isPhraseCovered(item: VocabItem, spelled: string): boolean {
-  const needle = stripNeedle(item.kana);
+  const needle = stripNeedle(vocabKana(item));
 
   return needle.length > 0 && spelled.includes(needle);
 }
@@ -59,27 +35,30 @@ export function auditSentenceWriting(
   const issues: SentenceWritingCoverageIssue[] = [];
   const grammar = writing?.grammar ?? [];
   const phrases = writing?.phrases ?? [];
-  const groupsByPattern = new Map(grammar.map((group) => [group.pattern, group]));
+  // Patterns match on their plain text: a group may carry more or less ruby than its point.
+  const groupsByPattern = new Map(grammar.map((group) => [rubyPlain(group.pattern), group]));
 
   for (const point of lesson.grammar) {
-    const group = groupsByPattern.get(point.pattern);
+    const pattern = rubyPlain(point.pattern);
+    const group = groupsByPattern.get(pattern);
 
     if (!group) {
-      issues.push({ kind: 'missing-group', detail: point.pattern });
+      issues.push({ kind: 'missing-group', detail: pattern });
       continue;
     }
 
     if (group.items.length < MIN_ITEMS_PER_GRAMMAR) {
       issues.push({
         kind: 'too-few-items',
-        detail: `${point.pattern} (${group.items.length})`
+        detail: `${pattern} (${group.items.length})`
       });
     }
   }
 
   for (const group of grammar) {
-    if (!lesson.grammar.some((point) => point.pattern === group.pattern)) {
-      issues.push({ kind: 'extra-group', detail: group.pattern });
+    const pattern = rubyPlain(group.pattern);
+    if (!lesson.grammar.some((point) => rubyPlain(point.pattern) === pattern)) {
+      issues.push({ kind: 'extra-group', detail: pattern });
     }
   }
 
@@ -87,7 +66,7 @@ export function auditSentenceWriting(
 
   for (const item of lesson.phrases ?? []) {
     if (!isPhraseCovered(item, spelledPhrases)) {
-      issues.push({ kind: 'uncovered-phrase', detail: item.kana });
+      issues.push({ kind: 'uncovered-phrase', detail: vocabKana(item) });
     }
   }
 

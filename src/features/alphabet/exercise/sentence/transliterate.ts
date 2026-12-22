@@ -128,7 +128,8 @@ function toSyllableUnits(japanese: string): SyllableUnit[] {
   let index = 0;
 
   while (index < chars.length) {
-    const pair = (chars[index] ?? '') + (chars[index + 1] ?? '');
+    // A pair needs two kana: at the end of the text a lone kana is no pair, so a final は still reads wa.
+    const pair = index + 1 < chars.length ? chars[index] + chars[index + 1] : '';
     let canonical: string | undefined;
     let consumed = 1;
     let particleAlt: string | undefined;

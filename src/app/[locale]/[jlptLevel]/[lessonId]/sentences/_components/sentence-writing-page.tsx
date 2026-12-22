@@ -1,5 +1,6 @@
 'use client';
 
+import { rubyPlain, rubyTextParts } from '@/utils/ruby-text.ts';
 import { useMemo, useState } from 'react';
 import { useParams } from 'next/navigation';
 import { Box, Stack, ToggleButton, ToggleButtonGroup } from '@mui/material';
@@ -38,9 +39,10 @@ function SentenceWritingExercise({ level, lesson, writing }: SentenceWritingExer
     sanitizeSentenceWritingPreferences
   );
   const items = useMemo(() => {
-    const byPattern = new Map(writing.grammar.map((group) => [group.pattern, group]));
+    // Match on plain text: a group may carry more or less ruby than its point.
+    const byPattern = new Map(writing.grammar.map((group) => [rubyPlain(group.pattern), group]));
     const grammarItems = lesson.grammar.flatMap(
-      (point) => byPattern.get(point.pattern)?.items ?? []
+      (point) => byPattern.get(rubyPlain(point.pattern))?.items ?? []
     );
 
     return [...grammarItems, ...writing.phrases];
@@ -67,7 +69,7 @@ function SentenceWritingExercise({ level, lesson, writing }: SentenceWritingExer
         {
           id: `sentence-${index}`,
           prompt: [{ text: item.prompt[locale] }],
-          answer: { text: item.jp, ruby: item.ruby, japanese: true }
+          answer: { ...rubyTextParts(item.ja), japanese: true }
         }
       ]);
     }

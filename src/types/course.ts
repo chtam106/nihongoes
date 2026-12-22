@@ -3,6 +3,9 @@ export type FlashcardFront = 'ja' | 'meaning';
 
 import type { HighlightTerm } from '@/utils/grammar-highlight.ts';
 import type { Locale } from '@/types/i18n.ts';
+import type { RubyText } from '@/utils/ruby-text.ts';
+
+export type { RubyText };
 
 export type Bilingual = Record<Locale, string>;
 
@@ -41,33 +44,38 @@ export const VOCAB_PART_OF_SPEECH_SHORTEN: { [key in VocabPartOfSpeech]: string 
   expression: 'exp'
 };
 export type VocabItem = {
-  kana: string;
-  kanji?: string;
-  romaji: string;
+  /**
+   * The headword with its furigana (`{連|つ}れて{行|い}きます`), or the kana for a
+   * word with no kanji (`くれます`). Read it with `vocabKana` / `vocabKanji` /
+   * `vocabRuby` from `@/utils/ruby-text.ts`.
+   */
+  word: RubyText;
+  /**
+   * The kana, only when it cannot be spelled from `word`: alternative forms
+   * (速い、早い -> はやい), digits (2階 -> にかい), a space only the kana has.
+   */
+  reading?: string;
   /** Japanese word class for the intended meaning; fixed phrases use 'expression'. */
   partOfSpeech: VocabPartOfSpeech;
   /** Override when a translated meaning has a different word class. */
   meaningPartOfSpeech?: Partial<Record<Locale, VocabPartOfSpeech>>;
   /** Override the spoken text when the glyph's reading differs (e.g. particle は -> わ). */
   speech?: string;
-  /** Per-kanji ruby for the kanji form, in surface order. */
-  ruby?: RubySegment[];
   meaning: Bilingual;
 };
 
 export type GrammarExample = {
-  jp: string;
-  romaji: string;
+  /** The sentence with its furigana (`RubyText`). */
+  ja: RubyText;
   meaning: Bilingual;
-  /** Per-kanji ruby annotations in surface order. */
-  ruby?: RubySegment[];
   /** Consecutive examples in the same list that form a mini-dialogue (no separate answers block). */
   dialogueGroup?: string;
   /**
-   * `jp` as shown on the lesson page, with a dropped particle in 〔〕 (お茶〔を〕 飲む？),
-   * drawn struck through in red. Speech, copy and quizzes use `jp`.
+   * `ja` as shown on the lesson page (ruby markup too), with a dropped particle in
+   * 〔〕 (お{茶|ちゃ}〔を〕 {飲|の}む？), drawn struck through in red. Speech, copy and
+   * quizzes use `ja`.
    */
-  display?: string;
+  display?: RubyText;
 };
 
 /** A grammar flashcard's sentence: an example with no dialogue context. */
@@ -75,9 +83,8 @@ export type GrammarFlashcardSentence = Omit<GrammarExample, 'dialogueGroup' | 'd
 
 /** A distinct sub-block inside a grammar point, e.g. how to answer the question it teaches. */
 export type GrammarAnswerBlock = {
+  /** Each locale may cite Japanese with ruby markup (`RubyText`). */
   explanation?: Bilingual;
-  /** Ruby for kanji cited in `explanation` (same segment order in en + vi when both quote the same Japanese). */
-  explanationRuby?: RubySegment[];
   examples: GrammarExample[];
   /** Terms to color in this block's explanation/examples (own palette order). */
   highlights?: HighlightTerm[];
@@ -87,8 +94,7 @@ export type GrammarAnswerBlock = {
 
 /** One Japanese form in a `GrammarFormTable` cell. */
 export type GrammarFormCell = {
-  jp: string;
-  ruby?: RubySegment[];
+  ja: RubyText;
 };
 
 /** One row of a conjugation table: the polite form next to the plain one. */
@@ -107,21 +113,18 @@ export type GrammarFormTable = {
 };
 
 export type GrammarPoint = {
-  pattern: string;
+  /** Ruby markup when the chip shows kanji (`N は {何|なん} ですか`); `rubyPlain` gives the plain key. */
+  pattern: RubyText;
   /**
    * Sentences written for the grammar flashcards (not taken from `examples`),
    * one card each: one per form or case the point teaches (affirmative and
    * negative, present and past, ...). Each uses the pattern and reads on its own.
    */
   flashcardSentences?: GrammarFlashcardSentence[];
-  /** Ruby for kanji in `pattern` when shown on the pattern chip (e.g. 何 in N は 何 ですか). */
-  patternRuby?: RubySegment[];
+  /** Each locale may cite Japanese with ruby markup (`Hỏi "là cái gì?" với {何|なん}`). */
   title: Bilingual;
-  /** Ruby for kanji cited in `title` when en/vi copy embeds Japanese (e.g. "with 何"). */
-  titleRuby?: RubySegment[];
+  /** Each locale may cite Japanese with ruby markup. */
   explanation: Bilingual;
-  /** Ruby for kanji cited in `explanation` (same segment order in en + vi when both quote the same Japanese). */
-  explanationRuby?: RubySegment[];
   /** Conjugation tables under the explanation, one per word class. */
   formTables?: GrammarFormTable[];
   /** Optional in-app link under the explanation (e.g. a conjugation guide). */
@@ -139,27 +142,22 @@ export type GrammarPoint = {
 };
 
 export type ReadingLine = {
-  jp: string;
-  romaji: string;
+  ja: RubyText;
   meaning: Bilingual;
-  /** Per-kanji ruby annotations in surface order. */
-  ruby?: RubySegment[];
 };
 
 export type ReadingChoice = {
   id: string;
   label: Bilingual;
   /** Japanese surface for the reading-quiz language toggle. */
-  jp?: string;
-  ruby?: RubySegment[];
+  ja?: RubyText;
 };
 
 export type ReadingQuestion = {
   id: string;
   question: Bilingual;
   /** Japanese surface for the reading-quiz language toggle. */
-  jp?: string;
-  ruby?: RubySegment[];
+  ja?: RubyText;
   choices: ReadingChoice[];
   correctId: string;
 };
@@ -168,8 +166,7 @@ export type ReadingPassage = {
   id: string;
   title: Bilingual;
   /** Japanese title for the reading-quiz language toggle. */
-  titleJp?: string;
-  titleRuby?: RubySegment[];
+  titleJa?: RubyText;
   lines: ReadingLine[];
   questions: ReadingQuestion[];
 };
@@ -184,11 +181,8 @@ export type ConversationSpeaker = {
 
 export type ConversationLine = {
   speakerId: string;
-  jp: string;
-  romaji: string;
+  ja: RubyText;
   meaning: Bilingual;
-  /** Per-kanji ruby annotations in surface order. */
-  ruby?: RubySegment[];
 };
 
 export type ConversationScene = {
@@ -220,12 +214,11 @@ export type ReferenceStepsGroup = {
 
 /** A row in a reference list (e.g. emergency phone numbers). */
 export type ReferenceListRow = {
-  number?: string;
+  /** Row label, with ruby markup when it has kanji (`5{月|がつ}3{日|か}`). */
+  number?: RubyText;
   /** Bilingual gloss for the floor/row label (`number`). */
   numberMeaning?: Bilingual;
-  numberRuby?: RubySegment[];
-  jp?: string;
-  ruby?: RubySegment[];
+  ja?: RubyText;
   meaning: Bilingual;
   /** Optional cultural/context note on its own row below the meaning. */
   note?: Bilingual;
@@ -237,7 +230,7 @@ export type ReferenceListGroup = {
   title: Bilingual;
   intro?: Bilingual;
   /** Optional Japanese headword at the start of the intro (e.g. 祝祭日), rendered with ruby before the intro sentence. */
-  introTerm?: { jp: string; ruby?: RubySegment[] };
+  introTerm?: { ja: RubyText };
   /** `stacked` puts each label and translation on its own row; `stacked-2col` is the same card on a 2-column grid from md up; default `compact` keeps inline columns on wide screens. */
   layout?: 'stacked' | 'stacked-2col' | 'compact';
   rows: ReferenceListRow[];
@@ -247,8 +240,7 @@ export type ReferenceListGroup = {
 /** One labelled part of a sample Japanese address. */
 export type ReferenceAddressPart = {
   label: Bilingual;
-  text: string;
-  ruby?: RubySegment[];
+  ja: RubyText;
 };
 
 /** Sample address with part labels (large -> small). */
@@ -256,14 +248,13 @@ export type ReferenceAddressGroup = {
   kind: 'address';
   title: Bilingual;
   intro?: Bilingual;
-  sample: { jp: string; ruby?: RubySegment[] };
+  sample: { ja: RubyText };
   parts: ReferenceAddressPart[];
 };
 
 /** Japanese text cell for reference tables (country / person / language). */
 export type ReferenceTableJpCell = {
-  jp: string;
-  ruby?: RubySegment[];
+  ja: RubyText;
   meaning?: Bilingual;
   /** Override TTS when the spoken form differs from the surface. */
   speech?: string;
@@ -301,8 +292,7 @@ export type ReferenceGroup = ReferenceVocabGroup;
 /** One L1 (en/vi) prompt the learner writes out in Japanese. */
 export type SentenceWritingItem = {
   prompt: Bilingual;
-  jp: string;
-  ruby?: RubySegment[];
+  ja: RubyText;
 };
 
 /**
@@ -310,9 +300,8 @@ export type SentenceWritingItem = {
  * enough extra items across the lesson to cover every vocab word.
  */
 export type SentenceWritingGroup = {
-  /** Must match `GrammarPoint.pattern` on that lesson. */
-  pattern: string;
-  patternRuby?: RubySegment[];
+  /** Must match `GrammarPoint.pattern` on that lesson (same markup). */
+  pattern: RubyText;
   items: SentenceWritingItem[];
 };
 

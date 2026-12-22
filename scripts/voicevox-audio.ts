@@ -45,6 +45,7 @@ import {
 } from '@/constants/voicevox';
 import { spokenJapanese } from '@/utils/japanese-display';
 import type { GrammarExample, RubySegment, VocabItem } from '@/types/course';
+import { parseRubyText, vocabKana, vocabKanji } from '@/utils/ruby-text';
 
 const ENGINE = process.env.VOICEVOX_URL ?? 'http://127.0.0.1:50021';
 const outDir = join(dirname(fileURLToPath(import.meta.url)), '../voicevox-out');
@@ -253,7 +254,7 @@ function replaceRuby(
   return out;
 }
 
-type SentenceSource = Pick<GrammarExample, 'jp' | 'meaning' | 'ruby'>;
+type SentenceSource = Pick<GrammarExample, 'ja' | 'meaning'>;
 
 function sentenceCard(
   id: string,
@@ -262,21 +263,22 @@ function sentenceCard(
   sentence: SentenceSource,
   voice: number
 ): Card {
-  const text = spokenJapanese(sentence.jp);
+  const { text: jp, ruby } = parseRubyText(sentence.ja);
+  const text = spokenJapanese(jp);
 
   return {
     id,
     kind,
     lesson,
-    kanji: sentence.jp,
+    kanji: jp,
     kana: '',
     meaning: sentence.meaning.vi,
     text,
     // No kana spelling to check against: the engine's reading is taken as is.
-    expected: kanaFromRuby(text, sentence.ruby) ?? '',
+    expected: kanaFromRuby(text, ruby) ?? '',
     // Kanji spelled in katakana: the reading is forced, and the rest (particles) keeps its kana.
-    fallback: replaceRuby(text, sentence.ruby ?? [], toKatakana) ?? text,
-    siteText: sentence.jp,
+    fallback: replaceRuby(text, ruby, toKatakana) ?? text,
+    siteText: jp,
     voice
   };
 }
@@ -418,18 +420,20 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
     const wordCard =
       (kind: CardKind, prefix: string) =>
       (item: VocabItem, index: number): Card => {
-        const expected = stripAffix(item.speech ?? item.kana);
+        const kana = vocabKana(item);
+        const kanji = vocabKanji(item);
+        const expected = stripAffix(item.speech ?? kana);
 
         return {
           id: `${lesson.number}:${prefix}${index}`,
           kind,
           lesson: lesson.number,
-          kanji: item.kanji,
-          kana: item.kana,
+          kanji,
+          kana,
           meaning: item.meaning.vi,
-          text: item.speech ? expected : stripAffix(item.kanji ?? item.kana),
+          text: item.speech ? expected : stripAffix(kanji ?? kana),
           expected,
-          siteText: item.speech ?? item.kana,
+          siteText: item.speech ?? kana,
           voice: VOICEVOX_VOCAB_SPEAKER,
           // `speech` spells a particle as it sounds (わ), so it is never a word to check strictly.
           word: !item.speech && !/[\s、。！？!?]/u.test(expected),
@@ -474,11 +478,10 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
 
       if (block.kind === 'list') {
         return block.rows.flatMap((row, index) =>
-          row.jp && !row.number
+          row.ja && !row.number
             ? [
                 plain(`${id}${index}`, 'reference', {
-                  jp: row.jp,
-                  ruby: row.ruby,
+                  ja: row.ja,
                   meaning: row.meaning
                 })
               ]
@@ -491,8 +494,8 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
           [row.country, row.person, ...row.languages].map((cell, index) =>
             plain(`${id}${rowIndex}.${index}`, 'reference', {
               // A cell's `speech` is what the site reads, so it names the clip too.
-              jp: cell.speech ?? cell.jp,
-              ruby: cell.speech ? undefined : cell.ruby,
+              // `speech` is plain kana, so it carries no ruby.
+              ja: cell.speech ?? cell.ja,
               meaning: cell.meaning ?? { en: '', vi: '' }
             })
           )

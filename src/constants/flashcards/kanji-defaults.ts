@@ -49,7 +49,6 @@ function exampleWordCard(example: KanjiExample): ResolvableFlashcard | null {
     item: {
       kanji: word,
       kana: reading,
-      romaji: reading,
       ruby,
       // No [Hán-Việt] prefix: the card's kanji list gives each kanji's, except on a word that is one
       // kanji (七), which has no list (per the user's choice).
@@ -137,7 +136,6 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
             item: {
               kanji: entry.char,
               kana: reading,
-              romaji: reading,
               meaning: {
                 en: entry.meaning.en,
                 vi: formatKanjiMeaning(entry.meaning.vi)
