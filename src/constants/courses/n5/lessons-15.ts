@@ -337,6 +337,32 @@ export const n5Lesson15: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'この カタログを {見|み}',
+          answer: 'ても',
+          after: ' いいですか。',
+          distractors: ['ては', 'て', 'に'],
+          meaning: { en: 'May I look at this catalog?', vi: 'Tôi xem cái ca-ta-lô này được không?' }
+        },
+        {
+          before: 'ここで {写|しゃ}{真|しん}を ',
+          answer: '{撮|と}っても',
+          after: ' いいですか。',
+          distractors: ['{撮|と}りても', '{撮|と}っては', '{撮|と}んでも'],
+          meaning: { en: 'May I take photos here?', vi: 'Tôi chụp ảnh ở đây được không?' }
+        },
+        {
+          before: '「この {部|へ}{屋|や}に {入|はい}っても いいですか。」「ええ、',
+          answer: 'いいですよ',
+          after: '。」',
+          distractors: ['いけません', 'いいですか', '{結|けっ}{構|こう}です'],
+          meaning: {
+            en: 'May I go into this room? - Yes, sure.',
+            vi: 'Tôi vào phòng này được không? - Vâng, được chứ.'
+          }
+        }
+      ],
       highlights: ['ても', 'いい', 'です', 'か'],
       title: { en: 'Asking permission (〜ても いいですか)', vi: 'Xin phép (〜ても いいですか)' },
       explanation: {
@@ -383,6 +409,29 @@ export const n5Lesson15: Lesson = {
           meaning: { en: 'You must not eat in the classroom.', vi: 'Không được ăn trong lớp học.' }
         }
       ],
+      clozes: [
+        {
+          before: 'ここで タバコを {吸|す}っ',
+          answer: 'ては',
+          after: ' いけません。',
+          distractors: ['ても', 'て', 'では'],
+          meaning: { en: 'You must not smoke here.', vi: 'Không được hút thuốc ở đây.' }
+        },
+        {
+          before: '{図|と}{書|しょ}{館|かん}で ',
+          answer: '{食|た}べては',
+          after: ' いけません。',
+          distractors: ['{食|た}べても', '{食|た}べりては', '{食|た}べっては'],
+          meaning: { en: 'You must not eat in the library.', vi: 'Không được ăn trong thư viện.' }
+        },
+        {
+          before: 'この {部|へ}{屋|や}に {入|はい}っては ',
+          answer: 'いけません',
+          after: '。',
+          distractors: ['いいです', 'いいですか', 'いけませんか'],
+          meaning: { en: 'You must not enter this room.', vi: 'Không được vào phòng này.' }
+        }
+      ],
       highlights: ['ては', 'いけません'],
       title: { en: 'Prohibition (〜ては いけません)', vi: 'Cấm (〜ては いけません)' },
       explanation: {
@@ -411,6 +460,32 @@ export const n5Lesson15: Lesson = {
         {
           ja: '{姉|あね}は {結|けっ}{婚|こん}して います。',
           meaning: { en: 'My older sister is married.', vi: 'Chị gái tôi đã lập gia đình.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{私|わたし}は その {人|ひと}を ',
+          answer: '{知|し}っています',
+          after: '。',
+          distractors: ['{知|し}ります', '{知|し}りています', '{知|し}っていません'],
+          meaning: { en: 'I know that person.', vi: 'Tôi biết người đó.' }
+        },
+        {
+          before: '「その {人|ひと}を {知|し}っていますか。」「すみません、',
+          answer: '{知|し}りません',
+          after: '。」',
+          distractors: ['{知|し}っていません', '{知|し}りませんでした', '{知|し}っています'],
+          meaning: {
+            en: "Do you know that person? - Sorry, I don't.",
+            vi: 'Bạn có biết người đó không? - Xin lỗi, tôi không biết.'
+          }
+        },
+        {
+          before: '{今|いま} {大|おお}{阪|さか}に ',
+          answer: '{住|す}んでいます',
+          after: '。',
+          distractors: ['{住|す}みます', '{住|す}みています', '{住|す}んでいません'],
+          meaning: { en: 'I live in Osaka now.', vi: 'Bây giờ tôi đang sống ở Osaka.' }
         }
       ],
       highlights: ['て', 'います', 'いません'],
@@ -465,6 +540,43 @@ export const n5Lesson15: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{兄|あに}は {銀|ぎん}{行|こう}で ',
+          answer: '{働|はたら}いています',
+          after: '。',
+          distractors: [
+            '{働|はたら}きています',
+            '{働|はたら}いてください',
+            '{働|はたら}いていません'
+          ],
+          meaning: {
+            en: 'My older brother works at a bank.',
+            vi: 'Anh trai tôi làm việc ở ngân hàng.'
+          }
+        },
+        {
+          before: '{父|ちち}は {工|こう}{場|じょう}で {服|ふく}を ',
+          answer: '{作|つく}っています',
+          after: '。',
+          distractors: ['{作|つく}りています', '{作|つく}ってください', '{作|つく}っていません'],
+          meaning: {
+            en: 'My father makes clothes at a factory.',
+            vi: 'Bố tôi làm quần áo ở nhà máy.'
+          }
+        },
+        {
+          before:
+            '{佐|さ}{藤|とう}さんは {大|だい}{学|がく}で {経|けい}{済|ざい}を {研|けん}{究|きゅう}し',
+          answer: 'ています',
+          after: '。',
+          distractors: ['てください', 'ていません', 'ましょう'],
+          meaning: {
+            en: 'Mr. Sato researches economics at a university.',
+            vi: 'Anh Sato nghiên cứu kinh tế ở trường đại học.'
+          }
+        }
+      ],
       highlights: ['て', 'います'],
       title: { en: 'Occupation (〜ています)', vi: 'Nghề nghiệp (〜ています)' },
       explanation: {
@@ -500,6 +612,29 @@ export const n5Lesson15: Lesson = {
           meaning: { en: 'I get on the train at the station.', vi: 'Tôi lên tàu điện ở nhà ga.' }
         }
       ],
+      clozes: [
+        {
+          before: '{喫|きっ}{茶|さ}{店|てん}',
+          answer: 'に',
+          after: ' {入|はい}ります。',
+          distractors: ['を', 'で', 'が'],
+          meaning: { en: 'I go into the café.', vi: 'Tôi vào quán cà phê.' }
+        },
+        {
+          before: 'ここ',
+          answer: 'に',
+          after: ' {座|すわ}ります。',
+          distractors: ['を', 'で', 'が'],
+          meaning: { en: 'I sit here.', vi: 'Tôi ngồi ở đây.' }
+        },
+        {
+          before: '{会|かい}{議|ぎ}{室|しつ}',
+          answer: 'に',
+          after: ' {入|はい}って ください。',
+          distractors: ['を', 'で', 'が'],
+          meaning: { en: 'Please go into the meeting room.', vi: 'Mời vào phòng họp.' }
+        }
+      ],
       highlights: ['に'],
       title: { en: 'Enter or sit (N に V)', vi: 'Vào hoặc ngồi (N に V)' },
       explanation: {
@@ -527,6 +662,35 @@ export const n5Lesson15: Lesson = {
         {
           ja: '{箱|はこ}に {本|ほん}を {入|い}れます。',
           meaning: { en: 'I put the books in the box.', vi: 'Tôi bỏ sách vào hộp.' }
+        }
+      ],
+      clozes: [
+        {
+          before: 'ここに {車|くるま}',
+          answer: 'を',
+          after: ' {止|と}めて ください。',
+          distractors: ['が', 'に', 'で'],
+          meaning: { en: 'Please park the car here.', vi: 'Hãy đỗ xe ở đây.' }
+        },
+        {
+          before: 'この {紙|かみ}',
+          answer: 'に',
+          after: ' {名|な}{前|まえ}と {住|じゅう}{所|しょ}を {書|か}いて ください。',
+          distractors: ['で', 'を', 'が'],
+          meaning: {
+            en: 'Please write your name and address on this paper.',
+            vi: 'Hãy viết tên và địa chỉ vào tờ giấy này.'
+          }
+        },
+        {
+          before: '{机|つくえ}の {上|うえ}',
+          answer: 'に',
+          after: ' {資|し}{料|りょう}を {置|お}いて ください。',
+          distractors: ['で', 'を', 'が'],
+          meaning: {
+            en: 'Please put the documents on the desk.',
+            vi: 'Hãy để tài liệu lên trên bàn.'
+          }
         }
       ],
       highlights: ['に', 'を'],

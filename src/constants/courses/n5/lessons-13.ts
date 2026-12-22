@@ -380,6 +380,32 @@ export const n5Lesson13: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{私|わたし}は {友|とも}{達|だち}',
+          answer: 'が',
+          after: ' {欲|ほ}しいです。',
+          distractors: ['を', 'に', 'で'],
+          meaning: { en: 'I want friends.', vi: 'Tôi muốn có bạn bè.' }
+        },
+        {
+          before: '{今|いま} {何|なに}が いちばん ',
+          answer: '{欲|ほ}しい',
+          after: 'ですか。',
+          distractors: ['{欲|ほ}しく', '{欲|ほ}しかった', '{欲|ほ}しくない'],
+          meaning: { en: 'What do you want most now?', vi: 'Bây giờ bạn muốn có gì nhất?' }
+        },
+        {
+          before: '「{子|こ}どもが {欲|ほ}しいですか。」「いいえ、',
+          answer: '{欲|ほ}しくないです',
+          after: '。」',
+          distractors: ['{欲|ほ}しいです', '{欲|ほ}しいじゃ ありません', '{欲|ほ}しくなかったです'],
+          meaning: {
+            en: "Do you want children? - No, I don't.",
+            vi: 'Bạn có muốn có con không? - Không, tôi không muốn.'
+          }
+        }
+      ],
       highlights: ['が', '欲しい'],
       title: { en: 'Want a thing (欲しい)', vi: 'Muốn có (欲しい)' },
       explanation: {
@@ -440,6 +466,32 @@ export const n5Lesson13: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{沖|おき}{縄|なわ}へ ',
+          answer: '{行|い}きたい',
+          after: 'です。',
+          distractors: ['{行|い}きたくない', '{行|い}きます', '{行|い}くたい'],
+          meaning: { en: 'I want to go to Okinawa.', vi: 'Tôi muốn đi đến Okinawa.' }
+        },
+        {
+          before: 'おなかが {痛|いた}いですから、{何|なに}も ',
+          answer: '{食|た}べたくない',
+          after: 'です。',
+          distractors: ['{食|た}べたい', '{食|た}べたかった', '{食|た}べないたい'],
+          meaning: {
+            en: "I have a stomachache, so I don't want to eat anything.",
+            vi: 'Vì đau bụng nên tôi không muốn ăn gì cả.'
+          }
+        },
+        {
+          before: '{神|こう}{戸|べ}で {何|なに}を ',
+          answer: '{買|か}いたい',
+          after: 'ですか。',
+          distractors: ['{買|か}うたい', '{買|か}いたくない', '{買|か}いました'],
+          meaning: { en: 'What do you want to buy in Kobe?', vi: 'Bạn muốn mua gì ở Kobe?' }
+        }
+      ],
       highlights: ['たい'],
       title: { en: 'Want to do (〜たい)', vi: 'Muốn làm (〜たい)' },
       explanation: {
@@ -497,6 +549,32 @@ export const n5Lesson13: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{神|こう}{戸|べ}へ {買|か}い{物|もの}',
+          answer: 'に',
+          after: ' {行|い}きます。',
+          distractors: ['で', 'を', 'へ'],
+          meaning: { en: 'I am going to Kobe to shop.', vi: 'Tôi đi đến Kobe để mua sắm.' }
+        },
+        {
+          before: '{日|に}{本|ほん}へ {美|び}{術|じゅつ}の {勉|べん}{強|きょう}',
+          answer: 'に',
+          after: ' {来|き}ました。',
+          distractors: ['で', 'を', 'へ'],
+          meaning: { en: 'I came to Japan to study art.', vi: 'Tôi đến Nhật Bản để học mỹ thuật.' }
+        },
+        {
+          before: 'デパートへ {靴|くつ}を {買|か}い',
+          answer: 'に',
+          after: ' {行|い}きます。',
+          distractors: ['で', 'を', 'へ'],
+          meaning: {
+            en: 'I am going to the department store to buy shoes.',
+            vi: 'Tôi đi đến cửa hàng bách hóa để mua giày.'
+          }
+        }
+      ],
       highlights: ['へ', 'に', '行きます', '来ます', '帰ります'],
       title: { en: 'Go for a purpose (〜に)', vi: 'Đi để làm gì (〜に)' },
       explanation: {
@@ -552,6 +630,38 @@ export const n5Lesson13: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'のどが かわきましたから、',
+          answer: '{何|なに}か',
+          after: ' {飲|の}みたいです。',
+          distractors: ['{何|なに}', '{何|なに}も', 'どこか'],
+          meaning: {
+            en: "I'm thirsty, so I want to drink something.",
+            vi: 'Vì khát nên tôi muốn uống thứ gì đó.'
+          }
+        },
+        {
+          before: '{冬|ふゆ}{休|やす}みは ',
+          answer: 'どこか',
+          after: ' {行|い}きましたか。',
+          distractors: ['どこ', 'どこも', '{何|なに}か'],
+          meaning: {
+            en: 'Did you go anywhere during the winter holidays?',
+            vi: 'Kỳ nghỉ đông bạn có đi đâu không?'
+          }
+        },
+        {
+          before: '「{何|なに}か {食|た}べますか。」「いいえ、',
+          answer: '{何|なに}も',
+          after: ' {食|た}べたくないです。」',
+          distractors: ['{何|なに}か', '{何|なに}', 'どこも'],
+          meaning: {
+            en: "Will you eat something? - No, I don't want to eat anything.",
+            vi: 'Bạn có ăn thứ gì đó không? - Không, tôi không muốn ăn gì cả.'
+          }
+        }
+      ],
       highlights: ['どこか', '何か'],
       title: { en: 'Somewhere / something (どこか / 何か)', vi: 'Nơi nào đó / thứ gì đó' },
       explanation: {
@@ -600,6 +710,29 @@ export const n5Lesson13: Lesson = {
             en: 'What is your address? (polite question)',
             vi: 'Địa chỉ của bạn ở đâu? (hỏi lịch sự)'
           }
+        }
+      ],
+      clozes: [
+        {
+          before: '',
+          answer: 'ご',
+          after: '{注|ちゅう}{文|もん}は？',
+          distractors: ['お', 'の', 'も'],
+          meaning: { en: 'What would you like to order?', vi: 'Anh/chị dùng món gì ạ?' }
+        },
+        {
+          before: '',
+          answer: 'ご',
+          after: '{家|か}{族|ぞく}は お{元|げん}{気|き}ですか。',
+          distractors: ['お', 'の', 'も'],
+          meaning: { en: 'How is your family?', vi: 'Gia đình anh/chị có khỏe không ạ?' }
+        },
+        {
+          before: '',
+          answer: 'ご',
+          after: '{主|しゅ}{人|じん}は どこですか。',
+          distractors: ['お', 'の', 'も'],
+          meaning: { en: 'Where is your husband?', vi: 'Chồng chị đang ở đâu ạ?' }
         }
       ],
       highlights: ['ご'],

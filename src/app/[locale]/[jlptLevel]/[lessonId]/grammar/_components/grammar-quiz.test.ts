@@ -92,7 +92,12 @@ describe('createGrammarSession', () => {
   });
 
   it('attaches furigana to 来ます and 帰ります in a later lesson that only quotes them', () => {
-    const lesson13 = getCourse('n5').lessons.find((item) => item.id === 'lesson-13')!;
+    // The highlight-based quiz (lessons with no written questions), run on lesson 13 without them.
+    const written = getCourse('n5').lessons.find((item) => item.id === 'lesson-13')!;
+    const lesson13 = {
+      ...written,
+      grammar: written.grammar.map((point) => ({ ...point, clozes: undefined }))
+    };
     const session = createGrammarSession(lesson13, 'en', 'n5');
     const seen = new Map<string, { base: string; reading: string }[] | undefined>();
 
