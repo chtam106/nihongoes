@@ -452,6 +452,36 @@ export const n5Lesson12: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'きのうは {雨|あめ}',
+          answer: 'でした',
+          after: '。',
+          distractors: ['です', 'じゃ ありませんでした', 'かったです'],
+          meaning: { en: 'It rained yesterday.', vi: 'Hôm qua trời mưa.' }
+        },
+        {
+          before: 'きのうの {試|し}{験|けん}は {簡|かん}{単|たん}',
+          answer: 'じゃ ありませんでした',
+          after: '。',
+          distractors: ['でした', 'じゃ ありません', 'くなかったです'],
+          meaning: { en: "Yesterday's exam was not easy.", vi: 'Bài thi hôm qua không dễ.' }
+        },
+        {
+          before: '「{京|きょう}{都|と}は {静|しず}かでしたか。」「はい、',
+          answer: '{静|しず}かでした',
+          after: '。」',
+          distractors: [
+            '{静|しず}かかったです',
+            '{静|しず}かです',
+            '{静|しず}かじゃ ありませんでした'
+          ],
+          meaning: {
+            en: 'Was Kyoto quiet? - Yes, it was.',
+            vi: 'Kyoto có yên tĩnh không? - Có, yên tĩnh lắm.'
+          }
+        }
+      ],
       highlights: ['でした', 'じゃ', 'ありませんでした'],
       title: { en: 'Past tense (nouns and na-adj)', vi: 'Quá khứ (danh từ và tính từ な)' },
       explanation: {
@@ -501,6 +531,39 @@ export const n5Lesson12: Lesson = {
           meaning: { en: 'The weather was nice yesterday.', vi: 'Hôm qua trời đẹp.' }
         }
       ],
+      clozes: [
+        {
+          before: 'きのうは ',
+          answer: '{暑|あつ}かったです',
+          after: '。',
+          distractors: ['{暑|あつ}いでした', '{暑|あつ}いです', '{暑|あつ}くなかったです'],
+          meaning: { en: 'It was hot yesterday.', vi: 'Hôm qua trời nóng.' }
+        },
+        {
+          before: 'きのうの パーティーは あまり ',
+          answer: '{楽|たの}しくなかったです',
+          after: '。',
+          distractors: [
+            '{楽|たの}しかったです',
+            '{楽|たの}しいじゃ ありませんでした',
+            '{楽|たの}しくないです'
+          ],
+          meaning: {
+            en: "Yesterday's party wasn't much fun.",
+            vi: 'Bữa tiệc hôm qua không vui lắm.'
+          }
+        },
+        {
+          before: '{旅|りょ}{行|こう}は {楽|たの}しかったです。{天|てん}{気|き}も ',
+          answer: 'よかったです',
+          after: '。',
+          distractors: ['いかったです', 'いいでした', 'よくなかったです'],
+          meaning: {
+            en: 'The trip was fun. The weather was good too.',
+            vi: 'Chuyến du lịch rất vui. Thời tiết cũng đẹp.'
+          }
+        }
+      ],
       highlights: ['かった', 'です', 'く', 'なかった', 'です'],
       title: { en: 'Past tense (i-adjectives)', vi: 'Quá khứ (tính từ い)' },
       explanation: {
@@ -547,6 +610,35 @@ export const n5Lesson12: Lesson = {
         {
           ja: '{東|とう}{京|きょう}は {大|おお}{阪|さか}より {大|おお}きいです。',
           meaning: { en: 'Tokyo is bigger than Osaka.', vi: 'Tokyo lớn hơn Osaka.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{北|ほっ}{海|かい}{道|どう}は {九|きゅう}{州|しゅう}',
+          answer: 'より',
+          after: ' {大|おお}きいです。',
+          distractors: ['が', 'と', 'ほうが'],
+          meaning: { en: 'Hokkaido is bigger than Kyushu.', vi: 'Hokkaido lớn hơn Kyushu.' }
+        },
+        {
+          before: 'この {車|くるま}は あの {車|くるま}',
+          answer: 'より',
+          after: ' {新|あたら}しいです。',
+          distractors: ['が', 'と', 'ほうが'],
+          meaning: {
+            en: 'This car is newer than that one.',
+            vi: 'Chiếc xe này mới hơn chiếc xe kia.'
+          }
+        },
+        {
+          before: 'ニューヨークは {大|おお}{阪|さか}より ',
+          answer: 'ずっと',
+          after: ' {寒|さむ}いです。',
+          distractors: ['とても', 'いちばん', 'あまり'],
+          meaning: {
+            en: 'New York is much colder than Osaka.',
+            vi: 'New York lạnh hơn Osaka nhiều.'
+          }
         }
       ],
       highlights: ['は', 'より'],
@@ -603,6 +695,35 @@ export const n5Lesson12: Lesson = {
           meaning: {
             en: 'I like tea better. (answer to "Which do you like better, coffee or tea?")',
             vi: 'Tôi thích trà hơn. (trả lời câu "Bạn thích cà phê hay trà hơn?")'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'サッカーと {野|や}{球|きゅう}と ',
+          answer: 'どちら',
+          after: 'が おもしろいですか。',
+          distractors: ['どれ', 'どの', '{何|なに}'],
+          meaning: {
+            en: 'Which is more fun, soccer or baseball?',
+            vi: 'Bóng đá và bóng chày, môn nào thú vị hơn?'
+          }
+        },
+        {
+          before: 'サッカーの ',
+          answer: 'ほう',
+          after: 'が おもしろいです。',
+          distractors: ['より', 'どちら', 'いちばん'],
+          meaning: { en: 'Soccer is more fun.', vi: 'Bóng đá thú vị hơn.' }
+        },
+        {
+          before: '「{海|うみ}と {山|やま}と どちらが {好|す}きですか。」「',
+          answer: 'どちらも',
+          after: ' {好|す}きです。」',
+          distractors: ['どちらが', 'どれも', 'どちら'],
+          meaning: {
+            en: 'Which do you like, the sea or the mountains? - I like both.',
+            vi: 'Bạn thích biển hay núi? - Tôi thích cả hai.'
           }
         }
       ],
@@ -671,6 +792,35 @@ export const n5Lesson12: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '1{年|ねん}で ',
+          answer: 'いつ',
+          after: 'が いちばん {寒|さむ}いですか。',
+          distractors: ['どこ', 'だれ', '{何|なに}'],
+          meaning: {
+            en: 'When is the coldest time of the year?',
+            vi: 'Trong một năm, lúc nào lạnh nhất?'
+          }
+        },
+        {
+          before: '2{月|がつ}が ',
+          answer: 'いちばん',
+          after: ' {寒|さむ}いです。',
+          distractors: ['ずっと', 'より', 'どちら'],
+          meaning: { en: 'February is the coldest.', vi: 'Tháng 2 lạnh nhất.' }
+        },
+        {
+          before: '{日|に}{本|ほん}{料|りょう}{理|り}で ',
+          answer: '{何|なに}',
+          after: 'が いちばん おいしいですか。',
+          distractors: ['どちら', 'どこ', 'いつ'],
+          meaning: {
+            en: 'Which Japanese dish is the most delicious?',
+            vi: 'Trong các món Nhật, món nào ngon nhất?'
+          }
+        }
+      ],
       highlights: ['で', 'が', 'いちばん'],
       title: { en: 'Superlative (いちばん)', vi: 'So sánh nhất (いちばん)' },
       explanation: {
@@ -727,6 +877,35 @@ export const n5Lesson12: Lesson = {
             en: 'My umbrella is that black one.',
             vi: 'Cái ô của tôi là cái màu đen kia.'
           }
+        }
+      ],
+      clozes: [
+        {
+          before: '「カリナさんの かばんは どれですか。」「あの {赤|あか}い',
+          answer: 'の',
+          after: 'です。」',
+          distractors: ['な', 'が', 'を'],
+          meaning: {
+            en: "Which is Karina's bag? - That red one.",
+            vi: 'Cặp của chị Karina là cái nào? - Là cái màu đỏ kia.'
+          }
+        },
+        {
+          before: '「どれが あなたの {傘|かさ}ですか。」「あの {黒|くろ}い',
+          answer: 'の',
+          after: 'です。」',
+          distractors: ['な', 'が', 'を'],
+          meaning: {
+            en: 'Which is your umbrella? - That black one.',
+            vi: 'Ô của bạn là cái nào? - Là cái màu đen kia.'
+          }
+        },
+        {
+          before: '「どの かばんですか。」「あの ',
+          answer: '{大|おお}きいの',
+          after: 'です。」',
+          distractors: ['{大|おお}きいな', '{大|おお}きな', '{大|おお}きく'],
+          meaning: { en: 'Which bag? - That big one.', vi: 'Cái cặp nào ạ? - Cái to kia.' }
         }
       ],
       highlights: ['の'],
