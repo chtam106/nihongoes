@@ -3,6 +3,7 @@ export const settings = {
   showScrollToTop: 'Scroll button',
   showSectionNav: 'Lesson section nav',
   showFurigana: 'Furigana',
+  colorFurigana: 'Colored furigana',
   allowTts: 'Text-to-speech',
   readingVoice: 'Default voice',
   readingVoiceSample: 'Play the selected voice',

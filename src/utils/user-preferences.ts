@@ -13,6 +13,8 @@ export type UserPreferences = {
   showScrollToTop: boolean;
   showSectionNav: boolean;
   showFurigana: boolean;
+  /** Furigana in alternating blue / vermillion (default), or in the text color. */
+  colorFurigana: boolean;
   allowTts: boolean;
   showTranslation: boolean;
   showTranslationsByDefault: boolean;
@@ -27,6 +29,7 @@ export const DEFAULT_USER_PREFERENCES: UserPreferences = {
   showScrollToTop: true,
   showSectionNav: true,
   showFurigana: true,
+  colorFurigana: true,
   allowTts: true,
   showTranslation: true,
   showTranslationsByDefault: false,
@@ -61,6 +64,10 @@ function sanitizeUserPreferences(value: unknown): UserPreferences {
       typeof record.showFurigana === 'boolean'
         ? record.showFurigana
         : DEFAULT_USER_PREFERENCES.showFurigana,
+    colorFurigana:
+      typeof record.colorFurigana === 'boolean'
+        ? record.colorFurigana
+        : DEFAULT_USER_PREFERENCES.colorFurigana,
     allowTts:
       typeof record.allowTts === 'boolean' ? record.allowTts : DEFAULT_USER_PREFERENCES.allowTts,
     showTranslation:
