@@ -3,7 +3,7 @@
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import { useState } from 'react';
-import { Box, Button, Chip, Stack, Typography } from '@mui/material';
+import { Box, Button, Chip, Stack, Tooltip, Typography } from '@mui/material';
 import { AudioTransport } from '@/components/audio-transport';
 import { BottomBar } from '@/components/bottom-bar';
 import { CollapsibleSection } from '@/components/collapsible-section';
@@ -19,8 +19,15 @@ import {
   type ListeningLevel
 } from '@/constants/listening/paths.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import {
+  DEFAULT_LISTENING_SPEED,
+  formatListeningSpeed,
+  type ListeningSpeed,
+  nextListeningSpeed
+} from '@/constants/listening/speed.ts';
 import type { ListeningExercise } from '@/types/listening.ts';
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
+import { usePlayedShare } from '@/utils/played-share.ts';
 import type { MoraTime } from '@/utils/kana-timing.ts';
 import { useSpeechEnabled } from '@/utils/speech.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
@@ -68,9 +75,12 @@ function ExercisePage({
   const [preferences] = useUserPreferences();
   const canSpeak = useSpeechEnabled();
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
+  const [speed, setSpeed] = useState<ListeningSpeed>(DEFAULT_LISTENING_SPEED);
   const player = useDialoguePlayer(
-    spoken.map((line, index) => ({ ...line, speaker: exercise.lines[index].speakerId }))
+    spoken.map((line, index) => ({ ...line, speaker: exercise.lines[index].speakerId })),
+    speed
   );
+  const speedLabel = t('listening.speed', { speed: formatListeningSpeed(speed) });
   const total = exercise.lines.length;
   const at = player.index ?? player.last;
   const ready = at === null;
@@ -84,6 +94,7 @@ function ExercisePage({
         ? t('listening.restart')
         : t('listening.resume');
   const current = at ?? 0;
+  const lineShare = usePlayedShare(playing, at, spoken[current]);
 
   return (
     <PageContainer>
@@ -198,7 +209,23 @@ function ExercisePage({
                 onClick: () => player.playFrom(current),
                 disabled: ready
               }}
-              progress={ready ? 0 : done ? 100 : ((current + 1) / total) * 100}
+              extra={
+                <Tooltip title={speedLabel}>
+                  <Button
+                    aria-label={speedLabel}
+                    onClick={() => setSpeed(nextListeningSpeed(speed))}
+                    sx={{
+                      minWidth: 56,
+                      px: 1,
+                      fontWeight: 700,
+                      fontVariantNumeric: 'tabular-nums'
+                    }}
+                  >
+                    {formatListeningSpeed(speed)}
+                  </Button>
+                </Tooltip>
+              }
+              progress={ready ? 0 : done ? 100 : ((current + lineShare) / total) * 100}
               status={
                 <>
                   {ready && t('listening.ready')}

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { cancelSpeech, pauseSpeech, resumeSpeech, speakJapanese } from '@/utils/speech.ts';
+import { setVoicevoxPlaybackRate } from '@/utils/voicevox-audio.ts';
 
 /** Silence between two lines of the same speaker. */
 export const DIALOGUE_LINE_PAUSE_MS = 500;
@@ -42,6 +43,8 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
   let timer: ReturnType<typeof setTimeout> | null = null;
   /** How resume goes on: play the paused clip on, read the line again, or start the next one. */
   let resumeBy: 'clip' | 'line' | 'next' = 'line';
+  /** Playback speed: the clips play at it and the pauses between lines shrink or grow with it. */
+  let rate = 1;
 
   const publish = () => onChange({ status, index, last });
 
@@ -83,6 +86,7 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     last = lineIndex;
     publish();
     speakJapanese(line.text, line.voice, {
+      rate,
       onInterrupt: interrupt,
       onEnd: () => {
         if (lineGeneration === generation) {
@@ -114,12 +118,21 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     timer = setTimeout(() => {
       timer = null;
       playLine(lineIndex + 1);
-    }, gap);
+    }, gap / rate);
   };
 
   return {
     setLines(next: DialoguePlayLine[]) {
       lines = next;
+    },
+
+    /** Changes the speed, also of the line being read now (a Web Speech line keeps its own). */
+    setRate(next: number) {
+      rate = next;
+
+      if (status !== 'idle') {
+        setVoicevoxPlaybackRate(next);
+      }
     },
 
     /** Play from the start, pause, or go on from where it paused. */
@@ -173,13 +186,17 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
 }
 
 /** Read-all control for one dialogue: its state and the play / pause / resume toggle. */
-export function useDialoguePlayer(lines: DialoguePlayLine[]) {
+export function useDialoguePlayer(lines: DialoguePlayLine[], rate = 1) {
   const [state, setState] = useState<DialoguePlayerState>(IDLE);
   const [player] = useState(() => createDialoguePlayer(setState));
 
   useEffect(() => {
     player.setLines(lines);
   });
+
+  useEffect(() => {
+    player.setRate(rate);
+  }, [player, rate]);
 
   // Leaving the page (or the dialogue) stops the reading.
   useEffect(() => () => player.stop(), [player]);

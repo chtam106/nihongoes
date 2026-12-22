@@ -39,8 +39,28 @@ export function voicevoxPlaybackMs(text: string, voice: number): number | undefi
     : undefined;
 }
 
+/** How much of the clip of `text` in `voice` has played, 0 to 1, while it is the one loaded. */
+export function voicevoxPlayedShare(text: string, voice: number): number | undefined {
+  const ms = voicevoxPlaybackMs(text, voice);
+  const duration = audioElement?.duration;
+
+  if (ms === undefined || !duration || !Number.isFinite(duration)) {
+    return undefined;
+  }
+
+  return Math.min(1, ms / 1000 / duration);
+}
+
 export function isVoicevoxAudioAvailable(): boolean {
   return VOICEVOX_AUDIO_BASE_URL !== '';
+}
+
+/** Sets the speed of the clip loaded now (playing or paused); the next clip takes its own. */
+export function setVoicevoxPlaybackRate(rate: number): void {
+  if (audioElement) {
+    audioElement.defaultPlaybackRate = rate;
+    audioElement.playbackRate = rate;
+  }
 }
 
 export function stopVoicevoxAudio(): void {
@@ -119,7 +139,9 @@ export function playVoicevoxAudio(
   text: string,
   voice: number,
   onMissing: () => void,
-  onEnd?: () => void
+  onEnd?: () => void,
+  /** Playback speed (1: as recorded). The browser keeps the pitch. */
+  rate = 1
 ): void {
   const path = voicevoxAudioPath(text, voice);
 
@@ -155,6 +177,10 @@ export function playVoicevoxAudio(
     }
   };
   audio.src = voicevoxAudioUrl(path);
+  // Set after src: loading a new source resets the speed to defaultPlaybackRate.
+  audio.defaultPlaybackRate = rate;
+  audio.playbackRate = rate;
+  audio.preservesPitch = true;
   audio.play().catch((error: unknown) => {
     const name = error instanceof DOMException ? error.name : '';
 

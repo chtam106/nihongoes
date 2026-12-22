@@ -13,6 +13,7 @@ import {
   tapeSegmentStarts
 } from '@/constants/mock-tests/tape.ts';
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
+import { usePlayedShare } from '@/utils/played-share.ts';
 import { useSpeechEnabled } from '@/utils/speech.ts';
 
 type ListeningPlayerProps = {
@@ -69,6 +70,15 @@ export function useListeningTape(section: MockSection) {
     at === null ? 'ready' : player.status === 'idle' ? 'done' : player.status;
   /** The part the tape is in: the last start at or before the current line. */
   const part = at === null ? -1 : starts.findLastIndex((lineIndex) => lineIndex <= at);
+  const lineShare = usePlayedShare(
+    player.status === 'playing',
+    at,
+    at === null ? undefined : lines[at]
+  );
+  /** How much of the current part has played, by its lines and the share of the line being read. */
+  const partEnd = starts[part + 1] ?? lines.length;
+  const partShare =
+    at === null || part < 0 ? 0 : (at - starts[part] + lineShare) / (partEnd - starts[part]);
 
   return {
     canSpeak,
@@ -77,6 +87,7 @@ export function useListeningTape(section: MockSection) {
     /** The part being played (0-based, -1 before the start) and how many there are. */
     part,
     parts: starts.length,
+    partShare,
     hasPrevious: part > 0,
     hasNext: part >= 0 && part < starts.length - 1,
     toggle: player.toggle,
@@ -117,7 +128,7 @@ export function ListeningTapeControl({ section }: ListeningTapeControlProps) {
       : done
         ? t('mockTest.tapeRestart')
         : t('mockTest.tapeResume');
-  const progress = done ? 100 : ((tape.part + 1) / tape.parts) * 100;
+  const progress = done ? 100 : ((Math.max(tape.part, 0) + tape.partShare) / tape.parts) * 100;
 
   return (
     <AudioTransport

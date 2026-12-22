@@ -10,7 +10,17 @@ export type ListeningLevel = (typeof LISTENING_LEVELS)[number];
 
 /** Exercise ids of each level, in order (`index.test.ts` checks they match the exercises). */
 export const LISTENING_IDS: Record<ListeningLevel, readonly string[]> = {
-  n5: ['self-introduction', 'class-notice', 'shopping', 'phone-call', 'directions', 'weekend-plans']
+  n5: [
+    'self-introduction',
+    'class-notice',
+    'shopping',
+    'phone-call',
+    'directions',
+    'weekend-plans',
+    'kyoto-trip',
+    'umbrella-story',
+    'store-announcement'
+  ]
 };
 
 export function isListeningLevel(value: string): value is ListeningLevel {
