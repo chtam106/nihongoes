@@ -3,6 +3,7 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { storageKey } from '@/constants/site.ts';
 import { SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL } from '@/constants/supabase.ts';
+import { sanitizeFlashcardStore, type FlashcardStore } from '@/constants/flashcards/collections.ts';
 import { newerCard, type ReviewCard } from '@/constants/flashcards/srs.ts';
 import {
   fingerprint,
@@ -49,6 +50,8 @@ const MAX_ATTEMPTS = 3;
  * `dirty` is the change flag of states written before `blob`.
  */
 const SYNC_STATE_KEY = storageKey('ACCOUNT_SYNC');
+/** Per browser: the collections the account held at the last sync, the base of a merge. */
+const SYNC_BASE_KEY = storageKey('ACCOUNT_SYNC_BASE');
 /** Per browser: the fingerprint of each review card the account holds, as of the last sync. */
 const SYNC_CARDS_KEY = storageKey('ACCOUNT_SYNC_CARDS');
 
@@ -181,6 +184,34 @@ function writeKnownCards(value: KnownCards | null) {
     }
   } catch {
     // Best effort: the next sync compares every card with the account again.
+  }
+}
+
+function readSyncBase(id: string): FlashcardStore | null {
+  try {
+    const parsed: unknown = JSON.parse(window.localStorage.getItem(SYNC_BASE_KEY) ?? 'null');
+
+    if (!parsed || typeof parsed !== 'object') {
+      return null;
+    }
+
+    const record = parsed as { userId?: unknown; store?: unknown };
+
+    return record.userId === id ? sanitizeFlashcardStore(record.store) : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeSyncBase(value: { userId: string; store: FlashcardStore } | null) {
+  try {
+    if (value) {
+      window.localStorage.setItem(SYNC_BASE_KEY, JSON.stringify(value));
+    } else {
+      window.localStorage.removeItem(SYNC_BASE_KEY);
+    }
+  } catch {
+    // Best effort: the next merge joins the collections instead.
   }
 }
 
@@ -433,7 +464,7 @@ async function syncOnce(client: SupabaseClient, id: string): Promise<boolean> {
   if (plan === 'pull' && remote) {
     next = rowData(remote.data);
   } else if (plan === 'merge' && remote) {
-    next = mergeAccountData(localData, rowData(remote.data));
+    next = mergeAccountData(localData, rowData(remote.data), readSyncBase(id));
   }
 
   // A change made while the account was being read: start over so it is not lost.
@@ -470,8 +501,21 @@ async function syncOnce(client: SupabaseClient, id: string): Promise<boolean> {
   }
 
   writeSyncState({ userId: id, version, blob, dirty: false, cardsAt, at: Date.now() });
+  writeSyncBase({ userId: id, store: next.store });
 
   return changeSeq === startSeq;
+}
+
+/** One tab syncs at a time: the others wait, then start from what it left. */
+const SYNC_LOCK = 'nihongoes-account-sync';
+
+/** Runs `task` while holding the sync lock (Web Locks), or straight away where the browser has none. */
+function withSyncLock(task: () => Promise<void>): Promise<void> {
+  if (typeof navigator === 'undefined' || !('locks' in navigator)) {
+    return task();
+  }
+
+  return navigator.locks.request(SYNC_LOCK, task);
 }
 
 /** Brings this browser and the account level. Calls made while one runs fold into one more run. */
@@ -494,13 +538,16 @@ export function syncNow(): Promise<void> {
 
     try {
       const client = await loadClient();
-      let attempts = 0;
-      let done = false;
 
-      while (!done && attempts < MAX_ATTEMPTS && userId === id) {
-        attempts += 1;
-        done = await syncOnce(client, id);
-      }
+      await withSyncLock(async () => {
+        let attempts = 0;
+        let done = false;
+
+        while (!done && attempts < MAX_ATTEMPTS && userId === id) {
+          attempts += 1;
+          done = await syncOnce(client, id);
+        }
+      });
 
       if (userId === id) {
         setSnapshot({ status: 'idle' });
@@ -635,6 +682,7 @@ export async function signOut() {
   userId = null;
   writeSyncState(null);
   writeKnownCards(null);
+  writeSyncBase(null);
   await client.auth.signOut({ scope: 'local' });
   setSnapshot({ status: 'signed-out', email: null, avatar: null });
 }
