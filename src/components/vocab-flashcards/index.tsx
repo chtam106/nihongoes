@@ -1,5 +1,6 @@
 'use client';
 
+import type { FlashcardButtonRowPosition } from '@/constants/flashcards/layout.ts';
 import {
   useEffect,
   useLayoutEffect,
@@ -12,8 +13,8 @@ import {
 } from 'react';
 import AutoAwesomeOutlined from '@mui/icons-material/AutoAwesomeOutlined';
 import InfoOutlined from '@mui/icons-material/InfoOutlined';
-import MoreHorizOutlined from '@mui/icons-material/MoreHorizOutlined';
 import TranslateOutlined from '@mui/icons-material/TranslateOutlined';
+import TuneOutlined from '@mui/icons-material/TuneOutlined';
 import { Box, IconButton, Paper, Stack, Tooltip, Typography } from '@mui/material';
 import {
   DEFAULT_COLLECTION_FRONT,
@@ -29,16 +30,18 @@ import {
 } from '@/constants/flashcards/catalog.ts';
 import { FuriganaText } from '@/components/furigana-text';
 import { GrammarDetailsDialog } from '@/components/grammar-details-dialog';
-import { SaveableCard, type StudyMenuOptions } from '@/features/flashcards/save-card-gesture.tsx';
 import { hasOpenDialog } from '@/features/flashcards/selection-save.tsx';
 import {
   chatGptUrl,
   type AskContext,
   googleTranslateUrl,
-  openOutsideUrl,
-  openStudyMenu
+  openOutsideUrl
 } from '@/features/flashcards/study-menu.ts';
 import { CopyButton } from '@/components/copy-button';
+import {
+  FlashcardSettingsDialog,
+  useFlashcardLayout
+} from '@/components/flashcard-settings-dialog';
 import { LocaleLink } from '@/components/locale-link';
 import { RadicalInfoLines } from '@/components/radical-info-lines';
 import { SpeakButton } from '@/components/speak-button';
@@ -692,6 +695,29 @@ function hanVietOf(meaning: string, prefixed: boolean): string | undefined {
 /** Moving to another card: the old one slides out left as the new one slides in. */
 const CARD_SLIDE = '750ms cubic-bezier(0.4, 0, 0.2, 1) both';
 
+/** Plain CSS offsets (and a centering transform), spread into an `sx` object. */
+type Placement = Record<string, string | number>;
+
+/** The card's button row at each position the learner can pick, for a mouse and for a finger. */
+const BUTTON_ROW_PLACEMENT: Record<
+  FlashcardButtonRowPosition,
+  { fine: Placement; coarse: Placement }
+> = {
+  left: { fine: { left: 8 }, coarse: { left: 4 } },
+  center: { fine: { left: '50%', transform: 'translateX(-50%)' }, coarse: {} },
+  right: { fine: { right: 8 }, coarse: { right: 4 } }
+};
+
+/**
+ * The lesson label takes the corner the button row leaves free: bottom-left by
+ * default, bottom-right when the row is on the left, top-left when it is centered.
+ */
+const LESSON_LABEL_PLACEMENT: Record<FlashcardButtonRowPosition, Placement> = {
+  left: { right: 16, bottom: 11 },
+  center: { left: 16, top: 11 },
+  right: { left: 16, bottom: 11 }
+};
+
 type ShownCard = {
   position: number;
   card: VocabFlashcard;
@@ -850,6 +876,8 @@ export function FlashcardStage({
   // A grammar card's whole grammar point, from the details button by the speaker or the I key.
   const grammar = card.grammar;
   const [grammarOpen, setGrammarOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [layout] = useFlashcardLayout();
 
   useEffect(() => {
     const onKeyDown = (event: globalThis.KeyboardEvent) => {
@@ -897,26 +925,22 @@ export function FlashcardStage({
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [speech, askText, askContext, locale, grammar, card.type]);
 
-  // The ⋯ button, a right-click and a long press all offer these.
-  const menuOptions: StudyMenuOptions = {
-    swapSides: onFrontChange && {
-      on: front !== defaultFront,
-      // The face that ticking it puts on the front, named in the label.
-      face: defaultFront === 'meaning' ? 'ja' : 'meaning',
-      toggle: () => onFrontChange(front === 'meaning' ? 'ja' : 'meaning')
-    },
-    autoSpeak: { on: autoSpeak, toggle: () => setAutoSpeak(!autoSpeak) },
-    outsideOnCard: true
+  // The settings button's modal holds the card settings.
+  const swapSides = onFrontChange && {
+    on: front !== defaultFront,
+    // The face that turning it on puts on the front, named in the label.
+    face: defaultFront === 'meaning' ? ('ja' as const) : ('meaning' as const),
+    toggle: () => onFrontChange(front === 'meaning' ? 'ja' : 'meaning')
   };
+  const buttonRow = layout.buttonRow;
 
   return (
-    <SaveableCard
-      cardId={card.id}
-      menuOptions={menuOptions}
-      cardType={card.type}
-      askText={item.kanji ?? item.kana}
-      collectionId={collectionId}
+    // No card menu on a flashcard (no ⋯, right-click or long-press menu): its buttons
+    // and the settings modal cover it. Selected text still opens the page's selection menu.
+    <Box
       sx={{
+        WebkitTouchCallout: 'none',
+        touchAction: 'manipulation',
         position: 'relative',
         width: '100%',
         maxWidth: FLASHCARD_MAX_WIDTH,
@@ -1015,7 +1039,7 @@ export function FlashcardStage({
             card. A link to that lesson in a new tab; its clicks must not flip the card. */}
         {/* Not on a built-in collection page, which already is one lesson (it passes no
             collectionId); a review page or a custom collection mixes lessons. */}
-        {card.lesson && !(browseOnly && !collectionId) && (
+        {card.lesson && !(browseOnly && !collectionId) && layout.showLessonLabel && (
           <Typography
             component={LocaleLink}
             to={card.lesson.path}
@@ -1026,8 +1050,7 @@ export function FlashcardStage({
             onKeyDown={(event) => event.stopPropagation()}
             sx={{
               position: 'absolute',
-              left: 16,
-              bottom: 11,
+              ...LESSON_LABEL_PLACEMENT[buttonRow],
               zIndex: 2,
               // 14px, below the site's 16px floor: a small caption, per the user's choice.
               fontSize: '0.875rem',
@@ -1050,38 +1073,32 @@ export function FlashcardStage({
         sx={{
           position: 'absolute',
           bottom: 8,
-          right: 8,
           zIndex: 2,
           display: 'flex',
+          // The learner picks the side (settings modal): left, centered, or right (the default).
+          ...BUTTON_ROW_PLACEMENT[buttonRow].fine,
           // A finger needs about 44px. `any-pointer` also catches a touch screen on a laptop
           // or desktop with a mouse or trackpad too (its main pointer reports `fine`).
           '@media (any-pointer: coarse)': {
             bottom: 4,
-            right: 4,
+            ...BUTTON_ROW_PLACEMENT[buttonRow].coarse,
             '& .MuiIconButton-root': { width: 44, height: 44, fontSize: '1.5rem' }
           }
         }}
       >
-        <IconButton
-          size="small"
-          aria-label={t('flashcards.cardMenu')}
-          aria-haspopup="menu"
-          onClick={(event) => {
-            // Same menu as a right-click or long press, under the button.
-            event.stopPropagation();
-            const rect = event.currentTarget.getBoundingClientRect();
-            openStudyMenu({
-              x: rect.left,
-              y: rect.bottom,
-              askText: item.kanji ?? item.kana,
-              card: { id: card.id, type: card.type },
-              collectionId,
-              ...menuOptions
-            });
-          }}
-        >
-          <MoreHorizOutlined fontSize="inherit" />
-        </IconButton>
+        <Tooltip title={t('flashcards.cardSettings')}>
+          <IconButton
+            size="small"
+            aria-label={t('flashcards.cardSettings')}
+            aria-haspopup="dialog"
+            onClick={(event) => {
+              event.stopPropagation();
+              setSettingsOpen(true);
+            }}
+          >
+            <TuneOutlined fontSize="inherit" />
+          </IconButton>
+        </Tooltip>
         <CopyButton text={item.kanji ?? item.kana} />
         <Tooltip title={t('flashcards.contextGoogleTranslate')}>
           <IconButton
@@ -1124,6 +1141,12 @@ export function FlashcardStage({
         )}
         <SpeakButton text={speech} />
       </Box>
+      <FlashcardSettingsDialog
+        open={settingsOpen}
+        onClose={() => setSettingsOpen(false)}
+        swapSides={swapSides}
+        autoSpeak={{ on: autoSpeak, toggle: () => setAutoSpeak(!autoSpeak) }}
+      />
       {grammar && (
         <GrammarDetailsDialog
           grammar={grammar}
@@ -1131,6 +1154,6 @@ export function FlashcardStage({
           onClose={() => setGrammarOpen(false)}
         />
       )}
-    </SaveableCard>
+    </Box>
   );
 }

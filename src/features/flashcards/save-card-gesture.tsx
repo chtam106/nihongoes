@@ -22,12 +22,8 @@ import {
   askDataAttributes,
   cardAsk,
   type AskContext,
-  openStudyMenu,
-  type StudyMenuRequest
+  openStudyMenu
 } from '@/features/flashcards/study-menu.ts';
-
-/** Flashcard-only menu items (Swap sides, Read aloud on flip), offered by every way of opening the menu. */
-export type StudyMenuOptions = Pick<StudyMenuRequest, 'swapSides' | 'autoSpeak' | 'outsideOnCard'>;
 
 const LONG_PRESS_MS = 500;
 const LONG_PRESS_MOVE_PX = 10;
@@ -96,11 +92,7 @@ function askFields(host: HTMLElement, target: EventTarget | null) {
   return { askText: ask.text, askContext: ask.context };
 }
 
-function useSaveCardGesture(
-  cardId: string,
-  cardType: FlashcardCardType,
-  menuOptions?: StudyMenuOptions
-) {
+function useSaveCardGesture(cardId: string, cardType: FlashcardCardType) {
   const context = useContext(SaveCardContext);
   const longPressRef = useRef<number | null>(null);
   const pressOriginRef = useRef<{ x: number; y: number } | null>(null);
@@ -184,11 +176,10 @@ function useSaveCardGesture(
         y,
         ...askFields(host, target),
         card: { id: cardId, type: cardType },
-        collectionId: host.dataset.saveCollectionId || undefined,
-        ...menuOptions
+        collectionId: host.dataset.saveCollectionId || undefined
       });
     },
-    [cardId, cardType, context, menuOptions, stopBlockingSelect, stopTransientDocListeners]
+    [cardId, cardType, context, stopBlockingSelect, stopTransientDocListeners]
   );
 
   const onPointerDown = useCallback(
@@ -242,47 +233,6 @@ function useSaveCardGesture(
     [clearLongPress]
   );
 
-  // A right-click shows the same menu as the card's ⋯ button, so the flashcard items are there too.
-  const onContextMenu = useCallback(
-    (event: MouseEvent<HTMLElement>) => {
-      const host = event.currentTarget;
-      const selection = window.getSelection();
-      // Only a right-click on the highlighted text itself, not elsewhere on the card.
-      const onSelection = Boolean(
-        selection?.rangeCount &&
-        selection.toString().trim() &&
-        selection.anchorNode &&
-        host.contains(selection.anchorNode) &&
-        [...selection.getRangeAt(0).getClientRects()].some(
-          (rect) =>
-            event.clientX >= rect.left &&
-            event.clientX <= rect.right &&
-            event.clientY >= rect.top &&
-            event.clientY <= rect.bottom
-        )
-      );
-
-      // A portal (the grammar details modal) bubbles here through the React tree, and text
-      // selected on the card (its Japanese face) wants the selection menu: leave both to the
-      // page's own right-click menu.
-      if (!context || !menuOptions || !host.contains(event.target as Node) || onSelection) {
-        return;
-      }
-
-      event.preventDefault();
-      event.stopPropagation();
-      openStudyMenu({
-        x: event.clientX,
-        y: event.clientY,
-        ...askFields(host, event.target),
-        card: { id: cardId, type: cardType },
-        collectionId: host.dataset.saveCollectionId || undefined,
-        ...menuOptions
-      });
-    },
-    [cardId, cardType, context, menuOptions]
-  );
-
   const onClickCapture = useCallback(
     (event: MouseEvent<HTMLElement>) => {
       if (!context || Date.now() >= suppressClickUntilRef.current) {
@@ -300,7 +250,6 @@ function useSaveCardGesture(
     onPointerMove,
     onPointerUp: clearLongPress,
     onPointerCancel: clearLongPress,
-    onContextMenu,
     onClickCapture
   };
 }
@@ -314,8 +263,6 @@ type SaveableCardProps = {
   askContext?: AskContext;
   /** Custom collection this card is studied in: its menu can remove the card. */
   collectionId?: string;
-  /** Extra flashcard items for the menu; with them a right-click opens it here. */
-  menuOptions?: StudyMenuOptions;
   children: ReactNode;
   sx?: SxProps<Theme>;
 };
@@ -326,11 +273,10 @@ export function SaveableCard({
   askText,
   askContext,
   collectionId,
-  menuOptions,
   children,
   sx
 }: SaveableCardProps) {
-  const gesture = useSaveCardGesture(cardId, cardType, menuOptions);
+  const gesture = useSaveCardGesture(cardId, cardType);
   const sxOverrides = sx == null ? [] : Array.isArray(sx) ? sx : [sx];
 
   return (

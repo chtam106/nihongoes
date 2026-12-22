@@ -1,6 +1,7 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useFlashcardLayout } from '@/components/flashcard-settings-dialog';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import ArrowBackOutlined from '@mui/icons-material/ArrowBackOutlined';
 import EventAvailableOutlined from '@mui/icons-material/EventAvailableOutlined';
 import ReplayOutlined from '@mui/icons-material/ReplayOutlined';
@@ -176,6 +177,44 @@ function countOf(history: HistoryEntry[], action: ReviewGrade) {
   return history.filter((entry) => entry.action === action).length;
 }
 
+type ReviewEndCardProps = {
+  icon: ReactNode;
+  title: string;
+  /** The cards reviewed, as a full progress bar under the title. */
+  progress?: { current: number; total: number; label: string };
+  /** Buttons, one column as wide as the progress bar: the first contained, the rest outlined or text. */
+  actions?: ReactNode;
+  /** Grey note under the buttons. */
+  note?: string;
+};
+
+/**
+ * The centered white card every end screen uses (round summary, all done today, nothing
+ * due): icon, title, a progress bar of the cards reviewed, then a column of buttons
+ * and a note, all centered on one axis.
+ */
+function ReviewEndCard({ icon, title, progress, actions, note }: ReviewEndCardProps) {
+  return (
+    <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX, { py: { xs: 4, md: 5 } }]}>
+      <IconBadge>{icon}</IconBadge>
+      <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
+        {title}
+      </Typography>
+      {progress && (
+        <Box sx={{ width: '100%', maxWidth: 360, mt: 1, textAlign: 'left' }}>
+          <DeckProgress current={progress.current} total={progress.total} label={progress.label} />
+        </Box>
+      )}
+      {(actions || note) && (
+        <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360, mt: 1.5 }}>
+          {actions}
+          {note && <HintText sx={{ display: 'block', textAlign: 'center' }}>{note}</HintText>}
+        </Stack>
+      )}
+    </Paper>
+  );
+}
+
 export function ReviewSession({
   cards,
   locale,
@@ -190,6 +229,7 @@ export function ReviewSession({
   collection
 }: ReviewSessionProps) {
   const { t } = useTranslation();
+  const [{ gradeButtons: gradeLayout }] = useFlashcardLayout();
   const { store, grade, restore } = useFlashcardReviews();
   // A new order every session, so cards are not learned by their place in the list.
   const [shuffled] = useState(() => shuffle(cards));
@@ -350,142 +390,139 @@ export function ReviewSession({
       const card = store.cards[id];
       return card !== undefined && isMissed(card);
     });
-    const practiceTodayButton = onPracticeMissed && reviewedToday > 0 && (
-      <Button
-        variant="text"
-        onClick={() => onPracticeMissed(reviewedTodayIds)}
-        sx={{ alignSelf: 'flex-start', justifyContent: 'flex-start', minWidth: 0, px: 0 }}
-      >
-        {t('flashcards.reviewPracticeToday', { count: reviewedToday })}
-      </Button>
-    );
-    const practiceMissedTodayButton = onPracticeMissed && missedTodayIds.length > 0 && (
-      <Button
-        variant="text"
-        onClick={() => onPracticeMissed(missedTodayIds)}
-        sx={{ alignSelf: 'flex-start', justifyContent: 'flex-start', minWidth: 0, px: 0 }}
-      >
-        {t('flashcards.reviewPracticeTodayMissed', { count: missedTodayIds.length })}
-      </Button>
-    );
-    const practiceButton = onPracticeMissed && missedIds.length > 0 && (
-      <Button
-        variant="text"
-        onClick={() => onPracticeMissed(missedIds)}
-        sx={{ alignSelf: 'flex-start', justifyContent: 'flex-start', minWidth: 0, px: 0 }}
-      >
-        {t('flashcards.reviewPracticeMissed', { count: missedIds.length })}
-      </Button>
-    );
+    const buttonSx = { minHeight: 48, textTransform: 'none', fontWeight: 600 } as const;
+    const note = onPracticeMissed ? t('flashcards.reviewPracticeNote') : undefined;
+
     if (collection) {
       const missed = missedIds.length > 0;
 
       // Missed cards first (contained) with the whole collection next to it, or the whole
       // collection alone when nothing was missed, as on the quiz result screens.
       return (
-        <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX]}>
-          <IconBadge>
-            <TaskAltOutlined />
-          </IconBadge>
-          <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
-            {t('flashcards.reviewDoneTitle')}
-          </Typography>
-          <ReviewStatTiles
-            good={countOf(session.history, 'good')}
-            again={countOf(session.history, 'again')}
-            sx={{ maxWidth: 360, mt: 1, mb: 1 }}
-          />
-          <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360 }}>
-            {missed && onPracticeMissed && (
+        <ReviewEndCard
+          icon={<TaskAltOutlined />}
+          title={t('flashcards.reviewDoneTitle')}
+          progress={{
+            current: reviewed,
+            total: reviewed,
+            label: t('flashcards.reviewStatReviewedAll')
+          }}
+          actions={
+            <>
+              {missed && onPracticeMissed && (
+                <Button
+                  variant="contained"
+                  fullWidth
+                  onClick={() => onPracticeMissed(missedIds)}
+                  sx={buttonSx}
+                >
+                  {t('flashcards.reviewPracticeMissed', { count: missedIds.length })}
+                </Button>
+              )}
               <Button
-                variant="contained"
+                variant={missed ? 'outlined' : 'contained'}
                 fullWidth
-                onClick={() => onPracticeMissed(missedIds)}
-                sx={{ textTransform: 'none' }}
+                onClick={collection.onRestartAll}
+                sx={buttonSx}
               >
-                {t('flashcards.reviewPracticeMissed', { count: missedIds.length })}
+                {t('flashcards.collectionRestartAll', { count: collection.total })}
               </Button>
-            )}
-            <Button
-              variant={missed ? 'outlined' : 'contained'}
-              fullWidth
-              onClick={collection.onRestartAll}
-              sx={{ textTransform: 'none' }}
-            >
-              {t('flashcards.collectionRestartAll', { count: collection.total })}
-            </Button>
-          </Stack>
-        </Paper>
+            </>
+          }
+        />
       );
     }
 
     if (reviewed === 0) {
+      // Nothing left today: what today's reviews came to, and practice rounds of them.
+      if (reviewedToday === 0) {
+        return (
+          <ReviewEndCard icon={<EventAvailableOutlined />} title={t('flashcards.reviewNothing')} />
+        );
+      }
+
+      const missedToday = missedTodayIds.length;
+
       return (
-        <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX]}>
-          <IconBadge>
-            <EventAvailableOutlined />
-          </IconBadge>
-          {reviewedToday === 0 && (
-            <Typography variant="h6" component="p" sx={{ fontWeight: 600 }}>
-              {t('flashcards.reviewNothing')}
-            </Typography>
-          )}
-          {/* The numbers (today, next review) are in the stats card under this one. */}
-          {/* Practise today's cards (all, or only the missed ones) again; grades do not change the schedule. */}
-          {(reviewedToday > 0 || practiceTodayButton) && (
-            <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360, mt: 3 }}>
-              {reviewedToday > 0 && (
-                <DeckProgress
-                  current={reviewedToday}
-                  total={reviewedToday}
-                  label={t('flashcards.reviewStatReviewed')}
-                />
-              )}
-              {practiceTodayButton && (
-                <Stack spacing={0.5} sx={{ alignItems: 'flex-start' }}>
-                  {practiceTodayButton}
-                  {practiceMissedTodayButton}
-                </Stack>
-              )}
-              {practiceTodayButton && (
-                <HintText sx={{ textAlign: 'left' }}>{t('flashcards.reviewPracticeNote')}</HintText>
-              )}
-            </Stack>
-          )}
-        </Paper>
+        <ReviewEndCard
+          icon={<EventAvailableOutlined />}
+          title={t('flashcards.reviewDoneTodayTitle')}
+          progress={{
+            current: reviewedToday,
+            total: reviewedToday,
+            label: t('flashcards.reviewStatReviewed')
+          }}
+          note={note}
+          actions={
+            onPracticeMissed && (
+              <>
+                {missedToday > 0 && (
+                  <Button
+                    variant="contained"
+                    fullWidth
+                    startIcon={<ReplayOutlined />}
+                    onClick={() => onPracticeMissed(missedTodayIds)}
+                    sx={buttonSx}
+                  >
+                    {t('flashcards.reviewPracticeTodayMissed', { count: missedToday })}
+                  </Button>
+                )}
+                <Button
+                  variant={missedToday > 0 ? 'outlined' : 'contained'}
+                  fullWidth
+                  startIcon={<ReplayOutlined />}
+                  onClick={() => onPracticeMissed(reviewedTodayIds)}
+                  sx={buttonSx}
+                >
+                  {t('flashcards.reviewPracticeToday', { count: reviewedToday })}
+                </Button>
+              </>
+            )
+          }
+        />
       );
     }
 
+    // The summary is about this round only: tomorrow is on the page it goes back to.
+    const practice = onPracticeMissed && missedIds.length > 0;
+
     return (
-      <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX]}>
-        <IconBadge>
-          <TaskAltOutlined />
-        </IconBadge>
-        <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
-          {t('flashcards.reviewDoneTitle')}
-        </Typography>
-        <ReviewStatTiles
-          good={countOf(session.history, 'good')}
-          again={countOf(session.history, 'again')}
-          sx={{ maxWidth: 360, mt: 1, mb: 1 }}
-        />
-        {/* The summary is about this round only: tomorrow is on the page it goes back to. */}
-        {practiceButton && (
-          <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360 }}>
-            {practiceButton}
-            <HintText sx={{ textAlign: 'left' }}>{t('flashcards.reviewPracticeNote')}</HintText>
-          </Stack>
-        )}
-        {onBack && (
-          <Button
-            startIcon={<ArrowBackOutlined />}
-            onClick={onBack}
-            sx={{ mt: 1, textTransform: 'none' }}
-          >
-            {t('flashcards.reviewBack')}
-          </Button>
-        )}
-      </Paper>
+      <ReviewEndCard
+        icon={<TaskAltOutlined />}
+        title={t('flashcards.reviewDoneTitle')}
+        progress={{
+          current: reviewed,
+          total: reviewed,
+          label: t('flashcards.reviewStatReviewedAll')
+        }}
+        note={practice ? note : undefined}
+        actions={
+          <>
+            {practice && (
+              <Button
+                variant="contained"
+                fullWidth
+                startIcon={<ReplayOutlined />}
+                onClick={() => onPracticeMissed(missedIds)}
+                sx={buttonSx}
+              >
+                {t('flashcards.reviewPracticeMissed', { count: missedIds.length })}
+              </Button>
+            )}
+            {onBack && (
+              <Button
+                variant={practice ? 'text' : 'contained'}
+                fullWidth
+                startIcon={<ArrowBackOutlined />}
+                onClick={onBack}
+                sx={buttonSx}
+              >
+                {t('flashcards.reviewBack')}
+              </Button>
+            )}
+          </>
+        }
+      />
     );
   }
 
@@ -596,8 +633,14 @@ export function ReviewSession({
               width: '100%',
               maxWidth: FLASHCARD_MAX_WIDTH,
               display: 'grid',
-              gridTemplateColumns: { xs: 'repeat(2, minmax(0, 1fr))' },
-              gridTemplateAreas: { xs: '"again good"' },
+              // The learner's pick (card settings): side by side (Not yet left, as a swipe
+              // left), or one above the other with Got it on top.
+              ...(gradeLayout === 'column'
+                ? { gridTemplateColumns: 'minmax(0, 1fr)', gridTemplateAreas: '"good" "again"' }
+                : {
+                    gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+                    gridTemplateAreas: '"again good"'
+                  }),
               gap: 2
             }}
           >
