@@ -12,6 +12,7 @@ import {
   REVIEW_VOCABULARY_PATH
 } from '@/constants/courses/levels.ts';
 import { MOCK_TEST_PATH } from '@/constants/mock-tests/paths.ts';
+import { LISTENING_PATH } from '@/constants/listening/paths.ts';
 type RouteNode = string | { readonly [key: string]: RouteNode };
 
 export const routes = {
@@ -37,6 +38,7 @@ export const routes = {
   },
   flashcardDrive: '/sync',
   mockTest: MOCK_TEST_PATH,
+  listening: LISTENING_PATH,
   n5: {
     index: '/n5',
     intro: '/n5/intro',
@@ -114,6 +116,10 @@ export function getSeoRouteKey(pathname: string): SeoRouteKey {
 
   if (pathname.startsWith(`${routes.mockTest}/`)) {
     return 'mockTest' as SeoRouteKey;
+  }
+
+  if (pathname.startsWith(`${routes.listening}/`)) {
+    return 'listening' as SeoRouteKey;
   }
 
   if (pathname === routes.flashcardDrive) {

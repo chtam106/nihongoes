@@ -24,6 +24,21 @@ let audioElement: HTMLAudioElement | null = null;
 /** Bumped on every play and stop, so a late error from an older clip is ignored. */
 let playToken = 0;
 
+/**
+ * How far into its clip the voice is, in ms, while the clip of `text` in `voice` is the one loaded
+ * (playing, paused or just ended); `undefined` otherwise (another clip, a fallback voice, Web
+ * Speech). The listening transcript marks the character being read with it.
+ */
+export function voicevoxPlaybackMs(text: string, voice: number): number | undefined {
+  if (!audioElement) {
+    return undefined;
+  }
+
+  return audioElement.src.includes(voicevoxAudioPath(text, voice))
+    ? audioElement.currentTime * 1000
+    : undefined;
+}
+
 export function isVoicevoxAudioAvailable(): boolean {
   return VOICEVOX_AUDIO_BASE_URL !== '';
 }

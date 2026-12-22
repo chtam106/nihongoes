@@ -12,6 +12,7 @@ import { translationToggleSx } from '@/theme/translation-toggle.ts';
 import { ListeningPlayer } from './listening-player.tsx';
 import { MockChoice } from './mock-choice.tsx';
 import { MockPictureView, MockSceneView } from './mock-picture.tsx';
+import { mockQuestionAnchor } from './question-navigator.tsx';
 import { MockText } from './mock-text.tsx';
 
 export type MockMode = 'answer' | 'review';
@@ -122,7 +123,12 @@ function MockQuestionView({
   const pictures = question.choicePictures;
 
   return (
-    <Box component="section" aria-label={example ? 'れい' : String(number)}>
+    <Box
+      component="section"
+      aria-label={example ? 'れい' : String(number)}
+      id={example ? undefined : mockQuestionAnchor(question.id)}
+      sx={{ scrollMarginTop: { xs: 72, md: 88 } }}
+    >
       <Box
         sx={{
           display: 'flex',

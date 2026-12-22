@@ -6,13 +6,13 @@ import {
   Box,
   Button,
   Dialog,
-  GlobalStyles,
   DialogActions,
   DialogContent,
   DialogTitle,
   Stack,
   Typography
 } from '@mui/material';
+import { BottomBar } from '@/components/bottom-bar';
 import { Heading } from '@/components/heading';
 import { mondaiStartNumbers } from '@/constants/mock-tests/tape.ts';
 import type { MockSection } from '@/types/mock-test.ts';
@@ -21,40 +21,7 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { HintText } from '@/components/hint-text';
 import { ListeningTapeControl } from './listening-player.tsx';
 import { MockMondaiView } from './mock-mondai.tsx';
-
-/** The left edge of the content from `md`, where the menu drawer stays open (`AppLayout`). */
-const DRAWER_WIDTH = 320;
-
-/** Follows an element's height (the bottom bar wraps to two rows on a phone). */
-function useElementHeight() {
-  const [element, setElement] = useState<HTMLElement | null>(null);
-  const [height, setHeight] = useState(0);
-
-  useEffect(() => {
-    if (!element) {
-      return undefined;
-    }
-
-    const observer = new ResizeObserver(([entry]) => {
-      setHeight(Math.ceil(entry.borderBoxSize[0]?.blockSize ?? entry.contentRect.height));
-    });
-
-    observer.observe(element);
-
-    return () => observer.disconnect();
-  }, [element]);
-
-  return [setElement, height] as const;
-}
-
-type BottomBarSpaceProps = {
-  height: number;
-};
-
-/** Room under the footer as tall as the fixed bar, so the end of the page is not hidden by it. */
-function BottomBarSpace({ height }: BottomBarSpaceProps) {
-  return <GlobalStyles styles={{ main: { paddingBottom: height } }} />;
-}
+import { QuestionNavigator } from './question-navigator.tsx';
 
 /** Seconds left until `deadline`, ticking every second; calls `onTimeUp` once at zero. */
 function useCountdown(deadline: number, onTimeUp: () => void): number {
@@ -116,8 +83,6 @@ export function MockSectionView({
   const starts = mondaiStartNumbers(section);
   const lowTime = secondsLeft <= 60;
   const listening = section.score === 'listening';
-  const [barRef, barHeight] = useElementHeight();
-
   return (
     <Stack spacing={3}>
       <Box>
@@ -143,66 +108,39 @@ export function MockSectionView({
 
       {/*
         Fixed to the bottom of the screen, even at the end of the page: the time, the count and the
-        one submit button. The page's own bottom padding (BottomBarSpace) keeps the footer above it.
+        one submit button.
       */}
-      <Box
-        ref={barRef}
-        data-bottom-bar
-        sx={{
-          position: 'fixed',
-          bottom: 0,
-          left: { xs: 0, md: DRAWER_WIDTH },
-          right: 0,
-          zIndex: 'appBar',
-          bgcolor: 'background.paper',
-          boxShadow: '0 -1px 2px rgba(0, 0, 0, 0.08), 0 -4px 12px rgba(0, 0, 0, 0.08)',
-          pb: 'env(safe-area-inset-bottom)'
-        }}
-      >
+      <BottomBar>
+        {/* The tape controls take a row of their own above the timer and the submit button. */}
+        {listening && (
+          <Box sx={{ flexBasis: '100%', borderBottom: 1, borderColor: 'divider', pb: 1 }}>
+            <ListeningTapeControl section={section} />
+          </Box>
+        )}
+        <QuestionNavigator section={section} answers={answers} />
         <Box
+          role="timer"
+          aria-label={t('mockTest.timeLeft')}
           sx={{
-            maxWidth: 1200,
-            mx: 'auto',
-            px: { xs: 2, sm: 4, md: 6 },
-            py: 1,
             display: 'flex',
             alignItems: 'center',
-            flexWrap: 'wrap',
-            columnGap: 3,
-            rowGap: 1
+            gap: 0.75,
+            fontWeight: 600,
+            fontSize: '1.25rem',
+            fontVariantNumeric: 'tabular-nums',
+            color: lowTime ? 'error.main' : 'text.primary'
           }}
         >
-          {/* The tape controls take a row of their own above the timer and the submit button. */}
-          {listening && (
-            <Box sx={{ flexBasis: '100%', borderBottom: 1, borderColor: 'divider', pb: 1 }}>
-              <ListeningTapeControl section={section} />
-            </Box>
-          )}
-          <Box
-            role="timer"
-            aria-label={t('mockTest.timeLeft')}
-            sx={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 0.75,
-              fontWeight: 600,
-              fontSize: '1.25rem',
-              fontVariantNumeric: 'tabular-nums',
-              color: lowTime ? 'error.main' : 'text.primary'
-            }}
-          >
-            <TimerOutlined aria-hidden />
-            {formatClock(secondsLeft)}
-          </Box>
-          <Typography variant="body1" color="text.secondary">
-            {t('mockTest.answered', { done, total: questionIds.length })}
-          </Typography>
-          <Button variant="contained" onClick={() => setConfirmOpen(true)} sx={{ ml: 'auto' }}>
-            {t('mockTest.submitSection')}
-          </Button>
+          <TimerOutlined aria-hidden />
+          {formatClock(secondsLeft)}
         </Box>
-      </Box>
-      <BottomBarSpace height={barHeight} />
+        <Typography variant="body1" color="text.secondary">
+          {t('mockTest.answered', { done, total: questionIds.length })}
+        </Typography>
+        <Button variant="contained" onClick={() => setConfirmOpen(true)} sx={{ ml: 'auto' }}>
+          {t('mockTest.submitSection')}
+        </Button>
+      </BottomBar>
 
       <Dialog open={confirmOpen} onClose={() => setConfirmOpen(false)} maxWidth="xs" fullWidth>
         <DialogTitle>{t('mockTest.submitConfirmTitle')}</DialogTitle>

@@ -96,5 +96,8 @@ export const mockTest = {
   narrator: 'Người dẫn',
   speakerMale: 'Nam',
   speakerFemale: 'Nữ',
-  retakeTest: 'Làm lại đề'
+  retakeTest: 'Làm lại đề',
+  questionList: 'Danh sách câu hỏi',
+  goToQuestion: 'Đến câu {number} (chưa trả lời)',
+  goToAnswered: 'Đến câu {number} (đã trả lời)'
 };

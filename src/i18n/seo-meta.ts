@@ -17,6 +17,7 @@ type SeoText = {
 const COURSE_LESSON_PATH =
   /^\/(n5|n4|n3|n2|n1|frontend)\/(lesson-\d+)(?:\/(vocabulary|grammar|reading|writing|sentences))?$/;
 const COURSE_EXTRA_PATH = /^\/(n5|n4|n3|n2|n1|frontend)\/(intro|reference)$/;
+const LISTENING_PAGE_PATH = /^\/listening\/(n5|n4|n3|n2|n1)\/([^/]+)$/;
 const MOCK_TEST_PAGE_PATH = /^\/mock-test\/(n5|n4|n3|n2|n1)\/([^/]+)$/;
 const KANJI_PAGE_PATH = /^\/kanji\/([^/]+)(?:\/([^/]+)(?:\/(quiz|writing))?)?$/;
 
@@ -134,6 +135,33 @@ async function getMockTestPageSeo(
   return {
     title: `${SITE_NAME} | ${levelTitle} | ${test.title[locale]}`,
     description: test.intro[locale]
+  };
+}
+
+async function getListeningPageSeo(
+  logicalPath: string,
+  locale: Locale
+): Promise<SeoText | undefined> {
+  const match = LISTENING_PAGE_PATH.exec(logicalPath);
+
+  if (!match) {
+    return undefined;
+  }
+
+  const { getListeningExercise, isListeningLevel, listeningLevelName } =
+    await import('@/constants/listening/index.ts');
+  const [, level, id] = match;
+  const exercise = isListeningLevel(level) ? getListeningExercise(level, id) : undefined;
+
+  if (!isListeningLevel(level) || !exercise) {
+    return undefined;
+  }
+
+  const t = await getTranslations({ locale, namespace: 'listening' });
+
+  return {
+    title: `${SITE_NAME} | ${t('hubTitle')} | ${listeningLevelName(level)} | ${exercise.title[locale]}`,
+    description: exercise.intro[locale]
   };
 }
 
@@ -317,6 +345,12 @@ async function getSeoText(
 
   if (courseLessonSeo) {
     return courseLessonSeo;
+  }
+
+  const listeningPageSeo = await getListeningPageSeo(logicalPath, locale);
+
+  if (listeningPageSeo) {
+    return listeningPageSeo;
   }
 
   const mockTestPageSeo = await getMockTestPageSeo(logicalPath, locale);
