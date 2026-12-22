@@ -12,6 +12,11 @@ export function mockQuestionAnchor(questionId: string): string {
   return `mock-question-${questionId}`;
 }
 
+/** `もんだい１`, with a full-width number like the paper. */
+function mondaiLabel(number: number): string {
+  return `もんだい${String(number).replace(/\d/g, (digit) => String.fromCharCode(0xff10 + Number(digit)))}`;
+}
+
 type QuestionNavigatorProps = {
   section: MockSection;
   answers: MockAnswers;
@@ -62,7 +67,7 @@ export function QuestionNavigator({ section, answers }: QuestionNavigatorProps) 
               color="text.secondary"
               sx={{ fontWeight: 600, mr: 0.5, whiteSpace: 'nowrap' }}
             >
-              {mondai.instruction.split('\u3000')[0]}
+              {mondaiLabel(mondaiIndex + 1)}
             </Typography>
           )}
           {mondai.questions.map((question, index) => {
