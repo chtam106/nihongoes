@@ -498,8 +498,8 @@ export const n5Lesson20: Lesson = {
       ],
       answers: {
         explanation: {
-          en: 'A casual question has no か: just raise your voice at the end. With nouns and な-adjectives, drop だ as well ({暇|ひま}？). Casual answers use うん (yes) and ううん (no) with the plain form. With nouns and な-adjectives a bare だ sounds blunt, so drop it or add よ (うん、{暇|ひま}だよ).',
-          vi: 'Câu hỏi thân mật không thêm か, chỉ lên giọng ở cuối câu. Với danh từ và tính từ な thì bỏ luôn だ ({暇|ひま}？). Trả lời thân mật dùng うん (ừ) và ううん (không) kèm thể thường. Với danh từ và tính từ な, nói だ trơn nghe nặng, nên thường bỏ だ hoặc thêm よ (うん、{暇|ひま}だよ).'
+          en: 'A casual question has no か: just raise your voice at the end. With nouns and な-adjectives, drop だ as well ({暇|ひま}？). Casual answers use うん (yes) and ううん (no) with the plain form. With nouns and な-adjectives a bare だ sounds blunt, so drop it or add よ (うん、{暇|ひま}だよ). To ask about something you have just seen or heard, or to ask for an explanation, end the plain form with の and raise your voice ({国|くに}へ {帰|かえ}るの？, どうするの？). With nouns and な-adjectives, add な before の ({暇|ひま}なの？, {学|がく}{生|せい}なの？). It is the casual form of ～んですか (lesson 26).',
+          vi: 'Câu hỏi thân mật không thêm か, chỉ lên giọng ở cuối câu. Với danh từ và tính từ な thì bỏ luôn だ ({暇|ひま}？). Trả lời thân mật dùng うん (ừ) và ううん (không) kèm thể thường. Với danh từ và tính từ な, nói だ trơn nghe nặng, nên thường bỏ だ hoặc thêm よ (うん、{暇|ひま}だよ). Khi hỏi về điều mình vừa thấy hay vừa nghe, hoặc muốn người kia giải thích, thêm の sau thể thường và lên giọng ở cuối câu ({国|くに}へ {帰|かえ}るの？, どうするの？). Với danh từ và tính từ な thì thêm な trước の ({暇|ひま}なの？, {学|がく}{生|せい}なの？). Đây là cách nói thân mật của ～んですか (bài 26).'
         },
 
         examples: [
