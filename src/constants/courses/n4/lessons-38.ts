@@ -363,6 +363,32 @@ export const n4Lesson38: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{星|ほし}を {見|み}る',
+          answer: 'の',
+          after: 'が {好|す}きです。',
+          distractors: ['もの', 'ところ', 'ため'],
+          meaning: { en: 'I like looking at the stars.', vi: 'Tôi thích ngắm sao.' }
+        },
+        {
+          before: '{財|さい}{布|ふ}を {持|も}つ の',
+          answer: 'を',
+          after: ' {忘|わす}れました。',
+          distractors: ['が', 'は', 'に'],
+          meaning: { en: 'I forgot to bring my wallet.', vi: 'Tôi quên mang ví.' }
+        },
+        {
+          before: '{一|ひと}{人|り}で {山|やま}に {登|のぼ}る の',
+          answer: 'は',
+          after: ' {危|あぶ}ないです。',
+          distractors: ['を', 'に', 'で'],
+          meaning: {
+            en: 'Climbing a mountain alone is dangerous.',
+            vi: 'Leo núi một mình thì nguy hiểm.'
+          }
+        }
+      ],
       highlights: ['の'],
       title: { en: 'Nominalizing verbs with の', vi: 'Danh từ hóa động từ với の' },
       explanation: {
@@ -393,6 +419,29 @@ export const n4Lesson38: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{東|とう}{京|きょう}の {人|ひと}は {歩|ある}く の',
+          answer: 'が',
+          after: ' {速|はや}いです。',
+          distractors: ['を', 'は', 'に'],
+          meaning: { en: 'People in Tokyo walk fast.', vi: 'Người Tokyo đi bộ nhanh.' }
+        },
+        {
+          before: '{私|わたし}たちは {花|はな}を {育|そだ}てる ',
+          answer: 'の',
+          after: 'が {得|とく}{意|い}です。',
+          distractors: ['な', 'もの', 'を'],
+          meaning: { en: 'We are good at growing flowers.', vi: 'Chúng tôi giỏi trồng hoa.' }
+        },
+        {
+          before: '{妹|いもうと}は {絵|え}を ',
+          answer: '{描|か}く',
+          after: ' のが {上|じょう}{手|ず}です。',
+          distractors: ['{描|か}きます', '{描|か}いて', '{描|か}き'],
+          meaning: { en: 'My younger sister is good at drawing.', vi: 'Em gái tôi vẽ tranh giỏi.' }
+        }
+      ],
       highlights: ['の', 'が'],
       title: { en: 'の with skill/like adjectives', vi: 'の với tính từ thích/giỏi/dở' },
       explanation: {
@@ -427,6 +476,32 @@ export const n4Lesson38: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{車|くるま}の {窓|まど}を {閉|し}める のを ',
+          answer: '{忘|わす}れました',
+          after: '。',
+          distractors: ['{忘|わす}れられました', '{覚|おぼ}えました', '{忘|わす}れません'],
+          meaning: { en: 'I forgot to close the car window.', vi: 'Tôi quên đóng cửa sổ xe ô tô.' }
+        },
+        {
+          before: '{電|でん}{気|き}を ',
+          answer: '{消|け}す',
+          after: ' のを {忘|わす}れました。',
+          distractors: ['{消|け}します', '{消|け}えて', '{消|け}えた'],
+          meaning: { en: 'I forgot to turn off the light.', vi: 'Tôi quên tắt đèn.' }
+        },
+        {
+          before: '{宿|しゅく}{題|だい}を {出|だ}す',
+          answer: 'の',
+          after: 'を {忘|わす}れて しまいました。',
+          distractors: ['もの', 'ところ', 'ため'],
+          meaning: {
+            en: 'I forgot to hand in my homework.',
+            vi: 'Tôi lỡ quên nộp bài tập mất rồi.'
+          }
+        }
+      ],
       highlights: ['の', 'に'],
       title: {
         en: 'Habit with の (なれます, 忘れます)',
@@ -470,6 +545,39 @@ export const n4Lesson38: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{宮|みや}{崎|ざき}さんが {赤|あか}ちゃんを {生|う}んだ ',
+          answer: 'の',
+          after: 'を {知|し}っていますか。',
+          distractors: ['もの', 'ところ', 'な'],
+          meaning: {
+            en: 'Do you know that Ms. Miyazaki had a baby?',
+            vi: 'Bạn có biết chị Miyazaki đã sinh em bé không?'
+          }
+        },
+        {
+          before: '{駅|えき}の {前|まえ}に {新|あたら}しい {店|みせ}が できた のを ',
+          answer: '{知|し}っていますか',
+          after: '。',
+          distractors: ['{知|し}りますか', '{知|し}らせますか', '{分|わ}かりますか'],
+          meaning: {
+            en: 'Do you know a new shop opened in front of the station?',
+            vi: 'Bạn có biết trước ga mới mở một cửa hàng không?'
+          }
+        },
+        {
+          before:
+            '「{田|た}{中|なか}さんが {結|けっ}{婚|こん}した のを {知|し}っていますか。」「いいえ、',
+          answer: '{知|し}りません',
+          after: '。」',
+          distractors: ['{知|し}っていません', '{知|し}っています', '{知|し}りませんか'],
+          meaning: {
+            en: "Do you know Mr. Tanaka got married? - No, I didn't.",
+            vi: 'Bạn có biết anh Tanaka đã kết hôn không? - Không, tôi không biết.'
+          }
+        }
+      ],
       highlights: ['知', 'て', 'い', 'ます', 'か'],
       title: { en: 'Do you know...? (知っていますか)', vi: 'Anh/chị có biết...? (知っていますか)' },
       explanation: {
@@ -525,6 +633,38 @@ export const n4Lesson38: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{初|はじ}めて {日|に}{本|ほん}に ',
+          answer: '{来|き}た',
+          after: ' {時|とき}は、{何|なに}も わかりませんでした。',
+          distractors: ['{来|く}る', '{来|き}て', '{来|き}ます'],
+          meaning: {
+            en: "When I first came to Japan, I didn't understand anything.",
+            vi: 'Lần đầu sang Nhật, tôi chẳng hiểu gì cả.'
+          }
+        },
+        {
+          before: '{暇|ひま}',
+          answer: 'な',
+          after: ' {時|とき}、よく {本|ほん}を {読|よ}みます。',
+          distractors: ['の', 'だ', 'に'],
+          meaning: {
+            en: 'When I have free time, I often read books.',
+            vi: 'Lúc rảnh tôi hay đọc sách.'
+          }
+        },
+        {
+          before: '{子|こ}ども',
+          answer: 'の',
+          after: ' {時|とき}、よく {海|うみ}で {泳|およ}ぎました。',
+          distractors: ['な', 'だ', 'に'],
+          meaning: {
+            en: 'When I was a child, I often swam in the sea.',
+            vi: 'Hồi nhỏ tôi hay bơi ở biển.'
+          }
+        }
+      ],
       highlights: ['時'],
       title: { en: 'When (時)', vi: 'Khi (時)' },
       explanation: {
@@ -550,6 +690,38 @@ export const n4Lesson38: Lesson = {
           meaning: {
             en: 'I studied a lot, but I failed the exam.',
             vi: 'Tôi đã học rất nhiều vậy mà vẫn trượt kỳ thi.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{日|に}{記|き}を {書|か}き{始|はじ}めた ',
+          answer: 'のに',
+          after: '、3{日|か}で やめました。',
+          distractors: ['ので', 'から', 'ために'],
+          meaning: {
+            en: 'I started keeping a diary, but I gave up after three days.',
+            vi: 'Đã bắt đầu viết nhật ký vậy mà được 3 ngày tôi đã bỏ.'
+          }
+        },
+        {
+          before: '{約|やく}{束|そく}した のに、{彼|かれ}は ',
+          answer: '{来|こ}なかった',
+          after: '。',
+          distractors: ['{来|き}た', '{来|こ}ない', '{来|く}る'],
+          meaning: {
+            en: "We had an appointment, but he didn't come. (casual)",
+            vi: 'Đã hẹn rồi vậy mà anh ấy không đến. (nói thân mật)'
+          }
+        },
+        {
+          before: 'きょうは {日|にち}{曜|よう}{日|び}',
+          answer: 'な',
+          after: 'のに、{会|かい}{社|しゃ}へ {行|い}かなければ なりません。',
+          distractors: ['だ', 'の', 'で'],
+          meaning: {
+            en: 'Today is Sunday, but I have to go to work.',
+            vi: 'Hôm nay là chủ nhật vậy mà tôi vẫn phải đi làm.'
           }
         }
       ],

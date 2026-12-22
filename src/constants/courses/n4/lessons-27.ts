@@ -360,6 +360,35 @@ export const n4Lesson27: Lesson = {
           meaning: { en: 'Can you swim?', vi: 'Bạn có bơi được không?' }
         }
       ],
+      clozes: [
+        {
+          before: '{私|わたし}は {日|に}{本|ほん}{語|ご}が ',
+          answer: '{話|はな}せます',
+          after: '。',
+          distractors: ['{話|はな}られます', '{話|はな}しえます', '{話|はな}せられます'],
+          meaning: { en: 'I can speak Japanese.', vi: 'Tôi nói được tiếng Nhật.' }
+        },
+        {
+          before: 'この {銀|ぎん}{行|こう}で ドルが ',
+          answer: '{換|か}えられます',
+          after: '。',
+          distractors: ['{換|か}えます', '{換|か}えせます', '{換|か}わります'],
+          meaning: {
+            en: 'You can exchange dollars at this bank.',
+            vi: 'Ở ngân hàng này có thể đổi được đô la.'
+          }
+        },
+        {
+          before: '「{新|しん}{聞|ぶん}が {読|よ}めますか。」「いいえ、',
+          answer: '{読|よ}めません',
+          after: '。」',
+          distractors: ['{読|よ}みません', '{読|よ}まれません', '{読|よ}めます'],
+          meaning: {
+            en: "Can you read a newspaper? - No, I can't.",
+            vi: 'Bạn có đọc được báo không? - Không, tôi không đọc được.'
+          }
+        }
+      ],
       highlights: ['られる'],
       title: { en: 'Potential verbs', vi: 'Động từ thể khả năng' },
       explanation: {
@@ -433,6 +462,38 @@ export const n4Lesson27: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{山|やま}が はっきり ',
+          answer: '{見|み}えます',
+          after: '。',
+          distractors: ['{見|み}られます', '{見|み}ます', '{見|み}せます'],
+          meaning: {
+            en: 'You can see the mountain clearly. (it comes into view)',
+            vi: 'Nhìn thấy núi rất rõ. (tự nhiên lọt vào mắt)'
+          }
+        },
+        {
+          before: '{鳥|とり}の {声|こえ}が ',
+          answer: '{聞|き}こえます',
+          after: '。',
+          distractors: ['{聞|き}けます', '{聞|き}きます', '{聞|き}かれます'],
+          meaning: {
+            en: 'You can hear birds singing. (it reaches your ears)',
+            vi: 'Nghe thấy tiếng chim hót. (tự nhiên lọt vào tai)'
+          }
+        },
+        {
+          before: '{新|しん}{宿|じゅく}で {今|いま} {黒|くろ}{沢|さわ}の {映|えい}{画|が}が ',
+          answer: '{見|み}られます',
+          after: '。',
+          distractors: ['{見|み}えます', '{見|み}ます', '{見|み}せます'],
+          meaning: {
+            en: "You can see Kurosawa's films in Shinjuku now. (there is a chance to)",
+            vi: 'Bây giờ ở Shinjuku có thể xem phim của Kurosawa. (có cơ hội xem)'
+          }
+        }
+      ],
       highlights: ['が', '見', 'え', '聞', 'こ', 'え'],
       title: {
         en: 'Natural seeing and hearing (見えます/聞こえます)',
@@ -474,6 +535,32 @@ export const n4Lesson27: Lesson = {
         {
           ja: 'パンは もうすぐ できます。',
           meaning: { en: 'The bread will be ready soon.', vi: 'Bánh mì sắp làm xong rồi.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{駅|えき}の {前|まえ}に {大|おお}きい スーパーが ',
+          answer: 'できました',
+          after: '。',
+          distractors: ['できます', 'しました', 'なりました'],
+          meaning: {
+            en: 'A big supermarket has opened in front of the station.',
+            vi: 'Trước ga mới mở một siêu thị lớn.'
+          }
+        },
+        {
+          before: '{晩|ばん}ごはんが ',
+          answer: 'できました',
+          after: 'よ。',
+          distractors: ['できます', 'しました', 'なりました'],
+          meaning: { en: 'Dinner is ready.', vi: 'Cơm tối xong rồi đấy.' }
+        },
+        {
+          before: 'クリーニングは いつ ',
+          answer: 'できます',
+          after: 'か。',
+          distractors: ['できました', 'します', 'なります'],
+          meaning: { en: 'When will the cleaning be ready?', vi: 'Khi nào thì giặt xong ạ?' }
         }
       ],
       highlights: ['が', 'できます'],
@@ -525,6 +612,32 @@ export const n4Lesson27: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'ローマ{字|じ}',
+          answer: 'しか',
+          after: ' {書|か}けません。',
+          distractors: ['だけ', 'も', 'でも'],
+          meaning: { en: 'I can only write in romaji.', vi: 'Tôi chỉ viết được chữ La Mã.' }
+        },
+        {
+          before: 'うちの {会|かい}{社|しゃ}は {夏|なつ}{休|やす}みが 1{週|しゅう}{間|かん}しか ',
+          answer: 'ありません',
+          after: '。',
+          distractors: ['あります', 'ありました', 'いません'],
+          meaning: {
+            en: 'Our company only has one week of summer holiday.',
+            vi: 'Công ty tôi chỉ có 1 tuần nghỉ hè.'
+          }
+        },
+        {
+          before: '{私|わたし}は ひらがな',
+          answer: 'しか',
+          after: ' {読|よ}めません。',
+          distractors: ['だけ', 'も', 'でも'],
+          meaning: { en: 'I can only read hiragana.', vi: 'Tôi chỉ đọc được hiragana.' }
+        }
+      ],
       highlights: ['しか'],
       title: { en: 'Only ~ (しか + negative)', vi: 'Chỉ ~ (しか + phủ định)' },
       explanation: {
@@ -554,6 +667,35 @@ export const n4Lesson27: Lesson = {
             en: 'I can read hiragana, but not kanji.',
             vi: 'Hiragana thì tôi đọc được, còn kanji thì không.'
           }
+        }
+      ],
+      clozes: [
+        {
+          before: 'ワインは {飲|の}みますが、ビール',
+          answer: 'は',
+          after: ' {飲|の}みません。',
+          distractors: ['が', 'を', 'も'],
+          meaning: {
+            en: 'I drink wine, but not beer.',
+            vi: 'Rượu vang thì tôi uống, nhưng bia thì không.'
+          }
+        },
+        {
+          before: '{平|へい}{日|じつ}は {忙|いそが}しいですが、{週|しゅう}{末|まつ}',
+          answer: 'は',
+          after: ' {暇|ひま}です。',
+          distractors: ['が', 'も', 'に'],
+          meaning: {
+            en: 'Weekdays are busy, but weekends are free.',
+            vi: 'Ngày thường thì bận, còn cuối tuần thì rảnh.'
+          }
+        },
+        {
+          before: '{肉|にく}は {食|た}べますが、{魚|さかな}',
+          answer: 'は',
+          after: ' {食|た}べません。',
+          distractors: ['を', 'が', 'も'],
+          meaning: { en: 'I eat meat, but not fish.', vi: 'Thịt thì tôi ăn, còn cá thì không.' }
         }
       ],
       highlights: ['は'],
@@ -587,6 +729,38 @@ export const n4Lesson27: Lesson = {
           meaning: {
             en: "There's no big hospital in my town.",
             vi: 'Ở thị trấn của tôi không có bệnh viện lớn.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{天|てん}{気|き}の いい {日|ひ}',
+          answer: 'には',
+          after: ' {海|うみ}が {見|み}えるんです。',
+          distractors: ['では', 'からは', 'を'],
+          meaning: {
+            en: 'On clear days you can see the sea.',
+            vi: 'Vào những ngày đẹp trời thì nhìn thấy cả biển.'
+          }
+        },
+        {
+          before: 'ここ',
+          answer: 'からは',
+          after: ' {東|とう}{京|きょう}スカイツリーが {見|み}えません。',
+          distractors: ['には', 'では', 'へは'],
+          meaning: {
+            en: "You can't see Tokyo Skytree from here.",
+            vi: 'Từ đây thì không nhìn thấy Tokyo Skytree.'
+          }
+        },
+        {
+          before: 'この マンション',
+          answer: 'では',
+          after: ' {鳥|とり}や {小|ちい}さな {魚|さかな}しか {飼|か}えません。',
+          distractors: ['には', 'からは', 'へは'],
+          meaning: {
+            en: 'In this apartment building you can only keep birds and small fish.',
+            vi: 'Ở chung cư này chỉ được nuôi chim và cá nhỏ.'
           }
         }
       ],

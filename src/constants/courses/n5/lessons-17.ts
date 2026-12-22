@@ -362,6 +362,38 @@ export const n5Lesson17: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{今|きょ}{日|う}は {会|かい}{社|しゃ}へ ',
+          answer: '{行|い}かない',
+          after: '。',
+          distractors: ['{行|い}きない', '{行|い}わない', '{行|い}くない'],
+          meaning: {
+            en: "I'm not going to the office today. (casual)",
+            vi: 'Hôm nay tôi không đi làm. (nói thân mật)'
+          }
+        },
+        {
+          before: '{朝|あさ}ごはんを ',
+          answer: '{食|た}べない',
+          after: '。',
+          distractors: ['{食|た}べらない', '{食|た}べかない', '{食|た}べるない'],
+          meaning: {
+            en: "I don't eat breakfast. (casual)",
+            vi: 'Tôi không ăn sáng. (nói thân mật)'
+          }
+        },
+        {
+          before: '{今|こん}{晩|ばん} {宿|しゅく}{題|だい}を ',
+          answer: 'しない',
+          after: '。',
+          distractors: ['さない', 'すない', 'しらない'],
+          meaning: {
+            en: "I'm not doing my homework tonight. (casual)",
+            vi: 'Tối nay tôi không làm bài tập. (nói thân mật)'
+          }
+        }
+      ],
       highlights: ['ない'],
       title: { en: 'Negative form (V-ない形)', vi: 'Thể phủ định (V-ない形)' },
       explanation: {
@@ -404,6 +436,29 @@ export const n5Lesson17: Lesson = {
           meaning: { en: "Please don't worry.", vi: 'Bạn đừng lo.' }
         }
       ],
+      clozes: [
+        {
+          before: 'ここで タバコを ',
+          answer: '{吸|す}わないで',
+          after: ' ください。',
+          distractors: ['{吸|す}いないで', '{吸|す}あないで', '{吸|す}わなくて'],
+          meaning: { en: 'Please do not smoke here.', vi: 'Xin đừng hút thuốc ở đây.' }
+        },
+        {
+          before: '{心|しん}{配|ぱい}',
+          answer: 'しないで',
+          after: ' ください。',
+          distractors: ['しなくて', 'さないで', 'しないて'],
+          meaning: { en: "Please don't worry.", vi: 'Xin đừng lo lắng.' }
+        },
+        {
+          before: '{今|きょ}{日|う}は お{風|ふ}{呂|ろ}に ',
+          answer: '{入|はい}らないで',
+          after: ' ください。',
+          distractors: ['{入|はい}りないで', '{入|はい}らなくて', '{入|はい}れないで'],
+          meaning: { en: 'Please do not take a bath today.', vi: 'Hôm nay xin đừng tắm bồn.' }
+        }
+      ],
       highlights: ['ない', 'で', 'ください'],
       title: { en: 'Please do not (V-ないでください)', vi: 'Xin đừng ~ (V-ないでください)' },
       explanation: {
@@ -433,6 +488,38 @@ export const n5Lesson17: Lesson = {
           meaning: {
             en: 'I have to take medicine every day. (obligation, formal)',
             vi: 'Tôi phải uống thuốc mỗi ngày. (nghĩa vụ, nói trang trọng)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'レポートは {金|きん}{曜|よう}{日|び}までに ',
+          answer: '{出|だ}さなければ',
+          after: ' なりません。',
+          distractors: ['{出|だ}しなければ', '{出|だ}さないで', '{出|だ}さなくても'],
+          meaning: {
+            en: 'I have to hand in the report by Friday.',
+            vi: 'Phải nộp báo cáo trước thứ sáu.'
+          }
+        },
+        {
+          before: '{病|びょう}{気|き}ですから、{薬|くすり}を {飲|の}ま',
+          answer: 'なければ なりません',
+          after: '。',
+          distractors: ['なくても いいです', 'ないで ください', 'なければ いけませんか'],
+          meaning: {
+            en: 'I am sick, so I have to take medicine.',
+            vi: 'Vì bị ốm nên tôi phải uống thuốc.'
+          }
+        },
+        {
+          before: 'あした {朝|あさ} 6{時|じ}に ',
+          answer: '{起|お}きなければ',
+          after: ' なりません。',
+          distractors: ['{起|お}かなければ', '{起|お}きないで', '{起|お}きなくても'],
+          meaning: {
+            en: 'I have to get up at 6 tomorrow morning.',
+            vi: 'Sáng mai tôi phải dậy lúc 6 giờ.'
           }
         }
       ],
@@ -489,6 +576,39 @@ export const n5Lesson17: Lesson = {
         {
           ja: 'あした {来|こ}なければ なりませんか。',
           meaning: { en: 'Do I have to come tomorrow?', vi: 'Ngày mai tôi có phải đến không?' }
+        }
+      ],
+      clozes: [
+        {
+          before: 'きょうは {残|ざん}{業|ぎょう}し',
+          answer: 'なくても',
+          after: ' いいです。',
+          distractors: ['なければ', 'ないで', 'ても'],
+          meaning: {
+            en: "You don't have to work overtime today.",
+            vi: 'Hôm nay không cần làm thêm giờ.'
+          }
+        },
+        {
+          before: '{問|もん}{題|だい}の {答|こた}えは ',
+          answer: '{覚|おぼ}えなくても',
+          after: ' いいです。',
+          distractors: ['{覚|おぼ}えても', '{覚|おぼ}えらなくても', '{覚|おぼ}えなければ'],
+          meaning: {
+            en: "You don't have to memorize the answers.",
+            vi: 'Không cần học thuộc câu trả lời.'
+          }
+        },
+        {
+          before:
+            '「あした {出|しゅっ}{張|ちょう}しなくても いいですか。」「はい、{出|しゅっ}{張|ちょう}しなくても ',
+          answer: 'いいです',
+          after: '。」',
+          distractors: ['いけません', 'なりません', 'いいですか'],
+          meaning: {
+            en: "Is it OK if I don't go on the business trip tomorrow? - Yes, you don't have to.",
+            vi: 'Ngày mai tôi không cần đi công tác có được không? - Vâng, không cần.'
+          }
         }
       ],
       highlights: ['なくても', 'いいです'],
@@ -549,6 +669,38 @@ export const n5Lesson17: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{私|わたし}は {毎|まい}{日|にち} コーヒーを {飲|の}みます。お{茶|ちゃ}',
+          answer: 'は',
+          after: ' {飲|の}みません。',
+          distractors: ['を', 'が', 'も'],
+          meaning: {
+            en: "I drink coffee every day. Tea, I don't drink. (in contrast with coffee)",
+            vi: 'Ngày nào tôi cũng uống cà phê. Còn trà thì tôi không uống. (đối lập với cà phê)'
+          }
+        },
+        {
+          before: '{薬|くすり}は もう {飲|の}みました。{水|みず}',
+          answer: 'は',
+          after: ' まだ {飲|の}んで いません。',
+          distractors: ['を', 'が', 'も'],
+          meaning: {
+            en: "I've already taken the medicine. Water, I haven't drunk yet. (in contrast)",
+            vi: 'Thuốc thì tôi đã uống rồi. Còn nước thì chưa uống. (đối lập với thuốc)'
+          }
+        },
+        {
+          before: '{上|うわ}{着|ぎ}',
+          answer: 'は',
+          after: ' {脱|ぬ}いで ください。{下|した}{着|ぎ}は そのままで いいです。',
+          distractors: ['を', 'が', 'も'],
+          meaning: {
+            en: 'Take off your jacket. Your underwear can stay on. (in contrast)',
+            vi: 'Áo khoác thì hãy cởi ra. Đồ lót thì để nguyên cũng được. (đối lập hai thứ)'
+          }
+        }
+      ],
       highlights: ['は'],
       title: { en: 'Topic fronting (を→は)', vi: 'Đưa chủ đề lên (を→は)' },
       explanation: {
@@ -587,6 +739,38 @@ export const n5Lesson17: Lesson = {
           meaning: {
             en: 'I have to be home by six. (obligation, formal)',
             vi: 'Tôi phải về nhà trước 6 giờ. (nghĩa vụ, nói trang trọng)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'レポートは {来|らい}{週|しゅう}の {月|げつ}{曜|よう}{日|び}',
+          answer: 'までに',
+          after: ' {出|だ}して ください。',
+          distractors: ['まで', 'に', 'から'],
+          meaning: {
+            en: 'Please hand in the report by next Monday. (a deadline)',
+            vi: 'Hãy nộp báo cáo trước thứ hai tuần sau. (hạn chót)'
+          }
+        },
+        {
+          before: '5{時|じ}',
+          answer: 'まで',
+          after: ' ここで {待|ま}って ください。',
+          distractors: ['までに', 'に', 'から'],
+          meaning: {
+            en: 'Please wait here until 5. (all the time up to then)',
+            vi: 'Hãy đợi ở đây đến 5 giờ. (đợi suốt cho đến lúc đó)'
+          }
+        },
+        {
+          before: '{本|ほん}は {金|きん}{曜|よう}{日|び}',
+          answer: 'までに',
+          after: ' {返|かえ}して ください。',
+          distractors: ['まで', 'から', 'で'],
+          meaning: {
+            en: 'Please return the book by Friday. (a deadline)',
+            vi: 'Hãy trả sách trước thứ sáu. (hạn chót)'
           }
         }
       ],

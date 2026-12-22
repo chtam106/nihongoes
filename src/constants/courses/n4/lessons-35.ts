@@ -342,6 +342,38 @@ export const n4Lesson35: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'ボタンを ',
+          answer: '{押|お}せば',
+          after: '、{窓|まど}が {開|あ}きます。',
+          distractors: ['{押|お}すれば', '{押|お}しば', '{押|お}えば'],
+          meaning: {
+            en: 'If you press the button, the window opens.',
+            vi: 'Nếu ấn nút thì cửa sổ sẽ mở.'
+          }
+        },
+        {
+          before: '{天|てん}{気|き}が ',
+          answer: 'よければ',
+          after: '、{向|む}こうに {島|しま}が {見|み}えます。',
+          distractors: ['いければ', 'いいければ', 'よくば'],
+          meaning: {
+            en: 'If the weather is good, you can see an island over there.',
+            vi: 'Nếu trời đẹp thì có thể nhìn thấy hòn đảo ở phía bên kia.'
+          }
+        },
+        {
+          before: '',
+          answer: '{急|いそ}がなければ',
+          after: '、{間|ま}に {合|あ}いませんよ。',
+          distractors: ['{急|いそ}ぎなければ', '{急|いそ}がないば', '{急|いそ}げば'],
+          meaning: {
+            en: "If you don't hurry, you won't make it.",
+            vi: 'Nếu không nhanh lên thì không kịp đâu.'
+          }
+        }
+      ],
       highlights: ['ば'],
       title: { en: 'Conditional form (V-ば)', vi: 'Thể điều kiện (V-ば)' },
       explanation: {
@@ -381,6 +413,38 @@ export const n4Lesson35: Lesson = {
           meaning: {
             en: 'If you want hot springs, Hakone is good.',
             vi: 'Nếu muốn đi suối nước nóng thì Hakone hay lắm đấy.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}',
+          answer: 'なら',
+          after: '、6{月|がつ}が いいですよ。',
+          distractors: ['だら', 'でも', 'には'],
+          meaning: {
+            en: "If it's a trip to Hokkaido, June is good.",
+            vi: 'Nếu là du lịch Hokkaido thì tháng 6 là đẹp nhất đấy.'
+          }
+        },
+        {
+          before: '「{温|おん}{泉|せん}に {行|い}きたいんですが。」「{温|おん}{泉|せん}',
+          answer: 'なら',
+          after: '、{白|はく}{馬|ば}が いいですよ。」',
+          distractors: ['だら', 'でも', 'には'],
+          meaning: {
+            en: 'I want to go to a hot spring. - If it is a hot spring, Hakuba is good.',
+            vi: 'Tôi muốn đi suối nước nóng. - Nếu là suối nước nóng thì Hakuba hay đấy.'
+          }
+        },
+        {
+          before: '「パソコンを {買|か}いたいんですが。」「パソコン',
+          answer: 'なら',
+          after: '、あの {店|みせ}が {安|やす}いですよ。」',
+          distractors: ['だら', 'でも', 'には'],
+          meaning: {
+            en: 'I want to buy a computer. - If it is a computer, that shop is cheap.',
+            vi: 'Tôi muốn mua máy tính. - Nếu là máy tính thì cửa hàng kia rẻ đấy.'
           }
         }
       ],
@@ -441,6 +505,38 @@ export const n4Lesson35: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'パソコンが {動|うご}かないんですが、どう',
+          answer: 'すれば',
+          after: ' いいですか。',
+          distractors: ['せば', 'しれば', 'するば'],
+          meaning: {
+            en: "My computer won't work. What should I do?",
+            vi: 'Máy tính không chạy, tôi nên làm thế nào?'
+          }
+        },
+        {
+          before: 'この {書|しょ}{類|るい}は だれに ',
+          answer: '{出|だ}せば',
+          after: ' いいですか。',
+          distractors: ['{出|だ}しば', '{出|だ}すれば', '{出|だ}せても'],
+          meaning: {
+            en: 'Who should I submit these papers to?',
+            vi: 'Giấy tờ này tôi nên nộp cho ai?'
+          }
+        },
+        {
+          before: '「どう すれば いいですか。」「この ボタンを ',
+          answer: '{押|お}せば',
+          after: ' いいですよ。」',
+          distractors: ['{押|お}しても', '{押|お}しば', '{押|お}さなければ'],
+          meaning: {
+            en: 'What should I do? - Just press this button.',
+            vi: 'Tôi nên làm thế nào? - Bạn ấn nút này là được.'
+          }
+        }
+      ],
       highlights: ['ば', 'いい', 'です', 'か'],
       title: {
         en: 'What should I do? (question word + V-ば いいですか)',
@@ -498,6 +594,38 @@ export const n4Lesson35: Lesson = {
           meaning: {
             en: 'The more you practice, the better you get.',
             vi: 'Càng luyện tập càng giỏi.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{日|に}{本|ほん}{語|ご}は {勉|べん}{強|きょう}すれば ',
+          answer: 'する',
+          after: 'ほど おもしろく なります。',
+          distractors: ['すれ', 'して', 'した'],
+          meaning: {
+            en: 'The more you study Japanese, the more interesting it gets.',
+            vi: 'Tiếng Nhật càng học càng thấy thú vị.'
+          }
+        },
+        {
+          before: 'パソコンは {軽|かる}ければ {軽|かる}い',
+          answer: 'ほど',
+          after: ' {便|べん}{利|り}です。',
+          distractors: ['だけ', 'まで', 'ばかり'],
+          meaning: {
+            en: 'The lighter a computer is, the more convenient it is.',
+            vi: 'Máy tính càng nhẹ càng tiện.'
+          }
+        },
+        {
+          before: '{練|れん}{習|しゅう}すれば するほど ',
+          answer: '{上|じょう}{手|ず}に',
+          after: ' なります。',
+          distractors: ['{上|じょう}{手|ず}な', '{上|じょう}{手|ず}く', '{上|じょう}{手|ず}で'],
+          meaning: {
+            en: 'The more you practice, the better you get.',
+            vi: 'Càng luyện tập thì càng giỏi.'
           }
         }
       ],

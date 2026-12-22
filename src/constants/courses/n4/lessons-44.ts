@@ -340,6 +340,32 @@ export const n4Lesson44: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'ゆうべ お{酒|さけ}を ',
+          answer: '{飲|の}み',
+          after: 'すぎました。',
+          distractors: ['{飲|の}む', '{飲|の}んで', '{飲|の}んだ'],
+          meaning: { en: 'I drank too much last night.', vi: 'Tối qua tôi uống rượu quá nhiều.' }
+        },
+        {
+          before: 'この セーターは ',
+          answer: '{大|おお}き',
+          after: 'すぎます。',
+          distractors: ['{大|おお}きい', '{大|おお}きく', '{大|おお}きな'],
+          meaning: { en: 'This sweater is too big.', vi: 'Cái áo len này to quá.' }
+        },
+        {
+          before: '{最|さい}{近|きん}の {車|くるま}は {操|そう}{作|さ}が {簡|かん}{単|たん}',
+          answer: 'すぎて',
+          after: '、{運|うん}{転|てん}が おもしろくないです。',
+          distractors: ['なすぎて', 'すぎで', 'くすぎて'],
+          meaning: {
+            en: "Cars these days are too easy to operate, so driving isn't fun.",
+            vi: 'Xe ô tô gần đây thao tác đơn giản quá nên lái chẳng thú vị.'
+          }
+        }
+      ],
       highlights: ['すぎ'],
       title: { en: 'Too much (〜すぎます)', vi: 'Quá mức (〜すぎます)' },
       explanation: {
@@ -380,6 +406,32 @@ export const n4Lesson44: Lesson = {
           meaning: { en: 'This glass breaks easily.', vi: 'Cái cốc này dễ vỡ.' }
         }
       ],
+      clozes: [
+        {
+          before: 'この パソコンは ',
+          answer: '{使|つか}い',
+          after: 'やすいです。',
+          distractors: ['{使|つか}う', '{使|つか}って', '{使|つか}え'],
+          meaning: { en: 'This computer is easy to use.', vi: 'Cái máy tính này dễ dùng.' }
+        },
+        {
+          before: '{白|しろ}い シャツは {汚|よご}れ',
+          answer: 'やすい',
+          after: 'です。',
+          distractors: ['にくい', 'たい', 'ながら'],
+          meaning: { en: 'White shirts get dirty easily.', vi: 'Áo sơ mi trắng dễ bẩn.' }
+        },
+        {
+          before: 'この {本|ほん}は {字|じ}が {大|おお}きくて、',
+          answer: '{読|よ}み',
+          after: 'やすいです。',
+          distractors: ['{読|よ}む', '{読|よ}め', '{読|よ}んで'],
+          meaning: {
+            en: 'This book has large print, so it is easy to read.',
+            vi: 'Cuốn sách này chữ to nên dễ đọc.'
+          }
+        }
+      ],
       highlights: ['やすい'],
       title: { en: 'Easy to ~ (〜やすい)', vi: 'Dễ ~ (〜やすい)' },
       explanation: {
@@ -404,6 +456,38 @@ export const n4Lesson44: Lesson = {
         {
           ja: 'この {薬|くすり}は {飲|の}みにくいです。',
           meaning: { en: 'This medicine is hard to swallow.', vi: 'Thuốc này khó uống.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{雨|あめ}の {日|ひ}は {洗|せん}{濯|たく}{物|もの}が {乾|かわ}き',
+          answer: 'にくい',
+          after: 'です。',
+          distractors: ['やすい', 'たい', 'ながら'],
+          meaning: {
+            en: "On rainy days the laundry doesn't dry easily.",
+            vi: 'Ngày mưa quần áo giặt khó khô.'
+          }
+        },
+        {
+          before: 'この コップは {割|わ}れ',
+          answer: 'にくくて',
+          after: '、{安|あん}{全|ぜん}ですよ。',
+          distractors: ['にくいて', 'にくいで', 'にくく'],
+          meaning: {
+            en: "This cup doesn't break easily, so it's safe.",
+            vi: 'Cái cốc này khó vỡ nên an toàn đấy.'
+          }
+        },
+        {
+          before: 'この {薬|くすり}は {苦|にが}くて ',
+          answer: '{飲|の}み',
+          after: 'にくいです。',
+          distractors: ['{飲|の}む', '{飲|の}んで', '{飲|の}め'],
+          meaning: {
+            en: 'This medicine is bitter and hard to take.',
+            vi: 'Thuốc này đắng nên khó uống.'
+          }
         }
       ],
       highlights: ['にくい'],
@@ -446,6 +530,32 @@ export const n4Lesson44: Lesson = {
           meaning: { en: 'Please turn the sound down.', vi: 'Hãy vặn nhỏ tiếng lại.' }
         }
       ],
+      clozes: [
+        {
+          before: '{音|おと}を ',
+          answer: '{大|おお}きく',
+          after: ' して ください。',
+          distractors: ['{大|おお}きい', '{大|おお}きに', '{大|おお}きな'],
+          meaning: { en: 'Please turn up the volume.', vi: 'Hãy vặn to âm thanh lên.' }
+        },
+        {
+          before: '{部|へ}{屋|や}を ',
+          answer: 'きれいに',
+          after: ' します。',
+          distractors: ['きれいく', 'きれいな', 'きれい'],
+          meaning: { en: 'I clean up the room.', vi: 'Tôi dọn phòng cho sạch.' }
+        },
+        {
+          before: '{塩|しお}の {量|りょう}を {半|はん}{分|ぶん}',
+          answer: 'に',
+          after: ' しました。',
+          distractors: ['く', 'で', 'を'],
+          meaning: {
+            en: 'I cut the amount of salt in half.',
+            vi: 'Tôi đã giảm lượng muối xuống còn một nửa.'
+          }
+        }
+      ],
       highlights: ['を', 'く', 'に', 'し'],
       title: {
         en: 'Make something ~ (N を Adj く/に します)',
@@ -479,6 +589,35 @@ export const n4Lesson44: Lesson = {
       flashcardSentences: [
         {
           ja: '{飲|の}み{物|もの}は コーヒーに します。',
+          meaning: { en: "I'll have coffee to drink.", vi: 'Đồ uống thì tôi chọn cà phê.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{部|へ}{屋|や}は シングル',
+          answer: 'に',
+          after: ' しますか、ツインに しますか。',
+          distractors: ['で', 'を', 'が'],
+          meaning: {
+            en: 'Would you like a single room or a twin?',
+            vi: 'Bạn chọn phòng đơn hay phòng đôi?'
+          }
+        },
+        {
+          before: '{会|かい}{議|ぎ}は あした',
+          answer: 'に',
+          after: ' します。',
+          distractors: ['で', 'を', 'が'],
+          meaning: {
+            en: "We'll make the meeting tomorrow.",
+            vi: 'Cuộc họp tôi quyết định để vào ngày mai.'
+          }
+        },
+        {
+          before: '{飲|の}み{物|もの}は コーヒーに ',
+          answer: 'します',
+          after: '。',
+          distractors: ['なります', 'あります', 'できます'],
           meaning: { en: "I'll have coffee to drink.", vi: 'Đồ uống thì tôi chọn cà phê.' }
         }
       ],

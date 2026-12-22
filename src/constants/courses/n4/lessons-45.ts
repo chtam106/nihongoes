@@ -268,6 +268,38 @@ export const n4Lesson45: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{故|こ}{障|しょう}',
+          answer: 'した',
+          after: ' {場|ば}{合|あい}は この {番|ばん}{号|ごう}に {電|でん}{話|わ}して ください。',
+          distractors: ['する', 'して', 'しない'],
+          meaning: {
+            en: 'If it breaks down, please call this number.',
+            vi: 'Trong trường hợp bị hỏng, hãy gọi vào số này.'
+          }
+        },
+        {
+          before: '{火|か}{事|じ}や {地|じ}{震|しん}',
+          answer: 'の',
+          after: ' {場|ば}{合|あい}は エレベーターを {使|つか}わないで ください。',
+          distractors: ['な', 'だ', 'に'],
+          meaning: {
+            en: 'In case of fire or earthquake, do not use the elevator.',
+            vi: 'Trong trường hợp hỏa hoạn hay động đất, xin đừng dùng thang máy.'
+          }
+        },
+        {
+          before: '{電|でん}{車|しゃ}が {動|うご}かない {場|ば}{合|あい}',
+          answer: 'は',
+          after: '、{会|かい}{社|しゃ}に います。',
+          distractors: ['を', 'に', 'で'],
+          meaning: {
+            en: "If the trains aren't running, I'll stay at the office.",
+            vi: 'Trong trường hợp tàu điện không chạy, tôi sẽ ở lại công ty.'
+          }
+        }
+      ],
       highlights: ['場合', 'は'],
       title: { en: 'In case ~ (〜場合は)', vi: 'Trong trường hợp ~ (〜場合は)' },
       explanation: {
@@ -311,6 +343,38 @@ export const n4Lesson45: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{約|やく}{束|そく}した ',
+          answer: 'のに',
+          after: '、{来|き}ませんでした。',
+          distractors: ['ので', 'から', 'ために'],
+          meaning: {
+            en: "We had an appointment, but he didn't come.",
+            vi: 'Đã hẹn rồi vậy mà anh ấy không đến.'
+          }
+        },
+        {
+          before: 'よく {練|れん}{習|しゅう}',
+          answer: 'した',
+          after: ' のに、{途|と}{中|ちゅう}で {忘|わす}れました。',
+          distractors: ['して', 'する', 'しないで'],
+          meaning: {
+            en: 'I practiced a lot, but I forgot partway through.',
+            vi: 'Đã luyện tập kỹ vậy mà giữa chừng tôi lại quên.'
+          }
+        },
+        {
+          before: '{冬|ふゆ}',
+          answer: 'な',
+          after: 'のに、{桜|さくら}が {咲|さ}いていますね。',
+          distractors: ['だ', 'の', 'で'],
+          meaning: {
+            en: "It's winter, but the cherry blossoms are out.",
+            vi: 'Đang mùa đông vậy mà hoa anh đào lại nở nhỉ.'
+          }
+        }
+      ],
       highlights: ['の', 'に'],
       title: { en: 'Although ~ (〜のに)', vi: 'Mặc dù ~ (〜のに)' },
       explanation: {

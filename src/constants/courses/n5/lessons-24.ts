@@ -224,6 +224,32 @@ export const n5Lesson24: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{友|とも}{達|だち}が {弁|べん}{当|とう}を ',
+          answer: 'くれました',
+          after: '。',
+          distractors: ['あげました', 'もらいました', 'くれます'],
+          meaning: { en: 'My friend gave me a boxed lunch.', vi: 'Bạn tôi đã cho tôi cơm hộp.' }
+        },
+        {
+          before: '{佐|さ}{藤|とう}さんが {私|わたし}',
+          answer: 'に',
+          after: ' お{菓|か}{子|し}を くれました。',
+          distractors: ['を', 'が', 'で'],
+          meaning: { en: 'Mr. Sato gave me some sweets.', vi: 'Anh Sato đã cho tôi bánh kẹo.' }
+        },
+        {
+          before: '「すてきな セーターですね。」「ええ、{母|はは}が ',
+          answer: 'くれました',
+          after: '。」',
+          distractors: ['あげました', 'もらいました', 'くれます'],
+          meaning: {
+            en: 'What a nice sweater. - Yes, my mother gave it to me.',
+            vi: 'Cái áo len đẹp nhỉ. - Vâng, mẹ tôi đã cho tôi.'
+          }
+        }
+      ],
       highlights: ['に', 'を', 'くれます'],
       title: {
         en: 'Someone gives me (N に N を くれます)',
@@ -257,6 +283,35 @@ export const n5Lesson24: Lesson = {
             en: 'I read a book to my little sister. (doing a favor for someone)',
             vi: 'Tôi đã đọc sách cho em gái nghe. (làm việc tốt cho người khác)'
           }
+        }
+      ],
+      clozes: [
+        {
+          before: '{私|わたし}は {友|とも}{達|だち}に {町|まち}を {案|あん}{内|ない}して ',
+          answer: 'あげました',
+          after: '。',
+          distractors: ['くれました', 'もらいました', 'あげます'],
+          meaning: {
+            en: 'I showed my friend around the town.',
+            vi: 'Tôi đã dẫn bạn tôi đi tham quan thành phố.'
+          }
+        },
+        {
+          before: '{母|はは}の {誕|たん}{生|じょう}{日|び}に ケーキを ',
+          answer: '{作|つく}って',
+          after: ' あげました。',
+          distractors: ['{作|つく}りて', '{作|つく}った', '{作|つく}る'],
+          meaning: {
+            en: "I made a cake for my mother's birthday.",
+            vi: 'Vào sinh nhật mẹ, tôi đã làm bánh cho mẹ.'
+          }
+        },
+        {
+          before: '{私|わたし}は {友|とも}{達|だち}',
+          answer: 'に',
+          after: ' {傘|かさ}を {貸|か}して あげました。',
+          distractors: ['を', 'が', 'で'],
+          meaning: { en: 'I lent my friend an umbrella.', vi: 'Tôi đã cho bạn tôi mượn ô.' }
         }
       ],
       highlights: ['て', 'あげます'],
@@ -293,6 +348,36 @@ export const n5Lesson24: Lesson = {
           meaning: {
             en: 'My friend helped me move house. (I am the subject and receive the help)',
             vi: 'Tôi đã được bạn tôi giúp chuyển nhà. (tôi là chủ ngữ, tôi nhận được sự giúp đỡ)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before:
+            '{私|わたし}は {佐|さ}{藤|とう}さんに {新|あたら}しい {人|ひと}を {紹|しょう}{介|かい}して ',
+          answer: 'もらいました',
+          after: '。',
+          distractors: ['くれました', 'あげました', 'もらいます'],
+          meaning: {
+            en: 'Mr. Sato introduced a new person to me.',
+            vi: 'Tôi được anh Sato giới thiệu người mới.'
+          }
+        },
+        {
+          before: '{佐|さ}{藤|とう}さん',
+          answer: 'に',
+          after: ' {紹|しょう}{介|かい}して もらいました。',
+          distractors: ['が', 'を', 'で'],
+          meaning: { en: 'Mr. Sato introduced me.', vi: 'Tôi được anh Sato giới thiệu.' }
+        },
+        {
+          before: '{全|ぜん}{部|ぶ} {自|じ}{分|ぶん}で できませんから、{友|とも}{達|だち}に ',
+          answer: '{手|て}{伝|つだ}って',
+          after: ' もらいました。',
+          distractors: ['{手|て}{伝|つだ}いて', '{手|て}{伝|つだ}った', '{手|て}{伝|つだ}う'],
+          meaning: {
+            en: "I couldn't do it all by myself, so I had a friend help me.",
+            vi: 'Vì không tự làm hết được nên tôi đã nhờ bạn bè giúp.'
           }
         }
       ],
@@ -341,6 +426,36 @@ export const n5Lesson24: Lesson = {
           meaning: { en: 'My father fixed my bicycle for me.', vi: 'Bố đã sửa xe đạp cho tôi.' }
         }
       ],
+      clozes: [
+        {
+          before: 'おばあちゃんが お{菓|か}{子|し}を {作|つく}って ',
+          answer: 'くれます',
+          after: '。',
+          distractors: ['あげます', 'もらいます', 'くれました'],
+          meaning: { en: 'My grandma makes sweets for me.', vi: 'Bà thường làm bánh kẹo cho tôi.' }
+        },
+        {
+          before: 'ミラーさん',
+          answer: 'が',
+          after: ' {子|こ}どもを {連|つ}れて {行|い}って くれました。',
+          distractors: ['に', 'を', 'で'],
+          meaning: {
+            en: 'Mr. Miller kindly took my child there.',
+            vi: 'Anh Miller đã dẫn con tôi đi giúp.'
+          }
+        },
+        {
+          before:
+            '「だれが {傘|かさ}を {貸|か}して くれましたか。」「{田|た}{中|なか}さんが {貸|か}して ',
+          answer: 'くれました',
+          after: '。」',
+          distractors: ['あげました', 'もらいました', 'くれます'],
+          meaning: {
+            en: 'Who lent you the umbrella? - Mr. Tanaka did.',
+            vi: 'Ai đã cho bạn mượn ô? - Anh Tanaka đã cho tôi mượn.'
+          }
+        }
+      ],
       highlights: ['て', 'くれます'],
       title: {
         en: 'Someone does a favor for me (V-て くれます)',
@@ -375,6 +490,29 @@ export const n5Lesson24: Lesson = {
         {
           ja: 'この {時|と}{計|けい}は {父|ちち}が くれました。',
           meaning: { en: 'My father gave me this watch.', vi: 'Chiếc đồng hồ này là bố tôi tặng.' }
+        }
+      ],
+      clozes: [
+        {
+          before: 'この {写|しゃ}{真|しん}は {兄|あに}',
+          answer: 'が',
+          after: ' {撮|と}りました。',
+          distractors: ['は', 'を', 'に'],
+          meaning: { en: 'My brother took this photo.', vi: 'Bức ảnh này là do anh trai tôi chụp.' }
+        },
+        {
+          before: 'この ケーキは {母|はは}',
+          answer: 'が',
+          after: ' {作|つく}りました。',
+          distractors: ['は', 'を', 'に'],
+          meaning: { en: 'My mother made this cake.', vi: 'Cái bánh này là do mẹ tôi làm.' }
+        },
+        {
+          before: 'この セーターは だれ',
+          answer: 'が',
+          after: ' {作|つく}りましたか。',
+          distractors: ['は', 'を', 'に'],
+          meaning: { en: 'Who made this sweater?', vi: 'Cái áo len này ai đã làm vậy?' }
         }
       ],
       highlights: ['は', 'が'],

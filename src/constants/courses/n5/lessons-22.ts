@@ -288,6 +288,32 @@ export const n5Lesson22: Lesson = {
           meaning: { en: 'I have a 10-year-old daughter.', vi: 'Tôi có một con gái 10 tuổi.' }
         }
       ],
+      clozes: [
+        {
+          before: '{私|わたし}が よく ',
+          answer: '{着|き}る',
+          after: ' コートです。',
+          distractors: ['{着|き}ます', '{着|き}て', '{着|き}るの'],
+          meaning: { en: 'This is the coat I often wear.', vi: 'Đây là cái áo khoác tôi hay mặc.' }
+        },
+        {
+          before: '{家|や}{賃|ちん}が ',
+          answer: '{高|たか}い',
+          after: ' アパートは {借|か}りません。',
+          distractors: ['{高|たか}いな', '{高|たか}いの', '{高|たか}くて'],
+          meaning: {
+            en: "I won't rent an apartment with high rent.",
+            vi: 'Tôi không thuê căn hộ có tiền thuê nhà đắt.'
+          }
+        },
+        {
+          before: '{親|しん}{切|せつ}',
+          answer: 'な',
+          after: ' {人|ひと}が {好|す}きです。',
+          distractors: ['の', 'だ', 'い'],
+          meaning: { en: 'I like kind people.', vi: 'Tôi thích người tốt bụng.' }
+        }
+      ],
       highlights: [],
       title: { en: 'Modifying nouns (普通形＋N)', vi: 'Bổ nghĩa danh từ (普通形＋N)' },
       explanation: {
@@ -339,6 +365,38 @@ export const n5Lesson22: Lesson = {
           meaning: {
             en: 'I read the book my older brother wrote.',
             vi: 'Tôi đã đọc cuốn sách anh trai tôi viết.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{私|わたし}',
+          answer: 'が',
+          after: ' {生|う}まれた {町|まち}は {小|ちい}さいです。',
+          distractors: ['を', 'で', 'は'],
+          meaning: {
+            en: 'The town where I was born is small.',
+            vi: 'Thị trấn nơi tôi sinh ra thì nhỏ.'
+          }
+        },
+        {
+          before: 'ミラーさんが ',
+          answer: '{撮|と}った',
+          after: ' {写|しゃ}{真|しん}を {見|み}ました。',
+          distractors: ['{撮|と}りた', '{撮|と}ったの', '{撮|と}りました'],
+          meaning: {
+            en: 'I saw the photo Mr. Miller took.',
+            vi: 'Tôi đã xem bức ảnh anh Miller chụp.'
+          }
+        },
+        {
+          before: '{和|わ}{室|しつ}',
+          answer: 'の',
+          after: ' ある {部|へ}{屋|や}を {見|み}せて ください。',
+          distractors: ['を', 'で', 'に'],
+          meaning: {
+            en: 'Please show me a place with a Japanese-style room.',
+            vi: 'Cho tôi xem căn phòng có phòng kiểu Nhật.'
           }
         }
       ],
@@ -407,6 +465,38 @@ export const n5Lesson22: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{今|け}{朝|さ}は {朝|あさ}ごはんを {食|た}べる ',
+          answer: '{時|じ}{間|かん}',
+          after: 'が ありませんでした。',
+          distractors: ['{約|やく}{束|そく}', '{用|よう}{事|じ}', 'こと'],
+          meaning: {
+            en: "I didn't have time to eat breakfast this morning.",
+            vi: 'Sáng nay tôi không có thời gian ăn sáng.'
+          }
+        },
+        {
+          before: '{友|とも}{達|だち}と {映|えい}{画|が}を ',
+          answer: '{見|み}る',
+          after: ' {約|やく}{束|そく}を しました。',
+          distractors: ['{見|み}ます', '{見|み}て', '{見|み}た'],
+          meaning: {
+            en: 'I made plans to see a movie with friends.',
+            vi: 'Tôi đã hẹn đi xem phim với bạn bè.'
+          }
+        },
+        {
+          before: '{来|らい}{週|しゅう} {引|ひ}っ{越|こ}しの ',
+          answer: '{用|よう}{事|じ}',
+          after: 'が あります。',
+          distractors: ['{時|じ}{間|かん}', '{約|やく}{束|そく}', 'こと'],
+          meaning: {
+            en: 'Next week I have the move to take care of.',
+            vi: 'Tuần sau tôi có việc chuyển nhà.'
+          }
+        }
+      ],
       highlights: ['時間', '約束', '用事'],
       title: {
         en: 'Time, promises, and errands (V＋時間/約束/用事)',
@@ -465,6 +555,32 @@ export const n5Lesson22: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{会|かい}{社|しゃ}へ {行|い}く とき スーツを ',
+          answer: '{着|き}ます',
+          after: '。',
+          distractors: ['はきます', 'かぶります', 'かけます'],
+          meaning: { en: 'I wear a suit when I go to work.', vi: 'Khi đi làm, tôi mặc com lê.' }
+        },
+        {
+          before: '{靴|くつ}も ',
+          answer: 'はきます',
+          after: '。',
+          distractors: ['{着|き}ます', 'かぶります', 'かけます'],
+          meaning: { en: 'I put on shoes too.', vi: 'Tôi cũng đi giày.' }
+        },
+        {
+          before: '{帽|ぼう}{子|し}を かぶって、{眼|め}{鏡|がね}を ',
+          answer: 'かけて',
+          after: ' {散|さん}{歩|ぽ}します。',
+          distractors: ['{着|き}て', 'はいて', 'かぶって'],
+          meaning: {
+            en: 'I put on a hat and glasses and go for a walk.',
+            vi: 'Tôi đội mũ, đeo kính rồi đi dạo.'
+          }
+        }
+      ],
       highlights: ['を', '着ます', 'はきます', 'かぶります', 'かけます'],
       title: {
         en: 'Wearing clothes (N を 着/はく/かぶる/かける)',
@@ -507,6 +623,38 @@ export const n5Lesson22: Lesson = {
           meaning: {
             en: 'Yes, let\'s. (answer to "Shall we head home?")',
             vi: 'Vâng, làm vậy đi. (trả lời câu "Chúng ta về thôi nhỉ?")'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'そろそろ {帰|かえ}り',
+          answer: 'ましょうか',
+          after: '。',
+          distractors: ['ましょう', 'ますか', 'ました'],
+          meaning: {
+            en: 'Shall we head home? (asking the listener)',
+            vi: 'Chúng ta về thôi nhỉ? (hỏi ý người nghe)'
+          }
+        },
+        {
+          before: '「そろそろ {帰|かえ}りましょうか。」「ええ、',
+          answer: 'そうしましょう',
+          after: '。」',
+          distractors: ['そうしましょうか', 'そうです', 'そうしません'],
+          meaning: {
+            en: "Shall we head home? - Yes, let's.",
+            vi: 'Chúng ta về thôi nhỉ? - Ừ, về thôi.'
+          }
+        },
+        {
+          before: '{駅|えき}まで タクシーで {行|い}き',
+          answer: 'ましょうか',
+          after: '。',
+          distractors: ['ますか', 'ました', 'ません'],
+          meaning: {
+            en: 'Shall we take a taxi to the station? (asking the listener)',
+            vi: 'Chúng ta đi taxi đến ga nhé? (hỏi ý người nghe)'
           }
         }
       ],

@@ -313,6 +313,38 @@ export const n5Lesson20: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{僕|ぼく}は サラリーマン',
+          answer: 'だ',
+          after: '。',
+          distractors: ['です', 'な', 'だった'],
+          meaning: {
+            en: 'I am a salaryman. (casual)',
+            vi: 'Tôi là nhân viên công ty. (nói thân mật)'
+          }
+        },
+        {
+          before: '「{今|こん}{晩|ばん} {暇|ひま}？」「うん、',
+          answer: '{暇|ひま}だ',
+          after: 'よ。」',
+          distractors: ['{暇|ひま}い', '{暇|ひま}な', '{暇|ひま}だった'],
+          meaning: {
+            en: 'Free tonight? - Yeah, I am. (casual)',
+            vi: 'Tối nay rảnh không? - Ừ, rảnh. (nói thân mật)'
+          }
+        },
+        {
+          before: '「その {本|ほん}、おもしろい？」「ううん、あまり ',
+          answer: 'おもしろくない',
+          after: '。」',
+          distractors: ['おもしろくないだ', 'おもしろいじゃない', 'おもしろくなかった'],
+          meaning: {
+            en: 'Is that book interesting? - No, not really. (casual)',
+            vi: 'Cuốn sách đó hay không? - Không, không hay lắm. (nói thân mật)'
+          }
+        }
+      ],
       highlights: ['plain'],
       title: { en: 'Plain (casual) forms', vi: 'Thể thân mật' },
 
@@ -512,6 +544,35 @@ export const n5Lesson20: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'お{茶|ちゃ} ',
+          answer: '{飲|の}む',
+          after: '？',
+          distractors: ['{飲|の}みる', '{飲|の}みます', '{飲|の}んだ'],
+          meaning: { en: 'Want some tea? (casual)', vi: 'Uống trà không? (nói thân mật)' }
+        },
+        {
+          before: 'あした {京|きょう}{都|と} ',
+          answer: '{行|い}かない',
+          after: '？',
+          distractors: ['{行|い}きない', '{行|い}かなかった', '{行|い}きません'],
+          meaning: {
+            en: 'Want to go to Kyoto tomorrow? (an invitation, casual)',
+            vi: 'Mai đi đến Kyoto không? (rủ, nói thân mật)'
+          }
+        },
+        {
+          before: 'そこに はさみ ',
+          answer: 'ある',
+          after: '？',
+          distractors: ['いる', 'あった', 'あります'],
+          meaning: {
+            en: 'Are there scissors there? (casual)',
+            vi: 'Ở đó có cái kéo không? (nói thân mật)'
+          }
+        }
+      ],
       highlights: ['omit'],
       title: { en: 'Dropping particles', vi: 'Lược trợ từ' },
       explanation: {
@@ -563,6 +624,35 @@ export const n5Lesson20: Lesson = {
           meaning: {
             en: 'This room is small, but bright. (casual)',
             vi: 'Phòng này chật nhưng sáng sủa. (nói thân mật)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: 'ちょっと {辛|から}い',
+          answer: 'けど',
+          after: '、おいしい。',
+          distractors: ['から', 'だけど', 'と'],
+          meaning: {
+            en: "It's a bit spicy, but good. (casual)",
+            vi: 'Hơi cay nhưng ngon. (nói thân mật)'
+          }
+        },
+        {
+          before: '{忙|いそが}しい',
+          answer: 'けど',
+          after: '、{楽|たの}しい。',
+          distractors: ['から', 'だけど', 'と'],
+          meaning: { en: "I'm busy, but it's fun. (casual)", vi: 'Bận nhưng vui. (nói thân mật)' }
+        },
+        {
+          before: '{日|にち}{曜|よう}{日|び}',
+          answer: 'だけど',
+          after: '、{仕|し}{事|ごと}が ある。',
+          distractors: ['けど', 'なけど', 'から'],
+          meaning: {
+            en: "It's Sunday, but I have work. (casual)",
+            vi: 'Chủ nhật nhưng tôi vẫn có việc phải làm. (nói thân mật)'
           }
         }
       ],
@@ -648,6 +738,35 @@ export const n5Lesson20: Lesson = {
         ],
         highlights: ['てる', 'てない']
       },
+      clozes: [
+        {
+          before: '{雨|あめ}、',
+          answer: '{降|ふ}ってる',
+          after: '。',
+          distractors: ['{降|ふ}りてる', '{降|ふ}ってない', '{降|ふ}る'],
+          meaning: { en: "It's raining. (casual)", vi: 'Trời đang mưa. (nói thân mật)' }
+        },
+        {
+          before: '「{辞|じ}{書|しょ}、{持|も}ってる？」「ううん、',
+          answer: '{持|も}ってない',
+          after: '。」',
+          distractors: ['{持|も}ってる', '{持|も}ちてない', '{持|も}ってないる'],
+          meaning: {
+            en: "Got a dictionary? - No, I don't. (casual)",
+            vi: 'Có mang từ điển không? - Không, không có. (nói thân mật)'
+          }
+        },
+        {
+          before: '「{今|いま} {何|なに} してる？」「テレビ ',
+          answer: '{見|み}てる',
+          after: '。」',
+          distractors: ['{見|み}る', '{見|み}ってる', '{見|み}てない'],
+          meaning: {
+            en: 'What are you doing now? - Watching TV. (casual)',
+            vi: 'Đang làm gì đó? - Đang xem tivi. (nói thân mật)'
+          }
+        }
+      ],
       highlights: ['てる', 'てない'],
       title: { en: 'Dropping い in V-ている', vi: 'Lược い trong V-ている' },
       explanation: {

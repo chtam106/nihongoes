@@ -300,6 +300,38 @@ export const n4Lesson31: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '「ちょっと {休|やす}まない？」「うん、',
+          answer: '{休|やす}もう',
+          after: '。」',
+          distractors: ['{休|やす}みよう', '{休|やす}むよう', '{休|やす}ろう'],
+          meaning: {
+            en: "Shall we take a break? - Yeah, let's. (casual)",
+            vi: 'Nghỉ một chút nhé? - Ừ, nghỉ thôi. (nói thân mật)'
+          }
+        },
+        {
+          before: '{重|おも}そうだね。',
+          answer: '{手|て}{伝|つだ}おう',
+          after: 'か。',
+          distractors: ['{手|て}{伝|つだ}よう', '{手|て}{伝|つだ}いよう', '{手|て}{伝|つだ}うよう'],
+          meaning: {
+            en: 'That looks heavy. Shall I help? (casual)',
+            vi: 'Trông nặng nhỉ. Để mình giúp nhé? (nói thân mật)'
+          }
+        },
+        {
+          before: 'あした {一|いっ}{緒|しょ}に {映|えい}{画|が}を ',
+          answer: '{見|み}よう',
+          after: '。',
+          distractors: ['{見|み}ろう', '{見|み}おう', '{見|み}るよう'],
+          meaning: {
+            en: "Let's see a movie together tomorrow. (casual)",
+            vi: 'Mai cùng đi xem phim đi. (nói thân mật)'
+          }
+        }
+      ],
       highlights: ['よう', 'おう'],
       title: { en: 'Volitional form', vi: 'Thể ý định' },
       explanation: {
@@ -348,6 +380,38 @@ export const n4Lesson31: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{週|しゅう}{末|まつ}は {海|うみ}へ ',
+          answer: '{行|い}こう',
+          after: 'と {思|おも}っています。',
+          distractors: ['{行|い}きよう', '{行|い}くよう', '{行|い}こ'],
+          meaning: {
+            en: "I'm thinking of going to the sea this weekend.",
+            vi: 'Cuối tuần tôi định đi biển.'
+          }
+        },
+        {
+          before: '{来|らい}{年|ねん} {大|だい}{学|がく}{院|いん}の {試|し}{験|けん}を ',
+          answer: '{受|う}けよう',
+          after: 'と {思|おも}っています。',
+          distractors: ['{受|う}けろう', '{受|う}こう', '{受|う}けおう'],
+          meaning: {
+            en: "I'm thinking of taking the graduate school exam next year.",
+            vi: 'Năm sau tôi định thi vào cao học.'
+          }
+        },
+        {
+          before: '{結|けっ}{婚|こん}{式|しき}は {教|きょう}{会|かい}で しようと ',
+          answer: '{思|おも}っています',
+          after: '。',
+          distractors: ['{思|おも}います', '{思|おも}いましょう', '{思|おも}っていません'],
+          meaning: {
+            en: "I'm planning to have the wedding at a church. (a plan held for a while)",
+            vi: 'Tôi định tổ chức lễ cưới ở nhà thờ. (ý định đã có từ trước)'
+          }
+        }
+      ],
       highlights: ['と', '思'],
       title: { en: 'Ongoing intention (〜と思っています)', vi: 'Ý định đã có (〜と思っています)' },
       explanation: {
@@ -380,6 +444,35 @@ export const n4Lesson31: Lesson = {
           meaning: {
             en: 'I intend to buy a car next year. (my own intention)',
             vi: 'Năm sau tôi định mua ô tô. (ý định của bản thân)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{国|くに}へ {帰|かえ}っても、{日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}を ',
+          answer: '{続|つづ}ける',
+          after: ' つもりです。',
+          distractors: ['{続|つづ}けます', '{続|つづ}けて', '{続|つづ}けよう'],
+          meaning: {
+            en: 'Even after I go home, I intend to keep studying Japanese.',
+            vi: 'Dù về nước, tôi vẫn định tiếp tục học tiếng Nhật.'
+          }
+        },
+        {
+          before: 'もう たばこは ',
+          answer: '{吸|す}わない',
+          after: ' つもりです。',
+          distractors: ['{吸|す}いない', '{吸|す}わなく', '{吸|す}わないで'],
+          meaning: { en: 'I intend not to smoke anymore.', vi: 'Tôi định không hút thuốc nữa.' }
+        },
+        {
+          before: '{連|れん}{休|きゅう}は どこへも {行|い}かない',
+          answer: 'つもり',
+          after: 'です。',
+          distractors: ['ところ', 'こと', 'ため'],
+          meaning: {
+            en: 'I intend not to go anywhere during the long weekend. (my own intention)',
+            vi: 'Kỳ nghỉ dài tôi định không đi đâu cả. (ý định của bản thân)'
           }
         }
       ],
@@ -418,6 +511,38 @@ export const n4Lesson31: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '7{月|がつ}の {終|お}わりに ドイツへ {出|しゅっ}{張|ちょう}する ',
+          answer: '{予|よ}{定|てい}',
+          after: 'です。',
+          distractors: ['つもり', 'こと', 'ため'],
+          meaning: {
+            en: "I'm scheduled to go on a business trip to Germany at the end of July. (a fixed schedule)",
+            vi: 'Cuối tháng 7 tôi có lịch đi công tác ở Đức. (việc đã lên lịch)'
+          }
+        },
+        {
+          before: '{会|かい}{議|ぎ}は 3{時|じ}に {終|お}わる ',
+          answer: '{予|よ}{定|てい}',
+          after: 'です。',
+          distractors: ['つもり', 'こと', 'もの'],
+          meaning: {
+            en: 'The meeting is scheduled to end at three.',
+            vi: 'Cuộc họp dự kiến kết thúc lúc 3 giờ.'
+          }
+        },
+        {
+          before: '{来|らい}{週|しゅう}は {出|しゅっ}{張|ちょう}',
+          answer: 'の',
+          after: ' {予|よ}{定|てい}です。',
+          distractors: ['な', 'に', 'する'],
+          meaning: {
+            en: 'I have a business trip scheduled next week.',
+            vi: 'Tuần sau tôi có lịch đi công tác.'
+          }
+        }
+      ],
       highlights: ['予', '定'],
       title: { en: 'Schedule (予定です)', vi: 'Kế hoạch (予定です)' },
       explanation: {
@@ -441,6 +566,38 @@ export const n4Lesson31: Lesson = {
         {
           ja: '{宿|しゅく}{題|だい}は まだ して いません。',
           meaning: { en: "I haven't done my homework yet.", vi: 'Tôi vẫn chưa làm bài tập.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '「レポートは もう {書|か}きましたか。」「いいえ、まだ ',
+          answer: '{書|か}いて いません',
+          after: '。」',
+          distractors: ['{書|か}きませんでした', '{書|か}きました', '{書|か}いて います'],
+          meaning: {
+            en: 'Have you written the report yet? - No, not yet.',
+            vi: 'Bạn đã viết báo cáo chưa? - Chưa, tôi chưa viết.'
+          }
+        },
+        {
+          before: '「{銀|ぎん}{行|こう}は もう {開|あ}きましたか。」「いいえ、まだ ',
+          answer: '{開|あ}いて いません',
+          after: '。」',
+          distractors: ['{開|あ}きませんでした', '{開|あ}けて いません', '{開|あ}きません'],
+          meaning: {
+            en: 'Has the bank opened yet? - No, not yet.',
+            vi: 'Ngân hàng mở cửa chưa? - Chưa, vẫn chưa mở.'
+          }
+        },
+        {
+          before: '',
+          answer: 'まだ',
+          after: ' {展|てん}{覧|らん}{会|かい}の {申|もう}し{込|こ}みを して いません。',
+          distractors: ['もう', 'また', 'ずっと'],
+          meaning: {
+            en: "I haven't applied for the exhibition yet.",
+            vi: 'Tôi vẫn chưa đăng ký tham gia triển lãm.'
+          }
         }
       ],
       highlights: ['まだ', 'て', 'い', 'ません'],
@@ -476,6 +633,38 @@ export const n4Lesson31: Lesson = {
           meaning: {
             en: "I'll take a trip at the end of the summer holidays.",
             vi: 'Tôi sẽ đi du lịch vào cuối kỳ nghỉ hè.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '',
+          answer: '{帰|かえ}り',
+          after: 'の {新|しん}{幹|かん}{線|せん}は どこから {乗|の}りますか。',
+          distractors: ['{帰|かえ}る', '{帰|かえ}って', '{帰|かえ}った'],
+          meaning: {
+            en: 'Where do you board the Shinkansen for the way back?',
+            vi: 'Chuyến Shinkansen lúc về thì lên tàu ở đâu?'
+          }
+        },
+        {
+          before: '{子|こ}どもの とき、{遊|あそ}び',
+          answer: 'の',
+          after: ' {時|じ}{間|かん}が たくさん ありました。',
+          distractors: ['な', 'が', 'を'],
+          meaning: {
+            en: 'When I was a child, I had a lot of time to play.',
+            vi: 'Hồi nhỏ tôi có nhiều thời gian chơi.'
+          }
+        },
+        {
+          before: '',
+          answer: '{休|やす}み',
+          after: 'の {日|ひ}は {温|おん}{泉|せん}に {行|い}きます。',
+          distractors: ['{休|やす}む', '{休|やす}んで', '{休|やす}んだ'],
+          meaning: {
+            en: 'On my days off I go to hot springs.',
+            vi: 'Ngày nghỉ tôi đi đến suối nước nóng.'
           }
         }
       ],

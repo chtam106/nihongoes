@@ -308,6 +308,29 @@ export const n4Lesson37: Lesson = {
           meaning: { en: 'I was praised by my teacher.', vi: 'Tôi được thầy giáo khen.' }
         }
       ],
+      clozes: [
+        {
+          before: '{母|はは}に {買|か}い{物|もの}を ',
+          answer: '{頼|たの}まれました',
+          after: '。',
+          distractors: ['{頼|たの}みました', '{頼|たの}められました', '{頼|たの}ませました'],
+          meaning: { en: 'My mother asked me to do the shopping.', vi: 'Tôi bị mẹ nhờ đi mua đồ.' }
+        },
+        {
+          before: '{部|ぶ}{長|ちょう}',
+          answer: 'に',
+          after: ' {呼|よ}ばれました。',
+          distractors: ['が', 'を', 'で'],
+          meaning: { en: 'I was called by the department manager.', vi: 'Tôi bị trưởng phòng gọi.' }
+        },
+        {
+          before: '{先|せん}{生|せい}に ',
+          answer: '{叱|しか}られました',
+          after: '。',
+          distractors: ['{叱|しか}りました', '{叱|しか}れました', '{叱|しか}らせました'],
+          meaning: { en: 'I was scolded by the teacher.', vi: 'Tôi bị thầy mắng.' }
+        }
+      ],
       highlights: ['に', 'が'],
       title: { en: 'Passive with a person agent (に)', vi: 'Bị động với tác nhân người (に)' },
       explanation: {
@@ -331,6 +354,35 @@ export const n4Lesson37: Lesson = {
       flashcardSentences: [
         {
           ja: '{電|でん}{車|しゃ}の {中|なか}で {足|あし}を {踏|ふ}まれました。',
+          meaning: {
+            en: 'Someone stepped on my foot on the train.',
+            vi: 'Tôi bị giẫm vào chân trên tàu điện.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{弟|おとうと}に パソコンを ',
+          answer: '{壊|こわ}されました',
+          after: '。',
+          distractors: ['{壊|こわ}れました', '{壊|こわ}しました', '{壊|こわ}られました'],
+          meaning: {
+            en: 'My younger brother broke my computer.',
+            vi: 'Tôi bị em trai làm hỏng máy tính.'
+          }
+        },
+        {
+          before: '{犬|いぬ}に {手|て}',
+          answer: 'を',
+          after: ' {踏|ふ}まれました。',
+          distractors: ['が', 'に', 'で'],
+          meaning: { en: 'A dog stepped on my hand.', vi: 'Tôi bị con chó giẫm vào tay.' }
+        },
+        {
+          before: '{電|でん}{車|しゃ}の {中|なか}で {足|あし}を ',
+          answer: '{踏|ふ}まれました',
+          after: '。',
+          distractors: ['{踏|ふ}みました', '{踏|ふ}めました', '{踏|ふ}ませました'],
           meaning: {
             en: 'Someone stepped on my foot on the train.',
             vi: 'Tôi bị giẫm vào chân trên tàu điện.'
@@ -368,6 +420,38 @@ export const n4Lesson37: Lesson = {
           meaning: {
             en: 'The Olympics were held in Tokyo.',
             vi: 'Thế vận hội đã được tổ chức ở Tokyo.'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{世|せ}{界|かい}{子|こ}ども{会|かい}{議|ぎ}が {広|ひろ}{島|しま}で ',
+          answer: '{開|ひら}かれます',
+          after: '。',
+          distractors: ['{開|ひら}きます', '{開|ひら}けます', '{開|ひら}かせます'],
+          meaning: {
+            en: "The World Children's Conference will be held in Hiroshima.",
+            vi: 'Hội nghị trẻ em thế giới sẽ được tổ chức ở Hiroshima.'
+          }
+        },
+        {
+          before: 'この お{寺|てら}は 600{年|ねん}{前|まえ}に ',
+          answer: '{建|た}てられました',
+          after: '。',
+          distractors: ['{建|た}ちました', '{建|た}てました', '{建|た}たれました'],
+          meaning: {
+            en: 'This temple was built 600 years ago.',
+            vi: 'Ngôi chùa này được xây cách đây 600 năm.'
+          }
+        },
+        {
+          before: 'この {車|くるま}は {世|せ}{界|かい}{中|じゅう}',
+          answer: 'に',
+          after: ' {輸|ゆ}{出|しゅつ}されて います。',
+          distractors: ['を', 'が', 'で'],
+          meaning: {
+            en: 'This car is exported all over the world.',
+            vi: 'Chiếc xe này được xuất khẩu đi khắp thế giới.'
           }
         }
       ],
@@ -410,6 +494,38 @@ export const n4Lesson37: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'ビールは {麦|むぎ}',
+          answer: 'から',
+          after: ' {作|つく}ります。',
+          distractors: ['で', 'に', 'を'],
+          meaning: {
+            en: 'Beer is made from barley. (the material is transformed)',
+            vi: 'Bia được làm từ lúa mạch. (nguyên liệu biến đổi, nhìn không ra)'
+          }
+        },
+        {
+          before: 'この {机|つくえ}は {木|き}',
+          answer: 'で',
+          after: ' {作|つく}りました。',
+          distractors: ['から', 'に', 'を'],
+          meaning: {
+            en: 'This desk is made of wood. (the material is visible)',
+            vi: 'Cái bàn này được làm bằng gỗ. (nhìn ra chất liệu)'
+          }
+        },
+        {
+          before: 'お{酒|さけ}は {米|こめ}',
+          answer: 'から',
+          after: ' {作|つく}られます。',
+          distractors: ['で', 'に', 'を'],
+          meaning: {
+            en: 'Sake is made from rice. (the material is transformed)',
+            vi: 'Rượu sake được làm từ gạo. (nguyên liệu biến đổi, nhìn không ra)'
+          }
+        }
+      ],
       highlights: ['から', 'で', '作'],
       title: { en: 'Materials: から and で', vi: 'Nguyên liệu: から và で' },
       explanation: {
@@ -437,6 +553,32 @@ export const n4Lesson37: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{箱|はこ}の {中|なか}',
+          answer: 'に',
+          after: ' {何|なに}が {入|はい}っていますか。',
+          distractors: ['で', 'を', 'へ'],
+          meaning: { en: "What's inside the box?", vi: 'Trong hộp có gì vậy?' }
+        },
+        {
+          before: '{眼|め}{鏡|がね}は {机|つくえ}',
+          answer: 'の',
+          after: ' {上|うえ}に ありますよ。',
+          distractors: ['に', 'で', 'が'],
+          meaning: { en: 'Your glasses are on the desk.', vi: 'Kính ở trên bàn đấy.' }
+        },
+        {
+          before: '{駅|えき}の {前|まえ}',
+          answer: 'で',
+          after: ' {友|とも}{達|だち}を {待|ま}ちます。',
+          distractors: ['に', 'を', 'へ'],
+          meaning: {
+            en: 'I wait for my friends in front of the station.',
+            vi: 'Tôi đợi bạn bè ở trước ga.'
+          }
+        }
+      ],
       highlights: ['中', '外', '上', '下', '前', '後', '右', '左'],
       title: { en: 'Location particles', vi: 'Trợ từ vị trí' },
       explanation: {

@@ -289,6 +289,38 @@ export const n4Lesson49: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: '{部|ぶ}{長|ちょう}の {奥|おく}{様|さま}も ごいっしょに ゴルフに ',
+          answer: '{行|い}かれます',
+          after: '。',
+          distractors: ['{行|い}けます', '{行|い}かせます', '{行|い}かられます'],
+          meaning: {
+            en: "The manager's wife will also go golfing with us. (honorific)",
+            vi: 'Phu nhân của trưởng phòng cũng sẽ đi chơi golf cùng. (kính ngữ)'
+          }
+        },
+        {
+          before: '{社|しゃ}{長|ちょう}は {毎|まい}{朝|あさ} {新|しん}{聞|ぶん}を ',
+          answer: '{読|よ}まれます',
+          after: '。',
+          distractors: ['{読|よ}めます', '{読|よ}ませます', '{読|よ}みられます'],
+          meaning: {
+            en: 'The president reads the newspaper every morning. (honorific)',
+            vi: 'Sáng nào giám đốc cũng đọc báo. (kính ngữ)'
+          }
+        },
+        {
+          before: '{先|せん}{生|せい}は いつ {日|に}{本|ほん}へ ',
+          answer: '{戻|もど}られますか',
+          after: '。',
+          distractors: ['{戻|もど}れますか', '{戻|もど}らせますか', '{戻|もど}りられますか'],
+          meaning: {
+            en: 'When will you be returning to Japan, Professor? (honorific)',
+            vi: 'Khi nào thầy quay lại Nhật ạ? (kính ngữ)'
+          }
+        }
+      ],
       highlights: ['られ'],
       title: { en: 'Passive as honorific (sonkeigo)', vi: 'Thể bị động làm kính ngữ' },
       explanation: {
@@ -318,6 +350,38 @@ export const n4Lesson49: Lesson = {
           meaning: {
             en: 'What time will the teacher be back? (honorific, more formal)',
             vi: 'Mấy giờ thầy sẽ quay lại ạ? (kính ngữ, trang trọng hơn)'
+          }
+        }
+      ],
+      clozes: [
+        {
+          before: '{社|しゃ}{長|ちょう}は もう お{帰|かえ}り',
+          answer: 'に',
+          after: ' なりました。',
+          distractors: ['が', 'を', 'で'],
+          meaning: {
+            en: 'The president has already gone home. (honorific)',
+            vi: 'Giám đốc đã về rồi ạ. (kính ngữ)'
+          }
+        },
+        {
+          before: '{先|せん}{生|せい}は この {本|ほん}を お',
+          answer: '{読|よ}み',
+          after: 'に なりましたか。',
+          distractors: ['{読|よ}む', '{読|よ}んで', '{読|よ}め'],
+          meaning: {
+            en: 'Have you read this book, Professor? (honorific)',
+            vi: 'Thầy đã đọc cuốn sách này chưa ạ? (kính ngữ)'
+          }
+        },
+        {
+          before: '{部|ぶ}{長|ちょう}は もう お{出|で}かけに ',
+          answer: 'なりました',
+          after: '。',
+          distractors: ['しました', 'いたしました', 'ありました'],
+          meaning: {
+            en: 'The manager has already gone out. (honorific)',
+            vi: 'Trưởng phòng đã ra ngoài rồi ạ. (kính ngữ)'
           }
         }
       ],
@@ -361,6 +425,35 @@ export const n4Lesson49: Lesson = {
           meaning: { en: 'Please help yourself. (honorific)', vi: 'Xin mời dùng bữa. (kính ngữ)' }
         }
       ],
+      clozes: [
+        {
+          before: 'ワット{先|せん}{生|せい}は {研|けん}{究|きゅう}{室|しつ}に ',
+          answer: 'いらっしゃいます',
+          after: '。',
+          distractors: ['おります', 'まいります', 'ございます'],
+          meaning: {
+            en: 'Professor Watt is in the research room. (honorific)',
+            vi: 'Thầy Watt đang ở phòng nghiên cứu. (kính ngữ)'
+          }
+        },
+        {
+          before: 'どうぞ ',
+          answer: '{召|め}し{上|あ}がって',
+          after: ' ください。',
+          distractors: ['いただいて', '{申|もう}し{上|あ}げて', '{差|さ}し{上|あ}げて'],
+          meaning: { en: 'Please help yourself. (honorific)', vi: 'Xin mời dùng ạ. (kính ngữ)' }
+        },
+        {
+          before: 'お{名|な}{前|まえ}は {何|なん}と ',
+          answer: 'おっしゃいますか',
+          after: '。',
+          distractors: ['{申|もう}しますか', '{申|もう}し{上|あ}げますか', 'いたしますか'],
+          meaning: {
+            en: 'May I ask your name? (honorific)',
+            vi: 'Quý danh của anh/chị là gì ạ? (kính ngữ)'
+          }
+        }
+      ],
       highlights: ['いらっしゃ', '召し上が', 'おっしゃ', 'なさ', 'ご覧', 'ご存じ'],
       title: { en: 'Special honorific verbs', vi: 'Động từ kính ngữ đặc biệt' },
       explanation: {
@@ -394,6 +487,35 @@ export const n4Lesson49: Lesson = {
           }
         }
       ],
+      clozes: [
+        {
+          before: 'こちらで {少|しょう}{々|しょう} お',
+          answer: '{待|ま}ち',
+          after: ' ください。',
+          distractors: ['{待|ま}って', '{待|ま}つ', '{待|ま}た'],
+          meaning: {
+            en: 'Please wait here a moment.',
+            vi: 'Xin quý khách vui lòng đợi ở đây một chút.'
+          }
+        },
+        {
+          before: '{忘|わす}れ{物|もの}に ',
+          answer: 'ご',
+          after: '{注|ちゅう}{意|い} ください。',
+          distractors: ['お', 'ごく', 'おご'],
+          meaning: {
+            en: 'Please be careful not to leave anything behind.',
+            vi: 'Xin quý khách chú ý đừng để quên đồ.'
+          }
+        },
+        {
+          before: 'どうぞ お',
+          answer: '{入|はい}り',
+          after: ' ください。',
+          distractors: ['{入|はい}って', '{入|はい}る', '{入|はい}れ'],
+          meaning: { en: 'Please come in.', vi: 'Xin mời vào.' }
+        }
+      ],
       highlights: ['ください'],
       title: { en: 'Polite requests (お/ご 〜 ください)', vi: 'Nhờ lịch sự (お/ご 〜 ください)' },
       explanation: {
@@ -418,6 +540,32 @@ export const n4Lesson49: Lesson = {
         {
           ja: 'お{子|こ}さんは お{元|げん}{気|き}ですか。',
           meaning: { en: 'How are your children?', vi: 'Các cháu nhà anh có khỏe không?' }
+        }
+      ],
+      clozes: [
+        {
+          before: '',
+          answer: 'ご',
+          after: '{両|りょう}{親|しん}は お{元|げん}{気|き}ですか。',
+          distractors: ['お', 'おご', 'おん'],
+          meaning: { en: 'Are your parents well?', vi: 'Bố mẹ anh/chị có khỏe không ạ?' }
+        },
+        {
+          before: 'お{名|な}{前|まえ}と ',
+          answer: 'ご',
+          after: '{住|じゅう}{所|しょ}を {書|か}いて ください。',
+          distractors: ['お', 'おご', 'おん'],
+          meaning: {
+            en: 'Please write your name and address.',
+            vi: 'Xin hãy viết họ tên và địa chỉ.'
+          }
+        },
+        {
+          before: '',
+          answer: 'お',
+          after: '{国|くに}は どちらですか。',
+          distractors: ['ご', 'おご', 'おん'],
+          meaning: { en: 'Where are you from?', vi: 'Anh/chị đến từ nước nào ạ?' }
         }
       ],
       highlights: ['お', 'ご'],

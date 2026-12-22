@@ -382,6 +382,29 @@ export const n4Lesson33: Lesson = {
           meaning: { en: 'Go for it! (casual)', vi: 'Cố lên! (nói thân mật)' }
         }
       ],
+      clozes: [
+        {
+          before: '{危|あぶ}ない！ ',
+          answer: '{逃|に}げろ',
+          after: '！',
+          distractors: ['{逃|に}げれ', '{逃|に}げよう', '{逃|に}げな'],
+          meaning: { en: 'Danger! Run!', vi: 'Nguy hiểm! Chạy đi!' }
+        },
+        {
+          before: 'エレベーターを ',
+          answer: '{使|つか}うな',
+          after: '。',
+          distractors: ['{使|つか}え', '{使|つか}わな', '{使|つか}いな'],
+          meaning: { en: "Don't use the elevator.", vi: 'Không được dùng thang máy.' }
+        },
+        {
+          before: '{頑|がん}{張|ば}',
+          answer: 'れ',
+          after: '！',
+          distractors: ['ろ', 'る', 'な'],
+          meaning: { en: 'Hang in there!', vi: 'Cố lên!' }
+        }
+      ],
       highlights: ['ろ', 'な'],
       title: { en: 'Imperative and prohibitive forms', vi: 'Thể mệnh lệnh và cấm chỉ' },
       explanation: {
@@ -416,6 +439,35 @@ export const n4Lesson33: Lesson = {
           meaning: { en: 'Get up, quickly.', vi: 'Dậy mau đi con.' }
         }
       ],
+      clozes: [
+        {
+          before: '{早|はや}く {勉|べん}{強|きょう}',
+          answer: 'しなさい',
+          after: '。',
+          distractors: ['しろなさい', 'するなさい', 'してなさい'],
+          meaning: {
+            en: 'Study, now! (a parent to a child)',
+            vi: 'Mau học bài đi! (cha mẹ nói với con)'
+          }
+        },
+        {
+          before: '{早|はや}く {寝|ね}',
+          answer: 'なさい',
+          after: '。',
+          distractors: ['ろ', 'るな', 'ましょう'],
+          meaning: {
+            en: 'Go to bed early. (a mild order, parent to child)',
+            vi: 'Đi ngủ sớm đi con. (mệnh lệnh nhẹ, cha mẹ nói với con)'
+          }
+        },
+        {
+          before: '{野|や}{菜|さい}も ',
+          answer: '{食|た}べ',
+          after: 'なさい。',
+          distractors: ['{食|た}べる', '{食|た}べて', '{食|た}べろ'],
+          meaning: { en: 'Eat your vegetables too.', vi: 'Ăn cả rau nữa đi con.' }
+        }
+      ],
       highlights: ['なさい'],
       title: { en: 'Soft command (〜なさい)', vi: 'Mệnh lệnh nhẹ (〜なさい)' },
       explanation: {
@@ -443,6 +495,32 @@ export const n4Lesson33: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'あそこに 「{止|と}まれ」',
+          answer: 'と',
+          after: ' {書|か}いて あります。',
+          distractors: ['を', 'が', 'に'],
+          meaning: { en: 'It says "Stop" over there.', vi: 'Ở đằng kia có ghi "Dừng lại".' }
+        },
+        {
+          before: 'あの {漢|かん}{字|じ}は ',
+          answer: '{何|なん}',
+          after: 'と {読|よ}むんですか。',
+          distractors: ['どう', '{何|なに}を', 'どこ'],
+          meaning: { en: 'How do you read that kanji?', vi: 'Chữ Hán kia đọc là gì vậy?' }
+        },
+        {
+          before: '{入|い}り{口|ぐち}に 「{禁|きん}{煙|えん}」と {書|か}いて ',
+          answer: 'あります',
+          after: '。',
+          distractors: ['います', 'おきます', 'しまいます'],
+          meaning: {
+            en: 'At the entrance it says "No smoking".',
+            vi: 'Ở lối vào có ghi "Cấm hút thuốc".'
+          }
+        }
+      ],
       highlights: ['と', '書', '読'],
       title: {
         en: 'How it is written/read (〜と書いてあります)',
@@ -492,6 +570,35 @@ export const n4Lesson33: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '「{立|たち}{入|いり}{禁|きん}{止|し}」は {入|はい}るな ',
+          answer: 'という',
+          after: ' {意|い}{味|み}です。',
+          distractors: ['と', 'との', 'の'],
+          meaning: {
+            en: '"Tachiiri kinshi" means do not enter.',
+            vi: '"Tachiiri kinshi" có nghĩa là không được vào.'
+          }
+        },
+        {
+          before: 'この マークは ',
+          answer: 'どういう',
+          after: ' {意|い}{味|み}ですか。',
+          distractors: ['どう', 'どの', 'どうして'],
+          meaning: { en: 'What does this mark mean?', vi: 'Ký hiệu này có nghĩa là gì?' }
+        },
+        {
+          before: '「{使|し}{用|よう}{中|ちゅう}」は いま {使|つか}って いる という ',
+          answer: '{意|い}{味|み}',
+          after: 'です。',
+          distractors: ['こと', 'もの', 'よう'],
+          meaning: {
+            en: '"Shiyouchuu" means it is in use now.',
+            vi: '"Shiyouchuu" có nghĩa là đang có người dùng.'
+          }
+        }
+      ],
       highlights: ['と', 'いう', '意', '味'],
       title: { en: 'Meaning (〜という意味です)', vi: 'Nghĩa (〜という意味です)' },
       explanation: {
@@ -544,6 +651,39 @@ export const n4Lesson33: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: 'グプタさんは いま {留|る}{守|す}',
+          answer: 'だ',
+          after: 'と {言|い}っていました。',
+          distractors: ['な', 'です', 'の'],
+          meaning: {
+            en: 'Mr. Gupta said he was out now.',
+            vi: 'Anh Gupta nói là bây giờ anh ấy vắng nhà.'
+          }
+        },
+        {
+          before:
+            '{田|た}{中|なか}さんは あしたの {会|かい}{議|ぎ}に {出|しゅっ}{席|せき}しないと ',
+          answer: '{言|い}っていました',
+          after: '。',
+          distractors: ['{言|い}いましょう', '{言|い}っていません', '{言|い}わないで'],
+          meaning: {
+            en: "Mr. Tanaka said he won't attend tomorrow's meeting. (passing on what he said)",
+            vi: 'Anh Tanaka nói là sẽ không dự cuộc họp ngày mai. (thuật lại lời người khác)'
+          }
+        },
+        {
+          before: 'ミラーさんは 30{分|ぷん}ほど したら {戻|もど}る',
+          answer: 'と',
+          after: ' {言|い}っていました。',
+          distractors: ['を', 'に', 'が'],
+          meaning: {
+            en: 'Mr. Miller said he would be back in about thirty minutes.',
+            vi: 'Anh Miller nói là khoảng 30 phút nữa sẽ quay lại.'
+          }
+        }
+      ],
       highlights: ['と', '言'],
       title: {
         en: 'Reported speech (〜と言っていました)',
@@ -576,6 +716,38 @@ export const n4Lesson33: Lesson = {
         }
       ],
 
+      clozes: [
+        {
+          before: '{渡|わた}{辺|なべ}さん',
+          answer: 'に',
+          after: ' あしたの パーティーは 6{時|じ}からだと {伝|つた}えていただけませんか。',
+          distractors: ['を', 'が', 'で'],
+          meaning: {
+            en: "Could you tell Ms. Watanabe that tomorrow's party starts at six?",
+            vi: 'Anh/chị nhắn giúp chị Watanabe là bữa tiệc ngày mai bắt đầu từ 6 giờ được không ạ?'
+          }
+        },
+        {
+          before: '{会|かい}{議|ぎ}に {少|すこ}し {遅|おく}れると {伝|つた}えて ',
+          answer: 'いただけませんか',
+          after: '。',
+          distractors: ['いただきませんか', 'もらいませんか', 'くれませんでしたか'],
+          meaning: {
+            en: "Could you pass on that I'll be a little late for the meeting?",
+            vi: 'Anh/chị nhắn giúp là tôi sẽ đến họp muộn một chút được không ạ?'
+          }
+        },
+        {
+          before: '「はい、わかりました。{伝|つた}えて ',
+          answer: 'おきます',
+          after: '。」',
+          distractors: ['あります', 'しまいます', 'います'],
+          meaning: {
+            en: "Yes, understood. I'll pass that on.",
+            vi: 'Vâng, tôi hiểu rồi. Tôi sẽ nhắn lại.'
+          }
+        }
+      ],
       highlights: ['と', '伝'],
       title: {
         en: 'Could you pass on a message? (〜と伝えていただけませんか)',
