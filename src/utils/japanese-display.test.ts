@@ -47,4 +47,11 @@ describe('spokenJapanese', () => {
     expect(spokenJapanese('じょうぶ[な]')).toBe('じょうぶ');
     expect(formatJapaneseDisplay('すき [な]')).toBe('すき [な]');
   });
+
+  it('drops every other square-bracket note too', () => {
+    expect(spokenJapanese('カレー[ライス]')).toBe('カレー');
+    expect(spokenJapanese('[どうも] すみません。')).toBe('すみません。');
+    expect(spokenJapanese('おおい [ひとが～]')).toBe('おおい');
+    expect(spokenJapanese('めざまし[どけい]')).toBe('めざまし');
+  });
 });
