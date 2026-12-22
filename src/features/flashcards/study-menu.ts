@@ -8,7 +8,6 @@ import {
   type Radical
 } from '@/constants/kanji/index.ts';
 import type { KanjiComponent, KanjiComponentRole } from '@/types/kanji.ts';
-import type { FlashcardFront } from '@/types/course.ts';
 
 /** Above the Google Translate selection bubble, which uses the maximum z-index. */
 export const STUDY_LAYER_Z_INDEX = 2147483647;
@@ -31,12 +30,6 @@ export type StudyMenuRequest = {
   card?: StudyMenuCard;
   /** Custom collection the card is being studied in, so the menu can remove it. */
   collectionId?: string;
-  /** Offered by the flashcard's ⋯ button: which face is on the front, and how to flip that. */
-  swapSides?: { on: boolean; face: FlashcardFront; toggle: () => void };
-  /** Offered by the flashcard's ⋯ button: read the word aloud when the card flips. */
-  autoSpeak?: { on: boolean; toggle: () => void };
-  /** A flashcard has its own ChatGPT and Google Translate buttons, so its menu leaves them out. */
-  outsideOnCard?: boolean;
 };
 
 export function openStudyMenu(request: StudyMenuRequest) {
@@ -380,3 +373,23 @@ export function googleTranslateUrl(text: string, locale: Locale) {
 export function openOutsideUrl(url: string) {
   window.open(url, '_blank', 'noopener,noreferrer');
 }
+
+/**
+ * Study menu rows: roomy, and hover or keyboard focus only turns the label and
+ * icon sakura (like the drawer rows), with no background fill. The doubled `&&`
+ * outranks the theme's MenuItem hover fill and MUI's focus fill.
+ */
+export const STUDY_MENU_ITEM_SX = {
+  minHeight: 48,
+  px: 2.5,
+  py: 1.25,
+  transition: 'color 0.15s ease',
+  '&&:hover, &&.Mui-focusVisible, &&.Mui-selected': {
+    bgcolor: 'transparent',
+    color: 'primary.main',
+    '& .MuiSvgIcon-root': { color: 'primary.main' }
+  },
+  '@media (hover: none)': {
+    '&&:hover': { bgcolor: 'transparent' }
+  }
+} as const;

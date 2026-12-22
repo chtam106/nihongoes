@@ -7,7 +7,6 @@ import {
   useState,
   type MouseEvent as ReactMouseEvent
 } from 'react';
-import CheckOutlined from '@mui/icons-material/CheckOutlined';
 import OpenInNewOutlined from '@mui/icons-material/OpenInNewOutlined';
 import { Menu, MenuItem } from '@mui/material';
 import {
@@ -32,6 +31,7 @@ import {
   openOutsideUrl,
   readSaveCard,
   STUDY_LAYER_Z_INDEX,
+  STUDY_MENU_ITEM_SX,
   STUDY_MENU_EVENT,
   type StudyMenuRequest
 } from '@/features/flashcards/study-menu.ts';
@@ -109,26 +109,6 @@ function withClipMeaning(collections: FlashcardCollection[], card: FlashcardCard
     collections
   );
 }
-
-/**
- * Study menu rows: roomy, and hover or keyboard focus only turns the label and
- * icon sakura (like the drawer rows), with no background fill. The doubled `&&`
- * outranks the theme's MenuItem hover fill and MUI's focus fill.
- */
-const STUDY_MENU_ITEM_SX = {
-  minHeight: 48,
-  px: 2.5,
-  py: 1.25,
-  transition: 'color 0.15s ease',
-  '&&:hover, &&.Mui-focusVisible, &&.Mui-selected': {
-    bgcolor: 'transparent',
-    color: 'primary.main',
-    '& .MuiSvgIcon-root': { color: 'primary.main' }
-  },
-  '@media (hover: none)': {
-    '&&:hover': { bgcolor: 'transparent' }
-  }
-} as const;
 
 export function SelectionSave() {
   const { locale, t } = useTranslation();
@@ -409,46 +389,6 @@ export function SelectionSave() {
             list: { sx: { py: 1 } }
           }}
         >
-          {menu.swapSides && (
-            <MenuItem
-              role="menuitemcheckbox"
-              aria-checked={menu.swapSides.on}
-              onClick={() => {
-                menu.swapSides?.toggle();
-                setMenu(null);
-              }}
-              sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
-            >
-              {menu.swapSides.face === 'ja'
-                ? t('flashcards.frontJapanese')
-                : t('flashcards.frontMeaning')}
-              {menu.swapSides.on && (
-                <CheckOutlined
-                  aria-hidden
-                  sx={{ ml: 'auto', fontSize: '1.25rem', color: 'primary.main' }}
-                />
-              )}
-            </MenuItem>
-          )}
-          {menu.autoSpeak && (
-            <MenuItem
-              role="menuitemcheckbox"
-              aria-checked={menu.autoSpeak.on}
-              onClick={() => {
-                menu.autoSpeak?.toggle();
-                setMenu(null);
-              }}
-              sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
-            >
-              {t('flashcards.autoSpeak')}
-              {menu.autoSpeak.on && (
-                <CheckOutlined
-                  aria-hidden
-                  sx={{ ml: 'auto', fontSize: '1.25rem', color: 'primary.main' }}
-                />
-              )}
-            </MenuItem>
-          )}
           {(menu.copyText || (menu.card && menu.askText)) && (
             <MenuItem onClick={copySelection} sx={STUDY_MENU_ITEM_SX}>
               {t('flashcards.contextCopy')}
@@ -462,40 +402,38 @@ export function SelectionSave() {
               {t('flashcards.contextRemoveFromCollection')}
             </MenuItem>
           )}
-          {!menu.outsideOnCard && (
-            <>
-              <MenuItem
-                disabled={!menu.askText}
-                onClick={() =>
-                  openOutside((text, menuLocale) =>
-                    // Selected text may be anything; a card asks the prompt for its kind.
-                    chatGptUrl(text, menuLocale, {
-                      type: menu.copyText ? undefined : menu.card?.type,
-                      context: menu.copyText ? undefined : menu.askContext
-                    })
-                  )
-                }
-                sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
-              >
-                {t('flashcards.contextChatGpt')}
-                <OpenInNewOutlined
-                  aria-hidden
-                  sx={{ fontSize: '1.25rem', color: 'text.secondary' }}
-                />
-              </MenuItem>
-              <MenuItem
-                disabled={!menu.askText}
-                onClick={() => openOutside(googleTranslateUrl)}
-                sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
-              >
-                {t('flashcards.contextGoogleTranslate')}
-                <OpenInNewOutlined
-                  aria-hidden
-                  sx={{ fontSize: '1.25rem', color: 'text.secondary' }}
-                />
-              </MenuItem>
-            </>
-          )}
+          <>
+            <MenuItem
+              disabled={!menu.askText}
+              onClick={() =>
+                openOutside((text, menuLocale) =>
+                  // Selected text may be anything; a card asks the prompt for its kind.
+                  chatGptUrl(text, menuLocale, {
+                    type: menu.copyText ? undefined : menu.card?.type,
+                    context: menu.copyText ? undefined : menu.askContext
+                  })
+                )
+              }
+              sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
+            >
+              {t('flashcards.contextChatGpt')}
+              <OpenInNewOutlined
+                aria-hidden
+                sx={{ fontSize: '1.25rem', color: 'text.secondary' }}
+              />
+            </MenuItem>
+            <MenuItem
+              disabled={!menu.askText}
+              onClick={() => openOutside(googleTranslateUrl)}
+              sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
+            >
+              {t('flashcards.contextGoogleTranslate')}
+              <OpenInNewOutlined
+                aria-hidden
+                sx={{ fontSize: '1.25rem', color: 'text.secondary' }}
+              />
+            </MenuItem>
+          </>
         </Menu>
       )}
       <SaveToCollectionDialogView
