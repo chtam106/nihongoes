@@ -415,7 +415,7 @@ function isWholeNumber(value: unknown, min: number): value is number {
   return typeof value === 'number' && Number.isInteger(value) && value >= min;
 }
 
-function sanitizeReviewCard(value: unknown): ReviewCard | null {
+export function sanitizeReviewCard(value: unknown): ReviewCard | null {
   if (!value || typeof value !== 'object') {
     return null;
   }
@@ -487,7 +487,7 @@ export function sanitizeReviewStore(value: unknown): ReviewStore {
   };
 }
 
-function newerCard(left: ReviewCard, right: ReviewCard) {
+export function newerCard(left: ReviewCard, right: ReviewCard) {
   if (left.last !== right.last) {
     return left.last > right.last ? left : right;
   }
