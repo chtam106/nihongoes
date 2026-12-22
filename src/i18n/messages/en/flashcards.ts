@@ -26,6 +26,7 @@ export const flashcards = {
   cardSettings: 'Card settings',
   cardSettingsClose: 'Close',
   layoutShowLessonLabel: 'Show the lesson on the card',
+  layoutReverseButtonRow: 'Reverse the order of the card buttons',
   layoutButtonRow: 'Button row position',
   layoutButtonRowLeft: 'Left',
   layoutButtonRowCenter: 'Center',

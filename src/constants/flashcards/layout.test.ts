@@ -3,7 +3,12 @@ import { DEFAULT_FLASHCARD_LAYOUT, sanitizeFlashcardLayout } from './layout.ts';
 
 describe('sanitizeFlashcardLayout', () => {
   it('keeps a valid layout', () => {
-    const layout = { buttonRow: 'center', gradeButtons: 'column', showLessonLabel: false } as const;
+    const layout = {
+      buttonRow: 'center',
+      reverseButtonRow: true,
+      gradeButtons: 'column',
+      showLessonLabel: false
+    } as const;
     expect(sanitizeFlashcardLayout(layout)).toEqual(layout);
   });
 

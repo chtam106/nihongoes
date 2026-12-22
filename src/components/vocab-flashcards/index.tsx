@@ -1075,6 +1075,7 @@ export function FlashcardStage({
           bottom: 8,
           zIndex: 2,
           display: 'flex',
+          flexDirection: layout.reverseButtonRow ? 'row-reverse' : 'row',
           // The learner picks the side (settings modal): left, centered, or right (the default).
           ...BUTTON_ROW_PLACEMENT[buttonRow].fine,
           // A finger needs about 44px. `any-pointer` also catches a touch screen on a laptop
