@@ -507,10 +507,10 @@ export const n4Lesson39: Lesson = {
           meaning: { en: 'A building collapsed in the earthquake.', vi: 'Tòa nhà đổ do động đất.' }
         },
         {
-          ja: '{紹|しょう}{介|かい}された {人|ひと}は {写|しゃ}{真|しん}では {魅|み}{力|りょく}{的|てき} だった のに、{会|あ}ったら がっかり しました。',
+          ja: '{説|せつ}{明|めい}が {複|ふく}{雑|ざつ}で、よく わかりませんでした。',
           meaning: {
-            en: 'The person I was introduced to looked attractive in photos, but I was disappointed when we met.',
-            vi: 'Người được giới thiệu trong ảnh hấp dẫn, nhưng gặp thì thất vọng.'
+            en: "The explanation was complicated, so I didn't really understand it.",
+            vi: 'Lời giải thích phức tạp quá nên tôi không hiểu lắm.'
           }
         }
       ]
