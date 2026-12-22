@@ -1,0 +1,29 @@
+name: Supabase keep-alive
+
+# A free Supabase project is paused after about a week with no requests, which
+# stops account sync until someone restores it. One small read every three
+# days keeps it awake while the site has few visitors.
+on:
+  schedule:
+    - cron: '17 3 */3 * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    name: Query Supabase
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Read one row through the REST API
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          # Signed out, row level security returns no rows: the query still reaches the database.
+          status=$(curl --silent --output /dev/null --write-out '%{http_code}' --max-time 30 \
+            --header "apikey: $SUPABASE_PUBLISHABLE_KEY" \
+            "$SUPABASE_URL/rest/v1/user_data?select=user_id&limit=1")
+          echo "Supabase answered $status"
+          test "$status" = 200
