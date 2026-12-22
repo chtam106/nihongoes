@@ -188,6 +188,7 @@ Setup:
 2. Authentication > Providers > Google: turn it on with a Google OAuth web client, whose authorized redirect URI is the callback URL Supabase shows there.
 3. Authentication > URL Configuration: Site URL `https://nihongoes.com`, Redirect URLs `http://localhost:3000/**`, `https://stg.nihongoes.com/**`, `https://nihongoes.com/**`.
 4. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (Project Settings > API) in `.env.local` and on Vercel. Never use the service_role / secret key.
+5. GitHub repository secrets `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` (the same two values) let `.github/workflows/supabase-keepalive.yml` read one row every three days, so the free project is never paused for a week with no requests. Run it by hand from the Actions tab to check it.
 
 ### VOICEVOX audio (Cloudflare R2)
 
