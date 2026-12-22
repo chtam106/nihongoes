@@ -19,8 +19,8 @@ type QuestionNavigatorProps = {
 
 /**
  * Every question of the paper as a numbered circle, filled once it has an answer; a click scrolls
- * to that question (per the user's choice). Grouped by mondai, labelled when the numbers start
- * again in each one (listening). One row that scrolls sideways, so the bottom bar stays short.
+ * to that question (per the user's choice). Evenly spaced; grouped by mondai with a label only
+ * where the numbers start again in each one (listening). One row that scrolls sideways, so the bottom bar stays short.
  */
 export function QuestionNavigator({ section, answers }: QuestionNavigatorProps) {
   const { t } = useTranslation();
@@ -42,7 +42,9 @@ export function QuestionNavigator({ section, answers }: QuestionNavigatorProps) 
         flexBasis: '100%',
         display: 'flex',
         alignItems: 'center',
-        columnGap: 2,
+        // Even spacing between every circle; only listening, whose numbers start again in each
+        // mondai, sets its groups apart (behind their もんだいN label).
+        columnGap: restarts ? 2 : 0.5,
         overflowX: 'auto',
         py: 0.5
       }}
