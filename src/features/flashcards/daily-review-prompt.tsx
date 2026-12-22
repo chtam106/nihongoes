@@ -3,11 +3,23 @@
 import CloseOutlined from '@mui/icons-material/CloseOutlined';
 import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
 import { Box, Button, Dialog, IconButton, Stack, Typography } from '@mui/material';
+import { useSyncExternalStore } from 'react';
 import { IconBadge } from '@/components/icon-badge';
 import { LocaleLink } from '@/components/locale-link';
 import { REVIEW_KINDS, REVIEW_KIND_PATHS } from '@/constants/flashcards/review-kinds.ts';
 import { routes } from '@/constants/routes.ts';
-import { dayNumber, promptDueCardIds, REVIEW_PROMPT_DAY_KEY } from '@/constants/flashcards/srs.ts';
+import {
+  dayNumber,
+  dueCardIds,
+  promptDueCardIds,
+  REVIEW_PROMPT_DAY_KEY
+} from '@/constants/flashcards/srs.ts';
+import {
+  getAccountSyncSnapshot,
+  getServerAccountSyncSnapshot,
+  subscribeAccountSync,
+  type AccountSyncStatus
+} from '@/features/account-sync/account-sync.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { usePathname } from '@/i18n/navigation.tsx';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -23,13 +35,20 @@ function sanitizeDay(value: unknown): number {
 const REVIEW_PATHS = [routes.review, ...REVIEW_KINDS.map((kind) => REVIEW_KIND_PATHS[kind])];
 
 /**
- * The day and due count are read once when the page first loads. Later page
- * renders never check again, and the prompt stays closed on review routes.
+ * The day and due counts are read once when the page first loads (after the
+ * first account sync, for a signed-in learner). Later page renders never
+ * check again, and the prompt stays closed on review routes.
  */
 type PromptSnapshot = {
   day: number;
+  /** Every card due today, the number the review hub and home row show. */
   due: number;
+  /** Due cards that were on the list before today: only these open the prompt. */
+  remind: number;
 };
+
+/** Still loading the account or bringing it level: the stored list may be about to change. */
+const UNSETTLED: AccountSyncStatus[] = ['loading', 'syncing'];
 
 let promptAtPageOpen: PromptSnapshot | null = null;
 
@@ -48,7 +67,10 @@ export function shouldOpenDailyReviewPrompt(
   showReminder: boolean
 ) {
   return (
-    !REVIEW_PATHS.includes(pathname) && prompt.due > 0 && promptDay !== prompt.day && showReminder
+    !REVIEW_PATHS.includes(pathname) &&
+    prompt.remind > 0 &&
+    promptDay !== prompt.day &&
+    showReminder
   );
 }
 
@@ -61,14 +83,23 @@ export function DailyReviewPrompt() {
   const pathname = usePathname();
   const isClient = useIsClient();
   const { store } = useFlashcardReviews();
+  const { status } = useSyncExternalStore(
+    subscribeAccountSync,
+    getAccountSyncSnapshot,
+    getServerAccountSyncSnapshot
+  );
   const today = dayNumber();
-  // Read the stored list only once it is the browser's, not the server's empty copy.
-  const prompt = isClient
-    ? readPromptAtPageOpen(() => ({
-        day: today,
-        due: REVIEW_PATHS.includes(pathname) ? 0 : promptDueCardIds(store, today).length
-      }))
-    : { day: 0, due: 0 };
+  const onReviewPage = REVIEW_PATHS.includes(pathname);
+  // Read the stored list only once it is the browser's (not the server's empty
+  // copy) and the first account sync has brought it level with other devices.
+  const prompt =
+    isClient && !UNSETTLED.includes(status)
+      ? readPromptAtPageOpen(() => ({
+          day: today,
+          due: onReviewPage ? 0 : dueCardIds(store, today).length,
+          remind: onReviewPage ? 0 : promptDueCardIds(store, today).length
+        }))
+      : { day: 0, due: 0, remind: 0 };
   const [promptDay, setPromptDay] = usePersistentState(REVIEW_PROMPT_DAY_KEY, 0, sanitizeDay);
   const [preferences, setPreferences] = useUserPreferences();
   const open = shouldOpenDailyReviewPrompt(
