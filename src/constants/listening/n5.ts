@@ -761,7 +761,7 @@ export const N5_LISTENING: ListeningExercise[] = [
     },
     speakers: [
       { id: 'john', name: 'ジョン', gender: 'male', voice: 13 },
-      { id: 'grandpa', name: 'おじいさん', gender: 'male', voice: 42 }
+      { id: 'grandpa', name: 'おじいさん', gender: 'male', voice: 53 }
     ],
     lines: [
       {
@@ -1299,7 +1299,7 @@ export const N5_LISTENING: ListeningExercise[] = [
     speakers: [
       { id: 'narrator', name: 'ナレーター', gender: 'female', voice: 31 },
       { id: 'maria', name: 'マリア', gender: 'female', voice: 54 },
-      { id: 'grandpa', name: 'おじいさん', gender: 'male', voice: 42 }
+      { id: 'grandpa', name: 'おじいさん', gender: 'male', voice: 53 }
     ],
     lines: [
       {

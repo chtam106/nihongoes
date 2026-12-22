@@ -1,12 +1,11 @@
 'use client';
 
-import HeadphonesOutlined from '@mui/icons-material/HeadphonesOutlined';
 import PauseRounded from '@mui/icons-material/PauseRounded';
 import PlayArrowRounded from '@mui/icons-material/PlayArrowRounded';
 import ReplayRounded from '@mui/icons-material/ReplayRounded';
 import SkipNextRounded from '@mui/icons-material/SkipNextRounded';
 import SkipPreviousRounded from '@mui/icons-material/SkipPreviousRounded';
-import type { ReactNode } from 'react';
+import { type ReactNode, useEffect, useRef } from 'react';
 import { Box, IconButton, Tooltip, Typography } from '@mui/material';
 import { alpha } from '@mui/material/styles';
 
@@ -25,8 +24,11 @@ type AudioTransportProps = {
   replay: TransportAction;
   /** Where the audio is (`Câu 3 / 9`, `もんだい2 3ばん`), read out as a status. */
   status: ReactNode;
-  /** Share played, 0 to 100. */
-  progress: number;
+  /**
+   * Share played, 0 to 100, read every frame while playing and written straight to the bar (no
+   * re-render), so the bar grows steadily through each line and the pauses after it.
+   */
+  progress: () => number;
   /** An extra control after replay (the listening speed button). */
   extra?: ReactNode;
 };
@@ -55,9 +57,43 @@ function TransportButton({ action, children }: TransportButtonProps) {
 
 /**
  * Audio player controls in one layout from start to end (per the user's choice): previous, the
- * play / pause button, next, replay; then a headphones icon with where the audio is, and a thin
+ * play / pause button, next, replay; then where the audio is, and a thin
  * progress bar under them. Used by the mock test tape and the listening exercises.
  */
+/**
+ * Keeps the bar's width in step with `progress`: one animation-frame loop for the life of the
+ * player reads the latest `progress` and writes the width only when it changed (no re-render).
+ */
+function useLiveWidth(progress: () => number) {
+  const fill = useRef<HTMLDivElement>(null);
+  const read = useRef(progress);
+
+  useEffect(() => {
+    read.current = progress;
+  });
+
+  useEffect(() => {
+    let frame = 0;
+    let shown = '';
+    const tick = () => {
+      const width = `${Math.min(100, Math.max(0, read.current())).toFixed(2)}%`;
+
+      if (fill.current && width !== shown) {
+        fill.current.style.width = width;
+        shown = width;
+      }
+
+      frame = requestAnimationFrame(tick);
+    };
+
+    frame = requestAnimationFrame(tick);
+
+    return () => cancelAnimationFrame(frame);
+  }, []);
+
+  return fill;
+}
+
 export function AudioTransport({
   playing,
   main,
@@ -68,6 +104,8 @@ export function AudioTransport({
   progress,
   extra
 }: AudioTransportProps) {
+  const fill = useLiveWidth(progress);
+
   return (
     <Box>
       <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, flexWrap: 'wrap' }}>
@@ -100,12 +138,9 @@ export function AudioTransport({
           </TransportButton>
           {extra}
         </Box>
-        <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, minWidth: 0 }}>
-          <HeadphonesOutlined aria-hidden color={playing ? 'primary' : 'disabled'} />
-          <Typography variant="body1" role="status" sx={{ fontWeight: 600 }}>
-            {status}
-          </Typography>
-        </Box>
+        <Typography variant="body1" role="status" sx={{ fontWeight: 600, minWidth: 0 }}>
+          {status}
+        </Typography>
       </Box>
       <Box
         aria-hidden
@@ -118,12 +153,15 @@ export function AudioTransport({
         })}
       >
         <Box
+          ref={fill}
           sx={{
             height: '100%',
-            width: `${progress}%`,
+            width: 0,
             bgcolor: 'primary.main',
             borderRadius: 2,
-            transition: 'width 250ms linear',
+            // The width is set every frame; the transition glides over the short stop while the
+            // next clip starts, so the bar never stalls and jumps between lines.
+            transition: 'width 400ms linear',
             '@media (prefers-reduced-motion: reduce)': { transition: 'none' }
           }}
         />
