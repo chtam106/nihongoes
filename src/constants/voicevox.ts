@@ -177,7 +177,11 @@ export const VOICEVOX_CREDIT_NAMES = [
   '東北イタコ',
   '四国めたん',
   '東北ずん子',
-  'ちび式じい'
+  'ちび式じい',
+  '小夜/SAYO',
+  '†聖騎士 紅桜†',
+  '春歌ナナ',
+  '雨晴はう'
 ];
 
 export const VOICEVOX_SITE_URL = 'https://voicevox.hiroshiba.jp/';

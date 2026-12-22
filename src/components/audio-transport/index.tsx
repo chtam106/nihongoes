@@ -27,6 +27,8 @@ type AudioTransportProps = {
   status: ReactNode;
   /** Share played, 0 to 100. */
   progress: number;
+  /** An extra control after replay (the listening speed button). */
+  extra?: ReactNode;
 };
 
 type TransportButtonProps = {
@@ -63,7 +65,8 @@ export function AudioTransport({
   next,
   replay,
   status,
-  progress
+  progress,
+  extra
 }: AudioTransportProps) {
   return (
     <Box>
@@ -95,6 +98,7 @@ export function AudioTransport({
           <TransportButton action={replay}>
             <ReplayRounded />
           </TransportButton>
+          {extra}
         </Box>
         <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, minWidth: 0 }}>
           <HeadphonesOutlined aria-hidden color={playing ? 'primary' : 'disabled'} />
@@ -119,7 +123,7 @@ export function AudioTransport({
             width: `${progress}%`,
             bgcolor: 'primary.main',
             borderRadius: 2,
-            transition: 'width 300ms ease',
+            transition: 'width 250ms linear',
             '@media (prefers-reduced-motion: reduce)': { transition: 'none' }
           }}
         />
