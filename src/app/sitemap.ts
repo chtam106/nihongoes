@@ -2,13 +2,19 @@ import type { MetadataRoute } from 'next';
 import { routes, SITEMAP_PATHS } from '@/constants/routes.ts';
 import { COURSE_SITEMAP_PATHS } from '@/constants/courses/index.ts';
 import { KANJI_SITEMAP_PATHS } from '@/constants/kanji/tracks.ts';
+import { MOCK_TEST_SITEMAP_PATHS } from '@/constants/mock-tests/paths.ts';
 import { SITE_URL } from '@/constants/site.ts';
 import { getPathname } from '@/i18n/navigation.tsx';
 
 export const dynamic = 'force-static';
 
 const LOGICAL_PATHS = Array.from(
-  new Set([...SITEMAP_PATHS, ...COURSE_SITEMAP_PATHS, ...KANJI_SITEMAP_PATHS])
+  new Set([
+    ...SITEMAP_PATHS,
+    ...COURSE_SITEMAP_PATHS,
+    ...KANJI_SITEMAP_PATHS,
+    ...MOCK_TEST_SITEMAP_PATHS
+  ])
 );
 
 function absoluteUrl(logicalPath: string, locale: 'vi' | 'en') {

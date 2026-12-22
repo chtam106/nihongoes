@@ -17,6 +17,7 @@ type SeoText = {
 const COURSE_LESSON_PATH =
   /^\/(n5|n4|n3|n2|n1|frontend)\/(lesson-\d+)(?:\/(vocabulary|grammar|reading|writing|sentences))?$/;
 const COURSE_EXTRA_PATH = /^\/(n5|n4|n3|n2|n1|frontend)\/(intro|reference)$/;
+const MOCK_TEST_PAGE_PATH = /^\/mock-test\/(n5|n4|n3|n2|n1)\/([^/]+)$/;
 const KANJI_PAGE_PATH = /^\/kanji\/([^/]+)(?:\/([^/]+)(?:\/(quiz|writing))?)?$/;
 
 type AlphabetPageSeo = {
@@ -101,6 +102,38 @@ async function getCourseExtraSeo(
   return {
     title: `${SITE_NAME} | ${prefix} | ${content.title[locale]}`,
     description: content.intro[locale]
+  };
+}
+
+async function getMockTestPageSeo(
+  logicalPath: string,
+  locale: Locale
+): Promise<SeoText | undefined> {
+  const match = MOCK_TEST_PAGE_PATH.exec(logicalPath);
+
+  if (!match) {
+    return undefined;
+  }
+
+  const { getMockTest, isMockLevel, mockLevelName } =
+    await import('@/constants/mock-tests/index.ts');
+  const [, level, testId] = match;
+
+  if (!isMockLevel(level)) {
+    return undefined;
+  }
+
+  const t = await getTranslations({ locale, namespace: 'mockTest' });
+  const levelTitle = t('levelTitle', { level: mockLevelName(level) });
+  const test = getMockTest(level, testId);
+
+  if (!test) {
+    return undefined;
+  }
+
+  return {
+    title: `${SITE_NAME} | ${levelTitle} | ${test.title[locale]}`,
+    description: test.intro[locale]
   };
 }
 
@@ -284,6 +317,12 @@ async function getSeoText(
 
   if (courseLessonSeo) {
     return courseLessonSeo;
+  }
+
+  const mockTestPageSeo = await getMockTestPageSeo(logicalPath, locale);
+
+  if (mockTestPageSeo) {
+    return mockTestPageSeo;
   }
 
   const kanjiPageSeo = await getKanjiPageSeo(logicalPath, locale);
