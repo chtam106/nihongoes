@@ -66,6 +66,7 @@ Put them in `.env.local` (git-ignored; never commit real values). All are option
 | Variable                                                                 | Where                           | What                                                                                                                                                                                                               |
 | ------------------------------------------------------------------------ | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `NEXT_PUBLIC_VOICEVOX_AUDIO_URL`                                         | `.env.local`, Vercel            | Public URL of the audio clips, no trailing slash: `https://audio.nihongoes.com`, or `http://localhost:5055` with `pnpm voicevox:serve`. Unset: the site speaks with the browser voice.                             |
+| `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`       | `.env.local`, Vercel            | The Supabase project URL and publishable key for account sync (public; see below). Unset: no account button, no sync.                                                                                              |
 | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` | `.env.local` only, never Vercel | For `pnpm voicevox:upload`: an R2 Account API token with Object Read & Write on the bucket (`nihongoes-audio`). `R2_ACCOUNT_ID` is the code in its S3 endpoint `https://<R2_ACCOUNT_ID>.r2.cloudflarestorage.com`. |
 
 ## Available Scripts
@@ -186,7 +187,7 @@ Setup:
 1. Run `supabase/migrations/0001_user_data.sql` in the Supabase SQL editor (the table and its row level security: each account reads and writes only its own row).
 2. Authentication > Providers > Google: turn it on with a Google OAuth web client, whose authorized redirect URI is the callback URL Supabase shows there.
 3. Authentication > URL Configuration: Site URL `https://nihongoes.com`, Redirect URLs `http://localhost:3000/**`, `https://stg.nihongoes.com/**`, `https://nihongoes.com/**`.
-4. The project URL and publishable key (both public) are in `src/constants/supabase.ts`. Never put the service_role / secret key in the site.
+4. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (Project Settings > API) in `.env.local` and on Vercel. Never use the service_role / secret key.
 
 ### VOICEVOX audio (Cloudflare R2)
 
