@@ -264,6 +264,18 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     return { elapsed: starts[index] + Math.min(played, clips[index]), total, exact };
   };
 
+  /** How much of the current line is over, 0 to 1 (1 in the pause after it). */
+  const readLineProgress = (): number => {
+    if (index === null) {
+      return 0;
+    }
+
+    const { starts, clips } = readTimeline();
+    const clip = clips[index] ?? 0;
+
+    return clip > 0 ? Math.min(1, Math.max(0, (readTimes().elapsed - starts[index]) / clip)) : 0;
+  };
+
   return {
     setLines(next: DialoguePlayLine[]) {
       lines = next;
@@ -359,6 +371,8 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
      */
     times: readTimes,
 
+    lineProgress: readLineProgress,
+
     stop() {
       if (status === 'idle') {
         return;
@@ -419,6 +433,7 @@ export function useDialoguePlayer(lines: DialoguePlayLine[], rate = 1) {
     toggle: player.toggle,
     playFrom: player.playFrom,
     seek: player.seek,
-    times: player.times
+    times: player.times,
+    lineProgress: player.lineProgress
   };
 }

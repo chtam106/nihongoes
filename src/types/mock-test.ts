@@ -35,6 +35,8 @@ export type MockSpeaker = {
 export type MockScriptLine = {
   speakerId?: string;
   ja: RubyText;
+  /** Set on the example's (れい) scene and question only: shown in the player while read. */
+  translation?: Bilingual;
 };
 
 export type MockQuestion = {
@@ -56,6 +58,8 @@ export type MockQuestion = {
   script?: MockScriptLine[];
   /** Listening: the question asked again after the talk, as in the real test. */
   scriptQuestion?: RubyText;
+  /** Example (れい) only, like `MockScriptLine.translation`. */
+  scriptQuestionTranslation?: Bilingual;
   /** 発話表現: the scene, in words (Japanese). The test shows `situationPicture`, the review both. */
   situation?: RubyText;
   /** 発話表現: the scene drawn as in the real booklet, an arrow on the person who speaks. */
@@ -98,8 +102,10 @@ export type MockPassage = {
 export type MockMondai = {
   id: string;
   kind: MockMondaiKind;
-  /** The instruction as the real paper prints it (Japanese only, no translation). */
+  /** The instruction as the real paper prints it. */
   instruction: RubyText;
+  /** What it says, shown in the player while it is read (listening only), never on the paper. */
+  instructionTranslation?: Bilingual;
   passages?: MockPassage[];
   speakers?: MockSpeaker[];
   /**

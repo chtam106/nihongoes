@@ -11,6 +11,7 @@ import SubtitlesOutlined from '@mui/icons-material/SubtitlesOutlined';
 import { type PointerEvent, type ReactNode, useEffect, useRef } from 'react';
 import { Box, IconButton, Tooltip, Typography } from '@mui/material';
 import { alpha, type Theme } from '@mui/material/styles';
+import { type AudioCaption, CaptionTicker } from '@/components/caption-ticker';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import type { AudioTimes } from '@/utils/dialogue-player.ts';
 import { formatClock } from './clock.ts';
@@ -38,12 +39,14 @@ type AudioTransportProps = {
   times: () => AudioTimes;
   /** Play on from a moment, in seconds: a click on the bar, or 5 seconds back or forward. */
   onSeek: (seconds: number) => void;
-  /** An extra control after replay (the listening speed button). */
+  /** An extra control after replay (the speed button). */
   extra?: ReactNode;
   /** Opens the transcript in the page, shown below `md` only (from `md`, `aside` has the line). */
   transcript?: TransportAction;
   /** Fills the rest of the button row from `md` (the listening line being read). */
   aside?: ReactNode;
+  /** What the instruction being read says, on one sliding row: beside the buttons from `md`, under them on a phone. */
+  caption?: AudioCaption;
 };
 
 type TransportButtonProps = {
@@ -78,6 +81,18 @@ const UNKNOWN_TIME = '-:--';
 const fillWidth = (elapsed: number, total: number) =>
   `${(total > 0 ? Math.min(1, elapsed / total) * 100 : 0).toFixed(2)}%`;
 
+/** Puts the bar at a width at once, with no glide (per the user's choice). */
+function placeAtOnce(bar: HTMLElement, width: string) {
+  bar.style.transition = 'none';
+  bar.style.width = width;
+  // Applies the width before the transition is back, else the bar would still glide to it.
+  void bar.offsetWidth;
+  bar.style.transition = '';
+}
+
+/** A change of more than this many seconds is a jump (another part, a replay), not playing on. */
+const GLIDE_SECONDS = 1.5;
+
 /**
  * Keeps the bar and its clocks in step with `times`: one animation-frame loop for the life of the
  * player reads the latest times and writes only what changed (no re-render).
@@ -97,6 +112,7 @@ function useLiveTimes(times: () => AudioTimes) {
 
   useEffect(() => {
     let frame = 0;
+    let before = 0;
     const write = (element: HTMLElement | null, text: string) => {
       if (element && element.textContent !== text) {
         element.textContent = text;
@@ -108,10 +124,17 @@ function useLiveTimes(times: () => AudioTimes) {
       const width = fillWidth(elapsed, total);
 
       if (fill.current && width !== shown.current) {
-        fill.current.style.width = width;
+        // Back to the start or to another part: go there at once. Only playing on glides.
+        if (elapsed < before || elapsed - before > GLIDE_SECONDS) {
+          placeAtOnce(fill.current, width);
+        } else {
+          fill.current.style.width = width;
+        }
+
         shown.current = width;
       }
 
+      before = elapsed;
       write(elapsedClock.current, formatClock(elapsed));
       // Before the start, wait for every clip's length rather than show a guess that changes.
       write(totalClock.current, exact || elapsed > 0 ? formatClock(total) : UNKNOWN_TIME);
@@ -134,12 +157,8 @@ function useLiveTimes(times: () => AudioTimes) {
     const { elapsed, total } = times();
     const width = fillWidth(heldRef.current === null ? elapsed : heldRef.current * total, total);
 
-    bar.style.transition = 'none';
-    bar.style.width = width;
+    placeAtOnce(bar, width);
     shown.current = width;
-    // Applies the width before the transition is back, else the bar would still glide to it.
-    void bar.offsetWidth;
-    bar.style.transition = '';
   };
 
   return { fill, elapsedClock, totalClock, heldRef, jump };
@@ -202,7 +221,8 @@ export function AudioTransport({
   onSeek,
   extra,
   transcript,
-  aside
+  aside,
+  caption
 }: AudioTransportProps) {
   const { t } = useTranslation();
   const { fill, elapsedClock, totalClock, heldRef, jump } = useLiveTimes(times);
@@ -251,7 +271,7 @@ export function AudioTransport({
     <Box>
       <Box sx={{ display: 'flex', alignItems: 'center', columnGap: 2, flexWrap: 'wrap' }}>
         {/* Below `md` the play button is at the very middle of the bar with as many buttons on each
-            side, or one more on the left (the mock tape). From `md` the row starts at
+            side. From `md` the row starts at
             the left, pulled there by the first button's padding (8px) and its icon's own inset, so
             that icon lines up with the time and bar below. */}
         <Box
@@ -338,6 +358,11 @@ export function AudioTransport({
           )}
           {transcript && replay && <Box sx={PHONE_ONLY_SX}>{transcriptButton}</Box>}
         </Box>
+        {caption && (
+          <Box sx={{ flex: { xs: '1 0 100%', md: '1 1 0' }, minWidth: 0 }}>
+            <CaptionTicker key={caption.text} {...caption} />
+          </Box>
+        )}
         {aside && (
           <Box sx={{ display: { xs: 'none', md: 'block' }, flex: '1 1 0', minWidth: 0 }}>
             {aside}

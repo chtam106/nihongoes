@@ -14,6 +14,7 @@ import { HintText } from '@/components/hint-text';
 import { LocaleLink as RouterLink } from '@/components/locale-link';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { PageContainer } from '@/components/page-container';
+import { SpeedButton } from '@/components/speed-button';
 import { SectionHeaderWithTranslationToggle } from '@/components/section-header-with-translation';
 import {
   LISTENING_PATH,
@@ -21,12 +22,7 @@ import {
   type ListeningLevel
 } from '@/constants/listening/paths.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import {
-  DEFAULT_LISTENING_SPEED,
-  formatListeningSpeed,
-  type ListeningSpeed,
-  nextListeningSpeed
-} from '@/constants/listening/speed.ts';
+import { DEFAULT_LISTENING_SPEED, type ListeningSpeed } from '@/constants/listening/speed.ts';
 import type { ListeningExercise } from '@/types/listening.ts';
 import { useDialoguePlayer, usePreloadLines } from '@/utils/dialogue-player.ts';
 import type { MoraTime } from '@/utils/kana-timing.ts';
@@ -87,7 +83,6 @@ function ExercisePage({
     speed
   );
   usePreloadLines(spoken, canSpeak);
-  const speedLabel = t('listening.speed', { speed: formatListeningSpeed(speed) });
   // Only a JLPT question type has parts to move between; a long exercise is heard straight through.
   const drill = exercise.drill;
   const parts = drill?.partStarts;
@@ -123,6 +118,10 @@ function ExercisePage({
   // The real test has no script: a JLPT question type shows it with the results.
   const showScript = !drill || showResults;
   const part = parts?.findLastIndex((start) => start <= (at ?? 0)) ?? 0;
+  // What the instruction or example answer being read says, in place of the part's name.
+  const guideLine =
+    at !== null && !done && exercise.lines[at].guide ? exercise.lines[at] : undefined;
+  const caption = preferences.showTranslation ? guideLine?.translation : undefined;
   const partLabel =
     part === 0 ? t('listening.instructionPart') : part === 1 ? 'れい' : `${part - 1}ばん`;
 
@@ -261,22 +260,7 @@ function ExercisePage({
               }
               extra={
                 <>
-                  <Tooltip title={speedLabel}>
-                    <Button
-                      aria-label={speedLabel}
-                      onClick={() => setSpeed(nextListeningSpeed(speed))}
-                      sx={{
-                        // On a phone it takes the width of an icon button, so both sides match.
-                        minWidth: { xs: 48, md: 56 },
-                        mx: { xs: '-4px', md: 0 },
-                        px: { xs: 0, md: 1 },
-                        fontWeight: 700,
-                        fontVariantNumeric: 'tabular-nums'
-                      }}
-                    >
-                      {formatListeningSpeed(speed)}
-                    </Button>
-                  </Tooltip>
+                  <SpeedButton speed={speed} onChange={setSpeed} />
                   {showScript && (
                     <Tooltip title={tickerLabel}>
                       <IconButton
@@ -314,7 +298,12 @@ function ExercisePage({
               }
               times={player.times}
               onSeek={player.seek}
-              status={parts && !ready && !done ? partLabel : undefined}
+              caption={
+                caption && !(showScript && tickerOn)
+                  ? { text: caption[locale], progress: player.lineProgress }
+                  : undefined
+              }
+              status={parts && !ready && !done && !caption ? partLabel : undefined}
             />
           </Box>
         </BottomBar>

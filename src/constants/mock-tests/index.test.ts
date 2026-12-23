@@ -73,6 +73,7 @@ describe('n5 mock test data', () => {
   it('gives each listening mondai an example (れい), like the real tape', () => {
     for (const item of mondai.filter((entry) => entry.speakers)) {
       expect(item.example, item.id).toBeDefined();
+      expect(item.instructionTranslation, item.id).toBeDefined();
     }
   });
 
