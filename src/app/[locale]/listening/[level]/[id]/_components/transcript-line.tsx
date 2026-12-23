@@ -1,6 +1,6 @@
 'use client';
 
-import { memo, useEffect, useMemo, useState } from 'react';
+import { memo, useEffect, useMemo, useRef, useState } from 'react';
 import { Box, Typography } from '@mui/material';
 import {
   DialogueLineLayout,
@@ -93,6 +93,108 @@ function rubyColors(units: readonly TimedUnit[]): (string | undefined)[] {
   return colors;
 }
 
+type SpokenUnitsProps = {
+  units: readonly TimedUnit[];
+  /** The piece being said (`useSpokenUnit`). */
+  current: number;
+  showRuby: boolean;
+};
+
+/** The pieces of a line, the one being said in sakura on a light sakura background. */
+function SpokenUnits({ units, current, showRuby }: SpokenUnitsProps) {
+  const colors = useMemo(() => rubyColors(units), [units]);
+
+  return (
+    <>
+      {units.map((unit, index) => {
+        const said = current === WHOLE_LINE;
+        const now = index === current;
+
+        return (
+          <Box
+            key={index}
+            component="span"
+            sx={(theme) => ({
+              borderRadius: 0.5,
+              color: now || said ? 'primary.main' : 'text.primary',
+              bgcolor: now ? alpha(theme.palette.primary.main, 0.16) : 'transparent',
+              transition: 'color 80ms linear',
+              '@media (prefers-reduced-motion: reduce)': { transition: 'none' }
+            })}
+          >
+            {unit.reading && showRuby && (
+              <ruby>
+                {unit.text}
+                <Box component="rt" sx={{ color: colors[index] }}>
+                  {unit.reading}
+                </Box>
+              </ruby>
+            )}
+            {!(unit.reading && showRuby) && unit.text}
+          </Box>
+        );
+      })}
+    </>
+  );
+}
+
+type TranscriptTickerProps = {
+  line: ListeningLine;
+  spoken: SpokenLine;
+  timings?: MoraTime[];
+};
+
+/** How far across the row the piece being said is kept once a long line starts to slide. */
+const TICKER_ANCHOR = 0.4;
+
+/**
+ * The line being read, on one row beside the player's buttons (from `md`, per the user's choice). A
+ * line longer than the row slides left with the voice, so the piece being said is always in view.
+ * Give it a `key` per line, so each line starts from its beginning with no slide back.
+ */
+export function TranscriptTicker({ line, spoken, timings }: TranscriptTickerProps) {
+  const [preferences] = useUserPreferences();
+  const units = useMemo(() => timedLineUnits(line.ja, timings), [line.ja, timings]);
+  const current = useSpokenUnit(true, spoken, units);
+  const row = useRef<HTMLDivElement>(null);
+  const text = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const piece = text.current?.children[current];
+
+    if (!row.current || !text.current || !(piece instanceof HTMLElement)) {
+      return;
+    }
+
+    const width = row.current.clientWidth;
+    const hidden = Math.max(0, text.current.scrollWidth - width);
+    const middle = piece.offsetLeft + piece.offsetWidth / 2;
+    const shift = Math.min(hidden, Math.max(0, middle - width * TICKER_ANCHOR));
+
+    text.current.style.transform = `translateX(${-shift}px)`;
+  }, [current]);
+
+  return (
+    <Box ref={row} sx={{ overflow: 'hidden' }}>
+      <Typography
+        ref={text}
+        component="div"
+        variant="body1"
+        lang="ja"
+        sx={{
+          position: 'relative',
+          width: 'max-content',
+          whiteSpace: 'nowrap',
+          transition: 'transform 250ms linear',
+          '@media (prefers-reduced-motion: reduce)': { transition: 'none' }
+        }}
+      >
+        <SpokenUnits units={units} current={current} showRuby={preferences.showFurigana} />
+      </Typography>
+    </Box>
+  );
+}
+
 /**
  * A transcript line laid out like a lesson dialogue: the speaker's icon in their color (no name),
  * then the line, piece by piece. While it is
@@ -112,7 +214,6 @@ export const TranscriptLine = memo(function TranscriptLine({
   const { locale } = useTranslation();
   const [preferences] = useUserPreferences();
   const units = useMemo(() => timedLineUnits(line.ja, timings), [line.ja, timings]);
-  const colors = useMemo(() => rubyColors(units), [units]);
   const current = useSpokenUnit(active, spoken, units);
   const speakerIndex = exercise.speakers.findIndex((item) => item.id === line.speakerId);
   const speaker = exercise.speakers[speakerIndex];
@@ -137,34 +238,7 @@ export const TranscriptLine = memo(function TranscriptLine({
         }
         japanese={
           <Typography variant="body1" lang="ja" sx={dialogueJapaneseTypographySx(hasRuby)}>
-            {units.map((unit, index) => {
-              const said = current === WHOLE_LINE;
-              const now = index === current;
-
-              return (
-                <Box
-                  key={index}
-                  component="span"
-                  sx={(theme) => ({
-                    borderRadius: 0.5,
-                    color: now || said ? 'primary.main' : 'text.primary',
-                    bgcolor: now ? alpha(theme.palette.primary.main, 0.16) : 'transparent',
-                    transition: 'color 80ms linear',
-                    '@media (prefers-reduced-motion: reduce)': { transition: 'none' }
-                  })}
-                >
-                  {unit.reading && showRuby && (
-                    <ruby>
-                      {unit.text}
-                      <Box component="rt" sx={{ color: colors[index] }}>
-                        {unit.reading}
-                      </Box>
-                    </ruby>
-                  )}
-                  {!(unit.reading && showRuby) && unit.text}
-                </Box>
-              );
-            })}
+            <SpokenUnits units={units} current={current} showRuby={showRuby} />
           </Typography>
         }
         translation={

@@ -41,6 +41,22 @@ export type AudioTimes = {
   exact: boolean;
 };
 
+/**
+ * The line a moment falls on and how far into it, in seconds: past the clip's own length it is in
+ * the pause after that line.
+ */
+export function locateTime(
+  starts: readonly number[],
+  seconds: number
+): { index: number; offset: number } {
+  const index = Math.max(
+    0,
+    starts.findLastIndex((start) => start <= seconds)
+  );
+
+  return { index, offset: Math.max(0, seconds - (starts[index] ?? 0)) };
+}
+
 /** The guessed length of a line with no clip length yet (or read by Web Speech). */
 const guessSeconds = (text: string) => 0.5 + text.length * 0.16;
 
@@ -64,6 +80,8 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
   let rate = 1;
   /** When the pause after the current line began (performance.now), null while a line is read. */
   let gapStartedAt: number | null = null;
+  /** When the current line began (performance.now), the clock of a line with no clip position. */
+  let lineStartedAt = 0;
 
   /** The pause after line `lineIndex` in ms at normal speed (0 after the last line). */
   const gapAfter = (lineIndex: number) => {
@@ -144,7 +162,19 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     }
   };
 
-  const playLine = (lineIndex: number) => {
+  /** Waits out the pause after a line, `skip` seconds of it already over, then reads the next. */
+  const startGap = (lineIndex: number, skip = 0) => {
+    gapStartedAt = performance.now() - (skip * 1000) / rate;
+    timer = setTimeout(
+      () => {
+        timer = null;
+        playLine(lineIndex + 1);
+      },
+      Math.max(0, gapAfter(lineIndex) - skip * 1000) / rate
+    );
+  };
+
+  const playLine = (lineIndex: number, startAt = 0) => {
     const line = lines[lineIndex];
 
     if (!line) {
@@ -160,6 +190,7 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     status = 'playing';
     index = lineIndex;
     last = lineIndex;
+    lineStartedAt = performance.now();
     publish();
     // Fetch the next clip now, so it starts right after the pause instead of after a download.
     const next = lines[lineIndex + 1];
@@ -170,6 +201,7 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
 
     speakJapanese(line.text, line.voice, {
       rate,
+      startAt,
       onInterrupt: interrupt,
       onEnd: () => {
         if (lineGeneration === generation) {
@@ -192,14 +224,44 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
       return;
     }
 
-    gapStartedAt = performance.now();
-    timer = setTimeout(
-      () => {
-        timer = null;
-        playLine(lineIndex + 1);
-      },
-      gapAfter(lineIndex) / rate
-    );
+    startGap(lineIndex);
+  };
+
+  /** Where the reading is in time, see `times` below. */
+  const readTimes = (): AudioTimes => {
+    const { starts, clips, total, exact } = readTimeline();
+
+    if (index === null) {
+      return { elapsed: last === null ? 0 : total, total, exact };
+    }
+
+    const line = lines[index];
+
+    if (!line) {
+      return { elapsed: total, total, exact };
+    }
+
+    if (gapStartedAt !== null) {
+      const gap = Math.min(
+        ((performance.now() - gapStartedAt) * rate) / 1000,
+        gapAfter(index) / 1000
+      );
+
+      return { elapsed: starts[index] + clips[index] + gap, total, exact };
+    }
+
+    // Paused in the pause after the line: the line itself is over.
+    if (status === 'paused' && resumeBy === 'next') {
+      return { elapsed: starts[index] + clips[index], total, exact };
+    }
+
+    const position =
+      line.voice === undefined ? undefined : voicevoxPlaybackMs(line.text, line.voice);
+    // Web Speech and a fallback clip have no position: go by the clock, so the bar keeps moving.
+    const clock = status === 'playing' ? (performance.now() - lineStartedAt) * rate : 0;
+    const played = (position ?? clock) / 1000;
+
+    return { elapsed: starts[index] + Math.min(played, clips[index]), total, exact };
   };
 
   return {
@@ -254,42 +316,48 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     },
 
     /**
+     * Read on from a moment, in seconds at normal speed (a click on the progress bar, 5 seconds
+     * back or forward), whatever the state. A moment in the pause after a line waits out the rest
+     * of that pause.
+     */
+    seek(seconds: number) {
+      const { starts, clips, total } = readTimeline();
+      const { index: lineIndex, offset } = locateTime(
+        starts,
+        Math.max(0, Math.min(seconds, total))
+      );
+
+      if (offset < clips[lineIndex]) {
+        playLine(lineIndex, offset);
+
+        return;
+      }
+
+      // The very end: hear the last moment of the last line rather than nothing.
+      if (lineIndex >= lines.length - 1) {
+        playLine(lineIndex, Math.max(0, clips[lineIndex] - 1));
+
+        return;
+      }
+
+      clearTimer();
+      // Stops the line being read, whose end must not start another pause.
+      status = 'idle';
+      cancelSpeech();
+      generation++;
+      status = 'playing';
+      index = lineIndex;
+      last = lineIndex;
+      publish();
+      startGap(lineIndex, offset - clips[lineIndex]);
+    },
+
+    /**
      * Where the reading is in time, read live (React state can lag a frame behind a line change):
      * 0 before the start, the total once it has ended. It runs on through the pauses and answer
-     * times; a Web Speech line has no position, so it stays at its start until it ends.
+     * times; a Web Speech line has no position, so it goes by the clock and its guessed length.
      */
-    times(): AudioTimes {
-      const { starts, clips, total, exact } = readTimeline();
-
-      if (index === null) {
-        return { elapsed: last === null ? 0 : total, total, exact };
-      }
-
-      const line = lines[index];
-
-      if (!line) {
-        return { elapsed: total, total, exact };
-      }
-
-      if (gapStartedAt !== null) {
-        const gap = Math.min(
-          ((performance.now() - gapStartedAt) * rate) / 1000,
-          gapAfter(index) / 1000
-        );
-
-        return { elapsed: starts[index] + clips[index] + gap, total, exact };
-      }
-
-      // Paused in the pause after the line: the line itself is over.
-      if (status === 'paused' && resumeBy === 'next') {
-        return { elapsed: starts[index] + clips[index], total, exact };
-      }
-
-      const played =
-        line.voice === undefined ? 0 : (voicevoxPlaybackMs(line.text, line.voice) ?? 0) / 1000;
-
-      return { elapsed: starts[index] + Math.min(played, clips[index]), total, exact };
-    },
+    times: readTimes,
 
     stop() {
       if (status === 'idle') {
@@ -350,6 +418,7 @@ export function useDialoguePlayer(lines: DialoguePlayLine[], rate = 1) {
     ...state,
     toggle: player.toggle,
     playFrom: player.playFrom,
+    seek: player.seek,
     times: player.times
   };
 }

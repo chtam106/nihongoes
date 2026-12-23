@@ -18,6 +18,15 @@ describe('listening exercises', () => {
     }
   });
 
+  it('keeps the exercises of one kind together', () => {
+    for (const level of LISTENING_LEVELS) {
+      const kinds = LISTENING_EXERCISES[level].map((exercise) => exercise.kind);
+      const runs = kinds.filter((kind, index) => kind !== kinds[index - 1]);
+
+      expect(runs).toEqual([...new Set(kinds)]);
+    }
+  });
+
   it('has a known speaker on every line, 4 choices (3 when only spoken) and a valid answer on every question', () => {
     for (const exercise of LISTENING_LEVELS.flatMap((level) => LISTENING_EXERCISES[level])) {
       const ids = new Set(exercise.speakers.map((speaker) => speaker.id));

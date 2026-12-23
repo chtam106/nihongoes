@@ -11,6 +11,11 @@ type CollapsibleSectionProps = {
   children: ReactNode;
   /** Start open (default closed, so a page of reference info stays short). */
   defaultOpen?: boolean;
+  /** Set both to open it from outside (the listening player's transcript button). */
+  open?: boolean;
+  onOpenChange?: (open: boolean) => void;
+  /** Called once it has finished opening. */
+  onOpened?: () => void;
 };
 
 /**
@@ -20,9 +25,13 @@ type CollapsibleSectionProps = {
 export function CollapsibleSection({
   title,
   children,
-  defaultOpen = false
+  defaultOpen = false,
+  open: controlledOpen,
+  onOpenChange,
+  onOpened
 }: CollapsibleSectionProps) {
-  const [open, setOpen] = useState(defaultOpen);
+  const [ownOpen, setOwnOpen] = useState(defaultOpen);
+  const open = controlledOpen ?? ownOpen;
   const contentId = useId();
 
   return (
@@ -30,7 +39,10 @@ export function CollapsibleSection({
       <ButtonBase
         aria-expanded={open}
         aria-controls={contentId}
-        onClick={() => setOpen((value) => !value)}
+        onClick={() => {
+          setOwnOpen(!open);
+          onOpenChange?.(!open);
+        }}
         sx={{
           width: '100%',
           display: 'flex',
@@ -55,7 +67,7 @@ export function CollapsibleSection({
           }}
         />
       </ButtonBase>
-      <Collapse in={open}>
+      <Collapse in={open} onEntered={onOpened}>
         <Box id={contentId} sx={{ px: { xs: 2, md: 3 }, pb: { xs: 2, md: 3 } }}>
           {children}
         </Box>
