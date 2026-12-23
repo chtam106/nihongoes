@@ -12,6 +12,7 @@ export type MockMondaiKind =
   | 'orthography'
   | 'contextualVocab'
   | 'paraphrase'
+  | 'usage'
   | 'grammarForm'
   | 'sentenceComposition'
   | 'textGrammar'
@@ -106,7 +107,13 @@ export type MockScene =
   | 'offerTea'
   | 'seeOff'
   | 'askKanji'
-  | 'inviteTennis';
+  | 'inviteTennis'
+  | 'askWindow'
+  | 'leaveEarly'
+  | 'copyMachine'
+  | 'droppedWallet'
+  | 'noPhotos'
+  | 'carryBooks';
 
 /** One picture choice of a listening question, drawn by `MockPictureView`. */
 export type MockPicture =

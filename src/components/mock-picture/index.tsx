@@ -978,6 +978,119 @@ function InviteTennis() {
   );
 }
 
+/** へやが あついです: a person fans themselves by a closed window, asks the other in the room. */
+function AskWindow() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <rect x={20} y={36} width={70} height={74} />
+      <path d="M55 36 V110 M49 72 V80 M61 72 V80" />
+      <circle cx={38} cy={54} r={6} strokeWidth={1.2} />
+      <Person x={120} y={164} arms="M-11 -58 L-26 -72 M11 -58 L20 -66 L14 -78" />
+      <path d="M137 88 Q143 92 137 98 M146 70 Q152 74 146 80" strokeWidth={1.2} />
+      <path d="M198 124 H288 M206 124 V164 M280 124 V164" />
+      <Person x={240} y={164} seated arms="M-11 -58 L-18 -42 M11 -58 L16 -38" />
+      <path d="M198 124 H288" />
+      <SpeakerArrow x={120} y={77} />
+    </>
+  );
+}
+
+/** ねつが あるので はやく かえりたいです: a worker, hand on the forehead, at the boss's desk. */
+function LeaveEarly() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <Person x={100} y={164} arms="M-11 -58 L-22 -68 L-8 -80 M11 -58 L16 -32" />
+      <path d="M118 74 Q122 68 118 62 M126 76 Q130 70 126 64" strokeWidth={1.2} />
+      <circle cx={160} cy={34} r={14} />
+      <path d="M160 34 V25 M160 34 L152 30" />
+      <g transform="translate(500 0) scale(-1 1)">
+        <Person x={246} y={164} seated tall arms="M-11 -58 L-16 -40 M11 -58 L24 -44" />
+      </g>
+      <path d="M170 116 H240 V164 M176 116 V164 M170 116 V126 H240" fill={PAPER} />
+      <rect x={184} y={90} width={30} height={20} fill={PAPER} />
+      <path d="M199 110 V116" />
+      <SpeakerArrow x={100} y={77} />
+    </>
+  );
+}
+
+/** コピーきの つかいかたが わかりません: a puzzled person at a copier, a colleague beside. */
+function CopyMachine() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <rect x={24} y={104} width={72} height={60} />
+      <path d="M20 104 H100 L94 90 H26 Z M24 124 H96 M34 136 H86 M34 148 H86" />
+      <circle cx={84} cy={97} r={2} />
+      <path d="M36 90 L42 78 H76 L78 90" />
+      <Person x={132} y={164} arms="M-11 -58 L-32 -62 M11 -58 L22 -66 L12 -78" />
+      <path d="M158 50 Q158 41 166 41 Q175 41 175 50 Q175 56 166 59 V64 M166 70 V71" />
+      <Person x={236} y={164} arms="M-11 -58 L-16 -32 M11 -58 L4 -40" />
+      <rect x={222} y={112} width={18} height={22} fill={PAPER} />
+      <SpeakerArrow x={132} y={77} />
+    </>
+  );
+}
+
+/** まえの ひとが さいふを おとしました: a wallet lies between two walkers, the one behind calls. */
+function DroppedWallet() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <Person x={84} y={164} arms="M-11 -58 L-16 -32 M11 -58 L30 -62" />
+      <rect x={148} y={150} width={26} height={14} rx={2} fill={PAPER} />
+      <path d="M148 155 H174 M166 158 H174" strokeWidth={1.2} />
+      <path d="M176 132 Q168 136 164 144 M186 138 Q178 141 175 148" strokeWidth={1.2} />
+      <Person x={226} y={164} arms="M-11 -58 L-20 -36 M11 -58 L20 -38" />
+      <rect x={236} y={124} width={24} height={20} rx={3} fill={PAPER} />
+      <path d="M241 124 Q248 114 255 124" />
+      <path d="M268 90 H290 M284 85 L290 90 L284 95" strokeWidth={1.2} />
+      <SpeakerArrow x={84} y={77} />
+    </>
+  );
+}
+
+/** びじゅつかんで しゃしんを とる ひとが います: museum staff speaks to a visitor with a camera. */
+function NoPhotos() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <Person x={76} y={164} tall arms="M-11 -58 L-16 -32 M11 -58 L28 -66" />
+      <path d="M64 88 H88 M70 84 H82" />
+      <Person x={176} y={164} arms="M-11 -58 L2 -70 L16 -74 M11 -58 L24 -70" />
+      <rect x={190} y={82} width={20} height={14} rx={2} fill={PAPER} />
+      <circle cx={203} cy={89} r={4} />
+      <rect x={236} y={34} width={66} height={56} />
+      <rect x={242} y={40} width={54} height={44} />
+      <path d="M242 78 L258 60 L270 72 L280 62 L296 78" />
+      <circle cx={284} cy={50} r={4} />
+      <rect x={114} y={28} width={34} height={34} />
+      <circle cx={131} cy={45} r={13} />
+      <path d="M123 41 H139 V51 H123 Z M122 54 L140 36" strokeWidth={1.4} />
+      <SpeakerArrow x={76} y={68} />
+    </>
+  );
+}
+
+/** せんせいが おもい ほんを もって います: a student offers to help a teacher with a pile of books. */
+function CarryBooks() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <Person x={96} y={164} arms="M-11 -58 L-16 -32 M11 -58 L32 -54" />
+      <Person x={214} y={164} tall arms="M-11 -58 L-30 -38 M11 -58 L-8 -36" />
+      <rect x={164} y={112} width={40} height={10} fill={PAPER} />
+      <rect x={168} y={102} width={36} height={10} fill={PAPER} />
+      <rect x={164} y={92} width={38} height={10} fill={PAPER} />
+      <rect x={170} y={82} width={32} height={10} fill={PAPER} />
+      <path d="M236 70 Q242 76 236 82 M246 66 Q252 72 246 78" strokeWidth={1.2} />
+      <SpeakerArrow x={96} y={77} />
+    </>
+  );
+}
+
 const SCENES: Record<MockScene, () => ReactNode> = {
   greetTeacher: GreetTeacher,
   borrowPen: BorrowPen,
@@ -996,7 +1109,13 @@ const SCENES: Record<MockScene, () => ReactNode> = {
   offerTea: OfferTea,
   seeOff: SeeOff,
   askKanji: AskKanji,
-  inviteTennis: InviteTennis
+  inviteTennis: InviteTennis,
+  askWindow: AskWindow,
+  leaveEarly: LeaveEarly,
+  copyMachine: CopyMachine,
+  droppedWallet: DroppedWallet,
+  noPhotos: NoPhotos,
+  carryBooks: CarryBooks
 };
 
 type MockPictureViewProps = {

@@ -5,7 +5,7 @@ import { parseRubyText } from '@/utils/ruby-text.ts';
 import type { MockMondaiKind } from '@/types/mock-test.ts';
 
 /** Question count of each mondai on the real N5 paper. */
-const N5_COUNTS: Record<MockMondaiKind, number> = {
+const N5_COUNTS: Partial<Record<MockMondaiKind, number>> = {
   kanjiReading: 7,
   orthography: 5,
   contextualVocab: 6,
@@ -22,17 +22,41 @@ const N5_COUNTS: Record<MockMondaiKind, number> = {
   quickResponse: 6
 };
 
+/** Question count of each mondai on the N4 paper (since December 2020). */
+const N4_COUNTS: Partial<Record<MockMondaiKind, number>> = {
+  kanjiReading: 7,
+  orthography: 5,
+  contextualVocab: 8,
+  paraphrase: 4,
+  usage: 4,
+  grammarForm: 13,
+  sentenceComposition: 4,
+  textGrammar: 4,
+  shortReading: 3,
+  midReading: 3,
+  infoRetrieval: 2,
+  taskListening: 8,
+  pointListening: 7,
+  utteranceListening: 5,
+  quickResponse: 8
+};
+
+const CASES = [
+  ...MOCK_TESTS.n5.map((test) => ({ level: 'n5', id: test.id, test, counts: N5_COUNTS })),
+  ...MOCK_TESTS.n4.map((test) => ({ level: 'n4', id: test.id, test, counts: N4_COUNTS }))
+];
+
 const SPOKEN_ONLY: MockMondaiKind[] = ['utteranceListening', 'quickResponse'];
 
-describe.each(MOCK_TESTS.n5)('n5 mock test data: $id', (n5MockTest) => {
-  const mondai = n5MockTest.sections.flatMap((section) => section.mondai);
+describe.each(CASES)('$level mock test data: $id', ({ test: mockTest, counts }) => {
+  const mondai = mockTest.sections.flatMap((section) => section.mondai);
 
-  it('has the real N5 question counts', () => {
+  it('has the real question counts of its level', () => {
     for (const item of mondai) {
-      expect(item.questions.length, item.id).toBe(N5_COUNTS[item.kind]);
+      expect(item.questions.length, item.id).toBe(counts[item.kind]);
     }
 
-    expect(new Set(mondai.map((item) => item.kind)).size).toBe(Object.keys(N5_COUNTS).length);
+    expect(new Set(mondai.map((item) => item.kind)).size).toBe(Object.keys(counts).length);
   });
 
   it('gives every question (and listening example) valid choices and a right answer', () => {
@@ -50,7 +74,7 @@ describe.each(MOCK_TESTS.n5)('n5 mock test data: $id', (n5MockTest) => {
   });
 
   it('has unique question ids', () => {
-    const ids = mockQuestionsOf(n5MockTest).map((entry) => entry.question.id);
+    const ids = mockQuestionsOf(mockTest).map((entry) => entry.question.id);
 
     expect(new Set(ids).size).toBe(ids.length);
   });
@@ -91,7 +115,7 @@ describe.each(MOCK_TESTS.n5)('n5 mock test data: $id', (n5MockTest) => {
   });
 
   it('writes well-formed ruby markup', () => {
-    for (const { question } of mockQuestionsOf(n5MockTest)) {
+    for (const { question } of mockQuestionsOf(mockTest)) {
       const texts = [
         question.prompt ?? '',
         ...(question.choices ?? []),
