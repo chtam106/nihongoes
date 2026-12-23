@@ -180,11 +180,11 @@ The public privacy policy is `https://nihongoes.com/privacy`.
 
 ### Account sync (Supabase)
 
-Flashcards, the review list and settings are saved in the browser. Signing in from the account button in the header (Google, through Supabase Auth) keeps them in the Supabase project `nihongoes-backend` and syncs on its own: collections and settings in one row of `user_data`, each review card in its own row of `review_cards`. A change is sent a few seconds later, only the cards that changed; opening a page downloads the row only when another device changed it, plus the cards changed since the last sync. Signing in on a browser replaces its data with the account's when the account has data. A learner who never signed in loads no Supabase code.
+Flashcards, the review list and settings are saved in the browser. Signing in from the account button in the header (Google, through Supabase Auth) keeps them in the Supabase project `nihongoes-backend` and syncs on its own: settings and mock test results in one row of `user_data`, each flashcard collection in its own row of `flashcard_collections`, each review card in its own row of `review_cards`. A change is sent a few seconds later, only what changed; opening a page downloads the row only when another device changed it, plus the collections and cards changed since the last sync. Signing in on a browser replaces its data with the account's when the account has data. A learner who never signed in loads no Supabase code.
 
 Setup:
 
-1. Run `supabase/migrations/0001_user_data.sql`, then `0002_review_cards.sql`, in the Supabase SQL editor (the tables and their row level security: each account reads and writes only its own rows). An account synced before `0002` moves its review cards to `review_cards` on its next sync.
+1. Run `supabase/migrations/0001_user_data.sql`, `0002_review_cards.sql`, then `0003_flashcard_collections.sql`, in the Supabase SQL editor (the tables and their row level security: each account reads and writes only its own rows). An account synced before `0002` moves its review cards to `review_cards` on its next sync, and one synced before `0003` its collections to `flashcard_collections`. Run a new migration before deploying the code that needs it.
 2. Authentication > Providers > Google: turn it on with a Google OAuth web client, whose authorized redirect URI is the callback URL Supabase shows there.
 3. Authentication > URL Configuration: Site URL `https://nihongoes.com`, Redirect URLs `http://localhost:3000/**`, `https://stg.nihongoes.com/**`, `https://nihongoes.com/**`.
 4. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (Project Settings > API) in `.env.local` and on Vercel. Never use the service_role / secret key.

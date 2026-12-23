@@ -7,7 +7,9 @@ import {
   parseAccountData,
   planSync,
   readLocalAccountData,
+  parseRemoteCollection,
   reconcileCards,
+  reconcileCollections,
   writeLocalAccountData
 } from '@/features/account-sync/account-data.ts';
 
@@ -41,32 +43,41 @@ describe('planSync', () => {
 
 describe('parseAccountData', () => {
   it('reads an empty or broken row as empty', () => {
-    expect(parseAccountData(null)).toEqual({ ...EMPTY_ACCOUNT_DATA, legacyCards: null });
-    expect(parseAccountData([1])).toEqual({ ...EMPTY_ACCOUNT_DATA, legacyCards: null });
+    expect(parseAccountData(null)).toEqual({
+      ...EMPTY_ACCOUNT_DATA,
+      legacyCards: null,
+      legacyCollections: null
+    });
+    expect(parseAccountData([1])).toEqual({
+      ...EMPTY_ACCOUNT_DATA,
+      legacyCards: null,
+      legacyCollections: null
+    });
   });
 
-  it('reads the account shape and a store at the top level', () => {
+  it('reads the collections an older row still holds, also at the top level', () => {
     const store = { overrides: [{ id: 'mine', name: 'Verbs', cards: [] }], hidden: [] };
 
-    expect(parseAccountData({ store }).store.overrides[0]?.id).toBe('mine');
-    expect(parseAccountData({ ...store, reviews: {} }).store.overrides[0]?.id).toBe('mine');
+    expect(parseAccountData({ store }).legacyCollections?.[0]?.id).toBe('mine');
+    expect(parseAccountData({ ...store, reviews: {} }).legacyCollections?.[0]?.id).toBe('mine');
+    expect(parseAccountData({ settings: {} }).legacyCollections).toBeNull();
   });
 });
 
 describe('mergeAccountData', () => {
-  it('joins collections and keeps the newer setting', () => {
+  it('joins the collection order and keeps the newer setting', () => {
     const key = 'NIHONGOES_FLASHCARD_AUTO_SPEAK';
     const local = parseAccountData({
-      store: { overrides: [{ id: 'a', name: 'A', cards: [] }], hidden: [] },
+      collectionOrder: ['a', 'b'],
       settings: { [key]: { value: 'true', at: 2_000 } }
     });
     const remote = parseAccountData({
-      store: { overrides: [{ id: 'b', name: 'B', cards: [] }], hidden: [] },
+      collectionOrder: ['c', 'b'],
       settings: { [key]: { value: 'false', at: 1_000 } }
     });
     const merged = mergeAccountData(local, remote);
 
-    expect(merged.store.overrides.map((collection) => collection.id).sort()).toEqual(['a', 'b']);
+    expect(merged.collectionOrder).toEqual(['a', 'b', 'c']);
     expect(merged.settings[key]?.value).toBe('true');
   });
 });
@@ -84,15 +95,39 @@ describe('writeLocalAccountData', () => {
     );
     window.localStorage.setItem(key, 'true');
 
-    writeLocalAccountData(
-      parseAccountData({
-        store: { overrides: [{ id: 'mine', name: 'Mine', cards: [] }], hidden: [] }
-      })
-    );
+    writeLocalAccountData(EMPTY_ACCOUNT_DATA, {
+      collections: [{ id: 'mine', name: 'Mine', cards: [] }]
+    });
 
     const local = readLocalAccountData();
-    expect(local.store.overrides.map((collection) => collection.id)).toEqual(['mine']);
+    expect(local.collectionOrder).toEqual(['mine']);
     expect(window.localStorage.getItem(key)).toBeNull();
+  });
+});
+
+describe('mock test results on the account', () => {
+  const path = '/mock-test/n5/test-1';
+  const result = (total: number, at: number) => ({ total, max: 180, passed: true, at });
+
+  afterEach(() => {
+    window.localStorage.clear();
+  });
+
+  it('travel in their own field, not in the settings', () => {
+    writeLocalAccountData(parseAccountData({ mockResults: { [path]: result(100, 1) } }));
+
+    const local = readLocalAccountData();
+    expect(local.mockResults).toEqual({ [path]: result(100, 1) });
+    expect(local.settings).toEqual({});
+  });
+
+  it('keep the attempt finished last when both sides changed', () => {
+    const merged = mergeAccountData(
+      parseAccountData({ mockResults: { [path]: result(100, 1) } }),
+      parseAccountData({ mockResults: { [path]: result(120, 2) } })
+    );
+
+    expect(merged.mockResults[path].total).toBe(120);
   });
 });
 
@@ -115,6 +150,56 @@ describe('parseAccountData with review cards', () => {
 
     expect(parsed.legacyCards).toBeNull();
     expect(parsed.reviewMeta).toEqual({ newDay: 9, newCount: 2 });
+  });
+});
+
+describe('reconcileCollections', () => {
+  const set = (id: string, ...cards: string[]) => ({
+    id,
+    name: id,
+    cards: cards.map((card) => ({ id: card, type: 'vocab' as const }))
+  });
+
+  it('sends only the collection changed here', () => {
+    const base = [set('a', '1:0'), set('b')];
+    const result = reconcileCollections([set('a', '1:0'), set('b', '1:1')], base, base);
+
+    expect(result.push).toEqual([{ id: 'b', collection: set('b', '1:1') }]);
+  });
+
+  it('takes a change and a deletion made elsewhere, sending nothing', () => {
+    const base = [set('a', '1:0'), set('b')];
+    const result = reconcileCollections(base, base, [set('a', '1:2')]);
+
+    expect(result).toEqual({ collections: [set('a', '1:2')], push: [] });
+  });
+
+  it('sends a deletion made here', () => {
+    const base = [set('a')];
+
+    expect(reconcileCollections([], base, base)).toEqual({
+      collections: [],
+      push: [{ id: 'a', collection: null }]
+    });
+  });
+
+  it('joins the cards when both sides changed a collection', () => {
+    const result = reconcileCollections(
+      [set('a', '1:0', '1:1')],
+      [set('a', '1:0')],
+      [set('a', '1:0', '1:2')]
+    );
+
+    expect(result.collections).toEqual([set('a', '1:0', '1:1', '1:2')]);
+    expect(result.push).toHaveLength(1);
+  });
+
+  it('skips a row it cannot read instead of taking it for a deletion', () => {
+    expect(parseRemoteCollection({ collection_id: 'a', collection: { cards: [] } })).toBeNull();
+    expect(parseRemoteCollection({ collection_id: 'a', collection: null })).toEqual({
+      id: 'a',
+      collection: null
+    });
   });
 });
 
