@@ -34,6 +34,8 @@ export type ListeningLine = {
   /** Written like the real paper's reading texts: N5 kanji with furigana, words spaced. */
   ja: RubyText;
   translation: Bilingual;
+  /** Guides the test taker (an instruction, the example's scene, question and answer): the player shows what it says. */
+  guide?: boolean;
   /** Silence after this line in place of the usual pause (the answer time of a JLPT question). */
   pauseAfterMs?: number;
 };

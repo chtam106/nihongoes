@@ -15,11 +15,23 @@ describe('listeningTapeLines', () => {
     throw new Error('N5 test 1 has no listening paper');
   }
 
-  const { lines, labels } = listeningTapeLines(listening);
+  const { lines, labels, translations } = listeningTapeLines(listening);
 
   it('opens and closes like the real tape', () => {
     expect(lines[0].text).toContain('ちょうかいのしけんをはじめます');
     expect(lines.at(-1)?.text).toContain('ちょうかいのしけんをおわります');
+  });
+
+  it('translates what the narrator says up to 1ばん, and no scored question', () => {
+    labels.forEach((label, index) => {
+      const guide =
+        label === null ||
+        (label.endsWith('れい') &&
+          lines[index].voice === MOCK_TEST_VOICES.narrator &&
+          !['れい', 'いち', 'に', 'さん'].includes(lines[index].text));
+
+      expect(Boolean(translations[index]), lines[index].text).toBe(guide);
+    });
   });
 
   it('plays each example (れい) with its answer before 1ばん', () => {
