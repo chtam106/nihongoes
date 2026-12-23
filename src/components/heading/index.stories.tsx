@@ -15,7 +15,7 @@ const meta = {
   argTypes: {
     scale: {
       control: 'inline-radio',
-      options: ['display', 'page', 'section', 'subsection']
+      options: ['display', 'page', 'section', 'subsection', 'card']
     }
   }
 } satisfies Meta<typeof Heading>;
@@ -33,6 +33,7 @@ export const AllScales: Story = {
       <Heading scale="page">Page heading</Heading>
       <Heading scale="section">Section heading</Heading>
       <Heading scale="subsection">Subsection heading</Heading>
+      <Heading scale="card">Card title</Heading>
     </Stack>
   )
 };

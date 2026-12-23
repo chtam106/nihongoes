@@ -39,27 +39,32 @@ export function voicevoxPlaybackMs(text: string, voice: number): number | undefi
     : undefined;
 }
 
-/** How much of the clip of `text` in `voice` has played, 0 to 1, while it is the one loaded. */
-export function voicevoxPlayedShare(text: string, voice: number): number | undefined {
-  const ms = voicevoxPlaybackMs(text, voice);
-  const duration = audioElement?.duration;
+/** The length in seconds of each clip loaded (preloaded or played) this session, by path. */
+const clipSeconds = new Map<string, number>();
+let clipLengthsVersion = 0;
 
-  if (ms === undefined || !duration || !Number.isFinite(duration)) {
-    return undefined;
+function rememberClipLength(path: string, audio: HTMLAudioElement) {
+  if (Number.isFinite(audio.duration) && audio.duration > 0 && !clipSeconds.has(path)) {
+    clipSeconds.set(path, audio.duration);
+    clipLengthsVersion++;
   }
-
-  return Math.min(1, ms / 1000 / duration);
 }
 
-/** The length of the clip of `text` in `voice` in seconds, while it is the one loaded. */
-export function voicevoxClipSeconds(text: string, voice: number): number | undefined {
-  const duration = audioElement?.duration;
+function rememberMissing(path: string) {
+  missingPaths.add(path);
+  clipLengthsVersion++;
+}
 
-  if (voicevoxPlaybackMs(text, voice) === undefined || !duration || !Number.isFinite(duration)) {
-    return undefined;
-  }
+/** Changes whenever the length of another clip becomes known, so a computed total can be kept. */
+export function voicevoxClipLengthsVersion(): number {
+  return clipLengthsVersion;
+}
 
-  return duration;
+/** The clip's length in seconds; null when there is no clip, undefined while it is not loaded. */
+export function voicevoxClipSeconds(text: string, voice: number): number | null | undefined {
+  const path = voicevoxAudioPath(text, voice);
+
+  return clipSeconds.get(path) ?? (missingPaths.has(path) ? null : undefined);
 }
 
 export function isVoicevoxAudioAvailable(): boolean {
@@ -125,6 +130,7 @@ export function preloadVoicevoxAudio(text: string, voice: number): void {
   const audio = new Audio();
   const settle = () => {
     pendingPreloads.delete(audio);
+    audio.onloadedmetadata = null;
     audio.oncanplaythrough = null;
     audio.onabort = null;
     audio.onerror = null;
@@ -132,10 +138,11 @@ export function preloadVoicevoxAudio(text: string, voice: number): void {
 
   pendingPreloads.add(audio);
   audio.preload = 'auto';
+  audio.onloadedmetadata = () => rememberClipLength(path, audio);
   audio.oncanplaythrough = settle;
   audio.onabort = settle;
   audio.onerror = () => {
-    missingPaths.add(path);
+    rememberMissing(path);
     settle();
   };
   audio.src = voicevoxAudioUrl(path);
@@ -177,11 +184,16 @@ export function playVoicevoxAudio(
     }
 
     playToken++;
-    missingPaths.add(path);
+    rememberMissing(path);
     onMissing();
   };
 
   audio.onerror = fail;
+  audio.onloadedmetadata = () => {
+    if (token === playToken) {
+      rememberClipLength(path, audio);
+    }
+  };
   audio.onended = () => {
     if (token === playToken) {
       onEnd?.();

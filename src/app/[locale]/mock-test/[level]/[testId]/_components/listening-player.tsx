@@ -70,32 +70,11 @@ export function useListeningTape(section: MockSection) {
     at === null ? 'ready' : player.status === 'idle' ? 'done' : player.status;
   /** The part the tape is in: the last start at or before the current line. */
   const part = at === null ? -1 : starts.findLastIndex((lineIndex) => lineIndex <= at);
-  /**
-   * How much of the tape has played, 0 to 1: each part an equal share, filled by time within it
-   * (each line's clip and the pause after it), read live from the player; null before the start.
-   */
-  const playedShare = () => {
-    const position = player.position();
-
-    if (position === null) {
-      return null;
-    }
-
-    const now = starts.findLastIndex((lineIndex) => lineIndex <= Math.floor(position));
-    const start = starts[Math.max(now, 0)];
-    const end = starts[now + 1] ?? lines.length;
-
-    return (Math.max(now, 0) + (position - start) / (end - start)) / starts.length;
-  };
-
   return {
     canSpeak,
     status,
     current: at === null ? null : labels[at],
-    /** The part being played (0-based, -1 before the start) and how many there are. */
-    part,
-    parts: starts.length,
-    playedShare,
+    times: player.times,
     hasPrevious: part > 0,
     hasNext: part >= 0 && part < starts.length - 1,
     toggle: player.toggle,
@@ -111,8 +90,8 @@ type ListeningTapeControlProps = {
 
 /**
  * The listening tape's player, in the bottom bar: one layout from the start to the end (the big
- * play / pause button between previous and next, then replay), where the tape is, and a thin bar
- * of the parts played.
+ * play / pause button between previous and next, then replay), where the tape is, and a progress
+ * bar with the time played and the length of the tape.
  */
 export function ListeningTapeControl({ section }: ListeningTapeControlProps) {
   const { t } = useTranslation();
@@ -136,13 +115,9 @@ export function ListeningTapeControl({ section }: ListeningTapeControlProps) {
       : done
         ? t('mockTest.tapeRestart')
         : t('mockTest.tapeResume');
-  const progress = () =>
-    done ? 100 : (tape.playedShare() ?? Math.max(tape.part, 0) / tape.parts) * 100;
-
   return (
     <AudioTransport
       playing={playing}
-      started={!ready}
       main={{ label: mainLabel, onClick: tape.toggle }}
       previous={{
         label: t('mockTest.tapePrevious'),
@@ -151,10 +126,9 @@ export function ListeningTapeControl({ section }: ListeningTapeControlProps) {
       }}
       next={{ label: t('mockTest.tapeNext'), onClick: tape.next, disabled: !tape.hasNext }}
       replay={{ label: t('mockTest.tapeReplay'), onClick: tape.replay, disabled: ready }}
-      progress={progress}
+      times={tape.times}
       status={
         <>
-          {done && t('mockTest.tapeDone')}
           {!ready && !done && tape.current === null && t('mockTest.tapeInstruction')}
           {!ready && !done && tape.current !== null && (
             <Box component="span" lang="ja">

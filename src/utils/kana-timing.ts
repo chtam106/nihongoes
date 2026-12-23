@@ -17,10 +17,14 @@ export type MoraQuery = {
   accent_phrases: {
     moras: { text: string; consonant_length?: number | null; vowel_length: number }[];
     pause_mora?: { vowel_length: number } | null;
+    is_interrogative?: boolean;
   }[];
   prePhonemeLength: number;
   speedScale: number;
 };
+
+/** The rising vowel the engine adds to the end of a question (か？), in seconds. */
+const RISING_END_SECONDS = 0.15;
 
 /** When each mora of a query starts, as the engine will synthesize it. */
 export function moraTimings(query: MoraQuery): MoraTime[] {
@@ -32,6 +36,10 @@ export function moraTimings(query: MoraQuery): MoraTime[] {
     for (const mora of phrase.moras) {
       timings.push([mora.text, Math.round((seconds / speed) * 1000)]);
       seconds += (mora.consonant_length ?? 0) + mora.vowel_length;
+    }
+
+    if (phrase.is_interrogative) {
+      seconds += RISING_END_SECONDS;
     }
 
     if (phrase.pause_mora) {

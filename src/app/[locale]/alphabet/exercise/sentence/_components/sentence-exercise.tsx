@@ -12,6 +12,7 @@ import {
   ToggleButtonGroup,
   Typography
 } from '@mui/material';
+import { ResultScore } from '@/components/result-score';
 import { QUIZ_ADVANCE_DELAY_MS } from '@/constants/quiz.ts';
 import { quizInputFeedbackSx } from '@/features/alphabet/exercise/exercise-ui.ts';
 import { HintText } from '@/components/hint-text';
@@ -141,13 +142,7 @@ function SentenceQuiz({ type }: SentenceQuizProps) {
         <Heading scale="page" component="h2" gutterBottom>
           {t('course.resultTitle')}
         </Heading>
-        <Typography
-          variant="h2"
-          component="p"
-          sx={{ fontWeight: 700, color: 'primary.main', my: 2 }}
-        >
-          {correctCount} / {total}
-        </Typography>
+        <ResultScore score={correctCount} total={total} />
         <Typography variant="body1" color="text.secondary" sx={{ mb: 3 }}>
           {resultMessage}
         </Typography>
@@ -176,7 +171,7 @@ function SentenceQuiz({ type }: SentenceQuizProps) {
           component="p"
           lang="ja"
           sx={{
-            fontSize: { xs: 26, sm: 32 },
+            fontSize: { xs: 28, sm: 32 },
             lineHeight: 1.4,
             fontWeight: 500
           }}

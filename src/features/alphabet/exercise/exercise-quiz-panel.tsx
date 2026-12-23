@@ -11,6 +11,7 @@ import {
   type QuizQuestion,
   type ScriptPairDirection
 } from '@/features/alphabet/exercise/exercise-quiz.ts';
+import { ResultScore } from '@/components/result-score';
 import { quizInputFeedbackSx, resultBorderSx } from '@/features/alphabet/exercise/exercise-ui.ts';
 import { useExerciseQuiz } from '@/features/alphabet/exercise/use-exercise-quiz.ts';
 import { Heading } from '@/components/heading';
@@ -346,13 +347,7 @@ export function ExerciseQuiz({
         <Heading scale="page" component="h2" gutterBottom>
           {t('course.resultTitle')}
         </Heading>
-        <Typography
-          variant="h2"
-          component="p"
-          sx={{ fontWeight: 700, color: 'primary.main', my: 2 }}
-        >
-          {quiz.score} / {quiz.total}
-        </Typography>
+        <ResultScore score={quiz.score} total={quiz.total} />
         <Typography variant="body1" color="text.secondary" sx={{ mb: 3 }}>
           {resultMessage}
         </Typography>

@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type MouseEvent } from 'react';
 import { Box, Paper, Stack, ToggleButton, ToggleButtonGroup, Typography } from '@mui/material';
+import { ResultScore } from '@/components/result-score';
 import { Heading } from '@/components/heading';
 import { storageKey } from '@/constants/site.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
@@ -303,13 +304,7 @@ function KanjiQuiz({ trackSlug, lesson, direction }: KanjiQuizProps) {
         <Heading scale="page" component="h2" gutterBottom>
           {t('course.resultTitle')}
         </Heading>
-        <Typography
-          variant="h2"
-          component="p"
-          sx={{ fontWeight: 700, color: 'primary.main', my: 2 }}
-        >
-          {score} / {total}
-        </Typography>
+        <ResultScore score={score} total={total} />
         <Typography variant="body1" color="text.secondary" sx={{ mb: 3 }}>
           {resultMessage}
         </Typography>

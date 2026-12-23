@@ -168,7 +168,7 @@ export default async function Page({ params }: PageProps) {
                 <Stack spacing={3}>
                   {sample.sections.map((section) => (
                     <Box key={section.id} component="section">
-                      <Heading component="h3" lang="ja">
+                      <Heading component="h3" scale="subsection" lang="ja">
                         {section.titleJa}
                       </Heading>
                       <Typography variant="body1" color="text.secondary">
@@ -225,7 +225,7 @@ export default async function Page({ params }: PageProps) {
             id={mockLevelAnchor(level)}
             sx={{ scrollMarginTop: { xs: 72, sm: 80 } }}
           >
-            <Heading component="h3" sx={{ mb: 1.5 }}>
+            <Heading component="h3" scale="subsection" sx={{ mb: 1.5 }}>
               {mockLevelName(level)} ({MOCK_TESTS[level].length})
             </Heading>
             <Box
@@ -250,7 +250,7 @@ export default async function Page({ params }: PageProps) {
                       sx={{ userSelect: 'text', height: '100%' }}
                     >
                       <CardContent>
-                        <Heading component="h4" scale="subsection">
+                        <Heading component="h4" scale="card">
                           {test.title[locale]}
                         </Heading>
                         <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>

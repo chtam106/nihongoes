@@ -105,7 +105,7 @@ export default async function Page({ params }: PageProps<{ jlptLevel: string }>)
             <Stack spacing={3}>
               {course.modules.map((module) => (
                 <Box key={`${module.from}-${module.to}`}>
-                  <Heading component="h3" sx={{ mb: 1.5 }}>
+                  <Heading component="h3" scale="subsection" sx={{ mb: 1.5 }}>
                     {module.title[locale]}
                   </Heading>
                   <Stack spacing={1.5}>

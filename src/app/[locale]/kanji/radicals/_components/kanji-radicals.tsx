@@ -217,7 +217,7 @@ function RadicalCardContent({ radical, index, usageCount, colors }: RadicalCardC
           position: 'absolute',
           top: 0,
           left: 0,
-          fontSize: 12,
+          fontSize: 14,
           lineHeight: 1,
           fontWeight: 600,
           color: colors?.number ?? 'text.secondary'

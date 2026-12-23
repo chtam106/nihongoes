@@ -19,7 +19,20 @@ export const LISTENING_IDS: Record<ListeningLevel, readonly string[]> = {
     'weekend-plans',
     'kyoto-trip',
     'umbrella-story',
-    'store-announcement'
+    'store-announcement',
+    'my-day',
+    'restaurant',
+    'at-the-doctor',
+    'lost-bag',
+    'birthday-present',
+    'which-train',
+    'running-late',
+    'lost-cat-story',
+    'weather-forecast',
+    'jlpt-task',
+    'jlpt-point',
+    'jlpt-utterance',
+    'jlpt-response'
   ]
 };
 

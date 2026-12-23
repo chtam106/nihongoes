@@ -87,7 +87,7 @@ export function ChoiceButton({ children, state, dimmed, onClick, lang }: ChoiceB
           overflow: 'visible',
           py: 1,
           textTransform: 'none',
-          fontSize: '1.05rem',
+          fontSize: '1rem',
           borderWidth: 1,
           ...(!filled && quizChoiceSx),
           ...(dimmed &&

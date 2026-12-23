@@ -63,7 +63,7 @@ export default async function Page({ params }: PageProps) {
                     sx={{ userSelect: 'text', height: '100%' }}
                   >
                     <CardContent>
-                      <Heading component="h3" scale="subsection">
+                      <Heading component="h3">
                         {index + 1}. {exercise.title[locale]}
                       </Heading>
                       <Typography

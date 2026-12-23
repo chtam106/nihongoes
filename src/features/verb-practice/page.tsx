@@ -133,9 +133,13 @@ export function VerbPracticePage({ mode, groups, initialDeck }: VerbPracticePage
               >
                 <Typography
                   lang="ja"
-                  variant="h3"
                   component="p"
-                  sx={{ fontWeight: 600, fontFamily: 'var(--font-noto-sans-jp)' }}
+                  sx={{
+                    fontSize: { xs: '2.25rem', md: '3rem' },
+                    lineHeight: 1.2,
+                    fontWeight: 600,
+                    fontFamily: 'var(--font-noto-sans-jp)'
+                  }}
                 >
                   <FuriganaText {...displayVerbForm(question.verb, question.verb.masu)} />
                 </Typography>

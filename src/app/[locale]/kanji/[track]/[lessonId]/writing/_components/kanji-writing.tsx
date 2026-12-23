@@ -54,7 +54,7 @@ function KanjiWriting({ trackSlug, trackName, lesson }: KanjiWritingProps) {
                     aria-pressed={selected}
                     aria-label={`${entry.char} - ${entry.meaning[locale]}`}
                     onClick={() => setIndex(entryIndex)}
-                    sx={{ minWidth: 48, width: 48, height: 48, p: 0, fontSize: '1.4rem' }}
+                    sx={{ minWidth: 48, width: 48, height: 48, p: 0, fontSize: '1.375rem' }}
                   >
                     {entry.char}
                   </Button>
