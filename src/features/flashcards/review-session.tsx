@@ -526,7 +526,7 @@ export function ReviewSession({
     );
   }
 
-  const buttonSx = { minHeight: 56, textTransform: 'none', fontWeight: 600 } as const;
+  const buttonSx = { minHeight: 48, textTransform: 'none', fontWeight: 600 } as const;
 
   const aside = (
     <>
@@ -544,8 +544,7 @@ export function ReviewSession({
           mt: 1.75,
           pt: 1.75,
           borderTop: 1,
-          borderColor: 'divider',
-          '@media (pointer: coarse)': { display: 'none' }
+          borderColor: 'divider'
         }}
       >
         <FlashcardAsideSection>
@@ -628,8 +627,6 @@ export function ReviewSession({
             role="group"
             aria-label={t('flashcards.reviewGradeLabel')}
             sx={{
-              // 32px above, with the 16px gap.
-              '&&': { mt: 2 },
               width: '100%',
               maxWidth: FLASHCARD_MAX_WIDTH,
               display: 'grid',
