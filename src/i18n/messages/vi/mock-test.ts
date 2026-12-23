@@ -49,7 +49,7 @@ export const mockTest = {
     quickResponse:
       'Nghe một câu nói ngắn và chọn câu đáp lại phù hợp. Không có gì in trên đề, ba lựa chọn chỉ được đọc.'
   },
-  testsHeading: 'Đề thi thử',
+  testsHeading: 'Đề thi thử {level}',
   levelTitle: 'Thi thử {level}',
   levelIntro: 'Làm đề như thi thật, nộp bài xong xem điểm và giải thích từng câu.',
   lastResult: '{total} / {max} -',

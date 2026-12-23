@@ -217,7 +217,6 @@ export default async function Page({ params }: PageProps) {
           })}
         </Stack>
 
-        <Heading component="h2">{t('testsHeading')}</Heading>
         {MOCK_LEVELS_WITH_TESTS.map((level) => (
           <Box
             key={level}
@@ -225,8 +224,8 @@ export default async function Page({ params }: PageProps) {
             id={mockLevelAnchor(level)}
             sx={{ scrollMarginTop: { xs: 72, sm: 80 } }}
           >
-            <Heading component="h3" scale="subsection" sx={{ mb: 1.5 }}>
-              {mockLevelName(level)} ({MOCK_TESTS[level].length})
+            <Heading component="h2" scale="subsection" sx={{ mb: 1.5 }}>
+              {t('testsHeading', { level: mockLevelName(level) })} ({MOCK_TESTS[level].length})
             </Heading>
             <Box
               sx={{
@@ -247,7 +246,7 @@ export default async function Page({ params }: PageProps) {
                     sx={{ userSelect: 'text', height: '100%' }}
                   >
                     <CardContent>
-                      <Heading component="h4" scale="card">
+                      <Heading component="h3" sx={{ fontSize: '1rem', fontWeight: 400 }}>
                         {test.title[locale]}
                       </Heading>
                       <LastResultSummary path={mockTestPath(level, test.id)} />
