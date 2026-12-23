@@ -1091,6 +1091,141 @@ function CarryBooks() {
   );
 }
 
+/** えきへ いきたいですが、みちが わかりません: a person with a map asks a passer-by at a fork. */
+function AskWay() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <path d="M190 164 L226 96 M206 164 L236 110 L262 164 M244 96 L278 164" strokeWidth={1.4} />
+      <path
+        d="M235 96 V34 M235 40 H276 L284 47 L276 54 H235 M235 62 H200 L192 69 L200 76 H235"
+        fill={PAPER}
+      />
+      <Person x={76} y={164} arms="M-11 -58 L-4 -42 L10 -46 M11 -58 L18 -46" />
+      <path
+        d="M78 104 L88 108 L98 104 L108 108 V126 L98 122 L88 126 L78 122 Z M88 108 V126 M98 104 V122"
+        fill={PAPER}
+      />
+      <path d="M104 62 Q104 53 112 53 Q121 53 121 62 Q121 68 112 71 V76 M112 82 V83" />
+      <Person x={156} y={164} tall />
+      <SpeakerArrow x={76} y={77} />
+    </>
+  );
+}
+
+/** ともだちに かりた ほんを よごしました: a person holds out an open book with a stain to its owner. */
+function DirtyBook() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <Person x={84} y={164} arms="M-11 -58 L4 -42 L24 -46 M11 -58 L28 -48" />
+      <path
+        d="M106 96 Q122 88 138 98 Q154 88 170 96 V126 Q154 118 138 128 Q122 118 106 126 Z M138 98 V128"
+        fill={PAPER}
+      />
+      <path
+        d="M146 104 Q152 98 157 104 Q165 103 162 110 Q166 117 157 116 Q150 121 148 114 Q141 110 146 104 Z"
+        fill="currentColor"
+        stroke="none"
+      />
+      <path d="M102 70 Q106 76 102 80 Q98 76 102 70 Z" strokeWidth={1.4} />
+      <Person x={226} y={164} />
+      <path d="M250 74 L258 68 M252 84 H262 M248 64 L252 55" strokeWidth={1.4} />
+      <SpeakerArrow x={84} y={77} />
+    </>
+  );
+}
+
+/** となりの へやの おんがくが うるさいです: a neighbour at the door, loud speakers in the room. */
+function LoudMusic() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <path d="M160 164 V24 H306 V164 M116 164 V62 H160" />
+      <circle cx={152} cy={120} r={2.5} fill="currentColor" />
+      <Person x={70} y={164} arms="M-11 -58 L-24 -66 L-11 -76 M11 -58 L24 -46" />
+      <path d="M40 48 L56 48 L40 60 L56 60" strokeWidth={1.4} />
+      <Person x={194} y={164} arms="M-11 -58 L-18 -34 M11 -58 L18 -34" />
+      <rect x={250} y={96} width={40} height={68} fill={PAPER} />
+      <circle cx={270} cy={114} r={9} />
+      <circle cx={270} cy={144} r={14} />
+      <circle cx={270} cy={144} r={5} />
+      <path d="M232 72 V50 L248 46 V68 M274 78 V56 L290 52 V74" />
+      <circle cx={228} cy={72} r={4} fill="currentColor" />
+      <circle cx={244} cy={68} r={4} fill="currentColor" />
+      <circle cx={270} cy={78} r={4} fill="currentColor" />
+      <circle cx={286} cy={74} r={4} fill="currentColor" />
+      <SpeakerArrow x={70} y={77} />
+    </>
+  );
+}
+
+/** せんせいの うちで しょくじを しました。もう かえります: a guest stands to go, a clock shows ten. */
+function LeaveHouse() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <circle cx={160} cy={34} r={16} />
+      <path d="M160 34 V23 M160 34 L151 29" />
+      <path d="M130 124 H226 M138 124 V164 M218 124 V164" />
+      <path d="M146 118 H172 L168 124 H150 Z M186 118 H212 L208 124 H190 Z" fill={PAPER} />
+      <Person x={92} y={164} arms="M-11 -58 L-18 -34 M11 -58 L6 -40 L2 -34" />
+      <rect x={62} y={128} width={24} height={20} rx={3} fill={PAPER} />
+      <path d="M67 128 Q74 118 81 128" />
+      <path d="M44 88 H20 M27 82 L20 88 L27 94" strokeWidth={1.4} />
+      <g transform="translate(508 0) scale(-1 1)">
+        <Person x={246} y={164} seated tall />
+      </g>
+      <SpeakerArrow x={92} y={77} />
+    </>
+  );
+}
+
+/** ホテルに にもつを おいて おきたいです: a guest with a suitcase at the front desk. */
+function HotelBag() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <path d="M176 164 V108 H296 V164 M170 108 H302 V100 H170 Z" fill={PAPER} />
+      <Person x={104} y={164} arms="M-11 -58 L-24 -42 L-30 -36 M11 -58 L30 -50" />
+      <rect x={52} y={124} width={32} height={36} rx={4} fill={PAPER} />
+      <path d="M62 124 V112 H74 V124 M52 134 H84 M52 150 H84" />
+      <circle cx={59} cy={162} r={2.5} fill="currentColor" />
+      <circle cx={77} cy={162} r={2.5} fill="currentColor" />
+      <path d="M225 99 V84 Q236 78 247 84 V99" fill={PAPER} />
+      <path d="M232 82 L236 88 L240 82" />
+      <circle cx={236} cy={68} r={12} fill={PAPER} />
+      <path d="M270 100 Q270 91 279 91 Q288 91 288 100 Z M279 91 V87" fill={PAPER} />
+      <rect x={260} y={24} width={42} height={36} />
+      <path
+        d="M267 32 V52 M281 32 V52 M295 32 V52 M267 32 L271 32 M281 32 L285 32"
+        strokeWidth={1.4}
+      />
+      <SpeakerArrow x={104} y={77} />
+    </>
+  );
+}
+
+/** ふくを かう まえに きて みたいです: a customer holds up a shirt, a fitting room behind the clerk. */
+function TryOn() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <path d="M222 164 V36 H300 V164 M222 46 H300" />
+      <path d="M228 46 Q232 100 228 152 H256 Q250 100 254 46 M236 50 V148 M245 50 V148" />
+      <path d="M264 66 H290 V136 H264 Z" />
+      <Person x={84} y={164} arms="M-11 -58 L4 -48 L24 -58 M11 -58 L30 -62" />
+      <path
+        d="M118 88 L128 82 Q134 88 140 82 L150 88 L156 102 L148 106 L145 101 V132 H123 V101 L120 106 L112 102 Z"
+        fill={PAPER}
+      />
+      <path d="M134 84 V76 Q134 71 138 73" strokeWidth={1.4} />
+      <Person x={192} y={164} tall arms="M-11 -58 L-2 -40 M11 -58 L2 -40" />
+      <SpeakerArrow x={84} y={77} />
+    </>
+  );
+}
+
 const SCENES: Record<MockScene, () => ReactNode> = {
   greetTeacher: GreetTeacher,
   borrowPen: BorrowPen,
@@ -1115,7 +1250,13 @@ const SCENES: Record<MockScene, () => ReactNode> = {
   copyMachine: CopyMachine,
   droppedWallet: DroppedWallet,
   noPhotos: NoPhotos,
-  carryBooks: CarryBooks
+  carryBooks: CarryBooks,
+  askWay: AskWay,
+  dirtyBook: DirtyBook,
+  loudMusic: LoudMusic,
+  leaveHouse: LeaveHouse,
+  hotelBag: HotelBag,
+  tryOn: TryOn
 };
 
 type MockPictureViewProps = {
