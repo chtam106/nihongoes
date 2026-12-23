@@ -113,7 +113,13 @@ export type MockScene =
   | 'copyMachine'
   | 'droppedWallet'
   | 'noPhotos'
-  | 'carryBooks';
+  | 'carryBooks'
+  | 'askWay'
+  | 'dirtyBook'
+  | 'loudMusic'
+  | 'leaveHouse'
+  | 'hotelBag'
+  | 'tryOn';
 
 /** One picture choice of a listening question, drawn by `MockPictureView`. */
 export type MockPicture =
