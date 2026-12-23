@@ -1010,9 +1010,9 @@ export const n5MockTest1: MockTest = {
                 { speakerId: 'm', ja: 'げんきが ありませんね。' },
                 {
                   speakerId: 'f',
-                  ja: 'ええ。いつもは ６じに おきますが、けさは ４じに おきました。'
+                  ja: 'ええ。いつもは ６じに おきますが、けさは ４{時|じ}に おきました。'
                 },
-                { speakerId: 'm', ja: 'え、４じ？どうしてですか。' },
+                { speakerId: 'm', ja: 'え、４{時|じ}？どうしてですか。' },
                 { speakerId: 'f', ja: 'となりの いぬが うるさかったですから。' }
               ],
               scriptQuestion: 'おんなの ひとは けさ なんじに おきましたか。',
