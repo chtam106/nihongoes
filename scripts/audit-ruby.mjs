@@ -250,8 +250,18 @@ const walkTs = (dir) =>
           ? [path.join(dir, entry.name)]
           : []
     );
-for (const file of walkTs('src/constants/courses')) {
-  for (const m of fs.readFileSync(file, 'utf8').matchAll(new RegExp(STRING, 'g'))) {
+for (const file of [
+  ...walkTs('src/constants/courses'),
+  ...walkTs('src/constants/mock-tests'),
+  ...walkTs('src/constants/listening')
+]) {
+  // Line by line, so an apostrophe in a comment cannot pair up with a quote further down.
+  const strings = fs
+    .readFileSync(file, 'utf8')
+    .split('\n')
+    .flatMap((line) => [...line.matchAll(new RegExp(STRING, 'g'))]);
+
+  for (const m of strings) {
     const markup = unescape(m[1]);
     if (!markup.includes('{')) continue;
     const { segments, malformed } = parseMarkup(markup);

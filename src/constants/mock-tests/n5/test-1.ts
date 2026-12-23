@@ -141,11 +141,11 @@ export const n5MockTest1: MockTest = {
             {
               id: 'v2-4',
               prompt: '[[ともだち]]と えいがを みます。',
-              choices: ['友達', '有達', '友違', '反達'],
+              choices: ['友だち', '有だち', '支だち', '反だち'],
               answer: 0,
               explanation: {
-                en: 'ともだち (friend) is 友達. 有, 違 and 反 only look like 友 and 達.',
-                vi: 'ともだち (bạn bè) viết là 友達. 有, 違 và 反 chỉ trông giống 友 và 達.'
+                en: 'ともだち (friend) is 友だち. 有, 支 and 反 only look like 友.',
+                vi: 'ともだち (bạn bè) viết là 友だち. 有, 支 và 反 chỉ trông giống 友.'
               }
             },
             {
@@ -188,8 +188,8 @@ export const n5MockTest1: MockTest = {
             {
               id: 'v3-3',
               prompt: 'ともだちに ほんを （　　）。あしたまでに かえします。',
-              choices: ['かしました', 'かりました', 'あげました', 'うりました'],
-              answer: 1,
+              choices: ['かりました', 'かしました', 'あげました', 'うりました'],
+              answer: 0,
               explanation: {
                 en: 'I return it by tomorrow, so I borrowed (かりました) it. かしました is lent.',
                 vi: 'Mai phải trả nên là đã mượn (かりました). かしました là cho mượn.'
@@ -208,8 +208,8 @@ export const n5MockTest1: MockTest = {
             {
               id: 'v3-5',
               prompt: 'ゆうびんきょくで きってを ５（　　） かいました。',
-              choices: ['ほん', 'まい', 'さつ', 'だい'],
-              answer: 1,
+              choices: ['ほん', 'だい', 'さつ', 'まい'],
+              answer: 3,
               explanation: {
                 en: 'Flat, thin things (stamps, paper, shirts) are counted with まい. ほん is for long things, さつ for books, だい for machines.',
                 vi: 'Vật mỏng, dẹt (tem, giấy, áo) đếm bằng まい. ほん dùng cho vật dài, さつ cho sách, だい cho máy móc, xe cộ.'
@@ -363,7 +363,7 @@ export const n5MockTest1: MockTest = {
             {
               id: 'g1-7',
               prompt: 'まいばん ねる（　　）、はを みがきます。',
-              choices: ['{後|あと}で', 'ながら', '{前|まえ}に', 'から'],
+              choices: ['{後|あと}で', 'ながら', '{前|まえ}に', 'に'],
               answer: 2,
               explanation: {
                 en: 'V (dictionary form) + まえに: before going to bed. あとで needs the た form (ねた あとで).',
@@ -373,7 +373,7 @@ export const n5MockTest1: MockTest = {
             {
               id: 'g1-8',
               prompt: 'ごはんを （　　）から、はを みがきます。',
-              choices: ['{食|た}べる', '{食|た}べた', '{食|た}べ', '{食|た}べて'],
+              choices: ['{食|た}べに', '{食|た}べないで', '{食|た}べ', '{食|た}べて'],
               answer: 3,
               explanation: {
                 en: 'After doing A is the て form + から: たべてから.',
@@ -409,12 +409,12 @@ export const n5MockTest1: MockTest = {
             },
             {
               id: 'g2-2',
-              prompt: 'きのうは ＿＿ ＿＿ ★ ＿＿ ねました。',
-              choices: ['から', 'すぐ', 'シャワーを', 'あびて'],
+              prompt: 'きのうは ＿＿ ＿＿ ★ ＿＿。',
+              choices: ['から', 'ねました', 'シャワーを', 'あびて'],
               answer: 0,
               explanation: {
-                en: 'シャワーを あびて から すぐ ねました (I went to bed right after a shower). ★ is から.',
-                vi: 'シャワーを あびて から すぐ ねました (tắm xong là đi ngủ ngay). ★ là から.'
+                en: 'シャワーを あびて から ねました (I went to bed after a shower). ★ is から.',
+                vi: 'シャワーを あびて から ねました (tắm xong rồi đi ngủ). ★ là から.'
               }
             },
             {
@@ -514,14 +514,14 @@ export const n5MockTest1: MockTest = {
             {
               titleJa: '（１）',
               lines: [
-                '{今日|きょう}は {朝|あさ}から {雨|あめ}でした。わたしは いつも じてんしゃで {学|がっ}{校|こう}へ {行|い}きますが、{今日|きょう}は バスで {行|い}きました。{帰|かえ}りは {雨|あめ}が やみましたから、{歩|ある}いて {帰|かえ}りました。'
+                '{今日|きょう}は {朝|あさ}から {雨|あめ}でした。わたしは いつも じてんしゃで {学|がっ}{校|こう}へ {行|い}きますが、{今日|きょう}は バスで {行|い}きました。バスは {人|ひと}が とても おおかったです。{午|ご}{後|ご}は {雨|あめ}が やみましたから、{友|とも}だちと {歩|ある}いて {帰|かえ}りました。それから、うちで あたたかい こうちゃを {飲|の}みました。'
               ]
             },
             {
               titleJa: '（２）',
               lines: [
                 'りゅうがくせいの みなさんへ',
-                'あしたの テストは ９{時|じ}からです。８{時|じ}５０{分|ぷん}までに きょうしつに {来|き}て ください。えんぴつと けしゴムを もって {来|き}て ください。じしょは つかいません。'
+                'あしたの テストは ９{時|じ}からです。８{時|じ}５０{分|ぷん}までに きょうしつに {来|き}て ください。えんぴつと けしゴムを もって {来|き}て ください。じしょは つかいません。テストは １２{時|じ}に おわります。{午|ご}{後|ご}の じゅぎょうは ありません。'
               ]
             }
           ],
@@ -564,9 +564,10 @@ export const n5MockTest1: MockTest = {
             {
               titleJa: 'わたしの かぞく',
               lines: [
-                'わたしは マリアです。フィリピンから {来|き}ました。{今|いま} とうきょうの {大|だい}{学|がく}で {日|に}{本|ほん}{語|ご}を べんきょうして います。',
+                'わたしは マリアです。フィリピンから {来|き}ました。{今|いま} とうきょうの {大|だい}{学|がく}で {日|に}{本|ほん}{語|ご}を べんきょうして います。ひとりで アパートに すんで います。',
                 'わたしの かぞくは ５{人|にん}です。{父|ちち}と {母|はは}と {兄|あに}と いもうとと わたしです。{父|ちち}は びょういんで はたらいて います。いしゃです。{母|はは}は りょうりが じょうずです。{兄|あに}は ぎんこういんです。いもうとは {高|こう}{校|こう}{生|せい}です。',
-                'かぞくは フィリピンに います。わたしは ひとりで {日|に}{本|ほん}に います。ときどき さびしいですが、{毎|まい}ばん {母|はは}と {電|でん}{話|わ}で {話|はな}します。なつやすみに フィリピンへ {帰|かえ}ります。'
+                '{日|に}{本|ほん}に {来|き}た ときは、{友|とも}だちが いませんでしたから、とても さびしかったです。でも、{今|いま}は {大|だい}{学|がく}に {友|とも}だちが たくさん います。{毎|まい}ばん {母|はは}と {電|でん}{話|わ}で {話|はな}します。',
+                'こんどの なつやすみに、{母|はは}と いもうとが {日|に}{本|ほん}へ {来|き}ます。{三|さん}{人|にん}で きょうとへ {行|い}って、ふるい おてらを {見|み}たいです。'
               ]
             }
           ],
@@ -583,17 +584,17 @@ export const n5MockTest1: MockTest = {
             },
             {
               id: 'g5-2',
-              prompt: 'ぶんしょうの ないようと {合|あ}って いる ものは どれですか。',
+              prompt: 'マリアさんは なつやすみに {何|なに}を したいですか。',
               choices: [
-                'マリアさんは かぞくと いっしょに {日|に}{本|ほん}に すんで います。',
-                'マリアさんは {毎|まい}ばん お{母|かあ}さんと {電|でん}{話|わ}で {話|はな}します。',
-                'なつやすみに マリアさんの かぞくが {日|に}{本|ほん}へ {来|き}ます。',
-                'マリアさんは {大|だい}{学|がく}で えいごを べんきょうして います。'
+                'フィリピンへ {帰|かえ}って、かぞくに {会|あ}いたいです。',
+                '{大|だい}{学|がく}の {友|とも}だちと きょうとへ {行|い}きたいです。',
+                'アパートで {日|に}{本|ほん}{語|ご}を べんきょうしたいです。',
+                'お{母|かあ}さんと いもうとさんと きょうとへ {行|い}きたいです。'
               ],
-              answer: 1,
+              answer: 3,
               explanation: {
-                en: 'まいばん ははと でんわで はなします. She lives alone in Japan, she goes home in the summer, and she studies Japanese.',
-                vi: 'まいばん ははと でんわで はなします. Maria sống một mình ở Nhật, nghỉ hè thì về nước, và học tiếng Nhật.'
+                en: 'Her mother and younger sister are coming to Japan, and she wants the three of them to go to Kyoto. She does not go home, and her university friends are not part of the trip.',
+                vi: 'Mẹ và em gái sang Nhật, Maria muốn ba người cùng đi Kyoto. Maria không về nước, còn các bạn ở trường đại học không đi cùng.'
               }
             }
           ]
@@ -608,10 +609,11 @@ export const n5MockTest1: MockTest = {
             {
               titleJa: 'さくら スポーツクラブ',
               lines: [
-                '・プール：{午|ご}{前|ぜん} ９{時|じ}～{午|ご}{後|ご} ９{時|じ}（{月|げつ}{曜|よう}{日|び}は {休|やす}み）',
-                '・テニス：{午|ご}{前|ぜん} １０{時|じ}～{午|ご}{後|ご} ６{時|じ}（{水|すい}{曜|よう}{日|び}は {休|やす}み）',
-                '・ヨガ：{火|か}{曜|よう}{日|び}・{木|もく}{曜|よう}{日|び}　{午|ご}{後|ご} ７{時|じ}～８{時|じ}',
-                '・りょうきん：１かい ５００{円|えん}'
+                '・プール：{午|ご}{前|ぜん} ９{時|じ}～{午|ご}{後|ご} ９{時|じ}（{月|げつ}{曜|よう}{日|び}は {休|やす}み）　１かい ５００{円|えん}',
+                '・テニス：{午|ご}{前|ぜん} １０{時|じ}～{午|ご}{後|ご} ６{時|じ}（{水|すい}{曜|よう}{日|び}は {休|やす}み）　１かい ８００{円|えん}',
+                '・ヨガ：{火|か}{曜|よう}{日|び}・{木|もく}{曜|よう}{日|び}　{午|ご}{後|ご} ７{時|じ}～８{時|じ}　１かい ６００{円|えん}',
+                '・ダンス：{水|すい}{曜|よう}{日|び}・{金|きん}{曜|よう}{日|び}　{午|ご}{後|ご} ５{時|じ}～６{時|じ}　１かい ６００{円|えん}',
+                '※はじめての {人|ひと}は、うけつけで {名|な}{前|まえ}と {電|でん}{話|わ}ばんごうを {書|か}いて ください。'
               ]
             }
           ],
@@ -620,11 +622,11 @@ export const n5MockTest1: MockTest = {
               id: 'g6-1',
               prompt:
                 'リンさんは しごとの {後|あと}、{午|ご}{後|ご} ７{時|じ}から スポーツを したいです。{今日|きょう}は {水|すい}{曜|よう}{日|び}です。リンさんは {何|なに}が できますか。',
-              choices: ['テニス', 'ヨガ', 'プール', 'プールと ヨガ'],
+              choices: ['テニス', 'ヨガ', 'プール', 'ダンス'],
               answer: 2,
               explanation: {
-                en: 'On Wednesday at 7 pm the pool is open (closed only on Monday). Tennis ends at 6 and is closed on Wednesday, and yoga is on Tuesday and Thursday.',
-                vi: 'Thứ Tư lúc 7 giờ tối hồ bơi vẫn mở (chỉ nghỉ thứ Hai). Tennis đóng lúc 6 giờ và nghỉ thứ Tư, còn yoga chỉ có thứ Ba và thứ Năm.'
+                en: 'On Wednesday at 7 pm the pool is open (closed only on Monday). Tennis is closed on Wednesday, yoga is on Tuesday and Thursday, and the Wednesday dance class ends at 6.',
+                vi: 'Thứ Tư lúc 7 giờ tối hồ bơi vẫn mở (chỉ nghỉ thứ Hai). Tennis nghỉ thứ Tư, yoga chỉ có thứ Ba và thứ Năm, còn lớp nhảy thứ Tư kết thúc lúc 6 giờ.'
               }
             }
           ]
@@ -1078,10 +1080,10 @@ export const n5MockTest1: MockTest = {
           id: 'l3',
           kind: 'utteranceListening',
           instruction:
-            'もんだい３では、ばめんの せつめいを よみながら しつもんを きいて ください。その ひとは なんと いいますか。１から３の なかから、いちばん いい ものを ひとつ えらんで ください。',
+            'もんだい３では、えを みながら しつもんを きいて ください。やじるしの ひとは なんと いいますか。１から３の なかから、いちばん いい ものを ひとつ えらんで ください。',
           instructionTranslation: {
-            en: 'In part 3, listen to the question while looking at the situation. What does that person say? Choose the best answer from 1 to 3.',
-            vi: 'Ở phần 3, hãy vừa xem tình huống vừa nghe câu hỏi. Người đó sẽ nói thế nào? Chọn một đáp án đúng nhất từ 1 đến 3.'
+            en: 'In part 3, look at the picture and listen to the question. What does the person with the arrow say? Choose the best answer from 1 to 3.',
+            vi: 'Ở phần 3, hãy vừa nhìn tranh vừa nghe câu hỏi. Người có mũi tên sẽ nói gì? Chọn một đáp án đúng nhất từ 1 đến 3.'
           },
           speakers: SPEAKERS,
           example: {
