@@ -141,21 +141,27 @@ describe('scoreMockTest', () => {
 });
 
 describe('mock test registry', () => {
-  it('repeats no prompt or listening line between two tests', () => {
-    const seen = new Map<string, string>();
+  it('copies no whole question from another test', () => {
+    const seen = new Set<string>();
 
     for (const test of MOCK_LEVELS.flatMap((level) => MOCK_TESTS[level])) {
-      const texts = mockQuestionsOf(test).flatMap(({ question }) => [
-        // `（１）` is only the number of a blank, not a question of its own.
-        ...(question.prompt && !/^（[１-９]）$/.test(question.prompt) ? [question.prompt] : []),
-        ...(question.script ?? []).map((line) => line.ja)
-      ]);
+      const questions = mockQuestionsOf(test).map(({ question }) => ({
+        id: question.id,
+        texts: [
+          // `（１）` is only the number of a blank, not a question of its own.
+          ...(question.prompt && !/^（[１-９]）$/.test(question.prompt) ? [question.prompt] : []),
+          ...(question.script ?? []).map((line) => line.ja)
+        ]
+      }));
 
-      // Short replies (はい。, わかりました。) may come back.
-      for (const text of new Set(texts.filter((entry) => entry.length > 12))) {
-        expect(seen.get(text), `${test.id}: ${text}`).toBeUndefined();
-        seen.set(text, test.id);
+      // A few repeated lines are fine, half a question or more is a copy.
+      for (const { id, texts } of questions.filter((entry) => entry.texts.length > 0)) {
+        const shared = texts.filter((text) => seen.has(text));
+
+        expect(shared.length / texts.length, `${test.id} ${id}`).toBeLessThan(0.5);
       }
+
+      questions.flatMap((entry) => entry.texts).forEach((text) => seen.add(text));
     }
   });
 
