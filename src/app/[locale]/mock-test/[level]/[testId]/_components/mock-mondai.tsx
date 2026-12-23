@@ -10,8 +10,8 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 import { translationToggleSx } from '@/theme/translation-toggle.ts';
 import { ListeningPlayer } from './listening-player.tsx';
-import { MockChoice } from './mock-choice.tsx';
-import { MockPictureView, MockSceneView } from './mock-picture.tsx';
+import { MockChoice } from '@/components/mock-choice';
+import { MockPictureView, MockSceneView } from '@/components/mock-picture';
 import { mockQuestionAnchor } from './question-navigator.tsx';
 import { MockText } from './mock-text.tsx';
 

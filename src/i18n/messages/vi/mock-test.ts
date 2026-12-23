@@ -64,7 +64,6 @@ export const mockTest = {
   submitConfirm: 'Nộp bài',
   tapeStart: 'Bắt đầu nghe',
   tapeInstruction: 'Hướng dẫn',
-  tapeDone: 'Đã nghe hết',
   tapeHint:
     'Băng chạy liền từ đầu đến cuối như thi thật. Vì là thi thử, bạn có thể tạm dừng, nghe lại phần đang phát, hoặc chuyển sang phần trước hay phần sau.',
   tapePause: 'Tạm dừng',

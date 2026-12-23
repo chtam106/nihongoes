@@ -1,6 +1,11 @@
 import { describe, expect, it } from 'vitest';
+import { MOCK_TESTS } from '@/constants/mock-tests/index.ts';
 import { lineUnits } from '@/utils/kana-timing.ts';
+import { rubyReading } from '@/utils/ruby-text.ts';
 import { LISTENING_EXERCISES, LISTENING_IDS, LISTENING_LEVELS, listeningTimings } from './index.ts';
+
+/** What a line sounds like: the mock tests write in kana what the exercises write in kanji. */
+const spoken = (text: string) => rubyReading(text).replace(/\s/g, '');
 
 const KANJI = /[\u4e00-\u9fff々]/;
 
@@ -13,7 +18,7 @@ describe('listening exercises', () => {
     }
   });
 
-  it('has a known speaker on every line, 4 choices and a valid answer on every question', () => {
+  it('has a known speaker on every line, 4 choices (3 when only spoken) and a valid answer on every question', () => {
     for (const exercise of LISTENING_LEVELS.flatMap((level) => LISTENING_EXERCISES[level])) {
       const ids = new Set(exercise.speakers.map((speaker) => speaker.id));
 
@@ -21,10 +26,25 @@ describe('listening exercises', () => {
         expect(ids.has(line.speakerId), `${exercise.id}: ${line.ja}`).toBe(true);
       }
 
-      for (const question of exercise.questions) {
-        expect(question.choices, question.id).toHaveLength(4);
+      for (const question of [...exercise.questions, exercise.drill?.example ?? []].flat()) {
+        expect(question.choices, question.id).toHaveLength(question.spoken ? 3 : 4);
         expect(question.answer, question.id).toBeLessThan(question.choices.length);
       }
+    }
+  });
+
+  it('has every listening question type of the real test, with an instruction and an example', () => {
+    const drills = LISTENING_EXERCISES.n5.filter((exercise) => exercise.drill);
+
+    expect(drills.map((exercise) => exercise.kind)).toEqual([
+      'taskListening',
+      'pointListening',
+      'utteranceListening',
+      'quickResponse'
+    ]);
+
+    for (const drill of drills) {
+      expect(drill.drill?.partStarts, drill.id).toHaveLength(drill.questions.length + 2);
     }
   });
 
@@ -35,6 +55,33 @@ describe('listening exercises', () => {
 
         expect(bare, `${exercise.id}: ${line.ja}`).toEqual([]);
       }
+    }
+  });
+
+  it('shares no line with the mock tests', () => {
+    const mockLines = new Set(
+      Object.values(MOCK_TESTS)
+        .flat()
+        .flatMap((test) => test.sections)
+        .flatMap((section) => section.mondai)
+        .flatMap((mondai) => [...(mondai.example ? [mondai.example] : []), ...mondai.questions])
+        .flatMap((question) => [
+          ...(question.script ?? []).map((line) => line.ja),
+          ...(question.spokenChoices ?? []),
+          ...(question.situation ? [question.situation] : [])
+        ])
+        .map(spoken)
+    );
+
+    expect(mockLines.size).toBeGreaterThan(0);
+
+    for (const exercise of LISTENING_LEVELS.flatMap((level) => LISTENING_EXERCISES[level])) {
+      const shared = exercise.lines.filter((line) => mockLines.has(spoken(line.ja)));
+
+      expect(
+        shared.map((line) => line.ja),
+        exercise.id
+      ).toEqual([]);
     }
   });
 

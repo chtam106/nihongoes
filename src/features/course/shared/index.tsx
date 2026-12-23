@@ -1,5 +1,6 @@
 'use client';
 
+import { ResultScore } from '@/components/result-score';
 import { LocaleLink as RouterLink } from '@/components/locale-link';
 import { Box, Button, Paper, Typography } from '@mui/material';
 import { Heading } from '@/components/heading';
@@ -128,9 +129,7 @@ export function ResultScreen({
       <Heading scale="page" component="h2" gutterBottom>
         {t('course.resultTitle')}
       </Heading>
-      <Typography variant="h2" component="p" sx={{ fontWeight: 700, color: 'primary.main', my: 2 }}>
-        {score} / {total}
-      </Typography>
+      <ResultScore score={score} total={total} />
       <Typography variant="body1" color="text.secondary" sx={{ mb: 3 }}>
         {message}
       </Typography>

@@ -12,6 +12,7 @@ import {
   Typography
 } from '@mui/material';
 import type { SelectChangeEvent } from '@mui/material/Select';
+import { ResultScore } from '@/components/result-score';
 import { Heading } from '@/components/heading';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { QuizMissList, type QuizMiss } from '@/components/quiz-miss-list';
@@ -188,13 +189,7 @@ function RadicalQuiz({ range }: RadicalQuizProps) {
         <Heading scale="page" component="h2" gutterBottom>
           {t('course.resultTitle')}
         </Heading>
-        <Typography
-          variant="h2"
-          component="p"
-          sx={{ fontWeight: 700, color: 'primary.main', my: 2 }}
-        >
-          {score} / {total}
-        </Typography>
+        <ResultScore score={score} total={total} />
         <Typography variant="body1" color="text.secondary" sx={{ mb: 3 }}>
           {resultMessage}
         </Typography>
@@ -243,10 +238,7 @@ function RadicalQuiz({ range }: RadicalQuizProps) {
             elevation={0}
             sx={[subtleSurfaceSx, { p: { xs: 2.5, md: 3 }, textAlign: 'center' }]}
           >
-            <Typography
-              lang="ja"
-              sx={{ fontWeight: 600, fontSize: { xs: 72, md: 88 }, lineHeight: 1.1 }}
-            >
+            <Typography lang="ja" sx={{ fontWeight: 600, fontSize: '4rem', lineHeight: 1.1 }}>
               {question.prompt}
             </Typography>
           </Paper>

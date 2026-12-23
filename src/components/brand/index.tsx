@@ -59,7 +59,7 @@ export function Brand({ showTagline = false, showLogo = true }: BrandProps) {
           sx={{
             display: 'block',
             fontWeight: 700,
-            fontSize: '1.2rem',
+            fontSize: '1.25rem',
             lineHeight: 1.1,
             letterSpacing: '-0.01em',
             backgroundImage: (theme) =>

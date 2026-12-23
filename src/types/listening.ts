@@ -1,5 +1,12 @@
 import type { Bilingual } from '@/types/course.ts';
+import type { MockMondaiKind, MockPicture } from '@/types/mock-test.ts';
 import type { RubyText } from '@/utils/ruby-text.ts';
+
+/** The listening question types of the real JLPT (もんだい1-4), named as in the mock tests. */
+export type JlptListeningKind = Extract<
+  MockMondaiKind,
+  'taskListening' | 'pointListening' | 'utteranceListening' | 'quickResponse'
+>;
 
 /** What a listening exercise is: one voice, an announcement, or people talking. */
 export type ListeningKind =
@@ -9,7 +16,8 @@ export type ListeningKind =
   | 'phone'
   | 'directions'
   | 'group'
-  | 'story';
+  | 'story'
+  | JlptListeningKind;
 
 /** A character of an exercise, read in one fixed VOICEVOX voice for every learner. */
 export type ListeningSpeaker = {
@@ -26,14 +34,35 @@ export type ListeningLine = {
   /** Written like the real paper's reading texts: N5 kanji with furigana, words spaced. */
   ja: RubyText;
   translation: Bilingual;
+  /** Silence after this line in place of the usual pause (the answer time of a JLPT question). */
+  pauseAfterMs?: number;
 };
 
 export type ListeningQuestion = {
   id: string;
   prompt: RubyText;
+  /**
+   * JLPT question types: whether the prompt is printed from the start (発話表現, the situation);
+   * else it is only heard, and printed with the results.
+   */
+  promptShown?: boolean;
   choices: RubyText[];
+  /** The choices drawn, as in the real booklet: one per entry of `choices`, their labels. */
+  choicePictures?: MockPicture[];
+  /** The choices are only heard (発話表現, 即時応答): numbers until the results. */
+  spoken?: boolean;
   /** Index into `choices`. */
   answer: number;
+};
+
+/** What a JLPT question type prints and plays besides its questions. */
+export type ListeningDrill = {
+  /** The instruction, printed on top and read first. */
+  instruction: RubyText;
+  /** The worked example (れい), printed with its answer marked. */
+  example: ListeningQuestion;
+  /** The index in `lines` where each part starts: the instruction, the example, each question. */
+  partStarts: number[];
 };
 
 export type ListeningExercise = {
@@ -44,5 +73,7 @@ export type ListeningExercise = {
   intro: Bilingual;
   speakers: ListeningSpeaker[];
   lines: ListeningLine[];
+  /** Set on a JLPT question type (もんだい1-4), taken like the real test. */
+  drill?: ListeningDrill;
   questions: ListeningQuestion[];
 };

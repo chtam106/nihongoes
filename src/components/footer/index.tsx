@@ -42,7 +42,7 @@ export function Footer() {
         <Typography
           variant="caption"
           color="text.secondary"
-          sx={{ display: 'block', mt: 0.5, fontSize: '0.75rem' }}
+          sx={{ display: 'block', mt: 0.5, fontSize: '0.875rem' }}
         >
           © {year} Nihongoes · Not a single right is reserved.
         </Typography>

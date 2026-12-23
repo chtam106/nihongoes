@@ -207,7 +207,7 @@ function ConversationSceneBlock({
         onToggle={preferences.showTranslation ? onToggleTranslation : undefined}
         action={<DialoguePlayButton status={player.status} onToggle={player.toggle} />}
         title={
-          <Heading scale="subsection" component="h3" sx={{ mb: 0 }}>
+          <Heading scale="card" component="h3" sx={{ mb: 0 }}>
             {scene.title[locale]}
           </Heading>
         }

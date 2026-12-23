@@ -68,7 +68,6 @@ export const mockTest = {
   submitConfirm: 'Hand it in',
   tapeStart: 'Start listening',
   tapeInstruction: 'Instructions',
-  tapeDone: 'Finished',
   tapeHint:
     'The recording plays straight through, like the real test. As this is a practice test, you can pause it, hear the current part again, or move to the previous or next part.',
   tapePause: 'Pause',

@@ -38,6 +38,7 @@ import { COURSE_LEVELS, getCourse, isCourseLevel } from '@/constants/courses';
 import { kanjiTracks } from '@/constants/kanji/tracks';
 import { MOCK_LEVELS, MOCK_TESTS } from '@/constants/mock-tests';
 import { mockTestClips } from '@/constants/mock-tests/tape';
+import { LISTENING_INTONATION, withRisingQuestions } from '@/constants/listening/intonation';
 import { LISTENING_EXERCISES, LISTENING_LEVELS, listeningLineVoice } from '@/constants/listening';
 import { moraTimings, type MoraQuery, type MoraTime } from '@/utils/kana-timing';
 import {
@@ -99,6 +100,10 @@ type Card = {
   word?: boolean;
   /** Sent instead of `text` after a reading mismatch; `expected` when unset. */
   fallback?: string;
+  /** `intonationScale` of the clip (1, the engine's own, when unset). */
+  intonation?: number;
+  /** Another level speaks this clip too (a listening line that is also a lesson's): never remake it. */
+  shared?: boolean;
 };
 
 type ManifestEntry = Card & {
@@ -442,17 +447,49 @@ function collectMockCards(): Card[] {
 function collectListeningCards(): Card[] {
   return LISTENING_LEVELS.flatMap((level) =>
     LISTENING_EXERCISES[level].flatMap((exercise) =>
-      exercise.lines.map((line, index) =>
-        sentenceCard(
+      exercise.lines.map((line, index) => {
+        const voice = listeningLineVoice(exercise, line);
+        const card = sentenceCard(
           `listening:${level}:${exercise.id}:${index + 1}`,
           'listening',
           0,
           { ja: line.ja, meaning: line.translation },
-          listeningLineVoice(exercise, line)
-        )
-      )
+          voice
+        );
+
+        return {
+          ...card,
+          text: withRisingQuestions(card.text),
+          fallback: card.fallback && withRisingQuestions(card.fallback),
+          intonation: LISTENING_INTONATION[voice]
+        };
+      })
     )
   );
+}
+
+/**
+ * The listening cards to make: a line that a lesson, kanji card or mock test also speaks in the same
+ * voice shares its clip (same text, same name), so it keeps the plain reading of that clip.
+ */
+function listeningCardsToMake(cards: Card[]): Card[] {
+  const others = clipPathsOf([...LESSON_LEVELS, 'mock']);
+
+  return cards.map((card) => {
+    if (!others.has(voicevoxAudioPath(card.siteText, card.voice))) {
+      return card;
+    }
+
+    console.log(`${card.id}\t${card.siteText} keeps the clip it shares with a lesson`);
+
+    return {
+      ...card,
+      text: spokenJapanese(card.siteText),
+      fallback: card.fallback?.replace(/か？/g, 'か。'),
+      intonation: undefined,
+      shared: true
+    };
+  });
 }
 
 /** Kinds whose lines keep their own fixed voice: never remade in a learner's reading voice. */
@@ -824,19 +861,14 @@ ${sections.join('\n')}
   console.log('Open voicevox-out/samples.html');
 }
 
-/**
- * Every clip the site can play: each JLPT and kanji lesson, every kind of card, in the default
- * voice and in each reading voice a learner can pick (dialogue lines in each voice they may get).
- * Written to `voicevox-out/expected-paths.json` for `pnpm voicevox:prune`.
- */
-function listExpectedPaths() {
+const LESSON_LEVELS: readonly string[] = [
+  ...COURSE_LEVELS,
+  ...kanjiTracks.map((track) => `kanji:${track.slug}`)
+];
+
+/** The clips the site can play for these levels, in the default voice and each reading voice. */
+function clipPathsOf(levels: readonly string[]): Set<string> {
   const kinds = new Set(CARD_KINDS);
-  const levels = [
-    ...COURSE_LEVELS.map((level) => `${level}`),
-    ...kanjiTracks.map((track) => `kanji:${track.slug}`),
-    'mock',
-    'listening'
-  ];
   const readingVoices = [...new Set(Object.values(READING_VOICES))];
   const paths = new Set<string>();
 
@@ -849,6 +881,18 @@ function listExpectedPaths() {
       }
     }
   }
+
+  return paths;
+}
+
+/**
+ * Every clip the site can play: each JLPT and kanji lesson, every kind of card, in the default
+ * voice and in each reading voice a learner can pick (dialogue lines in each voice they may get).
+ * Written to `voicevox-out/expected-paths.json` for `pnpm voicevox:prune`.
+ */
+function listExpectedPaths() {
+  const levels = [...LESSON_LEVELS, 'mock', 'listening'];
+  const paths = clipPathsOf(levels);
 
   mkdirSync(outDir, { recursive: true });
   writeFileSync(join(outDir, 'expected-paths.json'), JSON.stringify([...paths].sort()));
@@ -913,7 +957,8 @@ async function main() {
     readingVoice > 0
       ? allCards.map((card) => (keepsOwnVoice(card.kind) ? card : { ...card, voice: readingVoice }))
       : allCards;
-  const cards = limit > 0 ? voiced.slice(0, limit) : voiced;
+  const limited = limit > 0 ? voiced.slice(0, limit) : voiced;
+  const cards = level === 'listening' ? listeningCardsToMake(limited) : limited;
 
   if (hasFlag('check-particles')) {
     let suspects = 0;
@@ -985,7 +1030,7 @@ async function main() {
       continue;
     }
 
-    const cacheKey = `${file}|${card.text}|${card.expected}|${speed}|e${ENCODE_VERSION}`;
+    const cacheKey = `${file}|${card.text}|${card.expected}|${speed}|e${ENCODE_VERSION}${card.intonation ? `|i${card.intonation}` : ''}`;
     const cached = cache[cacheKey];
 
     // Made before and still here, or uploaded (the file may be gone after voicevox:upload --restore).
@@ -1015,9 +1060,12 @@ async function main() {
       console.warn(`${card.id}\t${spoken}\tparticle read as written? ${phrase}`);
     }
 
-    // A mock test line that is also a lesson word (いち, れい) keeps the lesson clip, which went
+    // A mock test or listening line that is also a lesson word (いち, れい) keeps the lesson clip, which went
     // through the reading check: never remake it under the same name.
-    if (card.kind === 'mock' && (existsSync(outPath) || file.slice('audio/'.length) in uploaded)) {
+    if (
+      (card.kind === 'mock' || card.shared) &&
+      (existsSync(outPath) || file.slice('audio/'.length) in uploaded)
+    ) {
       const entry = { ...card, file, spoken: card.text };
 
       entries.push(entry);
@@ -1028,6 +1076,7 @@ async function main() {
     // Not in the cache (new card, changed text or another speed): (re)make the clip.
     mkdirSync(dirname(outPath), { recursive: true });
     query.speedScale = speed;
+    query.intonationScale = card.intonation ?? 1;
     const wav = await engine<ArrayBuffer>(`/synthesis?speaker=${speaker}`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },

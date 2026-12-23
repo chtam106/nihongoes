@@ -212,7 +212,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
             component="h3"
             sx={[
               (theme) => ({
-                ...theme.typography.h5,
+                ...theme.typography.h6,
                 fontWeight: 600,
                 lineHeight: 1.3
               }),
