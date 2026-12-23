@@ -55,7 +55,7 @@ export function CollapsibleSection({
           borderRadius: 'inherit'
         }}
       >
-        <Heading component="h2" scale="subsection">
+        <Heading component="h2" scale="collapse">
           {title}
         </Heading>
         <ExpandMoreOutlinedIcon

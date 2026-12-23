@@ -45,7 +45,7 @@ export function KanjiReadingsNote({ sx, collapsible = false }: KanjiReadingsNote
   );
 
   const heading = (
-    <Heading scale="subsection" component="h2">
+    <Heading scale={collapsible ? 'collapse' : 'subsection'} component="h2">
       {t('kanji.readingsTitle')}
     </Heading>
   );

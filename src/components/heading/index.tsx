@@ -1,7 +1,7 @@
 import { Typography, type TypographyProps } from '@mui/material';
 import type { SxProps, Theme } from '@mui/material/styles';
 
-export type HeadingScale = 'display' | 'page' | 'section' | 'subsection' | 'card';
+export type HeadingScale = 'display' | 'page' | 'section' | 'subsection' | 'collapse' | 'card';
 type SemanticHeading = 'h1' | 'h2' | 'h3';
 
 const HEADING_VARIANT: Record<HeadingScale, 'h3' | 'h4' | 'h5' | 'h6'> = {
@@ -9,6 +9,7 @@ const HEADING_VARIANT: Record<HeadingScale, 'h3' | 'h4' | 'h5' | 'h6'> = {
   page: 'h4',
   section: 'h5',
   subsection: 'h6',
+  collapse: 'h6',
   card: 'h6'
 };
 
@@ -17,6 +18,8 @@ const HEADING_SX: Record<HeadingScale, SxProps<Theme>> = {
   page: { fontWeight: 600, lineHeight: 1.25 },
   section: { fontWeight: 600, lineHeight: 1.3 },
   subsection: { fontWeight: 600, lineHeight: 1.35 },
+  // The title of a collapsible section: 18px, bold (per the user's choice).
+  collapse: { fontSize: '1.125rem', fontWeight: 600, lineHeight: 1.35 },
   // The title of a card: 18px (per the user's choice), one step under a subsection's 20px.
   card: { fontSize: '1.125rem', fontWeight: 600, lineHeight: 1.35 }
 };

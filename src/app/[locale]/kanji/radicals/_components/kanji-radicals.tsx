@@ -92,7 +92,7 @@ function RadicalLegend() {
           color: 'text.primary'
         }}
       >
-        <Heading scale="subsection" component="span">
+        <Heading scale="collapse" component="span">
           {t('kanji.radicalsLegendHeading')}
         </Heading>
         {open && <ExpandLessIcon />}

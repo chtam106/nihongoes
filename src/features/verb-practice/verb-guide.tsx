@@ -165,7 +165,7 @@ export function VerbGuide({ mode }: { mode: VerbMode }) {
           cursor: 'pointer'
         }}
       >
-        <Heading scale="subsection" component="h2">
+        <Heading scale="collapse" component="h2">
           {t(`verbPractice.guide${suffix}Title`)}
         </Heading>
         <ExpandMoreOutlinedIcon
