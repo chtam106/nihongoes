@@ -50,3 +50,6 @@ tmp
 
 # VOICEVOX clips before upload (scripts/voicevox-audio.ts)
 voicevox-out
+
+# Notebooks of the learner agents (see "Learner notebooks" in .claude/rules/n5-course.md)
+.learners

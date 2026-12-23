@@ -14,7 +14,11 @@ describe.each([false, true])('grammar miss with existing review card: %s', (exis
     const lesson = getCourse('n5').lessons[1]!;
     const { result } = renderHook(() => useGrammarQuiz({ lesson, level: 'n5', locale: 'en' }));
     const { question } = result.current;
-    const cardId = grammarCardId(lesson.number, question.pointIndex);
+    const cardId = grammarCardId(
+      'n5',
+      lesson.number,
+      lesson.grammar[question.pointIndex]!.flashcardSentences![0]!.ja
+    );
     const today = dayNumber();
     const initial = existing
       ? JSON.stringify({

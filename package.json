@@ -27,6 +27,7 @@
     "check": "pnpm run typecheck && pnpm run lint && pnpm run lint:style && pnpm run format:check",
     "download:audio": "node scripts/download-kana-audio.mjs",
     "download:audio:force": "node scripts/download-kana-audio.mjs --force",
+    "lesson:learners": "tsx scripts/lesson-learner-check.ts",
     "voicevox:audio": "tsx scripts/voicevox-audio.ts",
     "voicevox:upload": "tsx scripts/voicevox-upload.ts",
     "voicevox:prune": "tsx scripts/voicevox-audio.ts --list-paths && tsx scripts/voicevox-upload.ts --prune",

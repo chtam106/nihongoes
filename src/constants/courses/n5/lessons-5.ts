@@ -21,7 +21,7 @@ export const n5Lesson5: Lesson = {
     {
       word: '{来|き}ます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to come', vi: 'đến (đi đến)' }
+      meaning: { en: 'to come (to where the speaker is)', vi: 'đến, tới (nơi người nói đang ở)' }
     },
     {
       word: '{帰|かえ}ります',
@@ -87,7 +87,7 @@ export const n5Lesson5: Lesson = {
       word: '{歩|ある}いて',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { en: 'adverb' },
-      meaning: { en: 'on foot, by walking', vi: 'đi bộ' }
+      meaning: { en: 'on foot', vi: 'bằng cách đi bộ' }
     },
     {
       word: '{人|ひと}',
@@ -190,7 +190,10 @@ export const n5Lesson5: Lesson = {
     {
       word: '{一|つい}{日|たち}',
       partOfSpeech: 'noun',
-      meaning: { en: 'the 1st of the month', vi: 'ngày mồng 1' }
+      meaning: {
+        en: 'the 1st of the month (one day is いちにち)',
+        vi: 'ngày mồng 1 (1 ngày thì đọc là いちにち)'
+      }
     },
     {
       word: '{二|ふつ}{日|か}',
@@ -275,29 +278,6 @@ export const n5Lesson5: Lesson = {
       word: '{誕|たん}{生|じょう}{日|び}',
       partOfSpeech: 'noun',
       meaning: { en: 'birthday', vi: 'sinh nhật' }
-    }
-  ],
-  phrases: [
-    {
-      word: 'そうですね。',
-      partOfSpeech: 'expression',
-      meaning: {
-        en: "That's right. / Yes, that's true. (agreement)",
-        vi: 'Ừ, nhỉ. (đồng ý, đồng cảm)'
-      }
-    },
-    {
-      word: 'ありがとうございました。',
-      partOfSpeech: 'expression',
-      meaning: {
-        en: 'Thank you very much. (often with どうも)',
-        vi: 'Xin cảm ơn anh/chị rất nhiều. (thường kèm どうも)'
-      }
-    },
-    {
-      word: 'どういたしまして。',
-      partOfSpeech: 'expression',
-      meaning: { en: "You're welcome.", vi: 'Không có gì đâu (đừng bận tâm).' }
     },
     {
       word: '〜{番|ばん}{線|せん}',
@@ -319,7 +299,7 @@ export const n5Lesson5: Lesson = {
       partOfSpeech: 'noun',
       meaning: {
         en: 'local train (stops at every station)',
-        vi: 'tàu thường (dừng cả ở các ga lẻ)'
+        vi: 'tàu thường (dừng ở tất cả các ga)'
       }
     },
     {
@@ -331,6 +311,29 @@ export const n5Lesson5: Lesson = {
       word: '{特|とっ}{急|きゅう}',
       partOfSpeech: 'noun',
       meaning: { en: 'limited express', vi: 'tàu tốc hành đặc biệt' }
+    }
+  ],
+  phrases: [
+    {
+      word: 'そうですね。',
+      partOfSpeech: 'expression',
+      meaning: {
+        en: "That's right. / Yes, that's true. (agreement)",
+        vi: 'Ừ, nhỉ. (đồng ý, đồng cảm)'
+      }
+    },
+    {
+      word: 'ありがとうございました。',
+      partOfSpeech: 'expression',
+      meaning: {
+        en: 'Thank you very much. (for something already done; often with どうも)',
+        vi: 'Xin cảm ơn anh/chị rất nhiều. (khi việc đã xong, thường kèm どうも)'
+      }
+    },
+    {
+      word: 'どういたしまして。',
+      partOfSpeech: 'expression',
+      meaning: { en: "You're welcome.", vi: 'Không có gì đâu (đừng bận tâm).' }
     }
   ],
   conversation: [
@@ -370,8 +373,8 @@ export const n5Lesson5: Lesson = {
         },
         {
           speakerId: 'mai',
-          ja: 'いいですね。',
-          meaning: { en: 'Nice.', vi: 'Hay quá nhỉ.' }
+          ja: 'そうですか。',
+          meaning: { en: 'I see.', vi: 'Thế à.' }
         }
       ]
     },
@@ -390,7 +393,7 @@ export const n5Lesson5: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: '9{月|がつ}1{日|にち}です。',
+          ja: '9{月|がつ}{1日|ついたち}です。',
           meaning: { en: 'September 1st.', vi: 'Ngày mồng 1 tháng 9.' }
         },
         {
@@ -418,7 +421,7 @@ export const n5Lesson5: Lesson = {
           ja: 'すみません。{大|おお}{阪|さか}{城|じょう}は {何|なん}{番|ばん}{線|せん}ですか。',
           meaning: {
             en: 'Excuse me. Which platform for Osaka Castle?',
-            vi: 'Xin lỗi. Osaka Castle là sân ga số mấy?'
+            vi: 'Xin lỗi. Đi lâu đài Osaka thì ở sân ga số mấy?'
           }
         },
         {
@@ -431,7 +434,7 @@ export const n5Lesson5: Lesson = {
           ja: 'この {電|でん}{車|しゃ}は {大|おお}{阪|さか}{城|じょう}へ {行|い}きますか。',
           meaning: {
             en: 'Does this train go to Osaka Castle?',
-            vi: 'Tàu này có chạy đến Osaka Castle không?'
+            vi: 'Tàu này có chạy đến lâu đài Osaka không?'
           }
         },
         {
@@ -505,8 +508,8 @@ export const n5Lesson5: Lesson = {
       ],
       title: { en: 'Destination with へ', vi: 'Điểm đến với へ' },
       explanation: {
-        en: 'With movement verbs, へ marks the direction. It is pronounced "e", not "he". Common verbs: {行|い}きます (go), {来|き}ます (come), {帰|かえ}ります (return / go home).',
-        vi: 'Với động từ di chuyển, へ chỉ hướng đi. Đọc là "e", không phải "he". Các động từ thường gặp: {行|い}きます (đi), {来|き}ます (đến), {帰|かえ}ります (về).'
+        en: 'With movement verbs, へ marks the direction. It is pronounced "e", not "he". Common verbs: {行|い}きます (go), {来|き}ます (come), {帰|かえ}ります (return / go home). Use {行|い}きます to go to another place and {来|き}ます to come to where you are now: {日|に}{本|ほん}へ {来|き}ました is said by someone who is in Japan. きました in アメリカから きました (lesson 1) is the past of this verb.',
+        vi: 'Với động từ di chuyển, へ chỉ hướng đi. Đọc là "e", không phải "he". Các động từ thường gặp: {行|い}きます (đi), {来|き}ます (đến), {帰|かえ}ります (về). Đi tới một nơi khác thì dùng {行|い}きます, đến nơi mình đang ở thì dùng {来|き}ます. {日|に}{本|ほん}へ {来|き}ました là câu của người đang ở Nhật. きました trong アメリカから きました (bài 1) là quá khứ của động từ này.'
       },
 
       examples: [
@@ -584,8 +587,8 @@ export const n5Lesson5: Lesson = {
       ],
       title: { en: 'Total negation (どこも)', vi: 'Phủ định toàn bộ (どこも)' },
       explanation: {
-        en: 'To negate a question word completely, add も after it (どこも, なにも, だれも) and use the negative verb. へ after どこ is optional: どこへも / どこも.',
-        vi: 'Muốn phủ định hoàn toàn thì thêm も sau từ để hỏi (どこも, なにも, だれも) và dùng động từ phủ định. へ sau どこ có thể lược: どこへも / どこも.'
+        en: 'To negate a question word completely, add も after it (どこも nowhere, なにも nothing, だれも no one) and use the negative verb. へ after どこ is optional: どこへも / どこも.',
+        vi: 'Muốn phủ định hoàn toàn thì thêm も sau từ để hỏi (どこも không đâu cả, なにも không gì cả, だれも không ai cả) và dùng động từ phủ định. へ sau どこ có thể lược: どこへも / どこも.'
       },
       examples: [
         {
@@ -600,8 +603,8 @@ export const n5Lesson5: Lesson = {
           }
         },
         {
-          ja: '{何|なに}も {食|た}べません。',
-          meaning: { en: 'I do not eat anything.', vi: 'Tôi không ăn gì cả.' }
+          ja: '{何|なに}も {勉|べん}{強|きょう}しませんでした。',
+          meaning: { en: 'I did not study anything.', vi: 'Tôi không học gì cả.' }
         },
         {
           ja: 'だれも {来|き}ませんでした。',
@@ -705,10 +708,10 @@ export const n5Lesson5: Lesson = {
       pattern: 'N と V',
       flashcardSentences: [
         {
-          ja: '{友|とも}{達|だち}と {映|えい}{画|が}{館|かん}へ {行|い}きました。',
+          ja: '{友|とも}{達|だち}と デパートへ {行|い}きました。',
           meaning: {
-            en: 'I went to the cinema with a friend.',
-            vi: 'Tôi đã đi đến rạp chiếu phim với bạn bè.'
+            en: 'I went to the department store with a friend.',
+            vi: 'Tôi đã đi đến cửa hàng bách hóa với bạn bè.'
           }
         },
         {
@@ -756,8 +759,8 @@ export const n5Lesson5: Lesson = {
       ],
       title: { en: 'Companion with と', vi: 'Người đi cùng với と' },
       explanation: {
-        en: 'と after a person (or animal) marks who you do the action with. To say you act alone, use {一|ひと}{人|り}で - do not use と.',
-        vi: 'と sau người (hoặc động vật) chỉ người cùng thực hiện hành động. Nếu làm một mình, dùng {一|ひと}{人|り}で - không dùng と.'
+        en: 'と after a person (or animal) marks who you do the action with. In lesson 4, と joined two nouns ("and"); here it means "with". To say you act alone, use {一|ひと}{人|り}で - do not use と.',
+        vi: 'と sau người (hoặc động vật) chỉ người cùng thực hiện hành động. Ở bài 4, と nối hai danh từ, nghĩa là "và", còn ở đây nghĩa là "với". Nếu làm một mình, dùng {一|ひと}{人|り}で - không dùng と.'
       },
 
       examples: [
@@ -804,7 +807,7 @@ export const n5Lesson5: Lesson = {
           meaning: { en: 'When are you going back to your country?', vi: 'Khi nào bạn về nước?' }
         },
         {
-          ja: '5{月|がつ}3{日|か}です。',
+          ja: '5{月|がつ}{3日|みっか}です。',
           meaning: {
             en: 'It\'s May 3. (answer to "When is your birthday?")',
             vi: 'Ngày 3 tháng 5. (trả lời câu "Sinh nhật bạn là khi nào?")'
@@ -841,8 +844,8 @@ export const n5Lesson5: Lesson = {
       ],
       title: { en: 'Asking when (いつ)', vi: 'Hỏi khi nào (いつ)' },
       explanation: {
-        en: 'いつ asks about time in a broad way (alongside {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}). Do not put に after いつ.',
-        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}. Không thêm に sau いつ.'
+        en: 'いつ asks about time in a broad way (alongside {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}). Do not put に after いつ or after words like {来|らい}{週|しゅう} (next week), {先|せん}{月|げつ} (last month), {今|こ}{年|とし} (this year). Special readings: 4{月|がつ} しがつ, 7{月|がつ} しちがつ, 9{月|がつ} くがつ, 4{年|ねん} よねん. The 1st to the 10th, the 14th, 20th and 24th are read as in the word list, other days are the number + にち: 17 じゅうしちにち, 19 じゅうくにち, 27 にじゅうしちにち, 29 にじゅうくにち.',
+        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}. Không thêm に sau いつ và sau các từ như {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今|こ}{年|とし} (năm nay). Cách đọc đặc biệt: 4{月|がつ} しがつ, 7{月|がつ} しちがつ, 9{月|がつ} くがつ, 4{年|ねん} よねん. Ngày 1 đến 10, ngày 14, 20 và 24 đọc như trong phần từ vựng, các ngày khác đọc số + にち: 17 じゅうしちにち, 19 じゅうくにち, 27 にじゅうしちにち, 29 にじゅうくにち.'
       },
 
       examples: [],
@@ -958,10 +961,10 @@ export const n5Lesson5: Lesson = {
       pattern: 'そうですね',
       flashcardSentences: [
         {
-          ja: 'きょうは {寒|さむ}いですね。……そうですね。',
+          ja: 'あしたは {休|やす}みですね。……そうですね。',
           meaning: {
-            en: "It's cold today, isn't it? ...Yes, it is.",
-            vi: 'Hôm nay lạnh nhỉ. ...Ừ, đúng vậy.'
+            en: "Tomorrow is a day off, isn't it? ...Yes, it is.",
+            vi: 'Ngày mai là ngày nghỉ nhỉ. ...Ừ, đúng vậy.'
           }
         }
       ],
@@ -1043,8 +1046,8 @@ export const n5Lesson5: Lesson = {
           }
         },
         {
-          ja: 'うちで {勉|べん}{強|きょう}しました。',
-          meaning: { en: 'I studied at home.', vi: 'Tôi học ở nhà.' }
+          ja: '{勉|べん}{強|きょう}しました。',
+          meaning: { en: 'I studied.', vi: 'Tôi đã học.' }
         }
       ],
       questions: [
@@ -1072,7 +1075,7 @@ export const n5Lesson5: Lesson = {
               label: { en: 'Osaka', vi: 'Osaka' },
               ja: '{大|おお}{阪|さか}'
             },
-            { id: 'd', label: { en: 'Home only', vi: 'Chỉ ở nhà' }, ja: 'うちだけ' }
+            { id: 'd', label: { en: 'Home', vi: 'Nhà' }, ja: 'うち' }
           ],
           correctId: 'a'
         },
@@ -1103,8 +1106,8 @@ export const n5Lesson5: Lesson = {
         },
         {
           id: 'q3',
-          question: { en: 'What did the speaker do yesterday?', vi: 'Hôm qua người nói làm gì?' },
-          ja: 'きのう {何|なに}を しましたか。',
+          question: { en: 'Where did the speaker go yesterday?', vi: 'Hôm qua người nói đi đâu?' },
+          ja: 'きのう どこへ {行|い}きましたか。',
 
           choices: [
             {
@@ -1114,18 +1117,18 @@ export const n5Lesson5: Lesson = {
             },
             {
               id: 'b',
-              label: { en: 'Studied at home', vi: 'Học ở nhà' },
-              ja: 'うちで {勉|べん}{強|きょう}しました'
+              label: { en: 'Did not go anywhere', vi: 'Không đi đâu cả' },
+              ja: 'どこも {行|い}きませんでした'
             },
             {
               id: 'c',
-              label: { en: 'Came by taxi', vi: 'Đến bằng tắc-xi' },
-              ja: 'タクシーで {来|き}ました'
+              label: { en: 'Went to school', vi: 'Đi học' },
+              ja: '{学|がっ}{校|こう}へ {行|い}きました'
             },
             {
               id: 'd',
-              label: { en: 'Met family', vi: 'Gặp gia đình' },
-              ja: '{家|か}{族|ぞく}に {会|あ}いました'
+              label: { en: 'Went to the station', vi: 'Đi đến nhà ga' },
+              ja: '{駅|えき}へ {行|い}きました'
             }
           ],
           correctId: 'b'
@@ -1139,7 +1142,7 @@ export const n5Lesson5: Lesson = {
 
       lines: [
         {
-          ja: '{私|わたし}の {誕|たん}{生|じょう}{日|び}は 5{月|がつ}5{日|にち}です。',
+          ja: '{私|わたし}の {誕|たん}{生|じょう}{日|び}は 5{月|がつ}{5日|いつか}です。',
           meaning: {
             en: 'My birthday is May 5th.',
             vi: 'Sinh nhật tôi là ngày mồng 5 tháng 5.'
@@ -1150,10 +1153,10 @@ export const n5Lesson5: Lesson = {
           meaning: { en: "It is Children's Day.", vi: 'Đó là Ngày Trẻ em.' }
         },
         {
-          ja: '{彼|かの}{女|じょ}の {誕|たん}{生|じょう}{日|び}は 11{月|がつ}3{日|にち}です。',
+          ja: '{彼|かの}{女|じょ}の {誕|たん}{生|じょう}{日|び}は 11{月|がつ}{3日|みっか}です。',
           meaning: {
             en: 'Her birthday is November 3rd.',
-            vi: 'Sinh nhật bạn gái/cô ấy là ngày mồng 3 tháng 11.'
+            vi: 'Sinh nhật cô ấy là ngày mồng 3 tháng 11.'
           }
         },
         {
@@ -1174,17 +1177,17 @@ export const n5Lesson5: Lesson = {
             {
               id: 'a',
               label: { en: 'May 5th', vi: '5 tháng 5' },
-              ja: '5{月|がつ}5{日|にち}'
+              ja: '5{月|がつ}{5日|いつか}'
             },
             {
               id: 'b',
               label: { en: 'November 3rd', vi: '3 tháng 11' },
-              ja: '11{月|がつ}3{日|にち}'
+              ja: '11{月|がつ}{3日|みっか}'
             },
             {
               id: 'c',
               label: { en: 'January 1st', vi: '1 tháng 1' },
-              ja: '1{月|がつ}1{日|にち}'
+              ja: '1{月|がつ}{1日|ついたち}'
             },
             {
               id: 'd',
@@ -1198,7 +1201,7 @@ export const n5Lesson5: Lesson = {
           id: 'q2',
           question: {
             en: 'When is her birthday?',
-            vi: 'Sinh nhật của cô ấy / bạn gái là khi nào?'
+            vi: 'Sinh nhật cô ấy là khi nào?'
           },
           ja: '{彼|かの}{女|じょ}の {誕|たん}{生|じょう}{日|び}は いつですか。',
 
@@ -1206,12 +1209,12 @@ export const n5Lesson5: Lesson = {
             {
               id: 'a',
               label: { en: 'May 5th', vi: '5 tháng 5' },
-              ja: '5{月|がつ}5{日|にち}'
+              ja: '5{月|がつ}{5日|いつか}'
             },
             {
               id: 'b',
               label: { en: 'November 3rd', vi: '3 tháng 11' },
-              ja: '11{月|がつ}3{日|にち}'
+              ja: '11{月|がつ}{3日|みっか}'
             },
             {
               id: 'c',
@@ -1231,7 +1234,7 @@ export const n5Lesson5: Lesson = {
     {
       id: 'reading-lesson5-commute',
       title: { en: 'How I go to school', vi: 'Tôi đi học thế nào' },
-      titleJa: '{学|がっ}{校|こう}へ {行|い}く',
+      titleJa: '{学|がっ}{校|こう}へ',
 
       lines: [
         {
@@ -1249,11 +1252,11 @@ export const n5Lesson5: Lesson = {
           }
         },
         {
-          ja: '{彼|かれ}は {自|じ}{転|てん}{車|しゃ}で {来|き}ます。',
-          meaning: { en: 'He comes by bicycle.', vi: 'Anh ấy đến bằng xe đạp.' }
+          ja: '{彼|かれ}は {自|じ}{転|てん}{車|しゃ}で {行|い}きます。',
+          meaning: { en: 'He goes by bicycle.', vi: 'Anh ấy đi bằng xe đạp.' }
         },
         {
-          ja: '{一|ひと}{人|り}で {帰|かえ}ります。',
+          ja: '{私|わたし}は {一|ひと}{人|り}で {帰|かえ}ります。',
           meaning: { en: 'I go home alone.', vi: 'Tôi về một mình.' }
         }
       ],
@@ -1264,7 +1267,7 @@ export const n5Lesson5: Lesson = {
             en: 'How does the speaker go from the station?',
             vi: 'Người nói đi từ ga bằng cách nào?'
           },
-          ja: '{駅|えき}から どう {行|い}きますか。',
+          ja: '{駅|えき}から {何|なん}で {行|い}きますか。',
 
           choices: [
             { id: 'a', label: { en: 'By bus', vi: 'Xe buýt' }, ja: 'バスで' },
@@ -1284,8 +1287,8 @@ export const n5Lesson5: Lesson = {
         },
         {
           id: 'q2',
-          question: { en: 'How does he come?', vi: 'Anh ấy đến bằng gì?' },
-          ja: '{彼|かれ}は {何|なん}で {来|き}ますか。',
+          question: { en: 'How does he go?', vi: 'Anh ấy đi bằng gì?' },
+          ja: '{彼|かれ}は {何|なん}で {行|い}きますか。',
 
           choices: [
             {
@@ -1319,8 +1322,8 @@ export const n5Lesson5: Lesson = {
       kind: 'list',
       title: { en: 'National holidays', vi: 'Ngày nghỉ quốc gia' },
       intro: {
-        en: "Japan's national holidays. * date shifts by year; ** second Monday; *** third Monday.",
-        vi: 'Các ngày nghỉ quốc gia của Nhật. * đổi theo năm, ** thứ hai tuần thứ 2, *** thứ hai tuần thứ 3.'
+        en: "Japan's national holidays. * date shifts by year; ** second Monday of the month; *** third Monday of the month. In a date, {第|だい} + number marks the order: {第|だい}2 is the second. ～の{日|ひ} at the end of a name means day.",
+        vi: 'Các ngày nghỉ quốc gia của Nhật. * đổi theo năm, ** ngày thứ hai lần thứ 2 trong tháng, *** ngày thứ hai lần thứ 3 trong tháng. Trong ngày tháng, {第|だい} + số nghĩa là "lần thứ mấy": {第|だい}2 là lần thứ 2. ～の{日|ひ} ở cuối tên nghĩa là "Ngày ...".'
       },
       introTerm: {
         ja: '{祝|しゅく}{祭|さい}{日|じつ}'
@@ -1328,11 +1331,11 @@ export const n5Lesson5: Lesson = {
       layout: 'stacked-2col',
       rows: [
         {
-          number: '1{月|がつ}1{日|にち}',
+          number: '1{月|がつ}{1日|ついたち}',
 
           ja: '{元|がん}{日|じつ}',
 
-          meaning: { en: "New Year's Day", vi: 'Ngày mồng 1 Tết' }
+          meaning: { en: "New Year's Day", vi: 'Ngày mồng 1 Tết Dương lịch' }
         },
         {
           number: '1{月|がつ}{第|だい}2{月|げつ}{曜|よう}{日|び} **',
@@ -1359,7 +1362,7 @@ export const n5Lesson5: Lesson = {
           meaning: { en: "Emperor's Birthday", vi: 'Sinh nhật Thiên hoàng' }
         },
         {
-          number: '3{月|がつ}20{日|にち} *',
+          number: '3{月|がつ}{20日|はつか} *',
 
           ja: '{春|しゅん}{分|ぶん}の{日|ひ}',
 
@@ -1370,24 +1373,24 @@ export const n5Lesson5: Lesson = {
 
           ja: '{昭|しょう}{和|わ}の{日|ひ}',
 
-          meaning: { en: 'Showa Day', vi: 'Ngày Kỷ niệm Thiên hoàng Showa' }
+          meaning: { en: 'Showa Day', vi: 'Ngày Showa (nhìn lại thời Showa)' }
         },
         {
-          number: '5{月|がつ}3{日|にち}',
+          number: '5{月|がつ}{3日|みっか}',
 
           ja: '{憲|けん}{法|ぽう}{記|き}{念|ねん}{日|び}',
 
           meaning: { en: 'Constitution Memorial Day', vi: 'Ngày Kỷ niệm Hiến pháp' }
         },
         {
-          number: '5{月|がつ}4{日|にち}',
+          number: '5{月|がつ}{4日|よっか}',
 
           ja: 'みどりの{日|ひ}',
 
-          meaning: { en: 'Greenery Day', vi: 'Ngày Màu xanh' }
+          meaning: { en: 'Greenery Day', vi: 'Ngày Cây xanh' }
         },
         {
-          number: '5{月|がつ}5{日|にち}',
+          number: '5{月|がつ}{5日|いつか}',
 
           ja: '{子|こ}どもの{日|ひ}',
 
@@ -1429,7 +1432,7 @@ export const n5Lesson5: Lesson = {
           meaning: { en: 'Sports Day', vi: 'Ngày Thể thao' }
         },
         {
-          number: '11{月|がつ}3{日|にち}',
+          number: '11{月|がつ}{3日|みっか}',
 
           ja: '{文|ぶん}{化|か}の{日|ひ}',
 
@@ -1445,12 +1448,12 @@ export const n5Lesson5: Lesson = {
       ],
       notes: [
         {
-          en: 'If a national holiday falls on Sunday, the following Monday is a compensatory holiday.',
-          vi: 'Nếu ngày nghỉ quốc gia rơi vào chủ nhật thì thứ hai liền sau được nghỉ bù.'
+          en: 'If a national holiday falls on Sunday, the next day that is not a holiday (usually Monday) is a day off instead.',
+          vi: 'Nếu ngày nghỉ quốc gia rơi vào chủ nhật thì được nghỉ bù vào ngày đầu tiên sau đó không phải ngày lễ (thường là thứ hai).'
         },
         {
           en: 'The stretch from April 29 to May 5 is called Golden Week (ゴールデンウィーク). Some companies give the whole week off.',
-          vi: 'Kỳ nghỉ liền từ 29/4 đến 5/5 gọi là ゴールデンウィーク (Tuần lễ vàng). Một số công ty cho nghỉ cả tuần.'
+          vi: 'Khoảng thời gian có nhiều ngày nghỉ từ 29/4 đến 5/5 gọi là ゴールデンウィーク (Tuần lễ vàng). Một số công ty cho nghỉ cả tuần.'
         }
       ]
     },

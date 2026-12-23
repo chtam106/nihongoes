@@ -14,7 +14,7 @@ export const n5Lesson10SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { en: 'I have a meeting this afternoon.', vi: 'Chiều nay tôi có cuộc họp.' },
-          ja: '{今|きょ}{日|う}は {午|ご}{後|ご} {会|かい}{議|ぎ}が あります。'
+          ja: '{今日|きょう}は {午|ご}{後|ご} {会|かい}{議|ぎ}が あります。'
         },
         {
           prompt: {

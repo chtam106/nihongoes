@@ -35,6 +35,7 @@ import {
   REVIEW_KIND_TITLE_KEYS,
   SCRIPT_REVIEW_KINDS
 } from '@/constants/flashcards/review-kinds.ts';
+import { isOldCardId } from '@/constants/flashcards/card-ids.ts';
 import {
   dayNumber,
   dueCardIds,
@@ -203,10 +204,14 @@ export function ReviewPage({
 
 function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   const { locale, t } = useTranslation();
-  const ready = useClientReady();
   const { collections } = useFlashcardCollections();
   const { resolveCards } = useFlashcardDefaults();
   const { store, addAll, removeAll } = useFlashcardReviews();
+  // Until `CardIdMigration` has moved old ids, their cards would look unresolved and be removed.
+  const moving = Object.keys(store.cards).some(
+    (id) => reviewKindOf(id) === kind && isOldCardId(id)
+  );
+  const ready = useClientReady() && !moving;
   const [sharedFront, setSharedFront] = usePersistentState<FlashcardFront>(
     FLASHCARD_COLLECTIONS_FRONT_KEY,
     DEFAULT_COLLECTION_FRONT,

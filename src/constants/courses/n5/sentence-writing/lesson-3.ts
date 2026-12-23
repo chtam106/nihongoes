@@ -55,7 +55,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { en: 'The meeting room is on the third floor.', vi: 'Phòng họp ở tầng ba.' },
-          ja: '{会|かい}{議|ぎ}{室|しつ}は 3{階|かい}です。'
+          ja: '{会|かい}{議|ぎ}{室|しつ}は 3{階|がい}です。'
         },
         {
           prompt: { en: 'The sales floor is on the first floor.', vi: 'Quầy hàng ở tầng một.' },
@@ -97,7 +97,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
       ]
     },
     {
-      pattern: 'どこ の N です',
+      pattern: 'どこ の N ですか',
       items: [
         {
           prompt: { en: 'Where are these shoes from?', vi: 'Đôi giày này của nước nào?' },

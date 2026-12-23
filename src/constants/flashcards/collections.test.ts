@@ -459,14 +459,14 @@ describe('sanitizeCollectionFront', () => {
 });
 
 describe('flashcard catalog', () => {
-  it('assigns unique lessonNumber:index ids', () => {
+  it('gives every word a unique id: level, lesson and word', () => {
     const cards = allFlashcards();
     const first = cards[0];
 
     expect(cards.length).toBeGreaterThan(0);
     expect(first).toBeDefined();
     expect(new Set(cards.map((card) => card.id)).size).toBe(cards.length);
-    expect(first!.id).toBe(`${first!.lessonNumber}:0`);
+    expect(first!.id).toBe('n5:1:私');
     expect(first!.type).toBe('vocab');
     expect(cards.some((card) => card.type === 'phrase')).toBe(true);
     expect(flashcardsByIds([first!.id, first!.id, '999:0'])).toEqual([first]);
@@ -487,7 +487,7 @@ describe('flashcard catalog', () => {
 
 describe('reviewKindOf', () => {
   it('splits the review list by kind', () => {
-    expect(reviewKindOf('5:3')).toBe('vocab');
+    expect(reviewKindOf('n5:16:飲みます')).toBe('vocab');
     expect(reviewKindOf('kana:h:あ')).toBe('hiragana');
     expect(reviewKindOf('kana:k:ア')).toBe('katakana');
     expect(reviewKindOf('clip:0123456789abcdef')).toBe('vocab');
@@ -496,7 +496,7 @@ describe('reviewKindOf', () => {
     expect(reviewKindOf('radical:85')).toBe('radical');
     expect(reviewKindOf('radical:9:亻')).toBe('radical');
     expect(reviewKindOf('kanji-word:一月:いちがつ')).toBe('kanji');
-    expect(reviewKindOf('grammar:1:0')).toBe('grammar');
+    expect(reviewKindOf('grammar:n5:4:今日は休みですね。')).toBe('grammar');
   });
 });
 

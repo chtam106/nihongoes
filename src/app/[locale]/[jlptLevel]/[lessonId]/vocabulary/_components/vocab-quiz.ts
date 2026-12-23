@@ -1,5 +1,9 @@
 import { vocabHeadwordParts } from '@/utils/ruby-text.ts';
-import { getAllCourseLessons, referenceVocabItems } from '@/constants/courses/index.ts';
+import {
+  courseLevelOf,
+  getAllCourseLessons,
+  referenceVocabItems
+} from '@/constants/courses/index.ts';
 import type {
   Lesson,
   CourseLevel,
@@ -126,15 +130,16 @@ function unique(values: string[]): string[] {
 }
 
 function collectItems(lesson: Lesson, includeReference: boolean): TaggedVocabItem[] {
+  const level = courseLevelOf(lesson.number);
   const core: TaggedVocabItem[] = [
-    ...lesson.vocab.map((item, index) => ({
+    ...lesson.vocab.map((item) => ({
       item,
-      cardId: flashcardCardId(lesson.number, index),
+      cardId: flashcardCardId(level, lesson.number, item.word),
       cardType: 'vocab' as const
     })),
-    ...(lesson.phrases ?? []).map((item, index) => ({
+    ...(lesson.phrases ?? []).map((item) => ({
       item,
-      cardId: flashcardCardId(lesson.number, lesson.vocab.length + index),
+      cardId: flashcardCardId(level, lesson.number, item.word),
       cardType: 'phrase' as const
     }))
   ];

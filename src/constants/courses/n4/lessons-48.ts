@@ -174,12 +174,12 @@ export const n4Lesson48: Lesson = {
         },
         {
           speakerId: 'nakamura',
-          ja: '{何|なに}ですか。',
+          ja: '{何|なん}ですか。',
           meaning: { en: 'What is it?', vi: 'Chuyện gì thế?' }
         },
         {
           speakerId: 'miller',
-          ja: '{来|こ}{月|げつ}の 7{日|にち}から 10{日|にち}{間|かん} {休|やす}ませて いただけませんか。',
+          ja: '{来|らい}{月|げつ}の {7日|なのか}から {10日|とおか}{間|かん} {休|やす}ませて いただけませんか。',
           meaning: {
             en: 'May I have ten days off starting on the 7th of next month?',
             vi: 'Từ ngày mồng 7 tháng sau, cho tôi xin phép nghỉ 10 ngày có được không ạ?'
@@ -187,7 +187,7 @@ export const n4Lesson48: Lesson = {
         },
         {
           speakerId: 'nakamura',
-          ja: '10{日|にち}{間|かん}ですか。',
+          ja: '{10日|とおか}{間|かん}ですか。',
           meaning: { en: 'Ten days?', vi: '10 ngày cơ à.' }
         },
         {
@@ -200,7 +200,7 @@ export const n4Lesson48: Lesson = {
         },
         {
           speakerId: 'nakamura',
-          ja: 'そうですか。{来|こ}{月|げつ} 20{日|にち}に {営|えい}{業|ぎょう}の {会|かい}{議|ぎ}が あります。それまでに {帰|かえ}って {来|こ}られますか。',
+          ja: 'そうですか。{来|らい}{月|げつ} {20日|はつか}に {営|えい}{業|ぎょう}の {会|かい}{議|ぎ}が あります。それまでに {帰|かえ}って {来|こ}られますか。',
           meaning: {
             en: 'I see. There is a sales meeting on the 20th next month. Can you be back by then?',
             vi: 'Thế à. Tháng sau ngày 20 có cuộc họp về kinh doanh, cậu có thể trở lại trước thời điểm đó được chứ?'

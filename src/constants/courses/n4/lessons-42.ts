@@ -657,8 +657,8 @@ export const n4Lesson42: Lesson = {
         vi: 'Tác nhân bị động sáng tạo (〜によって)'
       },
       explanation: {
-        en: 'With passive verbs of creation or invention ({書|か}きます, {発|はつ}{明|めい}します, {発|はつ}{見|けん}します, etc.), the agent takes によって instead of に.',
-        vi: 'Với động từ bị động biểu thị sáng tạo/phát minh ({書|か}きます, {発|はつ}{明|めい}します, {発|はつ}{見|けん}します, v.v.), tác nhân dùng によって thay cho に.'
+        en: 'With passive verbs of creation or invention ({書|か}きます, {発|はつ}{明|めい}します, {発|はっ}{見|けん}します, etc.), the agent takes によって instead of に.',
+        vi: 'Với động từ bị động biểu thị sáng tạo/phát minh ({書|か}きます, {発|はつ}{明|めい}します, {発|はっ}{見|けん}します, v.v.), tác nhân dùng によって thay cho に.'
       },
 
       examples: [
@@ -894,14 +894,6 @@ export const n4Lesson42: Lesson = {
           meaning: {
             en: 'Momofuku Ando (Japanese businessman and inventor, 1910-2007)',
             vi: 'Nhà kinh doanh, nhà phát minh người Nhật (1910 - 2007)'
-          }
-        },
-        {
-          word: 'こどもニュース',
-          partOfSpeech: 'noun',
-          meaning: {
-            en: "Children's News (fictional news program)",
-            vi: 'Bản tin thiếu nhi (chương trình tin tức giả định)'
           }
         }
       ]

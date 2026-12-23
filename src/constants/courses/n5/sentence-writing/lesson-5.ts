@@ -43,7 +43,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
             en: 'I am not going anywhere today. I will rest at home.',
             vi: 'Hôm nay tôi không đi đâu cả. Ở nhà nghỉ ngơi.'
           },
-          ja: '{今|きょ}{日|う}は どこも {行|い}きません。うちで {休|やす}みます。'
+          ja: '{今日|きょう}は どこも {行|い}きません。うちで {休|やす}みます。'
         },
         {
           prompt: { en: 'I did not go anywhere on Sunday.', vi: 'Chủ nhật tôi không đi đâu cả.' },
@@ -152,7 +152,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
             en: 'When is your birthday? ...March 3rd.',
             vi: 'Sinh nhật anh là khi nào? ...Ngày 3 tháng 3.'
           },
-          ja: '{誕|たん}{生|じょう}{日|び}は いつですか。……3{月|がつ}3{日|みっか}です。'
+          ja: '{誕|たん}{生|じょう}{日|び}は いつですか。……3{月|がつ}{3日|みっか}です。'
         },
         {
           prompt: {

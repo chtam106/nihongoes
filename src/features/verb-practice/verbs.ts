@@ -44,7 +44,7 @@ const kanjiStem: Record<string, [string, string]> = {
   かえす: ['返', 'かえ'],
   だす: ['出', 'だ'],
   けす: ['消', 'け'],
-  なくす: ['失', 'な'],
+  なくす: ['無', 'な'],
   たべる: ['食', 'た'],
   みる: ['見', 'み'],
   おきる: ['起', 'お'],
@@ -137,8 +137,8 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       te: 'あそんで',
       nai: 'あそばない',
       meaning: {
-        en: 'play games or sports, have fun',
-        vi: 'chơi trò chơi, chơi thể thao, đi chơi'
+        en: 'play, have fun',
+        vi: 'chơi, đi chơi'
       }
     },
     {

@@ -31,17 +31,17 @@ export const n5Lesson2: Lesson = {
     {
       word: 'この',
       partOfSpeech: 'determiner',
-      meaning: { en: 'this ~ (+ noun)', vi: 'cái ~ này (+ danh từ)' }
+      meaning: { en: 'this ~ (+ noun)', vi: '~ này (+ danh từ)' }
     },
     {
       word: 'その',
       partOfSpeech: 'determiner',
-      meaning: { en: 'that ~ (+ noun)', vi: 'cái ~ đó (+ danh từ)' }
+      meaning: { en: 'that ~ (+ noun)', vi: '~ đó (+ danh từ)' }
     },
     {
       word: 'あの',
       partOfSpeech: 'determiner',
-      meaning: { en: 'that ~ over there (+ noun)', vi: 'cái ~ kia (+ danh từ)' }
+      meaning: { en: 'that ~ over there (+ noun)', vi: '~ kia (+ danh từ)' }
     },
     {
       word: '{本|ほん}',
@@ -70,7 +70,7 @@ export const n5Lesson2: Lesson = {
     {
       word: 'ノート',
       partOfSpeech: 'noun',
-      meaning: { en: 'notebook', vi: 'notebook - vở, sổ tay' }
+      meaning: { en: 'notebook (for notes)', vi: 'notebook - vở (ghi bài)' }
     },
     {
       word: '{名|めい}{刺|し}',
@@ -82,7 +82,7 @@ export const n5Lesson2: Lesson = {
       word: '{手|て}{帳|ちょう}',
       partOfSpeech: 'noun',
 
-      meaning: { en: 'pocket notebook, planner', vi: 'sổ tay' }
+      meaning: { en: 'pocket notebook, planner', vi: 'sổ tay (nhỏ, ghi lịch hẹn)' }
     },
     {
       word: 'カード',
@@ -226,7 +226,7 @@ export const n5Lesson2: Lesson = {
       word: 'そう',
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      meaning: { en: 'so, right', vi: 'đúng, vậy' }
+      meaning: { en: 'so, right', vi: 'đúng vậy (như điều vừa nói)' }
     },
     {
       word: '{違|ちが}います',
@@ -286,15 +286,15 @@ export const n5Lesson2: Lesson = {
       partOfSpeech: 'expression',
       meaning: {
         en: 'I look forward to your help from now on.',
-        vi: 'Từ nay mong được anh/chị giúp đỡ.'
+        vi: 'Từ nay mong được anh/chị giúp đỡ. (câu cố định, nói khi mới chuyển đến, mới vào làm)'
       }
     },
     {
       word: 'こちらこそ どうぞ よろしく おねがいします。',
       partOfSpeech: 'expression',
       meaning: {
-        en: 'The pleasure is mine. (reply to どうぞよろしく)',
-        vi: 'Chính tôi mới phải nói thế. (đáp lại どうぞよろしく)'
+        en: 'The pleasure is mine. (reply to どうぞよろしくおねがいします)',
+        vi: 'Chính tôi mới mong được anh/chị giúp đỡ. (câu cố định, đáp lại どうぞよろしくおねがいします)'
       }
     }
   ],
@@ -331,7 +331,7 @@ export const n5Lesson2: Lesson = {
     },
     {
       id: 'conv-lesson2-2',
-      title: { en: 'Whose bag is this?', vi: 'Cái cặp này là của ai?' },
+      title: { en: 'The bag and the book', vi: 'Cái cặp và quyển sách' },
       speakers: [
         { id: 'alex', name: 'アレックス', gender: 'male' },
         { id: 'maria', name: 'マリア', gender: 'female' }
@@ -349,13 +349,13 @@ export const n5Lesson2: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: 'この {本|ほん}は {何|なん}ですか。',
-          meaning: { en: 'What is this book?', vi: 'Quyển sách này là gì?' }
+          ja: 'それは {何|なん}の {本|ほん}ですか。',
+          meaning: { en: 'What kind of book is that?', vi: 'Đó là sách gì?' }
         },
         {
           speakerId: 'maria',
-          ja: 'それは {日|に}{本|ほん}{語|ご}の {辞|じ}{書|しょ}です。',
-          meaning: { en: 'It is a Japanese dictionary.', vi: 'Đó là từ điển tiếng Nhật.' }
+          ja: 'これは {日|に}{本|ほん}{語|ご}の {本|ほん}です。',
+          meaning: { en: 'This is a Japanese book.', vi: 'Đây là sách tiếng Nhật.' }
         },
         {
           speakerId: 'alex',
@@ -412,8 +412,8 @@ export const n5Lesson2: Lesson = {
         vi: 'これ / それ / あれ (cái này / cái đó / cái kia)'
       },
       explanation: {
-        en: 'これ = near the speaker, それ = near the listener, あれ = far from both. They stand alone as "this/that".',
-        vi: 'これ = gần người nói, それ = gần người nghe, あれ = xa cả hai. Chúng đứng độc lập như "cái này/đó/kia".'
+        en: 'これ = near the speaker, それ = near the listener, あれ = far from both. They stand alone as "this/that".\nThey are for things. To introduce a person who is next to you, say こちらは ～さんです.',
+        vi: 'これ = gần người nói, それ = gần người nghe, あれ = xa cả hai. Chúng đứng độc lập như "cái này/đó/kia".\nNhóm này dùng cho đồ vật. Khi giới thiệu người đang ở cạnh mình, nói こちらは ～さんです.'
       },
       examples: [
         {
@@ -515,13 +515,13 @@ export const n5Lesson2: Lesson = {
           answer: 'の',
           after: ' {傘|かさ}ですか。',
           distractors: ['は', 'も', 'と'],
-          meaning: { en: 'Whose umbrella is that over there?', vi: 'Cái ô kia là của ai?' }
+          meaning: { en: 'Whose umbrella is that over there?', vi: 'Kia là ô của ai?' }
         }
       ],
-      title: { en: 'の (possession / content)', vi: 'の (sở hữu / nội dung)' },
+      title: { en: 'の (owner / content / origin)', vi: 'の (sở hữu / nội dung / xuất xứ)' },
       explanation: {
-        en: 'の links two nouns to show an owner ("my book") or the content/type ("Japanese book"). Once the thing is clear, の can stand in for it: {山|やま}{田|だ}さんのです = "Yamada\'s". Use this only for things, not for people.',
-        vi: 'の nối hai danh từ để chỉ người sở hữu ("sách của tôi") hoặc nội dung/loại ("sách tiếng Nhật"). Khi vật đã rõ, の có thể thay cho danh từ đó: {山|やま}{田|だ}さんのです = "của anh Yamada". Chỉ dùng cách này với đồ vật, không với người.'
+        en: 'の links two nouns. The describing noun comes first and the main noun last.\n- Owner: {私|わたし}の {本|ほん} (my book).\n- Content or type: {日|に}{本|ほん}{語|ご}の {本|ほん} (a book in Japanese).\n- Origin: {日|に}{本|ほん}の {時|と}{計|けい} (a watch made in Japan).\nOnce the thing is clear, の can stand in for it: {山|やま}{田|だ}さんのです = "Yamada\'s". Do this only when what is owned is a thing, not a person.',
+        vi: 'の nối hai danh từ. Thứ tự ngược với tiếng Việt: từ bổ nghĩa đứng trước, danh từ chính đứng sau.\n- Sở hữu: {私|わたし}の {本|ほん} (sách của tôi).\n- Nội dung, loại: {日|に}{本|ほん}{語|ご}の {本|ほん} (sách tiếng Nhật).\n- Xuất xứ: {日|に}{本|ほん}の {時|と}{計|けい} (đồng hồ Nhật).\nKhi vật đã rõ, の có thể thay cho danh từ đó: {山|やま}{田|だ}さんのです = "của anh Yamada". Chỉ nói vậy khi thứ được sở hữu là đồ vật, không phải người.'
       },
 
       examples: [
@@ -532,13 +532,21 @@ export const n5Lesson2: Lesson = {
         {
           ja: 'それは {日|に}{本|ほん}{語|ご}の {雑|ざっ}{誌|し}です。',
           meaning: { en: 'That is a Japanese magazine.', vi: 'Cái đó là tạp chí tiếng Nhật.' }
+        },
+        {
+          ja: 'これは {日|に}{本|ほん}の {時|と}{計|けい}です。',
+          meaning: { en: 'This is a Japanese watch.', vi: 'Đây là đồng hồ Nhật.' }
         }
       ],
       answers: {
+        explanation: {
+          en: 'Ask about the owner with だれの (whose). Ask about the content or type with {何|なん}の (what kind of, about what).',
+          vi: 'Hỏi chủ sở hữu thì dùng だれの (của ai). Hỏi nội dung hay loại thì dùng {何|なん}の (gì, về cái gì).'
+        },
         examples: [
           {
             ja: 'あれは だれの {傘|かさ}ですか。',
-            meaning: { en: 'Whose umbrella is that over there?', vi: 'Cái ô kia là của ai?' },
+            meaning: { en: 'Whose umbrella is that over there?', vi: 'Kia là ô của ai?' },
 
             dialogueGroup: 'qa-2-3-1'
           },
@@ -547,6 +555,18 @@ export const n5Lesson2: Lesson = {
             meaning: { en: "It is Yamada's.", vi: 'Của anh Yamada.' },
 
             dialogueGroup: 'qa-2-3-1'
+          },
+          {
+            ja: 'それは {何|なん}の {雑|ざっ}{誌|し}ですか。',
+            meaning: { en: 'What kind of magazine is that?', vi: 'Đó là tạp chí gì?' },
+
+            dialogueGroup: 'qa-2-3-2'
+          },
+          {
+            ja: 'これは {車|くるま}の {雑|ざっ}{誌|し}です。',
+            meaning: { en: 'This is a car magazine.', vi: 'Đây là tạp chí về xe hơi.' },
+
+            dialogueGroup: 'qa-2-3-2'
           }
         ]
       }
@@ -601,8 +621,8 @@ export const n5Lesson2: Lesson = {
       examples: [],
       answers: {
         explanation: {
-          en: 'Answer by naming the thing with the affirmative sentence: (これ / それ) は ～です.',
-          vi: 'Trả lời bằng tên của vật đó: (これ / それ) は ～です.'
+          en: 'Answer by naming the thing: ～です. Choose the word by where YOU are, so it often changes: asked with これ, answer with それ; asked with それ, answer with これ; asked with あれ, answer with あれ. If the thing is near both of you, both say これ. この, その and あの change the same way.',
+          vi: 'Trả lời bằng tên của vật đó: ～です. Chọn từ theo vị trí của chính mình nên thường phải đổi: hỏi これ thì đáp それ, hỏi それ thì đáp これ, hỏi あれ thì vẫn đáp あれ. Nếu vật ở gần cả hai người thì cả hai cùng dùng これ. この, その, あの cũng đổi như vậy.'
         },
         examples: [
           {
@@ -694,8 +714,8 @@ export const n5Lesson2: Lesson = {
       ],
       title: { en: 'Yes and no for a noun sentence', vi: 'Trả lời có/không cho câu danh từ' },
       explanation: {
-        en: 'Answer a noun yes/no question with はい、そうです. For "no", そうではありません is uncommon; say {違|ちが}います, or give the right noun.',
-        vi: 'Với câu hỏi có/không về danh từ, nếu đúng thì trả lời はい、そうです. Nếu sai thì ít khi nói そうではありません, mà nói {違|ちが}います hoặc nêu đúng danh từ đó.'
+        en: 'Answer a noun yes/no question with はい、そうです. For "no", そうではありません is uncommon (just recognize it); say {違|ちが}います, or give the right noun.',
+        vi: 'Với câu hỏi có/không về danh từ, nếu đúng thì trả lời はい、そうです. Nếu sai thì ít khi nói そうではありません (chỉ cần nhận ra), mà nói {違|ちが}います hoặc nêu đúng danh từ đó.'
       },
 
       examples: [],
@@ -736,14 +756,14 @@ export const n5Lesson2: Lesson = {
           ja: 'それは ボールペンですか、シャープペンシルですか。',
           meaning: {
             en: 'Is that a ballpoint pen or a mechanical pencil?',
-            vi: 'Đó là bút bi hay bút chì kim?'
+            vi: 'Đó là bút bi hay bút chì bấm?'
           }
         },
         {
           ja: 'ボールペンです。',
           meaning: {
             en: 'It\'s a ballpoint pen. (answer to "Is that a ballpoint pen or a mechanical pencil?")',
-            vi: 'Là bút bi. (trả lời câu "Đó là bút bi hay bút chì kim?")'
+            vi: 'Là bút bi. (trả lời câu "Đó là bút bi hay bút chì bấm?")'
           }
         }
       ],
@@ -842,8 +862,8 @@ export const n5Lesson2: Lesson = {
       ],
       title: { en: 'Polite prefix お', vi: 'Tiền tố lịch sự お' },
       explanation: {
-        en: 'お before a noun adds politeness, as in お{土|み}{産|やげ}.',
-        vi: 'お đứng trước danh từ để lịch sự hơn, như お{土|み}{産|やげ}.'
+        en: 'お before a noun adds politeness, as in お{名|な}{前|まえ} (your name). It does not go on every noun (not おかばん or おテレビ), so learn each word with its お. Some words are always said with it, like お{土|み}{産|やげ}.',
+        vi: 'お đứng trước danh từ để lịch sự hơn, như お{名|な}{前|まえ} (tên của bạn). Không phải danh từ nào cũng thêm được (không nói おかばん, おテレビ), nên hãy học theo từng từ. Có từ luôn đi với お, như お{土|み}{産|やげ}.'
       },
 
       examples: [
@@ -857,7 +877,7 @@ export const n5Lesson2: Lesson = {
       pattern: 'そうですか',
       flashcardSentences: [
         {
-          ja: 'あ、そうですか。わかりました。',
+          ja: 'あ、そうですか。',
           meaning: { en: 'Oh, I see. Got it.', vi: 'À, vậy à. Tôi hiểu rồi.' }
         }
       ],
@@ -936,10 +956,10 @@ export const n5Lesson2: Lesson = {
           meaning: { en: 'Excuse me. What is that?', vi: 'Xin lỗi. Cái đó là gì vậy?' }
         },
         {
-          ja: 'これですか。これは {日|に}{本|ほん}{語|ご}の {辞|じ}{書|しょ}です。',
+          ja: 'この {本|ほん}ですか。これは {日|に}{本|ほん}{語|ご}の {辞|じ}{書|しょ}です。',
           meaning: {
-            en: 'This one? This is a Japanese dictionary.',
-            vi: 'Cái này à? Đây là từ điển tiếng Nhật.'
+            en: 'This book? This is a Japanese dictionary.',
+            vi: 'Quyển sách này à? Đây là từ điển tiếng Nhật.'
           }
         },
         {
@@ -986,13 +1006,13 @@ export const n5Lesson2: Lesson = {
           ja: '{辞|じ}{書|しょ}は だれのですか。',
 
           choices: [
-            { id: 'a', label: { en: "The listener's", vi: 'Của người nghe' }, ja: 'あなたのです' },
+            { id: 'a', label: { en: "Yamada's", vi: 'Của anh Yamada' }, ja: 'やまださんのです' },
             {
               id: 'b',
               label: { en: 'The speaker who owns it', vi: 'Của người trả lời' },
               ja: '{私|わたし}のです'
             },
-            { id: 'c', label: { en: 'Nobody knows', vi: 'Không ai biết' }, ja: 'わかりません' },
+            { id: 'c', label: { en: 'Maria', vi: 'Của Maria' }, ja: 'マリアさんのです' },
             {
               id: 'd',
               label: { en: "The teacher's", vi: 'Của giáo viên' },
@@ -1005,24 +1025,27 @@ export const n5Lesson2: Lesson = {
     },
     {
       id: 'reading-2',
-      title: { en: 'Things on the desk', vi: 'Đồ trên bàn' },
-      titleJa: 'これと あれ',
+      title: { en: 'Things in the room', vi: 'Đồ trong phòng' },
+      titleJa: 'あれは {何|なん}ですか',
       lines: [
         {
-          ja: 'これは {本|ほん}です。',
-          meaning: { en: 'This is a book.', vi: 'Đây là quyển sách.' }
+          ja: 'これは {私|わたし}の {本|ほん}です。',
+          meaning: { en: 'This is my book.', vi: 'Đây là sách của tôi.' }
         },
         {
-          ja: 'あれは {傘|かさ}です。',
-          meaning: { en: 'That over there is an umbrella.', vi: 'Cái kia là cái ô.' }
+          ja: 'あれは {先|せん}{生|せい}の {傘|かさ}です。',
+          meaning: {
+            en: "That over there is the teacher's umbrella.",
+            vi: 'Cái kia là ô của giáo viên.'
+          }
         },
         {
-          ja: 'この かばんは だれのですか。',
-          meaning: { en: 'Whose bag is this?', vi: 'Cái cặp này là của ai?' }
+          ja: 'この かばんは {私|わたし}のです。',
+          meaning: { en: 'This bag is mine.', vi: 'Cái cặp này là của tôi.' }
         },
         {
-          ja: 'その かばんは {私|わたし}のです。',
-          meaning: { en: 'That bag is mine.', vi: 'Cái cặp đó là của tôi.' }
+          ja: 'その かばんは だれのですか。',
+          meaning: { en: 'Whose bag is that?', vi: 'Cái cặp đó là của ai?' }
         }
       ],
       questions: [
@@ -1053,8 +1076,11 @@ export const n5Lesson2: Lesson = {
         },
         {
           id: 'q2',
-          question: { en: 'Whose bag is it?', vi: 'Cái cặp là của ai?' },
-          ja: 'かばんは だれのですか。',
+          question: {
+            en: 'Whose is "this bag" (この かばん)?',
+            vi: '"Cái cặp này" (この かばん) là của ai?'
+          },
+          ja: 'この かばんは だれのですか。',
           choices: [
             {
               id: 'a',
@@ -1067,7 +1093,7 @@ export const n5Lesson2: Lesson = {
               label: { en: 'The teacher', vi: 'Giáo viên' },
               ja: '{先|せん}{生|せい}のです'
             },
-            { id: 'd', label: { en: 'Nobody knows', vi: 'Không ai biết' }, ja: 'わかりません' }
+            { id: 'd', label: { en: 'Yamada', vi: 'Yamada' }, ja: 'やまださんのです' }
           ],
           correctId: 'a'
         }
@@ -1090,59 +1116,67 @@ export const n5Lesson2: Lesson = {
           meaning: { en: 'Yes, that is right.', vi: 'Vâng, đúng vậy.' }
         },
         {
-          ja: 'これは {鍵|かぎ}ですか。',
-          meaning: { en: 'Is this a key?', vi: 'Cái này là chìa khóa phải không?' }
+          ja: 'それは シャープペンシルですか。',
+          meaning: { en: 'Is that a mechanical pencil?', vi: 'Đó là bút chì bấm phải không?' }
         },
         {
-          ja: 'いいえ、{違|ちが}います。これは {鉛|えん}{筆|ぴつ}です。',
+          ja: 'いいえ、{違|ちが}います。これは ボールペンです。',
           meaning: {
-            en: 'No, it is not. This is a pencil.',
-            vi: 'Không, không phải. Đây là bút chì.'
+            en: 'No, it is not. This is a ballpoint pen.',
+            vi: 'Không, không phải. Đây là bút bi.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'Is the watch Japanese?', vi: 'Đồng hồ có phải hàng Nhật không?' },
-          ja: '{時|と}{計|けい}は {日|に}{本|ほん}のですか。',
+          question: { en: 'Is the watch American?', vi: 'Đồng hồ là hàng Mỹ à?' },
+          ja: '{時|と}{計|けい}は アメリカのですか。',
 
           choices: [
-            { id: 'a', label: { en: 'Yes', vi: 'Có' }, ja: 'はい、そうです' },
+            {
+              id: 'a',
+              label: { en: 'No, Japanese', vi: 'Không, hàng Nhật' },
+              ja: 'いいえ、{日|に}{本|ほん}のです'
+            },
             {
               id: 'b',
-              label: { en: 'No', vi: 'Không' },
-              ja: 'いいえ、{違|ちが}います'
+              label: { en: 'Yes, American', vi: 'Vâng, hàng Mỹ' },
+              ja: 'はい、アメリカのです'
             },
             {
               id: 'c',
-              label: { en: 'Not mentioned', vi: 'Không nói' },
-              ja: '{書|か}いて ありません'
+              label: { en: 'No, Chinese', vi: 'Không, hàng Trung Quốc' },
+              ja: 'いいえ、{中|ちゅう}{国|ごく}のです'
             },
-            { id: 'd', label: { en: 'It is broken', vi: 'Bị hỏng' }, ja: 'こわれています' }
+            {
+              id: 'd',
+              label: { en: 'No, Brazilian', vi: 'Không, hàng Brazil' },
+              ja: 'いいえ、ブラジルのです'
+            }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: { en: 'What is this object really?', vi: 'Vật này thực ra là gì?' },
+          question: { en: 'What is the object really?', vi: 'Vật đó thực ra là gì?' },
           ja: 'これは {何|なん}ですか。',
 
           choices: [
             {
               id: 'a',
-              label: { en: 'A pencil', vi: 'Bút chì' },
-              ja: '{鉛|えん}{筆|ぴつ}'
+              label: { en: 'A ballpoint pen', vi: 'Bút bi' },
+              ja: 'ボールペン'
             },
             {
               id: 'b',
-              label: { en: 'A key', vi: 'Chìa khóa' },
-              ja: '{鍵|かぎ}'
+              label: { en: 'A mechanical pencil', vi: 'Bút chì bấm' },
+              ja: 'シャープペンシル'
             },
             {
               id: 'c',
-              label: { en: 'A book', vi: 'Quyển sách' },
-              ja: '{本|ほん}'
+              label: { en: 'A pencil', vi: 'Bút chì' },
+              ja: '{鉛|えん}{筆|ぴつ}'
             },
             {
               id: 'd',
@@ -1384,12 +1418,7 @@ export const n5Lesson2: Lesson = {
         {
           word: 'どの',
           partOfSpeech: 'determiner',
-          meaning: { en: 'which ~ (+ noun)', vi: 'cái ~ nào (+ danh từ)' }
-        },
-        {
-          word: 'そうですか',
-          partOfSpeech: 'expression',
-          meaning: { en: 'I see / is that so', vi: 'thế à / vậy sao' }
+          meaning: { en: 'which ~ (+ noun)', vi: '~ nào (+ danh từ)' }
         }
       ]
     },

@@ -68,10 +68,11 @@ const SECTION_ANCHOR_SX = { scrollMarginTop: { xs: 72, md: 88 } } as const;
 const GRAMMAR_POINT_ANCHOR_SX = { scrollMarginTop: { xs: 88, md: 120 } } as const;
 
 type VocabularySectionProps = {
+  level: CourseLevel;
   lesson: Lesson;
 };
 
-function VocabularySection({ lesson }: VocabularySectionProps) {
+function VocabularySection({ level, lesson }: VocabularySectionProps) {
   const { locale, t } = useTranslation();
 
   return (
@@ -84,8 +85,8 @@ function VocabularySection({ lesson }: VocabularySectionProps) {
       </Stack>
 
       <VocabCardGrid
-        cards={lesson.vocab.map((item, index) => ({
-          id: flashcardCardId(lesson.number, index),
+        cards={lesson.vocab.map((item) => ({
+          id: flashcardCardId(level, lesson.number, item.word),
           type: 'vocab',
           item: vocabFlashcardItem(item)
         }))}
@@ -96,10 +97,11 @@ function VocabularySection({ lesson }: VocabularySectionProps) {
 }
 
 type PhrasesSectionProps = {
+  level: CourseLevel;
   lesson: Lesson;
 };
 
-function PhrasesSection({ lesson }: PhrasesSectionProps) {
+function PhrasesSection({ level, lesson }: PhrasesSectionProps) {
   const { locale, t } = useTranslation();
 
   if (!lesson.phrases || lesson.phrases.length === 0) {
@@ -126,7 +128,7 @@ function PhrasesSection({ lesson }: PhrasesSectionProps) {
           return (
             <SaveableCard
               key={`phrase-${index}-${headword.kana}`}
-              cardId={flashcardCardId(lesson.number, lesson.vocab.length + index)}
+              cardId={flashcardCardId(level, lesson.number, phrase.word)}
               cardType="phrase"
               askText={headword.kanji ?? headword.kana}
               askContext={{ meaning: phrase.meaning[locale] }}
@@ -477,8 +479,8 @@ function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
               </Typography>
             </Box>
 
-            <VocabularySection lesson={lesson} />
-            <PhrasesSection lesson={lesson} />
+            <VocabularySection level={level} lesson={lesson} />
+            <PhrasesSection level={level} lesson={lesson} />
             <GrammarSection lesson={lesson} />
             <ConversationSection lesson={lesson} />
 

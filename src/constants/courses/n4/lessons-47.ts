@@ -207,11 +207,6 @@ export const n4Lesson47: Lesson = {
   ],
   phrases: [
     {
-      word: '～によると',
-      partOfSpeech: 'expression',
-      meaning: { en: 'According to ~', vi: 'Theo ~' }
-    },
-    {
       word: 'どうも {恋|こい}{人|びと}が できた ようです。',
       partOfSpeech: 'expression',
       meaning: {

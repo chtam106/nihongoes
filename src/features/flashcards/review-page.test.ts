@@ -15,15 +15,14 @@ describe('unresolvedCardIds', () => {
       }
     ];
 
-    expect(unresolvedCardIds(['1:0', 'clip:00000000deadbeef'], collections, resolveCards)).toEqual(
-      []
-    );
+    expect(
+      unresolvedCardIds(['n5:1:私', 'clip:00000000deadbeef'], collections, resolveCards)
+    ).toEqual([]);
   });
 
   it('lists a saved phrase whose collection is gone and a word the course dropped', () => {
-    expect(unresolvedCardIds(['1:0', 'clip:00000000deadbeef', '999:0'], [], resolveCards)).toEqual([
-      'clip:00000000deadbeef',
-      '999:0'
-    ]);
+    expect(
+      unresolvedCardIds(['n5:1:私', 'clip:00000000deadbeef', 'n5:99:私'], [], resolveCards)
+    ).toEqual(['clip:00000000deadbeef', 'n5:99:私']);
   });
 });

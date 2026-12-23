@@ -16,7 +16,10 @@ export const n5Lesson15: Lesson = {
     {
       word: '{置|お}きます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to put, to place', vi: 'đặt, để' }
+      meaning: {
+        en: 'to put, to place (Group 1: 置いて; not 起きます "to get up", Group 2: 起きて)',
+        vi: 'đặt, để (nhóm 1: 置いて, khác 起きます "thức dậy" nhóm 2: 起きて)'
+      }
     },
     {
       word: '{作|つく}ります',
@@ -26,7 +29,7 @@ export const n5Lesson15: Lesson = {
     {
       word: '{売|う}ります',
       partOfSpeech: 'verb',
-      meaning: { en: 'to sell', vi: 'bán' }
+      meaning: { en: 'to sell (車を～: sell cars)', vi: 'bán (車を～: bán ô tô)' }
     },
     {
       word: '{知|し}ります',
@@ -49,15 +52,18 @@ export const n5Lesson15: Lesson = {
     {
       word: '{思|おも}い{出|だ}します',
       partOfSpeech: 'verb',
-      meaning: { en: 'to remember, to recall', vi: 'nhớ ra' }
+      meaning: {
+        en: 'to remember, to recall (名前を～: recall a name)',
+        vi: 'nhớ ra (名前を～: nhớ ra tên)'
+      }
     },
     {
       word: 'いらっしゃいます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { en: 'noun', vi: 'noun' },
       meaning: {
-        en: 'honorific for います / 行きます / 来ます (to be, to go, to come)',
-        vi: 'kính ngữ của います / 行きます / 来ます (ở, đi, đến)'
+        en: 'honorific for います / 行きます / 来ます (to be, to go, to come), used for customers and people above you, never for yourself (先生は いらっしゃいますか: Is the teacher in?)',
+        vi: 'kính ngữ của います / 行きます / 来ます (ở, đi, đến), dùng cho khách, người trên, không dùng cho mình (先生は いらっしゃいますか: Thầy/Cô có ở đây không ạ?)'
       }
     },
     {
@@ -93,7 +99,7 @@ export const n5Lesson15: Lesson = {
     {
       word: '{電|でん}{子|し}{辞|じ}{書|しょ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'electronic dictionary', vi: 'kim từ điển' }
+      meaning: { en: 'electronic dictionary', vi: 'từ điển điện tử' }
     },
     {
       word: '{経|けい}{済|ざい}',
@@ -106,6 +112,11 @@ export const n5Lesson15: Lesson = {
       meaning: { en: 'city hall', vi: 'tòa thị chính' }
     },
     {
+      word: '{工|こう}{場|じょう}',
+      partOfSpeech: 'noun',
+      meaning: { en: 'factory', vi: 'nhà máy, xưởng' }
+    },
+    {
       word: '{高|こう}{校|こう}',
       partOfSpeech: 'noun',
       meaning: { en: 'high school', vi: 'trường trung học phổ thông' }
@@ -113,7 +124,7 @@ export const n5Lesson15: Lesson = {
     {
       word: '{歯|は}{医|い}{者|しゃ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'dentist', vi: 'nha sĩ' }
+      meaning: { en: 'dentist', vi: 'nha sĩ, phòng khám nha khoa' }
     },
     {
       word: '{床|とこ}{屋|や}',
@@ -138,18 +149,18 @@ export const n5Lesson15: Lesson = {
       word: '{専|せん}{門|もん}',
       partOfSpeech: 'noun',
       meaning: { en: 'specialty, field of expertise', vi: 'chuyên môn, chuyên ngành' }
+    },
+    {
+      word: '{皆|みな}さん',
+      partOfSpeech: 'pronoun',
+      meaning: { en: 'everyone, all of you', vi: 'mọi người, các anh/chị' }
     }
   ],
   phrases: [
     {
       word: 'ご{家|か}{族|ぞく}は お{元|げん}{気|き}ですか。',
       partOfSpeech: 'expression',
-      meaning: { en: 'How is your family?', vi: 'Gia đình anh/chị thế nào?' }
-    },
-    {
-      word: '{皆|みな}さん',
-      partOfSpeech: 'pronoun',
-      meaning: { en: 'everyone, all of you', vi: 'mọi người, các anh/chị' }
+      meaning: { en: 'How is your family?', vi: 'Gia đình anh/chị có khỏe không?' }
     }
   ],
   conversation: [
@@ -166,7 +177,7 @@ export const n5Lesson15: Lesson = {
           ja: '{山|やま}{田|だ}さん、ご{家|か}{族|ぞく}は お{元|げん}{気|き}ですか。',
           meaning: {
             en: 'Mr. Yamada, how is your family?',
-            vi: 'Anh Yamada, gia đình anh thế nào?'
+            vi: 'Anh Yamada, gia đình anh có khỏe không?'
           }
         },
         {
@@ -187,18 +198,18 @@ export const n5Lesson15: Lesson = {
         },
         {
           speakerId: 'yamada',
-          ja: 'そうですか。さっきの {映|えい}{画|が}は どうでしたか。',
+          ja: 'そうですか。{今日|きょう}の {映|えい}{画|が}は どうでしたか。',
           meaning: {
-            en: 'I see. How was the movie just now?',
-            vi: 'Vậy à. Phim vừa rồi thế nào?'
+            en: 'I see. How was the movie today?',
+            vi: 'Vậy à. Phim hôm nay thế nào?'
           }
         },
         {
           speakerId: 'miller',
-          ja: 'とても {面|おも}{白|しろ}かったです。{皆|みな}さんも {楽|たの}しそうでしたね。',
+          ja: 'とても {面|おも}{白|しろ}かったです。{皆|みな}さんと {行|い}きましたから、{楽|たの}しかったです。',
           meaning: {
-            en: 'It was very interesting. Everyone looked like they enjoyed it too.',
-            vi: 'Rất hay. Mọi người cũng trông vui lắm nhỉ.'
+            en: 'It was very interesting. I went with everyone, so it was fun.',
+            vi: 'Rất hay. Đi cùng mọi người nên vui lắm.'
           }
         },
         {
@@ -227,7 +238,7 @@ export const n5Lesson15: Lesson = {
         {
           speakerId: 'sato',
           ja: 'はい、どうぞ。',
-          meaning: { en: 'Yes, go ahead.', vi: 'Vâng, mời anh.' }
+          meaning: { en: 'Yes, go ahead.', vi: 'Vâng, mời chị.' }
         },
         {
           speakerId: 'lee',
@@ -239,33 +250,33 @@ export const n5Lesson15: Lesson = {
         },
         {
           speakerId: 'sato',
-          ja: 'ええ、{見|み}ても いいですよ。こちらに {置|お}いて あります。',
+          ja: 'ええ、いいですよ。{資|し}{料|りょう}は {机|つくえ}の {上|うえ}に あります。',
           meaning: {
-            en: 'Yes, you may. They are placed here.',
-            vi: 'Ừ, xem cũng được. Tài liệu để ở đây.'
+            en: 'Yes, you may. The materials are on the desk.',
+            vi: 'Vâng, được chứ. Tài liệu ở trên bàn.'
           }
         },
         {
           speakerId: 'lee',
-          ja: 'ありがとう ございます。ソフトの {専|せん}{門|もん}は {何|なん}ですか。',
+          ja: 'ありがとう ございます。これは {何|なん}の ソフトですか。',
           meaning: {
-            en: 'Thank you. What is your software specialty?',
-            vi: 'Cảm ơn. Chuyên môn phần mềm của công ty là gì?'
+            en: 'Thank you. What kind of software is this?',
+            vi: 'Cảm ơn chị. Đây là phần mềm gì?'
           }
         },
         {
           speakerId: 'sato',
-          ja: '{経|けい}{済|ざい}の {資|し}{料|りょう}を {作|つく}る ソフトです。',
+          ja: '{日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}の ソフトです。',
           meaning: {
-            en: 'It is software for making economic materials.',
-            vi: 'Là phần mềm làm tài liệu kinh tế.'
+            en: 'It is software for studying Japanese.',
+            vi: 'Là phần mềm học tiếng Nhật.'
           }
         }
       ]
     },
     {
       id: 'conv-lesson15-smoking',
-      title: { en: 'No smoking here', vi: 'Cấm hút thuốc' },
+      title: { en: 'May I smoke here?', vi: 'Hút thuốc ở đây được không?' },
       speakers: [
         { id: 'lin', name: 'リン', gender: 'female' },
         { id: 'staff', name: '店員', gender: 'female' }
@@ -273,7 +284,7 @@ export const n5Lesson15: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          ja: 'すみません。ここで タバコを {吸|す}っても いいですか。',
+          ja: 'すみません。ここで たばこを {吸|す}っても いいですか。',
           meaning: {
             en: 'Excuse me. May I smoke here?',
             vi: 'Xin lỗi. Tôi hút thuốc ở đây được không?'
@@ -281,18 +292,18 @@ export const n5Lesson15: Lesson = {
         },
         {
           speakerId: 'staff',
-          ja: 'いいえ、ここで {吸|す}っては いけません。',
+          ja: 'すみません、ここは ちょっと……。',
           meaning: {
-            en: 'No, you must not smoke here.',
-            vi: 'Không, ở đây không được hút thuốc.'
+            en: 'Sorry, not here...',
+            vi: 'Xin lỗi, ở đây thì không tiện ạ.'
           }
         },
         {
           speakerId: 'staff',
-          ja: '{喫|きつ}{煙|えん}{所|しょ}は あちらです。',
+          ja: 'あちらで {吸|す}って ください。',
           meaning: {
-            en: 'The smoking area is over there.',
-            vi: 'Khu hút thuốc ở phía kia.'
+            en: 'Please smoke over there.',
+            vi: 'Mời chị ra đằng kia hút.'
           }
         },
         {
@@ -319,7 +330,7 @@ export const n5Lesson15: Lesson = {
           }
         },
         {
-          ja: 'ここで タバコを {吸|す}っても いいですか。',
+          ja: 'ここで たばこを {吸|す}っても いいですか。',
           meaning: { en: 'May I smoke here?', vi: 'Tôi hút thuốc ở đây được không?' }
         },
         {
@@ -366,14 +377,14 @@ export const n5Lesson15: Lesson = {
       highlights: ['ても', 'いい', 'です', 'か'],
       title: { en: 'Asking permission (〜ても いいですか)', vi: 'Xin phép (〜ても いいですか)' },
       explanation: {
-        en: 'V-ても いいですか asks whether you may do something. V-ても いいです (without か) gives permission.',
-        vi: 'V-ても いいですか hỏi có được làm gì không. V-ても いいです (không có か) cho phép.'
+        en: 'て form + も いいですか ({吸|す}って → {吸|す}っても いいですか) asks whether you may do something. V-ても いいです (without か) gives permission.',
+        vi: 'Thể て + も いいですか ({吸|す}って → {吸|す}っても いいですか) hỏi có được làm gì không. V-ても いいです (không có か) cho phép.'
       },
       examples: [],
       answers: {
         explanation: {
-          en: 'Yes: はい、いいです or ええ、いいですよ. No: すみません、ちょっと…… is the soft, usual refusal; you can also say sorry and give a reason or another way. いいえ、V-ては いけません is strong and states a rule, said by a teacher or staff; to a guest or someone above you it sounds like an order. Do not answer いいえ、よくないです.',
-          vi: 'Đồng ý: はい、いいです hoặc ええ、いいですよ. Không cho phép: すみません、ちょっと…… là cách từ chối mềm, hay dùng nhất. Cũng có thể xin lỗi rồi nêu lý do hoặc cách khác. いいえ、V-ては いけません thì mạnh, nêu quy định, do giáo viên hay nhân viên nói. Nói với khách hay người trên thì nghe như ra lệnh. Không trả lời いいえ、よくないです.'
+          en: 'Yes: はい、いいです or ええ、いいですよ. No: すみません、ちょっと…… is the soft, usual refusal; you can also say sorry and give a reason or another way. いいえ、V-ては いけません is strong and states a rule, said by a teacher or a manager; to a guest or someone above you it sounds like an order. Do not answer いいえ、よくないです.',
+          vi: 'Đồng ý: はい、いいです hoặc ええ、いいですよ. Không cho phép: すみません、ちょっと…… là cách từ chối mềm, hay dùng nhất. Cũng có thể xin lỗi rồi nêu lý do hoặc cách khác. いいえ、V-ては いけません thì mạnh, nêu quy định, do giáo viên hay người quản lý nói. Nói với khách hay người trên thì nghe như ra lệnh. Không trả lời いいえ、よくないです.'
         },
         examples: [
           {
@@ -395,7 +406,7 @@ export const n5Lesson15: Lesson = {
           },
           {
             ja: 'すみません、ちょっと……。',
-            meaning: { en: 'Sorry, that is a bit...', vi: 'Xin lỗi, chắc là hơi khó...' },
+            meaning: { en: 'Sorry, that is a bit...', vi: 'Xin lỗi, chỗ này thì không tiện...' },
             dialogueGroup: 'qa-15-1-2'
           }
         ]
@@ -411,7 +422,7 @@ export const n5Lesson15: Lesson = {
       ],
       clozes: [
         {
-          before: 'ここで タバコを {吸|す}っ',
+          before: 'ここで たばこを {吸|す}っ',
           answer: 'ては',
           after: ' いけません。',
           distractors: ['ても', 'て', 'では'],
@@ -435,13 +446,13 @@ export const n5Lesson15: Lesson = {
       highlights: ['ては', 'いけません'],
       title: { en: 'Prohibition (〜ては いけません)', vi: 'Cấm (〜ては いけません)' },
       explanation: {
-        en: 'V-ては いけません states that something is not allowed. Often seen on signs (e.g. {吸|す}っては いけません). Spoken short form: だめです.',
-        vi: 'V-ては いけません nói không được phép làm gì. Thường thấy trên biển báo (ví dụ {吸|す}っては いけません). Nói ngắn: だめです.'
+        en: 'て form + は いけません ({吸|す}って → {吸|す}っては いけません) states that something is not allowed. Used to state rules, or by teachers and parents. Spoken short form: だめです.',
+        vi: 'Thể て + は いけません ({吸|す}って → {吸|す}っては いけません) nói không được phép làm gì. Thường dùng khi nêu quy định, nội quy, hoặc khi thầy cô, bố mẹ nhắc. Nói ngắn: だめです.'
       },
 
       examples: [
         {
-          ja: 'ここで タバコを {吸|す}っては いけません。',
+          ja: 'ここで たばこを {吸|す}っては いけません。',
           meaning: { en: 'You must not smoke here.', vi: 'Ở đây không được hút thuốc.' }
         },
         {
@@ -491,8 +502,8 @@ export const n5Lesson15: Lesson = {
       highlights: ['て', 'います', 'いません'],
       title: { en: 'Resultant state (〜ています)', vi: 'Trạng thái kết quả (〜ています)' },
       explanation: {
-        en: 'V-ています can describe a continuing state that resulted from a past action. For example: {知|し}っています (I know), {住|す}んでいます (I live), {持|も}っています (I have). Negative of {知|し}る is {知|し}りません, not {知|し}っていません.',
-        vi: 'V-ています có thể miêu tả trạng thái kéo dài do hành động trước đó. Ví dụ: {知|し}っています (tôi biết), {住|す}んでいます (tôi sống), {持|も}っています (tôi có). Phủ định của {知|し}る là {知|し}りません, không phải {知|し}っていません.'
+        en: 'V-ています can describe a continuing state that resulted from a past action. For example: {知|し}っています (I know), {住|す}んでいます (I live), {持|も}っています (I have), {結|けっ}{婚|こん}しています (I am married).\n- To ask whether someone knows, say {知|し}っていますか. The negative is {知|し}りません, not {知|し}っていません. Other verbs follow the rule: {住|す}んでいません, {持|も}っていません.\n- {持|も}っています is the て います form of {持|も}ちます (to hold, to carry). Use it for things you own: {車|くるま}を {持|も}っています. {車|くるま}が あります (lesson 9) also works. For what is not an object, like {時|じ}{間|かん} or {約|やく}{束|そく}, use only あります.\n- The place you live takes に, not で: {大|おお}{阪|さか}に {住|す}んでいます. The place you work takes で: {銀|ぎん}{行|こう}で {働|はたら}いています.',
+        vi: 'V-ています có thể miêu tả trạng thái kéo dài do hành động trước đó. Ví dụ: {知|し}っています (tôi biết), {住|す}んでいます (tôi sống), {持|も}っています (tôi có), {結|けっ}{婚|こん}しています (tôi đã có gia đình).\n- Hỏi "có biết không" là {知|し}っていますか. Phủ định là {知|し}りません, không phải {知|し}っていません. Các từ khác vẫn theo quy tắc: {住|す}んでいません, {持|も}っていません.\n- {持|も}っています là thể て います của {持|も}ちます (cầm, mang). Dùng khi có đồ vật thuộc về mình: {車|くるま}を {持|も}っています. Nói {車|くるま}が あります (bài 9) cũng được. Nhưng thứ không phải đồ vật như {時|じ}{間|かん}, {約|やく}{束|そく} thì chỉ dùng あります.\n- Nơi sống đi với に, không dùng で: {大|おお}{阪|さか}に {住|す}んでいます. Nơi làm việc thì dùng で: {銀|ぎん}{行|こう}で {働|はたら}いています.'
       },
 
       examples: [
@@ -525,6 +536,16 @@ export const n5Lesson15: Lesson = {
             meaning: { en: 'Yes, I have one.', vi: 'Có, tôi có.' },
 
             dialogueGroup: 'qa-15-3-1'
+          },
+          {
+            ja: '{結|けっ}{婚|こん}していますか。',
+            meaning: { en: 'Are you married?', vi: 'Anh/chị đã có gia đình chưa?' },
+            dialogueGroup: 'qa-15-3-2'
+          },
+          {
+            ja: 'いいえ、{独|どく}{身|しん}です。',
+            meaning: { en: 'No, I am single.', vi: 'Chưa, tôi còn độc thân.' },
+            dialogueGroup: 'qa-15-3-2'
           }
         ]
       }
@@ -696,8 +717,8 @@ export const n5Lesson15: Lesson = {
       highlights: ['に', 'を'],
       title: { en: 'Place on/in (N1 に N2 を V)', vi: 'Đặt vào/lên (N1 に N2 を V)' },
       explanation: {
-        en: 'N1 に N2 を V marks where something is placed or written.',
-        vi: 'N1 に N2 を V: đặt hoặc viết N2 vào N1. に chỉ chỗ đặt, chỗ viết.'
+        en: 'N1 に N2 を V marks where something is placed, parked or written. Parking a car and leaving it there takes に: ここに {車|くるま}を {止|と}めます. Just stopping somewhere, as in a taxi, takes で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください.\nThe place where you do something also takes で, as in lesson 6: ここで {写|しゃ}{真|しん}を {撮|と}ります, ここで たばこを {吸|す}います. Compare: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (write a name on paper; the name ends up on the paper) and {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (write a name while in the meeting room). Entering, sitting and living somewhere still take に, as in the points above.',
+        vi: 'N1 に N2 を V: đặt, đỗ hoặc viết N2 vào N1. に chỉ chỗ đặt, chỗ đỗ, chỗ viết. Đỗ xe để lại ở đâu thì dùng に: ここに {車|くるま}を {止|と}めます. Còn chỉ dừng lại ở đâu đó, như khi đi taxi, thì dùng で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください.\nNơi làm một việc cũng dùng で như bài 6: ここで {写|しゃ}{真|しん}を {撮|と}ります, ここで たばこを {吸|す}います. So sánh: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (viết tên lên giấy, tên nằm trên giấy) và {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (viết tên khi đang ở trong phòng họp). Vào, ngồi, sống ở đâu vẫn dùng に như các mục trên.'
       },
       examples: [
         {
@@ -724,113 +745,62 @@ export const n5Lesson15: Lesson = {
   reading: [
     {
       id: 'reading-lesson15-researcher',
-      title: { en: 'Where Ms. Lee lives and works', vi: 'Nơi ở và công việc của chị Lee' },
-      titleJa: 'イーさんの {仕|し}{事|ごと}と {家|いえ}',
-
+      title: { en: 'Ms. Lee', vi: 'Chị Lee' },
+      titleJa: 'イーさん',
       lines: [
         {
-          ja: 'イーさんは {今|いま} {横|よこ}{浜|はま}に {住|す}んでいます。',
+          ja: 'イーさんは {今|いま} {横|よこ}{浜|はま}に {住|す}んで います。',
+          meaning: { en: 'Ms. Lee lives in Yokohama now.', vi: 'Bây giờ chị Lee sống ở Yokohama.' }
+        },
+        {
+          ja: '{大|だい}{学|がく}で {経|けい}{済|ざい}を {研|けん}{究|きゅう}して います。',
           meaning: {
-            en: 'Ms. Lee lives in Yokohama now.',
-            vi: 'Chị Lee bây giờ sống ở Yokohama.'
+            en: 'She researches economics at a university.',
+            vi: 'Chị ấy nghiên cứu kinh tế ở trường đại học.'
           }
         },
         {
-          ja: '{大|だい}{学|がく}で {経|けい}{済|ざい}を {研|けん}{究|きゅう}しています。',
+          ja: 'イーさんは {独|どく}{身|しん}です。{家|か}{族|ぞく}は {韓|かん}{国|こく}に います。',
           meaning: {
-            en: 'She researches economics at the university.',
-            vi: 'Cô ấy nghiên cứu kinh tế ở trường đại học.'
-          }
-        },
-        {
-          ja: '{独|どく}{身|しん}で、{家|か}{族|ぞく}は {中|ちゅう}{国|ごく}に います。',
-          meaning: {
-            en: 'She is single; her family is in China.',
-            vi: 'Cô ấy độc thân, gia đình ở Trung Quốc.'
+            en: 'She is single. Her family is in South Korea.',
+            vi: 'Chị Lee còn độc thân. Gia đình chị ấy ở Hàn Quốc.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'Where does Ms. Lee live now?', vi: 'Chị Lee bây giờ sống ở đâu?' },
-          ja: 'イーさんは {今|いま} どこに {住|す}んでいますか。',
-
+          question: { en: 'Where does Ms. Lee live now?', vi: 'Bây giờ chị Lee sống ở đâu?' },
+          ja: 'イーさんは {今|いま} どこに {住|す}んで いますか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Yokohama', vi: 'Yokohama' },
-              ja: '{横|よこ}{浜|はま}'
-            },
-            {
-              id: 'b',
-              label: { en: 'Osaka', vi: 'Osaka' },
-              ja: '{大|おお}{阪|さか}'
-            },
-            {
-              id: 'c',
-              label: { en: 'China', vi: 'Trung Quốc' },
-              ja: '{中|ちゅう}{国|ごく}'
-            },
-            {
-              id: 'd',
-              label: { en: 'Tokyo', vi: 'Tokyo' },
-              ja: '{東|とう}{京|きょう}'
-            }
+            { id: 'a', label: { en: 'Yokohama', vi: 'Yokohama' }, ja: '{横|よこ}{浜|はま}' },
+            { id: 'b', label: { en: 'Osaka', vi: 'Osaka' }, ja: '{大|おお}{阪|さか}' },
+            { id: 'c', label: { en: 'South Korea', vi: 'Hàn Quốc' }, ja: '{韓|かん}{国|こく}' },
+            { id: 'd', label: { en: 'Tokyo', vi: 'Tokyo' }, ja: '{東|とう}{京|きょう}' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: { en: 'What does she research?', vi: 'Cô ấy nghiên cứu gì?' },
-          ja: '{何|なに}を {研|けん}{究|きゅう}していますか。',
-
+          question: { en: 'What does she research?', vi: 'Chị ấy nghiên cứu gì?' },
+          ja: '{何|なに}を {研|けん}{究|きゅう}して いますか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Economics', vi: 'Kinh tế' },
-              ja: '{経|けい}{済|ざい}'
-            },
+            { id: 'a', label: { en: 'Economics', vi: 'Kinh tế' }, ja: '{経|けい}{済|ざい}' },
             { id: 'b', label: { en: 'Software', vi: 'Phần mềm' }, ja: 'ソフト' },
-            {
-              id: 'c',
-              label: { en: 'Medicine', vi: 'Y khoa' },
-              ja: '{医|い}{学|がく}'
-            },
-            {
-              id: 'd',
-              label: { en: 'Art', vi: 'Mỹ thuật' },
-              ja: '{美|び}{術|じゅつ}'
-            }
+            { id: 'c', label: { en: 'Japanese', vi: 'Tiếng Nhật' }, ja: '{日|に}{本|ほん}{語|ご}' },
+            { id: 'd', label: { en: 'Art', vi: 'Mỹ thuật' }, ja: '{美|び}{術|じゅつ}' }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: { en: 'Where is her family?', vi: 'Gia đình cô ấy ở đâu?' },
+          question: { en: 'Where is her family?', vi: 'Gia đình chị ấy ở đâu?' },
           ja: '{家|か}{族|ぞく}は どこに いますか。',
-
           choices: [
-            {
-              id: 'a',
-              label: { en: 'China', vi: 'Trung Quốc' },
-              ja: '{中|ちゅう}{国|ごく}'
-            },
-            {
-              id: 'b',
-              label: { en: 'Yokohama', vi: 'Yokohama' },
-              ja: '{横|よこ}{浜|はま}'
-            },
-            {
-              id: 'c',
-              label: { en: 'At the university', vi: 'Ở trường đại học' },
-              ja: '{大|だい}{学|がく}'
-            },
-            {
-              id: 'd',
-              label: { en: 'Not said', vi: 'Không nói' },
-              ja: '{書|か}いて ありません'
-            }
+            { id: 'a', label: { en: 'South Korea', vi: 'Hàn Quốc' }, ja: '{韓|かん}{国|こく}' },
+            { id: 'b', label: { en: 'Yokohama', vi: 'Yokohama' }, ja: '{横|よこ}{浜|はま}' },
+            { id: 'c', label: { en: 'China', vi: 'Trung Quốc' }, ja: '{中|ちゅう}{国|ごく}' },
+            { id: 'd', label: { en: 'America', vi: 'Mỹ' }, ja: 'アメリカ' }
           ],
           correctId: 'a'
         }
@@ -838,9 +808,8 @@ export const n5Lesson15: Lesson = {
     },
     {
       id: 'reading-lesson15-office-rules',
-      title: { en: 'Office rules', vi: 'Quy định văn phòng' },
-      titleJa: '{会|かい}{社|しゃ}の {規|き}{則|そく}',
-
+      title: { en: 'The meeting room', vi: 'Phòng họp' },
+      titleJa: '{会|かい}{議|ぎ}{室|しつ}',
       lines: [
         {
           ja: '{会|かい}{議|ぎ}{室|しつ}で {食|た}べては いけません。',
@@ -850,14 +819,14 @@ export const n5Lesson15: Lesson = {
           }
         },
         {
-          ja: '{資|し}{料|りょう}を コピーしても いいですか。',
-          meaning: { en: 'May I photocopy the materials?', vi: 'Tôi phô-tô tài liệu được không?' }
+          ja: 'お{茶|ちゃ}や コーヒーを {飲|の}んでも いいです。',
+          meaning: { en: 'You may drink tea, coffee and so on.', vi: 'Được uống trà, cà phê.' }
         },
         {
-          ja: 'はい、コピーしても いいです。{机|つくえ}の {上|うえ}に {置|お}いて ください。',
+          ja: '{資|し}{料|りょう}は {机|つくえ}の {上|うえ}に {置|お}いて ください。',
           meaning: {
-            en: 'Yes, you may copy them. Please place them on the desk.',
-            vi: 'Vâng, phô-tô cũng được. Hãy đặt tài liệu lên bàn.'
+            en: 'Please put the materials on the desk.',
+            vi: 'Tài liệu thì hãy đặt lên bàn.'
           }
         }
       ],
@@ -865,83 +834,59 @@ export const n5Lesson15: Lesson = {
         {
           id: 'q1',
           question: {
-            en: 'What is not allowed in the meeting room?',
-            vi: 'Trong phòng họp không được làm gì?'
+            en: 'May you eat in the meeting room?',
+            vi: 'Có được ăn trong phòng họp không?'
           },
-          ja: '{会|かい}{議|ぎ}{室|しつ}で {何|なに}を しては いけませんか。',
-
+          ja: '{会|かい}{議|ぎ}{室|しつ}で {食|た}べても いいですか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Eating', vi: 'Ăn' },
-              ja: '{食|た}べること'
+              label: { en: 'No, you must not', vi: 'Không, không được' },
+              ja: 'いいえ、いけません'
             },
-            { id: 'b', label: { en: 'Copying', vi: 'Phô-tô' }, ja: 'コピーすること' },
-            {
-              id: 'c',
-              label: { en: 'Talking', vi: 'Nói chuyện' },
-              ja: '{話|はな}すこと'
-            },
-            {
-              id: 'd',
-              label: { en: 'Sitting', vi: 'Ngồi' },
-              ja: '{座|すわ}ること'
-            }
+            { id: 'b', label: { en: 'Yes, you may', vi: 'Có, được' }, ja: 'はい、いいです' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
           question: {
-            en: 'May the person copy the materials?',
-            vi: 'Người đó có được phô-tô tài liệu không?'
+            en: 'What may you drink in the meeting room?',
+            vi: 'Trong phòng họp được uống gì?'
           },
-          ja: '{資|し}{料|りょう}を コピーしても いいですか。',
-
+          ja: '{会|かい}{議|ぎ}{室|しつ}で {何|なに}を {飲|の}んでも いいですか。',
           choices: [
-            { id: 'a', label: { en: 'Yes', vi: 'Có' }, ja: 'はい' },
-            { id: 'b', label: { en: 'No', vi: 'Không' }, ja: 'いいえ' },
             {
-              id: 'c',
-              label: { en: 'Only outside', vi: 'Chỉ ở ngoài' },
-              ja: '{外|そと}だけ'
+              id: 'a',
+              label: { en: 'Tea, coffee and so on', vi: 'Trà, cà phê' },
+              ja: 'お{茶|ちゃ}や コーヒー'
             },
-            {
-              id: 'd',
-              label: { en: 'Not said', vi: 'Không nói' },
-              ja: '{書|か}いて ありません'
-            }
+            { id: 'b', label: { en: 'Beer', vi: 'Bia' }, ja: 'ビール' },
+            { id: 'c', label: { en: 'Wine', vi: 'Rượu vang' }, ja: 'ワイン' },
+            { id: 'd', label: { en: 'Alcohol', vi: 'Rượu' }, ja: 'お{酒|さけ}' }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: {
-            en: 'Where should the materials be placed?',
-            vi: 'Tài liệu nên đặt ở đâu?'
-          },
-          ja: '{資|し}{料|りょう}は どこに {置|お}きますか。',
-
+          question: { en: 'Where do you put the materials?', vi: 'Đặt tài liệu ở đâu?' },
+          ja: '{資|し}{料|りょう}を どこに {置|お}きますか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'On the desk', vi: 'Lên bàn' },
+              label: { en: 'On the desk', vi: 'Trên bàn' },
               ja: '{机|つくえ}の {上|うえ}'
             },
             {
               id: 'b',
-              label: { en: 'On the floor', vi: 'Xuống sàn' },
-              ja: '{床|ゆか}'
+              label: { en: 'Under the desk', vi: 'Dưới bàn' },
+              ja: '{机|つくえ}の {下|した}'
             },
-            {
-              id: 'c',
-              label: { en: 'In the meeting room', vi: 'Trong phòng họp' },
-              ja: '{会|かい}{議|ぎ}{室|しつ}'
-            },
+            { id: 'c', label: { en: 'On the chair', vi: 'Trên ghế' }, ja: 'いすの {上|うえ}' },
             {
               id: 'd',
-              label: { en: 'Outside', vi: 'Bên ngoài' },
-              ja: '{外|そと}'
+              label: { en: 'Outside the meeting room', vi: 'Bên ngoài phòng họp' },
+              ja: '{会|かい}{議|ぎ}{室|しつ}の {外|そと}'
             }
           ],
           correctId: 'a'
@@ -950,108 +895,83 @@ export const n5Lesson15: Lesson = {
     },
     {
       id: 'reading-lesson15-factory',
-      title: { en: 'At the factory', vi: 'Ở nhà máy' },
-      titleJa: '{工|こう}{場|じょう}で',
-
+      title: { en: 'The factory', vi: 'Nhà máy' },
+      titleJa: '{工|こう}{場|じょう}',
       lines: [
         {
-          ja: 'この {工|こう}{場|じょう}では {服|ふく}と {製|せい}{品|ひん}を {作|つく}っています。',
+          ja: 'この {工|こう}{場|じょう}は {服|ふく}と かばんを {作|つく}って います。',
           meaning: {
-            en: 'At this factory they make clothes and products.',
-            vi: 'Ở nhà máy này họ làm quần áo và sản phẩm.'
+            en: 'This factory makes clothes and bags.',
+            vi: 'Nhà máy này làm quần áo và cặp, túi.'
           }
         },
         {
           ja: 'カタログは ここに あります。',
-          meaning: { en: 'The catalogs are here.', vi: 'Catalogue ở đây.' }
+          meaning: {
+            en: 'The catalog is here.',
+            vi: 'Ca-ta-lô ở đây.'
+          }
         },
         {
-          ja: '{見|み}ても いいですが、あちらの {部|へ}{屋|や}に {入|はい}っては いけません。',
+          ja: 'カタログを {見|み}ても いいですが、あの {部|へ}{屋|や}に {入|はい}っては いけません。',
           meaning: {
-            en: 'You may look at them, but you must not go into that room over there.',
-            vi: 'Xem thì được, nhưng không được vào căn phòng đằng kia.'
+            en: 'You may look at the catalog, but you must not enter that room.',
+            vi: 'Xem ca-ta-lô thì được, nhưng không được vào căn phòng kia.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'What does the factory make?', vi: 'Nhà máy làm gì?' },
-          ja: '{工|こう}{場|じょう}では {何|なに}を {作|つく}っていますか。',
-
+          question: { en: 'What does this factory make?', vi: 'Nhà máy này làm gì?' },
+          ja: 'この {工|こう}{場|じょう}は {何|なに}を {作|つく}って いますか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Clothes and products', vi: 'Quần áo và sản phẩm' },
-              ja: '{服|ふく}と {製|せい}{品|ひん}'
+              label: { en: 'Clothes and bags', vi: 'Quần áo và cặp, túi' },
+              ja: '{服|ふく}と かばん'
             },
-            { id: 'b', label: { en: 'Software only', vi: 'Chỉ phần mềm' }, ja: 'ソフトだけ' },
-            {
-              id: 'c',
-              label: { en: 'Food', vi: 'Thức ăn' },
-              ja: '{食|た}べ{物|もの}'
-            },
-            {
-              id: 'd',
-              label: { en: 'Cars', vi: 'Xe ô tô' },
-              ja: '{車|くるま}'
-            }
+            { id: 'b', label: { en: 'Software', vi: 'Phần mềm' }, ja: 'ソフト' },
+            { id: 'c', label: { en: 'Food', vi: 'Đồ ăn' }, ja: '{食|た}べ{物|もの}' },
+            { id: 'd', label: { en: 'Cars', vi: 'Xe ô tô' }, ja: '{車|くるま}' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: { en: 'Where are the catalogs?', vi: 'Ca-ta-lô ở đâu?' },
+          question: { en: 'Where is the catalog?', vi: 'Ca-ta-lô ở đâu?' },
           ja: 'カタログは どこに ありますか。',
           choices: [
-            { id: 'a', label: { en: 'Here (where indicated)', vi: 'Ở đây' }, ja: 'ここです' },
+            { id: 'a', label: { en: 'Here', vi: 'Ở đây' }, ja: 'ここ' },
             {
               id: 'b',
+              label: { en: 'In that room', vi: 'Trong căn phòng kia' },
+              ja: 'あの {部|へ}{屋|や}'
+            },
+            {
+              id: 'c',
               label: { en: 'In the meeting room', vi: 'Trong phòng họp' },
               ja: '{会|かい}{議|ぎ}{室|しつ}'
             },
             {
-              id: 'c',
-              label: { en: 'At city hall', vi: 'Ở ủy ban thành phố' },
-              ja: '{市|し}{役|やく}{所|しょ}'
-            },
-            {
               id: 'd',
-              label: { en: 'Not said', vi: 'Không nói' },
-              ja: '{書|か}いて ありません'
+              label: { en: 'At the city hall', vi: 'Ở tòa thị chính' },
+              ja: '{市|し}{役|やく}{所|しょ}'
             }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: {
-            en: 'What must visitors not do?',
-            vi: 'Khách không được làm gì?'
-          },
-          ja: '{見|けん}{学|がく}{者|しゃ}は {何|なに}を しては いけませんか。',
-
+          question: { en: 'May you enter that room?', vi: 'Có được vào căn phòng kia không?' },
+          ja: 'あの {部|へ}{屋|や}に {入|はい}っても いいですか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Enter the room over there', vi: 'Vào căn phòng đằng kia' },
-              ja: 'あちらの {部|へ}{屋|や}に {入|はい}る'
+              label: { en: 'No, you must not', vi: 'Không, không được' },
+              ja: 'いいえ、いけません'
             },
-            {
-              id: 'b',
-              label: { en: 'Look at catalogs', vi: 'Xem ca-ta-lô' },
-              ja: 'カタログを {見|み}る'
-            },
-            {
-              id: 'c',
-              label: { en: 'Work at the factory', vi: 'Làm việc ở nhà máy' },
-              ja: '{工|こう}{場|じょう}で {働|はたら}く'
-            },
-            {
-              id: 'd',
-              label: { en: 'Buy products', vi: 'Mua sản phẩm' },
-              ja: '{製|せい}{品|ひん}を {買|か}う'
-            }
+            { id: 'b', label: { en: 'Yes, you may', vi: 'Có, được' }, ja: 'はい、いいです' }
           ],
           correctId: 'a'
         }

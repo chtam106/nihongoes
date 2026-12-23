@@ -187,7 +187,7 @@ export const n4Lesson43: Lesson = {
         },
         {
           speakerId: 'schmidt',
-          ja: 'ええ。ハンスは {速|はや}く {走|はし}ります。{日|に}{本|ほん}の {小|しょう}{学|がく}{校|こう}にも {慣|な}れて、{友|とも}{達|だち}も できて、{毎|まい}{日|にち} {楽|たの}しそうです。',
+          ja: 'ええ。ハンスは {速|はや}く {走|はし}ります。{日|に}{本|ほん}の {小|しょう}{学|がっ}{校|こう}にも {慣|な}れて、{友|とも}{達|だち}も できて、{毎|まい}{日|にち} {楽|たの}しそうです。',
           meaning: {
             en: 'Yes. Hans runs fast. He got used to his Japanese elementary school, made friends, and every day looks fun.',
             vi: 'Vâng. Hans chạy rất nhanh đấy. Cháu đã quen với trường tiểu học của Nhật, đã có bạn bè, nên hàng ngày có vẻ vui lắm.'

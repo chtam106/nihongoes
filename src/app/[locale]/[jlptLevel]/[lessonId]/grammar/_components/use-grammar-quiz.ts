@@ -20,8 +20,12 @@ function grammarChoice(question: GrammarQuestion, optionId: string) {
 function grammarMiss(
   question: GrammarQuestion,
   questionNumber: number,
-  lessonNumber: number
+  level: CourseLevel,
+  lesson: Lesson
 ): QuizMiss {
+  // The point's first card stands for it: saving that one brings its other cards along.
+  const sentence = lesson.grammar[question.pointIndex]?.flashcardSentences?.[0];
+
   return {
     id: `${questionNumber}:${question.correctId}`,
     prompt: [
@@ -31,7 +35,9 @@ function grammarMiss(
     ],
     note: question.meaning,
     answer: grammarChoice(question, question.correctId),
-    card: { id: grammarCardId(lessonNumber, question.pointIndex), type: 'grammar' }
+    ...(sentence && {
+      card: { id: grammarCardId(level, lesson.number, sentence.ja), type: 'grammar' as const }
+    })
   };
 }
 
@@ -84,7 +90,7 @@ export function useGrammarQuiz({ lesson, level, locale }: UseGrammarQuizOptions)
       } else {
         setMisses((previous) => [
           ...previous,
-          grammarMiss(question, questionNumber, lesson.number)
+          grammarMiss(question, questionNumber, level, lesson)
         ]);
         setMissed((previous) => [...previous, question]);
       }

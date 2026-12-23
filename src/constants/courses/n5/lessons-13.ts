@@ -17,8 +17,8 @@ export const n5Lesson13: Lesson = {
       word: '{遊|あそ}びます',
       partOfSpeech: 'verb',
       meaning: {
-        en: 'to play games or sports, have fun',
-        vi: 'chơi trò chơi, chơi thể thao, đi chơi'
+        en: 'to play, have fun, hang out (for sports use します: サッカーを します)',
+        vi: 'chơi, đi chơi (chơi thể thao thì dùng します: サッカーを します)'
       }
     },
     {
@@ -29,7 +29,10 @@ export const n5Lesson13: Lesson = {
     {
       word: '{迎|むか}えます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to pick up, to meet (someone arriving)', vi: 'đón (người)' }
+      meaning: {
+        en: 'to pick up, to meet (友達を～: meet a friend)',
+        vi: 'đón (友達を～: đón bạn bè)'
+      }
     },
     {
       word: '{疲|つか}れます',
@@ -37,7 +40,7 @@ export const n5Lesson13: Lesson = {
       meaningPartOfSpeech: { vi: 'adjective' },
       meaning: {
         en: 'to get tired (state: つかれました)',
-        vi: 'mệt (trạng thái: つかれました)'
+        vi: 'mệt (đang mệt thì nói つかれました)'
       }
     },
     {
@@ -122,14 +125,27 @@ export const n5Lesson13: Lesson = {
     {
       word: 'お{正|しょう}{月|がつ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'New Year', vi: 'Tết Dương lịch, năm mới' }
+      meaning: {
+        en: 'New Year (お正月に: at New Year)',
+        vi: 'Tết Dương lịch, năm mới (お正月に: vào dịp Tết)'
+      }
+    },
+    {
+      word: '{冬|ふゆ}{休|やす}み',
+      partOfSpeech: 'noun',
+      meaning: { en: 'winter break', vi: 'kỳ nghỉ đông' }
+    },
+    {
+      word: '{夏|なつ}{休|やす}み',
+      partOfSpeech: 'noun',
+      meaning: { en: 'summer break', vi: 'kỳ nghỉ hè' }
     },
     {
       word: '～ごろ',
       partOfSpeech: 'suffix',
       meaning: {
         en: 'around (a specific time point)',
-        vi: 'khoảng (một mốc thời gian cụ thể)'
+        vi: 'khoảng (một mốc thời gian, 3時ごろ: khoảng 3 giờ)'
       }
     },
     {
@@ -142,6 +158,21 @@ export const n5Lesson13: Lesson = {
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'adverb' },
       meaning: { en: 'somewhere', vi: 'một nơi nào đó (không nói rõ là đâu)' }
+    },
+    {
+      word: '{定|てい}{食|しょく}',
+      partOfSpeech: 'noun',
+      meaning: { en: 'set meal', vi: 'suất ăn (cơm, món chính, canh)' }
+    },
+    {
+      word: '{牛|ぎゅう}どん',
+      partOfSpeech: 'noun',
+      meaning: { en: 'beef bowl', vi: 'bát cơm phủ thịt bò' }
+    },
+    {
+      word: '{別|べつ}{々|べつ}に',
+      partOfSpeech: 'adverb',
+      meaning: { en: 'separately', vi: 'riêng ra, tính riêng từng người' }
     }
   ],
   phrases: [
@@ -150,8 +181,8 @@ export const n5Lesson13: Lesson = {
       partOfSpeech: 'expression',
       meaningPartOfSpeech: { vi: 'adjective' },
       meaning: {
-        en: 'I get thirsty. (state: のどが かわきました)',
-        vi: 'Khát. (trạng thái: のどが かわきました)'
+        en: 'I get thirsty. (のど: throat. Thirsty right now: のどが かわきました, the throat has already become dry)',
+        vi: 'Khát nước. (のど: cổ họng. Đang khát thì nói のどが かわきました, vì cổ họng đã khô rồi)'
       }
     },
     {
@@ -159,44 +190,43 @@ export const n5Lesson13: Lesson = {
       partOfSpeech: 'expression',
       meaningPartOfSpeech: { vi: 'adjective' },
       meaning: {
-        en: 'I get hungry. (state: おなかが すきました)',
-        vi: 'Đói. (trạng thái: おなかが すきました)'
+        en: 'I get hungry. (おなか: stomach. Hungry right now: おなかが すきました, the stomach has already become empty)',
+        vi: 'Đói bụng. (おなか: bụng. Đang đói thì nói おなかが すきました, vì bụng đã rỗng rồi)'
       }
     },
     {
       word: 'そう しましょう。',
       partOfSpeech: 'expression',
-      meaning: { en: 'Let\u0027s do that.', vi: 'Nhất trí. / Hãy làm vậy đi.' }
+      meaning: { en: 'Let\u0027s do that.', vi: 'Vâng, làm vậy đi. (đồng ý với lời đề nghị)' }
+    },
+    {
+      word: 'ええと',
+      partOfSpeech: 'interjection',
+      meaning: { en: 'Um..., let me see... (while thinking)', vi: 'À, ừm... (khi đang nghĩ)' }
     },
     {
       word: 'ご{注|ちゅう}{文|もん}は？',
       partOfSpeech: 'expression',
-      meaning: { en: 'Your order?', vi: 'Anh/Chị dùng món gì ạ?' }
-    },
-    {
-      word: '{定|てい}{食|しょく}',
-      partOfSpeech: 'noun',
-      meaning: { en: 'set meal', vi: 'cơm suất' }
-    },
-    {
-      word: '{牛|ぎゅう}どん',
-      partOfSpeech: 'noun',
-      meaning: { en: 'beef bowl', vi: 'cơm thịt bò (gyudon)' }
+      meaning: {
+        en: 'Your order? (注文: an order for food)',
+        vi: 'Anh/Chị dùng món gì ạ? (注文: việc gọi món)'
+      }
     },
     {
       word: '{少|しょう}{々|しょう} お{待|ま}ちください。',
       partOfSpeech: 'expression',
-      meaning: { en: 'Please wait a moment.', vi: 'Xin vui lòng đợi một chút.' }
+      meaning: {
+        en: 'Please wait a moment. (very polite, staff to customers; learn it as a set phrase)',
+        vi: 'Xin vui lòng đợi một chút. (rất lịch sự, nhân viên nói với khách, học thuộc cả câu)'
+      }
     },
     {
       word: '～で ございます。',
       partOfSpeech: 'expression',
-      meaning: { en: 'Polite form of です.', vi: 'Cách nói lịch sự của です.' }
-    },
-    {
-      word: '{別|べつ}{々|べつ}に',
-      partOfSpeech: 'adverb',
-      meaning: { en: 'separately', vi: 'riêng, riêng ra' }
+      meaning: {
+        en: 'Same meaning as です; staff use it in place of です to be very polite to customers. (1,680円です → 1,680円で ございます)',
+        vi: 'Là ~ ạ. (nghĩa giống です, nhân viên dùng thay です để rất lịch sự với khách: 1,680円です → 1,680円で ございます)'
+      }
     }
   ],
   conversation: [
@@ -211,7 +241,7 @@ export const n5Lesson13: Lesson = {
       lines: [
         {
           speakerId: 'yamada',
-          ja: 'もう 12{時|じ}ですね。ランチに {行|い}きませんか。',
+          ja: 'もう 12{時|じ}ですね。{昼|ひる}ごはんを {食|た}べに {行|い}きませんか。',
           meaning: {
             en: 'It is already 12. Shall we go for lunch?',
             vi: 'Đã 12 giờ rồi đấy. Anh có đi ăn trưa không?'
@@ -251,24 +281,24 @@ export const n5Lesson13: Lesson = {
         {
           speakerId: 'miller',
           ja: '{天|てん}ぷら{定|てい}{食|しょく}。',
-          meaning: { en: 'Tempura set meal.', vi: 'Tôi ăn cơm suất tempura.' }
+          meaning: { en: 'Tempura set meal.', vi: 'Cho tôi suất tempura.' }
         },
         {
           speakerId: 'yamada',
           ja: '{牛|ぎゅう}どん。',
-          meaning: { en: 'Beef bowl.', vi: 'Tôi ăn cơm thịt bò.' }
+          meaning: { en: 'Beef bowl.', vi: 'Cho tôi bát cơm thịt bò.' }
         },
         {
           speakerId: 'staff',
           ja: '{天|てん}ぷら{定|てい}{食|しょく}と {牛|ぎゅう}どんですね。{少|しょう}{々|しょう} お{待|ま}ちください。',
           meaning: {
             en: 'One tempura set and one beef bowl. Please wait a moment.',
-            vi: 'Hai anh dùng cơm suất tempura và cơm thịt bò nhỉ? Xin vui lòng đợi một chút.'
+            vi: 'Một suất tempura và một bát cơm thịt bò ạ. Xin vui lòng đợi một chút.'
           }
         },
         {
           speakerId: 'staff',
-          ja: '1,680{円|えん}です。',
+          ja: '1,680{円|えん}で ございます。',
           meaning: { en: 'That is 1,680 yen.', vi: 'Hết 1.680 yen ạ.' }
         },
         {
@@ -284,7 +314,7 @@ export const n5Lesson13: Lesson = {
           ja: 'はい。{天|てん}ぷら{定|てい}{食|しょく}は 980{円|えん}、{牛|ぎゅう}どんは 700{円|えん}です。',
           meaning: {
             en: 'Certainly. The tempura set is 980 yen; the beef bowl is 700 yen.',
-            vi: 'Vâng. Cơm suất tempura 980 yen, cơm thịt bò 700 yen.'
+            vi: 'Vâng. Suất tempura 980 yen, cơm thịt bò 700 yen.'
           }
         }
       ]
@@ -307,7 +337,7 @@ export const n5Lesson13: Lesson = {
           ja: '{子|こ}どもと {神|こう}{戸|べ}へ {船|ふね}を {見|み}に {行|い}きます。',
           meaning: {
             en: 'I am going to Kobe with my child to look at boats.',
-            vi: 'Tôi đi đến Kobe với con để ngắm thuyền.'
+            vi: 'Tôi đi Kobe với con để ngắm thuyền.'
           }
         },
         {
@@ -326,7 +356,7 @@ export const n5Lesson13: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'ええ、そう しましょう。',
-          meaning: { en: 'Yes, let\u0027s do that.', vi: 'Ừ, nhất trí.' }
+          meaning: { en: 'Yes, let\u0027s do that.', vi: 'Ừ, vậy đi.' }
         }
       ]
     },
@@ -409,8 +439,8 @@ export const n5Lesson13: Lesson = {
       highlights: ['が', '欲しい'],
       title: { en: 'Want a thing (欲しい)', vi: 'Muốn có (欲しい)' },
       explanation: {
-        en: "Use が with {欲|ほ}しい to say you want something. It conjugates like an i-adjective. Usually for your own wants or asking the listener - not a third person's desire.",
-        vi: 'Dùng が với {欲|ほ}しい để nói muốn có gì. Chia như tính từ い. Thường dùng cho bản thân hoặc để hỏi người đối diện, không dùng để nói mong muốn của người thứ ba.'
+        en: "To want a thing, use N が {欲|ほ}しい; to want to do something, use V-たい (point 2). {欲|ほ}しい conjugates like an i-adjective: {欲|ほ}しくないです (do not want). Usually for your own wants or asking the listener - not a third person's desire.",
+        vi: 'Muốn có vật gì thì dùng N が {欲|ほ}しい, còn muốn làm gì thì dùng V-たい (điểm 2). {欲|ほ}しい chia như tính từ い: không muốn có là {欲|ほ}しくないです. Thường dùng cho bản thân hoặc để hỏi người đối diện, không dùng để nói mong muốn của người thứ ba.'
       },
 
       examples: [
@@ -472,16 +502,16 @@ export const n5Lesson13: Lesson = {
           answer: '{行|い}きたい',
           after: 'です。',
           distractors: ['{行|い}きたくない', '{行|い}きます', '{行|い}くたい'],
-          meaning: { en: 'I want to go to Okinawa.', vi: 'Tôi muốn đi đến Okinawa.' }
+          meaning: { en: 'I want to go to Okinawa.', vi: 'Tôi muốn đi Okinawa.' }
         },
         {
-          before: 'おなかが {痛|いた}いですから、{何|なに}も ',
-          answer: '{食|た}べたくない',
+          before: 'つかれましたから、{何|なに}も ',
+          answer: 'したくない',
           after: 'です。',
-          distractors: ['{食|た}べたい', '{食|た}べたかった', '{食|た}べないたい'],
+          distractors: ['したい', 'したかった', 'しないたい'],
           meaning: {
-            en: "I have a stomachache, so I don't want to eat anything.",
-            vi: 'Vì đau bụng nên tôi không muốn ăn gì cả.'
+            en: "I'm tired, so I don't want to do anything.",
+            vi: 'Vì mệt nên tôi không muốn làm gì cả.'
           }
         },
         {
@@ -495,24 +525,24 @@ export const n5Lesson13: Lesson = {
       highlights: ['たい'],
       title: { en: 'Want to do (〜たい)', vi: 'Muốn làm (〜たい)' },
       explanation: {
-        en: 'Drop ます and add たい to say you want to do something. The object can take を or が. Conjugates like an i-adjective ({食|た}べたくない). For your own wants or asking the listener.',
-        vi: 'Bỏ ます, thêm たい để nói muốn làm gì. Tân ngữ có thể dùng を hoặc が. Chia như tính từ い ({食|た}べたくない). Dùng cho bản thân hoặc hỏi người đối thoại.'
+        en: 'Drop ます and add たい to say you want to do something. The object can take を or が. Conjugates like an i-adjective: {食|た}べたいです (want to eat) → {食|た}べたくないです (do not want to eat). For your own wants or asking the listener.\nTo offer or invite, do not ask 〜たいですか or {欲|ほ}しいですか; say 〜ませんか (lesson 6) or いかがですか (lesson 8): コーヒーを {飲|の}みませんか.',
+        vi: 'Bỏ ます, thêm たい để nói muốn làm gì. Tân ngữ có thể dùng を hoặc が. Chia như tính từ い: {食|た}べたいです (muốn ăn) → {食|た}べたくないです (không muốn ăn). Dùng cho bản thân hoặc hỏi người đối diện.\nKhi mời thì không hỏi 〜たいですか hay {欲|ほ}しいですか, mà nói 〜ませんか (bài 6) hoặc いかがですか (bài 8): コーヒーを {飲|の}みませんか.'
       },
 
       examples: [
         {
           ja: '{沖|おき}{縄|なわ}へ {行|い}きたいです。',
-          meaning: { en: 'I want to go to Okinawa.', vi: 'Tôi muốn đi đến Okinawa.' }
+          meaning: { en: 'I want to go to Okinawa.', vi: 'Tôi muốn đi Okinawa.' }
         },
         {
           ja: 'てんぷらを {食|た}べたいです。',
           meaning: { en: 'I want to eat tempura.', vi: 'Tôi muốn ăn tempura.' }
         },
         {
-          ja: 'おなかが {痛|いた}いですから、{何|なに}も {食|た}べたくないです。',
+          ja: 'つかれましたから、{何|なに}も したくないです。',
           meaning: {
-            en: 'My stomach hurts, so I do not want to eat anything.',
-            vi: 'Đau bụng nên tôi không muốn ăn gì.'
+            en: 'I am tired, so I do not want to do anything.',
+            vi: 'Mệt nên tôi không muốn làm gì cả.'
           }
         }
       ],
@@ -540,12 +570,12 @@ export const n5Lesson13: Lesson = {
           ja: 'デパートへ {靴|くつ}を {買|か}いに {行|い}きます。',
           meaning: {
             en: "I'm going to the department store to buy shoes. (everyday way to give the purpose of going)",
-            vi: 'Tôi đi đến cửa hàng bách hóa để mua giày. (nói mục đích của việc đi, cách nói hằng ngày)'
+            vi: 'Tôi đi cửa hàng bách hóa để mua giày. (nói mục đích của việc đi, cách nói hằng ngày)'
           }
         },
         {
           ja: '{公|こう}{園|えん}へ {散|さん}{歩|ぽ}に {行|い}きます。',
-          meaning: { en: 'I go to the park for a walk.', vi: 'Tôi đi đến công viên để đi dạo.' }
+          meaning: { en: 'I go to the park for a walk.', vi: 'Tôi đi công viên để đi dạo.' }
         }
       ],
 
@@ -555,7 +585,7 @@ export const n5Lesson13: Lesson = {
           answer: 'に',
           after: ' {行|い}きます。',
           distractors: ['で', 'を', 'へ'],
-          meaning: { en: 'I am going to Kobe to shop.', vi: 'Tôi đi đến Kobe để mua sắm.' }
+          meaning: { en: 'I am going to Kobe to shop.', vi: 'Tôi đi Kobe để mua sắm.' }
         },
         {
           before: '{日|に}{本|ほん}へ {美|び}{術|じゅつ}の {勉|べん}{強|きょう}',
@@ -571,21 +601,25 @@ export const n5Lesson13: Lesson = {
           distractors: ['で', 'を', 'へ'],
           meaning: {
             en: 'I am going to the department store to buy shoes.',
-            vi: 'Tôi đi đến cửa hàng bách hóa để mua giày.'
+            vi: 'Tôi đi cửa hàng bách hóa để mua giày.'
           }
         }
       ],
       highlights: ['へ', 'に', '行きます', '来ます', '帰ります'],
       title: { en: 'Go for a purpose (〜に)', vi: 'Đi để làm gì (〜に)' },
       explanation: {
-        en: 'Use verb stem + に or a noun + に before {行|い}きます/{来|き}ます/{帰|かえ}ります to state your purpose. With 〜します nouns ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), drop します.',
-        vi: 'Dùng gốc động từ + に hoặc danh từ + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります để nói mục đích. Với danh từ 〜します ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), bỏ します.'
+        en: 'Put the purpose + に before {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Verb: drop ます, add に ({見|み}ます → {見|み}に).\n- Noun: add に (スキーに). With 〜します nouns ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), drop します.\nTo ask the purpose: {何|なに}を しに {行|い}きますか (what are you going to do there?).',
+        vi: 'Đặt mục đích + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Động từ: bỏ ます, thêm に ({見|み}ます → {見|み}に).\n- Danh từ: thêm に (スキーに). Với danh từ 〜します ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), bỏ します.\nHỏi mục đích: {何|なに}を しに {行|い}きますか (đi để làm gì?).'
       },
 
       examples: [
         {
           ja: '{神|こう}{戸|べ}へ {買|か}い{物|もの}に {行|い}きます。',
-          meaning: { en: 'I go to Kobe to shop.', vi: 'Tôi đi đến Kobe để mua sắm.' }
+          meaning: { en: 'I go to Kobe to shop.', vi: 'Tôi đi Kobe để mua sắm.' }
+        },
+        {
+          ja: '{川|かわ}へ {泳|およ}ぎに {行|い}きます。',
+          meaning: { en: 'I go to the river to swim.', vi: 'Tôi đi ra sông để bơi.' }
         },
         {
           ja: '{日|に}{本|ほん}へ {美|び}{術|じゅつ}の {勉|べん}{強|きょう}に {来|き}ました。',
@@ -598,14 +632,14 @@ export const n5Lesson13: Lesson = {
           ja: 'あした {京|きょう}{都|と}の お{祭|まつ}りに {行|い}きます。',
           meaning: {
             en: 'Tomorrow I am going to Kyoto for the festival.',
-            vi: 'Ngày mai tôi đi đến Kyoto xem lễ hội.'
+            vi: 'Ngày mai tôi đi Kyoto xem lễ hội.'
           }
         },
         {
           ja: '{冬|ふゆ}{休|やす}みに {北|ほっ}{海|かい}{道|どう}へ スキーに {行|い}きました。',
           meaning: {
             en: 'During winter break I went to Hokkaido to ski.',
-            vi: 'Nghỉ đông tôi đi đến Hokkaido trượt tuyết.'
+            vi: 'Nghỉ đông tôi đã đi Hokkaido trượt tuyết.'
           }
         }
       ]
@@ -619,13 +653,16 @@ export const n5Lesson13: Lesson = {
         },
         {
           ja: '{日|にち}{曜|よう}{日|び} どこか {行|い}きましたか。',
-          meaning: { en: 'Did you go anywhere on Sunday?', vi: 'Chủ nhật bạn có đi đâu không?' }
+          meaning: {
+            en: 'Did you go anywhere on Sunday?',
+            vi: 'Chủ nhật bạn có đi đâu không?'
+          }
         },
         {
           ja: 'はい、デパートへ {行|い}きました。',
           meaning: {
             en: 'Yes, I went to a department store. (answer to "Did you go anywhere on Sunday?")',
-            vi: 'Có, tôi đã đi đến cửa hàng bách hóa. (trả lời câu "Chủ nhật bạn có đi đâu không?")'
+            vi: 'Có, tôi đã đi cửa hàng bách hóa. (trả lời câu "Chủ nhật bạn có đi đâu không?")'
           }
         }
       ],
@@ -665,8 +702,8 @@ export const n5Lesson13: Lesson = {
       highlights: ['どこか', '何か'],
       title: { en: 'Somewhere / something (どこか / 何か)', vi: 'Nơi nào đó / thứ gì đó' },
       explanation: {
-        en: 'どこか means somewhere; {何|なに}か means something. Particles へ and を are often dropped after them.',
-        vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.'
+        en: 'どこか means somewhere; {何|なに}か means something. Particles へ and を are often dropped after them.\nどこか {行|い}きましたか asks whether you went anywhere, so answer はい or いいえ. どこへ {行|い}きましたか asks where you went, so answer with a place.',
+        vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.\nどこか {行|い}きましたか hỏi "có đi đâu không", trả lời はい hoặc いいえ. Còn どこへ {行|い}きましたか hỏi "đã đi đâu", phải trả lời tên nơi chốn.'
       },
 
       examples: [
@@ -693,7 +730,7 @@ export const n5Lesson13: Lesson = {
             ja: 'はい。{北|ほっ}{海|かい}{道|どう}へ スキーに {行|い}きました。',
             meaning: {
               en: 'Yes. I went skiing in Hokkaido.',
-              vi: 'Có. Tôi đi đến Hokkaido trượt tuyết.'
+              vi: 'Có. Tôi đã đi Hokkaido trượt tuyết.'
             },
 
             dialogueGroup: 'qa-13-4-1'
@@ -705,10 +742,10 @@ export const n5Lesson13: Lesson = {
       pattern: 'ご～',
       flashcardSentences: [
         {
-          ja: 'ご{住|じゅう}{所|しょ}は どちらですか。',
+          ja: 'ご{家|か}{族|ぞく}は {何|なん}{人|にん}ですか。',
           meaning: {
-            en: 'What is your address? (polite question)',
-            vi: 'Địa chỉ của bạn ở đâu? (hỏi lịch sự)'
+            en: 'How many people are in your family? (polite question)',
+            vi: 'Gia đình bạn có mấy người? (hỏi lịch sự)'
           }
         }
       ],
@@ -738,8 +775,8 @@ export const n5Lesson13: Lesson = {
       highlights: ['ご'],
       title: { en: 'Polite prefix (ご～)', vi: 'Tiền tố lịch sự (ご～)' },
       explanation: {
-        en: 'Attach ご before certain words in polite service settings (ご{注|ちゅう}{文|もん}, ご{連|れん}{絡|らく}). It shows respect toward the listener or their belongings.',
-        vi: 'Gắn ご trước một số từ trong tình huống phục vụ lịch sự (ご{注|ちゅう}{文|もん}, ご{連|れん}{絡|らく}). Thể hiện kính trọng đối với người nghe hoặc đồ của họ.'
+        en: 'Attach ご before certain words to speak politely about the listener or what belongs to them: ご{注|ちゅう}{文|もん} (your order), ご{家|か}{族|ぞく} (your family). Other words take お: お{国|くに}, お{仕|し}{事|ごと}. Learn each word with its prefix, and do not use them for your own name, family or work. Words that always carry お or ご, like お{茶|ちゃ}, お{金|かね} and ごはん, are fine for anyone.',
+        vi: 'Gắn ご trước một số từ để nói lịch sự về người nghe hoặc những gì của họ: ご{注|ちゅう}{文|もん} (món anh/chị gọi), ご{家|か}{族|ぞく} (gia đình anh/chị). Có từ lại dùng お: お{国|くに}, お{仕|し}{事|ごと}. Từ nào đi với ご hay お thì học theo từng từ, và không dùng khi nói về tên, gia đình, công việc của chính mình. Những từ luôn có sẵn お hay ご như お{茶|ちゃ}, お{金|かね}, ごはん thì ai cũng dùng được.'
       },
 
       examples: [],
@@ -752,8 +789,8 @@ export const n5Lesson13: Lesson = {
             dialogueGroup: 'qa-13-5-1'
           },
           {
-            ja: '{少|しょう}{々|しょう} お{待|ま}ちください。',
-            meaning: { en: 'Please wait a moment.', vi: 'Xin vui lòng đợi một chút.' },
+            ja: '{牛|ぎゅう}どんを お{願|ねが}いします。',
+            meaning: { en: 'A beef bowl, please.', vi: 'Cho tôi bát cơm phủ thịt bò.' },
 
             dialogueGroup: 'qa-13-5-1'
           }
@@ -764,54 +801,44 @@ export const n5Lesson13: Lesson = {
   reading: [
     {
       id: 'reading-lesson13-japan',
-      title: { en: 'Why I came to Japan', vi: 'Vì sao đến Nhật' },
-      titleJa: '{日|に}{本|ほん}へ {来|き}た {理|り}{由|ゆう}',
-
+      title: { en: 'Weekend', vi: 'Cuối tuần' },
+      titleJa: '{週|しゅう}{末|まつ}',
       lines: [
         {
-          ja: 'トムさんは {日|に}{本|ほん}へ {美|び}{術|じゅつ}の {勉|べん}{強|きょう}に {来|き}ました。',
-          meaning: {
-            en: 'Tom came to Japan to study art.',
-            vi: 'Tom đến Nhật để học mỹ thuật.'
-          }
+          ja: '{私|わたし}は {日|に}{本|ほん}へ {美|び}{術|じゅつ}の {勉|べん}{強|きょう}に {来|き}ました。',
+          meaning: { en: 'I came to Japan to study art.', vi: 'Tôi đến Nhật để học mỹ thuật.' }
         },
         {
           ja: '{週|しゅう}{末|まつ}は {美|び}{術|じゅつ}{館|かん}へ {行|い}きたいです。',
           meaning: {
-            en: 'On weekends he wants to go to art museums.',
-            vi: 'Cuối tuần anh ấy muốn đi bảo tàng mỹ thuật.'
+            en: 'This weekend I want to go to an art museum.',
+            vi: 'Cuối tuần tôi muốn đi bảo tàng mỹ thuật.'
           }
         },
         {
           ja: '{新|あたら}しい {絵|え}の {本|ほん}も {欲|ほ}しいです。',
           meaning: {
-            en: 'He also wants a new book about painting.',
-            vi: 'Anh ấy cũng muốn có sách vẽ mới.'
+            en: 'I also want a new art book.',
+            vi: 'Tôi cũng muốn có một quyển sách mới về hội họa.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'Why did Tom come to Japan?', vi: 'Tom đến Nhật để làm gì?' },
-          ja: 'トムさんは {何|なん}の {勉|べん}{強|きょう}に {来|き}ましたか。',
-
+          question: {
+            en: 'What did the writer come to study?',
+            vi: 'Người viết đến Nhật để học gì?'
+          },
+          ja: '{何|なん}の {勉|べん}{強|きょう}に {来|き}ましたか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: 'To study art', vi: 'Học mỹ thuật' },
-              ja: '{美|び}{術|じゅつ}'
-            },
-            { id: 'b', label: { en: 'To ski', vi: 'Trượt tuyết' }, ja: 'スキー' },
-            {
-              id: 'c',
-              label: { en: 'To shop', vi: 'Mua sắm' },
-              ja: '{買|か}い{物|もの}'
-            },
+            { id: 'a', label: { en: 'Art', vi: 'Mỹ thuật' }, ja: '{美|び}{術|じゅつ}' },
+            { id: 'b', label: { en: 'Japanese', vi: 'Tiếng Nhật' }, ja: '{日|に}{本|ほん}{語|ご}' },
+            { id: 'c', label: { en: 'English', vi: 'Tiếng Anh' }, ja: '{英|えい}{語|ご}' },
             {
               id: 'd',
-              label: { en: 'To swim', vi: 'Bơi' },
-              ja: '{泳|およ}ぎ'
+              label: { en: 'Japanese cooking', vi: 'Món ăn Nhật' },
+              ja: '{日|に}{本|ほん}{料|りょう}{理|り}'
             }
           ],
           correctId: 'a'
@@ -819,56 +846,50 @@ export const n5Lesson13: Lesson = {
         {
           id: 'q2',
           question: {
-            en: 'Where does he want to go on weekends?',
-            vi: 'Cuối tuần anh ấy muốn đi đâu?'
+            en: 'Where does the writer want to go this weekend?',
+            vi: 'Cuối tuần người viết muốn đi đâu?'
           },
           ja: '{週|しゅう}{末|まつ}は どこへ {行|い}きたいですか。',
-
           choices: [
             {
               id: 'a',
-              label: { en: 'Art museums', vi: 'Bảo tàng mỹ thuật' },
+              label: { en: 'An art museum', vi: 'Bảo tàng mỹ thuật' },
               ja: '{美|び}{術|じゅつ}{館|かん}'
             },
             {
               id: 'b',
-              label: { en: 'The airport', vi: 'Sân bay' },
-              ja: '{空|くう}{港|こう}'
+              label: { en: 'A department store', vi: 'Cửa hàng bách hóa' },
+              ja: 'デパート'
             },
             { id: 'c', label: { en: 'A pool', vi: 'Bể bơi' }, ja: 'プール' },
-            {
-              id: 'd',
-              label: { en: 'A river', vi: 'Sông' },
-              ja: '{川|かわ}'
-            }
+            { id: 'd', label: { en: 'A river', vi: 'Sông' }, ja: '{川|かわ}' }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: { en: 'What else does he want?', vi: 'Anh ấy còn muốn gì?' },
-          ja: 'ほかに {何|なに}が {欲|ほ}しいですか。',
-
+          question: { en: 'What does the writer want?', vi: 'Người viết muốn có gì?' },
+          ja: '{何|なに}が {欲|ほ}しいですか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'A new art book', vi: 'Sách vẽ mới' },
+              label: { en: 'A new art book', vi: 'Sách hội họa mới' },
               ja: '{新|あたら}しい {絵|え}の {本|ほん}'
             },
             {
               id: 'b',
-              label: { en: 'A car', vi: 'Xe ô tô' },
-              ja: '{車|くるま}'
+              label: { en: 'A new car', vi: 'Xe ô tô mới' },
+              ja: '{新|あたら}しい {車|くるま}'
             },
             {
               id: 'c',
-              label: { en: 'Beef bowl', vi: 'Cơm thịt bò' },
-              ja: '{牛|ぎゅう}{丼|どん}'
+              label: { en: 'A new computer', vi: 'Máy tính mới' },
+              ja: '{新|あたら}しい パソコン'
             },
             {
               id: 'd',
-              label: { en: 'Ski equipment', vi: 'Đồ trượt tuyết' },
-              ja: 'スキーの {道|どう}{具|ぐ}'
+              label: { en: 'A new camera', vi: 'Máy ảnh mới' },
+              ja: '{新|あたら}しい カメラ'
             }
           ],
           correctId: 'a'
@@ -877,29 +898,28 @@ export const n5Lesson13: Lesson = {
     },
     {
       id: 'reading-lesson13-winter',
-      title: { en: 'Winter break trip', vi: 'Chuyến đi nghỉ đông' },
-      titleJa: '{冬|ふゆ}{休|やす}みの {旅|りょ}{行|こう}',
-
+      title: { en: 'Winter break', vi: 'Nghỉ đông' },
+      titleJa: '{冬|ふゆ}{休|やす}み',
       lines: [
         {
-          ja: 'マイさんは {冬|ふゆ}{休|やす}みに どこか {行|い}きましたか。',
+          ja: '{冬|ふゆ}{休|やす}みに {北|ほっ}{海|かい}{道|どう}へ スキーに {行|い}きました。',
           meaning: {
-            en: 'Did Mai go anywhere during winter break?',
-            vi: 'Mai có đi đâu trong nghỉ đông không?'
+            en: 'During winter break I went to Hokkaido to ski.',
+            vi: 'Nghỉ đông tôi đã đi Hokkaido trượt tuyết.'
           }
         },
         {
-          ja: 'はい。{北|ほっ}{海|かい}{道|どう}へ スキーに {行|い}きました。',
+          ja: 'とても {楽|たの}しかったです。そして、{食|た}べ{物|もの}も おいしかったです。',
           meaning: {
-            en: 'Yes. She went to Hokkaido to ski.',
-            vi: 'Có. Cô ấy đi đến Hokkaido trượt tuyết.'
+            en: 'It was a lot of fun, and the food was good too.',
+            vi: 'Rất vui, đồ ăn cũng ngon.'
           }
         },
         {
-          ja: 'とても {楽|たの}しかったです。{来|らい}{年|ねん}も {行|い}きたいです。',
+          ja: '{夏|なつ}{休|やす}みは {沖|おき}{縄|なわ}へ {泳|およ}ぎに {行|い}きたいです。',
           meaning: {
-            en: 'It was very fun. She wants to go again next year too.',
-            vi: 'Rất vui. Năm sau cô ấy cũng muốn đi.'
+            en: 'In the summer break I want to go to Okinawa to swim.',
+            vi: 'Nghỉ hè tôi muốn đi Okinawa để bơi.'
           }
         }
       ],
@@ -907,74 +927,57 @@ export const n5Lesson13: Lesson = {
         {
           id: 'q1',
           question: {
-            en: 'Did Mai travel during winter break?',
-            vi: 'Mai có đi chơi nghỉ đông không?'
+            en: 'Where did the writer go during winter break?',
+            vi: 'Nghỉ đông người viết đã đi đâu?'
           },
-          ja: '{冬|ふゆ}{休|やす}みに どこか {行|い}きましたか。',
-
-          choices: [
-            { id: 'a', label: { en: 'Yes', vi: 'Có' }, ja: 'はい' },
-            { id: 'b', label: { en: 'No', vi: 'Không' }, ja: 'いいえ' },
-            {
-              id: 'c',
-              label: { en: 'Not said', vi: 'Không nói' },
-              ja: '{書|か}いて ありません'
-            },
-            { id: 'd', label: { en: 'She stayed home', vi: 'Ở nhà' }, ja: 'うちに いました' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { en: 'Where did she go?', vi: 'Cô ấy đi đâu?' },
-          ja: 'どこへ {行|い}きましたか。',
-
+          ja: '{冬|ふゆ}{休|やす}みに どこへ {行|い}きましたか。',
           choices: [
             {
               id: 'a',
               label: { en: 'Hokkaido', vi: 'Hokkaido' },
               ja: '{北|ほっ}{海|かい}{道|どう}'
             },
-            {
-              id: 'b',
-              label: { en: 'Okinawa', vi: 'Okinawa' },
-              ja: '{沖|おき}{縄|なわ}'
-            },
-            {
-              id: 'c',
-              label: { en: 'Kobe', vi: 'Kobe' },
-              ja: '{神|こう}{戸|べ}'
-            },
+            { id: 'b', label: { en: 'Okinawa', vi: 'Okinawa' }, ja: '{沖|おき}{縄|なわ}' },
+            { id: 'c', label: { en: 'Kobe', vi: 'Kobe' }, ja: '{神|こう}{戸|べ}' },
+            { id: 'd', label: { en: 'Kyoto', vi: 'Kyoto' }, ja: '{京|きょう}{都|と}' }
+          ],
+          correctId: 'a'
+        },
+        {
+          id: 'q2',
+          question: {
+            en: 'What did the writer go to Hokkaido to do?',
+            vi: 'Người viết đã đi Hokkaido để làm gì?'
+          },
+          ja: '{北|ほっ}{海|かい}{道|どう}へ {何|なに}を しに {行|い}きましたか。',
+          choices: [
+            { id: 'a', label: { en: 'Skiing', vi: 'Trượt tuyết' }, ja: 'スキー' },
+            { id: 'b', label: { en: 'Shopping', vi: 'Mua sắm' }, ja: '{買|か}い{物|もの}' },
+            { id: 'c', label: { en: 'Fishing', vi: 'Câu cá' }, ja: '{釣|つ}り' },
             {
               id: 'd',
-              label: { en: 'Kyoto', vi: 'Kyoto' },
-              ja: '{京|きょう}{都|と}'
+              label: { en: 'Cherry blossom viewing', vi: 'Ngắm hoa anh đào' },
+              ja: 'お{花|はな}{見|み}'
             }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: { en: 'What did she do there?', vi: 'Cô ấy làm gì ở đó?' },
-          ja: 'そこで {何|なに}を しましたか。',
-
+          question: {
+            en: 'Where does the writer want to go in the summer break?',
+            vi: 'Nghỉ hè người viết muốn đi đâu?'
+          },
+          ja: '{夏|なつ}{休|やす}みは どこへ {行|い}きたいですか。',
           choices: [
-            { id: 'a', label: { en: 'Skiing', vi: 'Trượt tuyết' }, ja: 'スキー' },
+            { id: 'a', label: { en: 'Okinawa', vi: 'Okinawa' }, ja: '{沖|おき}{縄|なわ}' },
             {
               id: 'b',
-              label: { en: 'Swimming', vi: 'Bơi' },
-              ja: '{泳|およ}ぎ'
+              label: { en: 'Hokkaido', vi: 'Hokkaido' },
+              ja: '{北|ほっ}{海|かい}{道|どう}'
             },
-            {
-              id: 'c',
-              label: { en: 'Fishing', vi: 'Câu cá' },
-              ja: '{釣|つ}り'
-            },
-            {
-              id: 'd',
-              label: { en: 'Shopping only', vi: 'Chỉ mua sắm' },
-              ja: '{買|か}い{物|もの}だけ'
-            }
+            { id: 'c', label: { en: 'Tokyo', vi: 'Tokyo' }, ja: '{東|とう}{京|きょう}' },
+            { id: 'd', label: { en: 'Osaka', vi: 'Osaka' }, ja: '{大|おお}{阪|さか}' }
           ],
           correctId: 'a'
         }
@@ -982,55 +985,41 @@ export const n5Lesson13: Lesson = {
     },
     {
       id: 'reading-lesson13-park',
-      title: { en: 'A walk in the park', vi: 'Dạo công viên' },
-      titleJa: '{公|こう}{園|えん}を {歩|ある}く',
-
+      title: { en: 'The park', vi: 'Công viên' },
+      titleJa: '{公|こう}{園|えん}',
       lines: [
         {
           ja: '{日|にち}{曜|よう}{日|び}、{家|か}{族|ぞく}と {公|こう}{園|えん}へ {散|さん}{歩|ぽ}に {行|い}きました。',
           meaning: {
-            en: 'On Sunday I went to the park with my family for a walk.',
-            vi: 'Chủ nhật tôi đi đến công viên với gia đình để dạo.'
+            en: 'On Sunday I went to the park for a walk with my family.',
+            vi: 'Chủ nhật tôi đã cùng gia đình đi dạo ở công viên.'
           }
         },
         {
-          ja: '{公|こう}{園|えん}は {広|ひろ}くて、きれいでした。',
+          ja: '{公|こう}{園|えん}は とても {広|ひろ}かったです。そして、きれいでした。',
           meaning: {
-            en: 'The park was spacious and beautiful.',
-            vi: 'Công viên rộng và đẹp.'
+            en: 'The park was very spacious, and it was beautiful.',
+            vi: 'Công viên rất rộng và đẹp.'
           }
         },
         {
-          ja: '{子|こ}どもは プールの {近|ちか}くで {遊|あそ}びました。',
-          meaning: { en: 'The children played near the pool.', vi: 'Bọn trẻ chơi gần hồ bơi.' }
+          ja: '{子|こ}どもは プールで {遊|あそ}びました。',
+          meaning: { en: 'The children played in the pool.', vi: 'Bọn trẻ đã chơi ở bể bơi.' }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'When did they go to the park?', vi: 'Họ đi đến công viên khi nào?' },
+          question: { en: 'When did they go to the park?', vi: 'Họ đã đi công viên khi nào?' },
           ja: 'いつ {公|こう}{園|えん}へ {行|い}きましたか。',
-
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Sunday', vi: 'Chủ nhật' },
-              ja: '{日|にち}{曜|よう}{日|び}'
-            },
-            {
-              id: 'b',
-              label: { en: 'Monday', vi: 'Thứ hai' },
-              ja: '{月|げつ}{曜|よう}{日|び}'
-            },
-            {
-              id: 'c',
-              label: { en: 'New Year', vi: 'Tết' },
-              ja: 'お{正|しょう}{月|がつ}'
-            },
+            { id: 'a', label: { en: 'Sunday', vi: 'Chủ nhật' }, ja: '{日|にち}{曜|よう}{日|び}' },
+            { id: 'b', label: { en: 'Monday', vi: 'Thứ hai' }, ja: '{月|げつ}{曜|よう}{日|び}' },
+            { id: 'c', label: { en: 'Saturday', vi: 'Thứ bảy' }, ja: '{土|ど}{曜|よう}{日|び}' },
             {
               id: 'd',
-              label: { en: 'Weekend evening only', vi: 'Chỉ tối cuối tuần' },
-              ja: '{週|しゅう}{末|まつ}の {夜|よる}だけ'
+              label: { en: 'New Year', vi: 'Tết Dương lịch' },
+              ja: 'お{正|しょう}{月|がつ}'
             }
           ],
           correctId: 'a'
@@ -1039,57 +1028,27 @@ export const n5Lesson13: Lesson = {
           id: 'q2',
           question: { en: 'How was the park?', vi: 'Công viên thế nào?' },
           ja: '{公|こう}{園|えん}は どうでしたか。',
-
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Spacious and beautiful', vi: 'Rộng và đẹp' },
-              ja: '{広|ひろ}くて、きれいでした'
-            },
-            {
-              id: 'b',
-              label: { en: 'Narrow and dirty', vi: 'Chật và bẩn' },
-              ja: '{狭|せま}くて、きたなかったです'
-            },
+            { id: 'a', label: { en: 'It was spacious', vi: 'Rộng' }, ja: '{広|ひろ}かったです' },
+            { id: 'b', label: { en: 'It was cramped', vi: 'Chật' }, ja: '{狭|せま}かったです' },
             {
               id: 'c',
-              label: { en: 'Empty', vi: 'Vắng' },
-              ja: '{人|ひと}が いませんでした'
+              label: { en: 'It was not beautiful', vi: 'Không đẹp' },
+              ja: 'きれいじゃ ありませんでした'
             },
-            {
-              id: 'd',
-              label: { en: 'Closed', vi: 'Đóng cửa' },
-              ja: '{閉|し}まって いました'
-            }
+            { id: 'd', label: { en: 'It was cold', vi: 'Lạnh' }, ja: '{寒|さむ}かったです' }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: { en: 'What did the children do?', vi: 'Bọn trẻ đã làm gì?' },
-          ja: '{子|こ}どもは {何|なに}を しましたか。',
-
+          question: { en: 'Where did the children play?', vi: 'Bọn trẻ chơi ở đâu?' },
+          ja: '{子|こ}どもは どこで {遊|あそ}びましたか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Play near the pool', vi: 'Chơi gần bể bơi' },
-              ja: 'プールの {近|ちか}くで {遊|あそ}ぶ'
-            },
-            {
-              id: 'b',
-              label: { en: 'Go skiing', vi: 'Trượt tuyết' },
-              ja: 'スキーに {行|い}く'
-            },
-            {
-              id: 'c',
-              label: { en: 'Eat beef bowl', vi: 'Ăn cơm thịt bò' },
-              ja: '{牛|ぎゅう}{丼|どん}を {食|た}べる'
-            },
-            {
-              id: 'd',
-              label: { en: 'Study art', vi: 'Học mỹ thuật' },
-              ja: '{美|び}{術|じゅつ}を {勉|べん}{強|きょう}する'
-            }
+            { id: 'a', label: { en: 'In the pool', vi: 'Bể bơi' }, ja: 'プール' },
+            { id: 'b', label: { en: 'At the river', vi: 'Sông' }, ja: '{川|かわ}' },
+            { id: 'c', label: { en: 'At home', vi: 'Ở nhà' }, ja: 'うち' },
+            { id: 'd', label: { en: 'At school', vi: 'Ở trường' }, ja: '{学|がっ}{校|こう}' }
           ],
           correctId: 'a'
         }
@@ -1192,19 +1151,6 @@ export const n5Lesson13: Lesson = {
           word: 'つるや',
           partOfSpeech: 'noun',
           meaning: { en: 'Tsuru-ya (fictional restaurant)', vi: 'Nhà hàng Tsuru-ya (giả định)' }
-        },
-        {
-          word: 'アキックス',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Akix (fictional company)', vi: 'Công ty Akix (giả định)' }
-        },
-        {
-          word: 'おはようテレビ',
-          partOfSpeech: 'noun',
-          meaning: {
-            en: 'Ohayou TV (fictional TV program)',
-            vi: 'Chương trình Ohayou TV (giả định)'
-          }
         }
       ]
     }

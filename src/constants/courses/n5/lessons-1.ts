@@ -60,7 +60,7 @@ export const n5Lesson1: Lesson = {
       speech: 'ちゃん',
       meaning: {
         en: '~chan (affectionate suffix, especially for little girls)',
-        vi: '~chan (hậu tố thân mật, nhất là với bé gái)'
+        vi: 'bé ~ (hậu tố thân mật, nhất là với bé gái)'
       }
     },
     {
@@ -70,7 +70,7 @@ export const n5Lesson1: Lesson = {
 
       meaning: {
         en: '~kun (familiar suffix, especially for boys)',
-        vi: '~kun (hậu tố thân mật, nhất là với bé trai)'
+        vi: 'em ~, cậu ~ (hậu tố thân mật, nhất là với bé trai)'
       }
     },
     {
@@ -84,19 +84,28 @@ export const n5Lesson1: Lesson = {
       word: '{先|せん}{生|せい}',
       partOfSpeech: 'noun',
 
-      meaning: { en: 'teacher (also a title)', vi: 'giáo viên (cũng dùng làm kính ngữ)' }
+      meaning: {
+        en: 'teacher (respectful, not about yourself)',
+        vi: 'thầy, cô, giáo viên (cách gọi kính trọng, không nói về mình)'
+      }
     },
     {
       word: '{教|きょう}{師|し}',
       partOfSpeech: 'noun',
 
-      meaning: { en: 'teacher (occupation)', vi: 'giáo viên (nghề nghiệp)' }
+      meaning: {
+        en: 'teacher (the job, used about yourself)',
+        vi: 'giáo viên (tên nghề, dùng khi nói nghề của mình)'
+      }
     },
     {
       word: '{学|がく}{生|せい}',
       partOfSpeech: 'noun',
 
-      meaning: { en: 'student', vi: 'học sinh, sinh viên' }
+      meaning: {
+        en: 'student (not for young schoolchildren)',
+        vi: 'sinh viên, học sinh (không dùng cho trẻ tiểu học)'
+      }
     },
     {
       word: '{会|かい}{社|しゃ}{員|いん}',
@@ -108,7 +117,7 @@ export const n5Lesson1: Lesson = {
       word: '{社|しゃ}{員|いん}',
       partOfSpeech: 'noun',
 
-      meaning: { en: 'employee (of ~ company)', vi: 'nhân viên (của công ty ~)' }
+      meaning: { en: 'employee (of ~ company)', vi: 'nhân viên (của một công ty nêu tên)' }
     },
     {
       word: '{銀|ぎん}{行|こう}{員|いん}',
@@ -211,6 +220,11 @@ export const n5Lesson1: Lesson = {
       }
     },
     {
+      word: 'どこから きましたか。',
+      partOfSpeech: 'expression',
+      meaning: { en: 'Where are you from?', vi: 'Bạn đến từ đâu?' }
+    },
+    {
       word: 'アメリカから きました。',
       partOfSpeech: 'expression',
       meaning: { en: 'I came from America.', vi: 'Tôi đến từ Mỹ.' }
@@ -240,7 +254,7 @@ export const n5Lesson1: Lesson = {
       lines: [
         {
           speakerId: 'alex',
-          ja: 'はじめまして。{私|わたし}は アレックス・リバラです。',
+          ja: 'はじめまして。{私|わたし}は アレックス・リベラです。',
           meaning: {
             en: 'Nice to meet you. I am Alex Rivera.',
             vi: 'Rất vui được gặp. Tôi là Alex Rivera.'
@@ -253,7 +267,7 @@ export const n5Lesson1: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: 'さくら{商|しょう}{事|じ}の {会|かい}{社|しゃ}{員|いん}です。どうぞ よろしく お{願|ねが}いします。',
+          ja: 'さくら{商|しょう}{事|じ}の {社|しゃ}{員|いん}です。どうぞ よろしく お{願|ねが}いします。',
           meaning: {
             en: 'I am an employee at Sakura Trading. Pleased to meet you.',
             vi: 'Tôi là nhân viên công ty Sakura. Rất mong được giúp đỡ.'
@@ -261,7 +275,7 @@ export const n5Lesson1: Lesson = {
         },
         {
           speakerId: 'yamada',
-          ja: 'やまだです。{日|に}{本|ほん}{語|ご}の {先|せん}{生|せい}です。',
+          ja: 'やまだです。{日|に}{本|ほん}{語|ご}の {教|きょう}{師|し}です。',
           meaning: {
             en: 'I am Yamada. I am a Japanese teacher.',
             vi: 'Tôi là Yamada. Tôi là giáo viên tiếng Nhật.'
@@ -311,7 +325,7 @@ export const n5Lesson1: Lesson = {
         },
         {
           speakerId: 'maria',
-          ja: 'はい、さくら{商|しょう}{事|じ}の {会|かい}{社|しゃ}{員|いん}です。',
+          ja: 'はい、さくら{商|しょう}{事|じ}の {社|しゃ}{員|いん}です。',
           meaning: {
             en: 'Yes, I am an employee at Sakura Trading.',
             vi: 'Vâng, tôi là nhân viên công ty Sakura.'
@@ -319,10 +333,10 @@ export const n5Lesson1: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: '{私|わたし}も {会|かい}{社|しゃ}{員|いん}です。',
+          ja: '{私|わたし}も さくら{商|しょう}{事|じ}の {社|しゃ}{員|いん}です。',
           meaning: {
-            en: 'I am a company employee too.',
-            vi: 'Tôi cũng là nhân viên công ty.'
+            en: 'I work for Sakura Trading too.',
+            vi: 'Tôi cũng là nhân viên công ty Sakura.'
           }
         }
       ]
@@ -435,11 +449,14 @@ export const n5Lesson1: Lesson = {
       highlights: ['は', 'じゃありません'],
       clozes: [
         {
-          before: '{私|わたし}は {先|せん}{生|せい}',
+          before: '{私|わたし}は {会|かい}{社|しゃ}{員|いん}',
           answer: 'じゃありません',
           after: '。',
           distractors: ['です', 'でした', 'じゃありませんでした'],
-          meaning: { en: 'I am not a teacher.', vi: 'Tôi không phải là giáo viên.' }
+          meaning: {
+            en: 'I am not a company employee.',
+            vi: 'Tôi không phải là nhân viên công ty.'
+          }
         },
         {
           before: 'ワンさんは {学|がく}{生|せい}',
@@ -463,8 +480,11 @@ export const n5Lesson1: Lesson = {
       },
       examples: [
         {
-          ja: '{私|わたし}は {先|せん}{生|せい}じゃありません。',
-          meaning: { en: 'I am not a teacher.', vi: 'Tôi không phải là giáo viên.' }
+          ja: '{私|わたし}は {会|かい}{社|しゃ}{員|いん}じゃありません。',
+          meaning: {
+            en: 'I am not a company employee.',
+            vi: 'Tôi không phải là nhân viên công ty.'
+          }
         },
         {
           ja: 'アレックスさんは {医|い}{者|しゃ}じゃありません。',
@@ -665,8 +685,8 @@ export const n5Lesson1: Lesson = {
       excludeHighlights: ['この', 'その', 'あの', 'どの'],
       title: { en: 'の (affiliation / belonging)', vi: 'の (nơi trực thuộc / thuộc về)' },
       explanation: {
-        en: 'の links two nouns; here the first noun (company, school, country) tells which group the second belongs to.',
-        vi: 'の nối hai danh từ. Ở đây danh từ đầu (công ty, trường, quốc gia) cho biết danh từ sau thuộc nhóm nào.'
+        en: 'の links two nouns; here the first noun (company, school, country) tells which group the second belongs to. It can also be the subject taught: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (a teacher of Japanese). For an employee of a named company use {社|しゃ}{員|いん} (IMCの {社|しゃ}{員|いん}). {会|かい}{社|しゃ}{員|いん} only names the job, with no company.',
+        vi: 'の nối hai danh từ. Ở đây danh từ đầu (công ty, trường, quốc gia) cho biết danh từ sau thuộc nhóm nào. Danh từ đầu cũng có thể là môn dạy: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (giáo viên tiếng Nhật). Nhân viên của một công ty nêu tên thì dùng {社|しゃ}{員|いん} (IMCの {社|しゃ}{員|いん}). {会|かい}{社|しゃ}{員|いん} chỉ nói về nghề, không nêu công ty.'
       },
       examples: [
         {
@@ -931,8 +951,8 @@ export const n5Lesson1: Lesson = {
           meaning: { en: 'I am Alex.', vi: 'Tôi là Alex.' }
         },
         {
-          ja: 'ゆきちゃんは {学|がく}{生|せい}です。',
-          meaning: { en: 'Yuki is a student.', vi: 'Bé Yuki là học sinh.' }
+          ja: 'ゆきちゃんは 9{歳|さい}です。',
+          meaning: { en: 'Yuki is 9 years old.', vi: 'Bé Yuki 9 tuổi.' }
         }
       ]
     }
@@ -944,7 +964,7 @@ export const n5Lesson1: Lesson = {
       titleJa: 'はじめまして',
       lines: [
         {
-          ja: 'はじめまして。{私|わたし}は アレックス・リバラです。',
+          ja: 'はじめまして。{私|わたし}は アレックス・リベラです。',
           meaning: {
             en: 'Nice to meet you. I am Alex Rivera.',
             vi: 'Rất vui được gặp. Tôi là Alex Rivera.'
@@ -955,7 +975,7 @@ export const n5Lesson1: Lesson = {
           meaning: { en: 'I came from America.', vi: 'Tôi đến từ Mỹ.' }
         },
         {
-          ja: 'さくら{商|しょう}{事|じ}の {会|かい}{社|しゃ}{員|いん}です。どうぞ よろしく お{願|ねが}いします。',
+          ja: 'さくら{商|しょう}{事|じ}の {社|しゃ}{員|いん}です。どうぞ よろしく お{願|ねが}いします。',
           meaning: {
             en: 'I am an employee at Sakura Trading. Pleased to meet you.',
             vi: 'Tôi là nhân viên công ty Sakura. Rất mong được giúp đỡ.'
@@ -987,7 +1007,7 @@ export const n5Lesson1: Lesson = {
         {
           id: 'q2',
           question: { en: "What is Alex's job?", vi: 'Anh Alex làm nghề gì?' },
-          ja: 'アレックスさんは {何|なん}の {仕|し}{事|ごと}ですか。',
+          ja: 'アレックスさんは （　　）です。',
 
           choices: [
             {
@@ -1017,8 +1037,8 @@ export const n5Lesson1: Lesson = {
     },
     {
       id: 'reading-2',
-      title: { en: 'Colleagues at Sakura', vi: 'Đồng nghiệp ở Sakura' },
-      titleJa: 'さくら{商|しょう}{事|じ}の {人|ひと}',
+      title: { en: 'Maria', vi: 'Chị Maria' },
+      titleJa: 'マリアさん',
 
       lines: [
         {
@@ -1029,15 +1049,18 @@ export const n5Lesson1: Lesson = {
           }
         },
         {
-          ja: 'マリアさんも さくら{商|しょう}{事|じ}の {会|かい}{社|しゃ}{員|いん}です。',
+          ja: 'マリアさんは {先|せん}{生|せい}じゃありません。さくら{商|しょう}{事|じ}の {社|しゃ}{員|いん}です。',
           meaning: {
-            en: 'Maria is also an employee at Sakura Trading.',
-            vi: 'Chị Maria cũng là nhân viên công ty Sakura.'
+            en: 'Maria is not a teacher. She is an employee at Sakura Trading.',
+            vi: 'Chị Maria không phải là giáo viên. Chị là nhân viên công ty Sakura.'
           }
         },
         {
-          ja: '{私|わたし}も {会|かい}{社|しゃ}{員|いん}です。',
-          meaning: { en: 'I am a company employee too.', vi: 'Tôi cũng là nhân viên công ty.' }
+          ja: '{私|わたし}も さくら{商|しょう}{事|じ}の {社|しゃ}{員|いん}です。',
+          meaning: {
+            en: 'I am an employee at Sakura Trading too.',
+            vi: 'Tôi cũng là nhân viên công ty Sakura.'
+          }
         }
       ],
       questions: [
@@ -1061,10 +1084,10 @@ export const n5Lesson1: Lesson = {
         {
           id: 'q2',
           question: {
-            en: 'Where do Maria and the speaker work?',
-            vi: 'Chị Maria và người nói làm ở đâu?'
+            en: 'Which place does the speaker work for?',
+            vi: 'Người nói là nhân viên của nơi nào?'
           },
-          ja: 'マリアさんと {私|わたし}は どこの {会|かい}{社|しゃ}の {人|ひと}ですか。',
+          ja: '{私|わたし}は （　　）の {社|しゃ}{員|いん}です。',
 
           choices: [
             {
@@ -1084,8 +1107,8 @@ export const n5Lesson1: Lesson = {
             },
             {
               id: 'd',
-              label: { en: 'A bank', vi: 'Ngân hàng' },
-              ja: '{銀|ぎん}{行|こう}'
+              label: { en: 'Power Electric', vi: 'Điện Power' },
+              ja: 'パワー{電|でん}{気|き}'
             }
           ],
           correctId: 'a'
@@ -1106,15 +1129,18 @@ export const n5Lesson1: Lesson = {
           meaning: { en: 'Yuki is nine years old.', vi: 'Bé Yuki 9 tuổi.' }
         },
         {
-          ja: 'ゆきちゃんは {学|がく}{生|せい}じゃありません。',
-          meaning: { en: 'Yuki is not a student.', vi: 'Bé Yuki không phải là sinh viên.' }
+          ja: 'ゆきちゃんは アメリカ{人|じん}じゃありません。{日|に}{本|ほん}{人|じん}です。',
+          meaning: {
+            en: 'Yuki is not American. She is Japanese.',
+            vi: 'Bé Yuki không phải người Mỹ. Bé là người Nhật.'
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
           question: { en: 'Who is being introduced?', vi: 'Người được giới thiệu là ai?' },
-          ja: 'こちらは だれですか。',
+          ja: 'こちらは どなたですか。',
           choices: [
             { id: 'a', label: { en: 'Yuki', vi: 'Yuki' }, ja: 'ゆき' },
             { id: 'b', label: { en: 'Maria', vi: 'Maria' }, ja: 'マリア' },
@@ -1137,7 +1163,7 @@ export const n5Lesson1: Lesson = {
             {
               id: 'b',
               label: { en: '20 years old', vi: '20 tuổi' },
-              ja: '20{歳|さい}'
+              ja: 'はたち'
             },
             {
               id: 'c',
@@ -1157,11 +1183,102 @@ export const n5Lesson1: Lesson = {
   ],
   reference: [
     {
+      kind: 'vocab',
+      title: { en: 'Numbers', vi: 'Số đếm' },
+      includeInQuiz: false,
+      intro: {
+        en: "Tens come first: 11 is 10, 1 (じゅういち) and 25 is 2, 10, 5 (にじゅうご). 4, 7 and 9 have more than one reading (4 is よん, し or よ), and the word after them decides which one: 4 years old is よんさい, 4 o'clock is よじ.",
+        vi: 'Ghép từ hàng chục đến hàng đơn vị: 11 là 10, 1 (じゅういち), còn 25 là 2, 10, 5 (にじゅうご). Số 4, 7, 9 có nhiều cách đọc (4 đọc là よん, し hoặc よ), tùy từ đi sau: 4 tuổi là よんさい, 4 giờ là よじ.'
+      },
+      items: [
+        {
+          word: 'ゼロ',
+          partOfSpeech: 'noun',
+          meaning: { en: '0 (also れい)', vi: 'zero - số 0 (cũng đọc れい)' }
+        },
+        { word: '{一|いち}', partOfSpeech: 'noun', meaning: { en: '1', vi: '1' } },
+        { word: '{二|に}', partOfSpeech: 'noun', meaning: { en: '2', vi: '2' } },
+        { word: '{三|さん}', partOfSpeech: 'noun', meaning: { en: '3', vi: '3' } },
+        {
+          word: '{四|よん}',
+          partOfSpeech: 'noun',
+          meaning: { en: '4 (also し)', vi: '4 (cũng đọc し)' }
+        },
+        { word: '{五|ご}', partOfSpeech: 'noun', meaning: { en: '5', vi: '5' } },
+        { word: '{六|ろく}', partOfSpeech: 'noun', meaning: { en: '6', vi: '6' } },
+        {
+          word: '{七|なな}',
+          partOfSpeech: 'noun',
+          meaning: { en: '7 (also しち)', vi: '7 (cũng đọc しち)' }
+        },
+        { word: '{八|はち}', partOfSpeech: 'noun', meaning: { en: '8', vi: '8' } },
+        {
+          word: '{九|きゅう}',
+          partOfSpeech: 'noun',
+          meaning: { en: '9 (also く)', vi: '9 (cũng đọc く)' }
+        },
+        { word: '{十|じゅう}', partOfSpeech: 'noun', meaning: { en: '10', vi: '10' } },
+        { word: '{二|に}{十|じゅう}', partOfSpeech: 'noun', meaning: { en: '20', vi: '20' } },
+        { word: '{二|に}{十|じゅう}{五|ご}', partOfSpeech: 'noun', meaning: { en: '25', vi: '25' } }
+      ]
+    },
+    {
+      kind: 'vocab',
+      title: { en: 'Ages', vi: 'Tuổi' },
+      includeInQuiz: false,
+      intro: {
+        en: 'Number + {歳|さい}. The sound changes at 1, 8 and 10, and 20 years old has its own word. Bigger numbers change the same way: 18 is じゅうはっさい, 21 is にじゅういっさい.',
+        vi: 'Số + {歳|さい}. Số 1, 8, 10 bị biến âm, còn 20 tuổi có từ riêng. Số lớn hơn cũng biến âm như vậy: 18 tuổi là じゅうはっさい, 21 tuổi là にじゅういっさい.'
+      },
+      items: [
+        {
+          word: '{一|いっ}{歳|さい}',
+          partOfSpeech: 'noun',
+          meaning: { en: '1 year old', vi: '1 tuổi' }
+        },
+        {
+          word: '{四|よん}{歳|さい}',
+          partOfSpeech: 'noun',
+          meaning: { en: '4 years old', vi: '4 tuổi' }
+        },
+        {
+          word: '{七|なな}{歳|さい}',
+          partOfSpeech: 'noun',
+          meaning: { en: '7 years old', vi: '7 tuổi' }
+        },
+        {
+          word: '{八|はっ}{歳|さい}',
+          partOfSpeech: 'noun',
+          meaning: { en: '8 years old', vi: '8 tuổi' }
+        },
+        {
+          word: '{九|きゅう}{歳|さい}',
+          partOfSpeech: 'noun',
+          meaning: { en: '9 years old', vi: '9 tuổi' }
+        },
+        {
+          word: '{十|じゅっ}{歳|さい}',
+          partOfSpeech: 'noun',
+          meaning: { en: '10 years old', vi: '10 tuổi' }
+        },
+        {
+          word: '{二十歳|はたち}',
+          partOfSpeech: 'noun',
+          meaning: { en: '20 years old', vi: '20 tuổi' }
+        },
+        {
+          word: '{二|に}{十|じゅう}{五|ご}{歳|さい}',
+          partOfSpeech: 'noun',
+          meaning: { en: '25 years old', vi: '25 tuổi' }
+        }
+      ]
+    },
+    {
       kind: 'table',
       title: { en: 'Countries, people & languages', vi: 'Nước, người & ngôn ngữ' },
       intro: {
-        en: 'Country names (国), nationalities with 〜人, and languages with 〜語.',
-        vi: 'Tên nước (国), quốc tịch với 〜人 và ngôn ngữ với 〜語.'
+        en: 'Country names ({国|くに}), nationalities with 〜{人|じん}, and languages with 〜{語|ご}.',
+        vi: 'Tên nước ({国|くに}), quốc tịch với 〜{人|じん} và ngôn ngữ với 〜{語|ご}.'
       },
       columns: {
         country: { en: 'Country (国)', vi: 'Nước (国)' },
@@ -1485,7 +1602,7 @@ export const n5Lesson1: Lesson = {
             {
               ja: 'フィリピノ{語|ご}',
 
-              meaning: { en: 'Filipino', vi: 'tiếng Philippine' },
+              meaning: { en: 'Filipino', vi: 'tiếng Filipino' },
               speech: 'フィリピノご'
             }
           ]
@@ -1599,13 +1716,13 @@ export const n5Lesson1: Lesson = {
           word: '{主|しゅ}{婦|ふ}',
           partOfSpeech: 'noun',
 
-          meaning: { en: 'homemaker', vi: 'người nội trợ' }
+          meaning: { en: 'homemaker (a woman)', vi: 'người nội trợ (nữ)' }
         },
         {
           word: '{警|けい}{察|さつ}{官|かん}',
           partOfSpeech: 'noun',
 
-          meaning: { en: 'police officer', vi: 'cảnh sát' }
+          meaning: { en: 'police officer', vi: 'cảnh sát (người)' }
         }
       ]
     },
@@ -1614,8 +1731,8 @@ export const n5Lesson1: Lesson = {
       title: { en: 'Names in this lesson', vi: 'Tên riêng trong bài' },
       includeInQuiz: false,
       intro: {
-        en: 'Fictional companies, an organization, a hospital, and universities the textbook uses in its examples.',
-        vi: 'Công ty, tổ chức, bệnh viện và trường đại học giả định mà giáo trình dùng trong ví dụ.'
+        en: 'Fictional companies and a university used in the examples.',
+        vi: 'Công ty và trường đại học giả định xuất hiện trong các ví dụ.'
       },
       items: [
         {
@@ -1624,38 +1741,32 @@ export const n5Lesson1: Lesson = {
           meaning: { en: 'IMC (fictional company)', vi: 'IMC (công ty giả định)' }
         },
         {
+          word: 'さくら{商|しょう}{事|じ}',
+          partOfSpeech: 'noun',
+          meaning: {
+            en: 'Sakura Trading (fictional company)',
+            vi: 'Thương mại Sakura (công ty giả định)'
+          }
+        },
+        {
+          word: 'さくら{電|でん}{気|き}',
+          partOfSpeech: 'noun',
+          meaning: {
+            en: 'Sakura Electric (fictional company)',
+            vi: 'Điện Sakura (công ty giả định)'
+          }
+        },
+        {
           word: 'パワー{電|でん}{気|き}',
           partOfSpeech: 'noun',
 
           meaning: { en: 'Power Electric (fictional company)', vi: 'Điện Power (công ty giả định)' }
         },
         {
-          word: 'ブラジルエアー',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Brazil Air (fictional airline)', vi: 'Brazil Air (hãng bay giả định)' }
-        },
-        {
-          word: 'AKC',
-          partOfSpeech: 'noun',
-          meaning: { en: 'AKC (fictional organization)', vi: 'AKC (tổ chức giả định)' }
-        },
-        {
-          word: '{神|こう}{戸|べ}{病|びょう}{院|いん}',
-          partOfSpeech: 'noun',
-
-          meaning: { en: 'Kobe Hospital (fictional)', vi: 'Bệnh viện Kobe (giả định)' }
-        },
-        {
           word: 'さくら{大|だい}{学|がく}',
           partOfSpeech: 'noun',
 
           meaning: { en: 'Sakura University (fictional)', vi: 'Đại học Sakura (giả định)' }
-        },
-        {
-          word: '{富|ふ}{士|じ}{大|だい}{学|がく}',
-          partOfSpeech: 'noun',
-
-          meaning: { en: 'Fuji University (fictional)', vi: 'Đại học Fuji (giả định)' }
         }
       ]
     }

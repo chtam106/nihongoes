@@ -1,0 +1,106 @@
+import type { FlashcardCard, FlashcardStore } from '@/constants/flashcards/collections.ts';
+import { newerCard, type ReviewCard, type ReviewStore } from '@/constants/flashcards/srs.ts';
+
+/**
+ * Ids used to be positions: a course word `{lesson}:{index}`, a grammar card
+ * `grammar:{lesson}:{point}` (its first sentence) or `grammar:{lesson}:{point}:{sentence}`.
+ */
+const POSITION_CARD_ID = /^(?:\d+:\d+|grammar:\d+:\d+(?::\d+)?)$/;
+
+export function isPositionCardId(id: string): boolean {
+  return POSITION_CARD_ID.test(id);
+}
+
+/**
+ * A course word or grammar card sentence whose text changed after it was published: old id to
+ * new id, so its review schedule and collections follow it. Add a line whenever
+ * a published word is respelled (かばん -> 鞄) or moves to another lesson.
+ */
+export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
+  'n5:3:じゃ。': 'n5:3:じゃ',
+  'n5:17:持っていきます': 'n5:17:持って行きます',
+  'grammar:n5:2:あ、そうですか。わかりました。': 'grammar:n5:2:あ、そうですか。',
+  'grammar:n5:4:私は毎晩本を読みます。': 'grammar:n5:4:私は毎晩勉強します。',
+  'grammar:n5:4:この部屋は暑いですね。': 'grammar:n5:4:今日は休みですね。',
+  'grammar:n5:5:友達と映画館へ行きました。': 'grammar:n5:5:友達とデパートへ行きました。',
+  'grammar:n5:5:きょうは寒いですね。……そうですね。':
+    'grammar:n5:5:あしたは休みですね。……そうですね。',
+  'grammar:n5:6:週末テニスをします。': 'grammar:n5:6:日曜日テニスをします。',
+  'grammar:n5:6:週末何をしますか。': 'grammar:n5:6:日曜日何をしますか。',
+  'grammar:n5:8:この部屋は広いですが、暗いです。':
+    'grammar:n5:8:この部屋は小さいですが、きれいです。',
+  'grammar:n5:13:ご住所はどちらですか。': 'grammar:n5:13:ご家族は何人ですか。',
+  'grammar:n5:15:ここでタバコを吸ってもいいですか。':
+    'grammar:n5:15:ここでたばこを吸ってもいいですか。'
+};
+
+/** True for a stored id the site no longer uses (it moves to its new id, or is dropped). */
+export function isOldCardId(id: string): boolean {
+  return isPositionCardId(id) || Object.hasOwn(RENAMED_CARD_IDS, id);
+}
+
+/** Follows the renames to the id a course word has today. */
+export function renamedCardId(id: string): string {
+  let current = id;
+
+  for (let next = RENAMED_CARD_IDS[current]; next; next = RENAMED_CARD_IDS[current]) {
+    current = next;
+  }
+
+  return current;
+}
+
+/** The new id of an old one, or null when it never named a word. */
+export type NewCardId = (oldId: string) => string | null;
+
+export function hasOldReviewIds(store: ReviewStore): boolean {
+  return Object.keys(store.cards).some(isOldCardId);
+}
+
+export function hasOldCollectionIds(store: FlashcardStore): boolean {
+  return store.overrides.some(({ cards }) => cards.some(({ id }) => isOldCardId(id)));
+}
+
+/** Moves each schedule to its card's new id; two that meet keep the one reviewed last. */
+export function moveReviewIds(store: ReviewStore, newCardId: NewCardId): ReviewStore {
+  if (!hasOldReviewIds(store)) {
+    return store;
+  }
+
+  const cards: Record<string, ReviewCard> = {};
+
+  for (const [oldId, card] of Object.entries(store.cards)) {
+    const id = isOldCardId(oldId) ? newCardId(oldId) : oldId;
+
+    if (id) {
+      const other = cards[id];
+      cards[id] = other ? newerCard(other, card) : card;
+    }
+  }
+
+  return { ...store, cards };
+}
+
+/** Gives the cards of every saved collection their new ids, in the same order. */
+export function moveCollectionIds(store: FlashcardStore, newCardId: NewCardId): FlashcardStore {
+  if (!hasOldCollectionIds(store)) {
+    return store;
+  }
+
+  return {
+    ...store,
+    overrides: store.overrides.map((collection) => {
+      const cards = new Map<string, FlashcardCard>();
+
+      for (const card of collection.cards) {
+        const id = isOldCardId(card.id) ? newCardId(card.id) : card.id;
+
+        if (id && !cards.has(id)) {
+          cards.set(id, { ...card, id });
+        }
+      }
+
+      return { ...collection, cards: [...cards.values()] };
+    })
+  };
+}

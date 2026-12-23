@@ -251,7 +251,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'I am going to the department store on Sunday. ...The department store? What will you buy?',
-            vi: 'Chủ nhật tôi đi trung tâm thương mại. ...Trung tâm thương mại à? Anh mua gì?'
+            vi: 'Chủ nhật tôi đi cửa hàng bách hóa. ...Cửa hàng bách hóa à? Anh mua gì?'
           },
           ja: '{日|にち}{曜|よう}{日|び} デパートへ {行|い}きます。……デパートですか。{何|なに}を {買|か}いますか。'
         }

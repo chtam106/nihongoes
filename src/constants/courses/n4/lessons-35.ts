@@ -271,7 +271,7 @@ export const n4Lesson35: Lesson = {
         },
         {
           speakerId: 'thawaphon',
-          ja: '3{日|にっ}くらいです。',
+          ja: '{3日|みっか}くらいです。',
           meaning: { en: 'About three days.', vi: 'Khoảng 3 ngày.' }
         },
         {
@@ -672,7 +672,7 @@ export const n4Lesson35: Lesson = {
           }
         },
         {
-          ja: '{近|きん}{所|じょ}の {人|にん}と {仲|なか}よく すると、{生|せい}{活|かつ}が {楽|らく}に なります。',
+          ja: '{近|きん}{所|じょ}の {人|ひと}と {仲|なか}よく すると、{生|せい}{活|かつ}が {楽|らく}に なります。',
           meaning: {
             en: 'If you get along with neighbors, daily life becomes easier.',
             vi: 'Chơi thân với hàng xóm thì cuộc sống dễ chịu hơn.'

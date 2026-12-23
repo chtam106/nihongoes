@@ -245,6 +245,9 @@ export function VerbGuide({ mode }: { mode: VerbMode }) {
                     <Note>{t('verbPractice.guideGroup1NaiException')}</Note>
                   </>
                 )}
+                {mode === 'dictionary' && (
+                  <Note>{t('verbPractice.guideGroup1DictionaryException')}</Note>
+                )}
               </Stack>
             )}
           </GroupSection>
@@ -263,7 +266,11 @@ export function VerbGuide({ mode }: { mode: VerbMode }) {
 
           <GroupSection
             title={t('verbPractice.guideGroup3Title')}
-            identify={t('verbPractice.guideGroup3Identify')}
+            identify={t(
+              mode === 'te'
+                ? 'verbPractice.guideGroup3TeIdentify'
+                : 'verbPractice.guideGroup3Identify'
+            )}
           >
             <Note>{t(`verbPractice.guideGroup3${suffix}Rule`)}</Note>
             <Box sx={rowSx}>

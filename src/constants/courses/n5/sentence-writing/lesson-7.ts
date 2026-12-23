@@ -216,7 +216,7 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
     {
       prompt: {
         en: 'Welcome. (greeting a visitor to your home)',
-        vi: 'Hoan nghênh anh/chị đã đến chơi.'
+        vi: 'Chào mừng anh/chị đến chơi.'
       },
       ja: 'いらっしゃい。'
     },
@@ -227,7 +227,7 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
     {
       prompt: {
         en: "Excuse me. (said when entering someone else's home)",
-        vi: 'Xin phép tôi vào. (khi bước vào nhà người khác)'
+        vi: 'Tôi xin phép vào ạ. (khi bước vào nhà người khác)'
       },
       ja: '{失|しつ}{礼|れい}します。'
     },
@@ -238,7 +238,7 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
     {
       prompt: {
         en: 'I will start the meal. (said before eating or drinking)',
-        vi: 'Tôi xin dùng. (nói trước khi ăn hoặc uống)'
+        vi: 'Tôi xin phép dùng ạ. (nói trước khi ăn hoặc uống)'
       },
       ja: 'いただきます。'
     },
