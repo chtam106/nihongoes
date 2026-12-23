@@ -8,11 +8,11 @@ import {
   tapeSegmentStarts
 } from './tape.ts';
 
-const listening = MOCK_TESTS.n5[0].sections.find((section) => section.score === 'listening');
+describe.each(MOCK_TESTS.n5)('listeningTapeLines: $id', (test) => {
+  const listening = test.sections.find((section) => section.score === 'listening');
 
-describe('listeningTapeLines', () => {
   if (!listening) {
-    throw new Error('N5 test 1 has no listening paper');
+    throw new Error(`${test.id} has no listening paper`);
   }
 
   const { lines, labels, translations } = listeningTapeLines(listening);
@@ -61,7 +61,7 @@ describe('listeningTapeLines', () => {
       expect(voices.has(line.voice ?? 0), line.text).toBe(true);
     }
 
-    expect(mockTestClips(MOCK_TESTS.n5[0]).length).toBeLessThanOrEqual(lines.length);
+    expect(mockTestClips(test).length).toBeLessThanOrEqual(lines.length);
   });
 });
 

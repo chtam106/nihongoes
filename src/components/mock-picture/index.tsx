@@ -106,13 +106,56 @@ function Drink({ x, y }: ItemProps) {
   );
 }
 
+/** An open umbrella. */
+function Umbrella({ x, y }: ItemProps) {
+  return (
+    <g transform={`translate(${x} ${y}) scale(0.9)`}>
+      <path d="M-24 -38 Q-20 -66 0 -66 Q20 -66 24 -38 Q18 -44 12 -38 Q6 -44 0 -38 Q-6 -44 -12 -38 Q-18 -44 -24 -38 Z" />
+      <path d="M-12 -38 Q-10 -56 0 -66 Q10 -56 12 -38" />
+      <path d="M0 -72 V-66 M0 -40 V-8 Q0 0 7 0 Q13 0 13 -7" />
+    </g>
+  );
+}
+
+/** A camera with its lens and shutter button. */
+function Camera({ x, y }: ItemProps) {
+  return (
+    <g transform={`translate(${x} ${y}) scale(0.9)`}>
+      <rect x={-24} y={-38} width={48} height={34} rx={4} />
+      <path d="M-9 -38 L-6 -46 H6 L9 -38" />
+      <circle cx={0} cy={-21} r={11} />
+      <circle cx={0} cy={-21} r={6} />
+      <line x1={14} y1={-32} x2={19} y2={-32} />
+      <line x1={-20} y1={-41} x2={-13} y2={-41} strokeWidth={2.6} />
+    </g>
+  );
+}
+
+/** A long coat with a collar, buttons and pockets. */
+function Coat({ x, y }: ItemProps) {
+  return (
+    <g transform={`translate(${x} ${y}) scale(0.9)`}>
+      <path d="M-7 -72 L-16 -67 L-26 -34 L-18 -31 L-14 -44 L-17 0 H17 L14 -44 L18 -31 L26 -34 L16 -67 L7 -72" />
+      <path d="M-7 -72 L-9 -58 L0 -50 L9 -58 L7 -72 Q0 -67 -7 -72 Z" />
+      <line x1={0} y1={-50} x2={0} y2={0} />
+      <circle cx={4} cy={-41} r={1.4} />
+      <circle cx={4} cy={-30} r={1.4} />
+      <circle cx={4} cy={-19} r={1.4} />
+      <path d="M-13 -20 H-6 M8 -20 H13" />
+    </g>
+  );
+}
+
 const ITEMS: Record<MockItem, (props: ItemProps) => ReactNode> = {
   juice: Juice,
   beer: Beer,
   tea: Tea,
   bento: Bento,
   fruit: Fruit,
-  drink: Drink
+  drink: Drink,
+  umbrella: Umbrella,
+  camera: Camera,
+  coat: Coat
 };
 
 type ItemsPictureProps = {
@@ -333,6 +376,137 @@ function CalendarPicture({ week, day }: CalendarPictureProps) {
   );
 }
 
+type FlowerProps = {
+  x: number;
+  y: number;
+};
+
+/** A five-petal flower, as printed on cloth. */
+function Flower({ x, y }: FlowerProps) {
+  return (
+    <g transform={`translate(${x} ${y})`} strokeWidth={1.2}>
+      {[0, 72, 144, 216, 288].map((degrees) => (
+        <circle key={degrees} cx={0} cy={-4} r={2.8} transform={`rotate(${degrees})`} />
+      ))}
+      <circle cx={0} cy={0} r={1.8} fill={PAPER} />
+    </g>
+  );
+}
+
+type SkirtPictureProps = {
+  length: 'short' | 'long';
+  print: 'flower' | 'plain';
+};
+
+/** A skirt: short or long, with flowers printed on it or plain. */
+function SkirtPicture({ length, print }: SkirtPictureProps) {
+  const long = length === 'long';
+  const flowers = long
+    ? [
+        [50, 32],
+        [70, 36],
+        [58, 52],
+        [42, 60],
+        [77, 60],
+        [60, 74],
+        [36, 82],
+        [84, 82]
+      ]
+    : [
+        [50, 30],
+        [70, 30],
+        [41, 43],
+        [60, 43],
+        [79, 43]
+      ];
+
+  return (
+    <>
+      <rect x={42} y={10} width={36} height={8} />
+      {long && <path d="M42 18 L22 92 Q60 99 98 92 L78 18" />}
+      {!long && <path d="M42 18 L28 52 Q60 59 92 52 L78 18" />}
+      {print === 'flower' && flowers.map(([x, y]) => <Flower key={`${x}-${y}`} x={x} y={y} />)}
+    </>
+  );
+}
+
+const MAP_CORNERS = [
+  { corner: 1, y: 43 },
+  { corner: 2, y: 9 }
+] as const;
+const MAP_SIDES = [
+  { side: 'left', x: 14 },
+  { side: 'right', x: 82 }
+] as const;
+
+type MapPictureProps = {
+  corner: 1 | 2;
+  side: 'left' | 'right';
+};
+
+/**
+ * A street map seen from above: the arrow walks up from the bottom, past two crossings, and the
+ * building to reach is the black one.
+ */
+function MapPicture({ corner, side }: MapPictureProps) {
+  return (
+    <>
+      {[4, 38, 72].map((y) => (
+        <g key={y}>
+          <path d={`M4 ${y} H52 V${y + 22} H4`} />
+          <path d={`M116 ${y} H68 V${y + 22} H116`} />
+        </g>
+      ))}
+      {MAP_CORNERS.map((row) =>
+        MAP_SIDES.map((column) => (
+          <rect
+            key={`${row.corner}-${column.side}`}
+            x={column.x}
+            y={row.y}
+            width={24}
+            height={13}
+            fill={row.corner === corner && column.side === side ? 'currentColor' : 'none'}
+          />
+        ))
+      )}
+      <path d="M60 97 V80 M55 85 L60 79 L65 85" strokeWidth={2.4} />
+    </>
+  );
+}
+
+type DesksPictureProps = {
+  desks: 1 | 2;
+  chairs: 5 | 6;
+};
+
+/** Desks side by side seen from above, chairs along both long sides. */
+function DesksPicture({ desks, chairs }: DesksPictureProps) {
+  const columns = desks === 2 ? [27, 60, 93] : [42, 60, 78];
+  const spots = [22, 74].flatMap((y) => columns.map((x) => ({ x, y })));
+
+  return (
+    <>
+      {desks === 1 && <rect x={34} y={36} width={52} height={28} />}
+      {desks === 2 && (
+        <>
+          <rect x={8} y={36} width={52} height={28} />
+          <rect x={60} y={36} width={52} height={28} />
+        </>
+      )}
+      {spots.slice(0, chairs).map((spot) => (
+        <rect
+          key={`${spot.x}-${spot.y}`}
+          x={spot.x - 6}
+          y={spot.y - 6}
+          width={12}
+          height={12}
+          rx={3}
+        />
+      ))}
+    </>
+  );
+}
+
 type PersonProps = {
   x: number;
   /** Where the feet stand (or the seat, when seated). */
@@ -499,13 +673,123 @@ function HeavyBag() {
   );
 }
 
+/** よるです。いまから ねます: a child by the bed says something to a parent, the moon outside. */
+function GoodNight() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <rect x={216} y={18} width={64} height={52} />
+      <path d="M252 30 A14 14 0 1 0 262 54 A17 17 0 0 1 252 30 Z" />
+      <path d="M190 164 V104 M190 122 H300 V164 M190 146 H300" />
+      <rect x={196} y={110} width={30} height={12} rx={5} />
+      <path d="M232 122 Q236 112 248 112 H300 V122" />
+      <Person x={148} y={164} arms="M-11 -58 L-16 -32 M11 -58 L18 -34" />
+      <Person x={70} y={164} tall />
+      <SpeakerArrow x={148} y={77} />
+    </>
+  );
+}
+
+/** レストランで みせの ひとを よびます: a guest at a table puts a hand up, a waiter with a tray. */
+function CallWaiter() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <Person x={84} y={164} seated arms="M-11 -58 L-4 -40 L14 -44 M11 -58 L24 -76 L22 -94" />
+      <path d="M110 120 H184 M118 120 V164 M176 120 V164" />
+      <path d="M128 108 H168 V120 H128 Z M148 108 V120" />
+      <Person x={250} y={164} tall arms="M-11 -58 L-22 -44 L-34 -46 M11 -58 L15 -34" />
+      <line x1={196} y1={111} x2={228} y2={111} strokeWidth={2.6} />
+      <path d="M206 110 V98 H217 V110" />
+      <path d="M242 134 H258 V146 H242 Z" />
+      <SpeakerArrow x={84} y={77} />
+    </>
+  );
+}
+
+/** ともだちが びょうきで ねて います: a friend in bed with a wet towel, the visitor stands by. */
+function SickFriend() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <Person x={84} y={164} arms="M-11 -58 L-16 -32 M11 -58 L20 -38" />
+      <path d="M136 164 V92 M136 130 H296 V164 M296 130 V112" />
+      <rect x={140} y={116} width={40} height={14} rx={6} />
+      <circle cx={164} cy={106} r={12} fill={PAPER} />
+      <path d="M154 99 Q164 90 174 99 L172 103 Q164 97 156 103 Z" fill={PAPER} />
+      <path d="M159 107 H162 M167 107 H170 M162 113 Q165 111 168 113" strokeWidth={1.4} />
+      <path d="M180 130 Q178 110 196 108 H280 Q296 108 296 130" fill={PAPER} />
+      <path d="M194 108 Q190 118 192 130" />
+      <SpeakerArrow x={84} y={77} />
+    </>
+  );
+}
+
+/** こうえんで となりに すわりたいです: a stranger on a bench, a free place beside, a tree. */
+function AskSeat() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <path d="M273 164 V94 M283 164 V94" />
+      <circle cx={278} cy={66} r={30} fill={PAPER} />
+      <path d="M128 140 H252 M128 146 H252 M136 146 V164 M244 146 V164" />
+      <path d="M128 104 H252 V118 H128 Z M136 118 V140 M244 118 V140" />
+      <Person x={214} y={164} seated arms="M-11 -58 L-6 -40 L10 -38 M11 -58 L18 -40" />
+      <Person x={84} y={164} arms="M-11 -58 L-16 -32 M11 -58 L28 -40 L38 -36" />
+      <SpeakerArrow x={84} y={77} />
+    </>
+  );
+}
+
+/** しらない ひとに しゃしんを おねがいします: a traveller holds a camera out to a passer-by. */
+function AskPhoto() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <path d="M196 164 L252 60 L308 164 M234 94 L243 102 L252 93 L261 102 L270 94" />
+      <Person x={92} y={164} arms="M-11 -58 L-16 -32 M11 -58 L32 -48" />
+      <rect x={122} y={106} width={24} height={17} rx={2} fill={PAPER} />
+      <circle cx={134} cy={115} r={5} />
+      <path d="M129 106 L131 102 H137 L139 106" />
+      <Person x={184} y={164} tall />
+      <SpeakerArrow x={92} y={77} />
+    </>
+  );
+}
+
+/** ともだちが うちに あそびに きました: the host at the open door, a friend outside with a gift. */
+function WelcomeGuest() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <path d="M180 164 V48 L244 18 L308 48 V164" />
+      <rect x={192} y={66} width={44} height={98} />
+      <path d="M236 66 L254 76 V164" />
+      <circle cx={249} cy={124} r={2.5} fill="currentColor" />
+      <rect x={270} y={78} width={24} height={24} />
+      <line x1={282} y1={78} x2={282} y2={102} />
+      <Person x={152} y={164} arms="M-11 -58 L-16 -32 M11 -58 L28 -46" />
+      <Person x={72} y={164} arms="M-11 -58 L2 -42 M11 -58 L20 -42" />
+      <rect x={72} y={112} width={24} height={16} fill={PAPER} />
+      <path d="M84 112 V128 M72 120 H96" strokeWidth={1.2} />
+      <SpeakerArrow x={152} y={77} />
+    </>
+  );
+}
+
 const SCENES: Record<MockScene, () => ReactNode> = {
   greetTeacher: GreetTeacher,
   borrowPen: BorrowPen,
   comeHome: ComeHome,
   finishMeal: FinishMeal,
   shopSweater: ShopSweater,
-  heavyBag: HeavyBag
+  heavyBag: HeavyBag,
+  goodNight: GoodNight,
+  callWaiter: CallWaiter,
+  sickFriend: SickFriend,
+  askSeat: AskSeat,
+  askPhoto: AskPhoto,
+  welcomeGuest: WelcomeGuest
 };
 
 type MockPictureViewProps = {
@@ -530,6 +814,9 @@ export function MockPictureView({ picture, label }: MockPictureViewProps) {
         {picture.kind === 'bus' && <BusPicture number={picture.number} />}
         {picture.kind === 'place' && <PlacePicture place={picture.place} />}
         {picture.kind === 'calendar' && <CalendarPicture week={picture.week} day={picture.day} />}
+        {picture.kind === 'skirt' && <SkirtPicture length={picture.length} print={picture.print} />}
+        {picture.kind === 'map' && <MapPicture corner={picture.corner} side={picture.side} />}
+        {picture.kind === 'desks' && <DesksPicture desks={picture.desks} chairs={picture.chairs} />}
       </g>
     </Box>
   );
