@@ -401,7 +401,7 @@ export const n4Lesson46: Lesson = {
       },
       examples: [
         {
-          ja: '3{月|げつ}に {大|たい}{学|がく}を {卒|そつ}{業|ぎょう}した ばかりです。',
+          ja: '3{月|げつ}に {大|だい}{学|がく}を {卒|そつ}{業|ぎょう}した ばかりです。',
           meaning: {
             en: 'I just graduated from university in March.',
             vi: 'Tôi vừa mới tốt nghiệp đại học vào tháng 3.'

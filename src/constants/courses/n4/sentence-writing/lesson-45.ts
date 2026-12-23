@@ -77,7 +77,7 @@ export const n4Lesson45SentenceWriting: LessonSentenceWriting = {
             en: 'It is winter, yet today is warm.',
             vi: 'Đang mùa đông vậy mà hôm nay ấm.'
           },
-          ja: '{冬|ふゆ}なのに、{今|きょ}{日|う}は {暖|あたた}かいです。'
+          ja: '{冬|ふゆ}なのに、{今日|きょう}は {暖|あたた}かいです。'
         },
         {
           prompt: {

@@ -274,6 +274,10 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       ja: 'アメリカから きました。'
     },
     {
+      prompt: { en: 'Where are you from?', vi: 'Bạn đến từ đâu?' },
+      ja: 'どこから きましたか。'
+    },
+    {
       prompt: { en: 'This is Alex.', vi: 'Đây là anh Alex.' },
       ja: 'こちらは アレックスさんです。'
     }

@@ -14,6 +14,7 @@ import {
   parseFlashcardsListTabParam,
   FLASHCARDS_RETURN_TAB_QUERY
 } from '@/app/[locale]/flashcards/_components/flashcards-list-tab.ts';
+import { isOldCardId } from '@/constants/flashcards/card-ids.ts';
 import { adjacentDefaultCollections } from '@/constants/flashcards/default-collection-groups.ts';
 import { studyFlashcards, type ResolvableFlashcard } from '@/constants/flashcards/catalog.ts';
 import {
@@ -71,7 +72,6 @@ function CollectionStudy({ collectionId }: CollectionStudyProps) {
   const searchParams = useSearchParams();
   const listTab =
     parseFlashcardsListTabParam(searchParams.get(FLASHCARDS_RETURN_TAB_QUERY)) ?? 'mine';
-  const ready = useClientReady();
   const { collections } = useFlashcardCollections();
   const { resolveCards } = useFlashcardDefaults();
   const [front, setFront] = usePersistentState<FlashcardFront>(
@@ -80,6 +80,9 @@ function CollectionStudy({ collectionId }: CollectionStudyProps) {
     sanitizeCollectionFront
   );
   const collection = collections.find((item) => item.id === collectionId) ?? null;
+  // Cards under old ids show once `CardIdMigration` has moved them.
+  const moving = collection?.cards.some((card) => isOldCardId(card.id)) ?? false;
+  const ready = useClientReady() && !moving;
   const cards = useMemo(
     () => (collection ? studyFlashcards(collection.cards, resolveCards) : []),
     [collection, resolveCards]
@@ -96,7 +99,7 @@ function CollectionStudy({ collectionId }: CollectionStudyProps) {
           title={collection?.name ?? ''}
           items={[{ label: t('flashcards.title'), to: flashcardsListPath(listTab) }]}
         />
-        {collection && cards.length === 0 && (
+        {collection && cards.length === 0 && !moving && (
           <Typography variant="body1" color="text.secondary">
             {t('flashcards.studyEmpty')}
           </Typography>

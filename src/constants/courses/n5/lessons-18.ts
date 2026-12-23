@@ -17,30 +17,36 @@ export const n5Lesson18: Lesson = {
     {
       word: 'できます',
       partOfSpeech: 'verb',
-      meaning: { en: 'can do, to be able to', vi: 'có thể, làm được' }
+      meaning: {
+        en: 'can, to be able to (日本語が～: can speak Japanese)',
+        vi: 'có thể, biết (làm gì) (日本語が～: biết tiếng Nhật)'
+      }
     },
     {
       word: '{洗|あら}います',
       partOfSpeech: 'verb',
-      meaning: { en: 'to wash', vi: 'rửa' }
+      meaning: { en: 'to wash (手を～: wash hands)', vi: 'rửa, giặt (手を～: rửa tay)' }
     },
     {
       word: '{弾|ひ}きます',
       partOfSpeech: 'verb',
       meaning: {
-        en: 'to play a musical instrument (e.g. piano)',
-        vi: 'chơi nhạc cụ (như đàn piano)'
+        en: 'to play (piano, guitar) (ピアノを～: play the piano)',
+        vi: 'chơi, đánh (đàn) (ピアノを～: chơi đàn piano)'
       }
     },
     {
       word: '{歌|うた}います',
       partOfSpeech: 'verb',
-      meaning: { en: 'to sing', vi: 'hát' }
+      meaning: { en: 'to sing (歌を～: sing a song)', vi: 'hát (歌を～: hát một bài hát)' }
     },
     {
       word: '{集|あつ}めます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to collect, to gather', vi: 'sưu tầm, thu thập' }
+      meaning: {
+        en: 'to collect, to gather (切手を～: collect stamps)',
+        vi: 'sưu tầm, thu thập (切手を～: sưu tầm tem)'
+      }
     },
     {
       word: '{捨|す}てます',
@@ -50,7 +56,10 @@ export const n5Lesson18: Lesson = {
     {
       word: '{換|か}えます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to exchange (money), to change', vi: 'đổi (tiền), trao đổi' }
+      meaning: {
+        en: 'to exchange (money), to change (円に～: change into yen)',
+        vi: 'đổi (tiền) (円に～: đổi sang yên)'
+      }
     },
     {
       word: '{運|うん}{転|てん}します',
@@ -60,7 +69,10 @@ export const n5Lesson18: Lesson = {
     {
       word: '{予|よ}{約|やく}します',
       partOfSpeech: 'verb',
-      meaning: { en: 'to reserve, to book', vi: 'đặt chỗ, đặt trước' }
+      meaning: {
+        en: 'to reserve, to book (ホテルを～: book a hotel)',
+        vi: 'đặt trước (ホテルを～: đặt khách sạn)'
+      }
     },
     {
       word: 'ピアノ',
@@ -70,7 +82,7 @@ export const n5Lesson18: Lesson = {
     {
       word: '～メートル',
       partOfSpeech: 'suffix',
-      meaning: { en: 'meter (unit of length)', vi: 'mét (đơn vị đo)' }
+      meaning: { en: '~ meters (100メートル: 100 meters)', vi: '~ mét (100メートル: 100 mét)' }
     },
     {
       word: '{現|げん}{金|きん}',
@@ -124,14 +136,30 @@ export const n5Lesson18: Lesson = {
       word: 'インターネット',
       partOfSpeech: 'noun',
       meaning: { en: 'Internet', vi: 'In-tơ-nét, Internet' }
-    }
-  ],
-  phrases: [
+    },
     {
       word: '{特|とく}に',
       partOfSpeech: 'adverb',
       meaning: { en: 'especially', vi: 'đặc biệt là' }
     },
+    {
+      word: 'なかなか',
+      partOfSpeech: 'adverb',
+      meaning: {
+        en: 'not easily (with a negative verb)',
+        vi: 'khó mà, mãi mà không (đi với động từ phủ định)'
+      }
+    },
+    {
+      word: 'ぜひ',
+      partOfSpeech: 'adverb',
+      meaning: {
+        en: 'by all means, definitely (with a wish, a request or an invitation)',
+        vi: 'nhất định (dùng khi muốn, nhờ hoặc mời)'
+      }
+    }
+  ],
+  phrases: [
     {
       word: 'へえ',
       partOfSpeech: 'interjection',
@@ -146,22 +174,9 @@ export const n5Lesson18: Lesson = {
       meaning: { en: 'That is interesting, is it not?', vi: 'Hay thật nhỉ.' }
     },
     {
-      word: 'なかなか',
-      partOfSpeech: 'adverb',
-      meaning: {
-        en: 'not easily, not as expected (with negative)',
-        vi: 'khó mà, mãi mà (dùng với thể phủ định)'
-      }
-    },
-    {
       word: '{本|ほん}{当|とう}ですか。',
       partOfSpeech: 'expression',
       meaning: { en: 'Really?', vi: 'Thật không ạ?' }
-    },
-    {
-      word: 'ぜひ',
-      partOfSpeech: 'adverb',
-      meaning: { en: 'by all means, definitely', vi: 'nhất định' }
     }
   ],
   conversation: [
@@ -196,15 +211,15 @@ export const n5Lesson18: Lesson = {
           ja: '{動|どう}{物|ぶつ}の {写|しゃ}{真|しん}です。{特|とく}に {馬|うま}が {好|す}きです。',
           meaning: {
             en: 'Photos of animals. I especially like horses.',
-            vi: 'Ảnh động vật. Đặc biệt tôi rất thích ngựa.'
+            vi: 'Ảnh động vật. Tôi đặc biệt thích ngựa.'
           }
         },
         {
           speakerId: 'yamada',
-          ja: 'へえ、それは {面|おも}{白|しろ}いですね。{日|に}{本|ほん}に {来|き}てから {馬|うま}の {写|しゃ}{真|しん}を {撮|と}りましたか。',
+          ja: 'へえ、それは {面|おも}{白|しろ}いですね。{日|に}{本|ほん}で もう {馬|うま}の {写|しゃ}{真|しん}を {撮|と}りましたか。',
           meaning: {
-            en: 'Oh, that is interesting. Since you came to Japan, have you taken photos of horses?',
-            vi: 'Thế à. Thú vị nhỉ. Từ khi anh đến Nhật, anh đã chụp ảnh ngựa chưa?'
+            en: 'Oh, that is interesting. Have you taken photos of horses in Japan yet?',
+            vi: 'Thế á! Hay thật nhỉ. Ở Nhật anh đã chụp ảnh ngựa chưa?'
           }
         },
         {
@@ -212,7 +227,7 @@ export const n5Lesson18: Lesson = {
           ja: 'いいえ、まだです。{日|に}{本|ほん}では なかなか {馬|うま}を {見|み}る ことが できません。',
           meaning: {
             en: 'No, not yet. In Japan it is hard to find chances to see horses.',
-            vi: 'Chưa ạ. Ở Nhật khó mà có cơ hội để xem ngựa.'
+            vi: 'Chưa ạ. Ở Nhật khó mà thấy được ngựa.'
           }
         },
         {
@@ -228,7 +243,7 @@ export const n5Lesson18: Lesson = {
           ja: '{本|ほん}{当|とう}ですか。じゃ、{夏|なつ}{休|やす}みに ぜひ {行|い}きたいです。',
           meaning: {
             en: 'Really? Then I definitely want to go during summer vacation.',
-            vi: 'Thật không ạ? Thế thì nghỉ hè nhất định tôi phải đi.'
+            vi: 'Thật không ạ? Vậy nghỉ hè này tôi rất muốn đi.'
           }
         }
       ]
@@ -244,30 +259,27 @@ export const n5Lesson18: Lesson = {
         {
           speakerId: 'lin',
           ja: 'ミラーさんは {運|うん}{転|てん}が できますか。',
-          meaning: { en: 'Mr. Miller, can you drive?', vi: 'Anh Miller biết lái xe không?' }
+          meaning: { en: 'Can you drive, Mr. Miller?', vi: 'Anh Miller biết lái xe không?' }
         },
         {
           speakerId: 'miller',
-          ja: 'はい、できます。でも {日|に}{本|ほん}では まだ {運|うん}{転|てん}した ことが ありません。',
+          ja: 'はい、できます。アメリカで よく {運|うん}{転|てん}しました。でも、{日|に}{本|ほん}では {運|うん}{転|てん}しません。{車|くるま}が ありませんから。',
           meaning: {
-            en: 'Yes, I can. But I have never driven in Japan yet.',
-            vi: 'Có, tôi biết lái. Nhưng ở Nhật tôi chưa từng lái xe.'
+            en: 'Yes, I can. I often drove in America. But I do not drive in Japan, because I do not have a car.',
+            vi: 'Có, tôi biết lái. Ở Mỹ tôi hay lái. Nhưng ở Nhật tôi không lái, vì tôi không có xe.'
           }
         },
         {
           speakerId: 'lin',
-          ja: '{日|に}{本|ほん}に {来|く}る {前|まえ}に {免|めん}{許|きょ}を {取|と}りましたか。',
-          meaning: {
-            en: 'Did you get a license before coming to Japan?',
-            vi: 'Trước khi đến Nhật anh đã lấy bằng lái chưa?'
-          }
+          ja: '{車|くるま}を {借|か}りる ことが できますよ。',
+          meaning: { en: 'You can rent a car, you know.', vi: 'Có thể thuê xe đấy.' }
         },
         {
           speakerId: 'miller',
-          ja: 'いいえ、{国|くに}で {取|と}りました。{日|に}{本|ほん}の {免|めん}{許|きょ}に {換|か}えたいです。',
+          ja: '{本|ほん}{当|とう}ですか。じゃ、{週|しゅう}{末|まつ}に {車|くるま}を {借|か}りて、{海|うみ}へ {行|い}きたいです。',
           meaning: {
-            en: 'No, I got it in my country. I want to exchange it for a Japanese license.',
-            vi: 'Không, tôi lấy ở nước tôi. Tôi muốn đổi sang bằng Nhật.'
+            en: 'Really? Then I want to rent a car this weekend and go to the sea.',
+            vi: 'Thật không? Vậy cuối tuần tôi muốn thuê xe đi biển.'
           }
         }
       ]
@@ -290,7 +302,7 @@ export const n5Lesson18: Lesson = {
           ja: '{音|おん}{楽|がく}を {聞|き}く ことです。ピアノも {少|すこ}し {弾|ひ}く ことが できます。',
           meaning: {
             en: 'Listening to music. I can also play the piano a little.',
-            vi: 'Nghe nhạc. Tôi cũng chơi piano được một chút.'
+            vi: 'Là nghe nhạc. Tôi cũng chơi được piano một chút.'
           }
         },
         {
@@ -303,10 +315,10 @@ export const n5Lesson18: Lesson = {
         },
         {
           speakerId: 'sato',
-          ja: '{日|にっ}{記|き}を {書|か}きます。{今|きょ}{日|う}の ことを {書|か}いて から {寝|ね}ます。',
+          ja: 'いつも {日|にっ}{記|き}を {書|か}きます。{日|にっ}{記|き}を {書|か}いてから、{寝|ね}ます。',
           meaning: {
-            en: 'I write in my diary. I go to sleep after writing about today.',
-            vi: 'Tôi viết nhật ký. Viết xong việc hôm nay rồi mới ngủ.'
+            en: 'I always write in my diary. I go to bed after writing it.',
+            vi: 'Tôi luôn viết nhật ký. Viết nhật ký xong tôi mới ngủ.'
           }
         }
       ]
@@ -342,7 +354,7 @@ export const n5Lesson18: Lesson = {
           distractors: ['{行|い}きる', '{行|い}る', '{行|い}つ'],
           meaning: {
             en: "I'm going to Kyoto tomorrow. (casual)",
-            vi: 'Ngày mai tôi đi đến Kyoto. (nói thân mật)'
+            vi: 'Ngày mai tôi đi Kyoto. (nói thân mật)'
           }
         },
         {
@@ -359,8 +371,8 @@ export const n5Lesson18: Lesson = {
       highlights: ['dictionary form'],
       title: { en: 'Dictionary form (plain form)', vi: 'Thể nguyên dạng' },
       explanation: {
-        en: 'The dictionary form is the plain non-past form of a verb, the form you look up in a dictionary. Friends and family use it in casual speech; this lesson builds ことが できます, {趣|しゅ}{味|み}は 〜ことです and まえに on it.',
-        vi: 'Thể nguyên dạng là dạng thân mật không quá khứ của động từ, cũng là dạng tra trong từ điển. Bạn bè, người nhà dùng thể này khi nói chuyện thân mật. Bài này ghép nó vào các mẫu ことが できます, {趣|しゅ}{味|み}は 〜ことです và まえに.'
+        en: 'The dictionary form is the form you look up in a dictionary. In casual talk with friends and family it replaces ます. In this lesson it joins the patterns ことが できます, {趣|しゅ}{味|み}は 〜ことです and まえに.',
+        vi: 'Thể nguyên dạng là dạng dùng để tra từ điển. Khi nói thân mật với bạn bè, người nhà thì dùng thể này thay cho ます. Bài này ghép nó vào các mẫu ことが できます, {趣|しゅ}{味|み}は 〜ことです và まえに.'
       },
 
       link: {
@@ -378,14 +390,14 @@ export const n5Lesson18: Lesson = {
         {
           ja: '{毎|まい}{朝|あさ} {新|しん}{聞|ぶん}を {読|よ}む。',
           meaning: {
-            en: 'Read the newspaper every morning. (plain)',
-            vi: 'Mỗi sáng đọc báo. (thân mật)'
+            en: 'I read the newspaper every morning. (casual)',
+            vi: 'Mỗi sáng tôi đọc báo. (nói thân mật)'
           }
         }
       ]
     },
     {
-      pattern: 'N / V-{こと|こと} が できます',
+      pattern: 'N が できます / V-ことが できます',
       flashcardSentences: [
         {
           ja: '{私|わたし}は ピアノを {弾|ひ}く ことが できます。',
@@ -406,14 +418,14 @@ export const n5Lesson18: Lesson = {
           answer: 'こと',
           after: 'が できます。',
           distractors: ['の', 'もの', 'が'],
-          meaning: { en: 'Mr. Miller can read kanji.', vi: 'Anh Miller có thể đọc chữ Hán.' }
+          meaning: { en: 'Mr. Miller can read kanji.', vi: 'Anh Miller đọc được chữ Hán.' }
         },
         {
           before: 'カードで ',
           answer: '{払|はら}う',
           after: ' ことが できますか。',
           distractors: ['{払|はら}い', '{払|はら}って', '{払|はら}わ'],
-          meaning: { en: 'Can I pay by card?', vi: 'Có thể trả bằng thẻ không?' }
+          meaning: { en: 'Can I pay by card?', vi: 'Tôi trả bằng thẻ được không?' }
         },
         {
           before: '{運|うん}{転|てん}',
@@ -429,39 +441,42 @@ export const n5Lesson18: Lesson = {
         vi: 'Nói khả năng (〜ことができます)'
       },
       explanation: {
-        en: 'N が できます expresses ability with a noun of action or skill ({運|うん}{転|てん}, {日|に}{本|ほん}{語|ご}, ピアノ). For verbs, use dictionary form + こと. The particle が marks what you can do.',
-        vi: 'N が できます diễn tả khả năng với danh từ hành động hoặc kỹ năng ({運|うん}{転|てん}, {日|に}{本|ほん}{語|ご}, ピアノ). Với động từ: thể nguyên dạng + こと. Trợ từ が đánh dấu việc có thể làm.'
+        en: 'できます means knowing how to do something, or being able to because the situation allows it.\n- Noun (a language, sport, skill): N が できます. For noun + します verbs, drop します to get the noun: {運|うん}{転|てん}します → {運|うん}{転|てん}が できます.\n- Verb: dictionary form + ことが できます. こと turns the verb into a noun ({読|よ}む こと: reading), because が must follow a noun. The object keeps を ({漢|かん}{字|じ}を {読|よ}む ことが できます).',
+        vi: 'できます nghĩa là biết làm, hoặc làm được vì hoàn cảnh cho phép.\n- Danh từ (ngôn ngữ, môn thể thao, kỹ năng): N が できます. Động từ dạng danh từ + します thì bỏ します là ra danh từ: {運|うん}{転|てん}します → {運|うん}{転|てん}が できます.\n- Động từ: thể nguyên dạng + ことが できます. こと nghĩa là "việc", đặt sau động từ để biến nó thành danh từ ({読|よ}む こと: việc đọc), vì が phải đứng sau danh từ. Tân ngữ của động từ vẫn giữ を ({漢|かん}{字|じ}を {読|よ}む ことが できます).'
       },
 
       examples: [
         {
           ja: 'ミラーさんは {漢|かん}{字|じ}を {読|よ}む ことが できます。',
-          meaning: { en: 'Mr. Miller can read kanji.', vi: 'Anh Miller có thể đọc chữ Hán.' }
+          meaning: { en: 'Mr. Miller can read kanji.', vi: 'Anh Miller đọc được chữ Hán.' }
         },
         {
           ja: '{雪|ゆき}が たくさん {降|ふ}りましたから、ことしは スキーが できます。',
           meaning: {
             en: 'It snowed a lot, so we can ski this year.',
-            vi: 'Vì tuyết rơi nhiều nên năm nay có thể trượt tuyết.'
+            vi: 'Tuyết rơi nhiều nên năm nay trượt tuyết được.'
           }
         }
       ],
       answers: {
         examples: [
           {
-            ja: '{運|うん}{転|てん}が できますか。',
-            meaning: { en: 'Can you drive?', vi: 'Anh/Chị biết lái xe không?' },
+            ja: '{泳|およ}ぐ ことが できますか。',
+            meaning: { en: 'Can you swim?', vi: 'Anh/Chị có biết bơi không?' },
 
             dialogueGroup: 'qa-18-2-1'
           },
           {
-            ja: 'はい、できます。',
-            meaning: { en: 'Yes, I can.', vi: 'Có, tôi biết lái.' },
+            ja: 'はい、100メートルぐらい {泳|およ}ぐ ことが できます。',
+            meaning: {
+              en: 'Yes, I can swim about 100 meters.',
+              vi: 'Có, tôi bơi được khoảng 100 mét.'
+            },
             dialogueGroup: 'qa-18-2-1'
           },
           {
             ja: 'カードで {払|はら}う ことが できますか。',
-            meaning: { en: 'Can I pay by card?', vi: 'Tôi có thể trả bằng thẻ được không?' },
+            meaning: { en: 'Can I pay by card?', vi: 'Tôi trả bằng thẻ được không?' },
 
             dialogueGroup: 'qa-18-2-2'
           },
@@ -469,7 +484,7 @@ export const n5Lesson18: Lesson = {
             ja: 'すみません。{現|げん}{金|きん}で {払|はら}って ください。',
             meaning: {
               en: 'Sorry. Please pay in cash.',
-              vi: 'Xin lỗi, xin anh/chị hãy trả bằng tiền mặt.'
+              vi: 'Xin lỗi, anh/chị vui lòng trả bằng tiền mặt.'
             },
 
             dialogueGroup: 'qa-18-2-2'
@@ -519,8 +534,8 @@ export const n5Lesson18: Lesson = {
       highlights: ['私', '趣味', 'は', 'です', 'か'],
       title: { en: 'Talking about hobbies', vi: 'Nói về sở thích' },
       explanation: {
-        en: '{私|わたし}の {趣|しゅ}{味|み}は N です states a hobby with a noun ({音|おん}{楽|がく}). Use dictionary form + こと for a specific activity.',
-        vi: '{私|わたし}の {趣|しゅ}{味|み}は N です nói sở thích bằng danh từ ({音|おん}{楽|がく}). Dùng thể nguyên dạng + こと để nói cụ thể hơn.'
+        en: '{私|わたし}の {趣|しゅ}{味|み}は N です states a hobby with a noun ({音|おん}{楽|がく}). For a specific activity use dictionary form + こと ({音|おん}{楽|がく}を {聞|き}く こと: listening to music), because a verb cannot come right before です. こと turns it into a noun.',
+        vi: '{私|わたし}の {趣|しゅ}{味|み}は N です nói sở thích bằng danh từ ({音|おん}{楽|がく}). Nói cụ thể hơn thì dùng thể nguyên dạng + こと ({音|おん}{楽|がく}を {聞|き}く こと: việc nghe nhạc), vì động từ không đứng ngay trước です được, phải thêm こと để thành danh từ.'
       },
 
       examples: [
@@ -577,7 +592,7 @@ export const n5Lesson18: Lesson = {
       ],
       clozes: [
         {
-          before: '{日|に}{本|ほん}に ',
+          before: '{日|に}{本|ほん}へ ',
           answer: '{来|く}る',
           after: ' {前|まえ}に、{日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}しました。',
           distractors: ['{来|き}ます', '{来|き}て', '{来|こ}ない'],
@@ -604,13 +619,13 @@ export const n5Lesson18: Lesson = {
       highlights: ['まえに'],
       title: { en: 'Before doing something (〜まえに)', vi: 'Trước khi (〜まえに)' },
       explanation: {
-        en: 'A まえに、B: B happens first, then A. {寝|ね}る まえに、{本|ほん}を {読|よ}みます means I read first, then go to bed. The A verb is always in dictionary form, even for past events; the tense goes on the last verb of the sentence ({勉|べん}{強|きょう}しました). After an action noun add の ({食|しょく}{事|じ}の まえに: before a meal). After an amount of time drop の, and it means "ago" (1{時|じ}{間|かん} まえに: one hour ago).',
-        vi: 'A まえに、B: việc B làm trước, việc A làm sau. {寝|ね}る まえに、{本|ほん}を {読|よ}みます nghĩa là đọc sách trước, rồi mới đi ngủ. Động từ ở vế A luôn ở thể nguyên dạng, kể cả khi chuyện đã xảy ra. Thì quá khứ hay hiện tại nằm ở động từ cuối câu ({勉|べん}{強|きょう}しました). Sau danh từ chỉ hoạt động thì thêm の ({食|しょく}{事|じ}の まえに: trước bữa ăn). Sau một khoảng thời gian thì không dùng の, và nghĩa là "cách đây" (1{時|じ}{間|かん} まえに: cách đây 1 tiếng).'
+        en: 'A まえに、B: B happens first, A happens after. The tense is on the verb at the end of the sentence.\n- Verb: dictionary form, even for the past ({日|に}{本|ほん}へ {来|く}る まえに、{勉|べん}{強|きょう}しました).\n- Noun: add の ({食|しょく}{事|じ}の まえに: before a meal).\n- Length of time: no の, and it means "ago" (1{時|じ}{間|かん} まえに: an hour ago).',
+        vi: 'A まえに、B: việc B làm trước, việc A làm sau. Thì nằm ở động từ cuối câu.\n- Động từ: thể nguyên dạng, kể cả khi nói chuyện đã qua ({日|に}{本|ほん}へ {来|く}る まえに、{勉|べん}{強|きょう}しました).\n- Danh từ: thêm の ({食|しょく}{事|じ}の まえに: trước bữa ăn).\n- Khoảng thời gian: không thêm の, nghĩa là "cách đây" (1{時|じ}{間|かん} まえに: cách đây 1 tiếng).'
       },
 
       examples: [
         {
-          ja: '{日|に}{本|ほん}に {来|く}る {前|まえ}に、{日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}しました。',
+          ja: '{日|に}{本|ほん}へ {来|く}る {前|まえ}に、{日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}しました。',
           meaning: {
             en: 'Before coming to Japan, I studied Japanese.',
             vi: 'Trước khi đến Nhật tôi đã học tiếng Nhật.'
@@ -631,7 +646,7 @@ export const n5Lesson18: Lesson = {
           ja: '{田|た}{中|なか}さんは 1{時|じ}{間|かん} {前|まえ}に {出|で}かけました。',
           meaning: {
             en: 'Mr. Tanaka went out one hour ago.',
-            vi: 'Anh Tanaka đã đi ra ngoài cách đây 1 tiếng.'
+            vi: 'Anh Tanaka đã ra ngoài cách đây 1 tiếng.'
           }
         }
       ]
@@ -656,13 +671,13 @@ export const n5Lesson18: Lesson = {
           }
         },
         {
-          before: '{忙|いそが}しくて、なかなか {映|えい}{画|が}を {見|み}に {行|い}け',
+          before: '{忙|いそが}しいですから、なかなか {日|にっ}{記|き}を {書|か}く ことが でき',
           answer: 'ません',
           after: '。',
           distractors: ['ます', 'ました', 'ましょう'],
           meaning: {
-            en: "I'm so busy I can hardly ever go to the movies.",
-            vi: 'Bận quá nên mãi mà không đi xem phim được.'
+            en: "I'm busy, so I can hardly ever write in my diary.",
+            vi: 'Vì bận nên tôi khó mà viết nhật ký được.'
           }
         },
         {
@@ -676,23 +691,20 @@ export const n5Lesson18: Lesson = {
       highlights: ['なかなか'],
       title: { en: 'Not easily (なかなか)', vi: 'Khó mà (なかなか)' },
       explanation: {
-        en: 'なかなか with a negative verb means something does not happen easily or as expected. Often used with 〜では to set the place or situation.',
-        vi: 'なかなか kèm động từ phủ định nghĩa việc khó xảy ra hoặc không như mong đợi. Thường dùng với 〜では để nói địa điểm hoặc hoàn cảnh.'
+        en: 'なかなか goes with a negative verb: something is hard to do, or does not happen although you are waiting for it.',
+        vi: 'なかなか đi với động từ phủ định: việc khó làm được, hoặc chờ mãi mà không xảy ra.'
       },
       examples: [
         {
           ja: '{日|に}{本|ほん}では なかなか {馬|うま}を {見|み}る ことが できません。',
           meaning: {
             en: 'In Japan it is hard to find chances to see horses.',
-            vi: 'Ở Nhật khó mà có cơ hội để thấy ngựa.'
+            vi: 'Ở Nhật khó mà thấy được ngựa.'
           }
         },
         {
-          ja: '{忙|いそが}しくて、なかなか {映|えい}{画|が}を {見|み}に {行|い}けません。',
-          meaning: {
-            en: 'I am busy, so I can hardly go to see movies.',
-            vi: 'Bận nên khó mà đi xem phim.'
-          }
+          ja: 'バスが なかなか {来|き}ません。',
+          meaning: { en: "The bus just won't come.", vi: 'Xe buýt mãi mà không đến.' }
         }
       ]
     },
@@ -713,10 +725,7 @@ export const n5Lesson18: Lesson = {
           answer: 'ぜひ',
           after: ' {北|ほっ}{海|かい}{道|どう}へ {行|い}きたいです。',
           distractors: ['なかなか', 'あまり', '{全|ぜん}{然|ぜん}'],
-          meaning: {
-            en: 'I really want to go to Hokkaido.',
-            vi: 'Tôi nhất định muốn đi đến Hokkaido.'
-          }
+          meaning: { en: 'I really want to go to Hokkaido.', vi: 'Tôi rất muốn đi Hokkaido.' }
         },
         {
           before: '',
@@ -743,16 +752,13 @@ export const n5Lesson18: Lesson = {
       highlights: ['ぜひ'],
       title: { en: 'By all means (ぜひ)', vi: 'Nhất định (ぜひ)' },
       explanation: {
-        en: 'ぜひ adds strong emphasis to a wish (〜たい) or to a request or invitation (〜てください), like "by all means". Do not use it with a negative or to guess what will happen.',
-        vi: 'ぜひ nhấn mạnh khi nói mong muốn (〜たい) hoặc khi nhờ, khi mời (〜てください), giống "nhất định", "rất mong". Không dùng ぜひ trong câu phủ định hay câu đoán chuyện sẽ xảy ra.'
+        en: 'ぜひ makes a wish (〜たいです), a request or an invitation (〜て ください) stronger. It is not used in negative sentences.',
+        vi: 'ぜひ làm mạnh thêm điều mình muốn (〜たいです), lời nhờ hoặc lời mời (〜て ください). Không dùng ぜひ trong câu phủ định.'
       },
       examples: [
         {
           ja: 'ぜひ {北|ほっ}{海|かい}{道|どう}へ {行|い}きたいです。',
-          meaning: {
-            en: 'I definitely want to go to Hokkaido.',
-            vi: 'Tôi rất muốn đi đến Hokkaido.'
-          }
+          meaning: { en: 'I definitely want to go to Hokkaido.', vi: 'Tôi rất muốn đi Hokkaido.' }
         },
         {
           ja: 'ぜひ {遊|あそ}びに {来|き}て ください。',
@@ -767,29 +773,35 @@ export const n5Lesson18: Lesson = {
   reading: [
     {
       id: 'reading-lesson18-hobby',
-      title: { en: 'Weekend hobbies', vi: 'Sở thích cuối tuần' },
-      titleJa: '{週|しゅう}{末|まつ}の {趣|しゅ}{味|み}',
-
+      title: { en: "Mr. Santos's hobby", vi: 'Sở thích của anh Santos' },
+      titleJa: 'サントスさんの {趣|しゅ}{味|み}',
       lines: [
         {
-          ja: 'サントスさんの {趣|しゅ}{味|み}は {写|しゃ}{真|しん}です。{動|どう}{物|ぶつ}の {写|しゃ}{真|しん}を よく {撮|と}ります。',
+          ja: 'サントスさんの {趣|しゅ}{味|み}は {写|しゃ}{真|しん}を {撮|と}る ことです。',
           meaning: {
-            en: "Mr. Santos's hobby is photography. He often takes photos of animals.",
-            vi: 'Sở thích của anh Santos là chụp ảnh. Anh ấy hay chụp ảnh động vật.'
+            en: "Mr. Santos's hobby is taking photos.",
+            vi: 'Sở thích của anh Santos là chụp ảnh.'
           }
         },
         {
-          ja: '{特|とく}に {馬|うま}が {好|す}きです。でも {日|に}{本|ほん}では なかなか {馬|うま}を {見|み}る ことが できません。',
+          ja: '{動|どう}{物|ぶつ}の {写|しゃ}{真|しん}を よく {撮|と}ります。{特|とく}に {馬|うま}が {好|す}きです。',
           meaning: {
-            en: 'He especially likes horses. But in Japan he can hardly see horses.',
-            vi: 'Anh ấy đặc biệt thích ngựa. Nhưng ở Nhật khó mà thấy ngựa.'
+            en: 'He often takes photos of animals. He especially likes horses.',
+            vi: 'Anh ấy hay chụp ảnh động vật. Anh ấy đặc biệt thích ngựa.'
           }
         },
         {
-          ja: '{夏|なつ}{休|やす}みに ぜひ {北|ほっ}{海|かい}{道|どう}へ {行|い}きたいと {思|おも}っています。',
+          ja: 'でも、{日|に}{本|ほん}では なかなか {馬|うま}を {見|み}る ことが できません。',
           meaning: {
-            en: 'He definitely wants to go to Hokkaido during summer vacation.',
-            vi: 'Anh ấy nhất định muốn đi đến Hokkaido vào kỳ nghỉ hè.'
+            en: 'But it is hard to see horses in Japan.',
+            vi: 'Nhưng ở Nhật khó mà thấy được ngựa.'
+          }
+        },
+        {
+          ja: '{夏|なつ}{休|やす}みに {北|ほっ}{海|かい}{道|どう}へ {行|い}って、{馬|うま}の {写|しゃ}{真|しん}を {撮|と}ります。',
+          meaning: {
+            en: 'In the summer break he will go to Hokkaido and take photos of horses.',
+            vi: 'Nghỉ hè anh ấy sẽ đi Hokkaido chụp ảnh ngựa.'
           }
         }
       ],
@@ -798,27 +810,22 @@ export const n5Lesson18: Lesson = {
           id: 'q1',
           question: { en: "What is Mr. Santos's hobby?", vi: 'Sở thích của anh Santos là gì?' },
           ja: 'サントスさんの {趣|しゅ}{味|み}は {何|なん}ですか。',
-
           choices: [
             {
               id: 'a',
-              label: { en: 'Photography', vi: 'Chụp ảnh' },
-              ja: '{写|しゃ}{真|しん}'
+              label: { en: 'Taking photos', vi: 'Chụp ảnh' },
+              ja: '{写|しゃ}{真|しん}を {撮|と}る こと'
             },
             {
               id: 'b',
               label: { en: 'Driving', vi: 'Lái xe' },
-              ja: '{運|うん}{転|てん}'
+              ja: '{車|くるま}を {運|うん}{転|てん}する こと'
             },
-            {
-              id: 'c',
-              label: { en: 'Singing', vi: 'Hát' },
-              ja: '{歌|うた}'
-            },
+            { id: 'c', label: { en: 'Singing', vi: 'Hát' }, ja: '{歌|うた}を {歌|うた}う こと' },
             {
               id: 'd',
-              label: { en: 'Collecting coins', vi: 'Sưu tầm tiền xu' },
-              ja: 'コイン{集|あつ}め'
+              label: { en: 'Collecting stamps', vi: 'Sưu tầm tem' },
+              ja: '{切|きっ}{手|て}を {集|あつ}める こと'
             }
           ],
           correctId: 'a'
@@ -826,61 +833,31 @@ export const n5Lesson18: Lesson = {
         {
           id: 'q2',
           question: {
-            en: 'What animal does he especially like?',
-            vi: 'Anh ấy đặc biệt thích con gì?'
+            en: 'Which animal does he especially like?',
+            vi: 'Anh ấy đặc biệt thích con vật nào?'
           },
           ja: '{特|とく}に どの {動|どう}{物|ぶつ}が {好|す}きですか。',
-
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Horses', vi: 'Ngựa' },
-              ja: '{馬|うま}'
-            },
-            {
-              id: 'b',
-              label: { en: 'Cats', vi: 'Mèo' },
-              ja: '{猫|ねこ}'
-            },
-            {
-              id: 'c',
-              label: { en: 'Birds', vi: 'Chim' },
-              ja: '{鳥|とり}'
-            },
-            {
-              id: 'd',
-              label: { en: 'Fish', vi: 'Cá' },
-              ja: '{魚|さかな}'
-            }
+            { id: 'a', label: { en: 'Horses', vi: 'Ngựa' }, ja: '{馬|うま}' },
+            { id: 'b', label: { en: 'Cats', vi: 'Mèo' }, ja: '{猫|ねこ}' },
+            { id: 'c', label: { en: 'Dogs', vi: 'Chó' }, ja: '{犬|いぬ}' },
+            { id: 'd', label: { en: 'Elephants', vi: 'Voi' }, ja: '{象|ぞう}' }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: { en: 'Where does he want to go?', vi: 'Anh ấy muốn đi đâu?' },
-          ja: 'どこへ {行|い}きたいと {思|おも}っていますか。',
-
+          question: { en: 'Where will he go in the summer break?', vi: 'Nghỉ hè anh ấy đi đâu?' },
+          ja: '{夏|なつ}{休|やす}みに どこへ {行|い}きますか。',
           choices: [
             {
               id: 'a',
               label: { en: 'Hokkaido', vi: 'Hokkaido' },
               ja: '{北|ほっ}{海|かい}{道|どう}'
             },
-            {
-              id: 'b',
-              label: { en: 'Osaka', vi: 'Osaka' },
-              ja: '{大|おお}{阪|さか}'
-            },
-            {
-              id: 'c',
-              label: { en: 'Kyoto', vi: 'Kyoto' },
-              ja: '{京|きょう}{都|と}'
-            },
-            {
-              id: 'd',
-              label: { en: 'Akihabara', vi: 'Akihabara' },
-              ja: '{秋|あき}{葉|は}{原|ばら}'
-            }
+            { id: 'b', label: { en: 'Osaka', vi: 'Osaka' }, ja: '{大|おお}{阪|さか}' },
+            { id: 'c', label: { en: 'Kyoto', vi: 'Kyoto' }, ja: '{京|きょう}{都|と}' },
+            { id: 'd', label: { en: 'Tokyo', vi: 'Tokyo' }, ja: '{東|とう}{京|きょう}' }
           ],
           correctId: 'a'
         }
@@ -889,114 +866,110 @@ export const n5Lesson18: Lesson = {
     {
       id: 'reading-lesson18-diary',
       title: { en: 'Before bed', vi: 'Trước khi ngủ' },
-      titleJa: '{寝|ね}る {前|まえ}',
-
+      titleJa: '{寝|ね}る {前|まえ}に',
       lines: [
         {
-          ja: '{佐|さ}{藤|とう}さんは {寝|ね}る {前|まえ}に {日|にっ}{記|き}を {書|か}きます。',
+          ja: '{佐|さ}{藤|とう}さんの {趣|しゅ}{味|み}は ピアノを {弾|ひ}く ことです。',
           meaning: {
-            en: 'Ms. Sato writes in her diary before going to bed.',
-            vi: 'Chị Sato viết nhật ký trước khi đi ngủ.'
+            en: "Ms. Sato's hobby is playing the piano.",
+            vi: 'Sở thích của chị Sato là chơi đàn piano.'
           }
         },
         {
-          ja: 'その {日|ひ}の ことと、{次|つぎ}の {日|ひ}の {予|よ}{定|てい}を {書|か}きます。',
+          ja: '{毎|まい}{日|にち} {晩|ばん}ごはんの {前|まえ}に、ピアノを {弾|ひ}きます。',
           meaning: {
-            en: 'She writes about that day and her plans for the next day.',
-            vi: 'Cô ấy viết về chuyện trong ngày và kế hoạch ngày hôm sau.'
+            en: 'She plays the piano every day before dinner.',
+            vi: 'Ngày nào chị ấy cũng chơi piano trước bữa tối.'
           }
         },
         {
-          ja: '{食|しょく}{事|じ}の {前|まえ}には {必|かなら}ず {手|て}を {洗|あら}います。',
+          ja: '{寝|ね}る {前|まえ}に、いつも {日|にっ}{記|き}を {書|か}きます。',
           meaning: {
-            en: 'Before meals she always washes her hands.',
-            vi: 'Trước bữa ăn chị ấy luôn rửa tay.'
+            en: 'She always writes in her diary before going to bed.',
+            vi: 'Trước khi ngủ chị ấy luôn viết nhật ký.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: {
-            en: 'When does Ms. Sato write her diary?',
-            vi: 'Chị Sato viết nhật ký khi nào?'
-          },
-          ja: '{佐|さ}{藤|とう}さんは いつ {日|にっ}{記|き}を {書|か}きますか。',
-
+          question: { en: "What is Ms. Sato's hobby?", vi: 'Sở thích của chị Sato là gì?' },
+          ja: '{佐|さ}{藤|とう}さんの {趣|しゅ}{味|み}は {何|なん}ですか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Before bed', vi: 'Trước khi ngủ' },
-              ja: '{寝|ね}る {前|まえ}'
+              label: { en: 'Playing the piano', vi: 'Chơi đàn piano' },
+              ja: 'ピアノを {弾|ひ}く こと'
             },
             {
               id: 'b',
-              label: { en: 'After breakfast', vi: 'Sau bữa sáng' },
-              ja: '{朝|あさ}ごはんの あと'
+              label: { en: 'Reading diaries', vi: 'Đọc nhật ký' },
+              ja: '{日|にっ}{記|き}を {読|よ}む こと'
             },
             {
               id: 'c',
-              label: { en: 'At lunch', vi: 'Lúc trưa' },
-              ja: '{昼|ひる}'
+              label: { en: 'Cooking', vi: 'Nấu ăn' },
+              ja: '{料|りょう}{理|り}を {作|つく}る こと'
             },
             {
               id: 'd',
-              label: { en: 'On the train', vi: 'Trên tàu' },
-              ja: '{電|でん}{車|しゃ}の {中|なか}'
+              label: { en: 'Collecting books', vi: 'Sưu tầm sách' },
+              ja: '{本|ほん}を {集|あつ}める こと'
             }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: { en: 'What does she write about?', vi: 'Chị ấy viết về gì?' },
-          ja: '{何|なに}について {書|か}きますか。',
-
+          question: { en: 'When does she play the piano?', vi: 'Chị ấy chơi piano khi nào?' },
+          ja: 'いつ ピアノを {弾|ひ}きますか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Today and tomorrow', vi: 'Hôm nay và ngày mai' },
-              ja: '{今日|きょう}と {明日|あした}'
+              label: { en: 'Before dinner', vi: 'Trước bữa tối' },
+              ja: '{晩|ばん}ごはんの {前|まえ}'
             },
             {
               id: 'b',
-              label: { en: 'Only weather', vi: 'Chỉ thời tiết' },
-              ja: '{天|てん}{気|き}だけ'
+              label: { en: 'Before breakfast', vi: 'Trước bữa sáng' },
+              ja: '{朝|あさ}ごはんの {前|まえ}'
             },
             {
               id: 'c',
-              label: { en: 'Only work', vi: 'Chỉ công việc' },
-              ja: '{仕|し}{事|ごと}だけ'
+              label: { en: 'Before lunch', vi: 'Trước bữa trưa' },
+              ja: '{昼|ひる}ごはんの {前|まえ}'
             },
-            { id: 'd', label: { en: 'Recipes', vi: 'Công thức nấu ăn' }, ja: 'レシピ' }
+            {
+              id: 'd',
+              label: { en: 'Before going to bed', vi: 'Trước khi ngủ' },
+              ja: '{寝|ね}る {前|まえ}'
+            }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: { en: 'What does she do before meals?', vi: 'Trước bữa ăn chị ấy làm gì?' },
-          ja: '{食|しょく}{事|じ}の {前|まえ}に {何|なに}を しますか。',
-
+          question: {
+            en: 'What does she do before going to bed?',
+            vi: 'Trước khi ngủ chị ấy làm gì?'
+          },
+          ja: '{寝|ね}る {前|まえ}に、{何|なに}を しますか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Washes her hands', vi: 'Rửa tay' },
-              ja: '{手|て}を {洗|あら}います'
+              label: { en: 'Writes in her diary', vi: 'Viết nhật ký' },
+              ja: '{日|にっ}{記|き}を {書|か}きます'
             },
             {
               id: 'b',
-              label: { en: 'Takes a bath', vi: 'Tắm bồn' },
-              ja: 'お{風|ふ}{呂|ろ}に {入|はい}ります'
+              label: { en: 'Listens to music', vi: 'Nghe nhạc' },
+              ja: '{音|おん}{楽|がく}を {聞|き}きます'
             },
-            {
-              id: 'c',
-              label: { en: 'Calls a friend', vi: 'Gọi bạn' },
-              ja: '{友|とも}{達|だち}に {電|でん}{話|わ}します'
-            },
+            { id: 'c', label: { en: 'Watches TV', vi: 'Xem tivi' }, ja: 'テレビを {見|み}ます' },
             {
               id: 'd',
-              label: { en: 'Drives a car', vi: 'Lái xe' },
-              ja: '{車|くるま}を {運|うん}{転|てん}します'
+              label: { en: 'Calls a friend', vi: 'Gọi điện cho bạn bè' },
+              ja: '{友|とも}{達|だち}に {電|でん}{話|わ}します'
             }
           ],
           correctId: 'a'
@@ -1005,108 +978,102 @@ export const n5Lesson18: Lesson = {
     },
     {
       id: 'reading-lesson18-internet',
-      title: { en: 'Booking online', vi: 'Đặt chỗ trên mạng' },
-      titleJa: 'ネットで {予|よ}{約|やく}',
-
+      title: { en: 'A hotel in Kyoto', vi: 'Khách sạn ở Kyoto' },
+      titleJa: '{京|きょう}{都|と}の ホテル',
       lines: [
         {
-          ja: 'ミラーさんは インターネットで ホテルを {予|よ}{約|やく}する ことが できます。',
+          ja: 'ミラーさんは {来|らい}{週|しゅう} {京|きょう}{都|と}へ {行|い}きます。',
           meaning: {
-            en: 'Mr. Miller can book a hotel on the Internet.',
-            vi: 'Anh Miller có thể đặt khách sạn trên mạng.'
+            en: 'Mr. Miller is going to Kyoto next week.',
+            vi: 'Tuần sau anh Miller đi Kyoto.'
           }
         },
         {
-          ja: 'でも、カードで {払|はら}う ことが できません。{現|げん}{金|きん}で {払|はら}わなければ なりません。',
+          ja: 'きのう インターネットで ホテルを {予|よ}{約|やく}しました。',
           meaning: {
-            en: 'But he cannot pay by card. He has to pay in cash.',
-            vi: 'Nhưng không trả bằng thẻ được. Phải trả bằng tiền mặt.'
+            en: 'He booked a hotel on the internet yesterday.',
+            vi: 'Hôm qua anh ấy đã đặt khách sạn trên Internet.'
           }
         },
         {
-          ja: '{出|しゅっ}{発|ぱつ}の 1{週|しゅう}{間|かん} {前|まえ}に {予|よ}{約|やく}しました。',
+          ja: 'ホテルでは カードで {払|はら}う ことが できません。',
           meaning: {
-            en: 'He booked one week before departure.',
-            vi: 'Anh ấy đặt trước một tuần so với ngày đi.'
+            en: 'He cannot pay by card at the hotel.',
+            vi: 'Ở khách sạn không trả bằng thẻ được.'
+          }
+        },
+        {
+          ja: '{京|きょう}{都|と}へ {行|い}く {前|まえ}に、{銀|ぎん}{行|こう}で お{金|かね}を {下|お}ろさなければ なりません。',
+          meaning: {
+            en: 'He has to withdraw money at the bank before he goes to Kyoto.',
+            vi: 'Trước khi đi Kyoto, anh ấy phải rút tiền ở ngân hàng.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'What can Mr. Miller do online?', vi: 'Anh Miller làm gì trên mạng?' },
-          ja: 'ミラーさんは インターネットで {何|なに}が できますか。',
-
+          question: {
+            en: 'What did he book on the internet?',
+            vi: 'Anh ấy đã đặt gì trên Internet?'
+          },
+          ja: 'インターネットで {何|なに}を {予|よ}{約|やく}しましたか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Book a hotel', vi: 'Đặt khách sạn' },
-              ja: 'ホテルを {予|よ}{約|やく}する'
-            },
-            {
-              id: 'b',
-              label: { en: 'Drive a car', vi: 'Lái xe' },
-              ja: '{車|くるま}を {運|うん}{転|てん}する'
-            },
-            {
-              id: 'c',
-              label: { en: 'Sing songs', vi: 'Hát' },
-              ja: '{歌|うた}を {歌|うた}う'
-            },
+            { id: 'a', label: { en: 'A hotel', vi: 'Khách sạn' }, ja: 'ホテル' },
+            { id: 'b', label: { en: 'A restaurant', vi: 'Nhà hàng' }, ja: 'レストラン' },
+            { id: 'c', label: { en: 'A flight', vi: 'Máy bay' }, ja: '{飛|ひ}{行|こう}{機|き}' },
             {
               id: 'd',
-              label: { en: 'Wash clothes', vi: 'Giặt quần áo' },
-              ja: '{洗|せん}{濯|たく}を する'
+              label: { en: 'The Shinkansen', vi: 'Tàu Shinkansen' },
+              ja: '{新|しん}{幹|かん}{線|せん}'
             }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: { en: 'How can he pay?', vi: 'Anh ấy trả tiền thế nào?' },
-          ja: 'どう {払|はら}いますか。',
-
+          question: {
+            en: 'Can he pay by card at the hotel?',
+            vi: 'Ở khách sạn có trả bằng thẻ được không?'
+          },
+          ja: 'ホテルで カードで {払|はら}う ことが できますか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Cash only', vi: 'Chỉ tiền mặt' },
-              ja: '{現|げん}{金|きん}だけ'
+              label: { en: 'No, he cannot', vi: 'Không, không được' },
+              ja: 'いいえ、できません'
             },
-            { id: 'b', label: { en: 'Card only', vi: 'Chỉ thẻ' }, ja: 'カードだけ' },
-            { id: 'c', label: { en: 'Either way', vi: 'Cả hai đều được' }, ja: 'どちらでも' },
-            {
-              id: 'd',
-              label: { en: 'Not said', vi: 'Không nói' },
-              ja: '{書|か}いて ありません'
-            }
+            { id: 'b', label: { en: 'Yes, he can', vi: 'Có, được' }, ja: 'はい、できます' }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: { en: 'When did he book?', vi: 'Anh ấy đặt khi nào?' },
-          ja: 'いつ {予|よ}{約|やく}しましたか。',
-
+          question: {
+            en: 'What must he do before going to Kyoto?',
+            vi: 'Trước khi đi Kyoto, anh ấy phải làm gì?'
+          },
+          ja: '{京|きょう}{都|と}へ {行|い}く {前|まえ}に、{何|なに}を しなければ なりませんか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'One week before departure', vi: 'Một tuần trước khi đi' },
-              ja: '{出|しゅっ}{発|ぱつ}の 1{週|しゅう}{間|かん} {前|まえ}'
+              label: { en: 'Withdraw money', vi: 'Rút tiền' },
+              ja: 'お{金|かね}を {下|お}ろさなければ なりません'
             },
             {
               id: 'b',
-              label: { en: 'On the day of departure', vi: 'Ngày đi' },
-              ja: '{出|しゅっ}{発|ぱつ}の {日|ひ}'
+              label: { en: 'Get a card', vi: 'Làm thẻ' },
+              ja: 'カードを {作|つく}らなければ なりません'
             },
             {
               id: 'c',
-              label: { en: 'One month after', vi: 'Một tháng sau' },
-              ja: '1か{月|げつ} あと'
+              label: { en: 'Drive a car', vi: 'Lái xe' },
+              ja: '{車|くるま}を {運|うん}{転|てん}しなければ なりません'
             },
             {
               id: 'd',
-              label: { en: 'He did not book', vi: 'Không đặt' },
-              ja: '{予|よ}{約|やく}して いません'
+              label: { en: 'Write in a diary', vi: 'Viết nhật ký' },
+              ja: '{日|にっ}{記|き}を {書|か}かなければ なりません'
             }
           ],
           correctId: 'a'

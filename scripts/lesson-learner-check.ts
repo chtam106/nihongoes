@@ -1,0 +1,422 @@
+/**
+ * Writes what a lesson page SHOWS, and the pages of every lesson before it, in an invented
+ * language, for the learner check a new or edited lesson needs before it is done (see "Learner
+ * check" in .claude/rules/n5-course.md). An agent already knows Japanese, so it would never
+ * notice a gap in the original lesson. The kana table's rows and columns stay rows and columns,
+ * so conjugation rules still work.
+ *
+ * The text is read from the running site, with the translations open, never from the data files:
+ * a learner agent must not know anything the page does not show, but for the names of the people
+ * in a conversation, where the page shows an icon color (both per the user's choice). Edited
+ * lessons come from the local server at --url, the others from the live site.
+ *
+ *   pnpm lesson:learners <out-dir> --lesson 14 --url http://localhost:3000
+ *   pnpm lesson:learners <out-dir> --lesson 14 --changed 2,14   (default: the lesson itself)
+ *   pnpm lesson:learners <out-dir> --lesson 14 --locale vi      (default: both)
+ *   pnpm lesson:learners <out-dir> --lesson 14 --exam-vi vi.txt --exam-en en.txt
+ *   pnpm lesson:learners --encode exam.txt                    (prints an exam file encoded)
+ *   pnpm lesson:learners --decode "fudimo fokorika."
+ *
+ * Writes <out-dir>/vi and <out-dir>/en (lesson-NN.txt and exam.txt: all a learner may read) and
+ * <out-dir>/original (the same pages in Japanese, for the teacher). In an exam file, Japanese goes
+ * in kana between ‹ and ›; keep the answer key out of these folders. Needs Chrome or Edge.
+ *
+ * Never change the invented language (KANA, SIGNS, NAMES, HINTS): the learners' notebooks in
+ * .learners are written in it.
+ */
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { parseArgs } from 'node:util';
+import { chromium, type Page } from '@playwright/test';
+import { getCourse } from '@/constants/courses';
+import type { Lesson } from '@/types/course';
+
+const { values, positionals } = parseArgs({
+  allowPositionals: true,
+  options: {
+    lesson: { type: 'string' },
+    url: { type: 'string', default: 'http://localhost:3000' },
+    changed: { type: 'string' },
+    encode: { type: 'string' },
+    locale: { type: 'string' },
+    'exam-vi': { type: 'string' },
+    'exam-en': { type: 'string' },
+    decode: { type: 'string' }
+  }
+});
+
+const VOWELS = { a: 'o', i: 'e', u: 'a', e: 'i', o: 'u' } as Record<string, string>;
+
+/** [kana row, invented consonant, vowels of the row (default aiueo)]. */
+const KANA_ROWS: [string, string, string?][] = [
+  ['あいうえお', ''],
+  ['かきくけこ', 'f'],
+  ['がぎぐげご', 'v'],
+  ['さしすせそ', 'k'],
+  ['ざじずぜぞ', 'g'],
+  ['たちつてと', 'l'],
+  ['だぢづでど', 'r'],
+  ['なにぬねの', 'z'],
+  ['はひふへほ', 'm'],
+  ['ばびぶべぼ', 'n'],
+  ['ぱぴぷぺぽ', 'b'],
+  ['まみむめも', 's'],
+  ['やゆよ', 'j', 'auo'],
+  ['らりるれろ', 'd'],
+  ['わを', 't', 'ao']
+];
+const SMALL_Y: Record<string, string> = { ゃ: 'a', ゅ: 'u', ょ: 'o' };
+const SMALL_VOWEL: Record<string, string> = { ぁ: 'a', ぃ: 'i', ぅ: 'u', ぇ: 'e', ぉ: 'o' };
+const SIGNS: Record<string, string> = {
+  ん: 'h',
+  っ: 'q',
+  ー: ':',
+  '。': '.',
+  '、': ',',
+  '？': '?',
+  '「': '"',
+  '」': '"',
+  '（': '(',
+  '）': ')',
+  '〜': '~',
+  '～': '~',
+  '・': ' / '
+};
+
+const KANA = new Map(
+  KANA_ROWS.flatMap(([row, consonant, vowels = 'aiueo']) =>
+    [...row].map((kana, index) => [kana, [consonant, VOWELS[vowels[index]]] as const] as const)
+  )
+);
+
+function encodeKana(text: string): string {
+  const chars = [...text].map((char) =>
+    char >= 'ァ' && char <= 'ヴ' ? String.fromCharCode(char.charCodeAt(0) - 0x60) : char
+  );
+  let out = '';
+  for (let index = 0; index < chars.length; index++) {
+    const char = chars[index];
+    const next = chars[index + 1];
+    const sound = char === 'ゔ' ? (['n', VOWELS.u] as const) : KANA.get(char);
+    if (!sound) {
+      out += SMALL_VOWEL[char] ? VOWELS[SMALL_VOWEL[char]] : (SIGNS[char] ?? char);
+    } else if (SMALL_Y[next]) {
+      out += `${sound[0]}j${VOWELS[SMALL_Y[next]]}`;
+      index++;
+    } else if (SMALL_VOWEL[next]) {
+      out += sound[0] + VOWELS[SMALL_VOWEL[next]];
+      index++;
+    } else {
+      out += sound.join('');
+    }
+  }
+  return out;
+}
+
+function decode(text: string): string {
+  const kana = new Map([...KANA].map(([char, sound]) => [sound.join(''), char]));
+  const small = new Map(Object.entries(SMALL_Y).map(([char, vowel]) => [VOWELS[vowel], char]));
+  return text.replace(/[a-z]?j?[aeiou]|[hq:]/gi, (match) => {
+    const sound = match.toLowerCase();
+    if (sound === 'h') return 'ん';
+    if (sound === 'q') return 'っ';
+    if (sound === ':') return 'ー';
+    if (sound.length === 3) return (kana.get(`${sound[0]}e`) ?? '?') + small.get(sound[2]);
+    return kana.get(sound) ?? match;
+  });
+}
+
+const MARKUP = /\{([^{}|]*)\|([^{}]*)\}/g;
+const toKana = (text: string) => text.replace(MARKUP, '$2');
+const toSurface = (text: string) => text.replace(MARKUP, '$1');
+
+/** Words in the lesson text that would give the language away, and the kana of each name. */
+const NAMES: Record<string, string> = {
+  Miller: 'ミラー',
+  Santos: 'サントス',
+  Yamada: 'やまだ',
+  Sato: 'さとう',
+  Tanaka: 'たなか',
+  Suzuki: 'すずき',
+  Matsumoto: 'まつもと',
+  Kimura: 'きむら',
+  Maria: 'マリア',
+  Alex: 'アレックス',
+  Karina: 'カリナ',
+  Midoricho: 'みどりちょう',
+  Tokyo: 'とうきょう',
+  Osaka: 'おおさか',
+  Kyoto: 'きょうと',
+  Nara: 'なら',
+  Kobe: 'こうべ',
+  Hokkaido: 'ほっかいどう',
+  Shinkansen: 'しんかんせん',
+  Kyushu: 'きゅうしゅう',
+  Okinawa: 'おきなわ',
+  Fuji: 'ふじ',
+  'Phú Sĩ': 'ふじ',
+  Sakura: 'さくら',
+  Satō: 'さとう',
+  Takahashi: 'たかはし',
+  Watanabe: 'わたなべ',
+  Itō: 'いとう',
+  Yamamoto: 'やまもと',
+  Nakamura: 'なかむら',
+  Kobayashi: 'こばやし',
+  Katō: 'かとう',
+  Yoshida: 'よしだ',
+  Sasaki: 'ささき',
+  Saitō: 'さいとう',
+  Yamaguchi: 'やまぐち',
+  Inoue: 'いのうえ',
+  Hayashi: 'はやし',
+  Shimizu: 'しみず',
+  Keiji: 'けいじ',
+  Shirooka: 'しろおか',
+  Tadashige: 'ただしげ',
+  Murayama: 'むらやま',
+  sake: 'さけ',
+  yen: 'えん'
+};
+const HINTS: [RegExp, string][] = [
+  [/Nhật Bản|(?<!sinh |Sinh |chủ |Chủ )Nhật/g, 'Zemuh'],
+  [/Japanese/g, 'Zemuhese'],
+  [/Japan/g, 'Zemuh'],
+  [/chữ Hán/g, 'chữ viết cổ'],
+  [/kanji/gi, 'old letters'],
+  [/JLPT N\d|\b(?<=[Ii]n |other |Trong |từ )N[45]\b/g, 'K5'],
+  [/hiragana|katakana/gi, 'letters']
+];
+
+/** Reading of every kanji run the lessons mark up, for the bare kanji in names and glosses. */
+/** A learner may know who is talking: puts the speaker's name in place of the icon color. */
+function withSpeakerNames(lines: string[], lesson: Lesson): string[] {
+  // In page order, so a line that two scenes share still gets its own speaker.
+  const pending = (lesson.conversation ?? []).flatMap((scene) =>
+    scene.lines.map((line) => ({
+      text: line.ja.replace(/\s/g, ''),
+      name: scene.speakers.find((speaker) => speaker.id === line.speakerId)?.name
+    }))
+  );
+  const start = lines.findIndex((line) => /^## (Hội thoại|Conversation)/.test(line));
+  return lines.map((line, index) => {
+    const text = line.replace(/^\(speaker \d\) /, '').replace(/\s/g, '');
+    if (start < 0 || index <= start || text !== pending[0]?.text) return line;
+    return line.replace(/^\(speaker \d\)/, `(${pending.shift()?.name})`);
+  });
+}
+
+/**
+ * The reading practice page shows one question at a time, so its text comes from the data: every
+ * passage and question the learner gets to see, in order.
+ */
+function readingScreens(lesson: Lesson, locale: 'en' | 'vi'): string[] {
+  const shown = (text = '') => text.replace(/\s+/g, '');
+  return (lesson.reading ?? []).flatMap((passage) => [
+    `# ${locale === 'vi' ? 'Luyện đọc hiểu' : 'Reading practice'}: ${shown(passage.titleJa)}`,
+    passage.title[locale],
+    ...passage.lines.flatMap((line) => [shown(line.ja), line.meaning[locale]]),
+    ...passage.questions.flatMap((question, index) => [
+      `${index + 1}. ${shown(question.ja)} ${question.question[locale]}`,
+      ...question.choices.map((choice) => `- ${shown(choice.ja)} ${choice.label[locale]}`)
+    ])
+  ]);
+}
+
+function readingsOf(lessons: Lesson[]): Map<string, string> {
+  const readings = new Map([
+    ['行きます', 'いきます'],
+    ['運転手', 'うんてんしゅ'],
+    ['同僚', 'どうりょう']
+  ]);
+  const visit = (value: unknown) => {
+    if (typeof value === 'string') {
+      for (const [run] of value.matchAll(/(?:\{[^{}|]*\|[^{}]*\}[ぁ-ん]{0,3})+/g)) {
+        for (const text of [run, run.replace(/[ぁ-ん]+$/, '')]) {
+          readings.set(toSurface(text), toKana(text));
+        }
+      }
+      for (const [, base, reading] of value.matchAll(MARKUP)) {
+        if (!readings.has(base)) readings.set(base, reading);
+      }
+    } else if (value && typeof value === 'object') {
+      Object.values(value).forEach(visit);
+    }
+  };
+  visit(lessons);
+  return readings;
+}
+
+function encoder(lessons: Lesson[]) {
+  const readings = readingsOf(lessons);
+  const runs = [...readings.keys()].sort((a, b) => b.length - a.length);
+
+  return (text: string) => {
+    // As a suffix this kanji is read じん; the page shows it with no furigana.
+    const suffixed = text.replace(/〜人|\(人\)/g, (match) => match.replace('人', 'じん'));
+    const spaced = toKana(suffixed).replace(/([。、])(?=[^\s」）)])/g, '$1 ');
+    let kana = '';
+    for (let index = 0; index < spaced.length; ) {
+      const run =
+        /[一-龠々]/.test(spaced[index]) && runs.find((entry) => spaced.startsWith(entry, index));
+      kana += run ? readings.get(run) : spaced[index];
+      index += run ? run.length : 1;
+    }
+    let out = encodeKana(kana);
+    for (const [name, reading] of Object.entries(NAMES)) {
+      const word = encodeKana(reading);
+      const shown = /^[A-Z]/.test(name) ? word[0].toUpperCase() + word.slice(1) : word;
+      out = out.replace(new RegExp(`(?<![\\p{L}])${name}(?![\\p{L}])`, 'gu'), shown);
+    }
+    for (const [pattern, word] of HINTS) out = out.replace(pattern, word);
+    return out;
+  };
+}
+
+/**
+ * Runs in the page: the visible text of `main`, one line per block, furigana as `{漢|かん}`. Only
+ * the kanji list under a word is left out, since the glyphs would give the language away.
+ */
+function readScreen(): string[] {
+  const lines: string[] = [];
+  const speakers: string[] = [];
+  let line = '';
+  const flush = () => {
+    if (line.trim()) lines.push(line.trim());
+    line = '';
+  };
+  const visit = (node: Node) => {
+    if (node.nodeType === Node.TEXT_NODE) {
+      line += node.textContent;
+      return;
+    }
+    if (!(node instanceof Element)) return;
+    const style = getComputedStyle(node);
+    if (style.display === 'none' || style.visibility === 'hidden') return;
+    // The kanji list under a word sits below a dashed line.
+    if (style.borderTopStyle === 'dashed') return;
+    if (node.id === 'practice' || node.closest('nav, button, footer')) return;
+    if (node instanceof SVGElement) {
+      // The page tells speakers apart by icon color, never by name.
+      // By its drawing: a production build has no data-testid.
+      if (!node.querySelector('path[d^="M9 13c2.21"]')) return;
+      if (!speakers.includes(style.color)) speakers.push(style.color);
+      line += `(speaker ${speakers.indexOf(style.color) + 1}) `;
+      return;
+    }
+    if (node.tagName === 'RUBY') {
+      const reading = [...node.querySelectorAll('rt')].map((rt) => rt.textContent).join('');
+      const base = [...node.childNodes]
+        .filter((child) => !['RT', 'RP'].includes(child.nodeName))
+        .map((child) => child.textContent)
+        .join('');
+      line += `{${base}|${reading}}`;
+      return;
+    }
+    const block = !style.display.startsWith('inline');
+    if (block && !node.previousElementSibling?.querySelector('svg')) flush();
+    if (/^H[1-3]$/.test(node.tagName)) line += `${'#'.repeat(Number(node.tagName[1]))} `;
+    node.childNodes.forEach(visit);
+    if (block && line.trim() && !line.endsWith(') ')) flush();
+  };
+  const main = document.querySelector('main');
+  if (main) visit(main);
+  flush();
+  return lines
+    .flatMap((text, index) => {
+      if (/^\(speaker \d\)$/.test(text)) return [];
+      const speaker = /^\(speaker \d\)$/.exec(lines[index - 1] ?? '');
+      return [speaker ? `${speaker[0]} ${text}` : text];
+    })
+    .flatMap((text) => text.split('\n'))
+    .filter((text) => /[\p{L}\p{N}]/u.test(text));
+}
+
+const LIVE_SITE = 'https://nihongoes.com';
+
+async function screenOf(page: Page, path: string, site: string): Promise<string[]> {
+  const open = () => page.goto(new URL(path, site).href, { waitUntil: 'load' });
+  let response = await open();
+  // A dev server can fail once while it compiles two pages at a time.
+  if (response && response.status() >= 500) response = await open();
+  if (!response?.ok()) throw new Error(`${path}: ${response?.status()}`);
+  await page.waitForTimeout(300);
+  // Open every translation, as a learner would.
+  await page.evaluate(() => {
+    document.querySelectorAll<HTMLElement>('main button').forEach((button) => {
+      const label = (button.getAttribute('aria-label') ?? button.textContent ?? '').trim();
+      if (label === 'Hiện bản dịch' || label === 'Show translation') button.click();
+    });
+  });
+  await page.waitForTimeout(300);
+  // tsx keeps function names with a helper the page does not have.
+  await page.evaluate('globalThis.__name = (value) => value');
+  return page.evaluate(readScreen);
+}
+
+/** Kana before a kanji word marks a word break on the page; written in letters it needs a space. */
+const withWordBreaks = (text: string) =>
+  text.replace(/([ぁ-んァ-ヶー}])(?=\{)/g, (char, _, at) =>
+    char === '}' || at === 0 ? char : `${char} `
+  );
+
+if (values.decode) {
+  console.log(decode(values.decode));
+} else if (values.encode) {
+  const encode = encoder([...getCourse('n5').lessons, ...getCourse('n4').lessons]);
+  const text = readFileSync(values.encode, 'utf8');
+  console.log(text.replace(/‹([^›]*)›/g, (_, japanese: string) => encode(japanese)));
+} else if (!positionals[0] || !values.lesson) {
+  console.error('Usage: pnpm lesson:learners <out-dir> --lesson N [--exam-vi f] [--exam-en f]');
+  process.exit(1);
+} else {
+  const outDir = positionals[0];
+  // Lesson numbers run on from N5 (1-25) to N4 (26-50).
+  const all = [...getCourse('n5').lessons, ...getCourse('n4').lessons];
+  const lessons = all.filter((lesson) => lesson.number <= Number(values.lesson));
+  const changed = new Set((values.changed ?? values.lesson).split(',').map(Number));
+  const encode = encoder(all);
+  const browser = await chromium
+    .launch({ channel: 'chrome' })
+    .catch(() => chromium.launch({ channel: 'msedge' }));
+  mkdirSync(join(outDir, 'original'), { recursive: true });
+
+  const writeLocale = async (locale: 'vi' | 'en') => {
+    const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    const page = await context.newPage();
+    const base = locale === 'vi' ? '/vi' : '';
+    mkdirSync(join(outDir, locale), { recursive: true });
+
+    for (const lesson of lessons) {
+      const level = lesson.number > 25 ? 'n4' : 'n5';
+      const path = `${base}/${level}/${lesson.id}`;
+      // Only the edited lessons need the local server; the live site has the rest.
+      const site = changed.has(lesson.number) ? values.url : LIVE_SITE;
+      const lines = withSpeakerNames(await screenOf(page, path, site), lesson);
+      // Pages the lesson sends the learner to: its guides, then its reading practice.
+      const guides = lesson.grammar.flatMap((point) => (point.link ? [point.link.href] : []));
+      for (const href of new Set(guides)) lines.push(...(await screenOf(page, base + href, site)));
+      lines.push(...readingScreens(lesson, locale));
+
+      const name = `lesson-${String(lesson.number).padStart(2, '0')}.txt`;
+      const number = (line: string, index: number) => `[${lesson.number}.${index + 1}] ${line}`;
+      writeFileSync(join(outDir, 'original', `${locale}-${name}`), lines.map(number).join('\n'));
+      writeFileSync(
+        join(outDir, locale, name),
+        lines.map((line, index) => number(encode(withWordBreaks(line)), index)).join('\n')
+      );
+    }
+    await context.close();
+    const exam = values[`exam-${locale}`];
+    if (exam) {
+      const text = readFileSync(exam, 'utf8');
+      writeFileSync(
+        join(outDir, locale, 'exam.txt'),
+        text.replace(/‹([^›]*)›/g, (_, japanese: string) => encode(japanese))
+      );
+    }
+  };
+  const locales = (['vi', 'en'] as const).filter((locale) => (values.locale ?? locale) === locale);
+  await Promise.all(locales.map(writeLocale));
+  await browser.close();
+}

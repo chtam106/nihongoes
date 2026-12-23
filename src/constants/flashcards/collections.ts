@@ -1,6 +1,7 @@
 import { storageKey } from '@/constants/site.ts';
-import type { Bilingual } from '@/types/course.ts';
+import type { Bilingual, CourseLevel } from '@/types/course.ts';
 import type { Locale } from '@/types/i18n.ts';
+import { rubyPlain, type RubyText } from '@/utils/ruby-text.ts';
 
 export const FLASHCARD_COLLECTIONS_KEY = storageKey('FLASHCARD_COLLECTIONS');
 
@@ -58,11 +59,15 @@ export function sanitizeCollectionFront(value: unknown): CollectionFront {
 
 const MAX_NAME_LENGTH = 80;
 
-const VOCAB_CARD_ID = /^\d+:\d+$/;
+/** `n5:16:飲みます`, or a position (`16:10`) saved before, until `CardIdMigration` moves it. */
+const VOCAB_CARD_ID = /^(?:n[1-5]:\d+:.+|\d+:\d+)$/u;
 const KANA_CARD_ID = /^kana:[hk]:.+$/u;
 const RADICAL_CARD_ID = /^radical:\d+(?::.+)?$/u;
 const KANJI_CARD_ID = /^kanji:(?:grade-[1-6]|kanken-(?:4|3|pre-2|2)):.+$/u;
-const GRAMMAR_CARD_ID = /^grammar:\d+:\d+(?::\d+)?$/;
+/** `grammar:n5:16:{sentence}`, or a position (`grammar:16:0`) until `CardIdMigration` moves it. */
+const GRAMMAR_CARD_ID = /^grammar:(?:n[1-5]:\d+:.+|\d+:\d+(?::\d+)?)$/u;
+/** The longest id a saved list or collection keeps (the account tables take 200). */
+export const MAX_CARD_ID_LENGTH = 120;
 const KANJI_WORD_CARD_ID = /^kanji-word:[^:]+:[^:]+$/u;
 const CLIP_CARD_ID = /^clip:[0-9a-f]{16}$/;
 const MAX_CLIP_LENGTH = 300;
@@ -121,7 +126,7 @@ export function isDefaultCollectionId(id: string) {
 }
 
 export function flashcardCardType(id: string): FlashcardCardType | null {
-  if (id.length > 48) {
+  if (id.length > MAX_CARD_ID_LENGTH) {
     return null;
   }
 
@@ -331,8 +336,15 @@ function readCardType(entry: unknown): FlashcardCardType | undefined {
   return undefined;
 }
 
-export function flashcardCardId(lessonNumber: number, index: number) {
-  return `${lessonNumber}:${index}`;
+/**
+ * A course word or phrase: its level, its lesson and the word itself, with no furigana and
+ * no learner spaces (`n5:16:飲みます`), so neither its place in the lesson nor its
+ * ruby changes the id. The lesson stays in it because a word taught in two
+ * lessons can mean two things (開きます). Respelling a published word needs a line in
+ * `RENAMED_CARD_IDS`.
+ */
+export function flashcardCardId(level: CourseLevel, lessonNumber: number, word: RubyText) {
+  return `${level}:${lessonNumber}:${rubyPlain(word).replace(/\s+/g, '')}`;
 }
 
 /** A radical's variant form inside other kanji (`radical:9:亻`), its own card. */
@@ -382,14 +394,12 @@ export function reviewKindOf(cardId: string): ReviewKind {
 }
 
 /**
- * One card per grammar card sentence: `grammar:{lessonNumber}:{pointIndex}` for
- * the first (the id every point had when it had one sentence), then
- * `grammar:{lessonNumber}:{pointIndex}:{sentenceIndex}`.
+ * One card per grammar card sentence, named like a course word by its level,
+ * lesson and text (`grammar:n5:16:...`), so points and sentences may be
+ * added or reordered. Rewriting a published sentence needs a line in `RENAMED_CARD_IDS`.
  */
-export function grammarCardId(lessonNumber: number, pointIndex: number, sentenceIndex = 0) {
-  const base = `grammar:${lessonNumber}:${pointIndex}`;
-
-  return sentenceIndex === 0 ? base : `${base}:${sentenceIndex}`;
+export function grammarCardId(level: CourseLevel, lessonNumber: number, sentence: RubyText) {
+  return `grammar:${flashcardCardId(level, lessonNumber, sentence)}`;
 }
 
 export function sanitizeFlashcardCollections(value: unknown): FlashcardCollection[] {
@@ -833,13 +843,4 @@ function mergeFlashcardStoresSince(
       keptSince(baseHidden, localHidden.has(id), remoteHidden.has(id), id)
     )
   });
-}
-
-/** The grammar point a grammar card belongs to (`grammar:{lesson}:{point}`), or null for other cards. */
-export function grammarPointKey(cardId: string): string | null {
-  if (!GRAMMAR_CARD_ID.test(cardId)) {
-    return null;
-  }
-
-  return cardId.split(':').slice(0, 3).join(':');
 }

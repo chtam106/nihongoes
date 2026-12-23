@@ -10,7 +10,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
             en: 'I am not going to the office today. (casual)',
             vi: 'Hôm nay tôi không đi làm. (thân mật)'
           },
-          ja: '{今|きょ}{日|う}は {会|かい}{社|しゃ}へ {行|い}かない。'
+          ja: '{今日|きょう}は {会|かい}{社|しゃ}へ {行|い}かない。'
         },
         {
           prompt: { en: 'I do not eat breakfast. (casual)', vi: 'Tôi không ăn sáng. (thân mật)' },
@@ -21,7 +21,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
             en: 'I am not going anywhere tonight. (casual)',
             vi: 'Tối nay tôi không đi đâu cả. (thân mật)'
           },
-          ja: '{今|こん}{晩|ばん}は どこも {出|で}かけない。'
+          ja: '{今|こん}{晩|ばん}は どこへも {行|い}かない。'
         },
         {
           prompt: {
@@ -79,7 +79,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { en: 'I have to pay the money today.', vi: 'Hôm nay tôi phải trả tiền.' },
-          ja: '{今|きょ}{日|う} お{金|かね}を {払|はら}わなければ なりません。'
+          ja: '{今日|きょう} お{金|かね}を {払|はら}わなければ なりません。'
         },
         {
           prompt: { en: 'I have to return this book.', vi: 'Tôi phải trả cuốn sách này.' },
@@ -117,7 +117,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
             en: 'You do not have to work overtime today.',
             vi: 'Hôm nay không cần làm thêm giờ.'
           },
-          ja: '{今|きょ}{日|う}は {残|ざん}{業|ぎょう}しなくても いいです。'
+          ja: '{今日|きょう}は {残|ざん}{業|ぎょう}しなくても いいです。'
         },
         {
           prompt: { en: 'You do not have to take medicine.', vi: 'Không cần uống thuốc.' },
@@ -140,7 +140,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
             en: 'I will not take this important book.',
             vi: 'Cuốn sách quan trọng này thì tôi không mang đi.'
           },
-          ja: 'この {大|たい}{切|せつ}な {本|ほん}は {持|も}っていきません。'
+          ja: 'この {大|たい}{切|せつ}な {本|ほん}は {持|も}って{行|い}きません。'
         },
         {
           prompt: { en: 'I will not drink that medicine.', vi: 'Thuốc kia thì tôi không uống.' },
@@ -169,29 +169,32 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'Please submit the report by Friday.',
-            vi: 'Hãy nộp báo cáo trước thứ Sáu.'
+            vi: 'Hãy nộp báo cáo chậm nhất là thứ Sáu.'
           },
           ja: '{金|きん}{曜|よう}{日|び}までに レポートを {出|だ}して ください。'
         },
         {
-          prompt: { en: 'Please return the book by Monday.', vi: 'Hãy trả sách trước thứ Hai.' },
+          prompt: {
+            en: 'Please return the book by Monday.',
+            vi: 'Hãy trả sách chậm nhất là thứ Hai.'
+          },
           ja: '{月|げつ}{曜|よう}{日|び}までに {本|ほん}を {返|かえ}して ください。'
         },
         {
-          prompt: { en: 'I have to be back by three.', vi: 'Tôi phải về trước 3 giờ.' },
+          prompt: { en: 'I have to be back by three.', vi: 'Tôi phải về chậm nhất là 3 giờ.' },
           ja: '3{時|じ}までに {帰|かえ}らなければ なりません。'
         },
         {
           prompt: {
             en: 'I have to read this book by Saturday.',
-            vi: 'Tôi phải đọc xong cuốn sách này trước thứ Bảy.'
+            vi: 'Tôi phải đọc xong cuốn sách này chậm nhất là thứ Bảy.'
           },
           ja: '{土|ど}{曜|よう}{日|び}までに この {本|ほん}を {読|よ}まなければ なりません。'
         },
         {
           prompt: {
             en: 'Tomorrow I have to be at the office by nine.',
-            vi: 'Ngày mai tôi phải đến công ty trước 9 giờ.'
+            vi: 'Ngày mai tôi phải đến công ty chậm nhất là 9 giờ.'
           },
           ja: 'あしたは 9{時|じ}までに {会|かい}{社|しゃ}へ {行|い}かなければ なりません。'
         }

@@ -93,14 +93,14 @@ export const n4Lesson46SentenceWriting: LessonSentenceWriting = {
             en: 'Today is Sunday, so the office should be closed.',
             vi: 'Hôm nay là Chủ nhật nên chắc chắn công ty nghỉ.'
           },
-          ja: '{今|きょ}{日|う}は {日|にち}{曜|よう}{日|び}だから、{会|かい}{社|しゃ}は {休|やす}みの はずです。'
+          ja: '{今日|きょう}は {日|にち}{曜|よう}{日|び}だから、{会|かい}{社|しゃ}は {休|やす}みの はずです。'
         },
         {
           prompt: {
             en: 'Mr. Tanaka is supposed to come today.',
             vi: 'Anh Tanaka chắc chắn hôm nay sẽ đến.'
           },
-          ja: '{田|た}{中|なか}さんは {今|きょ}{日|う} {来|く}る はずです。'
+          ja: '{田|た}{中|なか}さんは {今日|きょう} {来|く}る はずです。'
         },
         {
           prompt: { en: 'It should be your turn next.', vi: 'Lượt tiếp theo chắc là của anh đấy.' },

@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useMemo } from 'react';
-import { grammarPointKey } from '@/constants/flashcards/collections.ts';
+import { hasOldReviewIds, isOldCardId } from '@/constants/flashcards/card-ids.ts';
+import { reviewKindOf } from '@/constants/flashcards/collections.ts';
 import {
   dayNumber,
   GRAMMAR_CARDS_KNOWN_KEY,
@@ -20,6 +21,19 @@ function readKnown(): Set<string> {
   }
 }
 
+/** The ids offered before, under the ids of today, so a card the learner took off stays off. */
+async function readKnownToday(): Promise<Set<string>> {
+  const known = readKnown();
+
+  if (![...known].some(isOldCardId)) {
+    return known;
+  }
+
+  const { newCardIdOf } = await import('@/constants/flashcards/legacy-card-ids.ts');
+
+  return new Set([...known].flatMap((id) => (isOldCardId(id) ? (newCardIdOf(id) ?? []) : id)));
+}
+
 /**
  * Keeps every card of a grammar point on the review list once one of them is:
  * a card written later for that point (or one the point had before the
@@ -31,63 +45,56 @@ function readKnown(): Set<string> {
  */
 export function GrammarCardSync() {
   const { store, addScheduled, removeAll } = useFlashcardReviews();
-  const points = useMemo(
+  // Old ids first move to their new ones (`CardIdMigration`); before that they would look stale.
+  const moving = hasOldReviewIds(store);
+  const cardIds = useMemo(
     () =>
-      [
-        ...new Set(
-          Object.keys(store.cards)
-            .map(grammarPointKey)
-            .filter((key) => key !== null)
-        )
-      ]
+      Object.keys(store.cards)
+        .filter((id) => reviewKindOf(id) === 'grammar')
         .sort()
         .join(' '),
     [store.cards]
   );
 
   useEffect(() => {
-    if (!points) {
+    if (moving || !cardIds) {
       return;
     }
 
     let cancelled = false;
 
-    void import('@/constants/flashcards/catalog.ts').then(({ grammarCardIdsByPoint }) => {
-      if (cancelled) {
-        return;
+    void Promise.all([import('@/constants/flashcards/catalog.ts'), readKnownToday()]).then(
+      ([{ grammarCardIdsByPoint }, knownToday]) => {
+        if (cancelled) {
+          return;
+        }
+
+        const idsByPoint = grammarCardIdsByPoint();
+        const existing = new Set(idsByPoint.flat());
+        const stale = Object.keys(store.cards).filter(
+          (id) => reviewKindOf(id) === 'grammar' && !existing.has(id)
+        );
+
+        if (stale.length > 0) {
+          removeAll(stale);
+        }
+
+        const { add, known } = newGrammarSiblings(store, idsByPoint, knownToday, dayNumber());
+
+        writeStorageItem(GRAMMAR_CARDS_KNOWN_KEY, JSON.stringify(known));
+
+        if (add.length > 0) {
+          addScheduled(add);
+        }
       }
-
-      const idsByPoint = grammarCardIdsByPoint();
-      const existing = new Set([...idsByPoint.values()].flat());
-      const stale = Object.keys(store.cards).filter(
-        (id) => grammarPointKey(id) !== null && !existing.has(id)
-      );
-
-      if (stale.length > 0) {
-        removeAll(stale);
-      }
-
-      const { add, known } = newGrammarSiblings(
-        store,
-        idsByPoint,
-        readKnown(),
-        grammarPointKey,
-        dayNumber()
-      );
-
-      writeStorageItem(GRAMMAR_CARDS_KNOWN_KEY, JSON.stringify(known));
-
-      if (add.length > 0) {
-        addScheduled(add);
-      }
-    });
+    );
 
     return () => {
       cancelled = true;
     };
-    // Only a change in which points are on the list needs a new check.
+    // Only a change in which grammar cards are on the list needs a new check.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [points]);
+  }, [cardIds, moving]);
 
   return null;
 }

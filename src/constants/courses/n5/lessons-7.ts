@@ -56,7 +56,10 @@ export const n5Lesson7: Lesson = {
     {
       word: 'かけます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to make (a phone call)', vi: 'gọi (điện thoại)' }
+      meaning: {
+        en: 'to make (a phone call: でんわを ～)',
+        vi: 'gọi (でんわを ～: gọi điện thoại)'
+      }
     },
     {
       word: '{手|て}',
@@ -91,7 +94,7 @@ export const n5Lesson7: Lesson = {
     {
       word: 'パソコン',
       partOfSpeech: 'noun',
-      meaning: { en: 'personal computer', vi: 'personal computer - máy vi tính cá nhân' }
+      meaning: { en: 'personal computer', vi: 'personal computer - máy tính' }
     },
     {
       word: 'ケータイ',
@@ -111,7 +114,7 @@ export const n5Lesson7: Lesson = {
     {
       word: 'パンチ',
       partOfSpeech: 'noun',
-      meaning: { en: 'hole punch', vi: 'punch - cái đục lỗ' }
+      meaning: { en: 'hole punch', vi: 'punch - cái bấm lỗ giấy' }
     },
     {
       word: 'ホッチキス',
@@ -151,7 +154,7 @@ export const n5Lesson7: Lesson = {
     {
       word: '{荷|に}{物|もつ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'luggage, package', vi: 'đồ đạc, hành lý' }
+      meaning: { en: 'luggage, package', vi: 'hành lý, kiện hàng' }
     },
     {
       word: 'お{金|かね}',
@@ -161,7 +164,7 @@ export const n5Lesson7: Lesson = {
     {
       word: '{切|きっ}{符|ぷ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'transport ticket', vi: 'vé tàu, xe' }
+      meaning: { en: 'transport ticket', vi: 'vé tàu xe' }
     },
     {
       word: 'クリスマス',
@@ -213,7 +216,7 @@ export const n5Lesson7: Lesson = {
     {
       word: 'これから',
       partOfSpeech: 'adverb',
-      meaning: { en: 'from now on, after this', vi: 'từ bây giờ, sau đây' }
+      meaning: { en: 'from now on, after this', vi: 'từ giờ, bây giờ (sắp làm gì)' }
     }
   ],
   phrases: [
@@ -227,7 +230,7 @@ export const n5Lesson7: Lesson = {
       partOfSpeech: 'expression',
       meaning: {
         en: 'Welcome. (greeting a visitor to your home)',
-        vi: 'Hoan nghênh anh/chị đã đến chơi.'
+        vi: 'Chào mừng anh/chị đến chơi.'
       }
     },
     {
@@ -240,7 +243,7 @@ export const n5Lesson7: Lesson = {
       partOfSpeech: 'expression',
       meaning: {
         en: "Excuse me. (said when entering someone else's home)",
-        vi: 'Xin phép tôi vào. (khi bước vào nhà người khác)'
+        vi: 'Tôi xin phép vào ạ. (khi bước vào nhà người khác)'
       }
     },
     {
@@ -253,7 +256,7 @@ export const n5Lesson7: Lesson = {
       partOfSpeech: 'expression',
       meaning: {
         en: 'I will start the meal. (said before eating or drinking)',
-        vi: 'Tôi xin dùng. (nói trước khi ăn hoặc uống)'
+        vi: 'Tôi xin phép dùng ạ. (nói trước khi ăn hoặc uống)'
       }
     },
     {
@@ -277,7 +280,7 @@ export const n5Lesson7: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'いらっしゃい。どうぞ お{上|あ}がり ください。',
-          meaning: { en: 'Welcome. Please come in.', vi: 'Hoan nghênh. Mời bạn vào.' }
+          meaning: { en: 'Welcome. Please come in.', vi: 'Chào mừng bạn. Mời bạn vào.' }
         },
         {
           speakerId: 'tom',
@@ -302,7 +305,7 @@ export const n5Lesson7: Lesson = {
         {
           speakerId: 'tom',
           ja: 'いただきます。',
-          meaning: { en: 'Thank you for the food.', vi: 'Tôi xin dùng.' }
+          meaning: { en: 'Thank you for the food.', vi: 'Tôi xin phép dùng ạ.' }
         }
       ]
     },
@@ -322,7 +325,7 @@ export const n5Lesson7: Lesson = {
         {
           speakerId: 'alex',
           ja: '{母|はは}に もらいました。',
-          meaning: { en: 'I got it from my mother.', vi: 'Tôi được mẹ cho.' }
+          meaning: { en: 'I got it from my mother.', vi: 'Mẹ tôi cho đấy.' }
         },
         {
           speakerId: 'mai',
@@ -445,8 +448,8 @@ export const n5Lesson7: Lesson = {
       ],
       answers: {
         explanation: {
-          en: 'Ask which tool or method with {何|なん}で. Answer with the tool + で.',
-          vi: 'Dùng {何|なん}で để hỏi làm bằng công cụ hay cách gì. Trả lời bằng công cụ + で.'
+          en: 'Ask which tool or method with {何|なん}で. Answer with the tool + で. なんで can also mean "why", so なにで is used too when you only mean "with what".',
+          vi: 'Dùng {何|なん}で để hỏi làm bằng công cụ hay cách gì. Trả lời bằng công cụ + で. なんで còn có nghĩa "tại sao", nên khi chỉ muốn hỏi "bằng gì" thì cũng nói なにで.'
         },
 
         highlights: ['何', 'で', 'か'],
@@ -582,8 +585,8 @@ export const n5Lesson7: Lesson = {
       highlights: ['に', 'を', ['あげます', 'あげました', '貸しました', '教えます']],
       title: { en: 'Giving to someone (に)', vi: 'Cho ai đó (に)' },
       explanation: {
-        en: 'Verbs such as あげます, {貸|か}します and {教|おし}えます pass something - an object, information, a skill - to another person. Mark that person with に.',
-        vi: 'Các động từ như あげます, {貸|か}します, {教|おし}えます chuyển một thứ gì đó - đồ vật, thông tin, kỹ năng - tới người khác. Đánh dấu người nhận bằng に.'
+        en: 'Verbs such as あげます, {貸|か}します and {教|おし}えます pass something - an object, information, a skill - to another person. Mark that person with に. When someone gives something to you, use もらいます (next point), not あげます.',
+        vi: 'Các động từ như あげます, {貸|か}します, {教|おし}えます chuyển một thứ gì đó - đồ vật, thông tin, kỹ năng - tới người khác. Đánh dấu người nhận bằng に. Khi người khác cho mình thì dùng もらいます (mục sau), không dùng あげます.'
       },
 
       examples: [
@@ -651,8 +654,8 @@ export const n5Lesson7: Lesson = {
       highlights: ['に', 'から', 'を', ['もらいました', '借りました', '習います']],
       title: { en: 'Receiving from someone (に / から)', vi: 'Nhận từ ai đó (に / から)' },
       explanation: {
-        en: 'Verbs such as もらいます, {借|か}ります and {習|なら}います bring something to you from someone. Mark the source with に or から. When the source is an organization - a company, a school, a bank - use から, not に.',
-        vi: 'Các động từ như もらいます, {借|か}ります, {習|なら}います nhận một thứ gì đó từ người khác. Đánh dấu nguồn bằng に hoặc から. Khi nguồn là một tổ chức - công ty, trường học, ngân hàng - thì dùng から, không dùng に.'
+        en: 'Verbs such as もらいます, {借|か}ります and {習|なら}います bring something to you from someone. Mark the source with に or から. When the source is an organization - a company, a school, a bank - use から, not に. The source cannot be "me": when you give something to someone, use あげます.',
+        vi: 'Các động từ như もらいます, {借|か}ります, {習|なら}います nhận một thứ gì đó từ người khác. Đánh dấu nguồn bằng に hoặc から. Khi nguồn là một tổ chức - công ty, trường học, ngân hàng - thì dùng から, không dùng に. Nguồn không thể là "tôi": khi mình cho người khác thì dùng あげます.'
       },
 
       examples: [
@@ -741,8 +744,8 @@ export const n5Lesson7: Lesson = {
       highlights: ['もう', 'ました'],
       title: { en: 'Already done (もう)', vi: 'Đã làm rồi (もう)' },
       explanation: {
-        en: 'もう means "already" and goes with the past form ました to say an action is finished as of now.',
-        vi: 'もう nghĩa là "đã, rồi", đi với dạng quá khứ ました để nói một hành động đã xong ở thời điểm hiện tại.'
+        en: 'もう means "already" and goes with the past form ました to say an action is finished as of now. Before an amount, もう means "more" instead: もう {一|いっ}{杯|ぱい} (one more cup; {一|いっ}{杯|ぱい} is "one cup").',
+        vi: 'もう nghĩa là "đã, rồi", đi với dạng quá khứ ました để nói một hành động đã xong ở thời điểm hiện tại. Riêng もう đứng trước số lượng thì nghĩa là "thêm": もう {一|いっ}{杯|ぱい} (thêm một ly, {一|いっ}{杯|ぱい} là "một ly").'
       },
       examples: [
         {
@@ -756,8 +759,8 @@ export const n5Lesson7: Lesson = {
       ],
       answers: {
         explanation: {
-          en: 'Answer a もう〜ましたか question with はい、もう〜ました, or with いいえ、まだです when it is not done. Do not answer with ませんでした - that would mean you never did it at all.',
-          vi: 'Trả lời câu hỏi もう〜ましたか bằng はい、もう〜ました, hoặc いいえ、まだです khi chưa xong. Không trả lời bằng ませんでした - câu đó có nghĩa là bạn chưa từng làm việc ấy.'
+          en: 'Answer a もう〜ましたか question with はい、もう〜ました, or with いいえ、まだです when it is not done. Do not answer with ませんでした - that only says you did not do it, not that it is still to be done. In this lesson まだ is used only in まだです.',
+          vi: 'Trả lời câu hỏi もう〜ましたか bằng はい、もう〜ました, hoặc いいえ、まだです khi chưa xong. Không trả lời bằng ませんでした - câu đó nghĩa là đã không làm, chứ không phải là chưa làm. Ở bài này まだ chỉ dùng trong まだです.'
         },
         examples: [
           {
@@ -828,14 +831,17 @@ export const n5Lesson7: Lesson = {
       examples: [
         {
           ja: 'この スプーンは すてきですね。',
+          display: 'この スプーン〔は〕 すてきですね。',
           meaning: { en: 'This spoon is lovely.', vi: 'Cái thìa này đẹp nhỉ.' }
         },
         {
           ja: 'お{茶|ちゃ}は いかがですか。',
+          display: 'お{茶|ちゃ}〔は〕 いかがですか。',
           meaning: { en: 'Would you like some tea?', vi: 'Bạn dùng trà nhé?' }
         },
         {
           ja: '{年|ねん}{賀|が}{状|じょう}を {書|か}きますか。',
+          display: '{年|ねん}{賀|が}{状|じょう}〔を〕 {書|か}きますか。',
           meaning: {
             en: "Are you writing New Year's cards?",
             vi: 'Bạn có viết thiếp mừng năm mới không?'
@@ -903,8 +909,8 @@ export const n5Lesson7: Lesson = {
             { id: 'c', label: { en: 'At Christmas', vi: 'Dịp Giáng sinh' }, ja: 'クリスマスに' },
             {
               id: 'd',
-              label: { en: 'Every Sunday', vi: 'Mỗi chủ nhật' },
-              ja: '{毎|まい}{週|しゅう} {日|にち}{曜|よう}{日|び}'
+              label: { en: 'On Sunday', vi: 'Chủ nhật' },
+              ja: '{日|にち}{曜|よう}{日|び}に'
             }
           ],
           correctId: 'a'
@@ -968,7 +974,7 @@ export const n5Lesson7: Lesson = {
     {
       id: 'reading-lesson7-lending',
       title: { en: 'Lending and borrowing', vi: 'Cho mượn và đi mượn' },
-      titleJa: '{貸|か}す・{借|か}りる',
+      titleJa: '{本|ほん}と お{金|かね}',
 
       lines: [
         {
@@ -979,8 +985,8 @@ export const n5Lesson7: Lesson = {
           }
         },
         {
-          ja: 'リンさんは {私|わたし}に メールを {送|おく}りました。',
-          meaning: { en: 'Lin sent me an email.', vi: 'Lin đã gửi email cho tôi.' }
+          ja: '{私|わたし}は リンさんに メールを もらいました。',
+          meaning: { en: 'I got an email from Lin.', vi: 'Tôi đã nhận được email của Lin.' }
         },
         {
           ja: '{私|わたし}は {銀|ぎん}{行|こう}から お{金|かね}を {借|か}りました。',
@@ -991,7 +997,7 @@ export const n5Lesson7: Lesson = {
         },
         {
           ja: 'これから {切|きっ}{符|ぷ}を {買|か}います。',
-          meaning: { en: 'I will buy a ticket after this.', vi: 'Sau đây tôi sẽ mua vé.' }
+          meaning: { en: 'I am going to buy a ticket now.', vi: 'Bây giờ tôi đi mua vé.' }
         }
       ],
       questions: [
@@ -1121,7 +1127,7 @@ export const n5Lesson7: Lesson = {
               label: { en: 'Paper', vi: 'Giấy' },
               ja: '{紙|かみ}'
             },
-            { id: 'd', label: { en: 'A present', vi: 'Quà' }, ja: 'プレゼント' }
+            { id: 'd', label: { en: 'Scissors', vi: 'Cái kéo' }, ja: 'はさみ' }
           ],
           correctId: 'a'
         },
@@ -1136,7 +1142,7 @@ export const n5Lesson7: Lesson = {
               label: { en: 'Yes, already', vi: 'Rồi, đã gửi' },
               ja: 'はい、もう {送|おく}りました'
             },
-            { id: 'b', label: { en: 'Not yet', vi: 'Chưa' }, ja: 'まだです' },
+            { id: 'b', label: { en: 'Not yet', vi: 'Chưa' }, ja: 'いいえ、まだです' },
             {
               id: 'c',
               label: { en: 'It will be sent tomorrow', vi: 'Mai mới gửi' },
@@ -1144,8 +1150,8 @@ export const n5Lesson7: Lesson = {
             },
             {
               id: 'd',
-              label: { en: 'The text does not say', vi: 'Bài không nói' },
-              ja: '{書|か}いて ありません'
+              label: { en: 'No, will not send it', vi: 'Không gửi' },
+              ja: 'いいえ、{送|おく}りません'
             }
           ],
           correctId: 'a'
@@ -1243,8 +1249,8 @@ export const n5Lesson7: Lesson = {
       kind: 'vocab',
       title: { en: "Someone else's family", vi: 'Gia đình người khác' },
       intro: {
-        en: "Polite words for another person's relatives. The prefixes お and ご plus the suffix さん show respect.",
-        vi: 'Từ lịch sự dùng cho người thân của người khác. Tiền tố お, ご cùng hậu tố さん thể hiện sự tôn trọng.'
+        en: "Polite words for another person's relatives. Most add さん at the end, and some add お or ご in front, to show respect. Learn which one goes with each word: お{兄|にい}さん, ご{両|りょう}{親|しん}. Do not use these words for your own family when you talk to someone else.",
+        vi: 'Từ lịch sự dùng cho người thân của người khác. Phần lớn thêm さん ở cuối, một số thêm お hoặc ご ở đầu để thể hiện sự tôn trọng. Từ nào đi với お, từ nào đi với ご thì nhớ theo từng từ: お{兄|にい}さん, ご{両|りょう}{親|しん}. Không dùng các từ này để nói về người nhà mình với người khác.'
       },
       items: [
         {
@@ -1322,18 +1328,6 @@ export const n5Lesson7: Lesson = {
           word: 'お{子|こ}さん',
           partOfSpeech: 'noun',
           meaning: { en: "children (someone else's)", vi: 'con (của người khác)' }
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { en: 'Names in this lesson', vi: 'Tên riêng trong bài' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: 'スペイン',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Spain', vi: 'Spain - Tây Ban Nha' }
         }
       ]
     }

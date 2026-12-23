@@ -1,4 +1,4 @@
-import { getAllCourseLessons } from '@/constants/courses/index.ts';
+import { courseLevelOf, getAllCourseLessons } from '@/constants/courses/index.ts';
 import {
   flashcardCardId,
   flashcardCardType,
@@ -43,8 +43,10 @@ function lessonFlashcards(lesson: Lesson): FlashcardEntry[] {
     ...(lesson.phrases ?? []).map((item) => ({ item, type: 'phrase' as const }))
   ];
 
-  return items.map(({ item, type }, index) => ({
-    id: flashcardCardId(lesson.number, index),
+  const level = courseLevelOf(lesson.number);
+
+  return items.map(({ item, type }) => ({
+    id: flashcardCardId(level, lesson.number, item.word),
     type,
     lessonNumber: lesson.number,
     item: vocabFlashcardItem(item)
@@ -60,19 +62,6 @@ export type GrammarFlashcardData = {
   /** The point on its lesson page: `/{level}/lesson-N#grammar-{position}`. */
   path: string;
 };
-
-let lessonLevels: Map<number, CourseLevel> | null = null;
-
-/** The course of a lesson, by its number (unique across the JLPT courses). */
-function levelOfLesson(lessonNumber: number): CourseLevel {
-  if (!lessonLevels) {
-    lessonLevels = new Map(
-      getAllCourseLessons().map(({ level, lesson }) => [lesson.number, level])
-    );
-  }
-
-  return lessonLevels.get(lessonNumber) ?? 'n5';
-}
 
 export type GrammarFlashcardEntry = {
   id: string;
@@ -94,17 +83,19 @@ function sentenceItem(example: GrammarExample): FlashcardItem {
 
 /** One card per grammar card sentence, in point order; each always shows its own sentence. */
 function lessonGrammarFlashcards(lesson: Lesson): GrammarFlashcardEntry[] {
+  const level = courseLevelOf(lesson.number);
+
   return lesson.grammar.flatMap((point, index) =>
-    (point.flashcardSentences ?? []).map((example, sentenceIndex) => ({
-      id: grammarCardId(lesson.number, index, sentenceIndex),
+    (point.flashcardSentences ?? []).map((example) => ({
+      id: grammarCardId(level, lesson.number, example.ja),
       type: 'grammar' as const,
       lessonNumber: lesson.number,
       item: sentenceItem(example),
       grammar: {
         point,
-        level: levelOfLesson(lesson.number),
+        level,
         lessonNumber: lesson.number,
-        path: `${lessonPath(levelOfLesson(lesson.number), lesson.id)}#${grammarPointAnchor(index)}`
+        path: `${lessonPath(level, lesson.id)}#${grammarPointAnchor(index)}`
       }
     }))
   );
@@ -126,7 +117,7 @@ function grammarCardMap() {
 
 let catalog: FlashcardEntry[] | null = null;
 
-/** Every course vocab and phrase card. Id is `{lessonNumber}:{index}` in vocab-then-phrases order. */
+/** Every course vocab and phrase card. Id is `{level}:{lessonNumber}:{word}`, in vocab-then-phrases order. */
 export function allFlashcards(): FlashcardEntry[] {
   if (!catalog) {
     catalog = getAllCourseLessons().flatMap(({ lesson }) => lessonFlashcards(lesson));
@@ -277,7 +268,7 @@ export type ResolvableFlashcard = {
 export type FlashcardLesson = { level: CourseLevel; number: number; path: string };
 
 function flashcardLesson(lessonNumber: number): FlashcardLesson {
-  const level = levelOfLesson(lessonNumber);
+  const level = courseLevelOf(lessonNumber);
 
   return { level, number: lessonNumber, path: lessonPath(level, `lesson-${lessonNumber}`) };
 }
@@ -377,14 +368,11 @@ export function flashcardsByIds(ids: readonly string[]): FlashcardEntry[] {
   });
 }
 
-/** Every grammar card id, grouped by grammar point (`grammar:{lesson}:{point}`), in sentence order. */
-export function grammarCardIdsByPoint(): Map<string, string[]> {
-  const byPoint = new Map<string, string[]>();
-
-  for (const id of grammarCardMap().keys()) {
-    const point = id.split(':').slice(0, 3).join(':');
-    byPoint.set(point, [...(byPoint.get(point) ?? []), id]);
-  }
-
-  return byPoint;
+/** The card ids of each grammar point, in sentence order. */
+export function grammarCardIdsByPoint(): string[][] {
+  return getAllCourseLessons().flatMap(({ level, lesson }) =>
+    lesson.grammar.map((point) =>
+      (point.flashcardSentences ?? []).map(({ ja }) => grammarCardId(level, lesson.number, ja))
+    )
+  );
 }

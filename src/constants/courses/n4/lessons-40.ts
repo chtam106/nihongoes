@@ -153,7 +153,7 @@ export const n4Lesson40: Lesson = {
       meaning: { en: 'weight', vi: 'trọng lượng' }
     },
     {
-      word: '{高|たか}{さ|さ}',
+      word: '{高|たか}さ',
       partOfSpeech: 'noun',
       meaning: { en: 'height', vi: 'chiều cao' }
     },

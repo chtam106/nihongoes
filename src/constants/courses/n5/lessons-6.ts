@@ -66,7 +66,7 @@ export const n5Lesson6: Lesson = {
     {
       word: '{会|あ}います',
       partOfSpeech: 'verb',
-      meaning: { en: 'to meet (a friend)', vi: 'gặp (bạn)' }
+      meaning: { en: 'to meet (someone)', vi: 'gặp (ai đó)' }
     },
     {
       word: 'ごはん',
@@ -136,12 +136,15 @@ export const n5Lesson6: Lesson = {
     {
       word: '{牛|ぎゅう}{乳|にゅう}',
       partOfSpeech: 'noun',
-      meaning: { en: 'milk', vi: 'sữa bò, sữa' }
+      meaning: { en: "cow's milk (to drink)", vi: 'sữa bò (để uống)' }
     },
     {
       word: 'ミルク',
       partOfSpeech: 'noun',
-      meaning: { en: 'milk', vi: 'milk - sữa' }
+      meaning: {
+        en: 'milk (in general, also for coffee)',
+        vi: 'milk - sữa (nói chung, cả sữa cho vào cà phê)'
+      }
     },
     {
       word: 'ジュース',
@@ -181,12 +184,12 @@ export const n5Lesson6: Lesson = {
     {
       word: 'ビデオ',
       partOfSpeech: 'noun',
-      meaning: { en: 'video, video player', vi: 'băng video, đầu video' }
+      meaning: { en: 'video, videotape', vi: 'video, băng video' }
     },
     {
       word: '{店|みせ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'shop, store', vi: 'cửa hàng, tiệm' }
+      meaning: { en: 'shop, store, restaurant', vi: 'cửa hàng, tiệm, quán' }
     },
     {
       word: '{庭|にわ}',
@@ -211,8 +214,7 @@ export const n5Lesson6: Lesson = {
     {
       word: 'お{花|はな}{見|み}',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: { vi: 'verb' },
-      meaning: { en: 'cherry-blossom viewing', vi: 'ngắm hoa anh đào' }
+      meaning: { en: 'cherry-blossom viewing', vi: 'buổi ngắm hoa anh đào' }
     },
     {
       word: '{何|なに}',
@@ -315,14 +317,14 @@ export const n5Lesson6: Lesson = {
         {
           speakerId: 'tom',
           ja: 'いいですね。どこで しますか。',
-          meaning: { en: 'Sounds good. Where shall we go?', vi: 'Hay quá nhỉ. Đi ở đâu?' }
+          meaning: { en: 'Sounds good. Where shall we go?', vi: 'Hay quá nhỉ. Ngắm hoa ở đâu?' }
         },
         {
           speakerId: 'yuki',
           ja: '{大|おお}{阪|さか}{城|じょう}で します。10{時|じ}に {駅|えき}で {会|あ}いましょう。',
           meaning: {
             en: 'At Osaka Castle. Let us meet at the station at 10.',
-            vi: 'Ở Osaka Castle. 10 giờ gặp nhau ở ga nhé.'
+            vi: 'Ở lâu đài Osaka. 10 giờ gặp nhau ở ga nhé.'
           }
         },
         {
@@ -353,10 +355,10 @@ export const n5Lesson6: Lesson = {
         },
         {
           speakerId: 'ken',
-          ja: '{卵|たまご}と {野|や}{菜|さい}を {買|か}います。それから パンも {買|か}います。',
+          ja: '{卵|たまご}と {野|や}{菜|さい}を {買|か}います。それから パンを {買|か}います。',
           meaning: {
-            en: 'Eggs and vegetables. After that, bread too.',
-            vi: 'Tôi mua trứng và rau. Sau đó mua cả bánh mì.'
+            en: 'I will buy eggs and vegetables. After that, bread.',
+            vi: 'Tôi mua trứng và rau. Sau đó mua bánh mì.'
           }
         },
         {
@@ -448,8 +450,8 @@ export const n5Lesson6: Lesson = {
       highlights: ['を'],
       title: { en: 'Object with を', vi: 'Tân ngữ với を' },
       explanation: {
-        en: 'を marks the direct object of a transitive verb - the thing the action affects. It is written を but pronounced "o", and the character を is used only for this particle.',
-        vi: 'を chỉ tân ngữ trực tiếp của ngoại động từ - đối tượng mà hành động tác động tới. Viết là を nhưng đọc là "o", và chữ を chỉ dùng cho trợ từ này.'
+        en: 'を marks the direct object of a transitive verb - the thing the action affects. The object + を comes first and the verb ends the sentence. It is written を but pronounced "o", and the character を is used only for this particle. {会|あ}います takes に, not を: {友|とも}{達|だち}に {会|あ}います (I meet a friend).',
+        vi: 'を chỉ tân ngữ trực tiếp của ngoại động từ - đối tượng mà hành động tác động tới. Ngược với tiếng Việt, tân ngữ + を đứng trước, động từ đứng cuối câu. Viết là を nhưng đọc là "o", và chữ を chỉ dùng cho trợ từ này. Riêng {会|あ}います đi với に, không đi với を: {友|とも}{達|だち}に {会|あ}います (tôi gặp bạn bè).'
       },
       examples: [
         {
@@ -478,8 +480,8 @@ export const n5Lesson6: Lesson = {
       pattern: 'N を します',
       flashcardSentences: [
         {
-          ja: '{週|しゅう}{末|まつ} テニスを します。',
-          meaning: { en: 'I play tennis on weekends.', vi: 'Cuối tuần tôi chơi quần vợt.' }
+          ja: '{日|にち}{曜|よう}{日|び} テニスを します。',
+          meaning: { en: 'I play tennis on Sundays.', vi: 'Chủ nhật tôi chơi quần vợt.' }
         }
       ],
       clozes: [
@@ -540,21 +542,21 @@ export const n5Lesson6: Lesson = {
       pattern: '{何|なに} を しますか',
       flashcardSentences: [
         {
-          ja: '{週|しゅう}{末|まつ} {何|なに}を しますか。',
-          meaning: { en: 'What will you do on the weekend?', vi: 'Cuối tuần bạn làm gì?' }
+          ja: '{日|にち}{曜|よう}{日|び} {何|なに}を しますか。',
+          meaning: { en: 'What will you do on Sunday?', vi: 'Chủ nhật bạn làm gì?' }
         },
         {
           ja: 'サッカーを します。',
           meaning: {
-            en: 'I play soccer. (answer to "What do you do on weekends?")',
-            vi: 'Tôi chơi bóng đá. (trả lời câu "Cuối tuần bạn làm gì?")'
+            en: 'I will play soccer. (answer to "What will you do on Sunday?")',
+            vi: 'Tôi chơi bóng đá. (trả lời câu "Chủ nhật bạn làm gì?")'
           }
         },
         {
           ja: '{何|なに}も しません。',
           meaning: {
-            en: 'I don\'t do anything. (answer to "What do you do on weekends?")',
-            vi: 'Tôi không làm gì cả. (trả lời câu "Cuối tuần bạn làm gì?")'
+            en: 'I won\'t do anything. (answer to "What will you do on Sunday?")',
+            vi: 'Tôi không làm gì cả. (trả lời câu "Chủ nhật bạn làm gì?")'
           }
         }
       ],
@@ -668,8 +670,8 @@ export const n5Lesson6: Lesson = {
       highlights: ['何', 'です', 'か', 'の', 'で', 'を'],
       title: { en: 'When to read なん and なに', vi: 'Khi nào đọc なん, khi nào なに' },
       explanation: {
-        en: 'なん and なに are the same word. Read it なん before a word starting with a た / だ / な sound, and before a counter. Read it なに elsewhere. なんで asks the means of transport; use なにで when you need to rule out the "why" reading.',
-        vi: 'なん và なに là cùng một từ. Đọc なん khi đứng trước từ bắt đầu bằng âm hàng た / だ / な và khi đứng trước lượng từ. Các trường hợp khác đọc なに. なんで hỏi phương tiện. Khi cần loại bỏ nghĩa "tại sao" thì dùng なにで.'
+        en: 'なん and なに are the same word. Read it なん before です, で, の and before a counter ({何|なん}{時|じ}, {何|なん}{番|ばん}). Read it なに before が, を and も. なんで asks the means of transport. It can also mean "why", so people also say なにで to ask only "by what means" (an exception to the rule above).',
+        vi: 'なん và なに là cùng một từ. Đọc なん khi đứng trước です, で, の và trước đơn vị đếm ({何|なん}{時|じ}, {何|なん}{番|ばん}). Đọc なに khi đứng trước が, を và も. なんで hỏi phương tiện. なんで còn có nghĩa "tại sao", nên khi chỉ muốn hỏi "bằng gì", người Nhật cũng nói なにで (trường hợp ngoại lệ).'
       },
       examples: [
         {
@@ -852,8 +854,8 @@ export const n5Lesson6: Lesson = {
       examples: [],
       answers: {
         explanation: {
-          en: 'Accept with ええ plus いいですね or the ましょう form. To decline gently, trail off with すみません、ちょっと... instead of saying no outright.',
-          vi: 'Nhận lời bằng ええ kèm いいですね hoặc dạng ましょう. Muốn từ chối nhẹ nhàng thì bỏ lửng すみません、ちょっと... thay vì nói không thẳng.'
+          en: 'Accept with ええ plus いいですね or the ましょう form. To decline gently, trail off with すみません、ちょっと... instead of saying no outright. ちょっと means "a little", and left unfinished like this it hints that it is not convenient.',
+          vi: 'Nhận lời bằng ええ kèm いいですね hoặc dạng ましょう. Muốn từ chối nhẹ nhàng thì bỏ lửng すみません、ちょっと... thay vì từ chối thẳng. ちょっと vốn nghĩa là "một chút", nói lửng như vậy là ngụ ý không tiện.'
         },
         examples: [
           {
@@ -925,7 +927,7 @@ export const n5Lesson6: Lesson = {
       title: { en: 'Proposing with ましょう', vi: 'Đề xuất bằng ましょう' },
       explanation: {
         en: "ましょう actively proposes doing something together, and is also how you accept an invitation. Compared with ませんか it pushes the plan more, so ませんか shows more respect for the listener's wishes.",
-        vi: 'ましょう chủ động rủ cùng làm việc gì, và cũng dùng để nhận lời mời. ませんか để người nghe tự quyết định, còn ましょう đẩy kế hoạch đi tới.'
+        vi: 'ましょう chủ động rủ cùng làm việc gì, và cũng dùng để nhận lời mời. ませんか để người nghe tự quyết định, còn ましょう dùng khi nghĩ người nghe cũng đồng ý, hoặc để chốt việc cùng làm.'
       },
       examples: [
         {
@@ -1010,7 +1012,7 @@ export const n5Lesson6: Lesson = {
     {
       id: 'reading-lesson6-meals',
       title: { en: 'My meals', vi: 'Bữa ăn của tôi' },
-      titleJa: '{私|わたし}の {食|しょく}{事|じ}',
+      titleJa: '{私|わたし}の ごはん',
 
       lines: [
         {
@@ -1025,14 +1027,14 @@ export const n5Lesson6: Lesson = {
           }
         },
         {
-          ja: '{昼|ひる}ごはんは {会|かい}{社|しゃ}で {食|た}べます。',
-          meaning: { en: 'I eat lunch at the office.', vi: 'Bữa trưa tôi ăn ở công ty.' }
+          ja: '{会|かい}{社|しゃ}で {昼|ひる}ごはんを {食|た}べます。',
+          meaning: { en: 'I eat lunch at the office.', vi: 'Tôi ăn bữa trưa ở công ty.' }
         },
         {
-          ja: '{晩|ばん}ごはんは うちで {食|た}べます。いつも {魚|さかな}を {食|た}べます。',
+          ja: 'うちで {晩|ばん}ごはんを {食|た}べます。{晩|ばん}は いつも {魚|さかな}を {食|た}べます。',
           meaning: {
-            en: 'I eat dinner at home. I always eat fish.',
-            vi: 'Bữa tối tôi ăn ở nhà. Tôi luôn ăn cá.'
+            en: 'I eat dinner at home. In the evening I always eat fish.',
+            vi: 'Tôi ăn bữa tối ở nhà. Buổi tối tôi luôn ăn cá.'
           }
         }
       ],
@@ -1040,10 +1042,10 @@ export const n5Lesson6: Lesson = {
         {
           id: 'q1',
           question: {
-            en: 'What does the speaker drink at breakfast?',
-            vi: 'Bữa sáng người nói uống gì?'
+            en: 'What does the speaker drink in the morning?',
+            vi: 'Buổi sáng người nói uống gì?'
           },
-          ja: '{朝|あさ}ごはんに {何|なに}を {飲|の}みますか。',
+          ja: '{朝|あさ} {何|なに}を {飲|の}みますか。',
 
           choices: [
             {
@@ -1068,7 +1070,7 @@ export const n5Lesson6: Lesson = {
         {
           id: 'q2',
           question: { en: 'Where does the speaker eat lunch?', vi: 'Người nói ăn trưa ở đâu?' },
-          ja: '{昼|ひる}ごはんは どこで {食|た}べますか。',
+          ja: 'どこで {昼|ひる}ごはんを {食|た}べますか。',
 
           choices: [
             { id: 'a', label: { en: 'At home', vi: 'Ở nhà' }, ja: 'うちで' },
@@ -1093,10 +1095,10 @@ export const n5Lesson6: Lesson = {
         {
           id: 'q3',
           question: {
-            en: 'What does the speaker always eat for dinner?',
-            vi: 'Bữa tối luôn ăn gì?'
+            en: 'What does the speaker always eat in the evening?',
+            vi: 'Buổi tối người nói luôn ăn gì?'
           },
-          ja: '{晩|ばん}ごはんは いつも {何|なに}を {食|た}べますか。',
+          ja: '{晩|ばん}は いつも {何|なに}を {食|た}べますか。',
 
           choices: [
             {
@@ -1136,8 +1138,8 @@ export const n5Lesson6: Lesson = {
         {
           ja: 'それから {店|みせ}で ジュースを {買|か}いました。',
           meaning: {
-            en: 'After that we bought juice at a shop.',
-            vi: 'Sau đó chúng tôi mua nước hoa quả ở cửa hàng.'
+            en: 'After that I bought juice at a shop.',
+            vi: 'Sau đó tôi mua nước hoa quả ở cửa hàng.'
           }
         },
         {
@@ -1163,7 +1165,7 @@ export const n5Lesson6: Lesson = {
           choices: [
             {
               id: 'a',
-              label: { en: 'A friend', vi: 'Một người bạn' },
+              label: { en: 'A friend', vi: 'Bạn bè' },
               ja: '{友|とも}{達|だち}と'
             },
             {
@@ -1186,7 +1188,10 @@ export const n5Lesson6: Lesson = {
         },
         {
           id: 'q2',
-          question: { en: 'What did they buy at the shop?', vi: 'Họ mua gì ở cửa hàng?' },
+          question: {
+            en: 'What did the speaker buy at the shop?',
+            vi: 'Người nói mua gì ở cửa hàng?'
+          },
           ja: '{店|みせ}で {何|なに}を {買|か}いましたか。',
 
           choices: [
@@ -1228,8 +1233,8 @@ export const n5Lesson6: Lesson = {
             },
             {
               id: 'd',
-              label: { en: 'Went shopping', vi: 'Đi mua sắm' },
-              ja: '{買|か}い{物|もの}を しました'
+              label: { en: 'Played soccer', vi: 'Chơi bóng đá' },
+              ja: 'サッカーを しました'
             }
           ],
           correctId: 'c'
@@ -1239,7 +1244,7 @@ export const n5Lesson6: Lesson = {
     {
       id: 'reading-lesson6-invitation',
       title: { en: 'An invitation', vi: 'Một lời mời' },
-      titleJa: 'さそい',
+      titleJa: 'お{花|はな}{見|み}',
       lines: [
         {
           ja: 'あした いっしょに お{花|はな}{見|み}を しませんか。',
@@ -1256,18 +1261,15 @@ export const n5Lesson6: Lesson = {
           }
         },
         {
-          ja: '{庭|にわ}で {写|しゃ}{真|しん}を {撮|と}りましょう。',
+          ja: '{大|おお}{阪|さか}{城|じょう}で {写|しゃ}{真|しん}を {撮|と}りましょう。',
           meaning: {
-            en: 'Let us take photos in the garden.',
-            vi: 'Chúng ta chụp ảnh ở vườn nhé.'
+            en: 'Let us take photos at Osaka Castle.',
+            vi: 'Chúng ta chụp ảnh ở lâu đài Osaka nhé.'
           }
         },
         {
-          ja: '{昼|ひる}ごはんは {店|みせ}で {食|た}べませんか。',
-          meaning: {
-            en: 'Shall we have lunch at a shop?',
-            vi: 'Bữa trưa ăn ở cửa hàng nhé?'
-          }
+          ja: '{店|みせ}で {昼|ひる}ごはんを {食|た}べませんか。',
+          meaning: { en: 'Shall we have lunch at a restaurant?', vi: 'Ăn trưa ở quán nhé?' }
         }
       ],
       questions: [
@@ -1284,8 +1286,8 @@ export const n5Lesson6: Lesson = {
             },
             {
               id: 'b',
-              label: { en: 'In the garden', vi: 'Ở vườn' },
-              ja: '{庭|にわ}で'
+              label: { en: 'At Osaka Castle', vi: 'Ở lâu đài Osaka' },
+              ja: '{大|おお}{阪|さか}{城|じょう}で'
             },
             {
               id: 'c',
@@ -1327,8 +1329,11 @@ export const n5Lesson6: Lesson = {
         },
         {
           id: 'q3',
-          question: { en: 'What do they plan to do in the garden?', vi: 'Ở vườn họ định làm gì?' },
-          ja: '{庭|にわ}で {何|なに}を しますか。',
+          question: {
+            en: 'What do they plan to do at Osaka Castle?',
+            vi: 'Ở lâu đài Osaka họ định làm gì?'
+          },
+          ja: '{大|おお}{阪|さか}{城|じょう}で {何|なに}を しますか。',
 
           choices: [
             {
@@ -1416,7 +1421,7 @@ export const n5Lesson6: Lesson = {
         {
           word: 'たまねぎ',
           partOfSpeech: 'noun',
-          meaning: { en: 'onion', vi: 'củ hành' }
+          meaning: { en: 'onion', vi: 'hành tây' }
         },
         {
           word: 'にんじん',
@@ -1519,7 +1524,7 @@ export const n5Lesson6: Lesson = {
         {
           word: 'いわし',
           partOfSpeech: 'noun',
-          meaning: { en: 'sardine', vi: 'cá trích' }
+          meaning: { en: 'sardine', vi: 'cá mòi' }
         },
         {
           word: 'さば',
@@ -1594,44 +1599,8 @@ export const n5Lesson6: Lesson = {
       ],
       notes: [
         {
-          en: 'Japan imports over half of its food. Self-sufficiency in 2010 was 59% for grains, 81% for vegetables, 38% for fruit, 56% for meat, and 60% for seafood - but rice alone reached 100%.',
-          vi: 'Nhật Bản nhập khẩu hơn một nửa lượng thực phẩm. Tỷ lệ tự cấp năm 2010 là 59% với ngũ cốc, 81% với rau củ, 38% với trái cây, 56% với thịt và 60% với hải sản - riêng gạo đạt 100%.'
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { en: 'Names in this lesson', vi: 'Tên riêng trong bài' },
-      includeInQuiz: false,
-      intro: {
-        en: 'A country plus the fictional shop names the textbook uses in its examples.',
-        vi: 'Một quốc gia cùng các tên cửa hàng giả định mà giáo trình dùng trong ví dụ.'
-      },
-      items: [
-        {
-          word: 'メキシコ',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Mexico', vi: 'Mexico' }
-        },
-        {
-          word: '{大|おお}{阪|さか}デパート',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Osaka Department Store', vi: 'Bách hóa Osaka' }
-        },
-        {
-          word: 'つるや',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Tsuruya (a restaurant)', vi: 'Tsuruya (một nhà hàng)' }
-        },
-        {
-          word: 'フランス{屋|や}',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Furansuya (a supermarket)', vi: 'Furansuya (một siêu thị)' }
-        },
-        {
-          word: '{毎|まい}{日|にち}{屋|や}',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Mainichiya (a supermarket)', vi: 'Mainichiya (một siêu thị)' }
+          en: 'Counted in calories, Japan produces only about 39% of its food (2010). Counted by weight, the share was 59% for grains eaten as food, 81% for vegetables, 38% for fruit, 56% for meat, and 60% for seafood - but rice alone reached 100%.',
+          vi: 'Tính theo calo, Nhật Bản chỉ tự cấp khoảng 39% lượng thực phẩm (năm 2010). Tính theo khối lượng, tỷ lệ tự cấp là 59% với ngũ cốc dùng làm lương thực, 81% với rau củ, 38% với trái cây, 56% với thịt và 60% với hải sản - riêng gạo đạt 100%.'
         }
       ]
     }

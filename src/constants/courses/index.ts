@@ -48,6 +48,17 @@ export function getAllCourseLessons(): CourseLessonRef[] {
   );
 }
 
+let levelByLesson: Map<number, CourseLevel> | null = null;
+
+/** The course of a lesson, by its number (unique across the JLPT courses). */
+export function courseLevelOf(lessonNumber: number): CourseLevel {
+  levelByLesson ??= new Map(
+    getAllCourseLessons().map(({ level, lesson }) => [lesson.number, level])
+  );
+
+  return levelByLesson.get(lessonNumber) ?? 'n5';
+}
+
 /** Vocabulary items from reference blocks (vocab groups only). */
 export function referenceVocabItems(
   reference?: ReferenceBlock[],

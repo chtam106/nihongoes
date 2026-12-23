@@ -169,9 +169,7 @@ export const n4Lesson49: Lesson = {
       word: '{講|こう}{演|えん}{会|かい}',
       partOfSpeech: 'noun',
       meaning: { en: 'lecture, public talk', vi: 'buổi nói chuyện' }
-    }
-  ],
-  phrases: [
+    },
     {
       word: '{一|いち}{年|ねん}{一|いっ}{組|くみ}',
       reading: 'いちねん いっくみ',
@@ -182,7 +180,9 @@ export const n4Lesson49: Lesson = {
       word: '{熱|ねつ}を {出|だ}します',
       partOfSpeech: 'verb',
       meaning: { en: 'to have a fever', vi: 'bị sốt' }
-    },
+    }
+  ],
+  phrases: [
     {
       word: 'よろしく お{伝|つた}え ください。',
       partOfSpeech: 'expression',
@@ -457,8 +457,8 @@ export const n4Lesson49: Lesson = {
       highlights: ['いらっしゃ', '召し上が', 'おっしゃ', 'なさ', 'ご覧', 'ご存じ'],
       title: { en: 'Special honorific verbs', vi: 'Động từ kính ngữ đặc biệt' },
       explanation: {
-        en: 'Some verbs have dedicated honorific forms: います/{行|ぎょう}きます/{来|き}ます→いらっしゃいます, たべます/のみます→{召|め}し{上|あ}がります, いいます→おっしゃいます, します→なさいます, みます→ご{覧|らん}になります, しっています→ご{存|ぞん}じです. いらっしゃる conjugates irregularly (いらっしゃいます, not いらっしゃります).',
-        vi: 'Một số động từ có dạng kính ngữ riêng: います/{行|ぎょう}きます/{来|き}ます→いらっしゃいます, たべます/のみます→{召|め}し{上|あ}がります, いいます→おっしゃいます, します→なさいます, みます→ご{覧|らん}になります, しっています→ご{存|ぞん}じです. いらっしゃる chia bất quy tắc (いらっしゃいます, không いらっしゃります).'
+        en: 'Some verbs have dedicated honorific forms: います/{行|い}きます/{来|き}ます→いらっしゃいます, たべます/のみます→{召|め}し{上|あ}がります, いいます→おっしゃいます, します→なさいます, みます→ご{覧|らん}になります, しっています→ご{存|ぞん}じです. いらっしゃる conjugates irregularly (いらっしゃいます, not いらっしゃります).',
+        vi: 'Một số động từ có dạng kính ngữ riêng: います/{行|い}きます/{来|き}ます→いらっしゃいます, たべます/のみます→{召|め}し{上|あ}がります, いいます→おっしゃいます, します→なさいます, みます→ご{覧|らん}になります, しっています→ご{存|ぞん}じです. いらっしゃる chia bất quy tắc (いらっしゃいます, không いらっしゃります).'
       },
 
       examples: [
@@ -571,8 +571,8 @@ export const n4Lesson49: Lesson = {
       highlights: ['お', 'ご'],
       title: { en: 'Honorific お/ご prefixes', vi: 'Tiền tố kính ngữ お/ご' },
       explanation: {
-        en: 'Attach お (native words) or ご (Sino-Japanese) to nouns, na-adjectives, and some i-adjectives to show respect. For example: お{国|くに}, お{名|めい}{前|まえ}, お{元|げん}{気|き}, お{忙|いそが}しい; ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{自|じ}{由|ゆう}に.',
-        vi: 'Gắn お (từ thuần Nhật) hoặc ご (Hán-Nhật) vào danh từ, tính từ な, một số tính từ い để thể hiện kính trọng. Ví dụ với お: お{国|くに}, お{名|めい}{前|まえ}, お{元|げん}{気|き}, お{忙|いそが}しい. Với ご: ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{自|じ}{由|ゆう}に.'
+        en: 'Attach お (native words) or ご (Sino-Japanese) to nouns, na-adjectives, and some i-adjectives to show respect. For example: お{国|くに}, お{名|な}{前|まえ}, お{元|げん}{気|き}, お{忙|いそが}しい; ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{自|じ}{由|ゆう}に.',
+        vi: 'Gắn お (từ thuần Nhật) hoặc ご (Hán-Nhật) vào danh từ, tính từ な, một số tính từ い để thể hiện kính trọng. Ví dụ với お: お{国|くに}, お{名|な}{前|まえ}, お{元|げん}{気|き}, お{忙|いそが}しい. Với ご: ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{自|じ}{由|ゆう}に.'
       },
 
       examples: [
@@ -711,7 +711,7 @@ export const n4Lesson49: Lesson = {
       layout: 'stacked',
       rows: [
         {
-          number: '1{月|がつ}1{日|にち}〜3日',
+          number: '1{月|がつ}{1日|ついたち}〜{3日|みっか}',
 
           ja: 'お{正|しょう}{月|がつ}',
 
@@ -722,7 +722,7 @@ export const n4Lesson49: Lesson = {
           }
         },
         {
-          number: '2{月|がつ}3{日|にち}ごろ',
+          number: '2{月|がつ}{3日|みっか}ごろ',
 
           ja: '{豆|まめ}まき',
 
@@ -733,7 +733,7 @@ export const n4Lesson49: Lesson = {
           }
         },
         {
-          number: '3{月|がつ}3{日|にち}',
+          number: '3{月|がつ}{3日|みっか}',
 
           ja: 'ひな{祭|まつ}り',
 
@@ -744,7 +744,7 @@ export const n4Lesson49: Lesson = {
           }
         },
         {
-          number: '5{月|がつ}5{日|にち}',
+          number: '5{月|がつ}{5日|いつか}',
 
           ja: 'こどもの{日|にち}',
 
@@ -755,7 +755,7 @@ export const n4Lesson49: Lesson = {
           }
         },
         {
-          number: '7{月|がつ}7{日|にち}',
+          number: '7{月|がつ}{7日|なのか}',
 
           ja: '{七|しち}{夕|たな}',
 

@@ -494,7 +494,7 @@ export const n4Lesson45: Lesson = {
         {
           id: 'q2',
           question: { en: 'What did the friend suggest?', vi: 'Người bạn đã gợi ý gì?' },
-          ja: '{友|とも}{達|だち}は {何|なに}と {言|い}いましたか。',
+          ja: '{友|とも}{達|だち}は {何|なん}と {言|い}いましたか。',
 
           choices: [
             {
@@ -578,7 +578,7 @@ export const n4Lesson45: Lesson = {
           meaning: { en: 'dentistry', vi: 'khoa nha' }
         },
         {
-          ja: '{受|う}{付|つけ}',
+          ja: '{受|うけ}{付|つけ}',
 
           meaning: { en: 'reception', vi: 'lễ tân' }
         },

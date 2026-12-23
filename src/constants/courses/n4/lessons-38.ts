@@ -488,7 +488,7 @@ export const n4Lesson38: Lesson = {
           before: '{電|でん}{気|き}を ',
           answer: '{消|け}す',
           after: ' のを {忘|わす}れました。',
-          distractors: ['{消|け}します', '{消|け}えて', '{消|け}えた'],
+          distractors: ['{消|け}します', '{消|き}えて', '{消|き}えた'],
           meaning: { en: 'I forgot to turn off the light.', vi: 'Tôi quên tắt đèn.' }
         },
         {
@@ -695,7 +695,7 @@ export const n4Lesson38: Lesson = {
       ],
       clozes: [
         {
-          before: '{日|に}{記|き}を {書|か}き{始|はじ}めた ',
+          before: '{日|にっ}{記|き}を {書|か}き{始|はじ}めた ',
           answer: 'のに',
           after: '、3{日|か}で やめました。',
           distractors: ['ので', 'から', 'ために'],
@@ -733,7 +733,7 @@ export const n4Lesson38: Lesson = {
       },
       examples: [
         {
-          ja: '{日|か}{記|き}を {書|か}き{始|はじ}めた のに、3{日|か}で やめました。',
+          ja: '{日|にっ}{記|き}を {書|か}き{始|はじ}めた のに、3{日|か}で やめました。',
           meaning: {
             en: 'I started a diary, but I quit after only three days.',
             vi: 'Tôi bắt đầu viết nhật ký, nhưng chỉ ba ngày là bỏ.'

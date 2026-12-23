@@ -35,7 +35,7 @@ export const n5Lesson12: Lesson = {
       word: '{速|はや}い、{早|はや}い',
       reading: 'はやい',
       partOfSpeech: 'adjective',
-      meaning: { en: 'fast; early', vi: 'nhanh; sớm' }
+      meaning: { en: 'fast (speed); early (time)', vi: 'nhanh (tốc độ); sớm (thời gian)' }
     },
     {
       word: '{遅|おそ}い',
@@ -46,7 +46,7 @@ export const n5Lesson12: Lesson = {
       word: '{多|おお}い [{人|ひと}が～]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { en: 'determiner', vi: 'determiner' },
-      meaning: { en: 'many (people)', vi: 'nhiều (người)' }
+      meaning: { en: 'many (people)', vi: 'nhiều, đông (người)' }
     },
     {
       word: '{少|すく}ない [{人|ひと}が～]',
@@ -58,7 +58,10 @@ export const n5Lesson12: Lesson = {
       word: '{暖|あたた}かい、{温|あたた}かい',
       reading: 'あたたかい',
       partOfSpeech: 'adjective',
-      meaning: { en: 'warm', vi: 'ấm' }
+      meaning: {
+        en: 'warm (weather); warm, hot (food, drink)',
+        vi: 'ấm (thời tiết); ấm, nóng (đồ ăn, đồ uống)'
+      }
     },
     {
       word: '{涼|すず}しい',
@@ -90,8 +93,8 @@ export const n5Lesson12: Lesson = {
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { vi: 'verb' },
       meaning: {
-        en: 'preferred (choose or use, e.g. coffee)',
-        vi: 'thích, chọn, dùng (vd. cà phê)'
+        en: 'preferred, the one I would choose (a dish, a drink)',
+        vi: 'thích hơn, muốn chọn (khi chọn món, đồ uống)'
       }
     },
     {
@@ -138,7 +141,7 @@ export const n5Lesson12: Lesson = {
       word: '{曇|くも}り',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { en: 'adjective', vi: 'verb' },
-      meaning: { en: 'cloudy', vi: 'có mây, u ám' }
+      meaning: { en: 'cloudy', vi: 'trời nhiều mây, trời âm u' }
     },
     {
       word: 'ホテル',
@@ -240,12 +243,15 @@ export const n5Lesson12: Lesson = {
     {
       word: '{一|いち}{番|ばん}',
       partOfSpeech: 'adverb',
-      meaning: { en: 'most, best, number one', vi: 'nhất, đầu tiên' }
+      meaning: { en: 'most, best, number one', vi: 'nhất, số một' }
     },
     {
       word: 'ずっと',
       partOfSpeech: 'adverb',
-      meaning: { en: 'much more, by far', vi: 'hơn hẳn, suốt' }
+      meaning: {
+        en: 'much more, by far; the whole time',
+        vi: 'hơn hẳn (khi so sánh); suốt (thời gian)'
+      }
     },
     {
       word: '{初|はじ}めて',
@@ -274,7 +280,10 @@ export const n5Lesson12: Lesson = {
     {
       word: 'わあ、すごい {人|ひと}ですね。',
       partOfSpeech: 'expression',
-      meaning: { en: 'Wow, what a crowd!', vi: 'Ôi, đông người quá nhỉ!' }
+      meaning: {
+        en: 'Wow, what a crowd! (すごい: amazing)',
+        vi: 'Ôi, đông người quá nhỉ! (すごい: ghê, quá chừng)'
+      }
     },
     {
       word: '{疲|つか}れました。',
@@ -294,7 +303,7 @@ export const n5Lesson12: Lesson = {
         {
           speakerId: 'miller',
           ja: 'ただいま。',
-          meaning: { en: 'I am home.', vi: 'Cháu về rồi đây.' }
+          meaning: { en: 'I am back.', vi: 'Tôi về rồi đây ạ.' }
         },
         {
           speakerId: 'manager',
@@ -311,7 +320,7 @@ export const n5Lesson12: Lesson = {
           ja: 'どうも ありがとう。{祇|ぎ}{園|おん}{祭|まつり}は どうでしたか。',
           meaning: {
             en: 'Thank you. How was the Gion Festival?',
-            vi: 'Cảm ơn cháu. Lễ hội Gion thế nào?'
+            vi: 'Cảm ơn anh. Lễ hội Gion thế nào?'
           }
         },
         {
@@ -324,10 +333,10 @@ export const n5Lesson12: Lesson = {
         },
         {
           speakerId: 'manager',
-          ja: '{祇|ぎ}{園|おん}{祭|まつり}は {京|きょう}{都|と}の お{祭|まつ}りの {中|なか}で いちばん ゆうめいですからね。',
+          ja: '{祇|ぎ}{園|おん}{祭|まつり}は {京|きょう}{都|と}の お{祭|まつ}りの {中|なか}で いちばん {有|ゆう}{名|めい}ですよ。',
           meaning: {
             en: 'The Gion Festival is the most famous festival in Kyoto, you know.',
-            vi: 'Lễ hội Gion nổi tiếng nhất trong các lễ hội ở Kyoto mà.'
+            vi: 'Lễ hội Gion nổi tiếng nhất trong các lễ hội ở Kyoto đấy.'
           }
         },
         {
@@ -335,7 +344,7 @@ export const n5Lesson12: Lesson = {
           ja: 'そうですか。{写|しゃ}{真|しん}を たくさん とりました。こちら、どうぞ。',
           meaning: {
             en: 'Is that so? I took many photos. Here, please look.',
-            vi: 'Thế ạ. Cháu chụp rất nhiều ảnh. Đây này bác.'
+            vi: 'Thế ạ. Tôi chụp rất nhiều ảnh. Đây, mời anh xem.'
           }
         },
         {
@@ -346,7 +355,7 @@ export const n5Lesson12: Lesson = {
         {
           speakerId: 'miller',
           ja: 'ええ。{少|すこ}し つかれました。',
-          meaning: { en: 'Yes. I am a little tired.', vi: 'Vâng. Cháu hơi mệt ạ.' }
+          meaning: { en: 'Yes. I am a little tired.', vi: 'Vâng. Tôi hơi mệt ạ.' }
         }
       ]
     },
@@ -363,7 +372,7 @@ export const n5Lesson12: Lesson = {
           ja: '{空|くう}{港|こう}まで バスと {電|でん}{車|しゃ}と どちらが はやいですか。',
           meaning: {
             en: 'To the airport, which is faster, the bus or the train?',
-            vi: 'Đến sân bay thì xe buýt và tàu điện, cái nào nhanh hơn?'
+            vi: 'Đến sân bay thì xe buýt hay tàu điện nhanh hơn?'
           }
         },
         {
@@ -386,14 +395,14 @@ export const n5Lesson12: Lesson = {
         },
         {
           speakerId: 'yuki',
-          ja: 'じゃ、{電|でん}{車|しゃ}に します。',
-          meaning: { en: 'Then I will take the train.', vi: 'Vậy tôi đi tàu điện.' }
+          ja: 'じゃ、{電|でん}{車|しゃ}で {行|い}きます。',
+          meaning: { en: 'Then I will take the train.', vi: 'Vậy tôi đi bằng tàu điện.' }
         }
       ]
     },
     {
       id: 'conv-lesson12-food',
-      title: { en: 'Favorite Japanese food', vi: 'Món Nhật thích nhất' },
+      title: { en: 'The tastiest Japanese food', vi: 'Món Nhật ngon nhất' },
       speakers: [
         { id: 'lin', name: 'リン', gender: 'female' },
         { id: 'ken', name: 'ケン', gender: 'male' }
@@ -414,10 +423,10 @@ export const n5Lesson12: Lesson = {
         },
         {
           speakerId: 'lin',
-          ja: 'すき{焼|や}きと {刺|さ}{身|み}と どちらが すきですか。',
+          ja: 'すき{焼|や}きと {刺|さし}{身|み}と どちらが すきですか。',
           meaning: {
             en: 'Which do you like better, sukiyaki or sashimi?',
-            vi: 'Sukiyaki và sashimi, anh thích cái nào hơn?'
+            vi: 'Sukiyaki và sashimi, anh thích món nào hơn?'
           }
         },
         {
@@ -485,8 +494,8 @@ export const n5Lesson12: Lesson = {
       highlights: ['でした', 'じゃ', 'ありませんでした'],
       title: { en: 'Past tense (nouns and na-adj)', vi: 'Quá khứ (danh từ và tính từ な)' },
       explanation: {
-        en: 'For nouns and na-adjectives, past affirmative is でした; past negative is じゃありませんでした (formal: ではありませんでした).',
-        vi: 'Danh từ và tính từ な: khẳng định quá khứ là でした, phủ định quá khứ là じゃありませんでした (trang trọng: ではありませんでした).'
+        en: 'Nouns and な-adjectives drop です: past affirmative is でした; past negative is じゃありませんでした (formal: ではありませんでした).',
+        vi: 'Danh từ và tính từ な: đổi です thành でした (khẳng định quá khứ), đổi じゃありません thành じゃありませんでした (phủ định quá khứ). Văn viết, trang trọng: ではありませんでした.'
       },
       examples: [
         {
@@ -496,6 +505,13 @@ export const n5Lesson12: Lesson = {
         {
           ja: 'きのうの {試|し}{験|けん}は {簡|かん}{単|たん}じゃ ありませんでした。',
           meaning: { en: "Yesterday's exam was not easy.", vi: 'Bài thi hôm qua không dễ.' }
+        },
+        {
+          ja: 'おとといは ずっと {雨|あめ}でした。',
+          meaning: {
+            en: 'It rained the whole day the day before yesterday.',
+            vi: 'Hôm kia trời mưa suốt.'
+          }
         }
       ],
       answers: {
@@ -567,8 +583,8 @@ export const n5Lesson12: Lesson = {
       highlights: ['かった', 'です', 'く', 'なかった', 'です'],
       title: { en: 'Past tense (i-adjectives)', vi: 'Quá khứ (tính từ い)' },
       explanation: {
-        en: 'Drop the last い, then add かったです for past affirmative ({暑|あつ}い -> {暑|あつ}かったです) or くなかったです for past negative ({暑|あつ}くなかったです). Do not use でした with an い-adjective (not {暑|あつ}いでした). いい changes to よ: よかったです, よくなかったです.',
-        vi: 'Bỏ い cuối, rồi thêm かったです cho khẳng định quá khứ ({暑|あつ}い -> {暑|あつ}かったです) hoặc くなかったです cho phủ định quá khứ ({暑|あつ}くなかったです). Không dùng でした với tính từ い (không nói {暑|あつ}いでした). いい đổi thành よ: よかったです, よくなかったです.'
+        en: 'Drop the last い, then add かったです for past affirmative ({暑|あつ}い -> {暑|あつ}かったです) or くなかったです for past negative ({暑|あつ}くなかったです). Do not use でした with an い-adjective (not {暑|あつ}いでした). いい changes to よ: よかったです, よくなかったです. {少|すく}ない is a plain い-adjective, not a negative: {少|すく}なかったです (was few), {少|すく}なくなかったです (was not few).\n{多|おお}い and {少|すく}ない do not go alone right before a noun: "there are many people" is {人|ひと}が {多|おお}いです, not {多|おお}い {人|ひと}.',
+        vi: 'Bỏ い cuối, rồi thêm かったです cho khẳng định quá khứ ({暑|あつ}い -> {暑|あつ}かったです) hoặc くなかったです cho phủ định quá khứ ({暑|あつ}くなかったです). Không dùng でした với tính từ い (không nói {暑|あつ}いでした). いい đổi thành よ: よかったです, よくなかったです. {少|すく}ない cũng là tính từ い, không phải dạng phủ định: {少|すく}なかったです (lúc đó ít), {少|すく}なくなかったです (lúc đó không ít).\n{多|おお}い và {少|すく}ない không đứng một mình ngay trước danh từ: "có nhiều người" là {人|ひと}が {多|おお}いです, không nói {多|おお}い {人|ひと}.'
       },
 
       examples: [
@@ -644,8 +660,8 @@ export const n5Lesson12: Lesson = {
       highlights: ['は', 'より'],
       title: { en: 'Comparison with より', vi: 'So sánh với より' },
       explanation: {
-        en: 'N1 は N2 より Adj: N1 is more Adj than N2. より goes right after the thing you compare against (N2), and the adjective describes N1, the topic. The adjective itself does not change form.',
-        vi: 'N1 は N2 より (tính từ): N1 (tính từ) hơn N2. より đứng ngay sau vật bị đem ra so (N2), còn tính từ nói về N1 là chủ đề. Tính từ giữ nguyên dạng, không cần thêm từ "hơn".'
+        en: 'N1 は N2 より Adj: N1 is more Adj than N2. より goes right after the thing you compare against (N2), and the adjective describes N1, the topic. The adjective itself does not change form. Put ずっと before it for "much more".',
+        vi: 'N1 は N2 より (tính từ): N1 (tính từ) hơn N2. より đứng ngay sau vật bị đem ra so (N2), còn tính từ nói về N1 là chủ đề. Tính từ giữ nguyên dạng, không cần thêm từ "hơn". Muốn nói "hơn nhiều" thì thêm ずっと trước tính từ.'
       },
       examples: [
         {
@@ -658,6 +674,10 @@ export const n5Lesson12: Lesson = {
             en: 'This car is newer than that one.',
             vi: 'Chiếc xe này mới hơn chiếc xe kia.'
           }
+        },
+        {
+          ja: '{東|とう}{京|きょう}は {大|おお}{阪|さか}より {人|ひと}が {多|おお}いです。',
+          meaning: { en: 'Tokyo has more people than Osaka.', vi: 'Tokyo đông người hơn Osaka.' }
         }
       ],
       answers: {
@@ -730,14 +750,14 @@ export const n5Lesson12: Lesson = {
       highlights: ['と', 'どちら', 'が', 'ほう', 'が'],
       title: { en: 'Which is more? (どちら)', vi: 'Cái nào hơn? (どちら)' },
       explanation: {
-        en: 'Ask which of two is more with N1 と N2 と どちらが adjective ですか.',
-        vi: 'Hỏi cái nào hơn trong hai cái: N1 と N2 と どちらが tính từ ですか.'
+        en: 'Ask which of two is more with N1 と N2 と どちらが adjective ですか. It works for people, things and places. どちら in Lesson 3 asked for a direction; here it means "which of the two". When the two are already clear, どちらが alone is enough.',
+        vi: 'Hỏi cái nào hơn trong hai cái: N1 と N2 と どちらが tính từ ですか. Dùng được cho cả người, vật và nơi chốn. どちら ở bài 3 hỏi phương hướng, còn ở đây là "cái nào trong hai". Khi đã rõ đang so hai thứ nào thì chỉ cần hỏi どちらが.'
       },
       examples: [],
       answers: {
         explanation: {
-          en: 'Answer with N の ほうが adjective です. If both are the same, use どちらも.',
-          vi: 'Trả lời bằng N の ほうが tính từ です. Nếu cả hai như nhau thì dùng どちらも.'
+          en: 'Answer with N の ほうが adjective です. If both are the same, use どちらも. ほう means "side": サッカーの ほう is "soccer, of the two".',
+          vi: 'Trả lời bằng N の ほうが tính từ です. Nếu cả hai như nhau thì dùng どちらも. ほう vốn nghĩa là "phía": サッカーの ほう là "phía bóng đá", tức là chọn bóng đá trong hai môn.'
         },
         examples: [
           {
@@ -824,8 +844,8 @@ export const n5Lesson12: Lesson = {
       highlights: ['で', 'が', 'いちばん'],
       title: { en: 'Superlative (いちばん)', vi: 'So sánh nhất (いちばん)' },
       explanation: {
-        en: 'Mark the range with で (optional の {中|なか}で). Ask with {何|なに}/どこ/だれ/いつ + が + いちばん + adjective.',
-        vi: 'Đánh dấu phạm vi bằng で (có thể thêm の {中|なか}で). Hỏi: {何|なに}/どこ/だれ/いつ + が + いちばん + tính từ.'
+        en: 'For three or more things. Mark the range with で (optional の {中|なか}で). Ask with {何|なに}/どこ/だれ/いつ + が + いちばん + adjective. When the things are already listed, ask with どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか.',
+        vi: 'Dùng khi chọn trong ba thứ trở lên. Đánh dấu phạm vi bằng で hoặc の {中|なか}で (trong số, vốn là {中|なか} "bên trong" ở bài 10). Hỏi: {何|なに}/どこ/だれ/いつ + が + いちばん + tính từ. Khi đã kể ra từng thứ thì hỏi bằng どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか.'
       },
 
       examples: [],
@@ -853,15 +873,15 @@ export const n5Lesson12: Lesson = {
           {
             ja: '1{年|ねん}で いつが いちばん {好|す}きですか。',
             meaning: {
-              en: 'In a year, which season do you like best?',
-              vi: 'Trong một năm, anh/chị thích nhất mùa nào?'
+              en: 'What time of the year do you like best?',
+              vi: 'Trong một năm, anh/chị thích lúc nào nhất?'
             },
 
             dialogueGroup: 'qa-12-5-2'
           },
           {
             ja: '{夏|なつ}が いちばん {好|す}きです。',
-            meaning: { en: 'I like summer best.', vi: 'Tôi thích nhất mùa hè.' },
+            meaning: { en: 'I like summer best.', vi: 'Tôi thích mùa hè nhất.' },
 
             dialogueGroup: 'qa-12-5-2'
           }
@@ -911,8 +931,8 @@ export const n5Lesson12: Lesson = {
       highlights: ['の'],
       title: { en: 'Adjective + の (one)', vi: 'Tính từ い + の (cái nào)' },
       explanation: {
-        en: 'After an i-adjective, の stands in for a noun just mentioned: {大|おお}きいの means "the big one".',
-        vi: 'Sau tính từ い, の thay cho danh từ vừa nói: {大|おお}きいの nghĩa "cái lớn".'
+        en: 'After an i-adjective, の stands in for a noun just mentioned: {大|おお}きいの means "the big one". With a な-adjective, keep な: きれいなの (the pretty one).',
+        vi: 'Sau tính từ い, の thay cho danh từ vừa nói: {大|おお}きいの nghĩa là "cái to". Với tính từ な thì giữ な: きれいなの (cái đẹp).'
       },
 
       examples: [],
@@ -924,8 +944,8 @@ export const n5Lesson12: Lesson = {
             dialogueGroup: 'qa-12-6-1'
           },
           {
-            ja: 'あの {赤|あか}くて、{大|おお}きいのです。',
-            meaning: { en: 'That big red one.', vi: 'Là cái lớn màu đỏ kia.' },
+            ja: 'あの {大|おお}きいのです。',
+            meaning: { en: 'That big one.', vi: 'Là cái to kia.' },
 
             dialogueGroup: 'qa-12-6-1'
           }
@@ -941,14 +961,14 @@ export const n5Lesson12: Lesson = {
 
       lines: [
         {
-          ja: 'きのう {京|きょう}{都|と}に {行|い}きました。',
-          meaning: { en: 'I went to Kyoto yesterday.', vi: 'Hôm qua tôi đi đến Kyoto.' }
+          ja: 'きのう {京|きょう}{都|と}へ {行|い}きました。',
+          meaning: { en: 'I went to Kyoto yesterday.', vi: 'Hôm qua tôi đã đi đến Kyoto.' }
         },
         {
           ja: '{午|ご}{前|ぜん}は {雨|あめ}でした。{午|ご}{後|ご}は くもりでした。',
           meaning: {
             en: 'In the morning it rained. In the afternoon it was cloudy.',
-            vi: 'Buổi sáng trời mưa. Buổi chiều trời có mây.'
+            vi: 'Buổi sáng trời mưa. Buổi chiều trời nhiều mây.'
           }
         },
         {
@@ -980,8 +1000,8 @@ export const n5Lesson12: Lesson = {
             },
             {
               id: 'd',
-              label: { en: 'Hong Kong', vi: 'Hồng Kông' },
-              ja: '{香|ホン}{港|コン}'
+              label: { en: 'Nara', vi: 'Nara' },
+              ja: '{奈|な}{良|ら}'
             }
           ],
           correctId: 'a'
@@ -1007,13 +1027,13 @@ export const n5Lesson12: Lesson = {
             },
             {
               id: 'c',
-              label: { en: 'Sunny', vi: 'Nắng' },
-              ja: '{晴|は}れ'
+              label: { en: 'Cloudy', vi: 'Nhiều mây' },
+              ja: '{曇|くも}り'
             },
             {
               id: 'd',
-              label: { en: 'Windy', vi: 'Gió' },
-              ja: '{風|かぜ}'
+              label: { en: 'Hot', vi: 'Nóng' },
+              ja: '{暑|あつ}い {天|てん}{気|き}'
             }
           ],
           correctId: 'a'
@@ -1055,7 +1075,7 @@ export const n5Lesson12: Lesson = {
       titleJa: 'きのうの パーティー',
       lines: [
         {
-          ja: 'きのう {会|かい}{社|しゃ}の パーティーに {行|い}きました。',
+          ja: 'きのう {会|かい}{社|しゃ}の パーティーへ {行|い}きました。',
           meaning: {
             en: 'I went to the company party yesterday.',
             vi: 'Hôm qua tôi đi tiệc công ty.'
@@ -1069,7 +1089,7 @@ export const n5Lesson12: Lesson = {
           }
         },
         {
-          ja: '{食|た}べ{物|べ}も おいしかったです。{初|はじ}めて すき{焼|や}きを {食|た}べました。',
+          ja: '{食|た}べ{物|もの}も おいしかったです。{初|はじ}めて すき{焼|や}きを {食|た}べました。',
           meaning: {
             en: 'The food was delicious too. I ate sukiyaki for the first time.',
             vi: 'Đồ ăn cũng ngon. Lần đầu tôi ăn sukiyaki.'
@@ -1080,10 +1100,10 @@ export const n5Lesson12: Lesson = {
         {
           id: 'q1',
           question: {
-            en: 'What event did the speaker attend?',
-            vi: 'Người nói tham dự sự kiện gì?'
+            en: 'What party did the speaker go to?',
+            vi: 'Người nói đi tiệc gì?'
           },
-          ja: '{何|なん}の パーティーに {行|い}きましたか。',
+          ja: '{何|なん}の パーティーへ {行|い}きましたか。',
 
           choices: [
             {
@@ -1093,18 +1113,18 @@ export const n5Lesson12: Lesson = {
             },
             {
               id: 'b',
-              label: { en: 'A festival', vi: 'Lễ hội' },
-              ja: '{祭|まつ}り'
+              label: { en: 'A birthday party', vi: 'Tiệc sinh nhật' },
+              ja: '{誕|たん}{生|じょう}{日|び}の パーティー'
             },
             {
               id: 'c',
-              label: { en: 'A wedding', vi: 'Đám cưới' },
-              ja: '{結|けっ}{婚|こん}{式|しき}'
+              label: { en: 'A Christmas party', vi: 'Tiệc Giáng sinh' },
+              ja: 'クリスマスの パーティー'
             },
             {
               id: 'd',
-              label: { en: 'A class', vi: 'Lớp học' },
-              ja: '{授|じゅ}{業|ぎょう}'
+              label: { en: 'A university party', vi: 'Tiệc của trường đại học' },
+              ja: '{大|だい}{学|がく}の パーティー'
             }
           ],
           correctId: 'a'
@@ -1124,10 +1144,10 @@ export const n5Lesson12: Lesson = {
               label: { en: 'Very quiet', vi: 'Rất yên tĩnh' },
               ja: 'とても {静|しず}かでした'
             },
-            { id: 'c', label: { en: 'Boring', vi: 'Chán' }, ja: 'つまらなかったです' },
+            { id: 'c', label: { en: 'Not fun', vi: 'Không vui' }, ja: '{楽|たの}しくなかったです' },
             {
               id: 'd',
-              label: { en: 'Empty', vi: 'Vắng' },
+              label: { en: 'Few people came', vi: 'Ít người' },
               ja: '{人|ひと}が {少|すく}なかったです'
             }
           ],
@@ -1137,7 +1157,7 @@ export const n5Lesson12: Lesson = {
           id: 'q3',
           question: {
             en: 'What did the speaker try for the first time?',
-            vi: 'Người nói thử lần đầu món gì?'
+            vi: 'Người nói lần đầu ăn món gì?'
           },
           ja: '{初|はじ}めて {何|なに}を {食|た}べましたか。',
 
@@ -1148,7 +1168,7 @@ export const n5Lesson12: Lesson = {
               ja: 'すき{焼|や}き'
             },
             { id: 'b', label: { en: 'Tempura', vi: 'Tempura' }, ja: 'てんぷら' },
-            { id: 'c', label: { en: 'Sushi', vi: 'Sushi' }, ja: 'すし' },
+            { id: 'c', label: { en: 'Sushi', vi: 'Sushi' }, ja: 'おすし' },
             { id: 'd', label: { en: 'Curry', vi: 'Cà ri' }, ja: 'カレー' }
           ],
           correctId: 'a'
@@ -1157,29 +1177,29 @@ export const n5Lesson12: Lesson = {
     },
     {
       id: 'reading-lesson12-travel',
-      title: { en: 'Comparing cities', vi: 'So sánh các thành phố' },
-      titleJa: '{町|まち}を {比|くら}べる',
+      title: { en: 'Osaka and Kyoto', vi: 'Osaka và Kyoto' },
+      titleJa: '{大|おお}{阪|さか}と {京|きょう}{都|と}',
 
       lines: [
         {
-          ja: 'トムさんは {初|はじ}めて {日|に}{本|ほん}に {来|き}ました。',
+          ja: 'トムさんは {初|はじ}めて {日|に}{本|ほん}へ {来|き}ました。',
           meaning: {
             en: 'Tom came to Japan for the first time.',
             vi: 'Tom đến Nhật lần đầu tiên.'
           }
         },
         {
-          ja: '{大|おお}{阪|さか}と {京|きょう}{都|と}と どちらが {好|す}きですか。',
+          ja: '{先|せん}{週|しゅう} {大|おお}{阪|さか}と {京|きょう}{都|と}へ {行|い}きました。',
           meaning: {
-            en: 'Which do you like better, Osaka or Kyoto?',
-            vi: 'Osaka và Kyoto, anh thích thành phố nào hơn?'
+            en: 'Last week he went to Osaka and Kyoto.',
+            vi: 'Tuần trước anh ấy đi đến Osaka và Kyoto.'
           }
         },
         {
-          ja: '{京|きょう}{都|と}の ほうが {静|しず}かですから、{好|す}きです。でも {大|おお}{阪|さか}の ほうが {食|た}べ{物|もの}が おいしいです。',
+          ja: '{京|きょう}{都|と}は {大|おお}{阪|さか}より {静|しず}かでしたが、{食|た}べ{物|もの}は {大|おお}{阪|さか}の ほうが おいしかったです。',
           meaning: {
-            en: 'Kyoto is quieter, so I like it. But the food is better in Osaka.',
-            vi: 'Kyoto yên tĩnh hơn nên tôi thích. Nhưng đồ ăn ở Osaka ngon hơn.'
+            en: 'Kyoto was quieter than Osaka, but the food was better in Osaka.',
+            vi: 'Kyoto yên tĩnh hơn Osaka, nhưng đồ ăn thì ở Osaka ngon hơn.'
           }
         }
       ],
@@ -1187,31 +1207,31 @@ export const n5Lesson12: Lesson = {
         {
           id: 'q1',
           question: {
-            en: 'Is this Tom\u0027s first visit to Japan?',
-            vi: 'Đây có phải lần đầu Tom đến Nhật?'
+            en: 'When did Tom go to Osaka?',
+            vi: 'Tom đi đến Osaka khi nào?'
           },
-          ja: 'トムさんは {初|はじ}めて {日|に}{本|ほん}に {来|き}ましたか。',
+          ja: 'トムさんは いつ {大|おお}{阪|さか}へ {行|い}きましたか。',
 
           choices: [
-            { id: 'a', label: { en: 'Yes', vi: 'Đúng' }, ja: 'はい' },
-            { id: 'b', label: { en: 'No', vi: 'Không' }, ja: 'いいえ' },
+            { id: 'a', label: { en: 'Last week', vi: 'Tuần trước' }, ja: '{先|せん}{週|しゅう}' },
+            { id: 'b', label: { en: 'Last month', vi: 'Tháng trước' }, ja: '{先|せん}{月|げつ}' },
             {
               id: 'c',
-              label: { en: 'Not said', vi: 'Không nói' },
-              ja: '{書|か}いて ありません'
+              label: { en: 'Last year', vi: 'Năm ngoái' },
+              ja: '{去|きょ}{年|ねん}'
             },
             {
               id: 'd',
-              label: { en: 'He lives there', vi: 'Anh ấy sống ở đó' },
-              ja: '{日|に}{本|ほん}に {住|す}んでいます'
+              label: { en: 'Yesterday', vi: 'Hôm qua' },
+              ja: 'きのう'
             }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: { en: 'Which city is quieter?', vi: 'Thành phố nào yên tĩnh hơn?' },
-          ja: 'どちらの ほうが {静|しず}かですか。',
+          question: { en: 'Which city was quieter?', vi: 'Thành phố nào yên tĩnh hơn?' },
+          ja: '{大|おお}{阪|さか}と {京|きょう}{都|と}と どちらが {静|しず}かでしたか。',
 
           choices: [
             {
@@ -1235,8 +1255,8 @@ export const n5Lesson12: Lesson = {
         },
         {
           id: 'q3',
-          question: { en: 'Which city has better food?', vi: 'Thành phố nào ngon hơn về đồ ăn?' },
-          ja: '{食|た}べ{物|もの}は どちらの ほうが おいしいですか。',
+          question: { en: 'Which city had better food?', vi: 'Đồ ăn ở thành phố nào ngon hơn?' },
+          ja: '{食|た}べ{物|もの}は どちらが おいしかったですか。',
 
           choices: [
             {
@@ -1251,13 +1271,13 @@ export const n5Lesson12: Lesson = {
             },
             {
               id: 'c',
-              label: { en: 'Neither', vi: 'Không city nào' },
-              ja: 'どちらも おいしくないです'
+              label: { en: 'Tokyo', vi: 'Tokyo' },
+              ja: '{東|とう}{京|きょう}'
             },
             {
               id: 'd',
-              label: { en: 'Same', vi: 'Như nhau' },
-              ja: '{同|おな}じです'
+              label: { en: 'Both', vi: 'Cả hai' },
+              ja: 'どちらも'
             }
           ],
           correctId: 'a'
@@ -1271,8 +1291,8 @@ export const n5Lesson12: Lesson = {
       title: { en: 'Festivals and famous places', vi: 'Lễ hội và địa danh' },
       includeInQuiz: false,
       intro: {
-        en: 'Major festivals and landmarks across Japan from the textbook map.',
-        vi: 'Các lễ hội và địa danh nổi tiếng trên bản đồ sách giáo khoa.'
+        en: 'Major festivals and landmarks across Japan.',
+        vi: 'Các lễ hội và địa danh nổi tiếng ở Nhật.'
       },
       items: [
         {
@@ -1293,7 +1313,10 @@ export const n5Lesson12: Lesson = {
         {
           word: '{鹿|ろく}{苑|おん}{寺|じ}',
           partOfSpeech: 'noun',
-          meaning: { en: 'Rokuon-ji (Golden Pavilion, Kyoto)', vi: 'Chùa Rokuon (Kinkaku, Kyoto)' }
+          meaning: {
+            en: 'Rokuon-ji (official name of Kinkaku-ji, the Golden Pavilion, Kyoto)',
+            vi: 'Chùa Rokuon (tên chính thức của chùa Vàng Kinkakuji, Kyoto)'
+          }
         },
         {
           word: '{富|ふ}{士|じ}{山|さん}',
@@ -1303,7 +1326,7 @@ export const n5Lesson12: Lesson = {
         {
           word: '{東|とう}{照|しょう}{宮|ぐう}',
           partOfSpeech: 'noun',
-          meaning: { en: 'Tōshō-gū Shrine (Nikko)', vi: 'Đền Tōshō-gū (Nikko)' }
+          meaning: { en: 'Tōshō-gū Shrine (Nikko)', vi: 'Đền Toshogu (Nikko)' }
         },
         {
           word: '{皇|こう}{居|きょ}',
@@ -1313,12 +1336,12 @@ export const n5Lesson12: Lesson = {
         {
           word: '{東|とう}{大|だい}{寺|じ}',
           partOfSpeech: 'noun',
-          meaning: { en: 'Tōdai-ji Temple (Nara)', vi: 'Chùa Tōdai-ji (Nara)' }
+          meaning: { en: 'Tōdai-ji Temple (Nara)', vi: 'Chùa Todai (Nara)' }
         },
         {
           word: '{原|げん}{爆|ばく}ドーム',
           partOfSpeech: 'noun',
-          meaning: { en: 'Atomic Bomb Dome (Hiroshima)', vi: 'Nhà dom Genbaku (Hiroshima)' }
+          meaning: { en: 'Atomic Bomb Dome (Hiroshima)', vi: 'Nhà vòm bom nguyên tử (Hiroshima)' }
         },
         {
           word: '{姫|ひめ}{路|じ}{城|じょう}',
@@ -1333,24 +1356,20 @@ export const n5Lesson12: Lesson = {
       includeInQuiz: false,
       items: [
         {
-          word: '{香|ホン}{港|コン}',
+          word: '{北|ほっ}{海|かい}{道|どう}',
           partOfSpeech: 'noun',
-          meaning: { en: 'Hong Kong', vi: 'Hồng Kông' }
+          meaning: {
+            en: 'Hokkaido (island in the north of Japan)',
+            vi: 'Hokkaido (đảo ở phía bắc Nhật Bản)'
+          }
         },
         {
-          word: 'シンガポール',
+          word: '{九|きゅう}{州|しゅう}',
           partOfSpeech: 'noun',
-          meaning: { en: 'Singapore', vi: 'Singapore' }
-        },
-        {
-          word: 'エービーシーストア',
-          partOfSpeech: 'noun',
-          meaning: { en: 'ABC Store (fictional supermarket)', vi: 'Siêu thị ABC (giả định)' }
-        },
-        {
-          word: 'ジャパン',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Japan Store (fictional supermarket)', vi: 'Siêu thị Japan (giả định)' }
+          meaning: {
+            en: 'Kyushu (island in the southwest of Japan)',
+            vi: 'Kyushu (đảo ở phía tây nam Nhật Bản)'
+          }
         }
       ]
     }

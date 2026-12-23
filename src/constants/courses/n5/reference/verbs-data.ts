@@ -131,8 +131,8 @@ export const n5VerbGroup1Nai: VerbNaiRow[] = [
     nai: 'ない',
     ta: 'あそんだ',
     meaning: {
-      en: 'play games or sports, have fun',
-      vi: 'chơi trò chơi, chơi thể thao, đi chơi'
+      en: 'play, have fun',
+      vi: 'chơi, đi chơi'
     },
     lesson: 13
   },

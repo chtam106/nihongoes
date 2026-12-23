@@ -151,7 +151,7 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
             en: 'Their son (someone else) is busy. So he cannot come for a while.',
             vi: 'Con trai nhà họ bận. Vì thế một thời gian không đến được.'
           },
-          ja: '{息|むす}{子|こ}さんは {忙|いそ}しいです。それで しばらく {来|こ}られません。'
+          ja: '{息|むす}{子|こ}さんは {忙|いそが}しいです。それで しばらく {来|こ}られません。'
         },
         {
           prompt: {

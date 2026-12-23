@@ -17,7 +17,7 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting = {
             en: 'You have a fever, so you had better not push yourself today.',
             vi: 'Anh đang sốt, hôm nay đừng cố quá thì hơn.'
           },
-          ja: '{熱|ねつ}が ありますから、{今|きょ}{日|う}は {無|む}{理|り}を しない ほうが いいですよ。'
+          ja: '{熱|ねつ}が ありますから、{今日|きょう}は {無|む}{理|り}を しない ほうが いいですよ。'
         },
         {
           prompt: {
@@ -206,7 +206,7 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting = {
             en: 'This job will be finished in three days.',
             vi: 'Công việc này ba ngày là xong.'
           },
-          ja: 'この {仕|し}{事|ごと}は 3{日|みっか}で {終|お}わります。'
+          ja: 'この {仕|し}{事|ごと}は {3日|みっか}で {終|お}わります。'
         },
         {
           prompt: {

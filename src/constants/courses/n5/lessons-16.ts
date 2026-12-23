@@ -17,8 +17,8 @@ export const n5Lesson16: Lesson = {
       word: '{乗|の}ります',
       partOfSpeech: 'verb',
       meaning: {
-        en: 'to ride, to get on (電車に～: get on a train)',
-        vi: 'lên (電車に～: lên tàu điện)'
+        en: 'to get on, to ride (電車に～: get on a train)',
+        vi: 'lên, đi (tàu, xe) (電車に～: lên tàu điện)'
       }
     },
     {
@@ -26,13 +26,16 @@ export const n5Lesson16: Lesson = {
       partOfSpeech: 'verb',
       meaning: {
         en: 'to get off (電車を～: get off a train)',
-        vi: 'xuống (電車を～: xuống tàu điện)'
+        vi: 'xuống (tàu, xe) (電車を～: xuống tàu điện)'
       }
     },
     {
       word: '{乗|の}り{換|か}えます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to transfer (trains, buses)', vi: 'chuyển tàu, chuyển xe' }
+      meaning: {
+        en: 'to transfer (trains, buses) (バスに～: change to a bus)',
+        vi: 'đổi tàu, đổi xe (バスに～: đổi sang xe buýt)'
+      }
     },
     {
       word: '{浴|あ}びます',
@@ -45,12 +48,18 @@ export const n5Lesson16: Lesson = {
     {
       word: '{入|い}れます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to put in', vi: 'bỏ vào, cho vào' }
+      meaning: {
+        en: 'to put in, to insert (カードを～: insert a card)',
+        vi: 'cho vào, bỏ vào (カードを～: cho thẻ vào)'
+      }
     },
     {
       word: '{出|だ}します',
       partOfSpeech: 'verb',
-      meaning: { en: 'to take out, to hand over', vi: 'lấy ra, đưa ra' }
+      meaning: {
+        en: 'to take out (カードを～: take out a card)',
+        vi: 'lấy ra, đưa ra (カードを～: lấy thẻ ra)'
+      }
     },
     {
       word: '{下|お}ろします',
@@ -65,41 +74,56 @@ export const n5Lesson16: Lesson = {
       partOfSpeech: 'verb',
       meaning: {
         en: 'to enter (大学に～: enter a university)',
-        vi: 'vào (大学に～: vào trường đại học)'
+        vi: 'vào học (大学に～: vào đại học)'
       }
     },
     {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
       meaning: {
-        en: 'to leave, to graduate from (大学を～: leave/graduate from a university)',
-        vi: 'ra, tốt nghiệp (大学を～: ra khỏi/tốt nghiệp đại học)'
+        en: 'to leave, to graduate from (大学を～: graduate from a university)',
+        vi: 'ra khỏi; tốt nghiệp (大学を～: tốt nghiệp đại học)'
       }
     },
     {
       word: '{押|お}します',
       partOfSpeech: 'verb',
-      meaning: { en: 'to push, to press (a button)', vi: 'ấn, bấm (nút)' }
+      meaning: {
+        en: 'to push, to press (ボタンを～: press a button)',
+        vi: 'ấn, bấm (ボタンを～: bấm nút)'
+      }
     },
     {
       word: '{飲|の}みます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to drink', vi: 'uống' }
+      meaning: {
+        en: 'to drink (alcohol) (お酒を～: drink alcohol)',
+        vi: 'uống (rượu bia) (お酒を～: uống rượu)'
+      }
     },
     {
       word: '{始|はじ}めます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to begin, to start', vi: 'bắt đầu' }
+      meaning: {
+        en: 'to begin, to start (仕事を～: start work)',
+        vi: 'bắt đầu (仕事を～: bắt đầu làm việc)'
+      }
     },
     {
       word: '{見|けん}{学|がく}します',
       partOfSpeech: 'verb',
-      meaning: { en: 'to visit (a place) for observation', vi: 'tham quan, đi xem' }
+      meaning: {
+        en: 'to visit (a place) to learn about it (工場を～: tour a factory)',
+        vi: 'tham quan, đi xem để tìm hiểu (工場を～: tham quan nhà máy)'
+      }
     },
     {
       word: '{電|でん}{話|わ}します',
       partOfSpeech: 'verb',
-      meaning: { en: 'to call (on the phone)', vi: 'gọi điện thoại' }
+      meaning: {
+        en: 'to call (on the phone) (友達に～: call a friend)',
+        vi: 'gọi điện thoại (友達に～: gọi cho bạn bè)'
+      }
     },
     {
       word: '{若|わか}い',
@@ -119,12 +143,12 @@ export const n5Lesson16: Lesson = {
     {
       word: '{明|あか}るい',
       partOfSpeech: 'adjective',
-      meaning: { en: 'bright (light, personality)', vi: 'sáng, vui vẻ' }
+      meaning: { en: 'bright (light); cheerful (personality)', vi: 'sáng; vui vẻ (tính cách)' }
     },
     {
       word: '{暗|くら}い',
       partOfSpeech: 'adjective',
-      meaning: { en: 'dark', vi: 'tối, thiếu ánh sáng' }
+      meaning: { en: 'dark; gloomy (personality)', vi: 'tối, thiếu ánh sáng; u ám (tính cách)' }
     },
     {
       word: '{体|からだ}',
@@ -154,7 +178,7 @@ export const n5Lesson16: Lesson = {
     {
       word: '{耳|みみ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'ear', vi: 'tai (cơ thể)' }
+      meaning: { en: 'ear', vi: 'tai' }
     },
     {
       word: '{口|くち}',
@@ -179,7 +203,10 @@ export const n5Lesson16: Lesson = {
     {
       word: '{背|せ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'height, stature; back', vi: 'dáng, chiều cao; lưng' }
+      meaning: {
+        en: 'height, stature (背が 高い: tall); back',
+        vi: 'chiều cao (背が 高い: cao); lưng'
+      }
     },
     {
       word: 'サービス',
@@ -198,12 +225,15 @@ export const n5Lesson16: Lesson = {
     {
       word: 'シャワー',
       partOfSpeech: 'noun',
-      meaning: { en: 'shower', vi: 'shower - vòi sen, tắm vòi sen' }
+      meaning: {
+        en: 'shower (シャワーを 浴びます: take a shower)',
+        vi: 'shower - vòi sen (シャワーを 浴びます: tắm vòi sen)'
+      }
     },
     {
       word: '{緑|みどり}',
       partOfSpeech: 'noun',
-      meaning: { en: 'green (color)', vi: 'màu xanh lá' }
+      meaning: { en: 'green (color) (緑の～: green ~)', vi: 'màu xanh lá (緑の～: ~ màu xanh lá)' }
     },
     {
       word: 'お{寺|てら}',
@@ -228,32 +258,18 @@ export const n5Lesson16: Lesson = {
     {
       word: 'どの～',
       partOfSpeech: 'determiner',
-      meaning: { en: 'which ~ (before a noun)', vi: 'cái ~ nào (trước danh từ)' }
+      meaning: {
+        en: 'which ~ (right before a noun, どの バス: which bus)',
+        vi: '~ nào (đứng ngay trước danh từ, どの バス: xe buýt nào)'
+      }
     },
     {
       word: 'どれ',
       partOfSpeech: 'pronoun',
-      meaning: { en: 'which one (standalone)', vi: 'cái nào (đứng một mình)' }
-    }
-  ],
-  phrases: [
-    {
-      word: 'すごい ですね。',
-      partOfSpeech: 'expression',
-      meaning: { en: 'That is amazing!', vi: 'Giỏi quá!/Hay quá!' }
-    },
-    {
-      word: 'いいえ、まだまだ です。',
-      partOfSpeech: 'expression',
       meaning: {
-        en: 'No, I still have a long way to go. (humble reply to praise)',
-        vi: 'Không, còn kém lắm. (khiêm tốn khi được khen)'
+        en: 'which one (stands alone, three or more things)',
+        vi: 'cái nào (đứng một mình, chọn trong ba thứ trở lên)'
       }
-    },
-    {
-      word: 'お{引|ひ}き{出|だ}し ですか。',
-      partOfSpeech: 'expression',
-      meaning: { en: 'Are you withdrawing money?', vi: 'Anh/Chị rút tiền phải không?' }
     },
     {
       word: 'まず',
@@ -266,6 +282,14 @@ export const n5Lesson16: Lesson = {
       meaning: {
         en: 'next (the next step, when listing steps)',
         vi: 'tiếp đến, bước tiếp theo (khi kể các bước)'
+      }
+    },
+    {
+      word: '{最|さい}{後|ご}に',
+      partOfSpeech: 'adverb',
+      meaning: {
+        en: 'lastly (the last step, when listing steps)',
+        vi: 'cuối cùng (bước cuối khi kể các bước)'
       }
     },
     {
@@ -287,17 +311,40 @@ export const n5Lesson16: Lesson = {
       word: '{確|かく}{認|にん}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      meaning: { en: 'confirmation', vi: 'xác nhận' }
+      meaning: { en: 'confirmation', vi: 'sự xác nhận' }
     },
     {
       word: '{確|かく}{認|にん}します',
       partOfSpeech: 'verb',
-      meaning: { en: 'to confirm', vi: 'xác nhận' }
+      meaning: { en: 'to confirm, to check', vi: 'xác nhận, kiểm tra lại' }
     },
     {
       word: 'ボタン',
       partOfSpeech: 'noun',
       meaning: { en: 'button', vi: 'nút bấm' }
+    }
+  ],
+  phrases: [
+    {
+      word: 'すごい ですね。',
+      partOfSpeech: 'expression',
+      meaning: { en: 'That is amazing!', vi: 'Giỏi quá!/Hay quá!' }
+    },
+    {
+      word: 'いいえ、まだまだ です。',
+      partOfSpeech: 'expression',
+      meaning: {
+        en: 'No, I still have a long way to go. (humble reply to praise, learn it as a set phrase)',
+        vi: 'Không, còn kém lắm. (khiêm tốn khi được khen, học thuộc cả câu)'
+      }
+    },
+    {
+      word: 'お{引|ひ}き{出|だ}し ですか。',
+      partOfSpeech: 'expression',
+      meaning: {
+        en: 'Are you withdrawing money? (引き出し: withdrawal, お makes it polite)',
+        vi: 'Anh/Chị rút tiền phải không? (引き出し: việc rút tiền, thêm お cho lịch sự)'
+      }
     }
   ],
   conversation: [
@@ -306,7 +353,7 @@ export const n5Lesson16: Lesson = {
       title: { en: 'At the ATM', vi: 'Ở máy ATM' },
       speakers: [
         { id: 'miller', name: 'ミラー', gender: 'male' },
-        { id: 'staff', name: '店員', gender: 'female' }
+        { id: 'staff', name: '銀行員', gender: 'female' }
       ],
       lines: [
         {
@@ -357,10 +404,7 @@ export const n5Lesson16: Lesson = {
         {
           speakerId: 'miller',
           ja: 'わかりました。ありがとう ございます。',
-          meaning: {
-            en: 'I understand. Thank you very much.',
-            vi: 'Tôi hiểu rồi. Cảm ơn anh/chị.'
-          }
+          meaning: { en: 'I understand. Thank you very much.', vi: 'Tôi hiểu rồi. Cảm ơn chị.' }
         }
       ]
     },
@@ -385,7 +429,7 @@ export const n5Lesson16: Lesson = {
           ja: 'JRの {駅|えき}まで {歩|ある}いて、{電|でん}{車|しゃ}に {乗|の}って ください。',
           meaning: {
             en: 'Walk to the JR station and get on a train.',
-            vi: 'Anh đi bộ đến ga JR, rồi lên tàu điện.'
+            vi: 'Chị đi bộ đến ga JR, rồi lên tàu điện.'
           }
         },
         {
@@ -393,7 +437,7 @@ export const n5Lesson16: Lesson = {
           ja: '{梅|うめ}{田|だ}で {乗|の}り{換|か}えて、8{番|ばん}の バスに {乗|の}って ください。',
           meaning: {
             en: 'Transfer at Umeda, then get on bus number 8.',
-            vi: 'Chuyển tàu ở Umeda, rồi lên xe buýt số 8.'
+            vi: 'Chị đổi ở Umeda, rồi lên xe buýt số 8.'
           }
         },
         {
@@ -401,21 +445,21 @@ export const n5Lesson16: Lesson = {
           ja: '8{番|ばん}ですね。{大|だい}{学|がく}{前|まえ}で {降|お}りますか。',
           meaning: {
             en: 'Bus number 8, right? Do I get off at Daigakumae?',
-            vi: 'Xe số 8 nhỉ. Tôi xuống ở Daigakumae à?'
+            vi: 'Xe số 8 nhỉ. Tôi xuống ở Daigakumae phải không?'
           }
         },
         {
           speakerId: 'passerby',
-          ja: 'はい。あの {緑|みどり}の {看|かん}{板|ばん}の {前|まえ}です。',
+          ja: 'はい、そうです。{駅|えき}から 20{分|ぷん}ぐらいです。',
           meaning: {
-            en: 'Yes. It is in front of that green sign.',
-            vi: 'Vâng. Ngay trước biển báo màu xanh lá kia.'
+            en: "Yes, that's right. It is about 20 minutes from the station.",
+            vi: 'Vâng, đúng rồi. Từ ga đi mất khoảng 20 phút.'
           }
         },
         {
           speakerId: 'lin',
           ja: 'どうも ありがとう ございました。',
-          meaning: { en: 'Thank you very much.', vi: 'Cảm ơn anh/chị nhiều.' }
+          meaning: { en: 'Thank you very much.', vi: 'Cảm ơn anh nhiều.' }
         }
       ]
     },
@@ -428,35 +472,42 @@ export const n5Lesson16: Lesson = {
       ],
       lines: [
         {
-          speakerId: 'tom',
-          ja: '{雪|ゆき}{祭|まつ}り、すごいですね。{日|に}{本|ほん}{語|ご}も {上|じょう}{手|ず}ですね。',
+          speakerId: 'yuki',
+          ja: 'トムさんは {日|に}{本|ほん}{語|ご}が {上|じょう}{手|ず}ですね。すごいですね。',
           meaning: {
-            en: 'The Snow Festival is amazing. Your Japanese is great too.',
-            vi: 'Lễ hội tuyết hay quá. Tiếng Nhật của bạn cũng giỏi nhỉ.'
+            en: 'Your Japanese is good, Tom. That is amazing.',
+            vi: 'Tom giỏi tiếng Nhật nhỉ. Hay quá!'
           }
         },
         {
-          speakerId: 'yuki',
+          speakerId: 'tom',
           ja: 'いいえ、まだまだです。',
-          meaning: {
-            en: 'No, I still have a long way to go.',
-            vi: 'Không, còn kém lắm.'
-          }
+          meaning: { en: 'No, I still have a long way to go.', vi: 'Không, còn kém lắm.' }
+        },
+        {
+          speakerId: 'yuki',
+          ja: '{雪|ゆき}{祭|まつ}りは どうでしたか。',
+          meaning: { en: 'How was the Snow Festival?', vi: 'Lễ hội tuyết thế nào?' }
         },
         {
           speakerId: 'tom',
-          ja: 'ユキさんは {髪|かみ}が {長|なが}くて、{目|め}が {明|あか}るいですね。',
+          ja: 'とても きれいでした。これは {友|とも}{達|だち}の {写|しゃ}{真|しん}です。マリアさんも いますよ。',
           meaning: {
-            en: 'Yuki, your hair is long and your eyes are bright.',
-            vi: 'Yuki, tóc bạn dài và mắt sáng nhỉ.'
+            en: 'It was very pretty. This is a photo of my friends. Maria is in it too.',
+            vi: 'Đẹp lắm. Đây là ảnh bạn bè tôi. Có cả Maria nữa.'
           }
         },
         {
           speakerId: 'yuki',
-          ja: 'ありがとう。{私|わたし}も トムさんの {背|せ}が {高|たか}いと {思|おも}います。',
+          ja: 'どの {人|ひと}が マリアさんですか。',
+          meaning: { en: 'Which person is Maria?', vi: 'Người nào là Maria?' }
+        },
+        {
+          speakerId: 'tom',
+          ja: 'この {人|ひと}です。{髪|かみ}が {長|なが}くて、{目|め}が {大|おお}きいです。',
           meaning: {
-            en: 'Thank you. I think you are tall too, Tom.',
-            vi: 'Cảm ơn. Tôi cũng thấy Tom cao.'
+            en: 'This one. She has long hair and big eyes.',
+            vi: 'Người này. Cô ấy tóc dài, mắt to.'
           }
         }
       ]
@@ -510,8 +561,8 @@ export const n5Lesson16: Lesson = {
       highlights: ['て'],
       title: { en: 'Action sequence (V-て、V-て、V)', vi: 'Chuỗi hành động (V-て、V-て、V)' },
       explanation: {
-        en: 'Link verbs in the order things happen: drop ます, add て, and connect with commas. Only the last verb takes the tense ending (ます, ました, etc.).',
-        vi: 'Nối các động từ theo thứ tự xảy ra: bỏ ます, thêm て, nối bằng dấu phẩy. Chỉ động từ cuối mang thì (ます, ました, v.v.).'
+        en: 'Link actions in the order they happen: put each verb in the て-form (lesson 14), add a comma, then say the next action. Only the last verb shows the tense (ます, ました). と only links nouns, so do not use it to link actions. {歩|ある}いて (on foot, lesson 5) is a て-form too, from the verb {歩|ある}きます.',
+        vi: 'Nối các việc theo thứ tự xảy ra: đổi động từ sang thể て (bài 14), thêm dấu phẩy rồi nói việc tiếp theo. Chỉ động từ cuối cho biết thì (ます, ました). と chỉ nối danh từ, không dùng để nối các việc. {歩|ある}いて (đi bộ, bài 5) cũng là thể て, của động từ {歩|ある}きます.'
       },
       examples: [
         {
@@ -532,7 +583,7 @@ export const n5Lesson16: Lesson = {
           ja: 'カードを {入|い}れて、{暗|あん}{証|しょう}{番|ばん}{号|ごう}を {入|い}れて、{金|きん}{額|がく}を {押|お}します。',
           meaning: {
             en: 'I insert the card, enter the PIN, and press the amount.',
-            vi: 'Tôi cho thẻ vào, nhập mã PIN, rồi bấm số tiền.'
+            vi: 'Tôi cho thẻ vào, nhập mã PIN rồi bấm số tiền.'
           }
         }
       ]
@@ -561,18 +612,18 @@ export const n5Lesson16: Lesson = {
           meaning: { en: 'She has long hair and big eyes.', vi: 'Tóc dài và mắt to.' }
         },
         {
-          before: '{道|みち}が ',
+          before: 'この {喫|きっ}{茶|さ}{店|てん}は ',
           answer: '{暗|くら}くて',
-          after: '、{少|すこ}し こわいです。',
+          after: '、{狭|せま}いです。',
           distractors: ['{暗|くら}いで', '{暗|くら}いて', '{暗|くら}で'],
-          meaning: { en: 'The road is dark and a little scary.', vi: 'Đường tối nên hơi sợ.' }
+          meaning: { en: 'This cafe is dark and cramped.', vi: 'Quán cà phê này tối và chật.' }
         }
       ],
       highlights: ['くて'],
       title: { en: 'i-adjective chain (〜くて、〜)', vi: 'Nối tính từ い (〜くて、〜)' },
       explanation: {
-        en: 'Drop い from an i-adjective and add くて to link adjectives. Only the last adjective carries the ending (です, でした, etc.).',
-        vi: 'Bỏ い của tính từ い, thêm くて để nối. Chỉ tính từ cuối mang kết thúc câu (です, でした, v.v.).'
+        en: 'Drop the final い of an i-adjective and add くて ({広|ひろ}い → {広|ひろ}くて). いい is irregular: いい → よくて. Only the last adjective carries the ending (です, でした). Use this to link two similar points (both good or both bad). For opposite points use が. For example: {広|ひろ}いですが、{古|ふる}いです (it is spacious, but old).',
+        vi: 'Bỏ い cuối của tính từ い rồi thêm くて ({広|ひろ}い → {広|ひろ}くて). Riêng いい đổi thành よくて. Chỉ tính từ cuối mang đuôi câu (です, でした). Mẫu này nối hai ý cùng chiều (cùng khen hoặc cùng chê). Hai ý trái nhau thì dùng が. Ví dụ: {広|ひろ}いですが、{古|ふる}いです (rộng nhưng cũ).'
       },
       examples: [
         {
@@ -584,17 +635,11 @@ export const n5Lesson16: Lesson = {
         },
         {
           ja: '{髪|かみ}が {長|なが}くて、{目|め}が {大|おお}きいです。',
-          meaning: {
-            en: 'Her hair is long and her eyes are big.',
-            vi: 'Tóc cô ấy dài và mắt to.'
-          }
+          meaning: { en: 'She has long hair and big eyes.', vi: 'Cô ấy tóc dài, mắt to.' }
         },
         {
-          ja: '{道|みち}が {暗|くら}くて、{少|すこ}し こわいです。',
-          meaning: {
-            en: 'The road is dark and a little scary.',
-            vi: 'Đường tối và hơi đáng sợ.'
-          }
+          ja: 'この {喫|きっ}{茶|さ}{店|てん}は {暗|くら}くて、{狭|せま}いです。',
+          meaning: { en: 'This cafe is dark and cramped.', vi: 'Quán cà phê này tối và chật.' }
         }
       ]
     },
@@ -635,11 +680,14 @@ export const n5Lesson16: Lesson = {
           meaning: { en: 'This town is quiet and pretty.', vi: 'Thị trấn này yên tĩnh và đẹp.' }
         },
         {
-          before: '{私|わたし}の {友|とも}{達|だち}は {学|がく}{生|せい}',
+          before: '{兄|あに}は エンジニア',
           answer: 'で',
-          after: '、{若|わか}いです。',
+          after: '、{東|とう}{京|きょう}に {住|す}んで います。',
           distractors: ['て', 'くて', 'の'],
-          meaning: { en: 'My friend is a student and young.', vi: 'Bạn tôi là sinh viên, còn trẻ.' }
+          meaning: {
+            en: 'My older brother is an engineer and lives in Tokyo.',
+            vi: 'Anh trai tôi là kỹ sư và sống ở Tokyo.'
+          }
         }
       ],
       highlights: ['で'],
@@ -648,15 +696,15 @@ export const n5Lesson16: Lesson = {
         vi: 'Nối danh từ/tính từ な (N/な-adj で、～)'
       },
       explanation: {
-        en: 'Use で after a na-adjective or noun to link qualities or roles. Only the final predicate carries the tense ending.',
-        vi: 'Dùng で sau tính từ な hoặc danh từ để nối đặc điểm hoặc vai trò. Chỉ vế cuối mang thì.'
+        en: 'Nouns and na-adjectives are linked with で (drop な: {静|しず}か [な] → {静|しず}かで). きれい is a na-adjective too: きれいで, not きれくて. Only the last part shows the tense. As with くて, link points in the same direction.',
+        vi: 'Danh từ và tính từ な nối bằng で (tính từ な bỏ な: {静|しず}か [な] → {静|しず}かで). きれい cũng là tính từ な nên nối thành きれいで, không phải きれくて. Chỉ vế cuối cho biết thì. Giống くて, mẫu này nối hai ý cùng chiều.'
       },
       examples: [
         {
           ja: 'ミラーさんは {会|かい}{社|しゃ}{員|いん}で、28{歳|さい}です。',
           meaning: {
             en: 'Mr. Miller is a company employee and 28 years old.',
-            vi: 'Anh Miller là nhân viên công ty và 28 tuổi.'
+            vi: 'Anh Miller là nhân viên công ty, 28 tuổi.'
           }
         },
         {
@@ -667,10 +715,10 @@ export const n5Lesson16: Lesson = {
           }
         },
         {
-          ja: '{私|わたし}の {友|とも}{達|だち}は {学|がく}{生|せい}で、{若|わか}いです。',
+          ja: '{兄|あに}は エンジニアで、{東|とう}{京|きょう}に {住|す}んで います。',
           meaning: {
-            en: 'My friend is a student and young.',
-            vi: 'Bạn tôi là sinh viên và còn trẻ.'
+            en: 'My older brother is an engineer and lives in Tokyo.',
+            vi: 'Anh trai tôi là kỹ sư và sống ở Tokyo.'
           }
         }
       ]
@@ -688,11 +736,11 @@ export const n5Lesson16: Lesson = {
       ],
       clozes: [
         {
-          before: 'シャワーを {浴|あ}び',
+          before: 'ジョギングを し',
           answer: 'てから',
-          after: '、ジョギングを します。',
+          after: '、シャワーを {浴|あ}びます。',
           distractors: ['から', 'ますから', 'てまで'],
-          meaning: { en: 'I go jogging after taking a shower.', vi: 'Tắm xong tôi mới đi chạy bộ.' }
+          meaning: { en: 'I take a shower after jogging.', vi: 'Chạy bộ xong tôi mới tắm.' }
         },
         {
           before: '{大|だい}{学|がく}を {出|で}',
@@ -711,23 +759,20 @@ export const n5Lesson16: Lesson = {
           distractors: ['から', 'ますから', 'てまで'],
           meaning: {
             en: 'After visiting the temple, we go to the shrine.',
-            vi: 'Tham quan chùa xong rồi đi đến đền thờ.'
+            vi: 'Tham quan chùa xong, tôi đi đền thờ.'
           }
         }
       ],
       highlights: ['て', 'から'],
       title: { en: 'After doing (V-てから、V)', vi: 'Sau khi ~ (V-てから、V)' },
       explanation: {
-        en: 'V-てから shows the second action happens after the first is finished. Emphasizes sequence more than a simple て chain.',
-        vi: 'V-てから cho biết hành động thứ hai xảy ra sau khi hành động thứ nhất hoàn tất. Nhấn mạnh trình tự hơn chuỗi て đơn thuần.'
+        en: 'V1-てから、V2: finish V1, then do V2. It stresses the order more than a plain て. Only the last verb shows the tense. This から follows the て-form and means "after". The から after です or ます (lesson 9) means "because".',
+        vi: 'V1-てから、V2: làm xong V1 rồi mới làm V2. Mẫu này nhấn mạnh thứ tự hơn て đơn thuần. Chỉ động từ cuối cho biết thì. から này đi sau thể て, nghĩa là "sau khi". Còn から đứng sau です, ます (bài 9) nghĩa là "vì".'
       },
       examples: [
         {
-          ja: 'シャワーを {浴|あ}びてから、ジョギングを します。',
-          meaning: {
-            en: 'After taking a shower, I go jogging.',
-            vi: 'Sau khi tắm vòi sen, tôi đi chạy bộ.'
-          }
+          ja: 'ジョギングを してから、シャワーを {浴|あ}びます。',
+          meaning: { en: 'After jogging, I take a shower.', vi: 'Chạy bộ xong, tôi tắm vòi sen.' }
         },
         {
           ja: '{大|だい}{学|がく}を {出|で}てから、この {会|かい}{社|しゃ}で {働|はたら}いています。',
@@ -740,7 +785,7 @@ export const n5Lesson16: Lesson = {
           ja: 'お{寺|てら}を {見|けん}{学|がく}してから、{神|じん}{社|じゃ}へ {行|い}きます。',
           meaning: {
             en: 'After visiting the temple, I will go to the shrine.',
-            vi: 'Sau khi tham quan chùa, tôi sẽ đi đền thờ.'
+            vi: 'Tham quan chùa xong, tôi đi đền thờ.'
           }
         }
       ]
@@ -769,21 +814,21 @@ export const n5Lesson16: Lesson = {
           meaning: { en: 'I am not tall.', vi: 'Tôi không cao.' }
         },
         {
-          before: 'この {子|こ}は {目|め}が {大|おお}きくて、{口|くち}',
+          before: 'この {女|おんな}の {子|こ}は {目|め}が {大|おお}きくて、{口|くち}',
           answer: 'が',
           after: ' {小|ちい}さいです。',
           distractors: ['を', 'で', 'に'],
           meaning: {
-            en: 'This child has big eyes and a small mouth.',
-            vi: 'Đứa bé này mắt to, miệng nhỏ.'
+            en: 'This girl has big eyes and a small mouth.',
+            vi: 'Cô bé này mắt to, miệng nhỏ.'
           }
         }
       ],
       highlights: ['は', 'が'],
-      title: { en: 'Part of a whole (N1 は N2 が Adj)', vi: 'Bộ phận của thể (N1 は N2 が Adj)' },
+      title: { en: 'What N1 is like (N1 は N2 が Adj)', vi: 'N1 có N2 thế nào (N1 は N2 が Adj)' },
       explanation: {
-        en: 'N1 は N2 が Adj: N1 has an Adj N2. は marks the whole person or thing you are talking about, が marks the part or feature, and the adjective describes that part. For example: {田|た}{中|なか}さんは {髪|かみ}が {長|なが}いです (Tanaka has long hair; literally "as for Tanaka, the hair is long"). It is common with body parts and qualities. For example: {目|め}が {大|おお}きい (big eyes), {頭|あたま}が いい (smart).',
-        vi: 'N1 は N2 が (tính từ): N1 có N2 (tính từ). は đánh dấu người hoặc vật đang được nói tới, が đánh dấu bộ phận hay đặc điểm, và tính từ nói về bộ phận đó. Ví dụ: {田|た}{中|なか}さんは {髪|かみ}が {長|なが}いです (anh Tanaka có tóc dài, nghĩa đen là "anh Tanaka thì tóc dài"). Hay dùng với bộ phận cơ thể và tính chất. Ví dụ: {目|め}が {大|おお}きい (mắt to), {頭|あたま}が いい (thông minh).'
+        en: 'は marks the person or thing you are talking about, が marks one part or feature of it, and the adjective describes that part. For example: {田|た}{中|なか}さんは {髪|かみ}が {長|なが}いです (as for Ms. Tanaka, her hair is long: Ms. Tanaka has long hair). Set phrases: {背|せ}が {高|たか}い (tall), {頭|あたま}が いい (smart). The phrase can also come before a noun: {背|せ}が {高|たか}い {人|ひと} (a tall person).',
+        vi: 'は đánh dấu người hoặc vật đang nói tới, が đánh dấu một bộ phận hay đặc điểm của người, vật đó, còn tính từ tả bộ phận ấy. Ví dụ: {田|た}{中|なか}さんは {髪|かみ}が {長|なが}いです (chị Tanaka thì tóc dài). Cụm hay gặp: {背|せ}が {高|たか}い (cao), {頭|あたま}が いい (thông minh). Cả cụm đứng được trước danh từ: {背|せ}が {高|たか}い {人|ひと} (người cao).'
       },
 
       examples: [
@@ -799,10 +844,10 @@ export const n5Lesson16: Lesson = {
           meaning: { en: 'I am not tall.', vi: 'Tôi không cao.' }
         },
         {
-          ja: 'この {子|こ}は {目|め}が {大|おお}きくて、{口|くち}が {小|ちい}さいです。',
+          ja: 'この {女|おんな}の {子|こ}は {目|め}が {大|おお}きくて、{口|くち}が {小|ちい}さいです。',
           meaning: {
-            en: 'This child has big eyes and a small mouth.',
-            vi: 'Đứa trẻ này mắt to và miệng nhỏ.'
+            en: 'This girl has big eyes and a small mouth.',
+            vi: 'Cô bé này mắt to, miệng nhỏ.'
           }
         }
       ]
@@ -851,27 +896,30 @@ export const n5Lesson16: Lesson = {
       highlights: ['どうやって'],
       title: { en: 'How to do (どうやって V)', vi: 'Làm sao để ~ (どうやって V)' },
       explanation: {
-        en: 'どうやって asks about the method or means.',
-        vi: 'どうやって hỏi cách thức hoặc phương tiện.'
+        en: 'どうやって asks how to do something or how to get somewhere. To ask only about the vehicle, use {何|なん}で (lesson 5). For the destination both まで and へ work: まで looks at the whole way there.',
+        vi: 'どうやって hỏi cách làm một việc hoặc cách đi đến một nơi. Chỉ hỏi đi bằng phương tiện gì thì dùng {何|なん}で (bài 5). Nơi đến dùng まで hay へ đều được, まで thì nhấn vào cả quãng đường tới đó.'
       },
       examples: [],
       answers: {
         explanation: {
-          en: 'Answer with transport or steps.',
-          vi: 'Trả lời bằng phương tiện hoặc các bước.'
+          en: 'Answer with で (at a place, with a tool or vehicle), or give the steps linked with the て-form.',
+          vi: 'Trả lời bằng で (ở đâu, bằng gì), hoặc kể các bước nối bằng thể て.'
         },
         examples: [
           {
             ja: '{大|だい}{学|がく}{前|まえ}まで どうやって {行|い}きますか。',
-            meaning: { en: 'How do you get to Daigakumae?', vi: 'Làm sao để đến Daigakumae?' },
+            meaning: {
+              en: 'How do you get to Daigakumae?',
+              vi: 'Đi đến Daigakumae bằng cách nào?'
+            },
 
             dialogueGroup: 'qa-16-6-1'
           },
           {
             ja: '{電|でん}{車|しゃ}に {乗|の}って、バスに {乗|の}り{換|か}えます。',
             meaning: {
-              en: 'I take a train and transfer to a bus.',
-              vi: 'Tôi lên tàu điện rồi chuyển sang xe buýt.'
+              en: 'You take a train, then change to a bus.',
+              vi: 'Đi tàu điện rồi đổi sang xe buýt.'
             },
 
             dialogueGroup: 'qa-16-6-1'
@@ -931,7 +979,7 @@ export const n5Lesson16: Lesson = {
         {
           before: '',
           answer: 'どれ',
-          after: 'が あなたの カバンですか。',
+          after: 'が あなたの かばんですか。',
           distractors: ['どの', 'どんな', 'どう'],
           meaning: { en: 'Which one is your bag?', vi: 'Cái nào là cặp của bạn?' }
         },
@@ -965,7 +1013,7 @@ export const n5Lesson16: Lesson = {
             dialogueGroup: 'qa-16-7-1'
           },
           {
-            ja: 'どれが あなたの カバンですか。',
+            ja: 'どれが あなたの かばんですか。',
             meaning: { en: 'Which one is your bag?', vi: 'Cái nào là túi của anh/chị?' },
             dialogueGroup: 'qa-16-7-2'
           },
@@ -981,112 +1029,91 @@ export const n5Lesson16: Lesson = {
   reading: [
     {
       id: 'reading-lesson16-morning',
-      title: { en: 'Morning routine', vi: 'Buổi sáng' },
-      titleJa: '{朝|あさ}の {習|しゅう}{慣|かん}',
-
+      title: { en: 'Every morning', vi: 'Mỗi sáng' },
+      titleJa: '{毎|まい}{朝|あさ}',
       lines: [
         {
           ja: '{私|わたし}は {毎|まい}{朝|あさ} 6{時|じ}に {起|お}きます。',
-          meaning: { en: 'I wake up at 6 every morning.', vi: 'Tôi dậy lúc 6 giờ mỗi sáng.' }
+          meaning: { en: 'I get up at 6 every morning.', vi: 'Mỗi sáng tôi dậy lúc 6 giờ.' }
         },
         {
-          ja: 'シャワーを {浴|あ}びてから、コーヒーを {飲|の}んで、ジョギングを {始|はじ}めます。',
+          ja: 'ジョギングを してから、シャワーを {浴|あ}びます。',
+          meaning: { en: 'After jogging, I take a shower.', vi: 'Chạy bộ xong, tôi tắm vòi sen.' }
+        },
+        {
+          ja: '{朝|あさ}ごはんを {食|た}べて、8{時|じ}ごろ うちを {出|で}ます。',
           meaning: {
-            en: 'After a shower I drink coffee, then start jogging.',
-            vi: 'Sau khi tắm vòi sen, tôi uống cà phê rồi bắt đầu chạy bộ.'
+            en: 'I eat breakfast and leave home at about 8.',
+            vi: 'Tôi ăn sáng rồi ra khỏi nhà lúc khoảng 8 giờ.'
           }
         },
         {
-          ja: '8{時|じ}ごろ {家|いえ}を {出|で}て、{電|でん}{車|しゃ}に {乗|の}ります。',
+          ja: '{駅|えき}まで {歩|ある}いて、{電|でん}{車|しゃ}に {乗|の}ります。',
           meaning: {
-            en: 'Around 8 I leave home and get on a train.',
-            vi: 'Khoảng 8 giờ tôi ra khỏi nhà và lên tàu điện.'
+            en: 'I walk to the station and get on a train.',
+            vi: 'Tôi đi bộ đến ga rồi lên tàu điện.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'What time does the person wake up?', vi: 'Người đó dậy lúc mấy giờ?' },
+          question: { en: 'What time does the person get up?', vi: 'Người này dậy lúc mấy giờ?' },
           ja: '{何|なん}{時|じ}に {起|お}きますか。',
-
           choices: [
-            {
-              id: 'a',
-              label: { en: '6 o\u0027clock', vi: '6 giờ' },
-              ja: '6{時|じ}'
-            },
-            {
-              id: 'b',
-              label: { en: '8 o\u0027clock', vi: '8 giờ' },
-              ja: '8{時|じ}'
-            },
-            {
-              id: 'c',
-              label: { en: '7 o\u0027clock', vi: '7 giờ' },
-              ja: '7{時|じ}'
-            },
-            {
-              id: 'd',
-              label: { en: '9 o\u0027clock', vi: '9 giờ' },
-              ja: '9{時|じ}'
-            }
+            { id: 'a', label: { en: "6 o'clock", vi: '6 giờ' }, ja: '6{時|じ}' },
+            { id: 'b', label: { en: "7 o'clock", vi: '7 giờ' }, ja: '7{時|じ}' },
+            { id: 'c', label: { en: "8 o'clock", vi: '8 giờ' }, ja: '8{時|じ}' },
+            { id: 'd', label: { en: "9 o'clock", vi: '9 giờ' }, ja: '9{時|じ}' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
           question: {
-            en: 'What does the person do after showering?',
-            vi: 'Sau khi tắm, người đó làm gì trước?'
+            en: 'What does the person do after jogging?',
+            vi: 'Chạy bộ xong, người này làm gì?'
           },
-          ja: 'シャワーの あと、まず {何|なに}を しますか。',
-
+          ja: 'ジョギングを してから、{何|なに}を しますか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Drink coffee', vi: 'Uống cà phê' },
-              ja: 'コーヒーを {飲|の}みます'
+              label: { en: 'Take a shower', vi: 'Tắm vòi sen' },
+              ja: 'シャワーを {浴|あ}びます'
             },
-            {
-              id: 'b',
-              label: { en: 'Go to bed', vi: 'Đi ngủ' },
-              ja: '{寝|ね}ます'
-            },
+            { id: 'b', label: { en: 'Go to bed', vi: 'Đi ngủ' }, ja: '{寝|ね}ます' },
             {
               id: 'c',
-              label: { en: 'Take a bus', vi: 'Lên xe buýt' },
-              ja: 'バスに {乗|の}ります'
+              label: { en: 'Call a friend', vi: 'Gọi điện cho bạn bè' },
+              ja: '{友|とも}{達|だち}に {電|でん}{話|わ}します'
             },
             {
               id: 'd',
-              label: { en: 'Visit a shrine', vi: 'Đi đền thờ' },
-              ja: '{神|じん}{社|じゃ}へ {行|い}きます'
+              label: { en: 'Withdraw money', vi: 'Rút tiền' },
+              ja: 'お{金|かね}を {下|お}ろします'
             }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: { en: 'How does the person commute?', vi: 'Người đó đi làm bằng gì?' },
-          ja: '{何|なん}で {通|つう}{勤|きん}しますか。',
-
+          question: {
+            en: 'How does the person get to the station?',
+            vi: 'Người này đi đến ga bằng cách nào?'
+          },
+          ja: '{駅|えき}まで どうやって {行|い}きますか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Train', vi: 'Tàu điện' },
-              ja: '{電|でん}{車|しゃ}'
-            },
-            { id: 'b', label: { en: 'Taxi only', vi: 'Chỉ taxi' }, ja: 'タクシーだけ' },
+            { id: 'a', label: { en: 'On foot', vi: 'Đi bộ' }, ja: '{歩|ある}いて {行|い}きます' },
+            { id: 'b', label: { en: 'By bus', vi: 'Đi bằng xe buýt' }, ja: 'バスで {行|い}きます' },
             {
               id: 'c',
-              label: { en: 'On foot all the way', vi: 'Đi bộ suốt' },
-              ja: 'ずっと {歩|ある}く'
+              label: { en: 'By taxi', vi: 'Đi bằng taxi' },
+              ja: 'タクシーで {行|い}きます'
             },
             {
               id: 'd',
-              label: { en: 'Airplane', vi: 'Máy bay' },
-              ja: '{飛|ひ}{行|こう}{機|き}'
+              label: { en: 'By bicycle', vi: 'Đi bằng xe đạp' },
+              ja: '{自|じ}{転|てん}{車|しゃ}で {行|い}きます'
             }
           ],
           correctId: 'a'
@@ -1095,218 +1122,173 @@ export const n5Lesson16: Lesson = {
     },
     {
       id: 'reading-lesson16-trip',
-      title: { en: 'Trip to the campus', vi: 'Đi đến khuôn viên' },
+      title: { en: 'To Daigakumae', vi: 'Đường đến Daigakumae' },
       titleJa: '{大|だい}{学|がく}{前|まえ}まで',
-
       lines: [
         {
           ja: 'リンさんは {大|だい}{学|がく}{前|まえ}へ {行|い}きたいです。',
-          meaning: {
-            en: 'Lin wants to go to Daigakumae.',
-            vi: 'Lin muốn đến Daigakumae.'
-          }
+          meaning: { en: 'Lin wants to go to Daigakumae.', vi: 'Chị Lin muốn đi Daigakumae.' }
         },
         {
           ja: 'JRの {駅|えき}まで {歩|ある}いて、{電|でん}{車|しゃ}に {乗|の}ります。',
           meaning: {
             en: 'She walks to the JR station and gets on a train.',
-            vi: 'Cô ấy đi bộ đến ga JR rồi lên tàu điện.'
+            vi: 'Chị ấy đi bộ đến ga JR rồi lên tàu điện.'
           }
         },
         {
-          ja: '{梅|うめ}{田|だ}で {乗|の}り{換|か}えて、8{番|ばん}の バスで {大|だい}{学|がく}{前|まえ}に {行|い}きます。',
+          ja: '{梅|うめ}{田|だ}で 8{番|ばん}の バスに {乗|の}り{換|か}えて、{大|だい}{学|がく}{前|まえ}で {降|お}ります。',
           meaning: {
-            en: 'She transfers at Umeda and goes to Daigakumae on bus number 8.',
-            vi: 'Cô chuyển tàu ở Umeda và đi đến Daigakumae bằng xe buýt số 8.'
+            en: 'At Umeda she changes to bus number 8 and gets off at Daigakumae.',
+            vi: 'Đến Umeda chị ấy đổi sang xe buýt số 8 rồi xuống ở Daigakumae.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'Where does Lin want to go?', vi: 'Lin muốn đi đâu?' },
+          question: { en: 'Where does Lin want to go?', vi: 'Chị Lin muốn đi đâu?' },
           ja: 'リンさんは どこへ {行|い}きたいですか。',
-
           choices: [
             {
               id: 'a',
               label: { en: 'Daigakumae', vi: 'Daigakumae' },
               ja: '{大|だい}{学|がく}{前|まえ}'
             },
-            {
-              id: 'b',
-              label: { en: 'Umeda only', vi: 'Chỉ Umeda' },
-              ja: '{梅|うめ}{田|だ}だけ'
-            },
-            {
-              id: 'c',
-              label: { en: 'A temple', vi: 'Chùa' },
-              ja: '{寺|てら}'
-            },
-            { id: 'd', label: { en: 'An ATM', vi: 'Máy ATM' }, ja: 'ATM' }
+            { id: 'b', label: { en: 'Umeda', vi: 'Umeda' }, ja: '{梅|うめ}{田|だ}' },
+            { id: 'c', label: { en: 'A temple', vi: 'Chùa' }, ja: 'お{寺|てら}' },
+            { id: 'd', label: { en: 'A bank', vi: 'Ngân hàng' }, ja: '{銀|ぎん}{行|こう}' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: { en: 'Where does she transfer?', vi: 'Cô ấy chuyển tàu ở đâu?' },
+          question: { en: 'Where does she transfer?', vi: 'Chị ấy đổi xe ở đâu?' },
           ja: 'どこで {乗|の}り{換|か}えますか。',
-
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Umeda', vi: 'Umeda' },
-              ja: '{梅|うめ}{田|だ}'
-            },
+            { id: 'a', label: { en: 'Umeda', vi: 'Umeda' }, ja: '{梅|うめ}{田|だ}' },
             {
               id: 'b',
               label: { en: 'Daigakumae', vi: 'Daigakumae' },
               ja: '{大|だい}{学|がく}{前|まえ}'
             },
-            { id: 'c', label: { en: 'At home', vi: 'Ở nhà' }, ja: 'うち' },
-            {
-              id: 'd',
-              label: { en: 'At the bus stop only', vi: 'Chỉ ở bến xe' },
-              ja: 'バス{停|てい}だけ'
-            }
+            { id: 'c', label: { en: 'A shrine', vi: 'Đền thờ' }, ja: '{神|じん}{社|じゃ}' },
+            { id: 'd', label: { en: 'The airport', vi: 'Sân bay' }, ja: '{空|くう}{港|こう}' }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: { en: 'Which bus does she take?', vi: 'Cô ấy lên xe buýt số mấy?' },
+          question: { en: 'Which bus does she take?', vi: 'Chị ấy lên xe buýt số mấy?' },
           ja: '{何|なん}{番|ばん}の バスに {乗|の}りますか。',
-
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Number 8', vi: 'Số 8' },
-              ja: '8{番|ばん}'
-            },
-            {
-              id: 'b',
-              label: { en: 'Number 3', vi: 'Số 3' },
-              ja: '3{番|ばん}'
-            },
-            {
-              id: 'c',
-              label: { en: 'Number 10', vi: 'Số 10' },
-              ja: '10{番|ばん}'
-            },
-            {
-              id: 'd',
-              label: { en: 'Not said', vi: 'Không nói' },
-              ja: '{書|か}いて ありません'
-            }
+            { id: 'a', label: { en: 'Number 8', vi: 'Số 8' }, ja: '8{番|ばん}' },
+            { id: 'b', label: { en: 'Number 3', vi: 'Số 3' }, ja: '3{番|ばん}' },
+            { id: 'c', label: { en: 'Number 10', vi: 'Số 10' }, ja: '10{番|ばん}' },
+            { id: 'd', label: { en: 'Number 18', vi: 'Số 18' }, ja: '18{番|ばん}' }
           ],
           correctId: 'a'
         }
       ]
     },
     {
-      id: 'reading-lesson16-health',
-      title: { en: 'After jogging', vi: 'Sau khi chạy bộ' },
-      titleJa: 'ジョギングの あと',
+      id: 'reading-lesson16-friend',
+      title: { en: 'My friend', vi: 'Bạn tôi' },
+      titleJa: '{私|わたし}の {友|とも}{達|だち}',
       lines: [
         {
-          ja: 'ケンさんは {体|からだ}が {丈|じょう}{夫|ぶ}ですが、{今|きょ}{日|う}は {足|あし}が {痛|いた}いです。',
+          ja: 'マリアさんは {私|わたし}の {友|とも}{達|だち}です。',
+          meaning: { en: 'Maria is my friend.', vi: 'Maria là bạn tôi.' }
+        },
+        {
+          ja: '28{歳|さい}で、{銀|ぎん}{行|こう}{員|いん}です。',
           meaning: {
-            en: 'Ken is generally fit, but today his legs hurt.',
-            vi: 'Ken thể trạng tốt, nhưng hôm nay chân đau.'
+            en: 'She is 28 and works at a bank.',
+            vi: 'Cô ấy 28 tuổi, là nhân viên ngân hàng.'
           }
         },
         {
-          ja: 'おなかも すきました。{水|みず}を {飲|の}んで、{少|すこ}し {休|やす}みます。',
-          meaning: {
-            en: 'He is hungry too. He drinks water and rests a little.',
-            vi: 'Anh ấy cũng đói. Anh ấy uống nước và nghỉ một chút.'
-          }
+          ja: '{髪|かみ}が {長|なが}くて、{目|め}が {大|おお}きいです。',
+          meaning: { en: 'She has long hair and big eyes.', vi: 'Cô ấy tóc dài, mắt to.' }
         },
         {
-          ja: 'それから {友|とも}{達|だち}に {電|でん}{話|わ}して、{病|びょう}{院|いん}の {場|ば}{所|しょ}を {聞|き}きます。',
+          ja: '{明|あか}るくて、{親|しん}{切|せつ}な {人|ひと}です。',
           meaning: {
-            en: 'Then he calls a friend and asks where the hospital is.',
-            vi: 'Sau đó anh gọi điện cho một người bạn và hỏi bệnh viện ở đâu.'
+            en: 'She is a cheerful, kind person.',
+            vi: 'Cô ấy là người vui vẻ và tốt bụng.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'What hurts today?', vi: 'Hôm nay đau ở đâu?' },
-          ja: '{今日|きょう}は どこが {痛|いた}いですか。',
-
+          question: { en: "What is Maria's job?", vi: 'Maria làm nghề gì?' },
+          ja: 'マリアさんの お{仕|し}{事|ごと}は {何|なん}ですか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Legs', vi: 'Chân' },
-              ja: '{足|あし}'
+              label: { en: 'Bank employee', vi: 'Nhân viên ngân hàng' },
+              ja: '{銀|ぎん}{行|こう}{員|いん}'
             },
-            {
-              id: 'b',
-              label: { en: 'Teeth', vi: 'Răng' },
-              ja: '{歯|は}'
-            },
-            {
-              id: 'c',
-              label: { en: 'Ears', vi: 'Tai' },
-              ja: '{耳|みみ}'
-            },
-            {
-              id: 'd',
-              label: { en: 'Hair', vi: 'Tóc' },
-              ja: '{髪|かみ}'
-            }
+            { id: 'b', label: { en: 'Doctor', vi: 'Bác sĩ' }, ja: '{医|い}{者|しゃ}' },
+            { id: 'c', label: { en: 'Student', vi: 'Sinh viên' }, ja: '{学|がく}{生|せい}' },
+            { id: 'd', label: { en: 'Engineer', vi: 'Kỹ sư' }, ja: 'エンジニア' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: { en: 'What else does Ken feel?', vi: 'Ken còn cảm thấy gì nữa?' },
-          ja: 'ほかに どう {感|かん}じますか。',
-
+          question: { en: 'Which person is Maria?', vi: 'Maria là người nào?' },
+          ja: 'マリアさんは どの {人|ひと}ですか。',
           choices: [
-            { id: 'a', label: { en: 'Hungry', vi: 'Đói' }, ja: 'おなかが すいて います' },
+            {
+              id: 'a',
+              label: { en: 'The person with long hair', vi: 'Người tóc dài' },
+              ja: '{髪|かみ}が {長|なが}い {人|ひと}'
+            },
             {
               id: 'b',
-              label: { en: 'Sleepy only', vi: 'Chỉ buồn ngủ' },
-              ja: '{眠|ねむ}いだけです'
+              label: { en: 'The person with short hair', vi: 'Người tóc ngắn' },
+              ja: '{髪|かみ}が {短|みじか}い {人|ひと}'
             },
             {
               id: 'c',
-              label: { en: 'Cold', vi: 'Lạnh' },
-              ja: '{寒|さむ}いです'
+              label: { en: 'The person with small eyes', vi: 'Người mắt nhỏ' },
+              ja: '{目|め}が {小|ちい}さい {人|ひと}'
             },
             {
               id: 'd',
-              label: { en: 'Angry', vi: 'Tức giận' },
-              ja: '{怒|おこ}っています'
+              label: { en: 'The person with short legs', vi: 'Người chân ngắn' },
+              ja: '{足|あし}が {短|みじか}い {人|ひと}'
             }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: { en: 'Who does he call?', vi: 'Anh gọi cho ai?' },
-          ja: 'だれに {電|でん}{話|わ}しますか。',
-
+          question: { en: 'What kind of person is Maria?', vi: 'Maria là người thế nào?' },
+          ja: 'マリアさんは どんな {人|ひと}ですか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'A friend', vi: 'Bạn' },
-              ja: '{友|とも}{達|だち}'
+              label: { en: 'A cheerful, kind person', vi: 'Người vui vẻ và tốt bụng' },
+              ja: '{明|あか}るくて、{親|しん}{切|せつ}な {人|ひと}'
             },
             {
               id: 'b',
-              label: { en: 'A taxi driver', vi: 'Tài xế taxi' },
-              ja: 'タクシーの {運|うん}{転|てん}{手|しゅ}'
+              label: { en: 'A gloomy person', vi: 'Người u ám' },
+              ja: '{暗|くら}い {人|ひと}'
             },
             {
               id: 'c',
-              label: { en: 'A teacher', vi: 'Giáo viên' },
-              ja: '{先|せん}{生|せい}'
+              label: { en: 'A quiet person', vi: 'Người trầm lặng' },
+              ja: '{静|しず}かな {人|ひと}'
             },
-            { id: 'd', label: { en: 'Nobody', vi: 'Không ai' }, ja: 'だれにも しません' }
+            {
+              id: 'd',
+              label: { en: 'A busy person', vi: 'Người bận rộn' },
+              ja: '{忙|いそが}しい {人|ひと}'
+            }
           ],
           correctId: 'a'
         }

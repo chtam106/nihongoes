@@ -24,7 +24,7 @@ export const n5Lesson20SentenceWriting: LessonSentenceWriting = {
             en: 'I am free today, so I am going to see a movie. (casual)',
             vi: 'Hôm nay rảnh nên tôi đi xem phim. (thân mật)'
           },
-          ja: '{今|きょ}{日|う}は {暇|ひま}だから、{映|えい}{画|が}を {見|み}に {行|い}く。'
+          ja: '{今日|きょう}は {暇|ひま}だから、{映|えい}{画|が}を {見|み}に {行|い}く。'
         },
         {
           prompt: {
@@ -131,7 +131,7 @@ export const n5Lesson20SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { en: 'I am busy, but I will go.', vi: 'Tôi bận, nhưng vẫn đi.' },
-          ja: '{忙|いそ}しいけど、{行|い}く。'
+          ja: '{忙|いそが}しいけど、{行|い}く。'
         },
         {
           prompt: {

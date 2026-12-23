@@ -206,7 +206,7 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting = {
             en: 'Could you tell the manager I will be a little late today?',
             vi: 'Anh nhắn giúp trưởng phòng là hôm nay tôi đến muộn một chút được không?'
           },
-          ja: '{部|ぶ}{長|ちょう}に、{今|きょ}{日|う}は {少|すこ}し {遅|おく}れると {伝|つた}えていただけませんか。'
+          ja: '{部|ぶ}{長|ちょう}に、{今日|きょう}は {少|すこ}し {遅|おく}れると {伝|つた}えていただけませんか。'
         },
         {
           prompt: {

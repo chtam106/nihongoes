@@ -21,13 +21,16 @@ describe('grammar flashcards', () => {
     expect(grammar.length).toBe(
       firstLesson.grammar.reduce((sum, point) => sum + (point.flashcardSentences?.length ?? 0), 0)
     );
-    expect(grammar[0]?.id).toBe(grammarCardId(firstLesson.number, 0));
+    expect(grammar[0]?.id).toBe(
+      grammarCardId('n5', firstLesson.number, firstLesson.grammar[0]!.flashcardSentences![0]!.ja)
+    );
     expect(refs.at(-1)?.type).toBe('grammar');
   });
 
   it('keeps the old id for the first sentence and numbers the others', () => {
-    expect(grammarCardId(3, 2)).toBe('grammar:3:2');
-    expect(grammarCardId(3, 2, 1)).toBe('grammar:3:2:1');
+    expect(grammarCardId('n5', 4, '{今日|きょう}は {休|やす}みですね。')).toBe(
+      'grammar:n5:4:今日は休みですね。'
+    );
   });
 
   it('accepts grammar ids as stored cards', () => {
@@ -40,7 +43,7 @@ describe('grammar flashcards', () => {
     const point = firstLesson.grammar[0]!;
     const sentences = point.flashcardSentences!;
     const cards = createFlashcardResolver([])(
-      sentences.map((_, index) => grammarCardId(firstLesson.number, 0, index))
+      sentences.map(({ ja }) => grammarCardId('n5', firstLesson.number, ja))
     );
 
     expect(cards.map((card) => card.item.kana)).toEqual(

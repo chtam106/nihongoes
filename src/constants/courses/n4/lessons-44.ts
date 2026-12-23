@@ -198,13 +198,6 @@ export const n4Lesson44: Lesson = {
       partOfSpeech: 'expression',
       meaningPartOfSpeech: { en: 'adjective', vi: 'adjective' },
       meaning: { en: 'unlucky, bad omen', vi: 'xui, không may' }
-    }
-  ],
-  phrases: [
-    {
-      word: 'どう なさいますか。',
-      partOfSpeech: 'expression',
-      meaning: { en: 'What would you like to have done?', vi: 'Chị muốn làm gì?' }
     },
     {
       word: 'カット',
@@ -221,15 +214,22 @@ export const n4Lesson44: Lesson = {
       }
     },
     {
-      word: 'どういう ふうに なさいますか。',
-      partOfSpeech: 'expression',
-      meaning: { en: 'How would you like it done?', vi: 'Chị muốn cắt như thế nào?' }
-    },
-    {
       word: 'ショート',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { vi: 'verb' },
       meaning: { en: 'short (hair)', vi: 'short - ngắn (tóc)' }
+    }
+  ],
+  phrases: [
+    {
+      word: 'どう なさいますか。',
+      partOfSpeech: 'expression',
+      meaning: { en: 'What would you like to have done?', vi: 'Chị muốn làm gì?' }
+    },
+    {
+      word: 'どういう ふうに なさいますか。',
+      partOfSpeech: 'expression',
+      meaning: { en: 'How would you like it done?', vi: 'Chị muốn cắt như thế nào?' }
     },
     {
       word: '～ みたい に して ください。',
@@ -661,7 +661,7 @@ export const n4Lesson44: Lesson = {
           }
         },
         {
-          ja: 'たとえば 「{別|わか}れる」や 「{嫌|いや}がる」などは {縁|えん}{起|ぎ}が {悪|わる}いので、{人|ひと}は うまく {言|こと}い{換|か}えます。',
+          ja: 'たとえば 「{別|わか}れる」や 「{嫌|いや}がる」などは {縁|えん}{起|ぎ}が {悪|わる}いので、{人|ひと}は うまく {言|い}い{換|か}えます。',
           meaning: {
             en: 'For example, words like "to part" or "to dislike" are unlucky, so people rephrase them skillfully.',
             vi: 'Ví dụ 「別れる」 hay 「嫌がる」 xui nên mọi người nói khéo léo.'
@@ -721,7 +721,7 @@ export const n4Lesson44: Lesson = {
             en: 'What does the passage say about rephrasing?',
             vi: 'Bài đọc nói gì về việc nói khéo?'
           },
-          ja: '{言|い}い{換|か}える ことについて、{何|なに}と {書|か}いて ありますか。',
+          ja: '{言|い}い{換|か}える ことについて、{何|なん}と {書|か}いて ありますか。',
 
           choices: [
             {

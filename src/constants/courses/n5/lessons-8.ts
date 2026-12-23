@@ -64,7 +64,7 @@ export const n5Lesson8: Lesson = {
     {
       word: 'すてき [な]',
       partOfSpeech: 'adjective',
-      meaning: { en: 'lovely, nice', vi: 'đẹp, hay' }
+      meaning: { en: 'lovely, nice', vi: 'đẹp, tuyệt vời (lời khen)' }
     },
     {
       word: '{大|おお}きい',
@@ -79,14 +79,14 @@ export const n5Lesson8: Lesson = {
     {
       word: '{新|あたら}しい',
       partOfSpeech: 'adjective',
-      meaning: { en: 'new', vi: 'mới' }
+      meaning: { en: 'new; fresh (food)', vi: 'mới; tươi (thức ăn)' }
     },
     {
       word: '{古|ふる}い',
       partOfSpeech: 'adjective',
       meaning: {
         en: 'old (not used for a person\u0027s age)',
-        vi: 'cũ (đồ vật, nhà cửa)'
+        vi: 'cũ (đồ vật, nhà cửa); cổ (thành phố, chùa)'
       }
     },
     {
@@ -102,17 +102,17 @@ export const n5Lesson8: Lesson = {
     {
       word: '{暑|あつ}い',
       partOfSpeech: 'adjective',
-      meaning: { en: 'hot (weather or temperature)', vi: 'nóng (thời tiết hoặc nhiệt độ)' }
+      meaning: { en: 'hot (weather)', vi: 'nóng (thời tiết)' }
     },
     {
       word: '{寒|さむ}い',
       partOfSpeech: 'adjective',
-      meaning: { en: 'cold (weather)', vi: 'lạnh, rét (dùng cho thời tiết)' }
+      meaning: { en: 'cold (weather)', vi: 'lạnh, rét (thời tiết)' }
     },
     {
       word: '{冷|つめ}たい',
       partOfSpeech: 'adjective',
-      meaning: { en: 'cold (to the touch)', vi: 'lạnh, buốt (dùng cho cảm giác)' }
+      meaning: { en: 'cold (to the touch)', vi: 'lạnh (khi chạm vào hoặc ăn uống)' }
     },
     {
       word: '{難|むずか}しい',
@@ -127,7 +127,7 @@ export const n5Lesson8: Lesson = {
     {
       word: '{高|たか}い',
       partOfSpeech: 'adjective',
-      meaning: { en: 'high, expensive', vi: 'cao, đắt' }
+      meaning: { en: 'high, tall (mountains, buildings); expensive', vi: 'cao (núi, tòa nhà); đắt' }
     },
     {
       word: '{安|やす}い',
@@ -223,8 +223,8 @@ export const n5Lesson8: Lesson = {
       word: 'お{仕|し}{事|ごと}',
       partOfSpeech: 'noun',
       meaning: {
-        en: 'work, job (～を します: to work)',
-        vi: 'việc, công việc (～を します: làm việc)'
+        en: "(someone else's) work, job (for your own, say しごと)",
+        vi: 'công việc (của người khác; của mình thì nói しごと)'
       }
     },
     {
@@ -236,7 +236,7 @@ export const n5Lesson8: Lesson = {
       word: 'どんな',
       partOfSpeech: 'determiner',
       meaningPartOfSpeech: { vi: 'adverb' },
-      meaning: { en: 'what kind of', vi: '~ như thế nào' }
+      meaning: { en: 'what kind of (+ noun)', vi: '~ như thế nào (+ danh từ)' }
     },
     {
       word: 'とても',
@@ -251,7 +251,7 @@ export const n5Lesson8: Lesson = {
     {
       word: 'そして',
       partOfSpeech: 'conjunction',
-      meaning: { en: 'and, and also (linking two sentences)', vi: 'và, thêm nữa (nối hai câu)' }
+      meaning: { en: 'and, and also (linking two sentences)', vi: 'và, hơn nữa (nối hai câu)' }
     }
   ],
   phrases: [
@@ -265,7 +265,7 @@ export const n5Lesson8: Lesson = {
       partOfSpeech: 'expression',
       meaning: {
         en: 'Let me see... / Well... (while thinking of an answer)',
-        vi: 'Thế à. / Để tôi xem. (khi suy nghĩ câu trả lời)'
+        vi: 'Ừm... / Để tôi xem nào... (khi suy nghĩ câu trả lời)'
       }
     },
     {
@@ -294,7 +294,7 @@ export const n5Lesson8: Lesson = {
       partOfSpeech: 'expression',
       meaning: {
         en: 'I must be going now.',
-        vi: 'Sắp đến lúc tôi phải xin phép rồi. / Đã đến lúc tôi phải về.'
+        vi: 'Cũng đến lúc tôi phải xin phép về rồi ạ.'
       }
     },
     {
@@ -344,7 +344,7 @@ export const n5Lesson8: Lesson = {
           ja: 'そうですね。{忙|いそが}しいですが、おもしろいです。',
           meaning: {
             en: 'Well... It is busy, but interesting.',
-            vi: 'À, vâng. Bận rộn nhưng thú vị.'
+            vi: 'Ừm... Bận rộn nhưng thú vị.'
           }
         }
       ]
@@ -394,7 +394,7 @@ export const n5Lesson8: Lesson = {
         {
           speakerId: 'ken',
           ja: 'そろそろ {失|しつ}{礼|れい}します。',
-          meaning: { en: 'I must be going now.', vi: 'Sắp đến lúc tôi phải về.' }
+          meaning: { en: 'I must be going now.', vi: 'Cũng đến lúc tôi phải xin phép về rồi ạ.' }
         },
         {
           speakerId: 'yuki',
@@ -403,8 +403,8 @@ export const n5Lesson8: Lesson = {
         },
         {
           speakerId: 'lin',
-          ja: '{今|きょ}{日|う}は ありがとう ございました。',
-          meaning: { en: 'Thank you for today.', vi: 'Hôm nay cảm ơn anh/chị.' }
+          ja: '{今日|きょう}は ありがとう ございました。',
+          meaning: { en: 'Thank you for today.', vi: 'Hôm nay cảm ơn chị rất nhiều.' }
         },
         {
           speakerId: 'yuki',
@@ -475,15 +475,15 @@ export const n5Lesson8: Lesson = {
           distractors: ['にぎやかいです', 'にぎやかな です', 'にぎやかじゃ ありません'],
           meaning: {
             en: 'Is Osaka lively? - Yes, it is.',
-            vi: 'Osaka có náo nhiệt không? - Có, náo nhiệt lắm.'
+            vi: 'Osaka có náo nhiệt không? - Có, náo nhiệt.'
           }
         }
       ],
       highlights: ['は', 'です', 'か', 'じゃ', 'ありません', 'くない'],
       title: { en: 'Adjectives as predicates', vi: 'Tính từ làm vị ngữ' },
       explanation: {
-        en: 'い-adjectives keep い before です; na-adjectives drop な before です. Negative: na-adj + じゃ(では) ありません; i-adj changes い to くないです (いい → よくないです).',
-        vi: 'Tính từ い giữ い trước です, tính từ な bỏ な trước です. Phủ định: な + じゃ(では) ありません, い đổi い thành くないです (いい → よくないです).'
+        en: 'い-adjectives keep い before です; na-adjectives drop な before です. Negative: na-adjectives drop な and add じゃ ありません (では ありません in formal writing); i-adjectives drop the final い and add くないです (いい → よくないです). きれい and {有|ゆう}{名|めい} end in an い sound but are na-adjectives: きれいじゃ ありません, きれいな {花|はな}.',
+        vi: 'Tính từ い giữ い trước です, tính từ な bỏ な trước です. Phủ định: tính từ な bỏ な rồi thêm じゃ ありません (văn viết, trang trọng: では ありません), tính từ い bỏ い cuối rồi thêm くないです (いい → よくないです). きれい và {有|ゆう}{名|めい} có âm い ở cuối nhưng là tính từ な: きれいじゃ ありません, きれいな {花|はな}.'
       },
       examples: [
         {
@@ -517,12 +517,12 @@ export const n5Lesson8: Lesson = {
           },
           {
             ja: 'はい、にぎやかです。',
-            meaning: { en: 'Yes, it is lively.', vi: 'Có, náo nhiệt lắm.' },
+            meaning: { en: 'Yes, it is lively.', vi: 'Có, náo nhiệt.' },
             dialogueGroup: 'qa-8-1-1'
           },
           {
-            ja: '{奈|な}{良|ら}{公|こう}{園|えん}は {静|しず}かですか。',
-            meaning: { en: 'Is Nara Park quiet?', vi: 'Công viên Nara có yên tĩnh không?' },
+            ja: '{東|とう}{京|きょう}は {静|しず}かですか。',
+            meaning: { en: 'Is Tokyo quiet?', vi: 'Tokyo có yên tĩnh không?' },
 
             dialogueGroup: 'qa-8-1-2'
           },
@@ -605,8 +605,8 @@ export const n5Lesson8: Lesson = {
       pattern: 'A が、 B',
       flashcardSentences: [
         {
-          ja: 'この {部|へ}{屋|や}は {広|ひろ}いですが、{暗|くら}いです。',
-          meaning: { en: 'This room is spacious, but dark.', vi: 'Phòng này rộng nhưng tối.' }
+          ja: 'この {部|へ}{屋|や}は {小|ちい}さいですが、きれいです。',
+          meaning: { en: 'This room is small, but clean.', vi: 'Phòng này nhỏ nhưng sạch.' }
         }
       ],
       clozes: [
@@ -638,8 +638,8 @@ export const n5Lesson8: Lesson = {
       highlights: ['が'],
       title: { en: 'Contrast with が', vi: 'Tương phản với が' },
       explanation: {
-        en: 'が links two clauses with opposite meanings. With the same subject, a positive first clause often pairs with a negative second, or the reverse.',
-        vi: 'が nối hai mệnh đề có nghĩa đối lập. Hai vế thường cùng chủ ngữ, một vế khẳng định và một vế phủ định.'
+        en: 'が links two sentences with opposite meanings, like "but": one side is a good point and the other is not. This が comes after a whole sentence (after です or ます). The が in lesson 9 comes right after a noun and is a different particle.',
+        vi: 'が nối hai câu có ý trái nhau, nghĩa là "nhưng": một vế nêu điểm tốt, vế kia nêu điểm không tốt. が này đứng sau cả một câu (sau です, ます). Còn が ở bài 9 đứng ngay sau danh từ, là một trợ từ khác.'
       },
       examples: [
         {
@@ -675,7 +675,7 @@ export const n5Lesson8: Lesson = {
       ],
       clozes: [
         {
-          before: '{北|ぺ}{京|きん}は ',
+          before: '{北|ペ}{京|キン}は ',
           answer: 'とても',
           after: ' {寒|さむ}いです。',
           distractors: ['あまり', 'ちょっと', 'いつも'],
@@ -704,7 +704,7 @@ export const n5Lesson8: Lesson = {
       },
       examples: [
         {
-          ja: '{北|ぺ}{京|きん}は とても {寒|さむ}いです。',
+          ja: '{北|ペ}{京|キン}は とても {寒|さむ}いです。',
           meaning: { en: 'Beijing is very cold.', vi: 'Bắc Kinh rất lạnh.' }
         },
         {
@@ -771,14 +771,14 @@ export const n5Lesson8: Lesson = {
       highlights: ['どう', 'です', 'か'],
       title: { en: 'Asking how something is (どう)', vi: 'Hỏi thế nào (どう)' },
       explanation: {
-        en: 'どう asks for an impression or opinion about something you experienced, a place you visited, or a person you met.',
-        vi: 'どう hỏi cảm nhận hoặc ý kiến về điều đã trải nghiệm, nơi đã đến, hoặc người đã gặp.'
+        en: 'どう asks for an impression or opinion about something you experienced, a place you visited, or a person you met. いかがですか is the polite form of どうですか ("how is it?"). When you hold out food or suggest something, the same words become an offer, "how about ...?": もう {一|いっ}{杯|ぱい} いかがですか. To turn down food or drink, answer いいえ、けっこうです (that is enough). To turn down an invitation, use ちょっと... (Lesson 6).',
+        vi: 'どう hỏi cảm nhận hoặc ý kiến về điều đã trải nghiệm, nơi đã đến, hoặc người đã gặp. いかがですか là cách nói lịch sự của どうですか ("thế nào?"). Khi đưa đồ ăn thức uống hoặc rủ ai, chính câu này trở thành lời mời ("... nhé?"): もう {一|いっ}{杯|ぱい} いかがですか. Muốn từ chối đồ ăn thức uống thì đáp いいえ、けっこうです (đủ rồi). Từ chối lời rủ thì nói ちょっと... (bài 6).'
       },
       examples: [],
       answers: {
         explanation: {
-          en: 'Answer with an adjective or a short sentence. そうですね can buy thinking time before you answer.',
-          vi: 'Trả lời bằng tính từ hoặc câu ngắn. そうですね có thể dùng để suy nghĩ trước khi trả lời.'
+          en: 'Answer with an adjective or a short sentence. そうですね can buy thinking time before you answer ("well..."). This differs from lesson 5, where it means you agree.',
+          vi: 'Trả lời bằng tính từ hoặc câu ngắn. そうですね có thể dùng để suy nghĩ trước khi trả lời ("ừm..."), khác với bài 5, nơi そうですね là đồng ý.'
         },
         examples: [
           {
@@ -789,7 +789,7 @@ export const n5Lesson8: Lesson = {
           },
           {
             ja: 'そうですね。{忙|いそが}しいですが、おもしろいです。',
-            meaning: { en: 'Well... Busy, but interesting.', vi: 'À, vâng. Bận rộn nhưng thú vị.' },
+            meaning: { en: 'Well... Busy, but interesting.', vi: 'Ừm... Bận rộn nhưng thú vị.' },
 
             dialogueGroup: 'qa-8-5-1'
           },
@@ -947,8 +947,8 @@ export const n5Lesson8: Lesson = {
             },
             {
               id: 'd',
-              label: { en: 'Famous temples only', vi: 'Chỉ có chùa nổi tiếng' },
-              ja: '{有|ゆう}{名|めい}な {寺|てら}だけ'
+              label: { en: 'A famous town', vi: 'Thành phố nổi tiếng' },
+              ja: '{有|ゆう}{名|めい}な {町|まち}'
             }
           ],
           correctId: 'a'
@@ -956,7 +956,7 @@ export const n5Lesson8: Lesson = {
         {
           id: 'q2',
           question: { en: 'Which place is very famous?', vi: 'Nơi nào rất nổi tiếng?' },
-          ja: 'とても {有|ゆう}{名|めい}な ところは どこですか。',
+          ja: 'とても {有|ゆう}{名|めい}な {所|ところ}は どこですか。',
 
           choices: [
             {
@@ -1000,13 +1000,8 @@ export const n5Lesson8: Lesson = {
             },
             {
               id: 'c',
-              label: { en: 'It is expensive', vi: 'Đắt' },
-              ja: '{高|たか}いです'
-            },
-            {
-              id: 'd',
-              label: { en: 'It is new', vi: 'Mới' },
-              ja: '{新|あたら}しいです'
+              label: { en: 'No, it is not very quiet', vi: 'Không, không yên tĩnh lắm' },
+              ja: 'いいえ、あまり {静|しず}かじゃ ありません'
             }
           ],
           correctId: 'b'
@@ -1020,12 +1015,11 @@ export const n5Lesson8: Lesson = {
 
       lines: [
         {
-          ja: '{大|だい}{学|がく}の {寮|りょう}は {古|ふる}いです。',
-          meaning: { en: 'The university dorm is old.', vi: 'Kí túc xá trường đại học cũ.' }
-        },
-        {
-          ja: 'でも {便|べん}{利|り}です。',
-          meaning: { en: 'But it is convenient.', vi: 'Nhưng tiện lợi.' }
+          ja: '{大|だい}{学|がく}の {寮|りょう}は {古|ふる}いですが、{便|べん}{利|り}です。',
+          meaning: {
+            en: 'The university dorm is old, but convenient.',
+            vi: 'Kí túc xá trường đại học cũ nhưng tiện lợi.'
+          }
         },
         {
           ja: '{部|へ}{屋|や}は {小|ちい}さいですが、{静|しず}かです。',
@@ -1056,18 +1050,18 @@ export const n5Lesson8: Lesson = {
             },
             {
               id: 'b',
-              label: { en: 'New and expensive', vi: 'Mới và đắt' },
-              ja: '{新|あたら}しくて、{高|たか}いです'
+              label: { en: 'New but expensive', vi: 'Mới nhưng đắt' },
+              ja: '{新|あたら}しいですが、{高|たか}いです'
             },
             {
               id: 'c',
-              label: { en: 'Big and lively', vi: 'Rộng và náo nhiệt' },
-              ja: '{大|おお}きくて、にぎやかです'
+              label: { en: 'Big but not clean', vi: 'To nhưng không sạch' },
+              ja: '{大|おお}きいですが、きれいじゃ ありません'
             },
             {
               id: 'd',
-              label: { en: 'Quiet but far', vi: 'Yên tĩnh nhưng xa' },
-              ja: '{静|しず}かですが、{遠|とお}いです'
+              label: { en: 'Quiet but not convenient', vi: 'Yên tĩnh nhưng không tiện' },
+              ja: '{静|しず}かですが、{便|べん}{利|り}じゃ ありません'
             }
           ],
           correctId: 'a'
@@ -1080,8 +1074,8 @@ export const n5Lesson8: Lesson = {
           choices: [
             {
               id: 'a',
-              label: { en: 'Big and noisy', vi: 'Rộng và ồn' },
-              ja: '{大|おお}きくて、うるさいです'
+              label: { en: 'Big but not quiet', vi: 'To nhưng không yên tĩnh' },
+              ja: '{大|おお}きいですが、{静|しず}かじゃ ありません'
             },
             {
               id: 'b',
@@ -1090,13 +1084,13 @@ export const n5Lesson8: Lesson = {
             },
             {
               id: 'c',
-              label: { en: 'New and clean', vi: 'Mới và sạch' },
-              ja: '{新|あたら}しくて、きれいです'
+              label: { en: 'New but expensive', vi: 'Mới nhưng đắt' },
+              ja: '{新|あたら}しいですが、{高|たか}いです'
             },
             {
               id: 'd',
-              label: { en: 'Old and inconvenient', vi: 'Cũ và bất tiện' },
-              ja: '{古|ふる}くて、{不|ふ}{便|べん}です'
+              label: { en: 'Old but clean', vi: 'Cũ nhưng sạch' },
+              ja: '{古|ふる}いですが、きれいです'
             }
           ],
           correctId: 'b'
@@ -1110,16 +1104,15 @@ export const n5Lesson8: Lesson = {
 
       lines: [
         {
-          ja: '{日|に}{本|ほん}の {食|た}べ{物|もの}は おいしいです。',
-          meaning: { en: 'Japanese food is delicious.', vi: 'Món ăn Nhật ngon.' }
+          ja: '{日|に}{本|ほん}の {食|た}べ{物|もの}は おいしいですが、{高|たか}いです。',
+          meaning: {
+            en: 'Japanese food is delicious, but expensive.',
+            vi: 'Món ăn Nhật ngon nhưng đắt.'
+          }
         },
         {
-          ja: 'でも {高|たか}いです。',
-          meaning: { en: 'But it is expensive.', vi: 'Nhưng đắt.' }
-        },
-        {
-          ja: '{魚|さかな}は {新|あたら}しいです。',
-          meaning: { en: 'The fish is fresh.', vi: 'Cá tươi.' }
+          ja: '{魚|さかな}は {新|あたら}しいです。そして、おいしいです。',
+          meaning: { en: 'The fish is fresh. And it is delicious.', vi: 'Cá tươi, lại còn ngon.' }
         },
         {
           ja: '{野|や}{菜|さい}も おいしいです。',
@@ -1167,22 +1160,22 @@ export const n5Lesson8: Lesson = {
           choices: [
             {
               id: 'a',
-              label: { en: 'Fresh (new)', vi: 'Tươi (mới)' },
+              label: { en: 'Fresh', vi: 'Tươi' },
               ja: '{新|あたら}しいです'
             },
             {
               id: 'b',
-              label: { en: 'Old', vi: 'Cũ' },
+              label: { en: 'Old', vi: 'Cũ, để lâu' },
               ja: '{古|ふる}いです'
             },
             {
               id: 'c',
-              label: { en: 'Expensive only', vi: 'Chỉ đắt' },
-              ja: '{高|たか}いだけです'
+              label: { en: 'Not tasty', vi: 'Không ngon' },
+              ja: 'おいしくないです'
             },
             {
               id: 'd',
-              label: { en: 'Cold to the touch', vi: 'Lạnh buốt' },
+              label: { en: 'Cold to the touch', vi: 'Lạnh' },
               ja: '{冷|つめ}たいです'
             }
           ],
@@ -1190,16 +1183,20 @@ export const n5Lesson8: Lesson = {
         },
         {
           id: 'q3',
-          question: { en: 'Are the vegetables good too?', vi: 'Rau cũng ngon không?' },
+          question: { en: 'Are the vegetables good too?', vi: 'Rau cũng ngon chứ?' },
           ja: '{野|や}{菜|さい}も おいしいですか。',
 
           choices: [
-            { id: 'a', label: { en: 'Yes', vi: 'Có' }, ja: 'はい' },
-            { id: 'b', label: { en: 'No', vi: 'Không' }, ja: 'いいえ' },
+            { id: 'a', label: { en: 'Yes, delicious', vi: 'Có, ngon' }, ja: 'はい、おいしいです' },
+            {
+              id: 'b',
+              label: { en: 'No, not tasty', vi: 'Không, không ngon' },
+              ja: 'いいえ、おいしくないです'
+            },
             {
               id: 'c',
-              label: { en: 'Not mentioned', vi: 'Không nhắc' },
-              ja: '{書|か}いて ありません'
+              label: { en: 'No, not much', vi: 'Không, không ngon lắm' },
+              ja: 'いいえ、あまり おいしくないです'
             },
             {
               id: 'd',
@@ -1217,8 +1214,8 @@ export const n5Lesson8: Lesson = {
       kind: 'vocab',
       title: { en: 'More colors', vi: 'Thêm màu sắc' },
       intro: {
-        en: 'Extra color words from the textbook reference table. Some have noun and adjective forms.',
-        vi: 'Thêm từ màu từ bảng tham khảo sách. Một số có cả dạng danh từ và tính từ.'
+        en: 'Extra color words. A color that ends in い is an adjective and goes straight before a noun: しろい はな. The others are nouns and take の: みどりの シャツ.',
+        vi: 'Thêm các từ chỉ màu sắc. Màu kết thúc bằng い là tính từ, đứng ngay trước danh từ: しろい はな. Các màu còn lại là danh từ, nối bằng の: みどりの シャツ.'
       },
       items: [
         {
@@ -1296,6 +1293,7 @@ export const n5Lesson8: Lesson = {
     {
       kind: 'vocab',
       title: { en: 'Tastes', vi: 'Vị' },
+      intro: { en: 'All of these are い-adjectives.', vi: 'Các từ này đều là tính từ い.' },
       items: [
         {
           word: '{甘|あま}い',
@@ -1338,29 +1336,29 @@ export const n5Lesson8: Lesson = {
       kind: 'vocab',
       title: { en: 'Four seasons in Japan', vi: 'Bốn mùa ở Nhật' },
       intro: {
-        en: 'Japan has four distinct seasons (四季).',
-        vi: 'Nhật Bản có bốn mùa rõ rệt (四季).'
+        en: 'Japan has four distinct seasons (しき).',
+        vi: 'Nhật Bản có bốn mùa rõ rệt (しき).'
       },
       items: [
         {
           word: '{春|はる}',
           partOfSpeech: 'noun',
-          meaning: { en: 'spring (Mar-May)', vi: 'xuân (tháng 3-5)' }
+          meaning: { en: 'spring (Mar-May)', vi: 'mùa xuân (tháng 3-5)' }
         },
         {
           word: '{夏|なつ}',
           partOfSpeech: 'noun',
-          meaning: { en: 'summer (Jun-Aug)', vi: 'hạ (tháng 6-8)' }
+          meaning: { en: 'summer (Jun-Aug)', vi: 'mùa hè (tháng 6-8)' }
         },
         {
           word: '{秋|あき}',
           partOfSpeech: 'noun',
-          meaning: { en: 'autumn (Sep-Nov)', vi: 'thu (tháng 9-11)' }
+          meaning: { en: 'autumn (Sep-Nov)', vi: 'mùa thu (tháng 9-11)' }
         },
         {
           word: '{冬|ふゆ}',
           partOfSpeech: 'noun',
-          meaning: { en: 'winter (Dec-Feb)', vi: 'đông (tháng 12-2)' }
+          meaning: { en: 'winter (Dec-Feb)', vi: 'mùa đông (tháng 12-2)' }
         }
       ],
       notes: [
@@ -1394,11 +1392,6 @@ export const n5Lesson8: Lesson = {
           word: '{富|ふ}{士|じ}{山|さん}',
           partOfSpeech: 'noun',
           meaning: { en: 'Mt. Fuji', vi: 'Núi Phú Sĩ' }
-        },
-        {
-          word: '{七|しち}{人|にん}の{侍|さむらい}',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Seven Samurai (film title)', vi: '7 chàng võ sĩ Samurai (tên phim)' }
         }
       ]
     }

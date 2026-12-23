@@ -198,7 +198,7 @@ describe('isGrammarTitleRedundant', () => {
 
   it('returns false when the title adds context beyond the pattern', () => {
     expect(isGrammarTitleRedundant('N1 は N2 です', 'A is B (statement)')).toBe(false);
-    expect(isGrammarTitleRedundant('どこ の N です', 'Where it is from (どこの)')).toBe(false);
+    expect(isGrammarTitleRedundant('どこ の N ですか', 'Where it is from (どこの)')).toBe(false);
     expect(isGrammarTitleRedundant('N も', 'も (also, too)')).toBe(false);
   });
 });

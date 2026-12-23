@@ -215,14 +215,14 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
             en: 'On a clear day the sea is visible from here.',
             vi: 'Ngày đẹp trời thì từ đây nhìn thấy biển.'
           },
-          ja: '{天|てん}{気|き}の いい {日|ひ}には {海|う}が {見|み}えます。'
+          ja: '{天|てん}{気|き}の いい {日|ひ}には {海|うみ}が {見|み}えます。'
         },
         {
           prompt: {
             en: 'At this dry cleaner, your clothes are ready two days later.',
             vi: 'Ở tiệm giặt là này, quần áo xong sau hai ngày.'
           },
-          ja: 'この クリーニング{屋|や}では 2{日|ふつか}{後|ご}に {服|ふく}が できます。'
+          ja: 'この クリーニング{屋|や}では {2日|ふつか}{後|ご}に {服|ふく}が できます。'
         },
         {
           prompt: {

@@ -272,6 +272,11 @@ export const n4Lesson28: Lesson = {
       word: 'イベント',
       partOfSpeech: 'noun',
       meaning: { en: 'event', vi: 'event - sự kiện' }
+    },
+    {
+      word: '{実|じつ}は',
+      partOfSpeech: 'adverb',
+      meaning: { en: 'Actually, to tell the truth', vi: 'Thực ra' }
     }
   ],
   phrases: [
@@ -282,11 +287,6 @@ export const n4Lesson28: Lesson = {
         en: 'I have a small favor to ask.',
         vi: 'Tôi có chút việc muốn nhờ.'
       }
-    },
-    {
-      word: '{実|じつ}は',
-      partOfSpeech: 'adverb',
-      meaning: { en: 'Actually, to tell the truth', vi: 'Thực ra' }
     },
     {
       word: 'うーん',
@@ -890,7 +890,7 @@ export const n4Lesson28: Lesson = {
 
       lines: [
         {
-          ja: '{体|たい}{育|いく}{館|かん}の {入|い}{口|ぐち}に お{知|し}らせが ありました。',
+          ja: '{体|たい}{育|いく}{館|かん}の {入|いり}{口|ぐち}に お{知|し}らせが ありました。',
           meaning: {
             en: 'There was a notice at the gym entrance.',
             vi: 'Ở cửa nhà thi đấu có thông báo.'

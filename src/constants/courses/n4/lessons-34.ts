@@ -687,7 +687,7 @@ export const n4Lesson34: Lesson = {
 
       lines: [
         {
-          ja: '{今|きょう}{日|び}は {親|おや}{子|こ}どんぶりを {作|つく}ります。{材|ざい}{料|りょう}は {鶏|とり}{肉|にく} 200グラム、{玉|たま}ねぎ 1{個|こ}、{卵|たまご} 3{個|こ}です。',
+          ja: '{今日|きょう}は {親|おや}{子|こ}どんぶりを {作|つく}ります。{材|ざい}{料|りょう}は {鶏|とり}{肉|にく} 200グラム、{玉|たま}ねぎ 1{個|こ}、{卵|たまご} 3{個|こ}です。',
           meaning: {
             en: 'Today I will make oyakodon. The ingredients are 200 grams of chicken, one onion, and three eggs.',
             vi: 'Hôm nay tôi nấu oyakodon. Nguyên liệu gồm 200 gam thịt gà, 1 củ hành tây và 3 quả trứng.'

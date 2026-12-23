@@ -114,7 +114,7 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
             en: 'The meeting finishes at 3 today.',
             vi: 'Hôm nay cuộc họp kết thúc lúc 3 giờ.'
           },
-          ja: '{今|きょ}{日|う} {会|かい}{議|ぎ}は 3{時|じ}に {終|お}わります。'
+          ja: '{今日|きょう} {会|かい}{議|ぎ}は 3{時|じ}に {終|お}わります。'
         },
         {
           prompt: { en: 'I go to bed at 10 tonight.', vi: 'Tối nay tôi ngủ lúc 10 giờ.' },
@@ -206,7 +206,7 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: "Today is Monday, isn't it?", vi: 'Hôm nay là thứ hai nhỉ?' },
-          ja: '{今|きょ}{日|う}は {月|げつ}{曜|よう}{日|び}ですね。'
+          ja: '{今日|きょう}は {月|げつ}{曜|よう}{日|び}ですね。'
         },
         {
           prompt: { en: "It is 3 o'clock now, isn't it?", vi: 'Bây giờ là 3 giờ nhỉ?' },

@@ -270,6 +270,19 @@ for (const file of [
     if (malformed && /\{[^{}]*\|/.test(markup)) {
       all.push({ file, kind: 'markup-malformed', text: markup.slice(0, 100) });
     }
+    // 3{日|にち} should be the whole word {3日|みっか} (the mock tests keep the printed ３{日|か}).
+    if (
+      /(?<![0-9、])([2-9]|1[04]|2[04])\{日\|/.test(markup) ||
+      /\{月\|がつ\}1\{日\|/.test(markup)
+    ) {
+      all.push({ file, kind: 'day-reading', text: markup.slice(0, 100) });
+    }
+    // Minutes are ぷん after 1, 3, 4, 6, 8, 0 and ふん after 2, 5, 7, 9.
+    for (const [, digit, reading] of markup.matchAll(/([0-9０-９])\{分\|([ふぷ]ん)\}/g)) {
+      if ((/[2579２５７９]/.test(digit) ? 'ふん' : 'ぷん') !== reading) {
+        all.push({ file, kind: 'minute-reading', text: markup.slice(0, 100) });
+      }
+    }
     for (const { base, reading } of segments) {
       const chars = [...base].filter((char) => needsRuby.test(char));
       if (chars.length > 1 && !JUKUJIKUN.has(base)) {

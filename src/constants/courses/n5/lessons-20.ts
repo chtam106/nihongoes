@@ -143,6 +143,12 @@ export const n5Lesson20: Lesson = {
         en: 'but, though (informal, joins contrasting clauses)',
         vi: 'nhưng mà (cách nói thân mật, nối hai ý trái ngược)'
       }
+    },
+    {
+      word: 'いろいろ',
+      partOfSpeech: 'adjective',
+      meaningPartOfSpeech: { vi: 'noun' },
+      meaning: { en: 'various, various things', vi: 'nhiều thứ, đủ thứ' }
     }
   ],
   phrases: [
@@ -165,12 +171,6 @@ export const n5Lesson20: Lesson = {
       word: 'よかったら',
       partOfSpeech: 'expression',
       meaning: { en: 'if you like', vi: 'nếu anh/chị thích thì' }
-    },
-    {
-      word: 'いろいろ',
-      partOfSpeech: 'adjective',
-      meaningPartOfSpeech: { vi: 'noun' },
-      meaning: { en: 'various, various things', vi: 'nhiều thứ, đủ thứ' }
     },
     {
       word: 'お{腹|なか}が いっぱい です。',

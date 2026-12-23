@@ -53,12 +53,15 @@ export const n5Lesson14: Lesson = {
     {
       word: '{取|と}ります',
       partOfSpeech: 'verb',
-      meaning: { en: 'to pass, to hand (salt, an object)', vi: 'lấy, chuyển (muối, đồ vật)' }
+      meaning: {
+        en: 'to take, to pass (salt, an object). Not 撮ります (to take a photo), which only sounds the same',
+        vi: 'lấy, chuyển (muối, đồ vật). Khác 撮ります (chụp ảnh), chỉ giống cách đọc'
+      }
     },
     {
       word: '{手|て}{伝|つだ}います',
       partOfSpeech: 'verb',
-      meaning: { en: 'to help (with a task)', vi: 'giúp (làm việc gì)' }
+      meaning: { en: 'to help (仕事を～: help with work)', vi: 'giúp (仕事を～: giúp làm việc)' }
     },
     {
       word: '{呼|よ}びます',
@@ -68,7 +71,10 @@ export const n5Lesson14: Lesson = {
     {
       word: '{話|はな}します',
       partOfSpeech: 'verb',
-      meaning: { en: 'to speak, to talk', vi: 'nói, nói chuyện' }
+      meaning: {
+        en: 'to speak, to talk (友達と～: talk with a friend)',
+        vi: 'nói, nói chuyện (友達と～: nói chuyện với bạn bè)'
+      }
     },
     {
       word: '{使|つか}います',
@@ -83,25 +89,28 @@ export const n5Lesson14: Lesson = {
     {
       word: '{見|み}せます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to show', vi: 'cho xem, trình' }
+      meaning: {
+        en: 'to show (友達に 写真を～: show a friend a photo)',
+        vi: 'cho xem, đưa ra cho xem (友達に 写真を～: cho bạn bè xem ảnh)'
+      }
     },
     {
       word: '{教|おし}えます',
       partOfSpeech: 'verb',
       meaning: {
-        en: 'to tell, to teach (住所を～: tell an address)',
-        vi: 'nói, cho biết (住所を～: nói địa chỉ)'
+        en: 'to tell, to teach (住所を～: tell an address; the same word as 教えます, to teach)',
+        vi: 'nói, cho biết (住所を～: nói địa chỉ. Cùng là từ 教えます "dạy")'
       }
     },
     {
       word: '{座|すわ}ります',
       partOfSpeech: 'verb',
-      meaning: { en: 'to sit down', vi: 'ngồi' }
+      meaning: { en: 'to sit down (椅子に～: sit on a chair)', vi: 'ngồi (椅子に～: ngồi ghế)' }
     },
     {
       word: '{立|た}ちます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to stand up', vi: 'đứng' }
+      meaning: { en: 'to stand up', vi: 'đứng, đứng dậy' }
     },
     {
       word: '{入|はい}ります',
@@ -187,7 +196,10 @@ export const n5Lesson14: Lesson = {
     {
       word: '～{方|かた}',
       partOfSpeech: 'suffix',
-      meaning: { en: 'way of ~, how to ~', vi: 'cách ~' }
+      meaning: {
+        en: 'way of ~, how to ~ (drop ます, add 方: 使います → 使い方)',
+        vi: 'cách ~ (bỏ ます, thêm 方: 使います → 使い方)'
+      }
     },
     {
       word: 'まっすぐ',
@@ -202,7 +214,10 @@ export const n5Lesson14: Lesson = {
     {
       word: 'すぐ',
       partOfSpeech: 'adverb',
-      meaning: { en: 'immediately, soon', vi: 'ngay, lập tức' }
+      meaning: {
+        en: 'immediately, right away (すぐ 行きます: I will go right away)',
+        vi: 'ngay, lập tức (すぐ 行きます: tôi đi ngay)'
+      }
     },
     {
       word: 'また',
@@ -224,8 +239,13 @@ export const n5Lesson14: Lesson = {
       partOfSpeech: 'adverb',
       meaning: {
         en: 'another ~, ~ more (e.g. one more, once more)',
-        vi: 'thêm ~ nữa (ví dụ: thêm một cái nữa, thêm một lần nữa)'
+        vi: 'thêm ~ nữa (もう一つ: thêm một cái nữa. Khác もう nghĩa là "đã, rồi")'
       }
+    },
+    {
+      word: 'お{釣|つ}り',
+      partOfSpeech: 'noun',
+      meaning: { en: 'change (money returned)', vi: 'tiền thừa, tiền thối lại' }
     }
   ],
   phrases: [
@@ -238,16 +258,16 @@ export const n5Lesson14: Lesson = {
       word: 'あれ？',
       partOfSpeech: 'interjection',
       meaning: {
-        en: 'Huh? (surprise at something unexpected)',
-        vi: 'Ô? (ngạc nhiên khi thấy điều lạ)'
+        en: 'Huh? (surprise at something unexpected; not あれ "that one")',
+        vi: 'Ô? (ngạc nhiên khi thấy điều lạ, khác あれ nghĩa là "cái kia")'
       }
     },
     {
       word: '{信|しん}{号|ごう}を {右|みぎ}へ {曲|ま}がってください。',
       partOfSpeech: 'expression',
       meaning: {
-        en: 'Please turn right at the traffic light.',
-        vi: 'Anh/Chị hãy rẽ phải ở đèn tín hiệu.'
+        en: 'Please turn right at the traffic light. (信号: traffic light, 曲がります: to turn; を marks the place where you turn)',
+        vi: 'Anh/Chị hãy rẽ phải ở đèn tín hiệu. (信号: đèn tín hiệu, 曲がります: rẽ, を chỉ chỗ mình rẽ)'
       }
     },
     {
@@ -257,11 +277,6 @@ export const n5Lesson14: Lesson = {
         en: "I'll pay with this, please. (handing over money)",
         vi: 'Tôi trả bằng tiền này nhé. (khi đưa tiền thanh toán)'
       }
-    },
-    {
-      word: 'お{釣|つ}り',
-      partOfSpeech: 'noun',
-      meaning: { en: 'change (money returned)', vi: 'tiền thừa, tiền thối lại' }
     }
   ],
   conversation: [
@@ -275,10 +290,10 @@ export const n5Lesson14: Lesson = {
       lines: [
         {
           speakerId: 'karina',
-          ja: 'すみません。みどり{町|ちょう}まで {連|つ}れて {行|い}って ください。',
+          ja: 'すみません。みどり{町|ちょう}まで お{願|ねが}いします。',
           meaning: {
-            en: 'Excuse me. Please take me to Midoricho.',
-            vi: 'Xin lỗi. Làm ơn đưa tôi đến Midoricho.'
+            en: 'Excuse me. To Midoricho, please.',
+            vi: 'Xin lỗi. Cho tôi đến Midoricho.'
           }
         },
         {
@@ -297,12 +312,17 @@ export const n5Lesson14: Lesson = {
         {
           speakerId: 'driver',
           ja: '{右|みぎ}ですね。',
-          meaning: { en: 'Right, correct?', vi: 'Rẽ phải nhỉ?' }
+          meaning: { en: 'To the right, yes?', vi: 'Rẽ phải đúng không ạ?' }
+        },
+        {
+          speakerId: 'karina',
+          ja: 'はい。',
+          meaning: { en: 'Yes.', vi: 'Vâng.' }
         },
         {
           speakerId: 'driver',
-          ja: 'まっすぐ {行|い}きますね。',
-          meaning: { en: 'I will go straight, correct?', vi: 'Đi thẳng nhỉ?' }
+          ja: 'まっすぐですか。',
+          meaning: { en: 'Straight ahead?', vi: 'Đi thẳng ạ?' }
         },
         {
           speakerId: 'karina',
@@ -311,10 +331,10 @@ export const n5Lesson14: Lesson = {
         },
         {
           speakerId: 'karina',
-          ja: 'あの {花|はな}{屋|や}の {前|まえ}で {止|と}めて ください。',
+          ja: 'あの {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください。',
           meaning: {
-            en: 'Please stop in front of that flower shop.',
-            vi: 'Anh dừng trước tiệm hoa kia.'
+            en: 'Please stop in front of that bank.',
+            vi: 'Anh dừng trước ngân hàng kia.'
           }
         },
         {
@@ -335,16 +355,16 @@ export const n5Lesson14: Lesson = {
           ja: 'お{釣|つ}りは 3,200{円|えん}です。ありがとう ございました。',
           meaning: {
             en: 'Your change is 3,200 yen. Thank you very much.',
-            vi: 'Tiền thối 3.200 yen. Cảm ơn anh/chị.'
+            vi: 'Tiền thừa của chị là 3.200 yen. Cảm ơn chị.'
           }
         }
       ]
     },
     {
       id: 'conv-lesson14-office',
-      title: { en: 'On the phone', vi: 'Đang gọi điện' },
+      title: { en: 'Where is Ms. Sato?', vi: 'Chị Sato đang ở đâu?' },
       speakers: [
-        { id: 'sato', name: '佐藤', gender: 'female' },
+        { id: 'kimura', name: '木村', gender: 'female' },
         { id: 'colleague', name: '同僚', gender: 'male' }
       ],
       lines: [
@@ -354,7 +374,7 @@ export const n5Lesson14: Lesson = {
           meaning: { en: 'Where is Ms. Sato now?', vi: 'Chị Sato bây giờ ở đâu?' }
         },
         {
-          speakerId: 'sato',
+          speakerId: 'kimura',
           ja: '{今|いま} {会|かい}{議|ぎ}{室|しつ}で {松|まつ}{本|もと}さんと {話|はな}して います。',
           meaning: {
             en: 'She is talking with Mr. Matsumoto in the meeting room now.',
@@ -381,28 +401,28 @@ export const n5Lesson14: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          ja: '{荷|に}{物|もつ}が {重|おも}いです。{持|も}ちましょうか。',
+          ja: '{荷|に}{物|もつ}が {重|おも}いですね。{持|も}ちましょうか。',
           meaning: {
-            en: 'The luggage is heavy. Shall I carry it for you?',
-            vi: 'Hành lý nặng quá. Tôi mang giúp anh nhé?'
+            en: "Your luggage is heavy, isn't it? Shall I carry it for you?",
+            vi: 'Hành lý nặng nhỉ. Tôi mang giúp anh nhé?'
           }
         },
         {
           speakerId: 'ken',
           ja: 'すみません。お{願|ねが}いします。',
-          meaning: { en: 'Thank you. Please do.', vi: 'Cảm ơn. Nhờ anh.' }
+          meaning: { en: 'Thank you. Please do.', vi: 'Cảm ơn chị. Nhờ chị ạ.' }
         },
         {
           speakerId: 'lin',
-          ja: 'タクシーで {帰|かえ}りますか。',
-          meaning: { en: 'Will you go home by taxi?', vi: 'Anh về bằng taxi à?' }
+          ja: 'タクシーを {呼|よ}びましょうか。',
+          meaning: { en: 'Shall I call a taxi?', vi: 'Tôi gọi taxi nhé?' }
         },
         {
           speakerId: 'ken',
-          ja: 'はい。{駅|えき}まで {迎|むか}えに {来|き}て もらいます。',
+          ja: 'いいえ、けっこうです。バスで {帰|かえ}ります。',
           meaning: {
-            en: 'Yes. Someone will come to pick me up at the station.',
-            vi: 'Vâng. Có người đến đón tôi ở ga.'
+            en: 'No, thank you. I will go home by bus.',
+            vi: 'Không cần đâu ạ. Tôi về bằng xe buýt.'
           }
         }
       ]
@@ -449,8 +469,8 @@ export const n5Lesson14: Lesson = {
       highlights: ['て', 'ください'],
       title: { en: 'Please do (〜てください)', vi: 'Hãy ~ (〜てください)' },
       explanation: {
-        en: 'Put the verb in the て form, then add ください to make a polite request or instruction.',
-        vi: 'Chia động từ sang thể て rồi thêm ください để nhờ hoặc chỉ dẫn lịch sự.'
+        en: 'Put the verb in the て form, then add ください to make a polite request or instruction. Even with ください it can sound like an order, so when you ask a favor, start with すみませんが. It is also used to invite: どうぞ、{座|すわ}って ください (Please have a seat).',
+        vi: 'Chia động từ sang thể て rồi thêm ください để nhờ hoặc chỉ dẫn lịch sự. Dù có ください, câu này vẫn có thể nghe như ra lệnh, nên khi nhờ ai hãy mở đầu bằng すみませんが. Mẫu này còn dùng để mời: どうぞ、{座|すわ}って ください (Mời anh/chị ngồi).'
       },
       link: {
         href: `${routes.practice.verbs.te}#guide`,
@@ -469,6 +489,13 @@ export const n5Lesson14: Lesson = {
           meaning: {
             en: 'Please write your name with a ballpoint pen.',
             vi: 'Anh/Chị hãy viết tên bằng bút bi.'
+          }
+        },
+        {
+          ja: 'もう{少|すこ}し ゆっくり {話|はな}して ください。',
+          meaning: {
+            en: 'Please speak a little more slowly.',
+            vi: 'Anh/Chị hãy nói chậm thêm một chút.'
           }
         },
         {
@@ -520,8 +547,8 @@ export const n5Lesson14: Lesson = {
       highlights: ['て', 'います', 'いません'],
       title: { en: 'Action in progress (〜ています)', vi: 'Đang ~ (〜ています)' },
       explanation: {
-        en: 'V-て います shows an action happening now. Negative: 〜ていません. Also used for ongoing natural states ({雨|あめ}が{降|ふ}っています).',
-        vi: 'V-て います diễn tả hành động đang xảy ra. Phủ định: 〜ていません. Cũng dùng cho trạng thái tự nhiên đang kéo dài ({雨|あめ}が{降|ふ}っています).'
+        en: 'V-て います shows an action happening now. {食|た}べます means "eat (usually)" or "will eat", so for right now say {食|た}べて います.\n- Negative: 〜て いません (not doing it now).\n- Past: 〜て いました (was doing it then).\nAlso used for rain and snow that is falling: {雨|あめ}が {降|ふ}って います.',
+        vi: 'V-て います diễn tả hành động đang xảy ra. {食|た}べます là "thường ăn" hoặc "sẽ ăn", còn ngay lúc này thì phải nói {食|た}べて います (đang ăn).\n- Phủ định: 〜て いません (hiện không ~).\n- Quá khứ: 〜て いました (lúc đó đang ~).\n- {今|いま}は: còn bây giờ thì ~ (so với lúc trước).\nCũng dùng cho mưa, tuyết đang rơi: {雨|あめ}が {降|ふ}って います.'
       },
 
       examples: [
@@ -543,6 +570,21 @@ export const n5Lesson14: Lesson = {
             meaning: { en: 'Yes, it is raining.', vi: 'Có, trời đang mưa.' },
 
             dialogueGroup: 'qa-14-2-1'
+          },
+          {
+            ja: 'ミラーさんは {今|いま} {電|でん}{話|わ}を かけて いますか。',
+            meaning: {
+              en: 'Is Mr. Miller on the phone now?',
+              vi: 'Anh Miller bây giờ đang gọi điện thoại à?'
+            },
+
+            dialogueGroup: 'qa-14-2-2'
+          },
+          {
+            ja: 'いいえ、かけて いません。',
+            meaning: { en: 'No, he is not.', vi: 'Không, bây giờ anh ấy không gọi.' },
+
+            dialogueGroup: 'qa-14-2-2'
           }
         ]
       }
@@ -604,8 +646,8 @@ export const n5Lesson14: Lesson = {
       highlights: ['ましょうか'],
       title: { en: 'Shall I...? (〜ましょうか)', vi: 'Tôi ~ nhé? (〜ましょうか)' },
       explanation: {
-        en: 'Use the ます-stem + ましょうか to offer to do something for the listener.',
-        vi: 'Dùng gốc ます + ましょうか để đề nghị làm gì đó giúp người nghe.'
+        en: 'Drop ます and add ましょうか ({持|も}ちます → {持|も}ちましょうか) to offer to do something for the listener.\n- V-ましょうか here: I do it for you.\n- V-ましょう: let us do it together.\n- V-ませんか: inviting you to do it with me.',
+        vi: 'Bỏ ます rồi thêm ましょうか ({持|も}ちます → {持|も}ちましょうか) để đề nghị làm gì đó giúp người nghe.\n- V-ましょうか ở đây: tôi làm giúp bạn.\n- V-ましょう: chúng ta cùng làm.\n- V-ませんか: mời bạn cùng làm với tôi.'
       },
       examples: [],
       answers: {
@@ -643,7 +685,7 @@ export const n5Lesson14: Lesson = {
             ja: 'いいえ、{結|けっ}{構|こう}です。タクシーで {帰|かえ}ります。',
             meaning: {
               en: 'No thank you. I will go home by taxi.',
-              vi: 'Không, tôi tự mang được. Tôi về bằng taxi.'
+              vi: 'Không cần đâu ạ. Tôi về bằng taxi.'
             },
 
             dialogueGroup: 'qa-14-3-2'
@@ -685,8 +727,8 @@ export const n5Lesson14: Lesson = {
       highlights: ['が'],
       title: { en: 'Natural phenomena (N が V)', vi: 'Hiện tượng tự nhiên (N が V)' },
       explanation: {
-        en: 'Use が (not は) with natural phenomena or objective facts. Also for noticing someone is absent.',
-        vi: 'Dùng が (không phải は) với hiện tượng tự nhiên hoặc sự việc khách quan. Cũng dùng khi nhận ra ai đó vắng mặt.'
+        en: 'Use が to report what you see or notice right now, most often the weather: {雨|あめ}が {降|ふ}って います. It is the same when you notice that something is heavy ({荷|に}{物|もつ}が {重|おも}いですね) or that someone is absent (ミラーさんが いませんね). When you go on talking about a person or thing already under discussion, keep は: ミラーさんは {今|いま} {電|でん}{話|わ}を かけて います, or in the answer to a question: いいえ、ミラーさんは いません.',
+        vi: 'Dùng が để nói điều mình đang thấy hoặc vừa nhận ra, hay gặp nhất là thời tiết: {雨|あめ}が {降|ふ}って います. Thấy hành lý nặng ({荷|に}{物|もつ}が {重|おも}いですね) hay thấy ai đó vắng mặt (ミラーさんが いませんね) cũng vậy. Còn khi nói tiếp về người hay vật đang được nhắc đến thì vẫn dùng は: ミラーさんは {今|いま} {電|でん}{話|わ}を かけて います, hoặc khi trả lời câu hỏi: いいえ、ミラーさんは いません.'
       },
       examples: [
         {
@@ -749,8 +791,8 @@ export const n5Lesson14: Lesson = {
       highlights: ['すみませんが'],
       title: { en: 'Polite opener (すみませんが)', vi: 'Mở đầu lịch sự (すみませんが)' },
       explanation: {
-        en: 'Start a request with すみませんが or {失|しつ}{礼|れい}ですが to soften the approach. It does not mean "but" here - it simply opens the sentence politely.',
-        vi: 'Bắt đầu yêu cầu bằng すみませんが hoặc {失|しつ}{礼|れい}ですが để mở lời nhẹ nhàng. Ở đây không mang nghĩa "nhưng" - chỉ mở đầu câu lịch sự.'
+        en: 'すみませんが and {失|しつ}{礼|れい}ですが both open a sentence politely; が does not mean "but" here.\n- すみませんが: before asking someone to do something.\n- {失|しつ}{礼|れい}ですが: before asking something personal, such as a name or age.',
+        vi: 'すみませんが và {失|しつ}{礼|れい}ですが đều dùng để mở lời lịch sự, が ở đây không mang nghĩa "nhưng".\n- すみませんが: trước khi nhờ ai làm gì.\n- {失|しつ}{礼|れい}ですが: trước khi hỏi chuyện riêng như tên, tuổi.'
       },
 
       examples: [
@@ -777,17 +819,17 @@ export const n5Lesson14: Lesson = {
       lines: [
         {
           ja: '{今|け}{朝|さ} {雨|あめ}が {降|ふ}っていました。',
-          meaning: { en: 'It was raining this morning.', vi: 'Sáng nay trời đang mưa.' }
+          meaning: { en: 'It was raining this morning.', vi: 'Sáng nay trời mưa.' }
         },
         {
-          ja: '{今|いま}は もう {降|ふ}っていません。',
-          meaning: { en: 'It is not raining anymore now.', vi: 'Bây giờ thì không mưa nữa.' }
+          ja: '{今|いま}は {降|ふ}っていません。',
+          meaning: { en: 'It is not raining now.', vi: 'Bây giờ thì trời không mưa.' }
         },
         {
-          ja: '{会|かい}{議|ぎ}{室|しつ}で {資|し}{料|りょう}を コピーして います。',
+          ja: '{佐|さ}{藤|とう}さんは {会|かい}{議|ぎ}{室|しつ}で {地|ち}{図|ず}を コピーして います。',
           meaning: {
-            en: 'They are photocopying materials in the meeting room.',
-            vi: 'Mọi người đang phô-tô tài liệu ở phòng họp.'
+            en: 'Ms. Sato is photocopying a map in the meeting room.',
+            vi: 'Chị Sato đang phô-tô bản đồ ở phòng họp.'
           }
         }
       ],
@@ -802,8 +844,8 @@ export const n5Lesson14: Lesson = {
             { id: 'b', label: { en: 'No', vi: 'Không' }, ja: 'いいえ' },
             {
               id: 'c',
-              label: { en: 'Not said', vi: 'Không nói' },
-              ja: '{書|か}いて ありません'
+              label: { en: 'I do not know', vi: 'Không biết' },
+              ja: 'わかりません'
             },
             {
               id: 'd',
@@ -837,10 +879,10 @@ export const n5Lesson14: Lesson = {
         {
           id: 'q3',
           question: {
-            en: 'What are they doing in the meeting room?',
-            vi: 'Ở phòng họp họ đang làm gì?'
+            en: 'What is Ms. Sato doing in the meeting room?',
+            vi: 'Chị Sato đang làm gì ở phòng họp?'
           },
-          ja: '{会|かい}{議|ぎ}{室|しつ}で {何|なに}を していますか。',
+          ja: '{佐|さ}{藤|とう}さんは {会|かい}{議|ぎ}{室|しつ}で {何|なに}を していますか。',
 
           choices: [
             { id: 'a', label: { en: 'Photocopying', vi: 'Phô-tô' }, ja: 'コピーしています' },
@@ -866,76 +908,63 @@ export const n5Lesson14: Lesson = {
     },
     {
       id: 'reading-lesson14-map',
-      title: { en: 'Finding an address', vi: 'Tìm địa chỉ' },
-      titleJa: '{住|じゅう}{所|しょ}を {探|さが}す',
-
+      title: { en: 'My house', vi: 'Nhà tôi' },
+      titleJa: '{私|わたし}の うち',
       lines: [
         {
-          ja: 'すみませんが、{地|ち}{図|ず}を {見|み}せて ください。',
-          meaning: { en: 'Excuse me, please show me the map.', vi: 'Xin lỗi, cho tôi xem bản đồ.' }
+          ja: 'あした うちへ {来|き}て ください。',
+          meaning: { en: 'Please come to my house tomorrow.', vi: 'Ngày mai mời bạn đến nhà tôi.' }
         },
         {
-          ja: 'この {住|じゅう}{所|しょ}は どこですか。',
-          meaning: { en: 'Where is this address?', vi: 'Địa chỉ này ở đâu?' }
-        },
-        {
-          ja: 'まっすぐ {行|い}って、2{番|ばん}{目|め}の {信|しん}{号|ごう}を {左|ひだり}へ {曲|ま}がって ください。',
+          ja: '{駅|えき}から まっすぐ {行|い}って ください。そして、{信|しん}{号|ごう}を {左|ひだり}へ {曲|ま}がって ください。',
           meaning: {
-            en: 'Go straight, then turn left at the second traffic light.',
-            vi: 'Đi thẳng, rồi rẽ trái ở đèn tín hiệu thứ hai.'
+            en: 'Go straight from the station. Then turn left at the traffic light.',
+            vi: 'Từ ga bạn đi thẳng, rồi rẽ trái ở đèn tín hiệu.'
           }
+        },
+        {
+          ja: 'うちは {銀|ぎん}{行|こう}の {隣|となり}です。',
+          meaning: { en: 'My house is next to the bank.', vi: 'Nhà tôi ở bên cạnh ngân hàng.' }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'What does the person ask to see?', vi: 'Người đó nhờ xem gì?' },
-          ja: '{何|なに}を {見|み}せて ほしいですか。',
-
+          question: {
+            en: 'You go straight from the station. Which way do you turn at the traffic light?',
+            vi: 'Từ ga đi thẳng. Đến đèn tín hiệu thì rẽ hướng nào?'
+          },
+          ja: '{駅|えき}から まっすぐ {行|い}きます。{信|しん}{号|ごう}を どちらへ {曲|ま}がりますか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: 'A map', vi: 'Bản đồ' },
-              ja: '{地|ち}{図|ず}'
-            },
-            { id: 'b', label: { en: 'A passport', vi: 'Hộ chiếu' }, ja: 'パスポート' },
-            { id: 'c', label: { en: 'A menu', vi: 'Thực đơn' }, ja: 'メニュー' },
-            {
-              id: 'd',
-              label: { en: 'A ticket', vi: 'Vé' },
-              ja: '{切|きっ}{符|ぷ}'
-            }
+            { id: 'a', label: { en: 'Left', vi: 'Bên trái' }, ja: '{左|ひだり}' },
+            { id: 'b', label: { en: 'Right', vi: 'Bên phải' }, ja: '{右|みぎ}' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: {
-            en: 'Which way to turn at the traffic light?',
-            vi: 'Rẽ hướng nào ở đèn tín hiệu?'
-          },
-          ja: '{信|しん}{号|ごう}を どちらへ {曲|ま}がりますか。',
-
+          question: { en: 'Where is the house?', vi: 'Nhà ở đâu?' },
+          ja: 'うちは どこですか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Left', vi: 'Trái' },
-              ja: '{左|ひだり}'
+              label: { en: 'Next to the bank', vi: 'Bên cạnh ngân hàng' },
+              ja: '{銀|ぎん}{行|こう}の {隣|となり}'
             },
             {
               id: 'b',
-              label: { en: 'Right', vi: 'Phải' },
-              ja: '{右|みぎ}'
+              label: { en: 'Next to the post office', vi: 'Bên cạnh bưu điện' },
+              ja: '{郵|ゆう}{便|びん}{局|きょく}の {隣|となり}'
             },
             {
               id: 'c',
-              label: { en: 'Back', vi: 'Quay lại' },
-              ja: '{戻|もど}ります'
+              label: { en: 'In front of the station', vi: 'Trước nhà ga' },
+              ja: '{駅|えき}の {前|まえ}'
             },
             {
               id: 'd',
-              label: { en: 'Stop', vi: 'Dừng' },
-              ja: '{止|と}まります'
+              label: { en: 'Near the park', vi: 'Gần công viên' },
+              ja: '{公|こう}{園|えん}の {近|ちか}く'
             }
           ],
           correctId: 'a'
@@ -1021,7 +1050,7 @@ export const n5Lesson14: Lesson = {
         {
           word: 'コインロッカー',
           partOfSpeech: 'noun',
-          meaning: { en: 'coin locker', vi: 'coin locker - hòm để đồ cho thuê bằng tiền xu' }
+          meaning: { en: 'coin locker', vi: 'coin locker - tủ gửi đồ (trả bằng tiền xu)' }
         },
         {
           word: 'タクシー{乗|の}り{場|ば}',
@@ -1036,7 +1065,7 @@ export const n5Lesson14: Lesson = {
         {
           word: 'バス{停|てい}',
           partOfSpeech: 'noun',
-          meaning: { en: 'bus stop', vi: 'điểm lên xuống xe buýt' }
+          meaning: { en: 'bus stop', vi: 'trạm xe buýt' }
         },
         {
           word: '{特|とっ}{急|きゅう}',
@@ -1062,7 +1091,7 @@ export const n5Lesson14: Lesson = {
         {
           word: '{普|ふ}{通|つう}',
           partOfSpeech: 'noun',
-          meaning: { en: 'local (train)', vi: 'tàu thường, địa phương' }
+          meaning: { en: 'local (train)', vi: 'tàu thường (dừng ở mọi ga)' }
         },
         {
           word: '{時|じ}{刻|こく}{表|ひょう}',
@@ -1092,7 +1121,7 @@ export const n5Lesson14: Lesson = {
         {
           word: '{回|かい}{数|すう}{券|けん}',
           partOfSpeech: 'noun',
-          meaning: { en: 'coupon tickets', vi: 'vé giảm giá khi đi nhiều' }
+          meaning: { en: 'coupon tickets', vi: 'tập vé đi nhiều lượt (rẻ hơn mua lẻ)' }
         },
         {
           word: '{片|かた}{道|みち}',
@@ -1114,7 +1143,7 @@ export const n5Lesson14: Lesson = {
         {
           word: 'みどり{町|ちょう}',
           partOfSpeech: 'noun',
-          meaning: { en: 'Midoricho (fictional town)', vi: 'Midoricho (thành phố giả định)' }
+          meaning: { en: 'Midoricho (fictional town)', vi: 'Midoricho (khu phố giả định)' }
         }
       ]
     }
