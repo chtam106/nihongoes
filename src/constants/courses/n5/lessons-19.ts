@@ -134,13 +134,6 @@ export const n5Lesson19: Lesson = {
         en: 'but, however (often starts a sentence to introduce a contrast)',
         vi: 'nhưng, tuy nhiên (thường đứng đầu câu để nêu ý trái ngược)'
       }
-    }
-  ],
-  phrases: [
-    {
-      word: '{乾|かん}{杯|ぱい}',
-      partOfSpeech: 'interjection',
-      meaning: { en: 'Cheers!', vi: 'Cạn chén! / Nâng cốc!' }
     },
     {
       word: 'ダイエット',
@@ -159,6 +152,13 @@ export const n5Lesson19: Lesson = {
       word: '{体|からだ}に いい',
       partOfSpeech: 'adjective',
       meaning: { en: "good for one's health", vi: 'tốt cho sức khỏe' }
+    }
+  ],
+  phrases: [
+    {
+      word: '{乾|かん}{杯|ぱい}',
+      partOfSpeech: 'interjection',
+      meaning: { en: 'Cheers!', vi: 'Cạn chén! / Nâng cốc!' }
     },
     {
       word: 'そうですね。',
@@ -348,7 +348,7 @@ export const n5Lesson19: Lesson = {
       ]
     },
     {
-      pattern: 'V-た {こと|こと}が あります',
+      pattern: 'V-た ことが あります',
       flashcardSentences: [
         {
           ja: '{富|ふ}{士|じ}{山|さん}に {登|のぼ}った ことが あります。',

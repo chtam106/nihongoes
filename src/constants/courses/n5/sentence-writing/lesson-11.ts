@@ -97,7 +97,7 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
             en: 'Airmail takes about five days.',
             vi: 'Thư hàng không mất khoảng năm ngày.'
           },
-          ja: '{航|こう}{空|くう}{便|びん}は 5{日|にち}ぐらい かかります。'
+          ja: '{航|こう}{空|くう}{便|びん}は {5日|いつか}ぐらい かかります。'
         },
         {
           prompt: {

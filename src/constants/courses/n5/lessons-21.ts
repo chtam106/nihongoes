@@ -263,6 +263,11 @@ export const n5Lesson21: Lesson = {
       word: '～について',
       partOfSpeech: 'particle',
       meaning: { en: 'about ~, concerning ~', vi: 'về ~' }
+    },
+    {
+      word: 'もちろん',
+      partOfSpeech: 'adverb',
+      meaning: { en: 'of course', vi: 'tất nhiên' }
     }
   ],
   phrases: [
@@ -295,11 +300,6 @@ export const n5Lesson21: Lesson = {
       word: 'もう {帰|かえ}らないと……。',
       partOfSpeech: 'expression',
       meaning: { en: 'I have to go home now...', vi: 'Tôi phải về rồi...' }
-    },
-    {
-      word: 'もちろん',
-      partOfSpeech: 'adverb',
-      meaning: { en: 'of course', vi: 'tất nhiên' }
     }
   ],
   conversation: [
@@ -313,7 +313,7 @@ export const n5Lesson21: Lesson = {
       lines: [
         {
           speakerId: 'yamada',
-          ja: '{今|きょ}{日|う} {試|し}{合|あい} {見|み}に {行|い}くでしょう。',
+          ja: '{今日|きょう} {試|し}{合|あい} {見|み}に {行|い}くでしょう。',
           meaning: {
             en: 'You are going to watch the game today, right?',
             vi: 'Hôm nay anh đi xem trận đấu phải không?'
@@ -1067,11 +1067,6 @@ export const n5Lesson21: Lesson = {
           word: '{吉|よし}{野|の}{山|やま}',
           partOfSpeech: 'noun',
           meaning: { en: 'Mount Yoshino (in Nara Prefecture)', vi: 'núi Yoshino (ở tỉnh Nara)' }
-        },
-        {
-          word: 'ヨーネン',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Yonen (a made-up company)', vi: 'Yonen (tên một công ty giả định)' }
         }
       ]
     },

@@ -821,7 +821,7 @@ export const n4Lesson26: Lesson = {
 
       lines: [
         {
-          ja: '{私|わたし}は {宇|う}{宙|ちゅう}{飛|ひ}{行|こう}{士|し}の {星|ほし}{出|で}{様|さま}の {話|はな}を {聞|き}きました。',
+          ja: '{私|わたし}は {宇|う}{宙|ちゅう}{飛|ひ}{行|こう}{士|し}の {星|ほし}{出|で}{様|さま}の {話|はなし}を {聞|き}きました。',
           meaning: {
             en: 'I listened to a talk by astronaut Mr. Hoshide.',
             vi: 'Tôi nghe buổi nói chuyện của nhà du hành vũ trụ Hoshide-sama.'
@@ -966,14 +966,6 @@ export const n4Lesson26: Lesson = {
       title: { en: 'Proper nouns', vi: 'Tên riêng' },
       includeInQuiz: false,
       items: [
-        {
-          word: 'エドヤストア',
-          partOfSpeech: 'noun',
-          meaning: {
-            en: 'Edo-ya Store (fictional shop name)',
-            vi: 'Cửa hàng Edo-ya (tên giả định)'
-          }
-        },
         {
           word: '{星|ほし}{出|で} {彰|あき}{彦|ひこ}',
           partOfSpeech: 'noun',

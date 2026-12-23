@@ -161,6 +161,11 @@ export const n5Lesson22: Lesson = {
       word: 'パリ',
       partOfSpeech: 'noun',
       meaning: { en: 'Paris', vi: 'Paris' }
+    },
+    {
+      word: 'では',
+      partOfSpeech: 'conjunction',
+      meaning: { en: 'well then', vi: 'vậy thì, thế thì' }
     }
   ],
   phrases: [
@@ -183,11 +188,6 @@ export const n5Lesson22: Lesson = {
       word: 'お{探|さが}しですか。',
       partOfSpeech: 'expression',
       meaning: { en: 'Are you looking for something?', vi: 'Anh/chị đang tìm gì ạ?' }
-    },
-    {
-      word: 'では',
-      partOfSpeech: 'conjunction',
-      meaning: { en: 'well then', vi: 'vậy thì, thế thì' }
     }
   ],
   conversation: [
@@ -217,7 +217,7 @@ export const n5Lesson22: Lesson = {
         },
         {
           speakerId: 'agent',
-          ja: 'はい、6{畳|じょう}の {和|わ}{室|しつ}が あります。{押|お}{入|い}れも {広|ひろ}いです。',
+          ja: 'はい、6{畳|じょう}の {和|わ}{室|しつ}が あります。{押|おし}{入|い}れも {広|ひろ}いです。',
           meaning: {
             en: 'Yes, there is a six-mat Japanese room. The closet is spacious too.',
             vi: 'Có, có phòng kiểu Nhật 6 tấm. Tủ đựng cũng rộng.'
@@ -798,7 +798,7 @@ export const n5Lesson22: Lesson = {
           }
         },
         {
-          ja: '{和|わ}{室|しつ}が あって {押|お}{入|い}れが {大|おお}きい {部|へ}{屋|や}が いいです。',
+          ja: '{和|わ}{室|しつ}が あって {押|おし}{入|い}れが {大|おお}きい {部|へ}{屋|や}が いいです。',
           meaning: {
             en: 'I want a room with a Japanese-style room and a large closet.',
             vi: 'Tôi muốn phòng có phòng kiểu Nhật và tủ rộng.'
@@ -1060,14 +1060,6 @@ export const n5Lesson22: Lesson = {
           word: '{万|ばん}{里|り}の{長|ちょう}{城|じょう}',
           partOfSpeech: 'noun',
           meaning: { en: 'the Great Wall of China', vi: 'Vạn Lý Trường Thành' }
-        },
-        {
-          word: 'みんなの アンケート',
-          partOfSpeech: 'noun',
-          meaning: {
-            en: '"Everyone\'s Survey" (a made-up survey)',
-            vi: '"Khảo sát của mọi người" (tên một bảng khảo sát giả định)'
-          }
         }
       ]
     }

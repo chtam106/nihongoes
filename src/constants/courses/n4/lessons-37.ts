@@ -261,7 +261,7 @@ export const n4Lesson37: Lesson = {
         },
         {
           speakerId: 'guide',
-          ja: '{金|きん}{閣|かく}{寺|じ}は 14{世|せ}{紀|き}に {建|た}てられました。1950{年|ねん}に {一|いち}{度|ど} {焼|や}けて、{再|さい}{建|た}され、1994{年|ねん}に {世|せ}{界|かい}{遺|い}{産|さん}に なりました。',
+          ja: '{金|きん}{閣|かく}{寺|じ}は 14{世|せい}{紀|き}に {建|た}てられました。1950{年|ねん}に {一|いち}{度|ど} {焼|や}けて、{再|さい}{建|た}され、1994{年|ねん}に {世|せ}{界|かい}{遺|い}{産|さん}に なりました。',
           meaning: {
             en: 'Kinkakuji was built in the 14th century. It burned once in 1950, was rebuilt, and became a World Heritage site in 1994.',
             vi: 'Chùa Kinkakuji được xây dựng vào thế kỷ 14. Năm 1950 cháy một lần, được xây lại, và năm 1994 trở thành di sản thế giới.'

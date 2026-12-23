@@ -91,7 +91,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
         <Stack spacing={1.5}>
           {block.intro && (
             <Typography variant="body1" color="text.secondary">
-              {block.intro[locale]}
+              {renderRubyText(block.intro[locale], { keepSpaces: true })}
             </Typography>
           )}
           <Box
@@ -131,7 +131,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
         <Stack spacing={1.5}>
           {block.intro && (
             <Typography variant="body1" color="text.secondary">
-              {block.intro[locale]}
+              {renderRubyText(block.intro[locale], { keepSpaces: true })}
             </Typography>
           )}
           <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
@@ -181,7 +181,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
                       {': '}
                     </>
                   )}
-                  {block.intro[locale]}
+                  {renderRubyText(block.intro[locale], { keepSpaces: true })}
                 </Typography>
               )}
               <Box
@@ -323,7 +323,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
         <Stack spacing={1.5}>
           {block.intro && (
             <Typography variant="body1" color="text.secondary">
-              {block.intro[locale]}
+              {renderRubyText(block.intro[locale], { keepSpaces: true })}
             </Typography>
           )}
           <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
@@ -366,7 +366,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
         <Stack spacing={1.5}>
           {block.intro && (
             <Typography variant="body1" color="text.secondary">
-              {block.intro[locale]}
+              {renderRubyText(block.intro[locale], { keepSpaces: true })}
             </Typography>
           )}
 

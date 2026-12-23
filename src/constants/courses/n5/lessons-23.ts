@@ -882,24 +882,6 @@ export const n5Lesson23: Lesson = {
             en: 'Horyuji, a temple in Nara built by Prince Shotoku in the early 7th century',
             vi: 'chùa Horyuji ở Nara, do Thái tử Shotoku xây đầu thế kỷ 7'
           }
-        },
-        {
-          word: '{元|げん}{気|き}{茶|ちゃ}',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Genki tea (a made-up tea)', vi: 'trà Genki (tên một loại trà giả định)' }
-        },
-        {
-          word: '{本|ほん}{田|だ}{駅|えき}',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Honda Station (a made-up station)', vi: 'ga Honda (tên ga giả định)' }
-        },
-        {
-          word: '{図|と}{書|しょ}{館|かん}{前|まえ}',
-          partOfSpeech: 'noun',
-          meaning: {
-            en: 'Toshokan-mae (a made-up bus stop)',
-            vi: 'Toshokan-mae (tên trạm xe buýt giả định)'
-          }
         }
       ]
     }

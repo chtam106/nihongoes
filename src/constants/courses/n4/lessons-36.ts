@@ -208,7 +208,7 @@ export const n4Lesson36: Lesson = {
   ],
   phrases: [
     {
-      word: 'お{客|きゃく}{様|さま}、{今|きょ}{日|う}は {特|とく}{別|べつ}な ことを していらっしゃいますか。',
+      word: 'お{客|きゃく}{様|さま}、{今日|きょう}は {特|とく}{別|べつ}な ことを していらっしゃいますか。',
       partOfSpeech: 'expression',
       meaning: {
         en: 'Guest, are you doing something special today?',
@@ -235,7 +235,7 @@ export const n4Lesson36: Lesson = {
       lines: [
         {
           speakerId: 'host',
-          ja: '{今|きょ}{日|う}の お{客|きゃく}{様|さま}は {小|お}{川|がわ}{米|よね} さん、80{歳|さい}です。',
+          ja: '{今日|きょう}の お{客|きゃく}{様|さま}は {小|お}{川|がわ}{米|よね} さん、80{歳|さい}です。',
           meaning: {
             en: "Today's guest is Ms. Ogawa Yone, 80 years old.",
             vi: 'Khách mời hôm nay là bà Ogawa Yone, 80 tuổi.'
@@ -605,7 +605,7 @@ export const n4Lesson36: Lesson = {
 
       lines: [
         {
-          ja: '{昔|むかし}は {汽|き}{車|しゃ}や {汽|き}{船|せん}が {大|おお}{勢|ぜい}の {人|ひと}を {運|うん}びました。',
+          ja: '{昔|むかし}は {汽|き}{車|しゃ}や {汽|き}{船|せん}が {大|おお}{勢|ぜい}の {人|ひと}を {運|はこ}びました。',
           meaning: {
             en: 'Long ago, steam trains and ships carried many people.',
             vi: 'Ngày xưa tàu hỏa và tàu thủy vận chuyển rất đông người.'

@@ -7,15 +7,6 @@ import path from 'path';
 
 const coursesRoot = path.join(process.cwd(), 'src/constants/courses');
 
-const PLACES =
-  'Kyoto|Tokyo|Osaka|Nara|Kobe|Hokkaido|Okinawa|Hiroshima|bưu điện|bệnh viện|siêu thị|nhà ga|ngân hàng|thư viện|bể bơi|sông|công viên|trường|công ty';
-
-/** Place / institution: "đi X" without "đến" (行きます-style). Skip Chuyến đi, đi bằng/bộ/với/học/làm/... */
-const DI_DEST = new RegExp(
-  `(?<![Cc]huyến )đi (?!(?:đến|bằng|bộ|với|học|làm|công tác|du lịch|dạo|mua|lấy|lái|nghe|karaoke|nước ngoài|ra |thẳng|chậm|qu[aá] |xem |câu |trượt |chạy |ngày |tháng |năm |hai |một |~|…))(?:${PLACES}|ga )`,
-  'gi'
-);
-
 const RULES = [
   {
     id: 'di-cong-ty',
@@ -27,7 +18,6 @@ const RULES = [
     re: /đi trường/gi,
     hint: 'Prefer "đi học"'
   },
-  { id: 'di-dest', re: DI_DEST, hint: 'Add "đến" after "đi" for destinations' },
   {
     id: 'cai-gi-do',
     re: /cái gì đó/i,

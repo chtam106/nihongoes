@@ -41,12 +41,12 @@ export const n5Lesson4: Lesson = {
     {
       word: '{終|お}わります',
       partOfSpeech: 'verb',
-      meaning: { en: 'to finish, end', vi: 'hết, kết thúc, xong' }
+      meaning: { en: 'to finish, end (work, a class)', vi: 'kết thúc, xong (việc, giờ học)' }
     },
     {
       word: 'デパート',
       partOfSpeech: 'noun',
-      meaning: { en: 'department store', vi: 'department store - bách hóa' }
+      meaning: { en: 'department store', vi: 'department store - cửa hàng bách hóa' }
     },
     {
       word: '{銀|ぎん}{行|こう}',
@@ -85,8 +85,8 @@ export const n5Lesson4: Lesson = {
       partOfSpeech: 'suffix',
       speech: 'ふん',
       meaning: {
-        en: '~ minute(s) (〜ぷん after 5, 7, 9...)',
-        vi: '~ phút (〜ぷん sau 5, 7, 9...)'
+        en: '~ minute(s) (read ふん or ぷん)',
+        vi: '~ phút (đọc là ふん hoặc ぷん)'
       }
     },
     {
@@ -107,12 +107,18 @@ export const n5Lesson4: Lesson = {
     {
       word: '{午|ご}{前|ぜん}',
       partOfSpeech: 'noun',
-      meaning: { en: 'a.m., before noon', vi: 'sáng, trước mười hai giờ trưa' }
+      meaning: {
+        en: 'a.m. (said before the hour)',
+        vi: 'buổi sáng, trước 12 giờ trưa (nói trước giờ)'
+      }
     },
     {
       word: '{午|ご}{後|ご}',
       partOfSpeech: 'noun',
-      meaning: { en: 'p.m., after noon', vi: 'chiều, sau mười hai giờ trưa' }
+      meaning: {
+        en: 'p.m. (said before the hour)',
+        vi: 'buổi chiều tối, sau 12 giờ trưa (nói trước giờ)'
+      }
     },
     {
       word: '{朝|あさ}',
@@ -127,7 +133,7 @@ export const n5Lesson4: Lesson = {
     {
       word: '{晩|ばん}',
       partOfSpeech: 'noun',
-      meaning: { en: 'evening, night (よる)', vi: 'buổi tối, tối (よる)' }
+      meaning: { en: 'evening, night (also よる)', vi: 'buổi tối, tối (cũng nói よる)' }
     },
     {
       word: 'おととい',
@@ -141,7 +147,7 @@ export const n5Lesson4: Lesson = {
       meaning: { en: 'yesterday', vi: 'hôm qua' }
     },
     {
-      word: '{今|きょ}{日|う}',
+      word: '{今日|きょう}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { en: 'adverb' },
       meaning: { en: 'today', vi: 'hôm nay' }
@@ -171,20 +177,17 @@ export const n5Lesson4: Lesson = {
     {
       word: '{休|やす}み',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: { vi: 'verb' },
-      meaning: { en: 'rest, day off, vacation', vi: 'nghỉ, nghỉ phép, ngày nghỉ' }
+      meaning: { en: 'rest, day off, vacation', vi: 'ngày nghỉ, giờ nghỉ, kỳ nghỉ' }
     },
     {
       word: '{昼|ひる}{休|やす}み',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: { vi: 'verb' },
-      meaning: { en: 'lunch break', vi: 'nghỉ trưa' }
+      meaning: { en: 'lunch break', vi: 'giờ nghỉ trưa' }
     },
     {
       word: '{試|し}{験|けん}',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: { vi: 'verb' },
-      meaning: { en: 'exam, test', vi: 'thi, kỳ thi, kiểm tra' }
+      meaning: { en: 'exam, test', vi: 'kỳ thi, bài kiểm tra' }
     },
     {
       word: '{会|かい}{議|ぎ}',
@@ -317,7 +320,7 @@ export const n5Lesson4: Lesson = {
     },
     {
       id: 'conv-lesson4-shop-hours',
-      title: { en: 'Calling the shop', vi: 'Gọi điện cho cửa hàng' },
+      title: { en: 'Calling the restaurant', vi: 'Gọi điện cho nhà hàng' },
       speakers: [
         { id: 'clerk', name: '店員', gender: 'female' },
         { id: 'alex', name: 'アレックス', gender: 'male' }
@@ -333,7 +336,7 @@ export const n5Lesson4: Lesson = {
           ja: 'すみません。そちらは {何|なん}{時|じ}までですか。',
           meaning: {
             en: 'Excuse me. Until what time are you open?',
-            vi: 'Xin lỗi. Bên anh/chị đóng cửa lúc mấy giờ?'
+            vi: 'Xin lỗi. Bên đó mở cửa đến mấy giờ ạ?'
           }
         },
         {
@@ -399,15 +402,15 @@ export const n5Lesson4: Lesson = {
       ],
       title: { en: 'Telling the time', vi: 'Nói giờ' },
       explanation: {
-        en: 'Add {時|じ} (hours) and {分|ふん} (minutes) after numbers. {分|ふん} is ~fun after 2, 5, 7, 9 and ~pun after 1, 3, 4, 6, 8, 10 (e.g. 10{分|ぷん} = juppun).',
-        vi: 'Thêm {時|じ} (giờ) và {分|ふん} (phút) sau số. {分|ふん} đọc ~fun sau 2, 5, 7, 9 và ~pun sau 1, 3, 4, 6, 8, 10 (vd. 10{分|ぷん} = juppun).'
+        en: 'Add {時|じ} (hours) and {分|ふん} (minutes) after numbers. {分|ふん} is read ふん after 2, 5, 7, 9 and ぷん after 1, 3, 4, 6, 8, 10 (1{分|ぷん} いっぷん, 6{分|ぷん} ろっぷん, 8{分|ぷん} はっぷん, 10{分|ぷん} じゅっぷん). Three hours have a special reading: 4{時|じ} よじ, 7{時|じ} しちじ, 9{時|じ} くじ. {午|ご}{前|ぜん} and {午|ご}{後|ご} go before the hour: {午|ご}{後|ご} 3{時|じ}. {午|ご}{後|ご} runs from noon to midnight, so it includes the evening ({晩|ばん}): 8 in the evening is {午|ご}{後|ご} 8{時|じ}.',
+        vi: 'Thêm {時|じ} (giờ) và {分|ふん} (phút) sau số. {分|ふん} đọc ふん sau 2, 5, 7, 9 và ぷん sau 1, 3, 4, 6, 8, 10 (1{分|ぷん} いっぷん, 6{分|ぷん} ろっぷん, 8{分|ぷん} はっぷん, 10{分|ぷん} じゅっぷん). Có ba mốc giờ đọc đặc biệt: 4{時|じ} よじ, 7{時|じ} しちじ, 9{時|じ} くじ. {午|ご}{前|ぜん} và {午|ご}{後|ご} đứng trước giờ: {午|ご}{後|ご} 3{時|じ}. {午|ご}{後|ご} tính từ 12 giờ trưa đến nửa đêm nên gồm cả buổi tối ({晩|ばん}): 8 giờ tối là {午|ご}{後|ご} 8{時|じ}.'
       },
 
       examples: [],
       answers: {
         explanation: {
-          en: 'Ask the time with {今|いま} {何|なん}{時|じ}ですか and the minutes with {何|なん}{分|ふん}.',
-          vi: 'Hỏi giờ với {今|いま} {何|なん}{時|じ}ですか, hỏi phút với {何|なん}{分|ふん}.'
+          en: 'Ask the time with {今|いま} {何|なん}{時|じ}ですか and the minutes with {何|なん}{分|ぷん}.',
+          vi: 'Hỏi giờ với {今|いま} {何|なん}{時|じ}ですか, hỏi phút với {何|なん}{分|ぷん}.'
         },
 
         examples: [
@@ -430,8 +433,8 @@ export const n5Lesson4: Lesson = {
       pattern: 'V ます',
       flashcardSentences: [
         {
-          ja: '{私|わたし}は {毎|まい}{晩|ばん} {本|ほん}を {読|よ}みます。',
-          meaning: { en: 'I read books every night.', vi: 'Tối nào tôi cũng đọc sách.' }
+          ja: '{私|わたし}は {毎|まい}{晩|ばん} {勉|べん}{強|きょう}します。',
+          meaning: { en: 'I study every night.', vi: 'Tối nào tôi cũng học.' }
         },
         {
           ja: 'きのう {勉|べん}{強|きょう}しました。',
@@ -475,8 +478,8 @@ export const n5Lesson4: Lesson = {
       ],
       title: { en: 'Verb ます forms', vi: 'Động từ thể ます' },
       explanation: {
-        en: 'The ます form is the polite predicate: ます (present/future), ません (negative), ました (past), ませんでした (past negative). It states habits, general truths, or future actions.',
-        vi: 'Thể ます là vị ngữ lịch sự: ます (hiện tại/tương lai), ません (phủ định), ました (quá khứ), ませんでした (quá khứ phủ định). Dùng cho thói quen, sự thật chung hoặc hành động tương lai.'
+        en: 'The ます form is the polite predicate: ます (present/future), ません (negative), ました (past), ませんでした (past negative). It states habits, general truths, or future actions. に after the hour (6{時|じ}に) is explained below.',
+        vi: 'Thể ます là vị ngữ lịch sự: ます (hiện tại/tương lai), ません (phủ định), ました (quá khứ), ませんでした (quá khứ phủ định). Dùng cho thói quen, sự thật chung hoặc hành động tương lai. に sau giờ (6{時|じ}に) được giải thích ở mục bên dưới.'
       },
       examples: [
         {
@@ -575,8 +578,8 @@ export const n5Lesson4: Lesson = {
             dialogueGroup: 'qa-4-3-1'
           },
           {
-            ja: 'はい、{勉|べん}{強|きょう}しました。',
-            meaning: { en: 'Yes, I studied.', vi: 'Vâng, hôm qua tôi có học.' },
+            ja: 'いいえ、{勉|べん}{強|きょう}しませんでした。',
+            meaning: { en: 'No, I did not study.', vi: 'Không, tôi không học.' },
 
             dialogueGroup: 'qa-4-3-1'
           },
@@ -685,8 +688,8 @@ export const n5Lesson4: Lesson = {
       ],
       title: { en: 'From ~ to ~ (から / まで)', vi: 'Từ ~ đến ~ (から / まで)' },
       explanation: {
-        en: 'から marks the start and まで the end of a time or place range. They can be used together or alone. With nouns and です, state opening hours or a time span.',
-        vi: 'から đánh dấu điểm bắt đầu, まで điểm kết thúc (thời gian hoặc nơi chốn). Có thể dùng riêng hoặc kết hợp. Cũng có thể đứng ngay trước です để nói giờ mở cửa hoặc khoảng thời gian.'
+        en: 'から marks the start and まで the end of a time or place range. They can be used together or alone. With nouns and です, state opening hours or a time span. The から in アメリカから きました (lesson 1) is this same から: "from America".',
+        vi: 'から đánh dấu điểm bắt đầu, まで điểm kết thúc (thời gian hoặc nơi chốn). Có thể dùng riêng hoặc kết hợp. Cũng có thể đứng ngay trước です để nói giờ mở cửa hoặc khoảng thời gian. から trong アメリカから きました (bài 1) cũng là から này: "từ Mỹ".'
       },
       examples: [
         {
@@ -767,7 +770,7 @@ export const n5Lesson4: Lesson = {
           ja: '{銀|ぎん}{行|こう}の {休|やす}みは {土|ど}{曜|よう}{日|び}と {日|にち}{曜|よう}{日|び}です。',
           meaning: {
             en: 'The bank is closed on Saturday and Sunday.',
-            vi: 'Ngân hàng đóng cửa vào thứ bảy và chủ nhật.'
+            vi: 'Ngày nghỉ của ngân hàng là thứ bảy và chủ nhật.'
           }
         }
       ]
@@ -776,8 +779,8 @@ export const n5Lesson4: Lesson = {
       pattern: '～ ね',
       flashcardSentences: [
         {
-          ja: 'この {部|へ}{屋|や}は {暑|あつ}いですね。',
-          meaning: { en: "This room is hot, isn't it?", vi: 'Phòng này nóng nhỉ.' }
+          ja: '{今日|きょう}は {休|やす}みですね。',
+          meaning: { en: "Today is a day off, isn't it?", vi: 'Hôm nay là ngày nghỉ nhỉ.' }
         }
       ],
       highlights: ['ね'],
@@ -845,15 +848,15 @@ export const n5Lesson4: Lesson = {
   reading: [
     {
       id: 'reading-1',
-      title: { en: 'Shop hours', vi: 'Giờ mở cửa' },
-      titleJa: '{店|みせ}の {時|じ}{間|かん}',
+      title: { en: 'Opening hours', vi: 'Giờ mở cửa' },
+      titleJa: '「あすか」',
 
       lines: [
         {
-          ja: '「あすか」は 9{時|じ}から 10{時|じ}までです。',
+          ja: '「あすか」は {午|ご}{前|ぜん} 9{時|じ}から {午|ご}{後|ご} 10{時|じ}までです。',
           meaning: {
-            en: '"Asuka" is open from 9 to 10.',
-            vi: 'Cửa hàng "Asuka" mở cửa từ 9 giờ đến 10 giờ.'
+            en: '"Asuka" is open from 9 a.m. to 10 p.m.',
+            vi: 'Nhà hàng "Asuka" mở cửa từ 9 giờ sáng đến 10 giờ tối.'
           }
         },
         {
@@ -861,10 +864,10 @@ export const n5Lesson4: Lesson = {
           meaning: { en: 'The day off is Sunday.', vi: 'Ngày nghỉ là chủ nhật.' }
         },
         {
-          ja: '{土|ど}{曜|よう}{日|び}は 11{時|じ}までです。',
+          ja: '{土|ど}{曜|よう}{日|び}は {午|ご}{後|ご} 11{時|じ}までです。',
           meaning: {
-            en: 'On Saturdays it is open until 11.',
-            vi: 'Thứ bảy mở cửa đến 11 giờ.'
+            en: 'On Saturdays it is open until 11 p.m.',
+            vi: 'Thứ bảy mở cửa đến 11 giờ tối.'
           }
         },
         {
@@ -879,38 +882,38 @@ export const n5Lesson4: Lesson = {
         {
           id: 'q1',
           question: {
-            en: 'Until what time is the shop open on weekdays?',
-            vi: 'Ngày thường cửa hàng mở đến mấy giờ?'
+            en: 'Until what time is the restaurant open on Friday?',
+            vi: 'Thứ sáu nhà hàng mở cửa đến mấy giờ?'
           },
-          ja: '{平|へい}{日|じつ}は {何|なん}{時|じ}までですか。',
+          ja: '{金|きん}{曜|よう}{日|び}は {何|なん}{時|じ}までですか。',
 
           choices: [
             {
               id: 'a',
-              label: { en: "10 o'clock", vi: '10 giờ' },
-              ja: '10{時|じ}'
+              label: { en: '10 p.m.', vi: '10 giờ tối' },
+              ja: '{午|ご}{後|ご} 10{時|じ}'
             },
             {
               id: 'b',
-              label: { en: "9 o'clock", vi: '9 giờ' },
-              ja: '9{時|じ}'
+              label: { en: '9 p.m.', vi: '9 giờ tối' },
+              ja: '{午|ご}{後|ご} 9{時|じ}'
             },
             {
               id: 'c',
-              label: { en: "11 o'clock", vi: '11 giờ' },
-              ja: '11{時|じ}'
+              label: { en: '11 p.m.', vi: '11 giờ tối' },
+              ja: '{午|ご}{後|ご} 11{時|じ}'
             },
             {
               id: 'd',
-              label: { en: "8 o'clock", vi: '8 giờ' },
-              ja: '8{時|じ}'
+              label: { en: '8 p.m.', vi: '8 giờ tối' },
+              ja: '{午|ご}{後|ご} 8{時|じ}'
             }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: { en: 'What day is the shop closed?', vi: 'Cửa hàng nghỉ ngày nào?' },
+          question: { en: 'What day is the restaurant closed?', vi: 'Nhà hàng nghỉ thứ mấy?' },
           ja: '{休|やす}みは {何|なん}{曜|よう}{日|び}ですか。',
 
           choices: [
@@ -942,7 +945,7 @@ export const n5Lesson4: Lesson = {
     {
       id: 'reading-2',
       title: { en: 'Daily schedule', vi: 'Sinh hoạt hàng ngày' },
-      titleJa: '{毎|まい}{日|にち}の {生|せい}{活|かつ}',
+      titleJa: '{毎|まい}{日|にち}',
 
       lines: [
         {
@@ -1020,22 +1023,22 @@ export const n5Lesson4: Lesson = {
             {
               id: 'a',
               label: { en: '10 p.m.', vi: '10 giờ tối' },
-              ja: '{夜|よる} 10{時|じ}'
+              ja: '{午|ご}{後|ご} 10{時|じ}'
             },
             {
               id: 'b',
               label: { en: '9 p.m.', vi: '9 giờ tối' },
-              ja: '{夜|よる} 9{時|じ}'
+              ja: '{午|ご}{後|ご} 9{時|じ}'
             },
             {
               id: 'c',
               label: { en: '11 p.m.', vi: '11 giờ tối' },
-              ja: '{夜|よる} 11{時|じ}'
+              ja: '{午|ご}{後|ご} 11{時|じ}'
             },
             {
               id: 'd',
               label: { en: '8 p.m.', vi: '8 giờ tối' },
-              ja: '{夜|よる} 8{時|じ}'
+              ja: '{午|ご}{後|ご} 8{時|じ}'
             }
           ],
           correctId: 'a'
@@ -1044,15 +1047,15 @@ export const n5Lesson4: Lesson = {
     },
     {
       id: 'reading-3',
-      title: { en: 'At the library', vi: 'Ở thư viện' },
-      titleJa: '{図|と}{書|しょ}{館|かん}で',
+      title: { en: 'The library', vi: 'Thư viện' },
+      titleJa: 'みどり{図|と}{書|しょ}{館|かん}',
 
       lines: [
         {
-          ja: '{今|きょ}{日|う} {私|わたし}は {図|と}{書|しょ}{館|かん}で {勉|べん}{強|きょう}します。',
+          ja: 'みどり{図|と}{書|しょ}{館|かん}の {休|やす}みは {月|げつ}{曜|よう}{日|び}です。',
           meaning: {
-            en: 'Today I study at the library.',
-            vi: 'Hôm nay tôi học ở thư viện.'
+            en: 'Midori Library is closed on Mondays.',
+            vi: 'Thư viện Midori nghỉ thứ hai.'
           }
         },
         {
@@ -1063,10 +1066,10 @@ export const n5Lesson4: Lesson = {
           }
         },
         {
-          ja: '{今|いま} {何|なん}{時|じ}ですか。3{時|じ}10{分|ぷん}です。',
+          ja: '{今日|きょう}は {火|か}{曜|よう}{日|び}です。{今|いま} 3{時|じ}10{分|ぷん}です。',
           meaning: {
-            en: 'What time is it now? It is 3:10.',
-            vi: 'Bây giờ mấy giờ? 3 giờ 10 phút.'
+            en: 'Today is Tuesday. It is 3:10 now.',
+            vi: 'Hôm nay là thứ ba. Bây giờ là 3 giờ 10 phút.'
           }
         }
       ],
@@ -1074,31 +1077,31 @@ export const n5Lesson4: Lesson = {
         {
           id: 'q1',
           question: {
-            en: 'Where does the speaker study today?',
-            vi: 'Hôm nay người nói học ở đâu?'
+            en: 'What day is the library closed?',
+            vi: 'Thư viện nghỉ thứ mấy?'
           },
-          ja: '{今日|きょう}は どこで {勉|べん}{強|きょう}しますか。',
+          ja: '{図|と}{書|しょ}{館|かん}の {休|やす}みは {何|なん}{曜|よう}{日|び}ですか。',
 
           choices: [
             {
               id: 'a',
-              label: { en: 'The library', vi: 'Thư viện' },
-              ja: '{図|と}{書|しょ}{館|かん}'
+              label: { en: 'Monday', vi: 'Thứ hai' },
+              ja: '{月|げつ}{曜|よう}{日|び}'
             },
             {
               id: 'b',
-              label: { en: 'The bank', vi: 'Ngân hàng' },
-              ja: '{銀|ぎん}{行|こう}'
+              label: { en: 'Tuesday', vi: 'Thứ ba' },
+              ja: '{火|か}{曜|よう}{日|び}'
             },
             {
               id: 'c',
-              label: { en: 'The post office', vi: 'Bưu điện' },
-              ja: '{郵|ゆう}{便|びん}{局|きょく}'
+              label: { en: 'Saturday', vi: 'Thứ bảy' },
+              ja: '{土|ど}{曜|よう}{日|び}'
             },
             {
               id: 'd',
-              label: { en: 'The art museum', vi: 'Bảo tàng mỹ thuật' },
-              ja: '{美|び}{術|じゅつ}{館|かん}'
+              label: { en: 'Sunday', vi: 'Chủ nhật' },
+              ja: '{日|にち}{曜|よう}{日|び}'
             }
           ],
           correctId: 'a'
@@ -1112,7 +1115,7 @@ export const n5Lesson4: Lesson = {
             {
               id: 'a',
               label: { en: '3:10', vi: '3 giờ 10 phút' },
-              ja: '3{時|じ}10{分|ふん}'
+              ja: '3{時|じ}10{分|ぷん}'
             },
             {
               id: 'b',
@@ -1139,6 +1142,10 @@ export const n5Lesson4: Lesson = {
     {
       kind: 'vocab',
       title: { en: 'Telephone & mail', vi: 'Điện thoại & thư tín' },
+      intro: {
+        en: 'Read a phone number digit by digit: 4 is よん, 7 なな, 9 きゅう, 0 ゼロ or れい. の stands for the hyphen: 871の 6813.',
+        vi: 'Số điện thoại đọc từng chữ số: 4 đọc よん, 7 đọc なな, 9 đọc きゅう, 0 đọc ゼロ hoặc れい. の thay cho dấu gạch nối: 871の 6813.'
+      },
       items: [
         {
           word: '{電|でん}{話|わ}',
@@ -1148,12 +1155,17 @@ export const n5Lesson4: Lesson = {
         {
           word: '{手|て}{紙|がみ}',
           partOfSpeech: 'noun',
-          meaning: { en: 'letter', vi: 'thư tín' }
+          meaning: { en: 'letter', vi: 'lá thư' }
         },
         {
           word: '{番|ばん}{号|ごう}',
           partOfSpeech: 'noun',
-          meaning: { en: 'number (sequence)', vi: 'số (thứ tự)' }
+          meaning: { en: 'number (phone, room...)', vi: 'số (điện thoại, phòng...)' }
+        },
+        {
+          word: '{電|でん}{話|わ}{番|ばん}{号|ごう}',
+          partOfSpeech: 'noun',
+          meaning: { en: 'phone number', vi: 'số điện thoại' }
         },
         {
           word: '{何|なん}{番|ばん}',
@@ -1212,31 +1224,22 @@ export const n5Lesson4: Lesson = {
           number: '110',
           ja: '{警|けい}{察|さつ}{署|しょ}',
 
-          meaning: { en: 'Police', vi: 'Cảnh sát' }
+          meaning: { en: 'Police (station)', vi: 'Đồn cảnh sát' }
         },
         {
           number: '119',
           ja: '{消|しょう}{防|ぼう}{署|しょ}',
 
-          meaning: { en: 'Fire department', vi: 'Cứu hỏa' }
+          meaning: {
+            en: 'Fire department (also for an ambulance)',
+            vi: 'Trạm cứu hỏa (gọi khi có cháy hoặc cần xe cấp cứu)'
+          }
         },
         {
           number: '117',
           ja: '{時|じ}{報|ほう}',
 
           meaning: { en: 'Time service', vi: 'Dịch vụ hỏi giờ' }
-        },
-        {
-          number: '177',
-          ja: '{天|てん}{気|き}{予|よ}{報|ほう}',
-
-          meaning: { en: 'Weather forecast service', vi: 'Dịch vụ dự báo thời tiết' }
-        },
-        {
-          number: '104',
-          ja: '{電|でん}{話|わ}{番|ばん}{号|ごう}{案|あん}{内|ない}',
-
-          meaning: { en: 'Directory assistance', vi: 'Tra cứu số điện thoại' }
         }
       ]
     },
@@ -1244,14 +1247,14 @@ export const n5Lesson4: Lesson = {
       kind: 'address',
       title: { en: 'How to write an address', vi: 'Cách viết địa chỉ' },
       intro: {
-        en: 'Japanese addresses run large to small. Prefecture, city, and ward are written consecutively without spaces; use line breaks between the postcode, street line, and building line.',
-        vi: 'Địa chỉ viết từ rộng đến hẹp. Tỉnh, thành phố, quận viết liền không cách. Xuống dòng giữa mã bưu điện, dòng phố, và dòng tòa nhà.'
+        en: 'Japanese addresses run large to small. Prefecture, city, and ward are written consecutively without spaces; use line breaks between the postcode, street line, and building line. 〒 marks the postcode, けん is a prefecture, し a city, く a ward, ちょう a neighborhood and ごう a room number. In a block number such as 1-23, the hyphen is read の: いちの にじゅうさん.',
+        vi: 'Địa chỉ viết từ rộng đến hẹp. Tỉnh, thành phố, quận viết liền không cách. Xuống dòng giữa mã bưu điện, dòng phố, và dòng tòa nhà. 〒 là ký hiệu mã bưu điện, けん là tỉnh, し là thành phố, く là quận, ちょう là khu phố, ごう là số phòng. Số nhà như 1-23 thì dấu gạch nối đọc là の: いちの にじゅうさん.'
       },
       sample: {
-        ja: '〒658-0063\n{兵|ひょう}{庫|ご}{県|けん}{神|こう}{戸|べ}{市|し}{中|ちゅう}{央|おう}{区|く}{三|み}{宮|や}1-23\nコウベハイツ405{号|ごう}'
+        ja: '〒650-0021\n{兵|ひょう}{庫|ご}{県|けん}{神|こう}{戸|べ}{市|し}{中|ちゅう}{央|おう}{区|く}{三|さんの}{宮|みや}{町|ちょう}1-23\nコウベハイツ405{号|ごう}'
       },
       parts: [
-        { label: { en: 'Postcode', vi: 'Mã bưu điện' }, ja: '〒658-0063' },
+        { label: { en: 'Postcode', vi: 'Mã bưu điện' }, ja: '〒650-0021' },
         {
           label: { en: 'Prefecture', vi: 'Tỉnh' },
           ja: '{兵|ひょう}{庫|ご}{県|けん}'
@@ -1266,7 +1269,7 @@ export const n5Lesson4: Lesson = {
         },
         {
           label: { en: 'District / block', vi: 'Khu phố' },
-          ja: '{三|み}{宮|や}1-23'
+          ja: '{三|さんの}{宮|みや}{町|ちょう}1-23'
         },
         { label: { en: 'Building name', vi: 'Tên tòa nhà' }, ja: 'コウベハイツ' },
         {
@@ -1307,8 +1310,8 @@ export const n5Lesson4: Lesson = {
       title: { en: 'Names in this lesson', vi: 'Tên riêng trong bài' },
       includeInQuiz: false,
       intro: {
-        en: 'Fictional businesses the textbook uses in its examples.',
-        vi: 'Cơ sở giả định mà giáo trình dùng trong ví dụ.'
+        en: 'Fictional places used in the examples.',
+        vi: 'Địa điểm giả định xuất hiện trong các ví dụ.'
       },
       items: [
         {
@@ -1317,25 +1320,10 @@ export const n5Lesson4: Lesson = {
           meaning: { en: 'Asuka (fictional restaurant)', vi: 'Asuka (nhà hàng giả định)' }
         },
         {
-          word: 'アップル{銀|ぎん}{行|こう}',
-          partOfSpeech: 'noun',
-
-          meaning: { en: 'Apple Bank (fictional)', vi: 'Ngân hàng Apple (giả định)' }
-        },
-        {
           word: 'みどり{図|と}{書|しょ}{館|かん}',
           partOfSpeech: 'noun',
 
           meaning: { en: 'Midori Library (fictional)', vi: 'Thư viện Midori (giả định)' }
-        },
-        {
-          word: 'やまと{美|び}{術|じゅつ}{館|かん}',
-          partOfSpeech: 'noun',
-
-          meaning: {
-            en: 'Yamato Art Museum (fictional)',
-            vi: 'Bảo tàng mỹ thuật Yamato (giả định)'
-          }
         }
       ]
     }

@@ -34,8 +34,8 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
           ja: 'この {水|みず}は {冷|つめ}たいです。'
         },
         {
-          prompt: { en: 'This problem is easy.', vi: 'Bài này dễ.' },
-          ja: 'この {問|もん}{題|だい}は {易|やさ}しいです。'
+          prompt: { en: 'This book is easy.', vi: 'Quyển sách này dễ.' },
+          ja: 'この {本|ほん}は {易|やさ}しいです。'
         },
         {
           prompt: { en: 'That bag is cheap.', vi: 'Cái túi kia rẻ.' },
@@ -219,7 +219,7 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
     {
       prompt: {
         en: 'Let me see... / Well... (while thinking of an answer)',
-        vi: 'Thế à. / Để tôi xem. (khi suy nghĩ câu trả lời)'
+        vi: 'Ừm... / Để tôi xem nào... (khi suy nghĩ câu trả lời)'
       },
       ja: 'そうですね。'
     },
@@ -242,7 +242,7 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
       ja: 'もう 9{時|じ}ですね。'
     },
     {
-      prompt: { en: 'I must be going now.', vi: 'Sắp đến lúc tôi phải xin phép rồi.' },
+      prompt: { en: 'I must be going now.', vi: 'Cũng đến lúc tôi phải xin phép về rồi ạ.' },
       ja: 'そろそろ {失|しつ}{礼|れい}します。'
     },
     {

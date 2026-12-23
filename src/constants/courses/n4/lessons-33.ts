@@ -608,7 +608,7 @@ export const n4Lesson33: Lesson = {
 
       examples: [
         {
-          ja: '「{立|たち}{入|い}{禁|きん}{止|し}」は {入|はい}るな という {意|い}{味|み}です。',
+          ja: '「{立|たち}{入|いり}{禁|きん}{止|し}」は {入|はい}るな という {意|い}{味|み}です。',
           meaning: {
             en: '"No entry" means do not enter.',
             vi: '"Tachiiri kinshi" nghĩa là cấm vào.'

@@ -29,22 +29,22 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'I throw away the trash every night. (plain)',
-            vi: 'Mỗi tối tôi vứt rác. (thân mật)'
+            en: 'I throw away old magazines. (plain)',
+            vi: 'Tôi vứt tạp chí cũ. (thân mật)'
           },
-          ja: '{毎|まい}{晩|ばん} ごみを {捨|す}てる。'
+          ja: '{古|ふる}い {雑|ざっ}{誌|し}を {捨|す}てる。'
         },
         {
           prompt: {
             en: 'The section chief drives to work every day. (plain)',
-            vi: 'Trưởng ban ngày nào cũng đi làm bằng ô tô. (thể thường)'
+            vi: 'Tổ trưởng ngày nào cũng đi làm bằng ô tô. (thân mật)'
           },
           ja: '{課|か}{長|ちょう}は {毎|まい}{日|にち} {車|くるま}で {会|かい}{社|しゃ}へ {行|い}く。'
         }
       ]
     },
     {
-      pattern: 'N / V-{こと|こと} が できます',
+      pattern: 'N が できます / V-ことが できます',
 
       items: [
         {
@@ -119,10 +119,10 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'I brush my teeth before going to bed.',
-            vi: 'Trước khi ngủ tôi đánh răng.'
+            en: 'I write in my diary before going to bed.',
+            vi: 'Trước khi ngủ tôi viết nhật ký.'
           },
-          ja: '{寝|ね}る {前|まえ}に、{歯|は}を {磨|みが}きます。'
+          ja: '{寝|ね}る {前|まえ}に、{日|にっ}{記|き}を {書|か}きます。'
         },
         {
           prompt: {
@@ -166,17 +166,14 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'I can hardly reserve a popular hotel.',
+            en: 'It is hard to book a famous hotel.',
             vi: 'Khó mà đặt được khách sạn nổi tiếng.'
           },
-          ja: '{人|にん}{気|き}の ホテルは なかなか {予|よ}{約|やく}することが できません。'
+          ja: '{有|ゆう}{名|めい}な ホテルは なかなか {予|よ}{約|やく}する ことが できません。'
         },
         {
-          prompt: {
-            en: 'I can hardly throw away old letters.',
-            vi: 'Khó mà vứt thư cũ.'
-          },
-          ja: '{古|ふる}い {手|て}{紙|がみ}は なかなか {捨|す}てることが できません。'
+          prompt: { en: 'I can hardly throw away old letters.', vi: 'Khó mà vứt thư cũ.' },
+          ja: '{古|ふる}い {手|て}{紙|がみ}は なかなか {捨|す}てる ことが できません。'
         },
         {
           prompt: {
@@ -202,11 +199,8 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
           ja: 'ぜひ {会|かい}{社|しゃ}へ {来|き}て ください。'
         },
         {
-          prompt: {
-            en: 'I would really like to go to Kyoto at least once.',
-            vi: 'Nhất định tôi muốn đi đến Kyoto một lần.'
-          },
-          ja: 'ぜひ {一|いち}{度|ど} {京|きょう}{都|と}へ {行|い}きたいです。'
+          prompt: { en: 'I would really like to go to Kyoto.', vi: 'Tôi rất muốn đi Kyoto.' },
+          ja: 'ぜひ {京|きょう}{都|と}へ {行|い}きたいです。'
         },
         {
           prompt: {
@@ -217,10 +211,10 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'I would really like to climb Mt. Fuji.',
-            vi: 'Nhất định tôi muốn leo núi Phú Sĩ.'
+            en: 'I would really like to see Mt. Fuji.',
+            vi: 'Tôi rất muốn ngắm núi Phú Sĩ.'
           },
-          ja: 'ぜひ {富|ふ}{士|じ}{山|さん}に {登|のぼ}りたいです。'
+          ja: 'ぜひ {富|ふ}{士|じ}{山|さん}を {見|み}たいです。'
         }
       ]
     }

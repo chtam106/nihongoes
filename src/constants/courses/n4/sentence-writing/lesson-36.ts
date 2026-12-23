@@ -52,7 +52,7 @@ export const n4Lesson36SentenceWriting: LessonSentenceWriting = {
             en: 'I read books so I can talk about space.',
             vi: 'Tôi đọc sách để nói được về vũ trụ.'
           },
-          ja: '{宇|う}{宙|ちゅう}の {話|はな}が できる ように {本|ほん}を {読|よ}みます。'
+          ja: '{宇|う}{宙|ちゅう}の {話|はなし}が できる ように {本|ほん}を {読|よ}みます。'
         },
         {
           prompt: {
@@ -165,7 +165,7 @@ export const n4Lesson36SentenceWriting: LessonSentenceWriting = {
             en: 'I am free today, so let us go see a movie or something.',
             vi: 'Hôm nay rảnh nên đi xem phim đi.'
           },
-          ja: '{今|きょ}{日|う}は {暇|ひま}だから、{映|えい}{画|が}でも {見|み}に {行|い}こう。'
+          ja: '{今日|きょう}は {暇|ひま}だから、{映|えい}{画|が}でも {見|み}に {行|い}こう。'
         },
         {
           prompt: {
@@ -218,7 +218,7 @@ export const n4Lesson36SentenceWriting: LessonSentenceWriting = {
         en: 'Guest, are you doing something special today?',
         vi: 'Quý khách hôm nay có làm điều gì đặc biệt không?'
       },
-      ja: 'お{客|きゃく}{様|さま}、{今|きょ}{日|う}は {特|とく}{別|べつ}な ことを していらっしゃいますか。'
+      ja: 'お{客|きゃく}{様|さま}、{今日|きょう}は {特|とく}{別|べつ}な ことを していらっしゃいますか。'
     },
     {
       prompt: {

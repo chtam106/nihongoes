@@ -28,7 +28,6 @@ import {
   type ReviewCard,
   type ReviewStore
 } from '@/constants/flashcards/srs.ts';
-import { grammarPointKey } from '@/constants/flashcards/collections.ts';
 
 const TODAY = 20_000;
 
@@ -835,14 +834,14 @@ describe('packPools', () => {
 });
 
 describe('newGrammarSiblings', () => {
-  const idsByPoint = new Map([
-    ['grammar:12:1', ['grammar:12:1', 'grammar:12:1:1', 'grammar:12:1:2']],
-    ['grammar:12:2', ['grammar:12:2', 'grammar:12:2:1']]
-  ]);
+  const idsByPoint = [
+    ['grammar:12:1', 'grammar:12:1:1', 'grammar:12:1:2'],
+    ['grammar:12:2', 'grammar:12:2:1']
+  ];
 
   it('adds the other cards of a point on the list, not those of other points', () => {
     const store = addToReview(EMPTY_REVIEW_STORE, 'grammar:12:1', TODAY);
-    const { add, known } = newGrammarSiblings(store, idsByPoint, new Set(), grammarPointKey, TODAY);
+    const { add, known } = newGrammarSiblings(store, idsByPoint, new Set(), TODAY);
 
     expect(add).toEqual([
       { id: 'grammar:12:1:1', due: TODAY },
@@ -855,7 +854,7 @@ describe('newGrammarSiblings', () => {
     const store = addToReview(EMPTY_REVIEW_STORE, 'grammar:12:1:1', TODAY);
     const known = new Set(['grammar:12:1', 'grammar:12:1:1', 'grammar:12:1:2']);
 
-    expect(newGrammarSiblings(store, idsByPoint, known, grammarPointKey, TODAY).add).toEqual([]);
+    expect(newGrammarSiblings(store, idsByPoint, known, TODAY).add).toEqual([]);
   });
 
   it('makes a new card due today, even when the point card is due later', () => {
@@ -866,9 +865,9 @@ describe('newGrammarSiblings', () => {
       }
     };
 
-    expect(
-      newGrammarSiblings(store, idsByPoint, new Set(['grammar:12:2']), grammarPointKey, TODAY).add
-    ).toEqual([{ id: 'grammar:12:2:1', due: TODAY }]);
+    expect(newGrammarSiblings(store, idsByPoint, new Set(['grammar:12:2']), TODAY).add).toEqual([
+      { id: 'grammar:12:2:1', due: TODAY }
+    ]);
   });
 
   it('never dates a new card before today', () => {
@@ -877,7 +876,7 @@ describe('newGrammarSiblings', () => {
       cards: { 'grammar:12:2': card({ due: TODAY - 3, interval: 3 }) }
     };
 
-    expect(newGrammarSiblings(store, idsByPoint, new Set(), grammarPointKey, TODAY).add).toEqual([
+    expect(newGrammarSiblings(store, idsByPoint, new Set(), TODAY).add).toEqual([
       { id: 'grammar:12:2:1', due: TODAY }
     ]);
   });

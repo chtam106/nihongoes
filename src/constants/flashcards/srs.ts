@@ -1,3 +1,4 @@
+import { MAX_CARD_ID_LENGTH } from '@/constants/flashcards/collections.ts';
 import { storageKey } from '@/constants/site.ts';
 
 /**
@@ -409,8 +410,6 @@ export function dueCardIds(store: ReviewStore, today: number): string[] {
     .map(([id]) => id);
 }
 
-const MAX_CARD_ID_LENGTH = 48;
-
 function isWholeNumber(value: unknown, min: number): value is number {
   return typeof value === 'number' && Number.isInteger(value) && value >= min;
 }
@@ -739,21 +738,19 @@ export const GRAMMAR_CARDS_KNOWN_KEY = storageKey('GRAMMAR_CARDS_KNOWN');
  */
 export function newGrammarSiblings(
   store: ReviewStore,
-  idsByPoint: ReadonlyMap<string, readonly string[]>,
+  idsByPoint: readonly (readonly string[])[],
   known: ReadonlySet<string>,
-  pointOf: (cardId: string) => string | null,
   today: number
 ): { add: { id: string; due: number }[]; known: string[] } {
-  const points = new Set(
-    Object.keys(store.cards)
-      .map(pointOf)
-      .filter((point) => point !== null)
-  );
   const add: { id: string; due: number }[] = [];
   const nextKnown = new Set(known);
 
-  for (const point of points) {
-    for (const id of idsByPoint.get(point) ?? []) {
+  for (const ids of idsByPoint) {
+    if (!ids.some((id) => id in store.cards)) {
+      continue;
+    }
+
+    for (const id of ids) {
       if (!(id in store.cards) && !known.has(id)) {
         add.push({ id, due: today });
       }

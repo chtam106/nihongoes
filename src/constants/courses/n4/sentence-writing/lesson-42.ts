@@ -157,7 +157,7 @@ export const n4Lesson42SentenceWriting: LessonSentenceWriting = {
             en: 'This job will take at least three days.',
             vi: 'Công việc này ít nhất cũng mất ba ngày.'
           },
-          ja: 'この {仕|し}{事|ごと}は {少|すく}なくとも 3{日|みっか}は かかります。'
+          ja: 'この {仕|し}{事|ごと}は {少|すく}なくとも {3日|みっか}は かかります。'
         },
         {
           prompt: {

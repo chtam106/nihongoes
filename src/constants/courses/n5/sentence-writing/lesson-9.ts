@@ -207,10 +207,10 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Are you going to the party? ...No, I am not. ...Why not?',
-            vi: 'Anh có đi dự tiệc không? ...Không, tôi không đi. ...Sao vậy?'
+            en: 'Are you going to karaoke? ...No, I am not. ...Why not?',
+            vi: 'Anh có đi karaoke không? ...Không, tôi không đi. ...Sao vậy?'
           },
-          ja: 'パーティーに {行|い}きますか。……いいえ、{行|い}きません。……どうしてですか。'
+          ja: 'カラオケへ {行|い}きますか。……いいえ、{行|い}きません。……どうしてですか。'
         },
         {
           prompt: {
@@ -221,17 +221,17 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Why were you absent from school yesterday? ...Because I had something to take care of.',
-            vi: 'Sao hôm qua anh nghỉ học? ...Vì tôi có việc bận.'
+            en: 'Why did you not come to school yesterday? ...Because I had something to take care of.',
+            vi: 'Sao hôm qua anh không đến trường? ...Vì tôi có việc bận.'
           },
-          ja: 'どうして きのう {学|がっ}{校|こう}を {休|やす}みましたか。……{用|よう}{事|じ}が ありましたから。'
+          ja: 'どうして きのう {学|がっ}{校|こう}へ {来|き}ませんでしたか。……{用|よう}{事|じ}が ありましたから。'
         },
         {
           prompt: {
             en: 'Why are you busy every day? ...Because I have a part-time job at night.',
             vi: 'Sao ngày nào anh cũng bận? ...Vì buổi tối tôi đi làm thêm.'
           },
-          ja: 'どうして {毎|まい}{日|にち} {忙|いそが}しいですか。……{夜|よる} アルバイトが ありますから。'
+          ja: 'どうして {毎|まい}{日|にち} {忙|いそが}しいですか。……{晩|ばん} アルバイトが ありますから。'
         }
       ]
     }
@@ -248,7 +248,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
     {
       prompt: {
         en: 'I am sorry, but... / What a pity.',
-        vi: 'Tôi xin lỗi, nhưng... / Đáng tiếc là...'
+        vi: 'Tiếc quá, nhưng... / Rất tiếc là...'
       },
       ja: '{残|ざん}{念|ねん}ですが。'
     },
@@ -257,7 +257,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
       ja: 'ああ。'
     },
     {
-      prompt: { en: 'Would you like to join me?', vi: 'Anh/Chị cùng với tôi không?' },
+      prompt: { en: 'Would you like to join me?', vi: 'Anh/Chị đi cùng tôi nhé?' },
       ja: 'いっしょに いかがですか。'
     },
     {

@@ -49,10 +49,10 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'I arrive at the university, go into the classroom, and attend class.',
-            vi: 'Tôi đến trường, vào lớp rồi học.'
+            en: 'I go to the university, study Japanese, and go home.',
+            vi: 'Tôi đến trường đại học, học tiếng Nhật rồi về nhà.'
           },
-          ja: '{大|だい}{学|がく}に {着|つ}いて、{教|きょう}{室|しつ}に {入|はい}って、{授|じゅ}{業|ぎょう}を {受|う}けます。'
+          ja: '{大|だい}{学|がく}へ {行|い}って、{日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}して、うちへ {帰|かえ}ります。'
         }
       ]
     },
@@ -178,8 +178,8 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
           ja: '{田|た}{中|なか}さんは {足|あし}が {長|なが}いです。'
         },
         {
-          prompt: { en: 'Maria has a round face.', vi: 'Maria mặt tròn.' },
-          ja: 'マリアさんは {顔|かお}が {丸|まる}いです。'
+          prompt: { en: 'Maria has a small face.', vi: 'Maria mặt nhỏ.' },
+          ja: 'マリアさんは {顔|かお}が {小|ちい}さいです。'
         }
       ]
     },

@@ -43,7 +43,7 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
       ]
     },
     {
-      pattern: 'V-た {こと|こと}が あります',
+      pattern: 'V-た ことが あります',
 
       items: [
         {
