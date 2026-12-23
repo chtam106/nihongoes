@@ -27,13 +27,19 @@ function isSavedPage(value: string | null): value is string {
 function readLastPage() {
   try {
     const value = localStorage.getItem(LAST_PAGE_KEY);
-    return isSavedPage(value) ? value : null;
+    // Older builds could save the home page itself.
+    return isSavedPage(value) && barePath(value) !== routes.home ? value : null;
   } catch {
     return null;
   }
 }
 
+/** The home page is where the row shows, so it is never saved: the page saved before it stays. */
 function saveLastPage() {
+  if (barePath(currentPage()) === routes.home) {
+    return;
+  }
+
   try {
     localStorage.setItem(LAST_PAGE_KEY, currentPage());
   } catch {

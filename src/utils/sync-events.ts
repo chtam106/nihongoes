@@ -3,11 +3,12 @@ import { isSyncedSettingKey } from '@/utils/synced-settings.ts';
 
 /**
  * Tells the account sync that a key it carries changed in this browser (the collections, the review
- * list or a synced setting), so it can save the change to the account a few seconds later.
+ * list, the mock test results or a synced setting), so it can save the change to the account a few seconds later.
  */
 const SYNCED_DATA_KEYS = new Set<string>([
   storageKey('FLASHCARD_COLLECTIONS'),
-  storageKey('FLASHCARD_REVIEWS')
+  storageKey('FLASHCARD_REVIEWS'),
+  storageKey('MOCK_TEST_RESULTS')
 ]);
 
 type Listener = (key: string) => void;

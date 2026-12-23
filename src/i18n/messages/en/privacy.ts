@@ -9,7 +9,7 @@ export const privacy = {
   },
   file: {
     title: 'What is stored',
-    body: 'Your account holds the collections you create, any edits you make to the built-in collections, your review progress (when each card is next due) and your settings, such as furigana, reading speed and the flashcard front side. It does not hold your Google password.'
+    body: 'Your account holds the collections you create, any edits you make to the built-in collections, your review progress (when each card is next due), your last mock test results, and your settings, such as furigana, reading speed and the flashcard front side. It does not hold your Google password.'
   },
   use: {
     title: 'How we use it',
@@ -25,7 +25,7 @@ export const privacy = {
   },
   delete: {
     title: 'Sign out and delete',
-    body: 'Choose Sign out in the account menu at the top of the page to stop syncing in that browser; the data stays in your account. To delete your account and everything stored with it, email the address below from the address you sign in with. To remove the site from your Google account, open https://myaccount.google.com/permissions, select nihongoes, and remove access.'
+    body: 'Choose Sign out in the account menu at the top of the page to stop syncing and remove the account data from that browser; the data stays in your account. To delete your account and everything stored with it, email the address below from the address you sign in with. To remove the site from your Google account, open https://myaccount.google.com/permissions, select nihongoes, and remove access.'
   },
   other: {
     title: 'Data that stays in your browser',

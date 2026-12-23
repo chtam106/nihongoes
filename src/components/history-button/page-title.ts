@@ -5,6 +5,12 @@ import {
   REVIEW_KIND_TITLE_KEYS
 } from '@/constants/flashcards/review-kinds.ts';
 import { KANJI_TRACK_META } from '@/constants/kanji/track-meta.ts';
+import {
+  LISTENING_IDS,
+  isListeningLevel,
+  listeningLevelName
+} from '@/constants/listening/paths.ts';
+import { MOCK_TEST_IDS, isMockLevel } from '@/constants/mock-tests/paths.ts';
 import type { TranslateFn } from '@/i18n/language-context.ts';
 import type { Locale } from '@/types/i18n.ts';
 
@@ -172,6 +178,38 @@ function practiceLabels(segments: string[], t: TranslateFn): string[] {
   return [t('nav.pages.practice')];
 }
 
+/** `/listening/n5/my-day` -> `Luyện nghe / JLPT N5 / 2`, like the breadcrumb of that page. */
+function listeningLabels(segments: string[], t: TranslateFn): string[] {
+  const [, level, id] = segments;
+  const labels = [t('listening.hubTitle')];
+
+  if (level && id && isListeningLevel(level)) {
+    const position = LISTENING_IDS[level].indexOf(id);
+
+    if (position >= 0) {
+      labels.push(listeningLevelName(level), String(position + 1));
+    }
+  }
+
+  return labels;
+}
+
+/** `/mock-test/n5/test-1` -> `Thi thử JLPT / N5 / 1`. */
+function mockTestLabels(segments: string[], t: TranslateFn): string[] {
+  const [, level, id] = segments;
+  const labels = [t('mockTest.hubTitle')];
+
+  if (level && id && isMockLevel(level)) {
+    const position = MOCK_TEST_IDS[level].indexOf(id);
+
+    if (position >= 0) {
+      labels.push(level.toUpperCase(), String(position + 1));
+    }
+  }
+
+  return labels;
+}
+
 function flashcardLabels(segments: string[], t: TranslateFn, locale: Locale): string[] {
   const [, page] = segments;
   const collection = page ? collectionLabel(page, t, locale) : undefined;
@@ -199,6 +237,10 @@ export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale):
     labels = alphabetLabels(segments, t);
   } else if (first === 'practice') {
     labels = practiceLabels(segments, t);
+  } else if (first === 'listening') {
+    labels = listeningLabels(segments, t);
+  } else if (first === 'mock-test') {
+    labels = mockTestLabels(segments, t);
   } else if (first === 'flashcards') {
     labels = flashcardLabels(segments, t, locale);
   } else if (first === 'vocabulary') {

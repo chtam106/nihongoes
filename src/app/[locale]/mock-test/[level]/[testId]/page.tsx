@@ -31,7 +31,7 @@ export default async function Page({ params }: PageProps<{ level: string; testId
 
   return (
     <ClientOnly>
-      <MockTestPage test={test} rule={mockScoreRuleOf(level)} />
+      <MockTestPage test={test} path={mockTestPath(level, testId)} rule={mockScoreRuleOf(level)} />
     </ClientOnly>
   );
 }

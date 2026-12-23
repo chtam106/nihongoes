@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { SITEMAP_PATHS, routes } from '@/constants/routes.ts';
 import { viMessages } from '@/i18n/messages/vi/index.ts';
 import type { TranslationParams } from '@/types/i18n.ts';
 import { barePath, pageTitleFromPath } from './page-title.ts';
@@ -39,6 +40,20 @@ describe('pageTitleFromPath', () => {
     expect(title('/flashcards/clip-collection')).toBe('Flashcards');
     expect(title('/vi/alphabet/exercise/romaji')).toBe('Bảng chữ cái / Luyện tập / Điền romaji');
     expect(title('/vi')).toBe('Trang chủ');
+  });
+
+  it('names listening exercises and mock tests', () => {
+    expect(title('/vi/listening')).toBe('Luyện nghe');
+    expect(title('/vi/listening/n5/my-day')).toBe('Luyện nghe / JLPT N5 / 2');
+    expect(title('/mock-test#jlpt-n5')).toBe('Thi thử JLPT');
+    expect(title('/vi/mock-test/n5/test-1')).toBe('Thi thử JLPT / N5 / 1');
+  });
+
+  it('never titles another page as the home page', () => {
+    const wrong = SITEMAP_PATHS.filter(
+      (path) => path !== routes.home && title(path) === title(routes.home)
+    );
+    expect(wrong).toEqual([]);
   });
 });
 
