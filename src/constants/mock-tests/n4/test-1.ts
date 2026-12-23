@@ -288,17 +288,17 @@ export const n4MockTest1: MockTest = {
             },
             {
               id: 'v4-3',
-              prompt: '[[たなかさんは 先生に しかられました。]]',
+              prompt: '[[おとうとは 母に しかられました。]]',
               choices: [
-                '先生は たなかさんに 「じょうずですね」と 言いました。',
-                '先生は たなかさんに 「だめですよ」と 言いました。',
-                'たなかさんは 先生に 「だめですよ」と 言いました。',
-                'たなかさんは 先生に 「ありがとう」と 言いました。'
+                '母は おとうとに 「よく できたね」と 言いました。',
+                '母は おとうとに 「そんな ことを しては いけません」と 言いました。',
+                'おとうとは 母に 「そんな ことを しては いけません」と 言いました。',
+                'おとうとは 母に 「てつだって ください」と 言いました。'
               ],
               answer: 1,
               explanation: {
-                en: '叱られました is passive: the teacher is the one who scolded Tanaka.',
-                vi: '叱られました là thể bị động: người mắng là giáo viên, người bị mắng là Tanaka.'
+                en: '母に しかられました is passive: the mother scolded the brother, so she is the one who says it was wrong.',
+                vi: '母に しかられました là thể bị động: em trai bị mẹ mắng, tức là mẹ nói với em rằng không được làm như thế.'
               }
             },
             {
@@ -405,23 +405,23 @@ export const n4MockTest1: MockTest = {
           questions: [
             {
               id: 'g1-1',
-              prompt: '日本へ 来てから、毎日 日本語で 話す（　　） して います。',
-              choices: ['までに', 'ように', 'ために', 'そうに'],
+              prompt: 'さいふに １００円（　　） ないので、何も 買えません。',
+              choices: ['だけ', 'しか', 'でも', 'まで'],
               answer: 1,
               explanation: {
-                en: 'V-る ように して います: to make a habit of doing something.',
-                vi: 'V-る ように して います: cố gắng giữ thói quen làm việc gì.'
+                en: 'しか with a negative means "only": there is no more than 100 yen. だけ also means "only" but goes with an affirmative: １００円だけ あります.',
+                vi: 'しか đi với thể phủ định, nghĩa là "chỉ có": trong ví chỉ có 100 yên. だけ cũng là "chỉ" nhưng đi với câu khẳng định: １００円だけ あります.'
               }
             },
             {
               id: 'g1-2',
               prompt:
-                '雨が {降|ふ}って いる（　　）、{兄|あに}は かさを {持|も}たないで 出かけました。',
-              choices: ['ので', 'のに', 'から', 'なら'],
+                'あした 雨が （　　）、{試|し}{合|あい}は あります。かさを {持|も}って 来て ください。',
+              choices: ['{降|ふ}ると', '{降|ふ}っても', '{降|ふ}って', '{降|ふ}りながら'],
               answer: 1,
               explanation: {
-                en: 'のに joins two facts that clash: it is raining, yet he took no umbrella. ので and から give a reason.',
-                vi: 'のに nối hai việc trái với lẽ thường: trời mưa mà lại không mang ô. ので và から chỉ lý do.'
+                en: 'V-ても means "even if": the match goes ahead even if it rains. と says what always follows, which does not fit here.',
+                vi: 'V-ても nghĩa là "dù ... thì vẫn": dù mưa thì trận đấu vẫn diễn ra. と nói kết quả luôn xảy ra theo sau nên không hợp.'
               }
             },
             {
@@ -436,12 +436,12 @@ export const n4MockTest1: MockTest = {
             },
             {
               id: 'g1-4',
-              prompt: '母は {妹|いもうと}に {妹|いもうと}の {部|へ}{屋|や}の そうじを（　　）。',
-              choices: ['させました', 'しられました', 'できました', 'されました'],
+              prompt: '母は {弟|おとうと}に {庭|にわ}の そうじを（　　）。',
+              choices: ['させました', 'しられました', 'できました', 'もらいました'],
               answer: 0,
               explanation: {
-                en: 'The causative of します is させます: the mother made my sister clean her room.',
-                vi: 'Thể sai khiến của します là させます: mẹ bắt em gái dọn phòng của em.'
+                en: 'The causative of します is させます: the mother made my younger brother clean the garden.',
+                vi: 'Thể sai khiến của します là させます: mẹ bắt em trai dọn vườn.'
               }
             },
             {
@@ -825,12 +825,12 @@ export const n4MockTest1: MockTest = {
             {
               id: 'g6-1',
               prompt:
-                'タンさんは会社員です。月曜日から金曜日まで１８時まで{働|はたら}いています。木曜日の夜と土曜日は{用|よう}{事|じ}があります。タンさんが行ける教室はどれですか。',
+                'タンさんは会社員です。月曜日から金曜日まで１８時半まで{働|はたら}いています。木曜日の夜と土曜日は{用|よう}{事|じ}があります。タンさんが行ける教室はどれですか。',
               choices: ['料理', '{水|すい}{泳|えい}', '花', 'ギター'],
               answer: 3,
               explanation: {
-                en: 'Cooking is on Saturday, swimming on Thursday evening, and flowers start at 18:00 while Tan is still at work. Guitar is on Friday at 19:00.',
-                vi: 'Lớp nấu ăn vào thứ Bảy, bơi vào tối thứ Năm, lớp hoa bắt đầu lúc 18 giờ khi Tan vừa mới hết giờ làm. Lớp guitar vào thứ Sáu lúc 19 giờ.'
+                en: 'Cooking is on Saturday, swimming on Thursday evening, and flowers start at 18:00, before Tan finishes work at 18:30. Guitar is on Friday at 19:00.',
+                vi: 'Lớp nấu ăn vào thứ Bảy, bơi vào tối thứ Năm, lớp hoa bắt đầu lúc 18 giờ, trong khi 18 giờ 30 Tan mới hết giờ làm. Lớp guitar vào thứ Sáu lúc 19 giờ.'
               }
             },
             {
@@ -919,11 +919,11 @@ export const n4MockTest1: MockTest = {
                 },
                 {
                   speakerId: 'f',
-                  ja: 'あしたはみんなで{山|やま}に{登|のぼ}ります。{山|やま}の{上|うえ}には{店|みせ}がありませんから、{飲|の}み{物|もの}を{忘|わす}れないでください。お{弁|べん}{当|とう}は{学|がっ}{校|こう}で{用|よう}{意|い}します。'
+                  ja: 'あしたはみんなで{山|やま}に{登|のぼ}ります。{山|やま}の{上|うえ}には{店|みせ}がありませんから、{飲|の}み{物|もの}を{忘|わす}れないでください。お{弁|べん}{当|とう}は{学|がっ}{校|こう}で{用|よう}{意|い}しますから、{持|も}ってこなくてもいいです。'
                 },
                 {
                   speakerId: 'f',
-                  ja: '{天|てん}{気|き}はいいそうですから、かさはいりません。でも、{山|やま}の{上|うえ}は{寒|さむ}いので、コートを{持|も}ってきてください。'
+                  ja: '{天|てん}{気|き}{予|よ}{報|ほう}では、あしたは{晴|は}れるそうですから、かさはいりません。でも、{山|やま}の{上|うえ}は{町|まち}より{寒|さむ}いので、コートを{持|も}ってきてください。{朝|あさ}は８{時|じ}に{学|がっ}{校|こう}の{前|まえ}に{集|あつ}まってください。'
                 }
               ],
               scriptQuestion: '{学|がく}{生|せい}は、あした{何|なに}を{持|も}っていきますか。',
@@ -961,12 +961,19 @@ export const n4MockTest1: MockTest = {
                 },
                 {
                   speakerId: 'f',
-                  ja: 'そうだね。{子|こ}どもも{来|く}るから、ジュースもだそうか。'
+                  ja: 'そうだね。{子|こ}どもも{来|く}るから、ジュースも{出|だ}そうか。'
                 },
-                { speakerId: 'm', ja: 'うん。{果|くだ}{物|もの}はどうする？' },
+                {
+                  speakerId: 'm',
+                  ja: 'うん。ジュースは{冷|れい}{蔵|ぞう}{庫|こ}に{入|はい}っているよ。{果|くだ}{物|もの}はどうする？'
+                },
                 {
                   speakerId: 'f',
-                  ja: 'それは{食|しょく}{事|じ}のあとで{出|だ}すつもり。'
+                  ja: 'それは{食|しょく}{事|じ}のあとで{出|だ}すつもり。ケーキもあるから、いっしょに{出|だ}そう。'
+                },
+                {
+                  speakerId: 'm',
+                  ja: 'わかった。じゃあ、{先|さき}に{飲|の}み{物|もの}だけ{出|だ}そう。'
                 }
               ],
               scriptQuestion:
@@ -1003,24 +1010,31 @@ export const n4MockTest1: MockTest = {
                   speakerId: 'f',
                   ja: 'でも、{駅|えき}でお{弁|べん}{当|とう}を{買|か}いたいし、{道|みち}が{込|こ}むかもしれないよ。'
                 },
+                { speakerId: 'm', ja: 'そうか。じゃあ、もう{少|すこ}し{早|はや}く{出|で}よう。' },
+                { speakerId: 'f', ja: '３０{分|ぷん}{早|はや}く{出|で}たほうがいいかな。' },
                 {
                   speakerId: 'm',
-                  ja: 'そうか。じゃあ、２０{分|ぷん}{早|はや}く{出|で}よう。'
+                  ja: 'そんなに{早|はや}くなくてもいいよ。２０{分|ぷん}{早|はや}ければ、だいじょうぶ。'
                 },
-                { speakerId: 'f', ja: 'うん、そうしよう。' }
+                { speakerId: 'f', ja: 'そうだね。じゃあ、そうしよう。' }
               ],
               scriptQuestion: '{二人|ふたり}は、あした{何|なん}{時|じ}に{家|いえ}を{出|で}ますか。',
-              choices: ['６{時|じ}{半|はん}', '７{時|じ}', '７{時|じ}２０{分|ぷん}', '８{時|じ}'],
+              choices: [
+                '６{時|じ}５０{分|ぷん}',
+                '７{時|じ}',
+                '７{時|じ}２０{分|ぷん}',
+                '８{時|じ}'
+              ],
               choicePictures: [
-                { kind: 'clock', hour: 6, minute: 30 },
+                { kind: 'clock', hour: 6, minute: 50 },
                 { kind: 'clock', hour: 7, minute: 0 },
                 { kind: 'clock', hour: 7, minute: 20 },
                 { kind: 'clock', hour: 8, minute: 0 }
               ],
               answer: 1,
               explanation: {
-                en: 'The first idea was 7:20, but they decide to leave 20 minutes earlier: 7:00. The train is at 8:00.',
-                vi: 'Lúc đầu định đi lúc 7 giờ 20, sau đó quyết định đi sớm hơn 20 phút: 7 giờ. 8 giờ là giờ tàu chạy.'
+                en: 'The first idea was 7:20. Leaving 30 minutes earlier (6:50) is too early, so they leave 20 minutes earlier: 7:00. The train is at 8:00.',
+                vi: 'Lúc đầu định đi lúc 7 giờ 20. Đi sớm hơn 30 phút (6 giờ 50) thì không cần, nên hai người đi sớm hơn 20 phút: 7 giờ. 8 giờ là giờ tàu chạy.'
               }
             },
             {
@@ -1033,30 +1047,35 @@ export const n4MockTest1: MockTest = {
                   speakerId: 'f',
                   ja: 'すみません、この{手|て}{紙|がみ}を{郵|ゆう}{便|びん}{局|きょく}で{出|だ}してきてもらえますか。'
                 },
-                {
-                  speakerId: 'm',
-                  ja: 'はい。{切|きっ}{手|て}も{買|か}いましょうか。'
-                },
+                { speakerId: 'm', ja: 'はい。{切|きっ}{手|て}も{買|か}いましょうか。' },
                 {
                   speakerId: 'f',
                   ja: 'いいえ、{切|きっ}{手|て}はもうはってあります。あ、{出|だ}す{前|まえ}に、{住|じゅう}{所|しょ}が{正|ただ}しいかどうか、{見|み}てください。'
                 },
                 {
                   speakerId: 'm',
-                  ja: 'わかりました。{見|み}てから、{郵|ゆう}{便|びん}{局|きょく}へ{行|い}ってきます。'
+                  ja: 'わかりました。{会|かい}{議|ぎ}で{使|つか}うコピーは、どうしましょうか。'
+                },
+                {
+                  speakerId: 'f',
+                  ja: 'それは{田|た}{中|なか}さんがしてくれましたから、だいじょうぶです。'
+                },
+                {
+                  speakerId: 'm',
+                  ja: 'そうですか。じゃあ、{住|じゅう}{所|しょ}を{見|み}てから、{郵|ゆう}{便|びん}{局|きょく}へ{行|い}ってきます。'
                 }
               ],
               scriptQuestion: '{男|おとこ}の{人|ひと}は、このあとまず{何|なに}をしますか。',
               choices: [
-                'てがみを {書|か}く',
+                'コピーを する',
                 'きってを {買|か}う',
                 'ゆうびんきょくへ {行|い}く',
                 'じゅうしょを {見|み}る'
               ],
               answer: 3,
               explanation: {
-                en: 'The stamps are already on. He checks the address first and only then goes to the post office.',
-                vi: 'Tem đã dán rồi. Người nam xem lại địa chỉ trước, sau đó mới ra bưu điện.'
+                en: 'The stamps are already on, and Tanaka has made the copies. He checks the address first and only then goes to the post office.',
+                vi: 'Tem đã dán rồi, còn bản sao thì Tanaka đã làm. Người nam xem lại địa chỉ trước, sau đó mới ra bưu điện.'
               }
             },
             {
@@ -1072,13 +1091,21 @@ export const n4MockTest1: MockTest = {
                 { speakerId: 'f', ja: '{昼|ひる}は{飲|の}まなくてもいいですか。' },
                 {
                   speakerId: 'm',
-                  ja: 'ええ。{赤|あか}い{薬|くすり}は、{熱|ねつ}が{高|たか}いときだけ{飲|の}んでください。'
+                  ja: 'ええ、{昼|ひる}はいりません。{赤|あか}い{薬|くすり}は、{熱|ねつ}が{高|たか}いときだけ{飲|の}んでください。'
                 },
                 {
                   speakerId: 'f',
                   ja: '{今|いま}は{熱|ねつ}がありませんから、{赤|あか}いのは{飲|の}まなくてもいいですね。'
                 },
-                { speakerId: 'm', ja: 'はい、そうです。' }
+                {
+                  speakerId: 'm',
+                  ja: 'はい、そうです。{白|しろ}い{薬|くすり}は、{元|げん}{気|き}になっても、{全|ぜん}{部|ぶ}なくなるまで{飲|の}んでください。'
+                },
+                { speakerId: 'f', ja: 'わかりました。お{酒|さけ}は{飲|の}んでもいいですか。' },
+                {
+                  speakerId: 'm',
+                  ja: 'いいえ、{薬|くすり}を{飲|の}んでいるあいだは、やめてください。'
+                }
               ],
               scriptQuestion:
                 '{女|おんな}の{人|ひと}は、きょうから{薬|くすり}をどのように{飲|の}みますか。',
@@ -1108,12 +1135,19 @@ export const n4MockTest1: MockTest = {
                   speakerId: 'f',
                   ja: 'ありがとう。でも、ケーキはリーさんが{作|つく}ってくれるの。{飲|の}み{物|もの}も、もう{買|か}ってあるし。'
                 },
-                { speakerId: 'm', ja: 'じゃあ、{果|くだ}{物|もの}は？' },
+                {
+                  speakerId: 'm',
+                  ja: 'じゃあ、{果|くだ}{物|もの}は？{駅|えき}の{前|まえ}の{店|みせ}で{安|やす}く{売|う}っていたよ。'
+                },
                 {
                   speakerId: 'f',
-                  ja: '{果|くだ}{物|もの}もだいじょうぶ。それより、お{皿|さら}が{足|た}りないんだ。{持|も}ってきてもらえる？'
+                  ja: '{果|くだ}{物|もの}は{田|た}{中|なか}さんが{持|も}ってきてくれるから、だいじょうぶ。それより、お{皿|さら}が{足|た}りないんだ。{持|も}ってきてもらえる？'
                 },
-                { speakerId: 'm', ja: 'わかった。うちにあるのを{持|も}っていくよ。' }
+                {
+                  speakerId: 'm',
+                  ja: 'わかった。うちにあるのを{持|も}っていくよ。なんまいぐらいいる？'
+                },
+                { speakerId: 'f', ja: '１０まいあれば、だいじょうぶ。' }
               ],
               scriptQuestion:
                 '{男|おとこ}の{学|がく}{生|せい}は、パーティーに{何|なに}を{持|も}っていきますか。',
@@ -1138,11 +1172,11 @@ export const n4MockTest1: MockTest = {
                 },
                 {
                   speakerId: 'm',
-                  ja: 'きょうの{授|じゅ}{業|ぎょう}はこれで{終|お}わりです。{漢|かん}{字|じ}のテストは{水|すい}{曜|よう}{日|び}にします。{作|さく}{文|ぶん}は{来|らい}{週|しゅう}、{教|きょう}{室|しつ}で{書|か}きますから、うちで{書|か}いてこなくてもいいです。'
+                  ja: 'きょうの{授|じゅ}{業|ぎょう}はこれで{終|お}わりです。{漢|かん}{字|じ}のテストは{月|げつ}{曜|よう}{日|び}の{予|よ}{定|てい}でしたが、{水|すい}{曜|よう}{日|び}にします。{作|さく}{文|ぶん}は{来|らい}{週|しゅう}、{教|きょう}{室|しつ}で{書|か}きますから、うちで{書|か}いてこなくてもいいです。'
                 },
                 {
                   speakerId: 'm',
-                  ja: '{月|げつ}{曜|よう}{日|び}は{新|あたら}しいところを{勉|べん}{強|きょう}しますから、{教|きょう}{科|か}{書|しょ}の３０ページを{読|よ}んでおいてください。CDは{授|じゅ}{業|ぎょう}で{聞|き}きます。'
+                  ja: '{月|げつ}{曜|よう}{日|び}は{新|あたら}しいところを{勉|べん}{強|きょう}しますから、{教|きょう}{科|か}{書|しょ}の３０ページを{読|よ}んでおいてください。CDは{授|じゅ}{業|ぎょう}で{聞|き}きますから、まだ{聞|き}かなくてもいいです。わからないことばがあったら、{授|じゅ}{業|ぎょう}のときに{質|しつ}{問|もん}してください。'
                 }
               ],
               scriptQuestion:
@@ -1173,20 +1207,25 @@ export const n4MockTest1: MockTest = {
                   speakerId: 'm',
                   ja: 'いつもはそうですが、{今|いま}、{事|じ}{故|こ}で{電|でん}{車|しゃ}が{止|と}まっています。{地|ち}{下|か}{鉄|てつ}なら{動|うご}いていますよ。'
                 },
-                { speakerId: 'f', ja: 'バスかタクシーはどうですか。' },
+                { speakerId: 'f', ja: '{地|ち}{下|か}{鉄|てつ}は{時|じ}{間|かん}がかかりますか。' },
                 {
                   speakerId: 'm',
-                  ja: '{今|いま}の{時|じ}{間|かん}は{道|みち}が{込|こ}んでいますから、{遅|おく}れるかもしれません。'
+                  ja: '{電|でん}{車|しゃ}より２０{分|ぷん}ぐらい{長|なが}くかかります。'
                 },
-                { speakerId: 'f', ja: 'そうですか。じゃあ、{地|ち}{下|か}{鉄|てつ}にします。' }
+                { speakerId: 'f', ja: 'そうですか。じゃあ、バスかタクシーはどうですか。' },
+                {
+                  speakerId: 'm',
+                  ja: '{今|いま}の{時|じ}{間|かん}は{道|みち}が{込|こ}んでいますから、もっと{時|じ}{間|かん}がかかると{思|おも}います。'
+                },
+                { speakerId: 'f', ja: 'じゃあ、{地|ち}{下|か}{鉄|てつ}にします。' }
               ],
               scriptQuestion:
                 '{女|おんな}の{人|ひと}は、なにで{空|くう}{港|こう}へ{行|い}きますか。',
               choices: ['タクシー', '{電|でん}{車|しゃ}', 'バス', 'ちかてつ'],
               answer: 3,
               explanation: {
-                en: 'The train has stopped because of an accident, and the roads are crowded. She takes the underground.',
-                vi: 'Tàu điện dừng vì tai nạn, đường thì đông nên xe buýt và taxi có thể bị muộn. Người nữ đi tàu điện ngầm.'
+                en: 'The train has stopped because of an accident, and the roads are crowded, so a bus or taxi takes even longer. She takes the subway, though it is slower than the train.',
+                vi: 'Tàu điện dừng vì tai nạn, đường thì đông nên xe buýt và taxi còn lâu hơn. Người nữ đi tàu điện ngầm, dù chậm hơn tàu điện.'
               }
             }
           ]
@@ -1256,11 +1295,15 @@ export const n4MockTest1: MockTest = {
                 },
                 {
                   speakerId: 'm',
-                  ja: 'じゃあ、どうしてですか。'
+                  ja: 'じゃあ、{勉|べん}{強|きょう}が{忙|いそが}しくなるんですか。'
                 },
                 {
                   speakerId: 'f',
-                  ja: '{店|みせ}が{遠|とお}い{町|まち}に{移|うつ}るんです。{電|でん}{車|しゃ}で２{時|じ}{間|かん}もかかるので、{残|ざん}{念|ねん}ですが、{通|かよ}えません。'
+                  ja: 'いいえ、{勉|べん}{強|きょう}はだいじょうぶです。{店|みせ}が{遠|とお}い{町|まち}に{移|うつ}るんです。{電|でん}{車|しゃ}で２{時|じ}{間|かん}もかかるので、{残|ざん}{念|ねん}ですが、{通|かよ}えません。'
+                },
+                {
+                  speakerId: 'm',
+                  ja: 'そうですか。２{時|じ}{間|かん}はちょっと{大|たい}{変|へん}ですね。'
                 }
               ],
               scriptQuestion: '{女|おんな}の{人|ひと}は、どうしてアルバイトをやめますか。',
@@ -1272,8 +1315,8 @@ export const n4MockTest1: MockTest = {
               ],
               answer: 0,
               explanation: {
-                en: 'She likes the work and the people. The shop is moving to a town two hours away.',
-                vi: 'Người nữ thích công việc và mọi người ở cửa hàng. Lý do là cửa hàng chuyển đến một nơi xa, đi tàu mất 2 tiếng.'
+                en: 'The shop is moving to a town two hours away. The work is fun, the people are kind, and her studies are no problem.',
+                vi: 'Cửa hàng chuyển đến thị trấn cách 2 tiếng đi tàu. Công việc thì vui, mọi người tử tế, việc học cũng không vướng gì.'
               }
             },
             {
@@ -1324,9 +1367,14 @@ export const n4MockTest1: MockTest = {
                 },
                 {
                   speakerId: 'f',
-                  ja: 'うーん、{話|はなし}は{普|ふ}{通|つう}かな。{宿|しゅく}{題|だい}も{多|おお}いよ。'
+                  ja: 'うーん、{話|はなし}は{普|ふ}{通|つう}かな。{前|まえ}の{先|せん}{生|せい}のほうがおもしろかった。'
                 },
-                { speakerId: 'm', ja: 'へえ、{厳|きび}しいんだね。' },
+                { speakerId: 'm', ja: 'ふうん。{宿|しゅく}{題|だい}は{少|すく}ないの？' },
+                {
+                  speakerId: 'f',
+                  ja: 'ううん、{毎|まい}{日|にち}たくさん{出|で}るよ。{授|じゅ}{業|ぎょう}{中|ちゅう}も{厳|きび}しいし。'
+                },
+                { speakerId: 'm', ja: 'へえ、{大|たい}{変|へん}だね。' },
                 {
                   speakerId: 'f',
                   ja: 'でもね、{質|しつ}{問|もん}すると、わかるまで{丁|てい}{寧|ねい}に{教|おし}えてくれるの。そこがいいと{思|おも}う。'
@@ -1358,20 +1406,25 @@ export const n4MockTest1: MockTest = {
                 },
                 {
                   speakerId: 'f',
-                  ja: 'いいえ。{大|だい}{学|がく}に{入|はい}ったとき、{父|ちち}がくれたんです。{母|はは}はかばんを{買|か}ってくれました。'
+                  ja: 'いいえ。{主|しゅ}{人|じん}にはこのかばんをもらいました。{時計|とけい}は、{大|だい}{学|がく}に{入|はい}ったとき、{父|ちち}がくれたんです。'
                 },
-                { speakerId: 'm', ja: 'じゃあ、もう{長|なが}く{使|つか}っているんですね。' },
                 {
-                  speakerId: 'f',
-                  ja: 'ええ。{兄|あに}も{同|おな}じのを{持|も}っているんですよ。'
-                }
+                  speakerId: 'm',
+                  ja: 'そうですか。お{母|かあ}さんも{何|なに}かくださったんですか。'
+                },
+                { speakerId: 'f', ja: 'ええ。{母|はは}はコートを{買|か}ってくれました。' },
+                {
+                  speakerId: 'm',
+                  ja: 'じゃあ、その{時計|とけい}、もう{長|なが}く{使|つか}っているんですね。'
+                },
+                { speakerId: 'f', ja: 'ええ。{兄|あに}も{同|おな}じのを{持|も}っているんですよ。' }
               ],
               scriptQuestion: '{女|おんな}の{人|ひと}は、だれに{時計|とけい}をもらいましたか。',
               choices: ['ごしゅじん', 'おとうさん', 'おかあさん', 'おにいさん'],
               answer: 1,
               explanation: {
-                en: 'Her father gave her the watch when she entered university. Her mother bought the bag.',
-                vi: 'Bố tặng đồng hồ khi người nữ vào đại học. Mẹ thì mua túi, còn anh trai chỉ có chiếc giống như vậy.'
+                en: 'Her father gave her the watch when she entered university. The bag is from her husband and the coat from her mother.',
+                vi: 'Bố tặng đồng hồ khi người nữ vào đại học. Chồng tặng túi, mẹ mua áo khoác, còn anh trai chỉ có chiếc đồng hồ giống như vậy.'
               }
             },
             {
@@ -1382,11 +1435,11 @@ export const n4MockTest1: MockTest = {
                 },
                 {
                   speakerId: 'f',
-                  ja: '{今日|きょう}もご{利|り}{用|よう}、ありがとうございます。{今|いま}、{魚|さかな}がお{安|やす}くなっています。{魚|さかな}は６{時|じ}までです。'
+                  ja: '{今日|きょう}もみどりスーパーをご{利|り}{用|よう}くださいまして、ありがとうございます。{今|いま}、{魚|さかな}がお{安|やす}くなっています。{魚|さかな}は６{時|じ}までですから、お{急|いそ}ぎください。'
                 },
                 {
                   speakerId: 'f',
-                  ja: 'それから、{夜|よる}７{時|じ}からは、パンが{全|ぜん}{部|ぶ}{半|はん}{分|ぶん}の{値|ね}{段|だん}になります。{肉|にく}と{野|や}{菜|さい}は、あしたの{朝|あさ}から{安|やす}くなります。どうぞご{利|り}{用|よう}ください。'
+                  ja: 'それから、{夜|よる}７{時|じ}からは、パンが{全|ぜん}{部|ぶ}{半|はん}{分|ぶん}の{値|ね}{段|だん}になります。{肉|にく}と{野|や}{菜|さい}は、あしたの{朝|あさ}１０{時|じ}から{安|やす}くなります。あしたの{夜|よる}は、{店|みせ}が８{時|じ}に{閉|し}まりますので、ご{注|ちゅう}{意|い}ください。'
                 }
               ],
               scriptQuestion:
@@ -1404,19 +1457,21 @@ export const n4MockTest1: MockTest = {
                 {
                   ja: '{会|かい}{社|しゃ}で、{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}が{話|はな}しています。{女|おんな}の{人|ひと}は、{日|にち}{曜|よう}{日|び}に{何|なに}をしましたか。'
                 },
+                { speakerId: 'm', ja: '{日|にち}{曜|よう}{日|び}はテニスをしましたか。' },
+                {
+                  speakerId: 'f',
+                  ja: 'その{予|よ}{定|てい}だったんですが、できませんでした。{姉|あね}が{急|きゅう}に{仕|し}{事|ごと}に{行|い}くことになったんです。'
+                },
                 {
                   speakerId: 'm',
-                  ja: '{日|にち}{曜|よう}{日|び}はテニスをしましたか。'
+                  ja: 'お{姉|ねえ}さんの{仕|し}{事|ごと}を{手|て}{伝|つだ}ったんですか。'
                 },
                 {
                   speakerId: 'f',
-                  ja: 'その{予|よ}{定|てい}だったんですが、{姉|あね}が{急|きゅう}に{仕|し}{事|ごと}に{行|い}くことになって、{一|いち}{日|にち}{姉|あね}の{子|こ}どもの{世|せ}{話|わ}をしていました。'
+                  ja: 'いいえ。{姉|あね}の{子|こ}どもがまだ{小|ちい}さいので、{一|いち}{日|にち}うちで{世|せ}{話|わ}をしていました。'
                 },
                 { speakerId: 'm', ja: 'それは{大|たい}{変|へん}でしたね。' },
-                {
-                  speakerId: 'f',
-                  ja: 'いいえ、{楽|たの}しかったですよ。{木|き}{村|むら}さんは？'
-                },
+                { speakerId: 'f', ja: 'いいえ、{楽|たの}しかったですよ。{木|き}{村|むら}さんは？' },
                 {
                   speakerId: 'm',
                   ja: 'わたしは{家|いえ}でそうじをしたり、{映|えい}{画|が}を{見|み}たりしていました。'
@@ -1446,14 +1501,16 @@ export const n4MockTest1: MockTest = {
                   speakerId: 'f',
                   ja: '{運|うん}{転|てん}ができるのに、どうして{車|くるま}を{買|か}わないんですか。{高|たか}いからですか。'
                 },
-                {
-                  speakerId: 'm',
-                  ja: 'お{金|かね}は{少|すこ}しずつためていたので、あるんですが。'
-                },
+                { speakerId: 'm', ja: 'いいえ、お{金|かね}はあるんです。' },
                 { speakerId: 'f', ja: 'じゃあ、ほしい{車|くるま}がないんですか。' },
                 {
                   speakerId: 'm',
-                  ja: 'いいえ。{家|いえ}の{近|ちか}くに、{車|くるま}を{止|と}める{場|ば}{所|しょ}がないんです。あれば、すぐに{買|か}うんですけどね。'
+                  ja: 'ほしいのはあるんですが、{家|いえ}の{近|ちか}くに、{車|くるま}を{止|と}める{場|ば}{所|しょ}がないんです。'
+                },
+                { speakerId: 'f', ja: '{駅|えき}の{前|まえ}に{止|と}めたらどうですか。' },
+                {
+                  speakerId: 'm',
+                  ja: 'あそこは{家|いえ}から{遠|とお}いので、{不|ふ}{便|べん}なんです。{近|ちか}くにあれば、すぐに{買|か}うんですけどね。'
                 }
               ],
               scriptQuestion: '{男|おとこ}の{人|ひと}は、どうして{車|くるま}を{買|か}いませんか。',
@@ -1465,8 +1522,8 @@ export const n4MockTest1: MockTest = {
               ],
               answer: 1,
               explanation: {
-                en: 'He can drive, has the money and knows which car he wants. There is nowhere to park near his home.',
-                vi: 'Người nam biết lái, có tiền và đã có chiếc xe muốn mua. Vấn đề là gần nhà không có chỗ đỗ xe.'
+                en: 'He can drive, has the money and knows which car he wants, but there is nowhere near his home to park it.',
+                vi: 'Người nam biết lái, có tiền và đã có xe muốn mua, nhưng gần nhà không có chỗ đỗ.'
               }
             }
           ]

@@ -151,11 +151,11 @@ export const n5MockTest1: MockTest = {
             {
               id: 'v2-5',
               prompt: 'はこの [[なか]]に なにが ありますか。',
-              choices: ['申', '中', '史', '内'],
+              choices: ['申', '中', '史', '虫'],
               answer: 1,
               explanation: {
-                en: 'なか (inside) is 中. 内 also means inside but is not read なか at N5.',
-                vi: 'なか (bên trong) viết là 中. 内 cũng có nghĩa bên trong nhưng ở N5 không đọc là なか.'
+                en: 'なか (inside) is 中. 虫 is むし (insect).',
+                vi: 'なか (bên trong) viết là 中. 虫 là むし (côn trùng).'
               }
             }
           ]
@@ -321,12 +321,12 @@ export const n5MockTest1: MockTest = {
             {
               id: 'g1-3',
               prompt:
-                '{山|やま}{田|だ}「{日|に}{本|ほん}{語|ご}の べんきょうは どうですか。」\n{田|た}{中|なか}「かんじは むずかしいです（　　）、おもしろいです。」',
+                '{山|やま}{田|だ}「{日|に}{本|ほん}{語|ご}の べんきょうは どうですか。」\n{田|た}{中|なか}「かんじは むずかしいです（　　）、ひらがなは やさしいです。」',
               choices: ['から', 'が', 'と', 'も'],
               answer: 1,
               explanation: {
-                en: 'Two contrasting statements are joined with が (but): むずかしいですが、おもしろいです.',
-                vi: 'Hai ý trái ngược nối bằng が (nhưng): むずかしいですが、おもしろいです.'
+                en: 'Two contrasting statements are joined with が (but): kanji is hard, but hiragana is easy. から gives a reason, which does not fit.',
+                vi: 'Hai ý trái ngược nối bằng が (nhưng): kanji khó nhưng hiragana dễ. から nêu lý do nên không hợp.'
               }
             },
             {
@@ -382,7 +382,7 @@ export const n5MockTest1: MockTest = {
             },
             {
               id: 'g1-9',
-              prompt: 'まだ しゅくだいを （　　）。',
+              prompt: 'A「しゅくだいは もう おわりましたか。」\nB「いいえ、まだ （　　）。」',
               choices: ['しました', 'して いません', 'します', 'しませんでした'],
               answer: 1,
               explanation: {
@@ -409,32 +409,32 @@ export const n5MockTest1: MockTest = {
             },
             {
               id: 'g2-2',
-              prompt: 'きのうは ＿＿ ＿＿ ★ ＿＿。',
-              choices: ['から', 'ねました', 'シャワーを', 'あびて'],
+              prompt: 'きのうは ＿＿ ＿＿ ★ ＿＿ ねました。',
+              choices: ['あびて', 'から', 'シャワー', 'を'],
               answer: 0,
               explanation: {
-                en: 'シャワーを あびて から ねました (I went to bed after a shower). ★ is から.',
-                vi: 'シャワーを あびて から ねました (tắm xong rồi đi ngủ). ★ là から.'
+                en: 'シャワー を あびて から ねました (I went to bed after a shower). ★ is あびて.',
+                vi: 'シャワー を あびて から ねました (tắm xong rồi đi ngủ). ★ là あびて.'
               }
             },
             {
               id: 'g2-3',
               prompt: 'きのう ＿＿ ＿＿ ★ ＿＿ を {買|か}いました。',
-              choices: ['で', 'セーター', 'デパート', 'あかい'],
+              choices: ['で', 'おかし', 'デパート', 'あまい'],
               answer: 3,
               explanation: {
-                en: 'デパート で あかい セーター を かいました (I bought a red sweater at the department store). ★ is あかい.',
-                vi: 'デパート で あかい セーター を かいました (hôm qua tôi mua áo len đỏ ở cửa hàng bách hóa). ★ là あかい.'
+                en: 'デパート で あまい おかし を かいました (I bought sweet snacks at the department store). ★ is あまい.',
+                vi: 'デパート で あまい おかし を かいました (hôm qua tôi mua bánh kẹo ngọt ở cửa hàng bách hóa). ★ là あまい.'
               }
             },
             {
               id: 'g2-4',
-              prompt: 'これは ＿＿ ＿＿ ★ ＿＿ {本|ほん}です。',
-              choices: ['{日|に}{本|ほん}{語|ご}の', '{友|とも}だち', 'かりた', 'から'],
+              prompt: 'これは ＿＿ ＿＿ ★ ＿＿ です。',
+              choices: ['{本|ほん}', '{友|とも}だち', 'かりた', 'から'],
               answer: 2,
               explanation: {
-                en: 'ともだち から かりた にほんごの ほん (a Japanese book I borrowed from a friend). ★ is かりた.',
-                vi: 'ともだち から かりた にほんごの ほん (quyển sách tiếng Nhật mượn của bạn tôi). ★ là かりた.'
+                en: 'ともだち から かりた ほん (a book I borrowed from a friend). ★ is かりた.',
+                vi: 'ともだち から かりた ほん (quyển sách mượn của bạn tôi). ★ là かりた.'
               }
             }
           ]
@@ -460,7 +460,7 @@ export const n5MockTest1: MockTest = {
             {
               id: 'g3-1',
               prompt: '（１）',
-              choices: ['うちまで', 'うちから', 'うちで', 'うちに'],
+              choices: ['うちを', 'うちから', 'うちで', 'うちに'],
               answer: 1,
               explanation: {
                 en: 'The pool is a 5-minute walk from home: うちから あるいて ５ふん.',
@@ -539,17 +539,17 @@ export const n5MockTest1: MockTest = {
             },
             {
               id: 'g4-2',
-              prompt: '（２）あした、{学|がく}{生|せい}は {何|なに}を もって {行|い}きますか。',
+              prompt: '（２）{学|がく}{生|せい}は あした {何|なに}を しますか。',
               choices: [
-                'えんぴつと けしゴム',
-                'えんぴつと じしょ',
-                'けしゴムと じしょ',
-                'えんぴつと けしゴムと じしょ'
+                '９{時|じ}に きょうしつに {来|き}ます。',
+                'テストで じしょを つかいます。',
+                '８{時|じ}５０{分|ぷん}までに きょうしつに {来|き}ます。',
+                '{午|ご}{後|ご}、じゅぎょうに {出|で}ます。'
               ],
-              answer: 0,
+              answer: 2,
               explanation: {
-                en: 'Bring a pencil and an eraser. じしょは つかいません: no dictionary.',
-                vi: 'Mang bút chì và tẩy. じしょは つかいません: không dùng từ điển.'
+                en: 'The test starts at 9:00, but they have to be in the room by 8:50. No dictionary, and no afternoon class.',
+                vi: 'Bài kiểm tra bắt đầu lúc 9 giờ, nhưng phải có mặt ở lớp trước 8 giờ 50. Không dùng từ điển, buổi chiều không có tiết học.'
               }
             }
           ]
@@ -574,12 +574,18 @@ export const n5MockTest1: MockTest = {
           questions: [
             {
               id: 'g5-1',
-              prompt: 'マリアさんの お{父|とう}さんの しごとは {何|なん}ですか。',
-              choices: ['ぎんこういん', 'いしゃ', '{先|せん}{生|せい}', 'かいしゃいん'],
+              prompt:
+                'マリアさんは {日|に}{本|ほん}に {来|き}た とき、どうして さびしかったですか。',
+              choices: [
+                'かぞくが ５{人|にん}だから',
+                '{友|とも}だちが いなかったから',
+                'お{父|とう}さんが いしゃだから',
+                'まいばん お{母|かあ}さんと {電|でん}{話|わ}で {話|はな}すから'
+              ],
               answer: 1,
               explanation: {
-                en: 'ちちは びょういんで はたらいて います。いしゃです: her father is a doctor. The bank clerk is her brother.',
-                vi: 'ちちは びょういんで はたらいて います。いしゃです: bố là bác sĩ. Nhân viên ngân hàng là anh trai.'
+                en: '友だちが いませんでしたから、とても さびしかったです: she had no friends then. The other choices are in the text, but they are not why she was lonely.',
+                vi: '友だちが いませんでしたから、とても さびしかったです: lúc đó Maria chưa có bạn bè. Các ý khác có trong bài nhưng không phải lý do Maria buồn.'
               }
             },
             {
@@ -735,7 +741,7 @@ export const n5MockTest1: MockTest = {
               id: 'l1-3',
               script: [
                 {
-                  ja: 'がっこうで せんせいと がくせいが はなして います。がくせいは はじめに なにを しますか。'
+                  ja: 'がっこうで せんせいと がくせいが はなして います。がくせいは これから なにを しますか。'
                 },
                 {
                   speakerId: 'f',
@@ -746,7 +752,7 @@ export const n5MockTest1: MockTest = {
                 { speakerId: 'm', ja: 'まどは さっき しめました。' },
                 { speakerId: 'f', ja: 'そうですか。ありがとう。じゃあ、ほんを おねがいします。' }
               ],
-              scriptQuestion: 'がくせいは はじめに なにを しますか。',
+              scriptQuestion: 'がくせいは これから なにを しますか。',
               choices: [
                 'まどを しめる',
                 'きょうしつを そうじする',
@@ -966,11 +972,11 @@ export const n5MockTest1: MockTest = {
                   ja: 'おんなの ひとと おとこの ひとが はなして います。おとこの ひとの かぞくは なんにんですか。'
                 },
                 { speakerId: 'f', ja: 'やまださんの ごかぞくは なんにんですか。' },
-                {
-                  speakerId: 'm',
-                  ja: 'りょうしんと あねと わたしです。あ、それから いぬも います。'
-                },
-                { speakerId: 'f', ja: 'いぬも かぞくですね。' }
+                { speakerId: 'm', ja: 'りょうしんと あねと わたしです。' },
+                { speakerId: 'f', ja: 'おにいさんも いますか。' },
+                { speakerId: 'm', ja: 'いいえ、あには いません。でも、うちには いぬが います。' },
+                { speakerId: 'f', ja: 'いいですね。いぬの なまえは なんですか。' },
+                { speakerId: 'm', ja: 'ハチです。とても かわいいですよ。' }
               ],
               scriptQuestion: 'おとこの ひとの かぞくは なんにんですか。',
               choices: ['２にん', '３にん', '５にん', '４にん'],
@@ -987,11 +993,13 @@ export const n5MockTest1: MockTest = {
                   ja: 'おとこの ひとと おんなの ひとが はなして います。くるまの かぎは どこに ありましたか。'
                 },
                 { speakerId: 'm', ja: 'あれ、くるまの かぎが ありません。' },
-                { speakerId: 'f', ja: 'かばんの なかは？' },
+                { speakerId: 'f', ja: 'かばんの なかは みましたか。' },
                 {
                   speakerId: 'm',
-                  ja: 'かばんの なかには ありません。つくえの うえにも ありません。'
+                  ja: 'ええ。かばんの なかには ありません。つくえの うえにも ありません。'
                 },
+                { speakerId: 'f', ja: 'じゃあ、くるまの なかは？' },
+                { speakerId: 'm', ja: 'くるまの なかも さっき みました。' },
                 { speakerId: 'f', ja: 'あ、ドアの ところに ありますよ。' },
                 { speakerId: 'm', ja: 'あ、ほんとうですね。ありがとう。' }
               ],
@@ -1009,13 +1017,17 @@ export const n5MockTest1: MockTest = {
                 {
                   ja: 'おとこの ひとと おんなの ひとが はなして います。おんなの ひとは けさ なんじに おきましたか。'
                 },
-                { speakerId: 'm', ja: 'げんきが ありませんね。' },
+                { speakerId: 'm', ja: 'げんきが ありませんね。きのう おそく ねましたか。' },
                 {
                   speakerId: 'f',
-                  ja: 'ええ。いつもは ６じに おきますが、けさは ４{時|じ}に おきました。'
+                  ja: 'いいえ、１１{時|じ}に ねました。でも、けさ とても はやく おきました。'
                 },
-                { speakerId: 'm', ja: 'え、４{時|じ}？どうしてですか。' },
-                { speakerId: 'f', ja: 'となりの いぬが うるさかったですから。' }
+                { speakerId: 'm', ja: 'いつもは なんじに おきますか。' },
+                {
+                  speakerId: 'f',
+                  ja: '６じです。でも、けさは ４{時|じ}に おきました。となりの いぬが うるさかったですから。'
+                },
+                { speakerId: 'm', ja: 'そうですか。わたしは けさ ７じまで ねて いました。' }
               ],
               scriptQuestion: 'おんなの ひとは けさ なんじに おきましたか。',
               choices: ['４じ', '５じ', '６じ', '７じ'],
@@ -1038,14 +1050,16 @@ export const n5MockTest1: MockTest = {
                   ja: 'じゃあ、みっつ ください。それから、その みかんも ください。'
                 },
                 { speakerId: 'm', ja: 'みかんは ひとつ ５０えんです。いくつですか。' },
-                { speakerId: 'f', ja: 'ふたつ ください。' }
+                { speakerId: 'f', ja: 'ふたつ ください。バナナは いくらですか。' },
+                { speakerId: 'm', ja: 'バナナは ２００えんです。' },
+                { speakerId: 'f', ja: 'じゃあ、バナナは きょうは かいません。' }
               ],
               scriptQuestion: 'おんなの ひとは ぜんぶで いくら はらいますか。',
-              choices: ['３００えん', '４００えん', '３５０えん', '５００えん'],
+              choices: ['３００えん', '４００えん', '３５０えん', '６００えん'],
               answer: 1,
               explanation: {
-                en: 'Three apples at 100 yen (300) and two mandarins at 50 yen (100): 400 yen.',
-                vi: '3 quả táo giá 100 yên (300 yên) và 2 quả quýt giá 50 yên (100 yên): 400 yên.'
+                en: 'Three apples (300 yen) and two mandarins (100 yen): 400 yen. She does not buy the bananas; with them it would be 600 yen.',
+                vi: 'Ba quả táo (300 yên) và hai quả quýt (100 yên) là 400 yên. Người nữ không mua chuối, nếu mua thì thành 600 yên.'
               }
             },
             {
@@ -1054,10 +1068,12 @@ export const n5MockTest1: MockTest = {
                 {
                   ja: 'おんなの ひとと おとこの ひとが はなして います。おとこの ひとは にちようび なにを しましたか。'
                 },
-                { speakerId: 'f', ja: 'にちようびは なにを しましたか。' },
+                { speakerId: 'f', ja: 'にちようびは なにを しましたか。やまへ いきましたか。' },
+                { speakerId: 'm', ja: 'いきたかったですが、あめでしたから、いきませんでした。' },
+                { speakerId: 'f', ja: 'じゃあ、ともだちに あいましたか。' },
                 {
                   speakerId: 'm',
-                  ja: 'やまへ いきたかったですが、あめでしたから、うちで ほんを よみました。'
+                  ja: 'いいえ、うちで ほんを よみました。とても おもしろい ほんでした。'
                 },
                 { speakerId: 'f', ja: 'そうですか。わたしは ともだちと えいがを みました。' }
               ],
@@ -1109,7 +1125,7 @@ export const n5MockTest1: MockTest = {
           questions: [
             {
               id: 'l3-1',
-              situation: 'きょうしつで となりの ひとの ペンを かりたいです。',
+              situation: 'きょうしつで ともだちの ペンを かりたいです。',
               situationPicture: 'borrowPen',
               script: [{ ja: 'ともだちの ペンを かりたいです。なんと いいますか。' }],
               spokenChoices: [
