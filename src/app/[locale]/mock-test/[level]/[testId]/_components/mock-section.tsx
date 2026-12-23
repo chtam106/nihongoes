@@ -80,9 +80,7 @@ export function MockSectionView({
   const secondsLeft = useCountdown(deadline, onSubmit);
   const questionIds = section.mondai.flatMap((mondai) => mondai.questions.map((q) => q.id));
   // Submit stays disabled until every question has an answer; time running out still hands it in.
-  // On a local dev server it is always on, so the result screen can be checked without a full test.
-  const canSubmit =
-    process.env.NODE_ENV === 'development' || questionIds.every((id) => answers[id] !== undefined);
+  const unanswered = questionIds.filter((id) => answers[id] === undefined).length;
   const starts = mondaiStartNumbers(section);
   const lowTime = secondsLeft <= 60;
   const listening = section.score === 'listening';
@@ -154,7 +152,11 @@ export function MockSectionView({
             <AccessTimeOutlined aria-hidden />
             {formatClock(secondsLeft)}
           </Box>
-          <Button variant="contained" onClick={() => setConfirmOpen(true)} disabled={!canSubmit}>
+          <Button
+            variant="contained"
+            onClick={() => setConfirmOpen(true)}
+            disabled={unanswered > 0}
+          >
             {t('mockTest.submitSection')}
           </Button>
         </Box>
