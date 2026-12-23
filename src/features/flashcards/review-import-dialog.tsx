@@ -39,6 +39,7 @@ import {
 import { useFlashcardCollections } from '@/features/flashcards/use-flashcard-collections.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { DialogCloseButton } from '@/components/dialog-close-button';
 import { HintText } from '@/components/hint-text';
 import { storageKey } from '@/constants/site.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
@@ -240,7 +241,8 @@ export function ReviewImportDialog({
       maxWidth="xs"
       fullWidth
     >
-      <DialogTitle sx={{ fontWeight: 600 }}>{t(REVIEW_KIND_IMPORT_KEYS[kind])}</DialogTitle>
+      <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>{t(REVIEW_KIND_IMPORT_KEYS[kind])}</DialogTitle>
+      <DialogCloseButton onClick={onClose} />
       <DialogContent>
         <Stack spacing={2}>
           <Typography variant="body1" color="text.secondary">

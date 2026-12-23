@@ -12,6 +12,7 @@ import {
   Typography
 } from '@mui/material';
 import { BottomBar } from '@/components/bottom-bar';
+import { DialogCloseButton } from '@/components/dialog-close-button';
 import { Heading } from '@/components/heading';
 import { mondaiStartNumbers } from '@/constants/mock-tests/tape.ts';
 import type { MockSection } from '@/types/mock-test.ts';
@@ -162,7 +163,8 @@ export function MockSectionView({
       </BottomBar>
 
       <Dialog open={confirmOpen} onClose={() => setConfirmOpen(false)} maxWidth="xs" fullWidth>
-        <DialogTitle>{t('mockTest.submitConfirmTitle')}</DialogTitle>
+        <DialogTitle sx={{ pr: 7 }}>{t('mockTest.submitConfirmTitle')}</DialogTitle>
+        <DialogCloseButton onClick={() => setConfirmOpen(false)} />
         <DialogContent>
           <Typography>{t('mockTest.submitConfirmAll')}</Typography>
         </DialogContent>

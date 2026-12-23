@@ -30,6 +30,7 @@ import {
   Tooltip,
   Typography
 } from '@mui/material';
+import { DialogCloseButton } from '@/components/dialog-close-button';
 import { Heading } from '@/components/heading';
 import { HintText } from '@/components/hint-text';
 import { LocaleLink as RouterLink } from '@/components/locale-link';
@@ -58,6 +59,7 @@ import {
 } from './flashcards-list-tab.ts';
 import { focusVisibleSx } from '@/theme/focus.ts';
 import { coarsePressResetSx } from '@/theme/hover.ts';
+import { keyboardHintSx, touchHintSx } from '@/theme/keyboard-hint.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 
 type CollectionsGridProps = {
@@ -411,7 +413,10 @@ function FlashcardsView() {
 
           {listTab === 'mine' && (
             <Stack spacing={2} role="tabpanel" aria-label={t('flashcards.myCollections')}>
-              <HintText>{t('flashcards.saveHint')}</HintText>
+              <Box>
+                <HintText sx={keyboardHintSx}>{t('flashcards.saveHint')}</HintText>
+                <HintText sx={touchHintSx}>{t('flashcards.saveHintTouch')}</HintText>
+              </Box>
               <CollectionsGrid
                 collections={mine}
                 listTab="mine"
@@ -448,7 +453,8 @@ function FlashcardsView() {
         maxWidth="xs"
         fullWidth
       >
-        <DialogTitle sx={{ fontWeight: 600 }}>{t('flashcards.newCollection')}</DialogTitle>
+        <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>{t('flashcards.newCollection')}</DialogTitle>
+        <DialogCloseButton onClick={() => setCreateOpen(false)} />
         <DialogContent>
           <TextField
             autoFocus
@@ -495,7 +501,8 @@ function FlashcardsView() {
         maxWidth="xs"
         fullWidth
       >
-        <DialogTitle sx={{ fontWeight: 600 }}>{t('flashcards.renameTitle')}</DialogTitle>
+        <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>{t('flashcards.renameTitle')}</DialogTitle>
+        <DialogCloseButton onClick={() => setRenameOpen(false)} />
         <DialogContent>
           <TextField
             autoFocus
@@ -539,7 +546,8 @@ function FlashcardsView() {
         maxWidth="xs"
         fullWidth
       >
-        <DialogTitle sx={{ fontWeight: 600 }}>{t('flashcards.deleteTitle')}</DialogTitle>
+        <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>{t('flashcards.deleteTitle')}</DialogTitle>
+        <DialogCloseButton onClick={() => setDeleteOpen(false)} />
         <DialogContent>
           <Typography variant="body1">
             {t('flashcards.deleteBody', { name: pendingDelete?.name ?? '' })}

@@ -40,6 +40,7 @@ export const flashcards = {
   contextChatGpt: 'ChatGPT',
   saveHint:
     'Save cards to a collection: right-click or long-press a card in a lesson, or select text and press S.',
+  saveHintTouch: 'Save cards to a collection: long-press a card in a lesson.',
   previousCollection: 'Previous collection',
   nextCollection: 'Next collection',
   studyEmpty: 'This collection has no cards yet. Save words from the vocabulary flashcards.',
@@ -69,7 +70,8 @@ export const flashcards = {
   grammarInLesson: 'See it in the lesson: {course} / {lesson}',
   reviewFlipHint: 'Click the card to flip it.',
   reviewHowTo:
-    'Tap the card to flip it. Keys: Space flips, 1-2 pick, Z undoes, D reads aloud, C opens ChatGPT, G opens Google Translate. On a phone, swipe right for Got it, left for Not yet.',
+    'Click the card to flip it. Keys: Space flips, 1-2 pick, Z undoes, D reads aloud, C opens ChatGPT, G opens Google Translate.',
+  reviewHowToTouch: 'Tap the card to flip it. Swipe right for Got it, left for Not yet.',
   reviewDueBadge: '{count, plural, one {# card due today} other {# cards due today}}',
   reviewPoolSize: 'Daily maximum',
   reviewPoolSizeValue: '{count} cards',
