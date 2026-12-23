@@ -73,12 +73,12 @@ export const n5MockTest3: MockTest = {
             },
             {
               id: 'v1-5',
-              prompt: 'えんぴつを [[六本]] かいました。',
-              choices: ['ろくほん', 'ろっぽん', 'ろくぽん', 'ろっぼん'],
+              prompt: 'たまごを [[八つ]] かいました。',
+              choices: ['よっつ', 'やっつ', 'むっつ', 'ここのつ'],
               answer: 1,
               explanation: {
-                en: 'Six long things are ろっぽん. The other special ones are いっぽん (1), さんぼん (3), はっぽん (8) and じゅっぽん (10).',
-                vi: 'Đếm 6 vật dài là ろっぽん. Các số đặc biệt khác là いっぽん (1), さんぼん (3), はっぽん (8) và じゅっぽん (10).'
+                en: '八つ is やっつ (eight things). よっつ is four, むっつ is six and ここのつ is nine.',
+                vi: '八つ đọc là やっつ (8 cái). よっつ là 4 cái, むっつ là 6 cái, ここのつ là 9 cái.'
               }
             },
             {
@@ -178,11 +178,11 @@ export const n5MockTest3: MockTest = {
             {
               id: 'v3-2',
               prompt: 'きのうは しごとが おおくて、とても （　　）。',
-              choices: ['はれました', 'まがりました', 'つかれました', 'ならびました'],
+              choices: ['やすみました', 'おわりました', 'つかれました', 'はじまりました'],
               answer: 2,
               explanation: {
-                en: 'With so much work you get tired: つかれる. はれる is to clear up, まがる to turn, ならぶ to line up.',
-                vi: 'Nhiều việc nên rất mệt: つかれる. はれる là trời quang, まがる là rẽ, ならぶ là xếp hàng.'
+                en: 'A lot of work makes you tired: とても つかれました.',
+                vi: 'Nhiều việc nên rất mệt: とても つかれました.'
               }
             },
             {
@@ -208,21 +208,21 @@ export const n5MockTest3: MockTest = {
             {
               id: 'v3-5',
               prompt: 'この へやは あついですね。（　　）を つけましょう。',
-              choices: ['スプーン', 'ノート', 'エアコン', 'ナイフ'],
+              choices: ['ストーブ', 'テレビ', 'エアコン', 'でんき'],
               answer: 2,
               explanation: {
-                en: 'When a room is hot you turn on the air conditioner: エアコンを つける.',
-                vi: 'Phòng nóng thì bật điều hòa: エアコンを つける. スプーン là thìa, ナイフ là dao.'
+                en: 'The room is hot, so turn on the エアコン (air conditioner). ストーブ (heater) is for when it is cold.',
+                vi: 'Phòng nóng nên bật エアコン (điều hòa). ストーブ (lò sưởi) dùng khi trời lạnh.'
               }
             },
             {
               id: 'v3-6',
               prompt: 'わからない ことばが ありましたから、せんせいに （　　）を しました。',
-              choices: ['せんたく', 'しつもん', 'けっこん', 'さんぽ'],
+              choices: ['れんしゅう', 'しつもん', 'べんきょう', 'そうじ'],
               answer: 1,
               explanation: {
-                en: 'You ask the teacher a question: しつもんを する. せんたく is laundry, けっこん marriage, さんぽ a walk.',
-                vi: 'Đặt câu hỏi cho giáo viên là しつもんを する. せんたく là giặt giũ, けっこん là kết hôn, さんぽ là đi dạo.'
+                en: 'せんせいに しつもんを する is to ask the teacher a question.',
+                vi: 'せんせいに しつもんを する là đặt câu hỏi cho giáo viên.'
               }
             }
           ]
@@ -525,15 +525,15 @@ export const n5MockTest3: MockTest = {
             {
               titleJa: '（１）',
               lines: [
-                'きのう、デパートへ {行|い}きました。くろい くつを {買|か}いたかったですが、{高|たか}かったですから、{買|か}いませんでした。それから、{母|はは}の たんじょうびの プレゼントを {見|み}ました。きれいな ハンカチが ありましたから、それを {買|か}いました。{帰|かえ}る {前|まえ}に、デパートの きっさてんで ケーキを {食|た}べました。'
+                'きのう、デパートへ {行|い}きました。くろい くつを {買|か}いたかったですが、{高|たか}かったですから、{買|か}いませんでした。それから、{母|はは}の たんじょうびの プレゼントを {見|み}ました。きれいな ハンカチが ありましたから、それを {買|か}いました。それから、うちへ {帰|かえ}って、{母|はは}と ケーキを {食|た}べました。'
               ]
             },
             {
-              titleJa: '（２）　{学|がっ}{校|こう}に、この おしらせが あります。',
+              titleJa: '（２）　アパートの いりぐちに、この おしらせが あります。',
               lines: [
-                'Aクラスの みなさんへ',
-                '{木|き}{村|むら}{先|せん}{生|せい}が びょうきですから、{今日|きょう}の {午|ご}{前|ぜん}の じゅぎょうは ありません。{午|ご}{後|ご}の じゅぎょうは １{時|じ}からです。{山|やま}{川|かわ}{先|せん}{生|せい}が おしえます。しゅくだいは、あした {木|き}{村|むら}{先|せん}{生|せい}に {出|だ}して ください。',
-                '１１{月|がつ}７{日|か}　さくら{日|に}{本|ほん}{語|ご}{学|がっ}{校|こう}'
+                'アパートの みなさんへ',
+                'あしたの {午|ご}{前|ぜん}９{時|じ}から １２{時|じ}まで、{水|みず}が {出|で}ません。{午|ご}{後|ご}は つかう ことが できます。エレベーターは、あした いちにち つかう ことが できませんから、かいだんを つかって ください。ごみは、あしたでは なくて、あさって {出|だ}して ください。',
+                '１１{月|がつ}７{日|か}　さくらアパート'
               ]
             }
           ],
@@ -544,23 +544,23 @@ export const n5MockTest3: MockTest = {
               choices: ['くつ', 'ハンカチ', 'くつと ハンカチ', 'ハンカチと ケーキ'],
               answer: 1,
               explanation: {
-                en: 'The shoes were too expensive. The writer bought only the handkerchief and ate the cake in the café.',
-                vi: 'Giày đắt nên không mua. Người viết chỉ mua khăn tay, còn bánh ngọt thì ăn ở quán cà phê.'
+                en: 'The shoes were too expensive. The writer bought only the handkerchief, and ate cake at home with their mother.',
+                vi: 'Giày đắt nên không mua. Người viết chỉ mua khăn tay, còn bánh ngọt thì ăn ở nhà cùng mẹ.'
               }
             },
             {
               id: 'g4-2',
-              prompt: '（２）Aクラスの {学|がく}{生|せい}は {今日|きょう} {何|なに}を しますか。',
+              prompt: '（２）アパートの {人|ひと}は あした {何|なに}を しますか。',
               choices: [
-                '{午|ご}{前|ぜん}、{木|き}{村|むら}{先|せん}{生|せい}の じゅぎょうに {出|で}ます。',
-                '{木|き}{村|むら}{先|せん}{生|せい}に しゅくだいを {出|だ}します。',
-                '{山|やま}{川|かわ}{先|せん}{生|せい}に しゅくだいを {出|だ}します。',
-                '{午|ご}{後|ご}、{山|やま}{川|かわ}{先|せん}{生|せい}の じゅぎょうに {出|で}ます。'
+                '{午|ご}{前|ぜん}１０{時|じ}に シャワーを あびます。',
+                'エレベーターで {上|うえ}へ {行|い}きます。',
+                'ごみを {出|だ}します。',
+                'かいだんで {上|うえ}へ {行|い}きます。'
               ],
               answer: 3,
               explanation: {
-                en: 'There is no morning class. The afternoon class starts at one with Yamakawa, and the homework is for tomorrow.',
-                vi: 'Buổi sáng không có tiết. Buổi chiều học từ 1 giờ với giáo viên Yamakawa, còn bài tập thì mai mới nộp.'
+                en: 'The lift is off all day tomorrow, so they use the stairs. There is no water in the morning, and rubbish goes out the day after tomorrow.',
+                vi: 'Ngày mai thang máy nghỉ cả ngày nên phải đi cầu thang. Buổi sáng không có nước, còn rác thì ngày kia mới đem ra.'
               }
             }
           ]
@@ -576,7 +576,7 @@ export const n5MockTest3: MockTest = {
               titleJa: 'はなやの アルバイト',
               lines: [
                 'わたしは {先|せん}{月|げつ}から はなやで アルバイトを して います。はなの {名|な}{前|まえ}を おぼえるのは たいへんですが、しごとは とても たのしいです。',
-                '{先|せん}{週|しゅう}の {木|もく}{曜|よう}{日|び}、{小|ちい}さい {男|おとこ}の{子|こ}が ひとりで みせに {来|き}ました。{男|おとこ}の{子|こ}は「お{母|かあ}さんの たんじょうびに はなを あげたいです」と {言|い}いました。でも、お{金|かね}は １００{円|えん}だけでした。みせの はなは、いちばん {安|やす}い ものも ２００{円|えん}です。わたしは こまりました。',
+                '{先|せん}{週|しゅう}の {木|もく}{曜|よう}{日|び}、{小|ちい}さい {男|おとこ}の{子|こ}が ひとりで みせに {来|き}ました。{男|おとこ}の{子|こ}は「お{母|かあ}さんの たんじょうびに はなを あげたいです」と {言|い}いました。でも、お{金|かね}は １００{円|えん}だけでした。みせで いちばん {安|やす}い はなは ２００{円|えん}です。わたしは こまりました。',
                 'わたしは みせの {人|ひと}に {話|はな}しました。みせの {人|ひと}は「いいですよ」と {言|い}って、２００{円|えん}の あかい はなを １００{円|えん}で うりました。',
                 'きのう、{男|おとこ}の{子|こ}は お{母|かあ}さんと いっしょに みせに {来|き}ました。お{母|かあ}さんは「きれいな はなを ありがとうございました」と {言|い}いました。わたしも うれしかったです。'
               ]
@@ -979,7 +979,7 @@ export const n5MockTest3: MockTest = {
                 },
                 {
                   speakerId: 'f',
-                  ja: 'いいえ、だいがくは ちがいます。りょこうの とき、ひこうきで となりの せきでした。'
+                  ja: 'いいえ、だいがくじゃ ありません。りょこうの とき、ひこうきで となりの せきでした。'
                 },
                 { speakerId: 'm', ja: 'へえ、ひこうきの なかですか。' },
                 {
@@ -1074,24 +1074,24 @@ export const n5MockTest3: MockTest = {
                 {
                   ja: 'かいしゃで おんなの ひとと おとこの ひとが はなして います。だれが おとこの ひとの おべんとうを つくりましたか。'
                 },
-                { speakerId: 'f', ja: 'おいしい おべんとうですね。おくさんが つくりましたか。' },
+                { speakerId: 'f', ja: 'おいしい おべんとうですね。おかあさんが つくりましたか。' },
                 {
                   speakerId: 'm',
-                  ja: 'いいえ、つまは あさ とても はやく しごとに いきますから。'
+                  ja: 'いいえ、ははは あさ とても はやく しごとに いきますから。'
                 },
                 { speakerId: 'f', ja: 'じゃあ、じぶんで？' },
                 {
                   speakerId: 'm',
-                  ja: 'いいえ、わたしは りょうりが へたです。むすこが つくりました。'
+                  ja: 'いいえ、わたしは りょうりが へたです。おとうとが つくりました。'
                 },
-                { speakerId: 'f', ja: 'えっ、むすこさんが？すごいですね。' }
+                { speakerId: 'f', ja: 'えっ、おとうとさんが？すごいですね。' }
               ],
               scriptQuestion: 'だれが おとこの ひとの おべんとうを つくりましたか。',
-              choices: ['むすこさん', 'おくさん', 'おとこの ひと', 'おかあさん'],
+              choices: ['おとうとさん', 'おかあさん', 'おとこの ひと', 'おねえさん'],
               answer: 0,
               explanation: {
-                en: 'His wife leaves early and he is a bad cook. His son made it: むすこ.',
-                vi: 'Vợ đi làm từ sớm, còn người nam nấu ăn dở. Người làm là con trai: むすこ.'
+                en: 'His mother leaves early and he is a bad cook. His younger brother made it: おとうと.',
+                vi: 'Mẹ đi làm từ sớm, còn người nam nấu ăn dở. Người làm là em trai: おとうと.'
               }
             },
             {
@@ -1109,7 +1109,8 @@ export const n5MockTest3: MockTest = {
                   speakerId: 'm',
                   ja: 'えですか。いいですね。わたしは うちで おんがくを ききます。'
                 },
-                { speakerId: 'f', ja: 'おんがくも いいですね。' }
+                { speakerId: 'f', ja: 'おんがくも いいですね。どんな おんがくが すきですか。' },
+                { speakerId: 'm', ja: 'ピアノの おんがくです。' }
               ],
               scriptQuestion: 'おんなの ひとは いま、やすみの ひに よく なにを しますか。',
               choices: ['およぎます', 'えを かきます', 'おんがくを ききます', 'えを みます'],
@@ -1270,7 +1271,11 @@ export const n5MockTest3: MockTest = {
             {
               id: 'l4-2',
               script: [{ speakerId: 'f', ja: 'すみません、その しおを とって ください。' }],
-              spokenChoices: ['はい、どうぞ。', 'はい、おねがいします。', 'はい、しおです。'],
+              spokenChoices: [
+                'はい、どうぞ。',
+                'はい、おねがいします。',
+                'はい、とても おいしいです。'
+              ],
               answer: 0,
               explanation: {
                 en: 'She asks you to pass the salt, so you hand it over with どうぞ.',
@@ -1296,13 +1301,13 @@ export const n5MockTest3: MockTest = {
               script: [{ speakerId: 'f', ja: 'いもうとさんは どんな ひとですか。' }],
               spokenChoices: [
                 'あかるくて やさしい ひとです。',
-                'あの せの ひくい ひとです。',
+                'あそこに います。',
                 'いもうとは ふたり います。'
               ],
               answer: 0,
               explanation: {
-                en: 'どんな ひと asks what someone is like: cheerful and kind. あの … ひとです answers どの ひと (which person).',
-                vi: 'どんな ひと hỏi người đó như thế nào: vui vẻ và tốt bụng. あの … ひとです là trả lời cho どの ひと (người nào).'
+                en: 'どんな ひと asks what someone is like: cheerful and kind. あそこに います answers どこ (where).',
+                vi: 'どんな ひと hỏi người đó như thế nào: vui vẻ và tốt bụng. あそこに います là trả lời cho どこ (ở đâu).'
               }
             },
             {

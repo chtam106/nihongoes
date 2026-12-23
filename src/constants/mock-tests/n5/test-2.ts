@@ -150,12 +150,12 @@ export const n5MockTest2: MockTest = {
             },
             {
               id: 'v2-5',
-              prompt: 'けさ コーヒーを [[のみました]]。',
-              choices: ['飯みました', '館みました', '飲みました', '飼みました'],
+              prompt: 'ラジオで ニュースを [[ききました]]。',
+              choices: ['間きました', '問きました', '聞きました', '開きました'],
               answer: 2,
               explanation: {
-                en: 'のみました (drank) is 飲みました: 食 on the left, 欠 on the right. 飯 is a meal.',
-                vi: 'のみました (đã uống) viết là 飲みました: bên trái là 食, bên phải là 欠. 飯 là bữa cơm.'
+                en: 'ききました (heard) is 聞きました: an ear 耳 inside the gate 門. 間 has 日, 問 has 口, and 開 means to open.',
+                vi: 'ききました (đã nghe) viết là 聞きました: chữ 耳 (tai) nằm trong 門 (cổng). 間 có chữ 日, 問 có chữ 口, còn 開 nghĩa là mở.'
               }
             }
           ]
@@ -178,11 +178,11 @@ export const n5MockTest2: MockTest = {
             {
               id: 'v3-2',
               prompt: 'この みちは くるまが おおいですから、（　　）です。',
-              choices: ['わかい', 'からい', 'いたい', 'あぶない'],
+              choices: ['ひくい', 'すずしい', 'やさしい', 'あぶない'],
               answer: 3,
               explanation: {
-                en: 'A road with many cars is dangerous: あぶない. わかい is young, からい spicy, いたい painful.',
-                vi: 'Đường nhiều xe nên nguy hiểm: あぶない. わかい là trẻ, からい là cay, いたい là đau.'
+                en: 'With many cars the road is あぶない (dangerous).',
+                vi: 'Đường nhiều xe nên あぶない (nguy hiểm).'
               }
             },
             {
@@ -208,21 +208,21 @@ export const n5MockTest2: MockTest = {
             {
               id: 'v3-5',
               prompt: 'ことばの いみが わかりませんでしたから、（　　）を つかいました。',
-              choices: ['きっぷ', 'じしょ', 'さいふ', 'はがき'],
+              choices: ['しんぶん', 'じしょ', 'えんぴつ', 'ノート'],
               answer: 1,
               explanation: {
-                en: 'To find out what a word means you use a dictionary: じしょ. きっぷ is a ticket, さいふ a wallet, はがき a postcard.',
-                vi: 'Muốn biết nghĩa của từ thì dùng từ điển: じしょ. きっぷ là vé, さいふ là ví, はがき là bưu thiếp.'
+                en: 'To find out what a word means you use a じしょ (dictionary).',
+                vi: 'Không hiểu nghĩa của từ thì dùng じしょ (từ điển).'
               }
             },
             {
               id: 'v3-6',
               prompt: 'デパートの ７かいまで （　　）で いきました。',
-              choices: ['エレベーター', 'ストーブ', 'テーブル', 'ポケット'],
+              choices: ['エレベーター', 'タクシー', 'バス', 'ちかてつ'],
               answer: 0,
               explanation: {
-                en: 'You go up to the seventh floor by lift: エレベーター. ストーブ is a heater, ポケット a pocket.',
-                vi: 'Lên tầng 7 bằng thang máy: エレベーター. ストーブ là lò sưởi, ポケット là túi áo.'
+                en: 'Inside a department store you go up to the 7th floor by エレベーター. The other three are for going from place to place outside.',
+                vi: 'Trong cửa hàng bách hóa, muốn lên tầng 7 thì đi エレベーター (thang máy). Ba phương tiện còn lại dùng để đi lại bên ngoài.'
               }
             }
           ]
@@ -352,11 +352,11 @@ export const n5MockTest2: MockTest = {
             {
               id: 'g1-6',
               prompt: 'A「{日|に}{本|ほん}の なつは （　　）ですか。」\nB「とても あついです。」',
-              choices: ['どの', 'どんな', 'どれ', 'どう'],
+              choices: ['どの', 'いつ', 'どれ', 'どう'],
               answer: 3,
               explanation: {
-                en: 'どうですか asks what something is like. どんな and どの need a noun right after them.',
-                vi: 'どうですか hỏi cái gì đó như thế nào. どんな và どの phải có danh từ theo ngay sau.'
+                en: 'どうですか asks what something is like, and the answer is "very hot". いつ asks when, どれ asks which one, and どの needs a noun right after it.',
+                vi: 'どうですか hỏi cái gì đó như thế nào, và câu trả lời là "rất nóng". いつ hỏi khi nào, どれ hỏi cái nào, còn どの phải có danh từ theo ngay sau.'
               }
             },
             {
@@ -420,12 +420,12 @@ export const n5MockTest2: MockTest = {
             },
             {
               id: 'g2-2',
-              prompt: '{来|らい}{週|しゅう} {国|くに}から ＿＿ ＿＿ ★ ＿＿ {来|き}ます。',
-              choices: ['{日|に}{本|ほん}へ', 'あそび', '{母|はは}が', 'に'],
+              prompt: '{来|らい}{週|しゅう} {母|はは}が わたしの ＿＿ ＿＿ ★ ＿＿ {来|き}ます。',
+              choices: ['へ', 'あそび', 'うち', 'に'],
               answer: 1,
               explanation: {
-                en: '来週 国から 母が 日本へ あそび に 来ます。(Next week my mother is coming from home to visit Japan.) Purpose: V-ます stem + に 来る.',
-                vi: '来週 国から 母が 日本へ あそび に 来ます。(Tuần sau mẹ tôi từ quê nhà sang Nhật chơi.) Mục đích: V-ます bỏ ます + に 来る.'
+                en: '来週 母が わたしの うち へ あそび に 来ます。(Next week my mother is coming to visit me at my place.) Purpose: V-ます stem + に 来る.',
+                vi: '来週 母が わたしの うち へ あそび に 来ます。(Tuần sau mẹ đến nhà tôi chơi.) Mục đích: V-ます bỏ ます + に 来る.'
               }
             },
             {
@@ -541,7 +541,7 @@ export const n5MockTest2: MockTest = {
                 'ゆみさんへ',
                 '{先|せん}{週|しゅう} かりた {本|ほん}を かえします。とても おもしろかったです。',
                 'あした、いっしょに ひるごはんを {食|た}べませんか。{学|がっ}{校|こう}の {前|まえ}に あたらしい レストランが できました。わたしは １２{時|じ}から １{時|じ}まで {時|じ}{間|かん}が あります。',
-                '{今日|きょう}の よる、{電|でん}{話|わ}で へんじを ください。',
+                '{今日|きょう}の よる、{電|でん}{話|わ}を ください。',
                 'アンナ'
               ]
             }
@@ -588,12 +588,12 @@ export const n5MockTest2: MockTest = {
             CHOOSE_ONE_KANJI,
           passages: [
             {
-              titleJa: '{山|やま}で かりた かさ',
+              titleJa: 'わすれた カメラ',
               lines: [
-                '{先|せん}{週|しゅう}の {日|にち}{曜|よう}{日|び}、わたしは ひとりで {電|でん}{車|しゃ}に のって、となりの まちの {山|やま}へ {行|い}きました。{朝|あさ}は とても いい {天|てん}{気|き}でした。',
-                '{山|やま}の {上|うえ}で おべんとうを {食|た}べて、しゃしんを とりました。でも、{午|ご}{後|ご} ２{時|じ}ごろ {雨|あめ}が ふりました。わたしは かさを もって いませんでした。',
-                '{山|やま}の {下|した}に {小|ちい}さい みせが ありました。みせの おばあさんが「この かさを つかって ください」と {言|い}いました。わたしは「いくらですか」と {聞|き}きました。おばあさんは「お{金|かね}は いりませんよ。また {来|き}て くださいね」と {言|い}いました。とても うれしかったです。',
-                'こんどの {土|ど}{曜|よう}{日|び}、わたしは {友|とも}だちと いっしょに おばあさんの みせへ {行|い}きます。かさを かえして、{国|くに}の おかしを あげたいです。'
+                '{先|せん}{週|しゅう}の {日|にち}{曜|よう}{日|び}、わたしは ひとりで バスに のって、となりの まちの {山|やま}へ {行|い}きました。{山|やま}の {上|うえ}で おべんとうを {食|た}べて、しゃしんを たくさん とりました。とても いい {天|てん}{気|き}でした。',
+                '{帰|かえ}る {前|まえ}に、{山|やま}の {下|した}の {小|ちい}さい みせで おちゃを {飲|の}みました。それから、バスで うちへ {帰|かえ}りました。でも、かばんの {中|なか}に カメラが ありませんでした。',
+                'つぎの {日|ひ}、みせに {電|でん}{話|わ}を しました。みせの おばあさんは「カメラは ここに ありますよ。また {来|き}て ください」と {言|い}いました。とても うれしかったです。',
+                'こんどの {土|ど}{曜|よう}{日|び}、わたしは {友|とも}だちと いっしょに おばあさんの みせへ {行|い}きます。おばあさんに {国|くに}の おかしを あげたいです。'
               ]
             }
           ],
@@ -603,29 +603,29 @@ export const n5MockTest2: MockTest = {
               prompt: '「わたし」は どうして うれしかったですか。',
               choices: [
                 '{山|やま}の {上|うえ}で しゃしんを とったから',
-                'おばあさんが かさを かしたから',
-                'みせの かさが {安|やす}かったから',
-                '{午|ご}{後|ご} いい {天|てん}{気|き}に なったから'
+                'カメラが みせに あったから',
+                'みせの おちゃが おいしかったから',
+                'おばあさんが うちに {来|き}たから'
               ],
               answer: 1,
               explanation: {
-                en: 'It rained and there was no umbrella; the old woman lent one and took no money.',
-                vi: 'Trời mưa mà không có ô, bà cụ đã cho mượn ô và không lấy tiền.'
+                en: 'The camera was not in the bag. On the phone the old woman said it was at the shop.',
+                vi: 'Trong cặp không có máy ảnh. Khi gọi điện, bà cụ nói máy ảnh đang ở cửa hàng.'
               }
             },
             {
               id: 'g5-2',
               prompt: '「わたし」は こんどの {土|ど}{曜|よう}{日|び}に {何|なに}を しますか。',
               choices: [
-                'ひとりで {山|やま}へ {行|い}って、おべんとうを {食|た}べます。',
-                'おばあさんの みせで かさを {買|か}います。',
-                'おばあさんと いっしょに {山|やま}の {上|うえ}へ {行|い}きます。',
-                '{友|とも}だちと おばあさんの みせへ かさを かえしに {行|い}きます。'
+                'ひとりで {山|やま}へ {行|い}って、しゃしんを とります。',
+                'おばあさんの みせで カメラを {買|か}います。',
+                'おばあさんに {電|でん}{話|わ}を します。',
+                '{友|とも}だちと おばあさんの みせへ カメラを とりに {行|い}きます。'
               ],
               answer: 3,
               explanation: {
-                en: 'The last paragraph: going with a friend to the shop, returning the umbrella and bringing sweets.',
-                vi: 'Đoạn cuối: đi cùng một người bạn đến cửa hàng, trả ô và tặng bánh kẹo.'
+                en: 'The last paragraph: going with a friend to the shop, where the camera is. The phone call was the day after the trip.',
+                vi: 'Đoạn cuối: đi cùng một người bạn đến cửa hàng, nơi đang giữ máy ảnh. Gọi điện là chuyện của ngày hôm sau chuyến đi.'
               }
             }
           ]
@@ -720,12 +720,12 @@ export const n5MockTest2: MockTest = {
                 {
                   ja: 'デパートで おとこの ひとと みせの ひとが はなして います。おとこの ひとは どの スカートを かいますか。'
                 },
-                { speakerId: 'm', ja: 'すみません。むすめの スカートを かいたいです。' },
+                { speakerId: 'm', ja: 'すみません。いもうとの スカートを かいたいです。' },
                 {
                   speakerId: 'f',
                   ja: 'こちらの はなの えの スカートは いかがですか。とても かわいいですよ。'
                 },
-                { speakerId: 'm', ja: 'むすめは はなの えが すきじゃ ありません。' },
+                { speakerId: 'm', ja: 'いもうとは はなの えが すきじゃ ありません。' },
                 { speakerId: 'f', ja: 'じゃあ、こちらは どうですか。えが ありません。' },
                 {
                   speakerId: 'm',
@@ -749,8 +749,8 @@ export const n5MockTest2: MockTest = {
               ],
               answer: 3,
               explanation: {
-                en: 'His daughter does not like the flower print, and the plain one shown first is too short, so he takes the long plain one.',
-                vi: 'Con gái không thích hình hoa, còn chiếc váy trơn đầu tiên thì hơi ngắn, nên người nam lấy chiếc váy trơn dài.'
+                en: 'His younger sister does not like the flower print, and the plain one shown first is too short, so he takes the long plain one.',
+                vi: 'Em gái không thích hình hoa, còn chiếc váy trơn đầu tiên thì hơi ngắn, nên người nam lấy chiếc váy trơn dài.'
               }
             },
             {
@@ -794,12 +794,12 @@ export const n5MockTest2: MockTest = {
               id: 'l1-3',
               script: [
                 {
-                  ja: 'かいしゃで おんなの ひとと おとこの ひとが はなして います。ふたりは なんがいの へやを つかいますか。'
+                  ja: 'がっこうで おんなの せんせいと おとこの せんせいが はなして います。ふたりは なんがいの へやを つかいますか。'
                 },
-                { speakerId: 'f', ja: 'ごごの かいぎは ３がいの へやですね。' },
+                { speakerId: 'f', ja: 'ごごの じゅぎょうは ３がいの へやですね。' },
                 {
                   speakerId: 'm',
-                  ja: 'きょうは ひとが おおいですから、３がいは せまいです。５かいは どうですか。'
+                  ja: 'きょうは がくせいが おおいですから、３がいは せまいです。５かいは どうですか。'
                 },
                 {
                   speakerId: 'f',
@@ -1097,9 +1097,9 @@ export const n5MockTest2: MockTest = {
                 },
                 {
                   speakerId: 'f',
-                  ja: 'いいえ、だいじょうぶです。きょうは くにから りょうしんが きますから、くうこうへ いきます。'
+                  ja: 'いいえ、だいじょうぶです。きょうは くにから りょうしんが きますから、えきへ いきます。'
                 },
-                { speakerId: 'm', ja: 'そうですか。りょうしんと どこかへ いきますか。' },
+                { speakerId: 'm', ja: 'そうですか。ごりょうしんと どこかへ いきますか。' },
                 { speakerId: 'f', ja: 'ええ、あした いっしょに おてらを みに いきます。' }
               ],
               scriptQuestion: 'おんなの ひとは どうして はやく かえりますか。',
@@ -1111,8 +1111,8 @@ export const n5MockTest2: MockTest = {
               ],
               answer: 2,
               explanation: {
-                en: 'Her parents arrive today, so she is going to the airport. The temple is tomorrow.',
-                vi: 'Hôm nay bố mẹ sang nên người nữ ra sân bay đón. Đi chùa là chuyện ngày mai.'
+                en: 'Her parents arrive today, so she is going to the station. The temple is tomorrow.',
+                vi: 'Hôm nay bố mẹ sang nên người nữ ra ga đón. Đi chùa là chuyện ngày mai.'
               }
             },
             {
@@ -1178,14 +1178,20 @@ export const n5MockTest2: MockTest = {
           questions: [
             {
               id: 'l3-1',
-              situation: 'レストランで みせの ひとを よびます。',
+              situation: 'レストランで カレーが たべたいです。',
               situationPicture: 'callWaiter',
-              script: [{ ja: 'レストランで みせの ひとを よびます。なんと いいますか。' }],
-              spokenChoices: ['ごめんください。', 'しつれいします。', 'すみません。'],
+              script: [
+                { ja: 'レストランで カレーが たべたいです。みせの ひとに なんと いいますか。' }
+              ],
+              spokenChoices: [
+                'カレーは いかがですか。',
+                'カレーを たべましたか。',
+                'カレーを ください。'
+              ],
               answer: 2,
               explanation: {
-                en: 'すみません calls a waiter. ごめんください is said at the door of a house, しつれいします on entering or leaving a room.',
-                vi: 'Gọi nhân viên thì nói すみません. ごめんください nói trước cửa nhà người khác, しつれいします khi vào hoặc rời phòng.'
+                en: '〜を ください orders something. 〜は いかがですか is what the waiter says to offer it.',
+                vi: 'Gọi món thì nói 〜を ください. 〜は いかがですか là câu nhân viên dùng để mời khách.'
               }
             },
             {
@@ -1304,16 +1310,16 @@ export const n5MockTest2: MockTest = {
             },
             {
               id: 'l4-2',
-              script: [{ speakerId: 'f', ja: 'やすみに どこかへ いきましたか。' }],
+              script: [{ speakerId: 'f', ja: 'きのう だれかに あいましたか。' }],
               spokenChoices: [
-                'はい、どこへ いきましたか。',
-                'いいえ、やすみじゃ ありません。',
-                'いいえ、どこへも いきませんでした。'
+                'はい、だれに あいましたか。',
+                'いいえ、だれも いません。',
+                'いいえ、だれにも あいませんでした。'
               ],
               answer: 2,
               explanation: {
-                en: 'どこかへ asks yes or no: no, I went nowhere (どこへも + negative).',
-                vi: 'どこかへ là câu hỏi có hay không: không, tôi không đi đâu cả (どこへも + phủ định).'
+                en: 'だれかに asks yes or no: no, I met nobody (だれにも + negative). だれも いません says that nobody is here.',
+                vi: 'だれかに là câu hỏi có hay không: không, tôi không gặp ai cả (だれにも + phủ định). だれも いません nghĩa là không có ai ở đây.'
               }
             },
             {
