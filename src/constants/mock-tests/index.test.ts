@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { MOCK_LEVELS, MOCK_TEST_IDS, MOCK_TESTS, mockQuestionsOf, scoreMockTest } from './index.ts';
 
-const n5MockTest = MOCK_TESTS.n5[0];
 import { parseRubyText } from '@/utils/ruby-text.ts';
 import type { MockMondaiKind } from '@/types/mock-test.ts';
 
@@ -25,7 +24,7 @@ const N5_COUNTS: Record<MockMondaiKind, number> = {
 
 const SPOKEN_ONLY: MockMondaiKind[] = ['utteranceListening', 'quickResponse'];
 
-describe('n5 mock test data', () => {
+describe.each(MOCK_TESTS.n5)('n5 mock test data: $id', (n5MockTest) => {
   const mondai = n5MockTest.sections.flatMap((section) => section.mondai);
 
   it('has the real N5 question counts', () => {
@@ -108,6 +107,7 @@ describe('n5 mock test data', () => {
 });
 
 describe('scoreMockTest', () => {
+  const n5MockTest = MOCK_TESTS.n5[0];
   const questions = mockQuestionsOf(n5MockTest);
   const allRight = Object.fromEntries(
     questions.map((entry) => [entry.question.id, entry.question.answer])
@@ -141,6 +141,24 @@ describe('scoreMockTest', () => {
 });
 
 describe('mock test registry', () => {
+  it('repeats no prompt or listening line between two tests', () => {
+    const seen = new Map<string, string>();
+
+    for (const test of MOCK_LEVELS.flatMap((level) => MOCK_TESTS[level])) {
+      const texts = mockQuestionsOf(test).flatMap(({ question }) => [
+        // `（１）` is only the number of a blank, not a question of its own.
+        ...(question.prompt && !/^（[１-９]）$/.test(question.prompt) ? [question.prompt] : []),
+        ...(question.script ?? []).map((line) => line.ja)
+      ]);
+
+      // Short replies (はい。, わかりました。) may come back.
+      for (const text of new Set(texts.filter((entry) => entry.length > 12))) {
+        expect(seen.get(text), `${test.id}: ${text}`).toBeUndefined();
+        seen.set(text, test.id);
+      }
+    }
+  });
+
   it('lists the same test ids as the tests themselves', () => {
     for (const level of MOCK_LEVELS) {
       expect(MOCK_TESTS[level].map((test) => test.id)).toEqual(MOCK_TEST_IDS[level]);

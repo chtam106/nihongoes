@@ -72,7 +72,16 @@ export type MockQuestion = {
 };
 
 /** Things drawn in a picture choice. */
-export type MockItem = 'juice' | 'beer' | 'tea' | 'bento' | 'fruit' | 'drink';
+export type MockItem =
+  | 'juice'
+  | 'beer'
+  | 'tea'
+  | 'bento'
+  | 'fruit'
+  | 'drink'
+  | 'umbrella'
+  | 'camera'
+  | 'coat';
 
 /** The scenes of 発話表現. */
 export type MockScene =
@@ -81,7 +90,13 @@ export type MockScene =
   | 'comeHome'
   | 'finishMeal'
   | 'shopSweater'
-  | 'heavyBag';
+  | 'heavyBag'
+  | 'goodNight'
+  | 'callWaiter'
+  | 'sickFriend'
+  | 'askSeat'
+  | 'askPhoto'
+  | 'welcomeGuest';
 
 /** One picture choice of a listening question, drawn by `MockPictureView`. */
 export type MockPicture =
@@ -89,7 +104,10 @@ export type MockPicture =
   | { kind: 'clock'; hour: number; minute: number }
   | { kind: 'bus'; number: number }
   | { kind: 'place'; place: 'tvSide' | 'table' | 'window' | 'tvTop' }
-  | { kind: 'calendar'; week: 'this' | 'next'; day: 'sat' | 'sun' };
+  | { kind: 'calendar'; week: 'this' | 'next'; day: 'sat' | 'sun' }
+  | { kind: 'skirt'; length: 'short' | 'long'; print: 'flower' | 'plain' }
+  | { kind: 'map'; corner: 1 | 2; side: 'left' | 'right' }
+  | { kind: 'desks'; desks: 1 | 2; chairs: 5 | 6 };
 
 /** A reading text (読解) or a text with blanks (文章の文法) shared by several questions. */
 export type MockPassage = {
