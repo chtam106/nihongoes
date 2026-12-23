@@ -51,7 +51,7 @@ export const mockTest = {
     quickResponse:
       'Hear a short remark and choose the right reply. Nothing is printed, the three choices are only spoken.'
   },
-  testsHeading: 'Mock tests',
+  testsHeading: '{level} mock tests',
   levelTitle: '{level} mock tests',
   levelIntro:
     'Take a test as if it were the real one, then see your score and an explanation for every question.',
