@@ -19,6 +19,30 @@ Entry template / Mẫu một mục:
 
 ---
 
+## 2026-12-23 - Preload the mock test's listening tape from the first paper
+
+### Cause / Nguyên nhân
+
+- **EN:** The clips of the listening tape were requested only when the listening paper (the third) mounted, so on a slow network the tape could wait on downloads while that paper's clock was already running.
+- **VI:** Clip của băng nghe chỉ được tải khi phần nghe (phần thứ ba) hiện ra, nên mạng chậm thì băng có thể phải chờ tải trong khi đồng hồ của phần đó đã chạy.
+
+### Fix / Cách sửa
+
+- **EN:** `usePreloadListening(test)` runs in `MockTestPage` and preloads every tape line as soon as the test opens.
+- **VI:** `usePreloadListening(test)` chạy trong `MockTestPage`, tải sẵn mọi câu của băng ngay khi mở đề.
+
+### Why it works / Vì sao hiệu quả
+
+- **EN:** The two papers before it leave up to 60 minutes for the download. Each clip is still requested once per session, so the listening paper reuses what is in the browser cache.
+- **VI:** Hai phần trước đó cho tối đa 60 phút để tải. Mỗi clip vẫn chỉ được yêu cầu một lần trong phiên, nên phần nghe dùng lại clip đã có trong bộ nhớ đệm của trình duyệt.
+
+### Metrics / Số liệu (before -> after)
+
+- **EN:** N5 test 2, clips requested 8 s after opening the test (paper 1): 0 -> 174 of 174.
+- **VI:** Đề N5 số 2, số clip đã yêu cầu sau 8 giây mở đề (phần 1): 0 -> 174 trên 174.
+
+---
+
 ## 2026-12-21 - Preload VOICEVOX audio clips when elements enter the viewport
 
 ### Cause / Nguyên nhân
