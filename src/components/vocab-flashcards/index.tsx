@@ -121,16 +121,18 @@ const MEANING_CHECK_TYPES = new Set<FlashcardCardType>([
 
 /** Words, phrases and kana: 36px, 44px from md. */
 const FLASHCARD_JA_FONT_SIZE = { xs: '2.25rem', md: '2.75rem' };
-/** A grammar card's sentence: 28px, 36px from md (a whole sentence, so smaller than a word). */
-const FLASHCARD_SENTENCE_FONT_SIZE = { xs: '1.75rem', md: '2.25rem' };
+/** A grammar card's sentence: 24px, 32px from md (a whole sentence, so smaller than a word). */
+const FLASHCARD_SENTENCE_FONT_SIZE = { xs: '1.5rem', md: '2rem' };
 /** The meaning face of every card: 22px, 28px from md. */
 const FLASHCARD_MEANING_FONT_SIZE = { xs: '1.375rem', md: '1.75rem' };
 /** A radical is one small glyph (亻, 氵): drawn bigger so its strokes are easy to read. */
 const FLASHCARD_RADICAL_FONT_SIZE = { xs: '4rem', md: '5rem' };
-/** A kanji's example words (kanji-word cards): 40px, 56px from md. */
-const FLASHCARD_KANJI_WORD_FONT_SIZE = { xs: '2.5rem', md: '3.5rem' };
-/** A lone kanji: 44.8px, 67.2px from md. */
-const FLASHCARD_KANJI_FONT_SIZE = { xs: '2.8rem', md: '4.2rem' };
+/** A kanji's example words (kanji-word cards): 36px, 48px from md. */
+const FLASHCARD_KANJI_WORD_FONT_SIZE = { xs: '2.25rem', md: '3rem' };
+/** A lone kanji: 48px, 72px from md. */
+const FLASHCARD_KANJI_FONT_SIZE = { xs: '3rem', md: '4.5rem' };
+/** The lines of a radical's meaning face: 18px, 20px from md (the radical list keeps 16px). */
+const FLASHCARD_RADICAL_INFO_FONT_SIZE = { xs: '1.125rem', md: '1.25rem' };
 
 const JAPANESE_FONT_SIZES: Partial<Record<FlashcardCardType, typeof FLASHCARD_JA_FONT_SIZE>> = {
   radical: FLASHCARD_RADICAL_FONT_SIZE,
@@ -284,7 +286,16 @@ function FlashcardFace({
   const radical = item.radicalNumber ? getRadicalByNumber(item.radicalNumber) : undefined;
   if (radical) {
     return (
-      <Stack spacing={1} data-fit-text sx={{ width: '100%', minWidth: 0, textAlign: 'left' }}>
+      <Stack
+        spacing={1}
+        data-fit-text
+        sx={{
+          width: '100%',
+          minWidth: 0,
+          textAlign: 'left',
+          '& .MuiTypography-root': { fontSize: FLASHCARD_RADICAL_INFO_FONT_SIZE }
+        }}
+      >
         {item.variantOf && (
           <Typography variant="body1" color="text.secondary">
             {t('flashcards.radicalVariantOf', { char: item.variantOf })}

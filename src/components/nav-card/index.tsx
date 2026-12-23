@@ -15,6 +15,7 @@ import StyleOutlinedIcon from '@mui/icons-material/StyleOutlined';
 import SwapHorizOutlinedIcon from '@mui/icons-material/SwapHorizOutlined';
 import TranslateOutlinedIcon from '@mui/icons-material/TranslateOutlined';
 import type { SvgIconProps } from '@mui/material';
+import { Heading } from '@/components/heading';
 import { LocaleLink as RouterLink } from '@/components/locale-link';
 import { Box, Card, CardActionArea, CardContent, Stack, Typography } from '@mui/material';
 import { interactiveSurfaceSx } from '@/theme/surfaces.ts';
@@ -87,9 +88,9 @@ export function NavCardGrid({ items, titleComponent = 'h2' }: NavCardGridProps) 
                     {item.symbol}
                     {item.symbol == null && Icon && <Icon fontSize="inherit" />}
                   </Typography>
-                  <Typography variant="h6" component={titleComponent} sx={{ fontWeight: 600 }}>
+                  <Heading component={titleComponent} scale="card">
                     {item.title}
-                  </Typography>
+                  </Heading>
                 </Stack>
                 <Typography variant="body2" color="text.secondary">
                   {item.description}

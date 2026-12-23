@@ -3,7 +3,7 @@
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import { useState } from 'react';
-import { Box, Button, Chip, Stack, Tooltip, Typography } from '@mui/material';
+import { Box, Button, Stack, Tooltip, Typography } from '@mui/material';
 import { AudioTransport } from '@/components/audio-transport';
 import { BottomBar } from '@/components/bottom-bar';
 import { CollapsibleSection } from '@/components/collapsible-section';
@@ -30,6 +30,7 @@ import { useDialoguePlayer, usePreloadLines } from '@/utils/dialogue-player.ts';
 import type { MoraTime } from '@/utils/kana-timing.ts';
 import { useSpeechEnabled } from '@/utils/speech.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
+import { ListeningDrillQuestions } from './listening-drill-questions.tsx';
 import { ListeningQuestions } from './listening-questions.tsx';
 import { TranscriptLine } from './transcript-line.tsx';
 
@@ -76,12 +77,18 @@ function ExercisePage({
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
   const [speed, setSpeed] = useState<ListeningSpeed>(DEFAULT_LISTENING_SPEED);
   const player = useDialoguePlayer(
-    spoken.map((line, index) => ({ ...line, speaker: exercise.lines[index].speakerId })),
+    spoken.map((line, index) => ({
+      ...line,
+      speaker: exercise.lines[index].speakerId,
+      pauseAfterMs: exercise.lines[index].pauseAfterMs
+    })),
     speed
   );
   usePreloadLines(spoken, canSpeak);
   const speedLabel = t('listening.speed', { speed: formatListeningSpeed(speed) });
-  const total = exercise.lines.length;
+  // Only a JLPT question type has parts to move between; a long exercise is heard straight through.
+  const drill = exercise.drill;
+  const parts = drill?.partStarts;
   const at = player.index ?? player.last;
   const ready = at === null;
   const done = !ready && player.status === 'idle';
@@ -93,7 +100,10 @@ function ExercisePage({
       : done
         ? t('listening.restart')
         : t('listening.resume');
-  const current = at ?? 0;
+  const [showResults, setShowResults] = useState(false);
+  const part = parts?.findLastIndex((start) => start <= (at ?? 0)) ?? 0;
+  const partLabel =
+    part === 0 ? t('listening.instructionPart') : part === 1 ? 'れい' : `${part - 1}ばん`;
 
   return (
     <PageContainer>
@@ -106,14 +116,6 @@ function ExercisePage({
             ]}
             title={exercise.title[locale]}
           />
-          <Box sx={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 1, mt: 1 }}>
-            <Chip
-              size="small"
-              variant="outlined"
-              color="primary"
-              label={t(`listening.kinds.${exercise.kind}`)}
-            />
-          </Box>
           <Typography variant="body1" color="text.secondary" sx={{ mt: 1.5 }}>
             {exercise.intro[locale]}
           </Typography>
@@ -124,34 +126,44 @@ function ExercisePage({
           <Heading component="h2" scale="section" sx={{ mb: 1.5 }}>
             {t('listening.questionsHeading')}
           </Heading>
-          <ListeningQuestions questions={exercise.questions} />
-        </Box>
-
-        <CollapsibleSection title={t('listening.transcriptHeading')}>
-          {preferences.showTranslation && (
-            <SectionHeaderWithTranslationToggle
-              showTranslation={showTranslation}
-              onToggle={() => setShowTranslation((previous) => !previous)}
-              title={null}
+          {drill && (
+            <ListeningDrillQuestions
+              drill={drill}
+              questions={exercise.questions}
+              finished={done && player.last === exercise.lines.length - 1}
+              showResults={showResults}
+              onShowResults={setShowResults}
             />
           )}
-          <Stack spacing={2}>
-            {exercise.lines.map((line, index) => (
-              <TranscriptLine
-                key={index}
-                index={index}
-                exercise={exercise}
-                line={line}
-                spoken={spoken[index]}
-                timings={timings[index]}
-                active={player.index === index}
-                showTranslation={showTranslation && preferences.showTranslation}
-                showIcon={index === 0 || exercise.lines[index - 1].speakerId !== line.speakerId}
-                onPlay={player.playFrom}
+          {!drill && <ListeningQuestions questions={exercise.questions} />}
+        </Box>
+
+        {/* The real test has no script: a JLPT question type shows it with the results. */}
+        {(!drill || showResults) && (
+          <CollapsibleSection title={t('listening.transcriptHeading')}>
+            {preferences.showTranslation && (
+              <SectionHeaderWithTranslationToggle
+                showTranslation={showTranslation}
+                onToggle={() => setShowTranslation((previous) => !previous)}
+                title={null}
               />
-            ))}
-          </Stack>
-        </CollapsibleSection>
+            )}
+            <Stack spacing={2}>
+              {exercise.lines.map((line, index) => (
+                <TranscriptLine
+                  key={index}
+                  exercise={exercise}
+                  line={line}
+                  spoken={spoken[index]}
+                  timings={timings[index]}
+                  active={player.index === index}
+                  showTranslation={showTranslation && preferences.showTranslation}
+                  showIcon={index === 0 || exercise.lines[index - 1].speakerId !== line.speakerId}
+                />
+              ))}
+            </Stack>
+          </CollapsibleSection>
+        )}
 
         <Stack
           className="no-print"
@@ -193,23 +205,28 @@ function ExercisePage({
           <Box sx={{ flex: 1, minWidth: 0 }}>
             <AudioTransport
               playing={playing}
-              started={!ready}
               main={{ label: mainLabel, onClick: done ? () => player.playFrom(0) : player.toggle }}
-              previous={{
-                label: t('listening.previousLine'),
-                onClick: () => player.playFrom(current - 1),
-                disabled: ready || current === 0
-              }}
-              next={{
-                label: t('listening.nextLine'),
-                onClick: () => player.playFrom(current + 1),
-                disabled: ready || current >= total - 1
-              }}
-              replay={{
-                label: t('listening.replayLine'),
-                onClick: () => player.playFrom(current),
-                disabled: ready
-              }}
+              previous={
+                parts && {
+                  label: t('listening.previousPart'),
+                  onClick: () => player.playFrom(parts[part - 1]),
+                  disabled: ready || part === 0
+                }
+              }
+              next={
+                parts && {
+                  label: t('listening.nextPart'),
+                  onClick: () => player.playFrom(parts[part + 1]),
+                  disabled: ready || part >= parts.length - 1
+                }
+              }
+              replay={
+                parts && {
+                  label: t('listening.replayPart'),
+                  onClick: () => player.playFrom(parts[part]),
+                  disabled: ready
+                }
+              }
               extra={
                 <Tooltip title={speedLabel}>
                   <Button
@@ -226,10 +243,8 @@ function ExercisePage({
                   </Button>
                 </Tooltip>
               }
-              progress={() =>
-                ready ? 0 : done ? 100 : ((player.position() ?? current + 1) / total) * 100
-              }
-              status={done && t('listening.done')}
+              times={player.times}
+              status={parts && !ready && !done ? partLabel : undefined}
             />
           </Box>
         </BottomBar>

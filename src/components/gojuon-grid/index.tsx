@@ -56,7 +56,7 @@ export function CellButton({ ariaLabel, onActivate, romaji, children }: CellButt
       <Typography
         variant="caption"
         color="text.secondary"
-        sx={{ lineHeight: 1.1, fontSize: { xs: 13, md: 15 } }}
+        sx={{ lineHeight: 1.1, fontSize: '0.875rem' }}
       >
         {romaji}
       </Typography>
@@ -67,7 +67,7 @@ export function CellButton({ ariaLabel, onActivate, romaji, children }: CellButt
 const HEADER_LABEL_SX = {
   fontWeight: 500,
   color: 'text.secondary',
-  fontSize: { xs: '1rem', md: '1.2rem' }
+  fontSize: { xs: '1rem', md: '1.125rem' }
 } as const;
 
 type GojuonGridProps<T> = {
@@ -145,10 +145,7 @@ type ChartBlockProps = {
 export function ChartBlock({ heading, children }: ChartBlockProps) {
   return (
     <Box sx={{ width: '100%' }}>
-      <Heading
-        component="h2"
-        sx={{ mb: 1.5, fontSize: { xs: '1.125rem', md: '1.25rem' }, fontWeight: 600 }}
-      >
+      <Heading component="h2" scale="subsection" sx={{ mb: 1.5 }}>
         {heading}
       </Heading>
       {children}

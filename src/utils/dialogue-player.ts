@@ -3,8 +3,9 @@ import { cancelSpeech, pauseSpeech, resumeSpeech, speakJapanese } from '@/utils/
 import {
   preloadVoicevoxAudio,
   setVoicevoxPlaybackRate,
+  voicevoxClipLengthsVersion,
   voicevoxClipSeconds,
-  voicevoxPlayedShare
+  voicevoxPlaybackMs
 } from '@/utils/voicevox-audio.ts';
 
 /** Silence between two lines of the same speaker. */
@@ -32,6 +33,17 @@ export type DialoguePlayerState = {
   last: number | null;
 };
 
+/** Where a reading is in time, in seconds at normal speed, the pauses between lines included. */
+export type AudioTimes = {
+  elapsed: number;
+  total: number;
+  /** Every clip's length is known (until then the total holds guesses). */
+  exact: boolean;
+};
+
+/** The guessed length of a line with no clip length yet (or read by Web Speech). */
+const guessSeconds = (text: string) => 0.5 + text.length * 0.16;
+
 const IDLE: DialoguePlayerState = { status: 'idle', index: null, last: null };
 
 /**
@@ -53,7 +65,7 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
   /** When the pause after the current line began (performance.now), null while a line is read. */
   let gapStartedAt: number | null = null;
 
-  /** The pause after line `lineIndex` in real ms (0 after the last line). */
+  /** The pause after line `lineIndex` in ms at normal speed (0 after the last line). */
   const gapAfter = (lineIndex: number) => {
     const line = lines[lineIndex];
     const next = lines[lineIndex + 1];
@@ -62,11 +74,50 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
       return 0;
     }
 
-    const gap =
+    return (
       line.pauseAfterMs ??
-      (next.speaker === line.speaker ? DIALOGUE_LINE_PAUSE_MS : DIALOGUE_SPEAKER_PAUSE_MS);
+      (next.speaker === line.speaker ? DIALOGUE_LINE_PAUSE_MS : DIALOGUE_SPEAKER_PAUSE_MS)
+    );
+  };
 
-    return gap / rate;
+  /** Each line's start and clip length, kept until the lines or a known clip length change. */
+  let timeline: {
+    lines: DialoguePlayLine[];
+    version: number;
+    starts: number[];
+    clips: number[];
+    total: number;
+    exact: boolean;
+  } | null = null;
+
+  const readTimeline = () => {
+    const version = voicevoxClipLengthsVersion();
+
+    if (timeline?.lines === lines && timeline.version === version) {
+      return timeline;
+    }
+
+    const starts: number[] = [];
+    const clips: number[] = [];
+    let total = 0;
+    let exact = true;
+
+    lines.forEach((line, lineIndex) => {
+      const known = line.voice === undefined ? null : voicevoxClipSeconds(line.text, line.voice);
+      const clip = known ?? guessSeconds(line.text);
+
+      if (known === undefined) {
+        exact = false;
+      }
+
+      starts.push(total);
+      clips.push(clip);
+      total += clip + gapAfter(lineIndex) / 1000;
+    });
+
+    timeline = { lines, version, starts, clips, total, exact };
+
+    return timeline;
   };
 
   const publish = () => onChange({ status, index, last });
@@ -142,10 +193,13 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     }
 
     gapStartedAt = performance.now();
-    timer = setTimeout(() => {
-      timer = null;
-      playLine(lineIndex + 1);
-    }, gapAfter(lineIndex));
+    timer = setTimeout(
+      () => {
+        timer = null;
+        playLine(lineIndex + 1);
+      },
+      gapAfter(lineIndex) / rate
+    );
   };
 
   return {
@@ -200,39 +254,41 @@ function createDialoguePlayer(onChange: (state: DialoguePlayerState) => void) {
     },
 
     /**
-     * How far through its slot (the line's clip and the pause after it) the current line is, 0 to
-     * 1, by time: the progress bar grows through the pauses and answer times too. A line with no
-     * clip position (Web Speech) counts its reading as half the slot.
+     * Where the reading is in time, read live (React state can lag a frame behind a line change):
+     * 0 before the start, the total once it has ended. It runs on through the pauses and answer
+     * times; a Web Speech line has no position, so it stays at its start until it ends.
      */
-    slotShare(): number {
+    times(): AudioTimes {
+      const { starts, clips, total, exact } = readTimeline();
+
       if (index === null) {
-        return 0;
+        return { elapsed: last === null ? 0 : total, total, exact };
       }
 
       const line = lines[index];
-      const gapMs = gapAfter(index);
-      const seconds =
-        line?.voice === undefined ? undefined : voicevoxClipSeconds(line.text, line.voice);
-      const clipMs = seconds === undefined ? gapMs || 1 : (seconds * 1000) / rate;
-      const slotMs = clipMs + gapMs;
+
+      if (!line) {
+        return { elapsed: total, total, exact };
+      }
 
       if (gapStartedAt !== null) {
-        return Math.min(1, (clipMs + performance.now() - gapStartedAt) / slotMs);
+        const gap = Math.min(
+          ((performance.now() - gapStartedAt) * rate) / 1000,
+          gapAfter(index) / 1000
+        );
+
+        return { elapsed: starts[index] + clips[index] + gap, total, exact };
+      }
+
+      // Paused in the pause after the line: the line itself is over.
+      if (status === 'paused' && resumeBy === 'next') {
+        return { elapsed: starts[index] + clips[index], total, exact };
       }
 
       const played =
-        line?.voice === undefined ? undefined : voicevoxPlayedShare(line.text, line.voice);
+        line.voice === undefined ? 0 : (voicevoxPlaybackMs(line.text, line.voice) ?? 0) / 1000;
 
-      return ((played ?? 0) * clipMs) / slotMs;
-    },
-
-    /**
-     * Where the reading is, in lines: the current line's index plus how far through its slot it
-     * is (`slotShare`), read live (React state can lag a frame behind a line change); null when
-     * no line is current.
-     */
-    position(): number | null {
-      return index === null ? null : index + this.slotShare();
+      return { elapsed: starts[index] + Math.min(played, clips[index]), total, exact };
     },
 
     stop() {
@@ -294,7 +350,6 @@ export function useDialoguePlayer(lines: DialoguePlayLine[], rate = 1) {
     ...state,
     toggle: player.toggle,
     playFrom: player.playFrom,
-    slotShare: player.slotShare,
-    position: () => player.position()
+    times: player.times
   };
 }

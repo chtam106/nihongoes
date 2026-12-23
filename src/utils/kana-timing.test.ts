@@ -40,6 +40,23 @@ describe('moraTimings', () => {
   });
 });
 
+describe('moraTimings of a question', () => {
+  it('counts the rising vowel added at the end of a question', () => {
+    const phrase = { moras: [{ text: 'カ', consonant_length: 0.05, vowel_length: 0.1 }] };
+
+    expect(
+      moraTimings({
+        prePhonemeLength: 0.1,
+        speedScale: 1,
+        accent_phrases: [{ ...phrase, is_interrogative: true }, phrase]
+      })
+    ).toEqual([
+      ['カ', 100],
+      ['カ', 400]
+    ]);
+  });
+});
+
 describe('lineUnits', () => {
   it('keeps a small kana with the kana before it', () => {
     expect(lineUnits('しゅみ').map((unit) => unit.text)).toEqual(['しゅ', 'み']);

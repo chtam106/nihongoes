@@ -1,4 +1,6 @@
 import type { ListeningExercise } from '@/types/listening.ts';
+import { N5_LISTENING_JLPT } from './n5-jlpt.ts';
+import { N5_LISTENING_PART_2 } from './n5-part-2.ts';
 
 /**
  * N5 listening exercises, written by hand: N5 words and grammar, N5 kanji with furigana like the
@@ -547,8 +549,8 @@ export const N5_LISTENING: ListeningExercise[] = [
     kind: 'phone',
     title: { en: 'A phone call', vi: 'Gọi điện thoại' },
     intro: {
-      en: "Yamashita phones Tanaka to arrange where and when they meet for tomorrow's film.",
-      vi: 'Yamashita gọi điện cho Tanaka để hẹn giờ và chỗ gặp trước buổi xem phim ngày mai.'
+      en: "Yamashita phones Tanaka to ask about Sunday's takoyaki party.",
+      vi: 'Yamashita gọi điện cho Tanaka để hỏi về bữa tiệc takoyaki hôm Chủ nhật.'
     },
     speakers: [
       { id: 'tanaka', name: '{田|た}{中|なか}', gender: 'female', voice: 107 },
@@ -575,179 +577,158 @@ export const N5_LISTENING: ListeningExercise[] = [
       },
       {
         speakerId: 'yamashita',
-        ja: 'あしたの えいが、{何|なん}{時|じ}に {会|あ}いましょうか。',
+        ja: '{日|にち}{曜|よう}{日|び}の たこやきパーティーは、{何|なん}{時|じ}からですか。',
         translation: {
-          en: "For tomorrow's film, what time shall we meet?",
-          vi: 'Phim ngày mai thì mấy giờ mình gặp nhau?'
+          en: 'What time does the takoyaki party start on Sunday?',
+          vi: 'Tiệc takoyaki hôm Chủ nhật bắt đầu từ mấy giờ?'
         }
       },
       {
         speakerId: 'tanaka',
-        ja: 'えいがは {二|に}{時|じ}からですね。じゃあ、{一|いち}{時|じ}に {駅|えき}で {会|あ}いませんか。',
+        ja: '{四|よ}{時|じ}からです。でも、{山|やま}{下|した}さんは すこし はやく {来|く}る ことが できますか。',
         translation: {
-          en: 'The film starts at two, right? Then shall we meet at the station at one?',
-          vi: 'Phim bắt đầu lúc 2 giờ nhỉ. Vậy 1 giờ gặp nhau ở nhà ga nhé?'
+          en: 'From four. But could you come a little early?',
+          vi: 'Từ 4 giờ. Nhưng cậu đến sớm một chút được không?'
         }
       },
       {
         speakerId: 'yamashita',
-        ja: 'すみません、{午|ご}{前|ぜん}は アルバイトが ありますから、{一|いち}{時|じ}は ちょっと むずかしいです。{一|いち}{時|じ}{半|はん}は どうですか。',
+        ja: 'ええ、できますよ。どうしてですか。',
+        translation: { en: 'Yes, I can. Why?', vi: 'Được chứ. Sao thế?' }
+      },
+      {
+        speakerId: 'tanaka',
+        ja: 'ひとりで りょうりを {作|つく}りますから、ちょっと たいへんです。',
         translation: {
-          en: 'Sorry, I have my part-time job in the morning, so one is a bit difficult. How about half past one?',
-          vi: 'Xin lỗi, buổi sáng tôi đi làm thêm nên 1 giờ thì hơi khó. 1 giờ rưỡi được không?'
+          en: 'I am cooking alone, so it is a bit hard.',
+          vi: 'Tôi nấu nướng một mình nên hơi vất vả.'
+        }
+      },
+      {
+        speakerId: 'yamashita',
+        ja: 'じゃあ、{三|さん}{時|じ}に {行|い}って、てつだいますね。',
+        translation: { en: 'Then I will come at three and help.', vi: 'Vậy 3 giờ tôi đến phụ nhé.' }
+      },
+      {
+        speakerId: 'tanaka',
+        ja: 'わあ、ありがとうございます！',
+        translation: { en: 'Oh, thank you!', vi: 'Ôi, cảm ơn cậu!' }
+      },
+      {
+        speakerId: 'yamashita',
+        ja: '{駅|えき}から うちまで、どう {行|い}きますか。',
+        translation: {
+          en: 'How do I get to your place from the station?',
+          vi: 'Từ nhà ga đến nhà cậu đi thế nào?'
         }
       },
       {
         speakerId: 'tanaka',
-        ja: 'いいですよ。{駅|えき}の どこで {会|あ}いましょうか。',
+        ja: 'みどりの バスに のって、{三|みっ}つ{目|め}で おりて ください。{前|まえ}に {白|しろ}い マンションが あります。',
         translation: {
-          en: 'That is fine. Where at the station shall we meet?',
-          vi: 'Được thôi. Gặp ở chỗ nào trong nhà ga?'
+          en: 'Take the green bus and get off at the third stop. There is a white apartment building in front of you.',
+          vi: 'Cậu lên xe buýt màu xanh lá rồi xuống ở bến thứ ba. Ngay phía trước có một tòa chung cư màu trắng.'
         }
       },
       {
         speakerId: 'yamashita',
-        ja: '{東|ひがし}{口|ぐち}の {前|まえ}は どうですか。',
+        ja: '{白|しろ}い マンションですね。{何|なん}{階|がい}ですか。',
         translation: {
-          en: 'How about in front of the east exit?',
-          vi: 'Trước cửa đông thì sao?'
+          en: 'The white building, right? Which floor?',
+          vi: 'Chung cư màu trắng nhỉ. Tầng mấy?'
         }
       },
       {
         speakerId: 'tanaka',
-        ja: 'あ、{東|ひがし}{口|ぐち}は {今|いま} こうじを して いますから、ちょっと わかりにくいですよ。{西|にし}{口|ぐち}は どうですか。',
-        translation: {
-          en: 'Oh, there is construction work at the east exit now, so it is a bit hard to find each other. How about the west exit?',
-          vi: 'À, cửa đông đang sửa chữa nên hơi khó tìm nhau. Cửa tây thì sao?'
-        }
+        ja: '{二|に}{階|かい}です。',
+        translation: { en: 'The second floor.', vi: 'Tầng 2.' }
       },
       {
         speakerId: 'yamashita',
-        ja: 'そうですか。じゃあ、{西|にし}{口|ぐち}に しましょう。',
-        translation: {
-          en: "I see. Then let's make it the west exit.",
-          vi: 'Vậy à. Thế mình gặp ở cửa tây nhé.'
-        }
+        ja: 'パーティーには だれが {来|き}ますか。',
+        translation: { en: 'Who is coming to the party?', vi: 'Tiệc có những ai đến?' }
       },
       {
-        speakerId: 'yamashita',
-        ja: 'それから、きっぷは もう {買|か}いましたか。',
+        speakerId: 'tanaka',
+        ja: '{会|かい}{社|しゃ}の {友|とも}だちが ふたりと、わたしの いもうとが {来|き}ます。',
         translation: {
-          en: 'Also, have you bought the tickets yet?',
-          vi: 'Còn nữa, cậu mua vé chưa?'
+          en: 'Two friends from work and my younger sister.',
+          vi: 'Hai người bạn ở công ty và em gái tôi.'
         }
       },
       {
         speakerId: 'tanaka',
-        ja: 'いいえ、まだです。わたしが インターネットで ふたりの きっぷを {買|か}って おきます。',
+        ja: 'いもうとは たこが きらいですから、いもうとの たこやきには チーズを {入|い}れます。',
         translation: {
-          en: 'No, not yet. I will buy tickets for both of us online.',
-          vi: 'Chưa, tôi chưa mua. Để tôi mua vé cho cả hai trên mạng.'
+          en: 'My sister does not like octopus, so I will put cheese in hers.',
+          vi: 'Em gái tôi ghét bạch tuộc nên takoyaki của nó tôi sẽ cho phô mai vào.'
         }
       },
       {
         speakerId: 'yamashita',
-        ja: 'ありがとうございます。いくらですか。',
-        translation: { en: 'Thank you. How much are they?', vi: 'Cảm ơn nhé. Vé bao nhiêu tiền?' }
-      },
-      {
-        speakerId: 'tanaka',
-        ja: 'ひとり {千|せん}{八|はっ}{百|ぴゃく}{円|えん}です。',
-        translation: { en: '1,800 yen each.', vi: 'Mỗi người 1.800 yên.' }
-      },
-      {
-        speakerId: 'yamashita',
-        ja: 'じゃあ、あした お{金|かね}を わたしますね。',
+        ja: 'チーズも おいしいですよね。じゃあ、ぼくは アイスクリームを {買|か}って {行|い}きます。',
         translation: {
-          en: 'Then I will give you the money tomorrow.',
-          vi: 'Vậy mai tôi đưa tiền cho cậu nhé.'
+          en: 'Cheese is good too. Then I will buy some ice cream and bring it.',
+          vi: 'Phô mai cũng ngon mà. Vậy tôi mua kem mang đến nhé.'
         }
       },
       {
         speakerId: 'tanaka',
-        ja: 'えいがの あとで、いっしょに ばんごはんを {食|た}べませんか。',
-        translation: {
-          en: 'Shall we have dinner together after the film?',
-          vi: 'Xem phim xong mình đi ăn tối cùng nhau không?'
-        }
+        ja: 'いいですね！みんな {大|だい}{好|す}きですよ。',
+        translation: { en: 'Great! Everyone loves it.', vi: 'Hay quá! Ai cũng thích kem lắm.' }
       },
       {
         speakerId: 'yamashita',
-        ja: 'いいですね。{駅|えき}の {近|ちか}くに おいしい ラーメンやが ありますよ。',
-        translation: {
-          en: 'Sounds good. There is a good ramen shop near the station.',
-          vi: 'Hay đấy. Gần nhà ga có một quán mì ramen ngon lắm.'
-        }
+        ja: 'じゃあ、{日|にち}{曜|よう}{日|び}に。',
+        translation: { en: 'See you on Sunday, then.', vi: 'Vậy hẹn Chủ nhật nhé.' }
       },
       {
         speakerId: 'tanaka',
-        ja: 'じゃあ、あした {一|いち}{時|じ}{半|はん}に {西|にし}{口|ぐち}で。',
-        translation: {
-          en: 'Then tomorrow at half past one at the west exit.',
-          vi: 'Vậy 1 giờ rưỡi mai gặp ở cửa tây nhé.'
-        }
-      },
-      {
-        speakerId: 'yamashita',
-        ja: 'はい。じゃあ、また あした。',
-        translation: { en: 'Okay. See you tomorrow.', vi: 'Ừ. Hẹn mai gặp lại.' }
+        ja: 'はい。{待|ま}って いますね。',
+        translation: { en: 'Yes. I will be waiting.', vi: 'Ừ. Tôi đợi cậu nhé.' }
       }
     ],
     questions: [
       {
         id: 'phone-call-1',
-        prompt: 'ふたりは あした {何|なん}{時|じ}に {会|あ}いますか。',
+        prompt:
+          '{山|やま}{下|した}さんは {何|なん}{時|じ}に {田|た}{中|なか}さんの うちへ {行|い}きますか。',
+        choices: ['{二|に}{時|じ}', '{三|さん}{時|じ}', '{四|よ}{時|じ}', '{五|ご}{時|じ}'],
+        answer: 1
+      },
+      {
+        id: 'phone-call-2',
+        prompt: '{山|やま}{下|した}さんは どうして はやく {行|い}きますか。',
         choices: [
-          '{一|いち}{時|じ}',
-          '{二|に}{時|じ}',
-          '{一|いち}{時|じ}{半|はん}',
-          '{二|に}{時|じ}{半|はん}'
+          'ほかの {友|とも}だちに {会|あ}いたいから',
+          '{五|ご}{時|じ}に {帰|かえ}るから',
+          'りょうりを てつだうから',
+          'バスが すくないから'
         ],
         answer: 2
       },
       {
-        id: 'phone-call-2',
-        prompt: 'ふたりは どこで {会|あ}いますか。',
-        choices: [
-          '{駅|えき}の {東|ひがし}{口|ぐち}',
-          '{駅|えき}の {西|にし}{口|ぐち}',
-          'えいがかんの {前|まえ}',
-          'ラーメンやの {前|まえ}'
-        ],
-        answer: 1
-      },
-      {
         id: 'phone-call-3',
-        prompt: '{山|やま}{下|した}さんは どうして {一|いち}{時|じ}は だめですか。',
+        prompt: '{田|た}{中|なか}さんの うちは どこですか。',
         choices: [
-          'えいがが {二|に}{時|じ}からだから',
-          '{午|ご}{前|ぜん}に アルバイトが あるから',
-          '{駅|えき}が こうじを して いるから',
-          '{田|た}{中|なか}さんが いそがしいから'
+          '{駅|えき}の {前|まえ}の マンション',
+          '{白|しろ}い マンションの {二|に}{階|かい}',
+          '{白|しろ}い マンションの {三|さん}{階|がい}',
+          '{会|かい}{社|しゃ}の となり'
         ],
         answer: 1
       },
       {
         id: 'phone-call-4',
-        prompt: 'きっぷは だれが {買|か}いますか。',
-        choices: [
-          '{田|た}{中|なか}さんが {買|か}います。',
-          '{山|やま}{下|した}さんが {買|か}います。',
-          'ふたりで えいがかんで {買|か}います。',
-          'まだ きめて いません。'
-        ],
+        prompt: 'いもうとさんは {何|なに}が きらいですか。',
+        choices: ['たこ', 'チーズ', 'アイスクリーム', 'とりにく'],
         answer: 0
       },
       {
         id: 'phone-call-5',
-        prompt: 'ふたりは えいがの あとで {何|なに}を しますか。',
-        choices: [
-          'べつの えいがを {見|み}ます。',
-          'うちで ばんごはんを {作|つく}ります。',
-          'ラーメンやで ばんごはんを {食|た}べます。',
-          'アルバイトに {行|い}きます。'
-        ],
-        answer: 2
+        prompt: '{山|やま}{下|した}さんは {何|なに}を {買|か}って {行|い}きますか。',
+        choices: ['チーズ', 'たこ', '{飲|の}み{物|もの}', 'アイスクリーム'],
+        answer: 3
       }
     ]
   },
@@ -1662,5 +1643,7 @@ export const N5_LISTENING: ListeningExercise[] = [
         answer: 1
       }
     ]
-  }
+  },
+  ...N5_LISTENING_PART_2,
+  ...N5_LISTENING_JLPT
 ];

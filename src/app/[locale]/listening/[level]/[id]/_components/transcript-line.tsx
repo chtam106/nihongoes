@@ -1,6 +1,6 @@
 'use client';
 
-import { memo, useEffect, useMemo, useState, type KeyboardEvent } from 'react';
+import { memo, useEffect, useMemo, useState } from 'react';
 import { Box, Typography } from '@mui/material';
 import {
   DialogueLineLayout,
@@ -10,7 +10,6 @@ import { SpeakerIconColumn, SpeakerIconSpacer } from '@/components/dialogue-spea
 import { DIALOGUE_SPEAKER_COLORS } from '@/constants/dialogue-speaker-colors.ts';
 import { alpha } from '@mui/material/styles';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import { focusVisibleSx } from '@/theme/focus.ts';
 import type { ListeningExercise, ListeningLine } from '@/types/listening.ts';
 import {
   currentUnitIndex,
@@ -19,7 +18,6 @@ import {
   type TimedUnit
 } from '@/utils/kana-timing.ts';
 import { rubyPlain } from '@/utils/ruby-text.ts';
-import { hasTextSelection } from '@/utils/text-selection.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { voicevoxPlaybackMs } from '@/utils/voicevox-audio.ts';
 
@@ -35,8 +33,6 @@ type SpokenLine = {
 };
 
 type TranscriptLineProps = {
-  /** The line's place in the exercise, passed back to `onPlay`. */
-  index: number;
   exercise: ListeningExercise;
   line: ListeningLine;
   spoken: SpokenLine;
@@ -46,7 +42,6 @@ type TranscriptLineProps = {
   showTranslation: boolean;
   /** The first line of a turn shows the speaker's icon; the rest of the turn keeps its space. */
   showIcon: boolean;
-  onPlay: (index: number) => void;
 };
 
 /**
@@ -102,19 +97,17 @@ function rubyColors(units: readonly TimedUnit[]): (string | undefined)[] {
  * A transcript line laid out like a lesson dialogue: the speaker's icon in their color (no name),
  * then the line, piece by piece. While it is
  * read, only the piece being said turns sakura, on a light sakura background (per the user's choice).
- * A click or Enter plays from this line.
+ * It cannot be played on its own: the exercise is heard straight through (per the user's choice).
  */
 /** Memoized: a line change re-renders only the line that stops and the one that starts. */
 export const TranscriptLine = memo(function TranscriptLine({
-  index,
   exercise,
   line,
   spoken,
   timings,
   active,
   showTranslation,
-  showIcon,
-  onPlay
+  showIcon
 }: TranscriptLineProps) {
   const { locale } = useTranslation();
   const [preferences] = useUserPreferences();
@@ -127,34 +120,8 @@ export const TranscriptLine = memo(function TranscriptLine({
   const showRuby = preferences.showFurigana;
   const hasRuby = showRuby && units.some((unit) => unit.reading);
 
-  const play = () => {
-    if (!hasTextSelection()) {
-      onPlay(index);
-    }
-  };
-
-  const onKeyDown = (event: KeyboardEvent) => {
-    if (event.key === 'Enter' || event.key === ' ') {
-      event.preventDefault();
-      onPlay(index);
-    }
-  };
-
   return (
-    <Box
-      role="button"
-      tabIndex={0}
-      onClick={play}
-      onKeyDown={onKeyDown}
-      sx={(theme) => ({
-        cursor: 'pointer',
-        borderRadius: 1,
-        px: 1,
-        py: 0.5,
-        mx: -1,
-        '&:focus-visible': focusVisibleSx(theme)
-      })}
-    >
+    <Box sx={{ py: 0.5 }}>
       <DialogueLineLayout
         icon={
           <>

@@ -59,7 +59,7 @@ export function MockChoice({
           minHeight: 56,
           px: 2,
           py: 1.25,
-          fontSize: '1.05rem',
+          fontSize: '1rem',
           userSelect: 'text',
           overflow: 'visible'
         },
