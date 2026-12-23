@@ -81,7 +81,11 @@ export type MockItem =
   | 'drink'
   | 'umbrella'
   | 'camera'
-  | 'coat';
+  | 'coat'
+  | 'plate'
+  | 'cup'
+  | 'spoon'
+  | 'chopsticks';
 
 /** The scenes of 発話表現. */
 export type MockScene =
@@ -96,7 +100,13 @@ export type MockScene =
   | 'sickFriend'
   | 'askSeat'
   | 'askPhoto'
-  | 'welcomeGuest';
+  | 'welcomeGuest'
+  | 'birthday'
+  | 'lateForClass'
+  | 'offerTea'
+  | 'seeOff'
+  | 'askKanji'
+  | 'inviteTennis';
 
 /** One picture choice of a listening question, drawn by `MockPictureView`. */
 export type MockPicture =
@@ -107,7 +117,8 @@ export type MockPicture =
   | { kind: 'calendar'; week: 'this' | 'next'; day: 'sat' | 'sun' }
   | { kind: 'skirt'; length: 'short' | 'long'; print: 'flower' | 'plain' }
   | { kind: 'map'; corner: 1 | 2; side: 'left' | 'right' }
-  | { kind: 'desks'; desks: 1 | 2; chairs: 5 | 6 };
+  | { kind: 'desks'; desks: 1 | 2; chairs: 5 | 6 }
+  | { kind: 'cake'; size: 'big' | 'small'; top: 'fruit' | 'chocolate' };
 
 /** A reading text (読解) or a text with blanks (文章の文法) shared by several questions. */
 export type MockPassage = {

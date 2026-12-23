@@ -10,7 +10,7 @@ export type MockLevel = (typeof MOCK_LEVELS)[number];
 
 /** Test ids of each level, in order (`index.test.ts` checks they match the tests). */
 export const MOCK_TEST_IDS: Record<MockLevel, readonly string[]> = {
-  n5: ['test-1', 'test-2'],
+  n5: ['test-1', 'test-2', 'test-3'],
   n4: [],
   n3: [],
   n2: [],
