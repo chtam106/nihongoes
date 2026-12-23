@@ -51,7 +51,7 @@ export const mockTest = {
   testsHeading: 'Đề thi thử',
   levelTitle: 'Thi thử {level}',
   levelIntro: 'Làm đề như thi thật, nộp bài xong xem điểm và giải thích từng câu.',
-  testSummary: '{minutes} phút, {questions} câu',
+  lastResult: '{total} / {max} -',
   timerHint:
     'Mở đề là đồng hồ phần 1 chạy ngay. Mỗi phần có giờ riêng, hết giờ bài tự nộp và chuyển sang phần sau.',
   soundHint: 'Phần Nghe đọc bằng giọng của site, hãy bật loa hoặc đeo tai nghe.',

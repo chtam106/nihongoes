@@ -54,7 +54,7 @@ export const mockTest = {
   levelTitle: '{level} mock tests',
   levelIntro:
     'Take a test as if it were the real one, then see your score and an explanation for every question.',
-  testSummary: '{minutes} minutes, {questions} questions',
+  lastResult: '{total} / {max} -',
   timerHint:
     'The clock of the first paper starts as soon as you open a test. Each paper has its own time limit, and when it runs out the paper is handed in and the next one starts.',
   soundHint:

@@ -5,8 +5,13 @@ import { Stack } from '@mui/material';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { PageContainer } from '@/components/page-container';
 import type { MockTest } from '@/types/mock-test.ts';
-import type { MockAnswers, MockScoreRule } from '@/constants/mock-tests/score.ts';
+import {
+  scoreMockTest,
+  type MockAnswers,
+  type MockScoreRule
+} from '@/constants/mock-tests/score.ts';
 import { MOCK_TEST_PATH } from '@/constants/mock-tests/paths.ts';
+import { saveMockResult } from '@/features/mock-test/last-results.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { MockResult } from './mock-result.tsx';
 import { MockSectionView } from './mock-section.tsx';
@@ -15,6 +20,8 @@ type Phase = { kind: 'section'; index: number; deadline: number } | { kind: 'res
 
 type MockTestPageProps = {
   test: MockTest;
+  /** Path without locale, the key its last result is kept under. */
+  path: string;
   rule: MockScoreRule;
 };
 
@@ -26,7 +33,7 @@ function startSection(test: MockTest, index: number): Phase {
  * A mock test: it starts at once (the hub page describes the test), the timed papers one after
  * another, then the result and review.
  */
-export function MockTestPage({ test, rule }: MockTestPageProps) {
+export function MockTestPage({ test, path, rule }: MockTestPageProps) {
   const { t, locale } = useTranslation();
   const [phase, setPhase] = useState<Phase>(() => startSection(test, 0));
   const [answers, setAnswers] = useState<MockAnswers>({});
@@ -44,6 +51,13 @@ export function MockTestPage({ test, rule }: MockTestPageProps) {
 
     return () => window.removeEventListener('beforeunload', warn);
   }, [inTest]);
+
+  // The hub shows the last finished attempt. Answers no longer change once the test is over.
+  useEffect(() => {
+    if (!inTest) {
+      saveMockResult(path, scoreMockTest(test, answers, rule));
+    }
+  }, [inTest, path, test, answers, rule]);
 
   const goTo = (next: Phase) => {
     setPhase(next);

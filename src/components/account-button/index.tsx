@@ -49,7 +49,24 @@ export function AccountButton() {
   );
   const [anchorEl, setAnchorEl] = useState<HTMLElement | null>(null);
   const signedIn = !!email && (status === 'idle' || status === 'syncing' || status === 'error');
-  const close = () => setAnchorEl(null);
+  const [signingOut, setSigningOut] = useState(false);
+  const [signOutFailed, setSignOutFailed] = useState(false);
+  const close = () => {
+    setAnchorEl(null);
+    setSignOutFailed(false);
+  };
+  const handleSignOut = async () => {
+    setSigningOut(true);
+    setSignOutFailed(false);
+    const done = await signOut().catch(() => false);
+    setSigningOut(false);
+
+    if (done) {
+      close();
+    } else {
+      setSignOutFailed(true);
+    }
+  };
 
   if (!SYNC_CONFIGURED) {
     return null;
@@ -136,21 +153,18 @@ export function AccountButton() {
             </Stack>
             {status === 'error' && (
               <Typography variant="body1" color="error" sx={{ px: 2, pb: 2 }}>
-                {t('account.error')}
+                {signOutFailed ? t('account.signOutFailed') : t('account.error')}
               </Typography>
             )}
             <Divider />
             <MenuList>
-              <MenuItem
-                onClick={() => {
-                  close();
-                  void signOut();
-                }}
-              >
+              <MenuItem disabled={signingOut} onClick={() => void handleSignOut()}>
                 <ListItemIcon>
                   <LogoutOutlined />
                 </ListItemIcon>
-                <ListItemText>{t('account.signOut')}</ListItemText>
+                <ListItemText>
+                  {signingOut ? t('account.signingOut') : t('account.signOut')}
+                </ListItemText>
               </MenuItem>
             </MenuList>
           </Box>

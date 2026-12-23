@@ -23,10 +23,10 @@ import {
   MOCK_TEST_PATH,
   mockLevelAnchor,
   mockLevelName,
-  mockQuestionsOf,
   mockTestPath
 } from '@/constants/mock-tests/index.ts';
 import { MOCK_MONDAI_NAMES } from '@/constants/mock-tests/kinds.ts';
+import { LastResultSummary } from '@/features/mock-test/last-result-summary.tsx';
 import { localeParams, type PageProps } from '@/i18n/route-helpers.ts';
 import { createMetadata } from '@/i18n/seo-meta.ts';
 import { primePageLocale } from '@/i18n/server.ts';
@@ -239,31 +239,22 @@ export default async function Page({ params }: PageProps) {
                 }
               }}
             >
-              {MOCK_TESTS[level].map((test) => {
-                const minutes = test.sections.reduce((sum, section) => sum + section.minutes, 0);
-
-                return (
-                  <Card key={test.id} elevation={0} sx={interactiveSurfaceSx}>
-                    <CardActionArea
-                      component={RouterLink}
-                      to={mockTestPath(level, test.id)}
-                      sx={{ userSelect: 'text', height: '100%' }}
-                    >
-                      <CardContent>
-                        <Heading component="h4" scale="card">
-                          {test.title[locale]}
-                        </Heading>
-                        <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5 }}>
-                          {t('testSummary', {
-                            minutes,
-                            questions: mockQuestionsOf(test).length
-                          })}
-                        </Typography>
-                      </CardContent>
-                    </CardActionArea>
-                  </Card>
-                );
-              })}
+              {MOCK_TESTS[level].map((test) => (
+                <Card key={test.id} elevation={0} sx={interactiveSurfaceSx}>
+                  <CardActionArea
+                    component={RouterLink}
+                    to={mockTestPath(level, test.id)}
+                    sx={{ userSelect: 'text', height: '100%' }}
+                  >
+                    <CardContent>
+                      <Heading component="h4" scale="card">
+                        {test.title[locale]}
+                      </Heading>
+                      <LastResultSummary path={mockTestPath(level, test.id)} />
+                    </CardContent>
+                  </CardActionArea>
+                </Card>
+              ))}
             </Box>
           </Box>
         ))}

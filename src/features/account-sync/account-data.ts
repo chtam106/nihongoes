@@ -2,7 +2,9 @@ import {
   EMPTY_FLASHCARD_STORE,
   FLASHCARD_COLLECTIONS_KEY,
   mergeFlashcardStores,
+  sanitizeFlashcardCollections,
   sanitizeFlashcardStore,
+  type FlashcardCollection,
   type FlashcardStore
 } from '@/constants/flashcards/collections.ts';
 import {
@@ -21,6 +23,14 @@ import {
   writeLocalSettings,
   type SyncedSettings
 } from '@/utils/synced-settings.ts';
+import {
+  MOCK_TEST_RESULTS_KEY,
+  NO_RESULTS,
+  mergeMockResults,
+  readMockResults,
+  sanitizeMockResults,
+  type MockLastResults
+} from '@/features/mock-test/last-results.ts';
 import { withoutSyncedChanges } from '@/utils/sync-events.ts';
 import {
   notifyStorageKey,
@@ -32,24 +42,35 @@ import {
 export type ReviewMeta = { newDay: number; newCount: number };
 
 /**
- * What the account row holds (`user_data.data`): the collections, the synced
- * settings and the new-card count. The review cards have their own table
- * (`review_cards`, one row per card), so a grade sends one card only.
+ * What the account row holds (`user_data.data`): the synced settings, the
+ * new-card count, the last result of each mock test and the order of the
+ * collections. The review cards and the collections have their own tables
+ * (`review_cards`, `flashcard_collections`, one row each), so a change sends
+ * only what changed.
  */
 export type AccountData = {
-  store: FlashcardStore;
+  /** Ids of the learner's collections, in the order the site lists them. */
+  collectionOrder: string[];
   settings: SyncedSettings;
   reviewMeta: ReviewMeta;
+  mockResults: MockLastResults;
 };
 
 export const EMPTY_ACCOUNT_DATA: AccountData = {
-  store: EMPTY_FLASHCARD_STORE,
+  collectionOrder: [],
   settings: {},
-  reviewMeta: { newDay: 0, newCount: 0 }
+  reviewMeta: { newDay: 0, newCount: 0 },
+  mockResults: NO_RESULTS
 };
 
-/** The account row, and the review cards an older row still holds (before `review_cards`). */
-export type ParsedAccountData = AccountData & { legacyCards: Record<string, ReviewCard> | null };
+/**
+ * The account row, and what an older row still holds itself: the review cards (before
+ * `review_cards`) and the collections (before `flashcard_collections`).
+ */
+export type ParsedAccountData = AccountData & {
+  legacyCards: Record<string, ReviewCard> | null;
+  legacyCollections: FlashcardCollection[] | null;
+};
 
 function asRecord(value: unknown): Record<string, unknown> {
   return value && typeof value === 'object' && !Array.isArray(value)
@@ -60,14 +81,17 @@ function asRecord(value: unknown): Record<string, unknown> {
 /** Reads an account row safely (a store at the top level is read too). */
 export function parseAccountData(value: unknown): ParsedAccountData {
   if (!value || typeof value !== 'object' || Array.isArray(value)) {
-    return { ...EMPTY_ACCOUNT_DATA, legacyCards: null };
+    return { ...EMPTY_ACCOUNT_DATA, legacyCards: null, legacyCollections: null };
   }
 
   const record = value as {
     store?: unknown;
+    overrides?: unknown;
+    collectionOrder?: unknown;
     reviews?: unknown;
     settings?: unknown;
     reviewMeta?: unknown;
+    mockResults?: unknown;
   };
   const legacy = record.reviews == null ? null : sanitizeReviewStore(record.reviews);
   const meta = sanitizeReviewStore({
@@ -75,11 +99,17 @@ export function parseAccountData(value: unknown): ParsedAccountData {
     ...asRecord(record.reviewMeta)
   });
 
+  const legacyStore = record.store ?? (record.overrides == null ? null : value);
+
   return {
-    store: sanitizeFlashcardStore(record.store ?? value),
+    collectionOrder: Array.isArray(record.collectionOrder)
+      ? record.collectionOrder.filter((id): id is string => typeof id === 'string')
+      : [],
     settings: sanitizeSyncedSettings(record.settings),
     reviewMeta: { newDay: meta.newDay, newCount: meta.newCount },
-    legacyCards: legacy?.cards ?? null
+    mockResults: sanitizeMockResults(record.mockResults),
+    legacyCards: legacy?.cards ?? null,
+    legacyCollections: legacyStore == null ? null : sanitizeFlashcardStore(legacyStore).overrides
   };
 }
 
@@ -95,20 +125,21 @@ function mergeReviewMeta(local: ReviewMeta, remote: ReviewMeta): ReviewMeta {
   };
 }
 
+/** This browser's order, then the collections only the account lists. */
+function mergeOrder(local: string[], remote: string[]) {
+  return [...new Set([...local, ...remote])];
+}
+
 /**
- * Both copies changed: collections are merged against `baseStore` (what both
- * held at the last sync, so a removal on either side stays), each setting
- * keeps its newest value.
+ * Both copies changed: each setting keeps its newest value, each mock test the
+ * attempt finished last.
  */
-export function mergeAccountData(
-  local: AccountData,
-  remote: AccountData,
-  baseStore?: FlashcardStore | null
-): AccountData {
+export function mergeAccountData(local: AccountData, remote: AccountData): AccountData {
   return {
-    store: mergeFlashcardStores(local.store, remote.store, baseStore),
+    collectionOrder: mergeOrder(local.collectionOrder, remote.collectionOrder),
     settings: mergeSyncedSettings(local.settings, remote.settings),
-    reviewMeta: mergeReviewMeta(local.reviewMeta, remote.reviewMeta)
+    reviewMeta: mergeReviewMeta(local.reviewMeta, remote.reviewMeta),
+    mockResults: mergeMockResults(local.mockResults, remote.mockResults)
   };
 }
 
@@ -255,6 +286,130 @@ export function reconcileCards(
   };
 }
 
+/** A row of `flashcard_collections`: `collection` null once it was deleted. */
+export type RemoteCollection = { id: string; collection: FlashcardCollection | null };
+
+/** Null for a row that cannot be read, which must not pass for a deleted one. */
+export function parseRemoteCollection(row: {
+  collection_id: unknown;
+  collection: unknown;
+}): RemoteCollection | null {
+  if (typeof row.collection_id !== 'string' || row.collection_id.length === 0) {
+    return null;
+  }
+
+  const id = row.collection_id;
+
+  if (row.collection == null) {
+    return { id, collection: null };
+  }
+
+  const [collection] = sanitizeFlashcardCollections([{ ...asRecord(row.collection), id }]);
+
+  return collection ? { id, collection } : null;
+}
+
+export type CollectionSync = {
+  /** The collections this browser should hold. */
+  collections: FlashcardCollection[];
+  /** Collections to send (null: deleted). */
+  push: RemoteCollection[];
+};
+
+type CollectionMap = Map<string, FlashcardCollection>;
+
+function byId(collections: readonly FlashcardCollection[]): CollectionMap {
+  return new Map(collections.map((collection) => [collection.id, collection]));
+}
+
+function sameCollection(left?: FlashcardCollection, right?: FlashcardCollection) {
+  return JSON.stringify(left) === JSON.stringify(right);
+}
+
+function storeOf(collection?: FlashcardCollection): FlashcardStore {
+  return { overrides: collection ? [collection] : [], hidden: [] };
+}
+
+/** What the account holds now: what it held at the last sync with the rows changed since. */
+export function applyCollectionRows(
+  base: readonly FlashcardCollection[],
+  rows: readonly RemoteCollection[]
+): FlashcardCollection[] {
+  const collections = byId(base);
+
+  for (const { id, collection } of rows) {
+    if (collection) {
+      collections.set(id, collection);
+    } else {
+      collections.delete(id);
+    }
+  }
+
+  return [...collections.values()];
+}
+
+/**
+ * Brings the collections level with the account, one at a time. `base` is what
+ * both held at the last sync, `remote` what the account holds now. A collection
+ * changed on one side only takes that side (a deletion too); changed on both,
+ * its cards are merged against `base`.
+ */
+export function reconcileCollections(
+  local: readonly FlashcardCollection[],
+  base: readonly FlashcardCollection[],
+  remote: readonly FlashcardCollection[]
+): CollectionSync {
+  const mine = byId(local);
+  const before = byId(base);
+  const theirs = byId(remote);
+  const collections: FlashcardCollection[] = [];
+  const push: RemoteCollection[] = [];
+
+  for (const id of new Set([...mine.keys(), ...theirs.keys()])) {
+    const here = mine.get(id);
+    const there = theirs.get(id);
+    const last = before.get(id);
+    let kept: FlashcardCollection | undefined;
+
+    if (sameCollection(here, last)) {
+      kept = there;
+    } else if (sameCollection(there, last)) {
+      kept = here;
+    } else {
+      [kept] = mergeFlashcardStores(storeOf(here), storeOf(there), storeOf(last)).overrides;
+    }
+
+    if (kept) {
+      collections.push(kept);
+    }
+
+    if (!sameCollection(kept, there)) {
+      push.push({ id, collection: kept ?? null });
+    }
+  }
+
+  return { collections, push };
+}
+
+/** In the account's order; a collection it does not list goes last. */
+export function orderCollections(
+  collections: readonly FlashcardCollection[],
+  order: readonly string[]
+): FlashcardCollection[] {
+  const place = new Map(order.map((id, index) => [id, index]));
+  const placeOf = (collection: FlashcardCollection) => place.get(collection.id) ?? order.length;
+
+  return [...collections].sort((left, right) => placeOf(left) - placeOf(right));
+}
+
+function readLocalStore(): FlashcardStore {
+  return readPersistedValue(
+    FLASHCARD_COLLECTIONS_KEY,
+    EMPTY_FLASHCARD_STORE,
+    sanitizeFlashcardStore
+  );
+}
+
 function readLocalReviews(): ReviewStore {
   return readPersistedValue(FLASHCARD_REVIEWS_KEY, EMPTY_REVIEW_STORE, sanitizeReviewStore);
 }
@@ -263,27 +418,35 @@ export function readLocalAccountData(): AccountData {
   const reviews = readLocalReviews();
 
   return {
-    store: readPersistedValue(
-      FLASHCARD_COLLECTIONS_KEY,
-      EMPTY_FLASHCARD_STORE,
-      sanitizeFlashcardStore
-    ),
+    collectionOrder: readLocalCollections().map((collection) => collection.id),
     settings: readLocalSettings(),
-    reviewMeta: { newDay: reviews.newDay, newCount: reviews.newCount }
+    reviewMeta: { newDay: reviews.newDay, newCount: reviews.newCount },
+    mockResults: readMockResults()
   };
+}
+
+export function readLocalCollections(): FlashcardCollection[] {
+  return readLocalStore().overrides;
 }
 
 export function readLocalCards(): Record<string, ReviewCard> {
   return readLocalReviews().cards;
 }
 
+type LocalRows = {
+  collections?: FlashcardCollection[];
+  cards?: Record<string, ReviewCard>;
+};
+
 /**
- * Makes this browser hold exactly `data` (and `cards`, when given), without
+ * Makes this browser hold exactly `data` (and the collections and cards, when given), without
  * reporting it as a change: a synced setting the data does not have is
  * removed here too. Only the keys whose value differs are written, and only
  * their open pages refresh.
  */
-export function writeLocalAccountData(data: AccountData, cards?: Record<string, ReviewCard>) {
+export function writeLocalAccountData(data: AccountData, { collections, cards }: LocalRows = {}) {
+  const localStore = readLocalStore();
+  const store: FlashcardStore = collections ? { overrides: collections, hidden: [] } : localStore;
   const local = readLocalAccountData();
   const localReviews = readLocalReviews();
   const reviews: ReviewStore = { cards: cards ?? localReviews.cards, ...data.reviewMeta };
@@ -296,8 +459,8 @@ export function writeLocalAccountData(data: AccountData, cards?: Record<string, 
   withoutSyncedChanges(() => {
     const changed: string[] = [];
 
-    if (JSON.stringify(local.store) !== JSON.stringify(data.store)) {
-      writeStorageItem(FLASHCARD_COLLECTIONS_KEY, JSON.stringify(data.store));
+    if (JSON.stringify(localStore) !== JSON.stringify(store)) {
+      writeStorageItem(FLASHCARD_COLLECTIONS_KEY, JSON.stringify(store));
       changed.push(FLASHCARD_COLLECTIONS_KEY);
     }
 
@@ -306,6 +469,16 @@ export function writeLocalAccountData(data: AccountData, cards?: Record<string, 
       changed.push(FLASHCARD_REVIEWS_KEY);
     }
 
+    if (JSON.stringify(local.mockResults) !== JSON.stringify(data.mockResults)) {
+      writeStorageItem(MOCK_TEST_RESULTS_KEY, JSON.stringify(data.mockResults));
+      changed.push(MOCK_TEST_RESULTS_KEY);
+    }
+
     [...changed, ...writeLocalSettings(settings)].forEach(notifyStorageKey);
   });
+}
+
+/** Removes everything the account holds from this browser, without reporting it as a change. */
+export function clearLocalAccountData() {
+  writeLocalAccountData(EMPTY_ACCOUNT_DATA, { collections: [], cards: {} });
 }
