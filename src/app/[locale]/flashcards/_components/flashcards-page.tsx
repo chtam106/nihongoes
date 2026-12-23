@@ -237,7 +237,7 @@ function CollectionGroup({ title, collections, defaultOpen = false }: Collection
 
   return (
     <Stack spacing={1.5}>
-      <Heading component="h2" scale="subsection">
+      <Heading component="h2" scale="collapse">
         <ButtonBase
           onClick={() => setOpen((previous) => !previous)}
           aria-expanded={open}

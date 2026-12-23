@@ -61,7 +61,7 @@ function ParticleGuide() {
           cursor: 'pointer'
         }}
       >
-        <Heading scale="subsection" component="h2">
+        <Heading scale="collapse" component="h2">
           {t('particlePractice.guideTitle')}
         </Heading>
         <ExpandMoreOutlinedIcon

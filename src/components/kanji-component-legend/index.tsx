@@ -69,7 +69,7 @@ export function KanjiComponentLegend({ collapsible = false }: KanjiComponentLege
   );
 
   const heading = (
-    <Heading scale="subsection" component="h2">
+    <Heading scale={collapsible ? 'collapse' : 'subsection'} component="h2">
       {t('kanji.componentsLegendHeading')}
     </Heading>
   );
