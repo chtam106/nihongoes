@@ -90,6 +90,11 @@ const narrate = ([ja, en, vi]: DrillText, pauseAfterMs?: number): ListeningLine 
   pauseAfterMs
 });
 
+const guide = (text: DrillText, pauseAfterMs?: number): ListeningLine => ({
+  ...narrate(text, pauseAfterMs),
+  guide: true
+});
+
 const say = ([speakerId, ja, en, vi]: DrillLine): ListeningLine => ({
   speakerId,
   ja,
@@ -98,7 +103,7 @@ const say = ([speakerId, ja, en, vi]: DrillLine): ListeningLine => ({
 
 /** How the tape gives the example's answer before the questions begin. */
 const exampleAnswer = (answer: number) =>
-  narrate(
+  guide(
     [
       `いちばん いい ものは ${QUESTION_NUMBERS[answer]}です。ですから、こたえは このように かきます。では、はじめます。`,
       `The best answer is number ${answer + 1}, so it is marked like this. Now we begin.`,
@@ -119,8 +124,17 @@ function drillExercise<Item extends { answer: number }>(
   questionOf: (item: Item, id: string) => ListeningQuestion
 ): ListeningExercise {
   const parts = [
-    [narrate(instruction, INSTRUCTION_PAUSE_MS)],
-    [narrate(EXAMPLE_NUMBER, NUMBER_PAUSE_MS), ...linesOf(example), exampleAnswer(example.answer)],
+    [guide(instruction, INSTRUCTION_PAUSE_MS)],
+    [
+      narrate(EXAMPLE_NUMBER, NUMBER_PAUSE_MS),
+      // Its scene and question are translated in the player: the example is not scored.
+      ...linesOf(example).map((line) =>
+        line.speakerId === NARRATOR.id && !CHOICE_NUMBERS.includes(line.ja)
+          ? { ...line, guide: true }
+          : line
+      ),
+      exampleAnswer(example.answer)
+    ],
     ...items.map((item, index) => [
       narrate(
         [QUESTION_NUMBERS[index], `Question ${index + 1}.`, `Câu ${index + 1}.`],

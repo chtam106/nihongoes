@@ -57,6 +57,17 @@ describe('listening exercises', () => {
     }
   });
 
+  it('translates only the instruction and the example in the player, never a scored question', () => {
+    for (const exercise of LISTENING_EXERCISES.n5) {
+      const firstQuestion = exercise.drill?.partStarts[2] ?? 0;
+
+      expect(
+        exercise.lines.findLastIndex((line) => line.guide),
+        exercise.id
+      ).toBe(firstQuestion - 1);
+    }
+  });
+
   it('gives every kanji in a line its furigana, so the transcript can time it', () => {
     for (const exercise of LISTENING_LEVELS.flatMap((level) => LISTENING_EXERCISES[level])) {
       for (const line of exercise.lines) {

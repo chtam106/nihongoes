@@ -3,6 +3,7 @@
  * Pure (no React), so `scripts/voicevox-audio.ts` makes one clip per line from the same texts
  * the page speaks, and the pauses stay in code: change them here, no clip is remade.
  */
+import type { Bilingual } from '@/types/course.ts';
 import type { MockMondai, MockQuestion, MockSection, MockTest } from '@/types/mock-test.ts';
 import type { DialoguePlayLine } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
@@ -38,6 +39,14 @@ const ANNOUNCEMENT_PAUSE_MS = 2000;
 const TAPE_OPENING =
   'これから ちょうかいの しけんを はじめます。もんだいようしを あけて ください。もんだいようしに メモを とっても いいです。';
 const TAPE_CLOSING = 'これで ちょうかいの しけんを おわります。';
+const TAPE_OPENING_TRANSLATION: Bilingual = {
+  en: 'The listening test begins now. Please open the question booklet. You may take notes in it.',
+  vi: 'Phần thi nghe bắt đầu. Hãy mở tập đề. Bạn có thể ghi chú vào tập đề.'
+};
+const TAPE_CLOSING_TRANSLATION: Bilingual = {
+  en: 'This is the end of the listening test.',
+  vi: 'Phần thi nghe kết thúc tại đây.'
+};
 /** How the real test reads the numbers before spoken choices. */
 const CHOICE_NUMBERS = ['いち', 'に', 'さん', 'よん'];
 
@@ -46,6 +55,15 @@ function exampleAnswerText(mondaiNumber: number, answer: number): string {
   const choice = `${answer + 1}ばん`;
 
   return `いちばん いい ものは ${choice}です。かいとうようしの もんだい${mondaiNumber}の れいの ところを みて ください。いちばん いい ものは ${choice}ですから、こたえは このように かきます。では、はじめます。`;
+}
+
+function exampleAnswerTranslation(mondaiNumber: number, answer: number): Bilingual {
+  const n = answer + 1;
+
+  return {
+    en: `The best answer is number ${n}. Look at the example for part ${mondaiNumber} on the answer sheet. The best answer is number ${n}, so it is marked like this. Now we begin.`,
+    vi: `Đáp án đúng nhất là số ${n}. Hãy xem chỗ câu ví dụ của phần ${mondaiNumber} trên phiếu trả lời. Đáp án đúng nhất là số ${n}, nên đánh dấu như thế này. Bây giờ bắt đầu.`
+  };
 }
 
 /**
@@ -141,6 +159,8 @@ export type ListeningTape = {
   lines: DialoguePlayLine[];
   /** Per line, the question it belongs to (`もんだい2 3ばん`), null in an announcement or instruction. */
   labels: (string | null)[];
+  /** Per line, what an announcement, instruction or the example's narrator says; undefined on a question's lines. */
+  translations: (Bilingual | undefined)[];
 };
 
 /**
@@ -152,9 +172,11 @@ export function listeningTapeLines(section: MockSection): ListeningTape {
   const starts = mondaiStartNumbers(section);
   const lines: DialoguePlayLine[] = [];
   const labels: (string | null)[] = [];
-  const push = (line: DialoguePlayLine, label: string | null) => {
+  const translations: (Bilingual | undefined)[] = [];
+  const push = (line: DialoguePlayLine, label: string | null, translation?: Bilingual) => {
     lines.push(line);
     labels.push(label);
+    translations.push(translation);
   };
   const narrator = (mondai: MockMondai, text: string, pauseAfterMs: number) => ({
     ...tapeLine(text, undefined, mondai),
@@ -163,26 +185,35 @@ export function listeningTapeLines(section: MockSection): ListeningTape {
   const first = section.mondai[0];
 
   if (first) {
-    push(narrator(first, TAPE_OPENING, ANNOUNCEMENT_PAUSE_MS), null);
+    push(narrator(first, TAPE_OPENING, ANNOUNCEMENT_PAUSE_MS), null, TAPE_OPENING_TRANSLATION);
   }
 
   section.mondai.forEach((mondai, mondaiIndex) => {
     const mondaiNumber = mondaiIndex + 1;
 
-    push(narrator(mondai, mondai.instruction, INSTRUCTION_PAUSE_MS), null);
+    push(
+      narrator(mondai, mondai.instruction, INSTRUCTION_PAUSE_MS),
+      null,
+      mondai.instructionTranslation
+    );
 
     if (mondai.example) {
       const label = `もんだい${mondaiNumber} れい`;
 
       push(narrator(mondai, 'れい', NUMBER_PAUSE_MS), label);
-      questionTape(mondai.example, mondai).forEach((line) => push(line, label));
+      const { script = [], scriptQuestionTranslation } = mondai.example;
+      // The scene and question; the example is not scored, so its translation gives nothing away.
+      const said = [...script.map((line) => line.translation), scriptQuestionTranslation];
+
+      questionTape(mondai.example, mondai).forEach((line, index) => push(line, label, said[index]));
       push(
         narrator(
           mondai,
           exampleAnswerText(mondaiNumber, mondai.example.answer),
           ANNOUNCEMENT_PAUSE_MS
         ),
-        label
+        label,
+        exampleAnswerTranslation(mondaiNumber, mondai.example.answer)
       );
     }
 
@@ -198,10 +229,10 @@ export function listeningTapeLines(section: MockSection): ListeningTape {
   const last = section.mondai.at(-1);
 
   if (last) {
-    push(narrator(last, TAPE_CLOSING, 0), null);
+    push(narrator(last, TAPE_CLOSING, 0), null, TAPE_CLOSING_TRANSLATION);
   }
 
-  return { lines, labels };
+  return { lines, labels, translations };
 }
 
 /** Every clip a test's listening can play (the tape and the review replays), one per text and voice. */

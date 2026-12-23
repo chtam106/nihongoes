@@ -643,12 +643,20 @@ export const n5MockTest1: MockTest = {
           kind: 'taskListening',
           instruction:
             'もんだい１では、はじめに しつもんを きいて ください。それから はなしを きいて、もんだいようしの １から４の なかから、いちばん いい ものを ひとつ えらんで ください。',
+          instructionTranslation: {
+            en: 'In part 1, first listen to the question. Then listen to the talk and choose the best answer from 1 to 4 on the question sheet.',
+            vi: 'Ở phần 1, trước tiên hãy nghe câu hỏi. Sau đó nghe hội thoại và chọn một đáp án đúng nhất từ 1 đến 4 trong đề.'
+          },
           speakers: SPEAKERS,
           example: {
             id: 'l1-example',
             script: [
               {
-                ja: 'おとこの ひとと おんなの ひとが はなして います。おとこの ひとは あした どこへ いきますか。'
+                ja: 'おとこの ひとと おんなの ひとが はなして います。おとこの ひとは あした どこへ いきますか。',
+                translation: {
+                  en: 'A man and a woman are talking. Where is the man going tomorrow?',
+                  vi: 'Một người nam và một người nữ đang nói chuyện. Ngày mai người nam đi đâu?'
+                }
               },
               { speakerId: 'f', ja: 'あした どこかへ いきますか。' },
               { speakerId: 'm', ja: 'ええ、としょかんへ いきます。' },
@@ -656,6 +664,10 @@ export const n5MockTest1: MockTest = {
               { speakerId: 'm', ja: 'デパートは あさって いきます。' }
             ],
             scriptQuestion: 'おとこの ひとは あした どこへ いきますか。',
+            scriptQuestionTranslation: {
+              en: 'Where is the man going tomorrow?',
+              vi: 'Ngày mai người nam đi đâu?'
+            },
             choices: ['デパート', 'としょかん', 'がっこう', 'ゆうびんきょく'],
             answer: 1,
             explanation: {
@@ -880,12 +892,20 @@ export const n5MockTest1: MockTest = {
           kind: 'pointListening',
           instruction:
             'もんだい２では、はじめに しつもんを きいて ください。それから はなしを きいて、もんだいようしの １から４の なかから、いちばん いい ものを ひとつ えらんで ください。',
+          instructionTranslation: {
+            en: 'In part 2, first listen to the question. Then listen to the talk and choose the best answer from 1 to 4 on the question sheet.',
+            vi: 'Ở phần 2, trước tiên hãy nghe câu hỏi. Sau đó nghe hội thoại và chọn một đáp án đúng nhất từ 1 đến 4 trong đề.'
+          },
           speakers: SPEAKERS,
           example: {
             id: 'l2-example',
             script: [
               {
-                ja: 'おとこの ひとと おんなの ひとが はなして います。おんなの ひとは きのう なにを しましたか。'
+                ja: 'おとこの ひとと おんなの ひとが はなして います。おんなの ひとは きのう なにを しましたか。',
+                translation: {
+                  en: 'A man and a woman are talking. What did the woman do yesterday?',
+                  vi: 'Một người nam và một người nữ đang nói chuyện. Hôm qua người nữ đã làm gì?'
+                }
               },
               { speakerId: 'm', ja: 'きのうは なにを しましたか。' },
               { speakerId: 'f', ja: 'ともだちと プールへ いって、およぎました。' },
@@ -893,6 +913,10 @@ export const n5MockTest1: MockTest = {
               { speakerId: 'f', ja: 'えいがは らいしゅう みます。' }
             ],
             scriptQuestion: 'おんなの ひとは きのう なにを しましたか。',
+            scriptQuestionTranslation: {
+              en: 'What did the woman do yesterday?',
+              vi: 'Hôm qua người nữ đã làm gì?'
+            },
             choices: [
               'えいがを みました',
               'プールで およぎました',
@@ -1055,12 +1079,24 @@ export const n5MockTest1: MockTest = {
           kind: 'utteranceListening',
           instruction:
             'もんだい３では、ばめんの せつめいを よみながら しつもんを きいて ください。その ひとは なんと いいますか。１から３の なかから、いちばん いい ものを ひとつ えらんで ください。',
+          instructionTranslation: {
+            en: 'In part 3, listen to the question while looking at the situation. What does that person say? Choose the best answer from 1 to 3.',
+            vi: 'Ở phần 3, hãy vừa xem tình huống vừa nghe câu hỏi. Người đó sẽ nói thế nào? Chọn một đáp án đúng nhất từ 1 đến 3.'
+          },
           speakers: SPEAKERS,
           example: {
             id: 'l3-example',
             situation: 'あさ、がっこうで せんせいに あいました。',
             situationPicture: 'greetTeacher',
-            script: [{ ja: 'あさ、せんせいに あいました。なんと いいますか。' }],
+            script: [
+              {
+                ja: 'あさ、せんせいに あいました。なんと いいますか。',
+                translation: {
+                  en: 'You meet your teacher in the morning. What do you say?',
+                  vi: 'Buổi sáng, bạn gặp giáo viên. Bạn nói thế nào?'
+                }
+              }
+            ],
             spokenChoices: ['おはようございます。', 'こんばんは。', 'おやすみなさい。'],
             answer: 0,
             explanation: {
@@ -1144,6 +1180,10 @@ export const n5MockTest1: MockTest = {
           kind: 'quickResponse',
           instruction:
             'もんだい４は、えなどが ありません。ぶんを きいて、１から３の なかから、いちばん いい ものを ひとつ えらんで ください。',
+          instructionTranslation: {
+            en: 'Part 4 has no pictures. Listen to the sentence and choose the best answer from 1 to 3.',
+            vi: 'Phần 4 không có tranh. Hãy nghe câu nói và chọn một đáp án đúng nhất từ 1 đến 3.'
+          },
           speakers: SPEAKERS,
           example: {
             id: 'l4-example',

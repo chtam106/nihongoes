@@ -2,9 +2,12 @@
 
 import PauseCircleOutlined from '@mui/icons-material/PauseCircleOutlined';
 import PlayCircleOutlined from '@mui/icons-material/PlayCircleOutlined';
+import { useState } from 'react';
 import { Box, Button, Typography } from '@mui/material';
 import { AudioTransport } from '@/components/audio-transport';
 import { HintText } from '@/components/hint-text';
+import { SpeedButton } from '@/components/speed-button';
+import { DEFAULT_LISTENING_SPEED, type ListeningSpeed } from '@/constants/listening/speed.ts';
 import type { MockMondai, MockQuestion, MockSection } from '@/types/mock-test.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import {
@@ -14,6 +17,7 @@ import {
 } from '@/constants/mock-tests/tape.ts';
 import { useDialoguePlayer, usePreloadLines } from '@/utils/dialogue-player.ts';
 import { useSpeechEnabled } from '@/utils/speech.ts';
+import { useUserPreferences } from '@/utils/user-preferences.ts';
 
 type ListeningPlayerProps = {
   question: MockQuestion;
@@ -59,11 +63,11 @@ export type ListeningTapeStatus = 'ready' | 'playing' | 'paused' | 'done';
  * (per the user's choice). `current` labels the question being read (`もんだい2 3ばん`, null in an
  * announcement or instruction).
  */
-export function useListeningTape(section: MockSection) {
+export function useListeningTape(section: MockSection, speed: ListeningSpeed) {
   const canSpeak = useSpeechEnabled();
-  const { lines, labels } = listeningTapeLines(section);
+  const { lines, labels, translations } = listeningTapeLines(section);
   const starts = tapeSegmentStarts(labels);
-  const player = useDialoguePlayer(lines);
+  const player = useDialoguePlayer(lines, speed);
   usePreloadLines(lines, canSpeak);
   const at = player.index ?? player.last;
   const status: ListeningTapeStatus =
@@ -74,7 +78,10 @@ export function useListeningTape(section: MockSection) {
     canSpeak,
     status,
     current: at === null ? null : labels[at],
+    /** What the announcement, instruction or example answer being read says. */
+    translation: at === null ? undefined : translations[at],
     times: player.times,
+    lineProgress: player.lineProgress,
     seek: player.seek,
     hasPrevious: part > 0,
     hasNext: part >= 0 && part < starts.length - 1,
@@ -95,8 +102,10 @@ type ListeningTapeControlProps = {
  * bar with the time played and the length of the tape.
  */
 export function ListeningTapeControl({ section }: ListeningTapeControlProps) {
-  const { t } = useTranslation();
-  const tape = useListeningTape(section);
+  const { t, locale } = useTranslation();
+  const [speed, setSpeed] = useState<ListeningSpeed>(DEFAULT_LISTENING_SPEED);
+  const [preferences] = useUserPreferences();
+  const tape = useListeningTape(section, speed);
 
   if (!tape.canSpeak) {
     return (
@@ -109,6 +118,7 @@ export function ListeningTapeControl({ section }: ListeningTapeControlProps) {
   const playing = tape.status === 'playing';
   const ready = tape.status === 'ready';
   const done = tape.status === 'done';
+  const caption = !ready && !done && preferences.showTranslation ? tape.translation : undefined;
   const mainLabel = playing
     ? t('mockTest.tapePause')
     : ready
@@ -129,10 +139,12 @@ export function ListeningTapeControl({ section }: ListeningTapeControlProps) {
       replay={{ label: t('mockTest.tapeReplay'), onClick: tape.replay, disabled: ready }}
       times={tape.times}
       onSeek={tape.seek}
+      extra={<SpeedButton speed={speed} onChange={setSpeed} />}
+      caption={caption && { text: caption[locale], progress: tape.lineProgress }}
       status={
         <>
-          {!ready && !done && tape.current === null && t('mockTest.tapeInstruction')}
-          {!ready && !done && tape.current !== null && (
+          {!ready && !done && tape.current === null && !caption && t('mockTest.tapeInstruction')}
+          {!ready && !done && tape.current !== null && !caption && (
             <Box component="span" lang="ja">
               {tape.current}
             </Box>
