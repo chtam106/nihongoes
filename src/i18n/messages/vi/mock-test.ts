@@ -24,20 +24,21 @@ export const mockTest = {
   paperDetailsLead: '{minutes} phút, {questions} câu',
   mondaiLine: 'もんだい{number}: {count} câu',
   higherLevelsNote:
-    'Các cấp cao hơn giữ những dạng này và thêm dạng mới, như 用法 (cách dùng từ), 統合理解 (đọc so sánh hai văn bản) hay 概要理解 (nghe nắm ý chính).',
+    'Các cấp cao hơn giữ những dạng này và thêm dạng mới: từ N4 có 用法 (cách dùng từ), từ N3 có 概要理解 (nghe nắm ý chính), N2 và N1 có 統合理解 (đọc so sánh hai văn bản).',
   kinds: {
     kanjiReading: 'Chọn cách đọc bằng hiragana của từ kanji được gạch chân.',
     orthography: 'Từ gạch chân viết bằng hiragana, chọn cách viết đúng bằng kanji hoặc katakana.',
     contextualVocab: 'Chọn từ hợp nghĩa để điền vào chỗ trống trong câu.',
     paraphrase: 'Chọn câu có nghĩa gần nhất với câu có từ được gạch chân.',
+    usage: 'Cho sẵn một từ, chọn câu dùng từ đó đúng trong bốn câu.',
     grammarForm: 'Chọn trợ từ, mẫu ngữ pháp hoặc cách chia hợp với câu để điền vào chỗ trống.',
     sentenceComposition:
       'Câu có bốn chỗ trống: sắp xếp bốn phần cho đúng rồi chọn phần nằm ở chỗ ★.',
     textGrammar: 'Đọc một đoạn văn ngắn và chọn từ hoặc cách nói hợp mạch văn cho từng chỗ trống.',
     shortReading:
-      'Đọc đoạn văn ngắn (khoảng 80 chữ: thư, ghi chú, thông báo) và trả lời một câu hỏi về nội dung.',
+      'Đọc đoạn văn ngắn (khoảng 80 chữ ở N5, 100-200 chữ ở N4: thư, ghi chú, thông báo) và trả lời một câu hỏi về nội dung.',
     midReading:
-      'Đọc đoạn văn dài hơn (khoảng 250 chữ: nhật ký, bài viết) và trả lời các câu hỏi về lý do, ý chính.',
+      'Đọc đoạn văn dài hơn (khoảng 250 chữ ở N5, 450 chữ ở N4: nhật ký, bài viết) và trả lời các câu hỏi về lý do, ý chính.',
     infoRetrieval: 'Tìm thông tin cần thiết trong một tờ thông báo, quảng cáo hoặc lịch.',
     taskListening:
       'Nghe câu hỏi trước, nghe hội thoại rồi chọn việc người nói sẽ làm tiếp theo. Đề in sẵn các lựa chọn.',

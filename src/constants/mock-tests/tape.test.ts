@@ -8,7 +8,7 @@ import {
   tapeSegmentStarts
 } from './tape.ts';
 
-describe.each(MOCK_TESTS.n5)('listeningTapeLines: $id', (test) => {
+describe.each([...MOCK_TESTS.n5, ...MOCK_TESTS.n4])('listeningTapeLines: $id', (test) => {
   const listening = test.sections.find((section) => section.score === 'listening');
 
   if (!listening) {

@@ -24,22 +24,23 @@ export const mockTest = {
   paperDetailsLead: '{minutes} minutes, {questions} questions',
   mondaiLine: 'もんだい{number}: {count} questions',
   higherLevelsNote:
-    'Higher levels keep these types and add others, such as 用法 (word usage), 統合理解 (comparing two texts) and 概要理解 (listening for the gist).',
+    'Higher levels keep these types and add others: 用法 (word usage) from N4, 概要理解 (listening for the gist) from N3 and 統合理解 (comparing two texts) at N2 and N1.',
   kinds: {
     kanjiReading: 'Choose the hiragana reading of the underlined kanji word.',
     orthography:
       'The underlined word is in hiragana, choose how it is written in kanji or katakana.',
     contextualVocab: 'Choose the word that fits the blank in the sentence.',
     paraphrase: 'Choose the sentence closest in meaning to the one with the underlined word.',
+    usage: 'A word is given: choose the one of four sentences that uses it correctly.',
     grammarForm: 'Choose the particle, grammar pattern or verb form that fits the blank.',
     sentenceComposition:
       'The sentence has four blanks: put the four pieces in order, then choose the one that goes in the ★ blank.',
     textGrammar:
       'Read a short text and choose the word or phrase that fits the flow at each blank.',
     shortReading:
-      'Read a short text (about 80 characters: a letter, note or notice) and answer one question about it.',
+      'Read a short text (about 80 characters at N5, 100-200 at N4: a letter, note or notice) and answer one question about it.',
     midReading:
-      'Read a longer text (about 250 characters: a diary or an essay) and answer questions on reasons and the main point.',
+      'Read a longer text (about 250 characters at N5, 450 at N4: a diary or an essay) and answer questions on reasons and the main point.',
     infoRetrieval: 'Find the information you need in a notice, advert or timetable.',
     taskListening:
       'Hear the question first, then the talk, and choose what the speaker will do next. The choices are printed.',

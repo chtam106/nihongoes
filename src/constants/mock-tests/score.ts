@@ -18,9 +18,13 @@ export const N5_SCORE_RULE: MockScoreRule = {
   passTotal: 80
 };
 
-/** The scoring of each level that has tests (N5 only for now). */
+/** N4: the same two scores and minimums as N5, pass at 90 of 180. */
+export const N4_SCORE_RULE: MockScoreRule = { ...N5_SCORE_RULE, passTotal: 90 };
+
+/** The scoring of each level that has tests. */
 export const MOCK_SCORE_RULES: Partial<Record<MockLevel, MockScoreRule>> = {
-  n5: N5_SCORE_RULE
+  n5: N5_SCORE_RULE,
+  n4: N4_SCORE_RULE
 };
 
 export function mockScoreRuleOf(level: MockLevel): MockScoreRule {
