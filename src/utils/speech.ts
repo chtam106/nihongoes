@@ -74,6 +74,8 @@ type SpeakOptions = {
   onInterrupt?: () => void;
   /** Playback speed (1: normal), only the listening exercises change it. */
   rate?: number;
+  /** Where in the VOICEVOX clip to start, in seconds (Web Speech always starts over). */
+  startAt?: number;
 };
 
 /** The interrupt callback of whoever speaks now (a dialogue being read through). */
@@ -135,7 +137,7 @@ export function speakJapanese(text: string, voice?: number, options: SpeakOption
   takeOverSpeech(options.onInterrupt ?? null);
   stopAllAudio();
 
-  const { onEnd, rate = 1 } = options;
+  const { onEnd, rate = 1, startAt = 0 } = options;
 
   if (isVoicevoxAudioAvailable()) {
     const speaker = voice ?? READING_VOICES[preferences.readingVoice];
@@ -149,7 +151,8 @@ export function speakJapanese(text: string, voice?: number, options: SpeakOption
         ? browser
         : () => playVoicevoxAudio(text, VOICEVOX_VOCAB_SPEAKER, browser, onEnd, rate),
       onEnd,
-      rate
+      rate,
+      startAt
     );
 
     return;

@@ -23,6 +23,8 @@ const pendingPreloads = new Set<HTMLAudioElement>();
 let audioElement: HTMLAudioElement | null = null;
 /** Bumped on every play and stop, so a late error from an older clip is ignored. */
 let playToken = 0;
+/** Where the clip being loaded will start, in seconds, until it is there (null: it is). */
+let pendingStart: number | null = null;
 
 /**
  * How far into its clip the voice is, in ms, while the clip of `text` in `voice` is the one loaded
@@ -35,7 +37,7 @@ export function voicevoxPlaybackMs(text: string, voice: number): number | undefi
   }
 
   return audioElement.src.includes(voicevoxAudioPath(text, voice))
-    ? audioElement.currentTime * 1000
+    ? (pendingStart ?? audioElement.currentTime) * 1000
     : undefined;
 }
 
@@ -159,7 +161,9 @@ export function playVoicevoxAudio(
   onMissing: () => void,
   onEnd?: () => void,
   /** Playback speed (1: as recorded). The browser keeps the pitch. */
-  rate = 1
+  rate = 1,
+  /** Where in the clip to start, in seconds (a jump on the progress bar). */
+  startAt = 0
 ): void {
   const path = voicevoxAudioPath(text, voice);
 
@@ -172,6 +176,8 @@ export function playVoicevoxAudio(
   }
 
   requestedPaths.add(path);
+
+  pendingStart = startAt;
 
   const token = playToken;
   const audio = audioElement ?? new Audio();
@@ -192,6 +198,13 @@ export function playVoicevoxAudio(
   audio.onloadedmetadata = () => {
     if (token === playToken) {
       rememberClipLength(path, audio);
+
+      // Only now: a clip has no position to move to before its metadata is loaded.
+      if (startAt > 0) {
+        audio.currentTime = startAt;
+      }
+
+      pendingStart = null;
     }
   };
   audio.onended = () => {

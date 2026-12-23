@@ -75,6 +75,7 @@ export function useListeningTape(section: MockSection) {
     status,
     current: at === null ? null : labels[at],
     times: player.times,
+    seek: player.seek,
     hasPrevious: part > 0,
     hasNext: part >= 0 && part < starts.length - 1,
     toggle: player.toggle,
@@ -127,6 +128,7 @@ export function ListeningTapeControl({ section }: ListeningTapeControlProps) {
       next={{ label: t('mockTest.tapeNext'), onClick: tape.next, disabled: !tape.hasNext }}
       replay={{ label: t('mockTest.tapeReplay'), onClick: tape.replay, disabled: ready }}
       times={tape.times}
+      onSeek={tape.seek}
       status={
         <>
           {!ready && !done && tape.current === null && t('mockTest.tapeInstruction')}
