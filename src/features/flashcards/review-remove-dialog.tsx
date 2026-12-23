@@ -17,6 +17,7 @@ import {
   Stack,
   Typography
 } from '@mui/material';
+import { DialogCloseButton } from '@/components/dialog-close-button';
 import { isDefaultCollectionId } from '@/constants/flashcards/collections.ts';
 import { groupDefaultCollections } from '@/constants/flashcards/default-collection-groups.ts';
 import { notifyReviewRemoved } from '@/features/flashcards/review-toast.tsx';
@@ -182,7 +183,10 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
         maxWidth="xs"
         fullWidth
       >
-        <DialogTitle sx={{ fontWeight: 600 }}>{t('flashcards.reviewRemoveTitle')}</DialogTitle>
+        <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>
+          {t('flashcards.reviewRemoveTitle')}
+        </DialogTitle>
+        <DialogCloseButton onClick={onClose} />
         <DialogContent>
           <Stack spacing={2}>
             <Typography variant="body1" color="text.secondary">
@@ -282,11 +286,12 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
         </DialogActions>
       </Dialog>
       <Dialog open={confirmOpen} onClose={closeConfirm} maxWidth="xs" fullWidth>
-        <DialogTitle sx={{ fontWeight: 600 }}>
+        <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>
           {everything
             ? t('flashcards.reviewRemoveAllTitle')
             : t('flashcards.reviewRemoveConfirmTitle')}
         </DialogTitle>
+        <DialogCloseButton onClick={closeConfirm} />
         <DialogContent>
           <DialogContentText>
             {everything

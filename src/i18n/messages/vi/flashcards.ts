@@ -40,6 +40,7 @@ export const flashcards = {
   contextChatGpt: 'ChatGPT',
   saveHint:
     'Lưu card vào collection: chuột phải hoặc nhấn giữ card trong bài học, hoặc bôi đen chữ rồi bấm S.',
+  saveHintTouch: 'Lưu card vào collection: nhấn giữ card trong bài học.',
   previousCollection: 'Previous collection',
   nextCollection: 'Next collection',
   studyEmpty: 'Collection này chưa có card. Hãy lưu từ từ flashcard từ vựng.',
@@ -67,7 +68,8 @@ export const flashcards = {
   grammarInLesson: 'Xem trong bài: {course} / {lesson}',
   reviewFlipHint: 'Bấm vào card để lật mặt.',
   reviewHowTo:
-    'Bấm vào card để lật mặt. Phím tắt: phím cách để lật card, 1-2 để chọn, Z để hoàn tác, D để đọc to, C để mở ChatGPT, G để mở Google Translate. Trên điện thoại: vuốt phải là Đã nhớ, vuốt trái là Chưa nhớ.',
+    'Bấm vào card để lật mặt. Phím tắt: phím cách để lật card, 1-2 để chọn, Z để hoàn tác, D để đọc to, C để mở ChatGPT, G để mở Google Translate.',
+  reviewHowToTouch: 'Bấm vào card để lật mặt. Vuốt phải là Đã nhớ, vuốt trái là Chưa nhớ.',
   reviewDueBadge: '{count} card cần ôn hôm nay',
   reviewPoolSize: 'Ôn tối đa mỗi ngày',
   reviewPoolSizeValue: '{count} card',

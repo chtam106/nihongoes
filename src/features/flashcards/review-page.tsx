@@ -58,6 +58,7 @@ import { SaveCardProvider } from '@/features/flashcards/save-card-gesture.tsx';
 import { useFlashcardCollections } from '@/features/flashcards/use-flashcard-collections.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { keyboardHintSx, touchHintSx } from '@/theme/keyboard-hint.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import type { FlashcardFront } from '@/types/course.ts';
@@ -300,10 +301,11 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
               {t('flashcards.reviewFlipHint')}
             </HintText>
             <HintText>{t('flashcards.reviewIntro')}</HintText>
-            {/* From lg the side panel lists the shortcuts. */}
-            <HintText sx={{ display: { xs: 'flex', lg: 'none' } }}>
-              {t('flashcards.reviewHowTo')}
-            </HintText>
+            {/* From lg the side panel lists the shortcuts; a phone gets the swipes instead. */}
+            <Box sx={{ display: { xs: 'block', lg: 'none' } }}>
+              <HintText sx={keyboardHintSx}>{t('flashcards.reviewHowTo')}</HintText>
+              <HintText sx={touchHintSx}>{t('flashcards.reviewHowToTouch')}</HintText>
+            </Box>
           </Stack>
         )}
         {ready && !started && !chartId && (
