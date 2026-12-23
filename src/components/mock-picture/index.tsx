@@ -146,6 +146,46 @@ function Coat({ x, y }: ItemProps) {
   );
 }
 
+/** A dinner plate standing up, its rim drawn as a second circle. */
+function Plate({ x, y }: ItemProps) {
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <circle cx={0} cy={-26} r={24} />
+      <circle cx={0} cy={-26} r={15} />
+    </g>
+  );
+}
+
+/** An empty glass. */
+function Cup({ x, y }: ItemProps) {
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <path d="M-15 -46 L-11 0 H11 L15 -46" />
+      <ellipse cx={0} cy={-46} rx={15} ry={4} />
+    </g>
+  );
+}
+
+/** A spoon, its bowl at the top. */
+function Spoon({ x, y }: ItemProps) {
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <ellipse cx={0} cy={-56} rx={9} ry={13} />
+      <path d="M-1.5 -43 L-3 -2 Q0 1 3 -2 L1.5 -43" />
+    </g>
+  );
+}
+
+/** A pair of chopsticks, thinner at the tip. */
+function Chopsticks({ x, y }: ItemProps) {
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <path d="M-9 -70 H-4 L-4 0 H-6 Z" />
+      <path d="M4 -70 H9 L6 0 H4 Z" />
+    </g>
+  );
+}
+
 const ITEMS: Record<MockItem, (props: ItemProps) => ReactNode> = {
   juice: Juice,
   beer: Beer,
@@ -155,7 +195,11 @@ const ITEMS: Record<MockItem, (props: ItemProps) => ReactNode> = {
   drink: Drink,
   umbrella: Umbrella,
   camera: Camera,
-  coat: Coat
+  coat: Coat,
+  plate: Plate,
+  cup: Cup,
+  spoon: Spoon,
+  chopsticks: Chopsticks
 };
 
 type ItemsPictureProps = {
@@ -507,6 +551,44 @@ function DesksPicture({ desks, chairs }: DesksPictureProps) {
   );
 }
 
+type CakePictureProps = {
+  size: 'big' | 'small';
+  top: 'fruit' | 'chocolate';
+};
+
+/** A round cake on a plate: big or small, with fruit on top or covered in dark chocolate. */
+function CakePicture({ size, top }: CakePictureProps) {
+  const chocolate = top === 'chocolate';
+  const fruits = [-24, -8, 8, 24];
+
+  return (
+    <>
+      <ellipse cx={60} cy={84} rx={54} ry={10} />
+      <g transform={`translate(60 84) scale(${size === 'big' ? 1 : 0.55})`}>
+        <path d="M-38 -44 V-6 Q-38 4 0 4 Q38 4 38 -6 V-44" fill={PAPER} />
+        <ellipse cx={0} cy={-44} rx={38} ry={9} fill={chocolate ? 'currentColor' : PAPER} />
+        {chocolate && (
+          <path
+            d="M-38 -44 V-26 Q-32 -18 -26 -26 Q-19 -12 -12 -23 Q-4 -14 3 -23 Q10 -10 18 -23 Q24 -16 30 -25 Q35 -20 38 -28 V-44 Z"
+            fill="currentColor"
+          />
+        )}
+        {!chocolate && (
+          <>
+            <path d="M-38 -20 Q0 -10 38 -20" />
+            {fruits.map((x) => (
+              <g key={x}>
+                <circle cx={x} cy={-52} r={7} fill={PAPER} />
+                <path d={`M${x} -59 L${x + 3} -65`} />
+              </g>
+            ))}
+          </>
+        )}
+      </g>
+    </>
+  );
+}
+
 type PersonProps = {
   x: number;
   /** Where the feet stand (or the seat, when seated). */
@@ -777,6 +859,125 @@ function WelcomeGuest() {
   );
 }
 
+/** ともだちの たんじょうびです: a cake with candles on the table, the friend behind it. */
+function Birthday() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <path d="M176 24 Q212 48 248 24 Q280 46 304 24" />
+      <path d="M190 32 L196 46 L203 36 M222 36 L229 48 L235 31 M262 33 L268 46 L275 37" />
+      <Person x={92} y={164} arms="M-11 -58 L2 -42 M11 -58 L24 -46" />
+      <rect x={106} y={104} width={22} height={18} fill={PAPER} />
+      <path d="M117 104 V122 M106 113 H128" strokeWidth={1.2} />
+      <Person x={250} y={164} seated arms="M-11 -58 L-18 -42 M11 -58 L16 -36" />
+      <path d="M150 124 H240 M158 124 V164 M232 124 V164" />
+      <path d="M172 124 V106 H216 V124" fill={PAPER} />
+      <path d="M172 114 Q183 119 194 114 Q205 119 216 114" />
+      <path d="M182 106 V96 M194 106 V96 M206 106 V96" />
+      <path d="M182 92 V89 M194 92 V89 M206 92 V89" strokeWidth={3} />
+      <SpeakerArrow x={92} y={77} />
+    </>
+  );
+}
+
+/** じゅぎょうに おくれました: a student at the classroom door, the teacher at the board, a clock. */
+function LateForClass() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <path d="M20 164 V52 H72 V164" />
+      <Person x={92} y={164} arms="M-11 -58 L-16 -32 M11 -58 L18 -34" />
+      <rect x={104} y={124} width={20} height={16} rx={2} fill={PAPER} />
+      <circle cx={138} cy={30} r={14} />
+      <path d="M138 30 V21 M138 30 L145 34" />
+      <rect x={168} y={26} width={132} height={66} />
+      <path d="M184 44 H244 M184 58 H228" strokeWidth={1.2} />
+      <Person x={256} y={164} tall arms="M-11 -58 L-24 -72 M11 -58 L15 -34" />
+      <SpeakerArrow x={92} y={77} />
+    </>
+  );
+}
+
+/** おきゃくさんに おちゃを だします: the host holds out a tray with a cup, the guest sits. */
+function OfferTea() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <Person x={92} y={164} arms="M-11 -58 L4 -40 L26 -42 M11 -58 L30 -44" />
+      <line x1={108} y1={120} x2={148} y2={120} strokeWidth={2.6} />
+      <path d="M121 107 H137 L135 119 H123 Z" fill={PAPER} />
+      <path d="M126 102 Q123 98 126 94 M132 102 Q129 98 132 94" strokeWidth={1.2} />
+      <path d="M164 130 H222 M170 130 V164 M216 130 V164" />
+      <path d="M276 164 V92 M276 142 H234 V164" />
+      <g transform="translate(496 0) scale(-1 1)">
+        <Person x={242} y={164} seated arms="M-11 -58 L-6 -38 M11 -58 L16 -36" />
+      </g>
+      <SpeakerArrow x={92} y={77} />
+    </>
+  );
+}
+
+/** こどもが がっこうへ いきます: the mother at the front door, the child walks off with a school bag. */
+function SeeOff() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <path d="M12 164 V48 L76 18 L140 48 V164" />
+      <rect x={52} y={70} width={48} height={94} />
+      <Person x={118} y={164} tall arms="M-11 -58 L-16 -32 M11 -58 L26 -72 L30 -86" />
+      <g transform="translate(224 164) scale(0.72)">
+        <Person x={0} y={0} arms="M-11 -58 L-16 -36 M11 -58 L20 -40" />
+        <rect x={-26} y={-60} width={16} height={26} rx={4} fill={PAPER} />
+      </g>
+      <circle cx={280} cy={36} r={12} />
+      <path d="M280 18 V12 M280 54 V60 M262 36 H256 M298 36 H304 M267 23 L263 19 M293 23 L297 19 M267 49 L263 53 M293 49 L297 53" />
+      <SpeakerArrow x={118} y={68} />
+    </>
+  );
+}
+
+/** かんじの よみかたを ききます: a student points at an open book, a friend looks at it. */
+function AskKanji() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <Person x={92} y={164} seated arms="M-11 -58 L-2 -40 L14 -44 M11 -58 L30 -48 L46 -50" />
+      <path d="M112 122 H212 M120 122 V164 M204 122 V164" />
+      <path
+        d="M162 118 Q148 108 130 112 V94 Q148 90 162 100 Q176 90 194 94 V112 Q176 108 162 118 Z M162 100 V118"
+        fill={PAPER}
+      />
+      <path d="M170 102 H186 M170 107 H182" strokeWidth={1.2} />
+      <path d="M146 60 Q146 40 172 40 Q198 40 198 60 Q198 78 172 78 L160 88 L160 77 Q146 74 146 60 Z" />
+      <path d="M165 54 Q165 47 172 47 Q180 47 180 54 Q180 59 172 62 V66 M172 71 V72" />
+      <g transform="translate(470 0) scale(-1 1)">
+        <Person x={234} y={164} seated arms="M-11 -58 L-4 -40 M11 -58 L18 -42" />
+      </g>
+      <SpeakerArrow x={92} y={77} />
+    </>
+  );
+}
+
+/** ともだちと テニスを したいです: a person holds a racket out to a friend, a net behind. */
+function InviteTennis() {
+  return (
+    <>
+      <line x1={8} y1={164} x2={312} y2={164} />
+      <path
+        d="M212 164 V112 H304 V164 M212 124 H304 M212 137 H304 M212 150 H304 M230 112 V164 M248 112 V164 M266 112 V164 M284 112 V164"
+        strokeWidth={1.2}
+      />
+      <Person x={92} y={164} arms="M-11 -58 L-16 -32 M11 -58 L30 -52" />
+      <line x1={118} y1={114} x2={132} y2={100} strokeWidth={3} />
+      <ellipse cx={142} cy={88} rx={11} ry={15} transform="rotate(40 142 88)" fill={PAPER} />
+      <path d="M134 82 L148 96 M140 77 L152 90 M136 96 L150 80" strokeWidth={1} />
+      <circle cx={70} cy={157} r={6} />
+      <Person x={190} y={164} />
+      <SpeakerArrow x={92} y={77} />
+    </>
+  );
+}
+
 const SCENES: Record<MockScene, () => ReactNode> = {
   greetTeacher: GreetTeacher,
   borrowPen: BorrowPen,
@@ -789,7 +990,13 @@ const SCENES: Record<MockScene, () => ReactNode> = {
   sickFriend: SickFriend,
   askSeat: AskSeat,
   askPhoto: AskPhoto,
-  welcomeGuest: WelcomeGuest
+  welcomeGuest: WelcomeGuest,
+  birthday: Birthday,
+  lateForClass: LateForClass,
+  offerTea: OfferTea,
+  seeOff: SeeOff,
+  askKanji: AskKanji,
+  inviteTennis: InviteTennis
 };
 
 type MockPictureViewProps = {
@@ -817,6 +1024,7 @@ export function MockPictureView({ picture, label }: MockPictureViewProps) {
         {picture.kind === 'skirt' && <SkirtPicture length={picture.length} print={picture.print} />}
         {picture.kind === 'map' && <MapPicture corner={picture.corner} side={picture.side} />}
         {picture.kind === 'desks' && <DesksPicture desks={picture.desks} chairs={picture.chairs} />}
+        {picture.kind === 'cake' && <CakePicture size={picture.size} top={picture.top} />}
       </g>
     </Box>
   );

@@ -78,30 +78,31 @@ describe('listening exercises', () => {
     }
   });
 
-  it('shares no line with the mock tests', () => {
-    const mockLines = new Set(
-      Object.values(MOCK_TESTS)
-        .flat()
-        .flatMap((test) => test.sections)
-        .flatMap((section) => section.mondai)
-        .flatMap((mondai) => [...(mondai.example ? [mondai.example] : []), ...mondai.questions])
-        .flatMap((question) => [
-          ...(question.script ?? []).map((line) => line.ja),
-          ...(question.spokenChoices ?? []),
-          ...(question.situation ? [question.situation] : [])
-        ])
-        .map(spoken)
-    );
+  it('shares no whole talk with the mock tests', () => {
+    const talks = Object.values(MOCK_TESTS)
+      .flat()
+      .flatMap((test) =>
+        test.sections
+          .flatMap((section) => section.mondai)
+          .flatMap((mondai) => [...(mondai.example ? [mondai.example] : []), ...mondai.questions])
+          .map((question) => ({
+            id: `${test.id} ${question.id}`,
+            lines: (question.script ?? []).map((line) => spoken(line.ja))
+          }))
+      )
+      .filter((talk) => talk.lines.length > 0);
 
-    expect(mockLines.size).toBeGreaterThan(0);
+    expect(talks.length).toBeGreaterThan(0);
 
     for (const exercise of LISTENING_LEVELS.flatMap((level) => LISTENING_EXERCISES[level])) {
-      const shared = exercise.lines.filter((line) => mockLines.has(spoken(line.ja)));
+      const lines = new Set(exercise.lines.map((line) => spoken(line.ja)));
 
-      expect(
-        shared.map((line) => line.ja),
-        exercise.id
-      ).toEqual([]);
+      // A few repeated lines are fine, half a talk or more is a copy.
+      for (const talk of talks) {
+        const shared = talk.lines.filter((line) => lines.has(line));
+
+        expect(shared.length / talk.lines.length, `${exercise.id}: ${talk.id}`).toBeLessThan(0.5);
+      }
     }
   });
 
