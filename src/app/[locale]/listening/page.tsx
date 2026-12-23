@@ -1,6 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { Box, Card, CardActionArea, CardContent, Stack, Typography } from '@mui/material';
 import { Heading } from '@/components/heading';
+import { ListeningKindTag } from '@/components/listening-kind-tag';
 import { LocaleLink as RouterLink } from '@/components/locale-link';
 import { PageContainer } from '@/components/page-container';
 import {
@@ -62,7 +63,7 @@ export default async function Page({ params }: PageProps) {
                     to={listeningPath(level, exercise.id)}
                     sx={{ userSelect: 'text', height: '100%' }}
                   >
-                    <CardContent>
+                    <CardContent sx={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
                       <Heading component="h3">
                         {index + 1}. {exercise.title[locale]}
                       </Heading>
@@ -79,6 +80,7 @@ export default async function Page({ params }: PageProps) {
                       >
                         {exercise.intro[locale]}
                       </Typography>
+                      <ListeningKindTag kind={exercise.kind} />
                     </CardContent>
                   </CardActionArea>
                 </Card>

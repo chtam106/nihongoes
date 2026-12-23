@@ -6,13 +6,25 @@ import type { MoraTime } from '@/utils/kana-timing.ts';
 import { voicevoxAudioPath } from '@/constants/voicevox.ts';
 import { rubyPlain } from '@/utils/ruby-text.ts';
 import { N5_LISTENING } from './n5.ts';
-import { type ListeningLevel } from './paths.ts';
+import { LISTENING_IDS, type ListeningLevel } from './paths.ts';
 import timings from './timings.json';
 
 export * from './paths.ts';
 
+/** The exercises in the order of `LISTENING_IDS`; the data files keep them as they were written. */
+function inOrder(level: ListeningLevel, exercises: ListeningExercise[]): ListeningExercise[] {
+  const order = LISTENING_IDS[level];
+  const missing = exercises.find((exercise) => !order.includes(exercise.id));
+
+  if (missing) {
+    throw new Error(`${missing.id} is not in LISTENING_IDS`);
+  }
+
+  return [...exercises].sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
+}
+
 export const LISTENING_EXERCISES: Record<ListeningLevel, ListeningExercise[]> = {
-  n5: N5_LISTENING
+  n5: inOrder('n5', N5_LISTENING)
 };
 
 export function getListeningExercise(

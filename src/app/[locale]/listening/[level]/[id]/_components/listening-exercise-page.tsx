@@ -2,8 +2,10 @@
 
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
-import { useState } from 'react';
-import { Box, Button, Stack, Tooltip, Typography } from '@mui/material';
+import SubtitlesOffOutlined from '@mui/icons-material/SubtitlesOffOutlined';
+import SubtitlesOutlined from '@mui/icons-material/SubtitlesOutlined';
+import { useRef, useState } from 'react';
+import { Box, Button, IconButton, Stack, Tooltip, Typography } from '@mui/material';
 import { AudioTransport } from '@/components/audio-transport';
 import { BottomBar } from '@/components/bottom-bar';
 import { CollapsibleSection } from '@/components/collapsible-section';
@@ -32,7 +34,7 @@ import { useSpeechEnabled } from '@/utils/speech.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { ListeningDrillQuestions } from './listening-drill-questions.tsx';
 import { ListeningQuestions } from './listening-questions.tsx';
-import { TranscriptLine } from './transcript-line.tsx';
+import { TranscriptLine, TranscriptTicker } from './transcript-line.tsx';
 
 type SpokenLine = {
   text: string;
@@ -100,7 +102,26 @@ function ExercisePage({
       : done
         ? t('listening.restart')
         : t('listening.resume');
+  // Off on every visit, so the first listen is by ear.
+  const [tickerOn, setTickerOn] = useState(false);
+  const tickerLabel = tickerOn ? t('listening.hideTicker') : t('listening.showTicker');
+  const [transcriptOpen, setTranscriptOpen] = useState(false);
+  const transcriptRef = useRef<HTMLDivElement>(null);
+  /** The player's button opened the transcript: go to it once it has its full height. */
+  const goToTranscript = useRef(false);
+  const showTranscript = () => {
+    if (transcriptOpen) {
+      transcriptRef.current?.scrollIntoView();
+
+      return;
+    }
+
+    goToTranscript.current = true;
+    setTranscriptOpen(true);
+  };
   const [showResults, setShowResults] = useState(false);
+  // The real test has no script: a JLPT question type shows it with the results.
+  const showScript = !drill || showResults;
   const part = parts?.findLastIndex((start) => start <= (at ?? 0)) ?? 0;
   const partLabel =
     part === 0 ? t('listening.instructionPart') : part === 1 ? 'れい' : `${part - 1}ばん`;
@@ -138,31 +159,42 @@ function ExercisePage({
           {!drill && <ListeningQuestions questions={exercise.questions} />}
         </Box>
 
-        {/* The real test has no script: a JLPT question type shows it with the results. */}
-        {(!drill || showResults) && (
-          <CollapsibleSection title={t('listening.transcriptHeading')}>
-            {preferences.showTranslation && (
-              <SectionHeaderWithTranslationToggle
-                showTranslation={showTranslation}
-                onToggle={() => setShowTranslation((previous) => !previous)}
-                title={null}
-              />
-            )}
-            <Stack spacing={2}>
-              {exercise.lines.map((line, index) => (
-                <TranscriptLine
-                  key={index}
-                  exercise={exercise}
-                  line={line}
-                  spoken={spoken[index]}
-                  timings={timings[index]}
-                  active={player.index === index}
-                  showTranslation={showTranslation && preferences.showTranslation}
-                  showIcon={index === 0 || exercise.lines[index - 1].speakerId !== line.speakerId}
+        {showScript && (
+          <Box ref={transcriptRef} sx={{ scrollMarginTop: { xs: 72, md: 88 } }}>
+            <CollapsibleSection
+              title={t('listening.transcriptHeading')}
+              open={transcriptOpen}
+              onOpenChange={setTranscriptOpen}
+              onOpened={() => {
+                if (goToTranscript.current) {
+                  goToTranscript.current = false;
+                  transcriptRef.current?.scrollIntoView();
+                }
+              }}
+            >
+              {preferences.showTranslation && (
+                <SectionHeaderWithTranslationToggle
+                  showTranslation={showTranslation}
+                  onToggle={() => setShowTranslation((previous) => !previous)}
+                  title={null}
                 />
-              ))}
-            </Stack>
-          </CollapsibleSection>
+              )}
+              <Stack spacing={2}>
+                {exercise.lines.map((line, index) => (
+                  <TranscriptLine
+                    key={index}
+                    exercise={exercise}
+                    line={line}
+                    spoken={spoken[index]}
+                    timings={timings[index]}
+                    active={player.index === index}
+                    showTranslation={showTranslation && preferences.showTranslation}
+                    showIcon={index === 0 || exercise.lines[index - 1].speakerId !== line.speakerId}
+                  />
+                ))}
+              </Stack>
+            </CollapsibleSection>
+          </Box>
         )}
 
         <Stack
@@ -228,22 +260,60 @@ function ExercisePage({
                 }
               }
               extra={
-                <Tooltip title={speedLabel}>
-                  <Button
-                    aria-label={speedLabel}
-                    onClick={() => setSpeed(nextListeningSpeed(speed))}
-                    sx={{
-                      minWidth: 56,
-                      px: 1,
-                      fontWeight: 700,
-                      fontVariantNumeric: 'tabular-nums'
-                    }}
-                  >
-                    {formatListeningSpeed(speed)}
-                  </Button>
-                </Tooltip>
+                <>
+                  <Tooltip title={speedLabel}>
+                    <Button
+                      aria-label={speedLabel}
+                      onClick={() => setSpeed(nextListeningSpeed(speed))}
+                      sx={{
+                        // On a phone it takes the width of an icon button, so both sides match.
+                        minWidth: { xs: 48, md: 56 },
+                        mx: { xs: '-4px', md: 0 },
+                        px: { xs: 0, md: 1 },
+                        fontWeight: 700,
+                        fontVariantNumeric: 'tabular-nums'
+                      }}
+                    >
+                      {formatListeningSpeed(speed)}
+                    </Button>
+                  </Tooltip>
+                  {showScript && (
+                    <Tooltip title={tickerLabel}>
+                      <IconButton
+                        aria-label={tickerLabel}
+                        aria-pressed={tickerOn}
+                        onClick={() => setTickerOn((previous) => !previous)}
+                        sx={{
+                          display: { xs: 'none', md: 'inline-flex' },
+                          color: tickerOn ? 'primary.main' : 'text.secondary'
+                        }}
+                      >
+                        {tickerOn && <SubtitlesOutlined />}
+                        {!tickerOn && <SubtitlesOffOutlined />}
+                      </IconButton>
+                    </Tooltip>
+                  )}
+                </>
+              }
+              transcript={
+                showScript
+                  ? { label: t('listening.openTranscript'), onClick: showTranscript }
+                  : undefined
+              }
+              aside={
+                showScript &&
+                tickerOn &&
+                player.index !== null && (
+                  <TranscriptTicker
+                    key={player.index}
+                    line={exercise.lines[player.index]}
+                    spoken={spoken[player.index]}
+                    timings={timings[player.index]}
+                  />
+                )
               }
               times={player.times}
+              onSeek={player.seek}
               status={parts && !ready && !done ? partLabel : undefined}
             />
           </Box>
