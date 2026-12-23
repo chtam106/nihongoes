@@ -34,7 +34,7 @@ export function MockMondaiView({
   answers,
   onAnswer
 }: MockMondaiViewProps) {
-  // The instruction starts with its label and a full-width space: the label stands apart (the learner spacing would join it to the text).
+  // A reading paper instruction starts with its label and a full-width space: the label stands apart (the learner spacing would join it to the text). A listening one has no label, so it is all `label`.
   const [label, ...rest] = mondai.instruction.split('\u3000');
   const body = rest.join('\u3000');
 
@@ -42,7 +42,7 @@ export function MockMondaiView({
     <Paper elevation={0} sx={[elevatedSurfaceSx, { p: { xs: 2, md: 3 } }]}>
       <Typography component="h3" lang="ja" sx={{ fontWeight: 600, lineHeight: 1.6, mb: 2.5 }}>
         <Box component="span" sx={{ mr: 1 }}>
-          {label}
+          <MockText text={label} />
         </Box>
         <MockText text={body} blanks />
       </Typography>

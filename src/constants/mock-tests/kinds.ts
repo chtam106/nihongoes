@@ -6,6 +6,7 @@ export const MOCK_MONDAI_NAMES: Record<MockMondaiKind, string> = {
   orthography: '表記',
   contextualVocab: '文脈規定',
   paraphrase: '言い換え類義',
+  usage: '用法',
   grammarForm: '文の文法1（文法形式の判断）',
   sentenceComposition: '文の文法2（文の組み立て）',
   textGrammar: '文章の文法',
