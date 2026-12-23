@@ -2,13 +2,13 @@
 
 import PauseCircleOutlined from '@mui/icons-material/PauseCircleOutlined';
 import PlayCircleOutlined from '@mui/icons-material/PlayCircleOutlined';
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Box, Button, Typography } from '@mui/material';
 import { AudioTransport } from '@/components/audio-transport';
 import { HintText } from '@/components/hint-text';
 import { SpeedButton } from '@/components/speed-button';
 import { DEFAULT_LISTENING_SPEED, type ListeningSpeed } from '@/constants/listening/speed.ts';
-import type { MockMondai, MockQuestion, MockSection } from '@/types/mock-test.ts';
+import type { MockMondai, MockQuestion, MockSection, MockTest } from '@/types/mock-test.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import {
   listeningLines,
@@ -53,6 +53,23 @@ export function ListeningPlayer({ question, mondai }: ListeningPlayerProps) {
       {label}
     </Button>
   );
+}
+
+/**
+ * Fetches the whole listening tape while the learner works on the papers before it, so the tape
+ * never waits on the network once its own clock runs.
+ */
+export function usePreloadListening(test: MockTest) {
+  const canSpeak = useSpeechEnabled();
+  const lines = useMemo(
+    () =>
+      test.sections
+        .filter((section) => section.score === 'listening')
+        .flatMap((section) => listeningTapeLines(section).lines),
+    [test]
+  );
+
+  usePreloadLines(lines, canSpeak);
 }
 
 export type ListeningTapeStatus = 'ready' | 'playing' | 'paused' | 'done';

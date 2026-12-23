@@ -13,6 +13,7 @@ import {
 import { MOCK_TEST_PATH } from '@/constants/mock-tests/paths.ts';
 import { saveMockResult } from '@/features/mock-test/last-results.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { usePreloadListening } from './listening-player.tsx';
 import { MockResult } from './mock-result.tsx';
 import { MockSectionView } from './mock-section.tsx';
 
@@ -38,6 +39,8 @@ export function MockTestPage({ test, path, rule }: MockTestPageProps) {
   const [phase, setPhase] = useState<Phase>(() => startSection(test, 0));
   const [answers, setAnswers] = useState<MockAnswers>({});
   const inTest = phase.kind === 'section';
+
+  usePreloadListening(test);
 
   // Leaving the page mid-test would lose the answers: let the browser ask first.
   useEffect(() => {
