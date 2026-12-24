@@ -597,7 +597,7 @@ export const n4Lesson33: Lesson = {
       pattern: 'Plain form + と {伝|つた}えていただけませんか',
       flashcardSentences: [
         {
-          ja: '{田|た}{中|なか}さんに {会|かい}{議|ぎ}は 3{時|じ}からだと {伝|つた}えて いただけませんか。',
+          ja: '{田|た}{中|なか}さんに {会|かい}{議|ぎ}は {3|さん}{時|じ}からだと {伝|つた}えて いただけませんか。',
           meaning: {
             vi: 'Anh có thể nhắn với anh Tanaka là cuộc họp bắt đầu lúc 3 giờ được không?'
           }

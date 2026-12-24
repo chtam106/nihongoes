@@ -231,7 +231,7 @@ export const n4Lesson40: Lesson = {
   ],
   phrases: [
     {
-      word: 'JL107{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。',
+      word: '{JL|ジェーエル}{107|ひゃくなな}{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。',
       partOfSpeech: 'expression',
       meaning: { vi: 'Anh/chị hãy kiểm tra xem chuyến bay JL107 đến lúc mấy giờ.' }
     },

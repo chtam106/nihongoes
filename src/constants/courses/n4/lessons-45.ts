@@ -57,12 +57,12 @@ export const n4Lesson45: Lesson = {
       meaning: { vi: 'hoa mơ, mơ' }
     },
     {
-      word: '110{番|ばん}',
+      word: '{110|ひゃくとお}{番|ばん}',
       partOfSpeech: 'noun',
       meaning: { vi: '110 (số báo cảnh sát khẩn cấp)' }
     },
     {
-      word: '119{番|ばん}',
+      word: '{119|ひゃくじゅうきゅう}{番|ばん}',
       partOfSpeech: 'noun',
       meaning: { vi: '119 (số báo cháy và cấp cứu khẩn cấp)' }
     },

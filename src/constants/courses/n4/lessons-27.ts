@@ -534,7 +534,7 @@ export const n4Lesson27: Lesson = {
       pattern: 'N しか V-negative',
       flashcardSentences: [
         {
-          ja: '{財|さい}{布|ふ}に 100{円|えん}しか ありません。',
+          ja: '{財|さい}{布|ふ}に {100|ひゃく}{円|えん}しか ありません。',
           meaning: { vi: 'Trong ví tôi chỉ có 100 yên. (nhấn mạnh là ít, câu phủ định)' }
         }
       ],

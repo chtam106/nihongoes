@@ -46,8 +46,7 @@ import {
   conversationVoices,
   miniDialogueVoices,
   READING_VOICE,
-  voicevoxAudioPath,
-  WORD_VOICE
+  voicevoxAudioPath
 } from '@/constants/voicevox';
 import { spokenJapanese } from '@/utils/japanese-display';
 import type { GrammarExample, RubySegment, VocabItem } from '@/types/course';
@@ -62,7 +61,7 @@ import {
   wordReading
 } from '@/utils/spoken-reading';
 import { encodeM4a, ENCODE_VERSION } from './encode-audio';
-import { collectSiteWords } from './site-words';
+import { collectSiteWords, siteWordsVoice } from './site-words';
 
 const ENGINE = process.env.VOICEVOX_URL ?? 'http://127.0.0.1:50021';
 const outDir = join(dirname(fileURLToPath(import.meta.url)), '../voicevox-out');
@@ -891,7 +890,7 @@ function listExpectedPaths() {
   // The Google clips (pnpm google:audio). The VOICEVOX clips of the same words stay as fallback.
   for (const level of LESSON_LEVELS) {
     for (const word of collectSiteWords(level)) {
-      paths.add(voicevoxAudioPath(word.siteText, WORD_VOICE));
+      paths.add(voicevoxAudioPath(word.siteText, siteWordsVoice(level)));
     }
   }
 

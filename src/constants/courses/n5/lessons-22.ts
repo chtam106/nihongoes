@@ -254,7 +254,7 @@ export const n5Lesson22: Lesson = {
           meaning: { vi: 'Tôi đã gọi điện cho những người không đến bữa tiệc.' }
         },
         {
-          ja: '10{歳|さい}の {子|こ}どもが います。',
+          ja: '{10歳|じゅっさい}の {子|こ}どもが います。',
           meaning: { vi: 'Tôi có một đứa con 10 tuổi.' }
         }
       ],

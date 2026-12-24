@@ -425,7 +425,7 @@ export const n4Lesson31: Lesson = {
           meaning: { vi: 'Tôi dự định kết hôn vào tháng sau. (việc đã lên lịch)' }
         },
         {
-          ja: '8{月|がつ}は {旅|りょ}{行|こう}の {予|よ}{定|てい}です。',
+          ja: '{8|はち}{月|がつ}は {旅|りょ}{行|こう}の {予|よ}{定|てい}です。',
           meaning: { vi: 'Tháng 8 tôi có lịch đi du lịch. (việc đã lên lịch)' }
         }
       ],
