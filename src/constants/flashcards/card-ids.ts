@@ -81,7 +81,16 @@ export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
     'grammar:n4:27:ひらがなは読めますが、漢字は読めません。',
   'grammar:n5:4:今何時ですか。': 'grammar:n5:4:今何時ですか？',
   'grammar:n5:4:あした働きますか。': 'grammar:n5:4:あした働きますか？',
-  'grammar:n5:4:きのう働きましたか。': 'grammar:n5:4:きのう働きましたか？'
+  'grammar:n5:4:きのう働きましたか。': 'grammar:n5:4:きのう働きましたか？',
+  'n5:1:どうぞよろしくおねがいします。': 'n5:1:どうぞよろしくお願いします。',
+  'n5:1:お名前は何ですか。': 'n5:1:お名前は何ですか？',
+  'n5:1:どこからきましたか。': 'n5:1:どこから来ましたか？',
+  'n5:1:アメリカからきました。': 'n5:1:アメリカから来ました。',
+  'grammar:n5:1:マリアさんは学生ですか。': 'grammar:n5:1:マリアさんは学生ですか？',
+  'grammar:n5:1:あの学生はだれですか。': 'grammar:n5:1:あの人はだれですか？',
+  'grammar:n5:1:あの方はどなたですか。': 'grammar:n5:1:あの方はどなたですか？',
+  'grammar:n5:1:田中さんは何歳ですか。': 'grammar:n5:1:田中さんは何歳ですか？',
+  'grammar:n5:1:山田さんはおいくつですか。': 'grammar:n5:1:山田さんはおいくつですか？'
 };
 
 /** True for a stored id the site no longer uses (it moves to its new id, or is dropped). */

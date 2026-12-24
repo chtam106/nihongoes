@@ -56,7 +56,7 @@ describe('buildVocabEntries', () => {
 
     expect(lesson1.phrases?.length).toBeGreaterThan(0);
     expect(entries.some((entry) => entry.surface === 'はじめまして。')).toBe(true);
-    expect(entries.some((entry) => entry.surface === 'お名前は何ですか。')).toBe(true);
+    expect(entries.some((entry) => entry.surface === 'お名前は何ですか？')).toBe(true);
   });
 });
 

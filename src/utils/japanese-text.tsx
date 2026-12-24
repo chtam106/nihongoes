@@ -1,5 +1,5 @@
 import { Fragment, type CSSProperties, type ReactNode } from 'react';
-import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
+import { formatJapaneseDisplay, shownJapanese } from '@/utils/japanese-display.ts';
 import type { RubySegment } from '@/types/course.ts';
 import type { KanjiReadingPart } from '@/types/kanji.ts';
 import { parseRubyText, type RubyText } from '@/utils/ruby-text.ts';
@@ -168,7 +168,7 @@ export function renderJapaneseText(
   ruby?: RubySegment[],
   options?: RenderJapaneseTextOptions
 ): ReactNode {
-  const text = options?.keepSpaces ? jp : formatJapaneseDisplay(jp);
+  const text = shownJapanese(options?.keepSpaces ? jp : formatJapaneseDisplay(jp));
 
   if (!ruby?.length) {
     return japaneseLangSpan(text);

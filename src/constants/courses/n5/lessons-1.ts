@@ -177,13 +177,12 @@ export const n5Lesson1: Lesson = {
       meaning: { vi: 'Rất hân hạnh được gặp bạn. (lần đầu gặp)' }
     },
     {
-      word: 'どうぞ よろしく おねがいします。',
+      word: 'どうぞよろしくお{願|ねが}いします。',
       partOfSpeech: 'expression',
       meaning: { vi: 'Rất mong được giúp đỡ.' }
     },
     {
-      word: 'お{名|な}{前|まえ}は{何|なん}ですか。',
-      reading: 'おなまえは なんですか。',
+      word: 'お{名|な}{前|まえ}は{何|なん}ですか？',
       partOfSpeech: 'expression',
       meaning: { vi: 'Bạn tên là gì?' }
     },
@@ -193,17 +192,17 @@ export const n5Lesson1: Lesson = {
       meaning: { vi: 'Xin lỗi, cho hỏi... (mở đầu lịch sự)' }
     },
     {
-      word: 'どこから きましたか。',
+      word: 'どこから{来|き}ましたか？',
       partOfSpeech: 'expression',
       meaning: { vi: 'Bạn đến từ đâu?' }
     },
     {
-      word: 'アメリカから きました。',
+      word: 'アメリカから{来|き}ました。',
       partOfSpeech: 'expression',
       meaning: { vi: 'Tôi đến từ Mỹ.' }
     },
     {
-      word: 'こちらは アレックスさんです。',
+      word: 'こちらはアレックスさんです。',
       partOfSpeech: 'expression',
       meaning: { vi: 'Đây là anh Alex.' }
     }
@@ -227,24 +226,24 @@ export const n5Lesson1: Lesson = {
       lines: [
         {
           speakerId: 'alex',
-          ja: 'はじめまして。{私|わたし}は アレックス・リベラです。',
-          meaning: { vi: 'Rất vui được gặp. Tôi là Alex Rivera.' }
+          ja: 'はじめまして。{私|わたし}はアレックス・リベラです。',
+          meaning: { vi: 'Rất vui được gặp anh. Tôi là Alex Rivera.' }
         },
         {
           speakerId: 'alex',
-          ja: 'アメリカから {来|き}ました。',
+          ja: 'アメリカから{来|き}ました。',
           meaning: { vi: 'Tôi đến từ Mỹ.' }
         },
         {
           speakerId: 'alex',
-          ja: 'さくら{商|しょう}{事|じ}の {社|しゃ}{員|いん}です。どうぞ よろしく お{願|ねが}いします。',
+          ja: 'さくら{商|しょう}{事|じ}の{社|しゃ}{員|いん}です。どうぞよろしくお{願|ねが}いします。',
           meaning: { vi: 'Tôi là nhân viên công ty Sakura. Rất mong được giúp đỡ.' }
         },
         {
           speakerId: 'yamada',
-          ja: 'はじめまして。やまだです。{日|に}{本|ほん}{語|ご}の {教|きょう}{師|し}です。どうぞ よろしく お{願|ねが}いします。',
+          ja: 'はじめまして。やまだです。{日|に}{本|ほん}{語|ご}の{教|きょう}{師|し}です。どうぞよろしくお{願|ねが}いします。',
           meaning: {
-            vi: 'Rất vui được gặp. Tôi là Yamada. Tôi là giáo viên tiếng Nhật. Rất mong được giúp đỡ.'
+            vi: 'Rất vui được gặp anh. Tôi là Yamada. Tôi là giáo viên tiếng Nhật. Rất mong được giúp đỡ.'
           }
         }
       ]
@@ -267,27 +266,27 @@ export const n5Lesson1: Lesson = {
       lines: [
         {
           speakerId: 'alex',
-          ja: '{失|しつ}{礼|れい}ですが、お{名|な}{前|まえ}は {何|なん}ですか。',
+          ja: '{失|しつ}{礼|れい}ですが、お{名|な}{前|まえ}は{何|なん}ですか？',
           meaning: { vi: 'Xin lỗi, cho hỏi bạn tên là gì?' }
         },
         {
           speakerId: 'maria',
-          ja: 'マリア・コスタです。ブラジルから {来|き}ました。',
+          ja: 'マリア・コスタです。ブラジルから{来|き}ました。',
           meaning: { vi: 'Tôi là Maria Costa. Tôi đến từ Brazil.' }
         },
         {
           speakerId: 'alex',
-          ja: 'マリアさんも {会|かい}{社|しゃ}{員|いん}ですか。',
+          ja: 'マリアさんも{会|かい}{社|しゃ}{員|いん}ですか？',
           meaning: { vi: 'Chị Maria cũng là nhân viên công ty phải không?' }
         },
         {
           speakerId: 'maria',
-          ja: 'はい、さくら{商|しょう}{事|じ}の {社|しゃ}{員|いん}です。',
+          ja: 'はい、さくら{商|しょう}{事|じ}の{社|しゃ}{員|いん}です。',
           meaning: { vi: 'Vâng, tôi là nhân viên công ty Sakura.' }
         },
         {
           speakerId: 'alex',
-          ja: '{私|わたし}も さくら{商|しょう}{事|じ}の {社|しゃ}{員|いん}です。',
+          ja: '{私|わたし}もさくら{商|しょう}{事|じ}の{社|しゃ}{員|いん}です。',
           meaning: { vi: 'Tôi cũng là nhân viên công ty Sakura.' }
         }
       ]
@@ -315,17 +314,17 @@ export const n5Lesson1: Lesson = {
       lines: [
         {
           speakerId: 'maria',
-          ja: 'こちらは ゆきちゃんです。',
+          ja: 'こちらはゆきちゃんです。',
           meaning: { vi: 'Đây là bé Yuki.' }
         },
         {
           speakerId: 'alex',
-          ja: 'ゆきちゃんは {何|なん}{歳|さい}ですか。',
+          ja: 'ゆきちゃんは{何|なん}{歳|さい}ですか？',
           meaning: { vi: 'Bé Yuki bao nhiêu tuổi?' }
         },
         {
           speakerId: 'maria',
-          ja: '9{歳|さい}です。',
+          ja: '{9|きゅう}{歳|さい}です。',
           meaning: { vi: 'Bé 9 tuổi.' }
         }
       ]
@@ -336,7 +335,7 @@ export const n5Lesson1: Lesson = {
       pattern: 'N1 は N2 です',
       flashcardSentences: [
         {
-          ja: '{田|た}{中|なか}さんは {先|せん}{生|せい}です。',
+          ja: '{田|た}{中|なか}さんは{先|せん}{生|せい}です。',
           meaning: { vi: 'Anh Tanaka là giáo viên.' }
         }
       ],
@@ -345,21 +344,21 @@ export const n5Lesson1: Lesson = {
         {
           before: '{私|わたし}',
           answer: 'は',
-          after: ' {学|がく}{生|せい}です。',
+          after: '{学|がく}{生|せい}です。',
           distractors: ['も', 'の', 'と'],
           meaning: { vi: 'Tôi là sinh viên.' }
         },
         {
           before: 'ワンさん',
           answer: 'は',
-          after: ' {医|い}{者|しゃ}です。',
+          after: '{医|い}{者|しゃ}です。',
           distractors: ['も', 'の', 'と'],
           meaning: { vi: 'Anh Wang là bác sĩ.' }
         },
         {
           before: '{山|やま}{田|だ}さん',
           answer: 'は',
-          after: ' {銀|ぎん}{行|こう}{員|いん}です。',
+          after: '{銀|ぎん}{行|こう}{員|いん}です。',
           distractors: ['も', 'の', 'と'],
           meaning: { vi: 'Anh Yamada là nhân viên ngân hàng.' }
         }
@@ -369,9 +368,9 @@ export const n5Lesson1: Lesson = {
         vi: 'は (đọc là "wa") đánh dấu chủ đề. です kết thúc câu lịch sự, tương đương "là".'
       },
       examples: [
-        { ja: '{私|わたし}は {学|がく}{生|せい}です。', meaning: { vi: 'Tôi là học sinh.' } },
+        { ja: '{私|わたし}は{学|がく}{生|せい}です。', meaning: { vi: 'Tôi là học sinh.' } },
         {
-          ja: 'アレックスさんは {会|かい}{社|しゃ}{員|いん}です。',
+          ja: 'アレックスさんは{会|かい}{社|しゃ}{員|いん}です。',
           meaning: { vi: 'Anh Alex là nhân viên công ty.' }
         }
       ]
@@ -380,28 +379,28 @@ export const n5Lesson1: Lesson = {
       pattern: 'N1 は N2 じゃありません',
       flashcardSentences: [
         {
-          ja: '{私|わたし}は {医|い}{者|しゃ}じゃ ありません。',
+          ja: '{私|わたし}は{医|い}{者|しゃ}じゃありません。',
           meaning: { vi: 'Tôi không phải là bác sĩ.' }
         }
       ],
       highlights: ['は', 'じゃありません'],
       clozes: [
         {
-          before: '{私|わたし}は {会|かい}{社|しゃ}{員|いん}',
+          before: '{私|わたし}は{会|かい}{社|しゃ}{員|いん}',
           answer: 'じゃありません',
           after: '。',
           distractors: ['です', 'でした', 'じゃありませんでした'],
           meaning: { vi: 'Tôi không phải là nhân viên công ty.' }
         },
         {
-          before: 'ワンさんは {学|がく}{生|せい}',
+          before: 'ワンさんは{学|がく}{生|せい}',
           answer: 'じゃありません',
           after: '。',
           distractors: ['です', 'ですか', 'じゃありませんでした'],
           meaning: { vi: 'Anh Wang không phải là sinh viên.' }
         },
         {
-          before: 'あの{人|ひと}は {医|い}{者|しゃ}',
+          before: 'あの{人|ひと}は{医|い}{者|しゃ}',
           answer: 'じゃありません',
           after: '。',
           distractors: ['です', 'でした', 'ですか'],
@@ -410,15 +409,15 @@ export const n5Lesson1: Lesson = {
       ],
       title: { vi: 'N1 không phải là N2 (phủ định)' },
       explanation: {
-        vi: 'Thay です bằng じゃありません (hoặc ではありません trang trọng hơn) để phủ định. は trong ではありません đọc là "wa".'
+        vi: 'Thay です bằng じゃありません để phủ định. ではありません trang trọng hơn, dùng khi phát biểu và trong văn viết. は trong ではありません đọc là "wa".'
       },
       examples: [
         {
-          ja: '{私|わたし}は {会|かい}{社|しゃ}{員|いん}じゃありません。',
+          ja: '{私|わたし}は{会|かい}{社|しゃ}{員|いん}じゃありません。',
           meaning: { vi: 'Tôi không phải là nhân viên công ty.' }
         },
         {
-          ja: 'アレックスさんは {医|い}{者|しゃ}じゃありません。',
+          ja: 'アレックスさんは{医|い}{者|しゃ}じゃありません。',
           meaning: { vi: 'Anh Alex không phải là bác sĩ.' }
         }
       ]
@@ -427,51 +426,51 @@ export const n5Lesson1: Lesson = {
       pattern: 'N1 は N2 ですか',
       flashcardSentences: [
         {
-          ja: 'マリアさんは {学|がく}{生|せい}ですか。',
+          ja: 'マリアさんは{学|がく}{生|せい}ですか？',
           meaning: { vi: 'Chị Maria có phải là sinh viên không?' }
         },
         { ja: 'はい、{学|がく}{生|せい}です。', meaning: { vi: 'Vâng, tôi là sinh viên.' } },
         {
-          ja: 'いいえ、{学|がく}{生|せい}じゃ ありません。',
+          ja: 'いいえ、{学|がく}{生|せい}じゃありません。',
           meaning: { vi: 'Không, tôi không phải là sinh viên.' }
         }
       ],
       highlights: ['は', 'です', 'か'],
       clozes: [
         {
-          before: 'あなたは {学|がく}{生|せい}',
-          answer: 'ですか',
-          after: '。',
-          distractors: ['です', 'じゃありません', 'でした'],
+          before: 'あなたは{学|がく}{生|せい}',
+          answer: 'ですか？',
+          after: '',
+          distractors: ['です。', 'じゃありません。', 'でしたか？'],
           meaning: { vi: 'Bạn là sinh viên phải không?' }
         },
         {
-          before: 'あの{人|ひと}は {先|せん}{生|せい}',
-          answer: 'ですか',
-          after: '。',
-          distractors: ['です', 'じゃありません', 'でしたか'],
+          before: 'あの{人|ひと}は{先|せん}{生|せい}',
+          answer: 'ですか？',
+          after: '',
+          distractors: ['です。', 'じゃありません。', 'でしたか？'],
           meaning: { vi: 'Người kia là giáo viên phải không?' }
         },
         {
-          before: 'ワンさんは エンジニア',
-          answer: 'ですか',
-          after: '。',
-          distractors: ['です', 'じゃありません', 'でしたか'],
+          before: 'ワンさんはエンジニア',
+          answer: 'ですか？',
+          after: '',
+          distractors: ['です。', 'じゃありません。', 'でしたか？'],
           meaning: { vi: 'Anh Wang là kỹ sư phải không?' }
         }
       ],
-      title: { vi: 'Câu hỏi có/không với か' },
+      title: { vi: 'Câu hỏi với か' },
       explanation: {
-        vi: 'Thêm か vào cuối câu để tạo câu hỏi có/không. Tiếng Nhật không cần dấu chấm hỏi. Đọc lên giọng ở cuối câu. Câu hỏi ngắn có thể dừng ở は: お{名|な}{前|まえ}は？ (tên bạn là...?).'
+        vi: 'Thêm か vào cuối câu để tạo câu hỏi, trật tự từ giữ nguyên như câu kể. Câu hỏi có từ để hỏi (だれ, {何|なん}{歳|さい}) cũng vậy: đặt từ để hỏi vào chỗ cần hỏi, rồi thêm か ở cuối. Đọc lên giọng ở cuối câu. Câu có か thường kết thúc bằng 。, không cần dấu chấm hỏi. Câu hỏi ngắn có thể dừng ở は, khi đó cần dấu ？: お{名|な}{前|まえ}は？ (tên bạn là...?).'
       },
       examples: [],
       answers: {
         explanation: {
-          vi: 'Trả lời はい、そうです ("vâng, đúng vậy") hoặc いいえ、ちがいます ("không, không phải"). Cũng có thể trả lời bằng cả câu - khẳng định (はい、～です) hoặc phủ định (いいえ、～じゃありません).'
+          vi: 'Câu hỏi có/không thì trả lời はい、そうです ("vâng, đúng vậy") hoặc いいえ、ちがいます ("không, không phải"). Cũng có thể trả lời bằng cả câu - khẳng định (はい、～です) hoặc phủ định (いいえ、～じゃありません).'
         },
         examples: [
           {
-            ja: 'あなたは {学|がく}{生|せい}ですか。',
+            ja: 'あなたは{学|がく}{生|せい}ですか？',
             meaning: { vi: 'Bạn là học sinh phải không?' },
 
             dialogueGroup: 'qa-1-3-1',
@@ -485,7 +484,7 @@ export const n5Lesson1: Lesson = {
             speaker: { name: 'トム', gender: 'male' }
           },
           {
-            ja: 'あの{人|ひと}は {先|せん}{生|せい}ですか。',
+            ja: 'あの{人|ひと}は{先|せん}{生|せい}ですか？',
             meaning: { vi: 'Người kia là giáo viên phải không?' },
 
             dialogueGroup: 'qa-1-3-2',
@@ -506,7 +505,7 @@ export const n5Lesson1: Lesson = {
       pattern: 'N も',
       flashcardSentences: [
         {
-          ja: '{私|わたし}も {会|かい}{社|しゃ}{員|いん}です。',
+          ja: '{私|わたし}も{会|かい}{社|しゃ}{員|いん}です。',
           meaning: { vi: 'Tôi cũng là nhân viên công ty.' }
         }
       ],
@@ -515,21 +514,21 @@ export const n5Lesson1: Lesson = {
         {
           before: '{私|わたし}',
           answer: 'も',
-          after: ' {学|がく}{生|せい}です。',
+          after: '{学|がく}{生|せい}です。',
           distractors: ['は', 'の', 'と'],
           meaning: { vi: 'Tôi cũng là sinh viên.' }
         },
         {
           before: 'アレックスさん',
           answer: 'も',
-          after: ' {会|かい}{社|しゃ}{員|いん}です。',
+          after: '{会|かい}{社|しゃ}{員|いん}です。',
           distractors: ['は', 'の', 'と'],
           meaning: { vi: 'Anh Alex cũng là nhân viên công ty.' }
         },
         {
           before: 'ワンさん',
           answer: 'も',
-          after: ' {医|い}{者|しゃ}じゃありません。',
+          after: '{医|い}{者|しゃ}じゃありません。',
           distractors: ['は', 'の', 'と'],
           meaning: { vi: 'Anh Wang cũng không phải là bác sĩ.' }
         }
@@ -540,40 +539,40 @@ export const n5Lesson1: Lesson = {
       },
       examples: [
         {
-          ja: 'アレックスさんも {会|かい}{社|しゃ}{員|いん}です。',
+          ja: 'アレックスさんも{会|かい}{社|しゃ}{員|いん}です。',
           meaning: { vi: 'Anh Alex cũng là nhân viên công ty.' }
         },
-        { ja: '{私|わたし}も {学|がく}{生|せい}です。', meaning: { vi: 'Tôi cũng là học sinh.' } }
+        { ja: '{私|わたし}も{学|がく}{生|せい}です。', meaning: { vi: 'Tôi cũng là học sinh.' } }
       ]
     },
     {
       pattern: 'N1 の N2',
       flashcardSentences: [
         {
-          ja: 'ミラーさんは さくら{銀|ぎん}{行|こう}の {社|しゃ}{員|いん}です。',
+          ja: 'ミラーさんはさくら{銀|ぎん}{行|こう}の{社|しゃ}{員|いん}です。',
           meaning: { vi: 'Anh Miller là nhân viên của ngân hàng Sakura.' }
         }
       ],
       highlights: ['の'],
       clozes: [
         {
-          before: '{私|わたし}は さくら{大|だい}{学|がく}',
+          before: '{私|わたし}はさくら{大|だい}{学|がく}',
           answer: 'の',
-          after: ' {学|がく}{生|せい}です。',
+          after: '{学|がく}{生|せい}です。',
           distractors: ['は', 'も', 'と'],
           meaning: { vi: 'Tôi là sinh viên trường đại học Sakura.' }
         },
         {
-          before: 'ワンさんは さくら{病|びょう}{院|いん}',
+          before: 'ワンさんはさくら{病|びょう}{院|いん}',
           answer: 'の',
-          after: ' {医|い}{者|しゃ}です。',
+          after: '{医|い}{者|しゃ}です。',
           distractors: ['は', 'も', 'と'],
           meaning: { vi: 'Anh Wang là bác sĩ của bệnh viện Sakura.' }
         },
         {
-          before: 'ミラーさんは IMC',
+          before: 'ミラーさんは{IMC|アイエムシー}',
           answer: 'の',
-          after: ' {社|しゃ}{員|いん}です。',
+          after: '{社|しゃ}{員|いん}です。',
           distractors: ['は', 'も', 'と'],
           meaning: { vi: 'Anh Miller là nhân viên của công ty IMC.' }
         }
@@ -585,11 +584,11 @@ export const n5Lesson1: Lesson = {
       },
       examples: [
         {
-          ja: '{私|わたし}は さくら{大|だい}{学|がく}の {学|がく}{生|せい}です。',
+          ja: '{私|わたし}はさくら{大|だい}{学|がく}の{学|がく}{生|せい}です。',
           meaning: { vi: 'Tôi là sinh viên trường đại học Sakura.' }
         },
         {
-          ja: 'あの{人|ひと}は {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい}です。',
+          ja: 'あの{人|ひと}は{日|に}{本|ほん}{語|ご}の{先|せん}{生|せい}です。',
           meaning: { vi: 'Người kia là giáo viên tiếng Nhật.' }
         }
       ]
@@ -598,35 +597,35 @@ export const n5Lesson1: Lesson = {
       pattern: 'N は だれ ですか',
       flashcardSentences: [
         {
-          ja: 'あの {学|がく}{生|せい}は だれですか。',
-          meaning: { vi: 'Sinh viên kia là ai? (hỏi bình thường, không phải cách hỏi kính trọng)' }
+          ja: 'あの{人|ひと}はだれですか？',
+          meaning: { vi: 'Người kia là ai? (hỏi bình thường, không phải cách hỏi kính trọng)' }
         },
         {
-          ja: 'あの {方|かた}は どなたですか。',
+          ja: 'あの{方|かた}はどなたですか？',
           meaning: { vi: 'Vị kia là ai ạ? (hỏi kính trọng)' }
         },
-        { ja: 'あの {人|ひと}は ミラーさんです。', meaning: { vi: 'Người kia là anh Miller.' } }
+        { ja: 'あの{人|ひと}はミラーさんです。', meaning: { vi: 'Người kia là anh Miller.' } }
       ],
       highlights: ['は', 'だれ', 'どなた', 'です', 'か'],
       clozes: [
         {
-          before: 'あの{人|ひと}は ',
+          before: 'あの{人|ひと}は',
           answer: 'だれ',
-          after: 'ですか。',
+          after: 'ですか？',
           distractors: ['{何|なん}', '{何|なん}{歳|さい}', 'おいくつ'],
           meaning: { vi: 'Người kia là ai?' }
         },
         {
-          before: 'あの{方|かた}は ',
+          before: 'あの{方|かた}は',
           answer: 'どなた',
-          after: 'ですか。',
+          after: 'ですか？',
           distractors: ['{何|なん}', '{何|なん}{歳|さい}', 'おいくつ'],
           meaning: { vi: 'Vị kia là ai ạ? (hỏi lịch sự)' }
         },
         {
-          before: 'IMCの {社|しゃ}{員|いん}は ',
+          before: '{IMC|アイエムシー}の{社|しゃ}{員|いん}は',
           answer: 'だれ',
-          after: 'ですか。',
+          after: 'ですか？',
           distractors: ['{何|なん}', '{何|なん}{歳|さい}', 'おいくつ'],
           meaning: { vi: 'Nhân viên của công ty IMC là ai?' }
         }
@@ -642,28 +641,28 @@ export const n5Lesson1: Lesson = {
         explanation: { vi: 'Trả lời bằng N1 は N2 です, nêu tên hoặc vai trò của người đó.' },
         examples: [
           {
-            ja: 'あの{人|ひと}は だれですか。',
+            ja: 'あの{人|ひと}はだれですか？',
             meaning: { vi: 'Người kia là ai?' },
 
             dialogueGroup: 'qa-1-6-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
-            ja: 'あの{人|ひと}は アレックスさんです。',
+            ja: 'あの{人|ひと}はアレックスさんです。',
             meaning: { vi: 'Người kia là anh Alex.' },
 
             dialogueGroup: 'qa-1-6-1',
             speaker: { name: '山田', gender: 'male' }
           },
           {
-            ja: 'あの{方|かた}は どなたですか。',
+            ja: 'あの{方|かた}はどなたですか？',
             meaning: { vi: 'Vị kia là ai? (lịch sự)' },
 
             dialogueGroup: 'qa-1-6-2',
             speaker: { name: 'トム', gender: 'male' }
           },
           {
-            ja: 'あの{方|かた}は やまだ{先|せん}{生|せい}です。',
+            ja: 'あの{方|かた}はやまだ{先|せん}{生|せい}です。',
             meaning: { vi: 'Vị kia là thầy Yamada.' },
 
             dialogueGroup: 'qa-1-6-2',
@@ -677,39 +676,39 @@ export const n5Lesson1: Lesson = {
       pattern: 'N は {何|なん}{歳|さい} ですか',
       flashcardSentences: [
         {
-          ja: '{田|た}{中|なか}さんは {何|なん}{歳|さい}ですか。',
+          ja: '{田|た}{中|なか}さんは{何|なん}{歳|さい}ですか？',
           meaning: {
             vi: 'Anh Tanaka bao nhiêu tuổi? (hỏi thẳng tuổi, không phải cách hỏi kính trọng)'
           }
         },
         {
-          ja: '{山|やま}{田|だ}さんは おいくつですか。',
+          ja: '{山|やま}{田|だ}さんはおいくつですか？',
           meaning: { vi: 'Anh Yamada bao nhiêu tuổi ạ? (hỏi lịch sự, kính trọng)' }
         },
-        { ja: '26{歳|さい}です。', meaning: { vi: 'Tôi 26 tuổi.' } },
+        { ja: '{26|にじゅうろく}{歳|さい}です。', meaning: { vi: 'Tôi 26 tuổi.' } },
         { ja: 'はたちです。', meaning: { vi: 'Tôi 20 tuổi.' } }
       ],
 
       highlights: ['は', '何', '歳', 'おいくつ', 'です', 'か'],
       clozes: [
         {
-          before: 'ゆきちゃんは ',
+          before: 'ゆきちゃんは',
           answer: '{何|なん}{歳|さい}',
-          after: 'ですか。',
+          after: 'ですか？',
           distractors: ['だれ', 'どなた', '{何|なん}'],
           meaning: { vi: 'Bé Yuki mấy tuổi?' }
         },
         {
-          before: '{山|やま}{田|だ}さんは ',
+          before: '{山|やま}{田|だ}さんは',
           answer: 'おいくつ',
-          after: 'ですか。',
+          after: 'ですか？',
           distractors: ['だれ', 'どなた', '{何|なん}'],
           meaning: { vi: 'Anh Yamada bao nhiêu tuổi ạ? (hỏi lịch sự)' }
         },
         {
-          before: 'たろう{君|くん}は ',
+          before: 'たろう{君|くん}は',
           answer: '{何|なん}{歳|さい}',
-          after: 'ですか。',
+          after: 'ですか？',
           distractors: ['だれ', 'どなた', '{何|なん}'],
           meaning: { vi: 'Bé Taro mấy tuổi?' }
         }
@@ -724,21 +723,21 @@ export const n5Lesson1: Lesson = {
 
         examples: [
           {
-            ja: 'アレックスさんは {何|なん}{歳|さい}ですか。',
+            ja: 'アレックスさんは{何|なん}{歳|さい}ですか？',
             meaning: { vi: 'Anh Alex bao nhiêu tuổi?' },
 
             dialogueGroup: 'qa-1-7-1',
             speaker: { name: 'リン', gender: 'female' }
           },
           {
-            ja: '26{歳|さい}です。',
+            ja: '{26|にじゅうろく}{歳|さい}です。',
             meaning: { vi: 'Anh ấy 26 tuổi.' },
 
             dialogueGroup: 'qa-1-7-1',
             speaker: { name: 'ケン', gender: 'male' }
           },
           {
-            ja: 'おいくつですか。',
+            ja: 'おいくつですか？',
             meaning: { vi: 'Anh/chị bao nhiêu tuổi? (lịch sự)' },
             dialogueGroup: 'qa-1-7-2',
             speaker: { name: '佐藤', gender: 'female' }
@@ -757,12 +756,12 @@ export const n5Lesson1: Lesson = {
     {
       pattern: '〜さん',
       flashcardSentences: [
-        { ja: 'こちらは {山|やま}{田|だ}さんです。', meaning: { vi: 'Đây là anh Yamada.' } }
+        { ja: 'こちらは{山|やま}{田|だ}さんです。', meaning: { vi: 'Đây là anh Yamada.' } }
       ],
       highlights: ['さん'],
       clozes: [
         {
-          before: 'あの{人|ひと}は アレックス',
+          before: 'あの{人|ひと}はアレックス',
           answer: 'さん',
           after: 'です。',
           distractors: ['ちゃん', '{君|くん}', '{人|じん}'],
@@ -771,14 +770,14 @@ export const n5Lesson1: Lesson = {
         {
           before: '{山|やま}{田|だ}',
           answer: 'さん',
-          after: 'は {先|せん}{生|せい}です。',
+          after: 'は{先|せん}{生|せい}です。',
           distractors: ['ちゃん', '{君|くん}', '{人|じん}'],
           meaning: { vi: 'Anh Yamada là giáo viên.' }
         },
         {
           before: 'ミラー',
           answer: 'さん',
-          after: 'は アメリカ{人|じん}です。',
+          after: 'はアメリカ{人|じん}です。',
           distractors: ['ちゃん', '{君|くん}', '{人|じん}'],
           meaning: { vi: 'Anh Miller là người Mỹ.' }
         }
@@ -788,9 +787,9 @@ export const n5Lesson1: Lesson = {
         vi: 'Thêm さん sau tên người khác. Không thêm vào tên của chính mình. Với trẻ nhỏ thì dùng ちゃん. Khi đã biết tên, gọi bằng tên + さん, không dùng あなた. あなた chủ yếu dùng giữa vợ chồng, người yêu, nói với người khác dễ gây ấn tượng không tốt.'
       },
       examples: [
-        { ja: 'あの{人|ひと}は アレックスさんです。', meaning: { vi: 'Người kia là anh Alex.' } },
-        { ja: '{私|わたし}は アレックスです。', meaning: { vi: 'Tôi là Alex.' } },
-        { ja: 'ゆきちゃんは 9{歳|さい}です。', meaning: { vi: 'Bé Yuki 9 tuổi.' } }
+        { ja: 'あの{人|ひと}はアレックスさんです。', meaning: { vi: 'Người kia là anh Alex.' } },
+        { ja: '{私|わたし}はアレックスです。', meaning: { vi: 'Tôi là Alex.' } },
+        { ja: 'ゆきちゃんは{9|きゅう}{歳|さい}です。', meaning: { vi: 'Bé Yuki 9 tuổi.' } }
       ]
     }
   ],
@@ -798,15 +797,15 @@ export const n5Lesson1: Lesson = {
     {
       id: 'reading-1',
       title: { vi: 'Vị kia là ai?' },
-      titleJa: 'あの{方|かた}は どなたですか',
+      titleJa: 'あの{方|かた}はどなたですか？',
       lines: [
-        { ja: 'あの{方|かた}は ワンさんです。', meaning: { vi: 'Vị kia là anh Wang.' } },
+        { ja: 'あの{方|かた}はワンさんです。', meaning: { vi: 'Vị kia là anh Wang.' } },
         {
-          ja: '{中|ちゅう}{国|ごく}から {来|き}ました。さくら{病|びょう}{院|いん}の {医|い}{者|しゃ}です。',
+          ja: '{中|ちゅう}{国|ごく}から{来|き}ました。さくら{病|びょう}{院|いん}の{医|い}{者|しゃ}です。',
           meaning: { vi: 'Anh ấy đến từ Trung Quốc. Anh ấy là bác sĩ của bệnh viện Sakura.' }
         },
         {
-          ja: 'ミラーさんは {医|い}{者|しゃ}じゃありません。{銀|ぎん}{行|こう}{員|いん}です。',
+          ja: 'ミラーさんは{医|い}{者|しゃ}じゃありません。{銀|ぎん}{行|こう}{員|いん}です。',
           meaning: { vi: 'Anh Miller không phải là bác sĩ. Anh ấy là nhân viên ngân hàng.' }
         }
       ],
@@ -814,7 +813,7 @@ export const n5Lesson1: Lesson = {
         {
           id: 'q1',
           question: { vi: 'Anh Wang đến từ đâu?' },
-          ja: 'ワンさんは どこから {来|き}ましたか。',
+          ja: 'ワンさんはどこから{来|き}ましたか？',
           choices: [
             { id: 'a', label: { vi: 'Nhật Bản' }, ja: '{日|に}{本|ほん}' },
             { id: 'b', label: { vi: 'Mỹ' }, ja: 'アメリカ' },
@@ -826,7 +825,7 @@ export const n5Lesson1: Lesson = {
         {
           id: 'q2',
           question: { vi: 'Anh Miller làm nghề gì?' },
-          ja: 'ミラーさんは （　　）です。',
+          ja: 'ミラーさんは（　　）です。',
           choices: [
             { id: 'a', label: { vi: 'Bác sĩ' }, ja: '{医|い}{者|しゃ}' },
             {
@@ -847,17 +846,17 @@ export const n5Lesson1: Lesson = {
       titleJa: 'ナムさん',
       lines: [
         {
-          ja: 'ナムさんは ベトナムから {来|き}ました。',
+          ja: 'ナムさんはベトナムから{来|き}ました。',
           meaning: { vi: 'Anh Nam đến từ Việt Nam.' }
         },
         {
-          ja: 'ナムさんは {先|せん}{生|せい}じゃありません。さくら{大|だい}{学|がく}の {学|がく}{生|せい}です。',
+          ja: 'ナムさんは{先|せん}{生|せい}じゃありません。さくら{大|だい}{学|がく}の{学|がく}{生|せい}です。',
           meaning: {
             vi: 'Anh Nam không phải là giáo viên. Anh ấy là sinh viên trường đại học Sakura.'
           }
         },
         {
-          ja: '{私|わたし}も さくら{大|だい}{学|がく}の {学|がく}{生|せい}です。',
+          ja: '{私|わたし}もさくら{大|だい}{学|がく}の{学|がく}{生|せい}です。',
           meaning: { vi: 'Tôi cũng là sinh viên trường đại học Sakura.' }
         }
       ],
@@ -865,7 +864,7 @@ export const n5Lesson1: Lesson = {
         {
           id: 'q1',
           question: { vi: 'Anh Nam đến từ đâu?' },
-          ja: 'ナムさんは どこから {来|き}ましたか。',
+          ja: 'ナムさんはどこから{来|き}ましたか？',
           choices: [
             { id: 'a', label: { vi: 'Việt Nam' }, ja: 'ベトナム' },
             { id: 'b', label: { vi: 'Brazil' }, ja: 'ブラジル' },
@@ -877,7 +876,7 @@ export const n5Lesson1: Lesson = {
         {
           id: 'q2',
           question: { vi: 'Người nói là sinh viên của nơi nào?' },
-          ja: '{私|わたし}は （　　）の {学|がく}{生|せい}です。',
+          ja: '{私|わたし}は（　　）の{学|がく}{生|せい}です。',
           choices: [
             {
               id: 'a',
@@ -902,13 +901,13 @@ export const n5Lesson1: Lesson = {
     },
     {
       id: 'reading-3',
-      title: { vi: 'Giới thiệu Taro' },
+      title: { vi: 'Cậu Taro' },
       titleJa: 'たろう{君|くん}',
       lines: [
-        { ja: 'こちらは たろう{君|くん}です。', meaning: { vi: 'Đây là cậu Taro.' } },
-        { ja: 'たろう{君|くん}は 6{歳|さい}です。', meaning: { vi: 'Cậu Taro 6 tuổi.' } },
+        { ja: 'こちらはたろう{君|くん}です。', meaning: { vi: 'Đây là cậu Taro.' } },
+        { ja: 'たろう{君|くん}は{6|ろく}{歳|さい}です。', meaning: { vi: 'Cậu Taro 6 tuổi.' } },
         {
-          ja: 'ゆきちゃんは {日|に}{本|ほん}{人|じん}です。たろう{君|くん}も {日|に}{本|ほん}{人|じん}です。',
+          ja: 'ゆきちゃんは{日|に}{本|ほん}{人|じん}です。たろう{君|くん}も{日|に}{本|ほん}{人|じん}です。',
           meaning: { vi: 'Bé Yuki là người Nhật. Cậu Taro cũng là người Nhật.' }
         }
       ],
@@ -916,7 +915,7 @@ export const n5Lesson1: Lesson = {
         {
           id: 'q1',
           question: { vi: 'Người được giới thiệu là ai?' },
-          ja: 'こちらは どなたですか。',
+          ja: 'こちらはどなたですか？',
           choices: [
             { id: 'a', label: { vi: 'Yuki' }, ja: 'ゆき' },
             { id: 'b', label: { vi: 'Taro' }, ja: 'たろう' },
@@ -928,11 +927,11 @@ export const n5Lesson1: Lesson = {
         {
           id: 'q2',
           question: { vi: 'Cậu Taro mấy tuổi?' },
-          ja: 'たろう{君|くん}は {何|なん}{歳|さい}ですか。',
+          ja: 'たろう{君|くん}は{何|なん}{歳|さい}ですか？',
           choices: [
-            { id: 'a', label: { vi: '6 tuổi' }, ja: '6{歳|さい}' },
-            { id: 'b', label: { vi: '9 tuổi' }, ja: '9{歳|さい}' },
-            { id: 'c', label: { vi: '8 tuổi' }, ja: '8{歳|さい}' },
+            { id: 'a', label: { vi: '6 tuổi' }, ja: '{6|ろく}{歳|さい}' },
+            { id: 'b', label: { vi: '9 tuổi' }, ja: '{9|きゅう}{歳|さい}' },
+            { id: 'c', label: { vi: '8 tuổi' }, ja: '{8歳|はっさい}' },
             { id: 'd', label: { vi: '20 tuổi' }, ja: 'はたち' }
           ],
           correctId: 'a'
@@ -1030,419 +1029,6 @@ export const n5Lesson1: Lesson = {
         }
       ]
     },
-    {
-      kind: 'table',
-      title: { vi: 'Nước, người & ngôn ngữ' },
-      intro: { vi: 'Tên nước ({国|くに}), quốc tịch với 〜{人|じん} và ngôn ngữ với 〜{語|ご}.' },
-      columns: {
-        country: { vi: 'Nước (国)' },
-        person: { vi: 'Người (人)' },
-        language: { vi: 'Ngôn ngữ (語)' }
-      },
-      rows: [
-        {
-          country: { ja: 'アメリカ', meaning: { vi: 'Mỹ' } },
-          person: {
-            ja: 'アメリカ{人|じん}',
-
-            speech: 'アメリカじん'
-          },
-          languages: [
-            {
-              ja: '{英|えい}{語|ご}',
-
-              meaning: { vi: 'tiếng Anh' },
-              speech: 'えいご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'イギリス', meaning: { vi: 'Anh' } },
-          person: {
-            ja: 'イギリス{人|じん}',
-
-            speech: 'イギリスじん'
-          },
-          languages: [
-            {
-              ja: '{英|えい}{語|ご}',
-
-              meaning: { vi: 'tiếng Anh' },
-              speech: 'えいご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'イタリア', meaning: { vi: 'Ý' } },
-          person: {
-            ja: 'イタリア{人|じん}',
-
-            speech: 'イタリアじん'
-          },
-          languages: [
-            {
-              ja: 'イタリア{語|ご}',
-
-              meaning: { vi: 'tiếng Ý' },
-              speech: 'イタリアご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'イラン', meaning: { vi: 'Iran' } },
-          person: {
-            ja: 'イラン{人|じん}',
-
-            speech: 'イランじん'
-          },
-          languages: [
-            {
-              ja: 'ペルシア{語|ご}',
-
-              meaning: { vi: 'tiếng Ba Tư' },
-              speech: 'ペルシアご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'インド', meaning: { vi: 'Ấn Độ' } },
-          person: {
-            ja: 'インド{人|じん}',
-
-            speech: 'インドじん'
-          },
-          languages: [
-            {
-              ja: 'ヒンディー{語|ご}',
-
-              meaning: { vi: 'tiếng Hin-đi' },
-              speech: 'ヒンディーご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'インドネシア', meaning: { vi: 'In-đô-nê-xi-a' } },
-          person: {
-            ja: 'インドネシア{人|じん}',
-
-            speech: 'インドネシアじん'
-          },
-          languages: [
-            {
-              ja: 'インドネシア{語|ご}',
-
-              meaning: { vi: 'tiếng In-đô-nê-xi-a' },
-              speech: 'インドネシアご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'エジプト', meaning: { vi: 'Ai Cập' } },
-          person: {
-            ja: 'エジプト{人|じん}',
-
-            speech: 'エジプトじん'
-          },
-          languages: [
-            {
-              ja: 'アラビア{語|ご}',
-
-              meaning: { vi: 'tiếng Ả-rập' },
-              speech: 'アラビアご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'オーストラリア', meaning: { vi: 'Úc' } },
-          person: {
-            ja: 'オーストラリア{人|じん}',
-
-            speech: 'オーストラリアじん'
-          },
-          languages: [
-            {
-              ja: '{英|えい}{語|ご}',
-
-              meaning: { vi: 'tiếng Anh' },
-              speech: 'えいご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'カナダ', meaning: { vi: 'Canada' } },
-          person: {
-            ja: 'カナダ{人|じん}',
-
-            speech: 'カナダじん'
-          },
-          languages: [
-            {
-              ja: '{英|えい}{語|ご}',
-
-              meaning: { vi: 'tiếng Anh' },
-              speech: 'えいご'
-            },
-            {
-              ja: 'フランス{語|ご}',
-
-              meaning: { vi: 'tiếng Pháp' },
-              speech: 'フランスご'
-            }
-          ]
-        },
-        {
-          country: {
-            ja: '{韓|かん}{国|こく}',
-
-            meaning: { vi: 'Hàn Quốc' },
-            speech: 'かんこく'
-          },
-          person: {
-            ja: '{韓|かん}{国|こく}{人|じん}',
-
-            speech: 'かんこくじん'
-          },
-          languages: [
-            {
-              ja: '{韓|かん}{国|こく}{語|ご}',
-
-              meaning: { vi: 'tiếng Hàn Quốc' },
-              speech: 'かんこくご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'サウジアラビア', meaning: { vi: 'Ả-rập Xê-út' } },
-          person: {
-            ja: 'サウジアラビア{人|じん}',
-
-            speech: 'サウジアラビアじん'
-          },
-          languages: [
-            {
-              ja: 'アラビア{語|ご}',
-
-              meaning: { vi: 'tiếng Ả-rập' },
-              speech: 'アラビアご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'シンガポール', meaning: { vi: 'Singapore' } },
-          person: {
-            ja: 'シンガポール{人|じん}',
-
-            speech: 'シンガポールじん'
-          },
-          languages: [
-            {
-              ja: '{英|えい}{語|ご}',
-
-              meaning: { vi: 'tiếng Anh' },
-              speech: 'えいご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'スペイン', meaning: { vi: 'Tây Ban Nha' } },
-          person: {
-            ja: 'スペイン{人|じん}',
-
-            speech: 'スペインじん'
-          },
-          languages: [
-            {
-              ja: 'スペイン{語|ご}',
-
-              meaning: { vi: 'tiếng Tây Ban Nha' },
-              speech: 'スペインご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'タイ', meaning: { vi: 'Thái Lan' } },
-          person: { ja: 'タイ{人|じん}', speech: 'タイじん' },
-          languages: [
-            {
-              ja: 'タイ{語|ご}',
-
-              meaning: { vi: 'tiếng Thái' },
-              speech: 'タイご'
-            }
-          ]
-        },
-        {
-          country: {
-            ja: '{中|ちゅう}{国|ごく}',
-
-            meaning: { vi: 'Trung Quốc' },
-            speech: 'ちゅうごく'
-          },
-          person: {
-            ja: '{中|ちゅう}{国|ごく}{人|じん}',
-
-            speech: 'ちゅうごくじん'
-          },
-          languages: [
-            {
-              ja: '{中|ちゅう}{国|ごく}{語|ご}',
-
-              meaning: { vi: 'tiếng Trung Quốc' },
-              speech: 'ちゅうごくご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'ドイツ', meaning: { vi: 'Đức' } },
-          person: {
-            ja: 'ドイツ{人|じん}',
-
-            speech: 'ドイツじん'
-          },
-          languages: [
-            {
-              ja: 'ドイツ{語|ご}',
-
-              meaning: { vi: 'tiếng Đức' },
-              speech: 'ドイツご'
-            }
-          ]
-        },
-        {
-          country: {
-            ja: '{日|に}{本|ほん}',
-
-            meaning: { vi: 'Nhật Bản' },
-            speech: 'にほん'
-          },
-          person: {
-            ja: '{日|に}{本|ほん}{人|じん}',
-
-            speech: 'にほんじん'
-          },
-          languages: [
-            {
-              ja: '{日|に}{本|ほん}{語|ご}',
-
-              meaning: { vi: 'tiếng Nhật' },
-              speech: 'にほんご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'フランス', meaning: { vi: 'Pháp' } },
-          person: {
-            ja: 'フランス{人|じん}',
-
-            speech: 'フランスじん'
-          },
-          languages: [
-            {
-              ja: 'フランス{語|ご}',
-
-              meaning: { vi: 'tiếng Pháp' },
-              speech: 'フランスご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'フィリピン', meaning: { vi: 'Philippine' } },
-          person: {
-            ja: 'フィリピン{人|じん}',
-
-            speech: 'フィリピンじん'
-          },
-          languages: [
-            {
-              ja: 'フィリピノ{語|ご}',
-
-              meaning: { vi: 'tiếng Filipino' },
-              speech: 'フィリピノご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'ブラジル', meaning: { vi: 'Brazil' } },
-          person: {
-            ja: 'ブラジル{人|じん}',
-
-            speech: 'ブラジルじん'
-          },
-          languages: [
-            {
-              ja: 'ポルトガル{語|ご}',
-
-              meaning: { vi: 'tiếng Bồ Đào Nha' },
-              speech: 'ポルトガルご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'ベトナム', meaning: { vi: 'Việt Nam' } },
-          person: {
-            ja: 'ベトナム{人|じん}',
-
-            speech: 'ベトナムじん'
-          },
-          languages: [
-            {
-              ja: 'ベトナム{語|ご}',
-
-              meaning: { vi: 'tiếng Việt' },
-              speech: 'ベトナムご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'マレーシア', meaning: { vi: 'Malaysia' } },
-          person: {
-            ja: 'マレーシア{人|じん}',
-
-            speech: 'マレーシアじん'
-          },
-          languages: [
-            {
-              ja: 'マレーシア{語|ご}',
-
-              meaning: { vi: 'tiếng Mã Lai' },
-              speech: 'マレーシアご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'メキシコ', meaning: { vi: 'Mexico' } },
-          person: {
-            ja: 'メキシコ{人|じん}',
-
-            speech: 'メキシコじん'
-          },
-          languages: [
-            {
-              ja: 'スペイン{語|ご}',
-
-              meaning: { vi: 'tiếng Tây Ban Nha' },
-              speech: 'スペインご'
-            }
-          ]
-        },
-        {
-          country: { ja: 'ロシア', meaning: { vi: 'Nga' } },
-          person: {
-            ja: 'ロシア{人|じん}',
-
-            speech: 'ロシアじん'
-          },
-          languages: [
-            {
-              ja: 'ロシア{語|ご}',
-
-              meaning: { vi: 'tiếng Nga' },
-              speech: 'ロシアご'
-            }
-          ]
-        }
-      ]
-    },
 
     {
       kind: 'vocab',
@@ -1477,41 +1063,6 @@ export const n5Lesson1: Lesson = {
           partOfSpeech: 'noun',
 
           meaning: { vi: 'cảnh sát (người)' }
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Tên riêng trong bài' },
-      includeInQuiz: false,
-      intro: { vi: 'Công ty và trường đại học giả định xuất hiện trong các ví dụ.' },
-      items: [
-        {
-          word: 'IMC',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'IMC (công ty giả định)' }
-        },
-        {
-          word: 'さくら{商|しょう}{事|じ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Thương mại Sakura (công ty giả định)' }
-        },
-        {
-          word: 'さくら{電|でん}{気|き}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Điện Sakura (công ty giả định)' }
-        },
-        {
-          word: 'パワー{電|でん}{気|き}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'Điện Power (công ty giả định)' }
-        },
-        {
-          word: 'さくら{大|だい}{学|がく}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'Đại học Sakura (giả định)' }
         }
       ]
     }

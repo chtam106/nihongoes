@@ -56,6 +56,7 @@ import {
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { FONT_FAMILY_JP, preloadFontsFor } from '@/theme/fonts.ts';
+import { shownJapanese } from '@/utils/japanese-display.ts';
 import { speakJapanese } from '@/utils/speech.ts';
 import {
   formatExampleMeaning,
@@ -1110,7 +1111,7 @@ export function FlashcardStage({
             <TuneOutlined fontSize="inherit" />
           </IconButton>
         </Tooltip>
-        <CopyButton text={item.kanji ?? item.kana} />
+        <CopyButton text={shownJapanese(item.kanji ?? item.kana)} />
         <Tooltip title={t('flashcards.contextGoogleTranslate')}>
           <IconButton
             size="small"

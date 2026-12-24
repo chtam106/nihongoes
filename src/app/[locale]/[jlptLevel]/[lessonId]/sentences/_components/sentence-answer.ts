@@ -13,6 +13,24 @@ export function normalizeSentence(text: string) {
   return toHiragana(text.normalize('NFKC')).replace(IGNORED, '');
 }
 
+/** How a unit may sound after a number, for a segment that holds both (`{9時|くじ}`). */
+const UNIT_READINGS: Readonly<Record<string, readonly string[]>> = {
+  歳: ['さい'],
+  時: ['じ'],
+  分: ['ふん', 'ぷん'],
+  日: ['か', 'にち'],
+  人: ['り', 'にん']
+};
+
+/** 9じ for `{9時|くじ}`: the digits kept, the unit in kana. */
+function digitsWithKanaUnit({ base, reading }: RubySegment): string[] {
+  const [, digits, unit] = /^([\d,]+)(\D)$/.exec(base) ?? [];
+
+  return (UNIT_READINGS[unit ?? ''] ?? [])
+    .filter((kana) => reading.endsWith(kana))
+    .map((kana) => `${digits}${kana}`);
+}
+
 function escapeRegExp(text: string) {
   return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
@@ -20,7 +38,7 @@ function escapeRegExp(text: string) {
 /**
  * A pattern for the answer where every rubied kanji may also be written in
  * its kana reading, so 私は学生です, わたしはがくせいです and 私はがくせいです
- * all match.
+ * all match. A number written with its unit in kana (9じ) matches too.
  */
 function answerPattern(jp: string, ruby: RubySegment[] = []) {
   const parts: string[] = [];
@@ -34,9 +52,10 @@ function answerPattern(jp: string, ruby: RubySegment[] = []) {
     }
 
     parts.push(escapeRegExp(normalizeSentence(rest.slice(0, at))));
-    const base = escapeRegExp(normalizeSentence(segment.base));
-    const reading = escapeRegExp(normalizeSentence(segment.reading));
-    parts.push(base === reading ? base : `(?:${base}|${reading})`);
+    const spellings = [segment.base, segment.reading, ...digitsWithKanaUnit(segment)].map((text) =>
+      escapeRegExp(normalizeSentence(text))
+    );
+    parts.push(`(?:${spellings.join('|')})`);
     rest = rest.slice(at + segment.base.length);
   }
 

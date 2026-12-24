@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatJapaneseDisplay, spokenJapanese } from '@/utils/japanese-display.ts';
+import { formatJapaneseDisplay, shownJapanese, spokenJapanese } from '@/utils/japanese-display.ts';
 
 describe('formatJapaneseDisplay', () => {
   it('removes spaces between Japanese words in examples', () => {
@@ -38,6 +38,17 @@ describe('formatJapaneseDisplay', () => {
 
   it('passes through text without Japanese', () => {
     expect(formatJapaneseDisplay('hello world')).toBe('hello world');
+  });
+});
+
+describe('shownJapanese', () => {
+  it('shows か？ as か。 and keeps the ？ of a question without か', () => {
+    expect(shownJapanese('学生ですか？……はい。')).toBe('学生ですか。……はい。');
+    expect(shownJapanese('お名前は？')).toBe('お名前は？');
+  });
+
+  it('leaves the spoken text alone', () => {
+    expect(spokenJapanese('学生ですか？')).toBe('学生ですか？');
   });
 });
 
