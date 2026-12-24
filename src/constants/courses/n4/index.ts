@@ -34,7 +34,7 @@ export const n4Course: Course = {
   intro: { vi: 'Tiếp nối N5 với Minna Sơ cấp II, bao phủ ngữ pháp và từ vựng JLPT N4.' },
   seoTitle: { vi: 'Khóa học JLPT N4 - Từ vựng & Ngữ pháp' },
   seoDescription: {
-    vi: 'Khóa học JLPT N4 theo Minna Sơ cấp II. Bài 26-50 với từ vựng, ngữ pháp và bài đọc hiểu.'
+    vi: 'Khóa học JLPT N4 theo Minna Sơ cấp II. Bài 26-50 với từ vựng, ngữ pháp và luyện viết câu.'
   },
   lessons: withSequentialNumbers(
     [

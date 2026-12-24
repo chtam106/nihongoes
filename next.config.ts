@@ -39,6 +39,18 @@ const nextConfig: NextConfig = {
         destination: '/n4/lesson-26/sentences',
         permanent: true
       },
+      // Lesson reading was cleared to be rewritten: drop this redirect when it is back.
+      {
+        source: '/:level(n5|n4)/:lessonId/reading',
+        destination: '/:level/:lessonId',
+        permanent: false
+      },
+      // Kanji writing practice of a lesson was removed; the kanji track keeps its own.
+      {
+        source: '/:level(n5|n4)/:lessonId/writing',
+        destination: '/:level/:lessonId',
+        permanent: true
+      },
       {
         source: '/flashcards/review',
         destination: '/review',

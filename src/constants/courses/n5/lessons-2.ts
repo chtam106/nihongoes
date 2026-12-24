@@ -396,7 +396,6 @@ export const n5Lesson2: Lesson = {
     {
       pattern: 'これ / それ / あれ は N です',
       flashcardSentences: [{ ja: 'それは{傘|かさ}です。', meaning: { vi: 'Đó là cái ô.' } }],
-      highlights: [['これ', 'それ', 'あれ'], 'は', 'です'],
       clozes: [
         {
           before: '',
@@ -438,7 +437,6 @@ export const n5Lesson2: Lesson = {
           meaning: { vi: 'Cái đồng hồ đó là của tôi.' }
         }
       ],
-      highlights: [['この', 'その', 'あの']],
       clozes: [
         {
           before: '',
@@ -484,7 +482,6 @@ export const n5Lesson2: Lesson = {
           meaning: { vi: 'Đây là sách tiếng Nhật.' }
         }
       ],
-      highlights: ['の'],
       clozes: [
         {
           before: 'これは{私|わたし}',
@@ -570,7 +567,6 @@ export const n5Lesson2: Lesson = {
         { ja: 'あれは{何|なん}ですか？', meaning: { vi: 'Cái kia là gì?' } }
       ],
 
-      highlights: ['は', '何', 'です', 'か'],
       clozes: [
         {
           before: 'これは',
@@ -634,8 +630,7 @@ export const n5Lesson2: Lesson = {
             dialogueGroup: 'qa-2-4-2',
             speaker: { name: 'アレックス', gender: 'male' }
           }
-        ],
-        highlights: ['は', 'です']
+        ]
       }
     },
     {
@@ -657,7 +652,6 @@ export const n5Lesson2: Lesson = {
         }
       ],
 
-      highlights: ['はい', 'そうです', 'いいえ', '違います'],
       clozes: [
         {
           before: '「それは{辞|じ}{書|しょ}ですか？」「はい、',
@@ -730,7 +724,6 @@ export const n5Lesson2: Lesson = {
           meaning: { vi: 'Là bút bi. (trả lời câu "Đó là bút bi hay bút chì bấm?")' }
         }
       ],
-      highlights: ['か', 'か'],
       clozes: [
         {
           before: 'これは{本|ほん}です',
@@ -774,8 +767,7 @@ export const n5Lesson2: Lesson = {
             dialogueGroup: 'qa-2-6-1',
             speaker: { name: 'マイ', gender: 'female' }
           }
-        ],
-        highlights: ['です']
+        ]
       }
     },
     {
@@ -786,7 +778,6 @@ export const n5Lesson2: Lesson = {
           meaning: { vi: 'Sô-cô-la này là quà.' }
         }
       ],
-      highlights: ['お'],
       clozes: [
         {
           before: 'これは',
@@ -822,7 +813,6 @@ export const n5Lesson2: Lesson = {
       flashcardSentences: [
         { ja: 'あ、そうですか。', meaning: { vi: 'À, vậy à. (vừa nghe được thông tin mới)' } }
       ],
-      highlights: ['そう', 'です', 'か'],
       clozes: [
         {
           before: '「この{傘|かさ}は{山|やま}{田|だ}さんのです。」「',
@@ -875,215 +865,6 @@ export const n5Lesson2: Lesson = {
           }
         ]
       }
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-1',
-      title: { vi: 'Cái đó là gì?' },
-      titleJa: 'それは{何|なん}ですか？',
-
-      lines: [
-        {
-          ja: 'すみません。それは{何|なん}ですか？',
-          meaning: { vi: 'Xin lỗi. Cái đó là gì vậy?' }
-        },
-        {
-          ja: 'この{本|ほん}ですか？これは{日|に}{本|ほん}{語|ご}の{辞|じ}{書|しょ}です。',
-          meaning: { vi: 'Quyển sách này à? Đây là từ điển tiếng Nhật.' }
-        },
-        {
-          ja: 'その{辞|じ}{書|しょ}はあなたのですか？',
-          meaning: { vi: 'Cuốn từ điển đó là của bạn phải không?' }
-        },
-        { ja: 'はい、{私|わたし}のです。', meaning: { vi: 'Vâng, của tôi.' } }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Đồ vật đó là gì?' },
-          ja: 'それは{何|なん}ですか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Từ điển tiếng Nhật' },
-              ja: '{日|に}{本|ほん}{語|ご}の{辞|じ}{書|しょ}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Tạp chí' },
-              ja: '{雑|ざっ}{誌|し}'
-            },
-            { id: 'c', label: { vi: 'Quyển vở' }, ja: 'ノート' },
-            {
-              id: 'd',
-              label: { vi: 'Tờ báo' },
-              ja: '{新|しん}{聞|ぶん}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Nó là của ai?' },
-          ja: '{辞|じ}{書|しょ}はだれのですか？',
-
-          choices: [
-            { id: 'a', label: { vi: 'Của anh Yamada' }, ja: '{山|やま}{田|だ}さんのです' },
-            {
-              id: 'b',
-              label: { vi: 'Của người trả lời' },
-              ja: '{私|わたし}のです'
-            },
-            { id: 'c', label: { vi: 'Của Maria' }, ja: 'マリアさんのです' },
-            {
-              id: 'd',
-              label: { vi: 'Của giáo viên' },
-              ja: '{先|せん}{生|せい}のです'
-            }
-          ],
-          correctId: 'b'
-        }
-      ]
-    },
-    {
-      id: 'reading-2',
-      title: { vi: 'Đồ trong phòng' },
-      titleJa: 'あれは{何|なん}ですか？',
-      lines: [
-        { ja: 'これは{私|わたし}の{本|ほん}です。', meaning: { vi: 'Đây là sách của tôi.' } },
-        {
-          ja: 'あれは{先|せん}{生|せい}の{傘|かさ}です。',
-          meaning: { vi: 'Cái kia là ô của giáo viên.' }
-        },
-        { ja: 'このかばんは{私|わたし}のです。', meaning: { vi: 'Cái cặp này là của tôi.' } },
-        { ja: 'そのかばんはだれのですか？', meaning: { vi: 'Cái cặp đó là của ai?' } }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Cái kia (あれ) là gì?' },
-          ja: 'あれは{何|なん}ですか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Cái ô' },
-              ja: '{傘|かさ}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Quyển sách' },
-              ja: '{本|ほん}'
-            },
-            { id: 'c', label: { vi: 'Cái cặp' }, ja: 'かばん' },
-            {
-              id: 'd',
-              label: { vi: 'Chìa khóa' },
-              ja: '{鍵|かぎ}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: '"Cái cặp này" (このかばん) là của ai?' },
-          ja: 'このかばんはだれのですか？',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Người nói' },
-              ja: '{私|わたし}のです'
-            },
-            { id: 'b', label: { vi: 'Maria' }, ja: 'マリアさんのです' },
-            {
-              id: 'c',
-              label: { vi: 'Giáo viên' },
-              ja: '{先|せん}{生|せい}のです'
-            },
-            { id: 'd', label: { vi: 'Yamada' }, ja: '{山|やま}{田|だ}さんのです' }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-3',
-      title: { vi: 'Có đúng không?' },
-      titleJa: 'はい、そうです',
-      lines: [
-        {
-          ja: 'その{時|と}{計|けい}は{日|に}{本|ほん}のですか？',
-          meaning: { vi: 'Cái đồng hồ đó là hàng Nhật phải không?' }
-        },
-        { ja: 'はい、そうです。', meaning: { vi: 'Vâng, đúng vậy.' } },
-        { ja: 'それはシャープペンシルですか？', meaning: { vi: 'Đó là bút chì bấm phải không?' } },
-        {
-          ja: 'いいえ、{違|ちが}います。これはボールペンです。',
-          meaning: { vi: 'Không, không phải. Đây là bút bi.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Đồng hồ là hàng Mỹ à?' },
-          ja: '{時|と}{計|けい}はアメリカのですか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Không, hàng Nhật' },
-              ja: 'いいえ、{日|に}{本|ほん}のです'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Vâng, hàng Mỹ' },
-              ja: 'はい、アメリカのです'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Không, hàng Trung Quốc' },
-              ja: 'いいえ、{中|ちゅう}{国|ごく}のです'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Không, hàng Brazil' },
-              ja: 'いいえ、ブラジルのです'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Vật đó thực ra là gì?' },
-          ja: 'これは{何|なん}ですか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Bút bi' },
-              ja: 'ボールペン'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Bút chì bấm' },
-              ja: 'シャープペンシル'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Bút chì' },
-              ja: '{鉛|えん}{筆|ぴつ}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Đồng hồ' },
-              ja: '{時|と}{計|けい}'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
     }
   ],
   reference: [

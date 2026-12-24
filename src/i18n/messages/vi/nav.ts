@@ -8,7 +8,7 @@ export const nav = {
   openMenu: 'Mở menu',
   closeMenu: 'Đóng menu',
   mainNavigation: 'Điều hướng chính',
-  lastPage: 'Restore previous session',
+  lastPage: 'Previous session',
   pages: {
     romaji: 'Điền romaji',
     character: 'Chọn chữ kana',

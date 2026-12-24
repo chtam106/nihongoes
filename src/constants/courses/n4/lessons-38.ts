@@ -355,7 +355,6 @@ export const n4Lesson38: Lesson = {
           meaning: { vi: 'Leo núi một mình thì nguy hiểm.' }
         }
       ],
-      highlights: ['の'],
       title: { vi: 'Danh từ hóa động từ với の' },
       explanation: {
         vi: 'Thể nguyên dạng + の biến hành động thành danh từ, để nó đứng được ở chỗ của danh từ trong câu.'
@@ -407,7 +406,6 @@ export const n4Lesson38: Lesson = {
           meaning: { vi: 'Em gái tôi vẽ tranh giỏi.' }
         }
       ],
-      highlights: ['の', 'が'],
       title: { vi: 'の với tính từ thích/giỏi/dở' },
       explanation: {
         vi: 'Thêm の sau động từ khi tính từ nói về một hoạt động: {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た}, {得|とく}{意|い}, {苦|にが}{手|て}.'
@@ -460,7 +458,6 @@ export const n4Lesson38: Lesson = {
           meaning: { vi: 'Tôi lỡ quên nộp bài tập mất rồi.' }
         }
       ],
-      highlights: ['の', 'に'],
       title: { vi: 'Thói quen với の (なれます, 忘れます)' },
       explanation: {
         vi: 'の biến động từ thành danh từ trước {慣|な}れます (quen với, dùng に) và {忘|わす}れます (quên, dùng を).'
@@ -518,7 +515,6 @@ export const n4Lesson38: Lesson = {
           meaning: { vi: 'Bạn có biết anh Tanaka đã kết hôn không? - Không, tôi không biết.' }
         }
       ],
-      highlights: ['知', 'て', 'い', 'ます', 'か'],
       title: { vi: 'Anh/chị có biết...? (知っていますか)' },
       explanation: {
         vi: 'Thể thường + の を {知|し}っていますか hỏi người nghe có biết một sự việc không.'
@@ -582,7 +578,6 @@ export const n4Lesson38: Lesson = {
           meaning: { vi: 'Hồi nhỏ tôi hay bơi ở biển.' }
         }
       ],
-      highlights: ['時'],
       title: { vi: 'Khi (時)' },
       explanation: {
         vi: '{時|とき} ("khi") đứng sau thể thường hoặc N の. Thì của động từ trước {時|とき} cho biết việc đó đã xong chưa. Ví dụ: {日|に}{本|ほん}に {来|く}る {時|とき} (lúc đang trên đường sang, chưa đến), {日|に}{本|ほん}に {来|き}た {時|とき} (lúc đã đến Nhật). Danh từ thì thêm の. Ví dụ: {小|しょう}{学|がっ}{校|こう}の {時|とき} (hồi học tiểu học).'
@@ -626,7 +621,6 @@ export const n4Lesson38: Lesson = {
           meaning: { vi: 'Hôm nay là chủ nhật vậy mà tôi vẫn phải đi làm.' }
         }
       ],
-      highlights: ['の', 'に'],
       title: { vi: 'Đối lập với のに' },
       explanation: {
         vi: 'のに nối hai vế khi kết quả trái với mong đợi, thường kèm cảm giác tiếc nuối hay bất mãn.'
@@ -635,96 +629,6 @@ export const n4Lesson38: Lesson = {
         {
           ja: '{日|にっ}{記|き}を {書|か}き{始|はじ}めた のに、3{日|か}で やめました。',
           meaning: { vi: 'Tôi bắt đầu viết nhật ký, nhưng chỉ ba ngày là bỏ.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson38-twins',
-      title: { vi: 'Chị gái sinh đôi của tôi' },
-      titleJa: '{双|ふた}{子|ご}の {姉|あね}',
-
-      lines: [
-        {
-          ja: '{私|わたし}には {双|ふた}{子|ご}の {姉|あね}が います。',
-          meaning: { vi: 'Tôi có một người chị sinh đôi.' }
-        },
-        {
-          ja: '{顔|かお}は よく {似|に}ている のに、{性|せい}{格|かく}は ぜんぜん {違|ちが}います。',
-          meaning: { vi: 'Mặt mũi rất giống nhau vậy mà tính cách lại khác hẳn.' }
-        },
-        {
-          ja: '{姉|あね}は {本|ほん}を {読|よ}む のが {好|す}きで、{私|わたし}は {外|そと}で {遊|あそ}ぶ のが {好|す}きです。',
-          meaning: { vi: 'Chị tôi thích đọc sách, còn tôi thích chơi ngoài trời.' }
-        },
-        {
-          ja: '{子|こ}どもの {時|とき}は よく けんかしました。',
-          meaning: { vi: 'Hồi nhỏ chúng tôi hay cãi nhau.' }
-        },
-        {
-          ja: 'でも {大人|おとな}に なってから、{困|こま}った {時|とき}は いつも {助|たす}け{合|あ}っています。',
-          meaning: { vi: 'Nhưng từ khi lớn lên, lúc khó khăn chúng tôi luôn giúp đỡ nhau.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Người chị thích làm gì?' },
-          ja: '{姉|あね}は {何|なに}を する のが {好|す}きですか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Đọc sách' },
-              ja: '{本|ほん}を {読|よ}む こと'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Chơi ngoài trời' },
-              ja: '{外|そと}で {遊|あそ}ぶ こと'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Nấu ăn' },
-              ja: '{料|りょう}{理|り}を {作|つく}る こと'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Hát' },
-              ja: '{歌|うた}を {歌|うた}う こと'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Hai người khác nhau ở điểm nào?' },
-          ja: '{二|ふた}{人|り}は {何|なに}が {違|ちが}いますか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Tính cách' },
-              ja: '{性|せい}{格|かく}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Khuôn mặt' },
-              ja: '{顔|かお}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Tuổi' },
-              ja: '{年|ねん}{齢|れい}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Gia đình' },
-              ja: '{家|か}{族|ぞく}'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

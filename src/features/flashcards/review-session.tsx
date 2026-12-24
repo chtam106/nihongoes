@@ -26,7 +26,12 @@ import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { FLASHCARD_MAX_WIDTH } from '@/theme/flashcard.ts';
 import { HintText } from '@/components/hint-text';
-import { elevatedSurfaceSx, highlightIconSx, highlightSurfaceSx } from '@/theme/surfaces.ts';
+import {
+  elevatedSurfaceSx,
+  HIGHLIGHT_TEXT_COLOR,
+  highlightIconSx,
+  highlightSurfaceSx
+} from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { shuffle } from '@/utils/shuffle.ts';
 import type { FlashcardFront } from '@/types/course.ts';
@@ -589,7 +594,7 @@ export function ReviewSession({
             <ReplayOutlined />
           </Box>
           <Box sx={{ minWidth: 0 }}>
-            <Typography variant="body1" sx={{ fontWeight: 600, color: 'primary.main' }}>
+            <Typography variant="body1" sx={{ color: HIGHLIGHT_TEXT_COLOR }}>
               {t('flashcards.reviewPracticeTitle')}
             </Typography>
             <Typography variant="body1">{t('flashcards.reviewPracticeBody')}</Typography>

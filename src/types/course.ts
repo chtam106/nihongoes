@@ -1,7 +1,6 @@
 /** Which face of a flashcard shows first. */
 export type FlashcardFront = 'ja' | 'meaning';
 
-import type { HighlightTerm } from '@/utils/grammar-highlight.ts';
 import type { Locale } from '@/types/i18n.ts';
 import type { RubyText } from '@/utils/ruby-text.ts';
 
@@ -103,10 +102,6 @@ export type GrammarAnswerBlock = {
   /** Each locale may cite Japanese with ruby markup (`RubyText`). */
   explanation?: ViText;
   examples: GrammarExample[];
-  /** Terms to color in this block's explanation/examples (own palette order). */
-  highlights?: HighlightTerm[];
-  /** Words to protect from highlighting (e.g. は inside はたち). */
-  excludeHighlights?: string[];
 };
 
 /** One grammar quiz question: a sentence with one blank. */
@@ -166,16 +161,9 @@ export type GrammarPoint = {
   link?: { href: string; label: ViText };
   examples: GrammarExample[];
   /**
-   * Terms to color in the pattern, explanation, and examples, in palette order.
-   * A nested array marks alternatives that share one color (e.g. ['これ','それ','あれ']).
-   */
-  highlights: HighlightTerm[];
-  /** Words to protect from highlighting (e.g. は inside はたち). */
-  excludeHighlights?: string[];
-  /**
    * The grammar quiz questions of this point, written for the quiz (three per point): a
    * sentence with one blank, the piece of this point's pattern that fills it, and three
-   * wrong choices of the same kind. A lesson whose points have them uses only these.
+   * wrong choices of the same kind. The quiz asks only these.
    */
   clozes?: GrammarCloze[];
   /** Optional companion block rendered separately (e.g. sample answers to this question). */
@@ -233,12 +221,25 @@ export type ConversationScene = {
   lines: ConversationLine[];
 };
 
+/** One row of a comparison table: what the row is about, then one word per column. */
+export type ReferenceCompareRow = {
+  label: ViText;
+  /** In column order. A missing last word shows as a dash. */
+  words: VocabItem[];
+};
+
 /** A titled group of supplementary vocabulary in the reference section. */
 export type ReferenceVocabGroup = {
   kind: 'vocab';
   title: ViText;
   intro?: ViText;
   items: VocabItem[];
+  /** Shows a comparison table in place of the word grid. `items` still feeds the quiz and flashcards. */
+  compare?: {
+    /** Row label column first, then the two word columns. */
+    columns: [ViText, ViText, ViText];
+    rows: ReferenceCompareRow[];
+  };
   notes?: ViText[];
   /** When false, items are reference-only (e.g. surname lists) and never enter the vocab quiz. Default true. */
   includeInQuiz?: boolean;

@@ -231,7 +231,6 @@ export const n5Lesson24: Lesson = {
           meaning: { vi: 'Cái áo len đẹp nhỉ. - Vâng, mẹ tôi tặng đấy.' }
         }
       ],
-      highlights: ['に', 'を', 'くれます'],
       title: { vi: 'Ai đó cho tôi (N に N を くれます)' },
       explanation: {
         vi: 'X が {私|わたし}に N を くれます: X cho tôi N. Tiếng Việt chỉ có một chữ "cho", tiếng Nhật chia theo người nhận:\n- くれます: người nhận là tôi hoặc người nhà tôi.\n- あげます: tôi cho người khác, hay người khác cho nhau.\nNgười cho đi với が, người nhận đi với に. Khi người cho là chủ đề đang nói tới thì dùng は (おばあちゃんは お{菓|か}{子|し}を くれます). {私|わたし}に thường được lược đi.\nCùng một việc có thể nói từ phía người nhận bằng もらいます: {私|わたし}は {母|はは}に {時|と}{計|けい}を もらいました.'
@@ -279,7 +278,6 @@ export const n5Lesson24: Lesson = {
           meaning: { vi: 'Tôi đã cho bạn tôi mượn ô.' }
         }
       ],
-      highlights: ['て', 'あげます'],
       title: { vi: 'Làm giúp ai (V-て あげます)' },
       explanation: {
         vi: 'A は B に (hoặc を) V-て あげます: A làm V giúp B. Người làm là chủ đề. Trợ từ của người được giúp giữ như câu không có あげます:\n- {妹|いもうと}に {本|ほん}を {読|よ}みます → {妹|いもうと}に {本|ほん}を {読|よ}んで あげます.\n- {友|とも}{達|だち}を {駅|えき}まで {送|おく}ります → {友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます.\nNói thẳng với người trên dễ nghe như kể công. Khi đó hãy dùng 〜ましょうか.'
@@ -330,7 +328,6 @@ export const n5Lesson24: Lesson = {
           meaning: { vi: 'Vì không tự làm hết được nên tôi đã nhờ bạn bè giúp.' }
         }
       ],
-      highlights: ['て', 'もらいます'],
       title: { vi: 'Được ai làm giúp (V-て もらいます)' },
       explanation: {
         vi: 'A は B に V-て もらいます: A được B làm V giúp, hoặc A nhờ B làm V. Người thật sự làm V là B, đi với に. A là người được giúp, làm chủ đề.'
@@ -386,7 +383,6 @@ export const n5Lesson24: Lesson = {
           meaning: { vi: 'Ai đã cho bạn mượn ô? - Anh Tanaka đã cho tôi mượn.' }
         }
       ],
-      highlights: ['て', 'くれます'],
       title: { vi: 'Ai đó giúp tôi (V-て くれます)' },
       explanation: {
         vi: 'B が {私|わたし}に V-て くれます: B làm V cho tôi. Cùng một việc với V-て もらいます nhưng kể từ phía người giúp. Ví dụ: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (anh trai cho tôi mượn sách). Người giúp đi với が (hoặc は khi đang nói về người đó), người nhận luôn là tôi hoặc người phía tôi, nên {私|わたし}に thường được lược đi. Trợ từ chỉ người được giúp giữ như câu không có くれます: {私|わたし}に {見|み}せて くれます, {私|わたし}を {連|つ}れて {行|い}って くれます, {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます.'
@@ -438,7 +434,6 @@ export const n5Lesson24: Lesson = {
           meaning: { vi: 'Cái áo len này ai đã làm vậy?' }
         }
       ],
-      highlights: ['は', 'が'],
       title: { vi: 'Đưa vật lên làm chủ đề' },
       explanation: {
         vi: 'Như ở bài 17, tân ngữ của câu có thể đưa lên làm chủ đề với は. Khi đó người làm hành động đi với が: この {時|と}{計|けい}は {父|ちち}が くれました (từ câu {父|ちち}が この {時|と}{計|けい}を くれました). Khi cả hai người đã biết đang nói về cái gì thì phần N1 は thường được lược đi.'
@@ -461,95 +456,6 @@ export const n5Lesson24: Lesson = {
 
           dialogueGroup: 'd-24-5-1',
           speaker: { name: 'トム', gender: 'male' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson24-picnic',
-      title: { vi: 'Chủ nhật ở công viên' },
-      titleJa: '{公|こう}{園|えん}の {日|にち}{曜|よう}{日|び}',
-      lines: [
-        {
-          ja: '{日|にち}{曜|よう}{日|び} {友|とも}{達|だち}と {公|こう}{園|えん}へ {行|い}きました。キムさんが {公|こう}{園|えん}を {案|あん}{内|ない}して くれました。',
-          meaning: {
-            vi: 'Chủ nhật tôi đi công viên với bạn bè. Chị Kim đã dẫn chúng tôi đi tham quan công viên.'
-          }
-        },
-        {
-          ja: '{佐|さ}{藤|とう}さんは {弁|べん}{当|とう}を {作|つく}って くれました。ほかに お{菓|か}{子|し}も ありました。',
-          meaning: { vi: 'Chị Sato làm cơm hộp cho chúng tôi. Ngoài ra còn có bánh kẹo.' }
-        },
-        {
-          ja: '{私|わたし}は みんなに コーヒーを いれて あげました。',
-          meaning: { vi: 'Tôi pha cà phê cho mọi người.' }
-        },
-        {
-          ja: '{弁|べん}{当|とう}が {多|おお}かったですから、{私|わたし}は {全|ぜん}{部|ぶ} {食|た}べる ことが できませんでした。{友|とも}{達|だち}に {手|て}{伝|つだ}って もらいました。',
-          meaning: { vi: 'Cơm nhiều quá nên tôi không ăn hết được. Tôi đã nhờ bạn bè ăn giúp.' }
-        },
-        {
-          ja: '{夜|よる} ミラーさんが {車|くるま}で {駅|えき}まで {送|おく}って くれました。',
-          meaning: { vi: 'Buổi tối anh Miller chở tôi ra ga bằng ô tô.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Chủ nhật người viết đã đi đâu với bạn bè?' },
-          ja: '{日|にち}{曜|よう}{日|び} {友|とも}{達|だち}と どこへ {行|い}きましたか。',
-          choices: [
-            { id: 'a', label: { vi: 'Công viên' }, ja: '{公|こう}{園|えん}' },
-            { id: 'b', label: { vi: 'Nhà ga' }, ja: '{駅|えき}' },
-            {
-              id: 'c',
-              label: { vi: 'Tòa thị chính' },
-              ja: '{市|し}{役|やく}{所|しょ}'
-            },
-            { id: 'd', label: { vi: 'Nhà chị Kim' }, ja: 'キムさんの うち' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Chị Sato đã làm gì cho họ?' },
-          ja: '{佐|さ}{藤|とう}さんは {何|なに}を して くれましたか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Làm cơm hộp' },
-              ja: '{弁|べん}{当|とう}を {作|つく}って くれました'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Dẫn đi tham quan công viên' },
-              ja: '{公|こう}{園|えん}を {案|あん}{内|ない}して くれました'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Pha cà phê' },
-              ja: 'コーヒーを いれて くれました'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Đưa ra ga' },
-              ja: '{駅|えき}まで {送|おく}って くれました'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Người viết được ai đưa ra ga?' },
-          ja: 'だれに {駅|えき}まで {送|おく}って もらいましたか。',
-          choices: [
-            { id: 'a', label: { vi: 'Anh Miller' }, ja: 'ミラーさん' },
-            { id: 'b', label: { vi: 'Chị Sato' }, ja: '{佐|さ}{藤|とう}さん' },
-            { id: 'c', label: { vi: 'Chị Kim' }, ja: 'キムさん' },
-            { id: 'd', label: { vi: 'Bà' }, ja: 'おばあちゃん' }
-          ],
-          correctId: 'a'
         }
       ]
     }

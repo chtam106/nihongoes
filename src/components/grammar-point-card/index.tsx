@@ -13,7 +13,7 @@ import { GrammarExampleSentence } from '@/components/grammar-example-sentence';
 import { GrammarFormTables } from '@/components/grammar-form-table';
 import { GrammarHighlightedText } from '@/components/grammar-highlighted-text';
 import { SpeakerIconColumn } from '@/components/dialogue-speaker-icon';
-import { isGrammarTitleRedundant, localizeGrammarPattern } from '@/utils/grammar-highlight.ts';
+import { isGrammarTitleRedundant, localizeGrammarPattern } from '@/utils/grammar-pattern.ts';
 import { SectionHeaderWithTranslationToggle } from '@/components/section-header-with-translation';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { DialoguePlayButton, playingLineSx } from '@/components/dialogue-play-button';

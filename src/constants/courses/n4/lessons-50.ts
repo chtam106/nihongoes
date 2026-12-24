@@ -279,7 +279,6 @@ export const n4Lesson50: Lesson = {
           meaning: { vi: 'Trước tiên, tôi xin giải thích lịch trình hôm nay. (khiêm nhường)' }
         }
       ],
-      highlights: ['お', 'ご', 'し'],
       title: { vi: 'Khiêm nhường ngữ I (お/ご 〜 します)' },
       explanation: {
         vi: '{謙|けん}{譲|じょう}{語|ご} I hạ thấp hành động của mình với người nghe: nhóm I/II dùng お + thân ます + します, nhóm III dùng ご + danh từ + します. Không dùng với thân một âm tiết (みます) hoặc động từ có dạng khiêm nhường riêng. Một số nhóm III dùng お ({電|でん}{話|わ}します, {約|やく}{束|そく}します).'
@@ -353,7 +352,6 @@ export const n4Lesson50: Lesson = {
           meaning: { vi: 'Tôi đã được xem sách của thầy. (khiêm nhường)' }
         }
       ],
-      highlights: ['目', 'かか', '伺', '拝', '存'],
       title: { vi: 'Động từ khiêm nhường đặc biệt' },
       explanation: {
         vi: 'Một số động từ có dạng khiêm nhường riêng: あいます→お{目|め}にかかります, いきます/きます/ききます→{伺|うかが}います, みます→{拝|はい}{見|けん}します, しります→{存|ぞん}じます, たべます/のみます/もらいます→いただきます.'
@@ -410,7 +408,6 @@ export const n4Lesson50: Lesson = {
           meaning: { vi: 'Bố tôi hiện đang ở Osaka. (khiêm nhường)' }
         }
       ],
-      highlights: ['参', '申', 'いた', 'おり'],
       title: { vi: 'Khiêm nhường ngữ II (参る, 申す)' },
       explanation: {
         vi: '{謙|けん}{譲|じょう}{語|ご} II mô tả lịch sự hành vi của bản thân với người nghe: いきます/きます→{参|まい}ります, いいます→{申|もう}します, します→いたします, います→おります. Dùng khi nói về mình với người cần kính trọng.'
@@ -420,104 +417,6 @@ export const n4Lesson50: Lesson = {
         { ja: 'わたくしは ミラーと {申|もう}します。', meaning: { vi: 'Tôi tên là Miller.' } },
         { ja: 'アメリカから {参|まい}りました。', meaning: { vi: 'Tôi đến từ Mỹ.' } },
         { ja: '{失|しつ}{礼|れい} いたします。', meaning: { vi: 'Xin phép ạ.' } }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson50-thanks',
-      title: { vi: 'Thư cảm ơn' },
-      titleJa: 'お{礼|れい}の {手|て}{紙|がみ}',
-
-      lines: [
-        {
-          ja: '{皆|みな}{様|さま}、お{元|げん}{気|き}で いらっしゃいますか。',
-          meaning: { vi: 'Kính gửi mọi người, mọi người vẫn khỏe chứ ạ?' }
-        },
-        {
-          ja: '{先|せん}{月|げつ} {日|に}{本|ほん}で {研|けん}{修|しゅう}を した とき、{大|たい}{変|へん} お{世|せ}{話|わ}に なりました。',
-          meaning: {
-            vi: 'Tháng trước khi thực tập ở Nhật, tôi đã được mọi người giúp đỡ rất nhiều.'
-          }
-        },
-        {
-          ja: '{工|こう}{場|じょう}を ご{案|あん}{内|ない} いただいて、たくさんの ことを {学|まな}びました。',
-          meaning: {
-            vi: 'Được mọi người dẫn đi tham quan nhà máy, tôi đã học được rất nhiều điều.'
-          }
-        },
-        {
-          ja: 'さ{来|らい}{週|しゅう}、{出|しゅっ}{張|ちょう}で また {東|とう}{京|きょう}へ {参|まい}ります。',
-          meaning: { vi: 'Tuần sau nữa tôi sẽ lại đến Tokyo công tác.' }
-        },
-        {
-          ja: 'その {時|とき}、ぜひ ごあいさつに {伺|うかが}いたいと {思|おも}っております。',
-          meaning: { vi: 'Khi đó tôi rất mong được đến chào hỏi mọi người.' }
-        },
-        {
-          ja: '{心|こころ}から お{礼|れい}を {申|もう}し{上|あ}げます。',
-          meaning: { vi: 'Xin chân thành cảm ơn.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Tháng trước người viết đã làm gì ở Nhật?' },
-          ja: 'この {人|ひと}は {先|せん}{月|げつ} {日|に}{本|ほん}で {何|なに}を しましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Thực tập' },
-              ja: '{研|けん}{修|しゅう}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Du lịch' },
-              ja: '{旅|りょ}{行|こう}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Đám cưới' },
-              ja: '{結|けっ}{婚|こん}{式|しき}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Chuyển nhà' },
-              ja: '{引|ひ}っ{越|こ}し'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Tuần sau nữa người viết sẽ làm gì?' },
-          ja: 'さ{来|らい}{週|しゅう} {何|なに}を する {予|よ}{定|てい}ですか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Đến Tokyo công tác' },
-              ja: '{出|しゅっ}{張|ちょう}で {東|とう}{京|きょう}へ {行|い}く'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Về nước' },
-              ja: '{国|くに}へ {帰|かえ}る'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Xây nhà máy' },
-              ja: '{工|こう}{場|じょう}を {作|つく}る'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Kết hôn' },
-              ja: '{結|けっ}{婚|こん}する'
-            }
-          ],
-          correctId: 'a'
-        }
       ]
     }
   ],

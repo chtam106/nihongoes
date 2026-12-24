@@ -29,7 +29,7 @@ Chỉ sửa file của bài được giao. Không commit, không push.
 3. **Tự viết.** Hội thoại và bài đọc phải tự viết, không chép sách. Câu ví dụ ngữ pháp ngắn được dùng câu của sách. Không nhắc tới sách trong nội dung.
 4. **Tách sắc thái.** Một mẫu có nhiều cách dùng khác nhau thì tách thành nhiều `GrammarPoint`.
 5. **Giải thích cho người Việt.** Nói khi nào dùng, khác gì với mẫu dễ nhầm đã học. Nếu có lỗi người Việt hay mắc thì thêm một cặp trong lời giải thích, theo dạng `Sai: ...` rồi `Đúng: ...` ở hai dòng. Chỉ thêm khi lỗi đó có thật.
-6. **Đủ field.** Nội dung chỉ viết tiếng Việt (`{ vi }`), không viết `en`. Từ vựng có `partOfSpeech`. Mỗi `GrammarPoint` có `highlights`, `flashcardSentences` và đúng 3 `clozes`. Câu hỏi nằm trong `answers`. Không ghi âm Hán Việt vào nghĩa của từ, web tự hiện.
+6. **Đủ field.** Nội dung chỉ viết tiếng Việt (`{ vi }`), không viết `en`. Từ vựng có `partOfSpeech`. Mỗi `GrammarPoint` có `flashcardSentences` và đúng 3 `clozes`. Câu hỏi nằm trong `answers`. Không ghi âm Hán Việt vào nghĩa của từ, web tự hiện.
 7. **Câu đã đăng.** Đổi chữ của từ hoặc câu flashcard thì thêm vào `RENAMED_CARD_IDS`.
 
 ## Kiểm tra

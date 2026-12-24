@@ -335,7 +335,6 @@ export const n4Lesson44: Lesson = {
           meaning: { vi: 'Xe ô tô gần đây thao tác đơn giản quá nên lái chẳng thú vị.' }
         }
       ],
-      highlights: ['すぎ'],
       title: { vi: 'Quá mức (〜すぎます)' },
       explanation: {
         vi: 'Động từ thể ます + すぎます, tính từ い (bỏ い) + すぎます, hoặc tính từ な (bỏ な) + すぎます cho thấy hành động hoặc trạng thái vượt quá mức thích hợp, thường là điều không mong muốn.'
@@ -385,7 +384,6 @@ export const n4Lesson44: Lesson = {
           meaning: { vi: 'Cuốn sách này chữ to nên dễ đọc.' }
         }
       ],
-      highlights: ['やすい'],
       title: { vi: 'Dễ ~ (〜やすい)' },
       explanation: {
         vi: 'Gốc ます + やすい: với động từ ý chí nghĩa "dễ làm", với động từ không ý chí nghĩa "dễ xảy ra". Chia như tính từ い.'
@@ -430,7 +428,6 @@ export const n4Lesson44: Lesson = {
           meaning: { vi: 'Thuốc này đắng nên khó uống.' }
         }
       ],
-      highlights: ['にくい'],
       title: { vi: 'Khó ~ (〜にくい)' },
       explanation: {
         vi: 'Gốc ます + にくい: khó làm, hoặc khó xảy ra. Ví dụ: {読|よ}みます -> {読|よ}みにくい (khó đọc), {割|わ}れます -> {割|わ}れにくい (khó vỡ). Ngược với 〜やすい. Chia như tính từ い ({読|よ}みにくくて, {読|よ}みにくかった) và đứng được trước danh từ.'
@@ -480,7 +477,6 @@ export const n4Lesson44: Lesson = {
           meaning: { vi: 'Tôi đã giảm lượng muối xuống còn một nửa.' }
         }
       ],
-      highlights: ['を', 'く', 'に', 'し'],
       title: { vi: 'Làm cho ~ (N を Adj く/に します)' },
       explanation: {
         vi: 'Khác với 〜く/に なります (chủ thể tự thay đổi), N を tính từ い く します hoặc N を tính từ な に します là làm cho đối tượng thay đổi. N を N に します là đổi thành một mức, một số lượng nào đó.'
@@ -526,7 +522,6 @@ export const n4Lesson44: Lesson = {
           meaning: { vi: 'Đồ uống thì tôi chọn cà phê.' }
         }
       ],
-      highlights: ['に', 'し'],
       title: { vi: 'Chọn/quyết định ~ (N に します)' },
       explanation: {
         vi: 'N に します biểu thị sự lựa chọn hoặc quyết định: loại phòng, đồ uống, ngày họp, v.v.'
@@ -538,94 +533,6 @@ export const n4Lesson44: Lesson = {
           meaning: { vi: 'Anh/chị dùng phòng đơn hay phòng đôi ạ?' }
         },
         { ja: '{会|かい}{議|ぎ}は あしたに します。', meaning: { vi: 'Cuộc họp để ngày mai.' } }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson44-taboo',
-      title: { vi: 'Từ nên tránh trong đám cưới' },
-      titleJa: '{結|けっ}{婚|こん}{式|しき}で {避|さ}ける {言|こと}{葉|ば}',
-
-      lines: [
-        {
-          ja: '{日|に}{本|ほん}では {結|けっ}{婚|こん}{式|しき}で {使|つか}わない ほうが いい {言|こと}{葉|ば}が あります。',
-          meaning: { vi: 'Ở Nhật có những từ không nên dùng trong lễ cưới.' }
-        },
-        {
-          ja: 'たとえば 「{別|わか}れる」や 「{嫌|いや}がる」などは {縁|えん}{起|ぎ}が {悪|わる}いので、{人|ひと}は うまく {言|い}い{換|か}えます。',
-          meaning: { vi: 'Ví dụ 「別れる」 hay 「嫌がる」 xui nên mọi người nói khéo léo.' }
-        },
-        {
-          ja: 'また {安|あん}{心|しん}できる {表|ひょう}{現|げん}を {使|つか}うと、みんな {気|き}{持|も}ちよく {祝|いわ}えます。',
-          meaning: {
-            vi: 'Hơn nữa, dùng cách nói khiến mọi người yên tâm thì ai cũng chúc mừng vui vẻ.'
-          }
-        },
-        {
-          ja: 'これらの {言|こと}{葉|ば}は {日|にち}{常|じょう}でも {便|べん}{利|り}です。',
-          meaning: { vi: 'Những từ này tiện trong đời sống hàng ngày.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Tại sao người ta tránh một số từ trong đám cưới?' },
-          ja: 'どうして {結|けっ}{婚|こん}{式|しき}で ある {言|こと}{葉|ば}を {避|さ}けますか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Vì xui, không may' },
-              ja: '{縁|えん}{起|ぎ}が {悪|わる}いからです'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Vì quá dài' },
-              ja: '{長|なが}すぎるからです'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Vì là từ ngoại lai' },
-              ja: '{外|がい}{来|らい}{語|ご}だからです'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Vì khó phát âm' },
-              ja: '{発|はつ}{音|おん}が {難|むずか}しいからです'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Bài đọc nói gì về việc nói khéo?' },
-          ja: '{言|い}い{換|か}える ことについて、{何|なん}と {書|か}いて ありますか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Mọi người nói khéo léo' },
-              ja: '{人|ひと}は うまく {言|い}い{換|か}えます'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Mọi người không bao giờ đổi từ' },
-              ja: '{言|こと}{葉|ば}を {変|か}えません'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Chỉ người nước ngoài nói khéo' },
-              ja: '{外|がい}{国|こく}{人|じん}だけが {言|い}い{換|か}えます'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Nói khéo là trái phép' },
-              ja: '{言|い}い{換|か}えるのは {法|ほう}{律|りつ}{違|い}{反|はん}です'
-            }
-          ],
-          correctId: 'a'
-        }
       ]
     }
   ],

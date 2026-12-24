@@ -339,7 +339,6 @@ export const n5Lesson1: Lesson = {
           meaning: { vi: 'Anh Tanaka là giáo viên.' }
         }
       ],
-      highlights: ['は', 'です'],
       clozes: [
         {
           before: '{私|わたし}',
@@ -383,7 +382,6 @@ export const n5Lesson1: Lesson = {
           meaning: { vi: 'Tôi không phải là bác sĩ.' }
         }
       ],
-      highlights: ['は', 'じゃありません'],
       clozes: [
         {
           before: '{私|わたし}は{会|かい}{社|しゃ}{員|いん}',
@@ -435,7 +433,6 @@ export const n5Lesson1: Lesson = {
           meaning: { vi: 'Không, tôi không phải là sinh viên.' }
         }
       ],
-      highlights: ['は', 'です', 'か'],
       clozes: [
         {
           before: 'あなたは{学|がく}{生|せい}',
@@ -497,8 +494,7 @@ export const n5Lesson1: Lesson = {
             dialogueGroup: 'qa-1-3-2',
             speaker: { name: 'リン', gender: 'female' }
           }
-        ],
-        highlights: ['です', 'じゃありません', 'そうです', 'ちがいます']
+        ]
       }
     },
     {
@@ -509,7 +505,6 @@ export const n5Lesson1: Lesson = {
           meaning: { vi: 'Tôi cũng là nhân viên công ty.' }
         }
       ],
-      highlights: ['も'],
       clozes: [
         {
           before: '{私|わたし}',
@@ -553,7 +548,6 @@ export const n5Lesson1: Lesson = {
           meaning: { vi: 'Anh Miller là nhân viên của ngân hàng Sakura.' }
         }
       ],
-      highlights: ['の'],
       clozes: [
         {
           before: '{私|わたし}はさくら{大|だい}{学|がく}',
@@ -577,7 +571,6 @@ export const n5Lesson1: Lesson = {
           meaning: { vi: 'Anh Miller là nhân viên của công ty IMC.' }
         }
       ],
-      excludeHighlights: ['この', 'その', 'あの', 'どの'],
       title: { vi: 'の (nơi trực thuộc / thuộc về)' },
       explanation: {
         vi: 'の nối hai danh từ, danh từ chính đứng sau. Ở đây danh từ đầu (công ty, trường, quốc gia) cho biết danh từ sau thuộc nhóm nào. Danh từ đầu cũng có thể là môn dạy: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (giáo viên tiếng Nhật). Nhân viên của một công ty nêu tên thì dùng {社|しゃ}{員|いん} (IMCの {社|しゃ}{員|いん}). {会|かい}{社|しゃ}{員|いん} chỉ nói về nghề, không nêu công ty.'
@@ -606,7 +599,6 @@ export const n5Lesson1: Lesson = {
         },
         { ja: 'あの{人|ひと}はミラーさんです。', meaning: { vi: 'Người kia là anh Miller.' } }
       ],
-      highlights: ['は', 'だれ', 'どなた', 'です', 'か'],
       clozes: [
         {
           before: 'あの{人|ひと}は',
@@ -630,7 +622,6 @@ export const n5Lesson1: Lesson = {
           meaning: { vi: 'Nhân viên của công ty IMC là ai?' }
         }
       ],
-      excludeHighlights: ['あの方'],
       title: { vi: 'Hỏi "ai" (だれ / どなた)' },
       explanation: {
         vi: 'Dùng だれ để hỏi người đó là ai. どなた là cách nói lịch sự, dùng với あの{方|かた}.'
@@ -668,8 +659,7 @@ export const n5Lesson1: Lesson = {
             dialogueGroup: 'qa-1-6-2',
             speaker: { name: '佐藤', gender: 'female' }
           }
-        ],
-        highlights: ['は', 'です']
+        ]
       }
     },
     {
@@ -689,7 +679,6 @@ export const n5Lesson1: Lesson = {
         { ja: 'はたちです。', meaning: { vi: 'Tôi 20 tuổi.' } }
       ],
 
-      highlights: ['は', '何', '歳', 'おいくつ', 'です', 'か'],
       clozes: [
         {
           before: 'ゆきちゃんは',
@@ -748,9 +737,7 @@ export const n5Lesson1: Lesson = {
             dialogueGroup: 'qa-1-7-2',
             speaker: { name: 'ミラー', gender: 'male' }
           }
-        ],
-        highlights: ['歳', 'です'],
-        excludeHighlights: ['はたち']
+        ]
       }
     },
     {
@@ -758,7 +745,6 @@ export const n5Lesson1: Lesson = {
       flashcardSentences: [
         { ja: 'こちらは{山|やま}{田|だ}さんです。', meaning: { vi: 'Đây là anh Yamada.' } }
       ],
-      highlights: ['さん'],
       clozes: [
         {
           before: 'あの{人|ひと}はアレックス',
@@ -790,152 +776,6 @@ export const n5Lesson1: Lesson = {
         { ja: 'あの{人|ひと}はアレックスさんです。', meaning: { vi: 'Người kia là anh Alex.' } },
         { ja: '{私|わたし}はアレックスです。', meaning: { vi: 'Tôi là Alex.' } },
         { ja: 'ゆきちゃんは{9|きゅう}{歳|さい}です。', meaning: { vi: 'Bé Yuki 9 tuổi.' } }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-1',
-      title: { vi: 'Vị kia là ai?' },
-      titleJa: 'あの{方|かた}はどなたですか？',
-      lines: [
-        { ja: 'あの{方|かた}はワンさんです。', meaning: { vi: 'Vị kia là anh Wang.' } },
-        {
-          ja: '{中|ちゅう}{国|ごく}から{来|き}ました。さくら{病|びょう}{院|いん}の{医|い}{者|しゃ}です。',
-          meaning: { vi: 'Anh ấy đến từ Trung Quốc. Anh ấy là bác sĩ của bệnh viện Sakura.' }
-        },
-        {
-          ja: 'ミラーさんは{医|い}{者|しゃ}じゃありません。{銀|ぎん}{行|こう}{員|いん}です。',
-          meaning: { vi: 'Anh Miller không phải là bác sĩ. Anh ấy là nhân viên ngân hàng.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Anh Wang đến từ đâu?' },
-          ja: 'ワンさんはどこから{来|き}ましたか？',
-          choices: [
-            { id: 'a', label: { vi: 'Nhật Bản' }, ja: '{日|に}{本|ほん}' },
-            { id: 'b', label: { vi: 'Mỹ' }, ja: 'アメリカ' },
-            { id: 'c', label: { vi: 'Trung Quốc' }, ja: '{中|ちゅう}{国|ごく}' },
-            { id: 'd', label: { vi: 'Việt Nam' }, ja: 'ベトナム' }
-          ],
-          correctId: 'c'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Anh Miller làm nghề gì?' },
-          ja: 'ミラーさんは（　　）です。',
-          choices: [
-            { id: 'a', label: { vi: 'Bác sĩ' }, ja: '{医|い}{者|しゃ}' },
-            {
-              id: 'b',
-              label: { vi: 'Nhân viên ngân hàng' },
-              ja: '{銀|ぎん}{行|こう}{員|いん}'
-            },
-            { id: 'c', label: { vi: 'Giáo viên' }, ja: '{先|せん}{生|せい}' },
-            { id: 'd', label: { vi: 'Học sinh' }, ja: '{学|がく}{生|せい}' }
-          ],
-          correctId: 'b'
-        }
-      ]
-    },
-    {
-      id: 'reading-2',
-      title: { vi: 'Anh Nam' },
-      titleJa: 'ナムさん',
-      lines: [
-        {
-          ja: 'ナムさんはベトナムから{来|き}ました。',
-          meaning: { vi: 'Anh Nam đến từ Việt Nam.' }
-        },
-        {
-          ja: 'ナムさんは{先|せん}{生|せい}じゃありません。さくら{大|だい}{学|がく}の{学|がく}{生|せい}です。',
-          meaning: {
-            vi: 'Anh Nam không phải là giáo viên. Anh ấy là sinh viên trường đại học Sakura.'
-          }
-        },
-        {
-          ja: '{私|わたし}もさくら{大|だい}{学|がく}の{学|がく}{生|せい}です。',
-          meaning: { vi: 'Tôi cũng là sinh viên trường đại học Sakura.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Anh Nam đến từ đâu?' },
-          ja: 'ナムさんはどこから{来|き}ましたか？',
-          choices: [
-            { id: 'a', label: { vi: 'Việt Nam' }, ja: 'ベトナム' },
-            { id: 'b', label: { vi: 'Brazil' }, ja: 'ブラジル' },
-            { id: 'c', label: { vi: 'Nhật Bản' }, ja: '{日|に}{本|ほん}' },
-            { id: 'd', label: { vi: 'Mỹ' }, ja: 'アメリカ' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Người nói là sinh viên của nơi nào?' },
-          ja: '{私|わたし}は（　　）の{学|がく}{生|せい}です。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Công ty Sakura' },
-              ja: 'さくら{商|しょう}{事|じ}'
-            },
-            { id: 'b', label: { vi: 'Bệnh viện' }, ja: '{病|びょう}{院|いん}' },
-            {
-              id: 'c',
-              label: { vi: 'Điện Power' },
-              ja: 'パワー{電|でん}{気|き}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Trường đại học Sakura' },
-              ja: 'さくら{大|だい}{学|がく}'
-            }
-          ],
-          correctId: 'd'
-        }
-      ]
-    },
-    {
-      id: 'reading-3',
-      title: { vi: 'Cậu Taro' },
-      titleJa: 'たろう{君|くん}',
-      lines: [
-        { ja: 'こちらはたろう{君|くん}です。', meaning: { vi: 'Đây là cậu Taro.' } },
-        { ja: 'たろう{君|くん}は{6|ろく}{歳|さい}です。', meaning: { vi: 'Cậu Taro 6 tuổi.' } },
-        {
-          ja: 'ゆきちゃんは{日|に}{本|ほん}{人|じん}です。たろう{君|くん}も{日|に}{本|ほん}{人|じん}です。',
-          meaning: { vi: 'Bé Yuki là người Nhật. Cậu Taro cũng là người Nhật.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Người được giới thiệu là ai?' },
-          ja: 'こちらはどなたですか？',
-          choices: [
-            { id: 'a', label: { vi: 'Yuki' }, ja: 'ゆき' },
-            { id: 'b', label: { vi: 'Taro' }, ja: 'たろう' },
-            { id: 'c', label: { vi: 'Maria' }, ja: 'マリア' },
-            { id: 'd', label: { vi: 'Alex' }, ja: 'アレックス' }
-          ],
-          correctId: 'b'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Cậu Taro mấy tuổi?' },
-          ja: 'たろう{君|くん}は{何|なん}{歳|さい}ですか？',
-          choices: [
-            { id: 'a', label: { vi: '6 tuổi' }, ja: '{6|ろく}{歳|さい}' },
-            { id: 'b', label: { vi: '9 tuổi' }, ja: '{9|きゅう}{歳|さい}' },
-            { id: 'c', label: { vi: '8 tuổi' }, ja: '{8歳|はっさい}' },
-            { id: 'd', label: { vi: '20 tuổi' }, ja: 'はたち' }
-          ],
-          correctId: 'a'
-        }
       ]
     }
   ],

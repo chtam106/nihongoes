@@ -234,7 +234,6 @@ export const n4Lesson48: Lesson = {
           meaning: { vi: 'Mẹ bắt em trai tôi ăn rau.' }
         }
       ],
-      highlights: ['させ'],
       title: { vi: 'Thể sai khiến (V-させる)' },
       explanation: {
         vi: 'Thể sai khiến: bắt hoặc cho ai làm gì. Sau khi đổi, động từ chia tiếp như nhóm II. Người cấp dưới không dùng sai khiến với cấp trên - dùng 〜て いただきます hoặc 〜て もらいます.\n- Nhóm I: đổi âm trước ます từ hàng い sang hàng あ rồi thêm せます (かきます → かかせます). Riêng い thì đổi thành わ (かいます → かわせます).\n- Nhóm II: bỏ ます, thêm させます (たべます → たべさせます).\n- Nhóm III: します → させます, {来|き}ます → {来|こ}させます (đọc là こさせます).'
@@ -282,7 +281,6 @@ export const n4Lesson48: Lesson = {
           meaning: { vi: 'Thầy giáo cho học sinh tự do nêu ý kiến.' }
         }
       ],
-      highlights: ['を', 'に'],
       title: { vi: 'Trợ từ đối tượng bị sai khiến (を / に)' },
       explanation: {
         vi: 'Với nội động từ, người bị sai khiến dùng を. Với ngoại động từ, người dùng に, tân ngữ dùng を. Nếu câu đã có を chỉ nơi đi qua, người bị sai khiến dùng に.'
@@ -329,7 +327,6 @@ export const n4Lesson48: Lesson = {
           meaning: { vi: 'Tôi bị sốt nên hôm nay cho tôi nghỉ được không ạ?' }
         }
       ],
-      highlights: ['させ', 'いただけ', 'ません', 'か'],
       title: { vi: 'Cho phép tôi ~? (V-させて いただけませんか)' },
       explanation: {
         vi: 'V-させて いただけませんか xin phép cấp trên cho mình được làm. So với bài 26 〜て いただけませんか (nhờ người khác làm), đây là xin phép cho bản thân được làm.'
@@ -367,100 +364,6 @@ export const n4Lesson48: Lesson = {
           }
         ]
       }
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson48-parents',
-      title: { vi: 'Cha mẹ cho con làm gì' },
-      titleJa: '{親|おや}が {子|こ}どもに させる こと',
-
-      lines: [
-        {
-          ja: 'ある {調|ちょう}{査|さ}で、{小|しょう}{学|がく}{生|せい}の {親|おや}に「{子|こ}どもに {何|なに}を {習|なら}わせていますか」と {聞|き}きました。',
-          meaning: {
-            vi: 'Trong một cuộc khảo sát, người ta hỏi phụ huynh học sinh tiểu học: "Anh chị cho con đi học gì?"'
-          }
-        },
-        {
-          ja: 'いちばん {多|おお}かったのは {水|すい}{泳|えい}で、{次|つぎ}は {英|えい}{語|ご}でした。',
-          meaning: { vi: 'Nhiều nhất là bơi lội, tiếp theo là tiếng Anh.' }
-        },
-        {
-          ja: '{習|しゅう}{字|じ}や ピアノを {習|なら}わせている {家|か}{庭|てい}も ありました。',
-          meaning: { vi: 'Cũng có gia đình cho con học thư pháp hay piano.' }
-        },
-        {
-          ja: '{一|いっ}{方|ぽう}、「{子|こ}どもは {自|じ}{由|ゆう}に {遊|あそ}ばせたい」と {答|こた}えた {親|おや}も {多|おお}かったです。',
-          meaning: {
-            vi: 'Mặt khác, cũng có nhiều phụ huynh trả lời: "Tôi muốn để con tự do vui chơi."'
-          }
-        },
-        {
-          ja: '「{子|こ}どもが {嫌|いや}がる ことは させない」という {意|い}{見|けん}も ありました。',
-          meaning: { vi: 'Cũng có ý kiến: "Không bắt con làm những việc con không thích."' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Môn học được chọn nhiều nhất là gì?' },
-          ja: 'いちばん {多|おお}かったのは {何|なん}ですか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Bơi lội' },
-              ja: '{水|すい}{泳|えい}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Tiếng Anh' },
-              ja: '{英|えい}{語|ご}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Thư pháp' },
-              ja: '{習|しゅう}{字|じ}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Piano' },
-              ja: 'ピアノ'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Số phụ huynh muốn cho con tự do vui chơi thế nào?' },
-          ja: '「{自|じ}{由|ゆう}に {遊|あそ}ばせたい」と {答|こた}えた {親|おや}は どうでしたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Nhiều' },
-              ja: '{多|おお}かった'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Không có ai' },
-              ja: '{一|ひと}{人|り}も いなかった'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Rất ít' },
-              ja: 'とても {少|すく}なかった'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Không rõ' },
-              ja: 'わからない'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
     }
   ],
   reference: [

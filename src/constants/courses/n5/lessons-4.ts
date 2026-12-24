@@ -183,12 +183,12 @@ export const n5Lesson4: Lesson = {
     {
       word: '{毎|まい}{朝|あさ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'hàng sáng, mỗi sáng' }
+      meaning: { vi: 'mỗi sáng' }
     },
     {
       word: '{毎|まい}{晩|ばん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'hàng tối, mỗi tối' }
+      meaning: { vi: 'mỗi tối' }
     },
     {
       word: '{毎|まい}{日|にち}',
@@ -372,7 +372,6 @@ export const n5Lesson4: Lesson = {
         }
       ],
 
-      highlights: ['時', '分', 'です', '何'],
       clozes: [
         {
           before: '{今|いま}',
@@ -445,7 +444,6 @@ export const n5Lesson4: Lesson = {
           meaning: { vi: 'Hôm kia tôi không học.' }
         }
       ],
-      highlights: ['ます', 'ません', 'ました', 'ませんでした'],
       clozes: [
         {
           before: '{毎|まい}{日|にち}{勉|べん}{強|きょう}し',
@@ -514,7 +512,6 @@ export const n5Lesson4: Lesson = {
           }
         }
       ],
-      highlights: ['ます', 'か', '何', 'に'],
       clozes: [
         {
           before: 'きのう{勉|べん}{強|きょう}し',
@@ -576,8 +573,7 @@ export const n5Lesson4: Lesson = {
             dialogueGroup: 'qa-4-3-2',
             speaker: { name: 'リン', gender: 'female' }
           }
-        ],
-        highlights: ['ました', 'ませんでした', 'に', 'ます']
+        ]
       }
     },
     {
@@ -588,7 +584,6 @@ export const n5Lesson4: Lesson = {
           meaning: { vi: 'Tôi đi ngủ lúc 11 giờ.' }
         }
       ],
-      highlights: ['に'],
       clozes: [
         {
           before: '{6|ろく}{時|じ}{半|はん}',
@@ -636,7 +631,6 @@ export const n5Lesson4: Lesson = {
           meaning: { vi: 'Bưu điện mở cửa từ 9 giờ đến 5 giờ.' }
         }
       ],
-      highlights: ['から', 'まで'],
       clozes: [
         {
           before: '{9時|くじ}',
@@ -691,7 +685,6 @@ export const n5Lesson4: Lesson = {
           meaning: { vi: 'Thư viện nghỉ vào thứ hai và thứ năm.' }
         }
       ],
-      highlights: ['と'],
       clozes: [
         {
           before: '{休|やす}みは{土|ど}{曜|よう}{日|び}',
@@ -734,7 +727,6 @@ export const n5Lesson4: Lesson = {
           meaning: { vi: 'Hôm nay là ngày nghỉ nhỉ.' }
         }
       ],
-      highlights: ['ね'],
       clozes: [
         {
           before: '{大|たい}{変|へん}です',
@@ -786,252 +778,6 @@ export const n5Lesson4: Lesson = {
           meaning: { vi: '871-6813, đúng không ạ?' },
           dialogueGroup: 'confirm',
           speaker: { name: 'ミラー', gender: 'male' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-1',
-      title: { vi: 'Giờ mở cửa' },
-      titleJa: 'デパート',
-
-      lines: [
-        {
-          ja: 'デパートは{午|ご}{前|ぜん}{10|じゅう}{時|じ}から{午|ご}{後|ご}{8|はち}{時|じ}までです。',
-          meaning: { vi: 'Cửa hàng bách hóa mở cửa từ 10 giờ sáng đến 8 giờ tối.' }
-        },
-        {
-          ja: '{休|やす}みは{水|すい}{曜|よう}{日|び}です。',
-          meaning: { vi: 'Ngày nghỉ là thứ tư.' }
-        },
-        {
-          ja: '{土|ど}{曜|よう}{日|び}は{午|ご}{後|ご}{9時|くじ}までです。',
-          meaning: { vi: 'Thứ bảy mở cửa đến 9 giờ tối.' }
-        },
-        {
-          ja: '{電|でん}{話|わ}{番|ばん}{号|ごう}は{3|さん}{3|さん}{0|ゼロ}{5|ご}の{1|いち}{8|はち}{4|よん}{6|ろく}です。',
-          meaning: { vi: 'Số điện thoại là 3305-1846.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Thứ sáu cửa hàng bách hóa mở cửa đến mấy giờ?' },
-          ja: '{金|きん}{曜|よう}{日|び}は{何|なん}{時|じ}までですか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: '8 giờ tối' },
-              ja: '{午|ご}{後|ご}{8|はち}{時|じ}'
-            },
-            { id: 'b', label: { vi: '9 giờ tối' }, ja: '{午|ご}{後|ご}{9時|くじ}' },
-            {
-              id: 'c',
-              label: { vi: '10 giờ tối' },
-              ja: '{午|ご}{後|ご}{10|じゅう}{時|じ}'
-            },
-            { id: 'd', label: { vi: '7 giờ tối' }, ja: '{午|ご}{後|ご}{7時|しちじ}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Cửa hàng bách hóa nghỉ thứ mấy?' },
-          ja: '{休|やす}みは{何|なん}{曜|よう}{日|び}ですか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Chủ nhật' },
-              ja: '{日|にち}{曜|よう}{日|び}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Thứ bảy' },
-              ja: '{土|ど}{曜|よう}{日|び}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Thứ hai' },
-              ja: '{月|げつ}{曜|よう}{日|び}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Thứ tư' },
-              ja: '{水|すい}{曜|よう}{日|び}'
-            }
-          ],
-          correctId: 'd'
-        }
-      ]
-    },
-    {
-      id: 'reading-2',
-      title: { vi: 'Sinh hoạt hàng ngày' },
-      titleJa: '{毎|まい}{日|にち}',
-
-      lines: [
-        {
-          ja: '{私|わたし}は{毎|まい}{朝|あさ}{6|ろく}{時|じ}{半|はん}に{起|お}きます。',
-          meaning: { vi: 'Mỗi sáng tôi dậy lúc 6 giờ rưỡi.' }
-        },
-        {
-          ja: '{7時|しちじ}から{8|はち}{時|じ}まで{勉|べん}{強|きょう}します。',
-          meaning: { vi: 'Tôi học từ 7 giờ đến 8 giờ.' }
-        },
-        {
-          ja: '{9時|くじ}から{5|ご}{時|じ}まで{働|はたら}きます。',
-          meaning: { vi: 'Tôi làm việc từ 9 giờ đến 5 giờ.' }
-        },
-        {
-          ja: '{昼|ひる}{休|やす}みは{12|じゅうに}{時|じ}から{1|いち}{時|じ}までです。',
-          meaning: { vi: 'Nghỉ trưa từ 12 giờ đến 1 giờ.' }
-        },
-        {
-          ja: '{毎|まい}{晩|ばん}{10|じゅう}{時|じ}に{寝|ね}ます。',
-          meaning: { vi: 'Mỗi tối tôi đi ngủ lúc 10 giờ.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Người nói dậy lúc mấy giờ?' },
-          ja: '{何|なん}{時|じ}に{起|お}きますか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: '6 giờ rưỡi' },
-              ja: '{6|ろく}{時|じ}{半|はん}'
-            },
-            {
-              id: 'b',
-              label: { vi: '7 giờ' },
-              ja: '{7時|しちじ}'
-            },
-            {
-              id: 'c',
-              label: { vi: '6 giờ' },
-              ja: '{6|ろく}{時|じ}'
-            },
-            {
-              id: 'd',
-              label: { vi: '8 giờ' },
-              ja: '{8|はち}{時|じ}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Người nói đi ngủ lúc mấy giờ?' },
-          ja: '{何|なん}{時|じ}に{寝|ね}ますか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: '10 giờ tối' },
-              ja: '{午|ご}{後|ご}{10|じゅう}{時|じ}'
-            },
-            {
-              id: 'b',
-              label: { vi: '9 giờ tối' },
-              ja: '{午|ご}{後|ご}{9時|くじ}'
-            },
-            {
-              id: 'c',
-              label: { vi: '11 giờ tối' },
-              ja: '{午|ご}{後|ご}{11|じゅういち}{時|じ}'
-            },
-            {
-              id: 'd',
-              label: { vi: '8 giờ tối' },
-              ja: '{午|ご}{後|ご}{8|はち}{時|じ}'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-3',
-      title: { vi: 'Thư viện' },
-      titleJa: 'ひまわり{図|と}{書|しょ}{館|かん}',
-
-      lines: [
-        {
-          ja: 'ひまわり{図|と}{書|しょ}{館|かん}の{休|やす}みは{月|げつ}{曜|よう}{日|び}です。',
-          meaning: { vi: 'Thư viện Himawari nghỉ thứ hai.' }
-        },
-        {
-          ja: '{図|と}{書|しょ}{館|かん}は{9時|くじ}から{6|ろく}{時|じ}までです。',
-          meaning: { vi: 'Thư viện mở cửa từ 9 giờ đến 6 giờ.' }
-        },
-        {
-          ja: '{今日|きょう}は{火|か}{曜|よう}{日|び}です。{今|いま}{3|さん}{時|じ}{10分|じゅっぷん}です。',
-          meaning: { vi: 'Hôm nay là thứ ba. Bây giờ là 3 giờ 10 phút.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Thư viện nghỉ thứ mấy?' },
-          ja: '{図|と}{書|しょ}{館|かん}の{休|やす}みは{何|なん}{曜|よう}{日|び}ですか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Thứ hai' },
-              ja: '{月|げつ}{曜|よう}{日|び}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Thứ ba' },
-              ja: '{火|か}{曜|よう}{日|び}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Thứ bảy' },
-              ja: '{土|ど}{曜|よう}{日|び}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Chủ nhật' },
-              ja: '{日|にち}{曜|よう}{日|び}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Bây giờ mấy giờ?' },
-          ja: '{今|いま}{何|なん}{時|じ}ですか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: '3 giờ 10 phút' },
-              ja: '{3|さん}{時|じ}{10分|じゅっぷん}'
-            },
-            {
-              id: 'b',
-              label: { vi: '9 giờ' },
-              ja: '{9時|くじ}'
-            },
-            {
-              id: 'c',
-              label: { vi: '6 giờ' },
-              ja: '{6|ろく}{時|じ}'
-            },
-            {
-              id: 'd',
-              label: { vi: '3 giờ' },
-              ja: '{3|さん}{時|じ}'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }
