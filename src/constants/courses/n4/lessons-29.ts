@@ -518,13 +518,15 @@ export const n4Lesson29: Lesson = {
           ja: '{財|さい}{布|ふ}を {落|お}として しまったんです。',
           meaning: { vi: 'Tôi mất ví rồi.' },
 
-          dialogueGroup: 'qa-3-29'
+          dialogueGroup: 'qa-3-29',
+          speaker: { name: 'トム', gender: 'male' }
         },
         {
           ja: 'すぐ {交|こう}{番|ばん}に {行|い}かないと。',
           meaning: { vi: 'Phải đi đồn cảnh sát ngay.' },
 
-          dialogueGroup: 'qa-3-29'
+          dialogueGroup: 'qa-3-29',
+          speaker: { name: 'ユキ', gender: 'female' }
         }
       ]
     },
@@ -569,36 +571,42 @@ export const n4Lesson29: Lesson = {
           ja: '{財|さい}{布|ふ}を {落|お}として しまったんです。',
           meaning: { vi: 'Tôi mất ví.' },
 
-          dialogueGroup: 'qa-1-29'
+          dialogueGroup: 'qa-1-29',
+          speaker: { name: 'マリア', gender: 'female' }
         },
         {
           ja: 'それは {大|たい}{変|へん}ですね。',
           meaning: { vi: 'Thế thì gay nhỉ.' },
 
-          dialogueGroup: 'qa-1-29'
+          dialogueGroup: 'qa-1-29',
+          speaker: { name: '山田', gender: 'male' }
         },
         {
           ja: 'うちへ {帰|かえ}って、{休|やす}んだ ほうが いいですよ。',
           meaning: { vi: 'Anh/chị nên về nghỉ.' },
 
-          dialogueGroup: 'qa-0-29'
+          dialogueGroup: 'qa-0-29',
+          speaker: { name: '佐藤', gender: 'female' }
         },
         {
           ja: 'ええ、そう します。',
           meaning: { vi: 'Vâng, tôi sẽ làm vậy.' },
-          dialogueGroup: 'qa-0-29'
+          dialogueGroup: 'qa-0-29',
+          speaker: { name: 'ミラー', gender: 'male' }
         },
         {
           ja: '{駅|えき}の {前|まえ}に {新|あたら}しい パン{屋|や}が できましたよ。',
           meaning: { vi: 'Trước ga mới mở một tiệm bánh mì đấy.' },
 
-          dialogueGroup: 'qa-2-29'
+          dialogueGroup: 'qa-2-29',
+          speaker: { name: '林', gender: 'female' }
         },
         {
           ja: '……その {店|みせ}、もう {行|い}きました。',
           meaning: { vi: '...Tiệm đó tôi đi rồi.' },
 
-          dialogueGroup: 'qa-2-29'
+          dialogueGroup: 'qa-2-29',
+          speaker: { name: '小川', gender: 'male' }
         }
       ]
     },

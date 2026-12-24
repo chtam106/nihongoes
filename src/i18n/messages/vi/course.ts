@@ -61,8 +61,6 @@ export const course = {
   examples: 'Ví dụ',
   grammarMiniDialogue: 'Hội thoại mini',
   grammarExampleSentence: 'Câu ví dụ',
-  grammarDialogueSpeakerA: 'A',
-  grammarDialogueSpeakerB: 'B',
   formTablePolite: 'Lịch sự',
   formTablePlain: 'Thân mật',
   previousLesson: 'Bài trước',

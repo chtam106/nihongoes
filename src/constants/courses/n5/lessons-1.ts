@@ -474,25 +474,29 @@ export const n5Lesson1: Lesson = {
             ja: 'あなたは {学|がく}{生|せい}ですか。',
             meaning: { vi: 'Bạn là học sinh phải không?' },
 
-            dialogueGroup: 'qa-1-3-1'
+            dialogueGroup: 'qa-1-3-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'はい、{学|がく}{生|せい}です。',
             meaning: { vi: 'Vâng, tôi là học sinh.' },
 
-            dialogueGroup: 'qa-1-3-1'
+            dialogueGroup: 'qa-1-3-1',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'あの{人|ひと}は {先|せん}{生|せい}ですか。',
             meaning: { vi: 'Người kia là giáo viên phải không?' },
 
-            dialogueGroup: 'qa-1-3-2'
+            dialogueGroup: 'qa-1-3-2',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'いいえ、{違|ちが}います。',
             meaning: { vi: 'Không, không phải.' },
 
-            dialogueGroup: 'qa-1-3-2'
+            dialogueGroup: 'qa-1-3-2',
+            speaker: { name: 'リン', gender: 'female' }
           }
         ],
         highlights: ['です', 'じゃありません', 'そうです', 'ちがいます']
@@ -641,25 +645,29 @@ export const n5Lesson1: Lesson = {
             ja: 'あの{人|ひと}は だれですか。',
             meaning: { vi: 'Người kia là ai?' },
 
-            dialogueGroup: 'qa-1-6-1'
+            dialogueGroup: 'qa-1-6-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'あの{人|ひと}は アレックスさんです。',
             meaning: { vi: 'Người kia là anh Alex.' },
 
-            dialogueGroup: 'qa-1-6-1'
+            dialogueGroup: 'qa-1-6-1',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: 'あの{方|かた}は どなたですか。',
             meaning: { vi: 'Vị kia là ai? (lịch sự)' },
 
-            dialogueGroup: 'qa-1-6-2'
+            dialogueGroup: 'qa-1-6-2',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'あの{方|かた}は やまだ{先|せん}{生|せい}です。',
             meaning: { vi: 'Vị kia là thầy Yamada.' },
 
-            dialogueGroup: 'qa-1-6-2'
+            dialogueGroup: 'qa-1-6-2',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ],
         highlights: ['は', 'です']
@@ -719,23 +727,27 @@ export const n5Lesson1: Lesson = {
             ja: 'アレックスさんは {何|なん}{歳|さい}ですか。',
             meaning: { vi: 'Anh Alex bao nhiêu tuổi?' },
 
-            dialogueGroup: 'qa-1-7-1'
+            dialogueGroup: 'qa-1-7-1',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: '26{歳|さい}です。',
             meaning: { vi: 'Anh ấy 26 tuổi.' },
 
-            dialogueGroup: 'qa-1-7-1'
+            dialogueGroup: 'qa-1-7-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: 'おいくつですか。',
             meaning: { vi: 'Anh/chị bao nhiêu tuổi? (lịch sự)' },
-            dialogueGroup: 'qa-1-7-2'
+            dialogueGroup: 'qa-1-7-2',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'はたちです。',
             meaning: { vi: 'Tôi 20 tuổi. (cách đọc đặc biệt)' },
-            dialogueGroup: 'qa-1-7-2'
+            dialogueGroup: 'qa-1-7-2',
+            speaker: { name: 'ミラー', gender: 'male' }
           }
         ],
         highlights: ['歳', 'です'],

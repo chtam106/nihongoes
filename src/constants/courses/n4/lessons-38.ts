@@ -533,13 +533,15 @@ export const n4Lesson38: Lesson = {
             ja: '{宮|みや}{崎|ざき}さんが {赤|あか}ちゃんを {生|う}んだ ことを {知|し}っていますか。',
             meaning: { vi: 'Anh/chị có biết chị Miyazaki đã sinh em bé không?' },
 
-            dialogueGroup: 'qa-38-4-1'
+            dialogueGroup: 'qa-38-4-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: '……いいえ、{知|し}りません。いつですか。',
             meaning: { vi: '...Không, tôi không biết. Bao giờ cơ?' },
 
-            dialogueGroup: 'qa-38-4-1'
+            dialogueGroup: 'qa-38-4-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           }
         ]
       }

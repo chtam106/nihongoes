@@ -407,13 +407,15 @@ export const n4Lesson32: Lesson = {
           ja: '{熱|ねつ}が あるんです。',
           meaning: { vi: 'Tôi bị sốt.' },
 
-          dialogueGroup: 'qa-9-32'
+          dialogueGroup: 'qa-9-32',
+          speaker: { name: 'トム', gender: 'male' }
         },
         {
           ja: 'じゃ、お{風|ふ}{呂|ろ}に {入|はい}らない ほうが いいですよ。',
           meaning: { vi: 'Thế thì không nên tắm.' },
 
-          dialogueGroup: 'qa-9-32'
+          dialogueGroup: 'qa-9-32',
+          speaker: { name: '看護師', gender: 'female' }
         }
       ]
     },
@@ -465,13 +467,15 @@ export const n4Lesson32: Lesson = {
             ja: 'タワポンさんは {合|ごう}{格|かく}するでしょうか。',
             meaning: { vi: 'Anh Thawaphon có đỗ không?' },
 
-            dialogueGroup: 'qa-32-2-1'
+            dialogueGroup: 'qa-32-2-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'ええ、きっと {合|ごう}{格|かく}するでしょう。',
             meaning: { vi: 'Vâng, chắc chắn sẽ đỗ.' },
 
-            dialogueGroup: 'qa-32-2-1'
+            dialogueGroup: 'qa-32-2-1',
+            speaker: { name: '小川', gender: 'male' }
           }
         ]
       }
@@ -526,13 +530,15 @@ export const n4Lesson32: Lesson = {
           ja: 'エンジンの {音|おと}が おかしいんですが。',
           meaning: { vi: 'Tiếng động cơ lạ quá.' },
 
-          dialogueGroup: 'qa-7-32'
+          dialogueGroup: 'qa-7-32',
+          speaker: { name: 'リン', gender: 'female' }
         },
         {
           ja: '{故|こ}{障|しょう}かも しれません。ちょっと {調|しら}べましょう。',
           meaning: { vi: 'Có thể hỏng rồi. Để tôi xem thử.' },
 
-          dialogueGroup: 'qa-7-32'
+          dialogueGroup: 'qa-7-32',
+          speaker: { name: '山田', gender: 'male' }
         }
       ]
     },

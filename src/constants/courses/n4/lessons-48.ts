@@ -341,12 +341,14 @@ export const n4Lesson48: Lesson = {
             ja: 'すみません。ここに {車|くるま}を {止|と}めさせて いただけませんか。',
             meaning: { vi: 'Xin lỗi, làm ơn cho tôi để xe ở đây một lát có được không ạ?' },
 
-            dialogueGroup: 'qa-48-3-1'
+            dialogueGroup: 'qa-48-3-1',
+            speaker: { name: 'ワット', gender: 'male' }
           },
           {
             ja: 'すみませんが、ここは ちょっと……。',
             meaning: { vi: 'Xin lỗi, chỗ này thì hơi khó...' },
-            dialogueGroup: 'qa-48-3-1'
+            dialogueGroup: 'qa-48-3-1',
+            speaker: { name: '店員', gender: 'female' }
           },
           {
             ja: '{友|とも}{達|だち}の {結|けっ}{婚|こん}{式|しき}が あるので、{早|はや}く {帰|かえ}らせて いただけませんか。',
@@ -354,12 +356,14 @@ export const n4Lesson48: Lesson = {
               vi: 'Tôi phải đi dự đám cưới của một người bạn nên cho phép tôi về sớm có được không?'
             },
 
-            dialogueGroup: 'qa-48-3-2'
+            dialogueGroup: 'qa-48-3-2',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: 'ええ、どうぞ。',
             meaning: { vi: 'Vâng, xin mời.' },
-            dialogueGroup: 'qa-48-3-2'
+            dialogueGroup: 'qa-48-3-2',
+            speaker: { name: '課長', gender: 'male' }
           }
         ]
       }

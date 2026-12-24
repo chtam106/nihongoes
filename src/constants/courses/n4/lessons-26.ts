@@ -385,25 +385,29 @@ export const n4Lesson26: Lesson = {
             ja: 'どうして {遅|おく}れたんですか。',
             meaning: { vi: 'Sao anh/chị đến muộn?' },
 
-            dialogueGroup: 'qa-26-1-1'
+            dialogueGroup: 'qa-26-1-1',
+            speaker: { name: '課長', gender: 'male' }
           },
           {
             ja: 'バスが {来|こ}なかったんです。',
             meaning: { vi: 'Vì xe buýt không đến.' },
 
-            dialogueGroup: 'qa-26-1-1'
+            dialogueGroup: 'qa-26-1-1',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: 'すてきな {靴|くつ}ですね。どこで {買|か}ったんですか。',
             meaning: { vi: 'Đôi giày đẹp quá. Anh/chị mua ở đâu thế?' },
 
-            dialogueGroup: 'qa-26-1-2'
+            dialogueGroup: 'qa-26-1-2',
+            speaker: { name: 'キム', gender: 'female' }
           },
           {
             ja: '{駅|えき}の {前|まえ}の {店|みせ}で {買|か}いました。',
             meaning: { vi: 'Tôi mua ở cửa hàng trước nhà ga.' },
 
-            dialogueGroup: 'qa-26-1-2'
+            dialogueGroup: 'qa-26-1-2',
+            speaker: { name: 'ユキ', gender: 'female' }
           }
         ]
       }
@@ -460,24 +464,28 @@ export const n4Lesson26: Lesson = {
             ja: '{頭|あたま}が {痛|いた}いんですが、{帰|かえ}っても いいですか。',
             meaning: { vi: 'Tôi bị đau đầu, tôi về được không ạ?' },
 
-            dialogueGroup: 'qa-26-2-1'
+            dialogueGroup: 'qa-26-2-1',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: 'ええ、いいですよ。お{大|だい}{事|じ}に。',
             meaning: { vi: 'Vâng, được chứ. Giữ gìn sức khỏe nhé.' },
 
-            dialogueGroup: 'qa-26-2-1'
+            dialogueGroup: 'qa-26-2-1',
+            speaker: { name: '課長', gender: 'male' }
           },
           {
             ja: '{来|らい}{週|しゅう} {友|とも}{達|だち}と スキーに {行|い}くんですが、ミラーさんも いっしょに {行|い}きませんか。',
             meaning: { vi: 'Tuần sau tôi đi trượt tuyết với bạn bè, anh Miller đi cùng không?' },
 
-            dialogueGroup: 'qa-26-2-2'
+            dialogueGroup: 'qa-26-2-2',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'ええ、ぜひ。',
             meaning: { vi: 'Vâng, nhất định rồi.' },
-            dialogueGroup: 'qa-26-2-2'
+            dialogueGroup: 'qa-26-2-2',
+            speaker: { name: 'ミラー', gender: 'male' }
           }
         ]
       }
@@ -531,24 +539,28 @@ export const n4Lesson26: Lesson = {
             ja: 'レポートを {見|み}て いただけませんか。',
             meaning: { vi: 'Anh/chị xem giúp tôi bản báo cáo được không ạ?' },
 
-            dialogueGroup: 'qa-26-3-1'
+            dialogueGroup: 'qa-26-3-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'ええ、いいですよ。',
             meaning: { vi: 'Vâng, được chứ.' },
-            dialogueGroup: 'qa-26-3-1'
+            dialogueGroup: 'qa-26-3-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'いい {先|せん}{生|せい}を {紹|しょう}{介|かい}して いただけませんか。',
             meaning: { vi: 'Anh/chị giới thiệu giúp tôi một giáo viên giỏi được không ạ?' },
 
-            dialogueGroup: 'qa-26-3-2'
+            dialogueGroup: 'qa-26-3-2',
+            speaker: { name: 'マリア', gender: 'female' }
           },
           {
             ja: 'すみません、{今|いま} ちょっと {忙|いそが}しいんです。',
             meaning: { vi: 'Xin lỗi, bây giờ tôi hơi bận.' },
 
-            dialogueGroup: 'qa-26-3-2'
+            dialogueGroup: 'qa-26-3-2',
+            speaker: { name: '鈴木', gender: 'male' }
           }
         ]
       }
@@ -607,7 +619,8 @@ export const n4Lesson26: Lesson = {
             ja: '{国|こっ}{会|かい}{議|ぎ}{事|じ}{堂|どう}を {見|けん}{学|がく}したいんですが、どう したら いいですか。',
             meaning: { vi: 'Tôi muốn tham quan tòa nhà quốc hội, tôi phải làm thế nào?' },
 
-            dialogueGroup: 'qa-26-4-1'
+            dialogueGroup: 'qa-26-4-1',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: '{直|ちょく}{接|せつ} {行|い}ったら いいですよ。{平|へい}{日|じつ}は いつでも {見|けん}{学|がく}する ことが できます。',
@@ -615,7 +628,8 @@ export const n4Lesson26: Lesson = {
               vi: 'Anh/chị cứ đến thẳng đó là được. Ngày thường thì lúc nào cũng tham quan được.'
             },
 
-            dialogueGroup: 'qa-26-4-1'
+            dialogueGroup: 'qa-26-4-1',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ]
       }
@@ -670,13 +684,15 @@ export const n4Lesson26: Lesson = {
             ja: 'よく カラオケに {行|い}きますか。',
             meaning: { vi: 'Anh/chị hay đi karaoke không?' },
 
-            dialogueGroup: 'qa-26-5-1'
+            dialogueGroup: 'qa-26-5-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'いいえ、あまり {行|い}きません。カラオケは {好|す}きじゃ ないんです。',
             meaning: { vi: 'Không, tôi ít đi. Karaoke thì tôi không thích.' },
 
-            dialogueGroup: 'qa-26-5-1'
+            dialogueGroup: 'qa-26-5-1',
+            speaker: { name: 'ケン', gender: 'male' }
           }
         ]
       }

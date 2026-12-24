@@ -4,7 +4,7 @@ import { Box, Card, CardContent, Link, Stack, Typography } from '@mui/material';
 import { Link as LocaleHref } from '@/i18n/navigation.tsx';
 import type { GrammarExample, GrammarPoint } from '@/constants/courses/types.ts';
 import { DIALOGUE_SPEAKER_COLORS } from '@/constants/dialogue-speaker-colors.ts';
-import { miniDialogueVoice } from '@/constants/voicevox.ts';
+import { miniDialogueVoices } from '@/constants/voicevox.ts';
 import {
   DialogueLineLayout,
   dialogueJapaneseTypographySx
@@ -20,7 +20,7 @@ import { DialoguePlayButton, playingLineSx } from '@/components/dialogue-play-bu
 import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import { useDialogueVoiceOrder, useUserPreferences } from '@/utils/user-preferences.ts';
+import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 
 type ExampleSegment =
@@ -64,14 +64,15 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
   const { t, locale } = useTranslation();
   const [preferences] = useUserPreferences();
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
-  const speakerLabels = [t('course.grammarDialogueSpeakerA'), t('course.grammarDialogueSpeakerB')];
+  const names = examples.map((example) => example.speaker?.name ?? '');
+  const speakerNames = [...new Set(names)];
   const revealTranslation = showTranslation;
-  const mainVoices = useDialogueVoiceOrder();
+  const voices = miniDialogueVoices(examples);
   const player = useDialoguePlayer(
     examples.map((example, lineIndex) => ({
       text: formatJapaneseDisplay(rubyPlain(example.ja)),
-      voice: miniDialogueVoice(lineIndex, mainVoices),
-      speaker: String(lineIndex % speakerLabels.length)
+      voice: voices[lineIndex],
+      speaker: names[lineIndex]
     }))
   );
 
@@ -96,8 +97,7 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
       />
       <Stack spacing={1.5}>
         {examples.map((example, lineIndex) => {
-          const speakerIndex = lineIndex % speakerLabels.length;
-          const label = speakerLabels[speakerIndex] ?? String(lineIndex + 1);
+          const speakerIndex = speakerNames.indexOf(names[lineIndex]);
           const sentence = rubyParts(example.ja);
           const hasRuby = Boolean(sentence.ruby);
 
@@ -107,14 +107,14 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
               icon={
                 <SpeakerIconColumn
                   color={DIALOGUE_SPEAKER_COLORS[speakerIndex]}
-                  label={label}
+                  label={names[lineIndex]}
                   hasRuby={hasRuby}
                 />
               }
               japanese={
                 <SpeakableSurface
                   text={sentence.jp}
-                  voice={miniDialogueVoice(lineIndex, mainVoices)}
+                  voice={voices[lineIndex]}
                   sx={[
                     {
                       boxShadow: 'none',

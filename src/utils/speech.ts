@@ -7,7 +7,7 @@ import {
   type PointerEvent as ReactPointerEvent,
   type RefObject
 } from 'react';
-import { READING_VOICES, VOICEVOX_VOCAB_SPEAKER } from '@/constants/voicevox.ts';
+import { READING_VOICE } from '@/constants/voicevox.ts';
 import { spokenJapanese } from '@/utils/japanese-display.ts';
 import { stopKanaAudio } from '@/utils/kana-audio.ts';
 import { readUserPreferences, useUserPreferences } from '@/utils/user-preferences.ts';
@@ -123,14 +123,12 @@ export function resumeSpeech(): boolean {
 }
 
 /**
- * Speaks `text`: the VOICEVOX clip in `voice` (a dialogue speaker's voice; else the reading voice
- * picked in settings) when clips are served, else the browser's Japanese voice. A clip missing in
- * another voice falls back to the default voice's clip first.
+ * Speaks `text`: the VOICEVOX clip in `voice` (a dialogue speaker's voice; else the reading
+ * voice) when clips are served, else the browser's Japanese voice. A clip missing in another voice
+ * falls back to the reading voice's clip first.
  */
 export function speakJapanese(text: string, voice?: number, options: SpeakOptions = {}): void {
-  const preferences = typeof window === 'undefined' ? null : readUserPreferences();
-
-  if (!preferences?.allowTts) {
+  if (typeof window === 'undefined' || !readUserPreferences().allowTts) {
     return;
   }
 
@@ -140,16 +138,16 @@ export function speakJapanese(text: string, voice?: number, options: SpeakOption
   const { onEnd, rate = 1, startAt = 0 } = options;
 
   if (isVoicevoxAudioAvailable()) {
-    const speaker = voice ?? READING_VOICES[preferences.readingVoice];
+    const speaker = voice ?? READING_VOICE;
     const browser = () => speakWithBrowser(text, onEnd, rate);
 
-    // A text with no clip yet falls back to the default voice, then to the browser voice.
+    // A text with no clip yet falls back to the reading voice, then to the browser voice.
     playVoicevoxAudio(
       text,
       speaker,
-      speaker === VOICEVOX_VOCAB_SPEAKER
+      speaker === READING_VOICE
         ? browser
-        : () => playVoicevoxAudio(text, VOICEVOX_VOCAB_SPEAKER, browser, onEnd, rate),
+        : () => playVoicevoxAudio(text, READING_VOICE, browser, onEnd, rate),
       onEnd,
       rate,
       startAt
@@ -289,7 +287,7 @@ function getPreloadObserver(): IntersectionObserver | null {
 
 /**
  * Preloads the VOICEVOX clip for `text` once the returned ref's element enters the viewport.
- * Re-observes whenever `text`, the active voice, or `allowTts` changes (e.g. next flashcard).
+ * Re-observes whenever `text`, `voice`, or `allowTts` changes (e.g. next flashcard).
  */
 export function usePreloadJapaneseAudio<T extends HTMLElement = HTMLElement>(
   text: string,
@@ -297,8 +295,7 @@ export function usePreloadJapaneseAudio<T extends HTMLElement = HTMLElement>(
 ): RefObject<T | null> {
   const ref = useRef<T | null>(null);
   const canSpeak = useSpeechEnabled();
-  const [preferences] = useUserPreferences();
-  const speaker = voice ?? READING_VOICES[preferences.readingVoice];
+  const speaker = voice ?? READING_VOICE;
 
   useEffect(() => {
     const element = ref.current;

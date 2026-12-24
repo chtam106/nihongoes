@@ -462,24 +462,28 @@ export const n5Lesson8: Lesson = {
             ja: '{大|おお}{阪|さか}は にぎやかですか。',
             meaning: { vi: 'Osaka có náo nhiệt không?' },
 
-            dialogueGroup: 'qa-8-1-1'
+            dialogueGroup: 'qa-8-1-1',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: 'はい、にぎやかです。',
             meaning: { vi: 'Có, náo nhiệt.' },
-            dialogueGroup: 'qa-8-1-1'
+            dialogueGroup: 'qa-8-1-1',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: '{東|とう}{京|きょう}は {静|しず}かですか。',
             meaning: { vi: 'Tokyo có yên tĩnh không?' },
 
-            dialogueGroup: 'qa-8-1-2'
+            dialogueGroup: 'qa-8-1-2',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'いいえ、{静|しず}かじゃ ありません。',
             meaning: { vi: 'Không, không yên tĩnh.' },
 
-            dialogueGroup: 'qa-8-1-2'
+            dialogueGroup: 'qa-8-1-2',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ],
         highlights: ['です', 'か']
@@ -700,25 +704,29 @@ export const n5Lesson8: Lesson = {
             ja: 'お{仕|し}{事|ごと}は どうですか。',
             meaning: { vi: 'Công việc thế nào?' },
 
-            dialogueGroup: 'qa-8-5-1'
+            dialogueGroup: 'qa-8-5-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'そうですね。{忙|いそが}しいですが、おもしろいです。',
             meaning: { vi: 'Ừm... Bận rộn nhưng thú vị.' },
 
-            dialogueGroup: 'qa-8-5-1'
+            dialogueGroup: 'qa-8-5-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: '{日|に}{本|ほん}の {生|せい}{活|かつ}は どうですか。',
             meaning: { vi: 'Cuộc sống ở Nhật thế nào?' },
 
-            dialogueGroup: 'qa-8-5-2'
+            dialogueGroup: 'qa-8-5-2',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: '……{楽|たの}しいです。',
             meaning: { vi: '...Vui ạ.' },
 
-            dialogueGroup: 'qa-8-5-2'
+            dialogueGroup: 'qa-8-5-2',
+            speaker: { name: 'マリア', gender: 'female' }
           }
         ],
         highlights: ['そう', 'です', 'ね']
@@ -773,25 +781,29 @@ export const n5Lesson8: Lesson = {
             ja: '{奈|な}{良|ら}は どんな {町|まち}ですか。',
             meaning: { vi: 'Nara là thành phố như thế nào?' },
 
-            dialogueGroup: 'qa-8-6-1'
+            dialogueGroup: 'qa-8-6-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: '……{古|ふる}い {町|まち}です。',
             meaning: { vi: '...Là thành phố cổ.' },
 
-            dialogueGroup: 'qa-8-6-1'
+            dialogueGroup: 'qa-8-6-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'さくら{大|だい}{学|がく}は どんな {大|だい}{学|がく}ですか。',
             meaning: { vi: 'Trường Đại học Sakura là trường như thế nào?' },
 
-            dialogueGroup: 'qa-8-6-2'
+            dialogueGroup: 'qa-8-6-2',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: '……きれいな {大|だい}{学|がく}です。',
             meaning: { vi: '...Là một trường đại học đẹp.' },
 
-            dialogueGroup: 'qa-8-6-2'
+            dialogueGroup: 'qa-8-6-2',
+            speaker: { name: 'リン', gender: 'female' }
           }
         ]
       }

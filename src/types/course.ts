@@ -44,12 +44,6 @@ export const VOCAB_PART_OF_SPEECH_SHORTEN: { [key in VocabPartOfSpeech]: string 
   suffix: 'suf',
   expression: 'exp'
 };
-/**
- * How a spoken text must be read: kana, with its punctuation and particles as written. The audio
- * script is to compare the VOICEVOX engine's reading with it (`voicevox-tts-pipeline.md`); the site
- * neither shows nor speaks it. Optional until every lesson has it.
- */
-export type TtsText = string;
 
 export type VocabItem = {
   /**
@@ -69,18 +63,27 @@ export type VocabItem = {
   meaningPartOfSpeech?: Partial<Record<Locale, VocabPartOfSpeech>>;
   /** Override the spoken text when the glyph's reading differs (e.g. particle は -> わ). */
   speech?: string;
-  /** The reading in kana: see `TtsText`. */
-  tts?: TtsText;
   meaning: ViText;
+};
+
+export type Gender = 'female' | 'male';
+
+/** A mini dialogue's speaker: the same name is the same person within the dialogue. */
+export type DialogueSpeaker = {
+  /** Display name in Japanese (e.g. アレックス). */
+  name: string;
+  /** Picks the VOICEVOX voice. */
+  gender: Gender;
 };
 
 export type GrammarExample = {
   /** The sentence with its furigana (`RubyText`). */
   ja: RubyText;
-  tts?: TtsText;
   meaning: ViText;
   /** Consecutive examples in the same list that form a mini-dialogue (no separate answers block). */
   dialogueGroup?: string;
+  /** Who says this line; every line with a `dialogueGroup` has one (`miniDialogueVoices`). */
+  speaker?: DialogueSpeaker;
   /**
    * `ja` as shown on the lesson page (ruby markup too), with a dropped particle in
    * 〔〕 (お{茶|ちゃ}〔を〕 {飲|の}む？), drawn struck through in red. Speech, copy and
@@ -90,7 +93,10 @@ export type GrammarExample = {
 };
 
 /** A grammar flashcard's sentence: an example with no dialogue context. */
-export type GrammarFlashcardSentence = Omit<GrammarExample, 'dialogueGroup' | 'display'>;
+export type GrammarFlashcardSentence = Omit<
+  GrammarExample,
+  'dialogueGroup' | 'speaker' | 'display'
+>;
 
 /** A distinct sub-block inside a grammar point, e.g. how to answer the question it teaches. */
 export type GrammarAnswerBlock = {
@@ -124,7 +130,6 @@ export type GrammarCloze = {
 /** One Japanese form in a `GrammarFormTable` cell. */
 export type GrammarFormCell = {
   ja: RubyText;
-  tts?: TtsText;
 };
 
 /** One row of a conjugation table: the polite form next to the plain one. */
@@ -179,7 +184,6 @@ export type GrammarPoint = {
 
 export type ReadingLine = {
   ja: RubyText;
-  tts?: TtsText;
   meaning: ViText;
 };
 
@@ -213,13 +217,12 @@ export type ConversationSpeaker = {
   /** Display name in Japanese (e.g. アレックス). */
   name: string;
   /** Picks the VOICEVOX voice for the speaker's lines (`conversationVoices`). */
-  gender: 'female' | 'male';
+  gender: Gender;
 };
 
 export type ConversationLine = {
   speakerId: string;
   ja: RubyText;
-  tts?: TtsText;
   meaning: ViText;
 };
 
@@ -257,8 +260,6 @@ export type ReferenceListRow = {
   /** ViText gloss for the floor/row label (`number`). */
   numberMeaning?: ViText;
   ja?: RubyText;
-  /** Only a row with no `number` is read aloud. */
-  tts?: TtsText;
   meaning: ViText;
   /** Optional cultural/context note on its own row below the meaning. */
   note?: ViText;
@@ -295,7 +296,6 @@ export type ReferenceAddressGroup = {
 /** Japanese text cell for reference tables (country / person / language). */
 export type ReferenceTableJpCell = {
   ja: RubyText;
-  tts?: TtsText;
   meaning?: ViText;
   /** Override TTS when the spoken form differs from the surface. */
   speech?: string;

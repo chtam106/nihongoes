@@ -325,23 +325,27 @@ export const n5Lesson15: Lesson = {
             ja: 'この カタログを {見|み}ても いいですか。',
             meaning: { vi: 'Tôi xem ca-ta-lô này được không?' },
 
-            dialogueGroup: 'qa-15-1-1'
+            dialogueGroup: 'qa-15-1-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'ええ、いいですよ。どうぞ。',
             meaning: { vi: 'Vâng, được chứ. Xin mời.' },
-            dialogueGroup: 'qa-15-1-1'
+            dialogueGroup: 'qa-15-1-1',
+            speaker: { name: '店員', gender: 'female' }
           },
           {
             ja: 'ここで {写|しゃ}{真|しん}を {撮|と}っても いいですか。',
             meaning: { vi: 'Tôi chụp ảnh ở đây được không?' },
 
-            dialogueGroup: 'qa-15-1-2'
+            dialogueGroup: 'qa-15-1-2',
+            speaker: { name: 'マリア', gender: 'female' }
           },
           {
             ja: 'すみません、ちょっと……。',
             meaning: { vi: 'Xin lỗi, chỗ này thì không tiện...' },
-            dialogueGroup: 'qa-15-1-2'
+            dialogueGroup: 'qa-15-1-2',
+            speaker: { name: '係員', gender: 'male' }
           }
         ]
       }
@@ -452,23 +456,27 @@ export const n5Lesson15: Lesson = {
             ja: '{電|でん}{子|し}{辞|じ}{書|しょ}を {持|も}っていますか。',
             meaning: { vi: 'Anh/chị có từ điển điện tử không?' },
 
-            dialogueGroup: 'qa-15-3-1'
+            dialogueGroup: 'qa-15-3-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'はい、{持|も}っています。',
             meaning: { vi: 'Có, tôi có.' },
 
-            dialogueGroup: 'qa-15-3-1'
+            dialogueGroup: 'qa-15-3-1',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: '{結|けっ}{婚|こん}していますか。',
             meaning: { vi: 'Anh/chị đã có gia đình chưa?' },
-            dialogueGroup: 'qa-15-3-2'
+            dialogueGroup: 'qa-15-3-2',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'いいえ、{独|どく}{身|しん}です。',
             meaning: { vi: 'Chưa, tôi còn độc thân.' },
-            dialogueGroup: 'qa-15-3-2'
+            dialogueGroup: 'qa-15-3-2',
+            speaker: { name: 'ミラー', gender: 'male' }
           }
         ]
       }

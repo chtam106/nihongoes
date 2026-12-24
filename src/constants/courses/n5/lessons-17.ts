@@ -466,13 +466,15 @@ export const n5Lesson17: Lesson = {
             ja: '{健|けん}{康|こう}{保|ほ}{険|けん}{証|しょう}を {持|も}って {来|こ}なければ なりませんか。',
             meaning: { vi: 'Tôi có phải mang thẻ bảo hiểm y tế đến không?' },
 
-            dialogueGroup: 'qa-17-3-1'
+            dialogueGroup: 'qa-17-3-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'はい、{持|も}って {来|き}て ください。',
             meaning: { vi: 'Vâng, anh/chị mang đến nhé.' },
 
-            dialogueGroup: 'qa-17-3-1'
+            dialogueGroup: 'qa-17-3-1',
+            speaker: { name: 'うけつけ', gender: 'female' }
           }
         ]
       }
@@ -538,13 +540,15 @@ export const n5Lesson17: Lesson = {
             ja: '{明|あ}{日|した} {出|しゅっ}{張|ちょう}しなくても いいですか。',
             meaning: { vi: 'Ngày mai tôi không đi công tác có được không?' },
 
-            dialogueGroup: 'qa-17-4-1'
+            dialogueGroup: 'qa-17-4-1',
+            speaker: { name: '鈴木', gender: 'male' }
           },
           {
             ja: 'はい、{出|しゅっ}{張|ちょう}しなくても いいです。',
             meaning: { vi: 'Vâng, anh/chị không cần đi công tác.' },
 
-            dialogueGroup: 'qa-17-4-1'
+            dialogueGroup: 'qa-17-4-1',
+            speaker: { name: '課長', gender: 'male' }
           }
         ]
       }
@@ -655,13 +659,15 @@ export const n5Lesson17: Lesson = {
             ja: '{本|ほん}は いつまでに {返|かえ}さなければ なりませんか。',
             meaning: { vi: 'Tôi phải trả sách chậm nhất là khi nào?' },
 
-            dialogueGroup: 'qa-17-6-1'
+            dialogueGroup: 'qa-17-6-1',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: '{来|らい}{週|しゅう}の {水|すい}{曜|よう}{日|び}までに {返|かえ}して ください。',
             meaning: { vi: 'Anh/Chị trả chậm nhất là thứ Tư tuần sau nhé.' },
 
-            dialogueGroup: 'qa-17-6-1'
+            dialogueGroup: 'qa-17-6-1',
+            speaker: { name: '係員', gender: 'female' }
           }
         ]
       }

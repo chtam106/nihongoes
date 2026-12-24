@@ -498,25 +498,29 @@ export const n5Lesson2: Lesson = {
             ja: 'あれは だれの {傘|かさ}ですか。',
             meaning: { vi: 'Kia là ô của ai?' },
 
-            dialogueGroup: 'qa-2-3-1'
+            dialogueGroup: 'qa-2-3-1',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: '{山|やま}{田|だ}さんのです。',
             meaning: { vi: 'Của anh Yamada.' },
 
-            dialogueGroup: 'qa-2-3-1'
+            dialogueGroup: 'qa-2-3-1',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'それは {何|なん}の {雑|ざっ}{誌|し}ですか。',
             meaning: { vi: 'Đó là tạp chí gì?' },
 
-            dialogueGroup: 'qa-2-3-2'
+            dialogueGroup: 'qa-2-3-2',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'これは {車|くるま}の {雑|ざっ}{誌|し}です。',
             meaning: { vi: 'Đây là tạp chí về xe hơi.' },
 
-            dialogueGroup: 'qa-2-3-2'
+            dialogueGroup: 'qa-2-3-2',
+            speaker: { name: 'ケン', gender: 'male' }
           }
         ]
       }
@@ -571,25 +575,29 @@ export const n5Lesson2: Lesson = {
             ja: 'これは {何|なん}ですか。',
             meaning: { vi: 'Đây là cái gì?' },
 
-            dialogueGroup: 'qa-2-4-1'
+            dialogueGroup: 'qa-2-4-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'それは {手|て}{帳|ちょう}です。',
             meaning: { vi: 'Đó là sổ tay.' },
 
-            dialogueGroup: 'qa-2-4-1'
+            dialogueGroup: 'qa-2-4-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'それは {何|なん}ですか。',
             meaning: { vi: 'Đó là cái gì?' },
 
-            dialogueGroup: 'qa-2-4-2'
+            dialogueGroup: 'qa-2-4-2',
+            speaker: { name: 'マイ', gender: 'female' }
           },
           {
             ja: 'これは {鍵|かぎ}です。',
             meaning: { vi: 'Đây là chìa khóa.' },
 
-            dialogueGroup: 'qa-2-4-2'
+            dialogueGroup: 'qa-2-4-2',
+            speaker: { name: 'アレックス', gender: 'male' }
           }
         ],
         highlights: ['は', 'です']
@@ -650,23 +658,27 @@ export const n5Lesson2: Lesson = {
             ja: 'それは {辞|じ}{書|しょ}ですか。',
             meaning: { vi: 'Cái đó là từ điển phải không?' },
 
-            dialogueGroup: 'qa-2-5-1'
+            dialogueGroup: 'qa-2-5-1',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'はい、そうです。',
             meaning: { vi: 'Vâng, đúng rồi.' },
-            dialogueGroup: 'qa-2-5-1'
+            dialogueGroup: 'qa-2-5-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'これは シャープペンシルですか。',
             meaning: { vi: 'Đây là bút chì bấm phải không?' },
-            dialogueGroup: 'qa-2-5-2'
+            dialogueGroup: 'qa-2-5-2',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: 'いいえ、{違|ちが}います。ボールペンです。',
             meaning: { vi: 'Không, không phải. Là bút bi.' },
 
-            dialogueGroup: 'qa-2-5-2'
+            dialogueGroup: 'qa-2-5-2',
+            speaker: { name: '山田', gender: 'male' }
           }
         ]
       }
@@ -717,13 +729,15 @@ export const n5Lesson2: Lesson = {
             ja: 'これは {本|ほん}ですか、{雑|ざっ}{誌|し}ですか。',
             meaning: { vi: 'Đây là sách hay tạp chí?' },
 
-            dialogueGroup: 'qa-2-6-1'
+            dialogueGroup: 'qa-2-6-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: '{本|ほん}です。',
             meaning: { vi: 'Là sách.' },
 
-            dialogueGroup: 'qa-2-6-1'
+            dialogueGroup: 'qa-2-6-1',
+            speaker: { name: 'マイ', gender: 'female' }
           }
         ],
         highlights: ['です']
@@ -807,18 +821,21 @@ export const n5Lesson2: Lesson = {
             ja: 'この {傘|かさ}は あなたのですか。',
             meaning: { vi: 'Cái ô này là của bạn phải không?' },
 
-            dialogueGroup: 'qa-2-8-1'
+            dialogueGroup: 'qa-2-8-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'いいえ、{違|ちが}います。{山|やま}{田|だ}さんのです。',
             meaning: { vi: 'Không. Của anh Yamada.' },
 
-            dialogueGroup: 'qa-2-8-1'
+            dialogueGroup: 'qa-2-8-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'そうですか。',
             meaning: { vi: 'Vậy à.' },
-            dialogueGroup: 'qa-2-8-1'
+            dialogueGroup: 'qa-2-8-1',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ]
       }

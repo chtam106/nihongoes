@@ -301,13 +301,15 @@ export const n4Lesson50: Lesson = {
             ja: '{重|おも}そうですね。お{持|も}ち しましょうか。',
             meaning: { vi: 'Trông có vẻ nặng quá nhỉ. Để tôi mang giúp anh/chị nhé?' },
 
-            dialogueGroup: 'qa-50-1-1'
+            dialogueGroup: 'qa-50-1-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'ありがとうございます。お{願|ねが}いします。',
             meaning: { vi: 'Cảm ơn anh. Nhờ anh vậy.' },
 
-            dialogueGroup: 'qa-50-1-1'
+            dialogueGroup: 'qa-50-1-1',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ]
       }
