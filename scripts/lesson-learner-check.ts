@@ -17,7 +17,7 @@
  *   pnpm lesson:learners --decode "fudimo fokorika."
  *
  * Writes <out-dir>/vi (lesson-NN.txt and exam.txt: all a learner may read) and
- * <out-dir>/original (the same pages in Japanese, for the teacher). In an exam file, Japanese goes
+ * <out-dir>/original (the same pages in Japanese, for lesson-qa). In an exam file, Japanese goes
  * in kana between ‹ and ›; keep the answer key out of these folders. Needs Chrome or Edge.
  *
  * Never change the invented language (KANA, SIGNS, NAMES, HINTS): the learners' notebooks in
