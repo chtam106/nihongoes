@@ -5,7 +5,7 @@ import { Typography, type TypographyProps } from '@mui/material';
 import type { SxProps, Theme } from '@mui/material/styles';
 import type { HeadwordParts } from '@/utils/ruby-text.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
-import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
+import { formatJapaneseDisplay, shownJapanese } from '@/utils/japanese-display.ts';
 import { renderJapaneseText } from '@/utils/japanese-text.tsx';
 
 type VocabHeadwordProps = {
@@ -28,13 +28,13 @@ export function VocabHeadword({
   const hasKanji = Boolean(item.kanji && item.kanji !== item.kana);
 
   // Phrases are stored with learner spaces (どう したんですか。): show them without, like sentences.
-  let display: ReactNode = formatJapaneseDisplay(item.kana);
+  let display: ReactNode = shownJapanese(formatJapaneseDisplay(item.kana));
 
   if (hasKanji && item.kanji) {
     if (preferences.showFurigana && !hideFurigana && item.ruby?.length) {
       display = renderJapaneseText(item.kanji, item.ruby);
     } else {
-      display = formatJapaneseDisplay(item.kanji);
+      display = shownJapanese(formatJapaneseDisplay(item.kanji));
     }
   }
 

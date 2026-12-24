@@ -8,12 +8,12 @@ paths:
 
 Áp dụng cho mọi chuỗi `RubyText` trong `src/constants/courses/**` (types ở `src/types/course.ts`). Đề thi thử và luyện nghe KHÔNG theo file này: chúng in giống đề thật (có khoảng trắng, câu hỏi kết thúc bằng `か。`), xem `project-conventions.md`.
 
-**Trạng thái:** đây là chuẩn mới (người dùng chọn 24/12/2026), mới chuyển thử N5 bài 4, các bài khác CHƯA chuyển đổi (danh sách `CONVERTED` trong `src/constants/courses/spoken-text.test.ts`). Bài soạn mới viết theo chuẩn này. Bài cũ chuyển trong một đợt riêng, không sửa lẻ vài câu làm một bài có hai kiểu viết.
+**Trạng thái:** đây là chuẩn mới (người dùng chọn 24/12/2026), bài đã chuyển nằm trong danh sách `CONVERTED` của `src/constants/courses/spoken-text.test.ts`, các bài khác CHƯA chuyển. Bài soạn mới viết theo chuẩn này. Bài cũ chuyển TỪNG BÀI MỘT, trong lúc soát bài đó với `lesson-qa`, không chuyển hàng loạt (người dùng chọn): sửa góp ý và chuyển trọn bài, thêm số bài vào `CONVERTED`, `lesson-qa` xác nhận, người dùng duyệt rồi mới sang bài kế tiếp. Không sửa lẻ vài câu làm một bài có hai kiểu viết.
 
 ## Dấu câu
 
 - Chỉ dùng dấu toàn chiều: `、` `。` `？` `！` `・` `「」`. Không dùng `,` `.` `?` `!` trong câu Nhật, trừ dấu phẩy hàng nghìn (`{1,200|せんにひゃく}`) và số thập phân.
-- Câu hỏi kết thúc bằng `か？`, câu hỏi ngữ điệu cũng có `？` (người dùng chọn). `そうですか。` nghĩa là "ra vậy" thì giữ `。` vì giọng đi xuống.
+- Câu hỏi kết thúc bằng `か？`, câu hỏi ngữ điệu cũng có `？` (người dùng chọn). Dấu `？` sau か chỉ để engine lên giọng: trang hiện `か。` (`shownJapanese` trong `src/utils/japanese-display.ts`, người dùng chọn), câu hỏi không có か (`お名前は？`) vẫn hiện `？`. `そうですか。` nghĩa là "ra vậy" thì giữ `。` vì giọng đi xuống.
 - Ngập ngừng viết `……`, không viết `...`.
 - `、` đặt sau trạng ngữ hoặc chủ đề dài, giữa hai mệnh đề, và sau `はい` `いいえ` `じゃ` `ええと` `あのう`. Không chèn vào câu ngắn.
 - Từ vựng đơn không có `。` ở cuối. Câu chào hoàn chỉnh thì có (`ただいま。`).

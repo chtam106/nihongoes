@@ -17,7 +17,7 @@
  *   pnpm lesson:learners --decode "fudimo fokorika."
  *
  * Writes <out-dir>/vi (lesson-NN.txt and exam.txt: all a learner may read) and
- * <out-dir>/original (the same pages in Japanese, for the teacher). In an exam file, Japanese goes
+ * <out-dir>/original (the same pages in Japanese, for lesson-qa). In an exam file, Japanese goes
  * in kana between ‹ and ›; keep the answer key out of these folders. Needs Chrome or Edge.
  *
  * Never change the invented language (KANA, SIGNS, NAMES, HINTS): the learners' notebooks in
@@ -28,6 +28,7 @@ import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { chromium, type Page } from '@playwright/test';
 import { getCourse } from '@/constants/courses';
+import { shownJapanese } from '@/utils/japanese-display';
 import type { Lesson } from '@/types/course';
 
 const { values, positionals } = parseArgs({
@@ -191,7 +192,7 @@ function withSpeakerNames(lines: string[], lesson: Lesson): string[] {
   // In page order, so a line that two scenes share still gets its own speaker.
   const pending = (lesson.conversation ?? []).flatMap((scene) =>
     scene.lines.map((line) => ({
-      text: line.ja.replace(/\s/g, ''),
+      text: shownJapanese(line.ja.replace(/\s/g, '')),
       name: scene.speakers.find((speaker) => speaker.id === line.speakerId)?.name
     }))
   );
@@ -208,7 +209,7 @@ function withSpeakerNames(lines: string[], lesson: Lesson): string[] {
  * passage and question the learner gets to see, in order.
  */
 function readingScreens(lesson: Lesson): string[] {
-  const shown = (text = '') => text.replace(/\s+/g, '');
+  const shown = (text = '') => shownJapanese(text.replace(/\s+/g, ''));
   return (lesson.reading ?? []).flatMap((passage) => [
     `# Luyện đọc hiểu: ${shown(passage.titleJa)}`,
     passage.title.vi,

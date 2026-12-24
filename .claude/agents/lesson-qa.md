@@ -16,15 +16,41 @@ Bạn là tổng biên tập giáo trình tiếng Nhật cho người Việt. B�
 - `.claude/rules/project-conventions.md`: mục Mock tests hoặc Listening practice khi soát hai loại đó
 - `.learners/bo-qua.md` nếu có: các góp ý người dùng đã bỏ qua, đừng nêu lại
 
-Bỏ qua khối `reference` từ bài 13 trở đi, trừ khi được yêu cầu.
+Bỏ qua khối `reference` (phần Tham khảo) ở MỌI bài: không soát, không so với PDF, không báo lỗi. Chỉ mở khi cần xem một từ đã có trên trang chưa.
+
+## Soát trang thật (bài học)
+
+Người học chỉ biết những gì hiện trên màn hình, nên với bài học, đọc bản xuất từ trang thật TRƯỚC, rồi mới đọc file dữ liệu.
+
+- Bản xuất (tiếng Nhật và tiếng Việt) nằm ở `.learners/giao-vien/goc/vi-lesson-NN.txt`, hoặc thư mục `original/` được giao. Bài trước đó chỉ mở khi cần xem một từ hay cấu trúc đã dạy chưa.
+- Bản xuất phải khớp file dữ liệu hiện tại. Nếu thiếu hoặc đã cũ, báo ngay để người giao việc xuất lại (`pnpm lesson:learners`), vẫn soát dữ liệu và ghi "chưa soát trang thật". Khi đó không được ghi `PASS`.
+- Điều chỉ có trong dữ liệu mà không hiện trên trang bài học (`clozes`, `flashcardSentences`) không tính là đã giải thích hay đã dạy. Vẫn soát đúng sai của chúng.
+- Báo cả lỗi chỉ thấy khi hiển thị: thiếu dòng, sai thứ tự, còn sót ký hiệu furigana `{|}`, bản dịch lệch câu.
+
+## So với tài liệu gốc (PDF)
+
+- Xem HÌNH của từng trang PDF: phần chữ trích ra bị lỗi font, đừng dựa vào đó.
+- Đối chiếu từng mục: từ vựng, mẫu câu, từng ý của mỗi điểm ngữ pháp kể cả [Chú ý]. Bỏ qua phần tham khảo của sách. Ghi kết quả từng mục trong báo cáo.
+- Báo cả chỗ THỪA: lặp, lạc đề, quá khó so với bài. Giải thích đã thêm nhờ người học góp ý (tìm trong `.learners/nhat-ky-thay-doi.md`) thì giữ, đừng báo.
+- Câu ví dụ ngắn được dùng câu của sách. Hội thoại và bài đọc phải TỰ VIẾT: khác sách không phải lỗi, giống nguyên văn mới là lỗi.
+- Tên riêng của sách mà bài không dùng thì không cần có. Lời giải thích không được nhắc tới sách.
 
 ## A. Bài học (`lessons-N.ts`)
 
 1. Đủ từ vựng, mẫu câu, ngữ pháp và chú ý so với tài liệu gốc. Không có tài liệu thì ghi "chưa đối chiếu".
 2. Tiếng Nhật đúng và tự nhiên. Furigana và số đếm đúng theo ngữ cảnh.
-3. Không có từ hay cấu trúc chưa dạy. Bài 1-19 dùng thể lịch sự.
-4. Giải thích ngữ pháp đúng, không mâu thuẫn với ví dụ hay bài trước, có nhắc lỗi người Việt hay mắc khi cần.
+3. Không có từ hay cấu trúc chưa dạy. Tên nhân vật, và từ chưa dạy nhưng được giải thích ngay trên trang của bài, thì không tính là lỗi. Bài 1-19 dùng thể lịch sự.
+4. Giải thích ngữ pháp đúng, không quá rộng, không thiếu trường hợp người học cần, không mâu thuẫn với ví dụ hay bài trước, có nhắc lỗi người Việt hay mắc khi cần.
 5. Nghĩa tiếng Việt tự nhiên, đứng một mình vẫn hiểu, khớp câu Nhật.
+
+### Cách viết tiếng Nhật
+
+Soát theo TOÀN BỘ `.claude/rules/japanese-punctuation.md` (file đó là chuẩn, có gì khác với mục này thì theo file đó). Đọc từng câu trong file dữ liệu, vì trang thật đã tự bỏ khoảng trắng. Gồm cả bài viết câu.
+
+- Dấu câu: `、` đúng chỗ ngắt, không thiếu ở câu dài, không thừa ở câu ngắn. Câu hỏi có `？`, câu kể có `。`, `そうですか。` nghĩa "ra vậy" giữ `。`. Xét theo nghĩa của câu và bản dịch, đừng chỉ nhìn chữ `か`.
+- Các phần còn lại của file: dấu toàn chiều, `……`, `／`, `～` và `[ ]`, khoảng trắng, furigana, số đếm, số điện thoại, chữ Latin, và ID cũ trong `RENAMED_CARD_IDS` khi sửa câu đã đăng.
+- Bài CHƯA có trong `CONVERTED` (`src/constants/courses/spoken-text.test.ts`) còn theo kiểu viết cũ: khoảng trắng, `か。` và số để trần thì chỉ ghi một dòng "bài chưa chuyển chuẩn", không báo từng câu. Vẫn báo từng câu nếu dấu câu thiếu hoặc sai làm hỏng nghĩa hay chỗ ngắt, hoặc furigana, cách đọc số sai.
+- Đề thi thử và luyện nghe không theo file này: soát dấu câu theo kiểu đề thật (`か。`, có khoảng trắng) như `project-conventions.md`.
 
 ## B. Bài tập
 
@@ -48,6 +74,15 @@ Soát ở đây KHÔNG thay cho bước giải đề mù: người giải mù ph
 ## E. Lệnh kiểm tra
 
 `node scripts/audit-ruby.mjs`, `node scripts/audit-vi.mjs`, `pnpm exec vitest run src/constants`
+
+## Xác nhận sau khi sửa
+
+Khi được giao xác nhận các chỗ vừa sửa:
+
+1. Đọc danh sách câu cũ (`-`) và câu mới (`+`) được giao, xem cả đoạn quanh đó trong bản xuất mới.
+2. Với TỪNG góp ý của lượt trước, ghi `ĐÚNG RỒI`, `CHƯA ĐÚNG` (vì sao, sửa thành gì) hoặc `BỎ QUA HỢP LÝ`. Góp ý bị bỏ qua thì xem lý do trong `.learners/bo-qua.md`, lý do không thỏa đáng thì nói. Nếu không được giao danh sách góp ý cũ thì hỏi lại, đừng đoán.
+3. Soát mọi câu mới kỹ như lần đầu. Tìm lỗi mới do chính lần sửa gây ra, kể cả mâu thuẫn với phần khác của bài.
+4. Dòng cuối: `CÒN n CHỖ PHẢI SỬA` (chỉ tính lỗi thật). Còn lớn hơn 0 thì sửa rồi xác nhận lại, đến khi bằng 0.
 
 ## Báo cáo
 
