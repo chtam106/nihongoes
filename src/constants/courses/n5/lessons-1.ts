@@ -195,7 +195,10 @@ export const n5Lesson1: Lesson = {
     {
       word: 'はじめまして。',
       partOfSpeech: 'expression',
-      meaning: { en: 'How do you do? (first meeting)', vi: 'Rất hân hạnh (lần đầu gặp).' }
+      meaning: {
+        en: 'How do you do? (first meeting)',
+        vi: 'Rất hân hạnh được gặp bạn. (lần đầu gặp)'
+      }
     },
     {
       word: 'どうぞ よろしく おねがいします。',
@@ -275,10 +278,10 @@ export const n5Lesson1: Lesson = {
         },
         {
           speakerId: 'yamada',
-          ja: 'やまだです。{日|に}{本|ほん}{語|ご}の {教|きょう}{師|し}です。',
+          ja: 'はじめまして。やまだです。{日|に}{本|ほん}{語|ご}の {教|きょう}{師|し}です。どうぞ よろしく お{願|ねが}いします。',
           meaning: {
-            en: 'I am Yamada. I am a Japanese teacher.',
-            vi: 'Tôi là Yamada. Tôi là giáo viên tiếng Nhật.'
+            en: 'How do you do? I am Yamada. I teach Japanese. Nice to meet you.',
+            vi: 'Rất vui được gặp. Tôi là Yamada. Tôi là giáo viên tiếng Nhật. Rất mong được giúp đỡ.'
           }
         }
       ]
@@ -475,8 +478,8 @@ export const n5Lesson1: Lesson = {
       ],
       title: { en: 'N1 is not N2 (negative)', vi: 'N1 không phải là N2 (phủ định)' },
       explanation: {
-        en: 'Replace です with じゃありません (or the more formal ではありません) to make it negative.',
-        vi: 'Thay です bằng じゃありません (hoặc ではありません trang trọng hơn) để phủ định.'
+        en: 'Replace です with じゃありません (or the more formal ではありません) to make it negative. The は in ではありません is read "wa".',
+        vi: 'Thay です bằng じゃありません (hoặc ではありません trang trọng hơn) để phủ định. は trong ではありません đọc là "wa".'
       },
       examples: [
         {
@@ -543,8 +546,8 @@ export const n5Lesson1: Lesson = {
         vi: 'Câu hỏi có/không với か'
       },
       explanation: {
-        en: 'Add か to the end to make a yes/no question. No question mark is needed in Japanese.',
-        vi: 'Thêm か vào cuối câu để tạo câu hỏi có/không. Tiếng Nhật không cần dấu chấm hỏi.'
+        en: 'Add か to the end to make a yes/no question. No question mark is needed in Japanese. Raise your voice at the end. A short question can stop at は: お{名|な}{前|まえ}は？ (your name?).',
+        vi: 'Thêm か vào cuối câu để tạo câu hỏi có/không. Tiếng Nhật không cần dấu chấm hỏi. Đọc lên giọng ở cuối câu. Câu hỏi ngắn có thể dừng ở は: お{名|な}{前|まえ}は？ (tên bạn là...?).'
       },
       examples: [],
       answers: {
@@ -621,8 +624,8 @@ export const n5Lesson1: Lesson = {
       ],
       title: { en: 'も (also, too)', vi: 'も (cũng)' },
       explanation: {
-        en: 'も replaces は to say the same thing is also true for another topic ("...too").',
-        vi: 'も thay cho は để nói điều đó cũng đúng với một chủ đề khác ("... cũng ...").'
+        en: 'も replaces は to say the same thing is also true for another topic ("...too"). When the answer to a question with も is no, go back to は: いいえ、マリアさんは {学|がく}{生|せい}じゃありません.',
+        vi: 'も thay cho は để nói điều đó cũng đúng với một chủ đề khác ("... cũng ..."). Khi trả lời "không" cho câu hỏi có も thì quay về は: いいえ、マリアさんは {学|がく}{生|せい}じゃありません.'
       },
       examples: [
         {
@@ -685,8 +688,8 @@ export const n5Lesson1: Lesson = {
       excludeHighlights: ['この', 'その', 'あの', 'どの'],
       title: { en: 'の (affiliation / belonging)', vi: 'の (nơi trực thuộc / thuộc về)' },
       explanation: {
-        en: 'の links two nouns; here the first noun (company, school, country) tells which group the second belongs to. It can also be the subject taught: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (a teacher of Japanese). For an employee of a named company use {社|しゃ}{員|いん} (IMCの {社|しゃ}{員|いん}). {会|かい}{社|しゃ}{員|いん} only names the job, with no company.',
-        vi: 'の nối hai danh từ. Ở đây danh từ đầu (công ty, trường, quốc gia) cho biết danh từ sau thuộc nhóm nào. Danh từ đầu cũng có thể là môn dạy: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (giáo viên tiếng Nhật). Nhân viên của một công ty nêu tên thì dùng {社|しゃ}{員|いん} (IMCの {社|しゃ}{員|いん}). {会|かい}{社|しゃ}{員|いん} chỉ nói về nghề, không nêu công ty.'
+        en: 'の links two nouns, and the main noun comes last. Here the first noun (company, school, country) tells which group the second belongs to. It can also be the subject taught: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (a teacher of Japanese). For an employee of a named company use {社|しゃ}{員|いん} (IMCの {社|しゃ}{員|いん}). {会|かい}{社|しゃ}{員|いん} only names the job, with no company.',
+        vi: 'の nối hai danh từ, danh từ chính đứng sau. Ở đây danh từ đầu (công ty, trường, quốc gia) cho biết danh từ sau thuộc nhóm nào. Danh từ đầu cũng có thể là môn dạy: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (giáo viên tiếng Nhật). Nhân viên của một công ty nêu tên thì dùng {社|しゃ}{員|いん} (IMCの {社|しゃ}{員|いん}). {会|かい}{社|しゃ}{員|いん} chỉ nói về nghề, không nêu công ty.'
       },
       examples: [
         {
@@ -875,14 +878,14 @@ export const n5Lesson1: Lesson = {
 
         examples: [
           {
-            ja: 'ゆきちゃんは {何|なん}{歳|さい}ですか。',
-            meaning: { en: 'How old is Yuki?', vi: 'Bé Yuki bao nhiêu tuổi?' },
+            ja: 'アレックスさんは {何|なん}{歳|さい}ですか。',
+            meaning: { en: 'How old is Alex?', vi: 'Anh Alex bao nhiêu tuổi?' },
 
             dialogueGroup: 'qa-1-7-1'
           },
           {
-            ja: '9{歳|さい}です。',
-            meaning: { en: 'She is nine years old.', vi: 'Bé 9 tuổi.' },
+            ja: '26{歳|さい}です。',
+            meaning: { en: 'He is 26 years old.', vi: 'Anh ấy 26 tuổi.' },
 
             dialogueGroup: 'qa-1-7-1'
           },
@@ -938,8 +941,8 @@ export const n5Lesson1: Lesson = {
       ],
       title: { en: 'Polite name suffix さん', vi: 'Hậu tố lịch sự さん' },
       explanation: {
-        en: "Add さん after the other person's name. Do not add it to your own name. For a small child, use ちゃん instead. Once you know the name, say that name plus さん, not あなた.",
-        vi: 'Thêm さん sau tên người khác. Không thêm vào tên của chính mình. Với trẻ nhỏ thì dùng ちゃん. Khi đã biết tên, gọi bằng tên + さん, không dùng あなた.'
+        en: "Add さん after the other person's name. Do not add it to your own name. For a small child, use ちゃん instead. Once you know the name, say that name plus さん, not あなた. あなた is mostly used between husband and wife or lovers, and can sound rude to others.",
+        vi: 'Thêm さん sau tên người khác. Không thêm vào tên của chính mình. Với trẻ nhỏ thì dùng ちゃん. Khi đã biết tên, gọi bằng tên + さん, không dùng あなた. あなた chủ yếu dùng giữa vợ chồng, người yêu, nói với người khác dễ gây ấn tượng không tốt.'
       },
       examples: [
         {
@@ -960,76 +963,54 @@ export const n5Lesson1: Lesson = {
   reading: [
     {
       id: 'reading-1',
-      title: { en: 'Nice to meet you', vi: 'Rất vui được gặp' },
-      titleJa: 'はじめまして',
+      title: { en: 'Who is that person?', vi: 'Vị kia là ai?' },
+      titleJa: 'あの{方|かた}は どなたですか',
       lines: [
         {
-          ja: 'はじめまして。{私|わたし}は アレックス・リベラです。',
+          ja: 'あの{方|かた}は ワンさんです。',
+          meaning: { en: 'That person is Mr. Wang.', vi: 'Vị kia là anh Wang.' }
+        },
+        {
+          ja: '{中|ちゅう}{国|ごく}から {来|き}ました。さくら{病|びょう}{院|いん}の {医|い}{者|しゃ}です。',
           meaning: {
-            en: 'Nice to meet you. I am Alex Rivera.',
-            vi: 'Rất vui được gặp. Tôi là Alex Rivera.'
+            en: 'He came from China. He is a doctor at Sakura Hospital.',
+            vi: 'Anh ấy đến từ Trung Quốc. Anh ấy là bác sĩ của bệnh viện Sakura.'
           }
         },
         {
-          ja: 'アメリカから {来|き}ました。',
-          meaning: { en: 'I came from America.', vi: 'Tôi đến từ Mỹ.' }
-        },
-        {
-          ja: 'さくら{商|しょう}{事|じ}の {社|しゃ}{員|いん}です。どうぞ よろしく お{願|ねが}いします。',
+          ja: 'ミラーさんは {医|い}{者|しゃ}じゃありません。{銀|ぎん}{行|こう}{員|いん}です。',
           meaning: {
-            en: 'I am an employee at Sakura Trading. Pleased to meet you.',
-            vi: 'Tôi là nhân viên công ty Sakura. Rất mong được giúp đỡ.'
+            en: 'Mr. Miller is not a doctor. He is a bank employee.',
+            vi: 'Anh Miller không phải là bác sĩ. Anh ấy là nhân viên ngân hàng.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'Where did Alex come from?', vi: 'Anh Alex đến từ đâu?' },
-          ja: 'アレックスさんは どこから {来|き}ましたか。',
-
+          question: { en: 'Where did Mr. Wang come from?', vi: 'Anh Wang đến từ đâu?' },
+          ja: 'ワンさんは どこから {来|き}ましたか。',
           choices: [
-            { id: 'a', label: { en: 'America', vi: 'Mỹ' }, ja: 'アメリカ' },
-            {
-              id: 'b',
-              label: { en: 'Japan', vi: 'Nhật Bản' },
-              ja: '{日|に}{本|ほん}'
-            },
-            {
-              id: 'c',
-              label: { en: 'China', vi: 'Trung Quốc' },
-              ja: '{中|ちゅう}{国|ごく}'
-            },
+            { id: 'a', label: { en: 'Japan', vi: 'Nhật Bản' }, ja: '{日|に}{本|ほん}' },
+            { id: 'b', label: { en: 'America', vi: 'Mỹ' }, ja: 'アメリカ' },
+            { id: 'c', label: { en: 'China', vi: 'Trung Quốc' }, ja: '{中|ちゅう}{国|ごく}' },
             { id: 'd', label: { en: 'Vietnam', vi: 'Việt Nam' }, ja: 'ベトナム' }
           ],
-          correctId: 'a'
+          correctId: 'c'
         },
         {
           id: 'q2',
-          question: { en: "What is Alex's job?", vi: 'Anh Alex làm nghề gì?' },
-          ja: 'アレックスさんは （　　）です。',
-
+          question: { en: "What is Mr. Miller's job?", vi: 'Anh Miller làm nghề gì?' },
+          ja: 'ミラーさんは （　　）です。',
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Student', vi: 'Học sinh' },
-              ja: '{学|がく}{生|せい}'
-            },
+            { id: 'a', label: { en: 'Doctor', vi: 'Bác sĩ' }, ja: '{医|い}{者|しゃ}' },
             {
               id: 'b',
-              label: { en: 'Company employee', vi: 'Nhân viên công ty' },
-              ja: '{会|かい}{社|しゃ}{員|いん}'
+              label: { en: 'Bank employee', vi: 'Nhân viên ngân hàng' },
+              ja: '{銀|ぎん}{行|こう}{員|いん}'
             },
-            {
-              id: 'c',
-              label: { en: 'Teacher', vi: 'Giáo viên' },
-              ja: '{先|せん}{生|せい}'
-            },
-            {
-              id: 'd',
-              label: { en: 'Doctor', vi: 'Bác sĩ' },
-              ja: '{医|い}{者|しゃ}'
-            }
+            { id: 'c', label: { en: 'Teacher', vi: 'Giáo viên' }, ja: '{先|せん}{生|せい}' },
+            { id: 'd', label: { en: 'Student', vi: 'Học sinh' }, ja: '{学|がく}{生|せい}' }
           ],
           correctId: 'b'
         }
@@ -1037,102 +1018,88 @@ export const n5Lesson1: Lesson = {
     },
     {
       id: 'reading-2',
-      title: { en: 'Maria', vi: 'Chị Maria' },
-      titleJa: 'マリアさん',
-
+      title: { en: 'Nam', vi: 'Anh Nam' },
+      titleJa: 'ナムさん',
       lines: [
         {
-          ja: 'マリア・コスタさんは ブラジルから {来|き}ました。',
+          ja: 'ナムさんは ベトナムから {来|き}ました。',
+          meaning: { en: 'Nam came from Vietnam.', vi: 'Anh Nam đến từ Việt Nam.' }
+        },
+        {
+          ja: 'ナムさんは {先|せん}{生|せい}じゃありません。さくら{大|だい}{学|がく}の {学|がく}{生|せい}です。',
           meaning: {
-            en: 'Maria Costa came from Brazil.',
-            vi: 'Chị Maria Costa đến từ Brazil.'
+            en: 'Nam is not a teacher. He is a student at Sakura University.',
+            vi: 'Anh Nam không phải là giáo viên. Anh ấy là sinh viên trường đại học Sakura.'
           }
         },
         {
-          ja: 'マリアさんは {先|せん}{生|せい}じゃありません。さくら{商|しょう}{事|じ}の {社|しゃ}{員|いん}です。',
+          ja: '{私|わたし}も さくら{大|だい}{学|がく}の {学|がく}{生|せい}です。',
           meaning: {
-            en: 'Maria is not a teacher. She is an employee at Sakura Trading.',
-            vi: 'Chị Maria không phải là giáo viên. Chị là nhân viên công ty Sakura.'
-          }
-        },
-        {
-          ja: '{私|わたし}も さくら{商|しょう}{事|じ}の {社|しゃ}{員|いん}です。',
-          meaning: {
-            en: 'I am an employee at Sakura Trading too.',
-            vi: 'Tôi cũng là nhân viên công ty Sakura.'
+            en: 'I am a student at Sakura University too.',
+            vi: 'Tôi cũng là sinh viên trường đại học Sakura.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'Where is Maria from?', vi: 'Chị Maria đến từ đâu?' },
-          ja: 'マリアさんは どこから {来|き}ましたか。',
-
+          question: { en: 'Where is Nam from?', vi: 'Anh Nam đến từ đâu?' },
+          ja: 'ナムさんは どこから {来|き}ましたか。',
           choices: [
-            { id: 'a', label: { en: 'Brazil', vi: 'Brazil' }, ja: 'ブラジル' },
-            { id: 'b', label: { en: 'America', vi: 'Mỹ' }, ja: 'アメリカ' },
-            {
-              id: 'c',
-              label: { en: 'Japan', vi: 'Nhật Bản' },
-              ja: '{日|に}{本|ほん}'
-            },
-            { id: 'd', label: { en: 'Vietnam', vi: 'Việt Nam' }, ja: 'ベトナム' }
+            { id: 'a', label: { en: 'Vietnam', vi: 'Việt Nam' }, ja: 'ベトナム' },
+            { id: 'b', label: { en: 'Brazil', vi: 'Brazil' }, ja: 'ブラジル' },
+            { id: 'c', label: { en: 'Japan', vi: 'Nhật Bản' }, ja: '{日|に}{本|ほん}' },
+            { id: 'd', label: { en: 'America', vi: 'Mỹ' }, ja: 'アメリカ' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
           question: {
-            en: 'Which place does the speaker work for?',
-            vi: 'Người nói là nhân viên của nơi nào?'
+            en: 'Which school does the speaker study at?',
+            vi: 'Người nói là sinh viên của nơi nào?'
           },
-          ja: '{私|わたし}は （　　）の {社|しゃ}{員|いん}です。',
-
+          ja: '{私|わたし}は （　　）の {学|がく}{生|せい}です。',
           choices: [
             {
               id: 'a',
               label: { en: 'Sakura Trading', vi: 'Công ty Sakura' },
               ja: 'さくら{商|しょう}{事|じ}'
             },
-            {
-              id: 'b',
-              label: { en: 'A hospital', vi: 'Bệnh viện' },
-              ja: '{病|びょう}{院|いん}'
-            },
+            { id: 'b', label: { en: 'A hospital', vi: 'Bệnh viện' }, ja: '{病|びょう}{院|いん}' },
             {
               id: 'c',
-              label: { en: 'A university', vi: 'Trường đại học' },
-              ja: '{大|だい}{学|がく}'
+              label: { en: 'Power Electric', vi: 'Điện Power' },
+              ja: 'パワー{電|でん}{気|き}'
             },
             {
               id: 'd',
-              label: { en: 'Power Electric', vi: 'Điện Power' },
-              ja: 'パワー{電|でん}{気|き}'
+              label: { en: 'Sakura University', vi: 'Trường đại học Sakura' },
+              ja: 'さくら{大|だい}{学|がく}'
             }
           ],
-          correctId: 'a'
+          correctId: 'd'
         }
       ]
     },
     {
       id: 'reading-3',
-      title: { en: 'Introducing Yuki', vi: 'Giới thiệu Yuki' },
-      titleJa: 'ゆきちゃん',
+      title: { en: 'Introducing Taro', vi: 'Giới thiệu Taro' },
+      titleJa: 'たろう{君|くん}',
       lines: [
         {
-          ja: 'こちらは ゆきちゃんです。',
-          meaning: { en: 'This is Yuki.', vi: 'Đây là bé Yuki.' }
+          ja: 'こちらは たろう{君|くん}です。',
+          meaning: { en: 'This is Taro.', vi: 'Đây là cậu Taro.' }
         },
         {
-          ja: 'ゆきちゃんは 9{歳|さい}です。',
-          meaning: { en: 'Yuki is nine years old.', vi: 'Bé Yuki 9 tuổi.' }
+          ja: 'たろう{君|くん}は 6{歳|さい}です。',
+          meaning: { en: 'Taro is six years old.', vi: 'Cậu Taro 6 tuổi.' }
         },
         {
-          ja: 'ゆきちゃんは アメリカ{人|じん}じゃありません。{日|に}{本|ほん}{人|じん}です。',
+          ja: 'ゆきちゃんは {日|に}{本|ほん}{人|じん}です。たろう{君|くん}も {日|に}{本|ほん}{人|じん}です。',
           meaning: {
-            en: 'Yuki is not American. She is Japanese.',
-            vi: 'Bé Yuki không phải người Mỹ. Bé là người Nhật.'
+            en: 'Yuki is Japanese. Taro is Japanese too.',
+            vi: 'Bé Yuki là người Nhật. Cậu Taro cũng là người Nhật.'
           }
         }
       ],
@@ -1143,38 +1110,21 @@ export const n5Lesson1: Lesson = {
           ja: 'こちらは どなたですか。',
           choices: [
             { id: 'a', label: { en: 'Yuki', vi: 'Yuki' }, ja: 'ゆき' },
-            { id: 'b', label: { en: 'Maria', vi: 'Maria' }, ja: 'マリア' },
-            { id: 'c', label: { en: 'Alex', vi: 'Alex' }, ja: 'アレックス' },
-            { id: 'd', label: { en: 'Yamada', vi: 'Yamada' }, ja: 'やまだ' }
+            { id: 'b', label: { en: 'Taro', vi: 'Taro' }, ja: 'たろう' },
+            { id: 'c', label: { en: 'Maria', vi: 'Maria' }, ja: 'マリア' },
+            { id: 'd', label: { en: 'Alex', vi: 'Alex' }, ja: 'アレックス' }
           ],
-          correctId: 'a'
+          correctId: 'b'
         },
         {
           id: 'q2',
-          question: { en: 'How old is Yuki?', vi: 'Bé Yuki bao nhiêu tuổi?' },
-          ja: 'ゆきちゃんは {何|なん}{歳|さい}ですか。',
-
+          question: { en: 'How old is Taro?', vi: 'Cậu Taro mấy tuổi?' },
+          ja: 'たろう{君|くん}は {何|なん}{歳|さい}ですか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: '9 years old', vi: '9 tuổi' },
-              ja: '9{歳|さい}'
-            },
-            {
-              id: 'b',
-              label: { en: '20 years old', vi: '20 tuổi' },
-              ja: 'はたち'
-            },
-            {
-              id: 'c',
-              label: { en: '25 years old', vi: '25 tuổi' },
-              ja: '25{歳|さい}'
-            },
-            {
-              id: 'd',
-              label: { en: '8 years old', vi: '8 tuổi' },
-              ja: '8{歳|さい}'
-            }
+            { id: 'a', label: { en: '6 years old', vi: '6 tuổi' }, ja: '6{歳|さい}' },
+            { id: 'b', label: { en: '9 years old', vi: '9 tuổi' }, ja: '9{歳|さい}' },
+            { id: 'c', label: { en: '8 years old', vi: '8 tuổi' }, ja: '8{歳|さい}' },
+            { id: 'd', label: { en: '20 years old', vi: '20 tuổi' }, ja: 'はたち' }
           ],
           correctId: 'a'
         }

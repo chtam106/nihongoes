@@ -6,15 +6,15 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
       pattern: 'ここ / そこ / あそこ / こちら / そちら / あちら',
       items: [
         {
-          prompt: { en: 'This place is the classroom.', vi: 'Đây là phòng học.' },
+          prompt: { en: 'This place is the classroom.', vi: 'Chỗ này là phòng học.' },
           ja: 'ここは {教|きょう}{室|しつ}です。'
         },
         {
-          prompt: { en: 'That place is the cafeteria.', vi: 'Đó là nhà ăn.' },
+          prompt: { en: 'That place is the cafeteria.', vi: 'Chỗ đó là nhà ăn.' },
           ja: 'そこは {食|しょく}{堂|どう}です。'
         },
         {
-          prompt: { en: 'Over there is the office.', vi: 'Kia là văn phòng.' },
+          prompt: { en: 'That place over there is the office.', vi: 'Chỗ kia là văn phòng.' },
           ja: 'あそこは {事|じ}{務|む}{所|しょ}です。'
         },
         {
@@ -35,7 +35,10 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
       pattern: 'N は 〜です',
       items: [
         {
-          prompt: { en: 'The restroom is over there.', vi: 'Nhà vệ sinh ở đằng kia.' },
+          prompt: {
+            en: 'The restroom is over there. (use お手洗い)',
+            vi: 'Nhà vệ sinh ở đằng kia. (dùng お手洗い)'
+          },
           ja: 'お{手|て}{洗|あら}いは あそこです。'
         },
         {
@@ -67,7 +70,10 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
       pattern: 'N は どこ / どちら ですか',
       items: [
         {
-          prompt: { en: 'Where is the toilet?', vi: 'Nhà vệ sinh ở đâu?' },
+          prompt: {
+            en: 'Where is the toilet? (use トイレ)',
+            vi: 'Nhà vệ sinh ở đâu? (dùng トイレ)'
+          },
           ja: 'トイレは どこですか。'
         },
         {
@@ -79,7 +85,10 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
           ja: '{学|がっ}{校|こう}は どこですか。'
         },
         {
-          prompt: { en: 'Which company do you work for?', vi: 'Bạn làm công ty nào?' },
+          prompt: {
+            en: 'Which company do you work for? (polite)',
+            vi: 'Anh/chị làm ở công ty nào ạ? (lịch sự)'
+          },
           ja: '{会|かい}{社|しゃ}は どちらですか。'
         },
         {
@@ -100,36 +109,39 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
       pattern: 'どこ の N ですか',
       items: [
         {
-          prompt: { en: 'Where are these shoes from?', vi: 'Đôi giày này của nước nào?' },
+          prompt: { en: "Which country's shoes are these?", vi: 'Đây là giày của nước nào?' },
           ja: 'これは どこの {靴|くつ}ですか。'
         },
         {
           prompt: {
-            en: 'Where is that watch from? ...It is a Swiss watch.',
-            vi: 'Đồng hồ đó của nước nào? ...Đồng hồ Thụy Sĩ.'
+            en: 'Where is that watch from? (use どこのですか) ...It is from Switzerland.',
+            vi: 'Đồng hồ đó của nước nào? (dùng どこのですか) ...Của Thụy Sĩ.'
           },
-          ja: 'その {時|と}{計|けい}は どこの {時|と}{計|けい}ですか。……スイスの {時|と}{計|けい}です。'
+          ja: 'その {時|と}{計|けい}は どこのですか。……スイスのです。'
         },
         {
-          prompt: { en: 'Where is this necktie from?', vi: 'Cà vạt này của nước nào?' },
+          prompt: { en: "Which country's necktie is this?", vi: 'Đây là cà vạt của nước nào?' },
           ja: 'これは どこの ネクタイですか。'
         },
         {
           prompt: {
-            en: 'Where is this wine from? ...It is French wine.',
-            vi: 'Rượu vang này của nước nào? ...Rượu vang Pháp.'
+            en: "Which country's wine is this? ...It is French wine.",
+            vi: 'Đây là rượu vang của nước nào? ...Rượu vang Pháp.'
           },
           ja: 'これは どこの ワインですか。……フランスの ワインです。'
         },
         {
           prompt: {
-            en: 'Where is this camera from? ...It is from Japan.',
-            vi: 'Cái máy ảnh này của nước nào? ...Của Nhật.'
+            en: 'Where is this camera from? (use どこのですか) ...It is from Japan.',
+            vi: 'Cái máy ảnh này của nước nào? (dùng どこのですか) ...Của Nhật.'
           },
           ja: 'この カメラは どこのですか。……{日|に}{本|ほん}のです。'
         },
         {
-          prompt: { en: 'Where is this wine from?', vi: 'Rượu vang này của nước nào?' },
+          prompt: {
+            en: 'Where is this wine from? (use どこのですか)',
+            vi: 'Rượu vang này của nước nào? (dùng どこのですか)'
+          },
           ja: 'この ワインは どこのですか。'
         }
       ]
@@ -143,22 +155,31 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'What is your job? ...I am an engineer.',
-            vi: 'Anh làm nghề gì? ...Tôi là kỹ sư.'
+            en: 'What country are you from? ...Brazil.',
+            vi: 'Anh/chị là người nước nào? ...Brazil.'
           },
-          ja: 'お{仕|し}{事|ごと}は {何|なん}ですか。……エンジニアです。'
+          ja: 'お{国|くに}は どちらですか。……ブラジルです。'
         },
         {
-          prompt: { en: 'Where is the restroom? (polite)', vi: 'Nhà vệ sinh ở đâu ạ?' },
+          prompt: {
+            en: 'Where is the restroom? (polite, use お手洗い)',
+            vi: 'Nhà vệ sinh ở đâu ạ? (lịch sự, dùng お手洗い)'
+          },
           ja: 'お{手|て}{洗|あら}いは どちらですか。'
         },
         {
-          prompt: { en: 'The restroom is this way.', vi: 'Nhà vệ sinh ở phía này.' },
+          prompt: {
+            en: 'The restroom is this way. (use お手洗い)',
+            vi: 'Nhà vệ sinh ở phía này. (dùng お手洗い)'
+          },
           ja: 'お{手|て}{洗|あら}いは こちらです。'
         },
         {
-          prompt: { en: 'Where is your room? (polite)', vi: 'Phòng của anh/chị ở đâu?' },
-          ja: 'お{部|へ}{屋|や}は どこですか。'
+          prompt: {
+            en: 'Where is your room? (polite)',
+            vi: 'Phòng của anh/chị ở đâu ạ? (lịch sự)'
+          },
+          ja: 'お{部|へ}{屋|や}は どちらですか。'
         }
       ]
     }
@@ -177,7 +198,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
       ja: 'これは いくらですか。'
     },
     {
-      prompt: { en: 'Please show me for a moment.', vi: 'Cho tôi xem một chút.' },
+      prompt: { en: 'Could you show me that for a moment?', vi: 'Cho tôi xem một chút.' },
       ja: 'ちょっと みせて ください。'
     },
     {

@@ -202,7 +202,10 @@ export const n5Lesson2: Lesson = {
       word: 'お{土|み}{産|やげ}',
       partOfSpeech: 'noun',
 
-      meaning: { en: 'souvenir, gift', vi: 'quà (đặc sản)' }
+      meaning: {
+        en: 'souvenir, gift (from a trip, or for a visit)',
+        vi: 'quà (mua khi đi xa về, hoặc mang khi đến thăm nhà)'
+      }
     },
     {
       word: '{日|に}{本|ほん}{語|ご}',
@@ -355,7 +358,7 @@ export const n5Lesson2: Lesson = {
         {
           speakerId: 'maria',
           ja: 'これは {日|に}{本|ほん}{語|ご}の {本|ほん}です。',
-          meaning: { en: 'This is a Japanese book.', vi: 'Đây là sách tiếng Nhật.' }
+          meaning: { en: 'This is a Japanese-language book.', vi: 'Đây là sách tiếng Nhật.' }
         },
         {
           speakerId: 'alex',
@@ -488,7 +491,7 @@ export const n5Lesson2: Lesson = {
       flashcardSentences: [
         {
           ja: 'これは {日|に}{本|ほん}{語|ご}の {本|ほん}です。',
-          meaning: { en: 'This is a Japanese book.', vi: 'Đây là sách tiếng Nhật.' }
+          meaning: { en: 'This is a Japanese-language book.', vi: 'Đây là sách tiếng Nhật.' }
         }
       ],
       highlights: ['の'],
@@ -531,7 +534,10 @@ export const n5Lesson2: Lesson = {
         },
         {
           ja: 'それは {日|に}{本|ほん}{語|ご}の {雑|ざっ}{誌|し}です。',
-          meaning: { en: 'That is a Japanese magazine.', vi: 'Cái đó là tạp chí tiếng Nhật.' }
+          meaning: {
+            en: 'That is a Japanese-language magazine.',
+            vi: 'Cái đó là tạp chí tiếng Nhật.'
+          }
         },
         {
           ja: 'これは {日|に}{本|ほん}の {時|と}{計|けい}です。',
@@ -632,8 +638,8 @@ export const n5Lesson2: Lesson = {
             dialogueGroup: 'qa-2-4-1'
           },
           {
-            ja: 'それは {本|ほん}です。',
-            meaning: { en: 'It is a book.', vi: 'Đó là quyển sách.' },
+            ja: 'それは {手|て}{帳|ちょう}です。',
+            meaning: { en: 'It is a pocket notebook.', vi: 'Đó là sổ tay.' },
 
             dialogueGroup: 'qa-2-4-1'
           },
@@ -829,8 +835,8 @@ export const n5Lesson2: Lesson = {
       pattern: 'お～',
       flashcardSentences: [
         {
-          ja: 'これは お{酒|さけ}です。',
-          meaning: { en: 'This is sake.', vi: 'Đây là rượu sake.' }
+          ja: 'この チョコレートは お{土|み}{産|やげ}です。',
+          meaning: { en: 'This chocolate is a souvenir.', vi: 'Sô-cô-la này là quà.' }
         }
       ],
       highlights: ['お'],
@@ -840,7 +846,7 @@ export const n5Lesson2: Lesson = {
           answer: 'お',
           after: '{土|み}{産|やげ}です。',
           distractors: ['ご', 'の', 'も'],
-          meaning: { en: 'This is a souvenir.', vi: 'Đây là quà đặc sản.' }
+          meaning: { en: 'This is a souvenir.', vi: 'Đây là quà.' }
         },
         {
           before: '',
@@ -856,7 +862,7 @@ export const n5Lesson2: Lesson = {
           distractors: ['ご', 'の', 'も'],
           meaning: {
             en: "This is Mr. Yamada's souvenir.",
-            vi: 'Đây là quà đặc sản của anh Yamada.'
+            vi: 'Đây là quà của anh Yamada.'
           }
         }
       ],
@@ -958,7 +964,7 @@ export const n5Lesson2: Lesson = {
         {
           ja: 'この {本|ほん}ですか。これは {日|に}{本|ほん}{語|ご}の {辞|じ}{書|しょ}です。',
           meaning: {
-            en: 'This book? This is a Japanese dictionary.',
+            en: 'This book? This is a Japanese-language dictionary.',
             vi: 'Quyển sách này à? Đây là từ điển tiếng Nhật.'
           }
         },
@@ -983,7 +989,7 @@ export const n5Lesson2: Lesson = {
           choices: [
             {
               id: 'a',
-              label: { en: 'A Japanese dictionary', vi: 'Từ điển tiếng Nhật' },
+              label: { en: 'A Japanese-language dictionary', vi: 'Từ điển tiếng Nhật' },
               ja: '{日|に}{本|ほん}{語|ご}の {辞|じ}{書|しょ}'
             },
             {
@@ -1009,10 +1015,10 @@ export const n5Lesson2: Lesson = {
             { id: 'a', label: { en: "Yamada's", vi: 'Của anh Yamada' }, ja: 'やまださんのです' },
             {
               id: 'b',
-              label: { en: 'The speaker who owns it', vi: 'Của người trả lời' },
+              label: { en: 'The person who answers', vi: 'Của người trả lời' },
               ja: '{私|わたし}のです'
             },
-            { id: 'c', label: { en: 'Maria', vi: 'Của Maria' }, ja: 'マリアさんのです' },
+            { id: 'c', label: { en: "Maria's", vi: 'Của Maria' }, ja: 'マリアさんのです' },
             {
               id: 'd',
               label: { en: "The teacher's", vi: 'Của giáo viên' },

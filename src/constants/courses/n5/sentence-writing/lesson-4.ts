@@ -41,7 +41,7 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'I study every day.', vi: 'Tôi học hàng ngày.' },
-          ja: '{毎|まい}{日|にち} {勉|べん}{強|きょう}します。'
+          ja: '{私|わたし}は {毎|まい}{日|にち} {勉|べん}{強|きょう}します。'
         },
         {
           prompt: { en: 'I get up at 6 every morning.', vi: 'Mỗi sáng tôi dậy lúc 6 giờ.' },
@@ -73,8 +73,8 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Did you study last night? ...Yes, I did.',
-            vi: 'Tối qua anh có học bài không? ...Có, tôi đã học.'
+            en: 'Did you study last night? (last night: きのうの 晩) ...Yes, I did.',
+            vi: 'Tối qua anh có học bài không? (tối qua: きのうの 晩) ...Có, tôi đã học.'
           },
           ja: 'きのうの {晩|ばん} {勉|べん}{強|きょう}しましたか。……はい、{勉|べん}{強|きょう}しました。'
         },
@@ -106,7 +106,7 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
           ja: '6{時|じ}{半|はん}に {起|お}きます。'
         },
         {
-          prompt: { en: 'I work on Monday.', vi: 'Thứ hai tôi làm việc.' },
+          prompt: { en: 'I work on Monday. (use に)', vi: 'Thứ hai tôi làm việc. (dùng に)' },
           ja: '{月|げつ}{曜|よう}{日|び}に {働|はたら}きます。'
         },
         {
@@ -125,8 +125,8 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
           ja: '{映|えい}{画|が}は 2{時|じ}に {終|お}わります。'
         },
         {
-          prompt: { en: 'The exam is at 9 in the morning.', vi: 'Kỳ thi lúc 9 giờ sáng.' },
-          ja: '{試|し}{験|けん}は {朝|あさ} 9{時|じ}です。'
+          prompt: { en: 'The exam finishes at 9.', vi: 'Kỳ thi kết thúc lúc 9 giờ.' },
+          ja: '{試|し}{験|けん}は 9{時|じ}に {終|お}わります。'
         }
       ]
     },
@@ -169,8 +169,8 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'The bank is closed on Saturday and Sunday.',
-            vi: 'Ngân hàng nghỉ thứ bảy và chủ nhật.'
+            en: "The bank's days off are Saturday and Sunday.",
+            vi: 'Ngày nghỉ của ngân hàng là thứ bảy và chủ nhật.'
           },
           ja: '{銀|ぎん}{行|こう}の {休|やす}みは {土|ど}{曜|よう}{日|び}と {日|にち}{曜|よう}{日|び}です。'
         },
@@ -229,10 +229,10 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'The art museum is closed on Mondays, is it not?',
-            vi: 'Bảo tàng mỹ thuật nghỉ vào thứ Hai nhỉ.'
+            en: "The art museum's day off is Monday, isn't it?",
+            vi: 'Ngày nghỉ của bảo tàng mỹ thuật là thứ hai nhỉ.'
           },
-          ja: '{美|び}{術|じゅつ}{館|かん}は {月|げつ}{曜|よう}{日|び} {休|やす}みですね。'
+          ja: '{美|び}{術|じゅつ}{館|かん}の {休|やす}みは {月|げつ}{曜|よう}{日|び}ですね。'
         }
       ]
     }

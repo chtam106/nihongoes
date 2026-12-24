@@ -12,8 +12,8 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'I am going to the supermarket this afternoon.',
-            vi: 'Chiều nay tôi đi đến siêu thị.'
+            en: 'I am going to the supermarket in the afternoon.',
+            vi: 'Buổi chiều tôi đi siêu thị.'
           },
           ja: '{午|ご}{後|ご} スーパーへ {行|い}きます。'
         },
@@ -40,21 +40,24 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'I am not going anywhere today. I will rest at home.',
-            vi: 'Hôm nay tôi không đi đâu cả. Ở nhà nghỉ ngơi.'
+            en: 'I am not going anywhere today. (use 今日は, どこも) I will rest.',
+            vi: 'Hôm nay tôi không đi đâu cả. (dùng 今日は, どこも) Tôi nghỉ.'
           },
-          ja: '{今日|きょう}は どこも {行|い}きません。うちで {休|やす}みます。'
+          ja: '{今日|きょう}は どこも {行|い}きません。{休|やす}みます。'
         },
         {
-          prompt: { en: 'I did not go anywhere on Sunday.', vi: 'Chủ nhật tôi không đi đâu cả.' },
+          prompt: {
+            en: 'I did not go anywhere on Sunday. (use どこへも)',
+            vi: 'Chủ nhật tôi đã không đi đâu cả. (dùng どこへも)'
+          },
           ja: '{日|にち}{曜|よう}{日|び} どこへも {行|い}きませんでした。'
         },
         {
           prompt: {
-            en: 'I did not go anywhere during the winter break.',
-            vi: 'Kỳ nghỉ đông tôi không đi đâu cả.'
+            en: 'I did not go anywhere last week. (use どこへも)',
+            vi: 'Tuần trước tôi đã không đi đâu cả. (dùng どこへも)'
           },
-          ja: '{冬|ふゆ}{休|やす}みは どこへも {行|い}きませんでした。'
+          ja: '{先|せん}{週|しゅう} どこへも {行|い}きませんでした。'
         },
         {
           prompt: { en: 'No one came yesterday.', vi: 'Hôm qua không ai đến cả.' },
@@ -62,10 +65,10 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Did you go anywhere on Sunday? ...No, I did not go anywhere.',
-            vi: 'Chủ nhật anh có đi đâu không? ...Không, tôi không đi đâu cả.'
+            en: 'Where did you go on Sunday? ...I did not go anywhere. (use どこも)',
+            vi: 'Chủ nhật anh đã đi đâu? ...Tôi đã không đi đâu cả. (dùng どこも)'
           },
-          ja: '{日|にち}{曜|よう}{日|び} どこか {行|い}きましたか。……いいえ、どこも {行|い}きませんでした。'
+          ja: '{日|にち}{曜|よう}{日|び} どこへ {行|い}きましたか。……どこも {行|い}きませんでした。'
         }
       ]
     },
@@ -89,17 +92,20 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Yesterday I came to school by bus.',
-            vi: 'Hôm qua tôi đến trường bằng xe buýt.'
+            en: 'Yesterday I went to school by bus.',
+            vi: 'Hôm qua tôi đã đi học bằng xe buýt.'
           },
-          ja: 'きのう バスで {学|がっ}{校|こう}へ {来|き}ました。'
+          ja: 'きのう バスで {学|がっ}{校|こう}へ {行|い}きました。'
         },
         {
-          prompt: { en: 'I went home by taxi at night.', vi: 'Buổi tối tôi về nhà bằng taxi.' },
-          ja: '{夜|よる} タクシーで うちへ {帰|かえ}りました。'
+          prompt: {
+            en: 'I go home by taxi every evening.',
+            vi: 'Tối nào tôi cũng về nhà bằng tắc-xi.'
+          },
+          ja: '{毎|まい}{晩|ばん} タクシーで うちへ {帰|かえ}ります。'
         },
         {
-          prompt: { en: 'I walked home from the station.', vi: 'Tôi đi bộ từ ga về nhà.' },
+          prompt: { en: 'I walked home from the station.', vi: 'Tôi đã đi bộ từ ga về nhà.' },
           ja: '{駅|えき}から {歩|ある}いて {帰|かえ}りました。'
         }
       ]
@@ -117,23 +123,23 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'I went to Kyoto with my boyfriend on Sunday.',
-            vi: 'Chủ nhật tôi đi đến Kyoto với bạn trai.'
+            vi: 'Chủ nhật tôi đã đi đến Kyoto với bạn trai.'
           },
           ja: '{日|にち}{曜|よう}{日|び} {彼|かれ}と {京|きょう}{都|と}へ {行|い}きました。'
         },
         {
           prompt: {
             en: 'Did you come alone? ...No, I came with my family.',
-            vi: 'Anh đến một mình à? ...Không, tôi đến cùng gia đình.'
+            vi: 'Anh đã đến một mình à? ...Không, tôi đã đến cùng gia đình.'
           },
           ja: '{一|ひと}{人|り}で {来|き}ましたか。……いいえ、{家|か}{族|ぞく}と {来|き}ました。'
         },
         {
           prompt: {
-            en: 'I am going back to my home country with my family for the summer holidays.',
-            vi: 'Kỳ nghỉ hè tôi về nước cùng gia đình.'
+            en: 'I am going back to my home country with my family next month.',
+            vi: 'Tháng sau tôi về nước cùng gia đình.'
           },
-          ja: '{夏|なつ}{休|やす}みに {家|か}{族|ぞく}と {国|くに}へ {帰|かえ}ります。'
+          ja: '{来|らい}{月|げつ} {家|か}{族|ぞく}と {国|くに}へ {帰|かえ}ります。'
         },
         {
           prompt: {
@@ -156,29 +162,29 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'When did you come to Japan? ...I came last April.',
-            vi: 'Anh sang Nhật khi nào? ...Tháng 4 năm ngoái.'
+            en: 'When did you come to Japan? ...I came in April last year.',
+            vi: 'Anh đã đến Nhật khi nào? ...Tôi đã đến vào tháng 4 năm ngoái.'
           },
           ja: 'いつ {日|に}{本|ほん}へ {来|き}ましたか。……{去|きょ}{年|ねん}の 4{月|がつ}に {来|き}ました。'
         },
         {
           prompt: {
-            en: 'When are you going back to your country? ...On the 15th of next month.',
-            vi: 'Khi nào anh về nước? ...Ngày 15 tháng sau.'
+            en: 'When are you going back to your country? ...I am going back on the 15th of next month.',
+            vi: 'Khi nào anh về nước? ...Tôi về vào ngày 15 tháng sau.'
           },
           ja: 'いつ {国|くに}へ {帰|かえ}りますか。……{来|らい}{月|げつ}の 15{日|にち}に {帰|かえ}ります。'
         },
         {
           prompt: {
-            en: 'When is the test? ...Next Friday.',
-            vi: 'Bài kiểm tra là khi nào? ...Thứ Sáu tuần sau.'
+            en: 'When is the exam? ...Next Friday.',
+            vi: 'Kỳ thi là khi nào? ...Thứ sáu tuần sau.'
           },
-          ja: 'テストは いつですか。……{来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び}です。'
+          ja: '{試|し}{験|けん}は いつですか。……{来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び}です。'
         },
         {
           prompt: {
-            en: 'When did you go to Kyoto? ...Last month.',
-            vi: 'Anh đi đến Kyoto khi nào? ...Tháng trước.'
+            en: 'When did you go to Kyoto? ...I went last month.',
+            vi: 'Anh đã đi đến Kyoto khi nào? ...Tôi đã đi tháng trước.'
           },
           ja: 'いつ {京|きょう}{都|と}へ {行|い}きましたか。……{先|せん}{月|げつ} {行|い}きました。'
         }
@@ -224,29 +230,29 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'It is already five, is it not? ...Yes, it is. Well then, I will go home.',
-            vi: '5 giờ rồi nhỉ. ...Ừ nhỉ. Vậy tôi về đây.'
+            en: "It is 5 o'clock now, isn't it? ...Yes, it is. Well then, I will go home.",
+            vi: 'Bây giờ là 5 giờ nhỉ. ...Ừ nhỉ. Thế thì tôi về đây.'
           },
-          ja: 'もう 5{時|じ}ですね。……そうですね。じゃ、{帰|かえ}ります。'
+          ja: '{今|いま} 5{時|じ}ですね。……そうですね。じゃ、{帰|かえ}ります。'
         },
         {
           prompt: {
             en: 'This train goes to Kyoto, does it not? ...Yes, it does.',
-            vi: 'Tàu này đi đến Kyoto nhỉ. ...Đúng rồi.'
+            vi: 'Tàu này đi đến Kyoto nhỉ. ...Ừ nhỉ.'
           },
           ja: 'この {電|でん}{車|しゃ}は {京|きょう}{都|と}へ {行|い}きますね。……そうですね。'
         },
         {
           prompt: {
-            en: 'Banks are closed on Sundays, are they not? ...Yes, they are.',
-            vi: 'Chủ nhật ngân hàng nghỉ nhỉ. ...Đúng vậy.'
+            en: "The bank's day off is Sunday, isn't it? ...Yes, it is.",
+            vi: 'Ngày nghỉ của ngân hàng là chủ nhật nhỉ. ...Ừ nhỉ.'
           },
-          ja: '{日|にち}{曜|よう}{日|び}は {銀|ぎん}{行|こう}が {休|やす}みですね。……そうですね。'
+          ja: '{銀|ぎん}{行|こう}の {休|やす}みは {日|にち}{曜|よう}{日|び}ですね。……そうですね。'
         },
         {
           prompt: {
             en: 'That is Mr. Tanaka, is it not? ...Yes, it is.',
-            vi: 'Người kia là anh Tanaka nhỉ. ...Đúng rồi.'
+            vi: 'Người kia là anh Tanaka nhỉ. ...Ừ nhỉ.'
           },
           ja: 'あの {人|ひと}は {田|た}{中|なか}さんですね。……そうですね。'
         }
@@ -263,8 +269,8 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
     },
     {
       prompt: {
-        en: 'Thank you very much. (often with どうも)',
-        vi: 'Xin cảm ơn anh/chị rất nhiều. (thường kèm どうも)'
+        en: 'Thank you very much. (for something already done, without どうも)',
+        vi: 'Xin cảm ơn anh/chị rất nhiều. (khi việc đã xong, không viết どうも)'
       },
       ja: 'ありがとうございました。'
     },

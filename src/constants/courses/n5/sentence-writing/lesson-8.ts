@@ -19,7 +19,7 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { en: 'Ms. Yamada is kind.', vi: 'Cô Yamada tốt bụng.' },
-          ja: 'やまださんは {親|しん}{切|せつ}です。'
+          ja: '{山|やま}{田|だ}さんは {親|しん}{切|せつ}です。'
         },
         {
           prompt: { en: 'Yuki is energetic.', vi: 'Bé Yuki khỏe khoắn.' },
@@ -27,7 +27,7 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { en: 'Today I am free.', vi: 'Hôm nay tôi rảnh.' },
-          ja: 'きょうは {暇|ひま}です。'
+          ja: '{今日|きょう}は {暇|ひま}です。'
         },
         {
           prompt: { en: 'This water is cold (to the touch).', vi: 'Nước này lạnh.' },
@@ -58,19 +58,25 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
       pattern: 'い-adj N / な-adj[な] N',
       items: [
         {
-          prompt: { en: 'Kyoto is a beautiful town.', vi: 'Kyoto là một thành phố đẹp.' },
+          prompt: {
+            en: 'Kyoto is a beautiful town. (use きれい)',
+            vi: 'Kyoto là một thành phố đẹp. (dùng きれい)'
+          },
           ja: '{京|きょう}{都|と}は きれいな {町|まち}です。'
         },
         {
-          prompt: { en: 'That is a lovely bag.', vi: 'Đó là cái túi đẹp.' },
+          prompt: {
+            en: 'That is a lovely bag. (use すてき)',
+            vi: 'Đó là cái túi đẹp. (dùng すてき)'
+          },
           ja: 'それは すてきな かばんです。'
         },
         {
-          prompt: { en: 'That is a big mountain.', vi: 'Đó là ngọn núi lớn.' },
+          prompt: { en: 'That (over there) is a big mountain.', vi: 'Kia là ngọn núi lớn.' },
           ja: 'あれは {大|おお}きい {山|やま}です。'
         },
         {
-          prompt: { en: 'This is a small town.', vi: 'Đây là thị trấn nhỏ.' },
+          prompt: { en: 'This place is a small town.', vi: 'Chỗ này là một thị trấn nhỏ.' },
           ja: 'ここは {小|ちい}さい {町|まち}です。'
         },
         {
@@ -88,17 +94,14 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'The food is delicious, but expensive.',
-            vi: 'Đồ ăn ngon nhưng đắt.'
+            en: "This restaurant's food is delicious, but expensive.",
+            vi: 'Đồ ăn của quán này ngon nhưng đắt.'
           },
-          ja: '{食|た}べ{物|もの}は おいしいですが、{高|たか}いです。'
+          ja: 'この {店|みせ}の {食|た}べ{物|もの}は おいしいですが、{高|たか}いです。'
         },
         {
-          prompt: {
-            en: 'The dorm is old, but convenient.',
-            vi: 'Kí túc xá cũ nhưng tiện lợi.'
-          },
-          ja: '{寮|りょう}は {古|ふる}いですが、{便|べん}{利|り}です。'
+          prompt: { en: 'This camera is old, but good.', vi: 'Cái máy ảnh này cũ nhưng tốt.' },
+          ja: 'この カメラは {古|ふる}いですが、いいです。'
         },
         {
           prompt: {
@@ -109,10 +112,10 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'The bag is new, but it is not large.',
-            vi: 'Cái túi mới nhưng không to.'
+            en: 'This bag is new, but it is not large.',
+            vi: 'Cái túi này mới nhưng không to.'
           },
-          ja: 'かばんは {新|あたら}しいですが、{大|おお}きくないです。'
+          ja: 'この かばんは {新|あたら}しいですが、{大|おお}きくないです。'
         },
         {
           prompt: {
@@ -128,7 +131,7 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { en: 'Today is very hot.', vi: 'Hôm nay rất nóng.' },
-          ja: 'きょうは とても {暑|あつ}いです。'
+          ja: '{今日|きょう}は とても {暑|あつ}いです。'
         },
         {
           prompt: { en: 'Winters in Hokkaido are very cold.', vi: 'Mùa đông ở Hokkaido rất lạnh.' },
@@ -158,24 +161,24 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'How do you find Japanese food? ...It is very good.',
-            vi: 'Đồ ăn Nhật thấy thế nào? ...Rất ngon.'
+            vi: 'Đồ ăn Nhật thế nào? ...Rất ngon.'
           },
           ja: '{日|に}{本|ほん}の {食|た}べ{物|もの}は どうですか。……とても おいしいです。'
         },
         {
-          prompt: { en: 'How is the restaurant?', vi: 'Nhà hàng thế nào?' },
-          ja: 'レストランは どうですか。'
+          prompt: { en: 'How is that restaurant over there?', vi: 'Nhà hàng kia thế nào?' },
+          ja: 'あの レストランは どうですか。'
         },
         {
           prompt: {
-            en: 'How is work? ...Busy, but fun.',
-            vi: 'Công việc thế nào? ...Bận nhưng vui.'
+            en: 'How is your work? (use お仕事) ...Busy, but fun.',
+            vi: 'Công việc của anh thế nào? (dùng お仕事) ...Bận nhưng vui.'
           },
           ja: 'お{仕|し}{事|ごと}は どうですか。……{忙|いそが}しいですが、{楽|たの}しいです。'
         },
         {
-          prompt: { en: 'How is the dorm?', vi: 'Kí túc xá thế nào?' },
-          ja: '{寮|りょう}は どうですか。'
+          prompt: { en: 'How is the new room?', vi: 'Phòng mới thế nào?' },
+          ja: '{新|あたら}しい {部|へ}{屋|や}は どうですか。'
         }
       ]
     },
@@ -190,11 +193,14 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
           ja: '{奈|な}{良|ら}は どんな {町|まち}ですか。……{古|ふる}い {町|まち}です。'
         },
         {
-          prompt: { en: 'What kind of mountain is that?', vi: 'Ngọn núi kia như thế nào?' },
+          prompt: {
+            en: 'What kind of mountain is that?',
+            vi: 'Ngọn núi kia là ngọn núi như thế nào?'
+          },
           ja: 'あの {山|やま}は どんな {山|やま}ですか。'
         },
         {
-          prompt: { en: 'What kind of food is this?', vi: 'Đồ ăn này như thế nào?' },
+          prompt: { en: 'What kind of food is this?', vi: 'Đây là món ăn như thế nào?' },
           ja: 'これは どんな {食|た}べ{物|もの}ですか。'
         },
         {
@@ -231,15 +237,15 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
       ja: 'もう {一|いっ}{杯|ぱい} いかがですか。'
     },
     {
-      prompt: { en: 'No thank you, I am fine.', vi: 'Không, đủ rồi ạ.' },
+      prompt: {
+        en: 'That is enough, thank you. (declining more)',
+        vi: 'Đủ rồi ạ. (từ chối khi được mời thêm)'
+      },
       ja: 'けっこうです。'
     },
     {
-      prompt: {
-        en: "It is already 9 o'clock, is it not?",
-        vi: 'Đã 9 giờ rồi nhỉ.'
-      },
-      ja: 'もう 9{時|じ}ですね。'
+      prompt: { en: "It is already 10 o'clock, is it not?", vi: 'Đã 10 giờ rồi nhỉ.' },
+      ja: 'もう 10{時|じ}ですね。'
     },
     {
       prompt: { en: 'I must be going now.', vi: 'Cũng đến lúc tôi phải xin phép về rồi ạ.' },
@@ -247,8 +253,8 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
     },
     {
       prompt: {
-        en: 'Not at all. / You are welcome. (reply to thanks)',
-        vi: 'Không có gì. / Không sao cả.'
+        en: 'Not at all. / You are welcome. (reply to thanks, one word only)',
+        vi: 'Không có gì. / Không sao cả. (đáp lời cảm ơn, chỉ một từ)'
       },
       ja: 'いいえ。'
     },

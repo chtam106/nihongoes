@@ -175,11 +175,6 @@ export const n5Lesson23: Lesson = {
       }
     },
     {
-      word: '{熱|あつ}い',
-      partOfSpeech: 'adjective',
-      meaning: { en: 'hot (to the touch)', vi: 'nóng (khi chạm vào, như nước, máy móc)' }
-    },
-    {
       word: '{寂|さび}しい',
       partOfSpeech: 'adjective',
       meaning: { en: 'lonely', vi: 'buồn, cô đơn' }

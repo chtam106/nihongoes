@@ -18,8 +18,8 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
           ja: 'きのう {京|きょう}{都|と}で {写|しゃ}{真|しん}を {撮|と}りました。'
         },
         {
-          prompt: { en: 'My father does not smoke.', vi: 'Bố tôi không hút thuốc.' },
-          ja: '{父|ちち}は たばこを {吸|す}いません。'
+          prompt: { en: 'I do not smoke. (use 私は)', vi: 'Tôi không hút thuốc. (dùng 私は)' },
+          ja: '{私|わたし}は たばこを {吸|す}いません。'
         },
         {
           prompt: { en: 'I drink beer, and then I eat.', vi: 'Tôi uống bia, rồi sau đó ăn cơm.' },
@@ -39,15 +39,18 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
       pattern: 'N を します',
       items: [
         {
-          prompt: { en: 'I play soccer every Saturday.', vi: 'Thứ Bảy hằng tuần tôi đá bóng.' },
-          ja: '{毎|まい}{週|しゅう} {土|ど}{曜|よう}{日|び}に サッカーを します。'
+          prompt: {
+            en: 'I play soccer on Saturday. (without に)',
+            vi: 'Thứ bảy tôi chơi bóng đá. (không dùng に)'
+          },
+          ja: '{土|ど}{曜|よう}{日|び} サッカーを します。'
         },
         {
           prompt: {
-            en: 'I play tennis in the park in the morning.',
-            vi: 'Buổi sáng tôi chơi quần vợt ở công viên.'
+            en: 'I play tennis at school in the morning.',
+            vi: 'Buổi sáng tôi chơi quần vợt ở trường.'
           },
-          ja: '{朝|あさ} {公|こう}{園|えん}で テニスを します。'
+          ja: '{朝|あさ} {学|がっ}{校|こう}で テニスを します。'
         },
         {
           prompt: { en: 'I will do my homework this evening.', vi: 'Tối nay tôi làm bài tập.' },
@@ -60,9 +63,9 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'I went cherry-blossom viewing with friends on Sunday.',
-            vi: 'Chủ nhật tôi đi ngắm hoa anh đào với bạn bè.'
+            vi: 'Chủ nhật tôi đã đi ngắm hoa anh đào với bạn bè.'
           },
-          ja: '{日|にち}{曜|よう}{日|び}に {友|とも}{達|だち}と お{花|はな}{見|み}を しました。'
+          ja: '{日|にち}{曜|よう}{日|び} {友|とも}{達|だち}と お{花|はな}{見|み}を しました。'
         }
       ]
     },
@@ -75,8 +78,8 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
           ja: '{月|げつ}{曜|よう}{日|び} {何|なに}を しますか。'
         },
         {
-          prompt: { en: 'What did you do yesterday?', vi: 'Hôm qua bạn đã làm gì?' },
-          ja: 'きのう {何|なに}を しましたか。'
+          prompt: { en: 'What did you do on Saturday?', vi: 'Thứ bảy bạn đã làm gì?' },
+          ja: '{土|ど}{曜|よう}{日|び} {何|なに}を しましたか。'
         },
         {
           prompt: {
@@ -107,7 +110,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { en: 'What kind of book is it?', vi: 'Đó là sách gì?' },
-          ja: '{何|なん}の {本|ほん}ですか。'
+          ja: 'それは {何|なん}の {本|ほん}ですか。'
         },
         {
           prompt: { en: 'How do you go to Tokyo?', vi: 'Bạn đi đến Tokyo bằng gì?' },
@@ -143,7 +146,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
           ja: 'うちで ビデオを {見|み}ます。'
         },
         {
-          prompt: { en: 'I eat breakfast at the shop.', vi: 'Tôi ăn sáng ở cửa hàng.' },
+          prompt: { en: 'I eat breakfast at the cafe.', vi: 'Tôi ăn sáng ở quán.' },
           ja: '{店|みせ}で {朝|あさ}ごはんを {食|た}べます。'
         },
         {
@@ -163,18 +166,24 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
           ja: 'いっしょに {京|きょう}{都|と}へ {行|い}きませんか。'
         },
         {
-          prompt: { en: 'Would you like to have lunch together?', vi: 'Cùng ăn cơm trưa nhé?' },
+          prompt: {
+            en: 'Would you like to have lunch together?',
+            vi: 'Cùng ăn cơm trưa với tôi không?'
+          },
           ja: 'いっしょに {昼|ひる}ごはんを {食|た}べませんか。'
         },
         {
           prompt: {
             en: 'Would you like to go cherry-blossom viewing together?',
-            vi: 'Cùng đi ngắm hoa anh đào nhé?'
+            vi: 'Cùng đi ngắm hoa anh đào với tôi không?'
           },
           ja: 'いっしょに お{花|はな}{見|み}を しませんか。'
         },
         {
-          prompt: { en: 'Shall we play tennis together?', vi: 'Cùng chơi quần vợt nhé?' },
+          prompt: {
+            en: 'Would you like to play tennis together?',
+            vi: 'Cùng chơi quần vợt với tôi không?'
+          },
           ja: 'いっしょに テニスを しませんか。'
         },
         {
@@ -203,15 +212,15 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Shall we play tennis together? ...Yes, let us.',
-            vi: 'Cùng chơi quần vợt không? ...Ừ, chơi đi.'
+            en: 'Would you like to watch a video together? ...Yes, let us.',
+            vi: 'Cùng xem video với tôi không? ...Vâng, xem nhé.'
           },
-          ja: 'いっしょに テニスを しませんか。……ええ、しましょう。'
+          ja: 'いっしょに ビデオを {見|み}ませんか。……ええ、{見|み}ましょう。'
         },
         {
           prompt: {
-            en: 'Well then, let us meet again tomorrow.',
-            vi: 'Vậy hẹn gặp lại ngày mai nhé.'
+            en: 'Well then, let us meet again tomorrow. (use ましょう)',
+            vi: 'Thế thì ngày mai lại gặp nhau nhé. (dùng ましょう)'
           },
           ja: 'じゃ、また あした {会|あ}いましょう。'
         }
@@ -223,23 +232,23 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'I went to Kyoto on Sunday. ...Kyoto? How nice.',
-            vi: 'Chủ nhật tôi đã đi đến Kyoto. ...Kyoto à? Thích nhỉ.'
+            vi: 'Chủ nhật tôi đã đi đến Kyoto. ...Kyoto à? Hay quá nhỉ.'
           },
           ja: '{日|にち}{曜|よう}{日|び} {京|きょう}{都|と}へ {行|い}きました。……{京|きょう}{都|と}ですか。いいですね。'
         },
         {
           prompt: {
             en: 'We are going cherry-blossom viewing tomorrow. ...Cherry-blossom viewing? How nice.',
-            vi: 'Mai chúng tôi đi ngắm hoa. ...Ngắm hoa à? Thích nhỉ.'
+            vi: 'Ngày mai chúng tôi đi ngắm hoa anh đào. ...Ngắm hoa anh đào à? Hay quá nhỉ.'
           },
           ja: 'あした お{花|はな}{見|み}を します。……お{花|はな}{見|み}ですか。いいですね。'
         },
         {
           prompt: {
-            en: 'I am meeting a friend in Osaka this weekend. ...In Osaka?',
-            vi: 'Cuối tuần tôi gặp một người bạn ở Osaka. ...Ở Osaka à?'
+            en: 'I am meeting a friend in Osaka on Sunday. ...In Osaka?',
+            vi: 'Chủ nhật tôi gặp một người bạn ở Osaka. ...Ở Osaka à?'
           },
-          ja: '{週|しゅう}{末|まつ} {大|おお}{阪|さか}で {友|とも}{達|だち}に {会|あ}います。……{大|おお}{阪|さか}ですか。'
+          ja: '{日|にち}{曜|よう}{日|び} {大|おお}{阪|さか}で {友|とも}{達|だち}に {会|あ}います。……{大|おお}{阪|さか}ですか。'
         },
         {
           prompt: {

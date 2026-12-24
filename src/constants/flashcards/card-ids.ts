@@ -17,6 +17,11 @@ export function isPositionCardId(id: string): boolean {
  * a published word is respelled (かばん -> 鞄) or moves to another lesson.
  */
 export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
+  'n4:30:それで私も揃えなきゃ。': 'n4:30:私も準備しておかないと。',
+  'grammar:n4:30:休みの日は掃除とか洗濯とかします。':
+    'grammar:n4:30:休みの日は掃除とか洗濯とかをします。',
+  'grammar:n5:2:これはお酒です。': 'grammar:n5:2:このチョコレートはお土産です。',
+  'n5:23:熱い': 'n5:8:熱い',
   'n5:3:じゃ。': 'n5:3:じゃ',
   'n5:17:持っていきます': 'n5:17:持って行きます',
   'n5:25:いくら～でも': 'n5:25:いくら～ても',
@@ -33,9 +38,27 @@ export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
   'grammar:n5:5:きょうは寒いですね。……そうですね。':
     'grammar:n5:5:あしたは休みですね。……そうですね。',
   'grammar:n5:6:週末テニスをします。': 'grammar:n5:6:日曜日テニスをします。',
+  'grammar:n5:4:きのう勉強しましたか。': 'grammar:n5:4:きのう働きましたか。',
+  'grammar:n5:4:いいえ、勉強しませんでした。': 'grammar:n5:4:いいえ、働きませんでした。',
+  'grammar:n5:4:銀行は9時から3時までです。': 'grammar:n5:4:郵便局は9時から5時までです。',
+  'grammar:n5:5:京都へ行きます。': 'grammar:n5:5:スーパーへ行きます。',
+  'grammar:n5:5:あしたどこへ行きますか。': 'grammar:n5:5:日曜日どこへ行きますか。',
+  'grammar:n5:5:電車で行きます。': 'grammar:n5:5:飛行機で行きます。',
+  'grammar:n5:6:サッカーをします。': 'grammar:n5:6:ビデオを見ます。',
+  'grammar:n5:6:いっしょに昼ごはんを食べませんか。': 'grammar:n5:6:いっしょにお茶を飲みませんか。',
+  'grammar:n5:6:これはどこで買いましたか。': 'grammar:n5:6:このかばんをどこで買いましたか。',
   'grammar:n5:6:週末何をしますか。': 'grammar:n5:6:日曜日何をしますか。',
   'grammar:n5:8:この部屋は広いですが、暗いです。':
     'grammar:n5:8:この部屋は小さいですが、きれいです。',
+  'grammar:n5:7:もう昼ごはんを食べました。': 'grammar:n5:7:もう宿題をしました。',
+  'grammar:n5:7:もう荷物を送りましたか。': 'grammar:n5:7:もう手紙を書きましたか。',
+  'grammar:n5:7:はい、もう送りました。': 'grammar:n5:7:はい、もう書きました。',
+  'grammar:n5:7:コーヒーはいかがですか。': 'grammar:n5:7:この時計、すてきですね。',
+  'grammar:n5:8:きょうは寒くないです。': 'grammar:n5:8:今日は寒くないです。',
+  'grammar:n5:8:富士山は高いです。': 'grammar:n5:8:このかばんは高いです。',
+  'grammar:n5:8:新しい仕事はどうですか。': 'grammar:n5:8:新しいかばんはどうですか。',
+  'grammar:n5:8:とても楽しいです。': 'grammar:n5:8:とても便利です。',
+  'grammar:n5:9:私は車があります。': 'grammar:n5:9:私は日本語の辞書があります。',
   'grammar:n5:13:ご住所はどちらですか。': 'grammar:n5:13:ご家族は何人ですか。',
   'grammar:n5:15:ここでタバコを吸ってもいいですか。':
     'grammar:n5:15:ここでたばこを吸ってもいいですか。',

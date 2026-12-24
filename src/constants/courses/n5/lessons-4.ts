@@ -274,6 +274,14 @@ export const n5Lesson4: Lesson = {
       partOfSpeech: 'particle',
       meaningPartOfSpeech: { en: 'conjunction', vi: 'conjunction' },
       meaning: { en: '~ and ~ (links nouns)', vi: '~ và ~ (nối danh từ)' }
+    },
+    {
+      word: 'そちら',
+      partOfSpeech: 'pronoun',
+      meaning: {
+        en: 'your side, your place (polite, often on the phone)',
+        vi: 'phía anh/chị, bên đó (lịch sự, hay dùng khi gọi điện)'
+      }
     }
   ],
   phrases: [
@@ -297,18 +305,18 @@ export const n5Lesson4: Lesson = {
       lines: [
         {
           speakerId: 'alex',
-          ja: 'すみません。「あすか」の {電|でん}{話|わ}{番|ばん}{号|ごう}は {何|なん}{番|ばん}ですか。',
+          ja: 'すみません。さくら{図|と}{書|しょ}{館|かん}の {電|でん}{話|わ}{番|ばん}{号|ごう}は {何|なん}{番|ばん}ですか。',
           meaning: {
-            en: 'Excuse me. What is the phone number for "Asuka"?',
-            vi: 'Xin lỗi. Số điện thoại của "Asuka" là số mấy?'
+            en: 'Excuse me. What is the phone number of Sakura Library?',
+            vi: 'Xin lỗi. Số điện thoại của thư viện Sakura là số mấy?'
           }
         },
         {
           speakerId: 'yamada',
-          ja: '「あすか」ですか。5275 の 2725です。',
+          ja: 'さくら{図|と}{書|しょ}{館|かん}ですか。3861の 4927です。',
           meaning: {
-            en: '"Asuka"? It is 5275-2725.',
-            vi: '"Asuka" à. Số 5275-2725.'
+            en: 'Sakura Library? It is 3861-4927.',
+            vi: 'Thư viện Sakura à. Số 3861-4927.'
           }
         },
         {
@@ -319,17 +327,17 @@ export const n5Lesson4: Lesson = {
       ]
     },
     {
-      id: 'conv-lesson4-shop-hours',
-      title: { en: 'Calling the restaurant', vi: 'Gọi điện cho nhà hàng' },
+      id: 'conv-lesson4-library-hours',
+      title: { en: 'Calling the library', vi: 'Gọi điện cho thư viện' },
       speakers: [
-        { id: 'clerk', name: '店員', gender: 'female' },
+        { id: 'staff', name: 'うけつけ', gender: 'female' },
         { id: 'alex', name: 'アレックス', gender: 'male' }
       ],
       lines: [
         {
-          speakerId: 'clerk',
-          ja: 'はい、「あすか」です。',
-          meaning: { en: 'Hello, this is "Asuka".', vi: 'Dạ, đây là "Asuka".' }
+          speakerId: 'staff',
+          ja: 'はい、さくら{図|と}{書|しょ}{館|かん}です。',
+          meaning: { en: 'Hello, this is Sakura Library.', vi: 'Dạ, đây là thư viện Sakura.' }
         },
         {
           speakerId: 'alex',
@@ -340,9 +348,9 @@ export const n5Lesson4: Lesson = {
           }
         },
         {
-          speakerId: 'clerk',
-          ja: '10{時|じ}までです。',
-          meaning: { en: 'Until 10.', vi: 'Đến 10 giờ.' }
+          speakerId: 'staff',
+          ja: '{午|ご}{後|ご} 7{時|じ}までです。',
+          meaning: { en: 'Until 7 p.m.', vi: 'Đến 7 giờ tối.' }
         },
         {
           speakerId: 'alex',
@@ -350,14 +358,14 @@ export const n5Lesson4: Lesson = {
           meaning: { en: 'What day is your day off?', vi: 'Ngày nghỉ là thứ mấy?' }
         },
         {
-          speakerId: 'clerk',
-          ja: '{日|にち}{曜|よう}{日|び}です。',
-          meaning: { en: 'Sunday.', vi: 'Chủ nhật.' }
+          speakerId: 'staff',
+          ja: '{月|げつ}{曜|よう}{日|び}です。',
+          meaning: { en: 'Monday.', vi: 'Thứ hai.' }
         },
         {
           speakerId: 'alex',
-          ja: 'そうですか。どうも。',
-          meaning: { en: 'I see. Thanks.', vi: 'Thế à. Cảm ơn.' }
+          ja: 'そうですか。ありがとう ございます。',
+          meaning: { en: 'I see. Thank you.', vi: 'Thế à. Cảm ơn chị.' }
         }
       ]
     }
@@ -402,8 +410,8 @@ export const n5Lesson4: Lesson = {
       ],
       title: { en: 'Telling the time', vi: 'Nói giờ' },
       explanation: {
-        en: 'Add {時|じ} (hours) and {分|ふん} (minutes) after numbers. {分|ふん} is read ふん after 2, 5, 7, 9 and ぷん after 1, 3, 4, 6, 8, 10 (1{分|ぷん} いっぷん, 6{分|ぷん} ろっぷん, 8{分|ぷん} はっぷん, 10{分|ぷん} じゅっぷん). Three hours have a special reading: 4{時|じ} よじ, 7{時|じ} しちじ, 9{時|じ} くじ. {午|ご}{前|ぜん} and {午|ご}{後|ご} go before the hour: {午|ご}{後|ご} 3{時|じ}. {午|ご}{後|ご} runs from noon to midnight, so it includes the evening ({晩|ばん}): 8 in the evening is {午|ご}{後|ご} 8{時|じ}.',
-        vi: 'Thêm {時|じ} (giờ) và {分|ふん} (phút) sau số. {分|ふん} đọc ふん sau 2, 5, 7, 9 và ぷん sau 1, 3, 4, 6, 8, 10 (1{分|ぷん} いっぷん, 6{分|ぷん} ろっぷん, 8{分|ぷん} はっぷん, 10{分|ぷん} じゅっぷん). Có ba mốc giờ đọc đặc biệt: 4{時|じ} よじ, 7{時|じ} しちじ, 9{時|じ} くじ. {午|ご}{前|ぜん} và {午|ご}{後|ご} đứng trước giờ: {午|ご}{後|ご} 3{時|じ}. {午|ご}{後|ご} tính từ 12 giờ trưa đến nửa đêm nên gồm cả buổi tối ({晩|ばん}): 8 giờ tối là {午|ご}{後|ご} 8{時|じ}.'
+        en: 'Add {時|じ} (hours) and {分|ふん} (minutes) after numbers. {分|ふん} is read ふん after 2, 5, 7, 9 and ぷん after 1, 3, 4, 6, 8, 10 (1{分|ぷん} いっぷん, 6{分|ぷん} ろっぷん, 8{分|ぷん} はっぷん, 10{分|ぷん} じゅっぷん, also read じっぷん). Three hours have a special reading: 4{時|じ} よじ, 7{時|じ} しちじ, 9{時|じ} くじ. {午|ご}{前|ぜん} and {午|ご}{後|ご} go before the hour: {午|ご}{後|ご} 3{時|じ}. {午|ご}{後|ご} runs from noon to midnight, so it includes the evening ({晩|ばん}): 8 in the evening is {午|ご}{後|ご} 8{時|じ}.',
+        vi: 'Thêm {時|じ} (giờ) và {分|ふん} (phút) sau số. {分|ふん} đọc ふん sau 2, 5, 7, 9 và ぷん sau 1, 3, 4, 6, 8, 10 (1{分|ぷん} いっぷん, 6{分|ぷん} ろっぷん, 8{分|ぷん} はっぷん, 10{分|ぷん} じゅっぷん, cũng đọc じっぷん). Có ba mốc giờ đọc đặc biệt: 4{時|じ} よじ, 7{時|じ} しちじ, 9{時|じ} くじ. {午|ご}{前|ぜん} và {午|ご}{後|ご} đứng trước giờ: {午|ご}{後|ご} 3{時|じ}. {午|ご}{後|ご} tính từ 12 giờ trưa đến nửa đêm nên gồm cả buổi tối ({晩|ばん}): 8 giờ tối là {午|ご}{後|ご} 8{時|じ}.'
       },
 
       examples: [],
@@ -511,24 +519,24 @@ export const n5Lesson4: Lesson = {
       flashcardSentences: [
         {
           ja: 'あした {働|はたら}きますか。',
-          meaning: { en: 'Are you working tomorrow?', vi: 'Ngày mai bạn có đi làm không?' }
+          meaning: { en: 'Are you working tomorrow?', vi: 'Ngày mai bạn có làm việc không?' }
         },
         {
-          ja: 'きのう {勉|べん}{強|きょう}しましたか。',
-          meaning: { en: 'Did you study yesterday?', vi: 'Hôm qua bạn có học không?' }
+          ja: 'きのう {働|はたら}きましたか。',
+          meaning: { en: 'Did you work yesterday?', vi: 'Hôm qua bạn có làm việc không?' }
         },
         {
           ja: 'はい、{働|はたら}きます。',
           meaning: {
             en: 'Yes, I do. (answer to "Are you working tomorrow?")',
-            vi: 'Có, tôi có đi làm. (trả lời câu "Ngày mai bạn có đi làm không?")'
+            vi: 'Có, tôi có làm việc. (trả lời câu "Ngày mai bạn có làm việc không?")'
           }
         },
         {
-          ja: 'いいえ、{勉|べん}{強|きょう}しませんでした。',
+          ja: 'いいえ、{働|はたら}きませんでした。',
           meaning: {
-            en: 'No, I didn\'t. (answer to "Did you study yesterday?")',
-            vi: 'Không, tôi không học. (trả lời câu "Hôm qua bạn có học không?")'
+            en: 'No, I didn\'t. (answer to "Did you work yesterday?")',
+            vi: 'Không, tôi không làm việc. (trả lời câu "Hôm qua bạn có làm việc không?")'
           }
         }
       ],
@@ -584,17 +592,17 @@ export const n5Lesson4: Lesson = {
             dialogueGroup: 'qa-4-3-1'
           },
           {
-            ja: '{毎|まい}{朝|あさ} {何|なん}{時|じ}に {起|お}きますか。',
+            ja: '{毎|まい}{晩|ばん} {何|なん}{時|じ}に {寝|ね}ますか。',
             meaning: {
-              en: 'What time do you get up every morning?',
-              vi: 'Mỗi sáng anh/chị dậy lúc mấy giờ?'
+              en: 'What time do you go to bed every night?',
+              vi: 'Mỗi tối anh/chị ngủ lúc mấy giờ?'
             },
 
             dialogueGroup: 'qa-4-3-2'
           },
           {
-            ja: '6{時|じ}に {起|お}きます。',
-            meaning: { en: 'I get up at 6.', vi: 'Tôi dậy lúc 6 giờ.' },
+            ja: '12{時|じ}に {寝|ね}ます。',
+            meaning: { en: 'I go to bed at 12.', vi: 'Tôi ngủ lúc 12 giờ.' },
 
             dialogueGroup: 'qa-4-3-2'
           }
@@ -655,10 +663,10 @@ export const n5Lesson4: Lesson = {
       pattern: 'N1 から N2 まで',
       flashcardSentences: [
         {
-          ja: '{銀|ぎん}{行|こう}は 9{時|じ}から 3{時|じ}までです。',
+          ja: '{郵|ゆう}{便|びん}{局|きょく}は 9{時|じ}から 5{時|じ}までです。',
           meaning: {
-            en: 'The bank is open from 9 to 3.',
-            vi: 'Ngân hàng mở cửa từ 9 giờ đến 3 giờ.'
+            en: 'The post office is open from 9 to 5.',
+            vi: 'Bưu điện mở cửa từ 9 giờ đến 5 giờ.'
           }
         }
       ],
@@ -799,7 +807,7 @@ export const n5Lesson4: Lesson = {
           before: '871の 6813です',
           answer: 'ね',
           after: '。',
-          distractors: ['か', 'よ', 'も'],
+          distractors: ['と', 'よ', 'も'],
           meaning: {
             en: '871-6813, right? (repeating to confirm)',
             vi: 'Số 871-6813, đúng không ạ? (nhắc lại để xác nhận)'
@@ -849,32 +857,32 @@ export const n5Lesson4: Lesson = {
     {
       id: 'reading-1',
       title: { en: 'Opening hours', vi: 'Giờ mở cửa' },
-      titleJa: '「あすか」',
+      titleJa: 'デパート',
 
       lines: [
         {
-          ja: '「あすか」は {午|ご}{前|ぜん} 9{時|じ}から {午|ご}{後|ご} 10{時|じ}までです。',
+          ja: 'デパートは {午|ご}{前|ぜん} 10{時|じ}から {午|ご}{後|ご} 8{時|じ}までです。',
           meaning: {
-            en: '"Asuka" is open from 9 a.m. to 10 p.m.',
-            vi: 'Nhà hàng "Asuka" mở cửa từ 9 giờ sáng đến 10 giờ tối.'
+            en: 'The department store is open from 10 a.m. to 8 p.m.',
+            vi: 'Cửa hàng bách hóa mở cửa từ 10 giờ sáng đến 8 giờ tối.'
           }
         },
         {
-          ja: '{休|やす}みは {日|にち}{曜|よう}{日|び}です。',
-          meaning: { en: 'The day off is Sunday.', vi: 'Ngày nghỉ là chủ nhật.' }
+          ja: '{休|やす}みは {水|すい}{曜|よう}{日|び}です。',
+          meaning: { en: 'The day off is Wednesday.', vi: 'Ngày nghỉ là thứ tư.' }
         },
         {
-          ja: '{土|ど}{曜|よう}{日|び}は {午|ご}{後|ご} 11{時|じ}までです。',
+          ja: '{土|ど}{曜|よう}{日|び}は {午|ご}{後|ご} 9{時|じ}までです。',
           meaning: {
-            en: 'On Saturdays it is open until 11 p.m.',
-            vi: 'Thứ bảy mở cửa đến 11 giờ tối.'
+            en: 'On Saturdays it is open until 9 p.m.',
+            vi: 'Thứ bảy mở cửa đến 9 giờ tối.'
           }
         },
         {
-          ja: '{電|でん}{話|わ}{番|ばん}{号|ごう}は 5275 の 2725です。',
+          ja: '{電|でん}{話|わ}{番|ばん}{号|ごう}は 3305の 1846です。',
           meaning: {
-            en: 'The phone number is 5275-2725.',
-            vi: 'Số điện thoại là 5275-2725.'
+            en: 'The phone number is 3305-1846.',
+            vi: 'Số điện thoại là 3305-1846.'
           }
         }
       ],
@@ -882,38 +890,25 @@ export const n5Lesson4: Lesson = {
         {
           id: 'q1',
           question: {
-            en: 'Until what time is the restaurant open on Friday?',
-            vi: 'Thứ sáu nhà hàng mở cửa đến mấy giờ?'
+            en: 'Until what time is the department store open on Friday?',
+            vi: 'Thứ sáu cửa hàng bách hóa mở cửa đến mấy giờ?'
           },
           ja: '{金|きん}{曜|よう}{日|び}は {何|なん}{時|じ}までですか。',
 
           choices: [
-            {
-              id: 'a',
-              label: { en: '10 p.m.', vi: '10 giờ tối' },
-              ja: '{午|ご}{後|ご} 10{時|じ}'
-            },
-            {
-              id: 'b',
-              label: { en: '9 p.m.', vi: '9 giờ tối' },
-              ja: '{午|ご}{後|ご} 9{時|じ}'
-            },
-            {
-              id: 'c',
-              label: { en: '11 p.m.', vi: '11 giờ tối' },
-              ja: '{午|ご}{後|ご} 11{時|じ}'
-            },
-            {
-              id: 'd',
-              label: { en: '8 p.m.', vi: '8 giờ tối' },
-              ja: '{午|ご}{後|ご} 8{時|じ}'
-            }
+            { id: 'a', label: { en: '8 p.m.', vi: '8 giờ tối' }, ja: '{午|ご}{後|ご} 8{時|じ}' },
+            { id: 'b', label: { en: '9 p.m.', vi: '9 giờ tối' }, ja: '{午|ご}{後|ご} 9{時|じ}' },
+            { id: 'c', label: { en: '10 p.m.', vi: '10 giờ tối' }, ja: '{午|ご}{後|ご} 10{時|じ}' },
+            { id: 'd', label: { en: '7 p.m.', vi: '7 giờ tối' }, ja: '{午|ご}{後|ご} 7{時|じ}' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: { en: 'What day is the restaurant closed?', vi: 'Nhà hàng nghỉ thứ mấy?' },
+          question: {
+            en: 'What day is the department store closed?',
+            vi: 'Cửa hàng bách hóa nghỉ thứ mấy?'
+          },
           ja: '{休|やす}みは {何|なん}{曜|よう}{日|び}ですか。',
 
           choices: [
@@ -938,7 +933,7 @@ export const n5Lesson4: Lesson = {
               ja: '{水|すい}{曜|よう}{日|び}'
             }
           ],
-          correctId: 'a'
+          correctId: 'd'
         }
       ]
     },
