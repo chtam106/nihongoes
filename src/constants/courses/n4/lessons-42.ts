@@ -456,11 +456,11 @@ export const n4Lesson42: Lesson = {
       pattern: 'Quantifier ＋ は / も',
       flashcardSentences: [
         {
-          ja: '{駅|えき}まで {歩|ある}いて 30{分|ぷん}は かかります。',
+          ja: '{駅|えき}まで {歩|ある}いて {30分|さんじゅっぷん}は かかります。',
           meaning: { vi: 'Đi bộ đến ga mất ít nhất 30 phút.' }
         },
         {
-          ja: 'その かばんは 20{万|まん}{円|えん}も しました。',
+          ja: 'その かばんは {20|にじゅう}{万|まん}{円|えん}も しました。',
           meaning: { vi: 'Cái cặp đó giá tận 200.000 yên.' }
         }
       ],

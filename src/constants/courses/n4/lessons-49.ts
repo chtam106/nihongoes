@@ -122,7 +122,7 @@ export const n4Lesson49: Lesson = {
       meaning: { vi: 'học lên, tiến lên' }
     },
     {
-      word: 'iPS {細|さい}{胞|ぼう}',
+      word: '{iPS|アイピーエス} {細|さい}{胞|ぼう}',
       partOfSpeech: 'noun',
       meaning: { vi: 'tế bào iPS' }
     },

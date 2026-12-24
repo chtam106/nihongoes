@@ -11,7 +11,7 @@ export const n4Lesson40SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { vi: 'Hãy tra xem chuyến bay JL107 khởi hành lúc mấy giờ.' },
-          ja: 'JL107{便|びん}が {何|なん}{時|じ}に {出|しゅっ}{発|ぱつ}するか、{調|しら}べて ください。'
+          ja: '{JL|ジェーエル}{107|ひゃくなな}{便|びん}が {何|なん}{時|じ}に {出|しゅっ}{発|ぱつ}するか、{調|しら}べて ください。'
         },
         {
           prompt: { vi: 'Vì tuyết nên vẫn chưa biết máy bay có cất cánh được không.' },
@@ -114,7 +114,7 @@ export const n4Lesson40SentenceWriting: LessonSentenceWriting = {
   phrases: [
     {
       prompt: { vi: 'Hãy kiểm tra xem chuyến bay JL107 đến lúc mấy giờ.' },
-      ja: 'JL107{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。'
+      ja: '{JL|ジェーエル}{107|ひゃくなな}{便|びん}が {何|なん}{時|じ}に {着|つ}くか、{調|しら}べて ください。'
     },
     {
       prompt: { vi: 'Tôi mặc thử cái quần này được không?' },

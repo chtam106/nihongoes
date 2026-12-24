@@ -137,7 +137,7 @@ export const n4Lesson44: Lesson = {
       meaning: { vi: 'áo quần giặt' }
     },
     {
-      word: 'ＤＶＤ',
+      word: '{ＤＶＤ|ディーブイディー}',
       partOfSpeech: 'noun',
       meaning: { vi: 'DVD' }
     },
@@ -237,6 +237,7 @@ export const n4Lesson44: Lesson = {
     {
       word: '［どうも］ お{疲|つか}れさまでした。',
       partOfSpeech: 'expression',
+      speech: 'おつかれさまでした。',
       meaning: { vi: 'Xong rồi ạ, cảm ơn chị. (nhân viên nói với khách hàng)' }
     }
   ],

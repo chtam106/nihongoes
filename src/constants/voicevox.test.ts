@@ -3,6 +3,7 @@ import { getCourse } from '@/constants/courses/index.ts';
 import {
   cardVoice,
   conversationVoices,
+  KANJI_VOICE,
   miniDialogueVoices,
   READING_VOICE,
   voicevoxAudioPath,
@@ -76,9 +77,9 @@ describe('cardVoice', () => {
     expect(cardVoice({ id: 'n5:1:どうぞ', type: 'phrase' })).toBe(WORD_VOICE);
     expect(cardVoice({ id: 'g', type: 'grammar', grammar: { level: 'n5' } })).toBe(WORD_VOICE);
     expect(cardVoice({ id: 'g', type: 'grammar', grammar: { level: 'n4' } })).toBe(WORD_VOICE);
-    expect(cardVoice({ id: 'kanji:一', type: 'kanji' })).toBe(WORD_VOICE);
-    expect(cardVoice({ id: 'kanji-word:一つ:ひとつ', type: 'vocab' })).toBe(WORD_VOICE);
+    expect(cardVoice({ id: 'kanji:一', type: 'kanji' })).toBe(KANJI_VOICE);
+    expect(cardVoice({ id: 'kanji-word:一つ:ひとつ', type: 'vocab' })).toBe(KANJI_VOICE);
     expect(cardVoice({ id: 'kana:h:あ', type: 'kana' })).toBe(READING_VOICE);
-    expect(voicevoxAudioPath('ねこ', WORD_VOICE)).toMatch(/^ja-JP-Neural2-D\/\w+\.m4a$/);
+    expect(voicevoxAudioPath('ねこ', WORD_VOICE)).toMatch(/^ja-JP-Neural2-C\/\w+\.m4a$/);
   });
 });
