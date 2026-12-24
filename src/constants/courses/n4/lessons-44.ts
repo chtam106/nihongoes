@@ -310,7 +310,7 @@ export const n4Lesson44: Lesson = {
         { ja: 'この {靴|くつ}は {大|おお}きすぎます。', meaning: { vi: 'Đôi giày này to quá.' } },
         {
           ja: 'ゆうべ お{酒|さけ}を {飲|の}みすぎました。',
-          meaning: { vi: 'Tối qua tôi đã uống quá nhiều rượu.' }
+          meaning: { vi: 'Tối qua tôi uống quá nhiều rượu.' }
         }
       ],
       clozes: [

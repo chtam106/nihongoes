@@ -11,7 +11,7 @@ export const n5Lesson14: Lesson = {
   },
   vocab: [
     {
-      word: '{付|つ}けます',
+      word: 'つけます',
       partOfSpeech: 'verb',
       meaning: { vi: 'bật (đèn, điều hòa)' }
     },
@@ -184,7 +184,7 @@ export const n5Lesson14: Lesson = {
     {
       word: 'ゆっくり',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'chậm, thong thả' }
+      meaning: { vi: 'chậm, thong thả, thoải mái' }
     },
     {
       word: 'すぐ',
@@ -202,12 +202,12 @@ export const n5Lesson14: Lesson = {
       meaning: { vi: 'sau, lát nữa' }
     },
     {
-      word: 'もう {少|すこ}し',
+      word: 'もう{少|すこ}し',
       partOfSpeech: 'adverb',
       meaning: { vi: 'thêm một chút nữa' }
     },
     {
-      word: 'もう ～',
+      word: 'もう～',
       partOfSpeech: 'adverb',
       meaning: { vi: 'thêm ~ nữa (もう一つ: thêm một cái nữa. Khác もう nghĩa là "đã, rồi")' }
     },
@@ -226,17 +226,17 @@ export const n5Lesson14: Lesson = {
     {
       word: 'あれ？',
       partOfSpeech: 'interjection',
-      meaning: { vi: 'Ô? (ngạc nhiên khi thấy điều lạ, khác あれ nghĩa là "cái kia")' }
+      meaning: { vi: 'Ơ? (ngạc nhiên khi thấy điều lạ, khác あれ nghĩa là "cái kia")' }
     },
     {
-      word: '{信|しん}{号|ごう}を {右|みぎ}へ {曲|ま}がってください。',
+      word: '{信|しん}{号|ごう}を{右|みぎ}へ{曲|ま}がってください。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Anh/Chị hãy rẽ phải ở đèn tín hiệu. (信号: đèn tín hiệu, 曲がります: rẽ, を chỉ chỗ mình rẽ)'
       }
     },
     {
-      word: 'これで お{願|ねが}いします。',
+      word: 'これでお{願|ねが}いします。',
       partOfSpeech: 'expression',
       meaning: { vi: 'Tôi trả bằng tiền này nhé. (khi đưa tiền thanh toán)' }
     }
@@ -244,7 +244,7 @@ export const n5Lesson14: Lesson = {
   conversation: [
     {
       id: 'conv-lesson14-taxi',
-      title: { vi: 'Taxi đến Midoricho' },
+      title: { vi: 'Đi taxi đến bảo tàng mỹ thuật' },
       speakers: [
         { id: 'karina', name: 'カリナ', gender: 'female' },
         { id: 'driver', name: '運転手', gender: 'male' }
@@ -252,8 +252,28 @@ export const n5Lesson14: Lesson = {
       lines: [
         {
           speakerId: 'karina',
-          ja: 'すみません。みどり{町|ちょう}まで お{願|ねが}いします。',
-          meaning: { vi: 'Xin lỗi. Cho tôi đến Midoricho.' }
+          ja: '{美|び}{術|じゅつ}{館|かん}までお{願|ねが}いします。',
+          meaning: { vi: 'Cho tôi đến bảo tàng mỹ thuật.' }
+        },
+        {
+          speakerId: 'driver',
+          ja: 'どの{美|び}{術|じゅつ}{館|かん}ですか？',
+          meaning: { vi: 'Bảo tàng nào ạ?' }
+        },
+        {
+          speakerId: 'karina',
+          ja: '{地|ち}{図|ず}を{見|み}せましょうか？',
+          meaning: { vi: 'Tôi cho anh xem bản đồ nhé?' }
+        },
+        {
+          speakerId: 'driver',
+          ja: 'ええ、お{願|ねが}いします。……ああ、{駅|えき}の{近|ちか}くですね。',
+          meaning: { vi: 'Vâng, nhờ chị. À, ở gần ga nhỉ.' }
+        },
+        {
+          speakerId: 'karina',
+          ja: 'はい。すみませんが、{急|いそ}いでください。{4時|よじ}に{友|とも}{達|だち}に{会|あ}います。',
+          meaning: { vi: 'Vâng. Xin lỗi, anh đi nhanh giúp tôi. 4 giờ tôi gặp bạn tôi.' }
         },
         {
           speakerId: 'driver',
@@ -262,48 +282,35 @@ export const n5Lesson14: Lesson = {
         },
         {
           speakerId: 'karina',
-          ja: 'すみませんが、あの {信|しん}{号|ごう}を {右|みぎ}へ {曲|ま}がって ください。',
-          meaning: { vi: 'Xin lỗi, anh hãy rẽ phải ở đèn tín hiệu kia.' }
+          ja: 'すみません、あの{信|しん}{号|ごう}を{右|みぎ}へ{曲|ま}がってください。',
+          meaning: { vi: 'Xin lỗi, anh rẽ phải ở đèn tín hiệu kia nhé.' }
         },
         {
           speakerId: 'driver',
-          ja: '{右|みぎ}ですね。',
-          meaning: { vi: 'Rẽ phải đúng không ạ?' }
+          ja: 'はい。……ここで{止|と}めましょうか？',
+          meaning: { vi: 'Vâng. Tôi dừng ở đây nhé?' }
         },
         {
           speakerId: 'karina',
-          ja: 'はい。',
-          meaning: { vi: 'Vâng.' }
+          ja: 'いいえ、もう{少|すこ}しまっすぐ{行|い}ってください。……あの{白|しろ}いビルの{前|まえ}で{止|と}めてください。',
+          meaning: {
+            vi: 'Không, anh đi thẳng thêm một chút nữa. Anh dừng trước tòa nhà màu trắng kia nhé.'
+          }
         },
         {
           speakerId: 'driver',
-          ja: 'まっすぐですか。',
-          meaning: { vi: 'Đi thẳng ạ?' }
+          ja: 'はい。{2,300|にせんさんびゃく}{円|えん}です。',
+          meaning: { vi: 'Vâng. Hết 2.300 yen.' }
         },
         {
           speakerId: 'karina',
-          ja: 'はい、まっすぐ {行|い}って ください。',
-          meaning: { vi: 'Vâng, anh cứ đi thẳng.' }
-        },
-        {
-          speakerId: 'karina',
-          ja: 'あの {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください。',
-          meaning: { vi: 'Anh dừng trước ngân hàng kia.' }
+          ja: 'これでお{願|ねが}いします。',
+          meaning: { vi: 'Tôi trả bằng tiền này nhé.' }
         },
         {
           speakerId: 'driver',
-          ja: 'はい。1,800{円|えん}です。',
-          meaning: { vi: 'Vâng. Hết 1.800 yen.' }
-        },
-        {
-          speakerId: 'karina',
-          ja: 'はい、これで お{願|ねが}いします。',
-          meaning: { vi: 'Vâng, tôi trả bằng tiền này nhé.' }
-        },
-        {
-          speakerId: 'driver',
-          ja: 'お{釣|つ}りは 3,200{円|えん}です。ありがとう ございました。',
-          meaning: { vi: 'Tiền thừa của chị là 3.200 yen. Cảm ơn chị.' }
+          ja: 'お{釣|つ}りは{700|ななひゃく}{円|えん}です。ありがとうございました。',
+          meaning: { vi: 'Tiền thừa của chị là 700 yen. Cảm ơn chị.' }
         }
       ]
     },
@@ -317,18 +324,28 @@ export const n5Lesson14: Lesson = {
       lines: [
         {
           speakerId: 'colleague',
-          ja: '{佐|さ}{藤|とう}さんは {今|いま} どこですか。',
-          meaning: { vi: 'Chị Sato bây giờ ở đâu?' }
+          ja: 'すみません、{佐|さ}{藤|とう}さんはいますか？',
+          meaning: { vi: 'Xin lỗi, chị Sato có ở đây không ạ?' }
         },
         {
           speakerId: 'kimura',
-          ja: '{今|いま} {会|かい}{議|ぎ}{室|しつ}で {松|まつ}{本|もと}さんと {話|はな}して います。',
-          meaning: { vi: 'Chị ấy đang nói chuyện với chị Matsumoto ở phòng họp.' }
+          ja: '{今|いま}、{2|に}{階|かい}でレポートをコピーしています。すぐ{来|き}ますよ。',
+          meaning: { vi: 'Chị ấy đang phô-tô báo cáo ở tầng 2. Chị ấy đến ngay đấy.' }
         },
         {
           speakerId: 'colleague',
-          ja: 'そうですか。じゃ、あとで また {来|き}ます。',
-          meaning: { vi: 'Vậy à. Thế tôi quay lại sau.' }
+          ja: 'そうですか。じゃ、ここで{待|ま}ちます。',
+          meaning: { vi: 'Vậy à. Thế tôi đợi ở đây.' }
+        },
+        {
+          speakerId: 'kimura',
+          ja: '{電|でん}{話|わ}をかけましょうか？',
+          meaning: { vi: 'Để tôi gọi điện cho chị ấy nhé?' }
+        },
+        {
+          speakerId: 'colleague',
+          ja: 'いいえ、けっこうです。{急|いそ}ぎませんから。',
+          meaning: { vi: 'Không cần đâu ạ. Tôi không vội.' }
         }
       ]
     },
@@ -342,7 +359,7 @@ export const n5Lesson14: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          ja: '{荷|に}{物|もつ}が {重|おも}いですね。{持|も}ちましょうか。',
+          ja: '{荷|に}{物|もつ}が{重|おも}いですね。{持|も}ちましょうか？',
           meaning: { vi: 'Hành lý nặng nhỉ. Tôi mang giúp anh nhé?' }
         },
         {
@@ -352,12 +369,12 @@ export const n5Lesson14: Lesson = {
         },
         {
           speakerId: 'lin',
-          ja: 'タクシーを {呼|よ}びましょうか。',
+          ja: 'タクシーを{呼|よ}びましょうか？',
           meaning: { vi: 'Tôi gọi taxi nhé?' }
         },
         {
           speakerId: 'ken',
-          ja: 'いいえ、けっこうです。バスで {帰|かえ}ります。',
+          ja: 'いいえ、けっこうです。バスで{帰|かえ}ります。',
           meaning: { vi: 'Không cần đâu ạ. Tôi về bằng xe buýt.' }
         }
       ]
@@ -368,31 +385,31 @@ export const n5Lesson14: Lesson = {
       pattern: 'V-て ください',
       flashcardSentences: [
         {
-          ja: 'ここに {名|な}{前|まえ}を {書|か}いて ください。',
+          ja: 'ここに{名|な}{前|まえ}を{書|か}いてください。',
           meaning: { vi: 'Vui lòng viết tên vào đây.' }
         }
       ],
       clozes: [
         {
-          before: 'ちょっと ',
+          before: 'ちょっと',
           answer: '{待|ま}って',
-          after: ' ください。',
+          after: 'ください。',
           distractors: ['{待|ま}ちて', '{待|ま}いて', '{待|ま}んで'],
-          meaning: { vi: 'Xin đợi một chút.' }
+          meaning: { vi: 'Anh/Chị đợi một chút nhé.' }
         },
         {
-          before: 'ボールペンで {名|な}{前|まえ}を ',
+          before: 'ボールペンで{名|な}{前|まえ}を',
           answer: '{書|か}いて',
-          after: ' ください。',
+          after: 'ください。',
           distractors: ['{書|か}きて', '{書|か}って', '{書|か}んで'],
-          meaning: { vi: 'Hãy viết tên bằng bút bi.' }
+          meaning: { vi: 'Anh/Chị viết tên bằng bút bi nhé.' }
         },
         {
-          before: 'すみませんが、この {漢|かん}{字|じ}の {読|よ}み{方|かた}を ',
+          before: 'すみませんが、この{漢|かん}{字|じ}の{読|よ}み{方|かた}を',
           answer: '{教|おし}えて',
-          after: ' ください。',
+          after: 'ください。',
           distractors: ['{教|おし}えって', '{教|おし}えいて', '{教|おし}えんで'],
-          meaning: { vi: 'Xin lỗi, hãy cho tôi biết cách đọc chữ Hán này.' }
+          meaning: { vi: 'Xin lỗi, anh/chị chỉ giúp tôi cách đọc chữ Hán này.' }
         }
       ],
       title: { vi: 'Hãy ~ (〜てください)' },
@@ -405,70 +422,92 @@ export const n5Lesson14: Lesson = {
       },
       examples: [
         {
-          ja: 'ちょっと {待|ま}って ください。',
-          meaning: { vi: 'Anh/Chị vui lòng đợi một chút.' }
+          ja: 'ちょっと{待|ま}ってください。',
+          meaning: { vi: 'Anh/Chị đợi một chút nhé.' }
         },
         {
-          ja: 'ボールペンで {名|な}{前|まえ}を {書|か}いて ください。',
-          meaning: { vi: 'Anh/Chị hãy viết tên bằng bút bi.' }
+          ja: 'ボールペンで{名|な}{前|まえ}を{書|か}いてください。',
+          meaning: { vi: 'Anh/Chị viết tên bằng bút bi nhé.' }
         },
         {
-          ja: 'もう{少|すこ}し ゆっくり {話|はな}して ください。',
-          meaning: { vi: 'Anh/Chị hãy nói chậm thêm một chút.' }
+          ja: 'もう{少|すこ}しゆっくり{話|はな}してください。',
+          meaning: { vi: 'Anh/Chị nói chậm hơn một chút nhé.' }
         },
         {
-          ja: 'すみませんが、この {漢|かん}{字|じ}の {読|よ}み{方|かた}を {教|おし}えて ください。',
-          meaning: { vi: 'Xin lỗi, hãy chỉ cho tôi cách đọc chữ Hán này.' }
+          ja: 'すみませんが、この{漢|かん}{字|じ}の{読|よ}み{方|かた}を{教|おし}えてください。',
+          meaning: { vi: 'Xin lỗi, anh/chị chỉ giúp tôi cách đọc chữ Hán này.' }
         }
-      ]
+      ],
+      answers: {
+        explanation: {
+          vi: 'Nhận lời: ええ、いいですよ, hoặc はい、どうぞ khi đưa đồ cho người nhờ. Muốn từ chối nhẹ nhàng thì nói すみません、ちょっと…… rồi bỏ lửng.'
+        },
+        examples: [
+          {
+            ja: 'すみませんが、ちょっと{手|て}{伝|つだ}ってください。',
+            meaning: { vi: 'Xin lỗi, anh giúp tôi một chút.' },
+            dialogueGroup: 'qa-14-1-1',
+            speaker: { name: 'リン', gender: 'female' }
+          },
+          {
+            ja: 'ええ、いいですよ。',
+            meaning: { vi: 'Vâng, được chứ.' },
+            dialogueGroup: 'qa-14-1-1',
+            speaker: { name: 'ケン', gender: 'male' }
+          }
+        ]
+      }
     },
     {
       pattern: 'V-て います',
       flashcardSentences: [
         {
-          ja: '{子|こ}{供|ども}たちは {公|こう}{園|えん}で {遊|あそ}んで います。',
+          ja: '{子|こ}どもたちは{公|こう}{園|えん}で{遊|あそ}んでいます。',
           meaning: { vi: 'Bọn trẻ đang chơi ở công viên.' }
         }
       ],
       clozes: [
         {
-          before: 'ミラーさんは {今|いま} {電|でん}{話|わ}を かけて ',
+          before: 'ミラーさんは{今|いま}、{電|でん}{話|わ}をかけて',
           answer: 'います',
           after: '。',
           distractors: ['ください', 'あります', 'いません'],
-          meaning: { vi: 'Anh Miller đang gọi điện thoại.' }
+          meaning: { vi: 'Bây giờ anh Miller đang gọi điện thoại.' }
         },
         {
-          before: '{今|いま} {雨|あめ}が ',
+          before: '{今|いま}、{雨|あめ}が',
           answer: '{降|ふ}って',
-          after: ' いますか。',
+          after: 'いますか？',
           distractors: ['{降|ふ}りて', '{降|ふ}いて', '{降|ふ}んで'],
           meaning: { vi: 'Bây giờ trời có đang mưa không?' }
         },
         {
-          before: '「{今|いま} {何|なに}を して いますか。」「{本|ほん}を ',
+          before: '「{今|いま}、{何|なに}をしていますか？」「{本|ほん}を',
           answer: '{読|よ}んで',
-          after: ' います。」',
+          after: 'います。」',
           distractors: ['{読|よ}みて', '{読|よ}って', '{読|よ}いて'],
-          meaning: { vi: 'Bạn đang làm gì vậy? - Tôi đang đọc sách.' }
+          meaning: { vi: 'Bây giờ bạn đang làm gì? - Tôi đang đọc sách.' }
         }
       ],
       title: { vi: 'Đang ~ (〜ています)' },
       explanation: {
-        vi: 'V-て います diễn tả hành động đang xảy ra. {食|た}べます là "thường ăn" hoặc "sẽ ăn", còn ngay lúc này thì phải nói {食|た}べて います (đang ăn).\n- Phủ định: 〜て いません (hiện không ~).\n- Quá khứ: 〜て いました (lúc đó đang ~).\n- {今|いま}は: còn bây giờ thì ~ (so với lúc trước).\nCũng dùng cho mưa, tuyết đang rơi: {雨|あめ}が {降|ふ}って います.'
+        vi: 'V-て います diễn tả hành động đang xảy ra. {食|た}べます là "thường ăn" hoặc "sẽ ăn", còn ngay lúc này thì phải nói {食|た}べて います (đang ăn).\n- Phủ định: 〜て いません (hiện không ~).\n- Quá khứ: 〜て いました (lúc đó đang ~).\nCũng dùng cho mưa, tuyết đang rơi: {雨|あめ}が {降|ふ}って います.'
       },
 
       examples: [
         {
-          ja: 'ミラーさんは {今|いま} {電|でん}{話|わ}を かけて います。',
-          meaning: { vi: 'Anh Miller đang gọi điện thoại.' }
+          ja: 'ミラーさんは{今|いま}、{電|でん}{話|わ}をかけています。',
+          meaning: { vi: 'Bây giờ anh Miller đang gọi điện thoại.' }
         }
       ],
       answers: {
+        explanation: {
+          vi: 'Hỏi đang làm gì: {何|なに}を して いますか. Trả lời bằng việc đang làm: {本|ほん}を {読|よ}んで います. Câu hỏi có hay không thì nhắc lại động từ: はい、{降|ふ}って います (có) hoặc いいえ、{降|ふ}って いません (không).'
+        },
         examples: [
           {
-            ja: '{今|いま} {雨|あめ}が {降|ふ}っていますか。',
-            meaning: { vi: 'Bây giờ trời có mưa không?' },
+            ja: '{今|いま}、{雨|あめ}が{降|ふ}っていますか？',
+            meaning: { vi: 'Bây giờ trời có đang mưa không?' },
 
             dialogueGroup: 'qa-14-2-1',
             speaker: { name: 'ケン', gender: 'male' }
@@ -481,14 +520,14 @@ export const n5Lesson14: Lesson = {
             speaker: { name: 'マイ', gender: 'female' }
           },
           {
-            ja: 'ミラーさんは {今|いま} {電|でん}{話|わ}を かけて いますか。',
-            meaning: { vi: 'Anh Miller bây giờ đang gọi điện thoại à?' },
+            ja: 'ミラーさんは{今|いま}、{電|でん}{話|わ}をかけていますか？',
+            meaning: { vi: 'Bây giờ anh Miller có đang gọi điện thoại không?' },
 
             dialogueGroup: 'qa-14-2-2',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
-            ja: 'いいえ、かけて いません。',
+            ja: 'いいえ、かけていません。',
             meaning: { vi: 'Không, bây giờ anh ấy không gọi.' },
 
             dialogueGroup: 'qa-14-2-2',
@@ -500,36 +539,36 @@ export const n5Lesson14: Lesson = {
     {
       pattern: 'V-ましょうか',
       flashcardSentences: [
-        { ja: '{窓|まど}を {開|あ}けましょうか。', meaning: { vi: 'Tôi mở cửa sổ nhé?' } },
+        { ja: '{窓|まど}を{開|あ}けましょうか？', meaning: { vi: 'Tôi mở cửa sổ nhé?' } },
         {
           ja: 'ええ、お{願|ねが}いします。',
-          meaning: { vi: 'Vâng, nhờ bạn. (trả lời câu "Tôi mở cửa sổ nhé?")' }
+          meaning: { vi: 'Vâng, nhờ anh/chị ạ. (trả lời câu "Tôi mở cửa sổ nhé?")' }
         },
         {
           ja: 'いいえ、けっこうです。',
-          meaning: { vi: 'Không, không cần đâu ạ. (trả lời câu "Tôi mở cửa sổ nhé?")' }
+          meaning: { vi: 'Không cần đâu ạ. (trả lời câu "Tôi mở cửa sổ nhé?")' }
         }
       ],
       clozes: [
         {
-          before: '{駅|えき}まで {迎|むか}えに {行|い}き',
+          before: '{駅|えき}まで{迎|むか}えに{行|い}き',
           answer: 'ましょうか',
-          after: '。',
-          distractors: ['ましょう', 'ませんか', 'ます'],
-          meaning: { vi: 'Để tôi ra ga đón bạn nhé? (đề nghị giúp)' }
-        },
-        {
-          before: '{荷|に}{物|もつ}を {持|も}ち',
-          answer: 'ましょうか',
-          after: '。',
+          after: '？',
           distractors: ['ましょう', 'ませんか', 'ました'],
-          meaning: { vi: 'Để tôi mang hành lý giúp bạn nhé? (đề nghị giúp)' }
+          meaning: { vi: 'Để tôi ra ga đón anh/chị nhé? (đề nghị giúp)' }
         },
         {
-          before: 'エアコンを {付|つ}け',
+          before: '{荷|に}{物|もつ}を{持|も}ち',
           answer: 'ましょうか',
-          after: '。',
-          distractors: ['ましょう', 'ませんか', 'ます'],
+          after: '？',
+          distractors: ['ましょう', 'ませんか', 'ました'],
+          meaning: { vi: 'Để tôi mang hành lý giúp anh/chị nhé? (đề nghị giúp)' }
+        },
+        {
+          before: 'エアコンをつけ',
+          answer: 'ましょうか',
+          after: '？',
+          distractors: ['ましょう', 'ませんか', 'ました'],
           meaning: { vi: 'Để tôi bật điều hòa nhé? (đề nghị giúp)' }
         }
       ],
@@ -540,33 +579,33 @@ export const n5Lesson14: Lesson = {
       examples: [],
       answers: {
         explanation: {
-          vi: 'Nhận lời thì nói お{願|ねが}いします, từ chối lịch sự thì nói いいえ、けっこうです.'
+          vi: 'Nhận lời thì nói お{願|ねが}いします, từ chối lịch sự thì nói いいえ、けっこうです. Muốn nói rõ hơn thì dùng V-て ください: ええ、{少|すこ}し {開|あ}けて ください (Vâng, anh/chị mở một chút thôi).'
         },
 
         examples: [
           {
-            ja: '{駅|えき}まで {迎|むか}えに {行|い}きましょうか。',
-            meaning: { vi: 'Tôi đến ga đón anh/chị nhé?' },
+            ja: '{駅|えき}まで{迎|むか}えに{行|い}きましょうか？',
+            meaning: { vi: 'Để tôi ra ga đón anh/chị nhé?' },
 
             dialogueGroup: 'qa-14-3-1',
             speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: 'ありがとうございます。お{願|ねが}いします。',
-            meaning: { vi: 'Cảm ơn anh/chị. Nhờ anh/chị vậy.' },
+            meaning: { vi: 'Cảm ơn anh/chị. Nhờ anh/chị ạ.' },
 
             dialogueGroup: 'qa-14-3-1',
             speaker: { name: 'マリア', gender: 'female' }
           },
           {
-            ja: '{荷|に}{物|もつ}を {持|も}ちましょうか。',
-            meaning: { vi: 'Tôi mang hành lý giúp anh/chị nhé?' },
+            ja: '{荷|に}{物|もつ}を{持|も}ちましょうか？',
+            meaning: { vi: 'Để tôi mang hành lý giúp anh/chị nhé?' },
 
             dialogueGroup: 'qa-14-3-2',
             speaker: { name: 'ミラー', gender: 'male' }
           },
           {
-            ja: 'いいえ、{結|けっ}{構|こう}です。タクシーで {帰|かえ}ります。',
+            ja: 'いいえ、けっこうです。タクシーで{帰|かえ}ります。',
             meaning: { vi: 'Không cần đâu ạ. Tôi về bằng taxi.' },
 
             dialogueGroup: 'qa-14-3-2',
@@ -578,73 +617,73 @@ export const n5Lesson14: Lesson = {
     {
       pattern: 'N が V',
       flashcardSentences: [
-        { ja: 'あ、バスが {来|き}ました。', meaning: { vi: 'À, xe buýt đến rồi.' } }
+        { ja: 'あ、バスが{来|き}ました。', meaning: { vi: 'À, xe buýt đến rồi.' } }
       ],
       clozes: [
         {
           before: '{雨|あめ}',
           answer: 'が',
-          after: ' {降|ふ}っています。',
+          after: '{降|ふ}っています。',
           distractors: ['を', 'に', 'で'],
           meaning: { vi: 'Trời đang mưa.' }
         },
         {
           before: '{雪|ゆき}',
           answer: 'が',
-          after: ' {降|ふ}っています。',
+          after: '{降|ふ}っています。',
           distractors: ['を', 'に', 'で'],
           meaning: { vi: 'Tuyết đang rơi.' }
         },
         {
-          before: 'あれ？ ミラーさん',
+          before: 'あれ？ミラーさん',
           answer: 'が',
-          after: ' いませんね。',
+          after: 'いませんね。',
           distractors: ['を', 'に', 'で'],
           meaning: { vi: 'Ơ? Anh Miller không có ở đây nhỉ.' }
         }
       ],
-      title: { vi: 'Hiện tượng tự nhiên (N が V)' },
+      title: { vi: 'Điều đang thấy hoặc vừa nhận ra (N が V)' },
       explanation: {
-        vi: 'Dùng が để nói điều mình đang thấy hoặc vừa nhận ra, hay gặp nhất là thời tiết: {雨|あめ}が {降|ふ}って います. Thấy hành lý nặng ({荷|に}{物|もつ}が {重|おも}いですね) hay thấy ai đó vắng mặt (ミラーさんが いませんね) cũng vậy. Còn khi nói tiếp về người hay vật đang được nhắc đến thì vẫn dùng は: ミラーさんは {今|いま} {電|でん}{話|わ}を かけて います, hoặc khi trả lời câu hỏi: いいえ、ミラーさんは いません.'
+        vi: 'Dùng が để nói điều mình đang thấy hoặc vừa nhận ra, hay gặp nhất là thời tiết: {雨|あめ}が {降|ふ}って います. Thấy hành lý nặng ({荷|に}{物|もつ}が {重|おも}いですね) hay thấy ai đó vắng mặt (ミラーさんが いませんね) cũng vậy. Còn khi nói tiếp về người hay vật đang được nhắc đến thì vẫn dùng は. Ví dụ: ミラーさんは {今|いま} {電|でん}{話|わ}を かけて います. Trả lời câu hỏi về người đó cũng dùng は. Ví dụ: いいえ、ミラーさんは いません.'
       },
       examples: [
-        { ja: '{雨|あめ}が {降|ふ}っています。', meaning: { vi: 'Trời đang mưa.' } },
-        { ja: 'ミラーさんが いませんね。', meaning: { vi: 'Anh Miller không có ở đây nhỉ!' } }
+        { ja: '{雨|あめ}が{降|ふ}っています。', meaning: { vi: 'Trời đang mưa.' } },
+        { ja: 'ミラーさんがいませんね。', meaning: { vi: 'Anh Miller không có ở đây nhỉ.' } }
       ]
     },
     {
       pattern: 'すみませんが',
       flashcardSentences: [
         {
-          ja: 'すみませんが、ペンを {貸|か}して ください。',
-          meaning: { vi: 'Xin lỗi, làm ơn cho tôi mượn cây bút.' }
+          ja: 'すみませんが、ボールペンを{貸|か}してください。',
+          meaning: { vi: 'Xin lỗi, anh/chị cho tôi mượn cây bút bi.' }
         }
       ],
       clozes: [
         {
           before: '',
           answer: 'すみませんが',
-          after: '、{塩|しお}を {取|と}って ください。',
+          after: '、{塩|しお}を{取|と}ってください。',
           distractors: ['すみませんでした', '{失|しつ}{礼|れい}します', 'ありがとうございます'],
-          meaning: { vi: 'Xin lỗi, lấy giúp tôi lọ muối.' }
+          meaning: { vi: 'Xin lỗi, anh/chị lấy giúp tôi lọ muối.' }
         },
         {
           before: '',
           answer: '{失|しつ}{礼|れい}ですが',
           after: '、お{名|な}{前|まえ}は？',
           distractors: [
-            '{失|しつ}{礼|れい}します',
-            '{失|しつ}{礼|れい}しました',
-            'すみませんでした'
+            '{失|しつ}{礼|れい}ですから',
+            '{失|しつ}{礼|れい}ですね',
+            '{失|しつ}{礼|れい}じゃありません'
           ],
           meaning: { vi: 'Xin lỗi, anh/chị tên là gì ạ? (hỏi thông tin riêng một cách lịch sự)' }
         },
         {
           before: 'すみません',
           answer: 'が',
-          after: '、もう {少|すこ}し ゆっくり {話|はな}して ください。',
-          distractors: ['から', 'と', 'ね'],
-          meaning: { vi: 'Xin lỗi, anh/chị nói chậm hơn một chút được không?' }
+          after: '、もう{少|すこ}しゆっくり{話|はな}してください。',
+          distractors: ['から', 'と', 'も'],
+          meaning: { vi: 'Xin lỗi, anh/chị nói chậm hơn một chút nhé.' }
         }
       ],
       title: { vi: 'Mở đầu lịch sự (すみませんが)' },
@@ -654,12 +693,12 @@ export const n5Lesson14: Lesson = {
 
       examples: [
         {
-          ja: 'すみませんが、{塩|しお}を {取|と}って ください。',
-          meaning: { vi: 'Xin lỗi, anh/chị lấy giúp tôi muối.' }
+          ja: 'すみませんが、{塩|しお}を{取|と}ってください。',
+          meaning: { vi: 'Xin lỗi, anh/chị lấy giúp tôi lọ muối.' }
         },
         {
           ja: '{失|しつ}{礼|れい}ですが、お{名|な}{前|まえ}は？',
-          meaning: { vi: 'Xin lỗi, anh/chị tên gì ạ?' }
+          meaning: { vi: 'Xin lỗi, anh/chị tên là gì ạ?' }
         }
       ]
     }

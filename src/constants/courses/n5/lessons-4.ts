@@ -356,6 +356,51 @@ export const n5Lesson4: Lesson = {
           meaning: { vi: 'Thế à. Cảm ơn chị nhiều.' }
         }
       ]
+    },
+    {
+      id: 'conv-lesson4-daily-life',
+      title: { vi: 'Một ngày của Alex' },
+      speakers: [
+        { id: 'yamada', name: '山田', gender: 'male' },
+        { id: 'alex', name: 'アレックス', gender: 'male' }
+      ],
+      lines: [
+        {
+          speakerId: 'yamada',
+          ja: 'アレックスさんは{毎|まい}{朝|あさ}{何|なん}{時|じ}に{起|お}きますか？',
+          meaning: { vi: 'Mỗi sáng anh Alex dậy lúc mấy giờ?' }
+        },
+        {
+          speakerId: 'alex',
+          ja: '{5|ご}{時|じ}{半|はん}に{起|お}きます。{8|はち}{時|じ}から{5|ご}{時|じ}まで{働|はたら}きます。',
+          meaning: { vi: 'Tôi dậy lúc 5 giờ rưỡi. Tôi làm việc từ 8 giờ đến 5 giờ.' }
+        },
+        {
+          speakerId: 'yamada',
+          ja: '{土|ど}{曜|よう}{日|び}も{働|はたら}きますか？',
+          meaning: { vi: 'Thứ bảy anh cũng làm việc à?' }
+        },
+        {
+          speakerId: 'alex',
+          ja: 'いいえ、{働|はたら}きません。{休|やす}みは{土|ど}{曜|よう}{日|び}と{日|にち}{曜|よう}{日|び}です。',
+          meaning: { vi: 'Không, tôi không làm. Ngày nghỉ là thứ bảy và chủ nhật.' }
+        },
+        {
+          speakerId: 'yamada',
+          ja: '{毎|まい}{晩|ばん}{勉|べん}{強|きょう}しますか？',
+          meaning: { vi: 'Tối nào anh cũng học à?' }
+        },
+        {
+          speakerId: 'alex',
+          ja: 'はい、{11|じゅういち}{時|じ}まで{勉|べん}{強|きょう}します。きのうは{12|じゅうに}{時|じ}に{寝|ね}ました。',
+          meaning: { vi: 'Vâng, tôi học đến 11 giờ. Hôm qua tôi ngủ lúc 12 giờ.' }
+        },
+        {
+          speakerId: 'yamada',
+          ja: '{大|たい}{変|へん}ですね。',
+          meaning: { vi: 'Vất vả quá nhỉ.' }
+        }
+      ]
     }
   ],
   grammar: [
@@ -433,7 +478,7 @@ export const n5Lesson4: Lesson = {
         },
         {
           ja: 'きのう{勉|べん}{強|きょう}しました。',
-          meaning: { vi: 'Hôm qua tôi đã học.' }
+          meaning: { vi: 'Hôm qua tôi học.' }
         },
         {
           ja: 'あさっては{働|はたら}きません。',
@@ -457,14 +502,14 @@ export const n5Lesson4: Lesson = {
           answer: 'ました',
           after: '。',
           distractors: ['ます', 'ません', 'ませんでした'],
-          meaning: { vi: 'Sáng nay tôi đã dậy lúc 6 giờ.' }
+          meaning: { vi: 'Sáng nay tôi dậy lúc 6 giờ.' }
         },
         {
           before: 'きのう{働|はたら}き',
           answer: 'ませんでした',
           after: '。',
           distractors: ['ます', 'ません', 'ました'],
-          meaning: { vi: 'Hôm qua tôi đã không làm việc.' }
+          meaning: { vi: 'Hôm qua tôi không làm việc.' }
         }
       ],
       title: { vi: 'Động từ thể ます' },
@@ -486,7 +531,7 @@ export const n5Lesson4: Lesson = {
         },
         {
           ja: 'けさ{6|ろく}{時|じ}に{起|お}きました。',
-          meaning: { vi: 'Sáng nay tôi (đã) dậy lúc 6 giờ.' }
+          meaning: { vi: 'Sáng nay tôi dậy lúc 6 giờ.' }
         }
       ]
     },

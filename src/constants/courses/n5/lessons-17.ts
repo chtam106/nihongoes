@@ -7,7 +7,7 @@ export const n5Lesson17: Lesson = {
   number: 17,
   title: { vi: 'Bạn phải uống thuốc' },
   focus: {
-    vi: 'Mô tả triệu chứng, dùng thể ない cho phủ định và bắt buộc, và nêu hạn với 〜までに.'
+    vi: 'Mô tả triệu chứng, dùng thể ない cho phủ định và bắt buộc, và nêu hạn với ～までに.'
   },
   vocab: [
     {
@@ -88,7 +88,7 @@ export const n5Lesson17: Lesson = {
     {
       word: '{大|たい}{切|せつ} [な]',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'quan trọng' }
+      meaning: { vi: 'quan trọng, quý giá' }
     },
     {
       word: '{大|だい}{丈|じょう}{夫|ぶ} [な]',
@@ -162,12 +162,12 @@ export const n5Lesson17: Lesson = {
       meaning: { vi: 'bác sĩ (cách gọi khi đi khám)' }
     },
     {
-      word: '2、3{日|にち}',
+      word: '{2|に}、{3|さん}{日|にち}',
       partOfSpeech: 'noun',
       meaning: { vi: 'hai, ba ngày' }
     },
     {
-      word: '2、3～',
+      word: '{2|に}、{3|さん}～',
       partOfSpeech: 'determiner',
       meaning: { vi: 'hai, ba ~' }
     },
@@ -182,6 +182,11 @@ export const n5Lesson17: Lesson = {
       meaning: { vi: 'vì vậy, cho nên (đứng đầu câu)' }
     },
     {
+      word: 'それから',
+      partOfSpeech: 'conjunction',
+      meaning: { vi: 'ngoài ra, thêm nữa (đứng đầu câu, nói thêm một ý)' }
+    },
+    {
       word: 'でも',
       partOfSpeech: 'conjunction',
       meaning: { vi: 'nhưng (đứng đầu câu)' }
@@ -194,12 +199,12 @@ export const n5Lesson17: Lesson = {
   ],
   phrases: [
     {
-      word: 'どうしましたか。',
+      word: 'どうしましたか？',
       partOfSpeech: 'expression',
       meaning: { vi: 'Anh/Chị bị sao ạ? (hỏi khi thấy người kia không ổn)' }
     },
     {
-      word: '～が {痛|いた}いです。',
+      word: '～が{痛|いた}いです。',
       partOfSpeech: 'expression',
       meaning: { vi: 'Đau ~. (のどが 痛いです: đau họng, 痛い là tính từ い)' }
     },
@@ -215,59 +220,79 @@ export const n5Lesson17: Lesson = {
       title: { vi: 'Ở phòng khám' },
       speakers: [
         { id: 'nurse', name: '看護師', gender: 'female' },
-        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'maria', name: 'マリア', gender: 'female' },
         { id: 'doctor', name: '先生', gender: 'male' }
       ],
       lines: [
         {
           speakerId: 'nurse',
-          ja: 'どうしましたか。',
-          meaning: { vi: 'Anh bị sao ạ?' }
+          ja: '{健|けん}{康|こう}{保|ほ}{険|けん}{証|しょう}を{見|み}せてください。',
+          meaning: { vi: 'Chị cho tôi xem thẻ bảo hiểm y tế ạ.' }
         },
         {
-          speakerId: 'miller',
-          ja: 'のどが {痛|いた}いです。{熱|ねつ}も あります。',
-          meaning: { vi: 'Tôi đau họng. Tôi cũng bị sốt.' }
+          speakerId: 'maria',
+          ja: 'すみません、{忘|わす}れました。',
+          meaning: { vi: 'Xin lỗi, tôi quên mang rồi.' }
         },
         {
           speakerId: 'nurse',
-          ja: '{健|けん}{康|こう}{保|ほ}{険|けん}{証|しょう}を {見|み}せて ください。',
-          meaning: { vi: 'Anh cho tôi xem thẻ bảo hiểm y tế.' }
-        },
-        {
-          speakerId: 'miller',
-          ja: 'はい、どうぞ。',
-          meaning: { vi: 'Vâng, đây ạ.' }
+          ja: 'じゃ、{金|きん}{曜|よう}{日|び}までに{持|も}って{来|き}てください。',
+          meaning: { vi: 'Vậy chị mang đến chậm nhất là thứ Sáu nhé.' }
         },
         {
           speakerId: 'doctor',
-          ja: '{風|か}{邪|ぜ}ですね。{薬|くすり}を {飲|の}んで、2、3{日|にち} {休|やす}んで ください。',
-          meaning: { vi: 'Anh bị cảm. Anh uống thuốc và nghỉ hai, ba ngày nhé.' }
+          ja: 'どうしましたか？',
+          meaning: { vi: 'Chị bị sao ạ?' }
         },
         {
-          speakerId: 'miller',
-          ja: 'お{風|ふ}{呂|ろ}に {入|はい}っても いいですか。',
-          meaning: { vi: 'Tôi tắm bồn được không?' }
+          speakerId: 'maria',
+          ja: '{熱|ねつ}があります。のども{痛|いた}いです。',
+          meaning: { vi: 'Tôi bị sốt. Họng cũng đau.' }
         },
         {
           speakerId: 'doctor',
-          ja: 'いいえ、{今日|きょう}は {入|はい}らないで ください。お{大|だい}{事|じ}に。',
-          meaning: { vi: 'Không, hôm nay đừng tắm bồn. Giữ gìn sức khỏe nhé.' }
+          ja: '{風|か}{邪|ぜ}ですね。この{薬|くすり}を{飲|の}んでください。お{酒|さけ}は{飲|の}まないでください。',
+          meaning: { vi: 'Chị bị cảm rồi. Chị uống thuốc này nhé. Rượu thì chị đừng uống.' }
+        },
+        {
+          speakerId: 'maria',
+          ja: '{会|かい}{社|しゃ}を{休|やす}まなければなりませんか？',
+          meaning: { vi: 'Tôi có phải nghỉ làm không ạ?' }
+        },
+        {
+          speakerId: 'doctor',
+          ja: 'いいえ、{休|やす}まなくてもいいです。でも、{残|ざん}{業|ぎょう}しないでください。',
+          meaning: { vi: 'Không, chị không cần nghỉ. Nhưng chị đừng làm thêm giờ.' }
+        },
+        {
+          speakerId: 'maria',
+          ja: 'わかりました。ありがとうございました。',
+          meaning: { vi: 'Tôi hiểu rồi. Cảm ơn bác sĩ.' }
+        },
+        {
+          speakerId: 'doctor',
+          ja: 'お{大|だい}{事|じ}に。',
+          meaning: { vi: 'Chị giữ gìn sức khỏe nhé.' }
         }
       ]
     },
     {
       id: 'conv-lesson17-office',
-      title: { vi: 'Quy định ở công ty' },
+      title: { vi: 'Nộp báo cáo' },
       speakers: [
-        { id: 'boss', name: '課長', gender: 'male' },
-        { id: 'miller', name: 'ミラー', gender: 'male' }
+        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'boss', name: '課長', gender: 'male' }
       ],
       lines: [
         {
+          speakerId: 'miller',
+          ja: 'すみません、このレポートは{今日|きょう}、{出|だ}さなければなりませんか？',
+          meaning: { vi: 'Xin lỗi, báo cáo này có phải nộp hôm nay không ạ?' }
+        },
+        {
           speakerId: 'boss',
-          ja: 'レポートは {金|きん}{曜|よう}{日|び}までに {出|だ}さなければ なりません。',
-          meaning: { vi: 'Báo cáo phải nộp chậm nhất là thứ Sáu.' }
+          ja: 'いいえ、{今日|きょう}、{出|だ}さなくてもいいです。{金|きん}{曜|よう}{日|び}までに{出|だ}してください。',
+          meaning: { vi: 'Không, hôm nay chưa cần nộp. Anh nộp chậm nhất là thứ Sáu nhé.' }
         },
         {
           speakerId: 'miller',
@@ -276,13 +301,23 @@ export const n5Lesson17: Lesson = {
         },
         {
           speakerId: 'boss',
-          ja: 'ここは {禁|きん}{煙|えん}です。たばこを {吸|す}わないで ください。',
-          meaning: { vi: 'Ở đây cấm hút thuốc. Anh đừng hút thuốc.' }
+          ja: '{大|たい}{切|せつ}なレポートです。ですから、{忘|わす}れないでください。',
+          meaning: { vi: 'Đây là báo cáo quan trọng. Vì vậy anh đừng quên nhé.' }
+        },
+        {
+          speakerId: 'miller',
+          ja: 'はい。{今日|きょう}は{残|ざん}{業|ぎょう}しなければなりませんか？',
+          meaning: { vi: 'Vâng. Hôm nay tôi có phải làm thêm giờ không ạ?' }
         },
         {
           speakerId: 'boss',
-          ja: 'きょうは {残|ざん}{業|ぎょう}しなくても いいです。{早|はや}く {帰|かえ}って ください。',
-          meaning: { vi: 'Hôm nay anh không cần làm thêm giờ. Anh về sớm nhé.' }
+          ja: 'いいえ、{残|ざん}{業|ぎょう}しなくてもいいですよ。{早|はや}く{帰|かえ}ってください。',
+          meaning: { vi: 'Không, anh không cần làm thêm giờ đâu. Anh về sớm đi.' }
+        },
+        {
+          speakerId: 'miller',
+          ja: 'ありがとうございます。',
+          meaning: { vi: 'Cảm ơn anh.' }
         }
       ]
     },
@@ -296,17 +331,17 @@ export const n5Lesson17: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          ja: 'ミラーさんは {病|びょう}{気|き}です。{私|わたし}は とても {心|しん}{配|ぱい}して います。',
+          ja: 'ミラーさんは{病|びょう}{気|き}です。{私|わたし}はとても{心|しん}{配|ぱい}しています。',
           meaning: { vi: 'Anh Miller bị ốm. Tôi lo lắm.' }
         },
         {
           speakerId: 'yamada',
-          ja: '{心|しん}{配|ぱい}しないで ください。2、3{日|にち} {休|やす}みますから、{大|だい}{丈|じょう}{夫|ぶ}ですよ。',
+          ja: '{心|しん}{配|ぱい}しないでください。{2|に}、{3|さん}{日|にち}{休|やす}みますから、{大|だい}{丈|じょう}{夫|ぶ}ですよ。',
           meaning: { vi: 'Đừng lo. Anh ấy nghỉ hai, ba ngày nên sẽ ổn thôi.' }
         },
         {
           speakerId: 'lin',
-          ja: 'そうですか。じゃ、{私|わたし}は {薬|くすり}を {持|も}って {行|い}きます。',
+          ja: 'そうですか。じゃ、{私|わたし}は{薬|くすり}を{持|も}って{行|い}きます。',
           meaning: { vi: 'Vậy à. Thế tôi mang thuốc sang cho anh ấy.' }
         }
       ]
@@ -317,34 +352,34 @@ export const n5Lesson17: Lesson = {
       pattern: 'V-ない',
       flashcardSentences: [
         {
-          ja: 'きょうは お{酒|さけ}を {飲|の}まない。',
+          ja: '{今日|きょう}はお{酒|さけ}を{飲|の}まない。',
           meaning: { vi: 'Hôm nay tôi không uống rượu. (nói thân mật)' }
         }
       ],
       clozes: [
         {
-          before: '{今日|きょう}は {会|かい}{社|しゃ}へ ',
+          before: '{今日|きょう}は{会|かい}{社|しゃ}へ',
           answer: '{行|い}かない',
           after: '。',
           distractors: ['{行|い}きない', '{行|い}わない', '{行|い}くない'],
           meaning: { vi: 'Hôm nay tôi không đi làm. (nói thân mật)' }
         },
         {
-          before: '{朝|あさ}ごはんを ',
+          before: '{朝|あさ}ごはんを',
           answer: '{食|た}べない',
           after: '。',
           distractors: ['{食|た}べらない', '{食|た}べかない', '{食|た}べるない'],
           meaning: { vi: 'Tôi không ăn sáng. (nói thân mật)' }
         },
         {
-          before: '{今|こん}{晩|ばん} {宿|しゅく}{題|だい}を ',
+          before: '{今|こん}{晩|ばん}、{宿|しゅく}{題|だい}を',
           answer: 'しない',
           after: '。',
           distractors: ['さない', 'すない', 'しらない'],
           meaning: { vi: 'Tối nay tôi không làm bài tập. (nói thân mật)' }
         }
       ],
-      title: { vi: 'Thể phủ định (V-ない形)' },
+      title: { vi: 'Thể phủ định (thể ない)' },
       explanation: {
         vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ません. Thể ない còn là nền để ghép các mẫu ないでください, なければなりません, なくてもいいです trong bài này.'
       },
@@ -354,15 +389,15 @@ export const n5Lesson17: Lesson = {
       },
       examples: [
         {
-          ja: '{今日|きょう}は {会|かい}{社|しゃ}へ {行|い}かない。',
+          ja: '{今日|きょう}は{会|かい}{社|しゃ}へ{行|い}かない。',
           meaning: { vi: 'Hôm nay tôi không đi làm. (nói thân mật)' }
         },
         {
-          ja: '{朝|あさ}ごはんを {食|た}べない。',
+          ja: '{朝|あさ}ごはんを{食|た}べない。',
           meaning: { vi: 'Tôi không ăn sáng. (nói thân mật)' }
         },
         {
-          ja: '{田|た}{中|なか}さんは パーティーに {来|こ}ない。',
+          ja: '{田|た}{中|なか}さんはパーティーに{来|こ}ない。',
           meaning: { vi: 'Anh Tanaka không đến bữa tiệc. (nói thân mật)' }
         }
       ]
@@ -370,43 +405,43 @@ export const n5Lesson17: Lesson = {
     {
       pattern: 'V-ないで ください',
       flashcardSentences: [
-        { ja: '{心|しん}{配|ぱい}しないで ください。', meaning: { vi: 'Bạn đừng lo.' } }
+        { ja: '{心|しん}{配|ぱい}しないでください。', meaning: { vi: 'Đừng lo.' } }
       ],
       clozes: [
         {
-          before: 'ここで たばこを ',
+          before: 'ここでたばこを',
           answer: '{吸|す}わないで',
-          after: ' ください。',
+          after: 'ください。',
           distractors: ['{吸|す}いないで', '{吸|す}あないで', '{吸|す}わなくて'],
           meaning: { vi: 'Xin đừng hút thuốc ở đây.' }
         },
         {
           before: '{心|しん}{配|ぱい}',
           answer: 'しないで',
-          after: ' ください。',
+          after: 'ください。',
           distractors: ['しなくて', 'さないで', 'しないて'],
-          meaning: { vi: 'Xin đừng lo lắng.' }
+          meaning: { vi: 'Đừng lo.' }
         },
         {
-          before: '{今日|きょう}は お{風|ふ}{呂|ろ}に ',
+          before: '{今日|きょう}はお{風|ふ}{呂|ろ}に',
           answer: '{入|はい}らないで',
-          after: ' ください。',
+          after: 'ください。',
           distractors: ['{入|はい}りないで', '{入|はい}らなくて', '{入|はい}れないで'],
           meaning: { vi: 'Hôm nay anh/chị đừng tắm bồn.' }
         }
       ],
       title: { vi: 'Xin đừng ~ (V-ないでください)' },
       explanation: {
-        vi: 'Lấy thể ない rồi thêm で ください để lịch sự nhờ ai đó đừng làm gì. Đây là dạng phủ định của V-て ください.'
+        vi: 'Lấy thể ない rồi thêm で ください để lịch sự nhờ ai đó đừng làm gì. Đây là dạng phủ định của V-て ください. Mẫu này còn dùng để nói người nghe không cần làm vậy, chẳng hạn khi bảo ai đó đừng lo.'
       },
       examples: [
         {
-          ja: 'ここで たばこを {吸|す}わないで ください。',
+          ja: 'ここでたばこを{吸|す}わないでください。',
           meaning: { vi: 'Xin đừng hút thuốc ở đây.' }
         },
-        { ja: '{心|しん}{配|ぱい}しないで ください。', meaning: { vi: 'Xin đừng lo.' } },
+        { ja: '{心|しん}{配|ぱい}しないでください。', meaning: { vi: 'Đừng lo.' } },
         {
-          ja: '{今日|きょう}は お{風|ふ}{呂|ろ}に {入|はい}らないで ください。',
+          ja: '{今日|きょう}はお{風|ふ}{呂|ろ}に{入|はい}らないでください。',
           meaning: { vi: 'Hôm nay anh/chị đừng tắm bồn.' }
         }
       ]
@@ -415,63 +450,70 @@ export const n5Lesson17: Lesson = {
       pattern: 'V-なければ なりません',
       flashcardSentences: [
         {
-          ja: '{毎|まい}{日|にち} {薬|くすり}を {飲|の}まなければ なりません。',
+          ja: '{毎|まい}{日|にち}、{薬|くすり}を{飲|の}まなければなりません。',
           meaning: { vi: 'Tôi phải uống thuốc mỗi ngày. (nghĩa vụ, nói trang trọng)' }
         }
       ],
       clozes: [
         {
-          before: 'レポートは {金|きん}{曜|よう}{日|び}までに ',
+          before: 'レポートは{金|きん}{曜|よう}{日|び}までに',
           answer: '{出|だ}さなければ',
-          after: ' なりません。',
+          after: 'なりません。',
           distractors: ['{出|だ}しなければ', '{出|だ}さないで', '{出|だ}さなくても'],
           meaning: { vi: 'Báo cáo phải nộp chậm nhất là thứ Sáu.' }
         },
         {
-          before: '{病|びょう}{気|き}ですから、{薬|くすり}を {飲|の}ま',
-          answer: 'なければ なりません',
+          before: '{病|びょう}{気|き}ですから、{薬|くすり}を{飲|の}ま',
+          answer: 'なければなりません',
           after: '。',
-          distractors: ['なくても いいです', 'ないで ください', 'なければ いけませんか'],
+          distractors: ['なくてもいいです', 'ないでください', 'なければなりませんか'],
           meaning: { vi: 'Vì bị ốm nên tôi phải uống thuốc.' }
         },
         {
-          before: 'あした {朝|あさ} 6{時|じ}に ',
+          before: 'あした、{朝|あさ}{6|ろく}{時|じ}に',
           answer: '{起|お}きなければ',
-          after: ' なりません。',
+          after: 'なりません。',
           distractors: ['{起|お}かなければ', '{起|お}きないで', '{起|お}きなくても'],
           meaning: { vi: 'Sáng mai tôi phải dậy lúc 6 giờ.' }
         }
       ],
       title: { vi: 'Phải ~ (V-なければなりません)' },
       explanation: {
-        vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません. Ví dụ: {書|か}かない -> {書|か}かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được". Dạng rút gọn thân mật: V-なきゃ.'
+        vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません. Ví dụ: {書|か}かない → {書|か}かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được". Câu có ない và ません nhưng không phải câu phủ định. Cách nói khác cùng nghĩa: V-ないと いけません.'
       },
 
       examples: [
         {
-          ja: 'レポートは {金|きん}{曜|よう}{日|び}までに {出|だ}さなければ なりません。',
+          ja: 'レポートは{金|きん}{曜|よう}{日|び}までに{出|だ}さなければなりません。',
           meaning: { vi: 'Báo cáo phải nộp chậm nhất là thứ Sáu.' }
         },
         {
-          ja: '{病|びょう}{気|き}ですから、{薬|くすり}を {飲|の}まなければ なりません。',
-          meaning: { vi: 'Bị bệnh nên phải uống thuốc.' }
+          ja: '{病|びょう}{気|き}ですから、{薬|くすり}を{飲|の}まなければなりません。',
+          meaning: { vi: 'Vì bị ốm nên tôi phải uống thuốc.' }
+        },
+        {
+          ja: 'パスポートを{見|み}せないといけません。',
+          meaning: { vi: 'Tôi phải cho xem hộ chiếu.' }
         }
       ],
       answers: {
+        explanation: {
+          vi: 'Phải làm thì trả lời はい、～なければ なりません, hoặc nhờ thẳng bằng はい、V-て ください. Không cần làm thì xem điểm tiếp theo.'
+        },
         examples: [
           {
-            ja: '{健|けん}{康|こう}{保|ほ}{険|けん}{証|しょう}を {持|も}って {来|こ}なければ なりませんか。',
+            ja: '{健|けん}{康|こう}{保|ほ}{険|けん}{証|しょう}を{持|も}って{来|こ}なければなりませんか？',
             meaning: { vi: 'Tôi có phải mang thẻ bảo hiểm y tế đến không?' },
 
             dialogueGroup: 'qa-17-3-1',
             speaker: { name: 'ミラー', gender: 'male' }
           },
           {
-            ja: 'はい、{持|も}って {来|き}て ください。',
+            ja: 'はい、{持|も}って{来|き}てください。',
             meaning: { vi: 'Vâng, anh/chị mang đến nhé.' },
 
             dialogueGroup: 'qa-17-3-1',
-            speaker: { name: 'うけつけ', gender: 'female' }
+            speaker: { name: '受付', gender: 'female' }
           }
         ]
       }
@@ -480,36 +522,38 @@ export const n5Lesson17: Lesson = {
       pattern: 'V-なくても いいです',
       flashcardSentences: [
         {
-          ja: 'あしたは {来|こ}なくても いいです。',
+          ja: 'あしたは{来|こ}なくてもいいです。',
           meaning: { vi: 'Ngày mai bạn không cần đến.' }
         },
         {
-          ja: 'あした {来|こ}なければ なりませんか。',
+          ja: 'あした{来|こ}なければなりませんか？',
           meaning: { vi: 'Ngày mai tôi có phải đến không?' }
         }
       ],
       clozes: [
         {
-          before: 'きょうは {残|ざん}{業|ぎょう}し',
+          before: '{今日|きょう}は{残|ざん}{業|ぎょう}し',
           answer: 'なくても',
-          after: ' いいです。',
+          after: 'いいです。',
           distractors: ['なければ', 'ないで', 'ても'],
-          meaning: { vi: 'Hôm nay không cần làm thêm giờ.' }
+          meaning: { vi: 'Hôm nay anh/chị không cần làm thêm giờ.' }
         },
         {
-          before: '{問|もん}{題|だい}の {答|こた}えは ',
+          before: '{問|もん}{題|だい}の{答|こた}えは',
           answer: '{覚|おぼ}えなくても',
-          after: ' いいです。',
+          after: 'いいです。',
           distractors: ['{覚|おぼ}えても', '{覚|おぼ}えらなくても', '{覚|おぼ}えなければ'],
           meaning: { vi: 'Không cần học thuộc câu trả lời.' }
         },
         {
           before:
-            '「あした {出|しゅっ}{張|ちょう}しなくても いいですか。」「はい、{出|しゅっ}{張|ちょう}しなくても ',
+            '「あした{出|しゅっ}{張|ちょう}しなくてもいいですか？」「はい、{出|しゅっ}{張|ちょう}しなくても',
           answer: 'いいです',
           after: '。」',
           distractors: ['いけません', 'なりません', 'いいですか'],
-          meaning: { vi: 'Ngày mai tôi không cần đi công tác có được không? - Vâng, không cần.' }
+          meaning: {
+            vi: 'Ngày mai tôi không đi công tác có được không? - Được, anh/chị không cần đi.'
+          }
         }
       ],
       title: { vi: 'Không cần ~ (V-なくてもいいです)' },
@@ -519,29 +563,29 @@ export const n5Lesson17: Lesson = {
 
       examples: [
         {
-          ja: 'きょうは {残|ざん}{業|ぎょう}しなくても いいです。',
+          ja: '{今日|きょう}は{残|ざん}{業|ぎょう}しなくてもいいです。',
           meaning: { vi: 'Hôm nay anh/chị không cần làm thêm giờ.' }
         },
         {
-          ja: '{問|もん}{題|だい}の {答|こた}えは {覚|おぼ}えなくても いいです。',
+          ja: '{問|もん}{題|だい}の{答|こた}えは{覚|おぼ}えなくてもいいです。',
           meaning: { vi: 'Không cần học thuộc câu trả lời.' }
         }
       ],
       answers: {
         explanation: {
-          vi: 'Được hỏi 〜なければ なりませんか (có phải làm không?): phải làm thì はい、〜なければ なりません, không cần thì いいえ、〜なくても いいです.\nĐược hỏi 〜なくても いいですか (không làm có được không?): được thì はい、〜なくても いいです, không được thì いいえ、〜なければ なりません.'
+          vi: 'Được hỏi ～なければ なりませんか (có phải làm không?): phải làm thì はい、～なければ なりません, không cần thì いいえ、～なくても いいです.\nĐược hỏi ～なくても いいですか (không làm có được không?): được thì はい、～なくても いいです, không được thì いいえ、～なければ なりません.'
         },
         examples: [
           {
-            ja: '{明|あ}{日|した} {出|しゅっ}{張|ちょう}しなくても いいですか。',
+            ja: 'あした{出|しゅっ}{張|ちょう}しなくてもいいですか？',
             meaning: { vi: 'Ngày mai tôi không đi công tác có được không?' },
 
             dialogueGroup: 'qa-17-4-1',
             speaker: { name: '鈴木', gender: 'male' }
           },
           {
-            ja: 'はい、{出|しゅっ}{張|ちょう}しなくても いいです。',
-            meaning: { vi: 'Vâng, anh/chị không cần đi công tác.' },
+            ja: 'はい、{出|しゅっ}{張|ちょう}しなくてもいいです。',
+            meaning: { vi: 'Được, anh/chị không cần đi công tác.' },
 
             dialogueGroup: 'qa-17-4-1',
             speaker: { name: '課長', gender: 'male' }
@@ -553,33 +597,35 @@ export const n5Lesson17: Lesson = {
       pattern: 'Topic は (を→は)',
       flashcardSentences: [
         {
-          ja: '{肉|にく}は {食|た}べますが、{魚|さかな}は {食|た}べません。',
+          ja: '{肉|にく}は{食|た}べますが、{魚|さかな}は{食|た}べません。',
           meaning: { vi: 'Thịt thì tôi ăn, nhưng cá thì không.' }
         }
       ],
       clozes: [
         {
-          before: '{私|わたし}は {毎|まい}{日|にち} コーヒーを {飲|の}みます。お{茶|ちゃ}',
+          before: '{私|わたし}は{毎|まい}{日|にち}コーヒーを{飲|の}みます。お{茶|ちゃ}',
           answer: 'は',
-          after: ' {飲|の}みません。',
+          after: '{飲|の}みません。',
           distractors: ['を', 'が', 'も'],
           meaning: {
             vi: 'Ngày nào tôi cũng uống cà phê. Còn trà thì tôi không uống. (đối lập với cà phê)'
           }
         },
         {
-          before: '{肉|にく}は {食|た}べます。{魚|さかな}',
+          before: '{肉|にく}は{食|た}べます。{魚|さかな}',
           answer: 'は',
-          after: ' {食|た}べません。',
+          after: '{食|た}べません。',
           distractors: ['を', 'が', 'も'],
           meaning: { vi: 'Thịt thì tôi ăn. Còn cá thì tôi không ăn. (đối lập với thịt)' }
         },
         {
           before: '{上|うわ}{着|ぎ}',
           answer: 'は',
-          after: ' {脱|ぬ}いで ください。{下|した}{着|ぎ}は {脱|ぬ}がなくても いいです。',
+          after: '{脱|ぬ}いでください。{下|した}{着|ぎ}は{脱|ぬ}がなくてもいいです。',
           distractors: ['を', 'が', 'も'],
-          meaning: { vi: 'Áo khoác thì hãy cởi ra. Đồ lót thì không cần cởi. (đối lập hai thứ)' }
+          meaning: {
+            vi: 'Áo khoác thì anh/chị cởi ra. Đồ lót thì không cần cởi. (đối lập hai thứ)'
+          }
         }
       ],
       title: { vi: 'Đưa chủ đề lên (を→は)' },
@@ -588,16 +634,20 @@ export const n5Lesson17: Lesson = {
       },
       examples: [
         {
-          ja: '{私|わたし}は {毎|まい}{日|にち} コーヒーを {飲|の}みます。お{茶|ちゃ}は {飲|の}みません。',
-          meaning: { vi: 'Tôi uống cà phê mỗi ngày. Còn trà thì không uống.' }
+          ja: '{私|わたし}は{毎|まい}{日|にち}コーヒーを{飲|の}みます。お{茶|ちゃ}は{飲|の}みません。',
+          meaning: { vi: 'Ngày nào tôi cũng uống cà phê. Còn trà thì tôi không uống.' }
         },
         {
-          ja: '{肉|にく}は {食|た}べます。{魚|さかな}は {食|た}べません。',
-          meaning: { vi: 'Thịt thì tôi ăn. Cá thì tôi không ăn.' }
+          ja: '{肉|にく}は{食|た}べます。{魚|さかな}は{食|た}べません。',
+          meaning: { vi: 'Thịt thì tôi ăn. Còn cá thì tôi không ăn.' }
         },
         {
-          ja: '{上|うわ}{着|ぎ}は {脱|ぬ}いで ください。{下|した}{着|ぎ}は {脱|ぬ}がなくても いいです。',
+          ja: '{上|うわ}{着|ぎ}は{脱|ぬ}いでください。{下|した}{着|ぎ}は{脱|ぬ}がなくてもいいです。',
           meaning: { vi: 'Áo khoác thì anh/chị cởi ra. Đồ lót thì không cần cởi.' }
+        },
+        {
+          ja: '{資|し}{料|りょう}はここに{置|お}いてください。',
+          meaning: { vi: 'Tài liệu thì anh/chị để ở đây nhé.' }
         }
       ]
     },
@@ -605,29 +655,29 @@ export const n5Lesson17: Lesson = {
       pattern: 'N までに V',
       flashcardSentences: [
         {
-          ja: '6{時|じ}までに {帰|かえ}らなければ なりません。',
+          ja: '{6|ろく}{時|じ}までに{帰|かえ}らなければなりません。',
           meaning: { vi: 'Tôi phải về nhà chậm nhất là 6 giờ. (nghĩa vụ, nói trang trọng)' }
         }
       ],
       clozes: [
         {
-          before: 'レポートは {来|らい}{週|しゅう}の {月|げつ}{曜|よう}{日|び}',
+          before: 'レポートは{来|らい}{週|しゅう}の{月|げつ}{曜|よう}{日|び}',
           answer: 'までに',
-          after: ' {出|だ}して ください。',
+          after: '{出|だ}してください。',
           distractors: ['まで', 'に', 'から'],
-          meaning: { vi: 'Hãy nộp báo cáo chậm nhất là thứ Hai tuần sau. (hạn chót)' }
+          meaning: { vi: 'Anh/Chị nộp báo cáo chậm nhất là thứ Hai tuần sau nhé. (hạn chót)' }
         },
         {
-          before: '5{時|じ}',
+          before: '{5|ご}{時|じ}',
           answer: 'まで',
-          after: ' ここで {待|ま}って ください。',
+          after: 'ここで{待|ま}ってください。',
           distractors: ['までに', 'に', 'から'],
           meaning: { vi: 'Hãy đợi ở đây đến 5 giờ. (đợi suốt cho đến lúc đó)' }
         },
         {
-          before: '{本|ほん}は {金|きん}{曜|よう}{日|び}',
+          before: '{本|ほん}は{金|きん}{曜|よう}{日|び}',
           answer: 'までに',
-          after: ' {返|かえ}して ください。',
+          after: '{返|かえ}してください。',
           distractors: ['まで', 'から', 'で'],
           meaning: { vi: 'Hãy trả sách chậm nhất là thứ Sáu. (hạn chót)' }
         }
@@ -639,25 +689,25 @@ export const n5Lesson17: Lesson = {
 
       examples: [
         {
-          ja: 'レポートは {来|らい}{週|しゅう}の {月|げつ}{曜|よう}{日|び}までに {出|だ}してください。',
+          ja: 'レポートは{来|らい}{週|しゅう}の{月|げつ}{曜|よう}{日|び}までに{出|だ}してください。',
           meaning: { vi: 'Anh/Chị nộp báo cáo chậm nhất là thứ Hai tuần sau nhé.' }
         },
         {
-          ja: 'あしたは 6{時|じ}までに {起|お}きなければ なりません。',
+          ja: 'あしたは{6|ろく}{時|じ}までに{起|お}きなければなりません。',
           meaning: { vi: 'Ngày mai tôi phải dậy chậm nhất là 6 giờ.' }
         }
       ],
       answers: {
         examples: [
           {
-            ja: '{本|ほん}は いつまでに {返|かえ}さなければ なりませんか。',
+            ja: '{本|ほん}はいつまでに{返|かえ}さなければなりませんか？',
             meaning: { vi: 'Tôi phải trả sách chậm nhất là khi nào?' },
 
             dialogueGroup: 'qa-17-6-1',
             speaker: { name: 'トム', gender: 'male' }
           },
           {
-            ja: '{来|らい}{週|しゅう}の {水|すい}{曜|よう}{日|び}までに {返|かえ}して ください。',
+            ja: '{来|らい}{週|しゅう}の{水|すい}{曜|よう}{日|び}までに{返|かえ}してください。',
             meaning: { vi: 'Anh/Chị trả chậm nhất là thứ Tư tuần sau nhé.' },
 
             dialogueGroup: 'qa-17-6-1',
@@ -665,97 +715,6 @@ export const n5Lesson17: Lesson = {
           }
         ]
       }
-    }
-  ],
-  reference: [
-    {
-      kind: 'vocab',
-      title: { vi: 'Cơ thể và bệnh tật' },
-      includeInQuiz: false,
-      intro: { vi: 'Triệu chứng và bệnh thường gặp khi mô tả tình trạng sức khỏe.' },
-      items: [
-        {
-          word: '{頭|あたま}が {痛|いた}い',
-          partOfSpeech: 'expression',
-          meaningPartOfSpeech: { vi: 'adjective' },
-          meaning: { vi: 'đau đầu' }
-        },
-        {
-          word: 'おなかが {痛|いた}い',
-          partOfSpeech: 'expression',
-          meaningPartOfSpeech: { vi: 'adjective' },
-          meaning: { vi: 'đau bụng' }
-        },
-        {
-          word: '{歯|は}が {痛|いた}い',
-          partOfSpeech: 'expression',
-          meaningPartOfSpeech: { vi: 'adjective' },
-          meaning: { vi: 'đau răng' }
-        },
-        {
-          word: 'のどが {痛|いた}い',
-          partOfSpeech: 'expression',
-          meaningPartOfSpeech: { vi: 'adjective' },
-          meaning: { vi: 'đau họng' }
-        },
-        {
-          word: '{熱|ねつ}が ある',
-          partOfSpeech: 'expression',
-          meaningPartOfSpeech: { vi: 'verb' },
-          meaning: { vi: 'bị sốt' }
-        },
-        {
-          word: '{咳|せき}',
-          partOfSpeech: 'noun',
-          meaningPartOfSpeech: { vi: 'verb' },
-          meaning: { vi: 'cơn ho' }
-        },
-        {
-          word: '{鼻|はな}{水|みず}',
-          partOfSpeech: 'noun',
-          meaningPartOfSpeech: { vi: 'verb' },
-          meaning: { vi: 'sổ mũi' }
-        },
-        {
-          word: '{風|か}{邪|ぜ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'bệnh cảm' }
-        },
-        {
-          word: 'インフルエンザ',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'influenza - cúm' }
-        },
-        {
-          word: '{花|か}{粉|ふん}{症|しょう}',
-          partOfSpeech: 'noun',
-          meaningPartOfSpeech: { vi: 'verb' },
-          meaning: { vi: 'dị ứng phấn hoa' }
-        },
-        {
-          word: '{背|せ}{中|なか}が {痛|いた}い',
-          partOfSpeech: 'expression',
-          meaningPartOfSpeech: { vi: 'adjective' },
-          meaning: { vi: 'đau lưng' }
-        },
-        {
-          word: '{目|め}が {痛|いた}い',
-          partOfSpeech: 'expression',
-          meaningPartOfSpeech: { vi: 'adjective' },
-          meaning: { vi: 'đau mắt' }
-        },
-        {
-          word: '{耳|みみ}が {痛|いた}い',
-          partOfSpeech: 'expression',
-          meaningPartOfSpeech: { vi: 'adjective' },
-          meaning: { vi: 'đau tai' }
-        },
-        {
-          word: '{薬|くすり}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'thuốc (chữa bệnh)' }
-        }
-      ]
     }
   ]
 };

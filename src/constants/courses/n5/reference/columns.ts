@@ -27,7 +27,7 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
           },
           {
             ja: 'わたしは {先|せん}{週|しゅう} ディズニーランドへ {行|い}きました。',
-            meaning: { vi: 'Tuần trước tôi đã đi đến Disneyland.' }
+            meaning: { vi: 'Tuần trước tôi đi Disneyland.' }
           }
         ]
       },
@@ -88,7 +88,7 @@ export const n5ReferenceColumns: ReferenceArticle[] = [
           { ja: 'あっ、{雨|あめ}が {降|ふ}っています。', meaning: { vi: 'Ối, trời đang mưa.' } },
           {
             ja: 'きのう {太|た}{郎|ろう}が {来|き}ました。',
-            meaning: { vi: 'Hôm qua Taro đã đến.' }
+            meaning: { vi: 'Hôm qua Taro đến.' }
           },
           {
             ja: '{来|らい}{週|しゅう} パーティーがあります。',

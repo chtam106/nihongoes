@@ -343,8 +343,18 @@ export const n5Lesson9: Lesson = {
         },
         {
           speakerId: 'lin',
-          ja: 'カラオケはあまり{好|す}きじゃありません。{歌|うた}が{下|へ}{手|た}ですから。',
-          meaning: { vi: 'Karaoke thì tôi không thích lắm. Vì tôi hát kém.' }
+          ja: 'カラオケはあまり{好|す}きじゃありません。',
+          meaning: { vi: 'Karaoke thì tôi không thích lắm.' }
+        },
+        {
+          speakerId: 'ken',
+          ja: 'どうしてですか？',
+          meaning: { vi: 'Tại sao vậy?' }
+        },
+        {
+          speakerId: 'lin',
+          ja: '{歌|うた}が{下|へ}{手|た}ですから、{全|ぜん}{然|ぜん}{行|い}きません。',
+          meaning: { vi: 'Tôi hát kém nên chẳng đi bao giờ.' }
         }
       ]
     },
@@ -370,6 +380,13 @@ export const n5Lesson9: Lesson = {
           speakerId: 'mai',
           ja: 'はい、{好|す}きですが、{下|へ}{手|た}です。{漢|かん}{字|じ}も{下|へ}{手|た}です。',
           meaning: { vi: 'Có, tôi thích nhưng vẽ kém. Chữ Hán tôi viết cũng kém.' }
+        },
+        {
+          speakerId: 'alex',
+          ja: '{私|わたし}もです。ひらがなはよくわかりますが、{漢|かん}{字|じ}は{全|ぜん}{然|ぜん}わかりません。',
+          meaning: {
+            vi: 'Tôi cũng vậy. Hiragana thì tôi hiểu rõ, nhưng chữ Hán thì chẳng hiểu gì cả.'
+          }
         }
       ]
     }

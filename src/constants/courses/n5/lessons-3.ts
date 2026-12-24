@@ -82,7 +82,7 @@ export const n5Lesson3: Lesson = {
       word: '{受|うけ}{付|つけ}',
       partOfSpeech: 'noun',
 
-      meaning: { vi: 'quầy tiếp tân' }
+      meaning: { vi: 'quầy lễ tân' }
     },
     {
       word: 'ロビー',
@@ -175,7 +175,7 @@ export const n5Lesson3: Lesson = {
       word: '{売|う}り{場|ば}',
       partOfSpeech: 'noun',
 
-      meaning: { vi: 'quầy hàng, khu bán' }
+      meaning: { vi: 'quầy bán (đứng sau tên hàng, như quầy bán rượu vang)' }
     },
     {
       word: '{地|ち}{下|か}',
@@ -188,7 +188,7 @@ export const n5Lesson3: Lesson = {
       partOfSpeech: 'suffix',
       speech: 'かい',
 
-      meaning: { vi: 'tầng thứ ~' }
+      meaning: { vi: 'tầng ~ (đứng sau số)' }
     },
     {
       word: '{何|なん}{階|がい}',
@@ -239,7 +239,7 @@ export const n5Lesson3: Lesson = {
     {
       word: 'お{願|ねが}いします。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Làm ơn / nhờ bạn.' }
+      meaning: { vi: 'Nhờ anh/chị ạ. / Làm ơn.' }
     },
     {
       word: 'すみません。',
@@ -288,8 +288,18 @@ export const n5Lesson3: Lesson = {
         },
         {
           speakerId: 'customer',
-          ja: 'これをください。',
-          meaning: { vi: 'Cho tôi cái này.' }
+          ja: 'これはどこのネクタイですか？',
+          meaning: { vi: 'Đây là cà vạt của nước nào?' }
+        },
+        {
+          speakerId: 'clerk',
+          ja: 'アメリカのです。',
+          meaning: { vi: 'Hàng Mỹ ạ.' }
+        },
+        {
+          speakerId: 'customer',
+          ja: 'じゃ、これをください。',
+          meaning: { vi: 'Vậy cho tôi cái này.' }
         }
       ]
     },
@@ -318,8 +328,48 @@ export const n5Lesson3: Lesson = {
         },
         {
           speakerId: 'reception',
-          ja: '{会|かい}{議|ぎ}{室|しつ}はそちらです。',
-          meaning: { vi: 'Phòng họp ở phía đó.' }
+          ja: '{会|かい}{議|ぎ}{室|しつ}は{3階|さんがい}です。エレベーターはそちらです。',
+          meaning: { vi: 'Phòng họp ở tầng 3. Thang máy ở phía đó.' }
+        }
+      ]
+    },
+    {
+      id: 'conv-lesson3-getting-to-know',
+      title: { vi: 'Hỏi thăm' },
+      speakers: [
+        { id: 'yamada', name: '山田', gender: 'male' },
+        { id: 'maria', name: 'マリア', gender: 'female' }
+      ],
+      lines: [
+        {
+          speakerId: 'yamada',
+          ja: '{失|しつ}{礼|れい}ですが、お{国|くに}はどちらですか？',
+          meaning: { vi: 'Xin lỗi, chị là người nước nào ạ?' }
+        },
+        {
+          speakerId: 'maria',
+          ja: 'ブラジルです。',
+          meaning: { vi: 'Tôi đến từ Brazil.' }
+        },
+        {
+          speakerId: 'yamada',
+          ja: '{会|かい}{社|しゃ}はどちらですか？',
+          meaning: { vi: 'Chị làm ở công ty nào?' }
+        },
+        {
+          speakerId: 'maria',
+          ja: 'さくら{商|しょう}{事|じ}です。',
+          meaning: { vi: 'Tôi làm ở công ty Sakura.' }
+        },
+        {
+          speakerId: 'yamada',
+          ja: '{事|じ}{務|む}{所|しょ}は{何|なん}{階|がい}ですか？',
+          meaning: { vi: 'Văn phòng ở tầng mấy ạ?' }
+        },
+        {
+          speakerId: 'maria',
+          ja: '{5|ご}{階|かい}です。',
+          meaning: { vi: 'Ở tầng 5.' }
         }
       ]
     }
@@ -328,7 +378,7 @@ export const n5Lesson3: Lesson = {
     {
       pattern: 'ここ / そこ / あそこ / こちら / そちら / あちら',
       flashcardSentences: [
-        { ja: '{受|うけ}{付|つけ}はこちらです。', meaning: { vi: 'Quầy tiếp tân ở phía này.' } },
+        { ja: '{受|うけ}{付|つけ}はこちらです。', meaning: { vi: 'Quầy lễ tân ở phía này.' } },
         { ja: 'ここは{食|しょく}{堂|どう}です。', meaning: { vi: 'Chỗ này là nhà ăn.' } },
         { ja: 'トイレはあそこです。', meaning: { vi: 'Nhà vệ sinh ở đằng kia.' } }
       ],
@@ -357,7 +407,7 @@ export const n5Lesson3: Lesson = {
       ],
       title: { vi: 'ここ / そこ / あそこ / こちら / そちら / あちら' },
       explanation: {
-        vi: 'Các từ này chỉ địa điểm. ここ gần người nói, そこ gần người nghe, あそこ xa cả hai. Khi hai người ở cùng một chỗ thì ここ là chỗ cả hai đang đứng, そこ là chỗ hơi xa, あそこ là chỗ xa hẳn. こちら/そちら/あちら là dạng lịch sự và cũng dùng để chỉ phương hướng. こちら khi giới thiệu người (こちらは ～さんです) cũng chính là từ này.\nCác nhóm từ này theo cùng một kiểu:\n- Đồ vật: これ, それ, あれ, どれ.\n- Đứng trước danh từ: この, その, あの, どの.\n- Nơi chốn: ここ, そこ, あそこ, どこ. "Đây là phòng học" thì dùng ここ, không dùng これ.\n- Phương hướng, nơi chốn lịch sự: こちら, そちら, あちら, どちら.'
+        vi: 'Các từ này chỉ địa điểm. ここ gần người nói, そこ gần người nghe, あそこ xa cả hai. Khi hai người ở cùng một chỗ thì ここ là chỗ cả hai đang đứng, そこ là chỗ hơi xa, あそこ là chỗ xa hẳn. こちら/そちら/あちら là dạng lịch sự và cũng dùng để chỉ phương hướng. こちら còn dùng để giới thiệu người: こちらは ～さんです (Đây là anh/chị ~).\nCác nhóm từ này theo cùng một kiểu:\n- Đồ vật: これ, それ, あれ, どれ.\n- Đứng trước danh từ: この, その, あの, どの.\n- Nơi chốn: ここ, そこ, あそこ, どこ. "Đây là phòng học" thì dùng ここ, không dùng これ.\n- Phương hướng, nơi chốn lịch sự: こちら, そちら, あちら, どちら.'
       },
       examples: [
         { ja: 'ここは{教|きょう}{室|しつ}です。', meaning: { vi: 'Đây là phòng học.' } },
@@ -396,7 +446,7 @@ export const n5Lesson3: Lesson = {
       ],
       title: { vi: 'Danh từ は です (địa điểm)' },
       explanation: {
-        vi: 'N は (nơi chốn) です: N ở (nơi chốn). Vật hoặc người đứng trước với は, nơi chốn đứng trước です. Đây là cách trả lời câu hỏi どこですか. Số tầng ghép với {階|かい}. Một số tầng bị biến âm: 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい) và 10 (じゅっかい).'
+        vi: 'N は (nơi chốn) です: N ở (nơi chốn). Vật hoặc người đứng trước với は, nơi chốn đứng trước です. Đây là cách trả lời câu hỏi どこですか. Số tầng ghép với {階|かい}. Một số tầng bị biến âm: 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい) và 10 (じゅっかい). Cách đọc số xem ở phần Tham khảo của bài 1. Tầng hầm thì thêm {地|ち}{下|か} vào trước: {地|ち}{下|か}{1階|いっかい} (tầng hầm 1).'
       },
       examples: [
         { ja: 'お{手|て}{洗|あら}いはあそこです。', meaning: { vi: 'Nhà vệ sinh ở đằng kia.' } },
@@ -449,7 +499,7 @@ export const n5Lesson3: Lesson = {
       ],
       title: { vi: 'どこ / どちら (câu hỏi)' },
       explanation: {
-        vi: 'どこ hỏi vật, người hoặc địa điểm ở đâu. どちら lịch sự hơn, hỏi được phương hướng hoặc vị trí. Khi hỏi tên nước, trường, công ty hay tổ chức tương tự, dùng どこ hoặc どちら thay vì なん ({会|かい}{社|しゃ}は どちらですか).'
+        vi: 'どこ hỏi vật, người hoặc địa điểm ở đâu. どちら lịch sự hơn, hỏi được phương hướng hoặc vị trí. Khi hỏi tên nước, trường, công ty hay tổ chức tương tự, dùng どこ hoặc どちら thay vì なん ({会|かい}{社|しゃ}は どちらですか). Câu ví dụ này thường dùng để hỏi tên công ty, không phải hỏi địa chỉ.'
       },
       examples: [],
       answers: {

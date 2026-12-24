@@ -308,7 +308,7 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
         scene: ['{女|おんな}の {人|ひと}が {話|はな}して います。', 'Người phụ nữ đang nói.'],
         question: [
           '{女|おんな}の {人|ひと}は きのうの よる {何|なに}を {食|た}べましたか。',
-          'Tối qua người phụ nữ đã ăn gì?'
+          'Tối qua người phụ nữ ăn gì?'
         ],
         talk: [
           [

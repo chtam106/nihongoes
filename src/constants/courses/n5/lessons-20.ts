@@ -30,11 +30,6 @@ export const n5Lesson20: Lesson = {
       meaning: { vi: 'sửa chữa (máy móc, xe, nhà)' }
     },
     {
-      word: '{電|でん}{話|わ}します',
-      partOfSpeech: 'verb',
-      meaning: { vi: 'gọi điện' }
-    },
-    {
       word: '{僕|ぼく}',
       partOfSpeech: 'pronoun',
       meaning: { vi: 'tôi, tớ (thân mật, nam giới)' }
@@ -128,7 +123,9 @@ export const n5Lesson20: Lesson = {
       word: '～けど',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: { vi: 'conjunction' },
-      meaning: { vi: 'nhưng mà (cách nói thân mật, nối hai ý trái ngược)' }
+      meaning: {
+        vi: 'nhưng mà (cách nói thân mật, nối hai ý trái ngược, hoặc để mở đầu câu rủ, câu hỏi)'
+      }
     },
     {
       word: 'いろいろ',
@@ -139,7 +136,7 @@ export const n5Lesson20: Lesson = {
   ],
   phrases: [
     {
-      word: '{国|くに}へ {帰|かえ}るの？',
+      word: '{国|くに}へ{帰|かえ}るの？',
       partOfSpeech: 'expression',
       meaning: { vi: 'Cậu về nước à?' }
     },
@@ -159,15 +156,15 @@ export const n5Lesson20: Lesson = {
       meaning: { vi: 'nếu bạn thích thì (nói khi mời, rủ, cứ học cả cụm)' }
     },
     {
-      word: 'お{腹|なか}が いっぱい です。',
+      word: 'お{腹|なか}がいっぱいです。',
       partOfSpeech: 'expression',
       meaning: { vi: 'Tôi no rồi. (いっぱい ở đây là "đầy", nghĩa đen: bụng đầy)' }
     }
   ],
   conversation: [
     {
-      id: 'conv-lesson20-visa',
-      title: { vi: 'Có cần visa không?' },
+      id: 'conv-lesson20-trip',
+      title: { vi: 'Cậu đang tìm hiểu gì đấy?' },
       speakers: [
         { id: 'tanaka', name: '田中', gender: 'male' },
         { id: 'miller', name: 'ミラー', gender: 'male' }
@@ -175,58 +172,98 @@ export const n5Lesson20: Lesson = {
       lines: [
         {
           speakerId: 'tanaka',
-          ja: 'ミラーくん、{夏|なつ}{休|やす}みは {国|くに}へ {帰|かえ}るの？',
-          meaning: { vi: 'Miller, nghỉ hè cậu về nước à?' }
+          ja: 'ミラー{君|くん}、{何|なに}{調|しら}べてるの？',
+          meaning: { vi: 'Miller, cậu đang tìm hiểu gì đấy?' }
         },
         {
           speakerId: 'miller',
-          ja: 'ううん、{帰|かえ}らない。{友|とも}{達|だち}と {韓|かん}{国|こく}へ {行|い}く。',
-          meaning: { vi: 'Không, tớ không về. Tớ đi Hàn Quốc với bạn bè.' }
+          ja: '{飛|ひ}{行|こう}{機|き}の{時|じ}{間|かん}。',
+          meaning: { vi: 'Giờ máy bay.' }
         },
         {
           speakerId: 'tanaka',
-          ja: 'いいね。ビザ {要|い}る？',
+          ja: '{国|くに}へ{帰|かえ}るの？',
+          meaning: { vi: 'Cậu về nước à?' }
+        },
+        {
+          speakerId: 'miller',
+          ja: 'ううん、{帰|かえ}らない。{来|らい}{月|げつ}の{初|はじ}めに、{友|とも}{達|だち}と{韓|かん}{国|こく}へ{行|い}く。',
+          meaning: { vi: 'Không, tớ không về. Đầu tháng sau tớ đi Hàn Quốc với bạn bè.' }
+        },
+        {
+          speakerId: 'tanaka',
+          ja: 'いいね。ビザ{要|い}る？',
           meaning: { vi: 'Thích nhỉ. Có cần visa không?' }
         },
         {
           speakerId: 'miller',
-          ja: 'ううん。ビザは {要|い}らないけど、パスポートは {要|い}る。',
-          meaning: { vi: 'Không. Không cần visa nhưng cần hộ chiếu.' }
+          ja: 'ううん、{要|い}らない。',
+          meaning: { vi: 'Không, không cần.' }
+        },
+        {
+          speakerId: 'tanaka',
+          ja: '{言|こと}{葉|ば}は{大|だい}{丈|じょう}{夫|ぶ}？',
+          meaning: { vi: 'Tiếng thì ổn chứ?' }
+        },
+        {
+          speakerId: 'miller',
+          ja: '{大|だい}{丈|じょう}{夫|ぶ}じゃないけど、{電|でん}{子|し}{辞|じ}{書|しょ}を{持|も}ってる。',
+          meaning: { vi: 'Không ổn đâu, nhưng tớ có từ điển điện tử.' }
+        },
+        {
+          speakerId: 'tanaka',
+          ja: '{僕|ぼく}もこの{間|あいだ}{行|い}った。{韓|かん}{国|こく}の{本|ほん}{持|も}ってるけど、{読|よ}む？',
+          meaning: { vi: 'Hôm nọ tớ cũng đi. Tớ có sách về Hàn Quốc, cậu đọc không?' }
+        },
+        {
+          speakerId: 'miller',
+          ja: 'うん、{読|よ}む。ありがとう。',
+          meaning: { vi: 'Ừ, tớ đọc. Cảm ơn cậu.' }
         }
       ]
     },
     {
-      id: 'conv-lesson20-lunch',
-      title: { vi: 'Hơi cay nhưng ngon' },
+      id: 'conv-lesson20-sukiyaki',
+      title: { vi: 'Thứ Bảy rảnh không?' },
       speakers: [
-        { id: 'kim', name: 'キム', gender: 'female' },
-        { id: 'sato', name: '佐藤', gender: 'female' }
+        { id: 'sato', name: '佐藤', gender: 'female' },
+        { id: 'kim', name: 'キム', gender: 'female' }
       ],
       lines: [
         {
+          speakerId: 'sato',
+          ja: 'キムさん、{土|ど}{曜|よう}{日|び}、{暇|ひま}？',
+          meaning: { vi: 'Kim, thứ Bảy rảnh không?' }
+        },
+        {
           speakerId: 'kim',
-          ja: 'この ラーメン、ちょっと {辛|から}いけど、おいしいね。',
-          meaning: { vi: 'Mì ramen này hơi cay nhưng ngon nhỉ.' }
+          ja: '{土|ど}{曜|よう}{日|び}？うん、{暇|ひま}だよ。',
+          meaning: { vi: 'Thứ Bảy à? Ừ, rảnh.' }
         },
         {
           speakerId: 'sato',
-          ja: 'うん。この {店|みせ}、{安|やす}いけど、いつも おいしいよ。',
-          meaning: { vi: 'Ừ. Quán này rẻ mà lúc nào cũng ngon.' }
+          ja: 'うちでみんなですき{焼|や}き{食|た}べるけど、よかったら、{来|こ}ない？',
+          meaning: { vi: 'Mọi người sẽ cùng ăn sukiyaki ở nhà tớ, nếu thích thì cậu đến nhé?' }
         },
         {
           speakerId: 'kim',
-          ja: 'ああ、もう お{腹|なか}が いっぱい。',
-          meaning: { vi: 'A, tớ no rồi.' }
+          ja: 'いいね。{行|い}く。{何|なに}か{要|い}る？',
+          meaning: { vi: 'Hay quá. Tớ đi. Có cần gì không?' }
         },
         {
           speakerId: 'sato',
-          ja: 'よかったら、アイスクリーム {食|た}べない？',
-          meaning: { vi: 'Nếu cậu thích thì mình ăn kem nhé?' }
+          ja: '{肉|にく}と{野|や}{菜|さい}はあるけど、{飲|の}み{物|もの}がない。',
+          meaning: { vi: 'Thịt với rau thì có, nhưng không có đồ uống.' }
         },
         {
           speakerId: 'kim',
-          ja: 'アイスクリーム？どうしようかな。……うん、{食|た}べる。',
-          meaning: { vi: 'Kem à? Làm sao nhỉ. ... Ừ, tớ ăn.' }
+          ja: '{飲|の}み{物|もの}？どうしようかな。……じゃ、ワイン{持|も}って{行|い}くよ。',
+          meaning: { vi: 'Đồ uống à? Làm sao nhỉ. ... Vậy tớ mang rượu vang đến nhé.' }
+        },
+        {
+          speakerId: 'sato',
+          ja: 'ありがとう。',
+          meaning: { vi: 'Cảm ơn cậu.' }
         }
       ]
     }
@@ -235,10 +272,10 @@ export const n5Lesson20: Lesson = {
     {
       pattern: 'Plain forms (V / Adj / N だ)',
       flashcardSentences: [
-        { ja: 'あした {暇|ひま}？', meaning: { vi: 'Mai rảnh không? (nói thân mật)' } },
-        { ja: 'あした {来|く}る？', meaning: { vi: 'Mai cậu có đến không? (nói thân mật)' } },
+        { ja: 'あした{暇|ひま}？', meaning: { vi: 'Mai rảnh không? (nói thân mật)' } },
+        { ja: 'あした{来|く}る？', meaning: { vi: 'Mai cậu có đến không? (nói thân mật)' } },
         {
-          ja: 'その {本|ほん}、おもしろい？',
+          ja: 'その{本|ほん}、おもしろい？',
           meaning: { vi: 'Cuốn sách đó hay không? (nói thân mật)' }
         },
         {
@@ -250,17 +287,17 @@ export const n5Lesson20: Lesson = {
           meaning: { vi: 'Ừ, tớ sẽ đi. (trả lời câu "Mai cậu có đến không?", nói thân mật)' }
         },
         {
-          ja: 'ううん、あまり おもしろくない。',
+          ja: 'ううん、あまりおもしろくない。',
           meaning: {
             vi: 'Không, không hay lắm. (trả lời câu "Cuốn sách đó hay không?", nói thân mật)'
           }
         },
         {
-          ja: 'きのう どこか {行|い}った？',
+          ja: 'きのうどこか{行|い}った？',
           meaning: { vi: 'Hôm qua cậu có đi đâu không? (nói thân mật)' }
         },
         {
-          ja: 'ううん、どこも {行|い}かなかった。',
+          ja: 'ううん、どこも{行|い}かなかった。',
           meaning: {
             vi: 'Không, tớ không đi đâu cả. (trả lời câu "Hôm qua cậu có đi đâu không?", nói thân mật)'
           }
@@ -268,21 +305,21 @@ export const n5Lesson20: Lesson = {
       ],
       clozes: [
         {
-          before: '{僕|ぼく}は サラリーマン',
+          before: '{僕|ぼく}はサラリーマン',
           answer: 'だ',
           after: '。',
           distractors: ['です', 'な', 'だった'],
-          meaning: { vi: 'Tôi là nhân viên công ty. (nói thân mật)' }
+          meaning: { vi: 'Tôi là người làm công ăn lương. (nói thân mật)' }
         },
         {
-          before: '「{今|こん}{晩|ばん} {暇|ひま}？」「うん、',
+          before: '「{今|こん}{晩|ばん}、{暇|ひま}？」「うん、',
           answer: '{暇|ひま}だ',
           after: 'よ。」',
           distractors: ['{暇|ひま}い', '{暇|ひま}な', '{暇|ひま}だった'],
           meaning: { vi: 'Tối nay rảnh không? - Ừ, rảnh. (nói thân mật)' }
         },
         {
-          before: '「その {本|ほん}、おもしろい？」「ううん、あまり ',
+          before: '「その{本|ほん}、おもしろい？」「ううん、あまり',
           answer: 'おもしろくない',
           after: '。」',
           distractors: ['おもしろくないだ', 'おもしろいじゃない', 'おもしろくなかった'],
@@ -420,27 +457,27 @@ export const n5Lesson20: Lesson = {
         }
       ],
       explanation: {
-        vi: 'Thể thường là dạng không có です, ます. Nói thân mật là kết thúc câu bằng thể thường. Dùng với gia đình, bạn thân, đồng nghiệp thân. Với người mới gặp, người lớn tuổi hơn hay người chưa thân thì dùng thể lịch sự (です, ます), vì nói thân mật với họ là thất lễ. Khi viết, thư từ thường dùng thể lịch sự, còn bài luận, báo cáo, nhật ký dùng thể thường.'
+        vi: 'Thể thường là dạng không có です, ます. Nói thân mật là kết thúc câu bằng thể thường. Dùng với gia đình, bạn thân, đồng nghiệp thân. Với người mới gặp, người lớn tuổi hơn hay người chưa thân thì dùng thể lịch sự (です, ます), vì nói thân mật với họ là thất lễ. Khi viết, thư từ thường dùng thể lịch sự, còn bài luận, báo cáo, nhật ký dùng thể thường.\nCác mẫu đã học cũng vậy, chỉ đổi phần cuối: ～ても いいです → ～ても いい, ～ては いけません → ～ては いけない, ～なければ なりません → ～なければ ならない, ～ことが できます → ～ことが できる, ～ことが ありません → ～ことが ない.'
       },
       examples: [
         {
-          ja: 'あした {友|とも}{達|だち}に {会|あ}う。',
+          ja: 'あした{友|とも}{達|だち}に{会|あ}う。',
           meaning: { vi: 'Ngày mai tôi gặp một người bạn.' }
         },
         {
-          ja: 'きのうの {映|えい}{画|が}は おもしろかった。',
+          ja: 'きのうの{映|えい}{画|が}はおもしろかった。',
           meaning: { vi: 'Bộ phim hôm qua hay.' }
         },
-        { ja: '{僕|ぼく}は サラリーマンだ。', meaning: { vi: 'Tôi là người làm công ăn lương.' } }
+        { ja: '{僕|ぼく}はサラリーマンだ。', meaning: { vi: 'Tôi là người làm công ăn lương.' } }
       ],
       answers: {
         explanation: {
-          vi: 'Hỏi thân mật thì không thêm か, chỉ lên giọng ở cuối câu. Với danh từ và tính từ な thì bỏ luôn だ ({暇|ひま}？).\nTrả lời bằng うん (ừ) hoặc ううん (không) kèm thể thường. Với danh từ và tính từ な, nói だ trơn nghe cứng, nên thường bỏ だ hoặc thêm よ (うん、{暇|ひま}だよ).\nĐộng từ thể ない lên giọng ở cuối câu thường là lời rủ cùng làm ({食|た}べない？: ăn không?). Khi nói lịch sự thì dùng ～ませんか. Chỉ việc nào hai người có thể cùng làm thì câu mới là lời rủ. Còn わからない？ (không hiểu à?), いない？ (không có ở đó à?) hay tính từ như {寒|さむ}くない？ (không lạnh à?) thì chỉ là câu hỏi.\nKhi hỏi về điều mình vừa thấy hay vừa nghe, hoặc muốn người kia giải thích, thêm の sau thể thường và lên giọng ở cuối câu ({国|くに}へ {帰|かえ}るの？, どうするの？). Với danh từ và tính từ な thì thêm な trước の ({暇|ひま}なの？, {学|がく}{生|せい}なの？). Đây là cách nói thân mật của ～んですか, bài 26 sẽ học kỹ.'
+          vi: 'Hỏi thân mật thì không thêm か, chỉ lên giọng ở cuối câu. Với danh từ và tính từ な thì bỏ luôn だ ({暇|ひま}？).\nTrả lời bằng うん (ừ) hoặc ううん (không) kèm thể thường. Với danh từ và tính từ な, nói だ trơn nghe cứng, nên thường bỏ だ hoặc thêm よ (うん、{暇|ひま}だよ).\nĐộng từ thể ない lên giọng ở cuối câu thường là lời rủ cùng làm ({食|た}べない？: ăn không?). Khi nói lịch sự thì dùng ～ませんか. Chỉ việc nào hai người có thể cùng làm thì câu mới là lời rủ. Còn わからない？ (không hiểu à?), いない？ (không có ở đó à?) hay tính từ như {寒|さむ}くない？ (không lạnh à?) thì chỉ là câu hỏi.\nKhi hỏi về điều mình vừa thấy hay vừa nghe, hoặc muốn người kia giải thích, thêm の sau thể thường và lên giọng ở cuối câu ({国|くに}へ {帰|かえ}るの？, どうするの？). Với danh từ và tính từ な thì thêm な trước の ({暇|ひま}なの？, {学|がく}{生|せい}なの？). Đây là cách nói thân mật của ～んですか, bài 26 sẽ học kỹ.\nNhờ thân mật thì bỏ ください, chỉ dùng thể て: ちょっと {手|て}{伝|つだ}って (giúp tớ một chút).'
         },
 
         examples: [
           {
-            ja: '{今|こん}{晩|ばん} {暇|ひま}？',
+            ja: '{今|こん}{晩|ばん}、{暇|ひま}？',
             meaning: { vi: 'Tối nay rảnh không?' },
 
             dialogueGroup: 'qa-20-1-1',
@@ -454,14 +491,14 @@ export const n5Lesson20: Lesson = {
             speaker: { name: 'ユキ', gender: 'female' }
           },
           {
-            ja: 'その {本|ほん}、おもしろい？',
+            ja: 'その{本|ほん}、おもしろい？',
             meaning: { vi: 'Cuốn sách đó hay không?' },
 
             dialogueGroup: 'qa-20-1-2',
             speaker: { name: 'マイ', gender: 'female' }
           },
           {
-            ja: 'ううん、あまり おもしろくない。',
+            ja: 'ううん、あまりおもしろくない。',
             meaning: { vi: 'Không, không hay lắm.' },
             dialogueGroup: 'qa-20-1-2',
             speaker: { name: 'ケン', gender: 'male' }
@@ -472,30 +509,33 @@ export const n5Lesson20: Lesson = {
     {
       pattern: 'Particle omission',
       flashcardSentences: [
-        { ja: 'お{茶|ちゃ} {飲|の}む？', meaning: { vi: 'Uống trà không? (nói thân mật)' } },
-        { ja: 'そこに はさみ ある？', meaning: { vi: 'Ở đó có kéo không? (nói thân mật)' } }
+        { ja: 'お{茶|ちゃ}{飲|の}む？', meaning: { vi: 'Uống trà không? (nói thân mật)' } },
+        {
+          ja: '{近|ちか}くにコンビニある？',
+          meaning: { vi: 'Gần đây có cửa hàng tiện lợi không? (nói thân mật)' }
+        }
       ],
       clozes: [
         {
-          before: 'お{茶|ちゃ} ',
-          answer: '{飲|の}む',
-          after: '？',
-          distractors: ['{飲|の}みる', '{飲|の}みます', '{飲|の}んだ'],
-          meaning: { vi: 'Uống trà không? (nói thân mật)' }
+          before: 'この{間|あいだ}、{田|た}{中|なか}さん',
+          answer: 'に',
+          after: '{電|でん}{話|わ}した？',
+          distractors: ['を', 'が', 'で'],
+          meaning: { vi: 'Hôm nọ cậu có gọi điện cho anh Tanaka không? (nói thân mật)' }
         },
         {
-          before: 'あした {京|きょう}{都|と} ',
-          answer: '{行|い}かない',
-          after: '？',
-          distractors: ['{行|い}きない', '{行|い}かなかった', '{行|い}きません'],
-          meaning: { vi: 'Mai đi Kyoto không? (rủ, nói thân mật)' }
+          before: '{昼|ひる}ごはん、どこ',
+          answer: 'で',
+          after: '{食|た}べる？',
+          distractors: ['に', 'を', 'へ'],
+          meaning: { vi: 'Bữa trưa ăn ở đâu? (nói thân mật)' }
         },
         {
-          before: 'そこに はさみ ',
-          answer: 'ある',
+          before: '{銀|ぎん}{行|こう}、{何|なん}{時|じ}',
+          answer: 'まで',
           after: '？',
-          distractors: ['いる', 'あった', 'あります'],
-          meaning: { vi: 'Ở đó có kéo không? (nói thân mật)' }
+          distractors: ['から', 'に', 'を'],
+          meaning: { vi: 'Ngân hàng mở đến mấy giờ? (nói thân mật)' }
         }
       ],
       title: { vi: 'Lược trợ từ' },
@@ -504,28 +544,33 @@ export const n5Lesson20: Lesson = {
       },
       examples: [
         {
-          ja: 'お{茶|ちゃ} {飲|の}む？',
-          display: 'お{茶|ちゃ}〔を〕 {飲|の}む？',
+          ja: 'お{茶|ちゃ}{飲|の}む？',
+          display: 'お{茶|ちゃ}〔を〕{飲|の}む？',
           meaning: { vi: 'Uống trà không?' }
         },
         {
-          ja: 'どっち {行|い}く？',
-          display: 'どっち〔へ〕 {行|い}く？',
+          ja: 'どっち{行|い}く？',
+          display: 'どっち〔へ〕{行|い}く？',
           meaning: { vi: 'Đi phía nào?' }
         },
         {
-          ja: 'あした {京|きょう}{都|と} {行|い}かない？',
-          display: 'あした {京|きょう}{都|と}〔へ〕 {行|い}かない？',
+          ja: 'あした{京|きょう}{都|と}{行|い}かない？',
+          display: 'あした{京|きょう}{都|と}〔へ〕{行|い}かない？',
           meaning: { vi: 'Mai đi Kyoto không?' }
         },
         {
-          ja: 'そこに はさみ ある？',
-          display: 'そこ《に》 はさみ〔が〕 ある？',
-          meaning: { vi: 'Ở đó có kéo không?' }
+          ja: '{近|ちか}くにコンビニある？',
+          display: '{近|ちか}く《に》コンビニ〔が〕ある？',
+          meaning: { vi: 'Gần đây có cửa hàng tiện lợi không?' }
         },
         {
-          ja: 'この {間|あいだ}、{田|た}{中|なか}さんに {電|でん}{話|わ}した？',
-          display: 'この {間|あいだ}、{田|た}{中|なか}さん《に》 {電|でん}{話|わ}した？',
+          ja: 'このりんご、おいしいね。',
+          display: 'このりんご〔は〕、おいしいね。',
+          meaning: { vi: 'Táo này ngon nhỉ.' }
+        },
+        {
+          ja: 'この{間|あいだ}、{田|た}{中|なか}さんに{電|でん}{話|わ}した？',
+          display: 'この{間|あいだ}、{田|た}{中|なか}さん《に》{電|でん}{話|わ}した？',
           meaning: { vi: 'Hôm nọ cậu có gọi điện cho anh Tanaka không?' }
         }
       ]
@@ -534,13 +579,13 @@ export const n5Lesson20: Lesson = {
       pattern: 'Plain form ＋ けど',
       flashcardSentences: [
         {
-          ja: 'この {部|へ}{屋|や}は {狭|せま}いけど、{明|あか}るい。',
+          ja: 'この{部|へ}{屋|や}は{狭|せま}いけど、{明|あか}るい。',
           meaning: { vi: 'Phòng này chật nhưng sáng sủa. (nói thân mật)' }
         }
       ],
       clozes: [
         {
-          before: 'ちょっと {辛|から}い',
+          before: 'ちょっと{辛|から}い',
           answer: 'けど',
           after: '、おいしい。',
           distractors: ['から', 'だけど', 'と'],
@@ -556,22 +601,27 @@ export const n5Lesson20: Lesson = {
         {
           before: '{日|にち}{曜|よう}{日|び}',
           answer: 'だけど',
-          after: '、{仕|し}{事|ごと}が ある。',
+          after: '、{仕|し}{事|ごと}がある。',
           distractors: ['けど', 'なけど', 'から'],
           meaning: { vi: 'Chủ nhật nhưng tôi vẫn có việc phải làm. (nói thân mật)' }
         }
       ],
       title: { vi: 'Nhưng, khi nói thân mật (けど)' },
       explanation: {
-        vi: 'けど nối hai ý trái nhau, giống が trong ～ですが khi nói lịch sự (bài 8). Đặt sau thể thường.\n- Động từ, tính từ い: thêm けど ({高|たか}いけど).\n- Tính từ な, danh từ: giữ だ ({便|べん}{利|り}だけど, {日|にち}{曜|よう}{日|び}だけど).'
+        vi: 'けど nối hai ý trái nhau, giống が trong ～ですが khi nói lịch sự (bài 8). Đặt sau thể thường.\n- Động từ, tính từ い: thêm けど ({高|たか}いけど).\n- Tính từ な, danh từ: giữ だ ({便|べん}{利|り}だけど, {日|にち}{曜|よう}{日|び}だけど).\nけど còn dùng để nói trước một điều rồi mới rủ, hỏi hay nhờ. Lúc đó không dịch là "nhưng", giống が trong すみませんが (bài 14).\nから (vì, bài 9) khi nói thân mật cũng đặt sau thể thường như vậy: {忙|いそが}しいから, {暇|ひま}だから.'
       },
 
       examples: [
-        { ja: 'ちょっと {辛|から}いけど、おいしい。', meaning: { vi: 'Hơi cay nhưng ngon.' } },
+        { ja: 'ちょっと{辛|から}いけど、おいしい。', meaning: { vi: 'Hơi cay nhưng ngon.' } },
         { ja: '{忙|いそが}しいけど、{楽|たの}しい。', meaning: { vi: 'Bận nhưng vui.' } },
         {
-          ja: '{日|にち}{曜|よう}{日|び}だけど、{仕|し}{事|ごと}が ある。',
+          ja: '{日|にち}{曜|よう}{日|び}だけど、{仕|し}{事|ごと}がある。',
           meaning: { vi: 'Chủ nhật nhưng tôi vẫn có việc phải làm.' }
+        },
+        {
+          ja: '{映|えい}{画|が}のチケットあるけど、いっしょに{行|い}かない？',
+          display: '{映|えい}{画|が}のチケット〔が〕あるけど、いっしょに{行|い}かない？',
+          meaning: { vi: 'Tớ có vé xem phim, đi cùng không?' }
         }
       ]
     },
@@ -591,7 +641,7 @@ export const n5Lesson20: Lesson = {
           meaning: { vi: 'Không, tớ không có. (trả lời câu "Cậu có từ điển không?", nói thân mật)' }
         },
         {
-          ja: '{今|いま} {何|なに} してる？',
+          ja: '{今|いま}、{何|なに}してる？',
           meaning: { vi: 'Giờ cậu đang làm gì đấy? (nói thân mật)' }
         }
       ],
@@ -612,14 +662,14 @@ export const n5Lesson20: Lesson = {
             speaker: { name: 'ユキ', gender: 'female' }
           },
           {
-            ja: '{今|いま} {何|なに} してる？',
+            ja: '{今|いま}、{何|なに}してる？',
             meaning: { vi: 'Giờ cậu đang làm gì đấy?' },
 
             dialogueGroup: 'now',
             speaker: { name: 'ユキ', gender: 'female' }
           },
           {
-            ja: 'テレビ {見|み}てる。',
+            ja: 'テレビ{見|み}てる。',
             meaning: { vi: 'Tớ đang xem tivi.' },
 
             dialogueGroup: 'now',
@@ -640,14 +690,14 @@ export const n5Lesson20: Lesson = {
           answer: '{持|も}ってない',
           after: '。」',
           distractors: ['{持|も}ってる', '{持|も}ちてない', '{持|も}ってないる'],
-          meaning: { vi: 'Có mang từ điển không? - Không, không có. (nói thân mật)' }
+          meaning: { vi: 'Cậu có từ điển không? - Không, tớ không có. (nói thân mật)' }
         },
         {
-          before: '「{今|いま} {何|なに} してる？」「テレビ ',
+          before: '「{今|いま}、{何|なに}してる？」「テレビ',
           answer: '{見|み}てる',
           after: '。」',
           distractors: ['{見|み}る', '{見|み}ってる', '{見|み}てない'],
-          meaning: { vi: 'Đang làm gì đó? - Đang xem tivi. (nói thân mật)' }
+          meaning: { vi: 'Giờ cậu đang làm gì đấy? - Tớ đang xem tivi. (nói thân mật)' }
         }
       ],
       title: { vi: 'Lược い trong V-ている' },
@@ -658,7 +708,7 @@ export const n5Lesson20: Lesson = {
       examples: [
         { ja: '{雨|あめ}、{降|ふ}ってる。', meaning: { vi: 'Trời đang mưa.' } },
         {
-          ja: 'ミラーさんは {東|とう}{京|きょう}に {住|す}んでる。',
+          ja: 'ミラーさんは{東|とう}{京|きょう}に{住|す}んでる。',
           meaning: { vi: 'Anh Miller sống ở Tokyo.' }
         }
       ]

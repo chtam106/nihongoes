@@ -316,7 +316,7 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
       {
         speakerId: 'clerk',
         ja: 'ごめんなさい、じゃがいもは もう ありません。{朝|あさ}、ぜんぶ なくなりました。',
-        translation: { vi: 'Xin lỗi chị, khoai tây hết mất rồi. Sáng nay đã hết sạch.' }
+        translation: { vi: 'Xin lỗi chị, khoai tây hết mất rồi. Hết sạch từ sáng nay.' }
       },
       {
         speakerId: 'ono',
