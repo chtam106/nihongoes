@@ -78,7 +78,10 @@ export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
   'grammar:n4:28:この店は安いし、おいしいし、いつも込んでいます。':
     'grammar:n4:28:この店は安いし、おいしいし、よく来ます。',
   'grammar:n4:27:平仮名は読めますが、漢字は読めません。':
-    'grammar:n4:27:ひらがなは読めますが、漢字は読めません。'
+    'grammar:n4:27:ひらがなは読めますが、漢字は読めません。',
+  'grammar:n5:4:今何時ですか。': 'grammar:n5:4:今何時ですか？',
+  'grammar:n5:4:あした働きますか。': 'grammar:n5:4:あした働きますか？',
+  'grammar:n5:4:きのう働きましたか。': 'grammar:n5:4:きのう働きましたか？'
 };
 
 /** True for a stored id the site no longer uses (it moves to its new id, or is dropped). */

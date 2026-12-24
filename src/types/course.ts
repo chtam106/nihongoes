@@ -43,6 +43,13 @@ export const VOCAB_PART_OF_SPEECH_SHORTEN: { [key in VocabPartOfSpeech]: string 
   suffix: 'suf',
   expression: 'exp'
 };
+/**
+ * How a spoken text must be read: kana, with its punctuation and particles as written. The audio
+ * script is to compare the VOICEVOX engine's reading with it (`voicevox-tts-pipeline.md`); the site
+ * neither shows nor speaks it. Optional until every lesson has it.
+ */
+export type TtsText = string;
+
 export type VocabItem = {
   /**
    * The headword with its furigana (`{連|つ}れて{行|い}きます`), or the kana for a
@@ -61,12 +68,15 @@ export type VocabItem = {
   meaningPartOfSpeech?: Partial<Record<Locale, VocabPartOfSpeech>>;
   /** Override the spoken text when the glyph's reading differs (e.g. particle は -> わ). */
   speech?: string;
+  /** The reading in kana: see `TtsText`. */
+  tts?: TtsText;
   meaning: Bilingual;
 };
 
 export type GrammarExample = {
   /** The sentence with its furigana (`RubyText`). */
   ja: RubyText;
+  tts?: TtsText;
   meaning: Bilingual;
   /** Consecutive examples in the same list that form a mini-dialogue (no separate answers block). */
   dialogueGroup?: string;
@@ -113,6 +123,7 @@ export type GrammarCloze = {
 /** One Japanese form in a `GrammarFormTable` cell. */
 export type GrammarFormCell = {
   ja: RubyText;
+  tts?: TtsText;
 };
 
 /** One row of a conjugation table: the polite form next to the plain one. */
@@ -167,6 +178,7 @@ export type GrammarPoint = {
 
 export type ReadingLine = {
   ja: RubyText;
+  tts?: TtsText;
   meaning: Bilingual;
 };
 
@@ -206,6 +218,7 @@ export type ConversationSpeaker = {
 export type ConversationLine = {
   speakerId: string;
   ja: RubyText;
+  tts?: TtsText;
   meaning: Bilingual;
 };
 
@@ -243,6 +256,8 @@ export type ReferenceListRow = {
   /** Bilingual gloss for the floor/row label (`number`). */
   numberMeaning?: Bilingual;
   ja?: RubyText;
+  /** Only a row with no `number` is read aloud. */
+  tts?: TtsText;
   meaning: Bilingual;
   /** Optional cultural/context note on its own row below the meaning. */
   note?: Bilingual;
@@ -279,6 +294,7 @@ export type ReferenceAddressGroup = {
 /** Japanese text cell for reference tables (country / person / language). */
 export type ReferenceTableJpCell = {
   ja: RubyText;
+  tts?: TtsText;
   meaning?: Bilingual;
   /** Override TTS when the spoken form differs from the surface. */
   speech?: string;
