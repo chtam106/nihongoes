@@ -10688,7 +10688,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '受', reading: 'うけ' },
               { text: '付', reading: 'つけ' }
             ],
-            meaning: { vi: 'quầy tiếp tân' }
+            meaning: { vi: 'quầy lễ tân' }
           }
         ]
       },
@@ -18127,7 +18127,7 @@ export const grade4Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '受', reading: 'うけ' },
               { text: '付', reading: 'つけ' }
             ],
-            meaning: { vi: 'quầy tiếp tân' }
+            meaning: { vi: 'quầy lễ tân' }
           },
           {
             parts: [

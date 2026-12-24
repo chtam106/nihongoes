@@ -43,6 +43,20 @@ Người học chỉ biết những gì hiện trên màn hình, nên với bài
 4. Giải thích ngữ pháp đúng, không quá rộng, không thiếu trường hợp người học cần, không mâu thuẫn với ví dụ hay bài trước, có nhắc lỗi người Việt hay mắc khi cần.
 5. Nghĩa tiếng Việt tự nhiên, đứng một mình vẫn hiểu, khớp câu Nhật. Đọc cả câu bạn đề nghị như người Việt nói: hai bản dịch lệch nhau thì chọn câu tự nhiên hơn, không chọn câu gượng cho khớp.
 
+### Hội thoại sát bài
+
+Tính gộp mọi hội thoại (`conversation`) của bài:
+
+- Mọi mẫu ngữ pháp chính của bài phải có ít nhất một câu dùng. Dùng nhiều từ mới và mẫu câu của bài. Tình huống khớp chủ đề bài.
+- LUÔN lập bảng trong báo cáo: mẫu ngữ pháp | câu hội thoại dùng mẫu đó | đủ hay thiếu. Ghi thêm số từ mới và mẫu câu của bài đã dùng trên tổng số.
+- Thiếu mẫu nào thì viết sẵn câu đề nghị (câu Nhật và bản dịch), chỉ rõ thêm hoặc thay ở câu nào. Đọc lại cả hội thoại sau khi thêm: vẫn phải tự nhiên, câu trước câu sau ăn khớp, không nhồi mẫu.
+- Một mẫu không hợp tình huống nào thì nói rõ, đừng ép.
+
+Hội thoại nhỏ trong từng điểm ngữ pháp (các câu chung `dialogueGroup`):
+
+- Câu hỏi hoặc câu đáp phải dùng đúng mẫu của chính điểm đó, đúng nghĩa mà lời giải thích dạy. Câu đáp phải là cách trả lời đã nêu trong lời giải thích, và ăn khớp với câu hỏi.
+- Chỉ luyện mẫu của điểm khác, hoặc trái với lời giải thích, là lỗi: viết sẵn đoạn thay thế (câu Nhật và bản dịch).
+
 ### Cách viết tiếng Nhật
 
 Soát theo TOÀN BỘ `.claude/rules/japanese-punctuation.md` (file đó là chuẩn, có gì khác với mục này thì theo file đó). Đọc từng câu trong file dữ liệu, vì trang thật đã tự bỏ khoảng trắng. Gồm cả bài viết câu.

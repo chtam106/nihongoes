@@ -237,7 +237,7 @@ export const n5Lesson2: Lesson = {
     {
       word: '{違|ちが}います',
       partOfSpeech: 'verb',
-      meaning: { vi: 'không phải, khác' }
+      meaning: { vi: 'không phải, không đúng; khác nhau' }
     },
     {
       word: '〜{語|ご}',
@@ -295,7 +295,7 @@ export const n5Lesson2: Lesson = {
       word: 'こちらこそ、どうぞよろしくお{願|ねが}いします。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Chính tôi mới mong được anh/chị giúp đỡ. (câu cố định, đáp lại どうぞよろしくおねがいします)'
+        vi: 'Tôi cũng rất mong được anh/chị giúp đỡ. (câu cố định, đáp lại どうぞよろしくおねがいします)'
       }
     }
   ],
@@ -315,18 +315,28 @@ export const n5Lesson2: Lesson = {
         },
         {
           speakerId: 'maria',
-          ja: 'それは{本|ほん}です。',
-          meaning: { vi: 'Đó là quyển sách.' }
+          ja: 'それはノートです。',
+          meaning: { vi: 'Đó là quyển vở.' }
         },
         {
           speakerId: 'alex',
-          ja: 'あれは{何|なん}ですか？',
-          meaning: { vi: 'Cái kia là gì?' }
+          ja: 'あれもノートですか？',
+          meaning: { vi: 'Cái kia cũng là vở à?' }
         },
         {
           speakerId: 'maria',
-          ja: 'あれは{傘|かさ}です。',
-          meaning: { vi: 'Cái kia là cái ô.' }
+          ja: 'いいえ、{違|ちが}います。あれは{辞|じ}{書|しょ}です。',
+          meaning: { vi: 'Không, không phải. Cái kia là từ điển.' }
+        },
+        {
+          speakerId: 'alex',
+          ja: '{英|えい}{語|ご}の{辞|じ}{書|しょ}ですか、{日|に}{本|ほん}{語|ご}の{辞|じ}{書|しょ}ですか？',
+          meaning: { vi: 'Từ điển tiếng Anh hay từ điển tiếng Nhật?' }
+        },
+        {
+          speakerId: 'maria',
+          ja: '{日|に}{本|ほん}{語|ご}の{辞|じ}{書|しょ}です。',
+          meaning: { vi: 'Từ điển tiếng Nhật.' }
         }
       ]
     },
@@ -462,7 +472,7 @@ export const n5Lesson2: Lesson = {
       ],
       title: { vi: 'この / その / あの + danh từ' },
       explanation: {
-        vi: 'Khác với これ/それ/あれ, nhóm này luôn đứng ngay trước danh từ: この{本|ほん} = "quyển sách này". Không nói これ{本|ほん}.\nKhoảng cách tính như これ, それ, あれ: この gần người nói, その gần người nghe, あの xa cả hai. Nhóm này dùng được cả cho người: あの{人|ひと} (người kia).\nHỏi "cái nào" trong ba thứ trở lên thì dùng どれ (đứng một mình, như これ) hoặc どの + danh từ (như この). Ví dụ: あなたの {傘|かさ}は どれですか (Ô của bạn là cái nào?).'
+        vi: 'Khác với これ/それ/あれ, nhóm này luôn đứng ngay trước danh từ: この{本|ほん} = "quyển sách này". Không nói これ{本|ほん}.\nKhoảng cách tính như これ, それ, あれ: この gần người nói, その gần người nghe, あの xa cả hai. Nhóm này dùng được cả cho người: あの{人|ひと} (người kia).\nHỏi "cái nào" trong ba thứ trở lên thì dùng どれ (đứng một mình, như これ) hoặc どの + danh từ (như この). Ví dụ: リンさんの {傘|かさ}は どれですか (Ô của chị Lin là cái nào?).'
       },
 
       examples: [
@@ -507,7 +517,7 @@ export const n5Lesson2: Lesson = {
       ],
       title: { vi: 'の (sở hữu / nội dung / xuất xứ)' },
       explanation: {
-        vi: 'の nối hai danh từ. Thứ tự ngược với tiếng Việt: từ bổ nghĩa đứng trước, danh từ chính đứng sau.\n- Sở hữu: {私|わたし}の {本|ほん} (sách của tôi).\n- Nội dung, loại: {日|に}{本|ほん}{語|ご}の {本|ほん} (sách tiếng Nhật).\n- Xuất xứ: {日|に}{本|ほん}の {時|と}{計|けい} (đồng hồ Nhật).\nKhi vật đã rõ, の có thể thay cho danh từ đó: {山|やま}{田|だ}さんのです = "của anh Yamada". Chỉ nói vậy khi thứ được sở hữu là đồ vật, không phải người: không nói ミラーさんは IMCのです để chỉ nhân viên của IMC.\nPhủ định: {私|わたし}のじゃありません (không phải của tôi).'
+        vi: 'の nối hai danh từ. Thứ tự ngược với tiếng Việt: từ bổ nghĩa đứng trước, danh từ chính đứng sau.\n- Sở hữu: {私|わたし}の {本|ほん} (sách của tôi).\n- Nội dung, loại: {日|に}{本|ほん}{語|ご}の {本|ほん} (sách tiếng Nhật).\n- Xuất xứ: {日|に}{本|ほん}の {時|と}{計|けい} (đồng hồ Nhật).\nKhi vật đã rõ, の có thể thay cho danh từ đó: {山|やま}{田|だ}さんのです = "của anh Yamada". Chỉ nói vậy khi thứ được sở hữu là đồ vật, không phải người: không nói ミラーさんは IMCのです để chỉ nhân viên của IMC. Lúc đó phải nói đủ: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nPhủ định: {私|わたし}のじゃありません (không phải của tôi).'
       },
 
       examples: [
@@ -637,17 +647,19 @@ export const n5Lesson2: Lesson = {
       pattern: 'はい、そうです / いいえ、{違|ちが}います',
       flashcardSentences: [
         {
-          ja: 'これはあなたの{鍵|かぎ}ですか？',
-          meaning: { vi: 'Đây có phải là chìa khóa của bạn không?' }
+          ja: 'これはリンさんの{鍵|かぎ}ですか？',
+          meaning: { vi: 'Đây có phải là chìa khóa của chị Lin không?' }
         },
         {
           ja: 'はい、そうです。',
-          meaning: { vi: 'Vâng, đúng vậy. (trả lời câu "Đây có phải là chìa khóa của bạn không?")' }
+          meaning: {
+            vi: 'Vâng, đúng vậy. (trả lời câu "Đây có phải là chìa khóa của chị Lin không?")'
+          }
         },
         {
           ja: 'いいえ、{違|ちが}います。',
           meaning: {
-            vi: 'Không, không phải. (trả lời câu "Đây có phải là chìa khóa của bạn không?")'
+            vi: 'Không, không phải. (trả lời câu "Đây có phải là chìa khóa của chị Lin không?")'
           }
         }
       ],
@@ -668,16 +680,16 @@ export const n5Lesson2: Lesson = {
           meaning: { vi: 'Đây là bút chì bấm phải không? - Không, không phải. Là bút bi.' }
         },
         {
-          before: '「これはあなたの{鍵|かぎ}ですか？」「はい、',
+          before: '「これはリンさんの{鍵|かぎ}ですか？」「はい、',
           answer: 'そうです',
           after: '。」',
           distractors: ['{違|ちが}います', 'そうですか', 'じゃありません'],
-          meaning: { vi: 'Đây là chìa khóa của bạn phải không? - Vâng, đúng vậy.' }
+          meaning: { vi: 'Đây là chìa khóa của chị Lin phải không? - Vâng, đúng vậy.' }
         }
       ],
       title: { vi: 'Trả lời có/không cho câu danh từ' },
       explanation: {
-        vi: 'Với câu hỏi có/không về danh từ, nếu đúng thì trả lời はい、そうです. Nếu sai thì ít khi nói そうではありません (chỉ cần nhận ra), mà nói {違|ちが}います hoặc nêu đúng danh từ đó.'
+        vi: 'Với câu hỏi có/không về danh từ, nếu đúng thì trả lời はい、そうです. Nếu sai thì nói {違|ちが}います hoặc nói luôn câu trả lời đúng. そうではありません cùng nghĩa nhưng ít dùng, nghe hiểu là đủ.'
       },
 
       examples: [],
@@ -844,8 +856,8 @@ export const n5Lesson2: Lesson = {
       answers: {
         examples: [
           {
-            ja: 'この{傘|かさ}はあなたのですか？',
-            meaning: { vi: 'Cái ô này là của bạn phải không?' },
+            ja: 'この{傘|かさ}はリンさんのですか？',
+            meaning: { vi: 'Cái ô này là của chị Lin phải không?' },
 
             dialogueGroup: 'qa-2-8-1',
             speaker: { name: '佐藤', gender: 'female' }

@@ -68,7 +68,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
           ja: 'トイレはどこですか？'
         },
         {
-          prompt: { vi: 'Quầy tiếp tân ở đâu ạ? (lịch sự)' },
+          prompt: { vi: 'Quầy lễ tân ở đâu ạ? (lịch sự)' },
           ja: '{受|うけ}{付|つけ}はどちらですか？'
         },
         {
@@ -166,7 +166,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
       ja: 'ちょっと{見|み}せてください。'
     },
     {
-      prompt: { vi: 'Làm ơn / nhờ bạn.' },
+      prompt: { vi: 'Nhờ anh/chị ạ. / Làm ơn.' },
       ja: 'お{願|ねが}いします。'
     },
     {

@@ -617,7 +617,7 @@ export const n5Lesson21: Lesson = {
           answer: 'で',
           after: ' {負|ま}けました。',
           distractors: ['を', 'が', 'へ'],
-          meaning: { vi: 'Tôi đã thua ở trận đấu hôm qua.' }
+          meaning: { vi: 'Tôi thua ở trận đấu hôm qua.' }
         },
         {
           before: '{会|かい}{議|ぎ}',
@@ -638,7 +638,7 @@ export const n5Lesson21: Lesson = {
         },
         {
           ja: 'きのうの {試|し}{合|あい}で {負|ま}けました。',
-          meaning: { vi: 'Chúng tôi đã thua trong trận đấu hôm qua.' }
+          meaning: { vi: 'Chúng tôi thua trong trận đấu hôm qua.' }
         }
       ]
     },
@@ -747,165 +747,6 @@ export const n5Lesson21: Lesson = {
           meaning: { vi: 'Mai tôi phải dậy sớm...' }
         },
         { ja: '{宿|しゅく}{題|だい}を しないと……。', meaning: { vi: 'Tôi phải làm bài tập...' } }
-      ]
-    }
-  ],
-  reference: [
-    {
-      kind: 'vocab',
-      title: { vi: 'Tên riêng trong bài' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: 'カンガルー',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'kangaroo' }
-        },
-        {
-          word: 'キャプテンクック',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Captain Cook (1728-79)' }
-        },
-        {
-          word: 'アインシュタイン',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Albert Einstein (1879-1955), nhà vật lý' }
-        },
-        {
-          word: 'ガガーリン',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Yuri Gagarin (1934-1968), người đầu tiên bay vào vũ trụ' }
-        },
-        {
-          word: 'ガリレオ',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Galileo Galilei (1564-1642), nhà thiên văn học' }
-        },
-        {
-          word: 'キング{牧|ぼく}{師|し}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'mục sư Martin Luther King, Jr. (1929-1968)' }
-        },
-        {
-          word: 'フランクリン',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Benjamin Franklin (1706-1790)' }
-        },
-        {
-          word: 'かぐや{姫|ひめ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'công chúa Kaguya (nhân vật trong truyện cổ tích Nhật Bản)' }
-        },
-        {
-          word: '{天|てん}{神|じん}{祭|まつり}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'lễ hội Tenjin (ở Osaka)' }
-        },
-        {
-          word: '{吉|よし}{野|の}{山|やま}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'núi Yoshino (ở tỉnh Nara)' }
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Chức danh' },
-      intro: {
-        vi: 'Chức danh trong cơ quan nhà nước, trường học và công ty. Nhiều chức danh kết thúc bằng ちょう, nghĩa là "người đứng đầu".'
-      },
-      includeInQuiz: false,
-      items: [
-        {
-          word: '{知|ち}{事|じ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'tỉnh trưởng, thống đốc tỉnh' }
-        },
-        {
-          word: '{市|し}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'thị trưởng' }
-        },
-        {
-          word: '{町|ちょう}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'trưởng thị trấn' }
-        },
-        {
-          word: '{村|そん}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'trưởng thôn' }
-        },
-        {
-          word: '{学|がく}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'hiệu trưởng (đại học)' }
-        },
-        {
-          word: '{校|こう}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'hiệu trưởng (trường phổ thông)' }
-        },
-        {
-          word: '{園|えん}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'hiệu trưởng (trường mẫu giáo)' }
-        },
-        {
-          word: '{会|かい}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'chủ tịch (công ty)' }
-        },
-        {
-          word: '{社|しゃ}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'giám đốc điều hành, giám đốc công ty' }
-        },
-        {
-          word: '{重|じゅう}{役|やく}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'thành viên ban giám đốc' }
-        },
-        {
-          word: '{部|ぶ}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'trưởng phòng' }
-        },
-        {
-          word: '{課|か}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'trưởng nhóm, tổ trưởng' }
-        },
-        {
-          word: '{頭|とう}{取|どり}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'giám đốc ngân hàng' }
-        },
-        {
-          word: '{支|し}{店|てん}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'giám đốc chi nhánh' }
-        },
-        {
-          word: '{院|いん}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'giám đốc bệnh viện' }
-        },
-        {
-          word: '{看|かん}{護|ご}{師|し}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'y tá trưởng' }
-        },
-        {
-          word: '{駅|えき}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'trưởng ga' }
-        },
-        {
-          word: '{署|しょ}{長|ちょう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'trưởng đồn cảnh sát' }
-        }
       ]
     }
   ]

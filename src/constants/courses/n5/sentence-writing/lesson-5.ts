@@ -41,7 +41,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
           ja: '{日|にち}{曜|よう}{日|び}どこへも{行|い}きませんでした。'
         },
         {
-          prompt: { vi: 'Tuần trước tôi đã không đi đâu cả. (dùng どこへも)' },
+          prompt: { vi: 'Tuần trước tôi không đi đâu cả. (dùng どこへも)' },
           ja: '{先|せん}{週|しゅう}どこへも{行|い}きませんでした。'
         },
         {
@@ -67,7 +67,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
           ja: '{来|らい}{週|しゅう}、{新|しん}{幹|かん}{線|せん}で{大|おお}{阪|さか}へ{行|い}きます。'
         },
         {
-          prompt: { vi: 'Hôm qua tôi đã đi học bằng xe buýt.' },
+          prompt: { vi: 'Hôm qua tôi đi học bằng xe buýt.' },
           ja: 'きのう、バスで{学|がっ}{校|こう}へ{行|い}きました。'
         },
         {
@@ -113,7 +113,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
           ja: '{誕|たん}{生|じょう}{日|び}はいつですか？……{3|さん}{月|がつ}{3日|みっか}です。'
         },
         {
-          prompt: { vi: 'Anh đã đến Nhật khi nào? ...Tôi đã đến vào tháng 4 năm ngoái.' },
+          prompt: { vi: 'Anh đã đến Nhật khi nào? ...Tôi đến vào tháng 4 năm ngoái.' },
           ja: 'いつ{日|に}{本|ほん}へ{来|き}ましたか？……{去|きょ}{年|ねん}の{4月|しがつ}に{来|き}ました。'
         },
         {
@@ -125,7 +125,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
           ja: '{試|し}{験|けん}はいつですか？……{来|らい}{週|しゅう}の{金|きん}{曜|よう}{日|び}です。'
         },
         {
-          prompt: { vi: 'Anh đã đi Kyoto khi nào? ...Tôi đã đi tháng trước.' },
+          prompt: { vi: 'Anh đã đi Kyoto khi nào? ...Tôi đi tháng trước.' },
           ja: 'いつ{京|きょう}{都|と}へ{行|い}きましたか？……{先|せん}{月|げつ}{行|い}きました。'
         }
       ]

@@ -28,7 +28,7 @@ export const n5Lesson13: Lesson = {
       word: '{疲|つか}れます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      meaning: { vi: 'mệt (đang mệt thì nói つかれました)' }
+      meaning: { vi: 'mệt (đang mệt thì nói {疲|つか}れました)' }
     },
     {
       word: '{結|けっ}{婚|こん}します',
@@ -89,14 +89,12 @@ export const n5Lesson13: Lesson = {
     {
       word: '{釣|つ}り',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: { vi: 'verb' },
-      meaning: { vi: 'câu cá (～を します: đi câu)' }
+      meaning: { vi: 'việc câu cá (～を します: câu cá)' }
     },
     {
       word: 'スキー',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: { vi: 'verb' },
-      meaning: { vi: 'ski - trượt tuyết (～を します: đi trượt)' }
+      meaning: { vi: 'ski - môn trượt tuyết (～を します: trượt tuyết)' }
     },
     {
       word: '{週|しゅう}{末|まつ}',
@@ -131,7 +129,6 @@ export const n5Lesson13: Lesson = {
     {
       word: 'どこか',
       partOfSpeech: 'pronoun',
-      meaningPartOfSpeech: { vi: 'adverb' },
       meaning: { vi: 'một nơi nào đó (không nói rõ là đâu)' }
     },
     {
@@ -152,15 +149,15 @@ export const n5Lesson13: Lesson = {
   ],
   phrases: [
     {
-      word: 'のどが {渇|かわ}きます。',
+      word: 'のどが{渇|かわ}きます。',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: { vi: 'adjective' },
       meaning: {
-        vi: 'Khát nước. (のど: cổ họng. Đang khát thì nói のどが かわきました, vì cổ họng đã khô rồi)'
+        vi: 'Khát nước. (のど: cổ họng. Đang khát thì nói のどが {渇|かわ}きました, vì cổ họng đã khô rồi)'
       }
     },
     {
-      word: 'おなかが すきます。',
+      word: 'おなかがすきます。',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: { vi: 'adjective' },
       meaning: {
@@ -168,7 +165,7 @@ export const n5Lesson13: Lesson = {
       }
     },
     {
-      word: 'そう しましょう。',
+      word: 'そうしましょう。',
       partOfSpeech: 'expression',
       meaning: { vi: 'Vâng, làm vậy đi. (đồng ý với lời đề nghị)' }
     },
@@ -183,14 +180,14 @@ export const n5Lesson13: Lesson = {
       meaning: { vi: 'Anh/Chị dùng món gì ạ? (注文: việc gọi món)' }
     },
     {
-      word: '{少|しょう}{々|しょう} お{待|ま}ちください。',
+      word: '{少|しょう}{々|しょう}お{待|ま}ちください。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Xin vui lòng đợi một chút. (rất lịch sự, nhân viên nói với khách, học thuộc cả câu)'
       }
     },
     {
-      word: '～で ございます。',
+      word: '～でございます。',
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Là ~ ạ. (nghĩa giống です, nhân viên dùng thay です để rất lịch sự với khách: 1,680円です → 1,680円で ございます)'
@@ -200,72 +197,72 @@ export const n5Lesson13: Lesson = {
   conversation: [
     {
       id: 'conv-lesson13-lunch',
-      title: { vi: 'Ăn trưa ở Tsuru-ya' },
+      title: { vi: 'Đi ăn trưa' },
       speakers: [
-        { id: 'yamada', name: '山田', gender: 'male' },
-        { id: 'miller', name: 'ミラー', gender: 'male' },
+        { id: 'ken', name: 'ケン', gender: 'male' },
+        { id: 'tom', name: 'トム', gender: 'male' },
         { id: 'staff', name: '店員', gender: 'female' }
       ],
       lines: [
         {
-          speakerId: 'yamada',
-          ja: 'もう 12{時|じ}ですね。{昼|ひる}ごはんを {食|た}べに {行|い}きませんか。',
-          meaning: { vi: 'Đã 12 giờ rồi đấy. Anh có đi ăn trưa không?' }
+          speakerId: 'ken',
+          ja: 'おなかがすきましたね。{昼|ひる}ごはんを{食|た}べに{行|い}きませんか？',
+          meaning: { vi: 'Đói bụng rồi nhỉ. Anh đi ăn trưa với tôi không?' }
         },
         {
-          speakerId: 'miller',
-          ja: '{行|い}きましょう。',
-          meaning: { vi: 'Đi thôi.' }
+          speakerId: 'tom',
+          ja: 'ええ、{行|い}きましょう。{何|なに}が{食|た}べたいですか？',
+          meaning: { vi: 'Vâng, đi thôi. Anh muốn ăn gì?' }
         },
         {
-          speakerId: 'yamada',
-          ja: 'どこへ {行|い}きますか。',
-          meaning: { vi: 'Chúng ta đi đâu?' }
+          speakerId: 'ken',
+          ja: 'ええと……。きょうは{牛|ぎゅう}どんが{食|た}べたいです。トムさんは？',
+          meaning: { vi: 'Ừm... Hôm nay tôi muốn ăn cơm thịt bò. Còn anh Tom?' }
         },
         {
-          speakerId: 'miller',
-          ja: 'ええと……。きょうは {日|に}{本|ほん}{料|りょう}{理|り}が {食|た}べたいです。',
-          meaning: { vi: 'À... Hôm nay tôi muốn ăn món Nhật.' }
+          speakerId: 'tom',
+          ja: '{私|わたし}はすき{焼|や}きが{食|た}べたいです。',
+          meaning: { vi: 'Tôi muốn ăn sukiyaki.' }
         },
         {
-          speakerId: 'yamada',
-          ja: 'じゃ、つるや へ {行|い}きましょう。',
-          meaning: { vi: 'Thế thì chúng ta đến nhà hàng Tsuru-ya đi.' }
+          speakerId: 'ken',
+          ja: 'じゃ、{駅|えき}の{近|ちか}くのレストランへ{行|い}きましょう。',
+          meaning: { vi: 'Vậy mình đến nhà hàng gần ga đi.' }
         },
         {
           speakerId: 'staff',
           ja: 'ご{注|ちゅう}{文|もん}は？',
-          meaning: { vi: 'Các anh dùng gì ạ?' }
+          meaning: { vi: 'Các anh dùng món gì ạ?' }
         },
         {
-          speakerId: 'miller',
-          ja: '{天|てん}ぷら{定|てい}{食|しょく}。',
-          meaning: { vi: 'Cho tôi suất tempura.' }
+          speakerId: 'tom',
+          ja: 'すき{焼|や}き{定|てい}{食|しょく}をお{願|ねが}いします。',
+          meaning: { vi: 'Cho tôi một suất sukiyaki.' }
         },
         {
-          speakerId: 'yamada',
-          ja: '{牛|ぎゅう}どん。',
-          meaning: { vi: 'Cho tôi bát cơm thịt bò.' }
-        },
-        {
-          speakerId: 'staff',
-          ja: '{天|てん}ぷら{定|てい}{食|しょく}と {牛|ぎゅう}どんですね。{少|しょう}{々|しょう} お{待|ま}ちください。',
-          meaning: { vi: 'Một suất tempura và một bát cơm thịt bò ạ. Xin vui lòng đợi một chút.' }
+          speakerId: 'ken',
+          ja: '{私|わたし}は{牛|ぎゅう}どんをお{願|ねが}いします。',
+          meaning: { vi: 'Còn tôi, cho tôi một bát cơm thịt bò.' }
         },
         {
           speakerId: 'staff',
-          ja: '1,680{円|えん}で ございます。',
-          meaning: { vi: 'Hết 1.680 yen ạ.' }
+          ja: 'はい。{少|しょう}{々|しょう}お{待|ま}ちください。',
+          meaning: { vi: 'Vâng. Xin vui lòng đợi một chút.' }
         },
         {
-          speakerId: 'miller',
-          ja: 'すみません、{別|べつ}{々|べつ}に お{願|ねが}いします。',
+          speakerId: 'staff',
+          ja: '{1,950|せんきゅうひゃくごじゅう}{円|えん}でございます。',
+          meaning: { vi: 'Hết 1.950 yen ạ.' }
+        },
+        {
+          speakerId: 'ken',
+          ja: 'すみません、{別|べつ}{々|べつ}にお{願|ねが}いします。',
           meaning: { vi: 'Xin lỗi, nhờ chị tính riêng ra cho ạ.' }
         },
         {
           speakerId: 'staff',
-          ja: 'はい。{天|てん}ぷら{定|てい}{食|しょく}は 980{円|えん}、{牛|ぎゅう}どんは 700{円|えん}です。',
-          meaning: { vi: 'Vâng. Suất tempura 980 yen, cơm thịt bò 700 yen.' }
+          ja: 'はい。すき{焼|や}き{定|てい}{食|しょく}は{1,200|せんにひゃく}{円|えん}、{牛|ぎゅう}どんは{750|ななひゃくごじゅう}{円|えん}です。',
+          meaning: { vi: 'Vâng. Suất sukiyaki 1.200 yen, cơm thịt bò 750 yen.' }
         }
       ]
     },
@@ -279,28 +276,58 @@ export const n5Lesson13: Lesson = {
       lines: [
         {
           speakerId: 'yuki',
-          ja: '{週|しゅう}{末|まつ} {何|なに}を しますか。',
-          meaning: { vi: 'Cuối tuần anh sẽ làm gì?' }
+          ja: 'トムさん、{週|しゅう}{末|まつ}は{何|なに}をしますか？',
+          meaning: { vi: 'Anh Tom, cuối tuần anh sẽ làm gì?' }
         },
         {
           speakerId: 'tom',
-          ja: '{子|こ}どもと {神|こう}{戸|べ}へ {船|ふね}を {見|み}に {行|い}きます。',
-          meaning: { vi: 'Tôi đi Kobe với con để ngắm thuyền.' }
+          ja: '{友|とも}{達|だち}と{川|かわ}へ{釣|つ}りに{行|い}きます。',
+          meaning: { vi: 'Tôi ra sông câu cá với bạn bè.' }
         },
         {
           speakerId: 'yuki',
-          ja: 'いいですね。{私|わたし}も どこか {行|い}きたいです。',
+          ja: 'いいですね。{私|わたし}もどこか{行|い}きたいです。',
           meaning: { vi: 'Hay quá. Tôi cũng muốn đi đâu đó.' }
         },
         {
           speakerId: 'tom',
-          ja: '{一|いっ}{緒|しょ}に {行|い}きませんか。',
-          meaning: { vi: 'Đi cùng không?' }
+          ja: 'いっしょに{行|い}きませんか？',
+          meaning: { vi: 'Chị đi cùng không?' }
         },
         {
           speakerId: 'yuki',
-          ja: 'ええ、そう しましょう。',
-          meaning: { vi: 'Ừ, vậy đi.' }
+          ja: 'ええ、そうしましょう。',
+          meaning: { vi: 'Vâng, vậy đi.' }
+        }
+      ]
+    },
+    {
+      id: 'conv-lesson13-birthday-present',
+      title: { vi: 'Quà sinh nhật' },
+      speakers: [
+        { id: 'ken', name: 'ケン', gender: 'male' },
+        { id: 'lin', name: 'リン', gender: 'female' }
+      ],
+      lines: [
+        {
+          speakerId: 'ken',
+          ja: '{来|らい}{週|しゅう}はリンさんの{誕|たん}{生|じょう}{日|び}ですね。{何|なに}が{欲|ほ}しいですか？',
+          meaning: { vi: 'Tuần sau là sinh nhật chị Lin nhỉ. Chị muốn có gì?' }
+        },
+        {
+          speakerId: 'lin',
+          ja: 'ええと……。{新|あたら}しい{靴|くつ}が{欲|ほ}しいです。',
+          meaning: { vi: 'Ừm... Tôi muốn có một đôi giày mới.' }
+        },
+        {
+          speakerId: 'ken',
+          ja: 'じゃ、{週|しゅう}{末|まつ}デパートへ{買|か}いに{行|い}きませんか？',
+          meaning: { vi: 'Vậy cuối tuần mình đi cửa hàng bách hóa mua nhé?' }
+        },
+        {
+          speakerId: 'lin',
+          ja: 'いいですね。{行|い}きましょう。',
+          meaning: { vi: 'Hay quá. Đi thôi.' }
         }
       ]
     },
@@ -314,22 +341,22 @@ export const n5Lesson13: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          ja: 'きょうは {何|なに}も したくないです。つかれました。',
+          ja: 'きょうは{何|なに}もしたくないです。{疲|つか}れました。',
           meaning: { vi: 'Hôm nay chẳng muốn làm gì cả. Mệt rồi.' }
         },
         {
           speakerId: 'ken',
-          ja: 'そうですね。{会|かい}{議|ぎ}は {大|たい}{変|へん}でしたね。',
-          meaning: { vi: 'Ừ nhỉ. Cuộc họp vất vả quá nhỉ.' }
+          ja: 'そうですね。{会|かい}{議|ぎ}は{大|たい}{変|へん}でしたね。',
+          meaning: { vi: 'Ừ. Cuộc họp vất vả thật.' }
         },
         {
           speakerId: 'lin',
-          ja: 'のどが かわきました。{何|なに}か {飲|の}みたいです。',
+          ja: 'のどが{渇|かわ}きました。{何|なに}か{飲|の}みたいです。',
           meaning: { vi: 'Khát rồi. Muốn uống thứ gì đó.' }
         },
         {
           speakerId: 'ken',
-          ja: 'じゃ、{喫|きっ}{茶|さ}{店|てん}へ {行|い}きましょう。',
+          ja: 'じゃ、{喫|きっ}{茶|さ}{店|てん}へ{行|い}きましょう。',
           meaning: { vi: 'Vậy ra quán cà phê đi.' }
         }
       ]
@@ -340,64 +367,67 @@ export const n5Lesson13: Lesson = {
       pattern: 'N が {欲|ほ}しい',
       flashcardSentences: [
         {
-          ja: '{私|わたし}は {新|あたら}しい パソコンが {欲|ほ}しいです。',
+          ja: '{私|わたし}は{新|あたら}しいパソコンが{欲|ほ}しいです。',
           meaning: { vi: 'Tôi muốn có một chiếc máy tính mới.' }
         }
       ],
 
       clozes: [
         {
-          before: '{私|わたし}は {友|とも}{達|だち}',
+          before: '{私|わたし}は{友|とも}{達|だち}',
           answer: 'が',
-          after: ' {欲|ほ}しいです。',
+          after: '{欲|ほ}しいです。',
           distractors: ['を', 'に', 'で'],
           meaning: { vi: 'Tôi muốn có bạn bè.' }
         },
         {
-          before: '{今|いま} {何|なに}が いちばん ',
+          before: '{今|いま}、{何|なに}がいちばん',
           answer: '{欲|ほ}しい',
-          after: 'ですか。',
+          after: 'ですか？',
           distractors: ['{欲|ほ}しく', '{欲|ほ}しかった', '{欲|ほ}しくない'],
-          meaning: { vi: 'Bây giờ bạn muốn có gì nhất?' }
+          meaning: { vi: 'Bây giờ anh/chị muốn có gì nhất?' }
         },
         {
-          before: '「{子|こ}どもが {欲|ほ}しいですか。」「いいえ、',
+          before: '「{子|こ}どもが{欲|ほ}しいですか？」「いいえ、',
           answer: '{欲|ほ}しくないです',
           after: '。」',
-          distractors: ['{欲|ほ}しいです', '{欲|ほ}しいじゃ ありません', '{欲|ほ}しくなかったです'],
-          meaning: { vi: 'Bạn có muốn có con không? - Không, tôi không muốn.' }
+          distractors: ['{欲|ほ}しいです', '{欲|ほ}しいじゃありません', '{欲|ほ}しくなかったです'],
+          meaning: { vi: 'Anh/Chị có muốn có con không? - Không, tôi không muốn.' }
         }
       ],
       title: { vi: 'Muốn có (欲しい)' },
       explanation: {
-        vi: 'Muốn có vật gì thì dùng N が {欲|ほ}しい, còn muốn làm gì thì dùng V-たい (điểm 2). {欲|ほ}しい chia như tính từ い: không muốn có là {欲|ほ}しくないです. Thường dùng cho bản thân hoặc để hỏi người đối diện, không dùng để nói mong muốn của người thứ ba.'
+        vi: 'Muốn có vật gì hay có ai (bạn bè, con cái) thì dùng N が {欲|ほ}しい, trợ từ là が, không dùng を, còn muốn làm gì thì dùng V-たい (điểm 2). {欲|ほ}しい chia như tính từ い: không muốn có là {欲|ほ}しくないです. Thường dùng cho bản thân hoặc để hỏi người đối diện, không dùng để nói mong muốn của người thứ ba.'
       },
 
       examples: [
         {
-          ja: '{私|わたし}は {友|とも}{達|だち}が {欲|ほ}しいです。',
+          ja: '{私|わたし}は{友|とも}{達|だち}が{欲|ほ}しいです。',
           meaning: { vi: 'Tôi muốn có bạn bè.' }
         }
       ],
       answers: {
+        explanation: {
+          vi: 'Trả lời: はい、{欲|ほ}しいです (có) hoặc いいえ、{欲|ほ}しくないです (không).'
+        },
         examples: [
           {
-            ja: '{今|いま} {何|なに}が いちばん {欲|ほ}しいですか。',
-            meaning: { vi: 'Bây giờ anh/chị muốn cái gì nhất?' },
+            ja: '{今|いま}、{何|なに}がいちばん{欲|ほ}しいですか？',
+            meaning: { vi: 'Bây giờ anh/chị muốn có gì nhất?' },
 
             dialogueGroup: 'qa-13-1-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
-            ja: '{新|あたら}しい パソコンが {欲|ほ}しいです。',
-            meaning: { vi: 'Tôi muốn có máy tính mới.' },
+            ja: '{新|あたら}しいパソコンが{欲|ほ}しいです。',
+            meaning: { vi: 'Tôi muốn có một chiếc máy tính mới.' },
 
             dialogueGroup: 'qa-13-1-1',
             speaker: { name: 'トム', gender: 'male' }
           },
           {
-            ja: '{子|こ}どもが {欲|ほ}しいですか。',
-            meaning: { vi: 'Anh/chị muốn có con không?' },
+            ja: '{子|こ}どもが{欲|ほ}しいですか？',
+            meaning: { vi: 'Anh/Chị có muốn có con không?' },
 
             dialogueGroup: 'qa-13-1-2',
             speaker: { name: 'マリア', gender: 'female' }
@@ -416,35 +446,35 @@ export const n5Lesson13: Lesson = {
       pattern: 'V-stem + たい',
       flashcardSentences: [
         {
-          ja: '{冷|つめ}たい ビールを {飲|の}みたいです。',
+          ja: '{冷|つめ}たいビールを{飲|の}みたいです。',
           meaning: { vi: 'Tôi muốn uống bia lạnh.' }
         },
         {
-          ja: 'きょうは どこへも {行|い}きたくないです。',
+          ja: 'きょうはどこへも{行|い}きたくないです。',
           meaning: { vi: 'Hôm nay tôi không muốn đi đâu cả.' }
         }
       ],
       clozes: [
         {
-          before: '{沖|おき}{縄|なわ}へ ',
+          before: '{沖|おき}{縄|なわ}へ',
           answer: '{行|い}きたい',
           after: 'です。',
           distractors: ['{行|い}きたくない', '{行|い}きます', '{行|い}くたい'],
           meaning: { vi: 'Tôi muốn đi Okinawa.' }
         },
         {
-          before: 'つかれましたから、{何|なに}も ',
+          before: '{疲|つか}れましたから、{何|なに}も',
           answer: 'したくない',
           after: 'です。',
           distractors: ['したい', 'したかった', 'しないたい'],
-          meaning: { vi: 'Vì mệt nên tôi không muốn làm gì cả.' }
+          meaning: { vi: 'Mệt nên tôi không muốn làm gì cả.' }
         },
         {
-          before: '{神|こう}{戸|べ}で {何|なに}を ',
+          before: '{神|こう}{戸|べ}で{何|なに}を',
           answer: '{買|か}いたい',
-          after: 'ですか。',
+          after: 'ですか？',
           distractors: ['{買|か}うたい', '{買|か}いたくない', '{買|か}いました'],
-          meaning: { vi: 'Bạn muốn mua gì ở Kobe?' }
+          meaning: { vi: 'Anh/Chị muốn mua gì ở Kobe?' }
         }
       ],
       title: { vi: 'Muốn làm (〜たい)' },
@@ -453,25 +483,28 @@ export const n5Lesson13: Lesson = {
       },
 
       examples: [
-        { ja: '{沖|おき}{縄|なわ}へ {行|い}きたいです。', meaning: { vi: 'Tôi muốn đi Okinawa.' } },
-        { ja: 'てんぷらを {食|た}べたいです。', meaning: { vi: 'Tôi muốn ăn tempura.' } },
+        { ja: '{沖|おき}{縄|なわ}へ{行|い}きたいです。', meaning: { vi: 'Tôi muốn đi Okinawa.' } },
+        { ja: 'てんぷらを{食|た}べたいです。', meaning: { vi: 'Tôi muốn ăn tempura.' } },
         {
-          ja: 'つかれましたから、{何|なに}も したくないです。',
+          ja: '{疲|つか}れましたから、{何|なに}もしたくないです。',
           meaning: { vi: 'Mệt nên tôi không muốn làm gì cả.' }
         }
       ],
       answers: {
+        explanation: {
+          vi: 'Câu hỏi có hay không thì nhắc lại động từ: はい、{行|い}きたいです (có) hoặc いいえ、{行|い}きたくないです (không).'
+        },
         examples: [
           {
-            ja: '{神|こう}{戸|べ}で {何|なに}を {買|か}いたいですか。',
-            meaning: { vi: 'Anh/chị muốn mua gì ở Kobe?' },
+            ja: '{神|こう}{戸|べ}で{何|なに}を{買|か}いたいですか？',
+            meaning: { vi: 'Anh/Chị muốn mua gì ở Kobe?' },
 
             dialogueGroup: 'qa-13-2-1',
             speaker: { name: 'ミラー', gender: 'male' }
           },
           {
-            ja: '{靴|くつ}を {買|か}いたいです。',
-            meaning: { vi: 'Tôi muốn mua giày.' },
+            ja: '{靴|くつ}を{買|か}いたいです。',
+            meaning: { vi: 'Tôi muốn mua một đôi giày.' },
 
             dialogueGroup: 'qa-13-2-1',
             speaker: { name: 'リン', gender: 'female' }
@@ -483,78 +516,94 @@ export const n5Lesson13: Lesson = {
       pattern: 'Place へ V / N に {行|い}きます',
       flashcardSentences: [
         {
-          ja: 'デパートへ {靴|くつ}を {買|か}いに {行|い}きます。',
+          ja: 'デパートへ{靴|くつ}を{買|か}いに{行|い}きます。',
           meaning: {
             vi: 'Tôi đi cửa hàng bách hóa để mua giày. (nói mục đích của việc đi, cách nói hằng ngày)'
           }
         },
         {
-          ja: '{公|こう}{園|えん}へ {散|さん}{歩|ぽ}に {行|い}きます。',
-          meaning: { vi: 'Tôi đi công viên để đi dạo.' }
+          ja: '{公|こう}{園|えん}へ{散|さん}{歩|ぽ}に{行|い}きます。',
+          meaning: { vi: 'Tôi ra công viên đi dạo.' }
         }
       ],
 
       clozes: [
         {
-          before: '{神|こう}{戸|べ}へ {買|か}い{物|もの}',
+          before: '{神|こう}{戸|べ}へ{買|か}い{物|もの}',
           answer: 'に',
-          after: ' {行|い}きます。',
-          distractors: ['で', 'を', 'へ'],
+          after: '{行|い}きます。',
+          distractors: ['で', 'を', 'が'],
           meaning: { vi: 'Tôi đi Kobe để mua sắm.' }
         },
         {
-          before: '{日|に}{本|ほん}へ {美|び}{術|じゅつ}の {勉|べん}{強|きょう}',
+          before: '{日|に}{本|ほん}へ{美|び}{術|じゅつ}の{勉|べん}{強|きょう}',
           answer: 'に',
-          after: ' {来|き}ました。',
+          after: '{来|き}ました。',
           distractors: ['で', 'を', 'へ'],
-          meaning: { vi: 'Tôi đến Nhật Bản để học mỹ thuật.' }
+          meaning: { vi: 'Tôi đến Nhật để học mỹ thuật.' }
         },
         {
-          before: 'デパートへ {靴|くつ}を {買|か}い',
+          before: 'デパートへ{靴|くつ}を{買|か}い',
           answer: 'に',
-          after: ' {行|い}きます。',
+          after: '{行|い}きます。',
           distractors: ['で', 'を', 'へ'],
           meaning: { vi: 'Tôi đi cửa hàng bách hóa để mua giày.' }
         }
       ],
       title: { vi: 'Đi để làm gì (〜に)' },
       explanation: {
-        vi: 'Đặt mục đích + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Động từ: bỏ ます, thêm に ({見|み}ます → {見|み}に).\n- Danh từ: thêm に (スキーに). Với danh từ 〜します ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), bỏ します.\nHỏi mục đích: {何|なに}を しに {行|い}きますか (đi để làm gì?).'
+        vi: 'Đặt mục đích + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Động từ: bỏ ます, thêm に ({見|み}ます → {見|み}に).\n- Danh từ: thêm に (スキーに). Với danh từ 〜します ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), bỏ します.\n- Danh từ chỉ sự kiện (お{祭|まつ}り, コンサート): thêm に nghĩa là đi xem, đi nghe sự kiện đó.\nHỏi mục đích: {何|なに}を しに {行|い}きますか (đi để làm gì?).'
       },
 
       examples: [
         {
-          ja: '{神|こう}{戸|べ}へ {買|か}い{物|もの}に {行|い}きます。',
+          ja: '{神|こう}{戸|べ}へ{買|か}い{物|もの}に{行|い}きます。',
           meaning: { vi: 'Tôi đi Kobe để mua sắm.' }
         },
         {
-          ja: '{川|かわ}へ {泳|およ}ぎに {行|い}きます。',
-          meaning: { vi: 'Tôi đi ra sông để bơi.' }
+          ja: '{川|かわ}へ{泳|およ}ぎに{行|い}きます。',
+          meaning: { vi: 'Tôi ra sông bơi.' }
         },
         {
-          ja: '{日|に}{本|ほん}へ {美|び}{術|じゅつ}の {勉|べん}{強|きょう}に {来|き}ました。',
+          ja: '{日|に}{本|ほん}へ{美|び}{術|じゅつ}の{勉|べん}{強|きょう}に{来|き}ました。',
           meaning: { vi: 'Tôi đến Nhật để học mỹ thuật.' }
         },
         {
-          ja: 'あした {京|きょう}{都|と}の お{祭|まつ}りに {行|い}きます。',
+          ja: 'あした{京|きょう}{都|と}のお{祭|まつ}りに{行|い}きます。',
           meaning: { vi: 'Ngày mai tôi đi Kyoto xem lễ hội.' }
         },
         {
-          ja: '{冬|ふゆ}{休|やす}みに {北|ほっ}{海|かい}{道|どう}へ スキーに {行|い}きました。',
+          ja: '{冬|ふゆ}{休|やす}みに{北|ほっ}{海|かい}{道|どう}へスキーに{行|い}きました。',
           meaning: { vi: 'Nghỉ đông tôi đã đi Hokkaido trượt tuyết.' }
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            ja: '{日|に}{本|ほん}へ{何|なに}をしに{来|き}ましたか？',
+            meaning: { vi: 'Anh/Chị đến Nhật để làm gì?' },
+            dialogueGroup: 'qa-13-3-1',
+            speaker: { name: '佐藤', gender: 'female' }
+          },
+          {
+            ja: '{美|び}{術|じゅつ}の{勉|べん}{強|きょう}に{来|き}ました。',
+            meaning: { vi: 'Tôi đến để học mỹ thuật.' },
+            dialogueGroup: 'qa-13-3-1',
+            speaker: { name: 'トム', gender: 'male' }
+          }
+        ]
+      }
     },
     {
       pattern: 'どこか / {何|なに}か',
       flashcardSentences: [
-        { ja: '{何|なに}か {食|た}べたいです。', meaning: { vi: 'Tôi muốn ăn gì đó.' } },
+        { ja: '{何|なに}か{食|た}べたいです。', meaning: { vi: 'Tôi muốn ăn gì đó.' } },
         {
-          ja: '{日|にち}{曜|よう}{日|び} どこか {行|い}きましたか。',
+          ja: '{日|にち}{曜|よう}{日|び}どこか{行|い}きましたか？',
           meaning: { vi: 'Chủ nhật bạn có đi đâu không?' }
         },
         {
-          ja: 'はい、デパートへ {行|い}きました。',
+          ja: 'はい、デパートへ{行|い}きました。',
           meaning: {
             vi: 'Có, tôi đã đi cửa hàng bách hóa. (trả lời câu "Chủ nhật bạn có đi đâu không?")'
           }
@@ -563,49 +612,49 @@ export const n5Lesson13: Lesson = {
 
       clozes: [
         {
-          before: 'のどが かわきましたから、',
+          before: 'のどが{渇|かわ}きましたから、',
           answer: '{何|なに}か',
-          after: ' {飲|の}みたいです。',
+          after: '{飲|の}みたいです。',
           distractors: ['{何|なに}', '{何|なに}も', 'どこか'],
-          meaning: { vi: 'Vì khát nên tôi muốn uống thứ gì đó.' }
+          meaning: { vi: 'Khát nên tôi muốn uống thứ gì đó.' }
         },
         {
-          before: '{冬|ふゆ}{休|やす}みは ',
+          before: '{冬|ふゆ}{休|やす}みは',
           answer: 'どこか',
-          after: ' {行|い}きましたか。',
+          after: '{行|い}きましたか？',
           distractors: ['どこ', 'どこも', '{何|なに}か'],
-          meaning: { vi: 'Kỳ nghỉ đông bạn có đi đâu không?' }
+          meaning: { vi: 'Nghỉ đông anh/chị có đi đâu không?' }
         },
         {
-          before: '「{何|なに}か {食|た}べますか。」「いいえ、',
+          before: '「{何|なに}か{食|た}べますか？」「いいえ、',
           answer: '{何|なに}も',
-          after: ' {食|た}べたくないです。」',
+          after: '{食|た}べたくないです。」',
           distractors: ['{何|なに}か', '{何|なに}', 'どこも'],
-          meaning: { vi: 'Bạn có ăn thứ gì đó không? - Không, tôi không muốn ăn gì cả.' }
+          meaning: { vi: 'Bạn có ăn gì không? - Không, tôi không muốn ăn gì cả.' }
         }
       ],
       title: { vi: 'Nơi nào đó / thứ gì đó' },
       explanation: {
-        vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.\nどこか {行|い}きましたか hỏi "có đi đâu không", trả lời はい hoặc いいえ. Còn どこへ {行|い}きましたか hỏi "đã đi đâu", phải trả lời tên nơi chốn.'
+        vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.\nどこか {行|い}きましたか hỏi "có đi đâu không", trả lời はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (có) hoặc いいえ、どこへも {行|い}きませんでした (không, không đi đâu cả). Còn どこへ {行|い}きましたか hỏi "đã đi đâu", phải trả lời tên nơi chốn.'
       },
 
       examples: [
         {
-          ja: 'のどが かわきましたから、{何|なに}か {飲|の}みたいです。',
+          ja: 'のどが{渇|かわ}きましたから、{何|なに}か{飲|の}みたいです。',
           meaning: { vi: 'Khát nên tôi muốn uống thứ gì đó.' }
         }
       ],
       answers: {
         examples: [
           {
-            ja: '{冬|ふゆ}{休|やす}みは どこか {行|い}きましたか。',
+            ja: '{冬|ふゆ}{休|やす}みはどこか{行|い}きましたか？',
             meaning: { vi: 'Nghỉ đông anh/chị có đi đâu không?' },
 
             dialogueGroup: 'qa-13-4-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
-            ja: 'はい。{北|ほっ}{海|かい}{道|どう}へ スキーに {行|い}きました。',
+            ja: 'はい。{北|ほっ}{海|かい}{道|どう}へスキーに{行|い}きました。',
             meaning: { vi: 'Có. Tôi đã đi Hokkaido trượt tuyết.' },
 
             dialogueGroup: 'qa-13-4-1',
@@ -618,8 +667,8 @@ export const n5Lesson13: Lesson = {
       pattern: 'ご～',
       flashcardSentences: [
         {
-          ja: 'ご{家|か}{族|ぞく}は {何|なん}{人|にん}ですか。',
-          meaning: { vi: 'Gia đình bạn có mấy người? (hỏi lịch sự)' }
+          ja: 'ご{家|か}{族|ぞく}は{何|なん}{人|にん}ですか？',
+          meaning: { vi: 'Gia đình anh/chị có mấy người ạ?' }
         }
       ],
       clozes: [
@@ -628,19 +677,19 @@ export const n5Lesson13: Lesson = {
           answer: 'ご',
           after: '{注|ちゅう}{文|もん}は？',
           distractors: ['お', 'の', 'も'],
-          meaning: { vi: 'Anh/chị dùng món gì ạ?' }
+          meaning: { vi: 'Anh/Chị dùng món gì ạ?' }
         },
         {
           before: '',
           answer: 'ご',
-          after: '{家|か}{族|ぞく}は お{元|げん}{気|き}ですか。',
+          after: '{家|か}{族|ぞく}はお{元|げん}{気|き}ですか？',
           distractors: ['お', 'の', 'も'],
           meaning: { vi: 'Gia đình anh/chị có khỏe không ạ?' }
         },
         {
           before: '',
           answer: 'ご',
-          after: '{主|しゅ}{人|じん}は どこですか。',
+          after: '{主|しゅ}{人|じん}はどこですか？',
           distractors: ['お', 'の', 'も'],
           meaning: { vi: 'Chồng chị đang ở đâu ạ?' }
         }
@@ -661,8 +710,8 @@ export const n5Lesson13: Lesson = {
             speaker: { name: '店員', gender: 'female' }
           },
           {
-            ja: '{牛|ぎゅう}どんを お{願|ねが}いします。',
-            meaning: { vi: 'Cho tôi bát cơm phủ thịt bò.' },
+            ja: '{牛|ぎゅう}どんをお{願|ねが}いします。',
+            meaning: { vi: 'Cho tôi một bát cơm phủ thịt bò.' },
 
             dialogueGroup: 'qa-13-5-1',
             speaker: { name: '山田', gender: 'male' }

@@ -116,8 +116,8 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
           ja: 'それはカメラですか？……はい、そうです。'
         },
         {
-          prompt: { vi: 'Đây là ô của anh à? ...Vâng, đúng vậy.' },
-          ja: 'これはあなたの{傘|かさ}ですか？……はい、そうです。'
+          prompt: { vi: 'Đây là ô của chị Lin à? ...Vâng, đúng vậy.' },
+          ja: 'これはリンさんの{傘|かさ}ですか？……はい、そうです。'
         },
         {
           prompt: { vi: 'Đây là radio phải không? ...Không, không phải.' },
@@ -244,7 +244,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
     },
     {
       prompt: {
-        vi: 'Chính tôi mới mong được anh/chị giúp đỡ. (đáp lại どうぞよろしくおねがいします)'
+        vi: 'Tôi cũng rất mong được anh/chị giúp đỡ. (đáp lại どうぞよろしくおねがいします)'
       },
       ja: 'こちらこそ、どうぞよろしくお{願|ねが}いします。'
     }

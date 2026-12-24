@@ -35,7 +35,7 @@ export const n4Lesson50SentenceWriting: LessonSentenceWriting = {
       pattern: 'Special humble verbs',
       items: [
         {
-          prompt: { vi: 'Tháng trước tôi đã được gặp giám đốc.' },
+          prompt: { vi: 'Tháng trước tôi được gặp giám đốc.' },
           ja: '{先|せん}{月|げつ} {社|しゃ}{長|ちょう}に お{目|め}に かかりました。'
         },
         {

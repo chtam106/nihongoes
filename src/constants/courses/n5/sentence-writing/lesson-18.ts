@@ -7,27 +7,27 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { vi: 'Mỗi sáng tôi rửa tay. (thân mật)' },
-          ja: '{毎|まい}{朝|あさ} {手|て}を {洗|あら}う。'
+          ja: '{毎|まい}{朝|あさ}、{手|て}を{洗|あら}う。'
         },
         {
           prompt: { vi: 'Yuki chơi piano mỗi ngày. (thân mật)' },
-          ja: 'ゆきさんは {毎|まい}{日|にち} ピアノを {弾|ひ}く。'
+          ja: 'ユキさんは{毎|まい}{日|にち}ピアノを{弾|ひ}く。'
         },
         {
-          prompt: { vi: 'Alex hát ở nhà. (thân mật)' },
-          ja: 'アレックスさんは {家|いえ}で {歌|うた}を {歌|うた}う。'
+          prompt: { vi: 'Alex hát bài hát Nhật Bản ở nhà. (thân mật)' },
+          ja: 'アレックスさんはうちで{日|に}{本|ほん}の{歌|うた}を{歌|うた}う。'
         },
         {
           prompt: { vi: 'Maria sưu tầm tem. (thân mật)' },
-          ja: 'マリアさんは {切|きっ}{手|て}を {集|あつ}める。'
+          ja: 'マリアさんは{切|きっ}{手|て}を{集|あつ}める。'
         },
         {
           prompt: { vi: 'Tôi vứt tạp chí cũ. (thân mật)' },
-          ja: '{古|ふる}い {雑|ざっ}{誌|し}を {捨|す}てる。'
+          ja: '{古|ふる}い{雑|ざっ}{誌|し}を{捨|す}てる。'
         },
         {
           prompt: { vi: 'Tổ trưởng ngày nào cũng đi làm bằng ô tô. (thân mật)' },
-          ja: '{課|か}{長|ちょう}は {毎|まい}{日|にち} {車|くるま}で {会|かい}{社|しゃ}へ {行|い}く。'
+          ja: '{課|か}{長|ちょう}は{毎|まい}{日|にち}、{車|くるま}で{会|かい}{社|しゃ}へ{行|い}く。'
         }
       ]
     },
@@ -36,32 +36,32 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: { vi: 'Anh/chị chơi piano được không?' },
-          ja: 'ピアノが できますか。'
+          prompt: { vi: 'Anh/chị biết tiếng Anh không?' },
+          ja: '{英|えい}{語|ご}ができますか？'
         },
         {
-          prompt: { vi: 'Anh chơi được piano không? ...Được, một chút.' },
-          ja: 'ピアノを {弾|ひ}く ことが できますか。……はい、{少|すこ}し できます。'
+          prompt: { vi: 'Anh/chị có đọc được chữ Hán không?' },
+          ja: '{漢|かん}{字|じ}を{読|よ}むことができますか？'
         },
         {
-          prompt: { vi: 'Anh/chị lái xe được không?' },
-          ja: '{運|うん}{転|てん}が できますか。'
+          prompt: { vi: 'Anh Miller biết tiếng Nhật.' },
+          ja: 'ミラーさんは{日|に}{本|ほん}{語|ご}ができます。'
         },
         {
           prompt: { vi: 'Tôi bơi được 100 mét.' },
-          ja: '100メートル {泳|およ}ぐ ことが できます。'
+          ja: '{100|ひゃく}メートル{泳|およ}ぐことができます。'
         },
         {
-          prompt: { vi: 'Tôi trả bằng tiền mặt được không?' },
-          ja: '{現|げん}{金|きん}で {払|はら}う ことが できますか。'
+          prompt: { vi: 'Có thể trả bằng tiền mặt không?' },
+          ja: '{現|げん}{金|きん}で{払|はら}うことができますか？'
         },
         {
-          prompt: { vi: 'Ở đây đổi tiền này được không?' },
-          ja: 'ここで この お{金|かね}を {換|か}える ことが できますか。'
+          prompt: { vi: 'Ở đây có thể đổi tiền này không?' },
+          ja: 'ここでこのお{金|かね}を{換|か}えることができますか？'
         },
         {
-          prompt: { vi: 'Ở nhà tôi dùng Internet được.' },
-          ja: '{家|いえ}で インターネットを {使|つか}う ことが できます。'
+          prompt: { vi: 'Có thể dùng Internet ở thư viện.' },
+          ja: '{図|と}{書|しょ}{館|かん}でインターネットを{使|つか}うことができます。'
         }
       ]
     },
@@ -71,52 +71,52 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { vi: 'Sở thích của anh/chị là gì?' },
-          ja: '{趣|しゅ}{味|み}は {何|なん}ですか。'
+          ja: '{趣|しゅ}{味|み}は{何|なん}ですか？'
         },
         {
           prompt: { vi: 'Sở thích của tôi là âm nhạc.' },
-          ja: '{私|わたし}の {趣|しゅ}{味|み}は {音|おん}{楽|がく}です。'
+          ja: '{私|わたし}の{趣|しゅ}{味|み}は{音|おん}{楽|がく}です。'
         },
         {
           prompt: { vi: 'Sở thích của tôi là viết nhật ký.' },
-          ja: '{私|わたし}の {趣|しゅ}{味|み}は {日|にっ}{記|き}を {書|か}く ことです。'
+          ja: '{私|わたし}の{趣|しゅ}{味|み}は{日|にっ}{記|き}を{書|か}くことです。'
         },
         {
           prompt: { vi: 'Sở thích của tôi là sưu tầm tem.' },
-          ja: '{私|わたし}の {趣|しゅ}{味|み}は {切|きっ}{手|て}を {集|あつ}める ことです。'
+          ja: '{私|わたし}の{趣|しゅ}{味|み}は{切|きっ}{手|て}を{集|あつ}めることです。'
         },
         {
-          prompt: { vi: 'Sở thích của bố tôi là câu cá.' },
-          ja: '{父|ちち}の {趣|しゅ}{味|み}は {釣|つ}りです。'
+          prompt: { vi: 'Sở thích của bố tôi là bóng đá.' },
+          ja: '{父|ちち}の{趣|しゅ}{味|み}はサッカーです。'
         },
         {
-          prompt: { vi: 'Sở thích của mẹ tôi là nấu ăn.' },
-          ja: '{母|はは}の {趣|しゅ}{味|み}は {料|りょう}{理|り}を {作|つく}る ことです。'
+          prompt: { vi: 'Sở thích của mẹ tôi là nghe nhạc.' },
+          ja: '{母|はは}の{趣|しゅ}{味|み}は{音|おん}{楽|がく}を{聞|き}くことです。'
         }
       ]
     },
     {
-      pattern: 'V / N の / time まえに',
+      pattern: 'V / N の / time {前|まえ}に',
       items: [
         {
-          prompt: { vi: 'Trước bữa ăn, tôi rửa tay.' },
-          ja: '{食|しょく}{事|じ}の {前|まえ}に、{手|て}を {洗|あら}います。'
+          prompt: { vi: 'Tôi rửa tay trước bữa ăn.' },
+          ja: '{食|しょく}{事|じ}の{前|まえ}に、{手|て}を{洗|あら}います。'
         },
         {
-          prompt: { vi: 'Trước khi ngủ tôi viết nhật ký.' },
-          ja: '{寝|ね}る {前|まえ}に、{日|にっ}{記|き}を {書|か}きます。'
+          prompt: { vi: 'Tôi viết nhật ký trước khi ngủ.' },
+          ja: '{寝|ね}る{前|まえ}に、{日|にっ}{記|き}を{書|か}きます。'
         },
         {
-          prompt: { vi: 'Trước khi đi du lịch tôi đặt khách sạn.' },
-          ja: '{旅|りょ}{行|こう}に {行|い}く {前|まえ}に、ホテルを {予|よ}{約|やく}します。'
+          prompt: { vi: 'Tôi đặt khách sạn trước chuyến du lịch.' },
+          ja: '{旅|りょ}{行|こう}の{前|まえ}に、ホテルを{予|よ}{約|やく}します。'
         },
         {
-          prompt: { vi: 'Trước khi cầu nguyện, tôi rửa tay.' },
-          ja: 'お{祈|いの}りの {前|まえ}に、{手|て}を {洗|あら}います。'
+          prompt: { vi: 'Tôi cầu nguyện trước khi ngủ.' },
+          ja: '{寝|ね}る{前|まえ}に、お{祈|いの}りをします。'
         },
         {
-          prompt: { vi: 'Anh Tanaka đã ra ngoài cách đây một tiếng.' },
-          ja: '{田|た}{中|なか}さんは 1{時|じ}{間|かん} {前|まえ}に {出|で}かけました。'
+          prompt: { vi: 'Anh Tanaka ra ngoài cách đây một tiếng.' },
+          ja: '{田|た}{中|なか}さんは{1|いち}{時|じ}{間|かん}{前|まえ}に{出|で}かけました。'
         }
       ]
     },
@@ -125,23 +125,23 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { vi: 'Ở thành phố khó mà thấy ngựa.' },
-          ja: '{町|まち}では なかなか {馬|うま}を {見|み}る ことが できません。'
+          ja: '{町|まち}ではなかなか{馬|うま}を{見|み}ることができません。'
         },
         {
-          prompt: { vi: 'Bận nên khó mà viết nhật ký.' },
-          ja: '{忙|いそが}しくて、なかなか {日|にっ}{記|き}を {書|か}く ことが できません。'
+          prompt: { vi: 'Tôi bận nên khó mà viết nhật ký được.' },
+          ja: '{忙|いそが}しいですから、なかなか{日|にっ}{記|き}を{書|か}くことができません。'
         },
         {
-          prompt: { vi: 'Khó mà đặt được khách sạn nổi tiếng.' },
-          ja: '{有|ゆう}{名|めい}な ホテルは なかなか {予|よ}{約|やく}する ことが できません。'
+          prompt: { vi: 'Tem cổ thì khó mà mua được.' },
+          ja: '{古|ふる}い{切|きっ}{手|て}はなかなか{買|か}うことができません。'
         },
         {
-          prompt: { vi: 'Khó mà vứt thư cũ.' },
-          ja: '{古|ふる}い {手|て}{紙|がみ}は なかなか {捨|す}てる ことが できません。'
+          prompt: { vi: 'Thư cũ thì khó mà vứt đi được.' },
+          ja: '{古|ふる}い{手|て}{紙|がみ}はなかなか{捨|す}てることができません。'
         },
         {
-          prompt: { vi: 'Khó mà chơi piano giỏi.' },
-          ja: 'なかなか ピアノを {上|じょう}{手|ず}に {弾|ひ}く ことが できません。'
+          prompt: { vi: 'Tôi mãi không ngủ được.' },
+          ja: 'なかなか{寝|ね}ることができません。'
         }
       ]
     },
@@ -150,51 +150,39 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { vi: 'Tôi rất muốn cưỡi ngựa.' },
-          ja: 'ぜひ {馬|うま}に {乗|の}りたいです。'
+          ja: 'ぜひ{馬|うま}に{乗|の}りたいです。'
         },
         {
-          prompt: { vi: 'Nhất định hãy đến công ty chúng tôi.' },
-          ja: 'ぜひ {会|かい}{社|しゃ}へ {来|き}て ください。'
+          prompt: { vi: 'Nhất định hãy đến Nhật nhé.' },
+          ja: 'ぜひ{日|に}{本|ほん}へ{来|き}てください。'
         },
         {
           prompt: { vi: 'Tôi rất muốn đi Kyoto.' },
-          ja: 'ぜひ {京|きょう}{都|と}へ {行|い}きたいです。'
+          ja: 'ぜひ{京|きょう}{都|と}へ{行|い}きたいです。'
         },
         {
-          prompt: { vi: 'Nhất định hãy chơi piano cho chúng tôi.' },
-          ja: 'ぜひ ピアノを {弾|ひ}いて ください。'
+          prompt: { vi: 'Nhất định hãy hát bài này nhé.' },
+          ja: 'ぜひこの{歌|うた}を{歌|うた}ってください。'
         },
         {
-          prompt: { vi: 'Tôi rất muốn ngắm núi Phú Sĩ.' },
-          ja: 'ぜひ {富|ふ}{士|じ}{山|さん}を {見|み}たいです。'
+          prompt: { vi: 'Tôi rất muốn gặp anh Miller.' },
+          ja: 'ぜひミラーさんに{会|あ}いたいです。'
         }
       ]
     }
   ],
   phrases: [
     {
-      prompt: { vi: 'đặc biệt là' },
-      ja: '{特|とく}に'
-    },
-    {
       prompt: { vi: 'Thế á! (biểu thị sự ngạc nhiên)' },
       ja: 'へえ。'
     },
     {
       prompt: { vi: 'Hay thật nhỉ.' },
-      ja: 'それは {面|おも}{白|しろ}いですね。'
-    },
-    {
-      prompt: { vi: 'khó mà, mãi mà (dùng với thể phủ định)' },
-      ja: 'なかなか'
+      ja: 'それは{面|おも}{白|しろ}いですね。'
     },
     {
       prompt: { vi: 'Thật không ạ?' },
-      ja: '{本|ほん}{当|とう}ですか。'
-    },
-    {
-      prompt: { vi: 'nhất định' },
-      ja: 'ぜひ。'
+      ja: '{本|ほん}{当|とう}ですか？'
     }
   ]
 };

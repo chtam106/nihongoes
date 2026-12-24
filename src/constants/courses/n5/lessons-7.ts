@@ -467,6 +467,56 @@ export const n5Lesson7: Lesson = {
           speakerId: 'alex',
           ja: 'クリスマスのプレゼントです。',
           meaning: { vi: 'Đó là quà Giáng sinh.' }
+        },
+        {
+          speakerId: 'mai',
+          ja: 'アレックスさんはお{母|かあ}さんに{何|なに}をあげましたか？',
+          meaning: { vi: 'Thế Alex tặng mẹ gì?' }
+        },
+        {
+          speakerId: 'alex',
+          ja: 'かばんをあげました。',
+          meaning: { vi: 'Tôi tặng mẹ một cái túi xách.' }
+        }
+      ]
+    },
+    {
+      id: 'conv-lesson7-new-year-card',
+      title: { vi: 'Thiếp mừng năm mới' },
+      speakers: [
+        { id: 'tom', name: 'トム', gender: 'male' },
+        { id: 'yuki', name: 'ユキ', gender: 'female' }
+      ],
+      lines: [
+        {
+          speakerId: 'tom',
+          ja: 'ユキさん、これは{日|に}{本|ほん}{語|ご}で{何|なん}ですか？',
+          meaning: { vi: 'Yuki, cái này tiếng Nhật nói thế nào?' }
+        },
+        {
+          speakerId: 'yuki',
+          ja: '「{年|ねん}{賀|が}{状|じょう}」です。',
+          meaning: { vi: 'Là "nengajo", thiếp mừng năm mới.' }
+        },
+        {
+          speakerId: 'tom',
+          ja: 'すてきですね。この{写|しゃ}{真|しん}は{何|なん}で{撮|と}りましたか？',
+          meaning: { vi: 'Đẹp nhỉ. Ảnh này bạn chụp bằng gì?' }
+        },
+        {
+          speakerId: 'yuki',
+          ja: 'ケータイで{撮|と}りました。',
+          meaning: { vi: 'Tôi chụp bằng điện thoại.' }
+        },
+        {
+          speakerId: 'tom',
+          ja: 'だれに{送|おく}りますか？',
+          meaning: { vi: 'Bạn gửi cho ai?' }
+        },
+        {
+          speakerId: 'yuki',
+          ja: 'リンさんとケンさんに{送|おく}ります。',
+          meaning: { vi: 'Tôi gửi cho Lin và Ken.' }
         }
       ]
     },

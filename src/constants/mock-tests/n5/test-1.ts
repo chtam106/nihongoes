@@ -816,7 +816,7 @@ export const n5MockTest1: MockTest = {
               {
                 ja: 'おとこの ひとと おんなの ひとが はなして います。おんなの ひとは きのう なにを しましたか。',
                 translation: {
-                  vi: 'Một người nam và một người nữ đang nói chuyện. Hôm qua người nữ đã làm gì?'
+                  vi: 'Một người nam và một người nữ đang nói chuyện. Hôm qua người nữ làm gì?'
                 }
               },
               { speakerId: 'm', ja: 'きのうは なにを しましたか。' },
@@ -825,7 +825,7 @@ export const n5MockTest1: MockTest = {
               { speakerId: 'f', ja: 'えいがは らいしゅう みます。' }
             ],
             scriptQuestion: 'おんなの ひとは きのう なにを しましたか。',
-            scriptQuestionTranslation: { vi: 'Hôm qua người nữ đã làm gì?' },
+            scriptQuestionTranslation: { vi: 'Hôm qua người nữ làm gì?' },
             choices: [
               'えいがを みました',
               'プールで およぎました',

@@ -22,8 +22,8 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
           ja: 'ワンさんは{医|い}{者|しゃ}です。'
         },
         {
-          prompt: { vi: 'Chị Maria là nhà nghiên cứu.' },
-          ja: 'マリアさんは{研|けん}{究|きゅう}{者|しゃ}です。'
+          prompt: { vi: 'Chị Lin là nhà nghiên cứu.' },
+          ja: 'リンさんは{研|けん}{究|きゅう}{者|しゃ}です。'
         }
       ]
     },
@@ -56,8 +56,8 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       pattern: 'N1 は N2 ですか',
       items: [
         {
-          prompt: { vi: 'Bạn là học sinh phải không?' },
-          ja: 'あなたは{学|がく}{生|せい}ですか？'
+          prompt: { vi: 'Chị Lin là học sinh phải không?' },
+          ja: 'リンさんは{学|がく}{生|せい}ですか？'
         },
         {
           prompt: { vi: 'Anh Wang là bác sĩ à? ...Vâng, anh ấy là bác sĩ.' },
@@ -65,9 +65,9 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            vi: 'Chị Maria là giáo viên à? (dùng 先生) ...Không, không phải giáo viên. Chị ấy là nhà nghiên cứu.'
+            vi: 'Chị Lin là giáo viên à? (dùng 先生) ...Không, không phải giáo viên. Chị ấy là nhà nghiên cứu.'
           },
-          ja: 'マリアさんは{先|せん}{生|せい}ですか？……いいえ、{先|せん}{生|せい}じゃありません。{研|けん}{究|きゅう}{者|しゃ}です。'
+          ja: 'リンさんは{先|せん}{生|せい}ですか？……いいえ、{先|せん}{生|せい}じゃありません。{研|けん}{究|きゅう}{者|しゃ}です。'
         },
         {
           prompt: { vi: 'Người kia là giáo viên phải không? (dùng 先生)' },
@@ -95,8 +95,8 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
           ja: 'アレックスさんもエンジニアです。'
         },
         {
-          prompt: { vi: 'Chị Maria cũng là nhà nghiên cứu.' },
-          ja: 'マリアさんも{研|けん}{究|きゅう}{者|しゃ}です。'
+          prompt: { vi: 'Chị Lin cũng là nhà nghiên cứu.' },
+          ja: 'リンさんも{研|けん}{究|きゅう}{者|しゃ}です。'
         },
         {
           prompt: { vi: 'Người kia cũng là nhân viên công ty.' },

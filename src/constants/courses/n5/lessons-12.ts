@@ -330,8 +330,8 @@ export const n5Lesson12: Lesson = {
         },
         {
           speakerId: 'tom',
-          ja: '{25|にじゅうご}{分|ふん}ぐらいかかりますが、バスのほうが{安|やす}いです。',
-          meaning: { vi: 'Mất khoảng 25 phút nhưng xe buýt rẻ hơn.' }
+          ja: '{25|にじゅうご}{分|ふん}ぐらいかかりますが、{地|ち}{下|か}{鉄|てつ}よりずっと{安|やす}いです。',
+          meaning: { vi: 'Mất khoảng 25 phút nhưng rẻ hơn tàu điện ngầm nhiều.' }
         },
         {
           speakerId: 'yuki',
@@ -372,6 +372,16 @@ export const n5Lesson12: Lesson = {
           speakerId: 'lin',
           ja: 'どちらも{好|す}きです。',
           meaning: { vi: 'Tôi thích cả hai.' }
+        },
+        {
+          speakerId: 'ken',
+          ja: 'じゃ、みかんを{買|か}いましょう。{大|おお}きいのと{小|ちい}さいのとどちらがいいですか？',
+          meaning: { vi: 'Vậy mình mua quýt nhé. Chị thích quả to hay quả nhỏ hơn?' }
+        },
+        {
+          speakerId: 'lin',
+          ja: '{小|ちい}さいのがいいです。',
+          meaning: { vi: 'Tôi thích quả nhỏ hơn.' }
         }
       ]
     }

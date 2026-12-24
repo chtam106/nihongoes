@@ -323,6 +323,21 @@ export const n5Lesson8: Lesson = {
           speakerId: 'ken',
           ja: 'とてもにぎやかな{町|まち}です。そして、{食|た}べ{物|もの}もおいしいです。',
           meaning: { vi: 'Là thành phố rất náo nhiệt. Và đồ ăn cũng ngon.' }
+        },
+        {
+          speakerId: 'yuki',
+          ja: '{食|た}べ{物|もの}は{高|たか}いですか？',
+          meaning: { vi: 'Đồ ăn có đắt không?' }
+        },
+        {
+          speakerId: 'ken',
+          ja: 'いいえ、あまり{高|たか}くないです。',
+          meaning: { vi: 'Không, không đắt lắm.' }
+        },
+        {
+          speakerId: 'yuki',
+          ja: 'いい{所|ところ}ですね。',
+          meaning: { vi: 'Đúng là một nơi tuyệt vời nhỉ.' }
         }
       ]
     },
@@ -535,7 +550,7 @@ export const n5Lesson8: Lesson = {
         },
         {
           ja: 'きのう、おもしろい{映|えい}{画|が}を{見|み}ました。',
-          meaning: { vi: 'Hôm qua tôi đã xem một bộ phim hay.' }
+          meaning: { vi: 'Hôm qua tôi xem một bộ phim hay.' }
         },
         {
           ja: 'ワット{先|せん}{生|せい}は{親|しん}{切|せつ}な{先|せん}{生|せい}です。',
@@ -714,8 +729,8 @@ export const n5Lesson8: Lesson = {
             speaker: { name: '山田', gender: 'male' }
           },
           {
-            ja: '……{楽|たの}しいです。',
-            meaning: { vi: '...Vui ạ.' },
+            ja: '{楽|たの}しいです。',
+            meaning: { vi: 'Vui ạ.' },
 
             dialogueGroup: 'qa-8-5-2',
             speaker: { name: 'マリア', gender: 'female' }
@@ -775,8 +790,8 @@ export const n5Lesson8: Lesson = {
             speaker: { name: 'ミラー', gender: 'male' }
           },
           {
-            ja: '……{古|ふる}い{町|まち}です。',
-            meaning: { vi: '...Là một thành phố cổ.' },
+            ja: '{古|ふる}い{町|まち}です。',
+            meaning: { vi: 'Là một thành phố cổ.' },
 
             dialogueGroup: 'qa-8-6-1',
             speaker: { name: '佐藤', gender: 'female' }
@@ -789,8 +804,8 @@ export const n5Lesson8: Lesson = {
             speaker: { name: 'ケン', gender: 'male' }
           },
           {
-            ja: '……きれいな{大|だい}{学|がく}です。',
-            meaning: { vi: '...Là một trường đại học đẹp.' },
+            ja: 'きれいな{大|だい}{学|がく}です。',
+            meaning: { vi: 'Là một trường đại học đẹp.' },
 
             dialogueGroup: 'qa-8-6-2',
             speaker: { name: 'リン', gender: 'female' }
