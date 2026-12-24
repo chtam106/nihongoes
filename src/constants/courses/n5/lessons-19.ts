@@ -27,7 +27,7 @@ export const n5Lesson19: Lesson = {
       partOfSpeech: 'verb',
       meaning: {
         en: 'to stay (ホテルに～: stay at a hotel)',
-        vi: 'trọ, ở lại (ホテルに～: ở khách sạn)'
+        vi: 'ở lại, nghỉ lại qua đêm (ホテルに～: ở khách sạn)'
       }
     },
     {
@@ -53,7 +53,7 @@ export const n5Lesson19: Lesson = {
     {
       word: '{強|つよ}い',
       partOfSpeech: 'adjective',
-      meaning: { en: 'strong', vi: 'mạnh' }
+      meaning: { en: 'strong', vi: 'mạnh, khỏe (có sức lực)' }
     },
     {
       word: '{弱|よわ}い',
@@ -65,7 +65,7 @@ export const n5Lesson19: Lesson = {
       partOfSpeech: 'noun',
       meaning: {
         en: 'practice (～を します: practice)',
-        vi: 'sự luyện tập (～を します: luyện tập)'
+        vi: 'việc luyện tập (～を します: luyện tập)'
       }
     },
     {
@@ -84,17 +84,20 @@ export const n5Lesson19: Lesson = {
     {
       word: 'お{茶|ちゃ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'tea ceremony', vi: 'trà đạo, trà' }
+      meaning: {
+        en: 'tea ceremony (～を します: do the tea ceremony)',
+        vi: 'trà đạo (～を します: làm trà đạo, cùng từ với "trà" để uống)'
+      }
     },
     {
       word: '{日|ひ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'day, date', vi: 'ngày, ngày tháng' }
+      meaning: { en: 'day (休みの 日: a day off)', vi: 'ngày (休みの 日: ngày nghỉ)' }
     },
     {
       word: '{調|ちょう}{子|し}',
       partOfSpeech: 'noun',
-      meaning: { en: 'condition, state', vi: 'tình trạng, trạng thái' }
+      meaning: { en: 'condition (of the body, a machine)', vi: 'tình trạng (sức khỏe, máy móc)' }
     },
     {
       word: '{一|いち}{度|ど}',
@@ -123,8 +126,8 @@ export const n5Lesson19: Lesson = {
       word: 'おかげさまで',
       partOfSpeech: 'expression',
       meaning: {
-        en: 'thanks to you (express gratitude for help received)',
-        vi: 'cảm ơn anh/chị, nhờ anh/chị mà ~'
+        en: 'thank you for asking, thanks to you (said when sharing good news about yourself)',
+        vi: 'nhờ trời, nhờ mọi người (nói khi báo tin tốt về mình, để cảm ơn người đã hỏi thăm)'
       }
     },
     {
@@ -146,7 +149,7 @@ export const n5Lesson19: Lesson = {
     {
       word: '{無|む}{理|り} [な]',
       partOfSpeech: 'adjective',
-      meaning: { en: 'excessive, impossible', vi: 'không thể, quá sức' }
+      meaning: { en: 'excessive, impossible', vi: 'quá sức, không làm nổi' }
     },
     {
       word: '{体|からだ}に いい',
@@ -158,14 +161,14 @@ export const n5Lesson19: Lesson = {
     {
       word: '{乾|かん}{杯|ぱい}',
       partOfSpeech: 'interjection',
-      meaning: { en: 'Cheers!', vi: 'Cạn chén! / Nâng cốc!' }
+      meaning: { en: 'Cheers!', vi: 'Cạn ly! / Nâng ly!' }
     },
     {
       word: 'そうですね。',
       partOfSpeech: 'expression',
       meaning: {
         en: 'Yes, that is right. / I agree.',
-        vi: 'Đúng thế ạ. / Vâng, phải.'
+        vi: 'Đúng vậy nhỉ. / Tôi cũng thấy thế.'
       }
     }
   ],
@@ -182,7 +185,7 @@ export const n5Lesson19: Lesson = {
         {
           speakerId: 'group',
           ja: '{乾|かん}{杯|ぱい}！',
-          meaning: { en: 'Cheers!', vi: 'Cạn chén!' }
+          meaning: { en: 'Cheers!', vi: 'Cạn ly!' }
         },
         {
           speakerId: 'matsumoto',
@@ -197,7 +200,7 @@ export const n5Lesson19: Lesson = {
           ja: 'はい。きのうから ダイエットを しています。',
           meaning: {
             en: 'Yes. I have been on a diet since yesterday.',
-            vi: 'Vâng. Từ hôm qua tôi bắt đầu chế độ ăn kiêng.'
+            vi: 'Vâng. Tôi đang ăn kiêng từ hôm qua.'
           }
         },
         {
@@ -205,45 +208,48 @@ export const n5Lesson19: Lesson = {
           ja: 'そうですか。{私|わたし}も ダイエットを した ことが あります。',
           meaning: {
             en: 'I see. I have also been on a diet before.',
-            vi: 'Thế à. Tôi cũng đã từng thực hiện chế độ ăn kiêng.'
+            vi: 'Thế à. Tôi cũng từng ăn kiêng rồi.'
           }
         },
         {
           speakerId: 'maria',
           ja: 'どんな ダイエットでしたか。',
-          meaning: { en: 'What kind of diet was it?', vi: 'Chế độ ăn kiêng của chị như thế nào ạ?' }
+          meaning: { en: 'What kind of diet was it?', vi: 'Hồi đó chị ăn kiêng kiểu gì ạ?' }
         },
         {
           speakerId: 'matsumoto',
           ja: '{毎|まい}{日|にち} りんごだけ {食|た}べて、{水|みず}を たくさん {飲|の}みました。でも {無|む}{理|り}な ダイエットは {体|からだ}に よくないですね。',
           meaning: {
-            en: 'I ate only apples every day and drank lots of water. But an extreme diet is not good for your health, is it?',
-            vi: 'Chẳng hạn mỗi ngày chỉ ăn táo, uống nhiều nước. Nhưng chế độ ăn kiêng quá thì không tốt cho cơ thể đâu nhỉ.'
+            en: 'Every day I ate only apples and drank lots of water. But too strict a diet is not good for your health, is it?',
+            vi: 'Hồi đó ngày nào tôi cũng chỉ ăn táo và uống nhiều nước. Nhưng ăn kiêng quá sức thì không tốt cho sức khỏe nhỉ.'
           }
         },
         {
           speakerId: 'maria',
           ja: 'そうですね。',
-          meaning: { en: 'That is right.', vi: 'Đúng thế ạ.' }
+          meaning: { en: 'That is right.', vi: 'Đúng vậy nhỉ.' }
         },
         {
           speakerId: 'matsumoto',
-          ja: 'マリアさん、この ケーキ おいしいですよ。',
-          meaning: { en: 'Ms. Maria, this cake is delicious.', vi: 'Chị Maria, kem này ngon đấy.' }
+          ja: 'マリアさん、この チョコレートは おいしいですよ。',
+          meaning: {
+            en: 'Ms. Maria, this chocolate is delicious.',
+            vi: 'Chị Maria ơi, sô cô la này ngon lắm.'
+          }
         },
         {
           speakerId: 'maria',
           ja: 'そうですか。…じゃ、{明|あ}{日|した}から ダイエットを {始|はじ}めます。',
           meaning: {
             en: 'Is that so? ... Then I will start my diet from tomorrow.',
-            vi: 'Thế ạ. ... Thế thì tôi sẽ bắt đầu chế độ ăn kiêng từ ngày mai vậy.'
+            vi: 'Thế à. ... Vậy thì mai tôi mới bắt đầu ăn kiêng.'
           }
         }
       ]
     },
     {
       id: 'conv-lesson19-sumou',
-      title: { en: 'Have you seen sumo?', vi: 'Anh đã xem vật Sumo chưa?' },
+      title: { en: 'Have you seen sumo?', vi: 'Anh đã từng xem vật Sumo chưa?' },
       speakers: [
         { id: 'kim', name: 'キム', gender: 'female' },
         { id: 'miller', name: 'ミラー', gender: 'male' }
@@ -259,23 +265,23 @@ export const n5Lesson19: Lesson = {
         },
         {
           speakerId: 'miller',
-          ja: 'はい、{一|いち}{度|ど} あります。2{年|ねん}{前|まえ}に {友|とも}{達|だち}と {一|いっ}{緒|しょ}に {行|い}きました。',
+          ja: 'はい、{一|いち}{度|ど} あります。2{年|ねん}{前|まえ}に {友|とも}{達|だち}と いっしょに {行|い}きました。',
           meaning: {
             en: 'Yes, once. I went with a friend two years ago.',
-            vi: 'Rồi, tôi đã đi một lần. Hai năm trước tôi đi cùng với bạn bè.'
+            vi: 'Rồi, một lần. Hai năm trước tôi đi xem cùng một người bạn.'
           }
         },
         {
           speakerId: 'kim',
-          ja: '{馬|うま}に {乗|の}った ことは ありますか。',
+          ja: '{馬|うま}に {乗|の}った ことが ありますか。',
           meaning: { en: 'Have you ever ridden a horse?', vi: 'Anh đã từng cưỡi ngựa chưa?' }
         },
         {
           speakerId: 'miller',
-          ja: 'いいえ、{一|いち}{度|ど}も ありません。ぜひ {乗|の}って みたいです。',
+          ja: 'いいえ、{一|いち}{度|ど}も ありません。ぜひ {乗|の}りたいです。',
           meaning: {
-            en: 'No, never. I really want to try riding one.',
-            vi: 'Chưa, tôi chưa cưỡi ngựa lần nào cả. Tôi rất muốn cưỡi thử.'
+            en: 'No, never. I really want to ride one.',
+            vi: 'Chưa, chưa lần nào. Tôi rất muốn cưỡi.'
           }
         }
       ]
@@ -323,10 +329,10 @@ export const n5Lesson19: Lesson = {
         }
       ],
       highlights: ['た'],
-      title: { en: 'Past plain form (V-た形)', vi: 'Thể た (quá khứ thân mật)' },
+      title: { en: 'た form (V-た)', vi: 'Thể た (V-た)' },
       explanation: {
-        en: 'The た-form is the plain past tense. Form it like the て-form but replace て/で with た/だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.',
-        vi: 'Thể た là quá khứ thân mật. Làm giống thể て nhưng thay て/で bằng た/だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.'
+        en: 'The た form is the casual way to talk about the past, used with friends and family. In polite speech keep ～ました. It is also what the patterns たことが あります and たり in this lesson are built on.\nMake it exactly like the て form (Lesson 14), then change て to た and で to だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.',
+        vi: 'Thể た là cách nói về việc đã qua khi nói thân mật với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ました. Thể た còn dùng để tạo các mẫu たことが あります và たり trong bài này.\nCách đổi giống hệt thể て (bài 14), chỉ đổi て thành た, で thành だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.'
       },
 
       link: {
@@ -339,11 +345,11 @@ export const n5Lesson19: Lesson = {
       examples: [
         {
           ja: '{相|す}{撲|もう}を {見|み}ました。',
-          meaning: { en: 'I watched sumo. (polite)', vi: 'Tôi đã xem vật Sumo. (lịch sự)' }
+          meaning: { en: 'I watched sumo. (polite)', vi: 'Tôi đã xem vật Sumo. (nói lịch sự)' }
         },
         {
           ja: '{相|す}{撲|もう}を {見|み}た。',
-          meaning: { en: 'I watched sumo. (plain)', vi: 'Tôi đã xem vật Sumo. (thân mật)' }
+          meaning: { en: 'I watched sumo. (casual)', vi: 'Tôi đã xem vật Sumo. (nói thân mật)' }
         }
       ]
     },
@@ -358,7 +364,7 @@ export const n5Lesson19: Lesson = {
           ja: 'はい、2{回|かい} あります。',
           meaning: {
             en: 'Yes, twice. (answer to "Have you ever climbed Mount Fuji?")',
-            vi: 'Có, tôi đã từng 2 lần. (trả lời câu "Bạn đã từng leo núi Phú Sĩ chưa?")'
+            vi: 'Rồi, 2 lần. (trả lời câu "Bạn đã từng leo núi Phú Sĩ chưa?")'
           }
         },
         {
@@ -385,7 +391,7 @@ export const n5Lesson19: Lesson = {
           distractors: ['{行|い}いた', '{行|い}きた', '{行|い}く'],
           meaning: {
             en: 'Have you ever been to Hokkaido?',
-            vi: 'Bạn đã từng đi đến Hokkaido chưa?'
+            vi: 'Bạn đã từng đi Hokkaido chưa?'
           }
         },
         {
@@ -412,37 +418,44 @@ export const n5Lesson19: Lesson = {
         vi: 'Kinh nghiệm đã từng (〜たことがあります)'
       },
       explanation: {
-        en: 'V-た ことが あります means you have done something before. For a specific past event at a known time, use plain past instead ({去|きょ}{年|ねん} {行|い}きました). {一|いち}{度|ど}も + negative = never.',
-        vi: 'V-た ことが あります nghĩa là đã từng làm gì. Với sự việc xác định ở thời điểm cụ thể, dùng quá khứ thường ({去|きょ}{年|ねん} {行|い}きました). {一|いち}{度|ど}も + phủ định = chưa bao giờ.'
+        en: 'た form + ことが あります says you have the experience of doing something. The negative is ことが ありません. To say when it happened (yesterday, last year), use ～ました instead, not this pattern. The sentence still ends in あります, not ありました.',
+        vi: 'Thể た + ことが あります nói mình từng có kinh nghiệm làm việc gì, giống "đã từng". Chưa từng thì dùng ことが ありません. Nếu nói rõ việc xảy ra lúc nào (hôm qua, năm ngoái) thì dùng ～ました, không dùng mẫu này. Tiếng Việt có chữ "đã" nhưng cuối câu vẫn là あります, không đổi thành ありました.'
       },
 
       examples: [
         {
+          ja: '{馬|うま}に {乗|の}った ことが あります。',
+          meaning: {
+            en: 'I have ridden a horse before.',
+            vi: 'Tôi đã từng cưỡi ngựa. (乗ります dùng cho cả xe và ngựa)'
+          }
+        },
+        {
           ja: '{去|きょ}{年|ねん} {北|ほっ}{海|かい}{道|どう}で {馬|うま}に {乗|の}りました。',
           meaning: {
             en: 'Last year I rode a horse in Hokkaido.',
-            vi: 'Năm ngoái tôi cưỡi ngựa ở Hokkaido.'
+            vi: 'Năm ngoái tôi đã cưỡi ngựa ở Hokkaido.'
           }
         }
       ],
       answers: {
         explanation: {
-          en: 'Ask with 〜た ことが ありますか.',
-          vi: 'Hỏi bằng 〜た ことが ありますか.'
+          en: 'Ask with 〜た ことが ありますか. Answer with the number of times (はい、{一|いち}{度|ど} あります), or {一|いち}{度|ど}も ありません for "never". For two or more times, count with ～{回|かい} (3{回|かい} あります). {一|いち}{度|ど}も only goes with a negative.',
+          vi: 'Hỏi bằng 〜た ことが ありますか. Rồi thì trả lời kèm số lần (はい、{一|いち}{度|ど} あります), chưa lần nào thì nói {一|いち}{度|ど}も ありません. Hai, ba lần trở lên thì đếm bằng ～{回|かい} (3{回|かい} あります). {一|いち}{度|ど}も chỉ đi với phủ định.'
         },
         examples: [
           {
             ja: '{北|ほっ}{海|かい}{道|どう}へ {行|い}った ことが ありますか。',
             meaning: {
               en: 'Have you ever been to Hokkaido?',
-              vi: 'Anh/Chị đã từng đi đến Hokkaido bao giờ chưa?'
+              vi: 'Anh/Chị đã từng đi Hokkaido chưa?'
             },
 
             dialogueGroup: 'qa-19-2-1'
           },
           {
             ja: 'はい、{一|いち}{度|ど} あります。',
-            meaning: { en: 'Yes, once.', vi: 'Rồi, tôi đã đi một lần.' },
+            meaning: { en: 'Yes, once.', vi: 'Rồi, một lần.' },
 
             dialogueGroup: 'qa-19-2-1'
           },
@@ -454,7 +467,7 @@ export const n5Lesson19: Lesson = {
           },
           {
             ja: 'いいえ、{一|いち}{度|ど}も ありません。',
-            meaning: { en: 'No, never.', vi: 'Chưa, tôi chưa cưỡi ngựa lần nào cả.' },
+            meaning: { en: 'No, never.', vi: 'Chưa, chưa lần nào.' },
 
             dialogueGroup: 'qa-19-2-2'
           }
@@ -476,7 +489,7 @@ export const n5Lesson19: Lesson = {
         {
           before: '{休|やす}みの {日|ひ}は テニスを ',
           answer: 'したり',
-          after: '、{散|さん}{歩|ぽ}を したり します。',
+          after: '、{散|さん}{歩|ぽ}したり します。',
           distractors: ['して', 'した', 'しり'],
           meaning: {
             en: 'On my days off I play tennis, go for walks and so on.',
@@ -508,15 +521,15 @@ export const n5Lesson19: Lesson = {
       highlights: ['たり', 'します'],
       title: { en: 'Listing activities (〜たり〜たり)', vi: 'Liệt kê hoạt động (〜たり〜たり)' },
       explanation: {
-        en: 'V-たり、V-たり します lists representative actions (not necessarily in order). Contrast with て-form chaining (L16), which shows sequence. Avoid たり for daily routines like waking up or sleeping.',
-        vi: 'V-たり、V-たり します liệt kê vài hoạt động tiêu biểu (không nhất thiết theo thứ tự). Khác với nối thể て (L16) chỉ trình tự. Không dùng たり cho thói quen hàng ngày như thức dậy hay ngủ.'
+        en: 'V-たり、V-たり します names two or three things as examples of what you do, with more left unsaid and in no order. Add り to the た form of every verb, the last one too, then end with します. The tense goes on します: たり しました for the past.\nThe て form chain (Lesson 16) lists actions in the order they happen. Do not use たり for things everybody does every day, like getting up or going to bed.',
+        vi: 'V-たり、V-たり します kể ra hai, ba việc làm ví dụ, ngoài ra còn việc khác, không theo thứ tự nào. Lấy thể た thêm り cho mọi động từ, kể cả động từ cuối, rồi kết thúc bằng します. Thì nằm ở します: chuyện đã qua thì nói たり しました.\nCòn nối bằng thể て (bài 16) là kể các việc theo thứ tự xảy ra. Không dùng たり cho việc ai cũng làm mỗi ngày như thức dậy, đi ngủ.'
       },
       examples: [
         {
-          ja: '{休|やす}みの {日|ひ}は テニスを したり、{散|さん}{歩|ぽ}を したり します。',
+          ja: '{休|やす}みの {日|ひ}は テニスを したり、{散|さん}{歩|ぽ}したり します。',
           meaning: {
             en: 'On days off I do things like play tennis and take walks.',
-            vi: 'Ngày nghỉ thì tôi chơi quần vợt, đi dạo bộ, v.v.'
+            vi: 'Ngày nghỉ tôi chơi quần vợt, đi dạo, v.v.'
           }
         },
         {
@@ -530,13 +543,13 @@ export const n5Lesson19: Lesson = {
           ja: '{冬|ふゆ}{休|やす}みは お{寺|てら}を {見|み}たり、{友|とも}{達|だち}と パーティーを したり しました。',
           meaning: {
             en: 'During winter break I did things like visit temples and have parties with friends.',
-            vi: 'Nghỉ đông tôi đi thăm chùa, liên hoan cùng bạn bè, v.v.'
+            vi: 'Kỳ nghỉ đông tôi đã đi xem chùa, tổ chức tiệc với bạn bè, v.v.'
           }
         }
       ]
     },
     {
-      pattern: 'Adj / N に なります',
+      pattern: 'い-adj-く / な-adj に / N に なります',
       flashcardSentences: [
         {
           ja: '{弟|おとうと}は {来|らい}{年|ねん} {医|い}{者|しゃ}に なります。',
@@ -580,11 +593,11 @@ export const n5Lesson19: Lesson = {
           meaning: { en: 'I want to become a doctor.', vi: 'Tôi muốn trở thành bác sĩ.' }
         }
       ],
-      highlights: ['に', 'なります'],
+      highlights: [['く', 'に'], 'なります', 'なりました', 'なりたい'],
       title: { en: 'Becoming (〜く/〜に なります)', vi: 'Trở nên (〜く/〜に なります)' },
       explanation: {
-        en: 'なります expresses a change of state. i-adj: drop い, add く ({寒|さむ}い→{寒|さむ}く). na-adj/N: add に ({元|げん}{気|き}→{元|げん}{気|き}に, 25{歳|さい}→25{歳|さい}に). Use だんだん for gradual change.',
-        vi: 'なります diễn tả sự thay đổi. Tính từ い: bỏ い, thêm く ({寒|さむ}い→{寒|さむ}く). Tính từ な/danh từ: thêm に ({元|げん}{気|き}→{元|げん}{気|き}に, 25{歳|さい}→25{歳|さい}に). Dùng だんだん cho thay đổi dần dần.'
+        en: 'なります says that something changes into a new state.\n- い-adjectives: change the final い to く ({寒|さむ}い → {寒|さむ}く). いい becomes よく.\n- な-adjectives: add に ({元|げん}{気|き}に).\n- Nouns: add に ({医|い}{者|しゃ}に).\nAdd だんだん for a gradual change. To ask how something will change, say どう なりますか.',
+        vi: 'なります nói sự việc đổi sang trạng thái mới, giống "trở nên, trở thành".\n- Tính từ い: đổi い cuối thành く ({寒|さむ}い → {寒|さむ}く). Riêng いい đổi thành よく.\n- Tính từ な: thêm に ({元|げん}{気|き}に).\n- Danh từ: thêm に ({医|い}{者|しゃ}に).\nThay đổi từ từ thì thêm だんだん. Hỏi thay đổi ra sao thì nói どう なりますか.'
       },
 
       examples: [
@@ -593,19 +606,19 @@ export const n5Lesson19: Lesson = {
           meaning: { en: 'It is gradually getting warmer.', vi: 'Trời sẽ ấm dần lên.' }
         },
         {
-          ja: '{調|ちょう}{子|し}が よく なりました。おかげさまで。',
+          ja: 'おかげさまで、{調|ちょう}{子|し}が よく なりました。',
           meaning: {
-            en: 'I have gotten better. Thanks to you.',
-            vi: 'Cảm ơn, tôi đã khỏe rồi.'
+            en: 'I am feeling better now, thank you.',
+            vi: 'Nhờ trời, tôi đã khỏe hơn rồi.'
           }
         },
         {
           ja: '{医|い}{者|しゃ}に なりたいです。',
-          meaning: { en: 'I want to become a doctor.', vi: 'Em muốn trở thành bác sĩ.' }
+          meaning: { en: 'I want to become a doctor.', vi: 'Tôi muốn trở thành bác sĩ.' }
         },
         {
           ja: '25{歳|さい}に なります。',
-          meaning: { en: 'I am turning 25.', vi: 'Tôi sang tuổi 25.' }
+          meaning: { en: 'I am turning 25.', vi: 'Tôi sẽ sang tuổi 25.' }
         }
       ]
     }
@@ -621,14 +634,14 @@ export const n5Lesson19: Lesson = {
           ja: '{佐|さ}{藤|とう}さんは {休|やす}みの {日|ひ}、{掃|そう}{除|じ}を したり、{洗|せん}{濯|たく}を したり します。',
           meaning: {
             en: 'On days off Ms. Sato does things like cleaning and laundry.',
-            vi: 'Ngày nghỉ chị Sato dọn phòng, giặt giũ, v.v.'
+            vi: 'Ngày nghỉ, chị Sato dọn dẹp, giặt giũ, v.v.'
           }
         },
         {
           ja: 'ゴルフを した ことが ありますが、{相|す}{撲|もう}は {一|いち}{度|ど}も {見|み}た ことが ありません。',
           meaning: {
             en: 'She has played golf before, but she has never seen sumo.',
-            vi: 'Chị ấy đã chơi gôn nhưng chưa bao giờ xem vật Sumo.'
+            vi: 'Chị ấy đã từng chơi gôn nhưng chưa bao giờ xem vật Sumo.'
           }
         }
       ],
@@ -641,7 +654,7 @@ export const n5Lesson19: Lesson = {
           choices: [
             {
               id: 'a',
-              label: { en: 'Cleaning and laundry', vi: 'Dọn phòng và giặt' },
+              label: { en: 'Cleaning and laundry', vi: 'Dọn dẹp và giặt giũ' },
               ja: '{掃|そう}{除|じ}と {洗|せん}{濯|たく}'
             },
             { id: 'b', label: { en: 'Only golf', vi: 'Chỉ chơi gôn' }, ja: 'ゴルフだけ' },
@@ -660,7 +673,7 @@ export const n5Lesson19: Lesson = {
         },
         {
           id: 'q2',
-          question: { en: 'Has she seen sumo?', vi: 'Chị ấy đã xem Sumo chưa?' },
+          question: { en: 'Has she seen sumo?', vi: 'Chị ấy đã từng xem vật Sumo chưa?' },
           ja: '{相|す}{撲|もう}を {見|み}た ことが ありますか。',
 
           choices: [
@@ -671,8 +684,8 @@ export const n5Lesson19: Lesson = {
             },
             {
               id: 'b',
-              label: { en: 'Many times', vi: 'Nhiều lần' },
-              ja: '{何|なん}{回|かい}も あります'
+              label: { en: 'Three times', vi: 'Ba lần' },
+              ja: '3{回|かい} あります'
             },
             {
               id: 'c',
@@ -681,8 +694,8 @@ export const n5Lesson19: Lesson = {
             },
             {
               id: 'd',
-              label: { en: 'Not said', vi: 'Không nói' },
-              ja: '{書|か}いて ありません'
+              label: { en: 'We do not know', vi: 'Không biết' },
+              ja: 'わかりません'
             }
           ],
           correctId: 'a'
@@ -691,8 +704,8 @@ export const n5Lesson19: Lesson = {
     },
     {
       id: 'reading-lesson19-change',
-      title: { en: 'Getting warmer', vi: 'Trời ấm dần' },
-      titleJa: '{暖|あたた}かく なる',
+      title: { en: 'Spring is coming soon', vi: 'Sắp đến mùa xuân' },
+      titleJa: 'もうすぐ {春|はる}です',
 
       lines: [
         {
@@ -706,14 +719,14 @@ export const n5Lesson19: Lesson = {
           ja: 'ミラーさんの {日|に}{本|ほん}{語|ご}も だんだん {上|じょう}{手|ず}に なりましたね。',
           meaning: {
             en: "Mr. Miller's Japanese has gradually improved too, has it not?",
-            vi: 'Tiếng Nhật của anh Miller cũng khá lên nhỉ.'
+            vi: 'Tiếng Nhật của anh Miller cũng giỏi dần lên rồi nhỉ.'
           }
         },
         {
-          ja: 'でも まだ {練|れん}{習|しゅう}が {必|ひつ}{要|よう}です。',
+          ja: 'でも、{毎|まい}{日|にち} {練|れん}{習|しゅう}しなければ なりません。',
           meaning: {
-            en: 'But he still needs practice.',
-            vi: 'Nhưng vẫn còn phải cố gắng nhiều.'
+            en: 'But he has to practice every day.',
+            vi: 'Nhưng anh ấy phải luyện tập mỗi ngày.'
           }
         }
       ],
@@ -765,13 +778,13 @@ export const n5Lesson19: Lesson = {
             },
             {
               id: 'c',
-              label: { en: 'Staying the same', vi: 'Không đổi' },
-              ja: '{同|おな}じです'
+              label: { en: 'Getting cooler', vi: 'Mát dần' },
+              ja: 'だんだん {涼|すず}しく なります'
             },
             {
               id: 'd',
-              label: { en: 'Not said', vi: 'Không nói' },
-              ja: '{書|か}いて ありません'
+              label: { en: 'We do not know', vi: 'Không biết' },
+              ja: 'わかりません'
             }
           ],
           correctId: 'a'

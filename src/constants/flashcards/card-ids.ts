@@ -19,6 +19,13 @@ export function isPositionCardId(id: string): boolean {
 export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
   'n5:3:じゃ。': 'n5:3:じゃ',
   'n5:17:持っていきます': 'n5:17:持って行きます',
+  'n5:25:いくら～でも': 'n5:25:いくら～ても',
+  'grammar:n5:25:毎日運動することは大切です。': 'grammar:n5:25:毎日練習することは大切です。',
+  'grammar:n5:24:兄が私を動物園へ連れて行ってくれました。':
+    'grammar:n5:24:兄が私をプールへ連れて行ってくれました。',
+  'n5:22:おめでとうございます': 'n5:22:おめでとうございます。',
+  'grammar:n5:22:10歳の娘がいます。': 'grammar:n5:22:10歳の子どもがいます。',
+  'grammar:n5:21:体育館でコンサートがあります。': 'grammar:n5:21:大学でコンサートがあります。',
   'grammar:n5:2:あ、そうですか。わかりました。': 'grammar:n5:2:あ、そうですか。',
   'grammar:n5:4:私は毎晩本を読みます。': 'grammar:n5:4:私は毎晩勉強します。',
   'grammar:n5:4:この部屋は暑いですね。': 'grammar:n5:4:今日は休みですね。',

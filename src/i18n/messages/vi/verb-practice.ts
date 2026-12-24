@@ -35,7 +35,7 @@ export const verbPractice = {
   guideGroup3TeIdentify:
     'Chỉ có します, 来ます（きます） và các từ dạng “danh từ + します” như 勉強します, 電話します.',
   guideGroup3Identify:
-    'Chỉ có します, 来ます（きます）, 持って来ます và các từ dạng “danh từ + します” như 勉強します, 電話します. Cẩn thận: 9 động từ sau có đuôi します nhưng là nhóm 1: 話します, 貸します, 返します, 出します, 思い出します, 無くします, 消します, 押します, 下ろします. Các động từ đuôi します khác từ bài 1 đến bài 18 đều là nhóm 3.',
+    'Chỉ có します, 来ます（きます）, 持って来ます và các từ dạng “danh từ + します” như 勉強します, 電話します. Cẩn thận: 12 động từ sau có đuôi します nhưng là nhóm 1: 話します, 貸します, 返します, 出します, 思い出します, 無くします, 消します, 押します, 下ろします, 直します, 探します, 回します. Các động từ đuôi します khác từ bài 1 đến bài 25 đều là nhóm 3.',
   guideGroup3TeRule: 'Giống nhóm 2: bỏ ます, thêm て.',
   guideGroup3NaiRule:
     'します: bỏ ます, thêm ない. Riêng 来ます phải đổi cách đọc: きます → こない (持って来ます → もってこない).',

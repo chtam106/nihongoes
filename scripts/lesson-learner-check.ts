@@ -291,6 +291,11 @@ function readScreen(): string[] {
       return;
     }
     if (!(node instanceof Element)) return;
+    // A dropped particle is crossed out on the page.
+    if (node.nodeName === 'DEL') {
+      line += `~~${node.textContent}~~`;
+      return;
+    }
     const style = getComputedStyle(node);
     if (style.display === 'none' || style.visibility === 'hidden') return;
     // The kanji list under a word sits below a dashed line.

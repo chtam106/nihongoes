@@ -8,23 +8,23 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'This is a coat I often wear in winter.',
-            vi: 'Đây là áo khoác tôi hay mặc mùa đông.'
+            vi: 'Đây là cái áo khoác tôi hay mặc vào mùa đông.'
           },
           ja: 'これは {冬|ふゆ}に よく {着|き}る コートです。'
         },
         {
           prompt: {
             en: 'This is an apartment with high rent.',
-            vi: 'Đây là căn hộ tiền thuê cao.'
+            vi: 'Đây là căn hộ có tiền thuê cao.'
           },
           ja: 'これは {家|や}{賃|ちん}が {高|たか}い アパートです。'
         },
         {
           prompt: {
-            en: 'This is the kitchen where I cook every day.',
-            vi: 'Đây là căn bếp nơi tôi nấu ăn mỗi ngày.'
+            en: 'This is the room where I read every day.',
+            vi: 'Đây là căn phòng tôi đọc sách mỗi ngày.'
           },
-          ja: 'ここは {私|わたし}が {毎|まい}{日|にち} {料|りょう}{理|り}を {作|つく}る {台|だい}{所|どころ}です。'
+          ja: 'ここは {私|わたし}が {毎|まい}{日|にち} {本|ほん}を {読|よ}む {部|へ}{屋|や}です。'
         },
         {
           prompt: { en: 'This is a cake my mother made.', vi: 'Đây là cái bánh mẹ tôi làm.' },
@@ -52,7 +52,7 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'The person wearing black glasses is Alex.',
-            vi: 'Người đang đeo kính đen là Alex.'
+            vi: 'Người đeo kính đen là Alex.'
           },
           ja: '{黒|くろ}い {眼|め}{鏡|がね}を かけている {人|ひと}は アレックスさんです。'
         },
@@ -79,10 +79,10 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'This is the card that says "Congratulations."',
-            vi: 'Đây là tấm thiệp viết "Chúc mừng."'
+            en: 'This is the card my older brother wrote.',
+            vi: 'Đây là tấm thiệp anh trai tôi viết.'
           },
-          ja: 'これは 「おめでとうございます」と {書|か}いた カードです。'
+          ja: 'これは {兄|あに}が {書|か}いた カードです。'
         }
       ]
     },
@@ -92,22 +92,22 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'I have time to buy a suit this afternoon.',
-            vi: 'Chiều nay tôi có thời gian mua com lê.'
+            en: 'I have time to go and buy a suit this afternoon.',
+            vi: 'Chiều nay tôi có thời gian đi mua com lê.'
           },
-          ja: '{午|ご}{後|ご} スーツを {買|か}う {時|じ}{間|かん}が あります。'
+          ja: '{午|ご}{後|ご} スーツを {買|か}いに {行|い}く {時|じ}{間|かん}が あります。'
         },
         {
           prompt: {
             en: 'I made plans to have dinner with Yuki tonight.',
-            vi: 'Tôi đã hẹn ăn tối với Yuki tối nay.'
+            vi: 'Tôi đã hẹn tối nay đi ăn với Yuki.'
           },
           ja: '{今|こん}{晩|ばん} ゆきさんと {食|しょく}{事|じ}する {約|やく}{束|そく}を しました。'
         },
         {
           prompt: {
             en: 'I have to go to the bank this afternoon.',
-            vi: 'Chiều nay tôi có việc phải đi đến ngân hàng.'
+            vi: 'Chiều nay tôi có việc phải ra ngân hàng.'
           },
           ja: '{午|ご}{後|ご}は {銀|ぎん}{行|こう}へ {行|い}く {用|よう}{事|じ}が あります。'
         },
@@ -134,9 +134,9 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'At a party I wear a suit.',
-            vi: 'Ở tiệc tôi mặc com lê.'
+            vi: 'Ở bữa tiệc tôi mặc com lê.'
           },
-          ja: 'パーティーの とき スーツを {着|き}ます。'
+          ja: 'パーティーでは スーツを {着|き}ます。'
         },
         {
           prompt: {

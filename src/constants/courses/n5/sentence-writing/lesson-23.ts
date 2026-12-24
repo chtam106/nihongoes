@@ -8,17 +8,17 @@ export const n5Lesson23SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'Wear gloves when you touch a hot machine.',
-            vi: 'Khi chạm máy nóng hãy đeo găng.'
+            en: 'When I touch a hot machine, I am careful.',
+            vi: 'Khi chạm vào máy nóng, tôi cẩn thận.'
           },
-          ja: '{熱|あつ}い {機|き}{械|かい}を {触|さわ}る とき {手|て}{袋|ぶくろ}を します。'
+          ja: '{熱|あつ}い {機|き}{械|かい}に {触|さわ}る とき、{気|き}を つけます。'
         },
         {
           prompt: {
-            en: 'When I move house I need an alien registration card.',
-            vi: 'Khi chuyển nhà tôi cần thẻ đăng ký người nước ngoài.'
+            en: 'When I move house, I go to city hall.',
+            vi: 'Khi chuyển nhà, tôi đến tòa thị chính.'
           },
-          ja: '{引|ひ}っ{越|こ}しする とき {外|がい}{国|こく}{人|じん}{登|とう}{録|ろく}{証|しょう}が {要|い}ります。'
+          ja: '{引|ひ}っ{越|こ}しする とき、{市|し}{役|やく}{所|しょ}へ {行|い}きます。'
         },
         {
           prompt: {
@@ -29,15 +29,15 @@ export const n5Lesson23SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'When I do not know the way, I ask at a police box.',
-            vi: 'Khi không biết đường, tôi hỏi ở đồn cảnh sát.'
+            en: 'When I do not know the way, I ask someone.',
+            vi: 'Khi không biết đường, tôi hỏi người khác.'
           },
-          ja: '{道|みち}が わからない とき、{交|こう}{番|ばん}で {聞|き}きます。'
+          ja: '{道|みち}が わからない とき、{人|ひと}に {聞|き}きます。'
         },
         {
           prompt: {
-            en: 'When I was a child, I often played by the river.',
-            vi: 'Hồi nhỏ tôi hay chơi ở bờ sông.'
+            en: 'When I was a child, I often played in the river.',
+            vi: 'Hồi nhỏ, tôi hay chơi ở sông.'
           },
           ja: '{子|こ}どもの とき、よく {川|かわ}で {遊|あそ}びました。'
         }
@@ -51,7 +51,7 @@ export const n5Lesson23SentenceWriting: LessonSentenceWriting = {
             en: 'When you turn the right knob, the sound gets louder.',
             vi: 'Vặn núm bên phải thì tiếng to hơn.'
           },
-          ja: '{右|みぎ}の つまみを {回|まわ}す と {音|おと}が {大|おお}きく なります。'
+          ja: '{右|みぎ}の つまみを {回|まわ}すと、{音|おと}が {大|おお}きく なります。'
         },
         {
           prompt: {
@@ -62,31 +62,31 @@ export const n5Lesson23SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'When spring comes, the cherry blossoms bloom.',
-            vi: 'Mùa xuân đến thì hoa anh đào nở.'
+            en: 'When summer comes, it gets hot.',
+            vi: 'Cứ đến mùa hè là trời nóng lên.'
           },
-          ja: '{春|はる}に なると、{桜|さくら}が {咲|さ}きます。'
+          ja: '{夏|なつ}に なると、{暑|あつ}く なります。'
         },
         {
           prompt: {
-            en: 'When you cross the bridge, you see the parking lot.',
-            vi: 'Qua cầu thì thấy bãi đỗ xe.'
+            en: 'When you cross the bridge, there is a parking lot.',
+            vi: 'Qua cầu là có bãi đỗ xe.'
           },
-          ja: '{橋|はし}を {渡|わた}る と {駐|ちゅう}{車|しゃ}{場|じょう}が {見|み}えます。'
+          ja: '{橋|はし}を {渡|わた}ると、{駐|ちゅう}{車|しゃ}{場|じょう}が あります。'
         },
         {
           prompt: {
-            en: 'When you walk this road, you reach the intersection.',
-            vi: 'Đi bộ đường này thì đến ngã tư.'
+            en: 'If you go straight along this road, there is an intersection.',
+            vi: 'Đi thẳng đường này là có ngã tư.'
           },
-          ja: 'この {道|みち}を {歩|ある}く と {交|こう}{差|さ}{点|てん}に {着|つ}きます。'
+          ja: 'この {道|みち}を まっすぐ {行|い}くと、{交|こう}{差|さ}{点|てん}が あります。'
         },
         {
           prompt: {
-            en: 'When you turn on the power, the machine moves.',
-            vi: 'Bật nguồn thì máy chạy.'
+            en: 'When you turn on the light, it gets bright.',
+            vi: 'Bật đèn lên thì sáng ra.'
           },
-          ja: '{電|でん}{源|げん}を {入|い}れる と {機|き}{械|かい}が {動|うご}きます。'
+          ja: '{電|でん}{気|き}を つけると、{明|あか}るく なります。'
         }
       ]
     },
@@ -95,28 +95,31 @@ export const n5Lesson23SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'When you open the window, the breeze feels nice.',
-            vi: 'Mở cửa sổ ra thì gió mát dễ chịu.'
+            en: 'This room has big windows.',
+            vi: 'Căn phòng này cửa sổ to.'
           },
-          ja: '{窓|まど}を {開|あ}けると、{風|かぜ}が {気|き}{持|も}ちいいです。'
+          ja: 'この {部|へ}{屋|や}は {窓|まど}が {大|おお}きいです。'
         },
         {
-          prompt: { en: 'The traffic light turned green.', vi: 'Đèn tín hiệu chuyển xanh.' },
+          prompt: {
+            en: 'The traffic light turned green.',
+            vi: 'Đèn giao thông đã chuyển sang xanh.'
+          },
           ja: '{信|しん}{号|ごう}が {青|あお}に なりました。'
         },
         {
           prompt: {
-            en: 'Something is wrong with this machine.',
-            vi: 'Cái máy này có vẻ trục trặc.'
+            en: 'This machine makes a loud noise.',
+            vi: 'Cái máy này tiếng to.'
           },
-          ja: 'この {機|き}{械|かい}は {調|ちょう}{子|し}が おかしいです。'
+          ja: 'この {機|き}{械|かい}は {音|おと}が {大|おお}きいです。'
         },
         {
           prompt: { en: 'The TV sound is low, is it not?', vi: 'Tiếng ti vi nhỏ nhỉ.' },
           ja: 'テレビの {音|おと}が {小|ちい}さいですね。'
         },
         {
-          prompt: { en: "This shop's cakes are delicious.", vi: 'Tiệm này bánh ngọt ngon.' },
+          prompt: { en: "This shop's cakes are delicious.", vi: 'Tiệm này có bánh ngọt ngon.' },
           ja: 'この {店|みせ}は ケーキが おいしいです。'
         }
       ]
@@ -126,29 +129,29 @@ export const n5Lesson23SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'Walk along the road in front of the station.',
-            vi: 'Đi bộ trên đường trước ga.'
+            en: 'I walk along the road in front of the station.',
+            vi: 'Tôi đi bộ trên con đường trước ga.'
           },
           ja: '{駅|えき}の {前|まえ}の {道|みち}を {歩|ある}きます。'
         },
         {
           prompt: {
-            en: 'Cross the new bridge and turn into the parking lot.',
-            vi: 'Qua cầu mới rồi rẽ vào bãi đỗ xe.'
+            en: 'I cross the bridge and walk to the parking lot.',
+            vi: 'Tôi qua cầu rồi đi bộ đến bãi đỗ xe.'
           },
-          ja: '{新|あたら}しい {橋|はし}を {渡|わた}って {駐|ちゅう}{車|しゃ}{場|じょう}へ {曲|ま}がります。'
+          ja: '{橋|はし}を {渡|わた}って、{駐|ちゅう}{車|しゃ}{場|じょう}まで {歩|ある}きます。'
         },
         {
           prompt: {
             en: 'Turn right at the second corner.',
-            vi: 'Rẽ phải ở góc đường thứ hai.'
+            vi: 'Hãy rẽ phải ở góc đường thứ hai.'
           },
-          ja: '2つ{目|め}の {角|かど}を {右|みぎ}に {曲|ま}がって ください。'
+          ja: '{二|ふた}つ{目|め}の {角|かど}を {右|みぎ}へ {曲|ま}がって ください。'
         },
         {
           prompt: {
-            en: 'Cross at the traffic light.',
-            vi: 'Băng qua ở đèn tín hiệu.'
+            en: 'Please cross at the traffic light.',
+            vi: 'Hãy sang đường ở chỗ đèn giao thông.'
           },
           ja: '{信|しん}{号|ごう}を {渡|わた}って ください。'
         },

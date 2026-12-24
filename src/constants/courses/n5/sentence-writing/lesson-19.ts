@@ -7,36 +7,36 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'I climbed Mt. Fuji last year. (plain)',
-            vi: 'Năm ngoái tôi đã leo núi Phú Sĩ. (thể thường)'
+            en: 'I climbed Mt. Fuji last year. (casual)',
+            vi: 'Năm ngoái tôi đã leo núi Phú Sĩ. (nói thân mật)'
           },
           ja: '{去|きょ}{年|ねん} {富|ふ}{士|じ}{山|さん}に {登|のぼ}った。'
         },
         {
           prompt: {
-            en: 'Last night I stayed at a hotel in front of the station. (plain)',
-            vi: 'Tối qua tôi ở khách sạn trước ga. (thể thường)'
+            en: 'Yesterday I stayed at a hotel near the station. (casual)',
+            vi: 'Hôm qua tôi ở khách sạn gần ga. (nói thân mật)'
           },
-          ja: 'ゆうべは {駅|えき}{前|まえ}の ホテルに {泊|と}まった。'
+          ja: 'きのう {駅|えき}の {近|ちか}くの ホテルに {泊|と}まった。'
         },
         {
           prompt: {
-            en: 'I cleaned my room yesterday. (plain)',
-            vi: 'Hôm qua tôi đã dọn phòng. (thể thường)'
+            en: 'I cleaned my room yesterday. (casual)',
+            vi: 'Hôm qua tôi đã dọn phòng. (nói thân mật)'
           },
           ja: 'きのう {部|へ}{屋|や}を {掃|そう}{除|じ}した。'
         },
         {
           prompt: {
-            en: 'I did the laundry this morning. (plain)',
-            vi: 'Sáng nay tôi đã giặt đồ. (thể thường)'
+            en: 'I did the laundry this morning. (casual)',
+            vi: 'Sáng nay tôi đã giặt đồ. (nói thân mật)'
           },
           ja: '{今|け}{朝|さ} {洗|せん}{濯|たく}した。'
         },
         {
           prompt: {
-            en: 'I played golf yesterday. (plain)',
-            vi: 'Hôm qua tôi chơi gôn. (thân mật)'
+            en: 'I played golf yesterday. (casual)',
+            vi: 'Hôm qua tôi đã chơi gôn. (nói thân mật)'
           },
           ja: 'きのう ゴルフを した。'
         }
@@ -128,7 +128,7 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
       ]
     },
     {
-      pattern: 'Adj / N に なります',
+      pattern: 'い-adj-く / な-adj に / N に なります',
       items: [
         {
           prompt: { en: 'I ate lunch and got sleepy.', vi: 'Ăn trưa xong tôi buồn ngủ.' },
@@ -142,8 +142,8 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
           ja: '{毎|まい}{日|にち} {練|れん}{習|しゅう}して、{強|つよ}く なりました。'
         },
         {
-          prompt: { en: 'My eyesight has gotten worse lately.', vi: 'Dạo này mắt tôi kém đi.' },
-          ja: '{最|さい}{近|きん} {目|め}が {悪|わる}く なりました。'
+          prompt: { en: 'My eyesight has gotten worse.', vi: 'Mắt tôi kém đi rồi.' },
+          ja: '{目|め}が {悪|わる}く なりました。'
         },
         {
           prompt: { en: 'It will soon become summer.', vi: 'Sắp đến mùa hè.' },
@@ -152,9 +152,9 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'My condition is gradually getting better.',
-            vi: 'Tình trạng của tôi dần tốt lên.'
+            vi: 'Tôi khỏe dần lên rồi.'
           },
-          ja: '{調|ちょう}{子|し}が だんだん よく なります。'
+          ja: '{調|ちょう}{子|し}が だんだん よく なりました。'
         },
         {
           prompt: {
@@ -168,7 +168,7 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { en: 'Cheers!', vi: 'Cạn chén! / Nâng cốc!' },
+      prompt: { en: 'Cheers!', vi: 'Cạn ly! / Nâng ly!' },
       ja: '{乾|かん}{杯|ぱい}'
     },
     {
@@ -187,7 +187,7 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
       ja: '{体|からだ}に いい'
     },
     {
-      prompt: { en: 'Yes, that is right. / I agree.', vi: 'Đúng thế ạ. / Vâng, phải.' },
+      prompt: { en: 'Yes, that is right. / I agree.', vi: 'Đúng vậy nhỉ. / Tôi cũng thấy thế.' },
       ja: 'そうですね。'
     }
   ]

@@ -41,7 +41,7 @@ export const n5Lesson7: Lesson = {
     {
       word: '{借|か}ります',
       partOfSpeech: 'verb',
-      meaning: { en: 'to borrow', vi: 'mượn, vay' }
+      meaning: { en: 'to borrow, to rent', vi: 'mượn, vay, thuê (nhà, xe)' }
     },
     {
       word: '{教|おし}えます',
