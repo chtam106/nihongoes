@@ -393,7 +393,6 @@ export const n4Lesson32: Lesson = {
           meaning: { vi: 'Tôi bị cảm rồi. - Vậy bạn đừng gắng sức thì hơn.' }
         }
       ],
-      highlights: ['ほう', 'が', 'いい'],
       title: { vi: 'Lời khuyên (〜ほうがいいです)' },
       explanation: {
         vi: 'Thể た hoặc ない + ほうが いいです khuyên hoặc cảnh báo. Muốn gợi ý nhẹ hơn thì dùng 〜たら いいです (Bài 26).'
@@ -450,7 +449,6 @@ export const n4Lesson32: Lesson = {
           meaning: { vi: 'Có lẽ ngày mai trời sẽ đẹp.' }
         }
       ],
-      highlights: ['でしょう'],
       title: { vi: 'Suy đoán có lẽ (〜でしょう)' },
       explanation: {
         vi: 'Thể thường + でしょう nói điều mình nghĩ có lẽ sẽ xảy ra, kém chắc chắn hơn câu khẳng định. Dự báo thời tiết hay dùng mẫu này. Với danh từ và tính từ な thì bỏ だ. Khác với でしょう đọc lên giọng ở bài 21, ở đây đọc xuống giọng.'
@@ -515,7 +513,6 @@ export const n4Lesson32: Lesson = {
           meaning: { vi: 'Có thể từ chiều tối trời sẽ mưa. (không chắc lắm)' }
         }
       ],
-      highlights: ['か', 'も', 'し', 'れ'],
       title: { vi: 'Khả năng (〜かもしれません)' },
       explanation: {
         vi: 'Thể thường + かもしれません nghĩa là "có thể", "biết đâu": người nói thấy có khả năng nhưng kém chắc chắn hơn でしょう. Với danh từ và tính từ な thì bỏ だ. Ví dụ: {雨|あめ}かもしれません.'
@@ -573,7 +570,6 @@ export const n4Lesson32: Lesson = {
           meaning: { vi: 'Vậy để tôi liên lạc với thầy giáo. (quyết định sẽ làm, không hỏi ý)' }
         }
       ],
-      highlights: ['ましょう'],
       title: { vi: 'Hãy làm (〜ましょう)' },
       explanation: {
         vi: 'Gốc ます + ましょう còn dùng khi người nói tự nhận sẽ làm việc gì đó, dứt khoát hơn 〜ましょうか. Ví dụ: ちょっと {調|しら}べましょう.'
@@ -612,7 +608,6 @@ export const n4Lesson32: Lesson = {
           meaning: { vi: 'Tất cả là bao nhiêu tiền?' }
         }
       ],
-      highlights: ['で'],
       title: { vi: 'Trong giới hạn (lượng từ + で)' },
       explanation: { vi: 'Lượng từ + で đánh dấu giới hạn thời gian hoặc số lượng.' },
       examples: [
@@ -653,7 +648,6 @@ export const n4Lesson32: Lesson = {
           meaning: { vi: 'Tôi muốn uống thứ gì đó lạnh.' }
         }
       ],
-      highlights: ['なに', 'か', 'こと'],
       title: { vi: 'なにか + tính từ + こと' },
       explanation: {
         vi: 'Dùng {何|なに}か + tính từ + こと (không nói {心|しん}{配|ぱい}な {何|なに}か). Tương tự: {何|なに}か ～もの, どこか ～ところ.'
@@ -663,57 +657,6 @@ export const n4Lesson32: Lesson = {
         {
           ja: '{何|なに}か {心|しん}{配|ぱい}な ことが あるんですか。',
           meaning: { vi: 'Anh/chị có gì lo lắng à?' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson32-horoscope',
-      title: { vi: 'Bói sao tuần này' },
-      titleJa: '{今|こん}{週|しゅう}の {星|ほし}{占|うらな}い',
-
-      lines: [
-        {
-          ja: '{今|こん}{週|しゅう}の {牡|おう}{牛|し}{座|ざ}は {働|はたら}きすぎに {注|ちゅう}{意|い}です。',
-          meaning: { vi: 'Tuần này cung Kim Ngưu cần chú ý làm việc quá sức.' }
-        },
-        {
-          ja: '{健|けん}{康|こう}{運|うん}は {普|ふ}{通|つう}ですが、{恋|れん}{愛|あい}{運|うん}は いいかも しれません。ラッキーアイテムは {石|いし}です。',
-          meaning: {
-            vi: 'Vận sức khỏe bình thường, vận tình yêu có thể tốt. Vật may mắn là hòn đá.'
-          }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Kim Ngưu cần chú ý gì?' },
-          ja: '{牡|おう}{牛|し}{座|ざ}は {何|なに}に {注|ちゅう}{意|い}ですか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Làm việc quá sức' },
-              ja: '{働|はたら}きすぎ'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Mua vé số' },
-              ja: '{宝|たから}くじ'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Du lịch nước ngoài' },
-              ja: '{海|かい}{外|がい}{旅|りょ}{行|こう}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Bỏ bữa' },
-              ja: '{食|しょく}{事|じ}を {抜|ぬ}く'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

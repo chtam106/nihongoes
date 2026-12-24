@@ -54,9 +54,7 @@ const PAGES = [
   { name: 'course-level', path: '/n5' },
   { name: 'course-lesson', path: '/n5/lesson-1' },
   { name: 'course-vocabulary', path: '/n5/lesson-1/vocabulary' },
-  { name: 'course-grammar', path: '/n5/lesson-1/grammar' },
-  { name: 'course-reading', path: '/n5/lesson-1/reading' },
-  { name: 'course-writing', path: '/n5/lesson-1/writing' }
+  { name: 'course-grammar', path: '/n5/lesson-1/grammar' }
 ];
 
 function run(command, args, env) {

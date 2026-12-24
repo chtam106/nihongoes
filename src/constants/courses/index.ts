@@ -10,13 +10,10 @@ import {
   lessonPath,
   lessonReadingPath,
   lessonSentencesPath,
-  lessonVocabularyPath,
-  lessonWritingPath
+  lessonVocabularyPath
 } from './levels.ts';
 
 import { vocabKanji } from '@/utils/ruby-text.ts';
-
-const KANJI_RE = /[\u4E00-\u9FFF]/;
 
 export * from './types.ts';
 export * from './levels.ts';
@@ -102,32 +99,6 @@ export function lessonHasGrammar(lesson: Lesson): boolean {
   return lesson.grammar.length > 0;
 }
 
-/** Lesson vocabulary/reference words that have a kanji form (deduped by kanji), for writing practice. */
-export function lessonKanjiWords(lesson: Lesson): VocabItem[] {
-  const sources: VocabItem[] = [
-    ...lesson.vocab,
-    ...(lesson.reference?.flatMap((block) => (block.kind === 'vocab' ? block.items : [])) ?? [])
-  ];
-
-  const seen = new Set<string>();
-  const result: VocabItem[] = [];
-
-  for (const item of sources) {
-    const kanji = vocabKanji(item);
-
-    if (kanji && KANJI_RE.test(kanji) && !seen.has(kanji)) {
-      seen.add(kanji);
-      result.push(item);
-    }
-  }
-
-  return result;
-}
-
-export function lessonHasKanji(lesson: Lesson): boolean {
-  return lessonKanjiWords(lesson).length > 0;
-}
-
 export const COURSE_SITEMAP_PATHS: string[] = COURSE_LEVELS.flatMap((level) => {
   const { lessons } = courses[level];
 
@@ -138,7 +109,6 @@ export const COURSE_SITEMAP_PATHS: string[] = COURSE_LEVELS.flatMap((level) => {
     ...lessons.map((lesson) => lessonVocabularyPath(level, lesson.id)),
     ...lessons.filter(lessonHasGrammar).map((lesson) => lessonGrammarPath(level, lesson.id)),
     ...lessons.filter(lessonHasReading).map((lesson) => lessonReadingPath(level, lesson.id)),
-    ...lessons.filter(lessonHasKanji).map((lesson) => lessonWritingPath(level, lesson.id)),
     ...lessons.map((lesson) => lessonSentencesPath(level, lesson.id))
   ];
 });

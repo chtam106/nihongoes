@@ -57,7 +57,7 @@ type UseGrammarQuizOptions = {
 // Preference/locale changes remount via `key`. Retry rebuilds the session in place.
 export function useGrammarQuiz({ lesson, level, locale }: UseGrammarQuizOptions) {
   const [initial] = useState(() => {
-    const session = createGrammarSession(lesson, locale, level);
+    const session = createGrammarSession(lesson, locale);
 
     return { session, question: session.next() };
   });
@@ -113,7 +113,7 @@ export function useGrammarQuiz({ lesson, level, locale }: UseGrammarQuizOptions)
     setFinished(false);
   };
 
-  const handleRetry = () => startRound(createGrammarSession(lesson, locale, level));
+  const handleRetry = () => startRound(createGrammarSession(lesson, locale));
   const handleRetryMisses = () => startRound(fixedSession(missed));
 
   useEffect(() => {

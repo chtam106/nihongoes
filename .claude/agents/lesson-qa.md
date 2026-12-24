@@ -41,7 +41,7 @@ Người học chỉ biết những gì hiện trên màn hình, nên với bài
 2. Tiếng Nhật đúng và tự nhiên. Furigana và số đếm đúng theo ngữ cảnh.
 3. Không có từ hay cấu trúc chưa dạy. Tên nhân vật, và từ chưa dạy nhưng được giải thích ngay trên trang của bài, thì không tính là lỗi. Bài 1-19 dùng thể lịch sự.
 4. Giải thích ngữ pháp đúng, không quá rộng, không thiếu trường hợp người học cần, không mâu thuẫn với ví dụ hay bài trước, có nhắc lỗi người Việt hay mắc khi cần.
-5. Nghĩa tiếng Việt tự nhiên, đứng một mình vẫn hiểu, khớp câu Nhật.
+5. Nghĩa tiếng Việt tự nhiên, đứng một mình vẫn hiểu, khớp câu Nhật. Đọc cả câu bạn đề nghị như người Việt nói: hai bản dịch lệch nhau thì chọn câu tự nhiên hơn, không chọn câu gượng cho khớp.
 
 ### Cách viết tiếng Nhật
 

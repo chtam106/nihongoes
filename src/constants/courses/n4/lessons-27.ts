@@ -348,7 +348,6 @@ export const n4Lesson27: Lesson = {
           meaning: { vi: 'Bạn có đọc được báo không? - Không, tôi không đọc được.' }
         }
       ],
-      highlights: ['が', ['せます', 'られます', 'めます', 'めません', 'けます']],
       title: { vi: 'Động từ thể khả năng' },
       explanation: {
         vi: 'Thể khả năng nghĩa là "làm được, có thể làm". Chỉ cần một động từ là đủ, cùng nghĩa với V-ることが できます (bài 18) và hay dùng hơn khi nói chuyện. Dùng cho năng lực của một người ({日|に}{本|ほん}{語|ご}が {話|はな}せます) hoặc việc làm được trong một hoàn cảnh (この {図|と}{書|しょ}{館|かん}で ビデオが {借|か}りられます).\n- Nhóm I: đổi âm trước ます từ hàng い sang hàng え ({書|か}きます → {書|か}けます, {話|はな}します → {話|はな}せます).\n- Nhóm II: bỏ ます, thêm られます ({食|た}べます → {食|た}べられます).\n- Nhóm III: {来|き}ます → {来|こ}られます, します → できます ({予|よ}{約|やく}します → {予|よ}{約|やく}できます).\nĐộng từ ở thể khả năng chia tiếp như nhóm II ({書|か}ける, {書|か}けない, {書|か}けて). を đổi thành が ({日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます), các trợ từ khác giữ nguyên ({友|とも}{達|だち}に {会|あ}えます). Riêng を chỉ nơi đi qua (bài 23) cũng giữ nguyên ({空|そら}を {飛|と}べます). わかります đã mang nghĩa "hiểu được" nên không nói わかれます.'
@@ -437,7 +436,6 @@ export const n4Lesson27: Lesson = {
           meaning: { vi: 'Bây giờ ở Shinjuku có thể xem phim của Kurosawa. (có cơ hội xem)' }
         }
       ],
-      highlights: ['が', ['見えます', '聞こえます', '見えません'], '見られます'],
       title: { vi: 'Nhìn/nghe thấy tự nhiên (見えます/聞こえます)' },
       explanation: {
         vi: '{見|み}えます và {聞|き}こえます dùng khi cảnh hay âm thanh tự lọt vào mắt, vào tai, mình không cần cố. {見|み}られます và {聞|き}けます là thể khả năng của {見|み}ます, {聞|き}きます: mình muốn xem, muốn nghe và có điều kiện để làm việc đó. Thứ nhìn thấy, nghe thấy đi với が.'
@@ -503,7 +501,6 @@ export const n4Lesson27: Lesson = {
           meaning: { vi: 'Khi nào thì giặt xong ạ?' }
         }
       ],
-      highlights: ['が', ['できます', 'できました']],
       title: { vi: 'Hoàn thành, phát sinh (できます)' },
       explanation: {
         vi: 'Ngoài nghĩa "có thể", できます còn dùng khi một thứ mới xuất hiện (cửa hàng, con đường, tòa nhà mới xây xong) hoặc khi làm xong một thứ (bữa ăn, đồ giặt). Thứ mới có hoặc làm xong đi với が, nơi chốn đi với に.'
@@ -564,7 +561,6 @@ export const n4Lesson27: Lesson = {
           meaning: { vi: 'Tôi chỉ đọc được hiragana.' }
         }
       ],
-      highlights: ['しか'],
       title: { vi: 'Chỉ ~ (しか + phủ định)' },
       explanation: {
         vi: 'しか luôn đi với động từ phủ định nhưng cả câu nghĩa là "chỉ ~", kèm cảm giác là ít, không đủ. だけ (bài 11) đi với động từ khẳng định và chỉ nêu giới hạn: ローマ{字|じ}だけ {書|か}けます. しか thay chỗ が và を, còn với các trợ từ khác thì đứng sau (にしか, でしか).'
@@ -631,7 +627,6 @@ export const n4Lesson27: Lesson = {
           meaning: { vi: 'Thịt thì tôi ăn, còn cá thì không.' }
         }
       ],
-      highlights: ['は'],
       title: { vi: 'は đối lập' },
       explanation: {
         vi: 'Khi đặt hai thứ cạnh nhau để so sánh trái ngược (cái này thì ..., còn cái kia thì ...), đánh dấu cả hai bằng は. は này thay chỗ が và を (ワインを {飲|の}みます → ワインは {飲|の}みます). Hai vế thường nối bằng が ("nhưng").'
@@ -678,7 +673,6 @@ export const n4Lesson27: Lesson = {
           meaning: { vi: 'Ở chung cư này chỉ nuôi được những con như chim, cá nhỏ.' }
         }
       ],
-      highlights: [['では', 'には', 'からは']],
       title: { vi: 'Nhấn mạnh với は sau trợ từ' },
       explanation: {
         vi: 'Khi muốn lấy danh từ đã có trợ từ làm chủ đề, hoặc nhấn mạnh nó để so với chỗ khác, lúc khác, đặt は sau trợ từ: に → には, で → では, から → からは. Trợ từ vẫn giữ nghĩa cũ, は chỉ thêm ý "thì". Riêng が và を thì は thay luôn.'
@@ -696,163 +690,6 @@ export const n4Lesson27: Lesson = {
         {
           ja: 'この マンションでは {鳥|とり}や {小|ちい}さい {魚|さかな}しか {飼|か}えません。',
           meaning: { vi: 'Ở chung cư này chỉ nuôi được những con như chim, cá nhỏ.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson27-popo',
-      title: { vi: 'Chú chim kỳ lạ Popo' },
-      titleJa: '{不|ふ}{思|し}{議|ぎ}な {鳥|とり}、ポポ',
-      lines: [
-        {
-          ja: 'ポポは {子|こ}どもの {本|ほん}の {主|しゅ}{人|じん}{公|こう}です。{子|こ}どもたちは ポポが {大|だい}{好|す}きです。',
-          meaning: {
-            vi: 'Popo là nhân vật chính của một cuốn sách thiếu nhi. Bọn trẻ rất thích Popo.'
-          }
-        },
-        {
-          ja: 'ポポは {小|ちい}さい {鳥|とり}ですが、{不|ふ}{思|し}{議|ぎ}な {道|どう}{具|ぐ}が {作|つく}れます。',
-          meaning: { vi: 'Popo là một chú chim nhỏ, nhưng làm được những dụng cụ kỳ lạ.' }
-        },
-        {
-          ja: 'ポポは {自|じ}{分|ぶん}で {服|ふく}に ポケットを {付|つ}けました。{小|ちい}さい {道|どう}{具|ぐ}は この ポケットに {入|い}れます。',
-          meaning: { vi: 'Popo tự đính một cái túi lên áo. Những dụng cụ nhỏ thì cho vào túi này.' }
-        },
-        {
-          ja: '{例|たと}えば、{古|ふる}い {眼|め}{鏡|がね}です。この {眼|め}{鏡|がね}を かけると、{昔|むかし}の {町|まち}が はっきり {見|み}えます。',
-          meaning: {
-            vi: 'Ví dụ như cái kính cũ. Hễ đeo cái kính này vào là nhìn thấy rất rõ thị trấn ngày xưa.'
-          }
-        },
-        {
-          ja: '{赤|あか}い {傘|かさ}も あります。この {傘|かさ}で {空|そら}を {自|じ}{由|ゆう}に {飛|と}べます。',
-          meaning: { vi: 'Còn có cả cái ô màu đỏ. Với cái ô này thì bay được tự do trên bầu trời.' }
-        },
-        {
-          ja: 'でも、{傘|かさ}は 1{日|にち}に 10{分|ぷん}しか {使|つか}えません。',
-          meaning: { vi: 'Nhưng cái ô chỉ dùng được 10 phút một ngày.' }
-        },
-        {
-          ja: '{夏|なつ}の {晩|ばん}、ポポは {子|こ}どもたちと {空|そら}を {飛|と}びました。{空|そら}から きれいな {花|はな}{火|び}が {見|み}えました。',
-          meaning: {
-            vi: 'Một tối mùa hè, Popo cùng bọn trẻ bay trên bầu trời. Từ trên trời nhìn thấy pháo hoa rất đẹp.'
-          }
-        },
-        {
-          ja: '10{分|ぷん}{後|ご}に、みんなは {急|いそ}いで うちへ {帰|かえ}りました。',
-          meaning: { vi: '10 phút sau, cả nhóm vội vàng về nhà.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Popo làm được gì?' },
-          ja: 'ポポは {何|なに}が できますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Viết được sách' },
-              ja: '{本|ほん}が {書|か}けます'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Làm được dụng cụ' },
-              ja: '{道|どう}{具|ぐ}が {作|つく}れます'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Làm được pháo hoa' },
-              ja: '{花|はな}{火|び}が {作|つく}れます'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Sửa được kính' },
-              ja: '{眼|め}{鏡|がね}が {直|なお}せます'
-            }
-          ],
-          correctId: 'b'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Đeo cái kính cũ vào thì nhìn thấy gì?' },
-          ja: '{古|ふる}い {眼|め}{鏡|がね}を かけると、{何|なに}が {見|み}えますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Pháo hoa đẹp' },
-              ja: 'きれいな {花|はな}{火|び}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Những con chim khác' },
-              ja: 'ほかの {鳥|とり}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Cái ô màu đỏ' },
-              ja: '{赤|あか}い {傘|かさ}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Thị trấn ngày xưa' },
-              ja: '{昔|むかし}の {町|まち}'
-            }
-          ],
-          correctId: 'd'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Mỗi ngày dùng được cái ô đỏ bao lâu?' },
-          ja: '{赤|あか}い {傘|かさ}は、1{日|にち}に どのくらい {使|つか}えますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Chỉ 10 phút' },
-              ja: '10{分|ぷん}だけ'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Chỉ 1 tiếng' },
-              ja: '1{時|じ}{間|かん}だけ'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Chỉ buổi tối' },
-              ja: '{晩|ばん}だけ'
-            },
-            { id: 'd', label: { vi: 'Lúc nào cũng được' }, ja: 'いつでも' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q4',
-          question: { vi: 'Tối mùa hè, Popo đã làm gì?' },
-          ja: '{夏|なつ}の {晩|ばん}、ポポは {何|なに}を しましたか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Xem pháo hoa từ nhà' },
-              ja: 'うちから {花|はな}{火|び}を {見|み}ました'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Đi biển một mình' },
-              ja: '{一|ひと}{人|り}で {海|うみ}へ {行|い}きました'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Bay trên trời cùng bọn trẻ' },
-              ja: '{子|こ}どもたちと {空|そら}を {飛|と}びました'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Đọc sách cho bọn trẻ' },
-              ja: '{子|こ}どもたちに {本|ほん}を {読|よ}みました'
-            }
-          ],
-          correctId: 'c'
         }
       ]
     }

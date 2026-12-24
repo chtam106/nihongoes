@@ -57,7 +57,7 @@ async function expectPageHealthy(page: Page, url: string) {
 }
 
 // One rich live example of every page type. `n5/lesson-1` has
-// vocabulary/grammar/reading/writing, and grade-1/lesson-1 covers the
+// vocabulary/grammar/sentences, and grade-1/lesson-1 covers the
 // kanji lesson/quiz/writing pages. The "covers every sitemap type" test below
 // fails if a new route type appears without an example here.
 const REPRESENTATIVE_PAGES: { name: string; path: string }[] = [
@@ -81,8 +81,6 @@ const REPRESENTATIVE_PAGES: { name: string; path: string }[] = [
   { name: 'lesson detail', path: '/n5/lesson-1' },
   { name: 'lesson vocabulary', path: '/n5/lesson-1/vocabulary' },
   { name: 'lesson grammar', path: '/n5/lesson-1/grammar' },
-  { name: 'lesson reading', path: '/n5/lesson-1/reading' },
-  { name: 'lesson writing', path: '/n5/lesson-1/writing' },
   { name: 'lesson sentences', path: '/n5/lesson-1/sentences' },
   // Alphabet
   { name: 'alphabet hub', path: '/alphabet' },

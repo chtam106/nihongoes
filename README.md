@@ -26,7 +26,7 @@ Vietnamese content, interactive exercises, recorded kana audio, VOICEVOX voices 
 ## Course Features
 
 - Vocabulary with furigana, kana, romaji, and a Vietnamese meaning
-- Grammar points with highlighted patterns and speakable examples
+- Grammar points with speakable examples
 - Per lesson: vocabulary quiz (match and multiple choice), grammar quiz, reading, and kanji writing
 - A vocabulary index per level, with printable duplex flashcards
 - Flashcard collections: add cards to a review list, then review them by spaced repetition on the daily review pages (`/review`)

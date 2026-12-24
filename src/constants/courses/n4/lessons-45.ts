@@ -266,7 +266,6 @@ export const n4Lesson45: Lesson = {
           meaning: { vi: 'Trong trường hợp tàu điện không chạy, tôi sẽ ở lại công ty.' }
         }
       ],
-      highlights: ['場合', 'は'],
       title: { vi: 'Trong trường hợp ~ (〜場合は)' },
       explanation: {
         vi: 'Thể thường + {場|ば}{合|あい}(は): trong trường hợp ~, dùng để hướng dẫn hoặc khuyên. Danh từ thêm の, tính từ な giữ な. は thường được lược bỏ.'
@@ -321,7 +320,6 @@ export const n4Lesson45: Lesson = {
           meaning: { vi: 'Đang mùa đông vậy mà hoa anh đào lại nở nhỉ.' }
         }
       ],
-      highlights: ['の', 'に'],
       title: { vi: 'Mặc dù ~ (〜のに)' },
       explanation: {
         vi: 'A のに、B: A là thật, nhưng B lại trái với điều A khiến người ta chờ đợi, và người nói thấy tiếc, bực hoặc bất ngờ. Trước のに dùng thể thường, danh từ và tính từ な thì thêm な ({休|やす}みなのに, {暇|ひま}なのに). Khác với が / けど chỉ nêu tương phản, のに luôn mang cảm xúc của người nói, nên vế B không thể là lời nhờ hay mong muốn.'
@@ -349,98 +347,6 @@ export const n4Lesson45: Lesson = {
 
           dialogueGroup: 'qa-11-45',
           speaker: { name: '林', gender: 'female' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson45-alarm',
-      title: { vi: 'Anh Tanaka và chiếc đồng hồ báo thức' },
-      titleJa: '{田|た}{中|なか}さんの {目|め}{覚|ざ}まし{時|ど}{計|けい}',
-
-      lines: [
-        {
-          ja: '{大|だい}{学|がく}{生|せい}の {田|た}{中|なか}さんは {朝|あさ} {起|お}きるのが {苦|にが}{手|て}です。',
-          meaning: { vi: 'Anh Tanaka, sinh viên đại học, rất khó dậy vào buổi sáng.' }
-        },
-        {
-          ja: '{目|め}{覚|ざ}まし{時|ど}{計|けい}を 6{時|じ}に セットした のに、{気|き}が つかないで {寝|ね}て しまいます。',
-          meaning: { vi: 'Dù đã cài báo thức lúc 6 giờ, anh vẫn ngủ quên mà không hay biết.' }
-        },
-        {
-          ja: 'きのうも {授|じゅ}{業|ぎょう}に {遅|おく}れて しまいました。',
-          meaning: { vi: 'Hôm qua anh lại đến lớp muộn.' }
-        },
-        {
-          ja: '{友|とも}{達|だち}に {相|そう}{談|だん}すると、「{起|お}きられない {場|ば}{合|あい}は、{時|と}{計|けい}を ベッドから {遠|とお}い {所|ところ}に {置|お}いたら？」と {言|い}われました。',
-          meaning: {
-            vi: 'Khi anh hỏi ý kiến bạn, người bạn nói: "Nếu không dậy được thì sao không để đồng hồ xa giường?"'
-          }
-        },
-        {
-          ja: 'それから、{田|た}{中|なか}さんは {毎|まい}{朝|あさ} {遅|おく}れないで {学|がっ}{校|こう}へ {行|い}けるように なりました。',
-          meaning: { vi: 'Từ đó anh Tanaka sáng nào cũng đến trường đúng giờ.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Anh Tanaka kém việc gì?' },
-          ja: '{田|た}{中|なか}さんは {何|なに}が {苦|にが}{手|て}ですか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Dậy buổi sáng' },
-              ja: '{朝|あさ} {起|お}きる こと'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Nấu ăn' },
-              ja: '{料|りょう}{理|り}を {作|つく}る こと'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Nhớ chữ Hán' },
-              ja: '{漢|かん}{字|じ}を {覚|おぼ}える こと'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Tập thể dục' },
-              ja: '{運|うん}{動|どう}する こと'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Người bạn đã gợi ý gì?' },
-          ja: '{友|とも}{達|だち}は {何|なん}と {言|い}いましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Để đồng hồ xa giường' },
-              ja: '{時|と}{計|けい}を ベッドから {遠|とお}い {所|ところ}に {置|お}く'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Đi ngủ sớm hơn' },
-              ja: 'もっと {早|はや}く {寝|ね}る'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Mua đồng hồ mới' },
-              ja: '{新|あたら}しい {時|と}{計|けい}を {買|か}う'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Nghỉ học' },
-              ja: '{授|じゅ}{業|ぎょう}を {休|やす}む'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

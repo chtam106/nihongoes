@@ -109,6 +109,7 @@ export default function ReviewHub() {
                   subtitle={subtitle(kind)}
                   to={REVIEW_KIND_PATHS[kind]}
                   highlight={due[kind] > 0}
+                  stacked
                 />
               ))}
             </Stack>

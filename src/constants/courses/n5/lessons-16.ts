@@ -424,7 +424,6 @@ export const n5Lesson16: Lesson = {
           meaning: { vi: 'Đưa thẻ vào, nhập mã PIN rồi bấm số tiền.' }
         }
       ],
-      highlights: ['て'],
       title: { vi: 'Chuỗi hành động (V-て、V-て、V)' },
       explanation: {
         vi: 'Nối các việc theo thứ tự xảy ra: đổi động từ sang thể て (bài 14), thêm dấu phẩy rồi nói việc tiếp theo. Chỉ động từ cuối cho biết thì (ます, ました). と chỉ nối danh từ, không dùng để nối các việc. {歩|ある}いて (đi bộ, bài 5) cũng là thể て, của động từ {歩|ある}きます.'
@@ -475,7 +474,6 @@ export const n5Lesson16: Lesson = {
           meaning: { vi: 'Quán cà phê này tối và chật.' }
         }
       ],
-      highlights: ['くて'],
       title: { vi: 'Nối tính từ い (〜くて、〜)' },
       explanation: {
         vi: 'Bỏ い cuối của tính từ い rồi thêm くて ({広|ひろ}い → {広|ひろ}くて). Riêng いい đổi thành よくて. Chỉ tính từ cuối mang đuôi câu (です, でした). Mẫu này nối hai ý cùng chiều (cùng khen hoặc cùng chê). Hai ý trái nhau thì dùng が. Ví dụ: {広|ひろ}いですが、{古|ふる}いです (rộng nhưng cũ).'
@@ -530,7 +528,6 @@ export const n5Lesson16: Lesson = {
           meaning: { vi: 'Anh trai tôi là kỹ sư và sống ở Tokyo.' }
         }
       ],
-      highlights: ['で'],
       title: { vi: 'Nối danh từ/tính từ な (N/な-adj で、～)' },
       explanation: {
         vi: 'Danh từ và tính từ な nối bằng で (tính từ な bỏ な: {静|しず}か [な] → {静|しず}かで). きれい cũng là tính từ な nên nối thành きれいで, không phải きれくて. Chỉ vế cuối cho biết thì. Giống くて, mẫu này nối hai ý cùng chiều.'
@@ -583,7 +580,6 @@ export const n5Lesson16: Lesson = {
           meaning: { vi: 'Tham quan chùa xong, tôi đi đền thờ.' }
         }
       ],
-      highlights: ['て', 'から'],
       title: { vi: 'Sau khi ~ (V-てから、V)' },
       explanation: {
         vi: 'V1-てから、V2: làm xong V1 rồi mới làm V2. Mẫu này nhấn mạnh thứ tự hơn て đơn thuần. Chỉ động từ cuối cho biết thì. から này đi sau thể て, nghĩa là "sau khi". Còn から đứng sau です, ます (bài 9) nghĩa là "vì".'
@@ -634,7 +630,6 @@ export const n5Lesson16: Lesson = {
           meaning: { vi: 'Cô bé này mắt to, miệng nhỏ.' }
         }
       ],
-      highlights: ['は', 'が'],
       title: { vi: 'N1 có N2 thế nào (N1 は N2 が Adj)' },
       explanation: {
         vi: 'は đánh dấu người hoặc vật đang nói tới, が đánh dấu một bộ phận hay đặc điểm của người, vật đó, còn tính từ tả bộ phận ấy. Ví dụ: {田|た}{中|なか}さんは {髪|かみ}が {長|なが}いです (chị Tanaka thì tóc dài). Cụm hay gặp: {背|せ}が {高|たか}い (cao), {頭|あたま}が いい (thông minh). Cả cụm đứng được trước danh từ: {背|せ}が {高|たか}い {人|ひと} (người cao).'
@@ -689,7 +684,6 @@ export const n5Lesson16: Lesson = {
           meaning: { vi: 'Rút tiền bằng cách nào? - Rút ở máy ATM.' }
         }
       ],
-      highlights: ['どうやって'],
       title: { vi: 'Làm sao để ~ (どうやって V)' },
       explanation: {
         vi: 'どうやって hỏi cách làm một việc hoặc cách đi đến một nơi. Chỉ hỏi đi bằng phương tiện gì thì dùng {何|なん}で (bài 5). Nơi đến dùng まで hay へ đều được, まで thì nhấn vào cả quãng đường tới đó.'
@@ -772,7 +766,6 @@ export const n5Lesson16: Lesson = {
           meaning: { vi: 'Người nào là anh Tanaka?' }
         }
       ],
-      highlights: ['どの', 'どれ'],
       title: { vi: 'Cái nào (どの N / どれ)' },
       explanation: {
         vi: 'Cả hai đều hỏi "cái nào" khi chọn trong ba thứ trở lên. どの luôn đứng ngay trước danh từ (どの バスですか), giống この/その/あの. どれ đứng một mình, giống これ/それ/あれ (どれですか). Khi làm chủ ngữ trong câu hỏi thì dùng が, không dùng は. Chọn giữa hai thứ thì dùng どちら.'
@@ -808,251 +801,6 @@ export const n5Lesson16: Lesson = {
           }
         ]
       }
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson16-morning',
-      title: { vi: 'Mỗi sáng' },
-      titleJa: '{毎|まい}{朝|あさ}',
-      lines: [
-        {
-          ja: '{私|わたし}は {毎|まい}{朝|あさ} 6{時|じ}に {起|お}きます。',
-          meaning: { vi: 'Mỗi sáng tôi dậy lúc 6 giờ.' }
-        },
-        {
-          ja: 'ジョギングを してから、シャワーを {浴|あ}びます。',
-          meaning: { vi: 'Chạy bộ xong, tôi tắm vòi sen.' }
-        },
-        {
-          ja: '{朝|あさ}ごはんを {食|た}べて、8{時|じ}ごろ うちを {出|で}ます。',
-          meaning: { vi: 'Tôi ăn sáng rồi ra khỏi nhà lúc khoảng 8 giờ.' }
-        },
-        {
-          ja: '{駅|えき}まで {歩|ある}いて、{電|でん}{車|しゃ}に {乗|の}ります。',
-          meaning: { vi: 'Tôi đi bộ đến ga rồi lên tàu điện.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Người này dậy lúc mấy giờ?' },
-          ja: '{何|なん}{時|じ}に {起|お}きますか。',
-          choices: [
-            { id: 'a', label: { vi: '6 giờ' }, ja: '6{時|じ}' },
-            { id: 'b', label: { vi: '7 giờ' }, ja: '7{時|じ}' },
-            { id: 'c', label: { vi: '8 giờ' }, ja: '8{時|じ}' },
-            { id: 'd', label: { vi: '9 giờ' }, ja: '9{時|じ}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Chạy bộ xong, người này làm gì?' },
-          ja: 'ジョギングを してから、{何|なに}を しますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Tắm vòi sen' },
-              ja: 'シャワーを {浴|あ}びます'
-            },
-            { id: 'b', label: { vi: 'Đi ngủ' }, ja: '{寝|ね}ます' },
-            {
-              id: 'c',
-              label: { vi: 'Gọi điện cho bạn bè' },
-              ja: '{友|とも}{達|だち}に {電|でん}{話|わ}します'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Rút tiền' },
-              ja: 'お{金|かね}を {下|お}ろします'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Người này đi đến ga bằng cách nào?' },
-          ja: '{駅|えき}まで どうやって {行|い}きますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Đi bộ' }, ja: '{歩|ある}いて {行|い}きます' },
-            { id: 'b', label: { vi: 'Đi bằng xe buýt' }, ja: 'バスで {行|い}きます' },
-            {
-              id: 'c',
-              label: { vi: 'Đi bằng taxi' },
-              ja: 'タクシーで {行|い}きます'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Đi bằng xe đạp' },
-              ja: '{自|じ}{転|てん}{車|しゃ}で {行|い}きます'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson16-trip',
-      title: { vi: 'Đường đến Daigakumae' },
-      titleJa: '{大|だい}{学|がく}{前|まえ}まで',
-      lines: [
-        {
-          ja: 'リンさんは {大|だい}{学|がく}{前|まえ}へ {行|い}きたいです。',
-          meaning: { vi: 'Chị Lin muốn đi Daigakumae.' }
-        },
-        {
-          ja: 'JRの {駅|えき}まで {歩|ある}いて、{電|でん}{車|しゃ}に {乗|の}ります。',
-          meaning: { vi: 'Chị ấy đi bộ đến ga JR rồi lên tàu điện.' }
-        },
-        {
-          ja: '{梅|うめ}{田|だ}で 8{番|ばん}の バスに {乗|の}り{換|か}えて、{大|だい}{学|がく}{前|まえ}で {降|お}ります。',
-          meaning: { vi: 'Đến Umeda chị ấy đổi sang xe buýt số 8 rồi xuống ở Daigakumae.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Chị Lin muốn đi đâu?' },
-          ja: 'リンさんは どこへ {行|い}きたいですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Daigakumae' },
-              ja: '{大|だい}{学|がく}{前|まえ}'
-            },
-            { id: 'b', label: { vi: 'Umeda' }, ja: '{梅|うめ}{田|だ}' },
-            { id: 'c', label: { vi: 'Chùa' }, ja: 'お{寺|てら}' },
-            { id: 'd', label: { vi: 'Ngân hàng' }, ja: '{銀|ぎん}{行|こう}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Chị ấy đổi xe ở đâu?' },
-          ja: 'どこで {乗|の}り{換|か}えますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Umeda' }, ja: '{梅|うめ}{田|だ}' },
-            {
-              id: 'b',
-              label: { vi: 'Daigakumae' },
-              ja: '{大|だい}{学|がく}{前|まえ}'
-            },
-            { id: 'c', label: { vi: 'Đền thờ' }, ja: '{神|じん}{社|じゃ}' },
-            { id: 'd', label: { vi: 'Sân bay' }, ja: '{空|くう}{港|こう}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Chị ấy lên xe buýt số mấy?' },
-          ja: '{何|なん}{番|ばん}の バスに {乗|の}りますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Số 8' }, ja: '8{番|ばん}' },
-            { id: 'b', label: { vi: 'Số 3' }, ja: '3{番|ばん}' },
-            { id: 'c', label: { vi: 'Số 10' }, ja: '10{番|ばん}' },
-            { id: 'd', label: { vi: 'Số 18' }, ja: '18{番|ばん}' }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson16-friend',
-      title: { vi: 'Bạn tôi' },
-      titleJa: '{私|わたし}の {友|とも}{達|だち}',
-      lines: [
-        {
-          ja: 'マリアさんは {私|わたし}の {友|とも}{達|だち}です。',
-          meaning: { vi: 'Maria là bạn tôi.' }
-        },
-        {
-          ja: '28{歳|さい}で、{銀|ぎん}{行|こう}{員|いん}です。',
-          meaning: { vi: 'Cô ấy 28 tuổi, là nhân viên ngân hàng.' }
-        },
-        {
-          ja: '{髪|かみ}が {長|なが}くて、{目|め}が {大|おお}きいです。',
-          meaning: { vi: 'Cô ấy tóc dài, mắt to.' }
-        },
-        {
-          ja: '{明|あか}るくて、{親|しん}{切|せつ}な {人|ひと}です。',
-          meaning: { vi: 'Cô ấy là người vui vẻ và tốt bụng.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Maria làm nghề gì?' },
-          ja: 'マリアさんの お{仕|し}{事|ごと}は {何|なん}ですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Nhân viên ngân hàng' },
-              ja: '{銀|ぎん}{行|こう}{員|いん}'
-            },
-            { id: 'b', label: { vi: 'Bác sĩ' }, ja: '{医|い}{者|しゃ}' },
-            { id: 'c', label: { vi: 'Sinh viên' }, ja: '{学|がく}{生|せい}' },
-            { id: 'd', label: { vi: 'Kỹ sư' }, ja: 'エンジニア' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Maria là người nào?' },
-          ja: 'マリアさんは どの {人|ひと}ですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Người tóc dài' },
-              ja: '{髪|かみ}が {長|なが}い {人|ひと}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Người tóc ngắn' },
-              ja: '{髪|かみ}が {短|みじか}い {人|ひと}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Người mắt nhỏ' },
-              ja: '{目|め}が {小|ちい}さい {人|ひと}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Người chân ngắn' },
-              ja: '{足|あし}が {短|みじか}い {人|ひと}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Maria là người thế nào?' },
-          ja: 'マリアさんは どんな {人|ひと}ですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Người vui vẻ và tốt bụng' },
-              ja: '{明|あか}るくて、{親|しん}{切|せつ}な {人|ひと}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Người u ám' },
-              ja: '{暗|くら}い {人|ひと}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Người trầm lặng' },
-              ja: '{静|しず}かな {人|ひと}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Người bận rộn' },
-              ja: '{忙|いそが}しい {人|ひと}'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
     }
   ],
   reference: [

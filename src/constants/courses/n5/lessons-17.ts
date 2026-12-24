@@ -344,7 +344,6 @@ export const n5Lesson17: Lesson = {
           meaning: { vi: 'Tối nay tôi không làm bài tập. (nói thân mật)' }
         }
       ],
-      highlights: ['ない'],
       title: { vi: 'Thể phủ định (V-ない形)' },
       explanation: {
         vi: 'Thể ない là cách nói phủ định thân mật, dùng với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ません. Thể ない còn là nền để ghép các mẫu ないでください, なければなりません, なくてもいいです trong bài này.'
@@ -396,7 +395,6 @@ export const n5Lesson17: Lesson = {
           meaning: { vi: 'Hôm nay anh/chị đừng tắm bồn.' }
         }
       ],
-      highlights: ['ない', 'で', 'ください'],
       title: { vi: 'Xin đừng ~ (V-ないでください)' },
       explanation: {
         vi: 'Lấy thể ない rồi thêm で ください để lịch sự nhờ ai đó đừng làm gì. Đây là dạng phủ định của V-て ください.'
@@ -444,7 +442,6 @@ export const n5Lesson17: Lesson = {
           meaning: { vi: 'Sáng mai tôi phải dậy lúc 6 giờ.' }
         }
       ],
-      highlights: ['なければ', 'なりません'],
       title: { vi: 'Phải ~ (V-なければなりません)' },
       explanation: {
         vi: 'V-なければ なりません nghĩa là phải làm gì. Lấy thể ない, bỏ い cuối rồi thêm ければ なりません. Ví dụ: {書|か}かない -> {書|か}かなければ なりません (phải viết). Nghĩa đen là "nếu không làm thì không được". Dạng rút gọn thân mật: V-なきゃ.'
@@ -515,7 +512,6 @@ export const n5Lesson17: Lesson = {
           meaning: { vi: 'Ngày mai tôi không cần đi công tác có được không? - Vâng, không cần.' }
         }
       ],
-      highlights: ['なくても', 'いいです'],
       title: { vi: 'Không cần ~ (V-なくてもいいです)' },
       explanation: {
         vi: 'V-なくても いいです nghĩa là không cần làm. Lấy thể ない, bỏ い cuối rồi thêm くても いいです. Ví dụ: {書|か}かない → {書|か}かなくても いいです (không cần viết). Đừng nhầm với V-ないで ください (đừng làm).'
@@ -586,7 +582,6 @@ export const n5Lesson17: Lesson = {
           meaning: { vi: 'Áo khoác thì hãy cởi ra. Đồ lót thì không cần cởi. (đối lập hai thứ)' }
         }
       ],
-      highlights: ['は'],
       title: { vi: 'Đưa chủ đề lên (を→は)' },
       explanation: {
         vi: 'Đưa thứ được nói tới lên đầu câu và thay を bằng は. Tiếng Việt thường dịch bằng "thì". Mẫu này hay dùng khi so sánh hai thứ đối lập.'
@@ -637,7 +632,6 @@ export const n5Lesson17: Lesson = {
           meaning: { vi: 'Hãy trả sách chậm nhất là thứ Sáu. (hạn chót)' }
         }
       ],
-      highlights: ['までに'],
       title: { vi: 'Chậm nhất là ~ (N までに V)' },
       explanation: {
         vi: 'N までに V: việc phải xong chậm nhất vào lúc N, đúng lúc N vẫn được. {金|きん}{曜|よう}{日|び}までに {出|だ}します là nộp chậm nhất vào thứ Sáu. Còn まで một mình là việc kéo dài suốt đến lúc đó. {金|きん}{曜|よう}{日|び}まで {休|やす}みます là nghỉ đến hết thứ Sáu.'
@@ -671,225 +665,6 @@ export const n5Lesson17: Lesson = {
           }
         ]
       }
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson17-sick',
-      title: { vi: 'Ngày bị ốm' },
-      titleJa: '{病|びょう}{気|き}の {日|ひ}',
-      lines: [
-        {
-          ja: 'きのう ミラーさんは {熱|ねつ}が ありました。',
-          meaning: { vi: 'Hôm qua anh Miller bị sốt.' }
-        },
-        {
-          ja: 'のども {痛|いた}かったですから、{会|かい}{社|しゃ}を {休|やす}みました。',
-          meaning: { vi: 'Họng cũng đau nên anh ấy nghỉ làm.' }
-        },
-        {
-          ja: '{今日|きょう}も {会|かい}{社|しゃ}へ {行|い}きません。うちで {休|やす}みます。',
-          meaning: { vi: 'Hôm nay anh ấy cũng không đi làm. Anh ấy nghỉ ở nhà.' }
-        },
-        {
-          ja: 'でも、レポートは {金|きん}{曜|よう}{日|び}までに {出|だ}さなければ なりません。',
-          meaning: { vi: 'Nhưng báo cáo thì phải nộp chậm nhất là thứ Sáu.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Hôm qua anh Miller đau ở đâu?' },
-          ja: 'きのう ミラーさんは どこが {痛|いた}かったですか。',
-          choices: [
-            { id: 'a', label: { vi: 'Họng' }, ja: 'のど' },
-            { id: 'b', label: { vi: 'Chân' }, ja: '{足|あし}' },
-            { id: 'c', label: { vi: 'Răng' }, ja: '{歯|は}' },
-            { id: 'd', label: { vi: 'Bụng' }, ja: 'おなか' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Hôm nay anh Miller làm gì?' },
-          ja: '{今日|きょう} ミラーさんは {何|なに}を しますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Nghỉ ở nhà' },
-              ja: 'うちで {休|やす}みます'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Làm thêm giờ' },
-              ja: '{残|ざん}{業|ぎょう}します'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Đi công tác' },
-              ja: '{出|しゅっ}{張|ちょう}します'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Đi làm' },
-              ja: '{会|かい}{社|しゃ}へ {行|い}きます'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Anh ấy phải nộp báo cáo chậm nhất là khi nào?' },
-          ja: 'いつまでに レポートを {出|だ}さなければ なりませんか。',
-          choices: [
-            { id: 'a', label: { vi: 'Thứ Sáu' }, ja: '{金|きん}{曜|よう}{日|び}' },
-            { id: 'b', label: { vi: 'Hôm nay' }, ja: '{今日|きょう}' },
-            { id: 'c', label: { vi: 'Thứ Hai' }, ja: '{月|げつ}{曜|よう}{日|び}' },
-            { id: 'd', label: { vi: 'Tháng sau' }, ja: '{来|らい}{月|げつ}' }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson17-clinic',
-      title: { vi: 'Anh Miller bị cảm' },
-      titleJa: 'ミラーさんの {風|か}{邪|ぜ}',
-      lines: [
-        {
-          ja: 'ミラーさんは {風|か}{邪|ぜ}です。きのう {病|びょう}{院|いん}へ {行|い}きました。',
-          meaning: { vi: 'Anh Miller bị cảm. Hôm qua anh ấy đã đi bệnh viện.' }
-        },
-        {
-          ja: '{毎|まい}{日|にち} {薬|くすり}を {飲|の}まなければ なりません。',
-          meaning: { vi: 'Anh ấy phải uống thuốc mỗi ngày.' }
-        },
-        {
-          ja: '2、3{日|にち} お{風|ふ}{呂|ろ}に {入|はい}っては いけません。',
-          meaning: { vi: 'Anh ấy không được tắm bồn trong hai, ba ngày.' }
-        },
-        {
-          ja: '{来|らい}{週|しゅう}の {月|げつ}{曜|よう}{日|び}から {会|かい}{社|しゃ}へ {行|い}っても いいです。',
-          meaning: { vi: 'Từ thứ Hai tuần sau anh ấy được đi làm.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Hôm qua anh Miller đi đâu?' },
-          ja: 'きのう ミラーさんは どこへ {行|い}きましたか。',
-          choices: [
-            { id: 'a', label: { vi: 'Bệnh viện' }, ja: '{病|びょう}{院|いん}' },
-            { id: 'b', label: { vi: 'Công ty' }, ja: '{会|かい}{社|しゃ}' },
-            { id: 'c', label: { vi: 'Ngân hàng' }, ja: '{銀|ぎん}{行|こう}' },
-            {
-              id: 'd',
-              label: { vi: 'Thư viện' },
-              ja: '{図|と}{書|しょ}{館|かん}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Hôm nay anh ấy có được tắm bồn không?' },
-          ja: '{今日|きょう} お{風|ふ}{呂|ろ}に {入|はい}っても いいですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Không, không được' },
-              ja: 'いいえ、いけません'
-            },
-            { id: 'b', label: { vi: 'Có, được' }, ja: 'はい、いいです' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Từ khi nào anh ấy được đi làm?' },
-          ja: 'いつから {会|かい}{社|しゃ}へ {行|い}っても いいですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Thứ Hai tuần sau' },
-              ja: '{来|らい}{週|しゅう}の {月|げつ}{曜|よう}{日|び}'
-            },
-            { id: 'b', label: { vi: 'Hôm nay' }, ja: '{今日|きょう}' },
-            { id: 'c', label: { vi: 'Ngày mai' }, ja: 'あした' },
-            { id: 'd', label: { vi: 'Tháng sau' }, ja: '{来|らい}{月|げつ}' }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson17-rules',
-      title: { vi: 'Ở bệnh viện' },
-      titleJa: '{病|びょう}{院|いん}で',
-      lines: [
-        {
-          ja: 'この {病|びょう}{院|いん}は {禁|きん}{煙|えん}です。たばこを {吸|す}わないで ください。',
-          meaning: { vi: 'Bệnh viện này cấm hút thuốc. Xin đừng hút thuốc.' }
-        },
-        {
-          ja: '{健|けん}{康|こう}{保|ほ}{険|けん}{証|しょう}を {持|も}って{来|こ}なければ なりません。',
-          meaning: { vi: 'Phải mang thẻ bảo hiểm y tế đến.' }
-        },
-        {
-          ja: '{上|うわ}{着|ぎ}は {脱|ぬ}いで ください。{靴|くつ}は {脱|ぬ}がなくても いいです。',
-          meaning: { vi: 'Áo khoác thì cởi ra. Giày thì không cần cởi.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Có được hút thuốc trong bệnh viện này không?' },
-          ja: 'この {病|びょう}{院|いん}で たばこを {吸|す}っても いいですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Không, không được' },
-              ja: 'いいえ、いけません'
-            },
-            { id: 'b', label: { vi: 'Có, được' }, ja: 'はい、いいです' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Phải mang gì đến?' },
-          ja: '{何|なに}を {持|も}って{来|こ}なければ なりませんか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Thẻ bảo hiểm y tế' },
-              ja: '{健|けん}{康|こう}{保|ほ}{険|けん}{証|しょう}'
-            },
-            { id: 'b', label: { vi: 'Hộ chiếu' }, ja: 'パスポート' },
-            { id: 'c', label: { vi: 'Vé' }, ja: '{切|きっ}{符|ぷ}' },
-            { id: 'd', label: { vi: 'Bản đồ' }, ja: '{地|ち}{図|ず}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Có phải cởi giày không?' },
-          ja: '{靴|くつ}を {脱|ぬ}がなければ なりませんか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Không, không cần cởi' },
-              ja: 'いいえ、{脱|ぬ}がなくても いいです'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Có, phải cởi' },
-              ja: 'はい、{脱|ぬ}がなければ なりません'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
     }
   ],
   reference: [

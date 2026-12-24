@@ -236,7 +236,6 @@ export const n4Lesson43: Lesson = {
           meaning: { vi: 'Anh Wang trông có vẻ khỏe.' }
         }
       ],
-      highlights: ['そう'],
       title: { vi: 'Có vẻ (~そうです)' },
       explanation: {
         vi: 'Gốc ます + そうです cho thấy việc gì đó sắp xảy ra (thường kèm {今|いま}にも, もうすぐ). Tính từ い bỏ い (おいしそう, riêng いい thành よさそう). Tính từ な thêm そう vào thân ({元|げん}{気|き}そう). Cũng dùng để tả cảm xúc trông thấy ở người khác.'
@@ -289,7 +288,6 @@ export const n4Lesson43: Lesson = {
           meaning: { vi: 'Tôi đi đến siêu thị mua sữa rồi về.' }
         }
       ],
-      highlights: ['来'],
       title: { vi: 'Đi làm rồi về (V-te 来ます)' },
       explanation: {
         vi: 'V-te {来|き}ます: đi làm việc gì rồi quay lại. Dùng で cho nơi làm việc đó (スーパーで), から khi mang thứ gì từ nơi đó về ({台|だい}{所|どころ}から). Có thể không nói việc gì (N へ {行|い}って {来|き}ます) hoặc không nói nơi đến ({出|で}かけて {来|き}ます).'
@@ -341,7 +339,6 @@ export const n4Lesson43: Lesson = {
           meaning: { vi: 'Bạn đóng giúp tôi cái cửa sổ đó được không?' }
         }
       ],
-      highlights: ['くれ', 'ません', 'か'],
       title: { vi: 'Làm ơn ~ giúp? (V-te くれませんか)' },
       explanation: {
         vi: 'V-te くれませんか là cách nhờ lịch sự, lịch sự hơn 〜てください nhưng kém hơn 〜ていただけませんか. Dùng với đồng nghiệp hoặc cấp dưới.'
@@ -364,98 +361,6 @@ export const n4Lesson43: Lesson = {
           }
         ]
       }
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson43-rose',
-      title: { vi: 'Những bông hồng bên đường' },
-      titleJa: '{道|みち}の わきの ばら',
-
-      lines: [
-        {
-          ja: '{日|にち}{曜|よう}{日|び}、{友|とも}{達|だち}と ドライブに {行|い}きました。',
-          meaning: { vi: 'Chủ nhật tôi đi lái xe dạo chơi với bạn bè.' }
-        },
-        {
-          ja: '{途|と}{中|ちゅう}で、{道|みち}の わきに {赤|あか}い ばらが たくさん {咲|さ}いていました。',
-          meaning: { vi: 'Trên đường đi, có rất nhiều hoa hồng đỏ nở bên vệ đường.' }
-        },
-        {
-          ja: '{写|しゃ}{真|しん}を {撮|と}って いると、{家|いえ}から {優|やさ}しそうな おばあさんが {出|で}て {来|き}ました。',
-          meaning: { vi: 'Đang chụp ảnh thì một bà cụ trông hiền hậu từ trong nhà đi ra.' }
-        },
-        {
-          ja: '「ちょっと {待|ま}って いて ください」と {言|い}って、ばらを {何|なん}{本|ぼん}か {切|き}って {来|き}て くれました。',
-          meaning: {
-            vi: 'Bà nói "Đợi một chút nhé" rồi đi cắt mấy bông hồng mang ra cho chúng tôi.'
-          }
-        },
-        {
-          ja: '{帰|かえ}りの {車|くるま}の {中|なか}は、ばらの いい においで いっぱいでした。',
-          meaning: { vi: 'Trên đường về, trong xe ngập mùi hoa hồng thơm.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Ai từ trong nhà đi ra?' },
-          ja: '{家|いえ}から だれが {出|で}て {来|き}ましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Một bà cụ trông hiền hậu' },
-              ja: '{優|やさ}しそうな おばあさん'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Một người đàn ông trẻ' },
-              ja: '{若|わか}い {男|おとこ}の {人|ひと}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Một cảnh sát' },
-              ja: '{警|けい}{官|かん}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Mấy đứa trẻ' },
-              ja: '{子|こ}どもたち'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Bà cụ đã làm gì cho họ?' },
-          ja: 'おばあさんは {何|なに}を して くれましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Cắt hoa hồng mang ra cho họ' },
-              ja: 'ばらを {切|き}って {来|き}て くれた'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Chỉ đường cho họ' },
-              ja: '{道|みち}を {教|おし}えて くれた'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Pha trà cho họ' },
-              ja: 'お{茶|ちゃ}を {入|い}れて くれた'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Chụp ảnh cho họ' },
-              ja: '{写|しゃ}{真|しん}を {撮|と}って くれた'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
     }
   ],
   reference: [

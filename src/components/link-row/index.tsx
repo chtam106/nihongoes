@@ -5,29 +5,34 @@ import ArrowForwardOutlined from '@mui/icons-material/ArrowForwardOutlined';
 import { Box, Card, CardActionArea, Typography } from '@mui/material';
 import Link from 'next/link';
 import { LocaleLink as RouterLink } from '@/components/locale-link';
-import { highlightIconSx, highlightSurfaceSx, interactiveSurfaceSx } from '@/theme/surfaces.ts';
+import {
+  HIGHLIGHT_ICON_COLOR,
+  HIGHLIGHT_TEXT_COLOR,
+  highlightSurfaceSx,
+  interactiveSurfaceSx
+} from '@/theme/surfaces.ts';
 
 type LinkRowProps = {
   /** An MUI icon. */
   icon: ReactNode;
   title: ReactNode;
-  /** One line under the title. Leave it out for a title-only row. */
+  /** Follows the title on the same line. Leave it out for a title-only row. */
   subtitle?: ReactNode;
   /** A locale-agnostic app path (goes through `LocaleLink`). */
   to?: string;
   /** A full URL path used as is (already carries its locale prefix). */
   href?: string;
   onClick?: () => void;
-  /** Sakura tonal fill and a round icon badge so the row stands out. */
+  /** Light pink fill with a bright pink icon and title so the row stands out. */
   highlight?: boolean;
-  /** Bold subtitle, e.g. when cards are due. */
-  strongSubtitle?: boolean;
+  /** Bold title with the subtitle on its own line, for a list whose details must not be cut. */
+  stacked?: boolean;
 };
 
 /**
- * One compact clickable row (icon, title, one line, forward arrow) used for
- * the shortcuts at the top of the home page and on `/flashcards`. The whole
- * row is the link.
+ * One compact clickable row (icon, one line of text, forward arrow) used for the
+ * shortcuts at the top of the home page, a course page and `/review`. Text that
+ * does not fit ends with an ellipsis, unless the row is `stacked`. The whole row is the link.
  */
 export function LinkRow({
   icon,
@@ -37,9 +42,11 @@ export function LinkRow({
   href,
   onClick,
   highlight = false,
-  strongSubtitle = false
+  stacked = false
 }: LinkRowProps) {
   const linkProps = href ? { component: Link, href } : { component: RouterLink, to: to ?? '/' };
+  const titleColor = highlight ? HIGHLIGHT_TEXT_COLOR : undefined;
+  const subtitleColor = highlight ? 'text.primary' : 'text.secondary';
 
   return (
     <Card
@@ -49,35 +56,51 @@ export function LinkRow({
     >
       <CardActionArea {...linkProps} onClick={onClick}>
         <Box sx={{ px: 2, py: 1, display: 'flex', alignItems: 'center', gap: 1.5 }}>
-          {highlight && (
-            <Box aria-hidden sx={highlightIconSx}>
-              {icon}
+          <Box
+            aria-hidden
+            sx={{
+              display: 'flex',
+              flexShrink: 0,
+              color: highlight ? HIGHLIGHT_ICON_COLOR : 'primary.main'
+            }}
+          >
+            {icon}
+          </Box>
+          {stacked && (
+            <Box sx={{ flex: 1, minWidth: 0 }}>
+              <Typography
+                component="h2"
+                variant="body1"
+                sx={{ fontWeight: 600, color: titleColor }}
+              >
+                {title}
+              </Typography>
+              {subtitle && (
+                <Typography variant="body1" sx={{ color: subtitleColor }}>
+                  {subtitle}
+                </Typography>
+              )}
             </Box>
           )}
-          {!highlight && (
-            <Box aria-hidden sx={{ display: 'flex', color: 'primary.main' }}>
-              {icon}
-            </Box>
-          )}
-          <Box sx={{ flex: 1, minWidth: 0 }}>
+          {!stacked && (
             <Typography
               component="h2"
               variant="body1"
-              sx={{ fontWeight: 600, color: highlight ? 'primary.main' : undefined }}
+              noWrap
+              sx={{ flex: 1, minWidth: 0, color: titleColor }}
             >
               {title}
+              {subtitle && <>: {subtitle}</>}
             </Typography>
-            {subtitle && (
-              <Typography
-                variant="body1"
-                color={highlight ? 'text.primary' : 'text.secondary'}
-                sx={{ fontWeight: strongSubtitle ? 600 : undefined }}
-              >
-                {subtitle}
-              </Typography>
-            )}
-          </Box>
-          <ArrowForwardOutlined color="primary" aria-hidden sx={{ flexShrink: 0 }} />
+          )}
+          <ArrowForwardOutlined
+            aria-hidden
+            sx={{
+              flexShrink: 0,
+              fontSize: 18,
+              color: highlight ? HIGHLIGHT_ICON_COLOR : 'primary.main'
+            }}
+          />
         </Box>
       </CardActionArea>
     </Card>

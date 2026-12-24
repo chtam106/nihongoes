@@ -351,7 +351,6 @@ export const n4Lesson26: Lesson = {
           meaning: { vi: 'Sao bạn đến muộn vậy? - Vì xe buýt không đến.' }
         }
       ],
-      highlights: ['ん', 'です'],
       title: { vi: 'Thể giải thích (〜んです)' },
       explanation: {
         vi: 'Dùng thể thường + んです khi muốn giải thích: nêu lý do, hoặc nói rõ thêm về điều vừa nhắc tới. Khi nói dùng んです, khi viết dùng のです. Chỉ kể một sự thật mà không giải thích gì thì không dùng: tự giới thiệu là {私|わたし}は ミラーです, không nói ミラーなんです.\n- Động từ: thể thường ({行|い}くんです, {行|い}ったんです).\n- Tính từ い: giữ nguyên ({痛|いた}いんです).\n- Tính từ な: giữ な ({暇|ひま}なんです).\n- Danh từ: thêm な ({休|やす}みなんです).\nChỉ だ (thể thường của です) mới đổi thành な. Phủ định và quá khứ giữ nguyên ({休|やす}みじゃ ないんです, {休|やす}みだったんです).'
@@ -447,7 +446,6 @@ export const n4Lesson26: Lesson = {
           }
         }
       ],
-      highlights: ['ん', 'です', 'が'],
       title: { vi: 'Mở đầu nhẹ nhàng (〜んですが)' },
       explanation: {
         vi: 'Dùng 〜んですが để nói hoàn cảnh của mình trước, rồi mới nhờ, mời hoặc xin phép. Cách ghép giống 〜んです. が ở đây không có nghĩa là "nhưng", chỉ để mở lời cho nhẹ nhàng. Khi người nghe tự đoán được phần sau thì có thể bỏ lửng.'
@@ -527,7 +525,6 @@ export const n4Lesson26: Lesson = {
           meaning: { vi: 'Anh/chị sửa giúp tôi lá thư tiếng Nhật được không ạ?' }
         }
       ],
-      highlights: ['て', 'いただけません', 'か'],
       title: { vi: 'Nhờ vả lịch sự (〜ていただけませんか)' },
       explanation: {
         vi: 'V-て いただけませんか là lời nhờ lịch sự, nghĩa đen là "tôi có thể được anh/chị làm V cho không?". Đây là hỏi chứ không phải bảo, nên nhẹ hơn 〜てください. Dùng với người trên, người lạ, hoặc khi nhờ việc lớn. Thường đi sau 〜んですが. Phải nói いただけませんか (thể khả năng, học ở bài 27), không nói いただきませんか. Đồng ý thì nói ええ、いいですよ. Từ chối khéo thì nói すみません rồi nêu lý do.'
@@ -604,7 +601,6 @@ export const n4Lesson26: Lesson = {
           meaning: { vi: 'Tôi nên mua vé ở đâu? - Bạn mua ở cái máy kia là được.' }
         }
       ],
-      highlights: ['たら', 'いい', 'です', 'か'],
       title: { vi: 'Hỏi lời khuyên (từ để hỏi + V-たら いいですか)' },
       explanation: {
         vi: 'Dùng từ để hỏi (どこ, いつ, {何|なに}, どう...) + V-たら いいですか khi không biết phải làm thế nào và muốn người nghe khuyên hoặc chỉ cho mình. V-たら là thể đã học ở bài 25, nên nghĩa đen của câu hỏi là "làm gì thì được?".'
@@ -671,7 +667,6 @@ export const n4Lesson26: Lesson = {
           }
         }
       ],
-      highlights: ['は'],
       title: { vi: 'Đưa N lên làm chủ đề (N は 好き/嫌い/上手/下手)' },
       explanation: {
         vi: 'Danh từ đi với {好|す}きです, {嫌|きら}いです, {上|じょう}{手|ず}です, {下|へ}{手|た}です, あります thường dùng が. Khi danh từ đó vừa được nhắc tới và mình nói tiếp về nó thì đổi が thành は. を cũng đổi thành は như vậy (bài 17).'
@@ -696,154 +691,6 @@ export const n4Lesson26: Lesson = {
           }
         ]
       }
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson26-space',
-      title: { vi: 'Email về buổi tham quan vũ trụ' },
-      titleJa: '{宇|う}{宙|ちゅう}の {見|けん}{学|がく}の メール',
-      lines: [
-        { ja: 'ミラー{様|さま}', meaning: { vi: 'Kính gửi anh Miller,' } },
-        {
-          ja: 'メールを ありがとう ございました。{見|けん}{学|がく}に ついて {書|か}きます。ここには {宇|う}{宙|ちゅう}ステーションと {同|おな}じ {部|へ}{屋|や}が あります。',
-          meaning: {
-            vi: 'Cảm ơn anh đã gửi email. Tôi xin viết về buổi tham quan. Ở đây có những căn phòng giống hệt trên trạm vũ trụ.'
-          }
-        },
-        {
-          ja: '{平|へい}{日|じつ}は だれでも {直|ちょく}{接|せつ} {来|き}て、{見|けん}{学|がく}する ことが できます。',
-          meaning: { vi: 'Ngày thường thì ai cũng có thể đến thẳng đây tham quan.' }
-        },
-        {
-          ja: '{土|ど}{曜|よう}{日|び}は {予|よ}{約|やく}して ください。{宇|う}{宙|ちゅう}{飛|ひ}{行|こう}{士|し}の {話|はなし}を {聞|き}く ことが できるんです。',
-          meaning: {
-            vi: 'Thứ bảy thì anh hãy đặt trước. Hôm đó có thể nghe nhà du hành vũ trụ nói chuyện.'
-          }
-        },
-        {
-          ja: '{宇|う}{宙|ちゅう}の {食|た}べ{物|もの}や トイレは、うちのと ずいぶん {違|ちが}います。',
-          meaning: {
-            vi: 'Những thứ như đồ ăn, nhà vệ sinh trong vũ trụ khác khá nhiều so với ở nhà.'
-          }
-        },
-        {
-          ja: '{宇|う}{宙|ちゅう}{船|せん}の {中|なか}に {入|はい}る ことも できます。{中|なか}は {暗|くら}いですが、{怖|こわ}くないですよ。',
-          meaning: {
-            vi: 'Anh cũng có thể vào trong tàu vũ trụ. Bên trong tối nhưng không đáng sợ đâu.'
-          }
-        },
-        {
-          ja: '{時|じ}{間|かん}に {遅|おく}れたら、{宇|う}{宙|ちゅう}{船|せん}に {入|はい}る ことが できませんから、{気|き}を つけて ください。',
-          meaning: { vi: 'Nếu đến muộn giờ thì không vào được tàu vũ trụ, nên anh lưu ý nhé.' }
-        },
-        {
-          ja: 'わからない ことが あったら、いつでも {連|れん}{絡|らく}して ください。',
-          meaning: { vi: 'Nếu có gì không rõ, anh cứ liên lạc bất cứ lúc nào.' }
-        },
-        {
-          ja: '{宇|う}{宙|ちゅう}{見|けん}{学|がく}{事|じ}{務|む}{所|しょ} {山|やま}{田|だ}',
-          meaning: { vi: 'Yamada, văn phòng tham quan vũ trụ' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Người muốn tham quan vào ngày thường thì phải làm thế nào?' },
-          ja: '{平|へい}{日|じつ}に {見|けん}{学|がく}したい {人|ひと}は、どう したら いいですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Đặt trước qua điện thoại' },
-              ja: '{電|でん}{話|わ}で {予|よ}{約|やく}します'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Viết email' },
-              ja: 'メールを {書|か}きます'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Đến thẳng đó' },
-              ja: '{直|ちょく}{接|せつ} {行|い}きます'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Đợi đến thứ bảy' },
-              ja: '{土|ど}{曜|よう}{日|び}まで {待|ま}ちます'
-            }
-          ],
-          correctId: 'c'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Thứ bảy có thể làm gì?' },
-          ja: '{土|ど}{曜|よう}{日|び}は {何|なに}が できますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Nghe nhà du hành vũ trụ nói chuyện' },
-              ja: '{宇|う}{宙|ちゅう}{飛|ひ}{行|こう}{士|し}の {話|はなし}を {聞|き}く こと'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Làm đồ ăn vũ trụ' },
-              ja: '{宇|う}{宙|ちゅう}の {食|た}べ{物|もの}を {作|つく}る こと'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Đi tàu vũ trụ lên vũ trụ' },
-              ja: '{宇|う}{宙|ちゅう}{船|せん}で {宇|う}{宙|ちゅう}へ {行|い}く こと'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Lái tàu vũ trụ' },
-              ja: '{宇|う}{宙|ちゅう}{船|せん}を {運|うん}{転|てん}する こと'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Bên trong tàu vũ trụ thế nào?' },
-          ja: '{宇|う}{宙|ちゅう}{船|せん}の {中|なか}は どうですか。',
-          choices: [
-            { id: 'a', label: { vi: 'Sáng' }, ja: '{明|あか}るいです' },
-            { id: 'b', label: { vi: 'Tối' }, ja: '{暗|くら}いです' },
-            { id: 'c', label: { vi: 'Nóng' }, ja: '{暑|あつ}いです' },
-            { id: 'd', label: { vi: 'Đáng sợ' }, ja: '{怖|こわ}いです' }
-          ],
-          correctId: 'b'
-        },
-        {
-          id: 'q4',
-          question: { vi: 'Người đến muộn giờ thì không làm được gì?' },
-          ja: '{時|じ}{間|かん}に {遅|おく}れた {人|ひと}は、{何|なに}が できませんか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Đặt trước' },
-              ja: '{予|よ}{約|やく}する こと'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Vào nhà vệ sinh' },
-              ja: 'トイレに {入|はい}る こと'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Liên lạc với văn phòng' },
-              ja: '{事|じ}{務|む}{所|しょ}に {連|れん}{絡|らく}する こと'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Vào tàu vũ trụ' },
-              ja: '{宇|う}{宙|ちゅう}{船|せん}に {入|はい}る こと'
-            }
-          ],
-          correctId: 'd'
-        }
-      ]
     }
   ],
   reference: [

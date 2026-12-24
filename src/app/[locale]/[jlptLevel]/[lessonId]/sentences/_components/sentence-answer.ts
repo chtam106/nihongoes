@@ -4,14 +4,70 @@ import { splitNumberUnit } from '@/utils/number-ruby.ts';
 /** Punctuation and spaces do not decide whether a written sentence is right. */
 const IGNORED = /[\s。、，．,.!?！？「」『』（）()〜~・…ー-]/g;
 
-/** Katakana to hiragana, so either script counts for a kana word. */
+/** Katakana to hiragana, so either script counts for a kana word; the small ヶ of 1ヶ月 is か. */
 function toHiragana(text: string) {
-  return text.replace(/[ァ-ヶ]/g, (char) => String.fromCharCode(char.charCodeAt(0) - 0x60));
+  return text
+    .replace(/[ヵヶ]/g, 'か')
+    .replace(/[ァ-ヴ]/g, (char) => String.fromCharCode(char.charCodeAt(0) - 0x60));
 }
 
-/** Width-folded, script-folded, punctuation-free form used on both sides. */
+/** Two right ways to write or say one thing: folded to one, so either counts. */
+function foldVariants(text: string) {
+  return text
+    .replace(/一番/g, 'いちばん')
+    .replace(/昨日/g, 'きのう')
+    .replace(/誰/g, 'だれ')
+    .replace(/では(?=ありま|な(?:い|く|かっ))/g, 'じゃ');
+}
+
+/** Width-folded, case-folded, script-folded, punctuation-free form used on both sides. */
 export function normalizeSentence(text: string) {
-  return toHiragana(text.normalize('NFKC')).replace(IGNORED, '');
+  return foldVariants(toHiragana(text.normalize('NFKC').toLowerCase()).replace(IGNORED, ''));
+}
+
+const KANJI_DIGITS = '〇一二三四五六七八九';
+const KANJI_PLACES = ['', '十', '百', '千'];
+/** What a kanji number counts, so 一つ and 一人 may be written 1つ and 1人, but not 一生. */
+const COUNTED = /^[つ人年度番杯回台枚階本冊個歳才時分日月週組次か]/;
+
+/** 三百 for 300, up to 9999; undefined for a larger number or one read digit by digit (090). */
+function kanjiNumber(digits: string): string | undefined {
+  if (!/^[1-9]\d{0,3}$/.test(digits)) {
+    return undefined;
+  }
+
+  return [...digits]
+    .map((digit, index) => {
+      const place = digits.length - 1 - index;
+
+      if (digit === '0') {
+        return '';
+      }
+
+      return (digit === '1' && place > 0 ? '' : KANJI_DIGITS[Number(digit)]) + KANJI_PLACES[place];
+    })
+    .join('');
+}
+
+/** The text as a pattern where every number may be in digits or in kanji (3人 or 三人). */
+function textPattern(text: string) {
+  return escapeRegExp(normalizeSentence(text)).replace(/\d+/g, (digits) => {
+    const kanji = kanjiNumber(digits);
+
+    return kanji ? `(?:${digits}|${kanji})` : digits;
+  });
+}
+
+/** 1 for the 一 of 一つ, 10 for 十; none for a kanji that is no number here. */
+function digitsOfKanji({ base }: RubySegment, after: string, next?: RubySegment) {
+  // 十分 read じゅうぶん is "enough", not ten minutes.
+  if (next?.base === '分' && next.reading === 'ぶん') {
+    return [];
+  }
+
+  const value = base === '十' ? 10 : KANJI_DIGITS.indexOf(base);
+
+  return base.length === 1 && value > 0 && COUNTED.test(after) ? [String(value)] : [];
 }
 
 /** 9じ for `{9時|くじ}`: the digits kept, the unit in kana. */
@@ -28,30 +84,39 @@ function escapeRegExp(text: string) {
 /**
  * A pattern for the answer where every rubied kanji may also be written in
  * its kana reading, so 私は学生です, わたしはがくせいです and 私はがくせいです
- * all match. A number written with its unit in kana (9じ) matches too.
+ * all match. A number written with its unit in kana (9じ) or in kanji (九時) matches too.
  */
 function answerPattern(jp: string, ruby: RubySegment[] = []) {
   const parts: string[] = [];
   let rest = jp;
 
-  for (const segment of ruby) {
+  for (const [index, segment] of ruby.entries()) {
     const at = rest.indexOf(segment.base);
 
     if (at < 0) {
       continue;
     }
 
-    parts.push(escapeRegExp(normalizeSentence(rest.slice(0, at))));
-    const spellings = [segment.base, segment.reading, ...digitsWithKanaUnit(segment)].map((text) =>
-      escapeRegExp(normalizeSentence(text))
-    );
+    parts.push(textPattern(rest.slice(0, at)));
+    const after = rest.slice(at + segment.base.length);
+    const spellings = [
+      segment.base,
+      segment.reading,
+      ...digitsWithKanaUnit(segment),
+      ...digitsOfKanji(segment, after, ruby[index + 1])
+    ].map(textPattern);
     parts.push(`(?:${spellings.join('|')})`);
-    rest = rest.slice(at + segment.base.length);
+    rest = after;
   }
 
-  parts.push(escapeRegExp(normalizeSentence(rest)));
+  parts.push(textPattern(rest));
 
-  return new RegExp(`^${parts.join('')}$`);
+  const pattern = parts.join('');
+
+  // "The most" within a group: 1年の中で and 1年で are both right.
+  return new RegExp(
+    `^${/いちばん|一番/.test(jp) ? pattern.replaceAll('の(?:中|なか)で', '(?:の(?:中|なか))?で') : pattern}$`
+  );
 }
 
 /** 私は at the start of a sentence, with the spaces a learner may type. */

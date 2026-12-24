@@ -359,7 +359,6 @@ export const n4Lesson30: Lesson = {
           meaning: { vi: 'Tờ lịch được treo trên tường.' }
         }
       ],
-      highlights: ['に', ['が', 'は'], 'て', 'あります'],
       title: { vi: 'Đã được làm sẵn, còn để nguyên đó (V-てあります)' },
       explanation: {
         vi: 'V-て あります tả trạng thái còn lại bây giờ, là kết quả của việc ai đó đã cố ý làm. Động từ là ngoại động từ (động từ đi với を), nhưng đồ vật trong mẫu này đi với が.\n- N1 (nơi chốn) に N2 (đồ vật) が V-て あります: nói ở đó có gì.\n- N2 (đồ vật) は N1 (nơi chốn) に V-て あります: đồ vật đã là chủ đề, nói nó ở đâu. Không cần nói nơi chốn thì bỏ N1 に.\nSo sánh: {窓|まど}が {閉|し}まって います chỉ nói cửa sổ đang đóng. {窓|まど}が {閉|し}めて あります còn cho biết có người đã đóng nó vì một mục đích nào đó. Khi tả trạng thái như vậy, nội động từ ({閉|し}まります) đi với V-て います, ngoại động từ ({閉|し}めます) đi với V-て あります.'
@@ -434,10 +433,6 @@ export const n4Lesson30: Lesson = {
           meaning: { vi: 'Trước giờ học, tôi chuẩn bị bài sẵn.' }
         }
       ],
-      highlights: [
-        ['て', 'で'],
-        ['おき', 'おい']
-      ],
       title: { vi: 'Làm sẵn, để nguyên (V-ておきます)' },
       explanation: {
         vi: 'V-て おきます có ba cách dùng:\n- Làm xong việc cần thiết trước một thời điểm nào đó.\n- Dùng xong thì làm sẵn việc cần thiết cho lần sau, hoặc xử lý tạm thời trước đã.\n- Để nguyên trạng thái đang có, hay gặp ở その ままに して おきます.\nV-て おきます nói về hành động làm trước ({切|きっ}{符|ぷ}を {買|か}って おきます). V-て あります nói về trạng thái sau khi đã làm xong ({切|きっ}{符|ぷ}は もう {買|か}って あります).\nKhi nói chuyện, 〜て おきます rút gọn thành 〜ときます, 〜で おきます thành 〜どきます: {置|お}いて おいて ください → {置|お}いといて ください, {読|よ}んで おきます → {読|よ}んどきます.'
@@ -507,7 +502,6 @@ export const n4Lesson30: Lesson = {
           meaning: { vi: 'Đã 11 giờ rồi mà bọn trẻ vẫn còn thức.' }
         }
       ],
-      highlights: ['まだ'],
       title: { vi: 'Vẫn còn (まだ)' },
       explanation: {
         vi: 'まだ + câu khẳng định (thường là V-て います) nghĩa là "vẫn", "vẫn còn": việc hay trạng thái đó vẫn đang tiếp diễn. Cách dùng này khác với いいえ、まだです, nghĩa là "chưa". {起|お}きて います nghĩa là "đang thức".'
@@ -565,7 +559,6 @@ export const n4Lesson30: Lesson = {
           meaning: { vi: 'Có nhiều thứ như bia, rượu vang...' }
         }
       ],
-      highlights: ['とか'],
       title: { vi: 'Kể vài ví dụ (とか)' },
       explanation: {
         vi: 'とか kể vài ví dụ trong số nhiều thứ, giống や. とか hay dùng khi nói chuyện hơn, và đứng được cả sau danh từ cuối cùng, còn や thì không: テニスや {水|すい}{泳|えい}, nhưng テニスとか {水|すい}{泳|えい}とか. Trợ từ が, を đứng sau とか cuối cùng, を hay được bỏ khi nói chuyện.'
@@ -628,7 +621,6 @@ export const n4Lesson30: Lesson = {
           meaning: { vi: 'Chuyện này xin đừng nói với ai cả.' }
         }
       ],
-      highlights: [['に', 'で', 'へ', 'と'], 'も'],
       title: { vi: 'も đứng sau trợ từ khác' },
       explanation: {
         vi: 'Khi thêm も vào danh từ đã có trợ từ:\n- が và を bị bỏ: コーヒーを {飲|の}みます → コーヒーも {飲|の}みます.\n- に, で, と, から, まで giữ nguyên, も đứng ngay sau: にも, でも, とも, からも, までも.\n- へ giữ hay bỏ đều được: どこへも hoặc どこも.\nĐi với từ để hỏi và động từ phủ định thì nghĩa là "không ... cả": だれにも, どこへも.'
@@ -645,186 +637,6 @@ export const n4Lesson30: Lesson = {
         {
           ja: '{夏|なつ}{休|やす}みは どこへも {行|い}きません。',
           meaning: { vi: 'Nghỉ hè tôi không đi đâu cả.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson30-emergency-kit',
-      title: { vi: 'Túi khẩn cấp của tôi' },
-      titleJa: '{非|ひ}{常|じょう}{袋|ぶくろ}',
-      lines: [
-        {
-          ja: '{日|に}{本|ほん}は {地|じ}{震|しん}が {多|おお}いです。',
-          meaning: { vi: 'Nhật Bản có nhiều động đất.' }
-        },
-        {
-          ja: 'それで、{私|わたし}は {非|ひ}{常|じょう}{袋|ぶくろ}を {準|じゅん}{備|び}して おきました。',
-          meaning: { vi: 'Vì vậy tôi đã chuẩn bị sẵn túi khẩn cấp.' }
-        },
-        {
-          ja: '{中|なか}には {水|みず}とか {懐|かい}{中|ちゅう}{電|でん}{灯|とう}とか {薬|くすり}とかが {入|い}れて あります。',
-          meaning: { vi: 'Bên trong có để sẵn những thứ như nước, đèn pin, thuốc.' }
-        },
-        {
-          ja: '{袋|ふくろ}は {玄|げん}{関|かん}の {隅|すみ}に {置|お}いて あります。',
-          meaning: { vi: 'Túi được để ở góc lối vào nhà.' }
-        },
-        {
-          ja: 'でも、{食|た}べ{物|もの}は まだ {台|だい}{所|どころ}に あります。あした {袋|ふくろ}に {入|い}れて おきます。',
-          meaning: { vi: 'Nhưng đồ ăn thì vẫn còn ở trong bếp. Ngày mai tôi sẽ cho sẵn vào túi.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Túi khẩn cấp được để ở đâu?' },
-          ja: '{非|ひ}{常|じょう}{袋|ぶくろ}は どこに {置|お}いて ありますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Ở góc lối vào nhà' },
-              ja: '{玄|げん}{関|かん}の {隅|すみ}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Trong bếp' },
-              ja: '{台|だい}{所|どころ}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Trên bàn' },
-              ja: '{机|つくえ}の {上|うえ}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Trong xe ô tô' },
-              ja: '{車|くるま}の {中|なか}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Ngày mai người viết sẽ cho gì vào túi?' },
-          ja: 'あした {袋|ふくろ}に {何|なに}を {入|い}れますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Đồ ăn' },
-              ja: '{食|た}べ{物|もの}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Nước' },
-              ja: '{水|みず}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Đèn pin' },
-              ja: '{懐|かい}{中|ちゅう}{電|でん}{灯|とう}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Thuốc' },
-              ja: '{薬|くすり}'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson30-doll-dream',
-      title: { vi: 'Những con búp bê trong mơ' },
-      titleJa: '{人|にん}{形|ぎょう}の {夢|ゆめ}',
-      lines: [
-        {
-          ja: 'ある {晩|ばん}、{夢|ゆめ}を {見|み}ました。',
-          meaning: { vi: 'Một đêm nọ, tôi nằm mơ.' }
-        },
-        {
-          ja: '{夢|ゆめ}の {中|なか}に {丸|まる}い {池|いけ}が ありました。{池|いけ}の {周|まわ}りに {人|にん}{形|ぎょう}が たくさん {並|なら}べて ありました。',
-          meaning: { vi: 'Trong mơ có một cái ao tròn. Xung quanh ao có xếp rất nhiều búp bê.' }
-        },
-        {
-          ja: '{人|にん}{形|ぎょう}は {私|わたし}に「いっしょに {遊|あそ}びましょう」と {言|い}いました。{私|わたし}は うれしかったです。',
-          meaning: { vi: 'Búp bê nói với tôi: "Cùng chơi nhé." Tôi rất vui.' }
-        },
-        {
-          ja: 'でも、いちばん {大|おお}きい {人|にん}{形|ぎょう}が「{授|じゅ}{業|ぎょう}の {予|よ}{習|しゅう}は しましたか」と {聞|き}きました。',
-          meaning: {
-            vi: 'Nhưng con búp bê to nhất lại hỏi: "Bạn đã chuẩn bị bài cho giờ học chưa?"'
-          }
-        },
-        {
-          ja: 'すると、{目|め}が {覚|さ}めました。{嫌|いや}な {夢|ゆめ}でした。{机|つくえ}の {上|うえ}に、きのうの {本|ほん}と ノートが まだ {置|お}いて ありました。',
-          meaning: {
-            vi: 'Thế là tôi tỉnh giấc. Thật là một giấc mơ khó chịu. Trên bàn, sách và vở hôm qua vẫn còn để đó.'
-          }
-        },
-        {
-          ja: '{今|こん}{晩|ばん}は、{寝|ね}る {前|まえ}に {予|よ}{習|しゅう}して おきます。',
-          meaning: { vi: 'Tối nay, trước khi ngủ tôi sẽ chuẩn bị bài sẵn.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Trong mơ, xung quanh ao có gì?' },
-          ja: '{夢|ゆめ}の {中|なか}で、{池|いけ}の {周|まわ}りに {何|なに}が ありましたか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Sách' },
-              ja: '{本|ほん}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Búp bê' },
-              ja: '{人|にん}{形|ぎょう}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Cây' },
-              ja: '{木|き}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Bàn' },
-              ja: '{机|つくえ}'
-            }
-          ],
-          correctId: 'b'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Tối nay trước khi ngủ, người viết sẽ làm gì?' },
-          ja: '{今|こん}{晩|ばん} {寝|ね}る {前|まえ}に {何|なに}を しますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Chơi với búp bê' },
-              ja: '{人|にん}{形|ぎょう}と {遊|あそ}びます'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Dọn bàn' },
-              ja: '{机|つくえ}の {上|うえ}を {片|かた}づけます'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Chuẩn bị bài' },
-              ja: '{授|じゅ}{業|ぎょう}の {予|よ}{習|しゅう}を します'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Mua vở' },
-              ja: 'ノートを {買|か}います'
-            }
-          ],
-          correctId: 'c'
         }
       ]
     }

@@ -48,10 +48,6 @@ export function lessonReadingPath(level: CourseLevel, id: string): string {
   return `/${level}/${id}/reading`;
 }
 
-export function lessonWritingPath(level: CourseLevel, id: string): string {
-  return `/${level}/${id}/writing`;
-}
-
 export function lessonSentencesPath(level: CourseLevel, id: string): string {
   return `/${level}/${id}/sentences`;
 }

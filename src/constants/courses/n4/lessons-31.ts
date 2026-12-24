@@ -291,7 +291,6 @@ export const n4Lesson31: Lesson = {
           meaning: { vi: 'Mai cùng đi xem phim đi. (nói thân mật)' }
         }
       ],
-      highlights: ['よう', 'おう'],
       title: { vi: 'Thể ý định' },
       explanation: {
         vi: 'Nhóm I: đổi nguyên âm trước ます thành /o/ + う (かきます→かこう). Nhóm II: thêm よう (たべます→たべよう). Nhóm III: します→しよう, {来|き}ます→こよう.'
@@ -362,7 +361,6 @@ export const n4Lesson31: Lesson = {
           meaning: { vi: 'Tôi định tổ chức lễ cưới ở nhà thờ. (ý định đã có từ trước)' }
         }
       ],
-      highlights: ['と', '思'],
       title: { vi: 'Ý định đã có (〜と思っています)' },
       explanation: {
         vi: 'Thể ý định + と{思|おも}っています nói ý định đã có từ trước và vẫn đang giữ. と{思|おも}います dùng khi vừa mới quyết định.'
@@ -410,7 +408,6 @@ export const n4Lesson31: Lesson = {
           meaning: { vi: 'Kỳ nghỉ dài tôi định không đi đâu cả. (ý định của bản thân)' }
         }
       ],
-      highlights: ['つもり'],
       title: { vi: 'Ý định chắc chắn (つもりです)' },
       explanation: { vi: 'Thể nguyên dạng (hoặc ない) + つもりです nói ý định rõ ràng.' },
       examples: [
@@ -456,7 +453,6 @@ export const n4Lesson31: Lesson = {
           meaning: { vi: 'Tuần sau tôi có lịch đi công tác.' }
         }
       ],
-      highlights: ['予', '定'],
       title: { vi: 'Kế hoạch (予定です)' },
       explanation: {
         vi: 'Thể nguyên dạng hoặc danh từ + の + {予|よ}{定|てい}です nói lịch trình.'
@@ -500,7 +496,6 @@ export const n4Lesson31: Lesson = {
           meaning: { vi: 'Tôi vẫn chưa đăng ký tham gia triển lãm.' }
         }
       ],
-      highlights: ['まだ', 'て', 'い', 'ません'],
       title: { vi: 'Chưa xong (まだ〜ていません)' },
       explanation: {
         vi: 'まだ V-て いません: V chưa xảy ra, nhưng dự định sẽ làm. Đây là câu trả lời "chưa" cho câu hỏi もう V-ましたか. Không dùng {書|か}きませんでした ở đây: câu đó nghĩa là "đã không viết" vào một lúc trong quá khứ, không có ý "chưa". Trả lời ngắn: いいえ、まだです.'
@@ -557,7 +552,6 @@ export const n4Lesson31: Lesson = {
           meaning: { vi: 'Ngày nghỉ tôi đi đến suối nước nóng.' }
         }
       ],
-      highlights: [],
       title: { vi: 'Gốc ます làm danh từ' },
       explanation: {
         vi: 'Gốc ます có thể làm danh từ. Ví dụ: {帰|かえ}り, {休|やす}み, {遊|あそ}び, {答|こた}え, {申|もう}し{込|こ}み, {楽|たの}しみ.'
@@ -567,96 +561,6 @@ export const n4Lesson31: Lesson = {
         {
           ja: '{帰|かえ}りの {新|しん}{幹|かん}{線|せん}は どこから {乗|の}りますか。',
           meaning: { vi: 'Anh lên tàu Shinkansen chiều về từ đâu?' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson31-village',
-      title: { vi: 'Chàng trai ở làng quê' },
-      titleJa: '{村|むら}の {青|せい}{年|ねん}',
-
-      lines: [
-        {
-          ja: 'ケンさんは {今|こ}{年|とし}の {春|はる}、{大|だい}{学|がく}を {卒|そつ}{業|ぎょう}しました。',
-          meaning: { vi: 'Mùa xuân năm nay anh Ken đã tốt nghiệp đại học.' }
-        },
-        {
-          ja: '{初|はじ}めは {都|と}{会|かい}の {会|かい}{社|しゃ}で {働|はたら}く つもりでした。',
-          meaning: { vi: 'Lúc đầu anh định làm việc cho một công ty ở thành phố.' }
-        },
-        {
-          ja: 'でも、{今|いま}は ふるさとの {村|むら}へ {帰|かえ}ろうと {思|おも}っています。',
-          meaning: { vi: 'Nhưng giờ anh đang định về làng quê.' }
-        },
-        {
-          ja: '{村|むら}の {子|こ}どもたちに {英|えい}{語|ご}を {教|おし}える {予|よ}{定|てい}です。',
-          meaning: { vi: 'Anh dự định dạy tiếng Anh cho trẻ em trong làng.' }
-        },
-        {
-          ja: 'でも、{両|りょう}{親|しん}には まだ {話|はな}して いません。',
-          meaning: { vi: 'Nhưng anh vẫn chưa nói với bố mẹ.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Bây giờ anh Ken đang định làm gì?' },
-          ja: 'ケンさんは {今|いま} {何|なに}を しようと {思|おも}っていますか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Về làng' },
-              ja: '{村|むら}へ {帰|かえ}る'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Làm việc ở công ty thành phố' },
-              ja: '{都|と}{会|かい}の {会|かい}{社|しゃ}で {働|はたら}く'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Học lên cao học' },
-              ja: '{大|だい}{学|がく}{院|いん}に {入|はい}る'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Ra nước ngoài' },
-              ja: '{外|がい}{国|こく}へ {行|い}く'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Anh Ken vẫn chưa làm việc gì?' },
-          ja: 'ケンさんが まだ して いない ことは {何|なん}ですか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Nói với bố mẹ' },
-              ja: '{両|りょう}{親|しん}に {話|はな}す こと'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Tốt nghiệp đại học' },
-              ja: '{大|だい}{学|がく}を {卒|そつ}{業|ぎょう}する こと'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Học tiếng Anh' },
-              ja: '{英|えい}{語|ご}を {勉|べん}{強|きょう}する こと'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Tìm việc' },
-              ja: '{仕|し}{事|ごと}を {探|さが}す こと'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

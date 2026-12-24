@@ -44,12 +44,14 @@ const digit = /[0-9\uff10-\uff19]/;
 const stripSpace = (s) => s.replace(/[\s\u3000]/g, '');
 
 /**
- * A headword may list interchangeable kanji forms (速い、早い) while `reading`
+ * A headword may list interchangeable kanji forms (速い／早い) while `reading`
  * holds the single shared kana, so accept any one alternative.
  */
 function readingMatches(markup, reading) {
   const want = stripSpace(reading);
-  return [markup, ...markup.split('、')].some((candidate) => stripSpace(spell(candidate)) === want);
+  return [markup, ...markup.split(/[、／]/)].some(
+    (candidate) => stripSpace(spell(candidate)) === want
+  );
 }
 
 function objectBounds(text, fromIndex) {

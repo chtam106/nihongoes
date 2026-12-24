@@ -331,7 +331,6 @@ export const n4Lesson35: Lesson = {
           meaning: { vi: 'Nếu không nhanh lên thì không kịp đâu.' }
         }
       ],
-      highlights: ['ば'],
       title: { vi: 'Thể điều kiện (V-ば)' },
       explanation: {
         vi: 'Thể ば (thể điều kiện) nêu điều kiện để vế sau xảy ra. Cách đổi từ thể ます: Nhóm I: đổi âm trước ます từ hàng い sang hàng え rồi thêm ば: {行|い}きます→{行|い}けば, {押|お}します→{押|お}せば. Nhóm II: bỏ ます, thêm れば: {食|た}べます→{食|た}べれば. Nhóm III: します→すれば, {来|き}ます→{来|く}れば (đọc là くれば). Phủ định: ない→なければ. Tính từ い: い→ければ (いい→よければ). Tính từ な và danh từ dùng なら.'
@@ -383,7 +382,6 @@ export const n4Lesson35: Lesson = {
           meaning: { vi: 'Tôi muốn mua máy tính. - Nếu là máy tính thì cửa hàng kia rẻ đấy.' }
         }
       ],
-      highlights: ['なら'],
       title: { vi: 'Nếu là N thì (N なら)' },
       explanation: {
         vi: 'N なら dùng khi tiếp lời về điều đối phương vừa nhắc đến, rồi đưa ra lời khuyên hay thông tin về điều đó.'
@@ -449,7 +447,6 @@ export const n4Lesson35: Lesson = {
           meaning: { vi: 'Tôi nên làm thế nào? - Bạn ấn nút này là được.' }
         }
       ],
-      highlights: ['ば', 'いい', 'です', 'か'],
       title: { vi: 'Nên làm thế nào? (từ nghi vấn + V-ば いいですか)' },
       explanation: {
         vi: 'Hỏi nên làm thế nào bằng từ nghi vấn + thể ば + いいですか. Nghĩa giống ～たら いいですか ở bài 26.'
@@ -520,7 +517,6 @@ export const n4Lesson35: Lesson = {
           meaning: { vi: 'Càng luyện tập thì càng giỏi.' }
         }
       ],
-      highlights: ['ば', 'ほど'],
       title: { vi: 'Càng... càng... (～ば ～ほど)' },
       explanation: {
         vi: 'Lặp lại cùng một từ, lần đầu ở thể ば, lần sau ở thể từ điển + ほど, để nói "càng... càng...". Ví dụ với tính từ い: {安|やす}ければ {安|やす}いほど いいです.'
@@ -534,89 +530,6 @@ export const n4Lesson35: Lesson = {
         {
           ja: 'パソコンは {軽|かる}ければ {軽|かる}いほど {便|べん}{利|り}です。',
           meaning: { vi: 'Máy tính càng nhẹ càng tiện.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson35-proverbs',
-      title: { vi: 'Những câu đi cùng cuộc sống' },
-      titleJa: 'ことわざ',
-      lines: [
-        {
-          ja: '{日|に}{本|ほん}には ことわざが たくさん あります。',
-          meaning: { vi: 'Ở Nhật có rất nhiều tục ngữ.' }
-        },
-        {
-          ja: '「{住|す}めば {都|みやこ}」は、どこに {住|す}んでも {慣|な}れれば その {所|じょ}が {一|いち}{番|ばん} よく なる、という {意|い}{味|み}です。',
-          meaning: {
-            vi: '"Ở đâu lâu cũng thành kinh đô" nghĩa là bất cứ đâu, cứ sống lâu và quen thì nơi đó trở thành nơi tốt nhất.'
-          }
-        },
-        {
-          ja: '{近|きん}{所|じょ}の {人|ひと}と {仲|なか}よく すると、{生|せい}{活|かつ}が {楽|らく}に なります。',
-          meaning: { vi: 'Chơi thân với hàng xóm thì cuộc sống dễ chịu hơn.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Tục ngữ trong bài nghĩa là gì?' },
-          ja: '「{住|す}めば {都|みやこ}」は どんな {意|い}{味|み}ですか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Quen nơi nào thì nơi đó trở nên tốt nhất' },
-              ja: '{慣|な}れれば、その {所|ところ}が {一|いち}{番|ばん} よく なる'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Nên luôn chuyển thành phố mới' },
-              ja: 'いつも {新|あたら}しい {町|まち}へ {引|ひ}っ{越|こ}す'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Thủ đô luôn tốt hơn' },
-              ja: '{都|みやこ}の ほうが いつも いい'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Hàng xóm không quan trọng' },
-              ja: '{近|きん}{所|じょ}の {人|ひと}は {大|たい}{切|せつ}じゃ ない'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Theo bài, điều gì giúp cuộc sống dễ hơn?' },
-          ja: '{生|せい}{活|かつ}が {楽|らく}に なるのは どんな ときですか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Chơi thân với hàng xóm' },
-              ja: '{近|きん}{所|じょ}の {人|ひと}と {仲|なか}よく する'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Mua thiết bị mới' },
-              ja: '{新|あたら}しい {道|どう}{具|ぐ}を {買|か}う'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Bấm nút nhanh' },
-              ja: 'ボタンを {速|はや}く {押|お}す'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Leo núi một mình' },
-              ja: '{一|ひと}{人|り}で {山|やま}に {登|のぼ}る'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

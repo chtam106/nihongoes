@@ -262,7 +262,6 @@ export const n5Lesson19: Lesson = {
           meaning: { vi: 'Hôm qua tôi đã đọc cuốn sách này. (nói thân mật)' }
         }
       ],
-      highlights: ['た'],
       title: { vi: 'Thể た (V-た)' },
       explanation: {
         vi: 'Thể た là cách nói về việc đã qua khi nói thân mật với bạn bè, người nhà. Khi nói lịch sự vẫn dùng ～ました. Thể た còn dùng để tạo các mẫu たことが あります và たり trong bài này.\nCách đổi giống hệt thể て (bài 14), chỉ đổi て thành た, で thành だ: {書|か}いて→{書|か}いた, {飲|の}んで→{飲|の}んだ, {食|た}べて→{食|た}べた, {来|き}て→{来|き}た, して→した.'
@@ -327,7 +326,6 @@ export const n5Lesson19: Lesson = {
           meaning: { vi: 'Bạn đã từng cưỡi ngựa chưa? - Chưa, chưa lần nào.' }
         }
       ],
-      highlights: ['た', 'が', 'あります', 'か'],
       title: { vi: 'Kinh nghiệm đã từng (〜たことがあります)' },
       explanation: {
         vi: 'Thể た + ことが あります nói mình từng có kinh nghiệm làm việc gì, giống "đã từng". Chưa từng thì dùng ことが ありません. Nếu nói rõ việc xảy ra lúc nào (hôm qua, năm ngoái) thì dùng ～ました, không dùng mẫu này. Tiếng Việt có chữ "đã" nhưng cuối câu vẫn là あります, không đổi thành ありました.'
@@ -411,7 +409,6 @@ export const n5Lesson19: Lesson = {
           meaning: { vi: 'Chủ nhật tôi dọn dẹp, giặt giũ...' }
         }
       ],
-      highlights: ['たり', 'します'],
       title: { vi: 'Liệt kê hoạt động (〜たり〜たり)' },
       explanation: {
         vi: 'V-たり、V-たり します kể ra hai, ba việc làm ví dụ, ngoài ra còn việc khác, không theo thứ tự nào. Lấy thể た thêm り cho mọi động từ, kể cả động từ cuối, rồi kết thúc bằng します. Thì nằm ở します: chuyện đã qua thì nói たり しました.\nCòn nối bằng thể て (bài 16) là kể các việc theo thứ tự xảy ra. Không dùng たり cho việc ai cũng làm mỗi ngày như thức dậy, đi ngủ.'
@@ -467,7 +464,6 @@ export const n5Lesson19: Lesson = {
           meaning: { vi: 'Tôi muốn trở thành bác sĩ.' }
         }
       ],
-      highlights: [['く', 'に'], 'なります', 'なりました', 'なりたい'],
       title: { vi: 'Trở nên (〜く/〜に なります)' },
       explanation: {
         vi: 'なります nói sự việc đổi sang trạng thái mới, giống "trở nên, trở thành".\n- Tính từ い: đổi い cuối thành く ({寒|さむ}い → {寒|さむ}く). Riêng いい đổi thành よく.\n- Tính từ な: thêm に ({元|げん}{気|き}に).\n- Danh từ: thêm に ({医|い}{者|しゃ}に).\nThay đổi từ từ thì thêm だんだん. Hỏi thay đổi ra sao thì nói どう なりますか.'
@@ -481,160 +477,6 @@ export const n5Lesson19: Lesson = {
         },
         { ja: '{医|い}{者|しゃ}に なりたいです。', meaning: { vi: 'Tôi muốn trở thành bác sĩ.' } },
         { ja: '25{歳|さい}に なります。', meaning: { vi: 'Tôi sẽ sang tuổi 25.' } }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson19-weekend',
-      title: { vi: 'Hoạt động cuối tuần' },
-      titleJa: '{休|やす}みの {日|ひ}',
-
-      lines: [
-        {
-          ja: '{佐|さ}{藤|とう}さんは {休|やす}みの {日|ひ}、{掃|そう}{除|じ}を したり、{洗|せん}{濯|たく}を したり します。',
-          meaning: { vi: 'Ngày nghỉ, chị Sato dọn dẹp, giặt giũ, v.v.' }
-        },
-        {
-          ja: 'ゴルフを した ことが ありますが、{相|す}{撲|もう}は {一|いち}{度|ど}も {見|み}た ことが ありません。',
-          meaning: { vi: 'Chị ấy đã từng chơi gôn nhưng chưa bao giờ xem vật Sumo.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Ngày nghỉ chị ấy làm gì?' },
-          ja: '{休|やす}みの {日|ひ}、{何|なに}を しますか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Dọn dẹp và giặt giũ' },
-              ja: '{掃|そう}{除|じ}と {洗|せん}{濯|たく}'
-            },
-            { id: 'b', label: { vi: 'Chỉ chơi gôn' }, ja: 'ゴルフだけ' },
-            {
-              id: 'c',
-              label: { vi: 'Chỉ xem Sumo' },
-              ja: '{相|す}{撲|もう}だけ'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Không làm gì' },
-              ja: '{何|なに}も しません'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Chị ấy đã từng xem vật Sumo chưa?' },
-          ja: '{相|す}{撲|もう}を {見|み}た ことが ありますか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Chưa bao giờ' },
-              ja: '{一|いち}{度|ど}も ありません'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Ba lần' },
-              ja: '3{回|かい} あります'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Một lần' },
-              ja: '{一|いち}{度|ど} あります'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Không biết' },
-              ja: 'わかりません'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson19-change',
-      title: { vi: 'Sắp đến mùa xuân' },
-      titleJa: 'もうすぐ {春|はる}です',
-
-      lines: [
-        {
-          ja: 'もうすぐ {春|はる}です。だんだん {暖|あたた}かく なります。',
-          meaning: { vi: 'Sắp đến mùa xuân. Trời ấm dần lên.' }
-        },
-        {
-          ja: 'ミラーさんの {日|に}{本|ほん}{語|ご}も だんだん {上|じょう}{手|ず}に なりましたね。',
-          meaning: { vi: 'Tiếng Nhật của anh Miller cũng giỏi dần lên rồi nhỉ.' }
-        },
-        {
-          ja: 'でも、{毎|まい}{日|にち} {練|れん}{習|しゅう}しなければ なりません。',
-          meaning: { vi: 'Nhưng anh ấy phải luyện tập mỗi ngày.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Mùa nào sắp đến?' },
-          ja: 'もうすぐ {何|なん}の {季|き}{節|せつ}ですか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Mùa xuân' },
-              ja: '{春|はる}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Mùa đông' },
-              ja: '{冬|ふゆ}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Mùa hè' },
-              ja: '{夏|なつ}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Mùa thu' },
-              ja: '{秋|あき}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Thời tiết thay đổi thế nào?' },
-          ja: '{天|てん}{気|き}は どう なりますか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Ấm dần' },
-              ja: 'だんだん {暖|あたた}かく なります'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Lạnh dần' },
-              ja: 'だんだん {寒|さむ}く なります'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Mát dần' },
-              ja: 'だんだん {涼|すず}しく なります'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Không biết' },
-              ja: 'わかりません'
-            }
-          ],
-          correctId: 'a'
-        }
       ]
     }
   ],

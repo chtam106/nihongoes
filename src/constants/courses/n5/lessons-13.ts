@@ -368,7 +368,6 @@ export const n5Lesson13: Lesson = {
           meaning: { vi: 'Bạn có muốn có con không? - Không, tôi không muốn.' }
         }
       ],
-      highlights: ['が', '欲しい'],
       title: { vi: 'Muốn có (欲しい)' },
       explanation: {
         vi: 'Muốn có vật gì thì dùng N が {欲|ほ}しい, còn muốn làm gì thì dùng V-たい (điểm 2). {欲|ほ}しい chia như tính từ い: không muốn có là {欲|ほ}しくないです. Thường dùng cho bản thân hoặc để hỏi người đối diện, không dùng để nói mong muốn của người thứ ba.'
@@ -448,7 +447,6 @@ export const n5Lesson13: Lesson = {
           meaning: { vi: 'Bạn muốn mua gì ở Kobe?' }
         }
       ],
-      highlights: ['たい'],
       title: { vi: 'Muốn làm (〜たい)' },
       explanation: {
         vi: 'Bỏ ます, thêm たい để nói muốn làm gì. Tân ngữ có thể dùng を hoặc が. Chia như tính từ い: {食|た}べたいです (muốn ăn) → {食|た}べたくないです (không muốn ăn). Dùng cho bản thân hoặc hỏi người đối diện.\nKhi mời thì không hỏi 〜たいですか hay {欲|ほ}しいですか, mà nói 〜ませんか (bài 6) hoặc いかがですか (bài 8): コーヒーを {飲|の}みませんか.'
@@ -519,7 +517,6 @@ export const n5Lesson13: Lesson = {
           meaning: { vi: 'Tôi đi cửa hàng bách hóa để mua giày.' }
         }
       ],
-      highlights: ['へ', 'に', '行きます', '来ます', '帰ります'],
       title: { vi: 'Đi để làm gì (〜に)' },
       explanation: {
         vi: 'Đặt mục đích + に trước {行|い}きます/{来|き}ます/{帰|かえ}ります.\n- Động từ: bỏ ます, thêm に ({見|み}ます → {見|み}に).\n- Danh từ: thêm に (スキーに). Với danh từ 〜します ({買|か}い{物|もの}, {食|しょく}{事|じ}, {散|さん}{歩|ぽ}), bỏ します.\nHỏi mục đích: {何|なに}を しに {行|い}きますか (đi để làm gì?).'
@@ -587,7 +584,6 @@ export const n5Lesson13: Lesson = {
           meaning: { vi: 'Bạn có ăn thứ gì đó không? - Không, tôi không muốn ăn gì cả.' }
         }
       ],
-      highlights: ['どこか', '何か'],
       title: { vi: 'Nơi nào đó / thứ gì đó' },
       explanation: {
         vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.\nどこか {行|い}きましたか hỏi "có đi đâu không", trả lời はい hoặc いいえ. Còn どこへ {行|い}きましたか hỏi "đã đi đâu", phải trả lời tên nơi chốn.'
@@ -649,7 +645,6 @@ export const n5Lesson13: Lesson = {
           meaning: { vi: 'Chồng chị đang ở đâu ạ?' }
         }
       ],
-      highlights: ['ご'],
       title: { vi: 'Tiền tố lịch sự (ご～)' },
       explanation: {
         vi: 'Gắn ご trước một số từ để nói lịch sự về người nghe hoặc những gì của họ: ご{注|ちゅう}{文|もん} (món anh/chị gọi), ご{家|か}{族|ぞく} (gia đình anh/chị). Có từ lại dùng お: お{国|くに}, お{仕|し}{事|ごと}. Từ nào đi với ご hay お thì học theo từng từ, và không dùng khi nói về tên, gia đình, công việc của chính mình. Những từ luôn có sẵn お hay ご như お{茶|ちゃ}, お{金|かね}, ごはん thì ai cũng dùng được.'
@@ -674,324 +669,6 @@ export const n5Lesson13: Lesson = {
           }
         ]
       }
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson13-japan',
-      title: { vi: 'Cuối tuần' },
-      titleJa: '{週|しゅう}{末|まつ}',
-      lines: [
-        {
-          ja: '{私|わたし}は {日|に}{本|ほん}へ {美|び}{術|じゅつ}の {勉|べん}{強|きょう}に {来|き}ました。',
-          meaning: { vi: 'Tôi đến Nhật để học mỹ thuật.' }
-        },
-        {
-          ja: '{週|しゅう}{末|まつ}は {美|び}{術|じゅつ}{館|かん}へ {行|い}きたいです。',
-          meaning: { vi: 'Cuối tuần tôi muốn đi bảo tàng mỹ thuật.' }
-        },
-        {
-          ja: '{新|あたら}しい {絵|え}の {本|ほん}も {欲|ほ}しいです。',
-          meaning: { vi: 'Tôi cũng muốn có một quyển sách mới về hội họa.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Người viết đến Nhật để học gì?' },
-          ja: '{何|なん}の {勉|べん}{強|きょう}に {来|き}ましたか。',
-          choices: [
-            { id: 'a', label: { vi: 'Mỹ thuật' }, ja: '{美|び}{術|じゅつ}' },
-            { id: 'b', label: { vi: 'Tiếng Nhật' }, ja: '{日|に}{本|ほん}{語|ご}' },
-            { id: 'c', label: { vi: 'Tiếng Anh' }, ja: '{英|えい}{語|ご}' },
-            {
-              id: 'd',
-              label: { vi: 'Món ăn Nhật' },
-              ja: '{日|に}{本|ほん}{料|りょう}{理|り}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Cuối tuần người viết muốn đi đâu?' },
-          ja: '{週|しゅう}{末|まつ}は どこへ {行|い}きたいですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Bảo tàng mỹ thuật' },
-              ja: '{美|び}{術|じゅつ}{館|かん}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Cửa hàng bách hóa' },
-              ja: 'デパート'
-            },
-            { id: 'c', label: { vi: 'Bể bơi' }, ja: 'プール' },
-            { id: 'd', label: { vi: 'Sông' }, ja: '{川|かわ}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Người viết muốn có gì?' },
-          ja: '{何|なに}が {欲|ほ}しいですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Sách hội họa mới' },
-              ja: '{新|あたら}しい {絵|え}の {本|ほん}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Xe ô tô mới' },
-              ja: '{新|あたら}しい {車|くるま}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Máy tính mới' },
-              ja: '{新|あたら}しい パソコン'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Máy ảnh mới' },
-              ja: '{新|あたら}しい カメラ'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson13-winter',
-      title: { vi: 'Nghỉ đông' },
-      titleJa: '{冬|ふゆ}{休|やす}み',
-      lines: [
-        {
-          ja: '{冬|ふゆ}{休|やす}みに {北|ほっ}{海|かい}{道|どう}へ スキーに {行|い}きました。',
-          meaning: { vi: 'Nghỉ đông tôi đã đi Hokkaido trượt tuyết.' }
-        },
-        {
-          ja: 'とても {楽|たの}しかったです。そして、{食|た}べ{物|もの}も おいしかったです。',
-          meaning: { vi: 'Rất vui, đồ ăn cũng ngon.' }
-        },
-        {
-          ja: '{夏|なつ}{休|やす}みは {沖|おき}{縄|なわ}へ {泳|およ}ぎに {行|い}きたいです。',
-          meaning: { vi: 'Nghỉ hè tôi muốn đi Okinawa để bơi.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Nghỉ đông người viết đã đi đâu?' },
-          ja: '{冬|ふゆ}{休|やす}みに どこへ {行|い}きましたか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Hokkaido' },
-              ja: '{北|ほっ}{海|かい}{道|どう}'
-            },
-            { id: 'b', label: { vi: 'Okinawa' }, ja: '{沖|おき}{縄|なわ}' },
-            { id: 'c', label: { vi: 'Kobe' }, ja: '{神|こう}{戸|べ}' },
-            { id: 'd', label: { vi: 'Kyoto' }, ja: '{京|きょう}{都|と}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Người viết đã đi Hokkaido để làm gì?' },
-          ja: '{北|ほっ}{海|かい}{道|どう}へ {何|なに}を しに {行|い}きましたか。',
-          choices: [
-            { id: 'a', label: { vi: 'Trượt tuyết' }, ja: 'スキー' },
-            { id: 'b', label: { vi: 'Mua sắm' }, ja: '{買|か}い{物|もの}' },
-            { id: 'c', label: { vi: 'Câu cá' }, ja: '{釣|つ}り' },
-            {
-              id: 'd',
-              label: { vi: 'Ngắm hoa anh đào' },
-              ja: 'お{花|はな}{見|み}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Nghỉ hè người viết muốn đi đâu?' },
-          ja: '{夏|なつ}{休|やす}みは どこへ {行|い}きたいですか。',
-          choices: [
-            { id: 'a', label: { vi: 'Okinawa' }, ja: '{沖|おき}{縄|なわ}' },
-            {
-              id: 'b',
-              label: { vi: 'Hokkaido' },
-              ja: '{北|ほっ}{海|かい}{道|どう}'
-            },
-            { id: 'c', label: { vi: 'Tokyo' }, ja: '{東|とう}{京|きょう}' },
-            { id: 'd', label: { vi: 'Osaka' }, ja: '{大|おお}{阪|さか}' }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson13-park',
-      title: { vi: 'Công viên' },
-      titleJa: '{公|こう}{園|えん}',
-      lines: [
-        {
-          ja: '{日|にち}{曜|よう}{日|び}、{家|か}{族|ぞく}と {公|こう}{園|えん}へ {散|さん}{歩|ぽ}に {行|い}きました。',
-          meaning: { vi: 'Chủ nhật tôi đã cùng gia đình đi dạo ở công viên.' }
-        },
-        {
-          ja: '{公|こう}{園|えん}は とても {広|ひろ}かったです。そして、きれいでした。',
-          meaning: { vi: 'Công viên rất rộng và đẹp.' }
-        },
-        {
-          ja: '{子|こ}どもは プールで {遊|あそ}びました。',
-          meaning: { vi: 'Bọn trẻ đã chơi ở bể bơi.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Họ đã đi công viên khi nào?' },
-          ja: 'いつ {公|こう}{園|えん}へ {行|い}きましたか。',
-          choices: [
-            { id: 'a', label: { vi: 'Chủ nhật' }, ja: '{日|にち}{曜|よう}{日|び}' },
-            { id: 'b', label: { vi: 'Thứ hai' }, ja: '{月|げつ}{曜|よう}{日|び}' },
-            { id: 'c', label: { vi: 'Thứ bảy' }, ja: '{土|ど}{曜|よう}{日|び}' },
-            {
-              id: 'd',
-              label: { vi: 'Tết Dương lịch' },
-              ja: 'お{正|しょう}{月|がつ}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Công viên thế nào?' },
-          ja: '{公|こう}{園|えん}は どうでしたか。',
-          choices: [
-            { id: 'a', label: { vi: 'Rộng' }, ja: '{広|ひろ}かったです' },
-            { id: 'b', label: { vi: 'Chật' }, ja: '{狭|せま}かったです' },
-            {
-              id: 'c',
-              label: { vi: 'Không đẹp' },
-              ja: 'きれいじゃ ありませんでした'
-            },
-            { id: 'd', label: { vi: 'Lạnh' }, ja: '{寒|さむ}かったです' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Bọn trẻ chơi ở đâu?' },
-          ja: '{子|こ}どもは どこで {遊|あそ}びましたか。',
-          choices: [
-            { id: 'a', label: { vi: 'Bể bơi' }, ja: 'プール' },
-            { id: 'b', label: { vi: 'Sông' }, ja: '{川|かわ}' },
-            { id: 'c', label: { vi: 'Ở nhà' }, ja: 'うち' },
-            { id: 'd', label: { vi: 'Ở trường' }, ja: '{学|がっ}{校|こう}' }
-          ],
-          correctId: 'a'
-        }
-      ]
-    }
-  ],
-  reference: [
-    {
-      kind: 'vocab',
-      title: { vi: 'Trong khu phố' },
-      includeInQuiz: false,
-      intro: { vi: 'Cơ quan công cộng và cửa hàng thường gặp trong khu phố.' },
-      items: [
-        {
-          word: '{博|はく}{物|ぶつ}{館|かん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'bảo tàng' }
-        },
-        {
-          word: '{美|び}{術|じゅつ}{館|かん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'bảo tàng mỹ thuật' }
-        },
-        {
-          word: '{図|と}{書|しょ}{館|かん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'thư viện' }
-        },
-        {
-          word: '{映|えい}{画|が}{館|かん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'rạp chiếu phim' }
-        },
-        {
-          word: '{公|こう}{園|えん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'công viên' }
-        },
-        {
-          word: '{遊|ゆう}{園|えん}{地|ち}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'công viên giải trí' }
-        },
-        {
-          word: 'お{寺|てら}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'chùa' }
-        },
-        {
-          word: '{神|じん}{社|じゃ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'đền thờ đạo Thần' }
-        },
-        {
-          word: '{大|だい}{学|がく}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'trường đại học' }
-        },
-        {
-          word: '{警|けい}{察|さつ}{署|しょ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'đồn cảnh sát' }
-        },
-        {
-          word: '{交|こう}{番|ばん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'bốt cảnh sát' }
-        },
-        {
-          word: 'コンビニ',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'convenience store - cửa hàng tiện lợi' }
-        },
-        {
-          word: 'スーパー',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'supermarket - siêu thị' }
-        },
-        {
-          word: 'デパート',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'department store - cửa hàng bách hóa' }
-        },
-        {
-          word: '{喫|きっ}{茶|さ}{店|てん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'quán giải khát' }
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Tên riêng trong bài' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: 'つるや',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Nhà hàng Tsuru-ya (giả định)' }
-        }
-      ]
     }
   ]
 };

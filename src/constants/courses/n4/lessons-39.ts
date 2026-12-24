@@ -296,7 +296,6 @@ export const n4Lesson39: Lesson = {
           meaning: { vi: 'Hôm nay trời mưa nên đi taxi thôi. (nói thân mật)' }
         }
       ],
-      highlights: ['から'],
       title: { vi: 'Lý do với から (thể thường)' },
       explanation: {
         vi: 'Gắn から vào mệnh đề lý do, kết quả đứng sau. Trước から, tính từ い giữ nguyên ({高|たか}いから), tính từ な và danh từ thêm だ ({静|しず}かだから, {雨|あめ}だから).'
@@ -350,7 +349,6 @@ export const n4Lesson39: Lesson = {
           meaning: { vi: 'Tôi bị sốt nên hôm nay cho tôi nghỉ được không ạ?' }
         }
       ],
-      highlights: ['ので'],
       title: { vi: 'Lý do với ので (nhẹ nhàng hơn)' },
       explanation: {
         vi: 'ので nêu lý do nhẹ nhàng hơn から, hợp khi xin phép hay giải thích lịch sự. Tính từ な và danh từ thêm な trước ので ({雨|あめ}なので).'
@@ -406,7 +404,6 @@ export const n4Lesson39: Lesson = {
           meaning: { vi: 'Tòa nhà bị đổ vì động đất.' }
         }
       ],
-      highlights: ['て', 'で'],
       title: { vi: 'Mệnh đề cảm xúc và trạng thái' },
       explanation: {
         vi: 'Thể て/で của động từ, tính từ chỉ cảm xúc hay trạng thái nêu nguyên nhân cho vế sau. Vế sau không phải hành động có chủ ý (không dùng lời nhờ, lời mời).'
@@ -458,7 +455,6 @@ export const n4Lesson39: Lesson = {
           meaning: { vi: 'Đang xem phim thì tôi ngủ mất.' }
         }
       ],
-      highlights: ['途中', 'で'],
       title: { vi: 'Trên đường (途中で)' },
       explanation: {
         vi: '{途|と}{中|ちゅう}で: trên đường đi, giữa chừng. Nói rõ việc xảy ra lúc đang đi, chưa tới nơi.'
@@ -468,96 +464,6 @@ export const n4Lesson39: Lesson = {
         {
           ja: 'マラソンの {途|と}{中|ちゅう}で {足|あし}が {痛|いた}く なりました。',
           meaning: { vi: 'Tôi thấy khó chịu khi đang chạy ma-ra-tông giữa chừng.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson39-feelings',
-      title: { vi: 'Ngày có bão' },
-      titleJa: '{台|たい}{風|ふう}の {日|ひ}',
-
-      lines: [
-        {
-          ja: 'きのうは {台|たい}{風|ふう}が {来|き}たので、{学|がっ}{校|こう}が {休|やす}みに なりました。',
-          meaning: { vi: 'Hôm qua có bão nên trường được nghỉ.' }
-        },
-        {
-          ja: '{父|ちち}は {会|かい}{社|しゃ}へ {行|い}く {途|と}{中|ちゅう}で、{強|つよ}い {雨|あめ}に {降|ふ}られました。',
-          meaning: { vi: 'Bố tôi bị mắc mưa to trên đường đi làm.' }
-        },
-        {
-          ja: '{電|でん}{車|しゃ}が {止|と}まって、{会|かい}{社|しゃ}に {行|い}けませんでした。',
-          meaning: { vi: 'Tàu điện ngừng chạy nên bố không đến công ty được.' }
-        },
-        {
-          ja: 'ニュースを {見|み}て、{海|かい}{岸|がん}の {町|まち}が {心|しん}{配|ぱい}に なりました。',
-          meaning: { vi: 'Xem tin tức, tôi lo cho các thị trấn ven biển.' }
-        },
-        {
-          ja: 'でも、{大|おお}きな {被|ひ}{害|がい}は なかったので、{安|あん}{心|しん}しました。',
-          meaning: { vi: 'Nhưng không có thiệt hại lớn nên tôi yên tâm.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Tại sao bố không đến công ty được?' },
-          ja: 'どうして {父|ちち}は {会|かい}{社|しゃ}に {行|い}けませんでしたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Vì tàu điện ngừng chạy' },
-              ja: '{電|でん}{車|しゃ}が {止|と}まったから'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Vì bị sốt' },
-              ja: '{熱|ねつ}が あったから'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Vì ngủ quên' },
-              ja: '{寝|ね}{坊|ぼう}したから'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Vì bị lạc đường' },
-              ja: '{道|みち}に {迷|まよ}ったから'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Cuối cùng người viết cảm thấy thế nào?' },
-          ja: '{最|さい}{後|ご}に どんな {気|き}{持|も}ちに なりましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Yên tâm' },
-              ja: '{安|あん}{心|しん}した'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Buồn' },
-              ja: '{悲|かな}しく なった'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Tức giận' },
-              ja: '{怒|おこ}った'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Thất vọng' },
-              ja: 'がっかりした'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

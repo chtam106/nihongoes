@@ -289,7 +289,6 @@ export const n5Lesson20: Lesson = {
           meaning: { vi: 'Cuốn sách đó hay không? - Không, không hay lắm. (nói thân mật)' }
         }
       ],
-      highlights: ['plain'],
       title: { vi: 'Nói thân mật bằng thể thường' },
 
       formTables: [
@@ -499,7 +498,6 @@ export const n5Lesson20: Lesson = {
           meaning: { vi: 'Ở đó có kéo không? (nói thân mật)' }
         }
       ],
-      highlights: ['omit'],
       title: { vi: 'Lược trợ từ' },
       explanation: {
         vi: 'Khi nói thân mật, các trợ từ は、が、を、へ thường được bỏ nếu nghĩa vẫn rõ. Các trợ từ で、に、から、まで、と thì giữ lại, vì bỏ đi câu sẽ không rõ nghĩa. Trong các câu ví dụ, trợ từ bị gạch đỏ là trợ từ được bỏ, trợ từ màu xanh lá là trợ từ phải giữ.'
@@ -563,7 +561,6 @@ export const n5Lesson20: Lesson = {
           meaning: { vi: 'Chủ nhật nhưng tôi vẫn có việc phải làm. (nói thân mật)' }
         }
       ],
-      highlights: ['けど'],
       title: { vi: 'Nhưng, khi nói thân mật (けど)' },
       explanation: {
         vi: 'けど nối hai ý trái nhau, giống が trong ～ですが khi nói lịch sự (bài 8). Đặt sau thể thường.\n- Động từ, tính từ い: thêm けど ({高|たか}いけど).\n- Tính từ な, danh từ: giữ だ ({便|べん}{利|り}だけど, {日|にち}{曜|よう}{日|び}だけど).'
@@ -628,8 +625,7 @@ export const n5Lesson20: Lesson = {
             dialogueGroup: 'now',
             speaker: { name: 'ケン', gender: 'male' }
           }
-        ],
-        highlights: ['てる', 'てない']
+        ]
       },
       clozes: [
         {
@@ -654,7 +650,6 @@ export const n5Lesson20: Lesson = {
           meaning: { vi: 'Đang làm gì đó? - Đang xem tivi. (nói thân mật)' }
         }
       ],
-      highlights: ['てる', 'てない'],
       title: { vi: 'Lược い trong V-ている' },
       explanation: {
         vi: 'V-ている là thể thường của V-て います. Khi nói thân mật, い thường được lược: {持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない, {持|も}っていた → {持|も}ってた.'
@@ -665,109 +660,6 @@ export const n5Lesson20: Lesson = {
         {
           ja: 'ミラーさんは {東|とう}{京|きょう}に {住|す}んでる。',
           meaning: { vi: 'Anh Miller sống ở Tokyo.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson20-casual',
-      title: { vi: 'Nhật ký của Miller' },
-      titleJa: 'ミラーくんの {日|にっ}{記|き}',
-      lines: [
-        {
-          ja: 'きのう {田|た}{中|なか}くんと ラーメンを {食|た}べた。',
-          meaning: { vi: 'Hôm qua tôi đã ăn mì ramen với Tanaka.' }
-        },
-        {
-          ja: 'ちょっと {辛|から}かったけど、おいしかった。',
-          meaning: { vi: 'Hơi cay nhưng ngon.' }
-        },
-        {
-          ja: '{田|た}{中|なか}くんは {来|らい}{月|げつ} アメリカへ {行|い}く。',
-          meaning: { vi: 'Tháng sau Tanaka đi Mỹ.' }
-        },
-        {
-          ja: '{今|いま} アメリカの {物|ぶっ}{価|か}は {高|たか}い。お{金|かね}が たくさん {要|い}る。',
-          meaning: { vi: 'Bây giờ giá cả ở Mỹ cao. Cần nhiều tiền.' }
-        },
-        {
-          ja: '{僕|ぼく}は {仕|し}{事|ごと}が {忙|いそが}しいから、どこも {行|い}かない。',
-          meaning: { vi: 'Tôi bận việc nên không đi đâu cả.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Mì ramen thế nào?' },
-          ja: 'ラーメンは どうでしたか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Hơi ngọt nhưng ngon' },
-              ja: 'ちょっと {甘|あま}かったけど、おいしかった'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Hơi cay nhưng ngon' },
-              ja: 'ちょっと {辛|から}かったけど、おいしかった'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Không cay' },
-              ja: '{辛|から}くなかった'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Không ngon' },
-              ja: 'おいしくなかった'
-            }
-          ],
-          correctId: 'b'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Ai đi Mỹ?' },
-          ja: 'だれが アメリカへ {行|い}きますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Tanaka' }, ja: '{田|た}{中|なか}くん' },
-            { id: 'b', label: { vi: 'Miller' }, ja: 'ミラーくん' },
-            {
-              id: 'c',
-              label: { vi: 'Tanaka và Miller' },
-              ja: '{田|た}{中|なか}くんと ミラーくん'
-            },
-            { id: 'd', label: { vi: 'Không ai cả' }, ja: 'だれも {行|い}きません' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Vì sao Miller không đi đâu?' },
-          ja: 'ミラーくんは どうして どこも {行|い}きませんか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Vì không có tiền' },
-              ja: 'お{金|かね}が ないから'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Vì không có visa' },
-              ja: 'ビザが ないから'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Vì bận việc' },
-              ja: '{仕|し}{事|ごと}が {忙|いそが}しいから'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Vì bị ốm' },
-              ja: '{病|びょう}{気|き}だから'
-            }
-          ],
-          correctId: 'c'
         }
       ]
     }

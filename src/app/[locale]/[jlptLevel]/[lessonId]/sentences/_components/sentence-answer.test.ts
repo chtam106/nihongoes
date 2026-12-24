@@ -43,6 +43,116 @@ describe('isSentenceCorrect', () => {
     );
   });
 
+  it.each([
+    ['りんごを1つください', 'りんごを一つください。', [{ base: '一', reading: 'ひと' }]],
+    ['りんごを一つください', 'りんごを1つください。', [{ base: '1', reading: 'ひと' }]],
+    [
+      '弟が1人だけいます',
+      '弟が一人だけいます。',
+      [
+        { base: '一', reading: 'ひと' },
+        { base: '人', reading: 'り' }
+      ]
+    ],
+    ['弟が一人います', '弟が1人います。', [{ base: '1人', reading: 'ひとり' }]],
+    ['三人です', '3人です。', []],
+    ['二台あります', '2台あります。', [{ base: '2', reading: 'に' }]],
+    ['千二百円です', '1,200円です。', [{ base: '1,200', reading: 'せんにひゃく' }]],
+    ['三十分です', '30分です。', [{ base: '30分', reading: 'さんじゅっぷん' }]]
+  ])('accepts a number in digits or in kanji: %s', (input, answer, segments) => {
+    expect(isSentenceCorrect(input, answer, segments)).toBe(true);
+  });
+
+  it.each(['1か月', '1ヶ月', '1ヵ月', '1カ月', '一ヶ月', 'いっかげつ'])(
+    'accepts %s for 1か月',
+    (input) => {
+      const month = [
+        { base: '1', reading: 'いっ' },
+        { base: '月', reading: 'げつ' }
+      ];
+
+      expect(isSentenceCorrect(`${input}です`, '1か月です。', month)).toBe(true);
+    }
+  );
+
+  it('accepts 1年1組 and 2次会, but not 10分 for 十分', () => {
+    const group = [
+      { base: '一', reading: 'いち' },
+      { base: '年', reading: 'ねん' },
+      { base: '一', reading: 'いち' },
+      { base: '組', reading: 'くみ' }
+    ];
+    const party = [
+      { base: '二', reading: 'に' },
+      { base: '次', reading: 'じ' },
+      { base: '会', reading: 'かい' }
+    ];
+    const enough = [
+      { base: '十', reading: 'じゅう' },
+      { base: '分', reading: 'ぶん' }
+    ];
+
+    expect(isSentenceCorrect('1年1組です', '一年一組です。', group)).toBe(true);
+    expect(isSentenceCorrect('2次会です', '二次会です。', party)).toBe(true);
+    expect(isSentenceCorrect('十分です', '十分です。', enough)).toBe(true);
+    expect(isSentenceCorrect('10分です', '十分です。', enough)).toBe(false);
+  });
+
+  it('accepts 一番 for いちばん, and で for の中で beside it', () => {
+    const answer = '1年の中でいつがいちばん暑いですか？';
+    const segments = [
+      { base: '1', reading: 'いち' },
+      { base: '年', reading: 'ねん' },
+      { base: '中', reading: 'なか' },
+      { base: '暑', reading: 'あつ' }
+    ];
+
+    for (const input of [
+      '1年の中でいつが一番暑いですか',
+      '一年でいつがいちばんあついですか',
+      '1年のなかでいつが一番暑いですか'
+    ]) {
+      expect(isSentenceCorrect(input, answer, segments)).toBe(true);
+    }
+
+    expect(isSentenceCorrect('1年にいつが一番暑いですか', answer, segments)).toBe(false);
+    expect(
+      isSentenceCorrect('箱であります', '箱の中であります。', [{ base: '中', reading: 'なか' }])
+    ).toBe(false);
+  });
+
+  it('accepts 昨日 for きのう and では for じゃ', () => {
+    const answer = 'きのうは静かじゃありませんでした。';
+
+    expect(isSentenceCorrect('昨日は静かじゃありませんでした', answer)).toBe(true);
+    expect(isSentenceCorrect('昨日は静かではありませんでした', answer)).toBe(true);
+    expect(isSentenceCorrect('学生じゃありません', '学生ではありません。')).toBe(true);
+    expect(isSentenceCorrect('昨日は静かでした', answer)).toBe(false);
+    expect(isSentenceCorrect('学生ではなかった', '学生じゃなかった。')).toBe(true);
+    expect(
+      isSentenceCorrect(
+        '町じゃなかなか見ることができません',
+        '町ではなかなか見ることができません。'
+      )
+    ).toBe(false);
+    expect(isSentenceCorrect('日本じゃ何を食べますか', '日本では何を食べますか？')).toBe(false);
+  });
+
+  it('accepts 誰 for だれ', () => {
+    expect(isSentenceCorrect('あの人は誰ですか', 'あの人はだれですか？')).toBe(true);
+    expect(isSentenceCorrect('あの人は何ですか', 'あの人はだれですか？')).toBe(false);
+  });
+
+  it('rejects another number, and digits in a word that counts nothing', () => {
+    expect(isSentenceCorrect('四人です', '3人です。')).toBe(false);
+    expect(
+      isSentenceCorrect('2つください', '一つください。', [{ base: '一', reading: 'ひと' }])
+    ).toBe(false);
+    expect(
+      isSentenceCorrect('1生忘れません', '一生忘れません。', [{ base: '一', reading: 'いっ' }])
+    ).toBe(false);
+  });
+
   it('accepts 私は written or left out in a sentence about the speaker', () => {
     expect(isSentenceCorrect('学生です。', jp, ruby)).toBe(true);
     expect(isSentenceCorrect('がくせいです', jp, ruby)).toBe(true);
@@ -83,6 +193,12 @@ describe('isSentenceCorrect', () => {
       isSentenceCorrect('私はこれは本です', 'これは本です。', [], 'Tôi nghĩ đây là sách.')
     ).toBe(false);
     expect(isSentenceCorrect('私は休みます', '休みます。', [], 'Hôm nay mẹ tôi nghỉ.')).toBe(false);
+  });
+
+  it('ignores upper and lower case in Latin words', () => {
+    const answer = '「hand」は日本語で何ですか？';
+    expect(isSentenceCorrect('「Hand」は日本語で何ですか', answer)).toBe(true);
+    expect(isSentenceCorrect('「foot」は日本語で何ですか', answer)).toBe(false);
   });
 
   it('rejects a different sentence or an empty one', () => {

@@ -15,13 +15,13 @@ const courseSeoByLevel: Record<CourseLevel, CourseSeo> = {
   n5: {
     seoTitle: { vi: 'Khóa học JLPT N5 - Từ vựng & Ngữ pháp' },
     seoDescription: {
-      vi: 'Khóa học JLPT N5 miễn phí, có lộ trình. Mỗi bài dạy từ vựng và ngữ pháp tiếng Nhật cốt lõi kèm câu ví dụ và bài đọc hiểu.'
+      vi: 'Khóa học JLPT N5 miễn phí, có lộ trình. Mỗi bài dạy từ vựng và ngữ pháp tiếng Nhật cốt lõi kèm câu ví dụ và luyện viết câu.'
     }
   },
   n4: {
     seoTitle: { vi: 'Khóa học JLPT N4 - Từ vựng & Ngữ pháp' },
     seoDescription: {
-      vi: 'Khóa học JLPT N4 theo Minna Sơ cấp II. Bài 26-50 với từ vựng, ngữ pháp và bài đọc hiểu.'
+      vi: 'Khóa học JLPT N4 theo Minna Sơ cấp II. Bài 26-50 với từ vựng, ngữ pháp và luyện viết câu.'
     }
   }
 };

@@ -25,8 +25,7 @@ function ContinueLessonRow({ entry }: ContinueLessonRowProps) {
   return (
     <LinkRow
       icon={<PlayCircleOutlineOutlined />}
-      title={t('course.continueTitle', { course: entry.course[locale] })}
-      subtitle={`${t('course.lessonLabel', { number: entry.number })}: ${entry.title[locale]}`}
+      title={`${t('course.continueTitle', { course: entry.course[locale] })} - ${t('course.lessonLabel', { number: entry.number })}`}
       to={entry.path}
       highlight
     />

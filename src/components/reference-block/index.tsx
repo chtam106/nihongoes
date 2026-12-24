@@ -1,7 +1,11 @@
 'use client';
 
 import { Box, Paper, Stack, Typography } from '@mui/material';
-import type { ReferenceBlock, ReferenceTableJpCell } from '@/constants/courses/index.ts';
+import type {
+  ReferenceBlock,
+  ReferenceTableJpCell,
+  ReferenceVocabGroup
+} from '@/constants/courses/index.ts';
 import { Heading } from '@/components/heading';
 import { HintText } from '@/components/hint-text';
 import { WordKanjiGlossList } from '@/components/kanji-gloss';
@@ -75,17 +79,88 @@ function ReferenceTableLanguages({ cells, locale }: ReferenceTableLanguagesProps
   );
 }
 
-type ReferenceBlockViewProps = {
-  block: ReferenceBlock;
+type ReferenceCompareTableProps = {
+  compare: NonNullable<ReferenceVocabGroup['compare']>;
   locale: Locale;
 };
 
-export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
+/** Vocabulary side by side, e.g. my family next to someone else's. */
+function ReferenceCompareTable({ compare, locale }: ReferenceCompareTableProps) {
+  return (
+    <Box
+      component="table"
+      sx={{
+        width: '100%',
+        borderCollapse: 'collapse',
+        tableLayout: 'fixed',
+        '& th, & td': {
+          textAlign: 'left',
+          verticalAlign: 'middle',
+          py: 1,
+          px: { xs: 0.75, md: 1.5 },
+          overflowWrap: 'break-word',
+          border: 1,
+          borderColor: 'divider'
+        },
+        '& tr > th:first-of-type': { width: '28%' }
+      }}
+    >
+      <thead>
+        <tr>
+          {compare.columns.map((column, index) => (
+            <th key={index} scope="col">
+              <Typography variant="body1" component="span" sx={{ fontWeight: 600 }}>
+                {column[locale]}
+              </Typography>
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {compare.rows.map((row, rowIndex) => (
+          <tr key={rowIndex}>
+            <th scope="row">
+              <Typography variant="body1" component="span">
+                {row.label[locale]}
+              </Typography>
+            </th>
+            {compare.columns.slice(1).map((_, index) => {
+              const item = row.words[index];
+              const headword = item && vocabHeadwordParts(item);
+
+              return (
+                <td key={index}>
+                  {headword && (
+                    <SpeakableTableText text={item.speech ?? headword.kana}>
+                      <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
+                    </SpeakableTableText>
+                  )}
+                  {!headword && '-'}
+                </td>
+              );
+            })}
+          </tr>
+        ))}
+      </tbody>
+    </Box>
+  );
+}
+
+type ReferenceBlockViewProps = {
+  block: ReferenceBlock;
+  locale: Locale;
+  /** The only topic of its section: the section heading is enough. */
+  hideTitle?: boolean;
+};
+
+export function ReferenceBlockView({ block, locale, hideTitle = false }: ReferenceBlockViewProps) {
   return (
     <Box>
-      <Heading scale="subsection" component="h3" sx={{ mb: 1.5 }}>
-        {block.title[locale]}
-      </Heading>
+      {!hideTitle && (
+        <Heading scale="subsection" component="h3" sx={{ mb: 1.5 }}>
+          {block.title[locale]}
+        </Heading>
+      )}
 
       {block.kind === 'vocab' && (
         <Stack spacing={1.5}>
@@ -94,31 +169,34 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
               {renderRubyText(block.intro[locale], { keepSpaces: true })}
             </Typography>
           )}
-          <Box
-            sx={{
-              display: 'grid',
-              gridTemplateColumns: { xs: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' },
-              gap: 1.5
-            }}
-          >
-            {block.items.map((item, index) => {
-              const headword = vocabHeadwordParts(item);
+          {block.compare && <ReferenceCompareTable compare={block.compare} locale={locale} />}
+          {!block.compare && (
+            <Box
+              sx={{
+                display: 'grid',
+                gridTemplateColumns: { xs: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' },
+                gap: 1.5
+              }}
+            >
+              {block.items.map((item, index) => {
+                const headword = vocabHeadwordParts(item);
 
-              return (
-                <SpeakableSurface
-                  key={`ref-vocab-${index}-${headword.kana}`}
-                  text={item.speech ?? headword.kana}
-                  sx={{ p: 1.5, display: 'flex', flexDirection: 'column' }}
-                >
-                  <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
-                  <Typography variant="body2" sx={{ mt: 0.5 }}>
-                    {item.meaning[locale]}
-                  </Typography>
-                  <WordKanjiGlossList word={headword.kanji} />
-                </SpeakableSurface>
-              );
-            })}
-          </Box>
+                return (
+                  <SpeakableSurface
+                    key={`ref-vocab-${index}-${headword.kana}`}
+                    text={item.speech ?? headword.kana}
+                    sx={{ p: 1.5, display: 'flex', flexDirection: 'column' }}
+                  >
+                    <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
+                    <Typography variant="body2" sx={{ mt: 0.5 }}>
+                      {item.meaning[locale]}
+                    </Typography>
+                    <WordKanjiGlossList word={headword.kanji} />
+                  </SpeakableSurface>
+                );
+              })}
+            </Box>
+          )}
           {block.notes?.map((note, index) => (
             <HintText key={index}>{note[locale]}</HintText>
           ))}

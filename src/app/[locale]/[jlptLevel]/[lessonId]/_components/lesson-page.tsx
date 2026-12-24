@@ -8,7 +8,6 @@ import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import { LocaleLink as RouterLink } from '@/components/locale-link';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
-import BorderColorOutlinedIcon from '@mui/icons-material/BorderColorOutlined';
 import ChatOutlinedIcon from '@mui/icons-material/ChatOutlined';
 import CreateOutlinedIcon from '@mui/icons-material/CreateOutlined';
 import FitnessCenterOutlinedIcon from '@mui/icons-material/FitnessCenterOutlined';
@@ -25,14 +24,12 @@ import {
   getCourse,
   getLesson,
   lessonGrammarPath,
-  lessonHasKanji,
   lessonHasReading,
   grammarPointAnchor,
   lessonPath,
   lessonReadingPath,
   lessonSentencesPath,
   lessonVocabularyPath,
-  lessonWritingPath,
   type CourseLevel,
   type Lesson,
   type ConversationScene,
@@ -304,6 +301,7 @@ function ReferenceSection({ lesson }: ReferenceSectionProps) {
             key={`${block.kind}-${block.title.vi}-${index}`}
             block={block}
             locale={locale}
+            hideTitle={lesson.reference?.length === 1}
           />
         ))}
       </Stack>
@@ -348,7 +346,6 @@ type PracticePanelProps = {
 function PracticePanel({ level, lesson }: PracticePanelProps) {
   const { t } = useTranslation();
   const hasReading = lessonHasReading(lesson);
-  const hasKanji = lessonHasKanji(lesson);
   const hasGrammar = lesson.grammar.length > 0;
 
   const actions = [
@@ -381,16 +378,6 @@ function PracticePanel({ level, lesson }: PracticePanelProps) {
             to: lessonReadingPath(level, lesson.id),
             icon: <ImportContactsOutlinedIcon />,
             label: t('course.startReading')
-          }
-        ]
-      : []),
-    ...(hasKanji
-      ? [
-          {
-            key: 'writing',
-            to: lessonWritingPath(level, lesson.id),
-            icon: <BorderColorOutlinedIcon />,
-            label: t('course.startWriting')
           }
         ]
       : [])

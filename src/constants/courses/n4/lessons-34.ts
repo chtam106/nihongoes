@@ -401,7 +401,6 @@ export const n4Lesson34: Lesson = {
           meaning: { vi: 'Tôi đã lắp đồ nội thất theo đúng sách hướng dẫn.' }
         }
       ],
-      highlights: ['とおり', 'に'],
       title: { vi: 'Làm theo đúng (〜とおりに)' },
       explanation: {
         vi: 'V-た / N の + とおりに: làm đúng như điều đã thấy, đã nghe, hoặc đúng như N chỉ dẫn. とおり là danh từ, có thể kết hợp với この/その/あの.'
@@ -460,7 +459,6 @@ export const n4Lesson34: Lesson = {
           meaning: { vi: 'Xì dầu thì cho vào sau khi đã cho đường nhé.' }
         }
       ],
-      highlights: ['あと', 'で'],
       title: { vi: 'Sau khi (〜あとで)' },
       explanation: {
         vi: 'A あとで、B: A xảy ra trước, B sau. Ngược với まえに. Động từ ở vế A luôn ở thể た ({食|た}べた あとで), danh từ thì thêm の ({仕|し}{事|ごと}の あとで), bất kể thì ở cuối câu. 〜てから nói phải xong A rồi mới bắt đầu B. Còn あとで chỉ nói thứ tự trước sau, và B có thể xảy ra lâu sau A.'
@@ -516,7 +514,6 @@ export const n4Lesson34: Lesson = {
           meaning: { vi: 'Tôi thắt dây an toàn rồi lái xe.' }
         }
       ],
-      highlights: ['て'],
       title: { vi: 'Hành động kèm theo (V-て + V)' },
       explanation: {
         vi: 'V1-て V2 cho biết V2 được thực hiện kèm hành động hoặc trạng thái V1. Chủ thể của cả hai động từ giống nhau.'
@@ -564,7 +561,6 @@ export const n4Lesson34: Lesson = {
           meaning: { vi: 'Dạo này tôi không đi thang máy mà đi cầu thang bộ.' }
         }
       ],
-      highlights: ['ない', 'で'],
       title: { vi: 'Không làm mà (V-ないで + V)' },
       explanation: {
         vi: 'V-ないで V2 nghĩa là làm V2 mà không làm V1, hoặc chọn V2 thay V1 khi không thể làm đồng thời.'
@@ -585,99 +581,6 @@ export const n4Lesson34: Lesson = {
         {
           ja: '{最|さい}{近|きん} エレベーターに {乗|の}らないで、{階|かい}{段|だん}を {使|つか}って います。',
           meaning: { vi: 'Gần đây tôi không đi thang máy mà đi cầu thang bộ.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson34-oyakodon',
-      title: { vi: 'Nấu oyakodon' },
-      titleJa: '{親|おや}{子|こ}どんぶりの {作|つく}り{方|かた}',
-
-      lines: [
-        {
-          ja: '{今日|きょう}は {親|おや}{子|こ}どんぶりを {作|つく}ります。{材|ざい}{料|りょう}は {鶏|とり}{肉|にく} 200グラム、{玉|たま}ねぎ 1{個|こ}、{卵|たまご} 3{個|こ}です。',
-          meaning: {
-            vi: 'Hôm nay tôi nấu oyakodon. Nguyên liệu gồm 200 gam thịt gà, 1 củ hành tây và 3 quả trứng.'
-          }
-        },
-        {
-          ja: '{鶏|とり}{肉|にく}と {玉|たま}ねぎを {適|てき}{当|とう}な {大|おお}きさに {切|き}って、なべに {入|い}れます。',
-          meaning: { vi: 'Thái gà và hành tây vừa miệng, cho vào nồi.' }
-        },
-        {
-          ja: '{調|ちょう}{味|み}{料|りょう}を {入|い}れて {火|ひ}に かけ、{煮|に}えたら {卵|たまご}を {入|い}れて ください。',
-          meaning: { vi: 'Cho gia vị, bắc lên bếp, khi chín thì cho trứng vào.' }
-        },
-        {
-          ja: 'ご{飯|はん}の {上|うえ}に {載|の}せて、どんぶりで {食|た}べます。',
-          meaning: { vi: 'Để lên cơm và ăn bằng bát tô lớn.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Công thức dùng bao nhiêu gam thịt gà?' },
-          ja: '{鶏|とり}{肉|にく}は {何|なん}グラムですか。',
-
-          choices: [
-            { id: 'a', label: { vi: '200 gam' }, ja: '200グラム' },
-            { id: 'b', label: { vi: '100 gam' }, ja: '100グラム' },
-            { id: 'c', label: { vi: '300 gam' }, ja: '300グラム' },
-            { id: 'd', label: { vi: '400 gam' }, ja: '400グラム' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Khi nào cho trứng vào?' },
-          ja: '{卵|たまご}は いつ {入|い}れますか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Sau khi chín' },
-              ja: '{煮|に}えたら'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Trước khi nấu' },
-              ja: '{火|ひ}に かける {前|まえ}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Trước khi cho gia vị' },
-              ja: '{調|ちょう}{味|み}{料|りょう}の {前|まえ}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Sau khi để lên cơm' },
-              ja: 'ご{飯|はん}に {載|の}せた あと'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Ăn bằng loại bát nào?' },
-          ja: '{何|なに}で {食|た}べますか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Bát tô lớn (donburi)' },
-              ja: 'どんぶり'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Chén trà' },
-              ja: '{茶|ちゃ}{碗|わん}'
-            },
-            { id: 'c', label: { vi: 'Cốc nhỏ' }, ja: 'コップ' },
-            { id: 'd', label: { vi: 'Chảo rán' }, ja: 'フライパン' }
-          ],
-          correctId: 'a'
         }
       ]
     }

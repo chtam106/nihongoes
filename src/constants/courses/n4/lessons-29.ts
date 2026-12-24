@@ -395,7 +395,6 @@ export const n4Lesson29: Lesson = {
           meaning: { vi: 'Cửa phòng họp đang đóng.' }
         }
       ],
-      highlights: ['て', 'い', 'ます'],
       title: { vi: 'Trạng thái kết quả (V-ています)' },
       explanation: {
         vi: 'Với nội động từ chỉ sự thay đổi, V-ています tả trạng thái hiện tại. Dùng が khi tả điều đang thấy trước mắt, dùng は khi sự vật đã là chủ đề. Các động từ hay dùng như vậy: {開|あ}きます, {閉|し}まります, つきます, {消|き}えます, {壊|こわ}れます, {割|わ}れます.'
@@ -450,7 +449,6 @@ export const n4Lesson29: Lesson = {
           meaning: { vi: 'Tôi sẽ viết xong báo cáo trước bữa trưa.' }
         }
       ],
-      highlights: ['て', 'しまい'],
       title: { vi: 'Hoàn thành hoặc tiếc nuối (V-てしまいました)' },
       explanation: {
         vi: 'V-てしまいました nghĩa là đã làm xong hẳn. Cũng diễn tả tiếc nuối hoặc việc xảy ra ngoài ý muốn. V-てしまいます nghĩa là sẽ làm xong hẳn trước một thời điểm ({昼|ひる}ごはんまでに {書|か}いて しまいます).'
@@ -507,7 +505,6 @@ export const n4Lesson29: Lesson = {
           meaning: { vi: 'Tối nay tôi về nhà sớm.' }
         }
       ],
-      highlights: ['に'],
       title: { vi: 'Đích đến với に' },
       explanation: {
         vi: 'Với {行|い}きます, {来|き}ます, {帰|かえ}ります, có thể dùng に thay cho へ để chỉ nơi đến.'
@@ -561,7 +558,6 @@ export const n4Lesson29: Lesson = {
           meaning: { vi: 'Trước ga mới mở một tiệm bánh mì đấy. - Tiệm đó tôi đến rồi.' }
         }
       ],
-      highlights: ['それ', 'その', 'そう'],
       title: { vi: 'Tham chiếu lại (それ/その/そう)' },
       explanation: {
         vi: 'Trong hội thoại, それ chỉ điều vừa nói, その + danh từ chỉ thứ vừa nhắc tới, còn そう dùng để nhận lời làm theo gợi ý. Trong văn viết, その chỉ điều đã nói ở câu trước.'
@@ -638,7 +634,6 @@ export const n4Lesson29: Lesson = {
           meaning: { vi: 'Anh Miller đâu rồi? - À, thấy anh ấy ở đằng kia rồi.' }
         }
       ],
-      highlights: ['あり', 'ました'],
       title: { vi: 'Tìm thấy (ありました)' },
       explanation: {
         vi: 'ありました dùng khi vừa tìm thấy thứ đang tìm ([かばんが] ありましたよ). Câu này nói người nói vừa tìm thấy, không phải "đã có" trong quá khứ.'
@@ -680,7 +675,6 @@ export const n4Lesson29: Lesson = {
           meaning: { vi: 'Kỳ nghỉ bạn có đi đâu không? - Không, tôi không đi đâu cả.' }
         }
       ],
-      highlights: ['どこ', 'か'],
       title: { vi: 'Ở đâu đó (どこかで/に)' },
       explanation: { vi: 'Sau どこか và なにか có thể lược を, へ nhưng phải giữ で, に.' },
       examples: [
@@ -691,92 +685,6 @@ export const n4Lesson29: Lesson = {
         {
           ja: 'どこかに {電|でん}{話|わ}が ありますか。',
           meaning: { vi: 'Có chỗ nào có điện thoại không?' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson29-earthquake',
-      title: { vi: 'Sau cơn động đất' },
-      titleJa: '{地|じ}{震|しん}の あと',
-
-      lines: [
-        {
-          ja: '{大|おお}きな {地|じ}{震|しん}が ありました。',
-          meaning: { vi: 'Có trận động đất lớn.' }
-        },
-        {
-          ja: '{壁|かべ}の {時|と}{計|けい}の {針|はり}が {止|と}まっていました。',
-          meaning: { vi: 'Kim đồng hồ trên tường dừng lại.' }
-        },
-        {
-          ja: '{駅|えき}{前|まえ}の {建|たて}{物|もの}が {倒|たお}れ、{西|にし}の {方|ほう}から {黒|くろ}い {煙|けむり}が {上|あ}がっていました。',
-          meaning: { vi: 'Nhà trước ga đổ, khói đen bốc lên từ phía tây.' }
-        },
-        {
-          ja: 'レポーターは カメラを {指|さ}して {説|せつ}{明|めい}しました。',
-          meaning: { vi: 'Phóng viên chỉ vào máy quay và giải thích.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Đồng hồ thế nào?' },
-          ja: '{時|と}{計|けい}は どう なりましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Dừng lại' },
-              ja: '{止|と}まりました'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Rơi khỏi tường' },
-              ja: '{壁|かべ}から {落|お}ちました'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Bị cháy' },
-              ja: '{燃|も}えて いました'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Vỡ tan' },
-              ja: '{壊|こわ}れました'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Phía tây có gì bốc lên?' },
-          ja: '{西|にし}の {方|ほう}から {何|なに}が {上|あ}がっていましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Khói đen' },
-              ja: '{黒|くろ}い {煙|けむり}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Mây trắng' },
-              ja: '{白|しろ}い {雲|くも}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Mưa' },
-              ja: '{雨|あめ}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Tuyết' },
-              ja: '{雪|ゆき}'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

@@ -104,7 +104,7 @@ screen"; a future improvement is to make the boundary rely on
 | `/listening/:level/:id`                          | `.../listening/[level]/[id]/_components/listening-exercise-page.tsx` |
 | `/:level/:lessonId`                              | `.../[jlptLevel]/[lessonId]/_components/lesson-page.tsx`             |
 | `/:level/:lessonId/vocabulary`                   | `.../[lessonId]/vocabulary/_components/exercise-page.tsx`            |
-| `/:level/:lessonId/{grammar,reading,writing}`    | `.../[lessonId]/<kind>/_components/<kind>-page.tsx`                  |
+| `/:level/:lessonId/{grammar,reading}`            | `.../[lessonId]/<kind>/_components/<kind>-page.tsx`                  |
 | `/:level/:lessonId/sentences`                    | `.../[lessonId]/sentences/_components/sentence-writing-page.tsx`     |
 | `/kanji/:track`                                  | `src/app/[locale]/kanji/[track]/_components/kanji-track.tsx`         |
 | `/kanji/:track/:lessonId(/quiz/writing)`         | `.../[lessonId](/quiz/writing)/_components/kanji-*.tsx`              |

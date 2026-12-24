@@ -301,7 +301,6 @@ export const n4Lesson36: Lesson = {
           meaning: { vi: 'Hãy nói to để người ngồi sau cũng nghe thấy.' }
         }
       ],
-      highlights: ['ように'],
       title: { vi: 'Mục đích với ように (V-nguyên dạng)' },
       explanation: {
         vi: 'Thể từ điển (hoặc thể ない) + ように chỉ mục đích, thường đi với động từ khả năng hoặc động từ không ý chí.'
@@ -352,7 +351,6 @@ export const n4Lesson36: Lesson = {
           meaning: { vi: 'Con tôi không còn ăn rau nữa.' }
         }
       ],
-      highlights: ['ように', 'なり', 'ました'],
       title: { vi: 'Thay đổi khả năng/thói quen (ようになりました)' },
       explanation: {
         vi: 'ように なりました đánh dấu sự thay đổi sang khả năng hoặc thói quen mới. Muốn nói "không còn ~ nữa" thì dùng ～なく なりました.'
@@ -427,7 +425,6 @@ export const n4Lesson36: Lesson = {
           meaning: { vi: 'Hãy cố gắng đừng chơi game đến khuya.' }
         }
       ],
-      highlights: ['ように'],
       title: { vi: 'Nhờ nhẹ nhàng với ように' },
       explanation: {
         vi: 'V-る / V-ない ように してください: nhờ người nghe cố gắng làm (hoặc tránh làm) việc gì như một thói quen, nhẹ hơn 〜てください. Không dùng khi nhờ làm ngay lúc đó, như nhờ đưa lọ muối.'
@@ -474,7 +471,6 @@ export const n4Lesson36: Lesson = {
           meaning: { vi: 'Ngoài trời lạnh nên hãy mặc áo khoác vào rồi đi.' }
         }
       ],
-      highlights: ['だから', 'ですから'],
       title: { vi: 'Nêu lý do với tính từ な và danh từ (だから)' },
       explanation: {
         vi: 'Tính từ な và danh từ thêm だ trước から khi nói thân mật, thêm です khi nói lịch sự. Ví dụ: {静|しず}かだから / {静|しず}かですから, {雨|あめ}だから / {雨|あめ}ですから. Không nói {静|しず}かなから. Tính từ い thì đặt thẳng trước から ({高|たか}いから).'
@@ -488,88 +484,6 @@ export const n4Lesson36: Lesson = {
         {
           ja: 'あしたは {休|やす}みですから、ゆっくり {寝|ね}ます。',
           meaning: { vi: 'Ngày mai được nghỉ nên tôi sẽ ngủ thoải mái.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson36-transport',
-      title: { vi: 'Ngày xưa người ta đi lại thế nào' },
-      titleJa: '{昔|むかし}の {乗|の}り{物|もの}',
-
-      lines: [
-        {
-          ja: '{昔|むかし}は {汽|き}{車|しゃ}や {汽|き}{船|せん}が {大|おお}{勢|ぜい}の {人|ひと}を {運|はこ}びました。',
-          meaning: { vi: 'Ngày xưa tàu hỏa và tàu thủy vận chuyển rất đông người.' }
-        },
-        {
-          ja: '{今|いま}は {新|あたら}しい {乗|の}り{物|もの}を {自|じ}{由|ゆう}に {利|り}{用|よう}できます。',
-          meaning: { vi: 'Bây giờ có thể sử dụng phương tiện mới một cách thoải mái.' }
-        },
-        {
-          ja: '{遠|とお}くへ {行|い}きたい {人|ひと}は できるだけ {早|はや}く {出|しゅっ}{発|ぱつ}する ように しています。',
-          meaning: { vi: 'Người muốn đi xa cố gắng xuất phát sớm nhất có thể.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Ngày xưa phương tiện nào chở nhiều người?' },
-          ja: '{昔|むかし}は {何|なに}が {大|おお}{勢|ぜい}の {人|ひと}を {運|はこ}びましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Tàu hỏa và tàu thủy' },
-              ja: '{汽|き}{車|しゃ}や {汽|き}{船|せん}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Chỉ xe buýt đêm' },
-              ja: '{夜|や}{行|こう}バスだけ'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Nồi cơm điện' },
-              ja: '{炊|すい}{飯|はん}{器|き}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Khu trượt tuyết' },
-              ja: 'スキー{場|じょう}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Người muốn đi xa cố gắng làm gì?' },
-          ja: '{遠|とお}くへ {行|い}きたい {人|ひと}は どう しますか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Xuất phát sớm nhất có thể' },
-              ja: 'できるだけ {早|はや}く {出|しゅっ}{発|ぱつ}します'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Tiết kiệm tiền mỗi tuần' },
-              ja: '{毎|まい}{週|しゅう} お{金|かね}を ためます'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Ăn thức ăn hỏng' },
-              ja: '{腐|くさ}った {物|もの}を {食|た}べます'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Học tiếng Pháp' },
-              ja: 'フランス{語|ご}を {勉|べん}{強|きょう}します'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }
