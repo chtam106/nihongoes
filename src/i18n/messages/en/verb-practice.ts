@@ -36,7 +36,7 @@ export const verbPractice = {
   guideGroup3TeIdentify:
     'Only します, 来ます（きます）, and “noun + します” verbs such as 勉強します and 電話します.',
   guideGroup3Identify:
-    'Only します, 来ます（きます）, 持って来ます, and “noun + します” verbs such as 勉強します and 電話します. Careful: these 12 verbs end in します but are Group 1: 話します, 貸します, 返します, 出します, 思い出します, 無くします, 消します, 押します, 下ろします, 直します, 探します, 回します. Every other します verb in lessons 1 to 25 is Group 3.',
+    'Only します, 来ます（きます）, 持って来ます, and “noun + します” verbs such as 勉強します and 電話します. Careful: these 12 verbs end in します but are Group 1: 話します, 貸します, 返します, 出します, 思い出します, 無くします, 消します, 押します, 下ろします, 直します, 探します, 回します. Every other します verb in lessons 1 to 28 is Group 3.',
   guideGroup3TeRule: 'Same as Group 2: drop ます and add て.',
   guideGroup3NaiRule:
     'します: drop ます and add ない. 来ます is the odd one: the reading changes, きます → こない (持って来ます → もってこない).',

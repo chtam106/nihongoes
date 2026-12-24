@@ -7,8 +7,8 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'I take notes while listening to the story.',
-            vi: 'Tôi vừa nghe chuyện vừa ghi memo.'
+            en: 'I take notes while listening to the talk.',
+            vi: 'Tôi vừa nghe nói chuyện vừa ghi chép.'
           },
           ja: '{話|はなし}を {聞|き}きながら メモします。'
         },
@@ -35,10 +35,10 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'I choose the goods myself while checking the prices.',
-            vi: 'Tôi tự chọn hàng trong lúc xem giá.'
+            en: 'I choose goods while looking at the prices.',
+            vi: 'Tôi vừa xem giá vừa chọn hàng.'
           },
-          ja: '{値|ね}{段|だん}を {見|み}ながら {自|じ}{分|ぶん}で {品|しな}{物|もの}を {選|えら}びます。'
+          ja: '{値|ね}{段|だん}を {見|み}ながら {品|しな}{物|もの}を {選|えら}びます。'
         }
       ]
     },
@@ -54,31 +54,31 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Every week I go to the beauty salon.',
-            vi: 'Mỗi tuần tôi đi hiệu làm đẹp.'
+            en: 'I go to the hair salon once a month. (habit)',
+            vi: 'Mỗi tháng tôi đi tiệm làm tóc một lần. (thói quen)'
           },
-          ja: '{毎|まい}{週|しゅう} {美|び}{容|よう}{院|いん}へ {行|い}っています。'
+          ja: '1か{月|げつ}に 1{回|かい} {美|び}{容|よう}{院|いん}へ {行|い}って います。'
         },
         {
           prompt: {
             en: 'I want to become a novelist in the future, so I write fiction every day.',
-            vi: 'Tương lai tôi muốn thành tiểu thuyết gia nên ngày nào cũng viết tiểu thuyết.'
+            vi: 'Tương lai tôi muốn thành nhà văn nên ngày nào cũng viết tiểu thuyết.'
           },
-          ja: '{将|しょう}{来|らい} {小|しょう}{説|せつ}{家|か}に なりたいので、{毎|まい}{日|にち} {小|しょう}{説|せつ}を {書|か}いています。'
+          ja: '{将|しょう}{来|らい} {小|しょう}{説|せつ}{家|か}に なりたいですから、{毎|まい}{日|にち} {小|しょう}{説|せつ}を {書|か}いて います。'
         },
         {
           prompt: {
-            en: 'Their daughter (someone else) is studying cooking in the kitchen.',
-            vi: 'Con gái nhà họ đang học nấu ở nhà bếp.'
+            en: 'My daughter makes breakfast in the kitchen every morning. (habit)',
+            vi: 'Sáng nào con gái tôi cũng nấu bữa sáng trong bếp. (thói quen)'
           },
-          ja: '{娘|むすめ}さんは {台|だい}{所|どころ}で {料|りょう}{理|り}を {習|なら}っています。'
+          ja: '{娘|むすめ}は {毎|まい}{朝|あさ} {台|だい}{所|どころ}で {朝|あさ}ごはんを {作|つく}って います。'
         },
         {
           prompt: {
-            en: 'I take part in a town event every month.',
-            vi: 'Tháng nào tôi cũng tham gia sự kiện của khu phố.'
+            en: 'I always take part in the town events. (habit)',
+            vi: 'Tôi luôn tham gia các sự kiện của thị trấn. (thói quen)'
           },
-          ja: '{毎|まい}{月|つき} {町|まち}の イベントに {参|さん}{加|か}しています。'
+          ja: 'いつも {町|まち}の イベントに {参|さん}{加|か}して います。'
         }
       ]
     },
@@ -94,10 +94,10 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'This room has a nice view and is just the right size, so I will take it.',
-            vi: 'Phòng này vừa có cảnh đẹp vừa rộng vừa phải, tôi chọn phòng này.'
+            en: 'These shoes are a nice color and fit just right, so I will take them.',
+            vi: 'Đôi giày này màu vừa đẹp, đi lại vừa vặn, tôi lấy đôi này.'
           },
-          ja: 'この {部|へ}{屋|や}は {景|け}{色|しき}も きれいだし、{広|ひろ}さも ちょうどいいし、ここに {決|き}めます。'
+          ja: 'この {靴|くつ}は {色|いろ}も きれいだし、ちょうどいいし、これに します。'
         },
         {
           prompt: {
@@ -115,10 +115,10 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'The salary is high and there is a bonus too, so I want to join this company.',
-            vi: 'Lương cao, lại có thưởng nên tôi muốn vào công ty này.'
+            en: 'The salary is high and there is a bonus too, so I want to work at this company.',
+            vi: 'Lương cao, lại có thưởng nên tôi muốn làm việc ở công ty này.'
           },
-          ja: '{給|きゅう}{料|りょう}も {高|たか}いし、ボーナスも あるし、この {会|かい}{社|しゃ}に {入|はい}りたいです。'
+          ja: '{給|きゅう}{料|りょう}も {高|たか}いし、ボーナスも あるし、この {会|かい}{社|しゃ}で {働|はたら}きたいです。'
         },
         {
           prompt: {
@@ -134,10 +134,10 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'The program is interesting. So it is popular.',
-            vi: 'Chương trình hay. Vì thế được ưa chuộng.'
+            en: 'This program is interesting. That is why it is popular.',
+            vi: 'Chương trình này hay. Vì thế được nhiều người yêu thích.'
           },
-          ja: '{番|ばん}{組|ぐみ}が おもしろいです。それで {人|にん}{気|き}が あります。'
+          ja: 'この {番|ばん}{組|ぐみ}は おもしろいです。それで {人|にん}{気|き}が あります。'
         },
         {
           prompt: {
@@ -148,17 +148,17 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Their son (someone else) is busy. So he cannot come for a while.',
-            vi: 'Con trai nhà họ bận. Vì thế một thời gian không đến được.'
+            en: 'My son is busy with work. So he cannot come for a while.',
+            vi: 'Con trai tôi bận việc. Vì thế một thời gian không đến được.'
           },
-          ja: '{息|むす}{子|こ}さんは {忙|いそが}しいです。それで しばらく {来|こ}られません。'
+          ja: '{息|むす}{子|こ}は {仕|し}{事|ごと}が {忙|いそが}しいです。それで しばらく {来|こ}られません。'
         },
         {
           prompt: {
-            en: 'I exercise every day. That is why I have become stronger.',
-            vi: 'Ngày nào tôi cũng tập thể dục. Vì thế tôi khỏe hơn rồi.'
+            en: 'I swim in the pool every day. That is why I have become stronger.',
+            vi: 'Ngày nào tôi cũng bơi ở bể bơi. Vì thế sức tôi khỏe hơn rồi.'
           },
-          ja: '{毎|まい}{日|にち} {運|うん}{動|どう}しています。それで、{力|ちから}が {強|つよ}く なりました。'
+          ja: '{毎|まい}{日|にち} プールで {泳|およ}いで います。それで {力|ちから}が {強|つよ}く なりました。'
         },
         {
           prompt: {
@@ -174,38 +174,38 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'When I study, I do not watch TV programs.',
-            vi: 'Khi học, tôi không xem chương trình.'
+            en: 'When I study, I do not watch dramas.',
+            vi: 'Khi học thì tôi không xem phim truyền hình.'
           },
-          ja: '{勉|べん}{強|きょう}する ときは、{番|ばん}{組|ぐみ}を {見|み}ません。'
+          ja: '{勉|べん}{強|きょう}する ときは、ドラマを {見|み}ません。'
         },
         {
           prompt: {
-            en: 'When I have time, I go to the beauty salon.',
-            vi: 'Lúc rảnh, tôi đi hiệu làm đẹp.'
+            en: 'When I have time, I read novels.',
+            vi: 'Lúc có thời gian, tôi đọc tiểu thuyết.'
           },
-          ja: '{時|じ}{間|かん}の ある とき、{美|び}{容|よう}{院|いん}へ {行|い}きます。'
+          ja: '{時|じ}{間|かん}の ある とき、{小|しょう}{説|せつ}を {読|よ}みます。'
         },
         {
           prompt: {
-            en: 'When I am tired, I chew gum.',
-            vi: 'Lúc mệt, tôi nhai kẹo cao su.'
+            en: 'When I am tired or sleepy, I chew gum.',
+            vi: 'Những lúc mệt hay buồn ngủ, tôi nhai kẹo cao su.'
           },
-          ja: '{疲|つか}れた とき、ガムを かみます。'
+          ja: '{疲|つか}れた ときや {眠|ねむ}い とき、ガムを かみます。'
         },
         {
           prompt: {
-            en: 'When I cook, I use the kitchen.',
-            vi: 'Khi nấu ăn, tôi dùng nhà bếp.'
+            en: 'When I choose goods, I look at the price too.',
+            vi: 'Khi chọn hàng thì tôi xem cả giá.'
           },
-          ja: '{料|りょう}{理|り}する ときは {台|だい}{所|どころ}を {使|つか}います。'
+          ja: '{品|しな}{物|もの}を {選|えら}ぶ ときは、{値|ね}{段|だん}も {見|み}ます。'
         },
         {
           prompt: {
-            en: 'When there is an event, I invite friends.',
-            vi: 'Khi có sự kiện, tôi rủ bạn bè.'
+            en: 'When there is an event, I invite my friends.',
+            vi: 'Khi có sự kiện thì tôi rủ bạn bè.'
           },
-          ja: 'イベントが ある とき、{友|とも}{達|だち}を {誘|さそ}います。'
+          ja: 'イベントが ある ときは、{友|とも}{達|だち}を {誘|さそ}います。'
         }
       ]
     }
@@ -218,10 +218,7 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
       },
       ja: 'ちょっと お{願|ねが}いが あるんですが。'
     },
-    {
-      prompt: { en: 'Actually, to tell the truth', vi: 'Thực ra' },
-      ja: '{実|じつ}は'
-    },
+
     {
       prompt: { en: 'Hmm, well...', vi: 'Ừm...' },
       ja: 'うーん'

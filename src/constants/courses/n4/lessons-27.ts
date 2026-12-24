@@ -26,19 +26,25 @@ export const n4Lesson27: Lesson = {
     {
       word: '{見|み}えます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to be visible [山が～: mountains]', vi: 'nhìn thấy [山が～: núi]' }
+      meaning: {
+        en: 'to be visible, can be seen [山が～: mountains]',
+        vi: 'nhìn thấy (tự lọt vào mắt) [山が～: núi]'
+      }
     },
     {
       word: '{聞|き}こえます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to be heard [音が～: a sound]', vi: 'nghe thấy [音が～: âm thanh]' }
+      meaning: {
+        en: 'to be audible, can be heard [音が～: a sound]',
+        vi: 'nghe thấy (tự lọt vào tai) [音が～: âm thanh]'
+      }
     },
     {
       word: 'できます',
       partOfSpeech: 'verb',
       meaning: {
         en: 'to be completed, to be built [道が～: a road]',
-        vi: 'hoàn thành, được làm [道が～: con đường]'
+        vi: 'được xây xong, làm xong, mới có [道が～: con đường]'
       }
     },
     {
@@ -68,7 +74,7 @@ export const n4Lesson27: Lesson = {
     {
       word: '{声|こえ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'voice', vi: 'tiếng, giọng nói' }
+      meaning: { en: 'voice', vi: 'giọng nói, tiếng (của người, con vật)' }
     },
     {
       word: '{波|なみ}',
@@ -89,12 +95,12 @@ export const n4Lesson27: Lesson = {
       word: 'クリーニング',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'verb' },
-      meaning: { en: 'dry cleaning', vi: 'cleaning - giặt là' }
+      meaning: { en: 'dry cleaning', vi: 'cleaning - giặt là, đồ giặt là' }
     },
     {
       word: '{家|いえ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'house, home', vi: 'nhà' }
+      meaning: { en: 'house, home', vi: 'ngôi nhà, nhà' }
     },
     {
       word: 'マンション',
@@ -109,7 +115,10 @@ export const n4Lesson27: Lesson = {
     {
       word: '～{教|きょう}{室|しつ}',
       partOfSpeech: 'suffix',
-      meaning: { en: '~ classroom', vi: 'lớp ~' }
+      meaning: {
+        en: '~ class (料理教室: cooking class)',
+        vi: 'lớp dạy ~ (料理教室: lớp dạy nấu ăn)'
+      }
     },
     {
       word: 'パーティールーム',
@@ -119,17 +128,20 @@ export const n4Lesson27: Lesson = {
     {
       word: '{方|かた}',
       partOfSpeech: 'noun',
-      meaning: { en: 'person (honorific of ひと)', vi: 'vị, ngài (kính ngữ của ひと)' }
+      meaning: {
+        en: 'person (honorific of ひと)',
+        vi: 'vị (cách nói lịch sự của ひと, あの 方: vị kia)'
+      }
     },
     {
       word: '～{後|ご}',
       partOfSpeech: 'suffix',
-      meaning: { en: 'after ~ (time)', vi: '~ sau (thời gian)' }
+      meaning: { en: '~ later (1週間後: a week later)', vi: '~ sau (1週間後: 1 tuần sau)' }
     },
     {
       word: '～しか',
       partOfSpeech: 'particle',
-      meaning: { en: 'only ~ (with negative)', vi: 'chỉ ~ (đi với phủ định)' }
+      meaning: { en: 'only ~ (with a negative)', vi: 'chỉ ~ (đi với phủ định)' }
     },
     {
       word: 'ほかの',
@@ -140,7 +152,7 @@ export const n4Lesson27: Lesson = {
     {
       word: 'はっきり',
       partOfSpeech: 'adverb',
-      meaning: { en: 'clearly', vi: 'rõ ràng' }
+      meaning: { en: 'clearly', vi: 'rõ, rõ ràng (nhìn, nghe, nói)' }
     },
     {
       word: '{家|か}{具|ぐ}',
@@ -196,7 +208,7 @@ export const n4Lesson27: Lesson = {
     {
       word: 'ポケット',
       partOfSpeech: 'noun',
-      meaning: { en: 'pocket', vi: 'pocket - túi áo' }
+      meaning: { en: 'pocket', vi: 'pocket - túi (trên quần áo)' }
     },
     {
       word: '{例|たと}えば',
@@ -254,79 +266,82 @@ export const n4Lesson27: Lesson = {
   ],
   conversation: [
     {
-      id: 'conv-lesson27-apartment',
-      title: { en: 'You can do anything', vi: 'Cái gì cũng làm được' },
+      id: 'conv-lesson27-piano',
+      title: { en: 'The room by the sea', vi: 'Căn phòng nhìn ra biển' },
       speakers: [
         { id: 'miller', name: 'ミラー', gender: 'male' },
-        { id: 'suzuki', name: '鈴木', gender: 'male' }
+        { id: 'sato', name: '佐藤', gender: 'female' }
       ],
       lines: [
         {
           speakerId: 'miller',
-          ja: '{部|へ}{屋|や}が {明|あか}るくて いいですね。',
-          meaning: { en: 'The room is bright and nice.', vi: 'Phòng sáng sủa và đẹp nhỉ.' }
+          ja: 'いい {部|へ}{屋|や}ですね。{窓|まど}から {海|うみ}が {見|み}えますね。',
+          meaning: {
+            en: 'What a nice room. You can see the sea from the window.',
+            vi: 'Phòng đẹp quá. Từ cửa sổ nhìn thấy cả biển nhỉ.'
+          }
         },
         {
-          speakerId: 'suzuki',
-          ja: 'はい。{天|てん}{気|き}の いい {日|ひ}には {海|うみ}が {見|み}えます。',
+          speakerId: 'sato',
+          ja: 'ええ。{静|しず}かな {日|ひ}には {波|なみ}の {音|おと}も {聞|き}こえるんですよ。',
           meaning: {
-            en: 'Yes. On clear days you can see the sea.',
-            vi: 'Vâng. Ngày đẹp trời thì nhìn thấy biển.'
+            en: 'Yes. On quiet days you can hear the waves too.',
+            vi: 'Vâng. Hôm nào yên tĩnh còn nghe thấy cả tiếng sóng đấy.'
           }
         },
         {
           speakerId: 'miller',
-          ja: 'この テーブル、デザインが おもしろいですね。どこで {買|か}いましたか。',
+          ja: 'いいですね。{大|おお}きい ピアノですね。',
+          meaning: { en: 'That is nice. What a big piano.', vi: 'Thích thật. Đàn piano to quá.' }
+        },
+        {
+          speakerId: 'sato',
+          ja: 'ここで {子|こ}どもたちの ピアノ{教|きょう}{室|しつ}を {開|ひら}いて いるんです。',
           meaning: {
-            en: 'This table has an interesting design. Where did you buy it?',
-            vi: 'Cái bàn này thiết kế hay nhỉ. Anh mua ở đâu?'
-          }
-        },
-        {
-          speakerId: 'suzuki',
-          ja: 'いいえ、{自|じ}{分|ぶん}で {作|つく}りました。',
-          meaning: { en: 'No, I made it myself.', vi: 'Không, tôi tự làm.' }
-        },
-        {
-          speakerId: 'miller',
-          ja: 'えっ、{本|ほん}{当|とう}ですか。',
-          meaning: { en: 'Really?', vi: 'Thật à?' }
-        },
-        {
-          speakerId: 'suzuki',
-          ja: 'はい。{趣|しゅ}{味|み}は {家|か}{具|ぐ}を {自|じ}{分|ぶん}で {作|つく}る ことです。',
-          meaning: {
-            en: 'Yes. My hobby is making furniture myself.',
-            vi: 'Vâng. Sở thích của tôi là tự làm đồ nội thất.'
+            en: 'I run a piano class for children here.',
+            vi: 'Tôi mở lớp dạy piano cho bọn trẻ ở đây.'
           }
         },
         {
           speakerId: 'miller',
-          ja: 'そうですか。あの {本|ほん}{棚|だな}も {作|つく}りましたか。',
-          meaning: {
-            en: 'I see. Did you make that bookshelf too?',
-            vi: 'Vậy à. Giá sách kia cũng anh làm à?'
-          }
+          ja: 'そうですか。{何|なん}{人|にん} {来|き}ますか。',
+          meaning: { en: 'I see. How many children come?', vi: 'Vậy à. Có mấy em đến học?' }
         },
         {
-          speakerId: 'suzuki',
-          ja: 'はい。',
-          meaning: { en: 'Yes.', vi: 'Vâng.' }
+          speakerId: 'sato',
+          ja: '{先|せん}{月|げつ} {始|はじ}めましたから、3{人|にん}しか {来|き}ません。',
+          meaning: {
+            en: 'I started last month, so only three come.',
+            vi: 'Tôi mới mở tháng trước nên chỉ có 3 học viên đến thôi.'
+          }
         },
         {
           speakerId: 'miller',
-          ja: 'すごいですね。{鈴|すず}{木|き}さんは {何|なん}でも できますね。',
+          ja: 'あの {本|ほん}{棚|だな}は おもしろい {形|かたち}ですね。どこで {買|か}ったんですか。',
           meaning: {
-            en: 'That is amazing. Mr. Suzuki, you can do anything.',
-            vi: 'Giỏi quá. Anh Suzuki cái gì cũng làm được nhỉ.'
+            en: 'That bookshelf has an interesting shape. Where did you buy it?',
+            vi: 'Cái giá sách kia hình dáng thú vị nhỉ. Chị mua ở đâu vậy?'
           }
         },
         {
-          speakerId: 'suzuki',
-          ja: 'いつか {自|じ}{分|ぶん}で {家|いえ}を {建|た}てるのが {夢|ゆめ}です。',
+          speakerId: 'sato',
+          ja: '{父|ちち}に {作|つく}って もらったんです。{父|ちち}は {家|か}{具|ぐ}が {作|つく}れるんです。',
           meaning: {
-            en: 'My dream is to build a house by myself someday.',
-            vi: 'Mơ ước của tôi là một ngày nào đó tự xây nhà.'
+            en: 'My father made it for me. He can make furniture.',
+            vi: 'Bố tôi làm cho đấy. Bố tôi đóng được đồ nội thất.'
+          }
+        },
+        {
+          speakerId: 'miller',
+          ja: 'お{父|とう}さんは {何|なん}でも できますね。',
+          meaning: { en: 'Your father can do anything.', vi: 'Bố chị cái gì cũng làm được nhỉ.' }
+        },
+        {
+          speakerId: 'sato',
+          ja: '{私|わたし}も いつか {父|ちち}と {家|いえ}を {建|た}てて、{大|おお}きい {教|きょう}{室|しつ}を {開|ひら}きたいです。',
+          meaning: {
+            en: 'Someday I want to build a house with my father and open a big class.',
+            vi: 'Tôi cũng muốn một ngày nào đó cùng bố xây một ngôi nhà rồi mở lớp học lớn.'
           }
         },
         {
@@ -339,7 +354,7 @@ export const n4Lesson27: Lesson = {
   ],
   grammar: [
     {
-      pattern: 'V-られる / V-potential',
+      pattern: 'V-potential',
       flashcardSentences: [
         {
           ja: '{田|た}{中|なか}さんは {漢|かん}{字|じ}が {書|か}けます。',
@@ -369,13 +384,13 @@ export const n4Lesson27: Lesson = {
           meaning: { en: 'I can speak Japanese.', vi: 'Tôi nói được tiếng Nhật.' }
         },
         {
-          before: 'この {銀|ぎん}{行|こう}で ドルが ',
-          answer: '{換|か}えられます',
+          before: 'この {図|と}{書|しょ}{館|かん}で ビデオが ',
+          answer: '{借|か}りられます',
           after: '。',
-          distractors: ['{換|か}えます', '{換|か}えせます', '{換|か}わります'],
+          distractors: ['{借|か}ります', '{借|か}りせます', '{借|か}られます'],
           meaning: {
-            en: 'You can exchange dollars at this bank.',
-            vi: 'Ở ngân hàng này có thể đổi được đô la.'
+            en: 'You can borrow videos at this library.',
+            vi: 'Ở thư viện này mượn được băng video.'
           }
         },
         {
@@ -389,23 +404,23 @@ export const n4Lesson27: Lesson = {
           }
         }
       ],
-      highlights: ['られる'],
+      highlights: ['が', ['せます', 'られます', 'めます', 'めません', 'けます']],
       title: { en: 'Potential verbs', vi: 'Động từ thể khả năng' },
       explanation: {
-        en: 'The potential form means "can do": a person\'s ability ({日|に}{本|ほん}{語|ご}が {話|はな}せます) or something possible in a situation (この {銀|ぎん}{行|こう}で ドルが {換|か}えられます).\n- Group I: change the sound before ます from the い row to the え row ({書|か}きます → {書|か}けます, {話|はな}します → {話|はな}せます).\n- Group II: drop ます, add られます ({食|た}べます → {食|た}べられます).\n- Group III: {来|き}ます → {来|こ}られます, します → できます.\nPotential verbs then conjugate like Group II ({書|か}ける, {書|か}けない, {書|か}けて). The object takes が instead of を ({日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます); other particles stay the same. わかります already means "can understand", so わかれます is not used.',
-        vi: 'Thể khả năng nghĩa "có thể làm": năng lực của một người ({日|に}{本|ほん}{語|ご}が {話|はな}せます) hoặc việc làm được trong một hoàn cảnh (この {銀|ぎん}{行|こう}で ドルが {換|か}えられます).\n- Nhóm I: đổi âm trước ます từ hàng い sang hàng え ({書|か}きます → {書|か}けます, {話|はな}します → {話|はな}せます).\n- Nhóm II: bỏ ます, thêm られます ({食|た}べます → {食|た}べられます).\n- Nhóm III: {来|き}ます → {来|こ}られます, します → できます.\nĐộng từ thể khả năng chia tiếp như nhóm II ({書|か}ける, {書|か}けない, {書|か}けて). Tân ngữ đổi từ を sang が ({日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます), các trợ từ khác giữ nguyên. わかります đã mang nghĩa "hiểu được", nên không nói わかれます.'
+        en: 'The potential form means "can do". It is a single verb with the same meaning as V-ることが できます (lesson 18), and is more common in conversation. Use it for a person\'s ability ({日|に}{本|ほん}{語|ご}が {話|はな}せます) or for something possible in a situation (この {図|と}{書|しょ}{館|かん}で ビデオが {借|か}りられます).\n- Group I: change the sound before ます from the い row to the え row ({書|か}きます → {書|か}けます, {話|はな}します → {話|はな}せます).\n- Group II: drop ます, add られます ({食|た}べます → {食|た}べられます).\n- Group III: {来|き}ます → {来|こ}られます, します → できます ({予|よ}{約|やく}します → {予|よ}{約|やく}できます).\nPotential verbs conjugate like Group II ({書|か}ける, {書|か}けない, {書|か}けて). を changes to が ({日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます), other particles stay the same ({友|とも}{達|だち}に {会|あ}えます). を for the place you pass through (lesson 23) also stays ({空|そら}を {飛|と}べます). わかります already means "can understand", so わかれます is not used.',
+        vi: 'Thể khả năng nghĩa là "làm được, có thể làm". Chỉ cần một động từ là đủ, cùng nghĩa với V-ることが できます (bài 18) và hay dùng hơn khi nói chuyện. Dùng cho năng lực của một người ({日|に}{本|ほん}{語|ご}が {話|はな}せます) hoặc việc làm được trong một hoàn cảnh (この {図|と}{書|しょ}{館|かん}で ビデオが {借|か}りられます).\n- Nhóm I: đổi âm trước ます từ hàng い sang hàng え ({書|か}きます → {書|か}けます, {話|はな}します → {話|はな}せます).\n- Nhóm II: bỏ ます, thêm られます ({食|た}べます → {食|た}べられます).\n- Nhóm III: {来|き}ます → {来|こ}られます, します → できます ({予|よ}{約|やく}します → {予|よ}{約|やく}できます).\nĐộng từ ở thể khả năng chia tiếp như nhóm II ({書|か}ける, {書|か}けない, {書|か}けて). を đổi thành が ({日|に}{本|ほん}{語|ご}を {話|はな}します → {日|に}{本|ほん}{語|ご}が {話|はな}せます), các trợ từ khác giữ nguyên ({友|とも}{達|だち}に {会|あ}えます). Riêng を chỉ nơi đi qua (bài 23) cũng giữ nguyên ({空|そら}を {飛|と}べます). わかります đã mang nghĩa "hiểu được" nên không nói わかれます.'
       },
 
       examples: [
         {
           ja: '{私|わたし}は {日|に}{本|ほん}{語|ご}が {話|はな}せます。',
-          meaning: { en: 'I can speak Japanese.', vi: 'Tôi có thể nói tiếng Nhật.' }
+          meaning: { en: 'I can speak Japanese.', vi: 'Tôi nói được tiếng Nhật.' }
         },
         {
-          ja: 'この {銀|ぎん}{行|こう}で ドルが {換|か}えられます。',
+          ja: 'この {図|と}{書|しょ}{館|かん}で ビデオが {借|か}りられます。',
           meaning: {
-            en: 'You can exchange dollars at this bank.',
-            vi: 'Ở ngân hàng này đổi được đô-la.'
+            en: 'You can borrow videos at this library.',
+            vi: 'Ở thư viện này mượn được băng video.'
           }
         }
       ],
@@ -423,8 +438,8 @@ export const n4Lesson27: Lesson = {
             dialogueGroup: 'qa-27-1-1'
           },
           {
-            ja: '……いいえ、{読|よ}めません。',
-            meaning: { en: '...No, I cannot.', vi: '...Không, tôi không đọc được.' },
+            ja: 'いいえ、{読|よ}めません。',
+            meaning: { en: 'No, I cannot.', vi: 'Không, tôi không đọc được.' },
 
             dialogueGroup: 'qa-27-1-1'
           },
@@ -432,7 +447,7 @@ export const n4Lesson27: Lesson = {
             ja: '{一|ひと}{人|り}で {病|びょう}{院|いん}へ {行|い}けますか。',
             meaning: {
               en: 'Can you go to the hospital alone?',
-              vi: 'Một mình đi đến bệnh viện được không?'
+              vi: 'Bạn đi bệnh viện một mình được không?'
             },
 
             dialogueGroup: 'qa-27-1-2'
@@ -494,14 +509,14 @@ export const n4Lesson27: Lesson = {
           }
         }
       ],
-      highlights: ['が', '見', 'え', '聞', 'こ', 'え'],
+      highlights: ['が', ['見えます', '聞こえます', '見えません'], '見られます'],
       title: {
         en: 'Natural seeing and hearing (見えます/聞こえます)',
         vi: 'Nhìn/nghe thấy tự nhiên (見えます/聞こえます)'
       },
       explanation: {
-        en: '{見|み}えます and {聞|き}こえます describe what comes into sight or hearing without trying. For intentional looking/listening use {見|み}られます/{聞|き}けます.',
-        vi: '{見|み}えます và {聞|き}こえます nói cảnh hay âm thanh tự lọt vào mắt, vào tai. Khi chủ động nhìn hay nghe được thì dùng {見|み}られます / {聞|き}けます.'
+        en: '{見|み}えます and {聞|き}こえます are used when something comes into your sight or hearing by itself, without trying. {見|み}られます and {聞|き}けます are the potential forms of {見|み}ます and {聞|き}きます: you want to see or hear something and there is a way to do it. The thing seen or heard takes が.',
+        vi: '{見|み}えます và {聞|き}こえます dùng khi cảnh hay âm thanh tự lọt vào mắt, vào tai, mình không cần cố. {見|み}られます và {聞|き}けます là thể khả năng của {見|み}ます, {聞|き}きます: mình muốn xem, muốn nghe và có điều kiện để làm việc đó. Thứ nhìn thấy, nghe thấy đi với が.'
       },
 
       examples: [
@@ -517,10 +532,30 @@ export const n4Lesson27: Lesson = {
           ja: '{新|しん}{宿|じゅく}で {今|いま} {黒|くろ}{沢|さわ}の {映|えい}{画|が}が {見|み}られます。',
           meaning: {
             en: 'You can watch Kurosawa films in Shinjuku now.',
-            vi: 'Ở Shinjuku bây giờ xem được phim Kurosawa.'
+            vi: 'Bây giờ ở Shinjuku có thể xem phim của Kurosawa.'
           }
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            ja: 'ここから {海|うみ}が {見|み}えますか。',
+            meaning: {
+              en: 'Can you see the sea from here?',
+              vi: 'Từ đây có nhìn thấy biển không?'
+            },
+            dialogueGroup: 'qa-27-2-1'
+          },
+          {
+            ja: 'いいえ、{見|み}えません。でも、{波|なみ}の {音|おと}は {聞|き}こえますよ。',
+            meaning: {
+              en: 'No, you cannot. But you can hear the sound of the waves.',
+              vi: 'Không, không nhìn thấy. Nhưng tiếng sóng thì nghe được đấy.'
+            },
+            dialogueGroup: 'qa-27-2-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'N が できます',
@@ -563,18 +598,18 @@ export const n4Lesson27: Lesson = {
           meaning: { en: 'When will the cleaning be ready?', vi: 'Khi nào thì giặt xong ạ?' }
         }
       ],
-      highlights: ['が', 'できます'],
+      highlights: ['が', ['できます', 'できました']],
       title: { en: 'Completion and creation (できます)', vi: 'Hoàn thành, phát sinh (できます)' },
       explanation: {
-        en: 'できます can mean something comes into existence or is completed.',
-        vi: 'Ngoài nghĩa "có thể", できます còn có nghĩa là mới được xây, mới mở ra, hoặc đã làm xong.'
+        en: 'Besides "can do", できます also means that something new comes into being (a shop, a road, a building) or that something is finished and ready (a meal, dry cleaning). The new or finished thing takes が, and the place takes に.',
+        vi: 'Ngoài nghĩa "có thể", できます còn dùng khi một thứ mới xuất hiện (cửa hàng, con đường, tòa nhà mới xây xong) hoặc khi làm xong một thứ (bữa ăn, đồ giặt). Thứ mới có hoặc làm xong đi với が, nơi chốn đi với に.'
       },
       examples: [
         {
           ja: '{駅|えき}の {前|まえ}に {大|おお}きい スーパーが できました。',
           meaning: {
-            en: 'A large supermarket was built in front of the station.',
-            vi: 'Trước ga có siêu thị lớn được xây lên.'
+            en: 'A big supermarket has opened in front of the station.',
+            vi: 'Trước ga mới có một siêu thị lớn.'
           }
         },
         {
@@ -593,8 +628,8 @@ export const n4Lesson27: Lesson = {
             dialogueGroup: 'qa-27-3-1'
           },
           {
-            ja: '……{土|ど}{曜|よう}{日|び}に できます。',
-            meaning: { en: '...It will be ready on Saturday.', vi: '...Thứ bảy là xong.' },
+            ja: '{土|ど}{曜|よう}{日|び}に できます。',
+            meaning: { en: 'It will be ready on Saturday.', vi: 'Thứ bảy là xong.' },
 
             dialogueGroup: 'qa-27-3-1'
           }
@@ -641,8 +676,8 @@ export const n4Lesson27: Lesson = {
       highlights: ['しか'],
       title: { en: 'Only ~ (しか + negative)', vi: 'Chỉ ~ (しか + phủ định)' },
       explanation: {
-        en: 'しか after a noun or quantity requires a negative predicate and means "only that, nothing else". With が/を objects the particle is dropped; with other particles しか follows them.',
-        vi: 'しか sau danh từ/số lượng đi với vị ngữ phủ định, nghĩa "chỉ có thế". Với が/を thì bỏ trợ từ, với trợ từ khác thì しか đứng sau.'
+        en: 'しか always goes with a negative verb, but the sentence means "only ~", with the feeling that it is little or not enough. だけ (lesson 11) goes with an affirmative verb and just states the limit: ローマ{字|じ}だけ {書|か}けます. しか replaces が and を, and follows other particles (にしか, でしか).',
+        vi: 'しか luôn đi với động từ phủ định nhưng cả câu nghĩa là "chỉ ~", kèm cảm giác là ít, không đủ. だけ (bài 11) đi với động từ khẳng định và chỉ nêu giới hạn: ローマ{字|じ}だけ {書|か}けます. しか thay chỗ が và を, còn với các trợ từ khác thì đứng sau (にしか, でしか).'
       },
       examples: [
         {
@@ -655,14 +690,38 @@ export const n4Lesson27: Lesson = {
             en: 'At my company summer vacation is only one week.',
             vi: 'Công ty tôi chỉ được nghỉ hè một tuần.'
           }
+        },
+        {
+          ja: '{兄|あに}には {日|にち}{曜|よう}{日|び}にしか {会|あ}えません。',
+          meaning: {
+            en: 'I can only meet my brother on Sundays.',
+            vi: 'Tôi chỉ gặp được anh trai vào chủ nhật.'
+          }
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            ja: '{学|がく}{生|せい}は {何|なん}{人|にん} {来|き}ましたか。',
+            meaning: { en: 'How many students came?', vi: 'Có mấy sinh viên đến?' },
+            dialogueGroup: 'qa-27-4-1'
+          },
+          {
+            ja: '3{人|にん}しか {来|き}ませんでした。',
+            meaning: {
+              en: 'Only three came. (fewer than expected)',
+              vi: 'Chỉ có 3 người đến. (ít hơn mình nghĩ)'
+            },
+            dialogueGroup: 'qa-27-4-1'
+          }
+        ]
+      }
     },
     {
       pattern: 'N1 は ～ N2 は ～',
       flashcardSentences: [
         {
-          ja: '{平|ひら}{仮|が}{名|な}は {読|よ}めますが、{漢|かん}{字|じ}は {読|よ}めません。',
+          ja: 'ひらがなは {読|よ}めますが、{漢|かん}{字|じ}は {読|よ}めません。',
           meaning: {
             en: 'I can read hiragana, but not kanji.',
             vi: 'Hiragana thì tôi đọc được, còn kanji thì không.'
@@ -701,15 +760,15 @@ export const n4Lesson27: Lesson = {
       highlights: ['は'],
       title: { en: 'Contrastive は', vi: 'は đối lập' },
       explanation: {
-        en: 'は can mark contrast between two items.',
-        vi: 'は còn dùng để so sánh đối lập hai sự việc.'
+        en: 'To contrast two things, mark both with は. This は replaces が and を (ワインを {飲|の}みます → ワインは {飲|の}みます). The two halves are usually joined with が ("but").',
+        vi: 'Khi đặt hai thứ cạnh nhau để so sánh trái ngược (cái này thì ..., còn cái kia thì ...), đánh dấu cả hai bằng は. は này thay chỗ が và を (ワインを {飲|の}みます → ワインは {飲|の}みます). Hai vế thường nối bằng が ("nhưng").'
       },
       examples: [
         {
           ja: 'ワインは {飲|の}みますが、ビールは {飲|の}みません。',
           meaning: {
             en: 'I drink wine, but I do not drink beer.',
-            vi: 'Rượu vang thì uống, còn bia thì không.'
+            vi: 'Rượu vang thì tôi uống, còn bia thì không.'
           }
         },
         {
@@ -756,19 +815,19 @@ export const n4Lesson27: Lesson = {
         {
           before: 'この マンション',
           answer: 'では',
-          after: ' {鳥|とり}や {小|ちい}さな {魚|さかな}しか {飼|か}えません。',
+          after: ' {鳥|とり}や {小|ちい}さい {魚|さかな}しか {飼|か}えません。',
           distractors: ['には', 'からは', 'へは'],
           meaning: {
             en: 'In this apartment building you can only keep birds and small fish.',
-            vi: 'Ở chung cư này chỉ được nuôi chim và cá nhỏ.'
+            vi: 'Ở chung cư này chỉ nuôi được những con như chim, cá nhỏ.'
           }
         }
       ],
-      highlights: ['は'],
+      highlights: [['では', 'には', 'からは']],
       title: { en: 'Emphasizing particles with は', vi: 'Nhấn mạnh với は sau trợ từ' },
       explanation: {
-        en: 'When は emphasizes a noun that already has a particle, は follows that particle. For example: {日|に}{本|ほん}では, {天|てん}{気|き}の いい {日|ひ}には. With が/を the original particle is dropped.',
-        vi: 'Khi は nhấn mạnh danh từ đã có trợ từ, は đứng sau trợ từ đó. Ví dụ: {日|に}{本|ほん}では, {天|てん}{気|き}の いい {日|ひ}には. Với が/を thì bỏ trợ từ gốc.'
+        en: 'To make a noun that already has a particle the topic, or to contrast it, put は after the particle: に → には, で → では, から → からは. The particle keeps its meaning, は only adds "as for ~". With が and を, は replaces them.',
+        vi: 'Khi muốn lấy danh từ đã có trợ từ làm chủ đề, hoặc nhấn mạnh nó để so với chỗ khác, lúc khác, đặt は sau trợ từ: に → には, で → では, から → からは. Trợ từ vẫn giữ nghĩa cũ, は chỉ thêm ý "thì". Riêng が và を thì は thay luôn.'
       },
 
       examples: [
@@ -787,10 +846,10 @@ export const n4Lesson27: Lesson = {
           }
         },
         {
-          ja: 'この マンションでは {鳥|とり}や {小|ちい}さな {魚|さかな}しか {飼|か}えません。',
+          ja: 'この マンションでは {鳥|とり}や {小|ちい}さい {魚|さかな}しか {飼|か}えません。',
           meaning: {
             en: 'In this apartment building you can only keep birds or small fish.',
-            vi: 'Ở chung cư này chỉ nuôi được chim hoặc cá nhỏ.'
+            vi: 'Ở chung cư này chỉ nuôi được những con như chim, cá nhỏ.'
           }
         }
       ]
@@ -798,107 +857,187 @@ export const n4Lesson27: Lesson = {
   ],
   reading: [
     {
-      id: 'reading-lesson27-doraemon',
-      title: { en: 'Doraemon', vi: 'Doraemon' },
-      titleJa: 'ドラえもん',
+      id: 'reading-lesson27-popo',
+      title: { en: 'Popo, the mysterious bird', vi: 'Chú chim kỳ lạ Popo' },
+      titleJa: '{不|ふ}{思|し}{議|ぎ}な {鳥|とり}、ポポ',
       lines: [
         {
-          ja: '{子|こ}どもたちは ドラえもんが {大|だい}{好|す}きです。',
-          meaning: { en: 'Children love Doraemon.', vi: 'Trẻ em rất thích Doraemon.' }
-        },
-        {
-          ja: 'ドラえもんは {未|み}{来|らい}から {来|き}た ネコ{型|がた}の ロボットです。',
+          ja: 'ポポは {子|こ}どもの {本|ほん}の {主|しゅ}{人|じん}{公|こう}です。{子|こ}どもたちは ポポが {大|だい}{好|す}きです。',
           meaning: {
-            en: 'Doraemon is a cat-shaped robot who came from the future.',
-            vi: 'Doraemon là chú mèo máy đến từ tương lai.'
+            en: "Popo is the main character of a children's book. Children love Popo.",
+            vi: 'Popo là nhân vật chính của một cuốn sách thiếu nhi. Bọn trẻ rất thích Popo.'
           }
         },
         {
-          ja: 'ポケットから {不|ふ}{思|し}{議|ぎ}な {道|どう}{具|ぐ}が いろいろ {出|だ}せます。',
+          ja: 'ポポは {小|ちい}さい {鳥|とり}ですが、{不|ふ}{思|し}{議|ぎ}な {道|どう}{具|ぐ}が {作|つく}れます。',
           meaning: {
-            en: 'He can take all kinds of amazing gadgets out of his pocket.',
-            vi: 'Cậu ấy có thể lấy ra đủ loại bảo bối kỳ diệu từ túi.'
+            en: 'Popo is a small bird, but can make mysterious tools.',
+            vi: 'Popo là một chú chim nhỏ, nhưng làm được những dụng cụ kỳ lạ.'
           }
         },
         {
-          ja: '{例|たと}えば「タケコプター」を {使|つか}うと、{空|そら}を {自|じ}{由|ゆう}に {飛|と}べます。',
+          ja: 'ポポは {自|じ}{分|ぶん}で {服|ふく}に ポケットを {付|つ}けました。{小|ちい}さい {道|どう}{具|ぐ}は この ポケットに {入|い}れます。',
           meaning: {
-            en: 'For example, with the "Take-copter" you can fly freely in the sky.',
-            vi: 'Ví dụ dùng "chong chóng tre" thì có thể bay tự do trên trời.'
+            en: 'Popo attached a pocket to his clothes himself. He puts small tools in this pocket.',
+            vi: 'Popo tự đính một cái túi lên áo. Những dụng cụ nhỏ thì cho vào túi này.'
           }
         },
         {
-          ja: 'でも、そんな {道|どう}{具|ぐ}は {漫|まん}{画|が}の {中|なか}にしか ありません。',
+          ja: '{例|たと}えば、{古|ふる}い {眼|め}{鏡|がね}です。この {眼|め}{鏡|がね}を かけると、{昔|むかし}の {町|まち}が はっきり {見|み}えます。',
           meaning: {
-            en: 'But gadgets like that exist only in the manga.',
-            vi: 'Nhưng những bảo bối như thế chỉ có trong truyện tranh.'
+            en: 'For example, an old pair of glasses. When you put on these glasses, you can clearly see the town of long ago.',
+            vi: 'Ví dụ như cái kính cũ. Hễ đeo cái kính này vào là nhìn thấy rất rõ thị trấn ngày xưa.'
+          }
+        },
+        {
+          ja: '{赤|あか}い {傘|かさ}も あります。この {傘|かさ}で {空|そら}を {自|じ}{由|ゆう}に {飛|と}べます。',
+          meaning: {
+            en: 'There is also a red umbrella. With this umbrella you can fly freely in the sky.',
+            vi: 'Còn có cả cái ô màu đỏ. Với cái ô này thì bay được tự do trên bầu trời.'
+          }
+        },
+        {
+          ja: 'でも、{傘|かさ}は 1{日|にち}に 10{分|ぷん}しか {使|つか}えません。',
+          meaning: {
+            en: 'But the umbrella can only be used for ten minutes a day.',
+            vi: 'Nhưng cái ô chỉ dùng được 10 phút một ngày.'
+          }
+        },
+        {
+          ja: '{夏|なつ}の {晩|ばん}、ポポは {子|こ}どもたちと {空|そら}を {飛|と}びました。{空|そら}から きれいな {花|はな}{火|び}が {見|み}えました。',
+          meaning: {
+            en: 'One summer evening, Popo flew in the sky with the children. They could see beautiful fireworks from the sky.',
+            vi: 'Một tối mùa hè, Popo cùng bọn trẻ bay trên bầu trời. Từ trên trời nhìn thấy pháo hoa rất đẹp.'
+          }
+        },
+        {
+          ja: '10{分|ぷん}{後|ご}に、みんなは {急|いそ}いで うちへ {帰|かえ}りました。',
+          meaning: {
+            en: 'Ten minutes later, everyone hurried home.',
+            vi: '10 phút sau, cả nhóm vội vàng về nhà.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: {
-            en: 'What can Doraemon take out of his pocket?',
-            vi: 'Doraemon có thể lấy gì ra từ túi?'
-          },
-          ja: 'ドラえもんは ポケットから {何|なに}が {出|だ}せますか。',
-
+          question: { en: 'What can Popo do?', vi: 'Popo làm được gì?' },
+          ja: 'ポポは {何|なに}が できますか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Amazing gadgets', vi: 'Bảo bối kỳ diệu' },
-              ja: '{不|ふ}{思|し}{議|ぎ}な {道|どう}{具|ぐ}'
+              label: { en: 'Write books', vi: 'Viết được sách' },
+              ja: '{本|ほん}が {書|か}けます'
             },
             {
               id: 'b',
-              label: { en: 'Money', vi: 'Tiền' },
-              ja: 'お{金|かね}'
+              label: { en: 'Make tools', vi: 'Làm được dụng cụ' },
+              ja: '{道|どう}{具|ぐ}が {作|つく}れます'
             },
             {
               id: 'c',
-              label: { en: 'Real birds', vi: 'Chim thật' },
-              ja: '{本|ほん}{物|もの}の {鳥|とり}'
+              label: { en: 'Make fireworks', vi: 'Làm được pháo hoa' },
+              ja: '{花|はな}{火|び}が {作|つく}れます'
             },
             {
               id: 'd',
-              label: { en: 'Food', vi: 'Đồ ăn' },
-              ja: '{食|た}べ{物|もの}'
+              label: { en: 'Repair glasses', vi: 'Sửa được kính' },
+              ja: '{眼|め}{鏡|がね}が {直|なお}せます'
             }
           ],
-          correctId: 'a'
+          correctId: 'b'
         },
         {
           id: 'q2',
           question: {
-            en: 'Where do gadgets like that exist?',
-            vi: 'Những bảo bối như thế có ở đâu?'
+            en: 'What can you see when you put on the old glasses?',
+            vi: 'Đeo cái kính cũ vào thì nhìn thấy gì?'
           },
-          ja: 'そんな {道|どう}{具|ぐ}は どこに ありますか。',
-
+          ja: '{古|ふる}い {眼|め}{鏡|がね}を かけると、{何|なに}が {見|み}えますか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Only in the manga', vi: 'Chỉ trong truyện tranh' },
-              ja: '{漫|まん}{画|が}の {中|なか}'
+              label: { en: 'Beautiful fireworks', vi: 'Pháo hoa đẹp' },
+              ja: 'きれいな {花|はな}{火|び}'
             },
             {
               id: 'b',
-              label: { en: 'At a department store', vi: 'Ở trung tâm thương mại' },
-              ja: 'デパート'
+              label: { en: 'Other birds', vi: 'Những con chim khác' },
+              ja: 'ほかの {鳥|とり}'
             },
             {
               id: 'c',
-              label: { en: 'At school', vi: 'Ở trường học' },
-              ja: '{学|がっ}{校|こう}'
+              label: { en: 'A red umbrella', vi: 'Cái ô màu đỏ' },
+              ja: '{赤|あか}い {傘|かさ}'
             },
             {
               id: 'd',
-              label: { en: 'At a shop by the station', vi: 'Ở cửa hàng trước ga' },
-              ja: '{駅|えき}{前|まえ}の {店|みせ}'
+              label: { en: 'The town of long ago', vi: 'Thị trấn ngày xưa' },
+              ja: '{昔|むかし}の {町|まち}'
             }
           ],
+          correctId: 'd'
+        },
+        {
+          id: 'q3',
+          question: {
+            en: 'How long can the red umbrella be used in a day?',
+            vi: 'Mỗi ngày dùng được cái ô đỏ bao lâu?'
+          },
+          ja: '{赤|あか}い {傘|かさ}は、1{日|にち}に どのくらい {使|つか}えますか。',
+          choices: [
+            {
+              id: 'a',
+              label: { en: 'Only ten minutes', vi: 'Chỉ 10 phút' },
+              ja: '10{分|ぷん}だけ'
+            },
+            {
+              id: 'b',
+              label: { en: 'Only one hour', vi: 'Chỉ 1 tiếng' },
+              ja: '1{時|じ}{間|かん}だけ'
+            },
+            {
+              id: 'c',
+              label: { en: 'Only in the evening', vi: 'Chỉ buổi tối' },
+              ja: '{晩|ばん}だけ'
+            },
+            { id: 'd', label: { en: 'Anytime', vi: 'Lúc nào cũng được' }, ja: 'いつでも' }
+          ],
           correctId: 'a'
+        },
+        {
+          id: 'q4',
+          question: {
+            en: 'What did Popo do on the summer evening?',
+            vi: 'Tối mùa hè, Popo đã làm gì?'
+          },
+          ja: '{夏|なつ}の {晩|ばん}、ポポは {何|なに}を しましたか。',
+          choices: [
+            {
+              id: 'a',
+              label: { en: 'He watched fireworks from home', vi: 'Xem pháo hoa từ nhà' },
+              ja: 'うちから {花|はな}{火|び}を {見|み}ました'
+            },
+            {
+              id: 'b',
+              label: { en: 'He went to the sea alone', vi: 'Đi biển một mình' },
+              ja: '{一|ひと}{人|り}で {海|うみ}へ {行|い}きました'
+            },
+            {
+              id: 'c',
+              label: {
+                en: 'He flew in the sky with the children',
+                vi: 'Bay trên trời cùng bọn trẻ'
+              },
+              ja: '{子|こ}どもたちと {空|そら}を {飛|と}びました'
+            },
+            {
+              id: 'd',
+              label: { en: 'He read a book to the children', vi: 'Đọc sách cho bọn trẻ' },
+              ja: '{子|こ}どもたちに {本|ほん}を {読|よ}みました'
+            }
+          ],
+          correctId: 'c'
         }
       ]
     }
@@ -1033,26 +1172,6 @@ export const n4Lesson27: Lesson = {
           ja: 'コンサートチケットの{販|はん}{売|ばい}',
 
           meaning: { en: 'Concert ticket sales', vi: 'Bán vé concert' }
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { en: 'Proper nouns', vi: 'Tên riêng' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: '{法|ほう}{隆|りゅう}{寺|じ}',
-          partOfSpeech: 'noun',
-          meaning: { en: 'Hōryūji Temple (Nara)', vi: 'Chùa Hōryūji (Nara)' }
-        },
-        {
-          word: 'ドラえもん',
-          partOfSpeech: 'noun',
-          meaning: {
-            en: 'Doraemon (manga character name)',
-            vi: 'Doraemon (tên nhân vật truyện tranh)'
-          }
         }
       ]
     }
