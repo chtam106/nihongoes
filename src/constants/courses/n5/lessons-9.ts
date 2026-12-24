@@ -58,7 +58,7 @@ export const n5Lesson9: Lesson = {
       partOfSpeech: 'noun',
       meaning: {
         en: 'dish, cooking (~を します: to cook)',
-        vi: 'món ăn, nấu ăn (~を します: nấu ăn)'
+        vi: 'món ăn, việc nấu ăn (~を します: nấu ăn)'
       }
     },
     {
@@ -213,7 +213,7 @@ export const n5Lesson9: Lesson = {
     {
       word: '{妻|つま}',
       partOfSpeech: 'noun',
-      meaning: { en: 'my wife', vi: 'vợ tôi' }
+      meaning: { en: 'my wife (also かない)', vi: 'vợ tôi (cũng nói かない)' }
     },
     {
       word: '{子|こ}ども',
@@ -320,8 +320,8 @@ export const n5Lesson9: Lesson = {
   ],
   conversation: [
     {
-      id: 'conv-lesson9-concert',
-      title: { en: 'Concert invitation', vi: 'Mời đi hòa nhạc' },
+      id: 'conv-lesson9-kabuki',
+      title: { en: 'An invitation to kabuki', vi: 'Mời đi xem kabuki' },
       speakers: [
         { id: 'tom', name: 'トム', gender: 'male' },
         { id: 'yuki', name: 'ユキ', gender: 'female' }
@@ -329,36 +329,26 @@ export const n5Lesson9: Lesson = {
       lines: [
         {
           speakerId: 'tom',
-          ja: 'ユキさん、トムです。',
-          meaning: { en: 'Yuki, this is Tom.', vi: 'Yuki à, Tom đây.' }
+          ja: 'ユキさん、{歌|か}{舞|ぶ}{伎|き}が {好|す}きですか。',
+          meaning: { en: 'Yuki, do you like kabuki?', vi: 'Yuki, chị có thích kabuki không?' }
         },
         {
           speakerId: 'yuki',
-          ja: 'あ、トムさん。',
-          meaning: { en: 'Oh, Tom.', vi: 'A, anh Tom.' }
+          ja: 'ええ、{好|す}きです。',
+          meaning: { en: 'Yes, I do.', vi: 'Vâng, tôi thích.' }
         },
         {
           speakerId: 'tom',
-          ja: 'クラシックの コンサートの チケットが あります。いっしょに いかがですか。',
+          ja: '{土|ど}{曜|よう}{日|び}の チケットが あります。いっしょに いかがですか。',
           meaning: {
-            en: 'I have tickets to a classical concert. Would you like to join me?',
-            vi: 'Tôi có vé hòa nhạc cổ điển. Chị đi cùng tôi nhé?'
+            en: 'I have tickets for Saturday. Would you like to join me?',
+            vi: 'Tôi có vé thứ Bảy. Chị đi cùng tôi nhé?'
           }
         },
         {
           speakerId: 'yuki',
-          ja: 'いいですね。いつですか。',
-          meaning: { en: 'That sounds nice. When is it?', vi: 'Hay đấy. Khi nào ạ?' }
-        },
-        {
-          speakerId: 'tom',
-          ja: '{来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び}の {晩|ばん}です。',
-          meaning: { en: 'Friday night next week.', vi: 'Tối thứ Sáu tuần sau.' }
-        },
-        {
-          speakerId: 'yuki',
-          ja: '{金|きん}{曜|よう}{日|び}は ちょっと……。',
-          meaning: { en: 'Friday is a bit...', vi: 'Thứ Sáu thì hơi...' }
+          ja: 'ああ、{土|ど}{曜|よう}{日|び}は ちょっと……。',
+          meaning: { en: 'Oh, Saturday is a bit...', vi: 'À, thứ Bảy thì hơi...' }
         },
         {
           speakerId: 'tom',
@@ -367,27 +357,17 @@ export const n5Lesson9: Lesson = {
         },
         {
           speakerId: 'yuki',
-          ja: '{残|ざん}{念|ねん}ですが、{約|やく}{束|そく}が ありますから。',
+          ja: '{残|ざん}{念|ねん}ですが、アルバイトが ありますから。また {今|こん}{度|ど} お{願|ねが}いします。',
           meaning: {
-            en: 'I am sorry, but I already have an appointment.',
-            vi: 'Tiếc quá, tôi có hẹn rồi.'
+            en: 'I am sorry, but I have my part-time job. Another time, please.',
+            vi: 'Tiếc quá, tôi có việc làm thêm. Hẹn anh lần sau vậy.'
           }
-        },
-        {
-          speakerId: 'tom',
-          ja: 'そうですか。',
-          meaning: { en: 'I see.', vi: 'Thế à.' }
-        },
-        {
-          speakerId: 'yuki',
-          ja: 'また {今|こん}{度|ど} お{願|ねが}いします。',
-          meaning: { en: 'Another time, please.', vi: 'Hẹn lần sau vậy.' }
         }
       ]
     },
     {
       id: 'conv-lesson9-hobbies',
-      title: { en: 'Sports and music', vi: 'Thể thao và âm nhạc' },
+      title: { en: 'Films and karaoke', vi: 'Phim và karaoke' },
       speakers: [
         { id: 'ken', name: 'ケン', gender: 'male' },
         { id: 'lin', name: 'リン', gender: 'female' }
@@ -395,28 +375,31 @@ export const n5Lesson9: Lesson = {
       lines: [
         {
           speakerId: 'ken',
-          ja: 'リンさんは どんな スポーツが {好|す}きですか。',
-          meaning: { en: 'Lin, what sports do you like?', vi: 'Lin thích môn thể thao nào?' }
+          ja: 'リンさんは どんな {映|えい}{画|が}が {好|す}きですか。',
+          meaning: { en: 'Lin, what kind of films do you like?', vi: 'Lin thích loại phim nào?' }
         },
         {
           speakerId: 'lin',
-          ja: 'テニスが {好|す}きです。ケンさんは？',
-          meaning: { en: 'I like tennis. How about you, Ken?', vi: 'Tôi thích quần vợt. Còn Ken?' }
+          ja: '{日|に}{本|ほん}の {映|えい}{画|が}が {好|す}きです。ケンさんは？',
+          meaning: {
+            en: 'I like Japanese films. How about you, Ken?',
+            vi: 'Tôi thích phim Nhật. Còn Ken?'
+          }
         },
         {
           speakerId: 'ken',
-          ja: 'サッカーが {好|す}きです。{音|おん}{楽|がく}は どうですか。',
+          ja: 'アメリカの {映|えい}{画|が}が {好|す}きです。カラオケは どうですか。',
           meaning: {
-            en: 'I like soccer. How about music?',
-            vi: 'Tôi thích bóng đá. Còn âm nhạc thì sao?'
+            en: 'I like American films. How about karaoke?',
+            vi: 'Tôi thích phim Mỹ. Còn karaoke thì sao?'
           }
         },
         {
           speakerId: 'lin',
-          ja: 'ジャズが {好|す}きです。カラオケは あまり {好|す}きじゃ ありません。',
+          ja: 'カラオケは あまり {好|す}きじゃ ありません。{歌|うた}が {下|へ}{手|た}ですから。',
           meaning: {
-            en: 'I like jazz. I do not like karaoke very much.',
-            vi: 'Tôi thích jazz. Karaoke thì không thích lắm.'
+            en: 'I do not like karaoke very much. I am bad at singing.',
+            vi: 'Karaoke thì tôi không thích lắm. Vì tôi hát kém.'
           }
         }
       ]
@@ -463,21 +446,21 @@ export const n5Lesson9: Lesson = {
           meaning: { en: 'Maria is good at cooking.', vi: 'Chị Maria nấu ăn giỏi.' }
         },
         {
-          ja: '{私|わたし}は {車|くるま}が あります。',
-          meaning: { en: 'I have a car.', vi: 'Tôi có ô tô.' }
+          ja: '{私|わたし}は {日|に}{本|ほん}{語|ご}の {辞|じ}{書|しょ}が あります。',
+          meaning: { en: 'I have a Japanese dictionary.', vi: 'Tôi có từ điển tiếng Nhật.' }
         }
       ],
 
       clozes: [
         {
-          before: 'わたしは イタリア{料|りょう}{理|り}',
+          before: '{私|わたし}は イタリア{料|りょう}{理|り}',
           answer: 'が',
           after: ' {好|す}きです。',
           distractors: ['を', 'に', 'で'],
           meaning: { en: 'I like Italian food.', vi: 'Tôi thích món Ý.' }
         },
         {
-          before: 'わたしは {日|に}{本|ほん}{語|ご}',
+          before: '{私|わたし}は {日|に}{本|ほん}{語|ご}',
           answer: 'が',
           after: ' わかります。',
           distractors: ['を', 'に', 'で'],
@@ -503,15 +486,15 @@ export const n5Lesson9: Lesson = {
 
       examples: [
         {
-          ja: 'わたしは イタリア{料|りょう}{理|り}が {好|す}きです。',
+          ja: '{私|わたし}は イタリア{料|りょう}{理|り}が {好|す}きです。',
           meaning: { en: 'I like Italian food.', vi: 'Tôi thích món Ý.' }
         },
         {
-          ja: 'わたしは {日|に}{本|ほん}{語|ご}が わかります。',
+          ja: '{私|わたし}は {日|に}{本|ほん}{語|ご}が わかります。',
           meaning: { en: 'I understand Japanese.', vi: 'Tôi hiểu tiếng Nhật.' }
         },
         {
-          ja: 'わたしは {車|くるま}が あります。',
+          ja: '{私|わたし}は {車|くるま}が あります。',
           meaning: { en: 'I have a car.', vi: 'Tôi có xe.' }
         },
         {
@@ -592,8 +575,8 @@ export const n5Lesson9: Lesson = {
       examples: [],
       answers: {
         explanation: {
-          en: 'Answer by naming a specific item or category.',
-          vi: 'Trả lời bằng cách nêu một mục hoặc loại cụ thể.'
+          en: 'Besides answering with an adjective as in lesson 8, you can name a specific item or category.',
+          vi: 'Ngoài cách trả lời bằng tính từ như bài 8, có thể nêu một mục hoặc loại cụ thể.'
         },
         examples: [
           {
@@ -626,7 +609,7 @@ export const n5Lesson9: Lesson = {
           ja: '{漢|かん}{字|じ}が {全|ぜん}{然|ぜん} わかりません。',
           meaning: {
             en: "I don't understand kanji at all.",
-            vi: 'Tôi hoàn toàn không hiểu chữ kanji.'
+            vi: 'Tôi hoàn toàn không hiểu chữ Hán.'
           }
         }
       ],
@@ -637,7 +620,7 @@ export const n5Lesson9: Lesson = {
           answer: 'よく',
           after: ' わかります。',
           distractors: ['あまり', '{全|ぜん}{然|ぜん}', 'たくさん'],
-          meaning: { en: 'I understand English well.', vi: 'Tôi hiểu tiếng Anh rõ.' }
+          meaning: { en: 'I understand English well.', vi: 'Tôi hiểu rõ tiếng Anh.' }
         },
         {
           before: '{英|えい}{語|ご}が ',
@@ -660,8 +643,8 @@ export const n5Lesson9: Lesson = {
       highlights: ['よく', 'だいたい', 'たくさん', '少し', 'あまり', '全然'],
       title: { en: 'Degree and quantity adverbs', vi: 'Phó từ mức độ và số lượng' },
       explanation: {
-        en: 'Place these adverbs before the verb. {少|すこ}し, あまり and {全|ぜん}{然|ぜん} can also go before an adjective. だいたい and {少|すこ}し work in affirmative sentences; あまり and {全|ぜん}{然|ぜん} need a negative verb or adjective. よく takes both: よく わかりません is "do not understand well". よく わかります is "understand well", while よく します and よく {行|い}きます are "often do" and "often go". たくさん means a large amount and goes with あります and many other verbs (たくさん {食|た}べます).',
-        vi: 'Đặt các phó từ này trước động từ. Riêng {少|すこ}し, あまり, {全|ぜん}{然|ぜん} còn đứng trước được tính từ. だいたい, {少|すこ}し dùng trong câu khẳng định, còn あまり, {全|ぜん}{然|ぜん} đi với thể phủ định của động từ và tính từ. よく dùng được cả hai: よく わかりません là "không hiểu rõ". よく わかります là "hiểu rõ", còn よく します, よく {行|い}きます là "hay làm", "hay đi". たくさん chỉ số lượng nhiều, đi với あります và nhiều động từ khác (たくさん {食|た}べます).'
+        en: 'Place these adverbs before the verb. {少|すこ}し, あまり and {全|ぜん}{然|ぜん} can also go before an adjective. These three show both degree ({少|すこ}し わかります: understand a little) and quantity ({少|すこ}し あります: have a little). だいたい and {少|すこ}し work in affirmative sentences; あまり and {全|ぜん}{然|ぜん} need a negative verb or adjective. よく takes both: よく わかりません is "do not understand well". よく わかります is "understand well", while よく します and よく {行|い}きます are "often do" and "often go". たくさん means a large amount and goes with あります and many other verbs (たくさん {食|た}べます).',
+        vi: 'Đặt các phó từ này trước động từ. Riêng {少|すこ}し, あまり, {全|ぜん}{然|ぜん} còn đứng trước được tính từ. Ba từ này chỉ cả mức độ ({少|すこ}し わかります: hiểu một chút) lẫn số lượng ({少|すこ}し あります: có một ít). だいたい, {少|すこ}し dùng trong câu khẳng định, còn あまり, {全|ぜん}{然|ぜん} đi với thể phủ định của động từ và tính từ. よく dùng được cả hai: よく わかりません là "không hiểu rõ". よく わかります là "hiểu rõ", còn よく します, よく {行|い}きます là "hay làm", "hay đi". たくさん chỉ số lượng nhiều, đi với あります và nhiều động từ khác (たくさん {食|た}べます).'
       },
 
       examples: [
@@ -670,7 +653,7 @@ export const n5Lesson9: Lesson = {
           meaning: { en: 'I understand English well.', vi: 'Tôi hiểu rõ tiếng Anh.' }
         },
         {
-          ja: '{友|とも}だちと よく テニスを します。',
+          ja: '{友|とも}{達|だち}と よく テニスを します。',
           meaning: {
             en: 'I often play tennis with a friend.',
             vi: 'Tôi hay chơi quần vợt với bạn bè.'
@@ -697,6 +680,17 @@ export const n5Lesson9: Lesson = {
         {
           ja: 'お{金|かね}が たくさん あります。',
           meaning: { en: 'I have a lot of money.', vi: 'Tôi có nhiều tiền.' }
+        },
+        {
+          ja: '{今日|きょう}は {少|すこ}し {寒|さむ}いです。',
+          meaning: { en: 'It is a little cold today.', vi: 'Hôm nay hơi lạnh.' }
+        },
+        {
+          ja: 'この {本|ほん}は {全|ぜん}{然|ぜん} おもしろくないです。',
+          meaning: {
+            en: 'This book is not interesting at all.',
+            vi: 'Quyển sách này không hay chút nào.'
+          }
         },
         {
           ja: 'お{金|かね}が {全|ぜん}{然|ぜん} ありません。',
@@ -800,7 +794,7 @@ export const n5Lesson9: Lesson = {
           ja: '{用|よう}{事|じ}が ありましたから。',
           meaning: {
             en: 'Because I had something to do. (answer to "Why didn\'t you come yesterday?")',
-            vi: 'Vì tôi có việc bận. (trả lời câu "Sao hôm qua bạn không đến?")'
+            vi: 'Vì hôm qua tôi có việc bận. (trả lời câu "Sao hôm qua bạn không đến?")'
           }
         }
       ],
@@ -816,7 +810,7 @@ export const n5Lesson9: Lesson = {
           }
         },
         {
-          before: '「きょうは {早|はや}く {帰|かえ}ります。」「',
+          before: '「{今日|きょう}は {早|はや}く {帰|かえ}ります。」「',
           answer: 'どうして',
           after: 'ですか。」',
           distractors: ['どう', 'どこ', 'いつ'],
@@ -866,7 +860,7 @@ export const n5Lesson9: Lesson = {
             dialogueGroup: 'qa-9-5-1'
           },
           {
-            ja: 'きょうは {早|はや}く {帰|かえ}ります。',
+            ja: '{今日|きょう}は {早|はや}く {帰|かえ}ります。',
             meaning: { en: 'I will go home early today.', vi: 'Hôm nay tôi về sớm.' },
 
             dialogueGroup: 'qa-9-5-2'
@@ -880,7 +874,7 @@ export const n5Lesson9: Lesson = {
             ja: '{子|こ}どもの {誕|たん}{生|じょう}{日|び}ですから。',
             meaning: {
               en: "Because it is my child's birthday.",
-              vi: 'Vì hôm nay sinh nhật con tôi.'
+              vi: 'Vì hôm nay là sinh nhật con tôi.'
             },
 
             dialogueGroup: 'qa-9-5-2'
@@ -897,18 +891,18 @@ export const n5Lesson9: Lesson = {
 
       lines: [
         {
-          ja: 'わたしは {旅|りょ}{行|こう}が {好|す}きです。',
+          ja: '{私|わたし}は {旅|りょ}{行|こう}が {好|す}きです。',
           meaning: { en: 'I like traveling.', vi: 'Tôi thích du lịch.' }
         },
         {
-          ja: '{友|とも}だちは スポーツが {好|す}きです。{野|や}{球|きゅう}を よく します。',
+          ja: '{友|とも}{達|だち}は スポーツが {好|す}きです。{野|や}{球|きゅう}を よく します。',
           meaning: {
             en: 'My friend likes sports. He often plays baseball.',
             vi: 'Bạn tôi thích thể thao. Bạn ấy hay chơi bóng chày.'
           }
         },
         {
-          ja: 'わたしは {野|や}{球|きゅう}が あまり {好|す}きじゃ ありません。',
+          ja: '{私|わたし}は {野|や}{球|きゅう}が あまり {好|す}きじゃ ありません。',
           meaning: {
             en: 'I do not like baseball very much.',
             vi: 'Tôi không thích bóng chày lắm.'
@@ -1101,7 +1095,7 @@ export const n5Lesson9: Lesson = {
           meaning: { en: 'I always go home at 6.', vi: 'Ngày nào tôi cũng về lúc 6 giờ.' }
         },
         {
-          ja: 'きょうは {子|こ}どもの {誕|たん}{生|じょう}{日|び}ですから、4{時|じ}に {帰|かえ}ります。',
+          ja: '{今日|きょう}は {子|こ}どもの {誕|たん}{生|じょう}{日|び}ですから、4{時|じ}に {帰|かえ}ります。',
           meaning: {
             en: 'Today is my child\u0027s birthday, so I am going home at 4.',
             vi: 'Hôm nay là sinh nhật con nên tôi về lúc 4 giờ.'
@@ -1129,7 +1123,7 @@ export const n5Lesson9: Lesson = {
             en: 'Why is the speaker going home early today?',
             vi: 'Hôm nay người nói về sớm vì sao?'
           },
-          ja: 'きょうは どうして {早|はや}く {帰|かえ}りますか。',
+          ja: '{今日|きょう}は どうして {早|はや}く {帰|かえ}りますか。',
 
           choices: [
             {

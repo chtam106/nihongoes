@@ -86,7 +86,7 @@ export const n5Lesson8: Lesson = {
       partOfSpeech: 'adjective',
       meaning: {
         en: 'old (not used for a person\u0027s age)',
-        vi: 'cũ (đồ vật, nhà cửa); cổ (thành phố, chùa)'
+        vi: 'cũ (đồ vật, nhà cửa); cổ (thành phố, chùa); không dùng cho tuổi người'
       }
     },
     {
@@ -103,6 +103,11 @@ export const n5Lesson8: Lesson = {
       word: '{暑|あつ}い',
       partOfSpeech: 'adjective',
       meaning: { en: 'hot (weather)', vi: 'nóng (thời tiết)' }
+    },
+    {
+      word: '{熱|あつ}い',
+      partOfSpeech: 'adjective',
+      meaning: { en: 'hot (to the touch)', vi: 'nóng (đồ vật, đồ ăn uống)' }
     },
     {
       word: '{寒|さむ}い',
@@ -256,6 +261,12 @@ export const n5Lesson8: Lesson = {
   ],
   phrases: [
     {
+      word: '〜が、〜',
+      partOfSpeech: 'particle',
+      meaningPartOfSpeech: { en: 'conjunction', vi: 'conjunction' },
+      meaning: { en: '~, but ~ (links two sentences)', vi: '~, nhưng ~ (nối hai câu)' }
+    },
+    {
       word: 'お{元|げん}{気|き}ですか。',
       partOfSpeech: 'expression',
       meaning: { en: 'How are you?', vi: 'Anh/Chị có khỏe không?' }
@@ -279,7 +290,10 @@ export const n5Lesson8: Lesson = {
     {
       word: 'けっこうです。',
       partOfSpeech: 'expression',
-      meaning: { en: 'No thank you, I am fine.', vi: 'Không, đủ rồi ạ.' }
+      meaning: {
+        en: 'That is enough, thank you. (declining more)',
+        vi: 'Đủ rồi ạ. (từ chối khi được mời thêm)'
+      }
     },
     {
       word: 'もう ～ですね。',
@@ -314,44 +328,44 @@ export const n5Lesson8: Lesson = {
   ],
   conversation: [
     {
-      id: 'conv-lesson8-life-in-japan',
-      title: { en: 'Life in Japan', vi: 'Cuộc sống ở Nhật' },
+      id: 'conv-lesson8-life-in-osaka',
+      title: { en: 'Life in Osaka', vi: 'Cuộc sống ở Osaka' },
       speakers: [
         { id: 'yuki', name: 'ユキ', gender: 'female' },
-        { id: 'tom', name: 'トム', gender: 'male' }
+        { id: 'ken', name: 'ケン', gender: 'male' }
       ],
       lines: [
         {
           speakerId: 'yuki',
-          ja: 'トムさん、{日|に}{本|ほん}の {生|せい}{活|かつ}は どうですか。',
+          ja: 'ケンさん、{大|おお}{阪|さか}の {生|せい}{活|かつ}は どうですか。',
+          meaning: { en: 'Ken, how is life in Osaka?', vi: 'Ken, cuộc sống ở Osaka thế nào?' }
+        },
+        {
+          speakerId: 'ken',
+          ja: 'そうですね。{仕|し}{事|ごと}は {難|むずか}しいですが、{毎|まい}{日|にち} {楽|たの}しいです。',
           meaning: {
-            en: 'Tom, how is life in Japan?',
-            vi: 'Tom, cuộc sống ở Nhật thế nào?'
+            en: 'Well... Work is difficult, but every day is fun.',
+            vi: 'Ừm... Công việc khó nhưng ngày nào cũng vui.'
           }
         },
         {
-          speakerId: 'tom',
-          ja: 'とても {楽|たの}しいです。',
-          meaning: { en: 'It is very fun.', vi: 'Rất vui.' }
-        },
-        {
           speakerId: 'yuki',
-          ja: 'お{仕|し}{事|ごと}は どうですか。',
-          meaning: { en: 'How is work?', vi: 'Công việc thế nào?' }
+          ja: '{大|おお}{阪|さか}は どんな {町|まち}ですか。',
+          meaning: { en: 'What kind of city is Osaka?', vi: 'Osaka là thành phố như thế nào?' }
         },
         {
-          speakerId: 'tom',
-          ja: 'そうですね。{忙|いそが}しいですが、おもしろいです。',
+          speakerId: 'ken',
+          ja: 'とても にぎやかな {町|まち}です。そして、{食|た}べ{物|もの}も おいしいです。',
           meaning: {
-            en: 'Well... It is busy, but interesting.',
-            vi: 'Ừm... Bận rộn nhưng thú vị.'
+            en: 'It is a very lively city. And the food is good too.',
+            vi: 'Là thành phố rất náo nhiệt. Và đồ ăn cũng ngon.'
           }
         }
       ]
     },
     {
-      id: 'conv-lesson8-coffee',
-      title: { en: 'Offering coffee', vi: 'Mời cà phê' },
+      id: 'conv-lesson8-tea',
+      title: { en: 'Offering tea', vi: 'Mời trà' },
       speakers: [
         { id: 'mai', name: 'マイ', gender: 'female' },
         { id: 'alex', name: 'アレックス', gender: 'male' }
@@ -359,21 +373,26 @@ export const n5Lesson8: Lesson = {
       lines: [
         {
           speakerId: 'mai',
-          ja: 'コーヒー、もう {一|いっ}{杯|ぱい} いかがですか。',
+          ja: 'お{茶|ちゃ}、もう {一|いっ}{杯|ぱい} いかがですか。',
           meaning: {
-            en: 'Would you like another cup of coffee?',
-            vi: 'Bạn dùng thêm một ly cà phê nữa nhé?'
+            en: 'Would you like another cup of tea?',
+            vi: 'Bạn dùng thêm một chén trà nữa nhé?'
           }
+        },
+        {
+          speakerId: 'alex',
+          ja: 'ありがとう ございます。いただきます。',
+          meaning: { en: 'Thank you. Yes, please.', vi: 'Cảm ơn bạn. Tôi xin phép dùng ạ.' }
+        },
+        {
+          speakerId: 'mai',
+          ja: 'パンは いかがですか。',
+          meaning: { en: 'Would you like some bread?', vi: 'Bạn dùng bánh mì nhé?' }
         },
         {
           speakerId: 'alex',
           ja: 'いいえ、けっこうです。',
           meaning: { en: 'No thank you, I am fine.', vi: 'Không, đủ rồi ạ.' }
-        },
-        {
-          speakerId: 'mai',
-          ja: 'そうですか。',
-          meaning: { en: 'I see.', vi: 'Thế à.' }
         }
       ]
     },
@@ -388,23 +407,24 @@ export const n5Lesson8: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          ja: 'もう 6{時|じ}ですね。',
-          meaning: { en: 'It is already 6 o\u0027clock, is it not?', vi: 'Đã 6 giờ rồi nhỉ.' }
+          ja: 'あ、もう 9{時|じ}ですね。',
+          meaning: { en: "Oh, it is already 9 o'clock.", vi: 'Ồ, đã 9 giờ rồi nhỉ.' }
         },
         {
           speakerId: 'ken',
-          ja: 'そろそろ {失|しつ}{礼|れい}します。',
-          meaning: { en: 'I must be going now.', vi: 'Cũng đến lúc tôi phải xin phép về rồi ạ.' }
-        },
-        {
-          speakerId: 'yuki',
-          ja: 'そうですか。',
-          meaning: { en: 'I see.', vi: 'Thế à.' }
+          ja: 'そうですね。そろそろ {失|しつ}{礼|れい}します。',
+          meaning: {
+            en: 'So it is. We must be going now.',
+            vi: 'Ừ nhỉ. Cũng đến lúc tôi phải xin phép về rồi ạ.'
+          }
         },
         {
           speakerId: 'lin',
-          ja: '{今日|きょう}は ありがとう ございました。',
-          meaning: { en: 'Thank you for today.', vi: 'Hôm nay cảm ơn chị rất nhiều.' }
+          ja: 'ごちそうさまでした。ありがとう ございました。',
+          meaning: {
+            en: 'Thank you for the meal. Thank you very much.',
+            vi: 'Cảm ơn chị vì bữa ăn ngon. Cảm ơn chị rất nhiều.'
+          }
         },
         {
           speakerId: 'yuki',
@@ -426,11 +446,11 @@ export const n5Lesson8: Lesson = {
           meaning: { en: 'This town is quiet.', vi: 'Thị trấn này yên tĩnh.' }
         },
         {
-          ja: '{富|ふ}{士|じ}{山|さん}は {高|たか}いです。',
-          meaning: { en: 'Mount Fuji is high.', vi: 'Núi Phú Sĩ cao.' }
+          ja: 'この かばんは {高|たか}いです。',
+          meaning: { en: 'This bag is expensive.', vi: 'Cái túi này đắt.' }
         },
         {
-          ja: 'きょうは {寒|さむ}くないです。',
+          ja: '{今日|きょう}は {寒|さむ}くないです。',
           meaning: { en: "It isn't cold today.", vi: 'Hôm nay trời không lạnh.' }
         },
         {
@@ -505,8 +525,8 @@ export const n5Lesson8: Lesson = {
       ],
       answers: {
         explanation: {
-          en: 'Add か to ask. Answer with the adjective itself: はい、～です or いいえ、～じゃ ありません / ～くないです, not そうです.',
-          vi: 'Thêm か để hỏi. Trả lời bằng chính tính từ: はい、～です hoặc いいえ、～じゃ ありません / ～くないです, không dùng そうです.'
+          en: 'Add か to ask. Answer with the adjective itself: はい、～です or いいえ、～じゃ ありません / ～くないです, not そうです or ちがいます.',
+          vi: 'Thêm か để hỏi. Trả lời bằng chính tính từ: はい、～です hoặc いいえ、～じゃ ありません / ～くないです, không dùng そうです hay ちがいます.'
         },
         examples: [
           {
@@ -596,6 +616,13 @@ export const n5Lesson8: Lesson = {
           meaning: { en: 'Mt. Fuji is a high mountain.', vi: 'Núi Phú Sĩ là núi cao.' }
         },
         {
+          ja: 'きのう おもしろい {映|えい}{画|が}を {見|み}ました。',
+          meaning: {
+            en: 'I watched an interesting film yesterday.',
+            vi: 'Hôm qua tôi đã xem một bộ phim hay.'
+          }
+        },
+        {
           ja: 'ワット{先|せん}{生|せい}は {親|しん}{切|せつ}な {先|せん}{生|せい}です。',
           meaning: { en: 'Mr. Watt is a kind teacher.', vi: 'Thầy Watt là thầy giáo tốt bụng.' }
         }
@@ -624,7 +651,7 @@ export const n5Lesson8: Lesson = {
           distractors: ['から', 'と', 'も'],
           meaning: {
             en: 'The dormitory is old but convenient.',
-            vi: 'Ký túc xá thì cũ nhưng tiện lợi.'
+            vi: 'Kí túc xá thì cũ nhưng tiện lợi.'
           }
         },
         {
@@ -731,17 +758,17 @@ export const n5Lesson8: Lesson = {
       pattern: 'N は どう ですか',
       flashcardSentences: [
         {
-          ja: '{新|あたら}しい {仕|し}{事|ごと}は どうですか。',
+          ja: '{新|あたら}しい かばんは どうですか。',
           meaning: {
-            en: 'How is your new job? (friendly, not very formal)',
-            vi: 'Công việc mới thế nào? (hỏi thân thiện, không quá trang trọng)'
+            en: 'How is your new bag? (friendly, not very formal)',
+            vi: 'Cái túi mới thế nào? (hỏi thân thiện, không quá trang trọng)'
           }
         },
         {
-          ja: 'とても {楽|たの}しいです。',
+          ja: 'とても {便|べん}{利|り}です。',
           meaning: {
-            en: 'It\'s a lot of fun. (answer to "How is your new job?")',
-            vi: 'Rất vui. (trả lời câu "Công việc mới thế nào?")'
+            en: 'It\'s very handy. (answer to "How is your new bag?")',
+            vi: 'Rất tiện lợi. (trả lời câu "Cái túi mới thế nào?")'
           }
         }
       ],
@@ -765,7 +792,7 @@ export const n5Lesson8: Lesson = {
           answer: 'どう',
           after: 'ですか。',
           distractors: ['どんな', 'どれ', 'どこ'],
-          meaning: { en: 'How is the dormitory?', vi: 'Ký túc xá thế nào?' }
+          meaning: { en: 'How is the dormitory?', vi: 'Kí túc xá thế nào?' }
         }
       ],
       highlights: ['どう', 'です', 'か'],
@@ -856,8 +883,8 @@ export const n5Lesson8: Lesson = {
       highlights: ['どんな', 'は', 'です', 'か'],
       title: { en: 'What kind of (どんな)', vi: 'Như thế nào (どんな)' },
       explanation: {
-        en: 'どんな asks what kind of person, place, or thing something is. It modifies the noun that follows.',
-        vi: 'どんな hỏi người, nơi chốn hoặc vật thể thuộc loại nào. Nó bổ nghĩa cho danh từ đứng sau.'
+        en: 'どんな asks what a person, place or thing is like (its nature or state). It comes right before the noun.',
+        vi: 'どんな hỏi người, nơi chốn hoặc đồ vật như thế nào (tính chất, trạng thái). Nó đứng ngay trước danh từ.'
       },
       examples: [],
       answers: {
@@ -898,113 +925,104 @@ export const n5Lesson8: Lesson = {
   ],
   reading: [
     {
-      id: 'reading-lesson8-sakura',
-      title: { en: 'Cherry blossoms', vi: 'Hoa anh đào' },
-      titleJa: '{桜|さくら}',
-
+      id: 'reading-lesson8-kyoto',
+      title: { en: 'Kyoto', vi: 'Kyoto' },
+      titleJa: '{京|きょう}{都|と}',
       lines: [
         {
-          ja: '{桜|さくら}は きれいな {花|はな}です。',
+          ja: '{先|せん}{週|しゅう} {友|とも}{達|だち}と {京|きょう}{都|と}へ {行|い}きました。',
           meaning: {
-            en: 'Cherry blossoms are beautiful flowers.',
-            vi: 'Hoa anh đào là loài hoa đẹp.'
+            en: 'Last week I went to Kyoto with a friend.',
+            vi: 'Tuần trước tôi đã đi Kyoto với bạn bè.'
           }
         },
         {
-          ja: '{富|ふ}{士|じ}{山|さん}は {高|たか}い {山|やま}です。',
-          meaning: { en: 'Mt. Fuji is a high mountain.', vi: 'Núi Phú Sĩ là núi cao.' }
+          ja: '{京|きょう}{都|と}は とても きれいな {町|まち}です。',
+          meaning: { en: 'Kyoto is a very beautiful city.', vi: 'Kyoto là thành phố rất đẹp.' }
         },
         {
-          ja: '{奈|な}{良|ら}{公|こう}{園|えん}は {静|しず}かです。',
-          meaning: { en: 'Nara Park is quiet.', vi: 'Công viên Nara yên tĩnh.' }
+          ja: '{金|きん}{閣|かく}{寺|じ}で {写|しゃ}{真|しん}を {撮|と}りました。とても {有|ゆう}{名|めい}な {所|ところ}です。',
+          meaning: {
+            en: 'I took photos at Kinkaku-ji. It is a very famous place.',
+            vi: 'Tôi đã chụp ảnh ở chùa Kinkaku. Đó là nơi rất nổi tiếng.'
+          }
         },
         {
-          ja: '{金|きん}{閣|かく}{寺|じ}は とても {有|ゆう}{名|めい}です。',
-          meaning: { en: 'Kinkaku-ji is very famous.', vi: 'Chùa Kinkaku rất nổi tiếng.' }
+          ja: 'きれいな {桜|さくら}も {見|み}ました。',
+          meaning: {
+            en: 'I also saw beautiful cherry blossoms.',
+            vi: 'Tôi cũng đã ngắm hoa anh đào đẹp.'
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'What are cherry blossoms like?', vi: 'Hoa anh đào như thế nào?' },
-          ja: '{桜|さくら}は どんな {花|はな}ですか。',
-
+          question: { en: 'What kind of city is Kyoto?', vi: 'Kyoto là thành phố như thế nào?' },
+          ja: '{京|きょう}{都|と}は どんな {町|まち}ですか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Beautiful flowers', vi: 'Loài hoa đẹp' },
-              ja: 'きれいな {花|はな}'
+              label: { en: 'A new city', vi: 'Thành phố mới' },
+              ja: '{新|あたら}しい {町|まち}'
             },
             {
               id: 'b',
-              label: { en: 'High mountains', vi: 'Núi cao' },
-              ja: '{高|たか}い {山|やま}'
+              label: { en: 'A very beautiful city', vi: 'Thành phố rất đẹp' },
+              ja: 'とても きれいな {町|まち}'
             },
             {
               id: 'c',
-              label: { en: 'Quiet parks', vi: 'Công viên yên tĩnh' },
-              ja: '{静|しず}かな {公|こう}{園|えん}'
-            },
-            {
-              id: 'd',
-              label: { en: 'A famous town', vi: 'Thành phố nổi tiếng' },
-              ja: '{有|ゆう}{名|めい}な {町|まち}'
+              label: { en: 'A small town', vi: 'Thị trấn nhỏ' },
+              ja: '{小|ちい}さい {町|まち}'
             }
           ],
-          correctId: 'a'
+          correctId: 'b'
         },
         {
           id: 'q2',
-          question: { en: 'Which place is very famous?', vi: 'Nơi nào rất nổi tiếng?' },
-          ja: 'とても {有|ゆう}{名|めい}な {所|ところ}は どこですか。',
-
+          question: {
+            en: 'Where did the speaker take photos?',
+            vi: 'Người nói đã chụp ảnh ở đâu?'
+          },
+          ja: 'どこで {写|しゃ}{真|しん}を {撮|と}りましたか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Nara Park', vi: 'Công viên Nara' },
-              ja: '{奈|な}{良|ら}{公|こう}{園|えん}'
-            },
-            {
-              id: 'b',
               label: { en: 'Kinkaku-ji', vi: 'Chùa Kinkaku' },
               ja: '{金|きん}{閣|かく}{寺|じ}'
             },
             {
-              id: 'c',
-              label: { en: 'The dormitory', vi: 'Kí túc xá' },
-              ja: '{寮|りょう}'
+              id: 'b',
+              label: { en: 'Nara Park', vi: 'Công viên Nara' },
+              ja: '{奈|な}{良|ら}{公|こう}{園|えん}'
             },
-            {
-              id: 'd',
-              label: { en: 'Shanghai', vi: 'Thượng Hải' },
-              ja: '{上|シャン}{海|ハイ}'
-            }
+            { id: 'c', label: { en: 'Mt. Fuji', vi: 'Núi Phú Sĩ' }, ja: '{富|ふ}{士|じ}{山|さん}' }
           ],
-          correctId: 'b'
+          correctId: 'a'
         },
         {
           id: 'q3',
-          question: { en: 'Is Nara Park lively?', vi: 'Công viên Nara có náo nhiệt không?' },
-          ja: '{奈|な}{良|ら}{公|こう}{園|えん}は にぎやかですか。',
-
+          question: { en: 'Is Kinkaku-ji famous?', vi: 'Chùa Kinkaku có nổi tiếng không?' },
+          ja: '{金|きん}{閣|かく}{寺|じ}は {有|ゆう}{名|めい}ですか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Yes, very lively', vi: 'Có, rất náo nhiệt' },
-              ja: 'はい、とても にぎやかです'
+              label: { en: 'No, it is not famous', vi: 'Không, không nổi tiếng' },
+              ja: 'いいえ、{有|ゆう}{名|めい}じゃ ありません'
             },
             {
               id: 'b',
-              label: { en: 'No, it is quiet', vi: 'Không, yên tĩnh' },
-              ja: 'いいえ、{静|しず}かです'
+              label: { en: 'No, it is not very famous', vi: 'Không, không nổi tiếng lắm' },
+              ja: 'いいえ、あまり {有|ゆう}{名|めい}じゃ ありません'
             },
             {
               id: 'c',
-              label: { en: 'No, it is not very quiet', vi: 'Không, không yên tĩnh lắm' },
-              ja: 'いいえ、あまり {静|しず}かじゃ ありません'
+              label: { en: 'Yes, it is very famous', vi: 'Có, rất nổi tiếng' },
+              ja: 'はい、とても {有|ゆう}{名|めい}です'
             }
           ],
-          correctId: 'b'
+          correctId: 'c'
         }
       ]
     },
@@ -1015,10 +1033,10 @@ export const n5Lesson8: Lesson = {
 
       lines: [
         {
-          ja: '{大|だい}{学|がく}の {寮|りょう}は {古|ふる}いですが、{便|べん}{利|り}です。',
+          ja: '{会|かい}{社|しゃ}の {寮|りょう}は {新|あたら}しいですが、{大|おお}きくないです。',
           meaning: {
-            en: 'The university dorm is old, but convenient.',
-            vi: 'Kí túc xá trường đại học cũ nhưng tiện lợi.'
+            en: 'The company dorm is new, but not big.',
+            vi: 'Kí túc xá công ty mới nhưng không to.'
           }
         },
         {
@@ -1029,11 +1047,8 @@ export const n5Lesson8: Lesson = {
           }
         },
         {
-          ja: 'レストランは あまり {高|たか}くないです。',
-          meaning: {
-            en: 'Restaurants are not very expensive.',
-            vi: 'Nhà hàng không đắt lắm.'
-          }
+          ja: '{食|しょく}{堂|どう}は あまり {高|たか}くないです。',
+          meaning: { en: 'The cafeteria is not very expensive.', vi: 'Nhà ăn không đắt lắm.' }
         }
       ],
       questions: [
@@ -1045,13 +1060,13 @@ export const n5Lesson8: Lesson = {
           choices: [
             {
               id: 'a',
-              label: { en: 'Old but convenient', vi: 'Cũ nhưng tiện lợi' },
-              ja: '{古|ふる}いですが、{便|べん}{利|り}です'
+              label: { en: 'New, but not big', vi: 'Mới nhưng không to' },
+              ja: '{新|あたら}しいですが、{大|おお}きくないです'
             },
             {
               id: 'b',
-              label: { en: 'New but expensive', vi: 'Mới nhưng đắt' },
-              ja: '{新|あたら}しいですが、{高|たか}いです'
+              label: { en: 'Old, but convenient', vi: 'Cũ nhưng tiện lợi' },
+              ja: '{古|ふる}いですが、{便|べん}{利|り}です'
             },
             {
               id: 'c',
@@ -1104,10 +1119,10 @@ export const n5Lesson8: Lesson = {
 
       lines: [
         {
-          ja: '{日|に}{本|ほん}の {食|た}べ{物|もの}は おいしいですが、{高|たか}いです。',
+          ja: '{日|に}{本|ほん}の {食|た}べ{物|もの}は {高|たか}いですが、とても おいしいです。',
           meaning: {
-            en: 'Japanese food is delicious, but expensive.',
-            vi: 'Món ăn Nhật ngon nhưng đắt.'
+            en: 'Japanese food is expensive, but very delicious.',
+            vi: 'Món ăn Nhật đắt nhưng rất ngon.'
           }
         },
         {
@@ -1131,8 +1146,8 @@ export const n5Lesson8: Lesson = {
           choices: [
             {
               id: 'a',
-              label: { en: 'Delicious but expensive', vi: 'Ngon nhưng đắt' },
-              ja: 'おいしいですが、{高|たか}いです'
+              label: { en: 'Expensive, but delicious', vi: 'Đắt nhưng ngon' },
+              ja: '{高|たか}いですが、おいしいです'
             },
             {
               id: 'b',

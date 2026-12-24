@@ -476,8 +476,12 @@ describe('flashcard catalog', () => {
     expect(lookupFlashcardMeaning('わたし', 'vi')).toBe('tôi');
     expect(lookupFlashcardMeaning('私', 'en')).toBe('I, me');
     expect(lookupFlashcardMeaning('私わたし', 'vi')).toBe('tôi');
-    expect(lookupFlashcardMeaning('はじめまして。', 'vi')).toBe('Rất hân hạnh (lần đầu gặp).');
-    expect(lookupFlashcardMeaning('はじめまして', 'vi')).toBe('Rất hân hạnh (lần đầu gặp).');
+    expect(lookupFlashcardMeaning('はじめまして。', 'vi')).toBe(
+      'Rất hân hạnh được gặp bạn. (lần đầu gặp)'
+    );
+    expect(lookupFlashcardMeaning('はじめまして', 'vi')).toBe(
+      'Rất hân hạnh được gặp bạn. (lần đầu gặp)'
+    );
     expect(lookupFlashcardMeaning('どうぞ よろしく おねがいします', 'vi')).toBe(
       'Rất mong được giúp đỡ.'
     );
