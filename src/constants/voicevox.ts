@@ -35,8 +35,8 @@ export type SpeechVoice = number | typeof WORD_VOICE;
 /** The voice of kanji and their example words: VOICEVOX until their Google clips are made. */
 export const KANJI_VOICE: SpeechVoice = READING_VOICE;
 
-/** The levels whose grammar flashcards are read in WORD_VOICE; N4 stays with VOICEVOX for now. */
-export const GOOGLE_GRAMMAR_LEVELS: readonly CourseLevel[] = ['n5'];
+/** The levels whose grammar flashcards are read in WORD_VOICE. */
+export const GOOGLE_GRAMMAR_LEVELS: readonly CourseLevel[] = ['n5', 'n4'];
 
 type SpokenCard = {
   id: string;

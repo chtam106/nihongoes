@@ -4,7 +4,7 @@
  *
  * Needs `GOOGLE_TTS_API_KEY` in `.env.local`. Run with:
  *   pnpm google:audio --samples                       (a few words in Neural2 and Chirp 3 HD voices)
- *   pnpm google:audio --level n5 --from 1 --to 25     (vocab, useful phrases, N5 grammar flashcards)
+ *   pnpm google:audio --level n5 --from 1 --to 25     (vocab, useful phrases, grammar flashcards)
  *   pnpm google:audio --level kanji:grade-1           (a kanji track: readings + example words)
  *   ... --limit N, --dry-run                          (first N words; print the words, no request)
  *
