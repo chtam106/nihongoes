@@ -59,7 +59,7 @@ export const n5Lesson3: Lesson = {
       word: 'どちら',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: { en: 'adverb', vi: 'noun' },
-      meaning: { en: 'where, which (polite)', vi: 'phía nào (lịch sự)' }
+      meaning: { en: 'where, which (polite)', vi: 'ở đâu, phía nào (lịch sự)' }
     },
     {
       word: '{教|きょう}{室|しつ}',
@@ -159,7 +159,7 @@ export const n5Lesson3: Lesson = {
     {
       word: 'うち',
       partOfSpeech: 'noun',
-      meaning: { en: 'home, (my) house', vi: 'nhà (của mình)' }
+      meaning: { en: 'home, (my) house', vi: 'nhà, nhà mình' }
     },
     {
       word: '{靴|くつ}',
@@ -240,7 +240,7 @@ export const n5Lesson3: Lesson = {
     {
       word: 'ちょっと みせて ください。',
       partOfSpeech: 'expression',
-      meaning: { en: 'Please show me for a moment.', vi: 'Cho tôi xem một chút.' }
+      meaning: { en: 'Could you show me that for a moment?', vi: 'Cho tôi xem một chút.' }
     },
     {
       word: 'おねがいします。',
@@ -266,7 +266,7 @@ export const n5Lesson3: Lesson = {
       id: 'conv-lesson3-shop',
       title: { en: 'At the shop', vi: 'Ở cửa hàng' },
       speakers: [
-        { id: 'clerk', name: '店員', gender: 'female' },
+        { id: 'clerk', name: 'てんいん', gender: 'female' },
         { id: 'customer', name: 'おきゃくさま', gender: 'male' }
       ],
       lines: [
@@ -288,12 +288,12 @@ export const n5Lesson3: Lesson = {
         {
           speakerId: 'customer',
           ja: 'ちょっと {見|み}せて ください。',
-          meaning: { en: 'Please show me it for a moment.', vi: 'Cho tôi xem một chút.' }
+          meaning: { en: 'Could you show me that for a moment?', vi: 'Cho tôi xem một chút.' }
         },
         {
           speakerId: 'clerk',
           ja: 'はい、どうぞ。',
-          meaning: { en: 'Here you are.', vi: 'Đây, mời bạn.' }
+          meaning: { en: 'Here you are.', vi: 'Vâng, mời anh xem.' }
         },
         {
           speakerId: 'customer',
@@ -339,7 +339,7 @@ export const n5Lesson3: Lesson = {
       flashcardSentences: [
         {
           ja: '{受|うけ}{付|つけ}は こちらです。',
-          meaning: { en: 'The reception desk is this way.', vi: 'Quầy lễ tân ở phía này.' }
+          meaning: { en: 'The reception desk is this way.', vi: 'Quầy tiếp tân ở phía này.' }
         },
         {
           ja: 'ここは {食|しょく}{堂|どう}です。',
@@ -388,8 +388,8 @@ export const n5Lesson3: Lesson = {
         vi: 'ここ / そこ / あそこ / こちら / そちら / あちら'
       },
       explanation: {
-        en: 'These words point to a place. ここ is near the speaker, そこ is near the listener, and あそこ is far from both. こちら/そちら/あちら are the polite forms and may also refer to direction. The こちら that introduces a person (こちらは ～さんです) is this same word.',
-        vi: 'Các từ này chỉ địa điểm. ここ gần người nói, そこ gần người nghe, あそこ xa cả hai. こちら/そちら/あちら là dạng lịch sự và cũng dùng để chỉ phương hướng. こちら khi giới thiệu người (こちらは ～さんです) cũng chính là từ này.'
+        en: 'These words point to a place. ここ is near the speaker, そこ is near the listener, and あそこ is far from both. When the two are in the same place, ここ is where both are, そこ is a little away, and あそこ is far away. こちら/そちら/あちら are the polite forms and may also refer to direction. The こちら that introduces a person (こちらは ～さんです) is this same word.\nThe words follow one pattern:\n- Things: これ, それ, あれ.\n- Before a noun: この, その, あの.\n- Places: ここ, そこ, あそこ, どこ. For "this is a classroom" use ここ, not これ.\n- Directions, polite places: こちら, そちら, あちら, どちら.',
+        vi: 'Các từ này chỉ địa điểm. ここ gần người nói, そこ gần người nghe, あそこ xa cả hai. Khi hai người ở cùng một chỗ thì ここ là chỗ cả hai đang đứng, そこ là chỗ hơi xa, あそこ là chỗ xa hẳn. こちら/そちら/あちら là dạng lịch sự và cũng dùng để chỉ phương hướng. こちら khi giới thiệu người (こちらは ～さんです) cũng chính là từ này.\nCác nhóm từ này theo cùng một kiểu:\n- Đồ vật: これ, それ, あれ.\n- Đứng trước danh từ: この, その, あの.\n- Nơi chốn: ここ, そこ, あそこ, どこ. "Đây là phòng học" thì dùng ここ, không dùng これ.\n- Phương hướng, nơi chốn lịch sự: こちら, そちら, あちら, どちら.'
       },
       examples: [
         {
@@ -520,8 +520,8 @@ export const n5Lesson3: Lesson = {
       ],
       title: { en: 'どこ / どちら (questions)', vi: 'どこ / どちら (câu hỏi)' },
       explanation: {
-        en: 'どこ asks where a place or thing is. どちら is more polite and can ask direction or location. When asking the name of a school, company, or similar organization, use どこ or どちら instead of なん ({会|かい}{社|しゃ}は どちらですか).',
-        vi: 'どこ hỏi nơi chốn của vật hoặc địa điểm. どちら lịch sự hơn, hỏi được phương hướng hoặc vị trí. Khi hỏi tên trường, công ty hay tổ chức tương tự, dùng どこ hoặc どちら thay vì なん ({会|かい}{社|しゃ}は どちらですか).'
+        en: 'どこ asks where a thing, person or place is. どちら is more polite and can ask direction or location. When asking the name of a country, school, company, or similar organization, use どこ or どちら instead of なん ({会|かい}{社|しゃ}は どちらですか).',
+        vi: 'どこ hỏi vật, người hoặc địa điểm ở đâu. どちら lịch sự hơn, hỏi được phương hướng hoặc vị trí. Khi hỏi tên nước, trường, công ty hay tổ chức tương tự, dùng どこ hoặc どちら thay vì なん ({会|かい}{社|しゃ}は どちらですか).'
       },
       examples: [],
       answers: {
@@ -555,13 +555,13 @@ export const n5Lesson3: Lesson = {
       flashcardSentences: [
         {
           ja: 'それは どこの ワインですか。',
-          meaning: { en: 'Where is that wine from?', vi: 'Rượu vang đó của nước nào?' }
+          meaning: { en: 'Where is that wine from?', vi: 'Đó là rượu vang của nước nào?' }
         },
         {
           ja: 'フランスの ワインです。',
           meaning: {
             en: 'It\'s French wine. (answer to "Where is that wine from?")',
-            vi: 'Là rượu vang của Pháp. (trả lời câu "Rượu vang đó của nước nào?")'
+            vi: 'Là rượu vang của Pháp. (trả lời câu "Đó là rượu vang của nước nào?")'
           }
         }
       ],
@@ -574,7 +574,7 @@ export const n5Lesson3: Lesson = {
           distractors: ['だれの', '{何|なん}の', 'どこ'],
           meaning: {
             en: 'Which company is this computer from?',
-            vi: 'Máy tính này là của hãng nào?'
+            vi: 'Đây là máy tính của hãng nào?'
           }
         },
         {
@@ -582,7 +582,7 @@ export const n5Lesson3: Lesson = {
           answer: 'どこの',
           after: ' {車|くるま}ですか。',
           distractors: ['だれの', '{何|なん}の', 'どこ'],
-          meaning: { en: 'Which country is that car from?', vi: 'Xe đó là xe của nước nào?' }
+          meaning: { en: 'Which country is that car from?', vi: 'Đó là xe của nước nào?' }
         },
         {
           before: 'これは ',
@@ -594,8 +594,8 @@ export const n5Lesson3: Lesson = {
       ],
       title: { en: 'Where it is from (どこの)', vi: 'Xuất xứ (どこの)' },
       explanation: {
-        en: 'When N1 is a country or company and N2 is a product, の links the maker or origin to the item. どこの asks which country or company it is from. The answer can drop N2: {日|に}{本|ほん}のです (it is a Japanese one).',
-        vi: 'Khi N1 là nước hoặc công ty và N2 là sản phẩm, の nối nguồn gốc với đồ vật. どこの hỏi đồ vật đến từ nước hoặc hãng nào. Khi trả lời có thể bỏ N2: {日|に}{本|ほん}のです (là hàng Nhật).'
+        en: 'When N1 is a country or company and N2 is a product, の links the maker or origin to the item. どこの asks which country or company it is from. The answer can drop N2: {日|に}{本|ほん}のです (it is a Japanese one). When the noun is already named at the start, the question drops N2 too: この ワインは どこのですか.',
+        vi: 'Khi N1 là nước hoặc công ty và N2 là sản phẩm, の nối nguồn gốc với đồ vật. どこの hỏi đồ vật đến từ nước hoặc hãng nào. Khi trả lời có thể bỏ N2: {日|に}{本|ほん}のです (là hàng Nhật). Khi danh từ đã nêu ở đầu câu thì câu hỏi cũng bỏ N2: この ワインは どこのですか.'
       },
       examples: [],
       answers: {
@@ -604,7 +604,7 @@ export const n5Lesson3: Lesson = {
             ja: 'これは どこの コンピューターですか。',
             meaning: {
               en: 'Which country or company is this computer from?',
-              vi: 'Máy tính này của nước/hãng nào?'
+              vi: 'Đây là máy tính của nước/hãng nào?'
             },
             dialogueGroup: 'qa-3-4-1'
           },
@@ -619,7 +619,7 @@ export const n5Lesson3: Lesson = {
           },
           {
             ja: 'これは どこの {車|くるま}ですか。',
-            meaning: { en: 'Which country is this car from?', vi: 'Xe này của nước nào?' },
+            meaning: { en: 'Which country is this car from?', vi: 'Đây là xe của nước nào?' },
 
             dialogueGroup: 'qa-3-4-2'
           },
@@ -773,75 +773,62 @@ export const n5Lesson3: Lesson = {
     {
       id: 'reading-2',
       title: { en: 'Asking for directions', vi: 'Hỏi đường' },
-      titleJa: 'トイレは どこですか',
-
+      titleJa: '{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}は どこですか',
       lines: [
         {
-          ja: 'すみません。トイレは どこですか。',
-          meaning: { en: 'Excuse me. Where is the toilet?', vi: 'Xin lỗi. Nhà vệ sinh ở đâu?' }
+          ja: 'すみません。{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}は どこですか。',
+          meaning: {
+            en: 'Excuse me. Where is the vending machine?',
+            vi: 'Xin lỗi. Máy bán hàng tự động ở đâu?'
+          }
         },
         {
-          ja: 'あちらです。',
-          meaning: { en: 'It is over there.', vi: 'Ở phía kia.' }
+          ja: '{地|ち}{下|か}です。',
+          meaning: { en: 'It is in the basement.', vi: 'Ở tầng hầm.' }
         },
         {
-          ja: '{会|かい}{議|ぎ}{室|しつ}は どちらですか。',
-          meaning: { en: 'Where is the meeting room?', vi: 'Phòng họp ở đâu?' }
+          ja: 'エスカレーターは どちらですか。',
+          meaning: { en: 'Which way is the escalator?', vi: 'Thang cuốn ở phía nào ạ?' }
         },
-        {
-          ja: '{会|かい}{議|ぎ}{室|しつ}は そちらです。',
-          meaning: { en: 'The meeting room is there.', vi: 'Phòng họp ở phía đó.' }
-        }
+        { ja: 'こちらです。', meaning: { en: 'It is this way.', vi: 'Ở phía này.' } },
+        { ja: 'どうも。', meaning: { en: 'Thanks.', vi: 'Cảm ơn.' } }
       ],
       questions: [
         {
           id: 'q1',
-          question: {
-            en: 'What is over there (あちら)?',
-            vi: 'Ở phía kia (あちら) là gì?'
-          },
-          ja: 'あちらは {何|なん}ですか。',
-
+          question: { en: 'Where is the vending machine?', vi: 'Máy bán hàng tự động ở đâu?' },
+          ja: '{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}は どこですか。',
           choices: [
-            { id: 'a', label: { en: 'The toilet', vi: 'Nhà vệ sinh' }, ja: 'トイレ' },
-            {
-              id: 'b',
-              label: { en: 'The meeting room', vi: 'Phòng họp' },
-              ja: '{会|かい}{議|ぎ}{室|しつ}'
-            },
-            {
-              id: 'c',
-              label: { en: 'The cafeteria', vi: 'Nhà ăn' },
-              ja: '{食|しょく}{堂|どう}'
-            },
-            { id: 'd', label: { en: 'The elevator', vi: 'Thang máy' }, ja: 'エレベーター' }
+            { id: 'a', label: { en: 'On the 1st floor', vi: 'Tầng 1' }, ja: '1{階|かい}です' },
+            { id: 'b', label: { en: 'In the basement', vi: 'Tầng hầm' }, ja: '{地|ち}{下|か}です' },
+            { id: 'c', label: { en: 'On the 2nd floor', vi: 'Tầng 2' }, ja: '2{階|かい}です' },
+            { id: 'd', label: { en: 'In the lobby', vi: 'Sảnh' }, ja: 'ロビーです' }
           ],
-          correctId: 'a'
+          correctId: 'b'
         },
         {
           id: 'q2',
-          question: { en: 'Where is the meeting room?', vi: 'Phòng họp ở đâu?' },
-          ja: '{会|かい}{議|ぎ}{室|しつ}は どこですか。',
-
+          question: { en: 'Which way is the escalator?', vi: 'Thang cuốn ở phía nào?' },
+          ja: 'エスカレーターは どちらですか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Over there (そちら)', vi: 'Phía đó (そちら)' },
+              label: { en: 'That way (そちら)', vi: 'Phía đó (そちら)' },
               ja: 'そちらです'
             },
             {
               id: 'b',
-              label: { en: 'Over there (あちら)', vi: 'Phía kia (あちら)' },
+              label: { en: 'Over that way (あちら)', vi: 'Phía kia (あちら)' },
               ja: 'あちらです'
             },
-            { id: 'c', label: { en: 'Here (ここ)', vi: 'Ở đây (ここ)' }, ja: 'ここです' },
+            { id: 'c', label: { en: 'On the 2nd floor', vi: 'Tầng 2' }, ja: '2{階|かい}です' },
             {
               id: 'd',
-              label: { en: 'On the 2nd floor', vi: 'Tầng 2' },
-              ja: '2{階|かい}です'
+              label: { en: 'This way (こちら)', vi: 'Phía này (こちら)' },
+              ja: 'こちらです'
             }
           ],
-          correctId: 'a'
+          correctId: 'd'
         }
       ]
     },

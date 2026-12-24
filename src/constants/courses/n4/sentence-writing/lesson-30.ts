@@ -101,10 +101,10 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'The meeting is still going on.',
-            vi: 'Cuộc họp vẫn còn diễn ra.'
+            en: 'That shop is still open.',
+            vi: 'Cửa hàng đó vẫn còn mở cửa.'
           },
-          ja: 'ミーティングは まだ {続|つづ}いています。'
+          ja: 'あの {店|みせ}は まだ {開|あ}いています。'
         },
         {
           prompt: {
@@ -115,10 +115,10 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'The schedule chart is still on the wall.',
-            vi: 'Lịch làm việc vẫn còn trên tường.'
+            en: 'The schedule is still up on the wall.',
+            vi: 'Bảng kế hoạch vẫn còn dán trên tường.'
           },
-          ja: '{予|よ}{定|てい}{表|ひょう}は まだ {壁|かべ}に あります。'
+          ja: '{予|よ}{定|てい}{表|ひょう}は まだ {壁|かべ}に はって あります。'
         },
         {
           prompt: {
@@ -129,7 +129,7 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { en: 'It is still raining.', vi: 'Trời vẫn còn mưa.' },
-          ja: '{雨|あめ}は まだ {降|ふ}っています。'
+          ja: 'まだ {雨|あめ}が {降|ふ}っています。'
         }
       ]
     },
@@ -145,8 +145,8 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'I decorated the room with things like dolls and flowers.',
-            vi: 'Tôi trang trí phòng bằng những thứ như búp bê, hoa.'
+            en: 'I displayed things like dolls and flowers in my room.',
+            vi: 'Tôi bày trong phòng những thứ như búp bê, hoa.'
           },
           ja: '{部|へ}{屋|や}に {人|にん}{形|ぎょう}とか {花|はな}とかを {飾|かざ}りました。'
         },
@@ -199,15 +199,15 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'I also tried going to the station, but my wallet was not there.',
-            vi: 'Tôi cũng đã thử ra ga, nhưng không thấy ví.'
+            en: 'I also went to the station, but my wallet was not there.',
+            vi: 'Tôi cũng đã ra ga, nhưng không thấy ví.'
           },
-          ja: '{駅|えき}へも {行|い}って みましたが、{財|さい}{布|ふ}は ありませんでした。'
+          ja: '{駅|えき}へも {行|い}きましたが、{財|さい}{布|ふ}は ありませんでした。'
         },
         {
           prompt: {
-            en: 'I run on this road even on rainy days.',
-            vi: 'Ngay cả ngày mưa tôi cũng chạy trên con đường này.'
+            en: 'I run on this road on rainy days too.',
+            vi: 'Ngày mưa tôi cũng chạy trên con đường này.'
           },
           ja: '{雨|あめ}の {日|ひ}にも この {道|みち}を {走|はし}ります。'
         }
@@ -217,10 +217,10 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting = {
   phrases: [
     {
       prompt: {
-        en: 'In that case I have to prepare one too.',
-        vi: 'Thế thì tôi cũng phải chuẩn bị sẵn thôi.'
+        en: 'I have to prepare one too.',
+        vi: 'Tôi cũng phải chuẩn bị sẵn mới được.'
       },
-      ja: 'それで {私|わたし}も {揃|そろ}えなきゃ。'
+      ja: '{私|わたし}も {準|じゅん}{備|び}して おかないと。'
     }
   ]
 };

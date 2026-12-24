@@ -8,11 +8,14 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: { en: 'I like Vietnamese food.', vi: 'Tôi thích món Việt.' },
+          prompt: {
+            en: 'I like Vietnamese food. (use 私は)',
+            vi: 'Tôi thích món Việt. (dùng 私は)'
+          },
           ja: '{私|わたし}は ベトナム{料|りょう}{理|り}が {好|す}きです。'
         },
         {
-          prompt: { en: 'I dislike jazz.', vi: 'Tôi không thích nhạc jazz.' },
+          prompt: { en: 'I dislike jazz. (use 私は)', vi: 'Tôi ghét nhạc jazz. (dùng 私は)' },
           ja: '{私|わたし}は ジャズが {嫌|きら}いです。'
         },
         {
@@ -20,11 +23,14 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
           ja: 'ゆきちゃんは {野|や}{球|きゅう}が {上|じょう}{手|ず}です。'
         },
         {
-          prompt: { en: 'I am poor at dance.', vi: 'Tôi kém khiêu vũ.' },
+          prompt: { en: 'I am poor at dancing. (use 私は)', vi: 'Tôi nhảy kém. (dùng 私は)' },
           ja: '{私|わたし}は ダンスが {下|へ}{手|た}です。'
         },
         {
-          prompt: { en: 'I understand Japanese.', vi: 'Tôi hiểu tiếng Nhật.' },
+          prompt: {
+            en: 'I understand Japanese. (use 私は)',
+            vi: 'Tôi hiểu tiếng Nhật. (dùng 私は)'
+          },
           ja: '{私|わたし}は {日|に}{本|ほん}{語|ご}が わかります。'
         },
         {
@@ -35,27 +41,30 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
           ja: '{今|こん}{晩|ばん}の コンサートの チケットが あります。'
         },
         {
-          prompt: { en: 'Alex likes sports.', vi: 'Anh Alex thích thể thao.' },
-          ja: 'アレックスさんは スポーツが {好|す}きです。'
+          prompt: { en: 'Does Alex understand kanji?', vi: 'Anh Alex có hiểu chữ Hán không?' },
+          ja: 'アレックスさんは {漢|かん}{字|じ}が わかりますか。'
         },
         {
-          prompt: { en: 'I like travel.', vi: 'Tôi thích du lịch.' },
-          ja: '{私|わたし}は {旅|りょ}{行|こう}が {好|す}きです。'
+          prompt: {
+            en: 'I have something to do next week. (without は)',
+            vi: 'Tuần sau tôi có việc bận. (không dùng は)'
+          },
+          ja: '{来|らい}{週|しゅう} {用|よう}{事|じ}が あります。'
         },
         {
           prompt: { en: 'Maria likes music.', vi: 'Maria thích âm nhạc.' },
           ja: 'マリアさんは {音|おん}{楽|がく}が {好|す}きです。'
         },
         {
-          prompt: { en: 'I like kabuki.', vi: 'Tôi thích kabuki.' },
+          prompt: { en: 'I like kabuki. (use 私は)', vi: 'Tôi thích kabuki. (dùng 私は)' },
           ja: '{私|わたし}は {歌|か}{舞|ぶ}{伎|き}が {好|す}きです。'
         },
         {
-          prompt: { en: 'My younger sister is good at drawing.', vi: 'Em gái tôi vẽ giỏi.' },
-          ja: '{妹|いもうと}は {絵|え}が {上|じょう}{手|ず}です。'
+          prompt: { en: 'My wife is good at drawing. (use 妻)', vi: 'Vợ tôi vẽ giỏi. (dùng 妻)' },
+          ja: '{妻|つま}は {絵|え}が {上|じょう}{手|ず}です。'
         },
         {
-          prompt: { en: 'I am poor at characters (writing).', vi: 'Tôi kém viết chữ.' },
+          prompt: { en: 'My handwriting is poor. (use 私は)', vi: 'Tôi viết chữ kém. (dùng 私は)' },
           ja: '{私|わたし}は {字|じ}が {下|へ}{手|た}です。'
         },
         {
@@ -79,17 +88,14 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: "Ms. Suzuki's husband likes golf.",
-            vi: 'Chồng cô Suzuki thích golf.'
+            en: "Ms. Suzuki's husband likes baseball.",
+            vi: 'Chồng cô Suzuki thích bóng chày.'
           },
-          ja: 'すずきさんの ご{主|しゅ}{人|じん}は ゴルフが {好|す}きです。'
+          ja: '{鈴|すず}{木|き}さんの ご{主|しゅ}{人|じん}は {野|や}{球|きゅう}が {好|す}きです。'
         },
         {
-          prompt: {
-            en: "Mr. Yamada's wife is good at cooking.",
-            vi: 'Vợ anh Yamada giỏi nấu ăn.'
-          },
-          ja: 'やまださんの {奥|おく}さんは {料|りょう}{理|り}が {上|じょう}{手|ず}です。'
+          prompt: { en: "Mr. Yamada's wife is good at cooking.", vi: 'Vợ anh Yamada nấu ăn giỏi.' },
+          ja: '{山|やま}{田|だ}さんの {奥|おく}さんは {料|りょう}{理|り}が {上|じょう}{手|ず}です。'
         }
       ]
     },
@@ -98,15 +104,18 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: { en: 'What kind of music do you like?', vi: 'Bạn thích loại nhạc nào?' },
-          ja: 'どんな {音|おん}{楽|がく}が {好|す}きですか。'
+          prompt: {
+            en: 'What kind of drinks do you like? ...I like black tea.',
+            vi: 'Bạn thích loại đồ uống nào? ...Tôi thích trà đen.'
+          },
+          ja: 'どんな {飲|の}み{物|もの}が {好|す}きですか。……{紅|こう}{茶|ちゃ}が {好|す}きです。'
         },
         {
           prompt: { en: 'What kind of sports do you like?', vi: 'Bạn thích môn thể thao nào?' },
           ja: 'どんな スポーツが {好|す}きですか。'
         },
         {
-          prompt: { en: 'What kind of food do you like?', vi: 'Bạn thích loại món nào?' },
+          prompt: { en: 'What kind of food do you like?', vi: 'Bạn thích loại món ăn nào?' },
           ja: 'どんな {料|りょう}{理|り}が {好|す}きですか。'
         },
         {
@@ -131,7 +140,10 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
           ja: '{日|に}{本|ほん}{語|ご}が よく わかります。'
         },
         {
-          prompt: { en: 'I mostly understand kanji.', vi: 'Tôi đại khái hiểu chữ Hán.' },
+          prompt: {
+            en: 'I mostly understand kanji. (use が)',
+            vi: 'Tôi hiểu đại khái chữ Hán. (dùng が)'
+          },
           ja: '{漢|かん}{字|じ}が だいたい わかります。'
         },
         {
@@ -143,15 +155,18 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
           ja: '{日|に}{本|ほん}{語|ご}が {少|すこ}し わかります。'
         },
         {
-          prompt: { en: 'I do not like kabuki very much.', vi: 'Tôi không thích kabuki lắm.' },
+          prompt: {
+            en: 'I do not like kabuki very much. (use が)',
+            vi: 'Tôi không thích kabuki lắm. (dùng が)'
+          },
           ja: '{歌|か}{舞|ぶ}{伎|き}が あまり {好|す}きじゃ ありません。'
         },
         {
           prompt: {
-            en: 'I do not understand romaji at all.',
-            vi: 'Tôi hoàn toàn không hiểu romaji.'
+            en: 'I do not understand katakana at all. (use が)',
+            vi: 'Tôi hoàn toàn không hiểu chữ katakana. (dùng が)'
           },
-          ja: 'ローマ{字|じ}が {全|ぜん}{然|ぜん} わかりません。'
+          ja: 'カタカナが {全|ぜん}{然|ぜん} わかりません。'
         }
       ]
     },
@@ -175,14 +190,14 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'I like music, so I go to concerts.',
-            vi: 'Tôi thích âm nhạc nên đi buổi hòa nhạc.'
+            vi: 'Tôi thích âm nhạc nên đi nghe hòa nhạc.'
           },
           ja: '{音|おん}{楽|がく}が {好|す}きですから、コンサートへ {行|い}きます。'
         },
         {
           prompt: {
-            en: 'I came by car, so I will not drink alcohol.',
-            vi: 'Tôi đi ô tô đến nên không uống rượu.'
+            en: 'I came by car, so I will not drink alcohol. (use お酒は)',
+            vi: 'Tôi đã đến bằng ô tô nên không uống rượu. (dùng お酒は)'
           },
           ja: '{車|くるま}で {来|き}ましたから、お{酒|さけ}は {飲|の}みません。'
         },
@@ -221,15 +236,15 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Why did you not come to school yesterday? ...Because I had something to take care of.',
-            vi: 'Sao hôm qua anh không đến trường? ...Vì tôi có việc bận.'
+            en: 'Why do you not buy a car? ...Because I have no money.',
+            vi: 'Sao anh không mua ô tô? ...Vì tôi không có tiền.'
           },
-          ja: 'どうして きのう {学|がっ}{校|こう}へ {来|き}ませんでしたか。……{用|よう}{事|じ}が ありましたから。'
+          ja: 'どうして {車|くるま}を {買|か}いませんか。……お{金|かね}が ありませんから。'
         },
         {
           prompt: {
             en: 'Why are you busy every day? ...Because I have a part-time job at night.',
-            vi: 'Sao ngày nào anh cũng bận? ...Vì buổi tối tôi đi làm thêm.'
+            vi: 'Sao ngày nào anh cũng bận? ...Vì buổi tối tôi có việc làm thêm.'
           },
           ja: 'どうして {毎|まい}{日|にち} {忙|いそが}しいですか。……{晩|ばん} アルバイトが ありますから。'
         }
@@ -257,7 +272,10 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
       ja: 'ああ。'
     },
     {
-      prompt: { en: 'Would you like to join me?', vi: 'Anh/Chị đi cùng tôi nhé?' },
+      prompt: {
+        en: 'Would you like to join me? (use いかが)',
+        vi: 'Anh/Chị đi cùng tôi nhé? (dùng いかが)'
+      },
       ja: 'いっしょに いかがですか。'
     },
     {

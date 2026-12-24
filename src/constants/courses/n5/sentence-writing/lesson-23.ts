@@ -25,7 +25,7 @@ export const n5Lesson23SentenceWriting: LessonSentenceWriting = {
             en: 'When I go back to my country, I buy souvenirs.',
             vi: 'Khi về nước tôi mua quà.'
           },
-          ja: '{国|くに}へ {帰|かえ}る とき、お{土産|みやげ}を {買|か}います。'
+          ja: '{国|くに}へ {帰|かえ}る とき、お{土|み}{産|やげ}を {買|か}います。'
         },
         {
           prompt: {

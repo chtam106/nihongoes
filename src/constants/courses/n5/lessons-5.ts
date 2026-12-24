@@ -169,7 +169,7 @@ export const n5Lesson5: Lesson = {
       word: '〜{年|ねん}',
       partOfSpeech: 'suffix',
       speech: 'ねん',
-      meaning: { en: '~ year(s)', vi: '~ năm' }
+      meaning: { en: 'the year ~, ~ year(s)', vi: 'năm ~, ~ năm' }
     },
     {
       word: '{何|なん}{年|ねん}',
@@ -418,31 +418,44 @@ export const n5Lesson5: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          ja: 'すみません。{大|おお}{阪|さか}{城|じょう}は {何|なん}{番|ばん}{線|せん}ですか。',
+          ja: 'すみません。{奈|な}{良|ら}まで いくらですか。',
           meaning: {
-            en: 'Excuse me. Which platform for Osaka Castle?',
-            vi: 'Xin lỗi. Đi lâu đài Osaka thì ở sân ga số mấy?'
+            en: 'Excuse me. How much is it to Nara?',
+            vi: 'Xin lỗi. Đi đến Nara hết bao nhiêu tiền?'
           }
         },
         {
           speakerId: 'staff',
-          ja: '3{番|ばん}{線|せん}です。',
-          meaning: { en: 'Platform 3.', vi: 'Sân ga số 3.' }
+          ja: '680{円|えん}です。',
+          meaning: { en: '680 yen.', vi: '680 yên.' }
         },
         {
           speakerId: 'lin',
-          ja: 'この {電|でん}{車|しゃ}は {大|おお}{阪|さか}{城|じょう}へ {行|い}きますか。',
+          ja: '{何|なん}{番|ばん}{線|せん}ですか。',
           meaning: {
-            en: 'Does this train go to Osaka Castle?',
-            vi: 'Tàu này có chạy đến lâu đài Osaka không?'
+            en: 'Which platform is it?',
+            vi: 'Ở sân ga số mấy?'
           }
         },
         {
           speakerId: 'staff',
-          ja: 'いいえ、{行|い}きません。{次|つぎ}の「{普|ふ}{通|つう}」ですよ。',
+          ja: '5{番|ばん}{線|せん}です。',
+          meaning: { en: 'Platform 5.', vi: 'Sân ga số 5.' }
+        },
+        {
+          speakerId: 'lin',
+          ja: 'この {電|でん}{車|しゃ}は {奈|な}{良|ら}へ {行|い}きますか。',
           meaning: {
-            en: 'No, it does not. The next local train does.',
-            vi: 'Không, không đi. Chuyến tàu thường tiếp theo mới đi cơ.'
+            en: 'Does this train go to Nara?',
+            vi: 'Tàu này có chạy đến Nara không?'
+          }
+        },
+        {
+          speakerId: 'staff',
+          ja: 'はい、{行|い}きます。「{急|きゅう}{行|こう}」ですよ。',
+          meaning: {
+            en: 'Yes, it does. It is an express, you know.',
+            vi: 'Có, có đi. Tàu tốc hành đấy.'
           }
         },
         {
@@ -470,15 +483,15 @@ export const n5Lesson5: Lesson = {
           }
         },
         {
-          ja: '{京|きょう}{都|と}へ {行|い}きます。',
+          ja: 'スーパーへ {行|い}きます。',
           meaning: {
-            en: 'I\'m going to Kyoto. (answer to "Where are you going tomorrow?")',
-            vi: 'Tôi đi đến Kyoto. (trả lời câu "Ngày mai bạn đi đâu?")'
+            en: 'I\'m going to the supermarket. (answer to "Where are you going on Sunday?")',
+            vi: 'Tôi đi siêu thị. (trả lời câu "Chủ nhật bạn đi đâu?")'
           }
         },
         {
-          ja: 'あした どこへ {行|い}きますか。',
-          meaning: { en: 'Where are you going tomorrow?', vi: 'Ngày mai bạn đi đâu?' }
+          ja: '{日|にち}{曜|よう}{日|び} どこへ {行|い}きますか。',
+          meaning: { en: 'Where are you going on Sunday?', vi: 'Chủ nhật bạn đi đâu?' }
         }
       ],
 
@@ -553,7 +566,7 @@ export const n5Lesson5: Lesson = {
           ja: '{日|にち}{曜|よう}{日|び}は どこへも {行|い}きませんでした。',
           meaning: {
             en: "I didn't go anywhere on Sunday. (stress the direction)",
-            vi: 'Chủ nhật tôi không đi đâu cả. (nhấn vào hướng đi)'
+            vi: 'Chủ nhật tôi đã không đi đâu cả. (nhấn vào hướng đi)'
           }
         }
       ],
@@ -599,12 +612,12 @@ export const n5Lesson5: Lesson = {
           ja: '{日|にち}{曜|よう}{日|び} どこへも {行|い}きませんでした。',
           meaning: {
             en: 'I did not go anywhere on Sunday.',
-            vi: 'Chủ nhật tôi không đi đâu cả.'
+            vi: 'Chủ nhật tôi đã không đi đâu cả.'
           }
         },
         {
           ja: '{何|なに}も {勉|べん}{強|きょう}しませんでした。',
-          meaning: { en: 'I did not study anything.', vi: 'Tôi không học gì cả.' }
+          meaning: { en: 'I did not study anything.', vi: 'Tôi đã không học gì cả.' }
         },
         {
           ja: 'だれも {来|き}ませんでした。',
@@ -620,10 +633,10 @@ export const n5Lesson5: Lesson = {
           meaning: { en: 'I go to the office by bus.', vi: 'Tôi đi làm bằng xe buýt.' }
         },
         {
-          ja: '{電|でん}{車|しゃ}で {行|い}きます。',
+          ja: '{飛|ひ}{行|こう}{機|き}で {行|い}きます。',
           meaning: {
-            en: 'I go by train.',
-            vi: 'Tôi đi bằng tàu điện.'
+            en: 'I go by plane.',
+            vi: 'Tôi đi bằng máy bay.'
           }
         },
         {
@@ -844,15 +857,15 @@ export const n5Lesson5: Lesson = {
       ],
       title: { en: 'Asking when (いつ)', vi: 'Hỏi khi nào (いつ)' },
       explanation: {
-        en: 'いつ asks about time in a broad way (alongside {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}). Do not put に after いつ or after words like {来|らい}{週|しゅう} (next week), {先|せん}{月|げつ} (last month), {今|こ}{年|とし} (this year). Special readings: 4{月|がつ} しがつ, 7{月|がつ} しちがつ, 9{月|がつ} くがつ, 4{年|ねん} よねん. The 1st to the 10th, the 14th, 20th and 24th are read as in the word list, other days are the number + にち: 17 じゅうしちにち, 19 じゅうくにち, 27 にじゅうしちにち, 29 にじゅうくにち.',
-        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}. Không thêm に sau いつ và sau các từ như {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今|こ}{年|とし} (năm nay). Cách đọc đặc biệt: 4{月|がつ} しがつ, 7{月|がつ} しちがつ, 9{月|がつ} くがつ, 4{年|ねん} よねん. Ngày 1 đến 10, ngày 14, 20 và 24 đọc như trong phần từ vựng, các ngày khác đọc số + にち: 17 じゅうしちにち, 19 じゅうくにち, 27 にじゅうしちにち, 29 にじゅうくにち.'
+        en: 'いつ asks about time in a broad way (alongside {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}). Do not put に after いつ or after words like {来|らい}{週|しゅう} (next week), {先|せん}{月|げつ} (last month), {今|こ}{年|とし} (this year). To join two time words, put the bigger one first with の: {去|きょ}{年|ねん}の 4{月|がつ} (April last year), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (Friday next week). Special readings: 4{月|がつ} しがつ, 7{月|がつ} しちがつ, 9{月|がつ} くがつ, 4{年|ねん} よねん. The 1st to the 10th, the 14th, 20th and 24th are read as in the word list, other days are the number + にち: 17 じゅうしちにち, 19 じゅうくにち, 27 にじゅうしちにち, 29 にじゅうくにち.',
+        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}. Không thêm に sau いつ và sau các từ như {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今|こ}{年|とし} (năm nay). Ghép hai mốc thời gian thì mốc lớn đứng trước, nối bằng の: {去|きょ}{年|ねん}の 4{月|がつ} (tháng 4 năm ngoái), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (thứ sáu tuần sau). Cách đọc đặc biệt: 4{月|がつ} しがつ, 7{月|がつ} しちがつ, 9{月|がつ} くがつ, 4{年|ねん} よねん. Ngày 1 đến 10, ngày 14, 20 và 24 đọc như trong phần từ vựng, các ngày khác đọc số + にち: 17 じゅうしちにち, 19 じゅうくにち, 27 にじゅうしちにち, 29 にじゅうくにち.'
       },
 
       examples: [],
       answers: {
         explanation: {
-          en: 'Specific dates in the answer often take に (3{月|がつ}25{日|にち}に). For birthdays and calendar dates, answer with month + day (〜{月|がつ}〜{日|にち}).',
-          vi: 'Ngày cụ thể trong câu trả lời thường có に (3{月|がつ}25{日|にち}に). Với sinh nhật và ngày lịch, trả lời bằng tháng + ngày (〜{月|がつ}〜{日|にち}).'
+          en: 'Specific dates in the answer often take に (3{月|がつ}25{日|にち}に).',
+          vi: 'Ngày cụ thể trong câu trả lời thường có に (3{月|がつ}25{日|にち}に).'
         },
 
         examples: [
@@ -937,19 +950,19 @@ export const n5Lesson5: Lesson = {
       answers: {
         examples: [
           {
-            ja: 'この {電|でん}{車|しゃ}は {甲|こう}{子|し}{園|えん}へ {行|い}きますか。',
+            ja: 'この {電|でん}{車|しゃ}は {広|ひろ}{島|しま}へ {行|い}きますか。',
             meaning: {
-              en: 'Does this train go to Koshien?',
-              vi: 'Tàu điện này có chạy đến Koshien không?'
+              en: 'Does this train go to Hiroshima?',
+              vi: 'Tàu điện này có chạy đến Hiroshima không?'
             },
 
             dialogueGroup: 'qa-5-6-1'
           },
           {
-            ja: 'いいえ、{行|い}きません。{次|つぎ}の「{普|ふ}{通|つう}」ですよ。',
+            ja: 'いいえ、{行|い}きません。{次|つぎ}の「{特|とっ}{急|きゅう}」ですよ。',
             meaning: {
-              en: 'No, it does not. The next local train does, you know.',
-              vi: 'Không, không đi. Chuyến tàu thường tiếp theo mới đi cơ.'
+              en: 'No, it does not. The next limited express does, you know.',
+              vi: 'Không, không đi. Chuyến tàu tốc hành đặc biệt tiếp theo mới đi cơ.'
             },
 
             dialogueGroup: 'qa-5-6-1'
@@ -964,7 +977,7 @@ export const n5Lesson5: Lesson = {
           ja: 'あしたは {休|やす}みですね。……そうですね。',
           meaning: {
             en: "Tomorrow is a day off, isn't it? ...Yes, it is.",
-            vi: 'Ngày mai là ngày nghỉ nhỉ. ...Ừ, đúng vậy.'
+            vi: 'Ngày mai là ngày nghỉ nhỉ. ...Ừ nhỉ.'
           }
         }
       ],
@@ -974,7 +987,7 @@ export const n5Lesson5: Lesson = {
           before: '「あしたは {日|にち}{曜|よう}{日|び}ですね。」「あ、',
           answer: 'そうですね',
           after: '。」',
-          distractors: ['そうですか', 'そうです', '{違|ちが}います'],
+          distractors: ['そうですか', 'どうも', '{違|ちが}います'],
           meaning: {
             en: "Tomorrow is Sunday, isn't it? - Oh, that's right. (agreeing)",
             vi: 'Ngày mai là chủ nhật nhỉ. - À, ừ nhỉ. (đồng ý với người nói)'
@@ -984,7 +997,7 @@ export const n5Lesson5: Lesson = {
           before: '「きょうは {休|やす}みですね。」「',
           answer: 'そうですね',
           after: '。」',
-          distractors: ['そうですか', 'そうです', '{違|ちが}います'],
+          distractors: ['そうですか', 'どうも', '{違|ちが}います'],
           meaning: {
             en: "Today is a day off, isn't it? - Yes, it is. (agreeing)",
             vi: 'Hôm nay là ngày nghỉ nhỉ. - Ừ nhỉ. (đồng ý với người nói)'
@@ -994,7 +1007,7 @@ export const n5Lesson5: Lesson = {
           before: '「{次|つぎ}の {電|でん}{車|しゃ}は 9{時|じ}ですね。」「はい、',
           answer: 'そうですね',
           after: '。」',
-          distractors: ['そうですか', 'そうです', '{違|ちが}います'],
+          distractors: ['そうですか', 'どうも', '{違|ちが}います'],
           meaning: {
             en: "The next train is at 9, isn't it? - Yes, that's right. (agreeing)",
             vi: 'Chuyến tàu tiếp theo lúc 9 giờ nhỉ. - Vâng, đúng thế nhỉ. (đồng ý với người nói)'
@@ -1023,26 +1036,26 @@ export const n5Lesson5: Lesson = {
   reading: [
     {
       id: 'reading-lesson5-trip',
-      title: { en: 'A trip to Kyoto', vi: 'Chuyến đi Kyoto' },
-      titleJa: '{京|きょう}{都|と}へ',
+      title: { en: 'A trip to Hiroshima', vi: 'Chuyến đi Hiroshima' },
+      titleJa: '{広|ひろ}{島|しま}へ',
 
       lines: [
         {
-          ja: '{来|らい}{週|しゅう} {私|わたし}は {京|きょう}{都|と}へ {行|い}きます。',
-          meaning: { en: 'Next week I am going to Kyoto.', vi: 'Tuần sau tôi đi đến Kyoto.' }
+          ja: '{来|らい}{週|しゅう} {私|わたし}は {広|ひろ}{島|しま}へ {行|い}きます。',
+          meaning: { en: 'Next week I am going to Hiroshima.', vi: 'Tuần sau tôi đi Hiroshima.' }
         },
         {
-          ja: '{友|とも}{達|だち}と {新|しん}{幹|かん}{線|せん}で {行|い}きます。',
+          ja: '{家|か}{族|ぞく}と {飛|ひ}{行|こう}{機|き}で {行|い}きます。',
           meaning: {
-            en: 'I will go with a friend by Shinkansen.',
-            vi: 'Tôi đi với bạn bè bằng Shinkansen.'
+            en: 'I will go with my family by plane.',
+            vi: 'Tôi đi với gia đình bằng máy bay.'
           }
         },
         {
           ja: 'きのうは どこも {行|い}きませんでした。',
           meaning: {
             en: 'Yesterday I did not go anywhere.',
-            vi: 'Hôm qua tôi không đi đâu cả.'
+            vi: 'Hôm qua tôi đã không đi đâu cả.'
           }
         },
         {
@@ -1062,8 +1075,8 @@ export const n5Lesson5: Lesson = {
           choices: [
             {
               id: 'a',
-              label: { en: 'Kyoto', vi: 'Kyoto' },
-              ja: '{京|きょう}{都|と}'
+              label: { en: 'Hiroshima', vi: 'Hiroshima' },
+              ja: '{広|ひろ}{島|しま}'
             },
             {
               id: 'b',
@@ -1088,8 +1101,8 @@ export const n5Lesson5: Lesson = {
             { id: 'a', label: { en: 'By bus', vi: 'Xe buýt' }, ja: 'バスで' },
             {
               id: 'b',
-              label: { en: 'By Shinkansen', vi: 'Shinkansen' },
-              ja: '{新|しん}{幹|かん}{線|せん}で'
+              label: { en: 'By plane', vi: 'Máy bay' },
+              ja: '{飛|ひ}{行|こう}{機|き}で'
             },
             {
               id: 'c',
@@ -1112,8 +1125,8 @@ export const n5Lesson5: Lesson = {
           choices: [
             {
               id: 'a',
-              label: { en: 'Went to Kyoto', vi: 'Đi đến Kyoto' },
-              ja: '{京|きょう}{都|と}へ {行|い}きました'
+              label: { en: 'Went to Hiroshima', vi: 'Đi Hiroshima' },
+              ja: '{広|ひろ}{島|しま}へ {行|い}きました'
             },
             {
               id: 'b',

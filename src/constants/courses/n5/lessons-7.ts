@@ -284,28 +284,30 @@ export const n5Lesson7: Lesson = {
         },
         {
           speakerId: 'tom',
-          ja: '{失|しつ}{礼|れい}します。',
-          meaning: { en: 'Excuse me.', vi: 'Xin phép.' }
+          ja: '{失|しつ}{礼|れい}します。これ、{京|きょう}{都|と}の お{土|み}{産|やげ}です。どうぞ。',
+          meaning: {
+            en: 'Excuse me. This is a souvenir from Kyoto. Please have it.',
+            vi: 'Tôi xin phép vào ạ. Đây là quà Kyoto, tặng bạn.'
+          }
         },
         {
           speakerId: 'yuki',
-          ja: 'お{茶|ちゃ}は いかがですか。',
-          meaning: { en: 'Would you like some tea?', vi: 'Bạn dùng trà nhé?' }
+          ja: 'ありがとう ございます。お{茶|ちゃ}は いかがですか。',
+          meaning: {
+            en: 'Thank you. Would you like some tea?',
+            vi: 'Cảm ơn bạn. Bạn dùng trà nhé?'
+          }
         },
         {
           speakerId: 'tom',
-          ja: 'ええ、ありがとう ございます。',
-          meaning: { en: 'Yes, thank you.', vi: 'Vâng, cảm ơn bạn.' }
+          ja: 'ええ、いただきます。',
+          meaning: { en: 'Yes, please.', vi: 'Vâng, tôi xin phép dùng ạ.' }
         },
-        {
-          speakerId: 'yuki',
-          ja: 'どうぞ。',
-          meaning: { en: 'Here you are.', vi: 'Mời bạn.' }
-        },
+        { speakerId: 'yuki', ja: 'どうぞ。', meaning: { en: 'Here you are.', vi: 'Mời bạn.' } },
         {
           speakerId: 'tom',
-          ja: 'いただきます。',
-          meaning: { en: 'Thank you for the food.', vi: 'Tôi xin phép dùng ạ.' }
+          ja: 'ごちそうさまでした。',
+          meaning: { en: 'Thank you for the tea.', vi: 'Cảm ơn bạn, trà ngon lắm.' }
         }
       ]
     },
@@ -319,8 +321,8 @@ export const n5Lesson7: Lesson = {
       lines: [
         {
           speakerId: 'mai',
-          ja: 'この シャツは すてきですね。',
-          meaning: { en: 'This shirt is lovely.', vi: 'Cái áo sơ mi này đẹp nhỉ.' }
+          ja: 'その シャツ、すてきですね。',
+          meaning: { en: 'That shirt is lovely.', vi: 'Cái áo sơ mi đó đẹp nhỉ.' }
         },
         {
           speakerId: 'alex',
@@ -473,8 +475,8 @@ export const n5Lesson7: Lesson = {
         {
           ja: '「さようなら」は {英|えい}{語|ご}で {何|なん}ですか。',
           meaning: {
-            en: 'How do you say "sayonara" in English?',
-            vi: '"Sayonara" tiếng Anh là gì?'
+            en: 'How do you say "sayounara" in English?',
+            vi: '"Sayounara" tiếng Anh là gì?'
           }
         }
       ],
@@ -585,8 +587,8 @@ export const n5Lesson7: Lesson = {
       highlights: ['に', 'を', ['あげます', 'あげました', '貸しました', '教えます']],
       title: { en: 'Giving to someone (に)', vi: 'Cho ai đó (に)' },
       explanation: {
-        en: 'Verbs such as あげます, {貸|か}します and {教|おし}えます pass something - an object, information, a skill - to another person. Mark that person with に. When someone gives something to you, use もらいます (next point), not あげます.',
-        vi: 'Các động từ như あげます, {貸|か}します, {教|おし}えます chuyển một thứ gì đó - đồ vật, thông tin, kỹ năng - tới người khác. Đánh dấu người nhận bằng に. Khi người khác cho mình thì dùng もらいます (mục sau), không dùng あげます.'
+        en: 'Verbs such as あげます, {貸|か}します and {教|おし}えます pass something - an object, information, a skill - to another person. Mark that person with に. So do {送|おく}ります, {書|か}きます and かけます: {母|はは}に {電|でん}{話|わ}を かけます (I phone my mother). When someone gives something to you, use もらいます (next point), not あげます.',
+        vi: 'Các động từ như あげます, {貸|か}します, {教|おし}えます chuyển một thứ gì đó - đồ vật, thông tin, kỹ năng - tới người khác. Đánh dấu người nhận bằng に. {送|おく}ります, {書|か}きます, かけます cũng vậy: {母|はは}に {電|でん}{話|わ}を かけます (gọi điện cho mẹ). Khi người khác cho mình thì dùng もらいます (mục sau), không dùng あげます.'
       },
 
       examples: [
@@ -621,7 +623,7 @@ export const n5Lesson7: Lesson = {
           ja: '{学|がっ}{校|こう}から {辞|じ}{書|しょ}を もらいました。',
           meaning: {
             en: 'I got a dictionary from my school.',
-            vi: 'Tôi đã nhận được từ nhà trường một cuốn từ điển.'
+            vi: 'Tôi đã nhận một cuốn từ điển từ trường.'
           }
         }
       ],
@@ -647,7 +649,7 @@ export const n5Lesson7: Lesson = {
           distractors: ['{教|おし}えます', '{習|なら}いました', '{教|おし}えました'],
           meaning: {
             en: 'I learn Japanese from my teacher.',
-            vi: 'Tôi học tiếng Nhật với thầy giáo.'
+            vi: 'Tôi học tiếng Nhật với thầy/cô.'
           }
         }
       ],
@@ -674,7 +676,7 @@ export const n5Lesson7: Lesson = {
           ja: '{先|せん}{生|せい}に {日|に}{本|ほん}{語|ご}を {習|なら}います。',
           meaning: {
             en: 'I learn Japanese from my teacher.',
-            vi: 'Tôi học tiếng Nhật từ thầy/cô.'
+            vi: 'Tôi học tiếng Nhật với thầy/cô.'
           }
         },
         {
@@ -690,28 +692,25 @@ export const n5Lesson7: Lesson = {
       pattern: 'もう V ました',
       flashcardSentences: [
         {
-          ja: 'もう {昼|ひる}ごはんを {食|た}べました。',
-          meaning: { en: "I've already had lunch.", vi: 'Tôi đã ăn trưa rồi.' }
+          ja: 'もう {宿|しゅく}{題|だい}を しました。',
+          meaning: { en: "I've already done my homework.", vi: 'Tôi đã làm bài tập rồi.' }
         },
         {
-          ja: 'もう {荷|に}{物|もつ}を {送|おく}りましたか。',
-          meaning: {
-            en: 'Have you sent the package yet?',
-            vi: 'Bạn đã gửi gói hàng chưa?'
-          }
+          ja: 'もう {手|て}{紙|がみ}を {書|か}きましたか。',
+          meaning: { en: 'Have you written the letter yet?', vi: 'Bạn đã viết thư chưa?' }
         },
         {
-          ja: 'はい、もう {送|おく}りました。',
+          ja: 'はい、もう {書|か}きました。',
           meaning: {
-            en: 'Yes, I already sent it. (answer to "Have you sent the package yet?")',
-            vi: 'Rồi, tôi gửi rồi. (trả lời câu "Bạn đã gửi gói hàng chưa?")'
+            en: 'Yes, I already wrote it. (answer to "Have you written the letter yet?")',
+            vi: 'Rồi, tôi viết rồi. (trả lời câu "Bạn đã viết thư chưa?")'
           }
         },
         {
           ja: 'いいえ、まだです。',
           meaning: {
-            en: 'No, not yet. (answer to "Have you sent the package yet?")',
-            vi: 'Chưa, vẫn chưa. (trả lời câu "Bạn đã gửi gói hàng chưa?")'
+            en: 'No, not yet. (answer to "Have you written the letter yet?")',
+            vi: 'Chưa. (trả lời câu "Bạn đã viết thư chưa?")'
           }
         }
       ],
@@ -783,10 +782,10 @@ export const n5Lesson7: Lesson = {
       pattern: 'N [は] / N [を]',
       flashcardSentences: [
         {
-          ja: 'コーヒーは いかがですか。',
+          ja: 'この {時|と}{計|けい}、すてきですね。',
           meaning: {
-            en: 'Would you like some coffee? (polite offer)',
-            vi: 'Bạn có muốn uống cà phê không? (mời một cách lịch sự)'
+            en: 'This watch is lovely. (a compliment, said in conversation)',
+            vi: 'Cái đồng hồ này đẹp nhỉ. (lời khen khi trò chuyện)'
           }
         }
       ],
@@ -825,8 +824,8 @@ export const n5Lesson7: Lesson = {
       highlights: ['は', 'を', 'です', 'か'],
       title: { en: 'Dropping particles in speech', vi: 'Lược trợ từ khi nói' },
       explanation: {
-        en: 'In casual conversation は and を are often left out when the link between the sentences already makes the meaning clear.',
-        vi: 'Trong hội thoại thân mật, は và を thường được lược khi nghĩa vẫn rõ.'
+        en: 'In conversation は and を are often left out when the meaning is still clear.',
+        vi: 'Khi nói chuyện, は và を thường được lược nếu nghĩa vẫn rõ.'
       },
       examples: [
         {
@@ -882,7 +881,7 @@ export const n5Lesson7: Lesson = {
           ja: '{私|わたし}は いつも パソコンで {書|か}きます。',
           meaning: {
             en: 'I always write them on my computer.',
-            vi: 'Tôi luôn viết bằng máy vi tính.'
+            vi: 'Tôi luôn viết bằng máy tính.'
           }
         }
       ],
@@ -950,11 +949,11 @@ export const n5Lesson7: Lesson = {
           ja: '{何|なん}で {書|か}きますか。',
 
           choices: [
-            { id: 'a', label: { en: 'A computer', vi: 'Máy vi tính' }, ja: 'パソコンで' },
+            { id: 'a', label: { en: 'A computer', vi: 'Máy tính' }, ja: 'パソコンで' },
             {
               id: 'b',
               label: { en: 'A mobile phone', vi: 'Điện thoại di động' },
-              ja: '{携|けい}{帯|たい}{電|でん}{話|わ}で'
+              ja: 'ケータイで'
             },
             {
               id: 'c',
@@ -973,83 +972,67 @@ export const n5Lesson7: Lesson = {
     },
     {
       id: 'reading-lesson7-lending',
-      title: { en: 'Lending and borrowing', vi: 'Cho mượn và đi mượn' },
-      titleJa: '{本|ほん}と お{金|かね}',
-
+      title: { en: "A friend's dictionary", vi: 'Từ điển của bạn tôi' },
+      titleJa: '{友|とも}{達|だち}の {辞|じ}{書|しょ}',
       lines: [
         {
-          ja: 'きのう リンさんに {本|ほん}を {貸|か}しました。',
+          ja: 'きのう {友|とも}{達|だち}に {辞|じ}{書|しょ}を {借|か}りました。',
           meaning: {
-            en: 'Yesterday I lent Lin a book.',
-            vi: 'Hôm qua tôi đã cho Lin mượn sách.'
+            en: 'Yesterday I borrowed a dictionary from a friend.',
+            vi: 'Hôm qua tôi đã mượn từ điển của một người bạn.'
           }
         },
         {
-          ja: '{私|わたし}は リンさんに メールを もらいました。',
-          meaning: { en: 'I got an email from Lin.', vi: 'Tôi đã nhận được email của Lin.' }
-        },
-        {
-          ja: '{私|わたし}は {銀|ぎん}{行|こう}から お{金|かね}を {借|か}りました。',
+          ja: 'けさ {友|とも}{達|だち}に {電|でん}{話|わ}を かけました。',
           meaning: {
-            en: 'I borrowed money from the bank.',
-            vi: 'Tôi đã vay tiền từ ngân hàng.'
+            en: 'This morning I phoned my friend.',
+            vi: 'Sáng nay tôi đã gọi điện cho bạn ấy.'
           }
         },
         {
-          ja: 'これから {切|きっ}{符|ぷ}を {買|か}います。',
-          meaning: { en: 'I am going to buy a ticket now.', vi: 'Bây giờ tôi đi mua vé.' }
+          ja: '{友|とも}{達|だち}は {今|いま} {図|と}{書|しょ}{館|かん}です。',
+          meaning: { en: 'My friend is at the library now.', vi: 'Bạn ấy đang ở thư viện.' }
+        },
+        {
+          ja: 'これから {図|と}{書|しょ}{館|かん}へ {行|い}きます。',
+          meaning: { en: 'I am going to the library now.', vi: 'Bây giờ tôi đi thư viện.' }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'What did the speaker lend Lin?', vi: 'Người nói cho Lin mượn gì?' },
-          ja: 'リンさんに {何|なに}を {貸|か}しましたか。',
-
+          question: {
+            en: 'What did the speaker borrow from a friend?',
+            vi: 'Người nói đã mượn bạn cái gì?'
+          },
+          ja: '{友|とも}{達|だち}に {何|なに}を {借|か}りましたか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: 'A book', vi: 'Sách' },
-              ja: '{本|ほん}'
-            },
-            {
-              id: 'b',
-              label: { en: 'Money', vi: 'Tiền' },
-              ja: 'お{金|かね}'
-            },
-            { id: 'c', label: { en: 'Scissors', vi: 'Kéo' }, ja: 'はさみ' },
-            {
-              id: 'd',
-              label: { en: 'A ticket', vi: 'Vé' },
-              ja: '{切|きっ}{符|ぷ}'
-            }
+            { id: 'a', label: { en: 'A book', vi: 'Sách' }, ja: '{本|ほん}' },
+            { id: 'b', label: { en: 'A dictionary', vi: 'Từ điển' }, ja: '{辞|じ}{書|しょ}' },
+            { id: 'c', label: { en: 'Money', vi: 'Tiền' }, ja: 'お{金|かね}' },
+            { id: 'd', label: { en: 'Scissors', vi: 'Kéo' }, ja: 'はさみ' }
           ],
-          correctId: 'a'
+          correctId: 'b'
         },
         {
           id: 'q2',
-          question: { en: 'Where did the money come from?', vi: 'Tiền vay từ đâu?' },
-          ja: 'お{金|かね}は どこから {借|か}りましたか。',
-
+          question: { en: 'Where is the speaker going now?', vi: 'Bây giờ người nói đi đâu?' },
+          ja: 'これから どこへ {行|い}きますか。',
           choices: [
-            { id: 'a', label: { en: 'From Lin', vi: 'Từ Lin' }, ja: 'リンさんから' },
             {
-              id: 'b',
-              label: { en: 'From the bank', vi: 'Từ ngân hàng' },
-              ja: '{銀|ぎん}{行|こう}から'
+              id: 'a',
+              label: { en: 'The library', vi: 'Thư viện' },
+              ja: '{図|と}{書|しょ}{館|かん}'
             },
-            {
-              id: 'c',
-              label: { en: 'From the mother', vi: 'Từ mẹ' },
-              ja: '{母|はは}から'
-            },
+            { id: 'b', label: { en: 'The bank', vi: 'Ngân hàng' }, ja: '{銀|ぎん}{行|こう}' },
+            { id: 'c', label: { en: 'School', vi: 'Trường học' }, ja: '{学|がっ}{校|こう}' },
             {
               id: 'd',
-              label: { en: 'From the post office', vi: 'Từ bưu điện' },
-              ja: '{郵|ゆう}{便|びん}{局|きょく}から'
+              label: { en: 'The post office', vi: 'Bưu điện' },
+              ja: '{郵|ゆう}{便|びん}{局|きょく}'
             }
           ],
-          correctId: 'b'
+          correctId: 'a'
         }
       ]
     },
@@ -1066,44 +1049,34 @@ export const n5Lesson7: Lesson = {
           }
         },
         {
-          ja: 'シャツを あげました。',
-          meaning: { en: 'I gave him a shirt.', vi: 'Tôi đã tặng một cái áo sơ mi.' }
+          ja: 'ネクタイを あげました。',
+          meaning: { en: 'I gave him a necktie.', vi: 'Tôi đã tặng cà vạt.' }
         },
         {
           ja: '{母|はは}から {花|はな}を もらいました。',
-          meaning: {
-            en: 'I received flowers from my mother.',
-            vi: 'Tôi đã nhận hoa từ mẹ.'
-          }
+          meaning: { en: 'I received flowers from my mother.', vi: 'Tôi đã nhận hoa từ mẹ.' }
         },
         {
-          ja: 'もう メールを {送|おく}りました。',
-          meaning: { en: 'I have already sent an email.', vi: 'Tôi đã gửi email rồi.' }
+          ja: 'リンさんの プレゼントは まだです。これから デパートへ {行|い}きます。',
+          meaning: {
+            en: "Lin's present is not ready yet. I am going to the department store now.",
+            vi: 'Quà cho Lin thì vẫn chưa có. Bây giờ tôi đi cửa hàng bách hóa.'
+          }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'What did the speaker give their father?', vi: 'Người nói tặng bố gì?' },
+          question: {
+            en: 'What did the speaker give their father?',
+            vi: 'Người nói tặng bố cái gì?'
+          },
           ja: '{父|ちち}に {何|なに}を あげましたか。',
-
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Flowers', vi: 'Hoa' },
-              ja: '{花|はな}'
-            },
-            { id: 'b', label: { en: 'A shirt', vi: 'Áo sơ mi' }, ja: 'シャツ' },
-            {
-              id: 'c',
-              label: { en: 'A book', vi: 'Sách' },
-              ja: '{本|ほん}'
-            },
-            {
-              id: 'd',
-              label: { en: 'Money', vi: 'Tiền' },
-              ja: 'お{金|かね}'
-            }
+            { id: 'a', label: { en: 'Flowers', vi: 'Hoa' }, ja: '{花|はな}' },
+            { id: 'b', label: { en: 'A necktie', vi: 'Cà vạt' }, ja: 'ネクタイ' },
+            { id: 'c', label: { en: 'A book', vi: 'Sách' }, ja: '{本|ほん}' },
+            { id: 'd', label: { en: 'Money', vi: 'Tiền' }, ja: 'お{金|かね}' }
           ],
           correctId: 'b'
         },
@@ -1114,47 +1087,35 @@ export const n5Lesson7: Lesson = {
             vi: 'Người nói nhận gì từ mẹ?'
           },
           ja: '{母|はは}から {何|なに}を もらいましたか。',
-
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Flowers', vi: 'Hoa' },
-              ja: '{花|はな}'
-            },
-            { id: 'b', label: { en: 'A shirt', vi: 'Áo sơ mi' }, ja: 'シャツ' },
-            {
-              id: 'c',
-              label: { en: 'Paper', vi: 'Giấy' },
-              ja: '{紙|かみ}'
-            },
-            { id: 'd', label: { en: 'Scissors', vi: 'Cái kéo' }, ja: 'はさみ' }
+            { id: 'a', label: { en: 'Flowers', vi: 'Hoa' }, ja: '{花|はな}' },
+            { id: 'b', label: { en: 'A necktie', vi: 'Cà vạt' }, ja: 'ネクタイ' },
+            { id: 'c', label: { en: 'Paper', vi: 'Giấy' }, ja: '{紙|かみ}' },
+            { id: 'd', label: { en: 'A watch', vi: 'Đồng hồ' }, ja: '{時|と}{計|けい}' }
           ],
           correctId: 'a'
         },
         {
           id: 'q3',
-          question: { en: 'Has the email been sent?', vi: 'Email đã gửi chưa?' },
-          ja: 'メールは もう {送|おく}りましたか。',
-
+          question: {
+            en: "Has the speaker already bought Lin's present?",
+            vi: 'Người nói đã mua quà cho Lin chưa?'
+          },
+          ja: 'リンさんの プレゼントは もう {買|か}いましたか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Yes, already', vi: 'Rồi, đã gửi' },
-              ja: 'はい、もう {送|おく}りました'
-            },
-            { id: 'b', label: { en: 'Not yet', vi: 'Chưa' }, ja: 'いいえ、まだです' },
-            {
-              id: 'c',
-              label: { en: 'It will be sent tomorrow', vi: 'Mai mới gửi' },
-              ja: 'あした {送|おく}ります'
+              label: { en: 'Yes, already bought', vi: 'Rồi, đã mua rồi' },
+              ja: 'はい、もう {買|か}いました'
             },
             {
-              id: 'd',
-              label: { en: 'No, will not send it', vi: 'Không gửi' },
-              ja: 'いいえ、{送|おく}りません'
-            }
+              id: 'b',
+              label: { en: 'Yes, bought yesterday', vi: 'Rồi, hôm qua đã mua' },
+              ja: 'はい、きのう {買|か}いました'
+            },
+            { id: 'c', label: { en: 'No, not yet', vi: 'Chưa' }, ja: 'いいえ、まだです' }
           ],
-          correctId: 'a'
+          correctId: 'c'
         }
       ]
     }

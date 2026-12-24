@@ -32,8 +32,8 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'I am not a teacher (occupation).',
-            vi: 'Tôi không phải là giáo viên (nghề).'
+            en: 'I am not a teacher. (use 教師)',
+            vi: 'Tôi không phải là giáo viên. (dùng 教師)'
           },
           ja: '{私|わたし}は {教|きょう}{師|し}じゃありません。'
         },
@@ -53,7 +53,10 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
           ja: '{私|わたし}は {銀|ぎん}{行|こう}{員|いん}じゃありません。'
         },
         {
-          prompt: { en: 'Alex is not a teacher.', vi: 'Anh Alex không phải là giáo viên.' },
+          prompt: {
+            en: 'Alex is not a teacher. (use 先生)',
+            vi: 'Anh Alex không phải là giáo viên. (dùng 先生)'
+          },
           ja: 'アレックスさんは {先|せん}{生|せい}じゃありません。'
         }
       ]
@@ -74,13 +77,16 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Is Maria a teacher? ...No, she is not. She is a researcher.',
-            vi: 'Chị Maria là giáo viên à? ...Không, không phải giáo viên. Chị ấy là nhà nghiên cứu.'
+            en: 'Is Maria a teacher? (use 先生) ...No, she is not a teacher. She is a researcher.',
+            vi: 'Chị Maria là giáo viên à? (dùng 先生) ...Không, không phải giáo viên. Chị ấy là nhà nghiên cứu.'
           },
           ja: 'マリアさんは {先|せん}{生|せい}ですか。……いいえ、{先|せん}{生|せい}じゃありません。{研|けん}{究|きゅう}{者|しゃ}です。'
         },
         {
-          prompt: { en: 'Is that person a teacher?', vi: 'Người kia là giáo viên phải không?' },
+          prompt: {
+            en: 'Is that person a teacher? (use 先生)',
+            vi: 'Người kia là giáo viên phải không? (dùng 先生)'
+          },
           ja: 'あの{人|ひと}は {先|せん}{生|せい}ですか。'
         },
         {
@@ -108,8 +114,8 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
           ja: 'アレックスさんも エンジニアです。'
         },
         {
-          prompt: { en: 'Yuki is a student too.', vi: 'Bé Yuki cũng là học sinh.' },
-          ja: 'ゆきちゃんも {学|がく}{生|せい}です。'
+          prompt: { en: 'Maria is a researcher too.', vi: 'Chị Maria cũng là nhà nghiên cứu.' },
+          ja: 'マリアさんも {研|けん}{究|きゅう}{者|しゃ}です。'
         },
         {
           prompt: {
@@ -138,8 +144,11 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
           ja: 'あの{人|ひと}は {病|びょう}{院|いん}の {医|い}{者|しゃ}です。'
         },
         {
-          prompt: { en: 'I am American.', vi: 'Tôi là người Mỹ.' },
-          ja: '{私|わたし}は アメリカ{人|じん}です。'
+          prompt: {
+            en: 'Mr. Wang is a doctor at Sakura Hospital.',
+            vi: 'Anh Wang là bác sĩ của bệnh viện Sakura.'
+          },
+          ja: 'ワンさんは さくら{病|びょう}{院|いん}の {医|い}{者|しゃ}です。'
         },
         {
           prompt: { en: 'Yamada is an IMC employee.', vi: 'Anh Yamada là nhân viên IMC.' },
@@ -147,10 +156,10 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'That person is a university teacher (occupation).',
-            vi: 'Người kia là giáo viên đại học (nghề).'
+            en: 'That person is a university teacher. (use 先生)',
+            vi: 'Người kia là giáo viên đại học. (dùng 先生)'
           },
-          ja: 'あの{人|ひと}は {大|だい}{学|がく}の {教|きょう}{師|し}です。'
+          ja: 'あの{人|ひと}は {大|だい}{学|がく}の {先|せん}{生|せい}です。'
         }
       ]
     },
@@ -175,10 +184,10 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Who is that person? ...That is Maria.',
-            vi: 'Người kia là ai vậy? ...Là chị Maria.'
+            en: 'Who is that person? (polite) ...It is Mr. Wang.',
+            vi: 'Vị kia là ai? (lịch sự) ...Là anh Wang.'
           },
-          ja: 'あの {人|ひと}は だれですか。……マリアさんです。'
+          ja: 'あの{方|かた}は どなたですか。……ワンさんです。'
         }
       ]
     },
@@ -203,8 +212,8 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'How old is Mr. Miller? ...He is 28.',
-            vi: 'Anh Miller bao nhiêu tuổi? ...28 tuổi.'
+            en: 'How old is Mr. Miller? (polite) ...He is 28.',
+            vi: 'Anh Miller bao nhiêu tuổi ạ? (lịch sự) ...28 tuổi.'
           },
           ja: 'ミラーさんは おいくつですか。……28{歳|さい}です。'
         },
@@ -221,8 +230,8 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       pattern: '〜さん',
       items: [
         {
-          prompt: { en: 'That person is Alex.', vi: 'Người kia là anh Alex.' },
-          ja: 'あの{人|ひと}は アレックスさんです。'
+          prompt: { en: 'That person is Mr. Miller.', vi: 'Người kia là anh Miller.' },
+          ja: 'あの{人|ひと}は ミラーさんです。'
         },
         {
           prompt: {
@@ -232,15 +241,18 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
           ja: '{私|わたし}は アレックスです。'
         },
         {
-          prompt: { en: 'Yuki is a student.', vi: 'Bé Yuki là học sinh.' },
-          ja: 'ゆきちゃんは {学|がく}{生|せい}です。'
+          prompt: { en: 'Yuki is Japanese. (a small child)', vi: 'Bé Yuki là người Nhật.' },
+          ja: 'ゆきちゃんは {日|に}{本|ほん}{人|じん}です。'
         },
         {
-          prompt: { en: 'Taro is a student.', vi: 'Taro là học sinh.' },
-          ja: 'たろう{君|くん}は {学|がく}{生|せい}です。'
+          prompt: { en: 'Taro is Japanese. (use くん)', vi: 'Cậu Taro là người Nhật. (dùng くん)' },
+          ja: 'たろう{君|くん}は {日|に}{本|ほん}{人|じん}です。'
         },
         {
-          prompt: { en: 'Ms. Yamada is a teacher.', vi: 'Cô Yamada là giáo viên.' },
+          prompt: {
+            en: 'Mr. Yamada is a teacher. (use 先生)',
+            vi: 'Anh Yamada là giáo viên. (dùng 先生)'
+          },
           ja: 'やまださんは {先|せん}{生|せい}です。'
         }
       ]
@@ -248,7 +260,10 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { en: 'How do you do? (first meeting)', vi: 'Rất hân hạnh (lần đầu gặp).' },
+      prompt: {
+        en: 'How do you do? (first meeting)',
+        vi: 'Rất hân hạnh được gặp bạn. (lần đầu gặp)'
+      },
       ja: 'はじめまして。'
     },
     {

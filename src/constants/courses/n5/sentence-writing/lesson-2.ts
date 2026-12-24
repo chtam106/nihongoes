@@ -26,7 +26,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
           ja: 'それは テレビです。'
         },
         {
-          prompt: { en: 'That over there is a car.', vi: 'Cái kia là xe hơi.' },
+          prompt: { en: 'That over there is a car. (use 車)', vi: 'Cái kia là xe hơi. (dùng 車)' },
           ja: 'あれは {車|くるま}です。'
         }
       ]
@@ -43,7 +43,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
           ja: 'その かばんは アレックスさんのです。'
         },
         {
-          prompt: { en: "That umbrella over there is Maria's.", vi: 'Cái ô kia là của Maria.' },
+          prompt: { en: "That umbrella over there is Maria's.", vi: 'Cái ô kia là của chị Maria.' },
           ja: 'あの {傘|かさ}は マリアさんのです。'
         },
         {
@@ -60,11 +60,14 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
       pattern: 'N1 の N2',
       items: [
         {
-          prompt: { en: 'This is a Japanese dictionary.', vi: 'Đây là từ điển tiếng Nhật.' },
+          prompt: {
+            en: 'This is a Japanese-language dictionary.',
+            vi: 'Đây là từ điển tiếng Nhật.'
+          },
           ja: 'これは {日|に}{本|ほん}{語|ご}の {辞|じ}{書|しょ}です。'
         },
         {
-          prompt: { en: 'That is an English newspaper.', vi: 'Đó là báo tiếng Anh.' },
+          prompt: { en: 'That is an English-language newspaper.', vi: 'Đó là báo tiếng Anh.' },
           ja: 'それは {英|えい}{語|ご}の {新|しん}{聞|ぶん}です。'
         },
         {
@@ -72,8 +75,11 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
           ja: 'これは アレックスさんの {名|めい}{刺|し}です。'
         },
         {
-          prompt: { en: 'That over there is a Japanese automobile.', vi: 'Cái kia là ô tô Nhật.' },
-          ja: 'あれは {日|に}{本|ほん}の {自|じ}{動|どう}{車|しゃ}です。'
+          prompt: {
+            en: 'That over there is a Japanese car. (use 車)',
+            vi: 'Cái kia là xe hơi Nhật. (dùng 車)'
+          },
+          ja: 'あれは {日|に}{本|ほん}の {車|くるま}です。'
         },
         {
           prompt: { en: "This is Yuki's pocket notebook.", vi: 'Đây là sổ tay của bé Yuki.' },
@@ -86,8 +92,8 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: { en: 'What is this?', vi: 'Cái này là gì?' },
-          ja: 'これは {何|なん}ですか。'
+          prompt: { en: 'What kind of book is this?', vi: 'Đây là sách gì?' },
+          ja: 'これは {何|なん}の {本|ほん}ですか。'
         },
         {
           prompt: { en: 'What is that key for?', vi: 'Chìa khóa đó là chìa khóa gì?' },
@@ -103,10 +109,10 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'What is that? ...It is a Japanese sweet.',
-            vi: 'Đó là cái gì vậy? ...Là bánh kẹo Nhật.'
+            en: 'What is that? ...It is Japanese chocolate.',
+            vi: 'Đó là cái gì vậy? ...Là sô-cô-la Nhật.'
           },
-          ja: 'それは {何|なん}ですか。……{日|に}{本|ほん}の お{菓|か}{子|し}です。'
+          ja: 'それは {何|なん}ですか。……{日|に}{本|ほん}の チョコレートです。'
         }
       ]
     },
@@ -139,9 +145,9 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'Is that a CD? ...No, it is a tape.',
-            vi: 'Đó là đĩa CD à? ...Không phải, là băng cát-xét.'
+            vi: 'Đó là đĩa CD à? ...Không, là băng cát-xét.'
           },
-          ja: 'それは CDですか。……いいえ、{違|ちが}います。テープです。'
+          ja: 'それは CDですか。……いいえ、テープです。'
         }
       ]
     },
@@ -157,7 +163,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Is that a Japanese book or an English book? ...It is an English book.',
+            en: 'Is that a Japanese-language book or an English-language book? ...It is an English-language book.',
             vi: 'Đó là sách tiếng Nhật hay sách tiếng Anh? ...Sách tiếng Anh.'
           },
           ja: 'それは {日|に}{本|ほん}{語|ご}の {本|ほん}ですか、{英|えい}{語|ご}の {本|ほん}ですか。……{英|えい}{語|ご}の {本|ほん}です。'
@@ -195,17 +201,17 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'This is Japanese tea. Please have some.',
-            vi: 'Đây là trà Nhật. Mời anh.'
+            en: 'This is a souvenir. Here you are.',
+            vi: 'Đây là quà. Mời anh.'
           },
-          ja: 'これは {日|に}{本|ほん}の お{茶|ちゃ}です。どうぞ。'
+          ja: 'これは お{土|み}{産|やげ}です。どうぞ。'
         },
         {
           prompt: {
-            en: 'These are sweets. Please share them, everyone.',
-            vi: 'Đây là bánh kẹo. Mời mọi người cùng ăn.'
+            en: 'What is your name?',
+            vi: 'Tên của bạn là gì?'
           },
-          ja: 'これは お{菓|か}{子|し}です。{皆|みな}さんで どうぞ。'
+          ja: 'お{名|な}{前|まえ}は {何|なん}ですか。'
         },
         {
           prompt: { en: 'Is that a souvenir?', vi: 'Đó là quà phải không?' },
@@ -218,10 +224,10 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'That person is the new teacher. ...Oh, I see.',
-            vi: 'Người kia là thầy giáo mới. ...Thế à.'
+            en: 'That person is a Japanese-language teacher. (use 先生) ...Oh, I see.',
+            vi: 'Người kia là giáo viên tiếng Nhật. (dùng 先生) ...Thế à.'
           },
-          ja: 'あの {人|ひと}は {新|あたら}しい {先|せん}{生|せい}です。……そうですか。'
+          ja: 'あの {人|ひと}は {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい}です。……そうですか。'
         },
         {
           prompt: {
@@ -232,10 +238,10 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'This is a Japanese dictionary. ...I see. That is handy.',
-            vi: 'Đây là từ điển tiếng Nhật. ...Thế à. Tiện nhỉ.'
+            en: 'This is a Japanese-language dictionary. ...Oh, I see.',
+            vi: 'Đây là từ điển tiếng Nhật. ...Thế à.'
           },
-          ja: 'これは {日|に}{本|ほん}{語|ご}の {辞|じ}{書|しょ}です。……そうですか。{便|べん}{利|り}ですね。'
+          ja: 'これは {日|に}{本|ほん}{語|ご}の {辞|じ}{書|しょ}です。……そうですか。'
         },
         {
           prompt: {
@@ -247,7 +253,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: "This is Alex's key. ...I see. Thank you.",
-            vi: 'Đây là chìa khóa của Alex. ...Thế à. Cảm ơn anh.'
+            vi: 'Đây là chìa khóa của anh Alex. ...Thế à. Cảm ơn anh.'
           },
           ja: 'これは アレックスさんの {鍵|かぎ}です。……そうですか。ありがとう ございます。'
         }
@@ -292,8 +298,8 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
     },
     {
       prompt: {
-        en: 'The pleasure is mine. (reply to どうぞよろしく)',
-        vi: 'Chính tôi mới phải nói thế. (đáp lại どうぞよろしく)'
+        en: 'I am the one who looks forward to your help. (reply to どうぞよろしくおねがいします)',
+        vi: 'Chính tôi mới mong được anh/chị giúp đỡ. (đáp lại どうぞよろしくおねがいします)'
       },
       ja: 'こちらこそ どうぞ よろしく おねがいします。'
     }
