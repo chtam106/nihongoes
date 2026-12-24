@@ -3,7 +3,7 @@ import type { LessonSentenceWriting } from '@/types/course.ts';
 export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
   grammar: [
     {
-      pattern: 'V-られる / V-potential',
+      pattern: 'V-potential',
       items: [
         {
           prompt: {
@@ -54,10 +54,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
           ja: '{波|なみ}が はっきり {見|み}えます。'
         },
         {
-          prompt: {
-            en: 'I can hear the children voices.',
-            vi: 'Nghe thấy giọng bọn trẻ.'
-          },
+          prompt: { en: "I can hear the children's voices.", vi: 'Tôi nghe thấy tiếng bọn trẻ.' },
           ja: '{子|こ}どもたちの {声|こえ}が {聞|き}こえます。'
         },
         {
@@ -76,10 +73,10 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'The mysterious shape is visible in the sky.',
-            vi: 'Hình dạng kỳ lạ nhìn thấy trên trời.'
+            en: 'I can see something with a strange shape in the sky.',
+            vi: 'Tôi nhìn thấy một vật hình thù kỳ lạ trên bầu trời.'
           },
-          ja: '{空|そら}に {不|ふ}{思|し}{議|ぎ}な {形|かたち}が {見|み}えます。'
+          ja: '{空|そら}に {不|ふ}{思|し}{議|ぎ}な {形|かたち}の {物|もの}が {見|み}えます。'
         }
       ]
     },
@@ -88,8 +85,8 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'A party room was built in this building.',
-            vi: 'Tòa nhà này có phòng tiệc được xây.'
+            en: 'A party room has opened in this building.',
+            vi: 'Tòa nhà này mới có phòng tiệc.'
           },
           ja: 'この ビルに パーティールームが できました。'
         },
@@ -102,17 +99,17 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'The furniture I ordered will be ready in a week.',
-            vi: 'Đồ nội thất tôi đặt sẽ xong sau một tuần.'
+            en: 'The dry cleaning will be ready in a week.',
+            vi: 'Đồ giặt một tuần sau sẽ xong.'
           },
-          ja: '{注|ちゅう}{文|もん}した {家|か}{具|ぐ}は 1{週|しゅう}{間|かん}{後|ご}に できます。'
+          ja: 'クリーニングは 1{週|しゅう}{間|かん}{後|ご}に できます。'
         },
         {
           prompt: {
-            en: 'The bookshelf my father made is finally finished.',
-            vi: 'Cái giá sách bố tôi làm cuối cùng cũng xong.'
+            en: 'The bookshelf my father is making will be finished next week.',
+            vi: 'Cái giá sách bố tôi đang đóng tuần sau sẽ xong.'
           },
-          ja: '{父|ちち}が {作|つく}った {本|ほん}{棚|だな}が やっと できました。'
+          ja: '{父|ちち}が {作|つく}って いる {本|ほん}{棚|だな}は {来|らい}{週|しゅう} できます。'
         },
         {
           prompt: {
@@ -135,7 +132,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { en: 'There is only a dry cleaner nearby.', vi: 'Gần đây chỉ có tiệm giặt là.' },
-          ja: '{近|ちか}くには クリーニングの {店|みせ}しか ありません。'
+          ja: '{近|ちか}くには クリーニング{屋|や}しか ありません。'
         },
         {
           prompt: {
@@ -153,10 +150,10 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'I only watched the end of this movie.',
-            vi: 'Bộ phim này tôi chỉ xem đoạn cuối.'
+            en: 'I only slept three hours yesterday.',
+            vi: 'Hôm qua tôi chỉ ngủ có 3 tiếng.'
           },
-          ja: 'この {映|えい}{画|が}は {最|さい}{後|ご}しか {見|み}ませんでした。'
+          ja: 'きのうは 3{時|じ}{間|かん}しか {寝|ね}ませんでした。'
         }
       ]
     },
@@ -179,24 +176,24 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'The scenery is wonderful, but getting there is inconvenient.',
-            vi: 'Phong cảnh thì tuyệt đẹp, nhưng giao thông thì bất tiện.'
+            en: 'The sea is close, but the station is far.',
+            vi: 'Biển thì gần, nhưng nhà ga thì xa.'
           },
-          ja: '{景|け}{色|しき}は すばらしいですが、{交|こう}{通|つう}は {不|ふ}{便|べん}です。'
+          ja: '{海|うみ}は {近|ちか}いですが、{駅|えき}は {遠|とお}いです。'
         },
         {
           prompt: {
-            en: 'I love the main character, but I do not really like the other characters.',
-            vi: 'Nhân vật chính thì tôi rất thích, nhưng các nhân vật khác thì không thích lắm.'
+            en: 'I love the main character, but I do not like the others very much.',
+            vi: 'Nhân vật chính thì tôi rất thích, còn những người khác thì không thích lắm.'
           },
-          ja: '{主|しゅ}{人|じん}{公|こう}は {大|だい}{好|す}きですが、ほかの {人|じん}{物|ぶつ}は あまり {好|す}きじゃ ありません。'
+          ja: '{主|しゅ}{人|じん}{公|こう}は {大|だい}{好|す}きですが、ほかの {人|ひと}は あまり {好|す}きじゃ ありません。'
         },
         {
           prompt: {
-            en: 'For example, you can keep dogs, but you cannot keep cats.',
-            vi: 'Ví dụ, chó thì được nuôi, còn mèo thì không.'
+            en: 'In this apartment building you can keep dogs, but not cats.',
+            vi: 'Ở chung cư này chó thì được nuôi, còn mèo thì không.'
           },
-          ja: '{例|たと}えば、{犬|いぬ}は {飼|か}えますが、{猫|ねこ}は {飼|か}えません。'
+          ja: 'この マンションでは {犬|いぬ}は {飼|か}えますが、{猫|ねこ}は {飼|か}えません。'
         }
       ]
     },
@@ -212,24 +209,24 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'On a clear day the sea is visible from here.',
-            vi: 'Ngày đẹp trời thì từ đây nhìn thấy biển.'
+            en: 'On clear days you can see the sea from here.',
+            vi: 'Những ngày đẹp trời thì từ đây nhìn thấy biển.'
           },
-          ja: '{天|てん}{気|き}の いい {日|ひ}には {海|うみ}が {見|み}えます。'
+          ja: '{天|てん}{気|き}の いい {日|ひ}には ここから {海|うみ}が {見|み}えます。'
         },
         {
           prompt: {
-            en: 'At this dry cleaner, your clothes are ready two days later.',
-            vi: 'Ở tiệm giặt là này, quần áo xong sau hai ngày.'
+            en: 'At this dry cleaner, it is ready two days later.',
+            vi: 'Ở tiệm giặt là này, hai ngày sau là xong.'
           },
-          ja: 'この クリーニング{屋|や}では {2日|ふつか}{後|ご}に {服|ふく}が できます。'
+          ja: 'この クリーニング{屋|や}では {2日|ふつか}{後|ご}に できます。'
         },
         {
           prompt: {
-            en: 'For children, fireworks are the most fun.',
-            vi: 'Với bọn trẻ thì pháo hoa là vui nhất.'
+            en: 'You cannot see the mountains from this town.',
+            vi: 'Từ thị trấn này thì không nhìn thấy núi.'
           },
-          ja: '{子|こ}どもたちには {花|はな}{火|び}が いちばん {楽|たの}しいです。'
+          ja: 'この {町|まち}からは {山|やま}が {見|み}えません。'
         },
         {
           prompt: {
