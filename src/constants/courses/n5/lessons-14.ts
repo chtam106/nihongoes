@@ -377,8 +377,8 @@ export const n5Lesson14: Lesson = {
           speakerId: 'kimura',
           ja: '{今|いま} {会|かい}{議|ぎ}{室|しつ}で {松|まつ}{本|もと}さんと {話|はな}して います。',
           meaning: {
-            en: 'She is talking with Mr. Matsumoto in the meeting room now.',
-            vi: 'Chị ấy đang nói chuyện với anh Matsumoto ở phòng họp.'
+            en: 'She is talking with Ms. Matsumoto in the meeting room now.',
+            vi: 'Chị ấy đang nói chuyện với chị Matsumoto ở phòng họp.'
           }
         },
         {
