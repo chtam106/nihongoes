@@ -71,13 +71,13 @@ describe('conversationVoices', () => {
 });
 
 describe('cardVoice', () => {
-  it('reads words, phrases and grammar in the Google voice, the rest in the reading voice', () => {
+  it('reads words, phrases, kanji and grammar in the Google voice, the rest in the reading voice', () => {
     expect(cardVoice({ id: 'n5:1:私', type: 'vocab' })).toBe(WORD_VOICE);
     expect(cardVoice({ id: 'n5:1:どうぞ', type: 'phrase' })).toBe(WORD_VOICE);
     expect(cardVoice({ id: 'g', type: 'grammar', grammar: { level: 'n5' } })).toBe(WORD_VOICE);
     expect(cardVoice({ id: 'g', type: 'grammar', grammar: { level: 'n4' } })).toBe(WORD_VOICE);
-    expect(cardVoice({ id: 'kanji:一', type: 'kanji' })).toBe(READING_VOICE);
-    expect(cardVoice({ id: 'kanji-word:一つ:ひとつ', type: 'vocab' })).toBe(READING_VOICE);
+    expect(cardVoice({ id: 'kanji:一', type: 'kanji' })).toBe(WORD_VOICE);
+    expect(cardVoice({ id: 'kanji-word:一つ:ひとつ', type: 'vocab' })).toBe(WORD_VOICE);
     expect(cardVoice({ id: 'kana:h:あ', type: 'kana' })).toBe(READING_VOICE);
     expect(voicevoxAudioPath('ねこ', WORD_VOICE)).toMatch(/^ja-JP-Neural2-D\/\w+\.m4a$/);
   });
