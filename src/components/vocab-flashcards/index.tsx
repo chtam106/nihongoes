@@ -57,6 +57,7 @@ import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { FONT_FAMILY_JP, preloadFontsFor } from '@/theme/fonts.ts';
 import { shownJapanese } from '@/utils/japanese-display.ts';
+import { cardVoice } from '@/constants/voicevox.ts';
 import { speakJapanese } from '@/utils/speech.ts';
 import {
   formatExampleMeaning,
@@ -819,6 +820,7 @@ export function FlashcardStage({
   const swipe = useSwipe({ onSwipeLeft, onSwipeRight });
   const item = cardItem(card);
   const speech = item.speech ?? item.kana;
+  const voice = cardVoice(card);
   const showing = `${position}:${card.id}`;
   const [autoSpeak, setAutoSpeak] = usePersistentState(
     FLASHCARD_AUTO_SPEAK_KEY,
@@ -866,9 +868,9 @@ export function FlashcardStage({
     spokenRef.current = showing;
 
     if (autoSpeak) {
-      speakJapanese(speech);
+      speakJapanese(speech, voice);
     }
-  }, [onSpokenFace, showing, speech, autoSpeak]);
+  }, [onSpokenFace, showing, speech, voice, autoSpeak]);
 
   // D reads the card aloud, like the speaker; C and G open ChatGPT and Google Translate, like their buttons.
   const askText = item.kanji ?? item.kana;
@@ -928,13 +930,13 @@ export function FlashcardStage({
         return;
       }
 
-      speakJapanese(speech);
+      speakJapanese(speech, voice);
     };
 
     window.addEventListener('keydown', onKeyDown);
 
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [speech, askText, askContext, locale, grammar, card.type]);
+  }, [speech, voice, askText, askContext, locale, grammar, card.type]);
 
   // The settings button's modal holds the card settings.
   const swapSides = onFrontChange && {
@@ -1151,7 +1153,7 @@ export function FlashcardStage({
             </IconButton>
           </Tooltip>
         )}
-        <SpeakButton text={speech} />
+        <SpeakButton text={speech} voice={voice} />
       </Box>
       <FlashcardSettingsDialog
         open={settingsOpen}

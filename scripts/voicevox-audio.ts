@@ -32,11 +32,9 @@
  * A text whose furigana leaves a digit, a Latin letter or a kanji cannot be checked: no new clip is
  * made of it, its card id is listed and the run ends with exit code 1.
  */
-import { execFileSync, spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import ffmpegInstaller from '@ffmpeg-installer/ffmpeg';
 import { COURSE_LEVELS, getCourse, isCourseLevel } from '@/constants/courses';
 import { kanjiTracks } from '@/constants/kanji/tracks';
 import { MOCK_LEVELS, MOCK_TESTS } from '@/constants/mock-tests';
@@ -48,7 +46,8 @@ import {
   conversationVoices,
   miniDialogueVoices,
   READING_VOICE,
-  voicevoxAudioPath
+  voicevoxAudioPath,
+  WORD_VOICE
 } from '@/constants/voicevox';
 import { spokenJapanese } from '@/utils/japanese-display';
 import type { GrammarExample, RubySegment, VocabItem } from '@/types/course';
@@ -62,6 +61,8 @@ import {
   soundedReading,
   wordReading
 } from '@/utils/spoken-reading';
+import { encodeM4a, ENCODE_VERSION } from './encode-audio';
+import { collectSiteWords } from './site-words';
 
 const ENGINE = process.env.VOICEVOX_URL ?? 'http://127.0.0.1:50021';
 const outDir = join(dirname(fileURLToPath(import.meta.url)), '../voicevox-out');
@@ -676,69 +677,6 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
   });
 }
 
-/** Every clip is brought to this mean volume, so short phrases (9歳です) are not quieter... */
-const TARGET_MEAN_DB = -20;
-/** ...as long as the loudest sample stays under this. */
-const MAX_PEAK_DB = -1;
-/**
- * Part of the cache key: bump it when the encoding changes, so the next run makes every clip
- * again. 2: loudness normalized.
- */
-const ENCODE_VERSION = 2;
-
-/** Gain in dB that brings the clip's mean volume to TARGET_MEAN_DB without clipping. */
-function normalizeGain(wavPath: string): number {
-  // volumedetect reports on stderr.
-  const { stderr } = spawnSync(
-    ffmpegInstaller.path,
-    ['-hide_banner', '-i', wavPath, '-af', 'volumedetect', '-f', 'null', '-'],
-    { encoding: 'utf8' }
-  );
-  const read = (name: string) => Number(new RegExp(`${name}: (-?[\\d.]+) dB`).exec(stderr)?.[1]);
-  const mean = read('mean_volume');
-  const peak = read('max_volume');
-
-  if (!Number.isFinite(mean) || !Number.isFinite(peak)) {
-    return 0;
-  }
-
-  return Math.min(TARGET_MEAN_DB - mean, MAX_PEAK_DB - peak);
-}
-
-/** Encodes to a `.part` file and renames it, so a run stopped midway never leaves a file that looks done. */
-function encodeM4a(wav: ArrayBuffer, outPath: string) {
-  const wavPath = `${outPath}.wav`;
-  const partPath = `${outPath}.part`;
-
-  writeFileSync(wavPath, Buffer.from(wav));
-  const gain = normalizeGain(wavPath);
-
-  execFileSync(
-    ffmpegInstaller.path,
-    [
-      '-y',
-      '-loglevel',
-      'error',
-      '-i',
-      wavPath,
-      '-af',
-      `volume=${gain.toFixed(2)}dB`,
-      '-ac',
-      '1',
-      '-c:a',
-      'aac',
-      '-b:a',
-      '48k',
-      '-f',
-      'mp4',
-      partPath
-    ],
-    { stdio: 'inherit' }
-  );
-  renameSync(partPath, outPath);
-  rmSync(wavPath);
-}
-
 /**
  * What an earlier run decided for a card, keyed by file + text + expected reading + speed:
  * a card whose key and file are both there is skipped without asking the engine again.
@@ -949,6 +887,13 @@ function clipPathsOf(levels: readonly string[]): Set<string> {
 function listExpectedPaths() {
   const levels = [...LESSON_LEVELS, 'mock', 'listening'];
   const paths = clipPathsOf(levels);
+
+  // The Google clips (pnpm google:audio). The VOICEVOX clips of the same words stay as fallback.
+  for (const level of LESSON_LEVELS) {
+    for (const word of collectSiteWords(level)) {
+      paths.add(voicevoxAudioPath(word.siteText, WORD_VOICE));
+    }
+  }
 
   mkdirSync(outDir, { recursive: true });
   writeFileSync(join(outDir, 'expected-paths.json'), JSON.stringify([...paths].sort()));
