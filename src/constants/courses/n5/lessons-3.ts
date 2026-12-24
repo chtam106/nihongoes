@@ -458,22 +458,26 @@ export const n5Lesson3: Lesson = {
             ja: 'お{手|て}{洗|あら}いは どこですか。',
             meaning: { vi: 'Nhà vệ sinh ở đâu?' },
 
-            dialogueGroup: 'qa-3-3-1'
+            dialogueGroup: 'qa-3-3-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'あそこです。',
             meaning: { vi: 'Ở đằng kia.' },
-            dialogueGroup: 'qa-3-3-1'
+            dialogueGroup: 'qa-3-3-1',
+            speaker: { name: '店員', gender: 'female' }
           },
           {
             ja: '{会|かい}{社|しゃ}は どちらですか。',
             meaning: { vi: 'Anh/chị làm ở công ty nào?' },
-            dialogueGroup: 'qa-3-3-2'
+            dialogueGroup: 'qa-3-3-2',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'IMCです。',
             meaning: { vi: 'Công ty IMC.' },
-            dialogueGroup: 'qa-3-3-2'
+            dialogueGroup: 'qa-3-3-2',
+            speaker: { name: 'ミラー', gender: 'male' }
           }
         ]
       }
@@ -521,25 +525,29 @@ export const n5Lesson3: Lesson = {
           {
             ja: 'これは どこの コンピューターですか。',
             meaning: { vi: 'Đây là máy tính của nước/hãng nào?' },
-            dialogueGroup: 'qa-3-4-1'
+            dialogueGroup: 'qa-3-4-1',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'さくら {電|でん}{気|き}の コンピューターです。',
             meaning: { vi: 'Là máy tính của công ty điện Sakura.' },
 
-            dialogueGroup: 'qa-3-4-1'
+            dialogueGroup: 'qa-3-4-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'これは どこの {車|くるま}ですか。',
             meaning: { vi: 'Đây là xe của nước nào?' },
 
-            dialogueGroup: 'qa-3-4-2'
+            dialogueGroup: 'qa-3-4-2',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: '{日|に}{本|ほん}の {車|くるま}です。',
             meaning: { vi: 'Là xe của Nhật.' },
 
-            dialogueGroup: 'qa-3-4-2'
+            dialogueGroup: 'qa-3-4-2',
+            speaker: { name: '鈴木', gender: 'male' }
           }
         ]
       }

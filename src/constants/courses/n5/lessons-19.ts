@@ -352,25 +352,29 @@ export const n5Lesson19: Lesson = {
             ja: '{北|ほっ}{海|かい}{道|どう}へ {行|い}った ことが ありますか。',
             meaning: { vi: 'Anh/Chị đã từng đi Hokkaido chưa?' },
 
-            dialogueGroup: 'qa-19-2-1'
+            dialogueGroup: 'qa-19-2-1',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: 'はい、{一|いち}{度|ど} あります。',
             meaning: { vi: 'Rồi, một lần.' },
 
-            dialogueGroup: 'qa-19-2-1'
+            dialogueGroup: 'qa-19-2-1',
+            speaker: { name: 'マリア', gender: 'female' }
           },
           {
             ja: '{馬|うま}に {乗|の}った ことが ありますか。',
             meaning: { vi: 'Anh/Chị đã từng cưỡi ngựa chưa?' },
 
-            dialogueGroup: 'qa-19-2-2'
+            dialogueGroup: 'qa-19-2-2',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: 'いいえ、{一|いち}{度|ど}も ありません。',
             meaning: { vi: 'Chưa, chưa lần nào.' },
 
-            dialogueGroup: 'qa-19-2-2'
+            dialogueGroup: 'qa-19-2-2',
+            speaker: { name: 'トム', gender: 'male' }
           }
         ]
       }

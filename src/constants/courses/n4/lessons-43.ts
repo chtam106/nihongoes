@@ -353,12 +353,14 @@ export const n4Lesson43: Lesson = {
             ja: 'お{弁|べん}{当|とう}を {買|か}って {来|き}て くれませんか。',
             meaning: { vi: 'Anh/chị làm ơn mua giúp tôi cơm hộp được không?' },
 
-            dialogueGroup: 'qa-43-3-1'
+            dialogueGroup: 'qa-43-3-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'ええ、いいですよ。',
             meaning: { vi: 'Ừ, được thôi.' },
-            dialogueGroup: 'qa-43-3-1'
+            dialogueGroup: 'qa-43-3-1',
+            speaker: { name: '鈴木', gender: 'male' }
           }
         ]
       }

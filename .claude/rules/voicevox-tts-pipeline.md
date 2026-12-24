@@ -14,24 +14,24 @@ Gửi KANJI TRƯỚC, kèm dấu câu theo `japanese-punctuation.md` (người d
 
 ## Quy trình
 
-1. Lấy chữ hiển thị bằng `rubyPlain` hoặc `parseRubyText` (`src/utils/ruby-text.ts`), rồi đưa qua `spokenJapanese` (`src/utils/japanese-display.ts`) để bỏ khoảng trắng và ghi chú `[ ]`. Không viết regex riêng.
+1. Lấy chữ hiển thị bằng `rubyPlain` hoặc `parseRubyText` (`src/utils/ruby-text.ts`), rồi đưa qua `spokenJapanese` (`src/utils/japanese-display.ts`) để bỏ khoảng trắng và ghi chú `[ ]`. Không viết regex riêng. Từ vựng đi qua `engineWord` (`src/utils/spoken-reading.ts`): bỏ `〜` và `[ ]`, còn khoảng trắng của bài cũ thì tạm giữ để không phải tạo lại audio đang đúng (bỏ khi chuyển bài sang chuẩn mới).
 2. Gửi nguyên kanji và dấu câu. `、` `。` tạo chỗ nghỉ, `？` làm giọng lên cuối câu.
-3. **Bắt buộc so cách đọc** (người dùng chọn). So kana engine trả về từ `/audio_query` với field `tts` của câu hoặc từ đó. `tts` chỉ dùng để so, không phải chữ gửi đi đầu tiên.
+3. **Bắt buộc so cách đọc** (người dùng chọn). So kana engine trả về từ `/audio_query` với cách đọc lấy từ furigana (`sentenceReading`, `wordReading` trong `src/utils/spoken-reading.ts`). Chuỗi này chỉ dùng để so, không phải chữ gửi đi đầu tiên.
    - Khớp: tạo audio từ bản kanji.
    - Lệch: gửi lại, các chữ có furigana viết bằng katakana, phần còn lại giữ nguyên.
-   - Thiếu `tts`, hoặc `tts` còn kanji, số, chữ Latin: báo lỗi kèm id của card, không lặng lẽ bỏ qua.
+   - Cách đọc còn kanji, số hoặc chữ Latin: script không tạo audio mới cho card đó, liệt kê id và kết thúc với mã lỗi 1. Audio đã tạo trước đây vẫn giữ. `--dry-run` cũng liệt kê các card này.
+   - Khi so cả câu, `は`/`わ` và `へ`/`え` được coi là như nhau, nên bước này không bắt được trợ từ đọc sai: xem cảnh báo `particle read as written?` và chạy `--check-particles`.
 4. Giữ nguyên chữ trợ từ `は` `へ` `を`. Không đổi thành `わ` `え` `お`.
 5. Từ có hai cách viết (`／`) đọc theo `reading`, nên chỉ đọc một lần.
 6. Không thêm `kuroshiro`: mọi kanji trong dữ liệu đã có furigana.
 
-## Field `tts` trong dữ liệu bài học
+## Không lưu field `tts`
 
-**Trạng thái:** người dùng chọn lưu thành field (24/12/2026). Type đã có (`TtsText` trong `src/types/course.ts`), mới chuyển thử N5 bài 4. Script CHƯA đọc field này: nó vẫn tự tính chuỗi so sánh từ furigana (`expected`, `kanaFromRuby`), và bỏ qua câu nó không tính được.
+Người dùng chọn bỏ field `tts` (24/12/2026): nó chỉ lặp lại furigana. Không thêm lại.
 
-- Có ở mọi mục được đọc thành tiếng: từ vựng, mẫu câu, câu ví dụ, mini dialogue, `flashcardSentences`, hội thoại, bài đọc, khối tham khảo có tiếng Nhật.
-- Viết bằng kana, giữ dấu câu và trợ từ như chữ gốc, từ katakana để nguyên, không khoảng trắng, không `[ ]`: `ja: '{4時|よじ}に{来|き}ました。'` thì `tts: 'よじにきました。'`.
-- Từ có `／` chỉ ghi một cách đọc. Từ có `speech` thì `tts` bằng `speech`.
-- Sửa `ja` hoặc `word` thì sửa `tts` cùng lúc. `src/constants/courses/tts.test.ts` so `tts` với kana lấy từ furigana (`src/utils/tts-text.ts`). Chuyển xong bài nào thì thêm số bài vào `CONVERTED` trong test đó.
+- Mọi chữ được đọc thành tiếng phải suy ra được kana từ furigana: số và chữ Latin cũng cần furigana, hoặc `speech` khi đọc khác mặt chữ.
+- Furigana sai thì chuỗi so cũng sai theo, nên agent `lesson-qa` phải soát furigana.
+- `src/constants/courses/spoken-text.test.ts` kiểm tra việc này ở các bài đã chuyển sang chuẩn mới. Chuyển xong bài nào thì thêm số bài vào `CONVERTED` trong test đó. Bài cũ còn số trần và chữ Latin chưa có furigana.
 
 ## Kiểm tra
 

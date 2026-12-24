@@ -348,13 +348,15 @@ export const n4Lesson41: Lesson = {
             ja: 'お{母|かあ}さん、サルに お{菓|か}{子|し}を あげても いい？',
             meaning: { vi: 'Mẹ ơi, con cho khỉ ăn kẹo được không?' },
 
-            dialogueGroup: 'qa-41-1-1'
+            dialogueGroup: 'qa-41-1-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: '……だめよ。「サルに {食|た}べ{物|もの}を やらないで ください」と {書|か}いて あるでしょう。',
             meaning: { vi: '...Không được. Có ghi "Xin đừng cho khỉ ăn" kia kìa.' },
 
-            dialogueGroup: 'qa-41-1-1'
+            dialogueGroup: 'qa-41-1-1',
+            speaker: { name: '母', gender: 'female' }
           }
         ]
       }

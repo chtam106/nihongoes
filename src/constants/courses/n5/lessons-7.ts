@@ -394,12 +394,14 @@ export const n5Lesson7: Lesson = {
           {
             ja: '{何|なん}で ごはんを {食|た}べますか。',
             meaning: { vi: 'Bạn ăn cơm bằng gì?' },
-            dialogueGroup: 'with-what'
+            dialogueGroup: 'with-what',
+            speaker: { name: 'キム', gender: 'female' }
           },
           {
             ja: 'はしで {食|た}べます。',
             meaning: { vi: 'Tôi ăn bằng đũa.' },
-            dialogueGroup: 'with-what'
+            dialogueGroup: 'with-what',
+            speaker: { name: 'トム', gender: 'male' }
           }
         ]
       }
@@ -448,23 +450,27 @@ export const n5Lesson7: Lesson = {
             ja: '「ありがとう」は {英|えい}{語|ご}で {何|なん}ですか。',
             meaning: { vi: '"Arigatou" tiếng Anh nói thế nào?' },
 
-            dialogueGroup: 'qa-7-2-1'
+            dialogueGroup: 'qa-7-2-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: '「Thank you」です。',
             meaning: { vi: 'Là "thank you".' },
-            dialogueGroup: 'qa-7-2-1'
+            dialogueGroup: 'qa-7-2-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: '「Thank you」は {日|に}{本|ほん}{語|ご}で {何|なん}ですか。',
             meaning: { vi: '"Thank you" tiếng Nhật nói thế nào?' },
 
-            dialogueGroup: 'qa-7-2-2'
+            dialogueGroup: 'qa-7-2-2',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: '「ありがとう」です。',
             meaning: { vi: 'Là "arigatou".' },
-            dialogueGroup: 'qa-7-2-2'
+            dialogueGroup: 'qa-7-2-2',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ]
       }
@@ -645,13 +651,15 @@ export const n5Lesson7: Lesson = {
             ja: 'もう {切|きっ}{符|ぷ}を {買|か}いましたか。',
             meaning: { vi: 'Bạn đã mua vé chưa?' },
 
-            dialogueGroup: 'qa-7-5-1'
+            dialogueGroup: 'qa-7-5-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'はい、もう {買|か}いました。',
             meaning: { vi: 'Rồi, tôi đã mua rồi.' },
 
-            dialogueGroup: 'qa-7-5-1'
+            dialogueGroup: 'qa-7-5-1',
+            speaker: { name: 'アレックス', gender: 'male' }
           }
         ],
         highlights: ['もう', 'まだ', 'ました', 'です', 'か']

@@ -535,25 +535,29 @@ export const n5Lesson11: Lesson = {
             ja: 'みかんを いくつ {買|か}いましたか。',
             meaning: { vi: 'Anh/Chị đã mua mấy quả quýt?' },
 
-            dialogueGroup: 'qa-11-2-1'
+            dialogueGroup: 'qa-11-2-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: '8つ {買|か}いました。',
             meaning: { vi: 'Tôi đã mua 8 quả.' },
 
-            dialogueGroup: 'qa-11-2-1'
+            dialogueGroup: 'qa-11-2-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: 'この {会|かい}{社|しゃ}に {外|がい}{国|こく}{人|じん}が {何|なん}{人|にん} いますか。',
             meaning: { vi: 'Công ty này có mấy người nước ngoài?' },
 
-            dialogueGroup: 'qa-11-2-2'
+            dialogueGroup: 'qa-11-2-2',
+            speaker: { name: 'マリア', gender: 'female' }
           },
           {
             ja: '5{人|にん} います。',
             meaning: { vi: 'Có 5 người.' },
 
-            dialogueGroup: 'qa-11-2-2'
+            dialogueGroup: 'qa-11-2-2',
+            speaker: { name: '鈴木', gender: 'male' }
           }
         ]
       }
@@ -611,25 +615,29 @@ export const n5Lesson11: Lesson = {
             ja: 'どのくらい {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}しましたか。',
             meaning: { vi: 'Anh/Chị đã học tiếng Nhật bao lâu?' },
 
-            dialogueGroup: 'qa-11-3-1'
+            dialogueGroup: 'qa-11-3-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: '3{年|ねん} {勉|べん}{強|きょう}しました。',
             meaning: { vi: 'Tôi đã học 3 năm.' },
 
-            dialogueGroup: 'qa-11-3-1'
+            dialogueGroup: 'qa-11-3-1',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: '{大|おお}{阪|さか}から {東|とう}{京|きょう}まで どのくらい かかりますか。',
             meaning: { vi: 'Từ Osaka đến Tokyo mất bao lâu?' },
 
-            dialogueGroup: 'qa-11-3-2'
+            dialogueGroup: 'qa-11-3-2',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: '{新|しん}{幹|かん}{線|せん}で 2{時|じ}{間|かん}{半|はん} かかります。',
             meaning: { vi: 'Đi bằng tàu Shinkansen mất 2 tiếng rưỡi.' },
 
-            dialogueGroup: 'qa-11-3-2'
+            dialogueGroup: 'qa-11-3-2',
+            speaker: { name: '駅員', gender: 'male' }
           }
         ]
       }

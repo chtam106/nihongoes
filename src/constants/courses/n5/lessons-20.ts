@@ -444,24 +444,28 @@ export const n5Lesson20: Lesson = {
             ja: '{今|こん}{晩|ばん} {暇|ひま}？',
             meaning: { vi: 'Tối nay rảnh không?' },
 
-            dialogueGroup: 'qa-20-1-1'
+            dialogueGroup: 'qa-20-1-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: 'うん、{暇|ひま}だよ。',
             meaning: { vi: 'Ừ, rảnh.' },
 
-            dialogueGroup: 'qa-20-1-1'
+            dialogueGroup: 'qa-20-1-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'その {本|ほん}、おもしろい？',
             meaning: { vi: 'Cuốn sách đó hay không?' },
 
-            dialogueGroup: 'qa-20-1-2'
+            dialogueGroup: 'qa-20-1-2',
+            speaker: { name: 'マイ', gender: 'female' }
           },
           {
             ja: 'ううん、あまり おもしろくない。',
             meaning: { vi: 'Không, không hay lắm.' },
-            dialogueGroup: 'qa-20-1-2'
+            dialogueGroup: 'qa-20-1-2',
+            speaker: { name: 'ケン', gender: 'male' }
           }
         ]
       }
@@ -600,25 +604,29 @@ export const n5Lesson20: Lesson = {
             ja: '{辞|じ}{書|しょ}、{持|も}ってる？',
             meaning: { vi: 'Cậu có từ điển không?' },
 
-            dialogueGroup: 'jisho'
+            dialogueGroup: 'jisho',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'ううん、{持|も}ってない。',
             meaning: { vi: 'Không, tớ không có.' },
 
-            dialogueGroup: 'jisho'
+            dialogueGroup: 'jisho',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: '{今|いま} {何|なに} してる？',
             meaning: { vi: 'Giờ cậu đang làm gì đấy?' },
 
-            dialogueGroup: 'now'
+            dialogueGroup: 'now',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'テレビ {見|み}てる。',
             meaning: { vi: 'Tớ đang xem tivi.' },
 
-            dialogueGroup: 'now'
+            dialogueGroup: 'now',
+            speaker: { name: 'ケン', gender: 'male' }
           }
         ],
         highlights: ['てる', 'てない']

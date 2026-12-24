@@ -340,13 +340,15 @@ export const n4Lesson45: Lesson = {
           ja: '{冬|ふゆ}なのに、{桜|さくら}が {咲|さ}いていますね。',
           meaning: { vi: 'Mùa đông vậy mà hoa anh đào nở nhỉ.' },
 
-          dialogueGroup: 'qa-11-45'
+          dialogueGroup: 'qa-11-45',
+          speaker: { name: 'トム', gender: 'male' }
         },
         {
           ja: 'あれは {桜|さくら}じゃ なくて、{梅|うめ}ですよ。',
           meaning: { vi: 'Đó không phải hoa anh đào đâu, là hoa mơ đấy.' },
 
-          dialogueGroup: 'qa-11-45'
+          dialogueGroup: 'qa-11-45',
+          speaker: { name: '林', gender: 'female' }
         }
       ]
     }

@@ -1,8 +1,6 @@
 'use client';
 
 import { useState } from 'react';
-import PlayCircleOutlined from '@mui/icons-material/PlayCircleOutlined';
-import RecordVoiceOverOutlined from '@mui/icons-material/RecordVoiceOverOutlined';
 import RestartAltOutlined from '@mui/icons-material/RestartAltOutlined';
 import SettingsOutlinedIcon from '@mui/icons-material/SettingsOutlined';
 import {
@@ -10,23 +8,11 @@ import {
   Divider,
   FormControlLabel,
   IconButton,
-  MenuItem,
   Popover,
   Stack,
   Switch,
-  TextField,
-  Tooltip,
   Typography
 } from '@mui/material';
-import { DialogueVoiceOrderDialog, VOICE_SAMPLE_TEXT } from '@/components/dialogue-voice-order';
-import {
-  READING_VOICE_GENDER,
-  READING_VOICE_OPTIONS,
-  READING_VOICES,
-  type ReadingVoice,
-  VOICE_NAMES,
-  withVoiceFirst
-} from '@/constants/voicevox.ts';
 import { hoverFillNoneSx } from '@/theme/hover.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import {
@@ -34,70 +20,12 @@ import {
   type UserPreferences,
   useUserPreferences
 } from '@/utils/user-preferences.ts';
-import { cancelSpeech, speakJapanese, useSpeechSupported } from '@/utils/speech.ts';
+import { cancelSpeech, useSpeechSupported } from '@/utils/speech.ts';
 import { SWITCH_LABEL_SX } from '@/theme/switch-row.ts';
-
-/** A setting row: its label on the left, its switch at the right edge (per the user's choice). */
-type VoiceSelectProps = {
-  label: string;
-  value: ReadingVoice;
-  options: readonly ReadingVoice[];
-  disabled: boolean;
-  onChange: (voice: ReadingVoice) => void;
-};
-
-/**
- * An outlined voice select (label on the border) with a play button to its right; picking a voice
- * reads the sample in it at once (per the user's choice).
- */
-function VoiceSelect({ label, value, options, disabled, onChange }: VoiceSelectProps) {
-  const { t } = useTranslation();
-
-  return (
-    <Stack direction="row" spacing={0.5} sx={{ alignItems: 'center', pt: 1 }}>
-      <TextField
-        select
-        disabled={disabled}
-        size="small"
-        fullWidth
-        label={label}
-        value={value}
-        onChange={(event) => {
-          const voice = event.target.value as ReadingVoice;
-
-          onChange(voice);
-          speakJapanese(VOICE_SAMPLE_TEXT, READING_VOICES[voice]);
-        }}
-      >
-        {options.map((voice) => (
-          <MenuItem key={voice} value={voice}>
-            {VOICE_NAMES[READING_VOICES[voice]]}
-          </MenuItem>
-        ))}
-      </TextField>
-      <Tooltip title={t('settings.readingVoiceSample')}>
-        {/* A disabled button fires no events, so the tooltip listens on this span. */}
-        <span>
-          <IconButton
-            disabled={disabled}
-            color="primary"
-            aria-label={t('settings.readingVoiceSample')}
-            onClick={() => speakJapanese(VOICE_SAMPLE_TEXT, READING_VOICES[value])}
-            // The play circle ends where the switch tracks above do.
-            sx={{ mr: '-9px' }}
-          >
-            <PlayCircleOutlined />
-          </IconButton>
-        </span>
-      </Tooltip>
-    </Stack>
-  );
-}
 
 export function AppSettings() {
   const { t } = useTranslation();
   const [preferences, setPreferences] = useUserPreferences();
-  const [orderOpen, setOrderOpen] = useState(false);
   const speechSupported = useSpeechSupported();
   const [anchorEl, setAnchorEl] = useState<HTMLElement | null>(null);
   const handleClose = () => {
@@ -264,7 +192,6 @@ export function AppSettings() {
             />
           </Stack>
 
-          {/* Sound settings together: reading aloud, then the voice while it is on (per the user's choice). */}
           {speechSupported && (
             <>
               <Divider />
@@ -285,45 +212,6 @@ export function AppSettings() {
                     />
                   }
                   label={t('settings.allowTts')}
-                />
-                {/* Disabled, not hidden, while reading aloud is off, so the menu does not shift. */}
-                <VoiceSelect
-                  label={t('settings.readingVoice')}
-                  value={preferences.readingVoice}
-                  options={READING_VOICE_OPTIONS}
-                  disabled={!preferences.allowTts}
-                  // The picked voice also leads its gender in dialogues (mini dialogues use it).
-                  onChange={(voice) => {
-                    const gender = READING_VOICE_GENDER[voice];
-
-                    setPreferences({
-                      ...preferences,
-                      readingVoice: voice,
-                      dialogueVoiceOrder: {
-                        ...preferences.dialogueVoiceOrder,
-                        [gender]: withVoiceFirst(
-                          preferences.dialogueVoiceOrder[gender],
-                          READING_VOICES[voice]
-                        )
-                      }
-                    });
-                  }}
-                />
-                <Button
-                  startIcon={<RecordVoiceOverOutlined />}
-                  disabled={!preferences.allowTts}
-                  onClick={() => setOrderOpen(true)}
-                  sx={{ alignSelf: 'flex-start', ml: -1 }}
-                >
-                  {t('settings.dialogueVoiceOrder')}
-                </Button>
-                <DialogueVoiceOrderDialog
-                  open={orderOpen}
-                  order={preferences.dialogueVoiceOrder}
-                  onChange={(order) =>
-                    setPreferences({ ...preferences, dialogueVoiceOrder: order })
-                  }
-                  onClose={() => setOrderOpen(false)}
                 />
               </Stack>
             </>

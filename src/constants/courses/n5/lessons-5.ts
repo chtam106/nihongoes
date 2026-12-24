@@ -489,12 +489,14 @@ export const n5Lesson5: Lesson = {
           {
             ja: 'あした どこへ {行|い}きますか。',
             meaning: { vi: 'Ngày mai bạn đi đâu?' },
-            dialogueGroup: 'where-go'
+            dialogueGroup: 'where-go',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: '{奈|な}{良|ら}へ {行|い}きます。',
             meaning: { vi: 'Tôi đi đến Nara.' },
-            dialogueGroup: 'where-go'
+            dialogueGroup: 'where-go',
+            speaker: { name: 'ミラー', gender: 'male' }
           }
         ]
       }
@@ -617,12 +619,14 @@ export const n5Lesson5: Lesson = {
           {
             ja: '{何|なん}で {東|とう}{京|きょう}へ {行|い}きますか。',
             meaning: { vi: 'Bạn đi đến Tokyo bằng gì?' },
-            dialogueGroup: 'how-go'
+            dialogueGroup: 'how-go',
+            speaker: { name: '鈴木', gender: 'male' }
           },
           {
             ja: '{新|しん}{幹|かん}{線|せん}で {行|い}きます。',
             meaning: { vi: 'Tôi đi bằng Shinkansen.' },
-            dialogueGroup: 'how-go'
+            dialogueGroup: 'how-go',
+            speaker: { name: 'マリア', gender: 'female' }
           }
         ]
       }
@@ -686,12 +690,14 @@ export const n5Lesson5: Lesson = {
           {
             ja: 'だれと {東|とう}{京|きょう}へ {行|い}きますか。',
             meaning: { vi: 'Bạn đi đến Tokyo với ai?' },
-            dialogueGroup: 'who-with'
+            dialogueGroup: 'who-with',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: '{山|やま}{田|だ}さんと {行|い}きます。',
             meaning: { vi: 'Tôi đi với anh/chị Yamada.' },
-            dialogueGroup: 'who-with'
+            dialogueGroup: 'who-with',
+            speaker: { name: 'トム', gender: 'male' }
           }
         ]
       }
@@ -749,25 +755,29 @@ export const n5Lesson5: Lesson = {
             ja: 'いつ {日|に}{本|ほん}へ {来|き}ましたか。',
             meaning: { vi: 'Bạn đến Nhật bao giờ?' },
 
-            dialogueGroup: 'qa-5-5-1'
+            dialogueGroup: 'qa-5-5-1',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: '3{月|がつ}25{日|にち}に {来|き}ました。',
             meaning: { vi: 'Tôi đến ngày 25 tháng 3.' },
 
-            dialogueGroup: 'qa-5-5-1'
+            dialogueGroup: 'qa-5-5-1',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: '{誕|たん}{生|じょう}{日|び}は いつですか。',
             meaning: { vi: 'Sinh nhật bạn khi nào?' },
 
-            dialogueGroup: 'qa-5-5-2'
+            dialogueGroup: 'qa-5-5-2',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: '6{月|がつ}13{日|にち}です。',
             meaning: { vi: 'Ngày 13 tháng 6.' },
 
-            dialogueGroup: 'qa-5-5-2'
+            dialogueGroup: 'qa-5-5-2',
+            speaker: { name: 'アレックス', gender: 'male' }
           }
         ],
         highlights: ['いつ', 'は', 'です', 'か']
@@ -818,13 +828,15 @@ export const n5Lesson5: Lesson = {
             ja: 'この {電|でん}{車|しゃ}は {広|ひろ}{島|しま}へ {行|い}きますか。',
             meaning: { vi: 'Tàu điện này có chạy đến Hiroshima không?' },
 
-            dialogueGroup: 'qa-5-6-1'
+            dialogueGroup: 'qa-5-6-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'いいえ、{行|い}きません。{次|つぎ}の「{特|とっ}{急|きゅう}」ですよ。',
             meaning: { vi: 'Không, không đi. Chuyến tàu tốc hành đặc biệt tiếp theo mới đi cơ.' },
 
-            dialogueGroup: 'qa-5-6-1'
+            dialogueGroup: 'qa-5-6-1',
+            speaker: { name: '駅員', gender: 'male' }
           }
         ]
       }
@@ -871,12 +883,14 @@ export const n5Lesson5: Lesson = {
         {
           ja: 'あしたは {日|にち}{曜|よう}{日|び}ですね。',
           meaning: { vi: 'Ngày mai là chủ nhật nhỉ?' },
-          dialogueGroup: 'sou-desu-ne'
+          dialogueGroup: 'sou-desu-ne',
+          speaker: { name: 'マイ', gender: 'female' }
         },
         {
           ja: 'あ、そうですね。',
           meaning: { vi: 'À, ừ nhỉ.' },
-          dialogueGroup: 'sou-desu-ne'
+          dialogueGroup: 'sou-desu-ne',
+          speaker: { name: 'ケン', gender: 'male' }
         }
       ]
     }

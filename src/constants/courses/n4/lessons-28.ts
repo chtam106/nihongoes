@@ -421,13 +421,15 @@ export const n4Lesson28: Lesson = {
             ja: 'テレビを {見|み}ながら {宿|しゅく}{題|だい}を しますか。',
             meaning: { vi: 'Bạn có vừa xem tivi vừa làm bài tập không?' },
 
-            dialogueGroup: 'qa-28-1-1'
+            dialogueGroup: 'qa-28-1-1',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: 'いいえ。{宿|しゅく}{題|だい}を する ときは、テレビを {見|み}ません。',
             meaning: { vi: 'Không. Lúc làm bài tập thì tôi không xem tivi.' },
 
-            dialogueGroup: 'qa-28-1-1'
+            dialogueGroup: 'qa-28-1-1',
+            speaker: { name: 'マイ', gender: 'female' }
           }
         ]
       }
@@ -501,12 +503,14 @@ export const n4Lesson28: Lesson = {
             ja: '{休|やす}みの {日|ひ}、{何|なに}を していますか。',
             meaning: { vi: 'Ngày nghỉ anh/chị thường làm gì?' },
 
-            dialogueGroup: 'qa-28-2-1'
+            dialogueGroup: 'qa-28-2-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'たいてい ゲームを しています。',
             meaning: { vi: 'Thông thường thì tôi chơi game.' },
-            dialogueGroup: 'qa-28-2-1'
+            dialogueGroup: 'qa-28-2-1',
+            speaker: { name: 'ケン', gender: 'male' }
           }
         ]
       }
@@ -575,25 +579,29 @@ export const n4Lesson28: Lesson = {
             ja: 'どうして この {美|び}{容|よう}{院|いん}へ {来|く}るんですか。',
             meaning: { vi: 'Sao bạn hay đến tiệm làm tóc này thế?' },
 
-            dialogueGroup: 'qa-28-3-1'
+            dialogueGroup: 'qa-28-3-1',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: '{近|ちか}いし、{上|じょう}{手|ず}だし……。',
             meaning: { vi: 'Vì gần, lại làm khéo nữa...' },
 
-            dialogueGroup: 'qa-28-3-1'
+            dialogueGroup: 'qa-28-3-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'どうして {日|に}{本|ほん}の ドラマが {好|す}きなんですか。',
             meaning: { vi: 'Sao bạn thích phim truyền hình Nhật thế?' },
 
-            dialogueGroup: 'qa-28-3-2'
+            dialogueGroup: 'qa-28-3-2',
+            speaker: { name: '鈴木', gender: 'male' }
           },
           {
             ja: '{歌|うた}も いいし、{話|はなし}も おもしろいですから。',
             meaning: { vi: 'Vì bài hát hay, chuyện phim lại thú vị.' },
 
-            dialogueGroup: 'qa-28-3-2'
+            dialogueGroup: 'qa-28-3-2',
+            speaker: { name: 'キム', gender: 'female' }
           }
         ]
       }
@@ -652,13 +660,15 @@ export const n4Lesson28: Lesson = {
           ja: 'この アパートは {駅|えき}から {近|ちか}いし、{家|や}{賃|ちん}も {安|やす}いし……。',
           meaning: { vi: 'Căn hộ này gần ga, tiền thuê lại rẻ...' },
 
-          dialogueGroup: 'd-28-4-1'
+          dialogueGroup: 'd-28-4-1',
+          speaker: { name: 'タワポン', gender: 'male' }
         },
         {
           ja: 'それで {学|がく}{生|せい}が {多|おお}いんですね。',
           meaning: { vi: 'Thế nên nhiều sinh viên ở nhỉ.' },
 
-          dialogueGroup: 'd-28-4-1'
+          dialogueGroup: 'd-28-4-1',
+          speaker: { name: '佐藤', gender: 'female' }
         }
       ]
     },

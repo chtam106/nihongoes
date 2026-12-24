@@ -516,24 +516,28 @@ export const n5Lesson6: Lesson = {
             ja: 'きのう {何|なに}を しましたか。',
             meaning: { vi: 'Hôm qua bạn đã làm gì?' },
 
-            dialogueGroup: 'qa-6-3-1'
+            dialogueGroup: 'qa-6-3-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'サッカーを しました。',
             meaning: { vi: 'Tôi đã chơi bóng đá.' },
-            dialogueGroup: 'qa-6-3-1'
+            dialogueGroup: 'qa-6-3-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: '{月|げつ}{曜|よう}{日|び} {何|なに}を しますか。',
             meaning: { vi: 'Thứ hai bạn làm gì?' },
 
-            dialogueGroup: 'qa-6-3-2'
+            dialogueGroup: 'qa-6-3-2',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: '{何|なに}も しません。',
             meaning: { vi: 'Tôi không làm gì cả.' },
 
-            dialogueGroup: 'qa-6-3-2'
+            dialogueGroup: 'qa-6-3-2',
+            speaker: { name: 'マイ', gender: 'female' }
           }
         ],
         highlights: ['を', 'も', ['しました', 'しません']]
@@ -652,12 +656,14 @@ export const n5Lesson6: Lesson = {
           {
             ja: 'どこで {昼|ひる}ごはんを {食|た}べますか。',
             meaning: { vi: 'Bạn ăn trưa ở đâu?' },
-            dialogueGroup: 'where-do'
+            dialogueGroup: 'where-do',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: '{会|かい}{社|しゃ}で {食|た}べます。',
             meaning: { vi: 'Tôi ăn ở công ty.' },
-            dialogueGroup: 'where-do'
+            dialogueGroup: 'where-do',
+            speaker: { name: '鈴木', gender: 'male' }
           }
         ]
       }
@@ -717,23 +723,27 @@ export const n5Lesson6: Lesson = {
           {
             ja: 'いっしょに テニスを しませんか。',
             meaning: { vi: 'Cùng chơi quần vợt với tôi không?' },
-            dialogueGroup: 'qa-6-6-1'
+            dialogueGroup: 'qa-6-6-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: 'ええ、しましょう。',
             meaning: { vi: 'Vâng, chơi nhé.' },
-            dialogueGroup: 'qa-6-6-1'
+            dialogueGroup: 'qa-6-6-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'いっしょに {昼|ひる}ごはんを {食|た}べませんか。',
             meaning: { vi: 'Cùng ăn cơm trưa với tôi không?' },
 
-            dialogueGroup: 'qa-6-6-2'
+            dialogueGroup: 'qa-6-6-2',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'すみません、ちょっと…',
             meaning: { vi: 'Xin lỗi, tôi hơi...' },
-            dialogueGroup: 'qa-6-6-2'
+            dialogueGroup: 'qa-6-6-2',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ],
         highlights: ['ええ', 'ましょう', 'ちょっと']
@@ -824,12 +834,14 @@ export const n5Lesson6: Lesson = {
         {
           ja: '{日|にち}{曜|よう}{日|び} {京|きょう}{都|と}へ {行|い}きました。',
           meaning: { vi: 'Chủ nhật tôi đã đi đến Kyoto.' },
-          dialogueGroup: 'echo-kyoto'
+          dialogueGroup: 'echo-kyoto',
+          speaker: { name: 'マリア', gender: 'female' }
         },
         {
           ja: '{京|きょう}{都|と}ですか。いいですね。',
           meaning: { vi: 'Kyoto à? Hay quá nhỉ.' },
-          dialogueGroup: 'echo-kyoto'
+          dialogueGroup: 'echo-kyoto',
+          speaker: { name: '山田', gender: 'male' }
         }
       ]
     }

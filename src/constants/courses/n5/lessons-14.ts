@@ -472,25 +472,29 @@ export const n5Lesson14: Lesson = {
             ja: '{今|いま} {雨|あめ}が {降|ふ}っていますか。',
             meaning: { vi: 'Bây giờ trời có mưa không?' },
 
-            dialogueGroup: 'qa-14-2-1'
+            dialogueGroup: 'qa-14-2-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: 'はい、{降|ふ}っています。',
             meaning: { vi: 'Có, trời đang mưa.' },
 
-            dialogueGroup: 'qa-14-2-1'
+            dialogueGroup: 'qa-14-2-1',
+            speaker: { name: 'マイ', gender: 'female' }
           },
           {
             ja: 'ミラーさんは {今|いま} {電|でん}{話|わ}を かけて いますか。',
             meaning: { vi: 'Anh Miller bây giờ đang gọi điện thoại à?' },
 
-            dialogueGroup: 'qa-14-2-2'
+            dialogueGroup: 'qa-14-2-2',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'いいえ、かけて いません。',
             meaning: { vi: 'Không, bây giờ anh ấy không gọi.' },
 
-            dialogueGroup: 'qa-14-2-2'
+            dialogueGroup: 'qa-14-2-2',
+            speaker: { name: '鈴木', gender: 'male' }
           }
         ]
       }
@@ -547,25 +551,29 @@ export const n5Lesson14: Lesson = {
             ja: '{駅|えき}まで {迎|むか}えに {行|い}きましょうか。',
             meaning: { vi: 'Tôi đến ga đón anh/chị nhé?' },
 
-            dialogueGroup: 'qa-14-3-1'
+            dialogueGroup: 'qa-14-3-1',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: 'ありがとうございます。お{願|ねが}いします。',
             meaning: { vi: 'Cảm ơn anh/chị. Nhờ anh/chị vậy.' },
 
-            dialogueGroup: 'qa-14-3-1'
+            dialogueGroup: 'qa-14-3-1',
+            speaker: { name: 'マリア', gender: 'female' }
           },
           {
             ja: '{荷|に}{物|もつ}を {持|も}ちましょうか。',
             meaning: { vi: 'Tôi mang hành lý giúp anh/chị nhé?' },
 
-            dialogueGroup: 'qa-14-3-2'
+            dialogueGroup: 'qa-14-3-2',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'いいえ、{結|けっ}{構|こう}です。タクシーで {帰|かえ}ります。',
             meaning: { vi: 'Không cần đâu ạ. Tôi về bằng taxi.' },
 
-            dialogueGroup: 'qa-14-3-2'
+            dialogueGroup: 'qa-14-3-2',
+            speaker: { name: 'キム', gender: 'female' }
           }
         ]
       }

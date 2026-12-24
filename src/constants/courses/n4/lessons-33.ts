@@ -471,13 +471,15 @@ export const n4Lesson33: Lesson = {
             ja: 'あの {漢|かん}{字|じ}は {何|なん}と {読|よ}むんですか。',
             meaning: { vi: 'Chữ Hán kia đọc là gì?' },
 
-            dialogueGroup: 'qa-33-3-1'
+            dialogueGroup: 'qa-33-3-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: '「いりぐち」と {読|よ}みます。',
             meaning: { vi: 'Đọc là "iriguchi".' },
 
-            dialogueGroup: 'qa-33-3-1'
+            dialogueGroup: 'qa-33-3-1',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ]
       }
@@ -535,13 +537,15 @@ export const n4Lesson33: Lesson = {
             ja: 'この マークは どういう {意|い}{味|み}ですか。',
             meaning: { vi: 'Ký hiệu này nghĩa là gì?' },
 
-            dialogueGroup: 'qa-33-4-1'
+            dialogueGroup: 'qa-33-4-1',
+            speaker: { name: 'マリア', gender: 'female' }
           },
           {
             ja: '{洗|せん}{濯|たく}{機|き}で {洗|あら}える という {意|い}{味|み}です。',
             meaning: { vi: 'Nghĩa là giặt được bằng máy giặt.' },
 
-            dialogueGroup: 'qa-33-4-1'
+            dialogueGroup: 'qa-33-4-1',
+            speaker: { name: '田中', gender: 'male' }
           }
         ]
       }
@@ -642,13 +646,15 @@ export const n4Lesson33: Lesson = {
               vi: 'Xin lỗi, anh/chị nhắn chị Watanabe bữa tiệc ngày mai bắt đầu từ 6 giờ được không?'
             },
 
-            dialogueGroup: 'qa-33-6-1'
+            dialogueGroup: 'qa-33-6-1',
+            speaker: { name: '鈴木', gender: 'male' }
           },
           {
             ja: 'はい、わかりました。{伝|つた}えて おきます。',
             meaning: { vi: 'Vâng, tôi hiểu rồi. Tôi sẽ nhắn lại.' },
 
-            dialogueGroup: 'qa-33-6-1'
+            dialogueGroup: 'qa-33-6-1',
+            speaker: { name: '林', gender: 'female' }
           }
         ]
       }

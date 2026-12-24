@@ -304,24 +304,28 @@ export const n4Lesson31: Lesson = {
             ja: 'ちょっと {休|やす}まない？',
             meaning: { vi: 'Nghỉ chút nhé?' },
 
-            dialogueGroup: 'qa-31-1-1'
+            dialogueGroup: 'qa-31-1-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'うん、{休|やす}もう。',
             meaning: { vi: 'Ừ, nghỉ thôi.' },
 
-            dialogueGroup: 'qa-31-1-1'
+            dialogueGroup: 'qa-31-1-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: '{手|て}{伝|つだ}おうか。',
             meaning: { vi: 'Tôi giúp nhé?' },
 
-            dialogueGroup: 'qa-31-1-2'
+            dialogueGroup: 'qa-31-1-2',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: 'うん、ありがとう。',
             meaning: { vi: 'Ừ, cảm ơn nhé.' },
-            dialogueGroup: 'qa-31-1-2'
+            dialogueGroup: 'qa-31-1-2',
+            speaker: { name: 'ユキ', gender: 'female' }
           }
         ]
       }
@@ -509,13 +513,15 @@ export const n4Lesson31: Lesson = {
             ja: 'レポートは もう {書|か}きましたか。',
             meaning: { vi: 'Anh viết xong báo cáo chưa?' },
 
-            dialogueGroup: 'qa-31-5-1'
+            dialogueGroup: 'qa-31-5-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'いいえ、まだ {書|か}いて いません。',
             meaning: { vi: 'Chưa, tôi chưa viết xong.' },
 
-            dialogueGroup: 'qa-31-5-1'
+            dialogueGroup: 'qa-31-5-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           }
         ]
       }

@@ -9,7 +9,7 @@ import { SpeakerIconColumn, SpeakerIconSpacer } from '@/components/dialogue-spea
 import type { ConversationLine, ConversationSpeaker } from '@/constants/courses/index.ts';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { playingLineSx } from '@/components/dialogue-play-button';
-import { conversationVoices, type DialogueVoiceOrder } from '@/constants/voicevox.ts';
+import { conversationVoices } from '@/constants/voicevox.ts';
 import { renderRubyText } from '@/utils/japanese-text.tsx';
 import type { Locale } from '@/types/i18n.ts';
 
@@ -27,11 +27,10 @@ export function groupConversationTurns(
   lines: ConversationLine[],
   speakerById: Map<string, ConversationSpeaker>,
   colorMap: Map<string, string>,
-  fallbackColor: string,
-  mainVoices: DialogueVoiceOrder
+  fallbackColor: string
 ): ConversationTurn[] {
   const turns: ConversationTurn[] = [];
-  const voices = conversationVoices([...speakerById.values()], lines, mainVoices);
+  const voices = conversationVoices([...speakerById.values()], lines);
 
   for (const line of lines) {
     const speaker = speakerById.get(line.speakerId);

@@ -452,13 +452,15 @@ export const n5Lesson24: Lesson = {
         {
           ja: 'すてきな セーターですね。',
           meaning: { vi: 'Áo len đẹp quá nhỉ.' },
-          dialogueGroup: 'd-24-5-1'
+          dialogueGroup: 'd-24-5-1',
+          speaker: { name: '佐藤', gender: 'female' }
         },
         {
           ja: '……ええ、{母|はは}が {作|つく}って くれました。',
           meaning: { vi: '...Vâng, mẹ tôi làm cho tôi đấy.' },
 
-          dialogueGroup: 'd-24-5-1'
+          dialogueGroup: 'd-24-5-1',
+          speaker: { name: 'トム', gender: 'male' }
         }
       ]
     }

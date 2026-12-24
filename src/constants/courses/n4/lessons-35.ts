@@ -400,13 +400,15 @@ export const n4Lesson35: Lesson = {
             ja: '{温|おん}{泉|せん}に {行|い}きたいんですが、いい {所|ところ}、{知|し}りませんか。',
             meaning: { vi: 'Tôi muốn đi suối nước nóng. Anh/chị có biết chỗ nào hay không?' },
 
-            dialogueGroup: 'qa-35-2-1'
+            dialogueGroup: 'qa-35-2-1',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: '……{温|おん}{泉|せん}なら、{白|はく}{馬|ば}が いいですよ。',
             meaning: { vi: '...Suối nước nóng thì Hakuba được đấy.' },
 
-            dialogueGroup: 'qa-35-2-1'
+            dialogueGroup: 'qa-35-2-1',
+            speaker: { name: '山田', gender: 'male' }
           }
         ]
       }
@@ -460,25 +462,29 @@ export const n4Lesson35: Lesson = {
             ja: 'パソコンが {動|うご}かないんですが、どうすれば いいですか。',
             meaning: { vi: 'Máy tính không chạy, tôi nên làm thế nào?' },
 
-            dialogueGroup: 'qa-35-3-1'
+            dialogueGroup: 'qa-35-3-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'この ボタンを {押|お}せば いいですよ。',
             meaning: { vi: 'Bạn bấm nút này là được.' },
 
-            dialogueGroup: 'qa-35-3-1'
+            dialogueGroup: 'qa-35-3-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: 'この {書|しょ}{類|るい}は だれに {出|だ}せば いいですか。',
             meaning: { vi: 'Giấy tờ này tôi nên nộp cho ai?' },
 
-            dialogueGroup: 'qa-35-3-2'
+            dialogueGroup: 'qa-35-3-2',
+            speaker: { name: 'タワポン', gender: 'male' }
           },
           {
             ja: '{受|うけ}{付|つけ}に {出|だ}せば いいです。',
             meaning: { vi: 'Bạn nộp ở quầy lễ tân là được.' },
 
-            dialogueGroup: 'qa-35-3-2'
+            dialogueGroup: 'qa-35-3-2',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ]
       }

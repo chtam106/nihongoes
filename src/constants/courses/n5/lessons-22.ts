@@ -375,12 +375,14 @@ export const n5Lesson22: Lesson = {
             ja: '{帽|ぼう}{子|し}を かぶっている {人|ひと}は だれですか。',
             meaning: { vi: 'Người đội mũ là ai?' },
 
-            dialogueGroup: 'qa-22-2-1'
+            dialogueGroup: 'qa-22-2-1',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: '……カリナさんです。',
             meaning: { vi: '...Là chị Karina.' },
-            dialogueGroup: 'qa-22-2-1'
+            dialogueGroup: 'qa-22-2-1',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ]
       }
@@ -546,24 +548,28 @@ export const n5Lesson22: Lesson = {
             ja: 'そろそろ {帰|かえ}りましょうか。',
             meaning: { vi: 'Chúng ta về thôi nhỉ?' },
 
-            dialogueGroup: 'qa-22-5-1'
+            dialogueGroup: 'qa-22-5-1',
+            speaker: { name: '鈴木', gender: 'male' }
           },
           {
             ja: 'ええ、そうしましょう。',
             meaning: { vi: 'Vâng, về thôi.' },
-            dialogueGroup: 'qa-22-5-1'
+            dialogueGroup: 'qa-22-5-1',
+            speaker: { name: '林', gender: 'female' }
           },
           {
             ja: '{駅|えき}まで タクシーで {行|い}きましょうか。',
             meaning: { vi: 'Mình đi taxi đến ga nhé?' },
 
-            dialogueGroup: 'qa-22-5-2'
+            dialogueGroup: 'qa-22-5-2',
+            speaker: { name: 'マリア', gender: 'female' }
           },
           {
             ja: '……{近|ちか}いですから、{歩|ある}いて {行|い}きましょう。',
             meaning: { vi: '...Gần mà, mình đi bộ đi.' },
 
-            dialogueGroup: 'qa-22-5-2'
+            dialogueGroup: 'qa-22-5-2',
+            speaker: { name: 'ワット', gender: 'male' }
           }
         ]
       }
