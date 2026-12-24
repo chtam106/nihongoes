@@ -6,14 +6,13 @@ import { Link } from '@/i18n/navigation.tsx';
 type NextIntlLinkProps = ComponentPropsWithoutRef<typeof Link>;
 
 export type LocaleLinkProps = Omit<NextIntlLinkProps, 'href'> & {
-  /** A locale-agnostic ("logical") path; the active locale prefix is added. */
+  /** The path as the visitor sees it (no `[locale]` segment). */
   to: string;
 };
 
 /**
- * Internal link that keeps the user in their language. A thin wrapper over
- * next-intl's `Link` (which prefixes the active locale: en at the root, vi under
- * `/vi`), keeping the `to` prop the app already uses everywhere.
+ * Internal link: a thin wrapper over next-intl's `Link`, keeping the `to` prop the app
+ * already uses everywhere.
  */
 export const LocaleLink = forwardRef<HTMLAnchorElement, LocaleLinkProps>(function LocaleLink(
   { to, ...rest },

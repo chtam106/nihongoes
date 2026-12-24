@@ -104,8 +104,8 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
     if (rest.length > 0) {
       result.push({
         key: 'rest',
-        title: locale === 'vi' ? 'Khác' : 'Other',
-        lessons: [{ id: 'rest', title: locale === 'vi' ? 'Khác' : 'Other', cardIds: rest }]
+        title: 'Khác',
+        lessons: [{ id: 'rest', title: 'Khác', cardIds: rest }]
       });
     }
 

@@ -26,12 +26,3 @@ export const STORAGE_PREFIX = 'nihongoes';
 export function storageKey(name: string): string {
   return `${STORAGE_PREFIX.toUpperCase()}_${name}`;
 }
-
-/**
- * Cookie that remembers the visitor's chosen locale so the SERVER (proxy)
- * can honor it on the next visit (localStorage is client-only, unreachable in
- * the proxy). Same name as the localStorage key. Refreshed on every visit, so
- * its 1-year lifetime is a rolling window (only lost after a full year away).
- */
-export const LOCALE_COOKIE = `${STORAGE_PREFIX}-locale`;
-export const LOCALE_COOKIE_MAX_AGE = 60 * 60 * 24 * 365; // 1 year (in seconds)

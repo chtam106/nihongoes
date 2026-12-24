@@ -91,7 +91,7 @@ function ParticleGuide() {
                 </Typography>
                 <Box component="dd" sx={{ m: 0 }}>
                   {rules.map((use) => (
-                    <Typography key={use.rule.en} variant="body1">
+                    <Typography key={use.rule.vi} variant="body1">
                       {use.rule[locale]}
                     </Typography>
                   ))}

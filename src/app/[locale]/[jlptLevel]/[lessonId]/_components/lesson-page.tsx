@@ -61,6 +61,7 @@ import { VocabHeadword } from '@/components/vocab-headword';
 import { elevatedSurfaceSx, tonalSurfaceSx } from '@/theme/surfaces.ts';
 import { LessonNotFound } from '@/features/course/shared';
 import { WORD_CARD_JA_FONT_SIZE } from '@/theme/word-card.ts';
+import type { Locale } from '@/types/i18n.ts';
 
 // Offset anchored sections below the fixed app bar when scrolled to.
 const SECTION_ANCHOR_SX = { scrollMarginTop: { xs: 72, md: 88 } } as const;
@@ -166,7 +167,7 @@ function buildSpeakerColorMap(speakers: ConversationSpeaker[]): Map<string, stri
 
 type ConversationSceneBlockProps = {
   scene: ConversationScene;
-  locale: 'en' | 'vi';
+  locale: Locale;
   colorMap: Map<string, string>;
   showTranslation: boolean;
   onToggleTranslation: () => void;
@@ -302,7 +303,7 @@ function ReferenceSection({ lesson }: ReferenceSectionProps) {
       <Stack spacing={3}>
         {lesson.reference.map((block, index) => (
           <ReferenceBlockView
-            key={`${block.kind}-${block.title.en}-${index}`}
+            key={`${block.kind}-${block.title.vi}-${index}`}
             block={block}
             locale={locale}
           />
@@ -457,7 +458,7 @@ function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
       <KanjiGlossProvider glosses={kanjiGlosses}>
         <TrackCurrentLesson
           trackKey={level}
-          course={{ en: `JLPT ${course.code}`, vi: `JLPT ${course.code}` }}
+          course={{ vi: `JLPT ${course.code}` }}
           lessonId={lesson.id}
           number={lesson.number}
           title={lesson.title}

@@ -1,6 +1,6 @@
 # Nihongoes
 
-A free, bilingual (English + Vietnamese) site for learning Japanese, from kana to JLPT courses. It is a Next.js App Router app deployed on Vercel. See `README.md` for setup, CI and the release flow.
+A free, Vietnamese-only site for learning Japanese, from kana to JLPT courses. It is a Next.js App Router app deployed on Vercel. Site content and UI are written in Vietnamese only, never English (per the user's choice, to save tokens). See `README.md` for setup, CI and the release flow.
 
 Project rules live in `.claude/rules/`:
 

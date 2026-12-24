@@ -162,7 +162,7 @@ function RadicalTooltip({ radical, large = false }: RadicalTooltipProps) {
       </Box>
       <Box sx={{ minWidth: 0 }}>
         <Typography variant="body1" sx={{ fontWeight: 600 }}>
-          {formatRadicalMeaning(radical, locale)}
+          {formatRadicalMeaning(radical)}
         </Typography>
         {componentMeaning && (
           <Typography variant="body2" color="text.secondary">
@@ -176,12 +176,10 @@ function RadicalTooltip({ radical, large = false }: RadicalTooltipProps) {
 
 /**
  * Component chips colored by role (radical / semantic / phonetic / other), each
- * with the part's Hán-Việt in Vietnamese (no meaning) and the glyph alone in
- * English. A part that is one of the 214 radicals opens a modal with that radical's
+ * with the part's Hán-Việt (no meaning). A part that is one of the 214 radicals opens a modal with that radical's
  * details on a click or tap (no link), and hovering it with a mouse shows the same.
  */
 function PartChips({ parts }: PartChipsProps) {
-  const { locale } = useTranslation();
   const [open, setOpen] = useState<Radical | null>(null);
 
   return (
@@ -190,8 +188,8 @@ function PartChips({ parts }: PartChipsProps) {
         const radical = getPartRadical(part);
         const color = COMPONENT_ROLE_COLORS[part.role];
         const hanViet = radical?.hanViet ?? part.hanViet;
-        // Hán-Việt is Vietnamese only: English shows the glyph alone (the hover tooltip has the meaning).
-        const label = locale === 'vi' && hanViet ? capitalizeHanViet(hanViet) : null;
+        const label = hanViet ? capitalizeHanViet(hanViet) : null;
+
         // Plain text, no fill, border or shadow: the role color alone tells the parts apart.
         const chipSx = GLYPH_TEXT_SX;
         const content = (
@@ -230,7 +228,7 @@ function PartChips({ parts }: PartChipsProps) {
       <DetailsDialog
         open={open !== null}
         onClose={() => setOpen(null)}
-        label={open ? formatRadicalMeaning(open, locale) : undefined}
+        label={open ? formatRadicalMeaning(open) : undefined}
       >
         {open && <RadicalTooltip radical={open} large />}
       </DetailsDialog>
@@ -290,8 +288,8 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
         cardType="kanji"
         askText={entry.char}
         askContext={{
-          meaning: locale === 'vi' ? meaningVi.meaning : entry.meaning.en,
-          hanViet: locale === 'vi' ? (meaningVi.hanViet ?? undefined) : undefined,
+          meaning: meaningVi.meaning,
+          hanViet: meaningVi.hanViet ?? undefined,
           parts: kanjiPartsAskText(sortedParts(entry), locale),
           ...kanjiReadingsAskContext(entry.onyomi, entry.kunyomi)
         }}
@@ -352,7 +350,7 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
             >
               <InfoRow
                 label={t('kanji.meaningLabel')}
-                value={locale === 'vi' ? formatKanjiMeaning(entry.meaning.vi) : entry.meaning.en}
+                value={formatKanjiMeaning(entry.meaning.vi)}
                 emphasize
               />
               <ComponentsRow entry={entry} />
@@ -410,8 +408,7 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
           const reading = exampleReading(example.parts);
           const askContext = {
             meaning: example.meaning[locale],
-            hanViet:
-              locale === 'vi' && example.hanViet ? capitalizeHanViet(example.hanViet) : undefined
+            hanViet: example.hanViet ? capitalizeHanViet(example.hanViet) : undefined
           };
 
           return (

@@ -29,7 +29,6 @@ import {
   KANJI_RADICALS_PATH,
   type Radical
 } from '@/constants/kanji/index.ts';
-import type { Locale } from '@/i18n/translations.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 import {
   radicalQuizFromOptions,
@@ -50,10 +49,6 @@ function shuffle<T>(items: T[]): T[] {
   }
 
   return copy;
-}
-
-function radicalMeaning(radical: Radical, locale: Locale): string {
-  return formatRadicalMeaning(radical, locale);
 }
 
 type QuizChoice = {
@@ -83,7 +78,7 @@ function radicalMiss(question: QuizQuestion, index: number): QuizMiss {
   };
 }
 
-function buildQuestions(pool: Radical[], locale: Locale): QuizQuestion[] {
+function buildQuestions(pool: Radical[]): QuizQuestion[] {
   return shuffle(radicalQuizPrompts(pool)).map(({ radical, glyph }) => {
     const distractors = shuffle(pool.filter((item) => item.number !== radical.number)).slice(0, 3);
     const options = shuffle([radical, ...distractors]);
@@ -93,7 +88,7 @@ function buildQuestions(pool: Radical[], locale: Locale): QuizQuestion[] {
       prompt: glyph,
       choices: options.map((item) => ({
         id: String(item.number),
-        label: radicalMeaning(item, locale)
+        label: formatRadicalMeaning(item)
       })),
       correctId: String(radical.number)
     };
@@ -105,9 +100,9 @@ type RadicalQuizProps = {
 };
 
 function RadicalQuiz({ range }: RadicalQuizProps) {
-  const { locale, t } = useTranslation();
+  const { t } = useTranslation();
   const pool = radicalsForQuizRange(range);
-  const [questions, setQuestions] = useState(() => buildQuestions(pool, locale));
+  const [questions, setQuestions] = useState(() => buildQuestions(pool));
   const [index, setIndex] = useState(0);
   const [wrongIds, setWrongIds] = useState<string[]>([]);
   const [correctPicked, setCorrectPicked] = useState(false);
@@ -172,7 +167,7 @@ function RadicalQuiz({ range }: RadicalQuizProps) {
     setMisses([]);
     setFinished(false);
   };
-  const handleRetry = () => startRound(buildQuestions(pool, locale));
+  const handleRetry = () => startRound(buildQuestions(pool));
   const handleRetryMisses = () => startRound(missedQuestions);
 
   const ratio = total === 0 ? 0 : score / total;

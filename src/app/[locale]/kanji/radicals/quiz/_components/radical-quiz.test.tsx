@@ -3,7 +3,7 @@ import { NextIntlClientProvider } from 'next-intl';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { dayNumber, FLASHCARD_REVIEWS_KEY } from '@/constants/flashcards/srs.ts';
 import { formatRadicalMeaning } from '@/constants/kanji/index.ts';
-import { enMessages } from '@/i18n/messages/en/index.ts';
+import { viMessages } from '@/i18n/messages/vi/index.ts';
 import RadicalQuizPage from './radical-quiz.tsx';
 import { radicalQuizPrompts, radicalsForQuizRange } from './radical-quiz-pool.ts';
 
@@ -25,7 +25,7 @@ describe.each([false, true])('radical miss with existing review card: %s', (exis
   it('keeps the review schedule unchanged', () => {
     vi.spyOn(Math, 'random').mockReturnValue(0.99);
     const { container } = render(
-      <NextIntlClientProvider locale="en" messages={enMessages}>
+      <NextIntlClientProvider locale="vi" messages={viMessages}>
         <RadicalQuizPage />
       </NextIntlClientProvider>
     );
@@ -35,7 +35,7 @@ describe.each([false, true])('radical miss with existing review card: %s', (exis
     );
     if (!prompt) throw new Error('Expected a radical prompt');
     const correct = screen.getByRole('button', {
-      name: formatRadicalMeaning(prompt.radical, 'en')
+      name: formatRadicalMeaning(prompt.radical)
     });
     const wrong = screen.getAllByRole('button').find((button) => button !== correct);
     if (!wrong) throw new Error('Expected an incorrect option');

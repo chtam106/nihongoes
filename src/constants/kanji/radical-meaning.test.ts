@@ -10,24 +10,21 @@ import {
 import { kanjiTracks } from '@/constants/kanji/tracks.ts';
 
 describe('formatRadicalMeaning', () => {
-  it('formats 犬 with bracketed Hán-Việt in vi and plain gloss in en', () => {
+  it('formats 犬 with bracketed Hán-Việt', () => {
     const dog = radicals.find((radical) => radical.char === '犬');
 
     expect(dog).toBeDefined();
     expect(dog!.hanViet).toBe('khuyển');
-    expect(dog!.meaning).toEqual({ en: 'dog', vi: 'con chó' });
+    expect(dog!.meaning).toEqual({ vi: 'con chó' });
 
-    expect(formatRadicalMeaning(dog!, 'vi')).toBe('[Khuyển] con chó');
-    expect(formatRadicalMeaning(dog!, 'en')).toBe('dog');
+    expect(formatRadicalMeaning(dog!)).toBe('[Khuyển] con chó');
     expect(formatRadicalComponentMeaning(dog!, 'vi')).toBe(dog!.componentMeaning!.vi);
-    expect(formatRadicalComponentMeaning(dog!, 'en')).toBe(dog!.componentMeaning!.en);
   });
 
-  it('gives every radical a component meaning in both locales', () => {
+  it('gives every radical a component meaning', () => {
     expect(radicals).toHaveLength(214);
 
     for (const radical of radicals) {
-      expect(radical.componentMeaning?.en).toBeTruthy();
       expect(radical.componentMeaning?.vi).toBeTruthy();
     }
   });

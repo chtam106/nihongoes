@@ -2,17 +2,17 @@ import { describe, expect, it } from 'vitest';
 import { latestLessonPerKind, sanitizeCurrentLessonStore } from './store.ts';
 
 const entry = {
-  course: { en: 'JLPT N5', vi: 'JLPT N5' },
+  course: { vi: 'JLPT N5' },
   lessonId: 'lesson-3',
   number: 3,
-  title: { en: 'Places', vi: 'Địa điểm' },
+  title: { vi: 'Địa điểm' },
   path: '/n5/lesson-3',
   at: 100
 };
 
 const kanjiEntry = {
   ...entry,
-  course: { en: 'Grade 1 kanji', vi: 'Kanji lớp 1' },
+  course: { vi: 'Kanji lớp 1' },
   path: '/kanji/grade-1/lesson-3'
 };
 
@@ -30,7 +30,7 @@ describe('sanitizeCurrentLessonStore', () => {
         'N 5': entry,
         n4: { ...entry, number: '3' },
         n5: { ...entry, path: '//evil.example' },
-        'kanji:grade-2': { ...entry, title: { en: 'Places' } }
+        'kanji:grade-2': { ...entry, title: 'Địa điểm' }
       })
     ).toEqual({});
   });

@@ -2,7 +2,7 @@ import { Box, Container, Link, Typography } from '@mui/material';
 import { routes } from '@/constants/routes.ts';
 import { Link as LocaleHref } from '@/i18n/navigation.tsx';
 
-// The footer copy stays in English regardless of the selected locale.
+// The footer copy stays in English (per the user's choice).
 const FOOTER_VIBE = 'Designed by CHT, coded with AI.';
 const CONTACT_EMAIL = 'chtam106@gmail.com';
 const CONTACT_HREF = `mailto:${CONTACT_EMAIL}?subject=Nihongoes`;

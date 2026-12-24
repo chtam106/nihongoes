@@ -11,6 +11,7 @@ import { SpeakableSurface } from '@/components/speakable-surface';
 import { playingLineSx } from '@/components/dialogue-play-button';
 import { conversationVoices, type DialogueVoiceOrder } from '@/constants/voicevox.ts';
 import { renderRubyText } from '@/utils/japanese-text.tsx';
+import type { Locale } from '@/types/i18n.ts';
 
 export type ConversationTurn = {
   speakerId: string;
@@ -68,7 +69,7 @@ const speakableSurfaceSx = {
 
 type ConversationLineRowProps = {
   line: ConversationLine;
-  locale: 'en' | 'vi';
+  locale: Locale;
   showTranslation: boolean;
   icon: ReactNode;
   voice?: number;
@@ -113,7 +114,7 @@ function ConversationLineRow({
 
 type ConversationTurnGroupProps = {
   turn: ConversationTurn;
-  locale: 'en' | 'vi';
+  locale: Locale;
   showTranslation: boolean;
   /** The line being read by the scene's read-all button, if it is in this turn. */
   playingLine?: ConversationLine;

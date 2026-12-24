@@ -1,10 +1,8 @@
 import createMiddleware from 'next-intl/middleware';
 import { routing } from '@/i18n/routing.ts';
 
-// Locale routing handled entirely by next-intl from the shared `routing` config:
-// English (default) at the root, Vietnamese under `/vi` (`localePrefix:
-// 'as-needed'`), `/en/*` redirected to `/*`, and returning visitors remembered
-// via the `nihongoes-locale` cookie + Accept-Language detection.
+// next-intl serves the root URLs from the internal `[locale]` segment (`/n5` is `/vi/n5`).
+// Old `/vi/*` and `/en/*` links never get here: `next.config.ts` redirects them first.
 export default createMiddleware(routing);
 
 export const config = {

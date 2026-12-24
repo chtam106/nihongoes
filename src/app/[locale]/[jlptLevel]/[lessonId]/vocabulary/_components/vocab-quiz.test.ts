@@ -19,12 +19,12 @@ function item(
   meaning: string,
   partOfSpeech: VocabItem['partOfSpeech']
 ): VocabItem {
-  return { word: surface, meaning: { en: meaning, vi: meaning }, partOfSpeech };
+  return { word: surface, meaning: { vi: meaning }, partOfSpeech };
 }
 
 describe('buildVocabEntries', () => {
   it('uses the kanji form when the word has one, otherwise kana', () => {
-    const entries = buildVocabEntries(lesson1, 'en');
+    const entries = buildVocabEntries(lesson1, 'vi');
 
     expect(entries).toHaveLength(lesson1.vocab.length + (lesson1.phrases?.length ?? 0));
     expect(entries.some((entry) => entry.surface === '私')).toBe(true);
@@ -33,26 +33,26 @@ describe('buildVocabEntries', () => {
   });
 
   it('excludes reference vocabulary by default', () => {
-    const entries = buildVocabEntries(lesson1, 'en');
+    const entries = buildVocabEntries(lesson1, 'vi');
 
     expect(entries.some((entry) => entry.surface === '公務員')).toBe(false);
   });
 
   it('includes quiz-eligible reference vocabulary when opted in', () => {
-    const entries = buildVocabEntries(lesson1, 'en', true);
+    const entries = buildVocabEntries(lesson1, 'vi', true);
 
     expect(entries.some((entry) => entry.surface === '公務員')).toBe(true);
   });
 
   it('never includes reference-only groups such as surname lists', () => {
-    const entries = buildVocabEntries(lesson2, 'en', true);
+    const entries = buildVocabEntries(lesson2, 'vi', true);
 
     expect(entries.some((entry) => entry.surface === '佐藤')).toBe(false);
     expect(entries.some((entry) => entry.surface === '消しゴム')).toBe(true);
   });
 
   it('includes useful phrases in the quiz pool', () => {
-    const entries = buildVocabEntries(lesson1, 'en');
+    const entries = buildVocabEntries(lesson1, 'vi');
 
     expect(lesson1.phrases?.length).toBeGreaterThan(0);
     expect(entries.some((entry) => entry.surface === 'はじめまして。')).toBe(true);
@@ -88,7 +88,7 @@ describe('createVocabSession', () => {
       ];
       const spy = vi.spyOn(courses, 'getAllCourseLessons').mockReturnValue(lessons);
       try {
-        const session = createVocabSession(current, 'en', mode, 'n4');
+        const session = createVocabSession(current, 'vi', mode, 'n4');
         const questions = Array.from({ length: session.total }, () => session.next());
         const question = questions.find(
           (value) => value.promptText === (mode === 'word-meaning' ? 'target' : 'target meaning')
@@ -124,7 +124,7 @@ describe('createVocabSession', () => {
     ];
     const spy = vi.spyOn(courses, 'getAllCourseLessons').mockReturnValue(lessons);
     try {
-      const question = createVocabSession(current, 'en', 'word-meaning', 'n4').next();
+      const question = createVocabSession(current, 'vi', 'word-meaning', 'n4').next();
       const labels = question.options.map((option) => option.label);
       expect(labels).toContain('before meaning');
       expect(labels).toContain('after meaning');
@@ -166,7 +166,7 @@ describe('createVocabSession', () => {
     ];
     const spy = vi.spyOn(courses, 'getAllCourseLessons').mockReturnValue(lessons);
     try {
-      const question = createVocabSession(current, 'en', 'word-meaning', 'n4').next();
+      const question = createVocabSession(current, 'vi', 'word-meaning', 'n4').next();
       expect(question.options.map((option) => option.label)).not.toContain('far meaning');
     } finally {
       spy.mockRestore();
@@ -174,7 +174,7 @@ describe('createVocabSession', () => {
   });
 
   it('provides four same-class choices for every lesson, locale and quiz mode', () => {
-    for (const locale of ['en', 'vi'] as const) {
+    for (const locale of ['vi', 'vi'] as const) {
       for (const includeReference of [false, true]) {
         const allLessons = getAllCourseLessons();
         const allEntries = allLessons.flatMap(({ lesson }) =>
@@ -239,7 +239,7 @@ describe('createVocabSession', () => {
         phrases: [],
         reference: []
       };
-      const session = createVocabSession(lesson, 'en', mode, 'n5');
+      const session = createVocabSession(lesson, 'vi', mode, 'n5');
       const questions = Array.from({ length: session.total }, () => session.next());
       const question = questions.find(
         (value) => value.promptText === (mode === 'word-meaning' ? 'n1' : 'noun 1')
@@ -268,14 +268,14 @@ describe('createVocabSession', () => {
         phrases: [],
         reference: []
       };
-      const session = createVocabSession(lesson, 'en', mode, 'n5');
+      const session = createVocabSession(lesson, 'vi', mode, 'n5');
       const questions = Array.from({ length: session.total }, () => session.next());
       const question = questions.find(
         (value) => value.promptText === (mode === 'word-meaning' ? 'n1' : 'noun 1')
       )!;
       const nounLabels = new Set(
         getAllCourseLessons()
-          .flatMap(({ lesson: other }) => buildVocabEntries(other, 'en'))
+          .flatMap(({ lesson: other }) => buildVocabEntries(other, 'vi'))
           .filter((entry) =>
             mode === 'word-meaning'
               ? entry.meaningPartOfSpeech === 'noun'
@@ -295,7 +295,7 @@ describe('createVocabSession', () => {
     }
   );
 
-  it.each(['en', 'vi'] as const)('uses noun meanings for 歯 in %s', (locale) => {
+  it.each(['vi', 'vi'] as const)('uses noun meanings for 歯 in %s', (locale) => {
     const lesson = course.lessons[15]!;
     const session = createVocabSession(lesson, locale, 'word-meaning', 'n5');
     const questions = Array.from({ length: session.total }, () => session.next());
@@ -317,7 +317,7 @@ describe('createVocabSession', () => {
       vocab: [
         {
           ...item('好き', 'to like', 'adjective'),
-          meaningPartOfSpeech: { en: 'verb', vi: 'verb' } as const
+          meaningPartOfSpeech: { vi: 'verb' } as const
         },
         item('食べる', 'to eat', 'verb'),
         item('飲む', 'to drink', 'verb'),
@@ -331,7 +331,7 @@ describe('createVocabSession', () => {
     };
 
     for (const mode of ['word-meaning', 'meaning-word'] as const) {
-      const session = createVocabSession(lesson, 'en', mode, 'n5');
+      const session = createVocabSession(lesson, 'vi', mode, 'n5');
       const questions = Array.from({ length: session.total }, () => session.next());
       const question = questions.find(
         (value) => value.promptText === (mode === 'word-meaning' ? '好き' : 'to like')
@@ -360,7 +360,7 @@ describe('createVocabSession', () => {
         phrases: [],
         reference: []
       };
-      const session = createVocabSession(lesson, 'en', mode, 'n5');
+      const session = createVocabSession(lesson, 'vi', mode, 'n5');
       const questions = Array.from({ length: session.total }, () => session.next());
       const question = questions.find((value) => {
         const answer = value.options.find((option) => option.id === value.correctId);
@@ -392,7 +392,7 @@ describe('createVocabSession', () => {
       phrases: [],
       reference: []
     };
-    const session = createVocabSession(lesson, 'en', 'meaning-word', 'n5');
+    const session = createVocabSession(lesson, 'vi', 'meaning-word', 'n5');
     const questions = Array.from({ length: session.total }, () => session.next());
     const question = questions.find((value) => value.promptText === 'second meaning')!;
     const answer = question.options.find((option) => option.id === question.correctId);
@@ -401,8 +401,8 @@ describe('createVocabSession', () => {
   });
 
   it('draws every surface once before repeating (no-repeat cycle)', () => {
-    const entries = buildVocabEntries(lesson1, 'en');
-    const session = createVocabSession(lesson1, 'en', 'word-meaning', 'n5');
+    const entries = buildVocabEntries(lesson1, 'vi');
+    const session = createVocabSession(lesson1, 'vi', 'word-meaning', 'n5');
 
     const drawn = Array.from({ length: session.total }, () => session.next().promptText);
 
@@ -410,9 +410,9 @@ describe('createVocabSession', () => {
   });
 
   it('reshuffles into a new cycle once the pool is exhausted', () => {
-    const entries = buildVocabEntries(lesson1, 'en');
+    const entries = buildVocabEntries(lesson1, 'vi');
     const surfaces = new Set(entries.map((entry) => entry.surface));
-    const session = createVocabSession(lesson1, 'en', 'word-meaning', 'n5');
+    const session = createVocabSession(lesson1, 'vi', 'word-meaning', 'n5');
 
     for (let i = 0; i < session.total; i += 1) {
       session.next();
@@ -422,7 +422,7 @@ describe('createVocabSession', () => {
   });
 
   it('builds well-formed word-meaning questions', () => {
-    const session = createVocabSession(lesson1, 'en', 'word-meaning', 'n5');
+    const session = createVocabSession(lesson1, 'vi', 'word-meaning', 'n5');
     const question = session.next();
 
     expect(question.promptJa).toBe(true);
@@ -431,7 +431,7 @@ describe('createVocabSession', () => {
   });
 
   it('builds well-formed meaning-word questions', () => {
-    const session = createVocabSession(lesson1, 'en', 'meaning-word', 'n5');
+    const session = createVocabSession(lesson1, 'vi', 'meaning-word', 'n5');
     const question = session.next();
 
     expect(question.promptJa).toBe(false);
@@ -440,7 +440,7 @@ describe('createVocabSession', () => {
   });
 
   it('asks each meaning once, using the kanji surface when the word has one', () => {
-    const session = createVocabSession(lesson1, 'en', 'meaning-word', 'n5');
+    const session = createVocabSession(lesson1, 'vi', 'meaning-word', 'n5');
     const surfaces = Array.from({ length: session.total }, () => session.next().options)
       .flat()
       .filter((option) => option.label === '私' || option.label === 'わたし');
@@ -451,7 +451,7 @@ describe('createVocabSession', () => {
 
 describe('createVocabMatchSession', () => {
   it('fills up to five visible slots', () => {
-    const session = createVocabMatchSession(lesson1, 'en');
+    const session = createVocabMatchSession(lesson1, 'vi');
     const slots = session.fill(initialVocabMatchSlotCount(session.totalPairs));
 
     expect(slots.length).toBeLessThanOrEqual(VOCAB_MATCH_BATCH_SIZE);
@@ -460,8 +460,8 @@ describe('createVocabMatchSession', () => {
   });
 
   it('draws every entry once before the pool runs dry', () => {
-    const entries = buildVocabEntries(lesson1, 'en');
-    const session = createVocabMatchSession(lesson1, 'en');
+    const entries = buildVocabEntries(lesson1, 'vi');
+    const session = createVocabMatchSession(lesson1, 'vi');
     const drawn = session
       .fill(initialVocabMatchSlotCount(session.totalPairs))
       .map((pair) => pair.surface);
@@ -479,7 +479,7 @@ describe('createVocabMatchSession', () => {
   });
 
   it('can start a new cycle after reshuffling', () => {
-    const session = createVocabMatchSession(lesson1, 'en');
+    const session = createVocabMatchSession(lesson1, 'vi');
 
     session.fill(initialVocabMatchSlotCount(session.totalPairs));
     while (session.drawNext()) {
@@ -493,7 +493,7 @@ describe('createVocabMatchSession', () => {
 
 describe('shuffleMatchMeanings', () => {
   it('returns a derangement when there are at least two pairs', () => {
-    const session = createVocabMatchSession(lesson1, 'en');
+    const session = createVocabMatchSession(lesson1, 'vi');
     const slots = session.fill(initialVocabMatchSlotCount(session.totalPairs));
     const shuffled = shuffleMatchMeanings(slots);
 

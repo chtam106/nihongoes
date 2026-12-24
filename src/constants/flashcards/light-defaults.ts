@@ -29,10 +29,7 @@ function kanaCards(script: 'hiragana' | 'katakana', mark: 'h' | 'k'): Resolvable
     cards.push({
       id: `kana:${mark}:${cell.char}`,
       type: 'kana',
-      item: {
-        kana: cell.char,
-        meaning: { en: cell.romaji, vi: cell.romaji }
-      }
+      item: { kana: cell.char, meaning: { vi: cell.romaji } }
     });
   }
 
@@ -48,8 +45,7 @@ export const RADICALS_PER_FLASHCARD_COLLECTION = 20;
 function radicalCardGroups(): ResolvableFlashcard[][] {
   return radicalsInStrokeOrder().map((radical) => {
     const meaning = {
-      en: radical.meaning.en,
-      vi: formatRadicalMeaning(radical, 'vi')
+      vi: formatRadicalMeaning(radical)
     };
     const glyphs = [radical.char, ...(radical.variants ?? [])];
 
@@ -77,10 +73,7 @@ function radicalCollections(groups: ResolvableFlashcard[][]): DefaultCollection[
 
     collections.push({
       id: `default-radicals-${from}-${to}`,
-      name: {
-        en: `Kanji radicals | ${from}-${to}`,
-        vi: `Bộ thủ kanji | ${from}-${to}`
-      },
+      name: { vi: `Bộ thủ kanji | ${from}-${to}` },
       cards: chunk.map((card) => ({ id: card.id, type: card.type }))
     });
   }
@@ -95,10 +88,7 @@ function jlptLessonCollections(level: CourseLevel): DefaultCollection[] {
     .filter((entry) => entry.level === level)
     .map(({ lesson }) => ({
       id: `default-${level}-${lesson.id}`,
-      name: {
-        en: `${label} | Lesson ${lesson.number}: ${lesson.title.en}`,
-        vi: `${label} | Bài ${lesson.number}: ${lesson.title.vi}`
-      },
+      name: { vi: `${label} | Bài ${lesson.number}: ${lesson.title.vi}` },
       cards: flashcardRefsForLesson(lesson)
     }));
 }
@@ -121,12 +111,12 @@ export function getLightFlashcardDefaults(): LightFlashcardDefaults {
       collections: [
         {
           id: 'default-hiragana',
-          name: { en: 'Hiragana alphabet', vi: 'Bảng chữ cái Hiragana' },
+          name: { vi: 'Bảng chữ cái Hiragana' },
           cards: hiragana.map((card) => ({ id: card.id, type: card.type }))
         },
         {
           id: 'default-katakana',
-          name: { en: 'Katakana alphabet', vi: 'Bảng chữ cái Katakana' },
+          name: { vi: 'Bảng chữ cái Katakana' },
           cards: katakana.map((card) => ({ id: card.id, type: card.type }))
         },
         ...jlptLessonCollections('n5'),

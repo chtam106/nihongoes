@@ -8,7 +8,7 @@ import {
   type FlashcardCardType
 } from '@/constants/flashcards/collections.ts';
 import type {
-  Bilingual,
+  ViText,
   CourseLevel,
   GrammarExample,
   GrammarPoint,
@@ -160,9 +160,9 @@ function rubySelection(kanji: string, ruby: FlashcardItem['ruby']) {
   return result;
 }
 
-let meaningByKey: Map<string, Bilingual> | null = null;
+let meaningByKey: Map<string, ViText> | null = null;
 
-function rememberMeaning(map: Map<string, Bilingual>, key: string, meaning: Bilingual) {
+function rememberMeaning(map: Map<string, ViText>, key: string, meaning: ViText) {
   const compact = compactLookupKey(key);
 
   if (!compact || map.has(compact)) {
@@ -174,7 +174,7 @@ function rememberMeaning(map: Map<string, Bilingual>, key: string, meaning: Bili
 
 function meaningMap() {
   if (!meaningByKey) {
-    const map = new Map<string, Bilingual>();
+    const map = new Map<string, ViText>();
 
     for (const card of allFlashcards()) {
       const { item } = card;
@@ -239,7 +239,7 @@ export type FlashcardItem = {
   speech?: string;
   /** Per-kanji ruby for the kanji form (or the sentence), in surface order. */
   ruby?: RubySegment[];
-  meaning: Bilingual;
+  meaning: ViText;
 } /** On a course vocab or phrase card: tells a one-word phrase (定食) from a set expression. */ & Partial<
   Pick<VocabItem, 'partOfSpeech'>
 > & {
@@ -248,7 +248,7 @@ export type FlashcardItem = {
     /** On a radical card (and its variants): the Kangxi number, so the meaning face can show the radical card lines. */
     radicalNumber?: number;
     /** On a kanji card: its components, for the ChatGPT prompt to compare (`kanjiPartsAskText`). */
-    askParts?: Bilingual;
+    askParts?: ViText;
     /** On a kanji card: its readings, for the ChatGPT prompt (`kanjiReadingsAskContext`). */
     askOnyomi?: string;
     askKunyomi?: string;
@@ -344,7 +344,7 @@ export function studyFlashcards(
       cards.push({
         id: card.id,
         type: 'phrase',
-        item: { kana: card.text, meaning: { en: meaning, vi: meaning } }
+        item: { kana: card.text, meaning: { vi: meaning } }
       });
       continue;
     }

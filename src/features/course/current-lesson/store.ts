@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 import { storageKey } from '@/constants/site.ts';
-import type { Bilingual } from '@/types/course.ts';
+import type { ViText } from '@/types/course.ts';
 import { updatePersistedValue, usePersistentState } from '@/utils/use-persistent-state.ts';
 
 export const CURRENT_LESSON_KEY = storageKey('CURRENT_LESSON');
@@ -21,10 +21,10 @@ export function kanjiTrackKey(slug: string): LessonTrackKey {
 export type CurrentLesson = {
   trackKey: LessonTrackKey;
   /** `JLPT N5`, `Kanji lớp 1`, ... */
-  course: Bilingual;
+  course: ViText;
   lessonId: string;
   number: number;
-  title: Bilingual;
+  title: ViText;
   /** Locale-agnostic path of the lesson page. */
   path: string;
   /** `Date.now()` when it was last opened. */
@@ -37,14 +37,12 @@ export const EMPTY_CURRENT_LESSON_STORE: CurrentLessonStore = {};
 
 const TRACK_KEY = /^(?:[a-z0-9]+|kanji:[a-z0-9-]+)$/;
 
-function isBilingual(value: unknown): value is Bilingual {
+function isViText(value: unknown): value is ViText {
   if (typeof value !== 'object' || value === null) {
     return false;
   }
 
-  const { en, vi } = value as Record<string, unknown>;
-
-  return typeof en === 'string' && typeof vi === 'string';
+  return typeof (value as Record<string, unknown>).vi === 'string';
 }
 
 function sanitizeEntry(trackKey: string, value: unknown): CurrentLesson | undefined {
@@ -55,10 +53,10 @@ function sanitizeEntry(trackKey: string, value: unknown): CurrentLesson | undefi
   const { course, lessonId, number, title, path, at } = value as Record<string, unknown>;
 
   if (
-    !isBilingual(course) ||
+    !isViText(course) ||
     typeof lessonId !== 'string' ||
     typeof number !== 'number' ||
-    !isBilingual(title) ||
+    !isViText(title) ||
     typeof path !== 'string' ||
     !path.startsWith('/') ||
     path.startsWith('//') ||
@@ -69,10 +67,10 @@ function sanitizeEntry(trackKey: string, value: unknown): CurrentLesson | undefi
 
   return {
     trackKey,
-    course: { en: course.en, vi: course.vi },
+    course: { vi: course.vi },
     lessonId,
     number,
-    title: { en: title.en, vi: title.vi },
+    title: { vi: title.vi },
     path,
     at
   };
@@ -140,8 +138,8 @@ export function useTrackCurrentLesson({
   title,
   path
 }: TrackedLesson) {
-  const { en: courseEn, vi: courseVi } = course;
-  const { en: titleEn, vi: titleVi } = title;
+  const { vi: courseVi } = course;
+  const { vi: titleVi } = title;
 
   useEffect(() => {
     updatePersistedValue(
@@ -152,14 +150,14 @@ export function useTrackCurrentLesson({
         ...previous,
         [trackKey]: {
           trackKey,
-          course: { en: courseEn, vi: courseVi },
+          course: { vi: courseVi },
           lessonId,
           number,
-          title: { en: titleEn, vi: titleVi },
+          title: { vi: titleVi },
           path,
           at: Date.now()
         }
       })
     );
-  }, [trackKey, courseEn, courseVi, lessonId, number, titleEn, titleVi, path]);
+  }, [trackKey, courseVi, lessonId, number, titleVi, path]);
 }

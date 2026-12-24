@@ -423,9 +423,9 @@ export function SelectionSave() {
             <MenuItem
               disabled={!menu.askText}
               onClick={() =>
-                openOutside((text, menuLocale) =>
+                openOutside((text) =>
                   // Selected text may be anything; a card asks the prompt for its kind.
-                  chatGptUrl(text, menuLocale, {
+                  chatGptUrl(text, {
                     type: menu.copyText ? undefined : menu.card?.type,
                     context: menu.copyText ? undefined : menu.askContext
                   })

@@ -54,7 +54,6 @@ function exampleWordCard(example: KanjiExample): ResolvableFlashcard | null {
       // kanji (七), which has no list (per the user's choice).
       meaning: isSingleKanjiWord(word)
         ? {
-            en: example.meaning.en,
             vi: formatExampleMeaning(example.meaning.vi, example.hanViet)
           }
         : example.meaning
@@ -137,11 +136,9 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
               kanji: entry.char,
               kana: reading,
               meaning: {
-                en: entry.meaning.en,
                 vi: formatKanjiMeaning(entry.meaning.vi)
               },
               askParts: {
-                en: kanjiPartsAskText(entry.parts, 'en'),
                 vi: kanjiPartsAskText(entry.parts, 'vi')
               },
               askOnyomi: readings.onyomi,
@@ -156,10 +153,7 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
 
         collections.push({
           id: `default-${track.slug}-${lesson.id}`,
-          name: {
-            en: `${track.name.en} | Lesson ${lesson.number}: ${lesson.title.en}`,
-            vi: `${track.name.vi} | Bài ${lesson.number}: ${lesson.title.vi}`
-          },
+          name: { vi: `${track.name.vi} | Bài ${lesson.number}: ${lesson.title.vi}` },
           cards: collectionCards
         });
       }
