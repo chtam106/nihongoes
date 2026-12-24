@@ -46,7 +46,7 @@ export const n5Lesson12: Lesson = {
       word: '{多|おお}い [{人|ひと}が～]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { en: 'determiner', vi: 'determiner' },
-      meaning: { en: 'many (people)', vi: 'nhiều, đông (người)' }
+      meaning: { en: 'many (people)', vi: 'nhiều, đông (người, xe, đồ vật)' }
     },
     {
       word: '{少|すく}ない [{人|ひと}が～]',

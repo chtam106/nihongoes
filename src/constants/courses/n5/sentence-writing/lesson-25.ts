@@ -8,14 +8,14 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'When I arrive at the airport, I will send an email.',
-            vi: 'Đến sân bay tôi sẽ gửi email.'
+            vi: 'Khi đến sân bay, tôi sẽ gửi email.'
           },
-          ja: '{空|くう}{港|こう}に {着|つ}いたら メールを します。'
+          ja: '{空|くう}{港|こう}に {着|つ}いたら、メールを {送|おく}ります。'
         },
         {
           prompt: {
             en: 'When I go to the countryside, I will see Grandma.',
-            vi: 'Đến quê tôi sẽ gặp bà.'
+            vi: 'Khi về quê, tôi sẽ gặp bà.'
           },
           ja: '{田|いな}{舎|か}へ {行|い}ったら、おばあちゃんに {会|あ}います。'
         },
@@ -28,15 +28,15 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'If I am transferred, I will move to Osaka.',
-            vi: 'Nếu bị chuyển công tác, tôi sẽ chuyển đến Osaka.'
+            en: 'If I am transferred, I will go to Osaka.',
+            vi: 'Nếu bị chuyển công tác, tôi sẽ đến Osaka.'
           },
           ja: '{転|てん}{勤|きん}したら、{大|おお}{阪|さか}へ {行|い}きます。'
         },
         {
           prompt: {
             en: 'If I had the money, I would like to study abroad.',
-            vi: 'Nếu có tiền tôi muốn đi du học.'
+            vi: 'Nếu có tiền, tôi muốn đi du học.'
           },
           ja: 'お{金|かね}が あったら、{留|りゅう}{学|がく}したいです。'
         }
@@ -54,10 +54,10 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Even if I grow older, I want to stay healthy.',
-            vi: 'Dù già đi, tôi vẫn muốn khỏe mạnh.'
+            en: 'Even when I am old, I want to work.',
+            vi: 'Dù già đi, tôi vẫn muốn làm việc.'
           },
-          ja: '{年|とし}を {取|と}っても、{元|げん}{気|き}で いたいです。'
+          ja: '{年|とし}を {取|と}っても、{働|はたら}きたいです。'
         },
         {
           prompt: {
@@ -68,10 +68,10 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Even though I took medicine, my fever will not go down.',
-            vi: 'Uống thuốc rồi mà vẫn không hạ sốt.'
+            en: 'Even though I take medicine, I do not get better.',
+            vi: 'Dù uống thuốc, tôi vẫn không khỏe lại.'
           },
-          ja: '{薬|くすり}を {飲|の}んでも、{熱|ねつ}が {下|さ}がりません。'
+          ja: '{薬|くすり}を {飲|の}んでも、{元|げん}{気|き}に なりません。'
         },
         {
           prompt: { en: 'Even if it is cheap, I do not need it.', vi: 'Dù rẻ tôi cũng không cần.' },
@@ -91,31 +91,31 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'If it rains, the game will be canceled.',
-            vi: 'Nếu trời mưa thì trận đấu sẽ bị hủy.'
+            en: 'If it rains, there will be no game.',
+            vi: 'Nếu trời mưa thì không có trận đấu.'
           },
-          ja: 'もし {雨|あめ}が {降|ふ}ったら、{試|し}{合|あい}は {中|ちゅう}{止|し}です。'
+          ja: 'もし {雨|あめ}が {降|ふ}ったら、{試|し}{合|あい}は ありません。'
         },
         {
           prompt: {
             en: 'If I had 100 million yen, I would buy a house.',
-            vi: 'Nếu có một ức yên, tôi sẽ mua nhà.'
+            vi: 'Nếu có 100 triệu yên, tôi sẽ mua nhà.'
           },
-          ja: 'もし 1{億|おく}{円|えん}が あったら、{家|いえ}を {買|か}います。'
+          ja: 'もし 1{億|おく}{円|えん} あったら、{家|いえ}を {買|か}います。'
         },
         {
           prompt: {
-            en: 'If there is a job transfer, I will tell you.',
-            vi: 'Nếu có chuyển công tác, tôi sẽ nói.'
+            en: 'If I am transferred, I will call you.',
+            vi: 'Nếu chuyển công tác, tôi sẽ gọi điện.'
           },
-          ja: 'もし {転|てん}{勤|きん}が あったら、{知|し}らせます。'
+          ja: 'もし {転|てん}{勤|きん}したら、{電|でん}{話|わ}します。'
         },
         {
           prompt: {
-            en: 'If money is not enough, I will wait.',
-            vi: 'Nếu tiền không đủ, tôi sẽ đợi.'
+            en: 'If I do not have enough money, I will not buy it.',
+            vi: 'Nếu không đủ tiền, tôi sẽ không mua.'
           },
-          ja: 'もし お{金|かね}が {足|た}りなかったら、{待|ま}ちます。'
+          ja: 'もし お{金|かね}が {足|た}りなかったら、{買|か}いません。'
         }
       ]
     },
@@ -124,24 +124,24 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'No matter how long I wait, there is no reply.',
-            vi: 'Dù đợi bao lâu cũng không có trả lời.'
+            en: 'No matter how long I wait, the bus does not come.',
+            vi: 'Dù đợi bao lâu, xe buýt cũng không đến.'
           },
-          ja: 'いくら {待|ま}っても、{返|へん}{事|じ}が ありません。'
+          ja: 'いくら {待|ま}っても、バスが {来|き}ません。'
         },
         {
           prompt: {
             en: 'No matter how much I eat, it is not enough.',
             vi: 'Dù ăn bao nhiêu cũng không đủ.'
           },
-          ja: 'いくら {食|た}べても {足|た}りません。'
+          ja: 'いくら {食|た}べても、{足|た}りません。'
         },
         {
           prompt: {
             en: 'No matter how much I think, I do not know the meaning.',
             vi: 'Dù nghĩ bao nhiêu cũng không biết nghĩa.'
           },
-          ja: 'いくら {考|かんが}えても {意|い}{味|み}が わかりません。'
+          ja: 'いくら {考|かんが}えても、{意|い}{味|み}が わかりません。'
         },
         {
           prompt: {
@@ -164,38 +164,35 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'This town is small, but very quiet.',
-            vi: 'Thị trấn này nhỏ nhưng rất yên tĩnh.'
+            en: "If the bus doesn't come, I will walk.",
+            vi: 'Nếu xe buýt không đến, tôi sẽ đi bộ.'
           },
-          ja: 'この {町|まち}は {小|ちい}さいですが、とても {静|しず}かです。'
+          ja: 'バスが {来|こ}なかったら、{歩|ある}いて {行|い}きます。'
         },
         {
           prompt: {
-            en: 'The group is small, but everyone is kind.',
-            vi: 'Nhóm nhỏ, nhưng mọi người đều tốt bụng.'
+            en: 'When my father comes home, we will have dinner.',
+            vi: 'Khi bố về, chúng tôi sẽ ăn tối.'
           },
-          ja: 'グループは {小|ちい}さいですが、{皆|みな}が {親|しん}{切|せつ}です。'
+          ja: '{父|ちち}が {帰|かえ}ったら、{晩|ばん}ごはんを {食|た}べます。'
         },
         {
           prompt: {
-            en: 'I called many times, but nobody answered.',
-            vi: 'Tôi đã gọi điện mấy lần nhưng không ai nghe máy.'
+            en: 'Even if it rains, my younger sister goes to the pool.',
+            vi: 'Dù trời mưa, em gái tôi vẫn đi bể bơi.'
           },
-          ja: '{何|なん}{度|ど}も {電|でん}{話|わ}しましたが、だれも {出|で}ませんでした。'
+          ja: '{雨|あめ}が {降|ふ}っても、{妹|いもうと}は プールへ {行|い}きます。'
         },
         {
           prompt: {
-            en: 'I arrived at the embassy, but it was closed.',
-            vi: 'Tôi đến đại sứ quán, nhưng cửa đã đóng.'
+            en: "Even if my friend doesn't come, I will go.",
+            vi: 'Dù bạn tôi không đến, tôi vẫn đi.'
           },
-          ja: '{大|たい}{使|し}{館|かん}に {着|つ}きましたが、{閉|し}まって いました。'
+          ja: '{友|とも}{達|だち}が {来|こ}なくても、{私|わたし}は {行|い}きます。'
         },
         {
-          prompt: {
-            en: 'I thought about the meaning, but I still do not know.',
-            vi: 'Tôi đã nghĩ về nghĩa, nhưng vẫn chưa biết.'
-          },
-          ja: '{意|い}{味|み}を {考|かんが}えましたが、まだ わかりません。'
+          prompt: { en: 'When my mother is busy, I cook.', vi: 'Khi mẹ bận, tôi nấu ăn.' },
+          ja: '{母|はは}が {忙|いそが}しい とき、{私|わたし}が {料|りょう}{理|り}を {作|つく}ります。'
         }
       ]
     },
@@ -243,7 +240,10 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting = {
       ja: '{一|いっ}{杯|ぱい} {飲|の}みましょう。'
     },
     {
-      prompt: { en: 'Thank you for all your help.', vi: 'Cảm ơn đã giúp đỡ nhiều.' },
+      prompt: {
+        en: 'Thank you for all your help.',
+        vi: 'Cảm ơn anh/chị đã giúp đỡ tôi rất nhiều.'
+      },
       ja: 'いろいろ お{世|せ}{話|わ}になりました。'
     },
     {

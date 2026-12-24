@@ -10,20 +10,20 @@ export const n5Lesson25: Lesson = {
   },
   focus: {
     en: 'Express conditions with 〜たら, concessions with 〜ても, and emphasize hypotheticals with もし and いくら.',
-    vi: 'Diễn tả điều kiện với 〜たら, nhượng bộ với 〜ても, và nhấn mạnh giả định với もし và いくら.'
+    vi: 'Nói "nếu, khi" với 〜たら, "dù" với 〜ても, và nhấn mạnh thêm bằng もし và いくら.'
   },
   vocab: [
     {
       word: '{考|かんが}えます',
       partOfSpeech: 'verb',
-      meaning: { en: 'to think, to consider', vi: 'nghĩ, suy nghĩ' }
+      meaning: { en: 'to think, to consider', vi: 'suy nghĩ, cân nhắc (về việc gì)' }
     },
     {
       word: '{着|つ}きます',
       partOfSpeech: 'verb',
       meaning: {
         en: 'to arrive (駅に～: arrive at a station)',
-        vi: 'đến (駅に～: đến ga)'
+        vi: 'đến nơi, tới nơi (駅に～: đến ga)'
       }
     },
     {
@@ -34,7 +34,7 @@ export const n5Lesson25: Lesson = {
     {
       word: '{年|とし}を{取|と}ります',
       partOfSpeech: 'verb',
-      meaning: { en: 'to grow older (年を～: gain years)', vi: 'có thêm tuổi, già đi (年を～)' }
+      meaning: { en: 'to grow older', vi: 'già đi, có thêm tuổi' }
     },
     {
       word: '{足|た}ります',
@@ -43,9 +43,14 @@ export const n5Lesson25: Lesson = {
       meaning: { en: 'to be enough, to be sufficient', vi: 'đủ, đủ dùng' }
     },
     {
+      word: '{家|いえ}',
+      partOfSpeech: 'noun',
+      meaning: { en: 'house (the building)', vi: 'ngôi nhà (nơi để ở)' }
+    },
+    {
       word: '{田|いな}{舎|か}',
       partOfSpeech: 'noun',
-      meaning: { en: "countryside, one's hometown", vi: 'quê, nông thôn' }
+      meaning: { en: "countryside, one's hometown", vi: 'vùng quê, nông thôn' }
     },
     {
       word: '{大|たい}{使|し}{館|かん}',
@@ -70,12 +75,15 @@ export const n5Lesson25: Lesson = {
     {
       word: '{暇|ひま}',
       partOfSpeech: 'noun',
-      meaning: { en: 'free time', vi: 'thời gian rảnh' }
+      meaning: {
+        en: 'free time (暇が あります: have free time)',
+        vi: 'thời gian rảnh (暇が あります: có thời gian rảnh)'
+      }
     },
     {
       word: '{億|おく}',
       partOfSpeech: 'noun',
-      meaning: { en: '100 million', vi: 'một trăm triệu (một ức)' }
+      meaning: { en: '100 million', vi: 'trăm triệu (1億: một trăm triệu)' }
     },
     {
       word: 'もし～たら',
@@ -84,7 +92,7 @@ export const n5Lesson25: Lesson = {
       meaning: { en: 'if (emphasizing a hypothetical)', vi: 'nếu (nhấn mạnh giả định)' }
     },
     {
-      word: 'いくら～でも',
+      word: 'いくら～ても',
       partOfSpeech: 'expression',
       meaning: { en: 'however much, no matter how', vi: 'dù bao nhiêu, dù thế nào' }
     },
@@ -97,7 +105,10 @@ export const n5Lesson25: Lesson = {
     {
       word: '{転|てん}{勤|きん}します',
       partOfSpeech: 'verb',
-      meaning: { en: 'to be transferred (to another office)', vi: 'bị chuyển công tác' }
+      meaning: {
+        en: 'to be transferred (to another office)',
+        vi: 'chuyển công tác (theo lệnh công ty)'
+      }
     },
     {
       word: '{事|こと}',
@@ -125,7 +136,7 @@ export const n5Lesson25: Lesson = {
       partOfSpeech: 'expression',
       meaning: {
         en: 'Thank you for all your help.',
-        vi: 'Cảm ơn đã giúp đỡ nhiều.'
+        vi: 'Cảm ơn anh/chị đã giúp đỡ tôi rất nhiều. (nói khi chia tay)'
       }
     },
     {
@@ -151,27 +162,40 @@ export const n5Lesson25: Lesson = {
       lines: [
         {
           speakerId: 'miller',
-          ja: '{来|らい}{月|げつ} {大|おお}{阪|さか}へ {転|てん}{勤|きん}します。',
+          ja: '{山|やま}{田|だ}さん、{来|らい}{月|げつ} {大|おお}{阪|さか}へ {転|てん}{勤|きん}します。',
           meaning: {
-            en: 'I am being transferred to Osaka next month.',
-            vi: 'Tháng sau tôi chuyển công tác sang Osaka.'
+            en: "Mr. Yamada, I'm being transferred to Osaka next month.",
+            vi: 'Anh Yamada, tháng sau tôi chuyển công tác đến Osaka.'
           }
         },
         {
           speakerId: 'yamada',
-          ja: 'そうですか。もし {時|じ}{間|かん}が あったら、{送|そう}{別|べつ}{会|かい}を しましょう。',
+          ja: 'そうですか。{寂|さび}しく なりますね。もし {時|じ}{間|かん}が あったら、{今|こん}{晩|ばん} {一|いっ}{杯|ぱい} {飲|の}みましょう。',
           meaning: {
-            en: 'I see. If you have time, let us have a farewell party.',
-            vi: 'Thế à. Nếu có thời gian thì mình tổ chức tiệc chia tay nhé.'
+            en: "I see. We'll miss you. If you have time, let's have a drink tonight.",
+            vi: 'Thế à. Sẽ buồn lắm đây. Nếu có thời gian thì tối nay mình uống một ly nhé.'
           }
         },
         {
           speakerId: 'miller',
-          ja: 'ありがとうございます。{着|つ}いたら {連|れん}{絡|らく}します。',
+          ja: 'いいですね。{仕|し}{事|ごと}が {終|お}わったら、すぐ {行|い}きます。',
           meaning: {
-            en: 'Thank you. I will contact you when I arrive.',
-            vi: 'Cảm ơn. Đến nơi tôi sẽ liên lạc.'
+            en: "Sounds good. I'll come as soon as work is over.",
+            vi: 'Hay đấy. Xong việc là tôi đi ngay.'
           }
+        },
+        {
+          speakerId: 'yamada',
+          ja: '{大|おお}{阪|さか}へ {行|い}っても、{頑|がん}{張|ば}って ください。',
+          meaning: {
+            en: 'Do your best in Osaka too.',
+            vi: 'Dù chuyển đến Osaka, anh vẫn cố gắng nhé.'
+          }
+        },
+        {
+          speakerId: 'miller',
+          ja: 'ありがとう ございます。{頑|がん}{張|ば}ります。',
+          meaning: { en: 'Thank you. I will do my best.', vi: 'Cảm ơn anh. Tôi sẽ cố gắng.' }
         }
       ]
     },
@@ -180,29 +204,40 @@ export const n5Lesson25: Lesson = {
       title: { en: 'Saying goodbye', vi: 'Chia tay' },
       speakers: [
         { id: 'sato', name: '佐藤', gender: 'female' },
-        { id: 'kim', name: 'キム', gender: 'female' }
+        { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {
-          speakerId: 'sato',
-          ja: 'いろいろ お{世|せ}{話|わ}に なりました。どうぞ お{元|げん}{気|き}で。',
+          speakerId: 'miller',
+          ja: '{佐|さ}{藤|とう}さん、いろいろ お{世|せ}{話|わ}に なりました。',
           meaning: {
-            en: 'Thank you for everything. Please take care.',
-            vi: 'Cảm ơn đã giúp đỡ nhiều. Chúc bạn mạnh khỏe.'
-          }
-        },
-        {
-          speakerId: 'kim',
-          ja: 'こちらこそ。{大|おお}{阪|さか}へ {行|い}っても、{時|とき}{々|どき} {連|れん}{絡|らく}して ください。',
-          meaning: {
-            en: 'Same here. Even after you go to Osaka, please keep in touch now and then.',
-            vi: 'Tôi cũng vậy. Dù chuyển đến Osaka thì thỉnh thoảng cũng liên lạc nhé.'
+            en: 'Ms. Sato, thank you for all your help.',
+            vi: 'Chị Sato, cảm ơn chị đã giúp đỡ tôi rất nhiều.'
           }
         },
         {
           speakerId: 'sato',
-          ja: 'もちろん。{一|いっ}{杯|ぱい} {飲|の}みましょう。',
-          meaning: { en: 'Of course. Let us have a drink.', vi: 'Tất nhiên. Uống một ly nhé.' }
+          ja: 'こちらこそ。{大|おお}{阪|さか}に {着|つ}いたら、{電|でん}{話|わ}して ください。',
+          meaning: {
+            en: 'Thank you too. Please call me when you get to Osaka.',
+            vi: 'Chính tôi mới phải cảm ơn anh. Đến Osaka thì gọi điện cho tôi nhé.'
+          }
+        },
+        {
+          speakerId: 'miller',
+          ja: 'はい。{暇|ひま}だったら、{大|おお}{阪|さか}へ {遊|あそ}びに {来|き}て ください。',
+          meaning: {
+            en: "I will. If you're free, please come and visit me in Osaka.",
+            vi: 'Vâng. Nếu rảnh thì chị đến Osaka chơi nhé.'
+          }
+        },
+        {
+          speakerId: 'sato',
+          ja: 'ええ、もちろん。どうぞ お{元|げん}{気|き}で。',
+          meaning: {
+            en: 'Yes, of course. Please take care.',
+            vi: 'Vâng, tất nhiên rồi. Chúc anh mạnh khỏe.'
+          }
         }
       ]
     }
@@ -272,30 +307,30 @@ export const n5Lesson25: Lesson = {
       highlights: ['たら'],
       title: { en: 'If / when (V-たら)', vi: 'Nếu / khi (V-たら)' },
       explanation: {
-        en: 'A たら、B: if (or once) A happens, then B. A always comes before B. When A may not happen, たら means "if"; when A is sure to happen, it means "when, after A" (10{時|じ}に なったら). Unlike と in Lesson 23, the part after たら can be a plan, a wish, an invitation or a request.\n- Verbs: the た form + ら ({着|つ}いた → {着|つ}いたら).\n- い-adjectives: drop い, add かったら ({高|たか}い → {高|たか}かったら).\n- な-adjectives and nouns: add だったら ({暇|ひま} → {暇|ひま}だったら, {雨|あめ} → {雨|あめ}だったら).',
-        vi: 'A たら、B: nếu (hoặc khi) A xảy ra thì B. A luôn xảy ra trước B. Khi A có thể không xảy ra thì たら nghĩa là "nếu", khi A chắc chắn xảy ra thì nghĩa là "khi, sau khi A" (10{時|じ}に なったら). Khác với と ở bài 23, vế sau たら có thể là ý định, mong muốn, lời rủ hay lời nhờ.\n- Động từ: thể た + ら ({着|つ}いた → {着|つ}いたら).\n- Tính từ い: bỏ い, thêm かったら ({高|たか}い → {高|たか}かったら).\n- Tính từ な và danh từ: thêm だったら ({暇|ひま} → {暇|ひま}だったら, {雨|あめ} → {雨|あめ}だったら).'
+        en: 'A たら、B: if (or once) A happens, then B. A always comes before B. When A may not happen, たら means "if"; when A is sure to happen, it means "when, after A" (10{時|じ}に なったら). Unlike と in Lesson 23, the part after たら can be a plan, a wish, an invitation or a request.\n- Verbs: the た form + ら ({着|つ}いた → {着|つ}いたら).\n- Verbs in the ない form: drop い, add かったら ({来|こ}ない → {来|こ}なかったら).\n- い-adjectives: drop い, add かったら ({高|たか}い → {高|たか}かったら). いい becomes よかったら.\n- な-adjectives and nouns: add だったら ({暇|ひま} → {暇|ひま}だったら, {雨|あめ} → {雨|あめ}だったら).',
+        vi: 'A たら、B: nếu (hoặc khi) A xảy ra thì B. A luôn xảy ra trước B. Khi A có thể không xảy ra thì たら nghĩa là "nếu", khi A chắc chắn xảy ra thì nghĩa là "khi, sau khi A" (10{時|じ}に なったら). Khác với と ở bài 23, vế sau たら có thể là ý định, mong muốn, lời rủ hay lời nhờ.\n- Động từ: thể た + ら ({着|つ}いた → {着|つ}いたら).\n- Động từ thể ない: bỏ い, thêm かったら ({来|こ}ない → {来|こ}なかったら).\n- Tính từ い: bỏ い, thêm かったら ({高|たか}い → {高|たか}かったら). Riêng いい đổi thành よかったら (đã gặp ở bài 20).\n- Tính từ な và danh từ: thêm だったら ({暇|ひま} → {暇|ひま}だったら, {雨|あめ} → {雨|あめ}だったら).'
       },
 
       examples: [
         {
-          ja: 'もし チャンスが あったら、{留|りゅう}{学|がく}したいです。',
+          ja: 'チャンスが あったら、{留|りゅう}{学|がく}したいです。',
           meaning: {
             en: 'If I get a chance, I want to study abroad.',
             vi: 'Nếu có cơ hội, tôi muốn du học.'
           }
         },
         {
-          ja: '{田|いな}{舎|か}に {帰|かえ}ったら、おじいちゃんに {会|あ}います。',
+          ja: '{田|いな}{舎|か}へ {帰|かえ}ったら、おじいちゃんに {会|あ}います。',
           meaning: {
             en: 'When I return to the countryside, I will see Grandpa.',
-            vi: 'Về quê tôi sẽ gặp ông.'
+            vi: 'Khi về quê, tôi sẽ gặp ông.'
           }
         },
         {
-          ja: 'よく {考|かんが}えたら、{答|こた}えが わかりました。',
+          ja: '{安|やす}かったら、{買|か}います。',
           meaning: {
-            en: 'When I thought it over carefully, I understood the answer.',
-            vi: 'Suy nghĩ kỹ thì tôi đã hiểu ra câu trả lời.'
+            en: "If it's cheap, I'll buy it.",
+            vi: 'Nếu rẻ thì tôi mua.'
           }
         },
         {
@@ -349,13 +384,13 @@ export const n5Lesson25: Lesson = {
           }
         },
         {
-          before: 'いくら {練|れん}{習|しゅう}し',
+          before: '{毎|まい}{日|にち} {練|れん}{習|しゅう}し',
           answer: 'ても',
           after: '、まだ {上|じょう}{手|ず}じゃ ありません。',
           distractors: ['たら', 'て', 'ては'],
           meaning: {
-            en: "No matter how much I practice, I'm still not good.",
-            vi: 'Dù luyện tập bao nhiêu, tôi vẫn chưa giỏi.'
+            en: "Even though I practice every day, I'm still not good.",
+            vi: 'Dù ngày nào cũng luyện tập, tôi vẫn chưa giỏi.'
           }
         },
         {
@@ -372,23 +407,37 @@ export const n5Lesson25: Lesson = {
       highlights: ['ても'],
       title: { en: 'Even if (V-ても)', vi: 'Dù / dù cho (V-ても)' },
       explanation: {
-        en: 'A ても、B: even if A, B. B is not what you would expect from A, or A does not change B. It is the opposite of たら: たら says B follows from A, ても says B happens anyway.\n- Verbs: the て form + も ({考|かんが}えて → {考|かんが}えても).\n- Verbs in the ない form: drop い, add くても ({行|い}かない → {行|い}かなくても).\n- い-adjectives: drop い, add くても ({高|たか}い → {高|たか}くても).\n- な-adjectives and nouns: add でも ({暇|ひま} → {暇|ひま}でも, {雨|あめ} → {雨|あめ}でも).',
-        vi: 'A ても、B: dù A thì vẫn B. B không phải kết quả thường thấy của A, hoặc A không làm B thay đổi. Ngược với たら: たら nói A dẫn đến B, còn ても nói dù có A thì B vẫn xảy ra.\n- Động từ: thể て + も ({考|かんが}えて → {考|かんが}えても).\n- Động từ thể ない: bỏ い, thêm くても ({行|い}かない → {行|い}かなくても).\n- Tính từ い: bỏ い, thêm くても ({高|たか}い → {高|たか}くても).\n- Tính từ な và danh từ: thêm でも ({暇|ひま} → {暇|ひま}でも, {雨|あめ} → {雨|あめ}でも).'
+        en: 'A ても、B: even if A, B. B is not what you would expect from A, or A does not change B. It is the opposite of たら: たら says B follows from A, ても says B happens anyway.\n- Verbs: the て form + も ({考|かんが}えて → {考|かんが}えても).\n- Verbs in the ない form: drop い, add くても ({行|い}かない → {行|い}かなくても).\n- い-adjectives: drop い, add くても ({高|たか}い → {高|たか}くても). いい becomes よくても.\n- な-adjectives and nouns: add でも ({暇|ひま} → {暇|ひま}でも, {雨|あめ} → {雨|あめ}でも).',
+        vi: 'A ても、B: dù A thì vẫn B. B không phải kết quả thường thấy của A, hoặc A không làm B thay đổi. Ngược với たら: たら nói A dẫn đến B, còn ても nói dù có A thì B vẫn xảy ra.\n- Động từ: thể て + も ({考|かんが}えて → {考|かんが}えても).\n- Động từ thể ない: bỏ い, thêm くても ({行|い}かない → {行|い}かなくても).\n- Tính từ い: bỏ い, thêm くても ({高|たか}い → {高|たか}くても). Riêng いい đổi thành よくても.\n- Tính từ な và danh từ: thêm でも ({暇|ひま} → {暇|ひま}でも, {雨|あめ} → {雨|あめ}でも).'
       },
 
       examples: [
         {
-          ja: 'いくら {練|れん}{習|しゅう}しても、まだ {上|じょう}{手|ず}じゃ ありません。',
+          ja: '{薬|くすり}を {飲|の}んでも、{元|げん}{気|き}に なりません。',
           meaning: {
-            en: 'No matter how much I practice, I am still not good at it.',
-            vi: 'Dù luyện bao nhiêu, tôi vẫn chưa giỏi.'
+            en: "Even though I take medicine, I don't get better.",
+            vi: 'Dù uống thuốc, tôi vẫn không khỏe lại.'
+          }
+        },
+        {
+          ja: 'この カメラは {高|たか}くても、{買|か}いたいです。',
+          meaning: {
+            en: 'Even if this camera is expensive, I want to buy it.',
+            vi: 'Cái máy ảnh này dù đắt tôi vẫn muốn mua.'
+          }
+        },
+        {
+          ja: '{暇|ひま}でも、テレビを {見|み}ません。',
+          meaning: {
+            en: "Even when I'm free, I don't watch TV.",
+            vi: 'Dù rảnh tôi cũng không xem ti vi.'
           }
         },
         {
           ja: '{雨|あめ}が {降|ふ}っても、{試|し}{合|あい}は あります。',
           meaning: {
             en: 'Even if it rains, the game will be held.',
-            vi: 'Dù mưa, trận đấu vẫn diễn ra.'
+            vi: 'Dù trời mưa, trận đấu vẫn diễn ra.'
           }
         }
       ]
@@ -451,7 +500,7 @@ export const n5Lesson25: Lesson = {
           ja: 'もし {時|じ}{間|かん}が あったら、{旅|りょ}{行|こう}したいです。',
           meaning: {
             en: 'If I had time, I would like to travel.',
-            vi: 'Nếu có thời gian tôi muốn đi du lịch.'
+            vi: 'Nếu có thời gian, tôi muốn đi du lịch.'
           }
         }
       ]
@@ -471,11 +520,11 @@ export const n5Lesson25: Lesson = {
         {
           before: '',
           answer: 'いくら',
-          after: ' {年|とし}を {取|と}っても、{元|げん}{気|き}で いたいです。',
+          after: ' {年|とし}を {取|と}っても、{働|はたら}きたいです。',
           distractors: ['もし', 'たぶん', 'なかなか'],
           meaning: {
-            en: 'No matter how old I get, I want to stay healthy.',
-            vi: 'Dù có già đi bao nhiêu, tôi vẫn muốn khỏe mạnh.'
+            en: 'No matter how old I get, I want to work.',
+            vi: 'Dù già đến đâu, tôi vẫn muốn làm việc.'
           }
         },
         {
@@ -502,15 +551,29 @@ export const n5Lesson25: Lesson = {
       highlights: ['いくら', 'ても'],
       title: { en: 'No matter how much (いくら〜ても)', vi: 'Dù bao nhiêu (いくら〜ても)' },
       explanation: {
-        en: 'いくら 〜ても means "no matter how much" or "however many times".',
-        vi: 'いくら 〜ても nghĩa "dù bao nhiêu" hoặc "dù bao nhiêu lần".'
+        en: 'いくら goes at the start of a 〜ても clause for emphasis: however much you do it, or however far it goes, the result stays the same.\n- With a verb: "no matter how much, however many times" (いくら {考|かんが}えても).\n- With an adjective: "no matter how ..." (いくら {高|たか}くても).\nThis いくら is not the question "how much is it?".',
+        vi: 'いくら đứng đầu vế 〜ても để nhấn mạnh: dù làm bao nhiêu, dù đến mức nào thì kết quả vẫn vậy.\n- Với động từ: "dù ... bao nhiêu", "dù ... đến đâu" (いくら {考|かんが}えても).\n- Với tính từ: "dù ... đến đâu" (いくら {高|たか}くても).\nいくら ở đây không phải là câu hỏi "bao nhiêu tiền".'
       },
       examples: [
         {
-          ja: 'いくら {年|とし}を {取|と}っても、{元|げん}{気|き}で いたいです。',
+          ja: 'いくら {練|れん}{習|しゅう}しても、{上|じょう}{手|ず}に なりません。',
           meaning: {
-            en: 'No matter how old I get, I want to stay healthy.',
-            vi: 'Dù già đi thế nào, tôi vẫn muốn khỏe mạnh.'
+            en: "No matter how much I practice, I don't get better.",
+            vi: 'Dù luyện tập bao nhiêu, tôi vẫn không giỏi lên.'
+          }
+        },
+        {
+          ja: 'いくら {高|たか}くても、この カメラが ほしいです。',
+          meaning: {
+            en: 'No matter how expensive it is, I want this camera.',
+            vi: 'Dù đắt đến đâu, tôi vẫn muốn cái máy ảnh này.'
+          }
+        },
+        {
+          ja: 'いくら {年|とし}を {取|と}っても、{働|はたら}きたいです。',
+          meaning: {
+            en: 'No matter how old I get, I want to work.',
+            vi: 'Dù già đến đâu, tôi vẫn muốn làm việc.'
           }
         }
       ]
@@ -540,7 +603,7 @@ export const n5Lesson25: Lesson = {
         {
           before: '{雨|あめ}',
           answer: 'が',
-          after: ' {降|ふ}っても、{子|こ}どもたちは {外|そと}で {遊|あそ}びます。',
+          after: ' {降|ふ}っても、{子|こ}どもは {外|そと}で {遊|あそ}びます。',
           distractors: ['は', 'を', 'に'],
           meaning: {
             en: 'Even if it rains, the children play outside.',
@@ -559,10 +622,10 @@ export const n5Lesson25: Lesson = {
         }
       ],
       highlights: ['が'],
-      title: { en: 'が in subordinate clauses', vi: 'が trong mệnh đề phụ' },
+      title: { en: 'が in subordinate clauses', vi: 'が trong vế ～たら, ～ても, ～とき' },
       explanation: {
-        en: 'Inside a subordinate clause (～たら, ～ても, ～とき, or a clause modifying a noun), the subject of that clause takes が, not は.',
-        vi: 'Trong mệnh đề phụ (～たら, ～ても, ～とき, hoặc mệnh đề bổ nghĩa cho danh từ), chủ ngữ của mệnh đề đó dùng が chứ không dùng は.'
+        en: 'When the ～たら, ～ても or ～とき clause has its own subject, different from that of the main clause, that subject takes が, not は. The main clause keeps は as usual.\nWhen one person does both things, that person is the topic of the whole sentence and still takes は: {私|わたし}は {駅|えき}に {着|つ}いたら、{電|でん}{話|わ}します (I arrive at the station, and I make the call too).',
+        vi: 'Khi vế ～たら, ～ても, ～とき có chủ ngữ riêng, khác với chủ ngữ của vế chính, thì chủ ngữ riêng đó dùng が, không dùng は. Vế chính vẫn dùng は như bình thường.\nCòn khi một người làm cả hai việc thì người đó là chủ đề của cả câu và vẫn dùng は: {私|わたし}は {駅|えき}に {着|つ}いたら、{電|でん}{話|わ}します (tôi đến ga, và cũng chính tôi gọi điện).'
       },
       examples: [
         {
@@ -573,7 +636,7 @@ export const n5Lesson25: Lesson = {
           }
         },
         {
-          ja: '{雨|あめ}が {降|ふ}っても、{子|こ}どもたちは {外|そと}で {遊|あそ}びます。',
+          ja: '{雨|あめ}が {降|ふ}っても、{子|こ}どもは {外|そと}で {遊|あそ}びます。',
           meaning: {
             en: 'Even if it rains, the children play outside.',
             vi: 'Dù trời mưa, bọn trẻ vẫn chơi ở ngoài.'
@@ -585,10 +648,10 @@ export const n5Lesson25: Lesson = {
       pattern: 'Plain form ＋ こと',
       flashcardSentences: [
         {
-          ja: '{毎|まい}{日|にち} {運|うん}{動|どう}する ことは {大|たい}{切|せつ}です。',
+          ja: '{毎|まい}{日|にち} {練|れん}{習|しゅう}する ことは {大|たい}{切|せつ}です。',
           meaning: {
-            en: 'Exercising every day is important.',
-            vi: 'Tập thể dục mỗi ngày là điều quan trọng.'
+            en: 'Practising every day is important.',
+            vi: 'Luyện tập mỗi ngày là điều quan trọng.'
           }
         }
       ],
@@ -627,7 +690,7 @@ export const n5Lesson25: Lesson = {
       highlights: ['こと'],
       title: { en: 'Nominalizer (〜こと)', vi: 'Hóa danh từ (〜こと)' },
       explanation: {
-        en: 'Plain form + こと turns a verb phrase into a noun, like "-ing" in English, so it can take particles and stand where a noun goes. You have already met it in 〜ことが できます and {趣|しゅ}{味|み}は 〜ことです (Bài 18).',
+        en: 'Plain form + こと turns a verb phrase into a noun, like "-ing" in English, so it can take particles and stand where a noun goes. You have already met it in 〜ことが できます and {趣|しゅ}{味|み}は 〜ことです (Lesson 18).',
         vi: 'Thể thường + こと biến một cụm động từ thành danh từ, giống "việc ..." trong tiếng Việt, nên có thể gắn trợ từ và đứng ở chỗ của danh từ. Bạn đã gặp cách này ở 〜ことが できます và {趣|しゅ}{味|み}は 〜ことです (bài 18).'
       },
 
@@ -638,6 +701,13 @@ export const n5Lesson25: Lesson = {
             en: 'Working in a group is hard, but there are many chances too.',
             vi: 'Làm việc theo nhóm vất vả, nhưng cũng có nhiều cơ hội.'
           }
+        },
+        {
+          ja: '{毎|まい}{朝|あさ} {散|さん}{歩|ぽ}する ことは {体|からだ}に いいです。',
+          meaning: {
+            en: 'Taking a walk every morning is good for your health.',
+            vi: 'Đi dạo mỗi sáng thì tốt cho sức khỏe.'
+          }
         }
       ]
     }
@@ -645,83 +715,129 @@ export const n5Lesson25: Lesson = {
   reading: [
     {
       id: 'reading-lesson25-dream',
-      title: { en: 'Thinking about the future', vi: 'Nghĩ về tương lai' },
-      titleJa: '{将|しょう}{来|らい}の こと',
-
+      title: { en: 'My dream', vi: 'Ước mơ của tôi' },
+      titleJa: '{私|わたし}の {夢|ゆめ}',
       lines: [
         {
-          ja: '{私|わたし}は よく {将|しょう}{来|らい}の ことを {考|かんが}えます。',
+          ja: '{私|わたし}の {夢|ゆめ}は {日|に}{本|ほん}へ {留|りゅう}{学|がく}する ことです。',
           meaning: {
-            en: 'I often think about the future.',
-            vi: 'Tôi hay nghĩ về tương lai.'
+            en: 'My dream is to study in Japan.',
+            vi: 'Ước mơ của tôi là đi du học Nhật Bản.'
           }
         },
         {
-          ja: 'もし 1{億|おく}{円|えん} あったら、{田|いな}{舎|か}に {大|おお}きな {家|いえ}を {建|た}てたいです。',
+          ja: 'でも、{今|いま}は お{金|かね}が {足|た}りません。{毎|まい}{日|にち} {働|はたら}いても、まだ {足|た}りません。',
           meaning: {
-            en: 'If I had 100 million yen, I would like to build a big house in the countryside.',
-            vi: 'Nếu có 1 ức yên, tôi muốn xây nhà lớn ở quê.'
+            en: "But right now I don't have enough money. Even though I work every day, it is still not enough.",
+            vi: 'Nhưng bây giờ tôi không đủ tiền. Dù ngày nào cũng làm việc, tôi vẫn chưa đủ.'
           }
         },
         {
-          ja: 'でも いくら {考|かんが}えても、{今|いま}は {留|りゅう}{学|がく}の お{金|かね}が {足|た}りません。',
+          ja: 'もし 1{億|おく}{円|えん} あったら、すぐ {留|りゅう}{学|がく}したいです。{田|いな}{舎|か}に {大|おお}きい {家|いえ}も {買|か}いたいです。',
           meaning: {
-            en: 'But no matter how much I think, right now I do not have enough money to study abroad.',
-            vi: 'Nhưng dù nghĩ thế nào, bây giờ tiền du học vẫn không đủ.'
+            en: 'If I had 100 million yen, I would go right away. I would also like to buy a big house in the countryside.',
+            vi: 'Nếu có 100 triệu yên, tôi muốn đi du học ngay. Tôi cũng muốn mua một ngôi nhà lớn ở vùng quê. (に: nơi ngôi nhà nằm, không phải nơi đi mua)'
+          }
+        },
+        {
+          ja: 'いくら {時|じ}{間|かん}が かかっても、{頑|がん}{張|ば}ります。{日|に}{本|ほん}に {着|つ}いたら、{友|とも}{達|だち}を たくさん {作|つく}りたいです。',
+          meaning: {
+            en: 'No matter how long it takes, I will do my best. When I get to Japan, I want to make a lot of friends.',
+            vi: 'Dù mất bao nhiêu thời gian, tôi cũng sẽ cố gắng. Khi đến Nhật, tôi muốn kết bạn với thật nhiều người. (友達を 作ります: kết bạn)'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: {
-            en: 'What does the speaker often think about?',
-            vi: 'Người nói hay nghĩ về gì?'
-          },
-          ja: 'よく {何|なに}を {考|かんが}えますか。',
-
+          question: { en: "What is this person's dream?", vi: 'Ước mơ của người này là gì?' },
+          ja: 'この {人|ひと}の {夢|ゆめ}は {何|なん}ですか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'The future', vi: 'Tương lai' },
-              ja: '{将|しょう}{来|らい}'
+              label: { en: 'To study in Japan', vi: 'Đi du học Nhật Bản' },
+              ja: '{日|に}{本|ほん}へ {留|りゅう}{学|がく}する こと'
             },
             {
               id: 'b',
-              label: { en: 'Traffic lights', vi: 'Đèn tín hiệu' },
-              ja: '{信|しん}{号|ごう}'
+              label: { en: 'To work at the embassy', vi: 'Làm việc ở đại sứ quán' },
+              ja: '{大|たい}{使|し}{館|かん}で {働|はたら}く こと'
             },
-            { id: 'c', label: { en: 'Coffee', vi: 'Cà phê' }, ja: 'コーヒー' },
+            {
+              id: 'c',
+              label: { en: 'To be transferred to Osaka', vi: 'Chuyển công tác đến Osaka' },
+              ja: '{大|おお}{阪|さか}へ {転|てん}{勤|きん}する こと'
+            },
             {
               id: 'd',
-              label: { en: 'Parking lots', vi: 'Bãi đỗ xe' },
-              ja: '{駐|ちゅう}{車|しゃ}{場|じょう}'
+              label: { en: 'To work in the countryside', vi: 'Làm việc ở quê' },
+              ja: '{田|いな}{舎|か}で {働|はたら}く こと'
             }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: { en: 'What is the problem now?', vi: 'Vấn đề hiện tại là gì?' },
-          ja: '{今|いま}の {問|もん}{題|だい}は {何|なん}ですか。',
-
+          question: {
+            en: "Why doesn't this person go now?",
+            vi: 'Vì sao bây giờ người này chưa đi du học?'
+          },
+          ja: 'どうして {今|いま} {留|りゅう}{学|がく}しませんか。',
           choices: [
             {
               id: 'a',
-              label: { en: 'Not enough money for study abroad', vi: 'Không đủ tiền du học' },
-              ja: '{留|りゅう}{学|がく}の お{金|かね}が {足|た}りません'
+              label: { en: 'Because there is not enough money', vi: 'Vì không đủ tiền' },
+              ja: 'お{金|かね}が {足|た}りませんから'
             },
             {
               id: 'b',
-              label: { en: 'The machine is broken', vi: 'Máy hỏng' },
-              ja: '{機|き}{械|かい}が {壊|こわ}れています'
+              label: { en: 'Because there is no time', vi: 'Vì không có thời gian' },
+              ja: '{時|じ}{間|かん}が ありませんから'
             },
             {
               id: 'c',
-              label: { en: 'Lost passport', vi: 'Mất hộ chiếu' },
-              ja: 'パスポートを なくしました'
+              label: {
+                en: "Because they don't understand Japanese",
+                vi: 'Vì không hiểu tiếng Nhật'
+              },
+              ja: '{日|に}{本|ほん}{語|ご}が わかりませんから'
             },
-            { id: 'd', label: { en: 'No group', vi: 'Không có nhóm' }, ja: 'グループが ありません' }
+            {
+              id: 'd',
+              label: { en: 'Because they have no friends', vi: 'Vì không có bạn bè' },
+              ja: '{友|とも}{達|だち}が いませんから'
+            }
+          ],
+          correctId: 'a'
+        },
+        {
+          id: 'q3',
+          question: {
+            en: 'What does this person want to do after arriving in Japan?',
+            vi: 'Khi đến Nhật, người này muốn làm gì?'
+          },
+          ja: '{日|に}{本|ほん}に {着|つ}いたら、{何|なに}を したいですか。',
+          choices: [
+            {
+              id: 'a',
+              label: { en: 'Make friends', vi: 'Kết bạn' },
+              ja: '{友|とも}{達|だち}を {作|つく}りたいです'
+            },
+            {
+              id: 'b',
+              label: { en: 'Buy a house', vi: 'Mua nhà' },
+              ja: '{家|いえ}を {買|か}いたいです'
+            },
+            {
+              id: 'c',
+              label: { en: 'Go home right away', vi: 'Về nước ngay' },
+              ja: 'すぐ {帰|かえ}りたいです'
+            },
+            {
+              id: 'd',
+              label: { en: 'Travel', vi: 'Đi du lịch' },
+              ja: '{旅|りょ}{行|こう}したいです'
+            }
           ],
           correctId: 'a'
         }

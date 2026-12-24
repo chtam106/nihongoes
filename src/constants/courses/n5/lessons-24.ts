@@ -10,15 +10,15 @@ export const n5Lesson24: Lesson = {
   },
   focus: {
     en: 'Express giving and receiving with 〜てあげます, 〜てもらいます, and 〜てくれます, and say who did something to a thing with N1 は N2 が V.',
-    vi: 'Diễn tả cho/nhận với 〜てあげます, 〜てもらいます, 〜てくれます, và dùng N1 は N2 が V để nói ai đã làm gì với một vật.'
+    vi: 'Nói ai làm giúp ai với 〜てあげます, 〜てもらいます, 〜てくれます, và dùng N1 は N2 が V để nói một vật là do ai làm, ai tặng.'
   },
   vocab: [
     {
       word: 'くれます',
       partOfSpeech: 'verb',
       meaning: {
-        en: 'to give (to me/us; someone of equal or lower status gives)',
-        vi: 'cho tôi, cho chúng tôi (người ngang hàng hoặc người dưới cho)'
+        en: 'to give (someone gives to me or my family)',
+        vi: 'cho, tặng (người khác cho tôi hoặc người nhà tôi)'
       }
     },
     {
@@ -39,7 +39,7 @@ export const n5Lesson24: Lesson = {
       partOfSpeech: 'verb',
       meaning: {
         en: 'to see off, to escort (人を～: see someone off)',
-        vi: 'tiễn, đưa (人を～: tiễn ai)'
+        vi: 'đưa, tiễn (人を～: đưa ai ra ga, về nhà)'
       }
     },
     {
@@ -50,7 +50,7 @@ export const n5Lesson24: Lesson = {
     {
       word: '{案|あん}{内|ない}します',
       partOfSpeech: 'verb',
-      meaning: { en: 'to show around, to guide', vi: 'hướng dẫn, dẫn đi tham quan' }
+      meaning: { en: 'to show around, to guide', vi: 'dẫn đi tham quan, dẫn đường' }
     },
     {
       word: '{説|せつ}{明|めい}します',
@@ -70,22 +70,22 @@ export const n5Lesson24: Lesson = {
     {
       word: 'おじいさん',
       partOfSpeech: 'noun',
-      meaning: { en: 'grandfather; old man (polite)', vi: 'ông (lịch sự)' }
+      meaning: { en: 'grandfather; old man (polite)', vi: 'ông (của người khác), cụ ông' }
     },
     {
       word: 'おじいちゃん',
       partOfSpeech: 'noun',
-      meaning: { en: 'grandpa (informal)', vi: 'ông (thân mật)' }
+      meaning: { en: 'grandpa (informal)', vi: 'ông (cách gọi thân mật)' }
     },
     {
       word: 'おばあさん',
       partOfSpeech: 'noun',
-      meaning: { en: 'grandmother; old woman (polite)', vi: 'bà (lịch sự)' }
+      meaning: { en: 'grandmother; old woman (polite)', vi: 'bà (của người khác), cụ bà' }
     },
     {
       word: 'おばあちゃん',
       partOfSpeech: 'noun',
-      meaning: { en: 'grandma (informal)', vi: 'bà (thân mật)' }
+      meaning: { en: 'grandma (informal)', vi: 'bà (cách gọi thân mật)' }
     },
     {
       word: '{準|じゅん}{備|び}',
@@ -115,7 +115,7 @@ export const n5Lesson24: Lesson = {
     {
       word: 'ホームステイ',
       partOfSpeech: 'noun',
-      meaning: { en: 'homestay', vi: 'homestay, ở nhà dân bản xứ' }
+      meaning: { en: 'homestay', vi: 'homestay - ở cùng nhà với người bản xứ' }
     },
     {
       word: '{全|ぜん}{部|ぶ}',
@@ -126,7 +126,7 @@ export const n5Lesson24: Lesson = {
     {
       word: '{自|じ}{分|ぶん}で',
       partOfSpeech: 'adverb',
-      meaning: { en: "by oneself, on one's own", vi: 'tự mình, tự làm' }
+      meaning: { en: "by oneself, on one's own", vi: 'tự mình (làm, không nhờ ai)' }
     },
     {
       word: 'ほかに',
@@ -136,7 +136,7 @@ export const n5Lesson24: Lesson = {
     {
       word: 'ワゴン{車|しゃ}',
       partOfSpeech: 'noun',
-      meaning: { en: 'station wagon, estate car', vi: 'xe wagon' }
+      meaning: { en: 'station wagon, estate car', vi: 'xe wagon (ô tô gia đình chở được nhiều đồ)' }
     },
     {
       word: '{弁|べん}{当|とう}',
@@ -158,28 +158,38 @@ export const n5Lesson24: Lesson = {
           speakerId: 'mother',
           ja: '{日|にち}{曜|よう}{日|び} おじいちゃんと おばあちゃんの うちへ {行|い}きましょう。',
           meaning: {
-            en: "Let us go to grandpa and grandma's house on Sunday.",
-            vi: 'Chủ nhật chúng ta đi nhà ông bà nhé.'
+            en: "Let's go to Grandpa and Grandma's house on Sunday.",
+            vi: 'Chủ nhật mẹ con mình đến nhà ông bà nhé.'
           }
         },
         {
           speakerId: 'child',
-          ja: 'おばあちゃんが お{菓|か}{子|し}を くれますか。',
-          meaning: { en: 'Will grandma give us sweets?', vi: 'Bà có cho bánh kẹo không?' }
+          ja: 'おばあちゃんは お{菓|か}{子|し}を くれますか。',
+          meaning: { en: 'Will Grandma give me sweets?', vi: 'Bà có cho con bánh kẹo không ạ?' }
         },
         {
           speakerId: 'mother',
-          ja: 'ええ。おじいちゃんが コーヒーを {入|い}れて くれますよ。',
+          ja: 'ええ。おばあちゃんは いつも おいしい お{菓|か}{子|し}を {作|つく}って くれますね。',
           meaning: {
-            en: 'Yes. Grandpa will make coffee for us.',
-            vi: 'Ừ. Ông sẽ pha cà phê cho chúng ta.'
+            en: "Yes. Grandma always makes us delicious sweets, doesn't she?",
+            vi: 'Có chứ. Lần nào bà cũng làm bánh kẹo ngon cho mẹ con mình mà.'
           }
+        },
+        {
+          speakerId: 'child',
+          ja: 'おじいちゃんは？',
+          meaning: { en: 'And Grandpa?', vi: 'Còn ông ạ?' }
+        },
+        {
+          speakerId: 'mother',
+          ja: 'おじいちゃんは {公|こう}{園|えん}へ {連|つ}れて {行|い}って くれますよ。',
+          meaning: { en: 'Grandpa will take you to the park.', vi: 'Ông sẽ dẫn con ra công viên.' }
         }
       ]
     },
     {
       id: 'conv-lesson24-help',
-      title: { en: 'Helping a friend', vi: 'Giúp bạn' },
+      title: { en: 'Getting ready to move', vi: 'Chuẩn bị chuyển nhà' },
       speakers: [
         { id: 'miller', name: 'ミラー', gender: 'male' },
         { id: 'sato', name: '佐藤', gender: 'female' }
@@ -187,26 +197,34 @@ export const n5Lesson24: Lesson = {
       lines: [
         {
           speakerId: 'miller',
-          ja: '{引|ひ}っ{越|こ}しの {準|じゅん}{備|び}、{手|て}{伝|つだ}いましょうか。',
+          ja: '{佐|さ}{藤|とう}さん、{引|ひ}っ{越|こ}しの {準|じゅん}{備|び}は もう {終|お}わりましたか。',
           meaning: {
-            en: 'Shall I help you prepare for the move?',
-            vi: 'Tôi giúp chuẩn bị chuyển nhà nhé?'
+            en: 'Ms. Sato, have you finished getting ready to move?',
+            vi: 'Chị Sato, chị chuẩn bị chuyển nhà xong chưa?'
           }
         },
         {
           speakerId: 'sato',
-          ja: 'ありがとう。ワゴン{車|しゃ}を {貸|か}して もらえませんか。',
+          ja: 'いいえ、まだです。{全|ぜん}{部|ぶ}は {自|じ}{分|ぶん}で できませんから、キムさんに {手|て}{伝|つだ}って もらいます。',
           meaning: {
-            en: 'Thank you. Could I borrow your station wagon?',
-            vi: 'Cảm ơn. Tôi mượn xe wagon được không?'
+            en: "No, not yet. I can't do it all by myself, so Kim is going to help me.",
+            vi: 'Chưa ạ. Tôi không tự làm hết được nên sẽ nhờ chị Kim giúp.'
           }
         },
         {
           speakerId: 'miller',
-          ja: 'いいですよ。{私|わたし}が {駅|えき}まで {送|おく}ります。',
+          ja: '{私|わたし}も {手|て}{伝|つだ}いましょうか。ワゴン{車|しゃ}が ありますよ。',
           meaning: {
-            en: 'Sure. I will see you off to the station.',
-            vi: 'Được. Tôi tiễn bạn đến ga.'
+            en: 'Shall I help too? I have a station wagon.',
+            vi: 'Tôi cũng giúp một tay nhé? Tôi có xe wagon đấy.'
+          }
+        },
+        {
+          speakerId: 'sato',
+          ja: '{本|ほん}{当|とう}ですか。ありがとう ございます。じゃ、お{願|ねが}いします。',
+          meaning: {
+            en: 'Really? Thank you. Then yes, please.',
+            vi: 'Thật ạ? Cảm ơn anh. Vậy nhờ anh nhé.'
           }
         }
       ]
@@ -237,7 +255,7 @@ export const n5Lesson24: Lesson = {
           answer: 'に',
           after: ' お{菓|か}{子|し}を くれました。',
           distractors: ['を', 'が', 'で'],
-          meaning: { en: 'Mr. Sato gave me some sweets.', vi: 'Anh Sato đã cho tôi bánh kẹo.' }
+          meaning: { en: 'Ms. Sato gave me some sweets.', vi: 'Chị Sato đã cho tôi bánh kẹo.' }
         },
         {
           before: '「すてきな セーターですね。」「ええ、{母|はは}が ',
@@ -246,7 +264,7 @@ export const n5Lesson24: Lesson = {
           distractors: ['あげました', 'もらいました', 'くれます'],
           meaning: {
             en: 'What a nice sweater. - Yes, my mother gave it to me.',
-            vi: 'Cái áo len đẹp nhỉ. - Vâng, mẹ tôi đã cho tôi.'
+            vi: 'Cái áo len đẹp nhỉ. - Vâng, mẹ tôi tặng đấy.'
           }
         }
       ],
@@ -256,21 +274,21 @@ export const n5Lesson24: Lesson = {
         vi: 'Ai đó cho tôi (N に N を くれます)'
       },
       explanation: {
-        en: 'X が {私|わたし}に N を くれます: X gives N to me. Use くれます only when the receiver is me or someone on my side (family, close friends); when I or anyone else gives to another person, use あげます. The giver takes が, the receiver takes に, and {私|わたし}に is often left out.',
-        vi: 'X が {私|わたし}に N を くれます: X cho tôi N. Chỉ dùng くれます khi người nhận là tôi hoặc người phía tôi (gia đình, bạn thân); khi tôi hay ai khác cho người khác thì dùng あげます. Người cho đi với が, người nhận đi với に, và {私|わたし}に thường được lược đi.'
+        en: 'X が {私|わたし}に N を くれます: X gives N to me. English has one verb "give"; Japanese chooses by the receiver:\n- くれます: the receiver is me or my family.\n- あげます: I give to someone else, or others give to each other.\nThe giver takes が, the receiver takes に. When the giver is the topic you are already talking about, use は (おばあちゃんは お{菓|か}{子|し}を くれます). {私|わたし}に is often left out.\nThe same event can be told from the receiver with もらいます: {私|わたし}は {母|はは}に {時|と}{計|けい}を もらいました.',
+        vi: 'X が {私|わたし}に N を くれます: X cho tôi N. Tiếng Việt chỉ có một chữ "cho", tiếng Nhật chia theo người nhận:\n- くれます: người nhận là tôi hoặc người nhà tôi.\n- あげます: tôi cho người khác, hay người khác cho nhau.\nNgười cho đi với が, người nhận đi với に. Khi người cho là chủ đề đang nói tới thì dùng は (おばあちゃんは お{菓|か}{子|し}を くれます). {私|わたし}に thường được lược đi.\nCùng một việc có thể nói từ phía người nhận bằng もらいます: {私|わたし}は {母|はは}に {時|と}{計|けい}を もらいました.'
       },
 
       examples: [
         {
-          ja: 'おじいちゃんが {私|わたし}に {意|い}{味|み}を {説|せつ}{明|めい}して くれました。',
+          ja: '{母|はは}が {私|わたし}に {時|と}{計|けい}を くれました。',
           meaning: {
-            en: 'Grandpa explained the meaning to me.',
-            vi: 'Ông giải thích nghĩa cho tôi.'
+            en: 'My mother gave me a watch.',
+            vi: 'Mẹ đã tặng tôi chiếc đồng hồ.'
           }
         },
         {
           ja: '{友|とも}{達|だち}が {弁|べん}{当|とう}を くれました。',
-          meaning: { en: 'A friend gave me a boxed lunch.', vi: 'Bạn tôi cho tôi cơm hộp.' }
+          meaning: { en: 'A friend gave me a boxed lunch.', vi: 'Bạn tôi đã cho tôi cơm hộp.' }
         }
       ]
     },
@@ -317,25 +335,25 @@ export const n5Lesson24: Lesson = {
       highlights: ['て', 'あげます'],
       title: {
         en: 'Doing a favor for someone (V-て あげます)',
-        vi: 'Làm ơn cho ai (V-て あげます)'
+        vi: 'Làm giúp ai (V-て あげます)'
       },
       explanation: {
-        en: 'A は B に V-て あげます: A does V for B, as a favor. The doer is the topic, the person helped takes に. Said straight to a superior it can sound like boasting, so offer with 〜ましょうか instead.',
-        vi: 'A は B に V-て あげます: A làm V giúp B. Người làm là chủ đề, người được giúp đi với に. Nói thẳng với người trên dễ nghe như kể công, nên khi đó hãy dùng 〜ましょうか.'
+        en: 'A は B に (or を) V-て あげます: A does V for B, as a favor. The doer is the topic. The particle for the person helped stays the same as without あげます:\n- {妹|いもうと}に {本|ほん}を {読|よ}みます → {妹|いもうと}に {本|ほん}を {読|よ}んで あげます.\n- {友|とも}{達|だち}を {駅|えき}まで {送|おく}ります → {友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます.\nSaid straight to a superior it can sound like boasting, so offer with 〜ましょうか instead.',
+        vi: 'A は B に (hoặc を) V-て あげます: A làm V giúp B. Người làm là chủ đề. Trợ từ của người được giúp giữ như câu không có あげます:\n- {妹|いもうと}に {本|ほん}を {読|よ}みます → {妹|いもうと}に {本|ほん}を {読|よ}んで あげます.\n- {友|とも}{達|だち}を {駅|えき}まで {送|おく}ります → {友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます.\nNói thẳng với người trên dễ nghe như kể công. Khi đó hãy dùng 〜ましょうか.'
       },
       examples: [
         {
           ja: '{私|わたし}は {友|とも}{達|だち}に {町|まち}を {案|あん}{内|ない}して あげました。',
           meaning: {
             en: 'I showed my friend around town.',
-            vi: 'Tôi hướng dẫn bạn tôi tham quan thị trấn.'
+            vi: 'Tôi đã dẫn bạn tôi đi tham quan thành phố.'
           }
         },
         {
           ja: '{母|はは}の {誕|たん}{生|じょう}{日|び}に ケーキを {作|つく}って あげました。',
           meaning: {
             en: 'I made a cake for my mother on her birthday.',
-            vi: 'Tôi làm bánh tặng mẹ vào ngày sinh nhật.'
+            vi: 'Vào sinh nhật mẹ, tôi đã làm bánh cho mẹ.'
           }
         }
       ]
@@ -359,19 +377,20 @@ export const n5Lesson24: Lesson = {
           after: '。',
           distractors: ['くれました', 'あげました', 'もらいます'],
           meaning: {
-            en: 'Mr. Sato introduced a new person to me.',
-            vi: 'Tôi được anh Sato giới thiệu người mới.'
+            en: 'Ms. Sato introduced a new person to me.',
+            vi: 'Tôi được chị Sato giới thiệu người mới.'
           }
         },
         {
           before: '{佐|さ}{藤|とう}さん',
           answer: 'に',
-          after: ' {紹|しょう}{介|かい}して もらいました。',
+          after: ' {道|みち}を {教|おし}えて もらいました。',
           distractors: ['が', 'を', 'で'],
-          meaning: { en: 'Mr. Sato introduced me.', vi: 'Tôi được anh Sato giới thiệu.' }
+          meaning: { en: 'Ms. Sato told me the way.', vi: 'Tôi được chị Sato chỉ đường.' }
         },
         {
-          before: '{全|ぜん}{部|ぶ} {自|じ}{分|ぶん}で できませんから、{友|とも}{達|だち}に ',
+          before:
+            '{全|ぜん}{部|ぶ}は {自|じ}{分|ぶん}で できませんでしたから、{友|とも}{達|だち}に ',
           answer: '{手|て}{伝|つだ}って',
           after: ' もらいました。',
           distractors: ['{手|て}{伝|つだ}いて', '{手|て}{伝|つだ}った', '{手|て}{伝|つだ}う'],
@@ -382,24 +401,27 @@ export const n5Lesson24: Lesson = {
         }
       ],
       highlights: ['て', 'もらいます'],
-      title: { en: 'Receiving a favor (V-て もらいます)', vi: 'Nhận ơn (V-て もらいます)' },
+      title: {
+        en: 'Receiving a favor (V-て もらいます)',
+        vi: 'Được ai làm giúp (V-て もらいます)'
+      },
       explanation: {
-        en: 'A は B に V-て もらいます: A has V done for them by B. B is the one who actually does V. The receiver of the favor is the topic, the person who does the action takes に.',
-        vi: 'A は B に V-て もらいます: A được B làm V cho. Người thật sự làm V là B. Người nhận ơn là chủ đề, người làm hành động đi với に.'
+        en: 'A は B に V-て もらいます: B does V for A, or A has B do V. The one who really does V is B, marked with に. A, who gets the help, is the topic.',
+        vi: 'A は B に V-て もらいます: A được B làm V giúp, hoặc A nhờ B làm V. Người thật sự làm V là B, đi với に. A là người được giúp, làm chủ đề.'
       },
       examples: [
         {
           ja: '{私|わたし}は {佐|さ}{藤|とう}さんに {新|あたら}しい {人|ひと}を {紹|しょう}{介|かい}して もらいました。',
           meaning: {
-            en: 'Mr. Sato introduced a new person to me.',
-            vi: 'Anh Sato giới thiệu người mới cho tôi.'
+            en: 'Ms. Sato introduced a new person to me.',
+            vi: 'Tôi được chị Sato giới thiệu người mới.'
           }
         },
         {
-          ja: '{全|ぜん}{部|ぶ} {自|じ}{分|ぶん}で できません。{手|て}{伝|つだ}って もらいました。',
+          ja: '{全|ぜん}{部|ぶ}は {自|じ}{分|ぶん}で できませんでしたから、{友|とも}{達|だち}に {手|て}{伝|つだ}って もらいました。',
           meaning: {
-            en: 'I could not do everything alone. I got help.',
-            vi: 'Tôi không làm hết một mình. Tôi được giúp.'
+            en: 'I could not do it all by myself, so I had friends help me.',
+            vi: 'Tôi không tự làm hết được nên đã nhờ bạn bè giúp.'
           }
         }
       ]
@@ -415,10 +437,10 @@ export const n5Lesson24: Lesson = {
           }
         },
         {
-          ja: '{兄|あに}が {私|わたし}を {動|どう}{物|ぶつ}{園|えん}へ {連|つ}れて {行|い}って くれました。',
+          ja: '{兄|あに}が {私|わたし}を プールへ {連|つ}れて {行|い}って くれました。',
           meaning: {
-            en: 'My older brother took me to the zoo.',
-            vi: 'Anh trai đã dẫn tôi đi sở thú.'
+            en: 'My older brother took me to the pool.',
+            vi: 'Anh trai đã dẫn tôi đi bể bơi.'
           }
         },
         {
@@ -441,7 +463,7 @@ export const n5Lesson24: Lesson = {
           distractors: ['に', 'を', 'で'],
           meaning: {
             en: 'Mr. Miller kindly took my child there.',
-            vi: 'Anh Miller đã dẫn con tôi đi giúp.'
+            vi: 'Anh Miller đã giúp tôi dẫn con tôi đi.'
           }
         },
         {
@@ -462,20 +484,20 @@ export const n5Lesson24: Lesson = {
         vi: 'Ai đó giúp tôi (V-て くれます)'
       },
       explanation: {
-        en: "B が {私|わたし}に V-て くれます: B does V for me. It is the same event as V-て もらいます, told from the helper's side. For example: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (my brother lent me a book). The helper takes が, and the receiver is always me or someone on my side, so {私|わたし}に is often left out. The particle for the receiver stays the same as without くれます: {私|わたし}に {見|み}せて くれます, {私|わたし}を {連|つ}れて {行|い}って くれます, {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます.",
-        vi: 'B が {私|わたし}に V-て くれます: B làm V cho tôi. Cùng một việc với V-て もらいます nhưng kể từ phía người giúp. Ví dụ: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (anh trai cho tôi mượn sách). Người giúp đi với が, người nhận luôn là tôi hoặc người phía tôi, nên {私|わたし}に thường được lược đi. Trợ từ chỉ người được giúp giữ như câu không có くれます: {私|わたし}に {見|み}せて くれます, {私|わたし}を {連|つ}れて {行|い}って くれます, {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます.'
+        en: "B が {私|わたし}に V-て くれます: B does V for me. It is the same event as V-て もらいます, told from the helper's side. For example: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (my brother lent me a book). The helper takes が (or は when we are already talking about them), and the receiver is always me or someone on my side, so {私|わたし}に is often left out. The particle for the receiver stays the same as without くれます: {私|わたし}に {見|み}せて くれます, {私|わたし}を {連|つ}れて {行|い}って くれます, {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます.",
+        vi: 'B が {私|わたし}に V-て くれます: B làm V cho tôi. Cùng một việc với V-て もらいます nhưng kể từ phía người giúp. Ví dụ: {兄|あに}が {私|わたし}に {本|ほん}を {貸|か}して くれました = {私|わたし}は {兄|あに}に {本|ほん}を {貸|か}して もらいました (anh trai cho tôi mượn sách). Người giúp đi với が (hoặc は khi đang nói về người đó), người nhận luôn là tôi hoặc người phía tôi, nên {私|わたし}に thường được lược đi. Trợ từ chỉ người được giúp giữ như câu không có くれます: {私|わたし}に {見|み}せて くれます, {私|わたし}を {連|つ}れて {行|い}って くれます, {私|わたし}の {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って くれます.'
       },
 
       examples: [
         {
           ja: 'おばあちゃんが お{菓|か}{子|し}を {作|つく}って くれます。',
-          meaning: { en: 'Grandma makes sweets for us.', vi: 'Bà làm bánh kẹo cho chúng ta.' }
+          meaning: { en: 'Grandma makes sweets for us.', vi: 'Bà làm bánh kẹo cho chúng tôi.' }
         },
         {
           ja: 'ミラーさんが {子|こ}{供|ども}を {連|つ}れて {行|い}って くれました。',
           meaning: {
             en: 'Mr. Miller took the children along for us.',
-            vi: 'Anh Miller dẫn bọn trẻ đi giúp chúng tôi.'
+            vi: 'Anh Miller đã giúp chúng tôi dẫn bọn trẻ đi.'
           }
         }
       ]
@@ -536,10 +558,10 @@ export const n5Lesson24: Lesson = {
           dialogueGroup: 'd-24-5-1'
         },
         {
-          ja: '……ええ、おばあちゃんが {作|つく}って くれました。',
+          ja: '……ええ、{母|はは}が {作|つく}って くれました。',
           meaning: {
-            en: '...Yes, my grandmother made it for me.',
-            vi: '...Vâng, bà tôi đan cho đấy.'
+            en: '...Yes, my mother made it for me.',
+            vi: '...Vâng, mẹ tôi làm cho tôi đấy.'
           },
 
           dialogueGroup: 'd-24-5-1'
@@ -550,88 +572,102 @@ export const n5Lesson24: Lesson = {
   reading: [
     {
       id: 'reading-lesson24-picnic',
-      title: { en: 'A picnic with friends', vi: 'Dã ngoại với bạn' },
-      titleJa: '{友|とも}{達|だち}と ピクニック',
-
+      title: { en: 'Sunday in the park', vi: 'Chủ nhật ở công viên' },
+      titleJa: '{公|こう}{園|えん}の {日|にち}{曜|よう}{日|び}',
       lines: [
         {
-          ja: '{日|にち}{曜|よう}{日|び} {友|とも}{達|だち}と {公|こう}{園|えん}へ {行|い}きました。',
+          ja: '{日|にち}{曜|よう}{日|び} {友|とも}{達|だち}と {公|こう}{園|えん}へ {行|い}きました。キムさんが {公|こう}{園|えん}を {案|あん}{内|ない}して くれました。',
           meaning: {
-            en: 'On Sunday I went to the park with friends.',
-            vi: 'Chủ nhật tôi đi đến công viên với bạn bè.'
+            en: 'On Sunday I went to the park with friends. Kim showed us around the park.',
+            vi: 'Chủ nhật tôi đi công viên với bạn bè. Chị Kim đã dẫn chúng tôi đi tham quan công viên.'
           }
         },
         {
-          ja: '{佐|さ}{藤|とう}さんが {弁|べん}{当|とう}を {作|つく}って くれました。ほかに お{菓|か}{子|し}も ありました。',
+          ja: '{佐|さ}{藤|とう}さんは {弁|べん}{当|とう}を {作|つく}って くれました。ほかに お{菓|か}{子|し}も ありました。',
           meaning: {
-            en: 'Mr. Sato made boxed lunches for us. There were sweets too.',
-            vi: 'Anh Sato làm cơm hộp cho chúng tôi. Còn có thêm bánh kẹo.'
+            en: 'Ms. Sato made boxed lunches for us. There were sweets too.',
+            vi: 'Chị Sato làm cơm hộp cho chúng tôi. Ngoài ra còn có bánh kẹo.'
           }
         },
         {
-          ja: '{私|わたし}は {全|ぜん}{部|ぶ} {食|た}べる ことが できませんでしたが、みんなが {手|て}{伝|つだ}って くれました。',
+          ja: '{私|わたし}は みんなに コーヒーを いれて あげました。',
+          meaning: { en: 'I made coffee for everyone.', vi: 'Tôi pha cà phê cho mọi người.' }
+        },
+        {
+          ja: '{弁|べん}{当|とう}が {多|おお}かったですから、{私|わたし}は {全|ぜん}{部|ぶ} {食|た}べる ことが できませんでした。{友|とも}{達|だち}に {手|て}{伝|つだ}って もらいました。',
           meaning: {
-            en: 'I could not eat it all, but everyone helped me.',
-            vi: 'Tôi không ăn hết được, nhưng mọi người đã ăn giúp.'
+            en: "There was so much food that I couldn't eat it all. My friends helped me.",
+            vi: 'Cơm nhiều quá nên tôi không ăn hết được. Tôi đã nhờ bạn bè ăn giúp.'
+          }
+        },
+        {
+          ja: '{夜|よる} ミラーさんが {車|くるま}で {駅|えき}まで {送|おく}って くれました。',
+          meaning: {
+            en: 'In the evening Mr. Miller drove me to the station.',
+            vi: 'Buổi tối anh Miller chở tôi ra ga bằng ô tô.'
           }
         }
       ],
       questions: [
         {
           id: 'q1',
-          question: { en: 'Where did they go?', vi: 'Họ đi đâu?' },
-          ja: 'どこへ {行|い}きましたか。',
-
+          question: {
+            en: 'Where did the writer go with friends on Sunday?',
+            vi: 'Chủ nhật người viết đã đi đâu với bạn bè?'
+          },
+          ja: '{日|にち}{曜|よう}{日|び} {友|とも}{達|だち}と どこへ {行|い}きましたか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: 'The park', vi: 'Công viên' },
-              ja: '{公|こう}{園|えん}'
-            },
-            {
-              id: 'b',
-              label: { en: 'The station', vi: 'Ga' },
-              ja: '{駅|えき}'
-            },
+            { id: 'a', label: { en: 'The park', vi: 'Công viên' }, ja: '{公|こう}{園|えん}' },
+            { id: 'b', label: { en: 'The station', vi: 'Nhà ga' }, ja: '{駅|えき}' },
             {
               id: 'c',
-              label: { en: 'City hall', vi: 'Ủy ban thành phố' },
+              label: { en: 'City hall', vi: 'Tòa thị chính' },
               ja: '{市|し}{役|やく}{所|しょ}'
             },
-            {
-              id: 'd',
-              label: { en: "Grandma's house", vi: 'Nhà bà' },
-              ja: 'おばあさんの {家|いえ}'
-            }
+            { id: 'd', label: { en: "Kim's house", vi: 'Nhà chị Kim' }, ja: 'キムさんの うち' }
           ],
           correctId: 'a'
         },
         {
           id: 'q2',
-          question: { en: 'What did Mr. Sato do?', vi: 'Anh Sato làm gì?' },
+          question: { en: 'What did Ms. Sato do for them?', vi: 'Chị Sato đã làm gì cho họ?' },
           ja: '{佐|さ}{藤|とう}さんは {何|なに}を して くれましたか。',
-
           choices: [
             {
               id: 'a',
-              label: { en: 'Made boxed lunches', vi: 'Làm cơm hộp' },
+              label: { en: 'She made boxed lunches', vi: 'Làm cơm hộp' },
               ja: '{弁|べん}{当|とう}を {作|つく}って くれました'
             },
             {
               id: 'b',
-              label: { en: 'Fixed a machine', vi: 'Sửa máy' },
-              ja: '{機|き}{械|かい}を {直|なお}しました'
+              label: { en: 'She showed them around the park', vi: 'Dẫn đi tham quan công viên' },
+              ja: '{公|こう}{園|えん}を {案|あん}{内|ない}して くれました'
             },
             {
               id: 'c',
-              label: { en: 'Moved house', vi: 'Chuyển nhà' },
-              ja: '{引|ひ}っ{越|こ}しを しました'
+              label: { en: 'She made coffee', vi: 'Pha cà phê' },
+              ja: 'コーヒーを いれて くれました'
             },
             {
               id: 'd',
-              label: { en: 'Explained grammar', vi: 'Giải thích ngữ pháp' },
-              ja: '{文|ぶん}{法|ぽう}を {説|せつ}{明|めい}しました'
+              label: { en: 'She took them to the station', vi: 'Đưa ra ga' },
+              ja: '{駅|えき}まで {送|おく}って くれました'
             }
+          ],
+          correctId: 'a'
+        },
+        {
+          id: 'q3',
+          question: {
+            en: 'Who took the writer to the station?',
+            vi: 'Người viết được ai đưa ra ga?'
+          },
+          ja: 'だれに {駅|えき}まで {送|おく}って もらいましたか。',
+          choices: [
+            { id: 'a', label: { en: 'Mr. Miller', vi: 'Anh Miller' }, ja: 'ミラーさん' },
+            { id: 'b', label: { en: 'Ms. Sato', vi: 'Chị Sato' }, ja: '{佐|さ}{藤|とう}さん' },
+            { id: 'c', label: { en: 'Kim', vi: 'Chị Kim' }, ja: 'キムさん' },
+            { id: 'd', label: { en: 'Grandma', vi: 'Bà' }, ja: 'おばあちゃん' }
           ],
           correctId: 'a'
         }

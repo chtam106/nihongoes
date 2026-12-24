@@ -17,7 +17,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'I think this car will not run.',
-            vi: 'Tôi nghĩ xe hơi này sẽ không chạy.'
+            vi: 'Tôi nghĩ chiếc ô tô này không chạy.'
           },
           ja: 'この {自|じ}{動|どう}{車|しゃ}は {動|うご}かないと {思|おも}います。'
         },
@@ -35,7 +35,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'I think the new design is amazing.',
-            vi: 'Tôi nghĩ thiết kế mới thật tuyệt.'
+            vi: 'Tôi nghĩ kiểu dáng mới tuyệt vời.'
           },
           ja: '{新|あたら}しい デザインは すごいと {思|おも}います。'
         },
@@ -44,11 +44,11 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
           ja: 'それは {本|ほん}{当|とう}だと {思|おも}います。'
         },
         {
-          prompt: { en: 'I think time is not enough.', vi: 'Tôi nghĩ thời gian không đủ.' },
+          prompt: { en: 'I think time is not enough.', vi: 'Tôi nghĩ không đủ thời gian.' },
           ja: '{時|じ}{間|かん}が {足|た}りないと {思|おも}います。'
         },
         {
-          prompt: { en: 'I think prices are high these days.', vi: 'Tôi nghĩ gần đây giá cả cao.' },
+          prompt: { en: 'I think prices are high these days.', vi: 'Tôi nghĩ dạo này giá cả cao.' },
           ja: '{最|さい}{近|きん} {物|ぶっ}{価|か}が {高|たか}いと {思|おも}います。'
         },
         {
@@ -61,7 +61,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
       ]
     },
     {
-      pattern: '「{引|いん}{用|よう}」／Plain form ＋ と{言|い}います',
+      pattern: '「～」／Plain form ＋ と{言|い}います',
 
       items: [
         {
@@ -73,24 +73,24 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Mr. Tanaka said he would be a little late.',
-            vi: 'Anh Tanaka nói sẽ đến muộn một chút.'
+            en: 'Mr. Tanaka said he will quit the company.',
+            vi: 'Anh Tanaka nói sẽ nghỉ việc ở công ty.'
           },
-          ja: '{田|た}{中|なか}さんは {少|すこ}し {遅|おく}れると {言|い}いました。'
+          ja: '{田|た}{中|なか}さんは {会|かい}{社|しゃ}を {辞|や}めると {言|い}いました。'
         },
         {
           prompt: {
-            en: 'Alex said, "Be careful."',
-            vi: 'Alex nói: "Hãy chú ý."'
+            en: 'Alex said, "Please be careful."',
+            vi: 'Alex nói: "Hãy cẩn thận."'
           },
-          ja: 'アレックスさんは 「{気|き}を つけて」 と {言|い}いました。'
+          ja: 'アレックスさんは 「{気|き}を つけて ください」と {言|い}いました。'
         },
         {
           prompt: {
-            en: 'Everyone says that child is a genius.',
-            vi: 'Mọi người đều nói đứa trẻ đó là thiên tài.'
+            en: 'The teacher said that person is a genius.',
+            vi: 'Thầy giáo nói người kia là thiên tài.'
           },
-          ja: 'みんな あの {子|こ}は {天|てん}{才|さい}だと {言|い}っています。'
+          ja: '{先|せん}{生|せい}は あの {人|ひと}は {天|てん}{才|さい}だと {言|い}いました。'
         },
         {
           prompt: {
@@ -107,37 +107,37 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'You will watch the game on Saturday, right?',
-            vi: 'Thứ bảy bạn xem trận đấu phải không?'
+            vi: 'Thứ bảy bạn xem trận đấu đúng không?'
           },
-          ja: '{土|ど}{曜|よう}{日|び} {試|し}{合|あい}を {見|み}るでしょう。'
+          ja: '{土|ど}{曜|よう}{日|び} {試|し}{合|あい}を {見|み}るでしょう？'
         },
         {
           prompt: {
             en: 'You like manga, right?',
-            vi: 'Bạn thích truyện tranh phải không?'
+            vi: 'Bạn thích truyện tranh đúng không?'
           },
-          ja: 'マンガが {好|す}きでしょう。'
+          ja: 'マンガが {好|す}きでしょう？'
         },
         {
           prompt: {
             en: 'Rush hour is hard, right?',
-            vi: 'Giờ cao điểm vất vả phải không?'
+            vi: 'Giờ cao điểm vất vả đúng không?'
           },
-          ja: 'ラッシュは {大|たい}{変|へん}でしょう。'
+          ja: 'ラッシュは {大|たい}{変|へん}でしょう？'
         },
         {
           prompt: {
-            en: 'It will probably rain tomorrow, right?',
-            vi: 'Mai chắc mưa phải không?'
+            en: 'It will probably snow tomorrow.',
+            vi: 'Ngày mai có lẽ tuyết sẽ rơi.'
           },
-          ja: '{明|あ}{日|した}は たぶん {雨|あめ}でしょう。'
+          ja: '{明|あ}{日|した}は たぶん {雪|ゆき}でしょう。'
         },
         {
           prompt: {
-            en: 'He will surely come, right?',
-            vi: 'Anh ấy chắc chắn sẽ đến phải không?'
+            en: 'He will surely come.',
+            vi: 'Chắc chắn anh ấy sẽ đến.'
           },
-          ja: 'きっと {来|く}るでしょう。'
+          ja: '{彼|かれ}は きっと {来|く}るでしょう。'
         },
         {
           prompt: { en: 'This dish is good, is it not?', vi: 'Món này ngon đúng không?' },
@@ -157,24 +157,24 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'There is a match at the stadium.',
-            vi: 'Ở sân vận động có trận đấu.'
+            en: 'There is a match at the university.',
+            vi: 'Ở trường đại học có trận đấu.'
           },
-          ja: 'スタジアムで {試|し}{合|あい}が あります。'
+          ja: '{大|だい}{学|がく}で {試|し}{合|あい}が あります。'
         },
         {
           prompt: {
-            en: 'There is a speech contest at school tomorrow.',
-            vi: 'Ngày mai ở trường có cuộc thi hùng biện.'
+            en: 'There is an exam at school tomorrow.',
+            vi: 'Ngày mai ở trường có bài thi.'
           },
-          ja: 'あした {学|がっ}{校|こう}で スピーチ{大|たい}{会|かい}が あります。'
+          ja: 'あした {学|がっ}{校|こう}で {試|し}{験|けん}が あります。'
         },
         {
           prompt: {
-            en: 'There is a graduation ceremony in the gym next week.',
-            vi: 'Tuần sau có lễ tốt nghiệp ở nhà thi đấu.'
+            en: 'There is a concert at the museum next week.',
+            vi: 'Tuần sau có buổi hòa nhạc ở bảo tàng mỹ thuật.'
           },
-          ja: '{来|らい}{週|しゅう} {体|たい}{育|いく}{館|かん}で {卒|そつ}{業|ぎょう}{式|しき}が あります。'
+          ja: '{来|らい}{週|しゅう} {美|び}{術|じゅつ}{館|かん}で コンサートが あります。'
         },
         {
           prompt: {
@@ -189,7 +189,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
   phrases: [
     {
       prompt: { en: 'There is no other choice.', vi: 'Không còn cách nào khác.' },
-      ja: '{仕|しか}{方|た}がありません。'
+      ja: '{仕|し}{方|かた}がありません。'
     },
     {
       prompt: { en: 'Long time no see.', vi: 'Lâu rồi không gặp nhỉ.' },
@@ -198,12 +198,12 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
     {
       prompt: {
         en: 'How about drinking tea or something?',
-        vi: 'Uống trà hay gì đó không?'
+        vi: 'Mình uống trà hay gì đó nhé?'
       },
       ja: 'お{茶|ちゃ}でも {飲|の}みませんか。'
     },
     {
-      prompt: { en: 'I have to watch it.', vi: 'Phải xem thôi.' },
+      prompt: { en: 'I have to watch it.', vi: 'Tôi phải xem mới được.' },
       ja: '{見|み}ないと。'
     },
     {
