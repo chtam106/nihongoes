@@ -27,13 +27,13 @@ export const READING_VOICE = 21;
  * The Google Cloud Text-to-Speech voice of course vocab, useful phrases and the grammar
  * flashcards of GOOGLE_GRAMMAR_LEVELS (per the user's choice), made by `pnpm google:audio`. A word with no Google clip yet falls back to READING_VOICE.
  */
-export const WORD_VOICE = 'ja-JP-Neural2-D';
-
-/** Who reads a clip: a VOICEVOX speaker id, or the Google voice of words. */
-export type SpeechVoice = number | typeof WORD_VOICE;
+export const WORD_VOICE = 'ja-JP-Neural2-C';
 
 /** The voice of kanji and their example words. */
-export const KANJI_VOICE: SpeechVoice = WORD_VOICE;
+export const KANJI_VOICE = WORD_VOICE;
+
+/** Who reads a clip: a VOICEVOX speaker id, or a Google voice. */
+export type SpeechVoice = number | typeof WORD_VOICE;
 
 /** The levels whose grammar flashcards are read in WORD_VOICE. */
 export const GOOGLE_GRAMMAR_LEVELS: readonly CourseLevel[] = ['n5', 'n4'];

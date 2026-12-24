@@ -1,5 +1,5 @@
 /**
- * Makes the clips of course vocab, useful phrases and kanji with Google Cloud Text-to-Speech (WORD_VOICE). The
+ * Makes the clips of course vocab, useful phrases and kanji with Google Cloud Text-to-Speech (WORD_VOICE, KANJI_VOICE). The
  * reading comes from the furigana and is sent as yomigana, so Google cannot misread a kanji.
  *
  * Needs `GOOGLE_TTS_API_KEY` in `.env.local`. Run with:
@@ -14,16 +14,21 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { voicevoxAudioPath, WORD_VOICE } from '@/constants/voicevox';
+import { voicevoxAudioPath } from '@/constants/voicevox';
 import { yomiganaSsml } from '@/utils/yomigana';
 import { encodeM4a, ENCODE_VERSION } from './encode-audio';
 import { GOOGLE_SAMPLE_VOICES, googleSpeech, googleUsageLine } from './google-tts';
-import { collectSiteWords, hasKanaReading } from './site-words';
+import { collectSiteWords, hasKanaReading, siteWordsVoice } from './site-words';
 
 const rootDir = join(dirname(fileURLToPath(import.meta.url)), '..');
 const outDir = join(rootDir, 'voicevox-out');
 const cachePath = join(outDir, 'cache.json');
 const usagePath = join(outDir, 'google-tts-usage.json');
+
+/** Requests to Google at the same time. */
+const CONCURRENCY = 4;
+/** The cache is large, so it is saved this often and at the end, not after every clip. */
+const CACHE_SAVE_MS = 5000;
 
 const hasFlag = (name: string) => process.argv.includes(`--${name}`);
 
@@ -104,8 +109,10 @@ async function main() {
   }
 
   const limit = Number(argValue('limit', '0'));
+  const level = argValue('level', 'n5');
+  const voice = siteWordsVoice(level);
   const all = collectSiteWords(
-    argValue('level', 'n5'),
+    level,
     Number(argValue('from', '1')),
     Number(argValue('to', String(Number.MAX_SAFE_INTEGER)))
   );
@@ -115,14 +122,20 @@ async function main() {
   const uploaded = readJson<string>(join(outDir, 'uploaded.json'));
   /** Files made or kept in this run: two words with the same kana share one. */
   const done = new Set<string>();
+  let savedAt = Date.now();
   let made = 0;
   let characters = 0;
 
-  for (const word of words.filter(hasKanaReading)) {
-    const path = voicevoxAudioPath(word.siteText, WORD_VOICE);
+  const saveCache = () => {
+    writeFileSync(cachePath, `${JSON.stringify(cache, null, 2)}\n`);
+    savedAt = Date.now();
+  };
+
+  const makeClip = async (word: (typeof words)[number]) => {
+    const path = voicevoxAudioPath(word.siteText, voice);
 
     if (done.has(path)) {
-      continue;
+      return;
     }
 
     done.add(path);
@@ -132,7 +145,7 @@ async function main() {
     const cacheKey = `audio/${path}|${word.reading}|1|e${ENCODE_VERSION}`;
 
     if (cache[cacheKey] && (existsSync(outPath) || path in uploaded)) {
-      continue;
+      return;
     }
 
     made++;
@@ -140,13 +153,33 @@ async function main() {
     console.log(`${word.id}\t${word.text}\t${word.reading}`);
 
     if (hasFlag('dry-run')) {
-      continue;
+      return;
     }
 
     mkdirSync(dirname(outPath), { recursive: true });
-    encodeM4a(await googleSpeech(word.ssml, WORD_VOICE, usagePath), outPath);
+    encodeM4a(await googleSpeech(word.ssml, voice, usagePath), outPath);
     cache[cacheKey] = { spoken: word.text };
-    writeFileSync(cachePath, `${JSON.stringify(cache, null, 2)}\n`);
+
+    if (Date.now() - savedAt > CACHE_SAVE_MS) {
+      saveCache();
+    }
+  };
+
+  // The workers share one queue, so each word is taken once and in order.
+  const queue = words.filter(hasKanaReading).values();
+
+  try {
+    await Promise.all(
+      Array.from({ length: CONCURRENCY }, async () => {
+        for (const word of queue) {
+          await makeClip(word);
+        }
+      })
+    );
+  } finally {
+    if (!hasFlag('dry-run')) {
+      saveCache();
+    }
   }
 
   console.log(

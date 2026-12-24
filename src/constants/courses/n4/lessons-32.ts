@@ -581,7 +581,7 @@ export const n4Lesson32: Lesson = {
       pattern: 'Quantifier + で',
       flashcardSentences: [
         {
-          ja: 'この {仕|し}{事|ごと}は 1{時|じ}{間|かん}で {終|お}わります。',
+          ja: 'この {仕|し}{事|ごと}は {1|いち}{時|じ}{間|かん}で {終|お}わります。',
           meaning: { vi: 'Công việc này một tiếng là xong.' }
         }
       ],

@@ -419,7 +419,7 @@ export const n4Lesson35: Lesson = {
           meaning: { vi: 'Tôi nên đến lúc mấy giờ? (xin chỉ dẫn, hơi trang trọng hơn)' }
         },
         {
-          ja: '10{時|じ}に {来|く}れば いいですよ。',
+          ja: '{10|じゅう}{時|じ}に {来|く}れば いいですよ。',
           meaning: { vi: 'Bạn đến lúc 10 giờ là được. (trả lời câu "Tôi nên đến lúc mấy giờ?")' }
         }
       ],

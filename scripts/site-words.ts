@@ -1,6 +1,6 @@
-/** What the site reads in WORD_VOICE: course vocab, useful phrases, kanji, grammar flashcards. */
+/** What the site reads in a Google voice: course vocab, useful phrases, kanji, grammar flashcards. */
 import { getCourse, isCourseLevel } from '@/constants/courses';
-import { GOOGLE_GRAMMAR_LEVELS } from '@/constants/voicevox';
+import { GOOGLE_GRAMMAR_LEVELS, KANJI_VOICE, WORD_VOICE } from '@/constants/voicevox';
 import { kanjiTracks } from '@/constants/kanji/tracks';
 import { engineWord, isKanaText, sentenceReading, wordReading } from '@/utils/spoken-reading';
 import { parseRubyText, vocabKana } from '@/utils/ruby-text';
@@ -39,6 +39,10 @@ const kanjiWord = (id: string, text: string, reading: string): SiteWord => ({
   siteText: reading,
   ssml: yomiganaSsml(text, wordYomigana(reading))
 });
+
+/** The Google voice of a level's words. */
+export const siteWordsVoice = (level: string): typeof WORD_VOICE =>
+  level.startsWith('kanji:') ? KANJI_VOICE : WORD_VOICE;
 
 /** `level`: n5, n4 or a kanji track (`kanji:grade-1`). */
 export function collectSiteWords(

@@ -14,6 +14,11 @@ const ENDPOINT = 'https://texttospeech.googleapis.com/v1/text:synthesize';
  * (https://cloud.google.com/text-to-speech/pricing).
  */
 const MONTHLY_LIMIT = 900_000;
+/** Months the user allowed to go further: past 1 million the rest is billed. */
+const RAISED_LIMITS: Readonly<Record<string, number>> = {
+  // The whole set again in voice C.
+  '2026-12': 1_200_000
+};
 
 /** Characters sent, by month and voice family (Google counts each family on its own). */
 type GoogleUsage = Record<string, Record<string, number>>;
@@ -46,6 +51,8 @@ function billingMonth(): string {
   return `${part('year')}-${part('month')}`;
 }
 
+const monthLimit = () => RAISED_LIMITS[billingMonth()] ?? MONTHLY_LIMIT;
+
 const readUsage = (path: string): GoogleUsage =>
   existsSync(path) ? (JSON.parse(readFileSync(path, 'utf8')) as GoogleUsage) : {};
 
@@ -54,7 +61,7 @@ const monthTotal = (usage: GoogleUsage) =>
 
 /** This month's characters against the limit; it cannot see requests made elsewhere. */
 export function googleUsageLine(usagePath: string): string {
-  return `Google TTS in ${billingMonth()}: ${monthTotal(readUsage(usagePath)).toLocaleString('en-US')} / ${MONTHLY_LIMIT.toLocaleString('en-US')} characters`;
+  return `Google TTS in ${billingMonth()}: ${monthTotal(readUsage(usagePath)).toLocaleString('en-US')} / ${monthLimit().toLocaleString('en-US')} characters`;
 }
 
 function countCharacters(usagePath: string, voice: string, characters: number) {
@@ -62,9 +69,9 @@ function countCharacters(usagePath: string, voice: string, characters: number) {
   const month = billingMonth();
   const family = familyOf(voice);
 
-  if (monthTotal(usage) + characters > MONTHLY_LIMIT) {
+  if (monthTotal(usage) + characters > monthLimit()) {
     throw new Error(
-      `Stopped: the next clip would pass the limit of ${MONTHLY_LIMIT.toLocaleString('en-US')} characters in ${month}.`
+      `Stopped: the next clip would pass the limit of ${monthLimit().toLocaleString('en-US')} characters in ${month}.`
     );
   }
 
@@ -96,15 +103,22 @@ export async function googleSpeech(
         voice: { languageCode: 'ja-JP', name: voice },
         audioConfig: { audioEncoding: 'LINEAR16' }
       })
+    }).catch((error: unknown) => {
+      // The network dropped: try again like a busy server.
+      if (attempt === 4) {
+        throw error;
+      }
+
+      return null;
     });
 
-    if (response.ok) {
+    if (response?.ok) {
       const { audioContent } = (await response.json()) as { audioContent: string };
 
       return new Uint8Array(Buffer.from(audioContent, 'base64')).buffer;
     }
 
-    if (attempt === 4 || (response.status !== 429 && response.status < 500)) {
+    if (response && (attempt === 4 || (response.status !== 429 && response.status < 500))) {
       throw new Error(`Google TTS: ${response.status} ${await response.text()}`);
     }
 
