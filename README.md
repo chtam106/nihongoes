@@ -32,7 +32,7 @@ Vietnamese content, interactive exercises, recorded kana audio, VOICEVOX voices 
 - Flashcard collections: add cards to a review list, then review them by spaced repetition on the daily review pages (`/review`)
 - N5 getting-started and reference pages (verb tables and appendix)
 - Show/hide translation and phonetics on example sentences
-- Alphabet audio is recorded. Lesson Japanese (vocabulary, grammar examples, dialogues, reference tables) plays pre-made VOICEVOX clips, one fixed voice for reading and one per dialogue speaker; course vocabulary, useful phrases and grammar flashcards play pre-made Google Cloud Text-to-Speech clips; text without a clip uses the Web Speech API. Voices are credited on `/credits`
+- Alphabet audio is recorded. Lesson Japanese (vocabulary, grammar examples, dialogues, reference tables) plays pre-made VOICEVOX clips, one fixed voice for reading and one per dialogue speaker; course vocabulary, useful phrases, kanji and grammar flashcards play pre-made Google Cloud Text-to-Speech clips; text without a clip uses the Web Speech API. Voices are credited on `/credits`
 
 ## Tech Stack
 
@@ -72,30 +72,30 @@ Put them in `.env.local` (git-ignored; never commit real values). All are option
 
 ## Available Scripts
 
-| Script                    | Description                                 |
-| ------------------------- | ------------------------------------------- |
-| `pnpm dev`                | Next.js dev server, opens the browser       |
-| `pnpm build`              | Next.js production build                    |
-| `pnpm start`              | Serve the production build (`next start`)   |
-| `pnpm analyze`            | Next.js bundle analysis                     |
-| `pnpm check`              | Typecheck + lint + stylelint + format check |
-| `pnpm typecheck`          | TypeScript check (`tsc --noEmit`)           |
-| `pnpm lint` / `lint:fix`  | ESLint                                      |
-| `pnpm lint:style`         | Stylelint for CSS                           |
-| `pnpm format`             | Prettier write                              |
-| `pnpm format:check`       | Verify formatting                           |
-| `pnpm test`               | Vitest unit tests                           |
-| `pnpm test:coverage`      | Vitest with coverage                        |
-| `pnpm test:e2e`           | Playwright e2e tests                        |
-| `pnpm lighthouse:mobile`  | Lighthouse mobile audit                     |
-| `pnpm lighthouse:desktop` | Lighthouse desktop audit                    |
-| `pnpm storybook`          | Storybook dev server                        |
-| `pnpm download:audio`     | Download kana audio assets                  |
-| `pnpm lesson:learners`    | Write lesson pages for the learner agents   |
-| `pnpm google:audio`       | Make Google TTS clips: vocab, phrases       |
-| `pnpm voicevox:audio`     | Make VOICEVOX clips for lesson Japanese     |
-| `pnpm voicevox:upload`    | Upload new or changed clips to R2           |
-| `pnpm voicevox:serve`     | Serve the clips locally on port 5055        |
+| Script                    | Description                                  |
+| ------------------------- | -------------------------------------------- |
+| `pnpm dev`                | Next.js dev server, opens the browser        |
+| `pnpm build`              | Next.js production build                     |
+| `pnpm start`              | Serve the production build (`next start`)    |
+| `pnpm analyze`            | Next.js bundle analysis                      |
+| `pnpm check`              | Typecheck + lint + stylelint + format check  |
+| `pnpm typecheck`          | TypeScript check (`tsc --noEmit`)            |
+| `pnpm lint` / `lint:fix`  | ESLint                                       |
+| `pnpm lint:style`         | Stylelint for CSS                            |
+| `pnpm format`             | Prettier write                               |
+| `pnpm format:check`       | Verify formatting                            |
+| `pnpm test`               | Vitest unit tests                            |
+| `pnpm test:coverage`      | Vitest with coverage                         |
+| `pnpm test:e2e`           | Playwright e2e tests                         |
+| `pnpm lighthouse:mobile`  | Lighthouse mobile audit                      |
+| `pnpm lighthouse:desktop` | Lighthouse desktop audit                     |
+| `pnpm storybook`          | Storybook dev server                         |
+| `pnpm download:audio`     | Download kana audio assets                   |
+| `pnpm lesson:learners`    | Write lesson pages for the learner agents    |
+| `pnpm google:audio`       | Make Google TTS clips: vocab, phrases, kanji |
+| `pnpm voicevox:audio`     | Make VOICEVOX clips for lesson Japanese      |
+| `pnpm voicevox:upload`    | Upload new or changed clips to R2            |
+| `pnpm voicevox:serve`     | Serve the clips locally on port 5055         |
 
 ## Project Structure
 
@@ -203,7 +203,7 @@ To add or refresh audio after a content change:
 3. `pnpm voicevox:upload` sends new or changed clips. It needs `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY` and `R2_BUCKET` in `.env.local` (see Environment variables). Never put these on Vercel. Each upload also backs up `voicevox-out/cache.json` (what was made) and `uploaded.json` (what is on R2) to `_meta/` in the bucket. If `voicevox-out/` is lost, run `pnpm voicevox:upload --restore`: `pnpm voicevox:audio` then skips every clip already on R2.
 4. If the upload replaced clips already on R2 (a reading fix remakes a clip under the same name), it bumps their revision in `src/constants/voicevox-revisions.json`. Commit that file and deploy: the site then asks for those clips as `?v=N`, so browsers and Cloudflare fetch the new ones. Clips are cached for a year (`public, max-age=31536000, immutable`), so there is nothing to purge. Each upload counts its R2 requests by month in `voicevox-out/r2-usage.json`, keeps the size of the clips on R2, prints both against the free allowance (1M Class A and 10M Class B a month, 10 GB stored), and stops before a run that would pass it unless you add `--over-free`. `pnpm voicevox:upload --headers` sets that header again on every clip already on R2.
 
-Vocabulary, useful phrases and grammar flashcards have their own command, `pnpm google:audio --level n5`, which needs `GOOGLE_TTS_API_KEY` and not the VOICEVOX app. It skips clips already made and stops at 900,000 characters a month, under the free million; upload its clips with `pnpm voicevox:upload` too.
+Vocabulary, useful phrases, kanji and grammar flashcards have their own command, `pnpm google:audio --level n5` (or `--level kanji:grade-1`), which needs `GOOGLE_TTS_API_KEY` and not the VOICEVOX app. It skips clips already made and stops at 900,000 characters a month, under the free million; upload its clips with `pnpm voicevox:upload` too.
 
 To listen locally before uploading, run `pnpm voicevox:serve` and set `NEXT_PUBLIC_VOICEVOX_AUDIO_URL=http://localhost:5055` in `.env.local`. On Vercel, set it to `https://audio.nihongoes.com` and redeploy (it is read at build time).
 
