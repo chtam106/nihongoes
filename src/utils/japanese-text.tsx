@@ -2,6 +2,7 @@ import { Fragment, type CSSProperties, type ReactNode } from 'react';
 import { formatJapaneseDisplay, shownJapanese } from '@/utils/japanese-display.ts';
 import type { RubySegment } from '@/types/course.ts';
 import type { KanjiReadingPart } from '@/types/kanji.ts';
+import { shownRuby } from '@/utils/number-ruby.ts';
 import { parseRubyText, type RubyText } from '@/utils/ruby-text.ts';
 
 const kanjiChar = /[\u4e00-\u9fff]/;
@@ -165,9 +166,10 @@ function japaneseLangSpan(text: string, key?: string): ReactNode {
 /** Render Japanese surface text with optional per-kanji ruby from authored data. */
 export function renderJapaneseText(
   jp: string,
-  ruby?: RubySegment[],
+  authoredRuby?: RubySegment[],
   options?: RenderJapaneseTextOptions
 ): ReactNode {
+  const ruby = authoredRuby && shownRuby(authoredRuby);
   const text = shownJapanese(options?.keepSpaces ? jp : formatJapaneseDisplay(jp));
 
   if (!ruby?.length) {

@@ -9,7 +9,7 @@ import { sentenceReading, wordReading } from '@/utils/spoken-reading.ts';
  * Lessons moved to the writing rules of `.claude/rules/japanese-punctuation.md`. Add a lesson here
  * once it is converted.
  */
-const CONVERTED: Partial<Record<CourseLevel, readonly number[]>> = { n5: [1, 4] };
+const CONVERTED: Partial<Record<CourseLevel, readonly number[]>> = { n5: [1, 2, 3, 4] };
 
 /** Kana and full-width Japanese punctuation: what the furigana of a spoken text must spell. */
 const SPOKEN_KANA = /^[ぁ-ゖァ-ヺー、。？！・「」…]+$/u;

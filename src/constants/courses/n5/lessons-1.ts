@@ -219,7 +219,7 @@ export const n5Lesson1: Lesson = {
         },
         {
           id: 'yamada',
-          name: 'やまだ',
+          name: '山田',
           gender: 'male'
         }
       ],
@@ -1026,43 +1026,6 @@ export const n5Lesson1: Lesson = {
           word: '{二|に}{十|じゅう}{五|ご}{歳|さい}',
           partOfSpeech: 'noun',
           meaning: { vi: '25 tuổi' }
-        }
-      ]
-    },
-
-    {
-      kind: 'vocab',
-      title: { vi: 'Nghề nghiệp khác' },
-      items: [
-        {
-          word: '{公|こう}{務|む}{員|いん}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'công chức' }
-        },
-        {
-          word: '{弁|べん}{護|ご}{士|し}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'luật sư' }
-        },
-        {
-          word: '{看|かん}{護|ご}{師|し}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'y tá' }
-        },
-        {
-          word: '{主|しゅ}{婦|ふ}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'người nội trợ (nữ)' }
-        },
-        {
-          word: '{警|けい}{察|さつ}{官|かん}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'cảnh sát (người)' }
         }
       ]
     }

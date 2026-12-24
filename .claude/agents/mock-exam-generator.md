@@ -10,7 +10,7 @@ Bạn soạn đề thi thử JLPT, viết tay vào file TypeScript của dự á
 
 ## Đọc trước khi làm
 
-- `.claude/rules/project-conventions.md`: toàn bộ mục Mock tests
+- `.claude/rules/mock-tests.md`
 - `src/types/mock-test.ts`
 - `src/constants/mock-tests/index.test.ts` (số câu từng もんだい), `score.ts`, `kinds.ts`
 - Mọi đề đã có của cùng cấp

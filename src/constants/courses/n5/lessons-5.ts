@@ -1155,7 +1155,7 @@ export const n5Lesson5: Lesson = {
       kind: 'list',
       title: { vi: 'Ngày nghỉ quốc gia' },
       intro: {
-        vi: 'Các ngày nghỉ quốc gia của Nhật. * đổi theo năm, ** ngày thứ hai lần thứ 2 trong tháng, *** ngày thứ hai lần thứ 3 trong tháng. Trong ngày tháng, {第|だい} + số nghĩa là "lần thứ mấy": {第|だい}2 là lần thứ 2. ～の{日|ひ} ở cuối tên nghĩa là "Ngày ...".'
+        vi: 'Các ngày nghỉ quốc gia của Nhật. Trong ngày tháng, {第|だい} + số nghĩa là "lần thứ mấy": {第|だい}2 là lần thứ 2. ～の{日|ひ} ở cuối tên nghĩa là "Ngày ...".'
       },
       introTerm: {
         ja: '{祝|しゅく}{祭|さい}{日|じつ}'
@@ -1276,6 +1276,9 @@ export const n5Lesson5: Lesson = {
         }
       ],
       notes: [
+        {
+          vi: 'Dấu * là ngày đổi theo năm, dấu ** là ngày thứ hai lần thứ 2 trong tháng, dấu *** là ngày thứ hai lần thứ 3 trong tháng.'
+        },
         {
           vi: 'Nếu ngày nghỉ quốc gia rơi vào chủ nhật thì được nghỉ bù vào ngày đầu tiên sau đó không phải ngày lễ (thường là thứ hai).'
         },

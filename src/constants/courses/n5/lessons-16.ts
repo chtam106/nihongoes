@@ -201,16 +201,6 @@ export const n5Lesson16: Lesson = {
       meaning: { vi: 'bằng cách nào, làm sao' }
     },
     {
-      word: 'どの～',
-      partOfSpeech: 'determiner',
-      meaning: { vi: '~ nào (đứng ngay trước danh từ, どの バス: xe buýt nào)' }
-    },
-    {
-      word: 'どれ',
-      partOfSpeech: 'pronoun',
-      meaning: { vi: 'cái nào (đứng một mình, chọn trong ba thứ trở lên)' }
-    },
-    {
       word: 'まず',
       partOfSpeech: 'adverb',
       meaning: { vi: 'trước hết, đầu tiên' }

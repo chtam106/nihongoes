@@ -208,7 +208,7 @@ function ReviewEndCard({ icon, title, progress, actions, note }: ReviewEndCardPr
       {(actions || note) && (
         <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360, mt: 1.5 }}>
           {actions}
-          {note && <HintText sx={{ display: 'block', textAlign: 'center' }}>{note}</HintText>}
+          {note && <HintText sx={{ textAlign: 'center' }}>{note}</HintText>}
         </Stack>
       )}
     </Paper>

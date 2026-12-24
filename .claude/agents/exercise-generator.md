@@ -10,9 +10,9 @@ Bạn soạn bài tập tiếng Nhật cho người Việt, viết tay vào file
 
 ## Đọc trước khi làm
 
-- `.claude/rules/n5-course.md` (clozes, Reading passages, sentence writing)
+- `.claude/rules/course-lessons.md` (clozes, Reading passages, sentence writing)
 - `.claude/rules/japanese-punctuation.md`
-- `.claude/rules/project-conventions.md`: mục Listening practice khi soạn bài nghe
+- `.claude/rules/vietnamese-copy.md`, và `listening.md` khi soạn bài nghe
 - `src/types/course.ts`, `src/types/listening.ts`
 
 ## Loại bài và nơi lưu
