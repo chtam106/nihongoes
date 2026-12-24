@@ -26,7 +26,9 @@
  *
  * Reading check: each word is sent as written (kanji), since the engine picks a better
  * accent when it knows the word. If the reading the engine chose differs from our `kana`
- * (今日 read こんにち), the word is sent again as kana and marked "kana" on the page.
+ * (今日 read こんにち), the word is sent again as kana and marked "kana" on the page. In a sentence
+ * only the words read wrong are spelled in katakana (お名前はナンですか？): kana such as the particle
+ * は stays as written, and the other words keep the accent of their kanji.
  * A text whose furigana leaves a digit, a Latin letter or a kanji cannot be checked: no new clip is
  * made of it, its card id is listed and the run ends with exit code 1.
  */
@@ -51,7 +53,15 @@ import {
 import { spokenJapanese } from '@/utils/japanese-display';
 import type { GrammarExample, RubySegment, VocabItem } from '@/types/course';
 import { parseRubyText, vocabKana, vocabKanji } from '@/utils/ruby-text';
-import { engineWord, isKanaText, sentenceReading, wordReading } from '@/utils/spoken-reading';
+import {
+  engineWord,
+  fewestForced,
+  isKanaText,
+  rubyWords,
+  sentenceReading,
+  soundedReading,
+  wordReading
+} from '@/utils/spoken-reading';
 
 const ENGINE = process.env.VOICEVOX_URL ?? 'http://127.0.0.1:50021';
 const outDir = join(dirname(fileURLToPath(import.meta.url)), '../voicevox-out');
@@ -99,7 +109,11 @@ type Card = {
   voice: number;
   /** A single word: no particles, so は / へ must be read ハ / ヘ. */
   word?: boolean;
-  /** Sent instead of `text` after a reading mismatch; `expected` when unset. */
+  /** `expected` with the particles は / へ spelled わ / え, to catch one read as written. */
+  sounded?: string;
+  /** The words with furigana: those read wrong are sent in katakana after a reading mismatch. */
+  rubyWords?: readonly RubySegment[];
+  /** Sent instead of `text` after a mismatch when there are no `rubyWords`; `expected` when unset. */
   fallback?: string;
   /** `intonationScale` of the clip (1, the engine's own, when unset). */
   intonation?: number;
@@ -229,29 +243,81 @@ const audioQuery = (text: string, speaker: number) =>
 const toKatakana = (text: string) =>
   text.replace(/[ぁ-ゖ]/g, (char) => String.fromCharCode(char.charCodeAt(0) + 0x60));
 
-/** Each ruby base in `jp` replaced by `spell(reading)`, in surface order. */
-function replaceRuby(
+/** `jp` with the `forced` words of `words` spelled in katakana, in surface order. */
+function forceWords(
   jp: string,
-  ruby: readonly RubySegment[],
-  spell: (reading: string) => string
+  words: readonly RubySegment[],
+  forced: ReadonlySet<number>
 ): string | undefined {
   let out = '';
   let cursor = 0;
 
-  for (const segment of ruby) {
+  for (const [index, segment] of words.entries()) {
     const at = jp.indexOf(segment.base, cursor);
 
     if (at < 0) {
       return undefined;
     }
 
-    out += jp.slice(cursor, at) + spell(segment.reading);
+    out += jp.slice(cursor, at) + (forced.has(index) ? toKatakana(segment.reading) : segment.base);
     cursor = at + segment.base.length;
   }
 
   out += jp.slice(cursor);
 
   return out;
+}
+
+/** True when the engine reads the text as we expect, the particles は / へ aside. */
+const readsRight = (card: Card, query: AudioQuery) =>
+  card.expected === '' ||
+  soundKey(readingOf(query), !card.word) === soundKey(card.expected, !card.word);
+
+/** The は / へ read the wrong way (a particle as written, a word as ワ / エ), else undefined. */
+function haHeMisread(card: Card, query: AudioQuery, spoken: string): string | undefined {
+  const reading = readingOf(query);
+  const sounded = card.word ? card.expected : card.sounded;
+
+  if (!sounded) {
+    return particleSuspects(query, spoken).join(' / ') || undefined;
+  }
+
+  return soundKey(reading) === soundKey(card.expected) &&
+    soundKey(reading, false) !== soundKey(sounded, false)
+    ? reading
+    : undefined;
+}
+
+/** What to send the engine for a card: its text, or that text with the misread words in kana. */
+async function engineRequest(
+  card: Card
+): Promise<{ spoken: string; query: AudioQuery; engineReading?: string }> {
+  const query = await audioQuery(card.text, card.voice);
+
+  if (readsRight(card, query)) {
+    return { spoken: card.text, query };
+  }
+
+  const words = card.rubyWords ?? [];
+  const force = (forced: ReadonlySet<number>) => forceWords(card.text, words, forced);
+  let spoken = card.fallback ?? card.expected;
+
+  if (words.length > 0 && force(new Set()) !== undefined) {
+    const forced = await fewestForced(words.length, async (candidate) => {
+      const text = force(candidate) ?? card.text;
+      const forcedQuery = await audioQuery(text, card.voice);
+
+      return readsRight(card, forcedQuery) && !haHeMisread(card, forcedQuery, text);
+    });
+
+    spoken = force(forced) ?? spoken;
+  }
+
+  return {
+    spoken,
+    query: spoken === card.text ? query : await audioQuery(spoken, card.voice),
+    engineReading: readingOf(query)
+  };
 }
 
 type SentenceSource = Pick<GrammarExample, 'ja' | 'meaning'>;
@@ -263,7 +329,7 @@ function sentenceCard(
   sentence: SentenceSource,
   voice: number
 ): Card {
-  const { text: jp, ruby } = parseRubyText(sentence.ja);
+  const { text: jp } = parseRubyText(sentence.ja);
   const text = spokenJapanese(jp);
   const reading = sentenceReading(sentence.ja);
   const checkable = isKanaText(reading);
@@ -278,8 +344,9 @@ function sentenceCard(
     text,
     expected: checkable ? reading : '',
     uncheckable: !checkable,
-    // Kanji spelled in katakana: the reading is forced, and the rest (particles) keeps its kana.
-    fallback: replaceRuby(text, ruby, toKatakana) ?? text,
+    sounded: checkable ? soundedReading(sentence.ja) : undefined,
+    rubyWords: rubyWords(sentence.ja),
+    fallback: text,
     siteText: jp,
     voice
   };
@@ -437,7 +504,7 @@ function collectListeningCards(): Card[] {
         return {
           ...card,
           text: withRisingQuestions(card.text),
-          fallback: card.fallback && withRisingQuestions(card.fallback),
+          fallback: withRisingQuestions(card.text),
           intonation: LISTENING_INTONATION[voice]
         };
       })
@@ -462,7 +529,7 @@ function listeningCardsToMake(cards: Card[]): Card[] {
     return {
       ...card,
       text: spokenJapanese(card.siteText),
-      fallback: card.fallback?.replace(/か？/g, 'か。'),
+      fallback: spokenJapanese(card.siteText),
       intonation: undefined,
       shared: true
     };
@@ -502,6 +569,10 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
         const kana = vocabKana(item);
         const kanji = vocabKanji(item);
         const { text, expected } = engineWord(item);
+        // `speech` spells a particle as it sounds (わ), so it is never a word to check strictly.
+        const word = !item.speech && !/[\s、。！？!?]/u.test(expected);
+        const sentence = !word && !item.speech;
+        const sounded = sentence ? soundedReading(item.word).replace(/[〜～]/g, '') : undefined;
 
         return {
           id: `${lesson.number}:${prefix}${index}`,
@@ -515,10 +586,11 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
           uncheckable: !isKanaText(wordReading(item)),
           siteText: item.speech ?? kana,
           voice: READING_VOICE,
-          // `speech` spells a particle as it sounds (わ), so it is never a word to check strictly.
-          word: !item.speech && !/[\s、。！？!?]/u.test(expected),
+          word,
+          sounded,
+          rubyWords: sentence ? rubyWords(item.word) : undefined,
           // Katakana keeps a lone kana word from being read as particles (はは -> ワワ).
-          fallback: toKatakana(expected)
+          fallback: toKatakana(sounded ?? expected)
         };
       };
     const vocab = [...lesson.vocab, ...(lesson.phrases ?? [])].map(wordCard('vocab', ''));
@@ -694,6 +766,11 @@ function readCache(): Record<string, CacheEntry> {
     entries.filter(([key]) => !lastSpoken.get(key.split('|')[0])?.includes('['))
   );
 }
+
+const clipFile = (card: Card) => `audio/${voicevoxAudioPath(card.siteText, card.voice)}`;
+
+const cacheKeyOf = (card: Card, speed: number) =>
+  `${clipFile(card)}|${card.text}|${card.expected}|${speed}|e${ENCODE_VERSION}${card.intonation ? `|i${card.intonation}` : ''}`;
 
 const writeCache = (cache: Record<string, CacheEntry>) =>
   writeFileSync(cachePath(), `${JSON.stringify(cache, null, 2)}\n`);
@@ -949,22 +1026,20 @@ async function main() {
   const cards = level === 'listening' ? listeningCardsToMake(limited) : limited;
 
   if (hasFlag('check-particles')) {
+    const cache = readCache();
     let suspects = 0;
 
     for (const card of cards) {
-      const query = await audioQuery(card.text, card.voice);
-      const phrases = particleSuspects(query, card.text);
-      const reading = readingOf(query);
-      // A word read with は / へ as ワ / エ: the clip is remade from katakana on the next run.
-      const wordMisread =
-        card.word &&
-        card.expected !== '' &&
-        soundKey(reading, false) !== soundKey(card.expected, false) &&
-        soundKey(reading) === soundKey(card.expected);
+      // A clip already made is checked by the text it was made from.
+      const made = cache[cacheKeyOf(card, speed)]?.spoken;
+      const { spoken, query } = made
+        ? { spoken: made, query: await audioQuery(made, card.voice) }
+        : await engineRequest(card);
+      const misread = haHeMisread(card, query, spoken);
 
-      if (phrases.length > 0 || wordMisread) {
+      if (misread) {
         suspects++;
-        console.log(`${card.id}\t${card.text}\t${wordMisread ? reading : phrases.join(' / ')}`);
+        console.log(`${card.id}\t${spoken}\t${misread}`);
       }
     }
     console.log(`${cards.length} cards checked, ${suspects} may misread は / へ`);
@@ -1006,7 +1081,7 @@ async function main() {
   for (const card of cards) {
     // Named after the text the site passes to `speakJapanese`, so the player can find it.
     const speaker = card.voice;
-    const file = `audio/${voicevoxAudioPath(card.siteText, speaker)}`;
+    const file = clipFile(card);
     const outPath = join(outDir, file);
     const sibling = byFile.get(file);
 
@@ -1021,7 +1096,7 @@ async function main() {
       continue;
     }
 
-    const cacheKey = `${file}|${card.text}|${card.expected}|${speed}|e${ENCODE_VERSION}${card.intonation ? `|i${card.intonation}` : ''}`;
+    const cacheKey = cacheKeyOf(card, speed);
     const cached = cache[cacheKey];
 
     // Made before and still here, or uploaded (the file may be gone after voicevox:upload --restore).
@@ -1038,22 +1113,12 @@ async function main() {
       continue;
     }
 
-    let spoken = card.text;
-    let query = await audioQuery(spoken, speaker);
-    const reading = readingOf(query);
     // A mock test line has no `expected`: its text is not checked here.
-    const engineReading =
-      card.expected === '' || soundKey(reading, !card.word) === soundKey(card.expected, !card.word)
-        ? undefined
-        : reading;
+    const { spoken, query, engineReading } = await engineRequest(card);
+    const misread = haHeMisread(card, query, spoken);
 
-    if (engineReading && spoken !== (card.fallback ?? card.expected)) {
-      spoken = card.fallback ?? card.expected;
-      query = await audioQuery(spoken, speaker);
-    }
-
-    for (const phrase of particleSuspects(query, spoken)) {
-      console.warn(`${card.id}\t${spoken}\tparticle read as written? ${phrase}`);
+    if (misread) {
+      console.warn(`${card.id}\t${spoken}\tは / へ read the wrong way? ${misread}`);
     }
 
     // A mock test or listening line that is also a lesson word (いち, れい) keeps the lesson clip, which went
@@ -1088,7 +1153,7 @@ async function main() {
     byFile.set(file, entry);
     cache[cacheKey] = { spoken, engineReading };
     writeCache(cache);
-    console.log(`${card.id}\t${spoken}${engineReading ? `\t(engine read ${reading})` : ''}`);
+    console.log(`${card.id}\t${spoken}${engineReading ? `\t(engine read ${engineReading})` : ''}`);
   }
 
   // With a line left out the timings would miss it, so the file is kept as it is.

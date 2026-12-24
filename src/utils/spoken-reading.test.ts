@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { getCourse } from '@/constants/courses/index.ts';
 import type { CourseLevel } from '@/types/course.ts';
-import { engineWord } from '@/utils/spoken-reading.ts';
+import { engineWord, fewestForced, rubyWords, soundedReading } from '@/utils/spoken-reading.ts';
 
 const LEVELS: CourseLevel[] = ['n5', 'n4'];
 
@@ -35,5 +35,42 @@ describe('engineWord', () => {
 
     expect(words.length).toBeGreaterThan(0);
     expect(wrong).toEqual([]);
+  });
+});
+
+describe('soundedReading', () => {
+  it('spells the particles は and へ as they sound', () => {
+    expect(soundedReading('お{名|な}{前|まえ}は{何|なん}ですか？')).toBe('おなまえわなんですか？');
+    expect(soundedReading('これは{本|ほん}ではありません。')).toBe('これわほんでわありません。');
+    expect(soundedReading('{駅|えき}へ{行|い}きます。')).toBe('えきえいきます。');
+  });
+
+  it('keeps は and へ of a word', () => {
+    expect(soundedReading('はい、{母|はは}は{部|へ}{屋|や}です。')).toBe('はい、ははわへやです。');
+    expect(soundedReading('おはようございます。')).toBe('おはようございます。');
+    expect(soundedReading('ごはんはいくらですか？')).toBe('ごはんわいくらですか？');
+  });
+});
+
+describe('fewestForced', () => {
+  const words = rubyWords('お{名|な}{前|まえ}は{何|なん}ですか？');
+
+  it('takes adjacent furigana as one word', () => {
+    expect(words).toEqual([
+      { base: '名前', reading: 'なまえ' },
+      { base: '何', reading: 'なん' }
+    ]);
+  });
+
+  it('forces only the words read wrong', async () => {
+    const forced = await fewestForced(3, async (set) => set.has(1));
+
+    expect([...forced]).toEqual([1]);
+  });
+
+  it('forces every word when nothing reads right', async () => {
+    const forced = await fewestForced(2, async () => false);
+
+    expect([...forced]).toEqual([0, 1]);
   });
 });
