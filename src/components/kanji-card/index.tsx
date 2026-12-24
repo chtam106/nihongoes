@@ -10,6 +10,7 @@ import {
 } from '@/components/kanji-gloss';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
+import { KANJI_VOICE } from '@/constants/voicevox.ts';
 import { kanjiWordCardId } from '@/constants/flashcards/collections.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { kanjiPartsAskText, kanjiReadingsAskContext } from '@/features/flashcards/study-menu.ts';
@@ -423,6 +424,7 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
             >
               <SpeakableSurface
                 text={reading}
+                voice={KANJI_VOICE}
                 askText={word}
                 askContext={askContext}
                 sx={{

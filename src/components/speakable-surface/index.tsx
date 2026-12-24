@@ -11,6 +11,7 @@ import {
   useSpeechClickHandler,
   useSpeechEnabled
 } from '@/utils/speech.ts';
+import type { SpeechVoice } from '@/constants/voicevox.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import { askDataAttributes, type AskContext } from '@/features/flashcards/study-menu.ts';
 
@@ -22,8 +23,8 @@ type SpeakableSurfaceProps = {
   askText?: string;
   /** What the surface says about askText (meaning, Hán-Việt), for ChatGPT to compare. */
   askContext?: AskContext;
-  /** VOICEVOX voice of the clip (a dialogue speaker); defaults to the vocab voice. */
-  voice?: number;
+  /** Voice of the clip (a dialogue speaker, WORD_VOICE for a word); defaults to READING_VOICE. */
+  voice?: SpeechVoice;
   children: ReactNode;
 };
 

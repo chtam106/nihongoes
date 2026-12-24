@@ -4,6 +4,7 @@ import { Box, Typography } from '@mui/material';
 import { WordKanjiGlossList } from '@/components/kanji-gloss';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { VocabHeadword } from '@/components/vocab-headword';
+import { cardVoice } from '@/constants/voicevox.ts';
 import type { FlashcardCardType } from '@/constants/flashcards/collections.ts';
 import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
 import type { Locale } from '@/types/i18n.ts';
@@ -44,6 +45,7 @@ export function VocabCardGrid({ cards, locale }: VocabCardGridProps) {
           >
             <SpeakableSurface
               text={card.item.speech ?? headword.kana}
+              voice={cardVoice(card)}
               sx={{
                 p: WORD_CARD_PADDING,
                 height: '100%',

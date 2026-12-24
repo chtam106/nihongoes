@@ -57,6 +57,7 @@ import { SaveableCard, SaveCardScope } from '@/features/flashcards/save-card-ges
 import { VocabHeadword } from '@/components/vocab-headword';
 import { elevatedSurfaceSx, tonalSurfaceSx } from '@/theme/surfaces.ts';
 import { LessonNotFound } from '@/features/course/shared';
+import { WORD_VOICE } from '@/constants/voicevox.ts';
 import { WORD_CARD_JA_FONT_SIZE } from '@/theme/word-card.ts';
 import type { Locale } from '@/types/i18n.ts';
 
@@ -133,6 +134,7 @@ function PhrasesSection({ level, lesson }: PhrasesSectionProps) {
             >
               <SpeakableSurface
                 text={phrase.speech ?? headword.kana}
+                voice={WORD_VOICE}
                 sx={{ p: 1.5, height: '100%', display: 'flex', flexDirection: 'column' }}
               >
                 <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
