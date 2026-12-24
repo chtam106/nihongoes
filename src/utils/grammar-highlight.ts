@@ -464,6 +464,7 @@ const VI_PATTERN_TERMS: [string, string][] = [
   ['Prohibitive', 'Cấm chỉ'],
   ['Quantifier', 'Lượng từ'],
   ['Quantity', 'Số lượng'],
+  ['Question word', 'Từ để hỏi'],
   ['Question', 'Câu hỏi'],
   ['Sentence', 'Câu'],
   ['Counter', 'Đơn vị đếm'],

@@ -7,24 +7,24 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: {
-            en: 'It is because I have felt unwell since this morning.',
-            vi: 'Vì tôi cảm thấy không khỏe từ sáng nay.'
+            en: 'I have felt unwell since this morning. (explaining)',
+            vi: 'Tôi thấy khó chịu trong người từ sáng nay. (giải thích)'
           },
-          ja: '{今|け}{朝|さ}から {気|き}{分|ぶん}が {悪|わる}いんです。'
+          ja: 'けさから {気|き}{分|ぶん}が {悪|わる}いんです。'
         },
         {
           prompt: {
-            en: 'It is because I feel fine today.',
-            vi: 'Vì hôm nay tôi cảm thấy khỏe.'
+            en: 'I feel good today. (explaining)',
+            vi: 'Hôm nay tôi thấy khỏe. (giải thích)'
           },
           ja: 'きょうは {気|き}{分|ぶん}が いいんです。'
         },
         {
           prompt: {
-            en: 'What have you been looking for? ...I lost my wallet.',
-            vi: 'Nãy giờ anh tìm gì vậy? ...Tôi làm mất ví.'
+            en: 'What are you looking for? ...I cannot find my wallet.',
+            vi: 'Anh đang tìm gì vậy? ...Tôi không thấy ví đâu.'
           },
-          ja: 'さっきから {何|なに}を {探|さが}しているんですか。……{財|さい}{布|ふ}を なくしたんです。'
+          ja: '{何|なに}を {探|さが}して いるんですか。……{財|さい}{布|ふ}が ないんです。'
         },
         {
           prompt: {
@@ -43,16 +43,16 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'Your way of speaking is quite different. ...It is Osaka dialect.',
-            vi: 'Cách nói khác hẳn nhỉ. ...Đó là giọng Osaka đấy.'
+            vi: 'Cách nói của anh khá khác nhỉ. ...Đây là giọng Osaka đấy.'
           },
           ja: '{言|こと}{葉|ば}が ずいぶん {違|ちが}いますね。……{大|おお}{阪|さか}{弁|べん}なんです。'
         },
         {
           prompt: {
-            en: 'Anyone can do the Bon dance. Let us do it together.',
-            vi: 'Múa Bon-odori thì ai cũng nhảy được. Cùng làm nhé.'
+            en: 'The Bon dance is fun. Let us do it together.',
+            vi: 'Múa Bon vui lắm đấy. Cùng làm nhé.'
           },
-          ja: '{盆|ぼん}{踊|おど}りは だれでも {踊|おど}れるんですよ。いっしょに やりましょう。'
+          ja: '{盆|ぼん}{踊|おど}りは {楽|たの}しいんですよ。いっしょに やりましょう。'
         }
       ]
     },
@@ -75,24 +75,24 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'I want to put out burnable trash. Which day should I put it out?',
-            vi: 'Tôi muốn đổ rác cháy được, nên đổ vào thứ mấy?'
+            en: 'I want to put out the trash. On what day should I put it out?',
+            vi: 'Tôi muốn đổ rác, nên đổ vào thứ mấy ạ?'
           },
-          ja: '{燃|も}えるごみを {出|だ}したいんですが、{何|なん}{曜|よう}{日|び}に {出|だ}したら いいですか。'
+          ja: 'ごみを {出|だ}したいんですが、{何|なん}{曜|よう}{日|び}に {出|だ}したら いいですか。'
         },
         {
           prompt: {
-            en: 'I am going to a flea market next time. Would you like to come with me?',
-            vi: 'Lần tới tôi sẽ đi chợ đồ cũ, anh có đi cùng không?'
+            en: 'I am going to a flea market soon. Would you like to come with me?',
+            vi: 'Sắp tới tôi đi chợ đồ cũ, anh có muốn đi cùng không?'
           },
           ja: '{今|こん}{度|ど} フリーマーケットに {行|い}くんですが、いっしょに {行|い}きませんか。'
         },
         {
           prompt: {
-            en: 'I want to tidy my room. Could you help me?',
-            vi: 'Tôi muốn dọn phòng, anh giúp tôi được không?'
+            en: 'I cannot get my things tidied up. Could you help me?',
+            vi: 'Đồ đạc mãi chưa dọn xong, anh giúp tôi được không?'
           },
-          ja: '{部|へ}{屋|や}を {片|かた}づけたいんですが、{手|て}{伝|つだ}って いただけませんか。'
+          ja: '{荷|に}{物|もつ}が {片|かた}づかないんですが、{手|て}{伝|つだ}って いただけませんか。'
         }
       ]
     },
@@ -115,8 +115,8 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Could you please pick up that bottle?',
-            vi: 'Nhờ nhặt chai kia được không?'
+            en: 'Could you please pick up that bottle (near you)?',
+            vi: 'Anh nhặt giúp tôi cái chai đó được không?'
           },
           ja: 'その {瓶|びん}を {拾|ひろ}って いただけませんか。'
         },
@@ -129,15 +129,15 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'Could you please tell me about space stations?',
-            vi: 'Nhờ kể về trạm vũ trụ được không?'
+            en: 'Could you please tell us about the space station?',
+            vi: 'Anh kể cho chúng tôi nghe về trạm vũ trụ được không?'
           },
-          ja: '{宇|う}{宙|ちゅう}ステーションについて {話|はな}して いただけませんか。'
+          ja: '{宇|う}{宙|ちゅう}ステーションに ついて {話|はな}して いただけませんか。'
         }
       ]
     },
     {
-      pattern: '{疑|ぎ}{問|もん}{詞|し} ＋ V-たら いいですか',
+      pattern: 'Question word ＋ V-たら いいですか',
 
       items: [
         {
@@ -149,31 +149,31 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: 'When should I sign up for sports day? ...Anytime is fine.',
-            vi: 'Nên đăng ký hội thao khi nào? ...Lúc nào cũng được.'
+            en: 'When should I contact you? ...Anytime is fine.',
+            vi: 'Tôi nên liên lạc lúc nào? ...Lúc nào cũng được.'
           },
-          ja: '{運|うん}{動|どう}{会|かい}の {申|もう}し{込|こ}みは いつ したら いいですか。……いつでも いいですよ。'
+          ja: 'いつ {連|れん}{絡|らく}したら いいですか。……いつでも いいですよ。'
         },
         {
           prompt: {
-            en: 'What should I do with the documents? ...Please take them directly to the office.',
-            vi: 'Giấy tờ này nên làm thế nào? ...Hãy mang thẳng tới văn phòng.'
+            en: 'What should I do with the report? ...Please take it directly to the office.',
+            vi: 'Bản báo cáo này tôi phải làm thế nào? ...Anh hãy mang thẳng đến văn phòng.'
           },
-          ja: '{書|しょ}{類|るい}は どう したら いいですか。……{事|じ}{務|む}{所|しょ}に {直|ちょく}{接|せつ} {持|も}って {行|い}って ください。'
+          ja: 'レポートは どう したら いいですか。……{事|じ}{務|む}{所|しょ}に {直|ちょく}{接|せつ} {持|も}って {行|い}って ください。'
         },
         {
           prompt: {
             en: 'What should I do in a place like this? ...Do anything you like.',
-            vi: 'Ở chỗ như thế này thì nên làm gì? ...Thích làm gì cũng được.'
+            vi: 'Ở chỗ như thế này thì nên làm gì? ...Anh cứ làm bất cứ việc gì mình thích.'
           },
-          ja: 'こんな ところで {何|なに}を したら いいですか。……{何|なん}でも {好|す}きな ことを して ください。'
+          ja: 'こんな {所|ところ}で {何|なに}を したら いいですか。……{何|なん}でも {好|す}きな ことを して ください。'
         },
         {
           prompt: {
-            en: 'Where should I watch the spaceship launch? ...You can see it from anywhere in this town.',
-            vi: 'Nên xem phóng tàu vũ trụ ở đâu? ...Ở thị trấn này chỗ nào cũng thấy.'
+            en: 'Where should I watch the Bon dance? ...Anywhere is fine.',
+            vi: 'Nên xem múa Bon ở đâu? ...Ở đâu cũng được.'
           },
-          ja: '{宇|う}{宙|ちゅう}{船|せん}の {打|う}ち{上|あ}げは どこで {見|み}たら いいですか。……この {町|まち}では どこでも {見|み}えますよ。'
+          ja: '{盆|ぼん}{踊|おど}りは どこで {見|み}たら いいですか。……どこでも いいですよ。'
         }
       ]
     },
@@ -196,24 +196,24 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            en: "I think an astronaut's job is hard.",
-            vi: 'Tôi nghĩ công việc của phi hành gia rất vất vả.'
+            en: 'I dislike sports days, but I like the Bon dance.',
+            vi: 'Hội thao thì tôi ghét, nhưng múa Bon thì tôi thích.'
           },
-          ja: '{宇|う}{宙|ちゅう}{飛|ひ}{行|こう}{士|し}の {仕|し}{事|ごと}は {大|たい}{変|へん}だと {思|おも}います。'
+          ja: '{運|うん}{動|どう}{会|かい}は {嫌|きら}いですが、{盆|ぼん}{踊|おど}りは {好|す}きです。'
         },
         {
           prompt: {
-            en: 'A big house like that must be expensive.',
-            vi: 'Căn nhà to như thế kia chắc đắt lắm nhỉ.'
+            en: 'Mr. Miller is bad at singing, but good at Osaka dialect.',
+            vi: 'Anh Miller hát thì kém, nhưng nói giọng Osaka thì giỏi.'
           },
-          ja: 'あんな {大|おお}きい {家|いえ}は {高|たか}いでしょうね。'
+          ja: 'ミラーさんは {歌|うた}は {下|へ}{手|た}ですが、{大|おお}{阪|さか}{弁|べん}は {上|じょう}{手|ず}です。'
         },
         {
           prompt: {
-            en: '(At a clinic) Do you see patients on Sundays? ...No, we are closed on Sundays.',
-            vi: '(Ở phòng khám) Chủ nhật có khám không ạ? ...Không, chủ nhật nghỉ.'
+            en: 'Was there a card in the wallet? ...No, there was no card.',
+            vi: 'Trong ví có thẻ không? ...Không, thẻ thì không có.'
           },
-          ja: '{日|にち}{曜|よう}{日|び}は {見|み}ますか。……いいえ、{日|にち}{曜|よう}{日|び}は {休|やす}みです。'
+          ja: '{財|さい}{布|ふ}に カードが ありましたか。……いいえ、カードは ありませんでした。'
         }
       ]
     }
@@ -224,7 +224,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting = {
       ja: 'どう したんですか。'
     },
     {
-      prompt: { en: 'What should I do?', vi: 'Tôi nên làm gì?' },
+      prompt: { en: 'What should I do?', vi: 'Tôi phải làm thế nào?' },
       ja: 'どう したら いいですか。'
     }
   ]
