@@ -56,6 +56,13 @@ describe('getGrammarHighlightTerms', () => {
     );
     expect(formatGrammarPatternDisplay('N は N です')).toBe('N は N です');
   });
+
+  it('keeps the 、 of a pattern', () => {
+    expect(formatGrammarPatternDisplay('はい、そうです / いいえ、違います')).toBe(
+      'はい、そうです/いいえ、違います'
+    );
+    expect(formatGrammarPatternDisplay('A が、 B')).toBe('A が、B');
+  });
 });
 
 describe('splitHighlightedText', () => {

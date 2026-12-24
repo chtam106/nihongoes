@@ -95,7 +95,7 @@ export function StrokeOrderDialog({
             {cell && !hasStrokes && (
               <Stack spacing={1} sx={{ alignItems: 'center', py: 2 }}>
                 <KanaDisplay cell={cell} variant="prompt" />
-                <HintText sx={{ justifyContent: 'center' }}>
+                <HintText sx={{ textAlign: 'center' }}>
                   {t('exercise.strokeOrderUnavailable')}
                 </HintText>
               </Stack>
@@ -128,7 +128,7 @@ export function StrokeOrderDialog({
           </Stack>
 
           {hasStrokes && (
-            <HintText sx={{ justifyContent: 'center' }}>{t('exercise.strokeOrderReplay')}</HintText>
+            <HintText sx={{ textAlign: 'center' }}>{t('exercise.strokeOrderReplay')}</HintText>
           )}
         </Stack>
       </DialogContent>

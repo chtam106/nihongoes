@@ -120,9 +120,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
             })}
           </Box>
           {block.notes?.map((note, index) => (
-            <HintText key={index} sx={{ display: 'block' }}>
-              {note[locale]}
-            </HintText>
+            <HintText key={index}>{note[locale]}</HintText>
           ))}
         </Stack>
       )}
@@ -144,9 +142,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
             </Stack>
           </Paper>
           {block.notes?.map((note, index) => (
-            <HintText key={index} sx={{ display: 'block' }}>
-              {note[locale]}
-            </HintText>
+            <HintText key={index}>{note[locale]}</HintText>
           ))}
         </Stack>
       )}
@@ -311,9 +307,7 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
                 })}
               </Box>
               {block.notes?.map((note, index) => (
-                <HintText key={index} sx={{ display: 'block' }}>
-                  {note[locale]}
-                </HintText>
+                <HintText key={index}>{note[locale]}</HintText>
               ))}
             </Stack>
           );
@@ -335,30 +329,32 @@ export function ReferenceBlockView({ block, locale }: ReferenceBlockViewProps) {
               {renderRubyText(block.sample.ja)}
             </Typography>
           </Paper>
-          <Box
-            sx={{
-              display: 'grid',
-              gridTemplateColumns: { xs: '1fr', sm: 'auto 1fr' },
-              gap: 1,
-              alignItems: 'baseline'
-            }}
-          >
-            {block.parts.map((part, index) => (
-              <Box
-                key={index}
-                sx={{
-                  display: 'contents'
-                }}
-              >
-                <Typography variant="body1" color="text.secondary" sx={{ fontWeight: 600 }}>
-                  {part.label[locale]}
-                </Typography>
-                <Typography variant="body1" lang="ja">
-                  {renderRubyText(part.ja)}
-                </Typography>
-              </Box>
-            ))}
-          </Box>
+          {block.parts && (
+            <Box
+              sx={{
+                display: 'grid',
+                gridTemplateColumns: { xs: '1fr', sm: 'auto 1fr' },
+                gap: 1,
+                alignItems: 'baseline'
+              }}
+            >
+              {block.parts.map((part, index) => (
+                <Box
+                  key={index}
+                  sx={{
+                    display: 'contents'
+                  }}
+                >
+                  <Typography variant="body1" color="text.secondary" sx={{ fontWeight: 600 }}>
+                    {part.label[locale]}
+                  </Typography>
+                  <Typography variant="body1" lang="ja">
+                    {renderRubyText(part.ja)}
+                  </Typography>
+                </Box>
+              ))}
+            </Box>
+          )}
         </Stack>
       )}
 

@@ -111,6 +111,14 @@ function tokenizePattern(pattern: string) {
     .filter(Boolean);
 }
 
+/** The same pieces for display: a 、 stays at the end of the piece before it. */
+function displayTokens(pattern: string) {
+  return pattern
+    .replace(/\s+、/g, '、')
+    .split(/(?<=、)\s*|[\s+/,，]+/)
+    .filter(Boolean);
+}
+
 const JAPANESE_SLOT_NAMES = new Set([
   'ばしょ',
   'じかん',
@@ -136,6 +144,10 @@ function isLetterWord(token: string) {
 }
 
 function needsSpaceBetweenPatternTokens(prev: string, token: string) {
+  if (prev.endsWith('、')) {
+    return false;
+  }
+
   // Words keep their spaces ("V (dictionary form)", "Lược trợ từ").
   if (isLetterWord(prev) || isLetterWord(token)) {
     return true;
@@ -159,7 +171,7 @@ export function formatGrammarPatternDisplay(pattern: string): string {
   return pattern
     .split(/\s*\/\s/)
     .map((branch) => {
-      const tokens = tokenizePattern(branch.trim());
+      const tokens = displayTokens(branch.trim());
       let result = '';
 
       for (let i = 0; i < tokens.length; i += 1) {
