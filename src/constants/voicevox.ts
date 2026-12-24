@@ -144,7 +144,7 @@ export function legacyVoiceOrder(
 }
 
 /**
- * Each voice's name in settings, in romaji (the same in both locales, per the user's choice). No.7
+ * Each voice's name in settings, in romaji (per the user's choice). No.7
  * has no personal name, so settings call it Nanase (七瀬, after its 7; per the user's choice); the
  * credits keep the official names.
  */

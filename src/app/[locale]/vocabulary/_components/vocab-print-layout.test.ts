@@ -11,7 +11,7 @@ function word(kana: string): FlashcardItem {
   return {
     kana,
     partOfSpeech: 'noun',
-    meaning: { en: `${kana}-en`, vi: `${kana}-vi` }
+    meaning: { vi: `${kana}-vi` }
   };
 }
 

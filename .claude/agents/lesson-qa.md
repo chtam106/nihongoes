@@ -24,7 +24,7 @@ Bỏ qua khối `reference` từ bài 13 trở đi, trừ khi được yêu cầ
 2. Tiếng Nhật đúng và tự nhiên. Furigana và số đếm đúng theo ngữ cảnh.
 3. Không có từ hay cấu trúc chưa dạy. Bài 1-19 dùng thể lịch sự.
 4. Giải thích ngữ pháp đúng, không mâu thuẫn với ví dụ hay bài trước, có nhắc lỗi người Việt hay mắc khi cần.
-5. Nghĩa tiếng Việt tự nhiên, đứng một mình vẫn hiểu, khớp câu Nhật. `en` và `vi` cùng nghĩa.
+5. Nghĩa tiếng Việt tự nhiên, đứng một mình vẫn hiểu, khớp câu Nhật.
 
 ## B. Bài tập
 

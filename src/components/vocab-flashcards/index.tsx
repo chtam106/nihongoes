@@ -462,7 +462,7 @@ export function FlipCard({
   // A course word that is one kanji (店) shows its Hán-Việt with the VI meaning, `[Điếm] cửa hàng`,
   // instead of a kanji list (per the user's choice); a kanji example word of one kanji has it in its data.
   const singleHanViet = useSingleKanjiHanViet()(
-    locale === 'vi' && type === 'vocab' && !kanjiWord ? rawItem.kanji : undefined
+    type === 'vocab' && !kanjiWord ? rawItem.kanji : undefined
   );
   const item = singleHanViet
     ? {
@@ -473,8 +473,7 @@ export function FlipCard({
         }
       }
     : rawItem;
-  const hanVietPrefixed =
-    locale === 'vi' && (type === 'kanji' || Boolean(kanjiWord) || Boolean(singleHanViet));
+  const hanVietPrefixed = type === 'kanji' || Boolean(kanjiWord) || Boolean(singleHanViet);
   const [ownFlipped, setOwnFlipped] = useState(false);
   const flipped = controlledFlipped ?? ownFlipped;
   const back: FlashcardFront = front === 'ja' ? 'meaning' : 'ja';
@@ -914,7 +913,7 @@ export function FlashcardStage({
       event.preventDefault();
 
       if (key === 'c') {
-        openOutsideUrl(chatGptUrl(askText, locale, { type: card.type, context: askContext }));
+        openOutsideUrl(chatGptUrl(askText, { type: card.type, context: askContext }));
         return;
       }
 
@@ -1130,7 +1129,7 @@ export function FlashcardStage({
             aria-label={t('flashcards.contextChatGpt')}
             onClick={(event) => {
               event.stopPropagation();
-              openOutsideUrl(chatGptUrl(askText, locale, { type: card.type, context: askContext }));
+              openOutsideUrl(chatGptUrl(askText, { type: card.type, context: askContext }));
             }}
           >
             <AutoAwesomeOutlined fontSize="inherit" />

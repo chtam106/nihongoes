@@ -16,14 +16,17 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // The site is Vietnamese only, at the root: links from when it had two languages.
+      // The bare prefix needs its own rule: an empty `:path*` gives an empty Location.
+      { source: '/:locale(vi|en)', destination: '/', permanent: true },
       {
-        source: '/:level(n5|n4)/vocabulary',
-        destination: '/vocabulary',
+        source: '/:locale(vi|en)/:path+',
+        destination: '/:path+',
         permanent: true
       },
       {
-        source: '/vi/:level(n5|n4)/vocabulary',
-        destination: '/vi/vocabulary',
+        source: '/:level(n5|n4)/vocabulary',
+        destination: '/vocabulary',
         permanent: true
       },
       {
@@ -37,40 +40,20 @@ const nextConfig: NextConfig = {
         permanent: true
       },
       {
-        source: '/vi/n5/sentences',
-        destination: '/vi/n5/lesson-1/sentences',
-        permanent: true
-      },
-      {
-        source: '/vi/n4/sentences',
-        destination: '/vi/n4/lesson-26/sentences',
-        permanent: true
-      },
-      {
         source: '/flashcards/review',
         destination: '/review',
-        permanent: true
-      },
-      {
-        source: '/vi/flashcards/review',
-        destination: '/vi/review',
         permanent: true
       },
       {
         source: '/:path(drive|sync)',
         destination: '/',
         permanent: true
-      },
-      {
-        source: '/vi/:path(drive|sync)',
-        destination: '/vi',
-        permanent: true
       }
     ];
   }
   // Runs on a server (Vercel): routes are still statically pre-rendered
-  // (`generateStaticParams`), and `proxy.ts` keeps English at the root while
-  // Vietnamese lives under `/vi` - so there is no `output: 'export'`.
+  // (`generateStaticParams`), and `proxy.ts` maps root URLs to the
+  // `[locale]` segment - so there is no `output: 'export'`.
 };
 
 export default withSentryConfig(withNextIntl(nextConfig), {

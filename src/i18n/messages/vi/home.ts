@@ -1,6 +1,6 @@
 export const home = {
   title: 'Học tiếng Nhật cùng Nihongoes',
-  intro: 'Miễn phí và song ngữ Anh - Việt, từ chữ kana đầu tiên đến các khóa JLPT.',
+  intro: 'Miễn phí, từ chữ kana đầu tiên đến các khóa JLPT.',
   hiraganaDescription: 'Học bảng âm cơ bản dùng cho từ tiếng Nhật thuần.',
   katakanaDescription: 'Học bảng chữ dùng cho từ mượn và nhấn mạnh.',
   combinedDescription: 'So sánh hiragana và katakana của cùng một âm.',

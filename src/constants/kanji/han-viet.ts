@@ -1,5 +1,5 @@
 import type {
-  Bilingual,
+  ViText,
   KanjiExample,
   KanjiExampleKanji,
   KanjiLesson,
@@ -133,64 +133,58 @@ export function buildHanVietMap(lessons: KanjiLesson[]): Map<string, string> {
  * a word's kanji list can still show them (stored like a card meaning: `hán-việt - nghĩa`).
  * A kanji card always wins over this list; add a kanji here only when it has no card.
  */
-const EXTRA_KANJI_MEANINGS: Record<string, Bilingual> = {
-  吊: { en: 'hang, suspend', vi: 'điếu - treo, treo lủng lẳng' },
-  祷: { en: 'prayer, pray', vi: 'đảo - cầu nguyện, khấn vái' },
-  壺: { en: 'jar, pot; deep pool', vi: 'hồ - cái hũ, cái bình; vực nước sâu' },
-  怯: { en: 'fear, timidity', vi: 'khiếp - sợ hãi, nhút nhát' },
-  珊: { en: 'coral', vi: 'san - san hô' },
-  瑚: { en: 'coral', vi: 'hô - san hô' },
-  噌: { en: 'used in 味噌 (miso)', vi: 'tằng - chữ dùng trong 味噌 (tương miso)' },
-  饉: { en: 'famine, crop failure', vi: 'cận - mất mùa, nạn đói' },
-  訥: { en: 'slow of speech', vi: 'nột - ăn nói chậm chạp, vụng về' },
-  竪: { en: 'vertical, upright', vi: 'thụ - dựng đứng, theo chiều dọc' },
-  剽: { en: 'rob, plunder; nimble', vi: 'phiêu - cướp đoạt; nhanh nhẹn' },
-  苟: { en: 'makeshift, careless', vi: 'cẩu - tạm bợ, cẩu thả' },
-  祚: { en: 'blessing; the throne', vi: 'tộ - phúc lộc; ngôi vua' },
-  禄: { en: 'stipend, fortune', vi: 'lộc - bổng lộc, lương bổng' },
-  淘: { en: 'wash out, sift', vi: 'đào - đãi, gạn lọc' },
-  茸: { en: 'mushroom', vi: 'nhung - cây nấm' },
-  嗚: { en: 'sigh, sob', vi: 'ô - tiếng than thở, tiếng nấc' },
-  杖: { en: 'staff, cane', vi: 'trượng - cây gậy' },
-  膿: { en: 'pus', vi: 'nùng - mủ (ở vết thương)' },
-  柑: { en: 'citrus', vi: 'cam - cây có múi (cam, quýt)' },
-  颯: { en: 'whoosh of wind; brisk', vi: 'táp - gió thổi vù vù; nhanh nhẹn' },
-  鼬: { en: 'weasel', vi: 'dứu - con chồn' },
-  煉: { en: 'smelt, temper; knead', vi: 'luyện - nung, luyện (kim loại); nhào trộn' },
-  玻: { en: 'glass (in 玻璃)', vi: 'pha - thủy tinh (trong 玻璃)' },
-  蒙: { en: 'ignorance, darkness; Mongolia', vi: 'mông - mờ tối, ngu muội; Mông Cổ' },
-  繍: { en: 'embroider', vi: 'tú - thêu, đồ thêu' },
-  鯉: { en: 'carp', vi: 'lý - cá chép' },
-  謔: { en: 'joke, jest', vi: 'hước - đùa cợt, bông đùa' },
-  咤: { en: 'scold, shout', vi: 'trá - quát mắng' },
-  婪: { en: 'greedy', vi: 'lam - tham lam' },
-  糊: { en: 'paste, glue; vague', vi: 'hồ - hồ dán; mơ hồ' },
-  勒: { en: 'bridle; restrain', vi: 'lặc - dây cương ngựa; kiềm chế' },
-  伊: {
-    en: 'that person; used in names (伊藤, Italy)',
-    vi: 'y - người ấy; chữ dùng trong tên (伊藤, nước Ý)'
-  },
-  祇: { en: 'earthly deity', vi: 'kỳ - thần đất, thần linh' },
-  苑: { en: 'garden, park', vi: 'uyển - khu vườn, vườn thượng uyển' },
-  咳: { en: 'cough', vi: 'khái - ho, cơn ho' },
-  嘘: { en: 'lie, falsehood', vi: 'hư - lời nói dối' },
-  熨: { en: 'iron (clothes)', vi: 'uất - là, ủi (quần áo)' },
-  彦: {
-    en: 'accomplished young man (in male names)',
-    vi: 'ngạn - chàng trai tài giỏi (dùng trong tên nam)'
-  },
-  碗: { en: 'bowl', vi: 'oản - cái bát, cái chén' },
-  揃: { en: 'be complete, match, gather', vi: 'tiễn - đủ bộ, đồng đều, gom cho đủ' },
-  牡: { en: 'male (animal)', vi: 'mẫu - con đực (động vật)' },
-  炒: { en: 'stir-fry, roast', vi: 'sao - xào, rang' },
-  諺: { en: 'proverb', vi: 'ngạn - tục ngữ' },
-  鼠: { en: 'mouse, rat', vi: 'thử - con chuột' },
-  鋲: { en: 'tack, rivet', vi: 'đinh ghim, đinh tán' },
-  叶: { en: 'come true, be granted', vi: 'hiệp - (ước mơ) thành hiện thực' }
+const EXTRA_KANJI_MEANINGS: Record<string, ViText> = {
+  吊: { vi: 'điếu - treo, treo lủng lẳng' },
+  祷: { vi: 'đảo - cầu nguyện, khấn vái' },
+  壺: { vi: 'hồ - cái hũ, cái bình; vực nước sâu' },
+  怯: { vi: 'khiếp - sợ hãi, nhút nhát' },
+  珊: { vi: 'san - san hô' },
+  瑚: { vi: 'hô - san hô' },
+  噌: { vi: 'tằng - chữ dùng trong 味噌 (tương miso)' },
+  饉: { vi: 'cận - mất mùa, nạn đói' },
+  訥: { vi: 'nột - ăn nói chậm chạp, vụng về' },
+  竪: { vi: 'thụ - dựng đứng, theo chiều dọc' },
+  剽: { vi: 'phiêu - cướp đoạt; nhanh nhẹn' },
+  苟: { vi: 'cẩu - tạm bợ, cẩu thả' },
+  祚: { vi: 'tộ - phúc lộc; ngôi vua' },
+  禄: { vi: 'lộc - bổng lộc, lương bổng' },
+  淘: { vi: 'đào - đãi, gạn lọc' },
+  茸: { vi: 'nhung - cây nấm' },
+  嗚: { vi: 'ô - tiếng than thở, tiếng nấc' },
+  杖: { vi: 'trượng - cây gậy' },
+  膿: { vi: 'nùng - mủ (ở vết thương)' },
+  柑: { vi: 'cam - cây có múi (cam, quýt)' },
+  颯: { vi: 'táp - gió thổi vù vù; nhanh nhẹn' },
+  鼬: { vi: 'dứu - con chồn' },
+  煉: { vi: 'luyện - nung, luyện (kim loại); nhào trộn' },
+  玻: { vi: 'pha - thủy tinh (trong 玻璃)' },
+  蒙: { vi: 'mông - mờ tối, ngu muội; Mông Cổ' },
+  繍: { vi: 'tú - thêu, đồ thêu' },
+  鯉: { vi: 'lý - cá chép' },
+  謔: { vi: 'hước - đùa cợt, bông đùa' },
+  咤: { vi: 'trá - quát mắng' },
+  婪: { vi: 'lam - tham lam' },
+  糊: { vi: 'hồ - hồ dán; mơ hồ' },
+  勒: { vi: 'lặc - dây cương ngựa; kiềm chế' },
+  伊: { vi: 'y - người ấy; chữ dùng trong tên (伊藤, nước Ý)' },
+  祇: { vi: 'kỳ - thần đất, thần linh' },
+  苑: { vi: 'uyển - khu vườn, vườn thượng uyển' },
+  咳: { vi: 'khái - ho, cơn ho' },
+  嘘: { vi: 'hư - lời nói dối' },
+  熨: { vi: 'uất - là, ủi (quần áo)' },
+  彦: { vi: 'ngạn - chàng trai tài giỏi (dùng trong tên nam)' },
+  碗: { vi: 'oản - cái bát, cái chén' },
+  揃: { vi: 'tiễn - đủ bộ, đồng đều, gom cho đủ' },
+  牡: { vi: 'mẫu - con đực (động vật)' },
+  炒: { vi: 'sao - xào, rang' },
+  諺: { vi: 'ngạn - tục ngữ' },
+  鼠: { vi: 'thử - con chuột' },
+  鋲: { vi: 'đinh ghim, đinh tán' },
+  叶: { vi: 'hiệp - (ước mơ) thành hiện thực' }
 };
 
-export function buildMeaningMap(lessons: KanjiLesson[]): Map<string, Bilingual> {
-  const map = new Map<string, Bilingual>();
+export function buildMeaningMap(lessons: KanjiLesson[]): Map<string, ViText> {
+  const map = new Map<string, ViText>();
 
   for (const lesson of lessons) {
     for (const entry of lesson.kanji) {
@@ -216,7 +210,7 @@ export function buildMeaningMap(lessons: KanjiLesson[]): Map<string, Bilingual> 
 export function exampleKanji(
   example: KanjiExample,
   hanVietMap: Map<string, string>,
-  meanings: Map<string, Bilingual>
+  meanings: Map<string, ViText>
 ): KanjiExampleKanji[] {
   const seen = new Set<string>();
   const result: KanjiExampleKanji[] = [];
@@ -309,7 +303,7 @@ export function exampleHanViet(example: KanjiExample, map: Map<string, string>):
 export function withHanViet(
   lessons: KanjiLesson[],
   map: Map<string, string>,
-  meanings: Map<string, Bilingual>
+  meanings: Map<string, ViText>
 ) {
   return lessons.map((lesson) => ({
     ...lesson,

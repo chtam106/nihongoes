@@ -10,7 +10,7 @@ paths:
 - Page map (~6 pages/lesson): L26=29-34, L27=35-40, L28=41-46, … L50=173-178. Formula: pages `29+(N-26)*6` through `34+(N-26)*6`.
 - Lesson files: `src/constants/courses/n4/lessons-N.ts` exporting `n4LessonN`. Wire in `n4/index.ts` + `withSequentialNumbers([...], 26)` so ids are `lesson-26` … `lesson-50` and numbers match Minna.
 - Follow all rules in `n5-course.md` (full vocab/phrases/grammar from textbook lists, original dialogues/readings, ruby audit, reference blocks).
-- **Lesson `title` (EN + VI):** short, natural example sentence (or phrase) illustrating the lesson's key grammar pattern - NOT a grammar label/summary (e.g. `Why are you late?` / `Sao bạn đến muộn thế?`, `I got scolded by the teacher` / `Tôi bị thầy mắng`, `Allow me to carry your bag` / `Để tôi xách giúp túi cho ạ`). Save grammar descriptions for `focus` and pattern labels for grammar-point `title` fields. Keep EN/VI parallel and concise for nav/chips/SEO.
+- **Lesson `title`:** short, natural example sentence (or phrase) illustrating the lesson's key grammar pattern - NOT a grammar label/summary (e.g. `Sao bạn đến muộn thế?`, `Tôi bị thầy mắng`, `Để tôi xách giúp túi cho ạ`). Save grammar descriptions for `focus` and pattern labels for grammar-point `title` fields. Keep it concise for nav/chips/SEO.
 - After each lesson: run `pnpm run format`, `node scripts/audit-ruby.mjs` (0 issues), `pnpm run typecheck`, `pnpm run lint`; commit + push. Auto-continue to next lesson without asking.
 - **Parallel subagents:** each agent owns ONLY its `lessons-N.ts` files. Do NOT edit `n4/index.ts`: a single wiring pass merges the imports after all lesson files exist (`scripts/audit-ruby.mjs` already scans `lessons-26.ts` to `lessons-50.ts`).
 - Do NOT merge PRs unless explicitly asked.

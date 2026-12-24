@@ -14,6 +14,7 @@ import { MOCK_TEST_IDS, isMockLevel } from '@/constants/mock-tests/paths.ts';
 import type { TranslateFn } from '@/i18n/language-context.ts';
 import type { Locale } from '@/types/i18n.ts';
 
+/** Pages saved before the site became Vietnamese only may still hold a `/vi` prefix. */
 const LOCALE_PREFIX = /^\/(en|vi)(?=\/|$)/;
 const LESSON = /^lesson-(\d+)$/;
 

@@ -78,13 +78,13 @@ function alphabetSortKey(collectionId: string): number {
 function defaultCollectionGroupLabel(key: string, locale: Locale): string {
   switch (key) {
     case 'alphabet':
-      return locale === 'vi' ? 'Bảng chữ cái' : 'Alphabet';
+      return 'Bảng chữ cái';
     case 'n5':
       return 'JLPT N5';
     case 'n4':
       return 'JLPT N4';
     case 'radicals':
-      return locale === 'vi' ? 'Bộ thủ kanji' : 'Kanji radicals';
+      return 'Bộ thủ kanji';
     default: {
       const meta = KANJI_TRACK_META.find((track) => track.slug === key);
 
@@ -168,12 +168,7 @@ export function groupDefaultCollections(
 
     return {
       key,
-      title:
-        key === 'other'
-          ? locale === 'vi'
-            ? 'Khác'
-            : 'Other'
-          : defaultCollectionGroupLabel(key, locale),
+      title: key === 'other' ? 'Khác' : defaultCollectionGroupLabel(key, locale),
       collections: groupCollections
     };
   });

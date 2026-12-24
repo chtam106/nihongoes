@@ -78,8 +78,8 @@ export function VocabIndexPage({ defaults, kanjiGlosses }: VocabIndexPageProps) 
       card.lessonNumber >= prefs.from &&
       card.lessonNumber <= prefs.to &&
       (!needle ||
-        [card.item.kana, card.item.kanji ?? '', card.item.meaning.vi, card.item.meaning.en].some(
-          (text) => searchKey(text).includes(needle)
+        [card.item.kana, card.item.kanji ?? '', card.item.meaning.vi].some((text) =>
+          searchKey(text).includes(needle)
         ) ||
         matchesRomaji(cachedRomajiKeys(card.item.kana), romajiNeedle))
   );

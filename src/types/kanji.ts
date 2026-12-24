@@ -1,6 +1,6 @@
-import type { Bilingual } from '@/types/course.ts';
+import type { ViText } from '@/types/course.ts';
 
-export type { Bilingual };
+export type { ViText };
 
 /**
  * One run of an example word paired with its reading, so a kanji and the exact
@@ -23,7 +23,7 @@ export type KanjiExampleKanji = {
   /** Hán-Việt of the kanji (lowercase), when known. */
   hanViet?: string;
   /** The kanji's card meaning (`meaning.vi` is `hán-việt - nghĩa`); missing for a kanji with no card. */
-  meaning?: Bilingual;
+  meaning?: ViText;
 };
 
 /** Kanji (char) to its Hán-Việt and card meaning, for the kanji a page's words use. */
@@ -33,7 +33,7 @@ export type KanjiGlossMap = Record<string, KanjiExampleKanji>;
 export type KanjiExample = {
   /** The word split into kanji/kana runs, each with its reading. */
   parts: KanjiReadingPart[];
-  meaning: Bilingual;
+  meaning: ViText;
   /**
    * Hán-Việt of the word (lowercase, one syllable per kanji, e.g. `nhất nguyệt`).
    * Leave it out in `lessons.ts`: `tracks.ts` fills it in from the kanji cards
@@ -77,7 +77,7 @@ export type KanjiComponent =
 export type KanjiEntry = {
   /** The kanji character itself, e.g. 一. */
   char: string;
-  meaning: Bilingual;
+  meaning: ViText;
   /** On'yomi readings, conventionally in katakana (e.g. イチ). */
   onyomi: string[];
   /** Kun'yomi readings in hiragana; okurigana is marked after a dot (e.g. ひと.つ). */
@@ -90,15 +90,15 @@ export type KanjiEntry = {
    */
   parts: KanjiComponent[];
   /** Optional memory aid, e.g. "person 亻 resting by a tree 木 = rest". Only set when there is a good one. */
-  mnemonic?: Bilingual;
+  mnemonic?: ViText;
   /** Optional usage note (reading caveats, common confusions, when to use which reading, etc.). */
-  note?: Bilingual;
+  note?: ViText;
   examples: KanjiExample[];
 };
 
 export type KanjiLesson = {
   id: string;
   number: number;
-  title: Bilingual;
+  title: ViText;
   kanji: KanjiEntry[];
 };

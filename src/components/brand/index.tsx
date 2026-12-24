@@ -4,7 +4,7 @@ import { alpha } from '@mui/material/styles';
 import { routes } from '@/constants/routes.ts';
 import { SITE_NAME } from '@/constants/site.ts';
 
-// The brand slogan stays in English regardless of the selected locale.
+// The brand slogan stays in English (per the user's choice).
 const SLOGAN = 'Learn Japanese';
 // Light sakura pink the wordmark gradient fades into from `primary.main`.
 const BRAND_GRADIENT_END = '#F08BAE';

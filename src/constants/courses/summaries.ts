@@ -1,4 +1,4 @@
-import type { Bilingual, CourseLevel } from './types.ts';
+import type { ViText, CourseLevel } from './types.ts';
 import { COURSE_LEVELS } from './levels.ts';
 
 // Lightweight course metadata (name + subtitle) used by always-loaded surfaces:
@@ -10,26 +10,20 @@ import { COURSE_LEVELS } from './levels.ts';
 
 export type CourseSummary = {
   level: CourseLevel;
-  name: Bilingual;
-  subtitle: Bilingual;
+  name: ViText;
+  subtitle: ViText;
 };
 
 const summaryByLevel: Record<CourseLevel, CourseSummary> = {
   n5: {
     level: 'n5',
-    name: { en: 'JLPT N5 Course', vi: 'Khóa học JLPT N5' },
-    subtitle: {
-      en: 'Build a solid foundation, one lesson at a time.',
-      vi: 'Xây nền tảng vững chắc, từng bài một.'
-    }
+    name: { vi: 'Khóa học JLPT N5' },
+    subtitle: { vi: 'Xây nền tảng vững chắc, từng bài một.' }
   },
   n4: {
     level: 'n4',
-    name: { en: 'JLPT N4 Course', vi: 'Khóa học JLPT N4' },
-    subtitle: {
-      en: 'Minna no Nihongo Shokyu II - lessons 26 through 50.',
-      vi: 'Minna no Nihongo Sơ cấp II - bài 26 đến 50.'
-    }
+    name: { vi: 'Khóa học JLPT N4' },
+    subtitle: { vi: 'Minna no Nihongo Sơ cấp II - bài 26 đến 50.' }
   }
 };
 

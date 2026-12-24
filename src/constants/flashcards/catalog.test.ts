@@ -66,18 +66,16 @@ describe('grammar flashcards', () => {
   it('never repeats a card sentence or its meaning within a lesson', () => {
     const seen = new Set<string>();
     const repeated = allCardSentences().flatMap(({ lesson, sentence }) =>
-      [
-        `${lesson} ${rubyPlain(sentence.ja)}`,
-        `${lesson} ${sentence.meaning.vi}`,
-        `${lesson} ${sentence.meaning.en}`
-      ].filter((key) => (seen.has(key) ? true : (seen.add(key), false)))
+      [`${lesson} ${rubyPlain(sentence.ja)}`, `${lesson} ${sentence.meaning.vi}`].filter((key) =>
+        seen.has(key) ? true : (seen.add(key), false)
+      )
     );
 
     expect(repeated).toEqual([]);
   });
 
   // The meaning face cannot tell 会った from 会いました, so a plain-form card says it is casual.
-  it('marks every plain-form card sentence as casual in both meanings', () => {
+  it('marks every plain-form card sentence as casual in its meaning', () => {
     // A polite reason (〜ましたから) and a polite refusal left hanging (すみません、ちょっと……) are not plain.
     const polite =
       /(?:(ます|ました|ません|ませんでした|ましょう|です|でした|ください|でしょう|なさい)(から)?(か|ね|よ|よね)?|……)[。？！]*$/;
@@ -86,8 +84,7 @@ describe('grammar flashcards', () => {
       .filter(
         ({ sentence }) =>
           // The note may also name the question it answers: (trả lời câu "...", nói thân mật).
-          !/[(,] ?nói thân mật\)$/.test(sentence.meaning.vi) ||
-          !/[(,] ?casual\)$/.test(sentence.meaning.en)
+          !/[(,] ?nói thân mật\)$/.test(sentence.meaning.vi)
       )
       .map(({ lesson, sentence }) => `L${lesson} ${rubyPlain(sentence.ja)}`);
 

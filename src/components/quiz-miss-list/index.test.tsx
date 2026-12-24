@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
 import type { ReactElement } from 'react';
 import { NextIntlClientProvider } from 'next-intl';
-import { enMessages } from '@/i18n/messages/en/index.ts';
+import { viMessages } from '@/i18n/messages/vi/index.ts';
 import { QuizMissList, type QuizMiss } from '@/components/quiz-miss-list';
 import { FlashcardDefaultsProvider } from '@/features/flashcards/flashcard-defaults.tsx';
 import { SaveCardProvider } from '@/features/flashcards/save-card-gesture.tsx';
@@ -25,7 +25,7 @@ vi.mock('next/navigation', () => ({
 
 function renderWithI18n(ui: ReactElement) {
   return render(
-    <NextIntlClientProvider locale="en" messages={enMessages}>
+    <NextIntlClientProvider locale="vi" messages={viMessages}>
       {ui}
     </NextIntlClientProvider>
   );
@@ -41,12 +41,12 @@ describe('QuizMissList', () => {
   it('lists the missed prompt and the correct answer', () => {
     renderWithI18n(<QuizMissList misses={[missedWord]} />);
 
-    expect(screen.getByRole('heading', { name: 'Missed questions' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Câu chọn sai' })).toBeInTheDocument();
     expect(screen.getByText('水')).toBeInTheDocument();
-    expect(screen.getByText(/Correct answer:/)).toBeInTheDocument();
+    expect(screen.getByText(/Đáp án đúng:/)).toBeInTheDocument();
     expect(screen.getByText('water')).toBeInTheDocument();
     expect(screen.queryByText(/You chose:/)).not.toBeInTheDocument();
-    expect(screen.queryByRole('button', { name: 'Play pronunciation' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Nghe phát âm' })).not.toBeInTheDocument();
   });
 
   it('puts one save icon before the missed word', () => {
@@ -63,13 +63,15 @@ describe('QuizMissList', () => {
       </FlashcardDefaultsProvider>
     );
 
-    expect(screen.getByRole('heading', { name: 'Missed questions' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Câu chọn sai' })).toBeInTheDocument();
     expect(screen.queryByText(/come back tomorrow/i)).not.toBeInTheDocument();
-    const save = screen.getByRole('button', { name: 'Add to flashcards' });
+    const save = screen.getByRole('button', { name: 'Thêm vào Flashcards' });
     const prompt = screen.getByText('水');
 
     expect(save.compareDocumentPosition(prompt) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
-    expect(screen.queryByRole('button', { name: 'Add all to flashcards' })).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole('button', { name: 'Thêm tất cả vào Flashcards' })
+    ).not.toBeInTheDocument();
   });
 
   it('offers add all only when more than one question was missed', () => {
@@ -88,8 +90,8 @@ describe('QuizMissList', () => {
       </FlashcardDefaultsProvider>
     );
 
-    fireEvent.click(screen.getByRole('button', { name: 'Add all to flashcards' }));
-    expect(screen.getByRole('dialog', { name: 'Save to...' })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Thêm tất cả vào Flashcards' }));
+    expect(screen.getByRole('dialog', { name: 'Lưu vào...' })).toBeInTheDocument();
   });
 
   it('puts the save icon before the kanji when the prompt is a meaning', () => {
@@ -108,9 +110,9 @@ describe('QuizMissList', () => {
       </FlashcardDefaultsProvider>
     );
 
-    const save = screen.getByRole('button', { name: 'Add to flashcards' });
+    const save = screen.getByRole('button', { name: 'Thêm vào Flashcards' });
     const kanji = screen.getByText('水');
-    const label = screen.getByText(/Correct answer:/);
+    const label = screen.getByText(/Đáp án đúng:/);
 
     expect(label.compareDocumentPosition(save) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(save.compareDocumentPosition(kanji) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();

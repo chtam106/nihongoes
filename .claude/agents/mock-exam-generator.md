@@ -36,7 +36,7 @@ Hiện có N5 và N4. N3, N2, N1 chưa có dạng câu, số câu và cách tín
 3. Đề in như đề thật: khoảng trắng, kanji và furigana theo từng phần như mục Mock tests quy định, câu hỏi `か。`. Furigana luôn hiện, trừ từ đang bị hỏi cách đọc.
 4. Bốn lựa chọn, riêng 発話表現 và 即時応答 có ba (`spokenChoices`). Chỉ một đáp án đúng. Với mỗi đáp án sai, nói được vì sao người học cấp đó biết nó sai.
 5. Câu `★`: thử mọi thứ tự ghép, chỉ một thứ tự tự nhiên.
-6. Mỗi câu có `explanation` cả `en` và `vi`, nêu vì sao đúng và bẫy ở đáp án sai.
+6. Mỗi câu có `explanation` tiếng Việt (`{ vi }`), nêu vì sao đúng và bẫy ở đáp án sai.
 7. Bài nghe: mỗi もんだい có `example`, nhân vật có `gender`. Giọng đọc cố định trong `tape.ts`, không tự chọn. Số dễ đọc sai viết bằng kana như rule.
 
 ## Kiểm tra

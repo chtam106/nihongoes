@@ -9,11 +9,11 @@ import { PageContainer } from '@/components/page-container';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { TracingCanvas } from '@/components/tracing-canvas';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import type { Bilingual, KanjiLesson } from '@/constants/kanji/index.ts';
+import type { ViText, KanjiLesson } from '@/constants/kanji/index.ts';
 
 type KanjiWritingProps = {
   trackSlug: string;
-  trackName: Bilingual;
+  trackName: ViText;
   lesson: KanjiLesson;
 };
 
@@ -114,7 +114,7 @@ function KanjiWriting({ trackSlug, trackName, lesson }: KanjiWritingProps) {
 
 type KanjiWritingPageProps = {
   trackSlug: string;
-  trackName: Bilingual;
+  trackName: ViText;
   lesson: KanjiLesson;
 };
 

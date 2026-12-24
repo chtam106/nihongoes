@@ -12,12 +12,11 @@
  *
  *   pnpm lesson:learners <out-dir> --lesson 14 --url http://localhost:3000
  *   pnpm lesson:learners <out-dir> --lesson 14 --changed 2,14   (default: the lesson itself)
- *   pnpm lesson:learners <out-dir> --lesson 14 --locale vi      (default: both)
- *   pnpm lesson:learners <out-dir> --lesson 14 --exam-vi vi.txt --exam-en en.txt
+ *   pnpm lesson:learners <out-dir> --lesson 14 --exam-vi vi.txt
  *   pnpm lesson:learners --encode exam.txt                    (prints an exam file encoded)
  *   pnpm lesson:learners --decode "fudimo fokorika."
  *
- * Writes <out-dir>/vi and <out-dir>/en (lesson-NN.txt and exam.txt: all a learner may read) and
+ * Writes <out-dir>/vi (lesson-NN.txt and exam.txt: all a learner may read) and
  * <out-dir>/original (the same pages in Japanese, for the teacher). In an exam file, Japanese goes
  * in kana between ‹ and ›; keep the answer key out of these folders. Needs Chrome or Edge.
  *
@@ -38,9 +37,7 @@ const { values, positionals } = parseArgs({
     url: { type: 'string', default: 'http://localhost:3000' },
     changed: { type: 'string' },
     encode: { type: 'string' },
-    locale: { type: 'string' },
     'exam-vi': { type: 'string' },
-    'exam-en': { type: 'string' },
     decode: { type: 'string' }
   }
 });
@@ -210,15 +207,15 @@ function withSpeakerNames(lines: string[], lesson: Lesson): string[] {
  * The reading practice page shows one question at a time, so its text comes from the data: every
  * passage and question the learner gets to see, in order.
  */
-function readingScreens(lesson: Lesson, locale: 'en' | 'vi'): string[] {
+function readingScreens(lesson: Lesson): string[] {
   const shown = (text = '') => text.replace(/\s+/g, '');
   return (lesson.reading ?? []).flatMap((passage) => [
-    `# ${locale === 'vi' ? 'Luyện đọc hiểu' : 'Reading practice'}: ${shown(passage.titleJa)}`,
-    passage.title[locale],
-    ...passage.lines.flatMap((line) => [shown(line.ja), line.meaning[locale]]),
+    `# Luyện đọc hiểu: ${shown(passage.titleJa)}`,
+    passage.title.vi,
+    ...passage.lines.flatMap((line) => [shown(line.ja), line.meaning.vi]),
     ...passage.questions.flatMap((question, index) => [
-      `${index + 1}. ${shown(question.ja)} ${question.question[locale]}`,
-      ...question.choices.map((choice) => `- ${shown(choice.ja)} ${choice.label[locale]}`)
+      `${index + 1}. ${shown(question.ja)} ${question.question.vi}`,
+      ...question.choices.map((choice) => `- ${shown(choice.ja)} ${choice.label.vi}`)
     ])
   ]);
 }
@@ -372,7 +369,7 @@ if (values.decode) {
   const text = readFileSync(values.encode, 'utf8');
   console.log(text.replace(/‹([^›]*)›/g, (_, japanese: string) => encode(japanese)));
 } else if (!positionals[0] || !values.lesson) {
-  console.error('Usage: pnpm lesson:learners <out-dir> --lesson N [--exam-vi f] [--exam-en f]');
+  console.error('Usage: pnpm lesson:learners <out-dir> --lesson N [--exam-vi f]');
   process.exit(1);
 } else {
   const outDir = positionals[0];
@@ -386,10 +383,12 @@ if (values.decode) {
     .catch(() => chromium.launch({ channel: 'msedge' }));
   mkdirSync(join(outDir, 'original'), { recursive: true });
 
-  const writeLocale = async (locale: 'vi' | 'en') => {
+  const locale = 'vi';
+  const writeLessons = async () => {
     const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await context.newPage();
-    const base = locale === 'vi' ? '/vi' : '';
+    // `/vi` works on every build: the Vietnamese-only site redirects it to the root.
+    const base = '/vi';
     mkdirSync(join(outDir, locale), { recursive: true });
 
     for (const lesson of lessons) {
@@ -401,7 +400,7 @@ if (values.decode) {
       // Pages the lesson sends the learner to: its guides, then its reading practice.
       const guides = lesson.grammar.flatMap((point) => (point.link ? [point.link.href] : []));
       for (const href of new Set(guides)) lines.push(...(await screenOf(page, base + href, site)));
-      lines.push(...readingScreens(lesson, locale));
+      lines.push(...readingScreens(lesson));
 
       const name = `lesson-${String(lesson.number).padStart(2, '0')}.txt`;
       const number = (line: string, index: number) => `[${lesson.number}.${index + 1}] ${line}`;
@@ -412,7 +411,7 @@ if (values.decode) {
       );
     }
     await context.close();
-    const exam = values[`exam-${locale}`];
+    const exam = values['exam-vi'];
     if (exam) {
       const text = readFileSync(exam, 'utf8');
       writeFileSync(
@@ -421,7 +420,6 @@ if (values.decode) {
       );
     }
   };
-  const locales = (['vi', 'en'] as const).filter((locale) => (values.locale ?? locale) === locale);
-  await Promise.all(locales.map(writeLocale));
+  await writeLessons();
   await browser.close();
 }

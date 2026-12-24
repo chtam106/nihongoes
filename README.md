@@ -4,7 +4,7 @@ A free Japanese learning app.
 
 **Live site: [nihongoes.com](https://nihongoes.com)**
 
-Bilingual content (English and Vietnamese), interactive exercises, recorded kana audio, VOICEVOX voices for lesson Japanese (Web Speech API as fallback), and per-page pre-rendered content for SEO.
+Vietnamese content, interactive exercises, recorded kana audio, VOICEVOX voices for lesson Japanese (Web Speech API as fallback), and per-page pre-rendered content for SEO.
 
 ## Learning Tracks
 
@@ -25,7 +25,7 @@ Bilingual content (English and Vietnamese), interactive exercises, recorded kana
 
 ## Course Features
 
-- Vocabulary with furigana, kana, romaji, and a bilingual meaning
+- Vocabulary with furigana, kana, romaji, and a Vietnamese meaning
 - Grammar points with highlighted patterns and speakable examples
 - Per lesson: vocabulary quiz (match and multiple choice), grammar quiz, reading, and kanji writing
 - A vocabulary index per level, with printable duplex flashcards
@@ -102,12 +102,12 @@ src/app/
   layout.tsx             passthrough root (global metadata)
   not-found.tsx          404 page
   sitemap.ts             sitemap
-  [locale]/              routes for en (root) and vi (/vi)
+  [locale]/              every route (one locale, vi, hidden from the URL)
     layout.tsx           html, next-intl, MUI cache, app chrome
     alphabet/**          charts and exercises
     [jlptLevel]/**       course, lesson, vocab index, intro, reference
     kanji/**             hub, tracks, lessons, quiz, writing, radicals
-src/proxy.ts             next-intl middleware: English at /, Vietnamese under /vi
+src/proxy.ts             next-intl middleware: root URLs onto the [locale] segment
 src/constants/courses/   n5 and n4 lesson content
 src/constants/kanji/     tracks, lessons, radicals
 src/features/            alphabet exercises, course quiz UI, N5 intro and reference
@@ -118,13 +118,12 @@ src/i18n/                next-intl routing, messages, SEO
 ## Routing & i18n
 
 - File-based routing under `src/app/[locale]/**`. Each route file is a server
-  component: `generateStaticParams` (both locales) + `generateMetadata`, with
+  component: `generateStaticParams` + `generateMetadata`, with
   the view inlined or in a colocated `_components/` folder. Shared clusters
   stay in `src/features/`.
-- `src/proxy.ts` (next-intl) maps public URLs onto the `[locale]` segment:
-  - English at the root: `/`, `/alphabet`, `/n5/lesson-1`, `/n4/lesson-26`, ...
-  - Vietnamese under `/vi`: `/vi/alphabet`, `/vi/n5/lesson-1`, ...
-  - `/en/...` redirects to the unprefixed URL.
+- The site is Vietnamese only, at the root (`/`, `/n5/lesson-1`, ...).
+  `src/proxy.ts` (next-intl) maps those URLs onto the `[locale]` segment, and
+  `next.config.ts` redirects old `/vi/...` and `/en/...` links to them.
 - Course routes: `/<level>`, `/<level>/vocabulary`, `/<level>/<lesson-id>`,
   and `.../vocabulary|grammar|reading|writing`. N5 also has `/n5/intro` and
   `/n5/reference`.
@@ -136,8 +135,8 @@ src/i18n/                next-intl routing, messages, SEO
 ## Deployment (Vercel)
 
 Nihongoes is a Next.js (App Router) app deployed on Vercel. It runs on a Node
-server (required by `proxy.ts`, which keeps English at the root and Vietnamese
-under `/vi`); every route is still statically pre-rendered (SSG). Vercel
+server (required by `proxy.ts`, which serves the root URLs from the
+`[locale]` segment); every route is still statically pre-rendered (SSG). Vercel
 auto-detects Next.js: connect the repo and set the `SENTRY_AUTH_TOKEN` env var
 for source map upload. The custom domain is configured in the Vercel dashboard.
 

@@ -33,7 +33,7 @@ export function ReferenceArticleView({ article }: ReferenceArticleViewProps) {
         ))}
 
         {article.subsections?.map((subsection) => (
-          <Box key={subsection.title.en}>
+          <Box key={subsection.title.vi}>
             <Heading component="h4" scale="card" sx={{ mb: 1 }}>
               {subsection.title[locale]}
             </Heading>

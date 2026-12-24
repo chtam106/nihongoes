@@ -1,21 +1,17 @@
 import { defineRouting } from 'next-intl/routing';
-import { LOCALE_COOKIE, LOCALE_COOKIE_MAX_AGE } from '@/constants/site.ts';
 
 /**
- * Single source of truth for locale routing. Mirrors the app's URL scheme:
- * English (default) at the root, Vietnamese under `/vi` (`localePrefix:
- * 'as-needed'` hides the default-locale prefix). `routing.locales` /
- * `routing.defaultLocale` are reused by the proxy, navigation, request
- * config, and static-param helpers.
+ * Single source of truth for locale routing. The site is Vietnamese only and
+ * lives at the root (`localePrefix: 'as-needed'` hides the prefix); old `/vi`
+ * and `/en` links are redirected in `next.config.ts`. With one locale there is
+ * nothing to detect or remember, so the cookie, `Accept-Language` detection
+ * and hreflang headers are off.
  */
 export const routing = defineRouting({
-  locales: ['en', 'vi'],
-  defaultLocale: 'en',
+  locales: ['vi'],
+  defaultLocale: 'vi',
   localePrefix: 'as-needed',
-  // A session cookie disappears when the window closes, so a chosen locale
-  // would fall back to English on the next visit.
-  localeCookie: {
-    name: LOCALE_COOKIE,
-    maxAge: LOCALE_COOKIE_MAX_AGE
-  }
+  localeCookie: false,
+  localeDetection: false,
+  alternateLinks: false
 });

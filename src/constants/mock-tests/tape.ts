@@ -3,7 +3,7 @@
  * Pure (no React), so `scripts/voicevox-audio.ts` makes one clip per line from the same texts
  * the page speaks, and the pauses stay in code: change them here, no clip is remade.
  */
-import type { Bilingual } from '@/types/course.ts';
+import type { ViText } from '@/types/course.ts';
 import type { MockMondai, MockQuestion, MockSection, MockTest } from '@/types/mock-test.ts';
 import type { DialoguePlayLine } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
@@ -39,14 +39,10 @@ const ANNOUNCEMENT_PAUSE_MS = 2000;
 const TAPE_OPENING =
   'これから ちょうかいの しけんを はじめます。もんだいようしを あけて ください。もんだいようしに メモを とっても いいです。';
 const TAPE_CLOSING = 'これで ちょうかいの しけんを おわります。';
-const TAPE_OPENING_TRANSLATION: Bilingual = {
-  en: 'The listening test begins now. Please open the question booklet. You may take notes in it.',
+const TAPE_OPENING_TRANSLATION: ViText = {
   vi: 'Phần thi nghe bắt đầu. Hãy mở tập đề. Bạn có thể ghi chú vào tập đề.'
 };
-const TAPE_CLOSING_TRANSLATION: Bilingual = {
-  en: 'This is the end of the listening test.',
-  vi: 'Phần thi nghe kết thúc tại đây.'
-};
+const TAPE_CLOSING_TRANSLATION: ViText = { vi: 'Phần thi nghe kết thúc tại đây.' };
 /** How the real test reads the numbers before spoken choices. */
 const CHOICE_NUMBERS = ['いち', 'に', 'さん', 'よん'];
 
@@ -57,11 +53,10 @@ function exampleAnswerText(mondaiNumber: number, answer: number): string {
   return `いちばん いい ものは ${choice}です。かいとうようしの もんだい${mondaiNumber}の れいの ところを みて ください。いちばん いい ものは ${choice}ですから、こたえは このように かきます。では、はじめます。`;
 }
 
-function exampleAnswerTranslation(mondaiNumber: number, answer: number): Bilingual {
+function exampleAnswerTranslation(mondaiNumber: number, answer: number): ViText {
   const n = answer + 1;
 
   return {
-    en: `The best answer is number ${n}. Look at the example for part ${mondaiNumber} on the answer sheet. The best answer is number ${n}, so it is marked like this. Now we begin.`,
     vi: `Đáp án đúng nhất là số ${n}. Hãy xem chỗ câu ví dụ của phần ${mondaiNumber} trên phiếu trả lời. Đáp án đúng nhất là số ${n}, nên đánh dấu như thế này. Bây giờ bắt đầu.`
   };
 }
@@ -160,7 +155,7 @@ export type ListeningTape = {
   /** Per line, the question it belongs to (`もんだい2 3ばん`), null in an announcement or instruction. */
   labels: (string | null)[];
   /** Per line, what an announcement, instruction or the example's narrator says; undefined on a question's lines. */
-  translations: (Bilingual | undefined)[];
+  translations: (ViText | undefined)[];
 };
 
 /**
@@ -172,8 +167,8 @@ export function listeningTapeLines(section: MockSection): ListeningTape {
   const starts = mondaiStartNumbers(section);
   const lines: DialoguePlayLine[] = [];
   const labels: (string | null)[] = [];
-  const translations: (Bilingual | undefined)[] = [];
-  const push = (line: DialoguePlayLine, label: string | null, translation?: Bilingual) => {
+  const translations: (ViText | undefined)[] = [];
+  const push = (line: DialoguePlayLine, label: string | null, translation?: ViText) => {
     lines.push(line);
     labels.push(label);
     translations.push(translation);

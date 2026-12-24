@@ -2,7 +2,7 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { NextIntlClientProvider } from 'next-intl';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { dayNumber, FLASHCARD_REVIEWS_KEY } from '@/constants/flashcards/srs.ts';
-import { enMessages } from '@/i18n/messages/en/index.ts';
+import { viMessages } from '@/i18n/messages/vi/index.ts';
 import type { KanjiLesson } from '@/types/kanji.ts';
 import KanjiQuizPage from './kanji-quiz.tsx';
 
@@ -24,10 +24,10 @@ const words = [
 const lesson: KanjiLesson = {
   id: 'lesson-1',
   number: 1,
-  title: { en: 'Numbers', vi: 'Số' },
+  title: { vi: 'Số' },
   kanji: words.map(({ char, meaning }) => ({
     char,
-    meaning: { en: meaning, vi: meaning },
+    meaning: { vi: meaning },
     onyomi: [],
     kunyomi: [],
     parts: [{ char: '一', role: 'radical', radical: 1 }],
@@ -42,12 +42,8 @@ afterEach(() => {
 describe.each([false, true])('kanji miss with existing review card: %s', (existing) => {
   it('keeps the review schedule unchanged', () => {
     render(
-      <NextIntlClientProvider locale="en" messages={enMessages}>
-        <KanjiQuizPage
-          trackSlug="grade-1"
-          trackName={{ en: 'Grade 1', vi: 'Lớp 1' }}
-          lesson={lesson}
-        />
+      <NextIntlClientProvider locale="vi" messages={viMessages}>
+        <KanjiQuizPage trackSlug="grade-1" trackName={{ vi: 'Lớp 1' }} lesson={lesson} />
       </NextIntlClientProvider>
     );
 

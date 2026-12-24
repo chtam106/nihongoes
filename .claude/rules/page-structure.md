@@ -10,11 +10,12 @@ The app is a Next.js App Router project deployed on a server (Vercel). The App
 Router lives in `src/app/` (with `src/proxy.ts` - the file convention formerly
 called `middleware.ts`, renamed in Next 16 - and `src/instrumentation-client.ts`). Routing is **file-based** under
 `src/app/[locale]/**`: each route has a `page.tsx` that exports
-`generateStaticParams` (pre-renders both locales), `generateMetadata` (per-page
+`generateStaticParams` (pre-renders every page), `generateMetadata` (per-page
 SEO via `@/i18n/seo-meta`), and `export const dynamicParams = false`. i18n is
 next-intl driven from `src/i18n/routing.ts`: `src/proxy.ts`
-(`createMiddleware`) keeps English at the root (no prefix) and Vietnamese under
-`/vi` (`localePrefix: 'as-needed'`); `app/[locale]/layout.tsx` renders `<html lang>`
+(`createMiddleware`) serves the root URLs from the `[locale]` segment, whose only
+value is `vi` (the site is Vietnamese only, per the user's choice; old `/vi/*` and `/en/*`
+links redirect in `next.config.ts`); `app/[locale]/layout.tsx` renders `<html lang>`
 
 - `NextIntlClientProvider` from the `[locale]` segment (root `app/layout.tsx` is a
   passthrough).
@@ -48,22 +49,22 @@ Views read route params via `useParams` from `@/i18n/navigation`.
 
 ## Locale prefix + hydration (IMPORTANT gotcha, cost a prod outage)
 
-At build/SSR time English pages render under the INTERNAL `/en/...` path (the
+At build/SSR time pages render under the INTERNAL `/vi/...` path (the
 proxy rewrite), but on the client the URL is the clean `/x`. So any RENDERED
 output derived from `usePathname()`/`useLocation().pathname` (active-nav
-`selected` state, expanded groups, links) MUST normalize via `stripLocalePrefix`,
-and `stripLocalePrefix` MUST strip BOTH `/en` and `/vi` (not just `/vi`). If it
-leaves `/en` in place, SSR output differs from the client and React throws a
+`selected` state, expanded groups, links) MUST use `usePathname` from
+`@/i18n/navigation`, which strips the prefix, never the one from `next/navigation`. If `/vi`
+is left in place, SSR output differs from the client and React throws a
 hydration mismatch (#418) that - via the global `window 'error'` listener in
-`ErrorBoundary` - trips the error fallback on EVERY non-home English page (home
+`ErrorBoundary` - trips the error fallback on EVERY non-home page (home
 has no matching nav group so it slips through). This ONLY reproduces in a
-PRODUCTION build (`next build` prerenders at `/en/...`), never in `next dev` - so
+PRODUCTION build (`next build` prerenders at `/vi/...`), never in `next dev` - so
 validate page health against a prod build, not dev.
 
 CAVEAT: `ErrorBoundary` (`src/components/error-boundary`) also attaches a GLOBAL
 `window 'error'` / `unhandledrejection` listener, so ANY uncaught error on the
 page (even one React would recover from) flips it to the full-screen fallback.
-This is what amplified the small hydration mismatch above into every English page
+This is what amplified the small hydration mismatch above into every page
 showing the fallback. Keep this in mind when debugging "whole page is the error
 screen"; a future improvement is to make the boundary rely on
 `getDerivedStateFromError`/`componentDidCatch` instead of the broad global listener.
@@ -72,7 +73,7 @@ screen"; a future improvement is to make the boundary rely on
 
 - The CI `build` job (`pnpm build`) prerenders all ~1,400 pages and fails on any
   render error - that is the exhaustive server-render guarantee.
-- `e2e/pages-smoke.spec.ts` covers ONE rich example per page TYPE in both locales
+- `e2e/pages-smoke.spec.ts` covers ONE rich example per page TYPE
   (not every page - same type shares one component) and checks health with 5
   signals: status < 400, no uncaught `pageerror` (catches hydration mismatches),
   no same-origin 5xx (broken chunk), a real `<h1>` in `<main>`, and NO error
@@ -117,8 +118,7 @@ read `[jlptLevel]`/`[lessonId]` via `useParams`.
 
 - Navigation is next-intl's `createNavigation` (`@/i18n/navigation`): `Link`
   (wrapped by `LocaleLink`/`LocaleNavLink` keeping the `to` prop), `usePathname`
-  (returns the locale-agnostic path), `useRouter` (locale-aware; `useTranslation().setLocale`
-  switches language via `router.replace(pathname, { locale })`), and `getPathname`
+  (returns the public path), `useRouter`, and `getPathname`
   (server-safe, for SEO/sitemap URLs). Route params come from `useParams` in
   `next/navigation` (client only - do NOT import it from `@/i18n/navigation`, which
   must stay server-importable for `getPathname`). There is NO `react-router-dom`.

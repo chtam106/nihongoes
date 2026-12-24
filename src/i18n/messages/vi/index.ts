@@ -4,7 +4,6 @@ import { common } from './common.ts';
 import { credits } from './credits.ts';
 import { errorBoundary } from './error-boundary.ts';
 import { seo } from './seo.ts';
-import { language } from './language.ts';
 import { nav } from './nav.ts';
 import { home } from './home.ts';
 import { notFound } from './not-found.ts';
@@ -29,7 +28,6 @@ export const viMessages = {
   errorBoundary,
   settings,
   seo,
-  language,
   nav,
   home,
   notFound,

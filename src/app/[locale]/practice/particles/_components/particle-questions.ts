@@ -1,4 +1,4 @@
-import type { Bilingual, RubySegment } from '@/types/course.ts';
+import type { ViText, RubySegment } from '@/types/course.ts';
 
 export const PARTICLES = [
   'は',
@@ -87,299 +87,180 @@ export type ParticleQuestion = {
   /** Three wrong choices. None of them may also fit the sentence. */
   distractors: [Particle, Particle, Particle];
   use: ParticleUse;
-  meaning: Bilingual;
+  meaning: ViText;
   /** JLPT level of this use. */
   level: ParticleLevel;
 };
 
 /** Short rule shown after each answer, and in the guide. */
-export const PARTICLE_USES: Record<ParticleUse, { particle: Particle; rule: Bilingual }> = {
+export const PARTICLE_USES: Record<ParticleUse, { particle: Particle; rule: ViText }> = {
   topic: {
     particle: 'は',
-    rule: {
-      vi: 'は đánh dấu chủ đề: điều mà câu đang nói tới.',
-      en: 'は marks the topic: what the sentence is about.'
-    }
+    rule: { vi: 'は đánh dấu chủ đề: điều mà câu đang nói tới.' }
   },
   gaObject: {
     particle: 'が',
-    rule: {
-      vi: 'すき, きらい, じょうず, わかる, ほしい… dùng が trước đối tượng (không dùng を).',
-      en: 'すき, きらい, じょうず, わかる, ほしい… take が for their object (not を).'
-    }
+    rule: { vi: 'すき, きらい, じょうず, わかる, ほしい… dùng が trước đối tượng (không dùng を).' }
   },
   gaExist: {
     particle: 'が',
-    rule: {
-      vi: 'あります / います: が đứng sau người hoặc vật có ở đó.',
-      en: 'With あります / います, が follows the thing or person that is there.'
-    }
+    rule: { vi: 'あります / います: が đứng sau người hoặc vật có ở đó.' }
   },
   gaQuestion: {
     particle: 'が',
-    rule: {
-      vi: 'Từ để hỏi (だれ, なに, どれ…) làm chủ ngữ thì dùng が, không dùng は.',
-      en: 'A question word (だれ, なに, どれ…) as the subject takes が, never は.'
-    }
+    rule: { vi: 'Từ để hỏi (だれ, なに, どれ…) làm chủ ngữ thì dùng が, không dùng は.' }
   },
   gaState: {
     particle: 'が',
-    rule: {
-      vi: 'が chỉ chủ thể của một trạng thái: あたまが いたい (đau đầu).',
-      en: 'が marks what is in a state: あたまが いたい (my head hurts).'
-    }
+    rule: { vi: 'が chỉ chủ thể của một trạng thái: あたまが いたい (đau đầu).' }
   },
   woObject: {
     particle: 'を',
-    rule: {
-      vi: 'を chỉ đối tượng của hành động: ăn gì, xem gì, viết gì.',
-      en: 'を marks the object of an action: what you eat, watch, or write.'
-    }
+    rule: { vi: 'を chỉ đối tượng của hành động: ăn gì, xem gì, viết gì.' }
   },
   woLeave: {
     particle: 'を',
-    rule: {
-      vi: 'を chỉ nơi rời khỏi (でる) hoặc nơi đi qua (わたる).',
-      en: 'を marks the place you leave (でる) or go across (わたる).'
-    }
+    rule: { vi: 'を chỉ nơi rời khỏi (でる) hoặc nơi đi qua (わたる).' }
   },
   niTime: {
     particle: 'に',
-    rule: {
-      vi: 'に đi sau thời điểm cụ thể: giờ, thứ, ngày.',
-      en: 'に follows a specific time: an hour, a weekday, a date.'
-    }
+    rule: { vi: 'に đi sau thời điểm cụ thể: giờ, thứ, ngày.' }
   },
   niTarget: {
     particle: 'に',
-    rule: {
-      vi: 'に chỉ người nhận: tặng, gửi, gọi điện cho ai.',
-      en: 'に marks who receives: give, send, or call someone.'
-    }
+    rule: { vi: 'に chỉ người nhận: tặng, gửi, gọi điện cho ai.' }
   },
   niReceive: {
     particle: 'に',
-    rule: {
-      vi: 'もらう / ならう: người mình nhận từ đó đi với に (hoặc から).',
-      en: 'With もらう / ならう, the person you get it from takes に (or から).'
-    }
+    rule: { vi: 'もらう / ならう: người mình nhận từ đó đi với に (hoặc から).' }
   },
   niPlace: {
     particle: 'に',
-    rule: {
-      vi: 'に chỉ nơi có người hoặc vật (あります / います) và nơi sống (すんで います).',
-      en: 'に marks where something is (あります / います) and where you live (すんで います).'
-    }
+    rule: { vi: 'に chỉ nơi có người hoặc vật (あります / います) và nơi sống (すんで います).' }
   },
   niRide: {
     particle: 'に',
-    rule: {
-      vi: 'のる (lên xe, tàu): phương tiện đi với に.',
-      en: 'のる (get on): the vehicle takes に.'
-    }
+    rule: { vi: 'のる (lên xe, tàu): phương tiện đi với に.' }
   },
   niPurpose: {
     particle: 'に',
-    rule: {
-      vi: 'Hành động + に + いく / くる: đi (đến) để làm gì.',
-      en: 'An action + に + いく / くる: go (come) to do something.'
-    }
+    rule: { vi: 'Hành động + に + いく / くる: đi (đến) để làm gì.' }
   },
   dePlace: {
     particle: 'で',
-    rule: {
-      vi: 'で chỉ nơi diễn ra hành động.',
-      en: 'で marks where an action happens.'
-    }
+    rule: { vi: 'で chỉ nơi diễn ra hành động.' }
   },
   deMeans: {
     particle: 'で',
-    rule: {
-      vi: 'で chỉ phương tiện, dụng cụ hoặc ngôn ngữ: bằng gì.',
-      en: 'で marks the means, tool, or language: by or with what.'
-    }
+    rule: { vi: 'で chỉ phương tiện, dụng cụ hoặc ngôn ngữ: bằng gì.' }
   },
   deScope: {
     particle: 'で',
-    rule: {
-      vi: 'で chỉ phạm vi khi so sánh: trong nhóm này, cái nào nhất.',
-      en: 'で sets the group being compared: which one is the most in it.'
-    }
+    rule: { vi: 'で chỉ phạm vi khi so sánh: trong nhóm này, cái nào nhất.' }
   },
   deTotal: {
     particle: 'で',
-    rule: {
-      vi: 'で gộp số lượng: tất cả bao nhiêu (3 quả 300 yên).',
-      en: 'で sums up a quantity: how much in total (300 yen for three).'
-    }
+    rule: { vi: 'で gộp số lượng: tất cả bao nhiêu (3 quả 300 yên).' }
   },
   heDirection: {
     particle: 'へ',
-    rule: {
-      vi: 'へ chỉ hướng đi tới với いく, くる, かえる (đọc là “e”).',
-      en: 'へ marks where you head with いく, くる, かえる (read “e”).'
-    }
+    rule: { vi: 'へ chỉ hướng đi tới với いく, くる, かえる (đọc là “e”).' }
   },
   toWith: {
     particle: 'と',
-    rule: {
-      vi: 'と: cùng với ai.',
-      en: 'と: together with someone.'
-    }
+    rule: { vi: 'と: cùng với ai.' }
   },
   toAnd: {
     particle: 'と',
-    rule: {
-      vi: 'と nối danh từ và kể đủ hết: A và B.',
-      en: 'と joins nouns and lists all of them: A and B.'
-    }
+    rule: { vi: 'と nối danh từ và kể đủ hết: A và B.' }
   },
   yaList: {
     particle: 'や',
-    rule: {
-      vi: 'や kể vài thứ tiêu biểu, ngụ ý còn thứ khác: A, B, v.v.',
-      en: 'や lists a few examples and implies there are more: A, B, and so on.'
-    }
+    rule: { vi: 'や kể vài thứ tiêu biểu, ngụ ý còn thứ khác: A, B, v.v.' }
   },
   moAlso: {
     particle: 'も',
-    rule: {
-      vi: 'も: cũng. Đứng thay chỗ は, が hoặc を.',
-      en: 'も: also. It takes the place of は, が, or を.'
-    }
+    rule: { vi: 'も: cũng. Đứng thay chỗ は, が hoặc を.' }
   },
   noOf: {
     particle: 'の',
-    rule: {
-      vi: 'の nối hai danh từ: của ai, về cái gì.',
-      en: 'の joins two nouns: whose, or about what.'
-    }
+    rule: { vi: 'の nối hai danh từ: của ai, về cái gì.' }
   },
   karaFrom: {
     particle: 'から',
-    rule: {
-      vi: 'から: từ (giờ hoặc nơi bắt đầu).',
-      en: 'から: from (a starting time or place).'
-    }
+    rule: { vi: 'から: từ (giờ hoặc nơi bắt đầu).' }
   },
   madeUntil: {
     particle: 'まで',
-    rule: {
-      vi: 'まで: đến (giờ hoặc nơi kết thúc).',
-      en: 'まで: until, or as far as (an ending time or place).'
-    }
+    rule: { vi: 'まで: đến (giờ hoặc nơi kết thúc).' }
   },
   kaQuestion: {
     particle: 'か',
-    rule: {
-      vi: 'か ở cuối câu biến câu thành câu hỏi.',
-      en: 'か at the end of a sentence makes it a question.'
-    }
+    rule: { vi: 'か ở cuối câu biến câu thành câu hỏi.' }
   },
   gaBut: {
     particle: 'が',
-    rule: {
-      vi: 'が nối hai vế trái ngược nhau: nhưng.',
-      en: 'が joins two contrasting clauses: but.'
-    }
+    rule: { vi: 'が nối hai vế trái ngược nhau: nhưng.' }
   },
   karaBecause: {
     particle: 'から',
-    rule: {
-      vi: 'から sau vế đầu: vì… nên…',
-      en: 'から after the first clause: because…, so…'
-    }
+    rule: { vi: 'から sau vế đầu: vì… nên…' }
   },
   yoriThan: {
     particle: 'より',
-    rule: {
-      vi: 'A は B より …: A hơn B.',
-      en: 'A は B より …: A is more … than B.'
-    }
+    rule: { vi: 'A は B より …: A hơn B.' }
   },
   niBecome: {
     particle: 'に',
-    rule: {
-      vi: 'Danh từ + に + なる: trở thành, đến lúc (医者に なる, 春に なる).',
-      en: 'A noun + に + なる: become, or turn into (医者に なる, 春に なる).'
-    }
+    rule: { vi: 'Danh từ + に + なる: trở thành, đến lúc (医者に なる, 春に なる).' }
   },
   toQuote: {
     particle: 'と',
-    rule: {
-      vi: 'と + 思う / 言う: dẫn lại điều mình nghĩ hoặc người khác nói.',
-      en: 'と + 思う / 言う: quotes what you think or what someone said.'
-    }
+    rule: { vi: 'と + 思う / 言う: dẫn lại điều mình nghĩ hoặc người khác nói.' }
   },
   gaIntransitive: {
     particle: 'が',
     rule: {
-      vi: 'Tự động từ (開く, 閉まる, つく…): vật tự thay đổi đi với が. Tha động từ (開ける…) mới đi với を.',
-      en: 'Intransitive verbs (開く, 閉まる, つく…): the thing that changes takes が. Transitive ones (開ける…) take を.'
+      vi: 'Tự động từ (開く, 閉まる, つく…): vật tự thay đổi đi với が. Tha động từ (開ける…) mới đi với を.'
     }
   },
   niPassive: {
     particle: 'に',
-    rule: {
-      vi: 'Câu bị động: người gây ra hành động đi với に.',
-      en: 'In a passive sentence, whoever does the action takes に.'
-    }
+    rule: { vi: 'Câu bị động: người gây ra hành động đi với に.' }
   },
   niCausative: {
     particle: 'に',
     rule: {
-      vi: 'Câu sai khiến 〜させる (có tân ngữ を): người bị bắt hoặc được cho làm đi với に.',
-      en: 'In a causative 〜させる sentence with an object (を), the person made or let to act takes に.'
+      vi: 'Câu sai khiến 〜させる (có tân ngữ を): người bị bắt hoặc được cho làm đi với に.'
     }
   },
   deCause: {
     particle: 'で',
-    rule: {
-      vi: 'で chỉ nguyên nhân: vì ốm, vì gió, vì tai nạn…',
-      en: 'で marks a cause: because of a cold, the wind, an accident…'
-    }
+    rule: { vi: 'で chỉ nguyên nhân: vì ốm, vì gió, vì tai nạn…' }
   },
   madeniDeadline: {
     particle: 'までに',
-    rule: {
-      vi: 'までに: hạn chót, xong trước lúc đó. まで thì là làm liên tục cho đến lúc đó.',
-      en: 'までに: a deadline, done by then. まで means doing it all the way until then.'
-    }
+    rule: { vi: 'までに: hạn chót, xong trước lúc đó. まで thì là làm liên tục cho đến lúc đó.' }
   },
   nodeBecause: {
     particle: 'ので',
-    rule: {
-      vi: 'ので: vì… nên…, nghe nhẹ nhàng, lịch sự hơn から.',
-      en: 'ので: because…, so…, softer and more polite than から.'
-    }
+    rule: { vi: 'ので: vì… nên…, nghe nhẹ nhàng, lịch sự hơn から.' }
   },
   noniDespite: {
     particle: 'のに',
-    rule: {
-      vi: 'のに: vậy mà, kết quả trái với điều mong đợi.',
-      en: 'のに: even though; the result is not what you expected.'
-    }
+    rule: { vi: 'のに: vậy mà, kết quả trái với điều mong đợi.' }
   },
   kaEmbedded: {
     particle: 'か',
-    rule: {
-      vi: '〜か どうか: có… hay không, câu hỏi lồng trong câu.',
-      en: '〜か どうか: whether or not, a question inside a sentence.'
-    }
+    rule: { vi: '〜か どうか: có… hay không, câu hỏi lồng trong câu.' }
   },
   niPer: {
     particle: 'に',
-    rule: {
-      vi: 'に chỉ tần suất: bao nhiêu lần trong một khoảng thời gian.',
-      en: 'に gives a rate: how many times within a period.'
-    }
+    rule: { vi: 'に chỉ tần suất: bao nhiêu lần trong một khoảng thời gian.' }
   },
   shikaOnly: {
     particle: 'しか',
-    rule: {
-      vi: 'しか + thể phủ định: chỉ (ít hơn mong đợi).',
-      en: 'しか + a negative verb: only (less than you would like).'
-    }
+    rule: { vi: 'しか + thể phủ định: chỉ (ít hơn mong đợi).' }
   }
 };
 
@@ -409,7 +290,6 @@ function q(
   distractors: [Particle, Particle, Particle],
   use: ParticleUse,
   vi: string,
-  en: string,
   level: ParticleLevel = 'n5'
 ): ParticleQuestion {
   return {
@@ -419,7 +299,7 @@ function q(
     after: rubyText(after),
     distractors,
     use,
-    meaning: { vi, en },
+    meaning: { vi },
     level
   };
 }
@@ -433,8 +313,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 学[がく]生[せい]です。',
     ['が', 'を', 'の'],
     'topic',
-    'Tôi là sinh viên.',
-    'I am a student.'
+    'Tôi là sinh viên.'
   ),
   q(
     'wa-hot',
@@ -443,8 +322,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 暑[あつ]いですね。',
     ['を', 'へ', 'と'],
     'topic',
-    'Hôm nay nóng nhỉ.',
-    "It's hot today, isn't it?"
+    'Hôm nay nóng nhỉ.'
   ),
   q(
     'wa-this',
@@ -453,8 +331,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 私[わたし]の 本[ほん]です。',
     ['を', 'で', 'に'],
     'topic',
-    'Đây là sách của tôi.',
-    'This is my book.'
+    'Đây là sách của tôi.'
   ),
   q(
     'ga-cat',
@@ -463,8 +340,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 好[す]きです。',
     ['を', 'に', 'で'],
     'gaObject',
-    'Tôi thích mèo.',
-    'I like cats.'
+    'Tôi thích mèo.'
   ),
   q(
     'ga-japanese',
@@ -473,8 +349,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 少[すこ]し わかります。',
     ['を', 'で', 'に'],
     'gaObject',
-    'Tôi hiểu một chút tiếng Nhật.',
-    'I understand a little Japanese.'
+    'Tôi hiểu một chút tiếng Nhật.'
   ),
   q(
     'ga-car',
@@ -483,8 +358,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' ほしいです。',
     ['を', 'に', 'で'],
     'gaObject',
-    'Tôi muốn có một chiếc xe mới.',
-    'I want a new car.'
+    'Tôi muốn có một chiếc xe mới.'
   ),
   q(
     'ga-bank',
@@ -493,8 +367,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' あります。',
     ['を', 'で', 'へ'],
     'gaExist',
-    'Ở đằng kia có ngân hàng.',
-    'There is a bank over there.'
+    'Ở đằng kia có ngân hàng.'
   ),
   q(
     'ga-who',
@@ -503,8 +376,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 来[き]ましたか。',
     ['は', 'を', 'に'],
     'gaQuestion',
-    'Ai đã đến vậy?',
-    'Who came?'
+    'Ai đã đến vậy?'
   ),
   q(
     'ga-head',
@@ -513,8 +385,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 痛[いた]いです。',
     ['を', 'で', 'に'],
     'gaState',
-    'Tôi bị đau đầu.',
-    'I have a headache.'
+    'Tôi bị đau đầu.'
   ),
   q(
     'wo-bread',
@@ -523,8 +394,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 食[た]べます。',
     ['が', 'に', 'で'],
     'woObject',
-    'Sáng nào tôi cũng ăn bánh mì.',
-    'I eat bread every morning.'
+    'Sáng nào tôi cũng ăn bánh mì.'
   ),
   q(
     'wo-letter',
@@ -533,8 +403,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 書[か]きます。',
     ['が', 'に', 'で'],
     'woObject',
-    'Tôi viết thư cho bạn.',
-    'I write a letter to my friend.'
+    'Tôi viết thư cho bạn.'
   ),
   q(
     'wo-tv',
@@ -543,8 +412,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 見[み]ます。',
     ['が', 'に', 'へ'],
     'woObject',
-    'Tối nào tôi cũng xem tivi.',
-    'I watch TV every evening.'
+    'Tối nào tôi cũng xem tivi.'
   ),
   q(
     'wo-home',
@@ -553,8 +421,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 出[で]ます。',
     ['に', 'へ', 'が'],
     'woLeave',
-    'Tôi ra khỏi nhà lúc 7 giờ.',
-    'I leave home at 7.'
+    'Tôi ra khỏi nhà lúc 7 giờ.'
   ),
   q(
     'wo-bridge',
@@ -563,8 +430,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 渡[わた]って ください。',
     ['に', 'で', 'が'],
     'woLeave',
-    'Hãy đi qua cây cầu này.',
-    'Please cross this bridge.'
+    'Hãy đi qua cây cầu này.'
   ),
   q(
     'ni-six',
@@ -573,8 +439,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 起[お]きます。',
     ['で', 'を', 'が'],
     'niTime',
-    'Sáng nào tôi cũng dậy lúc 6 giờ.',
-    'I get up at 6 every morning.'
+    'Sáng nào tôi cũng dậy lúc 6 giờ.'
   ),
   q(
     'ni-sunday',
@@ -583,8 +448,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' テニスを します。',
     ['で', 'を', 'が'],
     'niTime',
-    'Chủ nhật tôi chơi tennis.',
-    'I play tennis on Sundays.'
+    'Chủ nhật tôi chơi tennis.'
   ),
   q(
     'ni-mother',
@@ -593,8 +457,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 花[はな]を あげました。',
     ['を', 'が', 'で'],
     'niTarget',
-    'Tôi đã tặng hoa cho mẹ.',
-    'I gave my mother flowers.'
+    'Tôi đã tặng hoa cho mẹ.'
   ),
   q(
     'ni-call',
@@ -603,8 +466,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 電[でん]話[わ]を かけます。',
     ['を', 'が', 'で'],
     'niTarget',
-    'Tôi gọi điện cho bạn.',
-    'I call my friend.'
+    'Tôi gọi điện cho bạn.'
   ),
   q(
     'ni-got',
@@ -613,8 +475,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 本[ほん]を もらいました。',
     ['を', 'が', 'で'],
     'niReceive',
-    'Tôi đã nhận được sách từ bạn.',
-    'I got a book from my friend.'
+    'Tôi đã nhận được sách từ bạn.'
   ),
   q(
     'ni-desk',
@@ -623,8 +484,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 本[ほん]が あります。',
     ['で', 'を', 'が'],
     'niPlace',
-    'Trên bàn có quyển sách.',
-    'There is a book on the desk.'
+    'Trên bàn có quyển sách.'
   ),
   q(
     'ni-tokyo',
@@ -633,8 +493,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 住[す]んで います。',
     ['で', 'を', 'が'],
     'niPlace',
-    'Anh trai tôi sống ở Tokyo.',
-    'My older brother lives in Tokyo.'
+    'Anh trai tôi sống ở Tokyo.'
   ),
   q(
     'ni-train',
@@ -643,8 +502,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 乗[の]ります。',
     ['を', 'が', 'で'],
     'niRide',
-    'Tôi lên tàu ở nhà ga.',
-    'I get on the train at the station.'
+    'Tôi lên tàu ở nhà ga.'
   ),
   q(
     'ni-shopping',
@@ -653,8 +511,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 行[い]きます。',
     ['を', 'で', 'が'],
     'niPurpose',
-    'Tôi đến trung tâm thương mại để mua sắm.',
-    'I go to the department store to shop.'
+    'Tôi đến trung tâm thương mại để mua sắm.'
   ),
   q(
     'de-library',
@@ -663,8 +520,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 勉[べん]強[きょう]します。',
     ['に', 'を', 'が'],
     'dePlace',
-    'Tôi học ở thư viện.',
-    'I study at the library.'
+    'Tôi học ở thư viện.'
   ),
   q(
     'de-restaurant',
@@ -673,8 +529,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 晩[ばん]ご飯[はん]を 食[た]べます。',
     ['に', 'を', 'へ'],
     'dePlace',
-    'Tôi ăn tối ở nhà hàng.',
-    'I have dinner at a restaurant.'
+    'Tôi ăn tối ở nhà hàng.'
   ),
   q(
     'de-bus',
@@ -683,8 +538,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 学[がっ]校[こう]へ 行[い]きます。',
     ['に', 'を', 'が'],
     'deMeans',
-    'Tôi đi học bằng xe buýt.',
-    'I go to school by bus.'
+    'Tôi đi học bằng xe buýt.'
   ),
   q(
     'de-chopsticks',
@@ -693,8 +547,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' ご飯[はん]を 食[た]べます。',
     ['に', 'を', 'が'],
     'deMeans',
-    'Tôi ăn cơm bằng đũa.',
-    'I eat rice with chopsticks.'
+    'Tôi ăn cơm bằng đũa.'
   ),
   q(
     'de-japanese',
@@ -703,8 +556,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 話[はな]して ください。',
     ['に', 'が', 'へ'],
     'deMeans',
-    'Hãy nói bằng tiếng Nhật.',
-    'Please speak in Japanese.'
+    'Hãy nói bằng tiếng Nhật.'
   ),
   q(
     'de-fruit',
@@ -713,8 +565,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 何[なに]が 一[いち]番[ばん] 好[す]きですか。',
     ['に', 'を', 'と'],
     'deScope',
-    'Trong các loại hoa quả, bạn thích loại nào nhất?',
-    'Which fruit do you like best?'
+    'Trong các loại hoa quả, bạn thích loại nào nhất?'
   ),
   q(
     'de-apples',
@@ -723,8 +574,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 300円[えん]です。',
     ['に', 'を', 'が'],
     'deTotal',
-    'Táo 3 quả 300 yên.',
-    'Apples are 300 yen for three.'
+    'Táo 3 quả 300 yên.'
   ),
   q(
     'he-kyoto',
@@ -733,8 +583,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 行[い]きます。',
     ['を', 'で', 'が'],
     'heDirection',
-    'Ngày mai tôi đi Kyoto.',
-    "I'm going to Kyoto tomorrow."
+    'Ngày mai tôi đi Kyoto.'
   ),
   q(
     'he-home',
@@ -743,8 +592,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 帰[かえ]ります。',
     ['を', 'で', 'が'],
     'heDirection',
-    'Tháng sau tôi về nước.',
-    "Next month I'm going back to my country."
+    'Tháng sau tôi về nước.'
   ),
   q(
     'to-movie',
@@ -753,8 +601,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 映[えい]画[が]を 見[み]ます。',
     ['に', 'を', 'が'],
     'toWith',
-    'Tôi xem phim với bạn.',
-    'I watch a movie with a friend.'
+    'Tôi xem phim với bạn.'
   ),
   q(
     'to-eggs',
@@ -763,8 +610,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 卵[たまご]を 買[か]います。',
     ['に', 'で', 'が'],
     'toAnd',
-    'Tôi mua bánh mì và trứng.',
-    'I buy bread and eggs.'
+    'Tôi mua bánh mì và trứng.'
   ),
   q(
     'ya-desk',
@@ -773,8 +619,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' ノートが あります。',
     ['を', 'で', 'に'],
     'yaList',
-    'Trên bàn có sách, vở, v.v.',
-    'There are books, notebooks and so on on the desk.'
+    'Trên bàn có sách, vở, v.v.'
   ),
   q(
     'mo-employee',
@@ -783,8 +628,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 会[かい]社[しゃ]員[いん]です。',
     ['を', 'に', 'で'],
     'moAlso',
-    'Anh Miller là nhân viên công ty. Tôi cũng là nhân viên công ty.',
-    "Mr Miller is a company employee. I'm a company employee too."
+    'Anh Miller là nhân viên công ty. Tôi cũng là nhân viên công ty.'
   ),
   q(
     'mo-coffee',
@@ -793,8 +637,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 飲[の]みます。',
     ['に', 'で', 'が'],
     'moAlso',
-    'Tôi uống trà. Cà phê tôi cũng uống.',
-    'I drink tea. I drink coffee too.'
+    'Tôi uống trà. Cà phê tôi cũng uống.'
   ),
   q(
     'no-umbrella',
@@ -803,8 +646,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 傘[かさ]です。',
     ['を', 'に', 'で'],
     'noOf',
-    'Đây là ô của tôi.',
-    'This is my umbrella.'
+    'Đây là ô của tôi.'
   ),
   q(
     'no-book',
@@ -813,8 +655,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 本[ほん]です。',
     ['に', 'で', 'を'],
     'noOf',
-    'Đó là sách tiếng Nhật.',
-    'That is a Japanese book.'
+    'Đó là sách tiếng Nhật.'
   ),
   q(
     'kara-bank',
@@ -823,8 +664,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 3時[じ]までです。',
     ['まで', 'に', 'で'],
     'karaFrom',
-    'Ngân hàng mở từ 9 giờ đến 3 giờ.',
-    'The bank is open from 9 to 3.'
+    'Ngân hàng mở từ 9 giờ đến 3 giờ.'
   ),
   q(
     'made-bank',
@@ -833,8 +673,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     'です。',
     ['から', 'に', 'で'],
     'madeUntil',
-    'Ngân hàng mở từ 9 giờ đến 3 giờ.',
-    'The bank is open from 9 to 3.'
+    'Ngân hàng mở từ 9 giờ đến 3 giờ.'
   ),
   q(
     'ka-pen',
@@ -843,8 +682,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     '。',
     ['を', 'に', 'で'],
     'kaQuestion',
-    'Đây có phải là bút không?',
-    'Is this a pen?'
+    'Đây có phải là bút không?'
   ),
   q(
     'ga-but',
@@ -853,8 +691,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     '、おもしろいです。',
     ['を', 'で', 'に'],
     'gaBut',
-    'Tiếng Nhật khó nhưng thú vị.',
-    'Japanese is difficult but interesting.'
+    'Tiếng Nhật khó nhưng thú vị.'
   ),
   q(
     'kara-taxi',
@@ -863,8 +700,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     '、タクシーで 行[い]きます。',
     ['を', 'に', 'で'],
     'karaBecause',
-    'Vì không có thời gian nên tôi đi taxi.',
-    "I don't have time, so I'll take a taxi."
+    'Vì không có thời gian nên tôi đi taxi.'
   ),
   q(
     'yori-osaka',
@@ -873,8 +709,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' 大[おお]きいです。',
     ['から', 'まで', 'で'],
     'yoriThan',
-    'Tokyo lớn hơn Osaka.',
-    'Tokyo is bigger than Osaka.'
+    'Tokyo lớn hơn Osaka.'
   ),
   q(
     'ni-doctor',
@@ -884,7 +719,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['を', 'が', 'で'],
     'niBecome',
     'Sau này tôi muốn trở thành bác sĩ.',
-    'I want to become a doctor one day.',
     'n4'
   ),
   q(
@@ -895,7 +729,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['を', 'で', 'へ'],
     'niBecome',
     'Sắp sang xuân rồi.',
-    'It will soon be spring.',
     'n4'
   ),
   q(
@@ -906,7 +739,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['を', 'に', 'が'],
     'toQuote',
     'Tôi nghĩ ngày mai trời sẽ mưa.',
-    'I think it will rain tomorrow.',
     'n4'
   ),
   q(
@@ -917,7 +749,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['を', 'に', 'で'],
     'toQuote',
     'Anh Tanaka nói là sẽ đến ngay.',
-    'Mr Tanaka said he would come right away.',
     'n4'
   ),
   q(
@@ -928,7 +759,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['を', 'に', 'で'],
     'gaIntransitive',
     'Cửa mở ra vì gió.',
-    'The door blew open in the wind.',
     'n4'
   ),
   q(
@@ -939,7 +769,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['が', 'に', 'で'],
     'woObject',
     'Nóng quá, hãy mở cửa sổ ra.',
-    "It's hot, so please open the window.",
     'n4'
   ),
   q(
@@ -950,7 +779,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['が', 'を', 'で'],
     'niPassive',
     'Tôi được thầy giáo khen.',
-    'I was praised by my teacher.',
     'n4'
   ),
   q(
@@ -961,7 +789,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['が', 'を', 'で'],
     'niPassive',
     'Tôi bị người bên cạnh giẫm vào chân.',
-    'The person next to me stepped on my foot.',
     'n4'
   ),
   q(
@@ -972,7 +799,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['が', 'を', 'で'],
     'niCausative',
     'Mẹ bắt con ăn rau.',
-    'The mother makes her child eat vegetables.',
     'n4'
   ),
   q(
@@ -983,7 +809,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['に', 'を', 'が'],
     'deCause',
     'Tôi nghỉ học vì bị cảm.',
-    'I stayed home from school with a cold.',
     'n4'
   ),
   q(
@@ -994,7 +819,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['まで', 'から', 'で'],
     'madeniDeadline',
     'Hãy nộp báo cáo trước thứ Sáu.',
-    'Please hand in the report by Friday.',
     'n4'
   ),
   q(
@@ -1005,7 +829,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['までに', 'を', 'が'],
     'madeUntil',
     'Tôi làm việc ở công ty đến 5 giờ.',
-    'I work at the office until 5.',
     'n4'
   ),
   q(
@@ -1016,7 +839,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['のに', 'を', 'で'],
     'nodeBecause',
     'Vì trời đang mưa nên tôi không ra ngoài.',
-    "It's raining, so I won't go out.",
     'n4'
   ),
   q(
@@ -1027,7 +849,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['ので', 'を', 'で'],
     'noniDespite',
     'Đã uống thuốc rồi mà vẫn còn sốt.',
-    'I took medicine, but I still have a fever.',
     'n4'
   ),
   q(
@@ -1038,7 +859,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['を', 'に', 'が'],
     'kaEmbedded',
     'Tôi vẫn chưa biết có đi dự tiệc hay không.',
-    "I don't know yet whether I'll go to the party.",
     'n4'
   ),
   q(
@@ -1049,7 +869,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['で', 'を', 'が'],
     'niPer',
     'Một tuần tôi đi bơi 2 lần.',
-    'I go to the pool twice a week.',
     'n4'
   ),
   q(
@@ -1060,7 +879,6 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ['を', 'で', 'に'],
     'shikaOnly',
     'Trong ví chỉ có 100 yên.',
-    'I only have 100 yen in my wallet.',
     'n4'
   )
 ];

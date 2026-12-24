@@ -1,6 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
 
-// English UI is the default at the root (Vietnamese lives under the `/vi` locale prefix).
 const SENTENCE_EXERCISE_PATH = '/alphabet/exercise/sentence';
 
 // The romaji answer text lives in the polite live region; it stays in the DOM
@@ -11,8 +10,8 @@ test.describe('kana sentence romaji exercise', () => {
   test('keeps the answer hidden until the Show/Hide toggle is used', async ({ page }) => {
     await page.goto(SENTENCE_EXERCISE_PATH);
 
-    const showAnswer = page.getByRole('button', { name: 'Show answer' });
-    const hideAnswer = page.getByRole('button', { name: 'Hide answer' });
+    const showAnswer = page.getByRole('button', { name: 'Hiện đáp án' });
+    const hideAnswer = page.getByRole('button', { name: 'Ẩn đáp án' });
 
     await expect(showAnswer).toBeVisible();
     await expect(hideAnswer).toBeHidden();
@@ -30,16 +29,16 @@ test.describe('kana sentence romaji exercise', () => {
     await page.goto(SENTENCE_EXERCISE_PATH);
 
     // Peek at the expected romaji, hide it again, then answer correctly.
-    await page.getByRole('button', { name: 'Show answer' }).click();
+    await page.getByRole('button', { name: 'Hiện đáp án' }).click();
     const expected = (await answerText(page).textContent())?.trim() ?? '';
     expect(expected.length).toBeGreaterThan(0);
-    await page.getByRole('button', { name: 'Hide answer' }).click();
+    await page.getByRole('button', { name: 'Ẩn đáp án' }).click();
 
-    await page.getByPlaceholder('Type romaji').fill(expected);
-    await page.getByRole('button', { name: 'Check' }).click();
+    await page.getByPlaceholder('Nhập romaji').fill(expected);
+    await page.getByRole('button', { name: 'Kiểm tra' }).click();
 
     // Advancing to the next sentence confirms the answer was accepted...
-    await expect(page.getByText(/Sentence\s+2\s*\//)).toBeVisible();
+    await expect(page.getByText(/Câu\s+2\s*\//)).toBeVisible();
     // ...and the romaji answer is still NOT shown automatically.
     await expect(answerText(page)).toBeHidden();
   });
