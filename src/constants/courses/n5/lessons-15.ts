@@ -310,7 +310,6 @@ export const n5Lesson15: Lesson = {
           meaning: { vi: 'Tôi vào phòng này được không? - Vâng, được chứ.' }
         }
       ],
-      highlights: ['ても', 'いい', 'です', 'か'],
       title: { vi: 'Xin phép (〜ても いいですか)' },
       explanation: {
         vi: 'Thể て + も いいですか ({吸|す}って → {吸|す}っても いいですか) hỏi có được làm gì không. V-ても いいです (không có か) cho phép.'
@@ -381,7 +380,6 @@ export const n5Lesson15: Lesson = {
           meaning: { vi: 'Không được vào phòng này.' }
         }
       ],
-      highlights: ['ては', 'いけません'],
       title: { vi: 'Cấm (〜ては いけません)' },
       explanation: {
         vi: 'Thể て + は いけません ({吸|す}って → {吸|す}っては いけません) nói không được phép làm gì. Thường dùng khi nêu quy định, nội quy, hoặc khi thầy cô, bố mẹ nhắc. Nói ngắn: だめです.'
@@ -433,7 +431,6 @@ export const n5Lesson15: Lesson = {
           meaning: { vi: 'Bây giờ tôi đang sống ở Osaka.' }
         }
       ],
-      highlights: ['て', 'います', 'いません'],
       title: { vi: 'Trạng thái kết quả (〜ています)' },
       explanation: {
         vi: 'V-ています có thể miêu tả trạng thái kéo dài do hành động trước đó. Ví dụ: {知|し}っています (tôi biết), {住|す}んでいます (tôi sống), {持|も}っています (tôi có), {結|けっ}{婚|こん}しています (tôi đã có gia đình).\n- Hỏi "có biết không" là {知|し}っていますか. Phủ định là {知|し}りません, không phải {知|し}っていません. Các từ khác vẫn theo quy tắc: {住|す}んでいません, {持|も}っていません.\n- {持|も}っています là thể て います của {持|も}ちます (cầm, mang). Dùng khi có đồ vật thuộc về mình: {車|くるま}を {持|も}っています. Nói {車|くるま}が あります (bài 9) cũng được. Nhưng thứ không phải đồ vật như {時|じ}{間|かん}, {約|やく}{束|そく} thì chỉ dùng あります.\n- Nơi sống đi với に, không dùng で: {大|おお}{阪|さか}に {住|す}んでいます. Nơi làm việc thì dùng で: {銀|ぎん}{行|こう}で {働|はたら}いています.'
@@ -517,7 +514,6 @@ export const n5Lesson15: Lesson = {
           meaning: { vi: 'Anh Sato nghiên cứu kinh tế ở trường đại học.' }
         }
       ],
-      highlights: ['て', 'います'],
       title: { vi: 'Nghề nghiệp (〜ています)' },
       explanation: { vi: 'V-ています cũng dùng để nói nghề nghiệp, thường kèm nơi làm việc.' },
       examples: [
@@ -566,7 +562,6 @@ export const n5Lesson15: Lesson = {
           meaning: { vi: 'Mời vào phòng họp.' }
         }
       ],
-      highlights: ['に'],
       title: { vi: 'Vào hoặc ngồi (N に V)' },
       explanation: { vi: 'Với động từ đi vào hoặc ngồi xuống, に chỉ nơi đến.' },
       examples: [
@@ -609,7 +604,6 @@ export const n5Lesson15: Lesson = {
           meaning: { vi: 'Hãy để tài liệu lên trên bàn.' }
         }
       ],
-      highlights: ['に', 'を'],
       title: { vi: 'Đặt vào/lên (N1 に N2 を V)' },
       explanation: {
         vi: 'N1 に N2 を V: đặt, đỗ hoặc viết N2 vào N1. に chỉ chỗ đặt, chỗ đỗ, chỗ viết. Đỗ xe để lại ở đâu thì dùng に: ここに {車|くるま}を {止|と}めます. Còn chỉ dừng lại ở đâu đó, như khi đi taxi, thì dùng で: {銀|ぎん}{行|こう}の {前|まえ}で {止|と}めて ください.\nNơi làm một việc cũng dùng で như bài 6: ここで {写|しゃ}{真|しん}を {撮|と}ります, ここで たばこを {吸|す}います. So sánh: {紙|かみ}に {名|な}{前|まえ}を {書|か}きます (viết tên lên giấy, tên nằm trên giấy) và {会|かい}{議|ぎ}{室|しつ}で {名|な}{前|まえ}を {書|か}きます (viết tên khi đang ở trong phòng họp). Vào, ngồi, sống ở đâu vẫn dùng に như các mục trên.'
@@ -626,362 +620,6 @@ export const n5Lesson15: Lesson = {
         {
           ja: '{机|つくえ}の {上|うえ}に {資|し}{料|りょう}を {置|お}いて ください。',
           meaning: { vi: 'Anh/chị hãy đặt tài liệu lên bàn.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson15-researcher',
-      title: { vi: 'Chị Lee' },
-      titleJa: 'イーさん',
-      lines: [
-        {
-          ja: 'イーさんは {今|いま} {横|よこ}{浜|はま}に {住|す}んで います。',
-          meaning: { vi: 'Bây giờ chị Lee sống ở Yokohama.' }
-        },
-        {
-          ja: '{大|だい}{学|がく}で {経|けい}{済|ざい}を {研|けん}{究|きゅう}して います。',
-          meaning: { vi: 'Chị ấy nghiên cứu kinh tế ở trường đại học.' }
-        },
-        {
-          ja: 'イーさんは {独|どく}{身|しん}です。{家|か}{族|ぞく}は {韓|かん}{国|こく}に います。',
-          meaning: { vi: 'Chị Lee còn độc thân. Gia đình chị ấy ở Hàn Quốc.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Bây giờ chị Lee sống ở đâu?' },
-          ja: 'イーさんは {今|いま} どこに {住|す}んで いますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Yokohama' }, ja: '{横|よこ}{浜|はま}' },
-            { id: 'b', label: { vi: 'Osaka' }, ja: '{大|おお}{阪|さか}' },
-            { id: 'c', label: { vi: 'Hàn Quốc' }, ja: '{韓|かん}{国|こく}' },
-            { id: 'd', label: { vi: 'Tokyo' }, ja: '{東|とう}{京|きょう}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Chị ấy nghiên cứu gì?' },
-          ja: '{何|なに}を {研|けん}{究|きゅう}して いますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Kinh tế' }, ja: '{経|けい}{済|ざい}' },
-            { id: 'b', label: { vi: 'Phần mềm' }, ja: 'ソフト' },
-            { id: 'c', label: { vi: 'Tiếng Nhật' }, ja: '{日|に}{本|ほん}{語|ご}' },
-            { id: 'd', label: { vi: 'Mỹ thuật' }, ja: '{美|び}{術|じゅつ}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Gia đình chị ấy ở đâu?' },
-          ja: '{家|か}{族|ぞく}は どこに いますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Hàn Quốc' }, ja: '{韓|かん}{国|こく}' },
-            { id: 'b', label: { vi: 'Yokohama' }, ja: '{横|よこ}{浜|はま}' },
-            { id: 'c', label: { vi: 'Trung Quốc' }, ja: '{中|ちゅう}{国|ごく}' },
-            { id: 'd', label: { vi: 'Mỹ' }, ja: 'アメリカ' }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson15-office-rules',
-      title: { vi: 'Phòng họp' },
-      titleJa: '{会|かい}{議|ぎ}{室|しつ}',
-      lines: [
-        {
-          ja: '{会|かい}{議|ぎ}{室|しつ}で {食|た}べては いけません。',
-          meaning: { vi: 'Không được ăn trong phòng họp.' }
-        },
-        {
-          ja: 'お{茶|ちゃ}や コーヒーを {飲|の}んでも いいです。',
-          meaning: { vi: 'Được uống trà, cà phê.' }
-        },
-        {
-          ja: '{資|し}{料|りょう}は {机|つくえ}の {上|うえ}に {置|お}いて ください。',
-          meaning: { vi: 'Tài liệu thì hãy đặt lên bàn.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Có được ăn trong phòng họp không?' },
-          ja: '{会|かい}{議|ぎ}{室|しつ}で {食|た}べても いいですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Không, không được' },
-              ja: 'いいえ、いけません'
-            },
-            { id: 'b', label: { vi: 'Có, được' }, ja: 'はい、いいです' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Trong phòng họp được uống gì?' },
-          ja: '{会|かい}{議|ぎ}{室|しつ}で {何|なに}を {飲|の}んでも いいですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Trà, cà phê' },
-              ja: 'お{茶|ちゃ}や コーヒー'
-            },
-            { id: 'b', label: { vi: 'Bia' }, ja: 'ビール' },
-            { id: 'c', label: { vi: 'Rượu vang' }, ja: 'ワイン' },
-            { id: 'd', label: { vi: 'Rượu' }, ja: 'お{酒|さけ}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Đặt tài liệu ở đâu?' },
-          ja: '{資|し}{料|りょう}を どこに {置|お}きますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Trên bàn' },
-              ja: '{机|つくえ}の {上|うえ}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Dưới bàn' },
-              ja: '{机|つくえ}の {下|した}'
-            },
-            { id: 'c', label: { vi: 'Trên ghế' }, ja: 'いすの {上|うえ}' },
-            {
-              id: 'd',
-              label: { vi: 'Bên ngoài phòng họp' },
-              ja: '{会|かい}{議|ぎ}{室|しつ}の {外|そと}'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson15-factory',
-      title: { vi: 'Nhà máy' },
-      titleJa: '{工|こう}{場|じょう}',
-      lines: [
-        {
-          ja: 'この {工|こう}{場|じょう}は {服|ふく}と かばんを {作|つく}って います。',
-          meaning: { vi: 'Nhà máy này làm quần áo và cặp, túi.' }
-        },
-        { ja: 'カタログは ここに あります。', meaning: { vi: 'Ca-ta-lô ở đây.' } },
-        {
-          ja: 'カタログを {見|み}ても いいですが、あの {部|へ}{屋|や}に {入|はい}っては いけません。',
-          meaning: { vi: 'Xem ca-ta-lô thì được, nhưng không được vào căn phòng kia.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Nhà máy này làm gì?' },
-          ja: 'この {工|こう}{場|じょう}は {何|なに}を {作|つく}って いますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Quần áo và cặp, túi' },
-              ja: '{服|ふく}と かばん'
-            },
-            { id: 'b', label: { vi: 'Phần mềm' }, ja: 'ソフト' },
-            { id: 'c', label: { vi: 'Đồ ăn' }, ja: '{食|た}べ{物|もの}' },
-            { id: 'd', label: { vi: 'Xe ô tô' }, ja: '{車|くるま}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Ca-ta-lô ở đâu?' },
-          ja: 'カタログは どこに ありますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Ở đây' }, ja: 'ここ' },
-            {
-              id: 'b',
-              label: { vi: 'Trong căn phòng kia' },
-              ja: 'あの {部|へ}{屋|や}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Trong phòng họp' },
-              ja: '{会|かい}{議|ぎ}{室|しつ}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Ở tòa thị chính' },
-              ja: '{市|し}{役|やく}{所|しょ}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Có được vào căn phòng kia không?' },
-          ja: 'あの {部|へ}{屋|や}に {入|はい}っても いいですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Không, không được' },
-              ja: 'いいえ、いけません'
-            },
-            { id: 'b', label: { vi: 'Có, được' }, ja: 'はい、いいです' }
-          ],
-          correctId: 'a'
-        }
-      ]
-    }
-  ],
-  reference: [
-    {
-      kind: 'vocab',
-      title: { vi: 'Nghề nghiệp' },
-      includeInQuiz: false,
-      intro: { vi: 'Tên nghề thường gặp, nhóm tham khảo.' },
-      items: [
-        {
-          word: '{会|かい}{社|しゃ}{員|いん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'nhân viên công ty' }
-        },
-        {
-          word: '{公|こう}{務|む}{員|いん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'công chức' }
-        },
-        {
-          word: '{駅|えき}{員|いん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'nhân viên nhà ga' }
-        },
-        {
-          word: '{銀|ぎん}{行|こう}{員|いん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'nhân viên ngân hàng' }
-        },
-        {
-          word: '{郵|ゆう}{便|びん}{局|きょく}{員|いん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'nhân viên bưu điện' }
-        },
-        {
-          word: '{店|てん}{員|いん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'nhân viên cửa hàng' }
-        },
-        {
-          word: '{調|ちょう}{理|り}{師|し}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'đầu bếp (có chứng chỉ)' }
-        },
-        {
-          word: '{理|り}{容|よう}{師|し}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'thợ cắt tóc nam (có chứng chỉ)' }
-        },
-        {
-          word: '{美|び}{容|よう}{師|し}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'thợ làm tóc/nail (có chứng chỉ)' }
-        },
-        {
-          word: '{教|きょう}{師|し}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'giáo viên (trường học)' }
-        },
-        {
-          word: '{弁|べん}{護|ご}{士|し}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'luật sư' }
-        },
-        {
-          word: '{研|けん}{究|きゅう}{者|しゃ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'nhà nghiên cứu' }
-        },
-        {
-          word: '{医|い}{者|しゃ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'bác sĩ' }
-        },
-        {
-          word: '{看|かん}{護|ご}{師|し}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'y tá (có chứng chỉ)' }
-        },
-        {
-          word: '{運|うん}{転|てん}{手|しゅ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'tài xế' }
-        },
-        {
-          word: '{警|けい}{察|さつ}{官|かん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'cảnh sát' }
-        },
-        {
-          word: '{外|がい}{交|こう}{官|かん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'nhà ngoại giao' }
-        },
-        {
-          word: '{政|せい}{治|じ}{家|か}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'chính trị gia' }
-        },
-        {
-          word: '{画|が}{家|か}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'họa sĩ' }
-        },
-        {
-          word: '{作|さっ}{家|か}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'nhà văn' }
-        },
-        {
-          word: '{音|おん}{楽|がく}{家|か}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'nhạc sĩ' }
-        },
-        {
-          word: '{建|けん}{築|ちく}{家|か}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'kiến trúc sư' }
-        },
-        {
-          word: 'エンジニア',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'engineer - kỹ sư' }
-        },
-        {
-          word: 'デザイナー',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'designer - nhà thiết kế' }
-        },
-        {
-          word: 'ジャーナリスト',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'journalist - nhà báo' }
-        },
-        {
-          word: '{歌|か}{手|しゅ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'ca sĩ' }
-        },
-        {
-          word: '{俳|はい}{優|ゆう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'diễn viên' }
-        },
-        {
-          word: 'スポーツ{選|せん}{手|しゅ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'vận động viên' }
         }
       ]
     }

@@ -368,7 +368,6 @@ export const n4Lesson33: Lesson = {
           meaning: { vi: 'Cố lên!' }
         }
       ],
-      highlights: ['ろ', 'な'],
       title: { vi: 'Thể mệnh lệnh và cấm chỉ' },
       explanation: {
         vi: 'Thể mệnh lệnh (ra lệnh trống không). Nhóm I: đổi âm trước ます từ hàng い sang hàng え: {書|か}きます→{書|か}け, {行|い}きます→{行|い}け. Nhóm II: bỏ ます, thêm ろ: {食|た}べます→{食|た}べろ. Nhóm III: します→しろ, {来|き}ます→{来|こ}い (đọc là こい). Thể cấm chỉ (cấm làm): thể từ điển + な: {走|はし}る→{走|はし}るな. Dùng trong tình huống khẩn cấp, cổ vũ thể thao, biển báo.'
@@ -409,7 +408,6 @@ export const n4Lesson33: Lesson = {
           meaning: { vi: 'Ăn cả rau nữa đi con.' }
         }
       ],
-      highlights: ['なさい'],
       title: { vi: 'Mệnh lệnh nhẹ (〜なさい)' },
       explanation: {
         vi: 'Bỏ ます rồi thêm なさい: {勉|べん}{強|きょう}します -> {勉|べん}{強|きょう}しなさい, {食|た}べます -> {食|た}べなさい. Đây là lời bảo của cha mẹ với con, thầy cô với học trò, và hay gặp trong đề bài ({次|つぎ}の {文|ぶん}を {読|よ}みなさい). Nhẹ hơn thể mệnh lệnh ({書|か}け) nhưng vẫn không dùng với người trên.'
@@ -453,7 +451,6 @@ export const n4Lesson33: Lesson = {
           meaning: { vi: 'Ở lối vào có ghi "Cấm hút thuốc".' }
         }
       ],
-      highlights: ['と', '書', '読'],
       title: { vi: 'Cách viết/đọc (〜と書いてあります)' },
       explanation: {
         vi: 'Dùng と với {書|か}いてあります hoặc {読|よ}みます để nói cách viết/đọc.'
@@ -520,7 +517,6 @@ export const n4Lesson33: Lesson = {
           meaning: { vi: '"Shiyouchuu" có nghĩa là đang có người dùng.' }
         }
       ],
-      highlights: ['と', 'いう', '意', '味'],
       title: { vi: 'Nghĩa (〜という意味です)' },
       explanation: { vi: 'X は Y という {意|い}{味|み}です giải thích nghĩa.' },
 
@@ -585,7 +581,6 @@ export const n4Lesson33: Lesson = {
           meaning: { vi: 'Anh Miller nói là khoảng 30 phút nữa sẽ quay lại.' }
         }
       ],
-      highlights: ['と', '言'],
       title: { vi: 'Truyền lời (〜と言っていました)' },
       explanation: {
         vi: 'Thể thường + と{言|い}っていました nhắn lại cho người nghe lời người thứ ba đã nói. と{言|い}いました chỉ thuật lại ai đã nói gì, còn {言|い}っていました có thêm ý "tôi nhắn lại cho bạn".'
@@ -634,7 +629,6 @@ export const n4Lesson33: Lesson = {
           meaning: { vi: 'Vâng, tôi hiểu rồi. Tôi sẽ nhắn lại.' }
         }
       ],
-      highlights: ['と', '伝'],
       title: { vi: 'Nhờ chuyển lời (〜と伝えていただけませんか)' },
       explanation: { vi: 'Dùng để lịch sự nhờ người nghe chuyển lời cho người khác.' },
       examples: [],
@@ -658,59 +652,6 @@ export const n4Lesson33: Lesson = {
           }
         ]
       }
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson33-earthquake',
-      title: { vi: 'Sau động đất' },
-      titleJa: '{地|じ}{震|しん}の あと',
-
-      lines: [
-        {
-          ja: '{大|おお}きな {地|じ}{震|しん}が {起|お}きました。',
-          meaning: { vi: 'Có trận động đất lớn.' }
-        },
-        {
-          ja: 'もともと {近|きん}{所|じょ}の {人|ひと}たちは あまり {話|はな}しませんでした。',
-          meaning: { vi: 'Vốn dĩ hàng xóm ít nói chuyện.' }
-        },
-        {
-          ja: 'でも {地|じ}{震|しん}の あと、みんな {助|たす}け{合|あ}いました。あいさつも もっと {増|ふ}えました。',
-          meaning: { vi: 'Nhưng sau động đất mọi người giúp nhau. Chào hỏi cũng nhiều hơn.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Sau động đất có gì thay đổi?' },
-          ja: '{地|じ}{震|しん}の あと、{何|なに}が {変|か}わりましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Hàng xóm giúp nhau hơn' },
-              ja: '{近|きん}{所|じょ}の {人|ひと}が もっと {助|たす}け{合|あ}う'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Mọi người chuyển đi hết' },
-              ja: 'みんな {引|ひ}っ{越|こ}した'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Thị trấn im lặng hơn' },
-              ja: '{町|まち}が もっと {静|しず}かになった'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Trường học đóng cửa vĩnh viễn' },
-              ja: '{学|がっ}{校|こう}が ずっと {閉|し}まった'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
     }
   ],
   reference: [

@@ -14,7 +14,7 @@ Course content:
 - `vietnamese-copy.md`: natural Vietnamese, word meanings, loanwords
 - `japanese-punctuation.md`: spaces, punctuation and numbers in lesson data
 - `ruby.md`: furigana markup and how Japanese words are shown
-- `grammar.md`: grammar points, highlighting, form tables
+- `grammar.md`: grammar points, form tables
 - `kanji.md`: kanji tracks, radicals, cards
 - `mock-tests.md`, `listening.md`: JLPT mock tests, listening practice
 - `learner-check.md`: review by `lesson-qa` and the learner agent

@@ -321,7 +321,6 @@ export const n4Lesson40: Lesson = {
           meaning: { vi: 'Tôi vẫn chưa quyết định có đi dự tiệc hay không.' }
         }
       ],
-      highlights: ['か'],
       title: { vi: 'Câu hỏi lồng (か / かどうか)' },
       explanation: {
         vi: 'Đưa một câu hỏi vào trong câu: từ để hỏi + thể thường + か. Câu hỏi có/không thì dùng かどうか.'
@@ -368,7 +367,6 @@ export const n4Lesson40: Lesson = {
           meaning: { vi: 'Tôi mặc thử bộ đồ này được không?' }
         }
       ],
-      highlights: ['み'],
       title: { vi: 'Thử làm (てみます)' },
       explanation: {
         vi: 'V-て みます: thử làm V xem thế nào, kết quả ra sao. Đây không phải "cố gắng làm việc khó" mà là "làm thử xem sao". Đi với たい thành "muốn thử".'
@@ -415,7 +413,6 @@ export const n4Lesson40: Lesson = {
           meaning: { vi: 'Tôi đã hiểu được sự quý giá của tình thương cha mẹ.' }
         }
       ],
-      highlights: ['さ'],
       title: { vi: 'Danh từ hóa với ～さ' },
       explanation: {
         vi: 'Bỏ い của tính từ い (hoặc lấy thân tính từ な) rồi thêm さ để tạo danh từ chỉ mức độ: {高|たか}い→{高|たか}さ, {大|おお}きい→{大|おお}きさ, {便|べん}{利|り}→{便|べん}{利|り}さ. いい thành よさ.'
@@ -463,7 +460,6 @@ export const n4Lesson40: Lesson = {
           meaning: { vi: 'Không biết cái bánh này có ngon không nhỉ. (tự hỏi, nói thân mật)' }
         }
       ],
-      highlights: ['か', 'な'],
       title: { vi: 'Tự hỏi nhẹ (～かな)' },
       explanation: {
         vi: 'かな ở cuối câu hỏi thể hiện tự hỏi, không đòi câu trả lời. Nhẹ nhàng hơn hỏi trực tiếp.'
@@ -472,88 +468,6 @@ export const n4Lesson40: Lesson = {
         {
           ja: 'ハンスは {学|がっ}{校|こう}で {元|げん}{気|き}かな。',
           meaning: { vi: 'Không biết Hans ở trường có khỏe không nhỉ.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson40-measure',
-      title: { vi: 'Đo lường thế giới' },
-      titleJa: '{世|せ}{界|かい}を {測|はか}る',
-
-      lines: [
-        {
-          ja: '{子|こ}どもたちは {教|きょう}{室|しつ}で {物|もの}の {長|なが}さや {重|おも}さを {測|はか}りました。',
-          meaning: { vi: 'Các em trong lớp đo chiều dài và trọng lượng đồ vật.' }
-        },
-        {
-          ja: '{先|せん}{生|せい}は 「この {机|つくえ}の {高|たか}さは {何|なん}センチか」 と {聞|き}きました。',
-          meaning: { vi: 'Cô hỏi: "Chiều cao cái bàn này là bao nhiêu xăng-ti-mét?"' }
-        },
-        {
-          ja: 'みんな {答|こた}えを {確|たし}かめて から、{発|はっ}{表|ぴょう}しました。',
-          meaning: { vi: 'Mọi người xác nhận đáp án rồi mới phát biểu.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Các em đo gì?' },
-          ja: '{子|こ}どもたちは {何|なに}を {測|はか}りましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Chiều dài và trọng lượng' },
-              ja: '{長|なが}さと {重|おも}さ'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Dự báo thời tiết' },
-              ja: '{天|てん}{気|き}{予|よ}{報|ほう}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Chỉ giờ bay' },
-              ja: '{飛|ひ}{行|こう}{時|じ}{間|かん}だけ'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Rượu ở tiệc' },
-              ja: 'パーティーの ワイン'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Trước khi phát biểu họ làm gì?' },
-          ja: '{発|はっ}{表|ぴょう}する {前|まえ}に {何|なに}を しましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Xác nhận đáp án' },
-              ja: '{答|こた}えを {確|たし}かめました'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Say rượu' },
-              ja: '{酔|よ}いました'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Ra viện' },
-              ja: '{病|びょう}{院|いん}を {出|で}ました'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Chạy ma-ra-tông' },
-              ja: 'マラソンを {走|はし}りました'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

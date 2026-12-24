@@ -34,8 +34,6 @@ function practiceTitleKey(section: LessonPracticeSection): `course.${string}` {
       return 'course.grammarPractice';
     case 'reading':
       return 'course.readingPractice';
-    case 'writing':
-      return 'course.writingPractice';
     case 'sentences':
       return 'course.sentenceWritingHeading';
   }

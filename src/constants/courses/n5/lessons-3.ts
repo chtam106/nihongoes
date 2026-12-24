@@ -332,7 +332,6 @@ export const n5Lesson3: Lesson = {
         { ja: 'ここは{食|しょく}{堂|どう}です。', meaning: { vi: 'Chỗ này là nhà ăn.' } },
         { ja: 'トイレはあそこです。', meaning: { vi: 'Nhà vệ sinh ở đằng kia.' } }
       ],
-      highlights: [['ここ', 'そこ', 'あそこ'], ['こちら', 'そちら', 'あちら'], 'は', 'です'],
       clozes: [
         {
           before: '',
@@ -372,7 +371,6 @@ export const n5Lesson3: Lesson = {
       flashcardSentences: [
         { ja: '{食|しょく}{堂|どう}は{2|に}{階|かい}です。', meaning: { vi: 'Nhà ăn ở tầng 2.' } }
       ],
-      highlights: ['は', 'です'],
       clozes: [
         {
           before: 'お{手|て}{洗|あら}い',
@@ -426,7 +424,6 @@ export const n5Lesson3: Lesson = {
         { ja: 'あそこです。', meaning: { vi: 'Ở đằng kia. (trả lời câu "Phòng họp ở đâu?")' } },
         { ja: 'あちらです。', meaning: { vi: 'Ở phía kia ạ. (trả lời câu "Thang máy ở đâu ạ?")' } }
       ],
-      highlights: [['どこ', 'どちら'], 'は', 'です', 'か'],
       clozes: [
         {
           before: 'お{手|て}{洗|あら}いは',
@@ -494,7 +491,6 @@ export const n5Lesson3: Lesson = {
           meaning: { vi: 'Là rượu vang của Mỹ. (trả lời câu "Đó là rượu vang của nước nào?")' }
         }
       ],
-      highlights: ['どこ', 'の', 'です', 'か'],
       clozes: [
         {
           before: 'これは',
@@ -563,7 +559,6 @@ export const n5Lesson3: Lesson = {
           meaning: { vi: 'Tên của bạn là gì? (hỏi lịch sự)' }
         }
       ],
-      highlights: ['お', 'どちら', 'です', 'か'],
       clozes: [
         {
           before: '',
@@ -593,209 +588,6 @@ export const n5Lesson3: Lesson = {
       },
       examples: [
         { ja: 'お{国|くに}はどちらですか？', meaning: { vi: 'Anh/Chị là người nước nào?' } }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-1',
-      title: { vi: 'Ở cửa hàng' },
-      titleJa: 'いくらですか？',
-
-      lines: [
-        {
-          ja: 'すみません。その{靴|くつ}はいくらですか？',
-          meaning: { vi: 'Xin lỗi. Đôi giày đó bao nhiêu tiền?' }
-        },
-        {
-          ja: 'これですか？{8,000|はっせん}{円|えん}です。',
-          meaning: { vi: 'Đôi này à? 8.000 yên.' }
-        },
-        { ja: 'じゃ、それをください。', meaning: { vi: 'Vậy cho tôi đôi đó.' } },
-        { ja: 'どうもありがとうございます。', meaning: { vi: 'Cảm ơn quý khách.' } }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Đôi giày bao nhiêu tiền?' },
-          ja: '{靴|くつ}はいくらですか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: '8.000 yên' },
-              ja: '{8,000|はっせん}{円|えん}'
-            },
-            {
-              id: 'b',
-              label: { vi: '5.000 yên' },
-              ja: '{5,000|ごせん}{円|えん}'
-            },
-            {
-              id: 'c',
-              label: { vi: '3.000 yên' },
-              ja: '{3,000|さんぜん}{円|えん}'
-            },
-            {
-              id: 'd',
-              label: { vi: '1.000 yên' },
-              ja: '{1,000|せん}{円|えん}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Khách nói câu nào để mua giày?' },
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Cho tôi cái đó.' },
-              ja: 'それをください。'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Cho tôi xem một chút.' },
-              ja: 'ちょっと{見|み}せてください。'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Cái này bao nhiêu tiền?' },
-              ja: 'これはいくらですか？'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Xin chào quý khách.' },
-              ja: 'いらっしゃいませ。'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-2',
-      title: { vi: 'Hỏi đường' },
-      titleJa: '{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}はどこですか？',
-      lines: [
-        {
-          ja: 'すみません。{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}はどこですか？',
-          meaning: { vi: 'Xin lỗi. Máy bán hàng tự động ở đâu?' }
-        },
-        { ja: '{地|ち}{下|か}です。', meaning: { vi: 'Ở tầng hầm.' } },
-        { ja: 'エスカレーターはどちらですか？', meaning: { vi: 'Thang cuốn ở phía nào ạ?' } },
-        { ja: 'こちらです。', meaning: { vi: 'Ở phía này.' } },
-        { ja: 'どうも。', meaning: { vi: 'Cảm ơn.' } }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Máy bán hàng tự động ở đâu?' },
-          ja: '{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}はどこですか？',
-          choices: [
-            { id: 'a', label: { vi: 'Tầng 1' }, ja: '{1階|いっかい}です' },
-            { id: 'b', label: { vi: 'Tầng hầm' }, ja: '{地|ち}{下|か}です' },
-            { id: 'c', label: { vi: 'Tầng 2' }, ja: '{2|に}{階|かい}です' },
-            { id: 'd', label: { vi: 'Sảnh' }, ja: 'ロビーです' }
-          ],
-          correctId: 'b'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Thang cuốn ở phía nào?' },
-          ja: 'エスカレーターはどちらですか？',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Phía đó (そちら)' },
-              ja: 'そちらです'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Phía kia (あちら)' },
-              ja: 'あちらです'
-            },
-            { id: 'c', label: { vi: 'Tầng 2' }, ja: '{2|に}{階|かい}です' },
-            {
-              id: 'd',
-              label: { vi: 'Phía này (こちら)' },
-              ja: 'こちらです'
-            }
-          ],
-          correctId: 'd'
-        }
-      ]
-    },
-    {
-      id: 'reading-3',
-      title: { vi: 'Trong tòa nhà' },
-      titleJa: 'ここは{受|うけ}{付|つけ}です',
-
-      lines: [
-        { ja: 'ここは{受|うけ}{付|つけ}です。', meaning: { vi: 'Đây là quầy tiếp tân.' } },
-        { ja: '{食|しょく}{堂|どう}はあそこです。', meaning: { vi: 'Nhà ăn ở đằng kia.' } },
-        {
-          ja: '{教|きょう}{室|しつ}は{2|に}{階|かい}です。',
-          meaning: { vi: 'Phòng học ở tầng 2.' }
-        },
-        { ja: 'エレベーターはこちらです。', meaning: { vi: 'Thang máy ở phía này.' } }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Nhà ăn ở đâu?' },
-          ja: '{食|しょく}{堂|どう}はどこですか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Đằng kia (あそこ)' },
-              ja: 'あそこです'
-            },
-            { id: 'b', label: { vi: 'Ở đây (ここ)' }, ja: 'ここです' },
-            {
-              id: 'c',
-              label: { vi: 'Phía này (こちら)' },
-              ja: 'こちらです'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Tầng 2' },
-              ja: '{2|に}{階|かい}です'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Phòng học ở tầng mấy?' },
-          ja: '{教|きょう}{室|しつ}は{何|なん}{階|がい}ですか？',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Tầng 2' },
-              ja: '{2|に}{階|かい}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Tầng 1' },
-              ja: '{1階|いっかい}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Tầng hầm' },
-              ja: '{地|ち}{下|か}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Tầng 3' },
-              ja: '{3階|さんがい}'
-            }
-          ],
-          correctId: 'a'
-        }
       ]
     }
   ],

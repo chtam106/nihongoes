@@ -324,7 +324,6 @@ export const n4Lesson41: Lesson = {
           meaning: { vi: 'Sáng nào tôi cũng cho chó ăn. (cho con vật)' }
         }
       ],
-      highlights: ['を', 'あげ', 'くれ', 'もら'],
       title: { vi: 'Cho và nhận đồ vật' },
       explanation: {
         vi: 'あげる: tôi/bạn cho người khác. くれる: ai đó cho tôi/chúng ta. もらう: tôi nhận từ ai. Kính ngữ: くださいます. Khiêm nhường: いただきます.'
@@ -400,7 +399,6 @@ export const n4Lesson41: Lesson = {
           meaning: { vi: 'Tôi đã làm máy bay giấy cho con trai. (cho người dưới)' }
         }
       ],
-      highlights: ['て', 'あげ', 'もら', 'くれ'],
       title: { vi: 'Cho và nhận hành vi' },
       explanation: {
         vi: 'Thể て + あげる / もらう / くれる biến một hành động thành việc giúp, cùng hướng với động từ cho nhận đồ vật.\n- あげる: tôi làm giúp người khác.\n- もらう: tôi được người khác làm cho (người làm đi với に).\n- くれる: người khác làm cho tôi (người làm đi với が).\nVí dụ: {部|ぶ}{長|ちょう}が {報|ほう}{告|こく}{書|しょ}を {直|なお}して くれました = {部|ぶ}{長|ちょう}に {報|ほう}{告|こく}{書|しょ}を {直|なお}して もらいました (trưởng phòng đã sửa báo cáo giúp tôi).'
@@ -455,7 +453,6 @@ export const n4Lesson41: Lesson = {
           meaning: { vi: 'Anh/chị chỉ giúp tôi đường đến ga được không ạ?' }
         }
       ],
-      highlights: ['て', 'ください'],
       title: { vi: 'Nhờ vả kính ngữ (てください)' },
       explanation: {
         vi: '～て ください là lời nhờ hoặc chỉ dẫn thông thường. Khi nhờ người trên, nên dùng ～て いただけませんか cho lịch sự hơn.'
@@ -498,7 +495,6 @@ export const n4Lesson41: Lesson = {
           meaning: { vi: 'Tôi đã tặng bố cà vạt làm quà sinh nhật.' }
         }
       ],
-      highlights: ['に', 'て', 'あげ'],
       title: { vi: 'Làm quà kỷ niệm (に...てあげる)' },
       explanation: {
         vi: 'N に nói việc làm giúp hay vật tặng đó là quà gì, nhân dịp gì (quà mừng, quà lưu niệm...).'
@@ -507,90 +503,6 @@ export const n4Lesson41: Lesson = {
         {
           ja: '{田|た}{中|なか}さんが {結|けっ}{婚|こん}の お{祝|いわ}いに この {皿|さら}を くださいました。',
           meaning: { vi: 'Anh Tanaka tặng tôi cái đĩa này làm quà cưới.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson41-urashima',
-      title: { vi: 'Chàng trai và con rùa' },
-      titleJa: '{亀|かめ}と {男|おとこ}の{子|こ}',
-
-      lines: [
-        {
-          ja: 'むかし、{優|やさ}しい {男|おとこ}の{子|こ}が いました。{子|こ}どもたちに いじめられた {亀|かめ}を {助|たす}けて あげました。',
-          meaning: { vi: 'Ngày xưa có chàng trai hiền lành. Anh giúp con rùa bị bọn trẻ bắt nạt.' }
-        },
-        {
-          ja: '{亀|かめ}は お{礼|れい}に {男|おとこ}の{子|こ}を {海|うみ}の {宮|きゅう}{殿|でん}へ {連|つ}れて {行|い}き、お{姫|ひめ}{様|さま}に {会|あ}わせて くれました。',
-          meaning: {
-            vi: 'Con rùa đưa chàng tới cung điện dưới biển để cảm ơn và giới thiệu với nàng công chúa.'
-          }
-        },
-        {
-          ja: '{男|おとこ}の{子|こ}は {楽|たの}しく {暮|く}らしましたが、やがて {陸|りく}の ことを {思|おも}い{出|だ}し、{箱|はこ}の {中|なか}{身|み}を {開|あ}けて しまいました。',
-          meaning: { vi: 'Chàng sống vui vẻ, nhưng rồi nhớ đất liền, mở hộp ra và...' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Chàng trai giúp con rùa thế nào?' },
-          ja: '{男|おとこ}の{子|こ}は {亀|かめ}を どう しましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Cứu khỏi bị bắt nạt' },
-              ja: 'いじめから {助|たす}けました'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Bán ở cửa hàng' },
-              ja: '{店|みせ}で {売|う}りました'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Cân trọng lượng' },
-              ja: '{重|おも}さを {測|はか}りました'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Dạy ngữ pháp' },
-              ja: '{文|ぶん}{法|ぽう}を {教|おし}えました'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Con rùa đáp lại thế nào?' },
-          ja: '{亀|かめ}は お{礼|れい}に {何|なに}を しましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Đưa tới cung điện dưới biển' },
-              ja: '{海|うみ}の {宮|きゅう}{殿|でん}へ {連|つ}れて {行|い}きました'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Tặng tuốc-nơ-vít' },
-              ja: 'ドライバーを くれました'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Sửa xe cho anh' },
-              ja: '{車|くるま}を {直|なお}しました'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Gửi dự báo thời tiết' },
-              ja: '{天|てん}{気|き}{予|よ}{報|ほう}を {送|おく}りました'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

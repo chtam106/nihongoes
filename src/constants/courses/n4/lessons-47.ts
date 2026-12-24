@@ -291,7 +291,6 @@ export const n4Lesson47: Lesson = {
           meaning: { vi: 'Nghe nói bánh của tiệm kia rất nổi tiếng. (nghe người khác kể)' }
         }
       ],
-      highlights: ['そう'],
       title: { vi: 'Nghe nói ~ (そうです truyền tin)' },
       explanation: {
         vi: 'Thể thường + そうです truyền lại tin nghe hoặc đọc được, không phải tả vẻ ngoài (đó là 〜そうです sau gốc ます ở Bài 43). Câu phủ định giữ nguyên ない.'
@@ -343,7 +342,6 @@ export const n4Lesson47: Lesson = {
           meaning: { vi: 'Hình như hôm nay anh Tanaka nghỉ.' }
         }
       ],
-      highlights: ['よう'],
       title: { vi: 'Hình như ~ (〜ようです)' },
       explanation: {
         vi: 'Thể thường + ようです: hình như, có vẻ như. Khác với そうです (nghe nói), ようです dựa vào điều chính mình thấy hoặc cảm nhận.'
@@ -394,7 +392,6 @@ export const n4Lesson47: Lesson = {
           meaning: { vi: 'Món súp này có vị hơi cay.' }
         }
       ],
-      highlights: ['が', 'し'],
       title: { vi: 'Có mùi/tiếng/vị ~ (〜がします)' },
       explanation: {
         vi: 'N が します mô tả điều cảm nhận bằng giác quan: {音|おと}/{声|こえ}/{味|あじ}/におい/{感|かん}じ が します.'
@@ -409,98 +406,6 @@ export const n4Lesson47: Lesson = {
         {
           ja: 'この スープは {少|すこ}し {辛|から}い {味|あじ}が します。',
           meaning: { vi: 'Súp này có vị hơi cay.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson47-longlife',
-      title: { vi: 'Sống lâu' },
-      titleJa: '{長|なが}{生|い}き',
-
-      lines: [
-        {
-          ja: 'ニュースに よると、{日|に}{本|ほん}は {世|せ}{界|かい}で いちばん {長|なが}{生|い}きの {国|くに}の {一|ひと}つだ そうです。',
-          meaning: {
-            vi: 'Theo tin tức, Nhật Bản là một trong những nước có tuổi thọ cao nhất thế giới.'
-          }
-        },
-        {
-          ja: '{特|とく}に {女|じょ}{性|せい}は {男|だん}{性|せい}より {長|なが}く {生|い}きる そうです。',
-          meaning: { vi: 'Nghe nói đặc biệt phụ nữ sống lâu hơn nam giới.' }
-        },
-        {
-          ja: '{理|り}{由|ゆう}は {食|しょく}{事|じ}や {生|せい}{活|かつ}の {習|しゅう}{慣|かん}に ある ようです。',
-          meaning: { vi: 'Lý do có vẻ nằm ở thói quen ăn uống và sinh hoạt.' }
-        },
-        {
-          ja: '{例|たと}えば、{魚|さかな}や {野|や}{菜|さい}を よく {食|た}べる ことが {体|からだ}に いい そうです。',
-          meaning: { vi: 'Ví dụ, nghe nói ăn nhiều cá và rau rất tốt cho sức khỏe.' }
-        },
-        {
-          ja: '{隣|となり}の おばあさんは 90{歳|さい}ですが、{毎|まい}{朝|あさ} {散|さん}{歩|ぽ}していて、とても {元|げん}{気|き}そうです。',
-          meaning: { vi: 'Bà cụ hàng xóm đã 90 tuổi nhưng sáng nào cũng đi dạo, trông rất khỏe.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Nghe nói phụ nữ hay nam giới sống lâu hơn?' },
-          ja: '{女|じょ}{性|せい}と {男|だん}{性|せい}と どちらが {長|なが}く {生|い}きる そうですか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Phụ nữ' },
-              ja: '{女|じょ}{性|せい}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Nam giới' },
-              ja: '{男|だん}{性|せい}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Như nhau' },
-              ja: '{同|おな}じ'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Không biết' },
-              ja: 'わからない'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Nghe nói điều gì tốt cho sức khỏe?' },
-          ja: '{体|からだ}に いい ことは {何|なん}だ そうですか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Ăn nhiều cá và rau' },
-              ja: '{魚|さかな}や {野|や}{菜|さい}を よく {食|た}べる こと'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Tối nào cũng ngủ muộn' },
-              ja: '{毎|まい}{晩|ばん} {遅|おそ}く {寝|ね}る こと'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Chỉ ăn thịt' },
-              ja: '{肉|にく}だけ {食|た}べる こと'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Ít đi bộ' },
-              ja: 'あまり {歩|ある}かない こと'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

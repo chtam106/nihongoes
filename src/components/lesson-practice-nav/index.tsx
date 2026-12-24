@@ -11,8 +11,6 @@ import {
   lessonReadingPath,
   lessonSentencesPath,
   lessonVocabularyPath,
-  lessonWritingPath,
-  lessonHasKanji,
   lessonHasReading,
   type CourseLevel,
   type Lesson
@@ -25,7 +23,7 @@ import {
 import { useIsClient } from '@/utils/use-is-client.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 
-export type LessonPracticeSection = 'vocabulary' | 'grammar' | 'sentences' | 'reading' | 'writing';
+export type LessonPracticeSection = 'vocabulary' | 'grammar' | 'sentences' | 'reading';
 
 type LessonPracticeNavProps = {
   level: CourseLevel;
@@ -93,15 +91,6 @@ export function lessonPracticeSteps(level: CourseLevel, lesson: Lesson): LessonP
             id: 'reading' as const,
             labelKey: 'course.readingPractice' as const,
             to: lessonReadingPath(level, lesson.id)
-          }
-        ]
-      : []),
-    ...(lessonHasKanji(lesson)
-      ? [
-          {
-            id: 'writing' as const,
-            labelKey: 'course.writingPractice' as const,
-            to: lessonWritingPath(level, lesson.id)
           }
         ]
       : [])

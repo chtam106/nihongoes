@@ -393,7 +393,6 @@ export const n4Lesson28: Lesson = {
           meaning: { vi: 'Anh ấy vừa đi học đại học vừa đi làm.' }
         }
       ],
-      highlights: ['ながら'],
       title: { vi: 'Vừa ... vừa ... (V-ながら)' },
       explanation: {
         vi: 'Bỏ ます của V1 rồi thêm ながら ({見|み}ます → {見|み}ながら): cùng một người vừa làm V1 vừa làm V2. V2 đứng cuối câu là hành động chính, và cũng cho biết thì của câu. V-ながら còn dùng cho hai việc cùng kéo dài trong một thời gian dài ({働|はたら}きながら {大|だい}{学|がく}に {通|かよ}います).'
@@ -478,7 +477,6 @@ export const n4Lesson28: Lesson = {
           meaning: { vi: 'Ngày nghỉ tôi thường chơi piano. (thói quen hiện nay)' }
         }
       ],
-      highlights: ['て', ['います', 'いました']],
       title: { vi: 'Thói quen (〜ています)' },
       explanation: {
         vi: 'V-て います còn dùng cho việc lặp đi lặp lại thành thói quen, hay đi với {毎|まい}{朝|あさ}, いつも, たいてい. Nói {毎|まい}{朝|あさ} {走|はし}ります cũng đúng, còn V-て います nhấn mạnh thói quen đó đang được duy trì. Thói quen trong quá khứ dùng V-て いました.'
@@ -552,7 +550,6 @@ export const n4Lesson28: Lesson = {
           meaning: { vi: 'Sao bạn hay đến tiệm làm tóc này? - Vì gần, lại làm khéo nữa...' }
         }
       ],
-      highlights: ['し'],
       title: { vi: 'Liệt kê đặc điểm/lý do (〜し〜し)' },
       explanation: {
         vi: 'Dùng し để kể ra các đặc điểm của cùng một người, một vật, hoặc các lý do cho ý phía sau, thường từ hai trở lên. Nghĩa là "vừa ... vừa ..., lại còn ..." nên が và を thường đổi thành も. Có thể thêm それに trước ý cuối.\n- Động từ: thể thường (できるし).\n- Tính từ い: giữ nguyên ({安|やす}いし).\n- Tính từ な: thêm だ ({親|しん}{切|せつ}だし).\n- Danh từ: thêm だ ({休|やす}みだし).\nPhủ định và quá khứ giữ thể thường ({休|やす}みじゃ ないし, {休|やす}みだったし). Chỉ dùng một し cũng được, khi đó ngầm ý còn lý do khác. Khi nêu lý do, có thể bỏ lửng phần kết quả (……し), hoặc kết lý do cuối bằng から.'
@@ -644,7 +641,6 @@ export const n4Lesson28: Lesson = {
           meaning: { vi: 'Anh Wang tốt bụng, giỏi tiếng Anh. Hơn nữa còn biết nấu ăn.' }
         }
       ],
-      highlights: ['それで'],
       title: { vi: 'Vì thế (それで)' },
       explanation: {
         vi: 'それで nối hai câu: câu trước nêu nguyên nhân hay lý do, câu sau nêu kết quả, nghĩa là "vì thế, thế nên". Đừng nhầm với それに ("hơn nữa", thêm một ý) và それから ("sau đó", kể việc tiếp theo). Câu sau không dùng để nhờ, rủ hay ra lệnh. Khi đó dùng から: {時|じ}{間|かん}が ありませんから、{急|いそ}いで ください (không có thời gian nên hãy nhanh lên). Khi nghe lý do rồi hiểu ra, nói それで ～んですね ("thảo nào ...").'
@@ -703,7 +699,6 @@ export const n4Lesson28: Lesson = {
           meaning: { vi: 'Lúc có thời gian, tôi đi tiệm làm tóc.' }
         }
       ],
-      highlights: ['とき'],
       title: { vi: 'Trợ từ sau とき' },
       explanation: {
         vi: 'とき là danh từ nên thêm trợ từ được như mọi danh từ. ときは lấy lúc đó làm chủ đề ("những lúc ... thì"). ときや kể ra vài thời điểm ("những lúc ... hay lúc ..."). Trong mệnh đề đứng trước とき, が có thể đổi thành の ({時|じ}{間|かん}が ある → {時|じ}{間|かん}の ある とき).'
@@ -720,150 +715,6 @@ export const n4Lesson28: Lesson = {
         {
           ja: '{時|じ}{間|かん}の ある とき、{美|び}{容|よう}{院|いん}へ {行|い}きます。',
           meaning: { vi: 'Lúc có thời gian, tôi đi tiệm làm tóc.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson28-notice',
-      title: { vi: 'Thông báo: cùng nhau vừa nhảy vừa học tiếng Nhật nhé' },
-      titleJa: '{踊|おど}りながら {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}しませんか',
-      lines: [
-        { ja: 'お{知|し}らせ', meaning: { vi: 'Thông báo' } },
-        {
-          ja: '{日|ひ}にち：10{月|がつ}15{日|にち}（{土|ど}） {場|ば}{所|しょ}：{町|まち}の {体|たい}{育|いく}{館|かん} {無|む}{料|りょう}',
-          meaning: {
-            vi: 'Ngày: 15 tháng 10 (thứ bảy). Địa điểm: nhà thi đấu của thị trấn. Miễn phí.'
-          }
-        },
-        {
-          ja: '{先|せん}{生|せい}は {歌|か}{手|しゅ}の {山|やま}{本|もと}さんです。{教|おし}え{方|かた}も {上|じょう}{手|ず}だし、{話|はなし}も おもしろいし、{学|がく}{生|せい}に {人|にん}{気|き}が あります。',
-          meaning: {
-            vi: 'Giáo viên là ca sĩ Yamamoto. Cô vừa dạy giỏi, nói chuyện lại vui nên được sinh viên yêu thích.'
-          }
-        },
-        {
-          ja: '{日|に}{本|ほん}の {歌|うた}を {聞|き}きながら、いっしょに {踊|おど}ります。',
-          meaning: { vi: 'Mọi người vừa nghe bài hát Nhật Bản vừa cùng nhau nhảy.' }
-        },
-        {
-          ja: '{踊|おど}ってから、お{茶|ちゃ}を {飲|の}みながら、{日|に}{本|ほん}{語|ご}の {会|かい}{話|わ}を {練|れん}{習|しゅう}します。',
-          meaning: { vi: 'Nhảy xong, mọi người vừa uống trà vừa luyện hội thoại tiếng Nhật.' }
-        },
-        {
-          ja: '{去|きょ}{年|ねん}は {小|ちい}さい {部|へ}{屋|や}で しましたが、80{人|にん} {来|き}ました。それで {今|こ}{年|とし}は {体|たい}{育|いく}{館|かん}で します。',
-          meaning: {
-            vi: 'Năm ngoái tổ chức ở phòng nhỏ mà có đến 80 người tới. Vì thế năm nay tổ chức ở nhà thi đấu.'
-          }
-        },
-        {
-          ja: '{経|けい}{験|けん}が ない {人|ひと}も {参|さん}{加|か}できます。{友|とも}{達|だち}を {誘|さそ}って {来|き}て ください。',
-          meaning: {
-            vi: 'Người chưa có kinh nghiệm cũng tham gia được. Hãy rủ bạn bè cùng đến nhé.'
-          }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Sự kiện này giá bao nhiêu?' },
-          ja: 'この イベントは いくらですか。',
-          choices: [
-            { id: 'a', label: { vi: '80 yên' }, ja: '80{円|えん}です' },
-            {
-              id: 'b',
-              label: { vi: '1.000 yên' },
-              ja: '1,000{円|えん}です'
-            },
-            { id: 'c', label: { vi: 'Miễn phí' }, ja: '{無|む}{料|りょう}です' },
-            {
-              id: 'd',
-              label: { vi: 'Chỉ tiền trà' },
-              ja: 'お{茶|ちゃ}の {値|ね}{段|だん}だけです'
-            }
-          ],
-          correctId: 'c'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Vì sao cô Yamamoto được yêu thích?' },
-          ja: 'どうして {山|やま}{本|もと}さんは {人|にん}{気|き}が あるんですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Vì cô dạy giỏi, nói chuyện lại vui' },
-              ja: '{教|おし}え{方|かた}も {上|じょう}{手|ず}だし、{話|はなし}も おもしろいですから'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Vì cô trẻ, lại đẹp' },
-              ja: '{若|わか}いし、きれいですから'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Vì trà ngon' },
-              ja: 'お{茶|ちゃ}が おいしいですから'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Vì cô còn viết tiểu thuyết' },
-              ja: '{小|しょう}{説|せつ}も {書|か}いて いますから'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Nhảy xong thì làm gì?' },
-          ja: '{踊|おど}ってから、{何|なに}を しますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Hát' }, ja: '{歌|うた}を {歌|うた}います' },
-            {
-              id: 'b',
-              label: { vi: 'Về nhà ngay' },
-              ja: 'すぐ うちへ {帰|かえ}ります'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Dọn nhà thi đấu' },
-              ja: '{体|たい}{育|いく}{館|かん}を {掃|そう}{除|じ}します'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Luyện hội thoại' },
-              ja: '{会|かい}{話|わ}を {練|れん}{習|しゅう}します'
-            }
-          ],
-          correctId: 'd'
-        },
-        {
-          id: 'q4',
-          question: { vi: 'Vì sao năm nay tổ chức ở nhà thi đấu?' },
-          ja: 'どうして {今|こ}{年|とし}は {体|たい}{育|いく}{館|かん}で するんですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Vì có ca sĩ đến' },
-              ja: '{歌|か}{手|しゅ}が {来|き}ますから'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Vì năm ngoái đông người' },
-              ja: '{去|きょ}{年|ねん} {人|ひと}が {多|おお}かったですから'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Vì nhà thi đấu miễn phí' },
-              ja: '{体|たい}{育|いく}{館|かん}は {無|む}{料|りょう}ですから'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Vì phòng nhỏ nóng' },
-              ja: '{小|ちい}さい {部|へ}{屋|や}は {暑|あつ}いですから'
-            }
-          ],
-          correctId: 'b'
         }
       ]
     }

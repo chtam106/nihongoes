@@ -275,7 +275,6 @@ export const n4Lesson46: Lesson = {
           meaning: { vi: 'Tôi vừa mới về đến nhà.' }
         }
       ],
-      highlights: ['ところ'],
       title: { vi: 'Sắp / đang / vừa xong (V ところです)' },
       explanation: {
         vi: 'V-る ところです là sắp làm, V-ている ところです là đang làm dở, V-た ところです là vừa làm xong. ところ nghĩa là "giai đoạn/lúc".'
@@ -335,7 +334,6 @@ export const n4Lesson46: Lesson = {
           meaning: { vi: 'Mới mua tuần trước vậy mà đã hỏng rồi.' }
         }
       ],
-      highlights: ['ばかり'],
       title: { vi: 'Vừa mới làm (V-た ばかり)' },
       explanation: { vi: 'V-た ばかり cho thấy việc vừa mới xảy ra và trạng thái còn mới.' },
       examples: [
@@ -389,7 +387,6 @@ export const n4Lesson46: Lesson = {
           meaning: { vi: 'Hôm nay là chủ nhật nên chắc ngân hàng nghỉ.' }
         }
       ],
-      highlights: ['はず'],
       title: { vi: 'Chắc là, lẽ ra (はずです)' },
       explanation: {
         vi: 'Thể thường + はずです: chắc chắn là, lẽ ra là. Người nói suy ra từ căn cứ có sẵn. Phủ định: はずがありません / はずが ない.'
@@ -402,96 +399,6 @@ export const n4Lesson46: Lesson = {
         {
           ja: 'さっき {駅|えき}から {電|でん}{話|わ}が あった から、もうすぐ {着|つ}く はずです。',
           meaning: { vi: 'Lúc nãy anh ấy gọi từ ga, nên chắc chắn sẽ đến ngay bây giờ.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson46-bell',
-      title: { vi: 'Khi chuông cửa reo' },
-      titleJa: 'ベルが {鳴|な}った とき',
-
-      lines: [
-        {
-          ja: 'きのうの {夕|ゆう}{方|がた}、{宅|たく}{配|はい}{便|びん}が {届|とど}く はずでした。',
-          meaning: { vi: 'Chiều tối hôm qua đáng lẽ hàng chuyển phát sẽ đến.' }
-        },
-        {
-          ja: 'でも、6{時|じ}に なっても {来|き}ませんでした。',
-          meaning: { vi: 'Nhưng đến 6 giờ vẫn chưa thấy đến.' }
-        },
-        {
-          ja: 'シャワーを {浴|あ}びて いる ところに、{玄|げん}{関|かん}の ベルが {鳴|な}りました。',
-          meaning: { vi: 'Đúng lúc tôi đang tắm thì chuông cửa reo.' }
-        },
-        {
-          ja: '{慌|あわ}てて {出|で}ましたが、{宅|たく}{配|はい}{便|びん}の {人|ひと}は {帰|かえ}った ばかりでした。',
-          meaning: { vi: 'Tôi vội chạy ra, nhưng người giao hàng vừa mới đi.' }
-        },
-        {
-          ja: 'ドアに「{不|ふ}{在|ざい}{票|ひょう}」が はって ありました。',
-          meaning: { vi: 'Trên cửa có dán tờ "phiếu báo vắng nhà".' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Khi chuông reo, người viết đang làm gì?' },
-          ja: 'ベルが {鳴|な}った とき、{何|なに}を していましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Đang tắm' },
-              ja: 'シャワーを {浴|あ}びて いた'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Đang nấu ăn' },
-              ja: '{料|りょう}{理|り}を {作|つく}って いた'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Đang ngủ' },
-              ja: '{寝|ね}て いた'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Đang gọi điện' },
-              ja: '{電|でん}{話|わ}を して いた'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Trên cửa có dán cái gì?' },
-          ja: 'ドアに {何|なに}が はって ありましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Phiếu báo vắng nhà' },
-              ja: '{不|ふ}{在|ざい}{票|ひょう}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Bản đồ' },
-              ja: '{地|ち}{図|ず}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Lá thư' },
-              ja: '{手|て}{紙|がみ}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Tấm ảnh' },
-              ja: '{写|しゃ}{真|しん}'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

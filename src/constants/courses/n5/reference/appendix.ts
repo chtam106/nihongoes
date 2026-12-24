@@ -126,8 +126,8 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       ],
       [
         { ja: 'まいにち', meaning: { vi: 'hàng ngày' } },
-        { ja: 'まいあさ', meaning: { vi: 'hàng sáng' } },
-        { ja: 'まいばん', meaning: { vi: 'hàng tối' } }
+        { ja: 'まいあさ', meaning: { vi: 'mỗi sáng' } },
+        { ja: 'まいばん', meaning: { vi: 'mỗi tối' } }
       ]
     ]
   },

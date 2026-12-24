@@ -311,7 +311,6 @@ export const n4Lesson37: Lesson = {
           meaning: { vi: 'Tôi bị thầy mắng.' }
         }
       ],
-      highlights: ['に', 'が'],
       title: { vi: 'Bị động với tác nhân người (に)' },
       explanation: {
         vi: 'Khi ai làm gì với bạn, người làm đi với に, còn bạn là chủ ngữ. Cách chia thể bị động: Nhóm I: đổi âm trước ます sang hàng あ rồi thêm れます (い đổi thành わ): {書|か}きます→{書|か}かれます, {言|い}います→{言|い}われます. Nhóm II: bỏ ます, thêm られます: {褒|ほ}めます→{褒|ほ}められます. Nhóm III: します→されます, {来|き}ます→{来|こ}られます (đọc là こられます). Sau đó động từ bị động chia tiếp như nhóm II.'
@@ -359,7 +358,6 @@ export const n4Lesson37: Lesson = {
           meaning: { vi: 'Tôi bị giẫm vào chân trên tàu điện.' }
         }
       ],
-      highlights: ['に', 'を'],
       title: { vi: 'Bị động: việc bị làm với đồ của mình' },
       explanation: {
         vi: 'Dùng khi ai đó làm gì với đồ vật hay người thân của mình, thường gây phiền cho mình. Nếu là được giúp thì dùng 〜て くれます.'
@@ -406,7 +404,6 @@ export const n4Lesson37: Lesson = {
           meaning: { vi: 'Chiếc xe này được xuất khẩu đi khắp thế giới.' }
         }
       ],
-      highlights: ['が'],
       title: { vi: 'Bị động sự kiện (không nêu tác nhân)' },
       explanation: {
         vi: 'Khi chỉ cần nói sự việc, không cần nói ai làm, thì dùng bị động. Hay gặp khi nói về sự kiện, công trình, sản phẩm.'
@@ -458,7 +455,6 @@ export const n4Lesson37: Lesson = {
           meaning: { vi: 'Rượu sake được làm từ gạo. (nguyên liệu biến đổi, nhìn không ra)' }
         }
       ],
-      highlights: ['から', 'で', '作'],
       title: { vi: 'Nguyên liệu: から và で' },
       explanation: {
         vi: 'から chỉ nguyên liệu bị biến đổi khi làm ra sản phẩm. で chỉ vật liệu vẫn nhìn thấy được trong sản phẩm.'
@@ -504,7 +500,6 @@ export const n4Lesson37: Lesson = {
           meaning: { vi: 'Tôi đợi bạn bè ở trước ga.' }
         }
       ],
-      highlights: ['中', '外', '上', '下', '前', '後', '右', '左'],
       title: { vi: 'Trợ từ vị trí' },
       explanation: {
         vi: 'N1 の + từ chỉ vị trí nói vị trí so với N1. Thêm に để chỉ nơi đi vào hoặc đặt vào.'
@@ -517,96 +512,6 @@ export const n4Lesson37: Lesson = {
         {
           ja: '{眼|め}{鏡|がね}は {机|つくえ}の {上|うえ}に ありますよ。',
           meaning: { vi: 'Kính ở trên bàn đấy.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson37-history',
-      title: { vi: 'Chùa Horyuji' },
-      titleJa: '{法|ほう}{隆|りゅう}{寺|じ}',
-
-      lines: [
-        {
-          ja: '{法|ほう}{隆|りゅう}{寺|じ}は {奈|な}{良|ら}に ある {古|ふる}い お{寺|てら}です。',
-          meaning: { vi: 'Horyuji là một ngôi chùa cổ ở Nara.' }
-        },
-        {
-          ja: 'この お{寺|てら}は 607{年|ねん}に {建|た}てられました。',
-          meaning: { vi: 'Ngôi chùa này được xây vào năm 607.' }
-        },
-        {
-          ja: '{世|せ}{界|かい}で いちばん {古|ふる}い {木|き}の {建|たて}{物|もの}だと {言|い}われています。',
-          meaning: { vi: 'Người ta nói đây là công trình bằng gỗ cổ nhất thế giới.' }
-        },
-        {
-          ja: '1993{年|ねん}に {世|せ}{界|かい}{遺|い}{産|さん}に {選|えら}ばれました。',
-          meaning: { vi: 'Năm 1993 chùa được chọn là Di sản Thế giới.' }
-        },
-        {
-          ja: '{今|いま}も {世|せ}{界|かい}{中|じゅう}から {大|おお}{勢|ぜい}の {人|ひと}が {見|み}に {来|き}ます。',
-          meaning: { vi: 'Ngày nay vẫn có rất nhiều người từ khắp thế giới đến tham quan.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Chùa Horyuji được xây khi nào?' },
-          ja: '{法|ほう}{隆|りゅう}{寺|じ}は いつ {建|た}てられましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Năm 607' },
-              ja: '607{年|ねん}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Năm 1993' },
-              ja: '1993{年|ねん}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Năm 1607' },
-              ja: '1607{年|ねん}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Năm 701' },
-              ja: '701{年|ねん}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Chùa Horyuji được chọn làm gì?' },
-          ja: '{法|ほう}{隆|りゅう}{寺|じ}は {何|なに}に {選|えら}ばれましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Di sản Thế giới' },
-              ja: '{世|せ}{界|かい}{遺|い}{産|さん}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Công viên đẹp nhất Nhật Bản' },
-              ja: '{日|に}{本|ほん}{一|いち}の {公|こう}{園|えん}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Một bảo tàng mới' },
-              ja: '{新|あたら}しい {博|はく}{物|ぶつ}{館|かん}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Một trường đại học quốc lập' },
-              ja: '{国|こく}{立|りつ}{大|だい}{学|がく}'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

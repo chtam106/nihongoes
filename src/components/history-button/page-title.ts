@@ -61,8 +61,6 @@ function lessonPracticeLabel(segment: string, t: TranslateFn): string | undefine
       return t('course.grammarPractice');
     case 'reading':
       return t('course.readingPractice');
-    case 'writing':
-      return t('course.writingPractice');
     case 'sentences':
       return t('course.sentenceWritingHeading');
     default:

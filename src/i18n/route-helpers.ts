@@ -1,10 +1,5 @@
 import { hasLocale } from 'next-intl';
-import {
-  getCourse,
-  lessonHasGrammar,
-  lessonHasKanji,
-  lessonHasReading
-} from '@/constants/courses/index.ts';
+import { getCourse, lessonHasGrammar, lessonHasReading } from '@/constants/courses/index.ts';
 import { COURSE_LEVELS } from '@/constants/courses/levels.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 import { kanjiTracks } from '@/constants/kanji/tracks.ts';
@@ -95,8 +90,6 @@ export const courseLessonParams = () => courseLessonParamsWhere();
 export const courseGrammarParams = () => courseLessonParamsWhere(lessonHasGrammar);
 /** Only lessons that have a reading passage. */
 export const courseReadingParams = () => courseLessonParamsWhere(lessonHasReading);
-/** Only lessons that contain kanji words (writing practice). */
-export const courseWritingParams = () => courseLessonParamsWhere(lessonHasKanji);
 
 /** `{ locale, track }` for every locale and kanji track. */
 export function kanjiTrackParams() {

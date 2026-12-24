@@ -365,7 +365,6 @@ export const n4Lesson42: Lesson = {
           meaning: { vi: 'Tôi đang học luật để trở thành luật sư.' }
         }
       ],
-      highlights: ['ために'],
       title: { vi: 'Mục đích (〜ために)' },
       explanation: {
         vi: 'Thể từ điển hoặc N+の + ために biểu thị mục đích: "để ~", "vì ~". N+のために còn có nghĩa "vì lợi ích của N". Khác với 〜ように (Bài 36): ために đứng sau động từ có chủ ý, còn ように đứng sau động từ không chủ ý hoặc thể khả năng.'
@@ -382,7 +381,7 @@ export const n4Lesson42: Lesson = {
         },
         {
           ja: '{健|けん}{康|こう}の ために、{毎|まい}{朝|あさ} {走|はし}って います。',
-          meaning: { vi: 'Tôi chạy hàng sáng vì sức khỏe.' }
+          meaning: { vi: 'Mỗi sáng tôi chạy vì sức khỏe.' }
         },
         {
           ja: '{家|か}{族|ぞく}の ために、うちを {建|た}てます。',
@@ -429,7 +428,6 @@ export const n4Lesson42: Lesson = {
           meaning: { vi: 'Tôi mất nhiều thời gian để tra số điện thoại.' }
         }
       ],
-      highlights: ['に'],
       title: { vi: 'Công dụng hoặc phù hợp (〜のに / N に)' },
       explanation: {
         vi: 'V-thể từ điển + の hoặc danh từ + に chỉ mục đích sử dụng hoặc sự phù hợp. Vị ngữ hay gặp: {使|つか}います, いいです, {便|べん}{利|り}です, {役|やく}に{立|た}ちます, {時|じ}{間|かん}/お{金|かね}が かかります, {適|てき}しています.'
@@ -489,7 +487,6 @@ export const n4Lesson42: Lesson = {
           meaning: { vi: 'Công việc này ít nhất cũng mất 1 tuần.' }
         }
       ],
-      highlights: ['は', 'も'],
       title: { vi: 'Nhấn mức lượng (は / も)' },
       explanation: {
         vi: 'Sau lượng từ, は nêu mức tối thiểu: {半|はん}{分|ぶん}は {貯|ちょ}{金|きん}する (để dành ít nhất một nửa). も cho thấy người nói thấy con số lớn: {半|はん}{分|ぶん}も {貯|ちょ}{金|きん}する (để dành tới tận một nửa).'
@@ -538,7 +535,6 @@ export const n4Lesson42: Lesson = {
           meaning: { vi: 'Điện thoại được Bell phát minh.' }
         }
       ],
-      highlights: ['によって'],
       title: { vi: 'Tác nhân bị động sáng tạo (〜によって)' },
       explanation: {
         vi: 'Với động từ bị động biểu thị sáng tạo/phát minh ({書|か}きます, {発|はつ}{明|めい}します, {発|はっ}{見|けん}します, v.v.), tác nhân dùng によって thay cho に.'
@@ -548,98 +544,6 @@ export const n4Lesson42: Lesson = {
         {
           ja: 'チキンラーメンは 1958{年|ねん}に {安|あん}{藤|どう}{百|もも}{福|ふく}によって {発|はつ}{明|めい}されました。',
           meaning: { vi: 'Ramen vị gà được Ando Momofuku sáng chế ra vào năm 1958.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson42-cup-noodles',
-      title: { vi: 'Sự ra đời của mì cốc' },
-      titleJa: 'カップめんの {発|はつ}{明|めい}',
-
-      lines: [
-        {
-          ja: 'カップめんは 1971{年|ねん}に {安|あん}{藤|どう}{百|もも}{福|ふく}によって {発|はつ}{明|めい}されました。',
-          meaning: { vi: 'Mì cốc được Ando Momofuku phát minh vào năm 1971.' }
-        },
-        {
-          ja: '{安|あん}{藤|どう}さんは {忙|いそが}しい {人|ひと}でも {簡|かん}{単|たん}に {食|た}べられる ラーメンを {作|つく}る ために、{研|けん}{究|きゅう}を {続|つづ}けました。',
-          meaning: {
-            vi: 'Ông Ando đã miệt mài nghiên cứu để làm ra loại mì mà ngay cả người bận rộn cũng ăn được dễ dàng.'
-          }
-        },
-        {
-          ja: 'カップめんを {作|つく}るのに、なべも {皿|さら}も {要|い}りません。',
-          meaning: { vi: 'Để làm mì cốc thì không cần nồi cũng không cần đĩa.' }
-        },
-        {
-          ja: 'お{湯|ゆ}を {入|い}れて、3{分|ぷん} {待|ま}つ だけです。',
-          meaning: { vi: 'Chỉ cần đổ nước sôi vào và đợi 3 phút.' }
-        },
-        {
-          ja: '{今|いま}では {世|せ}{界|かい}{中|じゅう}の {人|ひと}が {食|た}べています。',
-          meaning: { vi: 'Ngày nay người khắp thế giới đều ăn mì cốc.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Mì cốc được ai phát minh?' },
-          ja: 'カップめんは だれによって {発|はつ}{明|めい}されましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Ando Momofuku' },
-              ja: '{安|あん}{藤|どう}{百|もも}{福|ふく}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Yamanaka Shinya' },
-              ja: '{山|やま}{中|なか}{伸|しん}{弥|や}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Một thầy dạy nấu ăn' },
-              ja: '{料|りょう}{理|り}の {先|せん}{生|せい}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Một quản lý nhà hàng' },
-              ja: 'レストランの {店|てん}{長|ちょう}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Để làm mì cốc cần gì?' },
-          ja: 'カップめんを {作|つく}るのに {何|なに}が {要|い}りますか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Nước sôi' },
-              ja: 'お{湯|ゆ}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Nồi' },
-              ja: 'なべ'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Đĩa' },
-              ja: '{皿|さら}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Lò vi sóng' },
-              ja: '{電|でん}{子|し}レンジ'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

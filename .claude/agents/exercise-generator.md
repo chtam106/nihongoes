@@ -17,14 +17,14 @@ Bạn soạn bài tập tiếng Nhật cho người Việt, viết tay vào file
 
 ## Loại bài và nơi lưu
 
-| Loại                 | Nơi lưu                                                      | Dạng                                           |
-| -------------------- | ------------------------------------------------------------ | ---------------------------------------------- |
-| Trắc nghiệm ngữ pháp | `clozes` của từng `GrammarPoint` trong `lessons-N.ts`        | `GrammarCloze`, đúng 3 câu mỗi điểm            |
-| Đọc hiểu             | `reading` trong `lessons-N.ts`                               | `ReadingPassage`                               |
-| Viết câu             | `src/constants/courses/<level>/sentence-writing/lesson-N.ts` | `SentenceWritingGroup`, ít nhất 5 câu mỗi điểm |
-| Luyện nghe           | `src/constants/listening/`, thêm id vào `paths.ts`           | `ListeningExercise`                            |
+| Loại                                                | Nơi lưu                                                      | Dạng                                           |
+| --------------------------------------------------- | ------------------------------------------------------------ | ---------------------------------------------- |
+| Trắc nghiệm ngữ pháp                                | `clozes` của từng `GrammarPoint` trong `lessons-N.ts`        | `GrammarCloze`, đúng 3 câu mỗi điểm            |
+| Đọc hiểu (đang bỏ, chỉ soạn khi người dùng yêu cầu) | `reading` trong `lessons-N.ts`                               | `ReadingPassage`                               |
+| Viết câu                                            | `src/constants/courses/<level>/sentence-writing/lesson-N.ts` | `SentenceWritingGroup`, ít nhất 5 câu mỗi điểm |
+| Luyện nghe                                          | `src/constants/listening/`, thêm id vào `paths.ts`           | `ListeningExercise`                            |
 
-Web tự tạo từ bài học, không cần soạn: trắc nghiệm từ vựng, luyện viết kanji.
+Web tự tạo từ bài học, không cần soạn: trắc nghiệm từ vựng.
 Web chưa có, không soạn: bài nói, bài sắp xếp câu `★` theo bài học (`★` chỉ có trong đề thi thử).
 
 ## Nguyên tắc

@@ -303,7 +303,6 @@ export const n5Lesson23: Lesson = {
           meaning: { vi: 'Khi sắp đi Nhật, tôi đã mua một cái túi. (mua lúc chưa đến Nhật)' }
         }
       ],
-      highlights: ['とき'],
       title: { vi: 'Khi nào (〜とき)' },
       explanation: {
         vi: 'A とき、B: khi A thì B. Trước とき dùng dạng giống như trước danh từ (bài 22):\n- Động từ: thể thường ({行|い}く とき, {行|い}かない とき, {行|い}った とき).\n- Tính từ い: giữ nguyên ({若|わか}い とき).\n- Tính từ な: giữ な ({暇|ひま}な とき).\n- Danh từ: thêm の ({子|こ}どもの とき).\nĐộng từ trước とき không theo thì của cuối câu, mà cho biết việc nào xong trước:\n- Thể nguyên dạng: lúc B xảy ra thì A chưa xong ({行|い}く とき: chưa đến nơi).\n- Thể た: lúc B xảy ra thì A đã xong ({行|い}った とき: đã đến nơi).'
@@ -371,7 +370,6 @@ export const n5Lesson23: Lesson = {
           meaning: { vi: 'Hễ bỏ tiền vào là tiền thừa sẽ ra.' }
         }
       ],
-      highlights: ['と'],
       title: { vi: 'Kết quả tất yếu (〜と)' },
       explanation: {
         vi: 'A と、B: hễ A thì B. A là động từ thể nguyên dạng, hoặc thể ない (この ボタンを {押|お}さないと、{動|うご}きません: không bấm nút này thì máy không chạy). Còn ～ないと đứng cuối câu, không có vế sau, thì là "phải ..." (bài 21). B là điều lần nào cũng xảy ra: máy móc, đường đi, thời tiết, mùa. Vì vậy B không phải là ý định, lời rủ hay lời nhờ (không dùng ～たいです, ～ましょう, ～て ください).'
@@ -422,7 +420,6 @@ export const n5Lesson23: Lesson = {
           meaning: { vi: 'Đường tối nên hãy cẩn thận.' }
         }
       ],
-      highlights: ['が'],
       title: { vi: 'Nói điều mình cảm nhận (N が 〜)' },
       explanation: {
         vi: 'Ở bài 14, が dùng khi kể lại đúng điều mình thấy hay nghe được ({雨|あめ}が {降|ふ}って います). Câu tính từ cũng vậy: khi chỉ nói lại điều mình đang thấy, đang nghe, đang chạm vào, chủ ngữ dùng が ({音|おと}が {小|ちい}さいです: tiếng nhỏ).'
@@ -471,7 +468,6 @@ export const n5Lesson23: Lesson = {
           meaning: { vi: 'Hãy rẽ trái ở góc đường tiếp theo.' }
         }
       ],
-      highlights: ['を'],
       title: { vi: 'Di chuyển qua nơi chốn (N を V)' },
       explanation: {
         vi: '{散|さん}{歩|ぽ}します, {歩|ある}きます, {渡|わた}ります, {曲|ま}がります dùng を cho nơi mình đi qua ({公|こう}{園|えん}を {散|さん}{歩|ぽ}します, {交|こう}{差|さ}{点|てん}を {右|みぎ}へ {曲|ま}がります). を ở đây không phải là "cái bị tác động" như trong ご{飯|はん}を {食|た}べます. Nơi mình ở yên một chỗ để làm gì thì vẫn dùng で ({公|こう}{園|えん}で {遊|あそ}びます).'
@@ -489,142 +485,6 @@ export const n5Lesson23: Lesson = {
         {
           ja: '{次|つぎ}の {角|かど}を {左|ひだり}へ {曲|ま}がって ください。',
           meaning: { vi: 'Hãy rẽ trái ở góc đường tiếp theo.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson23-moving',
-      title: { vi: 'Chuyển nhà' },
-      titleJa: '{引|ひ}っ{越|こ}し',
-      lines: [
-        {
-          ja: '{来|らい}{月|げつ} {引|ひ}っ{越|こ}しします。{新|あたら}しい アパートは {駅|えき}の {近|ちか}くです。',
-          meaning: { vi: 'Tháng sau tôi chuyển nhà. Căn hộ mới ở gần ga.' }
-        },
-        {
-          ja: 'アパートの {前|まえ}の {道|みち}を {渡|わた}ると、{大|おお}きい {公|こう}{園|えん}が あります。',
-          meaning: { vi: 'Sang bên kia con đường trước căn hộ là có một công viên lớn.' }
-        },
-        {
-          ja: '{引|ひ}っ{越|こ}しする とき、{市|し}{役|やく}{所|しょ}で {住|じゅう}{所|しょ}を {変|か}えなければ なりません。',
-          meaning: { vi: 'Khi chuyển nhà, tôi phải đổi địa chỉ ở tòa thị chính.' }
-        },
-        {
-          ja: '{新|あたら}しい {町|まち}に {友|とも}{達|だち}が いませんから、{少|すこ}し {寂|さび}しいです。でも、{暇|ひま}な とき、{公|こう}{園|えん}を {散|さん}{歩|ぽ}したいです。',
-          meaning: {
-            vi: 'Ở thành phố mới tôi không có bạn bè nên hơi buồn. Nhưng lúc rảnh, tôi muốn đi dạo trong công viên.'
-          }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Người viết chuyển nhà khi nào?' },
-          ja: 'いつ {引|ひ}っ{越|こ}ししますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Tháng sau' }, ja: '{来|らい}{月|げつ}' },
-            { id: 'b', label: { vi: 'Tuần này' }, ja: '{今|こん}{週|しゅう}' },
-            { id: 'c', label: { vi: 'Dịp Tết' }, ja: 'お{正|しょう}{月|がつ}' },
-            { id: 'd', label: { vi: 'Năm sau' }, ja: '{来|らい}{年|ねん}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Người viết đổi gì ở tòa thị chính?' },
-          ja: '{市|し}{役|やく}{所|しょ}で {何|なに}を {変|か}えますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Địa chỉ' }, ja: '{住|じゅう}{所|しょ}' },
-            { id: 'b', label: { vi: 'Cỡ giày' }, ja: '{靴|くつ}の サイズ' },
-            { id: 'c', label: { vi: 'Tiền' }, ja: 'お{金|かね}' },
-            { id: 'd', label: { vi: 'Điện thoại' }, ja: '{電|でん}{話|わ}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Sang bên kia con đường trước căn hộ thì có gì?' },
-          ja: 'アパートの {前|まえ}の {道|みち}を {渡|わた}ると、{何|なに}が ありますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Công viên' }, ja: '{公|こう}{園|えん}' },
-            {
-              id: 'b',
-              label: { vi: 'Tòa thị chính' },
-              ja: '{市|し}{役|やく}{所|しょ}'
-            },
-            { id: 'c', label: { vi: 'Cây cầu' }, ja: '{橋|はし}' },
-            {
-              id: 'd',
-              label: { vi: 'Cửa hàng điện máy' },
-              ja: '{電|でん}{気|き}{屋|や}'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson23-walk',
-      title: { vi: 'Đường đến công ty' },
-      titleJa: '{会|かい}{社|しゃ}へ {行|い}く {道|みち}',
-      lines: [
-        {
-          ja: '{私|わたし}は {毎|まい}{朝|あさ} {歩|ある}いて {会|かい}{社|しゃ}へ {行|い}きます。',
-          meaning: { vi: 'Sáng nào tôi cũng đi bộ đến công ty.' }
-        },
-        {
-          ja: 'うちから まっすぐ {歩|ある}くと、{橋|はし}が あります。',
-          meaning: { vi: 'Từ nhà tôi cứ đi bộ thẳng là đến một cây cầu.' }
-        },
-        {
-          ja: '{橋|はし}を {渡|わた}って、{二|ふた}つ{目|め}の {角|かど}を {左|ひだり}へ {曲|ま}がると、{大|おお}きい {建|たて}{物|もの}が あります。そこが {市|し}{役|やく}{所|しょ}です。',
-          meaning: {
-            vi: 'Qua cầu rồi rẽ trái ở góc đường thứ hai là có một tòa nhà lớn. Đó là tòa thị chính.'
-          }
-        },
-        {
-          ja: '{会|かい}{社|しゃ}は {市|し}{役|やく}{所|しょ}の {隣|となり}です。',
-          meaning: { vi: 'Công ty tôi ở cạnh tòa thị chính.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Người viết đi làm bằng cách nào?' },
-          ja: '{会|かい}{社|しゃ}まで どうやって {行|い}きますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Đi bộ' }, ja: '{歩|ある}いて {行|い}きます' },
-            {
-              id: 'b',
-              label: { vi: 'Đi tàu điện' },
-              ja: '{電|でん}{車|しゃ}で {行|い}きます'
-            },
-            { id: 'c', label: { vi: 'Đi ô tô' }, ja: '{車|くるま}で {行|い}きます' },
-            { id: 'd', label: { vi: 'Đi xe buýt' }, ja: 'バスで {行|い}きます' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Bên cạnh tòa thị chính có gì?' },
-          ja: '{市|し}{役|やく}{所|しょ}の {隣|となり}に {何|なに}が ありますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Công ty' }, ja: '{会|かい}{社|しゃ}' },
-            { id: 'b', label: { vi: 'Cây cầu' }, ja: '{橋|はし}' },
-            {
-              id: 'c',
-              label: { vi: 'Bãi đỗ xe' },
-              ja: '{駐|ちゅう}{車|しゃ}{場|じょう}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Cửa hàng điện máy' },
-              ja: '{電|でん}{気|き}{屋|や}'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

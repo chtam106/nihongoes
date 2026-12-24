@@ -294,7 +294,6 @@ export const n5Lesson18: Lesson = {
           meaning: { vi: 'Tối nào tôi cũng đi ngủ lúc 11 giờ. (nói thân mật)' }
         }
       ],
-      highlights: ['dictionary form'],
       title: { vi: 'Thể nguyên dạng' },
       explanation: {
         vi: 'Thể nguyên dạng là dạng dùng để tra từ điển. Khi nói thân mật với bạn bè, người nhà thì dùng thể này thay cho ます. Bài này ghép nó vào các mẫu ことが できます, {趣|しゅ}{味|み}は 〜ことです và まえに.'
@@ -351,7 +350,6 @@ export const n5Lesson18: Lesson = {
           meaning: { vi: 'Bạn có biết lái xe không?' }
         }
       ],
-      highlights: ['が', 'できます', 'か'],
       title: { vi: 'Nói khả năng (〜ことができます)' },
       explanation: {
         vi: 'できます nghĩa là biết làm, hoặc làm được vì hoàn cảnh cho phép.\n- Danh từ (ngôn ngữ, môn thể thao, kỹ năng): N が できます. Động từ dạng danh từ + します thì bỏ します là ra danh từ: {運|うん}{転|てん}します → {運|うん}{転|てん}が できます.\n- Động từ: thể nguyên dạng + ことが できます. こと nghĩa là "việc", đặt sau động từ để biến nó thành danh từ ({読|よ}む こと: việc đọc), vì が phải đứng sau danh từ. Tân ngữ của động từ vẫn giữ を ({漢|かん}{字|じ}を {読|よ}む ことが できます).'
@@ -435,7 +433,6 @@ export const n5Lesson18: Lesson = {
           meaning: { vi: 'Sở thích của tôi là chơi piano.' }
         }
       ],
-      highlights: ['私', '趣味', 'は', 'です', 'か'],
       title: { vi: 'Nói về sở thích' },
       explanation: {
         vi: '{私|わたし}の {趣|しゅ}{味|み}は N です nói sở thích bằng danh từ ({音|おん}{楽|がく}). Nói cụ thể hơn thì dùng thể nguyên dạng + こと ({音|おん}{楽|がく}を {聞|き}く こと: việc nghe nhạc), vì động từ không đứng ngay trước です được, phải thêm こと để thành danh từ.'
@@ -509,7 +506,6 @@ export const n5Lesson18: Lesson = {
           meaning: { vi: 'Trước bữa ăn, tôi rửa tay.' }
         }
       ],
-      highlights: ['まえに'],
       title: { vi: 'Trước khi (〜まえに)' },
       explanation: {
         vi: 'A まえに、B: việc B làm trước, việc A làm sau. Thì nằm ở động từ cuối câu.\n- Động từ: thể nguyên dạng, kể cả khi nói chuyện đã qua ({日|に}{本|ほん}へ {来|く}る まえに、{勉|べん}{強|きょう}しました).\n- Danh từ: thêm の ({食|しょく}{事|じ}の まえに: trước bữa ăn).\n- Khoảng thời gian: không thêm の, nghĩa là "cách đây" (1{時|じ}{間|かん} まえに: cách đây 1 tiếng).'
@@ -562,7 +558,6 @@ export const n5Lesson18: Lesson = {
           meaning: { vi: 'Xe buýt mãi mà không đến.' }
         }
       ],
-      highlights: ['なかなか'],
       title: { vi: 'Khó mà (なかなか)' },
       explanation: {
         vi: 'なかなか đi với động từ phủ định: việc khó làm được, hoặc chờ mãi mà không xảy ra.'
@@ -610,7 +605,6 @@ export const n5Lesson18: Lesson = {
           meaning: { vi: 'Nhất định hãy đến nhà tôi chơi nhé.' }
         }
       ],
-      highlights: ['ぜひ'],
       title: { vi: 'Nhất định (ぜひ)' },
       explanation: {
         vi: 'ぜひ làm mạnh thêm điều mình muốn (〜たいです), lời nhờ hoặc lời mời (〜て ください). Không dùng ぜひ trong câu phủ định.'
@@ -623,269 +617,6 @@ export const n5Lesson18: Lesson = {
         {
           ja: 'ぜひ {遊|あそ}びに {来|き}て ください。',
           meaning: { vi: 'Nhất định anh/chị phải đến chơi nhé.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson18-hobby',
-      title: { vi: 'Sở thích của anh Santos' },
-      titleJa: 'サントスさんの {趣|しゅ}{味|み}',
-      lines: [
-        {
-          ja: 'サントスさんの {趣|しゅ}{味|み}は {写|しゃ}{真|しん}を {撮|と}る ことです。',
-          meaning: { vi: 'Sở thích của anh Santos là chụp ảnh.' }
-        },
-        {
-          ja: '{動|どう}{物|ぶつ}の {写|しゃ}{真|しん}を よく {撮|と}ります。{特|とく}に {馬|うま}が {好|す}きです。',
-          meaning: { vi: 'Anh ấy hay chụp ảnh động vật. Anh ấy đặc biệt thích ngựa.' }
-        },
-        {
-          ja: 'でも、{日|に}{本|ほん}では なかなか {馬|うま}を {見|み}る ことが できません。',
-          meaning: { vi: 'Nhưng ở Nhật khó mà thấy được ngựa.' }
-        },
-        {
-          ja: '{夏|なつ}{休|やす}みに {北|ほっ}{海|かい}{道|どう}へ {行|い}って、{馬|うま}の {写|しゃ}{真|しん}を {撮|と}ります。',
-          meaning: { vi: 'Nghỉ hè anh ấy sẽ đi Hokkaido chụp ảnh ngựa.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Sở thích của anh Santos là gì?' },
-          ja: 'サントスさんの {趣|しゅ}{味|み}は {何|なん}ですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Chụp ảnh' },
-              ja: '{写|しゃ}{真|しん}を {撮|と}る こと'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Lái xe' },
-              ja: '{車|くるま}を {運|うん}{転|てん}する こと'
-            },
-            { id: 'c', label: { vi: 'Hát' }, ja: '{歌|うた}を {歌|うた}う こと' },
-            {
-              id: 'd',
-              label: { vi: 'Sưu tầm tem' },
-              ja: '{切|きっ}{手|て}を {集|あつ}める こと'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Anh ấy đặc biệt thích con vật nào?' },
-          ja: '{特|とく}に どの {動|どう}{物|ぶつ}が {好|す}きですか。',
-          choices: [
-            { id: 'a', label: { vi: 'Ngựa' }, ja: '{馬|うま}' },
-            { id: 'b', label: { vi: 'Mèo' }, ja: '{猫|ねこ}' },
-            { id: 'c', label: { vi: 'Chó' }, ja: '{犬|いぬ}' },
-            { id: 'd', label: { vi: 'Voi' }, ja: '{象|ぞう}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Nghỉ hè anh ấy đi đâu?' },
-          ja: '{夏|なつ}{休|やす}みに どこへ {行|い}きますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Hokkaido' },
-              ja: '{北|ほっ}{海|かい}{道|どう}'
-            },
-            { id: 'b', label: { vi: 'Osaka' }, ja: '{大|おお}{阪|さか}' },
-            { id: 'c', label: { vi: 'Kyoto' }, ja: '{京|きょう}{都|と}' },
-            { id: 'd', label: { vi: 'Tokyo' }, ja: '{東|とう}{京|きょう}' }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson18-diary',
-      title: { vi: 'Trước khi ngủ' },
-      titleJa: '{寝|ね}る {前|まえ}に',
-      lines: [
-        {
-          ja: '{佐|さ}{藤|とう}さんの {趣|しゅ}{味|み}は ピアノを {弾|ひ}く ことです。',
-          meaning: { vi: 'Sở thích của chị Sato là chơi đàn piano.' }
-        },
-        {
-          ja: '{毎|まい}{日|にち} {晩|ばん}ごはんの {前|まえ}に、ピアノを {弾|ひ}きます。',
-          meaning: { vi: 'Ngày nào chị ấy cũng chơi piano trước bữa tối.' }
-        },
-        {
-          ja: '{寝|ね}る {前|まえ}に、いつも {日|にっ}{記|き}を {書|か}きます。',
-          meaning: { vi: 'Trước khi ngủ chị ấy luôn viết nhật ký.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Sở thích của chị Sato là gì?' },
-          ja: '{佐|さ}{藤|とう}さんの {趣|しゅ}{味|み}は {何|なん}ですか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Chơi đàn piano' },
-              ja: 'ピアノを {弾|ひ}く こと'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Đọc nhật ký' },
-              ja: '{日|にっ}{記|き}を {読|よ}む こと'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Nấu ăn' },
-              ja: '{料|りょう}{理|り}を {作|つく}る こと'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Sưu tầm sách' },
-              ja: '{本|ほん}を {集|あつ}める こと'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Chị ấy chơi piano khi nào?' },
-          ja: 'いつ ピアノを {弾|ひ}きますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Trước bữa tối' },
-              ja: '{晩|ばん}ごはんの {前|まえ}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Trước bữa sáng' },
-              ja: '{朝|あさ}ごはんの {前|まえ}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Trước bữa trưa' },
-              ja: '{昼|ひる}ごはんの {前|まえ}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Trước khi ngủ' },
-              ja: '{寝|ね}る {前|まえ}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Trước khi ngủ chị ấy làm gì?' },
-          ja: '{寝|ね}る {前|まえ}に、{何|なに}を しますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Viết nhật ký' },
-              ja: '{日|にっ}{記|き}を {書|か}きます'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Nghe nhạc' },
-              ja: '{音|おん}{楽|がく}を {聞|き}きます'
-            },
-            { id: 'c', label: { vi: 'Xem tivi' }, ja: 'テレビを {見|み}ます' },
-            {
-              id: 'd',
-              label: { vi: 'Gọi điện cho bạn bè' },
-              ja: '{友|とも}{達|だち}に {電|でん}{話|わ}します'
-            }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson18-internet',
-      title: { vi: 'Khách sạn ở Kyoto' },
-      titleJa: '{京|きょう}{都|と}の ホテル',
-      lines: [
-        {
-          ja: 'ミラーさんは {来|らい}{週|しゅう} {京|きょう}{都|と}へ {行|い}きます。',
-          meaning: { vi: 'Tuần sau anh Miller đi Kyoto.' }
-        },
-        {
-          ja: 'きのう インターネットで ホテルを {予|よ}{約|やく}しました。',
-          meaning: { vi: 'Hôm qua anh ấy đã đặt khách sạn trên Internet.' }
-        },
-        {
-          ja: 'ホテルでは カードで {払|はら}う ことが できません。',
-          meaning: { vi: 'Ở khách sạn không trả bằng thẻ được.' }
-        },
-        {
-          ja: '{京|きょう}{都|と}へ {行|い}く {前|まえ}に、{銀|ぎん}{行|こう}で お{金|かね}を {下|お}ろさなければ なりません。',
-          meaning: { vi: 'Trước khi đi Kyoto, anh ấy phải rút tiền ở ngân hàng.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Anh ấy đã đặt gì trên Internet?' },
-          ja: 'インターネットで {何|なに}を {予|よ}{約|やく}しましたか。',
-          choices: [
-            { id: 'a', label: { vi: 'Khách sạn' }, ja: 'ホテル' },
-            { id: 'b', label: { vi: 'Nhà hàng' }, ja: 'レストラン' },
-            { id: 'c', label: { vi: 'Máy bay' }, ja: '{飛|ひ}{行|こう}{機|き}' },
-            {
-              id: 'd',
-              label: { vi: 'Tàu Shinkansen' },
-              ja: '{新|しん}{幹|かん}{線|せん}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Ở khách sạn có trả bằng thẻ được không?' },
-          ja: 'ホテルで カードで {払|はら}う ことが できますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Không, không được' },
-              ja: 'いいえ、できません'
-            },
-            { id: 'b', label: { vi: 'Có, được' }, ja: 'はい、できます' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Trước khi đi Kyoto, anh ấy phải làm gì?' },
-          ja: '{京|きょう}{都|と}へ {行|い}く {前|まえ}に、{何|なに}を しなければ なりませんか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Rút tiền' },
-              ja: 'お{金|かね}を {下|お}ろさなければ なりません'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Làm thẻ' },
-              ja: 'カードを {作|つく}らなければ なりません'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Lái xe' },
-              ja: '{車|くるま}を {運|うん}{転|てん}しなければ なりません'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Viết nhật ký' },
-              ja: '{日|にっ}{記|き}を {書|か}かなければ なりません'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }

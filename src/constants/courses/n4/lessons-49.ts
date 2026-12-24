@@ -273,7 +273,6 @@ export const n4Lesson49: Lesson = {
           meaning: { vi: 'Khi nào thầy quay lại Nhật ạ? (kính ngữ)' }
         }
       ],
-      highlights: ['られ'],
       title: { vi: 'Thể bị động làm kính ngữ' },
       explanation: {
         vi: 'Thể bị động còn dùng làm kính ngữ, để tỏ lòng tôn trọng người làm hành động. Chia như động từ nhóm II. Bài này học {尊|そん}{敬|けい}{語|ご}, bài 50 học {謙|けん}{譲|じょう}{語|ご}.'
@@ -321,7 +320,6 @@ export const n4Lesson49: Lesson = {
           meaning: { vi: 'Trưởng phòng đã ra ngoài rồi ạ. (kính ngữ)' }
         }
       ],
-      highlights: ['お', 'に', 'なり'],
       title: { vi: 'お V-ます-stem になります' },
       explanation: {
         vi: 'お + thân ます + になります là cách kính ngữ cao. Không dùng với thân một âm tiết (みます, ねます), động từ nhóm III, hoặc động từ đã có dạng kính ngữ riêng.'
@@ -374,7 +372,6 @@ export const n4Lesson49: Lesson = {
           meaning: { vi: 'Quý danh của anh/chị là gì ạ? (kính ngữ)' }
         }
       ],
-      highlights: ['いらっしゃ', '召し上が', 'おっしゃ', 'なさ', 'ご覧', 'ご存じ'],
       title: { vi: 'Động từ kính ngữ đặc biệt' },
       explanation: {
         vi: 'Một số động từ có dạng kính ngữ riêng: います/{行|い}きます/{来|き}ます→いらっしゃいます, たべます/のみます→{召|め}し{上|あ}がります, いいます→おっしゃいます, します→なさいます, みます→ご{覧|らん}になります, しっています→ご{存|ぞん}じです. いらっしゃる chia bất quy tắc (いらっしゃいます, không いらっしゃります).'
@@ -423,7 +420,6 @@ export const n4Lesson49: Lesson = {
           meaning: { vi: 'Xin mời vào.' }
         }
       ],
-      highlights: ['ください'],
       title: { vi: 'Nhờ lịch sự (お/ご 〜 ください)' },
       explanation: {
         vi: 'Lịch sự hơn 〜てください. Nhóm I/II dùng お + thân ます + ください, nhóm III (N+します) dùng ご + N + ください. Động từ kính ngữ đặc biệt dùng dạng riêng.'
@@ -471,7 +467,6 @@ export const n4Lesson49: Lesson = {
           meaning: { vi: 'Anh/chị đến từ nước nào ạ?' }
         }
       ],
-      highlights: ['お', 'ご'],
       title: { vi: 'Tiền tố kính ngữ お/ご' },
       explanation: {
         vi: 'Gắn お (từ thuần Nhật) hoặc ご (Hán-Nhật) vào danh từ, tính từ な, một số tính từ い để thể hiện kính trọng. Ví dụ với お: お{国|くに}, お{名|な}{前|まえ}, お{元|げん}{気|き}, お{忙|いそが}しい. Với ご: ご{家|か}{族|ぞく}, ご{意|い}{見|けん}, ご{自|じ}{由|ゆう}に.'
@@ -485,96 +480,6 @@ export const n4Lesson49: Lesson = {
         {
           ja: 'お{名|な}{前|まえ}と ご{住|じゅう}{所|しょ}を {書|か}いて ください。',
           meaning: { vi: 'Xin vui lòng ghi họ tên và địa chỉ.' }
-        }
-      ]
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson49-yamanaka',
-      title: { vi: 'Giáo sư Yamanaka Shinya' },
-      titleJa: '{山|やま}{中|なか}{伸|しん}{弥|や}{先|せん}{生|せい}',
-
-      lines: [
-        {
-          ja: '{山|やま}{中|なか}{伸|しん}{弥|や}{先|せん}{生|せい}は 1962{年|ねん}に {大|おお}{阪|さか}で お{生|う}まれに なりました。',
-          meaning: { vi: 'Giáo sư Yamanaka Shinya sinh năm 1962 tại Osaka.' }
-        },
-        {
-          ja: '{神|こう}{戸|べ}{大|だい}{学|がく}の {医|い}{学|がく}{部|ぶ}を {卒|そつ}{業|ぎょう}されて、{最|さい}{初|しょ}は {病|びょう}{院|いん}で {働|はたら}かれました。',
-          meaning: { vi: 'Ông tốt nghiệp khoa Y Đại học Kobe và lúc đầu làm việc ở bệnh viện.' }
-        },
-        {
-          ja: 'その {後|あと}、{研|けん}{究|きゅう}{者|しゃ}に なられて、iPS{細|さい}{胞|ぼう}を {作|つく}られました。',
-          meaning: { vi: 'Sau đó ông trở thành nhà nghiên cứu và đã tạo ra tế bào iPS.' }
-        },
-        {
-          ja: '2012{年|ねん}に ノーベル{賞|しょう}を {受|じゅ}{賞|しょう}されました。',
-          meaning: { vi: 'Năm 2012 ông được trao giải Nobel.' }
-        },
-        {
-          ja: '{先|せん}{生|せい}は マラソンも なさって、{研|けん}{究|きゅう}の ための お{金|かね}を {集|あつ}めて いらっしゃいます。',
-          meaning: { vi: 'Ông còn chạy marathon để quyên góp tiền cho nghiên cứu.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Giáo sư Yamanaka đã tạo ra gì?' },
-          ja: '{山|やま}{中|なか}{先|せん}{生|せい}は {何|なに}を {作|つく}られましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Tế bào iPS' },
-              ja: 'iPS{細|さい}{胞|ぼう}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Một loại thuốc mới' },
-              ja: '{新|あたら}しい {薬|くすり}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Một con robot' },
-              ja: 'ロボット'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Một trường đại học' },
-              ja: '{大|だい}{学|がく}'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Ông nhận giải Nobel khi nào?' },
-          ja: '{山|やま}{中|なか}{先|せん}{生|せい}は いつ ノーベル{賞|しょう}を {受|じゅ}{賞|しょう}されましたか。',
-
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Năm 2012' },
-              ja: '2012{年|ねん}'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Năm 1962' },
-              ja: '1962{年|ねん}'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Năm 1987' },
-              ja: '1987{年|ねん}'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Năm 2020' },
-              ja: '2020{年|ねん}'
-            }
-          ],
-          correctId: 'a'
         }
       ]
     }
@@ -659,11 +564,6 @@ export const n4Lesson49: Lesson = {
       title: { vi: 'Tên riêng' },
       includeInQuiz: false,
       items: [
-        {
-          word: 'ひまわり {小|しょう}{学|がっ}{校|こう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Trường tiểu học Himawari (giả định)' }
-        },
         {
           word: '{山|やま}{中|なか} {伸|しん}{弥|や}',
           partOfSpeech: 'noun',

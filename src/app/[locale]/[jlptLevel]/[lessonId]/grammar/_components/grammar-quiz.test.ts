@@ -1,38 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { getCourse } from '@/constants/courses/index.ts';
-import { buildGrammarClozes, createGrammarSession } from './grammar-quiz.ts';
+import { createGrammarSession } from './grammar-quiz.ts';
 
 const course = getCourse('n5');
 const lesson = course.lessons[0]!;
-
-describe('buildGrammarClozes', () => {
-  it('creates a blank whose answer is a grammar piece from the sentence', () => {
-    const clozes = buildGrammarClozes(lesson, 'vi');
-
-    expect(clozes.length).toBeGreaterThan(0);
-    for (const cloze of clozes) {
-      // The blanked answer plus the surrounding text rebuilds the full sentence.
-      expect(cloze.before + cloze.answer + cloze.after).toBe(cloze.fullText);
-      expect(cloze.answer.length).toBeGreaterThan(0);
-    }
-  });
-
-  it('blanks the topic particle は somewhere in the lesson', () => {
-    const clozes = buildGrammarClozes(lesson, 'vi');
-
-    expect(clozes.some((cloze) => cloze.answer === 'は')).toBe(true);
-  });
-
-  it('never blanks a grammar piece that sits inside a demonstrative (e.g. の in あの)', () => {
-    const clozes = buildGrammarClozes(lesson, 'vi');
-
-    const splitsDemonstrative = clozes.some(
-      (cloze) => cloze.answer === 'の' && /[こそあど]$/.test(cloze.before)
-    );
-
-    expect(splitsDemonstrative).toBe(false);
-  });
-});
 
 describe('createGrammarSession', () => {
   it('builds well-formed questions with the answer among the options', () => {
@@ -91,30 +62,6 @@ describe('createGrammarSession', () => {
     ).toBe(true);
   });
 
-  it('attaches furigana to 来ます and 帰ります in a later lesson that only quotes them', () => {
-    // The highlight-based quiz (lessons with no written questions), run on lesson 13 without them.
-    const written = getCourse('n5').lessons.find((item) => item.id === 'lesson-13')!;
-    const lesson13 = {
-      ...written,
-      grammar: written.grammar.map((point) => ({ ...point, clozes: undefined }))
-    };
-    const session = createGrammarSession(lesson13, 'vi', 'n5');
-    const seen = new Map<string, { base: string; reading: string }[] | undefined>();
-
-    for (let i = 0; i < session.total; i += 1) {
-      const question = session.next();
-
-      for (const option of question.options) {
-        if (option.label === '来ます' || option.label === '帰ります') {
-          seen.set(option.label, option.ruby);
-        }
-      }
-    }
-
-    expect(seen.get('来ます')).toEqual([{ base: '来', reading: 'き' }]);
-    expect(seen.get('帰ります')).toEqual([{ base: '帰', reading: 'かえ' }]);
-  });
-
   it('covers every kanji in a choice label with ruby', () => {
     const kanji = /[\u4e00-\u9fff]/;
     const missing: { lesson: string; label: string; uncovered: string[] }[] = [];
@@ -125,7 +72,7 @@ describe('createGrammarSession', () => {
           continue;
         }
 
-        const session = createGrammarSession(item, 'vi', level);
+        const session = createGrammarSession(item, 'vi');
 
         for (let i = 0; i < session.total; i += 1) {
           const question = session.next();
@@ -199,7 +146,7 @@ describe('createGrammarSession', () => {
           continue;
         }
 
-        const session = createGrammarSession(item, 'vi', level);
+        const session = createGrammarSession(item, 'vi');
 
         for (let i = 0; i < session.total; i += 1) {
           const question = session.next();
@@ -227,7 +174,7 @@ describe('written grammar quiz questions (clozes)', () => {
   const lessonsWithClozes = (['n5', 'n4'] as const).flatMap((level) =>
     getCourse(level)
       .lessons.filter((item) => item.grammar.some((point) => point.clozes))
-      .map((item) => ({ item, level }))
+      .map((item) => ({ item }))
   );
 
   it('gives every grammar point of such a lesson exactly three questions', () => {
@@ -254,8 +201,8 @@ describe('written grammar quiz questions (clozes)', () => {
   });
 
   it('asks every written question once, with the answer among four choices', () => {
-    for (const { item, level } of lessonsWithClozes) {
-      const session = createGrammarSession(item, 'vi', level);
+    for (const { item } of lessonsWithClozes) {
+      const session = createGrammarSession(item, 'vi');
       const expected = item.grammar.reduce((sum, point) => sum + (point.clozes?.length ?? 0), 0);
 
       expect(session.total).toBe(expected);

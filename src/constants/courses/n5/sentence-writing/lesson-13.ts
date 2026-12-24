@@ -70,7 +70,7 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting = {
           ja: '{週|しゅう}{末|まつ} スキーに {行|い}きます。'
         },
         {
-          prompt: { vi: 'Tết tôi đi đền.' },
+          prompt: { vi: 'Tết tôi đi đền. (dùng 神社)' },
           ja: 'お{正|しょう}{月|がつ}に {神|じん}{社|じゃ}へ {行|い}きます。'
         },
         {

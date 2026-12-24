@@ -167,7 +167,7 @@ async function getListeningPageSeo(
 
 function practiceSeoKey(
   section: string
-): 'vocabularyPractice' | 'grammarPractice' | 'readingPractice' | 'writingPractice' | 'sentences' {
+): 'vocabularyPractice' | 'grammarPractice' | 'readingPractice' | 'sentences' {
   switch (section) {
     case 'vocabulary':
       return 'vocabularyPractice';
@@ -175,8 +175,6 @@ function practiceSeoKey(
       return 'grammarPractice';
     case 'reading':
       return 'readingPractice';
-    case 'writing':
-      return 'writingPractice';
     default:
       return 'sentences';
   }

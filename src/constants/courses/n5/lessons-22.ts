@@ -281,7 +281,6 @@ export const n5Lesson22: Lesson = {
           meaning: { vi: 'Tôi thích người tốt bụng.' }
         }
       ],
-      highlights: [],
       title: { vi: 'Từ và câu đứng trước danh từ' },
       explanation: {
         vi: 'Phần nói rõ thêm về một danh từ luôn đứng ngay trước danh từ đó, ngược với tiếng Việt: {母|はは}が {作|つく}った ケーキ là "cái bánh mẹ tôi làm". Trước danh từ dùng:\n- Động từ: thể thường ({行|い}く {人|ひと}, {行|い}かない {人|ひと}, {行|い}った {人|ひと}).\n- Tính từ い: giữ nguyên ({高|たか}い {人|ひと}).\n- Tính từ な: giữ な ({親|しん}{切|せつ}な {人|ひと}).\n- Danh từ: thêm の (10{歳|さい}の {人|ひと}).\nKhông dùng thể ます hay です trước danh từ.'
@@ -345,7 +344,6 @@ export const n5Lesson22: Lesson = {
           meaning: { vi: 'Cho tôi xem căn hộ có phòng kiểu Nhật.' }
         }
       ],
-      highlights: [],
       title: { vi: 'Cả một câu đứng trước danh từ' },
       explanation: {
         vi: 'Cả một câu ở thể thường cũng có thể đứng trước danh từ để nói rõ đó là người nào, vật nào, nơi nào: {私|わたし}が {生|う}まれた {町|まち} là "thị trấn nơi tôi sinh ra". Cả cụm này dùng như một danh từ bình thường: làm chủ đề, hay đứng trước を, に, へ, で.\nChủ ngữ của câu đứng trước danh từ dùng が, không dùng は. が này có thể đổi thành の mà nghĩa không đổi: {和|わ}{室|しつ}の ある アパート = {和|わ}{室|しつ}が ある アパート.'
@@ -419,7 +417,6 @@ export const n5Lesson22: Lesson = {
           meaning: { vi: 'Chiều nay tôi có việc phải ra ngân hàng.' }
         }
       ],
-      highlights: ['時間', '約束', '用事'],
       title: { vi: 'Thời gian, lời hẹn, việc cần làm (V＋時間/約束/用事)' },
       explanation: {
         vi: '{時|じ}{間|かん} (thời gian), {約|やく}{束|そく} (lời hẹn), {用|よう}{事|じ} (việc bận) cũng là danh từ, nên việc sẽ làm đứng ngay trước, động từ ở thể nguyên dạng:\n- V {時|じ}{間|かん}が あります: có thời gian để làm V.\n- V {約|やく}{束|そく}を します / が あります: hẹn làm V / có hẹn làm V.\n- V {用|よう}{事|じ}が あります: có việc phải làm V.'
@@ -481,7 +478,6 @@ export const n5Lesson22: Lesson = {
           meaning: { vi: 'Tôi đội mũ, đeo kính rồi đi dạo.' }
         }
       ],
-      highlights: ['を', '着ます', 'はきます', 'かぶります', 'かけます'],
       title: { vi: 'Mặc, đi, đội, đeo' },
       explanation: {
         vi: 'Mỗi loại đồ đi với một động từ:\n- {着|き}ます: áo, com lê, áo khoác.\n- はきます: quần, váy, giày, tất.\n- かぶります: mũ.\n- かけます: kính.\n- します: cà vạt.\nCác động từ này chỉ hành động mặc vào. Tả người đang mặc, đang đeo thì dùng ～て います: {眼|め}{鏡|がね}を かけて います (đang đeo kính).'
@@ -533,7 +529,6 @@ export const n5Lesson22: Lesson = {
           meaning: { vi: 'Chúng ta đi taxi đến ga nhé? (hỏi ý người nghe)' }
         }
       ],
-      highlights: ['ましょうか'],
       title: { vi: 'Chúng ta ... nhé?' },
       explanation: {
         vi: 'Ở bài 14, V-ましょうか là lời đề nghị làm giúp người nghe. Mẫu này cũng dùng để rủ người nghe cùng làm việc gì đó, giống "mình ... nhé?". Khác với V-ませんか (bài 6): V-ませんか hỏi xem người nghe có muốn không, còn V-ましょうか dùng khi gần như chắc người nghe cũng muốn.'
@@ -573,134 +568,6 @@ export const n5Lesson22: Lesson = {
           }
         ]
       }
-    }
-  ],
-  reading: [
-    {
-      id: 'reading-lesson22-clothes',
-      title: { vi: 'Quần áo của anh Miller' },
-      titleJa: 'ミラーさんの {服|ふく}',
-      lines: [
-        {
-          ja: 'ミラーさんは {毎|まい}{朝|あさ} 6{時|じ}に {起|お}きて、スーツを {着|き}ます。',
-          meaning: { vi: 'Sáng nào anh Miller cũng dậy lúc 6 giờ rồi mặc com lê.' }
-        },
-        {
-          ja: '{冬|ふゆ}は セーターと コートも {着|き}ます。コートは {去|きょ}{年|ねん} パリで {買|か}った ものです。',
-          meaning: {
-            vi: 'Mùa đông anh ấy mặc thêm áo len và áo khoác. Áo khoác là đồ anh ấy mua ở Paris năm ngoái.'
-          }
-        },
-        {
-          ja: '{会|かい}{社|しゃ}では いつも {眼|め}{鏡|がね}を かけて いますが、{休|やす}みの {日|ひ}は かけません。',
-          meaning: { vi: 'Ở công ty anh ấy luôn đeo kính, nhưng ngày nghỉ thì không đeo.' }
-        },
-        {
-          ja: '{休|やす}みの {日|ひ}は よく {帽|ぼう}{子|し}を かぶって、{散|さん}{歩|ぽ}します。',
-          meaning: { vi: 'Ngày nghỉ anh ấy hay đội mũ đi dạo.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Anh Miller dậy lúc mấy giờ?' },
-          ja: 'ミラーさんは {何|なん}{時|じ}に {起|お}きますか。',
-          choices: [
-            { id: 'a', label: { vi: '6 giờ' }, ja: '6{時|じ}' },
-            { id: 'b', label: { vi: '7 giờ' }, ja: '7{時|じ}' },
-            { id: 'c', label: { vi: '8 giờ' }, ja: '8{時|じ}' },
-            { id: 'd', label: { vi: '9 giờ' }, ja: '9{時|じ}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Anh ấy đã mua gì ở Paris?' },
-          ja: 'パリで {買|か}った ものは {何|なん}ですか。',
-          choices: [
-            { id: 'a', label: { vi: 'Áo khoác' }, ja: 'コート' },
-            { id: 'b', label: { vi: 'Áo len' }, ja: 'セーター' },
-            { id: 'c', label: { vi: 'Com lê' }, ja: 'スーツ' },
-            { id: 'd', label: { vi: 'Mũ' }, ja: '{帽|ぼう}{子|し}' }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q3',
-          question: { vi: 'Ngày nghỉ anh ấy hay đội gì?' },
-          ja: '{休|やす}みの {日|ひ}に よく かぶる ものは {何|なん}ですか。',
-          choices: [
-            { id: 'a', label: { vi: 'Mũ' }, ja: '{帽|ぼう}{子|し}' },
-            { id: 'b', label: { vi: 'Kính' }, ja: '{眼|め}{鏡|がね}' },
-            { id: 'c', label: { vi: 'Áo khoác' }, ja: 'コート' },
-            { id: 'd', label: { vi: 'Giày' }, ja: '{靴|くつ}' }
-          ],
-          correctId: 'a'
-        }
-      ]
-    },
-    {
-      id: 'reading-lesson22-housing',
-      title: { vi: 'Chỗ tôi muốn ở' },
-      titleJa: '{住|す}みたい ところ',
-      lines: [
-        {
-          ja: '{私|わたし}は {家|や}{賃|ちん}が {安|やす}い アパートを {探|さが}しています。',
-          meaning: { vi: 'Tôi đang tìm căn hộ có tiền thuê rẻ.' }
-        },
-        {
-          ja: '{和|わ}{室|しつ}が あって、{押|おし}{入|い}れが {大|おお}きい アパートが いいです。{押|おし}{入|い}れに {布|ふ}{団|とん}を {入|い}れますから。',
-          meaning: {
-            vi: 'Tôi muốn căn hộ có phòng kiểu Nhật và tủ đựng đồ rộng, vì tôi sẽ cất nệm futon trong tủ.'
-          }
-        },
-        {
-          ja: '{駅|えき}に {近|ちか}い アパートは {家|や}{賃|ちん}が {高|たか}いですから、{借|か}りません。',
-          meaning: { vi: 'Căn hộ gần ga thì tiền thuê cao nên tôi không thuê.' }
-        }
-      ],
-      questions: [
-        {
-          id: 'q1',
-          question: { vi: 'Người viết đang tìm căn hộ như thế nào?' },
-          ja: 'どんな アパートを {探|さが}していますか。',
-          choices: [
-            {
-              id: 'a',
-              label: { vi: 'Căn hộ có tiền thuê rẻ' },
-              ja: '{家|や}{賃|ちん}が {安|やす}い アパート'
-            },
-            {
-              id: 'b',
-              label: { vi: 'Căn hộ gần ga' },
-              ja: '{駅|えき}に {近|ちか}い アパート'
-            },
-            {
-              id: 'c',
-              label: { vi: 'Căn hộ không có tủ đựng đồ' },
-              ja: '{押|おし}{入|い}れが ない アパート'
-            },
-            {
-              id: 'd',
-              label: { vi: 'Căn hộ có tiền thuê cao' },
-              ja: '{家|や}{賃|ちん}が {高|たか}い アパート'
-            }
-          ],
-          correctId: 'a'
-        },
-        {
-          id: 'q2',
-          question: { vi: 'Người viết cất gì trong tủ?' },
-          ja: '{押|おし}{入|い}れに {何|なに}を {入|い}れますか。',
-          choices: [
-            { id: 'a', label: { vi: 'Nệm futon' }, ja: '{布|ふ}{団|とん}' },
-            { id: 'b', label: { vi: 'Áo khoác' }, ja: 'コート' },
-            { id: 'c', label: { vi: 'Mũ' }, ja: '{帽|ぼう}{子|し}' },
-            { id: 'd', label: { vi: 'Rô bốt' }, ja: 'ロボット' }
-          ],
-          correctId: 'a'
-        }
-      ]
     }
   ],
   reference: [
