@@ -32,8 +32,8 @@ export const WORD_VOICE = 'ja-JP-Neural2-D';
 /** Who reads a clip: a VOICEVOX speaker id, or the Google voice of words. */
 export type SpeechVoice = number | typeof WORD_VOICE;
 
-/** The voice of kanji and their example words: VOICEVOX until their Google clips are made. */
-export const KANJI_VOICE: SpeechVoice = READING_VOICE;
+/** The voice of kanji and their example words. */
+export const KANJI_VOICE: SpeechVoice = WORD_VOICE;
 
 /** The levels whose grammar flashcards are read in WORD_VOICE. */
 export const GOOGLE_GRAMMAR_LEVELS: readonly CourseLevel[] = ['n5', 'n4'];
