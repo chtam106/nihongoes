@@ -52,7 +52,7 @@ export const n5Lesson12: Lesson = {
       word: '{少|すく}ない [{人|ひと}が～]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { en: 'determiner', vi: 'determiner' },
-      meaning: { en: 'few (people)', vi: 'ít (người)' }
+      meaning: { en: 'few, little (people, cars, things)', vi: 'ít (người, xe, đồ vật)' }
     },
     {
       word: '{暖|あたた}かい、{温|あたた}かい',
@@ -293,75 +293,65 @@ export const n5Lesson12: Lesson = {
   ],
   conversation: [
     {
-      id: 'conv-lesson12-gion',
-      title: { en: 'How was the Gion Festival?', vi: 'Lễ hội Gion thế nào?' },
+      id: 'conv-lesson12-hokkaido',
+      title: { en: 'How was Hokkaido?', vi: 'Hokkaido thế nào?' },
       speakers: [
-        { id: 'miller', name: 'ミラー', gender: 'male' },
-        { id: 'manager', name: '部長', gender: 'male' }
+        { id: 'ken', name: 'ケン', gender: 'male' },
+        { id: 'lin', name: 'リン', gender: 'female' }
       ],
       lines: [
         {
-          speakerId: 'miller',
+          speakerId: 'ken',
           ja: 'ただいま。',
-          meaning: { en: 'I am back.', vi: 'Tôi về rồi đây ạ.' }
+          meaning: { en: 'I am back.', vi: 'Tôi về rồi đây.' }
         },
         {
-          speakerId: 'manager',
-          ja: 'おかえりなさい。',
-          meaning: { en: 'Welcome back.', vi: 'Anh về rồi đấy à.' }
-        },
-        {
-          speakerId: 'miller',
-          ja: 'これ、{京|きょう}{都|と}の おみやげです。',
-          meaning: { en: 'This is a souvenir from Kyoto.', vi: 'Đây là quà Kyoto ạ.' }
-        },
-        {
-          speakerId: 'manager',
-          ja: 'どうも ありがとう。{祇|ぎ}{園|おん}{祭|まつり}は どうでしたか。',
+          speakerId: 'lin',
+          ja: 'お{帰|かえ}りなさい。{北|ほっ}{海|かい}{道|どう}は どうでしたか。',
           meaning: {
-            en: 'Thank you. How was the Gion Festival?',
-            vi: 'Cảm ơn anh. Lễ hội Gion thế nào?'
+            en: 'Welcome back. How was Hokkaido?',
+            vi: 'Anh về rồi đấy à. Hokkaido thế nào?'
           }
         },
         {
-          speakerId: 'miller',
-          ja: 'おもしろかったです。とても にぎやかでした。',
+          speakerId: 'ken',
+          ja: '{寒|さむ}かったですが、{雪|ゆき}が とても きれいでした。',
           meaning: {
-            en: 'It was interesting. It was very lively.',
-            vi: 'Thú vị ạ. Rất náo nhiệt.'
+            en: 'It was cold, but the snow was very beautiful.',
+            vi: 'Lạnh nhưng tuyết rất đẹp.'
           }
         },
         {
-          speakerId: 'manager',
-          ja: '{祇|ぎ}{園|おん}{祭|まつり}は {京|きょう}{都|と}の お{祭|まつ}りの {中|なか}で いちばん {有|ゆう}{名|めい}ですよ。',
+          speakerId: 'lin',
+          ja: '{食|た}べ{物|もの}は {何|なに}が いちばん おいしかったですか。',
+          meaning: { en: 'What was the best thing you ate?', vi: 'Đồ ăn thì món nào ngon nhất?' }
+        },
+        {
+          speakerId: 'ken',
+          ja: 'おすしが いちばん おいしかったです。これ、お{祭|まつ}りの {写|しゃ}{真|しん}です。',
           meaning: {
-            en: 'The Gion Festival is the most famous festival in Kyoto, you know.',
-            vi: 'Lễ hội Gion nổi tiếng nhất trong các lễ hội ở Kyoto đấy.'
+            en: 'The sushi was the best. This is a photo of the festival.',
+            vi: 'Sushi ngon nhất. Đây là ảnh lễ hội.'
           }
         },
         {
-          speakerId: 'miller',
-          ja: 'そうですか。{写|しゃ}{真|しん}を たくさん とりました。こちら、どうぞ。',
-          meaning: {
-            en: 'Is that so? I took many photos. Here, please look.',
-            vi: 'Thế ạ. Tôi chụp rất nhiều ảnh. Đây, mời anh xem.'
-          }
-        },
-        {
-          speakerId: 'manager',
+          speakerId: 'lin',
           ja: 'わあ、すごい {人|ひと}ですね。',
           meaning: { en: 'Wow, what a crowd!', vi: 'Ôi, đông người quá nhỉ!' }
         },
         {
-          speakerId: 'miller',
-          ja: 'ええ。{少|すこ}し つかれました。',
-          meaning: { en: 'Yes. I am a little tired.', vi: 'Vâng. Tôi hơi mệt ạ.' }
+          speakerId: 'ken',
+          ja: 'ええ、とても にぎやかでした。{少|すこ}し {疲|つか}れました。',
+          meaning: {
+            en: 'Yes, it was very lively. I am a little tired.',
+            vi: 'Vâng, rất náo nhiệt. Tôi hơi mệt.'
+          }
         }
       ]
     },
     {
-      id: 'conv-lesson12-airport',
-      title: { en: 'Bus or train to the airport', vi: 'Xe buýt hay tàu đi sân bay' },
+      id: 'conv-lesson12-museum',
+      title: { en: 'Bus or underground', vi: 'Xe buýt hay tàu điện ngầm' },
       speakers: [
         { id: 'yuki', name: 'ユキ', gender: 'female' },
         { id: 'tom', name: 'トム', gender: 'male' }
@@ -369,40 +359,43 @@ export const n5Lesson12: Lesson = {
       lines: [
         {
           speakerId: 'yuki',
-          ja: '{空|くう}{港|こう}まで バスと {電|でん}{車|しゃ}と どちらが はやいですか。',
+          ja: '{美|び}{術|じゅつ}{館|かん}まで バスと {地|ち}{下|か}{鉄|てつ}と どちらが {速|はや}いですか。',
           meaning: {
-            en: 'To the airport, which is faster, the bus or the train?',
-            vi: 'Đến sân bay thì xe buýt hay tàu điện nhanh hơn?'
+            en: 'Which is faster to the art museum, the bus or the underground?',
+            vi: 'Đến bảo tàng mỹ thuật thì xe buýt hay tàu điện ngầm nhanh hơn?'
           }
         },
         {
           speakerId: 'tom',
-          ja: '{電|でん}{車|しゃ}の ほうが はやいです。',
-          meaning: { en: 'The train is faster.', vi: 'Tàu điện nhanh hơn.' }
-        },
-        {
-          speakerId: 'yuki',
-          ja: 'バスは いくらですか。',
-          meaning: { en: 'How much is the bus?', vi: 'Xe buýt bao nhiêu tiền?' }
-        },
-        {
-          speakerId: 'tom',
-          ja: '900{円|えん}です。{電|でん}{車|しゃ}は 1,200{円|えん}です。',
+          ja: '{地|ち}{下|か}{鉄|てつ}の ほうが {速|はや}いです。10{分|ぷん}ぐらいです。',
           meaning: {
-            en: '900 yen. The train is 1,200 yen.',
-            vi: '900 yen. Tàu điện 1.200 yen.'
+            en: 'The underground is faster. It takes about ten minutes.',
+            vi: 'Tàu điện ngầm nhanh hơn. Khoảng 10 phút.'
           }
         },
         {
           speakerId: 'yuki',
-          ja: 'じゃ、{電|でん}{車|しゃ}で {行|い}きます。',
-          meaning: { en: 'Then I will take the train.', vi: 'Vậy tôi đi bằng tàu điện.' }
+          ja: 'バスは どのくらい かかりますか。',
+          meaning: { en: 'How long does the bus take?', vi: 'Xe buýt mất bao lâu?' }
+        },
+        {
+          speakerId: 'tom',
+          ja: '25{分|ふん}ぐらい かかりますが、バスの ほうが {安|やす}いです。',
+          meaning: {
+            en: 'It takes about 25 minutes, but the bus is cheaper.',
+            vi: 'Mất khoảng 25 phút nhưng xe buýt rẻ hơn.'
+          }
+        },
+        {
+          speakerId: 'yuki',
+          ja: 'じゃ、バスで {行|い}きます。',
+          meaning: { en: 'Then I will go by bus.', vi: 'Vậy tôi đi bằng xe buýt.' }
         }
       ]
     },
     {
-      id: 'conv-lesson12-food',
-      title: { en: 'The tastiest Japanese food', vi: 'Món Nhật ngon nhất' },
+      id: 'conv-lesson12-fruit',
+      title: { en: 'Fruit', vi: 'Hoa quả' },
       speakers: [
         { id: 'lin', name: 'リン', gender: 'female' },
         { id: 'ken', name: 'ケン', gender: 'male' }
@@ -410,27 +403,35 @@ export const n5Lesson12: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          ja: '{日|に}{本|ほん}{料|りょう}{理|り}の {中|なか}で {何|なに}が いちばん おいしいですか。',
+          ja: '{果|くだ}{物|もの}の {中|なか}で {何|なに}が いちばん {好|す}きですか。',
           meaning: {
-            en: 'Among Japanese dishes, which is the tastiest?',
-            vi: 'Trong các món ăn Nhật, món nào ngon nhất?'
+            en: 'What is your favourite fruit?',
+            vi: 'Trong các loại hoa quả, anh thích loại nào nhất?'
           }
         },
         {
           speakerId: 'ken',
-          ja: 'てんぷらが いちばん おいしいです。',
-          meaning: { en: 'Tempura is the best.', vi: 'Tempura ngon nhất.' }
+          ja: 'りんごが いちばん {好|す}きです。{甘|あま}いですから。リンさんは？',
+          meaning: {
+            en: 'I like apples best, because they are sweet. How about you, Lin?',
+            vi: 'Tôi thích táo nhất. Vì nó ngọt. Còn chị Lin?'
+          }
         },
         {
           speakerId: 'lin',
-          ja: 'すき{焼|や}きと {刺|さし}{身|み}と どちらが すきですか。',
-          meaning: {
-            en: 'Which do you like better, sukiyaki or sashimi?',
-            vi: 'Sukiyaki và sashimi, anh thích món nào hơn?'
-          }
+          ja: '{私|わたし}は レモンが {好|す}きです。',
+          meaning: { en: 'I like lemons.', vi: 'Tôi thích chanh.' }
         },
         {
           speakerId: 'ken',
+          ja: 'そうですか。みかんと レモンと どちらが {好|す}きですか。',
+          meaning: {
+            en: 'I see. Which do you like better, mandarins or lemons?',
+            vi: 'Thế à. Quýt và chanh, chị thích loại nào hơn?'
+          }
+        },
+        {
+          speakerId: 'lin',
           ja: 'どちらも {好|す}きです。',
           meaning: { en: 'I like both.', vi: 'Tôi thích cả hai.' }
         }
@@ -446,8 +447,8 @@ export const n5Lesson12: Lesson = {
           meaning: { en: "I wasn't free last week.", vi: 'Tuần trước tôi không rảnh.' }
         },
         {
-          ja: 'きのうは {雨|あめ}でした。',
-          meaning: { en: 'It rained yesterday.', vi: 'Hôm qua trời mưa.' }
+          ja: 'きのうは {雪|ゆき}でした。',
+          meaning: { en: 'It snowed yesterday.', vi: 'Hôm qua trời có tuyết.' }
         },
         {
           ja: 'きのうの パーティーは にぎやかでした。',
@@ -487,7 +488,7 @@ export const n5Lesson12: Lesson = {
           ],
           meaning: {
             en: 'Was Kyoto quiet? - Yes, it was.',
-            vi: 'Kyoto có yên tĩnh không? - Có, yên tĩnh lắm.'
+            vi: 'Kyoto có yên tĩnh không? - Có, yên tĩnh.'
           }
         }
       ],
@@ -536,7 +537,7 @@ export const n5Lesson12: Lesson = {
       flashcardSentences: [
         {
           ja: '{旅|りょ}{行|こう}は {楽|たの}しかったです。',
-          meaning: { en: 'The trip was fun.', vi: 'Chuyến du lịch rất vui.' }
+          meaning: { en: 'The trip was fun.', vi: 'Chuyến du lịch vui.' }
         },
         {
           ja: 'きのうは あまり {寒|さむ}くなかったです。',
@@ -576,7 +577,7 @@ export const n5Lesson12: Lesson = {
           distractors: ['いかったです', 'いいでした', 'よくなかったです'],
           meaning: {
             en: 'The trip was fun. The weather was good too.',
-            vi: 'Chuyến du lịch rất vui. Thời tiết cũng đẹp.'
+            vi: 'Chuyến du lịch vui. Thời tiết cũng đẹp.'
           }
         }
       ],
@@ -707,14 +708,14 @@ export const n5Lesson12: Lesson = {
           ja: 'コーヒーと {紅|こう}{茶|ちゃ}と どちらが {好|す}きですか。',
           meaning: {
             en: 'Which do you like better, coffee or tea?',
-            vi: 'Bạn thích cà phê hay trà hơn?'
+            vi: 'Bạn thích cà phê hay trà đen hơn?'
           }
         },
         {
           ja: '{紅|こう}{茶|ちゃ}の ほうが {好|す}きです。',
           meaning: {
             en: 'I like tea better. (answer to "Which do you like better, coffee or tea?")',
-            vi: 'Tôi thích trà hơn. (trả lời câu "Bạn thích cà phê hay trà hơn?")'
+            vi: 'Tôi thích trà đen hơn. (trả lời câu "Bạn thích cà phê hay trà đen hơn?")'
           }
         }
       ],
@@ -723,7 +724,7 @@ export const n5Lesson12: Lesson = {
           before: 'サッカーと {野|や}{球|きゅう}と ',
           answer: 'どちら',
           after: 'が おもしろいですか。',
-          distractors: ['どれ', 'どの', '{何|なに}'],
+          distractors: ['どれ', 'だれ', '{何|なに}'],
           meaning: {
             en: 'Which is more fun, soccer or baseball?',
             vi: 'Bóng đá và bóng chày, môn nào thú vị hơn?'
@@ -797,17 +798,17 @@ export const n5Lesson12: Lesson = {
       pattern: 'N [の {中|なか}] で {何|なに} / どこ / だれ / いつ が いちばん',
       flashcardSentences: [
         {
-          ja: '{家|か}{族|ぞく}の {中|なか}で だれが いちばん {背|せ}が {高|たか}いですか。',
+          ja: '{家|か}{族|ぞく}の {中|なか}で だれが いちばん {忙|いそが}しいですか。',
           meaning: {
-            en: 'Who is the tallest in your family?',
-            vi: 'Trong gia đình bạn, ai cao nhất?'
+            en: 'Who is the busiest in your family?',
+            vi: 'Trong gia đình bạn, ai bận nhất?'
           }
         },
         {
-          ja: '{父|ちち}が いちばん {背|せ}が {高|たか}いです。',
+          ja: '{父|ちち}が いちばん {忙|いそが}しいです。',
           meaning: {
-            en: 'My father is the tallest.',
-            vi: 'Bố tôi cao nhất.'
+            en: 'My father is the busiest. (answer to "Who is the busiest in your family?")',
+            vi: 'Bố tôi bận nhất. (trả lời câu "Trong gia đình bạn, ai bận nhất?")'
           }
         }
       ],
@@ -844,8 +845,8 @@ export const n5Lesson12: Lesson = {
       highlights: ['で', 'が', 'いちばん'],
       title: { en: 'Superlative (いちばん)', vi: 'So sánh nhất (いちばん)' },
       explanation: {
-        en: 'For three or more things. Mark the range with で (optional の {中|なか}で). Ask with {何|なに}/どこ/だれ/いつ + が + いちばん + adjective. When the things are already listed, ask with どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか.',
-        vi: 'Dùng khi chọn trong ba thứ trở lên. Đánh dấu phạm vi bằng で hoặc の {中|なか}で (trong số, vốn là {中|なか} "bên trong" ở bài 10). Hỏi: {何|なに}/どこ/だれ/いつ + が + いちばん + tính từ. Khi đã kể ra từng thứ thì hỏi bằng どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか.'
+        en: 'For three or more things. Mark the range with で (optional の {中|なか}で). Ask with {何|なに}/どこ/だれ/いつ + が + いちばん + adjective. A question word takes が, not は (as in lesson 10). When the things are already listed, ask with どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか.',
+        vi: 'Dùng khi chọn trong ba thứ trở lên. Đánh dấu phạm vi bằng で hoặc の {中|なか}で (trong số, vốn là {中|なか} "bên trong" ở bài 10). Hỏi: {何|なに}/どこ/だれ/いつ + が + いちばん + tính từ. Từ nghi vấn đi với が, không dùng は (như bài 10). Khi đã kể ra từng thứ thì hỏi bằng どれ: おすしと てんぷらと すき{焼|や}きの {中|なか}で どれが いちばん {好|す}きですか.'
       },
 
       examples: [],
@@ -871,17 +872,17 @@ export const n5Lesson12: Lesson = {
             dialogueGroup: 'qa-12-5-1'
           },
           {
-            ja: '1{年|ねん}で いつが いちばん {好|す}きですか。',
+            ja: '{家|か}{族|ぞく}で だれが いちばん {料|りょう}{理|り}が {上|じょう}{手|ず}ですか。',
             meaning: {
-              en: 'What time of the year do you like best?',
-              vi: 'Trong một năm, anh/chị thích lúc nào nhất?'
+              en: 'Who is the best cook in your family?',
+              vi: 'Trong gia đình anh/chị, ai nấu ăn giỏi nhất?'
             },
 
             dialogueGroup: 'qa-12-5-2'
           },
           {
-            ja: '{夏|なつ}が いちばん {好|す}きです。',
-            meaning: { en: 'I like summer best.', vi: 'Tôi thích mùa hè nhất.' },
+            ja: '{母|はは}が いちばん {上|じょう}{手|ず}です。',
+            meaning: { en: 'My mother is the best.', vi: 'Mẹ tôi giỏi nhất.' },
 
             dialogueGroup: 'qa-12-5-2'
           }
@@ -921,18 +922,21 @@ export const n5Lesson12: Lesson = {
           }
         },
         {
-          before: '「どの かばんですか。」「あの ',
+          before: '「ミラーさんの かばんは どれですか。」「あの ',
           answer: '{大|おお}きいの',
           after: 'です。」',
           distractors: ['{大|おお}きいな', '{大|おお}きな', '{大|おお}きく'],
-          meaning: { en: 'Which bag? - That big one.', vi: 'Cái cặp nào ạ? - Cái to kia.' }
+          meaning: {
+            en: "Which is Mr. Miller's bag? - That big one.",
+            vi: 'Cặp của anh Miller là cái nào? - Là cái to kia.'
+          }
         }
       ],
       highlights: ['の'],
       title: { en: 'Adjective + の (one)', vi: 'Tính từ い + の (cái nào)' },
       explanation: {
-        en: 'After an i-adjective, の stands in for a noun just mentioned: {大|おお}きいの means "the big one". With a な-adjective, keep な: きれいなの (the pretty one).',
-        vi: 'Sau tính từ い, の thay cho danh từ vừa nói: {大|おお}きいの nghĩa là "cái to". Với tính từ な thì giữ な: きれいなの (cái đẹp).'
+        en: 'After an i-adjective, の stands in for a noun just mentioned: {大|おお}きいの means "the big one". It is like the の in {私|わたし}のです (it is mine) in lesson 2. With a な-adjective, keep な: きれいなの (the pretty one).',
+        vi: 'Sau tính từ い, の thay cho danh từ vừa nói: {大|おお}きいの nghĩa là "cái to". Giống の trong {私|わたし}のです (cái của tôi) ở bài 2. Với tính từ な thì giữ な: きれいなの (cái đẹp).'
       },
 
       examples: [],
@@ -965,7 +969,7 @@ export const n5Lesson12: Lesson = {
           meaning: { en: 'I went to Kyoto yesterday.', vi: 'Hôm qua tôi đã đi đến Kyoto.' }
         },
         {
-          ja: '{午|ご}{前|ぜん}は {雨|あめ}でした。{午|ご}{後|ご}は くもりでした。',
+          ja: '{午|ご}{前|ぜん}は {雨|あめ}でした。{午|ご}{後|ご}は {曇|くも}りでした。',
           meaning: {
             en: 'In the morning it rained. In the afternoon it was cloudy.',
             vi: 'Buổi sáng trời mưa. Buổi chiều trời nhiều mây.'

@@ -276,8 +276,8 @@ export const n5Lesson10: Lesson = {
   ],
   conversation: [
     {
-      id: 'conv-lesson10-store-directions',
-      title: { en: 'Finding the supermarket', vi: 'Hỏi đường đến siêu thị' },
+      id: 'conv-lesson10-flower-shop',
+      title: { en: 'Looking for a florist', vi: 'Tìm hiệu hoa' },
       speakers: [
         { id: 'tom', name: 'トム', gender: 'male' },
         { id: 'passerby', name: '通行人', gender: 'male' }
@@ -285,29 +285,32 @@ export const n5Lesson10: Lesson = {
       lines: [
         {
           speakerId: 'tom',
-          ja: 'すみません。アジアストアは どこですか。',
+          ja: 'すみません。この {近|ちか}くに {花|はな}{屋|や}は ありますか。',
           meaning: {
-            en: 'Excuse me. Where is Asia Store?',
-            vi: 'Xin lỗi. Siêu thị Asia ở đâu ạ?'
+            en: 'Excuse me. Is there a florist near here?',
+            vi: 'Xin lỗi. Gần đây có hiệu hoa không ạ?'
           }
         },
         {
           speakerId: 'passerby',
-          ja: 'アジアストアですか。あそこに {白|しろ}い ビルが ありますね。',
+          ja: '{花|はな}{屋|や}ですか。あそこに {公|こう}{園|えん}が ありますね。',
           meaning: {
-            en: 'Asia Store? There is a white building over there, right?',
-            vi: 'Siêu thị Asia ấy à? Đằng kia có tòa nhà màu trắng đấy.'
+            en: 'A florist? There is a park over there, you see.',
+            vi: 'Hiệu hoa ấy à? Đằng kia có công viên đấy.'
           }
         },
         {
           speakerId: 'passerby',
-          ja: 'その ビルの {中|なか}に あります。',
-          meaning: { en: 'It is inside that building.', vi: 'Ở trong tòa nhà đó.' }
+          ja: '{花|はな}{屋|や}は あの {公|こう}{園|えん}の {前|まえ}に あります。{銀|ぎん}{行|こう}の {隣|となり}です。',
+          meaning: {
+            en: 'The florist is in front of that park. It is next to the bank.',
+            vi: 'Hiệu hoa ở trước công viên kia. Cạnh ngân hàng.'
+          }
         },
         {
           speakerId: 'tom',
-          ja: 'そうですか。どうも すみません。',
-          meaning: { en: 'I see. Thank you very much.', vi: 'Thế ạ. Cảm ơn anh.' }
+          ja: 'わかりました。どうも すみません。',
+          meaning: { en: 'I see. Thank you.', vi: 'Tôi hiểu rồi. Cảm ơn anh.' }
         },
         {
           speakerId: 'passerby',
@@ -317,8 +320,8 @@ export const n5Lesson10: Lesson = {
       ]
     },
     {
-      id: 'conv-lesson10-nampla',
-      title: { en: 'Looking for fish sauce', vi: 'Tìm nước mắm' },
+      id: 'conv-lesson10-batteries',
+      title: { en: 'Looking for batteries', vi: 'Tìm pin' },
       speakers: [
         { id: 'tom', name: 'トム', gender: 'male' },
         { id: 'clerk', name: '店員', gender: 'female' }
@@ -326,38 +329,53 @@ export const n5Lesson10: Lesson = {
       lines: [
         {
           speakerId: 'tom',
-          ja: 'すみません。ここに ナンプラーは ありますか。',
-          meaning: {
-            en: 'Excuse me. Is there fish sauce here?',
-            vi: 'Chị ơi, ở đây có nước mắm không ạ?'
-          }
+          ja: 'すみません。{電|でん}{池|ち}は どこに ありますか。',
+          meaning: { en: 'Excuse me. Where are the batteries?', vi: 'Chị ơi, pin ở đâu ạ?' }
         },
         {
           speakerId: 'clerk',
-          ja: 'はい、あります。あちらに タイの コーナーが あります。',
+          ja: '{電|でん}{池|ち}ですか。カメラの コーナーに あります。{一|いち}{番|ばん} {下|した}の {棚|たな}です。',
           meaning: {
-            en: 'Yes, there is. Over there is a Thai food section.',
-            vi: 'Có ạ. Ở đằng kia có quầy đồ Thái Lan.'
+            en: 'Batteries? They are in the camera section, on the bottom shelf.',
+            vi: 'Pin ạ? Ở quầy máy ảnh. Kệ dưới cùng ạ.'
           }
         },
         {
+          speakerId: 'tom',
+          ja: 'カメラの コーナーは どこですか。',
+          meaning: { en: 'Where is the camera section?', vi: 'Quầy máy ảnh ở đâu ạ?' }
+        },
+        {
           speakerId: 'clerk',
-          ja: 'ナンプラーは {一|いち}{番|ばん} {下|した}の {棚|たな}に あります。',
+          ja: 'あちらです。エレベーターの {前|まえ}に あります。',
           meaning: {
-            en: 'Fish sauce is on the bottom shelf.',
-            vi: 'Nước mắm ở kệ dưới cùng.'
+            en: 'Over there. It is in front of the lift.',
+            vi: 'Ở đằng kia ạ. Trước thang máy.'
+          }
+        },
+        {
+          speakerId: 'tom',
+          ja: 'あのう、ナンプラーも ありますか。',
+          meaning: { en: 'Um, do you have fish sauce too?', vi: 'À, ở đây có cả nước mắm không ạ?' }
+        },
+        {
+          speakerId: 'clerk',
+          ja: 'すみません。ナンプラーは ありません。',
+          meaning: {
+            en: 'I am sorry. We do not have fish sauce.',
+            vi: 'Xin lỗi anh. Nước mắm thì không có ạ.'
           }
         },
         {
           speakerId: 'tom',
           ja: 'わかりました。ありがとう ございます。',
-          meaning: { en: 'I understand. Thank you.', vi: 'Tôi hiểu rồi. Cảm ơn chị.' }
+          meaning: { en: 'I see. Thank you.', vi: 'Tôi hiểu rồi. Cảm ơn chị.' }
         }
       ]
     },
     {
-      id: 'conv-lesson10-building',
-      title: { en: 'ATM in the building', vi: 'ATM trong tòa nhà' },
+      id: 'conv-lesson10-cat',
+      title: { en: 'Where is the cat?', vi: 'Con mèo ở đâu?' },
       speakers: [
         { id: 'lin', name: 'リン', gender: 'female' },
         { id: 'ken', name: 'ケン', gender: 'male' }
@@ -365,28 +383,30 @@ export const n5Lesson10: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          ja: 'この ビルに ATMは ありますか。',
-          meaning: {
-            en: 'Is there an ATM in this building?',
-            vi: 'Trong tòa nhà này có ATM không?'
-          }
+          ja: 'ケンさん、{私|わたし}の {猫|ねこ}は どこに いますか。',
+          meaning: { en: 'Ken, where is my cat?', vi: 'Anh Ken, con mèo của tôi ở đâu?' }
         },
         {
           speakerId: 'ken',
-          ja: 'はい、2{階|かい}に あります。',
-          meaning: { en: 'Yes, on the 2nd floor.', vi: 'Có, ở tầng 2.' }
+          ja: '{猫|ねこ}ですか。{庭|にわ}に いますよ。',
+          meaning: { en: 'The cat? It is in the garden.', vi: 'Con mèo à? Ở ngoài vườn đấy.' }
         },
         {
           speakerId: 'lin',
-          ja: '{事|じ}{務|む}{所|しょ}は どこですか。',
-          meaning: { en: 'Where is the office?', vi: 'Văn phòng ở đâu?' }
+          ja: '{庭|にわ}ですか。いませんよ。',
+          meaning: { en: 'In the garden? It is not there.', vi: 'Ngoài vườn à? Không có đâu.' }
         },
         {
           speakerId: 'ken',
-          ja: '3{階|がい}に あります。{木|き}{村|むら}さんも いますよ。',
+          ja: 'じゃ、{部|へ}{屋|や}の {中|なか}ですね。',
+          meaning: { en: 'Then it must be in the room.', vi: 'Vậy thì ở trong phòng rồi.' }
+        },
+        {
+          speakerId: 'lin',
+          ja: 'あ、いました。ベッドの {下|した}に います。',
           meaning: {
-            en: 'On the 3rd floor. Kimura-san is there too.',
-            vi: 'Ở tầng 3. Chị Kimura cũng ở đó nhé.'
+            en: 'Oh, there it is. It is under the bed.',
+            vi: 'A, thấy rồi. Nó ở dưới gầm giường.'
           }
         }
       ]
@@ -457,7 +477,7 @@ export const n5Lesson10: Lesson = {
       pattern: 'Place に N が あります / います',
       flashcardSentences: [
         {
-          ja: '{公|こう}{園|えん}に {子|こ}{供|ども}が います。',
+          ja: '{公|こう}{園|えん}に {子|こ}どもが います。',
           meaning: { en: 'There are children in the park.', vi: 'Có mấy đứa trẻ ở công viên.' }
         },
         {
@@ -493,7 +513,7 @@ export const n5Lesson10: Lesson = {
           answer: 'だれ',
           after: 'が いますか。',
           distractors: ['{何|なに}', 'どこ', 'いつ'],
-          meaning: { en: 'Who is at the reception?', vi: 'Ở quầy lễ tân có ai?' }
+          meaning: { en: 'Who is at the reception?', vi: 'Ở quầy tiếp tân có ai?' }
         }
       ],
       highlights: ['に', 'が', 'あります', 'います', '何', 'だれ', 'か'],
@@ -605,8 +625,8 @@ export const n5Lesson10: Lesson = {
       ],
       answers: {
         explanation: {
-          en: 'Ask where with どこに ありますか / いますか. You can also ask with ～は どこですか from Lesson 3. For where something is, "N は place です" and "N は place に あります / います" mean the same, so use either.',
-          vi: 'Hỏi vị trí: どこに ありますか / いますか. Cũng có thể hỏi bằng ～は どこですか (bài 3). Khi nói vị trí, "N は nơi chốn です" và "N は nơi chốn に あります / います" cùng một nghĩa, dùng câu nào cũng được.'
+          en: 'Ask where with どこに ありますか / いますか. You can also ask with ～は どこですか from Lesson 3. For where something is, "N は place です" and "N は place に あります / います" mean the same, so use either. Do not put に before です: {千|ち}{葉|ば}{県|けん}です, not {千|ち}{葉|ば}{県|けん}に です.',
+          vi: 'Hỏi vị trí: どこに ありますか / いますか. Cũng có thể hỏi bằng ～は どこですか (bài 3). Khi nói vị trí, "N は nơi chốn です" và "N は nơi chốn に あります / います" cùng một nghĩa, dùng câu nào cũng được. Trước です không có に: {千|ち}{葉|ば}{県|けん}です, không nói {千|ち}{葉|ば}{県|けん}に です.'
         },
         examples: [
           {
@@ -661,15 +681,15 @@ export const n5Lesson10: Lesson = {
           distractors: ['{隣|となり}', '{前|まえ}', '{中|なか}'],
           meaning: {
             en: 'The bookshop is between the flower shop and the supermarket.',
-            vi: 'Hiệu sách ở giữa tiệm hoa và siêu thị.'
+            vi: 'Hiệu sách ở giữa hiệu hoa và siêu thị.'
           }
         }
       ],
       highlights: ['の', 'に', 'あります'],
       title: { en: 'Relative position (N1 の N2)', vi: 'Vị trí tương đối (N1 の N2)' },
       explanation: {
-        en: 'Use a location noun after の to show position: {机|つくえ}の {上|うえ} (on the desk), not {上|うえ}の {机|つくえ}. Add に before あります/います. With {間|あいだ}, name both things: A と B の {間|あいだ}.',
-        vi: 'Đặt từ chỉ vị trí sau N の để nói vị trí so với N. Thứ tự ngược với tiếng Việt: "trên bàn" là {机|つくえ}の {上|うえ}, không phải {上|うえ}の {机|つくえ}. Thêm に trước あります/います. Riêng {間|あいだ} thì nêu cả hai vật: A と B の {間|あいだ} (ở giữa A và B).'
+        en: 'Use a location noun after の to show position: {机|つくえ}の {上|うえ} (on the desk), not {上|うえ}の {机|つくえ}. Add に before あります/います. For doing something there, use で: {駅|えき}の {近|ちか}くで {友|とも}{達|だち}に {会|あ}いました (I met a friend near the station). With {間|あいだ}, name both things: A と B の {間|あいだ}.',
+        vi: 'Đặt từ chỉ vị trí sau N の để nói vị trí so với N. Thứ tự ngược với tiếng Việt: "trên bàn" là {机|つくえ}の {上|うえ}, không phải {上|うえ}の {机|つくえ}. Thêm に trước あります/います. Làm việc gì ở chỗ đó thì dùng で: {駅|えき}の {近|ちか}くで {友|とも}{達|だち}に {会|あ}いました (Tôi đã gặp một người bạn ở gần ga). Riêng {間|あいだ} thì nêu cả hai vật: A と B の {間|あいだ} (ở giữa A và B).'
       },
 
       examples: [
@@ -778,7 +798,7 @@ export const n5Lesson10: Lesson = {
           distractors: ['です', 'でした', 'じゃありません'],
           meaning: {
             en: 'Where is Asia Store? - Asia Store? It is in that building.',
-            vi: 'Cửa hàng Asia Store ở đâu ạ? - Asia Store à? Ở trong tòa nhà kia.'
+            vi: 'Siêu thị Asia ở đâu ạ? - Siêu thị Asia à? Ở trong tòa nhà kia.'
           }
         },
         {
@@ -908,7 +928,7 @@ export const n5Lesson10: Lesson = {
             {
               id: 'd',
               label: { en: 'Behind the building', vi: 'Sau tòa nhà' },
-              ja: 'ビルの {後|うし}ろ'
+              ja: 'ビルの うしろ'
             }
           ],
           correctId: 'a'
@@ -1076,7 +1096,7 @@ export const n5Lesson10: Lesson = {
             {
               id: 'd',
               label: { en: 'Behind the school', vi: 'Sau trường' },
-              ja: '{学|がっ}{校|こう}の {後|うし}ろ'
+              ja: '{学|がっ}{校|こう}の うしろ'
             }
           ],
           correctId: 'a'

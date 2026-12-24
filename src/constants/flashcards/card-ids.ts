@@ -59,6 +59,16 @@ export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
   'grammar:n5:8:新しい仕事はどうですか。': 'grammar:n5:8:新しいかばんはどうですか。',
   'grammar:n5:8:とても楽しいです。': 'grammar:n5:8:とても便利です。',
   'grammar:n5:9:私は車があります。': 'grammar:n5:9:私は日本語の辞書があります。',
+  'grammar:n5:10:公園に子供がいます。': 'grammar:n5:10:公園に子どもがいます。',
+  'grammar:n5:11:1週間に3回泳ぎます。': 'grammar:n5:11:1週間に2回スーパーへ行きます。',
+  'grammar:n5:11:子供が何人いますか。': 'grammar:n5:11:子どもが何人いますか。',
+  'grammar:n5:11:休みは日曜日だけです。': 'grammar:n5:11:朝はコーヒーだけ飲みます。',
+  'grammar:n5:11:りんごをいくつ買いましたか。': 'grammar:n5:11:卵をいくつ買いましたか。',
+  'grammar:n5:11:切手を5枚ください。': 'grammar:n5:11:シャツを2枚買いました。',
+  'grammar:n5:12:家族の中でだれがいちばん背が高いですか。':
+    'grammar:n5:12:家族の中でだれがいちばん忙しいですか。',
+  'grammar:n5:12:父がいちばん背が高いです。': 'grammar:n5:12:父がいちばん忙しいです。',
+  'grammar:n5:12:きのうは雨でした。': 'grammar:n5:12:きのうは雪でした。',
   'grammar:n5:13:ご住所はどちらですか。': 'grammar:n5:13:ご家族は何人ですか。',
   'grammar:n5:15:ここでタバコを吸ってもいいですか。':
     'grammar:n5:15:ここでたばこを吸ってもいいですか。',

@@ -23,20 +23,26 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
           ja: 'アイスクリームを {四|よっ}つ {食|た}べました。'
         },
         {
-          prompt: { en: 'There are three people in the class.', vi: 'Trong lớp có ba người.' },
-          ja: 'クラスに 3{人|にん} います。'
+          prompt: {
+            en: 'There are three international students in the class.',
+            vi: 'Trong lớp có 3 du học sinh.'
+          },
+          ja: 'クラスに {留|りゅう}{学|がく}{生|せい}が 3{人|にん} います。'
         },
         {
-          prompt: { en: 'There are two computers.', vi: 'Có hai máy tính.' },
+          prompt: {
+            en: 'There are two computers. (use パソコン)',
+            vi: 'Có hai máy tính. (dùng パソコン)'
+          },
           ja: 'パソコンが 2{台|だい} あります。'
         },
         {
-          prompt: { en: 'Please give me five stamps.', vi: 'Cho tôi năm tem.' },
+          prompt: { en: 'Please give me five stamps.', vi: 'Cho tôi 5 con tem.' },
           ja: '{切|きっ}{手|て}を 5{枚|まい} ください。'
         },
         {
-          prompt: { en: 'I go twice a week.', vi: 'Tôi đi hai lần một tuần.' },
-          ja: '{一|いっ}{週|しゅう}{間|かん}に 2{回|かい} {行|い}きます。'
+          prompt: { en: 'I went to Kyoto three times.', vi: 'Tôi đã đi Kyoto 3 lần.' },
+          ja: '{京|きょう}{都|と}へ 3{回|かい} {行|い}きました。'
         }
       ]
     },
@@ -45,31 +51,34 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: { en: 'How many apples are there?', vi: 'Có mấy quả táo?' },
+          prompt: { en: 'How many apples are there? (use は)', vi: 'Có mấy quả táo? (dùng は)' },
           ja: 'りんごは いくつ ありますか。'
         },
         {
-          prompt: { en: 'How many people are there?', vi: 'Có bao nhiêu người?' },
-          ja: '{何|なん}{人|にん} いますか。'
+          prompt: {
+            en: 'How many people are there in the meeting room? (use 人が)',
+            vi: 'Trong phòng họp có mấy người? (dùng 人が)'
+          },
+          ja: '{会|かい}{議|ぎ}{室|しつ}に {人|ひと}が {何|なん}{人|にん} いますか。'
         },
         {
           prompt: {
             en: 'How many 80-yen stamps are you buying?',
-            vi: 'Anh mua mấy con tem 80 yên?'
+            vi: 'Anh mua mấy con tem 80 yen?'
           },
           ja: '80{円|えん}の {切|きっ}{手|て}を {何|なん}{枚|まい} {買|か}いますか。'
         },
         {
           prompt: {
-            en: 'How many people are in your family? ...Four.',
-            vi: 'Gia đình anh có mấy người? ...4 người.'
+            en: 'How many brothers and sisters do you have? ...Three. (use です)',
+            vi: 'Anh có mấy anh chị em? ...3 người. (dùng です)'
           },
-          ja: 'ご{家|か}{族|ぞく}は {何|なん}{人|にん}ですか。……4{人|にん}です。'
+          ja: '{兄|きょう}{弟|だい}は {何|なん}{人|にん}ですか。……3{人|にん}です。'
         },
         {
           prompt: {
-            en: 'How many computers are there in the office?',
-            vi: 'Văn phòng có mấy cái máy tính?'
+            en: 'How many computers are there in the office? (use パソコン, は)',
+            vi: 'Văn phòng có mấy cái máy tính? (dùng パソコン, は)'
           },
           ja: '{事|じ}{務|む}{所|しょ}に パソコンは {何|なん}{台|だい} ありますか。'
         }
@@ -95,7 +104,7 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
         {
           prompt: {
             en: 'Airmail takes about five days.',
-            vi: 'Thư hàng không mất khoảng năm ngày.'
+            vi: 'Thư đường hàng không mất khoảng 5 ngày.'
           },
           ja: '{航|こう}{空|くう}{便|びん}は {5日|いつか}ぐらい かかります。'
         },
@@ -113,27 +122,36 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: { en: 'I take a day off once a week.', vi: 'Tôi nghỉ một lần một tuần.' },
-          ja: '{一|いっ}{週|しゅう}{間|かん}に 1{回|かい} {休|やす}みます。'
-        },
-        {
-          prompt: { en: 'I eat curry three times a week.', vi: 'Tôi ăn cà ri ba lần một tuần.' },
-          ja: '{一|いっ}{週|しゅう}{間|かん}に 3{回|かい} カレーライスを {食|た}べます。'
+          prompt: { en: 'I take a day off once a week.', vi: 'Mỗi tuần tôi nghỉ 1 lần.' },
+          ja: '1{週|しゅう}{間|かん}に 1{回|かい} {休|やす}みます。'
         },
         {
           prompt: {
-            en: 'I go to a foreign country once a year.',
-            vi: 'Tôi đi nước ngoài một lần một năm.'
+            en: 'I eat curry and rice three times a week. (use カレーライス, put 3回 right after 1週間に)',
+            vi: 'Mỗi tuần tôi ăn cơm cà ri 3 lần. (dùng カレーライス, viết 3回 ngay sau 1週間に)'
           },
-          ja: '{一|いち}{年|ねん}に 1{回|かい} {外|がい}{国|こく}へ {行|い}きます。'
+          ja: '1{週|しゅう}{間|かん}に 3{回|かい} カレーライスを {食|た}べます。'
         },
         {
-          prompt: { en: 'I watch a movie twice a month.', vi: 'Một tháng tôi xem phim hai lần.' },
-          ja: '{一|いっ}か{月|げつ}に 2{回|かい} {映|えい}{画|が}を {見|み}ます。'
+          prompt: {
+            en: 'I go to a foreign country once a year. (put 1回 right after 1年に)',
+            vi: 'Mỗi năm tôi đi nước ngoài 1 lần. (viết 1回 ngay sau 1年に)'
+          },
+          ja: '1{年|ねん}に 1{回|かい} {外|がい}{国|こく}へ {行|い}きます。'
         },
         {
-          prompt: { en: 'I call my parents once a week.', vi: 'Tôi gọi bố mẹ một lần một tuần.' },
-          ja: '{一|いっ}{週|しゅう}{間|かん}に 1{回|かい} {両|りょう}{親|しん}に {電|でん}{話|わ}します。'
+          prompt: {
+            en: 'I watch a movie twice a month. (put 2回 right after 1か月に)',
+            vi: 'Mỗi tháng tôi xem phim 2 lần. (viết 2回 ngay sau 1か月に)'
+          },
+          ja: '1か{月|げつ}に 2{回|かい} {映|えい}{画|が}を {見|み}ます。'
+        },
+        {
+          prompt: {
+            en: 'I phone my parents once a week. (use かけます, put 1回 right after 1週間に)',
+            vi: 'Mỗi tuần tôi gọi điện cho bố mẹ 1 lần. (dùng かけます, viết 1回 ngay sau 1週間に)'
+          },
+          ja: '1{週|しゅう}{間|かん}に 1{回|かい} {両|りょう}{親|しん}に {電|でん}{話|わ}を かけます。'
         }
       ]
     },
@@ -141,18 +159,24 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
       pattern: 'N / Quantity だけ',
       items: [
         {
-          prompt: { en: 'I have only one younger brother.', vi: 'Tôi chỉ có một em trai.' },
+          prompt: {
+            en: 'I have only one younger brother. (without 私は)',
+            vi: 'Tôi chỉ có một em trai. (không dùng 私は)'
+          },
           ja: '{弟|おとうと}が {一|ひと}{人|り} だけ います。'
         },
         {
           prompt: {
-            en: 'I am the only foreigner in this class.',
-            vi: 'Trong lớp này người nước ngoài chỉ có mình tôi.'
+            en: 'I am the only foreigner in this class. (use で)',
+            vi: 'Trong lớp này người nước ngoài chỉ có mình tôi. (dùng で)'
           },
           ja: 'この クラスで {外|がい}{国|こく}{人|じん}は {私|わたし}だけです。'
         },
         {
-          prompt: { en: 'My only day off is Sunday.', vi: 'Tôi chỉ được nghỉ mỗi Chủ nhật.' },
+          prompt: {
+            en: 'My only day off is Sunday. (use です, without 私の)',
+            vi: 'Ngày nghỉ của tôi chỉ có chủ nhật. (dùng です, không dùng 私の)'
+          },
           ja: '{休|やす}みは {日|にち}{曜|よう}{日|び}だけです。'
         },
         {
@@ -174,11 +198,18 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
+      prompt: {
+        en: 'By sea mail, please. (use お願いします)',
+        vi: 'Cho tôi gửi bằng đường biển. (dùng お願いします)'
+      },
+      ja: '{船|ふな}{便|びん}で お{願|ねが}いします。'
+    },
+    {
       prompt: { en: 'Certainly. / Understood (polite).', vi: 'Vâng, tôi đã rõ ạ.' },
       ja: 'かしこまりました。'
     },
     {
-      prompt: { en: 'Nice weather, is it not?', vi: 'Trời đẹp nhỉ.' },
+      prompt: { en: 'Nice weather, is it not? (use お天気)', vi: 'Trời đẹp nhỉ. (dùng お天気)' },
       ja: 'いい お{天|てん}{気|き}ですね。'
     },
     {
@@ -186,7 +217,10 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
       ja: 'お{出|で}かけですか。'
     },
     {
-      prompt: { en: 'Just to the station for a bit.', vi: 'Tôi đi đến ga một chút.' },
+      prompt: {
+        en: 'Just to the station. (reply to "Are you going out?")',
+        vi: 'Tôi ra ga một lát. (đáp khi được hỏi đi đâu đấy)'
+      },
       ja: 'ちょっと {駅|えき}まで。'
     },
     {

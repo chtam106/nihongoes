@@ -112,7 +112,10 @@ export const n5Lesson11: Lesson = {
     {
       word: '～{枚|まい}',
       partOfSpeech: 'suffix',
-      meaning: { en: 'counter for flat objects', vi: 'đơn vị đếm vật mỏng (giấy, tem)' }
+      meaning: {
+        en: 'counter for flat objects (paper, stamps, shirts)',
+        vi: 'đơn vị đếm vật mỏng (giấy, tem, áo sơ mi)'
+      }
     },
     {
       word: '～{回|かい}',
@@ -279,7 +282,7 @@ export const n5Lesson11: Lesson = {
     {
       word: '{航|こう}{空|くう}{便|びん}',
       partOfSpeech: 'noun',
-      meaning: { en: 'airmail', vi: 'thư đường hàng không' }
+      meaning: { en: 'airmail (also エアメール)', vi: 'thư đường hàng không (cũng nói エアメール)' }
     }
   ],
   phrases: [
@@ -336,91 +339,103 @@ export const n5Lesson11: Lesson = {
       id: 'conv-lesson11-going-out',
       title: { en: 'Going out', vi: 'Ra ngoài' },
       speakers: [
-        { id: 'boss', name: '部長', gender: 'male' },
-        { id: 'wang', name: 'ワン', gender: 'male' }
+        { id: 'yuki', name: 'ユキ', gender: 'female' },
+        { id: 'tom', name: 'トム', gender: 'male' }
       ],
       lines: [
         {
-          speakerId: 'boss',
-          ja: 'きょうは いい お{天|てん}{気|き}ですね。',
-          meaning: { en: 'Nice weather today, is it not?', vi: 'Hôm nay trời đẹp nhỉ.' }
+          speakerId: 'yuki',
+          ja: 'トムさん、おはよう ございます。いい お{天|てん}{気|き}ですね。',
+          meaning: {
+            en: 'Good morning, Tom. Nice weather, is it not?',
+            vi: 'Anh Tom, chào buổi sáng. Trời đẹp nhỉ.'
+          }
         },
         {
-          speakerId: 'boss',
+          speakerId: 'tom',
+          ja: 'おはよう ございます。ええ、いい お{天|てん}{気|き}ですね。',
+          meaning: {
+            en: 'Good morning. Yes, lovely weather.',
+            vi: 'Chào buổi sáng. Vâng, trời đẹp nhỉ.'
+          }
+        },
+        {
+          speakerId: 'yuki',
           ja: 'お{出|で}かけですか。',
           meaning: { en: 'Are you going out?', vi: 'Anh đi ra ngoài đấy à?' }
         },
         {
-          speakerId: 'wang',
-          ja: 'はい、ちょっと {郵|ゆう}{便|びん}{局|きょく}まで。',
-          meaning: { en: 'Yes, just to the post office.', vi: 'Vâng, tôi ra bưu điện một lát.' }
+          speakerId: 'tom',
+          ja: 'ええ、ちょっと スーパーまで。りんごと パンを {買|か}います。',
+          meaning: {
+            en: 'Yes, just to the supermarket. I am going to buy apples and bread.',
+            vi: 'Vâng, tôi ra siêu thị một lát. Tôi mua táo và bánh mì.'
+          }
         },
         {
-          speakerId: 'boss',
+          speakerId: 'yuki',
           ja: 'そうですか。{行|い}ってらっしゃい。',
-          meaning: { en: 'I see. Take care.', vi: 'Thế à. Anh đi nhé.' }
+          meaning: { en: 'I see. See you later.', vi: 'Thế à. Anh đi nhé.' }
         },
         {
-          speakerId: 'wang',
+          speakerId: 'tom',
           ja: '{行|い}ってきます。',
-          meaning: { en: 'I will be back.', vi: 'Vâng, tôi đi đây.' }
+          meaning: { en: 'See you later.', vi: 'Vâng, tôi đi đây.' }
         }
       ]
     },
     {
       id: 'conv-lesson11-post-office',
-      title: { en: 'Sending mail to Australia', vi: 'Gửi thư sang Úc' },
+      title: { en: 'Sending a parcel to Vietnam', vi: 'Gửi hàng sang Việt Nam' },
       speakers: [
-        { id: 'wang', name: 'ワン', gender: 'male' },
-        { id: 'clerk', name: '店員', gender: 'female' }
+        { id: 'mai', name: 'マイ', gender: 'female' },
+        { id: 'clerk', name: '郵便局の人', gender: 'female' }
       ],
       lines: [
         {
-          speakerId: 'wang',
-          ja: 'すみません。これを オーストラリアまで お{願|ねが}いします。',
+          speakerId: 'mai',
+          ja: 'すみません。この {荷|に}{物|もつ}を ベトナムまで お{願|ねが}いします。',
           meaning: {
-            en: 'Excuse me. This to Australia, please.',
-            vi: 'Xin lỗi, cho tôi gửi cái này sang Úc.'
+            en: 'Excuse me. I would like to send this parcel to Vietnam.',
+            vi: 'Xin lỗi, cho tôi gửi kiện hàng này sang Việt Nam.'
           }
         },
         {
           speakerId: 'clerk',
-          ja: '{船|ふな}{便|びん}ですか、{航|こう}{空|くう}{便|びん}ですか。',
+          ja: 'はい。{航|こう}{空|くう}{便|びん}ですか、{船|ふな}{便|びん}ですか。',
           meaning: {
-            en: 'Surface mail or airmail?',
-            vi: 'Anh gửi đường biển hay đường hàng không ạ?'
+            en: 'Certainly. By air or by sea?',
+            vi: 'Vâng. Chị gửi đường hàng không hay đường biển ạ?'
           }
         },
         {
-          speakerId: 'wang',
-          ja: '{航|こう}{空|くう}{便|びん}は いくらですか。',
-          meaning: { en: 'How much is airmail?', vi: 'Gửi đường hàng không bao nhiêu tiền?' }
+          speakerId: 'mai',
+          ja: '{船|ふな}{便|びん}は どのくらい かかりますか。',
+          meaning: { en: 'How long does it take by sea?', vi: 'Đường biển mất bao lâu?' }
         },
         {
           speakerId: 'clerk',
-          ja: '7,600{円|えん}です。{船|ふな}{便|びん}は 3,450{円|えん}です。',
+          ja: '1か{月|げつ}ぐらいです。{航|こう}{空|くう}{便|びん}は {4日|よっか}ぐらいです。',
           meaning: {
-            en: '7,600 yen. Surface mail is 3,450 yen.',
-            vi: '7.600 yen. Đường biển là 3.450 yen.'
+            en: 'About one month. By air it is about four days.',
+            vi: 'Khoảng 1 tháng ạ. Đường hàng không khoảng 4 ngày.'
           }
         },
         {
-          speakerId: 'wang',
-          ja: 'どのくらい かかりますか。',
-          meaning: { en: 'How long does it take?', vi: 'Mất bao lâu?' }
+          speakerId: 'mai',
+          ja: 'じゃ、{航|こう}{空|くう}{便|びん}で お{願|ねが}いします。80{円|えん}の {切|きっ}{手|て}も 5{枚|まい} ください。',
+          meaning: {
+            en: 'By air then, please. And five 80-yen stamps, please.',
+            vi: 'Vậy cho tôi gửi đường hàng không. Cho tôi cả 5 con tem 80 yen nữa.'
+          }
         },
         {
           speakerId: 'clerk',
-          ja: '{航|こう}{空|くう}{便|びん}は {7日|なのか}、{船|ふな}{便|びん}は 2か{月|げつ}ぐらいです。',
+          ja: 'かしこまりました。{全|ぜん}{部|ぶ}で 4,400{円|えん}です。',
           meaning: {
-            en: 'Airmail takes 7 days; surface mail about 2 months.',
-            vi: 'Đường hàng không mất 7 ngày, đường biển khoảng 2 tháng.'
+            en: 'Certainly. That is 4,400 yen altogether.',
+            vi: 'Vâng ạ. Tổng cộng 4.400 yen.'
           }
-        },
-        {
-          speakerId: 'wang',
-          ja: 'じゃ、{船|ふな}{便|びん}で お{願|ねが}いします。',
-          meaning: { en: 'Then by surface mail, please.', vi: 'Vậy cho tôi gửi bằng đường biển.' }
         }
       ]
     },
@@ -434,29 +449,32 @@ export const n5Lesson11: Lesson = {
       lines: [
         {
           speakerId: 'yuki',
-          ja: 'トムさんの {家|か}{族|ぞく}は {何|なん}{人|にん}ですか。',
+          ja: 'トムさんは {兄|きょう}{弟|だい}が {何|なん}{人|にん} いますか。',
           meaning: {
-            en: 'How many people are in your family, Tom?',
-            vi: 'Gia đình anh Tom có mấy người?'
+            en: 'Tom, how many brothers and sisters do you have?',
+            vi: 'Anh Tom có mấy anh chị em?'
           }
         },
         {
           speakerId: 'tom',
-          ja: '4{人|にん}です。{父|ちち}と {母|はは}と {姉|あね}と {私|わたし}です。',
+          ja: '2{人|り} います。{姉|あね}と {弟|おとうと}です。',
           meaning: {
-            en: 'Four people: my father, mother, older sister and me.',
-            vi: '4 người: bố, mẹ, chị gái và tôi.'
+            en: 'I have two: an older sister and a younger brother.',
+            vi: 'Tôi có 2 người. Chị gái và em trai.'
           }
         },
         {
           speakerId: 'yuki',
           ja: 'お{姉|ねえ}さんは {日|に}{本|ほん}に いますか。',
-          meaning: { en: 'Is your older sister in Japan?', vi: 'Chị gái anh có ở Nhật không?' }
+          meaning: { en: 'Is your sister in Japan?', vi: 'Chị gái anh có ở Nhật không?' }
         },
         {
           speakerId: 'tom',
-          ja: 'いいえ、アメリカに います。',
-          meaning: { en: 'No, she is in America.', vi: 'Không, chị ấy ở Mỹ.' }
+          ja: 'いいえ、アメリカに います。{弟|おとうと}も アメリカに います。',
+          meaning: {
+            en: 'No, she is in America. My brother is in America too.',
+            vi: 'Không, chị ấy ở Mỹ. Em trai tôi cũng ở Mỹ.'
+          }
         }
       ]
     }
@@ -470,8 +488,8 @@ export const n5Lesson11: Lesson = {
           meaning: { en: 'Three mandarins, please.', vi: 'Cho tôi 3 quả quýt.' }
         },
         {
-          ja: '{切|きっ}{手|て}を 5{枚|まい} ください。',
-          meaning: { en: 'Five stamps, please.', vi: 'Cho tôi 5 cái tem.' }
+          ja: 'シャツを 2{枚|まい} {買|か}いました。',
+          meaning: { en: 'I bought two shirts.', vi: 'Tôi đã mua 2 chiếc áo sơ mi.' }
         },
         {
           ja: '{車|くるま}が 2{台|だい} あります。',
@@ -513,7 +531,7 @@ export const n5Lesson11: Lesson = {
       title: { en: 'Japanese counters', vi: 'Cách đếm tiếng Nhật' },
       explanation: {
         en: 'Use native counters ひとつ through とお for 1-10 general items. For people use ひとり/ふたり/〜にん; for machines 〜だい; flat things 〜まい; times 〜かい. Number + counter goes right before the verb, with no particle: りんごを 4つ {買|か}いました.\n4つ is read よっつ, like the word list. From 11 on, use plain numbers without つ.\nSome readings change: 1{人|り} ひとり, 2{人|り} ふたり, 4{人|にん} よにん; 1{回|かい} いっかい, 6{回|かい} ろっかい, 8{回|かい} はっかい, 10{回|かい} じゅっかい; 4{年|ねん} よねん, 4{時|じ}{間|かん} よじかん, 9{時|じ}{間|かん} くじかん; 1{週|しゅう}{間|かん} いっしゅうかん, 8{週|しゅう}{間|かん} はっしゅうかん, 10{週|しゅう}{間|かん} じゅっしゅうかん; 1か{月|げつ} いっかげつ, 6か{月|げつ} ろっかげつ, 8か{月|げつ} はちかげつ or はっかげつ (both are correct), 10か{月|げつ} じゅっかげつ. Days are counted like dates: {2日|ふつか}, {3日|みっか}, {7日|なのか}. Only one day is {1日|いちにち}, not ついたち. {台|だい} and {枚|まい} do not change.',
-        vi: 'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Người đếm bằng ひとり/ふたり/〜にん, máy móc và xe bằng 〜だい, vật mỏng bằng 〜まい, số lần bằng 〜かい. Số + đơn vị đếm đứng ngay trước động từ, không thêm trợ từ: りんごを 4つ {買|か}いました.\n4つ đọc là よっつ như trong phần từ vựng. Từ 11 trở lên dùng số thường, không thêm つ.\nMột số cách đọc bị đổi: 1{人|り} ひとり, 2{人|り} ふたり, 4{人|にん} よにん. 1{回|かい} いっかい, 6{回|かい} ろっかい, 8{回|かい} はっかい, 10{回|かい} じゅっかい. 4{年|ねん} よねん, 4{時|じ}{間|かん} よじかん, 9{時|じ}{間|かん} くじかん. 1{週|しゅう}{間|かん} いっしゅうかん, 8{週|しゅう}{間|かん} はっしゅうかん, 10{週|しゅう}{間|かん} じゅっしゅうかん. 1か{月|げつ} いっかげつ, 6か{月|げつ} ろっかげつ, 8か{月|げつ} はちかげつ hoặc はっかげつ (cách nào cũng đúng), 10か{月|げつ} じゅっかげつ. Đếm số ngày thì đọc như ngày trong lịch: {2日|ふつか}, {3日|みっか}, {7日|なのか}. Riêng một ngày là {1日|いちにち}, không đọc ついたち. {台|だい} và {枚|まい} thì không đổi.'
+        vi: 'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Người đếm bằng ひとり/ふたり/〜にん, máy móc và xe bằng 〜だい, vật mỏng (giấy, tem, áo sơ mi) bằng 〜まい, số lần bằng 〜かい. Số + đơn vị đếm đứng ngay trước động từ, không thêm trợ từ: りんごを 4つ {買|か}いました.\n4つ đọc là よっつ như trong phần từ vựng. Từ 11 trở lên dùng số thường, không thêm つ.\nMột số cách đọc bị đổi: 1{人|り} ひとり, 2{人|り} ふたり, 4{人|にん} よにん. 1{回|かい} いっかい, 6{回|かい} ろっかい, 8{回|かい} はっかい, 10{回|かい} じゅっかい. 4{年|ねん} よねん, 4{時|じ}{間|かん} よじかん, 9{時|じ}{間|かん} くじかん. 1{週|しゅう}{間|かん} いっしゅうかん, 8{週|しゅう}{間|かん} はっしゅうかん, 10{週|しゅう}{間|かん} じゅっしゅうかん. 1か{月|げつ} いっかげつ, 6か{月|げつ} ろっかげつ, 8か{月|げつ} はちかげつ hoặc はっかげつ (cách nào cũng đúng), 10か{月|げつ} じゅっかげつ. Đếm số ngày thì đọc như ngày trong lịch: {2日|ふつか}, {3日|みっか}, {7日|なのか}. Riêng một ngày là {1日|いちにち}, không đọc ついたち. {台|だい} và {枚|まい} thì không đổi.'
       },
       examples: [
         {
@@ -541,12 +559,12 @@ export const n5Lesson11: Lesson = {
       pattern: 'いくつ / {何|なん} + Counter',
       flashcardSentences: [
         {
-          ja: '{子|こ}{供|ども}が {何|なん}{人|にん} いますか。',
+          ja: '{子|こ}どもが {何|なん}{人|にん} いますか。',
           meaning: { en: 'How many children do you have?', vi: 'Bạn có mấy đứa con?' }
         },
         {
-          ja: 'りんごを いくつ {買|か}いましたか。',
-          meaning: { en: 'How many apples did you buy?', vi: 'Bạn đã mua mấy quả táo?' }
+          ja: '{卵|たまご}を いくつ {買|か}いましたか。',
+          meaning: { en: 'How many eggs did you buy?', vi: 'Bạn đã mua mấy quả trứng?' }
         },
         {
           ja: '{二|ふた}{人|り} います。',
@@ -558,8 +576,8 @@ export const n5Lesson11: Lesson = {
         {
           ja: '5つ {買|か}いました。',
           meaning: {
-            en: 'I bought five. (answer to "How many apples did you buy?")',
-            vi: 'Tôi đã mua 5 quả. (trả lời câu "Bạn đã mua mấy quả táo?")'
+            en: 'I bought five. (answer to "How many eggs did you buy?")',
+            vi: 'Tôi đã mua 5 quả. (trả lời câu "Bạn đã mua mấy quả trứng?")'
           }
         }
       ],
@@ -605,13 +623,13 @@ export const n5Lesson11: Lesson = {
         examples: [
           {
             ja: 'みかんを いくつ {買|か}いましたか。',
-            meaning: { en: 'How many mandarins did you buy?', vi: 'Anh/Chị mua mấy quả quýt?' },
+            meaning: { en: 'How many mandarins did you buy?', vi: 'Anh/Chị đã mua mấy quả quýt?' },
 
             dialogueGroup: 'qa-11-2-1'
           },
           {
             ja: '8つ {買|か}いました。',
-            meaning: { en: 'I bought eight.', vi: 'Tôi mua 8 quả.' },
+            meaning: { en: 'I bought eight.', vi: 'Tôi đã mua 8 quả.' },
 
             dialogueGroup: 'qa-11-2-1'
           },
@@ -673,7 +691,7 @@ export const n5Lesson11: Lesson = {
           before: '15{分|ふん}',
           answer: 'ぐらい',
           after: ' かかります。',
-          distractors: ['だけ', 'ごろ', 'まで'],
+          distractors: ['だけ', 'から', 'まで'],
           meaning: { en: 'It takes about 15 minutes.', vi: 'Mất khoảng 15 phút.' }
         },
         {
@@ -741,8 +759,11 @@ export const n5Lesson11: Lesson = {
       pattern: 'Period に Number {回|かい}',
       flashcardSentences: [
         {
-          ja: '1{週|しゅう}{間|かん}に 3{回|かい} {泳|およ}ぎます。',
-          meaning: { en: 'I swim three times a week.', vi: 'Một tuần tôi đi bơi 3 lần.' }
+          ja: '1{週|しゅう}{間|かん}に 2{回|かい} スーパーへ {行|い}きます。',
+          meaning: {
+            en: 'I go to the supermarket twice a week.',
+            vi: 'Mỗi tuần tôi đi siêu thị 2 lần.'
+          }
         }
       ],
 
@@ -761,7 +782,7 @@ export const n5Lesson11: Lesson = {
           distractors: ['{枚|まい}', '{台|だい}', '{人|にん}'],
           meaning: {
             en: 'I play tennis three times a week.',
-            vi: 'Mỗi tuần tôi chơi tennis 3 lần.'
+            vi: 'Mỗi tuần tôi chơi quần vợt 3 lần.'
           }
         },
         {
@@ -800,10 +821,10 @@ export const n5Lesson11: Lesson = {
       pattern: 'N / Quantity だけ',
       flashcardSentences: [
         {
-          ja: '{休|やす}みは {日|にち}{曜|よう}{日|び}だけです。',
+          ja: '{朝|あさ}は コーヒーだけ {飲|の}みます。',
           meaning: {
-            en: 'My only day off is Sunday. (affirmative sentence)',
-            vi: 'Tôi chỉ được nghỉ ngày Chủ nhật. (câu khẳng định)'
+            en: 'In the morning I only drink coffee.',
+            vi: 'Buổi sáng tôi chỉ uống cà phê.'
           }
         }
       ],
@@ -829,10 +850,10 @@ export const n5Lesson11: Lesson = {
           before: '{冷|れい}{蔵|ぞう}{庫|こ}に {卵|たまご}が 1つ',
           answer: 'だけ',
           after: ' あります。',
-          distractors: ['ぐらい', 'も', 'ごろ'],
+          distractors: ['ぐらい', 'も', 'まで'],
           meaning: {
             en: 'There is only one egg in the fridge.',
-            vi: 'Trong tủ lạnh chỉ còn 1 quả trứng.'
+            vi: 'Trong tủ lạnh chỉ có 1 quả trứng.'
           }
         }
       ],
@@ -1016,30 +1037,29 @@ export const n5Lesson11: Lesson = {
       ]
     },
     {
-      id: 'reading-lesson11-post',
-      title: { en: 'A package', vi: 'Bưu kiện' },
-      titleJa: '{荷|に}{物|もつ}',
-
+      id: 'reading-lesson11-week',
+      title: { en: 'My week', vi: 'Một tuần của tôi' },
+      titleJa: '{私|わたし}の 1{週|しゅう}{間|かん}',
       lines: [
         {
-          ja: '{私|わたし}は {国|くに}の {両|りょう}{親|しん}に {荷|に}{物|もつ}を {送|おく}ります。',
+          ja: '{私|わたし}は {月|げつ}{曜|よう}{日|び}から {金|きん}{曜|よう}{日|び}まで {働|はたら}きます。',
           meaning: {
-            en: 'I am sending a package to my parents back home.',
-            vi: 'Tôi gửi bưu kiện cho bố mẹ ở nước tôi.'
+            en: 'I work from Monday to Friday.',
+            vi: 'Tôi làm việc từ thứ hai đến thứ sáu.'
           }
         },
         {
-          ja: '{船|ふな}{便|びん}で {送|おく}ります。2か{月|げつ}ぐらい かかります。',
+          ja: '1{週|しゅう}{間|かん}に 2{回|かい} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します。1{回|かい}は 1{時|じ}{間|かん}{半|はん}です。',
           meaning: {
-            en: 'I am sending it by surface mail. It takes about two months.',
-            vi: 'Tôi gửi đường biển. Mất khoảng 2 tháng.'
+            en: 'I study Japanese twice a week. Each time is an hour and a half.',
+            vi: 'Mỗi tuần tôi học tiếng Nhật 2 lần. Mỗi lần 1 tiếng rưỡi.'
           }
         },
         {
-          ja: '{航|こう}{空|くう}{便|びん}は {7日|なのか}ですが、とても {高|たか}いです。',
+          ja: '1か{月|げつ}に 3{回|かい}ぐらい {国|くに}の {両|りょう}{親|しん}に {電|でん}{話|わ}を かけます。',
           meaning: {
-            en: 'Airmail takes seven days, but it is very expensive.',
-            vi: 'Đường hàng không mất 7 ngày nhưng rất đắt.'
+            en: 'About three times a month I phone my parents in my country.',
+            vi: 'Mỗi tháng tôi gọi điện cho bố mẹ ở nước tôi khoảng 3 lần.'
           }
         }
       ],
@@ -1047,82 +1067,43 @@ export const n5Lesson11: Lesson = {
         {
           id: 'q1',
           question: {
-            en: 'Who is the speaker sending the package to?',
-            vi: 'Người nói gửi bưu kiện cho ai?'
+            en: 'How many times a week does the speaker study Japanese?',
+            vi: 'Mỗi tuần người nói học tiếng Nhật mấy lần?'
           },
-          ja: 'だれに {荷|に}{物|もつ}を {送|おく}りますか。',
-
+          ja: '1{週|しゅう}{間|かん}に {何|なん}{回|かい} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}しますか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: 'Parents', vi: 'Bố mẹ' },
-              ja: '{両|りょう}{親|しん}'
-            },
-            { id: 'b', label: { en: 'Older brother', vi: 'Anh trai' }, ja: '{兄|あに}' },
-            {
-              id: 'c',
-              label: { en: 'A friend', vi: 'Một người bạn' },
-              ja: '{友|とも}{達|だち}'
-            },
-            { id: 'd', label: { en: 'Tom', vi: 'Tom' }, ja: 'トムさん' }
+            { id: 'a', label: { en: 'Once', vi: '1 lần' }, ja: '1{回|かい}' },
+            { id: 'b', label: { en: 'Twice', vi: '2 lần' }, ja: '2{回|かい}' },
+            { id: 'c', label: { en: 'Three times', vi: '3 lần' }, ja: '3{回|かい}' },
+            { id: 'd', label: { en: 'Five times', vi: '5 lần' }, ja: '5{回|かい}' }
           ],
-          correctId: 'a'
+          correctId: 'b'
         },
         {
           id: 'q2',
-          question: { en: 'How long does surface mail take?', vi: 'Đường biển mất bao lâu?' },
-          ja: '{船|ふな}{便|びん}は どのくらい かかりますか。',
-
+          question: { en: 'How long is each time?', vi: 'Mỗi lần mấy tiếng?' },
+          ja: '1{回|かい}は {何|なん}{時|じ}{間|かん}ですか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: 'About 2 months', vi: 'Khoảng 2 tháng' },
-              ja: '2か{月|げつ}ぐらい'
-            },
-            {
-              id: 'b',
-              label: { en: '7 days', vi: '7 ngày' },
-              ja: '{7日|なのか}'
-            },
+            { id: 'a', label: { en: '1 hour', vi: '1 tiếng' }, ja: '1{時|じ}{間|かん}' },
+            { id: 'b', label: { en: '2 hours', vi: '2 tiếng' }, ja: '2{時|じ}{間|かん}' },
             {
               id: 'c',
-              label: { en: '1 year', vi: '1 năm' },
-              ja: '1{年|ねん}'
+              label: { en: 'An hour and a half', vi: '1 tiếng rưỡi' },
+              ja: '1{時|じ}{間|かん}{半|はん}'
             },
-            {
-              id: 'd',
-              label: { en: '15 minutes', vi: '15 phút' },
-              ja: '15{分|ふん}'
-            }
+            { id: 'd', label: { en: '3 hours', vi: '3 tiếng' }, ja: '3{時|じ}{間|かん}' }
           ],
-          correctId: 'a'
+          correctId: 'c'
         },
         {
           id: 'q3',
-          question: { en: 'How long does airmail take?', vi: 'Đường hàng không mất bao lâu?' },
-          ja: '{航|こう}{空|くう}{便|びん}は どのくらい かかりますか。',
-
+          question: { en: 'Who does the speaker phone?', vi: 'Người nói gọi điện cho ai?' },
+          ja: 'だれに {電|でん}{話|わ}を かけますか。',
           choices: [
-            {
-              id: 'a',
-              label: { en: '7 days', vi: '7 ngày' },
-              ja: '{7日|なのか}'
-            },
-            {
-              id: 'b',
-              label: { en: '2 months', vi: '2 tháng' },
-              ja: '2か{月|げつ}'
-            },
-            {
-              id: 'c',
-              label: { en: '3 years', vi: '3 năm' },
-              ja: '3{年|ねん}'
-            },
-            {
-              id: 'd',
-              label: { en: 'Two weeks', vi: '2 tuần' },
-              ja: '2{週|しゅう}{間|かん}'
-            }
+            { id: 'a', label: { en: 'Parents', vi: 'Bố mẹ' }, ja: '{両|りょう}{親|しん}' },
+            { id: 'b', label: { en: 'Older brother', vi: 'Anh trai' }, ja: '{兄|あに}' },
+            { id: 'c', label: { en: 'A friend', vi: 'Một người bạn' }, ja: '{友|とも}{達|だち}' },
+            { id: 'd', label: { en: 'A teacher', vi: 'Giáo viên' }, ja: '{先|せん}{生|せい}' }
           ],
           correctId: 'a'
         }
