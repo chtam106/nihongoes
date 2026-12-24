@@ -55,7 +55,7 @@ export function LinkRow({
       sx={highlight ? highlightSurfaceSx : interactiveSurfaceSx}
     >
       <CardActionArea {...linkProps} onClick={onClick}>
-        <Box sx={{ px: 2, py: 1, display: 'flex', alignItems: 'center', gap: 1.5 }}>
+        <Box sx={{ px: 2, py: 1.5, display: 'flex', alignItems: 'center', gap: 1.5 }}>
           <Box
             aria-hidden
             sx={{
@@ -87,7 +87,12 @@ export function LinkRow({
               component="h2"
               variant="body1"
               noWrap
-              sx={{ flex: 1, minWidth: 0, color: titleColor }}
+              sx={{
+                flex: 1,
+                minWidth: 0,
+                color: titleColor,
+                fontSize: '1.125rem'
+              }}
             >
               {title}
               {subtitle && <>: {subtitle}</>}
