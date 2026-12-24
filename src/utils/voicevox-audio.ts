@@ -1,5 +1,9 @@
 import revisions from '@/constants/voicevox-revisions.json';
-import { VOICEVOX_AUDIO_BASE_URL, voicevoxAudioPath } from '@/constants/voicevox.ts';
+import {
+  VOICEVOX_AUDIO_BASE_URL,
+  voicevoxAudioPath,
+  type SpeechVoice
+} from '@/constants/voicevox.ts';
 
 /**
  * Clips remade after they were first uploaded (`v30/abc.m4a` -> 2), written by pnpm voicevox:upload.
@@ -31,7 +35,7 @@ let pendingStart: number | null = null;
  * (playing, paused or just ended); `undefined` otherwise (another clip, a fallback voice, Web
  * Speech). The listening transcript marks the character being read with it.
  */
-export function voicevoxPlaybackMs(text: string, voice: number): number | undefined {
+export function voicevoxPlaybackMs(text: string, voice: SpeechVoice): number | undefined {
   if (!audioElement) {
     return undefined;
   }
@@ -63,7 +67,7 @@ export function voicevoxClipLengthsVersion(): number {
 }
 
 /** The clip's length in seconds; null when there is no clip, undefined while it is not loaded. */
-export function voicevoxClipSeconds(text: string, voice: number): number | null | undefined {
+export function voicevoxClipSeconds(text: string, voice: SpeechVoice): number | null | undefined {
   const path = voicevoxAudioPath(text, voice);
 
   return clipSeconds.get(path) ?? (missingPaths.has(path) ? null : undefined);
@@ -116,7 +120,7 @@ export function resumeVoicevoxAudio(): boolean {
  * Warms the browser cache for the VOICEVOX clip of `text` in `voice`. Deduped per session across
  * both preloads and plays, and uses an `<audio>` element so CORS headers are not required.
  */
-export function preloadVoicevoxAudio(text: string, voice: number): void {
+export function preloadVoicevoxAudio(text: string, voice: SpeechVoice): void {
   if (typeof window === 'undefined' || !isVoicevoxAudioAvailable()) {
     return;
   }
@@ -157,7 +161,7 @@ export function preloadVoicevoxAudio(text: string, voice: number): void {
  */
 export function playVoicevoxAudio(
   text: string,
-  voice: number,
+  voice: SpeechVoice,
   onMissing: () => void,
   onEnd?: () => void,
   /** Playback speed (1: as recorded). The browser keeps the pitch. */

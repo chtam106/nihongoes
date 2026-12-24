@@ -39,6 +39,7 @@ export default async function Page({ params }: PageProps) {
               </Typography>
             ))}
           </Stack>
+          <Typography variant="body1">{t('voicevox.google')}</Typography>
           <Typography variant="body1">{t('voicevox.fallback')}</Typography>
         </Stack>
       </Stack>

@@ -9,6 +9,7 @@ import { PageContainer } from '@/components/page-container';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { TracingCanvas } from '@/components/tracing-canvas';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { KANJI_VOICE } from '@/constants/voicevox.ts';
 import type { ViText, KanjiLesson } from '@/constants/kanji/index.ts';
 
 type KanjiWritingProps = {
@@ -62,7 +63,7 @@ function KanjiWriting({ trackSlug, trackName, lesson }: KanjiWritingProps) {
               })}
             </Box>
 
-            <SpeakableSurface text={speechText} sx={{ p: 1.5 }}>
+            <SpeakableSurface text={speechText} voice={KANJI_VOICE} sx={{ p: 1.5 }}>
               <Stack spacing={0.25} sx={{ alignItems: 'center', textAlign: 'center' }}>
                 <Typography variant="h5" component="span" lang="ja" sx={{ fontWeight: 600 }}>
                   {current.char}

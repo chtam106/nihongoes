@@ -7,7 +7,7 @@ import {
   type PointerEvent as ReactPointerEvent,
   type RefObject
 } from 'react';
-import { READING_VOICE } from '@/constants/voicevox.ts';
+import { READING_VOICE, type SpeechVoice } from '@/constants/voicevox.ts';
 import { spokenJapanese } from '@/utils/japanese-display.ts';
 import { stopKanaAudio } from '@/utils/kana-audio.ts';
 import { readUserPreferences, useUserPreferences } from '@/utils/user-preferences.ts';
@@ -123,11 +123,11 @@ export function resumeSpeech(): boolean {
 }
 
 /**
- * Speaks `text`: the VOICEVOX clip in `voice` (a dialogue speaker's voice; else the reading
+ * Speaks `text`: the clip in `voice` (a dialogue speaker's voice, WORD_VOICE; else the reading
  * voice) when clips are served, else the browser's Japanese voice. A clip missing in another voice
  * falls back to the reading voice's clip first.
  */
-export function speakJapanese(text: string, voice?: number, options: SpeakOptions = {}): void {
+export function speakJapanese(text: string, voice?: SpeechVoice, options: SpeakOptions = {}): void {
   if (typeof window === 'undefined' || !readUserPreferences().allowTts) {
     return;
   }
@@ -291,7 +291,7 @@ function getPreloadObserver(): IntersectionObserver | null {
  */
 export function usePreloadJapaneseAudio<T extends HTMLElement = HTMLElement>(
   text: string,
-  voice?: number
+  voice?: SpeechVoice
 ): RefObject<T | null> {
   const ref = useRef<T | null>(null);
   const canSpeak = useSpeechEnabled();

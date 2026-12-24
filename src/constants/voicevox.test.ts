@@ -1,6 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import { getCourse } from '@/constants/courses/index.ts';
-import { conversationVoices, miniDialogueVoices, READING_VOICE } from '@/constants/voicevox.ts';
+import {
+  cardVoice,
+  conversationVoices,
+  miniDialogueVoices,
+  READING_VOICE,
+  voicevoxAudioPath,
+  WORD_VOICE
+} from '@/constants/voicevox.ts';
 import type { CourseLevel, DialogueSpeaker } from '@/types/course.ts';
 
 const LEVELS: CourseLevel[] = ['n5', 'n4'];
@@ -60,5 +67,18 @@ describe('conversationVoices', () => {
     );
 
     expect([voices.get('b'), voices.get('a'), voices.get('c')]).toEqual([14, READING_VOICE, 11]);
+  });
+});
+
+describe('cardVoice', () => {
+  it('reads words, phrases and N5 grammar in the Google voice, the rest in the reading voice', () => {
+    expect(cardVoice({ id: 'n5:1:私', type: 'vocab' })).toBe(WORD_VOICE);
+    expect(cardVoice({ id: 'n5:1:どうぞ', type: 'phrase' })).toBe(WORD_VOICE);
+    expect(cardVoice({ id: 'g', type: 'grammar', grammar: { level: 'n5' } })).toBe(WORD_VOICE);
+    expect(cardVoice({ id: 'g', type: 'grammar', grammar: { level: 'n4' } })).toBe(READING_VOICE);
+    expect(cardVoice({ id: 'kanji:一', type: 'kanji' })).toBe(READING_VOICE);
+    expect(cardVoice({ id: 'kanji-word:一つ:ひとつ', type: 'vocab' })).toBe(READING_VOICE);
+    expect(cardVoice({ id: 'kana:h:あ', type: 'kana' })).toBe(READING_VOICE);
+    expect(voicevoxAudioPath('ねこ', WORD_VOICE)).toMatch(/^ja-JP-Neural2-D\/\w+\.m4a$/);
   });
 });

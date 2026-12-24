@@ -1,9 +1,11 @@
 import type {
   ConversationLine,
   ConversationSpeaker,
+  CourseLevel,
   Gender,
   GrammarExample
 } from '@/types/course.ts';
+import type { FlashcardCardType } from '@/constants/flashcards/collections.ts';
 import { spokenJapanese } from '@/utils/japanese-display.ts';
 
 /**
@@ -15,8 +17,45 @@ export const VOICEVOX_AUDIO_BASE_URL = (process.env.NEXT_PUBLIC_VOICEVOX_AUDIO_U
   ''
 );
 
-/** The one voice of vocab, phrases, plain examples and kanji: 剣崎雌雄 (per the user's choice). */
+/**
+ * The VOICEVOX voice of plain examples and everything else that is not a dialogue line:
+ * 剣崎雌雄 (per the user's choice).
+ */
 export const READING_VOICE = 21;
+
+/**
+ * The Google Cloud Text-to-Speech voice of course vocab, useful phrases and the grammar
+ * flashcards of GOOGLE_GRAMMAR_LEVELS (per the user's choice), made by `pnpm google:audio`. A word with no Google clip yet falls back to READING_VOICE.
+ */
+export const WORD_VOICE = 'ja-JP-Neural2-D';
+
+/** Who reads a clip: a VOICEVOX speaker id, or the Google voice of words. */
+export type SpeechVoice = number | typeof WORD_VOICE;
+
+/** The voice of kanji and their example words: VOICEVOX until their Google clips are made. */
+export const KANJI_VOICE: SpeechVoice = READING_VOICE;
+
+/** The levels whose grammar flashcards are read in WORD_VOICE; N4 stays with VOICEVOX for now. */
+export const GOOGLE_GRAMMAR_LEVELS: readonly CourseLevel[] = ['n5'];
+
+type SpokenCard = {
+  id: string;
+  type: FlashcardCardType;
+  grammar?: { level: CourseLevel };
+};
+
+/** The voice of a flashcard or word card. */
+export function cardVoice({ id, type, grammar }: SpokenCard): SpeechVoice {
+  if (type === 'kanji' || id.startsWith('kanji-word:')) {
+    return KANJI_VOICE;
+  }
+
+  if (type === 'grammar') {
+    return grammar && GOOGLE_GRAMMAR_LEVELS.includes(grammar.level) ? WORD_VOICE : READING_VOICE;
+  }
+
+  return type === 'vocab' || type === 'phrase' ? WORD_VOICE : READING_VOICE;
+}
 
 /**
  * The voices of dialogue speakers, the same for every learner: the first woman to speak gets the
@@ -121,6 +160,8 @@ function cyrb53(text: string): number {
  * Path of a clip inside the audio bucket, from the text the site passes to `speakJapanese`
  * (normalized the same way it is spoken), so the generator and the player agree on it.
  */
-export function voicevoxAudioPath(text: string, speaker = READING_VOICE): string {
-  return `v${speaker}/${cyrb53(spokenJapanese(text)).toString(36)}.m4a`;
+export function voicevoxAudioPath(text: string, voice: SpeechVoice = READING_VOICE): string {
+  const folder = typeof voice === 'number' ? `v${voice}` : voice;
+
+  return `${folder}/${cyrb53(spokenJapanese(text)).toString(36)}.m4a`;
 }
