@@ -3,7 +3,7 @@
 import type { ReactNode } from 'react';
 import type { RubySegment } from '@/types/course.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
-import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
+import { formatJapaneseDisplay, shownJapanese } from '@/utils/japanese-display.ts';
 import { renderJapaneseText } from '@/utils/japanese-text.tsx';
 
 type FuriganaTextProps = {
@@ -20,5 +20,5 @@ export function FuriganaText({ text, ruby }: FuriganaTextProps): ReactNode {
   }
 
   // Learner spaces go here too, as in renderJapaneseText.
-  return formatJapaneseDisplay(text);
+  return shownJapanese(formatJapaneseDisplay(text));
 }
