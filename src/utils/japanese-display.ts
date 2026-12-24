@@ -39,7 +39,12 @@ export function formatJapaneseDisplay(text: string): string {
 /** A note in square brackets: the na-adjective `[な]`, an optional part (`カレー[ライス]`), a usage hint (`[人が～]`). */
 const BRACKET_NOTE = / ?\[[^\]]*\]/g;
 
+/** The text without its square-bracket notes (`きれい [な]` -> `きれい`): they are shown, never spoken. */
+export function withoutBracketNotes(text: string): string {
+  return text.replace(BRACKET_NOTE, '').trim();
+}
+
 /** Japanese text for TTS. Square-bracket notes stay on screen but are not spoken. */
 export function spokenJapanese(text: string): string {
-  return formatJapaneseDisplay(text).replace(BRACKET_NOTE, '').trim();
+  return withoutBracketNotes(formatJapaneseDisplay(text));
 }

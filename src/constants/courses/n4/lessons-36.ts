@@ -369,13 +369,15 @@ export const n4Lesson36: Lesson = {
             ja: 'ショパンの {曲|きょく}が {弾|ひ}ける ようになりましたか。',
             meaning: { vi: 'Anh/chị đã đánh được bản nhạc của Chopin chưa?' },
 
-            dialogueGroup: 'qa-36-2-1'
+            dialogueGroup: 'qa-36-2-1',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: '……いいえ、まだ {弾|ひ}けません。',
             meaning: { vi: '...Chưa, tôi vẫn chưa đánh được.' },
 
-            dialogueGroup: 'qa-36-2-1'
+            dialogueGroup: 'qa-36-2-1',
+            speaker: { name: 'クララ', gender: 'female' }
           }
         ]
       }

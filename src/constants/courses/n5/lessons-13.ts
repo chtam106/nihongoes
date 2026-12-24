@@ -386,25 +386,29 @@ export const n5Lesson13: Lesson = {
             ja: '{今|いま} {何|なに}が いちばん {欲|ほ}しいですか。',
             meaning: { vi: 'Bây giờ anh/chị muốn cái gì nhất?' },
 
-            dialogueGroup: 'qa-13-1-1'
+            dialogueGroup: 'qa-13-1-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: '{新|あたら}しい パソコンが {欲|ほ}しいです。',
             meaning: { vi: 'Tôi muốn có máy tính mới.' },
 
-            dialogueGroup: 'qa-13-1-1'
+            dialogueGroup: 'qa-13-1-1',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: '{子|こ}どもが {欲|ほ}しいですか。',
             meaning: { vi: 'Anh/chị muốn có con không?' },
 
-            dialogueGroup: 'qa-13-1-2'
+            dialogueGroup: 'qa-13-1-2',
+            speaker: { name: 'マリア', gender: 'female' }
           },
           {
             ja: 'いいえ、{欲|ほ}しくないです。',
             meaning: { vi: 'Không, tôi không muốn.' },
 
-            dialogueGroup: 'qa-13-1-2'
+            dialogueGroup: 'qa-13-1-2',
+            speaker: { name: '鈴木', gender: 'male' }
           }
         ]
       }
@@ -464,13 +468,15 @@ export const n5Lesson13: Lesson = {
             ja: '{神|こう}{戸|べ}で {何|なに}を {買|か}いたいですか。',
             meaning: { vi: 'Anh/chị muốn mua gì ở Kobe?' },
 
-            dialogueGroup: 'qa-13-2-1'
+            dialogueGroup: 'qa-13-2-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: '{靴|くつ}を {買|か}いたいです。',
             meaning: { vi: 'Tôi muốn mua giày.' },
 
-            dialogueGroup: 'qa-13-2-1'
+            dialogueGroup: 'qa-13-2-1',
+            speaker: { name: 'リン', gender: 'female' }
           }
         ]
       }
@@ -599,13 +605,15 @@ export const n5Lesson13: Lesson = {
             ja: '{冬|ふゆ}{休|やす}みは どこか {行|い}きましたか。',
             meaning: { vi: 'Nghỉ đông anh/chị có đi đâu không?' },
 
-            dialogueGroup: 'qa-13-4-1'
+            dialogueGroup: 'qa-13-4-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'はい。{北|ほっ}{海|かい}{道|どう}へ スキーに {行|い}きました。',
             meaning: { vi: 'Có. Tôi đã đi Hokkaido trượt tuyết.' },
 
-            dialogueGroup: 'qa-13-4-1'
+            dialogueGroup: 'qa-13-4-1',
+            speaker: { name: 'アレックス', gender: 'male' }
           }
         ]
       }
@@ -654,13 +662,15 @@ export const n5Lesson13: Lesson = {
             ja: 'ご{注|ちゅう}{文|もん}は？',
             meaning: { vi: 'Anh/Chị dùng món gì ạ?' },
 
-            dialogueGroup: 'qa-13-5-1'
+            dialogueGroup: 'qa-13-5-1',
+            speaker: { name: '店員', gender: 'female' }
           },
           {
             ja: '{牛|ぎゅう}どんを お{願|ねが}いします。',
             meaning: { vi: 'Cho tôi bát cơm phủ thịt bò.' },
 
-            dialogueGroup: 'qa-13-5-1'
+            dialogueGroup: 'qa-13-5-1',
+            speaker: { name: '山田', gender: 'male' }
           }
         ]
       }

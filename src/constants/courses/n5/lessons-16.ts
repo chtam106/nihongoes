@@ -712,25 +712,29 @@ export const n5Lesson16: Lesson = {
             ja: '{大|だい}{学|がく}{前|まえ}まで どうやって {行|い}きますか。',
             meaning: { vi: 'Đi đến Daigakumae bằng cách nào?' },
 
-            dialogueGroup: 'qa-16-6-1'
+            dialogueGroup: 'qa-16-6-1',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: '{電|でん}{車|しゃ}に {乗|の}って、バスに {乗|の}り{換|か}えます。',
             meaning: { vi: 'Đi tàu điện rồi đổi sang xe buýt.' },
 
-            dialogueGroup: 'qa-16-6-1'
+            dialogueGroup: 'qa-16-6-1',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: 'お{金|かね}を どうやって {下|お}ろしますか。',
             meaning: { vi: 'Rút tiền bằng cách nào?' },
 
-            dialogueGroup: 'qa-16-6-2'
+            dialogueGroup: 'qa-16-6-2',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'ATMで {下|お}ろします。',
             meaning: { vi: 'Tôi rút ở máy ATM.' },
 
-            dialogueGroup: 'qa-16-6-2'
+            dialogueGroup: 'qa-16-6-2',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ]
       }
@@ -790,23 +794,27 @@ export const n5Lesson16: Lesson = {
             ja: 'どの バスに {乗|の}りますか。',
             meaning: { vi: 'Anh/Chị lên xe buýt nào?' },
 
-            dialogueGroup: 'qa-16-7-1'
+            dialogueGroup: 'qa-16-7-1',
+            speaker: { name: 'マイ', gender: 'female' }
           },
           {
             ja: '8{番|ばん}の バスに {乗|の}ります。',
             meaning: { vi: 'Tôi lên xe buýt số 8.' },
 
-            dialogueGroup: 'qa-16-7-1'
+            dialogueGroup: 'qa-16-7-1',
+            speaker: { name: 'アレックス', gender: 'male' }
           },
           {
             ja: 'どれが あなたの かばんですか。',
             meaning: { vi: 'Cái nào là túi của anh/chị?' },
-            dialogueGroup: 'qa-16-7-2'
+            dialogueGroup: 'qa-16-7-2',
+            speaker: { name: '駅員', gender: 'male' }
           },
           {
             ja: 'これです。',
             meaning: { vi: 'Cái này.' },
-            dialogueGroup: 'qa-16-7-2'
+            dialogueGroup: 'qa-16-7-2',
+            speaker: { name: 'クララ', gender: 'female' }
           }
         ]
       }

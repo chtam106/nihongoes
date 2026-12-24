@@ -438,13 +438,15 @@ export const n5Lesson9: Lesson = {
             ja: 'お{酒|さけ}が {好|す}きですか。',
             meaning: { vi: 'Anh/Chị có thích rượu không?' },
 
-            dialogueGroup: 'qa-9-1-1'
+            dialogueGroup: 'qa-9-1-1',
+            speaker: { name: '鈴木', gender: 'male' }
           },
           {
             ja: 'いいえ、{好|す}きじゃ ありません。',
             meaning: { vi: 'Không, tôi không thích.' },
 
-            dialogueGroup: 'qa-9-1-1'
+            dialogueGroup: 'qa-9-1-1',
+            speaker: { name: 'キム', gender: 'female' }
           }
         ]
       }
@@ -497,13 +499,15 @@ export const n5Lesson9: Lesson = {
             ja: 'どんな スポーツが {好|す}きですか。',
             meaning: { vi: 'Anh/Chị thích môn thể thao nào?' },
 
-            dialogueGroup: 'qa-9-2-1'
+            dialogueGroup: 'qa-9-2-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'サッカーが {好|す}きです。',
             meaning: { vi: 'Tôi thích bóng đá.' },
 
-            dialogueGroup: 'qa-9-2-1'
+            dialogueGroup: 'qa-9-2-1',
+            speaker: { name: 'トム', gender: 'male' }
           }
         ]
       }
@@ -638,13 +642,15 @@ export const n5Lesson9: Lesson = {
             ja: '{毎|まい}{朝|あさ} {新|しん}{聞|ぶん}を {読|よ}みますか。',
             meaning: { vi: 'Anh/Chị có đọc báo hàng sáng không?' },
 
-            dialogueGroup: 'qa-9-4-1'
+            dialogueGroup: 'qa-9-4-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'いいえ、{読|よ}みません。{時|じ}{間|かん}が ありませんから。',
             meaning: { vi: 'Không, tôi không đọc. Vì tôi không có thời gian.' },
 
-            dialogueGroup: 'qa-9-4-1'
+            dialogueGroup: 'qa-9-4-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           }
         ]
       }
@@ -698,30 +704,35 @@ export const n5Lesson9: Lesson = {
             ja: 'どうして {朝|あさ} {新|しん}{聞|ぶん}を {読|よ}みませんか。',
             meaning: { vi: 'Tại sao anh/chị không đọc báo buổi sáng?' },
 
-            dialogueGroup: 'qa-9-5-1'
+            dialogueGroup: 'qa-9-5-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: '{時|じ}{間|かん}が ありませんから。',
             meaning: { vi: 'Vì tôi không có thời gian.' },
 
-            dialogueGroup: 'qa-9-5-1'
+            dialogueGroup: 'qa-9-5-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: '{今日|きょう}は {早|はや}く {帰|かえ}ります。',
             meaning: { vi: 'Hôm nay tôi về sớm.' },
 
-            dialogueGroup: 'qa-9-5-2'
+            dialogueGroup: 'qa-9-5-2',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: 'どうしてですか。',
             meaning: { vi: 'Tại sao vậy?' },
-            dialogueGroup: 'qa-9-5-2'
+            dialogueGroup: 'qa-9-5-2',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: '{子|こ}どもの {誕|たん}{生|じょう}{日|び}ですから。',
             meaning: { vi: 'Vì hôm nay là sinh nhật con tôi.' },
 
-            dialogueGroup: 'qa-9-5-2'
+            dialogueGroup: 'qa-9-5-2',
+            speaker: { name: '山田', gender: 'male' }
           }
         ]
       }

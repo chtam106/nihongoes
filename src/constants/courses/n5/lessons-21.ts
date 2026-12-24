@@ -388,25 +388,29 @@ export const n5Lesson21: Lesson = {
             ja: 'この {町|まち}に ついて どう {思|おも}いますか。',
             meaning: { vi: 'Bạn nghĩ thế nào về thị trấn này?' },
 
-            dialogueGroup: 'qa-21-1-1'
+            dialogueGroup: 'qa-21-1-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: '……にぎやかで、{楽|たの}しいと {思|おも}います。',
             meaning: { vi: '...Tôi thấy ở đây nhộn nhịp và vui.' },
 
-            dialogueGroup: 'qa-21-1-1'
+            dialogueGroup: 'qa-21-1-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'この {映|えい}{画|が}、おもしろいですね。',
             meaning: { vi: 'Bộ phim này hay nhỉ.' },
 
-            dialogueGroup: 'qa-21-1-2'
+            dialogueGroup: 'qa-21-1-2',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: '……わたしも そう {思|おも}います。',
             meaning: { vi: '...Tôi cũng nghĩ vậy.' },
 
-            dialogueGroup: 'qa-21-1-2'
+            dialogueGroup: 'qa-21-1-2',
+            speaker: { name: 'リン', gender: 'female' }
           }
         ]
       }
@@ -525,25 +529,29 @@ export const n5Lesson21: Lesson = {
             ja: 'パーティーに {行|い}くでしょう？',
             meaning: { vi: 'Bạn sẽ đi dự tiệc đúng không?' },
 
-            dialogueGroup: 'qa-21-3-1'
+            dialogueGroup: 'qa-21-3-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'ええ、{行|い}きますよ。',
             meaning: { vi: 'Ừ, tôi đi chứ.' },
 
-            dialogueGroup: 'qa-21-3-1'
+            dialogueGroup: 'qa-21-3-1',
+            speaker: { name: 'アレックス', gender: 'male' }
           },
           {
             ja: 'きのうは {暑|あつ}かったでしょう？',
             meaning: { vi: 'Hôm qua trời nóng đúng không?' },
 
-            dialogueGroup: 'qa-21-3-2'
+            dialogueGroup: 'qa-21-3-2',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: '……いいえ、そんなに {暑|あつ}くなかったです。',
             meaning: { vi: '...Không, cũng không nóng lắm.' },
 
-            dialogueGroup: 'qa-21-3-2'
+            dialogueGroup: 'qa-21-3-2',
+            speaker: { name: 'マリア', gender: 'female' }
           }
         ]
       }
@@ -695,12 +703,14 @@ export const n5Lesson21: Lesson = {
             ja: 'お{茶|ちゃ}でも {飲|の}みませんか。',
             meaning: { vi: 'Mình uống trà hay gì đó nhé?' },
 
-            dialogueGroup: 'qa-21-6-1'
+            dialogueGroup: 'qa-21-6-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'ええ、いいですね。',
             meaning: { vi: 'Vâng, hay đấy.' },
-            dialogueGroup: 'qa-21-6-1'
+            dialogueGroup: 'qa-21-6-1',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ]
       }

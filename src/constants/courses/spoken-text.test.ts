@@ -1,28 +1,23 @@
 import { describe, expect, it } from 'vitest';
 import { getCourse } from '@/constants/courses/index.ts';
 import { getSentenceWriting } from '@/constants/courses/sentence-writing.ts';
-import type { CourseLevel, Lesson, TtsText, VocabItem } from '@/types/course.ts';
+import type { CourseLevel, Lesson, VocabItem } from '@/types/course.ts';
 import { rubyPlain, type RubyText } from '@/utils/ruby-text.ts';
-import { isTtsText, ttsOfSentence, ttsOfWord } from '@/utils/tts-text.ts';
+import { sentenceReading, wordReading } from '@/utils/spoken-reading.ts';
 
 /**
- * Lessons moved to the writing rules of `.claude/rules/japanese-punctuation.md` and given a `tts`
- * on everything read aloud. Add a lesson here once it is converted.
+ * Lessons moved to the writing rules of `.claude/rules/japanese-punctuation.md`. Add a lesson here
+ * once it is converted.
  */
 const CONVERTED: Partial<Record<CourseLevel, readonly number[]>> = { n5: [4] };
 
-type Spoken = { text: RubyText; tts?: TtsText; expected: string };
+/** Kana and full-width Japanese punctuation: what the furigana of a spoken text must spell. */
+const SPOKEN_KANA = /^[ぁ-ゖァ-ヺー、。？！・「」…]+$/u;
 
-const word = (item: VocabItem): Spoken => ({
-  text: item.word,
-  tts: item.tts,
-  expected: ttsOfWord(item)
-});
-const line = ({ ja, tts }: { ja: RubyText; tts?: TtsText }): Spoken => ({
-  text: ja,
-  tts,
-  expected: ttsOfSentence(ja)
-});
+type Spoken = { text: RubyText; reading: string };
+
+const word = (item: VocabItem): Spoken => ({ text: item.word, reading: wordReading(item) });
+const line = ({ ja }: { ja: RubyText }): Spoken => ({ text: ja, reading: sentenceReading(ja) });
 
 /** Every text of a lesson the site reads aloud. */
 function spokenOf(lesson: Lesson): Spoken[] {
@@ -46,16 +41,14 @@ function spokenOf(lesson: Lesson): Spoken[] {
       }
 
       if (block.kind === 'list') {
-        return block.rows.flatMap(({ ja, tts, number }) =>
-          ja && !number ? [line({ ja, tts })] : []
-        );
+        return block.rows.flatMap(({ ja, number }) => (ja && !number ? [line({ ja })] : []));
       }
 
       if (block.kind === 'table') {
         return block.rows.flatMap((row) =>
           [row.country, row.person, ...row.languages].map((cell) => ({
-            ...line(cell),
-            expected: cell.speech ?? ttsOfSentence(cell.ja)
+            text: cell.ja,
+            reading: cell.speech ?? sentenceReading(cell.ja)
           }))
         );
       }
@@ -90,17 +83,7 @@ const lessons = LEVELS.flatMap((level) =>
 );
 const converted = lessons.filter(({ level, number }) => CONVERTED[level]?.includes(number));
 
-describe('tts', () => {
-  it('matches the furigana wherever it is written', () => {
-    const wrong = lessons.flatMap(({ level, number, lesson }) =>
-      spokenOf(lesson)
-        .filter(({ tts, expected }) => tts !== undefined && tts !== expected)
-        .map(({ text, tts, expected }) => `${level}:${number} ${text}: ${tts} -> ${expected}`)
-    );
-
-    expect(wrong).toEqual([]);
-  });
-
+describe('spoken text', () => {
   it('has the converted lessons to check', () => {
     expect(converted).toHaveLength(Object.values(CONVERTED).flat().length);
   });
@@ -109,8 +92,8 @@ describe('tts', () => {
     const spoken = spokenOf(lesson);
     const texts = [...spoken.map(({ text }) => text), ...silentOf(level, lesson)];
 
-    it('has a kana tts on everything read aloud', () => {
-      expect(spoken.filter(({ tts }) => !tts || !isTtsText(tts))).toEqual([]);
+    it('spells everything read aloud in kana from its furigana', () => {
+      expect(spoken.filter(({ reading }) => !SPOKEN_KANA.test(reading))).toEqual([]);
     });
 
     it('has no space between words', () => {

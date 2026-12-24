@@ -374,25 +374,29 @@ export const n4Lesson27: Lesson = {
             ja: '{新|しん}{聞|ぶん}が {読|よ}めますか。',
             meaning: { vi: 'Anh/chị đọc được báo không?' },
 
-            dialogueGroup: 'qa-27-1-1'
+            dialogueGroup: 'qa-27-1-1',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: 'いいえ、{読|よ}めません。',
             meaning: { vi: 'Không, tôi không đọc được.' },
 
-            dialogueGroup: 'qa-27-1-1'
+            dialogueGroup: 'qa-27-1-1',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: '{一|ひと}{人|り}で {病|びょう}{院|いん}へ {行|い}けますか。',
             meaning: { vi: 'Bạn đi bệnh viện một mình được không?' },
 
-            dialogueGroup: 'qa-27-1-2'
+            dialogueGroup: 'qa-27-1-2',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'はい、{行|い}けます。',
             meaning: { vi: 'Được, tôi đi được.' },
 
-            dialogueGroup: 'qa-27-1-2'
+            dialogueGroup: 'qa-27-1-2',
+            speaker: { name: 'タワポン', gender: 'male' }
           }
         ]
       }
@@ -455,12 +459,14 @@ export const n4Lesson27: Lesson = {
           {
             ja: 'ここから {海|うみ}が {見|み}えますか。',
             meaning: { vi: 'Từ đây có nhìn thấy biển không?' },
-            dialogueGroup: 'qa-27-2-1'
+            dialogueGroup: 'qa-27-2-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: 'いいえ、{見|み}えません。でも、{波|なみ}の {音|おと}は {聞|き}こえますよ。',
             meaning: { vi: 'Không, không nhìn thấy. Nhưng tiếng sóng thì nghe được đấy.' },
-            dialogueGroup: 'qa-27-2-1'
+            dialogueGroup: 'qa-27-2-1',
+            speaker: { name: 'マイ', gender: 'female' }
           }
         ]
       }
@@ -514,13 +520,15 @@ export const n4Lesson27: Lesson = {
           {
             ja: 'クリーニングは いつ できますか。',
             meaning: { vi: 'Đồ giặt khi nào thì xong ạ?' },
-            dialogueGroup: 'qa-27-3-1'
+            dialogueGroup: 'qa-27-3-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: '{土|ど}{曜|よう}{日|び}に できます。',
             meaning: { vi: 'Thứ bảy là xong.' },
 
-            dialogueGroup: 'qa-27-3-1'
+            dialogueGroup: 'qa-27-3-1',
+            speaker: { name: '店員', gender: 'female' }
           }
         ]
       }
@@ -580,12 +588,14 @@ export const n4Lesson27: Lesson = {
           {
             ja: '{学|がく}{生|せい}は {何|なん}{人|にん} {来|き}ましたか。',
             meaning: { vi: 'Có mấy sinh viên đến?' },
-            dialogueGroup: 'qa-27-4-1'
+            dialogueGroup: 'qa-27-4-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: '3{人|にん}しか {来|き}ませんでした。',
             meaning: { vi: 'Chỉ có 3 người đến. (ít hơn mình nghĩ)' },
-            dialogueGroup: 'qa-27-4-1'
+            dialogueGroup: 'qa-27-4-1',
+            speaker: { name: '小川', gender: 'male' }
           }
         ]
       }

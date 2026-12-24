@@ -483,24 +483,28 @@ export const n5Lesson10: Lesson = {
             ja: '{地|ち}{下|か}に {何|なに}が ありますか。',
             meaning: { vi: 'Ở tầng hầm có cái gì?' },
 
-            dialogueGroup: 'qa-10-2-1'
+            dialogueGroup: 'qa-10-2-1',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'レストランが あります。',
             meaning: { vi: 'Có nhà hàng.' },
-            dialogueGroup: 'qa-10-2-1'
+            dialogueGroup: 'qa-10-2-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: '{受|うけ}{付|つけ}に だれが いますか。',
             meaning: { vi: 'Ở quầy tiếp tân có ai?' },
 
-            dialogueGroup: 'qa-10-2-2'
+            dialogueGroup: 'qa-10-2-2',
+            speaker: { name: '鈴木', gender: 'male' }
           },
           {
             ja: '{木|き}{村|むら}さんが います。',
             meaning: { vi: 'Có chị Kimura.' },
 
-            dialogueGroup: 'qa-10-2-2'
+            dialogueGroup: 'qa-10-2-2',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ]
       }
@@ -568,13 +572,15 @@ export const n5Lesson10: Lesson = {
             ja: '{東|とう}{京|きょう}ディズニーランドは どこに ありますか。',
             meaning: { vi: 'Tokyo Disneyland ở đâu?' },
 
-            dialogueGroup: 'qa-10-3-1'
+            dialogueGroup: 'qa-10-3-1',
+            speaker: { name: 'アレックス', gender: 'male' }
           },
           {
             ja: '{千|ち}{葉|ば}{県|けん}です。',
             meaning: { vi: 'Ở tỉnh Chiba.' },
 
-            dialogueGroup: 'qa-10-3-1'
+            dialogueGroup: 'qa-10-3-1',
+            speaker: { name: 'マイ', gender: 'female' }
           }
         ]
       }
@@ -721,13 +727,15 @@ export const n5Lesson10: Lesson = {
           {
             ja: 'アジアストアは どこですか。',
             meaning: { vi: 'Siêu thị Asia ở đâu?' },
-            dialogueGroup: 'qa-10-6-1'
+            dialogueGroup: 'qa-10-6-1',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: 'アジアストアですか。あの ビルの {中|なか}です。',
             meaning: { vi: 'Siêu thị Asia ấy à? Ở trong tòa nhà kia.' },
 
-            dialogueGroup: 'qa-10-6-1'
+            dialogueGroup: 'qa-10-6-1',
+            speaker: { name: '通行人', gender: 'male' }
           }
         ]
       }

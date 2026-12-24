@@ -373,24 +373,28 @@ export const n5Lesson18: Lesson = {
             ja: '{泳|およ}ぐ ことが できますか。',
             meaning: { vi: 'Anh/Chị có biết bơi không?' },
 
-            dialogueGroup: 'qa-18-2-1'
+            dialogueGroup: 'qa-18-2-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'はい、100メートルぐらい {泳|およ}ぐ ことが できます。',
             meaning: { vi: 'Có, tôi bơi được khoảng 100 mét.' },
-            dialogueGroup: 'qa-18-2-1'
+            dialogueGroup: 'qa-18-2-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: 'カードで {払|はら}う ことが できますか。',
             meaning: { vi: 'Tôi trả bằng thẻ được không?' },
 
-            dialogueGroup: 'qa-18-2-2'
+            dialogueGroup: 'qa-18-2-2',
+            speaker: { name: 'ワット', gender: 'male' }
           },
           {
             ja: 'すみません。{現|げん}{金|きん}で {払|はら}って ください。',
             meaning: { vi: 'Xin lỗi, anh/chị vui lòng trả bằng tiền mặt.' },
 
-            dialogueGroup: 'qa-18-2-2'
+            dialogueGroup: 'qa-18-2-2',
+            speaker: { name: '店員', gender: 'female' }
           }
         ]
       }
@@ -453,13 +457,15 @@ export const n5Lesson18: Lesson = {
             ja: '{趣|しゅ}{味|み}は {何|なん}ですか。',
             meaning: { vi: 'Sở thích của anh/chị là gì?' },
 
-            dialogueGroup: 'qa-18-3-1'
+            dialogueGroup: 'qa-18-3-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: '{古|ふる}い {時|と}{計|けい}を {集|あつ}める ことです。',
             meaning: { vi: 'Là sưu tầm đồng hồ cũ.' },
 
-            dialogueGroup: 'qa-18-3-1'
+            dialogueGroup: 'qa-18-3-1',
+            speaker: { name: '小川', gender: 'male' }
           }
         ]
       }

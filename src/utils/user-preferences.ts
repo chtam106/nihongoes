@@ -1,12 +1,4 @@
 import { storageKey } from '@/constants/site.ts';
-import {
-  DEFAULT_DIALOGUE_VOICE_ORDER,
-  type DialogueVoiceOrder,
-  isReadingVoice,
-  legacyVoiceOrder,
-  type ReadingVoice,
-  sanitizeVoiceOrder
-} from '@/constants/voicevox.ts';
 import { readPersistedValue, usePersistentState } from '@/utils/use-persistent-state.ts';
 
 export type UserPreferences = {
@@ -19,10 +11,6 @@ export type UserPreferences = {
   showTranslation: boolean;
   showTranslationsByDefault: boolean;
   showReviewReminder: boolean;
-  /** VOICEVOX voice for words and plain sentences (dialogue lines keep each speaker's voice). */
-  readingVoice: ReadingVoice;
-  /** Which voice the 1st, 2nd... woman and man of a dialogue get (`DialogueVoiceOrder`). */
-  dialogueVoiceOrder: DialogueVoiceOrder;
 };
 
 export const DEFAULT_USER_PREFERENCES: UserPreferences = {
@@ -33,9 +21,7 @@ export const DEFAULT_USER_PREFERENCES: UserPreferences = {
   allowTts: true,
   showTranslation: true,
   showTranslationsByDefault: false,
-  showReviewReminder: true,
-  readingVoice: 'female2',
-  dialogueVoiceOrder: DEFAULT_DIALOGUE_VOICE_ORDER
+  showReviewReminder: true
 };
 
 const USER_PREFERENCES_KEY = storageKey('USER_PREFERENCES');
@@ -46,10 +32,6 @@ function sanitizeUserPreferences(value: unknown): UserPreferences {
   }
 
   const record = value as Record<string, unknown>;
-  const readingVoice = isReadingVoice(record.readingVoice)
-    ? record.readingVoice
-    : DEFAULT_USER_PREFERENCES.readingVoice;
-  const storedOrder = record.dialogueVoiceOrder as Record<string, unknown> | undefined;
 
   return {
     showScrollToTop:
@@ -81,16 +63,7 @@ function sanitizeUserPreferences(value: unknown): UserPreferences {
     showReviewReminder:
       typeof record.showReviewReminder === 'boolean'
         ? record.showReviewReminder
-        : DEFAULT_USER_PREFERENCES.showReviewReminder,
-    readingVoice,
-    // Settings saved before the order existed: start it from the old reading and other-gender voices.
-    dialogueVoiceOrder:
-      storedOrder && typeof storedOrder === 'object'
-        ? {
-            female: sanitizeVoiceOrder('female', storedOrder.female),
-            male: sanitizeVoiceOrder('male', storedOrder.male)
-          }
-        : legacyVoiceOrder(readingVoice, record.otherVoice)
+        : DEFAULT_USER_PREFERENCES.showReviewReminder
   };
 }
 
@@ -108,11 +81,4 @@ export function useUserPreferences() {
     DEFAULT_USER_PREFERENCES,
     sanitizeUserPreferences
   );
-}
-
-/** The voice order dialogues use, from the settings. */
-export function useDialogueVoiceOrder(): DialogueVoiceOrder {
-  const [preferences] = useUserPreferences();
-
-  return preferences.dialogueVoiceOrder;
 }

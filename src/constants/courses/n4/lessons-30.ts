@@ -387,12 +387,14 @@ export const n4Lesson30: Lesson = {
           {
             ja: 'セロテープは どこですか。',
             meaning: { vi: 'Băng dính ở đâu vậy?' },
-            dialogueGroup: 'qa-30-1-1'
+            dialogueGroup: 'qa-30-1-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'あの {引|ひ}き{出|だ}しに しまって ありますよ。',
             meaning: { vi: 'Được cất trong ngăn kéo kia đấy.' },
-            dialogueGroup: 'qa-30-1-1'
+            dialogueGroup: 'qa-30-1-1',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ]
       }
@@ -462,12 +464,14 @@ export const n4Lesson30: Lesson = {
           {
             ja: '{次|つぎ}の {会|かい}{議|ぎ}までに {何|なに}を して おいたら いいですか。',
             meaning: { vi: 'Trước cuộc họp tới, tôi nên làm sẵn việc gì?' },
-            dialogueGroup: 'qa-30-2-1'
+            dialogueGroup: 'qa-30-2-1',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: 'この {資|し}{料|りょう}を {読|よ}んで おいて ください。',
             meaning: { vi: 'Hãy đọc trước tài liệu này.' },
-            dialogueGroup: 'qa-30-2-1'
+            dialogueGroup: 'qa-30-2-1',
+            speaker: { name: '課長', gender: 'male' }
           }
         ]
       }
@@ -516,12 +520,14 @@ export const n4Lesson30: Lesson = {
           {
             ja: '{道|どう}{具|ぐ}を {片|かた}づけましょうか。',
             meaning: { vi: 'Tôi dọn dụng cụ nhé?' },
-            dialogueGroup: 'qa-30-3-1'
+            dialogueGroup: 'qa-30-3-1',
+            speaker: { name: '鈴木', gender: 'male' }
           },
           {
             ja: 'まだ {使|つか}っていますから、その ままに して おいて ください。',
             meaning: { vi: 'Tôi vẫn còn đang dùng nên cứ để nguyên đấy nhé.' },
-            dialogueGroup: 'qa-30-3-1'
+            dialogueGroup: 'qa-30-3-1',
+            speaker: { name: '渡辺', gender: 'female' }
           }
         ]
       }
@@ -575,12 +581,14 @@ export const n4Lesson30: Lesson = {
           {
             ja: 'どんな スポーツを して いますか。',
             meaning: { vi: 'Bạn chơi môn thể thao nào?' },
-            dialogueGroup: 'qa-30-4-1'
+            dialogueGroup: 'qa-30-4-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'そうですね。テニスとか {水|すい}{泳|えい}とか……。',
             meaning: { vi: 'Để xem nào. Mấy môn như quần vợt, bơi lội...' },
-            dialogueGroup: 'qa-30-4-1'
+            dialogueGroup: 'qa-30-4-1',
+            speaker: { name: 'アレックス', gender: 'male' }
           }
         ]
       }

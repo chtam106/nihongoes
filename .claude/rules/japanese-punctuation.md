@@ -8,7 +8,7 @@ paths:
 
 Áp dụng cho mọi chuỗi `RubyText` trong `src/constants/courses/**` (types ở `src/types/course.ts`). Đề thi thử và luyện nghe KHÔNG theo file này: chúng in giống đề thật (có khoảng trắng, câu hỏi kết thúc bằng `か。`), xem `project-conventions.md`.
 
-**Trạng thái:** đây là chuẩn mới (người dùng chọn 24/12/2026), mới chuyển thử N5 bài 4, các bài khác CHƯA chuyển đổi (danh sách `CONVERTED` trong `src/constants/courses/tts.test.ts`). Bài soạn mới viết theo chuẩn này. Bài cũ chuyển trong một đợt riêng, không sửa lẻ vài câu làm một bài có hai kiểu viết.
+**Trạng thái:** đây là chuẩn mới (người dùng chọn 24/12/2026), mới chuyển thử N5 bài 4, các bài khác CHƯA chuyển đổi (danh sách `CONVERTED` trong `src/constants/courses/spoken-text.test.ts`). Bài soạn mới viết theo chuẩn này. Bài cũ chuyển trong một đợt riêng, không sửa lẻ vài câu làm một bài có hai kiểu viết.
 
 ## Dấu câu
 
@@ -32,6 +32,7 @@ paths:
 - Mọi chữ số đều nằm trong ngoặc (người dùng chọn). Đọc bình thường thì tách số và đơn vị: `{2|に}{月|がつ}`, `{1,200|せんにひゃく}{円|えん}`. Số hoặc đơn vị bị biến âm thì gộp: `{4時|よじ}`, `{1分|いっぷん}`, `{20日|はつか}`.
 - Số điện thoại đọc từng chữ số nên mỗi chữ số một cặp ngoặc, `0` đọc `ゼロ`: `{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}` (người dùng chọn).
 - Số mà web chỉ hiện, không đọc (khối `address`, `number` của khối `list`) để số trần.
+- Không có field `tts`: cách đọc lấy từ furigana (`voicevox-tts-pipeline.md`), nên mọi chữ được đọc thành tiếng, cả chữ Latin (`CD`), đều phải có furigana hoặc `speech`.
 - Chạy `node scripts/audit-ruby.mjs` sau khi sửa.
 
 ## Khi sửa câu đã đăng

@@ -441,13 +441,15 @@ export const n5Lesson12: Lesson = {
             ja: '{京|きょう}{都|と}は {静|しず}かでしたか。',
             meaning: { vi: 'Kyoto có yên tĩnh không?' },
 
-            dialogueGroup: 'qa-12-1-1'
+            dialogueGroup: 'qa-12-1-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'いいえ、{静|しず}かじゃ ありませんでした。',
             meaning: { vi: 'Không, không yên tĩnh.' },
 
-            dialogueGroup: 'qa-12-1-1'
+            dialogueGroup: 'qa-12-1-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           }
         ]
       }
@@ -511,13 +513,15 @@ export const n5Lesson12: Lesson = {
             ja: '{旅|りょ}{行|こう}は {楽|たの}しかったですか。',
             meaning: { vi: 'Chuyến du lịch có vui không?' },
 
-            dialogueGroup: 'qa-12-2-1'
+            dialogueGroup: 'qa-12-2-1',
+            speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: 'はい、とても {楽|たの}しかったです。{天|てん}{気|き}も よかったです。',
             meaning: { vi: 'Vâng, rất vui. Thời tiết cũng đẹp.' },
 
-            dialogueGroup: 'qa-12-2-1'
+            dialogueGroup: 'qa-12-2-1',
+            speaker: { name: 'リン', gender: 'female' }
           }
         ]
       }
@@ -578,13 +582,15 @@ export const n5Lesson12: Lesson = {
             ja: 'ニューヨークは {大|おお}{阪|さか}より {寒|さむ}いですか。',
             meaning: { vi: 'New York có lạnh hơn Osaka không?' },
 
-            dialogueGroup: 'qa-12-3-1'
+            dialogueGroup: 'qa-12-3-1',
+            speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'はい、ずっと {寒|さむ}いです。',
             meaning: { vi: 'Vâng, lạnh hơn nhiều.' },
 
-            dialogueGroup: 'qa-12-3-1'
+            dialogueGroup: 'qa-12-3-1',
+            speaker: { name: 'ミラー', gender: 'male' }
           }
         ]
       }
@@ -641,25 +647,29 @@ export const n5Lesson12: Lesson = {
             ja: 'サッカーと {野|や}{球|きゅう}と どちらが おもしろいですか。',
             meaning: { vi: 'Bóng đá và bóng chày, môn nào thú vị hơn?' },
 
-            dialogueGroup: 'qa-12-4-1'
+            dialogueGroup: 'qa-12-4-1',
+            speaker: { name: 'マイ', gender: 'female' }
           },
           {
             ja: 'サッカーの ほうが おもしろいです。',
             meaning: { vi: 'Bóng đá thú vị hơn.' },
 
-            dialogueGroup: 'qa-12-4-1'
+            dialogueGroup: 'qa-12-4-1',
+            speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: '{海|うみ}と {山|やま}と どちらが {好|す}きですか。',
             meaning: { vi: 'Biển và núi, anh/chị thích nơi nào hơn?' },
 
-            dialogueGroup: 'qa-12-4-2'
+            dialogueGroup: 'qa-12-4-2',
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'どちらも {好|す}きです。',
             meaning: { vi: 'Tôi thích cả hai.' },
 
-            dialogueGroup: 'qa-12-4-2'
+            dialogueGroup: 'qa-12-4-2',
+            speaker: { name: 'ユキ', gender: 'female' }
           }
         ]
       }
@@ -714,25 +724,29 @@ export const n5Lesson12: Lesson = {
             ja: '1{年|ねん}で いつが いちばん {寒|さむ}いですか。',
             meaning: { vi: 'Trong một năm, thời điểm nào lạnh nhất?' },
 
-            dialogueGroup: 'qa-12-5-1'
+            dialogueGroup: 'qa-12-5-1',
+            speaker: { name: 'ワット', gender: 'male' }
           },
           {
             ja: '2{月|がつ}が いちばん {寒|さむ}いです。',
             meaning: { vi: 'Tháng 2 lạnh nhất.' },
 
-            dialogueGroup: 'qa-12-5-1'
+            dialogueGroup: 'qa-12-5-1',
+            speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: '{家|か}{族|ぞく}で だれが いちばん {料|りょう}{理|り}が {上|じょう}{手|ず}ですか。',
             meaning: { vi: 'Trong gia đình anh/chị, ai nấu ăn giỏi nhất?' },
 
-            dialogueGroup: 'qa-12-5-2'
+            dialogueGroup: 'qa-12-5-2',
+            speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: '{母|はは}が いちばん {上|じょう}{手|ず}です。',
             meaning: { vi: 'Mẹ tôi giỏi nhất.' },
 
-            dialogueGroup: 'qa-12-5-2'
+            dialogueGroup: 'qa-12-5-2',
+            speaker: { name: '山田', gender: 'male' }
           }
         ]
       }
@@ -780,13 +794,15 @@ export const n5Lesson12: Lesson = {
           {
             ja: 'カリナさんの かばんは どれですか。',
             meaning: { vi: 'Cặp của chị Karina là cái nào?' },
-            dialogueGroup: 'qa-12-6-1'
+            dialogueGroup: 'qa-12-6-1',
+            speaker: { name: '鈴木', gender: 'male' }
           },
           {
             ja: 'あの {大|おお}きいのです。',
             meaning: { vi: 'Là cái to kia.' },
 
-            dialogueGroup: 'qa-12-6-1'
+            dialogueGroup: 'qa-12-6-1',
+            speaker: { name: '佐藤', gender: 'female' }
           }
         ]
       }
