@@ -6,7 +6,7 @@ export const n5Lesson15: Lesson = {
   number: 15,
   title: { vi: 'Tôi chụp ảnh ở đây được không?' },
   focus: {
-    vi: 'Xin phép với 〜ても いいですか, nói cấm với 〜ては いけません, và miêu tả trạng thái và nghề nghiệp với 〜ています.'
+    vi: 'Xin phép với 〜ても いいですか, cấm làm gì với 〜ては いけません, nói trạng thái, nghề nghiệp với 〜ています, và nói vào đâu, để ở đâu với に.'
   },
   vocab: [
     {
@@ -141,7 +141,7 @@ export const n5Lesson15: Lesson = {
   ],
   phrases: [
     {
-      word: 'ご{家|か}{族|ぞく}は お{元|げん}{気|き}ですか。',
+      word: 'ご{家|か}{族|ぞく}はお{元|げん}{気|き}ですか？',
       partOfSpeech: 'expression',
       meaning: { vi: 'Gia đình anh/chị có khỏe không?' }
     }
@@ -149,7 +149,7 @@ export const n5Lesson15: Lesson = {
   conversation: [
     {
       id: 'conv-lesson15-family',
-      title: { vi: 'Sau buổi xem phim' },
+      title: { vi: 'Ảnh gia đình' },
       speakers: [
         { id: 'miller', name: 'ミラー', gender: 'male' },
         { id: 'yamada', name: '山田', gender: 'male' }
@@ -157,33 +157,45 @@ export const n5Lesson15: Lesson = {
       lines: [
         {
           speakerId: 'miller',
-          ja: '{山|やま}{田|だ}さん、ご{家|か}{族|ぞく}は お{元|げん}{気|き}ですか。',
+          ja: '{山|やま}{田|だ}さん、ご{家|か}{族|ぞく}はお{元|げん}{気|き}ですか？',
           meaning: { vi: 'Anh Yamada, gia đình anh có khỏe không?' }
         },
         {
           speakerId: 'yamada',
-          ja: 'ええ、{元|げん}{気|き}です。ありがとう ございます。ミラーさんは？',
-          meaning: { vi: 'Vâng, khỏe cả. Cảm ơn anh. Còn anh Miller?' }
+          ja: 'ええ、{元|げん}{気|き}です。ありがとうございます。これは{家|か}{族|ぞく}の{写|しゃ}{真|しん}です。',
+          meaning: { vi: 'Vâng, khỏe cả. Cảm ơn anh. Đây là ảnh gia đình tôi.' }
         },
         {
           speakerId: 'miller',
-          ja: '{私|わたし}の {兄|あに}と {妹|いもうと}も {元|げん}{気|き}です。',
-          meaning: { vi: 'Anh trai và em gái tôi cũng khỏe.' }
+          ja: 'すてきな{写|しゃ}{真|しん}ですね。この{方|かた}は{妹|いもうと}さんですか？',
+          meaning: { vi: 'Ảnh đẹp quá. Người này là em gái anh à?' }
         },
         {
           speakerId: 'yamada',
-          ja: 'そうですか。{今日|きょう}の {映|えい}{画|が}は どうでしたか。',
-          meaning: { vi: 'Vậy à. Phim hôm nay thế nào?' }
+          ja: 'はい。{妹|いもうと}は{独|どく}{身|しん}です。{大|だい}{学|がく}で{経|けい}{済|ざい}を{研|けん}{究|きゅう}しています。',
+          meaning: {
+            vi: 'Vâng. Em gái tôi còn độc thân. Em ấy nghiên cứu kinh tế ở trường đại học.'
+          }
         },
         {
           speakerId: 'miller',
-          ja: 'とても {面|おも}{白|しろ}かったです。{皆|みな}さんと {行|い}きましたから、{楽|たの}しかったです。',
-          meaning: { vi: 'Rất hay. Đi cùng mọi người nên vui lắm.' }
+          ja: 'お{兄|にい}さんもいらっしゃいますか？',
+          meaning: { vi: 'Anh có anh trai nữa không?' }
         },
         {
           speakerId: 'yamada',
-          ja: 'ええ。{来|らい}{週|しゅう} また {行|い}きましょう。',
-          meaning: { vi: 'Ừ. Tuần sau đi nữa nhé.' }
+          ja: 'ええ。{兄|あに}は{結|けっ}{婚|こん}しています。{今|いま}、{北|ほっ}{海|かい}{道|どう}に{住|す}んでいます。',
+          meaning: { vi: 'Có. Anh trai tôi đã có gia đình. Bây giờ anh ấy sống ở Hokkaido.' }
+        },
+        {
+          speakerId: 'miller',
+          ja: 'そうですか。{私|わたし}の{兄|あに}はアメリカの{会|かい}{社|しゃ}でソフトを{作|つく}っています。',
+          meaning: { vi: 'Vậy à. Anh trai tôi làm phần mềm ở một công ty bên Mỹ.' }
+        },
+        {
+          speakerId: 'yamada',
+          ja: 'そうですか。アメリカは{遠|とお}いですね。',
+          meaning: { vi: 'Vậy à. Mỹ thì xa nhỉ.' }
         }
       ]
     },
@@ -197,32 +209,34 @@ export const n5Lesson15: Lesson = {
       lines: [
         {
           speakerId: 'lee',
-          ja: 'すみません。この カタログを {見|み}ても いいですか。',
+          ja: 'すみません。このカタログを{見|み}てもいいですか？',
           meaning: { vi: 'Xin lỗi. Tôi xem ca-ta-lô này được không?' }
         },
         {
           speakerId: 'sato',
-          ja: 'はい、どうぞ。',
-          meaning: { vi: 'Vâng, mời chị.' }
+          ja: 'はい、どうぞ。こちらに{座|すわ}ってください。',
+          meaning: { vi: 'Vâng, mời chị. Chị ngồi đây ạ.' }
         },
         {
           speakerId: 'lee',
-          ja: 'この {製|せい}{品|ひん}の {資|し}{料|りょう}も {見|み}ても いいですか。',
+          ja: 'この{製|せい}{品|ひん}の{資|し}{料|りょう}も{見|み}てもいいですか？',
           meaning: { vi: 'Tôi xem tài liệu của sản phẩm này nữa được không?' }
         },
         {
           speakerId: 'sato',
-          ja: 'ええ、いいですよ。{資|し}{料|りょう}は {机|つくえ}の {上|うえ}に あります。',
-          meaning: { vi: 'Vâng, được chứ. Tài liệu ở trên bàn.' }
+          ja: 'ええ、いいですよ。すみませんが、この{紙|かみ}に{名|な}{前|まえ}と{電|でん}{話|わ}{番|ばん}{号|ごう}を{書|か}いてください。',
+          meaning: {
+            vi: 'Vâng, được chứ. Xin lỗi, chị viết tên và số điện thoại vào tờ giấy này giúp tôi.'
+          }
         },
         {
           speakerId: 'lee',
-          ja: 'ありがとう ございます。これは {何|なん}の ソフトですか。',
+          ja: 'ありがとうございます。これは{何|なん}のソフトですか？',
           meaning: { vi: 'Cảm ơn chị. Đây là phần mềm gì?' }
         },
         {
           speakerId: 'sato',
-          ja: '{日|に}{本|ほん}{語|ご}の {勉|べん}{強|きょう}の ソフトです。',
+          ja: '{日|に}{本|ほん}{語|ご}の{勉|べん}{強|きょう}のソフトです。',
           meaning: { vi: 'Là phần mềm học tiếng Nhật.' }
         }
       ]
@@ -237,23 +251,58 @@ export const n5Lesson15: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          ja: 'すみません。ここで たばこを {吸|す}っても いいですか。',
+          ja: 'すみません。ここでたばこを{吸|す}ってもいいですか？',
           meaning: { vi: 'Xin lỗi. Tôi hút thuốc ở đây được không?' }
         },
         {
           speakerId: 'staff',
-          ja: 'すみません、ここは ちょっと……。',
+          ja: 'すみません、ここはちょっと……。',
           meaning: { vi: 'Xin lỗi, ở đây thì không tiện ạ.' }
         },
         {
           speakerId: 'staff',
-          ja: 'あちらで {吸|す}って ください。',
+          ja: 'あちらで{吸|す}ってください。',
           meaning: { vi: 'Mời chị ra đằng kia hút.' }
         },
         {
           speakerId: 'lin',
           ja: 'わかりました。すみません。',
           meaning: { vi: 'Tôi hiểu rồi. Xin lỗi.' }
+        }
+      ]
+    },
+    {
+      id: 'conv-lesson15-test',
+      title: { vi: 'Trước giờ kiểm tra' },
+      speakers: [
+        { id: 'yamada', name: '山田', gender: 'male' },
+        { id: 'tom', name: 'トム', gender: 'male' }
+      ],
+      lines: [
+        {
+          speakerId: 'yamada',
+          ja: '{皆|みな}さん、これから{試|し}{験|けん}です。この{紙|かみ}に{名|な}{前|まえ}を{書|か}いてください。',
+          meaning: { vi: 'Các em, bây giờ là giờ kiểm tra. Các em viết tên vào tờ giấy này.' }
+        },
+        {
+          speakerId: 'tom',
+          ja: '{先|せん}{生|せい}、{電|でん}{子|し}{辞|じ}{書|しょ}を{使|つか}ってもいいですか？',
+          meaning: { vi: 'Thưa thầy, em dùng từ điển điện tử được không ạ?' }
+        },
+        {
+          speakerId: 'yamada',
+          ja: 'いいえ、{辞|じ}{書|しょ}を{使|つか}ってはいけません。',
+          meaning: { vi: 'Không, không được dùng từ điển.' }
+        },
+        {
+          speakerId: 'tom',
+          ja: 'はい、わかりました。ボールペンで{書|か}いてもいいですか？',
+          meaning: { vi: 'Vâng, em hiểu rồi. Em viết bằng bút bi được không ạ?' }
+        },
+        {
+          speakerId: 'yamada',
+          ja: 'ええ、いいですよ。',
+          meaning: { vi: 'Ừ, được.' }
         }
       ]
     }
@@ -263,25 +312,25 @@ export const n5Lesson15: Lesson = {
       pattern: 'V-ても いいですか / V-ても いいです',
       flashcardSentences: [
         {
-          ja: 'ここで {写|しゃ}{真|しん}を {撮|と}っても いいです。',
-          meaning: { vi: 'Ở đây bạn chụp ảnh cũng được.' }
+          ja: 'ここで{写|しゃ}{真|しん}を{撮|と}ってもいいです。',
+          meaning: { vi: 'Bạn chụp ảnh ở đây được.' }
         },
         {
           ja: 'ええ、いいですよ。',
           meaning: { vi: 'Vâng, được chứ. (trả lời câu "Tôi hút thuốc ở đây được không?")' }
         },
         {
-          ja: 'ここで たばこを {吸|す}っても いいですか。',
+          ja: 'ここでたばこを{吸|す}ってもいいですか？',
           meaning: { vi: 'Tôi hút thuốc ở đây được không?' }
         },
         {
-          ja: 'いいえ、{吸|す}っては いけません。',
+          ja: 'いいえ、{吸|す}ってはいけません。',
           meaning: {
-            vi: 'Không, không được hút. (trả lời câu "Tôi hút thuốc ở đây được không?", nêu quy định, nhân viên hay giáo viên nói)'
+            vi: 'Không, không được hút. (trả lời câu "Tôi hút thuốc ở đây được không?", nêu quy định, giáo viên hay người quản lý nói)'
           }
         },
         {
-          ja: 'すみません、{外|そと}で {吸|す}って ください。',
+          ja: 'すみません、{外|そと}で{吸|す}ってください。',
           meaning: {
             vi: 'Xin lỗi, bạn ra ngoài hút nhé. (trả lời câu "Tôi hút thuốc ở đây được không?", từ chối nhẹ nhàng)'
           }
@@ -289,24 +338,24 @@ export const n5Lesson15: Lesson = {
       ],
       clozes: [
         {
-          before: 'この カタログを {見|み}',
+          before: 'このカタログを{見|み}',
           answer: 'ても',
-          after: ' いいですか。',
-          distractors: ['ては', 'て', 'に'],
-          meaning: { vi: 'Tôi xem cái ca-ta-lô này được không?' }
+          after: 'いいですか？',
+          distractors: ['ては', 'でも', 'に'],
+          meaning: { vi: 'Tôi xem ca-ta-lô này được không?' }
         },
         {
-          before: 'ここで {写|しゃ}{真|しん}を ',
+          before: 'ここで{写|しゃ}{真|しん}を',
           answer: '{撮|と}っても',
-          after: ' いいですか。',
+          after: 'いいですか？',
           distractors: ['{撮|と}りても', '{撮|と}っては', '{撮|と}んでも'],
           meaning: { vi: 'Tôi chụp ảnh ở đây được không?' }
         },
         {
-          before: '「この {部|へ}{屋|や}に {入|はい}っても いいですか。」「ええ、',
+          before: '「この{部|へ}{屋|や}に{入|はい}ってもいいですか？」「ええ、',
           answer: 'いいですよ',
           after: '。」',
-          distractors: ['いけません', 'いいですか', '{結|けっ}{構|こう}です'],
+          distractors: ['いけません', 'いいですか', 'だめです'],
           meaning: { vi: 'Tôi vào phòng này được không? - Vâng, được chứ.' }
         }
       ],
@@ -321,7 +370,7 @@ export const n5Lesson15: Lesson = {
         },
         examples: [
           {
-            ja: 'この カタログを {見|み}ても いいですか。',
+            ja: 'このカタログを{見|み}てもいいですか？',
             meaning: { vi: 'Tôi xem ca-ta-lô này được không?' },
 
             dialogueGroup: 'qa-15-1-1',
@@ -334,7 +383,7 @@ export const n5Lesson15: Lesson = {
             speaker: { name: '店員', gender: 'female' }
           },
           {
-            ja: 'ここで {写|しゃ}{真|しん}を {撮|と}っても いいですか。',
+            ja: 'ここで{写|しゃ}{真|しん}を{撮|と}ってもいいですか？',
             meaning: { vi: 'Tôi chụp ảnh ở đây được không?' },
 
             dialogueGroup: 'qa-15-1-2',
@@ -353,27 +402,27 @@ export const n5Lesson15: Lesson = {
       pattern: 'V-ては いけません',
       flashcardSentences: [
         {
-          ja: '{教|きょう}{室|しつ}で {食|た}べては いけません。',
+          ja: '{教|きょう}{室|しつ}で{食|た}べてはいけません。',
           meaning: { vi: 'Không được ăn trong lớp học.' }
         }
       ],
       clozes: [
         {
-          before: 'ここで たばこを {吸|す}っ',
+          before: 'ここでたばこを{吸|す}っ',
           answer: 'ては',
-          after: ' いけません。',
+          after: 'いけません。',
           distractors: ['ても', 'て', 'では'],
           meaning: { vi: 'Không được hút thuốc ở đây.' }
         },
         {
-          before: '{図|と}{書|しょ}{館|かん}で ',
+          before: '{図|と}{書|しょ}{館|かん}で',
           answer: '{食|た}べては',
-          after: ' いけません。',
+          after: 'いけません。',
           distractors: ['{食|た}べても', '{食|た}べりては', '{食|た}べっては'],
           meaning: { vi: 'Không được ăn trong thư viện.' }
         },
         {
-          before: 'この {部|へ}{屋|や}に {入|はい}っては ',
+          before: 'この{部|へ}{屋|や}に{入|はい}っては',
           answer: 'いけません',
           after: '。',
           distractors: ['いいです', 'いいですか', 'いけませんか'],
@@ -387,15 +436,15 @@ export const n5Lesson15: Lesson = {
 
       examples: [
         {
-          ja: 'ここで たばこを {吸|す}っては いけません。',
-          meaning: { vi: 'Ở đây không được hút thuốc.' }
+          ja: 'ここでたばこを{吸|す}ってはいけません。',
+          meaning: { vi: 'Không được hút thuốc ở đây.' }
         },
         {
-          ja: '{図|と}{書|しょ}{館|かん}で {食|た}べては いけません。',
-          meaning: { vi: 'Trong thư viện không được ăn.' }
+          ja: '{図|と}{書|しょ}{館|かん}で{食|た}べてはいけません。',
+          meaning: { vi: 'Không được ăn trong thư viện.' }
         },
         {
-          ja: 'この {部|へ}{屋|や}に {入|はい}っては いけません。',
+          ja: 'この{部|へ}{屋|や}に{入|はい}ってはいけません。',
           meaning: { vi: 'Không được vào phòng này.' }
         }
       ]
@@ -404,53 +453,53 @@ export const n5Lesson15: Lesson = {
       pattern: 'V-ています (state)',
       flashcardSentences: [
         {
-          ja: '{姉|あね}は {結|けっ}{婚|こん}して います。',
+          ja: '{姉|あね}は{結|けっ}{婚|こん}しています。',
           meaning: { vi: 'Chị gái tôi đã lập gia đình.' }
         }
       ],
       clozes: [
         {
-          before: '{私|わたし}は その {人|ひと}を ',
+          before: '{私|わたし}はその{人|ひと}を',
           answer: '{知|し}っています',
           after: '。',
           distractors: ['{知|し}ります', '{知|し}りています', '{知|し}っていません'],
           meaning: { vi: 'Tôi biết người đó.' }
         },
         {
-          before: '「その {人|ひと}を {知|し}っていますか。」「すみません、',
+          before: '「その{人|ひと}を{知|し}っていますか？」「すみません、',
           answer: '{知|し}りません',
           after: '。」',
           distractors: ['{知|し}っていません', '{知|し}りませんでした', '{知|し}っています'],
           meaning: { vi: 'Bạn có biết người đó không? - Xin lỗi, tôi không biết.' }
         },
         {
-          before: '{今|いま} {大|おお}{阪|さか}に ',
+          before: '{今|いま}、{大|おお}{阪|さか}に',
           answer: '{住|す}んでいます',
           after: '。',
           distractors: ['{住|す}みます', '{住|す}みています', '{住|す}んでいません'],
-          meaning: { vi: 'Bây giờ tôi đang sống ở Osaka.' }
+          meaning: { vi: 'Bây giờ tôi sống ở Osaka.' }
         }
       ],
       title: { vi: 'Trạng thái kết quả (〜ています)' },
       explanation: {
-        vi: 'V-ています có thể miêu tả trạng thái kéo dài do hành động trước đó. Ví dụ: {知|し}っています (tôi biết), {住|す}んでいます (tôi sống), {持|も}っています (tôi có), {結|けっ}{婚|こん}しています (tôi đã có gia đình).\n- Hỏi "có biết không" là {知|し}っていますか. Phủ định là {知|し}りません, không phải {知|し}っていません. Các từ khác vẫn theo quy tắc: {住|す}んでいません, {持|も}っていません.\n- {持|も}っています là thể て います của {持|も}ちます (cầm, mang). Dùng khi có đồ vật thuộc về mình: {車|くるま}を {持|も}っています. Nói {車|くるま}が あります (bài 9) cũng được. Nhưng thứ không phải đồ vật như {時|じ}{間|かん}, {約|やく}{束|そく} thì chỉ dùng あります.\n- Nơi sống đi với に, không dùng で: {大|おお}{阪|さか}に {住|す}んでいます. Nơi làm việc thì dùng で: {銀|ぎん}{行|こう}で {働|はたら}いています.'
+        vi: 'V-ています có thể miêu tả trạng thái kéo dài do hành động trước đó. Ví dụ: {知|し}っています (tôi biết), {住|す}んでいます (tôi sống), {持|も}っています (tôi có), {結|けっ}{婚|こん}しています (tôi đã có gia đình).\n- Hỏi "có biết không" là {知|し}っていますか. Phủ định là {知|し}りません, không phải {知|し}っていません. Các từ khác vẫn theo quy tắc: {住|す}んでいません, {持|も}っていません.\n- {持|も}っています là thể て います của {持|も}ちます, có hai nghĩa: đang cầm trên tay (bài 14), và có một đồ vật thuộc về mình. Ví dụ: {車|くるま}を {持|も}っています. Nói {車|くるま}が あります (bài 9) cũng được. Nhưng thứ không phải đồ vật như {時|じ}{間|かん}, {約|やく}{束|そく} thì chỉ dùng あります.\n- Nơi sống đi với に, không dùng で: {大|おお}{阪|さか}に {住|す}んでいます. Nơi làm việc thì dùng で: {銀|ぎん}{行|こう}で {働|はたら}いています.'
       },
 
       examples: [
         {
-          ja: '{私|わたし}は その {人|ひと}を {知|し}っています。',
+          ja: '{私|わたし}はその{人|ひと}を{知|し}っています。',
           meaning: { vi: 'Tôi biết người đó.' }
         },
         { ja: 'すみません、{知|し}りません。', meaning: { vi: 'Xin lỗi, tôi không biết.' } },
         {
-          ja: '{今|いま} {大|おお}{阪|さか}に {住|す}んでいます。',
+          ja: '{今|いま}、{大|おお}{阪|さか}に{住|す}んでいます。',
           meaning: { vi: 'Bây giờ tôi sống ở Osaka.' }
         }
       ],
       answers: {
         examples: [
           {
-            ja: '{電|でん}{子|し}{辞|じ}{書|しょ}を {持|も}っていますか。',
+            ja: '{電|でん}{子|し}{辞|じ}{書|しょ}を{持|も}っていますか？',
             meaning: { vi: 'Anh/chị có từ điển điện tử không?' },
 
             dialogueGroup: 'qa-15-3-1',
@@ -464,7 +513,7 @@ export const n5Lesson15: Lesson = {
             speaker: { name: 'トム', gender: 'male' }
           },
           {
-            ja: '{結|けっ}{婚|こん}していますか。',
+            ja: '{結|けっ}{婚|こん}していますか？',
             meaning: { vi: 'Anh/chị đã có gia đình chưa?' },
             dialogueGroup: 'qa-15-3-2',
             speaker: { name: '佐藤', gender: 'female' }
@@ -482,13 +531,13 @@ export const n5Lesson15: Lesson = {
       pattern: 'V-ています (occupation)',
       flashcardSentences: [
         {
-          ja: '{兄|あに}は {銀|ぎん}{行|こう}で {働|はたら}いて います。',
+          ja: '{兄|あに}は{銀|ぎん}{行|こう}で{働|はたら}いています。',
           meaning: { vi: 'Anh trai tôi làm việc ở ngân hàng.' }
         }
       ],
       clozes: [
         {
-          before: '{兄|あに}は {銀|ぎん}{行|こう}で ',
+          before: '{兄|あに}は{銀|ぎん}{行|こう}で',
           answer: '{働|はたら}いています',
           after: '。',
           distractors: [
@@ -499,35 +548,40 @@ export const n5Lesson15: Lesson = {
           meaning: { vi: 'Anh trai tôi làm việc ở ngân hàng.' }
         },
         {
-          before: '{父|ちち}は {工|こう}{場|じょう}で {服|ふく}を ',
+          before: '{父|ちち}は{工|こう}{場|じょう}で{服|ふく}を',
           answer: '{作|つく}っています',
           after: '。',
           distractors: ['{作|つく}りています', '{作|つく}ってください', '{作|つく}っていません'],
           meaning: { vi: 'Bố tôi làm quần áo ở nhà máy.' }
         },
         {
-          before:
-            '{佐|さ}{藤|とう}さんは {大|だい}{学|がく}で {経|けい}{済|ざい}を {研|けん}{究|きゅう}し',
+          before: 'リンさんは{大|だい}{学|がく}で{経|けい}{済|ざい}を{研|けん}{究|きゅう}し',
           answer: 'ています',
           after: '。',
           distractors: ['てください', 'ていません', 'ましょう'],
-          meaning: { vi: 'Anh Sato nghiên cứu kinh tế ở trường đại học.' }
+          meaning: { vi: 'Chị Lin nghiên cứu kinh tế ở trường đại học.' }
         }
       ],
       title: { vi: 'Nghề nghiệp (〜ています)' },
-      explanation: { vi: 'V-ています cũng dùng để nói nghề nghiệp, thường kèm nơi làm việc.' },
+      explanation: {
+        vi: 'V-ています cũng dùng để nói nghề nghiệp, thường kèm nơi làm việc. Cũng dùng cho việc lặp lại đều đặn trong thời gian dài: cửa hàng bán gì, công ty làm ra gì, ai đang học ở đâu.'
+      },
       examples: [
         {
-          ja: '{父|ちち}は {工|こう}{場|じょう}で {服|ふく}を {作|つく}っています。',
+          ja: '{父|ちち}は{工|こう}{場|じょう}で{服|ふく}を{作|つく}っています。',
           meaning: { vi: 'Bố tôi làm quần áo ở nhà máy.' }
         },
         {
-          ja: '{兄|あに}は {銀|ぎん}{行|こう}で {働|はたら}いています。',
-          meaning: { vi: 'Anh trai tôi làm ở ngân hàng.' }
+          ja: '{兄|あに}は{銀|ぎん}{行|こう}で{働|はたら}いています。',
+          meaning: { vi: 'Anh trai tôi làm việc ở ngân hàng.' }
         },
         {
-          ja: '{佐|さ}{藤|とう}さんは {大|だい}{学|がく}で {経|けい}{済|ざい}を {研|けん}{究|きゅう}しています。',
-          meaning: { vi: 'Chị Sato nghiên cứu kinh tế ở trường đại học.' }
+          ja: 'リンさんは{大|だい}{学|がく}で{経|けい}{済|ざい}を{研|けん}{究|きゅう}しています。',
+          meaning: { vi: 'Chị Lin nghiên cứu kinh tế ở trường đại học.' }
+        },
+        {
+          ja: 'あのスーパーでナンプラーを{売|う}っています。',
+          meaning: { vi: 'Siêu thị kia có bán nước mắm.' }
         }
       ]
     },
@@ -535,73 +589,78 @@ export const n5Lesson15: Lesson = {
       pattern: 'N に V',
       flashcardSentences: [
         {
-          ja: '{駅|えき}で {電|でん}{車|しゃ}に {乗|の}ります。',
-          meaning: { vi: 'Tôi lên tàu điện ở nhà ga.' }
+          ja: 'この{椅|い}{子|す}に{座|すわ}ってください。',
+          meaning: { vi: 'Mời anh/chị ngồi ghế này.' }
         }
       ],
       clozes: [
         {
           before: '{喫|きっ}{茶|さ}{店|てん}',
           answer: 'に',
-          after: ' {入|はい}ります。',
+          after: '{入|はい}ります。',
           distractors: ['を', 'で', 'が'],
           meaning: { vi: 'Tôi vào quán cà phê.' }
         },
         {
           before: 'ここ',
           answer: 'に',
-          after: ' {座|すわ}ります。',
+          after: '{座|すわ}ります。',
           distractors: ['を', 'で', 'が'],
           meaning: { vi: 'Tôi ngồi ở đây.' }
         },
         {
           before: '{会|かい}{議|ぎ}{室|しつ}',
           answer: 'に',
-          after: ' {入|はい}って ください。',
+          after: '{入|はい}ってください。',
           distractors: ['を', 'で', 'が'],
-          meaning: { vi: 'Mời vào phòng họp.' }
+          meaning: { vi: 'Mời anh/chị vào phòng họp.' }
         }
       ],
       title: { vi: 'Vào hoặc ngồi (N に V)' },
-      explanation: { vi: 'Với động từ đi vào hoặc ngồi xuống, に chỉ nơi đến.' },
+      explanation: {
+        vi: 'Với {入|はい}ります (vào) và {座|すわ}ります (ngồi), に chỉ nơi mình có mặt sau khi vào hoặc ngồi xuống.'
+      },
       examples: [
         {
-          ja: '{喫|きっ}{茶|さ}{店|てん}に {入|はい}ります。',
-          meaning: { vi: 'Tôi vào quán giải khát.' }
+          ja: '{喫|きっ}{茶|さ}{店|てん}に{入|はい}ります。',
+          meaning: { vi: 'Tôi vào quán cà phê.' }
         },
-        { ja: 'ここに {座|すわ}ります。', meaning: { vi: 'Tôi ngồi ở đây.' } },
+        { ja: 'ここに{座|すわ}ります。', meaning: { vi: 'Tôi ngồi ở đây.' } },
         {
-          ja: '{会|かい}{議|ぎ}{室|しつ}に {入|はい}って ください。',
-          meaning: { vi: 'Anh/chị hãy vào phòng họp.' }
+          ja: '{会|かい}{議|ぎ}{室|しつ}に{入|はい}ってください。',
+          meaning: { vi: 'Mời anh/chị vào phòng họp.' }
         }
       ]
     },
     {
       pattern: 'N1 に N2 を V',
       flashcardSentences: [
-        { ja: '{箱|はこ}に {本|ほん}を {入|い}れます。', meaning: { vi: 'Tôi bỏ sách vào hộp.' } }
+        {
+          ja: 'ここに{名|な}{前|まえ}を{書|か}いてください。',
+          meaning: { vi: 'Anh/chị hãy viết tên vào đây.' }
+        }
       ],
       clozes: [
         {
-          before: 'ここに {車|くるま}',
+          before: 'ここに{車|くるま}',
           answer: 'を',
-          after: ' {止|と}めて ください。',
+          after: '{止|と}めてください。',
           distractors: ['が', 'に', 'で'],
-          meaning: { vi: 'Hãy đỗ xe ở đây.' }
+          meaning: { vi: 'Anh/chị hãy đỗ xe ở đây.' }
         },
         {
-          before: 'この {紙|かみ}',
+          before: 'この{紙|かみ}',
           answer: 'に',
-          after: ' {名|な}{前|まえ}と {住|じゅう}{所|しょ}を {書|か}いて ください。',
+          after: '{名|な}{前|まえ}と{住|じゅう}{所|しょ}を{書|か}いてください。',
           distractors: ['で', 'を', 'が'],
-          meaning: { vi: 'Hãy viết tên và địa chỉ vào tờ giấy này.' }
+          meaning: { vi: 'Anh/chị hãy viết tên và địa chỉ vào tờ giấy này.' }
         },
         {
-          before: '{机|つくえ}の {上|うえ}',
+          before: '{机|つくえ}の{上|うえ}',
           answer: 'に',
-          after: ' {資|し}{料|りょう}を {置|お}いて ください。',
+          after: '{資|し}{料|りょう}を{置|お}いてください。',
           distractors: ['で', 'を', 'が'],
-          meaning: { vi: 'Hãy để tài liệu lên trên bàn.' }
+          meaning: { vi: 'Anh/chị hãy để tài liệu lên bàn.' }
         }
       ],
       title: { vi: 'Đặt vào/lên (N1 に N2 を V)' },
@@ -610,16 +669,16 @@ export const n5Lesson15: Lesson = {
       },
       examples: [
         {
-          ja: 'ここに {車|くるま}を {止|と}めて ください。',
+          ja: 'ここに{車|くるま}を{止|と}めてください。',
           meaning: { vi: 'Anh/chị hãy đỗ xe ở đây.' }
         },
         {
-          ja: 'この {紙|かみ}に {名|な}{前|まえ}と {住|じゅう}{所|しょ}を {書|か}いて ください。',
-          meaning: { vi: 'Anh/chị hãy viết tên và địa chỉ lên giấy này.' }
+          ja: 'この{紙|かみ}に{名|な}{前|まえ}と{住|じゅう}{所|しょ}を{書|か}いてください。',
+          meaning: { vi: 'Anh/chị hãy viết tên và địa chỉ vào tờ giấy này.' }
         },
         {
-          ja: '{机|つくえ}の {上|うえ}に {資|し}{料|りょう}を {置|お}いて ください。',
-          meaning: { vi: 'Anh/chị hãy đặt tài liệu lên bàn.' }
+          ja: '{机|つくえ}の{上|うえ}に{資|し}{料|りょう}を{置|お}いてください。',
+          meaning: { vi: 'Anh/chị hãy để tài liệu lên bàn.' }
         }
       ]
     }

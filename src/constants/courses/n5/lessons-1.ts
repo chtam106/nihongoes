@@ -68,7 +68,7 @@ export const n5Lesson1: Lesson = {
       partOfSpeech: 'suffix',
       speech: 'じん',
 
-      meaning: { vi: 'người ~ (hậu tố quốc tịch)' }
+      meaning: { vi: 'người ~ (hậu tố quốc tịch, đứng sau tên nước)' }
     },
     {
       word: '{先|せん}{生|せい}',
@@ -151,7 +151,7 @@ export const n5Lesson1: Lesson = {
     {
       word: '{何|なん}{歳|さい}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'mấy tuổi (thường)' }
+      meaning: { vi: 'mấy tuổi (cách hỏi thông thường)' }
     },
     {
       word: 'おいくつ',
@@ -241,7 +241,7 @@ export const n5Lesson1: Lesson = {
         },
         {
           speakerId: 'yamada',
-          ja: 'はじめまして。やまだです。{日|に}{本|ほん}{語|ご}の{教|きょう}{師|し}です。どうぞよろしくお{願|ねが}いします。',
+          ja: 'はじめまして。{山|やま}{田|だ}です。{日|に}{本|ほん}{語|ご}の{教|きょう}{師|し}です。どうぞよろしくお{願|ねが}いします。',
           meaning: {
             vi: 'Rất vui được gặp anh. Tôi là Yamada. Tôi là giáo viên tiếng Nhật. Rất mong được giúp đỡ.'
           }
@@ -267,7 +267,7 @@ export const n5Lesson1: Lesson = {
         {
           speakerId: 'alex',
           ja: '{失|しつ}{礼|れい}ですが、お{名|な}{前|まえ}は{何|なん}ですか？',
-          meaning: { vi: 'Xin lỗi, cho hỏi bạn tên là gì?' }
+          meaning: { vi: 'Xin lỗi, cho hỏi chị tên là gì?' }
         },
         {
           speakerId: 'maria',
@@ -293,6 +293,38 @@ export const n5Lesson1: Lesson = {
     },
     {
       id: 'conv-3',
+      title: { vi: 'Vị kia là ai?' },
+      speakers: [
+        { id: 'alex', name: 'アレックス', gender: 'male' },
+        { id: 'maria', name: 'マリア', gender: 'female' }
+      ],
+      lines: [
+        {
+          speakerId: 'alex',
+          ja: 'マリアさん、あの{方|かた}はどなたですか？',
+          meaning: { vi: 'Chị Maria, vị kia là ai ạ?' }
+        },
+        {
+          speakerId: 'maria',
+          ja: 'リンさんです。',
+          meaning: { vi: 'Là chị Lin.' }
+        },
+        {
+          speakerId: 'alex',
+          ja: 'リンさんも{会|かい}{社|しゃ}{員|いん}ですか？',
+          meaning: { vi: 'Chị Lin cũng là nhân viên công ty à?' }
+        },
+        {
+          speakerId: 'maria',
+          ja: 'いいえ、{会|かい}{社|しゃ}{員|いん}じゃありません。さくら{大|だい}{学|がく}の{研|けん}{究|きゅう}{者|しゃ}です。',
+          meaning: {
+            vi: 'Không, chị ấy không phải nhân viên công ty. Chị ấy là nhà nghiên cứu của trường đại học Sakura.'
+          }
+        }
+      ]
+    },
+    {
+      id: 'conv-4',
       title: { vi: 'Giới thiệu Yuki' },
       speakers: [
         {
@@ -355,11 +387,11 @@ export const n5Lesson1: Lesson = {
           meaning: { vi: 'Anh Wang là bác sĩ.' }
         },
         {
-          before: '{山|やま}{田|だ}さん',
+          before: 'ミラーさん',
           answer: 'は',
           after: '{銀|ぎん}{行|こう}{員|いん}です。',
           distractors: ['も', 'の', 'と'],
-          meaning: { vi: 'Anh Yamada là nhân viên ngân hàng.' }
+          meaning: { vi: 'Anh Miller là nhân viên ngân hàng.' }
         }
       ],
       title: { vi: 'N1 là N2 (câu khẳng định với です)' },
@@ -407,7 +439,7 @@ export const n5Lesson1: Lesson = {
       ],
       title: { vi: 'N1 không phải là N2 (phủ định)' },
       explanation: {
-        vi: 'Thay です bằng じゃありません để phủ định. ではありません trang trọng hơn, dùng khi phát biểu và trong văn viết. は trong ではありません đọc là "wa".'
+        vi: 'Thay です bằng じゃありません hoặc ではありません để phủ định. Hai cách cùng nghĩa, nhưng ではありません trang trọng hơn, dùng khi phát biểu và trong văn viết. は trong ではありません đọc là "wa".'
       },
       examples: [
         {
@@ -435,7 +467,7 @@ export const n5Lesson1: Lesson = {
       ],
       clozes: [
         {
-          before: 'あなたは{学|がく}{生|せい}',
+          before: '{学|がく}{生|せい}',
           answer: 'ですか？',
           after: '',
           distractors: ['です。', 'じゃありません。', 'でしたか？'],
@@ -467,7 +499,7 @@ export const n5Lesson1: Lesson = {
         },
         examples: [
           {
-            ja: 'あなたは{学|がく}{生|せい}ですか？',
+            ja: '{学|がく}{生|せい}ですか？',
             meaning: { vi: 'Bạn là học sinh phải không?' },
 
             dialogueGroup: 'qa-1-3-1',
@@ -653,7 +685,7 @@ export const n5Lesson1: Lesson = {
             speaker: { name: 'トム', gender: 'male' }
           },
           {
-            ja: 'あの{方|かた}はやまだ{先|せん}{生|せい}です。',
+            ja: 'あの{方|かた}は{山|やま}{田|だ}{先|せん}{生|せい}です。',
             meaning: { vi: 'Vị kia là thầy Yamada.' },
 
             dialogueGroup: 'qa-1-6-2',
@@ -708,7 +740,9 @@ export const n5Lesson1: Lesson = {
 
       examples: [],
       answers: {
-        explanation: { vi: 'Trả lời bằng số + {歳|さい}. 20 tuổi đọc đặc biệt là はたち.' },
+        explanation: {
+          vi: 'Trả lời bằng số + {歳|さい}. 20 tuổi đọc đặc biệt là はたち. Cách đọc số xem ở phần Tham khảo cuối bài.'
+        },
 
         examples: [
           {
@@ -770,7 +804,7 @@ export const n5Lesson1: Lesson = {
       ],
       title: { vi: 'Hậu tố lịch sự さん' },
       explanation: {
-        vi: 'Thêm さん sau tên người khác. Không thêm vào tên của chính mình. Với trẻ nhỏ thì dùng ちゃん. Khi đã biết tên, gọi bằng tên + さん, không dùng あなた. あなた chủ yếu dùng giữa vợ chồng, người yêu, nói với người khác dễ gây ấn tượng không tốt.'
+        vi: 'Thêm さん sau tên người khác. Không thêm vào tên của chính mình. Với trẻ nhỏ thì dùng ちゃん. Khi đã biết tên, gọi bằng tên + さん, không dùng あなた. あなた chủ yếu dùng giữa vợ chồng, người yêu, nói với người khác dễ gây ấn tượng không tốt. Chưa biết tên thì thường bỏ luôn từ chỉ người nghe. Ví dụ: {学|がく}{生|せい}ですか (bạn là học sinh à?).'
       },
       examples: [
         { ja: 'あの{人|ひと}はアレックスさんです。', meaning: { vi: 'Người kia là anh Alex.' } },

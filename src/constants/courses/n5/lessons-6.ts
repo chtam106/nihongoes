@@ -443,7 +443,7 @@ export const n5Lesson6: Lesson = {
           answer: 'しました',
           after: '。',
           distractors: ['します', 'しません', 'しませんでした'],
-          meaning: { vi: 'Hôm qua tôi đã chơi quần vợt.' }
+          meaning: { vi: 'Hôm qua tôi chơi quần vợt.' }
         }
       ],
       title: { vi: 'Làm một hoạt động (します)' },
@@ -480,7 +480,7 @@ export const n5Lesson6: Lesson = {
           answer: '{何|なに}',
           after: 'をしましたか？',
           distractors: ['だれ', 'どこ', 'いつ'],
-          meaning: { vi: 'Hôm qua bạn đã làm gì?' }
+          meaning: { vi: 'Hôm qua bạn làm gì?' }
         },
         {
           before: '{月|げつ}{曜|よう}{日|び}、{何|なに}を',
@@ -494,7 +494,7 @@ export const n5Lesson6: Lesson = {
           answer: 'も',
           after: 'しませんでした。」',
           distractors: ['を', 'は', 'が'],
-          meaning: { vi: 'Hôm qua bạn đã làm gì? - Tôi đã không làm gì cả.' }
+          meaning: { vi: 'Hôm qua bạn làm gì? - Tôi không làm gì cả.' }
         }
       ],
       title: { vi: 'Hỏi ai đó làm gì' },
@@ -511,7 +511,7 @@ export const n5Lesson6: Lesson = {
         examples: [
           {
             ja: 'きのう{何|なに}をしましたか？',
-            meaning: { vi: 'Hôm qua bạn đã làm gì?' },
+            meaning: { vi: 'Hôm qua bạn làm gì?' },
 
             dialogueGroup: 'qa-6-3-1',
             speaker: { name: 'ユキ', gender: 'female' }
@@ -812,7 +812,7 @@ export const n5Lesson6: Lesson = {
           answer: 'ですか',
           after: '。いいですね。」',
           distractors: ['です', 'でした', 'じゃありません'],
-          meaning: { vi: 'Hôm qua tôi đã chơi quần vợt với bạn bè. - Quần vợt à? Hay quá nhỉ.' }
+          meaning: { vi: 'Hôm qua tôi chơi quần vợt với bạn bè. - Quần vợt à? Hay quá nhỉ.' }
         }
       ],
       title: { vi: 'Nhắc lại thông tin mới với か' },

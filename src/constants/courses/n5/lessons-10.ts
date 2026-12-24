@@ -310,8 +310,8 @@ export const n5Lesson10: Lesson = {
         },
         {
           speakerId: 'clerk',
-          ja: '{電|でん}{池|ち}ですか。カメラのコーナーにあります。{一|いち}{番|ばん}{下|した}の{棚|たな}です。',
-          meaning: { vi: 'Pin ạ? Ở quầy máy ảnh. Kệ dưới cùng ạ.' }
+          ja: '{電|でん}{池|ち}ですか。カメラのコーナーにあります。{一|いち}{番|ばん}{下|した}の{棚|たな}に{電|でん}{池|ち}や{CD|シーディー}などがあります。',
+          meaning: { vi: 'Pin ạ? Ở quầy máy ảnh. Kệ dưới cùng có pin, đĩa CD các thứ ạ.' }
         },
         {
           speakerId: 'tom',
@@ -454,7 +454,7 @@ export const n5Lesson10: Lesson = {
           answer: 'だれ',
           after: 'がいますか？',
           distractors: ['{何|なに}', 'どこ', 'いつ'],
-          meaning: { vi: 'Ở quầy tiếp tân có ai?' }
+          meaning: { vi: 'Ở quầy lễ tân có ai?' }
         }
       ],
       title: { vi: 'Cái gì ở đâu (に)' },
@@ -492,7 +492,7 @@ export const n5Lesson10: Lesson = {
           },
           {
             ja: '{受|うけ}{付|つけ}にだれがいますか？',
-            meaning: { vi: 'Ở quầy tiếp tân có ai?' },
+            meaning: { vi: 'Ở quầy lễ tân có ai?' },
 
             dialogueGroup: 'qa-10-2-2',
             speaker: { name: '鈴木', gender: 'male' }

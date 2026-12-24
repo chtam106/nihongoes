@@ -6,48 +6,48 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-て ください',
       items: [
         {
-          prompt: { vi: 'Tối quá nhỉ. Hãy bật đèn lên.' },
-          ja: '{暗|くら}いですね。{電|でん}{気|き}を {付|つ}けて ください。'
+          prompt: { vi: 'Anh tắt đèn giúp tôi.' },
+          ja: '{電|でん}{気|き}を{消|け}してください。'
         },
         {
-          prompt: { vi: 'Nóng quá, hãy mở cửa sổ ra.' },
-          ja: '{暑|あつ}いですから、{窓|まど}を {開|あ}けて ください。'
+          prompt: { vi: 'Trời nóng nên anh mở cửa sổ ra nhé.' },
+          ja: '{暑|あつ}いですから、{窓|まど}を{開|あ}けてください。'
         },
         {
-          prompt: { vi: 'Hãy vội một chút.' },
-          ja: 'ちょっと {急|いそ}いで ください。'
+          prompt: { vi: 'Không có thời gian đâu. Anh nhanh lên nhé.' },
+          ja: '{時|じ}{間|かん}がありません。{急|いそ}いでください。'
         },
         {
-          prompt: { vi: 'Hãy đợi ở đây.' },
-          ja: 'ここで {待|ま}って ください。'
+          prompt: { vi: 'Anh đợi ở đây nhé.' },
+          ja: 'ここで{待|ま}ってください。'
         },
         {
-          prompt: { vi: 'Hãy mang túi này giúp tôi.' },
-          ja: 'この かばんを {持|も}って ください。'
+          prompt: { vi: 'Anh cầm giúp tôi cái túi này.' },
+          ja: 'このかばんを{持|も}ってください。'
         },
         {
-          prompt: { vi: 'Hãy giúp tôi.' },
-          ja: '{手|て}{伝|つだ}って ください。'
+          prompt: { vi: 'Anh giúp tôi với.' },
+          ja: '{手|て}{伝|つだ}ってください。'
         },
         {
-          prompt: { vi: 'Hãy nói chậm.' },
-          ja: 'ゆっくり {話|はな}して ください。'
+          prompt: { vi: 'Anh nói chậm thôi nhé.' },
+          ja: 'ゆっくり{話|はな}してください。'
         },
         {
-          prompt: { vi: 'Hãy đỗ xe ở đây.' },
-          ja: 'ここに {車|くるま}を {止|と}めて ください。'
+          prompt: { vi: 'Anh dừng trước nhà ga nhé.' },
+          ja: '{駅|えき}の{前|まえ}で{止|と}めてください。'
         },
         {
-          prompt: { vi: 'Hãy đưa hộ chiếu cho tôi xem.' },
-          ja: 'パスポートを {見|み}せて ください。'
+          prompt: { vi: 'Anh cho tôi xem hộ chiếu.' },
+          ja: 'パスポートを{見|み}せてください。'
         },
         {
-          prompt: { vi: 'Hãy viết tên.' },
-          ja: '{名|な}{前|まえ}を {書|か}いて ください。'
+          prompt: { vi: 'Mời anh ngồi.' },
+          ja: 'どうぞ、{座|すわ}ってください。'
         },
         {
-          prompt: { vi: 'Hãy chỉ tôi cách dùng máy tính này.' },
-          ja: 'この パソコンの {使|つか}い{方|かた}を {教|おし}えて ください。'
+          prompt: { vi: 'Anh chỉ giúp tôi cách dùng máy ảnh này.' },
+          ja: 'このカメラの{使|つか}い{方|かた}を{教|おし}えてください。'
         }
       ]
     },
@@ -55,28 +55,28 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-て います',
       items: [
         {
-          prompt: { vi: 'Bây giờ trời đang mưa.' },
-          ja: '{今|いま} {雨|あめ}が {降|ふ}っています。'
+          prompt: { vi: 'Anh đang làm gì vậy? ...Tôi đang xem phim.' },
+          ja: '{何|なに}をしていますか？……{映|えい}{画|が}を{見|み}ています。'
         },
         {
-          prompt: { vi: 'Yuki đang dùng máy tính.' },
-          ja: 'ゆきさんは パソコンを {使|つか}っています。'
+          prompt: { vi: 'Yuki đang nghe nhạc.' },
+          ja: 'ゆきさんは{音|おん}{楽|がく}を{聞|き}いています。'
         },
         {
           prompt: { vi: 'Alex đang đợi ở nhà ga.' },
-          ja: 'アレックスさんは {駅|えき}で {待|ま}っています。'
+          ja: 'アレックスさんは{駅|えき}で{待|ま}っています。'
         },
         {
           prompt: { vi: 'Maria đang nói chuyện với bạn bè.' },
-          ja: 'マリアさんは {友|とも}{達|だち}と {話|はな}しています。'
+          ja: 'マリアさんは{友|とも}{達|だち}と{話|はな}しています。'
         },
         {
-          prompt: { vi: 'Tôi đang phô-tô tài liệu.' },
-          ja: '{今|いま} {資|し}{料|りょう}を コピーしています。'
+          prompt: { vi: 'Tôi đang phô-tô báo cáo.' },
+          ja: 'レポートをコピーしています。'
         },
         {
-          prompt: { vi: 'Anh Tanaka không ngồi. Anh ấy đang đứng.' },
-          ja: '{田|た}{中|なか}さんは {座|すわ}っていません。{立|た}っています。'
+          prompt: { vi: 'Anh Tanaka không nghỉ. Anh ấy đang làm việc.' },
+          ja: '{田|た}{中|なか}さんは{休|やす}んでいません。{働|はたら}いています。'
         }
       ]
     },
@@ -85,23 +85,23 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { vi: 'Tôi mang túi giúp anh/chị nhé?' },
-          ja: 'かばんを {持|も}ちましょうか。'
+          ja: 'かばんを{持|も}ちましょうか？'
         },
         {
           prompt: { vi: 'Tôi bật điều hòa nhé?' },
-          ja: 'エアコンを {付|つ}けましょうか。'
+          ja: 'エアコンをつけましょうか？'
         },
         {
           prompt: { vi: 'Tôi giúp anh/chị nhé?' },
-          ja: '{手|て}{伝|つだ}いましょうか。'
+          ja: '{手|て}{伝|つだ}いましょうか？'
         },
         {
           prompt: { vi: 'Tôi phô-tô bản đồ này nhé?' },
-          ja: 'この {地|ち}{図|ず}を コピーしましょうか。'
+          ja: 'この{地|ち}{図|ず}をコピーしましょうか？'
         },
         {
-          prompt: { vi: 'Sau tôi nói câu trả lời nhé?' },
-          ja: 'あとで {答|こた}えを {教|おし}えましょうか。'
+          prompt: { vi: 'Lát nữa tôi cho anh biết câu trả lời nhé?' },
+          ja: 'あとで{答|こた}えを{教|おし}えましょうか？'
         }
       ]
     },
@@ -109,24 +109,24 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
       pattern: 'N が V',
       items: [
         {
-          prompt: { vi: 'Trời đang tuyết.' },
-          ja: '{雪|ゆき}が {降|ふ}っています。'
+          prompt: { vi: 'Tuyết đang rơi.' },
+          ja: '{雪|ゆき}が{降|ふ}っています。'
         },
         {
-          prompt: { vi: 'Xin lỗi, có chút vấn đề.' },
-          ja: 'すみません、ちょっと {問|もん}{題|だい}が あります。'
+          prompt: { vi: 'À, có con mèo đang ngủ.' },
+          ja: 'あ、{猫|ねこ}が{寝|ね}ています。'
         },
         {
           prompt: { vi: 'Ơ? Không thấy Yuki đâu nhỉ.' },
-          ja: 'あれ？ゆきさんが いませんね。'
+          ja: 'あれ？ゆきさんがいませんね。'
         },
         {
-          prompt: { vi: 'Ơ? Không thấy cái ví đâu.' },
-          ja: 'あれ？{財|さい}{布|ふ}が ありません。'
+          prompt: { vi: 'Ơ? Không thấy chìa khóa đâu.' },
+          ja: 'あれ？{鍵|かぎ}がありません。'
         },
         {
-          prompt: { vi: 'Tàu đến rồi kìa. Nhanh lên!' },
-          ja: '{電|でん}{車|しゃ}が {来|き}ましたよ。{急|いそ}いで ください。'
+          prompt: { vi: 'À, tàu điện đến rồi.' },
+          ja: 'あ、{電|でん}{車|しゃ}が{来|き}ました。'
         }
       ]
     },
@@ -134,24 +134,24 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
       pattern: 'すみませんが',
       items: [
         {
-          prompt: { vi: 'Xin lỗi, hãy chuyển muối giúp tôi.' },
-          ja: 'すみませんが、{塩|しお}を {取|と}って ください。'
+          prompt: { vi: 'Xin lỗi, anh lấy giúp tôi lọ muối.' },
+          ja: 'すみませんが、{塩|しお}を{取|と}ってください。'
         },
         {
-          prompt: { vi: 'Xin lỗi, hãy đưa hộ chiếu cho xem.' },
-          ja: 'すみませんが、パスポートを {見|み}せて ください。'
+          prompt: { vi: 'Xin lỗi, anh cho tôi xem bản đồ.' },
+          ja: 'すみませんが、{地|ち}{図|ず}を{見|み}せてください。'
         },
         {
-          prompt: { vi: 'Xin lỗi, hãy cho tôi biết tên.' },
-          ja: 'すみませんが、{名|な}{前|まえ}を {教|おし}えて ください。'
+          prompt: { vi: 'Xin lỗi, anh cho tôi biết địa chỉ của khách sạn.' },
+          ja: 'すみませんが、ホテルの{住|じゅう}{所|しょ}を{教|おし}えてください。'
         },
         {
-          prompt: { vi: 'Xin lỗi, hãy đợi thêm một chút.' },
-          ja: 'すみませんが、もう {少|すこ}し {待|ま}って ください。'
+          prompt: { vi: 'Xin lỗi, anh đợi thêm một chút nữa nhé.' },
+          ja: 'すみませんが、もう{少|すこ}し{待|ま}ってください。'
         },
         {
-          prompt: { vi: 'Xin lỗi, hãy chỉ tôi cách viết chữ Hán này.' },
-          ja: 'すみませんが、この {漢|かん}{字|じ}の {書|か}き{方|かた}を {教|おし}えて ください。'
+          prompt: { vi: 'Xin lỗi, anh chỉ giúp tôi cách viết chữ Hán này.' },
+          ja: 'すみませんが、この{漢|かん}{字|じ}の{書|か}き{方|かた}を{教|おし}えてください。'
         }
       ]
     }
@@ -162,20 +162,20 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
       ja: 'さあ。'
     },
     {
-      prompt: { vi: 'Ô? (ngạc nhiên khi thấy điều lạ)' },
+      prompt: { vi: 'Ơ? (ngạc nhiên khi thấy điều lạ)' },
       ja: 'あれ？'
     },
     {
       prompt: { vi: 'Anh/Chị hãy rẽ phải ở đèn tín hiệu.' },
-      ja: '{信|しん}{号|ごう}を {右|みぎ}へ {曲|ま}がってください。'
+      ja: '{信|しん}{号|ごう}を{右|みぎ}へ{曲|ま}がってください。'
     },
     {
       prompt: { vi: 'Tôi trả bằng tiền này nhé. (khi đưa tiền thanh toán)' },
-      ja: 'これで お{願|ねが}いします。'
+      ja: 'これでお{願|ねが}いします。'
     },
     {
-      prompt: { vi: 'tiền thừa, tiền thối lại' },
-      ja: 'お{釣|つ}り'
+      prompt: { vi: 'Tiền thừa là 700 yen ạ.' },
+      ja: 'お{釣|つ}りは{700|ななひゃく}{円|えん}です。'
     }
   ]
 };

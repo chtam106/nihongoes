@@ -417,6 +417,21 @@ export const n5Lesson11: Lesson = {
           speakerId: 'tom',
           ja: 'いいえ、アメリカにいます。{弟|おとうと}もアメリカにいます。',
           meaning: { vi: 'Không, chị ấy ở Mỹ. Em trai tôi cũng ở Mỹ.' }
+        },
+        {
+          speakerId: 'yuki',
+          ja: 'よく{会|あ}いますか？',
+          meaning: { vi: 'Anh có hay gặp họ không?' }
+        },
+        {
+          speakerId: 'tom',
+          ja: 'いいえ、{1|いち}{年|ねん}に{1回|いっかい}だけ{会|あ}います。',
+          meaning: { vi: 'Không, mỗi năm tôi chỉ gặp một lần.' }
+        },
+        {
+          speakerId: 'yuki',
+          ja: 'そうですか。',
+          meaning: { vi: 'Thế à.' }
         }
       ]
     }

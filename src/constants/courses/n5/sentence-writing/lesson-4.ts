@@ -56,7 +56,7 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
           ja: 'おととい{働|はたら}きませんでした。'
         },
         {
-          prompt: { vi: 'Hôm qua tôi đã nghỉ.' },
+          prompt: { vi: 'Hôm qua tôi nghỉ.' },
           ja: 'きのう{休|やす}みました。'
         }
       ]

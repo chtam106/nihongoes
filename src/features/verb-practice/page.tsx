@@ -13,7 +13,7 @@ import { ResultScreen } from '@/features/course/shared';
 import type { QuizMiss } from '@/components/quiz-miss-list';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import type { VerbMode, VerbPracticeGroup, VerbQuestion } from './verbs.ts';
-import { createVerbQuizDeck, displayVerbForm } from './verbs.ts';
+import { createVerbQuizDeck, displayVerbChoice, displayVerbForm } from './verbs.ts';
 import { VerbGuide } from './verb-guide.tsx';
 
 const CHOOSE_KEY: Record<VerbMode, string> = {
@@ -165,7 +165,7 @@ export function VerbPracticePage({ mode, groups, initialDeck }: VerbPracticePage
                     }
                     lang="ja"
                   >
-                    <FuriganaText {...displayVerbForm(question.verb, option.label)} />
+                    <FuriganaText {...displayVerbChoice(question.verb, option.label)} />
                   </ChoiceButton>
                 );
               })}

@@ -1,3 +1,5 @@
+import { rubyPlain, rubyReading, rubySegments, type RubyText } from '@/utils/ruby-text.ts';
+
 export type VerbMode = 'te' | 'nai' | 'dictionary';
 export type VerbSubgroupId =
   | 'godanUtsuru'
@@ -16,49 +18,50 @@ export type PracticeVerb = {
   meaning: { vi: string };
   specialTe?: boolean;
   specialNai?: boolean;
-  kanji?: string;
-  kanjiReading?: string;
+  /** The part written in kanji, with its furigana (`{買|か}い{物|もの}`). */
+  stem?: RubyText;
 };
 
-const kanjiStem: Record<string, [string, string]> = {
-  あう: ['会', 'あ'],
-  まつ: ['待', 'ま'],
-  いう: ['言', 'い'],
-  おわる: ['終', 'お'],
-  あそぶ: ['遊', 'あそ'],
-  のむ: ['飲', 'の'],
-  よむ: ['読', 'よ'],
-  やすむ: ['休', 'やす'],
-  すむ: ['住', 'す'],
-  あるく: ['歩', 'ある'],
-  かく: ['書', 'か'],
-  きく: ['聞', 'き'],
-  いく: ['行', 'い'],
-  はたらく: ['働', 'はたら'],
-  いそぐ: ['急', 'いそ'],
-  およぐ: ['泳', 'およ'],
-  ぬぐ: ['脱', 'ぬ'],
-  さわぐ: ['騒', 'さわ'],
-  そそぐ: ['注', 'そそ'],
-  はなす: ['話', 'はな'],
-  かえす: ['返', 'かえ'],
-  だす: ['出', 'だ'],
-  けす: ['消', 'け'],
-  なくす: ['無', 'な'],
-  たべる: ['食', 'た'],
-  みる: ['見', 'み'],
-  おきる: ['起', 'お'],
-  ねる: ['寝', 'ね'],
-  でる: ['出', 'で'],
-  べんきょうする: ['勉強', 'べんきょう'],
-  でんわする: ['電話', 'でんわ'],
-  かいものする: ['買い物', 'かいもの']
+const kanjiStem: Record<string, RubyText> = {
+  あう: '{会|あ}',
+  まつ: '{待|ま}',
+  いう: '{言|い}',
+  おわる: '{終|お}',
+  あそぶ: '{遊|あそ}',
+  のむ: '{飲|の}',
+  よむ: '{読|よ}',
+  やすむ: '{休|やす}',
+  すむ: '{住|す}',
+  あるく: '{歩|ある}',
+  かく: '{書|か}',
+  きく: '{聞|き}',
+  いく: '{行|い}',
+  はたらく: '{働|はたら}',
+  いそぐ: '{急|いそ}',
+  およぐ: '{泳|およ}',
+  ぬぐ: '{脱|ぬ}',
+  さわぐ: '{騒|さわ}',
+  そそぐ: '{注|そそ}',
+  はなす: '{話|はな}',
+  かえす: '{返|かえ}',
+  だす: '{出|だ}',
+  けす: '{消|け}',
+  なくす: '{無|な}',
+  たべる: '{食|た}',
+  みる: '{見|み}',
+  おきる: '{起|お}',
+  ねる: '{寝|ね}',
+  でる: '{出|で}',
+  くる: '{来|く}',
+  べんきょうする: '{勉|べん}{強|きょう}',
+  でんわする: '{電|でん}{話|わ}',
+  かいものする: '{買|か}い{物|もの}'
 };
 
-/** Attach the authored kanji stem and reading to each curated verb. */
+/** Attach the authored kanji stem to each curated verb. */
 function withKanji(verb: PracticeVerb): PracticeVerb {
-  const [kanji, kanjiReading] = kanjiStem[verb.dictionary] ?? [];
-  return kanji ? { ...verb, kanji, kanjiReading } : verb;
+  const stem = kanjiStem[verb.dictionary];
+  return stem ? { ...verb, stem } : verb;
 }
 
 export type VerbPracticeGroup = {
@@ -365,18 +368,27 @@ export function createVerbPracticeGroups(): VerbPracticeGroup[] {
 }
 
 export function displayVerbForm(verb: PracticeVerb, form: string) {
-  if (!verb.kanji || !verb.kanjiReading) return { text: form, ruby: undefined };
+  if (!verb.stem) return { text: form, ruby: undefined };
   if (verb.dictionary === 'くる') {
     // 来 changes its reading by form: きます／きて, こない, くる.
     if (!/^[きこく]/.test(form)) return { text: form, ruby: undefined };
     return { text: `来${form.slice(1)}`, ruby: [{ base: '来', reading: form[0] }] };
   }
   // The kanji replaces only its own reading, so okurigana stays: たべて → 食べて, おわって → 終わって.
-  if (!form.startsWith(verb.kanjiReading)) return { text: form, ruby: undefined };
+  const reading = rubyReading(verb.stem);
+  if (!form.startsWith(reading)) return { text: form, ruby: undefined };
   return {
-    text: `${verb.kanji}${form.slice(verb.kanjiReading.length)}`,
-    ruby: [{ base: verb.kanji, reading: verb.kanjiReading }]
+    text: `${rubyPlain(verb.stem)}${form.slice(reading.length)}`,
+    ruby: rubySegments(verb.stem)
   };
+}
+
+/**
+ * A form as a quiz choice. 来る stays in kana: 来ない would hide which reading a choice means
+ * when furigana is off.
+ */
+export function displayVerbChoice(verb: PracticeVerb, form: string) {
+  return verb.dictionary === 'くる' ? { text: form, ruby: undefined } : displayVerbForm(verb, form);
 }
 
 function shuffle<T>(items: T[]): T[] {

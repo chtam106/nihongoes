@@ -22,7 +22,7 @@ export const n5Lesson10SentenceWriting: LessonSentenceWriting = {
           ja: '{中|ちゅう}{国|ごく}にパンダがいます。'
         },
         {
-          prompt: { vi: 'Ở quầy tiếp tân có một người đàn ông và một người phụ nữ.' },
+          prompt: { vi: 'Ở quầy lễ tân có một người đàn ông và một người phụ nữ.' },
           ja: '{受|うけ}{付|つけ}に{男|おとこ}の{人|ひと}と{女|おんな}の{人|ひと}がいます。'
         }
       ]

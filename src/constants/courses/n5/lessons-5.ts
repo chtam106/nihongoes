@@ -344,6 +344,21 @@ export const n5Lesson5: Lesson = {
           speakerId: 'mai',
           ja: 'そうですか。',
           meaning: { vi: 'Thế à.' }
+        },
+        {
+          speakerId: 'ken',
+          ja: 'マイさんは？',
+          meaning: { vi: 'Còn Mai?' }
+        },
+        {
+          speakerId: 'mai',
+          ja: '{私|わたし}はどこも{行|い}きません。{月|げつ}{曜|よう}{日|び}は{試|し}{験|けん}です。',
+          meaning: { vi: 'Tôi không đi đâu cả. Thứ hai tôi có bài kiểm tra.' }
+        },
+        {
+          speakerId: 'ken',
+          ja: '{大|たい}{変|へん}ですね。',
+          meaning: { vi: 'Vất vả quá nhỉ.' }
         }
       ]
     },
@@ -368,7 +383,7 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'そうですか。{来|らい}{週|しゅう}ですね。',
-          meaning: { vi: 'Thế à. Là tuần sau nhỉ.' }
+          meaning: { vi: 'Thế à. Tuần sau rồi nhỉ.' }
         },
         {
           speakerId: 'alex',
@@ -414,6 +429,46 @@ export const n5Lesson5: Lesson = {
           speakerId: 'staff',
           ja: 'どういたしまして。',
           meaning: { vi: 'Không có gì.' }
+        }
+      ]
+    },
+    {
+      id: 'conv-lesson5-going-home',
+      title: { vi: 'Về nước' },
+      speakers: [
+        { id: 'ken', name: 'ケン', gender: 'male' },
+        { id: 'lin', name: 'リン', gender: 'female' }
+      ],
+      lines: [
+        {
+          speakerId: 'ken',
+          ja: 'リンさんはいつ{日|に}{本|ほん}へ{来|き}ましたか？',
+          meaning: { vi: 'Lin đến Nhật khi nào?' }
+        },
+        {
+          speakerId: 'lin',
+          ja: '{去|きょ}{年|ねん}の{9月|くがつ}に{来|き}ました。',
+          meaning: { vi: 'Tôi đến hồi tháng 9 năm ngoái.' }
+        },
+        {
+          speakerId: 'ken',
+          ja: '{今年|ことし}、{国|くに}へ{帰|かえ}りますか？',
+          meaning: { vi: 'Năm nay bạn có về nước không?' }
+        },
+        {
+          speakerId: 'lin',
+          ja: 'いいえ、{帰|かえ}りません。{来|らい}{年|ねん}の{3|さん}{月|がつ}に{帰|かえ}ります。',
+          meaning: { vi: 'Không, tôi không về. Tháng 3 sang năm tôi về.' }
+        },
+        {
+          speakerId: 'ken',
+          ja: '{家|か}{族|ぞく}と{帰|かえ}りますか？',
+          meaning: { vi: 'Bạn về với gia đình à?' }
+        },
+        {
+          speakerId: 'lin',
+          ja: 'いいえ、{一|ひと}{人|り}で{帰|かえ}ります。',
+          meaning: { vi: 'Không, tôi về một mình.' }
         }
       ]
     }
