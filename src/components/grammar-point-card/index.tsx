@@ -196,7 +196,7 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
   const { locale } = useTranslation();
   // Pattern, title and explanations carry their furigana as ruby markup.
   const pattern = rubyParts(point.pattern);
-  const patternText = localizeGrammarPattern(pattern.jp, locale);
+  const patternText = localizeGrammarPattern(pattern.jp);
   const title = rubyParts(point.title[locale]);
   const explanation = rubyParts(point.explanation[locale]);
   const answersExplanation = point.answers?.explanation

@@ -40,7 +40,7 @@ export default function GlobalError({ error }: GlobalErrorProps) {
   }, [error]);
 
   return (
-    <html lang="en">
+    <html lang="vi">
       <body style={{ margin: 0 }}>
         <div
           data-testid="error-boundary"
@@ -84,10 +84,10 @@ export default function GlobalError({ error }: GlobalErrorProps) {
                 margin: '0 0 8px'
               }}
             >
-              Oops, something went wrong
+              Đã có lỗi xảy ra
             </h1>
             <p style={{ margin: 0, fontSize: '1rem', lineHeight: 1.5, color: 'rgba(0,0,0,0.6)' }}>
-              An unexpected error occurred. Please reload the page to continue.
+              Trang gặp lỗi ngoài ý muốn. Vui lòng tải lại trang để tiếp tục.
             </p>
           </div>
 
@@ -101,7 +101,7 @@ export default function GlobalError({ error }: GlobalErrorProps) {
             }}
           >
             <button type="button" onClick={() => window.location.reload()} style={containedButton}>
-              Reload page
+              Tải lại trang
             </button>
           </div>
         </div>

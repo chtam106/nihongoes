@@ -344,11 +344,8 @@ function lessonRubySurfaces(lesson: Lesson): RubySurface[] {
     }
 
     pushText(point.pattern);
-    pushText(point.explanation.en);
     pushText(point.explanation.vi);
-    pushText(point.title.en);
     pushText(point.title.vi);
-    pushText(point.answers?.explanation?.en);
     pushText(point.answers?.explanation?.vi);
   }
 

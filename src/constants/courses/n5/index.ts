@@ -28,22 +28,12 @@ import { withSequentialNumbers, type Course } from '@/constants/courses/types.ts
 export const n5Course: Course = {
   level: 'n5',
   code: 'N5',
-  name: { en: 'JLPT N5 Course', vi: 'Khóa học JLPT N5' },
-  subtitle: {
-    en: 'Build a solid foundation, one lesson at a time.',
-    vi: 'Xây nền tảng vững chắc, từng bài một.'
-  },
-  intro: {
-    en: 'A step-by-step JLPT N5 path modeled on Minna no Nihongo Shokyu I.',
-    vi: 'Lộ trình JLPT N5 từng bước, bám theo giáo trình Minna no Nihongo Sơ cấp I.'
-  },
-  seoTitle: {
-    en: 'JLPT N5 Course - Vocabulary & Grammar',
-    vi: 'Khóa học JLPT N5 - Từ vựng & Ngữ pháp'
-  },
+  name: { vi: 'Khóa học JLPT N5' },
+  subtitle: { vi: 'Xây nền tảng vững chắc, từng bài một.' },
+  intro: { vi: 'Lộ trình JLPT N5 từng bước, bám theo giáo trình Minna no Nihongo Sơ cấp I.' },
+  seoTitle: { vi: 'Khóa học JLPT N5 - Từ vựng & Ngữ pháp' },
   seoDescription: {
-    en: 'A free, structured JLPT N5 course modeled on Minna no Nihongo. Each lesson teaches essential Japanese vocabulary, sentence patterns, and reference words with example sentences in English and Vietnamese.',
-    vi: 'Khóa học JLPT N5 miễn phí, có lộ trình theo Minna no Nihongo. Mỗi bài dạy từ vựng, mẫu câu và từ tham khảo tiếng Nhật cốt lõi kèm câu ví dụ song ngữ Anh - Việt.'
+    vi: 'Khóa học JLPT N5 miễn phí, có lộ trình theo Minna no Nihongo. Mỗi bài dạy từ vựng, mẫu câu và từ tham khảo tiếng Nhật cốt lõi kèm câu ví dụ.'
   },
   lessons: withSequentialNumbers([
     n5Lesson1,

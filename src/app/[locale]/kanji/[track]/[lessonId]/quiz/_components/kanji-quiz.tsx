@@ -16,7 +16,7 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import {
   kanjiLessonPath,
   splitKanjiMeaning,
-  type Bilingual,
+  type ViText,
   type KanjiLesson
 } from '@/constants/kanji/index.ts';
 import { kanjiWordCardId, type FlashcardCardType } from '@/constants/flashcards/collections.ts';
@@ -113,7 +113,7 @@ function quizItems(trackSlug: string, lesson: KanjiLesson, locale: Locale): Quiz
     cardId: `kanji:${trackSlug}:${entry.char}`,
     cardType: 'kanji',
     text: entry.char,
-    meaning: locale === 'vi' ? splitKanjiMeaning(entry.meaning.vi).meaning : entry.meaning.en
+    meaning: splitKanjiMeaning(entry.meaning.vi).meaning
   }));
   const seen = new Set(items.map((item) => item.text));
 
@@ -424,7 +424,7 @@ function KanjiQuiz({ trackSlug, lesson, direction }: KanjiQuizProps) {
 
 type KanjiQuizPageProps = {
   trackSlug: string;
-  trackName: Bilingual;
+  trackName: ViText;
   lesson: KanjiLesson;
 };
 

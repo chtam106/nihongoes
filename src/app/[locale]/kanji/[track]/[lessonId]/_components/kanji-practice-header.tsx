@@ -4,7 +4,7 @@ import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import {
   kanjiLessonPath,
   kanjiTrackPath,
-  type Bilingual,
+  type ViText,
   type KanjiLesson
 } from '@/constants/kanji/index.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
@@ -12,7 +12,7 @@ import { kanjiTrackKey, TrackCurrentLesson } from '@/features/course/current-les
 
 type KanjiPracticeHeaderProps = {
   trackSlug: string;
-  trackName: Bilingual;
+  trackName: ViText;
   lesson: KanjiLesson;
   practice: string;
 };

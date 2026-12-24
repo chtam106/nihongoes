@@ -1,4 +1,4 @@
-import type { Bilingual } from '@/types/course.ts';
+import type { ViText } from '@/types/course.ts';
 import type { RubyText } from '@/utils/ruby-text.ts';
 
 /**
@@ -37,7 +37,7 @@ export type MockScriptLine = {
   speakerId?: string;
   ja: RubyText;
   /** Set on the example's (れい) scene and question only: shown in the player while read. */
-  translation?: Bilingual;
+  translation?: ViText;
 };
 
 export type MockQuestion = {
@@ -54,13 +54,13 @@ export type MockQuestion = {
   /** Index of the right choice (0-based). */
   answer: number;
   /** Shown in the review after the test. */
-  explanation: Bilingual;
+  explanation: ViText;
   /** Listening: the script read aloud (situation and question first, then the talk). */
   script?: MockScriptLine[];
   /** Listening: the question asked again after the talk, as in the real test. */
   scriptQuestion?: RubyText;
   /** Example (れい) only, like `MockScriptLine.translation`. */
-  scriptQuestionTranslation?: Bilingual;
+  scriptQuestionTranslation?: ViText;
   /** 発話表現: the scene, in words (Japanese). The test shows `situationPicture`, the review both. */
   situation?: RubyText;
   /** 発話表現: the scene drawn as in the real booklet, an arrow on the person who speaks. */
@@ -147,7 +147,7 @@ export type MockMondai = {
   /** The instruction as the real paper prints it. */
   instruction: RubyText;
   /** What it says, shown in the player while it is read (listening only), never on the paper. */
-  instructionTranslation?: Bilingual;
+  instructionTranslation?: ViText;
   passages?: MockPassage[];
   speakers?: MockSpeaker[];
   /**
@@ -160,7 +160,7 @@ export type MockMondai = {
 
 export type MockSection = {
   id: string;
-  title: Bilingual;
+  title: ViText;
   /** The Japanese name on the paper (げんごちしき（もじ・ごい）). */
   titleJa: string;
   minutes: number;
@@ -170,7 +170,7 @@ export type MockSection = {
 
 export type MockTest = {
   id: string;
-  title: Bilingual;
-  intro: Bilingual;
+  title: ViText;
+  intro: ViText;
   sections: MockSection[];
 };

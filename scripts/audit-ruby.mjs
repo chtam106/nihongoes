@@ -164,17 +164,13 @@ function scanChunk(chunk, label) {
     if (miss.length) issues.push({ file: label, kind: 'pattern-no-ruby', pattern, miss });
   }
 
-  // Grammar titles and explanations quote Japanese inside en / vi prose.
+  // Grammar titles and explanations quote Japanese inside Vietnamese prose.
   for (const m of chunk.matchAll(
-    new RegExp(
-      `\\b(explanation|title):\\s*\\{\\s*en:\\s*${STRING},\\s*vi:\\s*${STRING}\\s*\\}`,
-      'g'
-    )
+    new RegExp(`\\b(explanation|title):\\s*\\{\\s*vi:\\s*${STRING}\\s*\\}`, 'g')
   )) {
-    for (const [loc, raw] of [
-      ['en', m[2]],
-      ['vi', m[3]]
-    ]) {
+    {
+      const loc = 'vi';
+      const raw = m[2];
       const markup = unescape(raw);
       if (parseMarkup(markup).malformed) {
         malformed(`${m[1]}.${loc}`, markup.slice(0, 100));

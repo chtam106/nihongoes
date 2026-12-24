@@ -6,7 +6,7 @@
  */
 export default function NotFound() {
   return (
-    <html lang="en">
+    <html lang="vi">
       <body
         style={{
           margin: 0,
@@ -18,10 +18,10 @@ export default function NotFound() {
         }}
       >
         <div style={{ textAlign: 'center', padding: 24 }}>
-          <h1 style={{ fontSize: '1.5rem', marginBottom: 8 }}>Page not found (404)</h1>
-          <p style={{ marginBottom: 16 }}>The page you are looking for does not exist.</p>
+          <h1 style={{ fontSize: '1.5rem', marginBottom: 8 }}>Không tìm thấy trang (404)</h1>
+          <p style={{ marginBottom: 16 }}>Trang bạn tìm không tồn tại.</p>
           <a href="/" style={{ color: '#1976d2' }}>
-            Go to homepage
+            Về trang chủ
           </a>
         </div>
       </body>

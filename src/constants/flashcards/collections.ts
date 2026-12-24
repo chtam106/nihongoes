@@ -1,5 +1,5 @@
 import { storageKey } from '@/constants/site.ts';
-import type { Bilingual, CourseLevel } from '@/types/course.ts';
+import type { ViText, CourseLevel } from '@/types/course.ts';
 import type { Locale } from '@/types/i18n.ts';
 import { rubyPlain, type RubyText } from '@/utils/ruby-text.ts';
 
@@ -92,7 +92,7 @@ export type FlashcardCollection = {
 
 export type DefaultCollection = {
   id: string;
-  name: Bilingual;
+  name: ViText;
   cards: FlashcardCard[];
 };
 
@@ -108,10 +108,7 @@ export const EMPTY_FLASHCARD_STORE: FlashcardStore = { overrides: [], hidden: []
 /** Stable id for the initial empty custom collection on `/flashcards?tab=mine`. */
 export const UNTITLED_FLASHCARD_COLLECTION_ID = 'untitled';
 
-export const UNTITLED_FLASHCARD_COLLECTION_NAME: Bilingual = {
-  en: 'Untitled collection',
-  vi: 'Untitled collection'
-};
+export const UNTITLED_FLASHCARD_COLLECTION_NAME: ViText = { vi: 'Untitled collection' };
 
 export function untitledFlashcardCollection(locale: Locale): FlashcardCollection {
   return {
@@ -608,15 +605,14 @@ function sameCardSet(left: readonly FlashcardCard[], right: readonly FlashcardCa
 }
 
 function isBuiltinName(name: string, builtin: DefaultCollection) {
-  return name === builtin.name.en || name === builtin.name.vi;
+  return name === builtin.name.vi;
 }
 
 function isEphemeralUntitled(collection: FlashcardCollection) {
   return (
     collection.id === UNTITLED_FLASHCARD_COLLECTION_ID &&
     collection.cards.length === 0 &&
-    (collection.name === UNTITLED_FLASHCARD_COLLECTION_NAME.en ||
-      collection.name === UNTITLED_FLASHCARD_COLLECTION_NAME.vi)
+    collection.name === UNTITLED_FLASHCARD_COLLECTION_NAME.vi
   );
 }
 

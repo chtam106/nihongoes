@@ -1,3 +1,4 @@
+import { hasLocale } from 'next-intl';
 import {
   getCourse,
   lessonHasGrammar,
@@ -15,14 +16,14 @@ import type { Locale } from '@/i18n/translations.ts';
 /**
  * When building only for a Lighthouse sample (`LIGHTHOUSE_SAMPLE=1`, set by
  * `scripts/lighthouse.mjs`), pre-render just the representative pages the audit
- * actually visits - English only, the first course level + lesson, the first
+ * actually visits - the first course level + lesson, the first
  * kanji track + lesson - instead of the full ~1400-page site. This keeps the
  * audit build fast. Guarded by the env var, so production builds are
  * unaffected; `dynamicParams = false` makes the un-generated pages 404, which
  * the audit script skips.
  */
 const LIGHTHOUSE_SAMPLE = process.env.LIGHTHOUSE_SAMPLE === '1';
-const LOCALES = LIGHTHOUSE_SAMPLE ? (['en'] as const) : routing.locales;
+const LOCALES = routing.locales;
 const sample = <T>(items: readonly T[]): readonly T[] =>
   LIGHTHOUSE_SAMPLE ? items.slice(0, 1) : items;
 
@@ -37,12 +38,12 @@ export type PageProps<Extra extends Record<string, string> = Record<never, strin
 
 export type LocaleParam = { locale: Locale };
 
-/** Static params for the `[locale]` segment (both locales). */
+/** Static params for the `[locale]` segment. */
 export const localeParams: LocaleParam[] = LOCALES.map((locale) => ({ locale }));
 
-/** Narrow a raw `[locale]` route param to a `Locale` (defaults to English). */
+/** Narrow a raw `[locale]` route param to a `Locale`: the site only has Vietnamese. */
 export function toLocale(locale: string): Locale {
-  return locale === 'vi' ? 'vi' : 'en';
+  return hasLocale(routing.locales, locale) ? locale : routing.defaultLocale;
 }
 
 /** `{ locale, jlptLevel }` for every locale and course level (`[jlptLevel]` segment). */

@@ -12,7 +12,7 @@ afterEach(() => {
 describe.each([false, true])('grammar miss with existing review card: %s', (existing) => {
   it('keeps the review schedule unchanged', () => {
     const lesson = getCourse('n5').lessons[1]!;
-    const { result } = renderHook(() => useGrammarQuiz({ lesson, level: 'n5', locale: 'en' }));
+    const { result } = renderHook(() => useGrammarQuiz({ lesson, level: 'n5', locale: 'vi' }));
     const { question } = result.current;
     const cardId = grammarCardId(
       'n5',

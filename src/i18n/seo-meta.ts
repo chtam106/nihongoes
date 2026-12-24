@@ -432,9 +432,6 @@ export async function getSeoMetadata(logicalPath: string, locale: Locale): Promi
   const routeKey = getSeoRouteKey(logicalPath);
   const text = await getSeoText(routeKey, locale, logicalPath);
   const canonicalUrl = buildUrl(logicalPath, locale);
-  const viUrl = buildUrl(logicalPath, 'vi');
-  const enUrl = buildUrl(logicalPath, 'en');
-  const ogLocale = locale === 'vi' ? 'vi_VN' : 'en_US';
 
   return {
     title: text.title,
@@ -444,22 +441,14 @@ export async function getSeoMetadata(logicalPath: string, locale: Locale): Promi
       routeKey === 'notFound'
         ? { index: false, follow: true }
         : { index: true, follow: true, 'max-image-preview': 'large' },
-    alternates: {
-      canonical: canonicalUrl,
-      languages: {
-        vi: viUrl,
-        en: enUrl,
-        'x-default': enUrl
-      }
-    },
+    alternates: { canonical: canonicalUrl },
     openGraph: {
       title: text.title,
       description: text.description,
       url: canonicalUrl,
       type: 'website',
       siteName: SITE_NAME,
-      locale: ogLocale,
-      alternateLocale: locale === 'vi' ? 'en_US' : 'vi_VN',
+      locale: 'vi_VN',
       images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: SITE_NAME }]
     },
     twitter: {

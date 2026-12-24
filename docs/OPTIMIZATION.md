@@ -1,20 +1,19 @@
-# Optimization Log / Nhật Ký Tối Ưu
+# Nhật ký tối ưu
 
-- **EN:** A running record of every performance optimization: the root cause, the fix, and why the fix works. Add each new optimization as a new section at the TOP (newest first). Keep before/after numbers and the PR link when available.
-- **VI:** Ghi chép lại mọi lần tối ưu hiệu năng: nguyên nhân gốc, cách sửa, và vì sao cách sửa đó hiệu quả. Mỗi tối ưu mới thêm một mục ở TRÊN CÙNG (mới nhất trước). Giữ số liệu trước/sau và link PR nếu có.
+- Ghi chép lại mọi lần tối ưu hiệu năng: nguyên nhân gốc, cách sửa, và vì sao cách sửa đó hiệu quả. Mỗi tối ưu mới thêm một mục ở TRÊN CÙNG (mới nhất trước). Giữ số liệu trước/sau và link PR nếu có. Mục mới chỉ viết tiếng Việt, các mục cũ song ngữ giữ nguyên.
 
-Entry template / Mẫu một mục:
+Mẫu một mục:
 
 ```md
-## YYYY-MM-DD - <short title> (PR #NNN)
+## YYYY-MM-DD - <tiêu đề ngắn> (PR #NNN)
 
-### Cause / Nguyên nhân
+### Nguyên nhân
 
-### Fix / Cách sửa
+### Cách sửa
 
-### Why it works / Vì sao hiệu quả
+### Vì sao hiệu quả
 
-### Metrics / Số liệu (before -> after)
+### Số liệu (trước -> sau)
 ```
 
 ---

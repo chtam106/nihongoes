@@ -603,7 +603,7 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
               // A cell's `speech` is what the site reads, so it names the clip too.
               // `speech` is plain kana, so it carries no ruby.
               ja: cell.speech ?? cell.ja,
-              meaning: cell.meaning ?? { en: '', vi: '' }
+              meaning: cell.meaning ?? { vi: '' }
             })
           )
         );

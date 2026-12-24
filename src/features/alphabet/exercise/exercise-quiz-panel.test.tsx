@@ -3,7 +3,7 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import type { ReactElement } from 'react';
 import { NextIntlClientProvider } from 'next-intl';
-import { enMessages } from '@/i18n/messages/en/index.ts';
+import { viMessages } from '@/i18n/messages/vi/index.ts';
 import { ExerciseQuizPanel } from '@/features/alphabet/exercise/exercise-quiz-panel.tsx';
 import type { QuizQuestion } from '@/features/alphabet/exercise/exercise-quiz.ts';
 
@@ -27,7 +27,7 @@ vi.mock('next/navigation', () => ({
 
 function renderWithI18n(ui: ReactElement) {
   return render(
-    <NextIntlClientProvider locale="en" messages={enMessages}>
+    <NextIntlClientProvider locale="vi" messages={viMessages}>
       {ui}
     </NextIntlClientProvider>
   );
@@ -60,15 +60,15 @@ function renderRomajiPanel(props: Partial<Parameters<typeof ExerciseQuizPanel>[0
 describe('ExerciseQuizPanel (romaji mode)', () => {
   it('offers a manual Show answer affordance instead of revealing it upfront', () => {
     renderRomajiPanel();
-    expect(screen.getByRole('button', { name: 'Show answer' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Hiện đáp án' })).toBeInTheDocument();
   });
 
   it('submits the typed romaji value', async () => {
     const user = userEvent.setup();
     const { onAnswer } = renderRomajiPanel();
 
-    await user.type(screen.getByPlaceholderText('Type romaji'), 'shi');
-    await user.click(screen.getByRole('button', { name: 'Check' }));
+    await user.type(screen.getByPlaceholderText('Nhập romaji'), 'shi');
+    await user.click(screen.getByRole('button', { name: 'Kiểm tra' }));
 
     expect(onAnswer).toHaveBeenCalledWith('shi');
   });
@@ -78,8 +78,8 @@ describe('ExerciseQuizPanel (romaji mode)', () => {
     const { onAnswer } = renderRomajiPanel();
 
     // Kunrei-shiki `si` is NOT converted to `shi`; it submits as typed.
-    await user.type(screen.getByPlaceholderText('Type romaji'), ' SI ');
-    await user.click(screen.getByRole('button', { name: 'Check' }));
+    await user.type(screen.getByPlaceholderText('Nhập romaji'), ' SI ');
+    await user.click(screen.getByRole('button', { name: 'Kiểm tra' }));
 
     expect(onAnswer).toHaveBeenCalledWith('si');
   });
@@ -87,7 +87,7 @@ describe('ExerciseQuizPanel (romaji mode)', () => {
   it('locks the input and disables Check once answered correctly', () => {
     renderRomajiPanel({ answeredCorrectly: true });
 
-    expect(screen.getByPlaceholderText('Type romaji')).toHaveAttribute('readonly');
-    expect(screen.getByRole('button', { name: 'Check' })).toBeDisabled();
+    expect(screen.getByPlaceholderText('Nhập romaji')).toHaveAttribute('readonly');
+    expect(screen.getByRole('button', { name: 'Kiểm tra' })).toBeDisabled();
   });
 });

@@ -417,8 +417,8 @@ function splitByEntries(text: string, entries: TermEntry[]): HighlightSegment[] 
 
 /**
  * English terms in a grammar pattern and their Vietnamese wording, longest first so
- * "Plain form" wins over "plain". Patterns are one string for both locales; the
- * Vietnamese page swaps these at display time (the slot letters V, N, Adj stay).
+ * "Plain form" wins over "plain". The data keeps the
+ * English terms (they are also keys); the page swaps them at display time (the slot letters V, N, Adj stay).
  */
 const VI_PATTERN_TERMS: [string, string][] = [
   ['Special honorific verbs', 'Động từ kính ngữ đặc biệt'],
@@ -482,9 +482,6 @@ const VI_PATTERN_TERMS: [string, string][] = [
   ['adj', 'Adj']
 ];
 
-/** The few patterns written in Vietnamese, for the English page. */
-const EN_PATTERN_TERMS: [string, string][] = [['Trợ từ', 'Particle']];
-
 function termReplacer(terms: [string, string][]) {
   const re = new RegExp(
     terms.map(([from]) => `(?<![A-Za-zÀ-ỹĐđ-])${escapeRegExp(from)}(?![A-Za-zÀ-ỹĐđ])`).join('|'),
@@ -495,11 +492,9 @@ function termReplacer(terms: [string, string][]) {
 }
 
 const toViPattern = termReplacer(VI_PATTERN_TERMS);
-const toEnPattern = termReplacer(EN_PATTERN_TERMS);
 
-/** The pattern as the page shows it: Japanese spacing, plus Vietnamese terms on `vi`. */
-export function localizeGrammarPattern(pattern: string, locale: string): string {
-  const text = locale === 'vi' ? toViPattern(pattern) : toEnPattern(pattern);
+/** The pattern as the page shows it: Japanese spacing, plus Vietnamese terms. */
+export function localizeGrammarPattern(pattern: string): string {
   // "_" keeps a multi-word term in one token while formatting ("V-gốc_ます").
-  return formatGrammarPatternDisplay(text).replace(/_/g, ' ');
+  return formatGrammarPatternDisplay(toViPattern(pattern)).replace(/_/g, ' ');
 }

@@ -48,7 +48,7 @@ export function RadicalInfoLines({
   shownGlyph
 }: RadicalInfoLinesProps) {
   const { locale, t } = useTranslation();
-  const hanViet = locale === 'vi' ? capitalizeHanViet(radical.hanViet) : undefined;
+  const hanViet = capitalizeHanViet(radical.hanViet);
   const componentMeaning = formatRadicalComponentMeaning(radical, locale);
   const variants = showVariants
     ? (radical.variants ?? []).filter((variant) => variant !== shownGlyph)

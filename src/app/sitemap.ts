@@ -6,6 +6,7 @@ import { MOCK_TEST_SITEMAP_PATHS } from '@/constants/mock-tests/paths.ts';
 import { LISTENING_SITEMAP_PATHS } from '@/constants/listening/paths.ts';
 import { SITE_URL } from '@/constants/site.ts';
 import { getPathname } from '@/i18n/navigation.tsx';
+import { routing } from '@/i18n/routing.ts';
 
 export const dynamic = 'force-static';
 
@@ -19,8 +20,8 @@ const LOGICAL_PATHS = Array.from(
   ])
 );
 
-function absoluteUrl(logicalPath: string, locale: 'vi' | 'en') {
-  const path = getPathname({ href: logicalPath, locale });
+function absoluteUrl(logicalPath: string) {
+  const path = getPathname({ href: logicalPath, locale: routing.defaultLocale });
 
   return path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`;
 }
@@ -36,21 +37,12 @@ function priorityFor(logicalPath: string) {
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
 
-  return LOGICAL_PATHS.flatMap((logicalPath) => {
-    const viUrl = absoluteUrl(logicalPath, 'vi');
-    const enUrl = absoluteUrl(logicalPath, 'en');
-    const priority = priorityFor(logicalPath);
-    const changeFrequency = logicalPath.startsWith(`${routes.alphabet.exercise.index}/`)
+  return LOGICAL_PATHS.map((logicalPath) => ({
+    url: absoluteUrl(logicalPath),
+    lastModified,
+    changeFrequency: logicalPath.startsWith(`${routes.alphabet.exercise.index}/`)
       ? 'monthly'
-      : 'weekly';
-    const languages = { vi: viUrl, en: enUrl, 'x-default': enUrl };
-
-    return [enUrl, viUrl].map((url) => ({
-      url,
-      lastModified,
-      changeFrequency,
-      priority,
-      alternates: { languages }
-    }));
-  });
+      : 'weekly',
+    priority: priorityFor(logicalPath)
+  }));
 }

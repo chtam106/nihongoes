@@ -7,7 +7,7 @@ const lesson = course.lessons[0]!;
 
 describe('buildGrammarClozes', () => {
   it('creates a blank whose answer is a grammar piece from the sentence', () => {
-    const clozes = buildGrammarClozes(lesson, 'en');
+    const clozes = buildGrammarClozes(lesson, 'vi');
 
     expect(clozes.length).toBeGreaterThan(0);
     for (const cloze of clozes) {
@@ -18,13 +18,13 @@ describe('buildGrammarClozes', () => {
   });
 
   it('blanks the topic particle は somewhere in the lesson', () => {
-    const clozes = buildGrammarClozes(lesson, 'en');
+    const clozes = buildGrammarClozes(lesson, 'vi');
 
     expect(clozes.some((cloze) => cloze.answer === 'は')).toBe(true);
   });
 
   it('never blanks a grammar piece that sits inside a demonstrative (e.g. の in あの)', () => {
-    const clozes = buildGrammarClozes(lesson, 'en');
+    const clozes = buildGrammarClozes(lesson, 'vi');
 
     const splitsDemonstrative = clozes.some(
       (cloze) => cloze.answer === 'の' && /[こそあど]$/.test(cloze.before)
@@ -36,7 +36,7 @@ describe('buildGrammarClozes', () => {
 
 describe('createGrammarSession', () => {
   it('builds well-formed questions with the answer among the options', () => {
-    const session = createGrammarSession(lesson, 'en');
+    const session = createGrammarSession(lesson, 'vi');
 
     for (let i = 0; i < session.total; i += 1) {
       const question = session.next();
@@ -49,7 +49,7 @@ describe('createGrammarSession', () => {
   });
 
   it('attaches ruby to kanji option labels such as 何 and 歳', () => {
-    const session = createGrammarSession(lesson, 'en');
+    const session = createGrammarSession(lesson, 'vi');
     const kanjiOptions: { label: string; ruby?: { base: string }[] }[] = [];
 
     for (let i = 0; i < session.total; i += 1) {
@@ -70,7 +70,7 @@ describe('createGrammarSession', () => {
 
   it('attaches furigana to written verb choices such as 行きません', () => {
     const lesson5 = getCourse('n5').lessons.find((item) => item.id === 'lesson-5')!;
-    const session = createGrammarSession(lesson5, 'en');
+    const session = createGrammarSession(lesson5, 'vi');
     const ikimasen: { ruby?: { base: string; reading: string }[] }[] = [];
 
     for (let i = 0; i < session.total; i += 1) {
@@ -98,7 +98,7 @@ describe('createGrammarSession', () => {
       ...written,
       grammar: written.grammar.map((point) => ({ ...point, clozes: undefined }))
     };
-    const session = createGrammarSession(lesson13, 'en', 'n5');
+    const session = createGrammarSession(lesson13, 'vi', 'n5');
     const seen = new Map<string, { base: string; reading: string }[] | undefined>();
 
     for (let i = 0; i < session.total; i += 1) {
@@ -125,7 +125,7 @@ describe('createGrammarSession', () => {
           continue;
         }
 
-        const session = createGrammarSession(item, 'en', level);
+        const session = createGrammarSession(item, 'vi', level);
 
         for (let i = 0; i < session.total; i += 1) {
           const question = session.next();
@@ -199,7 +199,7 @@ describe('createGrammarSession', () => {
           continue;
         }
 
-        const session = createGrammarSession(item, 'en', level);
+        const session = createGrammarSession(item, 'vi', level);
 
         for (let i = 0; i < session.total; i += 1) {
           const question = session.next();
@@ -247,7 +247,7 @@ describe('written grammar quiz questions (clozes)', () => {
 
           expect(cloze.distractors.length, label).toBe(3);
           expect(new Set([cloze.answer, ...cloze.distractors]).size, label).toBe(4);
-          expect(cloze.meaning.en && cloze.meaning.vi, label).toBeTruthy();
+          expect(cloze.meaning.vi, label).toBeTruthy();
         }
       }
     }

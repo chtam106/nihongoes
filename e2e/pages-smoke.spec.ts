@@ -1,7 +1,7 @@
 import { expect, test, type APIRequestContext, type Page } from '@playwright/test';
 
 // Smoke test for every page TYPE in the app. For each type it opens ONE rich
-// live example (in both locales) and asserts the page rendered healthily - NOT
+// live example and asserts the page rendered healthily - NOT
 // the app's error boundary, and with no runtime/server errors. This catches the
 // "a code change makes a page throw on load, so the fallback (or a blank page)
 // shows instead of content" class of regressions.
@@ -9,8 +9,7 @@ import { expect, test, type APIRequestContext, type Page } from '@playwright/tes
 // Why one example per type: pages of the same type share one component (only the
 // data differs), and `next build` already prerenders EVERY page - so this only
 // needs a representative per type to catch client hydration/runtime errors, which
-// a build cannot see. Locale IS a real render dimension (the rewrite puts English
-// under an internal /en path), so every type runs in both en and vi.
+// a build cannot see.
 //
 // Health is checked with several complementary signals (see expectPageHealthy):
 //   1. HTTP status < 400          - the document itself loaded
@@ -19,20 +18,8 @@ import { expect, test, type APIRequestContext, type Page } from '@playwright/tes
 //   4. a real page heading shows  - positive proof content rendered (not blank)
 //   5. no error boundary          - the fallback (detected by a stable testid)
 
-type Locale = 'en' | 'vi';
-
-function localeUrl(logicalPath: string, locale: Locale): string {
-  if (locale === 'en') {
-    return logicalPath;
-  }
-
-  return logicalPath === '/' ? '/vi' : `/vi${logicalPath}`;
-}
-
 /** Navigate to a page and assert it rendered healthily (see signals above). */
-async function expectPageHealthy(page: Page, logicalPath: string, locale: Locale) {
-  const url = localeUrl(logicalPath, locale);
-
+async function expectPageHealthy(page: Page, url: string) {
   // Attach listeners BEFORE navigating so nothing is missed.
   const pageErrors: string[] = [];
   page.on('pageerror', (error) => pageErrors.push(error.message));
@@ -154,21 +141,35 @@ async function sitemapLogicalPaths(request: APIRequestContext): Promise<string[]
   const logical = locs.map((loc) => {
     const { pathname } = new URL(loc);
 
-    return pathname === '/vi' ? '/' : pathname.replace(/^\/vi(?=\/)/, '');
+    return pathname;
   });
 
   return [...new Set(logical)];
 }
 
-for (const locale of ['en', 'vi'] as const) {
-  test.describe(`pages render content, not the error boundary (${locale})`, () => {
-    for (const sample of REPRESENTATIVE_PAGES) {
-      test(sample.name, async ({ page }) => {
-        await expectPageHealthy(page, sample.path, locale);
-      });
-    }
-  });
-}
+test.describe('pages render content, not the error boundary', () => {
+  for (const sample of REPRESENTATIVE_PAGES) {
+    test(sample.name, async ({ page }) => {
+      await expectPageHealthy(page, sample.path);
+    });
+  }
+});
+
+test.describe('links from when the site had two languages', () => {
+  for (const [old, now] of [
+    ['/vi', '/'],
+    ['/vi/n5/lesson-1?x=1', '/n5/lesson-1?x=1'],
+    ['/en/kanji', '/kanji'],
+    ['/vi/n4/vocabulary', '/vocabulary']
+  ]) {
+    test(`${old} goes to ${now}`, async ({ page }) => {
+      await page.goto(old!);
+      const { pathname, search } = new URL(page.url());
+
+      expect(pathname + search).toBe(now);
+    });
+  }
+});
 
 test.describe('coverage & fallbacks', () => {
   test('every page type in the sitemap has a representative smoke test', async ({ request }) => {
@@ -185,7 +186,7 @@ test.describe('coverage & fallbacks', () => {
     });
 
     expect(response!.status()).toBe(404);
-    await expect(page.getByRole('heading', { name: 'Page not found' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Không tìm thấy trang' })).toBeVisible();
     await expect(page.getByTestId('error-boundary')).toHaveCount(0);
   });
 

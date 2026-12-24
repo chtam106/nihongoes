@@ -21,7 +21,6 @@ import {
 } from '@/constants/kanji/index.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { focusVisibleSx } from '@/theme/focus.ts';
-import type { Locale } from '@/types/i18n.ts';
 
 /** A glyph followed by its Hán-Việt, as plain inline text. */
 export const GLYPH_TEXT_SX = {
@@ -132,11 +131,8 @@ export function DetailsDialog({ open, onClose, label, children }: DetailsDialogP
   );
 }
 
-/** A kanji's meaning: `[Hiệu] trường học` in VI, the English card meaning in EN. */
-function glossMeaning(kanji: KanjiExampleKanji, locale: Locale): string | null {
-  if (locale === 'en') {
-    return kanji.meaning?.en ?? null;
-  }
+/** A kanji's meaning: `[Hiệu] trường học` . */
+function glossMeaning(kanji: KanjiExampleKanji): string | null {
   if (kanji.meaning) {
     return formatKanjiMeaning(kanji.meaning.vi);
   }
@@ -208,7 +204,6 @@ export function KanjiGlossList({
   flashcard = false,
   cardPadding = 1.5
 }: KanjiGlossListProps) {
-  const { locale } = useTranslation();
   const [open, setOpen] = useState<{ char: string; meaning: string } | null>(null);
 
   if (kanji.length === 0) {
@@ -236,8 +231,8 @@ export function KanjiGlossList({
         }}
       >
         {kanji.map((item) => {
-          const meaning = glossMeaning(item, locale);
-          const label = locale === 'vi' && item.hanViet ? capitalizeHanViet(item.hanViet) : null;
+          const meaning = glossMeaning(item);
+          const label = item.hanViet ? capitalizeHanViet(item.hanViet) : null;
           const content = (
             <>
               <Box component="span" lang="ja" sx={{ fontWeight: 600 }}>

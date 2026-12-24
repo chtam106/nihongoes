@@ -12,7 +12,7 @@ describe('googleTranslateUrl', () => {
     expect(vi.get('tl')).toBe('vi');
     expect(vi.get('text')).toBe('私は学生です');
 
-    expect(params(googleTranslateUrl('アメリカ', 'en')).get('tl')).toBe('en');
+    expect(params(googleTranslateUrl('アメリカ', 'vi')).get('tl')).toBe('vi');
   });
 
   it('translates a meaning (no Japanese) into Japanese', () => {

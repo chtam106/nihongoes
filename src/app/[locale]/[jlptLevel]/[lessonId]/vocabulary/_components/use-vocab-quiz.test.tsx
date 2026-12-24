@@ -35,7 +35,7 @@ describe.each([false, true])('quiz misses with existing review card: %s', (exist
       useVocabQuiz({
         lesson,
         level: 'n5',
-        locale: 'en',
+        locale: 'vi',
         mode: 'word-meaning',
         includeReference: false
       })
@@ -57,7 +57,7 @@ describe.each([false, true])('quiz misses with existing review card: %s', (exist
 
   it('keeps the review schedule unchanged after a wrong match', () => {
     const { result } = renderHook(() =>
-      useVocabMatch({ lesson, locale: 'en', includeReference: false })
+      useVocabMatch({ lesson, locale: 'vi', includeReference: false })
     );
     const [word, other] = result.current.activePairs;
     if (!word?.cardId || !other) throw new Error('Expected two flashcard pairs');

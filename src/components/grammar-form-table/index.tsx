@@ -47,7 +47,7 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
       }}
     >
       {tables.map((table) => (
-        <Box key={table.title.en}>
+        <Box key={table.title.vi}>
           <Typography component="h4" variant="body1" sx={{ fontWeight: 600, mb: 0.5 }}>
             {table.title[locale]}
           </Typography>
@@ -86,7 +86,7 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
               {table.rows.map((row) => (
                 <Box
                   component="tr"
-                  key={row.label.en}
+                  key={row.label.vi}
                   sx={{ borderBottom: 1, borderColor: 'divider' }}
                 >
                   <Box component="th" scope="row" sx={[CELL_SX, { textAlign: 'left' }]}>

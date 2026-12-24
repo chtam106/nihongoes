@@ -141,19 +141,10 @@ export function cardAsk(
 }
 
 const PART_ROLE_LABELS: Record<KanjiComponentRole, Record<Locale, string>> = {
-  radical: {
-    vi: 'bộ thủ chính, bộ dùng để tra chữ trong từ điển',
-    en: 'main radical, the one the kanji is filed under in dictionaries'
-  },
-  semantic: { vi: 'thành phần gợi nghĩa', en: 'meaning component, hints at the meaning' },
-  phonetic: {
-    vi: 'thành phần gợi âm, gợi cách đọc On',
-    en: 'sound component, hints at the on reading'
-  },
-  other: {
-    vi: 'thành phần khác, không rõ vai trò gợi nghĩa hay gợi âm',
-    en: 'other component, no clear meaning or sound role'
-  }
+  radical: { vi: 'bộ thủ chính, bộ dùng để tra chữ trong từ điển' },
+  semantic: { vi: 'thành phần gợi nghĩa' },
+  phonetic: { vi: 'thành phần gợi âm, gợi cách đọc On' },
+  other: { vi: 'thành phần khác, không rõ vai trò gợi nghĩa hay gợi âm' }
 };
 
 /** The order the kanji card shows components in. */
@@ -173,17 +164,16 @@ export function kanjiReadingsAskContext(onyomi: string[], kunyomi: string[]): As
  * for a radical, its meaning (and its sense as a component).
  */
 export function kanjiPartsAskText(parts: KanjiComponent[], locale: Locale) {
-  const vi = locale === 'vi';
   const line = (part: KanjiComponent) => {
     const radical = getPartRadical(part);
     const details = [`${part.char}: ${PART_ROLE_LABELS[part.role][locale]}`];
 
     if (radical) {
-      details.push(`${vi ? 'nghĩa' : 'meaning'}: ${formatRadicalMeaning(radical, locale)}`);
+      details.push(`nghĩa: ${formatRadicalMeaning(radical)}`);
       const component = radical.componentMeaning?.[locale];
 
       if (component) {
-        details.push(`${vi ? 'khi làm bộ phận' : 'as a component'}: ${component}`);
+        details.push(`khi làm bộ phận: ${component}`);
       }
     }
 
@@ -197,13 +187,11 @@ export function kanjiPartsAskText(parts: KanjiComponent[], locale: Locale) {
   const sections: string[] = [];
 
   if (radicals.length > 0) {
-    sections.push(`- ${vi ? 'Bộ thủ chính' : 'Main radical'}:\n${radicals.map(line).join('\n')}`);
+    sections.push(`- Bộ thủ chính:\n${radicals.map(line).join('\n')}`);
   }
 
   if (others.length > 0) {
-    sections.push(
-      `- ${vi ? 'Thành phần khác' : 'Other components'}:\n${others.map(line).join('\n')}`
-    );
+    sections.push(`- Thành phần khác:\n${others.map(line).join('\n')}`);
   }
 
   return sections.join('\n');
@@ -212,10 +200,10 @@ export function kanjiPartsAskText(parts: KanjiComponent[], locale: Locale) {
 /** A radical's Hán-Việt and meanings (with its sense as a component) for the ChatGPT prompt. */
 export function radicalAskContext(radical: Radical, locale: Locale): AskContext {
   const component = radical.componentMeaning?.[locale];
-  const asComponent = locale === 'vi' ? 'khi làm bộ phận' : 'as a component';
+  const asComponent = 'khi làm bộ phận';
 
   return {
-    hanViet: locale === 'vi' ? capitalizeHanViet(radical.hanViet) : undefined,
+    hanViet: capitalizeHanViet(radical.hanViet),
     meaning: component
       ? `${radical.meaning[locale]}; ${asComponent}: ${component}`
       : radical.meaning[locale]
@@ -228,11 +216,10 @@ export function radicalAskContext(radical: Radical, locale: Locale): AskContext 
  */
 export function chatGptUrl(
   text: string,
-  locale: Locale,
   options: { type?: FlashcardCardType; meaning?: string; context?: AskContext } = {}
 ) {
   const context = { ...options.context, meaning: options.context?.meaning ?? options.meaning };
-  const prompt = chatGptPrompt(text, locale === 'vi', options.type, context);
+  const prompt = chatGptPrompt(text, options.type, context);
 
   return `https://chatgpt.com/?q=${encodeURIComponent(prompt)}`;
 }
@@ -263,13 +250,12 @@ function askKind(text: string, type: FlashcardCardType | undefined): AskKind {
 }
 
 /** `Tài liệu của tôi ghi: ... so sánh và sửa` lines, or '' when the card says nothing. */
-function compareBlock(vi: boolean, context: AskContext) {
+function compareBlock(context: AskContext) {
   const facts = [
-    context.hanViet &&
-      (vi ? `- Âm Hán Việt: ${context.hanViet}` : `- Sino-Vietnamese: ${context.hanViet}`),
-    context.meaning && (vi ? `- Nghĩa: ${context.meaning}` : `- Meaning: ${context.meaning}`),
-    context.onyomi && (vi ? `- Âm On: ${context.onyomi}` : `- On'yomi: ${context.onyomi}`),
-    context.kunyomi && (vi ? `- Âm Kun: ${context.kunyomi}` : `- Kun'yomi: ${context.kunyomi}`),
+    context.hanViet && `- Âm Hán Việt: ${context.hanViet}`,
+    context.meaning && `- Nghĩa: ${context.meaning}`,
+    context.onyomi && `- Âm On: ${context.onyomi}`,
+    context.kunyomi && `- Âm Kun: ${context.kunyomi}`,
     context.parts
   ].filter(Boolean);
 
@@ -279,74 +265,46 @@ function compareBlock(vi: boolean, context: AskContext) {
 
   // A kanji's components: check the split and each one's role too, not only the list.
   const partsCheck = context.parts
-    ? vi
-      ? ' Với bộ thủ và các thành phần, kiểm tra cả cách tách chữ (có thiếu hay thừa thành phần nào không) và vai trò của từng thành phần: bộ thủ chính có đúng là bộ tra trong từ điển không, thành phần nào thật sự gợi nghĩa, thành phần nào gợi âm.'
-      : " For the radical and components, also check the split (any missing or extra part) and each part's role: whether the main radical is the one dictionaries file it under, and which parts really hint at the meaning or the sound."
+    ? ' Với bộ thủ và các thành phần, kiểm tra cả cách tách chữ (có thiếu hay thừa thành phần nào không) và vai trò của từng thành phần: bộ thủ chính có đúng là bộ tra trong từ điển không, thành phần nào thật sự gợi nghĩa, thành phần nào gợi âm.'
     : '';
 
-  return vi
-    ? `Tài liệu của tôi ghi:\n${facts.join('\n')}\nHãy so sánh với kiến thức của bạn: chỗ nào đúng, chỗ nào sai hoặc còn thiếu thì chỉ ra và sửa lại.${partsCheck}\n`
-    : `My notes say:\n${facts.join('\n')}\nCompare this with what you know: say what is right, and point out and correct anything wrong or missing.${partsCheck}\n`;
+  return `Tài liệu của tôi ghi:\n${facts.join('\n')}\nHãy so sánh với kiến thức của bạn: chỗ nào đúng, chỗ nào sai hoặc còn thiếu thì chỉ ra và sửa lại.${partsCheck}\n`;
 }
 
-function chatGptPrompt(
-  text: string,
-  vi: boolean,
-  type: FlashcardCardType | undefined,
-  context: AskContext
-) {
-  const compare = compareBlock(vi, context);
-  const then = compare ? (vi ? 'Sau đó ' : 'Then ') : '';
+function chatGptPrompt(text: string, type: FlashcardCardType | undefined, context: AskContext) {
+  const compare = compareBlock(context);
 
   switch (askKind(text, type)) {
     case 'kanji':
-      return vi
-        ? `Chữ kanji: ${text}\n${compare}${compare ? 'Sau đó cho' : 'Cho'} biết ${compare ? '' : 'âm Hán Việt, nghĩa, âm On và âm Kun, các bộ phận cấu tạo, '}vài từ thông dụng có chữ này (kèm cách đọc và nghĩa), và những chữ dễ nhầm với nó (khác nhau ở đâu).`
-        : `Kanji: ${text}\n${compare}${then}${compare ? 'give' : 'Give'} ${compare ? '' : "its meanings, on'yomi and kun'yomi, its components, "}a few common words that use it (with readings and meanings), and kanji it is easily confused with (and how they differ).`;
+      return `Chữ kanji: ${text}\n${compare}${compare ? 'Sau đó cho' : 'Cho'} biết ${compare ? '' : 'âm Hán Việt, nghĩa, âm On và âm Kun, các bộ phận cấu tạo, '}vài từ thông dụng có chữ này (kèm cách đọc và nghĩa), và những chữ dễ nhầm với nó (khác nhau ở đâu).`;
     case 'radical':
-      return vi
-        ? `Bộ thủ kanji: ${text}\n${compare}${compare ? 'Sau đó cho' : 'Cho'} biết ${compare ? '' : 'tên Hán Việt, nghĩa, '}các dạng biến thể khi ghép vào chữ, ý nghĩa khi làm bộ phận của chữ khác, và vài chữ kanji thông dụng có bộ này.`
-        : `Kanji radical: ${text}\n${compare}${then}${compare ? 'give' : 'Give'} ${compare ? '' : 'its name and meaning, '}the forms it takes inside other kanji, what it suggests as a component, and a few common kanji that contain it.`;
+      return `Bộ thủ kanji: ${text}\n${compare}${compare ? 'Sau đó cho' : 'Cho'} biết ${compare ? '' : 'tên Hán Việt, nghĩa, '}các dạng biến thể khi ghép vào chữ, ý nghĩa khi làm bộ phận của chữ khác, và vài chữ kanji thông dụng có bộ này.`;
     case 'kana':
-      return vi
-        ? `Giải thích chữ kana này: ${text}\nCho biết cách đọc (romaji), cách phát âm, thứ tự nét viết, những chữ dễ nhầm với nó, và vài từ thông dụng có chữ này.`
-        : `Explain this kana: ${text}\nGive its romaji, how to pronounce it, its stroke order, characters it is easily confused with, and a few common words that use it.`;
+      return `Giải thích chữ kana này: ${text}\nCho biết cách đọc (romaji), cách phát âm, thứ tự nét viết, những chữ dễ nhầm với nó, và vài từ thông dụng có chữ này.`;
     case 'word':
-      return vi
-        ? `Từ tiếng Nhật: ${text}\n${compare}${compare ? 'Sau đó cho' : 'Cho'} biết cách đọc, ${compare ? '' : 'nghĩa, âm Hán Việt của các chữ kanji (nếu có), '}từ loại, vài câu ví dụ kèm bản dịch, sắc thái và cách phân biệt với từ gần nghĩa.`
-        : `Japanese word: ${text}\n${compare}${then}${compare ? 'give' : 'Give'} its reading, ${compare ? '' : 'meaning, '}part of speech, a few example sentences with translations, its nuance, and how it differs from similar words.`;
+      return `Từ tiếng Nhật: ${text}\n${compare}${compare ? 'Sau đó cho' : 'Cho'} biết cách đọc, ${compare ? '' : 'nghĩa, âm Hán Việt của các chữ kanji (nếu có), '}từ loại, vài câu ví dụ kèm bản dịch, sắc thái và cách phân biệt với từ gần nghĩa.`;
     case 'grammar': {
       const meaning = context.meaning;
       const check = meaning
-        ? vi
-          ? `Câu tiếng Nhật này được viết để diễn đạt nghĩa "${meaning}": ${text}\nKiểm tra câu có đúng ngữ pháp, tự nhiên và khớp với nghĩa đó không; nếu có chỗ sai thì chỉ ra và sửa lại.`
-          : `This Japanese sentence is meant to say "${meaning}": ${text}\nCheck whether it is grammatical, natural and matches that meaning; if anything is wrong, point it out and correct it.`
-        : vi
-          ? `Kiểm tra câu tiếng Nhật này có đúng ngữ pháp và tự nhiên không: ${text}\nNếu có chỗ sai thì chỉ ra và sửa lại.`
-          : `Check whether this Japanese sentence is grammatical and natural: ${text}\nIf anything is wrong, point it out and correct it.`;
-      const explain = vi
-        ? 'Sau đó giải thích mẫu ngữ pháp chính trong câu: cấu trúc, cách chia, sắc thái, vài câu ví dụ khác kèm bản dịch, và cách phân biệt với các mẫu gần giống.'
-        : 'Then explain the main grammar pattern in it: its structure, how to conjugate into it, its nuance, a few more example sentences with translations, and how it differs from similar patterns.';
+        ? `Câu tiếng Nhật này được viết để diễn đạt nghĩa "${meaning}": ${text}\nKiểm tra câu có đúng ngữ pháp, tự nhiên và khớp với nghĩa đó không; nếu có chỗ sai thì chỉ ra và sửa lại.`
+        : `Kiểm tra câu tiếng Nhật này có đúng ngữ pháp và tự nhiên không: ${text}\nNếu có chỗ sai thì chỉ ra và sửa lại.`;
+      const explain =
+        'Sau đó giải thích mẫu ngữ pháp chính trong câu: cấu trúc, cách chia, sắc thái, vài câu ví dụ khác kèm bản dịch, và cách phân biệt với các mẫu gần giống.';
 
       return `${check}\n${explain}`;
     }
     default:
-      return genericPrompt(text, vi, context.meaning);
+      return genericPrompt(text, context.meaning);
   }
 }
 
 /** Selected text, which may be anything: check it, then explain it. */
-function genericPrompt(text: string, vi: boolean, meaning: string | undefined) {
+function genericPrompt(text: string, meaning: string | undefined) {
   const check = meaning
-    ? vi
-      ? `Từ hoặc câu tiếng Nhật này được viết để diễn đạt nghĩa "${meaning}": ${text}\nKiểm tra xem từ vựng và ngữ pháp có đúng, tự nhiên và khớp với nghĩa đó không. Nếu có chỗ sai, thiếu tự nhiên hoặc lệch nghĩa thì chỉ ra và sửa lại.`
-      : `This Japanese word or sentence is meant to say "${meaning}": ${text}\nCheck whether the vocabulary and grammar are correct, natural and match that meaning. If anything is wrong, unnatural or off in meaning, point it out and correct it.`
-    : vi
-      ? `Kiểm tra xem từ vựng và ngữ pháp của từ hoặc câu tiếng Nhật này có đúng, tự nhiên không: ${text}\nNếu có chỗ sai hoặc thiếu tự nhiên thì chỉ ra và sửa lại.`
-      : `Check whether the vocabulary and grammar of this Japanese word or sentence are correct and natural: ${text}\nIf anything is wrong or unnatural, point it out and correct it.`;
-  const explain = vi
-    ? 'Sau đó giải thích nghĩa và cách dùng: cho nghĩa, từ loại hoặc cấu trúc, vài ví dụ, và lưu ý khi dùng.'
-    : 'Then explain its meaning and usage: include the meaning, part of speech or structure, a few examples, and usage notes.';
+    ? `Từ hoặc câu tiếng Nhật này được viết để diễn đạt nghĩa "${meaning}": ${text}\nKiểm tra xem từ vựng và ngữ pháp có đúng, tự nhiên và khớp với nghĩa đó không. Nếu có chỗ sai, thiếu tự nhiên hoặc lệch nghĩa thì chỉ ra và sửa lại.`
+    : `Kiểm tra xem từ vựng và ngữ pháp của từ hoặc câu tiếng Nhật này có đúng, tự nhiên không: ${text}\nNếu có chỗ sai hoặc thiếu tự nhiên thì chỉ ra và sửa lại.`;
+  const explain =
+    'Sau đó giải thích nghĩa và cách dùng: cho nghĩa, từ loại hoặc cấu trúc, vài ví dụ, và lưu ý khi dùng.';
   return `${check}\n${explain}`;
 }
 
@@ -355,7 +313,7 @@ const JAPANESE_TEXT = /[\u3040-\u30ff\u3400-\u9fff\uff66-\uff9f]/;
 
 /**
  * Google Translate for the text: Japanese goes into the page language;
- * anything else (a meaning in Vietnamese or English) goes into Japanese.
+ * anything else (a Vietnamese meaning) goes into Japanese.
  */
 export function googleTranslateUrl(text: string, locale: Locale) {
   const japanese = JAPANESE_TEXT.test(text);
