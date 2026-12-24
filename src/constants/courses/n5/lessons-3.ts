@@ -212,7 +212,7 @@ export const n5Lesson3: Lesson = {
     {
       word: 'じゃ',
       partOfSpeech: 'conjunction',
-      meaning: { vi: 'Thế thì. / Vậy thì.' }
+      meaning: { vi: 'thế thì, vậy thì' }
     }
   ],
   phrases: [
@@ -222,22 +222,22 @@ export const n5Lesson3: Lesson = {
       meaning: { vi: 'Xin chào quý khách. (trong cửa hàng)' }
     },
     {
-      word: 'これを ください。',
+      word: 'これをください。',
       partOfSpeech: 'expression',
       meaning: { vi: 'Cho tôi cái này.' }
     },
     {
-      word: 'これは いくらですか。',
+      word: 'これはいくらですか？',
       partOfSpeech: 'expression',
       meaning: { vi: 'Cái này bao nhiêu tiền?' }
     },
     {
-      word: 'ちょっと みせて ください。',
+      word: 'ちょっと{見|み}せてください。',
       partOfSpeech: 'expression',
       meaning: { vi: 'Cho tôi xem một chút.' }
     },
     {
-      word: 'おねがいします。',
+      word: 'お{願|ねが}いします。',
       partOfSpeech: 'expression',
       meaning: { vi: 'Làm ơn / nhờ bạn.' }
     },
@@ -257,8 +257,8 @@ export const n5Lesson3: Lesson = {
       id: 'conv-lesson3-shop',
       title: { vi: 'Ở cửa hàng' },
       speakers: [
-        { id: 'clerk', name: 'てんいん', gender: 'female' },
-        { id: 'customer', name: 'おきゃくさま', gender: 'male' }
+        { id: 'clerk', name: '店員', gender: 'female' },
+        { id: 'customer', name: '客', gender: 'male' }
       ],
       lines: [
         {
@@ -268,17 +268,17 @@ export const n5Lesson3: Lesson = {
         },
         {
           speakerId: 'customer',
-          ja: 'これは いくらですか。',
+          ja: 'これはいくらですか？',
           meaning: { vi: 'Cái này bao nhiêu tiền?' }
         },
         {
           speakerId: 'clerk',
-          ja: 'それは 3000{円|えん}です。',
-          meaning: { vi: 'Cái đó 3000 yên.' }
+          ja: 'それは{3,000|さんぜん}{円|えん}です。',
+          meaning: { vi: 'Cái đó 3.000 yên.' }
         },
         {
           speakerId: 'customer',
-          ja: 'ちょっと {見|み}せて ください。',
+          ja: 'ちょっと{見|み}せてください。',
           meaning: { vi: 'Cho tôi xem một chút.' }
         },
         {
@@ -288,7 +288,7 @@ export const n5Lesson3: Lesson = {
         },
         {
           speakerId: 'customer',
-          ja: 'これを ください。',
+          ja: 'これをください。',
           meaning: { vi: 'Cho tôi cái này.' }
         }
       ]
@@ -297,13 +297,13 @@ export const n5Lesson3: Lesson = {
       id: 'conv-lesson3-direction',
       title: { vi: 'Hỏi đường' },
       speakers: [
-        { id: 'visitor', name: 'おとこのひと', gender: 'male' },
-        { id: 'reception', name: 'うけつけ', gender: 'female' }
+        { id: 'visitor', name: '男の人', gender: 'male' },
+        { id: 'reception', name: '受付', gender: 'female' }
       ],
       lines: [
         {
           speakerId: 'visitor',
-          ja: 'すみません。トイレは どこですか。',
+          ja: 'すみません。トイレはどこですか？',
           meaning: { vi: 'Xin lỗi. Nhà vệ sinh ở đâu?' }
         },
         {
@@ -313,12 +313,12 @@ export const n5Lesson3: Lesson = {
         },
         {
           speakerId: 'visitor',
-          ja: '{会|かい}{議|ぎ}{室|しつ}は どちらですか。',
+          ja: '{会|かい}{議|ぎ}{室|しつ}はどちらですか？',
           meaning: { vi: 'Phòng họp ở đâu?' }
         },
         {
           speakerId: 'reception',
-          ja: '{会|かい}{議|ぎ}{室|しつ}は そちらです。',
+          ja: '{会|かい}{議|ぎ}{室|しつ}はそちらです。',
           meaning: { vi: 'Phòng họp ở phía đó.' }
         }
       ]
@@ -328,28 +328,28 @@ export const n5Lesson3: Lesson = {
     {
       pattern: 'ここ / そこ / あそこ / こちら / そちら / あちら',
       flashcardSentences: [
-        { ja: '{受|うけ}{付|つけ}は こちらです。', meaning: { vi: 'Quầy tiếp tân ở phía này.' } },
-        { ja: 'ここは {食|しょく}{堂|どう}です。', meaning: { vi: 'Chỗ này là nhà ăn.' } },
-        { ja: 'トイレは あそこです。', meaning: { vi: 'Nhà vệ sinh ở đằng kia.' } }
+        { ja: '{受|うけ}{付|つけ}はこちらです。', meaning: { vi: 'Quầy tiếp tân ở phía này.' } },
+        { ja: 'ここは{食|しょく}{堂|どう}です。', meaning: { vi: 'Chỗ này là nhà ăn.' } },
+        { ja: 'トイレはあそこです。', meaning: { vi: 'Nhà vệ sinh ở đằng kia.' } }
       ],
       highlights: [['ここ', 'そこ', 'あそこ'], ['こちら', 'そちら', 'あちら'], 'は', 'です'],
       clozes: [
         {
           before: '',
           answer: 'ここ',
-          after: 'は {教|きょう}{室|しつ}です。',
+          after: 'は{教|きょう}{室|しつ}です。',
           distractors: ['そこ', 'あそこ', 'これ'],
           meaning: { vi: 'Đây là phòng học. (chỗ người nói đang đứng)' }
         },
         {
           before: '',
           answer: 'あそこ',
-          after: 'は {食|しょく}{堂|どう}です。',
+          after: 'は{食|しょく}{堂|どう}です。',
           distractors: ['ここ', 'そこ', 'あれ'],
           meaning: { vi: 'Chỗ kia là nhà ăn. (xa cả hai người)' }
         },
         {
-          before: 'エレベーターは ',
+          before: 'エレベーターは',
           answer: 'こちら',
           after: 'です。',
           distractors: ['そちら', 'あちら', 'これ'],
@@ -358,53 +358,56 @@ export const n5Lesson3: Lesson = {
       ],
       title: { vi: 'ここ / そこ / あそこ / こちら / そちら / あちら' },
       explanation: {
-        vi: 'Các từ này chỉ địa điểm. ここ gần người nói, そこ gần người nghe, あそこ xa cả hai. Khi hai người ở cùng một chỗ thì ここ là chỗ cả hai đang đứng, そこ là chỗ hơi xa, あそこ là chỗ xa hẳn. こちら/そちら/あちら là dạng lịch sự và cũng dùng để chỉ phương hướng. こちら khi giới thiệu người (こちらは ～さんです) cũng chính là từ này.\nCác nhóm từ này theo cùng một kiểu:\n- Đồ vật: これ, それ, あれ.\n- Đứng trước danh từ: この, その, あの.\n- Nơi chốn: ここ, そこ, あそこ, どこ. "Đây là phòng học" thì dùng ここ, không dùng これ.\n- Phương hướng, nơi chốn lịch sự: こちら, そちら, あちら, どちら.'
+        vi: 'Các từ này chỉ địa điểm. ここ gần người nói, そこ gần người nghe, あそこ xa cả hai. Khi hai người ở cùng một chỗ thì ここ là chỗ cả hai đang đứng, そこ là chỗ hơi xa, あそこ là chỗ xa hẳn. こちら/そちら/あちら là dạng lịch sự và cũng dùng để chỉ phương hướng. こちら khi giới thiệu người (こちらは ～さんです) cũng chính là từ này.\nCác nhóm từ này theo cùng một kiểu:\n- Đồ vật: これ, それ, あれ, どれ.\n- Đứng trước danh từ: この, その, あの, どの.\n- Nơi chốn: ここ, そこ, あそこ, どこ. "Đây là phòng học" thì dùng ここ, không dùng これ.\n- Phương hướng, nơi chốn lịch sự: こちら, そちら, あちら, どちら.'
       },
       examples: [
-        { ja: 'ここは {教|きょう}{室|しつ}です。', meaning: { vi: 'Đây là phòng học.' } },
-        { ja: 'そこは {事|じ}{務|む}{所|しょ}です。', meaning: { vi: 'Đó là văn phòng.' } },
-        { ja: 'あそこは {食|しょく}{堂|どう}です。', meaning: { vi: 'Kia là nhà ăn.' } },
-        { ja: 'エレベーターは こちらです。', meaning: { vi: 'Thang máy ở phía này.' } }
+        { ja: 'ここは{教|きょう}{室|しつ}です。', meaning: { vi: 'Đây là phòng học.' } },
+        { ja: 'そこは{事|じ}{務|む}{所|しょ}です。', meaning: { vi: 'Đó là văn phòng.' } },
+        { ja: 'あそこは{食|しょく}{堂|どう}です。', meaning: { vi: 'Kia là nhà ăn.' } },
+        { ja: 'エレベーターはこちらです。', meaning: { vi: 'Thang máy ở phía này.' } }
       ]
     },
     {
       pattern: 'N は 〜です',
       flashcardSentences: [
-        { ja: '{食|しょく}{堂|どう}は 2{階|かい}です。', meaning: { vi: 'Nhà ăn ở tầng 2.' } }
+        { ja: '{食|しょく}{堂|どう}は{2|に}{階|かい}です。', meaning: { vi: 'Nhà ăn ở tầng 2.' } }
       ],
       highlights: ['は', 'です'],
       clozes: [
         {
           before: 'お{手|て}{洗|あら}い',
           answer: 'は',
-          after: ' あそこです。',
+          after: 'あそこです。',
           distractors: ['も', 'の', 'と'],
           meaning: { vi: 'Nhà vệ sinh ở đằng kia.' }
         },
         {
           before: '{電|でん}{話|わ}',
           answer: 'は',
-          after: ' 2{階|かい}です。',
+          after: '{2|に}{階|かい}です。',
           distractors: ['も', 'の', 'と'],
           meaning: { vi: 'Điện thoại ở tầng 2.' }
         },
         {
           before: '{山|やま}{田|だ}さん',
           answer: 'は',
-          after: ' {事|じ}{務|む}{所|しょ}です。',
+          after: '{事|じ}{務|む}{所|しょ}です。',
           distractors: ['も', 'の', 'と'],
           meaning: { vi: 'Anh Yamada đang ở văn phòng.' }
         }
       ],
       title: { vi: 'Danh từ は です (địa điểm)' },
       explanation: {
-        vi: 'N は (nơi chốn) です: N ở (nơi chốn). Vật hoặc người đứng trước với は, nơi chốn đứng trước です. Đây là cách trả lời câu hỏi どこですか. Số tầng ghép với {階|かい}. Một số tầng bị biến âm, như 1{階|かい} いっかい, 3{階|がい} さんがい (xem phần Tham khảo).'
+        vi: 'N は (nơi chốn) です: N ở (nơi chốn). Vật hoặc người đứng trước với は, nơi chốn đứng trước です. Đây là cách trả lời câu hỏi どこですか. Số tầng ghép với {階|かい}. Một số tầng bị biến âm: 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい) và 10 (じゅっかい).'
       },
       examples: [
-        { ja: 'お{手|て}{洗|あら}いは あそこです。', meaning: { vi: 'Nhà vệ sinh ở đằng kia.' } },
-        { ja: '{電|でん}{話|わ}は ２{階|かい}です。', meaning: { vi: 'Điện thoại ở tầng hai.' } },
+        { ja: 'お{手|て}{洗|あら}いはあそこです。', meaning: { vi: 'Nhà vệ sinh ở đằng kia.' } },
         {
-          ja: '{山|やま}{田|だ}さんは {事|じ}{務|む}{所|しょ}です。',
+          ja: '{電|でん}{話|わ}は{2|に}{階|かい}です。',
+          meaning: { vi: 'Điện thoại ở tầng hai.' }
+        },
+        {
+          ja: '{山|やま}{田|だ}さんは{事|じ}{務|む}{所|しょ}です。',
           meaning: { vi: 'Anh Yamada ở văn phòng.' }
         }
       ]
@@ -413,11 +416,11 @@ export const n5Lesson3: Lesson = {
       pattern: 'N は どこ / どちら ですか',
       flashcardSentences: [
         {
-          ja: '{会|かい}{議|ぎ}{室|しつ}は どこですか。',
+          ja: '{会|かい}{議|ぎ}{室|しつ}はどこですか？',
           meaning: { vi: 'Phòng họp ở đâu? (hỏi bình thường, không phải cách hỏi lịch sự hơn)' }
         },
         {
-          ja: 'エレベーターは どちらですか。',
+          ja: 'エレベーターはどちらですか？',
           meaning: { vi: 'Thang máy ở đâu ạ? (hỏi lịch sự)' }
         },
         { ja: 'あそこです。', meaning: { vi: 'Ở đằng kia. (trả lời câu "Phòng họp ở đâu?")' } },
@@ -426,23 +429,23 @@ export const n5Lesson3: Lesson = {
       highlights: [['どこ', 'どちら'], 'は', 'です', 'か'],
       clozes: [
         {
-          before: 'お{手|て}{洗|あら}いは ',
+          before: 'お{手|て}{洗|あら}いは',
           answer: 'どこ',
-          after: 'ですか。',
+          after: 'ですか？',
           distractors: ['だれ', '{何|なん}', 'いくら'],
           meaning: { vi: 'Nhà vệ sinh ở đâu?' }
         },
         {
-          before: 'エレベーターは ',
+          before: 'エレベーターは',
           answer: 'どちら',
-          after: 'ですか。',
+          after: 'ですか？',
           distractors: ['だれ', '{何|なん}', 'いくら'],
           meaning: { vi: 'Thang máy ở phía nào ạ? (hỏi lịch sự)' }
         },
         {
-          before: '{会|かい}{議|ぎ}{室|しつ}は ',
+          before: '{会|かい}{議|ぎ}{室|しつ}は',
           answer: 'どこ',
-          after: 'ですか。',
+          after: 'ですか？',
           distractors: ['だれ', '{何|なん}', 'いくら'],
           meaning: { vi: 'Phòng họp ở đâu?' }
         }
@@ -455,7 +458,7 @@ export const n5Lesson3: Lesson = {
       answers: {
         examples: [
           {
-            ja: 'お{手|て}{洗|あら}いは どこですか。',
+            ja: 'お{手|て}{洗|あら}いはどこですか？',
             meaning: { vi: 'Nhà vệ sinh ở đâu?' },
 
             dialogueGroup: 'qa-3-3-1',
@@ -468,13 +471,13 @@ export const n5Lesson3: Lesson = {
             speaker: { name: '店員', gender: 'female' }
           },
           {
-            ja: '{会|かい}{社|しゃ}は どちらですか。',
+            ja: '{会|かい}{社|しゃ}はどちらですか？',
             meaning: { vi: 'Anh/chị làm ở công ty nào?' },
             dialogueGroup: 'qa-3-3-2',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
-            ja: 'IMCです。',
+            ja: '{IMC|アイエムシー}です。',
             meaning: { vi: 'Công ty IMC.' },
             dialogueGroup: 'qa-3-3-2',
             speaker: { name: 'ミラー', gender: 'male' }
@@ -485,65 +488,65 @@ export const n5Lesson3: Lesson = {
     {
       pattern: 'どこ の N ですか',
       flashcardSentences: [
-        { ja: 'それは どこの ワインですか。', meaning: { vi: 'Đó là rượu vang của nước nào?' } },
+        { ja: 'それはどこのワインですか？', meaning: { vi: 'Đó là rượu vang của nước nào?' } },
         {
-          ja: 'フランスの ワインです。',
-          meaning: { vi: 'Là rượu vang của Pháp. (trả lời câu "Đó là rượu vang của nước nào?")' }
+          ja: 'アメリカのワインです。',
+          meaning: { vi: 'Là rượu vang của Mỹ. (trả lời câu "Đó là rượu vang của nước nào?")' }
         }
       ],
       highlights: ['どこ', 'の', 'です', 'か'],
       clozes: [
         {
-          before: 'これは ',
+          before: 'これは',
           answer: 'どこの',
-          after: ' コンピューターですか。',
+          after: 'コンピューターですか？',
           distractors: ['だれの', '{何|なん}の', 'どこ'],
           meaning: { vi: 'Đây là máy tính của hãng nào?' }
         },
         {
-          before: 'それは ',
+          before: 'それは',
           answer: 'どこの',
-          after: ' {車|くるま}ですか。',
+          after: '{車|くるま}ですか？',
           distractors: ['だれの', '{何|なん}の', 'どこ'],
           meaning: { vi: 'Đó là xe của nước nào?' }
         },
         {
-          before: 'これは ',
+          before: 'これは',
           answer: 'どこの',
-          after: ' ワインですか。',
+          after: 'ワインですか？',
           distractors: ['だれの', '{何|なん}の', 'どこ'],
           meaning: { vi: 'Đây là rượu vang của nước nào?' }
         }
       ],
       title: { vi: 'Xuất xứ (どこの)' },
       explanation: {
-        vi: 'Khi N1 là nước hoặc công ty và N2 là sản phẩm, の nối nguồn gốc với đồ vật. どこの hỏi đồ vật đến từ nước hoặc hãng nào. Khi trả lời có thể bỏ N2: {日|に}{本|ほん}のです (là hàng Nhật). Khi danh từ đã nêu ở đầu câu thì câu hỏi cũng bỏ N2: この ワインは どこのですか.'
+        vi: 'Trong N1 の N2, khi N1 là nước hoặc công ty và N2 là sản phẩm, の nối nguồn gốc với đồ vật. どこの hỏi đồ vật đến từ nước hoặc hãng nào. Khi trả lời có thể bỏ N2: {日|に}{本|ほん}のです (là hàng Nhật). Khi danh từ đã nêu ở đầu câu thì câu hỏi cũng bỏ N2: この ワインは どこのですか.'
       },
       examples: [],
       answers: {
         examples: [
           {
-            ja: 'これは どこの コンピューターですか。',
+            ja: 'これはどこのコンピューターですか？',
             meaning: { vi: 'Đây là máy tính của nước/hãng nào?' },
             dialogueGroup: 'qa-3-4-1',
             speaker: { name: 'トム', gender: 'male' }
           },
           {
-            ja: 'さくら {電|でん}{気|き}の コンピューターです。',
+            ja: 'さくら{電|でん}{気|き}のコンピューターです。',
             meaning: { vi: 'Là máy tính của công ty điện Sakura.' },
 
             dialogueGroup: 'qa-3-4-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
-            ja: 'これは どこの {車|くるま}ですか。',
+            ja: 'これはどこの{車|くるま}ですか？',
             meaning: { vi: 'Đây là xe của nước nào?' },
 
             dialogueGroup: 'qa-3-4-2',
             speaker: { name: 'リン', gender: 'female' }
           },
           {
-            ja: '{日|に}{本|ほん}の {車|くるま}です。',
+            ja: '{日|に}{本|ほん}の{車|くるま}です。',
             meaning: { vi: 'Là xe của Nhật.' },
 
             dialogueGroup: 'qa-3-4-2',
@@ -556,7 +559,7 @@ export const n5Lesson3: Lesson = {
       pattern: 'お + N',
       flashcardSentences: [
         {
-          ja: 'お{名|な}{前|まえ}は {何|なん}ですか。',
+          ja: 'お{名|な}{前|まえ}は{何|なん}ですか？',
           meaning: { vi: 'Tên của bạn là gì? (hỏi lịch sự)' }
         }
       ],
@@ -565,21 +568,21 @@ export const n5Lesson3: Lesson = {
         {
           before: '',
           answer: 'お',
-          after: '{国|くに}は どちらですか。',
+          after: '{国|くに}はどちらですか？',
           distractors: ['ご', 'の', 'も'],
           meaning: { vi: 'Anh/chị đến từ nước nào ạ?' }
         },
         {
           before: '',
           answer: 'お',
-          after: '{手|て}{洗|あら}いは あそこです。',
+          after: '{手|て}{洗|あら}いはあそこです。',
           distractors: ['ご', 'の', 'も'],
           meaning: { vi: 'Nhà vệ sinh ở đằng kia.' }
         },
         {
           before: '',
           answer: 'お',
-          after: '{国|くに}は アメリカですか。',
+          after: '{国|くに}はアメリカですか？',
           distractors: ['ご', 'の', 'も'],
           meaning: { vi: 'Anh/chị là người Mỹ phải không ạ?' }
         }
@@ -589,7 +592,7 @@ export const n5Lesson3: Lesson = {
         vi: 'Thêm お trước từ liên quan đến người nghe hoặc người thứ ba để bày tỏ sự kính trọng, không dùng cho mình. Không phải danh từ nào cũng thêm được (không nói おかいしゃ), nên hãy học theo từng từ. Vài từ luôn có sẵn お dù nói về ai, như お{手|て}{洗|あら}い, お{土|み}{産|やげ}.'
       },
       examples: [
-        { ja: 'お{国|くに}は どちらですか。', meaning: { vi: 'Anh/Chị là người nước nào?' } }
+        { ja: 'お{国|くに}はどちらですか？', meaning: { vi: 'Anh/Chị là người nước nào?' } }
       ]
     }
   ],
@@ -597,43 +600,46 @@ export const n5Lesson3: Lesson = {
     {
       id: 'reading-1',
       title: { vi: 'Ở cửa hàng' },
-      titleJa: 'いくらですか',
+      titleJa: 'いくらですか？',
 
       lines: [
         {
-          ja: 'すみません、その {靴|くつ}は いくらですか。',
-          meaning: { vi: 'Xin lỗi, đôi giày đó bao nhiêu tiền?' }
+          ja: 'すみません。その{靴|くつ}はいくらですか？',
+          meaning: { vi: 'Xin lỗi. Đôi giày đó bao nhiêu tiền?' }
         },
-        { ja: 'これですか。8000{円|えん}です。', meaning: { vi: 'Đôi này à? 8000 yên.' } },
-        { ja: 'じゃ、それを ください。', meaning: { vi: 'Vậy cho tôi đôi đó.' } },
-        { ja: 'どうも ありがとうございます。', meaning: { vi: 'Cảm ơn quý khách.' } }
+        {
+          ja: 'これですか？{8,000|はっせん}{円|えん}です。',
+          meaning: { vi: 'Đôi này à? 8.000 yên.' }
+        },
+        { ja: 'じゃ、それをください。', meaning: { vi: 'Vậy cho tôi đôi đó.' } },
+        { ja: 'どうもありがとうございます。', meaning: { vi: 'Cảm ơn quý khách.' } }
       ],
       questions: [
         {
           id: 'q1',
           question: { vi: 'Đôi giày bao nhiêu tiền?' },
-          ja: '{靴|くつ}は いくらですか。',
+          ja: '{靴|くつ}はいくらですか？',
 
           choices: [
             {
               id: 'a',
-              label: { vi: '8000 yên' },
-              ja: '8000{円|えん}'
+              label: { vi: '8.000 yên' },
+              ja: '{8,000|はっせん}{円|えん}'
             },
             {
               id: 'b',
-              label: { vi: '5000 yên' },
-              ja: '5000{円|えん}'
+              label: { vi: '5.000 yên' },
+              ja: '{5,000|ごせん}{円|えん}'
             },
             {
               id: 'c',
-              label: { vi: '3000 yên' },
-              ja: '3000{円|えん}'
+              label: { vi: '3.000 yên' },
+              ja: '{3,000|さんぜん}{円|えん}'
             },
             {
               id: 'd',
-              label: { vi: '1000 yên' },
-              ja: '1000{円|えん}'
+              label: { vi: '1.000 yên' },
+              ja: '{1,000|せん}{円|えん}'
             }
           ],
           correctId: 'a'
@@ -646,22 +652,22 @@ export const n5Lesson3: Lesson = {
             {
               id: 'a',
               label: { vi: 'Cho tôi cái đó.' },
-              ja: 'それを ください'
+              ja: 'それをください。'
             },
             {
               id: 'b',
               label: { vi: 'Cho tôi xem một chút.' },
-              ja: 'ちょっと みせて ください'
+              ja: 'ちょっと{見|み}せてください。'
             },
             {
               id: 'c',
               label: { vi: 'Cái này bao nhiêu tiền?' },
-              ja: 'これは いくらですか'
+              ja: 'これはいくらですか？'
             },
             {
               id: 'd',
               label: { vi: 'Xin chào quý khách.' },
-              ja: 'いらっしゃいませ'
+              ja: 'いらっしゃいませ。'
             }
           ],
           correctId: 'a'
@@ -671,14 +677,14 @@ export const n5Lesson3: Lesson = {
     {
       id: 'reading-2',
       title: { vi: 'Hỏi đường' },
-      titleJa: '{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}は どこですか',
+      titleJa: '{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}はどこですか？',
       lines: [
         {
-          ja: 'すみません。{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}は どこですか。',
+          ja: 'すみません。{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}はどこですか？',
           meaning: { vi: 'Xin lỗi. Máy bán hàng tự động ở đâu?' }
         },
         { ja: '{地|ち}{下|か}です。', meaning: { vi: 'Ở tầng hầm.' } },
-        { ja: 'エスカレーターは どちらですか。', meaning: { vi: 'Thang cuốn ở phía nào ạ?' } },
+        { ja: 'エスカレーターはどちらですか？', meaning: { vi: 'Thang cuốn ở phía nào ạ?' } },
         { ja: 'こちらです。', meaning: { vi: 'Ở phía này.' } },
         { ja: 'どうも。', meaning: { vi: 'Cảm ơn.' } }
       ],
@@ -686,11 +692,11 @@ export const n5Lesson3: Lesson = {
         {
           id: 'q1',
           question: { vi: 'Máy bán hàng tự động ở đâu?' },
-          ja: '{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}は どこですか。',
+          ja: '{自|じ}{動|どう}{販|はん}{売|ばい}{機|き}はどこですか？',
           choices: [
-            { id: 'a', label: { vi: 'Tầng 1' }, ja: '1{階|かい}です' },
+            { id: 'a', label: { vi: 'Tầng 1' }, ja: '{1階|いっかい}です' },
             { id: 'b', label: { vi: 'Tầng hầm' }, ja: '{地|ち}{下|か}です' },
-            { id: 'c', label: { vi: 'Tầng 2' }, ja: '2{階|かい}です' },
+            { id: 'c', label: { vi: 'Tầng 2' }, ja: '{2|に}{階|かい}です' },
             { id: 'd', label: { vi: 'Sảnh' }, ja: 'ロビーです' }
           ],
           correctId: 'b'
@@ -698,7 +704,7 @@ export const n5Lesson3: Lesson = {
         {
           id: 'q2',
           question: { vi: 'Thang cuốn ở phía nào?' },
-          ja: 'エスカレーターは どちらですか。',
+          ja: 'エスカレーターはどちらですか？',
           choices: [
             {
               id: 'a',
@@ -710,7 +716,7 @@ export const n5Lesson3: Lesson = {
               label: { vi: 'Phía kia (あちら)' },
               ja: 'あちらです'
             },
-            { id: 'c', label: { vi: 'Tầng 2' }, ja: '2{階|かい}です' },
+            { id: 'c', label: { vi: 'Tầng 2' }, ja: '{2|に}{階|かい}です' },
             {
               id: 'd',
               label: { vi: 'Phía này (こちら)' },
@@ -724,19 +730,22 @@ export const n5Lesson3: Lesson = {
     {
       id: 'reading-3',
       title: { vi: 'Trong tòa nhà' },
-      titleJa: 'ここは {受|うけ}{付|つけ}です',
+      titleJa: 'ここは{受|うけ}{付|つけ}です',
 
       lines: [
-        { ja: 'ここは {受|うけ}{付|つけ}です。', meaning: { vi: 'Đây là quầy tiếp tân.' } },
-        { ja: '{食|しょく}{堂|どう}は あそこです。', meaning: { vi: 'Nhà ăn ở đằng kia.' } },
-        { ja: '{教|きょう}{室|しつ}は 2{階|かい}です。', meaning: { vi: 'Phòng học ở tầng 2.' } },
-        { ja: 'エレベーターは こちらです。', meaning: { vi: 'Thang máy ở phía này.' } }
+        { ja: 'ここは{受|うけ}{付|つけ}です。', meaning: { vi: 'Đây là quầy tiếp tân.' } },
+        { ja: '{食|しょく}{堂|どう}はあそこです。', meaning: { vi: 'Nhà ăn ở đằng kia.' } },
+        {
+          ja: '{教|きょう}{室|しつ}は{2|に}{階|かい}です。',
+          meaning: { vi: 'Phòng học ở tầng 2.' }
+        },
+        { ja: 'エレベーターはこちらです。', meaning: { vi: 'Thang máy ở phía này.' } }
       ],
       questions: [
         {
           id: 'q1',
           question: { vi: 'Nhà ăn ở đâu?' },
-          ja: '{食|しょく}{堂|どう}は どこですか。',
+          ja: '{食|しょく}{堂|どう}はどこですか？',
 
           choices: [
             {
@@ -753,7 +762,7 @@ export const n5Lesson3: Lesson = {
             {
               id: 'd',
               label: { vi: 'Tầng 2' },
-              ja: '2{階|かい}です'
+              ja: '{2|に}{階|かい}です'
             }
           ],
           correctId: 'a'
@@ -761,18 +770,18 @@ export const n5Lesson3: Lesson = {
         {
           id: 'q2',
           question: { vi: 'Phòng học ở tầng mấy?' },
-          ja: '{教|きょう}{室|しつ}は {何|なん}{階|がい}ですか。',
+          ja: '{教|きょう}{室|しつ}は{何|なん}{階|がい}ですか？',
 
           choices: [
             {
               id: 'a',
               label: { vi: 'Tầng 2' },
-              ja: '2{階|かい}'
+              ja: '{2|に}{階|かい}'
             },
             {
               id: 'b',
               label: { vi: 'Tầng 1' },
-              ja: '1{階|かい}'
+              ja: '{1階|いっかい}'
             },
             {
               id: 'c',
@@ -782,7 +791,7 @@ export const n5Lesson3: Lesson = {
             {
               id: 'd',
               label: { vi: 'Tầng 3' },
-              ja: '3{階|がい}'
+              ja: '{3階|さんがい}'
             }
           ],
           correctId: 'a'
@@ -791,179 +800,6 @@ export const n5Lesson3: Lesson = {
     }
   ],
   reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Sơ đồ tầng cửa hàng bách hóa' },
-      layout: 'stacked',
-      intro: {
-        vi: 'Bố trí tầng thường gặp trong cửa hàng bách hóa (デパート) ở Nhật. Thứ tự các từ trong một tầng giống thứ tự nghĩa bên dưới.'
-      },
-      rows: [
-        {
-          number: '{屋|おく}{上|じょう}',
-          numberMeaning: { vi: 'Tầng thượng' },
-
-          ja: '{遊|ゆう}{園|えん}{地|ち}',
-
-          meaning: { vi: 'Công viên giải trí' }
-        },
-        {
-          number: '8{階|かい}',
-          numberMeaning: { vi: 'Tầng 8' },
-
-          ja: 'レストラン・{催|もよお}し{物|もの}{会|かい}{場|じょう}',
-
-          meaning: { vi: 'Nhà hàng, phòng tổ chức sự kiện' }
-        },
-        {
-          number: '7{階|かい}',
-          numberMeaning: { vi: 'Tầng 7' },
-
-          ja: '{時|と}{計|けい}・{眼|め}{鏡|がね}',
-
-          meaning: { vi: 'Đồng hồ, kính mắt' }
-        },
-        {
-          number: '6{階|かい}',
-          numberMeaning: { vi: 'Tầng 6' },
-
-          ja: 'スポーツ{用|よう}{品|ひん}・{旅|りょ}{行|こう}{用|よう}{品|ひん}',
-
-          meaning: { vi: 'Dụng cụ thể thao, đồ du lịch' }
-        },
-        {
-          number: '5{階|かい}',
-          numberMeaning: { vi: 'Tầng 5' },
-
-          ja: '{子|こ}ども{服|ふく}・おもちゃ・{本|ほん}・{文|ぶん}{房|ぼう}{具|ぐ}',
-
-          meaning: { vi: 'Quần áo trẻ em, đồ chơi, sách, văn phòng phẩm' }
-        },
-        {
-          number: '4{階|かい}',
-          numberMeaning: { vi: 'Tầng 4' },
-
-          ja: '{家|か}{具|ぐ}・{食|しょっ}{器|き}・{電|でん}{化|か}{製|せい}{品|ひん}',
-
-          meaning: { vi: 'Nội thất, bát đũa, đồ điện gia dụng' }
-        },
-        {
-          number: '3{階|がい}',
-          numberMeaning: { vi: 'Tầng 3' },
-
-          ja: '{紳|しん}{士|し}{服|ふく}',
-
-          meaning: { vi: 'Quần áo nam' }
-        },
-        {
-          number: '2{階|かい}',
-          numberMeaning: { vi: 'Tầng 2' },
-
-          ja: '{婦|ふ}{人|じん}{服|ふく}',
-
-          meaning: { vi: 'Quần áo nữ' }
-        },
-        {
-          number: '1{階|かい}',
-          numberMeaning: { vi: 'Tầng 1' },
-
-          ja: '{靴|くつ}・かばん・アクセサリー・{化|け}{粧|しょう}{品|ひん}',
-
-          meaning: { vi: 'Giày, túi xách, phụ kiện, mỹ phẩm' }
-        },
-        {
-          number: '{地|ち}{下|か}1{階|かい}',
-          numberMeaning: { vi: 'Tầng hầm 1' },
-
-          ja: '{食|しょく}{品|ひん}',
-
-          meaning: { vi: 'Thực phẩm' }
-        },
-        {
-          number: '{地|ち}{下|か}2{階|かい}',
-          numberMeaning: { vi: 'Tầng hầm 2' },
-
-          ja: '{駐|ちゅう}{車|しゃ}{場|じょう}',
-
-          meaning: { vi: 'Bãi đỗ xe' }
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Tầng (thuật ngữ)' },
-      intro: {
-        vi: 'Số + かい. Biến âm ở tầng 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい) và 10 (じゅっかい). "Tầng mấy" đọc là なんがい, cũng có người đọc なんかい.'
-      },
-      items: [
-        {
-          word: '{屋|おく}{上|じょう}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'tầng thượng, sân thượng' }
-        },
-        {
-          word: '{地|ち}{下|か}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'tầng hầm, dưới mặt đất' }
-        },
-        {
-          word: '2{階|かい}',
-          reading: 'にかい',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'tầng 2' }
-        },
-        {
-          word: '3{階|がい}',
-          reading: 'さんがい',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'tầng 3' }
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Địa điểm quanh phố' },
-      items: [
-        {
-          word: '{銀|ぎん}{行|こう}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'ngân hàng' }
-        },
-        {
-          word: '{郵|ゆう}{便|びん}{局|きょく}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'bưu điện' }
-        },
-        {
-          word: '{駅|えき}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'nhà ga' }
-        },
-        {
-          word: '{図|と}{書|しょ}{館|かん}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'thư viện' }
-        },
-        {
-          word: 'デパート',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'department store - cửa hàng bách hóa' }
-        },
-        {
-          word: 'スーパー',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'supermarket - siêu thị' }
-        }
-      ]
-    },
     {
       kind: 'vocab',
       title: { vi: 'Số lớn (cho giá tiền)' },
@@ -1017,49 +853,6 @@ export const n5Lesson3: Lesson = {
           partOfSpeech: 'noun',
 
           meaning: { vi: '10.000' }
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Địa danh' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: 'イタリア',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Italy - Ý' }
-        },
-        {
-          word: 'スイス',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Switzerland - Thụy Sĩ' }
-        },
-        {
-          word: 'フランス',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'France - Pháp' }
-        },
-        {
-          word: 'ジャカルタ',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Jakarta - Gia-các-ta' }
-        },
-        {
-          word: 'バンコク',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Bangkok - Băng-cốc' }
-        },
-        {
-          word: 'ベルリン',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Berlin - Béc-lin' }
-        },
-        {
-          word: '{新|しん}{大|おお}{阪|さか}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'Shin-Osaka (ga ở Osaka)' }
         }
       ]
     }

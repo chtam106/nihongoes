@@ -290,7 +290,8 @@ export type ReferenceAddressGroup = {
   title: ViText;
   intro?: ViText;
   sample: { ja: RubyText };
-  parts: ReferenceAddressPart[];
+  /** Left out when the sample address says enough. */
+  parts?: ReferenceAddressPart[];
 };
 
 /** Japanese text cell for reference tables (country / person / language). */

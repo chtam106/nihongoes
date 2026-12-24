@@ -2,12 +2,35 @@
 
 A free, Vietnamese-only site for learning Japanese, from kana to JLPT courses. It is a Next.js App Router app deployed on Vercel. Site content and UI are written in Vietnamese only, never English (per the user's choice, to save tokens). See `README.md` for setup, CI and the release flow.
 
-Project rules live in `.claude/rules/`:
+Project rules live in `.claude/rules/`, one file per topic. Two are always loaded, the others load when a file they cover is opened:
 
-- `project-conventions.md`: workflow, Git and deploy, i18n, audio, lint (always loaded)
+- `project-conventions.md`: Vietnamese only, Git and deploy, tooling, secrets, free tiers, lint, types (always loaded)
 - `remember-learnings.md`: how to save what the user teaches (always loaded)
-- `page-structure.md`: route folder layout (loads for `src/app/**`)
-- `n5-course.md`: shared course engine (loads for `src/features/course/**` and `src/constants/courses/**`)
-- `n4-course.md`: N4 lesson authoring (loads for `src/constants/courses/n4/**`)
+
+Course content:
+
+- `course-lessons.md`: writing a lesson of any level (completeness, data, reference, reading)
+- `n5-course.md`, `n4-course.md`: only what is special to that level
+- `vietnamese-copy.md`: natural Vietnamese, word meanings, loanwords
+- `japanese-punctuation.md`: spaces, punctuation and numbers in lesson data
+- `ruby.md`: furigana markup and how Japanese words are shown
+- `grammar.md`: grammar points, highlighting, form tables
+- `kanji.md`: kanji tracks, radicals, cards
+- `mock-tests.md`, `listening.md`: JLPT mock tests, listening practice
+- `learner-check.md`: review by `lesson-qa` and the learner agent
+
+Pages and code:
+
+- `design.md`: colors, cards, text sizes, buttons, hints, page layout
+- `navigation.md`: routes, SEO, drawer menu, home page
+- `course-pages.md`: course views and their wiring
+- `page-structure.md`: route folder layout
+- `quiz.md`: answer colors, progress, result screens
+- `flashcards.md`: collections, daily review, `/vocabulary`
+- `account-sync.md`: sign-in and sync
+- `audio.md`, `voicevox-tts-pipeline.md`: speech, VOICEVOX clips
+- `storybook.md`: stories
+
+Before a change, open the rule files of its topic even when they have not loaded by themselves.
 
 When the user teaches a lasting convention, update the matching rule file. Do not keep it only in chat or in the per-machine memory folder.

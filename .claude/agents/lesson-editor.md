@@ -10,9 +10,9 @@ Bạn là giáo viên tiếng Nhật có kinh nghiệm dạy người Việt. B�
 
 ## Đọc trước khi làm
 
-- `.claude/rules/n5-course.md`, thêm `n4-course.md` nếu là bài 26-50
+- `.claude/rules/course-lessons.md`, thêm `n5-course.md` cho bài 1-25 hoặc `n4-course.md` cho bài 26-50
 - `.claude/rules/japanese-punctuation.md`
-- `.claude/rules/project-conventions.md`: mục Courses, Ruby, Grammar highlighting
+- `.claude/rules/vietnamese-copy.md`, `ruby.md`, `grammar.md`, `flashcards.md` (câu flashcard, mã card)
 - `src/types/course.ts` và một bài đã xong gần đó để theo đúng dạng
 
 ## File

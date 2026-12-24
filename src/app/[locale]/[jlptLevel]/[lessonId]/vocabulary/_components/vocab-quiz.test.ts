@@ -12,7 +12,7 @@ import {
 
 const course = getCourse('n5');
 const lesson1 = course.lessons[0]!;
-const lesson2 = course.lessons[1]!;
+const lesson3 = course.lessons[2]!;
 
 function item(
   surface: string,
@@ -33,22 +33,21 @@ describe('buildVocabEntries', () => {
   });
 
   it('excludes reference vocabulary by default', () => {
-    const entries = buildVocabEntries(lesson1, 'vi');
+    const entries = buildVocabEntries(lesson3, 'vi');
 
-    expect(entries.some((entry) => entry.surface === '公務員')).toBe(false);
+    expect(entries.some((entry) => entry.surface === '百')).toBe(false);
   });
 
   it('includes quiz-eligible reference vocabulary when opted in', () => {
-    const entries = buildVocabEntries(lesson1, 'vi', true);
+    const entries = buildVocabEntries(lesson3, 'vi', true);
 
-    expect(entries.some((entry) => entry.surface === '公務員')).toBe(true);
+    expect(entries.some((entry) => entry.surface === '百')).toBe(true);
   });
 
-  it('never includes reference-only groups such as surname lists', () => {
-    const entries = buildVocabEntries(lesson2, 'vi', true);
+  it('never includes reference-only groups such as the number list', () => {
+    const entries = buildVocabEntries(lesson1, 'vi', true);
 
-    expect(entries.some((entry) => entry.surface === '佐藤')).toBe(false);
-    expect(entries.some((entry) => entry.surface === '消しゴム')).toBe(true);
+    expect(entries.some((entry) => entry.surface === '一')).toBe(false);
   });
 
   it('includes useful phrases in the quiz pool', () => {

@@ -82,7 +82,7 @@ export function SentenceWritingPrompt({
     }
 
     const { text, ruby } = rubyTextParts(item.ja);
-    setStatus(isSentenceCorrect(value, text, ruby) ? 'correct' : 'wrong');
+    setStatus(isSentenceCorrect(value, text, ruby, item.prompt.vi) ? 'correct' : 'wrong');
   };
 
   return (

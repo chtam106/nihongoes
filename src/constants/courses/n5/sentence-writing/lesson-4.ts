@@ -23,16 +23,16 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
           ja: '{今|いま}{何|なん}{時|じ}ですか？'
         },
         {
-          prompt: { vi: 'Bây giờ ở Tokyo là mấy giờ?' },
+          prompt: { vi: 'Tokyo bây giờ là mấy giờ?' },
           ja: '{東|とう}{京|きょう}は{今|いま}{何|なん}{時|じ}ですか？'
         },
         {
-          prompt: { vi: 'Bây giờ ở London là 8 giờ sáng.' },
-          ja: 'ロンドンは{今|いま}{午|ご}{前|ぜん}{8|はち}{時|じ}です。'
+          prompt: { vi: 'Nhật Bản bây giờ là 8 giờ sáng.' },
+          ja: '{日|に}{本|ほん}は{今|いま}{午|ご}{前|ぜん}{8|はち}{時|じ}です。'
         },
         {
-          prompt: { vi: 'Bây giờ ở Bắc Kinh là 3 giờ chiều.' },
-          ja: 'ペキンは{今|いま}{午|ご}{後|ご}{3|さん}{時|じ}です。'
+          prompt: { vi: 'Việt Nam bây giờ là 3 giờ chiều.' },
+          ja: 'ベトナムは{今|いま}{午|ご}{後|ご}{3|さん}{時|じ}です。'
         }
       ]
     },
@@ -70,14 +70,14 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { vi: 'Tối qua anh có học bài không? (tối qua: きのうの 晩) ...Có, tôi đã học.' },
-          ja: 'きのうの{晩|ばん}{勉|べん}{強|きょう}しましたか？……はい、{勉|べん}{強|きょう}しました。'
+          ja: 'きのうの{晩|ばん}、{勉|べん}{強|きょう}しましたか？……はい、{勉|べん}{強|きょう}しました。'
         },
         {
           prompt: { vi: 'Ngày mai bạn có làm việc không?' },
           ja: 'あした{働|はたら}きますか？'
         },
         {
-          prompt: { vi: 'Thứ Bảy anh cũng làm việc à? ...Không, tôi nghỉ.' },
+          prompt: { vi: 'Thứ bảy anh cũng làm việc à? ...Không, tôi nghỉ.' },
           ja: '{土|ど}{曜|よう}{日|び}も{働|はたら}きますか？……いいえ、{休|やす}みます。'
         },
         {
@@ -98,8 +98,8 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
           ja: '{月|げつ}{曜|よう}{日|び}に{働|はたら}きます。'
         },
         {
-          prompt: { vi: 'Hôm nay cuộc họp kết thúc lúc 3 giờ.' },
-          ja: '{今日|きょう}{会|かい}{議|ぎ}は{3|さん}{時|じ}に{終|お}わります。'
+          prompt: { vi: 'Cuộc họp hôm nay kết thúc lúc 3 giờ.' },
+          ja: '{今日|きょう}の{会|かい}{議|ぎ}は{3|さん}{時|じ}に{終|お}わります。'
         },
         {
           prompt: { vi: 'Tối nay tôi ngủ lúc 10 giờ.' },
@@ -148,11 +148,11 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
           ja: '{銀|ぎん}{行|こう}の{休|やす}みは{土|ど}{曜|よう}{日|び}と{日|にち}{曜|よう}{日|び}です。'
         },
         {
-          prompt: { vi: 'Tôi học vào thứ hai và thứ năm.' },
+          prompt: { vi: 'Tôi học vào thứ hai và thứ năm. (dùng に)' },
           ja: '{月|げつ}{曜|よう}{日|び}と{木|もく}{曜|よう}{日|び}に{勉|べん}{強|きょう}します。'
         },
         {
-          prompt: { vi: 'Tôi làm việc vào thứ ba và thứ sáu.' },
+          prompt: { vi: 'Tôi làm việc vào thứ ba và thứ sáu. (dùng に)' },
           ja: '{火|か}{曜|よう}{日|び}と{金|きん}{曜|よう}{日|び}に{働|はたら}きます。'
         },
         {

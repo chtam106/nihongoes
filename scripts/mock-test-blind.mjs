@@ -1,6 +1,6 @@
 /**
  * Writes the mock tests without their answers, for the blind check a new or edited test needs
- * before it ships (see "Mock tests" in .claude/rules/project-conventions.md). The answer key goes
+ * before it ships (see "Mock tests" in .claude/rules/mock-tests.md). The answer key goes
  * to a folder of its own, so the solver can be given the paper only.
  *
  *   node scripts/mock-test-blind.mjs <out-dir>            (every test)

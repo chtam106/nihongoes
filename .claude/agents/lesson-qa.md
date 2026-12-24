@@ -11,9 +11,9 @@ Bạn là tổng biên tập giáo trình tiếng Nhật cho người Việt. B�
 
 ## Đọc trước khi soát
 
-- `.claude/rules/n5-course.md`, thêm `n4-course.md` nếu là bài 26-50
+- `.claude/rules/course-lessons.md`, `vietnamese-copy.md`, `grammar.md`, `ruby.md`, `flashcards.md` (câu flashcard, mã card), thêm `n5-course.md` cho bài 1-25 hoặc `n4-course.md` cho bài 26-50
 - `.claude/rules/japanese-punctuation.md` cho bài học
-- `.claude/rules/project-conventions.md`: mục Mock tests hoặc Listening practice khi soát hai loại đó
+- `.claude/rules/mock-tests.md` hoặc `listening.md` khi soát hai loại đó
 - `.learners/bo-qua.md` nếu có: các góp ý người dùng đã bỏ qua, đừng nêu lại
 
 Bỏ qua khối `reference` (phần Tham khảo) ở MỌI bài: không soát, không so với PDF, không báo lỗi. Chỉ mở khi cần xem một từ đã có trên trang chưa.
@@ -30,7 +30,7 @@ Người học chỉ biết những gì hiện trên màn hình, nên với bài
 ## So với tài liệu gốc (PDF)
 
 - Xem HÌNH của từng trang PDF: phần chữ trích ra bị lỗi font, đừng dựa vào đó.
-- Đối chiếu từng mục: từ vựng, mẫu câu, từng ý của mỗi điểm ngữ pháp kể cả [Chú ý]. Bỏ qua phần tham khảo của sách. Ghi kết quả từng mục trong báo cáo.
+- Đối chiếu từng mục: từ vựng, mẫu câu, từng ý của mỗi điểm ngữ pháp kể cả [Chú ý]. Bỏ qua phần tham khảo của sách. Chỉ báo mục thiếu hoặc sai.
 - Báo cả chỗ THỪA: lặp, lạc đề, quá khó so với bài. Giải thích đã thêm nhờ người học góp ý (tìm trong `.learners/nhat-ky-thay-doi.md`) thì giữ, đừng báo.
 - Câu ví dụ ngắn được dùng câu của sách. Hội thoại và bài đọc phải TỰ VIẾT: khác sách không phải lỗi, giống nguyên văn mới là lỗi.
 - Tên riêng của sách mà bài không dùng thì không cần có. Lời giải thích không được nhắc tới sách.
@@ -50,7 +50,7 @@ Soát theo TOÀN BỘ `.claude/rules/japanese-punctuation.md` (file đó là chu
 - Dấu câu: `、` đúng chỗ ngắt, không thiếu ở câu dài, không thừa ở câu ngắn. Câu hỏi có `？`, câu kể có `。`, `そうですか。` nghĩa "ra vậy" giữ `。`. Xét theo nghĩa của câu và bản dịch, đừng chỉ nhìn chữ `か`.
 - Các phần còn lại của file: dấu toàn chiều, `……`, `／`, `～` và `[ ]`, khoảng trắng, furigana, số đếm, số điện thoại, chữ Latin, và ID cũ trong `RENAMED_CARD_IDS` khi sửa câu đã đăng.
 - Bài CHƯA có trong `CONVERTED` (`src/constants/courses/spoken-text.test.ts`) còn theo kiểu viết cũ: khoảng trắng, `か。` và số để trần thì chỉ ghi một dòng "bài chưa chuyển chuẩn", không báo từng câu. Vẫn báo từng câu nếu dấu câu thiếu hoặc sai làm hỏng nghĩa hay chỗ ngắt, hoặc furigana, cách đọc số sai.
-- Đề thi thử và luyện nghe không theo file này: soát dấu câu theo kiểu đề thật (`か。`, có khoảng trắng) như `project-conventions.md`.
+- Đề thi thử và luyện nghe không theo file này: soát dấu câu theo kiểu đề thật (`か。`, có khoảng trắng) như `mock-tests.md` và `listening.md`.
 
 ## B. Bài tập
 
@@ -80,7 +80,7 @@ Soát ở đây KHÔNG thay cho bước giải đề mù: người giải mù ph
 Khi được giao xác nhận các chỗ vừa sửa:
 
 1. Đọc danh sách câu cũ (`-`) và câu mới (`+`) được giao, xem cả đoạn quanh đó trong bản xuất mới.
-2. Với TỪNG góp ý của lượt trước, ghi `ĐÚNG RỒI`, `CHƯA ĐÚNG` (vì sao, sửa thành gì) hoặc `BỎ QUA HỢP LÝ`. Góp ý bị bỏ qua thì xem lý do trong `.learners/bo-qua.md`, lý do không thỏa đáng thì nói. Nếu không được giao danh sách góp ý cũ thì hỏi lại, đừng đoán.
+2. Xét TỪNG góp ý của lượt trước, nhưng chỉ ghi góp ý `CHƯA ĐÚNG` (vì sao, sửa thành gì). Góp ý bị bỏ qua thì xem lý do trong `.learners/bo-qua.md`, lý do không thỏa đáng thì nói. Nếu không được giao danh sách góp ý cũ thì hỏi lại, đừng đoán.
 3. Soát mọi câu mới kỹ như lần đầu. Tìm lỗi mới do chính lần sửa gây ra, kể cả mâu thuẫn với phần khác của bài.
 4. Dòng cuối: `CÒN n CHỖ PHẢI SỬA` (chỉ tính lỗi thật). Còn lớn hơn 0 thì sửa rồi xác nhận lại, đến khi bằng 0.
 
@@ -90,4 +90,4 @@ Mỗi lỗi một dòng, lỗi nặng trước, chia theo `[Bài học]` `[Bài 
 
 `[file, trích nguyên câu] | sai gì | sửa thành gì | CHẮC hoặc KHÔNG CHẮC`
 
-Không ghi góp ý chỉ là sở thích. Mục nào không có lỗi thì nói vậy, kèm những gì chưa kiểm được. Chỉ ghi `PASS` khi mọi mục đã soát và không còn lỗi.
+Không ghi góp ý chỉ là sở thích. CHỈ báo chỗ sai và chỗ không chắc (người dùng chọn): không liệt kê những gì đúng hoặc đủ, không khen, không bảng đối chiếu, không kể lệnh đã chạy đạt. Cuối báo cáo ghi một dòng những gì chưa kiểm được (nếu có) và số chỗ phải sửa. Không còn lỗi thì chỉ ghi `PASS`, và chỉ khi mọi mục đã soát.

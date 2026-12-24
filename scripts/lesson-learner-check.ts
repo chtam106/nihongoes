@@ -1,7 +1,7 @@
 /**
  * Writes what a lesson page SHOWS, and the pages of every lesson before it, in an invented
  * language, for the learner check a new or edited lesson needs before it is done (see "Learner
- * check" in .claude/rules/n5-course.md). An agent already knows Japanese, so it would never
+ * check" in .claude/rules/learner-check.md). An agent already knows Japanese, so it would never
  * notice a gap in the original lesson. The kana table's rows and columns stay rows and columns,
  * so conjugation rules still work.
  *
@@ -29,6 +29,7 @@ import { parseArgs } from 'node:util';
 import { chromium, type Page } from '@playwright/test';
 import { getCourse } from '@/constants/courses';
 import { shownJapanese } from '@/utils/japanese-display';
+import { shownRuby } from '@/utils/number-ruby';
 import type { Lesson } from '@/types/course';
 
 const { values, positionals } = parseArgs({
@@ -187,12 +188,24 @@ const HINTS: [RegExp, string][] = [
 ];
 
 /** Reading of every kanji run the lessons mark up, for the bare kanji in names and glosses. */
+/** Course markup as the page shows it: no spaces, か。 for か？, no furigana over a number. */
+function shownMarkup(markup = ''): string {
+  return shownJapanese(markup.replace(/\s+/g, '')).replace(
+    /\{([^{}|]+)\|([^{}|]+)\}/g,
+    (_, base: string, reading: string) => {
+      const [segment] = shownRuby([{ base, reading }]);
+      if (!segment) return base;
+      return `${base.slice(0, -segment.base.length)}{${segment.base}|${segment.reading}}`;
+    }
+  );
+}
+
 /** A learner may know who is talking: puts the speaker's name in place of the icon color. */
 function withSpeakerNames(lines: string[], lesson: Lesson): string[] {
   // In page order, so a line that two scenes share still gets its own speaker.
   const pending = (lesson.conversation ?? []).flatMap((scene) =>
     scene.lines.map((line) => ({
-      text: shownJapanese(line.ja.replace(/\s/g, '')),
+      text: shownMarkup(line.ja),
       name: scene.speakers.find((speaker) => speaker.id === line.speakerId)?.name
     }))
   );
@@ -209,14 +222,13 @@ function withSpeakerNames(lines: string[], lesson: Lesson): string[] {
  * passage and question the learner gets to see, in order.
  */
 function readingScreens(lesson: Lesson): string[] {
-  const shown = (text = '') => shownJapanese(text.replace(/\s+/g, ''));
   return (lesson.reading ?? []).flatMap((passage) => [
-    `# Luyện đọc hiểu: ${shown(passage.titleJa)}`,
+    `# Luyện đọc hiểu: ${shownMarkup(passage.titleJa)}`,
     passage.title.vi,
-    ...passage.lines.flatMap((line) => [shown(line.ja), line.meaning.vi]),
+    ...passage.lines.flatMap((line) => [shownMarkup(line.ja), line.meaning.vi]),
     ...passage.questions.flatMap((question, index) => [
-      `${index + 1}. ${shown(question.ja)} ${question.question.vi}`,
-      ...question.choices.map((choice) => `- ${shown(choice.ja)} ${choice.label.vi}`)
+      `${index + 1}. ${shownMarkup(question.ja)} ${question.question.vi}`,
+      ...question.choices.map((choice) => `- ${shownMarkup(choice.ja)} ${choice.label.vi}`)
     ])
   ]);
 }

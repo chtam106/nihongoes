@@ -78,7 +78,7 @@ export const n5Lesson4: Lesson = {
       word: '〜{分|ふん}',
       partOfSpeech: 'suffix',
       speech: 'ふん',
-      meaning: { vi: '~ phút (đọc là ふん hoặc ぷん)' }
+      meaning: { vi: '~ phút' }
     },
     {
       word: '{半|はん}',
@@ -173,7 +173,7 @@ export const n5Lesson4: Lesson = {
     {
       word: '{会|かい}{議|ぎ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'cuộc họp, hội nghị (会議をします: tổ chức cuộc họp)' }
+      meaning: { vi: 'cuộc họp, hội nghị' }
     },
     {
       word: '{映|えい}{画|が}',
@@ -254,6 +254,21 @@ export const n5Lesson4: Lesson = {
       meaning: { vi: '~ và ~ (nối danh từ)' }
     },
     {
+      word: '{番|ばん}{号|ごう}',
+      partOfSpeech: 'noun',
+      meaning: { vi: 'số (điện thoại, phòng...)' }
+    },
+    {
+      word: '{何|なん}{番|ばん}',
+      partOfSpeech: 'noun',
+      meaning: { vi: 'số mấy, số bao nhiêu' }
+    },
+    {
+      word: '{電|でん}{話|わ}{番|ばん}{号|ごう}',
+      partOfSpeech: 'noun',
+      meaning: { vi: 'số điện thoại' }
+    },
+    {
       word: 'そちら',
       partOfSpeech: 'pronoun',
       meaning: { vi: 'phía anh/chị, bên đó (lịch sự, hay dùng khi gọi điện)' }
@@ -272,23 +287,33 @@ export const n5Lesson4: Lesson = {
       title: { vi: 'Hỏi số điện thoại' },
       speakers: [
         { id: 'alex', name: 'アレックス', gender: 'male' },
-        { id: 'yamada', name: 'やまだ', gender: 'male' }
+        { id: 'yamada', name: '山田', gender: 'male' }
       ],
       lines: [
         {
           speakerId: 'alex',
-          ja: 'すみません。さくら{図|と}{書|しょ}{館|かん}の{電|でん}{話|わ}{番|ばん}{号|ごう}は{何|なん}{番|ばん}ですか？',
-          meaning: { vi: 'Xin lỗi. Số điện thoại của thư viện Sakura là số mấy?' }
+          ja: '{山|やま}{田|だ}さん、すみません。さくら{図|と}{書|しょ}{館|かん}の{電|でん}{話|わ}{番|ばん}{号|ごう}は{何|なん}{番|ばん}ですか？',
+          meaning: { vi: 'Anh Yamada ơi, xin lỗi. Số điện thoại của thư viện Sakura là số mấy?' }
         },
         {
           speakerId: 'yamada',
-          ja: 'さくら{図|と}{書|しょ}{館|かん}ですか？{3|さん}{8|はち}{6|ろく}{1|いち}の{4|よん}{9|きゅう}{2|に}{7|なな}です。',
-          meaning: { vi: 'Thư viện Sakura à. Số 3861-4927.' }
+          ja: '{3|さん}{8|はち}{6|ろく}{1|いち}の{4|よん}{9|きゅう}{2|に}{7|なな}です。',
+          meaning: { vi: 'Số 3861-4927.' }
+        },
+        {
+          speakerId: 'alex',
+          ja: '{3|さん}{8|はち}{6|ろく}{1|いち}の{4|よん}{9|きゅう}{2|に}{7|なな}ですね。',
+          meaning: { vi: '3861-4927, đúng không ạ?' }
+        },
+        {
+          speakerId: 'yamada',
+          ja: 'はい、そうです。',
+          meaning: { vi: 'Vâng, đúng rồi.' }
         },
         {
           speakerId: 'alex',
           ja: 'どうもありがとうございます。',
-          meaning: { vi: 'Cảm ơn nhiều.' }
+          meaning: { vi: 'Cảm ơn anh nhiều.' }
         }
       ]
     },
@@ -296,7 +321,7 @@ export const n5Lesson4: Lesson = {
       id: 'conv-lesson4-library-hours',
       title: { vi: 'Gọi điện cho thư viện' },
       speakers: [
-        { id: 'staff', name: 'うけつけ', gender: 'female' },
+        { id: 'staff', name: '受付', gender: 'female' },
         { id: 'alex', name: 'アレックス', gender: 'male' }
       ],
       lines: [
@@ -307,8 +332,8 @@ export const n5Lesson4: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: 'すみません。そちらは{何|なん}{時|じ}までですか？',
-          meaning: { vi: 'Xin lỗi. Bên đó mở cửa đến mấy giờ ạ?' }
+          ja: 'すみません。そちらは{今日|きょう}{何|なん}{時|じ}までですか？',
+          meaning: { vi: 'Xin lỗi. Hôm nay bên đó mở cửa đến mấy giờ ạ?' }
         },
         {
           speakerId: 'staff',
@@ -317,18 +342,18 @@ export const n5Lesson4: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: '{休|やす}みは{何|なん}{曜|よう}{日|び}ですか？',
-          meaning: { vi: 'Ngày nghỉ là thứ mấy?' }
+          ja: '{土|ど}{曜|よう}{日|び}も{7時|しちじ}までですか？',
+          meaning: { vi: 'Thứ bảy cũng đến 7 giờ ạ?' }
         },
         {
           speakerId: 'staff',
-          ja: '{月|げつ}{曜|よう}{日|び}です。',
-          meaning: { vi: 'Thứ hai.' }
+          ja: 'いいえ、{土|ど}{曜|よう}{日|び}は{5|ご}{時|じ}までです。{休|やす}みは{月|げつ}{曜|よう}{日|び}です。',
+          meaning: { vi: 'Không, thứ bảy đến 5 giờ. Ngày nghỉ là thứ hai.' }
         },
         {
           speakerId: 'alex',
-          ja: 'そうですか。ありがとうございます。',
-          meaning: { vi: 'Thế à. Cảm ơn chị.' }
+          ja: 'そうですか。どうもありがとうございます。',
+          meaning: { vi: 'Thế à. Cảm ơn chị nhiều.' }
         }
       ]
     }
@@ -357,7 +382,7 @@ export const n5Lesson4: Lesson = {
           meaning: { vi: 'Bây giờ là mấy giờ?' }
         },
         {
-          before: '{7|しち}',
+          before: '{今|いま}{7|しち}',
           answer: '{時|じ}',
           after: '{10分|じゅっぷん}です。',
           distractors: ['{分|ふん}', '{歳|さい}', '{階|かい}'],
@@ -589,7 +614,7 @@ export const n5Lesson4: Lesson = {
       ],
       title: { vi: 'Thời gian + に + động từ' },
       explanation: {
-        vi: 'Thêm に sau danh từ chỉ thời điểm ({6|ろく}{時|じ}{半|はん}に {起|お}きます). KHÔNG dùng に sau きょう, あした, きのう, けさ, こんばん, いま, {毎|まい}{朝|あさ}, v.v. に có thể lược sau thứ trong tuần và あさ/ひる/ばん.'
+        vi: 'Thêm に sau danh từ chỉ thời điểm ({6|ろく}{時|じ}{半|はん}に {起|お}きます). KHÔNG dùng に sau {今日|きょう}, あした, あさって, きのう, おととい, けさ, {今|こん}{晩|ばん}, {今|いま}, {毎|まい}{朝|あさ}, {毎|まい}{晩|ばん}, {毎|まい}{日|にち}. Với thứ trong tuần và {朝|あさ}, {昼|ひる}, {晩|ばん}, よる thì dùng hay bỏ に đều được.'
       },
 
       examples: [
@@ -637,7 +662,7 @@ export const n5Lesson4: Lesson = {
       ],
       title: { vi: 'Từ ~ đến ~ (から / まで)' },
       explanation: {
-        vi: 'から đánh dấu điểm bắt đầu, まで điểm kết thúc (thời gian hoặc nơi chốn). Có thể dùng riêng hoặc kết hợp. Cũng có thể đứng ngay trước です để nói giờ mở cửa hoặc khoảng thời gian. から trong アメリカから きました (bài 1) cũng là から này: "từ Mỹ".'
+        vi: 'から đánh dấu điểm bắt đầu, まで điểm kết thúc (thời gian hoặc nơi chốn). Có thể dùng riêng hoặc kết hợp. Cũng có thể đứng ngay trước です để nói giờ mở cửa hoặc khoảng thời gian. から trong アメリカから {来|き}ました (bài 1) cũng là から này: "từ Mỹ".'
       },
       examples: [
         {
@@ -663,7 +688,7 @@ export const n5Lesson4: Lesson = {
       flashcardSentences: [
         {
           ja: '{図|と}{書|しょ}{館|かん}の{休|やす}みは{月|げつ}{曜|よう}{日|び}と{木|もく}{曜|よう}{日|び}です。',
-          meaning: { vi: 'Thư viện nghỉ vào thứ Hai và thứ Năm.' }
+          meaning: { vi: 'Thư viện nghỉ vào thứ hai và thứ năm.' }
         }
       ],
       highlights: ['と'],
@@ -715,21 +740,21 @@ export const n5Lesson4: Lesson = {
           before: '{大|たい}{変|へん}です',
           answer: 'ね',
           after: '。',
-          distractors: ['か', 'よ', 'も'],
+          distractors: ['か', 'の', 'も'],
           meaning: { vi: 'Vất vả quá nhỉ. (đồng cảm với người nghe)' }
         },
         {
           before: '{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}です',
           answer: 'ね',
           after: '。',
-          distractors: ['と', 'よ', 'も'],
+          distractors: ['と', 'は', 'も'],
           meaning: { vi: 'Số 871-6813, đúng không ạ? (nhắc lại để xác nhận)' }
         },
         {
           before: 'あしたは{日|にち}{曜|よう}{日|び}です',
           answer: 'ね',
           after: '。',
-          distractors: ['か', 'よ', 'も'],
+          distractors: ['か', 'の', 'も'],
           meaning: { vi: 'Ngày mai là chủ nhật nhỉ.' }
         }
       ],
@@ -758,7 +783,7 @@ export const n5Lesson4: Lesson = {
         },
         {
           ja: '{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}ですね。',
-          meaning: { vi: '871-6813, đúng không ạ.' },
+          meaning: { vi: '871-6813, đúng không ạ?' },
           dialogueGroup: 'confirm',
           speaker: { name: 'ミラー', gender: 'male' }
         }
@@ -933,12 +958,12 @@ export const n5Lesson4: Lesson = {
     {
       id: 'reading-3',
       title: { vi: 'Thư viện' },
-      titleJa: 'みどり{図|と}{書|しょ}{館|かん}',
+      titleJa: 'ひまわり{図|と}{書|しょ}{館|かん}',
 
       lines: [
         {
-          ja: 'みどり{図|と}{書|しょ}{館|かん}の{休|やす}みは{月|げつ}{曜|よう}{日|び}です。',
-          meaning: { vi: 'Thư viện Midori nghỉ thứ hai.' }
+          ja: 'ひまわり{図|と}{書|しょ}{館|かん}の{休|やす}みは{月|げつ}{曜|よう}{日|び}です。',
+          meaning: { vi: 'Thư viện Himawari nghỉ thứ hai.' }
         },
         {
           ja: '{図|と}{書|しょ}{館|かん}は{9時|くじ}から{6|ろく}{時|じ}までです。',
@@ -1013,92 +1038,16 @@ export const n5Lesson4: Lesson = {
   ],
   reference: [
     {
-      kind: 'vocab',
-      title: { vi: 'Điện thoại & thư tín' },
-      intro: {
-        vi: 'Số điện thoại đọc từng chữ số: 4 đọc よん, 7 đọc なな, 9 đọc きゅう, 0 đọc ゼロ hoặc れい. の thay cho dấu gạch nối: {8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}.'
-      },
-      items: [
-        {
-          word: '{電|でん}{話|わ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'điện thoại' }
-        },
-        {
-          word: '{手|て}{紙|がみ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'lá thư' }
-        },
-        {
-          word: '{番|ばん}{号|ごう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'số (điện thoại, phòng...)' }
-        },
-        {
-          word: '{電|でん}{話|わ}{番|ばん}{号|ごう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'số điện thoại' }
-        },
-        {
-          word: '{何|なん}{番|ばん}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'số mấy, số bao nhiêu' }
-        },
-        {
-          word: 'テレホンカード',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'telephone card - thẻ điện thoại' }
-        }
-      ]
-    },
-    {
-      kind: 'steps',
-      title: { vi: 'Gọi điện thoại công cộng' },
-      steps: [
-        {
-          text: { vi: 'Nhấc ống nghe.' }
-        },
-        {
-          text: { vi: 'Cho tiền xu hoặc thẻ điện thoại vào.' }
-        },
-        {
-          text: { vi: 'Ấn số.' }
-        },
-        {
-          text: { vi: 'Gác ống nghe.' }
-        },
-        {
-          text: { vi: 'Lấy lại tiền thừa (nếu có) hoặc thẻ điện thoại.' }
-        }
-      ],
-      notes: [
-        {
-          vi: 'Máy công cộng dùng thẻ hoặc xu 10 yên và 100 yên. Cho xu 100 yên thì máy không trả lại tiền thừa.'
-        },
-        { vi: 'Nếu máy có nút bắt đầu, ấn nút đó sau khi quay số.' }
-      ]
-    },
-    {
       kind: 'list',
-      title: { vi: 'Số điện thoại đặc biệt' },
+      title: { vi: 'Cách đọc số điện thoại' },
+      intro: {
+        vi: 'Đọc từng chữ số một. 4 đọc よん, 7 đọc なな, 9 đọc きゅう, 0 đọc ゼロ hoặc れい. Dấu gạch nối đọc là の.'
+      },
       rows: [
         {
-          number: '110',
-          ja: '{警|けい}{察|さつ}{署|しょ}',
-
-          meaning: { vi: 'Đồn cảnh sát' }
-        },
-        {
-          number: '119',
-          ja: '{消|しょう}{防|ぼう}{署|しょ}',
-
-          meaning: { vi: 'Trạm cứu hỏa (gọi khi có cháy hoặc cần xe cấp cứu)' }
-        },
-        {
-          number: '117',
-          ja: '{時|じ}{報|ほう}',
-
-          meaning: { vi: 'Dịch vụ hỏi giờ' }
+          ja: '{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}',
+          meaning: { vi: '871-6813' },
+          note: { vi: 'Đọc là: はち なな いち の ろく はち いち さん.' }
         }
       ]
     },
@@ -1106,81 +1055,11 @@ export const n5Lesson4: Lesson = {
       kind: 'address',
       title: { vi: 'Cách viết địa chỉ' },
       intro: {
-        vi: 'Địa chỉ viết từ rộng đến hẹp. Tỉnh, thành phố, quận viết liền không cách. Xuống dòng giữa mã bưu điện, dòng phố, và dòng tòa nhà. 〒 là ký hiệu mã bưu điện, けん là tỉnh, し là thành phố, く là quận, ちょう là khu phố, ごう là số phòng. Số nhà như 1-23 thì dấu gạch nối đọc là の: いちの にじゅうさん.'
+        vi: 'Địa chỉ viết từ rộng đến hẹp. Tỉnh, thành phố, quận viết liền không cách. Xuống dòng giữa mã bưu điện, dòng phố, và dòng tòa nhà. 〒 là ký hiệu mã bưu điện, {県|けん} là tỉnh, {市|し} là thành phố, {区|く} là quận, {町|ちょう} là khu phố, {号|ごう} là số phòng. Số nhà như 1-23 thì dấu gạch nối đọc là の: いちの にじゅうさん.'
       },
       sample: {
         ja: '〒650-0021\n{兵|ひょう}{庫|ご}{県|けん}{神|こう}{戸|べ}{市|し}{中|ちゅう}{央|おう}{区|く}{三|さんの}{宮|みや}{町|ちょう}1-23\nコウベハイツ405{号|ごう}'
-      },
-      parts: [
-        { label: { vi: 'Mã bưu điện' }, ja: '〒650-0021' },
-        {
-          label: { vi: 'Tỉnh' },
-          ja: '{兵|ひょう}{庫|ご}{県|けん}'
-        },
-        {
-          label: { vi: 'Thành phố' },
-          ja: '{神|こう}{戸|べ}{市|し}'
-        },
-        {
-          label: { vi: 'Quận' },
-          ja: '{中|ちゅう}{央|おう}{区|く}'
-        },
-        {
-          label: { vi: 'Khu phố' },
-          ja: '{三|さんの}{宮|みや}{町|ちょう}1-23'
-        },
-        { label: { vi: 'Tên tòa nhà' }, ja: 'コウベハイツ' },
-        {
-          label: { vi: 'Số phòng' },
-          ja: '405{号|ごう}'
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Địa danh' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: 'ニューヨーク',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'New York' }
-        },
-        {
-          word: 'ペキン',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Beijing - Bắc Kinh' }
-        },
-        {
-          word: 'ロサンゼルス',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Los Angeles' }
-        },
-        {
-          word: 'ロンドン',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'London - Luân Đôn' }
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Tên riêng trong bài' },
-      includeInQuiz: false,
-      intro: { vi: 'Địa điểm giả định xuất hiện trong các ví dụ.' },
-      items: [
-        {
-          word: 'あすか',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Asuka (nhà hàng giả định)' }
-        },
-        {
-          word: 'みどり{図|と}{書|しょ}{館|かん}',
-          partOfSpeech: 'noun',
-
-          meaning: { vi: 'Thư viện Midori (giả định)' }
-        }
-      ]
+      }
     }
   ]
 };
