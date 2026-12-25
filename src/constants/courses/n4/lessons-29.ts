@@ -688,48 +688,5 @@ export const n4Lesson29: Lesson = {
         }
       ]
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Trạng thái và vẻ ngoài' },
-      introTerm: {
-        ja: '{状|じょう}{態|たい}・{様|よう}{子|す}'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: '{太|ふと}っている', meaning: { vi: 'béo' } },
-        { ja: 'やせている', meaning: { vi: 'gầy' } },
-        { ja: '{膨|ふく}らんでいる', meaning: { vi: 'phồng' } },
-        { ja: '{穴|あな}が {開|あ}いている', meaning: { vi: 'thủng lỗ' } },
-        { ja: '{曲|ま}がっている', meaning: { vi: 'cong' } },
-        { ja: 'ゆがんでいる', meaning: { vi: 'méo' } },
-        { ja: 'へこんでいる', meaning: { vi: 'lõm' } },
-        { ja: 'ねじれている', meaning: { vi: 'xoắn' } },
-        { ja: '{欠|か}けている', meaning: { vi: 'sứt' } },
-        { ja: 'ひびが {入|はい}っている', meaning: { vi: 'nứt' } },
-        { ja: '{腐|くさ}っている', meaning: { vi: 'thiu' } },
-        { ja: '{乾|かわ}いている', meaning: { vi: 'khô' } },
-        { ja: 'ぬれている', meaning: { vi: 'ướt' } },
-        { ja: '{凍|こお}っている', meaning: { vi: 'đóng băng' } }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Tên riêng' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: '{源|げん}{氏|じ}{物|もの}{語|がたり}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Truyện Genji (tiểu thuyết thời Heian của Murasaki Shikibu)' }
-        },
-        {
-          word: '{新|しん}{宿|じゅく}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Shinjuku (Tokyo)' }
-        }
-      ]
-    }
   ]
 };

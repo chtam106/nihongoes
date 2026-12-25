@@ -1,9 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import {
-  allFlashcards,
-  flashcardsByIds,
-  lookupFlashcardMeaning
-} from '@/constants/flashcards/catalog.ts';
+import { allFlashcards, flashcardsByIds } from '@/constants/flashcards/catalog.ts';
 import {
   createCollection,
   flashcardCard,
@@ -470,22 +466,6 @@ describe('flashcard catalog', () => {
     expect(first!.type).toBe('vocab');
     expect(cards.some((card) => card.type === 'phrase')).toBe(true);
     expect(flashcardsByIds([first!.id, first!.id, '999:0'])).toEqual([first]);
-  });
-
-  it('fills a meaning from a vocab word or phrase', () => {
-    expect(lookupFlashcardMeaning('わたし', 'vi')).toBe('tôi');
-    expect(lookupFlashcardMeaning('私', 'vi')).toBe('tôi');
-    expect(lookupFlashcardMeaning('私わたし', 'vi')).toBe('tôi');
-    expect(lookupFlashcardMeaning('はじめまして。', 'vi')).toBe(
-      'Rất hân hạnh được gặp bạn. (lần đầu gặp)'
-    );
-    expect(lookupFlashcardMeaning('はじめまして', 'vi')).toBe(
-      'Rất hân hạnh được gặp bạn. (lần đầu gặp)'
-    );
-    expect(lookupFlashcardMeaning('どうぞ よろしく おねがいします', 'vi')).toBe(
-      'Rất mong được giúp đỡ.'
-    );
-    expect(lookupFlashcardMeaning('この文はリストにない', 'vi')).toBeNull();
   });
 });
 

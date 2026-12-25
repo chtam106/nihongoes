@@ -148,6 +148,11 @@ export const n4Lesson45: Lesson = {
       word: 'それでも',
       partOfSpeech: 'conjunction',
       meaning: { vi: 'kể cả như thế, mặc dù vậy' }
+    },
+    {
+      word: '{薬|やっ}{局|きょく}',
+      partOfSpeech: 'noun',
+      meaning: { vi: 'hiệu thuốc, quầy thuốc' }
     }
   ],
   phrases: [
@@ -348,29 +353,6 @@ export const n4Lesson45: Lesson = {
           dialogueGroup: 'qa-11-45',
           speaker: { name: '林', gender: 'female' }
         }
-      ]
-    }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Các khoa bệnh viện' },
-      introTerm: {
-        ja: '{病|びょう}{院|いん}'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: '{内|ない}{科|か}', meaning: { vi: 'khoa nội' } },
-        { ja: '{外|げ}{科|か}', meaning: { vi: 'khoa ngoại' } },
-        { ja: '{小|しょう}{児|に}{科|か}', meaning: { vi: 'khoa nhi' } },
-        { ja: '{眼|がん}{科|か}', meaning: { vi: 'khoa mắt' } },
-        { ja: '{耳|じ}{鼻|び}{咽|いん}{喉|こう}{科|か}', meaning: { vi: 'khoa tai mũi họng' } },
-        { ja: '{皮|ひ}{膚|ふ}{科|か}', meaning: { vi: 'khoa da liễu' } },
-        { ja: '{整|せい}{形|けい}{外|げ}{科|か}', meaning: { vi: 'khoa chấn thương chỉnh hình' } },
-        { ja: '{産|さん}{婦|ふ}{人|じん}{科|か}', meaning: { vi: 'khoa sản' } },
-        { ja: '{歯|し}{科|か}', meaning: { vi: 'khoa nha' } },
-        { ja: '{受|うけ}{付|つけ}', meaning: { vi: 'lễ tân' } },
-        { ja: '{薬|やっ}{局|きょく}', meaning: { vi: 'quầy thuốc' } }
       ]
     }
   ]

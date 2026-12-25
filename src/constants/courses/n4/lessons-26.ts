@@ -747,48 +747,5 @@ export const n4Lesson26: Lesson = {
         ]
       }
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Cách đổ rác' },
-      intro: {
-        vi: 'Ở Nhật rác sinh hoạt được phân loại và thu gom theo ngày. Quy định khác nhau theo khu vực.'
-      },
-      introTerm: {
-        ja: 'ごみの{出|だ}し{方|かた}'
-      },
-      layout: 'stacked-2col',
-      rows: [
-        {
-          number: '{月|げつ}・{木|もく}',
-
-          ja: '{燃|も}えるごみ',
-
-          meaning: { vi: 'Rác cháy được (rác tươi, giấy vụn, v.v.)' }
-        },
-        {
-          number: '{水|すい}',
-
-          ja: '{燃|も}えないごみ',
-
-          meaning: { vi: 'Rác không cháy (thủy tinh, đồ sứ, dụng cụ kim loại)' }
-        },
-        {
-          number: '{第|だい}2・{第|だい}4{火|か}',
-
-          ja: '{資|し}{源|げん}ごみ',
-
-          meaning: { vi: 'Rác tái chế (lon, chai, chai nhựa PET)' }
-        },
-        {
-          number: '{要|よう}{申|もう}{込|こ}',
-
-          ja: '{粗|そ}{大|だい}ごみ',
-
-          meaning: { vi: 'Rác cồng kềnh (đồ nội thất, xe đạp, phải đăng ký trước)' }
-        }
-      ]
-    }
   ]
 };

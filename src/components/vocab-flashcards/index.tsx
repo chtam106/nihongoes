@@ -30,9 +30,9 @@ import {
 } from '@/constants/flashcards/catalog.ts';
 import { FuriganaText } from '@/components/furigana-text';
 import { GrammarDetailsDialog } from '@/components/grammar-details-dialog';
-import { hasOpenDialog } from '@/features/flashcards/selection-save.tsx';
+import { hasOpenDialog } from '@/features/flashcards/card-menu.tsx';
 import {
-  chatGptUrl,
+  openChatGpt,
   type AskContext,
   googleTranslateUrl,
   openOutsideUrl
@@ -924,7 +924,7 @@ export function FlashcardStage({
       event.preventDefault();
 
       if (key === 'c') {
-        openOutsideUrl(chatGptUrl(askText, { type: card.type, context: askContext }));
+        openChatGpt(askText, { type: card.type, context: askContext });
         return;
       }
 
@@ -1134,13 +1134,13 @@ export function FlashcardStage({
             <TranslateOutlined fontSize="inherit" />
           </IconButton>
         </Tooltip>
-        <Tooltip title={t('flashcards.contextChatGpt')}>
+        <Tooltip title={t('flashcards.chatGptHint')}>
           <IconButton
             size="small"
             aria-label={t('flashcards.contextChatGpt')}
             onClick={(event) => {
               event.stopPropagation();
-              openOutsideUrl(chatGptUrl(askText, { type: card.type, context: askContext }));
+              openChatGpt(askText, { type: card.type, context: askContext });
             }}
           >
             <AutoAwesomeOutlined fontSize="inherit" />

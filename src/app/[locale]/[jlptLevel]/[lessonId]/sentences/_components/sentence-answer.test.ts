@@ -772,6 +772,25 @@ describe('isSentenceCorrect', () => {
     expect(isSentenceCorrect('ここは駅ですよか', 'ここは駅ですか？')).toBe(false);
   });
 
+  it('takes よく for はっきり with 見えます and 聞こえます only', () => {
+    expect(isSentenceCorrect('波がよく見えます', '波がはっきり見えます。')).toBe(true);
+    expect(isSentenceCorrect('波の音がよく聞こえます', '波の音がはっきり聞こえます。')).toBe(true);
+    expect(isSentenceCorrect('よく言ってください', 'はっきり言ってください。')).toBe(false);
+  });
+
+  it('takes 自由に before or after the place, and きのう with or without は', () => {
+    const fly = 'いつか空を自由に飛びたいです。';
+
+    expect(isSentenceCorrect('いつか自由に空を飛びたいです', fly)).toBe(true);
+    expect(isSentenceCorrect('いつか自由を空に飛びたいです', fly)).toBe(false);
+    expect(
+      isSentenceCorrect('きのう3時間しか寝ませんでした', 'きのうは3時間しか寝ませんでした。')
+    ).toBe(true);
+    expect(
+      isSentenceCorrect('きのうが3時間しか寝ませんでした', 'きのうは3時間しか寝ませんでした。')
+    ).toBe(false);
+  });
+
   it.each([
     'ありがとうございました。',
     '船便でお願いします。',

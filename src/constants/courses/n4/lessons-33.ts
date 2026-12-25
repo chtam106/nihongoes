@@ -653,23 +653,5 @@ export const n4Lesson33: Lesson = {
         ]
       }
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Biển báo và ký hiệu' },
-      introTerm: {
-        ja: '{標|ひょう}{識|しき}'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: '{営|えい}{業|ぎょう}{中|ちゅう}', meaning: { vi: 'đang mở cửa' } },
-        { ja: '{準|じゅん}{備|び}{中|ちゅう}', meaning: { vi: 'đang chuẩn bị' } },
-        { ja: '{閉|へい}{店|てん}', meaning: { vi: 'đóng cửa' } },
-        { ja: '{非|ひ}{常|じょう}{口|ぐち}', meaning: { vi: 'cửa thoát hiểm' } },
-        { ja: '{禁|きん}{煙|えん}{席|せき}', meaning: { vi: 'ghế cấm hút thuốc' } },
-        { ja: '{手|て}{洗|あら}い', meaning: { vi: 'giặt tay' } }
-      ]
-    }
   ]
 };

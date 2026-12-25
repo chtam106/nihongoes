@@ -362,29 +362,5 @@ export const n4Lesson43: Lesson = {
         ]
       }
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Tính cách và tính chất' },
-      introTerm: {
-        ja: '{性|せい}{格|かく}・{性|せい}{質|しつ}'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: '{明|あか}るい', meaning: { vi: 'sáng, vui tươi' } },
-        { ja: '{暗|くら}い', meaning: { vi: 'tối, buồn tẻ' } },
-        { ja: '{優|やさ}しい', meaning: { vi: 'tốt bụng, hiền lành' } },
-        { ja: 'おとなしい', meaning: { vi: 'hiền, trầm' } },
-        { ja: '{冷|つめ}たい', meaning: { vi: 'lạnh' } },
-        { ja: '{厳|きび}しい', meaning: { vi: 'nghiêm, nghiêm khắc' } },
-        { ja: '{気|き}が{長|なが}い', meaning: { vi: 'kiên nhẫn' } },
-        { ja: '{気|き}が{短|みじか}い', meaning: { vi: 'thiếu kiên nhẫn, nóng tính' } },
-        { ja: '{活|かっ}{発|はつ} [な]', meaning: { vi: 'hoạt bát' } },
-        { ja: '{誠|せい}{実|じつ} [な]', meaning: { vi: 'thành thật' } },
-        { ja: 'まじめ [な]', meaning: { vi: 'nghiêm túc' } },
-        { ja: '{素|す}{直|なお} [な]', meaning: { vi: 'dễ bảo, ngoan ngoãn' } }
-      ]
-    }
   ]
 };

@@ -506,33 +506,5 @@ export const n4Lesson41: Lesson = {
         }
       ]
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Thông tin bổ ích' },
-      introTerm: {
-        ja: '{便|べん}{利|り}{情|じょう}{報|ほう}'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: '{貸|かし}{衣|い}{装|しょう}', meaning: { vi: 'Trang phục cho thuê' } },
-        { ja: '{民|みん}{宿|しゅく}', meaning: { vi: 'Nhà nghỉ gia đình' } },
-        { ja: 'レンタルサービス', meaning: { vi: 'Dịch vụ cho thuê' } },
-        { ja: '{便|べん}{利|り}{屋|や}', meaning: { vi: 'Dịch vụ giúp việc' } }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Tên riêng' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: '{浦|うら}{島|しま}{太|た}{郎|ろう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Urashima Taro (nhân vật truyện cổ tích)' }
-        }
-      ]
-    }
   ]
 };

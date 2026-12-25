@@ -15,7 +15,7 @@ export const n5Lesson8: Lesson = {
     {
       word: 'きれい [な]',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'đẹp, sạch' }
+      meaning: { vi: 'đẹp (hoa, cảnh, chữ viết); sạch' }
     },
     {
       word: '{静|しず}か [な]',
@@ -55,7 +55,7 @@ export const n5Lesson8: Lesson = {
     {
       word: 'すてき [な]',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'đẹp, tuyệt vời (lời khen)' }
+      meaning: { vi: 'đẹp, xinh (khen đồ vật, quần áo, người)' }
     },
     {
       word: '{大|おお}きい',

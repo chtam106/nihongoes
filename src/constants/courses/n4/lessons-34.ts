@@ -268,6 +268,21 @@ export const n4Lesson34: Lesson = {
       meaning: { vi: 'chín (thức ăn)' }
     },
     {
+      word: '{炒|いた}めます',
+      partOfSpeech: 'verb',
+      meaning: { vi: 'xào' }
+    },
+    {
+      word: '{揚|あ}げます',
+      partOfSpeech: 'verb',
+      meaning: { vi: 'chiên (ngập dầu), rán' }
+    },
+    {
+      word: '{油|あぶら}',
+      partOfSpeech: 'noun',
+      meaning: { vi: 'dầu ăn' }
+    },
+    {
       word: 'どんぶり',
       partOfSpeech: 'noun',
       meaning: { vi: 'bát tô lớn' }
@@ -581,82 +596,6 @@ export const n4Lesson34: Lesson = {
         {
           ja: '{最|さい}{近|きん} エレベーターに {乗|の}らないで、{階|かい}{段|だん}を {使|つか}って います。',
           meaning: { vi: 'Gần đây tôi không đi thang máy mà đi cầu thang bộ.' }
-        }
-      ]
-    }
-  ],
-  reference: [
-    {
-      kind: 'vocab',
-      title: { vi: 'Động từ nấu ăn' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: '{煮|に}る',
-          partOfSpeech: 'verb',
-          meaning: { vi: 'nấu, om' }
-        },
-        {
-          word: '{焼|や}く',
-          partOfSpeech: 'verb',
-          meaning: { vi: 'nướng, rán' }
-        },
-        {
-          word: '{揚|あ}げる',
-          partOfSpeech: 'verb',
-          meaning: { vi: 'chiên ngập dầu, rán' }
-        },
-        {
-          word: '{炒|いた}める',
-          partOfSpeech: 'verb',
-          meaning: { vi: 'xào' }
-        },
-        {
-          word: 'ゆでる',
-          partOfSpeech: 'verb',
-          meaning: { vi: 'luộc' }
-        },
-        {
-          word: '{蒸|む}す',
-          partOfSpeech: 'verb',
-          meaning: { vi: 'hấp (đồ ăn)' }
-        },
-        {
-          word: '{炊|た}く',
-          partOfSpeech: 'verb',
-          meaning: { vi: 'nấu cơm' }
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Gia vị' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: '{砂|さ}{糖|とう}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'đường (gia vị)' }
-        },
-        {
-          word: '{塩|しお}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'muối' }
-        },
-        {
-          word: '{酢|す}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'giấm' }
-        },
-        {
-          word: 'みそ',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'miso (tương Nhật)' }
-        },
-        {
-          word: '{油|あぶら}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'dầu ăn' }
         }
       ]
     }
