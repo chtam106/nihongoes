@@ -224,7 +224,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'Được đấy nhỉ. / Hay quá.' },
+      prompt: { vi: 'Được đấy nhỉ. / Hay quá nhỉ. (tán thành lời rủ, hoặc khen điều vừa nghe)' },
       ja: 'いいですね。'
     },
     {

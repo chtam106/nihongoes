@@ -261,7 +261,7 @@ export const n5Lesson8: Lesson = {
     {
       word: 'そうですね。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Ừm... / Để tôi xem nào... (khi suy nghĩ câu trả lời)' }
+      meaning: { vi: 'Để tôi xem nào... (được hỏi, đang nghĩ câu trả lời)' }
     },
     {
       word: 'もう{一|いっ}{杯|ぱい}いかがですか？',
@@ -287,7 +287,7 @@ export const n5Lesson8: Lesson = {
       word: 'いいえ。',
       partOfSpeech: 'interjection',
       meaningPartOfSpeech: { vi: 'expression' },
-      meaning: { vi: 'Không có gì. / Không sao cả.' }
+      meaning: { vi: 'Không có gì. / Không sao cả. (đáp ngắn gọn)' }
     },
     {
       word: 'またいらっしゃってください。',

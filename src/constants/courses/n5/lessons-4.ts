@@ -30,7 +30,7 @@ export const n5Lesson4: Lesson = {
     {
       word: '{勉|べん}{強|きょう}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'học' }
+      meaning: { vi: 'học, học bài (nói chung)' }
     },
     {
       word: '{終|お}わります',

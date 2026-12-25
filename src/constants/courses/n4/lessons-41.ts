@@ -201,7 +201,7 @@ export const n4Lesson41: Lesson = {
     {
       word: '{暮|く}らします',
       partOfSpeech: 'verb',
-      meaning: { vi: 'sinh sống' }
+      meaning: { vi: 'sống (nói về cách sống: sống một mình, sống vui vẻ)' }
     },
     {
       word: '{陸|りく}',

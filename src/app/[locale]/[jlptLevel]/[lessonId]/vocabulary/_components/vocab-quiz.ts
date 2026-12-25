@@ -1,3 +1,4 @@
+import { withoutAnswer } from '@/utils/hidden-answer.ts';
 import { vocabHeadwordParts } from '@/utils/ruby-text.ts';
 import {
   courseLevelOf,
@@ -167,8 +168,9 @@ export function buildVocabEntries(
 
   for (const tagged of collectItems(lesson, includeReference)) {
     const { item } = tagged;
-    const meaning = item.meaning[locale];
     const { kana, kanji, ruby } = vocabHeadwordParts(item);
+    // An example in the meaning may use the word itself, which would give the pair away.
+    const meaning = withoutAnswer(kana, kanji, item.meaning[locale]);
     const speech = item.speech ?? kana;
     const hasKanji = Boolean(kanji && kanji !== kana);
     const save = {

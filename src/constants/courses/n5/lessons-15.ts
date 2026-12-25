@@ -32,7 +32,7 @@ export const n5Lesson15: Lesson = {
     {
       word: '{住|す}みます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'sống, ở' }
+      meaning: { vi: 'sinh sống, ở lâu dài (tại một nơi)' }
     },
     {
       word: '{研|けん}{究|きゅう}します',
@@ -136,7 +136,7 @@ export const n5Lesson15: Lesson = {
     {
       word: '{皆|みな}さん',
       partOfSpeech: 'pronoun',
-      meaning: { vi: 'mọi người, các anh/chị' }
+      meaning: { vi: 'mọi người, các anh/chị (lịch sự, không tính mình)' }
     }
   ],
   phrases: [

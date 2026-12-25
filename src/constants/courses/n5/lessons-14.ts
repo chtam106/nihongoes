@@ -64,7 +64,7 @@ export const n5Lesson14: Lesson = {
     {
       word: '{話|はな}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nói, nói chuyện (友達と～: nói chuyện với bạn bè)' }
+      meaning: { vi: 'nói chuyện, nói (một thứ tiếng) (友達と～: nói chuyện với bạn bè)' }
     },
     {
       word: '{使|つか}います',
@@ -84,7 +84,7 @@ export const n5Lesson14: Lesson = {
     {
       word: '{教|おし}えます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nói, cho biết (住所を～: nói địa chỉ. Cùng là từ 教えます "dạy")' }
+      meaning: { vi: 'cho biết, chỉ cho (住所を～: cho biết địa chỉ)' }
     },
     {
       word: '{座|すわ}ります',

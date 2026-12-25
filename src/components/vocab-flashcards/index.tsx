@@ -64,6 +64,7 @@ import {
   getRadicalByNumber,
   isSingleKanjiWord
 } from '@/constants/kanji/index.ts';
+import { withoutAnswer } from '@/utils/hidden-answer';
 import { sourceWordOf, withoutSourceWord } from '@/utils/loanword-meaning';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 import { hasTextSelection } from '@/utils/text-selection.ts';
@@ -243,10 +244,17 @@ function FlashcardFace({
   const noteMatch = grammar ? /^(.*\S)\s+\(([^()]+)\)$/.exec(item.meaning[locale]) : null;
   // As the front face, a loanword's meaning hides its English source word, which would give the
   // katakana away; as the answer it shows in full.
+  // Likewise the word itself, when an example in its meaning uses it, shows as ～.
   // A kanji card's front meaning drops its Hán-Việt, which the Japanese face shows instead.
   const meaningText = isFront
     ? withoutHanViet(
-        grammar ? item.meaning[locale] : withoutSourceWord(item.kana, item.meaning[locale]),
+        grammar
+          ? item.meaning[locale]
+          : withoutAnswer(
+              item.kana,
+              item.kanji,
+              withoutSourceWord(item.kana, item.meaning[locale])
+            ),
         hanVietPrefixed
       )
     : item.meaning[locale];

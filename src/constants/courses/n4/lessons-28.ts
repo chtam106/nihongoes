@@ -286,7 +286,7 @@ export const n4Lesson28: Lesson = {
     {
       word: 'うーん',
       partOfSpeech: 'interjection',
-      meaning: { vi: 'Ừm...' }
+      meaning: { vi: 'Ừm... (phân vân, thấy khó quyết)' }
     }
   ],
   conversation: [
