@@ -12,7 +12,7 @@ const kanji = /[\u4e00-\u9fff]/;
 /** Iteration mark 々 needs its own ruby segment (same as a kanji) for display. */
 const needsRuby = /[\u4e00-\u9fff々]/;
 const kanaWord =
-  /(?:がくせい|せんせい|かいしゃいん|なんですか|なんさい|おなまえ|しつれい|にほんご|にほんの|わたしの|あのひと|あのかた|ほん|じしょ|とけい|かさ|かぎ|えんぴつ|ざっし|きょうしつ|じむしょ|しょくどう|かいぎしつ|うけつけ|べんきょう|でんわ|なんじ)/;
+  /(?:がくせい|せんせい|かいしゃいん|(?<=^|[は、。？「 ])なんですか|なんさい|おなまえ|しつれい|にほんご|にほんの|わたしの|あのひと|あのかた|ほん|じしょ|とけい|かさ|かぎ|えんぴつ|ざっし|きょうしつ|じむしょ|しょくどう|かいぎしつ|うけつけ|べんきょう|でんわ|なんじ)/;
 
 const SEGMENT = /\{([^{}|]+)\|([^{}|]+)\}/g;
 /** A single- or double-quoted string literal (Prettier picks double quotes when the text has a '). */

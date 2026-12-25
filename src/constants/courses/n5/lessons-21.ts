@@ -109,7 +109,7 @@ export const n5Lesson21: Lesson = {
     {
       word: '{放|ほう}{送|そう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'buổi phát sóng, chương trình (tivi, radio)' }
+      meaning: { vi: 'việc phát sóng, buổi phát sóng (tivi, radio)' }
     },
     {
       word: 'アニメ',
