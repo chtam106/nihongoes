@@ -70,7 +70,7 @@ export const n5Lesson5: Lesson = {
     {
       word: 'タクシー',
       partOfSpeech: 'noun',
-      meaning: { vi: 'taxi - tắc-xi' }
+      meaning: { vi: 'taxi' }
     },
     {
       word: '{自|じ}{転|てん}{車|しゃ}',
@@ -627,7 +627,7 @@ export const n5Lesson5: Lesson = {
           answer: 'で',
           after: '{来|き}ました。',
           distractors: ['へ', 'と', 'に'],
-          meaning: { vi: 'Tôi đã đến bằng tắc-xi.' }
+          meaning: { vi: 'Tôi đã đến bằng taxi.' }
         },
         {
           before: '{自|じ}{転|てん}{車|しゃ}',
@@ -644,7 +644,7 @@ export const n5Lesson5: Lesson = {
 
       examples: [
         { ja: '{電|でん}{車|しゃ}で{行|い}きます。', meaning: { vi: 'Tôi đi bằng tàu điện.' } },
-        { ja: 'タクシーで{来|き}ました。', meaning: { vi: 'Tôi đã đến bằng tắc-xi.' } },
+        { ja: 'タクシーで{来|き}ました。', meaning: { vi: 'Tôi đã đến bằng taxi.' } },
         {
           ja: '{駅|えき}から{歩|ある}いて{帰|かえ}りました。',
           meaning: { vi: 'Tôi đã đi bộ từ ga về nhà.' }
@@ -800,7 +800,7 @@ export const n5Lesson5: Lesson = {
             meaning: { vi: 'Tôi đến ngày 25 tháng 3.' },
 
             dialogueGroup: 'qa-5-5-1',
-            speaker: { name: 'リン', gender: 'female' }
+            speaker: { name: 'マリア', gender: 'female' }
           },
           {
             ja: '{誕|たん}{生|じょう}{日|び}はいつですか？',
@@ -814,7 +814,7 @@ export const n5Lesson5: Lesson = {
             meaning: { vi: 'Ngày 13 tháng 6.' },
 
             dialogueGroup: 'qa-5-5-2',
-            speaker: { name: 'アレックス', gender: 'male' }
+            speaker: { name: 'ミラー', gender: 'male' }
           }
         ]
       }

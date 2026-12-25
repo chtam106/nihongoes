@@ -101,7 +101,7 @@ export const n4Lesson40: Lesson = {
     {
       word: 'マラソン',
       partOfSpeech: 'noun',
-      meaning: { vi: 'marathon - ma-ra-tông' }
+      meaning: { vi: 'marathon' }
     },
     {
       word: 'コンテスト',
@@ -181,12 +181,12 @@ export const n4Lesson40: Lesson = {
     {
       word: '～センチ',
       partOfSpeech: 'suffix',
-      meaning: { vi: 'xăng-ti-mét' }
+      meaning: { vi: 'xăng ti mét' }
     },
     {
       word: '～ミリ',
       partOfSpeech: 'suffix',
-      meaning: { vi: 'mi-li-mét' }
+      meaning: { vi: 'mi li mét' }
     },
     {
       word: '～グラム',
@@ -478,11 +478,11 @@ export const n4Lesson40: Lesson = {
       title: { vi: 'Đơn vị và hình' },
       layout: 'stacked-2col',
       rows: [
-        { ja: 'mm', meaning: { vi: 'mi-li-mét' } },
-        { ja: 'cm', meaning: { vi: 'xăng-ti-mét' } },
+        { ja: 'mm', meaning: { vi: 'mi li mét' } },
+        { ja: 'cm', meaning: { vi: 'xăng ti mét' } },
         { ja: 'm', meaning: { vi: 'mét' } },
         { ja: 'g', meaning: { vi: 'gam' } },
-        { ja: 'kg', meaning: { vi: 'ki-lô-gam' } },
+        { ja: 'kg', meaning: { vi: 'ki lô gam' } },
         { ja: 't', meaning: { vi: 'tấn' } },
         { ja: '{円|えん}', meaning: { vi: 'Hình tròn' } },
         { ja: '{三|さん}{角|かく}', meaning: { vi: 'Hình tam giác' } },

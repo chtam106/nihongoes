@@ -135,7 +135,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
           ja: '{会|かい}{議|ぎ}は{5|ご}{時|じ}までに{終|お}わります。'
         },
         {
-          prompt: { vi: 'Sách thì hãy trả chậm nhất là thứ Hai.' },
+          prompt: { vi: 'Sách thì hãy trả chậm nhất là thứ hai.' },
           ja: '{本|ほん}は{月|げつ}{曜|よう}{日|び}までに{返|かえ}してください。'
         },
         {
@@ -143,7 +143,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
           ja: '{3|さん}{時|じ}までに{帰|かえ}らなければなりません。'
         },
         {
-          prompt: { vi: 'Báo cáo thì tôi phải nộp chậm nhất là thứ Bảy.' },
+          prompt: { vi: 'Báo cáo thì tôi phải nộp chậm nhất là thứ bảy.' },
           ja: 'レポートは{土|ど}{曜|よう}{日|び}までに{出|だ}さなければなりません。'
         },
         {

@@ -143,7 +143,7 @@ export const n4Lesson48: Lesson = {
         {
           speakerId: 'miller',
           ja: '{部|ぶ}{長|ちょう}、{今|いま} お{忙|いそが}しいですか。',
-          meaning: { vi: 'Trưởng phòng, bây giờ anh có bận không ạ?' }
+          meaning: { vi: 'Trưởng phòng, bây giờ chị có bận không ạ?' }
         },
         {
           speakerId: 'nakamura',
@@ -354,7 +354,7 @@ export const n4Lesson48: Lesson = {
             },
 
             dialogueGroup: 'qa-48-3-2',
-            speaker: { name: 'リン', gender: 'female' }
+            speaker: { name: 'マリア', gender: 'female' }
           },
           {
             ja: 'ええ、どうぞ。',

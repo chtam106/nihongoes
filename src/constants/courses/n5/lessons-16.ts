@@ -522,17 +522,17 @@ export const n5Lesson16: Lesson = {
           meaning: { vi: 'Nara là một thành phố yên tĩnh và đẹp.' }
         },
         {
-          ja: 'ミラーさんはアメリカ{人|じん}で、{銀|ぎん}{行|こう}{員|いん}です。',
-          meaning: { vi: 'Anh Miller là người Mỹ, làm nhân viên ngân hàng.' }
+          ja: 'ミラーさんはアメリカ{人|じん}で、{会|かい}{社|しゃ}{員|いん}です。',
+          meaning: { vi: 'Anh Miller là người Mỹ, làm nhân viên công ty.' }
         }
       ],
       clozes: [
         {
-          before: 'ミラーさんは{銀|ぎん}{行|こう}{員|いん}',
+          before: 'ミラーさんは{会|かい}{社|しゃ}{員|いん}',
           answer: 'で',
           after: '、{28歳|にじゅうはっさい}です。',
           distractors: ['て', 'くて', 'が'],
-          meaning: { vi: 'Anh Miller là nhân viên ngân hàng, 28 tuổi.' }
+          meaning: { vi: 'Anh Miller là nhân viên công ty, 28 tuổi.' }
         },
         {
           before: 'この{町|まち}は',
@@ -555,8 +555,8 @@ export const n5Lesson16: Lesson = {
       },
       examples: [
         {
-          ja: 'ミラーさんは{銀|ぎん}{行|こう}{員|いん}で、{28歳|にじゅうはっさい}です。',
-          meaning: { vi: 'Anh Miller là nhân viên ngân hàng, 28 tuổi.' }
+          ja: 'ミラーさんは{会|かい}{社|しゃ}{員|いん}で、{28歳|にじゅうはっさい}です。',
+          meaning: { vi: 'Anh Miller là nhân viên công ty, 28 tuổi.' }
         },
         {
           ja: 'この{町|まち}は{静|しず}かで、きれいです。',

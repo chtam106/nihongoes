@@ -47,8 +47,8 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
           ja: '{兄|あに}が{住|す}んでいるアパートは{広|ひろ}いです。'
         },
         {
-          prompt: { vi: 'Người sinh ở Paris là Maria.' },
-          ja: 'パリで{生|う}まれた{人|ひと}はマリアさんです。'
+          prompt: { vi: 'Người sinh ở Paris là Karina.' },
+          ja: 'パリで{生|う}まれた{人|ひと}はカリナさんです。'
         },
         {
           prompt: { vi: 'Đây là tấm thiệp anh trai tôi viết.' },

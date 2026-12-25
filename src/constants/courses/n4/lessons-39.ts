@@ -463,7 +463,7 @@ export const n4Lesson39: Lesson = {
       examples: [
         {
           ja: 'マラソンの {途|と}{中|ちゅう}で {足|あし}が {痛|いた}く なりました。',
-          meaning: { vi: 'Tôi thấy khó chịu khi đang chạy ma-ra-tông giữa chừng.' }
+          meaning: { vi: 'Tôi thấy khó chịu khi đang chạy marathon giữa chừng.' }
         }
       ]
     }

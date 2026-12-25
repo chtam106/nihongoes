@@ -13,6 +13,7 @@
  *   pnpm lesson:learners <out-dir> --lesson 14 --url http://localhost:3000
  *   pnpm lesson:learners <out-dir> --lesson 14 --changed 2,14   (default: the lesson itself)
  *   pnpm lesson:learners <out-dir> --lesson 14 --exam-vi vi.txt
+ *   pnpm lesson:learners <out-dir> --exercises 26             (its exercises, no browser)
  *   pnpm lesson:learners --encode exam.txt                    (prints an exam file encoded)
  *   pnpm lesson:learners --decode "fudimo fokorika."
  *
@@ -28,6 +29,7 @@ import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { chromium, type Page } from '@playwright/test';
 import { getCourse } from '@/constants/courses';
+import { getSentenceWriting } from '@/constants/courses/sentence-writing';
 import { shownJapanese } from '@/utils/japanese-display';
 import { shownRuby } from '@/utils/number-ruby';
 import type { Lesson } from '@/types/course';
@@ -40,7 +42,8 @@ const { values, positionals } = parseArgs({
     changed: { type: 'string' },
     encode: { type: 'string' },
     'exam-vi': { type: 'string' },
-    decode: { type: 'string' }
+    decode: { type: 'string' },
+    exercises: { type: 'string' }
   }
 });
 
@@ -233,6 +236,37 @@ function readingScreens(lesson: Lesson): string[] {
   ]);
 }
 
+/** The grammar quiz and the sentence writing of a lesson as the learner meets them, and the key. */
+function exercisesOf(lesson: Lesson): { screen: string[]; key: string[] } {
+  const writing = getSentenceWriting(lesson.number > 25 ? 'n4' : 'n5', lesson.id);
+  const clozes = lesson.grammar.flatMap((point) => point.clozes ?? []);
+  const sentences = writing
+    ? [...writing.grammar.flatMap((group) => group.items), ...(writing.phrases ?? [])]
+    : [];
+  const screen = ['# Điền từ'];
+  const key = ['# Điền từ'];
+
+  clozes.forEach((cloze, index) => {
+    // A fixed order that moves the answer from question to question.
+    const choices: string[] = [...cloze.distractors];
+    const place = (index * 7 + 2) % 4;
+    choices.splice(place, 0, cloze.answer);
+    screen.push(
+      `${index + 1}. ${shownMarkup(cloze.before)} ____ ${shownMarkup(cloze.after)}`,
+      `(${cloze.meaning.vi})`,
+      ...choices.map((choice, at) => `${'ABCD'[at]}. ${shownMarkup(choice)}`)
+    );
+    key.push(`${index + 1}. ${'ABCD'[place]} ${toSurface(cloze.answer)}`);
+  });
+  screen.push('# Viết câu');
+  key.push('# Viết câu');
+  sentences.forEach(({ prompt, ja }, index) => {
+    screen.push(`${index + 1}. ${prompt.vi}`);
+    key.push(`${index + 1}. ${toSurface(ja)}`);
+  });
+  return { screen, key };
+}
+
 function readingsOf(lessons: Lesson[]): Map<string, string> {
   const readings = new Map([
     ['行きます', 'いきます'],
@@ -381,6 +415,21 @@ if (values.decode) {
   const encode = encoder([...getCourse('n5').lessons, ...getCourse('n4').lessons]);
   const text = readFileSync(values.encode, 'utf8');
   console.log(text.replace(/‹([^›]*)›/g, (_, japanese: string) => encode(japanese)));
+} else if (positionals[0] && values.exercises) {
+  const all = [...getCourse('n5').lessons, ...getCourse('n4').lessons];
+  const lesson = all.find(({ number }) => number === Number(values.exercises));
+  if (!lesson) throw new Error('--exercises takes a lesson number');
+  const encode = encoder(all);
+  const { screen, key } = exercisesOf(lesson);
+  const name = `bai-tap-${String(lesson.number).padStart(2, '0')}.txt`;
+  for (const folder of ['vi', 'original']) {
+    mkdirSync(join(positionals[0], folder), { recursive: true });
+  }
+  writeFileSync(
+    join(positionals[0], 'vi', name),
+    screen.map((line) => encode(withWordBreaks(line))).join('\n')
+  );
+  writeFileSync(join(positionals[0], 'original', `dap-an-${name}`), key.join('\n'));
 } else if (!positionals[0] || !values.lesson) {
   console.error('Usage: pnpm lesson:learners <out-dir> --lesson N [--exam-vi f]');
   process.exit(1);

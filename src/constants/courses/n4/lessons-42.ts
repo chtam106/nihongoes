@@ -377,7 +377,7 @@ export const n4Lesson42: Lesson = {
         },
         {
           ja: '{引|ひ}っ{越|こ}しの ために、{車|くるま}を {借|か}ります。',
-          meaning: { vi: 'Tôi mượn ô-tô để chuyển nhà.' }
+          meaning: { vi: 'Tôi mượn ô tô để chuyển nhà.' }
         },
         {
           ja: '{健|けん}{康|こう}の ために、{毎|まい}{朝|あさ} {走|はし}って います。',
@@ -637,7 +637,7 @@ export const n4Lesson42: Lesson = {
         {
           word: 'ドライバー',
           partOfSpeech: 'noun',
-          meaning: { vi: 'driver - cái tua-vít, tuốc-nơ-vít' }
+          meaning: { vi: 'driver - cái tua vít' }
         }
       ]
     },

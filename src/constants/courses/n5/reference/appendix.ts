@@ -193,12 +193,12 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
     columns: [{ vi: 'Tiếng Nhật' }, { vi: 'Nghĩa' }],
     rows: [
       [{ ja: 'にちようび' }, { meaning: { vi: 'chủ nhật' } }],
-      [{ ja: 'げつようび' }, { meaning: { vi: 'thứ hai' } }],
-      [{ ja: 'かようび' }, { meaning: { vi: 'thứ ba' } }],
-      [{ ja: 'すいようび' }, { meaning: { vi: 'thứ tư' } }],
-      [{ ja: 'もくようび' }, { meaning: { vi: 'thứ năm' } }],
-      [{ ja: 'きんようび' }, { meaning: { vi: 'thứ sáu' } }],
-      [{ ja: 'どようび' }, { meaning: { vi: 'thứ bảy' } }],
+      [{ ja: 'げつようび' }, { meaning: { vi: 'thứ hai (trong tuần)' } }],
+      [{ ja: 'かようび' }, { meaning: { vi: 'thứ ba (trong tuần)' } }],
+      [{ ja: 'すいようび' }, { meaning: { vi: 'thứ tư (trong tuần)' } }],
+      [{ ja: 'もくようび' }, { meaning: { vi: 'thứ năm (trong tuần)' } }],
+      [{ ja: 'きんようび' }, { meaning: { vi: 'thứ sáu (trong tuần)' } }],
+      [{ ja: 'どようび' }, { meaning: { vi: 'thứ bảy (trong tuần)' } }],
       [{ ja: 'なんようび' }, { meaning: { vi: 'thứ mấy (hỏi ngày trong tuần)' } }]
     ]
   },

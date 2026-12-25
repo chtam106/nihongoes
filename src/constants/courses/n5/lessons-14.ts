@@ -114,7 +114,7 @@ export const n5Lesson14: Lesson = {
     {
       word: 'コピーします',
       partOfSpeech: 'verb',
-      meaning: { vi: 'copy, phô-tô' }
+      meaning: { vi: 'photocopy, sao chép' }
     },
     {
       word: '{電|でん}{気|き}',
@@ -179,7 +179,7 @@ export const n5Lesson14: Lesson = {
     {
       word: 'まっすぐ',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'thẳng' }
+      meaning: { vi: 'thẳng (đi theo một hướng, không rẽ)' }
     },
     {
       word: 'ゆっくり',
@@ -330,7 +330,7 @@ export const n5Lesson14: Lesson = {
         {
           speakerId: 'kimura',
           ja: '{今|いま}、{2|に}{階|かい}でレポートをコピーしています。すぐ{来|き}ますよ。',
-          meaning: { vi: 'Chị ấy đang phô-tô báo cáo ở tầng 2. Chị ấy đến ngay đấy.' }
+          meaning: { vi: 'Chị ấy đang photocopy báo cáo ở tầng 2. Chị ấy đến ngay đấy.' }
         },
         {
           speakerId: 'colleague',

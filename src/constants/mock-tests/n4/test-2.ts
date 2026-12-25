@@ -734,7 +734,7 @@ export const n4MockTest2: MockTest = {
               choices: ['①', '②', '③', '④'],
               answer: 2,
               explanation: {
-                vi: '② và ③ gồm cả tiền ăn trưa, nhưng ② vào Chủ nhật. ③ là thứ Bảy ngày 9.'
+                vi: '② và ③ gồm cả tiền ăn trưa, nhưng ② vào chủ nhật. ③ là thứ bảy ngày 9.'
               }
             },
             {
@@ -1084,7 +1084,7 @@ export const n4MockTest2: MockTest = {
               ],
               answer: 3,
               explanation: {
-                vi: 'Sáng thứ Hai bận làm, thứ Bảy đã đủ người, thứ Ba là lớp kanji. Người nam chờ lớp tối thứ Năm.'
+                vi: 'Sáng thứ hai bận làm, thứ bảy đã đủ người, thứ ba là lớp kanji. Người nam chờ lớp tối thứ năm.'
               }
             }
           ]
@@ -1204,7 +1204,7 @@ export const n4MockTest2: MockTest = {
               choices: ['土よう日', '月よう日', '{火|か}よう日', '水よう日'],
               answer: 3,
               explanation: {
-                vi: 'Thứ Bảy giáo viên đi vắng, thứ Hai người nam có giờ học, thứ Ba người nữ làm thêm. Thứ Tư thì cả hai đều được.'
+                vi: 'Thứ bảy giáo viên đi vắng, thứ hai người nam có giờ học, thứ ba người nữ làm thêm. Thứ tư thì cả hai đều được.'
               }
             },
             {

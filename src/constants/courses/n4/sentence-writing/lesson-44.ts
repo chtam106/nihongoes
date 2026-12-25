@@ -130,7 +130,7 @@ export const n4Lesson44SentenceWriting: LessonSentenceWriting = {
           ja: '{結|けっ}{婚|こん}{式|しき}は {縁|えん}{起|ぎ}の いい {日|ひ}に します。'
         },
         {
-          prompt: { vi: 'Vậy thì họp vào thứ Sáu nhé.' },
+          prompt: { vi: 'Vậy thì họp vào thứ sáu nhé.' },
           ja: 'じゃ、{会|かい}{議|ぎ}は {金|きん}{曜|よう}{日|び}に しましょう。'
         }
       ]

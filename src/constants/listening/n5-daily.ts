@@ -76,7 +76,7 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
       {
         speakerId: 'sato',
         ja: 'でも、{水|すい}{曜|よう}{日|び}は {休|やす}みですから、{気|き}を つけて くださいね。',
-        translation: { vi: 'Nhưng thứ Tư họ nghỉ nên cháu nhớ nhé.' }
+        translation: { vi: 'Nhưng thứ tư họ nghỉ nên cháu nhớ nhé.' }
       },
       {
         speakerId: 'nguyen',
@@ -170,13 +170,13 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
       {
         speakerId: 'lisa',
         ja: 'えっ、ちがいますか。きょうは {火|か}{曜|よう}{日|び}ですよね。',
-        translation: { vi: 'Ơ, không phải ạ? Hôm nay là thứ Ba mà bác nhỉ?' }
+        translation: { vi: 'Ơ, không phải ạ? Hôm nay là thứ ba mà bác nhỉ?' }
       },
       {
         speakerId: 'owner',
         ja: 'ええ。{火|か}{曜|よう}{日|び}と {金|きん}{曜|よう}{日|び}は、もえる ごみの {日|ひ}です。びんと かんは {木|もく}{曜|よう}{日|び}です。',
         translation: {
-          vi: 'Ừ. Thứ Ba và thứ Sáu là ngày đổ rác cháy được. Chai lọ và lon là thứ Năm.'
+          vi: 'Ừ. Thứ ba và thứ sáu là ngày đổ rác cháy được. Chai lọ và lon là thứ năm.'
         }
       },
       {
@@ -1268,7 +1268,7 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
       {
         speakerId: 'hayashi',
         ja: 'じゃあ、{日|にち}{曜|よう}{日|び}に いっしょに {行|い}きませんか。',
-        translation: { vi: 'Vậy Chủ nhật mình đi cùng nhau không?' }
+        translation: { vi: 'Vậy chủ nhật mình đi cùng nhau không?' }
       },
       {
         speakerId: 'ishikawa',

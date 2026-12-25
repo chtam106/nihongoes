@@ -213,7 +213,7 @@ export const n4Lesson46: Lesson = {
         {
           speakerId: 'thawaphon',
           ja: 'もしもし。5{時|じ}に {来|く}る はず だったんですが、まだ {来|き}ません。',
-          meaning: { vi: 'A-lô, đáng lẽ 5 giờ người ta đến, thế mà vẫn chưa thấy đến.' }
+          meaning: { vi: 'A lô, đáng lẽ 5 giờ người ta đến, thế mà vẫn chưa thấy đến.' }
         },
         {
           speakerId: 'staff',
@@ -415,7 +415,7 @@ export const n4Lesson46: Lesson = {
         { ja: 'ジャム', meaning: { vi: 'mứt' } },
         { ja: 'クッキー', meaning: { vi: 'bánh quy' } },
         { ja: 'スカート', meaning: { vi: 'váy' } },
-        { ja: 'スーツ', meaning: { vi: 'com-lê' } },
+        { ja: 'スーツ', meaning: { vi: 'bộ vest' } },
         { ja: 'ストレス', meaning: { vi: 'căng thẳng' } },
         { ja: 'スケジュール', meaning: { vi: 'lịch làm việc' } },
         { ja: 'トラブル', meaning: { vi: 'rắc rối' } }
@@ -427,7 +427,7 @@ export const n4Lesson46: Lesson = {
       layout: 'stacked',
       rows: [
         { ja: 'ビール', meaning: { vi: 'bia (tiếng Hà Lan)' } },
-        { ja: 'コーヒー', meaning: { vi: 'cà-phê (tiếng Hà Lan)' } },
+        { ja: 'コーヒー', meaning: { vi: 'cà phê (tiếng Hà Lan)' } },
         { ja: 'パン', meaning: { vi: 'bánh mì (tiếng Bồ Đào Nha)' } },
         { ja: 'レントゲン', meaning: { vi: 'X-quang (tiếng Đức)' } },
         { ja: 'ズボン', meaning: { vi: 'quần dài (tiếng Pháp)' } },

@@ -195,7 +195,7 @@ export const n5Lesson6: Lesson = {
     {
       word: 'テニス',
       partOfSpeech: 'noun',
-      meaning: { vi: 'tennis - quần vợt, ten-nít' }
+      meaning: { vi: 'tennis - quần vợt' }
     },
     {
       word: 'サッカー',

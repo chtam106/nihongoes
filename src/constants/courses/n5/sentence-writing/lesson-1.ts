@@ -120,8 +120,8 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
           ja: 'ワンさんはさくら{病|びょう}{院|いん}の{医|い}{者|しゃ}です。'
         },
         {
-          prompt: { vi: 'Anh Yamada là nhân viên IMC.' },
-          ja: 'やまださんは{IMC|アイエムシー}の{社|しゃ}{員|いん}です。'
+          prompt: { vi: 'Anh Suzuki là nhân viên IMC.' },
+          ja: 'すずきさんは{IMC|アイエムシー}の{社|しゃ}{員|いん}です。'
         },
         {
           prompt: { vi: 'Người kia là giáo viên đại học. (dùng 先生)' },

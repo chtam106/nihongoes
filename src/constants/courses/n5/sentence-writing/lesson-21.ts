@@ -69,8 +69,8 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
           ja: '{先|せん}{生|せい}はあの{人|ひと}は{天|てん}{才|さい}だと{言|い}いました。'
         },
         {
-          prompt: { vi: 'Maria nói sẽ làm thêm.' },
-          ja: 'マリアさんはアルバイトをすると{言|い}いました。'
+          prompt: { vi: 'Yuki nói sẽ làm thêm.' },
+          ja: 'ユキさんはアルバイトをすると{言|い}いました。'
         }
       ]
     },

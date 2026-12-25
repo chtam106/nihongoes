@@ -435,7 +435,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '曜', reading: 'よう' },
               { text: '日', reading: 'び' }
             ],
-            meaning: { vi: 'thứ Hai' }
+            meaning: { vi: 'thứ hai (trong tuần)' }
           },
           {
             parts: [
@@ -497,7 +497,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '曜', reading: 'よう' },
               { text: '日', reading: 'び' }
             ],
-            meaning: { vi: 'thứ Tư' }
+            meaning: { vi: 'thứ tư (trong tuần)' }
           }
         ]
       },
@@ -533,7 +533,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '曜', reading: 'よう' },
               { text: '日', reading: 'び' }
             ],
-            meaning: { vi: 'thứ Năm' }
+            meaning: { vi: 'thứ năm (trong tuần)' }
           }
         ]
       },
@@ -557,7 +557,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '曜', reading: 'よう' },
               { text: '日', reading: 'び' }
             ],
-            meaning: { vi: 'thứ Sáu' }
+            meaning: { vi: 'thứ sáu (trong tuần)' }
           }
         ]
       },
@@ -585,7 +585,7 @@ export const grade1Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '曜', reading: 'よう' },
               { text: '日', reading: 'び' }
             ],
-            meaning: { vi: 'thứ Bảy' }
+            meaning: { vi: 'thứ bảy (trong tuần)' }
           },
           {
             parts: [
@@ -2484,7 +2484,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '曜', reading: 'よう' },
               { text: '日', reading: 'び' }
             ],
-            meaning: { vi: 'Chủ nhật' }
+            meaning: { vi: 'chủ nhật' }
           },
           {
             parts: [
@@ -21002,7 +21002,7 @@ export const grade5Lessons: KanjiLesson[] = withSequentialNumbers([
       },
       {
         char: '規',
-        meaning: { vi: 'quy - quy tắc; com-pa' },
+        meaning: { vi: 'quy - quy tắc; compa' },
         onyomi: ['キ'],
         kunyomi: [],
         parts: [

@@ -28,13 +28,13 @@ export const n4Lesson44: Lesson = {
       word: '{乾|かわ}きます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      meaning: { vi: 'khô [áo sơ-mi ~]' }
+      meaning: { vi: 'khô [áo sơ mi ~]' }
     },
     {
       word: 'ぬれます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      meaning: { vi: 'ướt [áo sơ-mi ~]' }
+      meaning: { vi: 'ướt [áo sơ mi ~]' }
     },
     {
       word: '{滑|すべ}ります',
@@ -352,7 +352,7 @@ export const n4Lesson44: Lesson = {
         },
         {
           ja: '{最|さい}{近|きん}の {車|くるま}は {操|そう}{作|さ}が {簡|かん}{単|たん}すぎて、{運|うん}{転|てん}が おもしろくないです。',
-          meaning: { vi: 'Ô-tô gần đây thao tác đơn giản quá, nên việc lái xe không thú vị.' }
+          meaning: { vi: 'Ô tô gần đây thao tác đơn giản quá, nên việc lái xe không thú vị.' }
         }
       ]
     },
@@ -397,7 +397,7 @@ export const n4Lesson44: Lesson = {
         },
         {
           ja: '{白|しろ}い シャツは {汚|よご}れやすいです。',
-          meaning: { vi: 'Áo sơ-mi trắng dễ bẩn.' }
+          meaning: { vi: 'Áo sơ mi trắng dễ bẩn.' }
         }
       ]
     },

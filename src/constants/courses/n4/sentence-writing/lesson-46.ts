@@ -67,7 +67,7 @@ export const n4Lesson46SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: { vi: 'Hôm nay là Chủ nhật nên chắc chắn công ty nghỉ.' },
+          prompt: { vi: 'Hôm nay là chủ nhật nên chắc chắn công ty nghỉ.' },
           ja: '{今日|きょう}は {日|にち}{曜|よう}{日|び}だから、{会|かい}{社|しゃ}は {休|やす}みの はずです。'
         },
         {

@@ -219,7 +219,7 @@ export const n5Lesson20: Lesson = {
     },
     {
       id: 'conv-lesson20-sukiyaki',
-      title: { vi: 'Thứ Bảy rảnh không?' },
+      title: { vi: 'Thứ bảy rảnh không?' },
       speakers: [
         { id: 'sato', name: '佐藤', gender: 'female' },
         { id: 'kim', name: 'キム', gender: 'female' }
@@ -228,12 +228,12 @@ export const n5Lesson20: Lesson = {
         {
           speakerId: 'sato',
           ja: 'キムさん、{土|ど}{曜|よう}{日|び}、{暇|ひま}？',
-          meaning: { vi: 'Kim, thứ Bảy rảnh không?' }
+          meaning: { vi: 'Kim, thứ bảy rảnh không?' }
         },
         {
           speakerId: 'kim',
           ja: '{土|ど}{曜|よう}{日|び}？うん、{暇|ひま}だよ。',
-          meaning: { vi: 'Thứ Bảy à? Ừ, rảnh.' }
+          meaning: { vi: 'Thứ bảy à? Ừ, rảnh.' }
         },
         {
           speakerId: 'sato',

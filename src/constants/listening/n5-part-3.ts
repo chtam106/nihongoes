@@ -49,7 +49,7 @@ export const N5_LISTENING_PART_3: ListeningExercise[] = [
       {
         speakerId: 'park',
         ja: '{休|やす}みの {日|ひ}は、カラオケに {行|い}ったり、うちで ギターを ひいたり します。',
-        translation: { vi: 'Ngày nghỉ, tôi thường đi hát karaoke, chơi ghi-ta ở nhà.' }
+        translation: { vi: 'Ngày nghỉ, tôi thường đi hát karaoke, chơi guitar ở nhà.' }
       },
       {
         speakerId: 'park',
@@ -480,7 +480,7 @@ export const N5_LISTENING_PART_3: ListeningExercise[] = [
       {
         speakerId: 'teacher',
         ja: 'それから、{来|らい}{週|しゅう}の {月|げつ}{曜|よう}{日|び}までに、レポートを {出|だ}して ください。',
-        translation: { vi: 'Sau đó, các em nộp bài báo cáo trước thứ Hai tuần sau.' }
+        translation: { vi: 'Sau đó, các em nộp bài báo cáo trước thứ hai tuần sau.' }
       },
       {
         speakerId: 'teacher',
@@ -607,12 +607,12 @@ export const N5_LISTENING_PART_3: ListeningExercise[] = [
       {
         speakerId: 'leo',
         ja: 'れんしゅうは {水|すい}{曜|よう}{日|び}ですか。ぼくは {水|すい}{曜|よう}{日|び}に アルバイトが あります。',
-        translation: { vi: 'Tập vào thứ Tư à? Thứ Tư tớ phải đi làm thêm.' }
+        translation: { vi: 'Tập vào thứ tư à? Thứ tư tớ phải đi làm thêm.' }
       },
       {
         speakerId: 'yuta',
         ja: 'じゃあ、{毎|まい}{週|しゅう} {木|もく}{曜|よう}{日|び}の {五|ご}{時|じ}に しましょう。',
-        translation: { vi: 'Vậy chốt 5 giờ thứ Năm hằng tuần nhé.' }
+        translation: { vi: 'Vậy chốt 5 giờ thứ năm hằng tuần nhé.' }
       },
       {
         speakerId: 'mika',
@@ -1008,12 +1008,12 @@ export const N5_LISTENING_PART_3: ListeningExercise[] = [
       {
         speakerId: 'aya',
         ja: 'いいよ。{土|ど}{曜|よう}{日|び}でも いい？',
-        translation: { vi: 'Được. Đổi sang thứ Bảy nhé?' }
+        translation: { vi: 'Được. Đổi sang thứ bảy nhé?' }
       },
       {
         speakerId: 'daisuke',
         ja: 'うん、{土|ど}{曜|よう}{日|び}は ひまだから、{何|なん}{時|じ}でも いいよ。',
-        translation: { vi: 'Ừ, thứ Bảy anh rảnh nên mấy giờ cũng được.' }
+        translation: { vi: 'Ừ, thứ bảy anh rảnh nên mấy giờ cũng được.' }
       },
       {
         speakerId: 'aya',
@@ -1162,17 +1162,17 @@ export const N5_LISTENING_PART_3: ListeningExercise[] = [
       {
         speakerId: 'mei',
         ja: 'わあ、{出|で}ました！あの、{日|にち}{曜|よう}{日|び}も つかう ことが できますか。',
-        translation: { vi: 'Ôi, ra rồi! Anh ơi, Chủ nhật có dùng được không?' }
+        translation: { vi: 'Ôi, ra rồi! Anh ơi, chủ nhật có dùng được không?' }
       },
       {
         speakerId: 'banker',
         ja: 'ええ。でも、{日|にち}{曜|よう}{日|び}は {百|ひゃく}{円|えん} かかります。',
-        translation: { vi: 'Được ạ. Nhưng Chủ nhật thì mất phí 100 yên.' }
+        translation: { vi: 'Được ạ. Nhưng chủ nhật thì mất phí 100 yên.' }
       },
       {
         speakerId: 'mei',
         ja: 'そうですか。じゃあ、また {月|げつ}{曜|よう}{日|び}に {来|き}ます。ありがとうございました！',
-        translation: { vi: 'Vậy à. Thế thì lần sau tôi lại đến vào thứ Hai. Cảm ơn anh!' }
+        translation: { vi: 'Vậy à. Thế thì lần sau tôi lại đến vào thứ hai. Cảm ơn anh!' }
       }
     ],
     questions: [
@@ -1551,12 +1551,12 @@ export const N5_LISTENING_PART_3: ListeningExercise[] = [
       {
         speakerId: 'paul',
         ja: 'そうだ。{土|ど}{曜|よう}{日|び}に ジャズの コンサートが あります。いっしょに いかがですか。',
-        translation: { vi: 'À đúng rồi. Thứ Bảy có buổi hòa nhạc jazz. Bạn đi cùng tôi không?' }
+        translation: { vi: 'À đúng rồi. Thứ bảy có buổi hòa nhạc jazz. Bạn đi cùng tôi không?' }
       },
       {
         speakerId: 'yuri',
         ja: '{土|ど}{曜|よう}{日|び}ですか。ざんねんですが、その {日|ひ}は かぶきを {見|み}る やくそくが あります。',
-        translation: { vi: 'Thứ Bảy à? Tiếc quá, hôm đó tôi có hẹn đi xem kabuki rồi.' }
+        translation: { vi: 'Thứ bảy à? Tiếc quá, hôm đó tôi có hẹn đi xem kabuki rồi.' }
       },
       {
         speakerId: 'paul',

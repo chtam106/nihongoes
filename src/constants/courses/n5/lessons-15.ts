@@ -60,7 +60,7 @@ export const n5Lesson15: Lesson = {
     {
       word: 'カタログ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'catalog - ca-ta-lô' }
+      meaning: { vi: 'catalog (cuốn giới thiệu sản phẩm)' }
     },
     {
       word: '{時|じ}{刻|こく}{表|ひょう}',
@@ -210,7 +210,7 @@ export const n5Lesson15: Lesson = {
         {
           speakerId: 'lee',
           ja: 'すみません。このカタログを{見|み}てもいいですか？',
-          meaning: { vi: 'Xin lỗi. Tôi xem ca-ta-lô này được không?' }
+          meaning: { vi: 'Xin lỗi. Tôi xem catalog này được không?' }
         },
         {
           speakerId: 'sato',
@@ -342,7 +342,7 @@ export const n5Lesson15: Lesson = {
           answer: 'ても',
           after: 'いいですか？',
           distractors: ['ては', 'でも', 'に'],
-          meaning: { vi: 'Tôi xem ca-ta-lô này được không?' }
+          meaning: { vi: 'Tôi xem catalog này được không?' }
         },
         {
           before: 'ここで{写|しゃ}{真|しん}を',
@@ -371,7 +371,7 @@ export const n5Lesson15: Lesson = {
         examples: [
           {
             ja: 'このカタログを{見|み}てもいいですか？',
-            meaning: { vi: 'Tôi xem ca-ta-lô này được không?' },
+            meaning: { vi: 'Tôi xem catalog này được không?' },
 
             dialogueGroup: 'qa-15-1-1',
             speaker: { name: 'ミラー', gender: 'male' }

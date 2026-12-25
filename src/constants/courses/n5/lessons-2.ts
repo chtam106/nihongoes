@@ -158,7 +158,7 @@ export const n5Lesson2: Lesson = {
     {
       word: 'テープ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'tape - băng (cát-xét)' }
+      meaning: { vi: 'tape - băng cassette' }
     },
     {
       word: 'テープレコーダー',
@@ -197,7 +197,7 @@ export const n5Lesson2: Lesson = {
     {
       word: 'チョコレート',
       partOfSpeech: 'noun',
-      meaning: { vi: 'chocolate - sô-cô-la' }
+      meaning: { vi: 'chocolate - sô cô la' }
     },
     {
       word: 'コーヒー',
@@ -386,7 +386,7 @@ export const n5Lesson2: Lesson = {
         {
           speakerId: 'maria',
           ja: 'あのう、アレックスさん。これは{日|に}{本|ほん}のチョコレートです。どうぞ。',
-          meaning: { vi: 'À, anh Alex. Đây là sô-cô-la Nhật. Mời anh.' }
+          meaning: { vi: 'À, anh Alex. Đây là sô cô la Nhật. Mời anh.' }
         },
         {
           speakerId: 'alex',
@@ -787,7 +787,7 @@ export const n5Lesson2: Lesson = {
       flashcardSentences: [
         {
           ja: 'このチョコレートはお{土|み}{産|やげ}です。',
-          meaning: { vi: 'Sô-cô-la này là quà.' }
+          meaning: { vi: 'Sô cô la này là quà.' }
         }
       ],
       clozes: [
@@ -845,7 +845,7 @@ export const n5Lesson2: Lesson = {
           answer: 'そうですか',
           after: '。」',
           distractors: ['そうです', '{違|ちが}います', 'じゃありません'],
-          meaning: { vi: 'Đây là sô-cô-la của Nhật. - À, vậy à.' }
+          meaning: { vi: 'Đây là sô cô la của Nhật. - À, vậy à.' }
         }
       ],
       title: { vi: 'Tiếp nhận thông tin mới' },

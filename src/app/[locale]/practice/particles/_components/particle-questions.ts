@@ -818,7 +818,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
     ' レポートを 出[だ]して ください。',
     ['まで', 'から', 'で'],
     'madeniDeadline',
-    'Hãy nộp báo cáo trước thứ Sáu.',
+    'Hãy nộp báo cáo trước thứ sáu.',
     'n4'
   ),
   q(

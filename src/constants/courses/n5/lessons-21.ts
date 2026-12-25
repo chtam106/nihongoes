@@ -528,8 +528,8 @@ export const n5Lesson21: Lesson = {
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
-            ja: '{会|かい}{社|しゃ}を{辞|や}めると{言|い}いました。',
-            meaning: { vi: 'Anh ấy nói sẽ nghỉ việc ở công ty.' },
+            ja: '{来|らい}{週|しゅう}、{北|ほっ}{海|かい}{道|どう}へ{行|い}くと{言|い}いました。',
+            meaning: { vi: 'Anh ấy nói tuần sau sẽ đi Hokkaido.' },
             dialogueGroup: 'qa-21-2-1',
             speaker: { name: 'ミラー', gender: 'male' }
           }

@@ -56,7 +56,7 @@ export const n4Lesson49SentenceWriting: LessonSentenceWriting = {
       pattern: 'Special honorific verbs',
       items: [
         {
-          prompt: { vi: 'Có thầy Ito ở đó không ạ?' },
+          prompt: { vi: 'Có cô Ito ở đó không ạ?' },
           ja: '{伊|い}{藤|とう}{先|せん}{生|せい}は いらっしゃいますか。'
         },
         {

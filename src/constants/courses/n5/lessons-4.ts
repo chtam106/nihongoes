@@ -198,32 +198,32 @@ export const n5Lesson4: Lesson = {
     {
       word: '{月|げつ}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ hai' }
+      meaning: { vi: 'thứ hai (trong tuần)' }
     },
     {
       word: '{火|か}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ ba' }
+      meaning: { vi: 'thứ ba (trong tuần)' }
     },
     {
       word: '{水|すい}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ tư' }
+      meaning: { vi: 'thứ tư (trong tuần)' }
     },
     {
       word: '{木|もく}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ năm' }
+      meaning: { vi: 'thứ năm (trong tuần)' }
     },
     {
       word: '{金|きん}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ sáu' }
+      meaning: { vi: 'thứ sáu (trong tuần)' }
     },
     {
       word: '{土|ど}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ bảy' }
+      meaning: { vi: 'thứ bảy (trong tuần)' }
     },
     {
       word: '{日|にち}{曜|よう}{日|び}',

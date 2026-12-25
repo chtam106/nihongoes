@@ -256,7 +256,7 @@ export const n4Lesson49: Lesson = {
           answer: '{行|い}かれます',
           after: '。',
           distractors: ['{行|い}けます', '{行|い}かせます', '{行|い}かられます'],
-          meaning: { vi: 'Phu nhân của trưởng phòng cũng sẽ đi chơi golf cùng. (kính ngữ)' }
+          meaning: { vi: 'Phu nhân của trưởng phòng cũng sẽ đi chơi gôn cùng. (kính ngữ)' }
         },
         {
           before: '{社|しゃ}{長|ちょう}は {毎|まい}{朝|あさ} {新|しん}{聞|ぶん}を ',
@@ -281,7 +281,7 @@ export const n4Lesson49: Lesson = {
       examples: [
         {
           ja: '{中|なか}{村|むら}さんは 7{時|じ}に {来|こ}られます。',
-          meaning: { vi: 'Anh Nakamura sẽ đến lúc 7 giờ.' }
+          meaning: { vi: 'Chị Nakamura sẽ đến lúc 7 giờ.' }
         },
         {
           ja: '{部|ぶ}{長|ちょう}の {奥|おく}{様|さま}も ごいっしょに ゴルフに {行|い}かれます。',
@@ -514,8 +514,8 @@ export const n4Lesson49: Lesson = {
 
           ja: 'ひな{祭|まつ}り',
 
-          meaning: { vi: 'Lễ hội búp-bê' },
-          note: { vi: 'Gia đình có con gái trang trí búp-bê hina.' }
+          meaning: { vi: 'Lễ hội búp bê' },
+          note: { vi: 'Gia đình có con gái trang trí búp bê hina.' }
         },
         {
           number: '5{月|がつ}{5日|いつか}',
