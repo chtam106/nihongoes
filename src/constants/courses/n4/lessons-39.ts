@@ -467,23 +467,5 @@ export const n4Lesson39: Lesson = {
         }
       ]
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Tâm trạng' },
-      introTerm: {
-        ja: '{気|き}{持|も}ち'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: 'うれしい', meaning: { vi: 'vui, mừng' } },
-        { ja: '{楽|たの}しい', meaning: { vi: 'vui vẻ' } },
-        { ja: '{悲|かな}しい', meaning: { vi: 'buồn, đau thương' } },
-        { ja: 'びっくりする', meaning: { vi: 'ngạc nhiên, giật mình' } },
-        { ja: 'がっかりする', meaning: { vi: 'thất vọng' } },
-        { ja: 'はらはらする', meaning: { vi: 'sợ, run (khi theo dõi)' } }
-      ]
-    }
   ]
 };

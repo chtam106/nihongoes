@@ -660,33 +660,5 @@ export const n4Lesson32: Lesson = {
         }
       ]
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Thuật ngữ dự báo thời tiết' },
-      introTerm: {
-        ja: '{天|てん}{気|き}{予|よ}{報|ほう}'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: '{晴|は}れ', meaning: { vi: 'nắng, quang' } },
-        { ja: '{曇|くも}り', meaning: { vi: 'có mây' } },
-        { ja: '{降|こう}{水|すい}{確|かく}{率|りつ}', meaning: { vi: 'xác suất mưa' } },
-        { ja: '{台|たい}{風|ふう}', meaning: { vi: 'bão' } }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Tên riêng' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: 'ヨーロッパ',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Europe - châu Âu' }
-        }
-      ]
-    }
   ]
 };

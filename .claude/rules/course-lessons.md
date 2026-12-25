@@ -35,6 +35,7 @@ All course levels share ONE engine. Adding/extending a level = editing data file
 ## Content completeness (IMPORTANT)
 
 - NEVER include fewer items than the source syllabus/textbook. For each lesson, the `vocab` list, the `phrases` (会話 set expressions), AND the `grammar` points must ALL cover the FULL set from the corresponding textbook lesson (N5 follows Minna no Nihongo Shokyu I). Do not trim, sample, or make a "short version".
+  - Exception (per the user's choice): a word that nothing in its lesson uses may be taken out only when another lesson teaches it (自分 of N4 lesson 28, taught in 27); a common word stays or goes back in `vocab`, also when it came from a removed reference block. List such words and ask before taking any out, and move the card in `RENAMED_CARD_IDS`.
   - Vocab: include every 単語 word (core words, suffixes like `〜さん/〜じん/〜さい`, plain + polite variants such as `なんさい`/`おいくつ`).
   - Phrases: include every 会話 set expression (e.g. `はじめまして`, `どうぞよろしくおねがいします`, `しつれいですが`, `こちらは〜さんです`).
   - Grammar: include every 文型/sentence pattern taught in that lesson (e.g. L2 must have `これ/それ/あれ`, `この/その/あの＋N`, `N の N`, `N は なんですか`, `はい、そうです / いいえ、ちがいます`).
@@ -65,6 +66,7 @@ All course levels share ONE engine. Adding/extending a level = editing data file
   - `list` - labelled rows (e.g. emergency numbers: `number`, optional `ja`, `meaning`; optional `note` on its own row). Use `layout: 'stacked'` for floor guides; optional `numberMeaning` translates the row label.
   - `address` - sample multi-line `ja` address + `parts[]` with labels.
   - `table` - three-column rows (e.g. country · nationality · language) with `ja` cells (markup) and optional `speech` for TTS.
+- N4 lessons 26 to 50, except lessons 35 and 49, have no reference section: removed per the user's choice. Do not add one back when converting them.
 - When a lesson has only one reference block, the page hides that block's title (`hideTitle` on `<ReferenceBlockView>`, per the user's choice). The data keeps `title`.
 - Author as many blocks as the textbook reference section needs; render via `<ReferenceBlockView>` on the lesson page.
 - A made-up name (company, shop, school, station...) goes in a lesson's `Names in this lesson` reference only when that lesson or another lesson uses it; never list one just because the textbook has it, and never mention the textbook in a reference intro (per the user's choice).

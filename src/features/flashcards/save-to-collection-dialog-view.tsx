@@ -30,9 +30,6 @@ type SaveToCollectionDialogViewProps = {
   onClose: () => void;
   onToggle: (collectionId: string, included: boolean) => void;
   onCreate: (name: string) => void;
-  phrase?: string;
-  meaning?: string;
-  onMeaningChange?: (value: string) => void;
 };
 
 export function SaveToCollectionDialogView({
@@ -41,10 +38,7 @@ export function SaveToCollectionDialogView({
   collections,
   onClose,
   onToggle,
-  onCreate,
-  phrase,
-  meaning,
-  onMeaningChange
+  onCreate
 }: SaveToCollectionDialogViewProps) {
   const { t } = useTranslation();
   const customCollections = collections.filter(
@@ -112,21 +106,6 @@ export function SaveToCollectionDialogView({
           <CloseIcon />
         </IconButton>
       </DialogTitle>
-      {phrase && onMeaningChange && (
-        <Box sx={{ px: 3, pb: 1 }}>
-          <Typography lang="ja" sx={{ fontWeight: 600, mb: 1 }}>
-            {phrase}
-          </Typography>
-          <TextField
-            autoFocus
-            fullWidth
-            size="small"
-            label={t('flashcards.meaning')}
-            value={meaning ?? ''}
-            onChange={(event) => onMeaningChange(event.target.value)}
-          />
-        </Box>
-      )}
       <DialogContent sx={{ px: 0, py: 0, userSelect: 'none' }}>
         {customCollections.length === 0 && (
           <Typography variant="body1" color="text.secondary" sx={{ px: 3, py: 1 }}>

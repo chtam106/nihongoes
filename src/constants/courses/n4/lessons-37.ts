@@ -517,43 +517,5 @@ export const n4Lesson37: Lesson = {
         }
       ]
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Tai nạn và vụ án' },
-      introTerm: {
-        ja: '{事|じ}{故|こ}'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: 'ぶつかる', meaning: { vi: 'đâm, va chạm' } },
-        { ja: 'ひき{逃|に}げ', meaning: { vi: 'đâm người rồi bỏ chạy' } },
-        { ja: '{逮|たい}{捕|ほ}', meaning: { vi: 'bắt giữ' } },
-        { ja: 'ハイジャック', meaning: { vi: 'cướp máy bay' } }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Tên riêng' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: '{金|きん}{閣|かく}{寺|じ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Chùa Kinkakuji (Kyoto)' }
-        },
-        {
-          word: '{法|ほう}{隆|りゅう}{寺|じ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Chùa Hōryūji (Nara)' }
-        },
-        {
-          word: '{東|とう}{大|だい}{寺|じ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Chùa Todaiji' }
-        }
-      ]
-    }
   ]
 };

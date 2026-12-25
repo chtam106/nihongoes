@@ -8,6 +8,7 @@ import {
   type Radical
 } from '@/constants/kanji/index.ts';
 import type { KanjiComponent, KanjiComponentRole } from '@/types/kanji.ts';
+import { copyBeforeLeaving } from '@/utils/clipboard.ts';
 
 /** Above the Google Translate selection bubble, which uses the maximum z-index. */
 export const STUDY_LAYER_Z_INDEX = 2147483647;
@@ -25,9 +26,7 @@ export type StudyMenuRequest = {
   askText: string;
   /** What the card says about askText, for the ChatGPT prompt to compare. */
   askContext?: AskContext;
-  /** The highlighted text, when the menu opened on a selection: offers Copy. */
-  copyText?: string;
-  card?: StudyMenuCard;
+  card: StudyMenuCard;
   /** Custom collection the card is being studied in, so the menu can remove it. */
   collectionId?: string;
 };
@@ -210,27 +209,40 @@ export function radicalAskContext(radical: Radical, locale: Locale): AskContext 
   };
 }
 
+type ChatGptOptions = { type: FlashcardCardType; context?: AskContext };
+
 /**
  * ChatGPT prompt for the asked text, by card type. With what the card already says
  * (`context`), it asks ChatGPT to compare that with what it knows and correct it.
  */
-export function chatGptUrl(
-  text: string,
-  options: { type?: FlashcardCardType; meaning?: string; context?: AskContext } = {}
-) {
-  const context = { ...options.context, meaning: options.context?.meaning ?? options.meaning };
-  const prompt = chatGptPrompt(text, options.type, context);
-
-  return `https://chatgpt.com/?q=${encodeURIComponent(prompt)}`;
+export function chatGptAsk(text: string, options: ChatGptOptions) {
+  return promptFor(text, options.type, options.context ?? {});
 }
 
-type AskKind = 'word' | 'grammar' | 'kanji' | 'radical' | 'kana' | 'text';
+/**
+ * `?prompt=` fills the ChatGPT box and waits for Enter. `?q=` would send by itself, but ChatGPT
+ * often redirects it to its home page and loses the text.
+ */
+export function chatGptUrl(text: string, options: ChatGptOptions) {
+  return `https://chatgpt.com/?prompt=${encodeURIComponent(chatGptAsk(text, options))}`;
+}
+
+/**
+ * Copies the prompt, then opens ChatGPT with it: a signed-in ChatGPT sometimes drops the text of
+ * the link and opens its home page, and the learner then only has to paste.
+ */
+export function openChatGpt(text: string, options: ChatGptOptions) {
+  copyBeforeLeaving(chatGptAsk(text, options));
+  openOutsideUrl(chatGptUrl(text, options));
+}
+
+type AskKind = 'word' | 'grammar' | 'kanji' | 'radical' | 'kana';
 
 /**
  * What the ChatGPT prompt asks about. A kanji or radical card opened on a longer
  * text (a kanji card's example word) asks about that word instead.
  */
-function askKind(text: string, type: FlashcardCardType | undefined): AskKind {
+function askKind(text: string, type: FlashcardCardType): AskKind {
   const single = [...text.trim()].length === 1;
 
   switch (type) {
@@ -244,8 +256,6 @@ function askKind(text: string, type: FlashcardCardType | undefined): AskKind {
       return 'word';
     case 'grammar':
       return 'grammar';
-    default:
-      return 'text';
   }
 }
 
@@ -271,7 +281,7 @@ function compareBlock(context: AskContext) {
   return `Tài liệu của tôi ghi:\n${facts.join('\n')}\nHãy so sánh với kiến thức của bạn: chỗ nào đúng, chỗ nào sai hoặc còn thiếu thì chỉ ra và sửa lại.${partsCheck}\n`;
 }
 
-function chatGptPrompt(text: string, type: FlashcardCardType | undefined, context: AskContext) {
+function promptFor(text: string, type: FlashcardCardType, context: AskContext) {
   const compare = compareBlock(context);
 
   switch (askKind(text, type)) {
@@ -293,19 +303,7 @@ function chatGptPrompt(text: string, type: FlashcardCardType | undefined, contex
 
       return `${check}\n${explain}`;
     }
-    default:
-      return genericPrompt(text, context.meaning);
   }
-}
-
-/** Selected text, which may be anything: check it, then explain it. */
-function genericPrompt(text: string, meaning: string | undefined) {
-  const check = meaning
-    ? `Từ hoặc câu tiếng Nhật này được viết để diễn đạt nghĩa "${meaning}": ${text}\nKiểm tra xem từ vựng và ngữ pháp có đúng, tự nhiên và khớp với nghĩa đó không. Nếu có chỗ sai, thiếu tự nhiên hoặc lệch nghĩa thì chỉ ra và sửa lại.`
-    : `Kiểm tra xem từ vựng và ngữ pháp của từ hoặc câu tiếng Nhật này có đúng, tự nhiên không: ${text}\nNếu có chỗ sai hoặc thiếu tự nhiên thì chỉ ra và sửa lại.`;
-  const explain =
-    'Sau đó giải thích nghĩa và cách dùng: cho nghĩa, từ loại hoặc cấu trúc, vài ví dụ, và lưu ý khi dùng.';
-  return `${check}\n${explain}`;
 }
 
 /** Kana, kanji or the Japanese marks that come with them. */

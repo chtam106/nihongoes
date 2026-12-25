@@ -38,7 +38,6 @@ export function GrammarDetailsDialog({ grammar, open, onClose }: GrammarDetailsD
       onPointerDown={stop}
       onKeyDown={stop}
       // Selecting text and right-clicking opens the study menu, as on any page.
-      data-selection-menu=""
       // A long point scrolls inside the modal, which stays within the screen.
       scroll="paper"
       maxWidth="md"

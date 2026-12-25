@@ -564,49 +564,5 @@ export const n4Lesson31: Lesson = {
         }
       ]
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Chuyên ngành học' },
-      introTerm: {
-        ja: '{専|せん}{門|もん}'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: '{医|い}{学|がく}', meaning: { vi: 'y học' } },
-        { ja: '{経|けい}{済|ざい}{学|がく}', meaning: { vi: 'kinh tế học' } },
-        { ja: '{工|こう}{学|がく}', meaning: { vi: 'kỹ thuật' } },
-        { ja: '{文|ぶん}{学|がく}', meaning: { vi: 'văn học' } },
-        { ja: '{心|しん}{理|り}{学|がく}', meaning: { vi: 'tâm lý học' } }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Tên riêng' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: 'バリ',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Bali (Indonesia)' }
-        },
-        {
-          word: 'ピカソ',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Pablo Picasso (1881-1973)' }
-        },
-        {
-          word: 'のぞみ',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Tàu Shinkansen Nozomi' }
-        },
-        {
-          word: '{新|しん}{神|こう}{戸|べ}',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Ga Shin-Kōbe (Hyogo)' }
-        }
-      ]
-    }
   ]
 };

@@ -16,7 +16,6 @@ import type {
   RubySegment,
   VocabItem
 } from '@/types/course.ts';
-import type { Locale } from '@/types/i18n.ts';
 import { grammarPointAnchor, lessonPath } from '@/constants/courses/levels.ts';
 import { rubyParts, vocabHeadwordParts } from '@/utils/ruby-text.ts';
 
@@ -124,80 +123,6 @@ export function allFlashcards(): FlashcardEntry[] {
   }
 
   return catalog;
-}
-
-const LOOKUP_EDGE =
-  /^(?:[、。！？!?「」『』（）()〜~.．\s]+)|(?:[、。！？!?「」『』（）()〜~.．\s]+)$/g;
-
-function compactLookupKey(text: string) {
-  return text.replace(/\s+/g, '').replace(LOOKUP_EDGE, '');
-}
-
-/** Chrome puts each furigana reading right after its kanji in a selection. */
-function rubySelection(kanji: string, ruby: FlashcardItem['ruby']) {
-  if (!ruby?.length) {
-    return '';
-  }
-
-  let result = '';
-  let position = 0;
-  let rubyIndex = 0;
-
-  while (position < kanji.length) {
-    const segment = ruby[rubyIndex];
-
-    if (segment && kanji.startsWith(segment.base, position)) {
-      result += segment.base + segment.reading;
-      position += segment.base.length;
-      rubyIndex += 1;
-      continue;
-    }
-
-    result += kanji[position];
-    position += 1;
-  }
-
-  return result;
-}
-
-let meaningByKey: Map<string, ViText> | null = null;
-
-function rememberMeaning(map: Map<string, ViText>, key: string, meaning: ViText) {
-  const compact = compactLookupKey(key);
-
-  if (!compact || map.has(compact)) {
-    return;
-  }
-
-  map.set(compact, meaning);
-}
-
-function meaningMap() {
-  if (!meaningByKey) {
-    const map = new Map<string, ViText>();
-
-    for (const card of allFlashcards()) {
-      const { item } = card;
-      rememberMeaning(map, item.kana, item.meaning);
-
-      if (item.kanji && item.kanji !== item.kana) {
-        rememberMeaning(map, item.kanji, item.meaning);
-        rememberMeaning(map, rubySelection(item.kanji, item.ruby), item.meaning);
-      }
-    }
-
-    meaningByKey = map;
-  }
-
-  return meaningByKey;
-}
-
-/** Lesson meaning when the highlighted text is a vocab word or phrase. */
-export function lookupFlashcardMeaning(text: string, locale: Locale): string | null {
-  const meaning = meaningMap().get(compactLookupKey(text));
-  const gloss = meaning?.[locale].trim();
-
-  return gloss || null;
 }
 
 let cardsById: Map<string, FlashcardEntry> | null = null;

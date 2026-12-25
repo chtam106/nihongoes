@@ -150,6 +150,11 @@ export const n4Lesson46: Lesson = {
       word: '{出|で}{来|き}{事|ごと}',
       partOfSpeech: 'noun',
       meaning: { vi: 'sự việc' }
+    },
+    {
+      word: 'スカート',
+      partOfSpeech: 'noun',
+      meaning: { vi: 'skirt - váy (chân váy)' }
     }
   ],
   phrases: [
@@ -400,38 +405,6 @@ export const n4Lesson46: Lesson = {
           ja: 'さっき {駅|えき}から {電|でん}{話|わ}が あった から、もうすぐ {着|つ}く はずです。',
           meaning: { vi: 'Lúc nãy anh ấy gọi từ ga, nên chắc chắn sẽ đến ngay bây giờ.' }
         }
-      ]
-    }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Nguồn gốc từ katakana (tiếng Anh)' },
-      intro: {
-        vi: 'Nhiều từ katakana đến từ các ngôn ngữ châu Âu. Dưới đây là ví dụ tiếng Anh theo chủ đề.'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: 'ジャム', meaning: { vi: 'mứt' } },
-        { ja: 'クッキー', meaning: { vi: 'bánh quy' } },
-        { ja: 'スカート', meaning: { vi: 'váy' } },
-        { ja: 'スーツ', meaning: { vi: 'bộ vest' } },
-        { ja: 'ストレス', meaning: { vi: 'căng thẳng' } },
-        { ja: 'スケジュール', meaning: { vi: 'lịch làm việc' } },
-        { ja: 'トラブル', meaning: { vi: 'rắc rối' } }
-      ]
-    },
-    {
-      kind: 'list',
-      title: { vi: 'Nguồn gốc từ katakana (ngôn ngữ khác)' },
-      layout: 'stacked',
-      rows: [
-        { ja: 'ビール', meaning: { vi: 'bia (tiếng Hà Lan)' } },
-        { ja: 'コーヒー', meaning: { vi: 'cà phê (tiếng Hà Lan)' } },
-        { ja: 'パン', meaning: { vi: 'bánh mì (tiếng Bồ Đào Nha)' } },
-        { ja: 'レントゲン', meaning: { vi: 'X-quang (tiếng Đức)' } },
-        { ja: 'ズボン', meaning: { vi: 'quần dài (tiếng Pháp)' } },
-        { ja: 'パスタ', meaning: { vi: 'mì pasta (tiếng Ý)' } }
       ]
     }
   ]

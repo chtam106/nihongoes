@@ -20,3 +20,25 @@ export function copyToClipboard(text: string) {
 
   copyWithCommand(text);
 }
+
+/**
+ * Copies before returning, for a click that then opens a new tab: the Clipboard API writes later,
+ * and fails once the page has lost focus.
+ */
+export function copyBeforeLeaving(text: string) {
+  let copied = false;
+  const onCopy = (event: ClipboardEvent) => {
+    event.preventDefault();
+    event.stopPropagation();
+    event.clipboardData?.setData('text/plain', text);
+    copied = event.clipboardData !== null;
+  };
+
+  document.addEventListener('copy', onCopy, true);
+  document.execCommand('copy');
+  document.removeEventListener('copy', onCopy, true);
+
+  if (!copied) {
+    copyToClipboard(text);
+  }
+}

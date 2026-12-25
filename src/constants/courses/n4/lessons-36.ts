@@ -487,37 +487,5 @@ export const n4Lesson36: Lesson = {
         }
       ]
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Sinh hoạt lành mạnh' },
-      introTerm: {
-        ja: '{健|けん}{康|こう}'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: '{生|せい}{活|かつ} リズム', meaning: { vi: 'Sinh hoạt đúng giờ giấc' } },
-        { ja: '{早|はや}{寝|ね} {早|はや}{起|お}き', meaning: { vi: 'Ngủ sớm, dậy sớm' } },
-        { ja: '{運|うん}{動|どう}・スポーツ', meaning: { vi: 'Vận động / chơi thể thao' } },
-        { ja: 'よく {歩|ある}く', meaning: { vi: 'Đi bộ nhiều' } },
-        {
-          ja: 'バランスの いい {食|しょく}{事|じ}',
-          meaning: { vi: 'Ăn đảm bảo cân bằng dinh dưỡng' }
-        }
-      ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Tên riêng' },
-      includeInQuiz: false,
-      items: [
-        {
-          word: 'ショパン',
-          partOfSpeech: 'noun',
-          meaning: { vi: 'Chopin, nhà soạn nhạc người Ba Lan (1810-1849)' }
-        }
-      ]
-    }
   ]
 };

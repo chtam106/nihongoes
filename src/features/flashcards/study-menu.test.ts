@@ -1,9 +1,53 @@
-import { describe, expect, it } from 'vitest';
-import { googleTranslateUrl } from './study-menu.ts';
+import { describe, expect, it, vi } from 'vitest';
+import { chatGptAsk, chatGptUrl, googleTranslateUrl, openChatGpt } from './study-menu.ts';
 
 function params(url: string) {
   return new URL(url).searchParams;
 }
+
+describe('chatGptAsk', () => {
+  it('names the word and gives the meaning on the card to compare', () => {
+    const prompt = chatGptAsk('できます [道が～]', {
+      type: 'vocab',
+      context: { meaning: 'được xây xong' }
+    });
+
+    expect(prompt).toMatch(/^Từ tiếng Nhật: できます \[道が～\]\n/);
+    expect(prompt).toContain('- Nghĩa: được xây xong\n');
+  });
+});
+
+describe('openChatGpt', () => {
+  it('copies the prompt before it opens ChatGPT', () => {
+    const steps: string[] = [];
+    document.execCommand = vi.fn(() => {
+      const event = new Event('copy', { bubbles: true }) as ClipboardEvent;
+      Object.defineProperty(event, 'clipboardData', {
+        value: { setData: (_type: string, text: string) => steps.push(text) }
+      });
+      return document.dispatchEvent(event);
+    });
+    const open = vi.spyOn(window, 'open').mockImplementation((url) => {
+      steps.push(String(url));
+      return null;
+    });
+
+    openChatGpt('鳥', { type: 'vocab', context: { meaning: 'chim' } });
+
+    const options = { type: 'vocab', context: { meaning: 'chim' } } as const;
+    expect(steps).toEqual([chatGptAsk('鳥', options), chatGptUrl('鳥', options)]);
+    open.mockRestore();
+  });
+});
+
+describe('chatGptUrl', () => {
+  it('carries the prompt in ?prompt=, not ?q=, which ChatGPT drops', () => {
+    const url = params(chatGptUrl('鳥', { type: 'vocab' }));
+
+    expect(url.has('q')).toBe(false);
+    expect(url.get('prompt')).toBe(chatGptAsk('鳥', { type: 'vocab' }));
+  });
+});
 
 describe('googleTranslateUrl', () => {
   it('translates Japanese into the page language', () => {

@@ -20,7 +20,6 @@ export const flashcards = {
   addToFlashcards: 'Thêm vào Flashcards',
   addAll: 'Thêm tất cả vào Flashcards',
   close: 'Đóng',
-  meaning: 'Nghĩa',
   contextRemoveFromCollection: 'Xóa khỏi collection',
   autoSpeak: 'Tự đọc khi lật card',
   cardSettings: 'Cài đặt card',
@@ -38,8 +37,8 @@ export const flashcards = {
   contextSave: 'Lưu flashcard',
   contextGoogleTranslate: 'Google Translate',
   contextChatGpt: 'ChatGPT',
-  saveHint:
-    'Lưu card vào collection: chuột phải hoặc nhấn giữ card trong bài học, hoặc bôi đen chữ rồi bấm S.',
+  chatGptHint: 'ChatGPT (câu hỏi được sao chép sẵn, dán vào nếu ô nhập trống)',
+  saveHint: 'Lưu card vào collection: chuột phải hoặc nhấn giữ card trong bài học.',
   saveHintTouch: 'Lưu card vào collection: nhấn giữ card trong bài học.',
   previousCollection: 'Previous collection',
   nextCollection: 'Next collection',

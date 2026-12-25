@@ -115,7 +115,8 @@ const PARTICLE_MARKS: Record<string, string> = {
   '\uE008': '[がは]',
   '\uE009': 'お?',
   '\uE00A': 'よ?',
-  '\uE00B': '(?:はい|ええ)'
+  '\uE00B': '(?:はい|ええ)',
+  '\uE00C': '(?:はっきり|よく)'
 };
 /** 行く, 来る, 帰る, 曲がる, but not 旅行, 銀行 or 来週. */
 const MOVING = '(?:(?<![旅銀飛])行|来(?![週月年])|帰|曲が[っりるれろ])';
@@ -124,7 +125,7 @@ const TOWARDS = new RegExp(`へ(?=[^、。？…]*${MOVING})(?![のんやた])`,
 
 /** A day at the start of the sentence, with or without は, but not 今日の, 今日も or 今日から. */
 const OPENING_DAY =
-  /^(今日|きょう|明日|あした|今晩|こんばん|今週|こんしゅう|来週|らいしゅう|最近|さいきん)(?:は|(?![のもまかにでだをが？?]))/;
+  /^(昨日|きのう|今日|きょう|明日|あした|今晩|こんばん|今週|こんしゅう|来週|らいしゅう|最近|さいきん)(?:は|(?![のもまかにでだをが？?]))/;
 /** The first sentence ends with a verb, not with a noun or an adjective (今日は休みです). */
 const ENDS_WITH_VERB =
   /^[^。？]*(?:ますか?|ましたか?|(?<!(?:く|じゃ|では)あり)ません(?:でした)?か?|ましょう|ください|もいいですか?|(?<!く|じゃ|では|少|すく|危|あぶ|つまら)ない)[よね]?(?:[。？]|$)/;
@@ -159,6 +160,8 @@ function markParticles(jp: string) {
       .replace(/すみませんが(?=、)/g, 'すみません\uE003')
       // 母が and 母は are both right for the giver, unless the sentence already has a topic.
       .replace(/^([^はが、。？]+)が(?=[^は。？]*くれ(?:ます|ました)。?$)/, '$1\uE008')
+      // Seen or heard clearly: はっきり and よく both say it.
+      .replace(/はっきり(?=\s*(?:見え|聞こえ))/g, '\uE00C')
       .replace(/お?弁当/g, '\uE009弁当')
       .replace(/うち(?=\s*[へにでをのは\uE000\uE004])/g, '\uE005')
   );
@@ -206,6 +209,11 @@ function withAdverbEarlier(marked: string) {
   return marked.replace(new RegExp(`${ADVERB_PHRASE}\\s*${MOVING_ADVERB}`), '$2$1');
 }
 
+/** 自由に may stand before the place it moves through: 空を自由に飛びたい or 自由に空を飛びたい. */
+function withFreelyEarlier(marked: string) {
+  return marked.replace(/([一-龯ァ-ヺー]+\s*を)\s*自由\s*に/, '自由に$1');
+}
+
 /** 趣味は…… may leave out the 私の that opens it. */
 function withoutMyHobby(marked: string) {
   return marked.replace(/^私\s*の\s*(?=趣味\s*は)/, '');
@@ -223,6 +231,7 @@ function answerPattern(jp: string, ruby: RubySegment[] = [], prompt = '') {
     withHowFirst(marked),
     withAdverbLater(marked),
     withAdverbEarlier(marked),
+    withFreelyEarlier(marked),
     withoutMyHobby(marked)
   ]);
 
@@ -263,7 +272,7 @@ function orderPattern(marked: string, ruby: RubySegment[]) {
 
   parts.push(textPattern(rest));
 
-  const pattern = parts.join('').replace(/[\uE000-\uE00B]/g, (mark) => PARTICLE_MARKS[mark]);
+  const pattern = parts.join('').replace(/[\uE000-\uE00C]/g, (mark) => PARTICLE_MARKS[mark]);
 
   // "The most" within a group: 1年の中で and 1年で are both right.
   return /いちばん|一番/.test(marked)
