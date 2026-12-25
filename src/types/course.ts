@@ -241,6 +241,10 @@ export type ReferenceVocabGroup = {
     /** Row label column first, then two word columns, or one and the rows' `note`. */
     columns: [ViText, ViText, ViText];
     rows: ReferenceCompareRow[];
+    /** Column widths in percent. Default: a narrow label column, the other two equal. */
+    widths?: [number, number, number];
+    /** The rows' `note` stands in the middle column, before the word. */
+    noteFirst?: boolean;
   };
   notes?: ViText[];
   /** When false, items are reference-only (e.g. surname lists) and never enter the vocab quiz. Default true. */
