@@ -355,7 +355,7 @@ export const n4Lesson46: Lesson = {
       pattern: 'N / Adj / V {普|ふ}{通|つう}{形|けい} はずです',
       flashcardSentences: [
         {
-          ja: '{田|た}{中|なか}さんは もう {家|いえ}に {着|つ}いた はずです。',
+          ja: '{田|た}{中|なか}さんは もう {家|うち}に {着|つ}いた はずです。',
           meaning: { vi: 'Chắc chắn anh Tanaka đã về đến nhà rồi. (chắc chắn dựa trên căn cứ)' }
         },
         {

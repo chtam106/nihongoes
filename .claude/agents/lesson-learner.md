@@ -48,6 +48,7 @@ Báo cáo, kèm số dòng `[bài.dòng]`, mỗi ý một dòng:
 - C. Từ hoặc cấu trúc CHƯA HỌC xuất hiện trong ví dụ, hội thoại, bài đọc, câu hỏi, lựa chọn.
 - D. Giải thích ngữ pháp khó hiểu, thiếu, hoặc mâu thuẫn với ví dụ.
 - E. Câu vô lý hoặc thiếu ngữ cảnh. Câu hỏi có hơn một đáp án đúng hoặc không có đáp án đúng.
+- F. Từ mới có nghĩa trùng hoặc khó phân biệt với từ đã học (so với mọi từ trong `vo-ghi.md`, cả các từ trong cùng bài). Ghi cả hai từ kèm số bài, và điều bạn chưa rõ: khi nào dùng từ nào. Ghi thêm vào `kho-hieu.md`.
 - G. CHỖ KHÓ HIỂU (quan trọng nhất): vướng ở điều gì, và câu hỏi bạn muốn được trả lời.
 
 ## Việc 2: Thi chỉ với vở

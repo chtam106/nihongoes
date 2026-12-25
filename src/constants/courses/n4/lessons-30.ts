@@ -291,7 +291,7 @@ export const n4Lesson30: Lesson = {
         },
         {
           speakerId: 'miller',
-          ja: 'そうですか。{鈴|すず}{木|き}さんは うちにも {置|お}いて ありますか。',
+          ja: 'そうですか。{鈴|すず}{木|き}さんは {家|うち}にも {置|お}いて ありますか。',
           meaning: { vi: 'Thế à. Ở nhà anh Suzuki cũng có để sẵn chứ?' }
         },
         {

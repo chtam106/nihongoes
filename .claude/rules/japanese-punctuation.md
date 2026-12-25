@@ -33,7 +33,7 @@ paths:
 - Trong dữ liệu, mọi chữ số đều nằm trong ngoặc (người dùng chọn). Đọc bình thường thì tách số và đơn vị: `{2|に}{月|がつ}`, `{1,200|せんにひゃく}{円|えん}`. Số hoặc đơn vị bị biến âm thì gộp: `{4時|よじ}`, `{1分|いっぷん}`, `{20日|はつか}`.
 - Số điện thoại đọc từng chữ số nên mỗi chữ số một cặp ngoặc, `0` đọc `ゼロ`: `{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}` (người dùng chọn).
 - Số mà web chỉ hiện, không đọc (khối `address`, `number` của khối `list`) để số trần.
-- Không có field `tts`: cách đọc lấy từ furigana (`voicevox-tts-pipeline.md`), nên mọi chữ được đọc thành tiếng, cả chữ Latin (`CD`), đều phải có furigana hoặc `speech`.
+- Không có field `tts`: cách đọc lấy từ furigana (`voicevox-tts-pipeline.md`), nên mọi chữ được đọc thành tiếng, cả chữ Latin (`CD`), đều phải có furigana hoặc `speech`. Trang vẫn hiện furigana trên chữ Latin (`{JL|ジェーエル}`), không ẩn như chữ số (người dùng chọn).
 - Chạy `node scripts/audit-ruby.mjs` sau khi sửa.
 
 ## Khi sửa câu đã đăng

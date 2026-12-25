@@ -393,7 +393,10 @@ export const n4Lesson48: Lesson = {
           ja: 'ボランティアに {参|さん}{加|か}する',
           meaning: { vi: 'tham gia hoạt động tình nguyện' }
         },
-        { ja: 'うちの {仕|し}{事|ごと}を {手|て}{伝|つだ}う', meaning: { vi: 'giúp việc nhà' } },
+        {
+          ja: '{家|うち}の {仕|し}{事|ごと}を {手|て}{伝|つだ}う',
+          meaning: { vi: 'giúp việc nhà' }
+        },
         {
           ja: '{弟|おとうと}や {妹|いもうと}、おじいちゃん、おばあちゃんの {世|せ}{話|わ}を する',
 

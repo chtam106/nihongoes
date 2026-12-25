@@ -84,7 +84,7 @@ export const n4Lesson27: Lesson = {
     {
       word: '{家|いえ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'ngôi nhà, nhà' }
+      meaning: { vi: 'ngôi nhà (căn nhà để ở, như trong: xây nhà, mua nhà)' }
     },
     {
       word: 'マンション',

@@ -27,7 +27,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { vi: 'Chủ nhật tôi xem video ở nhà. (không dùng に)' },
-          ja: '{日|にち}{曜|よう}{日|び}、うちでビデオを{見|み}ます。'
+          ja: '{日|にち}{曜|よう}{日|び}、{家|うち}でビデオを{見|み}ます。'
         },
         {
           prompt: { vi: 'Tôi gặp một người bạn lúc 10 giờ.' },
@@ -128,7 +128,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { vi: 'Tôi xem video ở nhà.' },
-          ja: 'うちでビデオを{見|み}ます。'
+          ja: '{家|うち}でビデオを{見|み}ます。'
         },
         {
           prompt: { vi: 'Tôi ăn sáng ở quán.' },
@@ -136,7 +136,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { vi: 'Tôi ăn tối ở nhà.' },
-          ja: 'うちで{晩|ばん}ごはんを{食|た}べます。'
+          ja: '{家|うち}で{晩|ばん}ごはんを{食|た}べます。'
         }
       ]
     },
@@ -232,7 +232,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
       ja: 'わかりました。'
     },
     {
-      prompt: { vi: 'Có gì đấy ạ? / Cái gì vậy? (đáp lại khi được gọi)' },
+      prompt: { vi: 'Có chuyện gì thế ạ? (đáp lại khi được gọi)' },
       ja: '{何|なん}ですか？'
     },
     {

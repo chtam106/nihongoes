@@ -16,8 +16,8 @@ const ENDPOINT = 'https://texttospeech.googleapis.com/v1/text:synthesize';
 const MONTHLY_LIMIT = 900_000;
 /** Months the user allowed to go further: past 1 million the rest is billed. */
 const RAISED_LIMITS: Readonly<Record<string, number>> = {
-  // The whole set again in voice C.
-  '2026-12': 1_200_000
+  // Raised to 10 million by the user on 25/12/2026, for this month only.
+  '2026-12': 10_000_000
 };
 
 /** Characters sent, by month and voice family (Google counts each family on its own). */

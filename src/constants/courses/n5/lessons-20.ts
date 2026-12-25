@@ -20,11 +20,6 @@ export const n5Lesson20: Lesson = {
       meaning: { vi: 'tìm hiểu, kiểm tra, điều tra' }
     },
     {
-      word: '{直|なお}します',
-      partOfSpeech: 'verb',
-      meaning: { vi: 'sửa (đồ hỏng, lỗi sai)' }
-    },
-    {
       word: '{修|しゅう}{理|り}します',
       partOfSpeech: 'verb',
       meaning: { vi: 'sửa chữa (máy móc, xe, nhà)' }
@@ -242,7 +237,7 @@ export const n5Lesson20: Lesson = {
         },
         {
           speakerId: 'sato',
-          ja: 'うちでみんなですき{焼|や}き{食|た}べるけど、よかったら、{来|こ}ない？',
+          ja: '{家|うち}でみんなですき{焼|や}き{食|た}べるけど、よかったら、{来|こ}ない？',
           meaning: { vi: 'Mọi người sẽ cùng ăn sukiyaki ở nhà tớ, nếu thích thì cậu đến nhé?' }
         },
         {

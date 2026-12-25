@@ -47,7 +47,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { vi: 'Từ nhà nghe thấy tiếng chim.' },
-          ja: '{家|いえ}から {鳥|とり}の {声|こえ}が {聞|き}こえます。'
+          ja: '{家|うち}から {鳥|とり}の {声|こえ}が {聞|き}こえます。'
         },
         {
           prompt: { vi: 'Tôi nhìn thấy một vật hình thù kỳ lạ trên bầu trời.' },
@@ -64,7 +64,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { vi: 'Tháng sau nhà tôi sẽ làm xong bếp mới.' },
-          ja: '{来|らい}{月|げつ} うちに {新|あたら}しい キッチンが できます。'
+          ja: '{来|らい}{月|げつ} {家|うち}に {新|あたら}しい キッチンが できます。'
         },
         {
           prompt: { vi: 'Đồ giặt một tuần sau sẽ xong.' },

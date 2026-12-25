@@ -69,33 +69,35 @@ Put them in `.env.local` (git-ignored; never commit real values). All are option
 | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`       | `.env.local`, Vercel            | The Supabase project URL and publishable key for account sync (public; see below). Unset: no account button, no sync.                                                                                              |
 | `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET` | `.env.local` only, never Vercel | For `pnpm voicevox:upload`: an R2 Account API token with Object Read & Write on the bucket (`nihongoes-audio`). `R2_ACCOUNT_ID` is the code in its S3 endpoint `https://<R2_ACCOUNT_ID>.r2.cloudflarestorage.com`. |
 | `GOOGLE_TTS_API_KEY`                                                     | `.env.local` only, never Vercel | For `pnpm google:audio`: a Google Cloud API key limited to the Cloud Text-to-Speech API.                                                                                                                           |
+| `ELEVENLABS_API_KEY`                                                     | `.env.local` only, never Vercel | For `pnpm elevenlabs:audio`: a key limited to Text to Speech and Voices (read)                                                                                                                                     |
 
 ## Available Scripts
 
-| Script                    | Description                                  |
-| ------------------------- | -------------------------------------------- |
-| `pnpm dev`                | Next.js dev server, opens the browser        |
-| `pnpm build`              | Next.js production build                     |
-| `pnpm start`              | Serve the production build (`next start`)    |
-| `pnpm analyze`            | Next.js bundle analysis                      |
-| `pnpm check`              | Typecheck + lint + stylelint + format check  |
-| `pnpm typecheck`          | TypeScript check (`tsc --noEmit`)            |
-| `pnpm lint` / `lint:fix`  | ESLint                                       |
-| `pnpm lint:style`         | Stylelint for CSS                            |
-| `pnpm format`             | Prettier write                               |
-| `pnpm format:check`       | Verify formatting                            |
-| `pnpm test`               | Vitest unit tests                            |
-| `pnpm test:coverage`      | Vitest with coverage                         |
-| `pnpm test:e2e`           | Playwright e2e tests                         |
-| `pnpm lighthouse:mobile`  | Lighthouse mobile audit                      |
-| `pnpm lighthouse:desktop` | Lighthouse desktop audit                     |
-| `pnpm storybook`          | Storybook dev server                         |
-| `pnpm download:audio`     | Download kana audio assets                   |
-| `pnpm lesson:learners`    | Write lesson pages for the learner agents    |
-| `pnpm google:audio`       | Make Google TTS clips: vocab, phrases, kanji |
-| `pnpm voicevox:audio`     | Make VOICEVOX clips for lesson Japanese      |
-| `pnpm voicevox:upload`    | Upload new or changed clips to R2            |
-| `pnpm voicevox:serve`     | Serve the clips locally on port 5055         |
+| Script                    | Description                                          |
+| ------------------------- | ---------------------------------------------------- |
+| `pnpm dev`                | Next.js dev server, opens the browser                |
+| `pnpm build`              | Next.js production build                             |
+| `pnpm start`              | Serve the production build (`next start`)            |
+| `pnpm analyze`            | Next.js bundle analysis                              |
+| `pnpm check`              | Typecheck + lint + stylelint + format check          |
+| `pnpm typecheck`          | TypeScript check (`tsc --noEmit`)                    |
+| `pnpm lint` / `lint:fix`  | ESLint                                               |
+| `pnpm lint:style`         | Stylelint for CSS                                    |
+| `pnpm format`             | Prettier write                                       |
+| `pnpm format:check`       | Verify formatting                                    |
+| `pnpm test`               | Vitest unit tests                                    |
+| `pnpm test:coverage`      | Vitest with coverage                                 |
+| `pnpm test:e2e`           | Playwright e2e tests                                 |
+| `pnpm lighthouse:mobile`  | Lighthouse mobile audit                              |
+| `pnpm lighthouse:desktop` | Lighthouse desktop audit                             |
+| `pnpm storybook`          | Storybook dev server                                 |
+| `pnpm download:audio`     | Download kana audio assets                           |
+| `pnpm lesson:learners`    | Write lesson pages for the learner agents            |
+| `pnpm google:audio`       | Make Google TTS clips: vocab, phrases, kanji         |
+| `pnpm elevenlabs:audio`   | Make ElevenLabs dialogue clips (not on the site yet) |
+| `pnpm voicevox:audio`     | Make VOICEVOX clips for lesson Japanese              |
+| `pnpm voicevox:upload`    | Upload new or changed clips to R2                    |
+| `pnpm voicevox:serve`     | Serve the clips locally on port 5055                 |
 
 ## Project Structure
 

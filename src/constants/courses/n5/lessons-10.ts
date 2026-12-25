@@ -265,7 +265,7 @@ export const n5Lesson10: Lesson = {
       title: { vi: 'Tìm hiệu hoa' },
       speakers: [
         { id: 'tom', name: 'トム', gender: 'male' },
-        { id: 'passerby', name: '通行人', gender: 'male' }
+        { id: 'passerby', name: '男の人', gender: 'male' }
       ],
       lines: [
         {
@@ -729,7 +729,7 @@ export const n5Lesson10: Lesson = {
             meaning: { vi: 'Siêu thị Asia à? Ở trong tòa nhà kia.' },
 
             dialogueGroup: 'qa-10-6-1',
-            speaker: { name: '通行人', gender: 'male' }
+            speaker: { name: '男の人', gender: 'male' }
           }
         ]
       }
