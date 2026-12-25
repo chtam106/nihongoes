@@ -116,7 +116,7 @@ export const n4Lesson41: Lesson = {
     {
       word: 'ドライバー',
       partOfSpeech: 'noun',
-      meaning: { vi: 'driver - tuốc-nơ-vít' }
+      meaning: { vi: 'driver - tua vít' }
     },
     {
       word: 'ハンカチ',
@@ -243,7 +243,7 @@ export const n4Lesson41: Lesson = {
       speakers: [
         { id: 'host', name: '司会', gender: 'female' },
         { id: 'guests', name: '皆', gender: 'male' },
-        { id: 'watt', name: 'ワット', gender: 'male' },
+        { id: 'suzuki', name: '鈴木', gender: 'male' },
         { id: 'izumi', name: 'イズミ', gender: 'female' }
       ],
       lines: [
@@ -263,21 +263,21 @@ export const n4Lesson41: Lesson = {
           meaning: { vi: 'Tiếp theo xin mời các vị khách phát biểu đôi lời chúc mừng.' }
         },
         {
-          speakerId: 'watt',
+          speakerId: 'suzuki',
           ja: '{去|きょ}{年|ねん}の {夏|なつ}、ワット{先|せん}{生|せい}に {英|えい}{語|ご}を {教|おし}えて いただきました。{授|じゅ}{業|ぎょう}は とても {楽|たの}しく、{実|じつ}は イズミさんも {同|おな}じ クラス だったんです。',
           meaning: {
             vi: 'Hè năm ngoái tôi được thầy Watt dạy tiếng Anh. Giờ học rất vui. Mà chị Izumi cũng cùng lớp.'
           }
         },
         {
-          speakerId: 'watt',
+          speakerId: 'suzuki',
           ja: '{先|せん}{生|せい}は {整|せい}{理|り}の {本|ほん}も くださいました。{研|けん}{究|きゅう}{室|しつ}は いつも きれいですから、きっと お{宅|たく}も {素|す}{敵|てき} だと {思|おも}います。',
           meaning: {
             vi: 'Thầy còn tặng tôi cuốn sách về sắp xếp. Phòng nghiên cứu lúc nào cũng sạch sẽ, chắc nhà hai người cũng tuyệt lắm.'
           }
         },
         {
-          speakerId: 'watt',
+          speakerId: 'suzuki',
           ja: 'どうぞ お{幸|しあわ}せに。',
           meaning: { vi: 'Xin chúc hai người hạnh phúc.' }
         }
@@ -348,7 +348,7 @@ export const n4Lesson41: Lesson = {
             meaning: { vi: 'Mẹ ơi, con cho khỉ ăn kẹo được không?' },
 
             dialogueGroup: 'qa-41-1-1',
-            speaker: { name: 'ケン', gender: 'male' }
+            speaker: { name: '子ども', gender: 'male' }
           },
           {
             ja: '……だめよ。「サルに {食|た}べ{物|もの}を やらないで ください」と {書|か}いて あるでしょう。',
@@ -485,7 +485,7 @@ export const n4Lesson41: Lesson = {
           answer: 'に',
           after: ' チョコレートを {買|か}いました。',
           distractors: ['で', 'を', 'が'],
-          meaning: { vi: 'Tôi đã mua sô-cô-la làm quà chuyến đi Hokkaido.' }
+          meaning: { vi: 'Tôi đã mua sô cô la làm quà chuyến đi Hokkaido.' }
         },
         {
           before: '{父|ちち}の {誕|たん}{生|じょう}{日|び}の プレゼント',

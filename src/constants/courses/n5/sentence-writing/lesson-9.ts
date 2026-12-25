@@ -72,8 +72,8 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
           ja: '{今|こん}{晩|ばん}、{時|じ}{間|かん}がありますか？'
         },
         {
-          prompt: { vi: 'Chồng chị Suzuki thích bóng chày.' },
-          ja: '{鈴|すず}{木|き}さんのご{主|しゅ}{人|じん}は{野|や}{球|きゅう}が{好|す}きです。'
+          prompt: { vi: 'Chồng chị Kimura thích bóng chày.' },
+          ja: '{木|き}{村|むら}さんのご{主|しゅ}{人|じん}は{野|や}{球|きゅう}が{好|す}きです。'
         },
         {
           prompt: { vi: 'Vợ anh Yamada nấu ăn giỏi.' },

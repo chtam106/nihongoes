@@ -33,7 +33,10 @@ File bài: `bai-hoc/vi/lesson-NN.txt`, đọc theo thứ tự.
 1. Đọc vở, rồi từng bài.
 2. Ghi vào cuối `vo-ghi.md` cho mỗi bài: mọi từ vựng và mẫu câu kèm nghĩa, từng điểm ngữ pháp (cách ghép, cách hỏi, cách trả lời, câu mẫu). Gọn nhưng đủ để chỉ mở vở vẫn làm được bài thi. Chép chữ lạ thật chính xác. Bài học lại thì sửa phần của bài đó, không ghi thêm bản thứ hai.
 3. Ghi vào cuối `tu-loai.md` mỗi từ (trừ tên riêng): `bài | từ | từ loại | dùng thế nào | CHẮC hoặc ĐOÁN`, chỉ dựa vào chữ trên trang.
-4. Bỏ qua phần Tham khảo ở cuối bài, ở MỌI bài: không ghi vở, không xét từ loại, không báo lỗi. Phần Tham khảo đã có sẵn trong vở thì để nguyên.
+4. Với mỗi mẫu ngữ pháp mới: tìm trong vở mẫu cũ giống nó nhất (về hình hoặc về nghĩa), rồi ghi vào `vo-ghi.md` một dòng `Khác mẫu ... (bài N): ...`, chỉ dựa vào trang và vở. Không nói được khác ở đâu thì đó là chỗ khó hiểu, ghi vào `kho-hieu.md`. Không có mẫu nào giống thì thôi.
+5. Với mỗi hội thoại: sau khi đọc một lần, kể lại trong 1-3 câu ai nói với ai, ở đâu, chuyện gì xảy ra, và vì sao mỗi người nói như vậy. Chỗ nào phải đoán thì ghi `ĐOÁN`.
+6. Có file `bai-tap-NN.txt` trong lời giao việc thì làm SAU khi đã ghi vở xong bài đó: chỉ mở vở và file bài tập, không mở lại bài. Bài điền từ ghi chữ cái đã chọn, bài viết câu ghi cả câu, mỗi câu kèm CHẮC hoặc ĐOÁN. Thấy hơn một đáp án đúng, hoặc đề có thể viết thành nhiều câu khác nhau, thì nói rõ.
+7. Bỏ qua phần Tham khảo ở cuối bài, ở MỌI bài: không ghi vở, không xét từ loại, không báo lỗi. Phần Tham khảo đã có sẵn trong vở thì để nguyên.
 
 Gặp chỗ khó hiểu: đọc lại đoạn đó một lần, vẫn chưa hiểu thì DỪNG, không suy luận lâu. Ghi vào `kho-hieu.md` dưới `## Bài N`, rồi học tiếp:
 
@@ -49,7 +52,10 @@ Báo cáo, kèm số dòng `[bài.dòng]`, mỗi ý một dòng:
 - D. Giải thích ngữ pháp khó hiểu, thiếu, hoặc mâu thuẫn với ví dụ.
 - E. Câu vô lý hoặc thiếu ngữ cảnh. Câu hỏi có hơn một đáp án đúng hoặc không có đáp án đúng.
 - F. Từ mới có nghĩa trùng hoặc khó phân biệt với từ đã học (so với mọi từ trong `vo-ghi.md`, cả các từ trong cùng bài). Ghi cả hai từ kèm số bài, và điều bạn chưa rõ: khi nào dùng từ nào. Ghi thêm vào `kho-hieu.md`.
-- G. CHỖ KHÓ HIỂU (quan trọng nhất): vướng ở điều gì, và câu hỏi bạn muốn được trả lời.
+- G. Mẫu mới không phân biệt được với mẫu cũ: cả hai mẫu kèm số bài, và điều còn lẫn.
+- H. Kể lại từng hội thoại, và chỗ phải ĐOÁN.
+- I. Bài làm của từng file bài tập, theo số câu trong đề.
+- K. CHỖ KHÓ HIỂU (quan trọng nhất): vướng ở điều gì, và câu hỏi bạn muốn được trả lời.
 
 ## Việc 2: Thi chỉ với vở
 

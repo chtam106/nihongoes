@@ -231,7 +231,7 @@ export const n5Lesson19: Lesson = {
           speakerId: 'kimura',
           ja: 'はい。ですから、{毎|まい}{日|にち}{練|れん}{習|しゅう}しています。{土|ど}{曜|よう}{日|び}に{家|うち}でお{茶|ちゃ}をします。いっしょにいかがですか？',
           meaning: {
-            vi: 'Có. Vì vậy ngày nào tôi cũng tập. Thứ Bảy tôi làm trà đạo ở nhà. Chị đến cùng nhé?'
+            vi: 'Có. Vì vậy ngày nào tôi cũng tập. Thứ bảy tôi làm trà đạo ở nhà. Chị đến cùng nhé?'
           }
         },
         {

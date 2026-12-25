@@ -674,8 +674,8 @@ export const n5Lesson1: Lesson = {
       pattern: 'N1 は N2 です',
       flashcardSentences: [
         {
-          ja: '{田|た}{中|なか}さんは{先|せん}{生|せい}です。',
-          meaning: { vi: 'Anh Tanaka là giáo viên.' }
+          ja: '{山|やま}{田|だ}さんは{先|せん}{生|せい}です。',
+          meaning: { vi: 'Anh Yamada là giáo viên.' }
         }
       ],
       clozes: [
@@ -696,9 +696,9 @@ export const n5Lesson1: Lesson = {
         {
           before: 'ミラーさん',
           answer: 'は',
-          after: '{銀|ぎん}{行|こう}{員|いん}です。',
+          after: '{会|かい}{社|しゃ}{員|いん}です。',
           distractors: ['も', 'の', 'と'],
-          meaning: { vi: 'Anh Miller là nhân viên ngân hàng.' }
+          meaning: { vi: 'Anh Miller là nhân viên công ty.' }
         }
       ],
       title: { vi: 'N1 là N2 (câu khẳng định với です)' },
@@ -883,8 +883,8 @@ export const n5Lesson1: Lesson = {
       pattern: 'N1 の N2',
       flashcardSentences: [
         {
-          ja: 'ミラーさんはさくら{銀|ぎん}{行|こう}の{社|しゃ}{員|いん}です。',
-          meaning: { vi: 'Anh Miller là nhân viên của ngân hàng Sakura.' }
+          ja: 'アレックスさんはさくら{商|しょう}{事|じ}の{社|しゃ}{員|いん}です。',
+          meaning: { vi: 'Anh Alex là nhân viên của công ty Sakura.' }
         }
       ],
       clozes: [
@@ -1076,7 +1076,7 @@ export const n5Lesson1: Lesson = {
             ja: 'はたちです。',
             meaning: { vi: 'Tôi 20 tuổi. (cách đọc đặc biệt)' },
             dialogueGroup: 'qa-1-7-2',
-            speaker: { name: 'ミラー', gender: 'male' }
+            speaker: { name: 'トム', gender: 'male' }
           }
         ]
       }

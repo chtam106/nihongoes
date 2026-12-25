@@ -750,7 +750,7 @@ export const n4MockTest1: MockTest = {
               choices: ['料理', '{水|すい}{泳|えい}', '花', 'ギター'],
               answer: 3,
               explanation: {
-                vi: 'Lớp nấu ăn vào thứ Bảy, bơi vào tối thứ Năm, lớp hoa bắt đầu lúc 18 giờ, trong khi 18 giờ 30 Tan mới hết giờ làm. Lớp guitar vào thứ Sáu lúc 19 giờ.'
+                vi: 'Lớp nấu ăn vào thứ bảy, bơi vào tối thứ năm, lớp hoa bắt đầu lúc 18 giờ, trong khi 18 giờ 30 Tan mới hết giờ làm. Lớp guitar vào thứ sáu lúc 19 giờ.'
               }
             },
             {
@@ -1096,7 +1096,7 @@ export const n4MockTest1: MockTest = {
               ],
               answer: 3,
               explanation: {
-                vi: 'Bài kiểm tra kanji vào thứ Tư, bài văn và CD thì làm trên lớp. Trước thứ Hai phải đọc sẵn trang 30.'
+                vi: 'Bài kiểm tra kanji vào thứ tư, bài văn và CD thì làm trên lớp. Trước thứ hai phải đọc sẵn trang 30.'
               }
             },
             {
@@ -1249,7 +1249,7 @@ export const n4MockTest1: MockTest = {
               choices: ['あした', 'もくようび', 'きんようび', 'どようび'],
               answer: 3,
               explanation: {
-                vi: 'Ngày mai cô giáo đi công tác, thứ Năm và thứ Sáu thì người nam đi làm thêm. Cuối cùng hẹn thứ Bảy lúc 11 giờ.'
+                vi: 'Ngày mai cô giáo đi công tác, thứ năm và thứ sáu thì người nam đi làm thêm. Cuối cùng hẹn thứ bảy lúc 11 giờ.'
               }
             },
             {

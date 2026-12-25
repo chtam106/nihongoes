@@ -237,7 +237,7 @@ export const n5Lesson17: Lesson = {
         {
           speakerId: 'nurse',
           ja: 'じゃ、{金|きん}{曜|よう}{日|び}までに{持|も}って{来|き}てください。',
-          meaning: { vi: 'Vậy chị mang đến chậm nhất là thứ Sáu nhé.' }
+          meaning: { vi: 'Vậy chị mang đến chậm nhất là thứ sáu nhé.' }
         },
         {
           speakerId: 'doctor',
@@ -292,7 +292,7 @@ export const n5Lesson17: Lesson = {
         {
           speakerId: 'boss',
           ja: 'いいえ、{今日|きょう}、{出|だ}さなくてもいいです。{金|きん}{曜|よう}{日|び}までに{出|だ}してください。',
-          meaning: { vi: 'Không, hôm nay chưa cần nộp. Anh nộp chậm nhất là thứ Sáu nhé.' }
+          meaning: { vi: 'Không, hôm nay chưa cần nộp. Anh nộp chậm nhất là thứ sáu nhé.' }
         },
         {
           speakerId: 'miller',
@@ -460,7 +460,7 @@ export const n5Lesson17: Lesson = {
           answer: '{出|だ}さなければ',
           after: 'なりません。',
           distractors: ['{出|だ}しなければ', '{出|だ}さないで', '{出|だ}さなくても'],
-          meaning: { vi: 'Báo cáo phải nộp chậm nhất là thứ Sáu.' }
+          meaning: { vi: 'Báo cáo phải nộp chậm nhất là thứ sáu.' }
         },
         {
           before: '{病|びょう}{気|き}ですから、{薬|くすり}を{飲|の}ま',
@@ -485,7 +485,7 @@ export const n5Lesson17: Lesson = {
       examples: [
         {
           ja: 'レポートは{金|きん}{曜|よう}{日|び}までに{出|だ}さなければなりません。',
-          meaning: { vi: 'Báo cáo phải nộp chậm nhất là thứ Sáu.' }
+          meaning: { vi: 'Báo cáo phải nộp chậm nhất là thứ sáu.' }
         },
         {
           ja: '{病|びょう}{気|き}ですから、{薬|くすり}を{飲|の}まなければなりません。',
@@ -665,7 +665,7 @@ export const n5Lesson17: Lesson = {
           answer: 'までに',
           after: '{出|だ}してください。',
           distractors: ['まで', 'に', 'から'],
-          meaning: { vi: 'Anh/Chị nộp báo cáo chậm nhất là thứ Hai tuần sau nhé. (hạn chót)' }
+          meaning: { vi: 'Anh/Chị nộp báo cáo chậm nhất là thứ hai tuần sau nhé. (hạn chót)' }
         },
         {
           before: '{5|ご}{時|じ}',
@@ -679,18 +679,18 @@ export const n5Lesson17: Lesson = {
           answer: 'までに',
           after: '{返|かえ}してください。',
           distractors: ['まで', 'から', 'で'],
-          meaning: { vi: 'Hãy trả sách chậm nhất là thứ Sáu. (hạn chót)' }
+          meaning: { vi: 'Hãy trả sách chậm nhất là thứ sáu. (hạn chót)' }
         }
       ],
       title: { vi: 'Chậm nhất là ~ (N までに V)' },
       explanation: {
-        vi: 'N までに V: việc phải xong chậm nhất vào lúc N, đúng lúc N vẫn được. {金|きん}{曜|よう}{日|び}までに {出|だ}します là nộp chậm nhất vào thứ Sáu. Còn まで một mình là việc kéo dài suốt đến lúc đó. {金|きん}{曜|よう}{日|び}まで {休|やす}みます là nghỉ đến hết thứ Sáu.'
+        vi: 'N までに V: việc phải xong chậm nhất vào lúc N, đúng lúc N vẫn được. {金|きん}{曜|よう}{日|び}までに {出|だ}します là nộp chậm nhất vào thứ sáu. Còn まで một mình là việc kéo dài suốt đến lúc đó. {金|きん}{曜|よう}{日|び}まで {休|やす}みます là nghỉ đến hết thứ sáu.'
       },
 
       examples: [
         {
           ja: 'レポートは{来|らい}{週|しゅう}の{月|げつ}{曜|よう}{日|び}までに{出|だ}してください。',
-          meaning: { vi: 'Anh/Chị nộp báo cáo chậm nhất là thứ Hai tuần sau nhé.' }
+          meaning: { vi: 'Anh/Chị nộp báo cáo chậm nhất là thứ hai tuần sau nhé.' }
         },
         {
           ja: 'あしたは{6|ろく}{時|じ}までに{起|お}きなければなりません。',
@@ -708,7 +708,7 @@ export const n5Lesson17: Lesson = {
           },
           {
             ja: '{来|らい}{週|しゅう}の{水|すい}{曜|よう}{日|び}までに{返|かえ}してください。',
-            meaning: { vi: 'Anh/Chị trả chậm nhất là thứ Tư tuần sau nhé.' },
+            meaning: { vi: 'Anh/Chị trả chậm nhất là thứ tư tuần sau nhé.' },
 
             dialogueGroup: 'qa-17-6-1',
             speaker: { name: '係員', gender: 'female' }

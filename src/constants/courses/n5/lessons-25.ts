@@ -179,17 +179,17 @@ export const n5Lesson25: Lesson = {
       id: 'conv-lesson25-farewell',
       title: { vi: 'Chia tay' },
       speakers: [
-        { id: 'sato', name: '佐藤', gender: 'female' },
+        { id: 'kimura', name: '木村', gender: 'female' },
         { id: 'miller', name: 'ミラー', gender: 'male' }
       ],
       lines: [
         {
           speakerId: 'miller',
-          ja: '{佐|さ}{藤|とう}さん、いろいろお{世|せ}{話|わ}になりました。',
-          meaning: { vi: 'Chị Sato, cảm ơn chị đã giúp đỡ tôi rất nhiều.' }
+          ja: '{木|き}{村|むら}さん、いろいろお{世|せ}{話|わ}になりました。',
+          meaning: { vi: 'Chị Kimura, cảm ơn chị đã giúp đỡ tôi rất nhiều.' }
         },
         {
-          speakerId: 'sato',
+          speakerId: 'kimura',
           ja: 'こちらこそ。{大|おお}{阪|さか}に{着|つ}いたら、{電|でん}{話|わ}してください。',
           meaning: { vi: 'Chính tôi mới phải cảm ơn anh. Đến Osaka thì gọi điện cho tôi nhé.' }
         },
@@ -199,7 +199,7 @@ export const n5Lesson25: Lesson = {
           meaning: { vi: 'Vâng. Nếu rảnh thì chị đến Osaka chơi nhé.' }
         },
         {
-          speakerId: 'sato',
+          speakerId: 'kimura',
           ja: 'ええ、もちろん。いくら{忙|いそが}しくても、{遊|あそ}びに{行|い}きます。どうぞお{元|げん}{気|き}で。',
           meaning: {
             vi: 'Vâng, tất nhiên rồi. Dù bận đến đâu tôi cũng sẽ đến chơi. Chúc anh mạnh khỏe.'
@@ -295,7 +295,7 @@ export const n5Lesson25: Lesson = {
         { ja: '{安|やす}くても、{買|か}いません。', meaning: { vi: 'Dù rẻ tôi cũng không mua.' } },
         {
           ja: '{日|にち}{曜|よう}{日|び}でも、{働|はたら}きます。',
-          meaning: { vi: 'Dù là Chủ nhật tôi cũng làm việc.' }
+          meaning: { vi: 'Dù là chủ nhật tôi cũng làm việc.' }
         },
         {
           ja: '{説|せつ}{明|めい}しなくても、わかります。',
@@ -353,7 +353,7 @@ export const n5Lesson25: Lesson = {
         },
         {
           ja: '{日|にち}{曜|よう}{日|び}でも、{働|はたら}きます。',
-          meaning: { vi: 'Dù là Chủ nhật tôi cũng làm việc.' }
+          meaning: { vi: 'Dù là chủ nhật tôi cũng làm việc.' }
         }
       ],
       answers: {

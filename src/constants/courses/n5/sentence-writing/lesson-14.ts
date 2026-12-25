@@ -71,7 +71,7 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
           ja: 'マリアさんは{友|とも}{達|だち}と{話|はな}しています。'
         },
         {
-          prompt: { vi: 'Tôi đang phô-tô báo cáo.' },
+          prompt: { vi: 'Tôi đang photocopy báo cáo.' },
           ja: 'レポートをコピーしています。'
         },
         {
@@ -96,7 +96,7 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
           ja: '{手|て}{伝|つだ}いましょうか？'
         },
         {
-          prompt: { vi: 'Tôi phô-tô bản đồ này nhé?' },
+          prompt: { vi: 'Tôi photocopy bản đồ này nhé?' },
           ja: 'この{地|ち}{図|ず}をコピーしましょうか？'
         },
         {

@@ -76,7 +76,7 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
           ja: '{給|きゅう}{料|りょう}も {高|たか}いし、ボーナスも あるし、この {会|かい}{社|しゃ}で {働|はたら}きたいです。'
         },
         {
-          prompt: { vi: 'Nhà thi đấu miễn phí, ngày lại là thứ Bảy, mình cùng đi nhé?' },
+          prompt: { vi: 'Nhà thi đấu miễn phí, ngày lại là thứ bảy, mình cùng đi nhé?' },
           ja: '{体|たい}{育|いく}{館|かん}は {無|む}{料|りょう}だし、{日|ひ}にちも {土|ど}{曜|よう}{日|び}だし、いっしょに {行|い}きませんか。'
         }
       ]

@@ -68,7 +68,7 @@ export const n5MockTest2: MockTest = {
               choices: ['かようび', 'もくようび', 'すいようび', 'きんようび'],
               answer: 1,
               explanation: {
-                vi: '木よう日 đọc là もくようび (thứ Năm). かようび là 火, すいようび là 水, きんようび là 金.'
+                vi: '木よう日 đọc là もくようび (thứ năm). かようび là 火, すいようび là 水, きんようび là 金.'
               }
             },
             {
@@ -311,7 +311,7 @@ export const n5MockTest2: MockTest = {
               choices: ['どの', 'いつ', 'どれ', 'どう'],
               answer: 3,
               explanation: {
-                vi: 'どうですか hỏi cái gì đó như thế nào, và câu trả lời là "rất nóng". いつ hỏi khi nào, どれ hỏi cái nào, còn どの phải có danh từ theo ngay sau.'
+                vi: 'どうですか hỏi thứ gì đó như thế nào, và câu trả lời là "rất nóng". いつ hỏi khi nào, どれ hỏi cái nào, còn どの phải có danh từ theo ngay sau.'
               }
             },
             {
@@ -592,7 +592,7 @@ export const n5MockTest2: MockTest = {
               ],
               answer: 2,
               explanation: {
-                vi: 'Chiều cuối tuần chỉ có lớp trà (500 yên) và sushi (1.500 yên, quá số tiền). Tempura vào buổi sáng, còn lớp hát vào thứ Tư.'
+                vi: 'Chiều cuối tuần chỉ có lớp trà (500 yên) và sushi (1.500 yên, quá số tiền). Tempura vào buổi sáng, còn lớp hát vào thứ tư.'
               }
             }
           ]

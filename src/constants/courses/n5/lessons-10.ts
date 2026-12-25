@@ -215,7 +215,7 @@ export const n5Lesson10: Lesson = {
       word: '{隣|となり}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'adverb' },
-      meaning: { vi: 'bên cạnh' }
+      meaning: { vi: 'kế bên, sát bên (thường cùng loại: hai nhà, hai người)' }
     },
     {
       word: '{近|ちか}く',

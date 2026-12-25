@@ -344,22 +344,22 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
           [
             'f',
             '{土|ど}{曜|よう}{日|び}と {日|にち}{曜|よう}{日|び}は {休|やす}みですか。',
-            'Thứ Bảy và Chủ Nhật anh được nghỉ à?'
+            'Thứ bảy và chủ nhật anh được nghỉ à?'
           ],
           [
             'm2',
             'いいえ、わたしは レストランで はたらいて いますから、{土|ど}{曜|よう}{日|び}と {日|にち}{曜|よう}{日|び}は いちばん いそがしいです。',
-            'Không, tôi làm ở nhà hàng nên thứ Bảy và Chủ Nhật là bận nhất.'
+            'Không, tôi làm ở nhà hàng nên thứ bảy và chủ nhật là bận nhất.'
           ],
           [
             'f',
             'じゃあ、{休|やす}みは いつですか。{月|げつ}{曜|よう}{日|び}ですか。',
-            'Vậy anh nghỉ khi nào? Thứ Hai à?'
+            'Vậy anh nghỉ khi nào? Thứ hai à?'
           ],
           [
             'm2',
             '{月|げつ}{曜|よう}{日|び}は はたらきます。{火|か}{曜|よう}{日|び}と {水|すい}{曜|よう}{日|び}が {休|やす}みです。',
-            'Thứ Hai tôi đi làm. Tôi nghỉ thứ Ba và thứ Tư.'
+            'Thứ hai tôi đi làm. Tôi nghỉ thứ ba và thứ tư.'
           ]
         ],
         choices: [

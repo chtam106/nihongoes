@@ -33,8 +33,9 @@ function foldVariants(text: string) {
       // わかります, but not 10分かかります or 分かれます.
       .replace(/分か(?=[らりるっ])(?!ら(?!な))/g, 'わか')
       .replace(/履(?=[いきかくけ])/g, 'は')
-      // つけます, which a keyboard writes 付け (but not in 片付け), or 点け for a light or a machine.
-      .replace(/(?<![片受])付け/g, 'つけ')
+      .replace(/片付/g, '片づ')
+      // つけます, which a keyboard writes 付け (but not in 受付), or 点け for a light or a machine.
+      .replace(/(?<!受)付け/g, 'つけ')
       .replace(/(?<=(?:電気|でんき|えあこん|冷房|れいぼう)を)点け/g, 'つけ')
       .replace(/では(?=ありま|な(?:い|く|かっ))/g, 'じゃ')
   );
@@ -112,7 +113,9 @@ const PARTICLE_MARKS: Record<string, string> = {
   '\uE006': 'は?',
   '\uE007': '(?:とき|時)',
   '\uE008': '[がは]',
-  '\uE009': 'お?'
+  '\uE009': 'お?',
+  '\uE00A': 'よ?',
+  '\uE00B': '(?:はい|ええ)'
 };
 /** 行く, 来る, 帰る, 曲がる, but not 旅行, 銀行 or 来週. */
 const MOVING = '(?:(?<![旅銀飛])行|来(?![週月年])|帰|曲が[っりるれろ])';
@@ -161,16 +164,46 @@ function markParticles(jp: string) {
   );
 }
 
+/** The end of a polite statement, with or without よ. */
+const STATEMENT_END = /(です|ます|ました|ません|でした)(よ?)(?=\s*(?:。|$))/g;
+/** Greetings and set phrases, said as they are: ありがとうございましたよ is wrong. */
+const SET_ENDING =
+  /(?:ございま(?:す|した)|お願いします|失礼\s*(?:し|いたし)ます|さまでした|お世話になり(?:ます|ました)|かしこまりました|すみません|申し訳\s*ありません|お待たせしました|行ってきます|(?:^|[。？、…]|遠慮なく)\s*いただきます)$/;
+/** The prompt asks for よ: "đấy", "kìa", "nhé" at the end of a sentence. */
+const YO_PROMPT = /(?<!\p{L})(?:đấy|kìa|nhé)\s*(?:[.!]|$)/iu;
+
+/**
+ * よ at the end of a statement may be added, or left out when the prompt has no word for it, and a
+ * "Vâng" that opens a reply is はい or ええ.
+ */
+function markReply(marked: string, prompt: string) {
+  const text = marked.replace(STATEMENT_END, (match, verb: string, yo: string, at: number) => {
+    const fixed = yo ? YO_PROMPT.test(prompt) : SET_ENDING.test(marked.slice(0, at) + verb);
+
+    return fixed ? match : `${verb}\uE00A`;
+  });
+
+  return /(?<!\p{L})vâng(?!\p{L})/iu.test(prompt)
+    ? text.replace(/(^|[。？…]\s*)(?:はい|ええ)(?=、)/g, '$1\uE00B')
+    : text;
+}
+
 /** どうやって may also open the clause: 駅へどうやって行きますか or どうやって駅へ行きますか. */
 function withHowFirst(marked: string) {
   return marked.replace(/([^は、。？…\uE006]*[を\uE004])\s*どうやって/g, 'どうやって$1');
 }
 
-/** ぜひ and なかなか may stand before or right after the object or place next to them: 京都へぜひ行きたいです. */
-function withAdverbMoved(marked: string) {
-  const phrase = '[^はが、。？\\s]+?[をに\uE000]';
+/** Adverbs that may stand before or right after the phrase next to them: 京都へぜひ行きたいです. */
+const MOVING_ADVERB = '(ぜひ|なかなか|直接)';
+/** That phrase: 京都へ, 事務所へ, 荷物が. */
+const ADVERB_PHRASE = '([^はが、。？…\\s]+?[をにが\uE000])';
 
-  return marked.replace(new RegExp(`(ぜひ|なかなか)\\s*(${phrase})`), '$2$1');
+function withAdverbLater(marked: string) {
+  return marked.replace(new RegExp(`${MOVING_ADVERB}\\s*${ADVERB_PHRASE}`), '$2$1');
+}
+
+function withAdverbEarlier(marked: string) {
+  return marked.replace(new RegExp(`${ADVERB_PHRASE}\\s*${MOVING_ADVERB}`), '$2$1');
 }
 
 /** 趣味は…… may leave out the 私の that opens it. */
@@ -183,12 +216,13 @@ function withoutMyHobby(marked: string) {
  * its kana reading, so 私は学生です, わたしはがくせいです and 私はがくせいです
  * all match. A number written with its unit in kana (9じ) or in kanji (九時) matches too.
  */
-function answerPattern(jp: string, ruby: RubySegment[] = []) {
-  const marked = markParticles(jp);
+function answerPattern(jp: string, ruby: RubySegment[] = [], prompt = '') {
+  const marked = markReply(markParticles(jp), prompt);
   const orders = new Set([
     marked,
     withHowFirst(marked),
-    withAdverbMoved(marked),
+    withAdverbLater(marked),
+    withAdverbEarlier(marked),
     withoutMyHobby(marked)
   ]);
 
@@ -199,13 +233,19 @@ function answerPattern(jp: string, ruby: RubySegment[] = []) {
 function orderPattern(marked: string, ruby: RubySegment[]) {
   const parts: string[] = [];
   let rest = marked;
+  // The next segment is the leftmost one, since an adverb with kanji (直接) may have moved.
+  const left = [...ruby.entries()];
 
-  for (const [index, segment] of ruby.entries()) {
-    const at = rest.indexOf(segment.base);
+  while (left.length > 0) {
+    const places = left.map(([, { base }]) => rest.indexOf(base));
+    const found = places.filter((place) => place >= 0);
 
-    if (at < 0) {
-      continue;
+    if (found.length === 0) {
+      break;
     }
+
+    const at = Math.min(...found);
+    const [[index, segment]] = left.splice(places.indexOf(at), 1);
 
     parts.push(textPattern(rest.slice(0, at)));
     const after = rest.slice(at + segment.base.length);
@@ -223,7 +263,7 @@ function orderPattern(marked: string, ruby: RubySegment[]) {
 
   parts.push(textPattern(rest));
 
-  const pattern = parts.join('').replace(/[\uE000-\uE009]/g, (mark) => PARTICLE_MARKS[mark]);
+  const pattern = parts.join('').replace(/[\uE000-\uE00B]/g, (mark) => PARTICLE_MARKS[mark]);
 
   // "The most" within a group: 1年の中で and 1年で are both right.
   return /いちばん|一番/.test(marked)
@@ -382,7 +422,7 @@ export function isSentenceCorrect(input: string, jp: string, ruby?: RubySegment[
  * without it.
  */
 function matchesAnswer(input: string, jp: string, ruby: RubySegment[] | undefined, prompt: string) {
-  const pattern = answerPattern(jp, ruby);
+  const pattern = answerPattern(jp, ruby, prompt);
   const written = normalizeSentence(input);
 
   if (written.length === 0) {

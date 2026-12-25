@@ -641,7 +641,7 @@ export const n4Lesson33: Lesson = {
             },
 
             dialogueGroup: 'qa-33-6-1',
-            speaker: { name: '鈴木', gender: 'male' }
+            speaker: { name: '高橋', gender: 'male' }
           },
           {
             ja: 'はい、わかりました。{伝|つた}えて おきます。',

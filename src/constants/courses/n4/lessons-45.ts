@@ -90,7 +90,7 @@ export const n4Lesson45: Lesson = {
     {
       word: 'コース',
       partOfSpeech: 'noun',
-      meaning: { vi: 'course - đường chạy ma-ra-tông' }
+      meaning: { vi: 'course - đường chạy marathon' }
     },
     {
       word: 'スタート',
@@ -178,7 +178,7 @@ export const n4Lesson45: Lesson = {
           speakerId: 'staff',
           ja: '{皆|みな}さん、{今日|きょう}の マラソンは {健|けん}{康|こう}の ための {大|たい}{会|かい}です。{無|む}{理|り}に {走|はし}らないで ください。{体|たい}{調|ちょう}が {悪|わる}い {場|ば}{合|あい}は {係|かかり}{員|いん}に {知|し}らせて ください。',
           meaning: {
-            vi: 'Mọi người, ma-ra-tông hôm nay vì sức khỏe. Đừng cố quá sức. Nếu thấy người khó chịu thì hãy nói với người phụ trách nhé.'
+            vi: 'Mọi người, marathon hôm nay vì sức khỏe. Đừng cố quá sức. Nếu thấy người khó chịu thì hãy nói với người phụ trách nhé.'
           }
         },
         {
@@ -206,7 +206,7 @@ export const n4Lesson45: Lesson = {
         {
           speakerId: 'suzuki',
           ja: 'ミラーさん、マラソンは どう でしたか。',
-          meaning: { vi: 'Anh Miller, ma-ra-tông thế nào?' }
+          meaning: { vi: 'Anh Miller, marathon thế nào?' }
         },
         {
           speakerId: 'miller',

@@ -122,7 +122,7 @@ export const n5Lesson22: Lesson = {
     {
       word: 'ロボット',
       partOfSpeech: 'noun',
-      meaning: { vi: 'robot - rô bốt, người máy' }
+      meaning: { vi: 'robot' }
     },
     {
       word: '{探|さが}します',

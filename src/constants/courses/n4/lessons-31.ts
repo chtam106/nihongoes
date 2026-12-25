@@ -191,7 +191,7 @@ export const n4Lesson31: Lesson = {
       title: { vi: 'Tôi định học nấu ăn' },
       speakers: [
         { id: 'ogawa', name: '小川', gender: 'male' },
-        { id: 'miller', name: 'ミラー', gender: 'male' }
+        { id: 'yamada', name: '山田', gender: 'male' }
       ],
       lines: [
         {
@@ -200,7 +200,7 @@ export const n4Lesson31: Lesson = {
           meaning: { vi: 'Từ tháng sau tôi sẽ thành độc thân.' }
         },
         {
-          speakerId: 'miller',
+          speakerId: 'yamada',
           ja: 'どうしてですか。',
           meaning: { vi: 'Sao?' }
         },
@@ -210,7 +210,7 @@ export const n4Lesson31: Lesson = {
           meaning: { vi: 'Thực ra tôi chuyển về trụ sở chính ở Osaka.' }
         },
         {
-          speakerId: 'miller',
+          speakerId: 'yamada',
           ja: '{本|ほん}{社|しゃ}ですか。おめでとう ございます。でも、なぜ {独|どく}{身|しん}に？',
           meaning: { vi: 'Trụ sở chính à? Xin chúc mừng. Nhưng sao lại độc thân?' }
         },
@@ -220,7 +220,7 @@ export const n4Lesson31: Lesson = {
           meaning: { vi: 'Vì vợ và con tôi ở lại Tokyo.' }
         },
         {
-          speakerId: 'miller',
+          speakerId: 'yamada',
           ja: '{奥|おく}さんと お{子|こ}さんは {一|いっ}{緒|しょ}に {行|い}かないんですか。',
           meaning: { vi: 'Vợ con anh không đi cùng à?' }
         },
@@ -232,7 +232,7 @@ export const n4Lesson31: Lesson = {
           }
         },
         {
-          speakerId: 'miller',
+          speakerId: 'yamada',
           ja: '{家|か}{族|ぞく}が {離|はな}れ{離|はな}れですね。',
           meaning: { vi: 'Gia đình anh sống xa nhau nhỉ.' }
         },
@@ -242,7 +242,7 @@ export const n4Lesson31: Lesson = {
           meaning: { vi: 'Vâng. Nhưng một tháng tôi định về 2, 3 lần cuối tuần.' }
         },
         {
-          speakerId: 'miller',
+          speakerId: 'yamada',
           ja: '{大|たい}{変|へん}ですね。',
           meaning: { vi: 'Vất vả quá nhỉ.' }
         },
@@ -252,7 +252,7 @@ export const n4Lesson31: Lesson = {
           meaning: { vi: 'Nhưng đây là cơ hội tốt nên tôi định học nấu ăn.' }
         },
         {
-          speakerId: 'miller',
+          speakerId: 'yamada',
           ja: 'それは いいですね。',
           meaning: { vi: 'Thế thì hay nhỉ.' }
         }

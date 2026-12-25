@@ -107,7 +107,7 @@ export const n4Lesson30: Lesson = {
     {
       word: 'ポスター',
       partOfSpeech: 'noun',
-      meaning: { vi: 'poster, áp phích' }
+      meaning: { vi: 'poster - áp phích' }
     },
     {
       word: '{予|よ}{定|てい}{表|ひょう}',
@@ -460,7 +460,7 @@ export const n4Lesson30: Lesson = {
             ja: '{次|つぎ}の {会|かい}{議|ぎ}までに {何|なに}を して おいたら いいですか。',
             meaning: { vi: 'Trước cuộc họp tới, tôi nên làm sẵn việc gì?' },
             dialogueGroup: 'qa-30-2-1',
-            speaker: { name: 'リン', gender: 'female' }
+            speaker: { name: 'マリア', gender: 'female' }
           },
           {
             ja: 'この {資|し}{料|りょう}を {読|よ}んで おいて ください。',
@@ -515,7 +515,7 @@ export const n4Lesson30: Lesson = {
             ja: '{道|どう}{具|ぐ}を {片|かた}づけましょうか。',
             meaning: { vi: 'Tôi dọn dụng cụ nhé?' },
             dialogueGroup: 'qa-30-3-1',
-            speaker: { name: '鈴木', gender: 'male' }
+            speaker: { name: '高橋', gender: 'male' }
           },
           {
             ja: 'まだ {使|つか}っていますから、その ままに して おいて ください。',

@@ -113,7 +113,7 @@ export const n5Lesson18: Lesson = {
     {
       word: 'インターネット',
       partOfSpeech: 'noun',
-      meaning: { vi: 'In-tơ-nét, Internet' }
+      meaning: { vi: 'Internet' }
     },
     {
       word: '{特|とく}に',

@@ -1074,7 +1074,7 @@ export const n5VerbGroup3Nai: VerbNaiRow[] = [
     naiStem: 'コピーし',
     nai: 'ない',
     ta: 'コピーした',
-    meaning: { vi: 'copy, phô-tô' },
+    meaning: { vi: 'photocopy, sao chép' },
     lesson: 14
   },
   {

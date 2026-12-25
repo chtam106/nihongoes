@@ -299,12 +299,12 @@ export const n5Lesson9: Lesson = {
         {
           speakerId: 'tom',
           ja: '{土|ど}{曜|よう}{日|び}のチケットがあります。いっしょにいかがですか？',
-          meaning: { vi: 'Tôi có vé thứ Bảy. Chị đi cùng tôi nhé?' }
+          meaning: { vi: 'Tôi có vé thứ bảy. Chị đi cùng tôi nhé?' }
         },
         {
           speakerId: 'yuki',
           ja: 'ああ、{土|ど}{曜|よう}{日|び}はちょっと……。',
-          meaning: { vi: 'À, thứ Bảy thì hơi...' }
+          meaning: { vi: 'À, thứ bảy thì hơi...' }
         },
         {
           speakerId: 'tom',

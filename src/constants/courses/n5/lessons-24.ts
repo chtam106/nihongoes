@@ -193,8 +193,8 @@ export const n5Lesson24: Lesson = {
         },
         {
           speakerId: 'miller',
-          ja: '{私|わたし}も{手|て}{伝|つだ}いましょうか？ワゴン{車|しゃ}がありますよ。',
-          meaning: { vi: 'Tôi cũng giúp một tay nhé? Tôi có xe wagon đấy.' }
+          ja: '{私|わたし}も{手|て}{伝|つだ}いましょうか？ワゴン{車|しゃ}を{借|か}りることができますよ。',
+          meaning: { vi: 'Tôi cũng giúp một tay nhé? Tôi thuê được xe wagon đấy.' }
         },
         {
           speakerId: 'sato',
