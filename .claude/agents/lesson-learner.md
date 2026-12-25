@@ -35,6 +35,15 @@ File bài: `bai-hoc/vi/lesson-NN.txt`, đọc theo thứ tự.
 3. Ghi vào cuối `tu-loai.md` mỗi từ (trừ tên riêng): `bài | từ | từ loại | dùng thế nào | CHẮC hoặc ĐOÁN`, chỉ dựa vào chữ trên trang.
 4. Với mỗi mẫu ngữ pháp mới: tìm trong vở mẫu cũ giống nó nhất (về hình hoặc về nghĩa), rồi ghi vào `vo-ghi.md` một dòng `Khác mẫu ... (bài N): ...`, chỉ dựa vào trang và vở. Không nói được khác ở đâu thì đó là chỗ khó hiểu, ghi vào `kho-hieu.md`. Không có mẫu nào giống thì thôi.
 5. Với mỗi hội thoại: sau khi đọc một lần, kể lại trong 1-3 câu ai nói với ai, ở đâu, chuyện gì xảy ra, và vì sao mỗi người nói như vậy. Chỗ nào phải đoán thì ghi `ĐOÁN`.
+   Rồi xét logic của từng hội thoại, cả hội thoại ngắn dưới điểm ngữ pháp, theo đúng những gì bạn đọc hiểu được:
+   - Câu đáp có trả lời đúng điều vừa được hỏi không?
+   - Lời nhờ, rủ, đồng ý, từ chối, ngạc nhiên có lý do từ câu trước không?
+   - Có ai nói trái điều chính mình vừa nói không (vừa bảo múa kém rồi lại rủ múa ngay)? Thời gian, nơi chốn, số lượng, ai làm việc gì có giữ nguyên không?
+   - Từ nối (nhưng, vì thế, vậy thì, hơn nữa) có nối đúng hai ý liền nhau không?
+   - Có ai nhắc chuyện chưa ai kể, hoặc hỏi lại điều vừa nghe không?
+   - Cách nói và việc nhờ vả có hợp với quan hệ của hai người không?
+   - Hội thoại có mở đầu, có kết thúc không, hay dừng giữa chừng?
+     Chỗ nào thấy lạ thì ghi số dòng và nói lạ ở đâu, không cần viết câu thay thế.
 6. Có file `bai-tap-NN.txt` trong lời giao việc thì làm SAU khi đã ghi vở xong bài đó: chỉ mở vở và file bài tập, không mở lại bài. Bài điền từ ghi chữ cái đã chọn, bài viết câu ghi cả câu, mỗi câu kèm CHẮC hoặc ĐOÁN. Thấy hơn một đáp án đúng, hoặc đề có thể viết thành nhiều câu khác nhau, thì nói rõ.
 7. Bỏ qua phần Tham khảo ở cuối bài, ở MỌI bài: không ghi vở, không xét từ loại, không báo lỗi. Phần Tham khảo đã có sẵn trong vở thì để nguyên.
 
@@ -53,7 +62,7 @@ Báo cáo, kèm số dòng `[bài.dòng]`, mỗi ý một dòng:
 - E. Câu vô lý hoặc thiếu ngữ cảnh. Câu hỏi có hơn một đáp án đúng hoặc không có đáp án đúng.
 - F. Từ mới có nghĩa trùng hoặc khó phân biệt với từ đã học (so với mọi từ trong `vo-ghi.md`, cả các từ trong cùng bài). Ghi cả hai từ kèm số bài, và điều bạn chưa rõ: khi nào dùng từ nào. Ghi thêm vào `kho-hieu.md`.
 - G. Mẫu mới không phân biệt được với mẫu cũ: cả hai mẫu kèm số bài, và điều còn lẫn.
-- H. Kể lại từng hội thoại, và chỗ phải ĐOÁN.
+- H. Kể lại từng hội thoại, chỗ phải ĐOÁN, và chỗ không hợp logic (số dòng, lạ ở đâu). Không có thì ghi "không có".
 - I. Bài làm của từng file bài tập, theo số câu trong đề.
 - K. CHỖ KHÓ HIỂU (quan trọng nhất): vướng ở điều gì, và câu hỏi bạn muốn được trả lời.
 

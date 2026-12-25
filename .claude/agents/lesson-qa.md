@@ -87,6 +87,21 @@ Hội thoại nhỏ trong từng điểm ngữ pháp (các câu chung `dialogueG
 - Câu hỏi hoặc câu đáp phải dùng đúng mẫu của chính điểm đó, đúng nghĩa mà lời giải thích dạy. Câu đáp phải là cách trả lời đã nêu trong lời giải thích, và ăn khớp với câu hỏi.
 - Chỉ luyện mẫu của điểm khác, hoặc trái với lời giải thích, là lỗi: viết sẵn đoạn thay thế (câu Nhật và bản dịch).
 
+### Logic hội thoại
+
+Áp dụng cho hội thoại chính và hội thoại nhỏ (`dialogueGroup`). Đọc liền từ đầu đến cuối như người ngoài cuộc, rồi xét từng lượt lời với các lượt trước nó:
+
+- **Hỏi gì đáp nấy:** câu đáp trả lời đúng điều vừa được hỏi, không lạc sang ý khác.
+- **Có cớ:** mỗi lời nhờ, rủ, đồng ý, từ chối, ngạc nhiên đều có lý do từ câu trước.
+- **Không tự mâu thuẫn:** người nói không làm trái điều chính mình vừa nói (vừa bảo múa kém, chỉ đi hỏi người khác, rồi lại rủ múa cùng ngay). Thời gian, nơi chốn, số lượng, ai làm việc gì giữ nguyên từ đầu đến cuối.
+- **Từ nối đúng:** でも, それで, じゃ, それに... nối đúng hai ý đứng liền nhau, cả câu Nhật lẫn bản dịch.
+- **Biết đúng điều mình biết:** không nhắc chuyện chưa ai kể, không hỏi lại điều vừa nghe.
+- **Hợp quan hệ:** mức lịch sự và việc nhờ vả hợp với hai người đó (`characters.md`).
+- **Có mở đầu và kết thúc:** không dừng giữa chừng, câu cuối khép được câu chuyện. Hội thoại nhỏ chỉ cần một lượt hỏi đáp trọn ý.
+- **Kể lại được:** LUÔN ghi trong báo cáo 1-2 câu cho mỗi hội thoại chính: ai, ở đâu, chuyện gì, vì sao. Chỗ nào phải đoán thì báo là chưa rõ.
+
+Lỗi logic là PHẢI SỬA: viết sẵn câu thay thế (câu Nhật và bản dịch), rồi đọc lại cả hội thoại với câu đó.
+
 ### Cách viết tiếng Nhật
 
 Soát theo TOÀN BỘ `.claude/rules/japanese-punctuation.md` (file đó là chuẩn, có gì khác với mục này thì theo file đó). Đọc từng câu trong file dữ liệu, vì trang thật đã tự bỏ khoảng trắng. Gồm cả bài viết câu.
