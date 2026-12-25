@@ -98,12 +98,12 @@ export const n5Lesson4: Lesson = {
     {
       word: '{午|ご}{前|ぜん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'buổi sáng, trước 12 giờ trưa (nói trước giờ)' }
+      meaning: { vi: 'sáng (trước 12 giờ trưa, thường đứng trước số giờ)' }
     },
     {
       word: '{午|ご}{後|ご}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'buổi chiều tối, sau 12 giờ trưa (nói trước giờ)' }
+      meaning: { vi: 'chiều, tối (sau 12 giờ trưa, thường đứng trước số giờ)' }
     },
     {
       word: '{朝|あさ}',
@@ -442,7 +442,7 @@ export const n5Lesson4: Lesson = {
       ],
       title: { vi: 'Nói giờ' },
       explanation: {
-        vi: 'Thêm {時|じ} (giờ) và {分|ふん} (phút) sau số. {分|ふん} đọc ふん sau 2, 5, 7, 9 và ぷん sau 1, 3, 4, 6, 8, 10 ({1分|いっぷん} いっぷん, {6分|ろっぷん} ろっぷん, {8分|はっぷん} はっぷん, {10分|じゅっぷん} じゅっぷん, cũng đọc じっぷん). Có ba mốc giờ đọc đặc biệt: {4時|よじ} よじ, {7時|しちじ} しちじ, {9時|くじ} くじ. {午|ご}{前|ぜん} và {午|ご}{後|ご} đứng trước giờ: {午|ご}{後|ご} {3|さん}{時|じ}. {午|ご}{後|ご} tính từ 12 giờ trưa đến nửa đêm nên gồm cả buổi tối ({晩|ばん}): 8 giờ tối là {午|ご}{後|ご} {8|はち}{時|じ}.'
+        vi: 'Thêm {時|じ} (giờ) và {分|ふん} (phút) sau số. {分|ふん} đọc ふん sau 2, 5, 7, 9 và ぷん sau 1, 3, 4, 6, 8, 10 ({1分|いっぷん} いっぷん, {6分|ろっぷん} ろっぷん, {8分|はっぷん} はっぷん, {10分|じゅっぷん} じゅっぷん, cũng đọc じっぷん). Số phút lớn hơn 10 đọc theo chữ số cuối: {15|じゅうご}{分|ふん} じゅうごふん (như 5 phút). Số tròn chục đọc như 10 phút: {20分|にじゅっぷん} にじゅっぷん, {30分|さんじゅっぷん} さんじゅっぷん. Có ba mốc giờ đọc đặc biệt: {4時|よじ} よじ, {7時|しちじ} しちじ, {9時|くじ} くじ. {午|ご}{前|ぜん} và {午|ご}{後|ご} đứng trước giờ: {午|ご}{後|ご} {3|さん}{時|じ}. {午|ご}{後|ご} tính từ 12 giờ trưa đến nửa đêm nên gồm cả buổi tối ({晩|ばん}): 8 giờ tối là {午|ご}{後|ご} {8|はち}{時|じ}.'
       },
 
       examples: [],

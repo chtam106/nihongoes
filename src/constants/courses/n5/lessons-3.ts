@@ -151,9 +151,9 @@ export const n5Lesson3: Lesson = {
       meaning: { vi: 'công ty' }
     },
     {
-      word: 'うち',
+      word: '{家|うち}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'nhà, nhà mình' }
+      meaning: { vi: 'nhà (nơi một người đang sống, như trong: về nhà, ở nhà)' }
     },
     {
       word: '{靴|くつ}',
@@ -175,7 +175,7 @@ export const n5Lesson3: Lesson = {
       word: '{売|う}り{場|ば}',
       partOfSpeech: 'noun',
 
-      meaning: { vi: 'quầy bán (đứng sau tên hàng, như quầy bán rượu vang)' }
+      meaning: { vi: 'quầy bán hàng (N～: quầy bán N)' }
     },
     {
       word: '{地|ち}{下|か}',

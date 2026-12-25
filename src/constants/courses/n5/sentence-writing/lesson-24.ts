@@ -7,23 +7,23 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { vi: 'Em gái đã cho tôi bánh kẹo.' },
-          ja: '{妹|いもうと}が {私|わたし}に お{菓|か}{子|し}を くれました。'
+          ja: '{妹|いもうと}が{私|わたし}にお{菓|か}{子|し}をくれました。'
         },
         {
           prompt: { vi: 'Mẹ đã cho tôi cơm hộp.' },
-          ja: '{母|はは}が {私|わたし}に {弁|べん}{当|とう}を くれました。'
+          ja: '{母|はは}が{私|わたし}に{弁|べん}{当|とう}をくれました。'
         },
         {
           prompt: { vi: 'Ông đã cho tôi một cuốn sách.' },
-          ja: 'おじいちゃんが {私|わたし}に {本|ほん}を くれました。'
+          ja: 'おじいちゃんが{私|わたし}に{本|ほん}をくれました。'
         },
         {
-          prompt: { vi: 'Bà đã cho tôi trà.' },
-          ja: 'おばあちゃんが {私|わたし}に お{茶|ちゃ}を くれました。'
+          prompt: { vi: 'Chị Sato đã cho em gái tôi bánh kẹo.' },
+          ja: '{佐|さ}{藤|とう}さんが{妹|いもうと}にお{菓|か}{子|し}をくれました。'
         },
         {
-          prompt: { vi: 'Bạn tôi đã tặng tôi hoa vào ngày sinh nhật.' },
-          ja: '{友|とも}{達|だち}が {誕|たん}{生|じょう}{日|び}に {花|はな}を くれました。'
+          prompt: { vi: 'Bạn tôi đã tặng tôi hoa.' },
+          ja: '{友|とも}{達|だち}が{私|わたし}に{花|はな}をくれました。'
         }
       ]
     },
@@ -32,23 +32,23 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { vi: 'Tôi đã dẫn Yuki đi tham quan trường đại học.' },
-          ja: '{私|わたし}は ゆきさんに {大|だい}{学|がく}を {案|あん}{内|ない}して あげました。'
+          ja: '{私|わたし}はゆきさんに{大|だい}{学|がく}を{案|あん}{内|ない}してあげました。'
         },
         {
-          prompt: { vi: 'Tôi sẽ giới thiệu Maria với Alex.' },
-          ja: '{私|わたし}は アレックスさんに マリアさんを {紹|しょう}{介|かい}して あげます。'
+          prompt: { vi: 'Tôi sẽ cho anh Alex mượn từ điển.' },
+          ja: '{私|わたし}はアレックスさんに{辞|じ}{書|しょ}を{貸|か}してあげます。'
         },
         {
           prompt: { vi: 'Tôi sẽ đưa Yuki ra ga.' },
-          ja: '{私|わたし}は ゆきさんを {駅|えき}まで {送|おく}って あげます。'
+          ja: '{私|わたし}はゆきさんを{駅|えき}まで{送|おく}ってあげます。'
         },
         {
           prompt: { vi: 'Tôi sẽ pha cà phê cho ông.' },
-          ja: '{私|わたし}は おじいちゃんに コーヒーを いれて あげます。'
+          ja: '{私|わたし}はおじいちゃんにコーヒーをいれてあげます。'
         },
         {
-          prompt: { vi: 'Tôi đã giảng bài tập cho em trai.' },
-          ja: '{私|わたし}は {弟|おとうと}に {宿|しゅく}{題|だい}を {教|おし}えて あげました。'
+          prompt: { vi: 'Tôi đã cho em trai xem ảnh.' },
+          ja: '{私|わたし}は{弟|おとうと}に{写|しゃ}{真|しん}を{見|み}せてあげました。'
         }
       ]
     },
@@ -56,24 +56,24 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-て もらいます',
       items: [
         {
-          prompt: { vi: 'Tôi được anh Tanaka giới thiệu Maria.' },
-          ja: '{私|わたし}は {田|た}{中|なか}さんに マリアさんを {紹|しょう}{介|かい}して もらいました。'
+          prompt: { vi: 'Tôi đã được anh Tanaka giới thiệu Maria.' },
+          ja: '{私|わたし}は{田|た}{中|なか}さんにマリアさんを{紹|しょう}{介|かい}してもらいました。'
         },
         {
-          prompt: { vi: 'Tôi được thầy giáo giải thích ý nghĩa.' },
-          ja: '{私|わたし}は {先|せん}{生|せい}に {意|い}{味|み}を {説|せつ}{明|めい}して もらいました。'
+          prompt: { vi: 'Tôi đã được thầy giáo giải thích từ này.' },
+          ja: '{私|わたし}は{先|せん}{生|せい}にこの{言|こと}{葉|ば}を{説|せつ}{明|めい}してもらいました。'
         },
         {
-          prompt: { vi: 'Tôi được bạn bè giúp chuyển nhà.' },
-          ja: '{友|とも}{達|だち}に {引|ひ}っ{越|こ}しを {手|て}{伝|つだ}って もらいました。'
+          prompt: { vi: 'Tôi đã được bạn bè giúp chuyển nhà.' },
+          ja: '{友|とも}{達|だち}に{引|ひ}っ{越|こ}しを{手|て}{伝|つだ}ってもらいました。'
         },
         {
-          prompt: { vi: 'Tôi được anh Tanaka cho mượn xe wagon.' },
-          ja: '{私|わたし}は {田|た}{中|なか}さんに ワゴン{車|しゃ}を {貸|か}して もらいました。'
+          prompt: { vi: 'Tôi đã được anh Tanaka cho mượn xe wagon.' },
+          ja: '{私|わたし}は{田|た}{中|なか}さんにワゴン{車|しゃ}を{貸|か}してもらいました。'
         },
         {
           prompt: { vi: 'Tôi không tự làm được nên đã nhờ bạn bè giúp.' },
-          ja: '{自|じ}{分|ぶん}で できませんでしたから、{友|とも}{達|だち}に {手|て}{伝|つだ}って もらいました。'
+          ja: '{自|じ}{分|ぶん}でできませんでしたから、{友|とも}{達|だち}に{手|て}{伝|つだ}ってもらいました。'
         }
       ]
     },
@@ -81,24 +81,24 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-て くれます',
       items: [
         {
-          prompt: { vi: 'Bà mua bánh kẹo cho chúng tôi.' },
-          ja: 'おばあちゃんが お{菓|か}{子|し}を {買|か}って くれます。'
+          prompt: { vi: 'Bà sẽ mua bánh kẹo cho chúng tôi.' },
+          ja: 'おばあちゃんがお{菓|か}{子|し}を{買|か}ってくれます。'
         },
         {
-          prompt: { vi: 'Bố đã giúp chúng tôi dẫn bọn trẻ đi.' },
-          ja: '{父|ちち}が {子|こ}{供|ども}を {連|つ}れて {行|い}って くれました。'
+          prompt: { vi: 'Bố đã dẫn con tôi đi công viên giúp tôi.' },
+          ja: '{父|ちち}が{子|こ}どもを{公|こう}{園|えん}へ{連|つ}れて{行|い}ってくれました。'
         },
         {
-          prompt: { vi: 'Yuki đã dẫn một người bạn đến cho chúng tôi.' },
-          ja: 'ゆきさんが {友|とも}{達|だち}を {連|つ}れて {来|き}て くれました。'
+          prompt: { vi: 'Yuki đã dẫn em gái tôi đi bệnh viện.' },
+          ja: 'ゆきさんが{妹|いもうと}を{病|びょう}{院|いん}へ{連|つ}れて{行|い}ってくれました。'
         },
         {
           prompt: { vi: 'Ông đã pha cà phê cho chúng tôi.' },
-          ja: 'おじいちゃんが コーヒーを いれて くれました。'
+          ja: 'おじいちゃんがコーヒーをいれてくれました。'
         },
         {
-          prompt: { vi: 'Chị Sato đã chở tôi ra ga bằng ô tô.' },
-          ja: '{佐|さ}{藤|とう}さんが {駅|えき}まで {車|くるま}で {送|おく}って くれました。'
+          prompt: { vi: 'Anh Tanaka đã chỉ đường cho tôi.' },
+          ja: '{田|た}{中|なか}さんが{道|みち}を{教|おし}えてくれました。'
         }
       ]
     },
@@ -107,27 +107,27 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { vi: 'Chiếc bánh này là mẹ tôi làm.' },
-          ja: 'この ケーキは {母|はは}が {作|つく}りました。'
+          ja: 'このケーキは{母|はは}が{作|つく}りました。'
         },
         {
           prompt: { vi: 'Chiếc đồng hồ này là bố tôi tặng.' },
-          ja: 'この {時|と}{計|けい}は {父|ちち}が くれました。'
+          ja: 'この{時|と}{計|けい}は{父|ちち}がくれました。'
         },
         {
           prompt: { vi: 'Bức ảnh này là anh trai tôi chụp.' },
-          ja: 'この {写|しゃ}{真|しん}は {兄|あに}が {撮|と}りました。'
+          ja: 'この{写|しゃ}{真|しん}は{兄|あに}が{撮|と}りました。'
         },
         {
           prompt: { vi: 'Từ này là chị Sato giải thích cho tôi.' },
-          ja: 'この {言|こと}{葉|ば}は {佐|さ}{藤|とう}さんが {説|せつ}{明|めい}して くれました。'
+          ja: 'この{言|こと}{葉|ば}は{佐|さ}{藤|とう}さんが{説|せつ}{明|めい}してくれました。'
         },
         {
-          prompt: { vi: 'Chiếc xe đạp này là anh Tanaka sửa cho tôi.' },
-          ja: 'この {自|じ}{転|てん}{車|しゃ}は {田|た}{中|なか}さんが {直|なお}して くれました。'
+          prompt: { vi: 'Bức ảnh này là anh Tanaka chụp cho tôi.' },
+          ja: 'この{写|しゃ}{真|しん}は{田|た}{中|なか}さんが{撮|と}ってくれました。'
         },
         {
           prompt: { vi: 'Bánh kẹo này là bà tôi làm.' },
-          ja: 'この お{菓|か}{子|し}は おばあちゃんが {作|つく}りました。'
+          ja: 'このお{菓|か}{子|し}はおばあちゃんが{作|つく}りました。'
         }
       ]
     }

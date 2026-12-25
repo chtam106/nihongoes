@@ -416,7 +416,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
   ),
   q(
     'wo-home',
-    '7時[じ]に うち',
+    '7時[じ]に 家[うち]',
     'を',
     ' 出[で]ます。',
     ['に', 'へ', 'が'],

@@ -48,7 +48,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
           ja: '{私|わたし}は{歌|か}{舞|ぶ}{伎|き}が{好|す}きです。'
         },
         {
-          prompt: { vi: 'Vợ tôi vẽ giỏi. (dùng 妻, không cần 私の)' },
+          prompt: { vi: 'Vợ tôi vẽ giỏi. (dùng 妻)' },
           ja: '{妻|つま}は{絵|え}が{上|じょう}{手|ず}です。'
         },
         {

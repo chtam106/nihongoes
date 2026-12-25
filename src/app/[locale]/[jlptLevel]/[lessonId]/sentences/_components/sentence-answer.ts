@@ -18,10 +18,21 @@ function foldVariants(text: string) {
       .replace(/一番/g, 'いちばん')
       .replace(/昨日/g, 'きのう')
       .replace(/明日/g, 'あした')
+      .replace(/今朝/g, 'けさ')
       .replace(/喉/g, 'のど')
       .replace(/誰/g, 'だれ')
       .replace(/ご飯/g, 'ごはん')
       .replace(/一緒/g, 'いっしょ')
+      .replace(/漫画/g, 'まんが')
+      .replace(/子供/g, '子ども')
+      .replace(/下さい/g, 'ください')
+      .replace(/引越し/g, '引っ越し')
+      .replace(/お(じい|ばあ)さん/g, 'お$1ちゃん')
+      // コーヒー has lost its ー by now.
+      .replace(/(?<=(?:こひ|お茶|おちゃ)を)[入淹]れ/g, 'いれ')
+      // わかります, but not 10分かかります or 分かれます.
+      .replace(/分か(?=[らりるっ])(?!ら(?!な))/g, 'わか')
+      .replace(/履(?=[いきかくけ])/g, 'は')
       // つけます, which a keyboard writes 付け (but not in 片付け), or 点け for a light or a machine.
       .replace(/(?<![片受])付け/g, 'つけ')
       .replace(/(?<=(?:電気|でんき|えあこん|冷房|れいぼう)を)点け/g, 'つけ')
@@ -98,7 +109,10 @@ const PARTICLE_MARKS: Record<string, string> = {
   '\uE003': 'が?',
   '\uE004': '(?:[へに]|まで)',
   '\uE005': '(?:うち|家)',
-  '\uE006': 'は?'
+  '\uE006': 'は?',
+  '\uE007': '(?:とき|時)',
+  '\uE008': '[がは]',
+  '\uE009': 'お?'
 };
 /** 行く, 来る, 帰る, 曲がる, but not 旅行, 銀行 or 来週. */
 const MOVING = '(?:(?<![旅銀飛])行|来(?![週月年])|帰|曲が[っりるれろ])';
@@ -107,7 +121,7 @@ const TOWARDS = new RegExp(`へ(?=[^、。？…]*${MOVING})(?![のんやた])`,
 
 /** A day at the start of the sentence, with or without は, but not 今日の, 今日も or 今日から. */
 const OPENING_DAY =
-  /^(今日|きょう|明日|あした|今晩|こんばん|今週|こんしゅう)(?:は|(?![のもまかにでだをが？?]))/;
+  /^(今日|きょう|明日|あした|今晩|こんばん|今週|こんしゅう|来週|らいしゅう|最近|さいきん)(?:は|(?![のもまかにでだをが？?]))/;
 /** The first sentence ends with a verb, not with a noun or an adjective (今日は休みです). */
 const ENDS_WITH_VERB =
   /^[^。？]*(?:ますか?|ましたか?|(?<!(?:く|じゃ|では)あり)ません(?:でした)?か?|ましょう|ください|もいいですか?|(?<!く|じゃ|では|少|すく|危|あぶ|つまら)ない)[よね]?(?:[。？]|$)/;
@@ -117,23 +131,34 @@ const DAY_THEN_VERY = new RegExp(`${OPENING_DAY.source}とても`);
 /**
  * へ may be に before a verb of going, and any of へ, に, まで may stand before どうやって; へ and を
  * may be left out after どこか, 何か, ジョギング and お祈り, が after すみません. うち (home) may be written 家.
- * を may come or go in 掃除(を)します, 洗濯(を)します and 練習(を)します, unless they have an object of their own
- * (部屋を掃除します, 部屋の掃除をします).
+ * を may come or go in 掃除(を)します, 洗濯(を)します, 練習(を)します, 散歩(を)します and
+ * アルバイト(を)します, unless they have an object of their own (部屋を掃除します, 部屋の掃除をします); an を
+ * before a て belongs to another verb (帽子をかぶって散歩(を)します).
  * は after a day that opens the sentence is optional before a verb or とても: 今日(は)会社へ行きます.
  */
 function markParticles(jp: string) {
   const dayTopicOptional = ENDS_WITH_VERB.test(jp) || DAY_THEN_VERY.test(jp);
   const text = dayTopicOptional ? jp.replace(OPENING_DAY, '$1\uE006') : jp;
 
-  return text
-    .replace(/(?:へ|に|まで)(?=\s*どうやって)/g, '\uE004')
-    .replace(TO_SOMEWHERE, 'どこか\uE001')
-    .replace(TOWARDS, '\uE000')
-    .replace(/何か\s*を?(?=\s*[食飲買見読書聞])/g, '何か\uE002')
-    .replace(/(ジョギング|お祈り)\s*を(?=\s*し)/g, '$1\uE002')
-    .replace(/(?<!を[^、。？…]*)(?<!の\s*)(掃除|洗濯|練習)\s*を?(?=\s*し)/g, '$1\uE002')
-    .replace(/すみませんが(?=、)/g, 'すみません\uE003')
-    .replace(/うち(?=\s*[へにでをのは\uE000\uE004])/g, '\uE005');
+  return (
+    text
+      .replace(/(?:へ|に|まで)(?=\s*どうやって)/g, '\uE004')
+      .replace(TO_SOMEWHERE, 'どこか\uE001')
+      .replace(TOWARDS, '\uE000')
+      .replace(/何か\s*を?(?=\s*[食飲買見読書聞])/g, '何か\uE002')
+      .replace(/(ジョギング|お祈り)\s*を(?=\s*し)/g, '$1\uE002')
+      .replace(
+        /(?<!を(?:(?!て)[^、。？…])*)(?<!の\s*)(掃除|洗濯|練習|散歩|アルバイト)\s*を?(?=\s*[しす])/g,
+        '$1\uE002'
+      )
+      // 暇なとき may be written 暇な時, but ときどき and とき inside a word stay.
+      .replace(/(?<=[うくぐすつぬぶむるいただなの]\s*)とき(?=\s*[、はにや])/g, '\uE007')
+      .replace(/すみませんが(?=、)/g, 'すみません\uE003')
+      // 母が and 母は are both right for the giver, unless the sentence already has a topic.
+      .replace(/^([^はが、。？]+)が(?=[^は。？]*くれ(?:ます|ました)。?$)/, '$1\uE008')
+      .replace(/お?弁当/g, '\uE009弁当')
+      .replace(/うち(?=\s*[へにでをのは\uE000\uE004])/g, '\uE005')
+  );
 }
 
 /** どうやって may also open the clause: 駅へどうやって行きますか or どうやって駅へ行きますか. */
@@ -187,6 +212,8 @@ function orderPattern(marked: string, ruby: RubySegment[]) {
     const spellings = [
       segment.base,
       segment.reading,
+      // 家 read うち may be typed いえ too: いえに帰ります is as good. Not the other way round.
+      ...(segment.base === '家' && segment.reading === 'うち' ? ['いえ'] : []),
       ...digitsWithKanaUnit(segment),
       ...digitsOfKanji(segment, after, ruby[index + 1])
     ].map(textPattern);
@@ -196,12 +223,54 @@ function orderPattern(marked: string, ruby: RubySegment[]) {
 
   parts.push(textPattern(rest));
 
-  const pattern = parts.join('').replace(/[\uE000-\uE006]/g, (mark) => PARTICLE_MARKS[mark]);
+  const pattern = parts.join('').replace(/[\uE000-\uE009]/g, (mark) => PARTICLE_MARKS[mark]);
 
   // "The most" within a group: 1年の中で and 1年で are both right.
   return /いちばん|一番/.test(marked)
     ? pattern.replaceAll('の(?:中|なか)で', '(?:の(?:中|なか))?で')
     : pattern;
+}
+
+/** くれます already says that the receiver is me, so 私に may be left out or added. */
+const GIVEN_TO_ME = /くれ(?:ます|ました)。?$/;
+const TO_ME = /(?:私|わたし|僕|ぼく)(?:たち|達)?に[\s、]*/;
+/** Someone else is given to, or is taken or helped: 妹に, 子どもを. Then no 私に can be added. */
+const TO_SOMEONE_ELSE =
+  /(?:さん|ちゃん|くん|君|父|母|兄|姉|弟|妹|妻|夫|息子|娘|子ども|子供|友達|両親|家族|先生)\s*[にを]/;
+/** 来ます and 直します take no 私に: 来てくれました, 私の自転車を直してくれました. */
+const NEVER_TO_ME = /(?:来|き|直し|なおし)て\s*くれ/;
+/** 私の before what is mended for me: 私の発音を直してくれます. */
+const MENDED_FOR_ME = /(?:直|なお)して\s*くれ/;
+const MY_MENDED =
+  /(?:私|わたし|僕|ぼく)\s*の\s*(?=(?:はつおん|[^はがに、。？]+)を\s*(?:直|なお)して)/;
+
+/** "mẹ tôi" in the prompt, and the words 私の may then stand before: 母 alone says it, 私の母 is right too. */
+const MY_PEOPLE: readonly [vi: string, ja: string][] = [
+  ['bố mẹ', '両親|りょうしん'],
+  ['(?<!bố )mẹ', '母|はは'],
+  ['bố', '父|ちち'],
+  ['ông', '祖父|そふ|おじい'],
+  ['bà', '祖母|そぼ|おばあ'],
+  ['anh(?: trai)?', '兄|あに'],
+  ['chị(?: gái)?', '姉|あね'],
+  ['em(?: trai)?', '弟|おとうと'],
+  ['em(?: gái)?', '妹|いもうと'],
+  ['vợ', '妻|つま'],
+  ['chồng', '夫|おっと'],
+  ['con(?: trai| gái)?', '子ども|子供|こども|息子|むすこ|娘|むすめ'],
+  ['bạn', '友達|友だち|ともだち'],
+  ['gia đình', '家族|かぞく']
+];
+
+/** 私の before the people the prompt calls "... tôi"; undefined when it names none. */
+function myBeforePeople(prompt: string): RegExp | undefined {
+  const words = MY_PEOPLE.filter(([vi]) =>
+    new RegExp(`(?<!\\p{L})${vi} tôi(?!\\p{L})`, 'iu').test(prompt)
+  ).map(([, ja]) => ja);
+
+  return words.length > 0
+    ? new RegExp(`(?:私|わたし|僕|ぼく)\\s*の\\s*(?=${words.join('|')})`, 'g')
+    : undefined;
 }
 
 /** 私は, or 僕は (lesson 20), at the start of a sentence, with the spaces a learner may type. */
@@ -235,11 +304,84 @@ function canAddSelfTopic(prompt: string, jp: string) {
   );
 }
 
+/** もし only stresses that たら is an "if", so it may be left out or added. Not もしもし. */
+const OPENING_IF = /(^|[、。？\s])もし(?!もし)[\s、]*/;
+/** "Khi / Nếu / Dù ..., tôi ...": the speaker is the topic of the main clause. */
+const MAIN_CLAUSE_SELF =
+  /^(?:Khi|Nếu|Dù|Trước khi|Sau khi) [^.?]*(?:(?:,| thì) (?:chúng )?tôi|(?<! của| mẹ| bố| trai| gái| bạn| cho| chúng| với| nhà| vợ| chồng| ông| bà| anh| chị| em| con) tôi (?:cũng|vẫn|sẽ))(?= )/i;
+/** 私は ("tôi") at the start of the sentence or of its main clause. */
+const MY_TOPIC_IN_CLAUSES =
+  /(^\s*|(?:たら|ても|でも|とき|時|まえに|前に|てから)[、\s]*|と、\s*)(?:私|わたし|僕|ぼく)\s*は[\s、]*/;
+/** 私たちは ("chúng tôi") in the same places. */
+const OUR_TOPIC_IN_CLAUSES =
+  /(^\s*|(?:たら|ても|でも|とき|時|まえに|前に|てから)[、\s]*|と、\s*)(?:私|わたし|僕|ぼく)(?:たち|達)\s*は[\s、]*/;
+/** もし fits only a real "if": not "Khi đến sân bay, ...", which is sure to happen. */
+const IF_PROMPT = /(?<!\p{L})nếu(?!\p{L})/iu;
+
 /**
- * True when the learner's sentence matches the answer, in kanji, kana or a mix. Japanese leaves 私は
- * out when it is clear, so a sentence about "tôi" (`prompt`) matches with or without it.
+ * Ways of saying the same thing that the lessons all teach, written one way on both sides. A prompt
+ * that asks for かけます keeps it apart from 電話します, and so does the humble お電話します.
+ */
+function foldPhrases(text: string, prompt: string) {
+  const called = prompt.includes('かけます')
+    ? text
+    : text.replace(/(?<!お)(電話|でんわ)\s*を\s*(?:か|掛)け(?=\s*(?:て|た|ま|な))/g, '$1し');
+
+  return called
+    .replace(/(雨|あめ|雪|ゆき)\s*が\s*(?:降|ふ)ったら/g, '$1だったら')
+    .replace(/(雨|あめ|雪|ゆき)\s*が\s*(?:降|ふ)っても/g, '$1でも')
+    .replace(
+      /([\d万億千百十]\s*円|(?:まん|おく|せん|ひゃく|びゃく|ぴゃく|じゅう)\s*(?:円|えん))\s*が\s*(?=あ[っるり])/g,
+      '$1'
+    );
+}
+
+/**
+ * True when the learner's sentence matches the answer, in kanji, kana or a mix. Words Japanese may
+ * leave out or add are dropped once from both sides first: 私に with くれます, 私の before my family.
  */
 export function isSentenceCorrect(input: string, jp: string, ruby?: RubySegment[], prompt = '') {
+  let written = foldPhrases(input, prompt);
+  let answer = foldPhrases(jp, prompt);
+  const myPeople = myBeforePeople(prompt);
+
+  if (myPeople && answer.search(myPeople) < 0) {
+    written = written.replace(myPeople, '');
+  }
+
+  if (MENDED_FOR_ME.test(answer) && !MY_MENDED.test(answer)) {
+    written = written.replace(MY_MENDED, '');
+  }
+
+  if (MAIN_CLAUSE_SELF.test(prompt)) {
+    const topic = /chúng tôi/i.test(prompt) ? OUR_TOPIC_IN_CLAUSES : MY_TOPIC_IN_CLAUSES;
+
+    written = written.replace(topic, '$1');
+    answer = answer.replace(topic, '$1');
+  }
+
+  if (answer.includes('たら') && IF_PROMPT.test(prompt)) {
+    written = written.replace(OPENING_IF, '$1');
+    answer = answer.replace(OPENING_IF, '$1');
+  }
+
+  if (GIVEN_TO_ME.test(answer)) {
+    const canAddToMe = !TO_SOMEONE_ELSE.test(answer) && !NEVER_TO_ME.test(answer);
+
+    if (TO_ME.test(answer) || canAddToMe) {
+      written = written.replace(TO_ME, '');
+      answer = answer.replace(TO_ME, '');
+    }
+  }
+
+  return matchesAnswer(written, answer, ruby, prompt);
+}
+
+/**
+ * Japanese leaves 私は out when it is clear, so a sentence about "tôi" (`prompt`) matches with or
+ * without it.
+ */
+function matchesAnswer(input: string, jp: string, ruby: RubySegment[] | undefined, prompt: string) {
   const pattern = answerPattern(jp, ruby);
   const written = normalizeSentence(input);
 

@@ -80,7 +80,7 @@ export const n5Lesson5: Lesson = {
     {
       word: '{歩|ある}いて',
       partOfSpeech: 'verb',
-      meaning: { vi: 'bằng cách đi bộ' }
+      meaning: { vi: 'đi bộ (nói cách đi, không thêm で)' }
     },
     {
       word: '{人|ひと}',
@@ -95,12 +95,12 @@ export const n5Lesson5: Lesson = {
     {
       word: '{彼|かれ}',
       partOfSpeech: 'pronoun',
-      meaning: { vi: 'anh ấy, bạn trai' }
+      meaning: { vi: 'anh ấy; bạn trai (người yêu)' }
     },
     {
       word: '{彼|かの}{女|じょ}',
       partOfSpeech: 'pronoun',
-      meaning: { vi: 'chị ấy, bạn gái' }
+      meaning: { vi: 'chị ấy; bạn gái (người yêu)' }
     },
     {
       word: '{家|か}{族|ぞく}',
@@ -500,7 +500,7 @@ export const n5Lesson5: Lesson = {
           meaning: { vi: 'Tôi đi Kyoto.' }
         },
         {
-          before: 'うち',
+          before: '{家|うち}',
           answer: 'へ',
           after: '{帰|かえ}ります。',
           distractors: ['で', 'と', 'を'],
@@ -522,7 +522,7 @@ export const n5Lesson5: Lesson = {
       examples: [
         { ja: '{京|きょう}{都|と}へ{行|い}きます。', meaning: { vi: 'Tôi đi Kyoto.' } },
         { ja: '{日|に}{本|ほん}へ{来|き}ました。', meaning: { vi: 'Tôi đã đến Nhật Bản.' } },
-        { ja: 'うちへ{帰|かえ}ります。', meaning: { vi: 'Tôi về nhà.' } }
+        { ja: '{家|うち}へ{帰|かえ}ります。', meaning: { vi: 'Tôi về nhà.' } }
       ],
       answers: {
         explanation: {
@@ -778,7 +778,7 @@ export const n5Lesson5: Lesson = {
       ],
       title: { vi: 'Hỏi khi nào (いつ)' },
       explanation: {
-        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}. Không thêm に sau いつ và sau các từ như {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今|こ}{年|とし} (năm nay). Ghép hai mốc thời gian thì mốc lớn đứng trước, nối bằng の: {去|きょ}{年|ねん}の {4月|しがつ} (tháng 4 năm ngoái), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (thứ sáu tuần sau). Cách đọc đặc biệt: {4月|しがつ} しがつ, {7月|しちがつ} しちがつ, {9月|くがつ} くがつ, {4年|よねん} よねん. Ngày 1 đến 10, ngày 14, 20 và 24 đọc như trong phần từ vựng, các ngày khác đọc số + にち: 17 じゅうしちにち, 19 じゅうくにち, 27 にじゅうしちにち, 29 にじゅうくにち.'
+        vi: 'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}.\n- Không thêm に sau いつ và các từ tính theo lúc đang nói: {先|せん}{週|しゅう} (tuần trước), {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今|こ}{年|とし} (năm nay)...\n- Ghép hai mốc thời gian thì mốc lớn đứng trước, nối bằng の: {去|きょ}{年|ねん}の {4月|しがつ} (tháng 4 năm ngoái), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (thứ sáu tuần sau).\n- Cách đọc đặc biệt: {4月|しがつ} しがつ, {7月|しちがつ} しちがつ, {9月|くがつ} くがつ, {4年|よねん} よねん.\n- Ngày 1 đến 10, ngày 14, 20 và 24 đọc như trong phần từ vựng, các ngày khác đọc số + にち: 17 じゅうしちにち, 19 じゅうくにち, 27 にじゅうしちにち, 29 にじゅうくにち.'
       },
 
       examples: [],

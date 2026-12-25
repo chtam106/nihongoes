@@ -81,7 +81,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { vi: 'Nhà bạn ở đâu?' },
-          ja: 'うちはどこですか？'
+          ja: '{家|うち}はどこですか？'
         },
         {
           prompt: { vi: 'Cầu thang ở đâu?' },
