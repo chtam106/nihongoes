@@ -6,13 +6,13 @@ export const n4Lesson28: Lesson = {
   number: 28,
   title: { vi: 'Vừa uống cà phê vừa đọc sách' },
   focus: {
-    vi: 'Diễn tả hành động đồng thời với V-ながら, thói quen với 〜ています, liệt kê đặc điểm/lý do với 〜し〜し, nối kết quả với それで, và dùng trợ từ sau とき.'
+    vi: 'Dùng trợ từ sau とき, diễn tả hai hành động cùng lúc với V-ながら, thói quen với 〜ています, liệt kê đặc điểm/lý do với 〜し〜し, và nối kết quả với それで.'
   },
   vocab: [
     {
       word: '{売|う}れます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'bán chạy [パンが～: bánh mì, v.v.]' }
+      meaning: { vi: 'bán được, bán chạy [パンがよく～: bánh mì bán chạy]' }
     },
     {
       word: '{踊|おど}ります',
@@ -52,7 +52,7 @@ export const n4Lesson28: Lesson = {
     {
       word: '{偉|えら}い',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'giỏi giang, đáng khâm phục' }
+      meaning: { vi: 'đáng khen, đáng khâm phục (vì chăm chỉ, cố gắng)' }
     },
     {
       word: 'ちょうどいい',
@@ -72,7 +72,7 @@ export const n4Lesson28: Lesson = {
     {
       word: '{台|だい}{所|どころ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'nhà bếp' }
+      meaning: { vi: 'nhà bếp (từ gốc Nhật)' }
     },
     {
       word: '{経|けい}{験|けん}',
@@ -113,12 +113,12 @@ export const n4Lesson28: Lesson = {
     {
       word: '{品|しな}{物|もの}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'hàng hóa' }
+      meaning: { vi: 'hàng, món hàng (bày bán ở cửa hàng)' }
     },
     {
       word: '{値|ね}{段|だん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'giá, giá tiền' }
+      meaning: { vi: 'giá tiền (của một món hàng)' }
     },
     {
       word: '{給|きゅう}{料|りょう}',
@@ -138,7 +138,7 @@ export const n4Lesson28: Lesson = {
     {
       word: '{番|ばん}{組|ぐみ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'chương trình truyền hình, phát thanh' }
+      meaning: { vi: 'chương trình (để xem trên tivi, nghe trên radio)' }
     },
     {
       word: 'ドラマ',
@@ -198,22 +198,22 @@ export const n4Lesson28: Lesson = {
     {
       word: 'しばらく',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'một lúc, một thời gian' }
+      meaning: { vi: 'một lúc, một thời gian (không nói rõ bao lâu)' }
     },
     {
       word: 'たいてい',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'thường thì, thông thường' }
+      meaning: { vi: 'thường thì (gần như lần nào cũng vậy)' }
     },
     {
       word: 'それに',
       partOfSpeech: 'conjunction',
-      meaning: { vi: 'hơn nữa, thêm nữa' }
+      meaning: { vi: 'hơn nữa, lại còn (thêm một ý cùng chiều, hay đi với ～し)' }
     },
     {
       word: 'それで',
       partOfSpeech: 'conjunction',
-      meaning: { vi: 'vì thế, thế nên' }
+      meaning: { vi: 'vì thế, thế nên (câu sau kể kết quả)' }
     },
     {
       word: 'お{願|ねが}い',
@@ -223,7 +223,7 @@ export const n4Lesson28: Lesson = {
     {
       word: '{会|かい}{話|わ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'hội thoại, nói chuyện' }
+      meaning: { vi: 'hội thoại, cuộc nói chuyện' }
     },
     {
       word: 'お{知|し}らせ',
@@ -233,7 +233,7 @@ export const n4Lesson28: Lesson = {
     {
       word: '{参|さん}{加|か}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'tham gia' }
+      meaning: { vi: 'tham gia [イベントに～: sự kiện]' }
     },
     {
       word: '{日|ひ}にち',
@@ -274,7 +274,7 @@ export const n4Lesson28: Lesson = {
   ],
   phrases: [
     {
-      word: 'ちょっと お{願|ねが}いが あるんですが。',
+      word: 'ちょっとお{願|ねが}いがあるんですが。',
       partOfSpeech: 'expression',
       meaning: { vi: 'Tôi có chút việc muốn nhờ.' }
     },
@@ -295,54 +295,56 @@ export const n4Lesson28: Lesson = {
       lines: [
         {
           speakerId: 'sato',
-          ja: 'ミラーさん、ちょっと お{願|ねが}いが あるんですが。',
+          ja: 'ミラーさん、ちょっとお{願|ねが}いがあるんですが。',
           meaning: { vi: 'Anh Miller ơi, tôi có chút việc muốn nhờ.' }
         },
         {
           speakerId: 'miller',
-          ja: 'はい、{何|なん}ですか。',
+          ja: 'はい、{何|なん}ですか？',
           meaning: { vi: 'Vâng, việc gì vậy?' }
         },
         {
           speakerId: 'sato',
-          ja: '{実|じつ}は、{来|らい}{月|げつ} {体|たい}{育|いく}{館|かん}で {町|まち}の イベントが あるんです。そこで {歌|うた}を {歌|うた}って いただけませんか。',
+          ja: '{実|じつ}は、{来|らい}{月|げつ}、{体|たい}{育|いく}{館|かん}で{町|まち}のイベントがあるんです。そこで{歌|うた}を{歌|うた}っていただけませんか？',
           meaning: {
             vi: 'Chuyện là tháng sau có sự kiện của thị trấn ở nhà thi đấu. Anh hát ở đó giúp tôi được không?'
           }
         },
         {
           speakerId: 'miller',
-          ja: 'えっ、{私|わたし}が {歌|うた}うんですか。',
+          ja: 'えっ、{私|わたし}が{歌|うた}うんですか？',
           meaning: { vi: 'Ơ, tôi hát ạ?' }
         },
         {
           speakerId: 'sato',
-          ja: 'ええ。ミラーさんは {歌|うた}も {上|じょう}{手|ず}だし、ピアノも {弾|ひ}けるし……。',
+          ja: 'ええ。ミラーさんは{歌|うた}も{上|じょう}{手|ず}だし、ピアノも{弾|ひ}けるし……。',
           meaning: { vi: 'Vâng. Anh vừa hát hay, vừa chơi được piano nữa...' }
         },
         {
           speakerId: 'miller',
-          ja: 'うーん、でも、{人|ひと}の {前|まえ}で {歌|うた}った {経|けい}{験|けん}が ないんです。',
+          ja: 'うーん、でも、{人|ひと}の{前|まえ}で{歌|うた}った{経|けい}{験|けん}がないんです。',
           meaning: { vi: 'Ừm, nhưng tôi chưa có kinh nghiệm hát trước mọi người.' }
         },
         {
           speakerId: 'sato',
-          ja: '{大|だい}{丈|じょう}{夫|ぶ}ですよ。{会|かい}{社|しゃ}の {人|ひと}も みんな {参|さん}{加|か}しますから。',
-          meaning: { vi: 'Không sao đâu. Mọi người trong công ty cũng tham gia hết mà.' }
+          ja: '{大|だい}{丈|じょう}{夫|ぶ}ですよ。{会|かい}{社|しゃ}の{人|ひと}もみんな{参|さん}{加|か}しますから。{暇|ひま}なときは、いっしょに{練|れん}{習|しゅう}しましょう。',
+          meaning: {
+            vi: 'Không sao đâu. Mọi người trong công ty cũng tham gia hết mà. Những lúc rảnh thì mình cùng tập nhé.'
+          }
         },
         {
           speakerId: 'miller',
-          ja: 'そうですか。じゃ、やります。{佐|さ}{藤|とう}さんは {何|なに}を するんですか。',
+          ja: 'そうですか。じゃ、やります。{佐|さ}{藤|とう}さんは{何|なに}をするんですか？',
           meaning: { vi: 'Vậy à. Thế thì tôi làm. Còn chị Sato sẽ làm gì?' }
         },
         {
           speakerId: 'sato',
-          ja: '{歌|うた}いながら {踊|おど}ります。{毎|まい}{晩|ばん} {家|うち}で {練|れん}{習|しゅう}して いるんです。',
+          ja: '{歌|うた}いながら{踊|おど}ります。{毎|まい}{晩|ばん}、{家|うち}で{練|れん}{習|しゅう}しているんです。',
           meaning: { vi: 'Tôi vừa hát vừa nhảy. Tối nào tôi cũng tập ở nhà đấy.' }
         },
         {
           speakerId: 'miller',
-          ja: 'それで いつも {眠|ねむ}いんですね。',
+          ja: 'それで、いつも{眠|ねむ}いんですね。',
           meaning: { vi: 'Thảo nào lúc nào chị cũng buồn ngủ.' }
         }
       ]
@@ -350,59 +352,113 @@ export const n4Lesson28: Lesson = {
   ],
   grammar: [
     {
+      pattern: 'V-とき + particle',
+      flashcardSentences: [
+        {
+          ja: '{寝|ね}るときは、{電|でん}{気|き}を{消|け}します。',
+          meaning: { vi: 'Khi đi ngủ thì tôi tắt đèn.' }
+        }
+      ],
+      clozes: [
+        {
+          before: '{本|ほん}を{読|よ}むとき',
+          answer: 'は',
+          after: '、{眼|め}{鏡|がね}をかけます。',
+          distractors: ['が', 'を', 'で'],
+          meaning: { vi: 'Khi đọc sách thì tôi đeo kính.' }
+        },
+        {
+          before: '{疲|つか}れたとき',
+          answer: 'や',
+          after: '{暇|ひま}なとき、よく{音|おん}{楽|がく}を{聞|き}きます。',
+          distractors: ['の', 'も', 'が'],
+          meaning: { vi: 'Những lúc mệt hay lúc rảnh, tôi hay nghe nhạc.' }
+        },
+        {
+          before: '{眠|ねむ}いときや',
+          answer: '{疲|つか}れた',
+          after: 'ときは、ガムをかみます。',
+          distractors: ['{疲|つか}れて', '{疲|つか}れ', '{疲|つか}れました'],
+          meaning: { vi: 'Những lúc buồn ngủ hay lúc mệt thì tôi nhai kẹo cao su.' }
+        }
+      ],
+      title: { vi: 'Trợ từ sau とき' },
+      explanation: {
+        vi: 'とき (bài 23) là danh từ nên thêm trợ từ được như mọi danh từ. ときは lấy lúc đó làm chủ đề ("những lúc ... thì"). ときや kể ra vài thời điểm ("những lúc ... hay lúc ...").'
+      },
+      examples: [
+        {
+          ja: '{本|ほん}を{読|よ}むときは、{眼|め}{鏡|がね}をかけます。',
+          meaning: { vi: 'Khi đọc sách thì tôi đeo kính.' }
+        },
+        {
+          ja: '{疲|つか}れたときや{暇|ひま}なとき、よく{音|おん}{楽|がく}を{聞|き}きます。',
+          meaning: { vi: 'Những lúc mệt hay lúc rảnh, tôi hay nghe nhạc.' }
+        },
+        {
+          ja: '{休|やす}みのときは、{美|び}{容|よう}{院|いん}へ{行|い}きます。',
+          meaning: { vi: 'Những lúc được nghỉ thì tôi đi tiệm làm tóc.' }
+        }
+      ]
+    },
+    {
       pattern: 'V-ながら V',
       flashcardSentences: [
         {
-          ja: '{歌|うた}を {歌|うた}いながら {料|りょう}{理|り}します。',
+          ja: '{歌|うた}を{歌|うた}いながら{料|りょう}{理|り}します。',
           meaning: { vi: 'Tôi vừa hát vừa nấu ăn.' }
         },
         {
-          ja: 'いいえ。{運|うん}{転|てん}する ときは、{電|でん}{話|わ}を しません。',
-          meaning: { vi: 'Không. Khi lái xe thì tôi không gọi điện.' }
+          ja: 'ガムをかみながら{運|うん}{転|てん}します。',
+          meaning: { vi: 'Tôi vừa nhai kẹo cao su vừa lái xe.' }
         },
         {
-          ja: '{運|うん}{転|てん}しながら {電|でん}{話|わ}を しますか。',
+          ja: '{運|うん}{転|てん}しながら{電|でん}{話|わ}をしますか？',
           meaning: { vi: 'Bạn có vừa lái xe vừa gọi điện không?' }
         }
       ],
       clozes: [
         {
-          before: 'テレビを ',
-          answer: '{見|み}',
-          after: 'ながら {晩|ばん}ごはんを {食|た}べます。',
-          distractors: ['{見|み}る', '{見|み}て', '{見|み}た'],
-          meaning: { vi: 'Tôi vừa xem tivi vừa ăn tối.' }
+          before: 'きのう{音|おん}{楽|がく}を{聞|き}きながら',
+          answer: '{宿|しゅく}{題|だい}をしました',
+          after: '。',
+          distractors: [
+            '{宿|しゅく}{題|だい}をします',
+            '{宿|しゅく}{題|だい}をしています',
+            '{宿|しゅく}{題|だい}をしましょう'
+          ],
+          meaning: { vi: 'Hôm qua tôi vừa nghe nhạc vừa làm bài tập.' }
         },
         {
           before: 'メモし',
           answer: 'ながら',
-          after: ' {先|せん}{生|せい}の {話|はなし}を {聞|き}きます。',
+          after: '{先|せん}{生|せい}の{話|はなし}を{聞|き}きます。',
           distractors: ['て', 'たり', 'てから'],
-          meaning: { vi: 'Tôi vừa ghi chép vừa nghe thầy giáo nói.' }
+          meaning: { vi: 'Tôi vừa ghi chép vừa nghe thầy giảng.' }
         },
         {
-          before: '{彼|かれ}は {大|だい}{学|がく}に ',
+          before: '{彼|かれ}は{大|だい}{学|がく}に',
           answer: '{通|かよ}い',
-          after: 'ながら {働|はたら}いています。',
+          after: 'ながら{働|はたら}いています。',
           distractors: ['{通|かよ}う', '{通|かよ}って', '{通|かよ}わ'],
           meaning: { vi: 'Anh ấy vừa đi học đại học vừa đi làm.' }
         }
       ],
       title: { vi: 'Vừa ... vừa ... (V-ながら)' },
       explanation: {
-        vi: 'Bỏ ます của V1 rồi thêm ながら ({見|み}ます → {見|み}ながら): cùng một người vừa làm V1 vừa làm V2. V2 đứng cuối câu là hành động chính, và cũng cho biết thì của câu. V-ながら còn dùng cho hai việc cùng kéo dài trong một thời gian dài ({働|はたら}きながら {大|だい}{学|がく}に {通|かよ}います).'
+        vi: 'Bỏ ます của V1 rồi thêm ながら ({見|み}ます → {見|み}ながら): cùng một người vừa làm V1 vừa làm V2. V2 đứng cuối câu là hành động chính, và cũng cho biết thì của câu. V-ながら còn dùng cho hai việc cùng kéo dài trong một thời gian dài ({働|はたら}きながら {大|だい}{学|がく}に {通|かよ}います).\nThể て (bài 16) kể xong việc này đến việc kia, ～たり (bài 19) kể vài việc làm ví dụ, còn ながら là hai việc cùng lúc. ながら ở đây chỉ nối hai hành động. Khi tả người hay vật "vừa rẻ vừa ngon" thì dùng ～し (điểm 4).'
       },
       examples: [
         {
-          ja: 'テレビを {見|み}ながら {晩|ばん}ごはんを {食|た}べます。',
+          ja: 'テレビを{見|み}ながら{晩|ばん}ごはんを{食|た}べます。',
           meaning: { vi: 'Tôi vừa xem tivi vừa ăn tối.' }
         },
         {
-          ja: 'メモしながら {先|せん}{生|せい}の {話|はなし}を {聞|き}きます。',
+          ja: 'メモしながら{先|せん}{生|せい}の{話|はなし}を{聞|き}きます。',
           meaning: { vi: 'Tôi vừa ghi chép vừa nghe thầy giảng.' }
         },
         {
-          ja: '{彼|かれ}は {大|だい}{学|がく}に {通|かよ}いながら {働|はたら}いています。',
+          ja: '{彼|かれ}は{大|だい}{学|がく}に{通|かよ}いながら{働|はたら}いています。',
           meaning: { vi: 'Anh ấy vừa đi học đại học vừa đi làm.' }
         }
       ],
@@ -412,14 +468,14 @@ export const n4Lesson28: Lesson = {
         },
         examples: [
           {
-            ja: 'テレビを {見|み}ながら {宿|しゅく}{題|だい}を しますか。',
+            ja: 'テレビを{見|み}ながら{宿|しゅく}{題|だい}をしますか？',
             meaning: { vi: 'Bạn có vừa xem tivi vừa làm bài tập không?' },
 
             dialogueGroup: 'qa-28-1-1',
-            speaker: { name: '山田', gender: 'male' }
+            speaker: { name: 'トム', gender: 'male' }
           },
           {
-            ja: 'いいえ。{宿|しゅく}{題|だい}を する ときは、テレビを {見|み}ません。',
+            ja: 'いいえ。{宿|しゅく}{題|だい}をするときは、テレビを{見|み}ません。',
             meaning: { vi: 'Không. Lúc làm bài tập thì tôi không xem tivi.' },
 
             dialogueGroup: 'qa-28-1-1',
@@ -432,75 +488,75 @@ export const n4Lesson28: Lesson = {
       pattern: 'V-て います (habit)',
       flashcardSentences: [
         {
-          ja: '{毎|まい}{晩|ばん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}して います。',
+          ja: '{毎|まい}{晩|ばん}、{日|に}{本|ほん}{語|ご}を{勉|べん}{強|きょう}しています。',
           meaning: { vi: 'Tối nào tôi cũng học tiếng Nhật. (thói quen đang duy trì)' }
         },
         {
-          ja: 'たいてい {本|ほん}を {読|よ}んで います。',
-          meaning: { vi: 'Tôi thường đọc sách. (trả lời câu "Ngày nghỉ bạn thường làm gì?")' }
+          ja: '{休|やす}みの{日|ひ}はたいてい{本|ほん}を{読|よ}んでいます。',
+          meaning: { vi: 'Ngày nghỉ tôi thường đọc sách.' }
         },
         {
-          ja: '{休|やす}みの {日|ひ}は たいてい {何|なに}を して いますか。',
+          ja: '{休|やす}みの{日|ひ}はたいてい{何|なに}をしていますか？',
           meaning: { vi: 'Ngày nghỉ bạn thường làm gì?' }
         },
         {
-          ja: '{学|がく}{生|せい}の とき、{毎|まい}{朝|あさ} {走|はし}って いました。',
+          ja: '{学|がく}{生|せい}のとき、{毎|まい}{朝|あさ}{走|はし}っていました。',
           meaning: { vi: 'Hồi còn là sinh viên, sáng nào tôi cũng chạy bộ.' }
         }
       ],
       clozes: [
         {
-          before: '{毎|まい}{朝|あさ} ジョギングを ',
+          before: '{毎|まい}{朝|あさ}ジョギングを',
           answer: 'しています',
           after: '。',
-          distractors: ['していました', 'してあります', 'しましょう'],
+          distractors: ['していました', 'したいです', 'しましょう'],
           meaning: { vi: 'Sáng nào tôi cũng chạy bộ. (thói quen hiện nay)' }
         },
         {
           before:
-            '{学|がく}{生|せい}の とき、{毎|まい}{日|にち} {図|と}{書|しょ}{館|かん}で {勉|べん}{強|きょう}して ',
+            '{学|がく}{生|せい}のとき、{毎|まい}{日|にち}、{図|と}{書|しょ}{館|かん}で{勉|べん}{強|きょう}して',
           answer: 'いました',
           after: '。',
-          distractors: ['います', 'あります', 'いましょう'],
-          meaning: { vi: 'Hồi là sinh viên, ngày nào tôi cũng học ở thư viện.' }
+          distractors: ['います', 'いません', 'いましょう'],
+          meaning: { vi: 'Hồi còn là sinh viên, ngày nào tôi cũng học ở thư viện.' }
         },
         {
-          before: '{休|やす}みの {日|ひ}は たいてい ピアノを ',
-          answer: '{弾|ひ}いています',
-          after: '。',
-          distractors: ['{弾|ひ}きています', '{弾|ひ}いてあります', '{弾|ひ}いていました'],
-          meaning: { vi: 'Ngày nghỉ tôi thường chơi piano. (thói quen hiện nay)' }
+          before: '{休|やす}みの{日|ひ}はたいていピアノを',
+          answer: '{弾|ひ}いて',
+          after: 'います。',
+          distractors: ['{弾|ひ}きて', '{弾|ひ}って', '{弾|ひ}んで'],
+          meaning: { vi: 'Ngày nghỉ tôi thường chơi piano.' }
         }
       ],
       title: { vi: 'Thói quen (〜ています)' },
       explanation: {
-        vi: 'V-て います còn dùng cho việc lặp đi lặp lại thành thói quen, hay đi với {毎|まい}{朝|あさ}, いつも, たいてい. Nói {毎|まい}{朝|あさ} {走|はし}ります cũng đúng, còn V-て います nhấn mạnh thói quen đó đang được duy trì. Thói quen trong quá khứ dùng V-て いました.'
+        vi: 'Bài 14 dùng V-て います cho việc đang làm ngay lúc này, bài 15 cho trạng thái và nghề nghiệp. V-て います còn dùng cho việc lặp đi lặp lại thành thói quen. Nhìn từ chỉ thời gian để phân biệt: đi với {今|いま} là đang làm, đi với {毎|まい}{朝|あさ}, いつも, たいてい là thói quen. Nói {毎|まい}{朝|あさ} {走|はし}ります cũng đúng, còn V-て います nhấn mạnh thói quen đó đang được duy trì. Thói quen trong quá khứ dùng V-て いました.'
       },
       examples: [
         {
-          ja: '{毎|まい}{朝|あさ} ジョギングを しています。',
+          ja: '{毎|まい}{朝|あさ}ジョギングをしています。',
           meaning: { vi: 'Sáng nào tôi cũng chạy bộ.' }
         },
         {
-          ja: '{休|やす}みの {日|ひ}は たいてい ピアノを {弾|ひ}いています。',
+          ja: '{休|やす}みの{日|ひ}はたいていピアノを{弾|ひ}いています。',
           meaning: { vi: 'Ngày nghỉ tôi thường chơi piano.' }
         },
         {
-          ja: '{学|がく}{生|せい}の とき、{毎|まい}{日|にち} {図|と}{書|しょ}{館|かん}で {勉|べん}{強|きょう}して いました。',
+          ja: '{学|がく}{生|せい}のとき、{毎|まい}{日|にち}、{図|と}{書|しょ}{館|かん}で{勉|べん}{強|きょう}していました。',
           meaning: { vi: 'Hồi còn là sinh viên, ngày nào tôi cũng học ở thư viện.' }
         }
       ],
       answers: {
         examples: [
           {
-            ja: '{休|やす}みの {日|ひ}、{何|なに}を していますか。',
-            meaning: { vi: 'Ngày nghỉ anh/chị thường làm gì?' },
+            ja: '{休|やす}みの{日|ひ}、{何|なに}をしていますか？',
+            meaning: { vi: 'Ngày nghỉ anh thường làm gì?' },
 
             dialogueGroup: 'qa-28-2-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
-            ja: 'たいてい ゲームを しています。',
+            ja: 'たいていゲームをしています。',
             meaning: { vi: 'Thông thường thì tôi chơi game.' },
             dialogueGroup: 'qa-28-2-1',
             speaker: { name: 'ケン', gender: 'male' }
@@ -512,54 +568,56 @@ export const n4Lesson28: Lesson = {
       pattern: 'plain し、plain し、～',
       flashcardSentences: [
         {
-          ja: 'この {店|みせ}は {安|やす}いし、おいしいし、よく {来|き}ます。',
+          ja: 'この{店|みせ}は{安|やす}いし、おいしいし、よく{来|き}ます。',
           meaning: { vi: 'Quán này vừa rẻ vừa ngon nên tôi hay đến.' }
         },
         {
-          ja: '{部|へ}{屋|や}も {広|ひろ}いし、{駅|えき}も {近|ちか}いし、とても いいです。',
+          ja: '{部|へ}{屋|や}も{広|ひろ}いし、{駅|えき}も{近|ちか}いし、とてもいいです。',
           meaning: { vi: 'Phòng rộng, ga lại gần, rất tốt. (trả lời câu "Căn hộ mới thế nào?")' }
         },
-        { ja: '{新|あたら}しい アパートは どうですか。', meaning: { vi: 'Căn hộ mới thế nào?' } }
+        { ja: '{新|あたら}しいアパートはどうですか？', meaning: { vi: 'Căn hộ mới thế nào?' } }
       ],
       clozes: [
         {
-          before: 'ワンさんは {親|しん}{切|せつ}',
+          before: 'ワンさんは{親|しん}{切|せつ}',
           answer: 'だし',
-          after:
-            '、{英|えい}{語|ご}も {上|じょう}{手|ず}だし、それに {料|りょう}{理|り}も できます。',
+          after: '、{英|えい}{語|ご}も{上|じょう}{手|ず}だし、それに{料|りょう}{理|り}もできます。',
           distractors: ['し', 'なし', 'くて'],
-          meaning: { vi: 'Anh Wang vừa tốt bụng, vừa giỏi tiếng Anh, lại còn biết nấu ăn.' }
+          meaning: { vi: 'Anh Wang tốt bụng, tiếng Anh giỏi, hơn nữa lại biết nấu ăn.' }
         },
         {
-          before: 'この {店|みせ}は {品|しな}{物|もの}も いい',
+          before: 'この{店|みせ}は{品|しな}{物|もの}もいい',
           answer: 'し',
-          after: '、{値|ね}{段|だん}も {安|やす}いし、よく {買|か}いに {来|き}ます。',
-          distractors: ['だし', 'くし', 'から'],
-          meaning: { vi: 'Cửa hàng này hàng tốt mà giá cũng rẻ, nên tôi hay đến mua.' }
+          after: '、{値|ね}{段|だん}も{安|やす}いし、よく{買|か}いに{来|き}ます。',
+          distractors: ['だし', 'くし', 'くて'],
+          meaning: { vi: 'Cửa hàng này hàng tốt, giá lại rẻ, nên tôi hay đến mua.' }
         },
         {
-          before: '「どうして この {美|び}{容|よう}{院|いん}へ {来|く}るんですか。」「{近|ちか}い',
-          answer: 'し',
-          after: '、{上|じょう}{手|ず}だし……。」',
-          distractors: ['だし', 'くて', 'なし'],
-          meaning: { vi: 'Sao bạn hay đến tiệm làm tóc này? - Vì gần, lại làm khéo nữa...' }
+          before:
+            '{富|ふ}{士|じ}{大|だい}{学|がく}は{有|ゆう}{名|めい}だし、{先|せん}{生|せい}も{熱|ねっ}{心|しん}だし、',
+          answer: 'それに',
+          after: '{寮|りょう}もあります。',
+          distractors: ['それで', 'でも', 'たいてい'],
+          meaning: {
+            vi: 'Đại học Fuji nổi tiếng, giảng viên nhiệt tình, hơn nữa lại có ký túc xá.'
+          }
         }
       ],
       title: { vi: 'Liệt kê đặc điểm/lý do (〜し〜し)' },
       explanation: {
-        vi: 'Dùng し để kể ra các đặc điểm của cùng một người, một vật, hoặc các lý do cho ý phía sau, thường từ hai trở lên. Nghĩa là "vừa ... vừa ..., lại còn ..." nên が và を thường đổi thành も. Có thể thêm それに trước ý cuối.\n- Động từ: thể thường (できるし).\n- Tính từ い: giữ nguyên ({安|やす}いし).\n- Tính từ な: thêm だ ({親|しん}{切|せつ}だし).\n- Danh từ: thêm だ ({休|やす}みだし).\nPhủ định và quá khứ giữ thể thường ({休|やす}みじゃ ないし, {休|やす}みだったし). Chỉ dùng một し cũng được, khi đó ngầm ý còn lý do khác. Khi nêu lý do, có thể bỏ lửng phần kết quả (……し), hoặc kết lý do cuối bằng から.'
+        vi: 'Dùng し để kể ra các đặc điểm của cùng một người, một vật, hoặc các lý do cho ý phía sau, thường từ hai trở lên. Các ý phải cùng chiều: cùng khen hoặc cùng chê. Nghĩa là "vừa ... vừa ..., lại còn ..." nên が và を thường đổi thành も. Có thể thêm それに trước ý cuối.\n- Động từ: thể thường (できるし).\n- Tính từ い: giữ nguyên ({安|やす}いし).\n- Tính từ な: thêm だ ({親|しん}{切|せつ}だし).\n- Danh từ: thêm だ ({休|やす}みだし).\nPhủ định và quá khứ giữ thể thường ({休|やす}みじゃ ないし, {休|やす}みだったし). Chỉ dùng một し cũng được, khi đó ngầm ý còn lý do khác. Khi nêu lý do, có thể bỏ lửng phần kết quả (……し), hoặc kết lý do cuối bằng から (～ですから, ～ますから).\n～くて, ～で (bài 16) chỉ nối các ý lại, còn し có ý "không chỉ vậy, còn nữa". から (bài 9) nêu một lý do, còn し kể nhiều lý do.'
       },
       examples: [
         {
-          ja: 'ワンさんは {親|しん}{切|せつ}だし、{英|えい}{語|ご}も {上|じょう}{手|ず}だし、それに {料|りょう}{理|り}も できます。',
+          ja: 'ワンさんは{親|しん}{切|せつ}だし、{英|えい}{語|ご}も{上|じょう}{手|ず}だし、それに{料|りょう}{理|り}もできます。',
           meaning: { vi: 'Anh Wang tốt bụng, tiếng Anh giỏi, hơn nữa lại biết nấu ăn.' }
         },
         {
-          ja: 'この {店|みせ}は {品|しな}{物|もの}も いいし、{値|ね}{段|だん}も {安|やす}いし、よく {買|か}いに {来|き}ます。',
+          ja: 'この{店|みせ}は{品|しな}{物|もの}もいいし、{値|ね}{段|だん}も{安|やす}いし、よく{買|か}いに{来|き}ます。',
           meaning: { vi: 'Cửa hàng này hàng tốt, giá lại rẻ, nên tôi hay đến mua.' }
         },
         {
-          ja: '{富|ふ}{士|じ}{大|だい}{学|がく}は {有|ゆう}{名|めい}だし、{先|せん}{生|せい}も {熱|ねっ}{心|しん}だし、それに {寮|りょう}も あります。',
+          ja: '{富|ふ}{士|じ}{大|だい}{学|がく}は{有|ゆう}{名|めい}だし、{先|せん}{生|せい}も{熱|ねっ}{心|しん}だし、それに{寮|りょう}もあります。',
           meaning: {
             vi: 'Đại học Fuji nổi tiếng, giảng viên nhiệt tình, hơn nữa lại có ký túc xá.'
           }
@@ -568,7 +626,7 @@ export const n4Lesson28: Lesson = {
       answers: {
         examples: [
           {
-            ja: 'どうして この {美|び}{容|よう}{院|いん}へ {来|く}るんですか。',
+            ja: 'どうしてこの{美|び}{容|よう}{院|いん}へ{来|く}るんですか？',
             meaning: { vi: 'Sao bạn hay đến tiệm làm tóc này thế?' },
 
             dialogueGroup: 'qa-28-3-1',
@@ -582,14 +640,14 @@ export const n4Lesson28: Lesson = {
             speaker: { name: 'ユキ', gender: 'female' }
           },
           {
-            ja: 'どうして {日|に}{本|ほん}の ドラマが {好|す}きなんですか。',
-            meaning: { vi: 'Sao bạn thích phim truyền hình Nhật thế?' },
+            ja: 'どうして{日|に}{本|ほん}のドラマが{好|す}きなんですか？',
+            meaning: { vi: 'Sao chị thích phim truyền hình Nhật thế?' },
 
             dialogueGroup: 'qa-28-3-2',
             speaker: { name: '鈴木', gender: 'male' }
           },
           {
-            ja: '{歌|うた}も いいし、{話|はなし}も おもしろいですから。',
+            ja: '{歌|うた}もいいし、{話|はなし}もおもしろいですから。',
             meaning: { vi: 'Vì bài hát hay, chuyện phim lại thú vị.' },
 
             dialogueGroup: 'qa-28-3-2',
@@ -602,7 +660,7 @@ export const n4Lesson28: Lesson = {
       pattern: 'それで',
       flashcardSentences: [
         {
-          ja: '{電|でん}{車|しゃ}が {遅|おく}れました。それで {会|かい}{議|ぎ}に {間|ま}に{合|あ}いませんでした。',
+          ja: '{電|でん}{車|しゃ}が{遅|おく}れました。それで、{会|かい}{議|ぎ}に{間|ま}に{合|あ}いませんでした。',
           meaning: {
             vi: 'Tàu điện bị trễ. Vì thế tôi không kịp cuộc họp. (nối sang kết quả, giọng kể chuyện)'
           }
@@ -610,9 +668,9 @@ export const n4Lesson28: Lesson = {
       ],
       clozes: [
         {
-          before: '{日|に}{本|ほん}の {会|かい}{社|しゃ}で {働|はたら}きたいです。',
+          before: '{日|に}{本|ほん}の{会|かい}{社|しゃ}で{働|はたら}きたいです。',
           answer: 'それで',
-          after: ' {毎|まい}{日|にち} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}して います。',
+          after: '、{毎|まい}{日|にち}、{日|に}{本|ほん}{語|ご}を{勉|べん}{強|きょう}しています。',
           distractors: ['それに', 'たいてい', 'でも'],
           meaning: {
             vi: 'Tôi muốn làm việc ở công ty Nhật. Vì thế ngày nào tôi cũng học tiếng Nhật.'
@@ -620,96 +678,46 @@ export const n4Lesson28: Lesson = {
         },
         {
           before:
-            '「この アパートは {駅|えき}から {近|ちか}いし、{家|や}{賃|ちん}も {安|やす}いし……。」「',
+            '「このアパートは{駅|えき}から{近|ちか}いし、{家|や}{賃|ちん}も{安|やす}いし……。」「',
           answer: 'それで',
-          after: ' {学|がく}{生|せい}が {多|おお}いんですね。」',
+          after: '、{学|がく}{生|せい}が{多|おお}いんですね。」',
           distractors: ['それに', 'それから', 'でも'],
           meaning: {
-            vi: 'Căn hộ này gần ga, tiền thuê lại rẻ... - Vì thế nên nhiều sinh viên ở nhỉ.'
+            vi: 'Căn hộ này gần ga, tiền thuê lại rẻ... - Thảo nào nhiều sinh viên ở thế.'
           }
         },
         {
-          before: 'ワンさんは {親|しん}{切|せつ}だし、{英|えい}{語|ご}も {上|じょう}{手|ず}です。',
-          answer: 'それに',
-          after: ' {料|りょう}{理|り}も できます。',
-          distractors: ['それで', 'たいてい', 'でも'],
-          meaning: { vi: 'Anh Wang tốt bụng, giỏi tiếng Anh. Hơn nữa còn biết nấu ăn.' }
+          before: '{体|からだ}が{弱|よわ}いです。それで、{毎|まい}{朝|あさ}ジョギングを',
+          answer: 'しています',
+          after: '。',
+          distractors: ['してください', 'しましょう', 'しませんか'],
+          meaning: { vi: 'Sức khỏe tôi yếu. Vì thế sáng nào tôi cũng chạy bộ.' }
         }
       ],
       title: { vi: 'Vì thế (それで)' },
       explanation: {
-        vi: 'それで nối hai câu: câu trước nêu nguyên nhân hay lý do, câu sau nêu kết quả, nghĩa là "vì thế, thế nên". Đừng nhầm với それに ("hơn nữa", thêm một ý) và それから ("sau đó", kể việc tiếp theo). Câu sau không dùng để nhờ, rủ hay ra lệnh. Khi đó dùng から: {時|じ}{間|かん}が ありませんから、{急|いそ}いで ください (không có thời gian nên hãy nhanh lên). Khi nghe lý do rồi hiểu ra, nói それで ～んですね ("thảo nào ...").'
+        vi: 'それで nối hai câu: câu trước nêu nguyên nhân hay lý do, câu sau nêu kết quả, nghĩa là "vì thế, thế nên". Đừng nhầm với それに ("hơn nữa", thêm một ý) và それから ("sau đó" ở bài 6, "rồi còn" ở bài 17). Sau それで không nhờ, rủ hay ra lệnh. Khi đó dùng から hoặc ですから. ですから (bài 17) cũng nghĩa là "vì vậy" và cũng đứng đầu câu sau, nhưng sau ですから nhờ, rủ được. Ví dụ: {時|じ}{間|かん}が ありません。ですから、{急|いそ}いで ください (Không có thời gian. Vì vậy hãy nhanh lên). Khi nghe lý do rồi hiểu ra, nói それで ～んですね ("thảo nào ...").'
       },
       examples: [
         {
-          ja: '{日|に}{本|ほん}の {会|かい}{社|しゃ}で {働|はたら}きたいです。それで {毎|まい}{日|にち} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}して います。',
+          ja: '{日|に}{本|ほん}の{会|かい}{社|しゃ}で{働|はたら}きたいです。それで、{毎|まい}{日|にち}、{日|に}{本|ほん}{語|ご}を{勉|べん}{強|きょう}しています。',
           meaning: {
             vi: 'Tôi muốn làm việc ở công ty Nhật. Vì thế ngày nào tôi cũng học tiếng Nhật.'
           }
         },
         {
-          ja: 'この アパートは {駅|えき}から {近|ちか}いし、{家|や}{賃|ちん}も {安|やす}いし……。',
+          ja: 'このアパートは{駅|えき}から{近|ちか}いし、{家|や}{賃|ちん}も{安|やす}いし……。',
           meaning: { vi: 'Căn hộ này gần ga, tiền thuê lại rẻ...' },
 
           dialogueGroup: 'd-28-4-1',
           speaker: { name: 'タワポン', gender: 'male' }
         },
         {
-          ja: 'それで {学|がく}{生|せい}が {多|おお}いんですね。',
-          meaning: { vi: 'Thế nên nhiều sinh viên ở nhỉ.' },
+          ja: 'それで、{学|がく}{生|せい}が{多|おお}いんですね。',
+          meaning: { vi: 'Thảo nào nhiều sinh viên ở thế.' },
 
           dialogueGroup: 'd-28-4-1',
           speaker: { name: '佐藤', gender: 'female' }
-        }
-      ]
-    },
-    {
-      pattern: 'V-とき + particle',
-      flashcardSentences: [
-        {
-          ja: '{寝|ね}る ときは、{電|でん}{気|き}を {消|け}します。',
-          meaning: { vi: 'Khi đi ngủ thì tôi tắt đèn.' }
-        }
-      ],
-      clozes: [
-        {
-          before: '{本|ほん}を {読|よ}む とき',
-          answer: 'は',
-          after: '、{眼|め}{鏡|がね}を かけます。',
-          distractors: ['が', 'を', 'で'],
-          meaning: { vi: 'Khi đọc sách thì tôi đeo kính.' }
-        },
-        {
-          before: '{疲|つか}れた とき',
-          answer: 'や',
-          after: ' {暇|ひま}な とき、よく {音|おん}{楽|がく}を {聞|き}きます。',
-          distractors: ['の', 'も', 'が'],
-          meaning: { vi: 'Những lúc mệt hay lúc rảnh, tôi thường nghe nhạc.' }
-        },
-        {
-          before: '{時|じ}{間|かん}',
-          answer: 'の',
-          after: ' ある とき、{美|び}{容|よう}{院|いん}へ {行|い}きます。',
-          distractors: ['を', 'で', 'に'],
-          meaning: { vi: 'Lúc có thời gian, tôi đi tiệm làm tóc.' }
-        }
-      ],
-      title: { vi: 'Trợ từ sau とき' },
-      explanation: {
-        vi: 'とき là danh từ nên thêm trợ từ được như mọi danh từ. ときは lấy lúc đó làm chủ đề ("những lúc ... thì"). ときや kể ra vài thời điểm ("những lúc ... hay lúc ..."). Trong mệnh đề đứng trước とき, が có thể đổi thành の ({時|じ}{間|かん}が ある → {時|じ}{間|かん}の ある とき).'
-      },
-      examples: [
-        {
-          ja: '{本|ほん}を {読|よ}む ときは、{眼|め}{鏡|がね}を かけます。',
-          meaning: { vi: 'Khi đọc sách thì tôi đeo kính.' }
-        },
-        {
-          ja: '{疲|つか}れた ときや {暇|ひま}な とき、よく {音|おん}{楽|がく}を {聞|き}きます。',
-          meaning: { vi: 'Những lúc mệt hay lúc rảnh, tôi hay nghe nhạc.' }
-        },
-        {
-          ja: '{時|じ}{間|かん}の ある とき、{美|び}{容|よう}{院|いん}へ {行|い}きます。',
-          meaning: { vi: 'Lúc có thời gian, tôi đi tiệm làm tóc.' }
         }
       ]
     }

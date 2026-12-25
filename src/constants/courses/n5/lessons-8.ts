@@ -243,7 +243,7 @@ export const n5Lesson8: Lesson = {
     {
       word: 'そして',
       partOfSpeech: 'conjunction',
-      meaning: { vi: 'và, hơn nữa (nối hai câu)' }
+      meaning: { vi: 'và (nối hai câu)' }
     }
   ],
   phrases: [
