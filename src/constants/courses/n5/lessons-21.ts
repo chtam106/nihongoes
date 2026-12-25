@@ -12,12 +12,12 @@ export const n5Lesson21: Lesson = {
     {
       word: '{思|おも}います',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nghĩ' }
+      meaning: { vi: 'nghĩ là, cho rằng (nêu ý kiến)' }
     },
     {
       word: '{言|い}います',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nói' }
+      meaning: { vi: 'nói (một câu, một lời), nói là ~' }
     },
     {
       word: '{足|た}ります',
@@ -219,7 +219,7 @@ export const n5Lesson21: Lesson = {
     {
       word: 'きっと',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'chắc chắn, nhất định' }
+      meaning: { vi: 'chắc chắn là, thế nào cũng (khi phỏng đoán)' }
     },
     {
       word: '{本|ほん}{当|とう}に',
@@ -229,7 +229,7 @@ export const n5Lesson21: Lesson = {
     {
       word: 'そんなに',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'không ... đến thế, không ... lắm (dùng với phủ định)' }
+      meaning: { vi: 'không ... đến thế, không ... đến mức đó (dùng với phủ định)' }
     },
     {
       word: '～について',

@@ -159,7 +159,9 @@ export const n4Lesson37: Lesson = {
     {
       word: 'よかったですね',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Hay quá nhỉ. / Vui quá nhỉ.' }
+      meaning: {
+        vi: 'Tốt quá rồi nhỉ. / May quá nhỉ. (mừng cho người kia vì việc đã xong tốt đẹp)'
+      }
     },
     {
       word: '{皆|みな}{様|さま}',
@@ -227,7 +229,7 @@ export const n4Lesson37: Lesson = {
     {
       word: 'きれいですね。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Đẹp quá nhỉ.' }
+      meaning: { vi: 'Đẹp quá nhỉ. (khen cảnh, hoa, tòa nhà)' }
     },
     {
       word: '{中|なか}に {入|はい}れますか。',

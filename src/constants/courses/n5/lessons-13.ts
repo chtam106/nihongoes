@@ -28,7 +28,7 @@ export const n5Lesson13: Lesson = {
       word: '{疲|つか}れます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: { vi: 'adjective' },
-      meaning: { vi: 'mệt (đang mệt thì nói {疲|つか}れました)' }
+      meaning: { vi: 'mệt (đang mệt thì nói 疲れました)' }
     },
     {
       word: '{結|けっ}{婚|こん}します',
@@ -119,7 +119,7 @@ export const n5Lesson13: Lesson = {
     {
       word: '～ごろ',
       partOfSpeech: 'suffix',
-      meaning: { vi: 'khoảng (một mốc thời gian, 3時ごろ: khoảng 3 giờ)' }
+      meaning: { vi: 'khoảng ~ (mốc thời gian: khoảng 3 giờ, khoảng tháng 5)' }
     },
     {
       word: '{何|なに}か',
@@ -153,7 +153,7 @@ export const n5Lesson13: Lesson = {
       partOfSpeech: 'expression',
       meaningPartOfSpeech: { vi: 'adjective' },
       meaning: {
-        vi: 'Khát nước. (のど: cổ họng. Đang khát thì nói のどが {渇|かわ}きました, vì cổ họng đã khô rồi)'
+        vi: 'Khát nước. (のど: cổ họng. Đang khát thì nói のどが 渇きました, vì cổ họng đã khô rồi)'
       }
     },
     {
@@ -172,7 +172,7 @@ export const n5Lesson13: Lesson = {
     {
       word: 'ええと',
       partOfSpeech: 'interjection',
-      meaning: { vi: 'À, ừm... (khi đang nghĩ)' }
+      meaning: { vi: 'À, ừm... (nói lấp chỗ trống khi đang nghĩ)' }
     },
     {
       word: 'ご{注|ちゅう}{文|もん}は？',

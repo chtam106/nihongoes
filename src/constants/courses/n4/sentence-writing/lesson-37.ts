@@ -149,7 +149,7 @@ export const n4Lesson37SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'Đẹp quá nhỉ.' },
+      prompt: { vi: 'Đẹp quá nhỉ. (khen cảnh, hoa, tòa nhà, không dùng すてきですね)' },
       ja: 'きれいですね。'
     },
     {

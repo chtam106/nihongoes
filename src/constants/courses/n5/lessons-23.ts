@@ -155,14 +155,9 @@ export const n5Lesson23: Lesson = {
       meaning: { vi: 'nhiều lần (何回も 行きました: đã đi nhiều lần)' }
     },
     {
-      word: '{正|しょう}{月|がつ}',
-      partOfSpeech: 'noun',
-      meaning: { vi: 'Tết, năm mới (tháng Giêng), hay nói là お正月' }
-    },
-    {
       word: '{建|たて}{物|もの}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'tòa nhà, công trình' }
+      meaning: { vi: 'công trình xây dựng, nhà cửa (nói chung)' }
     },
     {
       word: '{外|がい}{国|こく}{人|じん}{登|とう}{録|ろく}{証|しょう}',

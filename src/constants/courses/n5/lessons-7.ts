@@ -183,12 +183,12 @@ export const n5Lesson7: Lesson = {
     {
       word: '{送|おく}ります',
       partOfSpeech: 'verb',
-      meaning: { vi: 'gửi' }
+      meaning: { vi: 'gửi (đồ, email, tiền cho ai)' }
     },
     {
       word: 'あげます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'cho, tặng' }
+      meaning: { vi: 'cho, tặng (tôi cho người khác, hoặc người này cho người kia)' }
     },
     {
       word: 'もらいます',
@@ -213,7 +213,7 @@ export const n5Lesson7: Lesson = {
     {
       word: '{習|なら}います',
       partOfSpeech: 'verb',
-      meaning: { vi: 'học, tập' }
+      meaning: { vi: 'học (có người dạy: học đàn, học tiếng Nhật với thầy)' }
     },
     {
       word: 'かけます',
@@ -253,7 +253,7 @@ export const n5Lesson7: Lesson = {
     {
       word: 'パソコン',
       partOfSpeech: 'noun',
-      meaning: { vi: 'personal computer - máy tính' }
+      meaning: { vi: 'personal computer - máy tính cá nhân' }
     },
     {
       word: 'ケータイ',
@@ -370,7 +370,7 @@ export const n5Lesson7: Lesson = {
     {
       word: 'すてきですね。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Hay nhỉ. / Đẹp nhỉ.' }
+      meaning: { vi: 'Đẹp quá nhỉ. (khen đồ vật, ảnh)' }
     },
     {
       word: 'いらっしゃい。',

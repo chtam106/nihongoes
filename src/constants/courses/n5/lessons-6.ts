@@ -220,7 +220,7 @@ export const n5Lesson6: Lesson = {
     {
       word: 'ちょっと',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'một chút' }
+      meaning: { vi: 'một chút, một lát (hay dùng khi nói chuyện)' }
     },
     {
       word: 'いつも',
@@ -248,7 +248,7 @@ export const n5Lesson6: Lesson = {
     {
       word: 'いいですね。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Được đấy nhỉ. / Hay quá.' }
+      meaning: { vi: 'Được đấy nhỉ. / Hay quá nhỉ. (tán thành lời rủ, hoặc khen điều vừa nghe)' }
     },
     {
       word: 'わかりました。',

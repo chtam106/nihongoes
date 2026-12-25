@@ -226,6 +226,8 @@ export type ReferenceCompareRow = {
   label: ViText;
   /** In column order. A missing last word shows as a dash. */
   words: VocabItem[];
+  /** Text of the last column in place of a word (how a number is put together). */
+  note?: ViText;
 };
 
 /** A titled group of supplementary vocabulary in the reference section. */
@@ -236,7 +238,7 @@ export type ReferenceVocabGroup = {
   items: VocabItem[];
   /** Shows a comparison table in place of the word grid. `items` still feeds the quiz and flashcards. */
   compare?: {
-    /** Row label column first, then the two word columns. */
+    /** Row label column first, then two word columns, or one and the rows' `note`. */
     columns: [ViText, ViText, ViText];
     rows: ReferenceCompareRow[];
   };

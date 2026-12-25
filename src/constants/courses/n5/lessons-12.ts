@@ -39,13 +39,13 @@ export const n5Lesson12: Lesson = {
       word: '{多|おお}い [{人|ひと}が～]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { vi: 'determiner' },
-      meaning: { vi: 'nhiều, đông (người, xe, đồ vật)' }
+      meaning: { vi: 'nhiều, đông (tả số lượng: người đông, xe nhiều)' }
     },
     {
       word: '{少|すく}ない [{人|ひと}が～]',
       partOfSpeech: 'adjective',
       meaningPartOfSpeech: { vi: 'determiner' },
-      meaning: { vi: 'ít (người, xe, đồ vật)' }
+      meaning: { vi: 'ít, không nhiều (tả số lượng: người ít, xe ít)' }
     },
     {
       word: '{暖|あたた}かい／{温|あたた}かい',

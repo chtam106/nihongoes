@@ -93,7 +93,7 @@ export const n5Lesson2: Lesson = {
     {
       word: 'カード',
       partOfSpeech: 'noun',
-      meaning: { vi: 'card - thẻ (thẻ tín dụng, thẻ ngân hàng...)' }
+      meaning: { vi: 'card - thẻ (nói chung), thẻ tín dụng' }
     },
     {
       word: 'テレホンカード',
@@ -168,7 +168,7 @@ export const n5Lesson2: Lesson = {
     {
       word: 'コンピューター',
       partOfSpeech: 'noun',
-      meaning: { vi: 'computer - máy tính' }
+      meaning: { vi: 'computer - máy tính (nói chung)' }
     },
     {
       word: '{車|くるま}',
@@ -237,7 +237,7 @@ export const n5Lesson2: Lesson = {
     {
       word: '{違|ちが}います',
       partOfSpeech: 'verb',
-      meaning: { vi: 'không phải, không đúng; khác nhau' }
+      meaning: { vi: 'không phải, sai rồi; khác nhau' }
     },
     {
       word: '〜{語|ご}',

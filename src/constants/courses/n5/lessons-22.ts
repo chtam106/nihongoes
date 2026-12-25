@@ -82,7 +82,7 @@ export const n5Lesson22: Lesson = {
     {
       word: 'うーん',
       partOfSpeech: 'interjection',
-      meaning: { vi: 'ừm, để xem (suy nghĩ)' }
+      meaning: { vi: 'Ừm... (phân vân, thấy khó quyết)' }
     },
     {
       word: 'ダイニングキッチン',
@@ -142,7 +142,7 @@ export const n5Lesson22: Lesson = {
     {
       word: 'では',
       partOfSpeech: 'conjunction',
-      meaning: { vi: 'vậy thì, thế thì' }
+      meaning: { vi: 'vậy thì, thế thì (cách nói trang trọng)' }
     }
   ],
   phrases: [
@@ -159,7 +159,7 @@ export const n5Lesson22: Lesson = {
     {
       word: 'えーと',
       partOfSpeech: 'interjection',
-      meaning: { vi: 'ừ, à (khi đang nghĩ)' }
+      meaning: { vi: 'À, ừm... (nói lấp chỗ trống khi đang nghĩ)' }
     },
     {
       word: 'お{探|さが}しですか？',

@@ -103,7 +103,7 @@ export const n5Lesson24: Lesson = {
       word: '{全|ぜん}{部|ぶ}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: { vi: 'pronoun' },
-      meaning: { vi: 'tất cả, toàn bộ' }
+      meaning: { vi: 'tất cả, toàn bộ (đồ vật, sự việc)' }
     },
     {
       word: '{自|じ}{分|ぶん}で',
@@ -113,7 +113,7 @@ export const n5Lesson24: Lesson = {
     {
       word: 'ほかに',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'ngoài ra, thêm nữa' }
+      meaning: { vi: 'ngoài ra còn (ai, gì) khác' }
     },
     {
       word: 'ワゴン{車|しゃ}',

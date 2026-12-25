@@ -93,7 +93,7 @@ export const n4Lesson36: Lesson = {
     {
       word: '{必|かなら}ず',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'nhất định' }
+      meaning: { vi: 'nhất định, thế nào cũng phải (không có ngoại lệ)' }
     },
     {
       word: '{絶|ぜっ}{対|たい}に',

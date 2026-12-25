@@ -168,7 +168,7 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'Hay nhỉ. / Đẹp nhỉ. (khen một món đồ, không dùng いいですね)' },
+      prompt: { vi: 'Đẹp quá nhỉ. (khen đồ vật, ảnh, không dùng いいですね)' },
       ja: 'すてきですね。'
     },
     {

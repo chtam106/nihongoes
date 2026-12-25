@@ -223,7 +223,7 @@ export const n5Lesson16: Lesson = {
     {
       word: 'キャッシュカード',
       partOfSpeech: 'noun',
-      meaning: { vi: 'cash card - thẻ ATM' }
+      meaning: { vi: 'cash card - thẻ ATM (để rút tiền)' }
     },
     {
       word: '{暗|あん}{証|しょう}{番|ばん}{号|ごう}',
@@ -256,7 +256,7 @@ export const n5Lesson16: Lesson = {
     {
       word: 'すごいですね。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Giỏi quá!/Hay quá!' }
+      meaning: { vi: 'Giỏi quá! / Đáng nể thật! (thán phục)' }
     },
     {
       word: 'いいえ、まだまだです。',
@@ -371,7 +371,7 @@ export const n5Lesson16: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'トムさんは{日|に}{本|ほん}{語|ご}が{上|じょう}{手|ず}ですね。すごいですね。',
-          meaning: { vi: 'Tom giỏi tiếng Nhật nhỉ. Hay quá!' }
+          meaning: { vi: 'Tom giỏi tiếng Nhật nhỉ. Đáng nể thật!' }
         },
         {
           speakerId: 'tom',

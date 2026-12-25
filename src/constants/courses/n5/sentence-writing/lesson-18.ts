@@ -177,7 +177,7 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
       ja: 'へえ。'
     },
     {
-      prompt: { vi: 'Hay thật nhỉ.' },
+      prompt: { vi: 'Chuyện đó thú vị thật nhỉ.' },
       ja: 'それは{面|おも}{白|しろ}いですね。'
     },
     {

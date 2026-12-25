@@ -187,7 +187,7 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
       ja: 'お{元|げん}{気|き}ですか？'
     },
     {
-      prompt: { vi: 'Ừm... / Để tôi xem nào... (khi suy nghĩ câu trả lời)' },
+      prompt: { vi: 'Để tôi xem nào... (được hỏi, đang nghĩ câu trả lời)' },
       ja: 'そうですね。'
     },
     {

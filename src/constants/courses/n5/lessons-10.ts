@@ -128,7 +128,7 @@ export const n5Lesson10: Lesson = {
     {
       word: 'ビル',
       partOfSpeech: 'noun',
-      meaning: { vi: 'building - tòa nhà' }
+      meaning: { vi: 'building - tòa nhà cao tầng' }
     },
     {
       word: '{ATM|エーティーエム}',

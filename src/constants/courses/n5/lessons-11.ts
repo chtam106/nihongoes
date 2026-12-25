@@ -236,7 +236,7 @@ export const n5Lesson11: Lesson = {
       word: '～ぐらい',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: { vi: 'adverb' },
-      meaning: { vi: 'khoảng ~' }
+      meaning: { vi: 'khoảng ~ (số lượng, thời gian kéo dài: khoảng 3 tiếng, khoảng 10 người)' }
     },
     {
       word: 'どのくらい',
@@ -251,7 +251,7 @@ export const n5Lesson11: Lesson = {
     {
       word: 'みんな',
       partOfSpeech: 'pronoun',
-      meaning: { vi: 'tất cả, mọi người' }
+      meaning: { vi: 'mọi người, tất cả (thường nói về người, cách nói thân mật)' }
     },
     {
       word: '～だけ',

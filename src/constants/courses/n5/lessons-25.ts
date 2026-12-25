@@ -96,7 +96,7 @@ export const n5Lesson25: Lesson = {
       word: 'こと',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'việc, chuyện (～の こと: việc, chuyện về ～; cũng đứng sau động từ để biến nó thành danh từ)'
+        vi: 'việc, chuyện (家族の こと: chuyện về gia đình; cũng đứng sau động từ để biến nó thành danh từ)'
       }
     },
     {
