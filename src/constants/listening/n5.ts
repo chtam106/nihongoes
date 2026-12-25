@@ -13,7 +13,7 @@ export const N5_LISTENING: ListeningExercise[] = [
     id: 'phone-call',
     kind: 'phone',
     title: { vi: 'Gọi điện thoại' },
-    intro: { vi: 'Yamashita gọi điện cho Tanaka để hỏi về bữa tiệc takoyaki hôm Chủ nhật.' },
+    intro: { vi: 'Yamashita gọi điện cho Tanaka để hỏi về bữa tiệc takoyaki hôm chủ nhật.' },
     speakers: [
       { id: 'tanaka', name: '{田|た}{中|なか}', gender: 'female', voice: 107 },
       { id: 'yamashita', name: '{山|やま}{下|した}', gender: 'male', voice: 11 }
@@ -37,7 +37,7 @@ export const N5_LISTENING: ListeningExercise[] = [
       {
         speakerId: 'yamashita',
         ja: '{日|にち}{曜|よう}{日|び}の たこやきパーティーは、{何|なん}{時|じ}からですか。',
-        translation: { vi: 'Tiệc takoyaki hôm Chủ nhật bắt đầu từ mấy giờ?' }
+        translation: { vi: 'Tiệc takoyaki hôm chủ nhật bắt đầu từ mấy giờ?' }
       },
       {
         speakerId: 'tanaka',
@@ -114,7 +114,7 @@ export const N5_LISTENING: ListeningExercise[] = [
       {
         speakerId: 'yamashita',
         ja: 'じゃあ、{日|にち}{曜|よう}{日|び}に。',
-        translation: { vi: 'Vậy hẹn Chủ nhật nhé.' }
+        translation: { vi: 'Vậy hẹn chủ nhật nhé.' }
       },
       {
         speakerId: 'tanaka',
@@ -170,7 +170,7 @@ export const N5_LISTENING: ListeningExercise[] = [
     id: 'store-announcement',
     kind: 'announcement',
     title: { vi: 'Thông báo ở cửa hàng bách hóa' },
-    intro: { vi: 'Thông báo trên loa của cửa hàng bách hóa Sakura vào một ngày thứ Bảy.' },
+    intro: { vi: 'Thông báo trên loa của cửa hàng bách hóa Sakura vào một ngày thứ bảy.' },
     speakers: [{ id: 'announcer', name: 'アナウンス', gender: 'female', voice: 10 }],
     lines: [
       {
@@ -183,7 +183,7 @@ export const N5_LISTENING: ListeningExercise[] = [
       {
         speakerId: 'announcer',
         ja: 'きょうは {土|ど}{曜|よう}{日|び}ですから、いろいろな ものが {安|やす}いです。',
-        translation: { vi: 'Hôm nay là thứ Bảy nên nhiều món hàng đang giảm giá.' }
+        translation: { vi: 'Hôm nay là thứ bảy nên nhiều món hàng đang giảm giá.' }
       },
       {
         speakerId: 'announcer',

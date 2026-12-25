@@ -129,7 +129,7 @@ export const n5MockTest3: MockTest = {
               choices: ['士よう日', '上よう日', '土よう日', '工よう日'],
               answer: 2,
               explanation: {
-                vi: 'どようび (thứ Bảy) viết là 土よう日. Chữ 土 có nét ngang dưới dài hơn, còn 士 có nét ngang trên dài hơn.'
+                vi: 'どようび (thứ bảy) viết là 土よう日. Chữ 土 có nét ngang dưới dài hơn, còn 士 có nét ngang trên dài hơn.'
               }
             },
             {
@@ -588,7 +588,7 @@ export const n5MockTest3: MockTest = {
               ],
               answer: 3,
               explanation: {
-                vi: 'Tour chùa vào thứ Bảy, tour núi không có bữa trưa, tour biển giá 6.500 yên. Tour sở thú vào Chủ Nhật, 4.500 yên và có bữa trưa.'
+                vi: 'Tour chùa vào thứ bảy, tour núi không có bữa trưa, tour biển giá 6.500 yên. Tour sở thú vào chủ nhật, 4.500 yên và có bữa trưa.'
               }
             }
           ]
@@ -788,7 +788,7 @@ export const n5MockTest3: MockTest = {
               choices: ['げつようび', 'かようび', 'すいようび', 'もくようび'],
               answer: 1,
               explanation: {
-                vi: 'Thứ Hai trường nghỉ nên nộp vào thứ Ba. Thứ Năm là ngày giáo viên trả bài.'
+                vi: 'Thứ hai trường nghỉ nên nộp vào thứ ba. Thứ năm là ngày giáo viên trả bài.'
               }
             },
             {

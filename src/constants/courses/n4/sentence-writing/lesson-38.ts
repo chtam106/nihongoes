@@ -100,7 +100,7 @@ export const n4Lesson38SentenceWriting: LessonSentenceWriting = {
           ja: 'あしたの {授|じゅ}{業|ぎょう}が {休|やす}みな のを {知|し}っていますか。'
         },
         {
-          prompt: { vi: 'Anh có biết chị Yamada đang nằm viện không?' },
+          prompt: { vi: 'Anh có biết anh Yamada đang nằm viện không?' },
           ja: '{山|やま}{田|だ}さんが {入|にゅう}{院|いん}している のを {知|し}っていますか。'
         },
         {

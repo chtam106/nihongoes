@@ -87,7 +87,7 @@ export const n4Lesson31SentenceWriting: LessonSentenceWriting = {
           ja: '{結|けっ}{婚|こん}{式|しき}は 6{月|がつ}の {予|よ}{定|てい}です。'
         },
         {
-          prompt: { vi: 'Buổi thuyết trình dự kiến vào thứ Sáu tuần sau.' },
+          prompt: { vi: 'Buổi thuyết trình dự kiến vào thứ sáu tuần sau.' },
           ja: '{発|はっ}{表|ぴょう}は {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び}の {予|よ}{定|てい}です。'
         },
         {

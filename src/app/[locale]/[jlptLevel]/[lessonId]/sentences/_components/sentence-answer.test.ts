@@ -742,6 +742,64 @@ describe('isSentenceCorrect', () => {
     ).toBe(true);
   });
 
+  it('takes 直接 and なかなか before or after the phrase next to them', () => {
+    const parts = [
+      { base: '事', reading: 'じ' },
+      { base: '務', reading: 'む' },
+      { base: '所', reading: 'しょ' },
+      { base: '直', reading: 'ちょく' },
+      { base: '接', reading: 'せつ' },
+      { base: '持', reading: 'も' },
+      { base: '行', reading: 'い' }
+    ];
+    const answer = '事務所へ直接持って行ってください。';
+    expect(isSentenceCorrect('直接事務所へ持って行ってください', answer, parts)).toBe(true);
+    expect(isSentenceCorrect('ちょくせつじむしょに持っていってください', answer, parts)).toBe(true);
+    expect(isSentenceCorrect('事務所へ持って直接行ってください', answer, parts)).toBe(false);
+    expect(isSentenceCorrect('なかなかバスが来ません', 'バスがなかなか来ません。')).toBe(true);
+  });
+
+  it('takes a statement with or without よ, unless the prompt asks for it', () => {
+    const anytime = 'いつがいいですか？……いつでもいいですよ。';
+    const prompt = 'Lúc nào thì được? ...Lúc nào cũng được.';
+    expect(isSentenceCorrect('いつがいいですか。いつでもいいです。', anytime, [], prompt)).toBe(
+      true
+    );
+    expect(isSentenceCorrect('ここは駅ですよ', 'ここは駅です。')).toBe(true);
+    expect(isSentenceCorrect('ここは駅です', 'ここは駅ですよ。', [], 'Đây là nhà ga đấy.')).toBe(
+      false
+    );
+    expect(isSentenceCorrect('ここは駅ですよか', 'ここは駅ですか？')).toBe(false);
+  });
+
+  it.each([
+    'ありがとうございました。',
+    '船便でお願いします。',
+    'お先に 失礼します。',
+    'お疲れさまでした。',
+    'いろいろお世話になりました。',
+    'かしこまりました。',
+    'いただきます。',
+    'どうもすみません。'
+  ])('takes no よ after the set phrase %s', (phrase) => {
+    expect(isSentenceCorrect(phrase, phrase)).toBe(true);
+    expect(isSentenceCorrect(phrase.replace('。', 'よ。'), phrase)).toBe(false);
+  });
+
+  it('takes はい or ええ for "Vâng"', () => {
+    const answer = '行きますか？……はい、行きます。';
+    const prompt = 'Anh đi không? ...Vâng, tôi đi.';
+    expect(isSentenceCorrect('行きますか。ええ、行きます。', answer, [], prompt)).toBe(true);
+    expect(isSentenceCorrect('行きますか。いいえ、行きます。', answer, [], prompt)).toBe(false);
+  });
+
+  it('takes 片付 for 片づ', () => {
+    const parts = [{ base: '片', reading: 'かた' }];
+    expect(isSentenceCorrect('片付かないんです', '片づかないんです。', parts)).toBe(true);
+    expect(isSentenceCorrect('かたづかないんです', '片づかないんです。', parts)).toBe(true);
+    expect(isSentenceCorrect('片付けます', '片づきます。', parts)).toBe(false);
+  });
+
   it('ignores upper and lower case in Latin words', () => {
     const answer = '「hand」は日本語で何ですか？';
     expect(isSentenceCorrect('「Hand」は日本語で何ですか', answer)).toBe(true);

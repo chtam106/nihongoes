@@ -6,7 +6,7 @@ export const n5Lesson15SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-ても いいですか / V-ても いいです',
       items: [
         {
-          prompt: { vi: 'Tôi xem ca-ta-lô này được không?' },
+          prompt: { vi: 'Tôi xem catalog này được không?' },
           ja: 'このカタログを{見|み}てもいいですか？'
         },
         {
@@ -145,7 +145,7 @@ export const n5Lesson15SentenceWriting: LessonSentenceWriting = {
           ja: 'ここに{住|じゅう}{所|しょ}を{書|か}いてください。'
         },
         {
-          prompt: { vi: 'Hãy để ca-ta-lô lên kệ này.' },
+          prompt: { vi: 'Hãy để catalog lên kệ này.' },
           ja: 'この{棚|たな}にカタログを{置|お}いてください。'
         },
         {

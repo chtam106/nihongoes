@@ -415,7 +415,7 @@ export const n5MockTest1: MockTest = {
               choices: ['{食|た}べます', '{食|た}べません', '{食|た}べましょう', '{食|た}べました'],
               answer: 3,
               explanation: {
-                vi: 'Việc xảy ra thứ Bảy tuần trước và câu sau là おいしかったです, nên dùng quá khứ: たべました.'
+                vi: 'Việc xảy ra thứ bảy tuần trước và câu sau là おいしかったです, nên dùng quá khứ: たべました.'
               }
             },
             {
@@ -429,7 +429,7 @@ export const n5MockTest1: MockTest = {
               ],
               answer: 0,
               explanation: {
-                vi: 'こんどの どようび là thứ Bảy sắp tới, nên nói mong muốn trong tương lai: いきたいです.'
+                vi: 'こんどの どようび là thứ bảy sắp tới, nên nói mong muốn trong tương lai: いきたいです.'
               }
             }
           ]
@@ -557,7 +557,7 @@ export const n5MockTest1: MockTest = {
               choices: ['テニス', 'ヨガ', 'プール', 'ダンス'],
               answer: 2,
               explanation: {
-                vi: 'Thứ Tư lúc 7 giờ tối hồ bơi vẫn mở (chỉ nghỉ thứ Hai). Tennis nghỉ thứ Tư, yoga chỉ có thứ Ba và thứ Năm, còn lớp nhảy thứ Tư kết thúc lúc 6 giờ.'
+                vi: 'Thứ tư lúc 7 giờ tối hồ bơi vẫn mở (chỉ nghỉ thứ hai). Tennis nghỉ thứ tư, yoga chỉ có thứ ba và thứ năm, còn lớp nhảy thứ tư kết thúc lúc 6 giờ.'
               }
             }
           ]
@@ -796,7 +796,7 @@ export const n5MockTest1: MockTest = {
               ],
               answer: 2,
               explanation: {
-                vi: 'Thứ Bảy này chị ấy đi làm thêm, Chủ nhật trời mưa, nên hẹn thứ Bảy tuần sau.'
+                vi: 'Thứ bảy này chị ấy đi làm thêm, chủ nhật trời mưa, nên hẹn thứ bảy tuần sau.'
               }
             }
           ]

@@ -59,7 +59,7 @@ export const N5_LISTENING_PART_2: ListeningExercise[] = [
       {
         speakerId: 'yuki',
         ja: 'それから、{火|か}{曜|よう}{日|び}と {木|もく}{曜|よう}{日|び}は、{英|えい}{語|ご}の きょうしつへ {行|い}きます。',
-        translation: { vi: 'Sau đó, thứ Ba và thứ Năm tôi đi học lớp tiếng Anh.' }
+        translation: { vi: 'Sau đó, thứ ba và thứ năm tôi đi học lớp tiếng Anh.' }
       },
       {
         speakerId: 'yuki',
@@ -642,7 +642,7 @@ export const N5_LISTENING_PART_2: ListeningExercise[] = [
       {
         speakerId: 'announcer',
         ja: 'きょうは {木|もく}{曜|よう}{日|び}です。{今|いま}、{東|とう}{京|きょう}は とても いい {天|てん}{気|き}ですね。',
-        translation: { vi: 'Hôm nay là thứ Năm. Hiện giờ ở Tokyo trời rất đẹp.' }
+        translation: { vi: 'Hôm nay là thứ năm. Hiện giờ ở Tokyo trời rất đẹp.' }
       },
       {
         speakerId: 'announcer',
@@ -657,7 +657,7 @@ export const N5_LISTENING_PART_2: ListeningExercise[] = [
       {
         speakerId: 'announcer',
         ja: 'あしたの {金|きん}{曜|よう}{日|び}は、{一|いち}{日|にち} {雨|あめ}でしょう。',
-        translation: { vi: 'Ngày mai, thứ Sáu, trời mưa cả ngày.' }
+        translation: { vi: 'Ngày mai, thứ sáu, trời mưa cả ngày.' }
       },
       {
         speakerId: 'announcer',
@@ -674,17 +674,17 @@ export const N5_LISTENING_PART_2: ListeningExercise[] = [
       {
         speakerId: 'announcer',
         ja: '{土|ど}{曜|よう}{日|び}の {朝|あさ}、{雨|あめ}は やみます。でも、まだ くもって います。',
-        translation: { vi: 'Sáng thứ Bảy mưa sẽ tạnh, nhưng trời vẫn còn nhiều mây.' }
+        translation: { vi: 'Sáng thứ bảy mưa sẽ tạnh, nhưng trời vẫn còn nhiều mây.' }
       },
       {
         speakerId: 'announcer',
         ja: '{日|にち}{曜|よう}{日|び}は {朝|あさ}から はれます！あたたかい {一|いち}{日|にち}に なるでしょう。',
-        translation: { vi: 'Chủ Nhật trời nắng ngay từ sáng! Đó sẽ là một ngày ấm áp.' }
+        translation: { vi: 'Chủ nhật trời nắng ngay từ sáng! Đó sẽ là một ngày ấm áp.' }
       },
       {
         speakerId: 'announcer',
         ja: 'せんたくや さんぽは、{日|にち}{曜|よう}{日|び}が いちばん いいですね。',
-        translation: { vi: 'Giặt giũ hay đi dạo thì Chủ Nhật là hợp nhất.' }
+        translation: { vi: 'Giặt giũ hay đi dạo thì chủ nhật là hợp nhất.' }
       },
       {
         speakerId: 'announcer',

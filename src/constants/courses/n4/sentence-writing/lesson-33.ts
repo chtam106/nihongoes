@@ -117,7 +117,7 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting = {
           ja: '{係|かかり}の {人|ひと}が、{式|しき}は 10{分|ぷん}ほどで {始|はじ}まると {言|い}っていました。'
         },
         {
-          prompt: { vi: 'Thầy giáo nói hạn nộp báo cáo là thứ Sáu.' },
+          prompt: { vi: 'Thầy giáo nói hạn nộp báo cáo là thứ sáu.' },
           ja: '{先|せん}{生|せい}が、レポートの {締|し}め{切|き}りは {金|きん}{曜|よう}{日|び}だと {言|い}っていました。'
         },
         {

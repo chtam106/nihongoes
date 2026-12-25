@@ -28,6 +28,8 @@
     "download:audio": "node scripts/download-kana-audio.mjs",
     "download:audio:force": "node scripts/download-kana-audio.mjs --force",
     "lesson:learners": "tsx scripts/lesson-learner-check.ts",
+    "lesson:grade": "tsx scripts/lesson-grade.ts",
+    "lesson:taught": "tsx scripts/lesson-taught.ts",
     "google:audio": "tsx scripts/google-audio.ts",
     "elevenlabs:audio": "tsx scripts/elevenlabs-audio.ts",
     "voicevox:audio": "tsx scripts/voicevox-audio.ts",

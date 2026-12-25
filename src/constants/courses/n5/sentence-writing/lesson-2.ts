@@ -102,7 +102,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
           ja: 'このカードは{何|なん}ですか？'
         },
         {
-          prompt: { vi: 'Đó là cái gì vậy? ...Là sô-cô-la Nhật.' },
+          prompt: { vi: 'Đó là cái gì vậy? ...Là sô cô la Nhật.' },
           ja: 'それは{何|なん}ですか？……{日|に}{本|ほん}のチョコレートです。'
         }
       ]
@@ -128,7 +128,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
           ja: 'それは{田|た}{中|なか}さんのかばんですか？……いいえ、{違|ちが}います。'
         },
         {
-          prompt: { vi: 'Đó là đĩa CD à? ...Không, là băng cát-xét.' },
+          prompt: { vi: 'Đó là đĩa CD à? ...Không, là băng cassette.' },
           ja: 'それは{CD|シーディー}ですか？……いいえ、テープです。'
         }
       ]
@@ -166,7 +166,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
           ja: 'これはお{土|み}{産|やげ}です。'
         },
         {
-          prompt: { vi: 'Sô-cô-la này là quà.' },
+          prompt: { vi: 'Sô cô la này là quà.' },
           ja: 'このチョコレートはお{土|み}{産|やげ}です。'
         },
         {
@@ -199,8 +199,8 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
           ja: 'これは{日|に}{本|ほん}{語|ご}の{辞|じ}{書|しょ}です。……そうですか。'
         },
         {
-          prompt: { vi: 'Anh Yamada là nhân viên ngân hàng. ...Thế à.' },
-          ja: '{山|やま}{田|だ}さんは{銀|ぎん}{行|こう}{員|いん}です。……そうですか。'
+          prompt: { vi: 'Anh Wang là bác sĩ. ...Thế à.' },
+          ja: 'ワンさんは{医|い}{者|しゃ}です。……そうですか。'
         },
         {
           prompt: { vi: 'Đây là chìa khóa của anh Alex. ...Thế à.' },

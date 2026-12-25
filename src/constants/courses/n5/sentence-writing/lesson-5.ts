@@ -71,7 +71,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
           ja: 'きのう、バスで{学|がっ}{校|こう}へ{行|い}きました。'
         },
         {
-          prompt: { vi: 'Tối nào tôi cũng về nhà bằng tắc-xi.' },
+          prompt: { vi: 'Tối nào tôi cũng về nhà bằng taxi.' },
           ja: '{毎|まい}{晩|ばん}、タクシーで{家|うち}へ{帰|かえ}ります。'
         },
         {

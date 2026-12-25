@@ -445,7 +445,7 @@ export const n4Lesson36: Lesson = {
       flashcardSentences: [
         {
           ja: 'きょうは {日|にち}{曜|よう}{日|び}だから、{銀|ぎん}{行|こう}は {休|やす}みです。',
-          meaning: { vi: 'Hôm nay là Chủ nhật nên ngân hàng nghỉ.' }
+          meaning: { vi: 'Hôm nay là chủ nhật nên ngân hàng nghỉ.' }
         }
       ],
       clozes: [

@@ -73,31 +73,33 @@ Put them in `.env.local` (git-ignored; never commit real values). All are option
 
 ## Available Scripts
 
-| Script                    | Description                                          |
-| ------------------------- | ---------------------------------------------------- |
-| `pnpm dev`                | Next.js dev server, opens the browser                |
-| `pnpm build`              | Next.js production build                             |
-| `pnpm start`              | Serve the production build (`next start`)            |
-| `pnpm analyze`            | Next.js bundle analysis                              |
-| `pnpm check`              | Typecheck + lint + stylelint + format check          |
-| `pnpm typecheck`          | TypeScript check (`tsc --noEmit`)                    |
-| `pnpm lint` / `lint:fix`  | ESLint                                               |
-| `pnpm lint:style`         | Stylelint for CSS                                    |
-| `pnpm format`             | Prettier write                                       |
-| `pnpm format:check`       | Verify formatting                                    |
-| `pnpm test`               | Vitest unit tests                                    |
-| `pnpm test:coverage`      | Vitest with coverage                                 |
-| `pnpm test:e2e`           | Playwright e2e tests                                 |
-| `pnpm lighthouse:mobile`  | Lighthouse mobile audit                              |
-| `pnpm lighthouse:desktop` | Lighthouse desktop audit                             |
-| `pnpm storybook`          | Storybook dev server                                 |
-| `pnpm download:audio`     | Download kana audio assets                           |
-| `pnpm lesson:learners`    | Write lesson pages for the learner agents            |
-| `pnpm google:audio`       | Make Google TTS clips: vocab, phrases, kanji         |
-| `pnpm elevenlabs:audio`   | Make ElevenLabs dialogue clips (not on the site yet) |
-| `pnpm voicevox:audio`     | Make VOICEVOX clips for lesson Japanese              |
-| `pnpm voicevox:upload`    | Upload new or changed clips to R2                    |
-| `pnpm voicevox:serve`     | Serve the clips locally on port 5055                 |
+| Script                          | Description                                                                                    |
+| ------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `pnpm dev`                      | Next.js dev server, opens the browser                                                          |
+| `pnpm build`                    | Next.js production build                                                                       |
+| `pnpm start`                    | Serve the production build (`next start`)                                                      |
+| `pnpm analyze`                  | Next.js bundle analysis                                                                        |
+| `pnpm check`                    | Typecheck + lint + stylelint + format check                                                    |
+| `pnpm typecheck`                | TypeScript check (`tsc --noEmit`)                                                              |
+| `pnpm lint` / `lint:fix`        | ESLint                                                                                         |
+| `pnpm lint:style`               | Stylelint for CSS                                                                              |
+| `pnpm format`                   | Prettier write                                                                                 |
+| `pnpm format:check`             | Verify formatting                                                                              |
+| `pnpm test`                     | Vitest unit tests                                                                              |
+| `pnpm test:coverage`            | Vitest with coverage                                                                           |
+| `pnpm test:e2e`                 | Playwright e2e tests                                                                           |
+| `pnpm lighthouse:mobile`        | Lighthouse mobile audit                                                                        |
+| `pnpm lighthouse:desktop`       | Lighthouse desktop audit                                                                       |
+| `pnpm storybook`                | Storybook dev server                                                                           |
+| `pnpm download:audio`           | Download kana audio assets                                                                     |
+| `pnpm lesson:learners`          | Write lesson pages for the learner agents                                                      |
+| `pnpm lesson:grade N [--stdin]` | Lists the sentence writing prompts of a lesson, or grades sentences with the check of the site |
+| `pnpm lesson:taught`            | List the words and grammar taught before a lesson                                              |
+| `pnpm google:audio`             | Make Google TTS clips: vocab, phrases, kanji                                                   |
+| `pnpm elevenlabs:audio`         | Make ElevenLabs dialogue clips (not on the site yet)                                           |
+| `pnpm voicevox:audio`           | Make VOICEVOX clips for lesson Japanese                                                        |
+| `pnpm voicevox:upload`          | Upload new or changed clips to R2                                                              |
+| `pnpm voicevox:serve`           | Serve the clips locally on port 5055                                                           |
 
 ## Project Structure
 
