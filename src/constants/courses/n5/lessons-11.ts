@@ -468,7 +468,7 @@ export const n5Lesson11: Lesson = {
           meaning: { vi: 'Cho tôi 5 con tem.' }
         },
         {
-          before: 'うちに{車|くるま}が{2|に}',
+          before: '{家|うち}に{車|くるま}が{2|に}',
           answer: '{台|だい}',
           after: 'あります。',
           distractors: ['{枚|まい}', '{人|にん}', 'つ'],
@@ -579,7 +579,7 @@ export const n5Lesson11: Lesson = {
       pattern: 'どのくらい / 〜ぐらい / かかります',
       flashcardSentences: [
         {
-          ja: 'うちから{駅|えき}まで{10分|じゅっぷん}ぐらいかかります。',
+          ja: '{家|うち}から{駅|えき}まで{10分|じゅっぷん}ぐらいかかります。',
           meaning: { vi: 'Từ nhà tôi đến nhà ga mất khoảng 10 phút.' }
         },
         {

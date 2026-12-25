@@ -244,6 +244,62 @@ describe('isSentenceCorrect', () => {
     expect(isSentenceCorrect('本はこれです', '私の本はこれです。')).toBe(false);
   });
 
+  it('accepts 今朝 for けさ', () => {
+    expect(isSentenceCorrect('今朝は食べませんでした', 'けさは食べませんでした。')).toBe(true);
+    expect(isSentenceCorrect('今日は食べませんでした', 'けさは食べませんでした。')).toBe(false);
+  });
+
+  it('accepts 履いて for はいて', () => {
+    const answer = '新しい靴をはいて出かけます。';
+
+    expect(isSentenceCorrect('新しい靴を履いて出かけます', answer)).toBe(true);
+    expect(isSentenceCorrect('新しい靴を着て出かけます', answer)).toBe(false);
+
+    const ruby = [{ base: '履', reading: 'は' }];
+    expect(isSentenceCorrect('ズボンを履いてみます', 'ズボンを履いてみます。', ruby)).toBe(true);
+    expect(isSentenceCorrect('ズボンをはいてみます', 'ズボンを履いてみます。', ruby)).toBe(true);
+  });
+
+  it('accepts 散歩をします after another verb, but not a second object', () => {
+    const answer = '帽子をかぶって散歩します。';
+
+    expect(isSentenceCorrect('帽子をかぶって散歩をします', answer)).toBe(true);
+    expect(isSentenceCorrect('帽子をかぶって散歩します', answer)).toBe(true);
+    expect(isSentenceCorrect('公園を散歩をします', '公園を散歩します。')).toBe(false);
+    expect(isSentenceCorrect('犬の散歩します', '犬の散歩をします。')).toBe(false);
+  });
+
+  it('accepts 時 for とき after a clause or a noun', () => {
+    expect(isSentenceCorrect('暇な時、本を読みます', '暇なとき、本を読みます。')).toBe(true);
+    expect(isSentenceCorrect('暇なとき、本を読みます', '暇なとき、本を読みます。')).toBe(true);
+    expect(isSentenceCorrect('学生の時、行きました', '学生のとき、行きました。')).toBe(true);
+    expect(isSentenceCorrect('国へ行く時、買います', '国へ行くとき、買います。')).toBe(true);
+    expect(isSentenceCorrect('薬を飲んだ時、寝ます', '薬を飲んだとき、寝ます。')).toBe(true);
+    expect(isSentenceCorrect('物を選ぶ時は、見ます', '物を選ぶときは、見ます。')).toBe(true);
+    expect(isSentenceCorrect('暇の時、本を読みます', '暇なとき、本を読みます。')).toBe(false);
+    expect(isSentenceCorrect('時どき本を読みます', 'ときどき本を読みます。')).toBe(false);
+  });
+
+  it('accepts 分かる, 子供 and 下さい, but keeps 分 for minutes', () => {
+    expect(isSentenceCorrect('道が分からない', '道がわからない。')).toBe(true);
+    expect(isSentenceCorrect('分かりました', 'わかりました。')).toBe(true);
+    expect(isSentenceCorrect('子供がいます', '子どもがいます。')).toBe(true);
+    expect(isSentenceCorrect('見て下さい', '見てください。')).toBe(true);
+
+    const minutes = [{ base: '10分', reading: 'じゅっぷん' }];
+    expect(isSentenceCorrect('10分かかります', '10分かかります。', minutes)).toBe(true);
+    expect(isSentenceCorrect('10分から', '10分から。', minutes)).toBe(true);
+  });
+
+  it('accepts いえ for 家 read うち, but not うち for いえ', () => {
+    const home = [{ base: '家', reading: 'うち' }];
+    const house = [{ base: '家', reading: 'いえ' }];
+
+    expect(isSentenceCorrect('いえへ帰ります', '家へ帰ります。', home)).toBe(true);
+    expect(isSentenceCorrect('うちへ帰ります', '家へ帰ります。', home)).toBe(true);
+    expect(isSentenceCorrect('うちを買います', '家を買います。', house)).toBe(false);
+  });
+
   it('accepts 昨日 for きのう and では for じゃ', () => {
     const answer = 'きのうは静かじゃありませんでした。';
 
@@ -387,12 +443,303 @@ describe('isSentenceCorrect', () => {
     );
   });
 
+  it('accepts は after 来週 and 最近 at the start, and leaves other places alone', () => {
+    expect(isSentenceCorrect('最近は物価が高いと思います', '最近、物価が高いと思います。')).toBe(
+      true
+    );
+    const concert = '来週、美術館でコンサートがあります。';
+
+    expect(isSentenceCorrect('来週は美術館でコンサートがあります', concert)).toBe(true);
+    expect(isSentenceCorrect('来週が美術館でコンサートがあります', concert)).toBe(false);
+    expect(isSentenceCorrect('来週は試験があります', '来週の試験があります。')).toBe(false);
+  });
+
+  it('accepts アルバイトする and 漫画', () => {
+    const answer = 'マリアさんはアルバイトをすると言いました。';
+
+    expect(isSentenceCorrect('マリアさんはアルバイトすると言いました', answer)).toBe(true);
+    expect(isSentenceCorrect('マリアさんはアルバイトがすると言いました', answer)).toBe(false);
+    expect(isSentenceCorrect('漫画が好きでしょう', 'マンガが好きでしょう？')).toBe(true);
+  });
+
   it('rejects 私は where the speaker is not the topic', () => {
     expect(isSentenceCorrect('私は3時です', '3時です。', [], 'Bây giờ là 3 giờ.')).toBe(false);
     expect(
       isSentenceCorrect('私はこれは本です', 'これは本です。', [], 'Tôi nghĩ đây là sách.')
     ).toBe(false);
     expect(isSentenceCorrect('私は休みます', '休みます。', [], 'Hôm nay mẹ tôi nghỉ.')).toBe(false);
+  });
+
+  it('accepts は for the giver and leaves 私に free with くれます', () => {
+    const answer = '母が私に弁当をくれました。';
+
+    expect(isSentenceCorrect('母は私に弁当をくれました', answer)).toBe(true);
+    expect(isSentenceCorrect('母が弁当をくれました', answer)).toBe(true);
+    expect(isSentenceCorrect('母が私にお弁当をくれました', answer)).toBe(true);
+    expect(isSentenceCorrect('母に弁当をくれました', answer)).toBe(false);
+    expect(isSentenceCorrect('私は弁当をくれました', answer)).toBe(false);
+    expect(isSentenceCorrect('母が妹に弁当をくれました', answer)).toBe(false);
+    expect(
+      isSentenceCorrect(
+        'この写真が田中さんが撮ってくれました',
+        'この写真は田中さんが撮ってくれました。'
+      )
+    ).toBe(false);
+    expect(
+      isSentenceCorrect(
+        'この写真は田中さんは撮ってくれました',
+        'この写真は田中さんが撮ってくれました。'
+      )
+    ).toBe(false);
+    expect(isSentenceCorrect('私は友達にもらいました', '私は友達に本をもらいました。')).toBe(false);
+  });
+
+  it('rejects 私に when someone else is given to or taken', () => {
+    expect(
+      isSentenceCorrect(
+        '佐藤さんが私に妹にお菓子をくれました',
+        '佐藤さんが妹にお菓子をくれました。'
+      )
+    ).toBe(false);
+    expect(
+      isSentenceCorrect('佐藤さんは妹にお菓子をくれました', '佐藤さんが妹にお菓子をくれました。')
+    ).toBe(true);
+    expect(
+      isSentenceCorrect(
+        '父が私に子どもを公園へ連れて行ってくれました',
+        '父が子どもを公園へ連れて行ってくれました。'
+      )
+    ).toBe(false);
+    expect(
+      isSentenceCorrect('田中さんが私に道を教えてくれました', '田中さんが道を教えてくれました。')
+    ).toBe(true);
+  });
+
+  it('accepts 私の before my family and friends, when the prompt says "tôi"', () => {
+    const answer = '父は工場で働いています。';
+    const prompt = 'Bố tôi làm việc ở nhà máy.';
+
+    expect(isSentenceCorrect('私の父は工場で働いています', answer, [], prompt)).toBe(true);
+    expect(isSentenceCorrect('わたしの父は工場で働いています', answer, [], prompt)).toBe(true);
+    expect(isSentenceCorrect('私の母は工場で働いています', answer, [], prompt)).toBe(false);
+    expect(isSentenceCorrect('私の工場で父は働いています', answer, [], prompt)).toBe(false);
+    expect(
+      isSentenceCorrect('私の父は工場で働いています', answer, [], 'Bố làm việc ở nhà máy.')
+    ).toBe(false);
+  });
+
+  it('adds no 私に to 来てくれます or 直してくれます, but takes 私の before what is mended', () => {
+    const platform = '駅員が すぐ ホームに 来て くれました。';
+    const accent = '先生が 発音を 直して くれます。';
+
+    expect(isSentenceCorrect('駅員が私にすぐホームに来てくれました', platform)).toBe(false);
+    expect(isSentenceCorrect('駅員はすぐホームに来てくれました', platform)).toBe(true);
+    expect(isSentenceCorrect('先生が私の発音を直してくれます', accent)).toBe(true);
+    expect(
+      isSentenceCorrect('先生がわたしのはつおんをなおしてくれます', accent, [
+        { base: '発音', reading: 'はつおん' },
+        { base: '直', reading: 'なお' }
+      ])
+    ).toBe(true);
+    expect(isSentenceCorrect('先生が僕の発音を直してくれます', accent)).toBe(true);
+    expect(isSentenceCorrect('妹は僕にお菓子をくれました', '妹が私にお菓子をくれました。')).toBe(
+      true
+    );
+    expect(isSentenceCorrect('先生は発音を直してくれます', accent)).toBe(true);
+    expect(isSentenceCorrect('先生が私に発音を直してくれます', accent)).toBe(false);
+    expect(isSentenceCorrect('私の先生が発音を直してくれます', accent)).toBe(false);
+  });
+
+  it('accepts 私の only before the people the prompt calls "tôi", and once', () => {
+    const busy = '家族の中でだれがいちばん忙しいですか？……父がいちばん忙しいです。';
+    const prompt = 'Trong gia đình bạn, ai bận nhất? ...Bố tôi bận nhất.';
+
+    expect(
+      isSentenceCorrect(
+        '家族の中でだれが一番忙しいですか。私の父が一番忙しいです',
+        busy,
+        [],
+        prompt
+      )
+    ).toBe(true);
+    expect(
+      isSentenceCorrect(
+        '私の家族の中でだれが一番忙しいですか。父が一番忙しいです',
+        busy,
+        [],
+        prompt
+      )
+    ).toBe(false);
+    expect(isSentenceCorrect('私の祖母は元気です', '祖母は元気です。', [], 'Bà tôi khỏe.')).toBe(
+      true
+    );
+    expect(
+      isSentenceCorrect(
+        '私の姉は料理が上手です',
+        '姉は料理が上手です。',
+        [],
+        'Chị tôi nấu ăn giỏi.'
+      )
+    ).toBe(true);
+    expect(isSentenceCorrect('私の両親は元気です', '両親は元気です。', [], 'Bố mẹ tôi khỏe.')).toBe(
+      true
+    );
+    expect(isSentenceCorrect('私の私の父は元気です', '父は元気です。', [], 'Bố tôi khỏe.')).toBe(
+      false
+    );
+    expect(isSentenceCorrect('母が私に弁当を私にくれました', '母が私に弁当をくれました。')).toBe(
+      false
+    );
+  });
+
+  it('accepts 引越し, 入れます for coffee, おじいさん', () => {
+    expect(
+      isSentenceCorrect(
+        '友達に引越しを手伝ってもらいました',
+        '友達に引っ越しを手伝ってもらいました。'
+      )
+    ).toBe(true);
+    const coffee = 'おじいちゃんがコーヒーをいれてくれました。';
+
+    expect(isSentenceCorrect('おじいさんがコーヒーを淹れてくれました', coffee)).toBe(true);
+    expect(isSentenceCorrect('おじいちゃんはコーヒーを入れてくれました', coffee)).toBe(true);
+    expect(isSentenceCorrect('おばあさんがコーヒーを入れてくれました', coffee)).toBe(false);
+    expect(isSentenceCorrect('お弁当を買いました', 'お弁当を買いました。')).toBe(true);
+    expect(isSentenceCorrect('弁当を買いました', 'お弁当を買いました。')).toBe(true);
+  });
+
+  it('leaves もし free with たら when the prompt says "nếu", but not もしもし or いくら', () => {
+    const answer = 'もしお金があったら、留学したいです。';
+    const prompt = 'Nếu có tiền, tôi muốn đi du học.';
+    const check = (input: string) => isSentenceCorrect(input, answer, [], prompt);
+
+    expect(check('お金があったら、留学したいです')).toBe(true);
+    expect(check('もし、お金があったら留学したいです')).toBe(true);
+    expect(check('もしもしお金があったら、留学したいです')).toBe(false);
+    expect(check('もしお金があっても、留学したいです')).toBe(false);
+    expect(isSentenceCorrect('もし雨が降っても、行きます', '雨が降っても、行きます。')).toBe(false);
+    expect(
+      isSentenceCorrect(
+        'もし空港に着いたら、メールを送ります',
+        '空港に着いたら、メールを送ります。',
+        [],
+        'Khi đến sân bay, tôi sẽ gửi email.'
+      )
+    ).toBe(false);
+  });
+
+  it('keeps 私は and 私たちは apart, かけます when asked for, and 公園が', () => {
+    expect(
+      isSentenceCorrect(
+        '母が忙しいとき、私たちは料理を作ります',
+        '母が忙しいとき、私は料理を作ります。',
+        [],
+        'Khi mẹ bận, tôi nấu ăn.'
+      )
+    ).toBe(false);
+    expect(
+      isSentenceCorrect(
+        '父が帰ったら、私は晩ごはんを食べます',
+        '父が帰ったら、晩ごはんを食べます。',
+        [],
+        'Khi bố về, chúng tôi sẽ ăn tối.'
+      )
+    ).toBe(false);
+    expect(
+      isSentenceCorrect(
+        'もう電話しました',
+        'もう電話をかけました。',
+        [],
+        'Tôi đã gọi điện rồi. (dùng かけます)'
+      )
+    ).toBe(false);
+    expect(isSentenceCorrect('後でお電話をかけます', '後でお電話します。')).toBe(false);
+    expect(
+      isSentenceCorrect('ちかくにこうえんがあります', '近くに公園があります。', [
+        { base: '近', reading: 'ちか' },
+        { base: '公', reading: 'こう' },
+        { base: '園', reading: 'えん' }
+      ])
+    ).toBe(true);
+    expect(
+      isSentenceCorrect('いちおくえんがあったら、買います', '1億円あったら、買います。', [
+        { base: '1', reading: 'いち' },
+        { base: '億', reading: 'おく' },
+        { base: '円', reading: 'えん' }
+      ])
+    ).toBe(true);
+  });
+
+  it('leaves 私は free after "Khi / Nếu / Dù ..., tôi"', () => {
+    const airport = '空港に着いたら、メールを送ります。';
+    const prompt = 'Khi đến sân bay, tôi sẽ gửi email.';
+
+    expect(isSentenceCorrect('私は空港に着いたら、メールを送ります', airport, [], prompt)).toBe(
+      true
+    );
+    expect(isSentenceCorrect('空港に着いたら、私はメールを送ります', airport, [], prompt)).toBe(
+      true
+    );
+    expect(
+      isSentenceCorrect(
+        '私はもしお金があったら、留学したいです',
+        'もしお金があったら、留学したいです。',
+        [],
+        'Nếu có tiền, tôi muốn đi du học.'
+      )
+    ).toBe(true);
+    expect(isSentenceCorrect('空港に着いたら、私がメールを送ります', airport, [], prompt)).toBe(
+      false
+    );
+    expect(isSentenceCorrect('私は空港に着いたら、私はメールを送ります', airport, [], prompt)).toBe(
+      false
+    );
+    expect(
+      isSentenceCorrect(
+        '友達が来なくても、行きます',
+        '友達が来なくても、私は行きます。',
+        [],
+        'Dù bạn tôi không đến, tôi vẫn đi.'
+      )
+    ).toBe(true);
+    expect(
+      isSentenceCorrect(
+        '父が帰ったら、私たちは晩ごはんを食べます',
+        '父が帰ったら、晩ごはんを食べます。',
+        [],
+        'Khi bố về, chúng tôi sẽ ăn tối.'
+      )
+    ).toBe(true);
+    expect(
+      isSentenceCorrect(
+        '雨が降っても、私は行きます',
+        '雨が降っても、行きます。',
+        [],
+        'Dù trời mưa, em gái tôi vẫn đi.'
+      )
+    ).toBe(false);
+  });
+
+  it('accepts 雨だったら, 雨でも, 電話をかけます and 1億円があったら', () => {
+    expect(isSentenceCorrect('雨だったら、行きません', '雨が降ったら、行きません。')).toBe(true);
+    expect(isSentenceCorrect('雨でも、試合はあります', '雨が降っても、試合はあります。')).toBe(
+      true
+    );
+    expect(isSentenceCorrect('雨だったら、試合はあります', '雨が降っても、試合はあります。')).toBe(
+      false
+    );
+    expect(
+      isSentenceCorrect('駅に着いたら、電話をかけてください', '駅に着いたら、電話してください。')
+    ).toBe(true);
+    expect(isSentenceCorrect('友達に電話しました', '友達に電話をかけました。')).toBe(true);
+    expect(
+      isSentenceCorrect(
+        '1億円があったら、家を買います',
+        'もし1億円あったら、家を買います。',
+        [],
+        'Nếu có 100 triệu yên, tôi sẽ mua nhà.'
+      )
+    ).toBe(true);
   });
 
   it('ignores upper and lower case in Latin words', () => {

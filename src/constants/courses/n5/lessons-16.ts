@@ -325,7 +325,7 @@ export const n5Lesson16: Lesson = {
       title: { vi: 'Đi xe buýt nào' },
       speakers: [
         { id: 'lin', name: 'リン', gender: 'female' },
-        { id: 'passerby', name: '通行人', gender: 'male' }
+        { id: 'passerby', name: '男の人', gender: 'male' }
       ],
       lines: [
         {
@@ -680,13 +680,13 @@ export const n5Lesson16: Lesson = {
       pattern: 'N を {出|で}ます / {降|お}ります',
       flashcardSentences: [
         {
-          ja: '{8|はち}{時|じ}にうちを{出|で}ます。',
+          ja: '{8|はち}{時|じ}に{家|うち}を{出|で}ます。',
           meaning: { vi: 'Tôi ra khỏi nhà lúc 8 giờ.' }
         }
       ],
       clozes: [
         {
-          before: '{7|しち}{時|じ}にうち',
+          before: '{7|しち}{時|じ}に{家|うち}',
           answer: 'を',
           after: '{出|で}ます。',
           distractors: ['に', 'で', 'へ'],
@@ -713,7 +713,7 @@ export const n5Lesson16: Lesson = {
       },
       examples: [
         {
-          ja: '{7|しち}{時|じ}にうちを{出|で}ます。',
+          ja: '{7|しち}{時|じ}に{家|うち}を{出|で}ます。',
           meaning: { vi: 'Tôi ra khỏi nhà lúc 7 giờ.' }
         },
         {

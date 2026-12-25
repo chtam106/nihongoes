@@ -31,7 +31,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { vi: 'Tôi đến trường đại học, học tiếng Nhật rồi về nhà.' },
-          ja: '{大|だい}{学|がく}へ{行|い}って、{日|に}{本|ほん}{語|ご}を{勉|べん}{強|きょう}して、うちへ{帰|かえ}ります。'
+          ja: '{大|だい}{学|がく}へ{行|い}って、{日|に}{本|ほん}{語|ご}を{勉|べん}{強|きょう}して、{家|うち}へ{帰|かえ}ります。'
         }
       ]
     },
@@ -140,7 +140,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { vi: 'Tôi ra khỏi nhà lúc 8 giờ.' },
-          ja: '{8|はち}{時|じ}にうちを{出|で}ます。'
+          ja: '{8|はち}{時|じ}に{家|うち}を{出|で}ます。'
         },
         {
           prompt: { vi: 'Tôi xuống xe buýt ở trước ngân hàng.' },

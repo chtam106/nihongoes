@@ -15,7 +15,7 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { vi: 'Alex hát bài hát Nhật Bản ở nhà. (thân mật)' },
-          ja: 'アレックスさんはうちで{日|に}{本|ほん}の{歌|うた}を{歌|うた}う。'
+          ja: 'アレックスさんは{家|うち}で{日|に}{本|ほん}の{歌|うた}を{歌|うた}う。'
         },
         {
           prompt: { vi: 'Maria sưu tầm tem. (thân mật)' },

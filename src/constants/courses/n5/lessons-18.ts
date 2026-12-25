@@ -164,7 +164,7 @@ export const n5Lesson18: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: 'うちで{切|きっ}{手|て}を{見|み}ます。{私|わたし}の{趣|しゅ}{味|み}は{切|きっ}{手|て}を{集|あつ}めることです。',
+          ja: '{家|うち}で{切|きっ}{手|て}を{見|み}ます。{私|わたし}の{趣|しゅ}{味|み}は{切|きっ}{手|て}を{集|あつ}めることです。',
           meaning: { vi: 'Tôi ở nhà xem tem. Sở thích của tôi là sưu tầm tem.' }
         },
         {
@@ -611,7 +611,7 @@ export const n5Lesson18: Lesson = {
           meaning: { vi: 'Nhất định anh/chị phải đến chơi nhé.' }
         },
         {
-          before: 'ぜひ{私|わたし}のうちへ{遊|あそ}びに',
+          before: 'ぜひ{私|わたし}の{家|うち}へ{遊|あそ}びに',
           answer: '{来|き}てください',
           after: '。',
           distractors: [

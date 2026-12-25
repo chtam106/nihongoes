@@ -258,7 +258,7 @@ export const n5Lesson6: Lesson = {
     {
       word: '{何|なん}ですか？',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Có gì đấy ạ? / Cái gì vậy? (đáp lại khi được gọi)' }
+      meaning: { vi: 'Có chuyện gì thế ạ? (đáp lại khi được gọi)' }
     },
     {
       word: 'じゃ、またあした。',
@@ -407,7 +407,7 @@ export const n5Lesson6: Lesson = {
       ],
       title: { vi: 'Tân ngữ với を' },
       explanation: {
-        vi: 'を chỉ tân ngữ trực tiếp của ngoại động từ - đối tượng mà hành động tác động tới. Ngược với tiếng Việt, tân ngữ + を đứng trước, động từ đứng cuối câu. Viết là を nhưng đọc là "o", và chữ を chỉ dùng cho trợ từ này. Riêng {会|あ}います đi với に, không đi với を: {友|とも}{達|だち}に {会|あ}います (tôi gặp bạn bè). Khi {書|か}きます nghĩa là "vẽ" thì viết bằng hiragana: かきます.'
+        vi: 'を chỉ tân ngữ trực tiếp của ngoại động từ - đối tượng mà hành động tác động tới. Ngược với tiếng Việt, tân ngữ + を đứng trước, động từ đứng cuối câu. Viết là を nhưng đọc là "o", và chữ を chỉ dùng cho trợ từ này. Riêng {会|あ}います đi với に, không đi với を: {友|とも}{達|だち}に {会|あ}います (tôi gặp bạn bè). に chỉ người mình gặp. Khi {書|か}きます nghĩa là "vẽ" thì viết bằng hiragana: かきます.'
       },
       examples: [
         { ja: 'ジュースを{飲|の}みます。', meaning: { vi: 'Tôi uống nước hoa quả.' } },
@@ -573,7 +573,7 @@ export const n5Lesson6: Lesson = {
       ],
       title: { vi: 'Khi nào đọc なん, khi nào なに' },
       explanation: {
-        vi: 'なん và なに là cùng một từ. Đọc なん khi đứng trước です, で, の, と và trước đơn vị đếm ({何|なん}{時|じ}, {何|なん}{番|ばん}). Đọc なに khi đứng trước が, を và も. なんで hỏi phương tiện. なんで còn có nghĩa "tại sao", nên khi chỉ muốn hỏi "bằng gì", người Nhật cũng nói なにで (trường hợp ngoại lệ).'
+        vi: 'なん và なに là cùng một từ. Đọc なん khi đứng trước です, で, の, と và trước đơn vị đếm ({何|なん}{時|じ}, {何|なん}{番|ばん}). Đọc なに khi đứng trước を và も. Hỏi bằng phương tiện hay công cụ gì thì dùng なんで, cũng có thể nói なにで để khỏi nhầm với なんで nghĩa là "tại sao".'
       },
       examples: [
         { ja: 'それは{何|なん}ですか？', meaning: { vi: 'Đó là cái gì?' } },
@@ -641,7 +641,7 @@ export const n5Lesson6: Lesson = {
           ja: '{学|がっ}{校|こう}で{昼|ひる}ごはんを{食|た}べます。',
           meaning: { vi: 'Tôi ăn cơm trưa ở trường.' }
         },
-        { ja: 'うちでビデオを{見|み}ます。', meaning: { vi: 'Tôi xem video ở nhà.' } }
+        { ja: '{家|うち}でビデオを{見|み}ます。', meaning: { vi: 'Tôi xem video ở nhà.' } }
       ],
       answers: {
         explanation: { vi: 'Hỏi nơi diễn ra hành động bằng どこで. Trả lời bằng địa điểm + で.' },

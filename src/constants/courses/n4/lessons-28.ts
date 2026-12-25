@@ -342,7 +342,7 @@ export const n4Lesson28: Lesson = {
         },
         {
           speakerId: 'sato',
-          ja: '{歌|うた}いながら {踊|おど}ります。{毎|まい}{晩|ばん} うちで {練|れん}{習|しゅう}して いるんです。',
+          ja: '{歌|うた}いながら {踊|おど}ります。{毎|まい}{晩|ばん} {家|うち}で {練|れん}{習|しゅう}して いるんです。',
           meaning: { vi: 'Tôi vừa hát vừa nhảy. Tối nào tôi cũng tập ở nhà đấy.' }
         },
         {
@@ -724,7 +724,7 @@ export const n4Lesson28: Lesson = {
       kind: 'list',
       title: { vi: 'Thuê nhà' },
       introTerm: {
-        ja: 'うちを{借|か}りる'
+        ja: '{家|うち}を{借|か}りる'
       },
       layout: 'stacked',
       rows: [
@@ -838,7 +838,7 @@ export const n4Lesson28: Lesson = {
           meaning: { vi: 'phòng kiểu Tây' }
         },
         {
-          word: '{押|おし}{入|いれ}',
+          word: '{押|お}し{入|い}れ',
           partOfSpeech: 'noun',
           meaning: { vi: 'tủ đựng đồ (phòng tatami)' }
         }

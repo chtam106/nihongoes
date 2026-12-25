@@ -498,7 +498,7 @@ export const n4Lesson29: Lesson = {
           meaning: { vi: 'Ngày mai tôi đi đến bệnh viện.' }
         },
         {
-          before: '{今|こん}{晩|ばん}は {早|はや}く うち',
+          before: '{今|こん}{晩|ばん}は {早|はや}く {家|うち}',
           answer: 'に',
           after: ' {帰|かえ}ります。',
           distractors: ['で', 'を', 'が'],
@@ -578,7 +578,7 @@ export const n4Lesson29: Lesson = {
           speaker: { name: '山田', gender: 'male' }
         },
         {
-          ja: 'うちへ {帰|かえ}って、{休|やす}んだ ほうが いいですよ。',
+          ja: '{家|うち}へ {帰|かえ}って、{休|やす}んだ ほうが いいですよ。',
           meaning: { vi: 'Anh/chị nên về nghỉ.' },
 
           dialogueGroup: 'qa-0-29',

@@ -384,7 +384,7 @@ export const n4Lesson42: Lesson = {
           meaning: { vi: 'Mỗi sáng tôi chạy vì sức khỏe.' }
         },
         {
-          ja: '{家|か}{族|ぞく}の ために、うちを {建|た}てます。',
+          ja: '{家|か}{族|ぞく}の ために、{家|いえ}を {建|た}てます。',
           meaning: { vi: 'Tôi xây nhà cho gia đình.' }
         },
         {

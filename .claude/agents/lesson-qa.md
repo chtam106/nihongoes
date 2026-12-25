@@ -42,6 +42,7 @@ Người học chỉ biết những gì hiện trên màn hình, nên với bài
 3. Không có từ hay cấu trúc chưa dạy. Tên nhân vật, và từ chưa dạy nhưng được giải thích ngay trên trang của bài, thì không tính là lỗi. Bài 1-19 dùng thể lịch sự.
 4. Giải thích ngữ pháp đúng, không quá rộng, không thiếu trường hợp người học cần, không mâu thuẫn với ví dụ hay bài trước, có nhắc lỗi người Việt hay mắc khi cần.
 5. Nghĩa tiếng Việt tự nhiên, đứng một mình vẫn hiểu, khớp câu Nhật. Đọc cả câu bạn đề nghị như người Việt nói: hai bản dịch lệch nhau thì chọn câu tự nhiên hơn, không chọn câu gượng cho khớp.
+6. Từ dễ nhầm nghĩa: so nghĩa của TỪNG từ mới và mẫu câu với mọi từ đã học, trong bài này và các bài trước (tìm `meaning` trong `src/constants/courses/n5`, `n4`). Hai từ có nghĩa tiếng Việt trùng hoặc gần nhau mà người học đọc nghĩa không biết phải chọn từ nào thì báo: cả hai từ kèm số bài, khác nhau ở đâu, và viết sẵn nghĩa mới để phân biệt được ngay khi thẻ từ đứng một mình (như 家 đọc うち và いえ). Cách ghi mới vẫn phải tự nhiên và không đổi nghĩa của từ. Hai từ thật sự đồng nghĩa thì nói rõ, đừng bịa ra khác biệt.
 
 ### Hội thoại sát bài
 
@@ -68,20 +69,20 @@ Soát theo TOÀN BỘ `.claude/rules/japanese-punctuation.md` (file đó là chu
 
 ## B. Bài tập
 
-6. `clozes`, `reading`, bài nghe: chỉ một đáp án đúng. Tự giải trước, rồi mới so với `answer`, `correctId`.
-7. Đáp án sai cùng từ loại, dài gần bằng nhau, lấy từ chi tiết có trong bài.
-8. `sentence-writing`: câu tự nhiên, `ja` khớp `prompt`, `pattern` khớp bài học.
+7. `clozes`, `reading`, bài nghe: chỉ một đáp án đúng. Tự giải trước, rồi mới so với `answer`, `correctId`. Với `clozes`, xét thêm cả ba câu của mỗi mẫu cùng lúc: chỗ khoét phải là phần trọng tâm của mẫu, và ba câu nên hỏi các phần khác nhau của mẫu (động từ chính, thể chia, trợ từ, từ hỏi), không hỏi lặp một phần khi mẫu còn phần khác chưa hỏi.
+8. Đáp án sai cùng từ loại, dài gần bằng nhau, lấy từ chi tiết có trong bài.
+9. `sentence-writing`: câu tự nhiên, `ja` khớp `prompt`, `pattern` khớp bài học.
 
 ## C. Bài nghe
 
-9. Hội thoại có nhịp nói thật (`あのう、` `ええと、`), nghe không nhìn chữ vẫn hiểu, từ đồng âm có đủ ngữ cảnh.
-10. Mỗi nhân vật có `gender` và `voice` đúng vai. Câu đáp nhanh ngắn và dài gần bằng nhau.
+10. Hội thoại có nhịp nói thật (`あのう、` `ええと、`), nghe không nhìn chữ vẫn hiểu, từ đồng âm có đủ ngữ cảnh.
+11. Mỗi nhân vật có `gender` và `voice` đúng vai. Câu đáp nhanh ngắn và dài gần bằng nhau.
 
 ## D. Đề thi thử (`src/constants/mock-tests/<level>/test-N.ts`)
 
-11. Đúng loại và số câu từng もんだい, không có kiến thức vượt cấp, kể cả trong đáp án sai.
-12. Tính lại mọi giờ, ngày, giá, số lượng. Hình và lời dẫn khớp đáp án.
-13. Từ đang bị hỏi cách đọc không có furigana. Các chỗ khác luôn hiện furigana.
+12. Đúng loại và số câu từng もんだい, không có kiến thức vượt cấp, kể cả trong đáp án sai.
+13. Tính lại mọi giờ, ngày, giá, số lượng. Hình và lời dẫn khớp đáp án.
+14. Từ đang bị hỏi cách đọc không có furigana. Các chỗ khác luôn hiện furigana.
 
 Soát ở đây KHÔNG thay cho bước giải đề mù: người giải mù phải là agent khác, chỉ được xem đề.
 

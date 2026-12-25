@@ -24,7 +24,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { vi: 'Tôi về nhà.' },
-          ja: 'うちへ{帰|かえ}ります。'
+          ja: '{家|うち}へ{帰|かえ}ります。'
         }
       ]
     },
@@ -72,7 +72,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: { vi: 'Tối nào tôi cũng về nhà bằng tắc-xi.' },
-          ja: '{毎|まい}{晩|ばん}、タクシーでうちへ{帰|かえ}ります。'
+          ja: '{毎|まい}{晩|ばん}、タクシーで{家|うち}へ{帰|かえ}ります。'
         },
         {
           prompt: { vi: 'Tôi đã đi bộ từ ga về nhà.' },

@@ -549,7 +549,7 @@ export const n4Lesson34: Lesson = {
         {
           before: '{日|にち}{曜|よう}{日|び}は どこも ',
           answer: '{行|い}かないで',
-          after: '、うちで ゆっくり {休|やす}みます。',
+          after: '、{家|うち}で ゆっくり {休|やす}みます。',
           distractors: ['{行|い}きないで', '{行|い}かなくて', '{行|い}って'],
           meaning: { vi: 'Chủ nhật tôi không đi đâu mà ở nhà nghỉ ngơi thong thả.' }
         },
@@ -575,7 +575,7 @@ export const n4Lesson34: Lesson = {
           meaning: { vi: 'Tôi uống mà không cho đường.' }
         },
         {
-          ja: '{日|にち}{曜|よう}{日|び}は どこも {行|い}かないで、うちで ゆっくり {休|やす}みます。',
+          ja: '{日|にち}{曜|よう}{日|び}は どこも {行|い}かないで、{家|うち}で ゆっくり {休|やす}みます。',
           meaning: { vi: 'Chủ nhật tôi không đi đâu mà ở nhà nghỉ ngơi.' }
         },
         {
