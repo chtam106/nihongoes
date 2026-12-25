@@ -1,17 +1,9 @@
 'use client';
 
-import {
-  useCallback,
-  useEffect,
-  useRef,
-  useState,
-  type MouseEvent as ReactMouseEvent
-} from 'react';
+import { useEffect, useState, type MouseEvent as ReactMouseEvent } from 'react';
 import OpenInNewOutlined from '@mui/icons-material/OpenInNewOutlined';
 import { Menu, MenuItem } from '@mui/material';
 import {
-  clipCard,
-  clipPhrase,
   createCollection,
   customCollectionsForSave,
   EMPTY_FLASHCARD_STORE,
@@ -26,7 +18,7 @@ import {
 import { SaveToCollectionDialogView } from '@/features/flashcards/save-to-collection-dialog-view.tsx';
 import {
   cardAsk,
-  chatGptUrl,
+  openChatGpt,
   googleTranslateUrl,
   openOutsideUrl,
   readSaveCard,
@@ -49,19 +41,8 @@ export function hasOpenDialog() {
 }
 
 /**
- * True while a dialog is open, unless the target sits in one marked
- * `data-selection-menu` (reading content, such as the grammar details modal),
- * which keeps the selection menu like any page.
- */
-function dialogBlocksMenu(target: EventTarget | null) {
-  const element = target instanceof Element ? target : null;
-
-  return hasOpenDialog() && !element?.closest('[data-selection-menu]');
-}
-
-/**
  * Inside `[data-no-study-menu]` (the mock test and its hub: no ChatGPT or Translate mid-test)
- * neither the right-click menu nor the S key opens.
+ * the right-click menu does not open.
  */
 function inNoMenuZone(node: Node | null | undefined) {
   const element = node instanceof Element ? node : node?.parentElement;
@@ -80,63 +61,32 @@ function isTypingTarget(target: EventTarget | null) {
   );
 }
 
-function selectionText(target: EventTarget | null) {
+/** True when the click is on highlighted text. */
+function isOnSelection(target: EventTarget | null) {
   const selection = window.getSelection();
 
   if (!selection || selection.isCollapsed || selection.rangeCount === 0) {
-    return '';
+    return false;
   }
 
-  const text = clipPhrase(selection.toString());
-
-  if (!text || !(target instanceof Node)) {
-    return '';
-  }
-
-  const element = target instanceof Element ? target : target.parentElement;
-
-  if (!element) {
-    return '';
-  }
-
-  try {
-    if (!selection.getRangeAt(0).intersectsNode(element)) {
-      return '';
-    }
-  } catch {
-    return '';
-  }
-
-  return text;
-}
-
-function withClipMeaning(collections: FlashcardCollection[], card: FlashcardCard) {
-  return collections.reduce(
-    (current, collection) =>
-      collection.cards.some((item) => item.id === card.id)
-        ? setCardsInCollection(current, collection.id, [card], true)
-        : current,
-    collections
+  return (
+    selection.toString().trim() !== '' &&
+    target instanceof Node &&
+    selection.getRangeAt(0).intersectsNode(target)
   );
 }
 
-export function SelectionSave() {
+/** The card menu (right-click, long press) and the dialog its save row opens. */
+export function CardMenu() {
   const { locale, t } = useTranslation();
   const [store, setStore] = usePersistentState(
     FLASHCARD_COLLECTIONS_KEY,
     EMPTY_FLASHCARD_STORE,
     sanitizeFlashcardStore
   );
-  const [phrase, setPhrase] = useState('');
-  const [meaning, setMeaning] = useState('');
   const [savedCard, setSavedCard] = useState<FlashcardCard | null>(null);
   const [menu, setMenu] = useState<StudyMenuRequest | null>(null);
-  const requestId = useRef(0);
-  const meaningEdited = useRef(false);
-  const clip = clipCard(phrase, meaning);
-  const dialogCards = savedCard ? [savedCard] : clip ? [clip] : [];
   const collections = customCollectionsForSave(store, locale);
-  const dialogOpen = savedCard !== null || phrase.length > 0;
 
   const apply = (reducer: (current: FlashcardCollection[]) => FlashcardCollection[]) => {
     setStore((previous) => {
@@ -151,111 +101,37 @@ export function SelectionSave() {
     });
   };
 
-  const startClipSave = useCallback(
-    (text: string) => {
-      const id = requestId.current + 1;
-      requestId.current = id;
-      meaningEdited.current = false;
-      setSavedCard(null);
-      setPhrase(text);
-      setMeaning(text);
-      void import('@/constants/flashcards/catalog.ts').then(({ lookupFlashcardMeaning }) => {
-        const gloss = lookupFlashcardMeaning(text, locale);
-
-        if (requestId.current !== id || meaningEdited.current || !gloss) {
-          return;
-        }
-
-        setMeaning(gloss);
-        const next = clipCard(text, gloss);
-
-        if (!next) {
-          return;
-        }
-
-        setStore((previous) => {
-          const current = customCollectionsForSave(previous, locale);
-          const updated = withClipMeaning(current, next);
-
-          if (updated === current) {
-            return previous;
-          }
-
-          return replaceCustomCollections(previous, updated);
-        });
-      });
-    },
-    [locale, setStore]
-  );
-
   useEffect(() => {
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key !== 's' && event.key !== 'S') {
-        return;
-      }
-
-      if (
-        event.metaKey ||
-        event.ctrlKey ||
-        event.altKey ||
-        event.repeat ||
-        event.isComposing ||
-        event.defaultPrevented
-      ) {
-        return;
-      }
-
-      if (
-        phrase ||
-        savedCard ||
-        isTypingTarget(event.target) ||
-        hasOpenDialog() ||
-        inNoMenuZone(window.getSelection()?.anchorNode)
-      ) {
-        return;
-      }
-
-      const text = clipPhrase(window.getSelection()?.toString() ?? '');
-
-      if (!text) {
-        return;
-      }
-
-      event.preventDefault();
-      setMenu(null);
-      startClipSave(text);
-    };
-
     const onContextMenu = (event: MouseEvent) => {
       // A flashcard already opened its own fuller menu (React listens on document too).
       if (
         event.defaultPrevented ||
         isTypingTarget(event.target) ||
-        dialogBlocksMenu(event.target) ||
+        hasOpenDialog() ||
         inNoMenuZone(event.target as Node | null)
       ) {
         return;
       }
 
-      const selected = selectionText(event.target);
+      // Highlighted text keeps the browser's own menu (per the user's choice).
+      if (isOnSelection(event.target)) {
+        return;
+      }
+
       const host = readSaveCard(event.target instanceof Element ? event.target : null);
 
-      if (!selected && !host) {
+      if (!host) {
         return;
       }
 
       event.preventDefault();
-      setMenu(
-        selected
-          ? { x: event.clientX, y: event.clientY, askText: selected, copyText: selected }
-          : {
-              x: event.clientX,
-              y: event.clientY,
-              ...(host ? askOf(cardAsk(host.element, event.target)) : { askText: '' }),
-              card: host?.card,
-              collectionId: host?.collectionId
-            }
-      );
+      setMenu({
+        x: event.clientX,
+        y: event.clientY,
+        ...askOf(cardAsk(host.element, event.target)),
+        card: host.card,
+        collectionId: host.collectionId
+      });
     };
 
     const onStudyMenu = (event: Event) => {
@@ -268,28 +144,14 @@ export function SelectionSave() {
       setMenu(detail);
     };
 
-    window.addEventListener('keydown', onKeyDown);
     document.addEventListener('contextmenu', onContextMenu);
     window.addEventListener(STUDY_MENU_EVENT, onStudyMenu);
 
     return () => {
-      window.removeEventListener('keydown', onKeyDown);
       document.removeEventListener('contextmenu', onContextMenu);
       window.removeEventListener(STUDY_MENU_EVENT, onStudyMenu);
     };
-  }, [phrase, savedCard, startClipSave]);
-
-  const handleMeaningChange = (value: string) => {
-    meaningEdited.current = true;
-    setMeaning(value);
-    const next = clipCard(phrase, value);
-
-    if (!next) {
-      return;
-    }
-
-    apply((current) => withClipMeaning(current, next));
-  };
+  }, []);
 
   const saveFromMenu = () => {
     const request = menu;
@@ -299,18 +161,10 @@ export function SelectionSave() {
       return;
     }
 
-    if (request.card) {
-      const card = flashcardCard(request.card.id, request.card.type);
+    const card = flashcardCard(request.card.id, request.card.type);
 
-      if (card) {
-        setPhrase('');
-        setSavedCard(card);
-        return;
-      }
-    }
-
-    if (request.askText) {
-      startClipSave(request.askText);
+    if (card) {
+      setSavedCard(card);
     }
   };
 
@@ -319,7 +173,7 @@ export function SelectionSave() {
 
     setMenu(null);
 
-    if (!request?.card || !request.collectionId) {
+    if (!request?.collectionId) {
       return;
     }
 
@@ -336,9 +190,9 @@ export function SelectionSave() {
     });
   };
 
-  /** The selected text, or on a card its Japanese (the word, phrase, kanji or example word). */
-  const copySelection = () => {
-    const text = menu?.copyText ?? (menu?.card ? menu.askText : '');
+  /** The card's Japanese: the word, phrase, kanji or example word. */
+  const copyCard = () => {
+    const text = menu?.askText;
 
     setMenu(null);
 
@@ -360,7 +214,15 @@ export function SelectionSave() {
     openOutsideUrl(buildUrl(text, locale));
   };
 
-  const activeCard = savedCard ?? clip;
+  const askChatGpt = () => {
+    if (!menu?.askText) {
+      return;
+    }
+
+    openChatGpt(menu.askText, { type: menu.card.type, context: menu.askContext });
+    setMenu(null);
+  };
+
   // A right-click while the menu is open lands on its invisible backdrop, which would
   // show the browser menu. Pass it on to whatever is under the pointer instead, so
   // the menu opens again there (or just closes when nothing there has a menu).
@@ -406,15 +268,15 @@ export function SelectionSave() {
             list: { sx: { py: 1 } }
           }}
         >
-          {(menu.copyText || (menu.card && menu.askText)) && (
-            <MenuItem onClick={copySelection} sx={STUDY_MENU_ITEM_SX}>
+          {menu.askText && (
+            <MenuItem onClick={copyCard} sx={STUDY_MENU_ITEM_SX}>
               {t('flashcards.contextCopy')}
             </MenuItem>
           )}
           <MenuItem onClick={saveFromMenu} sx={STUDY_MENU_ITEM_SX}>
             {t('flashcards.contextSave')}
           </MenuItem>
-          {menu.card && menu.collectionId && (
+          {menu.collectionId && (
             <MenuItem onClick={removeFromCollection} sx={STUDY_MENU_ITEM_SX}>
               {t('flashcards.contextRemoveFromCollection')}
             </MenuItem>
@@ -422,15 +284,7 @@ export function SelectionSave() {
           <>
             <MenuItem
               disabled={!menu.askText}
-              onClick={() =>
-                openOutside((text) =>
-                  // Selected text may be anything; a card asks the prompt for its kind.
-                  chatGptUrl(text, {
-                    type: menu.copyText ? undefined : menu.card?.type,
-                    context: menu.copyText ? undefined : menu.askContext
-                  })
-                )
-              }
+              onClick={askChatGpt}
               sx={[STUDY_MENU_ITEM_SX, { display: 'flex', alignItems: 'center', gap: 1 }]}
             >
               {t('flashcards.contextChatGpt')}
@@ -454,31 +308,24 @@ export function SelectionSave() {
         </Menu>
       )}
       <SaveToCollectionDialogView
-        open={dialogOpen}
-        cards={dialogCards}
+        open={savedCard !== null}
+        cards={savedCard ? [savedCard] : []}
         collections={collections}
-        phrase={savedCard ? undefined : phrase}
-        meaning={savedCard ? undefined : meaning}
-        onMeaningChange={savedCard ? undefined : handleMeaningChange}
-        onClose={() => {
-          requestId.current += 1;
-          setPhrase('');
-          setSavedCard(null);
-        }}
+        onClose={() => setSavedCard(null)}
         onToggle={(collectionId, included) => {
-          if (!activeCard) {
+          if (!savedCard) {
             return;
           }
 
-          apply((current) => setCardsInCollection(current, collectionId, [activeCard], included));
+          apply((current) => setCardsInCollection(current, collectionId, [savedCard], included));
         }}
         onCreate={(name) => {
-          if (!activeCard) {
+          if (!savedCard) {
             return;
           }
 
           apply((current) =>
-            createCollection(current, name, { id: crypto.randomUUID(), cards: [activeCard] })
+            createCollection(current, name, { id: crypto.randomUUID(), cards: [savedCard] })
           );
         }}
       />

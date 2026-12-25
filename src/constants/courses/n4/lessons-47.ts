@@ -409,29 +409,5 @@ export const n4Lesson47: Lesson = {
         }
       ]
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Từ tượng thanh và tượng hình' },
-      introTerm: {
-        ja: '{擬|ぎ}{音|おん}{語|ご}・{擬|ぎ}{態|たい}{語|ご}'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: 'ザーザー {降|ふ}る', meaning: { vi: '(mưa) lộp bộp, ào ào' } },
-        { ja: 'ピューピュー {吹|ふ}く', meaning: { vi: '(gió) vù vù' } },
-        { ja: 'ワンワン ほえる', meaning: { vi: '(chó) gâu gâu' } },
-        { ja: 'げらげら {笑|わら}う', meaning: { vi: '(cười) ha hả' } },
-        { ja: 'しくしく {泣|な}く', meaning: { vi: '(khóc) thút thít' } },
-        { ja: 'きょろきょろ {見|み}る', meaning: { vi: '(nhìn) đảo mắt lia lịa' } },
-        { ja: 'ぱくぱく {食|た}べる', meaning: { vi: '(ăn) ngon lành' } },
-        { ja: 'ぐうぐう {寝|ね}る', meaning: { vi: '(ngủ) khò khò' } },
-        { ja: 'すらすら {読|よ}む', meaning: { vi: '(đọc) trôi chảy' } },
-        { ja: 'ざらざら している', meaning: { vi: '(cảm giác) ráp, nhám' } },
-        { ja: 'べたべた している', meaning: { vi: '(cảm giác) dính, bết' } },
-        { ja: 'つるつる している', meaning: { vi: '(cảm giác) trơn, nhẵn' } }
-      ]
-    }
   ]
 };

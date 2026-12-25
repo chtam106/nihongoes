@@ -63,7 +63,7 @@ export const n5Lesson17: Lesson = {
     {
       word: '{心|しん}{配|ぱい}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'lo lắng' }
+      meaning: { vi: 'lo lắng (động từ, 家族を～: lo cho gia đình)' }
     },
     {
       word: '{残|ざん}{業|ぎょう}します',

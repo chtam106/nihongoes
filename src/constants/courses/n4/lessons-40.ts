@@ -471,23 +471,5 @@ export const n4Lesson40: Lesson = {
         }
       ]
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Đơn vị và hình' },
-      layout: 'stacked-2col',
-      rows: [
-        { ja: 'mm', meaning: { vi: 'mi li mét' } },
-        { ja: 'cm', meaning: { vi: 'xăng ti mét' } },
-        { ja: 'm', meaning: { vi: 'mét' } },
-        { ja: 'g', meaning: { vi: 'gam' } },
-        { ja: 'kg', meaning: { vi: 'ki lô gam' } },
-        { ja: 't', meaning: { vi: 'tấn' } },
-        { ja: '{円|えん}', meaning: { vi: 'Hình tròn' } },
-        { ja: '{三|さん}{角|かく}', meaning: { vi: 'Hình tam giác' } },
-        { ja: '{四|し}{角|かく}', meaning: { vi: 'Hình tứ giác' } }
-      ]
-    }
   ]
 };

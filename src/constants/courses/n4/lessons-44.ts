@@ -536,40 +536,5 @@ export const n4Lesson44: Lesson = {
         { ja: '{会|かい}{議|ぎ}は あしたに します。', meaning: { vi: 'Cuộc họp để ngày mai.' } }
       ]
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Dịch vụ hiệu làm đẹp' },
-      introTerm: {
-        ja: '{美|び}{容|よう}{院|いん}・{理|り}{髪|はつ}{店|てん}'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: 'カット', meaning: { vi: 'cắt tóc' } },
-        { ja: 'パーマ', meaning: { vi: 'uốn tóc' } },
-        { ja: 'シャンプー', meaning: { vi: 'gội đầu' } },
-        { ja: 'トリートメント', meaning: { vi: 'dưỡng tóc' } },
-        { ja: 'ブロー', meaning: { vi: 'sấy tóc' } },
-        { ja: 'カラー', meaning: { vi: 'nhuộm màu' } },
-        { ja: 'メイク', meaning: { vi: 'trang điểm' } }
-      ]
-    },
-    {
-      kind: 'list',
-      title: { vi: 'Cách yêu cầu cắt tóc' },
-      layout: 'stacked',
-      rows: [
-        {
-          ja: '{耳|みみ}が {見|み}えるくらいに {切|き}って ください',
-          meaning: { vi: 'Cắt để hở tai' }
-        },
-        { ja: '{肩|かた}に かかるくらいに {切|き}って ください', meaning: { vi: 'Cắt ngang vai' } },
-        {
-          ja: 'この {写|しゃ}{真|しん} みたいに {切|き}って ください',
-          meaning: { vi: 'Cắt như trong ảnh này' }
-        }
-      ]
-    }
   ]
 };

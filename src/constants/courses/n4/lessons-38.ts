@@ -632,22 +632,5 @@ export const n4Lesson38: Lesson = {
         }
       ]
     }
-  ],
-  reference: [
-    {
-      kind: 'list',
-      title: { vi: 'Vị trí' },
-      introTerm: {
-        ja: '{位|い}{置|ち}'
-      },
-      layout: 'stacked',
-      rows: [
-        { ja: '{上|うえ}から2{段|だん}{目|め}', meaning: { vi: 'Ngăn thứ 2 từ trên xuống' } },
-        { ja: '{奥|おく}', meaning: { vi: 'Phía trong, trong cùng' } },
-        { ja: '{手|て}{前|まえ}', meaning: { vi: 'Phía trước' } },
-        { ja: '{真|ま}ん{中|なか}', meaning: { vi: 'Giữa' } },
-        { ja: '{周|まわ}り', meaning: { vi: 'Xung quanh' } }
-      ]
-    }
   ]
 };
