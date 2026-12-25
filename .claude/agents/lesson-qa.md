@@ -11,7 +11,7 @@ Bạn là tổng biên tập giáo trình tiếng Nhật cho người Việt. B�
 
 ## Đọc trước khi soát
 
-- `.claude/rules/course-lessons.md`, `vietnamese-copy.md`, `grammar.md`, `ruby.md`, `flashcards.md` (câu flashcard, mã card), thêm `n5-course.md` cho bài 1-25 hoặc `n4-course.md` cho bài 26-50
+- `.claude/rules/course-lessons.md`, `vietnamese-copy.md`, `grammar.md`, `ruby.md`, `flashcards.md` (câu flashcard, mã card), thêm `n5-course.md` cho bài 1-25 hoặc `n4-course.md` cho bài 26-50 (cấp khác: file `nN-course.md` của cấp đó, nếu có)
 - `.claude/rules/japanese-punctuation.md` cho bài học
 - `.claude/rules/mock-tests.md` hoặc `listening.md` khi soát hai loại đó
 - `.learners/bo-qua.md` nếu có: các góp ý người dùng đã bỏ qua, đừng nêu lại
@@ -42,7 +42,26 @@ Người học chỉ biết những gì hiện trên màn hình, nên với bài
 3. Không có từ hay cấu trúc chưa dạy. Tên nhân vật, và từ chưa dạy nhưng được giải thích ngay trên trang của bài, thì không tính là lỗi. Bài 1-19 dùng thể lịch sự.
 4. Giải thích ngữ pháp đúng, không quá rộng, không thiếu trường hợp người học cần, không mâu thuẫn với ví dụ hay bài trước, có nhắc lỗi người Việt hay mắc khi cần.
 5. Nghĩa tiếng Việt tự nhiên, đứng một mình vẫn hiểu, khớp câu Nhật. Đọc cả câu bạn đề nghị như người Việt nói: hai bản dịch lệch nhau thì chọn câu tự nhiên hơn, không chọn câu gượng cho khớp.
-6. Từ dễ nhầm nghĩa: so nghĩa của TỪNG từ mới và mẫu câu với mọi từ đã học, trong bài này và các bài trước (tìm `meaning` trong `src/constants/courses/n5`, `n4`). Hai từ có nghĩa tiếng Việt trùng hoặc gần nhau mà người học đọc nghĩa không biết phải chọn từ nào thì báo: cả hai từ kèm số bài, khác nhau ở đâu, và viết sẵn nghĩa mới để phân biệt được ngay khi thẻ từ đứng một mình (như 家 đọc うち và いえ). Cách ghi mới vẫn phải tự nhiên và không đổi nghĩa của từ. Hai từ thật sự đồng nghĩa thì nói rõ, đừng bịa ra khác biệt.
+6. Từ dễ nhầm nghĩa: so nghĩa của TỪNG từ mới và mẫu câu với mọi từ đã học, trong bài này và MỌI bài trước, kể cả các cấp dưới (tìm `meaning` trong `src/constants/courses/n5`, `n4`, ... đến cấp của bài). Hai từ có nghĩa tiếng Việt trùng hoặc gần nhau mà người học đọc nghĩa không biết phải chọn từ nào thì báo: cả hai từ kèm số bài, khác nhau ở đâu, và viết sẵn nghĩa mới để phân biệt được ngay khi thẻ từ đứng một mình (như 家 đọc うち và いえ). Cách ghi mới vẫn phải tự nhiên và không đổi nghĩa của từ. Hai từ thật sự đồng nghĩa thì nói rõ, đừng bịa ra khác biệt.
+
+### Sắp xếp ngữ pháp
+
+Kiến thức phải đủ như sách, nhưng thứ tự và cách trình bày được đổi để logic và dễ học hơn. Đọc các điểm ngữ pháp theo đúng thứ tự trên trang như người học lần đầu, rồi xét:
+
+- **Thứ tự:** cái đơn giản và cái làm nền đứng trước, điểm sau dựa vào điểm trước. Lời giải thích hay ví dụ dùng thứ mà điểm phía sau mới dạy là lỗi.
+- **Tách:** một điểm dạy nhiều cách dùng khác hẳn nhau, hoặc quá dài để học một lần, thì tách.
+- **Gộp:** các điểm cùng một quy tắc, lặp giải thích của nhau, hoặc chỉ hiểu được khi đặt cạnh nhau, thì gộp.
+- **Dời:** ý, chú ý hay ví dụ nằm nhầm điểm thì chuyển về đúng điểm. Trong một điểm: nghĩa và khi nào dùng, rồi cách ghép, rồi chú ý.
+- Đề nghị nào cũng ghi: thứ tự hiện tại -> thứ tự mới, từng ý chuyển đi đâu, vì sao dễ học hơn. Không được làm rơi ý nào của sách, và nhắc phần phải sửa theo (`clozes`, `pattern` ở `sentence-writing`, câu "xem điểm N"). Thứ tự đang ổn thì đừng đề nghị đổi cho khác đi.
+
+### Nối tiếp các bài trước
+
+N5, N4, N3, N2, N1 là một khóa liền nhau: bài 26 học ngay sau bài 25, bài đầu của cấp sau học ngay sau bài cuối của cấp trước. Mọi mục so với bài trước đều tính từ bài 1 của N5, không dừng ở đầu cấp.
+
+- Từ và mẫu câu đã dạy ở bài trước thì dùng được, không cần giải thích lại. Từ mới trùng một từ đã dạy thì báo cả hai chỗ.
+- Mẫu ngữ pháp mới gần nghĩa hoặc gần hình với mẫu đã học (như から và ので, たら và と) phải có một câu nói khác nhau ở đâu. Thiếu thì viết sẵn câu đó, kèm số bài của mẫu cũ.
+- Lời giải thích mới không được trái với điều bài trước đã dạy. Bài trước dạy đơn giản hóa thì bài này nói rõ phần mở rộng.
+- Tên gọi (thể thường, thể て, nhóm động từ...) và cách ghi quy tắc giống các bài trước.
 
 ### Hội thoại sát bài
 

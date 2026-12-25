@@ -1,11 +1,11 @@
 import type { Lesson, ReferenceCompareRow } from '@/constants/courses/types.ts';
 
-/** 0 to 10, with the other readings. */
-const DIGIT_ROWS: ReferenceCompareRow[] = [
+/** 0 to 10, then 100, 1.000, 10.000 and 100 million (億): every other number is made of these. */
+const BASE_ROWS: ReferenceCompareRow[] = [
   {
     label: { vi: '0' },
     words: [{ word: 'ゼロ', partOfSpeech: 'noun', meaning: { vi: 'zero - số 0' } }],
-    note: { vi: 'れい' }
+    note: { vi: 'cũng đọc là れい' }
   },
   {
     label: { vi: '1' },
@@ -19,7 +19,9 @@ const DIGIT_ROWS: ReferenceCompareRow[] = [
   {
     label: { vi: '4' },
     words: [{ word: '{四|よん}', partOfSpeech: 'noun', meaning: { vi: '4' } }],
-    note: { vi: 'し, よ (よ chỉ đi với một số từ như 4 giờ: よじ)' }
+    note: {
+      vi: 'cũng đọc là し, hoặc よ trong một số từ như よじ (4 giờ), よえん (4 yên). Khi ghép số lớn như 40, 400, 4.000 thì dùng よん'
+    }
   },
   { label: { vi: '5' }, words: [{ word: '{五|ご}', partOfSpeech: 'noun', meaning: { vi: '5' } }] },
   {
@@ -29,7 +31,7 @@ const DIGIT_ROWS: ReferenceCompareRow[] = [
   {
     label: { vi: '7' },
     words: [{ word: '{七|なな}', partOfSpeech: 'noun', meaning: { vi: '7' } }],
-    note: { vi: 'しち' }
+    note: { vi: 'cũng đọc là しち, khi ghép số lớn hoặc đọc giá tiền thì dùng なな' }
   },
   {
     label: { vi: '8' },
@@ -38,74 +40,37 @@ const DIGIT_ROWS: ReferenceCompareRow[] = [
   {
     label: { vi: '9' },
     words: [{ word: '{九|きゅう}', partOfSpeech: 'noun', meaning: { vi: '9' } }],
-    note: { vi: 'く' }
+    note: { vi: 'cũng đọc là く, khi ghép số lớn hoặc đọc giá tiền thì dùng きゅう' }
   },
   {
     label: { vi: '10' },
-    words: [{ word: '{十|じゅう}', partOfSpeech: 'noun', meaning: { vi: '10' } }]
-  }
-];
-
-/** How the tens are put together. */
-const TENS_ROWS: ReferenceCompareRow[] = [
-  {
-    label: { vi: '11' },
-    words: [{ word: '{十|じゅう}{一|いち}', partOfSpeech: 'noun', meaning: { vi: '11' } }],
-    note: { vi: '10 + 1' }
+    words: [{ word: '{十|じゅう}', partOfSpeech: 'noun', meaning: { vi: '10' } }],
+    note: { vi: 'không thêm いち' }
   },
   {
-    label: { vi: '14' },
-    words: [{ word: '{十|じゅう}{四|よん}', partOfSpeech: 'noun', meaning: { vi: '14' } }],
-    note: { vi: '10 + 4' }
+    label: { vi: '100' },
+    words: [{ word: '{百|ひゃく}', partOfSpeech: 'noun', meaning: { vi: '100' } }],
+    note: { vi: 'không thêm いち' }
   },
   {
-    label: { vi: '19' },
-    words: [{ word: '{十|じゅう}{九|きゅう}', partOfSpeech: 'noun', meaning: { vi: '19' } }],
-    note: { vi: '10 + 9' }
+    label: { vi: '1.000' },
+    words: [{ word: '{千|せん}', partOfSpeech: 'noun', meaning: { vi: '1.000' } }],
+    note: { vi: 'không thêm いち' }
   },
   {
-    label: { vi: '20' },
-    words: [{ word: '{二|に}{十|じゅう}', partOfSpeech: 'noun', meaning: { vi: '20' } }],
-    note: { vi: '2 x 10' }
+    label: { vi: '10.000' },
+    words: [{ word: '{一|いち}{万|まん}', partOfSpeech: 'noun', meaning: { vi: '10.000' } }],
+    note: { vi: '1 vạn, luôn có いち, không nói まん một mình' }
   },
   {
-    label: { vi: '25' },
-    words: [{ word: '{二|に}{十|じゅう}{五|ご}', partOfSpeech: 'noun', meaning: { vi: '25' } }],
-    note: { vi: '2 x 10 + 5' }
-  },
-  {
-    label: { vi: '38' },
-    words: [{ word: '{三|さん}{十|じゅう}{八|はち}', partOfSpeech: 'noun', meaning: { vi: '38' } }],
-    note: { vi: '3 x 10 + 8' }
-  },
-  {
-    label: { vi: '40' },
-    words: [{ word: '{四|よん}{十|じゅう}', partOfSpeech: 'noun', meaning: { vi: '40' } }],
-    note: { vi: '4 x 10' }
-  },
-  {
-    label: { vi: '70' },
-    words: [{ word: '{七|なな}{十|じゅう}', partOfSpeech: 'noun', meaning: { vi: '70' } }],
-    note: { vi: '7 x 10' }
-  },
-  {
-    label: { vi: '99' },
-    words: [
-      { word: '{九|きゅう}{十|じゅう}{九|きゅう}', partOfSpeech: 'noun', meaning: { vi: '99' } }
-    ],
-    note: { vi: '9 x 10 + 9' }
+    label: { vi: '100 triệu' },
+    words: [{ word: '{一|いち}{億|おく}', partOfSpeech: 'noun', meaning: { vi: '100 triệu' } }],
+    note: { vi: '1 ức, luôn có いち' }
   }
 ];
 
 /** Hundreds next to thousands, one digit a row. */
 const HUNDRED_ROWS: ReferenceCompareRow[] = [
-  {
-    label: { vi: '1' },
-    words: [
-      { word: '{百|ひゃく}', partOfSpeech: 'noun', meaning: { vi: '100' } },
-      { word: '{千|せん}', partOfSpeech: 'noun', meaning: { vi: '1.000' } }
-    ]
-  },
   {
     label: { vi: '2' },
     words: [
@@ -164,44 +129,30 @@ const HUNDRED_ROWS: ReferenceCompareRow[] = [
   }
 ];
 
-/** Japanese groups big numbers by four digits: 万, then 億. */
-const MYRIAD_ROWS: ReferenceCompareRow[] = [
+/** How numbers under 10.000 are put together. */
+const JOINED_ROWS: ReferenceCompareRow[] = [
   {
-    label: { vi: '10.000' },
-    words: [{ word: '{一|いち}{万|まん}', partOfSpeech: 'noun', meaning: { vi: '10.000' } }],
-    note: { vi: '1 vạn (1 0000)' }
+    label: { vi: '11' },
+    words: [{ word: '{十|じゅう}{一|いち}', partOfSpeech: 'noun', meaning: { vi: '11' } }],
+    note: { vi: '10 + 1' }
   },
   {
-    label: { vi: '20.000' },
-    words: [{ word: '{二|に}{万|まん}', partOfSpeech: 'noun', meaning: { vi: '20.000' } }],
-    note: { vi: '2 vạn (2 0000)' }
+    label: { vi: '20' },
+    words: [{ word: '{二|に}{十|じゅう}', partOfSpeech: 'noun', meaning: { vi: '20' } }],
+    note: { vi: '2 x 10' }
   },
   {
-    label: { vi: '100.000' },
-    words: [{ word: '{十|じゅう}{万|まん}', partOfSpeech: 'noun', meaning: { vi: '100.000' } }],
-    note: { vi: '10 vạn (10 0000)' }
+    label: { vi: '25' },
+    words: [{ word: '{二|に}{十|じゅう}{五|ご}', partOfSpeech: 'noun', meaning: { vi: '25' } }],
+    note: { vi: '2 x 10 + 5' }
   },
   {
-    label: { vi: '1 triệu' },
-    words: [{ word: '{百|ひゃく}{万|まん}', partOfSpeech: 'noun', meaning: { vi: '1 triệu' } }],
-    note: { vi: '100 vạn (100 0000)' }
-  },
-  {
-    label: { vi: '10 triệu' },
+    label: { vi: '99' },
     words: [
-      { word: '{一|いっ}{千|せん}{万|まん}', partOfSpeech: 'noun', meaning: { vi: '10 triệu' } }
+      { word: '{九|きゅう}{十|じゅう}{九|きゅう}', partOfSpeech: 'noun', meaning: { vi: '99' } }
     ],
-    note: { vi: '1.000 vạn (1000 0000)' }
+    note: { vi: '9 x 10 + 9' }
   },
-  {
-    label: { vi: '100 triệu' },
-    words: [{ word: '{一|いち}{億|おく}', partOfSpeech: 'noun', meaning: { vi: '100 triệu' } }],
-    note: { vi: '1 ức (1 0000 0000)' }
-  }
-];
-
-/** Whole numbers, from hundreds to over a million. */
-const BIG_ROWS: ReferenceCompareRow[] = [
   {
     label: { vi: '105' },
     words: [{ word: '{百|ひゃく}{五|ご}', partOfSpeech: 'noun', meaning: { vi: '105' } }],
@@ -217,28 +168,6 @@ const BIG_ROWS: ReferenceCompareRow[] = [
       }
     ],
     note: { vi: '300 + 60 + 5' }
-  },
-  {
-    label: { vi: '880' },
-    words: [
-      {
-        word: '{八|はっ}{百|ぴゃく}{八|はち}{十|じゅう}',
-        partOfSpeech: 'noun',
-        meaning: { vi: '880' }
-      }
-    ],
-    note: { vi: '800 + 80' }
-  },
-  {
-    label: { vi: '1.999' },
-    words: [
-      {
-        word: '{千|せん}{九|きゅう}{百|ひゃく}{九|きゅう}{十|じゅう}{九|きゅう}',
-        partOfSpeech: 'noun',
-        meaning: { vi: '1.999' }
-      }
-    ],
-    note: { vi: '1.000 + 900 + 90 + 9' }
   },
   {
     label: { vi: '2.026' },
@@ -261,12 +190,11 @@ const BIG_ROWS: ReferenceCompareRow[] = [
       }
     ],
     note: { vi: '3.000 + 600' }
-  },
-  {
-    label: { vi: '10.005' },
-    words: [{ word: '{一|いち}{万|まん}{五|ご}', partOfSpeech: 'noun', meaning: { vi: '10.005' } }],
-    note: { vi: '1 vạn + 5' }
-  },
+  }
+];
+
+/** Japanese groups big numbers by four digits, each group closed by 万. */
+const MYRIAD_ROWS: ReferenceCompareRow[] = [
   {
     label: { vi: '12.500' },
     words: [
@@ -290,6 +218,11 @@ const BIG_ROWS: ReferenceCompareRow[] = [
     note: { vi: '3 vạn + 8.000' }
   },
   {
+    label: { vi: '100.000' },
+    words: [{ word: '{十|じゅう}{万|まん}', partOfSpeech: 'noun', meaning: { vi: '100.000' } }],
+    note: { vi: '10 vạn' }
+  },
+  {
     label: { vi: '125.680' },
     words: [
       {
@@ -301,15 +234,76 @@ const BIG_ROWS: ReferenceCompareRow[] = [
     note: { vi: '12 vạn + 5.000 + 600 + 80' }
   },
   {
-    label: { vi: '1.500.000' },
+    label: { vi: '1 triệu' },
+    words: [{ word: '{百|ひゃく}{万|まん}', partOfSpeech: 'noun', meaning: { vi: '1 triệu' } }],
+    note: { vi: '100 vạn' }
+  },
+  {
+    label: { vi: '10 triệu' },
+    words: [
+      { word: '{一|いっ}{千|せん}{万|まん}', partOfSpeech: 'noun', meaning: { vi: '10 triệu' } }
+    ],
+    note: { vi: '1.000 vạn' }
+  },
+  {
+    label: { vi: '250 triệu' },
     words: [
       {
-        word: '{百|ひゃく}{五|ご}{十|じゅう}{万|まん}',
+        word: '{二|に}{億|おく}{五|ご}{千|せん}{万|まん}',
         partOfSpeech: 'noun',
-        meaning: { vi: '1.500.000' }
+        meaning: { vi: '250 triệu' }
       }
     ],
-    note: { vi: '150 vạn' }
+    note: { vi: '2 ức + 5.000 vạn' }
+  }
+];
+
+/** Ages: number + 歳, with the sound changes. */
+const AGE_ROWS: ReferenceCompareRow[] = [
+  {
+    label: { vi: '1 tuổi' },
+    words: [{ word: '{一|いっ}{歳|さい}', partOfSpeech: 'noun', meaning: { vi: '1 tuổi' } }],
+    note: { vi: 'いち → いっ' }
+  },
+  {
+    label: { vi: '4 tuổi' },
+    words: [{ word: '{四|よん}{歳|さい}', partOfSpeech: 'noun', meaning: { vi: '4 tuổi' } }],
+    note: { vi: 'dùng よん' }
+  },
+  {
+    label: { vi: '7 tuổi' },
+    words: [{ word: '{七|なな}{歳|さい}', partOfSpeech: 'noun', meaning: { vi: '7 tuổi' } }],
+    note: { vi: 'dùng なな' }
+  },
+  {
+    label: { vi: '8 tuổi' },
+    words: [{ word: '{八|はっ}{歳|さい}', partOfSpeech: 'noun', meaning: { vi: '8 tuổi' } }],
+    note: { vi: 'はち → はっ' }
+  },
+  {
+    label: { vi: '9 tuổi' },
+    words: [{ word: '{九|きゅう}{歳|さい}', partOfSpeech: 'noun', meaning: { vi: '9 tuổi' } }],
+    note: { vi: 'dùng きゅう' }
+  },
+  {
+    label: { vi: '10 tuổi' },
+    words: [{ word: '{十|じゅっ}{歳|さい}', partOfSpeech: 'noun', meaning: { vi: '10 tuổi' } }],
+    note: { vi: 'じゅう → じゅっ (cũng đọc là じっさい)' }
+  },
+  {
+    label: { vi: '20 tuổi' },
+    words: [{ word: '{二十歳|はたち}', partOfSpeech: 'noun', meaning: { vi: '20 tuổi' } }],
+    note: { vi: 'từ riêng, không theo cách ghép số + さい' }
+  },
+  {
+    label: { vi: '25 tuổi' },
+    words: [
+      {
+        word: '{二|に}{十|じゅう}{五|ご}{歳|さい}',
+        partOfSpeech: 'noun',
+        meaning: { vi: '25 tuổi' }
+      }
+    ]
   }
 ];
 
@@ -1129,145 +1123,78 @@ export const n5Lesson1: Lesson = {
   reference: [
     {
       kind: 'vocab',
-      title: { vi: 'Số đếm từ 0 đến 10' },
+      title: { vi: 'Các số gốc' },
       includeInQuiz: false,
-      intro: {
-        vi: 'Học thuộc 11 số này trước, mọi số lớn hơn đều ghép từ đây. Số 4, 7, 9 có nhiều cách đọc, tùy từ đi sau.'
-      },
-      items: DIGIT_ROWS.flatMap((row) => row.words),
+      intro: { vi: 'Học thuộc các số này trước, các số khác hầu hết đều ghép từ đây.' },
+      items: BASE_ROWS.flatMap((row) => row.words),
       compare: {
-        columns: [{ vi: 'Số' }, { vi: 'Cách đọc' }, { vi: 'Cách đọc khác' }],
-        rows: DIGIT_ROWS
-      },
-      notes: [{ vi: 'Khi ghép số lớn hoặc đọc giá tiền, hãy dùng よん, なな, きゅう.' }]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Ghép số từ 11 đến 99' },
-      includeInQuiz: false,
-      intro: {
-        vi: 'Đọc hàng chục trước, hàng đơn vị sau, không thêm từ nào ở giữa. Từ 20 trở lên thì nói số chục rồi đến じゅう: 20 là "hai mười" (にじゅう). Riêng 10 chỉ nói じゅう, không nói いちじゅう.'
-      },
-      items: TENS_ROWS.flatMap((row) => row.words),
-      compare: { columns: [{ vi: 'Số' }, { vi: 'Cách đọc' }, { vi: 'Cách ghép' }], rows: TENS_ROWS }
+        columns: [{ vi: 'Số' }, { vi: 'Cách đọc' }, { vi: 'Lưu ý' }],
+        rows: BASE_ROWS,
+        widths: [20, 25, 55]
+      }
     },
     {
       kind: 'vocab',
       title: { vi: 'Hàng trăm và hàng nghìn' },
       includeInQuiz: false,
       intro: {
-        vi: 'Ghép chữ số với ひゃく (trăm) hoặc せん (nghìn). 100 chỉ nói ひゃく, 1.000 chỉ nói せん, không thêm いち.'
+        vi: 'Đọc chữ số rồi thêm ひゃく (trăm) hoặc せん (nghìn). Có 5 số bị biến âm, cần nhớ riêng: 300, 600, 800, 3.000 và 8.000.'
       },
       items: HUNDRED_ROWS.flatMap((row) => row.words),
       compare: {
         columns: [{ vi: 'Chữ số' }, { vi: 'Hàng trăm' }, { vi: 'Hàng nghìn' }],
-        rows: HUNDRED_ROWS
-      },
-      notes: [
-        {
-          vi: 'Có 5 số bị biến âm, cần nhớ riêng: 300 (さんびゃく), 600 (ろっぴゃく), 800 (はっぴゃく), 3.000 (さんぜん), 8.000 (はっせん).'
-        }
-      ]
+        rows: HUNDRED_ROWS,
+        widths: [20, 40, 40]
+      }
     },
     {
       kind: 'vocab',
-      title: { vi: 'Hàng vạn trở lên' },
+      title: { vi: 'Cách ghép số' },
       includeInQuiz: false,
       intro: {
-        vi: 'Tiếng Việt tách số lớn theo nhóm 3 chữ số (nghìn, triệu, tỷ), còn tiếng Nhật tách theo nhóm 4 chữ số: まん (vạn, 4 số 0) rồi đến おく (ức, 8 số 0). Vì vậy tiếng Nhật không có từ riêng cho "triệu": 1 triệu là 100 vạn.'
+        vi: 'Đọc lần lượt từ hàng lớn đến hàng nhỏ: nghìn, trăm, chục, đơn vị. Hàng nào là 0 thì bỏ qua, không có từ như "lẻ" hay "linh".'
+      },
+      items: JOINED_ROWS.flatMap((row) => row.words),
+      compare: {
+        columns: [{ vi: 'Số' }, { vi: 'Cách ghép' }, { vi: 'Cách đọc' }],
+        rows: JOINED_ROWS,
+        widths: [20, 30, 50],
+        noteFirst: true
+      }
+    },
+    {
+      kind: 'vocab',
+      title: { vi: 'Số từ 10.000 trở lên' },
+      includeInQuiz: false,
+      intro: {
+        vi: 'Tiếng Nhật tách số lớn theo nhóm 4 chữ số, không phải 3 như tiếng Việt. Đếm 4 chữ số từ phải sang, đọc phần bên trái rồi thêm まん (vạn), sau đó đọc 4 chữ số còn lại. Ví dụ: 125.680 tách thành 12 và 5680, đọc là じゅうにまん + ごせんろっぴゃくはちじゅう.'
       },
       items: MYRIAD_ROWS.flatMap((row) => row.words),
       compare: {
-        columns: [{ vi: 'Số' }, { vi: 'Cách đọc' }, { vi: 'Cách hiểu' }],
-        rows: MYRIAD_ROWS
+        columns: [{ vi: 'Số' }, { vi: 'Cách ghép' }, { vi: 'Cách đọc' }],
+        rows: MYRIAD_ROWS,
+        widths: [20, 30, 50],
+        noteFirst: true
       },
       notes: [
-        { vi: 'Khác với 100 và 1.000, số 10.000 phải nói đủ いちまん, không nói まん một mình.' }
-      ]
-    },
-    {
-      kind: 'steps',
-      title: { vi: 'Cách đọc một số lớn' },
-      intro: { vi: 'Ví dụ với số 125.680:' },
-      steps: [
         {
-          text: { vi: 'Bỏ dấu chấm, đếm từ phải sang trái và tách mỗi nhóm 4 chữ số: 12 và 5680.' }
-        },
-        {
-          text: {
-            vi: 'Đọc nhóm bên trái như một số bình thường, rồi thêm まん: 12 là じゅうに, vậy là じゅうにまん.'
-          }
-        },
-        {
-          text: {
-            vi: 'Đọc tiếp nhóm bên phải theo thứ tự nghìn, trăm, chục, đơn vị: ごせん, ろっぴゃく, はちじゅう.'
-          }
-        },
-        { text: { vi: 'Nối lại: じゅうにまんごせんろっぴゃくはちじゅう.' } }
-      ],
-      notes: [
-        {
-          vi: 'Hàng nào là số 0 thì bỏ qua, không đọc gì và không có từ như "lẻ", "linh": 105 là ひゃくご.'
+          vi: 'Tiếng Nhật không có từ riêng cho "triệu": 1 triệu là 100 vạn, 10 triệu là 1.000 vạn. Riêng 10 triệu phải có いっ ở đầu: いっせんまん. Từ 100 triệu trở lên thì tách thêm một nhóm 4 chữ số nữa, đọc với おく (ức).'
         }
       ]
-    },
-    {
-      kind: 'vocab',
-      title: { vi: 'Ví dụ ghép số lớn' },
-      includeInQuiz: false,
-      intro: { vi: 'Hãy che cột giữa, thử tự đọc rồi bấm vào để nghe và so lại.' },
-      items: BIG_ROWS.flatMap((row) => row.words),
-      compare: { columns: [{ vi: 'Số' }, { vi: 'Cách đọc' }, { vi: 'Cách ghép' }], rows: BIG_ROWS }
     },
     {
       kind: 'vocab',
       title: { vi: 'Tuổi' },
       includeInQuiz: false,
       intro: {
-        vi: 'Số + {歳|さい}. Số 1, 8, 10 bị biến âm, còn 20 tuổi có từ riêng. Số lớn hơn cũng biến âm như vậy: 18 tuổi là じゅうはっさい, 21 tuổi là にじゅういっさい.'
+        vi: 'Đọc số rồi thêm {歳|さい}. Với 1, 8, 10, âm cuối của số đổi thành っ (ngắt lại một nhịp) trước さい. Số lớn hơn có chữ số cuối là 1, 8 hoặc là số tròn chục (30, 40...) cũng đổi như vậy: 18 tuổi là じゅうはっさい, 21 tuổi là にじゅういっさい, 30 tuổi là さんじゅっさい. Riêng 20 tuổi là はたち, còn 100 tuổi là ひゃくさい, không biến âm.'
       },
-      items: [
-        {
-          word: '{一|いっ}{歳|さい}',
-          partOfSpeech: 'noun',
-          meaning: { vi: '1 tuổi' }
-        },
-        {
-          word: '{四|よん}{歳|さい}',
-          partOfSpeech: 'noun',
-          meaning: { vi: '4 tuổi' }
-        },
-        {
-          word: '{七|なな}{歳|さい}',
-          partOfSpeech: 'noun',
-          meaning: { vi: '7 tuổi' }
-        },
-        {
-          word: '{八|はっ}{歳|さい}',
-          partOfSpeech: 'noun',
-          meaning: { vi: '8 tuổi' }
-        },
-        {
-          word: '{九|きゅう}{歳|さい}',
-          partOfSpeech: 'noun',
-          meaning: { vi: '9 tuổi' }
-        },
-        {
-          word: '{十|じゅっ}{歳|さい}',
-          partOfSpeech: 'noun',
-          meaning: { vi: '10 tuổi' }
-        },
-        {
-          word: '{二十歳|はたち}',
-          partOfSpeech: 'noun',
-          meaning: { vi: '20 tuổi' }
-        },
-        {
-          word: '{二|に}{十|じゅう}{五|ご}{歳|さい}',
-          partOfSpeech: 'noun',
-          meaning: { vi: '25 tuổi' }
-        }
-      ]
+      items: AGE_ROWS.flatMap((row) => row.words),
+      compare: {
+        columns: [{ vi: 'Tuổi' }, { vi: 'Cách đọc' }, { vi: 'Lưu ý' }],
+        rows: AGE_ROWS,
+        widths: [20, 30, 50]
+      }
     }
   ]
 };
