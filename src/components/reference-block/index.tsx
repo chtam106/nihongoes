@@ -102,7 +102,14 @@ function ReferenceCompareTable({ compare, locale }: ReferenceCompareTableProps) 
           border: 1,
           borderColor: 'divider'
         },
-        '& tr > th:first-of-type': { width: '28%' }
+        '& tr > th:first-of-type': { width: '28%' },
+        ...compare.widths?.reduce(
+          (sx, width, index) => ({
+            ...sx,
+            [`& thead th:nth-of-type(${index + 1})`]: { width: `${width}%` }
+          }),
+          {}
+        )
       }}
     >
       <thead>
@@ -125,7 +132,7 @@ function ReferenceCompareTable({ compare, locale }: ReferenceCompareTableProps) 
               </Typography>
             </th>
             {compare.columns.slice(1).map((_, index) => {
-              const item = row.words[index];
+              const item = row.words[compare.noteFirst ? index - 1 : index];
               const headword = item && vocabHeadwordParts(item);
               const note = item ? undefined : row.note;
 
