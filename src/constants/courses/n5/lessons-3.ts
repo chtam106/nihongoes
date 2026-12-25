@@ -212,7 +212,7 @@ export const n5Lesson3: Lesson = {
     {
       word: 'じゃ',
       partOfSpeech: 'conjunction',
-      meaning: { vi: 'thế thì, vậy thì' }
+      meaning: { vi: 'vậy thì, thế thì (cách nói thân mật)' }
     }
   ],
   phrases: [

@@ -213,7 +213,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'Giỏi quá!/Hay quá!' },
+      prompt: { vi: 'Giỏi quá! / Đáng nể thật! (thán phục)' },
       ja: 'すごいですね。'
     },
     {

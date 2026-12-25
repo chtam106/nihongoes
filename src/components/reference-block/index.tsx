@@ -127,6 +127,7 @@ function ReferenceCompareTable({ compare, locale }: ReferenceCompareTableProps) 
             {compare.columns.slice(1).map((_, index) => {
               const item = row.words[index];
               const headword = item && vocabHeadwordParts(item);
+              const note = item ? undefined : row.note;
 
               return (
                 <td key={index}>
@@ -135,7 +136,12 @@ function ReferenceCompareTable({ compare, locale }: ReferenceCompareTableProps) 
                       <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
                     </SpeakableTableText>
                   )}
-                  {!headword && '-'}
+                  {note && (
+                    <Typography variant="body1" component="span">
+                      {renderRubyText(note[locale], { keepSpaces: true })}
+                    </Typography>
+                  )}
+                  {!headword && !note && '-'}
                 </td>
               );
             })}

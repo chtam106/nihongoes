@@ -308,7 +308,7 @@ export const n5Lesson5: Lesson = {
     {
       word: 'どういたしまして。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Không có gì đâu (đừng bận tâm).' }
+      meaning: { vi: 'Không có chi. (câu đầy đủ, lịch sự, đáp lời cảm ơn)' }
     }
   ],
   conversation: [
@@ -428,7 +428,7 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'staff',
           ja: 'どういたしまして。',
-          meaning: { vi: 'Không có gì.' }
+          meaning: { vi: 'Không có chi.' }
         }
       ]
     },

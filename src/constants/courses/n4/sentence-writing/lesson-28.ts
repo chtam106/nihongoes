@@ -139,7 +139,7 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
     },
 
     {
-      prompt: { vi: 'Ừm...' },
+      prompt: { vi: 'Ừm... (phân vân, thấy khó quyết)' },
       ja: 'うーん'
     }
   ]

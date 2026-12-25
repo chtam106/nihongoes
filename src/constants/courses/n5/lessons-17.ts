@@ -184,7 +184,7 @@ export const n5Lesson17: Lesson = {
     {
       word: 'それから',
       partOfSpeech: 'conjunction',
-      meaning: { vi: 'ngoài ra, thêm nữa (đứng đầu câu, nói thêm một ý)' }
+      meaning: { vi: 'rồi còn, thêm nữa là (đứng đầu câu, nói thêm một ý)' }
     },
     {
       word: 'でも',

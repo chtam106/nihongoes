@@ -204,12 +204,12 @@ export const n5Lesson9: Lesson = {
       word: 'たくさん',
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: { vi: 'determiner' },
-      meaning: { vi: 'nhiều' }
+      meaning: { vi: 'nhiều (nói kèm hành động: ăn nhiều, có nhiều)' }
     },
     {
       word: '{少|すこ}し',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'một chút, ít' }
+      meaning: { vi: 'một chút, một ít (lượng nhỏ, dùng cả khi viết)' }
     },
     {
       word: '{全|ぜん}{然|ぜん}',
@@ -220,7 +220,7 @@ export const n5Lesson9: Lesson = {
       word: '{早|はや}く／{速|はや}く',
       reading: 'はやく',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'sớm; nhanh' }
+      meaning: { vi: 'sớm; nhanh (nói kèm hành động: dậy sớm, chạy nhanh)' }
     },
     {
       word: '～から',

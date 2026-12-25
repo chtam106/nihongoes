@@ -191,7 +191,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
       ja: 'ありがとうございました。'
     },
     {
-      prompt: { vi: 'Không có gì đâu (đừng bận tâm).' },
+      prompt: { vi: 'Không có chi. (câu đầy đủ, lịch sự, đáp lời cảm ơn)' },
       ja: 'どういたしまして。'
     }
   ]

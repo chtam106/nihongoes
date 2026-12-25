@@ -140,7 +140,7 @@ export const n5Lesson18: Lesson = {
     {
       word: 'それは{面|おも}{白|しろ}いですね。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Hay thật nhỉ.' }
+      meaning: { vi: 'Chuyện đó thú vị thật nhỉ.' }
     },
     {
       word: '{本|ほん}{当|とう}ですか？',
@@ -170,7 +170,7 @@ export const n5Lesson18: Lesson = {
         {
           speakerId: 'yamada',
           ja: 'へえ、それは{面|おも}{白|しろ}いですね。どんな{切|きっ}{手|て}がありますか？',
-          meaning: { vi: 'Thế á! Hay thật nhỉ. Anh có những con tem nào?' }
+          meaning: { vi: 'Thế á! Thú vị thật nhỉ. Anh có những con tem nào?' }
         },
         {
           speakerId: 'alex',

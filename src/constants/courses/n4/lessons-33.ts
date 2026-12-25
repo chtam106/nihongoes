@@ -210,7 +210,7 @@ export const n4Lesson33: Lesson = {
     {
       word: '～ほど',
       partOfSpeech: 'particle',
-      meaning: { vi: 'khoảng ~, tầm ~' }
+      meaning: { vi: 'khoảng ~, tầm ~ (đứng sau số lượng, cách nói trang trọng)' }
     },
     {
       word: '{駐|ちゅう}{車|しゃ}{違|い}{反|はん}',
