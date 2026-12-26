@@ -60,7 +60,7 @@ export const n5Lesson23SentenceWriting: LessonSentenceWriting = {
           ja: '{右|みぎ}へ{曲|ま}がると、{駅|えき}があります。'
         },
         {
-          prompt: { vi: 'Bật đèn lên thì sáng ra.' },
+          prompt: { vi: 'Bật đèn lên thì sẽ sáng.' },
           ja: '{電|でん}{気|き}をつけると、{明|あか}るくなります。'
         }
       ]
@@ -85,7 +85,7 @@ export const n5Lesson23SentenceWriting: LessonSentenceWriting = {
           ja: 'テレビの{音|おと}が{小|ちい}さいですね。'
         },
         {
-          prompt: { vi: 'Đường tối nên hãy cẩn thận.' },
+          prompt: { vi: 'Đường tối nên anh cẩn thận nhé.' },
           ja: '{道|みち}が{暗|くら}いですから、{気|き}をつけてください。'
         }
       ]
@@ -106,7 +106,7 @@ export const n5Lesson23SentenceWriting: LessonSentenceWriting = {
           ja: '{二|ふた}つ{目|め}の{角|かど}を{右|みぎ}へ{曲|ま}がってください。'
         },
         {
-          prompt: { vi: 'Hãy qua cây cầu này.' },
+          prompt: { vi: 'Anh đi qua cây cầu này nhé.' },
           ja: 'この{橋|はし}を{渡|わた}ってください。'
         },
         {

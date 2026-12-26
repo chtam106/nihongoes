@@ -208,7 +208,7 @@ export const n5Lesson22: Lesson = {
         {
           speakerId: 'miller',
           ja: 'すみません。{今日|きょう}は{友|とも}{達|だち}に{会|あ}う{約|やく}{束|そく}があります。あしたは{都|つ}{合|ごう}がいいです。',
-          meaning: { vi: 'Xin lỗi, hôm nay tôi có hẹn gặp một người bạn. Ngày mai thì tôi tiện.' }
+          meaning: { vi: 'Xin lỗi, hôm nay tôi có hẹn gặp một người bạn. Ngày mai thì tôi rảnh.' }
         },
         {
           speakerId: 'agent',
@@ -228,7 +228,7 @@ export const n5Lesson22: Lesson = {
         {
           speakerId: 'sato',
           ja: 'キムさん、お{誕|たん}{生|じょう}{日|び}おめでとうございます。',
-          meaning: { vi: 'Kim, chúc mừng sinh nhật.' }
+          meaning: { vi: 'Chị Kim, chúc mừng sinh nhật.' }
         },
         {
           speakerId: 'kim',
@@ -243,7 +243,7 @@ export const n5Lesson22: Lesson = {
         {
           speakerId: 'kim',
           ja: 'いただきます。……とてもおいしいです。',
-          meaning: { vi: 'Tôi xin phép ăn. ... Ngon lắm.' }
+          meaning: { vi: 'Vậy tôi ăn nhé. ... Ngon lắm.' }
         },
         {
           speakerId: 'sato',
@@ -260,17 +260,17 @@ export const n5Lesson22: Lesson = {
         {
           speakerId: 'sato',
           ja: 'そうですか。すてきなセーターですね。',
-          meaning: { vi: 'Vậy à. Áo len đẹp nhỉ.' }
+          meaning: { vi: 'Vậy à. Áo len đẹp quá nhỉ.' }
         },
         {
           speakerId: 'kim',
           ja: 'ええ、{私|わたし}があげたセーターです。あそこでいっしょに{話|はな}しましょうか？',
-          meaning: { vi: 'Vâng, áo tôi tặng đấy. Mình ra đằng kia nói chuyện cùng nhé?' }
+          meaning: { vi: 'Vâng, áo tôi tặng đấy. Mình ra đằng kia nói chuyện nhé?' }
         },
         {
           speakerId: 'sato',
           ja: 'ええ、そうしましょう。',
-          meaning: { vi: 'Vâng, làm vậy đi.' }
+          meaning: { vi: 'Vâng, vậy đi.' }
         }
       ]
     }
@@ -305,7 +305,7 @@ export const n5Lesson22: Lesson = {
           answer: '{高|たか}い',
           after: 'アパートは{借|か}りません。',
           distractors: ['{高|たか}いな', '{高|たか}いの', '{高|たか}くて'],
-          meaning: { vi: 'Tôi không thuê căn hộ có tiền thuê cao.' }
+          meaning: { vi: 'Tôi không thuê căn hộ có giá thuê cao.' }
         },
         {
           before: '{親|しん}{切|せつ}',
@@ -331,7 +331,7 @@ export const n5Lesson22: Lesson = {
         },
         {
           ja: '{家|や}{賃|ちん}が{高|たか}いアパートは{借|か}りません。',
-          meaning: { vi: 'Tôi không thuê căn hộ có tiền thuê cao.' }
+          meaning: { vi: 'Tôi không thuê căn hộ có giá thuê cao.' }
         },
         {
           ja: '{親|しん}{切|せつ}な{人|ひと}が{好|す}きです。',
@@ -348,7 +348,7 @@ export const n5Lesson22: Lesson = {
       flashcardSentences: [
         {
           ja: '{駅|えき}の{前|まえ}にある{店|みせ}で{買|か}いました。',
-          meaning: { vi: 'Tôi đã mua nó ở cửa hàng trước nhà ga.' }
+          meaning: { vi: 'Cái này tôi mua ở cửa hàng trước nhà ga.' }
         },
         {
           ja: '{兄|あに}が{書|か}いた{本|ほん}を{読|よ}みました。',
@@ -540,11 +540,11 @@ export const n5Lesson22: Lesson = {
       flashcardSentences: [
         {
           ja: 'そろそろ{帰|かえ}りましょうか？',
-          meaning: { vi: 'Chúng ta về thôi nhỉ? (rủ cùng làm)' }
+          meaning: { vi: 'Mình về thôi nhỉ? (rủ cùng làm)' }
         },
         {
           ja: 'ええ、そうしましょう。',
-          meaning: { vi: 'Vâng, làm vậy đi. (trả lời câu "Chúng ta về thôi nhỉ?")' }
+          meaning: { vi: 'Vâng, vậy đi. (trả lời câu "Mình về thôi nhỉ?")' }
         }
       ],
       clozes: [
@@ -553,14 +553,14 @@ export const n5Lesson22: Lesson = {
           answer: 'ましょうか',
           after: '？',
           distractors: ['ましょう', 'ましたか', 'ませんでしたか'],
-          meaning: { vi: 'Chúng ta về thôi nhỉ? (hỏi ý người nghe)' }
+          meaning: { vi: 'Mình về thôi nhỉ? (hỏi ý người nghe)' }
         },
         {
           before: '「そろそろ{帰|かえ}りましょうか？」「ええ、',
           answer: 'そうしましょう',
           after: '。」',
           distractors: ['そうしました', 'そうです', 'そうしません'],
-          meaning: { vi: 'Chúng ta về thôi nhỉ? - Vâng, làm vậy đi.' }
+          meaning: { vi: 'Mình về thôi nhỉ? - Vâng, vậy đi.' }
         },
         {
           before: '{駅|えき}までタクシーで{行|い}き',
@@ -570,26 +570,26 @@ export const n5Lesson22: Lesson = {
           meaning: { vi: 'Mình đi taxi đến ga nhé? (hỏi ý người nghe)' }
         }
       ],
-      title: { vi: 'Chúng ta ... nhé?' },
+      title: { vi: 'Mình ... nhé?' },
       explanation: {
         vi: 'Ở bài 14, V-ましょうか là lời đề nghị làm giúp người nghe. Mẫu này cũng dùng để rủ người nghe cùng làm việc gì đó, giống "mình ... nhé?". Khác với V-ませんか (bài 6): V-ませんか hỏi xem người nghe có muốn không, còn V-ましょうか dùng khi gần như chắc người nghe cũng muốn.'
       },
       examples: [],
       answers: {
         explanation: {
-          vi: 'Đồng ý thì nói ええ、そうしましょう (vâng, làm vậy đi) hoặc nhắc lại động từ với ましょう. Muốn làm cách khác thì nói lý do với から rồi đề nghị lại bằng ましょう.'
+          vi: 'Đồng ý thì nói ええ、そうしましょう (vâng, vậy đi) hoặc nhắc lại động từ với ましょう. Muốn làm cách khác thì nói lý do với から rồi đề nghị lại bằng ましょう.'
         },
         examples: [
           {
             ja: 'そろそろ{帰|かえ}りましょうか？',
-            meaning: { vi: 'Chúng ta về thôi nhỉ?' },
+            meaning: { vi: 'Mình về thôi nhỉ?' },
 
             dialogueGroup: 'qa-22-5-1',
             speaker: { name: '鈴木', gender: 'male' }
           },
           {
             ja: 'ええ、そうしましょう。',
-            meaning: { vi: 'Vâng, làm vậy đi.' },
+            meaning: { vi: 'Vâng, vậy đi.' },
             dialogueGroup: 'qa-22-5-1',
             speaker: { name: '林', gender: 'female' }
           },

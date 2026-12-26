@@ -153,7 +153,7 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
           ja: 'ぜひ{馬|うま}に{乗|の}りたいです。'
         },
         {
-          prompt: { vi: 'Nhất định hãy đến Nhật nhé.' },
+          prompt: { vi: 'Nhất định anh/chị phải đến Nhật nhé.' },
           ja: 'ぜひ{日|に}{本|ほん}へ{来|き}てください。'
         },
         {
@@ -161,7 +161,7 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
           ja: 'ぜひ{京|きょう}{都|と}へ{行|い}きたいです。'
         },
         {
-          prompt: { vi: 'Nhất định hãy hát bài này nhé.' },
+          prompt: { vi: 'Nhất định anh/chị phải hát bài này nhé.' },
           ja: 'ぜひこの{歌|うた}を{歌|うた}ってください。'
         },
         {

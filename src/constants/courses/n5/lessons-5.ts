@@ -343,7 +343,7 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'mai',
           ja: 'そうですか。',
-          meaning: { vi: 'Thế à.' }
+          meaning: { vi: 'Vậy à.' }
         },
         {
           speakerId: 'ken',
@@ -373,7 +373,7 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'アレックスさん、{誕|たん}{生|じょう}{日|び}はいつですか？',
-          meaning: { vi: 'Alex, sinh nhật bạn khi nào?' }
+          meaning: { vi: 'Anh Alex, sinh nhật anh là khi nào?' }
         },
         {
           speakerId: 'alex',
@@ -383,7 +383,7 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'そうですか。{来|らい}{週|しゅう}ですね。',
-          meaning: { vi: 'Thế à. Tuần sau rồi nhỉ.' }
+          meaning: { vi: 'Vậy à. Tuần sau rồi nhỉ.' }
         },
         {
           speakerId: 'alex',
@@ -418,7 +418,7 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'staff',
           ja: 'いいえ、{行|い}きません。{京|きょう}{都|と}は{3|さん}{番|ばん}{線|せん}の「{急|きゅう}{行|こう}」です。',
-          meaning: { vi: 'Không, không đi. Đi Kyoto thì là tàu tốc hành ở sân ga số 3.' }
+          meaning: { vi: 'Không, không đi. Muốn đi Kyoto thì chị đi tàu tốc hành ở sân ga số 3.' }
         },
         {
           speakerId: 'lin',
@@ -458,12 +458,12 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'lin',
           ja: 'いいえ、{帰|かえ}りません。{来|らい}{年|ねん}の{3|さん}{月|がつ}に{帰|かえ}ります。',
-          meaning: { vi: 'Không, tôi không về. Tháng 3 sang năm tôi về.' }
+          meaning: { vi: 'Không, tôi không về. Tháng 3 sang năm tôi mới về.' }
         },
         {
           speakerId: 'ken',
           ja: '{家|か}{族|ぞく}と{帰|かえ}りますか？',
-          meaning: { vi: 'Bạn về với gia đình à?' }
+          meaning: { vi: 'Bạn về cùng gia đình à?' }
         },
         {
           speakerId: 'lin',
@@ -531,7 +531,7 @@ export const n5Lesson5: Lesson = {
         examples: [
           {
             ja: 'あしたどこへ{行|い}きますか？',
-            meaning: { vi: 'Ngày mai bạn đi đâu?' },
+            meaning: { vi: 'Ngày mai anh đi đâu?' },
             dialogueGroup: 'where-go',
             speaker: { name: '佐藤', gender: 'female' }
           },
@@ -549,7 +549,7 @@ export const n5Lesson5: Lesson = {
       flashcardSentences: [
         {
           ja: '{日|にち}{曜|よう}{日|び}はどこへも{行|い}きませんでした。',
-          meaning: { vi: 'Chủ nhật tôi đã không đi đâu cả. (nhấn vào hướng đi)' }
+          meaning: { vi: 'Hôm chủ nhật tôi không đi đâu cả. (nhấn vào hướng đi)' }
         }
       ],
 
@@ -566,7 +566,7 @@ export const n5Lesson5: Lesson = {
           answer: '{行|い}きませんでした',
           after: '。',
           distractors: ['{行|い}きました', '{行|い}きます', '{行|い}きません'],
-          meaning: { vi: 'Chủ nhật tôi đã không đi đâu cả.' }
+          meaning: { vi: 'Hôm chủ nhật tôi không đi đâu cả.' }
         },
         {
           before: 'だれ',
@@ -584,11 +584,11 @@ export const n5Lesson5: Lesson = {
         { ja: 'どこも{行|い}きません。', meaning: { vi: 'Tôi không đi đâu cả.' } },
         {
           ja: '{日|にち}{曜|よう}{日|び}どこへも{行|い}きませんでした。',
-          meaning: { vi: 'Chủ nhật tôi đã không đi đâu cả.' }
+          meaning: { vi: 'Hôm chủ nhật tôi không đi đâu cả.' }
         },
         {
           ja: '{何|なに}も{勉|べん}{強|きょう}しませんでした。',
-          meaning: { vi: 'Tôi đã không học gì cả.' }
+          meaning: { vi: 'Tôi chẳng học gì cả.' }
         },
         { ja: 'だれも{来|き}ませんでした。', meaning: { vi: 'Không có ai đến cả.' } }
       ]
@@ -627,7 +627,7 @@ export const n5Lesson5: Lesson = {
           answer: 'で',
           after: '{来|き}ました。',
           distractors: ['へ', 'と', 'に'],
-          meaning: { vi: 'Tôi đã đến bằng taxi.' }
+          meaning: { vi: 'Tôi đến đây bằng taxi.' }
         },
         {
           before: '{自|じ}{転|てん}{車|しゃ}',
@@ -639,12 +639,12 @@ export const n5Lesson5: Lesson = {
       ],
       title: { vi: 'Phương tiện (で)' },
       explanation: {
-        vi: 'で sau danh từ phương tiện chỉ cách thức. Đi bộ dùng {歩|ある}いて, không thêm で.'
+        vi: 'で đứng sau phương tiện đi lại, nghĩa là "bằng". Đi bộ dùng {歩|ある}いて, không thêm で.'
       },
 
       examples: [
         { ja: '{電|でん}{車|しゃ}で{行|い}きます。', meaning: { vi: 'Tôi đi bằng tàu điện.' } },
-        { ja: 'タクシーで{来|き}ました。', meaning: { vi: 'Tôi đã đến bằng taxi.' } },
+        { ja: 'タクシーで{来|き}ました。', meaning: { vi: 'Tôi đến đây bằng taxi.' } },
         {
           ja: '{駅|えき}から{歩|ある}いて{帰|かえ}りました。',
           meaning: { vi: 'Tôi đã đi bộ từ ga về nhà.' }
@@ -658,7 +658,7 @@ export const n5Lesson5: Lesson = {
         examples: [
           {
             ja: '{何|なん}で{東|とう}{京|きょう}へ{行|い}きますか？',
-            meaning: { vi: 'Bạn đi Tokyo bằng gì?' },
+            meaning: { vi: 'Chị đi Tokyo bằng gì?' },
             dialogueGroup: 'how-go',
             speaker: { name: '鈴木', gender: 'male' }
           },
@@ -733,7 +733,7 @@ export const n5Lesson5: Lesson = {
           },
           {
             ja: '{山|やま}{田|だ}さんと{行|い}きます。',
-            meaning: { vi: 'Tôi đi với anh/chị Yamada.' },
+            meaning: { vi: 'Tôi đi với anh Yamada.' },
             dialogueGroup: 'who-with',
             speaker: { name: 'トム', gender: 'male' }
           }
@@ -766,7 +766,7 @@ export const n5Lesson5: Lesson = {
           answer: 'いつ',
           after: 'ですか？',
           distractors: ['どこ', 'だれ', '{何|なん}'],
-          meaning: { vi: 'Sinh nhật của bạn là khi nào?' }
+          meaning: { vi: 'Sinh nhật bạn là khi nào?' }
         },
         {
           before: '',
@@ -790,7 +790,7 @@ export const n5Lesson5: Lesson = {
         examples: [
           {
             ja: 'いつ{日|に}{本|ほん}へ{来|き}ましたか？',
-            meaning: { vi: 'Bạn đến Nhật bao giờ?' },
+            meaning: { vi: 'Chị đến Nhật khi nào?' },
 
             dialogueGroup: 'qa-5-5-1',
             speaker: { name: '山田', gender: 'male' }
@@ -804,7 +804,7 @@ export const n5Lesson5: Lesson = {
           },
           {
             ja: '{誕|たん}{生|じょう}{日|び}はいつですか？',
-            meaning: { vi: 'Sinh nhật bạn khi nào?' },
+            meaning: { vi: 'Sinh nhật anh là khi nào?' },
 
             dialogueGroup: 'qa-5-5-2',
             speaker: { name: 'ユキ', gender: 'female' }
@@ -849,12 +849,12 @@ export const n5Lesson5: Lesson = {
           answer: 'よ',
           after: '。',
           distractors: ['ね', 'か', 'も'],
-          meaning: { vi: 'Ngày mai là ngày nghỉ đấy. (cho biết điều người nghe chưa biết)' }
+          meaning: { vi: 'Ngày mai được nghỉ đấy. (cho biết điều người nghe chưa biết)' }
         }
       ],
       title: { vi: 'Trợ từ cuối câu よ' },
       explanation: {
-        vi: 'よ ở cuối câu nhấn mạnh thông tin người nghe có thể chưa biết, hoặc truyền đạt phán đoán / ý kiến của người nói.'
+        vi: 'よ ở cuối câu nhấn mạnh điều người nghe có thể chưa biết, hoặc nêu ý kiến của người nói.'
       },
       examples: [],
       answers: {
@@ -881,7 +881,7 @@ export const n5Lesson5: Lesson = {
       flashcardSentences: [
         {
           ja: 'あしたは{休|やす}みですね。……そうですね。',
-          meaning: { vi: 'Ngày mai là ngày nghỉ nhỉ. ...Ừ nhỉ.' }
+          meaning: { vi: 'Ngày mai được nghỉ nhỉ. ...Ừ nhỉ.' }
         }
       ],
       clozes: [
@@ -897,7 +897,7 @@ export const n5Lesson5: Lesson = {
           answer: 'そうですね',
           after: '。」',
           distractors: ['そうですか', 'どうも', '{違|ちが}います'],
-          meaning: { vi: 'Hôm nay là ngày nghỉ nhỉ. - Ừ nhỉ. (đồng ý với người nói)' }
+          meaning: { vi: 'Hôm nay được nghỉ nhỉ. - Ừ nhỉ. (đồng ý với người nói)' }
         },
         {
           before: '「{次|つぎ}の{電|でん}{車|しゃ}は{9時|くじ}ですね。」「はい、',
@@ -905,13 +905,13 @@ export const n5Lesson5: Lesson = {
           after: '。」',
           distractors: ['そうですか', 'どうも', '{違|ちが}います'],
           meaning: {
-            vi: 'Chuyến tàu tiếp theo lúc 9 giờ nhỉ. - Vâng, đúng thế nhỉ. (đồng ý với người nói)'
+            vi: 'Chuyến tàu tiếp theo lúc 9 giờ nhỉ. - Vâng, đúng vậy. (đồng ý với người nói)'
           }
         }
       ],
       title: { vi: 'そうですね (đồng ý)' },
       explanation: {
-        vi: 'そうですね thể hiện đồng ý hoặc đồng cảm với điều đối phương nói. Khác với そうですか (Bài 2), vốn đánh dấu thông tin mới mà bạn chưa biết.'
+        vi: 'そうですね thể hiện đồng ý hoặc đồng cảm với điều đối phương nói. Còn そうですか (bài 2) dùng khi vừa nghe điều mình chưa biết.'
       },
       examples: [
         {

@@ -143,7 +143,7 @@ export const n5Lesson15: Lesson = {
     {
       word: 'ご{家|か}{族|ぞく}はお{元|げん}{気|き}ですか？',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Gia đình anh/chị có khỏe không?' }
+      meaning: { vi: 'Gia đình anh/chị có khỏe không ạ?' }
     }
   ],
   conversation: [
@@ -180,7 +180,7 @@ export const n5Lesson15: Lesson = {
         {
           speakerId: 'miller',
           ja: 'お{兄|にい}さんもいらっしゃいますか？',
-          meaning: { vi: 'Anh có anh trai nữa không?' }
+          meaning: { vi: 'Anh còn có anh trai nữa không?' }
         },
         {
           speakerId: 'yamada',
@@ -195,7 +195,7 @@ export const n5Lesson15: Lesson = {
         {
           speakerId: 'yamada',
           ja: 'そうですか。アメリカは{遠|とお}いですね。',
-          meaning: { vi: 'Vậy à. Mỹ thì xa nhỉ.' }
+          meaning: { vi: 'Vậy à. Mỹ xa nhỉ.' }
         }
       ]
     },
@@ -220,7 +220,7 @@ export const n5Lesson15: Lesson = {
         {
           speakerId: 'lee',
           ja: 'この{製|せい}{品|ひん}の{資|し}{料|りょう}も{見|み}てもいいですか？',
-          meaning: { vi: 'Tôi xem tài liệu của sản phẩm này nữa được không?' }
+          meaning: { vi: 'Tôi xem thêm tài liệu của sản phẩm này được không?' }
         },
         {
           speakerId: 'sato',
@@ -267,7 +267,7 @@ export const n5Lesson15: Lesson = {
         {
           speakerId: 'lin',
           ja: 'わかりました。すみません。',
-          meaning: { vi: 'Tôi hiểu rồi. Xin lỗi.' }
+          meaning: { vi: 'Vâng ạ. Xin lỗi chị.' }
         }
       ]
     },
@@ -313,7 +313,7 @@ export const n5Lesson15: Lesson = {
       flashcardSentences: [
         {
           ja: 'ここで{写|しゃ}{真|しん}を{撮|と}ってもいいです。',
-          meaning: { vi: 'Bạn chụp ảnh ở đây được.' }
+          meaning: { vi: 'Ở đây được phép chụp ảnh.' }
         },
         {
           ja: 'ええ、いいですよ。',
@@ -454,7 +454,7 @@ export const n5Lesson15: Lesson = {
       flashcardSentences: [
         {
           ja: '{姉|あね}は{結|けっ}{婚|こん}しています。',
-          meaning: { vi: 'Chị gái tôi đã lập gia đình.' }
+          meaning: { vi: 'Chị gái tôi đã có gia đình.' }
         }
       ],
       clozes: [
@@ -500,7 +500,7 @@ export const n5Lesson15: Lesson = {
         examples: [
           {
             ja: '{電|でん}{子|し}{辞|じ}{書|しょ}を{持|も}っていますか？',
-            meaning: { vi: 'Anh/chị có từ điển điện tử không?' },
+            meaning: { vi: 'Anh có từ điển điện tử không?' },
 
             dialogueGroup: 'qa-15-3-1',
             speaker: { name: '佐藤', gender: 'female' }
@@ -514,7 +514,7 @@ export const n5Lesson15: Lesson = {
           },
           {
             ja: '{結|けっ}{婚|こん}していますか？',
-            meaning: { vi: 'Anh/chị đã có gia đình chưa?' },
+            meaning: { vi: 'Anh đã có gia đình chưa?' },
             dialogueGroup: 'qa-15-3-2',
             speaker: { name: '佐藤', gender: 'female' }
           },
@@ -552,7 +552,7 @@ export const n5Lesson15: Lesson = {
           answer: '{作|つく}っています',
           after: '。',
           distractors: ['{作|つく}りています', '{作|つく}ってください', '{作|つく}っていません'],
-          meaning: { vi: 'Bố tôi làm quần áo ở nhà máy.' }
+          meaning: { vi: 'Bố tôi may quần áo ở nhà máy.' }
         },
         {
           before: 'リンさんは{大|だい}{学|がく}で{経|けい}{済|ざい}を{研|けん}{究|きゅう}し',
@@ -569,7 +569,7 @@ export const n5Lesson15: Lesson = {
       examples: [
         {
           ja: '{父|ちち}は{工|こう}{場|じょう}で{服|ふく}を{作|つく}っています。',
-          meaning: { vi: 'Bố tôi làm quần áo ở nhà máy.' }
+          meaning: { vi: 'Bố tôi may quần áo ở nhà máy.' }
         },
         {
           ja: '{兄|あに}は{銀|ぎん}{行|こう}で{働|はたら}いています。',
@@ -637,7 +637,7 @@ export const n5Lesson15: Lesson = {
       flashcardSentences: [
         {
           ja: 'ここに{名|な}{前|まえ}を{書|か}いてください。',
-          meaning: { vi: 'Anh/chị hãy viết tên vào đây.' }
+          meaning: { vi: 'Anh/Chị viết tên vào đây nhé.' }
         }
       ],
       clozes: [
@@ -646,21 +646,21 @@ export const n5Lesson15: Lesson = {
           answer: 'を',
           after: '{止|と}めてください。',
           distractors: ['が', 'に', 'で'],
-          meaning: { vi: 'Anh/chị hãy đỗ xe ở đây.' }
+          meaning: { vi: 'Anh/Chị đỗ xe ở đây nhé.' }
         },
         {
           before: 'この{紙|かみ}',
           answer: 'に',
           after: '{名|な}{前|まえ}と{住|じゅう}{所|しょ}を{書|か}いてください。',
           distractors: ['で', 'を', 'が'],
-          meaning: { vi: 'Anh/chị hãy viết tên và địa chỉ vào tờ giấy này.' }
+          meaning: { vi: 'Anh/Chị viết tên và địa chỉ vào tờ giấy này nhé.' }
         },
         {
           before: '{机|つくえ}の{上|うえ}',
           answer: 'に',
           after: '{資|し}{料|りょう}を{置|お}いてください。',
           distractors: ['で', 'を', 'が'],
-          meaning: { vi: 'Anh/chị hãy để tài liệu lên bàn.' }
+          meaning: { vi: 'Anh/Chị để tài liệu lên bàn nhé.' }
         }
       ],
       title: { vi: 'Đặt vào/lên (N1 に N2 を V)' },
@@ -670,15 +670,15 @@ export const n5Lesson15: Lesson = {
       examples: [
         {
           ja: 'ここに{車|くるま}を{止|と}めてください。',
-          meaning: { vi: 'Anh/chị hãy đỗ xe ở đây.' }
+          meaning: { vi: 'Anh/Chị đỗ xe ở đây nhé.' }
         },
         {
           ja: 'この{紙|かみ}に{名|な}{前|まえ}と{住|じゅう}{所|しょ}を{書|か}いてください。',
-          meaning: { vi: 'Anh/chị hãy viết tên và địa chỉ vào tờ giấy này.' }
+          meaning: { vi: 'Anh/Chị viết tên và địa chỉ vào tờ giấy này nhé.' }
         },
         {
           ja: '{机|つくえ}の{上|うえ}に{資|し}{料|りょう}を{置|お}いてください。',
-          meaning: { vi: 'Anh/chị hãy để tài liệu lên bàn.' }
+          meaning: { vi: 'Anh/Chị để tài liệu lên bàn nhé.' }
         }
       ]
     }

@@ -6,7 +6,7 @@ export const n5Lesson20: Lesson = {
   number: 20,
   title: { vi: 'Mai đi uống cà phê không?' },
   focus: {
-    vi: 'Dùng thể thường khi nói thân mật với bạn thân và gia đình, lược trợ từ khi rõ nghĩa, và nối câu với けど.'
+    vi: 'Dùng thể thường khi nói thân mật với bạn thân và gia đình, bỏ trợ từ khi rõ nghĩa, và nối câu với けど.'
   },
   vocab: [
     {
@@ -17,7 +17,7 @@ export const n5Lesson20: Lesson = {
     {
       word: '{調|しら}べます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'tìm hiểu, kiểm tra, điều tra' }
+      meaning: { vi: 'tra cứu, tìm hiểu, điều tra' }
     },
     {
       word: '{修|しゅう}{理|り}します',
@@ -62,7 +62,7 @@ export const n5Lesson20: Lesson = {
     {
       word: '{物|ぶっ}{価|か}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'giá cả, mức giá' }
+      meaning: { vi: 'giá cả, vật giá' }
     },
     {
       word: '{着|き}{物|もの}',
@@ -143,7 +143,7 @@ export const n5Lesson20: Lesson = {
     {
       word: 'どうしようかな。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Làm sao nhỉ? (tự hỏi khi đang phân vân)' }
+      meaning: { vi: 'Làm sao đây nhỉ? (tự hỏi khi đang phân vân)' }
     },
     {
       word: 'よかったら',
@@ -159,7 +159,7 @@ export const n5Lesson20: Lesson = {
   conversation: [
     {
       id: 'conv-lesson20-trip',
-      title: { vi: 'Cậu đang tìm hiểu gì đấy?' },
+      title: { vi: 'Cậu đang tra gì đấy?' },
       speakers: [
         { id: 'tanaka', name: '田中', gender: 'male' },
         { id: 'miller', name: 'ミラー', gender: 'male' }
@@ -168,12 +168,12 @@ export const n5Lesson20: Lesson = {
         {
           speakerId: 'tanaka',
           ja: 'ミラー{君|くん}、{何|なに}{調|しら}べてるの？',
-          meaning: { vi: 'Miller, cậu đang tìm hiểu gì đấy?' }
+          meaning: { vi: 'Miller, cậu đang tra gì đấy?' }
         },
         {
           speakerId: 'miller',
           ja: '{飛|ひ}{行|こう}{機|き}の{時|じ}{間|かん}。',
-          meaning: { vi: 'Giờ máy bay.' }
+          meaning: { vi: 'Giờ bay.' }
         },
         {
           speakerId: 'tanaka',
@@ -198,7 +198,7 @@ export const n5Lesson20: Lesson = {
         {
           speakerId: 'tanaka',
           ja: '{言|こと}{葉|ば}は{大|だい}{丈|じょう}{夫|ぶ}？',
-          meaning: { vi: 'Tiếng thì ổn chứ?' }
+          meaning: { vi: 'Ngôn ngữ thì ổn chứ?' }
         },
         {
           speakerId: 'miller',
@@ -253,7 +253,7 @@ export const n5Lesson20: Lesson = {
         {
           speakerId: 'kim',
           ja: '{飲|の}み{物|もの}？どうしようかな。……じゃ、ワイン{持|も}って{行|い}くよ。',
-          meaning: { vi: 'Đồ uống à? Làm sao nhỉ. ... Vậy tớ mang rượu vang đến nhé.' }
+          meaning: { vi: 'Đồ uống à? Làm sao đây nhỉ. ... Vậy tớ mang rượu vang đến nhé.' }
         },
         {
           speakerId: 'sato',
@@ -271,7 +271,7 @@ export const n5Lesson20: Lesson = {
         { ja: 'あした{来|く}る？', meaning: { vi: 'Mai cậu có đến không? (nói thân mật)' } },
         {
           ja: 'その{本|ほん}、おもしろい？',
-          meaning: { vi: 'Cuốn sách đó hay không? (nói thân mật)' }
+          meaning: { vi: 'Cuốn sách đó có hay không? (nói thân mật)' }
         },
         {
           ja: 'うん、{暇|ひま}だよ。',
@@ -284,7 +284,7 @@ export const n5Lesson20: Lesson = {
         {
           ja: 'ううん、あまりおもしろくない。',
           meaning: {
-            vi: 'Không, không hay lắm. (trả lời câu "Cuốn sách đó hay không?", nói thân mật)'
+            vi: 'Không, không hay lắm. (trả lời câu "Cuốn sách đó có hay không?", nói thân mật)'
           }
         },
         {
@@ -318,7 +318,7 @@ export const n5Lesson20: Lesson = {
           answer: 'おもしろくない',
           after: '。」',
           distractors: ['おもしろくないだ', 'おもしろいじゃない', 'おもしろくなかった'],
-          meaning: { vi: 'Cuốn sách đó hay không? - Không, không hay lắm. (nói thân mật)' }
+          meaning: { vi: 'Cuốn sách đó có hay không? - Không, không hay lắm. (nói thân mật)' }
         }
       ],
       title: { vi: 'Nói thân mật bằng thể thường' },
@@ -487,7 +487,7 @@ export const n5Lesson20: Lesson = {
           },
           {
             ja: 'その{本|ほん}、おもしろい？',
-            meaning: { vi: 'Cuốn sách đó hay không?' },
+            meaning: { vi: 'Cuốn sách đó có hay không?' },
 
             dialogueGroup: 'qa-20-1-2',
             speaker: { name: 'マイ', gender: 'female' }
@@ -533,7 +533,7 @@ export const n5Lesson20: Lesson = {
           meaning: { vi: 'Ngân hàng mở đến mấy giờ? (nói thân mật)' }
         }
       ],
-      title: { vi: 'Lược trợ từ' },
+      title: { vi: 'Bỏ trợ từ' },
       explanation: {
         vi: 'Khi nói thân mật, các trợ từ は、が、を、へ thường được bỏ nếu nghĩa vẫn rõ. Các trợ từ で、に、から、まで、と thì giữ lại, vì bỏ đi câu sẽ không rõ nghĩa. Trong các câu ví dụ, trợ từ bị gạch đỏ là trợ từ được bỏ, trợ từ màu xanh lá là trợ từ phải giữ.'
       },
@@ -598,7 +598,7 @@ export const n5Lesson20: Lesson = {
           answer: 'だけど',
           after: '、{仕|し}{事|ごと}がある。',
           distractors: ['けど', 'なけど', 'から'],
-          meaning: { vi: 'Chủ nhật nhưng tôi vẫn có việc phải làm. (nói thân mật)' }
+          meaning: { vi: 'Chủ nhật mà tôi vẫn có việc phải làm. (nói thân mật)' }
         }
       ],
       title: { vi: 'Nhưng, khi nói thân mật (けど)' },
@@ -611,7 +611,7 @@ export const n5Lesson20: Lesson = {
         { ja: '{忙|いそが}しいけど、{楽|たの}しい。', meaning: { vi: 'Bận nhưng vui.' } },
         {
           ja: '{日|にち}{曜|よう}{日|び}だけど、{仕|し}{事|ごと}がある。',
-          meaning: { vi: 'Chủ nhật nhưng tôi vẫn có việc phải làm.' }
+          meaning: { vi: 'Chủ nhật mà tôi vẫn có việc phải làm.' }
         },
         {
           ja: '{映|えい}{画|が}のチケットあるけど、いっしょに{行|い}かない？',
@@ -695,9 +695,9 @@ export const n5Lesson20: Lesson = {
           meaning: { vi: 'Giờ cậu đang làm gì đấy? - Tớ đang xem tivi. (nói thân mật)' }
         }
       ],
-      title: { vi: 'Lược い trong V-ている' },
+      title: { vi: 'Bỏ い trong V-ている' },
       explanation: {
-        vi: 'V-ている là thể thường của V-て います. Khi nói thân mật, い thường được lược: {持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない, {持|も}っていた → {持|も}ってた.'
+        vi: 'V-ている là thể thường của V-て います. Khi nói thân mật, い thường được bỏ: {持|も}っている → {持|も}ってる, {持|も}っていない → {持|も}ってない, {持|も}っていた → {持|も}ってた.'
       },
 
       examples: [

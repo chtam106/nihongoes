@@ -167,7 +167,7 @@ export const n5Lesson13: Lesson = {
     {
       word: 'そうしましょう。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Vâng, làm vậy đi. (đồng ý với lời đề nghị)' }
+      meaning: { vi: 'Vậy đi. (đồng ý với lời đề nghị)' }
     },
     {
       word: 'ええと',
@@ -207,17 +207,17 @@ export const n5Lesson13: Lesson = {
         {
           speakerId: 'ken',
           ja: 'おなかがすきましたね。{昼|ひる}ごはんを{食|た}べに{行|い}きませんか？',
-          meaning: { vi: 'Đói bụng rồi nhỉ. Anh đi ăn trưa với tôi không?' }
+          meaning: { vi: 'Đói bụng rồi nhỉ. Bạn đi ăn trưa với tôi không?' }
         },
         {
           speakerId: 'tom',
           ja: 'ええ、{行|い}きましょう。{何|なに}が{食|た}べたいですか？',
-          meaning: { vi: 'Vâng, đi thôi. Anh muốn ăn gì?' }
+          meaning: { vi: 'Vâng, đi thôi. Bạn muốn ăn gì?' }
         },
         {
           speakerId: 'ken',
           ja: 'ええと……。きょうは{牛|ぎゅう}どんが{食|た}べたいです。トムさんは？',
-          meaning: { vi: 'Ừm... Hôm nay tôi muốn ăn cơm thịt bò. Còn anh Tom?' }
+          meaning: { vi: 'Ừm... Hôm nay tôi muốn ăn cơm thịt bò. Còn bạn?' }
         },
         {
           speakerId: 'tom',
@@ -252,7 +252,7 @@ export const n5Lesson13: Lesson = {
         {
           speakerId: 'staff',
           ja: '{1,950|せんきゅうひゃくごじゅう}{円|えん}でございます。',
-          meaning: { vi: 'Hết 1.950 yen ạ.' }
+          meaning: { vi: 'Hết 1.950 yên ạ.' }
         },
         {
           speakerId: 'ken',
@@ -262,7 +262,7 @@ export const n5Lesson13: Lesson = {
         {
           speakerId: 'staff',
           ja: 'はい。すき{焼|や}き{定|てい}{食|しょく}は{1,200|せんにひゃく}{円|えん}、{牛|ぎゅう}どんは{750|ななひゃくごじゅう}{円|えん}です。',
-          meaning: { vi: 'Vâng. Suất sukiyaki 1.200 yen, cơm thịt bò 750 yen.' }
+          meaning: { vi: 'Vâng. Suất sukiyaki 1.200 yên, cơm thịt bò 750 yên.' }
         }
       ]
     },
@@ -277,7 +277,7 @@ export const n5Lesson13: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'トムさん、{週|しゅう}{末|まつ}は{何|なに}をしますか？',
-          meaning: { vi: 'Anh Tom, cuối tuần anh sẽ làm gì?' }
+          meaning: { vi: 'Tom, cuối tuần bạn sẽ làm gì?' }
         },
         {
           speakerId: 'tom',
@@ -292,12 +292,12 @@ export const n5Lesson13: Lesson = {
         {
           speakerId: 'tom',
           ja: 'いっしょに{行|い}きませんか？',
-          meaning: { vi: 'Chị đi cùng không?' }
+          meaning: { vi: 'Bạn đi cùng không?' }
         },
         {
           speakerId: 'yuki',
           ja: 'ええ、そうしましょう。',
-          meaning: { vi: 'Vâng, vậy đi.' }
+          meaning: { vi: 'Vâng, vậy mình đi cùng nhau nhé.' }
         }
       ]
     },
@@ -312,7 +312,7 @@ export const n5Lesson13: Lesson = {
         {
           speakerId: 'ken',
           ja: '{来|らい}{週|しゅう}はリンさんの{誕|たん}{生|じょう}{日|び}ですね。{何|なに}が{欲|ほ}しいですか？',
-          meaning: { vi: 'Tuần sau là sinh nhật chị Lin nhỉ. Chị muốn có gì?' }
+          meaning: { vi: 'Tuần sau là sinh nhật Lin nhỉ. Bạn muốn quà gì?' }
         },
         {
           speakerId: 'lin',
@@ -413,7 +413,7 @@ export const n5Lesson13: Lesson = {
         examples: [
           {
             ja: '{今|いま}、{何|なに}がいちばん{欲|ほ}しいですか？',
-            meaning: { vi: 'Bây giờ anh/chị muốn có gì nhất?' },
+            meaning: { vi: 'Bây giờ anh muốn có gì nhất?' },
 
             dialogueGroup: 'qa-13-1-1',
             speaker: { name: '佐藤', gender: 'female' }
@@ -427,7 +427,7 @@ export const n5Lesson13: Lesson = {
           },
           {
             ja: '{子|こ}どもが{欲|ほ}しいですか？',
-            meaning: { vi: 'Anh/Chị có muốn có con không?' },
+            meaning: { vi: 'Anh có muốn có con không?' },
 
             dialogueGroup: 'qa-13-1-2',
             speaker: { name: 'マリア', gender: 'female' }
@@ -497,7 +497,7 @@ export const n5Lesson13: Lesson = {
         examples: [
           {
             ja: '{神|こう}{戸|べ}で{何|なに}を{買|か}いたいですか？',
-            meaning: { vi: 'Anh/Chị muốn mua gì ở Kobe?' },
+            meaning: { vi: 'Chị muốn mua gì ở Kobe?' },
 
             dialogueGroup: 'qa-13-2-1',
             speaker: { name: 'ミラー', gender: 'male' }
@@ -581,7 +581,7 @@ export const n5Lesson13: Lesson = {
         examples: [
           {
             ja: '{日|に}{本|ほん}へ{何|なに}をしに{来|き}ましたか？',
-            meaning: { vi: 'Anh/Chị đến Nhật để làm gì?' },
+            meaning: { vi: 'Anh đến Nhật để làm gì?' },
             dialogueGroup: 'qa-13-3-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
@@ -635,7 +635,7 @@ export const n5Lesson13: Lesson = {
       ],
       title: { vi: 'Nơi nào đó / thứ gì đó' },
       explanation: {
-        vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.\nどこか {行|い}きましたか hỏi "có đi đâu không", trả lời はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (có) hoặc いいえ、どこへも {行|い}きませんでした (không, không đi đâu cả). Còn どこへ {行|い}きましたか hỏi "đã đi đâu", phải trả lời tên nơi chốn.'
+        vi: 'どこか nghĩa là một nơi nào đó, {何|なに}か nghĩa là một thứ gì đó, khi không nói rõ là đâu, là gì. Trợ từ へ và を thường được lược bỏ sau chúng.\nどこか {行|い}きましたか hỏi "có đi đâu không", trả lời はい、{北|ほっ}{海|かい}{道|どう}へ {行|い}きました (có) hoặc いいえ、どこへも {行|い}きませんでした (không, không đi đâu cả). Còn どこへ {行|い}きましたか hỏi "đã đi đâu", nên phải trả lời bằng tên một nơi.'
       },
 
       examples: [
@@ -648,7 +648,7 @@ export const n5Lesson13: Lesson = {
         examples: [
           {
             ja: '{冬|ふゆ}{休|やす}みはどこか{行|い}きましたか？',
-            meaning: { vi: 'Nghỉ đông anh/chị có đi đâu không?' },
+            meaning: { vi: 'Nghỉ đông anh có đi đâu không?' },
 
             dialogueGroup: 'qa-13-4-1',
             speaker: { name: '佐藤', gender: 'female' }
@@ -704,14 +704,14 @@ export const n5Lesson13: Lesson = {
         examples: [
           {
             ja: 'ご{注|ちゅう}{文|もん}は？',
-            meaning: { vi: 'Anh/Chị dùng món gì ạ?' },
+            meaning: { vi: 'Anh dùng món gì ạ?' },
 
             dialogueGroup: 'qa-13-5-1',
             speaker: { name: '店員', gender: 'female' }
           },
           {
             ja: '{牛|ぎゅう}どんをお{願|ねが}いします。',
-            meaning: { vi: 'Cho tôi một bát cơm phủ thịt bò.' },
+            meaning: { vi: 'Cho tôi một bát cơm thịt bò.' },
 
             dialogueGroup: 'qa-13-5-1',
             speaker: { name: '山田', gender: 'male' }

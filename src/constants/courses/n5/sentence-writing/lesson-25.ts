@@ -39,11 +39,11 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting = {
           ja: '{年|とし}を{取|と}っても、{働|はたら}きたいです。'
         },
         {
-          prompt: { vi: 'Dù suy nghĩ, tôi vẫn không hiểu.' },
+          prompt: { vi: 'Tôi có nghĩ cũng không hiểu.' },
           ja: '{考|かんが}えても、わかりません。'
         },
         {
-          prompt: { vi: 'Dù uống thuốc, tôi vẫn không khỏe lại.' },
+          prompt: { vi: 'Dù đã uống thuốc, tôi vẫn không khỏe lại.' },
           ja: '{薬|くすり}を{飲|の}んでも、{元|げん}{気|き}になりません。'
         },
         {
@@ -89,7 +89,7 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting = {
           ja: 'いくら{食|た}べても、{足|た}りません。'
         },
         {
-          prompt: { vi: 'Dù nghĩ bao nhiêu cũng không biết nghĩa.' },
+          prompt: { vi: 'Dù nghĩ thế nào tôi cũng không hiểu ý nghĩa.' },
           ja: 'いくら{考|かんが}えても、{意|い}{味|み}がわかりません。'
         },
         {
@@ -131,7 +131,7 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting = {
       pattern: 'Plain form ＋ こと',
       items: [
         {
-          prompt: { vi: 'Nói chuyện theo nhóm thì vui.' },
+          prompt: { vi: 'Nói chuyện theo nhóm thật vui.' },
           ja: 'グループで{話|はな}すことは{楽|たの}しいです。'
         },
         {

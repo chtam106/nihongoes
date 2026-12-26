@@ -7,27 +7,27 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: { vi: 'Trên tường lớp học có dán một tấm áp phích lớn.' },
-          ja: '{教|きょう}{室|しつ}の {壁|かべ}に {大|おお}きな ポスターが はって あります。'
+          ja: '{教|きょう}{室|しつ}の{壁|かべ}に{大|おお}きいポスターがはってあります。'
         },
         {
           prompt: { vi: 'Ở hành lang có treo tờ lịch tháng này.' },
-          ja: '{廊|ろう}{下|か}に {今|こん}{月|げつ}の カレンダーが {掛|か}けて あります。'
+          ja: '{廊|ろう}{下|か}に{今|こん}{月|げつ}のカレンダーが{掛|か}けてあります。'
         },
         {
-          prompt: { vi: 'Ở lối vào có trưng một con búp bê đẹp.' },
-          ja: '{玄|げん}{関|かん}に きれいな {人|にん}{形|ぎょう}が {飾|かざ}って あります。'
+          prompt: { vi: 'Ở lối vào nhà có trưng một con búp bê đẹp.' },
+          ja: '{玄|げん}{関|かん}にきれいな{人|にん}{形|ぎょう}が{飾|かざ}ってあります。'
         },
         {
-          prompt: { vi: 'Giữa bàn có đặt một bình hoa.' },
-          ja: 'テーブルの {真|ま}ん{中|なか}に {花|か}{瓶|びん}が {置|お}いて あります。'
+          prompt: { vi: 'Chính giữa bàn ăn có đặt một bình hoa.' },
+          ja: 'テーブルの{真|ま}ん{中|なか}に{花|か}{瓶|びん}が{置|お}いてあります。'
         },
         {
-          prompt: { vi: 'Xung quanh hồ có trồng cây anh đào.' },
-          ja: '{池|いけ}の {周|まわ}りに {桜|さくら}の {木|き}が {植|う}えて あります。'
+          prompt: { vi: 'Xung quanh hồ có trồng hoa.' },
+          ja: '{池|いけ}の{周|まわ}りに{花|はな}が{植|う}えてあります。'
         },
         {
           prompt: { vi: 'Tờ thông báo được để ở góc quầy lễ tân.' },
-          ja: 'お{知|し}らせは {受|うけ}{付|つけ}の {隅|すみ}に {置|お}いて あります。'
+          ja: 'お{知|し}らせは{受|うけ}{付|つけ}の{隅|すみ}に{置|お}いてあります。'
         }
       ]
     },
@@ -35,28 +35,28 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-て おきます',
       items: [
         {
-          prompt: { vi: 'Dùng xong đồ thì hãy để lại chỗ cũ.' },
-          ja: '{使|つか}った {物|もの}は {元|もと}の {所|ところ}に {戻|もど}して おいて ください。'
+          prompt: { vi: 'Dùng xong thì hãy để lại chỗ cũ.' },
+          ja: '{使|つか}ったら、{元|もと}の{所|ところ}に{戻|もど}しておいてください。'
         },
         {
-          prompt: { vi: 'Tôi sẽ cho sẵn nước và đèn pin vào túi khẩn cấp.' },
-          ja: '{非|ひ}{常|じょう}{袋|ぶくろ}に {水|みず}と {懐|かい}{中|ちゅう}{電|でん}{灯|とう}を {入|い}れて おきます。'
+          prompt: { vi: 'Tôi sẽ mua sẵn đèn pin.' },
+          ja: '{懐|かい}{中|ちゅう}{電|でん}{灯|とう}を{買|か}っておきます。'
         },
         {
-          prompt: { vi: 'Quần áo mùa đông tôi đã cất đi rồi.' },
-          ja: '{冬|ふゆ}の {服|ふく}は もう しまって おきました。'
+          prompt: { vi: 'Tôi sẽ chuẩn bị sẵn tài liệu cuộc họp.' },
+          ja: '{会|かい}{議|ぎ}の{資|し}{料|りょう}を{準|じゅん}{備|び}しておきます。'
         },
         {
-          prompt: { vi: 'Trước chuyến đi tôi sẽ chọn sẵn khách sạn.' },
-          ja: '{旅|りょ}{行|こう}の {前|まえ}に、ホテルを {決|き}めて おきます。'
+          prompt: { vi: 'Trước chuyến du lịch, tôi sẽ đặt sẵn khách sạn.' },
+          ja: '{旅|りょ}{行|こう}の{前|まえ}に、ホテルを{予|よ}{約|やく}しておきます。'
         },
         {
-          prompt: { vi: 'Tôi sẽ chuẩn bị bài trước cho giờ học ngày mai.' },
-          ja: 'あしたの {授|じゅ}{業|ぎょう}の {予|よ}{習|しゅう}を して おきます。'
+          prompt: { vi: 'Tôi sẽ nấu sẵn bữa tối.' },
+          ja: '{晩|ばん}ごはんを{作|つく}っておきます。'
         },
         {
-          prompt: { vi: 'Ghế để lát nữa tôi dọn, cứ để nguyên đó nhé.' },
-          ja: 'いすは {後|あと}で {片|かた}づけますから、そのままに して おいて ください。'
+          prompt: { vi: 'Ghế cứ để nguyên như thế nhé.' },
+          ja: 'いすはそのままにしておいてください。'
         }
       ]
     },
@@ -64,24 +64,24 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting = {
       pattern: 'まだ + affirmative',
       items: [
         {
-          prompt: { vi: 'Cửa hàng đó vẫn còn mở cửa.' },
-          ja: 'あの {店|みせ}は まだ {開|あ}いています。'
+          prompt: { vi: 'Cửa hàng kia vẫn còn mở cửa.' },
+          ja: 'あの{店|みせ}はまだ{開|あ}いています。'
         },
         {
-          prompt: { vi: 'Tôi vẫn còn dùng sách hướng dẫn.' },
-          ja: 'まだ ガイドブックを {使|つか}っています。'
+          prompt: { vi: 'Tôi vẫn đang dùng cuốn sách hướng dẫn du lịch này.' },
+          ja: 'まだこのガイドブックを{使|つか}っています。'
         },
         {
           prompt: { vi: 'Bảng kế hoạch vẫn còn dán trên tường.' },
-          ja: '{予|よ}{定|てい}{表|ひょう}は まだ {壁|かべ}に はって あります。'
+          ja: '{予|よ}{定|てい}{表|ひょう}はまだ{壁|かべ}にはってあります。'
         },
         {
-          prompt: { vi: 'Đã 11 giờ rồi mà bọn trẻ vẫn còn thức.' },
-          ja: 'もう 11{時|じ}ですが、{子|こ}どもは まだ {起|お}きています。'
+          prompt: { vi: 'Đã 11 giờ rồi mà con tôi vẫn còn thức.' },
+          ja: 'もう{11|じゅういち}{時|じ}ですが、{子|こ}どもはまだ{起|お}きています。'
         },
         {
           prompt: { vi: 'Trời vẫn còn mưa.' },
-          ja: 'まだ {雨|あめ}が {降|ふ}っています。'
+          ja: 'まだ{雨|あめ}が{降|ふ}っています。'
         }
       ]
     },
@@ -89,24 +89,24 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting = {
       pattern: 'N とか、N とか',
       items: [
         {
-          prompt: { vi: 'Trong túi khẩn cấp tôi để sẵn những thứ như đèn pin, nước.' },
-          ja: '{非|ひ}{常|じょう}{袋|ぶくろ}には {懐|かい}{中|ちゅう}{電|でん}{灯|とう}とか {水|みず}とかを {入|い}れて おきます。'
+          prompt: { vi: 'Ở siêu thị, tôi đã mua mấy thứ như trái cây, bánh mì.' },
+          ja: 'スーパーで{果|くだ}{物|もの}とかパンとかを{買|か}いました。'
         },
         {
-          prompt: { vi: 'Tôi bày trong phòng những thứ như búp bê, hoa.' },
-          ja: '{部|へ}{屋|や}に {人|にん}{形|ぎょう}とか {花|はな}とかを {飾|かざ}りました。'
+          prompt: { vi: 'Trong phòng, tôi đã trưng mấy thứ như búp bê, hoa.' },
+          ja: '{部|へ}{屋|や}に{人|にん}{形|ぎょう}とか{花|はな}とかを{飾|かざ}りました。'
         },
         {
-          prompt: { vi: 'Ngày nghỉ tôi làm những việc như dọn dẹp, giặt giũ.' },
-          ja: '{休|やす}みの {日|ひ}は {掃|そう}{除|じ}とか {洗|せん}{濯|たく}とかを します。'
+          prompt: { vi: 'Ngày nghỉ tôi dọn dẹp, giặt giũ các thứ.' },
+          ja: '{休|やす}みの{日|ひ}は{掃|そう}{除|じ}とか{洗|せん}{濯|たく}とかをします。'
         },
         {
           prompt: { vi: 'Về thể thao thì tôi thích mấy môn như bóng đá, quần vợt.' },
-          ja: 'スポーツは サッカーとか テニスとかが {好|す}きです。'
+          ja: 'スポーツはサッカーとかテニスとかが{好|す}きです。'
         },
         {
-          prompt: { vi: 'Tôi ghét mấy thứ như họp hành, giờ giảng kéo dài.' },
-          ja: '{長|なが}い {会|かい}{議|ぎ}とか {講|こう}{義|ぎ}とかは {嫌|いや}です。'
+          prompt: { vi: 'Tôi đọc báo, tạp chí các thứ.' },
+          ja: '{新|しん}{聞|ぶん}とか{雑|ざっ}{誌|し}とかを{読|よ}みます。'
         }
       ]
     },
@@ -114,32 +114,32 @@ export const n4Lesson30SentenceWriting: LessonSentenceWriting = {
       pattern: 'Trợ từ + も',
       items: [
         {
-          prompt: { vi: 'Lối vào cũng có thùng rác.' },
-          ja: '{玄|げん}{関|かん}にも ごみ{箱|ばこ}が あります。'
+          prompt: { vi: 'Ở lối vào nhà cũng có thùng rác.' },
+          ja: '{玄|げん}{関|かん}にもごみ{箱|ばこ}があります。'
         },
         {
-          prompt: { vi: 'Trên lịch cũng ghi được kế hoạch.' },
-          ja: 'カレンダーにも {予|よ}{定|てい}が {書|か}けます。'
+          prompt: { vi: 'Sách hướng dẫn du lịch thì ở cửa hàng tiện lợi cũng có bán.' },
+          ja: 'ガイドブックはコンビニでも{売|う}っています。'
         },
         {
           prompt: { vi: 'Quanh ao cũng có cây.' },
-          ja: '{池|いけ}の {周|まわ}りにも {木|き}が あります。'
+          ja: '{池|いけ}の{周|まわ}りにも{木|き}があります。'
         },
         {
-          prompt: { vi: 'Tôi cũng đã ra ga, nhưng không thấy ví.' },
-          ja: '{駅|えき}へも {行|い}きましたが、{財|さい}{布|ふ}は ありませんでした。'
+          prompt: { vi: 'Tôi đã ra cả nhà ga nữa, nhưng ví không có ở đó.' },
+          ja: '{駅|えき}へも{行|い}きましたが、{財|さい}{布|ふ}はありませんでした。'
         },
         {
-          prompt: { vi: 'Ngày mưa tôi cũng chạy trên con đường này.' },
-          ja: '{雨|あめ}の {日|ひ}にも この {道|みち}を {走|はし}ります。'
+          prompt: { vi: 'Tôi đã nói chuyện với cả chị Sato nữa.' },
+          ja: '{佐|さ}{藤|とう}さんとも{話|はな}しました。'
         }
       ]
     }
   ],
   phrases: [
     {
-      prompt: { vi: 'Tôi cũng phải chuẩn bị sẵn mới được.' },
-      ja: '{私|わたし}も {準|じゅん}{備|び}して おかないと。'
+      prompt: { vi: 'Tôi cũng phải chuẩn bị sẵn mới được. (cách nói tắt)' },
+      ja: '{私|わたし}も{準|じゅん}{備|び}しておかないと。'
     }
   ]
 };

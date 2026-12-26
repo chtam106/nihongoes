@@ -153,7 +153,7 @@ export const n5Lesson3: Lesson = {
     {
       word: '{家|うち}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'nhà (nơi một người đang sống, như trong: về nhà, ở nhà)' }
+      meaning: { vi: 'nhà (nơi mình sống, ví dụ: về nhà, ở nhà)' }
     },
     {
       word: '{靴|くつ}',
@@ -175,7 +175,7 @@ export const n5Lesson3: Lesson = {
       word: '{売|う}り{場|ば}',
       partOfSpeech: 'noun',
 
-      meaning: { vi: 'quầy bán hàng (N～: quầy bán N)' }
+      meaning: { vi: 'quầy bán hàng (ワイン～: quầy bán rượu vang)' }
     },
     {
       word: '{地|ち}{下|か}',
@@ -244,7 +244,7 @@ export const n5Lesson3: Lesson = {
     {
       word: 'すみません。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Xin lỗi. / Làm phiền.' }
+      meaning: { vi: 'Xin lỗi. / Làm phiền anh/chị.' }
     },
     {
       word: 'どうも。',
@@ -299,7 +299,7 @@ export const n5Lesson3: Lesson = {
         {
           speakerId: 'customer',
           ja: 'じゃ、これをください。',
-          meaning: { vi: 'Vậy cho tôi cái này.' }
+          meaning: { vi: 'Vậy thì cho tôi cái này.' }
         }
       ]
     },
@@ -335,7 +335,7 @@ export const n5Lesson3: Lesson = {
     },
     {
       id: 'conv-lesson3-getting-to-know',
-      title: { vi: 'Hỏi thăm' },
+      title: { vi: 'Làm quen' },
       speakers: [
         { id: 'yamada', name: '山田', gender: 'male' },
         { id: 'maria', name: 'マリア', gender: 'female' }
@@ -354,7 +354,7 @@ export const n5Lesson3: Lesson = {
         {
           speakerId: 'yamada',
           ja: '{会|かい}{社|しゃ}はどちらですか？',
-          meaning: { vi: 'Chị làm ở công ty nào?' }
+          meaning: { vi: 'Chị làm ở công ty nào ạ?' }
         },
         {
           speakerId: 'maria',
@@ -452,11 +452,11 @@ export const n5Lesson3: Lesson = {
         { ja: 'お{手|て}{洗|あら}いはあそこです。', meaning: { vi: 'Nhà vệ sinh ở đằng kia.' } },
         {
           ja: '{電|でん}{話|わ}は{2|に}{階|かい}です。',
-          meaning: { vi: 'Điện thoại ở tầng hai.' }
+          meaning: { vi: 'Điện thoại ở tầng 2.' }
         },
         {
           ja: '{山|やま}{田|だ}さんは{事|じ}{務|む}{所|しょ}です。',
-          meaning: { vi: 'Anh Yamada ở văn phòng.' }
+          meaning: { vi: 'Anh Yamada đang ở văn phòng.' }
         }
       ]
     },
@@ -465,7 +465,7 @@ export const n5Lesson3: Lesson = {
       flashcardSentences: [
         {
           ja: '{会|かい}{議|ぎ}{室|しつ}はどこですか？',
-          meaning: { vi: 'Phòng họp ở đâu? (hỏi bình thường, không phải cách hỏi lịch sự hơn)' }
+          meaning: { vi: 'Phòng họp ở đâu? (hỏi bình thường, không phải cách hỏi lịch sự)' }
         },
         {
           ja: 'エレベーターはどちらですか？',
@@ -487,7 +487,7 @@ export const n5Lesson3: Lesson = {
           answer: 'どちら',
           after: 'ですか？',
           distractors: ['だれ', '{何|なん}', 'いくら'],
-          meaning: { vi: 'Thang máy ở phía nào ạ? (hỏi lịch sự)' }
+          meaning: { vi: 'Thang máy ở đâu ạ? (hỏi lịch sự)' }
         },
         {
           before: '{会|かい}{議|ぎ}{室|しつ}は',
@@ -519,7 +519,7 @@ export const n5Lesson3: Lesson = {
           },
           {
             ja: '{会|かい}{社|しゃ}はどちらですか？',
-            meaning: { vi: 'Anh/chị làm ở công ty nào?' },
+            meaning: { vi: 'Anh/chị làm ở công ty nào ạ?' },
             dialogueGroup: 'qa-3-3-2',
             speaker: { name: '佐藤', gender: 'female' }
           },
@@ -538,7 +538,7 @@ export const n5Lesson3: Lesson = {
         { ja: 'それはどこのワインですか？', meaning: { vi: 'Đó là rượu vang của nước nào?' } },
         {
           ja: 'アメリカのワインです。',
-          meaning: { vi: 'Là rượu vang của Mỹ. (trả lời câu "Đó là rượu vang của nước nào?")' }
+          meaning: { vi: 'Rượu vang Mỹ. (trả lời câu "Đó là rượu vang của nước nào?")' }
         }
       ],
       clozes: [
@@ -573,13 +573,13 @@ export const n5Lesson3: Lesson = {
         examples: [
           {
             ja: 'これはどこのコンピューターですか？',
-            meaning: { vi: 'Đây là máy tính của nước/hãng nào?' },
+            meaning: { vi: 'Đây là máy tính của hãng nào?' },
             dialogueGroup: 'qa-3-4-1',
             speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'さくら{電|でん}{気|き}のコンピューターです。',
-            meaning: { vi: 'Là máy tính của công ty điện Sakura.' },
+            meaning: { vi: 'Máy tính của hãng điện tử Sakura.' },
 
             dialogueGroup: 'qa-3-4-1',
             speaker: { name: '佐藤', gender: 'female' }
@@ -593,7 +593,7 @@ export const n5Lesson3: Lesson = {
           },
           {
             ja: '{日|に}{本|ほん}の{車|くるま}です。',
-            meaning: { vi: 'Là xe của Nhật.' },
+            meaning: { vi: 'Xe Nhật.' },
 
             dialogueGroup: 'qa-3-4-2',
             speaker: { name: '鈴木', gender: 'male' }
@@ -606,7 +606,7 @@ export const n5Lesson3: Lesson = {
       flashcardSentences: [
         {
           ja: 'お{名|な}{前|まえ}は{何|なん}ですか？',
-          meaning: { vi: 'Tên của bạn là gì? (hỏi lịch sự)' }
+          meaning: { vi: 'Bạn tên là gì? (hỏi lịch sự)' }
         }
       ],
       clozes: [
@@ -615,7 +615,7 @@ export const n5Lesson3: Lesson = {
           answer: 'お',
           after: '{国|くに}はどちらですか？',
           distractors: ['ご', 'の', 'も'],
-          meaning: { vi: 'Anh/chị đến từ nước nào ạ?' }
+          meaning: { vi: 'Anh/chị là người nước nào ạ?' }
         },
         {
           before: '',
@@ -637,7 +637,7 @@ export const n5Lesson3: Lesson = {
         vi: 'Thêm お trước từ liên quan đến người nghe hoặc người thứ ba để bày tỏ sự kính trọng, không dùng cho mình. Không phải danh từ nào cũng thêm được (không nói おかいしゃ), nên hãy học theo từng từ. Vài từ luôn có sẵn お dù nói về ai, như お{手|て}{洗|あら}い, お{土|み}{産|やげ}.'
       },
       examples: [
-        { ja: 'お{国|くに}はどちらですか？', meaning: { vi: 'Anh/Chị là người nước nào?' } }
+        { ja: 'お{国|くに}はどちらですか？', meaning: { vi: 'Anh/chị là người nước nào ạ?' } }
       ]
     }
   ],

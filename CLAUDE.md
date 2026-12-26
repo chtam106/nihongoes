@@ -18,7 +18,7 @@ Course content:
 - `grammar.md`: grammar points, form tables
 - `kanji.md`: kanji tracks, radicals, cards
 - `mock-tests.md`, `listening.md`: JLPT mock tests, listening practice
-- `learner-check.md`: review by `lesson-qa` and the learner agent
+- `learner-check.md`: review by `lesson-qa`, `translation-checker` and the learner agent
 
 Pages and code:
 

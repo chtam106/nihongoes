@@ -381,9 +381,8 @@ function grammarExampleCards(
 
 /**
  * A kanji track: what a kanji card, its writing page and its flashcards speak. Every text is kana:
- * the kanji flashcard reads `kunyomi[0] ?? onyomi[0]` (`kanji-defaults.ts`), the writing page
- * `onyomi[0] ?? kunyomi[0]` (`kanji-writing.tsx`), an example word (card and `kanji-word:`
- * flashcard) its joined reading. An example is sent as written first, for a better accent.
+ * the writing page reads `onyomi[0] ?? kunyomi[0]` (`kanji-writing.tsx`), an example word (card and
+ * flashcard) its joined reading; a kanji that is no word on its own has a silent flashcard. An example is sent as written first, for a better accent.
  */
 function collectKanjiCards(slug: string, from: number, to: number, kinds: Set<CardKind>): Card[] {
   const track = kanjiTracks.find((candidate) => candidate.slug === slug);
@@ -423,12 +422,9 @@ function collectKanjiCards(slug: string, from: number, to: number, kinds: Set<Ca
       lesson.kanji.flatMap((entry) => {
         const meaning = entry.meaning.vi;
         const readings = kinds.has('kanji')
-          ? [
-              (entry.kunyomi[0] ?? entry.onyomi[0] ?? entry.char).replace(/\./g, ''),
-              (entry.onyomi[0] ?? entry.kunyomi[0] ?? entry.char).replace('.', '')
-            ]
+          ? [(entry.onyomi[0] ?? entry.kunyomi[0] ?? entry.char).replace('.', '')]
           : [];
-        const readingCards = [...new Set(readings)].map((reading, index) =>
+        const readingCards = readings.map((reading, index) =>
           kanaCard(
             `${lesson.number}:${entry.char}:${index}`,
             'kanji',

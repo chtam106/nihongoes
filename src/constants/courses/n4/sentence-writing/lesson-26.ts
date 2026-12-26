@@ -26,7 +26,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting = {
           ja: 'ごみを{拾|ひろ}いに{行|い}くんですか？……はい、ボランティアなんです。'
         },
         {
-          prompt: { vi: 'Cách nói chuyện của anh khá khác nhỉ. ...Giọng Osaka đấy.' },
+          prompt: { vi: 'Cách nói chuyện của anh khác khá nhiều nhỉ. ...Giọng Osaka đấy.' },
           ja: '{話|はな}し{方|かた}がずいぶん{違|ちが}いますね。……{大|おお}{阪|さか}{弁|べん}なんです。'
         },
         {
@@ -72,7 +72,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting = {
           ja: '{田|た}{中|なか}{様|さま}に{連|れん}{絡|らく}していただけませんか？'
         },
         {
-          prompt: { vi: 'Anh chỉ giúp tôi địa điểm bằng bản đồ này được không?' },
+          prompt: { vi: 'Anh chỉ giúp tôi địa điểm trên bản đồ này được không? (dùng 地図で)' },
           ja: 'この{地|ち}{図|ず}で{場|ば}{所|しょ}を{教|おし}えていただけませんか？'
         },
         {
@@ -103,7 +103,7 @@ export const n4Lesson26SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            vi: 'Bản báo cáo này tôi phải làm thế nào? ...Anh hãy mang trực tiếp đến văn phòng.'
+            vi: 'Bản báo cáo này tôi phải làm thế nào? ...Anh mang trực tiếp đến văn phòng nhé.'
           },
           ja: 'このレポートはどうしたらいいですか？……{事|じ}{務|む}{所|しょ}へ{直|ちょく}{接|せつ}{持|も}って{行|い}ってください。'
         },

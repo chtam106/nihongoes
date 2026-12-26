@@ -398,7 +398,7 @@ export const n4Lesson26: Lesson = {
           answer: 'なんです',
           after: '。',
           distractors: ['んです', 'だんです', 'のんです'],
-          meaning: { vi: 'Hôm nay là ngày nghỉ mà. (giải thích)' }
+          meaning: { vi: 'Hôm nay tôi được nghỉ mà. (giải thích)' }
         },
         {
           before: '「どうして{遅|おく}れたんですか？」「バスが',
@@ -416,7 +416,7 @@ export const n4Lesson26: Lesson = {
       examples: [
         {
           ja: '{明日|あした}から{旅|りょ}{行|こう}に{行|い}くんです。',
-          meaning: { vi: 'Từ ngày mai tôi đi du lịch. (giải thích kế hoạch)' }
+          meaning: { vi: 'Từ mai tôi đi du lịch đấy. (giải thích kế hoạch)' }
         },
         {
           ja: 'ちょっと{気|き}{分|ぶん}が{悪|わる}いんです。',
@@ -474,7 +474,7 @@ export const n4Lesson26: Lesson = {
         {
           ja: '{切|きっ}{符|ぷ}の{買|か}い{方|かた}がわからないんですが、{教|おし}えてください。',
           meaning: {
-            vi: 'Tôi không biết cách mua vé, xin chỉ cho tôi với. (nói hoàn cảnh trước khi nhờ)'
+            vi: 'Tôi không biết cách mua vé, anh/chị chỉ cho tôi với. (nói hoàn cảnh trước khi nhờ)'
           }
         }
       ],
@@ -643,14 +643,14 @@ export const n4Lesson26: Lesson = {
           answer: 'どう',
           after: 'したらいいですか？',
           distractors: ['どこ', 'どうして', 'どの'],
-          meaning: { vi: 'Tôi muốn tham quan tòa nhà Quốc hội, tôi nên làm thế nào?' }
+          meaning: { vi: 'Tôi muốn tham quan Tòa nhà Quốc hội, tôi phải làm thế nào?' }
         },
         {
           before: 'どう',
           answer: 'したら',
           after: 'いいですか？',
           distractors: ['しても', 'しては', 'した'],
-          meaning: { vi: 'Tôi nên làm thế nào?' }
+          meaning: { vi: 'Tôi phải làm thế nào?' }
         },
         {
           before: '「どこで{切|きっ}{符|ぷ}を{買|か}ったらいいですか？」「あの{機|き}{械|かい}で',
@@ -672,7 +672,7 @@ export const n4Lesson26: Lesson = {
         examples: [
           {
             ja: '{国|こっ}{会|かい}{議|ぎ}{事|じ}{堂|どう}を{見|けん}{学|がく}したいんですが、どうしたらいいですか？',
-            meaning: { vi: 'Tôi muốn tham quan tòa nhà Quốc hội, tôi phải làm thế nào?' },
+            meaning: { vi: 'Tôi muốn tham quan Tòa nhà Quốc hội, tôi phải làm thế nào?' },
 
             dialogueGroup: 'qa-26-4-1',
             speaker: { name: 'トム', gender: 'male' }
@@ -736,7 +736,7 @@ export const n4Lesson26: Lesson = {
         examples: [
           {
             ja: 'よくカラオケに{行|い}きますか？',
-            meaning: { vi: 'Anh hay đi karaoke không?' },
+            meaning: { vi: 'Bạn có hay đi karaoke không?' },
 
             dialogueGroup: 'qa-26-5-1',
             speaker: { name: 'ユキ', gender: 'female' }

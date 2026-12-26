@@ -89,14 +89,11 @@ export function collectSiteWords(
   return track.lessons.filter(inRange).flatMap((lesson) =>
     lesson.kanji.flatMap((entry) => {
       const id = `${lesson.number}:${entry.char}`;
-      // The flashcard reads the first of these, the writing page the second.
-      const readings = [
-        (entry.kunyomi[0] ?? entry.onyomi[0] ?? entry.char).replace(/\./g, ''),
-        (entry.onyomi[0] ?? entry.kunyomi[0] ?? entry.char).replace('.', '')
-      ];
+      // Read by the writing page. A flashcard reads only words, so an example's clip.
+      const reading = (entry.onyomi[0] ?? entry.kunyomi[0] ?? entry.char).replace('.', '');
 
       return [
-        ...[...new Set(readings)].map((reading) => kanjiWord(`${id}:${reading}`, reading, reading)),
+        kanjiWord(`${id}:${reading}`, reading, reading),
         ...entry.examples.map((example) => {
           const text = example.parts.map((part) => part.text).join('');
           const reading = example.parts.map((part) => part.reading).join('');

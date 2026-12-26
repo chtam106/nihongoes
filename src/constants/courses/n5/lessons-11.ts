@@ -262,12 +262,12 @@ export const n5Lesson11: Lesson = {
     {
       word: '{船|ふな}{便|びん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thư đường biển' }
+      meaning: { vi: 'gửi đường biển (thư, bưu kiện)' }
     },
     {
       word: '{航|こう}{空|くう}{便|びん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thư đường hàng không (cũng nói エアメール)' }
+      meaning: { vi: 'gửi đường hàng không (thư, bưu kiện; cũng nói エアメール)' }
     }
   ],
   phrases: [
@@ -275,7 +275,7 @@ export const n5Lesson11: Lesson = {
       word: 'かしこまりました。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Vâng, tôi đã rõ ạ. (Cách nói rất trang trọng, nhận lời và sẽ làm theo yêu cầu.)'
+        vi: 'Vâng ạ. (Cách nói rất trang trọng, nhận lời và sẽ làm theo yêu cầu.)'
       }
     },
     {
@@ -321,7 +321,7 @@ export const n5Lesson11: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'トムさん、おはようございます。いいお{天|てん}{気|き}ですね。',
-          meaning: { vi: 'Anh Tom, chào buổi sáng. Trời đẹp nhỉ.' }
+          meaning: { vi: 'Tom, chào buổi sáng. Trời đẹp nhỉ.' }
         },
         {
           speakerId: 'tom',
@@ -331,7 +331,7 @@ export const n5Lesson11: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'お{出|で}かけですか？',
-          meaning: { vi: 'Anh đi ra ngoài đấy à?' }
+          meaning: { vi: 'Bạn đi ra ngoài đấy à?' }
         },
         {
           speakerId: 'tom',
@@ -341,7 +341,7 @@ export const n5Lesson11: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'そうですか。{行|い}ってらっしゃい。',
-          meaning: { vi: 'Thế à. Anh đi nhé.' }
+          meaning: { vi: 'Vậy à. Bạn đi nhé.' }
         },
         {
           speakerId: 'tom',
@@ -381,12 +381,12 @@ export const n5Lesson11: Lesson = {
         {
           speakerId: 'mai',
           ja: 'じゃ、{航|こう}{空|くう}{便|びん}でお{願|ねが}いします。{80|はちじゅう}{円|えん}の{切|きっ}{手|て}も{5|ご}{枚|まい}ください。',
-          meaning: { vi: 'Vậy cho tôi gửi đường hàng không. Cho tôi cả 5 con tem 80 yen nữa.' }
+          meaning: { vi: 'Vậy cho tôi gửi đường hàng không. Cho tôi cả 5 con tem 80 yên nữa.' }
         },
         {
           speakerId: 'clerk',
           ja: 'かしこまりました。{全|ぜん}{部|ぶ}で{4,400|よんせんよんひゃく}{円|えん}です。',
-          meaning: { vi: 'Vâng, tôi đã rõ ạ. Tổng cộng 4.400 yen.' }
+          meaning: { vi: 'Vâng ạ. Tổng cộng 4.400 yên.' }
         }
       ]
     },
@@ -401,7 +401,7 @@ export const n5Lesson11: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'トムさんは{兄|きょう}{弟|だい}が{何|なん}{人|にん}いますか？',
-          meaning: { vi: 'Anh Tom có mấy anh chị em?' }
+          meaning: { vi: 'Tom, bạn có mấy anh chị em?' }
         },
         {
           speakerId: 'tom',
@@ -411,7 +411,7 @@ export const n5Lesson11: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'お{姉|ねえ}さんは{日|に}{本|ほん}にいますか？',
-          meaning: { vi: 'Chị gái anh có ở Nhật không?' }
+          meaning: { vi: 'Chị gái bạn có ở Nhật không?' }
         },
         {
           speakerId: 'tom',
@@ -421,7 +421,7 @@ export const n5Lesson11: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'よく{会|あ}いますか？',
-          meaning: { vi: 'Anh có hay gặp họ không?' }
+          meaning: { vi: 'Bạn có hay gặp họ không?' }
         },
         {
           speakerId: 'tom',
@@ -431,7 +431,7 @@ export const n5Lesson11: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'そうですか。',
-          meaning: { vi: 'Thế à.' }
+          meaning: { vi: 'Vậy à.' }
         }
       ]
     }
@@ -497,7 +497,7 @@ export const n5Lesson11: Lesson = {
       flashcardSentences: [
         {
           ja: 'お{子|こ}さんが{何|なん}{人|にん}いますか？',
-          meaning: { vi: 'Bạn có mấy đứa con?' }
+          meaning: { vi: 'Anh/Chị có mấy con?' }
         },
         {
           ja: '{卵|たまご}をいくつ{買|か}いましたか？',
@@ -505,7 +505,7 @@ export const n5Lesson11: Lesson = {
         },
         {
           ja: '{2人|ふたり}います。',
-          meaning: { vi: 'Tôi có 2 đứa. (trả lời câu "Bạn có mấy đứa con?")' }
+          meaning: { vi: 'Tôi có 2 con. (trả lời câu "Anh/Chị có mấy con?")' }
         },
         {
           ja: '{5|いつ}つ{買|か}いました。',
@@ -546,7 +546,7 @@ export const n5Lesson11: Lesson = {
         examples: [
           {
             ja: 'みかんをいくつ{買|か}いましたか？',
-            meaning: { vi: 'Anh/Chị đã mua mấy quả quýt?' },
+            meaning: { vi: 'Bạn đã mua mấy quả quýt?' },
 
             dialogueGroup: 'qa-11-2-1',
             speaker: { name: 'ユキ', gender: 'female' }
@@ -631,7 +631,7 @@ export const n5Lesson11: Lesson = {
         examples: [
           {
             ja: 'どのくらい{日|に}{本|ほん}{語|ご}を{勉|べん}{強|きょう}しましたか？',
-            meaning: { vi: 'Anh/Chị đã học tiếng Nhật bao lâu?' },
+            meaning: { vi: 'Anh đã học tiếng Nhật bao lâu?' },
 
             dialogueGroup: 'qa-11-3-1',
             speaker: { name: '佐藤', gender: 'female' }
@@ -712,7 +712,7 @@ export const n5Lesson11: Lesson = {
         examples: [
           {
             ja: '{1週|いっしゅう}{間|かん}に{何|なん}{回|かい}テニスをしますか？',
-            meaning: { vi: 'Mỗi tuần anh/chị chơi quần vợt mấy lần?' },
+            meaning: { vi: 'Mỗi tuần anh chơi quần vợt mấy lần?' },
             dialogueGroup: 'qa-11-4-1',
             speaker: { name: 'マリア', gender: 'female' }
           },

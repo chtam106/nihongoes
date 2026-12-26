@@ -59,11 +59,11 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
       pattern: 'N が できます',
       items: [
         {
-          prompt: { vi: 'Tòa nhà này mới có phòng tiệc.' },
+          prompt: { vi: 'Tòa nhà này vừa có thêm phòng tiệc.' },
           ja: 'このビルにパーティールームができました。'
         },
         {
-          prompt: { vi: 'Tháng sau bếp mới sẽ xong.' },
+          prompt: { vi: 'Tháng sau, căn bếp mới sẽ xong.' },
           ja: '{来|らい}{月|げつ}、{新|あたら}しいキッチンができます。'
         },
         {
@@ -96,7 +96,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
           ja: '{今|いま}この{道|どう}{具|ぐ}しかありません。'
         },
         {
-          prompt: { vi: 'Chìa khóa phòng này thì chỉ có vị kia giữ.' },
+          prompt: { vi: 'Chìa khóa phòng này chỉ có vị kia giữ.' },
           ja: 'この{部|へ}{屋|や}の{鍵|かぎ}はあの{方|かた}しか{持|も}っていません。'
         },
         {
@@ -136,7 +136,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
       pattern: 'N では / N には',
       items: [
         {
-          prompt: { vi: 'Ở chung cư này thì nuôi được thú cưng.' },
+          prompt: { vi: 'Ở chung cư này thì được nuôi thú cưng.' },
           ja: 'このマンションではペットが{飼|か}えます。'
         },
         {
@@ -164,7 +164,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
       ja: '{何|なん}でもできますね。'
     },
     {
-      prompt: { vi: 'Một ước mơ tuyệt vời nhỉ.' },
+      prompt: { vi: 'Ước mơ tuyệt vời quá.' },
       ja: 'すばらしい{夢|ゆめ}ですね。'
     }
   ]

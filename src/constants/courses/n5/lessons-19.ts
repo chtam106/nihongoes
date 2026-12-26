@@ -7,7 +7,7 @@ export const n5Lesson19: Lesson = {
   number: 19,
   title: { vi: 'Bạn đã từng leo núi Phú Sĩ chưa?' },
   focus: {
-    vi: 'Nói kinh nghiệm đã từng với ～たことがあります, liệt kê hoạt động với ～たり～たり, và miêu tả sự thay đổi với ～く/～に なります.'
+    vi: 'Nói về việc đã từng làm với ～たことがあります, liệt kê hoạt động với ～たり～たり, và miêu tả sự thay đổi với ～く/～に なります.'
   },
   vocab: [
     {
@@ -24,7 +24,7 @@ export const n5Lesson19: Lesson = {
     {
       word: '{掃|そう}{除|じ}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'dọn vệ sinh (căn phòng)' }
+      meaning: { vi: 'dọn dẹp, dọn vệ sinh (căn phòng)' }
     },
     {
       word: '{洗|せん}{濯|たく}します',
@@ -69,7 +69,7 @@ export const n5Lesson19: Lesson = {
     {
       word: 'お{茶|ちゃ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'trà đạo (～を します: làm trà đạo, cùng từ với "trà" để uống)' }
+      meaning: { vi: 'trà đạo (～を します: làm trà đạo, cũng là từ chỉ trà để uống)' }
     },
     {
       word: '{日|ひ}',
@@ -169,7 +169,7 @@ export const n5Lesson19: Lesson = {
           speakerId: 'sato',
           ja: 'いいえ。{先|せん}{月|げつ}、{無|む}{理|り}なダイエットをしました。{毎|まい}{晩|ばん}ジョギングをしたり、プールで{泳|およ}いだりしました。とても{疲|つか}れました。',
           meaning: {
-            vi: 'Không. Tháng trước tôi ăn kiêng quá sức. Tối nào tôi cũng chạy bộ, bơi ở bể bơi, v.v. Mệt lắm.'
+            vi: 'Không. Tháng trước tôi ăn kiêng quá sức. Tối nào tôi cũng chạy bộ, bơi ở bể bơi các thứ. Mệt lắm.'
           }
         },
         {
@@ -196,7 +196,7 @@ export const n5Lesson19: Lesson = {
     },
     {
       id: 'conv-lesson19-ocha',
-      title: { vi: 'Chị đã từng làm trà đạo chưa?' },
+      title: { vi: 'Chị đã từng thử trà đạo chưa?' },
       speakers: [
         { id: 'lin', name: 'リン', gender: 'female' },
         { id: 'kimura', name: '木村', gender: 'female' }
@@ -210,7 +210,7 @@ export const n5Lesson19: Lesson = {
         {
           speakerId: 'kimura',
           ja: '{掃|そう}{除|じ}したり、お{茶|ちゃ}の{練|れん}{習|しゅう}をしたりします。リンさんはお{茶|ちゃ}をしたことがありますか？',
-          meaning: { vi: 'Tôi dọn dẹp, tập trà đạo, v.v. Chị Lin đã từng làm trà đạo chưa?' }
+          meaning: { vi: 'Tôi dọn dẹp, tập trà đạo các thứ. Chị Lin đã từng thử trà đạo chưa?' }
         },
         {
           speakerId: 'lin',
@@ -231,7 +231,7 @@ export const n5Lesson19: Lesson = {
           speakerId: 'kimura',
           ja: 'はい。ですから、{毎|まい}{日|にち}{練|れん}{習|しゅう}しています。{土|ど}{曜|よう}{日|び}に{家|うち}でお{茶|ちゃ}をします。いっしょにいかがですか？',
           meaning: {
-            vi: 'Có. Vì vậy ngày nào tôi cũng tập. Thứ bảy tôi làm trà đạo ở nhà. Chị đến cùng nhé?'
+            vi: 'Có. Vì vậy ngày nào tôi cũng tập. Thứ bảy tôi có buổi trà đạo ở nhà. Chị đến cùng nhé?'
           }
         },
         {
@@ -338,7 +338,7 @@ export const n5Lesson19: Lesson = {
           meaning: { vi: 'Bạn đã từng cưỡi ngựa chưa? - Chưa, chưa lần nào.' }
         }
       ],
-      title: { vi: 'Kinh nghiệm đã từng (～たことがあります)' },
+      title: { vi: 'Việc đã từng làm (～たことがあります)' },
       explanation: {
         vi: 'Thể た + ことが あります nói mình từng có kinh nghiệm làm việc gì, giống "đã từng". Chưa từng thì dùng ことが ありません. Nếu chỉ kể một việc đã làm vào lúc nào đó (hôm qua, năm ngoái) thì dùng ～ました, không dùng mẫu này. Tiếng Việt có chữ "đã" nhưng cuối câu vẫn là あります, không đổi thành ありました.'
       },
@@ -360,7 +360,7 @@ export const n5Lesson19: Lesson = {
         examples: [
           {
             ja: '{北|ほっ}{海|かい}{道|どう}へ{行|い}ったことがありますか？',
-            meaning: { vi: 'Anh/Chị đã từng đi Hokkaido chưa?' },
+            meaning: { vi: 'Chị đã từng đi Hokkaido chưa?' },
 
             dialogueGroup: 'qa-19-2-1',
             speaker: { name: '山田', gender: 'male' }
@@ -374,7 +374,7 @@ export const n5Lesson19: Lesson = {
           },
           {
             ja: '{馬|うま}に{乗|の}ったことがありますか？',
-            meaning: { vi: 'Anh/Chị đã từng cưỡi ngựa chưa?' },
+            meaning: { vi: 'Bạn đã từng cưỡi ngựa chưa?' },
 
             dialogueGroup: 'qa-19-2-2',
             speaker: { name: 'リン', gender: 'female' }
@@ -411,7 +411,7 @@ export const n5Lesson19: Lesson = {
           answer: 'しました',
           after: '。',
           distractors: ['します', 'しませんでした', 'して'],
-          meaning: { vi: 'Kỳ nghỉ đông tôi đã đi xem chùa, tổ chức tiệc với bạn bè, v.v.' }
+          meaning: { vi: 'Kỳ nghỉ đông tôi đã đi thăm chùa, tổ chức tiệc với bạn bè, v.v.' }
         },
         {
           before: '{日|にち}{曜|よう}{日|び}は{掃|そう}{除|じ}したり、',
@@ -440,7 +440,7 @@ export const n5Lesson19: Lesson = {
         },
         {
           ja: '{冬|ふゆ}{休|やす}みはお{寺|てら}を{見|み}たり、{友|とも}{達|だち}とパーティーをしたりしました。',
-          meaning: { vi: 'Kỳ nghỉ đông tôi đã đi xem chùa, tổ chức tiệc với bạn bè, v.v.' }
+          meaning: { vi: 'Kỳ nghỉ đông tôi đã đi thăm chùa, tổ chức tiệc với bạn bè, v.v.' }
         }
       ]
     },
@@ -454,7 +454,7 @@ export const n5Lesson19: Lesson = {
         { ja: '{寒|さむ}くなりましたね。', meaning: { vi: 'Trời trở lạnh rồi nhỉ.' } },
         {
           ja: '{部|へ}{屋|や}がきれいになりました。',
-          meaning: { vi: 'Căn phòng đã trở nên sạch sẽ.' }
+          meaning: { vi: 'Căn phòng đã sạch sẽ rồi.' }
         }
       ],
       clozes: [
@@ -501,7 +501,7 @@ export const n5Lesson19: Lesson = {
         examples: [
           {
             ja: 'リンさんは{何|なに}になりたいですか？',
-            meaning: { vi: 'Chị Lin muốn trở thành gì?' },
+            meaning: { vi: 'Lin, bạn muốn trở thành gì?' },
 
             dialogueGroup: 'qa-19-4-1',
             speaker: { name: 'トム', gender: 'male' }

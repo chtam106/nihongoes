@@ -35,7 +35,7 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
       pattern: 'Relative clause (plain form ＋ N)',
       items: [
         {
-          prompt: { vi: 'Người đeo kính đen là Alex.' },
+          prompt: { vi: 'Người đeo kính đen là anh Alex.' },
           ja: '{黒|くろ}い{眼|め}{鏡|がね}をかけている{人|ひと}はアレックスさんです。'
         },
         {
@@ -47,7 +47,7 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
           ja: '{兄|あに}が{住|す}んでいるアパートは{広|ひろ}いです。'
         },
         {
-          prompt: { vi: 'Người sinh ở Paris là Karina.' },
+          prompt: { vi: 'Người sinh ở Paris là chị Karina.' },
           ja: 'パリで{生|う}まれた{人|ひと}はカリナさんです。'
         },
         {
@@ -116,7 +116,7 @@ export const n5Lesson22SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-ましょうか (together)',
       items: [
         {
-          prompt: { vi: 'Chúng ta về thôi nhỉ? (dùng そろそろ, ましょうか)' },
+          prompt: { vi: 'Mình về thôi nhỉ? (dùng そろそろ, ましょうか)' },
           ja: 'そろそろ{帰|かえ}りましょうか？'
         },
         {

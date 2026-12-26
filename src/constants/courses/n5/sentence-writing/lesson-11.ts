@@ -53,7 +53,7 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
           ja: '{会|かい}{議|ぎ}{室|しつ}に{人|ひと}が{何|なん}{人|にん}いますか？'
         },
         {
-          prompt: { vi: 'Anh sẽ mua mấy con tem 80 yen?' },
+          prompt: { vi: 'Anh sẽ mua mấy con tem 80 yên?' },
           ja: '{80|はちじゅう}{円|えん}の{切|きっ}{手|て}を{何|なん}{枚|まい}{買|か}いますか？'
         },
         {
@@ -78,11 +78,11 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
           ja: '{東|とう}{京|きょう}から{大|おお}{阪|さか}まで{新|しん}{幹|かん}{線|せん}で{3|さん}{時|じ}{間|かん}ぐらいかかります。'
         },
         {
-          prompt: { vi: 'Thư đường hàng không mất khoảng 5 ngày.' },
+          prompt: { vi: 'Thư gửi đường hàng không mất khoảng 5 ngày.' },
           ja: '{航|こう}{空|くう}{便|びん}は{5日|いつか}ぐらいかかります。'
         },
         {
-          prompt: { vi: 'Thư đường biển mất khoảng một tháng.' },
+          prompt: { vi: 'Thư gửi đường biển mất khoảng một tháng.' },
           ja: '{船|ふな}{便|びん}は{1|いっ}か{月|げつ}ぐらいかかります。'
         }
       ]
@@ -92,8 +92,8 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: { vi: 'Mỗi tuần tôi nghỉ 1 lần.' },
-          ja: '{1週|いっしゅう}{間|かん}に{1回|いっかい}{休|やす}みます。'
+          prompt: { vi: 'Mỗi tuần tôi đi thư viện 1 lần. (viết 1回 ngay sau 1週間に)' },
+          ja: '{1週|いっしゅう}{間|かん}に{1回|いっかい}{図|と}{書|しょ}{館|かん}へ{行|い}きます。'
         },
         {
           prompt: {
@@ -149,7 +149,7 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
       ja: '{船|ふな}{便|びん}でお{願|ねが}いします。'
     },
     {
-      prompt: { vi: 'Vâng, tôi đã rõ ạ. (nhân viên nói với khách, rất trang trọng)' },
+      prompt: { vi: 'Vâng ạ. (nhân viên nói với khách, rất trang trọng)' },
       ja: 'かしこまりました。'
     },
     {

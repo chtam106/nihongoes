@@ -51,7 +51,7 @@ export const n5Lesson10SentenceWriting: LessonSentenceWriting = {
           ja: 'テーブルの{下|した}に{猫|ねこ}がいます。'
         },
         {
-          prompt: { vi: 'Ở cửa hàng có nhiều loại đồ. (dùng いろいろ, 物)' },
+          prompt: { vi: 'Ở cửa hàng có nhiều loại đồ khác nhau. (dùng いろいろ, 物)' },
           ja: '{店|みせ}にいろいろな{物|もの}があります。'
         }
       ]
@@ -68,7 +68,7 @@ export const n5Lesson10SentenceWriting: LessonSentenceWriting = {
           ja: 'ベッドは{部|へ}{屋|や}にあります。'
         },
         {
-          prompt: { vi: 'Anh Alex ở công viên. (dùng います)' },
+          prompt: { vi: 'Anh Alex đang ở công viên. (dùng います)' },
           ja: 'アレックスさんは{公|こう}{園|えん}にいます。'
         },
         {
@@ -134,13 +134,13 @@ export const n5Lesson10SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            vi: 'Trong công viên có những con vật như chó, mèo. (dùng など, không dùng 中)'
+            vi: 'Trong công viên có mấy con vật như chó, mèo. (dùng など, không dùng 中)'
           },
           ja: '{公|こう}{園|えん}に{犬|いぬ}や{猫|ねこ}などがいます。'
         },
         {
           prompt: {
-            vi: 'Trong phòng tôi có những đồ như bàn, giường. (dùng テーブル, など, không dùng 中)'
+            vi: 'Trong phòng tôi có bàn, giường các thứ. (dùng テーブル, など, không dùng 中)'
           },
           ja: '{私|わたし}の{部|へ}{屋|や}にテーブルやベッドなどがあります。'
         },
@@ -193,7 +193,7 @@ export const n5Lesson10SentenceWriting: LessonSentenceWriting = {
   phrases: [
     {
       prompt: {
-        vi: 'Cảm ơn (khi được giúp, thấy đã làm phiền người ta). / Xin lỗi. (dùng どうも, すみません)'
+        vi: 'Cảm ơn (khi được giúp và thấy ngại vì làm phiền người ta). / Xin lỗi. (dùng どうも, すみません)'
       },
       ja: 'どうもすみません。'
     },

@@ -206,7 +206,7 @@ export const n5Lesson24: Lesson = {
         {
           speakerId: 'miller',
           ja: 'ありがとうございます。いただきます。',
-          meaning: { vi: 'Cảm ơn chị. Tôi xin phép ăn nhé.' }
+          meaning: { vi: 'Cảm ơn chị. Vậy tôi ăn nhé.' }
         }
       ]
     }
@@ -296,7 +296,7 @@ export const n5Lesson24: Lesson = {
       ],
       title: { vi: 'Làm giúp ai (V-て あげます)' },
       explanation: {
-        vi: 'A は B に (hoặc を, の) V-て あげます: A làm V giúp B. Người làm là chủ đề. Trợ từ của người được giúp giữ như câu không có あげます:\n- {妹|いもうと}に {本|ほん}を {読|よ}みます → {妹|いもうと}に {本|ほん}を {読|よ}んで あげます.\n- {友|とも}{達|だち}を {駅|えき}まで {送|おく}ります → {友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます.\n- {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}します → {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}して あげます.\nNói thẳng với người trên dễ nghe như kể công. Khi đó hãy dùng 〜ましょうか.'
+        vi: 'A は B に (hoặc を, の) V-て あげます: A làm V giúp B. Người làm là chủ đề. Trợ từ của người được giúp giữ như câu không có あげます:\n- {妹|いもうと}に {本|ほん}を {読|よ}みます → {妹|いもうと}に {本|ほん}を {読|よ}んで あげます.\n- {友|とも}{達|だち}を {駅|えき}まで {送|おく}ります → {友|とも}{達|だち}を {駅|えき}まで {送|おく}って あげます.\n- {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}します → {友|とも}{達|だち}の {自|じ}{転|てん}{車|しゃ}を {直|なお}して あげます.\nDùng mẫu này khi nói với người trên thì dễ bị hiểu là kể công. Khi đó nên dùng 〜ましょうか.'
       },
       examples: [
         {
@@ -326,7 +326,7 @@ export const n5Lesson24: Lesson = {
           answer: 'もらいました',
           after: '。',
           distractors: ['くれました', 'あげました', 'もらいます'],
-          meaning: { vi: 'Tôi đã được chị Sato giới thiệu người mới.' }
+          meaning: { vi: 'Tôi đã nhờ chị Sato giới thiệu người mới.' }
         },
         {
           before: '{佐|さ}{藤|とう}さん',
@@ -350,7 +350,7 @@ export const n5Lesson24: Lesson = {
       examples: [
         {
           ja: '{私|わたし}は{佐|さ}{藤|とう}さんに{新|あたら}しい{人|ひと}を{紹|しょう}{介|かい}してもらいました。',
-          meaning: { vi: 'Tôi đã được chị Sato giới thiệu người mới.' }
+          meaning: { vi: 'Tôi đã nhờ chị Sato giới thiệu người mới.' }
         },
         {
           ja: '{全|ぜん}{部|ぶ}は{自|じ}{分|ぶん}でできませんでしたから、{友|とも}{達|だち}に{手|て}{伝|つだ}ってもらいました。',
@@ -394,7 +394,7 @@ export const n5Lesson24: Lesson = {
           answer: 'くれました',
           after: '。」',
           distractors: ['あげました', 'もらいました', 'くれます'],
-          meaning: { vi: 'Ô đẹp quá nhỉ. - Vâng, anh Tanaka đã cho tôi mượn đấy.' }
+          meaning: { vi: 'Cái ô đẹp quá nhỉ. - Vâng, anh Tanaka cho tôi mượn đấy.' }
         }
       ],
       title: { vi: 'Ai đó giúp tôi (V-て くれます)' },
@@ -464,7 +464,7 @@ export const n5Lesson24: Lesson = {
           answer: 'だれが',
           after: '{作|つく}りましたか？',
           distractors: ['だれは', 'だれを', 'だれに'],
-          meaning: { vi: 'Cái áo len này là ai làm vậy?' }
+          meaning: { vi: 'Cái áo len này là ai đan vậy?' }
         }
       ],
       title: { vi: 'Đưa vật lên làm chủ đề' },
@@ -485,7 +485,7 @@ export const n5Lesson24: Lesson = {
         },
         {
           ja: 'ええ、{母|はは}が{作|つく}ってくれました。',
-          meaning: { vi: 'Vâng, mẹ tôi làm cho tôi đấy.' },
+          meaning: { vi: 'Vâng, mẹ tôi đan cho tôi đấy.' },
 
           dialogueGroup: 'd-24-5-1',
           speaker: { name: 'トム', gender: 'male' }

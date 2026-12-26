@@ -12,7 +12,7 @@ export const n5Lesson21: Lesson = {
     {
       word: '{思|おも}います',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nghĩ là, cho rằng (nêu ý kiến)' }
+      meaning: { vi: 'nghĩ, thấy (nêu ý kiến)' }
     },
     {
       word: '{言|い}います',
@@ -104,7 +104,7 @@ export const n5Lesson21: Lesson = {
     {
       word: '{物|ぶっ}{価|か}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'giá cả, mức giá, vật giá' }
+      meaning: { vi: 'giá cả, vật giá' }
     },
     {
       word: '{放|ほう}{送|そう}',
@@ -316,7 +316,7 @@ export const n5Lesson21: Lesson = {
         {
           speakerId: 'sato',
           ja: 'リンさん、きのう{大|だい}{学|がく}でスピーチがあったでしょう？',
-          meaning: { vi: 'Lin này, hôm qua ở trường đại học có buổi phát biểu đúng không?' }
+          meaning: { vi: 'Lin này, hôm qua chị có bài phát biểu ở trường đại học đúng không?' }
         },
         {
           speakerId: 'lin',
@@ -341,7 +341,7 @@ export const n5Lesson21: Lesson = {
         {
           speakerId: 'lin',
           ja: 'すみません。{今日|きょう}はアルバイトがありますから、もう{行|い}かないと……。',
-          meaning: { vi: 'Xin lỗi chị. Hôm nay tôi có việc làm thêm nên phải đi rồi...' }
+          meaning: { vi: 'Xin lỗi chị. Hôm nay tôi có ca làm thêm nên phải đi rồi...' }
         },
         {
           speakerId: 'sato',
@@ -396,7 +396,7 @@ export const n5Lesson21: Lesson = {
           answer: 'だ',
           after: 'と{思|おも}います。',
           distractors: ['な', 'です', 'の'],
-          meaning: { vi: 'Tôi nghĩ thị trấn này nhộn nhịp.' }
+          meaning: { vi: 'Tôi thấy thị trấn này nhộn nhịp.' }
         }
       ],
       title: { vi: 'Nói ý kiến (〜と思います)' },
@@ -411,7 +411,7 @@ export const n5Lesson21: Lesson = {
         },
         {
           ja: 'このデザインはすごいと{思|おも}います。',
-          meaning: { vi: 'Tôi nghĩ kiểu dáng này tuyệt vời.' }
+          meaning: { vi: 'Tôi thấy kiểu dáng này tuyệt vời.' }
         },
         {
           ja: '{山|やま}{田|だ}さんはパーティーに{来|こ}ないと{思|おも}います。',
@@ -419,7 +419,7 @@ export const n5Lesson21: Lesson = {
         },
         {
           ja: '{日|に}{本|ほん}の{交|こう}{通|つう}は{便|べん}{利|り}だと{思|おも}います。',
-          meaning: { vi: 'Tôi nghĩ giao thông ở Nhật tiện lợi.' }
+          meaning: { vi: 'Tôi thấy giao thông ở Nhật tiện lợi.' }
         }
       ],
       answers: {
@@ -782,7 +782,7 @@ export const n5Lesson21: Lesson = {
           answer: '{起|お}きないと',
           after: '……。',
           distractors: ['{起|お}きると', '{起|お}かないと', '{起|お}きなくても'],
-          meaning: { vi: 'Ngày mai tôi phải dậy sớm...' }
+          meaning: { vi: 'Mai tôi phải dậy sớm...' }
         },
         {
           before: '{宿|しゅく}{題|だい}を',

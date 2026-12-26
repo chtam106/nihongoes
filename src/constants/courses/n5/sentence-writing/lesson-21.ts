@@ -11,7 +11,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
           ja: '{日|に}{本|ほん}が{勝|か}つと{思|おも}います。'
         },
         {
-          prompt: { vi: 'Tôi nghĩ truyện tranh này hữu ích.' },
+          prompt: { vi: 'Tôi thấy truyện tranh này hữu ích.' },
           ja: 'このマンガは{役|やく}に{立|た}つと{思|おも}います。'
         },
         {
@@ -23,11 +23,11 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
           ja: '{田|た}{中|なか}さんは{来|らい}{年|ねん}、{留|りゅう}{学|がく}すると{思|おも}います。'
         },
         {
-          prompt: { vi: 'Tôi nghĩ giao thông ở thị trấn này bất tiện.' },
+          prompt: { vi: 'Tôi thấy giao thông ở thị trấn này bất tiện.' },
           ja: 'この{町|まち}の{交|こう}{通|つう}は{不|ふ}{便|べん}だと{思|おも}います。'
         },
         {
-          prompt: { vi: 'Tôi nghĩ kiểu dáng mới tuyệt vời.' },
+          prompt: { vi: 'Tôi thấy kiểu dáng mới tuyệt vời.' },
           ja: '{新|あたら}しいデザインはすごいと{思|おも}います。'
         },
         {
@@ -39,7 +39,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
           ja: '{時|じ}{間|かん}が{足|た}りないと{思|おも}います。'
         },
         {
-          prompt: { vi: 'Tôi nghĩ dạo này giá cả cao.' },
+          prompt: { vi: 'Tôi thấy dạo này giá cả cao.' },
           ja: '{最|さい}{近|きん}、{物|ぶっ}{価|か}が{高|たか}いと{思|おも}います。'
         },
         {
@@ -61,7 +61,7 @@ export const n5Lesson21SentenceWriting: LessonSentenceWriting = {
           ja: '{田|た}{中|なか}さんは{会|かい}{社|しゃ}を{辞|や}めると{言|い}いました。'
         },
         {
-          prompt: { vi: 'Alex nói: "Hãy cẩn thận."' },
+          prompt: { vi: 'Alex nói: "Anh cẩn thận nhé."' },
           ja: 'アレックスさんは「{気|き}をつけてください」と{言|い}いました。'
         },
         {

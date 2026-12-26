@@ -22,7 +22,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
           ja: '{私|わたし}はたばこを{吸|す}いません。'
         },
         {
-          prompt: { vi: 'Tôi uống bia, rồi sau đó ăn cơm.' },
+          prompt: { vi: 'Tôi uống bia. Sau đó tôi ăn cơm.' },
           ja: 'ビールを{飲|の}みます。それからごはんを{食|た}べます。'
         },
         {
@@ -119,7 +119,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
           ja: '{駅|えき}で{新|しん}{聞|ぶん}を{買|か}います。'
         },
         {
-          prompt: { vi: 'Tôi chụp ảnh ở vườn.' },
+          prompt: { vi: 'Tôi chụp ảnh ở ngoài vườn.' },
           ja: '{庭|にわ}で{写|しゃ}{真|しん}を{撮|と}ります。'
         },
         {
@@ -148,19 +148,19 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
           ja: 'いっしょに{京|きょう}{都|と}へ{行|い}きませんか？'
         },
         {
-          prompt: { vi: 'Cùng ăn cơm trưa với tôi không?' },
+          prompt: { vi: 'Bạn có muốn cùng ăn trưa không?' },
           ja: 'いっしょに{昼|ひる}ごはんを{食|た}べませんか？'
         },
         {
-          prompt: { vi: 'Cùng đi ngắm hoa anh đào với tôi không?' },
+          prompt: { vi: 'Bạn có muốn cùng đi ngắm hoa anh đào không?' },
           ja: 'いっしょにお{花|はな}{見|み}をしませんか？'
         },
         {
-          prompt: { vi: 'Cùng chơi quần vợt với tôi không?' },
+          prompt: { vi: 'Bạn có muốn cùng chơi quần vợt không?' },
           ja: 'いっしょにテニスをしませんか？'
         },
         {
-          prompt: { vi: 'Tối nay đi uống với tôi không? ...Xin lỗi, tối nay thì hơi...' },
+          prompt: { vi: 'Tối nay đi uống với tôi không? ...Xin lỗi, tối nay thì hơi khó...' },
           ja: '{今|こん}{晩|ばん}、いっしょに{飲|の}みませんか？……すみません、{今|こん}{晩|ばん}はちょっと……。'
         }
       ]
@@ -181,11 +181,11 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
           ja: '{10|じゅう}{時|じ}に{駅|えき}で{会|あ}いましょう。'
         },
         {
-          prompt: { vi: 'Cùng xem video với tôi không? ...Vâng, xem nhé.' },
+          prompt: { vi: 'Bạn có muốn cùng xem video không? ...Vâng, mình xem nhé.' },
           ja: 'いっしょにビデオを{見|み}ませんか？……ええ、{見|み}ましょう。'
         },
         {
-          prompt: { vi: 'Thế thì ngày mai lại gặp nhau nhé. (dùng ましょう)' },
+          prompt: { vi: 'Thế thì mai lại gặp nhau nhé. (dùng またあした, ましょう)' },
           ja: 'じゃ、またあした{会|あ}いましょう。'
         }
       ]
@@ -199,7 +199,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            vi: 'Ngày mai tôi đi ngắm hoa anh đào. ...Ngắm hoa anh đào à? Hay quá nhỉ.'
+            vi: 'Ngày mai tôi đi ngắm hoa anh đào. ...Ngắm hoa à? Hay quá nhỉ.'
           },
           ja: 'あしたお{花|はな}{見|み}をします。……お{花|はな}{見|み}ですか。いいですね。'
         },
@@ -224,7 +224,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'Được đấy nhỉ. / Hay quá nhỉ. (tán thành lời rủ, hoặc khen điều vừa nghe)' },
+      prompt: { vi: 'Hay đấy. / Hay quá nhỉ. (tán thành lời rủ, hoặc khen điều vừa nghe)' },
       ja: 'いいですね。'
     },
     {
@@ -236,7 +236,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
       ja: '{何|なん}ですか？'
     },
     {
-      prompt: { vi: 'Thế thì hẹn gặp lại ngày mai.' },
+      prompt: { vi: 'Thế thì hẹn mai gặp lại nhé.' },
       ja: 'じゃ、またあした。'
     }
   ]
