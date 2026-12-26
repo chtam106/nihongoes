@@ -19,6 +19,12 @@ function foldVariants(text: string) {
       .replace(/昨日/g, 'きのう')
       .replace(/明日/g, 'あした')
       .replace(/今朝/g, 'けさ')
+      .replace(/じゃあ(?!り)/g, 'じゃ')
+      .replace(/挨拶/g, 'あいさつ')
+      .replace(/明後日/g, 'あさって')
+      .replace(/(?<![一-龯\d])後で/g, 'あとで')
+      .replace(/締切り?/g, '締め切り')
+      .replace(/どのくらい/g, 'どのぐらい')
       .replace(/喉/g, 'のど')
       .replace(/お腹/g, 'おなか')
       .replace(/(?<=おなか[がも]?)空(?=[いきくか])/g, 'す')
@@ -108,6 +114,13 @@ function escapeRegExp(text: string) {
   return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
+/** ほど, ぐらい or くらい after a number, but not 去年ほど or 日本人ほど. */
+const ABOUT_SO_MANY =
+  /(?<=[\d一二三四五六七八九十百千万何数](?:時間|週間|日間|年間|か月|メートル|キロ|[分日年人回円個枚本冊台歳つ]))(?:ほど|ぐらい|くらい)/g;
+/** The topic inside what is passed on may take が too: ミラーさんは、式は/が10時に始まると言っていました. Only before 始まる, 終わる or a noun with だ: elsewhere は may stand for を. */
+const TOPIC_IN_QUOTE =
+  /(?<=(?:さん|先生|長)[はに][^は。？「」]*[^でにとては])は(?![んい])(?=[^はを。？「」]*(?:(?<!ん)だ|(?:始ま|終わ)[るっらた]+)\s*と\s*(?:言って|伝えて))/;
+
 /** Marks put in the answer for a particle with another right spelling, and what they match. */
 const PARTICLE_MARKS: Record<string, string> = {
   '\uE000': '[へに]',
@@ -125,7 +138,18 @@ const PARTICLE_MARKS: Record<string, string> = {
   '\uE00C': '(?:はっきり|よく)',
   '\uE00D': '[をは]',
   '\uE00E': 'の?',
-  '\uE00F': '[には]?'
+  '\uE00F': '[には]?',
+  '\uE010': '(?:です)?',
+  '\uE011': '(?:です|だ)',
+  '\uE012': '(?:ます|る)',
+  '\uE013': '(?:ました|た)',
+  '\uE014': '(?:あります|ある)',
+  '\uE015': '(?:します|する)',
+  '\uE016': '(?:しれません|しれない)',
+  '\uE017': '[をが]',
+  '\uE018': '(?:の(?:中|なか))?',
+  '\uE019': '(?:ほど|ぐらい|くらい)',
+  '\uE01A': '(?:みますか|むんですか)'
 };
 /** 行く, 来る, 帰る, 曲がる, 出張する, but not 旅行, 銀行 or 来週. */
 const MOVING = '(?:(?<![旅銀飛])行|来(?![週月年])|帰|曲が[っりるれろ]|出張\\s*[しす])';
@@ -147,6 +171,8 @@ const OPENING_DAY =
 const OPENING_TIME_OFF = /^(週末|連休|夏休み|休みの日)は(?![^。？]*(?:始ま|終わ|あり|なり))/;
 /** The first sentence tells a plan with a verb: 帰るつもりです, 帰る予定です. */
 const ENDS_WITH_PLAN = /^[^。？]*[うくぐすつぬぶむるい]\s*(?:つもり|予定)です[よね]?(?:[。？]|$)/;
+/** The first sentence tells a wish: 何か楽しいことをしたいです. */
+const ENDS_WITH_WISH = /^[^。？]*たいです[よね]?(?:[。？]|$)/;
 /** まだ …ていません and …ないつもりです: their object may take は (昼ごはんはまだ食べていません) as well as を. */
 const NOT_DONE = /まだ[^。？]*[てで]\s*いません|ない\s*つもりです/;
 /** The first sentence ends with a verb, not with a noun or an adjective (今日は休みです). */
@@ -164,21 +190,41 @@ function objectMayBeTopic(text: string) {
   );
 }
 
+/** い that ends no い-adjective: きれいですから never drops です. */
+const NOT_I_ADJECTIVE =
+  '(?<!きれい|嫌い|手洗い|占い|祝い|見合い|見舞い|願い|違い|まちがい|におい|おととい|ぐらい|くらい|ていねい)';
+
+/**
+ * The reason before から may be polite or plain: 寒い(です)から, 連休(です/だ)から, 込んでい(ます/る)から. Only forms
+ * that need no verb group are marked: ている, ある, する, a stem in the え row, かもしれない.
+ */
+function markPlainReason(text: string) {
+  return text
+    .replace(/(?<=かった)\s*です(?=\s*から)/g, '\uE010')
+    .replace(new RegExp(`(?<=い)${NOT_I_ADJECTIVE}\\s*です(?=\\s*から)`, 'g'), '\uE010')
+    .replace(/(?<=[^\s。？、])\s*です(?=\s*から)/g, '\uE011')
+    .replace(/しれません(?=\s*から)/g, '\uE016')
+    .replace(/あります(?=\s*から)/g, '\uE014')
+    .replace(/(?<=[てで]\s*い|[えけげせてねべめれ])ます(?=\s*から)/g, '\uE012')
+    .replace(/(?<=[てで]\s*い|し|[えけげせてねべめれ])ました(?=\s*から)/g, '\uE013')
+    .replace(/(?<=(?:[一-龯]{2}|[ァ-ヺー]|を)\s*)します(?=\s*から)/g, '\uE015');
+}
+
 /**
  * へ may be に before a verb of going (and に after a place へ), and any of へ, に, まで may stand before どうやって; へ and を
  * may be left out after どこか, 何か, ジョギング and お祈り, が after すみません. うち (home) may be written 家.
  * を may come or go in 掃除(を)します, 洗濯(を)します, 練習(を)します, 散歩(を)します and
- * アルバイト(を)します, 残業(を)します, unless they have an object of their own (部屋を掃除します, 部屋の掃除をします); an を
+ * アルバイト(を)します, 残業(を)します, やけど(を)します, 無理(を)します, unless they have an object of their own (部屋を掃除します, 部屋の掃除をします); an を
  * before a て belongs to another verb (帽子をかぶって散歩(を)します).
- * は after a day that opens the sentence is optional before a verb, a plan or とても: 今日(は)会社へ行きます. After 週末,
+ * は after a day that opens the sentence is optional before a verb, a plan, a wish or とても: 今日(は)会社へ行きます. After 週末,
  * 連休, 夏休み and 休みの日 it may also be に.
  */
 function markParticles(jp: string) {
-  const says = ENDS_WITH_VERB.test(jp) || ENDS_WITH_PLAN.test(jp);
+  const says = [ENDS_WITH_VERB, ENDS_WITH_PLAN, ENDS_WITH_WISH].some((end) => end.test(jp));
   const dayTopicOptional = says || DAY_THEN_VERY.test(jp);
   const day = dayTopicOptional ? jp.replace(OPENING_DAY, '$1\uE006') : jp;
   const time = says ? day.replace(OPENING_TIME_OFF, '$1\uE00F') : day;
-  const text = objectMayBeTopic(time) ? time.replace('を', '\uE00D') : time;
+  const text = markPlainReason(objectMayBeTopic(time) ? time.replace('を', '\uE00D') : time);
 
   return (
     text
@@ -192,11 +238,18 @@ function markParticles(jp: string) {
       .replace(/何か\s*を?(?=\s*[食飲買見読書聞])/g, '何か\uE002')
       .replace(/(ジョギング|お祈り)\s*を(?=\s*し)/g, '$1\uE002')
       .replace(
-        /(?<!を(?:(?!て)[^、。？…])*)(?<!の\s*)(掃除|洗濯|練習|散歩|アルバイト|予習|復習|準備|残業)\s*を?(?=\s*[しす])/g,
+        /(?<!を(?:(?!て)[^、。？…])*)(?<!の\s*)(掃除|洗濯|練習|散歩|アルバイト|予習|復習|準備|残業|やけど|けが|無理|あいさつ|宿題)\s*を?(?=\s*[しす])/g,
         '$1\uE002'
       )
       // 暇なとき may be written 暇な時, but ときどき and とき inside a word stay.
       .replace(/(?<=[うくぐすつぬぶむるいただなの]\s*)とき(?=\s*[、はにや])/g, '\uE007')
+      .replace(/(?<=\uE007\s*)は(?=、)/g, '\uE006')
+      // About so many: 30分ほど, 30分ぐらい and 30分くらい.
+      .replace(ABOUT_SO_MANY, '\uE019')
+      .replace(/(?<=何と\s*読)(?:みますか|むんですか)/g, '\uE01A')
+      // 入口に or 入口には「...」と書いてあります.
+      .replace(/^([^はがに、。？「]+に)(?=「[^」]*」と\s*書いて)/, '$1\uE006')
+      .replace(TOPIC_IN_QUOTE, '\uE008')
       .replace(/すみませんが(?=、)/g, 'すみません\uE003')
       // 母が and 母は are both right for the giver, unless the sentence already has a topic.
       .replace(/^([^はが、。？]+)が(?=[^は。？]*くれ(?:ます|ました)。?$)/, '$1\uE008')
@@ -205,6 +258,11 @@ function markParticles(jp: string) {
       .replace(/お?弁当/g, '\uE009弁当')
       // 大阪の支店 or 大阪支店.
       .replace(/(?<=大阪|東京)\s*の(?=\s*支店)/g, '\uE00E')
+      // What is wanted takes を or が (lesson 13), but 空を飛びたい keeps を.
+      .replace(
+        /[をが](?=\s*(?:食べ|飲み|買い|見|読み|聞き|作り|習い|撮り|書き|し)たいです)/g,
+        '\uE017'
+      )
       .replace(/うち(?=\s*[へにでをのは\uE000\uE004])/g, '\uE005')
   );
 }
@@ -239,7 +297,7 @@ function withHowFirst(marked: string) {
 }
 
 /** Adverbs that may stand before or right after the phrase next to them: 京都へぜひ行きたいです. */
-const MOVING_ADVERB = '(ぜひ|なかなか|直接|まだ)';
+const MOVING_ADVERB = '(もうすぐ|ぜひ|なかなか|直接|まだ)';
 /** That phrase: 京都へ, 事務所へ, 荷物が. */
 const ADVERB_PHRASE = '((?:ごはん|[^はが、。？…\\s])+?[をにが\uE000\uE00D])';
 
@@ -256,6 +314,42 @@ function withFreelyEarlier(marked: string) {
   return marked.replace(/([一-龯ァ-ヺー]+\s*を)\s*自由\s*に/, '自由に$1');
 }
 
+/** How long or how much it takes may stand before or after its place or object: 駅まで20分で or 20分で駅まで. */
+function withLimitMoved(marked: string) {
+  const earlier = marked.replace(
+    /((?:ごはん|[^はが、。？…\s\d])+(?:まで|を))\s*(\d[^はをが、。？\s]*?で)(?!す)/,
+    '$2$1'
+  );
+
+  return earlier === marked
+    ? marked.replace(/(\d[^はをが、。？\s]*?円で)\s*((?:ごはん|[^は、。？…\s])+?が)/, '$2$1')
+    : earlier;
+}
+
+/** こんなに may stand before what it is said of: 道がこんなに込んでいます or こんなに道が込んでいます. */
+function withSoMuchEarlier(marked: string) {
+  return marked.replace(/([^はが、。？…\s]+が)\s*((?:こ|そ|あ)んなに)/, '$2$1');
+}
+
+/** "Để tôi ... cho" with ましょう says 私が or leaves it out. */
+function withoutOfferingSelf(marked: string, prompt: string) {
+  return /(?<!\p{L})để tôi(?!\p{L})/iu.test(prompt)
+    ? marked.replace(/私\s*が\s*(?=[^。？]*ましょう)/, '')
+    : marked;
+}
+
+/** "Từ trong phòng" is 部屋から or 部屋の中から. */
+function markInside(marked: string, prompt: string) {
+  return /(?<!\p{L})từ trong(?!\p{L})/iu.test(prompt)
+    ? marked.replace(/(?<=[一-龯ァ-ヺー])\s*から/, '\uE018から')
+    : marked;
+}
+
+/** 少し and ちょっと both say "a little". */
+function withCasualLittle(marked: string) {
+  return marked.replace(/少し(?![ずいもな])/, 'ちょっと');
+}
+
 /** 趣味は…… may leave out the 私の that opens it. */
 function withoutMyHobby(marked: string) {
   return marked.replace(/^私\s*の\s*(?=趣味\s*は)/, '');
@@ -267,14 +361,18 @@ function withoutMyHobby(marked: string) {
  * all match. A number written with its unit in kana (9じ) or in kanji (九時) matches too.
  */
 function answerPattern(jp: string, ruby: RubySegment[] = [], prompt = '') {
-  const marked = markReply(markParticles(jp), prompt);
+  const marked = markInside(markReply(markParticles(jp), prompt), prompt);
   const orders = new Set([
     marked,
     withHowFirst(marked),
     withAdverbLater(marked),
     withAdverbEarlier(marked),
     withFreelyEarlier(marked),
-    withoutMyHobby(marked)
+    withoutMyHobby(marked),
+    withLimitMoved(marked),
+    withSoMuchEarlier(marked),
+    withoutOfferingSelf(marked, prompt),
+    withCasualLittle(marked)
   ]);
 
   return new RegExp(`^(?:${[...orders].map((order) => orderPattern(order, ruby)).join('|')})$`);
@@ -314,7 +412,7 @@ function orderPattern(marked: string, ruby: RubySegment[]) {
 
   parts.push(textPattern(rest));
 
-  const pattern = parts.join('').replace(/[\uE000-\uE00F]/g, (mark) => PARTICLE_MARKS[mark]);
+  const pattern = parts.join('').replace(/[\uE000-\uE01A]/g, (mark) => PARTICLE_MARKS[mark]);
 
   // "The most" within a group: 1年の中で and 1年で are both right.
   return /いちばん|一番/.test(marked)
@@ -419,6 +517,7 @@ function foldPhrases(text: string, prompt: string) {
     : text.replace(/(?<!お)(電話|でんわ)\s*を\s*(?:か|掛)け(?=\s*(?:て|た|ま|な))/g, '$1し');
 
   return called
+    .replace(/(?<![のい]\s*)(電話|でんわ)\s*を\s*(?:ください|下さい)/g, '$1してください')
     .replace(/(雨|あめ|雪|ゆき)\s*が\s*(?:降|ふ)ったら/g, '$1だったら')
     .replace(/(雨|あめ|雪|ゆき)\s*が\s*(?:降|ふ)っても/g, '$1でも')
     .replace(
@@ -435,6 +534,10 @@ export function isSentenceCorrect(input: string, jp: string, ruby?: RubySegment[
   let written = foldPhrases(input, prompt);
   let answer = foldPhrases(jp, prompt);
   const myPeople = myBeforePeople(prompt);
+
+  if (answer.includes('注意し')) {
+    written = written.replace(/(?:気|き)\s*を\s*(?:付|つ)け/, '注意し');
+  }
 
   if (myPeople && answer.search(myPeople) < 0) {
     written = written.replace(myPeople, '');

@@ -448,7 +448,14 @@ if (values.decode) {
   const writeLessons = async () => {
     const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await context.newPage();
-    mkdirSync(join(outDir), { recursive: true });
+    // A dev server with a broken cache reloads the page again and again: drop only that order.
+    await page.routeWebSocket(/\/_next\/.*hmr/, (socket) => {
+      const server = socket.connectToServer();
+      server.onMessage((message) => {
+        if (!String(message).startsWith('{"type":"reloadPage"')) socket.send(message);
+      });
+    });
+    mkdirSync(join(outDir, 'vi'), { recursive: true });
 
     for (const lesson of lessons) {
       const level = lesson.number > 25 ? 'n4' : 'n5';
@@ -461,9 +468,9 @@ if (values.decode) {
 
       const name = `lesson-${String(lesson.number).padStart(2, '0')}.txt`;
       const number = (line: string, index: number) => `[${lesson.number}.${index + 1}] ${line}`;
-      writeFileSync(join(outDir, 'original', `-${name}`), lines.map(number).join('\n'));
+      writeFileSync(join(outDir, 'original', `vi-${name}`), lines.map(number).join('\n'));
       writeFileSync(
-        join(outDir, name),
+        join(outDir, 'vi', name),
         lines.map((line, index) => number(encode(withWordBreaks(line)), index)).join('\n')
       );
     }
@@ -472,7 +479,7 @@ if (values.decode) {
     if (exam) {
       const text = readFileSync(exam, 'utf8');
       writeFileSync(
-        join(outDir, 'exam.txt'),
+        join(outDir, 'vi', 'exam.txt'),
         text.replace(/‹([^›]*)›/g, (_, japanese: string) => encode(japanese))
       );
     }

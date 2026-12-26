@@ -6,7 +6,7 @@ export const n4Lesson32: Lesson = {
   number: 32,
   title: 'Bạn nên đi ngủ sớm',
   focus:
-    'Khuyên với 〜ほうがいいです, đoán với 〜でしょう và 〜かもしれません, đề nghị hành động với 〜ましょう, và giới hạn với lượng từ + で.',
+    'Khuyên người khác với 〜ほうがいいです, đoán với 〜でしょう và 〜かもしれません, nhận làm giúp với 〜ましょう, nói giới hạn với lượng từ + で, và nói "chuyện gì đó" với 何か + tính từ + こと.',
   vocab: [
     {
       word: '{運|うん}{動|どう}します',
@@ -37,12 +37,12 @@ export const n4Lesson32: Lesson = {
       word: '{晴|は}れます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
-      meaning: 'quang đãng, nắng'
+      meaning: 'trời quang, trời nắng'
     },
     {
       word: '{曇|くも}ります',
       partOfSpeech: 'verb',
-      meaning: 'có mây'
+      meaning: 'trời nhiều mây, trở nên âm u'
     },
     {
       word: '{続|つづ}きます',
@@ -52,7 +52,7 @@ export const n4Lesson32: Lesson = {
     {
       word: 'ひきます',
       partOfSpeech: 'verb',
-      meaning: 'bị cảm [風邪を～: cảm]'
+      meaning: 'mắc (cảm) [風邪を～: bị cảm]'
     },
     {
       word: '{冷|ひ}やします',
@@ -74,27 +74,27 @@ export const n4Lesson32: Lesson = {
     {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
-      meaning: 'tham gia [試合に～: trận đấu, パーティーに～: tiệc]'
+      meaning: 'ra thi đấu, dự (tiệc) [試合に～: trận đấu, パーティーに～: tiệc]'
     },
     {
       word: '{無|む}{理|り}をします',
       partOfSpeech: 'verb',
-      meaning: 'gắng sức quá, làm việc quá sức'
+      meaning: 'gắng sức quá, cố quá sức'
     },
     {
       word: '{十|じゅう}{分|ぶん} [な]',
       partOfSpeech: 'adjective',
-      meaning: 'đầy đủ, đủ'
+      meaning: 'đủ, đầy đủ (không thiếu gì)'
     },
     {
       word: 'おかしい',
       partOfSpeech: 'adjective',
-      meaning: '(kỳ) lạ, thú vị'
+      meaning: 'lạ, bất thường; buồn cười'
     },
     {
       word: 'うるさい',
       partOfSpeech: 'adjective',
-      meaning: 'ồn ào'
+      meaning: 'ồn ào (gây khó chịu)'
     },
     {
       word: '{先|せん}{生|せい}',
@@ -105,18 +105,18 @@ export const n4Lesson32: Lesson = {
       word: 'やけど',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
-      meaning: 'bỏng (~を します: bị ~)'
+      meaning: 'bỏng [～をします: bị bỏng]'
     },
     {
       word: 'けが',
       partOfSpeech: 'noun',
-      meaning: 'thương tích (~を します: bị ~)'
+      meaning: 'thương tích [～をします: bị thương]'
     },
     {
       word: 'せき',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
-      meaning: 'ho (~を します: ho)'
+      meaning: 'ho [～をします, ～が出ます: ho]'
     },
     {
       word: 'インフルエンザ',
@@ -141,7 +141,7 @@ export const n4Lesson32: Lesson = {
     {
       word: '{風|かぜ}',
       partOfSpeech: 'noun',
-      meaning: 'gió; cảm (bệnh)'
+      meaning: 'gió'
     },
     {
       word: '{東|ひがし}',
@@ -187,12 +187,12 @@ export const n4Lesson32: Lesson = {
     {
       word: '{今|こん}{夜|や}',
       partOfSpeech: 'noun',
-      meaning: 'tối nay'
+      meaning: 'đêm nay, tối nay (hay gặp trong tin tức, dự báo thời tiết)'
     },
     {
       word: '{夕|ゆう}{方|がた}',
       partOfSpeech: 'noun',
-      meaning: 'chiều tối'
+      meaning: 'chiều tối (lúc mặt trời sắp lặn)'
     },
     {
       word: 'まえ',
@@ -203,27 +203,32 @@ export const n4Lesson32: Lesson = {
     {
       word: '{遅|おそ}く',
       partOfSpeech: 'adverb',
-      meaning: 'muộn, trễ'
+      meaning: 'muộn (nói kèm hành động: về muộn, ngủ muộn)'
     },
     {
       word: 'こんなに',
       partOfSpeech: 'adverb',
-      meaning: 'như thế này'
+      meaning: 'nhiều như thế này, đến mức này (điều ở ngay trước mắt người nói)'
     },
     {
       word: 'そんなに',
       partOfSpeech: 'adverb',
-      meaning: 'như thế đó'
+      meaning: 'nhiều như thế, đến mức đó (điều liên quan đến người nghe hoặc vừa nói tới)'
     },
     {
       word: 'あんなに',
       partOfSpeech: 'adverb',
-      meaning: 'như thế kia'
+      meaning: 'nhiều như thế kia, đến mức kia (điều xa cả người nói và người nghe)'
+    },
+    {
+      word: 'ヨーロッパ',
+      partOfSpeech: 'noun',
+      meaning: 'Europe - châu Âu'
     },
     {
       word: '{元|げん}{気|き}',
-      partOfSpeech: 'adjective',
-      meaning: 'khỏe'
+      partOfSpeech: 'noun',
+      meaning: 'sức sống, vẻ khỏe khoắn [～がない: trông mệt mỏi]'
     },
     {
       word: '{胃|い}',
@@ -240,7 +245,7 @@ export const n4Lesson32: Lesson = {
       word: '{星|ほし}{占|うらな}い',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
-      meaning: 'bói sao'
+      meaning: 'bói theo cung hoàng đạo'
     },
     {
       word: '{牡|おう}{牛|し}{座|ざ}',
@@ -251,16 +256,16 @@ export const n4Lesson32: Lesson = {
       word: '{働|はたら}きすぎ',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'verb',
-      meaning: 'làm việc quá sức'
+      meaning: 'làm việc quá nhiều'
     },
     {
       word: '{困|こま}ります',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
-      meaning: 'khó khăn, lúng túng'
+      meaning: 'gặp khó khăn, khó xử'
     },
     {
-      word: '{宝|たから}{く|く}{じ|じ}',
+      word: '{宝|たから}くじ',
       partOfSpeech: 'noun',
       meaning: 'vé số, xổ số'
     },
@@ -297,64 +302,74 @@ export const n4Lesson32: Lesson = {
   ],
   phrases: [
     {
-      word: 'それは いけませんね。',
+      word: 'それはいけませんね。',
       partOfSpeech: 'expression',
-      meaning: 'Thế thì thật không tốt.'
+      meaning: 'Vậy thì không ổn rồi. (thông cảm khi nghe người khác bị ốm)'
     }
   ],
   conversation: [
     {
-      id: 'conv-lesson32-overwork',
-      title: 'Anh đừng làm việc quá sức',
+      id: 'conv-lesson32-cough',
+      title: 'Có thể là cúm đấy',
       speakers: [
-        { id: 'ogawa', name: '小川', gender: 'male' },
-        { id: 'schmidt', name: 'シュミット', gender: 'male' }
+        { id: 'takahashi', name: '高橋', gender: 'male' },
+        { id: 'hayashi', name: '林', gender: 'female' }
       ],
       lines: [
         {
-          speakerId: 'ogawa',
-          ja: 'シュミットさん、{元|げん}{気|き}が ないですね。どう しましたか。',
-          meaning: 'Anh Schmidt, anh có vẻ không khỏe. Anh bị sao?'
+          speakerId: 'takahashi',
+          ja: '{林|はやし}さん、{元|げん}{気|き}がないですね。{何|なに}か{心|しん}{配|ぱい}なことがあるんですか？',
+          meaning: 'Chị Hayashi, trông chị có vẻ mệt mỏi nhỉ. Chị có chuyện gì lo lắng à?'
         },
         {
-          speakerId: 'schmidt',
-          ja: 'このごろ {体|たい}{調|ちょう}が よく ありません。{時|とき}{々|どき} {頭|あたま}が {痛|いた}くなったり、{胃|い}が {痛|いた}くなったり します。',
-          meaning: 'Gần đây sức khỏe không tốt. Thỉnh thoảng đau đầu, đau dạ dày.'
+          speakerId: 'hayashi',
+          ja: 'いいえ、ちょっと{気|き}{分|ぶん}が{悪|わる}いんです。{先|せん}{週|しゅう}からせきが{続|つづ}いています。',
+          meaning: 'Không, tôi thấy hơi khó chịu trong người. Tôi bị ho từ tuần trước đến giờ.'
         },
         {
-          speakerId: 'ogawa',
-          ja: 'それは いけませんね。{仕|し}{事|ごと}が {忙|いそが}しいんですか。',
-          meaning: 'Thế thì không tốt. Công việc bận lắm à?'
+          speakerId: 'takahashi',
+          ja: 'それはいけませんね。{熱|ねつ}もあるんですか？',
+          meaning: 'Vậy thì không ổn rồi. Chị bị cả sốt nữa à?'
         },
         {
-          speakerId: 'schmidt',
-          ja: 'はい。{残|ざん}{業|ぎょう}が {多|おお}いんです。',
-          meaning: 'Vâng. Tôi làm thêm giờ nhiều.'
+          speakerId: 'hayashi',
+          ja: 'ええ、{少|すこ}しあります。',
+          meaning: 'Vâng, tôi hơi sốt.'
         },
         {
-          speakerId: 'ogawa',
-          ja: 'ストレスが {原|げん}{因|いん}かも しれませんね。{一|いち}{度|ど} {病|びょう}{院|いん}で {先|せん}{生|せい}に {診|み}て もらった ほうが いいですよ。',
-          meaning: 'Có lẽ do căng thẳng. Anh nên đi đến bệnh viện khám một lần.'
+          speakerId: 'takahashi',
+          ja: 'じゃ、インフルエンザかもしれませんよ。{病|びょう}{院|いん}へ{行|い}ったほうがいいですよ。',
+          meaning: 'Vậy có thể là cúm đấy. Chị nên đi bệnh viện.'
         },
         {
-          speakerId: 'schmidt',
-          ja: 'はい、そう します。',
-          meaning: 'Vâng, chắc phải vậy.'
+          speakerId: 'hayashi',
+          ja: 'でも、あしたの{会|かい}{議|ぎ}の{資|し}{料|りょう}をまだ{作|つく}っていないんです。',
+          meaning: 'Nhưng tôi vẫn chưa làm tài liệu cho cuộc họp ngày mai.'
         },
         {
-          speakerId: 'ogawa',
-          ja: '{無|む}{理|り}を しない ほうが いいですよ。',
-          meaning: 'Anh không nên làm việc quá sức.'
+          speakerId: 'takahashi',
+          ja: '{資|し}{料|りょう}は{私|わたし}が{作|つく}りましょう。{1|いち}{時|じ}{間|かん}でできますから。{無|む}{理|り}をしないほうがいいですよ。',
+          meaning: 'Tài liệu để tôi làm cho. Một tiếng là xong thôi. Chị đừng gắng sức quá.'
         },
         {
-          speakerId: 'schmidt',
-          ja: '{今|いま} {担|たん}{当|とう}している {仕|し}{事|ごと}が {終|お}わったら、{休|やす}みを {取|と}る つもりです。',
-          meaning: 'Sau khi xong việc đang phụ trách, tôi định xin nghỉ phép.'
+          speakerId: 'hayashi',
+          ja: 'ありがとうございます。じゃ、お{願|ねが}いします。',
+          meaning: 'Cảm ơn anh. Vậy nhờ anh nhé.'
         },
         {
-          speakerId: 'ogawa',
-          ja: 'それが いいですね。',
-          meaning: 'Như thế thì tốt đấy.'
+          speakerId: 'takahashi',
+          ja: '{夕|ゆう}{方|がた}は{道|みち}が{込|こ}むでしょう。{早|はや}く{帰|かえ}ったほうがいいですよ。',
+          meaning: 'Chiều tối chắc đường sẽ đông. Chị nên về sớm đi.'
+        },
+        {
+          speakerId: 'hayashi',
+          ja: 'そうですね。{帰|かえ}りに{病|びょう}{院|いん}へ{行|い}きます。',
+          meaning: 'Vâng. Trên đường về tôi sẽ ghé bệnh viện.'
+        },
+        {
+          speakerId: 'takahashi',
+          ja: 'お{大|だい}{事|じ}に。',
+          meaning: 'Chị giữ gìn sức khỏe nhé.'
         }
       ]
     }
@@ -363,54 +378,49 @@ export const n4Lesson32: Lesson = {
     {
       pattern: 'V-た / V-ない + ほうが いいです',
       flashcardSentences: [
-        { ja: '{早|はや}く {寝|ね}た ほうが いいですよ。', meaning: 'Bạn nên đi ngủ sớm.' },
-        {
-          ja: 'たばこを {吸|す}わない ほうが いいですよ。',
-          meaning: 'Bạn không nên hút thuốc.'
-        }
+        { ja: '{早|はや}く{寝|ね}たほうがいいですよ。', meaning: 'Bạn nên đi ngủ sớm.' },
+        { ja: 'たばこを{吸|す}わないほうがいいですよ。', meaning: 'Bạn không nên hút thuốc.' }
       ],
       clozes: [
         {
-          before: '{毎|まい}{日|にち} {運|うん}{動|どう}',
+          before: '{毎|まい}{日|にち}{運|うん}{動|どう}',
           answer: 'した',
-          after: ' ほうが いいです。',
-          distractors: ['する', 'して', 'しない'],
+          after: 'ほうがいいです。',
+          distractors: ['します', 'して', 'しない'],
           meaning: 'Bạn nên vận động mỗi ngày.'
         },
         {
-          before: '{熱|ねつ}が あるなら、お{風|ふ}{呂|ろ}に ',
+          before: '{熱|ねつ}があるときは、お{風|ふ}{呂|ろ}に',
           answer: '{入|はい}らない',
-          after: ' ほうが いいですよ。',
+          after: 'ほうがいいですよ。',
           distractors: ['{入|はい}った', '{入|はい}らなかった', '{入|はい}りない'],
-          meaning: 'Nếu bị sốt thì bạn không nên tắm bồn.'
+          meaning: 'Khi bị sốt thì bạn không nên tắm bồn.'
         },
         {
-          before: '{風|か}{邪|ぜ}を ひいたんです。……じゃ、{無|む}{理|り}を ',
-          answer: 'しない',
-          after: ' ほうが いいですよ。',
-          distractors: ['した', 'しなかった', 'さない'],
-          meaning: 'Tôi bị cảm rồi. - Vậy bạn đừng gắng sức thì hơn.'
+          before: '「{風|か}{邪|ぜ}をひいたんです。」「じゃ、{早|はや}く{帰|かえ}った',
+          answer: 'ほうがいいです',
+          after: 'よ。」',
+          distractors: ['ほうです', 'ことがいいです', 'ほうがほしいです'],
+          meaning: 'Tôi bị cảm rồi. - Vậy anh nên về sớm đi.'
         }
       ],
       title: 'Lời khuyên (〜ほうがいいです)',
       explanation:
-        'Thể た hoặc ない + ほうが いいです khuyên hoặc cảnh báo. Muốn gợi ý nhẹ hơn thì dùng 〜たら いいです (Bài 26).',
+        'Dùng để khuyên hoặc nhắc người nghe:\n- Nên làm: thể た + ほうが いいです. Động từ ở thể た nhưng không nói chuyện quá khứ.\n- Không nên làm: thể ない + ほうが いいです.\nMẫu này nghe khá mạnh, có ý "không làm vậy thì sẽ không tốt". Muốn gợi ý nhẹ nhàng hơn thì dùng 〜たら いいです (bài 26).',
       examples: [
         {
-          ja: '{毎|まい}{日|にち} {運|うん}{動|どう}した ほうが いいです。',
-          meaning: 'Hàng ngày nên vận động.'
+          ja: '{毎|まい}{日|にち}{運|うん}{動|どう}したほうがいいです。',
+          meaning: 'Bạn nên vận động mỗi ngày.'
         },
         {
-          ja: '{熱|ねつ}が あるんです。',
+          ja: '{熱|ねつ}があるんです。',
           meaning: 'Tôi bị sốt.',
-
           dialogueGroup: 'qa-9-32',
           speaker: { name: 'トム', gender: 'male' }
         },
         {
-          ja: 'じゃ、お{風|ふ}{呂|ろ}に {入|はい}らない ほうが いいですよ。',
-          meaning: 'Thế thì không nên tắm.',
-
+          ja: 'じゃ、お{風|ふ}{呂|ろ}に{入|はい}らないほうがいいですよ。',
+          meaning: 'Vậy thì anh không nên tắm bồn.',
           dialogueGroup: 'qa-9-32',
           speaker: { name: '看護師', gender: 'female' }
         }
@@ -420,55 +430,55 @@ export const n4Lesson32: Lesson = {
       pattern: 'Plain form + でしょう',
       flashcardSentences: [
         {
-          ja: 'あしたは {晴|は}れるでしょう。',
-          meaning: 'Ngày mai có lẽ trời sẽ nắng. (khá chắc chắn, như dự báo thời tiết)'
+          ja: 'あしたは{晴|は}れるでしょう。',
+          meaning: 'Ngày mai chắc trời sẽ nắng. (khá chắc chắn, như dự báo thời tiết)'
         }
       ],
       clozes: [
         {
-          before: 'あしたは {雪|ゆき}が ',
+          before: 'あしたは{雪|ゆき}が',
           answer: '{降|ふ}る',
           after: 'でしょう。',
           distractors: ['{降|ふ}ります', '{降|ふ}って', '{降|ふ}り'],
-          meaning: 'Có lẽ ngày mai trời sẽ có tuyết.'
+          meaning: 'Ngày mai chắc trời sẽ có tuyết.'
         },
         {
-          before: 'タワポンさんは {合|ごう}{格|かく}する',
+          before: 'タワポンさんは{合|ごう}{格|かく}する',
           answer: 'でしょうか',
-          after: '。',
-          distractors: ['ましょうか', 'ですか', 'かもしれませんか'],
+          after: '？',
+          distractors: ['ましょうか', 'ですか', 'でしょうですか'],
           meaning: 'Liệu anh Thawaphon có đỗ không nhỉ?'
         },
         {
-          before: 'あしたは いい {天|てん}{気|き}',
+          before: 'あしたはいい{天|てん}{気|き}',
           answer: 'でしょう',
           after: '。',
           distractors: ['だでしょう', 'なでしょう', 'ましょう'],
-          meaning: 'Có lẽ ngày mai trời sẽ đẹp.'
+          meaning: 'Ngày mai chắc trời sẽ đẹp.'
         }
       ],
-      title: 'Suy đoán có lẽ (〜でしょう)',
+      title: 'Phỏng đoán (〜でしょう)',
       explanation:
-        'Thể thường + でしょう nói điều mình nghĩ có lẽ sẽ xảy ra, kém chắc chắn hơn câu khẳng định. Dự báo thời tiết hay dùng mẫu này. Với danh từ và tính từ な thì bỏ だ. Khác với でしょう đọc lên giọng ở bài 21, ở đây đọc xuống giọng.',
+        'Ở bài 21, でしょう lên giọng để hỏi xác nhận, xuống giọng để đoán. Bài này nói kỹ hơn cách thứ hai: người nói đoán rằng việc gì đó chắc là đúng hoặc chắc sẽ xảy ra, nhưng không khẳng định hẳn. Dự báo thời tiết hay dùng mẫu này.\n- Động từ, tính từ い: thể thường ({降|ふ}るでしょう, {寒|さむ}いでしょう).\n- Tính từ な, danh từ: thể thường, bỏ だ ({暇|ひま}でしょう, {雨|あめ}でしょう).\nThường đi với たぶん (có lẽ) hoặc きっと (chắc chắn là).',
       examples: [
         {
-          ja: 'あしたは {雪|ゆき}が {降|ふ}るでしょう。',
-          meaning: 'Ngày mai chắc có tuyết.'
+          ja: 'あしたは{雪|ゆき}が{降|ふ}るでしょう。',
+          meaning: 'Ngày mai chắc trời sẽ có tuyết.'
         }
       ],
       answers: {
+        explanation:
+          'でしょうか hỏi ý người nghe về điều mà có thể họ cũng không biết chắc, nên nghe nhẹ hơn ですか. Trả lời: ええ、～でしょう hoặc いいえ、～ないでしょう.',
         examples: [
           {
-            ja: 'タワポンさんは {合|ごう}{格|かく}するでしょうか。',
-            meaning: 'Anh Thawaphon có đỗ không?',
-
+            ja: 'タワポンさんは{合|ごう}{格|かく}するでしょうか？',
+            meaning: 'Liệu anh Thawaphon có đỗ không nhỉ?',
             dialogueGroup: 'qa-32-2-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
-            ja: 'ええ、きっと {合|ごう}{格|かく}するでしょう。',
-            meaning: 'Vâng, chắc chắn sẽ đỗ.',
-
+            ja: 'ええ、きっと{合|ごう}{格|かく}するでしょう。',
+            meaning: 'Có chứ, chắc chắn anh ấy sẽ đỗ.',
             dialogueGroup: 'qa-32-2-1',
             speaker: { name: '小川', gender: 'male' }
           }
@@ -479,15 +489,15 @@ export const n4Lesson32: Lesson = {
       pattern: 'Plain form + かもしれません',
       flashcardSentences: [
         {
-          ja: '{午|ご}{後|ご}は {雨|あめ}が {降|ふ}るかも しれません。',
+          ja: '{午|ご}{後|ご}は{雨|あめ}が{降|ふ}るかもしれません。',
           meaning: 'Buổi chiều có thể trời sẽ mưa. (chỉ là có khả năng, không chắc)'
         }
       ],
       clozes: [
         {
-          before: '{約|やく}{束|そく}の {時|じ}{間|かん}に ',
+          before: '{約|やく}{束|そく}の{時|じ}{間|かん}に',
           answer: '{間|ま}に{合|あ}わない',
-          after: 'かも しれません。',
+          after: 'かもしれません。',
           distractors: [
             '{間|ま}に{合|あ}いません',
             '{間|ま}に{合|あ}わなくて',
@@ -496,42 +506,39 @@ export const n4Lesson32: Lesson = {
           meaning: 'Có thể tôi sẽ không kịp giờ hẹn.'
         },
         {
-          before: 'エンジンの {音|おと}が おかしいですね。{故|こ}{障|しょう}',
-          answer: 'かも',
-          after: ' しれません。',
-          distractors: ['だかも', 'なかも', 'のかも'],
+          before: 'エンジンの{音|おと}がおかしいですね。{故|こ}{障|しょう}',
+          answer: 'かもしれません',
+          after: '。',
+          distractors: ['だかもしれません', 'なかもしれません', 'のかもしれません'],
           meaning: 'Tiếng động cơ lạ nhỉ. Có thể bị hỏng rồi.'
         },
         {
-          before: '{夕|ゆう}{方|がた}から {雨|あめ}が {降|ふ}る',
-          answer: 'かも しれません',
+          before: '{夕|ゆう}{方|がた}から{雨|あめ}が{降|ふ}る',
+          answer: 'かもしれません',
           after: '。',
-          distractors: ['でしょうか', 'ほうが いいです', 'つもりです'],
+          distractors: ['でしょうか', 'ほうがいいです', 'つもりです'],
           meaning: 'Có thể từ chiều tối trời sẽ mưa. (không chắc lắm)'
         }
       ],
       title: 'Khả năng (〜かもしれません)',
       explanation:
-        'Thể thường + かもしれません nghĩa là "có thể", "biết đâu": người nói thấy có khả năng nhưng kém chắc chắn hơn でしょう. Với danh từ và tính từ な thì bỏ だ. Ví dụ: {雨|あめ}かもしれません.',
-
+        'Nghĩa là "có thể", "biết đâu": người nói thấy có khả năng, dù chỉ một chút, nên kém chắc chắn hơn でしょう. Cách ghép giống でしょう:\n- Động từ, tính từ い: thể thường ({降|ふ}るかもしれません, {寒|さむ}いかもしれません).\n- Tính từ な, danh từ: thể thường, bỏ だ ({暇|ひま}かもしれません, {雨|あめ}かもしれません).',
       examples: [
         {
-          ja: '{約|やく}{束|そく}の {時|じ}{間|かん}に {間|ま}に {合|あ}わないかも しれません。',
-          meaning: 'Có thể tôi không kịp giờ hẹn.'
+          ja: '{約|やく}{束|そく}の{時|じ}{間|かん}に{間|ま}に{合|あ}わないかもしれません。',
+          meaning: 'Có thể tôi sẽ không kịp giờ hẹn.'
         },
         {
-          ja: 'エンジンの {音|おと}が おかしいんですが。',
-          meaning: 'Tiếng động cơ lạ quá.',
-
+          ja: 'エンジンの{音|おと}がおかしいんですが……。',
+          meaning: 'Tiếng động cơ cứ lạ lạ thế nào ấy...',
           dialogueGroup: 'qa-7-32',
-          speaker: { name: 'リン', gender: 'female' }
+          speaker: { name: '客', gender: 'female' }
         },
         {
-          ja: '{故|こ}{障|しょう}かも しれません。ちょっと {調|しら}べましょう。',
-          meaning: 'Có thể hỏng rồi. Để tôi xem thử.',
-
+          ja: 'そうですね。{故|こ}{障|しょう}かもしれません。',
+          meaning: 'Vâng, lạ thật. Có thể bị hỏng rồi.',
           dialogueGroup: 'qa-7-32',
-          speaker: { name: '山田', gender: 'male' }
+          speaker: { name: '店員', gender: 'male' }
         }
       ]
     },
@@ -539,120 +546,173 @@ export const n4Lesson32: Lesson = {
       pattern: 'V-ます + ましょう',
       flashcardSentences: [
         {
-          ja: 'じゃ、{私|わたし}が {調|しら}べましょう。',
-          meaning: 'Vậy để tôi tra cho. (quyết định sẽ làm, không hỏi ý)'
+          ja: 'じゃ、{私|わたし}が{調|しら}べましょう。',
+          meaning: 'Vậy để tôi tra cho. (nhận làm giúp, không hỏi ý)'
         }
       ],
       clozes: [
         {
-          before: '{故|こ}{障|しょう}かも しれません。ちょっと {調|しら}べ',
+          before: '「エンジンの{音|おと}がおかしいんですが……。」「ちょっと{調|しら}べ',
           answer: 'ましょう',
-          after: '。',
+          after: '。」',
           distractors: ['ませんか', 'ますか', 'ました'],
-          meaning: 'Có thể bị hỏng rồi. Để tôi kiểm tra một chút. (quyết định sẽ làm)'
+          meaning:
+            'Tiếng động cơ cứ lạ lạ thế nào ấy... - Để tôi kiểm tra một chút. (nhận làm giúp)'
         },
         {
-          before: '{重|おも}いですね。{私|わたし}が {持|も}ち',
-          answer: 'ましょう',
+          before: '{重|おも}いですね。{私|わたし}が',
+          answer: '{持|も}ちましょう',
           after: '。',
-          distractors: ['ませんか', 'ますか', 'ました'],
-          meaning: 'Nặng nhỉ. Để tôi xách cho. (quyết định sẽ làm, không hỏi ý)'
+          distractors: ['{持|も}つましょう', '{持|も}ってましょう', '{持|も}ちませんか'],
+          meaning: 'Nặng nhỉ. Để tôi xách cho. (nhận làm giúp)'
         },
         {
-          before: 'じゃ、{私|わたし}が {先|せん}{生|せい}に {連|れん}{絡|らく}し',
-          answer: 'ましょう',
-          after: '。',
-          distractors: ['ませんか', 'ますか', 'ました'],
-          meaning: 'Vậy để tôi liên lạc với thầy giáo. (quyết định sẽ làm, không hỏi ý)'
+          before: 'じゃ、{私|わたし}',
+          answer: 'が',
+          after: '{先|せん}{生|せい}に{連|れん}{絡|らく}しましょう。',
+          distractors: ['を', 'に', 'で'],
+          meaning: 'Vậy để tôi liên lạc với thầy giáo. (nhận làm giúp)'
         }
       ],
-      title: 'Hãy làm (〜ましょう)',
+      title: 'Để tôi làm cho (〜ましょう)',
       explanation:
-        'Gốc ます + ましょう còn dùng khi người nói tự nhận sẽ làm việc gì đó, dứt khoát hơn 〜ましょうか. Ví dụ: ちょっと {調|しら}べましょう.',
-
-      examples: []
+        'Ở bài 6, V-ましょう dùng để rủ hoặc nhận lời cùng làm. Ở đây người nói tự nhận làm việc gì đó giúp người nghe: "để tôi ... cho". Khác với V-ましょうか (bài 14), mẫu này không hỏi ý người nghe nên nghe dứt khoát hơn. Muốn nói rõ người làm là mình thì thêm {私|わたし}が.',
+      examples: [
+        {
+          ja: '{切|きっ}{符|ぷ}の{予|よ}{約|やく}がまだなんです。',
+          meaning: 'Tôi vẫn chưa đặt vé.',
+          dialogueGroup: 'qa-32-4-1',
+          speaker: { name: '佐藤', gender: 'female' }
+        },
+        {
+          ja: 'じゃ、{私|わたし}が{予|よ}{約|やく}しましょう。',
+          meaning: 'Vậy để tôi đặt cho.',
+          dialogueGroup: 'qa-32-4-1',
+          speaker: { name: '鈴木', gender: 'male' }
+        }
+      ]
     },
     {
       pattern: 'Quantifier + で',
       flashcardSentences: [
         {
-          ja: 'この {仕|し}{事|ごと}は {1|いち}{時|じ}{間|かん}で {終|お}わります。',
+          ja: 'この{仕|し}{事|ごと}は{1|いち}{時|じ}{間|かん}で{終|お}わります。',
           meaning: 'Công việc này một tiếng là xong.'
         }
       ],
       clozes: [
         {
-          before: '{駅|えき}まで 30{分|ぷん}',
+          before: '{駅|えき}まで{30分|さんじゅっぷん}',
           answer: 'で',
-          after: ' {行|い}けますか。',
+          after: '{行|い}けますか？',
           distractors: ['に', 'を', 'が'],
-          meaning: 'Đi đến ga trong 30 phút có kịp không?'
+          meaning: '30 phút có đến được ga không?'
         },
         {
-          before: 'この {仕|し}{事|ごと}は 1{時|じ}{間|かん}',
-          answer: 'で',
-          after: ' {終|お}わります。',
-          distractors: ['に', 'から', 'まで'],
-          meaning: 'Công việc này sẽ xong trong 1 tiếng.'
+          before: 'この{仕|し}{事|ごと}は',
+          answer: '{1|いち}{時|じ}{間|かん}で',
+          after: '{終|お}わります。',
+          distractors: [
+            '{1|いち}{時|じ}{間|かん}に',
+            '{1|いち}{時|じ}で',
+            '{1|いち}{時|じ}{間|かん}を'
+          ],
+          meaning: 'Công việc này một tiếng là xong.'
         },
         {
-          before: '{全|ぜん}{部|ぶ}',
+          before: 'この{店|みせ}では{500|ごひゃく}{円|えん}',
           answer: 'で',
-          after: ' いくらですか。',
-          distractors: ['に', 'を', 'が'],
-          meaning: 'Tất cả là bao nhiêu tiền?'
+          after: '{昼|ひる}ごはんが{食|た}べられます。',
+          distractors: ['に', 'を', 'と'],
+          meaning: 'Ở quán này, 500 yên là ăn được bữa trưa.'
         }
       ],
-      title: 'Trong giới hạn (lượng từ + で)',
-      explanation: 'Lượng từ + で đánh dấu giới hạn thời gian hoặc số lượng.',
+      title: 'Giới hạn (lượng từ + で)',
+      explanation:
+        'Lượng từ + で cho biết chỉ cần bấy nhiêu thời gian, tiền hay người là đủ để làm việc phía sau: "một tiếng là xong", "500 yên là mua được". Khác với giờ + に: {1|いち}{時|じ}{間|かん}で là trong vòng một tiếng, còn {1|いち}{時|じ}に là lúc 1 giờ.',
       examples: [
         {
-          ja: '{駅|えき}まで 30{分|ぷん}で {行|い}けますか。',
-          meaning: '30 phút có tới ga được không?'
+          ja: 'この{仕|し}{事|ごと}は{1|いち}{時|じ}{間|かん}で{終|お}わります。',
+          meaning: 'Công việc này một tiếng là xong.'
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            ja: '{駅|えき}まで{30分|さんじゅっぷん}で{行|い}けますか？',
+            meaning: '30 phút có đến được ga không?',
+            dialogueGroup: 'qa-32-5-1',
+            speaker: { name: 'ミラー', gender: 'male' }
+          },
+          {
+            ja: 'ええ、{20分|にじゅっぷん}で{行|い}けますよ。',
+            meaning: 'Được chứ, 20 phút là đến được.',
+            dialogueGroup: 'qa-32-5-1',
+            speaker: { name: '店員', gender: 'female' }
+          }
+        ]
+      }
     },
     {
       pattern: 'なにか + Adj + こと',
       flashcardSentences: [
         {
-          ja: '{何|なに}か {楽|たの}しい ことが ありましたか。',
-          meaning: 'Có chuyện gì vui à?'
+          ja: '{何|なに}か{楽|たの}しいことがありましたか？',
+          meaning: 'Có chuyện gì vui không?'
         }
       ],
       clozes: [
         {
-          before: '{何|なに}か {心|しん}{配|ぱい}',
+          before: '{何|なに}か{心|しん}{配|ぱい}',
           answer: 'な',
-          after: ' ことが あるんですか。',
+          after: 'ことがあるんですか？',
           distractors: ['の', 'だ', 'に'],
           meaning: 'Bạn có chuyện gì lo lắng à?'
         },
         {
-          before: '{何|なに}か ',
+          before: '{何|なに}か',
           answer: 'おもしろい',
-          after: ' ことが ありましたか。',
-          distractors: ['おもしろいな', 'おもしろくて', 'おもしろの'],
-          meaning: 'Có chuyện gì vui không?'
+          after: 'ことがありましたか？',
+          distractors: ['おもしろいな', 'おもしろくて', 'おもしろいの'],
+          meaning: 'Có chuyện gì thú vị không?'
         },
         {
           before: '',
           answer: '{何|なに}か',
-          after: ' {冷|つめ}たい ものが {飲|の}みたいです。',
+          after: '{冷|つめ}たいものが{飲|の}みたいです。',
           distractors: ['{何|なに}が', '{何|なに}も', '{何|なん}で'],
           meaning: 'Tôi muốn uống thứ gì đó lạnh.'
         }
       ],
-      title: 'なにか + tính từ + こと',
+      title: 'Chuyện gì đó ... (何か + tính từ + こと)',
       explanation:
-        'Dùng {何|なに}か + tính từ + こと (không nói {心|しん}{配|ぱい}な {何|なに}か). Tương tự: {何|なに}か ～もの, どこか ～ところ.',
-
+        'Khi thêm tính từ cho {何|なに}か (bài 13), tính từ đứng sau {何|なに}か và phải có danh từ đi kèm:\n- {何|なに}か ～こと: chuyện gì đó ...\n- {何|なに}か ～もの: thứ gì đó ...\n- どこか ～ところ: chỗ nào đó ...\n- だれか ～{人|ひと}: ai đó ...\n- いつか ～とき: lúc nào đó ...\nTính từ な giữ な ({何|なに}か {心|しん}{配|ぱい}な こと). Không nói {心|しん}{配|ぱい}な {何|なに}か.',
       examples: [
         {
-          ja: '{何|なに}か {心|しん}{配|ぱい}な ことが あるんですか。',
-          meaning: 'Anh/chị có gì lo lắng à?'
+          ja: '{何|なに}か{冷|つめ}たいものが{飲|の}みたいです。',
+          meaning: 'Tôi muốn uống thứ gì đó lạnh.'
+        },
+        {
+          ja: '{週|しゅう}{末|まつ}、どこか{静|しず}かなところへ{行|い}きたいです。',
+          meaning: 'Cuối tuần tôi muốn đi chỗ nào đó yên tĩnh.'
         }
-      ]
+      ],
+      answers: {
+        examples: [
+          {
+            ja: '{何|なに}か{心|しん}{配|ぱい}なことがあるんですか？',
+            meaning: 'Chị có chuyện gì lo lắng à?',
+            dialogueGroup: 'qa-32-6-1',
+            speaker: { name: 'ミラー', gender: 'male' }
+          },
+          {
+            ja: 'ええ、{母|はは}が{病|びょう}{気|き}なんです。',
+            meaning: 'Vâng, mẹ tôi đang bị ốm.',
+            dialogueGroup: 'qa-32-6-1',
+            speaker: { name: 'マリア', gender: 'female' }
+          }
+        ]
+      }
     }
   ]
 };
