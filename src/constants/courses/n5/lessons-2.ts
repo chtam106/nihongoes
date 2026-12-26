@@ -251,7 +251,7 @@ export const n5Lesson2: Lesson = {
     {
       word: 'あのう、すみません。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'À, xin lỗi.' }
+      meaning: { vi: 'À, xin lỗi... (mở lời để hỏi hoặc nhờ)' }
     },
     {
       word: 'これは{何|なん}ですか？',
@@ -277,7 +277,7 @@ export const n5Lesson2: Lesson = {
     {
       word: 'えっ。',
       partOfSpeech: 'interjection',
-      meaning: { vi: 'Hả? (nghe điều không ngờ)' }
+      meaning: { vi: 'Hả? (khi nghe điều bất ngờ)' }
     },
     {
       word: 'あ。',
@@ -302,7 +302,7 @@ export const n5Lesson2: Lesson = {
   conversation: [
     {
       id: 'conv-lesson2-1',
-      title: { vi: 'Đây là cái gì?' },
+      title: { vi: 'Cái này là gì?' },
       speakers: [
         { id: 'alex', name: 'アレックス', gender: 'male' },
         { id: 'maria', name: 'マリア', gender: 'female' }
@@ -311,7 +311,7 @@ export const n5Lesson2: Lesson = {
         {
           speakerId: 'alex',
           ja: 'すみません。これは{何|なん}ですか？',
-          meaning: { vi: 'Xin lỗi. Đây là cái gì?' }
+          meaning: { vi: 'Xin lỗi. Cái này là gì?' }
         },
         {
           speakerId: 'maria',
@@ -481,7 +481,7 @@ export const n5Lesson2: Lesson = {
           ja: 'その{時|と}{計|けい}は{日|に}{本|ほん}のです。',
           meaning: { vi: 'Cái đồng hồ đó là hàng Nhật.' }
         },
-        { ja: 'あの{人|ひと}はだれですか？', meaning: { vi: 'Người kia là ai vậy?' } }
+        { ja: 'あの{人|ひと}はだれですか？', meaning: { vi: 'Người kia là ai?' } }
       ]
     },
     {
@@ -517,7 +517,7 @@ export const n5Lesson2: Lesson = {
       ],
       title: { vi: 'の (sở hữu / nội dung / xuất xứ)' },
       explanation: {
-        vi: 'の nối hai danh từ. Thứ tự ngược với tiếng Việt: từ bổ nghĩa đứng trước, danh từ chính đứng sau.\n- Sở hữu: {私|わたし}の {本|ほん} (sách của tôi).\n- Nội dung, loại: {日|に}{本|ほん}{語|ご}の {本|ほん} (sách tiếng Nhật).\n- Xuất xứ: {日|に}{本|ほん}の {時|と}{計|けい} (đồng hồ Nhật).\nKhi vật đã rõ, の có thể thay cho danh từ đó: {山|やま}{田|だ}さんのです = "của anh Yamada". Chỉ nói vậy khi thứ được sở hữu là đồ vật, không phải người: không nói ミラーさんは IMCのです để chỉ nhân viên của IMC. Lúc đó phải nói đủ: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nPhủ định: {私|わたし}のじゃありません (không phải của tôi).'
+        vi: 'の nối hai danh từ. Thứ tự ngược với tiếng Việt: từ bổ nghĩa đứng trước, danh từ chính đứng sau.\n- Sở hữu: {私|わたし}の {本|ほん} (sách của tôi).\n- Nội dung, loại: {日|に}{本|ほん}{語|ご}の {本|ほん} (sách tiếng Nhật).\n- Xuất xứ: {日|に}{本|ほん}の {時|と}{計|けい} (đồng hồ Nhật).\nKhi đã rõ đang nói về vật gì, の có thể thay cho danh từ chỉ vật đó: {山|やま}{田|だ}さんのです = "của anh Yamada". Chỉ nói vậy khi thứ được sở hữu là đồ vật, không phải người: không nói ミラーさんは IMCのです để chỉ nhân viên của IMC. Lúc đó phải nói đủ: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nPhủ định: {私|わたし}のじゃありません (không phải của tôi).'
       },
 
       examples: [
@@ -583,21 +583,21 @@ export const n5Lesson2: Lesson = {
           answer: '{何|なん}',
           after: 'ですか？',
           distractors: ['だれ', 'どなた', '{何|なん}{歳|さい}'],
-          meaning: { vi: 'Đây là cái gì?' }
+          meaning: { vi: 'Cái này là gì?' }
         },
         {
           before: 'あれは',
           answer: '{何|なん}',
           after: 'の{雑|ざっ}{誌|し}ですか？',
           distractors: ['だれ', 'どなた', 'おいくつ'],
-          meaning: { vi: 'Cái kia là tạp chí về gì?' }
+          meaning: { vi: 'Cái kia là tạp chí gì?' }
         },
         {
           before: 'お{名|な}{前|まえ}は',
           answer: '{何|なん}',
           after: 'ですか？',
           distractors: ['だれ', 'どなた', 'おいくつ'],
-          meaning: { vi: 'Tên của bạn là gì?' }
+          meaning: { vi: 'Bạn tên là gì?' }
         }
       ],
       title: { vi: 'Hỏi "là cái gì?" với {何|なん}' },
@@ -614,7 +614,7 @@ export const n5Lesson2: Lesson = {
         examples: [
           {
             ja: 'これは{何|なん}ですか？',
-            meaning: { vi: 'Đây là cái gì?' },
+            meaning: { vi: 'Cái này là gì?' },
 
             dialogueGroup: 'qa-2-4-1',
             speaker: { name: 'ミラー', gender: 'male' }
@@ -687,7 +687,7 @@ export const n5Lesson2: Lesson = {
           meaning: { vi: 'Đây là chìa khóa của chị Lin phải không? - Vâng, đúng vậy.' }
         }
       ],
-      title: { vi: 'Trả lời có/không cho câu danh từ' },
+      title: { vi: 'Trả lời câu hỏi có/không về danh từ' },
       explanation: {
         vi: 'Với câu hỏi có/không về danh từ, nếu đúng thì trả lời はい、そうです. Nếu sai thì nói {違|ちが}います hoặc nói luôn câu trả lời đúng. そうではありません cùng nghĩa nhưng ít dùng, nghe hiểu là đủ.'
       },
@@ -697,14 +697,14 @@ export const n5Lesson2: Lesson = {
         examples: [
           {
             ja: 'それは{辞|じ}{書|しょ}ですか？',
-            meaning: { vi: 'Cái đó là từ điển phải không?' },
+            meaning: { vi: 'Đó là từ điển phải không?' },
 
             dialogueGroup: 'qa-2-5-1',
             speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: 'はい、そうです。',
-            meaning: { vi: 'Vâng, đúng rồi.' },
+            meaning: { vi: 'Vâng, đúng vậy.' },
             dialogueGroup: 'qa-2-5-1',
             speaker: { name: 'ユキ', gender: 'female' }
           },
@@ -749,7 +749,7 @@ export const n5Lesson2: Lesson = {
           answer: 'か',
           after: '、シャープペンシルですか？',
           distractors: ['は', 'も', 'の'],
-          meaning: { vi: 'Cái đó là bút bi hay bút chì bấm?' }
+          meaning: { vi: 'Đó là bút bi hay bút chì bấm?' }
         },
         {
           before: 'あの{人|ひと}は{先|せん}{生|せい}です',
@@ -760,7 +760,7 @@ export const n5Lesson2: Lesson = {
         }
       ],
       title: { vi: 'Chọn một trong các phương án' },
-      explanation: { vi: 'Đặt hai câu hỏi trở lên có か liền nhau để người nghe chọn một.' },
+      explanation: { vi: 'Đặt hai hay nhiều câu hỏi có か liền nhau để người nghe chọn một.' },
       examples: [],
       answers: {
         explanation: { vi: 'Trả lời bằng phương án đã chọn, không dùng はい hay いいえ.' },
@@ -803,7 +803,7 @@ export const n5Lesson2: Lesson = {
           answer: 'お',
           after: '{名|な}{前|まえ}は{何|なん}ですか？',
           distractors: ['ご', 'の', 'も'],
-          meaning: { vi: 'Tên của bạn là gì?' }
+          meaning: { vi: 'Bạn tên là gì?' }
         },
         {
           before: 'これは{山|やま}{田|だ}さんの',
@@ -838,19 +838,19 @@ export const n5Lesson2: Lesson = {
           answer: 'そうですか',
           after: '。」',
           distractors: ['そうです', '{違|ちが}います', 'じゃありません'],
-          meaning: { vi: 'Người kia không phải là giáo viên. Là sinh viên. - Thế à.' }
+          meaning: { vi: 'Người kia không phải là giáo viên. Là sinh viên. - Vậy à.' }
         },
         {
           before: '「これは{日|に}{本|ほん}のチョコレートです。」「あ、',
           answer: 'そうですか',
           after: '。」',
           distractors: ['そうです', '{違|ちが}います', 'じゃありません'],
-          meaning: { vi: 'Đây là sô cô la của Nhật. - À, vậy à.' }
+          meaning: { vi: 'Đây là sô cô la Nhật. - À, vậy à.' }
         }
       ],
-      title: { vi: 'Tiếp nhận thông tin mới' },
+      title: { vi: 'Đáp lại khi nghe thông tin mới' },
       explanation: {
-        vi: 'そうですか bày tỏ vừa nhận được thông tin mới và đã hiểu. Đọc xuống giọng, khác với câu hỏi có か.'
+        vi: 'そうですか cho biết mình vừa nghe được thông tin mới và đã hiểu. Đọc xuống giọng, khác với câu hỏi có か.'
       },
       examples: [],
       answers: {

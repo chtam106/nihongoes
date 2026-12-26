@@ -24,6 +24,7 @@ import {
   type FlashcardCardType
 } from '@/constants/flashcards/collections.ts';
 import {
+  flashcardSpeech,
   type FlashcardItem,
   type FlashcardLesson,
   type GrammarFlashcardData
@@ -827,7 +828,7 @@ export function FlashcardStage({
   const readingOnMeaningFace = readingOnMeaningPage && front !== 'meaning';
   const swipe = useSwipe({ onSwipeLeft, onSwipeRight });
   const item = cardItem(card);
-  const speech = item.speech ?? item.kana;
+  const speech = flashcardSpeech(card);
   const voice = cardVoice(card);
   const showing = `${position}:${card.id}`;
   const [autoSpeak, setAutoSpeak] = usePersistentState(
@@ -875,7 +876,7 @@ export function FlashcardStage({
 
     spokenRef.current = showing;
 
-    if (autoSpeak) {
+    if (autoSpeak && speech !== null) {
       speakJapanese(speech, voice);
     }
   }, [onSpokenFace, showing, speech, voice, autoSpeak]);
@@ -938,7 +939,9 @@ export function FlashcardStage({
         return;
       }
 
-      speakJapanese(speech, voice);
+      if (speech !== null) {
+        speakJapanese(speech, voice);
+      }
     };
 
     window.addEventListener('keydown', onKeyDown);
@@ -1161,7 +1164,10 @@ export function FlashcardStage({
             </IconButton>
           </Tooltip>
         )}
-        <SpeakButton text={speech} voice={voice} />
+        {/* A radical has no sound; a kanji that is no word on its own keeps the button, off. */}
+        {card.type !== 'radical' && (
+          <SpeakButton text={speech ?? ''} voice={voice} disabled={speech === null} />
+        )}
       </Box>
       <FlashcardSettingsDialog
         open={settingsOpen}

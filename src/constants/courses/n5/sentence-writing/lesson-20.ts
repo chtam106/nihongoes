@@ -108,7 +108,7 @@ export const n5Lesson20SentenceWriting: LessonSentenceWriting = {
       ja: 'どうするの？'
     },
     {
-      prompt: { vi: 'Làm sao nhỉ? (tự hỏi khi đang phân vân)' },
+      prompt: { vi: 'Làm sao đây nhỉ? (tự hỏi khi đang phân vân)' },
       ja: 'どうしようかな。'
     },
     {

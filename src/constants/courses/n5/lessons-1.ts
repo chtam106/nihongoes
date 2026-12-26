@@ -313,7 +313,7 @@ export const n5Lesson1: Lesson = {
   number: 1,
   title: { vi: 'Tôi là Tanaka' },
   focus: {
-    vi: 'Giới thiệu bản thân và người khác: nói quốc tịch, nghề nghiệp và nơi trực thuộc với は, です, も và の.'
+    vi: 'Giới thiệu bản thân và người khác: nói quốc tịch, nghề nghiệp, nơi làm việc hoặc nơi học với は, です, も và の.'
   },
   vocab: [
     {
@@ -405,7 +405,7 @@ export const n5Lesson1: Lesson = {
       word: '{社|しゃ}{員|いん}',
       partOfSpeech: 'noun',
 
-      meaning: { vi: 'nhân viên (của một công ty nêu tên)' }
+      meaning: { vi: 'nhân viên (dùng khi có nêu tên công ty)' }
     },
     {
       word: '{銀|ぎん}{行|こう}{員|いん}',
@@ -481,7 +481,7 @@ export const n5Lesson1: Lesson = {
     {
       word: 'はじめまして。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Rất hân hạnh được gặp bạn. (lần đầu gặp)' }
+      meaning: { vi: 'Rất vui được gặp bạn. (lần đầu gặp)' }
     },
     {
       word: 'どうぞよろしくお{願|ねが}いします。',
@@ -659,7 +659,7 @@ export const n5Lesson1: Lesson = {
         {
           speakerId: 'alex',
           ja: 'ゆきちゃんは{何|なん}{歳|さい}ですか？',
-          meaning: { vi: 'Bé Yuki bao nhiêu tuổi?' }
+          meaning: { vi: 'Bé Yuki mấy tuổi?' }
         },
         {
           speakerId: 'maria',
@@ -706,7 +706,7 @@ export const n5Lesson1: Lesson = {
         vi: 'は (đọc là "wa") đánh dấu chủ đề. です kết thúc câu lịch sự, tương đương "là".'
       },
       examples: [
-        { ja: '{私|わたし}は{学|がく}{生|せい}です。', meaning: { vi: 'Tôi là học sinh.' } },
+        { ja: '{私|わたし}は{学|がく}{生|せい}です。', meaning: { vi: 'Tôi là sinh viên.' } },
         {
           ja: 'アレックスさんは{会|かい}{社|しゃ}{員|いん}です。',
           meaning: { vi: 'Anh Alex là nhân viên công ty.' }
@@ -807,14 +807,14 @@ export const n5Lesson1: Lesson = {
         examples: [
           {
             ja: '{学|がく}{生|せい}ですか？',
-            meaning: { vi: 'Bạn là học sinh phải không?' },
+            meaning: { vi: 'Bạn là sinh viên phải không?' },
 
             dialogueGroup: 'qa-1-3-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'はい、{学|がく}{生|せい}です。',
-            meaning: { vi: 'Vâng, tôi là học sinh.' },
+            meaning: { vi: 'Vâng, tôi là sinh viên.' },
 
             dialogueGroup: 'qa-1-3-1',
             speaker: { name: 'トム', gender: 'male' }
@@ -860,11 +860,11 @@ export const n5Lesson1: Lesson = {
           meaning: { vi: 'Anh Alex cũng là nhân viên công ty.' }
         },
         {
-          before: 'ワンさん',
+          before: 'ミラーさん',
           answer: 'も',
           after: '{医|い}{者|しゃ}じゃありません。',
           distractors: ['は', 'の', 'と'],
-          meaning: { vi: 'Anh Wang cũng không phải là bác sĩ.' }
+          meaning: { vi: 'Anh Miller cũng không phải là bác sĩ.' }
         }
       ],
       title: { vi: 'も (cũng)' },
@@ -876,7 +876,7 @@ export const n5Lesson1: Lesson = {
           ja: 'アレックスさんも{会|かい}{社|しゃ}{員|いん}です。',
           meaning: { vi: 'Anh Alex cũng là nhân viên công ty.' }
         },
-        { ja: '{私|わたし}も{学|がく}{生|せい}です。', meaning: { vi: 'Tôi cũng là học sinh.' } }
+        { ja: '{私|わたし}も{学|がく}{生|せい}です。', meaning: { vi: 'Tôi cũng là sinh viên.' } }
       ]
     },
     {
@@ -910,9 +910,9 @@ export const n5Lesson1: Lesson = {
           meaning: { vi: 'Anh Miller là nhân viên của công ty IMC.' }
         }
       ],
-      title: { vi: 'の (nơi trực thuộc / thuộc về)' },
+      title: { vi: 'の (nói người thuộc công ty, trường học nào)' },
       explanation: {
-        vi: 'の nối hai danh từ, danh từ chính đứng sau. Ở đây danh từ đầu (công ty, trường, quốc gia) cho biết danh từ sau thuộc nhóm nào. Danh từ đầu cũng có thể là môn dạy: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (giáo viên tiếng Nhật). Nhân viên của một công ty nêu tên thì dùng {社|しゃ}{員|いん} (IMCの {社|しゃ}{員|いん}). {会|かい}{社|しゃ}{員|いん} chỉ nói về nghề, không nêu công ty.'
+        vi: 'の nối hai danh từ, danh từ chính đứng sau. Ở đây danh từ đầu (công ty, trường, quốc gia) cho biết người ở danh từ sau thuộc nơi nào. Danh từ đầu cũng có thể là môn dạy: {日|に}{本|ほん}{語|ご}の {先|せん}{生|せい} (giáo viên tiếng Nhật). Khi có nêu tên công ty thì dùng {社|しゃ}{員|いん} (IMCの {社|しゃ}{員|いん}). {会|かい}{社|しゃ}{員|いん} chỉ nói về nghề, không nêu công ty.'
       },
       examples: [
         {
@@ -958,7 +958,7 @@ export const n5Lesson1: Lesson = {
           answer: 'だれ',
           after: 'ですか？',
           distractors: ['{何|なん}', '{何|なん}{歳|さい}', 'おいくつ'],
-          meaning: { vi: 'Nhân viên của công ty IMC là ai?' }
+          meaning: { vi: 'Ai là nhân viên của công ty IMC?' }
         }
       ],
       title: { vi: 'Hỏi "ai" (だれ / どなた)' },
@@ -986,7 +986,7 @@ export const n5Lesson1: Lesson = {
           },
           {
             ja: 'あの{方|かた}はどなたですか？',
-            meaning: { vi: 'Vị kia là ai? (lịch sự)' },
+            meaning: { vi: 'Vị kia là ai ạ? (lịch sự)' },
 
             dialogueGroup: 'qa-1-6-2',
             speaker: { name: 'トム', gender: 'male' }
@@ -1007,7 +1007,7 @@ export const n5Lesson1: Lesson = {
         {
           ja: '{田|た}{中|なか}さんは{何|なん}{歳|さい}ですか？',
           meaning: {
-            vi: 'Anh Tanaka bao nhiêu tuổi? (hỏi thẳng tuổi, không phải cách hỏi kính trọng)'
+            vi: 'Anh Tanaka bao nhiêu tuổi? (hỏi bình thường, không phải cách hỏi kính trọng)'
           }
         },
         {
@@ -1048,7 +1048,7 @@ export const n5Lesson1: Lesson = {
       examples: [],
       answers: {
         explanation: {
-          vi: 'Trả lời bằng số + {歳|さい}. 20 tuổi đọc đặc biệt là はたち. Cách đọc số xem ở phần Tham khảo cuối bài.'
+          vi: 'Trả lời bằng số + {歳|さい}. Riêng 20 tuổi có cách đọc đặc biệt là はたち. Cách đọc số xem ở phần Tham khảo cuối bài.'
         },
 
         examples: [
@@ -1068,7 +1068,7 @@ export const n5Lesson1: Lesson = {
           },
           {
             ja: 'おいくつですか？',
-            meaning: { vi: 'Anh/chị bao nhiêu tuổi? (lịch sự)' },
+            meaning: { vi: 'Anh/chị bao nhiêu tuổi ạ? (lịch sự)' },
             dialogueGroup: 'qa-1-7-2',
             speaker: { name: '佐藤', gender: 'female' }
           },
@@ -1111,7 +1111,7 @@ export const n5Lesson1: Lesson = {
       ],
       title: { vi: 'Hậu tố lịch sự さん' },
       explanation: {
-        vi: 'Thêm さん sau tên người khác. Không thêm vào tên của chính mình. Với trẻ nhỏ thì dùng ちゃん. Khi đã biết tên, gọi bằng tên + さん, không dùng あなた. あなた chủ yếu dùng giữa vợ chồng, người yêu, nói với người khác dễ gây ấn tượng không tốt. Chưa biết tên thì thường bỏ luôn từ chỉ người nghe. Ví dụ: {学|がく}{生|せい}ですか (bạn là học sinh à?).'
+        vi: 'Thêm さん sau tên người khác. Không thêm vào tên của chính mình. Với trẻ nhỏ thì dùng ちゃん. Khi đã biết tên, gọi bằng tên + さん, không dùng あなた. あなた chủ yếu dùng giữa vợ chồng, người yêu, nói với người khác dễ gây ấn tượng không tốt. Chưa biết tên thì thường bỏ luôn từ chỉ người nghe. Ví dụ: {学|がく}{生|せい}ですか (bạn là sinh viên à?).'
       },
       examples: [
         { ja: 'あの{人|ひと}はアレックスさんです。', meaning: { vi: 'Người kia là anh Alex.' } },

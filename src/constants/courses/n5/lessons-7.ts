@@ -172,8 +172,10 @@ const FAMILY_ROWS: ReferenceCompareRow[] = [
 export const n5Lesson7: Lesson = {
   id: 'lesson-7',
   number: 7,
-  title: { vi: 'Tôi nhận quà từ một người bạn' },
-  focus: { vi: 'Nói bạn làm bằng gì, cho ai hoặc nhận từ ai, và việc đó đã xong chưa.' },
+  title: { vi: 'Tôi được một người bạn tặng quà' },
+  focus: {
+    vi: 'Nói mình dùng gì để làm một việc, tặng ai hoặc được ai tặng, và việc nào đã xong.'
+  },
   vocab: [
     {
       word: '{切|き}ります',
@@ -415,7 +417,7 @@ export const n5Lesson7: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'いらっしゃい。どうぞお{上|あ}がりください。',
-          meaning: { vi: 'Chào mừng bạn. Mời bạn vào.' }
+          meaning: { vi: 'Chào mừng bạn đến chơi. Mời bạn vào.' }
         },
         {
           speakerId: 'tom',
@@ -430,7 +432,7 @@ export const n5Lesson7: Lesson = {
         {
           speakerId: 'tom',
           ja: 'ええ、いただきます。',
-          meaning: { vi: 'Vâng, tôi xin phép dùng ạ.' }
+          meaning: { vi: 'Vâng, cho tôi xin.' }
         },
         { speakerId: 'yuki', ja: 'どうぞ。', meaning: { vi: 'Mời bạn.' } },
         {
@@ -461,7 +463,7 @@ export const n5Lesson7: Lesson = {
         {
           speakerId: 'mai',
           ja: 'そうですか。いいですね。',
-          meaning: { vi: 'Thế à. Hay quá nhỉ.' }
+          meaning: { vi: 'Vậy à. Thích nhỉ.' }
         },
         {
           speakerId: 'alex',
@@ -491,7 +493,7 @@ export const n5Lesson7: Lesson = {
         {
           speakerId: 'tom',
           ja: 'ユキさん、これは{日|に}{本|ほん}{語|ご}で{何|なん}ですか？',
-          meaning: { vi: 'Yuki, cái này tiếng Nhật nói thế nào?' }
+          meaning: { vi: 'Yuki, cái này tiếng Nhật gọi là gì?' }
         },
         {
           speakerId: 'yuki',
@@ -522,7 +524,7 @@ export const n5Lesson7: Lesson = {
     },
     {
       id: 'conv-lesson7-sending-a-package',
-      title: { vi: 'Gửi hành lý' },
+      title: { vi: 'Gửi kiện hàng' },
       speakers: [
         { id: 'lin', name: 'リン', gender: 'female' },
         { id: 'ken', name: 'ケン', gender: 'male' }
@@ -531,12 +533,12 @@ export const n5Lesson7: Lesson = {
         {
           speakerId: 'lin',
           ja: 'もう{荷|に}{物|もつ}を{送|おく}りましたか？',
-          meaning: { vi: 'Bạn đã gửi hành lý chưa?' }
+          meaning: { vi: 'Bạn đã gửi kiện hàng chưa?' }
         },
         {
           speakerId: 'ken',
           ja: 'いいえ、まだです。これから{郵|ゆう}{便|びん}{局|きょく}へ{行|い}きます。',
-          meaning: { vi: 'Chưa. Bây giờ tôi đi bưu điện.' }
+          meaning: { vi: 'Chưa. Bây giờ tôi đi bưu điện đây.' }
         },
         {
           speakerId: 'lin',
@@ -627,7 +629,7 @@ export const n5Lesson7: Lesson = {
       flashcardSentences: [
         {
           ja: '「さようなら」は{英|えい}{語|ご}で{何|なん}ですか？',
-          meaning: { vi: '"Sayounara" (tạm biệt) tiếng Anh là gì?' }
+          meaning: { vi: '"Sayounara" (tạm biệt) tiếng Anh nói thế nào?' }
         }
       ],
 
@@ -637,26 +639,26 @@ export const n5Lesson7: Lesson = {
           answer: 'で',
           after: '{何|なん}ですか？',
           distractors: ['に', 'を', 'と'],
-          meaning: { vi: '"Arigatou" tiếng Anh là gì?' }
+          meaning: { vi: '"Arigatou" tiếng Anh nói thế nào?' }
         },
         {
           before: '「{Thank you|サンキュー}」は{日|に}{本|ほん}{語|ご}で',
           answer: '{何|なん}',
           after: 'ですか？',
           distractors: ['だれ', 'どこ', 'いつ'],
-          meaning: { vi: '"Thank you" tiếng Nhật là gì?' }
+          meaning: { vi: '"Thank you" tiếng Nhật nói thế nào?' }
         },
         {
           before: '「すみません」',
           answer: 'は',
           after: '{英|えい}{語|ご}で{何|なん}ですか？',
           distractors: ['を', 'に', 'で'],
-          meaning: { vi: '"Sumimasen" tiếng Anh là gì?' }
+          meaning: { vi: '"Sumimasen" tiếng Anh nói thế nào?' }
         }
       ],
-      title: { vi: 'Hỏi cách nói ở tiếng khác' },
+      title: { vi: 'Hỏi cách nói bằng tiếng khác' },
       explanation: {
-        vi: 'Hỏi một từ hay một câu được nói thế nào trong ngôn ngữ khác. Tên ngôn ngữ kèm で cho biết bạn muốn nói bằng tiếng nào.'
+        vi: 'Dùng để hỏi một từ hay một câu nói thế nào trong ngôn ngữ khác. Tên ngôn ngữ kèm で cho biết bạn muốn nói bằng tiếng nào.'
       },
       examples: [],
       answers: {
@@ -718,7 +720,7 @@ export const n5Lesson7: Lesson = {
           answer: '{貸|か}しました',
           after: '。',
           distractors: ['{借|か}りました', '{貸|か}します', '{借|か}ります'],
-          meaning: { vi: 'Tôi đã cho chị Lin mượn sách.' }
+          meaning: { vi: 'Tôi đã cho Lin mượn sách.' }
         }
       ],
       title: { vi: 'Cho ai đó (に)' },
@@ -729,7 +731,7 @@ export const n5Lesson7: Lesson = {
       examples: [
         {
           ja: '{山|やま}{田|だ}さんに{花|はな}をあげました。',
-          meaning: { vi: 'Tôi đã tặng hoa cho anh/chị Yamada.' }
+          meaning: { vi: 'Tôi đã tặng hoa cho anh Yamada.' }
         },
         {
           ja: 'リンさんに{本|ほん}を{貸|か}しました。',
@@ -746,11 +748,11 @@ export const n5Lesson7: Lesson = {
       flashcardSentences: [
         {
           ja: '{私|わたし}は{父|ちち}に{時|と}{計|けい}をもらいました。',
-          meaning: { vi: 'Tôi đã nhận được đồng hồ từ bố.' }
+          meaning: { vi: 'Tôi được bố tặng đồng hồ.' }
         },
         {
           ja: '{学|がっ}{校|こう}から{辞|じ}{書|しょ}をもらいました。',
-          meaning: { vi: 'Tôi đã nhận một cuốn từ điển từ trường.' }
+          meaning: { vi: 'Tôi được trường tặng một cuốn từ điển.' }
         }
       ],
       clozes: [
@@ -759,14 +761,14 @@ export const n5Lesson7: Lesson = {
           answer: 'もらいました',
           after: '。',
           distractors: ['あげました', 'もらいます', 'もらいませんでした'],
-          meaning: { vi: 'Tôi đã nhận hoa từ anh Yamada.' }
+          meaning: { vi: 'Tôi đã được anh Yamada tặng hoa.' }
         },
         {
           before: '{銀|ぎん}{行|こう}',
           answer: 'から',
           after: 'お{金|かね}を{借|か}りました。',
           distractors: ['で', 'を', 'と'],
-          meaning: { vi: 'Tôi đã vay tiền từ ngân hàng.' }
+          meaning: { vi: 'Tôi đã vay tiền ngân hàng.' }
         },
         {
           before: '{先|せん}{生|せい}に{日|に}{本|ほん}{語|ご}を',
@@ -784,7 +786,7 @@ export const n5Lesson7: Lesson = {
       examples: [
         {
           ja: '{山|やま}{田|だ}さんに{花|はな}をもらいました。',
-          meaning: { vi: 'Tôi đã nhận hoa từ anh/chị Yamada.' }
+          meaning: { vi: 'Tôi đã được anh Yamada tặng hoa.' }
         },
         {
           ja: 'リンさんに{本|ほん}を{借|か}りました。',
@@ -796,7 +798,7 @@ export const n5Lesson7: Lesson = {
         },
         {
           ja: '{銀|ぎん}{行|こう}からお{金|かね}を{借|か}りました。',
-          meaning: { vi: 'Tôi đã vay tiền từ ngân hàng.' }
+          meaning: { vi: 'Tôi đã vay tiền ngân hàng.' }
         }
       ]
     },
@@ -823,7 +825,7 @@ export const n5Lesson7: Lesson = {
           answer: 'ました',
           after: '。',
           distractors: ['ます', 'ません', 'ませんでした'],
-          meaning: { vi: 'Tôi đã gửi hành lý rồi.' }
+          meaning: { vi: 'Tôi đã gửi kiện hàng rồi.' }
         },
         {
           before: '',
@@ -847,11 +849,11 @@ export const n5Lesson7: Lesson = {
       examples: [
         {
           ja: 'もう{荷|に}{物|もつ}を{送|おく}りました。',
-          meaning: { vi: 'Tôi đã gửi hành lý rồi.' }
+          meaning: { vi: 'Tôi đã gửi kiện hàng rồi.' }
         },
         {
           ja: 'もう{昼|ひる}ごはんを{食|た}べました。',
-          meaning: { vi: 'Tôi đã ăn cơm trưa rồi.' }
+          meaning: { vi: 'Tôi đã ăn trưa rồi.' }
         }
       ],
       answers: {
@@ -861,14 +863,14 @@ export const n5Lesson7: Lesson = {
         examples: [
           {
             ja: 'もう{切|きっ}{符|ぷ}を{買|か}いましたか？',
-            meaning: { vi: 'Bạn đã mua vé chưa?' },
+            meaning: { vi: 'Anh đã mua vé chưa?' },
 
             dialogueGroup: 'qa-7-5-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'はい、もう{買|か}いました。',
-            meaning: { vi: 'Rồi, tôi đã mua rồi.' },
+            meaning: { vi: 'Rồi, tôi mua rồi.' },
 
             dialogueGroup: 'qa-7-5-1',
             speaker: { name: 'アレックス', gender: 'male' }
@@ -881,7 +883,7 @@ export const n5Lesson7: Lesson = {
           },
           {
             ja: 'いいえ、まだです。これから{送|おく}ります。',
-            meaning: { vi: 'Chưa. Bây giờ tôi gửi.' },
+            meaning: { vi: 'Chưa. Bây giờ tôi gửi đây.' },
             dialogueGroup: 'qa-7-5-2',
             speaker: { name: 'ケン', gender: 'male' }
           }
@@ -909,7 +911,7 @@ export const n5Lesson7: Lesson = {
           answer: 'は',
           after: 'いかがですか？',
           distractors: ['と', 'に', 'で'],
-          meaning: { vi: 'Anh/chị dùng trà nhé? (câu đầy đủ, không lược trợ từ)' }
+          meaning: { vi: 'Bạn dùng trà nhé? (câu đầy đủ, không lược trợ từ)' }
         },
         {
           before: '{年|ねん}{賀|が}{状|じょう}',

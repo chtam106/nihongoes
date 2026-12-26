@@ -101,7 +101,7 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
 
           seen.add(id);
           // A kanji that is also a word on its own shows only that word card, so the deck has no duplicate.
-          const standalone = entry.examples.some(
+          const standalone = entry.examples.find(
             (example) => example.parts.length === 1 && example.parts[0].text === entry.char
           );
 
@@ -127,7 +127,9 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
           }
 
           relatedCardIds[id] = related;
-          const reading = readingOf(entry.kunyomi, entry.onyomi, entry.char);
+          // As a word it shows and reads that word's reading (本: ほん, not もと).
+          const reading =
+            standalone?.parts[0].reading ?? readingOf(entry.kunyomi, entry.onyomi, entry.char);
           const readings = kanjiReadingsAskContext(entry.onyomi, entry.kunyomi);
           cards.push({
             id,
@@ -135,6 +137,7 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
             item: {
               kanji: entry.char,
               kana: reading,
+              ...(!standalone && { notAWord: true as const }),
               meaning: {
                 vi: formatKanjiMeaning(entry.meaning.vi)
               },

@@ -118,7 +118,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
           ja: '{宿|しゅく}{題|だい}はもう{出|だ}しました。'
         },
         {
-          prompt: { vi: 'Hành lý thì hãy để ở đây.' },
+          prompt: { vi: 'Hành lý thì anh/chị để ở đây nhé.' },
           ja: '{荷|に}{物|もつ}はここに{置|お}いてください。'
         },
         {
@@ -135,11 +135,11 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
           ja: '{会|かい}{議|ぎ}は{5|ご}{時|じ}までに{終|お}わります。'
         },
         {
-          prompt: { vi: 'Sách thì hãy trả chậm nhất là thứ hai.' },
+          prompt: { vi: 'Sách thì anh/chị trả chậm nhất là thứ hai nhé.' },
           ja: '{本|ほん}は{月|げつ}{曜|よう}{日|び}までに{返|かえ}してください。'
         },
         {
-          prompt: { vi: 'Tôi phải về chậm nhất là 3 giờ.' },
+          prompt: { vi: 'Chậm nhất là 3 giờ tôi phải về.' },
           ja: '{3|さん}{時|じ}までに{帰|かえ}らなければなりません。'
         },
         {
@@ -147,7 +147,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
           ja: 'レポートは{土|ど}{曜|よう}{日|び}までに{出|だ}さなければなりません。'
         },
         {
-          prompt: { vi: 'Tôi phải dậy chậm nhất là 7 giờ.' },
+          prompt: { vi: 'Chậm nhất là 7 giờ tôi phải dậy.' },
           ja: '{7|しち}{時|じ}までに{起|お}きなければなりません。'
         }
       ]

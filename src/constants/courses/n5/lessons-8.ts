@@ -40,7 +40,7 @@ export const n5Lesson8: Lesson = {
     {
       word: '{元|げん}{気|き} [な]',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'khỏe, khỏe khoắn' }
+      meaning: { vi: 'khỏe, khỏe mạnh' }
     },
     {
       word: '{暇|ひま} [な]',
@@ -322,7 +322,7 @@ export const n5Lesson8: Lesson = {
         {
           speakerId: 'ken',
           ja: 'とてもにぎやかな{町|まち}です。そして、{食|た}べ{物|もの}もおいしいです。',
-          meaning: { vi: 'Là thành phố rất náo nhiệt. Và đồ ăn cũng ngon.' }
+          meaning: { vi: 'Là thành phố rất náo nhiệt. Đồ ăn cũng ngon nữa.' }
         },
         {
           speakerId: 'yuki',
@@ -337,7 +337,7 @@ export const n5Lesson8: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'いい{所|ところ}ですね。',
-          meaning: { vi: 'Đúng là một nơi tuyệt vời nhỉ.' }
+          meaning: { vi: 'Chỗ đó thích nhỉ.' }
         }
       ]
     },
@@ -352,17 +352,17 @@ export const n5Lesson8: Lesson = {
         {
           speakerId: 'mai',
           ja: 'お{茶|ちゃ}、もう{一|いっ}{杯|ぱい}いかがですか？',
-          meaning: { vi: 'Bạn dùng thêm một chén trà nữa nhé?' }
+          meaning: { vi: 'Anh dùng thêm một chén trà nữa nhé?' }
         },
         {
           speakerId: 'alex',
           ja: 'ありがとうございます。いただきます。',
-          meaning: { vi: 'Cảm ơn bạn. Tôi xin phép dùng ạ.' }
+          meaning: { vi: 'Cảm ơn chị. Cho tôi xin.' }
         },
         {
           speakerId: 'mai',
           ja: 'パンはいかがですか？',
-          meaning: { vi: 'Bạn dùng bánh mì nhé?' }
+          meaning: { vi: 'Anh dùng bánh mì nhé?' }
         },
         {
           speakerId: 'alex',
@@ -393,7 +393,7 @@ export const n5Lesson8: Lesson = {
         {
           speakerId: 'lin',
           ja: 'ごちそうさまでした。ありがとうございました。',
-          meaning: { vi: 'Cảm ơn chị vì bữa ăn ngon. Cảm ơn chị rất nhiều.' }
+          meaning: { vi: 'Bữa ăn ngon lắm. Cảm ơn bạn nhiều nhé.' }
         },
         {
           speakerId: 'yuki',
@@ -572,7 +572,7 @@ export const n5Lesson8: Lesson = {
           answer: 'が',
           after: '、{高|たか}いです。',
           distractors: ['から', 'と', 'も'],
-          meaning: { vi: 'Món ăn Nhật ngon nhưng đắt.' }
+          meaning: { vi: 'Đồ ăn Nhật ngon nhưng đắt.' }
         },
         {
           before: '{寮|りょう}は{古|ふる}いです',
@@ -596,7 +596,7 @@ export const n5Lesson8: Lesson = {
       examples: [
         {
           ja: '{日|に}{本|ほん}の{食|た}べ{物|もの}はおいしいですが、{高|たか}いです。',
-          meaning: { vi: 'Món ăn Nhật ngon nhưng đắt.' }
+          meaning: { vi: 'Đồ ăn Nhật ngon nhưng đắt.' }
         },
         {
           ja: '{寮|りょう}は{古|ふる}いですが、{便|べん}{利|り}です。',
@@ -765,7 +765,7 @@ export const n5Lesson8: Lesson = {
           answer: 'どんな',
           after: '{先|せん}{生|せい}ですか？',
           distractors: ['どう', 'どれ', 'どの'],
-          meaning: { vi: 'Thầy Watt là giáo viên như thế nào?' }
+          meaning: { vi: 'Thầy Watt là thầy giáo như thế nào?' }
         },
         {
           before: '「{奈|な}{良|ら}はどんな{町|まち}ですか？」「',

@@ -4,9 +4,9 @@ import type { Lesson } from '@/constants/courses/types.ts';
 export const n5Lesson16: Lesson = {
   id: 'lesson-16',
   number: 16,
-  title: { vi: 'Sáng dậy, ăn rồi đi làm' },
+  title: { vi: 'Sáng dậy, ăn sáng rồi đi làm' },
   focus: {
-    vi: 'Nối hành động bằng thể て, hỏi cách làm với どうやって, chọn với どの/どれ, và miêu tả bộ phận cơ thể.'
+    vi: 'Nối hành động bằng thể て, hỏi cách làm với どうやって, hỏi "cái nào" với どの/どれ, và tả ngoại hình.'
   },
   vocab: [
     {
@@ -193,7 +193,7 @@ export const n5Lesson16: Lesson = {
     {
       word: '{神|じん}{社|じゃ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'đền thờ đạo Thần' }
+      meaning: { vi: 'đền thờ Thần đạo' }
     },
     {
       word: '～{番|ばん}',
@@ -261,7 +261,7 @@ export const n5Lesson16: Lesson = {
     {
       word: 'いいえ、まだまだです。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Không, còn kém lắm. (khiêm tốn khi được khen, học thuộc cả câu)' }
+      meaning: { vi: 'Không, tôi còn kém lắm. (khiêm tốn khi được khen, học thuộc cả câu)' }
     },
     {
       word: 'お{引|ひ}き{出|だ}しですか？',
@@ -291,12 +291,12 @@ export const n5Lesson16: Lesson = {
         {
           speakerId: 'alex',
           ja: 'はい、{10,000|いちまん}{円|えん}{下|お}ろしたいです。',
-          meaning: { vi: 'Vâng, tôi muốn rút 10.000 yen.' }
+          meaning: { vi: 'Vâng, tôi muốn rút 10.000 yên.' }
         },
         {
           speakerId: 'staff',
           ja: 'まず、キャッシュカードを{入|い}れてください。',
-          meaning: { vi: 'Trước hết, anh hãy cho thẻ ATM vào.' }
+          meaning: { vi: 'Trước hết, anh cho thẻ ATM vào nhé.' }
         },
         {
           speakerId: 'staff',
@@ -341,7 +341,7 @@ export const n5Lesson16: Lesson = {
         {
           speakerId: 'passerby',
           ja: '{梅|うめ}{田|だ}で{乗|の}り{換|か}えて、{8|はち}{番|ばん}のバスに{乗|の}ってください。',
-          meaning: { vi: 'Chị đổi ở Umeda, rồi lên xe buýt số 8.' }
+          meaning: { vi: 'Chị đổi xe ở Umeda, rồi lên xe buýt số 8.' }
         },
         {
           speakerId: 'lin',
@@ -376,7 +376,7 @@ export const n5Lesson16: Lesson = {
         {
           speakerId: 'tom',
           ja: 'いいえ、まだまだです。',
-          meaning: { vi: 'Không, còn kém lắm.' }
+          meaning: { vi: 'Không, tôi còn kém lắm.' }
         },
         {
           speakerId: 'yuki',
@@ -406,7 +406,7 @@ export const n5Lesson16: Lesson = {
         {
           speakerId: 'tom',
           ja: 'いいえ、{会|かい}{社|しゃ}{員|いん}で、とても{親|しん}{切|せつ}な{人|ひと}です。',
-          meaning: { vi: 'Không, chị ấy là nhân viên công ty và rất tốt bụng.' }
+          meaning: { vi: 'Không, chị ấy là nhân viên công ty, tốt bụng lắm.' }
         }
       ]
     }
@@ -598,7 +598,7 @@ export const n5Lesson16: Lesson = {
           answer: 'てから',
           after: '、{神|じん}{社|じゃ}へ{行|い}きます。',
           distractors: ['から', 'ますから', 'てまで'],
-          meaning: { vi: 'Tham quan chùa xong, tôi đi đền thờ.' }
+          meaning: { vi: 'Tham quan chùa xong, tôi đi đền.' }
         }
       ],
       title: { vi: 'Sau khi ~ (V-てから、V)' },
@@ -616,11 +616,11 @@ export const n5Lesson16: Lesson = {
         },
         {
           ja: 'お{寺|てら}を{見|けん}{学|がく}してから、{神|じん}{社|じゃ}へ{行|い}きます。',
-          meaning: { vi: 'Tham quan chùa xong, tôi đi đền thờ.' }
+          meaning: { vi: 'Tham quan chùa xong, tôi đi đền.' }
         },
         {
           ja: '{仕|し}{事|ごと}が{終|お}わってから、ジョギングをします。',
-          meaning: { vi: 'Tan làm xong, tôi đi chạy bộ.' }
+          meaning: { vi: 'Sau khi tan làm, tôi đi chạy bộ.' }
         }
       ]
     },
@@ -672,7 +672,7 @@ export const n5Lesson16: Lesson = {
         },
         {
           ja: '{大|おお}{阪|さか}は{食|た}べ{物|もの}がおいしいです。',
-          meaning: { vi: 'Osaka đồ ăn ngon.' }
+          meaning: { vi: 'Osaka thì đồ ăn ngon.' }
         }
       ]
     },
@@ -859,7 +859,7 @@ export const n5Lesson16: Lesson = {
         examples: [
           {
             ja: 'どのバスに{乗|の}りますか？',
-            meaning: { vi: 'Anh/Chị lên xe buýt nào?' },
+            meaning: { vi: 'Anh lên xe buýt nào?' },
 
             dialogueGroup: 'qa-16-7-1',
             speaker: { name: 'マイ', gender: 'female' }
@@ -873,7 +873,7 @@ export const n5Lesson16: Lesson = {
           },
           {
             ja: 'どれがマリアさんのかばんですか？',
-            meaning: { vi: 'Cái nào là túi của Maria?' },
+            meaning: { vi: 'Chị Maria, cái nào là túi của chị?' },
             dialogueGroup: 'qa-16-7-2',
             speaker: { name: 'アレックス', gender: 'male' }
           },

@@ -493,7 +493,7 @@ export const n5Lesson17: Lesson = {
         },
         {
           ja: 'パスポートを{見|み}せないといけません。',
-          meaning: { vi: 'Tôi phải cho xem hộ chiếu.' }
+          meaning: { vi: 'Tôi phải xuất trình hộ chiếu.' }
         }
       ],
       answers: {
@@ -510,7 +510,7 @@ export const n5Lesson17: Lesson = {
           },
           {
             ja: 'はい、{持|も}って{来|き}てください。',
-            meaning: { vi: 'Vâng, anh/chị mang đến nhé.' },
+            meaning: { vi: 'Vâng, anh mang đến nhé.' },
 
             dialogueGroup: 'qa-17-3-1',
             speaker: { name: '受付', gender: 'female' }
@@ -585,7 +585,7 @@ export const n5Lesson17: Lesson = {
           },
           {
             ja: 'はい、{出|しゅっ}{張|ちょう}しなくてもいいです。',
-            meaning: { vi: 'Được, anh/chị không cần đi công tác.' },
+            meaning: { vi: 'Được, anh không cần đi.' },
 
             dialogueGroup: 'qa-17-4-1',
             speaker: { name: '課長', gender: 'male' }
@@ -624,7 +624,7 @@ export const n5Lesson17: Lesson = {
           after: '{脱|ぬ}いでください。{下|した}{着|ぎ}は{脱|ぬ}がなくてもいいです。',
           distractors: ['を', 'が', 'も'],
           meaning: {
-            vi: 'Áo khoác thì anh/chị cởi ra. Đồ lót thì không cần cởi. (đối lập hai thứ)'
+            vi: 'Áo khoác thì anh/chị cởi ra nhé. Còn đồ lót thì không cần cởi. (đối lập hai thứ)'
           }
         }
       ],
@@ -643,7 +643,7 @@ export const n5Lesson17: Lesson = {
         },
         {
           ja: '{上|うわ}{着|ぎ}は{脱|ぬ}いでください。{下|した}{着|ぎ}は{脱|ぬ}がなくてもいいです。',
-          meaning: { vi: 'Áo khoác thì anh/chị cởi ra. Đồ lót thì không cần cởi.' }
+          meaning: { vi: 'Áo khoác thì anh/chị cởi ra nhé. Còn đồ lót thì không cần cởi.' }
         },
         {
           ja: '{資|し}{料|りょう}はここに{置|お}いてください。',
@@ -656,7 +656,7 @@ export const n5Lesson17: Lesson = {
       flashcardSentences: [
         {
           ja: '{6|ろく}{時|じ}までに{帰|かえ}らなければなりません。',
-          meaning: { vi: 'Tôi phải về nhà chậm nhất là 6 giờ. (nghĩa vụ, nói trang trọng)' }
+          meaning: { vi: 'Chậm nhất là 6 giờ tôi phải về nhà. (nghĩa vụ, nói trang trọng)' }
         }
       ],
       clozes: [
@@ -672,14 +672,14 @@ export const n5Lesson17: Lesson = {
           answer: 'まで',
           after: 'ここで{待|ま}ってください。',
           distractors: ['までに', 'に', 'から'],
-          meaning: { vi: 'Hãy đợi ở đây đến 5 giờ. (đợi suốt cho đến lúc đó)' }
+          meaning: { vi: 'Anh/Chị đợi ở đây đến 5 giờ nhé. (đợi suốt cho đến lúc đó)' }
         },
         {
           before: '{本|ほん}は{金|きん}{曜|よう}{日|び}',
           answer: 'までに',
           after: '{返|かえ}してください。',
           distractors: ['まで', 'から', 'で'],
-          meaning: { vi: 'Hãy trả sách chậm nhất là thứ sáu. (hạn chót)' }
+          meaning: { vi: 'Anh/Chị trả sách chậm nhất là thứ sáu nhé. (hạn chót)' }
         }
       ],
       title: { vi: 'Chậm nhất là ~ (N までに V)' },
@@ -694,21 +694,21 @@ export const n5Lesson17: Lesson = {
         },
         {
           ja: 'あしたは{6|ろく}{時|じ}までに{起|お}きなければなりません。',
-          meaning: { vi: 'Ngày mai tôi phải dậy chậm nhất là 6 giờ.' }
+          meaning: { vi: 'Ngày mai chậm nhất là 6 giờ tôi phải dậy.' }
         }
       ],
       answers: {
         examples: [
           {
             ja: '{本|ほん}はいつまでに{返|かえ}さなければなりませんか？',
-            meaning: { vi: 'Tôi phải trả sách chậm nhất là khi nào?' },
+            meaning: { vi: 'Chậm nhất là khi nào tôi phải trả sách ạ?' },
 
             dialogueGroup: 'qa-17-6-1',
             speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: '{来|らい}{週|しゅう}の{水|すい}{曜|よう}{日|び}までに{返|かえ}してください。',
-            meaning: { vi: 'Anh/Chị trả chậm nhất là thứ tư tuần sau nhé.' },
+            meaning: { vi: 'Anh trả chậm nhất là thứ tư tuần sau nhé.' },
 
             dialogueGroup: 'qa-17-6-1',
             speaker: { name: '係員', gender: 'female' }

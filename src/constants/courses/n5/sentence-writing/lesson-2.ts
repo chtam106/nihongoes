@@ -170,11 +170,11 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
           ja: 'このチョコレートはお{土|み}{産|やげ}です。'
         },
         {
-          prompt: { vi: 'Đây là quà. Mời anh.' },
+          prompt: { vi: 'Đây là quà. Anh nhận nhé. (dùng どうぞ)' },
           ja: 'これはお{土|み}{産|やげ}です。どうぞ。'
         },
         {
-          prompt: { vi: 'Tên của bạn là gì?' },
+          prompt: { vi: 'Bạn tên là gì?' },
           ja: 'お{名|な}{前|まえ}は{何|なん}ですか？'
         },
         {
@@ -187,23 +187,23 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
       pattern: 'そうですか',
       items: [
         {
-          prompt: { vi: 'Người kia là giáo viên tiếng Nhật. (dùng 先生) ...Thế à.' },
+          prompt: { vi: 'Người kia là giáo viên tiếng Nhật. (dùng 先生) ...Vậy à.' },
           ja: 'あの{人|ひと}は{日|に}{本|ほん}{語|ご}の{先|せん}{生|せい}です。……そうですか。'
         },
         {
-          prompt: { vi: 'Cái cặp này là của tôi. ...Thế à.' },
+          prompt: { vi: 'Cái cặp này là của tôi. ...Vậy à.' },
           ja: 'このかばんは{私|わたし}のです。……そうですか。'
         },
         {
-          prompt: { vi: 'Đây là từ điển tiếng Nhật. ...Thế à.' },
+          prompt: { vi: 'Đây là từ điển tiếng Nhật. ...Vậy à.' },
           ja: 'これは{日|に}{本|ほん}{語|ご}の{辞|じ}{書|しょ}です。……そうですか。'
         },
         {
-          prompt: { vi: 'Anh Wang là bác sĩ. ...Thế à.' },
+          prompt: { vi: 'Anh Wang là bác sĩ. ...Vậy à.' },
           ja: 'ワンさんは{医|い}{者|しゃ}です。……そうですか。'
         },
         {
-          prompt: { vi: 'Đây là chìa khóa của anh Alex. ...Thế à.' },
+          prompt: { vi: 'Đây là chìa khóa của anh Alex. ...Vậy à.' },
           ja: 'これはアレックスさんの{鍵|かぎ}です。……そうですか。'
         }
       ]
@@ -211,7 +211,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'À, xin lỗi.' },
+      prompt: { vi: 'À, xin lỗi... (mở lời để hỏi hoặc nhờ)' },
       ja: 'あのう、すみません。'
     },
     {
@@ -231,7 +231,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
       ja: 'どうぞ。'
     },
     {
-      prompt: { vi: 'Hả? (nghe điều không ngờ)' },
+      prompt: { vi: 'Hả? (khi nghe điều bất ngờ)' },
       ja: 'えっ。'
     },
     {

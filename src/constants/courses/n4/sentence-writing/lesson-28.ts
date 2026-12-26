@@ -121,12 +121,12 @@ export const n4Lesson28SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: {
-            vi: 'Con trai tôi công việc bận rộn. Vì thế một thời gian tới không đến được.'
+            vi: 'Con trai tôi bận công việc. Vì thế một thời gian tới không đến được.'
           },
           ja: '{息|むす}{子|こ}は{仕|し}{事|ごと}が{忙|いそが}しいです。それで、しばらく{来|こ}られません。'
         },
         {
-          prompt: { vi: 'Tôi đã bơi ở bể bơi mỗi ngày. Vì thế sức lực tôi mạnh lên rồi.' },
+          prompt: { vi: 'Tôi đã bơi ở bể bơi mỗi ngày. Vì thế tôi khỏe lên rồi. (nói về sức lực)' },
           ja: '{毎|まい}{日|にち}プールで{泳|およ}ぎました。それで、{力|ちから}が{強|つよ}くなりました。'
         },
         {

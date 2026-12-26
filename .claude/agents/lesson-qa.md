@@ -145,6 +145,8 @@ Các lỗi người soạn đã tự thấy sau khi bài qua soát. Kiểm từn
 - **Chuyển kiểu viết:** bỏ khoảng trắng làm hai từ kanji dính nhau khó đọc mà thiếu `、` (`{来|らい}{週|しゅう}{友|とも}{達|だち}と`).
 - **Quy tắc quá rộng:** câu "luôn", "mọi", "đều", "cũng vậy" trong lời giải thích. Thử với số, từ ở rìa quy tắc (100 tuổi, 4 yên, 10 triệu) rồi mới cho là đúng.
 - **Thứ tự ghi chú:** câu "Riêng ..." đứng sau một ý khác nên bị hiểu là ngoại lệ của ý đó.
+- **Câu tự đề nghị có từ chưa dạy:** câu thay thế trong báo cáo dùng từ mà chính báo cáo đang bắt lỗi, hoặc dạng danh từ của tính từ (`大きさ`). Tra từng từ của câu đề nghị trong `tu-vung.txt` trước khi gửi.
+- **Tiếng Việt ghép máy móc:** câu dịch ghép từng chữ theo mẫu Nhật mà người Việt không nói (`đọc sẵn` cho 読んでおきます, `chuẩn bị bài sẵn` cho 予習しておきます). Đọc riêng TỪNG câu tiếng Việt, không nhìn câu Nhật, và hỏi "người Việt có nói thế không". Áp dụng cho nghĩa từ, bản dịch, lời giải thích, đề viết câu và cả câu tự đề nghị. Không sửa được cho tự nhiên mà vẫn chỉ ra một đáp án thì đổi câu Nhật.
 - **Câu sửa rồi, chỗ khác chưa:** cùng một từ, câu hay quy tắc còn bản cũ ở `clozes`, `flashcardSentences`, `sentence-writing` hoặc điểm ngữ pháp khác.
 
 ## E. Lệnh kiểm tra
