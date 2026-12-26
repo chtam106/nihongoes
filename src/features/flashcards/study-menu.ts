@@ -1,5 +1,4 @@
 import { clipPhrase, type FlashcardCardType } from '@/constants/flashcards/collections.ts';
-import type { Locale } from '@/types/i18n.ts';
 import {
   capitalizeHanViet,
   formatKunReadings,
@@ -139,11 +138,11 @@ export function cardAsk(
   return { text: clipPhrase(element.innerText), context };
 }
 
-const PART_ROLE_LABELS: Record<KanjiComponentRole, Record<Locale, string>> = {
-  radical: { vi: 'bộ thủ chính, bộ dùng để tra chữ trong từ điển' },
-  semantic: { vi: 'thành phần gợi nghĩa' },
-  phonetic: { vi: 'thành phần gợi âm, gợi cách đọc On' },
-  other: { vi: 'thành phần khác, không rõ vai trò gợi nghĩa hay gợi âm' }
+const PART_ROLE_LABELS: Record<KanjiComponentRole, string> = {
+  radical: 'bộ thủ chính, bộ dùng để tra chữ trong từ điển',
+  semantic: 'thành phần gợi nghĩa',
+  phonetic: 'thành phần gợi âm, gợi cách đọc On',
+  other: 'thành phần khác, không rõ vai trò gợi nghĩa hay gợi âm'
 };
 
 /** The order the kanji card shows components in. */
@@ -162,14 +161,14 @@ export function kanjiReadingsAskContext(onyomi: string[], kunyomi: string[]): As
  * line, then `Thành phần khác`, one `+` line per part with its role and,
  * for a radical, its meaning (and its sense as a component).
  */
-export function kanjiPartsAskText(parts: KanjiComponent[], locale: Locale) {
+export function kanjiPartsAskText(parts: KanjiComponent[]) {
   const line = (part: KanjiComponent) => {
     const radical = getPartRadical(part);
-    const details = [`${part.char}: ${PART_ROLE_LABELS[part.role][locale]}`];
+    const details = [`${part.char}: ${PART_ROLE_LABELS[part.role]}`];
 
     if (radical) {
       details.push(`nghĩa: ${formatRadicalMeaning(radical)}`);
-      const component = radical.componentMeaning?.[locale];
+      const component = radical.componentMeaning;
 
       if (component) {
         details.push(`khi làm bộ phận: ${component}`);
@@ -197,15 +196,13 @@ export function kanjiPartsAskText(parts: KanjiComponent[], locale: Locale) {
 }
 
 /** A radical's Hán-Việt and meanings (with its sense as a component) for the ChatGPT prompt. */
-export function radicalAskContext(radical: Radical, locale: Locale): AskContext {
-  const component = radical.componentMeaning?.[locale];
+export function radicalAskContext(radical: Radical): AskContext {
+  const component = radical.componentMeaning;
   const asComponent = 'khi làm bộ phận';
 
   return {
     hanViet: capitalizeHanViet(radical.hanViet),
-    meaning: component
-      ? `${radical.meaning[locale]}; ${asComponent}: ${component}`
-      : radical.meaning[locale]
+    meaning: component ? `${radical.meaning}; ${asComponent}: ${component}` : radical.meaning
   };
 }
 
@@ -313,11 +310,11 @@ const JAPANESE_TEXT = /[\u3040-\u30ff\u3400-\u9fff\uff66-\uff9f]/;
  * Google Translate for the text: Japanese goes into the page language;
  * anything else (a Vietnamese meaning) goes into Japanese.
  */
-export function googleTranslateUrl(text: string, locale: Locale) {
+export function googleTranslateUrl(text: string) {
   const japanese = JAPANESE_TEXT.test(text);
   const params = new URLSearchParams({
     sl: japanese ? 'ja' : 'auto',
-    tl: japanese ? locale : 'ja',
+    tl: japanese ? 'vi' : 'ja',
     text,
     op: 'translate'
   });

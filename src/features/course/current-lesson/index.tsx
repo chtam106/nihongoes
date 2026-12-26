@@ -20,12 +20,12 @@ type ContinueLessonRowProps = {
 };
 
 function ContinueLessonRow({ entry }: ContinueLessonRowProps) {
-  const { t, locale } = useTranslation();
+  const { t } = useTranslation();
 
   return (
     <LinkRow
       icon={<PlayCircleOutlineOutlined />}
-      title={`${t('course.continueTitle', { course: entry.course[locale] })} - ${t('course.lessonLabel', { number: entry.number })}`}
+      title={`${t('course.continueTitle', { course: entry.course })} - ${t('course.lessonLabel', { number: entry.number })}`}
       to={entry.path}
       highlight
     />

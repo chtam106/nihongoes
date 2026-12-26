@@ -824,23 +824,23 @@ export function getAlphabetItems(
 export type ChouonExample = {
   jp: string;
   romaji: string;
-  meaning: { vi: string };
+  meaning: string;
 };
 
 export const katakanaChouonExamples: ChouonExample[] = [
-  { jp: 'コーヒー', romaji: 'kōhī', meaning: { vi: 'cà phê' } },
-  { jp: 'ケーキ', romaji: 'kēki', meaning: { vi: 'bánh ngọt' } },
-  { jp: 'スーパー', romaji: 'sūpā', meaning: { vi: 'siêu thị' } },
-  { jp: 'ノート', romaji: 'nōto', meaning: { vi: 'vở/sổ' } },
-  { jp: 'メール', romaji: 'mēru', meaning: { vi: 'email' } },
-  { jp: 'テーブル', romaji: 'tēburu', meaning: { vi: 'bàn' } }
+  { jp: 'コーヒー', romaji: 'kōhī', meaning: 'cà phê' },
+  { jp: 'ケーキ', romaji: 'kēki', meaning: 'bánh ngọt' },
+  { jp: 'スーパー', romaji: 'sūpā', meaning: 'siêu thị' },
+  { jp: 'ノート', romaji: 'nōto', meaning: 'vở/sổ' },
+  { jp: 'メール', romaji: 'mēru', meaning: 'email' },
+  { jp: 'テーブル', romaji: 'tēburu', meaning: 'bàn' }
 ];
 
 export const hiraganaChouonExamples: ChouonExample[] = [
-  { jp: 'おかあさん', romaji: 'okāsan', meaning: { vi: 'mẹ' } },
-  { jp: 'おにいさん', romaji: 'onīsan', meaning: { vi: 'anh trai' } },
-  { jp: 'くうき', romaji: 'kūki', meaning: { vi: 'không khí' } },
-  { jp: 'おねえさん', romaji: 'onēsan', meaning: { vi: 'chị gái' } },
-  { jp: 'おとうさん', romaji: 'otōsan', meaning: { vi: 'bố' } },
-  { jp: 'おはよう', romaji: 'ohayō', meaning: { vi: 'chào buổi sáng' } }
+  { jp: 'おかあさん', romaji: 'okāsan', meaning: 'mẹ' },
+  { jp: 'おにいさん', romaji: 'onīsan', meaning: 'anh trai' },
+  { jp: 'くうき', romaji: 'kūki', meaning: 'không khí' },
+  { jp: 'おねえさん', romaji: 'onēsan', meaning: 'chị gái' },
+  { jp: 'おとうさん', romaji: 'otōsan', meaning: 'bố' },
+  { jp: 'おはよう', romaji: 'ohayō', meaning: 'chào buổi sáng' }
 ];

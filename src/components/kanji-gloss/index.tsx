@@ -134,7 +134,7 @@ export function DetailsDialog({ open, onClose, label, children }: DetailsDialogP
 /** A kanji's meaning: `[Hiệu] trường học` . */
 function glossMeaning(kanji: KanjiExampleKanji): string | null {
   if (kanji.meaning) {
-    return formatKanjiMeaning(kanji.meaning.vi);
+    return formatKanjiMeaning(kanji.meaning);
   }
 
   return kanji.hanViet ? `[${capitalizeHanViet(kanji.hanViet)}]` : null;

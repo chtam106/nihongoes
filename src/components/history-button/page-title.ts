@@ -12,30 +12,25 @@ import {
 } from '@/constants/listening/paths.ts';
 import { MOCK_TEST_IDS, isMockLevel } from '@/constants/mock-tests/paths.ts';
 import type { TranslateFn } from '@/i18n/language-context.ts';
-import type { Locale } from '@/types/i18n.ts';
 
-/** Pages saved before the site became Vietnamese only may still hold a `/vi` prefix. */
-const LOCALE_PREFIX = /^\/(en|vi)(?=\/|$)/;
 const LESSON = /^lesson-(\d+)$/;
 
-/** The path without locale prefix, query or hash: `/vi/n5/lesson-2?x#y` -> `/n5/lesson-2`. */
+/** The path without query or hash: `/n5/lesson-2?x#y` -> `/n5/lesson-2`. */
 export function barePath(path: string): string {
-  return path.split(/[?#]/)[0].replace(LOCALE_PREFIX, '') || '/';
+  return path.split(/[?#]/)[0] || '/';
 }
 
-function trackName(slug: string, locale: Locale): string | undefined {
-  return KANJI_TRACK_META.find((track) => track.slug === slug)?.name[locale];
+function trackName(slug: string): string | undefined {
+  return KANJI_TRACK_META.find((track) => track.slug === slug)?.name;
 }
 
 /** Built-in flashcard collection ids: `default-n5-lesson-3`, `default-grade-1-lesson-2`, ... */
-function collectionLabel(id: string, t: TranslateFn, locale: Locale): string | undefined {
+function collectionLabel(id: string, t: TranslateFn): string | undefined {
   const lesson = /^default-(.+)-lesson-(\d+)$/.exec(id);
 
   if (lesson) {
     const [, owner, number] = lesson;
-    const ownerLabel = isCourseLevel(owner)
-      ? `JLPT ${owner.toUpperCase()}`
-      : trackName(owner, locale);
+    const ownerLabel = isCourseLevel(owner) ? `JLPT ${owner.toUpperCase()}` : trackName(owner);
 
     return ownerLabel && `${ownerLabel} - ${t('course.lessonLabel', { number })}`;
   }
@@ -89,7 +84,7 @@ function courseLabels(segments: string[], t: TranslateFn): string[] {
   return labels;
 }
 
-function kanjiLabels(segments: string[], t: TranslateFn, locale: Locale): string[] {
+function kanjiLabels(segments: string[], t: TranslateFn): string[] {
   const [, track, page, practice] = segments;
 
   if (!track) {
@@ -100,7 +95,7 @@ function kanjiLabels(segments: string[], t: TranslateFn, locale: Locale): string
     return page === 'quiz' ? [t('kanji.radicalsQuizTitle')] : [t('nav.pages.radicals')];
   }
 
-  const name = trackName(track, locale);
+  const name = trackName(track);
 
   if (!name) {
     return [t('home.kanjiTitle')];
@@ -209,19 +204,19 @@ function mockTestLabels(segments: string[], t: TranslateFn): string[] {
   return labels;
 }
 
-function flashcardLabels(segments: string[], t: TranslateFn, locale: Locale): string[] {
+function flashcardLabels(segments: string[], t: TranslateFn): string[] {
   const [, page] = segments;
-  const collection = page ? collectionLabel(page, t, locale) : undefined;
+  const collection = page ? collectionLabel(page, t) : undefined;
 
   return collection ? [t('flashcards.title'), collection] : [t('flashcards.title')];
 }
 
 /**
  * A readable title for a saved page, worked out from its URL alone, as a
- * breadcrumb: `/vi/n5/lesson-2/grammar` -> `JLPT N5 / Bài 2 / Luyện ngữ pháp`.
+ * breadcrumb: `/n5/lesson-2/grammar` -> `JLPT N5 / Bài 2 / Luyện ngữ pháp`.
  * Parts it does not recognise are left out.
  */
-export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale): string {
+export function pageTitleFromPath(path: string, t: TranslateFn): string {
   const segments = barePath(path).split('/').filter(Boolean);
   const [first] = segments;
   let labels: string[];
@@ -231,7 +226,7 @@ export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale):
   } else if (isCourseLevel(first)) {
     labels = courseLabels(segments, t);
   } else if (first === 'kanji') {
-    labels = kanjiLabels(segments, t, locale);
+    labels = kanjiLabels(segments, t);
   } else if (first === 'alphabet') {
     labels = alphabetLabels(segments, t);
   } else if (first === 'practice') {
@@ -241,7 +236,7 @@ export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale):
   } else if (first === 'mock-test') {
     labels = mockTestLabels(segments, t);
   } else if (first === 'flashcards') {
-    labels = flashcardLabels(segments, t, locale);
+    labels = flashcardLabels(segments, t);
   } else if (first === 'vocabulary') {
     labels = [t('course.vocabIndexHeading')];
   } else if (first === 'review') {

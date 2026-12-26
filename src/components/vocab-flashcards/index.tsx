@@ -43,7 +43,7 @@ import {
   FlashcardSettingsDialog,
   useFlashcardLayout
 } from '@/components/flashcard-settings-dialog';
-import { LocaleLink } from '@/components/locale-link';
+import { AppLink } from '@/components/app-link';
 import { RadicalInfoLines } from '@/components/radical-info-lines';
 import { SpeakButton } from '@/components/speak-button';
 import { VocabHeadword } from '@/components/vocab-headword';
@@ -55,7 +55,6 @@ import {
   WordKanjiGlossList
 } from '@/components/kanji-gloss';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
-import type { Locale } from '@/types/i18n.ts';
 import { FONT_FAMILY_JP, preloadFontsFor } from '@/theme/fonts.ts';
 import { shownJapanese } from '@/utils/japanese-display.ts';
 import { cardVoice } from '@/constants/voicevox.ts';
@@ -157,7 +156,7 @@ function japaneseFaceSx(type?: FlashcardCardType, kanjiWord = false) {
 
 type FlashcardFaceProps = {
   item: FlashcardItem;
-  locale: Locale;
+
   side: FlashcardFront;
   type: FlashcardCardType;
   /** Set on a grammar card: its pattern goes under the Japanese sentence. */
@@ -174,7 +173,7 @@ type FlashcardFaceProps = {
 
 function FlashcardFace({
   item,
-  locale,
+
   side,
   type,
   grammar,
@@ -219,7 +218,7 @@ function FlashcardFace({
     // A glyph two radicals share (阝) says which one the card asks, on the front face only.
     const glyphNote =
       isFront && item.radicalNumber
-        ? getRadicalByNumber(item.radicalNumber)?.variantNotes?.[item.kana]?.[locale]
+        ? getRadicalByNumber(item.radicalNumber)?.variantNotes?.[item.kana]
         : undefined;
 
     if (glyphNote) {
@@ -242,7 +241,7 @@ function FlashcardFace({
 
   // A grammar sentence may end in a note on its nuance, "(...)". It helps recall the Japanese, so it shows
   // only when the meaning is the front face, on its own quieter line; as the answer the sentence stands alone.
-  const noteMatch = grammar ? /^(.*\S)\s+\(([^()]+)\)$/.exec(item.meaning[locale]) : null;
+  const noteMatch = grammar ? /^(.*\S)\s+\(([^()]+)\)$/.exec(item.meaning) : null;
   // As the front face, a loanword's meaning hides its English source word, which would give the
   // katakana away; as the answer it shows in full.
   // Likewise the word itself, when an example in its meaning uses it, shows as ～.
@@ -250,15 +249,11 @@ function FlashcardFace({
   const meaningText = isFront
     ? withoutHanViet(
         grammar
-          ? item.meaning[locale]
-          : withoutAnswer(
-              item.kana,
-              item.kanji,
-              withoutSourceWord(item.kana, item.meaning[locale])
-            ),
+          ? item.meaning
+          : withoutAnswer(item.kana, item.kanji, withoutSourceWord(item.kana, item.meaning)),
         hanVietPrefixed
       )
-    : item.meaning[locale];
+    : item.meaning;
   const showNote = Boolean(noteMatch) && isFront;
   const sentence = (
     <Typography
@@ -445,7 +440,7 @@ function FitToCard({ fitKey, children }: FitToCardProps) {
 
 type FlipCardProps = {
   item: FlashcardItem;
-  locale: Locale;
+
   front: FlashcardFront;
   type: FlashcardCardType;
   /** Set on a grammar card. */
@@ -460,7 +455,7 @@ type FlipCardProps = {
 
 export function FlipCard({
   item: rawItem,
-  locale,
+
   front,
   type,
   grammar,
@@ -478,10 +473,7 @@ export function FlipCard({
   const item = singleHanViet
     ? {
         ...rawItem,
-        meaning: {
-          ...rawItem.meaning,
-          vi: formatExampleMeaning(rawItem.meaning.vi, singleHanViet)
-        }
+        meaning: formatExampleMeaning(rawItem.meaning, singleHanViet)
       }
     : rawItem;
   const hanVietPrefixed = type === 'kanji' || Boolean(kanjiWord) || Boolean(singleHanViet);
@@ -506,17 +498,14 @@ export function FlipCard({
   // unless one of its kanji has no Hán-Việt there: then the word's line stays.
   const hasKanjiList = useKanjiListHasHanViet(glossWord);
   const movedHanViet =
-    front === 'meaning' && !hasKanjiList
-      ? hanVietOf(item.meaning[locale], hanVietPrefixed)
-      : undefined;
+    front === 'meaning' && !hasKanjiList ? hanVietOf(item.meaning, hanVietPrefixed) : undefined;
   // Likewise a loanword's English source word, hidden on the meaning front, shows under the word.
   const movedSourceWord =
-    front === 'meaning' && !grammar ? sourceWordOf(item.kana, item.meaning[locale]) : undefined;
+    front === 'meaning' && !grammar ? sourceWordOf(item.kana, item.meaning) : undefined;
   const movedLine = movedHanViet ? `[${movedHanViet}]` : movedSourceWord;
   const backFace = (
     <FlashcardFace
       item={item}
-      locale={locale}
       side={back}
       type={type}
       grammar={grammar}
@@ -526,14 +515,7 @@ export function FlipCard({
     />
   );
   // Anything that changes what a face shows, so it fits its text again.
-  const fitKey = [
-    locale,
-    type,
-    item.kanji,
-    item.kana,
-    item.meaning[locale],
-    readingOnMeaningFace
-  ].join('|');
+  const fitKey = [type, item.kanji, item.kana, item.meaning, readingOnMeaningFace].join('|');
 
   // The face showing takes the mouse so its text can be selected; the hidden one stays out of the way.
   const shownFace = flipped ? 'back' : 'front';
@@ -643,7 +625,6 @@ export function FlipCard({
         <FitToCard fitKey={`${fitKey}|${front}|front`}>
           <FlashcardFace
             item={item}
-            locale={locale}
             side={front}
             type={type}
             grammar={grammar}
@@ -750,7 +731,7 @@ type FlashcardStageProps = {
   card: VocabFlashcard;
   /** Changes with every new card, so the card slides in and starts unflipped. */
   position: number;
-  locale: Locale;
+
   front: FlashcardFront;
   flipped: boolean;
   onFlip: (flipped: boolean) => void;
@@ -771,14 +752,12 @@ type FlashcardStageProps = {
 };
 
 /** Everything a card's faces can show, for preloading its font subsets. */
-function cardFaceText(card: VocabFlashcard, locale: Locale) {
+function cardFaceText(card: VocabFlashcard) {
   const item = cardItem(card);
   const variants = item.radicalNumber
     ? getRadicalByNumber(item.radicalNumber)?.variants
     : undefined;
-  return [item.kanji, item.kana, item.meaning[locale], item.variantOf, ...(variants ?? [])].join(
-    ''
-  );
+  return [item.kanji, item.kana, item.meaning, item.variantOf, ...(variants ?? [])].join('');
 }
 
 /** True when a key press belongs to a field or a focused control, not to the card. */
@@ -802,7 +781,7 @@ export function isOwnKeyTarget(target: EventTarget | null, key: string) {
 export function FlashcardStage({
   card,
   position,
-  locale,
+
   front,
   flipped,
   onFlip,
@@ -816,9 +795,7 @@ export function FlashcardStage({
   upcoming
 }: FlashcardStageProps) {
   const { t } = useTranslation();
-  const preloadText = [card, ...(upcoming ?? [])]
-    .map((next) => cardFaceText(next, locale))
-    .join('');
+  const preloadText = [card, ...(upcoming ?? [])].map((next) => cardFaceText(next)).join('');
 
   useEffect(() => {
     preloadFontsFor(preloadText);
@@ -884,8 +861,8 @@ export function FlashcardStage({
   // D reads the card aloud, like the speaker; C and G open ChatGPT and Google Translate, like their buttons.
   const askText = item.kanji ?? item.kana;
   // The card's meaning (and a kanji's components) for ChatGPT to compare with what it knows; kana have none.
-  const askMeaning = MEANING_CHECK_TYPES.has(card.type) ? item.meaning[locale] : undefined;
-  const askParts = item.askParts?.[locale];
+  const askMeaning = MEANING_CHECK_TYPES.has(card.type) ? item.meaning : undefined;
+  const askParts = item.askParts;
   const askContext = useMemo<AskContext>(
     () => ({
       meaning: askMeaning,
@@ -930,7 +907,7 @@ export function FlashcardStage({
       }
 
       if (key === 'g') {
-        openOutsideUrl(googleTranslateUrl(askText, locale));
+        openOutsideUrl(googleTranslateUrl(askText));
         return;
       }
 
@@ -947,7 +924,7 @@ export function FlashcardStage({
     window.addEventListener('keydown', onKeyDown);
 
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [speech, voice, askText, askContext, locale, grammar, card.type]);
+  }, [speech, voice, askText, askContext, grammar, card.type]);
 
   // The settings button's modal holds the card settings.
   const swapSides = onFrontChange && {
@@ -1014,7 +991,6 @@ export function FlashcardStage({
         >
           <FlipCard
             item={cardItem(leaving.card)}
-            locale={locale}
             front={leaving.front}
             type={leaving.card.type}
             grammar={leaving.card.grammar}
@@ -1050,7 +1026,6 @@ export function FlashcardStage({
       >
         <FlipCard
           item={item}
-          locale={locale}
           front={front}
           type={card.type}
           grammar={card.grammar}
@@ -1065,7 +1040,7 @@ export function FlashcardStage({
             collectionId); a review page or a custom collection mixes lessons. */}
         {card.lesson && !(browseOnly && !collectionId) && layout.showLessonLabel && (
           <Typography
-            component={LocaleLink}
+            component={AppLink}
             to={card.lesson.path}
             target="_blank"
             rel="noopener"
@@ -1131,7 +1106,7 @@ export function FlashcardStage({
             aria-label={t('flashcards.contextGoogleTranslate')}
             onClick={(event) => {
               event.stopPropagation();
-              openOutsideUrl(googleTranslateUrl(askText, locale));
+              openOutsideUrl(googleTranslateUrl(askText));
             }}
           >
             <TranslateOutlined fontSize="inherit" />

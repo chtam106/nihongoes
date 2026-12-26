@@ -227,11 +227,11 @@ function withSpeakerNames(lines: string[], lesson: Lesson): string[] {
 function readingScreens(lesson: Lesson): string[] {
   return (lesson.reading ?? []).flatMap((passage) => [
     `# Luyện đọc hiểu: ${shownMarkup(passage.titleJa)}`,
-    passage.title.vi,
-    ...passage.lines.flatMap((line) => [shownMarkup(line.ja), line.meaning.vi]),
+    passage.title,
+    ...passage.lines.flatMap((line) => [shownMarkup(line.ja), line.meaning]),
     ...passage.questions.flatMap((question, index) => [
-      `${index + 1}. ${shownMarkup(question.ja)} ${question.question.vi}`,
-      ...question.choices.map((choice) => `- ${shownMarkup(choice.ja)} ${choice.label.vi}`)
+      `${index + 1}. ${shownMarkup(question.ja)} ${question.question}`,
+      ...question.choices.map((choice) => `- ${shownMarkup(choice.ja)} ${choice.label}`)
     ])
   ]);
 }
@@ -253,7 +253,7 @@ function exercisesOf(lesson: Lesson): { screen: string[]; key: string[] } {
     choices.splice(place, 0, cloze.answer);
     screen.push(
       `${index + 1}. ${shownMarkup(cloze.before)} ____ ${shownMarkup(cloze.after)}`,
-      `(${cloze.meaning.vi})`,
+      `(${cloze.meaning})`,
       ...choices.map((choice, at) => `${'ABCD'[at]}. ${shownMarkup(choice)}`)
     );
     key.push(`${index + 1}. ${'ABCD'[place]} ${toSurface(cloze.answer)}`);
@@ -261,7 +261,7 @@ function exercisesOf(lesson: Lesson): { screen: string[]; key: string[] } {
   screen.push('# Viết câu');
   key.push('# Viết câu');
   sentences.forEach(({ prompt, ja }, index) => {
-    screen.push(`${index + 1}. ${prompt.vi}`);
+    screen.push(`${index + 1}. ${prompt}`);
     key.push(`${index + 1}. ${toSurface(ja)}`);
   });
   return { screen, key };
@@ -445,29 +445,25 @@ if (values.decode) {
     .catch(() => chromium.launch({ channel: 'msedge' }));
   mkdirSync(join(outDir, 'original'), { recursive: true });
 
-  const locale = 'vi';
   const writeLessons = async () => {
     const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await context.newPage();
-    // `/vi` works on every build: the Vietnamese-only site redirects it to the root.
-    const base = '/vi';
-    mkdirSync(join(outDir, locale), { recursive: true });
+    mkdirSync(join(outDir), { recursive: true });
 
     for (const lesson of lessons) {
       const level = lesson.number > 25 ? 'n4' : 'n5';
-      const path = `${base}/${level}/${lesson.id}`;
+      const path = `/${level}/${lesson.id}`;
       const lines = withSpeakerNames(await screenOf(page, path, values.url), lesson);
       // Pages the lesson sends the learner to: its guides, then its reading practice.
       const guides = lesson.grammar.flatMap((point) => (point.link ? [point.link.href] : []));
-      for (const href of new Set(guides))
-        lines.push(...(await screenOf(page, base + href, values.url)));
+      for (const href of new Set(guides)) lines.push(...(await screenOf(page, href, values.url)));
       lines.push(...readingScreens(lesson));
 
       const name = `lesson-${String(lesson.number).padStart(2, '0')}.txt`;
       const number = (line: string, index: number) => `[${lesson.number}.${index + 1}] ${line}`;
-      writeFileSync(join(outDir, 'original', `${locale}-${name}`), lines.map(number).join('\n'));
+      writeFileSync(join(outDir, 'original', `-${name}`), lines.map(number).join('\n'));
       writeFileSync(
-        join(outDir, locale, name),
+        join(outDir, name),
         lines.map((line, index) => number(encode(withWordBreaks(line)), index)).join('\n')
       );
     }
@@ -476,7 +472,7 @@ if (values.decode) {
     if (exam) {
       const text = readFileSync(exam, 'utf8');
       writeFileSync(
-        join(outDir, locale, 'exam.txt'),
+        join(outDir, 'exam.txt'),
         text.replace(/‹([^›]*)›/g, (_, japanese: string) => encode(japanese))
       );
     }

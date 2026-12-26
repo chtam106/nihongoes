@@ -37,7 +37,7 @@ export function GrammarExampleSentence({ example }: GrammarExampleSentenceProps)
 }
 
 function ExampleSentence({ example }: GrammarExampleSentenceProps) {
-  const { t, locale } = useTranslation();
+  const { t } = useTranslation();
   const [preferences] = useUserPreferences();
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
   const spoken = rubyPlain(example.ja);
@@ -72,7 +72,7 @@ function ExampleSentence({ example }: GrammarExampleSentenceProps) {
       </SpeakableSurface>
       {showTranslation && (
         <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.35 }}>
-          {example.meaning[locale]}
+          {example.meaning}
         </Typography>
       )}
     </Box>

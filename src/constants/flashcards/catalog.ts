@@ -8,7 +8,6 @@ import {
   type FlashcardCardType
 } from '@/constants/flashcards/collections.ts';
 import type {
-  ViText,
   CourseLevel,
   GrammarExample,
   GrammarPoint,
@@ -164,7 +163,7 @@ export type FlashcardItem = {
   speech?: string;
   /** Per-kanji ruby for the kanji form (or the sentence), in surface order. */
   ruby?: RubySegment[];
-  meaning: ViText;
+  meaning: string;
 } /** On a course vocab or phrase card: tells a one-word phrase (定食) from a set expression. */ & Partial<
   Pick<VocabItem, 'partOfSpeech'>
 > & {
@@ -173,7 +172,7 @@ export type FlashcardItem = {
     /** On a radical card (and its variants): the Kangxi number, so the meaning face can show the radical card lines. */
     radicalNumber?: number;
     /** On a kanji card: its components, for the ChatGPT prompt to compare (`kanjiPartsAskText`). */
-    askParts?: ViText;
+    askParts?: string;
     /** On a kanji card: the kanji is no word on its own (学), so there is nothing to read aloud. */
     notAWord?: true;
     /** On a kanji card: its readings, for the ChatGPT prompt (`kanjiReadingsAskContext`). */
@@ -283,7 +282,7 @@ export function studyFlashcards(
       cards.push({
         id: card.id,
         type: 'phrase',
-        item: { kana: card.text, meaning: { vi: meaning } }
+        item: { kana: card.text, meaning: meaning }
       });
       continue;
     }

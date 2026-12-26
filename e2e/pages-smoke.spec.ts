@@ -153,22 +153,6 @@ test.describe('pages render content, not the error boundary', () => {
   }
 });
 
-test.describe('links from when the site had two languages', () => {
-  for (const [old, now] of [
-    ['/vi', '/'],
-    ['/vi/n5/lesson-1?x=1', '/n5/lesson-1?x=1'],
-    ['/en/kanji', '/kanji'],
-    ['/vi/n4/vocabulary', '/vocabulary']
-  ]) {
-    test(`${old} goes to ${now}`, async ({ page }) => {
-      await page.goto(old!);
-      const { pathname, search } = new URL(page.url());
-
-      expect(pathname + search).toBe(now);
-    });
-  }
-});
-
 test.describe('coverage & fallbacks', () => {
   test('every page type in the sitemap has a representative smoke test', async ({ request }) => {
     const covered = new Set(REPRESENTATIVE_PAGES.map((sample) => routeType(sample.path)));

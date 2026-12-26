@@ -16,7 +16,7 @@ import SwapHorizOutlinedIcon from '@mui/icons-material/SwapHorizOutlined';
 import TranslateOutlinedIcon from '@mui/icons-material/TranslateOutlined';
 import type { SvgIconProps } from '@mui/material';
 import { Heading } from '@/components/heading';
-import { LocaleLink as RouterLink } from '@/components/locale-link';
+import { AppLink as RouterLink } from '@/components/app-link';
 import { Box, Card, CardActionArea, CardContent, Stack, Typography } from '@mui/material';
 import { interactiveSurfaceSx } from '@/theme/surfaces.ts';
 

@@ -2,17 +2,17 @@ import { describe, expect, it } from 'vitest';
 import { latestLessonPerKind, sanitizeCurrentLessonStore } from './store.ts';
 
 const entry = {
-  course: { vi: 'JLPT N5' },
+  course: 'JLPT N5',
   lessonId: 'lesson-3',
   number: 3,
-  title: { vi: 'Địa điểm' },
+  title: 'Địa điểm',
   path: '/n5/lesson-3',
   at: 100
 };
 
 const kanjiEntry = {
   ...entry,
-  course: { vi: 'Kanji lớp 1' },
+  course: 'Kanji lớp 1',
   path: '/kanji/grade-1/lesson-3'
 };
 
@@ -30,9 +30,17 @@ describe('sanitizeCurrentLessonStore', () => {
         'N 5': entry,
         n4: { ...entry, number: '3' },
         n5: { ...entry, path: '//evil.example' },
-        'kanji:grade-2': { ...entry, title: 'Địa điểm' }
+        'kanji:grade-2': { ...entry, title: 5 }
       })
     ).toEqual({});
+  });
+
+  it('reads names an older build kept as { vi }', () => {
+    expect(
+      sanitizeCurrentLessonStore({
+        n5: { ...entry, course: { vi: entry.course }, title: { vi: entry.title } }
+      })
+    ).toEqual({ n5: { ...entry, trackKey: 'n5' } });
   });
 
   it('falls back to empty for non-objects', () => {

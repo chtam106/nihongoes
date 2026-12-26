@@ -1,5 +1,5 @@
 /**
- * Heuristic audit for unnatural Vietnamese in course, kanji, listening and mock test content (vi: fields).
+ * Heuristic audit for unnatural Vietnamese in course, kanji, listening and mock test content (every string in the data files; the rules only match Vietnamese).
  * Run: node scripts/audit-vi.mjs
  */
 import fs from 'fs';
@@ -62,16 +62,16 @@ function walk(dir, out = []) {
   return out;
 }
 
-function extractViStrings(text) {
+function extractStrings(text) {
   const hits = [];
-  const re = /\bvi:\s*'((?:\\'|[^'])*)'/g;
-  let m;
-  while ((m = re.exec(text)) !== null) {
-    hits.push({ index: m.index, value: m[1].replace(/\\'/g, "'") });
-  }
-  const reDq = /\bvi:\s*"((?:\\"|[^"])*)"/g;
-  while ((m = reDq.exec(text)) !== null) {
-    hits.push({ index: m.index, value: m[1].replace(/\\"/g, '"') });
+  let offset = 0;
+  // Line by line, so an apostrophe in a comment cannot pair up with a quote further down.
+  for (const line of text.split('\n')) {
+    for (const m of line.matchAll(/'((?:\\.|[^'\\])*)'|"((?:\\.|[^"\\])*)"|`((?:\\.|[^`\\])*)`/g)) {
+      const value = (m[1] ?? m[2] ?? m[3]).replace(/\\(['"`])/g, '$1');
+      hits.push({ index: offset + m.index, value });
+    }
+    offset += line.length + 1;
   }
   return hits;
 }
@@ -85,7 +85,7 @@ const findings = [];
 
 for (const file of files) {
   const text = fs.readFileSync(file, 'utf8');
-  const strings = extractViStrings(text);
+  const strings = extractStrings(text);
   for (const { index, value } of strings) {
     for (const rule of RULES) {
       rule.re.lastIndex = 0;
@@ -95,7 +95,7 @@ for (const file of files) {
           line: lineOf(text, index),
           rule: rule.id,
           hint: rule.hint,
-          vi: value
+          text: value
         });
       }
     }
@@ -112,6 +112,6 @@ if (findings.length === 0) {
 console.log(`Found ${findings.length} issue(s):\n`);
 for (const f of findings) {
   console.log(`${f.file}:${f.line} [${f.rule}] ${f.hint}`);
-  console.log(`  ${f.vi}\n`);
+  console.log(`  ${f.text}\n`);
 }
 process.exit(1);

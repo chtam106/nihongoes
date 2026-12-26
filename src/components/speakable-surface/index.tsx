@@ -16,8 +16,8 @@ import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import { askDataAttributes, type AskContext } from '@/features/flashcards/study-menu.ts';
 
 type SpeakableSurfaceProps = {
-  /** Japanese text spoken when the whole surface is activated. */
-  text: string;
+  /** Japanese text spoken when the whole surface is activated; null leaves a plain, silent surface. */
+  text: string | null;
   sx?: SxProps<Theme>;
   /** Text the study menu (ChatGPT, Google Translate) asks about when opened on this surface. */
   askText?: string;
@@ -42,8 +42,9 @@ export function SpeakableSurface({
   children
 }: SpeakableSurfaceProps) {
   const { t } = useTranslation();
-  const canSpeak = useSpeechEnabled();
-  const spokenText = formatJapaneseDisplay(text);
+  const speechEnabled = useSpeechEnabled();
+  const canSpeak = speechEnabled && text !== null;
+  const spokenText = formatJapaneseDisplay(text ?? '');
   const sxOverrides = Array.isArray(sx) ? sx : [sx];
   const handleSpeak = useCallback(() => speakJapanese(spokenText, voice), [spokenText, voice]);
   const speechClick = useSpeechClickHandler(handleSpeak);
@@ -51,7 +52,7 @@ export function SpeakableSurface({
 
   return (
     <Paper
-      ref={preloadRef}
+      ref={text === null ? undefined : preloadRef}
       elevation={0}
       {...askDataAttributes(askText, askContext)}
       role={canSpeak ? 'button' : undefined}

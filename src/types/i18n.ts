@@ -1,6 +1,3 @@
-/** The site is Vietnamese only (per the user's choice). */
-export type Locale = 'vi';
-
 /** Interpolation params passed to the `t()` translate function. */
 export type TranslationParams = Record<string, string | number>;
 

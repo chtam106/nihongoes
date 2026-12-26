@@ -33,20 +33,18 @@ describe('adjacentDefaultCollections', () => {
   ];
 
   it('stays inside the same group and hides the missing end', () => {
-    expect(
-      adjacentDefaultCollections(collections, 'default-n5-lesson-1', 'vi').previous
-    ).toBeNull();
-    expect(adjacentDefaultCollections(collections, 'default-n5-lesson-1', 'vi').next?.id).toBe(
+    expect(adjacentDefaultCollections(collections, 'default-n5-lesson-1').previous).toBeNull();
+    expect(adjacentDefaultCollections(collections, 'default-n5-lesson-1').next?.id).toBe(
       'default-n5-lesson-2'
     );
-    expect(adjacentDefaultCollections(collections, 'default-n5-lesson-2', 'vi').next).toBeNull();
-    expect(adjacentDefaultCollections(collections, 'default-hiragana', 'vi').next?.id).toBe(
+    expect(adjacentDefaultCollections(collections, 'default-n5-lesson-2').next).toBeNull();
+    expect(adjacentDefaultCollections(collections, 'default-hiragana').next?.id).toBe(
       'default-katakana'
     );
-    expect(adjacentDefaultCollections(collections, 'default-katakana', 'vi').previous?.id).toBe(
+    expect(adjacentDefaultCollections(collections, 'default-katakana').previous?.id).toBe(
       'default-hiragana'
     );
-    expect(adjacentDefaultCollections(collections, 'custom-1', 'vi')).toEqual({
+    expect(adjacentDefaultCollections(collections, 'custom-1')).toEqual({
       previous: null,
       next: null
     });
@@ -55,10 +53,11 @@ describe('adjacentDefaultCollections', () => {
 
 describe('groupDefaultCollections', () => {
   it('orders JLPT lessons by lesson number within N5', () => {
-    const grouped = groupDefaultCollections(
-      [stub('default-n5-lesson-3'), stub('default-n5-lesson-1'), stub('default-n5-lesson-2')],
-      'vi'
-    );
+    const grouped = groupDefaultCollections([
+      stub('default-n5-lesson-3'),
+      stub('default-n5-lesson-1'),
+      stub('default-n5-lesson-2')
+    ]);
 
     expect(grouped).toHaveLength(1);
     expect(grouped[0]?.collections.map((c) => c.id)).toEqual([
@@ -74,7 +73,7 @@ describe('groupDefaultCollections', () => {
     const all = [...light.collections, ...kanji.collections].map((collection) =>
       stub(collection.id)
     );
-    const keys = groupDefaultCollections(all, 'vi').map((group) => group.key);
+    const keys = groupDefaultCollections(all).map((group) => group.key);
 
     expect(keys.indexOf('alphabet')).toBeLessThan(keys.indexOf('n5'));
     expect(keys.indexOf('n5')).toBeLessThan(keys.indexOf('n4'));

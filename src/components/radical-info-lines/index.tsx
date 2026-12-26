@@ -47,9 +47,9 @@ export function RadicalInfoLines({
   showVariants = false,
   shownGlyph
 }: RadicalInfoLinesProps) {
-  const { locale, t } = useTranslation();
+  const { t } = useTranslation();
   const hanViet = capitalizeHanViet(radical.hanViet);
-  const componentMeaning = formatRadicalComponentMeaning(radical, locale);
+  const componentMeaning = formatRadicalComponentMeaning(radical);
   const variants = showVariants
     ? (radical.variants ?? []).filter((variant) => variant !== shownGlyph)
     : [];
@@ -57,7 +57,7 @@ export function RadicalInfoLines({
   return (
     <Stack spacing={1} sx={sx}>
       {hanViet && <RadicalInfoLine label={t('kanji.radicalHanVietLabel')} text={hanViet} />}
-      <RadicalInfoLine label={t('kanji.radicalMeaningLabel')} text={radical.meaning[locale]} />
+      <RadicalInfoLine label={t('kanji.radicalMeaningLabel')} text={radical.meaning} />
       {componentMeaning && (
         <RadicalInfoLine label={t('kanji.radicalComponentMeaningLabel')} text={componentMeaning} />
       )}

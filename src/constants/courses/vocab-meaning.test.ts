@@ -7,7 +7,7 @@ describe('vocab meanings', () => {
   it('hold no furigana markup, which the page would show as braces', () => {
     const withMarkup = getAllCourseLessons().flatMap(({ lesson }) =>
       [...lesson.vocab, ...(lesson.phrases ?? [])]
-        .filter((item) => /[{|}]/.test(item.meaning.vi))
+        .filter((item) => /[{|}]/.test(item.meaning))
         .map((item) => `${lesson.id}: ${item.word}`)
     );
 
@@ -23,7 +23,7 @@ describe('reference tables', () => {
           block.kind === 'vocab' ? (block.compare?.rows ?? []).map((row) => row.note) : [];
 
         for (const text of [block.intro, ...notes]) {
-          expect(() => parseRubyText(text?.vi ?? '')).not.toThrow();
+          expect(() => parseRubyText(text ?? '')).not.toThrow();
         }
       }
     }

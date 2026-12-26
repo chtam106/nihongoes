@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
-import { usePathname } from '@/i18n/navigation.tsx';
-import { LocaleNavLink as NavLink } from '@/components/locale-link';
+import { usePathname } from 'next/navigation';
+import { AppLink as NavLink } from '@/components/app-link';
 import ExpandLessIcon from '@mui/icons-material/ExpandLess';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import {
@@ -128,7 +128,7 @@ type AppDrawerContentProps = {
 
 export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
   const logicalPathname = usePathname();
-  const { locale, t } = useTranslation();
+  const { t } = useTranslation();
   const [courseChildrenByLevel, setCourseChildrenByLevel] = useState<
     Partial<Record<CourseLevel, NavItem[]>>
   >({});
@@ -218,7 +218,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
         }}
       >
         {navGroups.map((group) => {
-          const groupLabel = group.label ? group.label[locale] : t(group.labelKey ?? '');
+          const groupLabel = group.label ?? t(group.labelKey ?? '');
           const isExpanded = expandedGroups[group.path] ?? false;
           const dynamicChildren = group.courseLevel
             ? (courseChildrenByLevel[group.courseLevel] ?? [])
@@ -395,7 +395,7 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
                             <NavItemIcon item={child} />
                           </ListItemIcon>
                           <ListItemText
-                            primary={child.label ? child.label[locale] : t(child.labelKey ?? '')}
+                            primary={child.label ?? t(child.labelKey ?? '')}
                             slotProps={{
                               primary: {
                                 variant: 'body2',

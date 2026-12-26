@@ -36,7 +36,7 @@ function FormCell({ cell }: FormCellProps) {
 
 /** Conjugation tables of a grammar point: one per word class, polite next to plain. */
 export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
-  const { t, locale } = useTranslation();
+  const { t } = useTranslation();
 
   return (
     <Box
@@ -47,13 +47,13 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
       }}
     >
       {tables.map((table) => (
-        <Box key={table.title.vi}>
+        <Box key={table.title}>
           <Typography component="h4" variant="body1" sx={{ fontWeight: 600, mb: 0.5 }}>
-            {table.title[locale]}
+            {table.title}
           </Typography>
           {table.summary && (
             <Typography variant="body1" color="text.secondary" sx={{ mb: 0.5 }}>
-              {table.summary[locale]}
+              {table.summary}
             </Typography>
           )}
           <Box
@@ -86,12 +86,12 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
               {table.rows.map((row) => (
                 <Box
                   component="tr"
-                  key={row.label.vi}
+                  key={row.label}
                   sx={{ borderBottom: 1, borderColor: 'divider' }}
                 >
                   <Box component="th" scope="row" sx={[CELL_SX, { textAlign: 'left' }]}>
                     <Typography variant="body1" component="span" color="text.secondary">
-                      {row.label[locale]}
+                      {row.label}
                     </Typography>
                   </Box>
                   <Box component="td" sx={CELL_SX}>

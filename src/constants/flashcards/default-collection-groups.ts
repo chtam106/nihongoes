@@ -3,7 +3,6 @@ import {
   type FlashcardCollection
 } from '@/constants/flashcards/collections.ts';
 import { KANJI_TRACK_META } from '@/constants/kanji/track-meta.ts';
-import type { Locale } from '@/types/i18n.ts';
 
 const KANJI_TRACK_PREFIX = /^default-(grade-[1-6]|kanken-(?:4|3|pre-2|2))-/;
 
@@ -75,7 +74,7 @@ function alphabetSortKey(collectionId: string): number {
   return 2;
 }
 
-function defaultCollectionGroupLabel(key: string, locale: Locale): string {
+function defaultCollectionGroupLabel(key: string): string {
   switch (key) {
     case 'alphabet':
       return 'Bảng chữ cái';
@@ -88,7 +87,7 @@ function defaultCollectionGroupLabel(key: string, locale: Locale): string {
     default: {
       const meta = KANJI_TRACK_META.find((track) => track.slug === key);
 
-      return meta?.name[locale] ?? key;
+      return meta?.name ?? key;
     }
   }
 }
@@ -96,8 +95,7 @@ function defaultCollectionGroupLabel(key: string, locale: Locale): string {
 /** Previous and next built-in collection in the same group. Custom ids have neither. */
 export function adjacentDefaultCollections(
   collections: readonly FlashcardCollection[],
-  collectionId: string,
-  locale: Locale
+  collectionId: string
 ): { previous: FlashcardCollection | null; next: FlashcardCollection | null } {
   const none = { previous: null, next: null };
 
@@ -106,8 +104,7 @@ export function adjacentDefaultCollections(
   }
 
   const group = groupDefaultCollections(
-    collections.filter((collection) => isDefaultCollectionId(collection.id)),
-    locale
+    collections.filter((collection) => isDefaultCollectionId(collection.id))
   ).find((item) => item.collections.some((collection) => collection.id === collectionId));
 
   if (!group) {
@@ -125,8 +122,7 @@ export function adjacentDefaultCollections(
 }
 
 export function groupDefaultCollections(
-  collections: FlashcardCollection[],
-  locale: Locale
+  collections: FlashcardCollection[]
 ): DefaultCollectionGroup[] {
   const buckets = new Map<string, FlashcardCollection[]>();
 
@@ -162,13 +158,13 @@ export function groupDefaultCollections(
 
       return (
         lessonSortKey(left.id) - lessonSortKey(right.id) ||
-        left.name.localeCompare(right.name, locale)
+        left.name.localeCompare(right.name, 'vi')
       );
     });
 
     return {
       key,
-      title: key === 'other' ? 'Khác' : defaultCollectionGroupLabel(key, locale),
+      title: key === 'other' ? 'Khác' : defaultCollectionGroupLabel(key),
       collections: groupCollections
     };
   });

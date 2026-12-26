@@ -2,7 +2,7 @@
 
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import { Box, Button, Stack, Typography } from '@mui/material';
-import { LocaleLink as RouterLink } from '@/components/locale-link';
+import { AppLink as RouterLink } from '@/components/app-link';
 import { n5Intro } from '@/constants/courses/n5/intro.ts';
 import { coursePath, lessonPath } from '@/constants/courses/levels.ts';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
@@ -11,7 +11,7 @@ import { ReferenceArticleView } from '@/features/course/reference/reference-arti
 import { useTranslation } from '@/i18n/use-translation.ts';
 
 export function N5IntroPage() {
-  const { locale, t } = useTranslation();
+  const { t } = useTranslation();
   const content = n5Intro;
 
   return (
@@ -19,11 +19,11 @@ export function N5IntroPage() {
       <Stack spacing={4}>
         <Box>
           <PageBreadcrumb
-            title={content.title[locale]}
+            title={content.title}
             items={[{ label: 'JLPT N5', to: coursePath('n5') }]}
           />
           <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
-            {content.intro[locale]}
+            {content.intro}
           </Typography>
         </Box>
 

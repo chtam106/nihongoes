@@ -14,7 +14,7 @@ import { VerbGroupSection } from '@/features/course/reference/verb-tables';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
 export function N5ReferencePage() {
-  const { locale, t } = useTranslation();
+  const { t } = useTranslation();
   const content = n5Reference;
 
   return (
@@ -22,11 +22,11 @@ export function N5ReferencePage() {
       <Stack spacing={4}>
         <Box>
           <PageBreadcrumb
-            title={content.title[locale]}
+            title={content.title}
             items={[{ label: 'JLPT N5', to: coursePath('n5') }]}
           />
           <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
-            {content.intro[locale]}
+            {content.intro}
           </Typography>
         </Box>
 

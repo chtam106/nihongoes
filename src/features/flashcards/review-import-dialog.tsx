@@ -137,7 +137,7 @@ export function ReviewImportDialog({
   onClose,
   onImported
 }: ReviewImportDialogProps) {
-  const { t, locale } = useTranslation();
+  const { t } = useTranslation();
   const { collections: allCollections } = useFlashcardCollections();
   const { store, addAll } = useFlashcardReviews();
   // Each collection keeps this page's kind of card plus the kinds it brings along (a lesson's
@@ -162,10 +162,9 @@ export function ReviewImportDialog({
     // Only built-in lessons are offered. Your own collections cannot go on the review list.
     // Words come only from the JLPT courses, not the alphabet.
     return groupDefaultCollections(
-      withCards.filter((collection) => isDefaultCollectionId(collection.id)),
-      locale
+      withCards.filter((collection) => isDefaultCollectionId(collection.id))
     ).filter((item) => kind !== 'vocab' || isCourseLevel(item.key));
-  }, [collections, kind, locale]);
+  }, [collections, kind]);
   const [savedGroups, setSavedGroups] = usePersistentState(
     REVIEW_IMPORT_GROUP_KEY,
     NO_IMPORT_GROUPS,

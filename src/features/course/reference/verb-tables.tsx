@@ -98,7 +98,7 @@ type VerbNaiTableProps = {
 };
 
 export function VerbNaiTable({ id, rows }: VerbNaiTableProps) {
-  const { locale, t } = useTranslation();
+  const { t } = useTranslation();
   const columns = [
     'referenceVerbColNai',
     'referenceVerbColTa',
@@ -148,7 +148,7 @@ export function VerbNaiTable({ id, rows }: VerbNaiTableProps) {
                     </SpeakableTableText>
                   </Box>
                   <Box component="td" sx={{ py: 1, px: 1.5, verticalAlign: 'top' }}>
-                    <Typography variant="body1">{row.meaning[locale]}</Typography>
+                    <Typography variant="body1">{row.meaning}</Typography>
                   </Box>
                   <Box component="td" sx={{ py: 1, px: 1.5, verticalAlign: 'top' }}>
                     <Typography variant="body1" sx={{ fontVariantNumeric: 'tabular-nums' }}>

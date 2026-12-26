@@ -7,18 +7,13 @@ paths:
 # Page folder structure
 
 The app is a Next.js App Router project deployed on a server (Vercel). The App
-Router lives in `src/app/` (with `src/proxy.ts` - the file convention formerly
-called `middleware.ts`, renamed in Next 16 - and `src/instrumentation-client.ts`). Routing is **file-based** under
-`src/app/[locale]/**`: each route has a `page.tsx` that exports
-`generateStaticParams` (pre-renders every page), `generateMetadata` (per-page
-SEO via `@/i18n/seo-meta`), and `export const dynamicParams = false`. i18n is
-next-intl driven from `src/i18n/routing.ts`: `src/proxy.ts`
-(`createMiddleware`) serves the root URLs from the `[locale]` segment, whose only
-value is `vi` (the site is Vietnamese only, per the user's choice; old `/vi/*` and `/en/*`
-links redirect in `next.config.ts`); `app/[locale]/layout.tsx` renders `<html lang>`
-
-- `NextIntlClientProvider` from the `[locale]` segment (root `app/layout.tsx` is a
-  passthrough).
+Router lives in `src/app/` (with `src/instrumentation-client.ts`). Routing is
+**file-based**: each route has a `page.tsx` that exports `generateMetadata`
+(per-page SEO via `@/i18n/seo-meta`); a route with dynamic segments also exports
+`generateStaticParams` (pre-renders every page) and
+`export const dynamicParams = false`. The site is Vietnamese only, so there is no
+`[locale]` segment and no middleware (see `navigation.md`); `app/layout.tsx`
+renders the document, `NextIntlClientProvider` and the app chrome.
 
 ## Where view code lives (colocation - IMPORTANT)
 
@@ -27,8 +22,7 @@ tree:
 
 - **Server Component pages** (static, presentational: home, hubs) inline the view
   directly in `page.tsx` (`async` component, translations via
-  `getTranslations`/`getLocale` from `next-intl/server`; prime the locale with
-  `primePageLocale(params)` from `@/i18n/server` so SSG is preserved).
+  `getTranslations` from `next-intl/server`).
 - **Client Component pages** (interactive: quizzes, charts, writing, lessons) put
   the view in a colocated `_components/` folder next to `page.tsx` (Next treats
   `_`-prefixed folders as private / non-routable). `page.tsx` (server) imports it
@@ -39,32 +33,24 @@ tree:
   `course/shared`, the whole `alphabet/exercise/*` helper set) stay in
   `src/features/<feature>/` and are imported via the `@/features/...` alias. They
   live here (not in `app/_components`) because the ESLint `no-restricted-imports`
-  ban on `../` makes cross-route colocated imports impractical (`@/app/[locale]/...`
+  ban on `../` makes cross-route colocated imports impractical (`@/app/...`
   is ugly), and non-app code (constants, scripts) must not depend on `app/`.
 - **Globally reusable UI** stays in `src/components/<name>/index.tsx`; shared
   data/logic imported by non-app code stays in `src/constants` / `src/utils`
   (e.g. `src/constants/gojuon.ts`, `src/components/alphabet-chart`).
 
-Views read route params via `useParams` from `@/i18n/navigation`.
+Views read route params via `useParams` from `next/navigation`.
 
-## Locale prefix + hydration (IMPORTANT gotcha, cost a prod outage)
+## Hydration (IMPORTANT gotcha, cost a prod outage)
 
-At build/SSR time pages render under the INTERNAL `/vi/...` path (the
-proxy rewrite), but on the client the URL is the clean `/x`. So any RENDERED
-output derived from `usePathname()`/`useLocation().pathname` (active-nav
-`selected` state, expanded groups, links) MUST use `usePathname` from
-`@/i18n/navigation`, which strips the prefix, never the one from `next/navigation`. If `/vi`
-is left in place, SSR output differs from the client and React throws a
-hydration mismatch (#418) that - via the global `window 'error'` listener in
-`ErrorBoundary` - trips the error fallback on EVERY non-home page (home
-has no matching nav group so it slips through). This ONLY reproduces in a
-PRODUCTION build (`next build` prerenders at `/vi/...`), never in `next dev` - so
-validate page health against a prod build, not dev.
+Rendered output must be the same on the server and in the browser. A mismatch
+(React #418) may only show in a PRODUCTION build, so validate page health
+against a prod build, not dev.
 
 CAVEAT: `ErrorBoundary` (`src/components/error-boundary`) also attaches a GLOBAL
 `window 'error'` / `unhandledrejection` listener, so ANY uncaught error on the
 page (even one React would recover from) flips it to the full-screen fallback.
-This is what amplified the small hydration mismatch above into every page
+This is what once amplified a small hydration mismatch into every page
 showing the fallback. Keep this in mind when debugging "whole page is the error
 screen"; a future improvement is to make the boundary rely on
 `getDerivedStateFromError`/`componentDidCatch` instead of the broad global listener.
@@ -90,23 +76,23 @@ screen"; a future improvement is to make the boundary rely on
 | Route                                            | View                                                                 |
 | ------------------------------------------------ | -------------------------------------------------------------------- |
 | `/`, `/alphabet`, `/alphabet/exercise`, `/kanji` | inlined in that route's `page.tsx` (Server Component)                |
-| `/alphabet/hiragana`                             | `src/app/[locale]/alphabet/hiragana/_components/hiragana-chart.tsx`  |
+| `/alphabet/hiragana`                             | `src/app/alphabet/hiragana/_components/hiragana-chart.tsx`           |
 | `/alphabet/katakana`                             | `.../alphabet/katakana/_components/katakana-chart.tsx`               |
 | `/alphabet/combined`                             | `.../alphabet/combined/_components/combined-chart.tsx`               |
 | `/alphabet/exercise/<kind>`                      | `.../alphabet/exercise/<kind>/_components/<kind>-exercise.tsx`       |
-| `/:level`                                        | `src/app/[locale]/[jlptLevel]/_components/course-page.tsx`           |
+| `/:level`                                        | `src/app/[jlptLevel]/_components/course-page.tsx`                    |
 | `/:level/intro`                                  | `.../[jlptLevel]/intro/page.tsx`                                     |
-| `/vocabulary`                                    | `src/app/[locale]/vocabulary/_components/vocab-index-page.tsx`       |
+| `/vocabulary`                                    | `src/app/vocabulary/_components/vocab-index-page.tsx`                |
 | `/:level/reference`                              | `.../[jlptLevel]/reference/page.tsx`                                 |
-| `/mock-test`                                     | inlined in `src/app/[locale]/mock-test/page.tsx` (Server Component)  |
+| `/mock-test`                                     | inlined in `src/app/mock-test/page.tsx` (Server Component)           |
 | `/mock-test/:level/:testId`                      | `.../mock-test/[level]/[testId]/_components/mock-test-page.tsx`      |
-| `/listening`                                     | inlined in `src/app/[locale]/listening/page.tsx` (Server Component)  |
+| `/listening`                                     | inlined in `src/app/listening/page.tsx` (Server Component)           |
 | `/listening/:level/:id`                          | `.../listening/[level]/[id]/_components/listening-exercise-page.tsx` |
 | `/:level/:lessonId`                              | `.../[jlptLevel]/[lessonId]/_components/lesson-page.tsx`             |
 | `/:level/:lessonId/vocabulary`                   | `.../[lessonId]/vocabulary/_components/exercise-page.tsx`            |
 | `/:level/:lessonId/{grammar,reading}`            | `.../[lessonId]/<kind>/_components/<kind>-page.tsx`                  |
 | `/:level/:lessonId/sentences`                    | `.../[lessonId]/sentences/_components/sentence-writing-page.tsx`     |
-| `/kanji/:track`                                  | `src/app/[locale]/kanji/[track]/_components/kanji-track.tsx`         |
+| `/kanji/:track`                                  | `src/app/kanji/[track]/_components/kanji-track.tsx`                  |
 | `/kanji/:track/:lessonId(/quiz/writing)`         | `.../[lessonId](/quiz/writing)/_components/kanji-*.tsx`              |
 | `/kanji/radicals`                                | `.../kanji/radicals/_components/kanji-radicals.tsx`                  |
 
@@ -116,12 +102,9 @@ read `[jlptLevel]`/`[lessonId]` via `useParams`.
 
 ## Navigation & params (Next, not react-router)
 
-- Navigation is next-intl's `createNavigation` (`@/i18n/navigation`): `Link`
-  (wrapped by `LocaleLink`/`LocaleNavLink` keeping the `to` prop), `usePathname`
-  (returns the public path), `useRouter`, and `getPathname`
-  (server-safe, for SEO/sitemap URLs). Route params come from `useParams` in
-  `next/navigation` (client only - do NOT import it from `@/i18n/navigation`, which
-  must stay server-importable for `getPathname`). There is NO `react-router-dom`.
+- Links go through `AppLink` (`@/components/app-link`, `next/link` with a `to` prop).
+  `usePathname`, `useRouter`, `useParams` and `redirect` come from `next/navigation`.
+  There is NO `react-router-dom`.
 
 ## Shared components / folders (IMPORTANT)
 
@@ -133,10 +116,11 @@ read `[jlptLevel]`/`[lessonId]` via `useParams`.
 
 ## New pages
 
-When adding a route `/foo/bar`, create `src/app/[locale]/foo/bar/page.tsx` (server:
-`generateStaticParams` + `generateMetadata` + `export const dynamicParams = false`).
+When adding a route `/foo/bar`, create `src/app/foo/bar/page.tsx` (server:
+`generateMetadata`, plus `generateStaticParams` + `dynamicParams = false` when the route
+has dynamic segments).
 Then either inline the view in `page.tsx` (Server Component - static content,
-translate via `getTranslations` + `primePageLocale(params)`), or put an
+translate via `getTranslations`), or put an
 interactive view in `./_components/<name>.tsx` (`'use client'`) and render it
 (wrap in `<ClientOnly>` if it reads browser state / picks random questions).
 Register the logical path in `src/constants/routes.ts` (or a `*_SITEMAP_PATHS`

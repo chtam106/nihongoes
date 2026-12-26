@@ -1,7 +1,7 @@
 'use client';
 
 import { ResultScore } from '@/components/result-score';
-import { LocaleLink as RouterLink } from '@/components/locale-link';
+import { AppLink as RouterLink } from '@/components/app-link';
 import { Box, Button, Paper, Typography } from '@mui/material';
 import { Heading } from '@/components/heading';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
@@ -51,7 +51,7 @@ export function LessonQuizHeader({ level, lesson, section }: LessonQuizHeaderPro
     <>
       <TrackCurrentLesson
         trackKey={level}
-        course={{ vi: `JLPT ${course.code}` }}
+        course={`JLPT ${course.code}`}
         lessonId={lesson.id}
         number={lesson.number}
         title={lesson.title}

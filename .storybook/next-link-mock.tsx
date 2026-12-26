@@ -1,7 +1,7 @@
 import { forwardRef, type ComponentPropsWithoutRef } from 'react';
 
 // Storybook (Vite) alias for `next/link`: renders a plain anchor so linked
-// components (e.g. LocaleLink) work without a Next.js runtime.
+// components (e.g. AppLink) work without a Next.js runtime.
 type NextLinkMockProps = Omit<ComponentPropsWithoutRef<'a'>, 'href'> & {
   href: string | { pathname?: string };
 };

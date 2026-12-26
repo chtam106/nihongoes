@@ -57,7 +57,7 @@ function lessonTitle(id: string, name: string) {
  * lessons, then confirm in a second modal before anything is removed.
  */
 export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: ReviewRemoveDialogProps) {
-  const { locale, t } = useTranslation();
+  const { t } = useTranslation();
   const { collections } = useFlashcardCollections();
   const { removeAll } = useFlashcardReviews();
   const [selected, setSelected] = useState<ReadonlySet<string>>(new Set());
@@ -82,8 +82,7 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
         })
         .filter((lesson) => lesson.cardIds.length > 0);
     const builtin = groupDefaultCollections(
-      collections.filter((collection) => isDefaultCollectionId(collection.id)),
-      locale
+      collections.filter((collection) => isDefaultCollectionId(collection.id))
     )
       .map((group) => ({
         key: group.key,
@@ -110,7 +109,7 @@ export function ReviewRemoveDialog({ cardIds, open, onClose, onRemoved }: Review
     }
 
     return result;
-  }, [cardIds, collections, locale, t]);
+  }, [cardIds, collections, t]);
 
   const level = levels.find((item) => item.key === levelKey) ?? levels[0];
   const levelIds = level?.lessons.map((lesson) => lesson.id) ?? [];

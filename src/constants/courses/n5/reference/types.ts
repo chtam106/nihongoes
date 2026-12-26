@@ -1,25 +1,25 @@
-import type { ViText, GrammarExample, RubyText } from '@/types/course.ts';
+import type { GrammarExample, RubyText } from '@/types/course.ts';
 
 export type ReferenceArticle = {
   id: string;
-  title: ViText;
-  intro?: ViText;
-  paragraphs: ViText[];
+  title: string;
+  intro?: string;
+  paragraphs: string[];
   subsections?: ReferenceArticleSubsection[];
   examples?: GrammarExample[];
 };
 
 export type ReferenceArticleSubsection = {
-  title: ViText;
-  paragraphs: ViText[];
+  title: string;
+  paragraphs: string[];
   examples?: GrammarExample[];
 };
 
 export type ReferenceTableCell = {
   ja?: RubyText;
-  meaning?: ViText;
+  meaning?: string;
   speech?: string;
-  text?: ViText;
+  text?: string;
   label?: string;
   /** i18n key under `course.*` for a row label (e.g. question rows). */
   labelKey?: string;
@@ -27,9 +27,9 @@ export type ReferenceTableCell = {
 
 export type ReferenceTableSection = {
   id: string;
-  title: ViText;
-  intro?: ViText;
-  columns: ViText[];
+  title: string;
+  intro?: string;
+  columns: string[];
   rows: ReferenceTableCell[][];
   /** When true, first cell in each row is a row label (number, ?, etc.). */
   rowLabelColumn?: boolean;
@@ -47,13 +47,13 @@ export type VerbNaiRow = {
   naiStem: string;
   nai: string;
   ta: string;
-  meaning: ViText;
+  meaning: string;
   lesson: number;
 };
 
 export type N5ReferenceContent = {
-  title: ViText;
-  intro: ViText;
+  title: string;
+  intro: string;
   columns: ReferenceArticle[];
   appendix: ReferenceTableSection[];
   verbs: {

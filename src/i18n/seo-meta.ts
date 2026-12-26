@@ -5,9 +5,6 @@ import { getCourseSeo } from '@/constants/courses/seo.ts';
 import { KANJI_TRACK_META } from '@/constants/kanji/track-meta.ts';
 import { getSeoRouteKey, type SeoRouteKey } from '@/constants/routes.ts';
 import { SITE_NAME, SITE_TAGLINE, SITE_URL } from '@/constants/site.ts';
-import type { Locale } from '@/i18n/translations.ts';
-import { toLocale } from '@/i18n/route-helpers.ts';
-import { getPathname } from '@/i18n/navigation.tsx';
 
 type SeoText = {
   title: string;
@@ -71,10 +68,7 @@ const ALPHABET_PAGES: Record<string, AlphabetPageSeo> = {
   }
 };
 
-async function getCourseExtraSeo(
-  logicalPath: string,
-  locale: Locale
-): Promise<SeoText | undefined> {
+async function getCourseExtraSeo(logicalPath: string): Promise<SeoText | undefined> {
   const match = COURSE_EXTRA_PATH.exec(logicalPath);
 
   if (!match) {
@@ -101,15 +95,12 @@ async function getCourseExtraSeo(
   }
 
   return {
-    title: `${SITE_NAME} | ${prefix} | ${content.title[locale]}`,
-    description: content.intro[locale]
+    title: `${SITE_NAME} | ${prefix} | ${content.title}`,
+    description: content.intro
   };
 }
 
-async function getMockTestPageSeo(
-  logicalPath: string,
-  locale: Locale
-): Promise<SeoText | undefined> {
+async function getMockTestPageSeo(logicalPath: string): Promise<SeoText | undefined> {
   const match = MOCK_TEST_PAGE_PATH.exec(logicalPath);
 
   if (!match) {
@@ -124,7 +115,7 @@ async function getMockTestPageSeo(
     return undefined;
   }
 
-  const t = await getTranslations({ locale, namespace: 'mockTest' });
+  const t = await getTranslations('mockTest');
   const levelTitle = t('levelTitle', { level: mockLevelName(level) });
   const test = getMockTest(level, testId);
 
@@ -133,15 +124,12 @@ async function getMockTestPageSeo(
   }
 
   return {
-    title: `${SITE_NAME} | ${levelTitle} | ${test.title[locale]}`,
-    description: test.intro[locale]
+    title: `${SITE_NAME} | ${levelTitle} | ${test.title}`,
+    description: test.intro
   };
 }
 
-async function getListeningPageSeo(
-  logicalPath: string,
-  locale: Locale
-): Promise<SeoText | undefined> {
+async function getListeningPageSeo(logicalPath: string): Promise<SeoText | undefined> {
   const match = LISTENING_PAGE_PATH.exec(logicalPath);
 
   if (!match) {
@@ -157,11 +145,11 @@ async function getListeningPageSeo(
     return undefined;
   }
 
-  const t = await getTranslations({ locale, namespace: 'listening' });
+  const t = await getTranslations('listening');
 
   return {
-    title: `${SITE_NAME} | ${t('hubTitle')} | ${listeningLevelName(level)} | ${exercise.title[locale]}`,
-    description: exercise.intro[locale]
+    title: `${SITE_NAME} | ${t('hubTitle')} | ${listeningLevelName(level)} | ${exercise.title}`,
+    description: exercise.intro
   };
 }
 
@@ -180,10 +168,7 @@ function practiceSeoKey(
   }
 }
 
-async function getCourseLessonSeo(
-  logicalPath: string,
-  locale: Locale
-): Promise<SeoText | undefined> {
+async function getCourseLessonSeo(logicalPath: string): Promise<SeoText | undefined> {
   const match = COURSE_LESSON_PATH.exec(logicalPath);
 
   if (!match) {
@@ -203,24 +188,24 @@ async function getCourseLessonSeo(
     return undefined;
   }
 
-  const t = await getTranslations({ locale, namespace: 'course' });
-  const lessonHeading = `${t('lessonLabel', { number: lesson.number })}: ${lesson.title[locale]}`;
+  const t = await getTranslations('course');
+  const lessonHeading = `${t('lessonLabel', { number: lesson.number })}: ${lesson.title}`;
   const heading = section
     ? `${t('lessonLabel', { number: lesson.number })} | ${t(practiceSeoKey(section))}`
     : lessonHeading;
 
   return {
     title: `${SITE_NAME} | JLPT ${getCourse(level).code} | ${heading}`,
-    description: lesson.focus[locale]
+    description: lesson.focus
   };
 }
 
-async function getKanjiPageSeo(logicalPath: string, locale: Locale): Promise<SeoText | undefined> {
+async function getKanjiPageSeo(logicalPath: string): Promise<SeoText | undefined> {
   if (!logicalPath.startsWith('/kanji/')) {
     return undefined;
   }
 
-  const t = await getTranslations({ locale, namespace: 'kanji' });
+  const t = await getTranslations('kanji');
 
   if (logicalPath === '/kanji/radicals') {
     return {
@@ -251,8 +236,8 @@ async function getKanjiPageSeo(logicalPath: string, locale: Locale): Promise<Seo
 
   if (!lessonId) {
     return {
-      title: `${SITE_NAME} | ${t('overviewTitle')} | ${track.name[locale]}`,
-      description: track.intro[locale]
+      title: `${SITE_NAME} | ${t('overviewTitle')} | ${track.name}`,
+      description: track.intro
     };
   }
 
@@ -263,7 +248,7 @@ async function getKanjiPageSeo(logicalPath: string, locale: Locale): Promise<Seo
     return undefined;
   }
 
-  const lessonHeading = `${t('lessonLabel', { number: lesson.number })}: ${lesson.title[locale]}`;
+  const lessonHeading = `${t('lessonLabel', { number: lesson.number })}: ${lesson.title}`;
   const sectionTitle =
     section === 'quiz' ? t('quizTitle') : section === 'writing' ? t('writing') : undefined;
   const heading = sectionTitle
@@ -271,22 +256,19 @@ async function getKanjiPageSeo(logicalPath: string, locale: Locale): Promise<Seo
     : lessonHeading;
 
   return {
-    title: `${SITE_NAME} | ${track.name[locale]} | ${heading}`,
-    description: track.intro[locale]
+    title: `${SITE_NAME} | ${track.name} | ${heading}`,
+    description: track.intro
   };
 }
 
-async function getAlphabetPageSeo(
-  logicalPath: string,
-  locale: Locale
-): Promise<SeoText | undefined> {
+async function getAlphabetPageSeo(logicalPath: string): Promise<SeoText | undefined> {
   const page = ALPHABET_PAGES[logicalPath];
 
   if (!page) {
     return undefined;
   }
 
-  const t = await getTranslations({ locale });
+  const t = await getTranslations();
   const exercise = page.exercise ? ` | ${t('exercise.title')}` : '';
 
   return {
@@ -297,10 +279,7 @@ async function getAlphabetPageSeo(
 
 const FLASHCARD_COLLECTION_PATH = /^\/flashcards\/([^/]+)$/;
 
-async function getFlashcardCollectionSeo(
-  logicalPath: string,
-  locale: Locale
-): Promise<SeoText | undefined> {
+async function getFlashcardCollectionSeo(logicalPath: string): Promise<SeoText | undefined> {
   const match = FLASHCARD_COLLECTION_PATH.exec(logicalPath);
 
   if (!match) {
@@ -314,7 +293,7 @@ async function getFlashcardCollectionSeo(
     ...getLightFlashcardDefaults().collections,
     ...getKanjiGradeFlashcards().collections
   ].find((item) => item.id === id);
-  const t = await getTranslations({ locale, namespace: 'seo' });
+  const t = await getTranslations('seo');
   const description = t('flashcards.description');
   const parent = t('flashcards.title');
 
@@ -323,53 +302,49 @@ async function getFlashcardCollectionSeo(
   }
 
   return {
-    title: `${SITE_NAME} | ${parent} | ${collection.name[locale]}`,
+    title: `${SITE_NAME} | ${parent} | ${collection.name}`,
     description
   };
 }
 
-async function getSeoText(
-  routeKey: SeoRouteKey,
-  locale: Locale,
-  logicalPath: string
-): Promise<SeoText> {
-  const courseExtraSeo = await getCourseExtraSeo(logicalPath, locale);
+async function getSeoText(routeKey: SeoRouteKey, logicalPath: string): Promise<SeoText> {
+  const courseExtraSeo = await getCourseExtraSeo(logicalPath);
 
   if (courseExtraSeo) {
     return courseExtraSeo;
   }
 
-  const courseLessonSeo = await getCourseLessonSeo(logicalPath, locale);
+  const courseLessonSeo = await getCourseLessonSeo(logicalPath);
 
   if (courseLessonSeo) {
     return courseLessonSeo;
   }
 
-  const listeningPageSeo = await getListeningPageSeo(logicalPath, locale);
+  const listeningPageSeo = await getListeningPageSeo(logicalPath);
 
   if (listeningPageSeo) {
     return listeningPageSeo;
   }
 
-  const mockTestPageSeo = await getMockTestPageSeo(logicalPath, locale);
+  const mockTestPageSeo = await getMockTestPageSeo(logicalPath);
 
   if (mockTestPageSeo) {
     return mockTestPageSeo;
   }
 
-  const kanjiPageSeo = await getKanjiPageSeo(logicalPath, locale);
+  const kanjiPageSeo = await getKanjiPageSeo(logicalPath);
 
   if (kanjiPageSeo) {
     return kanjiPageSeo;
   }
 
-  const alphabetPageSeo = await getAlphabetPageSeo(logicalPath, locale);
+  const alphabetPageSeo = await getAlphabetPageSeo(logicalPath);
 
   if (alphabetPageSeo) {
     return alphabetPageSeo;
   }
 
-  const flashcardCollectionSeo = await getFlashcardCollectionSeo(logicalPath, locale);
+  const flashcardCollectionSeo = await getFlashcardCollectionSeo(logicalPath);
 
   if (flashcardCollectionSeo) {
     return flashcardCollectionSeo;
@@ -379,12 +354,12 @@ async function getSeoText(
     const courseSeo = getCourseSeo(routeKey);
 
     return {
-      title: `${SITE_NAME} | ${courseSeo.seoTitle[locale]}`,
-      description: courseSeo.seoDescription[locale]
+      title: `${SITE_NAME} | ${courseSeo.seoTitle}`,
+      description: courseSeo.seoDescription
     };
   }
 
-  const t = await getTranslations({ locale, namespace: 'seo' });
+  const t = await getTranslations('seo');
   const description = t(`${routeKey}.description`);
 
   if (routeKey === 'home') {
@@ -394,19 +369,17 @@ async function getSeoText(
   return { title: `${SITE_NAME} | ${t(`${routeKey}.title`)}`, description };
 }
 
-function buildUrl(logicalPath: string, locale: Locale) {
-  const path = getPathname({ href: logicalPath, locale });
-
-  return path === '/' ? `${SITE_URL}/` : `${SITE_URL}${path}`;
+function buildUrl(logicalPath: string) {
+  return `${SITE_URL}${logicalPath}`;
 }
 
 const OG_IMAGE = `${SITE_URL}/og-image.png?v=20260626`;
 
-type MetadataParams = { locale: string } & Record<string, string>;
+type MetadataParams = Record<string, string>;
 
 /**
  * Factory for a route's `generateMetadata`, so pages don't each repeat the
- * `await params` + `toLocale` + `getSeoMetadata` boilerplate. Pass a static
+ * `await params` + `getSeoMetadata` boilerplate. Pass a static
  * logical path, or a function deriving it from the route params.
  *
  * @example export const generateMetadata = createMetadata('/alphabet');
@@ -421,15 +394,15 @@ export function createMetadata(path: string | ((params: MetadataParams) => strin
     const resolved = await params;
     const logicalPath = typeof path === 'function' ? path(resolved) : path;
 
-    return getSeoMetadata(logicalPath, toLocale(resolved.locale));
+    return getSeoMetadata(logicalPath);
   };
 }
 
-/** Compute Next.js `Metadata` for a locale-agnostic ("logical") path + locale. */
-export async function getSeoMetadata(logicalPath: string, locale: Locale): Promise<Metadata> {
+/** Compute Next.js `Metadata` for a logical path. */
+export async function getSeoMetadata(logicalPath: string): Promise<Metadata> {
   const routeKey = getSeoRouteKey(logicalPath);
-  const text = await getSeoText(routeKey, locale, logicalPath);
-  const canonicalUrl = buildUrl(logicalPath, locale);
+  const text = await getSeoText(routeKey, logicalPath);
+  const canonicalUrl = buildUrl(logicalPath);
 
   return {
     title: text.title,

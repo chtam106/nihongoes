@@ -51,16 +51,16 @@ describe('chatGptUrl', () => {
 
 describe('googleTranslateUrl', () => {
   it('translates Japanese into the page language', () => {
-    const vi = params(googleTranslateUrl('私は学生です', 'vi'));
+    const vi = params(googleTranslateUrl('私は学生です'));
     expect(vi.get('sl')).toBe('ja');
     expect(vi.get('tl')).toBe('vi');
     expect(vi.get('text')).toBe('私は学生です');
 
-    expect(params(googleTranslateUrl('アメリカ', 'vi')).get('tl')).toBe('vi');
+    expect(params(googleTranslateUrl('アメリカ')).get('tl')).toBe('vi');
   });
 
   it('translates a meaning (no Japanese) into Japanese', () => {
-    const url = params(googleTranslateUrl('bạn, anh/chị', 'vi'));
+    const url = params(googleTranslateUrl('bạn, anh/chị'));
     expect(url.get('sl')).toBe('auto');
     expect(url.get('tl')).toBe('ja');
     expect(url.get('text')).toBe('bạn, anh/chị');

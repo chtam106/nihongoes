@@ -6,7 +6,7 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { useMockLastResult } from './last-results.ts';
 
 type LastResultSummaryProps = {
-  /** The test's path without locale: `/mock-test/n5/test-1`. */
+  /** The test's path: `/mock-test/n5/test-1`. */
   path: string;
 };
 

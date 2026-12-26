@@ -13,14 +13,13 @@ const CHOOSE_ONE_KANJI = '１・２・３・４から いちばん いい もの
 /** N5 mock test 2, written by hand to the official N5 layout (question types and counts). */
 export const n5MockTest2: MockTest = {
   id: 'test-2',
-  title: { vi: 'Đề thi thử N5 số 2' },
-  intro: {
-    vi: 'Đề đầy đủ thứ hai với câu hỏi mới hoàn toàn: cách đọc số, trợ từ, mẩu nhắn, lịch lớp học và hội thoại hằng ngày.'
-  },
+  title: 'Đề thi thử N5 số 2',
+  intro:
+    'Đề đầy đủ thứ hai với câu hỏi mới hoàn toàn: cách đọc số, trợ từ, mẩu nhắn, lịch lớp học và hội thoại hằng ngày.',
   sections: [
     {
       id: 'vocabulary',
-      title: { vi: 'Kiến thức ngôn ngữ (chữ - từ vựng)' },
+      title: 'Kiến thức ngôn ngữ (chữ - từ vựng)',
       titleJa: 'げんごちしき（もじ・ごい）',
       minutes: 20,
       score: 'languageReading',
@@ -35,57 +34,53 @@ export const n5MockTest2: MockTest = {
               prompt: 'きのう [[新しい]] くつを かいました。',
               choices: ['あたらしい', 'あらたしい', 'あだらしい', 'あらだしい'],
               answer: 0,
-              explanation: { vi: '新しい đọc là あたらしい (mới). Chú ý thứ tự た rồi mới đến ら.' }
+              explanation: '新しい đọc là あたらしい (mới). Chú ý thứ tự た rồi mới đến ら.'
             },
             {
               id: 'v1-2',
               prompt: 'この ほんは [[八百円]]です。',
               choices: ['はちひゃくえん', 'はちびゃくえん', 'はっぴゃくえん', 'はっびゃくえん'],
               answer: 2,
-              explanation: {
-                vi: '800 đọc là はっぴゃく: 八 thành はっ, 百 thành ぴゃく. Hai số đặc biệt còn lại là さんびゃく (300) và ろっぴゃく (600).'
-              }
+              explanation:
+                '800 đọc là はっぴゃく: 八 thành はっ, 百 thành ぴゃく. Hai số đặc biệt còn lại là さんびゃく (300) và ろっぴゃく (600).'
             },
             {
               id: 'v1-3',
               prompt: 'つくえの [[右]]に かばんが あります。',
               choices: ['ひだり', 'みぎ', 'うえ', 'した'],
               answer: 1,
-              explanation: {
-                vi: '右 đọc là みぎ (bên phải). ひだり (bên trái) là chữ 左, trông khá giống.'
-              }
+              explanation:
+                '右 đọc là みぎ (bên phải). ひだり (bên trái) là chữ 左, trông khá giống.'
             },
             {
               id: 'v1-4',
               prompt: 'あねは [[外国]]に すんで います。',
               choices: ['かいこく', 'がいごく', 'かいごく', 'がいこく'],
               answer: 3,
-              explanation: { vi: '外国 đọc là がいこく (nước ngoài): 外 がい + 国 こく.' }
+              explanation: '外国 đọc là がいこく (nước ngoài): 外 がい + 国 こく.'
             },
             {
               id: 'v1-5',
               prompt: '[[木よう日]]に テストが あります。',
               choices: ['かようび', 'もくようび', 'すいようび', 'きんようび'],
               answer: 1,
-              explanation: {
-                vi: '木よう日 đọc là もくようび (thứ năm). かようび là 火, すいようび là 水, きんようび là 金.'
-              }
+              explanation:
+                '木よう日 đọc là もくようび (thứ năm). かようび là 火, すいようび là 水, きんようび là 金.'
             },
             {
               id: 'v1-6',
               prompt: 'ここに [[名前]]を かいて ください。',
               choices: ['なまえ', 'なまい', 'めいまえ', 'なめえ'],
               answer: 0,
-              explanation: { vi: '名前 đọc là なまえ (tên): 名 な + 前 まえ.' }
+              explanation: '名前 đọc là なまえ (tên): 名 な + 前 まえ.'
             },
             {
               id: 'v1-7',
               prompt: 'どうぞ、へやに [[入って]] ください。',
               choices: ['いって', 'のって', 'たって', 'はいって'],
               answer: 3,
-              explanation: {
-                vi: '入って đọc là はいって, từ 入る (はいる, đi vào). いって là 行って hoặc 言って.'
-              }
+              explanation:
+                '入って đọc là はいって, từ 入る (はいる, đi vào). いって là 行って hoặc 言って.'
             }
           ]
         },
@@ -99,45 +94,39 @@ export const n5MockTest2: MockTest = {
               prompt: 'ちちは まいあさ [[しんぶん]]を よみます。',
               choices: ['新間', '新聞', '親聞', '新問'],
               answer: 1,
-              explanation: {
-                vi: 'しんぶん (báo) viết là 新聞. Chữ 聞 có 耳 (tai) trong cổng, còn 間 có 日 và 問 có 口.'
-              }
+              explanation:
+                'しんぶん (báo) viết là 新聞. Chữ 聞 có 耳 (tai) trong cổng, còn 間 có 日 và 問 có 口.'
             },
             {
               id: 'v2-2',
               prompt: '[[れすとらん]]で ばんごはんを たべました。',
               choices: ['レヌトラン', 'ルストラン', 'レストラン', 'レストテン'],
               answer: 2,
-              explanation: {
-                vi: 'Nhà hàng viết là レストラン. Dễ nhầm ス với ヌ, レ với ル, ラ với テ.'
-              }
+              explanation: 'Nhà hàng viết là レストラン. Dễ nhầm ス với ヌ, レ với ル, ラ với テ.'
             },
             {
               id: 'v2-3',
               prompt: 'この かばんは [[おおきい]]です。',
               choices: ['太きい', '犬きい', '天きい', '大きい'],
               answer: 3,
-              explanation: {
-                vi: 'おおきい (to, lớn) viết là 大きい. 太 có dấu chấm ở dưới, 犬 (chó) có dấu chấm ở trên, 天 thêm một nét ngang.'
-              }
+              explanation:
+                'おおきい (to, lớn) viết là 大きい. 太 có dấu chấm ở dưới, 犬 (chó) có dấu chấm ở trên, 天 thêm một nét ngang.'
             },
             {
               id: 'v2-4',
               prompt: 'ぎんこうは えきの [[にし]]に あります。',
               choices: ['西', '四', '東', '南'],
               answer: 0,
-              explanation: {
-                vi: 'にし (phía tây) viết là 西. 四 là số bốn, 東 là ひがし (phía đông), 南 là みなみ (phía nam).'
-              }
+              explanation:
+                'にし (phía tây) viết là 西. 四 là số bốn, 東 là ひがし (phía đông), 南 là みなみ (phía nam).'
             },
             {
               id: 'v2-5',
               prompt: 'ラジオで ニュースを [[ききました]]。',
               choices: ['間きました', '問きました', '聞きました', '開きました'],
               answer: 2,
-              explanation: {
-                vi: 'ききました (đã nghe) viết là 聞きました: chữ 耳 (tai) nằm trong 門 (cổng). 間 có chữ 日, 問 có chữ 口, còn 開 nghĩa là mở.'
-              }
+              explanation:
+                'ききました (đã nghe) viết là 聞きました: chữ 耳 (tai) nằm trong 門 (cổng). 間 có chữ 日, 問 có chữ 口, còn 開 nghĩa là mở.'
             }
           ]
         },
@@ -151,50 +140,46 @@ export const n5MockTest2: MockTest = {
               prompt: 'わたしの うちには ねこが ２（　　） います。',
               choices: ['にん', 'ひき', 'だい', 'さつ'],
               answer: 1,
-              explanation: {
-                vi: 'Đếm con vật nhỏ dùng ひき. にん đếm người, だい đếm máy móc, さつ đếm sách.'
-              }
+              explanation:
+                'Đếm con vật nhỏ dùng ひき. にん đếm người, だい đếm máy móc, さつ đếm sách.'
             },
             {
               id: 'v3-2',
               prompt: 'この みちは くるまが おおいですから、（　　）です。',
               choices: ['ひくい', 'すずしい', 'やさしい', 'あぶない'],
               answer: 3,
-              explanation: { vi: 'Đường nhiều xe nên あぶない (nguy hiểm).' }
+              explanation: 'Đường nhiều xe nên あぶない (nguy hiểm).'
             },
             {
               id: 'v3-3',
               prompt: 'もう ねますから、でんきを （　　） ください。',
               choices: ['けして', 'しめて', 'ぬいで', 'おりて'],
               answer: 0,
-              explanation: {
-                vi: 'Tắt đèn là でんきを けす. しめる dùng cho cửa, ぬぐ là cởi quần áo, おりる là xuống xe.'
-              }
+              explanation:
+                'Tắt đèn là でんきを けす. しめる dùng cho cửa, ぬぐ là cởi quần áo, おりる là xuống xe.'
             },
             {
               id: 'v3-4',
               prompt: 'たなかさんは あの めがねを （　　） いる ひとです。',
               choices: ['きて', 'はいて', 'かけて', 'かぶって'],
               answer: 2,
-              explanation: {
-                vi: 'Đeo kính là めがねを かける. きる dùng cho áo, はく cho giày và quần, かぶる cho mũ.'
-              }
+              explanation:
+                'Đeo kính là めがねを かける. きる dùng cho áo, はく cho giày và quần, かぶる cho mũ.'
             },
             {
               id: 'v3-5',
               prompt: 'ことばの いみが わかりませんでしたから、（　　）を つかいました。',
               choices: ['しんぶん', 'じしょ', 'えんぴつ', 'ノート'],
               answer: 1,
-              explanation: { vi: 'Không hiểu nghĩa của từ thì dùng じしょ (từ điển).' }
+              explanation: 'Không hiểu nghĩa của từ thì dùng じしょ (từ điển).'
             },
             {
               id: 'v3-6',
               prompt: 'デパートの ７かいまで （　　）で いきました。',
               choices: ['エレベーター', 'タクシー', 'バス', 'ちかてつ'],
               answer: 0,
-              explanation: {
-                vi: 'Trong cửa hàng bách hóa, muốn lên tầng 7 thì đi エレベーター (thang máy). Ba phương tiện còn lại dùng để đi lại bên ngoài.'
-              }
+              explanation:
+                'Trong cửa hàng bách hóa, muốn lên tầng 7 thì đi エレベーター (thang máy). Ba phương tiện còn lại dùng để đi lại bên ngoài.'
             }
           ]
         },
@@ -214,9 +199,8 @@ export const n5MockTest2: MockTest = {
                 '９じから ５じまで はたらきます。'
               ],
               answer: 3,
-              explanation: {
-                vi: 'Bắt đầu (はじまる) lúc 9 giờ và kết thúc (おわる) lúc 5 giờ, tức là từ 9 giờ đến 5 giờ: 〜から〜まで.'
-              }
+              explanation:
+                'Bắt đầu (はじまる) lúc 9 giờ và kết thúc (おわる) lúc 5 giờ, tức là từ 9 giờ đến 5 giờ: 〜から〜まで.'
             },
             {
               id: 'v4-2',
@@ -228,9 +212,8 @@ export const n5MockTest2: MockTest = {
                 'リーさんと やまださんは えいごを ならいました。'
               ],
               answer: 1,
-              explanation: {
-                vi: 'Trong mẫu A は B に ならう thì B là người dạy. Vậy Yamada đã dạy (おしえる) Lee.'
-              }
+              explanation:
+                'Trong mẫu A は B に ならう thì B là người dạy. Vậy Yamada đã dạy (おしえる) Lee.'
             },
             {
               id: 'v4-3',
@@ -242,9 +225,8 @@ export const n5MockTest2: MockTest = {
                 'きのう ふくを かいました。'
               ],
               answer: 2,
-              explanation: {
-                vi: 'せんたく (giặt giũ) là giặt quần áo: ふくを あらう. Dọn phòng là そうじ.'
-              }
+              explanation:
+                'せんたく (giặt giũ) là giặt quần áo: ふくを あらう. Dọn phòng là そうじ.'
             }
           ]
         }
@@ -252,7 +234,7 @@ export const n5MockTest2: MockTest = {
     },
     {
       id: 'grammar-reading',
-      title: { vi: 'Kiến thức ngôn ngữ (ngữ pháp) - đọc hiểu' },
+      title: 'Kiến thức ngôn ngữ (ngữ pháp) - đọc hiểu',
       titleJa: 'げんごちしき（ぶんぽう）・どっかい',
       minutes: 40,
       score: 'languageReading',
@@ -268,32 +250,28 @@ export const n5MockTest2: MockTest = {
                 'わたしは {毎|まい}{日|にち} バス（　　） {学|がっ}{校|こう}へ {行|い}きます。',
               choices: ['を', 'で', 'が', 'に'],
               answer: 1,
-              explanation: { vi: 'で chỉ phương tiện đi lại: バスで là đi bằng xe buýt.' }
+              explanation: 'で chỉ phương tiện đi lại: バスで là đi bằng xe buýt.'
             },
             {
               id: 'g1-2',
               prompt: 'きのう デパートで {友|とも}だち（　　） {会|あ}いました。',
               choices: ['に', 'を', 'で', 'へ'],
               answer: 0,
-              explanation: {
-                vi: '会う đi với に để chỉ người mình gặp: 友だちに 会う. Không dùng を.'
-              }
+              explanation: '会う đi với に để chỉ người mình gặp: 友だちに 会う. Không dùng を.'
             },
             {
               id: 'g1-3',
               prompt: 'この りんごは ３つ（　　） ３００{円|えん}です。',
               choices: ['に', 'が', 'を', 'で'],
               answer: 3,
-              explanation: { vi: 'で sau số lượng chỉ tổng cộng: 3 quả hết 300 yên.' }
+              explanation: 'で sau số lượng chỉ tổng cộng: 3 quả hết 300 yên.'
             },
             {
               id: 'g1-4',
               prompt: 'わたしは コーヒーは {飲|の}みますが、おちゃ（　　） {飲|の}みません。',
               choices: ['へ', 'で', 'は', 'に'],
               answer: 2,
-              explanation: {
-                vi: 'は dùng để đối chiếu hai thứ: cà phê thì uống, còn trà thì không.'
-              }
+              explanation: 'は dùng để đối chiếu hai thứ: cà phê thì uống, còn trà thì không.'
             },
             {
               id: 'g1-5',
@@ -301,18 +279,16 @@ export const n5MockTest2: MockTest = {
                 'A「きのうの パーティーに {人|ひと}が {何|なん}{人|にん}（　　） {来|き}ましたか。」\nB「２０{人|にん}です。」',
               choices: ['ぐらい', 'ごろ', 'など', 'より'],
               answer: 0,
-              explanation: {
-                vi: 'ぐらい là "khoảng" dùng cho số lượng. ごろ chỉ dùng cho thời điểm (３時ごろ).'
-              }
+              explanation:
+                'ぐらい là "khoảng" dùng cho số lượng. ごろ chỉ dùng cho thời điểm (３時ごろ).'
             },
             {
               id: 'g1-6',
               prompt: 'A「{日|に}{本|ほん}の なつは （　　）ですか。」\nB「とても あついです。」',
               choices: ['どの', 'いつ', 'どれ', 'どう'],
               answer: 3,
-              explanation: {
-                vi: 'どうですか hỏi thứ gì đó như thế nào, và câu trả lời là "rất nóng". いつ hỏi khi nào, どれ hỏi cái nào, còn どの phải có danh từ theo ngay sau.'
-              }
+              explanation:
+                'どうですか hỏi thứ gì đó như thế nào, và câu trả lời là "rất nóng". いつ hỏi khi nào, どれ hỏi cái nào, còn どの phải có danh từ theo ngay sau.'
             },
             {
               id: 'g1-7',
@@ -324,9 +300,8 @@ export const n5MockTest2: MockTest = {
                 '{話|はな}しないで'
               ],
               answer: 1,
-              explanation: {
-                vi: 'V-ないで ください là yêu cầu ai đó đừng làm gì. 話す chia thành 話さない.'
-              }
+              explanation:
+                'V-ないで ください là yêu cầu ai đó đừng làm gì. 話す chia thành 話さない.'
             },
             {
               id: 'g1-8',
@@ -334,7 +309,7 @@ export const n5MockTest2: MockTest = {
                 'A「すみません、リーさんは いますか。」\nB「リーさんは {今|いま} へやで （　　）。」\nA「そうですか。じゃあ、また {後|あと}で {来|き}ます。」',
               choices: ['ねませんか', 'ねて ください', 'ねて います', 'ねましょう'],
               answer: 2,
-              explanation: { vi: 'V-て います chỉ việc đang diễn ra lúc này (今): Lee đang ngủ.' }
+              explanation: 'V-て います chỉ việc đang diễn ra lúc này (今): Lee đang ngủ.'
             },
             {
               id: 'g1-9',
@@ -347,7 +322,7 @@ export const n5MockTest2: MockTest = {
                 '{行|い}って います'
               ],
               answer: 0,
-              explanation: { vi: 'Nhận lời rủ 〜ませんか thì đáp いいですね, 〜ましょう.' }
+              explanation: 'Nhận lời rủ 〜ませんか thì đáp いいですね, 〜ましょう.'
             }
           ]
         },
@@ -361,18 +336,16 @@ export const n5MockTest2: MockTest = {
               prompt: 'これは わたしが ＿＿ ＿＿ ★ ＿＿ です。',
               choices: ['しゃしん', 'で', 'きょうと', 'とった'],
               answer: 3,
-              explanation: {
-                vi: 'これは わたしが きょうと で とった しゃしん です。(Đây là tấm ảnh tôi chụp ở Kyoto.) Mệnh đề わたしが とった đứng trước danh từ.'
-              }
+              explanation:
+                'これは わたしが きょうと で とった しゃしん です。(Đây là tấm ảnh tôi chụp ở Kyoto.) Mệnh đề わたしが とった đứng trước danh từ.'
             },
             {
               id: 'g2-2',
               prompt: '{来|らい}{週|しゅう} {母|はは}が わたしの ＿＿ ＿＿ ★ ＿＿ {来|き}ます。',
               choices: ['へ', 'あそび', 'うち', 'に'],
               answer: 1,
-              explanation: {
-                vi: '来週 母が わたしの うち へ あそび に 来ます。(Tuần sau mẹ đến nhà tôi chơi.) Mục đích: V-ます bỏ ます + に 来る.'
-              }
+              explanation:
+                '来週 母が わたしの うち へ あそび に 来ます。(Tuần sau mẹ đến nhà tôi chơi.) Mục đích: V-ます bỏ ます + に 来る.'
             },
             {
               id: 'g2-3',
@@ -380,18 +353,16 @@ export const n5MockTest2: MockTest = {
                 'A「リーさんの おねえさんは どの {人|ひと}ですか。」\nB「あの ＿＿ ＿＿ ★ ＿＿ {人|ひと}です。」',
               choices: ['たかい', 'ながくて', 'せの', 'かみが'],
               answer: 2,
-              explanation: {
-                vi: 'あの かみが ながくて せの たかい 人です。(Là người tóc dài, cao đằng kia.) Nối tính từ い bằng くて.'
-              }
+              explanation:
+                'あの かみが ながくて せの たかい 人です。(Là người tóc dài, cao đằng kia.) Nối tính từ い bằng くて.'
             },
             {
               id: 'g2-4',
               prompt: 'わたしは いつも コーヒーに ＿＿ ＿＿ ★ ＿＿ {飲|の}みます。',
               choices: ['いれない', 'さとう', 'で', 'を'],
               answer: 0,
-              explanation: {
-                vi: 'コーヒーに さとう を いれない で 飲みます。(Tôi uống cà phê không cho đường.) V-ないで: làm mà không ...'
-              }
+              explanation:
+                'コーヒーに さとう を いれない で 飲みます。(Tôi uống cà phê không cho đường.) V-ないで: làm mà không ...'
             }
           ]
         },
@@ -423,23 +394,22 @@ export const n5MockTest2: MockTest = {
               prompt: '（１）',
               choices: ['どの', 'その', 'だれの', 'どこの'],
               answer: 1,
-              explanation: { vi: 'その chỉ lại quán cà phê vừa nhắc đến.' }
+              explanation: 'その chỉ lại quán cà phê vừa nhắc đến.'
             },
             {
               id: 'g3-2',
               prompt: '（２）',
               choices: ['{読|よ}むから', '{読|よ}んだ', '{読|よ}みに', '{読|よ}みながら'],
               answer: 3,
-              explanation: {
-                vi: 'V-ます bỏ ます + ながら: làm hai việc cùng lúc, vừa đọc sách vừa uống cà phê.'
-              }
+              explanation:
+                'V-ます bỏ ます + ながら: làm hai việc cùng lúc, vừa đọc sách vừa uống cà phê.'
             },
             {
               id: 'g3-3',
               prompt: '（３）',
               choices: ['でも', 'だから', 'では', 'もっと'],
               answer: 0,
-              explanation: { vi: 'Nước thì lạnh nhưng rất vui: でも nối hai ý trái ngược.' }
+              explanation: 'Nước thì lạnh nhưng rất vui: でも nối hai ý trái ngược.'
             },
             {
               id: 'g3-4',
@@ -451,7 +421,7 @@ export const n5MockTest2: MockTest = {
                 '{行|い}って いましたか'
               ],
               answer: 2,
-              explanation: { vi: 'いっしょに 〜ませんか là lời rủ, mà chuyến đi là vào tháng sau.' }
+              explanation: 'いっしょに 〜ませんか là lời rủ, mà chuyến đi là vào tháng sau.'
             }
           ]
         },
@@ -491,9 +461,8 @@ export const n5MockTest2: MockTest = {
                 'お{父|とう}さんと お{母|かあ}さんと おねえさんと おとうとさん'
               ],
               answer: 2,
-              explanation: {
-                vi: 'Em trai sống cùng "bố, mẹ và tôi". Chị gái đã lấy chồng và sống ở Osaka.'
-              }
+              explanation:
+                'Em trai sống cùng "bố, mẹ và tôi". Chị gái đã lấy chồng và sống ở Osaka.'
             },
             {
               id: 'g4-2',
@@ -506,9 +475,8 @@ export const n5MockTest2: MockTest = {
                 'あたらしい レストランへ {行|い}きます。'
               ],
               answer: 0,
-              explanation: {
-                vi: 'Anna nhờ trả lời qua điện thoại tối nay. Bữa trưa là ngày mai, còn người mượn sách là Anna.'
-              }
+              explanation:
+                'Anna nhờ trả lời qua điện thoại tối nay. Bữa trưa là ngày mai, còn người mượn sách là Anna.'
             }
           ]
         },
@@ -540,9 +508,8 @@ export const n5MockTest2: MockTest = {
                 'おばあさんが うちに {来|き}たから'
               ],
               answer: 1,
-              explanation: {
-                vi: 'Trong cặp không có máy ảnh. Khi gọi điện, bà cụ nói máy ảnh đang ở cửa hàng.'
-              }
+              explanation:
+                'Trong cặp không có máy ảnh. Khi gọi điện, bà cụ nói máy ảnh đang ở cửa hàng.'
             },
             {
               id: 'g5-2',
@@ -554,9 +521,8 @@ export const n5MockTest2: MockTest = {
                 '{友|とも}だちと おばあさんの みせへ カメラを とりに {行|い}きます。'
               ],
               answer: 3,
-              explanation: {
-                vi: 'Đoạn cuối: đi cùng một người bạn đến cửa hàng, nơi đang giữ máy ảnh. Gọi điện là chuyện của ngày hôm sau chuyến đi.'
-              }
+              explanation:
+                'Đoạn cuối: đi cùng một người bạn đến cửa hàng, nơi đang giữ máy ảnh. Gọi điện là chuyện của ngày hôm sau chuyến đi.'
             }
           ]
         },
@@ -591,9 +557,8 @@ export const n5MockTest2: MockTest = {
                 '{日|に}{本|ほん}の うたを うたいましょう'
               ],
               answer: 2,
-              explanation: {
-                vi: 'Chiều cuối tuần chỉ có lớp trà (500 yên) và sushi (1.500 yên, quá số tiền). Tempura vào buổi sáng, còn lớp hát vào thứ tư.'
-              }
+              explanation:
+                'Chiều cuối tuần chỉ có lớp trà (500 yên) và sushi (1.500 yên, quá số tiền). Tempura vào buổi sáng, còn lớp hát vào thứ tư.'
             }
           ]
         }
@@ -601,7 +566,7 @@ export const n5MockTest2: MockTest = {
     },
     {
       id: 'listening',
-      title: { vi: 'Nghe hiểu' },
+      title: 'Nghe hiểu',
       titleJa: 'ちょうかい',
       minutes: 30,
       score: 'listening',
@@ -611,28 +576,25 @@ export const n5MockTest2: MockTest = {
           kind: 'taskListening',
           instruction:
             'もんだい１では、はじめに しつもんを きいて ください。それから はなしを きいて、もんだいようしの １から４の なかから、いちばん いい ものを ひとつ えらんで ください。',
-          instructionTranslation: {
-            vi: 'Ở phần 1, trước tiên hãy nghe câu hỏi. Sau đó nghe hội thoại và chọn một đáp án đúng nhất từ 1 đến 4 trong đề.'
-          },
+          instructionTranslation:
+            'Ở phần 1, trước tiên hãy nghe câu hỏi. Sau đó nghe hội thoại và chọn một đáp án đúng nhất từ 1 đến 4 trong đề.',
           speakers: SPEAKERS,
           example: {
             id: 'l1-example',
             script: [
               {
                 ja: 'おとこの ひとと おんなの ひとが はなして います。おんなの ひとは なにを のみますか。',
-                translation: {
-                  vi: 'Một người nam và một người nữ đang nói chuyện. Người nữ uống gì?'
-                }
+                translation: 'Một người nam và một người nữ đang nói chuyện. Người nữ uống gì?'
               },
               { speakerId: 'm', ja: 'きょうは あついですね。つめたい おちゃは いかがですか。' },
               { speakerId: 'f', ja: 'すみません、みずを おねがいします。' },
               { speakerId: 'm', ja: 'みずですね。わかりました。' }
             ],
             scriptQuestion: 'おんなの ひとは なにを のみますか。',
-            scriptQuestionTranslation: { vi: 'Người nữ uống gì?' },
+            scriptQuestionTranslation: 'Người nữ uống gì?',
             choices: ['おちゃ', 'みず', 'コーヒー', 'ジュース'],
             answer: 1,
-            explanation: { vi: 'Người nam mời trà lạnh nhưng người nữ xin nước lọc.' }
+            explanation: 'Người nam mời trà lạnh nhưng người nữ xin nước lọc.'
           },
           questions: [
             {
@@ -669,9 +631,8 @@ export const n5MockTest2: MockTest = {
                 { kind: 'skirt', length: 'long', print: 'plain' }
               ],
               answer: 3,
-              explanation: {
-                vi: 'Em gái không thích hình hoa, còn chiếc váy trơn đầu tiên thì hơi ngắn, nên người nam lấy chiếc váy trơn dài.'
-              }
+              explanation:
+                'Em gái không thích hình hoa, còn chiếc váy trơn đầu tiên thì hơi ngắn, nên người nam lấy chiếc váy trơn dài.'
             },
             {
               id: 'l1-2',
@@ -705,7 +666,7 @@ export const n5MockTest2: MockTest = {
                 { kind: 'map', corner: 2, side: 'left' }
               ],
               answer: 1,
-              explanation: { vi: 'Đi thẳng rồi rẽ phải ở góc thứ hai. Góc thứ nhất là ngân hàng.' }
+              explanation: 'Đi thẳng rồi rẽ phải ở góc thứ hai. Góc thứ nhất là ngân hàng.'
             },
             {
               id: 'l1-3',
@@ -728,7 +689,7 @@ export const n5MockTest2: MockTest = {
               scriptQuestion: 'ふたりは なんがいの へやを つかいますか。',
               choices: ['２かい', '３がい', '４かい', '５かい'],
               answer: 2,
-              explanation: { vi: 'Tầng 3 thì chật, tầng 5 điều hòa không chạy, nên chọn tầng 4.' }
+              explanation: 'Tầng 3 thì chật, tầng 5 điều hòa không chạy, nên chọn tầng 4.'
             },
             {
               id: 'l1-4',
@@ -755,9 +716,8 @@ export const n5MockTest2: MockTest = {
               scriptQuestion: 'ふたりは いつ あいますか。',
               choices: ['とおか', 'ここのか', 'ようか', 'よっか'],
               answer: 0,
-              explanation: {
-                vi: 'Người nam về ngày 8 (ようか), hôm sau là ngày 9 phải đi làm, nên hẹn ngày 10 (とおか). よっか là ngày 4.'
-              }
+              explanation:
+                'Người nam về ngày 8 (ようか), hôm sau là ngày 9 phải đi làm, nên hẹn ngày 10 (とおか). よっか là ngày 4.'
             },
             {
               id: 'l1-5',
@@ -790,9 +750,8 @@ export const n5MockTest2: MockTest = {
                 { kind: 'desks', desks: 2, chairs: 6 }
               ],
               answer: 2,
-              explanation: {
-                vi: 'Hai cái bàn (ふたつ), và vì một người nghỉ nên năm cái ghế (いつつ), không phải sáu (むっつ).'
-              }
+              explanation:
+                'Hai cái bàn (ふたつ), và vì một người nghỉ nên năm cái ghế (いつつ), không phải sáu (むっつ).'
             },
             {
               id: 'l1-6',
@@ -817,9 +776,8 @@ export const n5MockTest2: MockTest = {
                 { kind: 'items', items: ['coat', 'camera'] }
               ],
               answer: 1,
-              explanation: {
-                vi: 'Người nữ mang ô, còn máy ảnh đã bỏ sẵn vào túi. コートは いいです ở đây nghĩa là không cần áo khoác.'
-              }
+              explanation:
+                'Người nữ mang ô, còn máy ảnh đã bỏ sẵn vào túi. コートは いいです ở đây nghĩa là không cần áo khoác.'
             },
             {
               id: 'l1-7',
@@ -850,9 +808,8 @@ export const n5MockTest2: MockTest = {
                 '２５９－１３８０'
               ],
               answer: 0,
-              explanation: {
-                vi: 'Người nam nhầm thành 259 và người nữ sửa lại là 295. の là dấu gạch ngang khi đọc số điện thoại.'
-              }
+              explanation:
+                'Người nam nhầm thành 259 và người nữ sửa lại là 295. の là dấu gạch ngang khi đọc số điện thoại.'
             }
           ]
         },
@@ -861,18 +818,16 @@ export const n5MockTest2: MockTest = {
           kind: 'pointListening',
           instruction:
             'もんだい２では、はじめに しつもんを きいて ください。それから はなしを きいて、もんだいようしの １から４の なかから、いちばん いい ものを ひとつ えらんで ください。',
-          instructionTranslation: {
-            vi: 'Ở phần 2, trước tiên hãy nghe câu hỏi. Sau đó nghe hội thoại và chọn một đáp án đúng nhất từ 1 đến 4 trong đề.'
-          },
+          instructionTranslation:
+            'Ở phần 2, trước tiên hãy nghe câu hỏi. Sau đó nghe hội thoại và chọn một đáp án đúng nhất từ 1 đến 4 trong đề.',
           speakers: SPEAKERS,
           example: {
             id: 'l2-example',
             script: [
               {
                 ja: 'おとこの ひとと おんなの ひとが はなして います。おんなの ひとは きょう どこで ひるごはんを たべましたか。',
-                translation: {
-                  vi: 'Một người nam và một người nữ đang nói chuyện. Hôm nay người nữ ăn trưa ở đâu?'
-                }
+                translation:
+                  'Một người nam và một người nữ đang nói chuyện. Hôm nay người nữ ăn trưa ở đâu?'
               },
               { speakerId: 'm', ja: 'ひるごはんは しょくどうで たべましたか。' },
               {
@@ -882,10 +837,10 @@ export const n5MockTest2: MockTest = {
               { speakerId: 'm', ja: 'それは いいですね。' }
             ],
             scriptQuestion: 'おんなの ひとは きょう どこで ひるごはんを たべましたか。',
-            scriptQuestionTranslation: { vi: 'Hôm nay người nữ ăn trưa ở đâu?' },
+            scriptQuestionTranslation: 'Hôm nay người nữ ăn trưa ở đâu?',
             choices: ['しょくどう', 'きょうしつ', 'こうえん', 'レストラン'],
             answer: 2,
-            explanation: { vi: 'Không phải ở nhà ăn: trời đẹp nên người nữ ăn ở công viên.' }
+            explanation: 'Không phải ở nhà ăn: trời đẹp nên người nữ ăn ở công viên.'
           },
           questions: [
             {
@@ -906,9 +861,8 @@ export const n5MockTest2: MockTest = {
               scriptQuestion: 'おとこの ひとは いもうとさんに なにを もらいましたか。',
               choices: ['とけい', 'セーター', 'ケーキ', 'ほん'],
               answer: 3,
-              explanation: {
-                vi: 'Đồng hồ là của bố, áo len là của mẹ, còn sách là của em gái (いもうとが くれました).'
-              }
+              explanation:
+                'Đồng hồ là của bố, áo len là của mẹ, còn sách là của em gái (いもうとが くれました).'
             },
             {
               id: 'l2-2',
@@ -933,9 +887,8 @@ export const n5MockTest2: MockTest = {
               scriptQuestion: 'りゅうがくせいは なにが いちばん むずかしいと いって いますか。',
               choices: ['ひらがな', 'カタカナ', 'かんじ', 'はなす こと'],
               answer: 1,
-              explanation: {
-                vi: 'Kanji thì thú vị, nói thì hơi khó, nhưng khó nhất (いちばん) là katakana.'
-              }
+              explanation:
+                'Kanji thì thú vị, nói thì hơi khó, nhưng khó nhất (いちばん) là katakana.'
             },
             {
               id: 'l2-3',
@@ -958,9 +911,8 @@ export const n5MockTest2: MockTest = {
               scriptQuestion: 'おとこの ひとは だれと りょこうに いきましたか。',
               choices: ['おにいさん', 'おくさん', 'ともだち', 'ひとりで いきました'],
               answer: 0,
-              explanation: {
-                vi: 'Vợ bận việc, còn người bạn thì bị cảm. Người nam đi với あに, tức anh trai: おにいさん.'
-              }
+              explanation:
+                'Vợ bận việc, còn người bạn thì bị cảm. Người nam đi với あに, tức anh trai: おにいさん.'
             },
             {
               id: 'l2-4',
@@ -979,9 +931,8 @@ export const n5MockTest2: MockTest = {
               scriptQuestion: 'いま きょうしつに がくせいが {何|なん}{人|にん} いますか。',
               choices: ['２にん', '９にん', '１０にん', '１２にん'],
               answer: 1,
-              explanation: {
-                vi: 'Lớp có 12 người, 2 người nghỉ, 1 người ở phòng đọc sách, còn 9 người trong lớp.'
-              }
+              explanation:
+                'Lớp có 12 người, 2 người nghỉ, 1 người ở phòng đọc sách, còn 9 người trong lớp.'
             },
             {
               id: 'l2-5',
@@ -1008,9 +959,7 @@ export const n5MockTest2: MockTest = {
                 'おてらへ いくから'
               ],
               answer: 2,
-              explanation: {
-                vi: 'Hôm nay bố mẹ sang nên người nữ ra ga đón. Đi chùa là chuyện ngày mai.'
-              }
+              explanation: 'Hôm nay bố mẹ sang nên người nữ ra ga đón. Đi chùa là chuyện ngày mai.'
             },
             {
               id: 'l2-6',
@@ -1035,9 +984,8 @@ export const n5MockTest2: MockTest = {
               scriptQuestion: 'おんなの ひとは どのくらい ピアノを ならって いますか。',
               choices: ['１しゅうかん', '２ねん', '１０ねん', '３ねん'],
               answer: 3,
-              explanation: {
-                vi: 'Người nữ học được đúng 3 năm. 10 năm là của chị gái, còn 2 lần một tuần là số buổi đàn.'
-              }
+              explanation:
+                'Người nữ học được đúng 3 năm. 10 năm là của chị gái, còn 2 lần một tuần là số buổi đàn.'
             }
           ]
         },
@@ -1046,9 +994,8 @@ export const n5MockTest2: MockTest = {
           kind: 'utteranceListening',
           instruction:
             'もんだい３では、えを みながら しつもんを きいて ください。やじるしの ひとは なんと いいますか。１から３の なかから、いちばん いい ものを ひとつ えらんで ください。',
-          instructionTranslation: {
-            vi: 'Ở phần 3, hãy vừa nhìn tranh vừa nghe câu hỏi. Người có mũi tên sẽ nói gì? Chọn một đáp án đúng nhất từ 1 đến 3.'
-          },
+          instructionTranslation:
+            'Ở phần 3, hãy vừa nhìn tranh vừa nghe câu hỏi. Người có mũi tên sẽ nói gì? Chọn một đáp án đúng nhất từ 1 đến 3.',
           speakers: SPEAKERS,
           example: {
             id: 'l3-example',
@@ -1057,14 +1004,13 @@ export const n5MockTest2: MockTest = {
             script: [
               {
                 ja: 'よる、いまから ねます。かぞくに なんと いいますか。',
-                translation: { vi: 'Buổi tối, bạn chuẩn bị đi ngủ. Bạn nói gì với gia đình?' }
+                translation: 'Buổi tối, bạn chuẩn bị đi ngủ. Bạn nói gì với gia đình?'
               }
             ],
             spokenChoices: ['おはよう。', 'おやすみなさい。', 'おかえりなさい。'],
             answer: 1,
-            explanation: {
-              vi: 'おやすみなさい nói trước khi đi ngủ. おはよう dùng buổi sáng, おかえりなさい nói với người vừa về nhà.'
-            }
+            explanation:
+              'おやすみなさい nói trước khi đi ngủ. おはよう dùng buổi sáng, おかえりなさい nói với người vừa về nhà.'
           },
           questions: [
             {
@@ -1080,9 +1026,8 @@ export const n5MockTest2: MockTest = {
                 'カレーを ください。'
               ],
               answer: 2,
-              explanation: {
-                vi: 'Gọi món thì nói 〜を ください. 〜は いかがですか là câu nhân viên dùng để mời khách.'
-              }
+              explanation:
+                'Gọi món thì nói 〜を ください. 〜は いかがですか là câu nhân viên dùng để mời khách.'
             },
             {
               id: 'l3-2',
@@ -1099,9 +1044,8 @@ export const n5MockTest2: MockTest = {
                 'びょうきに なりましょう。'
               ],
               answer: 0,
-              explanation: {
-                vi: 'Chúc người bạn đang ốm mau khỏe. おかげさまで là câu đáp khi được hỏi thăm sức khỏe.'
-              }
+              explanation:
+                'Chúc người bạn đang ốm mau khỏe. おかげさまで là câu đáp khi được hỏi thăm sức khỏe.'
             },
             {
               id: 'l3-3',
@@ -1114,9 +1058,8 @@ export const n5MockTest2: MockTest = {
                 'ここに すわりましたか。'
               ],
               answer: 1,
-              explanation: {
-                vi: 'ここ、いいですか là cách nói ngắn của ここに すわっても いいですか: tôi ngồi đây được không?'
-              }
+              explanation:
+                'ここ、いいですか là cách nói ngắn của ここに すわっても いいですか: tôi ngồi đây được không?'
             },
             {
               id: 'l3-4',
@@ -1129,9 +1072,8 @@ export const n5MockTest2: MockTest = {
                 'すみません、しゃしんを とって ください。'
               ],
               answer: 2,
-              explanation: {
-                vi: 'とって ください là nhờ người kia chụp. とりましょうか là đề nghị chụp giúp, とっても いいですか là xin phép được chụp.'
-              }
+              explanation:
+                'とって ください là nhờ người kia chụp. とりましょうか là đề nghị chụp giúp, とっても いいですか là xin phép được chụp.'
             },
             {
               id: 'l3-5',
@@ -1144,9 +1086,8 @@ export const n5MockTest2: MockTest = {
                 'じゃあ、また あした。'
               ],
               answer: 0,
-              explanation: {
-                vi: 'Chủ nhà nói いらっしゃい rồi mời vào. はいっても いいですか là câu của người đến chơi.'
-              }
+              explanation:
+                'Chủ nhà nói いらっしゃい rồi mời vào. はいっても いいですか là câu của người đến chơi.'
             }
           ]
         },
@@ -1155,9 +1096,8 @@ export const n5MockTest2: MockTest = {
           kind: 'quickResponse',
           instruction:
             'もんだい４は、えなどが ありません。ぶんを きいて、１から３の なかから、いちばん いい ものを ひとつ えらんで ください。',
-          instructionTranslation: {
-            vi: 'Phần 4 không có tranh. Hãy nghe câu nói và chọn một đáp án đúng nhất từ 1 đến 3.'
-          },
+          instructionTranslation:
+            'Phần 4 không có tranh. Hãy nghe câu nói và chọn một đáp án đúng nhất từ 1 đến 3.',
           speakers: SPEAKERS,
           example: {
             id: 'l4-example',
@@ -1173,9 +1113,8 @@ export const n5MockTest2: MockTest = {
               'いいえ、はじめてじゃ ありません。'
             ],
             answer: 0,
-            explanation: {
-              vi: 'こちらこそ dùng để đáp lại lời chào làm quen: tôi cũng rất mong được giúp đỡ.'
-            }
+            explanation:
+              'こちらこそ dùng để đáp lại lời chào làm quen: tôi cũng rất mong được giúp đỡ.'
           },
           questions: [
             {
@@ -1187,9 +1126,7 @@ export const n5MockTest2: MockTest = {
                 '４{時|じ}に いきました。'
               ],
               answer: 1,
-              explanation: {
-                vi: 'Câu hỏi giờ hiện tại: sắp 4 giờ. ４じかん là khoảng thời gian 4 tiếng.'
-              }
+              explanation: 'Câu hỏi giờ hiện tại: sắp 4 giờ. ４じかん là khoảng thời gian 4 tiếng.'
             },
             {
               id: 'l4-2',
@@ -1200,9 +1137,8 @@ export const n5MockTest2: MockTest = {
                 'いいえ、だれにも あいませんでした。'
               ],
               answer: 2,
-              explanation: {
-                vi: 'だれかに là câu hỏi có hay không: không, tôi không gặp ai cả (だれにも + phủ định). だれも いません nghĩa là không có ai ở đây.'
-              }
+              explanation:
+                'だれかに là câu hỏi có hay không: không, tôi không gặp ai cả (だれにも + phủ định). だれも いません nghĩa là không có ai ở đây.'
             },
             {
               id: 'l4-3',
@@ -1213,9 +1149,8 @@ export const n5MockTest2: MockTest = {
                 'けさ つくりました。'
               ],
               answer: 0,
-              explanation: {
-                vi: 'だれが hỏi ai làm: chị gái tôi. Hai câu còn lại nói làm bằng gì và làm khi nào.'
-              }
+              explanation:
+                'だれが hỏi ai làm: chị gái tôi. Hai câu còn lại nói làm bằng gì và làm khi nào.'
             },
             {
               id: 'l4-4',
@@ -1226,9 +1161,8 @@ export const n5MockTest2: MockTest = {
                 'はい、おとして ください。'
               ],
               answer: 1,
-              explanation: {
-                vi: 'Người kia nhặt giúp đồ bạn đánh rơi nên bạn cảm ơn. どういたしまして là câu đáp lại lời cảm ơn.'
-              }
+              explanation:
+                'Người kia nhặt giúp đồ bạn đánh rơi nên bạn cảm ơn. どういたしまして là câu đáp lại lời cảm ơn.'
             },
             {
               id: 'l4-5',
@@ -1239,9 +1173,8 @@ export const n5MockTest2: MockTest = {
                 'てんぷらが すきです。'
               ],
               answer: 2,
-              explanation: {
-                vi: 'Câu hỏi có なにが thì không đáp bằng はい. Người ta hỏi thích món gì: tempura.'
-              }
+              explanation:
+                'Câu hỏi có なにが thì không đáp bằng はい. Người ta hỏi thích món gì: tempura.'
             },
             {
               id: 'l4-6',
@@ -1252,9 +1185,8 @@ export const n5MockTest2: MockTest = {
                 'いいえ、のみませんでした。'
               ],
               answer: 0,
-              explanation: {
-                vi: 'のみませんか là lời mời, không phải hỏi thói quen. いただきます là nhận lời.'
-              }
+              explanation:
+                'のみませんか là lời mời, không phải hỏi thói quen. いただきます là nhận lời.'
             }
           ]
         }

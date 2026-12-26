@@ -11,11 +11,11 @@ const meta = {
     index: 1,
     point: {
       pattern: 'N は N です',
-      title: { vi: 'A là B (câu khẳng định)' },
-      explanation: { vi: 'Dùng は để đánh dấu chủ đề và です để khẳng định một cách lịch sự.' },
+      title: 'A là B (câu khẳng định)',
+      explanation: 'Dùng は để đánh dấu chủ đề và です để khẳng định một cách lịch sự.',
       examples: [
-        { ja: '私は学生です。', meaning: { vi: 'Tôi là học sinh.' } },
-        { ja: 'これは本です。', meaning: { vi: 'Đây là quyển sách.' } }
+        { ja: '私は学生です。', meaning: 'Tôi là học sinh.' },
+        { ja: 'これは本です。', meaning: 'Đây là quyển sách.' }
       ]
     }
   }
@@ -32,11 +32,10 @@ export const RedundantTitleHidden: Story = {
     index: 4,
     point: {
       pattern: 'どこ / どちら',
-      title: { vi: 'どこ / どちら' },
-      explanation: {
-        vi: 'どこ hỏi nơi chốn. どちら lịch sự hơn và cũng hỏi được phương hướng hoặc địa điểm.'
-      },
-      examples: [{ ja: 'お手洗いは どこですか。', meaning: { vi: 'Nhà vệ sinh ở đâu?' } }]
+      title: 'どこ / どちら',
+      explanation:
+        'どこ hỏi nơi chốn. どちら lịch sự hơn và cũng hỏi được phương hướng hoặc địa điểm.',
+      examples: [{ ja: 'お手洗いは どこですか。', meaning: 'Nhà vệ sinh ở đâu?' }]
     }
   }
 };
@@ -46,29 +45,28 @@ export const MiniDialogue: Story = {
     index: 12,
     point: {
       pattern: '～ ね',
-      title: { vi: 'ね (nhỉ / đúng không ạ)' },
-      explanation: {
-        vi: 'Thêm ね cuối câu để xin đồng ý, thể hiện đồng cảm, hoặc xác nhận lại — giống "nhỉ", "đúng không" trong tiếng Việt.'
-      },
+      title: 'ね (nhỉ / đúng không ạ)',
+      explanation:
+        'Thêm ね cuối câu để xin đồng ý, thể hiện đồng cảm, hoặc xác nhận lại — giống "nhỉ", "đúng không" trong tiếng Việt.',
       examples: [
         {
           ja: '毎日 10時まで 勉強します。',
-          meaning: { vi: 'Hàng ngày tôi học đến 10 giờ.' },
+          meaning: 'Hàng ngày tôi học đến 10 giờ.',
           dialogueGroup: 'sympathy'
         },
         {
           ja: '大変ですね。',
-          meaning: { vi: 'Vất vả quá nhỉ.' },
+          meaning: 'Vất vả quá nhỉ.',
           dialogueGroup: 'sympathy'
         },
         {
           ja: '山田さんの 電話番号は 871 の 6813 です。',
-          meaning: { vi: 'Số điện thoại của anh Yamada là 871-6813.' },
+          meaning: 'Số điện thoại của anh Yamada là 871-6813.',
           dialogueGroup: 'confirm'
         },
         {
           ja: '871 の 6813 ですね。',
-          meaning: { vi: '871-6813, đúng không ạ.' },
+          meaning: '871-6813, đúng không ạ.',
           dialogueGroup: 'confirm'
         }
       ]

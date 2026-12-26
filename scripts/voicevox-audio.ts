@@ -9,7 +9,7 @@
  *   pnpm voicevox:audio                                          (N5 lessons 1-5)
  *   pnpm voicevox:audio --level n5 --from 1 --to 25 --speed 1
  *   pnpm voicevox:audio --kinds grammar,dialogue   (vocab, grammar, dialogue, conversation, reference)
- *   pnpm voicevox:audio --level kanji:grade-1 --from 1 --to 7   (a kanji track: readings + example words)
+ *   pnpm voicevox:audio --level kanji:grade-1 --from 1 --to 7   (a kanji track: its example words)
  *   pnpm voicevox:audio --level mock        (the JLPT mock tests' listening: one clip per tape line, fixed voices)
  *   pnpm voicevox:audio --level listening   (the listening exercises: one clip per line, fixed voices, mora timings)
  *   pnpm voicevox:audio --list-speakers
@@ -77,7 +77,6 @@ const CARD_KINDS = [
   'dialogue',
   'conversation',
   'reference',
-  'kanji',
   'example',
   'mock',
   'listening'
@@ -340,7 +339,7 @@ function sentenceCard(
     lesson,
     kanji: jp,
     kana: '',
-    meaning: sentence.meaning.vi,
+    meaning: sentence.meaning,
     text,
     expected: checkable ? reading : '',
     uncheckable: !checkable,
@@ -380,9 +379,9 @@ function grammarExampleCards(
 }
 
 /**
- * A kanji track: what a kanji card, its writing page and its flashcards speak. Every text is kana:
- * the writing page reads `onyomi[0] ?? kunyomi[0]` (`kanji-writing.tsx`), an example word (card and
- * flashcard) its joined reading; a kanji that is no word on its own has a silent flashcard. An example is sent as written first, for a better accent.
+ * A kanji track: what a kanji card, its writing page and its flashcards speak, which is only its
+ * example words (a kanji that is no word on its own is silent). The site text is the word's joined
+ * reading in kana; the word is sent as written first, for a better accent.
  */
 function collectKanjiCards(slug: string, from: number, to: number, kinds: Set<CardKind>): Card[] {
   const track = kanjiTracks.find((candidate) => candidate.slug === slug);
@@ -420,21 +419,7 @@ function collectKanjiCards(slug: string, from: number, to: number, kinds: Set<Ca
     .filter((lesson) => lesson.number >= from && lesson.number <= to)
     .flatMap((lesson) =>
       lesson.kanji.flatMap((entry) => {
-        const meaning = entry.meaning.vi;
-        const readings = kinds.has('kanji')
-          ? [(entry.onyomi[0] ?? entry.kunyomi[0] ?? entry.char).replace('.', '')]
-          : [];
-        const readingCards = readings.map((reading, index) =>
-          kanaCard(
-            `${lesson.number}:${entry.char}:${index}`,
-            'kanji',
-            lesson.number,
-            entry.char,
-            reading,
-            meaning
-          )
-        );
-        const exampleCards = kinds.has('example')
+        return kinds.has('example')
           ? entry.examples.map((example) => {
               const word = example.parts.map((part) => part.text).join('');
               const reading = example.parts.map((part) => part.reading).join('');
@@ -445,13 +430,11 @@ function collectKanjiCards(slug: string, from: number, to: number, kinds: Set<Ca
                 lesson.number,
                 word,
                 reading,
-                example.meaning.vi,
+                example.meaning,
                 word
               );
             })
           : [];
-
-        return [...readingCards, ...exampleCards];
       })
     );
 }
@@ -576,7 +559,7 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
           lesson: lesson.number,
           kanji,
           kana,
-          meaning: item.meaning.vi,
+          meaning: item.meaning,
           text,
           expected,
           uncheckable: !isKanaText(wordReading(item)),
@@ -644,7 +627,7 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
               // A cell's `speech` is what the site reads, so it names the clip too.
               // `speech` is plain kana, so it carries no ruby.
               ja: cell.speech ?? cell.ja,
-              meaning: cell.meaning ?? { vi: '' }
+              meaning: cell.meaning ?? ''
             })
           )
         );

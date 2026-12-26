@@ -29,13 +29,12 @@ import { n4Lesson50 } from '@/constants/courses/n4/lessons-50.ts';
 export const n4Course: Course = {
   level: 'n4',
   code: 'N4',
-  name: { vi: 'Khóa học JLPT N4' },
-  subtitle: { vi: 'Minna no Nihongo Sơ cấp II - bài 26 đến 50.' },
-  intro: { vi: 'Tiếp nối N5 với Minna Sơ cấp II, bao phủ ngữ pháp và từ vựng JLPT N4.' },
-  seoTitle: { vi: 'Khóa học JLPT N4 - Từ vựng & Ngữ pháp' },
-  seoDescription: {
-    vi: 'Khóa học JLPT N4 theo Minna Sơ cấp II. Bài 26-50 với từ vựng, ngữ pháp và luyện viết câu.'
-  },
+  name: 'Khóa học JLPT N4',
+  subtitle: 'Minna no Nihongo Sơ cấp II - bài 26 đến 50.',
+  intro: 'Tiếp nối N5 với Minna Sơ cấp II, bao phủ ngữ pháp và từ vựng JLPT N4.',
+  seoTitle: 'Khóa học JLPT N4 - Từ vựng & Ngữ pháp',
+  seoDescription:
+    'Khóa học JLPT N4 theo Minna Sơ cấp II. Bài 26-50 với từ vựng, ngữ pháp và luyện viết câu.',
   lessons: withSequentialNumbers(
     [
       n4Lesson26,

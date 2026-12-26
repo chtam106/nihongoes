@@ -16,14 +16,6 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      // The site is Vietnamese only, at the root: links from when it had two languages.
-      // The bare prefix needs its own rule: an empty `:path*` gives an empty Location.
-      { source: '/:locale(vi|en)', destination: '/', permanent: true },
-      {
-        source: '/:locale(vi|en)/:path+',
-        destination: '/:path+',
-        permanent: true
-      },
       {
         source: '/:level(n5|n4)/vocabulary',
         destination: '/vocabulary',
@@ -63,9 +55,8 @@ const nextConfig: NextConfig = {
       }
     ];
   }
-  // Runs on a server (Vercel): routes are still statically pre-rendered
-  // (`generateStaticParams`), and `proxy.ts` maps root URLs to the
-  // `[locale]` segment - so there is no `output: 'export'`.
+  // Runs on a server (Vercel), for the redirects above and custom flashcard collection
+  // pages; every other route is pre-rendered, so there is no `output: 'export'`.
 };
 
 export default withSentryConfig(withNextIntl(nextConfig), {
