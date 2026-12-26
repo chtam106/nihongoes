@@ -13,9 +13,11 @@ type SpeakButtonProps = {
   size?: 'small' | 'medium';
   /** Voice of the clip (WORD_VOICE for a word); defaults to READING_VOICE. */
   voice?: SpeechVoice;
+  /** Shown but off: there is nothing to read aloud (a kanji that is no word on its own). */
+  disabled?: boolean;
 };
 
-export function SpeakButton({ text, size = 'small', voice }: SpeakButtonProps) {
+export function SpeakButton({ text, size = 'small', voice, disabled = false }: SpeakButtonProps) {
   const { t } = useTranslation();
   const speechEnabled = useSpeechEnabled();
   const spokenText = formatJapaneseDisplay(text);
@@ -33,10 +35,11 @@ export function SpeakButton({ text, size = 'small', voice }: SpeakButtonProps) {
 
   return (
     <IconButton
-      ref={preloadRef}
+      ref={disabled ? undefined : preloadRef}
       className="no-print"
       onClick={handleClick}
       size={size}
+      disabled={disabled}
       aria-label={t('common.playAudio')}
     >
       <VolumeUpIcon fontSize="inherit" />

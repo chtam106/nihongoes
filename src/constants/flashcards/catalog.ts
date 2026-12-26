@@ -174,6 +174,8 @@ export type FlashcardItem = {
     radicalNumber?: number;
     /** On a kanji card: its components, for the ChatGPT prompt to compare (`kanjiPartsAskText`). */
     askParts?: ViText;
+    /** On a kanji card: the kanji is no word on its own (学), so there is nothing to read aloud. */
+    notAWord?: true;
     /** On a kanji card: its readings, for the ChatGPT prompt (`kanjiReadingsAskContext`). */
     askOnyomi?: string;
     askKunyomi?: string;
@@ -188,6 +190,18 @@ export type ResolvableFlashcard = {
   /** Set on a course vocab or phrase card: the lesson it comes from, noted on the card. */
   lesson?: FlashcardLesson;
 };
+
+/** What a card reads aloud; null for a radical and for a kanji that is no word on its own. */
+export function flashcardSpeech({
+  type,
+  item
+}: Pick<ResolvableFlashcard, 'type' | 'item'>): string | null {
+  if (type === 'radical' || item.notAWord) {
+    return null;
+  }
+
+  return item.speech ?? item.kana;
+}
 
 /** A card's lesson: its course, number and page (`/n5/lesson-14`). */
 export type FlashcardLesson = { level: CourseLevel; number: number; path: string };
