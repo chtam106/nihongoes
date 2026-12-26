@@ -84,7 +84,7 @@ describe('grammar flashcards', () => {
       .filter(
         ({ sentence }) =>
           // The note may also name the question it answers: (trả lời câu "...", nói thân mật).
-          !/[(,] ?nói thân mật\)$/.test(sentence.meaning)
+          !/[(,] ?(?:nói thân mật|ra lệnh gắt)\)$/.test(sentence.meaning)
       )
       .map(({ lesson, sentence }) => `L${lesson} ${rubyPlain(sentence.ja)}`);
 

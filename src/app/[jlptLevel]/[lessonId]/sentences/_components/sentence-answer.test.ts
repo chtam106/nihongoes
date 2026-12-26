@@ -932,6 +932,185 @@ describe('isSentenceCorrect', () => {
     expect(isSentenceCorrect('お腹が痛いね', 'おなかがすいたね。')).toBe(false);
   });
 
+  it('takes a plain reason before から', () => {
+    expect(isSentenceCorrect('外は寒いから、着ます', '外は寒いですから、着ます。')).toBe(true);
+    expect(isSentenceCorrect('外は寒いだから、着ます', '外は寒いですから、着ます。')).toBe(false);
+    expect(isSentenceCorrect('連休だから、込みます', '連休ですから、込みます。')).toBe(true);
+    expect(isSentenceCorrect('連休から、込みます', '連休ですから、込みます。')).toBe(false);
+    expect(isSentenceCorrect('きれいだから、買います', 'きれいですから、買います。')).toBe(true);
+    expect(isSentenceCorrect('きれいから、買います', 'きれいですから、買います。')).toBe(false);
+    expect(isSentenceCorrect('熱があるから、休みます', '熱がありますから、休みます。')).toBe(true);
+    expect(
+      isSentenceCorrect('せきが続いているから、休みます', 'せきが続いていますから、休みます。')
+    ).toBe(true);
+    expect(
+      isSentenceCorrect('よく勉強したから、合格します', 'よく勉強しましたから、合格します。')
+    ).toBe(true);
+    expect(
+      isSentenceCorrect(
+        '雨が降るかもしれないから、帰ります',
+        '雨が降るかもしれませんから、帰ります。'
+      )
+    ).toBe(true);
+  });
+
+  it('drops です before から after a past adjective, but not after a noun in い', () => {
+    expect(isSentenceCorrect('寒かったから、帰ります', '寒かったですから、帰ります。')).toBe(true);
+    expect(isSentenceCorrect('寒かっただから、帰ります', '寒かったですから、帰ります。')).toBe(
+      false
+    );
+    expect(isSentenceCorrect('お祝いだから、買います', 'お祝いですから、買います。')).toBe(true);
+    expect(isSentenceCorrect('お祝いから、買います', 'お祝いですから、買います。')).toBe(false);
+  });
+
+  it('takes の中 for "từ trong" only, and 無理(を)します', () => {
+    expect(
+      isSentenceCorrect(
+        '部屋の中から音が聞こえます',
+        '部屋から音が聞こえます。',
+        undefined,
+        'Nghe thấy tiếng từ trong phòng.'
+      )
+    ).toBe(true);
+    expect(
+      isSentenceCorrect(
+        '部屋の中から音が聞こえます',
+        '部屋から音が聞こえます。',
+        undefined,
+        'Nghe thấy tiếng từ phòng.'
+      )
+    ).toBe(false);
+    expect(isSentenceCorrect('無理しないほうがいいです', '無理をしないほうがいいです。')).toBe(
+      true
+    );
+  });
+
+  it('takes ぐらい for ほど after a number, and あいさつ(を)します', () => {
+    const time = [{ base: '30分', reading: 'さんじゅっぷん' }];
+    expect(isSentenceCorrect('30分ぐらいで戻ります', '30分ほどで戻ります。', time)).toBe(true);
+    expect(isSentenceCorrect('30分で戻ります', '30分ほどで戻ります。')).toBe(false);
+    expect(isSentenceCorrect('先生にあいさつしなさい', '先生にあいさつをしなさい。')).toBe(true);
+    expect(isSentenceCorrect('先生にあいさつがしなさい', '先生にあいさつをしなさい。')).toBe(false);
+  });
+
+  it('takes ぐらい for ほど only after a number', () => {
+    expect(isSentenceCorrect('去年ぐらい寒くないです', '去年ほど寒くないです。')).toBe(false);
+    expect(isSentenceCorrect('日本人ぐらい上手です', '日本人ほど上手です。')).toBe(false);
+    expect(isSentenceCorrect('どのぐらいかかりますか', 'どのくらいかかりますか？')).toBe(true);
+    expect(isSentenceCorrect('どのほどかかりますか', 'どのくらいかかりますか？')).toBe(false);
+  });
+
+  it('takes が for the topic inside what is passed on', () => {
+    expect(
+      isSentenceCorrect(
+        'ミラーさんは式が10時に始まると言っていました',
+        'ミラーさんは、式は10時に始まると言っていました。'
+      )
+    ).toBe(true);
+    expect(
+      isSentenceCorrect(
+        'ミラーさんが式は10時に始まると言っていました',
+        'ミラーさんは、式は10時に始まると言っていました。'
+      )
+    ).toBe(false);
+    expect(
+      isSentenceCorrect(
+        '田中さんに会議が3時からだと伝えていただけませんか',
+        '田中さんに会議は3時からだと伝えていただけませんか？'
+      )
+    ).toBe(true);
+    expect(
+      isSentenceCorrect(
+        '先生は入ってがいけないと言っていました',
+        '先生は入ってはいけないと言っていました。'
+      )
+    ).toBe(false);
+  });
+
+  it('keeps は that stands for を, and the phone someone buys', () => {
+    expect(
+      isSentenceCorrect(
+        '田中さんは肉が食べないと言っていました',
+        '田中さんは、肉は食べないと言っていました。'
+      )
+    ).toBe(false);
+    expect(
+      isSentenceCorrect(
+        '先生はレポートの締め切りが金曜日だと言っていました',
+        '先生は、レポートの締め切りは金曜日だと言っていました。'
+      )
+    ).toBe(true);
+    expect(isSentenceCorrect('この電話してください', 'この電話をください。')).toBe(false);
+    expect(isSentenceCorrect('この電話をください', 'この電話をください。')).toBe(true);
+  });
+
+  it('takes the other ways to ask, tell and warn of lesson 33', () => {
+    expect(isSentenceCorrect('この漢字は何と読むんですか', 'この漢字は何と読みますか？')).toBe(
+      true
+    );
+    expect(isSentenceCorrect('この漢字は何を読むんですか', 'この漢字は何と読みますか？')).toBe(
+      false
+    );
+    expect(
+      isSentenceCorrect('入口には「禁煙」と書いてあります', '入口に「禁煙」と書いてあります。')
+    ).toBe(true);
+    expect(isSentenceCorrect('あとで電話してください', 'あとで電話をください。')).toBe(true);
+    expect(isSentenceCorrect('後で電話をください', 'あとで電話をください。')).toBe(true);
+    expect(isSentenceCorrect('車に気をつけなさい', '車に注意しなさい。')).toBe(true);
+    expect(isSentenceCorrect('車を注意しなさい', '車に注意しなさい。')).toBe(false);
+    expect(isSentenceCorrect('授業がもうすぐ始まります', 'もうすぐ授業が始まります。')).toBe(true);
+  });
+
+  it('lets a limit with で stand before or after its place or object', () => {
+    expect(isSentenceCorrect('20分で駅まで行けますか', '駅まで20分で行けますか？')).toBe(true);
+    expect(isSentenceCorrect('20分に駅まで行けますか', '駅まで20分で行けますか？')).toBe(false);
+    expect(isSentenceCorrect('3日でこの本を読みました', 'この本を3日で読みました。')).toBe(true);
+    expect(
+      isSentenceCorrect(
+        'この店では昼ごはんが500円で食べられます',
+        'この店では500円で昼ごはんが食べられます。'
+      )
+    ).toBe(true);
+  });
+
+  it('leaves out 私が in an offer with ましょう', () => {
+    expect(
+      isSentenceCorrect(
+        '電気をつけましょう',
+        '私が電気をつけましょう。',
+        undefined,
+        'Để tôi bật đèn cho.'
+      )
+    ).toBe(true);
+    expect(
+      isSentenceCorrect(
+        '私は電気をつけましょう',
+        '私が電気をつけましょう。',
+        undefined,
+        'Để tôi bật đèn cho.'
+      )
+    ).toBe(false);
+    expect(isSentenceCorrect('電気をつけましょう', '私が電気をつけましょう。')).toBe(false);
+  });
+
+  it('takes を or が for what is wanted, but keeps を of a way passed', () => {
+    expect(isSentenceCorrect('何か楽しいことがしたいです', '何か楽しいことをしたいです。')).toBe(
+      true
+    );
+    expect(isSentenceCorrect('空が飛びたいです', '空を飛びたいです。')).toBe(false);
+  });
+
+  it('takes じゃあ, ちょっと and やけどする', () => {
+    expect(isSentenceCorrect('じゃあ、帰ります', 'じゃ、帰ります。')).toBe(true);
+    expect(isSentenceCorrect('ちょっと休みます', '少し休みます。')).toBe(true);
+    expect(isSentenceCorrect('やけどするかもしれません', 'やけどをするかもしれません。')).toBe(
+      true
+    );
+    expect(isSentenceCorrect('やけどがするかもしれません', 'やけどをするかもしれません。')).toBe(
+      false
+    );
+  });
+
   it('ignores upper and lower case in Latin words', () => {
     const answer = '「hand」は日本語で何ですか？';
     expect(isSentenceCorrect('「Hand」は日本語で何ですか', answer)).toBe(true);

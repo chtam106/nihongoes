@@ -5,25 +5,19 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting = {
     {
       pattern: 'Imperative / Prohibitive',
       items: [
+        { prompt: 'Động đất! Chạy mau!', ja: '{地|じ}{震|しん}だ！{早|はや}く{逃|に}げろ！' },
         {
-          prompt: 'Cháy rồi! Chạy mau!',
-          ja: '{火|か}{事|じ}だ！{早|はや}く {逃|に}げろ！'
-        },
-        {
-          prompt: 'Không được làm ồn trong bệnh viện.',
-          ja: '{病|びょう}{院|いん}の {中|なか}で {騒|さわ}ぐな。'
+          prompt: 'Đừng làm ồn trong thư viện! (bố mắng con)',
+          ja: '{図|と}{書|しょ}{館|かん}で{騒|さわ}ぐな！'
         },
         {
           prompt: 'Cố lên! Chạy nhanh nữa lên!',
-          ja: 'がんばれ！もっと {速|はや}く {走|はし}れ！'
+          ja: '{頑|がん}{張|ば}れ！もっと{速|はや}く{走|はし}れ！'
         },
+        { prompt: 'Nguy hiểm! Dừng lại!', ja: '{危|あぶ}ない！{止|と}まれ！' },
         {
-          prompt: 'Nguy hiểm! Dừng lại!',
-          ja: '{危|あぶ}ない！{止|と}まれ！'
-        },
-        {
-          prompt: 'Trận đấu vẫn chưa kết thúc. Đừng bỏ cuộc!',
-          ja: '{試|し}{合|あい}は まだ {終|お}わって いない。あきらめるな！'
+          prompt: 'Đừng bỏ cuộc! Cố lên nữa đi!',
+          ja: 'あきらめるな！もっと{頑|がん}{張|ば}れ！'
         }
       ]
     },
@@ -31,140 +25,127 @@ export const n4Lesson33SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-ます なさい',
       items: [
         {
-          prompt: 'Khi qua đường phải chú ý xe cộ.',
-          ja: '{道|みち}を {渡|わた}る ときは、{車|くるま}に {注|ちゅう}{意|い}しなさい。'
+          prompt: 'Khi qua đường, con chú ý xe cộ nhé.',
+          ja: '{道|みち}を{渡|わた}るときは、{車|くるま}に{注|ちゅう}{意|い}しなさい。'
         },
         {
-          prompt: 'Sắp vào học rồi. Mau về chỗ ngồi đi.',
-          ja: '{授|じゅ}{業|ぎょう}が {始|はじ}まりますよ。{早|はや}く {席|せき}に {戻|もど}りなさい。'
+          prompt: 'Giờ học sắp bắt đầu rồi. Các em mau về chỗ đi.',
+          ja: 'もうすぐ{授|じゅ}{業|ぎょう}が{始|はじ}まりますよ。{早|はや}く{席|せき}に{戻|もど}りなさい。'
         },
         {
-          prompt: '10 giờ rồi đấy. Mau đi ngủ đi.',
-          ja: 'もう 10{時|じ}ですよ。{早|はや}く {寝|ね}なさい。'
+          prompt: '10 giờ rồi đấy. Con mau đi ngủ đi.',
+          ja: 'もう{10|じゅう}{時|じ}ですよ。{早|はや}く{寝|ね}なさい。'
         },
         {
-          prompt: 'Làm bài tập trước rồi hãy đi chơi.',
-          ja: '{遊|あそ}ぶ {前|まえ}に {宿|しゅく}{題|だい}を しなさい。'
+          prompt: 'Trước khi đi chơi, con làm bài tập đi.',
+          ja: '{遊|あそ}びに{行|い}く{前|まえ}に、{宿|しゅく}{題|だい}をしなさい。'
         },
-        {
-          prompt: 'Đừng cãi nhau, hãy chơi hòa thuận với nhau.',
-          ja: 'けんかしないで、{仲|なか}よく しなさい。'
-        }
+        { prompt: 'Con chào thầy đi.', ja: '{先|せん}{生|せい}にあいさつをしなさい。' }
       ]
     },
     {
-      pattern: 'X は Y と {書|か}いて あります / Y と {読|よ}みます',
-
+      pattern: '～と {書|か}いて あります / ～と {読|よ}みます',
       items: [
         {
-          prompt: 'Ở lối vào có viết "cấm vào".',
-          ja: '{入|いり}{口|ぐち}に「{立|たち}{入|いり}{禁|きん}{止|し}」と {書|か}いて あります。'
+          prompt: 'Ở lối vào có ghi "立入禁止".',
+          ja: '{入|いり}{口|ぐち}に「{立|たち}{入|いり}{禁|きん}{止|し}」と{書|か}いてあります。'
         },
         {
-          prompt: 'Chữ 出口 đọc là "deguchi".',
-          ja: '「{出|で}{口|ぐち}」は「でぐち」と {読|よ}みます。'
+          prompt: 'Chữ "出口" đọc là "でぐち".',
+          ja: '「{出|で}{口|ぐち}」は「でぐち」と{読|よ}みます。'
         },
         {
-          prompt: 'Trên máy có viết "cấm sử dụng".',
-          ja: '{機|き}{械|かい}に「{使|し}{用|よう}{禁|きん}{止|し}」と {書|か}いて あります。'
+          prompt: 'Ở cái máy này có ghi "使用禁止".',
+          ja: 'この{機|き}{械|かい}に「{使|し}{用|よう}{禁|きん}{止|し}」と{書|か}いてあります。'
         },
         {
-          prompt: 'Trên đường có viết "đi chậm".',
-          ja: '{道|みち}に「{徐|じょ}{行|こう}」と {書|か}いて あります。'
+          prompt: 'Ở đằng kia có ghi "非常口".',
+          ja: 'あそこに「{非|ひ}{常|じょう}{口|ぐち}」と{書|か}いてあります。'
         },
         {
-          prompt: 'Chữ 非常口 đọc là "hijōguchi".',
-          ja: '「{非|ひ}{常|じょう}{口|ぐち}」は「ひじょうぐち」と {読|よ}みます。'
+          prompt: 'Chữ Hán này đọc là gì?',
+          ja: 'この{漢|かん}{字|じ}は{何|なん}と{読|よ}みますか？'
         }
       ]
     },
     {
       pattern: 'X は Y という {意|い}{味|み}です',
-
       items: [
         {
-          prompt: '"Mien phi" nghĩa là không trả tiền.',
-          ja: '「{無|む}{料|りょう}」は お{金|かね}が いらない という {意|い}{味|み}です。'
+          prompt: '"無料" nghĩa là không cần trả tiền.',
+          ja: '「{無|む}{料|りょう}」はお{金|かね}を{払|はら}わなくてもいいという{意|い}{味|み}です。'
+        },
+        { prompt: 'Ký hiệu này nghĩa là gì?', ja: 'このマークはどういう{意|い}{味|み}ですか？' },
+        {
+          prompt: '"使用中" nghĩa là bây giờ đang sử dụng.',
+          ja: '「{使|し}{用|よう}{中|ちゅう}」は{今|いま}{使|つか}っているという{意|い}{味|み}です。'
         },
         {
-          prompt: 'Ký hiệu này nghĩa là gì? ...Nghĩa là "giảm giá".',
-          ja: 'この マークは どういう {意|い}{味|み}ですか。……「{割|わり}{引|びき}」という {意|い}{味|み}です。'
+          prompt: 'Ký hiệu này nghĩa là tái chế được.',
+          ja: 'このマークはリサイクルできるという{意|い}{味|み}です。'
         },
         {
-          prompt: '"使用中" nghĩa là đang có người sử dụng.',
-          ja: '「{使|し}{用|よう}{中|ちゅう}」は {今|いま} だれかが {使|つか}っている という {意|い}{味|み}です。'
-        },
-        {
-          prompt: '"Dang tuyen" nghĩa là đang tìm người.',
-          ja: '「{募|ぼ}{集|しゅう}{中|ちゅう}」は {人|ひと}が ほしい という {意|い}{味|み}です。'
-        },
-        {
-          prompt: '"Uong thoai mai" nghĩa là uống nhiều được.',
-          ja: '「{飲|の}み{放|ほう}{題|だい}」は いくらでも {飲|の}める という {意|い}{味|み}です。'
+          prompt: '"飲み放題" nghĩa là uống bao nhiêu cũng được.',
+          ja: '「{飲|の}み{放|ほう}{題|だい}」はいくら{飲|の}んでもいいという{意|い}{味|み}です。'
         }
       ]
     },
     {
-      pattern: 'Plain form + と {言|い}っていました',
-
+      pattern: '「～」/ Plain form + と {言|い}って いました',
       items: [
         {
-          prompt: 'Cảnh sát nói ở đây cấm đỗ xe.',
-          ja: '{警|けい}{察|さつ}の {人|ひと}が、ここは {駐|ちゅう}{車|しゃ}{禁|きん}{止|し}だと {言|い}っていました。'
+          prompt: 'Cảnh sát nói là không được đỗ xe ở đây.',
+          ja: '{警|けい}{察|さつ}は、ここに{車|くるま}を{止|と}めてはいけないと{言|い}っていました。'
         },
         {
-          prompt: 'Người phụ trách nói buổi lễ khoảng 10 phút nữa sẽ bắt đầu.',
-          ja: '{係|かかり}の {人|ひと}が、{式|しき}は 10{分|ぷん}ほどで {始|はじ}まると {言|い}っていました。'
+          prompt: 'Anh Miller nói là buổi lễ bắt đầu lúc 10 giờ.',
+          ja: 'ミラーさんは、{式|しき}は{10|じゅう}{時|じ}に{始|はじ}まると{言|い}っていました。'
         },
         {
-          prompt: 'Thầy giáo nói hạn nộp báo cáo là thứ sáu.',
-          ja: '{先|せん}{生|せい}が、レポートの {締|し}め{切|き}りは {金|きん}{曜|よう}{日|び}だと {言|い}っていました。'
+          prompt: 'Thầy giáo nói hạn chót nộp báo cáo là thứ sáu.',
+          ja: '{先|せん}{生|せい}は、レポートの{締|し}め{切|き}りは{金|きん}{曜|よう}{日|び}だと{言|い}っていました。'
         },
         {
-          prompt: 'Anh ấy nói nguy hiểm nên đừng vào.',
-          ja: '{危|き}{険|けん}だから {入|はい}るなと {言|い}っていました。'
+          prompt: 'Chị Sato nói là không dự được cuộc họp ngày mai.',
+          ja: '{佐|さ}{藤|とう}さんはあしたの{会|かい}{議|ぎ}に{出|しゅっ}{席|せき}できないと{言|い}っていました。'
         },
         {
-          prompt: 'Tàu đang dừng vì tai nạn, nhưng họ nói 20 phút nữa sẽ chạy.',
-          ja: '{事|じ}{故|こ}で {電|でん}{車|しゃ}が {止|と}まっていますが、あと 20{分|ぷん}で {動|うご}くと {言|い}っていました。'
+          prompt: 'Anh Suzuki nói khoảng 30 phút nữa sẽ quay lại.',
+          ja: '{鈴|すず}{木|き}さんは{30分|さんじゅっぷん}ほどで{戻|もど}ると{言|い}っていました。'
         }
       ]
     },
     {
-      pattern: 'Plain form + と {伝|つた}えていただけませんか',
-
+      pattern: '「～」/ Plain form + と {伝|つた}えて いただけませんか',
       items: [
         {
-          prompt: 'Anh nhắn giúp anh Tanaka là cuộc họp bắt đầu từ 3 giờ được không?',
-          ja: '{田|た}{中|なか}さんに、{会|かい}{議|ぎ}は 3{時|じ}からだと {伝|つた}えていただけませんか。'
+          prompt: 'Anh nhắn giúp anh Tanaka là cuộc họp từ 3 giờ được không ạ?',
+          ja: '{田|た}{中|なか}さんに{会|かい}{議|ぎ}は{3|さん}{時|じ}からだと{伝|つた}えていただけませんか？'
         },
         {
-          prompt: 'Anh nhắn giúp trưởng phòng là hôm nay tôi đến muộn một chút được không?',
-          ja: '{部|ぶ}{長|ちょう}に、{今日|きょう}は {少|すこ}し {遅|おく}れると {伝|つた}えていただけませんか。'
+          prompt: 'Chị nhắn giúp trưởng phòng là tôi sẽ đến muộn khoảng 10 phút được không ạ?',
+          ja: '{部|ぶ}{長|ちょう}に{10分|じゅっぷん}ほど{遅|おく}れると{伝|つた}えていただけませんか？'
         },
         {
-          prompt: 'Anh báo giúp khách là bãi đỗ xe miễn phí được không?',
-          ja: 'お{客|きゃく}{様|さま}に、{駐|ちゅう}{車|しゃ}{場|じょう}は {無|む}{料|りょう}だと {伝|つた}えていただけませんか。'
+          prompt: 'Anh nhắn giúp chị Watanabe hạn chót là ngày kia được không ạ?',
+          ja: '{渡|わた}{辺|なべ}さんに{締|し}め{切|き}りはあさってだと{伝|つた}えていただけませんか？'
         },
         {
-          prompt: 'Anh nhắn giúp anh Yamada lát nữa gọi lại cho tôi được không?',
-          ja: '{山|やま}{田|だ}さんに、{後|あと}で {電|でん}{話|わ}を くださいと {伝|つた}えていただけませんか。'
+          prompt: 'Chị nhắn giúp anh Wang là "Lát nữa gọi điện cho tôi nhé" được không ạ?',
+          ja: 'ワンさんに「あとで{電|でん}{話|わ}をください」と{伝|つた}えていただけませんか？'
         },
         {
-          prompt: 'Anh dặn giúp bọn trẻ là không được bơi ở sông nhé.',
-          ja: '{子|こ}どもたちに、{川|かわ}で {泳|およ}いでは いけないと {伝|つた}えていただけませんか。'
+          prompt: 'Anh nhắn giúp chị Maria là buổi lễ ngày mai bắt đầu lúc 10 giờ được không ạ?',
+          ja: 'マリアさんにあしたの{式|しき}は{10|じゅう}{時|じ}に{始|はじ}まると{伝|つた}えていただけませんか？'
         }
       ]
     }
   ],
   phrases: [
     {
-      prompt: 'Không được nữa. Tôi không chạy thêm được.',
-      ja: 'もう だめです。{走|はし}れません。'
+      prompt: 'Không được rồi. Tôi không chạy nổi nữa.',
+      ja: 'だめです。もう{走|はし}れません。'
     },
-    {
-      prompt: 'Cố lên!',
-      ja: '{頑|がん}{張|ば}れ。'
-    }
+    { prompt: 'Cố lên!', ja: '{頑|がん}{張|ば}れ！' }
   ]
 };

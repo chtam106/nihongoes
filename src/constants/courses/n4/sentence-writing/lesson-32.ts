@@ -6,24 +6,24 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-た / V-ない + ほうが いいです',
       items: [
         {
-          prompt: 'Mỗi ngày nên vận động một chút.',
-          ja: '{毎|まい}{日|にち} {少|すこ}し {運|うん}{動|どう}した ほうが いいですよ。'
+          prompt: 'Anh nên vận động một chút mỗi ngày.',
+          ja: '{毎|まい}{日|にち}{少|すこ}し{運|うん}{動|どう}したほうがいいですよ。'
         },
         {
-          prompt: 'Anh đang sốt, hôm nay đừng cố quá thì hơn.',
-          ja: '{熱|ねつ}が ありますから、{今日|きょう}は {無|む}{理|り}を しない ほうが いいですよ。'
+          prompt: 'Anh đang sốt nên hôm nay đừng cố quá sức thì hơn.',
+          ja: '{熱|ねつ}がありますから、{今日|きょう}は{無|む}{理|り}をしないほうがいいですよ。'
         },
         {
-          prompt: 'Khi bị sốt thì nên chườm lạnh đầu.',
-          ja: '{熱|ねつ}が ある ときは、{頭|あたま}を {冷|ひ}やした ほうが いいです。'
+          prompt: 'Khi bị bỏng thì nên làm mát bằng nước.',
+          ja: 'やけどをしたときは、{水|みず}で{冷|ひ}やしたほうがいいです。'
         },
         {
-          prompt: 'Bên ngoài lạnh, nên mặc áo khoác vào.',
-          ja: '{外|そと}は {寒|さむ}いですから、コートを {着|き}た ほうが いいですよ。'
+          prompt: 'Bên ngoài lạnh nên anh mặc áo khoác vào thì hơn.',
+          ja: '{外|そと}は{寒|さむ}いですから、コートを{着|き}たほうがいいですよ。'
         },
         {
-          prompt: 'Ho nặng thế thì nên đi đến bệnh viện.',
-          ja: 'せきが ひどいですから、{病|びょう}{院|いん}へ {行|い}った ほうが いいですよ。'
+          prompt: 'Anh bị ho kéo dài nên đi bệnh viện thì hơn.',
+          ja: 'せきが{続|つづ}いていますから、{病|びょう}{院|いん}へ{行|い}ったほうがいいですよ。'
         }
       ]
     },
@@ -31,28 +31,28 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting = {
       pattern: 'Plain form + でしょう',
       items: [
         {
-          prompt: 'Tối nay tạnh mưa, ngày mai có lẽ trời nắng.',
-          ja: '{今|こん}{夜|や} {雨|あめ}が やんで、あしたは {晴|は}れるでしょう。'
+          prompt: 'Ngày mai chắc trời sẽ nắng.',
+          ja: 'あしたは{晴|は}れるでしょう。'
         },
         {
-          prompt: 'Từ chiều trời có lẽ sẽ nhiều mây.',
-          ja: '{午|ご}{後|ご}から {曇|くも}るでしょう。'
+          prompt: 'Từ chiều chắc trời sẽ nhiều mây.',
+          ja: '{午|ご}{後|ご}から{曇|くも}るでしょう。'
         },
         {
-          prompt: 'Đội đó mạnh nên chắc chắn sẽ thắng.',
-          ja: 'あの チームは {強|つよ}いですから、きっと {勝|か}つでしょう。'
+          prompt: 'Đội của anh Miller mạnh, nên chắc chắn sẽ thắng.',
+          ja: 'ミラーさんのチームは{強|つよ}いですから、きっと{勝|か}つでしょう。'
         },
         {
-          prompt: 'Đường đông thế này chắc sẽ trễ họp mất.',
-          ja: '{道|みち}が こんなに {込|こ}んでいますから、{会|かい}{議|ぎ}に {遅|おく}れるでしょう。'
+          prompt: 'Đường đông thế này thì chắc sẽ đến họp muộn.',
+          ja: '{道|みち}がこんなに{込|こ}んでいますから、{会|かい}{議|ぎ}に{遅|おく}れるでしょう。'
         },
         {
-          prompt: 'Anh đã học chăm như vậy thì chắc chắn sẽ đỗ.',
-          ja: 'よく {勉|べん}{強|きょう}しましたから、きっと {合|ごう}{格|かく}するでしょう。'
+          prompt: 'Anh ấy đã học rất chăm nên chắc chắn sẽ đỗ.',
+          ja: '{彼|かれ}はよく{勉|べん}{強|きょう}しましたから、きっと{合|ごう}{格|かく}するでしょう。'
         },
         {
-          prompt: 'Đã uống thuốc rồi nên đến mai chắc sẽ hạ sốt.',
-          ja: '{薬|くすり}を {飲|の}みましたから、{熱|ねつ}は あしたには {下|さ}がるでしょう。'
+          prompt: 'Nghe thấy tiếng ti vi từ trong phòng nên chắc anh Miller đang ở nhà.',
+          ja: '{部|へ}{屋|や}からテレビの{音|おと}が{聞|き}こえますから、ミラーさんは{家|うち}にいるでしょう。'
         }
       ]
     },
@@ -60,32 +60,32 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting = {
       pattern: 'Plain form + かもしれません',
       items: [
         {
-          prompt: 'Đang kỳ nghỉ dài nên đường có thể đông.',
-          ja: '{連|れん}{休|きゅう}ですから、{道|みち}が {込|こ}むかもしれません。'
+          prompt: 'Đang kỳ nghỉ dài nên có thể đường sẽ đông.',
+          ja: '{連|れん}{休|きゅう}ですから、{道|みち}が{込|こ}むかもしれません。'
         },
         {
-          prompt: 'Buổi tối đường có lẽ vắng.',
-          ja: '{夜|よる}は {道|みち}が すいているかもしれません。'
+          prompt: 'Chủ nhật có thể đường vắng.',
+          ja: '{日|にち}{曜|よう}{日|び}は{道|みち}がすいているかもしれません。'
         },
         {
-          prompt: 'Tiếng động cơ lạ quá. Có thể bị hỏng rồi.',
-          ja: 'エンジンの {音|おと}が {変|へん}です。{故|こ}{障|しょう}かもしれません。'
+          prompt: 'Tiếng động cơ nghe lạ lạ. Có thể bị hỏng rồi.',
+          ja: 'エンジンの{音|おと}がおかしいです。{故|こ}{障|しょう}かもしれません。'
         },
         {
-          prompt: 'Có thể bị bỏng đấy, cẩn thận nhé.',
-          ja: 'やけどを するかもしれませんから、{気|き}を つけて ください。'
+          prompt: 'Có thể bị bỏng nên anh cẩn thận nhé.',
+          ja: 'やけどをするかもしれませんから、{気|き}をつけてください。'
         },
         {
           prompt: 'Sốt cao quá nhỉ. Có thể là cúm.',
-          ja: '{熱|ねつ}が {高|たか}いですね。インフルエンザかもしれません。'
+          ja: '{熱|ねつ}が{高|たか}いですね。インフルエンザかもしれません。'
         },
         {
           prompt: 'Tôi đã mua vé số. Biết đâu lại trúng.',
-          ja: '{宝|たから}くじを {買|か}いました。{当|あ}たるかもしれません。'
+          ja: '{宝|たから}くじを{買|か}いました。{当|あ}たるかもしれません。'
         },
         {
-          prompt: 'Nếu căng thẳng nhiều thì có thể sinh bệnh.',
-          ja: 'ストレスが {多|おお}いと、{病|びょう}{気|き}に なるかもしれません。'
+          prompt: 'Căng thẳng nhiều thì có thể sinh bệnh.',
+          ja: 'ストレスが{多|おお}いと、{病|びょう}{気|き}になるかもしれません。'
         }
       ]
     },
@@ -93,24 +93,24 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-ます + ましょう',
       items: [
         {
-          prompt: 'Cả đội cùng tham gia trận đấu quốc tế nhé.',
-          ja: 'みんなで {国|こく}{際|さい}{試|し}{合|あい}に {出|で}ましょう。'
+          prompt: 'Tối nhỉ. Để tôi bật đèn cho.',
+          ja: '{暗|くら}いですね。{私|わたし}が{電|でん}{気|き}をつけましょう。'
         },
         {
-          prompt: 'Ngày nóng hãy uống đủ nước nhé.',
-          ja: '{暑|あつ}い {日|ひ}は {水|みず}を {十|じゅう}{分|ぶん}に {飲|の}みましょう。'
+          prompt: 'Nóng nhỉ. Để tôi mở cửa sổ cho.',
+          ja: '{暑|あつ}いですね。{私|わたし}が{窓|まど}を{開|あ}けましょう。'
         },
         {
-          prompt: 'Tối nay sao đẹp quá. Mình ra ngoài ngắm nhé.',
-          ja: '{今|こん}{夜|や}は {星|ほし}が きれいですね。{外|そと}で {見|み}ましょう。'
+          prompt: 'Hành lý nặng nhỉ. Để tôi xách cho.',
+          ja: '{荷|に}{物|もつ}が{重|おも}いですね。{私|わたし}が{持|も}ちましょう。'
         },
         {
-          prompt: 'Về trước khi trời muộn nhé.',
-          ja: '{遅|おそ}く なる {前|まえ}に {帰|かえ}りましょう。'
+          prompt: 'Tài liệu này để tôi photocopy cho.',
+          ja: 'この{資|し}{料|りょう}は{私|わたし}がコピーしましょう。'
         },
         {
-          prompt: 'Đừng cố quá, hãy nghỉ ngơi thong thả.',
-          ja: '{無|む}{理|り}を しないで、ゆっくり {休|やす}みましょう。'
+          prompt: 'Vậy để tôi liên lạc với anh Tanaka cho.',
+          ja: 'じゃ、{私|わたし}が{田|た}{中|なか}さんに{連|れん}{絡|らく}しましょう。'
         }
       ]
     },
@@ -118,24 +118,24 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting = {
       pattern: 'Quantifier + で',
       items: [
         {
-          prompt: 'Đi đến ga trong 20 phút có kịp không?',
-          ja: '{駅|えき}まで 20{分|ぷん}で {行|い}けますか。'
+          prompt: '20 phút có đi đến ga được không?',
+          ja: '{駅|えき}まで{20分|にじゅっぷん}で{行|い}けますか？'
         },
         {
-          prompt: 'Ở quán này có thể ăn trưa với 500 yên.',
-          ja: 'この {店|みせ}では 500{円|えん}で {昼|ひる}ご{飯|はん}が {食|た}べられます。'
+          prompt: 'Ở quán này, 500 yên là ăn được bữa trưa.',
+          ja: 'この{店|みせ}では{500|ごひゃく}{円|えん}で{昼|ひる}ごはんが{食|た}べられます。'
         },
         {
-          prompt: 'Đến sân bay trong một tiếng có kịp không?',
-          ja: '{空|くう}{港|こう}まで 1{時|じ}{間|かん}で {着|つ}きますか。'
+          prompt: 'Tôi đã đọc quyển sách này trong ba ngày.',
+          ja: 'この{本|ほん}を{3日|みっか}で{読|よ}みました。'
         },
         {
-          prompt: 'Công việc này ba ngày là xong.',
-          ja: 'この {仕|し}{事|ごと}は {3日|みっか}で {終|お}わります。'
+          prompt: 'Công việc này một tuần là xong.',
+          ja: 'この{仕|し}{事|ごと}は{1週|いっしゅう}{間|かん}で{終|お}わります。'
         },
         {
-          prompt: 'Cuộc họp kết thúc trong 30 phút.',
-          ja: '{会|かい}{議|ぎ}は 30{分|ぷん}で {終|お}わりました。'
+          prompt: 'Cuộc họp hôm qua 30 phút là xong.',
+          ja: 'きのうの{会|かい}{議|ぎ}は{30分|さんじゅっぷん}で{終|お}わりました。'
         }
       ]
     },
@@ -143,32 +143,32 @@ export const n4Lesson32SentenceWriting: LessonSentenceWriting = {
       pattern: 'なにか + Adj + こと',
       items: [
         {
-          prompt: 'Gần đây có chuyện gì thú vị không?',
-          ja: '{最|さい}{近|きん}、{何|なに}か おもしろい ことが ありましたか。'
+          prompt: 'Hôm qua có chuyện gì thú vị không?',
+          ja: 'きのう、{何|なに}かおもしろいことがありましたか？'
         },
         {
           prompt: 'Nếu có điều gì lo lắng thì cứ nói nhé.',
-          ja: '{何|なに}か {心|しん}{配|ぱい}な ことが あったら、{言|い}って ください。'
+          ja: '{何|なに}か{心|しん}{配|ぱい}なことがあったら、{言|い}ってください。'
         },
         {
-          prompt: 'Cuối tuần tôi muốn làm điều gì đó vui vui.',
-          ja: '{週|しゅう}{末|まつ}は {何|なに}か {楽|たの}しい ことを したいです。'
+          prompt: 'Cuối tuần tôi muốn làm gì đó vui vui.',
+          ja: '{週|しゅう}{末|まつ}は{何|なに}か{楽|たの}しいことをしたいです。'
         },
         {
-          prompt: 'Lạnh quá. Tôi muốn uống gì đó nóng.',
-          ja: '{寒|さむ}いですね。{何|なに}か {温|あたた}かい ものが {飲|の}みたいです。'
+          prompt: 'Lạnh nhỉ. Tôi muốn uống gì đó ấm.',
+          ja: '{寒|さむ}いですね。{何|なに}か{温|あたた}かいものが{飲|の}みたいです。'
         },
         {
-          prompt: 'Trước tiên hãy bắt đầu từ việc gì đó đơn giản.',
-          ja: 'まず {何|なに}か {簡|かん}{単|たん}な ことから {始|はじ}めましょう。'
+          prompt: 'Trước tiên mình bắt đầu từ việc gì đó đơn giản nhé.',
+          ja: 'まず{何|なに}か{簡|かん}{単|たん}なことから{始|はじ}めましょう。'
         }
       ]
     }
   ],
   phrases: [
     {
-      prompt: 'Thế thì thật không tốt.',
-      ja: 'それは いけませんね。'
+      prompt: 'Vậy thì không ổn rồi. (thông cảm khi nghe người khác bị ốm)',
+      ja: 'それはいけませんね。'
     }
   ]
 };

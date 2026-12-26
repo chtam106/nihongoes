@@ -135,6 +135,8 @@ export type GrammarFormTable = {
   title: string;
   /** How the forms are made, shown above the table (kana only, no ruby). */
   summary?: string;
+  /** Headers of the two form columns, when they are not polite and plain (Mệnh lệnh, Cấm chỉ). */
+  columns?: [string, string];
   rows: GrammarFormRow[];
 };
 

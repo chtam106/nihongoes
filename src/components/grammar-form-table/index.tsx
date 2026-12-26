@@ -68,18 +68,20 @@ export function GrammarFormTables({ tables }: GrammarFormTablesProps) {
             <Box component="thead">
               <Box component="tr" sx={{ borderBottom: 1, borderColor: 'divider' }}>
                 <Box component="td" sx={CELL_SX} />
-                {[t('course.formTablePolite'), t('course.formTablePlain')].map((label) => (
-                  <Box
-                    component="th"
-                    key={label}
-                    scope="col"
-                    sx={[CELL_SX, { textAlign: 'left', verticalAlign: 'bottom' }]}
-                  >
-                    <Typography variant="body1" component="span" color="text.secondary">
-                      {label}
-                    </Typography>
-                  </Box>
-                ))}
+                {(table.columns ?? [t('course.formTablePolite'), t('course.formTablePlain')]).map(
+                  (label) => (
+                    <Box
+                      component="th"
+                      key={label}
+                      scope="col"
+                      sx={[CELL_SX, { textAlign: 'left', verticalAlign: 'bottom' }]}
+                    >
+                      <Typography variant="body1" component="span" color="text.secondary">
+                        {label}
+                      </Typography>
+                    </Box>
+                  )
+                )}
               </Box>
             </Box>
             <Box component="tbody">
