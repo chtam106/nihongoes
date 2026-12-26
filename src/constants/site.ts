@@ -2,7 +2,7 @@ export const SITE_NAME = 'Nihongoes';
 export const SITE_TAGLINE = 'Learn Japanese with CHT';
 
 /**
- * Canonical origin for absolute URLs (canonical tags, hreflang, OpenGraph,
+ * Canonical origin for absolute URLs (canonical tags, OpenGraph,
  * sitemap). A local Lighthouse audit build (`LIGHTHOUSE_SAMPLE=1`, set by
  * `scripts/lighthouse.mjs`) points it at the local server origin instead, so
  * the canonical matches the audited URL - otherwise it would reference
@@ -17,8 +17,7 @@ export const SITE_URL =
 /**
  * Brand token for persisted names. Kept as its own constant (not derived from
  * SITE_NAME) so renaming the display brand never silently wipes saved data.
- * localStorage keys go through `storageKey` (UPPER_SNAKE_CASE). This value
- * stays lowercase so the locale cookie name does not change.
+ * localStorage keys go through `storageKey` (UPPER_SNAKE_CASE).
  */
 export const STORAGE_PREFIX = 'nihongoes';
 

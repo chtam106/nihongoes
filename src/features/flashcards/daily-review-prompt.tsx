@@ -5,7 +5,7 @@ import EventRepeatOutlined from '@mui/icons-material/EventRepeatOutlined';
 import { Box, Button, Dialog, IconButton, Stack, Typography } from '@mui/material';
 import { useSyncExternalStore } from 'react';
 import { IconBadge } from '@/components/icon-badge';
-import { LocaleLink } from '@/components/locale-link';
+import { AppLink } from '@/components/app-link';
 import { REVIEW_KINDS, REVIEW_KIND_PATHS } from '@/constants/flashcards/review-kinds.ts';
 import { routes } from '@/constants/routes.ts';
 import {
@@ -21,7 +21,7 @@ import {
   type AccountSyncStatus
 } from '@/features/account-sync/account-sync.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
-import { usePathname } from '@/i18n/navigation.tsx';
+import { usePathname } from 'next/navigation';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { useIsClient } from '@/utils/use-is-client.ts';
@@ -158,7 +158,7 @@ export function DailyReviewPrompt() {
           <Button
             variant="contained"
             size="large"
-            component={LocaleLink}
+            component={AppLink}
             to={routes.review}
             onClick={close}
             sx={{ minHeight: 52, fontWeight: 700, textTransform: 'none' }}

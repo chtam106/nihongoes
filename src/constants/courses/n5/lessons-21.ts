@@ -4,280 +4,279 @@ import type { Lesson } from '@/constants/courses/types.ts';
 export const n5Lesson21: Lesson = {
   id: 'lesson-21',
   number: 21,
-  title: { vi: 'Tôi nghĩ ngày mai trời sẽ mưa' },
-  focus: {
-    vi: 'Nói ý kiến với 〜と思います, trích dẫn lời nói với 〜と言います, và xác nhận với 〜でしょう.'
-  },
+  title: 'Tôi nghĩ ngày mai trời sẽ mưa',
+  focus:
+    'Nói ý kiến với 〜と思います, trích dẫn lời nói với 〜と言います, và xác nhận với 〜でしょう.',
   vocab: [
     {
       word: '{思|おも}います',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nghĩ, thấy (nêu ý kiến)' }
+      meaning: 'nghĩ, thấy (nêu ý kiến)'
     },
     {
       word: '{言|い}います',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nói (một câu, một lời), nói là ~' }
+      meaning: 'nói (một câu, một lời), nói là ~'
     },
     {
       word: '{足|た}ります',
       partOfSpeech: 'verb',
-      meaningPartOfSpeech: { vi: 'adjective' },
-      meaning: { vi: 'đủ, đủ dùng' }
+      meaningPartOfSpeech: 'adjective',
+      meaning: 'đủ, đủ dùng'
     },
     {
       word: '{勝|か}ちます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'thắng (試合に～: thắng trận đấu)' }
+      meaning: 'thắng (試合に～: thắng trận đấu)'
     },
     {
       word: '{負|ま}けます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'thua (試合に～: thua trận đấu)' }
+      meaning: 'thua (試合に～: thua trận đấu)'
     },
     {
       word: 'あります',
       partOfSpeech: 'verb',
-      meaning: { vi: 'được tổ chức, diễn ra (お祭りが～: lễ hội được tổ chức)' }
+      meaning: 'được tổ chức, diễn ra (お祭りが～: lễ hội được tổ chức)'
     },
     {
       word: '{役|やく}に{立|た}ちます',
       partOfSpeech: 'verb',
-      meaningPartOfSpeech: { vi: 'adjective' },
-      meaning: { vi: 'có ích, giúp được việc' }
+      meaningPartOfSpeech: 'adjective',
+      meaning: 'có ích, giúp được việc'
     },
     {
       word: '{動|うご}きます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'chuyển động, chạy (đồng hồ, máy móc)' }
+      meaning: 'chuyển động, chạy (đồng hồ, máy móc)'
     },
     {
       word: '{辞|や}めます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'bỏ, nghỉ hẳn (会社を～: nghỉ việc ở công ty)' }
+      meaning: 'bỏ, nghỉ hẳn (会社を～: nghỉ việc ở công ty)'
     },
     {
       word: '{気|き}をつけます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'cẩn thận, chú ý (車に～: coi chừng xe)' }
+      meaning: 'cẩn thận, chú ý (車に～: coi chừng xe)'
     },
     {
       word: '{留|りゅう}{学|がく}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'du học' }
+      meaning: 'du học'
     },
     {
       word: '{無|む}{駄|だ} [な]',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'lãng phí, vô ích' }
+      meaning: 'lãng phí, vô ích'
     },
     {
       word: '{不|ふ}{便|べん} [な]',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'bất tiện' }
+      meaning: 'bất tiện'
     },
     {
       word: '{同|おな}じ',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'giống nhau, cùng một (同じ 本: cùng một cuốn sách, không thêm な)' }
+      meaning: 'giống nhau, cùng một (同じ 本: cùng một cuốn sách, không thêm な)'
     },
     {
       word: 'すごい',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'tuyệt, giỏi thật, ghê thật (ngạc nhiên hoặc thán phục)' }
+      meaning: 'tuyệt, giỏi thật, ghê thật (ngạc nhiên hoặc thán phục)'
     },
     {
       word: '{本|ほん}{当|とう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'sự thật, điều có thật' }
+      meaning: 'sự thật, điều có thật'
     },
     {
       word: '{嘘|うそ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'lời nói dối' }
+      meaning: 'lời nói dối'
     },
     {
       word: '{自|じ}{動|どう}{車|しゃ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'ô tô, xe hơi (cách nói trang trọng)' }
+      meaning: 'ô tô, xe hơi (cách nói trang trọng)'
     },
     {
       word: '{物|ぶっ}{価|か}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'giá cả, vật giá' }
+      meaning: 'giá cả, vật giá'
     },
     {
       word: '{放|ほう}{送|そう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'việc phát sóng, buổi phát sóng (tivi, radio)' }
+      meaning: 'việc phát sóng, buổi phát sóng (tivi, radio)'
     },
     {
       word: 'アニメ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'animation - phim hoạt hình (Nhật Bản)' }
+      meaning: 'animation - phim hoạt hình (Nhật Bản)'
     },
     {
       word: 'マンガ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'truyện tranh (Nhật Bản)' }
+      meaning: 'truyện tranh (Nhật Bản)'
     },
     {
       word: '{夢|ゆめ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'giấc mơ, ước mơ' }
+      meaning: 'giấc mơ, ước mơ'
     },
     {
       word: '{天|てん}{才|さい}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thiên tài' }
+      meaning: 'thiên tài'
     },
     {
       word: '{首|しゅ}{相|しょう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thủ tướng' }
+      meaning: 'thủ tướng'
     },
     {
       word: '{大|だい}{統|とう}{領|りょう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'tổng thống' }
+      meaning: 'tổng thống'
     },
     {
       word: '{政|せい}{治|じ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'chính trị' }
+      meaning: 'chính trị'
     },
     {
       word: 'ニュース',
       partOfSpeech: 'noun',
-      meaning: { vi: 'news - tin tức, bản tin' }
+      meaning: 'news - tin tức, bản tin'
     },
     {
       word: 'スピーチ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'speech - bài phát biểu (～を します: phát biểu)' }
+      meaning: 'speech - bài phát biểu (～を します: phát biểu)'
     },
     {
       word: '{試|し}{合|あい}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'trận đấu (～を します: thi đấu)' }
+      meaning: 'trận đấu (～を します: thi đấu)'
     },
     {
       word: 'アルバイト',
       partOfSpeech: 'noun',
-      meaning: { vi: 'việc làm thêm (～を します: làm thêm)' }
+      meaning: 'việc làm thêm (～を します: làm thêm)'
     },
     {
       word: '{意|い}{見|けん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'ý kiến' }
+      meaning: 'ý kiến'
     },
     {
       word: '{話|はなし}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'câu chuyện, bài nói chuyện (～を します: nói chuyện)' }
+      meaning: 'câu chuyện, bài nói chuyện (～を します: nói chuyện)'
     },
     {
       word: '{地|ち}{球|きゅう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'trái đất' }
+      meaning: 'trái đất'
     },
     {
       word: '{月|つき}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'mặt trăng, trăng' }
+      meaning: 'mặt trăng, trăng'
     },
     {
       word: 'ユーモア',
       partOfSpeech: 'noun',
-      meaning: { vi: 'humor - sự hài hước' }
+      meaning: 'humor - sự hài hước'
     },
     {
       word: 'デザイン',
       partOfSpeech: 'noun',
-      meaning: { vi: 'design - kiểu dáng, bản thiết kế' }
+      meaning: 'design - kiểu dáng, bản thiết kế'
     },
     {
       word: '{交|こう}{通|つう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'giao thông, việc đi lại' }
+      meaning: 'giao thông, việc đi lại'
     },
     {
       word: 'ラッシュ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'rush - giờ cao điểm' }
+      meaning: 'rush - giờ cao điểm'
     },
     {
       word: '{最|さい}{近|きん}',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'dạo này, gần đây (thời gian)' }
+      meaning: 'dạo này, gần đây (thời gian)'
     },
     {
       word: 'たぶん',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'có lẽ, chắc là' }
+      meaning: 'có lẽ, chắc là'
     },
     {
       word: 'きっと',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'chắc chắn là, thế nào cũng (khi phỏng đoán)' }
+      meaning: 'chắc chắn là, thế nào cũng (khi phỏng đoán)'
     },
     {
       word: '{本|ほん}{当|とう}に',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'thật sự' }
+      meaning: 'thật sự'
     },
     {
       word: 'そんなに',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'không ... đến thế, không ... đến mức đó (dùng với phủ định)' }
+      meaning: 'không ... đến thế, không ... đến mức đó (dùng với phủ định)'
     },
     {
       word: '～について',
       partOfSpeech: 'particle',
-      meaning: { vi: 'về ~ (chủ đề nói tới)' }
+      meaning: 'về ~ (chủ đề nói tới)'
     },
     {
       word: 'もちろん',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'tất nhiên' }
+      meaning: 'tất nhiên'
     }
   ],
   phrases: [
     {
       word: '{仕|し}{方|かた}がありません。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Không còn cách nào khác.' }
+      meaning: 'Không còn cách nào khác.'
     },
     {
       word: 'しばらくですね。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Lâu rồi không gặp nhỉ. (hơi trang trọng)' }
+      meaning: 'Lâu rồi không gặp nhỉ. (hơi trang trọng)'
     },
     {
       word: '{久|ひさ}しぶりですね。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Lâu lắm mới gặp nhỉ. (hay dùng nhất)' }
+      meaning: 'Lâu lắm mới gặp nhỉ. (hay dùng nhất)'
     },
     {
       word: '～でも{飲|の}みませんか？',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Mình uống ~ hay gì đó nhé?' }
+      meaning: 'Mình uống ~ hay gì đó nhé?'
     },
     {
       word: '{見|み}ないと。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Tôi phải xem mới được.' }
+      meaning: 'Tôi phải xem mới được.'
     },
     {
       word: 'もう{帰|かえ}らないと……。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Tôi phải về rồi...' }
+      meaning: 'Tôi phải về rồi...'
     }
   ],
   conversation: [
     {
       id: 'conv-lesson21-opinion',
-      title: { vi: 'Ai sẽ thắng?' },
+      title: 'Ai sẽ thắng?',
       speakers: [
         { id: 'yamada', name: '山田', gender: 'male' },
         { id: 'miller', name: 'ミラー', gender: 'male' }
@@ -286,28 +285,28 @@ export const n5Lesson21: Lesson = {
         {
           speakerId: 'yamada',
           ja: '{今日|きょう}、{日|に}{本|ほん}と{韓|かん}{国|こく}のサッカーの{試|し}{合|あい}を{見|み}に{行|い}くでしょう？',
-          meaning: { vi: 'Hôm nay anh đi xem trận bóng đá Nhật - Hàn đúng không?' }
+          meaning: 'Hôm nay anh đi xem trận bóng đá Nhật - Hàn đúng không?'
         },
         {
           speakerId: 'miller',
           ja: 'ええ、もちろん。{見|み}ないと。',
-          meaning: { vi: 'Vâng, tất nhiên. Phải xem mới được.' }
+          meaning: 'Vâng, tất nhiên. Phải xem mới được.'
         },
         {
           speakerId: 'yamada',
           ja: 'どちらが{勝|か}つと{思|おも}いますか？',
-          meaning: { vi: 'Anh nghĩ đội nào thắng?' }
+          meaning: 'Anh nghĩ đội nào thắng?'
         },
         {
           speakerId: 'miller',
           ja: 'たぶん{日|に}{本|ほん}が{勝|か}つと{思|おも}います。',
-          meaning: { vi: 'Tôi nghĩ có lẽ Nhật sẽ thắng.' }
+          meaning: 'Tôi nghĩ có lẽ Nhật sẽ thắng.'
         }
       ]
     },
     {
       id: 'conv-lesson21-speech',
-      title: { vi: 'Bài phát biểu của Lin' },
+      title: 'Bài phát biểu của Lin',
       speakers: [
         { id: 'sato', name: '佐藤', gender: 'female' },
         { id: 'lin', name: 'リン', gender: 'female' }
@@ -316,37 +315,37 @@ export const n5Lesson21: Lesson = {
         {
           speakerId: 'sato',
           ja: 'リンさん、きのう{大|だい}{学|がく}でスピーチがあったでしょう？',
-          meaning: { vi: 'Lin này, hôm qua chị có bài phát biểu ở trường đại học đúng không?' }
+          meaning: 'Lin này, hôm qua chị có bài phát biểu ở trường đại học đúng không?'
         },
         {
           speakerId: 'lin',
           ja: 'ええ。{私|わたし}はスピーチで{国|くに}の{話|はなし}をしました。',
-          meaning: { vi: 'Vâng. Trong bài phát biểu, tôi đã nói về nước mình.' }
+          meaning: 'Vâng. Trong bài phát biểu, tôi đã nói về nước mình.'
         },
         {
           speakerId: 'sato',
           ja: '{先|せん}{生|せい}は{何|なん}と{言|い}いましたか？',
-          meaning: { vi: 'Thầy giáo nói gì?' }
+          meaning: 'Thầy giáo nói gì?'
         },
         {
           speakerId: 'lin',
           ja: 'とてもおもしろいスピーチだったと{言|い}いました。',
-          meaning: { vi: 'Thầy nói bài phát biểu rất hay.' }
+          meaning: 'Thầy nói bài phát biểu rất hay.'
         },
         {
           speakerId: 'sato',
           ja: 'よかったですね。コーヒーでも{飲|の}みませんか？',
-          meaning: { vi: 'Tốt quá nhỉ. Mình uống cà phê hay gì đó nhé?' }
+          meaning: 'Tốt quá nhỉ. Mình uống cà phê hay gì đó nhé?'
         },
         {
           speakerId: 'lin',
           ja: 'すみません。{今日|きょう}はアルバイトがありますから、もう{行|い}かないと……。',
-          meaning: { vi: 'Xin lỗi chị. Hôm nay tôi có ca làm thêm nên phải đi rồi...' }
+          meaning: 'Xin lỗi chị. Hôm nay tôi có ca làm thêm nên phải đi rồi...'
         },
         {
           speakerId: 'sato',
           ja: 'そうですか。じゃ、{気|き}をつけてください。',
-          meaning: { vi: 'Vậy à. Thế thì đi cẩn thận nhé.' }
+          meaning: 'Vậy à. Thế thì đi cẩn thận nhé.'
         }
       ]
     }
@@ -357,23 +356,22 @@ export const n5Lesson21: Lesson = {
       flashcardSentences: [
         {
           ja: '{田|た}{中|なか}さんはもう{帰|かえ}ったと{思|おも}います。',
-          meaning: { vi: 'Tôi nghĩ anh Tanaka đã về rồi.' }
+          meaning: 'Tôi nghĩ anh Tanaka đã về rồi.'
         },
         {
           ja: 'あしたは{雨|あめ}が{降|ふ}らないと{思|おも}います。',
-          meaning: { vi: 'Tôi nghĩ ngày mai trời sẽ không mưa.' }
+          meaning: 'Tôi nghĩ ngày mai trời sẽ không mưa.'
         },
         {
           ja: 'この{町|まち}についてどう{思|おも}いますか？',
-          meaning: { vi: 'Bạn nghĩ thế nào về thị trấn này?' }
+          meaning: 'Bạn nghĩ thế nào về thị trấn này?'
         },
         {
           ja: 'にぎやかで、{楽|たの}しいと{思|おも}います。',
-          meaning: {
-            vi: 'Tôi thấy ở đây nhộn nhịp và vui. (trả lời câu "Bạn nghĩ thế nào về thị trấn này?")'
-          }
+          meaning:
+            'Tôi thấy ở đây nhộn nhịp và vui. (trả lời câu "Bạn nghĩ thế nào về thị trấn này?")'
         },
-        { ja: '{私|わたし}もそう{思|おも}います。', meaning: { vi: 'Tôi cũng nghĩ vậy.' } }
+        { ja: '{私|わたし}もそう{思|おも}います。', meaning: 'Tôi cũng nghĩ vậy.' }
       ],
 
       clozes: [
@@ -382,76 +380,74 @@ export const n5Lesson21: Lesson = {
           answer: '{降|ふ}る',
           after: 'と{思|おも}います。',
           distractors: ['{降|ふ}ります', '{降|ふ}って', '{降|ふ}りる'],
-          meaning: { vi: 'Tôi nghĩ ngày mai trời sẽ mưa.' }
+          meaning: 'Tôi nghĩ ngày mai trời sẽ mưa.'
         },
         {
           before: '{山|やま}{田|だ}さんはパーティーに{来|こ}ない',
           answer: 'と',
           after: '{思|おも}います。',
           distractors: ['を', 'に', 'が'],
-          meaning: { vi: 'Tôi nghĩ anh Yamada sẽ không đến bữa tiệc.' }
+          meaning: 'Tôi nghĩ anh Yamada sẽ không đến bữa tiệc.'
         },
         {
           before: 'この{町|まち}はにぎやか',
           answer: 'だ',
           after: 'と{思|おも}います。',
           distractors: ['な', 'です', 'の'],
-          meaning: { vi: 'Tôi thấy thị trấn này nhộn nhịp.' }
+          meaning: 'Tôi thấy thị trấn này nhộn nhịp.'
         }
       ],
-      title: { vi: 'Nói ý kiến (〜と思います)' },
-      explanation: {
-        vi: 'Thể thường (bài 20) + と{思|おも}います nói điều mình đoán hoặc ý kiến của mình.\n- Động từ, tính từ い: thêm thẳng と{思|おも}います, không thêm だ.\n- Tính từ な, danh từ: giữ だ ({便|べん}{利|り}だと {思|おも}います, {雨|あめ}だと {思|おも}います).\n- Ý phủ định: chia phủ định ở vế trước と ({来|こ}ないと {思|おも}います), không phủ định {思|おも}います.\nCâu kết thúc bằng と{思|おも}います là ý của người nói, không dùng để kể người khác nghĩ gì. Kể ý của người khác thì dùng と{思|おも}って います.'
-      },
+      title: 'Nói ý kiến (〜と思います)',
+      explanation:
+        'Thể thường (bài 20) + と{思|おも}います nói điều mình đoán hoặc ý kiến của mình.\n- Động từ, tính từ い: thêm thẳng と{思|おも}います, không thêm だ.\n- Tính từ な, danh từ: giữ だ ({便|べん}{利|り}だと {思|おも}います, {雨|あめ}だと {思|おも}います).\n- Ý phủ định: chia phủ định ở vế trước と ({来|こ}ないと {思|おも}います), không phủ định {思|おも}います.\nCâu kết thúc bằng と{思|おも}います là ý của người nói, không dùng để kể người khác nghĩ gì. Kể ý của người khác thì dùng と{思|おも}って います.',
 
       examples: [
         {
           ja: 'あした{雨|あめ}が{降|ふ}ると{思|おも}います。',
-          meaning: { vi: 'Tôi nghĩ ngày mai trời sẽ mưa.' }
+          meaning: 'Tôi nghĩ ngày mai trời sẽ mưa.'
         },
         {
           ja: 'このデザインはすごいと{思|おも}います。',
-          meaning: { vi: 'Tôi thấy kiểu dáng này tuyệt vời.' }
+          meaning: 'Tôi thấy kiểu dáng này tuyệt vời.'
         },
         {
           ja: '{山|やま}{田|だ}さんはパーティーに{来|こ}ないと{思|おも}います。',
-          meaning: { vi: 'Tôi nghĩ anh Yamada sẽ không đến bữa tiệc.' }
+          meaning: 'Tôi nghĩ anh Yamada sẽ không đến bữa tiệc.'
         },
         {
           ja: '{日|に}{本|ほん}の{交|こう}{通|つう}は{便|べん}{利|り}だと{思|おも}います。',
-          meaning: { vi: 'Tôi thấy giao thông ở Nhật tiện lợi.' }
+          meaning: 'Tôi thấy giao thông ở Nhật tiện lợi.'
         }
       ],
       answers: {
-        explanation: {
-          vi: 'Hỏi ý kiến về điều gì thì dùng N に ついて どう {思|おも}いますか, sau どう không có と. Đồng ý với ý kiến đó thì nói {私|わたし}も そう {思|おも}います.'
-        },
+        explanation:
+          'Hỏi ý kiến về điều gì thì dùng N に ついて どう {思|おも}いますか, sau どう không có と. Đồng ý với ý kiến đó thì nói {私|わたし}も そう {思|おも}います.',
 
         examples: [
           {
             ja: 'この{町|まち}についてどう{思|おも}いますか？',
-            meaning: { vi: 'Bạn nghĩ thế nào về thị trấn này?' },
+            meaning: 'Bạn nghĩ thế nào về thị trấn này?',
 
             dialogueGroup: 'qa-21-1-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'にぎやかで、{楽|たの}しいと{思|おも}います。',
-            meaning: { vi: 'Tôi thấy ở đây nhộn nhịp và vui.' },
+            meaning: 'Tôi thấy ở đây nhộn nhịp và vui.',
 
             dialogueGroup: 'qa-21-1-1',
             speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'この{映|えい}{画|が}、おもしろいですね。',
-            meaning: { vi: 'Bộ phim này hay nhỉ.' },
+            meaning: 'Bộ phim này hay nhỉ.',
 
             dialogueGroup: 'qa-21-1-2',
             speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: '{私|わたし}もそう{思|おも}います。',
-            meaning: { vi: 'Tôi cũng nghĩ vậy.' },
+            meaning: 'Tôi cũng nghĩ vậy.',
 
             dialogueGroup: 'qa-21-1-2',
             speaker: { name: 'リン', gender: 'female' }
@@ -464,15 +460,15 @@ export const n5Lesson21: Lesson = {
       flashcardSentences: [
         {
           ja: '{田|た}{中|なか}さんはあした{休|やす}むと{言|い}いました。',
-          meaning: { vi: 'Anh Tanaka nói ngày mai sẽ nghỉ. (thuật lại lời đã nói)' }
+          meaning: 'Anh Tanaka nói ngày mai sẽ nghỉ. (thuật lại lời đã nói)'
         },
         {
           ja: '{寝|ね}る{前|まえ}に「おやすみなさい」と{言|い}います。',
-          meaning: { vi: 'Trước khi đi ngủ, người ta nói "Oyasuminasai".' }
+          meaning: 'Trước khi đi ngủ, người ta nói "Oyasuminasai".'
         },
         {
           ja: '{先|せん}{生|せい}に{宿|しゅく}{題|だい}を{忘|わす}れたと{言|い}いました。',
-          meaning: { vi: 'Tôi đã nói với thầy là tôi quên bài tập.' }
+          meaning: 'Tôi đã nói với thầy là tôi quên bài tập.'
         }
       ],
 
@@ -482,54 +478,53 @@ export const n5Lesson21: Lesson = {
           answer: 'と',
           after: '{言|い}いました。',
           distractors: ['を', 'に', 'が'],
-          meaning: { vi: 'Thầy giáo nói: "Ngày mai các em đến lúc 9 giờ nhé."' }
+          meaning: 'Thầy giáo nói: "Ngày mai các em đến lúc 9 giờ nhé."'
         },
         {
           before: 'ミラーさんは{来|らい}{週|しゅう}、{試|し}{合|あい}に',
           answer: '{行|い}く',
           after: 'と{言|い}いました。',
           distractors: ['{行|い}って', '{行|い}きる', '{行|い}った'],
-          meaning: { vi: 'Anh Miller nói tuần sau sẽ đi thi đấu.' }
+          meaning: 'Anh Miller nói tuần sau sẽ đi thi đấu.'
         },
         {
           before: '{母|はは}',
           answer: 'に',
           after: '{日|に}{本|ほん}で{働|はたら}きたいと{言|い}いました。',
           distractors: ['を', 'が', 'で'],
-          meaning: { vi: 'Tôi đã nói với mẹ là tôi muốn làm việc ở Nhật.' }
+          meaning: 'Tôi đã nói với mẹ là tôi muốn làm việc ở Nhật.'
         }
       ],
-      title: { vi: 'Trích dẫn lời nói (〜と言います)' },
-      explanation: {
-        vi: 'Trích dẫn nguyên văn lời nói thì dùng 「...」と{言|い}います. Thuật lại ý chính thì dùng thể thường + と{言|い}います. Phần trích dẫn giữ thì của lúc nói: anh ấy bảo là sẽ đi thì nói {行|い}くと {言|い}いました, không đổi thành {行|い}った. Người nghe lời nói đó thì thêm に.'
-      },
+      title: 'Trích dẫn lời nói (〜と言います)',
+      explanation:
+        'Trích dẫn nguyên văn lời nói thì dùng 「...」と{言|い}います. Thuật lại ý chính thì dùng thể thường + と{言|い}います. Phần trích dẫn giữ thì của lúc nói: anh ấy bảo là sẽ đi thì nói {行|い}くと {言|い}いました, không đổi thành {行|い}った. Người nghe lời nói đó thì thêm に.',
 
       examples: [
         {
           ja: '{先|せん}{生|せい}は「あした{9時|くじ}に{来|き}てください」と{言|い}いました。',
-          meaning: { vi: 'Thầy giáo nói: "Ngày mai các em đến lúc 9 giờ nhé."' }
+          meaning: 'Thầy giáo nói: "Ngày mai các em đến lúc 9 giờ nhé."'
         },
         {
           ja: 'ミラーさんは{来|らい}{週|しゅう}、{試|し}{合|あい}に{行|い}くと{言|い}いました。',
-          meaning: { vi: 'Anh Miller nói tuần sau sẽ đi thi đấu.' }
+          meaning: 'Anh Miller nói tuần sau sẽ đi thi đấu.'
         },
         {
           ja: '{母|はは}に{日|に}{本|ほん}で{働|はたら}きたいと{言|い}いました。',
-          meaning: { vi: 'Tôi đã nói với mẹ là tôi muốn làm việc ở Nhật.' }
+          meaning: 'Tôi đã nói với mẹ là tôi muốn làm việc ở Nhật.'
         }
       ],
       answers: {
-        explanation: { vi: 'Hỏi ai đó nói gì thì dùng {何|なん}と {言|い}いましたか.' },
+        explanation: 'Hỏi ai đó nói gì thì dùng {何|なん}と {言|い}いましたか.',
         examples: [
           {
             ja: '{山|やま}{田|だ}さんは{何|なん}と{言|い}いましたか？',
-            meaning: { vi: 'Anh Yamada nói gì?' },
+            meaning: 'Anh Yamada nói gì?',
             dialogueGroup: 'qa-21-2-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: '{来|らい}{週|しゅう}、{北|ほっ}{海|かい}{道|どう}へ{行|い}くと{言|い}いました。',
-            meaning: { vi: 'Anh ấy nói tuần sau sẽ đi Hokkaido.' },
+            meaning: 'Anh ấy nói tuần sau sẽ đi Hokkaido.',
             dialogueGroup: 'qa-21-2-1',
             speaker: { name: 'ミラー', gender: 'male' }
           }
@@ -541,11 +536,11 @@ export const n5Lesson21: Lesson = {
       flashcardSentences: [
         {
           ja: 'パーティーに{行|い}くでしょう？',
-          meaning: { vi: 'Bạn sẽ đi dự tiệc đúng không? (hỏi để xác nhận, lên giọng cuối câu)' }
+          meaning: 'Bạn sẽ đi dự tiệc đúng không? (hỏi để xác nhận, lên giọng cuối câu)'
         },
         {
           ja: 'きのうは{暑|あつ}かったでしょう？',
-          meaning: { vi: 'Hôm qua trời nóng đúng không? (hỏi để xác nhận, lên giọng cuối câu)' }
+          meaning: 'Hôm qua trời nóng đúng không? (hỏi để xác nhận, lên giọng cuối câu)'
         }
       ],
       clozes: [
@@ -554,60 +549,59 @@ export const n5Lesson21: Lesson = {
           answer: 'でしょう',
           after: '？',
           distractors: ['ですか', 'ましょう', 'ません'],
-          meaning: { vi: 'Bạn sẽ đi dự tiệc đúng không?' }
+          meaning: 'Bạn sẽ đi dự tiệc đúng không?'
         },
         {
           before: 'きのうは',
           answer: '{暑|あつ}かった',
           after: 'でしょう？',
           distractors: ['{暑|あつ}いだった', '{暑|あつ}かったです', '{暑|あつ}く'],
-          meaning: { vi: 'Hôm qua trời nóng đúng không?' }
+          meaning: 'Hôm qua trời nóng đúng không?'
         },
         {
           before: '「パーティーに{行|い}くでしょう？」「ええ、',
           answer: '{行|い}きます',
           after: 'よ。」',
           distractors: ['{行|い}くでしょう', '{行|い}きましょう', '{行|い}きません'],
-          meaning: { vi: 'Bạn sẽ đi dự tiệc đúng không? - Vâng, tôi đi chứ.' }
+          meaning: 'Bạn sẽ đi dự tiệc đúng không? - Vâng, tôi đi chứ.'
         }
       ],
-      title: { vi: 'Xác nhận và phỏng đoán (〜でしょう)' },
-      explanation: {
-        vi: 'Thể thường + でしょう có hai cách dùng.\n- Lên giọng (でしょう？): xác nhận điều mình nghĩ người nghe cũng biết hoặc cũng đồng ý, giống "... đúng không?". Không nên dùng với người trên, khi đó hỏi bằng ～ですか, ～ますか.\n- Xuống giọng (でしょう。): phỏng đoán, giống "chắc là". Hay đi với たぶん, きっと và hay nghe trong dự báo thời tiết.\nVới danh từ và tính từ な thì bỏ だ: nói {暇|ひま}でしょう, không nói {暇|ひま}だでしょう.'
-      },
+      title: 'Xác nhận và phỏng đoán (〜でしょう)',
+      explanation:
+        'Thể thường + でしょう có hai cách dùng.\n- Lên giọng (でしょう？): xác nhận điều mình nghĩ người nghe cũng biết hoặc cũng đồng ý, giống "... đúng không?". Không nên dùng với người trên, khi đó hỏi bằng ～ですか, ～ますか.\n- Xuống giọng (でしょう。): phỏng đoán, giống "chắc là". Hay đi với たぶん, きっと và hay nghe trong dự báo thời tiết.\nVới danh từ và tính từ な thì bỏ だ: nói {暇|ひま}でしょう, không nói {暇|ひま}だでしょう.',
 
       examples: [
         {
           ja: 'あしたはたぶん{雨|あめ}でしょう。',
-          meaning: { vi: 'Ngày mai có lẽ trời sẽ mưa.' }
+          meaning: 'Ngày mai có lẽ trời sẽ mưa.'
         }
       ],
       answers: {
         examples: [
           {
             ja: 'パーティーに{行|い}くでしょう？',
-            meaning: { vi: 'Bạn sẽ đi dự tiệc đúng không?' },
+            meaning: 'Bạn sẽ đi dự tiệc đúng không?',
 
             dialogueGroup: 'qa-21-3-1',
             speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'ええ、{行|い}きますよ。',
-            meaning: { vi: 'Vâng, tôi đi chứ.' },
+            meaning: 'Vâng, tôi đi chứ.',
 
             dialogueGroup: 'qa-21-3-1',
             speaker: { name: 'アレックス', gender: 'male' }
           },
           {
             ja: 'きのうは{暑|あつ}かったでしょう？',
-            meaning: { vi: 'Hôm qua trời nóng đúng không?' },
+            meaning: 'Hôm qua trời nóng đúng không?',
 
             dialogueGroup: 'qa-21-3-2',
             speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: 'いいえ、そんなに{暑|あつ}くなかったです。',
-            meaning: { vi: 'Không, cũng không nóng lắm.' },
+            meaning: 'Không, cũng không nóng lắm.',
 
             dialogueGroup: 'qa-21-3-2',
             speaker: { name: 'マリア', gender: 'female' }
@@ -620,7 +614,7 @@ export const n5Lesson21: Lesson = {
       flashcardSentences: [
         {
           ja: '{大|だい}{学|がく}でコンサートがあります。',
-          meaning: { vi: 'Có buổi hòa nhạc ở trường đại học.' }
+          meaning: 'Có buổi hòa nhạc ở trường đại học.'
         }
       ],
       clozes: [
@@ -629,32 +623,31 @@ export const n5Lesson21: Lesson = {
           answer: 'で',
           after: 'パーティーがあります。',
           distractors: ['に', 'を', 'へ'],
-          meaning: { vi: 'Ngày mai có tiệc ở nhà bé Yuki.' }
+          meaning: 'Ngày mai có tiệc ở nhà bé Yuki.'
         },
         {
           before: '{大|だい}{学|がく}',
           answer: 'で',
           after: '{試|し}{合|あい}があります。',
           distractors: ['に', 'を', 'へ'],
-          meaning: { vi: 'Ở trường đại học có trận đấu.' }
+          meaning: 'Ở trường đại học có trận đấu.'
         },
         {
           before: '{日|にち}{曜|よう}{日|び}、{公|こう}{園|えん}でお{祭|まつ}りが',
           answer: 'あります',
           after: '。',
           distractors: ['います', 'ありました', 'します'],
-          meaning: { vi: 'Chủ nhật này có lễ hội ở công viên.' }
+          meaning: 'Chủ nhật này có lễ hội ở công viên.'
         }
       ],
-      title: { vi: 'Sự kiện ở địa điểm (N で 〜が あります)' },
-      explanation: {
-        vi: 'Sự kiện N2 diễn ra ở N1. Nói sự kiện (bữa tiệc, cuộc họp, lễ hội, trận đấu) diễn ra ở đâu thì dùng で, còn nói người, con vật hay đồ vật ở đâu thì dùng に. Ví dụ: {家|うち}で パーティーが あります (nhà tôi tổ chức tiệc), {家|うち}に {犬|いぬ}が います (nhà tôi có nuôi chó).'
-      },
+      title: 'Sự kiện ở địa điểm (N で 〜が あります)',
+      explanation:
+        'Sự kiện N2 diễn ra ở N1. Nói sự kiện (bữa tiệc, cuộc họp, lễ hội, trận đấu) diễn ra ở đâu thì dùng で, còn nói người, con vật hay đồ vật ở đâu thì dùng に. Ví dụ: {家|うち}で パーティーが あります (nhà tôi tổ chức tiệc), {家|うち}に {犬|いぬ}が います (nhà tôi có nuôi chó).',
 
       examples: [
         {
           ja: 'あした、{雪|ゆき}ちゃんの{家|うち}でパーティーがあります。',
-          meaning: { vi: 'Ngày mai có tiệc ở nhà bé Yuki.' }
+          meaning: 'Ngày mai có tiệc ở nhà bé Yuki.'
         }
       ]
     },
@@ -663,7 +656,7 @@ export const n5Lesson21: Lesson = {
       flashcardSentences: [
         {
           ja: '{会|かい}{議|ぎ}で{何|なに}も{言|い}いませんでした。',
-          meaning: { vi: 'Trong cuộc họp, tôi không nói gì cả.' }
+          meaning: 'Trong cuộc họp, tôi không nói gì cả.'
         }
       ],
       clozes: [
@@ -672,35 +665,34 @@ export const n5Lesson21: Lesson = {
           answer: 'で',
           after: '{夢|ゆめ}の{話|はなし}をしました。',
           distractors: ['に', 'を', 'が'],
-          meaning: { vi: 'Trong bài phát biểu, tôi đã nói về ước mơ của mình.' }
+          meaning: 'Trong bài phát biểu, tôi đã nói về ước mơ của mình.'
         },
         {
           before: 'きのうの{試|し}{合|あい}',
           answer: 'で',
           after: '{負|ま}けました。',
           distractors: ['を', 'が', 'へ'],
-          meaning: { vi: 'Chúng tôi thua trong trận đấu hôm qua.' }
+          meaning: 'Chúng tôi thua trong trận đấu hôm qua.'
         },
         {
           before: '{会|かい}{議|ぎ}',
           answer: 'で',
           after: '{意|い}{見|けん}を{言|い}いました。',
           distractors: ['に', 'を', 'が'],
-          meaning: { vi: 'Tôi đã nêu ý kiến trong cuộc họp.' }
+          meaning: 'Tôi đã nêu ý kiến trong cuộc họp.'
         }
       ],
-      title: { vi: 'Tình huống (N で)' },
-      explanation: {
-        vi: 'N で cho biết việc gì đó xảy ra trong tình huống hay dịp nào: trong cuộc họp, trong bài phát biểu, trong trận đấu.'
-      },
+      title: 'Tình huống (N で)',
+      explanation:
+        'N で cho biết việc gì đó xảy ra trong tình huống hay dịp nào: trong cuộc họp, trong bài phát biểu, trong trận đấu.',
       examples: [
         {
           ja: 'スピーチで{夢|ゆめ}の{話|はなし}をしました。',
-          meaning: { vi: 'Trong bài phát biểu, tôi đã nói về ước mơ của mình.' }
+          meaning: 'Trong bài phát biểu, tôi đã nói về ước mơ của mình.'
         },
         {
           ja: 'きのうの{試|し}{合|あい}で{負|ま}けました。',
-          meaning: { vi: 'Chúng tôi thua trong trận đấu hôm qua.' }
+          meaning: 'Chúng tôi thua trong trận đấu hôm qua.'
         }
       ]
     },
@@ -709,15 +701,15 @@ export const n5Lesson21: Lesson = {
       flashcardSentences: [
         {
           ja: 'お{茶|ちゃ}でも{飲|の}みませんか？',
-          meaning: { vi: 'Mình uống trà hay gì đó nhé?' }
+          meaning: 'Mình uống trà hay gì đó nhé?'
         },
         {
           ja: '{週|しゅう}{末|まつ}は{映|えい}{画|が}でも{見|み}たいです。',
-          meaning: { vi: 'Cuối tuần tôi muốn xem phim hay gì đó.' }
+          meaning: 'Cuối tuần tôi muốn xem phim hay gì đó.'
         },
         {
           ja: 'ええ、いいですね。',
-          meaning: { vi: 'Vâng, hay đấy. (trả lời câu "Mình uống trà hay gì đó nhé?")' }
+          meaning: 'Vâng, hay đấy. (trả lời câu "Mình uống trà hay gì đó nhé?")'
         }
       ],
       clozes: [
@@ -726,45 +718,44 @@ export const n5Lesson21: Lesson = {
           answer: 'でも',
           after: '{飲|の}みませんか？',
           distractors: ['も', 'だけ', 'を'],
-          meaning: { vi: 'Mình uống trà hay gì đó nhé?' }
+          meaning: 'Mình uống trà hay gì đó nhé?'
         },
         {
           before: '{週|しゅう}{末|まつ}は{映|えい}{画|が}',
           answer: 'でも',
           after: '{見|み}たいです。',
           distractors: ['も', 'だけ', 'まで'],
-          meaning: { vi: 'Cuối tuần tôi muốn xem phim hay gì đó.' }
+          meaning: 'Cuối tuần tôi muốn xem phim hay gì đó.'
         },
         {
           before: '「コーヒーでも{飲|の}みませんか？」「ええ、',
           answer: 'いいですね',
           after: '。」',
           distractors: ['いいですか', 'いけません', 'そうですか'],
-          meaning: { vi: 'Mình uống cà phê hay gì đó nhé? - Vâng, hay đấy.' }
+          meaning: 'Mình uống cà phê hay gì đó nhé? - Vâng, hay đấy.'
         }
       ],
-      title: { vi: 'Gợi ý một ví dụ (N でも)' },
-      explanation: {
-        vi: 'Khi mời, đề nghị hay nói điều mình muốn, N でも đưa N ra làm một ví dụ, không nhất thiết phải là N, giống "N hay gì đó". でも này đứng ngay sau danh từ, khác với でも (nhưng) đứng đầu câu.'
-      },
+      title: 'Gợi ý một ví dụ (N でも)',
+      explanation:
+        'Khi mời, đề nghị hay nói điều mình muốn, N でも đưa N ra làm một ví dụ, không nhất thiết phải là N, giống "N hay gì đó". でも này đứng ngay sau danh từ, khác với でも (nhưng) đứng đầu câu.',
       examples: [
         {
           ja: '{週|しゅう}{末|まつ}は{映|えい}{画|が}でも{見|み}たいです。',
-          meaning: { vi: 'Cuối tuần tôi muốn xem phim hay gì đó.' }
+          meaning: 'Cuối tuần tôi muốn xem phim hay gì đó.'
         }
       ],
       answers: {
         examples: [
           {
             ja: 'お{茶|ちゃ}でも{飲|の}みませんか？',
-            meaning: { vi: 'Mình uống trà hay gì đó nhé?' },
+            meaning: 'Mình uống trà hay gì đó nhé?',
 
             dialogueGroup: 'qa-21-6-1',
             speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'ええ、いいですね。',
-            meaning: { vi: 'Vâng, hay đấy.' },
+            meaning: 'Vâng, hay đấy.',
             dialogueGroup: 'qa-21-6-1',
             speaker: { name: '佐藤', gender: 'female' }
           }
@@ -774,7 +765,7 @@ export const n5Lesson21: Lesson = {
     {
       pattern: 'V-ないと',
       flashcardSentences: [
-        { ja: 'もう{寝|ね}ないと。', meaning: { vi: 'Phải đi ngủ thôi. (nói thân mật)' } }
+        { ja: 'もう{寝|ね}ないと。', meaning: 'Phải đi ngủ thôi. (nói thân mật)' }
       ],
       clozes: [
         {
@@ -782,33 +773,32 @@ export const n5Lesson21: Lesson = {
           answer: '{起|お}きないと',
           after: '……。',
           distractors: ['{起|お}きると', '{起|お}かないと', '{起|お}きなくても'],
-          meaning: { vi: 'Mai tôi phải dậy sớm...' }
+          meaning: 'Mai tôi phải dậy sớm...'
         },
         {
           before: '{宿|しゅく}{題|だい}を',
           answer: 'しないと',
           after: '……。',
           distractors: ['すると', 'さないと', 'しなくても'],
-          meaning: { vi: 'Tôi phải làm bài tập...' }
+          meaning: 'Tôi phải làm bài tập...'
         },
         {
           before: 'もう',
           answer: '{帰|かえ}らないと',
           after: '……。',
           distractors: ['{帰|かえ}りないと', '{帰|かえ}ると', '{帰|かえ}らなくても'],
-          meaning: { vi: 'Tôi phải về rồi...' }
+          meaning: 'Tôi phải về rồi...'
         }
       ],
-      title: { vi: 'Phải làm (V-ないと)' },
-      explanation: {
-        vi: 'Lấy thể ない rồi thêm と. Đây là cách nói tắt của V-ないと いけません, bỏ phần いけません. Nghĩa gần giống V-なければ なりません (bài 17), hay dùng khi nói chuyện, chẳng hạn để báo mình phải đi.'
-      },
+      title: 'Phải làm (V-ないと)',
+      explanation:
+        'Lấy thể ない rồi thêm と. Đây là cách nói tắt của V-ないと いけません, bỏ phần いけません. Nghĩa gần giống V-なければ なりません (bài 17), hay dùng khi nói chuyện, chẳng hạn để báo mình phải đi.',
       examples: [
         {
           ja: 'あしたは{早|はや}く{起|お}きないと……。',
-          meaning: { vi: 'Mai tôi phải dậy sớm...' }
+          meaning: 'Mai tôi phải dậy sớm...'
         },
-        { ja: '{宿|しゅく}{題|だい}をしないと……。', meaning: { vi: 'Tôi phải làm bài tập...' } }
+        { ja: '{宿|しゅく}{題|だい}をしないと……。', meaning: 'Tôi phải làm bài tập...' }
       ]
     }
   ]

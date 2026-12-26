@@ -50,9 +50,9 @@ describe('example word kanji', () => {
 
     expect(example?.wordKanji?.map((kanji) => kanji.char)).toEqual(['学', '校']);
     expect(example?.wordKanji?.[1]).toEqual(
-      expect.objectContaining({ char: '校', hanViet: 'hiệu', meaning: expect.any(Object) })
+      expect.objectContaining({ char: '校', hanViet: 'hiệu', meaning: expect.any(String) })
     );
-    expect(example?.wordKanji?.[1].meaning?.vi.startsWith('hiệu - ')).toBe(true);
+    expect(example?.wordKanji?.[1].meaning?.startsWith('hiệu - ')).toBe(true);
   });
 
   it('skips the iteration mark and repeats', () => {

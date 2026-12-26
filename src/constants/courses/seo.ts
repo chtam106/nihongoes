@@ -1,4 +1,4 @@
-import type { ViText, CourseLevel } from './types.ts';
+import type { CourseLevel } from './types.ts';
 
 // SEO title/description per course, used by `page-meta.tsx` (loaded on every
 // route). Like `summaries.ts`, this intentionally DUPLICATES the `seoTitle` /
@@ -7,22 +7,20 @@ import type { ViText, CourseLevel } from './types.ts';
 // Keep these strings in sync with the matching `Course` objects.
 
 export type CourseSeo = {
-  seoTitle: ViText;
-  seoDescription: ViText;
+  seoTitle: string;
+  seoDescription: string;
 };
 
 const courseSeoByLevel: Record<CourseLevel, CourseSeo> = {
   n5: {
-    seoTitle: { vi: 'Khóa học JLPT N5 - Từ vựng & Ngữ pháp' },
-    seoDescription: {
-      vi: 'Khóa học JLPT N5 miễn phí, có lộ trình. Mỗi bài dạy từ vựng và ngữ pháp tiếng Nhật cốt lõi kèm câu ví dụ và luyện viết câu.'
-    }
+    seoTitle: 'Khóa học JLPT N5 - Từ vựng & Ngữ pháp',
+    seoDescription:
+      'Khóa học JLPT N5 miễn phí, có lộ trình. Mỗi bài dạy từ vựng và ngữ pháp tiếng Nhật cốt lõi kèm câu ví dụ và luyện viết câu.'
   },
   n4: {
-    seoTitle: { vi: 'Khóa học JLPT N4 - Từ vựng & Ngữ pháp' },
-    seoDescription: {
-      vi: 'Khóa học JLPT N4 theo Minna Sơ cấp II. Bài 26-50 với từ vựng, ngữ pháp và luyện viết câu.'
-    }
+    seoTitle: 'Khóa học JLPT N4 - Từ vựng & Ngữ pháp',
+    seoDescription:
+      'Khóa học JLPT N4 theo Minna Sơ cấp II. Bài 26-50 với từ vựng, ngữ pháp và luyện viết câu.'
   }
 };
 

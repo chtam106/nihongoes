@@ -11,7 +11,6 @@ import { HintText } from '@/components/hint-text';
 import { WordKanjiGlossList } from '@/components/kanji-gloss';
 import { SpeakableSurface } from '@/components/speakable-surface';
 import { SpeakableTableText } from '@/components/speakable-table-text';
-import type { Locale } from '@/i18n/translations.ts';
 import { elevatedSurfaceSx, subtleSurfaceSx } from '@/theme/surfaces.ts';
 import { VocabHeadword } from '@/components/vocab-headword';
 import { renderRubyText } from '@/utils/japanese-text.tsx';
@@ -20,11 +19,11 @@ import { WORD_CARD_JA_FONT_SIZE } from '@/theme/word-card.ts';
 
 type ReferenceTableCellProps = {
   cell: ReferenceTableJpCell;
-  locale: Locale;
+
   speak?: boolean;
 };
 
-function ReferenceTableCell({ cell, locale, speak }: ReferenceTableCellProps) {
+function ReferenceTableCell({ cell, speak }: ReferenceTableCellProps) {
   const content = (
     <>
       <Typography
@@ -36,7 +35,7 @@ function ReferenceTableCell({ cell, locale, speak }: ReferenceTableCellProps) {
       </Typography>
       {cell.meaning && (
         <Typography variant="body2" sx={{ mt: 0.25, overflowWrap: 'break-word' }}>
-          {cell.meaning[locale]}
+          {cell.meaning}
         </Typography>
       )}
     </>
@@ -53,10 +52,9 @@ function ReferenceTableCell({ cell, locale, speak }: ReferenceTableCellProps) {
 
 type ReferenceTableLanguagesProps = {
   cells: ReferenceTableJpCell[];
-  locale: Locale;
 };
 
-function ReferenceTableLanguages({ cells, locale }: ReferenceTableLanguagesProps) {
+function ReferenceTableLanguages({ cells }: ReferenceTableLanguagesProps) {
   return (
     <Stack spacing={0.75}>
       {cells.map((cell, index) => (
@@ -70,7 +68,7 @@ function ReferenceTableLanguages({ cells, locale }: ReferenceTableLanguagesProps
           </Typography>
           {cell.meaning && (
             <Typography variant="body2" sx={{ mt: 0.25, overflowWrap: 'break-word' }}>
-              {cell.meaning[locale]}
+              {cell.meaning}
             </Typography>
           )}
         </SpeakableTableText>
@@ -81,11 +79,10 @@ function ReferenceTableLanguages({ cells, locale }: ReferenceTableLanguagesProps
 
 type ReferenceCompareTableProps = {
   compare: NonNullable<ReferenceVocabGroup['compare']>;
-  locale: Locale;
 };
 
 /** Vocabulary side by side, e.g. my family next to someone else's. */
-function ReferenceCompareTable({ compare, locale }: ReferenceCompareTableProps) {
+function ReferenceCompareTable({ compare }: ReferenceCompareTableProps) {
   return (
     <Box
       component="table"
@@ -117,7 +114,7 @@ function ReferenceCompareTable({ compare, locale }: ReferenceCompareTableProps) 
           {compare.columns.map((column, index) => (
             <th key={index} scope="col">
               <Typography variant="body1" component="span" sx={{ fontWeight: 600 }}>
-                {column[locale]}
+                {column}
               </Typography>
             </th>
           ))}
@@ -128,7 +125,7 @@ function ReferenceCompareTable({ compare, locale }: ReferenceCompareTableProps) 
           <tr key={rowIndex}>
             <th scope="row">
               <Typography variant="body1" component="span">
-                {row.label[locale]}
+                {row.label}
               </Typography>
             </th>
             {compare.columns.slice(1).map((_, index) => {
@@ -145,7 +142,7 @@ function ReferenceCompareTable({ compare, locale }: ReferenceCompareTableProps) 
                   )}
                   {note && (
                     <Typography variant="body1" component="span">
-                      {renderRubyText(note[locale], { keepSpaces: true })}
+                      {renderRubyText(note, { keepSpaces: true })}
                     </Typography>
                   )}
                   {!headword && !note && '-'}
@@ -161,17 +158,17 @@ function ReferenceCompareTable({ compare, locale }: ReferenceCompareTableProps) 
 
 type ReferenceBlockViewProps = {
   block: ReferenceBlock;
-  locale: Locale;
+
   /** The only topic of its section: the section heading is enough. */
   hideTitle?: boolean;
 };
 
-export function ReferenceBlockView({ block, locale, hideTitle = false }: ReferenceBlockViewProps) {
+export function ReferenceBlockView({ block, hideTitle = false }: ReferenceBlockViewProps) {
   return (
     <Box>
       {!hideTitle && (
         <Heading scale="subsection" component="h3" sx={{ mb: 1.5 }}>
-          {block.title[locale]}
+          {block.title}
         </Heading>
       )}
 
@@ -179,10 +176,10 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
         <Stack spacing={1.5}>
           {block.intro && (
             <Typography variant="body1" color="text.secondary">
-              {renderRubyText(block.intro[locale], { keepSpaces: true })}
+              {renderRubyText(block.intro, { keepSpaces: true })}
             </Typography>
           )}
-          {block.compare && <ReferenceCompareTable compare={block.compare} locale={locale} />}
+          {block.compare && <ReferenceCompareTable compare={block.compare} />}
           {!block.compare && (
             <Box
               sx={{
@@ -202,7 +199,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
                   >
                     <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
                     <Typography variant="body2" sx={{ mt: 0.5 }}>
-                      {item.meaning[locale]}
+                      {item.meaning}
                     </Typography>
                     <WordKanjiGlossList word={headword.kanji} />
                   </SpeakableSurface>
@@ -211,7 +208,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
             </Box>
           )}
           {block.notes?.map((note, index) => (
-            <HintText key={index}>{note[locale]}</HintText>
+            <HintText key={index}>{note}</HintText>
           ))}
         </Stack>
       )}
@@ -220,20 +217,20 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
         <Stack spacing={1.5}>
           {block.intro && (
             <Typography variant="body1" color="text.secondary">
-              {renderRubyText(block.intro[locale], { keepSpaces: true })}
+              {renderRubyText(block.intro, { keepSpaces: true })}
             </Typography>
           )}
           <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
             <Stack component="ol" spacing={1.25} sx={{ m: 0, pl: 2.5 }}>
               {block.steps.map((step, index) => (
                 <Typography key={index} component="li" variant="body1">
-                  {step.text[locale]}
+                  {step.text}
                 </Typography>
               ))}
             </Stack>
           </Paper>
           {block.notes?.map((note, index) => (
-            <HintText key={index}>{note[locale]}</HintText>
+            <HintText key={index}>{note}</HintText>
           ))}
         </Stack>
       )}
@@ -268,7 +265,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
                       {': '}
                     </>
                   )}
-                  {renderRubyText(block.intro[locale], { keepSpaces: true })}
+                  {renderRubyText(block.intro, { keepSpaces: true })}
                 </Typography>
               )}
               <Box
@@ -295,12 +292,12 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
                           {renderRubyText(row.ja!)}
                         </Typography>
                         <Typography variant="body2" sx={{ mt: 0.5, fontWeight: 500 }}>
-                          {row.meaning[locale]}
+                          {row.meaning}
                         </Typography>
                         {row.note && (
                           <Box sx={[subtleSurfaceSx, { px: 1.25, py: 1, mt: 0.75 }]}>
                             <Typography variant="body1" color="text.secondary">
-                              {row.note[locale]}
+                              {row.note}
                             </Typography>
                           </Box>
                         )}
@@ -335,14 +332,12 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
                             )}
                           </Typography>
                           <Typography variant="body1" sx={{ fontWeight: 500 }}>
-                            {[row.numberMeaning?.[locale], row.meaning[locale]]
-                              .filter(Boolean)
-                              .join(': ')}
+                            {[row.numberMeaning, row.meaning].filter(Boolean).join(': ')}
                           </Typography>
                           {row.note && (
                             <Box sx={[subtleSurfaceSx, { px: 1.25, py: 1, mt: 0.25 }]}>
                               <Typography variant="body1" color="text.secondary">
-                                {row.note[locale]}
+                                {row.note}
                               </Typography>
                             </Box>
                           )}
@@ -380,7 +375,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
                             color="text.secondary"
                             sx={{ gridColumn: { xs: '1 / -1', sm: 'auto' } }}
                           >
-                            {row.meaning[locale]}
+                            {row.meaning}
                           </Typography>
                           {row.note && (
                             <Typography
@@ -388,7 +383,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
                               color="text.secondary"
                               sx={{ gridColumn: '1 / -1', mt: 0.5 }}
                             >
-                              {row.note[locale]}
+                              {row.note}
                             </Typography>
                           )}
                         </Box>
@@ -398,7 +393,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
                 })}
               </Box>
               {block.notes?.map((note, index) => (
-                <HintText key={index}>{note[locale]}</HintText>
+                <HintText key={index}>{note}</HintText>
               ))}
             </Stack>
           );
@@ -408,7 +403,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
         <Stack spacing={1.5}>
           {block.intro && (
             <Typography variant="body1" color="text.secondary">
-              {renderRubyText(block.intro[locale], { keepSpaces: true })}
+              {renderRubyText(block.intro, { keepSpaces: true })}
             </Typography>
           )}
           <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
@@ -437,7 +432,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
                   }}
                 >
                   <Typography variant="body1" color="text.secondary" sx={{ fontWeight: 600 }}>
-                    {part.label[locale]}
+                    {part.label}
                   </Typography>
                   <Typography variant="body1" lang="ja">
                     {renderRubyText(part.ja)}
@@ -453,7 +448,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
         <Stack spacing={1.5}>
           {block.intro && (
             <Typography variant="body1" color="text.secondary">
-              {renderRubyText(block.intro[locale], { keepSpaces: true })}
+              {renderRubyText(block.intro, { keepSpaces: true })}
             </Typography>
           )}
 
@@ -489,7 +484,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
                       }}
                     >
                       <Typography variant="body1" component="span">
-                        {label[locale]}
+                        {label}
                       </Typography>
                     </Box>
                   )
@@ -508,7 +503,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
                       overflowWrap: 'break-word'
                     }}
                   >
-                    <ReferenceTableCell cell={row.country} locale={locale} speak />
+                    <ReferenceTableCell cell={row.country} speak />
                   </Box>
                   <Box
                     component="td"
@@ -519,7 +514,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
                       overflowWrap: 'break-word'
                     }}
                   >
-                    <ReferenceTableCell cell={row.person} locale={locale} speak />
+                    <ReferenceTableCell cell={row.person} speak />
                   </Box>
                   <Box
                     component="td"
@@ -530,7 +525,7 @@ export function ReferenceBlockView({ block, locale, hideTitle = false }: Referen
                       overflowWrap: 'break-word'
                     }}
                   >
-                    <ReferenceTableLanguages cells={row.languages} locale={locale} />
+                    <ReferenceTableLanguages cells={row.languages} />
                   </Box>
                 </Box>
               ))}

@@ -15,17 +15,17 @@ describe('formatRadicalMeaning', () => {
 
     expect(dog).toBeDefined();
     expect(dog!.hanViet).toBe('khuyển');
-    expect(dog!.meaning).toEqual({ vi: 'con chó' });
+    expect(dog!.meaning).toEqual('con chó');
 
     expect(formatRadicalMeaning(dog!)).toBe('[Khuyển] con chó');
-    expect(formatRadicalComponentMeaning(dog!, 'vi')).toBe(dog!.componentMeaning!.vi);
+    expect(formatRadicalComponentMeaning(dog!)).toBe(dog!.componentMeaning!);
   });
 
   it('gives every radical a component meaning', () => {
     expect(radicals).toHaveLength(214);
 
     for (const radical of radicals) {
-      expect(radical.componentMeaning?.vi).toBeTruthy();
+      expect(radical.componentMeaning).toBeTruthy();
     }
   });
 });

@@ -203,7 +203,7 @@ export function ReviewPage({
 }
 
 function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
-  const { locale, t } = useTranslation();
+  const { t } = useTranslation();
   const { collections } = useFlashcardCollections();
   const { resolveCards } = useFlashcardDefaults();
   const { store, addAll, removeAll } = useFlashcardReviews();
@@ -415,7 +415,6 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
               <ReviewSession
                 key={round}
                 cards={cards}
-                locale={locale}
                 front={front}
                 onFrontChange={setFront}
                 defaultFront={defaultFront}

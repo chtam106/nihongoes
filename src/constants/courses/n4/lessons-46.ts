@@ -4,185 +4,184 @@ import type { Lesson } from '@/constants/courses/types.ts';
 export const n4Lesson46: Lesson = {
   id: 'lesson-46',
   number: 46,
-  title: { vi: 'Tôi vừa mới về đến nhà' },
-  focus: {
-    vi: 'Nói sắp xảy ra, đang diễn ra hoặc vừa xong với V ところです, vừa mới với V-た ばかり, và chắc là với はずです.'
-  },
+  title: 'Tôi vừa mới về đến nhà',
+  focus:
+    'Nói sắp xảy ra, đang diễn ra hoặc vừa xong với V ところです, vừa mới với V-た ばかり, và chắc là với はずです.',
   vocab: [
     {
       word: '{渡|わた}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'đưa, trao' }
+      meaning: 'đưa, trao'
     },
     {
       word: '{帰|かえ}って {来|き}ます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'trở về' }
+      meaning: 'trở về'
     },
     {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'xuất phát, rời bến [xe buýt ~]' }
+      meaning: 'xuất phát, rời bến [xe buýt ~]'
     },
     {
       word: '{届|とど}きます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'đến, được giao [hành lý ~]' }
+      meaning: 'đến, được giao [hành lý ~]'
     },
     {
       word: '{入|にゅう}{学|がく}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nhập học [đại học ~]' }
+      meaning: 'nhập học [đại học ~]'
     },
     {
       word: '{卒|そつ}{業|ぎょう}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'tốt nghiệp [đại học ~]' }
+      meaning: 'tốt nghiệp [đại học ~]'
     },
     {
       word: '{焼|や}きます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nướng, quay, đốt' }
+      meaning: 'nướng, quay, đốt'
     },
     {
       word: '{焼|や}けます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nướng chín, cháy [bánh mì ~ / thịt ~]' }
+      meaning: 'nướng chín, cháy [bánh mì ~ / thịt ~]'
     },
     {
       word: '{留|る}{守|す}',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: { vi: 'adjective' },
-      meaning: { vi: 'vắng nhà, đi vắng' }
+      meaningPartOfSpeech: 'adjective',
+      meaning: 'vắng nhà, đi vắng'
     },
     {
       word: '{宅|たく}{配|はい}{便|びん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'dịch vụ chuyển phát tận nhà' }
+      meaning: 'dịch vụ chuyển phát tận nhà'
     },
     {
       word: '{原|げん}{因|いん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'nguyên nhân' }
+      meaning: 'nguyên nhân'
     },
     {
       word: 'こちら',
       partOfSpeech: 'pronoun',
-      meaning: { vi: 'phía tôi, đây, tôi (kính ngữ)' }
+      meaning: 'phía tôi, đây, tôi (kính ngữ)'
     },
     {
       word: '～の {所|ところ}',
       partOfSpeech: 'expression',
-      meaning: { vi: 'chỗ ~, gần ~' }
+      meaning: 'chỗ ~, gần ~'
     },
     {
       word: '{半|はん}{年|とし}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'nửa năm' }
+      meaning: 'nửa năm'
     },
     {
       word: 'ちょうど',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'vừa đúng, đúng' }
+      meaning: 'vừa đúng, đúng'
     },
     {
       word: 'たった{今|いま}',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'vừa mới (dùng với thể quá khứ, biểu thị vừa hoàn thành)' }
+      meaning: 'vừa mới (dùng với thể quá khứ, biểu thị vừa hoàn thành)'
     },
     {
       word: 'ガスサービスセンター',
       partOfSpeech: 'noun',
-      meaning: { vi: 'gas service center - trung tâm dịch vụ ga' }
+      meaning: 'gas service center - trung tâm dịch vụ ga'
     },
     {
       word: 'ガスレンジ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'gas range - bếp ga' }
+      meaning: 'gas range - bếp ga'
     },
     {
       word: '{具|ぐ}{合|あい}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'tình trạng, trạng thái' }
+      meaning: 'tình trạng, trạng thái'
     },
     {
       word: '{向|む}かいます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'hướng tới, đi về phía' }
+      meaning: 'hướng tới, đi về phía'
     },
     {
       word: 'ついて います',
       partOfSpeech: 'verb',
-      meaning: { vi: 'được gắn, đang bật (đèn)' }
+      meaning: 'được gắn, đang bật (đèn)'
     },
     {
       word: '{床|ゆか}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'sàn nhà' }
+      meaning: 'sàn nhà'
     },
     {
       word: '{転|ころ}びます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'ngã' }
+      meaning: 'ngã'
     },
     {
       word: 'ベル',
       partOfSpeech: 'noun',
-      meaning: { vi: 'bell - chuông cửa' }
+      meaning: 'bell - chuông cửa'
     },
     {
       word: '{鳴|な}ります',
       partOfSpeech: 'verb',
-      meaning: { vi: 'reo, kêu (chuông, điện thoại)' }
+      meaning: 'reo, kêu (chuông, điện thoại)'
     },
     {
       word: '{慌|あわ}てて',
       partOfSpeech: 'verb',
-      meaningPartOfSpeech: { vi: 'adjective' },
-      meaning: { vi: 'vội vàng, hoảng hốt' }
+      meaningPartOfSpeech: 'adjective',
+      meaning: 'vội vàng, hoảng hốt'
     },
     {
       word: '{順|じゅん}{番|ばん}に',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'theo thứ tự' }
+      meaning: 'theo thứ tự'
     },
     {
       word: '{出|で}{来|き}{事|ごと}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'sự việc' }
+      meaning: 'sự việc'
     },
     {
       word: 'スカート',
       partOfSpeech: 'noun',
-      meaning: { vi: 'skirt - váy (chân váy)' }
+      meaning: 'skirt - váy (chân váy)'
     }
   ],
   phrases: [
     {
       word: '{申|もう}し{訳|わけ}ありません。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Xin lỗi.' }
+      meaning: 'Xin lỗi.'
     },
     {
       word: 'どちら{様|さま}でしょうか。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Ai đấy ạ?' }
+      meaning: 'Ai đấy ạ?'
     },
     {
       word: 'お{待|ま}たせしました。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Xin lỗi đã bắt anh/chị chờ lâu.' }
+      meaning: 'Xin lỗi đã bắt anh/chị chờ lâu.'
     },
     {
       word: '{今|いま} いいですか。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Bây giờ có nói chuyện được không?' }
+      meaning: 'Bây giờ có nói chuyện được không?'
     }
   ],
   conversation: [
     {
       id: 'conv-lesson46-gas',
-      title: { vi: 'Tuần trước mới sửa, vậy mà...' },
+      title: 'Tuần trước mới sửa, vậy mà...',
       speakers: [
         { id: 'staff', name: '係員', gender: 'male' },
         { id: 'thawaphon', name: 'タワポン', gender: 'male' }
@@ -191,51 +190,49 @@ export const n4Lesson46: Lesson = {
         {
           speakerId: 'staff',
           ja: 'ガスサービスセンターです。',
-          meaning: { vi: 'Trung tâm dịch vụ ga nghe đây ạ.' }
+          meaning: 'Trung tâm dịch vụ ga nghe đây ạ.'
         },
         {
           speakerId: 'thawaphon',
           ja: 'すみません。うちの ガスレンジの {具|ぐ}{合|あい}が {悪|わる}いんですが……',
-          meaning: { vi: 'Xin lỗi, cái bếp ga nhà tôi bị trục trặc...' }
+          meaning: 'Xin lỗi, cái bếp ga nhà tôi bị trục trặc...'
         },
         {
           speakerId: 'staff',
           ja: 'どんな {具|ぐ}{合|あい}ですか。',
-          meaning: { vi: 'Cụ thể như thế nào ạ?' }
+          meaning: 'Cụ thể như thế nào ạ?'
         },
         {
           speakerId: 'thawaphon',
           ja: '{先|せん}{週|しゅう} {修|しゅう}{理|り}して もらった ばかり なのに、{火|ひ}が つきません。{危|あぶ}ない ので、すぐ {来|き}て ください。',
-          meaning: {
-            vi: 'Tuần trước mới nhờ sửa thế mà lửa không lên. Nguy hiểm nên nhờ các anh đến ngay.'
-          }
+          meaning:
+            'Tuần trước mới nhờ sửa thế mà lửa không lên. Nguy hiểm nên nhờ các anh đến ngay.'
         },
         {
           speakerId: 'staff',
           ja: 'かしこまりました。5{時|じ}ごろ {向|む}かいます。お{名|な}{前|まえ}と {住|じゅう}{所|しょ}を {教|おし}えて ください。',
-          meaning: { vi: 'Vâng ạ. Khoảng 5 giờ chúng tôi sẽ đến. Xin cho biết tên và địa chỉ.' }
+          meaning: 'Vâng ạ. Khoảng 5 giờ chúng tôi sẽ đến. Xin cho biết tên và địa chỉ.'
         },
         {
           speakerId: 'thawaphon',
           ja: 'もしもし。5{時|じ}に {来|く}る はず だったんですが、まだ {来|き}ません。',
-          meaning: { vi: 'A lô, đáng lẽ 5 giờ người ta đến, thế mà vẫn chưa thấy đến.' }
+          meaning: 'A lô, đáng lẽ 5 giờ người ta đến, thế mà vẫn chưa thấy đến.'
         },
         {
           speakerId: 'staff',
           ja: '{申|もう}し{訳|わけ}ありません。お{名|な}{前|まえ}を {教|おし}えて ください。',
-          meaning: { vi: 'Xin lỗi. Anh cho tôi xin tên.' }
+          meaning: 'Xin lỗi. Anh cho tôi xin tên.'
         },
         {
           speakerId: 'thawaphon',
           ja: 'タワポンです。',
-          meaning: { vi: 'Tôi là Thawaphon.' }
+          meaning: 'Tôi là Thawaphon.'
         },
         {
           speakerId: 'staff',
           ja: 'お{待|ま}たせしました。{今|いま} {向|む}かっている ところです。あと 10{分|ぷん} お{待|ま}ち ください。',
-          meaning: {
-            vi: 'Xin lỗi vì để anh chờ. Bây giờ nhân viên đang trên đường đến. Xin đợi thêm 10 phút nữa.'
-          }
+          meaning:
+            'Xin lỗi vì để anh chờ. Bây giờ nhân viên đang trên đường đến. Xin đợi thêm 10 phút nữa.'
         }
       ]
     }
@@ -246,15 +243,15 @@ export const n4Lesson46: Lesson = {
       flashcardSentences: [
         {
           ja: '{今|いま} ご{飯|はん}を {食|た}べて いる ところです。',
-          meaning: { vi: 'Bây giờ tôi đang ăn cơm. (nhấn mạnh đang ngay giữa lúc làm)' }
+          meaning: 'Bây giờ tôi đang ăn cơm. (nhấn mạnh đang ngay giữa lúc làm)'
         },
         {
           ja: 'これから {出|で}かける ところです。',
-          meaning: { vi: 'Tôi chuẩn bị ra ngoài đây. (sắp làm ngay)' }
+          meaning: 'Tôi chuẩn bị ra ngoài đây. (sắp làm ngay)'
         },
         {
           ja: '{今|いま} {家|うち}に {帰|かえ}った ところです。',
-          meaning: { vi: 'Tôi vừa về đến nhà. (ngay lúc vừa xong)' }
+          meaning: 'Tôi vừa về đến nhà. (ngay lúc vừa xong)'
         }
       ],
       clozes: [
@@ -263,44 +260,43 @@ export const n4Lesson46: Lesson = {
           answer: '{始|はじ}める',
           after: ' ところです。',
           distractors: ['{始|はじ}めた', '{始|はじ}めている', '{始|はじ}めて'],
-          meaning: { vi: 'Cuộc họp sắp bắt đầu đây.' }
+          meaning: 'Cuộc họp sắp bắt đầu đây.'
         },
         {
           before: '{今|いま} {原|げん}{因|いん}を ',
           answer: '{調|しら}べている',
           after: ' ところです。',
           distractors: ['{調|しら}べる', '{調|しら}べた', '{調|しら}べて'],
-          meaning: { vi: 'Bây giờ tôi đang tìm hiểu nguyên nhân.' }
+          meaning: 'Bây giờ tôi đang tìm hiểu nguyên nhân.'
         },
         {
           before: 'たった{今|いま} ',
           answer: '{帰|かえ}った',
           after: ' ところです。',
           distractors: ['{帰|かえ}る', '{帰|かえ}っている', '{帰|かえ}って'],
-          meaning: { vi: 'Tôi vừa mới về đến nhà.' }
+          meaning: 'Tôi vừa mới về đến nhà.'
         }
       ],
-      title: { vi: 'Sắp / đang / vừa xong (V ところです)' },
-      explanation: {
-        vi: 'V-る ところです là sắp làm, V-ている ところです là đang làm dở, V-た ところです là vừa làm xong. ところ nghĩa là "giai đoạn/lúc".'
-      },
+      title: 'Sắp / đang / vừa xong (V ところです)',
+      explanation:
+        'V-る ところです là sắp làm, V-ている ところです là đang làm dở, V-た ところです là vừa làm xong. ところ nghĩa là "giai đoạn/lúc".',
 
       examples: [
         {
           ja: '{会|かい}{議|ぎ}は これから {始|はじ}める ところです。',
-          meaning: { vi: 'Cuộc họp sắp bắt đầu bây giờ.' }
+          meaning: 'Cuộc họp sắp bắt đầu bây giờ.'
         },
         {
           ja: '{今|いま} {電|でん}{車|しゃ}に {乗|の}っている ところです。',
-          meaning: { vi: 'Bây giờ tôi đang chuẩn bị lên tàu.' }
+          meaning: 'Bây giờ tôi đang chuẩn bị lên tàu.'
         },
         {
           ja: '{原|げん}{因|いん}を {調|しら}べている ところです。',
-          meaning: { vi: 'Bây giờ tôi đang xem nguyên nhân.' }
+          meaning: 'Bây giờ tôi đang xem nguyên nhân.'
         },
         {
           ja: 'たった{今|いま} {帰|かえ}った ところです。',
-          meaning: { vi: 'Tôi vừa mới về xong.' }
+          meaning: 'Tôi vừa mới về xong.'
         }
       ]
     },
@@ -309,7 +305,7 @@ export const n4Lesson46: Lesson = {
       flashcardSentences: [
         {
           ja: '{日|に}{本|ほん}に {来|き}た ばかりです。',
-          meaning: { vi: 'Tôi vừa mới đến Nhật.' }
+          meaning: 'Tôi vừa mới đến Nhật.'
         }
       ],
       clozes: [
@@ -322,37 +318,37 @@ export const n4Lesson46: Lesson = {
             '{卒|そつ}{業|ぎょう}して',
             '{卒|そつ}{業|ぎょう}し'
           ],
-          meaning: { vi: 'Tôi vừa mới tốt nghiệp đại học hồi tháng 3.' }
+          meaning: 'Tôi vừa mới tốt nghiệp đại học hồi tháng 3.'
         },
         {
           before: '{先|せん}{月|げつ} {会|かい}{社|しゃ}に {入|はい}った ばかり',
           answer: 'なので',
           after: '、まだ よく わかりません。',
           distractors: ['ので', 'だので', 'なのに'],
-          meaning: { vi: 'Tôi mới vào công ty tháng trước nên vẫn chưa rõ lắm.' }
+          meaning: 'Tôi mới vào công ty tháng trước nên vẫn chưa rõ lắm.'
         },
         {
           before: '{先|せん}{週|しゅう} {買|か}った ',
           answer: 'ばかり',
           after: ' なのに、もう {壊|こわ}れました。',
           distractors: ['ところ', 'はず', 'つもり'],
-          meaning: { vi: 'Mới mua tuần trước vậy mà đã hỏng rồi.' }
+          meaning: 'Mới mua tuần trước vậy mà đã hỏng rồi.'
         }
       ],
-      title: { vi: 'Vừa mới làm (V-た ばかり)' },
-      explanation: { vi: 'V-た ばかり cho thấy việc vừa mới xảy ra và trạng thái còn mới.' },
+      title: 'Vừa mới làm (V-た ばかり)',
+      explanation: 'V-た ばかり cho thấy việc vừa mới xảy ra và trạng thái còn mới.',
       examples: [
         {
           ja: '3{月|げつ}に {大|だい}{学|がく}を {卒|そつ}{業|ぎょう}した ばかりです。',
-          meaning: { vi: 'Tôi vừa mới tốt nghiệp đại học vào tháng 3.' }
+          meaning: 'Tôi vừa mới tốt nghiệp đại học vào tháng 3.'
         },
         {
           ja: '{先|せん}{月|げつ} {会|かい}{社|しゃ}に {入|はい}った ばかり なので、まだ よく わかりません。',
-          meaning: { vi: 'Tôi mới vào công ty tháng trước nên vẫn chưa nắm được hết.' }
+          meaning: 'Tôi mới vào công ty tháng trước nên vẫn chưa nắm được hết.'
         },
         {
           ja: '{先|せん}{週|しゅう} {買|か}った ばかり なのに、もう {壊|こわ}れました。',
-          meaning: { vi: 'Tôi mới mua tuần trước, thế mà đã hỏng rồi.' }
+          meaning: 'Tôi mới mua tuần trước, thế mà đã hỏng rồi.'
         }
       ]
     },
@@ -361,11 +357,11 @@ export const n4Lesson46: Lesson = {
       flashcardSentences: [
         {
           ja: '{田|た}{中|なか}さんは もう {家|うち}に {着|つ}いた はずです。',
-          meaning: { vi: 'Chắc chắn anh Tanaka đã về đến nhà rồi. (chắc chắn dựa trên căn cứ)' }
+          meaning: 'Chắc chắn anh Tanaka đã về đến nhà rồi. (chắc chắn dựa trên căn cứ)'
         },
         {
           ja: '{田|た}{中|なか}さんが {遅|おく}れる はずが ありません。',
-          meaning: { vi: 'Anh Tanaka không thể nào đến muộn được. (chắc chắn dựa trên căn cứ)' }
+          meaning: 'Anh Tanaka không thể nào đến muộn được. (chắc chắn dựa trên căn cứ)'
         }
       ],
 
@@ -375,35 +371,34 @@ export const n4Lesson46: Lesson = {
           answer: 'はず',
           after: 'です。',
           distractors: ['ばかり', 'ところ', 'つもり'],
-          meaning: { vi: 'Anh Miller chắc chắn đang ở phòng họp. (suy luận có căn cứ)' }
+          meaning: 'Anh Miller chắc chắn đang ở phòng họp. (suy luận có căn cứ)'
         },
         {
           before: 'さっき {駅|えき}から {電|でん}{話|わ}が あった から、もうすぐ ',
           answer: '{着|つ}く',
           after: ' はずです。',
           distractors: ['{着|つ}きます', '{着|つ}いて', '{着|つ}き'],
-          meaning: { vi: 'Lúc nãy có điện thoại từ ga gọi đến nên chắc là sắp tới rồi.' }
+          meaning: 'Lúc nãy có điện thoại từ ga gọi đến nên chắc là sắp tới rồi.'
         },
         {
           before: 'きょうは {日|にち}{曜|よう}{日|び}だから、{銀|ぎん}{行|こう}は {休|やす}み',
           answer: 'の',
           after: ' はずです。',
           distractors: ['な', 'だ', 'に'],
-          meaning: { vi: 'Hôm nay là chủ nhật nên chắc ngân hàng nghỉ.' }
+          meaning: 'Hôm nay là chủ nhật nên chắc ngân hàng nghỉ.'
         }
       ],
-      title: { vi: 'Chắc là, lẽ ra (はずです)' },
-      explanation: {
-        vi: 'Thể thường + はずです: chắc chắn là, lẽ ra là. Người nói suy ra từ căn cứ có sẵn. Phủ định: はずがありません / はずが ない.'
-      },
+      title: 'Chắc là, lẽ ra (はずです)',
+      explanation:
+        'Thể thường + はずです: chắc chắn là, lẽ ra là. Người nói suy ra từ căn cứ có sẵn. Phủ định: はずがありません / はずが ない.',
       examples: [
         {
           ja: 'ミラーさんは {会|かい}{議|ぎ}{室|しつ}に いる はずです。',
-          meaning: { vi: 'Anh Miller chắc chắn là có ở phòng họp.' }
+          meaning: 'Anh Miller chắc chắn là có ở phòng họp.'
         },
         {
           ja: 'さっき {駅|えき}から {電|でん}{話|わ}が あった から、もうすぐ {着|つ}く はずです。',
-          meaning: { vi: 'Lúc nãy anh ấy gọi từ ga, nên chắc chắn sẽ đến ngay bây giờ.' }
+          meaning: 'Lúc nãy anh ấy gọi từ ga, nên chắc chắn sẽ đến ngay bây giờ.'
         }
       ]
     }

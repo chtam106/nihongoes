@@ -17,8 +17,8 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 
 /** The review schedule of one page as a timeline: each day with its number of cards. */
 export function ReviewScheduleDialog({ days, today, open, onClose }: ReviewScheduleDialogProps) {
-  const { t, locale } = useTranslation();
-  const dateFormat = new Intl.DateTimeFormat(locale, {
+  const { t } = useTranslation();
+  const dateFormat = new Intl.DateTimeFormat('vi', {
     day: '2-digit',
     month: '2-digit',
     year: 'numeric',

@@ -123,511 +123,511 @@ export const n5VerbGroup1Nai: VerbNaiRow[] = [
     naiStem: 'あわ',
     nai: 'ない',
     ta: 'あった',
-    meaning: { vi: 'gặp [bạn]' },
+    meaning: 'gặp [bạn]',
     lesson: 6
   },
   {
     naiStem: 'あそば',
     nai: 'ない',
     ta: 'あそんだ',
-    meaning: { vi: 'chơi, đi chơi' },
+    meaning: 'chơi, đi chơi',
     lesson: 13
   },
   {
     naiStem: 'あらわ',
     nai: 'ない',
     ta: 'あらった',
-    meaning: { vi: 'rửa' },
+    meaning: 'rửa',
     lesson: 18
   },
   {
     naiStem: '',
     nai: 'ない',
     ta: 'あった',
-    meaning: { vi: 'có (sở hữu)' },
+    meaning: 'có (sở hữu)',
     lesson: 9
   },
   {
     naiStem: '',
     nai: 'ない',
     ta: 'あった',
-    meaning: { vi: 'ở (tồn tại, dùng cho đồ vật)' },
+    meaning: 'ở (tồn tại, dùng cho đồ vật)',
     lesson: 10
   },
   {
     naiStem: '',
     nai: 'ない',
     ta: 'あった',
-    meaning: { vi: '[lễ hội] được tổ chức, diễn ra' },
+    meaning: '[lễ hội] được tổ chức, diễn ra',
     lesson: 21
   },
   {
     naiStem: 'あるか',
     nai: 'ない',
     ta: 'あるいた',
-    meaning: { vi: 'đi bộ' },
+    meaning: 'đi bộ',
     lesson: 23
   },
-  { naiStem: 'いわ', nai: 'ない', ta: 'いった', meaning: { vi: 'nói' }, lesson: 21 },
-  { naiStem: 'いか', nai: 'ない', ta: 'いった', meaning: { vi: 'đi' }, lesson: 5 },
+  { naiStem: 'いわ', nai: 'ない', ta: 'いった', meaning: 'nói', lesson: 21 },
+  { naiStem: 'いか', nai: 'ない', ta: 'いった', meaning: 'đi', lesson: 5 },
   {
     naiStem: 'いそが',
     nai: 'ない',
     ta: 'いそいだ',
-    meaning: { vi: 'vội, gấp' },
+    meaning: 'vội, gấp',
     lesson: 14
   },
   {
     naiStem: 'いら',
     nai: 'ない',
     ta: 'いった',
-    meaning: { vi: 'cần [thị thực/visa]' },
+    meaning: 'cần [thị thực/visa]',
     lesson: 20
   },
   {
     naiStem: 'うごか',
     nai: 'ない',
     ta: 'うごいた',
-    meaning: { vi: 'chuyển động, chạy' },
+    meaning: 'chuyển động, chạy',
     lesson: 21
   },
   {
     naiStem: 'うたわ',
     nai: 'ない',
     ta: 'うたった',
-    meaning: { vi: 'hát' },
+    meaning: 'hát',
     lesson: 18
   },
-  { naiStem: 'うら', nai: 'ない', ta: 'うった', meaning: { vi: 'bán' }, lesson: 15 },
+  { naiStem: 'うら', nai: 'ない', ta: 'うった', meaning: 'bán', lesson: 15 },
   {
     naiStem: 'おか',
     nai: 'ない',
     ta: 'おいた',
-    meaning: { vi: 'đặt, để' },
+    meaning: 'đặt, để',
     lesson: 15
   },
-  { naiStem: 'おくら', nai: 'ない', ta: 'おくった', meaning: { vi: 'gửi' }, lesson: 7 },
+  { naiStem: 'おくら', nai: 'ない', ta: 'おくった', meaning: 'gửi', lesson: 7 },
   {
     naiStem: 'おくら',
     nai: 'ない',
     ta: 'おくった',
-    meaning: { vi: 'tiễn [một ai đó]' },
+    meaning: 'tiễn [một ai đó]',
     lesson: 24
   },
   {
     naiStem: 'おさ',
     nai: 'ない',
     ta: 'おした',
-    meaning: { vi: 'bấm, ấn' },
+    meaning: 'bấm, ấn',
     lesson: 16
   },
   {
     naiStem: 'おもいださ',
     nai: 'ない',
     ta: 'おもいだした',
-    meaning: { vi: 'nhớ lại, hồi tưởng lại' },
+    meaning: 'nhớ lại, hồi tưởng lại',
     lesson: 15
   },
   {
     naiStem: 'おもわ',
     nai: 'ない',
     ta: 'おもった',
-    meaning: { vi: 'nghĩ' },
+    meaning: 'nghĩ',
     lesson: 21
   },
   {
     naiStem: 'およが',
     nai: 'ない',
     ta: 'およいだ',
-    meaning: { vi: 'bơi' },
+    meaning: 'bơi',
     lesson: 13
   },
   {
     naiStem: 'おろさ',
     nai: 'ない',
     ta: 'おろした',
-    meaning: { vi: 'rút [tiền]' },
+    meaning: 'rút [tiền]',
     lesson: 16
   },
   {
     naiStem: 'おわら',
     nai: 'ない',
     ta: 'おわった',
-    meaning: { vi: 'hết, kết thúc, xong' },
+    meaning: 'hết, kết thúc, xong',
     lesson: 4
   },
-  { naiStem: 'かわ', nai: 'ない', ta: 'かった', meaning: { vi: 'mua' }, lesson: 6 },
+  { naiStem: 'かわ', nai: 'ない', ta: 'かった', meaning: 'mua', lesson: 6 },
   {
     naiStem: 'かえさ',
     nai: 'ない',
     ta: 'かえした',
-    meaning: { vi: 'trả lại' },
+    meaning: 'trả lại',
     lesson: 17
   },
   {
     naiStem: 'かえら',
     nai: 'ない',
     ta: 'かえった',
-    meaning: { vi: 'về' },
+    meaning: 'về',
     lesson: 5
   },
   {
     naiStem: 'かから',
     nai: 'ない',
     ta: 'かかった',
-    meaning: { vi: 'mất, tốn (thời gian, tiền bạc)' },
+    meaning: 'mất, tốn (thời gian, tiền bạc)',
     lesson: 11
   },
   {
     naiStem: 'かか',
     nai: 'ない',
     ta: 'かいた',
-    meaning: { vi: 'viết, vẽ' },
+    meaning: 'viết, vẽ',
     lesson: 6
   },
   {
     naiStem: 'かさ',
     nai: 'ない',
     ta: 'かした',
-    meaning: { vi: 'cho mượn, cho vay' },
+    meaning: 'cho mượn, cho vay',
     lesson: 7
   },
-  { naiStem: 'かた', nai: 'ない', ta: 'かった', meaning: { vi: 'thắng' }, lesson: 21 },
+  { naiStem: 'かた', nai: 'ない', ta: 'かった', meaning: 'thắng', lesson: 21 },
   {
     naiStem: 'かぶら',
     nai: 'ない',
     ta: 'かぶった',
-    meaning: { vi: 'đội (mũ, v.v.)' },
+    meaning: 'đội (mũ, v.v.)',
     lesson: 22
   },
   {
     naiStem: 'がんばら',
     nai: 'ない',
     ta: 'がんばった',
-    meaning: { vi: 'cố, cố gắng' },
+    meaning: 'cố, cố gắng',
     lesson: 25
   },
   {
     naiStem: 'きか',
     nai: 'ない',
     ta: 'きいた',
-    meaning: { vi: 'nghe' },
+    meaning: 'nghe',
     lesson: 6
   },
   {
     naiStem: 'きか',
     nai: 'ない',
     ta: 'きいた',
-    meaning: { vi: 'hỏi [giáo viên]' },
+    meaning: 'hỏi [giáo viên]',
     lesson: 23
   },
-  { naiStem: 'きら', nai: 'ない', ta: 'きった', meaning: { vi: 'cắt' }, lesson: 7 },
+  { naiStem: 'きら', nai: 'ない', ta: 'きった', meaning: 'cắt', lesson: 7 },
   {
     naiStem: 'けさ',
     nai: 'ない',
     ta: 'けした',
-    meaning: { vi: 'tắt (đèn, điều hòa), xóa' },
+    meaning: 'tắt (đèn, điều hòa), xóa',
     lesson: 14
   },
   {
     naiStem: 'さわら',
     nai: 'ない',
     ta: 'さわった',
-    meaning: { vi: 'sờ, chạm vào [cửa]' },
+    meaning: 'sờ, chạm vào [cửa]',
     lesson: 23
   },
-  { naiStem: 'しら', nai: 'ない', ta: 'しった', meaning: { vi: 'biết' }, lesson: 15 },
+  { naiStem: 'しら', nai: 'ない', ta: 'しった', meaning: 'biết', lesson: 15 },
   {
     naiStem: 'すわ',
     nai: 'ない',
     ta: 'すった',
-    meaning: { vi: 'hút [thuốc lá]' },
+    meaning: 'hút [thuốc lá]',
     lesson: 6
   },
   {
     naiStem: 'すま',
     nai: 'ない',
     ta: 'すんだ',
-    meaning: { vi: 'sống, ở' },
+    meaning: 'sống, ở',
     lesson: 15
   },
   {
     naiStem: 'すわら',
     nai: 'ない',
     ta: 'すわった',
-    meaning: { vi: 'ngồi' },
+    meaning: 'ngồi',
     lesson: 14
   },
   {
     naiStem: 'ださ',
     nai: 'ない',
     ta: 'だした',
-    meaning: { vi: 'lấy ra, đưa ra, gửi' },
+    meaning: 'lấy ra, đưa ra, gửi',
     lesson: 16
   },
-  { naiStem: 'たた', nai: 'ない', ta: 'たった', meaning: { vi: 'đứng' }, lesson: 14 },
+  { naiStem: 'たた', nai: 'ない', ta: 'たった', meaning: 'đứng', lesson: 14 },
   {
     naiStem: 'つかわ',
     nai: 'ない',
     ta: 'つかった',
-    meaning: { vi: 'dùng, sử dụng' },
+    meaning: 'dùng, sử dụng',
     lesson: 14
   },
-  { naiStem: 'つか', nai: 'ない', ta: 'ついた', meaning: { vi: 'đến' }, lesson: 25 },
+  { naiStem: 'つか', nai: 'ない', ta: 'ついた', meaning: 'đến', lesson: 25 },
   {
     naiStem: 'つくら',
     nai: 'ない',
     ta: 'つくった',
-    meaning: { vi: 'làm, chế tạo, sản xuất' },
+    meaning: 'làm, chế tạo, sản xuất',
     lesson: 15
   },
   {
     naiStem: 'つれていか',
     nai: 'ない',
     ta: 'つれていった',
-    meaning: { vi: 'dẫn (một ai đó) đi' },
+    meaning: 'dẫn (một ai đó) đi',
     lesson: 24
   },
   {
     naiStem: 'てつだわ',
     nai: 'ない',
     ta: 'てつだった',
-    meaning: { vi: 'giúp (làm việc gì)' },
+    meaning: 'giúp (làm việc gì)',
     lesson: 14
   },
   {
     naiStem: 'とまら',
     nai: 'ない',
     ta: 'とまった',
-    meaning: { vi: 'trọ [ở khách sạn]' },
+    meaning: 'trọ [ở khách sạn]',
     lesson: 19
   },
   {
     naiStem: 'とら',
     nai: 'ない',
     ta: 'とった',
-    meaning: { vi: 'lấy, chuyển' },
+    meaning: 'lấy, chuyển',
     lesson: 14
   },
   {
     naiStem: 'とら',
     nai: 'ない',
     ta: 'とった',
-    meaning: { vi: 'chụp [ảnh]' },
+    meaning: 'chụp [ảnh]',
     lesson: 6
   },
   {
     naiStem: 'とら',
     nai: 'ない',
     ta: 'とった',
-    meaning: { vi: 'có, thêm [tuổi]' },
+    meaning: 'có, thêm [tuổi]',
     lesson: 25
   },
   {
     naiStem: 'なおさ',
     nai: 'ない',
     ta: 'なおした',
-    meaning: { vi: 'chữa, sửa' },
+    meaning: 'chữa, sửa',
     lesson: 24
   },
   {
     naiStem: 'なくさ',
     nai: 'ない',
     ta: 'なくした',
-    meaning: { vi: 'làm mất, đánh mất' },
+    meaning: 'làm mất, đánh mất',
     lesson: 17
   },
   {
     naiStem: 'ならわ',
     nai: 'ない',
     ta: 'ならった',
-    meaning: { vi: 'học, tập' },
+    meaning: 'học, tập',
     lesson: 7
   },
   {
     naiStem: 'なら',
     nai: 'ない',
     ta: 'なった',
-    meaning: { vi: 'trở thành, trở nên' },
+    meaning: 'trở thành, trở nên',
     lesson: 19
   },
   {
     naiStem: 'ぬが',
     nai: 'ない',
     ta: 'ぬいだ',
-    meaning: { vi: 'cởi (quần áo, giày, v.v.)' },
+    meaning: 'cởi (quần áo, giày, v.v.)',
     lesson: 17
   },
   {
     naiStem: 'のぼら',
     nai: 'ない',
     ta: 'のぼった',
-    meaning: { vi: 'leo (núi), lên' },
+    meaning: 'leo (núi), lên',
     lesson: 19
   },
-  { naiStem: 'のま', nai: 'ない', ta: 'のんだ', meaning: { vi: 'uống' }, lesson: 6 },
+  { naiStem: 'のま', nai: 'ない', ta: 'のんだ', meaning: 'uống', lesson: 6 },
   {
     naiStem: 'のま',
     nai: 'ない',
     ta: 'のんだ',
-    meaning: { vi: 'uống (bia, rượu)' },
+    meaning: 'uống (bia, rượu)',
     lesson: 16
   },
   {
     naiStem: 'のま',
     nai: 'ない',
     ta: 'のんだ',
-    meaning: { vi: 'uống [thuốc]' },
+    meaning: 'uống [thuốc]',
     lesson: 17
   },
   {
     naiStem: 'のら',
     nai: 'ない',
     ta: 'のった',
-    meaning: { vi: 'đi, lên [tàu]' },
+    meaning: 'đi, lên [tàu]',
     lesson: 16
   },
   {
     naiStem: 'はいら',
     nai: 'ない',
     ta: 'はいった',
-    meaning: { vi: 'vào [quán giải khát]' },
+    meaning: 'vào [quán giải khát]',
     lesson: 14
   },
   {
     naiStem: 'はいら',
     nai: 'ない',
     ta: 'はいった',
-    meaning: { vi: 'vào [đại học]' },
+    meaning: 'vào [đại học]',
     lesson: 16
   },
   {
     naiStem: 'はいら',
     nai: 'ない',
     ta: 'はいった',
-    meaning: { vi: 'tắm bồn' },
+    meaning: 'tắm bồn',
     lesson: 17
   },
   {
     naiStem: 'はか',
     nai: 'ない',
     ta: 'はいた',
-    meaning: { vi: 'đi, mặc (giày, quần âu, v.v.)' },
+    meaning: 'đi, mặc (giày, quần âu, v.v.)',
     lesson: 22
   },
   {
     naiStem: 'はたらか',
     nai: 'ない',
     ta: 'はたらいた',
-    meaning: { vi: 'làm việc' },
+    meaning: 'làm việc',
     lesson: 4
   },
   {
     naiStem: 'はなさ',
     nai: 'ない',
     ta: 'はなした',
-    meaning: { vi: 'nói, nói chuyện' },
+    meaning: 'nói, nói chuyện',
     lesson: 14
   },
   {
     naiStem: 'はらわ',
     nai: 'ない',
     ta: 'はらった',
-    meaning: { vi: 'trả tiền' },
+    meaning: 'trả tiền',
     lesson: 17
   },
   {
     naiStem: 'ひか',
     nai: 'ない',
     ta: 'ひいた',
-    meaning: { vi: 'chơi (nhạc cụ, pianô, v.v.)' },
+    meaning: 'chơi (nhạc cụ, pianô, v.v.)',
     lesson: 18
   },
   {
     naiStem: 'ひか',
     nai: 'ない',
     ta: 'ひいた',
-    meaning: { vi: 'kéo (hành động kéo)' },
+    meaning: 'kéo (hành động kéo)',
     lesson: 23
   },
-  { naiStem: 'ふら', nai: 'ない', ta: 'ふった', meaning: { vi: 'mưa' }, lesson: 14 },
+  { naiStem: 'ふら', nai: 'ない', ta: 'ふった', meaning: 'mưa', lesson: 14 },
   {
     naiStem: 'まがら',
     nai: 'ない',
     ta: 'まがった',
-    meaning: { vi: 'rẽ, quẹo [phải]' },
+    meaning: 'rẽ, quẹo [phải]',
     lesson: 23
   },
   {
     naiStem: 'また',
     nai: 'ない',
     ta: 'まった',
-    meaning: { vi: 'đợi, chờ' },
+    meaning: 'đợi, chờ',
     lesson: 14
   },
   {
     naiStem: 'まわさ',
     nai: 'ない',
     ta: 'まわした',
-    meaning: { vi: 'vặn' },
+    meaning: 'vặn',
     lesson: 23
   },
   {
     naiStem: 'もた',
     nai: 'ない',
     ta: 'もった',
-    meaning: { vi: 'mang, cầm' },
+    meaning: 'mang, cầm',
     lesson: 14
   },
   {
     naiStem: 'もっていか',
     nai: 'ない',
     ta: 'もっていった',
-    meaning: { vi: 'mang đi, mang theo' },
+    meaning: 'mang đi, mang theo',
     lesson: 17
   },
   {
     naiStem: 'もらわ',
     nai: 'ない',
     ta: 'もらった',
-    meaning: { vi: 'nhận' },
+    meaning: 'nhận',
     lesson: 7
   },
   {
     naiStem: 'やくにたた',
     nai: 'ない',
     ta: 'やくにたった',
-    meaning: { vi: 'hữu ích, giúp ích' },
+    meaning: 'hữu ích, giúp ích',
     lesson: 21
   },
   {
     naiStem: 'やすま',
     nai: 'ない',
     ta: 'やすんだ',
-    meaning: { vi: 'nghỉ, nghỉ ngơi' },
+    meaning: 'nghỉ, nghỉ ngơi',
     lesson: 4
   },
   {
     naiStem: 'やすま',
     nai: 'ない',
     ta: 'やすんだ',
-    meaning: { vi: 'nghỉ [làm việc]' },
+    meaning: 'nghỉ [làm việc]',
     lesson: 11
   },
-  { naiStem: 'よば', nai: 'ない', ta: 'よんだ', meaning: { vi: 'gọi' }, lesson: 14 },
-  { naiStem: 'よま', nai: 'ない', ta: 'よんだ', meaning: { vi: 'đọc' }, lesson: 6 },
+  { naiStem: 'よば', nai: 'ない', ta: 'よんだ', meaning: 'gọi', lesson: 14 },
+  { naiStem: 'よま', nai: 'ない', ta: 'よんだ', meaning: 'đọc', lesson: 6 },
   {
     naiStem: 'わから',
     nai: 'ない',
     ta: 'わかった',
-    meaning: { vi: 'hiểu, nắm được' },
+    meaning: 'hiểu, nắm được',
     lesson: 9
   },
   {
     naiStem: 'わたら',
     nai: 'ない',
     ta: 'わたった',
-    meaning: { vi: 'qua, đi qua [cầu]' },
+    meaning: 'qua, đi qua [cầu]',
     lesson: 23
   }
 ];
@@ -691,297 +691,297 @@ export const n5VerbGroup2Nai: VerbNaiRow[] = [
     naiStem: 'あけ',
     nai: 'ない',
     ta: 'あけた',
-    meaning: { vi: 'mở (cửa, cửa sổ)' },
+    meaning: 'mở (cửa, cửa sổ)',
     lesson: 14
   },
   {
     naiStem: 'あげ',
     nai: 'ない',
     ta: 'あげた',
-    meaning: { vi: 'cho, tặng' },
+    meaning: 'cho, tặng',
     lesson: 7
   },
   {
     naiStem: 'あつめ',
     nai: 'ない',
     ta: 'あつめた',
-    meaning: { vi: 'sưu tầm, thu thập, tập hợp' },
+    meaning: 'sưu tầm, thu thập, tập hợp',
     lesson: 18
   },
   {
     naiStem: 'あび',
     nai: 'ない',
     ta: 'あびた',
-    meaning: { vi: 'tắm [vòi hoa sen]' },
+    meaning: 'tắm [vòi hoa sen]',
     lesson: 16
   },
   {
     naiStem: 'い',
     nai: 'ない',
     ta: 'いた',
-    meaning: { vi: 'ở (tồn tại, dùng cho người và động vật)' },
+    meaning: 'ở (tồn tại, dùng cho người và động vật)',
     lesson: 10
   },
   {
     naiStem: 'い',
     nai: 'ない',
     ta: 'いた',
-    meaning: { vi: 'có [con]' },
+    meaning: 'có [con]',
     lesson: 11
   },
   {
     naiStem: 'い',
     nai: 'ない',
     ta: 'いた',
-    meaning: { vi: 'ở [Nhật]' },
+    meaning: 'ở [Nhật]',
     lesson: 11
   },
   {
     naiStem: 'いれ',
     nai: 'ない',
     ta: 'いれた',
-    meaning: { vi: 'cho vào, bỏ vào' },
+    meaning: 'cho vào, bỏ vào',
     lesson: 16
   },
   {
     naiStem: 'うまれ',
     nai: 'ない',
     ta: 'うまれた',
-    meaning: { vi: 'sinh ra' },
+    meaning: 'sinh ra',
     lesson: 22
   },
   {
     naiStem: 'おき',
     nai: 'ない',
     ta: 'おきた',
-    meaning: { vi: 'dậy, thức dậy' },
+    meaning: 'dậy, thức dậy',
     lesson: 4
   },
   {
     naiStem: 'おしえ',
     nai: 'ない',
     ta: 'おしえた',
-    meaning: { vi: 'dạy' },
+    meaning: 'dạy',
     lesson: 7
   },
   {
     naiStem: 'おしえ',
     nai: 'ない',
     ta: 'おしえた',
-    meaning: { vi: 'nói, cho biết [địa chỉ]' },
+    meaning: 'nói, cho biết [địa chỉ]',
     lesson: 14
   },
   {
     naiStem: 'おぼえ',
     nai: 'ない',
     ta: 'おぼえた',
-    meaning: { vi: 'ghi nhớ, học thuộc' },
+    meaning: 'ghi nhớ, học thuộc',
     lesson: 17
   },
   {
     naiStem: 'おり',
     nai: 'ない',
     ta: 'おりた',
-    meaning: { vi: 'xuống [tàu]' },
+    meaning: 'xuống [tàu]',
     lesson: 16
   },
   {
     naiStem: 'かえ',
     nai: 'ない',
     ta: 'かえた',
-    meaning: { vi: 'đổi, trao đổi' },
+    meaning: 'đổi, trao đổi',
     lesson: 18
   },
-  { naiStem: 'かえ', nai: 'ない', ta: 'かえた', meaning: { vi: 'đổi' }, lesson: 23 },
+  { naiStem: 'かえ', nai: 'ない', ta: 'かえた', meaning: 'đổi', lesson: 23 },
   {
     naiStem: 'かけ',
     nai: 'ない',
     ta: 'かけた',
-    meaning: { vi: 'gọi [điện thoại]' },
+    meaning: 'gọi [điện thoại]',
     lesson: 7
   },
   {
     naiStem: 'かけ',
     nai: 'ない',
     ta: 'かけた',
-    meaning: { vi: 'đeo [kính]' },
+    meaning: 'đeo [kính]',
     lesson: 22
   },
   {
     naiStem: 'かり',
     nai: 'ない',
     ta: 'かりた',
-    meaning: { vi: 'mượn, vay' },
+    meaning: 'mượn, vay',
     lesson: 7
   },
   {
     naiStem: 'かんがえ',
     nai: 'ない',
     ta: 'かんがえた',
-    meaning: { vi: 'nghĩ, suy nghĩ' },
+    meaning: 'nghĩ, suy nghĩ',
     lesson: 25
   },
   {
     naiStem: 'き',
     nai: 'ない',
     ta: 'きた',
-    meaning: { vi: 'mặc (áo sơ mi, v.v.)' },
+    meaning: 'mặc (áo sơ mi, v.v.)',
     lesson: 22
   },
   {
     naiStem: 'きをつけ',
     nai: 'ない',
     ta: 'きをつけた',
-    meaning: { vi: 'chú ý, bảo trọng' },
+    meaning: 'chú ý, bảo trọng',
     lesson: 21
   },
   {
     naiStem: 'くれ',
     nai: 'ない',
     ta: 'くれた',
-    meaning: { vi: 'cho, tặng (tôi)' },
+    meaning: 'cho, tặng (tôi)',
     lesson: 24
   },
   {
     naiStem: 'しめ',
     nai: 'ない',
     ta: 'しめた',
-    meaning: { vi: 'đóng (cửa, cửa sổ)' },
+    meaning: 'đóng (cửa, cửa sổ)',
     lesson: 14
   },
   {
     naiStem: 'しらべ',
     nai: 'ない',
     ta: 'しらべた',
-    meaning: { vi: 'tìm hiểu, kiểm tra, điều tra' },
+    meaning: 'tìm hiểu, kiểm tra, điều tra',
     lesson: 20
   },
   {
     naiStem: 'すて',
     nai: 'ない',
     ta: 'すてた',
-    meaning: { vi: 'vứt, bỏ, bỏ đi' },
+    meaning: 'vứt, bỏ, bỏ đi',
     lesson: 18
   },
-  { naiStem: 'たべ', nai: 'ない', ta: 'たべた', meaning: { vi: 'ăn' }, lesson: 6 },
+  { naiStem: 'たべ', nai: 'ない', ta: 'たべた', meaning: 'ăn', lesson: 6 },
   {
     naiStem: 'たり',
     nai: 'ない',
     ta: 'たりた',
-    meaning: { vi: 'đủ' },
+    meaning: 'đủ',
     lesson: 25
   },
   {
     naiStem: 'つかれ',
     nai: 'ない',
     ta: 'つかれた',
-    meaning: { vi: 'mệt' },
+    meaning: 'mệt',
     lesson: 13
   },
   {
     naiStem: 'つけ',
     nai: 'ない',
     ta: 'つけた',
-    meaning: { vi: 'bật (đèn, điều hòa)' },
+    meaning: 'bật (đèn, điều hòa)',
     lesson: 14
   },
   {
     naiStem: 'でかけ',
     nai: 'ない',
     ta: 'でかけた',
-    meaning: { vi: 'ra ngoài' },
+    meaning: 'ra ngoài',
     lesson: 17
   },
   {
     naiStem: 'でき',
     nai: 'ない',
     ta: 'できた',
-    meaning: { vi: 'có thể' },
+    meaning: 'có thể',
     lesson: 18
   },
   {
     naiStem: 'で',
     nai: 'ない',
     ta: 'でた',
-    meaning: { vi: '[tiền thừa] ra, chạy ra' },
+    meaning: '[tiền thừa] ra, chạy ra',
     lesson: 23
   },
   {
     naiStem: 'で',
     nai: 'ない',
     ta: 'でた',
-    meaning: { vi: 'ra, ra khỏi [quán giải khát]' },
+    meaning: 'ra, ra khỏi [quán giải khát]',
     lesson: 14
   },
   {
     naiStem: 'で',
     nai: 'ない',
     ta: 'でた',
-    meaning: { vi: 'ra, tốt nghiệp [đại học]' },
+    meaning: 'ra, tốt nghiệp [đại học]',
     lesson: 16
   },
   {
     naiStem: 'とめ',
     nai: 'ない',
     ta: 'とめた',
-    meaning: { vi: 'dừng, đỗ' },
+    meaning: 'dừng, đỗ',
     lesson: 14
   },
   {
     naiStem: 'ね',
     nai: 'ない',
     ta: 'ねた',
-    meaning: { vi: 'ngủ, đi ngủ' },
+    meaning: 'ngủ, đi ngủ',
     lesson: 4
   },
   {
     naiStem: 'のりかえ',
     nai: 'ない',
     ta: 'のりかえた',
-    meaning: { vi: 'chuyển, đổi (tàu)' },
+    meaning: 'chuyển, đổi (tàu)',
     lesson: 16
   },
   {
     naiStem: 'はじめ',
     nai: 'ない',
     ta: 'はじめた',
-    meaning: { vi: 'bắt đầu' },
+    meaning: 'bắt đầu',
     lesson: 16
   },
-  { naiStem: 'まけ', nai: 'ない', ta: 'まけた', meaning: { vi: 'thua' }, lesson: 21 },
+  { naiStem: 'まけ', nai: 'ない', ta: 'まけた', meaning: 'thua', lesson: 21 },
   {
     naiStem: 'みせ',
     nai: 'ない',
     ta: 'みせた',
-    meaning: { vi: 'cho xem, trình' },
+    meaning: 'cho xem, trình',
     lesson: 14
   },
   {
     naiStem: 'み',
     nai: 'ない',
     ta: 'みた',
-    meaning: { vi: 'nhìn, xem' },
+    meaning: 'nhìn, xem',
     lesson: 6
   },
   {
     naiStem: 'むかえ',
     nai: 'ない',
     ta: 'むかえた',
-    meaning: { vi: 'đón' },
+    meaning: 'đón',
     lesson: 13
   },
   {
     naiStem: 'やめ',
     nai: 'ない',
     ta: 'やめた',
-    meaning: { vi: 'bỏ, thôi [việc công ty]' },
+    meaning: 'bỏ, thôi [việc công ty]',
     lesson: 21
   },
   {
     naiStem: 'わすれ',
     nai: 'ない',
     ta: 'わすれた',
-    meaning: { vi: 'quên' },
+    meaning: 'quên',
     lesson: 17
   }
 ];
@@ -1031,170 +1031,170 @@ export const n5VerbGroup3Nai: VerbNaiRow[] = [
     naiStem: 'あんないし',
     nai: 'ない',
     ta: 'あんないした',
-    meaning: { vi: 'hướng dẫn, giới thiệu, dẫn đường' },
+    meaning: 'hướng dẫn, giới thiệu, dẫn đường',
     lesson: 24
   },
   {
     naiStem: 'うんてんし',
     nai: 'ない',
     ta: 'うんてんした',
-    meaning: { vi: 'lái' },
+    meaning: 'lái',
     lesson: 18
   },
   {
     naiStem: 'かいものし',
     nai: 'ない',
     ta: 'かいものした',
-    meaning: { vi: 'mua sắm, mua hàng' },
+    meaning: 'mua sắm, mua hàng',
     lesson: 13
   },
-  { naiStem: 'こ', nai: 'ない', ta: 'きた', meaning: { vi: 'đến' }, lesson: 5 },
+  { naiStem: 'こ', nai: 'ない', ta: 'きた', meaning: 'đến', lesson: 5 },
   {
     naiStem: 'けっこんし',
     nai: 'ない',
     ta: 'けっこんした',
-    meaning: { vi: 'kết hôn, lập gia đình, cưới' },
+    meaning: 'kết hôn, lập gia đình, cưới',
     lesson: 13
   },
   {
     naiStem: 'けんがくし',
     nai: 'ない',
     ta: 'けんがくした',
-    meaning: { vi: 'tham quan kiến tập' },
+    meaning: 'tham quan kiến tập',
     lesson: 16
   },
   {
     naiStem: 'けんきゅうし',
     nai: 'ない',
     ta: 'けんきゅうした',
-    meaning: { vi: 'nghiên cứu' },
+    meaning: 'nghiên cứu',
     lesson: 15
   },
   {
     naiStem: 'コピーし',
     nai: 'ない',
     ta: 'コピーした',
-    meaning: { vi: 'photocopy, sao chép' },
+    meaning: 'photocopy, sao chép',
     lesson: 14
   },
   {
     naiStem: 'さんぽし',
     nai: 'ない',
     ta: 'さんぽした',
-    meaning: { vi: 'đi dạo [ở công viên]' },
+    meaning: 'đi dạo [ở công viên]',
     lesson: 13
   },
   {
     naiStem: 'ざんぎょうし',
     nai: 'ない',
     ta: 'ざんぎょうした',
-    meaning: { vi: 'làm thêm giờ' },
+    meaning: 'làm thêm giờ',
     lesson: 17
   },
-  { naiStem: 'し', nai: 'ない', ta: 'した', meaning: { vi: 'làm, chơi' }, lesson: 6 },
+  { naiStem: 'し', nai: 'ない', ta: 'した', meaning: 'làm, chơi', lesson: 6 },
   {
     naiStem: 'し',
     nai: 'ない',
     ta: 'した',
-    meaning: { vi: 'đeo [cà vạt]' },
+    meaning: 'đeo [cà vạt]',
     lesson: 22
   },
   {
     naiStem: 'しゅうりし',
     nai: 'ない',
     ta: 'しゅうりした',
-    meaning: { vi: 'sửa chữa, tu sửa' },
+    meaning: 'sửa chữa, tu sửa',
     lesson: 20
   },
   {
     naiStem: 'しゅっちょうし',
     nai: 'ない',
     ta: 'しゅっちょうした',
-    meaning: { vi: 'đi công tác' },
+    meaning: 'đi công tác',
     lesson: 17
   },
   {
     naiStem: 'しょうかいし',
     nai: 'ない',
     ta: 'しょうかいした',
-    meaning: { vi: 'giới thiệu' },
+    meaning: 'giới thiệu',
     lesson: 24
   },
   {
     naiStem: 'しょくじし',
     nai: 'ない',
     ta: 'しょくじした',
-    meaning: { vi: 'ăn cơm, dùng bữa' },
+    meaning: 'ăn cơm, dùng bữa',
     lesson: 13
   },
   {
     naiStem: 'しんぱいし',
     nai: 'ない',
     ta: 'しんぱいした',
-    meaning: { vi: 'lo lắng' },
+    meaning: 'lo lắng',
     lesson: 17
   },
   {
     naiStem: 'せつめいし',
     nai: 'ない',
     ta: 'せつめいした',
-    meaning: { vi: 'giải thích, trình bày' },
+    meaning: 'giải thích, trình bày',
     lesson: 24
   },
   {
     naiStem: 'せんたくし',
     nai: 'ない',
     ta: 'せんたくした',
-    meaning: { vi: 'giặt (áo quần)' },
+    meaning: 'giặt (áo quần)',
     lesson: 19
   },
   {
     naiStem: 'そうじし',
     nai: 'ない',
     ta: 'そうじした',
-    meaning: { vi: 'dọn vệ sinh (căn phòng)' },
+    meaning: 'dọn vệ sinh (căn phòng)',
     lesson: 19
   },
   {
     naiStem: 'つれてこ',
     nai: 'ない',
     ta: 'つれてきた',
-    meaning: { vi: 'dẫn (một ai đó) đến' },
+    meaning: 'dẫn (một ai đó) đến',
     lesson: 24
   },
   {
     naiStem: 'でんわし',
     nai: 'ない',
     ta: 'でんわした',
-    meaning: { vi: 'gọi điện thoại' },
+    meaning: 'gọi điện thoại',
     lesson: 16
   },
   {
     naiStem: 'べんきょうし',
     nai: 'ない',
     ta: 'べんきょうした',
-    meaning: { vi: 'học' },
+    meaning: 'học',
     lesson: 4
   },
   {
     naiStem: 'もってこ',
     nai: 'ない',
     ta: 'もってきた',
-    meaning: { vi: 'mang đến' },
+    meaning: 'mang đến',
     lesson: 17
   },
   {
     naiStem: 'よやくし',
     nai: 'ない',
     ta: 'よやくした',
-    meaning: { vi: 'đặt chỗ, đặt trước' },
+    meaning: 'đặt chỗ, đặt trước',
     lesson: 18
   },
   {
     naiStem: 'りゅうがくし',
     nai: 'ない',
     ta: 'りゅうがくした',
-    meaning: { vi: 'du học' },
+    meaning: 'du học',
     lesson: 21
   }
 ];

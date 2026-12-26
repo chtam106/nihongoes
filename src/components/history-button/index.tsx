@@ -113,7 +113,7 @@ export function LastPageSaver() {
  * the rest of the session once used.
  */
 export function RestoreSessionLink() {
-  const { t, locale } = useTranslation();
+  const { t } = useTranslation();
   const here = useCurrentPage();
   const lastPage = useSyncExternalStore(subscribe, readLastPage, () => null);
   const used = useSyncExternalStore(subscribeUsed, readHistoryUsed, () => false);
@@ -136,7 +136,7 @@ export function RestoreSessionLink() {
     <LinkRow
       icon={<HistoryOutlinedIcon />}
       title={t('nav.lastPage')}
-      subtitle={pageTitleFromPath(lastPage, t, locale)}
+      subtitle={pageTitleFromPath(lastPage, t)}
       href={lastPage}
       onClick={markHistoryUsed}
       highlight

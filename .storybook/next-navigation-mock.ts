@@ -1,6 +1,6 @@
 // Storybook (Vite) has no Next.js App Router runtime, so the app's
 // `next/navigation` import is aliased to this mock (see `.storybook/main.ts`).
-// The preview decorator sets the pathname from the locale toolbar.
+// The preview decorator resets the pathname.
 
 let pathname = '/';
 

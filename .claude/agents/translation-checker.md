@@ -23,7 +23,7 @@ Bỏ qua khối `reference` (phần Tham khảo).
 
 Lấy riêng tiếng Việt từ file dữ liệu của bài và file viết câu, CHƯA mở câu Nhật:
 
-`grep -n "vi: ['\"]" <file bài> <file viết câu>`
+`grep -nE "(title|focus|meaning|explanation|summary|label|intro|prompt|question|note|text): ['\"]|^ +['\"]" <file bài> <file viết câu>` (dòng nào là tiếng Nhật thì bỏ qua)
 
 Bản xuất trang thật (`.learners/giao-vien/goc/`) xen kẽ câu Nhật và thiếu `flashcardSentences`, `clozes`, đề viết câu: chỉ mở ở lượt 2. Lời giải thích có trích tiếng Nhật thì cứ đọc phần tiếng Việt.
 

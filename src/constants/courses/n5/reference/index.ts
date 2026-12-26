@@ -11,8 +11,8 @@ import {
 } from '@/constants/courses/n5/reference/verbs-data.ts';
 
 export const n5Reference: N5ReferenceContent = {
-  title: { vi: 'Thông tin tham khảo' },
-  intro: { vi: 'Bảng tra và ghi chú ngữ pháp cuối sách Minna no Nihongo Sơ cấp I.' },
+  title: 'Thông tin tham khảo',
+  intro: 'Bảng tra và ghi chú ngữ pháp cuối sách Minna no Nihongo Sơ cấp I.',
   columns: n5ReferenceColumns,
   appendix: n5ReferenceAppendix,
   verbs: {

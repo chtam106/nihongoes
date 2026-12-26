@@ -66,7 +66,7 @@ describe('grammar flashcards', () => {
   it('never repeats a card sentence or its meaning within a lesson', () => {
     const seen = new Set<string>();
     const repeated = allCardSentences().flatMap(({ lesson, sentence }) =>
-      [`${lesson} ${rubyPlain(sentence.ja)}`, `${lesson} ${sentence.meaning.vi}`].filter((key) =>
+      [`${lesson} ${rubyPlain(sentence.ja)}`, `${lesson} ${sentence.meaning}`].filter((key) =>
         seen.has(key) ? true : (seen.add(key), false)
       )
     );
@@ -84,7 +84,7 @@ describe('grammar flashcards', () => {
       .filter(
         ({ sentence }) =>
           // The note may also name the question it answers: (trả lời câu "...", nói thân mật).
-          !/[(,] ?nói thân mật\)$/.test(sentence.meaning.vi)
+          !/[(,] ?nói thân mật\)$/.test(sentence.meaning)
       )
       .map(({ lesson, sentence }) => `L${lesson} ${rubyPlain(sentence.ja)}`);
 

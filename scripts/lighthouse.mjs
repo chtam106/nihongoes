@@ -242,7 +242,7 @@ async function main() {
     console.log(`Building production bundle into ${DIST_DIR} (sampled pages only) ...`);
     // LIGHTHOUSE_SAMPLE trims generateStaticParams to just the audited
     // representative pages (see src/i18n/route-helpers.ts), so this builds ~20
-    // pages, not ~1400. It also points canonical/hreflang at the local origin
+    // pages, not ~1400. It also points canonical at the local origin
     // (via src/constants/site.ts + LIGHTHOUSE_PORT) so Lighthouse's SEO canonical
     // audit passes instead of flagging the production canonical on localhost.
     await run(NEXT_BIN, ['build'], {

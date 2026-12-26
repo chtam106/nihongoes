@@ -8,17 +8,15 @@ import type {
 import { Heading } from '@/components/heading';
 import { SpeakableTableText } from '@/components/speakable-table-text';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import type { Locale } from '@/types/i18n.ts';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 import { renderRubyText } from '@/utils/japanese-text.tsx';
 import { rubyPlain } from '@/utils/ruby-text.ts';
 
 type ReferenceTableCellViewProps = {
   cell: ReferenceTableCell;
-  locale: Locale;
 };
 
-function ReferenceTableCellView({ cell, locale }: ReferenceTableCellViewProps) {
+function ReferenceTableCellView({ cell }: ReferenceTableCellViewProps) {
   const { t } = useTranslation();
 
   if (cell.labelKey) {
@@ -30,7 +28,7 @@ function ReferenceTableCellView({ cell, locale }: ReferenceTableCellViewProps) {
   }
 
   if (cell.text) {
-    return <Typography variant="body1">{cell.text[locale]}</Typography>;
+    return <Typography variant="body1">{cell.text}</Typography>;
   }
 
   const content = (
@@ -42,7 +40,7 @@ function ReferenceTableCellView({ cell, locale }: ReferenceTableCellViewProps) {
       )}
       {cell.meaning && (
         <Typography variant="body2" color="text.secondary" sx={{ mt: cell.ja ? 0.25 : 0 }}>
-          {cell.meaning[locale]}
+          {cell.meaning}
         </Typography>
       )}
     </>
@@ -70,18 +68,17 @@ type ReferenceTableSectionViewProps = {
 };
 
 export function ReferenceTableSectionView({ section }: ReferenceTableSectionViewProps) {
-  const { locale } = useTranslation();
   const colCount = section.columns.length;
 
   return (
     <Box id={section.id}>
       <Heading scale="subsection" component="h3" sx={{ mb: 1.5 }}>
-        {section.title[locale]}
+        {section.title}
       </Heading>
 
       {section.intro && (
         <Typography variant="body1" color="text.secondary" sx={{ mb: 1.5 }}>
-          {section.intro[locale]}
+          {section.intro}
         </Typography>
       )}
 
@@ -110,7 +107,7 @@ export function ReferenceTableSectionView({ section }: ReferenceTableSectionView
                   }}
                 >
                   <Typography variant="body1" component="span">
-                    {label[locale]}
+                    {label}
                   </Typography>
                 </Box>
               ))}
@@ -121,7 +118,7 @@ export function ReferenceTableSectionView({ section }: ReferenceTableSectionView
               <Box component="tr" key={rowIndex} sx={{ borderBottom: 1, borderColor: 'divider' }}>
                 {row.map((cell, cellIndex) => (
                   <Box component="td" key={cellIndex} sx={{ py: 1, px: 1.5, verticalAlign: 'top' }}>
-                    <ReferenceTableCellView cell={cell} locale={locale} />
+                    <ReferenceTableCellView cell={cell} />
                   </Box>
                 ))}
               </Box>

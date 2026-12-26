@@ -1,4 +1,3 @@
-import type { ViText } from '@/types/course.ts';
 import type {
   JlptListeningKind,
   ListeningExercise,
@@ -44,8 +43,8 @@ type DrillBase = {
   id: string;
   /** The instruction as the real paper words it. */
   instruction: DrillText;
-  title: ViText;
-  intro: ViText;
+  title: string;
+  intro: string;
   speakers: ListeningSpeaker[];
 };
 
@@ -82,7 +81,7 @@ const NANTO_IIMASU: DrillText = ['なんと {言|い}いますか。', 'Bạn n�
 const narrate = ([ja, vi]: DrillText, pauseAfterMs?: number): ListeningLine => ({
   speakerId: NARRATOR.id,
   ja,
-  translation: { vi },
+  translation: vi,
   pauseAfterMs
 });
 
@@ -94,7 +93,7 @@ const guide = (text: DrillText, pauseAfterMs?: number): ListeningLine => ({
 const say = ([speakerId, ja, vi]: DrillLine): ListeningLine => ({
   speakerId,
   ja,
-  translation: { vi }
+  translation: vi
 });
 
 /** How the tape gives the example's answer before the questions begin. */

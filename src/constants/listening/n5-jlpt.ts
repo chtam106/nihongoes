@@ -15,8 +15,8 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
     'taskListening',
     {
       id: 'jlpt-task',
-      title: { vi: 'もんだい1: Chọn việc cần làm' },
-      intro: { vi: 'Nghe câu hỏi trước rồi nghe hội thoại, tìm việc người nói sẽ làm.' },
+      title: 'もんだい1: Chọn việc cần làm',
+      intro: 'Nghe câu hỏi trước rồi nghe hội thoại, tìm việc người nói sẽ làm.',
       instruction: [
         'もんだい{一|いち}では、はじめに しつもんを {聞|き}いて ください。それから {話|はなし}を {聞|き}いて、{一|いち}から {四|よん}の {中|なか}から、いちばん いい ものを {一|ひと}つ えらんで ください。',
         'Ở phần 1, trước tiên hãy nghe câu hỏi. Sau đó nghe hội thoại và chọn một đáp án đúng nhất từ 1 đến 4.'
@@ -233,10 +233,8 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
     'pointListening',
     {
       id: 'jlpt-point',
-      title: { vi: 'もんだい2: Nghe bắt ý chính' },
-      intro: {
-        vi: 'Sau câu hỏi có 10 giây để đọc lựa chọn, rồi nghe hội thoại để bắt đúng ý được hỏi.'
-      },
+      title: 'もんだい2: Nghe bắt ý chính',
+      intro: 'Sau câu hỏi có 10 giây để đọc lựa chọn, rồi nghe hội thoại để bắt đúng ý được hỏi.',
       instruction: [
         'もんだい{二|に}では、はじめに しつもんを {聞|き}いて ください。それから {話|はなし}を {聞|き}いて、{一|いち}から {四|よん}の {中|なか}から、いちばん いい ものを {一|ひと}つ えらんで ください。',
         'Ở phần 2, trước tiên hãy nghe câu hỏi. Sau đó nghe hội thoại và chọn một đáp án đúng nhất từ 1 đến 4.'
@@ -451,8 +449,8 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
     'utteranceListening',
     {
       id: 'jlpt-utterance',
-      title: { vi: 'もんだい3: Chọn câu nên nói' },
-      intro: { vi: 'Đọc tình huống rồi chọn câu nên nói. Ba lựa chọn chỉ được đọc, không in.' },
+      title: 'もんだい3: Chọn câu nên nói',
+      intro: 'Đọc tình huống rồi chọn câu nên nói. Ba lựa chọn chỉ được đọc, không in.',
       instruction: [
         'もんだい{三|さん}では、ばめんの せつめいを {読|よ}みながら しつもんを {聞|き}いて ください。{一|いち}から {三|さん}の {中|なか}から、いちばん いい ものを {一|ひと}つ えらんで ください。',
         'Ở phần 3, hãy vừa đọc phần mô tả tình huống vừa nghe câu hỏi. Chọn một đáp án đúng nhất từ 1 đến 3.'
@@ -541,8 +539,8 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
     'quickResponse',
     {
       id: 'jlpt-response',
-      title: { vi: 'もんだい4: Đáp lại nhanh' },
-      intro: { vi: 'Nghe một câu ngắn rồi chọn câu đáp lại phù hợp. Không có gì in trên đề.' },
+      title: 'もんだい4: Đáp lại nhanh',
+      intro: 'Nghe một câu ngắn rồi chọn câu đáp lại phù hợp. Không có gì in trên đề.',
       instruction: [
         'もんだい{四|よん}は、えなどが ありません。{文|ぶん}を {聞|き}いて、{一|いち}から {三|さん}の {中|なか}から、いちばん いい ものを {一|ひと}つ えらんで ください。',
         'Phần 4 không có tranh. Hãy nghe câu nói và chọn một đáp án đúng nhất từ 1 đến 3.'

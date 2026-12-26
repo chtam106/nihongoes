@@ -146,8 +146,7 @@ type RadicalTooltipProps = {
 
 /** A component radical's glyph, variants, meaning and component sense (hover tooltip and modal). */
 function RadicalTooltip({ radical, large = false }: RadicalTooltipProps) {
-  const { locale } = useTranslation();
-  const componentMeaning = formatRadicalComponentMeaning(radical, locale);
+  const componentMeaning = formatRadicalComponentMeaning(radical);
 
   return (
     <Box sx={{ display: 'flex', gap: large ? 2.5 : 1.5, alignItems: 'center' }}>
@@ -278,8 +277,8 @@ type KanjiCardProps = {
  * on/kun readings, optional mnemonic and usage note, and speakable example words.
  */
 export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
-  const { locale, t } = useTranslation();
-  const meaningVi = splitKanjiMeaning(entry.meaning.vi);
+  const { t } = useTranslation();
+  const meaningVi = splitKanjiMeaning(entry.meaning);
 
   return (
     <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
@@ -291,7 +290,7 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
         askContext={{
           meaning: meaningVi.meaning,
           hanViet: meaningVi.hanViet ?? undefined,
-          parts: kanjiPartsAskText(sortedParts(entry), locale),
+          parts: kanjiPartsAskText(sortedParts(entry)),
           ...kanjiReadingsAskContext(entry.onyomi, entry.kunyomi)
         }}
       >
@@ -351,7 +350,7 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
             >
               <InfoRow
                 label={t('kanji.meaningLabel')}
-                value={formatKanjiMeaning(entry.meaning.vi)}
+                value={formatKanjiMeaning(entry.meaning)}
                 emphasize
               />
               <ComponentsRow entry={entry} />
@@ -374,7 +373,7 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
           <Typography variant="overline" color="text.secondary" sx={{ display: 'block' }}>
             {t('kanji.mnemonic')}
           </Typography>
-          <Typography variant="body2">{entry.mnemonic[locale]}</Typography>
+          <Typography variant="body2">{entry.mnemonic}</Typography>
         </Box>
       )}
 
@@ -383,7 +382,7 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
           <Typography variant="overline" color="text.secondary" sx={{ display: 'block' }}>
             {t('kanji.note')}
           </Typography>
-          <Typography variant="body2">{entry.note[locale]}</Typography>
+          <Typography variant="body2">{entry.note}</Typography>
         </Box>
       )}
 
@@ -408,7 +407,7 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
           const word = exampleWord(example.parts);
           const reading = exampleReading(example.parts);
           const askContext = {
-            meaning: example.meaning[locale],
+            meaning: example.meaning,
             hanViet: example.hanViet ? capitalizeHanViet(example.hanViet) : undefined
           };
 
@@ -443,7 +442,7 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
                 </Typography>
                 <Typography variant="body2" sx={{ mt: 0.25 }}>
                   {/* No Hán-Việt here: the kanji list below gives each kanji's (per the user's choice). */}
-                  {example.meaning[locale]}
+                  {example.meaning}
                 </Typography>
                 {example.wordKanji && (
                   <KanjiGlossList kanji={example.wordKanji} cardPadding={WORD_CARD_PADDING} />

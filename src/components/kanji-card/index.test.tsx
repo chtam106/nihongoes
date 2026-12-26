@@ -22,7 +22,7 @@ describe('KanjiCard', () => {
   it('hides other parts while keeping the radical and its details available', () => {
     const entry: KanjiEntry = {
       char: '休',
-      meaning: { vi: 'hưu - nghỉ ngơi' },
+      meaning: 'hưu - nghỉ ngơi',
       onyomi: ['キュウ'],
       kunyomi: ['やす.む'],
       parts: [

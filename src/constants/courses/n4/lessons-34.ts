@@ -4,311 +4,310 @@ import type { Lesson } from '@/constants/courses/types.ts';
 export const n4Lesson34: Lesson = {
   id: 'lesson-34',
   number: 34,
-  title: { vi: 'Làm theo đúng như tôi đã chỉ' },
-  focus: {
-    vi: 'Làm theo 〜とおりに, trình tự với 〜あとで, kết hợp hành động với V-て, và chọn phương án với V-ないで.'
-  },
+  title: 'Làm theo đúng như tôi đã chỉ',
+  focus:
+    'Làm theo 〜とおりに, trình tự với 〜あとで, kết hợp hành động với V-て, và chọn phương án với V-ないで.',
   vocab: [
     {
       word: '{磨|みが}きます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'đánh [răng], đánh bóng' }
+      meaning: 'đánh [răng], đánh bóng'
     },
     {
       word: '{組|く}み{立|た}てます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'lắp ráp' }
+      meaning: 'lắp ráp'
     },
     {
       word: '{折|お}ります',
       partOfSpeech: 'verb',
-      meaning: { vi: 'gập, bẻ' }
+      meaning: 'gập, bẻ'
     },
     {
       word: '{気|き}がつきます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'để ý, chú ý [忘れ物に～: đồ để quên]' }
+      meaning: 'để ý, chú ý [忘れ物に～: đồ để quên]'
     },
     {
       word: 'つけます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'chấm, cho vào [しょうゆを～: xì dầu]' }
+      meaning: 'chấm, cho vào [しょうゆを～: xì dầu]'
     },
     {
       word: '{見|み}つかります',
       partOfSpeech: 'verb',
-      meaning: { vi: 'tìm thấy [かぎが～: chìa khóa]' }
+      meaning: 'tìm thấy [かぎが～: chìa khóa]'
     },
     {
       word: '{質|しつ}{問|もん}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'hỏi, đặt câu hỏi' }
+      meaning: 'hỏi, đặt câu hỏi'
     },
     {
       word: '{差|さ}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'che, dựng [かさを～: ô]' }
+      meaning: 'che, dựng [かさを～: ô]'
     },
     {
       word: '{細|ほそ}い',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'mảnh, nhỏ (đường kính)' }
+      meaning: 'mảnh, nhỏ (đường kính)'
     },
     {
       word: '{太|ふと}い',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'to, dầy (đường kính)' }
+      meaning: 'to, dầy (đường kính)'
     },
     {
       word: 'スポーツクラブ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'sports club - câu lạc bộ thể thao' }
+      meaning: 'sports club - câu lạc bộ thể thao'
     },
     {
       word: '{家|か}{具|ぐ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'đồ nội thất' }
+      meaning: 'đồ nội thất'
     },
     {
       word: 'キー',
       partOfSpeech: 'noun',
-      meaning: { vi: 'key - chìa khóa' }
+      meaning: 'key - chìa khóa'
     },
     {
       word: 'シートベルト',
       partOfSpeech: 'noun',
-      meaning: { vi: 'seat belt - dây an toàn' }
+      meaning: 'seat belt - dây an toàn'
     },
     {
       word: 'お{城|しろ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thành, lâu đài' }
+      meaning: 'thành, lâu đài'
     },
     {
       word: '{説|せつ}{明|めい}{書|しょ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'sách hướng dẫn' }
+      meaning: 'sách hướng dẫn'
     },
     {
       word: '{図|ず}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'hình vẽ minh họa' }
+      meaning: 'hình vẽ minh họa'
     },
     {
       word: '{線|せん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'đường kẻ' }
+      meaning: 'đường kẻ'
     },
     {
       word: '{矢|や}{印|じるし}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'mũi tên (ký hiệu)' }
+      meaning: 'mũi tên (ký hiệu)'
     },
     {
       word: '{黒|くろ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'màu đen (danh từ)' }
+      meaning: 'màu đen (danh từ)'
     },
     {
       word: '{白|しろ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'màu trắng (danh từ)' }
+      meaning: 'màu trắng (danh từ)'
     },
     {
       word: '{赤|あか}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'màu đỏ (danh từ)' }
+      meaning: 'màu đỏ (danh từ)'
     },
     {
       word: '{青|あお}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'màu xanh (danh từ)' }
+      meaning: 'màu xanh (danh từ)'
     },
     {
       word: '{紺|こん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'màu xanh sẫm (danh từ)' }
+      meaning: 'màu xanh sẫm (danh từ)'
     },
     {
       word: '{黄|き}{色|いろ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'màu vàng (danh từ)' }
+      meaning: 'màu vàng (danh từ)'
     },
     {
       word: '{茶|ちゃ}{色|いろ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'màu nâu (danh từ)' }
+      meaning: 'màu nâu (danh từ)'
     },
     {
       word: 'しょうゆ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'xì dầu' }
+      meaning: 'xì dầu'
     },
     {
       word: 'ソース',
       partOfSpeech: 'noun',
-      meaning: { vi: 'sauce - nước sốt' }
+      meaning: 'sauce - nước sốt'
     },
     {
       word: 'お{客|きゃく}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'vị khách [～さん: kính ngữ]' }
+      meaning: 'vị khách [～さん: kính ngữ]'
     },
     {
       word: '～か ～',
       partOfSpeech: 'particle',
-      meaningPartOfSpeech: { vi: 'conjunction' },
-      meaning: { vi: '~ hay ~' }
+      meaningPartOfSpeech: 'conjunction',
+      meaning: '~ hay ~'
     },
     {
       word: 'ゆうべ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'tối qua' }
+      meaning: 'tối qua'
     },
     {
       word: 'さっき',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'lúc nãy' }
+      meaning: 'lúc nãy'
     },
     {
       word: '{茶|さ}{道|どう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'trà đạo' }
+      meaning: 'trà đạo'
     },
     {
       word: 'お{茶|ちゃ}をたてます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'đánh trà (trong trà đạo)' }
+      meaning: 'đánh trà (trong trà đạo)'
     },
     {
       word: '{先|さき}に',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'trước, trước tiên' }
+      meaning: 'trước, trước tiên'
     },
     {
       word: '{載|の}せます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'để lên, đặt lên' }
+      meaning: 'để lên, đặt lên'
     },
     {
       word: '{苦|にが}い',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'đắng' }
+      meaning: 'đắng'
     },
     {
       word: '{親|おや}{子|こ}どんぶり',
       partOfSpeech: 'noun',
-      meaning: { vi: 'cơm gà trứng (oyakodon)' }
+      meaning: 'cơm gà trứng (oyakodon)'
     },
     {
       word: '{材|ざい}{料|りょう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'nguyên liệu' }
+      meaning: 'nguyên liệu'
     },
     {
       word: '～{分|ぶん}',
       partOfSpeech: 'suffix',
-      meaning: { vi: 'phần ~ (lượng)' }
+      meaning: 'phần ~ (lượng)'
     },
     {
       word: '～グラム',
       partOfSpeech: 'suffix',
-      meaning: { vi: 'gam (đơn vị khối lượng)' }
+      meaning: 'gam (đơn vị khối lượng)'
     },
     {
       word: '～{個|こ}',
       partOfSpeech: 'suffix',
-      meaning: { vi: 'cái (đếm vật nhỏ)' }
+      meaning: 'cái (đếm vật nhỏ)'
     },
     {
       word: '{玉|たま}ねぎ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'hành tây' }
+      meaning: 'hành tây'
     },
     {
       word: '4{分|ぶん}の1',
       reading: 'よんぶんのいち',
       partOfSpeech: 'noun',
-      meaning: { vi: 'một phần tư' }
+      meaning: 'một phần tư'
     },
     {
       word: '{調|ちょう}{味|み}{料|りょう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'gia vị' }
+      meaning: 'gia vị'
     },
     {
       word: '{適|てき}{当|とう}',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'thích hợp, vừa phải' }
+      meaning: 'thích hợp, vừa phải'
     },
     {
       word: 'なべ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'nồi, chảo' }
+      meaning: 'nồi, chảo'
     },
     {
       word: '{火|ひ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'lửa' }
+      meaning: 'lửa'
     },
     {
       word: '{火|ひ}にかけます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'bắc lên bếp' }
+      meaning: 'bắc lên bếp'
     },
     {
       word: '{煮|に}ます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nấu, luộc, om' }
+      meaning: 'nấu, luộc, om'
     },
     {
       word: '{煮|に}えます',
       partOfSpeech: 'verb',
-      meaningPartOfSpeech: { vi: 'adjective' },
-      meaning: { vi: 'chín (thức ăn)' }
+      meaningPartOfSpeech: 'adjective',
+      meaning: 'chín (thức ăn)'
     },
     {
       word: '{炒|いた}めます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'xào' }
+      meaning: 'xào'
     },
     {
       word: '{揚|あ}げます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'chiên (ngập dầu), rán' }
+      meaning: 'chiên (ngập dầu), rán'
     },
     {
       word: '{油|あぶら}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'dầu ăn' }
+      meaning: 'dầu ăn'
     },
     {
       word: 'どんぶり',
       partOfSpeech: 'noun',
-      meaning: { vi: 'bát tô lớn' }
+      meaning: 'bát tô lớn'
     },
     {
       word: '{経|た}ちます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'trôi qua [時間が～: thời gian]' }
+      meaning: 'trôi qua [時間が～: thời gian]'
     }
   ],
   phrases: [
     {
       word: 'これで いいですか。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Như thế này có được không?' }
+      meaning: 'Như thế này có được không?'
     },
     {
       word: 'いかが ですか。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Như thế nào ạ?' }
+      meaning: 'Như thế nào ạ?'
     }
   ],
   conversation: [
     {
       id: 'conv-lesson34-tea',
-      title: { vi: 'Hãy làm theo đúng như tôi làm' },
+      title: 'Hãy làm theo đúng như tôi làm',
       speakers: [
         { id: 'klara', name: 'クララ', gender: 'female' },
         { id: 'watanabe', name: '渡辺', gender: 'female' },
@@ -318,64 +317,63 @@ export const n4Lesson34: Lesson = {
         {
           speakerId: 'klara',
           ja: '{茶|ちゃ}{道|どう}を {一|いち}{度|ど} {見|み}て みたいんですが……。',
-          meaning: { vi: 'Tôi muốn xem thử trà đạo một lần...' }
+          meaning: 'Tôi muốn xem thử trà đạo một lần...'
         },
         {
           speakerId: 'watanabe',
           ja: 'それなら {来|らい}{週|しゅう}の {土|ど}{曜|よう}{日|び}、{一|いっ}{緒|しょ}に {行|い}きませんか。',
-          meaning: { vi: 'Thế thì thứ bảy tuần sau chị đi cùng với tôi không?' }
+          meaning: 'Thế thì thứ bảy tuần sau chị đi cùng với tôi không?'
         },
         {
           speakerId: 'teacher',
           ja: '{渡|わた}{辺|なべ}さん、お{茶|ちゃ}を {点|た}てて ください。クララさん、どうぞ お{菓|か}{子|し}を。',
-          meaning: { vi: 'Chị Watanabe, chị hãy đánh trà đi. Chị Klara, mời chị dùng bánh.' }
+          meaning: 'Chị Watanabe, chị hãy đánh trà đi. Chị Klara, mời chị dùng bánh.'
         },
         {
           speakerId: 'klara',
           ja: 'あ、お{菓|か}{子|し}を {先|さき}に いただくんですか。',
-          meaning: { vi: 'Ôi, bánh ăn trước ạ?' }
+          meaning: 'Ôi, bánh ăn trước ạ?'
         },
         {
           speakerId: 'teacher',
           ja: 'はい。{甘|あま}い お{菓|か}{子|し}を {食|た}べた あとで お{茶|ちゃ}を {飲|の}むと、おいしいんですよ。',
-          meaning: { vi: 'Vâng. Sau khi ăn bánh ngọt, uống trà thì mới ngon.' }
+          meaning: 'Vâng. Sau khi ăn bánh ngọt, uống trà thì mới ngon.'
         },
         {
           speakerId: 'klara',
           ja: 'そうですか。',
-          meaning: { vi: 'Thế ạ?' }
+          meaning: 'Thế ạ?'
         },
         {
           speakerId: 'teacher',
           ja: 'では お{茶|ちゃ}を どうぞ。まず {右|みぎ}{手|て}で {茶|ちゃ}{碗|わん}を {持|も}って、{左|ひだり}{手|て}に {載|の}せます。それから {茶|ちゃ}{碗|わん}を 2{回|かい} {回|まわ}して {飲|の}みます。',
-          meaning: {
-            vi: 'Bây giờ mời uống trà. Trước hết cầm chén bằng tay phải, rồi đặt lên tay trái. Sau đó xoay chén 2 lần và uống.'
-          }
+          meaning:
+            'Bây giờ mời uống trà. Trước hết cầm chén bằng tay phải, rồi đặt lên tay trái. Sau đó xoay chén 2 lần và uống.'
         },
         {
           speakerId: 'klara',
           ja: 'はい。',
-          meaning: { vi: 'Vâng.' }
+          meaning: 'Vâng.'
         },
         {
           speakerId: 'teacher',
           ja: 'では、{私|わたし}が やる とおりに、やって ください。',
-          meaning: { vi: 'Nào, hãy làm theo đúng như tôi làm.' }
+          meaning: 'Nào, hãy làm theo đúng như tôi làm.'
         },
         {
           speakerId: 'klara',
           ja: 'こう いう ふうで いいですか。',
-          meaning: { vi: 'Thế này có được không ạ?' }
+          meaning: 'Thế này có được không ạ?'
         },
         {
           speakerId: 'teacher',
           ja: 'はい。いかがですか。',
-          meaning: { vi: 'Vâng. Chị thấy thế nào?' }
+          meaning: 'Vâng. Chị thấy thế nào?'
         },
         {
           speakerId: 'klara',
           ja: '{少|すこ}し {苦|にが}いですが、おいしいです。',
-          meaning: { vi: 'Tôi thấy hơi đắng, nhưng ngon.' }
+          meaning: 'Tôi thấy hơi đắng, nhưng ngon.'
         }
       ]
     }
@@ -386,11 +384,11 @@ export const n4Lesson34: Lesson = {
       flashcardSentences: [
         {
           ja: '{先|せん}{生|せい}が {言|い}った とおりに、{書|か}いて ください。',
-          meaning: { vi: 'Hãy viết đúng như thầy đã nói.' }
+          meaning: 'Hãy viết đúng như thầy đã nói.'
         },
         {
           ja: '{説|せつ}{明|めい}{書|しょ}の とおりに、{組|く}み{立|た}てて ください。',
-          meaning: { vi: 'Hãy lắp ráp đúng theo sách hướng dẫn.' }
+          meaning: 'Hãy lắp ráp đúng theo sách hướng dẫn.'
         }
       ],
       clozes: [
@@ -399,43 +397,42 @@ export const n4Lesson34: Lesson = {
           answer: 'の',
           after: ' とおりに、{紙|かみ}を {切|き}って ください。',
           distractors: ['な', 'に', 'を'],
-          meaning: { vi: 'Hãy cắt giấy theo đúng đường kẻ.' }
+          meaning: 'Hãy cắt giấy theo đúng đường kẻ.'
         },
         {
           before: '{私|わたし}が ',
           answer: 'やった',
           after: ' とおりに、やって ください。',
           distractors: ['やる', 'やって', 'やりた'],
-          meaning: { vi: 'Hãy làm đúng như tôi đã làm.' }
+          meaning: 'Hãy làm đúng như tôi đã làm.'
         },
         {
           before: '{説|せつ}{明|めい}{書|しょ}の ',
           answer: 'とおりに',
           after: '、{家|か}{具|ぐ}を {組|く}み{立|た}てました。',
           distractors: ['ために', 'あとで', 'まえに'],
-          meaning: { vi: 'Tôi đã lắp đồ nội thất theo đúng sách hướng dẫn.' }
+          meaning: 'Tôi đã lắp đồ nội thất theo đúng sách hướng dẫn.'
         }
       ],
-      title: { vi: 'Làm theo đúng (〜とおりに)' },
-      explanation: {
-        vi: 'V-た / N の + とおりに: làm đúng như điều đã thấy, đã nghe, hoặc đúng như N chỉ dẫn. とおり là danh từ, có thể kết hợp với この/その/あの.'
-      },
+      title: 'Làm theo đúng (〜とおりに)',
+      explanation:
+        'V-た / N の + とおりに: làm đúng như điều đã thấy, đã nghe, hoặc đúng như N chỉ dẫn. とおり là danh từ, có thể kết hợp với この/その/あの.',
       examples: [
         {
           ja: '{線|せん}の とおりに、{紙|かみ}を {切|き}って ください。',
-          meaning: { vi: 'Hãy cắt giấy theo đường kẻ.' }
+          meaning: 'Hãy cắt giấy theo đường kẻ.'
         },
         {
           ja: '{私|わたし}が やった とおりに、やって ください。',
-          meaning: { vi: 'Hãy làm theo đúng như tôi đã làm.' }
+          meaning: 'Hãy làm theo đúng như tôi đã làm.'
         },
         {
           ja: '{説|せつ}{明|めい}{書|しょ}の とおりに、{家|か}{具|ぐ}を {組|く}み{立|た}てました。',
-          meaning: { vi: 'Tôi lắp đồ nội thất theo sách hướng dẫn.' }
+          meaning: 'Tôi lắp đồ nội thất theo sách hướng dẫn.'
         },
         {
           ja: 'この とおりに、{書|か}いて ください。',
-          meaning: { vi: 'Hãy viết đúng như thế này.' }
+          meaning: 'Hãy viết đúng như thế này.'
         }
       ]
     },
@@ -444,11 +441,11 @@ export const n4Lesson34: Lesson = {
       flashcardSentences: [
         {
           ja: '{授|じゅ}{業|ぎょう}の あとで、{図|と}{書|しょ}{館|かん}へ {行|い}きます。',
-          meaning: { vi: 'Sau giờ học tôi sẽ đến thư viện.' }
+          meaning: 'Sau giờ học tôi sẽ đến thư viện.'
         },
         {
           ja: '{仕|し}{事|ごと}が {終|お}わった あとで、{飲|の}みに {行|い}きます。',
-          meaning: { vi: 'Sau khi xong việc, tôi đi uống rượu.' }
+          meaning: 'Sau khi xong việc, tôi đi uống rượu.'
         }
       ],
       clozes: [
@@ -457,44 +454,43 @@ export const n4Lesson34: Lesson = {
           answer: 'の',
           after: ' あとで、{飲|の}みに {行|い}きませんか。',
           distractors: ['な', 'に', 'を'],
-          meaning: { vi: 'Sau giờ làm, đi uống một chút không?' }
+          meaning: 'Sau giờ làm, đi uống một chút không?'
         },
         {
           before: '{新|あたら}しい のを ',
           answer: '{買|か}った',
           after: ' あとで、なくした {時|と}{計|けい}が {見|み}つかりました。',
           distractors: ['{買|か}う', '{買|か}って', '{買|か}わない'],
-          meaning: { vi: 'Sau khi mua cái mới thì tôi lại tìm thấy cái đồng hồ bị mất.' }
+          meaning: 'Sau khi mua cái mới thì tôi lại tìm thấy cái đồng hồ bị mất.'
         },
         {
           before: 'しょうゆは {砂|さ}{糖|とう}を {入|い}れた ',
           answer: 'あとで',
           after: '、{入|い}れるんですよ。',
           distractors: ['まえに', 'とおりに', 'ながら'],
-          meaning: { vi: 'Xì dầu thì cho vào sau khi đã cho đường nhé.' }
+          meaning: 'Xì dầu thì cho vào sau khi đã cho đường nhé.'
         }
       ],
-      title: { vi: 'Sau khi (〜あとで)' },
-      explanation: {
-        vi: 'A あとで、B: A xảy ra trước, B sau. Ngược với まえに. Động từ ở vế A luôn ở thể た ({食|た}べた あとで), danh từ thì thêm の ({仕|し}{事|ごと}の あとで), bất kể thì ở cuối câu. 〜てから nói phải xong A rồi mới bắt đầu B. Còn あとで chỉ nói thứ tự trước sau, và B có thể xảy ra lâu sau A.'
-      },
+      title: 'Sau khi (〜あとで)',
+      explanation:
+        'A あとで、B: A xảy ra trước, B sau. Ngược với まえに. Động từ ở vế A luôn ở thể た ({食|た}べた あとで), danh từ thì thêm の ({仕|し}{事|ごと}の あとで), bất kể thì ở cuối câu. 〜てから nói phải xong A rồi mới bắt đầu B. Còn あとで chỉ nói thứ tự trước sau, và B có thể xảy ra lâu sau A.',
 
       examples: [
         {
           ja: '{仕|し}{事|ごと}の あとで、{飲|の}みに {行|い}きませんか。',
-          meaning: { vi: 'Sau khi xong việc anh/chị có đi uống với tôi không?' }
+          meaning: 'Sau khi xong việc anh/chị có đi uống với tôi không?'
         },
         {
           ja: '{食|しょく}{事|じ}の あとで、{歯|は}を {磨|みが}きます。',
-          meaning: { vi: 'Sau khi ăn cơm tôi đánh răng.' }
+          meaning: 'Sau khi ăn cơm tôi đánh răng.'
         },
         {
           ja: '{新|あたら}しい のを {買|か}った あとで、なくした {時|と}{計|けい}が {見|み}つかりました。',
-          meaning: { vi: 'Sau khi mua cái mới thì tôi tìm thấy đồng hồ đã mất.' }
+          meaning: 'Sau khi mua cái mới thì tôi tìm thấy đồng hồ đã mất.'
         },
         {
           ja: 'しょうゆは {砂|さ}{糖|とう}を {入|い}れた あとで、{入|い}れるんですよ。',
-          meaning: { vi: 'Xì dầu thì cho vào sau khi đã cho đường.' }
+          meaning: 'Xì dầu thì cho vào sau khi đã cho đường.'
         }
       ]
     },
@@ -503,7 +499,7 @@ export const n4Lesson34: Lesson = {
       flashcardSentences: [
         {
           ja: '{傘|かさ}を {持|も}って {出|で}かけます。',
-          meaning: { vi: 'Tôi mang ô theo khi ra ngoài.' }
+          meaning: 'Tôi mang ô theo khi ra ngoài.'
         }
       ],
       clozes: [
@@ -512,36 +508,35 @@ export const n4Lesson34: Lesson = {
           answer: 'つけて',
           after: ' {食|た}べます。',
           distractors: ['つけないで', 'つけた', 'つける'],
-          meaning: { vi: 'Tôi chấm xì dầu rồi ăn.' }
+          meaning: 'Tôi chấm xì dầu rồi ăn.'
         },
         {
           before: '{砂|さ}{糖|とう}を ',
           answer: '{入|い}れて',
           after: ' {飲|の}みます。',
           distractors: ['{入|い}って', '{入|い}れった', '{入|い}れないで'],
-          meaning: { vi: 'Tôi cho đường vào rồi uống.' }
+          meaning: 'Tôi cho đường vào rồi uống.'
         },
         {
           before: 'シートベルトを ',
           answer: 'して',
           after: ' {運|うん}{転|てん}します。',
           distractors: ['しって', 'すて', 'しないで'],
-          meaning: { vi: 'Tôi thắt dây an toàn rồi lái xe.' }
+          meaning: 'Tôi thắt dây an toàn rồi lái xe.'
         }
       ],
-      title: { vi: 'Hành động kèm theo (V-て + V)' },
-      explanation: {
-        vi: 'V1-て V2 cho biết V2 được thực hiện kèm hành động hoặc trạng thái V1. Chủ thể của cả hai động từ giống nhau.'
-      },
+      title: 'Hành động kèm theo (V-て + V)',
+      explanation:
+        'V1-て V2 cho biết V2 được thực hiện kèm hành động hoặc trạng thái V1. Chủ thể của cả hai động từ giống nhau.',
       examples: [
-        { ja: 'しょうゆを つけて {食|た}べます。', meaning: { vi: 'Tôi chấm xì dầu rồi ăn.' } },
+        { ja: 'しょうゆを つけて {食|た}べます。', meaning: 'Tôi chấm xì dầu rồi ăn.' },
         {
           ja: '{砂|さ}{糖|とう}を {入|い}れて {飲|の}みます。',
-          meaning: { vi: 'Tôi cho đường vào rồi uống.' }
+          meaning: 'Tôi cho đường vào rồi uống.'
         },
         {
           ja: 'シートベルトを して {運|うん}{転|てん}します。',
-          meaning: { vi: 'Tôi thắt dây an toàn rồi lái xe.' }
+          meaning: 'Tôi thắt dây an toàn rồi lái xe.'
         }
       ]
     },
@@ -550,7 +545,7 @@ export const n4Lesson34: Lesson = {
       flashcardSentences: [
         {
           ja: '{砂|さ}{糖|とう}を {入|い}れないで コーヒーを {飲|の}みます。',
-          meaning: { vi: 'Tôi uống cà phê không cho đường.' }
+          meaning: 'Tôi uống cà phê không cho đường.'
         }
       ],
       clozes: [
@@ -559,43 +554,42 @@ export const n4Lesson34: Lesson = {
           answer: 'つけないで',
           after: ' {食|た}べます。',
           distractors: ['つけなくて', 'つけて', 'つけなかった'],
-          meaning: { vi: 'Tôi ăn mà không chấm xì dầu.' }
+          meaning: 'Tôi ăn mà không chấm xì dầu.'
         },
         {
           before: '{日|にち}{曜|よう}{日|び}は どこも ',
           answer: '{行|い}かないで',
           after: '、{家|うち}で ゆっくり {休|やす}みます。',
           distractors: ['{行|い}きないで', '{行|い}かなくて', '{行|い}って'],
-          meaning: { vi: 'Chủ nhật tôi không đi đâu mà ở nhà nghỉ ngơi thong thả.' }
+          meaning: 'Chủ nhật tôi không đi đâu mà ở nhà nghỉ ngơi thong thả.'
         },
         {
           before: '{最|さい}{近|きん} エレベーターに ',
           answer: '{乗|の}らないで',
           after: '、{階|かい}{段|だん}を {使|つか}って います。',
           distractors: ['{乗|の}りないで', '{乗|の}らなくて', '{乗|の}って'],
-          meaning: { vi: 'Dạo này tôi không đi thang máy mà đi cầu thang bộ.' }
+          meaning: 'Dạo này tôi không đi thang máy mà đi cầu thang bộ.'
         }
       ],
-      title: { vi: 'Không làm mà (V-ないで + V)' },
-      explanation: {
-        vi: 'V-ないで V2 nghĩa là làm V2 mà không làm V1, hoặc chọn V2 thay V1 khi không thể làm đồng thời.'
-      },
+      title: 'Không làm mà (V-ないで + V)',
+      explanation:
+        'V-ないで V2 nghĩa là làm V2 mà không làm V1, hoặc chọn V2 thay V1 khi không thể làm đồng thời.',
       examples: [
         {
           ja: 'しょうゆを つけないで {食|た}べます。',
-          meaning: { vi: 'Tôi ăn mà không chấm xì dầu.' }
+          meaning: 'Tôi ăn mà không chấm xì dầu.'
         },
         {
           ja: '{砂|さ}{糖|とう}を {入|い}れないで {飲|の}みます。',
-          meaning: { vi: 'Tôi uống mà không cho đường.' }
+          meaning: 'Tôi uống mà không cho đường.'
         },
         {
           ja: '{日|にち}{曜|よう}{日|び}は どこも {行|い}かないで、{家|うち}で ゆっくり {休|やす}みます。',
-          meaning: { vi: 'Chủ nhật tôi không đi đâu mà ở nhà nghỉ ngơi.' }
+          meaning: 'Chủ nhật tôi không đi đâu mà ở nhà nghỉ ngơi.'
         },
         {
           ja: '{最|さい}{近|きん} エレベーターに {乗|の}らないで、{階|かい}{段|だん}を {使|つか}って います。',
-          meaning: { vi: 'Gần đây tôi không đi thang máy mà đi cầu thang bộ.' }
+          meaning: 'Gần đây tôi không đi thang máy mà đi cầu thang bộ.'
         }
       ]
     }

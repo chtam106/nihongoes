@@ -167,27 +167,20 @@ function scanChunk(chunk, label) {
   }
 
   // Grammar titles and explanations quote Japanese inside Vietnamese prose.
-  for (const m of chunk.matchAll(
-    new RegExp(`\\b(explanation|title):\\s*\\{\\s*vi:\\s*${STRING}\\s*\\}`, 'g')
-  )) {
-    {
-      const loc = 'vi';
-      const raw = m[2];
-      const markup = unescape(raw);
-      if (parseMarkup(markup).malformed) {
-        malformed(`${m[1]}.${loc}`, markup.slice(0, 100));
-        continue;
-      }
-      const miss = misses(markup);
-      if (miss.length && m[1] === 'explanation') {
-        issues.push({
-          file: label,
-          kind: 'explanation-ruby-mismatch',
-          loc,
-          text: parseMarkup(markup).text.slice(0, 100),
-          miss
-        });
-      }
+  for (const m of chunk.matchAll(new RegExp(`\\b(explanation|title):\\s*${STRING}`, 'g'))) {
+    const markup = unescape(m[2]);
+    if (parseMarkup(markup).malformed) {
+      malformed(m[1], markup.slice(0, 100));
+      continue;
+    }
+    const miss = misses(markup);
+    if (miss.length && m[1] === 'explanation') {
+      issues.push({
+        file: label,
+        kind: 'explanation-ruby-mismatch',
+        text: parseMarkup(markup).text.slice(0, 100),
+        miss
+      });
     }
   }
 

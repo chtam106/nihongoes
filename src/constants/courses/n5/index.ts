@@ -28,13 +28,12 @@ import { withSequentialNumbers, type Course } from '@/constants/courses/types.ts
 export const n5Course: Course = {
   level: 'n5',
   code: 'N5',
-  name: { vi: 'Khóa học JLPT N5' },
-  subtitle: { vi: 'Xây nền tảng vững chắc, từng bài một.' },
-  intro: { vi: 'Lộ trình JLPT N5 từng bước, bám theo giáo trình Minna no Nihongo Sơ cấp I.' },
-  seoTitle: { vi: 'Khóa học JLPT N5 - Từ vựng & Ngữ pháp' },
-  seoDescription: {
-    vi: 'Khóa học JLPT N5 miễn phí, có lộ trình theo Minna no Nihongo. Mỗi bài dạy từ vựng, mẫu câu và từ tham khảo tiếng Nhật cốt lõi kèm câu ví dụ.'
-  },
+  name: 'Khóa học JLPT N5',
+  subtitle: 'Xây nền tảng vững chắc, từng bài một.',
+  intro: 'Lộ trình JLPT N5 từng bước, bám theo giáo trình Minna no Nihongo Sơ cấp I.',
+  seoTitle: 'Khóa học JLPT N5 - Từ vựng & Ngữ pháp',
+  seoDescription:
+    'Khóa học JLPT N5 miễn phí, có lộ trình theo Minna no Nihongo. Mỗi bài dạy từ vựng, mẫu câu và từ tham khảo tiếng Nhật cốt lõi kèm câu ví dụ.',
   lessons: withSequentialNumbers([
     n5Lesson1,
     n5Lesson2,

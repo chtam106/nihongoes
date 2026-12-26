@@ -1,7 +1,7 @@
 import { rubyParts, rubyPlain } from '@/utils/ruby-text.ts';
 import { useState, type ReactNode } from 'react';
 import { Box, Card, CardContent, Link, Stack, Typography } from '@mui/material';
-import { Link as LocaleHref } from '@/i18n/navigation.tsx';
+import NextLink from 'next/link';
 import type { GrammarExample, GrammarPoint } from '@/constants/courses/types.ts';
 import { DIALOGUE_SPEAKER_COLORS } from '@/constants/dialogue-speaker-colors.ts';
 import { miniDialogueVoices } from '@/constants/voicevox.ts';
@@ -61,7 +61,7 @@ type DialogueExampleGroupProps = {
 };
 
 function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
-  const { t, locale } = useTranslation();
+  const { t } = useTranslation();
   const [preferences] = useUserPreferences();
   const [showTranslation, setShowTranslation] = useState(preferences.showTranslationsByDefault);
   const names = examples.map((example) => example.speaker?.name ?? '');
@@ -138,7 +138,7 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
               translation={
                 revealTranslation && (
                   <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.35 }}>
-                    {example.meaning[locale]}
+                    {example.meaning}
                   </Typography>
                 )
               }
@@ -193,14 +193,13 @@ const GRAMMAR_SUBLABEL_SX = {
 
 /** A grammar point: numbered pattern, title, explanation, and speakable examples. */
 export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardProps) {
-  const { locale } = useTranslation();
   // Pattern, title and explanations carry their furigana as ruby markup.
   const pattern = rubyParts(point.pattern);
   const patternText = localizeGrammarPattern(pattern.jp);
-  const title = rubyParts(point.title[locale]);
-  const explanation = rubyParts(point.explanation[locale]);
+  const title = rubyParts(point.title);
+  const explanation = rubyParts(point.explanation);
   const answersExplanation = point.answers?.explanation
-    ? rubyParts(point.answers.explanation[locale])
+    ? rubyParts(point.answers.explanation)
     : undefined;
   const showTitle = !isGrammarTitleRedundant(patternText, title.jp);
 
@@ -297,8 +296,8 @@ export function GrammarPointCard({ point, index, afterTitle }: GrammarPointCardP
         )}
         {point.link && (
           <Typography variant="body2" sx={{ mb: point.examples.length > 0 ? 1.5 : 0 }}>
-            <Link component={LocaleHref} href={point.link.href} color="primary" underline="hover">
-              {point.link.label[locale]} →
+            <Link component={NextLink} href={point.link.href} color="primary" underline="hover">
+              {point.link.label} →
             </Link>
           </Typography>
         )}

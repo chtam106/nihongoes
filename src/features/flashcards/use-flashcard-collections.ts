@@ -15,26 +15,21 @@ import {
   type FlashcardCollection
 } from '@/constants/flashcards/collections.ts';
 import { useFlashcardDefaults } from '@/features/flashcards/flashcard-defaults.tsx';
-import { useTranslation } from '@/i18n/use-translation.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 
 export function useFlashcardCollections() {
-  const { locale } = useTranslation();
   const { defaults } = useFlashcardDefaults();
   const [store, setStore] = usePersistentState(
     FLASHCARD_COLLECTIONS_KEY,
     EMPTY_FLASHCARD_STORE,
     sanitizeFlashcardStore
   );
-  const collections = useMemo(
-    () => resolveCollections(store, defaults, locale),
-    [store, defaults, locale]
-  );
+  const collections = useMemo(() => resolveCollections(store, defaults), [store, defaults]);
 
   const update = useCallback(
     (reducer: (current: FlashcardCollection[]) => FlashcardCollection[]) => {
       setStore((previous) => {
-        const current = resolveCollections(previous, defaults, locale);
+        const current = resolveCollections(previous, defaults);
         const next = reducer(current);
 
         if (next === current) {
@@ -44,7 +39,7 @@ export function useFlashcardCollections() {
         return storeFromResolved(previous, next, defaults);
       });
     },
-    [setStore, defaults, locale]
+    [setStore, defaults]
   );
 
   const includeCards = useCallback(

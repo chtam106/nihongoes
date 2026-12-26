@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import FormatListBulletedOutlinedIcon from '@mui/icons-material/FormatListBulletedOutlined';
 import { Backdrop, Box, Stack, Typography } from '@mui/material';
 import { alpha } from '@mui/material/styles';
-import { LocaleLink as RouterLink } from '@/components/locale-link';
+import { AppLink as RouterLink } from '@/components/app-link';
 import {
   lessonGrammarPath,
   lessonPath,

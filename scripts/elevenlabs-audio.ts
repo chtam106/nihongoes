@@ -155,7 +155,7 @@ function collectLines(level: string, from: number, to: number): Line[] {
         return scene.lines.map((line, index) =>
           dialogueLine(
             `${level}:${scene.id}:${index}`,
-            `Bài ${lesson.number}: ${scene.title.vi}`,
+            `Bài ${lesson.number}: ${scene.title}`,
             scene.speakers.find(({ id }) => id === line.speakerId)?.name ?? line.speakerId,
             line.ja,
             voices.get(line.speakerId)

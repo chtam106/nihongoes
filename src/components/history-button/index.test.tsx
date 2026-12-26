@@ -7,7 +7,7 @@ vi.mock('next/navigation', () => ({
   useSearchParams: () => new URLSearchParams()
 }));
 vi.mock('@/i18n/use-translation.ts', () => ({
-  useTranslation: () => ({ t: (key: string) => key, locale: 'vi' })
+  useTranslation: () => ({ t: (key: string) => key })
 }));
 vi.mock('@/components/link-row', () => ({
   LinkRow: ({ href }: { href: string }) => <a href={href}>row</a>
@@ -29,26 +29,26 @@ afterEach(() => {
 });
 
 describe('restore previous session', () => {
-  it.each(['/', '/vi', '/vi?ref=x', '/#top'])(
+  it.each(['/', '/?ref=x', '/#top'])(
     'closing on the home page (%s) keeps the page before it',
     (url) => {
-      closeOn('/vi/n5/lesson-2');
+      closeOn('/n5/lesson-2');
       closeOn(url);
-      expect(window.localStorage.getItem(KEY)).toBe('/vi/n5/lesson-2');
+      expect(window.localStorage.getItem(KEY)).toBe('/n5/lesson-2');
     }
   );
 
-  it('shows no row for a home page an older build saved', () => {
-    window.localStorage.setItem(KEY, '/vi?ref=x');
+  it('shows no row for a saved home page', () => {
+    window.localStorage.setItem(KEY, '/?ref=x');
     expect(render(<RestoreSessionLink />).container.querySelector('a')).toBeNull();
   });
 
   it('offers any other page back', () => {
-    window.localStorage.setItem(KEY, '/vi/listening/n5/my-day');
+    window.localStorage.setItem(KEY, '/listening/n5/my-day');
     expect(
       render(<RestoreSessionLink />)
         .container.querySelector('a')
         ?.getAttribute('href')
-    ).toBe('/vi/listening/n5/my-day');
+    ).toBe('/listening/n5/my-day');
   });
 });

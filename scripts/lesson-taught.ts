@@ -35,13 +35,13 @@ function wordLine(number: number, kind: string, item: VocabItem) {
   const kana = vocabKana(item);
   const word = kana === plain ? plain : `${plain} (${kana})`;
 
-  return `${number} | ${kind} | ${word} | ${item.partOfSpeech} | ${item.meaning.vi}`;
+  return `${number} | ${kind} | ${word} | ${item.partOfSpeech} | ${item.meaning}`;
 }
 
 /** The first two sentences say what the point is for; the rest is forms and notes. */
 function pointLine(number: number, index: number, point: GrammarPoint) {
   const example = point.examples[0] ?? point.answers?.examples[0];
-  const explanation = rubyPlain(point.explanation?.vi ?? '')
+  const explanation = rubyPlain(point.explanation ?? '')
     .split('\n')[0]
     .split(/(?<=\.) /)
     .slice(0, 2)
@@ -50,7 +50,7 @@ function pointLine(number: number, index: number, point: GrammarPoint) {
   return [
     `${number}.${index + 1}`,
     rubyPlain(localizeGrammarPattern(point.pattern)),
-    rubyPlain(point.title.vi),
+    rubyPlain(point.title),
     explanation,
     example ? rubyPlain(example.ja) : '-'
   ].join(' | ');

@@ -7,7 +7,6 @@ import { VocabHeadword } from '@/components/vocab-headword';
 import { cardVoice } from '@/constants/voicevox.ts';
 import type { FlashcardCardType } from '@/constants/flashcards/collections.ts';
 import { SaveableCard } from '@/features/flashcards/save-card-gesture.tsx';
-import type { Locale } from '@/types/i18n.ts';
 import type { FlashcardItem } from '@/constants/flashcards/catalog.ts';
 import { WORD_CARD_JA_FONT_SIZE, WORD_CARD_PADDING } from '@/theme/word-card.ts';
 
@@ -20,10 +19,9 @@ type VocabGridCard = {
 
 type VocabCardGridProps = {
   cards: VocabGridCard[];
-  locale: Locale;
 };
 
-export function VocabCardGrid({ cards, locale }: VocabCardGridProps) {
+export function VocabCardGrid({ cards }: VocabCardGridProps) {
   return (
     <Box
       sx={{
@@ -41,7 +39,7 @@ export function VocabCardGrid({ cards, locale }: VocabCardGridProps) {
             cardId={card.id}
             cardType={card.type}
             askText={headword.kanji ?? headword.kana}
-            askContext={{ meaning: card.item.meaning[locale] }}
+            askContext={{ meaning: card.item.meaning }}
           >
             <SpeakableSurface
               text={card.item.speech ?? headword.kana}
@@ -55,7 +53,7 @@ export function VocabCardGrid({ cards, locale }: VocabCardGridProps) {
             >
               <VocabHeadword item={headword} sx={{ fontSize: WORD_CARD_JA_FONT_SIZE }} />
               <Typography variant="body2" sx={{ mt: 0.5 }}>
-                {card.item.meaning[locale]}
+                {card.item.meaning}
               </Typography>
               <WordKanjiGlossList word={headword.kanji} cardPadding={WORD_CARD_PADDING} />
             </SpeakableSurface>
