@@ -239,7 +239,7 @@ export const n4Lesson27: Lesson = {
     {
       word: 'すばらしい{夢|ゆめ}ですね。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Một ước mơ tuyệt vời nhỉ.' }
+      meaning: { vi: 'Ước mơ tuyệt vời quá.' }
     }
   ],
   conversation: [
@@ -308,7 +308,7 @@ export const n4Lesson27: Lesson = {
         {
           speakerId: 'miller',
           ja: 'すばらしい{夢|ゆめ}ですね。',
-          meaning: { vi: 'Một ước mơ tuyệt vời nhỉ.' }
+          meaning: { vi: 'Ước mơ tuyệt vời quá.' }
         }
       ]
     }
@@ -525,7 +525,7 @@ export const n4Lesson27: Lesson = {
         { ja: '{山|やま}がはっきり{見|み}えます。', meaning: { vi: 'Nhìn thấy núi rất rõ.' } },
         {
           ja: '{鳥|とり}の{声|こえ}が{聞|き}こえます。',
-          meaning: { vi: 'Nghe thấy tiếng chim.' }
+          meaning: { vi: 'Tôi nghe thấy tiếng chim hót.' }
         },
         {
           ja: '{新|しん}{宿|じゅく}で{今|いま}、{黒|くろ}{沢|さわ}の{映|えい}{画|が}が{見|み}られます。',
@@ -545,7 +545,7 @@ export const n4Lesson27: Lesson = {
           },
           {
             ja: 'いいえ、{見|み}えません。でも、{波|なみ}の{音|おと}は{聞|き}こえますよ。',
-            meaning: { vi: 'Không, không nhìn thấy. Nhưng tiếng sóng thì nghe được đấy.' },
+            meaning: { vi: 'Không, không nhìn thấy. Nhưng tiếng sóng thì nghe thấy đấy.' },
             dialogueGroup: 'qa-27-2-1',
             speaker: { name: 'マイ', gender: 'female' }
           }
@@ -557,7 +557,7 @@ export const n4Lesson27: Lesson = {
       flashcardSentences: [
         {
           ja: '{駅|えき}の{近|ちか}くに{新|あたら}しい{公|こう}{園|えん}ができました。',
-          meaning: { vi: 'Gần nhà ga mới có một công viên.' }
+          meaning: { vi: 'Gần nhà ga vừa có thêm một công viên mới.' }
         },
         { ja: 'パンはもうすぐできます。', meaning: { vi: 'Bánh mì sắp làm xong rồi.' } }
       ],
@@ -567,7 +567,7 @@ export const n4Lesson27: Lesson = {
           answer: 'に',
           after: '{大|おお}きいスーパーができました。',
           distractors: ['で', 'を', 'へ'],
-          meaning: { vi: 'Trước ga mới có một siêu thị lớn.' }
+          meaning: { vi: 'Trước ga vừa mở một siêu thị lớn.' }
         },
         {
           before: '{晩|ばん}ごはんが',
@@ -581,7 +581,7 @@ export const n4Lesson27: Lesson = {
           answer: 'できます',
           after: 'か？',
           distractors: ['できました', 'します', 'なります'],
-          meaning: { vi: 'Khi nào thì giặt xong ạ?' }
+          meaning: { vi: 'Đồ giặt khi nào thì xong ạ?' }
         }
       ],
       title: { vi: 'Xong, mới có (できます)' },
@@ -591,7 +591,7 @@ export const n4Lesson27: Lesson = {
       examples: [
         {
           ja: '{駅|えき}の{前|まえ}に{大|おお}きいスーパーができました。',
-          meaning: { vi: 'Trước ga mới có một siêu thị lớn.' }
+          meaning: { vi: 'Trước ga vừa mở một siêu thị lớn.' }
         },
         { ja: '{晩|ばん}ごはんができましたよ。', meaning: { vi: 'Cơm tối xong rồi đấy.' } }
       ],
@@ -694,14 +694,14 @@ export const n4Lesson27: Lesson = {
           answer: 'は',
           after: '{飲|の}みません。',
           distractors: ['が', 'を', 'も'],
-          meaning: { vi: 'Rượu vang thì tôi uống, nhưng bia thì không.' }
+          meaning: { vi: 'Rượu vang thì tôi uống, còn bia thì không.' }
         },
         {
           before: '{平|へい}{日|じつ}は{忙|いそが}しいですが、{週|しゅう}{末|まつ}',
           answer: 'は',
           after: '{暇|ひま}です。',
           distractors: ['が', 'も', 'に'],
-          meaning: { vi: 'Ngày thường thì bận, còn cuối tuần thì rảnh.' }
+          meaning: { vi: 'Ngày thường thì tôi bận, còn cuối tuần thì rảnh.' }
         },
         {
           before: '{肉|にく}は{食|た}べます',
@@ -740,21 +740,21 @@ export const n4Lesson27: Lesson = {
           answer: 'には',
           after: '{海|うみ}が{見|み}えるんです。',
           distractors: ['では', 'からは', 'を'],
-          meaning: { vi: 'Vào những ngày đẹp trời thì nhìn thấy cả biển.' }
+          meaning: { vi: 'Ngày đẹp trời thì nhìn thấy biển.' }
         },
         {
           before: 'ここ',
           answer: 'からは',
           after: '{東|とう}{京|きょう}スカイツリーが{見|み}えません。',
           distractors: ['には', 'では', 'へは'],
-          meaning: { vi: 'Từ đây thì không nhìn thấy Tokyo Skytree.' }
+          meaning: { vi: 'Từ đây không nhìn thấy Tokyo Skytree.' }
         },
         {
           before: 'このマンション',
           answer: 'では',
           after: '{鳥|とり}や{小|ちい}さい{魚|さかな}しか{飼|か}えません。',
           distractors: ['には', 'からは', 'へは'],
-          meaning: { vi: 'Ở chung cư này chỉ nuôi được những con như chim, cá nhỏ.' }
+          meaning: { vi: 'Ở chung cư này chỉ được nuôi mấy con như chim, cá nhỏ.' }
         }
       ],
       title: { vi: 'Nhấn mạnh với は sau trợ từ' },
@@ -773,7 +773,7 @@ export const n4Lesson27: Lesson = {
         },
         {
           ja: 'このマンションでは{鳥|とり}や{小|ちい}さい{魚|さかな}しか{飼|か}えません。',
-          meaning: { vi: 'Ở chung cư này chỉ nuôi được những con như chim, cá nhỏ.' }
+          meaning: { vi: 'Ở chung cư này chỉ được nuôi mấy con như chim, cá nhỏ.' }
         }
       ]
     }

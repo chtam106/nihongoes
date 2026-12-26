@@ -293,7 +293,9 @@ export const n5Lesson4: Lesson = {
         {
           speakerId: 'alex',
           ja: '{山|やま}{田|だ}さん、すみません。さくら{図|と}{書|しょ}{館|かん}の{電|でん}{話|わ}{番|ばん}{号|ごう}は{何|なん}{番|ばん}ですか？',
-          meaning: { vi: 'Anh Yamada ơi, xin lỗi. Số điện thoại của thư viện Sakura là số mấy?' }
+          meaning: {
+            vi: 'Anh Yamada ơi, cho tôi hỏi. Số điện thoại của thư viện Sakura là bao nhiêu?'
+          }
         },
         {
           speakerId: 'yamada',
@@ -353,7 +355,7 @@ export const n5Lesson4: Lesson = {
         {
           speakerId: 'alex',
           ja: 'そうですか。どうもありがとうございます。',
-          meaning: { vi: 'Thế à. Cảm ơn chị nhiều.' }
+          meaning: { vi: 'Vậy à. Cảm ơn chị nhiều.' }
         }
       ]
     },
@@ -495,7 +497,7 @@ export const n5Lesson4: Lesson = {
           answer: 'ます',
           after: '。',
           distractors: ['ません', 'ました', 'ませんでした'],
-          meaning: { vi: 'Tôi học mỗi ngày.' }
+          meaning: { vi: 'Tôi học hàng ngày.' }
         },
         {
           before: 'けさ{6|ろく}{時|じ}に{起|お}き',
@@ -514,7 +516,7 @@ export const n5Lesson4: Lesson = {
       ],
       title: { vi: 'Động từ thể ます' },
       explanation: {
-        vi: 'Thể ます là vị ngữ lịch sự: ます (hiện tại/tương lai), ません (phủ định), ました (quá khứ), ませんでした (quá khứ phủ định). Dùng cho thói quen, sự thật chung hoặc hành động tương lai. に sau giờ ({6|ろく}{時|じ}に) được giải thích ở mục bên dưới.'
+        vi: 'Thể ます là dạng lịch sự của động từ: ます (hiện tại/tương lai), ません (phủ định), ました (quá khứ), ませんでした (quá khứ phủ định). Dùng cho thói quen, sự thật chung hoặc hành động tương lai. に sau giờ ({6|ろく}{時|じ}に) được giải thích ở mục bên dưới.'
       },
       examples: [
         {
@@ -527,7 +529,7 @@ export const n5Lesson4: Lesson = {
         },
         {
           ja: 'あした{6|ろく}{時|じ}に{起|お}きます。',
-          meaning: { vi: 'Ngày mai tôi (sẽ) dậy lúc 6 giờ.' }
+          meaning: { vi: 'Ngày mai tôi sẽ dậy lúc 6 giờ.' }
         },
         {
           ja: 'けさ{6|ろく}{時|じ}に{起|お}きました。',
@@ -592,7 +594,7 @@ export const n5Lesson4: Lesson = {
         examples: [
           {
             ja: 'きのう{勉|べん}{強|きょう}しましたか？',
-            meaning: { vi: 'Hôm qua anh/chị có học không?' },
+            meaning: { vi: 'Hôm qua anh có học không?' },
 
             dialogueGroup: 'qa-4-3-1',
             speaker: { name: '佐藤', gender: 'female' }
@@ -606,7 +608,7 @@ export const n5Lesson4: Lesson = {
           },
           {
             ja: '{毎|まい}{晩|ばん}{何|なん}{時|じ}に{寝|ね}ますか？',
-            meaning: { vi: 'Mỗi tối anh/chị ngủ lúc mấy giờ?' },
+            meaning: { vi: 'Mỗi tối chị ngủ lúc mấy giờ?' },
 
             dialogueGroup: 'qa-4-3-2',
             speaker: { name: '山田', gender: 'male' }
@@ -642,7 +644,7 @@ export const n5Lesson4: Lesson = {
           answer: 'に',
           after: '{休|やす}みます。',
           distractors: ['から', 'まで', 'と'],
-          meaning: { vi: 'Tôi nghỉ vào chủ nhật.' }
+          meaning: { vi: 'Chủ nhật tôi nghỉ.' }
         },
         {
           before: '{毎|まい}{晩|ばん}{11|じゅういち}{時|じ}',
@@ -769,7 +771,7 @@ export const n5Lesson4: Lesson = {
       flashcardSentences: [
         {
           ja: '{今日|きょう}は{休|やす}みですね。',
-          meaning: { vi: 'Hôm nay là ngày nghỉ nhỉ.' }
+          meaning: { vi: 'Hôm nay được nghỉ nhỉ.' }
         }
       ],
       clozes: [

@@ -199,7 +199,7 @@ export const n5Lesson18: Lesson = {
         {
           speakerId: 'alex',
           ja: '{本|ほん}{当|とう}ですか？じゃ、{週|しゅう}{末|まつ}にぜひ{行|い}きたいです。',
-          meaning: { vi: 'Thật không ạ? Vậy cuối tuần tôi rất muốn đi.' }
+          meaning: { vi: 'Thật không ạ? Vậy cuối tuần tôi rất muốn đến đó.' }
         }
       ]
     },
@@ -386,7 +386,7 @@ export const n5Lesson18: Lesson = {
         examples: [
           {
             ja: '{泳|およ}ぐことができますか？',
-            meaning: { vi: 'Anh/Chị có biết bơi không?' },
+            meaning: { vi: 'Bạn có biết bơi không?' },
 
             dialogueGroup: 'qa-18-2-1',
             speaker: { name: 'ユキ', gender: 'female' }
@@ -406,7 +406,7 @@ export const n5Lesson18: Lesson = {
           },
           {
             ja: 'すみません。{現|げん}{金|きん}で{払|はら}ってください。',
-            meaning: { vi: 'Xin lỗi, anh/chị vui lòng trả bằng tiền mặt.' },
+            meaning: { vi: 'Xin lỗi, anh vui lòng trả bằng tiền mặt.' },
 
             dialogueGroup: 'qa-18-2-2',
             speaker: { name: '店員', gender: 'female' }
@@ -469,7 +469,7 @@ export const n5Lesson18: Lesson = {
         examples: [
           {
             ja: '{趣|しゅ}{味|み}は{何|なん}ですか？',
-            meaning: { vi: 'Sở thích của anh/chị là gì?' },
+            meaning: { vi: 'Sở thích của anh là gì?' },
 
             dialogueGroup: 'qa-18-3-1',
             speaker: { name: '佐藤', gender: 'female' }
@@ -531,7 +531,7 @@ export const n5Lesson18: Lesson = {
       examples: [
         {
           ja: '{日|に}{本|ほん}へ{来|く}る{前|まえ}に、{日|に}{本|ほん}{語|ご}を{勉|べん}{強|きょう}しました。',
-          meaning: { vi: 'Trước khi đến Nhật tôi đã học tiếng Nhật.' }
+          meaning: { vi: 'Trước khi đến Nhật, tôi đã học tiếng Nhật.' }
         },
         {
           ja: '{寝|ね}る{前|まえ}に、{本|ほん}を{読|よ}みます。',
@@ -592,7 +592,7 @@ export const n5Lesson18: Lesson = {
       flashcardSentences: [
         {
           ja: 'ぜひ{日|に}{本|ほん}へ{来|き}てください。',
-          meaning: { vi: 'Nhất định hãy đến Nhật nhé.' }
+          meaning: { vi: 'Nhất định anh/chị phải đến Nhật nhé.' }
         }
       ],
       clozes: [
@@ -619,7 +619,7 @@ export const n5Lesson18: Lesson = {
             '{来|こ}なければなりません',
             '{来|こ}なくてもいいです'
           ],
-          meaning: { vi: 'Nhất định hãy đến nhà tôi chơi nhé.' }
+          meaning: { vi: 'Nhất định anh/chị phải đến nhà tôi chơi nhé.' }
         }
       ],
       title: { vi: 'Nhất định (ぜひ)' },

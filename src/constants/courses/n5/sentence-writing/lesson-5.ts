@@ -33,11 +33,11 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: { vi: 'Hôm nay tôi không đi đâu cả. (dùng 今日は, どこも) Tôi nghỉ.' },
+          prompt: { vi: 'Hôm nay tôi không đi đâu cả. Tôi nghỉ. (dùng 今日は, どこも)' },
           ja: '{今日|きょう}はどこも{行|い}きません。{休|やす}みます。'
         },
         {
-          prompt: { vi: 'Chủ nhật tôi đã không đi đâu cả. (dùng どこへも)' },
+          prompt: { vi: 'Hôm chủ nhật tôi không đi đâu cả. (dùng どこへも)' },
           ja: '{日|にち}{曜|よう}{日|び}どこへも{行|い}きませんでした。'
         },
         {
@@ -49,7 +49,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
           ja: 'きのうだれも{来|き}ませんでした。'
         },
         {
-          prompt: { vi: 'Chủ nhật anh đã đi đâu? ...Tôi đã không đi đâu cả. (dùng どこも)' },
+          prompt: { vi: 'Hôm chủ nhật anh đi đâu? ...Tôi không đi đâu cả. (dùng どこも)' },
           ja: '{日|にち}{曜|よう}{日|び}どこへ{行|い}きましたか？……どこも{行|い}きませんでした。'
         }
       ]
@@ -113,7 +113,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
           ja: '{誕|たん}{生|じょう}{日|び}はいつですか？……{3|さん}{月|がつ}{3日|みっか}です。'
         },
         {
-          prompt: { vi: 'Anh đã đến Nhật khi nào? ...Tôi đến vào tháng 4 năm ngoái.' },
+          prompt: { vi: 'Anh đến Nhật khi nào? ...Tôi đến vào tháng 4 năm ngoái.' },
           ja: 'いつ{日|に}{本|ほん}へ{来|き}ましたか？……{去|きょ}{年|ねん}の{4月|しがつ}に{来|き}ました。'
         },
         {
@@ -125,7 +125,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
           ja: '{試|し}{験|けん}はいつですか？……{来|らい}{週|しゅう}の{金|きん}{曜|よう}{日|び}です。'
         },
         {
-          prompt: { vi: 'Anh đã đi Kyoto khi nào? ...Tôi đi tháng trước.' },
+          prompt: { vi: 'Anh đi Kyoto khi nào? ...Tôi đi tháng trước.' },
           ja: 'いつ{京|きょう}{都|と}へ{行|い}きましたか？……{先|せん}{月|げつ}{行|い}きました。'
         }
       ]
@@ -159,7 +159,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
       pattern: 'そうですね',
       items: [
         {
-          prompt: { vi: 'Mai được nghỉ nhỉ. ...Ừ nhỉ.' },
+          prompt: { vi: 'Ngày mai được nghỉ nhỉ. ...Ừ nhỉ. (dùng 休みです)' },
           ja: 'あしたは{休|やす}みですね。……そうですね。'
         },
         {

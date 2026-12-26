@@ -6,7 +6,7 @@ export const n4Lesson30: Lesson = {
   number: 30,
   title: { vi: 'Tôi đã mua sẵn vé rồi' },
   focus: {
-    vi: 'Tả đồ vật đã được ai đó để sẵn, làm sẵn với V-てあります, làm trước để chuẩn bị với V-ておきます, nói việc vẫn đang tiếp diễn với まだ, kể vài ví dụ với とか, và thêm も sau trợ từ khác.'
+    vi: 'Tả đồ vật đã được ai đó để sẵn, làm sẵn với V-てあります, nói việc làm sẵn từ trước với V-ておきます, việc vẫn đang tiếp diễn với まだ, kể vài ví dụ với とか, và thêm も sau trợ từ khác.'
   },
   vocab: [
     {
@@ -42,12 +42,12 @@ export const n4Lesson30: Lesson = {
     {
       word: 'まとめます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'thu dọn (hành lý), gom lại' }
+      meaning: { vi: 'gom lại, thu xếp [荷物を～: thu xếp hành lý]' }
     },
     {
       word: 'しまいます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'cất đi' }
+      meaning: { vi: 'cất vào (tủ, ngăn kéo) [引き出しに～: cất vào ngăn kéo]' }
     },
     {
       word: '{決|き}めます',
@@ -65,7 +65,7 @@ export const n4Lesson30: Lesson = {
       meaning: { vi: 'ôn tập' }
     },
     {
-      word: 'そのままに します',
+      word: 'そのままにします',
       partOfSpeech: 'verb',
       meaning: { vi: 'để nguyên như thế' }
     },
@@ -77,12 +77,12 @@ export const n4Lesson30: Lesson = {
     {
       word: '{講|こう}{義|ぎ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'bài giảng' }
+      meaning: { vi: 'bài giảng, giờ giảng (ở đại học)' }
     },
     {
       word: 'ミーティング',
       partOfSpeech: 'noun',
-      meaning: { vi: 'meeting - cuộc họp' }
+      meaning: { vi: 'meeting - cuộc họp (nhóm nhỏ, trao đổi công việc)' }
     },
     {
       word: '{予|よ}{定|てい}',
@@ -160,7 +160,7 @@ export const n4Lesson30: Lesson = {
       meaning: { vi: 'ao, hồ' }
     },
     {
-      word: '{元|もと}の {所|ところ}',
+      word: '{元|もと}の{所|ところ}',
       partOfSpeech: 'noun',
       meaning: { vi: 'chỗ cũ, vị trí ban đầu' }
     },
@@ -193,7 +193,7 @@ export const n4Lesson30: Lesson = {
     {
       word: '{非|ひ}{常|じょう}{袋|ぶくろ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'túi khẩn cấp (đựng đồ dùng khi có thiên tai)' }
+      meaning: { vi: 'túi đồ khẩn cấp (để dùng khi có thiên tai)' }
     },
     {
       word: '{非|ひ}{常|じょう}{時|じ}',
@@ -203,7 +203,7 @@ export const n4Lesson30: Lesson = {
     {
       word: '{生|せい}{活|かつ}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'sinh hoạt, sống' }
+      meaning: { vi: 'sống, sinh hoạt (hằng ngày)' }
     },
     {
       word: '{懐|かい}{中|ちゅう}{電|でん}{灯|とう}',
@@ -226,7 +226,7 @@ export const n4Lesson30: Lesson = {
       meaning: { vi: '~ nọ, một ~ nào đó' }
     },
     {
-      word: '{夢|ゆめ}を {見|み}ます',
+      word: '{夢|ゆめ}を{見|み}ます',
       partOfSpeech: 'verb',
       meaning: { vi: 'mơ, nằm mơ' }
     },
@@ -243,20 +243,20 @@ export const n4Lesson30: Lesson = {
     {
       word: 'すると',
       partOfSpeech: 'conjunction',
-      meaning: { vi: 'khi đó, thế là' }
+      meaning: { vi: 'thế là, ngay sau đó (việc sau xảy ra liền)' }
     },
     {
-      word: '{目|め}が {覚|さ}めます',
+      word: '{目|め}が{覚|さ}めます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'thức giấc, tỉnh giấc' }
+      meaning: { vi: 'tỉnh giấc (mở mắt ra, chưa chắc đã dậy)' }
     }
   ],
   phrases: [
     {
-      word: '{私|わたし}も {準|じゅん}{備|び}して おかないと。',
+      word: '{私|わたし}も{準|じゅん}{備|び}しておかないと。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Tôi cũng phải chuẩn bị sẵn mới được. (おかないと là cách nói tắt của おかないと いけません)'
+        vi: 'Tôi cũng phải chuẩn bị sẵn mới được. (cách nói tắt)'
       }
     }
   ],
@@ -271,51 +271,51 @@ export const n4Lesson30: Lesson = {
       lines: [
         {
           speakerId: 'miller',
-          ja: '{鈴|すず}{木|き}さん、{廊|ろう}{下|か}の {棚|たな}に リュックが たくさん {並|なら}べて ありますね。',
+          ja: '{鈴|すず}{木|き}さん、{廊|ろう}{下|か}の{棚|たな}にリュックがたくさん{並|なら}べてありますね。',
           meaning: { vi: 'Anh Suzuki ơi, trên kệ ở hành lang có xếp nhiều ba lô nhỉ.' }
         },
         {
           speakerId: 'suzuki',
-          ja: 'ああ、あれは {会|かい}{社|しゃ}の {非|ひ}{常|じょう}{袋|ぶくろ}ですよ。',
-          meaning: { vi: 'À, đó là túi khẩn cấp của công ty đấy.' }
+          ja: 'ああ、あれは{会|かい}{社|しゃ}の{非|ひ}{常|じょう}{袋|ぶくろ}ですよ。',
+          meaning: { vi: 'À, đó là túi đồ khẩn cấp của công ty đấy.' }
         },
         {
           speakerId: 'miller',
-          ja: '{中|なか}に {何|なに}が {入|い}れて あるんですか。',
-          meaning: { vi: 'Bên trong để sẵn những gì vậy?' }
+          ja: '{中|なか}に{何|なに}が{入|い}れてあるんですか？',
+          meaning: { vi: 'Bên trong đựng những gì vậy?' }
         },
         {
           speakerId: 'suzuki',
-          ja: '{非|ひ}{常|じょう}{時|じ}に {使|つか}う {物|もの}です。{水|みず}とか、{懐|かい}{中|ちゅう}{電|でん}{灯|とう}とか……。',
+          ja: '{非|ひ}{常|じょう}{時|じ}に{使|つか}う{物|もの}です。{水|みず}とか、{懐|かい}{中|ちゅう}{電|でん}{灯|とう}とか……。',
           meaning: { vi: 'Đồ dùng lúc khẩn cấp. Như là nước, đèn pin...' }
         },
         {
           speakerId: 'miller',
-          ja: 'そうですか。{鈴|すず}{木|き}さんは {家|うち}にも {置|お}いて ありますか。',
-          meaning: { vi: 'Thế à. Ở nhà anh Suzuki cũng có để sẵn chứ?' }
+          ja: 'そうですか。{鈴|すず}{木|き}さんの{家|うち}にも{置|お}いてありますか？',
+          meaning: { vi: 'Vậy à. Ở nhà anh Suzuki cũng có túi như vậy không?' }
         },
         {
           speakerId: 'suzuki',
-          ja: 'ええ。{玄|げん}{関|かん}の {隅|すみ}に {置|お}いて あります。ミラーさんは？',
-          meaning: { vi: 'Có, tôi để ở góc lối vào nhà. Còn anh Miller?' }
+          ja: 'ええ。{玄|げん}{関|かん}の{隅|すみ}に{置|お}いてあります。ミラーさんは？',
+          meaning: { vi: 'Có, tôi để ở góc ngay lối vào nhà. Còn anh Miller?' }
         },
         {
           speakerId: 'miller',
-          ja: 'いいえ、ありません。{私|わたし}も {準|じゅん}{備|び}して おかないと。{何|なに}を {入|い}れて おいたら いいですか。',
+          ja: 'いいえ、{家|うち}にはありません。{私|わたし}も{準|じゅん}{備|び}しておかないと。ほかに{何|なに}を{入|い}れておいたらいいですか？',
           meaning: {
-            vi: 'Tôi không có. Tôi cũng phải chuẩn bị sẵn mới được. Nên để sẵn những gì trong đó?'
+            vi: 'Nhà tôi thì không có. Tôi cũng phải chuẩn bị sẵn mới được. Ngoài mấy thứ đó ra, tôi nên bỏ thêm gì vào túi nữa?'
           }
         },
         {
           speakerId: 'suzuki',
-          ja: '{先|せん}{月|げつ}の お{知|し}らせに {書|か}いて ありますよ。まだ あそこの {壁|かべ}に はって あります。',
+          ja: '{先|せん}{月|げつ}のお{知|し}らせに{書|か}いてありますよ。まだあそこの{壁|かべ}にはってあります。',
           meaning: {
             vi: 'Trong bản thông báo tháng trước có ghi đấy. Nó vẫn còn dán trên tường đằng kia.'
           }
         },
         {
           speakerId: 'miller',
-          ja: 'じゃ、あとで {読|よ}んで おきます。',
+          ja: 'じゃ、あとで{読|よ}んでおきます。',
           meaning: { vi: 'Vậy lát nữa tôi sẽ đọc.' }
         }
       ]
@@ -326,72 +326,72 @@ export const n4Lesson30: Lesson = {
       pattern: 'N1 に N2 が V-て あります',
       flashcardSentences: [
         {
-          ja: '{壁|かべ}に カレンダーが {掛|か}けて あります。',
-          meaning: { vi: 'Trên tường có treo một tờ lịch. (có người đã cố ý treo sẵn)' }
+          ja: '{壁|かべ}にカレンダーが{掛|か}けてあります。',
+          meaning: { vi: 'Trên tường có treo một tờ lịch. (có người đã treo sẵn)' }
         },
         {
-          ja: '{写|しゃ}{真|しん}は {引|ひ}き{出|だ}しに しまって あります。',
+          ja: '{写|しゃ}{真|しん}は{引|ひ}き{出|だ}しにしまってあります。',
           meaning: {
-            vi: 'Ảnh thì được cất trong ngăn kéo. (nói về chỗ để ảnh, có người đã cất sẵn)'
+            vi: 'Ảnh được cất trong ngăn kéo. (nói về chỗ để ảnh, có người đã cất sẵn)'
           }
         }
       ],
       clozes: [
         {
-          before: '{机|つくえ}の {上|うえ}に メモが {置|お}いて ',
+          before: '{机|つくえ}の{上|うえ}にメモが{置|お}いて',
           answer: 'あります',
           after: '。',
           distractors: ['います', 'おきます', 'しまいます'],
-          meaning: { vi: 'Trên bàn có để sẵn mẩu ghi chú.' }
+          meaning: { vi: 'Trên bàn có để một mẩu giấy ghi chú.' }
         },
         {
-          before: 'カレンダーに {今|こん}{月|げつ}の {予|よ}{定|てい}が ',
+          before: 'カレンダーに{今|こん}{月|げつ}の{予|よ}{定|てい}が',
           answer: '{書|か}いて',
-          after: ' あります。',
-          distractors: ['{書|か}かれて', '{書|か}けて', '{書|か}きて'],
-          meaning: { vi: 'Kế hoạch tháng này được ghi sẵn trên tờ lịch.' }
+          after: 'あります。',
+          distractors: ['{書|か}いた', '{書|か}けて', '{書|か}きて'],
+          meaning: { vi: 'Trên tờ lịch có ghi kế hoạch của tháng này.' }
         },
         {
-          before: 'カレンダーは {壁|かべ}',
+          before: 'カレンダーは{壁|かべ}',
           answer: 'に',
-          after: ' {掛|か}けて あります。',
+          after: '{掛|か}けてあります。',
           distractors: ['を', 'で', 'が'],
           meaning: { vi: 'Tờ lịch được treo trên tường.' }
         }
       ],
       title: { vi: 'Đã được làm sẵn, còn để nguyên đó (V-てあります)' },
       explanation: {
-        vi: 'V-て あります tả trạng thái còn lại bây giờ, là kết quả của việc ai đó đã cố ý làm. Động từ là ngoại động từ (động từ đi với を), nhưng đồ vật trong mẫu này đi với が.\n- N1 (nơi chốn) に N2 (đồ vật) が V-て あります: nói ở đó có gì.\n- N2 (đồ vật) は N1 (nơi chốn) に V-て あります: đồ vật đã là chủ đề, nói nó ở đâu. Không cần nói nơi chốn thì bỏ N1 に.\nSo sánh: {窓|まど}が {閉|し}まって います chỉ nói cửa sổ đang đóng. {窓|まど}が {閉|し}めて あります còn cho biết có người đã đóng nó vì một mục đích nào đó. Khi tả trạng thái như vậy, nội động từ ({閉|し}まります) đi với V-て います, ngoại động từ ({閉|し}めます) đi với V-て あります.'
+        vi: 'V-て あります tả trạng thái hiện tại, là kết quả của việc ai đó đã chủ ý làm từ trước. Động từ là ngoại động từ (động từ đi với を), nhưng đồ vật trong mẫu này đi với が.\n- N1 (nơi chốn) に N2 (đồ vật) が V-て あります: nói ở đó có gì.\n- N2 (đồ vật) は N1 (nơi chốn) に V-て あります: đồ vật đã là chủ đề, nói nó ở đâu. Không cần nói nơi chốn thì bỏ N1 に.\nSo sánh: {窓|まど}が {閉|し}まって います chỉ nói cửa sổ đang đóng. {窓|まど}が {閉|し}めて あります còn cho biết có người đã đóng nó vì một mục đích nào đó. Khi tả trạng thái như vậy, nội động từ ({閉|し}まります) đi với V-て います (bài 29), ngoại động từ ({閉|し}めます) đi với V-て あります.\nしまって あります là động từ しまいます (cất vào) ghép với あります, không phải V-て しまいます ở bài 29.'
       },
       examples: [
         {
-          ja: '{机|つくえ}の {上|うえ}に メモが {置|お}いて あります。',
-          meaning: { vi: 'Trên bàn có để sẵn một mẩu ghi chú.' }
+          ja: '{机|つくえ}の{上|うえ}にメモが{置|お}いてあります。',
+          meaning: { vi: 'Trên bàn có để một mẩu giấy ghi chú.' }
         },
         {
-          ja: 'カレンダーに {今|こん}{月|げつ}の {予|よ}{定|てい}が {書|か}いて あります。',
+          ja: 'カレンダーに{今|こん}{月|げつ}の{予|よ}{定|てい}が{書|か}いてあります。',
           meaning: { vi: 'Trên tờ lịch có ghi kế hoạch của tháng này.' }
         },
         {
-          ja: '{今|こん}{月|げつ}の {予|よ}{定|てい}は カレンダーに {書|か}いて あります。',
-          meaning: { vi: 'Kế hoạch của tháng này thì được ghi trên tờ lịch.' }
+          ja: '{今|こん}{月|げつ}の{予|よ}{定|てい}はカレンダーに{書|か}いてあります。',
+          meaning: { vi: 'Kế hoạch của tháng này có ghi trên tờ lịch.' }
         },
         {
-          ja: '{切|きっ}{符|ぷ}は もう {買|か}って あります。',
-          meaning: { vi: 'Vé thì đã mua sẵn rồi.' }
+          ja: '{切|きっ}{符|ぷ}はもう{買|か}ってあります。',
+          meaning: { vi: 'Vé đã mua sẵn rồi.' }
         }
       ],
       answers: {
         examples: [
           {
-            ja: 'セロテープは どこですか。',
+            ja: 'セロテープはどこですか？',
             meaning: { vi: 'Băng dính ở đâu vậy?' },
             dialogueGroup: 'qa-30-1-1',
             speaker: { name: 'ミラー', gender: 'male' }
           },
           {
-            ja: 'あの {引|ひ}き{出|だ}しに しまって ありますよ。',
-            meaning: { vi: 'Được cất trong ngăn kéo kia đấy.' },
+            ja: 'あの{引|ひ}き{出|だ}しにしまってありますよ。',
+            meaning: { vi: 'Cất trong ngăn kéo kia đấy.' },
             dialogueGroup: 'qa-30-1-1',
             speaker: { name: '佐藤', gender: 'female' }
           }
@@ -402,69 +402,69 @@ export const n4Lesson30: Lesson = {
       pattern: 'V-て おきます',
       flashcardSentences: [
         {
-          ja: '{会|かい}{議|ぎ}の {前|まえ}に、{資|し}{料|りょう}を コピーして おきます。',
-          meaning: { vi: 'Tôi sẽ photo sẵn tài liệu trước cuộc họp.' }
+          ja: '{会|かい}{議|ぎ}の{前|まえ}に、{資|し}{料|りょう}をコピーしておきます。',
+          meaning: { vi: 'Tôi sẽ photocopy sẵn tài liệu trước cuộc họp.' }
         },
         {
-          ja: '{窓|まど}を {開|あ}けて おいて ください。',
+          ja: '{窓|まど}を{開|あ}けておいてください。',
           meaning: { vi: 'Cứ để cửa sổ mở nhé. (cửa sổ đang mở, đừng đóng)' }
         }
       ],
       clozes: [
         {
-          before: '{旅|りょ}{行|こう}の {前|まえ}に、{切|きっ}{符|ぷ}を {買|か}って ',
+          before: '{旅|りょ}{行|こう}の{前|まえ}に、{切|きっ}{符|ぷ}を{買|か}って',
           answer: 'おきます',
           after: '。',
           distractors: ['あります', 'ください', 'います'],
-          meaning: { vi: 'Trước chuyến du lịch, tôi mua sẵn vé.' }
+          meaning: { vi: 'Trước chuyến du lịch, tôi sẽ mua sẵn vé.' }
         },
         {
-          before: 'はさみを {使|つか}ったら、{元|もと}の {所|ところ}に ',
+          before: 'はさみを{使|つか}ったら、{元|もと}の{所|ところ}に',
           answer: '{戻|もど}して',
-          after: ' おいて ください。',
+          after: 'おいてください。',
           distractors: ['{戻|もど}って', '{戻|もど}しって', '{戻|もど}した'],
           meaning: { vi: 'Dùng kéo xong thì hãy để lại chỗ cũ.' }
         },
         {
-          before: '{授|じゅ}{業|ぎょう}の {前|まえ}に ',
-          answer: '{予|よ}{習|しゅう}して',
-          after: ' おきます。',
-          distractors: ['{予|よ}{習|しゅう}し', '{予|よ}{習|しゅう}する', '{予|よ}{習|しゅう}した'],
-          meaning: { vi: 'Trước giờ học, tôi chuẩn bị bài sẵn.' }
+          before: 'あした{会|かい}{議|ぎ}がありますから、いすはこのまま',
+          answer: 'に',
+          after: 'しておいてください。',
+          distractors: ['を', 'が', 'で'],
+          meaning: { vi: 'Ngày mai có cuộc họp nên ghế cứ để nguyên thế này nhé.' }
         }
       ],
       title: { vi: 'Làm sẵn, để nguyên (V-ておきます)' },
       explanation: {
-        vi: 'V-て おきます có ba cách dùng:\n- Làm xong việc cần thiết trước một thời điểm nào đó.\n- Dùng xong thì làm sẵn việc cần thiết cho lần sau, hoặc xử lý tạm thời trước đã.\n- Để nguyên trạng thái đang có, hay gặp ở その ままに して おきます.\nV-て おきます nói về hành động làm trước ({切|きっ}{符|ぷ}を {買|か}って おきます). V-て あります nói về trạng thái sau khi đã làm xong ({切|きっ}{符|ぷ}は もう {買|か}って あります).\nKhi nói chuyện, 〜て おきます rút gọn thành 〜ときます, 〜で おきます thành 〜どきます: {置|お}いて おいて ください → {置|お}いといて ください, {読|よ}んで おきます → {読|よ}んどきます.'
+        vi: 'V-て おきます có ba cách dùng:\n- Làm xong việc cần thiết trước một thời điểm nào đó.\n- Dùng xong thì làm sẵn việc cần thiết cho lần sau, hoặc xử lý tạm thời trước đã.\n- Để nguyên trạng thái đang có, hay gặp ở その ままに して おきます. {窓|まど}を {開|あ}けて おきます cũng có thể là cứ để cửa sổ mở.\nV-て おきます nói về hành động làm trước ({切|きっ}{符|ぷ}を {買|か}って おきます). V-て あります nói về trạng thái sau khi đã làm xong ({切|きっ}{符|ぷ}は もう {買|か}って あります).\nKhác với V-て しまいます (bài 29): V-て しまいます nhấn mạnh làm cho xong hết, V-て おきます nhấn mạnh làm trước để chuẩn bị.\nKhi nói chuyện, 〜て おきます rút gọn thành 〜ときます, 〜で おきます thành 〜どきます: {置|お}いて おいて ください → {置|お}いといて ください, {読|よ}んで おきます → {読|よ}んどきます.'
       },
       examples: [
         {
-          ja: '{旅|りょ}{行|こう}の {前|まえ}に、{切|きっ}{符|ぷ}を {買|か}って おきます。',
+          ja: '{旅|りょ}{行|こう}の{前|まえ}に、{切|きっ}{符|ぷ}を{買|か}っておきます。',
           meaning: { vi: 'Trước chuyến du lịch, tôi sẽ mua sẵn vé.' }
         },
         {
-          ja: 'はさみを {使|つか}ったら、{元|もと}の {所|ところ}に {戻|もど}して おいて ください。',
+          ja: 'はさみを{使|つか}ったら、{元|もと}の{所|ところ}に{戻|もど}しておいてください。',
           meaning: { vi: 'Dùng kéo xong thì hãy để lại chỗ cũ.' }
         },
         {
-          ja: 'あした {会|かい}{議|ぎ}が ありますから、いすは この ままに して おいて ください。',
+          ja: 'あした{会|かい}{議|ぎ}がありますから、いすはこのままにしておいてください。',
           meaning: { vi: 'Ngày mai có cuộc họp nên ghế cứ để nguyên thế này nhé.' }
         }
       ],
       answers: {
         explanation: {
-          vi: 'Muốn hỏi nên làm sẵn việc gì, dùng V-て おいたら いいですか. Trả lời bằng V-て おいて ください.'
+          vi: 'Muốn hỏi nên làm gì để chuẩn bị, dùng V-て おいたら いいですか (V-たら いいですか: bài 26). Trả lời bằng V-て おいて ください.'
         },
         examples: [
           {
-            ja: '{次|つぎ}の {会|かい}{議|ぎ}までに {何|なに}を して おいたら いいですか。',
-            meaning: { vi: 'Trước cuộc họp tới, tôi nên làm sẵn việc gì?' },
+            ja: '{次|つぎ}の{会|かい}{議|ぎ}までに{何|なに}をしておいたらいいですか？',
+            meaning: { vi: 'Trước cuộc họp tới, tôi nên chuẩn bị những gì?' },
             dialogueGroup: 'qa-30-2-1',
             speaker: { name: 'マリア', gender: 'female' }
           },
           {
-            ja: 'この {資|し}{料|りょう}を {読|よ}んで おいて ください。',
-            meaning: { vi: 'Hãy đọc trước tài liệu này.' },
+            ja: 'この{資|し}{料|りょう}を{読|よ}んでおいてください。',
+            meaning: { vi: 'Chị đọc trước tài liệu này nhé.' },
             dialogueGroup: 'qa-30-2-1',
             speaker: { name: '課長', gender: 'male' }
           }
@@ -475,51 +475,55 @@ export const n4Lesson30: Lesson = {
       pattern: 'まだ + affirmative',
       flashcardSentences: [
         {
-          ja: '{子|こ}{供|ども}は まだ {寝|ね}て います。',
-          meaning: { vi: 'Bọn trẻ vẫn còn đang ngủ.' }
+          ja: '{子|こ}どもはまだ{寝|ね}ています。',
+          meaning: { vi: 'Con tôi vẫn đang ngủ.' }
         }
       ],
       clozes: [
         {
           before: '',
           answer: 'まだ',
-          after: ' {雨|あめ}が {降|ふ}っています。',
+          after: '{雨|あめ}が{降|ふ}っています。',
           distractors: ['もう', 'また', 'まで'],
-          meaning: { vi: 'Trời vẫn còn đang mưa.' }
+          meaning: { vi: 'Trời vẫn còn mưa.' }
         },
         {
           before: '',
           answer: 'まだ',
-          after: ' {使|つか}っていますから、その ままに して おいて ください。',
+          after: '{使|つか}っていますから、そのままにしておいてください。',
           distractors: ['もう', 'また', 'あとで'],
-          meaning: { vi: 'Tôi vẫn còn đang dùng nên cứ để nguyên đấy nhé.' }
+          meaning: { vi: 'Tôi vẫn đang dùng nên cứ để nguyên đấy nhé.' }
         },
         {
-          before: 'もう 11{時|じ}ですが、{子|こ}{供|ども}は まだ ',
+          before: 'もう{11|じゅういち}{時|じ}ですが、{子|こ}どもはまだ',
           answer: '{起|お}きています',
           after: '。',
           distractors: ['{起|お}きました', '{起|お}きていません', '{起|お}きませんでした'],
-          meaning: { vi: 'Đã 11 giờ rồi mà bọn trẻ vẫn còn thức.' }
+          meaning: { vi: 'Đã 11 giờ rồi mà con tôi vẫn còn thức.' }
         }
       ],
       title: { vi: 'Vẫn còn (まだ)' },
       explanation: {
-        vi: 'まだ + câu khẳng định (thường là V-て います) nghĩa là "vẫn", "vẫn còn": việc hay trạng thái đó vẫn đang tiếp diễn. Cách dùng này khác với いいえ、まだです, nghĩa là "chưa". {起|お}きて います nghĩa là "đang thức".'
+        vi: 'まだ + câu khẳng định (thường là V-て います, V-て あります) nghĩa là "vẫn", "vẫn còn": việc hay trạng thái đó vẫn đang tiếp diễn. Cách dùng này khác với いいえ、まだです (bài 7), nghĩa là "chưa". {起|お}きて います nghĩa là "đang thức".'
       },
       examples: [
-        { ja: 'まだ {雨|あめ}が {降|ふ}っています。', meaning: { vi: 'Trời vẫn còn mưa.' } }
+        { ja: 'まだ{雨|あめ}が{降|ふ}っています。', meaning: { vi: 'Trời vẫn còn mưa.' } },
+        {
+          ja: 'ポスターはまだ{壁|かべ}にはってあります。',
+          meaning: { vi: 'Tấm áp phích vẫn còn dán trên tường.' }
+        }
       ],
       answers: {
         examples: [
           {
-            ja: '{道|どう}{具|ぐ}を {片|かた}づけましょうか。',
-            meaning: { vi: 'Tôi dọn dụng cụ nhé?' },
+            ja: '{道|どう}{具|ぐ}を{片|かた}づけましょうか？',
+            meaning: { vi: 'Để tôi cất dụng cụ nhé?' },
             dialogueGroup: 'qa-30-3-1',
             speaker: { name: '高橋', gender: 'male' }
           },
           {
-            ja: 'まだ {使|つか}っていますから、その ままに して おいて ください。',
-            meaning: { vi: 'Tôi vẫn còn đang dùng nên cứ để nguyên đấy nhé.' },
+            ja: 'まだ{使|つか}っていますから、そのままにしておいてください。',
+            meaning: { vi: 'Tôi vẫn đang dùng nên cứ để nguyên đấy nhé.' },
             dialogueGroup: 'qa-30-3-1',
             speaker: { name: '渡辺', gender: 'female' }
           }
@@ -530,56 +534,56 @@ export const n4Lesson30: Lesson = {
       pattern: 'N とか、N とか',
       flashcardSentences: [
         {
-          ja: '{休|やす}みの {日|ひ}は {掃|そう}{除|じ}とか {洗|せん}{濯|たく}とかを します。',
+          ja: '{休|やす}みの{日|ひ}は{掃|そう}{除|じ}とか{洗|せん}{濯|たく}とかをします。',
           meaning: {
-            vi: 'Ngày nghỉ tôi làm những việc như dọn dẹp, giặt giũ. (liệt kê ví dụ bằng danh từ, kiểu nói chuyện)'
+            vi: 'Ngày nghỉ tôi dọn dẹp, giặt giũ các thứ. (kể vài ví dụ khi nói chuyện)'
           }
         }
       ],
       clozes: [
         {
-          before: '「どんな スポーツを して いますか。」「テニス',
+          before: '「どんなスポーツをしていますか？」「テニスとかサッカー',
           answer: 'とか',
-          after: ' {水|すい}{泳|えい}とか……。」',
-          distractors: ['など', 'も', 'は'],
-          meaning: { vi: 'Bạn chơi môn thể thao nào? - Như tennis, bơi lội...' }
+          after: 'をしています。」',
+          distractors: ['や', 'と', 'も'],
+          meaning: { vi: 'Bạn chơi môn thể thao nào? - Tôi chơi mấy môn như quần vợt, bóng đá.' }
         },
         {
-          before: '「どんな {料|りょう}{理|り}が {作|つく}れますか。」「カレー',
+          before: '「どんな{料|りょう}{理|り}が{作|つく}れますか？」「カレー',
           answer: 'とか',
-          after: ' てんぷらとか……。」',
+          after: 'てんぷらとか……。」',
           distractors: ['など', 'も', 'は'],
-          meaning: { vi: 'Bạn nấu được món gì? - Như cà ri, tempura...' }
+          meaning: { vi: 'Bạn nấu được món gì? - Mấy món như cà ri, tempura...' }
         },
         {
-          before: 'ビール',
-          answer: 'とか',
-          after: ' ワインとか、いろいろ あります。',
-          distractors: ['など', 'も', 'は'],
-          meaning: { vi: 'Có nhiều thứ như bia, rượu vang...' }
+          before: '{朝|あさ}はパンとか{果|くだ}{物|もの}とか',
+          answer: 'を',
+          after: '{食|た}べます。',
+          distractors: ['が', 'に', 'で'],
+          meaning: { vi: 'Buổi sáng tôi ăn bánh mì, trái cây các thứ.' }
         }
       ],
       title: { vi: 'Kể vài ví dụ (とか)' },
       explanation: {
-        vi: 'とか kể vài ví dụ trong số nhiều thứ, giống や. とか hay dùng khi nói chuyện hơn, và đứng được cả sau danh từ cuối cùng, còn や thì không: テニスや {水|すい}{泳|えい}, nhưng テニスとか {水|すい}{泳|えい}とか. Trợ từ が, を đứng sau とか cuối cùng, を hay được bỏ khi nói chuyện.'
+        vi: 'とか kể vài ví dụ trong số nhiều thứ, giống や (bài 10). とか hay dùng khi nói chuyện hơn, và đứng được cả sau danh từ cuối cùng, còn や thì không: テニスや サッカー, nhưng テニスとか サッカーとか. Trợ từ が, を đứng sau とか cuối cùng, を hay được bỏ khi nói chuyện.'
       },
       examples: [
         {
-          ja: '{引|ひ}き{出|だ}しに はさみとか セロテープとかが {入|い}れて あります。',
-          meaning: { vi: 'Trong ngăn kéo có để sẵn những thứ như kéo, băng dính.' }
+          ja: '{引|ひ}き{出|だ}しに、はさみとかセロテープとかが{入|い}れてあります。',
+          meaning: { vi: 'Trong ngăn kéo có để mấy thứ như kéo, băng dính.' }
         }
       ],
       answers: {
         examples: [
           {
-            ja: 'どんな スポーツを して いますか。',
+            ja: 'どんなスポーツをしていますか？',
             meaning: { vi: 'Bạn chơi môn thể thao nào?' },
             dialogueGroup: 'qa-30-4-1',
             speaker: { name: 'ユキ', gender: 'female' }
           },
           {
-            ja: 'そうですね。テニスとか {水|すい}{泳|えい}とか……。',
-            meaning: { vi: 'Để xem nào. Mấy môn như quần vợt, bơi lội...' },
+            ja: 'そうですね。テニスとかサッカーとか……。',
+            meaning: { vi: 'Để xem nào. Mấy môn như quần vợt, bóng đá...' },
             dialogueGroup: 'qa-30-4-1',
             speaker: { name: 'アレックス', gender: 'male' }
           }
@@ -590,52 +594,52 @@ export const n4Lesson30: Lesson = {
       pattern: 'Trợ từ + も',
       flashcardSentences: [
         {
-          ja: 'きのうは だれとも {話|はな}しませんでした。',
+          ja: 'きのうはだれとも{話|はな}しませんでした。',
           meaning: { vi: 'Hôm qua tôi không nói chuyện với ai cả.' }
         },
         {
-          ja: '{京|きょう}{都|と}にも {友|とも}{達|だち}が います。',
+          ja: '{京|きょう}{都|と}にも{友|とも}{達|だち}がいます。',
           meaning: { vi: 'Ở Kyoto tôi cũng có bạn bè.' }
         }
       ],
       clozes: [
         {
-          before: '{懐|かい}{中|ちゅう}{電|でん}{灯|とう}は スーパー',
+          before: '{懐|かい}{中|ちゅう}{電|でん}{灯|とう}はスーパー',
           answer: 'でも',
-          after: ' {売|う}って います。',
+          after: '{売|う}っています。',
           distractors: ['へも', 'では', 'とも'],
           meaning: { vi: 'Đèn pin thì ở siêu thị cũng có bán.' }
         },
         {
-          before: '{夏|なつ}{休|やす}みは どこ',
+          before: '{夏|なつ}{休|やす}みはどこ',
           answer: 'へも',
-          after: ' {行|い}きません。',
+          after: '{行|い}きません。',
           distractors: ['へ', 'かへ', 'でも'],
           meaning: { vi: 'Nghỉ hè tôi không đi đâu cả.' }
         },
         {
-          before: 'この ことは だれ',
+          before: 'このことはだれ',
           answer: 'にも',
-          after: ' {言|い}わないで ください。',
+          after: '{言|い}わないでください。',
           distractors: ['も', 'がも', 'でも'],
           meaning: { vi: 'Chuyện này xin đừng nói với ai cả.' }
         }
       ],
       title: { vi: 'も đứng sau trợ từ khác' },
       explanation: {
-        vi: 'Khi thêm も vào danh từ đã có trợ từ:\n- が và を bị bỏ: コーヒーを {飲|の}みます → コーヒーも {飲|の}みます.\n- に, で, と, から, まで giữ nguyên, も đứng ngay sau: にも, でも, とも, からも, までも.\n- へ giữ hay bỏ đều được: どこへも hoặc どこも.\nĐi với từ để hỏi và động từ phủ định thì nghĩa là "không ... cả": だれにも, どこへも.'
+        vi: 'Danh từ đã có trợ từ vẫn thêm được も, nghĩa là "cũng" (も: bài 1):\n- が và を bị bỏ: コーヒーを {飲|の}みます → コーヒーも {飲|の}みます.\n- に, で, と, から, まで giữ nguyên, も đứng ngay sau: にも, でも, とも, からも, までも.\n- へ giữ hay bỏ đều được: どこへも hoặc どこも.\nĐi với từ để hỏi và động từ phủ định thì nghĩa là "không ... cả" (bài 5): だれにも, どこへも.\nでも ở đây là で + も (スーパーでも: ở siêu thị cũng), khác với N でも nghĩa là "N hay gì đó" (bài 21).'
       },
       examples: [
         {
-          ja: 'ほかにも いろいろ あります。',
-          meaning: { vi: 'Ngoài ra cũng còn nhiều thứ khác.' }
+          ja: 'ほかにもいろいろあります。',
+          meaning: { vi: 'Ngoài ra còn nhiều thứ khác nữa.' }
         },
         {
-          ja: '{懐|かい}{中|ちゅう}{電|でん}{灯|とう}は スーパーでも {売|う}って います。',
+          ja: '{懐|かい}{中|ちゅう}{電|でん}{灯|とう}はスーパーでも{売|う}っています。',
           meaning: { vi: 'Đèn pin thì ở siêu thị cũng có bán.' }
         },
         {
-          ja: '{夏|なつ}{休|やす}みは どこへも {行|い}きません。',
+          ja: '{夏|なつ}{休|やす}みはどこへも{行|い}きません。',
           meaning: { vi: 'Nghỉ hè tôi không đi đâu cả.' }
         }
       ]

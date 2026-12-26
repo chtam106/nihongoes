@@ -7,11 +7,11 @@
  *
  * The text is read from the running site, with the translations open, never from the data files:
  * a learner agent must not know anything the page does not show, but for the names of the people
- * in a conversation, where the page shows an icon color (both per the user's choice). Edited
- * lessons come from the local server at --url, the others from the live site.
+ * in a conversation, where the page shows an icon color (both per the user's choice). Every
+ * lesson comes from the local server at --url, never from the live site, which lags behind the edits.
  *
  *   pnpm lesson:learners <out-dir> --lesson 14 --url http://localhost:3000
- *   pnpm lesson:learners <out-dir> --lesson 14 --changed 2,14   (default: the lesson itself)
+ *   pnpm lesson:learners <out-dir> --only 2,14               (just these lessons, not 1 to N)
  *   pnpm lesson:learners <out-dir> --lesson 14 --exam-vi vi.txt
  *   pnpm lesson:learners <out-dir> --exercises 26             (its exercises, no browser)
  *   pnpm lesson:learners --encode exam.txt                    (prints an exam file encoded)
@@ -39,7 +39,7 @@ const { values, positionals } = parseArgs({
   options: {
     lesson: { type: 'string' },
     url: { type: 'string', default: 'http://localhost:3000' },
-    changed: { type: 'string' },
+    only: { type: 'string' },
     encode: { type: 'string' },
     'exam-vi': { type: 'string' },
     decode: { type: 'string' },
@@ -381,8 +381,6 @@ function readScreen(): string[] {
     .filter((text) => /[\p{L}\p{N}]/u.test(text));
 }
 
-const LIVE_SITE = 'https://nihongoes.com';
-
 async function screenOf(page: Page, path: string, site: string): Promise<string[]> {
   const open = () => page.goto(new URL(path, site).href, { waitUntil: 'load' });
   let response = await open();
@@ -430,15 +428,17 @@ if (values.decode) {
     screen.map((line) => encode(withWordBreaks(line))).join('\n')
   );
   writeFileSync(join(positionals[0], 'original', `dap-an-${name}`), key.join('\n'));
-} else if (!positionals[0] || !values.lesson) {
-  console.error('Usage: pnpm lesson:learners <out-dir> --lesson N [--exam-vi f]');
+} else if (!positionals[0] || !(values.lesson || values.only)) {
+  console.error('Usage: pnpm lesson:learners <out-dir> (--lesson N | --only 2,14) [--exam-vi f]');
   process.exit(1);
 } else {
   const outDir = positionals[0];
   // Lesson numbers run on from N5 (1-25) to N4 (26-50).
   const all = [...getCourse('n5').lessons, ...getCourse('n4').lessons];
-  const lessons = all.filter((lesson) => lesson.number <= Number(values.lesson));
-  const changed = new Set((values.changed ?? values.lesson).split(',').map(Number));
+  const only = values.only?.split(',').map(Number);
+  const lessons = all.filter(({ number }) =>
+    only ? only.includes(number) : number <= Number(values.lesson)
+  );
   const encode = encoder(all);
   const browser = await chromium
     .launch({ channel: 'chrome' })
@@ -456,12 +456,11 @@ if (values.decode) {
     for (const lesson of lessons) {
       const level = lesson.number > 25 ? 'n4' : 'n5';
       const path = `${base}/${level}/${lesson.id}`;
-      // Only the edited lessons need the local server; the live site has the rest.
-      const site = changed.has(lesson.number) ? values.url : LIVE_SITE;
-      const lines = withSpeakerNames(await screenOf(page, path, site), lesson);
+      const lines = withSpeakerNames(await screenOf(page, path, values.url), lesson);
       // Pages the lesson sends the learner to: its guides, then its reading practice.
       const guides = lesson.grammar.flatMap((point) => (point.link ? [point.link.href] : []));
-      for (const href of new Set(guides)) lines.push(...(await screenOf(page, base + href, site)));
+      for (const href of new Set(guides))
+        lines.push(...(await screenOf(page, base + href, values.url)));
       lines.push(...readingScreens(lesson));
 
       const name = `lesson-${String(lesson.number).padStart(2, '0')}.txt`;

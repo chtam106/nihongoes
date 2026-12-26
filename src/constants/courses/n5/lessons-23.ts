@@ -102,7 +102,7 @@ export const n5Lesson23: Lesson = {
     {
       word: '{故|こ}{障|しょう}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'bị hỏng, trục trặc' }
+      meaning: { vi: 'bị hỏng, trục trặc (máy móc)' }
     },
     {
       word: '{道|みち}',
@@ -157,7 +157,7 @@ export const n5Lesson23: Lesson = {
     {
       word: '{建|たて}{物|もの}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'công trình xây dựng, nhà cửa (nói chung)' }
+      meaning: { vi: 'tòa nhà, công trình xây dựng (nói chung)' }
     },
     {
       word: '{外|がい}{国|こく}{人|じん}{登|とう}{録|ろく}{証|しょう}',
@@ -228,7 +228,7 @@ export const n5Lesson23: Lesson = {
         {
           speakerId: 'miller',
           ja: '{二|ふた}つ{目|め}の{信|しん}{号|ごう}を{右|みぎ}ですね。どうもありがとうございました。',
-          meaning: { vi: 'Rẽ phải ở đèn thứ hai đúng không ạ. Cảm ơn anh nhiều.' }
+          meaning: { vi: 'Rẽ phải ở đèn thứ hai đúng không ạ? Cảm ơn anh nhiều.' }
         },
         {
           speakerId: 'passerby',
@@ -281,7 +281,7 @@ export const n5Lesson23: Lesson = {
           answer: 'の',
           after: 'とき、よく{川|かわ}で{遊|あそ}びました。',
           distractors: ['な', 'だ', 'が'],
-          meaning: { vi: 'Hồi nhỏ, tôi hay chơi ở sông.' }
+          meaning: { vi: 'Hồi nhỏ, tôi hay ra sông chơi.' }
         },
         {
           before: '{日|に}{本|ほん}へ',
@@ -307,7 +307,7 @@ export const n5Lesson23: Lesson = {
         },
         {
           ja: '{子|こ}どものとき、よく{川|かわ}で{遊|あそ}びました。',
-          meaning: { vi: 'Hồi nhỏ, tôi hay chơi ở sông.' }
+          meaning: { vi: 'Hồi nhỏ, tôi hay ra sông chơi.' }
         },
         {
           ja: '{暇|ひま}なとき、{音|おん}{楽|がく}を{聞|き}きます。',
@@ -327,7 +327,7 @@ export const n5Lesson23: Lesson = {
         },
         {
           ja: '{道|みち}がわからないとき、{私|わたし}に{聞|き}いてください。',
-          meaning: { vi: 'Khi không biết đường, hãy hỏi tôi.' }
+          meaning: { vi: 'Khi không biết đường thì cứ hỏi tôi nhé.' }
         }
       ],
       answers: {
@@ -409,7 +409,7 @@ export const n5Lesson23: Lesson = {
       flashcardSentences: [
         {
           ja: '{音|おと}が{小|ちい}さいとき、このボタンを{押|お}します。',
-          meaning: { vi: 'Khi âm thanh nhỏ thì bấm nút này.' }
+          meaning: { vi: 'Khi tiếng nhỏ thì bấm nút này.' }
         }
       ],
       clozes: [
@@ -432,7 +432,7 @@ export const n5Lesson23: Lesson = {
           answer: 'が',
           after: '{暗|くら}いですから、{気|き}をつけてください。',
           distractors: ['を', 'で', 'に'],
-          meaning: { vi: 'Đường tối nên hãy cẩn thận.' }
+          meaning: { vi: 'Đường tối nên anh cẩn thận nhé.' }
         }
       ],
       title: { vi: 'Nói điều mình cảm nhận (N が 〜)' },

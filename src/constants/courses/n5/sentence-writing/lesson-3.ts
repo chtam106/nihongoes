@@ -39,7 +39,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
           ja: 'お{手|て}{洗|あら}いはあそこです。'
         },
         {
-          prompt: { vi: 'Điện thoại ở tầng hai.' },
+          prompt: { vi: 'Điện thoại ở tầng 2.' },
           ja: '{電|でん}{話|わ}は{2|に}{階|かい}です。'
         },
         {
@@ -51,11 +51,11 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
           ja: 'この{靴|くつ}は{3,000|さんぜん}{円|えん}です。'
         },
         {
-          prompt: { vi: 'Phòng họp ở tầng ba.' },
+          prompt: { vi: 'Phòng họp ở tầng 3.' },
           ja: '{会|かい}{議|ぎ}{室|しつ}は{3階|さんがい}です。'
         },
         {
-          prompt: { vi: 'Quầy hàng ở tầng một.' },
+          prompt: { vi: 'Quầy bán hàng ở tầng 1.' },
           ja: '{売|う}り{場|ば}は{1階|いっかい}です。'
         }
       ]
@@ -126,11 +126,11 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
       pattern: 'お + N',
       items: [
         {
-          prompt: { vi: 'Anh Miller là người nước nào? (lịch sự, dùng お国)' },
+          prompt: { vi: 'Anh Miller là người nước nào ạ? (lịch sự, dùng お国)' },
           ja: 'ミラーさんのお{国|くに}はどちらですか？'
         },
         {
-          prompt: { vi: 'Anh/chị là người nước nào? (lịch sự, dùng お国) ...Brazil.' },
+          prompt: { vi: 'Anh/chị là người nước nào ạ? (lịch sự, dùng お国) ...Brazil.' },
           ja: 'お{国|くに}はどちらですか？……ブラジルです。'
         },
         {
@@ -170,7 +170,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
       ja: 'お{願|ねが}いします。'
     },
     {
-      prompt: { vi: 'Xin lỗi. / Làm phiền.' },
+      prompt: { vi: 'Xin lỗi. / Làm phiền anh/chị.' },
       ja: 'すみません。'
     },
     {

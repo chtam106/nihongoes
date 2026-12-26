@@ -32,7 +32,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
           ja: '{今|こん}{晩|ばん}のコンサートのチケットがあります。'
         },
         {
-          prompt: { vi: 'Anh Alex có hiểu chữ Hán không?' },
+          prompt: { vi: 'Anh Alex có biết chữ Hán không? (dùng わかります)' },
           ja: 'アレックスさんは{漢|かん}{字|じ}がわかりますか？'
         },
         {
@@ -52,7 +52,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
           ja: '{妻|つま}は{絵|え}が{上|じょう}{手|ず}です。'
         },
         {
-          prompt: { vi: 'Tôi viết chữ kém.' },
+          prompt: { vi: 'Tôi viết chữ xấu. (dùng 下手)' },
           ja: '{私|わたし}は{字|じ}が{下|へ}{手|た}です。'
         },
         {
@@ -94,7 +94,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
           ja: 'どんなスポーツが{好|す}きですか？'
         },
         {
-          prompt: { vi: 'Bạn thích loại món ăn nào?' },
+          prompt: { vi: 'Bạn thích món gì? (dùng どんな)' },
           ja: 'どんな{料|りょう}{理|り}が{好|す}きですか？'
         },
         {
@@ -134,7 +134,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
           ja: '{歌|か}{舞|ぶ}{伎|き}があまり{好|す}きじゃありません。'
         },
         {
-          prompt: { vi: 'Tôi hoàn toàn không hiểu chữ katakana. (dùng が)' },
+          prompt: { vi: 'Tôi hoàn toàn không biết chữ katakana. (dùng わかります, が)' },
           ja: 'カタカナが{全|ぜん}{然|ぜん}わかりません。'
         }
       ]
@@ -184,7 +184,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
           ja: 'どうして{車|くるま}を{買|か}いませんか？……お{金|かね}がありませんから。'
         },
         {
-          prompt: { vi: 'Sao ngày nào anh cũng bận? ...Vì tối nào tôi cũng có việc làm thêm.' },
+          prompt: { vi: 'Sao ngày nào anh cũng bận? ...Vì tối nào tôi cũng có ca làm thêm.' },
           ja: 'どうして{毎|まい}{日|にち}{忙|いそが}しいですか？……{毎|まい}{晩|ばん}アルバイトがありますから。'
         }
       ]
@@ -192,7 +192,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'Hãy cho tôi mượn.' },
+      prompt: { vi: 'Cho tôi mượn với.' },
       ja: '{貸|か}してください。'
     },
     {

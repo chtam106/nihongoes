@@ -17,6 +17,13 @@ export function isPositionCardId(id: string): boolean {
  * a published word is respelled (かばん -> 鞄) or moves to another lesson.
  */
 export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
+  'grammar:n4:31:来年日本へ留学しようと思っています。':
+    'grammar:n4:31:来年、日本へ留学しようと思っています。',
+  'grammar:n4:31:今夜はお酒を飲まないつもりです。':
+    'grammar:n4:31:今晩はお酒を飲まないつもりです。',
+  'grammar:n4:31:来年車を買うつもりです。': 'grammar:n4:31:来年、車を買うつもりです。',
+  'grammar:n4:31:来月結婚する予定です。': 'grammar:n4:31:来月、結婚する予定です。',
+  'grammar:n4:30:子供はまだ寝ています。': 'grammar:n4:30:子どもはまだ寝ています。',
   'n4:30:それで私も揃えなきゃ。': 'n4:30:私も準備しておかないと。',
   'grammar:n4:30:休みの日は掃除とか洗濯とかします。':
     'grammar:n4:30:休みの日は掃除とか洗濯とかをします。',
@@ -113,6 +120,10 @@ export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
   'grammar:n4:26:かぜを引いたんです。': 'grammar:n4:26:熱があるんです。',
   'grammar:n4:26:魚はあまり食べないんです。': 'grammar:n4:26:魚はあまり好きじゃないんです。',
   'n4:28:自分': 'n4:27:自分',
+  'n4:29:お先にどうぞ': 'n4:29:お先にどうぞ。',
+  'n4:29:よかった': 'n4:29:ああ、よかった。',
+  'n4:29:覚えていません': 'n4:29:覚えていません。',
+  'grammar:n4:29:それは困りましたね。': 'grammar:n4:29:それは大変ですね。',
   'grammar:n4:28:いいえ。運転するときは、電話をしません。':
     'grammar:n4:28:ガムをかみながら運転します。',
   'grammar:n4:28:たいてい本を読んでいます。': 'grammar:n4:28:休みの日はたいてい本を読んでいます。',

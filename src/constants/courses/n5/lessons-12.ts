@@ -178,7 +178,7 @@ export const n5Lesson12: Lesson = {
     {
       word: 'てんぷら',
       partOfSpeech: 'noun',
-      meaning: { vi: 'tempura, hải sản và rau chiên tẩm bột' }
+      meaning: { vi: 'tempura (hải sản, rau củ tẩm bột chiên)' }
     },
     {
       word: '{豚|ぶた}{肉|にく}',
@@ -276,7 +276,7 @@ export const n5Lesson12: Lesson = {
         {
           speakerId: 'lin',
           ja: 'お{帰|かえ}りなさい。{北|ほっ}{海|かい}{道|どう}はどうでしたか？',
-          meaning: { vi: 'Anh về rồi đấy à. Hokkaido thế nào?' }
+          meaning: { vi: 'Bạn về rồi đấy à. Hokkaido thế nào?' }
         },
         {
           speakerId: 'ken',
@@ -351,12 +351,12 @@ export const n5Lesson12: Lesson = {
         {
           speakerId: 'lin',
           ja: '{果|くだ}{物|もの}の{中|なか}で{何|なに}がいちばん{好|す}きですか？',
-          meaning: { vi: 'Trong các loại hoa quả, anh thích loại nào nhất?' }
+          meaning: { vi: 'Trong các loại hoa quả, bạn thích loại nào nhất?' }
         },
         {
           speakerId: 'ken',
           ja: 'りんごがいちばん{好|す}きです。{甘|あま}いですから。リンさんは？',
-          meaning: { vi: 'Tôi thích táo nhất. Vì nó ngọt. Còn chị Lin?' }
+          meaning: { vi: 'Tôi thích táo nhất. Vì nó ngọt. Còn bạn?' }
         },
         {
           speakerId: 'lin',
@@ -366,7 +366,7 @@ export const n5Lesson12: Lesson = {
         {
           speakerId: 'ken',
           ja: 'そうですか。みかんとレモンとどちらが{好|す}きですか？',
-          meaning: { vi: 'Thế à. Quýt và chanh, chị thích loại nào hơn?' }
+          meaning: { vi: 'Vậy à. Quýt và chanh, bạn thích loại nào hơn?' }
         },
         {
           speakerId: 'lin',
@@ -376,12 +376,12 @@ export const n5Lesson12: Lesson = {
         {
           speakerId: 'ken',
           ja: 'じゃ、みかんを{買|か}いましょう。{大|おお}きいのと{小|ちい}さいのとどちらがいいですか？',
-          meaning: { vi: 'Vậy mình mua quýt nhé. Chị thích quả to hay quả nhỏ hơn?' }
+          meaning: { vi: 'Vậy mình mua quýt nhé. Bạn thích quả to hay quả nhỏ?' }
         },
         {
           speakerId: 'lin',
           ja: '{小|ちい}さいのがいいです。',
-          meaning: { vi: 'Tôi thích quả nhỏ hơn.' }
+          meaning: { vi: 'Tôi thích quả nhỏ.' }
         }
       ]
     }
@@ -673,7 +673,7 @@ export const n5Lesson12: Lesson = {
           },
           {
             ja: '{海|うみ}と{山|やま}とどちらが{好|す}きですか？',
-            meaning: { vi: 'Anh/Chị thích biển hay núi hơn?' },
+            meaning: { vi: 'Bạn thích biển hay núi hơn?' },
 
             dialogueGroup: 'qa-12-4-2',
             speaker: { name: 'トム', gender: 'male' }
@@ -749,7 +749,7 @@ export const n5Lesson12: Lesson = {
           },
           {
             ja: '{家|か}{族|ぞく}でだれがいちばん{料|りょう}{理|り}が{上|じょう}{手|ず}ですか？',
-            meaning: { vi: 'Trong gia đình anh/chị, ai nấu ăn giỏi nhất?' },
+            meaning: { vi: 'Trong gia đình anh, ai nấu ăn giỏi nhất?' },
 
             dialogueGroup: 'qa-12-5-2',
             speaker: { name: 'リン', gender: 'female' }

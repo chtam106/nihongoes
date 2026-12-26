@@ -11,7 +11,7 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting = {
           ja: '{広|ひろ}い{部|へ}{屋|や}が{欲|ほ}しいです。'
         },
         {
-          prompt: { vi: 'Anh có muốn có xe mới không? ...Không, tôi không muốn.' },
+          prompt: { vi: 'Anh có muốn một chiếc xe mới không? ...Không, tôi không muốn.' },
           ja: '{新|あたら}しい{車|くるま}が{欲|ほ}しいですか？……いいえ、{欲|ほ}しくないです。'
         },
         {
@@ -141,7 +141,7 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting = {
       ja: 'おなかがすきました。'
     },
     {
-      prompt: { vi: 'Vâng, làm vậy đi.' },
+      prompt: { vi: 'Vậy đi. (đồng ý với lời đề nghị)' },
       ja: 'そうしましょう。'
     },
     {
@@ -161,7 +161,7 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting = {
       ja: '{少|しょう}{々|しょう}お{待|ま}ちください。'
     },
     {
-      prompt: { vi: 'Hết 1.680 yen ạ. (nhân viên nói với khách)' },
+      prompt: { vi: 'Hết 1.680 yên ạ. (nhân viên nói với khách)' },
       ja: '{1,680|せんろっぴゃくはちじゅう}{円|えん}でございます。'
     },
     {

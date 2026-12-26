@@ -228,7 +228,7 @@ export const n4Lesson28: Lesson = {
     {
       word: 'お{知|し}らせ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thông báo' }
+      meaning: { vi: 'bản thông báo, tin thông báo' }
     },
     {
       word: '{参|さん}{加|か}します',
@@ -557,7 +557,7 @@ export const n4Lesson28: Lesson = {
           },
           {
             ja: 'たいていゲームをしています。',
-            meaning: { vi: 'Thông thường thì tôi chơi game.' },
+            meaning: { vi: 'Tôi thường chơi game.' },
             dialogueGroup: 'qa-28-2-1',
             speaker: { name: 'ケン', gender: 'male' }
           }

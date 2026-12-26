@@ -6,7 +6,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       pattern: 'N1 は N2 です',
       items: [
         {
-          prompt: { vi: 'Tôi là học sinh.' },
+          prompt: { vi: 'Tôi là sinh viên.' },
           ja: '{私|わたし}は{学|がく}{生|せい}です。'
         },
         {
@@ -56,7 +56,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       pattern: 'N1 は N2 ですか',
       items: [
         {
-          prompt: { vi: 'Chị Lin là học sinh phải không?' },
+          prompt: { vi: 'Chị Lin là sinh viên phải không?' },
           ja: 'リンさんは{学|がく}{生|せい}ですか？'
         },
         {
@@ -83,11 +83,11 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       pattern: 'N も',
       items: [
         {
-          prompt: { vi: 'Tôi cũng là học sinh.' },
+          prompt: { vi: 'Tôi cũng là sinh viên.' },
           ja: '{私|わたし}も{学|がく}{生|せい}です。'
         },
         {
-          prompt: { vi: 'Chúng tôi cũng là học sinh.' },
+          prompt: { vi: 'Chúng tôi cũng là sinh viên.' },
           ja: '{私|わたし}たちも{学|がく}{生|せい}です。'
         },
         {
@@ -137,7 +137,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
           ja: 'あの{人|ひと}はだれですか？'
         },
         {
-          prompt: { vi: 'Vị kia là ai? (lịch sự)' },
+          prompt: { vi: 'Vị kia là ai ạ? (lịch sự)' },
           ja: 'あの{方|かた}はどなたですか？'
         },
         {
@@ -149,7 +149,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
           ja: 'あの{方|かた}はやまだ{先|せん}{生|せい}です。'
         },
         {
-          prompt: { vi: 'Vị kia là ai? (lịch sự) ...Là anh Wang.' },
+          prompt: { vi: 'Vị kia là ai ạ? (lịch sự) ...Là anh Wang.' },
           ja: 'あの{方|かた}はどなたですか？……ワンさんです。'
         }
       ]
@@ -159,15 +159,15 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: { vi: 'Bé Yuki bao nhiêu tuổi?' },
+          prompt: { vi: 'Bé Yuki mấy tuổi?' },
           ja: 'ゆきちゃんは{何|なん}{歳|さい}ですか？'
         },
         {
-          prompt: { vi: 'Anh/chị bao nhiêu tuổi? (lịch sự)' },
+          prompt: { vi: 'Anh/chị bao nhiêu tuổi ạ? (lịch sự)' },
           ja: 'おいくつですか？'
         },
         {
-          prompt: { vi: 'Cậu Taro mấy tuổi? (dùng くん) ...6 tuổi.' },
+          prompt: { vi: 'Bé Taro mấy tuổi? (dùng くん) ...6 tuổi.' },
           ja: 'たろう{君|くん}は{何|なん}{歳|さい}ですか？……{6|ろく}{歳|さい}です。'
         },
         {
@@ -175,7 +175,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
           ja: 'ミラーさんはおいくつですか？……{28歳|にじゅうはっさい}です。'
         },
         {
-          prompt: { vi: 'Người kia bao nhiêu tuổi? (thường)' },
+          prompt: { vi: 'Người kia bao nhiêu tuổi? (hỏi bình thường)' },
           ja: 'あの{人|ひと}は{何|なん}{歳|さい}ですか？'
         }
       ]
@@ -188,7 +188,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
           ja: 'あの{人|ひと}はミラーさんです。'
         },
         {
-          prompt: { vi: 'Tôi là Alex. (không dùng さん với mình)' },
+          prompt: { vi: 'Tôi là Alex. (không thêm さん vào tên mình)' },
           ja: '{私|わたし}はアレックスです。'
         },
         {
@@ -196,7 +196,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
           ja: 'ゆきちゃんは{日|に}{本|ほん}{人|じん}です。'
         },
         {
-          prompt: { vi: 'Cậu Taro là người Nhật. (dùng くん)' },
+          prompt: { vi: 'Bé Taro là người Nhật. (dùng くん)' },
           ja: 'たろう{君|くん}は{日|に}{本|ほん}{人|じん}です。'
         },
         {
@@ -208,7 +208,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'Rất hân hạnh được gặp bạn. (lần đầu gặp)' },
+      prompt: { vi: 'Rất vui được gặp bạn. (lần đầu gặp)' },
       ja: 'はじめまして。'
     },
     {

@@ -22,7 +22,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
           ja: 'ジョギングをして、シャワーを{浴|あ}びて、お{茶|ちゃ}を{飲|の}みます。'
         },
         {
-          prompt: { vi: 'Tôi tham quan chùa, đến đền, rồi uống trà.' },
+          prompt: { vi: 'Tôi tham quan chùa, đi đền, rồi uống trà.' },
           ja: 'お{寺|てら}を{見|けん}{学|がく}して、{神|じん}{社|じゃ}へ{行|い}って、お{茶|ちゃ}を{飲|の}みます。'
         },
         {
@@ -80,7 +80,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
           ja: 'このお{寺|てら}は{静|しず}かで、とてもきれいです。'
         },
         {
-          prompt: { vi: 'Tom là sinh viên và giỏi tiếng Nhật.' },
+          prompt: { vi: 'Tom là sinh viên, giỏi tiếng Nhật.' },
           ja: 'トムさんは{学|がく}{生|せい}で、{日|に}{本|ほん}{語|ご}が{上|じょう}{手|ず}です。'
         }
       ]
@@ -130,7 +130,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
           ja: '{田|た}{中|なか}さんは{足|あし}が{長|なが}いです。'
         },
         {
-          prompt: { vi: 'Osaka đồ ăn ngon.' },
+          prompt: { vi: 'Osaka thì đồ ăn ngon.' },
           ja: '{大|おお}{阪|さか}は{食|た}べ{物|もの}がおいしいです。'
         }
       ]
@@ -217,7 +217,7 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       ja: 'すごいですね。'
     },
     {
-      prompt: { vi: 'Không, còn kém lắm. (khiêm tốn khi được khen)' },
+      prompt: { vi: 'Không, tôi còn kém lắm. (khiêm tốn khi được khen)' },
       ja: 'いいえ、まだまだです。'
     },
     {

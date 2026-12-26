@@ -61,7 +61,7 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
       pattern: 'N1 に N2 を あげます',
       items: [
         {
-          prompt: { vi: 'Tôi đã tặng hoa cho anh/chị Yamada.' },
+          prompt: { vi: 'Tôi đã tặng hoa cho anh Yamada.' },
           ja: '{山|やま}{田|だ}さんに{花|はな}をあげました。'
         },
         {
@@ -86,7 +86,7 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
       pattern: 'N1 に / から N2 を もらいます',
       items: [
         {
-          prompt: { vi: 'Tôi đã nhận hoa từ anh/chị Yamada. (dùng に)' },
+          prompt: { vi: 'Tôi đã được anh Yamada tặng hoa. (dùng に)' },
           ja: '{山|やま}{田|だ}さんに{花|はな}をもらいました。'
         },
         {
@@ -98,7 +98,7 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
           ja: '{先|せん}{生|せい}に{日|に}{本|ほん}{語|ご}を{習|なら}います。'
         },
         {
-          prompt: { vi: 'Tôi đã vay tiền từ ngân hàng.' },
+          prompt: { vi: 'Tôi đã vay tiền ngân hàng.' },
           ja: '{銀|ぎん}{行|こう}からお{金|かね}を{借|か}りました。'
         },
         {
@@ -111,7 +111,7 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
       pattern: 'もう V ました',
       items: [
         {
-          prompt: { vi: 'Tôi đã gửi hành lý rồi.' },
+          prompt: { vi: 'Tôi đã gửi kiện hàng rồi.' },
           ja: 'もう{荷|に}{物|もつ}を{送|おく}りました。'
         },
         {
@@ -123,11 +123,11 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
           ja: 'もう{晩|ばん}ごはんを{食|た}べましたか？……はい、もう{食|た}べました。'
         },
         {
-          prompt: { vi: 'Làm bài tập chưa? ...Chưa.' },
+          prompt: { vi: 'Bạn làm bài tập chưa? ...Chưa.' },
           ja: 'もう{宿|しゅく}{題|だい}をしましたか？……いいえ、まだです。'
         },
         {
-          prompt: { vi: 'Anh gửi báo cáo chưa? ...Chưa. Bây giờ tôi gửi. (dùng これから)' },
+          prompt: { vi: 'Anh gửi báo cáo chưa? ...Chưa. Bây giờ tôi gửi đây. (dùng これから)' },
           ja: 'もうレポートを{送|おく}りましたか？……いいえ、まだです。これから{送|おく}ります。'
         },
         {

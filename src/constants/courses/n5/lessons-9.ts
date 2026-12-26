@@ -173,7 +173,7 @@ export const n5Lesson9: Lesson = {
     {
       word: '{夫|おっと}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'chồng của tôi (cũng nói しゅじん)' }
+      meaning: { vi: 'chồng tôi (cũng nói しゅじん)' }
     },
     {
       word: '{奥|おく}さん',
@@ -238,7 +238,7 @@ export const n5Lesson9: Lesson = {
     {
       word: '{貸|か}してください。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Hãy cho tôi mượn.' }
+      meaning: { vi: 'Cho tôi mượn với.' }
     },
     {
       word: 'いいですよ。',
@@ -289,7 +289,7 @@ export const n5Lesson9: Lesson = {
         {
           speakerId: 'tom',
           ja: 'ユキさん、{歌|か}{舞|ぶ}{伎|き}が{好|す}きですか？',
-          meaning: { vi: 'Yuki, chị có thích kabuki không?' }
+          meaning: { vi: 'Yuki, bạn có thích kabuki không?' }
         },
         {
           speakerId: 'yuki',
@@ -299,12 +299,12 @@ export const n5Lesson9: Lesson = {
         {
           speakerId: 'tom',
           ja: '{土|ど}{曜|よう}{日|び}のチケットがあります。いっしょにいかがですか？',
-          meaning: { vi: 'Tôi có vé thứ bảy. Chị đi cùng tôi nhé?' }
+          meaning: { vi: 'Tôi có vé xem hôm thứ bảy. Bạn đi cùng tôi nhé?' }
         },
         {
           speakerId: 'yuki',
           ja: 'ああ、{土|ど}{曜|よう}{日|び}はちょっと……。',
-          meaning: { vi: 'À, thứ bảy thì hơi...' }
+          meaning: { vi: 'À, thứ bảy thì hơi khó...' }
         },
         {
           speakerId: 'tom',
@@ -314,7 +314,7 @@ export const n5Lesson9: Lesson = {
         {
           speakerId: 'yuki',
           ja: '{残|ざん}{念|ねん}ですが、アルバイトがありますから。また{今|こん}{度|ど}お{願|ねが}いします。',
-          meaning: { vi: 'Tiếc quá, tôi có việc làm thêm. Hẹn anh lần sau vậy.' }
+          meaning: { vi: 'Tiếc quá, tôi có ca làm thêm. Hẹn bạn lần sau vậy.' }
         }
       ]
     },
@@ -379,13 +379,13 @@ export const n5Lesson9: Lesson = {
         {
           speakerId: 'mai',
           ja: 'はい、{好|す}きですが、{下|へ}{手|た}です。{漢|かん}{字|じ}も{下|へ}{手|た}です。',
-          meaning: { vi: 'Có, tôi thích nhưng vẽ kém. Chữ Hán tôi viết cũng kém.' }
+          meaning: { vi: 'Có, tôi thích nhưng vẽ kém. Chữ Hán tôi viết cũng xấu.' }
         },
         {
           speakerId: 'alex',
           ja: '{私|わたし}もです。ひらがなはよくわかりますが、{漢|かん}{字|じ}は{全|ぜん}{然|ぜん}わかりません。',
           meaning: {
-            vi: 'Tôi cũng vậy. Hiragana thì tôi hiểu rõ, nhưng chữ Hán thì chẳng hiểu gì cả.'
+            vi: 'Tôi cũng vậy. Hiragana thì tôi nắm rõ, nhưng chữ Hán thì chẳng biết gì cả.'
           }
         }
       ]
@@ -453,7 +453,7 @@ export const n5Lesson9: Lesson = {
         examples: [
           {
             ja: 'お{酒|さけ}が{好|す}きですか？',
-            meaning: { vi: 'Anh/Chị có thích rượu không?' },
+            meaning: { vi: 'Chị có thích rượu không?' },
 
             dialogueGroup: 'qa-9-1-1',
             speaker: { name: '鈴木', gender: 'male' }
@@ -499,7 +499,7 @@ export const n5Lesson9: Lesson = {
           answer: '{好|す}きです',
           after: '。」',
           distractors: ['{嫌|きら}いです', '{好|す}きじゃありません', '{上|じょう}{手|ず}です'],
-          meaning: { vi: 'Bạn thích loại món ăn nào? - Tôi thích món Nhật.' }
+          meaning: { vi: 'Bạn thích món gì? - Tôi thích món Nhật.' }
         }
       ],
       title: { vi: 'Thích loại ~ nào?' },
@@ -513,7 +513,7 @@ export const n5Lesson9: Lesson = {
         examples: [
           {
             ja: 'どんなスポーツが{好|す}きですか？',
-            meaning: { vi: 'Anh/Chị thích môn thể thao nào?' },
+            meaning: { vi: 'Bạn thích môn thể thao nào?' },
 
             dialogueGroup: 'qa-9-2-1',
             speaker: { name: 'ユキ', gender: 'female' }
@@ -541,7 +541,7 @@ export const n5Lesson9: Lesson = {
         },
         {
           ja: '{漢|かん}{字|じ}が{全|ぜん}{然|ぜん}わかりません。',
-          meaning: { vi: 'Tôi hoàn toàn không hiểu chữ Hán.' }
+          meaning: { vi: 'Tôi hoàn toàn không biết chữ Hán.' }
         }
       ],
 
@@ -602,7 +602,7 @@ export const n5Lesson9: Lesson = {
         },
         {
           ja: 'お{金|かね}が{全|ぜん}{然|ぜん}ありません。',
-          meaning: { vi: 'Tôi hoàn toàn không có tiền.' }
+          meaning: { vi: 'Tôi không có đồng nào cả.' }
         }
       ]
     },
@@ -636,7 +636,7 @@ export const n5Lesson9: Lesson = {
           after: '。」',
           distractors: ['が', 'ね', 'よ'],
           meaning: {
-            vi: 'Bạn có đọc báo mỗi sáng không? - Không, tôi không đọc. Vì tôi không có thời gian.'
+            vi: 'Bạn có đọc báo mỗi sáng không? - Không, tôi không đọc. Tôi không có thời gian.'
           }
         }
       ],
@@ -654,14 +654,14 @@ export const n5Lesson9: Lesson = {
         examples: [
           {
             ja: '{毎|まい}{朝|あさ}、{新|しん}{聞|ぶん}を{読|よ}みますか？',
-            meaning: { vi: 'Anh/Chị có đọc báo mỗi sáng không?' },
+            meaning: { vi: 'Anh có đọc báo mỗi sáng không?' },
 
             dialogueGroup: 'qa-9-4-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'いいえ、{読|よ}みません。{時|じ}{間|かん}がありませんから。',
-            meaning: { vi: 'Không, tôi không đọc. Vì tôi không có thời gian.' },
+            meaning: { vi: 'Không, tôi không đọc. Tôi không có thời gian.' },
 
             dialogueGroup: 'qa-9-4-1',
             speaker: { name: 'ミラー', gender: 'male' }
@@ -687,7 +687,7 @@ export const n5Lesson9: Lesson = {
           answer: 'どうして',
           after: '{朝|あさ}、{新|しん}{聞|ぶん}を{読|よ}みませんか？',
           distractors: ['どう', 'どんな', 'どこ'],
-          meaning: { vi: 'Tại sao bạn không đọc báo buổi sáng?' }
+          meaning: { vi: 'Tại sao buổi sáng bạn không đọc báo?' }
         },
         {
           before: '「{今日|きょう}は{早|はや}く{帰|かえ}ります。」「',
@@ -715,7 +715,7 @@ export const n5Lesson9: Lesson = {
         examples: [
           {
             ja: 'どうして{朝|あさ}、{新|しん}{聞|ぶん}を{読|よ}みませんか？',
-            meaning: { vi: 'Tại sao anh/chị không đọc báo buổi sáng?' },
+            meaning: { vi: 'Tại sao buổi sáng anh không đọc báo?' },
 
             dialogueGroup: 'qa-9-5-1',
             speaker: { name: '佐藤', gender: 'female' }

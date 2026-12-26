@@ -22,7 +22,7 @@ export const n5Lesson25: Lesson = {
     {
       word: '{年|とし}を{取|と}ります',
       partOfSpeech: 'verb',
-      meaning: { vi: 'già đi, có thêm tuổi' }
+      meaning: { vi: 'già đi, thêm tuổi' }
     },
     {
       word: '{足|た}ります',
@@ -144,7 +144,7 @@ export const n5Lesson25: Lesson = {
         {
           speakerId: 'yamada',
           ja: 'そうですか。{寂|さび}しくなりますね。',
-          meaning: { vi: 'Thế à. Sẽ buồn lắm đây.' }
+          meaning: { vi: 'Vậy à. Sẽ buồn lắm đây.' }
         },
         {
           speakerId: 'miller',
@@ -166,7 +166,7 @@ export const n5Lesson25: Lesson = {
         {
           speakerId: 'yamada',
           ja: '{大|おお}{阪|さか}へ{行|い}っても、{頑|がん}{張|ば}ってください。',
-          meaning: { vi: 'Dù chuyển đến Osaka, anh vẫn cố gắng nhé.' }
+          meaning: { vi: 'Đến Osaka rồi anh cũng cố gắng nhé.' }
         },
         {
           speakerId: 'miller',
@@ -226,7 +226,7 @@ export const n5Lesson25: Lesson = {
         },
         {
           ja: '{休|やす}みだったら、{映|えい}{画|が}を{見|み}に{行|い}きます。',
-          meaning: { vi: 'Nếu là ngày nghỉ thì tôi đi xem phim.' }
+          meaning: { vi: 'Nếu được nghỉ thì tôi đi xem phim.' }
         }
       ],
       clozes: [
@@ -260,7 +260,7 @@ export const n5Lesson25: Lesson = {
       examples: [
         {
           ja: 'チャンスがあったら、{留|りゅう}{学|がく}したいです。',
-          meaning: { vi: 'Nếu có cơ hội, tôi muốn du học.' }
+          meaning: { vi: 'Nếu có cơ hội, tôi muốn đi du học.' }
         },
         {
           ja: '{田|いな}{舎|か}へ{帰|かえ}ったら、おじいちゃんに{会|あ}います。',
@@ -281,7 +281,7 @@ export const n5Lesson25: Lesson = {
         },
         {
           ja: '{休|やす}みだったら、{映|えい}{画|が}を{見|み}に{行|い}きます。',
-          meaning: { vi: 'Nếu là ngày nghỉ thì tôi đi xem phim.' }
+          meaning: { vi: 'Nếu được nghỉ thì tôi đi xem phim.' }
         }
       ]
     },
@@ -290,12 +290,12 @@ export const n5Lesson25: Lesson = {
       flashcardSentences: [
         {
           ja: '{雨|あめ}が{降|ふ}っても、{行|い}きます。',
-          meaning: { vi: 'Dù trời mưa tôi cũng đi.' }
+          meaning: { vi: 'Dù trời mưa tôi vẫn đi.' }
         },
         { ja: '{安|やす}くても、{買|か}いません。', meaning: { vi: 'Dù rẻ tôi cũng không mua.' } },
         {
           ja: '{日|にち}{曜|よう}{日|び}でも、{働|はたら}きます。',
-          meaning: { vi: 'Dù là chủ nhật tôi cũng làm việc.' }
+          meaning: { vi: 'Dù là chủ nhật tôi vẫn làm việc.' }
         },
         {
           ja: '{説|せつ}{明|めい}しなくても、わかります。',
@@ -333,7 +333,7 @@ export const n5Lesson25: Lesson = {
       examples: [
         {
           ja: '{薬|くすり}を{飲|の}んでも、{元|げん}{気|き}になりません。',
-          meaning: { vi: 'Dù uống thuốc, tôi vẫn không khỏe lại.' }
+          meaning: { vi: 'Dù đã uống thuốc, tôi vẫn không khỏe lại.' }
         },
         {
           ja: 'このカメラは{高|たか}くても、{買|か}いたいです。',
@@ -353,7 +353,7 @@ export const n5Lesson25: Lesson = {
         },
         {
           ja: '{日|にち}{曜|よう}{日|び}でも、{働|はたら}きます。',
-          meaning: { vi: 'Dù là chủ nhật tôi cũng làm việc.' }
+          meaning: { vi: 'Dù là chủ nhật tôi vẫn làm việc.' }
         }
       ],
       answers: {
@@ -556,17 +556,17 @@ export const n5Lesson25: Lesson = {
           answer: '{話|はな}すこと',
           after: 'は{難|むずか}しくないです。',
           distractors: ['{話|はな}しますこと', '{話|はな}してこと', '{話|はな}すもの'],
-          meaning: { vi: 'Nói tiếng Nhật thì không khó.' }
+          meaning: { vi: 'Nói tiếng Nhật không khó.' }
         },
         {
           before: '{毎|まい}{朝|あさ}、{散|さん}{歩|ぽ}すること',
           answer: 'は',
           after: '{体|からだ}にいいです。',
           distractors: ['を', 'に', 'で'],
-          meaning: { vi: 'Đi dạo mỗi sáng thì tốt cho sức khỏe.' }
+          meaning: { vi: 'Đi dạo mỗi sáng tốt cho sức khỏe.' }
         }
       ],
-      title: { vi: 'Hóa danh từ (〜こと)' },
+      title: { vi: 'Danh từ hóa động từ (〜こと)' },
       explanation: {
         vi: 'Thể thường + こと biến một cụm động từ thành danh từ, giống "việc ..." trong tiếng Việt, nên có thể gắn trợ từ và đứng ở chỗ của danh từ. Bạn đã gặp cách này ở 〜ことが できます và {趣|しゅ}{味|み}は 〜ことです (bài 18).'
       },
@@ -578,7 +578,7 @@ export const n5Lesson25: Lesson = {
         },
         {
           ja: '{毎|まい}{朝|あさ}、{散|さん}{歩|ぽ}することは{体|からだ}にいいです。',
-          meaning: { vi: 'Đi dạo mỗi sáng thì tốt cho sức khỏe.' }
+          meaning: { vi: 'Đi dạo mỗi sáng tốt cho sức khỏe.' }
         }
       ]
     }

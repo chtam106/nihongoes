@@ -87,7 +87,7 @@ export const n5Lesson15SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-ています (occupation)',
       items: [
         {
-          prompt: { vi: 'Bố tôi làm quần áo ở nhà máy.' },
+          prompt: { vi: 'Bố tôi may quần áo ở nhà máy. (dùng 作ります)' },
           ja: '{父|ちち}は{工|こう}{場|じょう}で{服|ふく}を{作|つく}っています。'
         },
         {
@@ -141,11 +141,11 @@ export const n5Lesson15SentenceWriting: LessonSentenceWriting = {
           ja: '{机|つくえ}の{上|うえ}に{資|し}{料|りょう}を{置|お}きます。'
         },
         {
-          prompt: { vi: 'Hãy viết địa chỉ vào đây.' },
+          prompt: { vi: 'Anh viết địa chỉ vào đây nhé.' },
           ja: 'ここに{住|じゅう}{所|しょ}を{書|か}いてください。'
         },
         {
-          prompt: { vi: 'Hãy để catalog lên kệ này.' },
+          prompt: { vi: 'Anh để catalog lên kệ này nhé.' },
           ja: 'この{棚|たな}にカタログを{置|お}いてください。'
         },
         {
@@ -153,7 +153,7 @@ export const n5Lesson15SentenceWriting: LessonSentenceWriting = {
           ja: '{銀|ぎん}{行|こう}の{前|まえ}に{車|くるま}を{止|と}めました。'
         },
         {
-          prompt: { vi: 'Hãy để bảng giờ chạy tàu lên bàn này.' },
+          prompt: { vi: 'Anh để bảng giờ chạy tàu lên bàn này nhé.' },
           ja: 'この{机|つくえ}の{上|うえ}に{時|じ}{刻|こく}{表|ひょう}を{置|お}いてください。'
         }
       ]
@@ -161,7 +161,7 @@ export const n5Lesson15SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'Gia đình anh/chị có khỏe không?' },
+      prompt: { vi: 'Gia đình anh/chị có khỏe không ạ?' },
       ja: 'ご{家|か}{族|ぞく}はお{元|げん}{気|き}ですか？'
     }
   ]

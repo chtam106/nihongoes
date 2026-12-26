@@ -22,7 +22,7 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
           ja: '{山|やま}{田|だ}さんは{親|しん}{切|せつ}です。'
         },
         {
-          prompt: { vi: 'Bé Yuki khỏe khoắn.' },
+          prompt: { vi: 'Bé Yuki khỏe mạnh.' },
           ja: 'ゆきちゃんは{元|げん}{気|き}です。'
         },
         {
@@ -46,7 +46,7 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
           ja: 'このレストランは{有|ゆう}{名|めい}です。'
         },
         {
-          prompt: { vi: 'Kí túc xá thì mới. Và yên tĩnh.' },
+          prompt: { vi: 'Kí túc xá thì mới. Lại yên tĩnh nữa. (dùng そして)' },
           ja: '{寮|りょう}は{新|あたら}しいです。そして、{静|しず}かです。'
         }
       ]
@@ -163,7 +163,7 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
           ja: '{奈|な}{良|ら}はどんな{町|まち}ですか？……{古|ふる}い{町|まち}です。'
         },
         {
-          prompt: { vi: 'Ngọn núi kia là ngọn núi như thế nào?' },
+          prompt: { vi: 'Núi kia là ngọn núi như thế nào?' },
           ja: 'あの{山|やま}はどんな{山|やま}ですか？'
         },
         {

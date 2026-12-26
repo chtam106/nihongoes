@@ -256,7 +256,7 @@ export const n5Lesson10: Lesson = {
     {
       word: '[どうも]すみません。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Cảm ơn (khi được giúp, thấy đã làm phiền người ta). / Xin lỗi.' }
+      meaning: { vi: 'Cảm ơn (khi được giúp và thấy ngại vì làm phiền người ta). / Xin lỗi.' }
     }
   ],
   conversation: [
@@ -351,7 +351,7 @@ export const n5Lesson10: Lesson = {
         {
           speakerId: 'lin',
           ja: 'ケンさん、{私|わたし}の{猫|ねこ}はどこにいますか？',
-          meaning: { vi: 'Anh Ken, con mèo của tôi ở đâu?' }
+          meaning: { vi: 'Ken, con mèo của tôi ở đâu?' }
         },
         {
           speakerId: 'ken',
@@ -457,7 +457,7 @@ export const n5Lesson10: Lesson = {
           meaning: { vi: 'Ở quầy lễ tân có ai?' }
         }
       ],
-      title: { vi: 'Cái gì ở đâu (に)' },
+      title: { vi: 'Ở đâu có gì (に)' },
       explanation: {
         vi: 'Đặt nơi chốn lên đầu câu rồi thêm に: nơi đó có cái gì, có ai. に này nghĩa là "ở", khác に sau giờ giấc (6{時|じ}に) ở bài 4. Còn làm việc gì ở một nơi thì dùng で (bài 6).'
       },
@@ -655,7 +655,7 @@ export const n5Lesson10: Lesson = {
           answer: 'など',
           after: 'があります。',
           distractors: ['や', 'も', 'の'],
-          meaning: { vi: 'Trong hộp có những thứ như thư, ảnh.' }
+          meaning: { vi: 'Trong hộp có mấy thứ như thư, ảnh.' }
         },
         {
           before: '{冷|れい}{蔵|ぞう}{庫|こ}の{中|なか}に{卵|たまご}',
@@ -676,7 +676,7 @@ export const n5Lesson10: Lesson = {
         },
         {
           ja: '{箱|はこ}の{中|なか}に{手|て}{紙|がみ}や{写|しゃ}{真|しん}などがあります。',
-          meaning: { vi: 'Trong hộp có những thứ như thư, ảnh.' }
+          meaning: { vi: 'Trong hộp có mấy thứ như thư, ảnh.' }
         }
       ]
     },

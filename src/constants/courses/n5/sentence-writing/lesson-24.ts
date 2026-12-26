@@ -56,11 +56,11 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-て もらいます',
       items: [
         {
-          prompt: { vi: 'Tôi đã được anh Tanaka giới thiệu Maria.' },
+          prompt: { vi: 'Tôi đã nhờ anh Tanaka giới thiệu chị Maria.' },
           ja: '{私|わたし}は{田|た}{中|なか}さんにマリアさんを{紹|しょう}{介|かい}してもらいました。'
         },
         {
-          prompt: { vi: 'Tôi đã được thầy giáo giải thích từ này.' },
+          prompt: { vi: 'Tôi đã nhờ thầy giáo giải thích từ này.' },
           ja: '{私|わたし}は{先|せん}{生|せい}にこの{言|こと}{葉|ば}を{説|せつ}{明|めい}してもらいました。'
         },
         {
@@ -118,7 +118,7 @@ export const n5Lesson24SentenceWriting: LessonSentenceWriting = {
           ja: 'この{写|しゃ}{真|しん}は{兄|あに}が{撮|と}りました。'
         },
         {
-          prompt: { vi: 'Từ này là chị Sato giải thích cho tôi.' },
+          prompt: { vi: 'Từ này chị Sato đã giải thích cho tôi.' },
           ja: 'この{言|こと}{葉|ば}は{佐|さ}{藤|とう}さんが{説|せつ}{明|めい}してくれました。'
         },
         {

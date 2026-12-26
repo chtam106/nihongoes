@@ -46,7 +46,7 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
           ja: 'どうぞ、{座|すわ}ってください。'
         },
         {
-          prompt: { vi: 'Anh chỉ giúp tôi cách dùng máy ảnh này.' },
+          prompt: { vi: 'Anh chỉ giúp tôi cách dùng máy ảnh này với.' },
           ja: 'このカメラの{使|つか}い{方|かた}を{教|おし}えてください。'
         }
       ]
@@ -134,15 +134,15 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
       pattern: 'すみませんが',
       items: [
         {
-          prompt: { vi: 'Xin lỗi, anh lấy giúp tôi lọ muối.' },
+          prompt: { vi: 'Xin lỗi, anh lấy giúp tôi lọ muối với.' },
           ja: 'すみませんが、{塩|しお}を{取|と}ってください。'
         },
         {
-          prompt: { vi: 'Xin lỗi, anh cho tôi xem bản đồ.' },
+          prompt: { vi: 'Xin lỗi, anh cho tôi xem bản đồ với.' },
           ja: 'すみませんが、{地|ち}{図|ず}を{見|み}せてください。'
         },
         {
-          prompt: { vi: 'Xin lỗi, anh cho tôi biết địa chỉ của khách sạn.' },
+          prompt: { vi: 'Xin lỗi, anh cho tôi biết địa chỉ của khách sạn với.' },
           ja: 'すみませんが、ホテルの{住|じゅう}{所|しょ}を{教|おし}えてください。'
         },
         {
@@ -150,7 +150,7 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
           ja: 'すみませんが、もう{少|すこ}し{待|ま}ってください。'
         },
         {
-          prompt: { vi: 'Xin lỗi, anh chỉ giúp tôi cách viết chữ Hán này.' },
+          prompt: { vi: 'Xin lỗi, anh chỉ giúp tôi cách viết chữ Hán này với.' },
           ja: 'すみませんが、この{漢|かん}{字|じ}の{書|か}き{方|かた}を{教|おし}えてください。'
         }
       ]
@@ -158,7 +158,7 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'Thôi, nào (thúc giục, khuyến khích)' },
+      prompt: { vi: 'Nào (thúc giục, khuyến khích)' },
       ja: 'さあ。'
     },
     {
@@ -166,15 +166,15 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
       ja: 'あれ？'
     },
     {
-      prompt: { vi: 'Anh/Chị hãy rẽ phải ở đèn tín hiệu.' },
+      prompt: { vi: 'Anh/Chị rẽ phải ở đèn giao thông nhé.' },
       ja: '{信|しん}{号|ごう}を{右|みぎ}へ{曲|ま}がってください。'
     },
     {
-      prompt: { vi: 'Tôi trả bằng tiền này nhé. (khi đưa tiền thanh toán)' },
+      prompt: { vi: 'Tôi gửi tiền ạ. (khi đưa tiền thanh toán)' },
       ja: 'これでお{願|ねが}いします。'
     },
     {
-      prompt: { vi: 'Tiền thừa là 700 yen ạ.' },
+      prompt: { vi: 'Tiền thừa là 700 yên ạ.' },
       ja: 'お{釣|つ}りは{700|ななひゃく}{円|えん}です。'
     }
   ]

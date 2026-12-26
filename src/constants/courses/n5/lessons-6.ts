@@ -4,7 +4,7 @@ import type { Lesson } from '@/constants/courses/types.ts';
 export const n5Lesson6: Lesson = {
   id: 'lesson-6',
   number: 6,
-  title: { vi: 'Cùng đi với tôi nhé?' },
+  title: { vi: 'Đi cùng tôi nhé?' },
   focus: { vi: 'Dùng を cho tân ngữ, で cho địa điểm, và mời bằng ませんか / ましょう.' },
   vocab: [
     {
@@ -248,7 +248,7 @@ export const n5Lesson6: Lesson = {
     {
       word: 'いいですね。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Được đấy nhỉ. / Hay quá nhỉ. (tán thành lời rủ, hoặc khen điều vừa nghe)' }
+      meaning: { vi: 'Hay đấy. / Hay quá nhỉ. (tán thành lời rủ, hoặc khen điều vừa nghe)' }
     },
     {
       word: 'わかりました。',
@@ -263,7 +263,7 @@ export const n5Lesson6: Lesson = {
     {
       word: 'じゃ、またあした。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Thế thì hẹn gặp lại ngày mai.' }
+      meaning: { vi: 'Thế thì hẹn mai gặp lại nhé.' }
     }
   ],
   conversation: [
@@ -288,12 +288,12 @@ export const n5Lesson6: Lesson = {
         {
           speakerId: 'yuki',
           ja: 'じゃ、いっしょにサッカーをしませんか？',
-          meaning: { vi: 'Thế thì cùng chơi bóng đá với tôi không?' }
+          meaning: { vi: 'Thế thì bạn có muốn cùng chơi bóng đá không?' }
         },
         {
           speakerId: 'tom',
           ja: 'いいですね。どこでしますか？',
-          meaning: { vi: 'Hay quá nhỉ. Chơi ở đâu?' }
+          meaning: { vi: 'Hay đấy. Chơi ở đâu?' }
         },
         {
           speakerId: 'yuki',
@@ -303,7 +303,7 @@ export const n5Lesson6: Lesson = {
         {
           speakerId: 'tom',
           ja: 'わかりました。じゃ、またあした。',
-          meaning: { vi: 'Tôi hiểu rồi. Thế thì hẹn gặp lại ngày mai.' }
+          meaning: { vi: 'Được rồi. Thế thì hẹn mai gặp lại nhé.' }
         }
       ]
     },
@@ -328,17 +328,17 @@ export const n5Lesson6: Lesson = {
         {
           speakerId: 'lin',
           ja: '{私|わたし}はお{茶|ちゃ}を{買|か}います。',
-          meaning: { vi: 'Tôi mua trà.' }
+          meaning: { vi: 'Tôi thì mua trà.' }
         },
         {
           speakerId: 'ken',
           ja: 'いっしょに{昼|ひる}ごはんを{食|た}べませんか？',
-          meaning: { vi: 'Cùng ăn cơm trưa với tôi không?' }
+          meaning: { vi: 'Bạn có muốn cùng ăn trưa không?' }
         },
         {
           speakerId: 'lin',
           ja: 'ええ、{食|た}べましょう。',
-          meaning: { vi: 'Vâng, cùng ăn nhé.' }
+          meaning: { vi: 'Vâng, mình ăn nhé.' }
         }
       ]
     },
@@ -353,7 +353,7 @@ export const n5Lesson6: Lesson = {
         {
           speakerId: 'mai',
           ja: '{日|にち}{曜|よう}{日|び}、{何|なに}をしましたか？',
-          meaning: { vi: 'Chủ nhật bạn đã làm gì?' }
+          meaning: { vi: 'Hôm chủ nhật anh làm gì?' }
         },
         {
           speakerId: 'alex',
@@ -363,7 +363,7 @@ export const n5Lesson6: Lesson = {
         {
           speakerId: 'mai',
           ja: '{写|しゃ}{真|しん}ですか。いいですね。',
-          meaning: { vi: 'Ảnh à? Hay quá nhỉ.' }
+          meaning: { vi: 'Chụp ảnh à? Hay quá nhỉ.' }
         },
         {
           speakerId: 'alex',
@@ -487,7 +487,7 @@ export const n5Lesson6: Lesson = {
           answer: 'しますか？',
           after: '',
           distractors: ['しましたか？', 'します。', 'しませんか？'],
-          meaning: { vi: 'Thứ hai bạn sẽ làm gì?' }
+          meaning: { vi: 'Thứ hai bạn làm gì?' }
         },
         {
           before: '「きのう{何|なに}をしましたか？」「{何|なに}',
@@ -499,7 +499,7 @@ export const n5Lesson6: Lesson = {
       ],
       title: { vi: 'Hỏi ai đó làm gì' },
       explanation: {
-        vi: 'Dùng {何|なに}を để hỏi ai đó làm hành động gì. Thời của câu nằm ở します: しますか cho tương lai hoặc thói quen, しましたか cho quá khứ.'
+        vi: 'Dùng {何|なに}を để hỏi ai đó làm gì. Thời của câu nằm ở します: しますか cho tương lai hoặc thói quen, しましたか cho quá khứ.'
       },
 
       examples: [],
@@ -568,7 +568,7 @@ export const n5Lesson6: Lesson = {
           answer: 'なん',
           after: 'の{本|ほん}ですか？',
           distractors: ['なに', 'だれ', 'どこ'],
-          meaning: { vi: 'Đó là sách về gì?' }
+          meaning: { vi: 'Sách gì vậy?' }
         }
       ],
       title: { vi: 'Khi nào đọc なん, khi nào なに' },
@@ -594,11 +594,11 @@ export const n5Lesson6: Lesson = {
         },
         {
           ja: '{駅|えき}で{買|か}いました。',
-          meaning: { vi: 'Tôi đã mua ở nhà ga. (trả lời câu "Bạn đã mua cái cặp này ở đâu?")' }
+          meaning: { vi: 'Tôi mua ở nhà ga. (trả lời câu "Bạn mua cái cặp này ở đâu?")' }
         },
         {
           ja: 'このかばんをどこで{買|か}いましたか？',
-          meaning: { vi: 'Bạn đã mua cái cặp này ở đâu?' }
+          meaning: { vi: 'Bạn mua cái cặp này ở đâu?' }
         }
       ],
       clozes: [
@@ -607,7 +607,7 @@ export const n5Lesson6: Lesson = {
           answer: 'で',
           after: '{新|しん}{聞|ぶん}を{買|か}います。',
           distractors: ['に', 'を', 'へ'],
-          meaning: { vi: 'Tôi mua báo ở nhà ga.' }
+          meaning: { vi: 'Tôi mua báo ở ga.' }
         },
         {
           before: '{庭|にわ}',
@@ -626,7 +626,7 @@ export const n5Lesson6: Lesson = {
       ],
       title: { vi: 'Nơi diễn ra hành động (で)' },
       explanation: {
-        vi: 'で sau danh từ chỉ địa điểm cho biết hành động diễn ra ở đâu. Đây là cách dùng khác với bài 5, nơi で chỉ phương tiện di chuyển.'
+        vi: 'で sau danh từ chỉ địa điểm cho biết hành động diễn ra ở đâu. Cách dùng này khác với bài 5: ở đó で chỉ phương tiện đi lại.'
       },
       examples: [
         {
@@ -635,7 +635,7 @@ export const n5Lesson6: Lesson = {
         },
         {
           ja: '{庭|にわ}で{写|しゃ}{真|しん}を{撮|と}ります。',
-          meaning: { vi: 'Tôi chụp ảnh ở vườn.' }
+          meaning: { vi: 'Tôi chụp ảnh ở ngoài vườn.' }
         },
         {
           ja: '{学|がっ}{校|こう}で{昼|ひる}ごはんを{食|た}べます。',
@@ -648,7 +648,7 @@ export const n5Lesson6: Lesson = {
         examples: [
           {
             ja: 'どこで{昼|ひる}ごはんを{食|た}べますか？',
-            meaning: { vi: 'Bạn ăn trưa ở đâu?' },
+            meaning: { vi: 'Anh ăn trưa ở đâu?' },
             dialogueGroup: 'where-do',
             speaker: { name: 'リン', gender: 'female' }
           },
@@ -714,26 +714,26 @@ export const n5Lesson6: Lesson = {
         examples: [
           {
             ja: 'いっしょにテニスをしませんか？',
-            meaning: { vi: 'Cùng chơi quần vợt với tôi không?' },
+            meaning: { vi: 'Bạn có muốn cùng chơi quần vợt không?' },
             dialogueGroup: 'qa-6-6-1',
             speaker: { name: 'ケン', gender: 'male' }
           },
           {
             ja: 'ええ、しましょう。',
-            meaning: { vi: 'Vâng, chơi nhé.' },
+            meaning: { vi: 'Vâng, mình chơi nhé.' },
             dialogueGroup: 'qa-6-6-1',
             speaker: { name: 'ユキ', gender: 'female' }
           },
           {
             ja: 'いっしょに{昼|ひる}ごはんを{食|た}べませんか？',
-            meaning: { vi: 'Cùng ăn cơm trưa với tôi không?' },
+            meaning: { vi: 'Chị có muốn cùng ăn trưa không?' },
 
             dialogueGroup: 'qa-6-6-2',
             speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'すみません、ちょっと……。',
-            meaning: { vi: 'Xin lỗi, tôi hơi...' },
+            meaning: { vi: 'Xin lỗi, chắc là hơi khó...' },
             dialogueGroup: 'qa-6-6-2',
             speaker: { name: '佐藤', gender: 'female' }
           }
@@ -751,14 +751,14 @@ export const n5Lesson6: Lesson = {
           answer: 'ましょう',
           after: '。',
           distractors: ['ます', 'ません', 'ました'],
-          meaning: { vi: 'Chúng ta nghỉ một chút đi. (rủ, đề xuất)' }
+          meaning: { vi: 'Chúng ta nghỉ một chút nhé. (rủ, đề xuất)' }
         },
         {
           before: '{10|じゅう}{時|じ}に{駅|えき}で{会|あ}い',
           answer: 'ましょう',
           after: '。',
           distractors: ['ます', 'ました', 'ませんでした'],
-          meaning: { vi: 'Mình gặp nhau ở ga lúc 10 giờ nhé. (rủ, đề xuất)' }
+          meaning: { vi: '10 giờ gặp nhau ở ga nhé. (rủ, đề xuất)' }
         },
         {
           before: '「いっしょにテニスをしませんか？」「ええ、',
@@ -766,7 +766,7 @@ export const n5Lesson6: Lesson = {
           after: '。」',
           distractors: ['します', 'しません', 'しました'],
           meaning: {
-            vi: 'Bạn có muốn cùng chơi quần vợt không? - Ừ, chơi thôi. (nhận lời và rủ lại)'
+            vi: 'Bạn có muốn cùng chơi quần vợt không? - Vâng, mình chơi nhé. (nhận lời và rủ lại)'
           }
         }
       ],

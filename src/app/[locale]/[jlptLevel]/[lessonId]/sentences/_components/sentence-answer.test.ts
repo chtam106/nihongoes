@@ -349,6 +349,79 @@ describe('isSentenceCorrect', () => {
     expect(isSentenceCorrect('何が食べたいです', '何か食べたいです。', what)).toBe(false);
   });
 
+  it('accepts へ for に after a place, but not for a purpose', () => {
+    const police = 'すぐ交番に行ってください。';
+    expect(isSentenceCorrect('すぐ交番へ行ってください', police)).toBe(true);
+    expect(isSentenceCorrect('すぐ交番で行ってください', police)).toBe(false);
+    expect(isSentenceCorrect('友達が日本へ来ます', '友達が日本に来ます。')).toBe(true);
+    expect(isSentenceCorrect('西の方へ行きました', '西の方に行きました。')).toBe(true);
+    expect(isSentenceCorrect('買い物へ行きます', '買い物に行きます。')).toBe(false);
+    expect(isSentenceCorrect('映画を見へ行きます', '映画を見に行きます。')).toBe(false);
+  });
+
+  it('accepts a dropped へ before も and a dropped を after とか', () => {
+    expect(isSentenceCorrect('駅も行きました', '駅へも行きました。')).toBe(true);
+    expect(isSentenceCorrect('駅でも行きました', '駅へも行きました。')).toBe(false);
+    expect(isSentenceCorrect('掃除とか洗濯とかします', '掃除とか洗濯とかをします。')).toBe(true);
+    expect(isSentenceCorrect('掃除とか洗濯とがします', '掃除とか洗濯とかをします。')).toBe(false);
+  });
+
+  it('accepts を after 準備 of 準備します, but not a second を', () => {
+    expect(isSentenceCorrect('私も準備をしておかないと', '私も準備しておかないと。')).toBe(true);
+    expect(isSentenceCorrect('資料を準備をしておきます', '資料を準備しておきます。')).toBe(false);
+  });
+
+  it('takes 私は when the prompt opens with a deadline', () => {
+    const answer = '3時までに帰らなければなりません。';
+
+    expect(isSentenceCorrect(`私は${answer}`, answer, [], 'Chậm nhất là 3 giờ tôi phải về.')).toBe(
+      true
+    );
+    expect(
+      isSentenceCorrect(`私は${answer}`, answer, [], 'Chậm nhất là 3 giờ mẹ tôi phải về.')
+    ).toBe(false);
+  });
+
+  it('takes 私は when the prompt puts a place or a time before "tôi"', () => {
+    const shop = 'Ở siêu thị, tôi đã mua trái cây.';
+    const trip = 'Trước chuyến du lịch, tôi sẽ đặt sẵn khách sạn.';
+    const booked = '旅行の前に、ホテルを予約しておきます。';
+
+    expect(
+      isSentenceCorrect('私はスーパーで果物を買いました', 'スーパーで果物を買いました。', [], shop)
+    ).toBe(true);
+    expect(
+      isSentenceCorrect('母はスーパーで果物を買いました', 'スーパーで果物を買いました。', [], shop)
+    ).toBe(false);
+    expect(
+      isSentenceCorrect(
+        '私はスーパーで果物を買いました',
+        'スーパーで果物を買いました。',
+        [],
+        'Ở siêu thị, mẹ tôi đã mua trái cây.'
+      )
+    ).toBe(false);
+    expect(isSentenceCorrect('私は旅行の前に、ホテルを予約しておきます', booked, [], trip)).toBe(
+      true
+    );
+    expect(isSentenceCorrect('旅行の前に、私はホテルを予約しておきます', booked, [], trip)).toBe(
+      true
+    );
+  });
+
+  it('lets まだ stand before or after the phrase next to it', () => {
+    expect(isSentenceCorrect('雨がまだ降っています', 'まだ雨が降っています。')).toBe(true);
+    expect(
+      isSentenceCorrect('予定表は壁にまだ貼ってあります', '予定表はまだ壁にはってあります。')
+    ).toBe(true);
+    expect(isSentenceCorrect('雨が降っていますまだ', 'まだ雨が降っています。')).toBe(false);
+  });
+
+  it('takes the kanji of まちがえます and ふきます', () => {
+    expect(isSentenceCorrect('名前を間違えました', '名前をまちがえました。')).toBe(true);
+    expect(isSentenceCorrect('窓を拭きました', '窓をふきました。')).toBe(true);
+  });
+
   it('accepts に for へ before 曲がる', () => {
     expect(isSentenceCorrect('信号を右に曲がってください', '信号を右へ曲がってください。')).toBe(
       true
@@ -817,6 +890,46 @@ describe('isSentenceCorrect', () => {
     expect(isSentenceCorrect('片付かないんです', '片づかないんです。', parts)).toBe(true);
     expect(isSentenceCorrect('かたづかないんです', '片づかないんです。', parts)).toBe(true);
     expect(isSentenceCorrect('片付けます', '片づきます。', parts)).toBe(false);
+  });
+
+  it('takes は, に or nothing after a weekend or holiday that opens the sentence', () => {
+    const answer = '週末は子どもと動物園へ行こうと思っています。';
+    expect(isSentenceCorrect('週末、子どもと動物園に行こうと思っています', answer)).toBe(true);
+    expect(isSentenceCorrect('週末に子どもと動物園へ行こうと思っています', answer)).toBe(true);
+    expect(isSentenceCorrect('週末が子どもと動物園へ行こうと思っています', answer)).toBe(false);
+    expect(isSentenceCorrect('夏休みに国へ帰るつもりです', '夏休みは国へ帰るつもりです。')).toBe(
+      true
+    );
+    expect(isSentenceCorrect('夏休みに七月に始まります', '夏休みは七月に始まります。')).toBe(false);
+    expect(isSentenceCorrect('週末に暇です', '週末は暇です。')).toBe(false);
+  });
+
+  it('takes 来月は for 来月、 before a plan', () => {
+    const answer = '来月、大阪の支店へ出張する予定です。';
+    expect(isSentenceCorrect('来月は大阪支店に出張する予定です', answer)).toBe(true);
+    expect(isSentenceCorrect('来月は大阪の支店で出張する予定です', answer)).toBe(false);
+  });
+
+  it('takes は for を in what is not done yet or not planned', () => {
+    const answer = 'まだ昼ごはんを食べていません。';
+    expect(isSentenceCorrect('昼ごはんはまだ食べていません', answer)).toBe(true);
+    expect(isSentenceCorrect('昼ごはんをまだ食べていません', answer)).toBe(true);
+    expect(isSentenceCorrect('まだ昼ごはんが食べていません', answer)).toBe(false);
+    expect(
+      isSentenceCorrect(
+        '今年からたばこは吸わないつもりです',
+        '今年からたばこを吸わないつもりです。'
+      )
+    ).toBe(true);
+    expect(isSentenceCorrect('今日は残業をしないつもりです', '今日は残業しないつもりです。')).toBe(
+      true
+    );
+    expect(isSentenceCorrect('昼ごはんは食べます', '昼ごはんを食べます。')).toBe(false);
+  });
+
+  it('takes お腹が空いた for おなかがすいた', () => {
+    expect(isSentenceCorrect('お腹が空いたね', 'おなかがすいたね。')).toBe(true);
+    expect(isSentenceCorrect('お腹が痛いね', 'おなかがすいたね。')).toBe(false);
   });
 
   it('ignores upper and lower case in Latin words', () => {

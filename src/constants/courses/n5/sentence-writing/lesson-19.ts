@@ -48,7 +48,7 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
           ja: '{相|す}{撲|もう}を{見|み}たことがありますか？'
         },
         {
-          prompt: { vi: 'Anh/chị đã từng làm trà đạo chưa?' },
+          prompt: { vi: 'Anh/chị đã từng thử trà đạo chưa?' },
           ja: 'お{茶|ちゃ}をしたことがありますか？'
         },
         {
@@ -61,7 +61,7 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-たり、V-たり します',
       items: [
         {
-          prompt: { vi: 'Ngày nghỉ thì tôi dọn dẹp, giặt giũ, v.v.' },
+          prompt: { vi: 'Ngày nghỉ tôi dọn dẹp, giặt giũ, v.v.' },
           ja: '{休|やす}みの{日|ひ}は{掃|そう}{除|じ}したり、{洗|せん}{濯|たく}したりします。'
         },
         {
@@ -86,7 +86,7 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
       pattern: 'い-adj-く / な-adj に / N に なります',
       items: [
         {
-          prompt: { vi: 'Tôi dần buồn ngủ rồi.' },
+          prompt: { vi: 'Tôi thấy buồn ngủ dần rồi.' },
           ja: 'だんだん{眠|ねむ}くなりました。'
         },
         {
@@ -122,7 +122,7 @@ export const n5Lesson19SentenceWriting: LessonSentenceWriting = {
       ja: 'それは{無|む}{理|り}です。'
     },
     {
-      prompt: { vi: 'Rau thì tốt cho sức khỏe.' },
+      prompt: { vi: 'Rau tốt cho sức khỏe.' },
       ja: '{野|や}{菜|さい}は{体|からだ}にいいです。'
     },
     {

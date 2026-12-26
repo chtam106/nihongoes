@@ -20,6 +20,8 @@ function foldVariants(text: string) {
       .replace(/明日/g, 'あした')
       .replace(/今朝/g, 'けさ')
       .replace(/喉/g, 'のど')
+      .replace(/お腹/g, 'おなか')
+      .replace(/(?<=おなか[がも]?)空(?=[いきくか])/g, 'す')
       .replace(/誰/g, 'だれ')
       .replace(/ご飯/g, 'ごはん')
       .replace(/一緒/g, 'いっしょ')
@@ -34,6 +36,10 @@ function foldVariants(text: string) {
       .replace(/分か(?=[らりるっ])(?!ら(?!な))/g, 'わか')
       .replace(/履(?=[いきかくけ])/g, 'は')
       .replace(/片付/g, '片づ')
+      .replace(/間違え/g, 'まちがえ')
+      .replace(/貼(?=[っらりるれろ])/g, 'は')
+      .replace(/椅子/g, 'いす')
+      .replace(/拭(?=[いかきくけこ])/g, 'ふ')
       // つけます, which a keyboard writes 付け (but not in 受付), or 点け for a light or a machine.
       .replace(/(?<!受)付け/g, 'つけ')
       .replace(/(?<=(?:電気|でんき|えあこん|冷房|れいぼう)を)点け/g, 'つけ')
@@ -116,43 +122,77 @@ const PARTICLE_MARKS: Record<string, string> = {
   '\uE009': 'お?',
   '\uE00A': 'よ?',
   '\uE00B': '(?:はい|ええ)',
-  '\uE00C': '(?:はっきり|よく)'
+  '\uE00C': '(?:はっきり|よく)',
+  '\uE00D': '[をは]',
+  '\uE00E': 'の?',
+  '\uE00F': '[には]?'
 };
-/** 行く, 来る, 帰る, 曲がる, but not 旅行, 銀行 or 来週. */
-const MOVING = '(?:(?<![旅銀飛])行|来(?![週月年])|帰|曲が[っりるれろ])';
+/** 行く, 来る, 帰る, 曲がる, 出張する, but not 旅行, 銀行 or 来週. */
+const MOVING = '(?:(?<![旅銀飛])行|来(?![週月年])|帰|曲が[っりるれろ]|出張\\s*[しす])';
 const TO_SOMEWHERE = new RegExp(`どこか\\s*へ?(?=\\s*${MOVING})`, 'g');
 const TOWARDS = new RegExp(`へ(?=[^、。？…]*${MOVING})(?![のんやた])`, 'g');
+/** へ before も, which may be left out. */
+const TOWARDS_TOO = new RegExp(`へ(?=\\s*も\\s*${MOVING})`, 'g');
+
+/** に after a place, right before a verb of going: not the purpose of 買い物に行きます or 取りに行きます. */
+const TO_PLACE = new RegExp(
+  `(?<=(?:交番|病院|日本|国|家|うち|会社|学校|近く|の\\s*方)\\s*)に(?=\\s*${MOVING})`,
+  'g'
+);
 
 /** A day at the start of the sentence, with or without は, but not 今日の, 今日も or 今日から. */
 const OPENING_DAY =
-  /^(昨日|きのう|今日|きょう|明日|あした|今晩|こんばん|今週|こんしゅう|来週|らいしゅう|最近|さいきん)(?:は|(?![のもまかにでだをが？?]))/;
+  /^(昨日|きのう|今日|きょう|明日|あした|今晩|こんばん|今週|こんしゅう|来週|らいしゅう|来月|らいげつ|最近|さいきん)(?:は|(?![のもまかにでだをが？?]))/;
+/** 週末, 連休, 夏休み or 休みの日 at the start: 週末は, 週末に or 週末、 all say when, unless it is what starts or ends. */
+const OPENING_TIME_OFF = /^(週末|連休|夏休み|休みの日)は(?![^。？]*(?:始ま|終わ|あり|なり))/;
+/** The first sentence tells a plan with a verb: 帰るつもりです, 帰る予定です. */
+const ENDS_WITH_PLAN = /^[^。？]*[うくぐすつぬぶむるい]\s*(?:つもり|予定)です[よね]?(?:[。？]|$)/;
+/** まだ …ていません and …ないつもりです: their object may take は (昼ごはんはまだ食べていません) as well as を. */
+const NOT_DONE = /まだ[^。？]*[てで]\s*いません|ない\s*つもりです/;
 /** The first sentence ends with a verb, not with a noun or an adjective (今日は休みです). */
 const ENDS_WITH_VERB =
   /^[^。？]*(?:ますか?|ましたか?|(?<!(?:く|じゃ|では)あり)ません(?:でした)?か?|ましょう|ください|もいいですか?|(?<!く|じゃ|では|少|すく|危|あぶ|つまら)ない)[よね]?(?:[。？]|$)/;
 /** とても right after the day: 今週とても忙しい is as good as 今週はとても忙しい. */
 const DAY_THEN_VERY = new RegExp(`${OPENING_DAY.source}とても`);
 
+/** The one を of a "not yet" or "do not plan to" sentence that has no topic of its own. */
+function objectMayBeTopic(text: string) {
+  return (
+    NOT_DONE.test(text) &&
+    text.split('を').length === 2 &&
+    !text.split('を')[0].replace(WORDS_WITH_HA, '').includes('は')
+  );
+}
+
 /**
- * へ may be に before a verb of going, and any of へ, に, まで may stand before どうやって; へ and を
+ * へ may be に before a verb of going (and に after a place へ), and any of へ, に, まで may stand before どうやって; へ and を
  * may be left out after どこか, 何か, ジョギング and お祈り, が after すみません. うち (home) may be written 家.
  * を may come or go in 掃除(を)します, 洗濯(を)します, 練習(を)します, 散歩(を)します and
- * アルバイト(を)します, unless they have an object of their own (部屋を掃除します, 部屋の掃除をします); an を
+ * アルバイト(を)します, 残業(を)します, unless they have an object of their own (部屋を掃除します, 部屋の掃除をします); an を
  * before a て belongs to another verb (帽子をかぶって散歩(を)します).
- * は after a day that opens the sentence is optional before a verb or とても: 今日(は)会社へ行きます.
+ * は after a day that opens the sentence is optional before a verb, a plan or とても: 今日(は)会社へ行きます. After 週末,
+ * 連休, 夏休み and 休みの日 it may also be に.
  */
 function markParticles(jp: string) {
-  const dayTopicOptional = ENDS_WITH_VERB.test(jp) || DAY_THEN_VERY.test(jp);
-  const text = dayTopicOptional ? jp.replace(OPENING_DAY, '$1\uE006') : jp;
+  const says = ENDS_WITH_VERB.test(jp) || ENDS_WITH_PLAN.test(jp);
+  const dayTopicOptional = says || DAY_THEN_VERY.test(jp);
+  const day = dayTopicOptional ? jp.replace(OPENING_DAY, '$1\uE006') : jp;
+  const time = says ? day.replace(OPENING_TIME_OFF, '$1\uE00F') : day;
+  const text = objectMayBeTopic(time) ? time.replace('を', '\uE00D') : time;
 
   return (
     text
       .replace(/(?:へ|に|まで)(?=\s*どうやって)/g, '\uE004')
       .replace(TO_SOMEWHERE, 'どこか\uE001')
+      // 駅へも行きました or 駅も行きました, and とかを or とか alone.
+      .replace(TOWARDS_TOO, '\uE001')
+      .replace(/(?<=とか\s*)を/g, '\uE002')
       .replace(TOWARDS, '\uE000')
+      .replace(TO_PLACE, '\uE000')
       .replace(/何か\s*を?(?=\s*[食飲買見読書聞])/g, '何か\uE002')
       .replace(/(ジョギング|お祈り)\s*を(?=\s*し)/g, '$1\uE002')
       .replace(
-        /(?<!を(?:(?!て)[^、。？…])*)(?<!の\s*)(掃除|洗濯|練習|散歩|アルバイト)\s*を?(?=\s*[しす])/g,
+        /(?<!を(?:(?!て)[^、。？…])*)(?<!の\s*)(掃除|洗濯|練習|散歩|アルバイト|予習|復習|準備|残業)\s*を?(?=\s*[しす])/g,
         '$1\uE002'
       )
       // 暇なとき may be written 暇な時, but ときどき and とき inside a word stay.
@@ -163,6 +203,8 @@ function markParticles(jp: string) {
       // Seen or heard clearly: はっきり and よく both say it.
       .replace(/はっきり(?=\s*(?:見え|聞こえ))/g, '\uE00C')
       .replace(/お?弁当/g, '\uE009弁当')
+      // 大阪の支店 or 大阪支店.
+      .replace(/(?<=大阪|東京)\s*の(?=\s*支店)/g, '\uE00E')
       .replace(/うち(?=\s*[へにでをのは\uE000\uE004])/g, '\uE005')
   );
 }
@@ -197,9 +239,9 @@ function withHowFirst(marked: string) {
 }
 
 /** Adverbs that may stand before or right after the phrase next to them: 京都へぜひ行きたいです. */
-const MOVING_ADVERB = '(ぜひ|なかなか|直接)';
+const MOVING_ADVERB = '(ぜひ|なかなか|直接|まだ)';
 /** That phrase: 京都へ, 事務所へ, 荷物が. */
-const ADVERB_PHRASE = '([^はが、。？…\\s]+?[をにが\uE000])';
+const ADVERB_PHRASE = '((?:ごはん|[^はが、。？…\\s])+?[をにが\uE000\uE00D])';
 
 function withAdverbLater(marked: string) {
   return marked.replace(new RegExp(`${MOVING_ADVERB}\\s*${ADVERB_PHRASE}`), '$2$1');
@@ -272,7 +314,7 @@ function orderPattern(marked: string, ruby: RubySegment[]) {
 
   parts.push(textPattern(rest));
 
-  const pattern = parts.join('').replace(/[\uE000-\uE00C]/g, (mark) => PARTICLE_MARKS[mark]);
+  const pattern = parts.join('').replace(/[\uE000-\uE00F]/g, (mark) => PARTICLE_MARKS[mark]);
 
   // "The most" within a group: 1年の中で and 1年で are both right.
   return /いちばん|一番/.test(marked)
@@ -324,9 +366,9 @@ function myBeforePeople(prompt: string): RegExp | undefined {
 
 /** 私は, or 僕は (lesson 20), at the start of a sentence, with the spaces a learner may type. */
 const SELF_TOPIC = /^\s*(?:私|わたし|僕|ぼく)\s*は[\s、]*/;
-/** "Tôi ..." or "Tối nay tôi ...": the speaker is the topic. Not "mẹ tôi", "của tôi", "với tôi". */
+/** "Tôi ...", "Tối nay tôi ..." or "Ở siêu thị, tôi ...": the speaker is the topic. Not "mẹ tôi", "của tôi", "với tôi". */
 const SELF_PROMPT =
-  /^(?:Tôi|(?:Hôm|Mỗi|Buổi|Sáng|Trưa|Chiều|Tối|Đêm|Thứ|Chủ nhật|Ngày|Tuần|Tháng|Năm|Cuối|Bây giờ)(?: [^.,?]*)?(?<! của| mẹ| bố| trai| gái| bạn| cho| chúng| với| nhà) tôi) /;
+  /^(?:Tôi|(?:Ở|Trong|Trên|Trước|Sau) [^.,?]*, tôi|(?:Hôm|Mỗi|Buổi|Sáng|Trưa|Chiều|Tối|Đêm|Thứ|Chủ nhật|Ngày|Tuần|Tháng|Năm|Cuối|Chậm nhất|Bây giờ)(?: [^.,?]*)?(?<! của| mẹ| bố| trai| gái| bạn| cho| chúng| với| nhà) tôi) /;
 /** The prompt itself rules 私は out. */
 const NO_SELF_NOTE = 'không dùng 私は';
 /** Words holding a は that is not the topic particle. */
@@ -355,9 +397,9 @@ function canAddSelfTopic(prompt: string, jp: string) {
 
 /** もし only stresses that たら is an "if", so it may be left out or added. Not もしもし. */
 const OPENING_IF = /(^|[、。？\s])もし(?!もし)[\s、]*/;
-/** "Khi / Nếu / Dù ..., tôi ...": the speaker is the topic of the main clause. */
+/** "Khi / Nếu / Dù / Trước ..., tôi ...": the speaker is the topic of the main clause. */
 const MAIN_CLAUSE_SELF =
-  /^(?:Khi|Nếu|Dù|Trước khi|Sau khi) [^.?]*(?:(?:,| thì) (?:chúng )?tôi|(?<! của| mẹ| bố| trai| gái| bạn| cho| chúng| với| nhà| vợ| chồng| ông| bà| anh| chị| em| con) tôi (?:cũng|vẫn|sẽ))(?= )/i;
+  /^(?:Khi|Nếu|Dù|Trước|Sau khi) [^.?]*(?:(?:,| thì) (?:chúng )?tôi|(?<! của| mẹ| bố| trai| gái| bạn| cho| chúng| với| nhà| vợ| chồng| ông| bà| anh| chị| em| con) tôi (?:cũng|vẫn|sẽ))(?= )/i;
 /** 私は ("tôi") at the start of the sentence or of its main clause. */
 const MY_TOPIC_IN_CLAUSES =
   /(^\s*|(?:たら|ても|でも|とき|時|まえに|前に|てから)[、\s]*|と、\s*)(?:私|わたし|僕|ぼく)\s*は[\s、]*/;
