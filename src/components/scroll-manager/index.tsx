@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
-import { usePathname } from '@/i18n/navigation.tsx';
+import { usePathname } from 'next/navigation';
 import { scrollToHashTarget } from '@/utils/scroll-to-hash.ts';
 
 /**

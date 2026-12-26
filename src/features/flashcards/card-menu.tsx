@@ -28,7 +28,6 @@ import {
   type StudyMenuRequest
 } from '@/features/flashcards/study-menu.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
-import type { Locale } from '@/types/i18n.ts';
 import { copyToClipboard } from '@/utils/clipboard.ts';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
 
@@ -78,7 +77,7 @@ function isOnSelection(target: EventTarget | null) {
 
 /** The card menu (right-click, long press) and the dialog its save row opens. */
 export function CardMenu() {
-  const { locale, t } = useTranslation();
+  const { t } = useTranslation();
   const [store, setStore] = usePersistentState(
     FLASHCARD_COLLECTIONS_KEY,
     EMPTY_FLASHCARD_STORE,
@@ -86,11 +85,11 @@ export function CardMenu() {
   );
   const [savedCard, setSavedCard] = useState<FlashcardCard | null>(null);
   const [menu, setMenu] = useState<StudyMenuRequest | null>(null);
-  const collections = customCollectionsForSave(store, locale);
+  const collections = customCollectionsForSave(store);
 
   const apply = (reducer: (current: FlashcardCollection[]) => FlashcardCollection[]) => {
     setStore((previous) => {
-      const current = customCollectionsForSave(previous, locale);
+      const current = customCollectionsForSave(previous);
       const next = reducer(current);
 
       if (next === current) {
@@ -202,7 +201,7 @@ export function CardMenu() {
   };
 
   /** Opens an outside tool for the menu text: a new tab on desktop, this tab on a phone. */
-  const openOutside = (buildUrl: (text: string, locale: Locale) => string) => {
+  const openOutside = (buildUrl: (text: string) => string) => {
     const text = menu?.askText;
 
     setMenu(null);
@@ -211,7 +210,7 @@ export function CardMenu() {
       return;
     }
 
-    openOutsideUrl(buildUrl(text, locale));
+    openOutsideUrl(buildUrl(text));
   };
 
   const askChatGpt = () => {

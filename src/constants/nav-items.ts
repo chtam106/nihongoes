@@ -21,7 +21,7 @@ import {
 } from '@/constants/courses/levels.ts';
 import { n5Intro } from '@/constants/courses/n5/intro.ts';
 import { COURSE_SUMMARIES } from '@/constants/courses/summaries.ts';
-import type { ViText, CourseLevel } from '@/constants/courses/types.ts';
+import type { CourseLevel } from '@/constants/courses/types.ts';
 import {
   KANJI_TRACK_META,
   kanjiTrackPath,
@@ -34,7 +34,7 @@ import { LISTENING_PATH } from '@/constants/listening/paths.ts';
 
 export type NavItem = {
   labelKey?: 'nav.hiragana' | 'nav.katakana' | 'nav.combined' | 'nav.exercise';
-  label?: ViText;
+  label?: string;
   path: string;
   icon?: ComponentType<SvgIconProps>;
   symbol?: string;
@@ -45,7 +45,7 @@ export const REVIEW_NAV_GROUP_PATH = routes.review;
 
 export type NavGroup = {
   labelKey?: 'nav.home' | 'nav.alphabet';
-  label?: ViText;
+  label?: string;
   /** The group's page, or only its key when `toggleOnly`. */
   path: string;
   /** The parent row only opens and closes its children: it is not a link. */
@@ -55,8 +55,8 @@ export type NavGroup = {
   children: NavItem[];
 };
 
-function formatLessonNavLabel(number: number, title: ViText): ViText {
-  return { vi: `${number}. ${title.vi}` };
+function formatLessonNavLabel(number: number, title: string): string {
+  return `${number}. ${title}`;
 }
 
 const courseSummaryByLevel = Object.fromEntries(
@@ -64,12 +64,12 @@ const courseSummaryByLevel = Object.fromEntries(
 ) as Record<CourseLevel, (typeof COURSE_SUMMARIES)[number]>;
 
 const kanjiGroup: NavGroup = {
-  label: { vi: 'Kanji' },
+  label: 'Kanji',
   path: KANJI_BASE_PATH,
   icon: BrushOutlinedIcon,
   children: [
     {
-      label: { vi: 'Bộ thủ' },
+      label: 'Bộ thủ',
       path: KANJI_RADICALS_PATH
     },
     ...KANJI_TRACK_META.map((track) => ({
@@ -89,7 +89,7 @@ const courseGroups: NavGroup[] = COURSE_LEVELS.map((level) => ({
 
 const courseLessonLoaders: Record<
   CourseLevel,
-  () => Promise<Array<{ id: string; number: number; title: ViText }>>
+  () => Promise<Array<{ id: string; number: number; title: string }>>
 > = {
   n5: () => import('@/constants/courses/n5/index.ts').then(({ n5Course }) => n5Course.lessons),
   n4: () => import('@/constants/courses/n4/index.ts').then(({ n4Course }) => n4Course.lessons)
@@ -104,16 +104,16 @@ export const navGroups: NavGroup[] = [
     children: []
   },
   {
-    label: { vi: 'Ôn tập hằng ngày' },
+    label: 'Ôn tập hằng ngày',
     path: REVIEW_NAV_GROUP_PATH,
     icon: EventRepeatOutlinedIcon,
     children: [
-      { label: { vi: 'Từ vựng' }, path: routes.reviewVocabulary },
-      { label: { vi: 'Ngữ pháp' }, path: routes.reviewGrammar },
-      { label: { vi: 'Kanji' }, path: routes.reviewKanji },
-      { label: { vi: 'Bộ thủ' }, path: routes.reviewRadicals },
-      { label: { vi: 'Katakana' }, path: routes.reviewKatakana },
-      { label: { vi: 'Hiragana' }, path: routes.reviewHiragana }
+      { label: 'Từ vựng', path: routes.reviewVocabulary },
+      { label: 'Ngữ pháp', path: routes.reviewGrammar },
+      { label: 'Kanji', path: routes.reviewKanji },
+      { label: 'Bộ thủ', path: routes.reviewRadicals },
+      { label: 'Katakana', path: routes.reviewKatakana },
+      { label: 'Hiragana', path: routes.reviewHiragana }
     ]
   },
   {
@@ -146,49 +146,49 @@ export const navGroups: NavGroup[] = [
   kanjiGroup,
   ...courseGroups,
   {
-    label: { vi: 'Luyện nghe' },
+    label: 'Luyện nghe',
     path: LISTENING_PATH,
     icon: HeadphonesOutlinedIcon,
     children: []
   },
   {
-    label: { vi: 'Thi thử JLPT' },
+    label: 'Thi thử JLPT',
     path: MOCK_TEST_PATH,
     icon: AssignmentOutlinedIcon,
     children: []
   },
   {
-    label: { vi: 'Luyện tập' },
+    label: 'Luyện tập',
     path: '/practice',
     toggleOnly: true,
     icon: ReplayOutlinedIcon,
     children: [
       {
-        label: { vi: 'Chia thể て' },
+        label: 'Chia thể て',
         path: routes.practice.verbs.te
       },
       {
-        label: { vi: 'Chia thể ない' },
+        label: 'Chia thể ない',
         path: routes.practice.verbs.nai
       },
       {
-        label: { vi: 'Chia thể nguyên dạng' },
+        label: 'Chia thể nguyên dạng',
         path: routes.practice.verbs.dictionary
       },
       {
-        label: { vi: 'Trợ từ' },
+        label: 'Trợ từ',
         path: routes.practice.particles
       }
     ]
   },
   {
-    label: { vi: 'Tổng hợp từ vựng và mẫu câu' },
+    label: 'Tổng hợp từ vựng và mẫu câu',
     path: routes.vocabulary,
     icon: MenuBookOutlinedIcon,
     children: []
   },
   {
-    label: { vi: 'Flashcards' },
+    label: 'Flashcards',
     path: routes.flashcards,
     icon: StyleOutlinedIcon,
     children: []
@@ -223,7 +223,7 @@ export async function loadCourseLessonNavItems(level: CourseLevel): Promise<NavI
       path: courseIntroPath(level)
     });
     items.push({
-      label: { vi: 'Tham khảo' },
+      label: 'Tham khảo',
       path: courseReferencePath(level)
     });
   }

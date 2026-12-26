@@ -32,7 +32,6 @@ import {
   highlightIconSx,
   highlightSurfaceSx
 } from '@/theme/surfaces.ts';
-import type { Locale } from '@/types/i18n.ts';
 import { shuffle } from '@/utils/shuffle.ts';
 import type { FlashcardFront } from '@/types/course.ts';
 
@@ -52,7 +51,7 @@ const GRADE_COLORS: Record<ReviewGrade, 'error' | 'success'> = {
 type ReviewSessionProps = {
   /** Due cards in review order. Read once when the session starts. */
   cards: VocabFlashcard[];
-  locale: Locale;
+
   front: FlashcardFront;
   /** Set to show the swap-sides button in the card corner. */
   onFrontChange?: (front: FlashcardFront) => void;
@@ -222,7 +221,7 @@ function ReviewEndCard({ icon, title, progress, actions, note }: ReviewEndCardPr
 
 export function ReviewSession({
   cards,
-  locale,
+
   front,
   onFrontChange,
   defaultFront,
@@ -614,7 +613,6 @@ export function ReviewSession({
           <FlashcardStage
             card={card}
             position={session.history.length}
-            locale={locale}
             front={front}
             flipped={session.flipped}
             onFlip={(flipped) => setSession((previous) => ({ ...previous, flipped }))}

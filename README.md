@@ -105,31 +105,26 @@ Put them in `.env.local` (git-ignored; never commit real values). All are option
 
 ```
 src/app/
-  layout.tsx             passthrough root (global metadata)
+  layout.tsx             html, global metadata, next-intl, MUI cache, app chrome
   not-found.tsx          404 page
   sitemap.ts             sitemap
-  [locale]/              every route (one locale, vi, hidden from the URL)
-    layout.tsx           html, next-intl, MUI cache, app chrome
-    alphabet/**          charts and exercises
-    [jlptLevel]/**       course, lesson, vocab index, intro, reference
-    kanji/**             hub, tracks, lessons, quiz, writing, radicals
-src/proxy.ts             next-intl middleware: root URLs onto the [locale] segment
+  alphabet/**            charts and exercises
+  [jlptLevel]/**         course, lesson, vocab index, intro, reference
+  kanji/**               hub, tracks, lessons, quiz, writing, radicals
 src/constants/courses/   n5 and n4 lesson content
 src/constants/kanji/     tracks, lessons, radicals
 src/features/            alphabet exercises, course quiz UI, N5 intro and reference
 src/components/          shared UI
-src/i18n/                next-intl routing, messages, SEO
+src/i18n/                next-intl messages, SEO
 ```
 
 ## Routing & i18n
 
-- File-based routing under `src/app/[locale]/**`. Each route file is a server
-  component: `generateStaticParams` + `generateMetadata`, with
+- File-based routing under `src/app/**`. Each route file is a server
+  component: `generateMetadata`, plus `generateStaticParams` for dynamic segments, with
   the view inlined or in a colocated `_components/` folder. Shared clusters
   stay in `src/features/`.
 - The site is Vietnamese only, at the root (`/`, `/n5/lesson-1`, ...).
-  `src/proxy.ts` (next-intl) maps those URLs onto the `[locale]` segment, and
-  `next.config.ts` redirects old `/vi/...` and `/en/...` links to them.
 - Course routes: `/<level>`, `/<level>/vocabulary`, `/<level>/<lesson-id>`,
   and `.../vocabulary|grammar|reading|writing`. N5 also has `/n5/intro` and
   `/n5/reference`.
@@ -140,9 +135,8 @@ src/i18n/                next-intl routing, messages, SEO
 
 ## Deployment (Vercel)
 
-Nihongoes is a Next.js (App Router) app deployed on Vercel. It runs on a Node
-server (required by `proxy.ts`, which serves the root URLs from the
-`[locale]` segment); every route is still statically pre-rendered (SSG). Vercel
+Nihongoes is a Next.js (App Router) app deployed on Vercel. Routes are
+statically pre-rendered (SSG); there is no middleware. Vercel
 auto-detects Next.js: connect the repo and set the `SENTRY_AUTH_TOKEN` env var
 for source map upload. The custom domain is configured in the Vercel dashboard.
 

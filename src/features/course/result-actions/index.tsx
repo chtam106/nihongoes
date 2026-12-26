@@ -4,7 +4,7 @@ import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import ReplayIcon from '@mui/icons-material/Replay';
 import { Box, Button, Stack } from '@mui/material';
-import { LocaleLink as RouterLink } from '@/components/locale-link';
+import { AppLink as RouterLink } from '@/components/app-link';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
 type ResultRetryButtonsProps = {

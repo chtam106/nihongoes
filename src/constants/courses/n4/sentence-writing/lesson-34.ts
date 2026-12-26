@@ -6,23 +6,23 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting = {
       pattern: 'N の／V-た とおりに、V',
       items: [
         {
-          prompt: { vi: 'Lắp đồ nội thất theo sách hướng dẫn.' },
+          prompt: 'Lắp đồ nội thất theo sách hướng dẫn.',
           ja: '{説|せつ}{明|めい}{書|しょ}の とおりに、{家|か}{具|ぐ}を {組|く}み{立|た}てます。'
         },
         {
-          prompt: { vi: 'Gập giấy theo đường kẻ.' },
+          prompt: 'Gập giấy theo đường kẻ.',
           ja: '{線|せん}の とおりに、{紙|かみ}を {折|お}ります。'
         },
         {
-          prompt: { vi: 'Làm theo mũi tên trên hình.' },
+          prompt: 'Làm theo mũi tên trên hình.',
           ja: '{図|ず}の {矢|や}{印|じるし}の とおりに、{進|すす}みます。'
         },
         {
-          prompt: { vi: 'Tôi đánh răng đúng như nha sĩ đã chỉ.' },
+          prompt: 'Tôi đánh răng đúng như nha sĩ đã chỉ.',
           ja: '{歯|は}{医|い}{者|しゃ}さんに {習|なら}った とおりに、{歯|は}を {磨|みが}いています。'
         },
         {
-          prompt: { vi: 'Anh thử làm đúng như tôi vừa làm xem.' },
+          prompt: 'Anh thử làm đúng như tôi vừa làm xem.',
           ja: '{私|わたし}が やった とおりに、やって みて ください。'
         }
       ]
@@ -31,23 +31,23 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting = {
       pattern: 'N の／V-た あとで、V',
       items: [
         {
-          prompt: { vi: 'Sau giờ làm đi uống cùng nhau không?' },
+          prompt: 'Sau giờ làm đi uống cùng nhau không?',
           ja: '{仕|し}{事|ごと}の あとで、いっしょに {飲|の}みに {行|い}きませんか。'
         },
         {
-          prompt: { vi: 'Ăn tối xong tôi đi dạo.' },
+          prompt: 'Ăn tối xong tôi đi dạo.',
           ja: '{晩|ばん}ご{飯|はん}を {食|た}べた あとで、{散|さん}{歩|ぽ}します。'
         },
         {
-          prompt: { vi: 'Xem phim xong chúng tôi ăn ở nhà hàng.' },
+          prompt: 'Xem phim xong chúng tôi ăn ở nhà hàng.',
           ja: '{映|えい}{画|が}を {見|み}た あとで、レストランで {食|しょく}{事|じ}しました。'
         },
         {
-          prompt: { vi: 'Cắt rau xong thì cho vào nồi.' },
+          prompt: 'Cắt rau xong thì cho vào nồi.',
           ja: '{野|や}{菜|さい}を {切|き}った あとで、なべに {入|い}れます。'
         },
         {
-          prompt: { vi: 'Nghe giải thích xong rồi hãy đặt câu hỏi.' },
+          prompt: 'Nghe giải thích xong rồi hãy đặt câu hỏi.',
           ja: '{説|せつ}{明|めい}を {聞|き}いた あとで、{質|しつ}{問|もん}して ください。'
         }
       ]
@@ -56,23 +56,23 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-て ＋ V',
       items: [
         {
-          prompt: { vi: 'Hãy chấm xì dầu hoặc nước sốt rồi ăn.' },
+          prompt: 'Hãy chấm xì dầu hoặc nước sốt rồi ăn.',
           ja: 'しょうゆか ソースを つけて {食|た}べて ください。'
         },
         {
-          prompt: { vi: 'Tôi thắt dây an toàn rồi lái.' },
+          prompt: 'Tôi thắt dây an toàn rồi lái.',
           ja: 'シートベルトを して {運|うん}{転|てん}します。'
         },
         {
-          prompt: { vi: 'Tôi đặt trứng lên trên cơm rồi ăn.' },
+          prompt: 'Tôi đặt trứng lên trên cơm rồi ăn.',
           ja: 'ご{飯|はん}の {上|うえ}に {卵|たまご}を {載|の}せて {食|た}べます。'
         },
         {
-          prompt: { vi: 'Tôi cho gia vị trước rồi om.' },
+          prompt: 'Tôi cho gia vị trước rồi om.',
           ja: '{先|さき}に {調|ちょう}{味|み}{料|りょう}を {入|い}れて {煮|に}ます。'
         },
         {
-          prompt: { vi: 'Cắt hành tây rồi cho vào nồi.' },
+          prompt: 'Cắt hành tây rồi cho vào nồi.',
           ja: '{玉|たま}ねぎを {切|き}って、なべに {入|い}れます。'
         }
       ]
@@ -81,23 +81,23 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-ないで ＋ V',
       items: [
         {
-          prompt: { vi: 'Món sushi này hãy ăn mà không chấm xì dầu.' },
+          prompt: 'Món sushi này hãy ăn mà không chấm xì dầu.',
           ja: 'この すしは しょうゆを つけないで {食|た}べて ください。'
         },
         {
-          prompt: { vi: 'Tôi lỡ ra ngoài mà không mang ô.' },
+          prompt: 'Tôi lỡ ra ngoài mà không mang ô.',
           ja: '{傘|かさ}を {持|も}たないで {出|で}かけて しまいました。'
         },
         {
-          prompt: { vi: 'Thử đọc câu này mà không dùng từ điển xem.' },
+          prompt: 'Thử đọc câu này mà không dùng từ điển xem.',
           ja: '{辞|じ}{書|しょ}を {使|つか}わないで、この {文|ぶん}を {読|よ}んで みて ください。'
         },
         {
-          prompt: { vi: 'Vỏ rau đừng vứt đi, dùng để nấu canh.' },
+          prompt: 'Vỏ rau đừng vứt đi, dùng để nấu canh.',
           ja: '{野|や}{菜|さい}の {皮|かわ}は {捨|す}てないで、スープに {使|つか}います。'
         },
         {
-          prompt: { vi: 'Tôi đi làm mà không ăn sáng.' },
+          prompt: 'Tôi đi làm mà không ăn sáng.',
           ja: '{朝|あさ}ご{飯|はん}を {食|た}べないで {会|かい}{社|しゃ}へ {行|い}きました。'
         }
       ]
@@ -105,11 +105,11 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'Như thế này có được không?' },
+      prompt: 'Như thế này có được không?',
       ja: 'これで いいですか。'
     },
     {
-      prompt: { vi: 'Như thế nào ạ?' },
+      prompt: 'Như thế nào ạ?',
       ja: 'いかがですか。'
     }
   ]

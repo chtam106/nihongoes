@@ -29,7 +29,7 @@ function kanaCards(script: 'hiragana' | 'katakana', mark: 'h' | 'k'): Resolvable
     cards.push({
       id: `kana:${mark}:${cell.char}`,
       type: 'kana',
-      item: { kana: cell.char, meaning: { vi: cell.romaji } }
+      item: { kana: cell.char, meaning: cell.romaji }
     });
   }
 
@@ -44,9 +44,7 @@ export const RADICALS_PER_FLASHCARD_COLLECTION = 20;
  */
 function radicalCardGroups(): ResolvableFlashcard[][] {
   return radicalsInStrokeOrder().map((radical) => {
-    const meaning = {
-      vi: formatRadicalMeaning(radical)
-    };
+    const meaning = formatRadicalMeaning(radical);
     const glyphs = [radical.char, ...(radical.variants ?? [])];
 
     return glyphs.map((glyph, index) => ({
@@ -73,7 +71,7 @@ function radicalCollections(groups: ResolvableFlashcard[][]): DefaultCollection[
 
     collections.push({
       id: `default-radicals-${from}-${to}`,
-      name: { vi: `Bộ thủ kanji | ${from}-${to}` },
+      name: `Bộ thủ kanji | ${from}-${to}`,
       cards: chunk.map((card) => ({ id: card.id, type: card.type }))
     });
   }
@@ -88,7 +86,7 @@ function jlptLessonCollections(level: CourseLevel): DefaultCollection[] {
     .filter((entry) => entry.level === level)
     .map(({ lesson }) => ({
       id: `default-${level}-${lesson.id}`,
-      name: { vi: `${label} | Bài ${lesson.number}: ${lesson.title.vi}` },
+      name: `${label} | Bài ${lesson.number}: ${lesson.title}`,
       cards: flashcardRefsForLesson(lesson)
     }));
 }
@@ -111,12 +109,12 @@ export function getLightFlashcardDefaults(): LightFlashcardDefaults {
       collections: [
         {
           id: 'default-hiragana',
-          name: { vi: 'Bảng chữ cái Hiragana' },
+          name: 'Bảng chữ cái Hiragana',
           cards: hiragana.map((card) => ({ id: card.id, type: card.type }))
         },
         {
           id: 'default-katakana',
-          name: { vi: 'Bảng chữ cái Katakana' },
+          name: 'Bảng chữ cái Katakana',
           cards: katakana.map((card) => ({ id: card.id, type: card.type }))
         },
         ...jlptLessonCollections('n5'),

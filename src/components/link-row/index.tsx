@@ -4,7 +4,7 @@ import type { ReactNode } from 'react';
 import ArrowForwardOutlined from '@mui/icons-material/ArrowForwardOutlined';
 import { Box, Card, CardActionArea, Typography } from '@mui/material';
 import Link from 'next/link';
-import { LocaleLink as RouterLink } from '@/components/locale-link';
+import { AppLink as RouterLink } from '@/components/app-link';
 import {
   HIGHLIGHT_ICON_COLOR,
   HIGHLIGHT_TEXT_COLOR,
@@ -18,9 +18,9 @@ type LinkRowProps = {
   title: ReactNode;
   /** Follows the title on the same line. Leave it out for a title-only row. */
   subtitle?: ReactNode;
-  /** A locale-agnostic app path (goes through `LocaleLink`). */
+  /** An app path (goes through `AppLink`). */
   to?: string;
-  /** A full URL path used as is (already carries its locale prefix). */
+  /** A full path with its query and hash, used as is. */
   href?: string;
   onClick?: () => void;
   /** Light pink fill with a bright pink icon and title so the row stands out. */

@@ -2,7 +2,7 @@
 
 import { Box, Breadcrumbs, Typography } from '@mui/material';
 import { Heading } from '@/components/heading';
-import { LocaleLink } from '@/components/locale-link';
+import { AppLink } from '@/components/app-link';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { focusVisibleSx } from '@/theme/focus.ts';
 
@@ -32,7 +32,7 @@ function BreadcrumbCrumb({ label, to }: BreadcrumbCrumbProps) {
 
   return (
     <Typography
-      component={LocaleLink}
+      component={AppLink}
       to={to}
       variant="body1"
       sx={(theme) => ({

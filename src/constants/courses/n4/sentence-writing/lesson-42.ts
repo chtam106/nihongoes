@@ -6,35 +6,35 @@ export const n4Lesson42SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-dict / N の ＋ ために、～',
       items: [
         {
-          prompt: { vi: 'Tôi học luật để trở thành luật sư.' },
+          prompt: 'Tôi học luật để trở thành luật sư.',
           ja: '{弁|べん}{護|ご}{士|し}に なる ために、{法|ほう}{律|りつ}を {勉|べん}{強|きょう}します。'
         },
         {
-          prompt: { vi: 'Tôi làm việc chăm chỉ vì gia đình.' },
+          prompt: 'Tôi làm việc chăm chỉ vì gia đình.',
           ja: '{家|か}{族|ぞく}の ために、{一|いっ}{生|しょう}{懸|けん}{命|めい} {働|はたら}いています。'
         },
         {
-          prompt: { vi: 'Nhạc sĩ luyện tập hết sức cho buổi hòa nhạc.' },
+          prompt: 'Nhạc sĩ luyện tập hết sức cho buổi hòa nhạc.',
           ja: '{音|おん}{楽|がく}{家|か}は コンサートの ために {一|いっ}{生|しょう}{懸|けん}{命|めい} {練|れん}{習|しゅう}します。'
         },
         {
-          prompt: { vi: 'Vì sức khỏe, sáng nào tôi cũng chạy bộ.' },
+          prompt: 'Vì sức khỏe, sáng nào tôi cũng chạy bộ.',
           ja: '{健|けん}{康|こう}の ために、{毎|まい}{朝|あさ} ジョギングを しています。'
         },
         {
-          prompt: { vi: 'Vì tương lai, tháng nào tôi cũng tiết kiệm tiền.' },
+          prompt: 'Vì tương lai, tháng nào tôi cũng tiết kiệm tiền.',
           ja: '{将|しょう}{来|らい}の ために、{毎|まい}{月|つき} {貯|ちょ}{金|きん}しています。'
         },
         {
-          prompt: { vi: 'Để mua nhà, tôi đã vay tiền ngân hàng.' },
+          prompt: 'Để mua nhà, tôi đã vay tiền ngân hàng.',
           ja: '{家|いえ}を {買|か}う ために、{銀|ぎん}{行|こう}で お{金|かね}を {借|か}りました。'
         },
         {
-          prompt: { vi: 'Vì con cháu, chúng ta phải bảo vệ thiên nhiên.' },
+          prompt: 'Vì con cháu, chúng ta phải bảo vệ thiên nhiên.',
           ja: '{子|こ}どもたちの ために、{自|し}{然|ぜん}を {守|まも}らなければ なりません。'
         },
         {
-          prompt: { vi: 'Tôi đang học tiếng Nhật để vào đại học ở Nhật.' },
+          prompt: 'Tôi đang học tiếng Nhật để vào đại học ở Nhật.',
           ja: '{日|に}{本|ほん}の {大|だい}{学|がく}に {入|はい}る ために、{日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}しています。'
         }
       ]
@@ -43,43 +43,43 @@ export const n4Lesson42SentenceWriting: LessonSentenceWriting = {
       pattern: 'V-dict の / N ＋ に ～',
       items: [
         {
-          prompt: { vi: 'Furoshiki được dùng để gói quà.' },
+          prompt: 'Furoshiki được dùng để gói quà.',
           ja: 'ふろしきは {贈|おく}り{物|もの}を {包|つつ}むのに {使|つか}います。'
         },
         {
-          prompt: { vi: 'Ấm đun rất tiện để đun nước sôi.' },
+          prompt: 'Ấm đun rất tiện để đun nước sôi.',
           ja: 'やかんは お{湯|ゆ}を {沸|わ}かすのに {便|べん}{利|り}です。'
         },
         {
-          prompt: { vi: 'Máy xay sinh tố rất tiện để làm nước ép.' },
+          prompt: 'Máy xay sinh tố rất tiện để làm nước ép.',
           ja: 'ミキサーは ジュースを {作|つく}るのに {便|べん}{利|り}です。'
         },
         {
-          prompt: { vi: 'Đồ mở nắp chai dùng để mở chai.' },
+          prompt: 'Đồ mở nắp chai dùng để mở chai.',
           ja: '{栓|せん}{抜|ぬ}きは びんの ふたを {開|あ}けるのに {使|つか}います。'
         },
         {
-          prompt: { vi: 'Đồ mở hộp dùng cho đồ hộp.' },
+          prompt: 'Đồ mở hộp dùng cho đồ hộp.',
           ja: '{缶|かん}{切|き}りは {缶|かん}{詰|づめ}を {開|あ}けるのに {使|つか}います。'
         },
         {
-          prompt: { vi: 'Nhiệt kế phù hợp để đo sốt.' },
+          prompt: 'Nhiệt kế phù hợp để đo sốt.',
           ja: '{体|たい}{温|おん}{計|けい}は {熱|ねつ}を {調|しら}べるのに {適|てき}しています。'
         },
         {
-          prompt: { vi: 'Bàn tính rất có ích cho việc tính toán.' },
+          prompt: 'Bàn tính rất có ích cho việc tính toán.',
           ja: 'そろばんは {計|けい}{算|さん}するのに {役|やく}に {立|た}ちます。'
         },
         {
-          prompt: { vi: 'Cuốn từ điển này rất tiện để tra chữ Hán.' },
+          prompt: 'Cuốn từ điển này rất tiện để tra chữ Hán.',
           ja: 'この {辞|じ}{書|しょ}は {漢|かん}{字|じ}を {調|しら}べるのに {便|べん}{利|り}です。'
         },
         {
-          prompt: { vi: 'Phong bì mừng dùng để bỏ tiền.' },
+          prompt: 'Phong bì mừng dùng để bỏ tiền.',
           ja: 'のし{袋|ぶくろ}は お{金|かね}を {入|い}れるのに {使|つか}います。'
         },
         {
-          prompt: { vi: 'Túi này chắc chắn và tiện cho du lịch.' },
+          prompt: 'Túi này chắc chắn và tiện cho du lịch.',
           ja: 'この かばんは {丈|じょう}{夫|ぶ}で、{旅|りょ}{行|こう}に {便|べん}{利|り}です。'
         }
       ]
@@ -88,23 +88,23 @@ export const n4Lesson42SentenceWriting: LessonSentenceWriting = {
       pattern: 'Quantifier ＋ は / も',
       items: [
         {
-          prompt: { vi: 'Tôi định tiết kiệm ít nhất một nửa tiền thưởng.' },
+          prompt: 'Tôi định tiết kiệm ít nhất một nửa tiền thưởng.',
           ja: 'ボーナスの {半|はん}{分|ぶん}は {貯|ちょ}{金|きん}する つもりです。'
         },
         {
-          prompt: { vi: 'Anh để dành tới một nửa luôn sao?' },
+          prompt: 'Anh để dành tới một nửa luôn sao?',
           ja: '{半|はん}{分|ぶん}も {貯|ちょ}{金|きん}するんですか。'
         },
         {
-          prompt: { vi: 'Công việc này ít nhất cũng mất ba ngày.' },
+          prompt: 'Công việc này ít nhất cũng mất ba ngày.',
           ja: 'この {仕|し}{事|ごと}は {少|すく}なくとも {3日|みっか}は かかります。'
         },
         {
-          prompt: { vi: 'Đi bộ ra ga mất tận 30 phút.' },
+          prompt: 'Đi bộ ra ga mất tận 30 phút.',
           ja: '{駅|えき}まで {歩|ある}いて 30{分|ぷん}も かかりました。'
         },
         {
-          prompt: { vi: 'Trước quán ramen đó có tới 50 người đang xếp hàng.' },
+          prompt: 'Trước quán ramen đó có tới 50 người đang xếp hàng.',
           ja: 'あの ラーメン{屋|や}の {前|まえ}に 50{人|にん}も {並|なら}んでいます。'
         }
       ]
@@ -113,23 +113,23 @@ export const n4Lesson42SentenceWriting: LessonSentenceWriting = {
       pattern: 'N ＋ によって',
       items: [
         {
-          prompt: { vi: 'Mì cốc được phát minh bởi Ando Momofuku.' },
+          prompt: 'Mì cốc được phát minh bởi Ando Momofuku.',
           ja: 'カップめんは {安|あん}{藤|どう}{百|もも}{福|ふく}によって {発|はつ}{明|めい}されました。'
         },
         {
-          prompt: { vi: 'Giá cả khác nhau tùy theo cửa hàng.' },
+          prompt: 'Giá cả khác nhau tùy theo cửa hàng.',
           ja: '{値|ね}{段|だん}は {店|みせ}によって {違|ちが}います。'
         },
         {
-          prompt: { vi: 'Phong tục khác nhau tùy theo quốc gia.' },
+          prompt: 'Phong tục khác nhau tùy theo quốc gia.',
           ja: '{習|しゅう}{慣|かん}は {国|くに}によって {違|ちが}います。'
         },
         {
-          prompt: { vi: 'Bức tranh này được vẽ bởi một họa sĩ nổi tiếng.' },
+          prompt: 'Bức tranh này được vẽ bởi một họa sĩ nổi tiếng.',
           ja: 'この {絵|え}は {有|ゆう}{名|めい}な {画|が}{家|か}によって {描|か}かれました。'
         },
         {
-          prompt: { vi: 'Bài hát này được nhạc sĩ viết.' },
+          prompt: 'Bài hát này được nhạc sĩ viết.',
           ja: 'この {歌|うた}は {音|おん}{楽|がく}{家|か}によって {書|か}かれました。'
         }
       ]

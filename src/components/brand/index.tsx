@@ -1,5 +1,5 @@
 import { Box, Stack, Typography } from '@mui/material';
-import { LocaleLink as RouterLink } from '@/components/locale-link';
+import { AppLink as RouterLink } from '@/components/app-link';
 import { alpha } from '@mui/material/styles';
 import { routes } from '@/constants/routes.ts';
 import { SITE_NAME } from '@/constants/site.ts';

@@ -15,7 +15,7 @@ export type PracticeVerb = {
   masu: string;
   te: string;
   nai: string;
-  meaning: { vi: string };
+  meaning: string;
   specialTe?: boolean;
   specialNai?: boolean;
   /** The part written in kanji, with its furigana (`{買|か}い{物|もの}`). */
@@ -66,7 +66,7 @@ function withKanji(verb: PracticeVerb): PracticeVerb {
 
 export type VerbPracticeGroup = {
   id: VerbSubgroupId;
-  label: { vi: string };
+  label: string;
   verbs: PracticeVerb[];
 };
 
@@ -80,17 +80,17 @@ export type VerbQuestion = {
 const groups: Omit<VerbPracticeGroup, 'verbs'>[] = [
   {
     id: 'godanUtsuru',
-    label: { vi: 'Nhóm I · う／つ／る → って' }
+    label: 'Nhóm I · う／つ／る → って'
   },
   {
     id: 'godanMbn',
-    label: { vi: 'Nhóm I · む／ぶ／ぬ → んで' }
+    label: 'Nhóm I · む／ぶ／ぬ → んで'
   },
-  { id: 'godanKu', label: { vi: 'Nhóm I · く → いて' } },
-  { id: 'godanGu', label: { vi: 'Nhóm I · ぐ → いで' } },
-  { id: 'godanSu', label: { vi: 'Nhóm I · す → して' } },
-  { id: 'ichidan', label: { vi: 'Nhóm II · る → て／ない' } },
-  { id: 'irregular', label: { vi: 'Nhóm III · する／くる' } }
+  { id: 'godanKu', label: 'Nhóm I · く → いて' },
+  { id: 'godanGu', label: 'Nhóm I · ぐ → いで' },
+  { id: 'godanSu', label: 'Nhóm I · す → して' },
+  { id: 'ichidan', label: 'Nhóm II · る → て／ない' },
+  { id: 'irregular', label: 'Nhóm III · する／くる' }
 ];
 
 /** Curated examples: exactly five verbs in each subgroup, with explicit answer forms. */
@@ -101,35 +101,35 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'あいます',
       te: 'あって',
       nai: 'あわない',
-      meaning: { vi: 'gặp' }
+      meaning: 'gặp'
     },
     {
       dictionary: 'まつ',
       masu: 'まちます',
       te: 'まって',
       nai: 'またない',
-      meaning: { vi: 'đợi, chờ' }
+      meaning: 'đợi, chờ'
     },
     {
       dictionary: 'いう',
       masu: 'いいます',
       te: 'いって',
       nai: 'いわない',
-      meaning: { vi: 'nói' }
+      meaning: 'nói'
     },
     {
       dictionary: 'おわる',
       masu: 'おわります',
       te: 'おわって',
       nai: 'おわらない',
-      meaning: { vi: 'kết thúc' }
+      meaning: 'kết thúc'
     },
     {
       dictionary: 'ある',
       masu: 'あります',
       te: 'あって',
       nai: 'ない',
-      meaning: { vi: 'có, tồn tại (đồ vật)' },
+      meaning: 'có, tồn tại (đồ vật)',
       specialNai: true
     }
   ],
@@ -139,35 +139,35 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'あそびます',
       te: 'あそんで',
       nai: 'あそばない',
-      meaning: { vi: 'chơi, đi chơi' }
+      meaning: 'chơi, đi chơi'
     },
     {
       dictionary: 'のむ',
       masu: 'のみます',
       te: 'のんで',
       nai: 'のまない',
-      meaning: { vi: 'uống' }
+      meaning: 'uống'
     },
     {
       dictionary: 'よむ',
       masu: 'よみます',
       te: 'よんで',
       nai: 'よまない',
-      meaning: { vi: 'đọc' }
+      meaning: 'đọc'
     },
     {
       dictionary: 'やすむ',
       masu: 'やすみます',
       te: 'やすんで',
       nai: 'やすまない',
-      meaning: { vi: 'nghỉ ngơi, nghỉ học/làm' }
+      meaning: 'nghỉ ngơi, nghỉ học/làm'
     },
     {
       dictionary: 'すむ',
       masu: 'すみます',
       te: 'すんで',
       nai: 'すまない',
-      meaning: { vi: 'sống, cư trú' }
+      meaning: 'sống, cư trú'
     }
   ],
   godanKu: [
@@ -176,28 +176,28 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'あるきます',
       te: 'あるいて',
       nai: 'あるかない',
-      meaning: { vi: 'đi bộ' }
+      meaning: 'đi bộ'
     },
     {
       dictionary: 'かく',
       masu: 'かきます',
       te: 'かいて',
       nai: 'かかない',
-      meaning: { vi: 'viết' }
+      meaning: 'viết'
     },
     {
       dictionary: 'きく',
       masu: 'ききます',
       te: 'きいて',
       nai: 'きかない',
-      meaning: { vi: 'nghe, hỏi' }
+      meaning: 'nghe, hỏi'
     },
     {
       dictionary: 'いく',
       masu: 'いきます',
       te: 'いって',
       nai: 'いかない',
-      meaning: { vi: 'đi' },
+      meaning: 'đi',
       specialTe: true
     },
     {
@@ -205,7 +205,7 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'はたらきます',
       te: 'はたらいて',
       nai: 'はたらかない',
-      meaning: { vi: 'làm việc' }
+      meaning: 'làm việc'
     }
   ],
   godanGu: [
@@ -214,35 +214,35 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'いそぎます',
       te: 'いそいで',
       nai: 'いそがない',
-      meaning: { vi: 'vội, gấp' }
+      meaning: 'vội, gấp'
     },
     {
       dictionary: 'およぐ',
       masu: 'およぎます',
       te: 'およいで',
       nai: 'およがない',
-      meaning: { vi: 'bơi' }
+      meaning: 'bơi'
     },
     {
       dictionary: 'ぬぐ',
       masu: 'ぬぎます',
       te: 'ぬいで',
       nai: 'ぬがない',
-      meaning: { vi: 'cởi (quần áo)' }
+      meaning: 'cởi (quần áo)'
     },
     {
       dictionary: 'さわぐ',
       masu: 'さわぎます',
       te: 'さわいで',
       nai: 'さわがない',
-      meaning: { vi: 'làm ồn' }
+      meaning: 'làm ồn'
     },
     {
       dictionary: 'そそぐ',
       masu: 'そそぎます',
       te: 'そそいで',
       nai: 'そそがない',
-      meaning: { vi: 'rót, đổ' }
+      meaning: 'rót, đổ'
     }
   ],
   godanSu: [
@@ -251,35 +251,35 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'はなします',
       te: 'はなして',
       nai: 'はなさない',
-      meaning: { vi: 'nói, trò chuyện' }
+      meaning: 'nói, trò chuyện'
     },
     {
       dictionary: 'かえす',
       masu: 'かえします',
       te: 'かえして',
       nai: 'かえさない',
-      meaning: { vi: 'trả lại' }
+      meaning: 'trả lại'
     },
     {
       dictionary: 'だす',
       masu: 'だします',
       te: 'だして',
       nai: 'ださない',
-      meaning: { vi: 'lấy ra, nộp' }
+      meaning: 'lấy ra, nộp'
     },
     {
       dictionary: 'けす',
       masu: 'けします',
       te: 'けして',
       nai: 'けさない',
-      meaning: { vi: 'tắt, xóa' }
+      meaning: 'tắt, xóa'
     },
     {
       dictionary: 'なくす',
       masu: 'なくします',
       te: 'なくして',
       nai: 'なくさない',
-      meaning: { vi: 'làm mất' }
+      meaning: 'làm mất'
     }
   ],
   ichidan: [
@@ -288,35 +288,35 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'たべます',
       te: 'たべて',
       nai: 'たべない',
-      meaning: { vi: 'ăn' }
+      meaning: 'ăn'
     },
     {
       dictionary: 'みる',
       masu: 'みます',
       te: 'みて',
       nai: 'みない',
-      meaning: { vi: 'xem, nhìn' }
+      meaning: 'xem, nhìn'
     },
     {
       dictionary: 'おきる',
       masu: 'おきます',
       te: 'おきて',
       nai: 'おきない',
-      meaning: { vi: 'thức dậy' }
+      meaning: 'thức dậy'
     },
     {
       dictionary: 'ねる',
       masu: 'ねます',
       te: 'ねて',
       nai: 'ねない',
-      meaning: { vi: 'ngủ' }
+      meaning: 'ngủ'
     },
     {
       dictionary: 'でる',
       masu: 'でます',
       te: 'でて',
       nai: 'でない',
-      meaning: { vi: 'ra, rời khỏi' }
+      meaning: 'ra, rời khỏi'
     }
   ],
   irregular: [
@@ -325,35 +325,35 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'します',
       te: 'して',
       nai: 'しない',
-      meaning: { vi: 'làm' }
+      meaning: 'làm'
     },
     {
       dictionary: 'くる',
       masu: 'きます',
       te: 'きて',
       nai: 'こない',
-      meaning: { vi: 'đến' }
+      meaning: 'đến'
     },
     {
       dictionary: 'べんきょうする',
       masu: 'べんきょうします',
       te: 'べんきょうして',
       nai: 'べんきょうしない',
-      meaning: { vi: 'học' }
+      meaning: 'học'
     },
     {
       dictionary: 'でんわする',
       masu: 'でんわします',
       te: 'でんわして',
       nai: 'でんわしない',
-      meaning: { vi: 'gọi điện thoại' }
+      meaning: 'gọi điện thoại'
     },
     {
       dictionary: 'かいものする',
       masu: 'かいものします',
       te: 'かいものして',
       nai: 'かいものしない',
-      meaning: { vi: 'mua sắm' }
+      meaning: 'mua sắm'
     }
   ]
 };

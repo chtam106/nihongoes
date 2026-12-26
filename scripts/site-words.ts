@@ -89,18 +89,14 @@ export function collectSiteWords(
   return track.lessons.filter(inRange).flatMap((lesson) =>
     lesson.kanji.flatMap((entry) => {
       const id = `${lesson.number}:${entry.char}`;
-      // Read by the writing page. A flashcard reads only words, so an example's clip.
-      const reading = (entry.onyomi[0] ?? entry.kunyomi[0] ?? entry.char).replace('.', '');
 
-      return [
-        kanjiWord(`${id}:${reading}`, reading, reading),
-        ...entry.examples.map((example) => {
-          const text = example.parts.map((part) => part.text).join('');
-          const reading = example.parts.map((part) => part.reading).join('');
+      // Only words are read aloud, never a bare on/kun reading.
+      return entry.examples.map((example) => {
+        const text = example.parts.map((part) => part.text).join('');
+        const reading = example.parts.map((part) => part.reading).join('');
 
-          return kanjiWord(`${id}:${text}`, text, reading);
-        })
-      ];
+        return kanjiWord(`${id}:${text}`, text, reading);
+      });
     })
   );
 }

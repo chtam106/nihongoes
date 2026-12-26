@@ -4,7 +4,7 @@ import { type SyntheticEvent } from 'react';
 import ArrowForwardOutlined from '@mui/icons-material/ArrowForwardOutlined';
 import CloseOutlined from '@mui/icons-material/CloseOutlined';
 import { Box, Button, Dialog, IconButton } from '@mui/material';
-import { LocaleLink } from '@/components/locale-link';
+import { AppLink } from '@/components/app-link';
 import { GrammarPointCard } from '@/components/grammar-point-card';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import type { GrammarFlashcardData } from '@/constants/flashcards/catalog.ts';
@@ -74,7 +74,7 @@ export function GrammarDetailsDialog({ grammar, open, onClose }: GrammarDetailsD
           point={grammar.point}
           afterTitle={
             <Button
-              component={LocaleLink}
+              component={AppLink}
               to={grammar.path}
               target="_blank"
               rel="noopener"

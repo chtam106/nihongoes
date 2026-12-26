@@ -1,6 +1,6 @@
 import { Box, Container, Link, Typography } from '@mui/material';
 import { routes } from '@/constants/routes.ts';
-import { Link as LocaleHref } from '@/i18n/navigation.tsx';
+import NextLink from 'next/link';
 
 // The footer copy stays in English (per the user's choice).
 const FOOTER_VIBE = 'Designed by CHT, coded with AI.';
@@ -31,11 +31,11 @@ export function Footer() {
             Contact us
           </Link>
           {' · '}
-          <Link component={LocaleHref} href={routes.privacy} color="primary" underline="hover">
+          <Link component={NextLink} href={routes.privacy} color="primary" underline="hover">
             Privacy
           </Link>
           {' · '}
-          <Link component={LocaleHref} href={routes.credits} color="primary" underline="hover">
+          <Link component={NextLink} href={routes.credits} color="primary" underline="hover">
             Credits
           </Link>
         </Typography>

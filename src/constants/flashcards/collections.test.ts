@@ -223,7 +223,7 @@ describe('collection edits', () => {
 
 const hiraganaDefault: DefaultCollection = {
   id: 'default-hiragana',
-  name: { vi: 'Bảng chữ cái Hiragana' },
+  name: 'Bảng chữ cái Hiragana',
   cards: [
     { id: 'kana:h:あ', type: 'kana' },
     { id: 'kana:h:い', type: 'kana' }
@@ -232,23 +232,18 @@ const hiraganaDefault: DefaultCollection = {
 
 describe('built-in collections', () => {
   it('seeds an empty untitled custom collection when the store has none', () => {
-    expect(resolveCollections(EMPTY_FLASHCARD_STORE, [], 'vi')).toEqual([
+    expect(resolveCollections(EMPTY_FLASHCARD_STORE, [])).toEqual([
       { id: 'untitled', name: 'Untitled collection', cards: [] }
     ]);
-    expect(resolveCollections(EMPTY_FLASHCARD_STORE, [], 'vi')[0]?.name).toBe(
-      'Untitled collection'
-    );
+    expect(resolveCollections(EMPTY_FLASHCARD_STORE, [])[0]?.name).toBe('Untitled collection');
     expect(
-      storeFromResolved(
-        EMPTY_FLASHCARD_STORE,
-        resolveCollections(EMPTY_FLASHCARD_STORE, [], 'vi'),
-        []
-      ).overrides
+      storeFromResolved(EMPTY_FLASHCARD_STORE, resolveCollections(EMPTY_FLASHCARD_STORE, []), [])
+        .overrides
     ).toEqual([]);
   });
 
-  it('shows defaults for the active locale and ignores legacy hidden ids', () => {
-    const resolvedVi = resolveCollections(EMPTY_FLASHCARD_STORE, [hiraganaDefault], 'vi');
+  it('shows defaults and ignores legacy hidden ids', () => {
+    const resolvedVi = resolveCollections(EMPTY_FLASHCARD_STORE, [hiraganaDefault]);
 
     expect(resolvedVi[0]?.id).toBe('untitled');
     expect(resolvedVi.find((collection) => collection.id === 'default-hiragana')?.name).toBe(
@@ -256,17 +251,17 @@ describe('built-in collections', () => {
     );
 
     expect(
-      resolveCollections({ overrides: [], hidden: ['default-hiragana'] }, [hiraganaDefault], 'vi')
+      resolveCollections({ overrides: [], hidden: ['default-hiragana'] }, [hiraganaDefault])
     ).toHaveLength(2);
 
-    const resolved = resolveCollections(EMPTY_FLASHCARD_STORE, [hiraganaDefault], 'vi');
+    const resolved = resolveCollections(EMPTY_FLASHCARD_STORE, [hiraganaDefault]);
     const afterDelete = deleteCollection(resolved, 'default-hiragana');
 
     expect(afterDelete).toEqual(resolved);
   });
 
   it('remembers a removed card and still translates an unedited name', () => {
-    const current = resolveCollections(EMPTY_FLASHCARD_STORE, [hiraganaDefault], 'vi');
+    const current = resolveCollections(EMPTY_FLASHCARD_STORE, [hiraganaDefault]);
     const toggled = toggleCardInCollection(current, 'default-hiragana', 'kana:h:あ');
     const stored = storeFromResolved(EMPTY_FLASHCARD_STORE, toggled, [hiraganaDefault]);
 
@@ -276,7 +271,7 @@ describe('built-in collections', () => {
       cards: [{ id: 'kana:h:い', type: 'kana' }]
     });
     expect(
-      resolveCollections(stored, [hiraganaDefault], 'vi').find(
+      resolveCollections(stored, [hiraganaDefault]).find(
         (collection) => collection.id === 'default-hiragana'
       )?.name
     ).toBe('Bảng chữ cái Hiragana');
@@ -342,8 +337,8 @@ describe('built-in collections', () => {
           card.type === 'kanji' || (card.type === 'vocab' && card.id.startsWith('kanji-word:'))
       )
     ).toBe(true);
-    expect(grade1Lesson1?.name.vi).toContain('Kanji lớp 1');
-    expect(grade1Lesson1?.name.vi).toContain('Bài 1');
+    expect(grade1Lesson1?.name).toContain('Kanji lớp 1');
+    expect(grade1Lesson1?.name).toContain('Bài 1');
     expect(kanji.cards[0]?.item.kanji).toBe('一');
 
     const kanken4Lessons = kanji.collections.filter((collection) =>
@@ -356,7 +351,7 @@ describe('built-in collections', () => {
     expect(kanken4Lessons.length).toBeGreaterThan(1);
     // A kanji that is a word on its own is represented by its word card instead.
     expect(kanken4Cards).toHaveLength(257);
-    expect(kanken4Lessons[0]?.name.vi).toContain('Kanken');
+    expect(kanken4Lessons[0]?.name).toContain('Kanken');
   });
 });
 

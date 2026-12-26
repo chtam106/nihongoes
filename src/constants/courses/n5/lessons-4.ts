@@ -4,287 +4,287 @@ import type { Lesson } from '@/constants/courses/types.ts';
 export const n5Lesson4: Lesson = {
   id: 'lesson-4',
   number: 4,
-  title: { vi: 'Mấy giờ rồi?' },
-  focus: { vi: 'Nói giờ, các thứ trong tuần và sinh hoạt hàng ngày.' },
+  title: 'Mấy giờ rồi?',
+  focus: 'Nói giờ, các thứ trong tuần và sinh hoạt hàng ngày.',
   vocab: [
     {
       word: '{起|お}きます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'dậy, thức dậy' }
+      meaning: 'dậy, thức dậy'
     },
     {
       word: '{寝|ね}ます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'ngủ, đi ngủ' }
+      meaning: 'ngủ, đi ngủ'
     },
     {
       word: '{働|はたら}きます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'làm việc' }
+      meaning: 'làm việc'
     },
     {
       word: '{休|やす}みます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nghỉ, nghỉ ngơi' }
+      meaning: 'nghỉ, nghỉ ngơi'
     },
     {
       word: '{勉|べん}{強|きょう}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'học, học bài (nói chung)' }
+      meaning: 'học, học bài (nói chung)'
     },
     {
       word: '{終|お}わります',
       partOfSpeech: 'verb',
-      meaning: { vi: 'kết thúc, xong (việc, giờ học)' }
+      meaning: 'kết thúc, xong (việc, giờ học)'
     },
     {
       word: 'デパート',
       partOfSpeech: 'noun',
-      meaning: { vi: 'department store - cửa hàng bách hóa' }
+      meaning: 'department store - cửa hàng bách hóa'
     },
     {
       word: '{銀|ぎん}{行|こう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'ngân hàng' }
+      meaning: 'ngân hàng'
     },
     {
       word: '{郵|ゆう}{便|びん}{局|きょく}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'bưu điện' }
+      meaning: 'bưu điện'
     },
     {
       word: '{図|と}{書|しょ}{館|かん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thư viện' }
+      meaning: 'thư viện'
     },
     {
       word: '{美|び}{術|じゅつ}{館|かん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'bảo tàng mỹ thuật' }
+      meaning: 'bảo tàng mỹ thuật'
     },
     {
       word: '{今|いま}',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: { vi: 'adverb' },
-      meaning: { vi: 'bây giờ' }
+      meaningPartOfSpeech: 'adverb',
+      meaning: 'bây giờ'
     },
     {
       word: '〜{時|じ}',
       partOfSpeech: 'suffix',
       speech: 'じ',
-      meaning: { vi: '~ giờ' }
+      meaning: '~ giờ'
     },
     {
       word: '〜{分|ふん}',
       partOfSpeech: 'suffix',
       speech: 'ふん',
-      meaning: { vi: '~ phút' }
+      meaning: '~ phút'
     },
     {
       word: '{半|はん}',
       partOfSpeech: 'suffix',
-      meaning: { vi: 'rưỡi, nửa' }
+      meaning: 'rưỡi, nửa'
     },
     {
       word: '{何|なん}{時|じ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'mấy giờ' }
+      meaning: 'mấy giờ'
     },
     {
       word: '{何|なん}{分|ぷん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'mấy phút' }
+      meaning: 'mấy phút'
     },
     {
       word: '{午|ご}{前|ぜん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'sáng (trước 12 giờ trưa, thường đứng trước số giờ)' }
+      meaning: 'sáng (trước 12 giờ trưa, thường đứng trước số giờ)'
     },
     {
       word: '{午|ご}{後|ご}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'chiều, tối (sau 12 giờ trưa, thường đứng trước số giờ)' }
+      meaning: 'chiều, tối (sau 12 giờ trưa, thường đứng trước số giờ)'
     },
     {
       word: '{朝|あさ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'buổi sáng, sáng' }
+      meaning: 'buổi sáng, sáng'
     },
     {
       word: '{昼|ひる}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'buổi trưa, trưa' }
+      meaning: 'buổi trưa, trưa'
     },
     {
       word: '{晩|ばん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'buổi tối, tối (cũng nói よる)' }
+      meaning: 'buổi tối, tối (cũng nói よる)'
     },
     {
       word: 'おととい',
       partOfSpeech: 'noun',
-      meaning: { vi: 'hôm kia (hai ngày trước)' }
+      meaning: 'hôm kia (hai ngày trước)'
     },
     {
       word: 'きのう',
       partOfSpeech: 'noun',
-      meaning: { vi: 'hôm qua' }
+      meaning: 'hôm qua'
     },
     {
       word: '{今日|きょう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'hôm nay' }
+      meaning: 'hôm nay'
     },
     {
       word: 'あした',
       partOfSpeech: 'noun',
-      meaning: { vi: 'ngày mai' }
+      meaning: 'ngày mai'
     },
     {
       word: 'あさって',
       partOfSpeech: 'noun',
-      meaning: { vi: 'ngày kia' }
+      meaning: 'ngày kia'
     },
     {
       word: 'けさ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'sáng nay' }
+      meaning: 'sáng nay'
     },
     {
       word: '{今|こん}{晩|ばん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'tối nay' }
+      meaning: 'tối nay'
     },
     {
       word: '{休|やす}み',
       partOfSpeech: 'noun',
-      meaning: { vi: 'ngày nghỉ, giờ nghỉ, kỳ nghỉ' }
+      meaning: 'ngày nghỉ, giờ nghỉ, kỳ nghỉ'
     },
     {
       word: '{昼|ひる}{休|やす}み',
       partOfSpeech: 'noun',
-      meaning: { vi: 'giờ nghỉ trưa' }
+      meaning: 'giờ nghỉ trưa'
     },
     {
       word: '{試|し}{験|けん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'kỳ thi, bài kiểm tra' }
+      meaning: 'kỳ thi, bài kiểm tra'
     },
     {
       word: '{会|かい}{議|ぎ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'cuộc họp, hội nghị' }
+      meaning: 'cuộc họp, hội nghị'
     },
     {
       word: '{映|えい}{画|が}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'phim, điện ảnh' }
+      meaning: 'phim, điện ảnh'
     },
     {
       word: '{毎|まい}{朝|あさ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'mỗi sáng' }
+      meaning: 'mỗi sáng'
     },
     {
       word: '{毎|まい}{晩|ばん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'mỗi tối' }
+      meaning: 'mỗi tối'
     },
     {
       word: '{毎|まい}{日|にち}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'hàng ngày, mỗi ngày' }
+      meaning: 'hàng ngày, mỗi ngày'
     },
     {
       word: '{月|げつ}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ hai (trong tuần)' }
+      meaning: 'thứ hai (trong tuần)'
     },
     {
       word: '{火|か}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ ba (trong tuần)' }
+      meaning: 'thứ ba (trong tuần)'
     },
     {
       word: '{水|すい}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ tư (trong tuần)' }
+      meaning: 'thứ tư (trong tuần)'
     },
     {
       word: '{木|もく}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ năm (trong tuần)' }
+      meaning: 'thứ năm (trong tuần)'
     },
     {
       word: '{金|きん}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ sáu (trong tuần)' }
+      meaning: 'thứ sáu (trong tuần)'
     },
     {
       word: '{土|ど}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ bảy (trong tuần)' }
+      meaning: 'thứ bảy (trong tuần)'
     },
     {
       word: '{日|にち}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'chủ nhật' }
+      meaning: 'chủ nhật'
     },
     {
       word: '{何|なん}{曜|よう}{日|び}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thứ mấy (hỏi ngày trong tuần)' }
+      meaning: 'thứ mấy (hỏi ngày trong tuần)'
     },
     {
       word: '〜から',
       partOfSpeech: 'particle',
       speech: 'から',
-      meaning: { vi: 'từ ~' }
+      meaning: 'từ ~'
     },
     {
       word: '〜まで',
       partOfSpeech: 'particle',
       speech: 'まで',
-      meaning: { vi: 'đến ~' }
+      meaning: 'đến ~'
     },
     {
       word: '〜と〜',
       partOfSpeech: 'particle',
-      meaningPartOfSpeech: { vi: 'conjunction' },
-      meaning: { vi: '~ và ~ (nối danh từ)' }
+      meaningPartOfSpeech: 'conjunction',
+      meaning: '~ và ~ (nối danh từ)'
     },
     {
       word: '{番|ばん}{号|ごう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'số (điện thoại, phòng...)' }
+      meaning: 'số (điện thoại, phòng...)'
     },
     {
       word: '{何|なん}{番|ばん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'số mấy, số bao nhiêu' }
+      meaning: 'số mấy, số bao nhiêu'
     },
     {
       word: '{電|でん}{話|わ}{番|ばん}{号|ごう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'số điện thoại' }
+      meaning: 'số điện thoại'
     },
     {
       word: 'そちら',
       partOfSpeech: 'pronoun',
-      meaning: { vi: 'phía anh/chị, bên đó (lịch sự, hay dùng khi gọi điện)' }
+      meaning: 'phía anh/chị, bên đó (lịch sự, hay dùng khi gọi điện)'
     }
   ],
   phrases: [
     {
       word: '{大|たい}{変|へん}ですね。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Vất vả quá nhỉ. (thông cảm)' }
+      meaning: 'Vất vả quá nhỉ. (thông cảm)'
     }
   ],
   conversation: [
     {
       id: 'conv-lesson4-phone',
-      title: { vi: 'Hỏi số điện thoại' },
+      title: 'Hỏi số điện thoại',
       speakers: [
         { id: 'alex', name: 'アレックス', gender: 'male' },
         { id: 'yamada', name: '山田', gender: 'male' }
@@ -293,35 +293,33 @@ export const n5Lesson4: Lesson = {
         {
           speakerId: 'alex',
           ja: '{山|やま}{田|だ}さん、すみません。さくら{図|と}{書|しょ}{館|かん}の{電|でん}{話|わ}{番|ばん}{号|ごう}は{何|なん}{番|ばん}ですか？',
-          meaning: {
-            vi: 'Anh Yamada ơi, cho tôi hỏi. Số điện thoại của thư viện Sakura là bao nhiêu?'
-          }
+          meaning: 'Anh Yamada ơi, cho tôi hỏi. Số điện thoại của thư viện Sakura là bao nhiêu?'
         },
         {
           speakerId: 'yamada',
           ja: '{3|さん}{8|はち}{6|ろく}{1|いち}の{4|よん}{9|きゅう}{2|に}{7|なな}です。',
-          meaning: { vi: 'Số 3861-4927.' }
+          meaning: 'Số 3861-4927.'
         },
         {
           speakerId: 'alex',
           ja: '{3|さん}{8|はち}{6|ろく}{1|いち}の{4|よん}{9|きゅう}{2|に}{7|なな}ですね。',
-          meaning: { vi: '3861-4927, đúng không ạ?' }
+          meaning: '3861-4927, đúng không ạ?'
         },
         {
           speakerId: 'yamada',
           ja: 'はい、そうです。',
-          meaning: { vi: 'Vâng, đúng rồi.' }
+          meaning: 'Vâng, đúng rồi.'
         },
         {
           speakerId: 'alex',
           ja: 'どうもありがとうございます。',
-          meaning: { vi: 'Cảm ơn anh nhiều.' }
+          meaning: 'Cảm ơn anh nhiều.'
         }
       ]
     },
     {
       id: 'conv-lesson4-library-hours',
-      title: { vi: 'Gọi điện cho thư viện' },
+      title: 'Gọi điện cho thư viện',
       speakers: [
         { id: 'staff', name: '受付', gender: 'female' },
         { id: 'alex', name: 'アレックス', gender: 'male' }
@@ -330,38 +328,38 @@ export const n5Lesson4: Lesson = {
         {
           speakerId: 'staff',
           ja: 'はい、さくら{図|と}{書|しょ}{館|かん}です。',
-          meaning: { vi: 'Dạ, đây là thư viện Sakura.' }
+          meaning: 'Dạ, đây là thư viện Sakura.'
         },
         {
           speakerId: 'alex',
           ja: 'すみません。そちらは{今日|きょう}{何|なん}{時|じ}までですか？',
-          meaning: { vi: 'Xin lỗi. Hôm nay bên đó mở cửa đến mấy giờ ạ?' }
+          meaning: 'Xin lỗi. Hôm nay bên đó mở cửa đến mấy giờ ạ?'
         },
         {
           speakerId: 'staff',
           ja: '{午|ご}{後|ご}{7時|しちじ}までです。',
-          meaning: { vi: 'Đến 7 giờ tối.' }
+          meaning: 'Đến 7 giờ tối.'
         },
         {
           speakerId: 'alex',
           ja: '{土|ど}{曜|よう}{日|び}も{7時|しちじ}までですか？',
-          meaning: { vi: 'Thứ bảy cũng đến 7 giờ ạ?' }
+          meaning: 'Thứ bảy cũng đến 7 giờ ạ?'
         },
         {
           speakerId: 'staff',
           ja: 'いいえ、{土|ど}{曜|よう}{日|び}は{5|ご}{時|じ}までです。{休|やす}みは{月|げつ}{曜|よう}{日|び}です。',
-          meaning: { vi: 'Không, thứ bảy đến 5 giờ. Ngày nghỉ là thứ hai.' }
+          meaning: 'Không, thứ bảy đến 5 giờ. Ngày nghỉ là thứ hai.'
         },
         {
           speakerId: 'alex',
           ja: 'そうですか。どうもありがとうございます。',
-          meaning: { vi: 'Vậy à. Cảm ơn chị nhiều.' }
+          meaning: 'Vậy à. Cảm ơn chị nhiều.'
         }
       ]
     },
     {
       id: 'conv-lesson4-daily-life',
-      title: { vi: 'Một ngày của Alex' },
+      title: 'Một ngày của Alex',
       speakers: [
         { id: 'yamada', name: '山田', gender: 'male' },
         { id: 'alex', name: 'アレックス', gender: 'male' }
@@ -370,37 +368,37 @@ export const n5Lesson4: Lesson = {
         {
           speakerId: 'yamada',
           ja: 'アレックスさんは{毎|まい}{朝|あさ}{何|なん}{時|じ}に{起|お}きますか？',
-          meaning: { vi: 'Mỗi sáng anh Alex dậy lúc mấy giờ?' }
+          meaning: 'Mỗi sáng anh Alex dậy lúc mấy giờ?'
         },
         {
           speakerId: 'alex',
           ja: '{5|ご}{時|じ}{半|はん}に{起|お}きます。{8|はち}{時|じ}から{5|ご}{時|じ}まで{働|はたら}きます。',
-          meaning: { vi: 'Tôi dậy lúc 5 giờ rưỡi. Tôi làm việc từ 8 giờ đến 5 giờ.' }
+          meaning: 'Tôi dậy lúc 5 giờ rưỡi. Tôi làm việc từ 8 giờ đến 5 giờ.'
         },
         {
           speakerId: 'yamada',
           ja: '{土|ど}{曜|よう}{日|び}も{働|はたら}きますか？',
-          meaning: { vi: 'Thứ bảy anh cũng làm việc à?' }
+          meaning: 'Thứ bảy anh cũng làm việc à?'
         },
         {
           speakerId: 'alex',
           ja: 'いいえ、{働|はたら}きません。{休|やす}みは{土|ど}{曜|よう}{日|び}と{日|にち}{曜|よう}{日|び}です。',
-          meaning: { vi: 'Không, tôi không làm. Ngày nghỉ là thứ bảy và chủ nhật.' }
+          meaning: 'Không, tôi không làm. Ngày nghỉ là thứ bảy và chủ nhật.'
         },
         {
           speakerId: 'yamada',
           ja: '{毎|まい}{晩|ばん}{勉|べん}{強|きょう}しますか？',
-          meaning: { vi: 'Tối nào anh cũng học à?' }
+          meaning: 'Tối nào anh cũng học à?'
         },
         {
           speakerId: 'alex',
           ja: 'はい、{11|じゅういち}{時|じ}まで{勉|べん}{強|きょう}します。きのうは{12|じゅうに}{時|じ}に{寝|ね}ました。',
-          meaning: { vi: 'Vâng, tôi học đến 11 giờ. Hôm qua tôi ngủ lúc 12 giờ.' }
+          meaning: 'Vâng, tôi học đến 11 giờ. Hôm qua tôi ngủ lúc 12 giờ.'
         },
         {
           speakerId: 'yamada',
           ja: '{大|たい}{変|へん}ですね。',
-          meaning: { vi: 'Vất vả quá nhỉ.' }
+          meaning: 'Vất vả quá nhỉ.'
         }
       ]
     }
@@ -411,11 +409,11 @@ export const n5Lesson4: Lesson = {
       flashcardSentences: [
         {
           ja: '{今|いま}{3|さん}{時|じ}{15|じゅうご}{分|ふん}です。',
-          meaning: { vi: 'Bây giờ là 3 giờ 15 phút.' }
+          meaning: 'Bây giờ là 3 giờ 15 phút.'
         },
         {
           ja: '{今|いま}{何|なん}{時|じ}ですか？',
-          meaning: { vi: 'Bây giờ là mấy giờ?' }
+          meaning: 'Bây giờ là mấy giờ?'
         }
       ],
 
@@ -425,45 +423,43 @@ export const n5Lesson4: Lesson = {
           answer: '{何|なん}{時|じ}',
           after: 'ですか？',
           distractors: ['{何|なん}{分|ぷん}', '{何|なん}{歳|さい}', '{何|なん}{曜|よう}{日|び}'],
-          meaning: { vi: 'Bây giờ là mấy giờ?' }
+          meaning: 'Bây giờ là mấy giờ?'
         },
         {
           before: '{今|いま}{7|しち}',
           answer: '{時|じ}',
           after: '{10分|じゅっぷん}です。',
           distractors: ['{分|ふん}', '{歳|さい}', '{階|かい}'],
-          meaning: { vi: 'Bây giờ là 7 giờ 10 phút.' }
+          meaning: 'Bây giờ là 7 giờ 10 phút.'
         },
         {
           before: '{今|いま}{9時|くじ}',
           answer: '{半|はん}',
           after: 'です。',
           distractors: ['{分|ふん}', '{時|じ}', '{歳|さい}'],
-          meaning: { vi: 'Bây giờ là 9 giờ rưỡi.' }
+          meaning: 'Bây giờ là 9 giờ rưỡi.'
         }
       ],
-      title: { vi: 'Nói giờ' },
-      explanation: {
-        vi: 'Thêm {時|じ} (giờ) và {分|ふん} (phút) sau số. {分|ふん} đọc ふん sau 2, 5, 7, 9 và ぷん sau 1, 3, 4, 6, 8, 10 ({1分|いっぷん} いっぷん, {6分|ろっぷん} ろっぷん, {8分|はっぷん} はっぷん, {10分|じゅっぷん} じゅっぷん, cũng đọc じっぷん). Số phút lớn hơn 10 đọc theo chữ số cuối: {15|じゅうご}{分|ふん} じゅうごふん (như 5 phút). Số tròn chục đọc như 10 phút: {20分|にじゅっぷん} にじゅっぷん, {30分|さんじゅっぷん} さんじゅっぷん. Có ba mốc giờ đọc đặc biệt: {4時|よじ} よじ, {7時|しちじ} しちじ, {9時|くじ} くじ. {午|ご}{前|ぜん} và {午|ご}{後|ご} đứng trước giờ: {午|ご}{後|ご} {3|さん}{時|じ}. {午|ご}{後|ご} tính từ 12 giờ trưa đến nửa đêm nên gồm cả buổi tối ({晩|ばん}): 8 giờ tối là {午|ご}{後|ご} {8|はち}{時|じ}.'
-      },
+      title: 'Nói giờ',
+      explanation:
+        'Thêm {時|じ} (giờ) và {分|ふん} (phút) sau số. {分|ふん} đọc ふん sau 2, 5, 7, 9 và ぷん sau 1, 3, 4, 6, 8, 10 ({1分|いっぷん} いっぷん, {6分|ろっぷん} ろっぷん, {8分|はっぷん} はっぷん, {10分|じゅっぷん} じゅっぷん, cũng đọc じっぷん). Số phút lớn hơn 10 đọc theo chữ số cuối: {15|じゅうご}{分|ふん} じゅうごふん (như 5 phút). Số tròn chục đọc như 10 phút: {20分|にじゅっぷん} にじゅっぷん, {30分|さんじゅっぷん} さんじゅっぷん. Có ba mốc giờ đọc đặc biệt: {4時|よじ} よじ, {7時|しちじ} しちじ, {9時|くじ} くじ. {午|ご}{前|ぜん} và {午|ご}{後|ご} đứng trước giờ: {午|ご}{後|ご} {3|さん}{時|じ}. {午|ご}{後|ご} tính từ 12 giờ trưa đến nửa đêm nên gồm cả buổi tối ({晩|ばん}): 8 giờ tối là {午|ご}{後|ご} {8|はち}{時|じ}.',
 
       examples: [],
       answers: {
-        explanation: {
-          vi: 'Hỏi giờ với {今|いま} {何|なん}{時|じ}ですか, hỏi phút với {何|なん}{分|ぷん}.'
-        },
+        explanation:
+          'Hỏi giờ với {今|いま} {何|なん}{時|じ}ですか, hỏi phút với {何|なん}{分|ぷん}.',
 
         examples: [
           {
             ja: '{今|いま}{何|なん}{時|じ}ですか？',
-            meaning: { vi: 'Bây giờ là mấy giờ?' },
+            meaning: 'Bây giờ là mấy giờ?',
 
             dialogueGroup: 'qa-4-1-1',
             speaker: { name: 'マイ', gender: 'female' }
           },
           {
             ja: '{7時|しちじ}{10分|じゅっぷん}です。',
-            meaning: { vi: '7 giờ 10 phút.' },
+            meaning: '7 giờ 10 phút.',
 
             dialogueGroup: 'qa-4-1-1',
             speaker: { name: 'ケン', gender: 'male' }
@@ -476,19 +472,19 @@ export const n5Lesson4: Lesson = {
       flashcardSentences: [
         {
           ja: '{私|わたし}は{毎|まい}{晩|ばん}{勉|べん}{強|きょう}します。',
-          meaning: { vi: 'Tối nào tôi cũng học.' }
+          meaning: 'Tối nào tôi cũng học.'
         },
         {
           ja: 'きのう{勉|べん}{強|きょう}しました。',
-          meaning: { vi: 'Hôm qua tôi học.' }
+          meaning: 'Hôm qua tôi học.'
         },
         {
           ja: 'あさっては{働|はたら}きません。',
-          meaning: { vi: 'Ngày kia tôi không làm việc.' }
+          meaning: 'Ngày kia tôi không làm việc.'
         },
         {
           ja: 'おととい{勉|べん}{強|きょう}しませんでした。',
-          meaning: { vi: 'Hôm kia tôi không học.' }
+          meaning: 'Hôm kia tôi không học.'
         }
       ],
       clozes: [
@@ -497,43 +493,42 @@ export const n5Lesson4: Lesson = {
           answer: 'ます',
           after: '。',
           distractors: ['ません', 'ました', 'ませんでした'],
-          meaning: { vi: 'Tôi học hàng ngày.' }
+          meaning: 'Tôi học hàng ngày.'
         },
         {
           before: 'けさ{6|ろく}{時|じ}に{起|お}き',
           answer: 'ました',
           after: '。',
           distractors: ['ます', 'ません', 'ませんでした'],
-          meaning: { vi: 'Sáng nay tôi dậy lúc 6 giờ.' }
+          meaning: 'Sáng nay tôi dậy lúc 6 giờ.'
         },
         {
           before: 'きのう{働|はたら}き',
           answer: 'ませんでした',
           after: '。',
           distractors: ['ます', 'ません', 'ました'],
-          meaning: { vi: 'Hôm qua tôi không làm việc.' }
+          meaning: 'Hôm qua tôi không làm việc.'
         }
       ],
-      title: { vi: 'Động từ thể ます' },
-      explanation: {
-        vi: 'Thể ます là dạng lịch sự của động từ: ます (hiện tại/tương lai), ません (phủ định), ました (quá khứ), ませんでした (quá khứ phủ định). Dùng cho thói quen, sự thật chung hoặc hành động tương lai. に sau giờ ({6|ろく}{時|じ}に) được giải thích ở mục bên dưới.'
-      },
+      title: 'Động từ thể ます',
+      explanation:
+        'Thể ます là dạng lịch sự của động từ: ます (hiện tại/tương lai), ません (phủ định), ました (quá khứ), ませんでした (quá khứ phủ định). Dùng cho thói quen, sự thật chung hoặc hành động tương lai. に sau giờ ({6|ろく}{時|じ}に) được giải thích ở mục bên dưới.',
       examples: [
         {
           ja: '{私|わたし}は{毎|まい}{日|にち}{勉|べん}{強|きょう}します。',
-          meaning: { vi: 'Tôi học hàng ngày.' }
+          meaning: 'Tôi học hàng ngày.'
         },
         {
           ja: '{毎|まい}{朝|あさ}{6|ろく}{時|じ}に{起|お}きます。',
-          meaning: { vi: 'Mỗi sáng tôi dậy lúc 6 giờ.' }
+          meaning: 'Mỗi sáng tôi dậy lúc 6 giờ.'
         },
         {
           ja: 'あした{6|ろく}{時|じ}に{起|お}きます。',
-          meaning: { vi: 'Ngày mai tôi sẽ dậy lúc 6 giờ.' }
+          meaning: 'Ngày mai tôi sẽ dậy lúc 6 giờ.'
         },
         {
           ja: 'けさ{6|ろく}{時|じ}に{起|お}きました。',
-          meaning: { vi: 'Sáng nay tôi dậy lúc 6 giờ.' }
+          meaning: 'Sáng nay tôi dậy lúc 6 giờ.'
         }
       ]
     },
@@ -542,21 +537,19 @@ export const n5Lesson4: Lesson = {
       flashcardSentences: [
         {
           ja: 'あした{働|はたら}きますか？',
-          meaning: { vi: 'Ngày mai bạn có làm việc không?' }
+          meaning: 'Ngày mai bạn có làm việc không?'
         },
         {
           ja: 'きのう{働|はたら}きましたか？',
-          meaning: { vi: 'Hôm qua bạn có làm việc không?' }
+          meaning: 'Hôm qua bạn có làm việc không?'
         },
         {
           ja: 'はい、{働|はたら}きます。',
-          meaning: { vi: 'Có, tôi có làm việc. (trả lời câu "Ngày mai bạn có làm việc không?")' }
+          meaning: 'Có, tôi có làm việc. (trả lời câu "Ngày mai bạn có làm việc không?")'
         },
         {
           ja: 'いいえ、{働|はたら}きませんでした。',
-          meaning: {
-            vi: 'Không, tôi không làm việc. (trả lời câu "Hôm qua bạn có làm việc không?")'
-          }
+          meaning: 'Không, tôi không làm việc. (trả lời câu "Hôm qua bạn có làm việc không?")'
         }
       ],
       clozes: [
@@ -565,57 +558,55 @@ export const n5Lesson4: Lesson = {
           answer: 'ましたか？',
           after: '',
           distractors: ['ますか？', 'ました。', 'ませんでした。'],
-          meaning: { vi: 'Hôm qua bạn có học không?' }
+          meaning: 'Hôm qua bạn có học không?'
         },
         {
           before: '{毎|まい}{朝|あさ}{何|なん}{時|じ}に{起|お}き',
           answer: 'ますか？',
           after: '',
           distractors: ['ます。', 'ましたか？', 'ません。'],
-          meaning: { vi: 'Mỗi sáng bạn dậy lúc mấy giờ?' }
+          meaning: 'Mỗi sáng bạn dậy lúc mấy giờ?'
         },
         {
           before: 'あした{働|はたら}き',
           answer: 'ますか？',
           after: '',
           distractors: ['ます。', 'ましたか？', 'ません。'],
-          meaning: { vi: 'Ngày mai bạn có làm việc không?' }
+          meaning: 'Ngày mai bạn có làm việc không?'
         }
       ],
-      title: { vi: 'Câu hỏi với động từ' },
-      explanation: {
-        vi: 'Thêm か để hỏi có/không, trật tự câu giữ nguyên. Từ để hỏi đặt vào đúng chỗ của phần cần hỏi.'
-      },
+      title: 'Câu hỏi với động từ',
+      explanation:
+        'Thêm か để hỏi có/không, trật tự câu giữ nguyên. Từ để hỏi đặt vào đúng chỗ của phần cần hỏi.',
       examples: [],
       answers: {
-        explanation: {
-          vi: 'Khi trả lời thì nhắc lại động từ: はい/いいえ kèm động từ, hoặc nêu giờ với ～に ～ます. Câu hỏi có động từ không trả lời bằng そうです hay ちがいます.'
-        },
+        explanation:
+          'Khi trả lời thì nhắc lại động từ: はい/いいえ kèm động từ, hoặc nêu giờ với ～に ～ます. Câu hỏi có động từ không trả lời bằng そうです hay ちがいます.',
         examples: [
           {
             ja: 'きのう{勉|べん}{強|きょう}しましたか？',
-            meaning: { vi: 'Hôm qua anh có học không?' },
+            meaning: 'Hôm qua anh có học không?',
 
             dialogueGroup: 'qa-4-3-1',
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
             ja: 'いいえ、{勉|べん}{強|きょう}しませんでした。',
-            meaning: { vi: 'Không, tôi không học.' },
+            meaning: 'Không, tôi không học.',
 
             dialogueGroup: 'qa-4-3-1',
             speaker: { name: 'トム', gender: 'male' }
           },
           {
             ja: '{毎|まい}{晩|ばん}{何|なん}{時|じ}に{寝|ね}ますか？',
-            meaning: { vi: 'Mỗi tối chị ngủ lúc mấy giờ?' },
+            meaning: 'Mỗi tối chị ngủ lúc mấy giờ?',
 
             dialogueGroup: 'qa-4-3-2',
             speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: '{12|じゅうに}{時|じ}に{寝|ね}ます。',
-            meaning: { vi: 'Tôi ngủ lúc 12 giờ.' },
+            meaning: 'Tôi ngủ lúc 12 giờ.',
 
             dialogueGroup: 'qa-4-3-2',
             speaker: { name: 'リン', gender: 'female' }
@@ -628,7 +619,7 @@ export const n5Lesson4: Lesson = {
       flashcardSentences: [
         {
           ja: '{11|じゅういち}{時|じ}に{寝|ね}ます。',
-          meaning: { vi: 'Tôi đi ngủ lúc 11 giờ.' }
+          meaning: 'Tôi đi ngủ lúc 11 giờ.'
         }
       ],
       clozes: [
@@ -637,36 +628,35 @@ export const n5Lesson4: Lesson = {
           answer: 'に',
           after: '{起|お}きます。',
           distractors: ['から', 'まで', 'と'],
-          meaning: { vi: 'Tôi dậy lúc 6 giờ rưỡi.' }
+          meaning: 'Tôi dậy lúc 6 giờ rưỡi.'
         },
         {
           before: '{日|にち}{曜|よう}{日|び}',
           answer: 'に',
           after: '{休|やす}みます。',
           distractors: ['から', 'まで', 'と'],
-          meaning: { vi: 'Chủ nhật tôi nghỉ.' }
+          meaning: 'Chủ nhật tôi nghỉ.'
         },
         {
           before: '{毎|まい}{晩|ばん}{11|じゅういち}{時|じ}',
           answer: 'に',
           after: '{寝|ね}ます。',
           distractors: ['から', 'まで', 'と'],
-          meaning: { vi: 'Mỗi tối tôi đi ngủ lúc 11 giờ.' }
+          meaning: 'Mỗi tối tôi đi ngủ lúc 11 giờ.'
         }
       ],
-      title: { vi: 'Thời gian + に + động từ' },
-      explanation: {
-        vi: 'Thêm に sau danh từ chỉ thời điểm ({6|ろく}{時|じ}{半|はん}に {起|お}きます). KHÔNG dùng に sau {今日|きょう}, あした, あさって, きのう, おととい, けさ, {今|こん}{晩|ばん}, {今|いま}, {毎|まい}{朝|あさ}, {毎|まい}{晩|ばん}, {毎|まい}{日|にち}. Với thứ trong tuần và {朝|あさ}, {昼|ひる}, {晩|ばん}, よる thì dùng hay bỏ に đều được.'
-      },
+      title: 'Thời gian + に + động từ',
+      explanation:
+        'Thêm に sau danh từ chỉ thời điểm ({6|ろく}{時|じ}{半|はん}に {起|お}きます). KHÔNG dùng に sau {今日|きょう}, あした, あさって, きのう, おととい, けさ, {今|こん}{晩|ばん}, {今|いま}, {毎|まい}{朝|あさ}, {毎|まい}{晩|ばん}, {毎|まい}{日|にち}. Với thứ trong tuần và {朝|あさ}, {昼|ひる}, {晩|ばん}, よる thì dùng hay bỏ に đều được.',
 
       examples: [
         {
           ja: '{6|ろく}{時|じ}{半|はん}に{起|お}きます。',
-          meaning: { vi: 'Tôi dậy lúc 6 giờ rưỡi.' }
+          meaning: 'Tôi dậy lúc 6 giờ rưỡi.'
         },
         {
           ja: '{日|にち}{曜|よう}{日|び}に{休|やす}みます。',
-          meaning: { vi: 'Chủ nhật tôi nghỉ.' }
+          meaning: 'Chủ nhật tôi nghỉ.'
         }
       ]
     },
@@ -675,7 +665,7 @@ export const n5Lesson4: Lesson = {
       flashcardSentences: [
         {
           ja: '{郵|ゆう}{便|びん}{局|きょく}は{9時|くじ}から{5|ご}{時|じ}までです。',
-          meaning: { vi: 'Bưu điện mở cửa từ 9 giờ đến 5 giờ.' }
+          meaning: 'Bưu điện mở cửa từ 9 giờ đến 5 giờ.'
         }
       ],
       clozes: [
@@ -684,43 +674,42 @@ export const n5Lesson4: Lesson = {
           answer: 'から',
           after: '{5|ご}{時|じ}まで{働|はたら}きます。',
           distractors: ['まで', 'に', 'と'],
-          meaning: { vi: 'Tôi làm việc từ 9 giờ đến 5 giờ.' }
+          meaning: 'Tôi làm việc từ 9 giờ đến 5 giờ.'
         },
         {
           before: '{9時|くじ}から{5|ご}{時|じ}',
           answer: 'まで',
           after: '{勉|べん}{強|きょう}します。',
           distractors: ['から', 'に', 'と'],
-          meaning: { vi: 'Tôi học từ 9 giờ đến 5 giờ.' }
+          meaning: 'Tôi học từ 9 giờ đến 5 giờ.'
         },
         {
           before: '{銀|ぎん}{行|こう}は{3|さん}{時|じ}',
           answer: 'まで',
           after: 'です。',
           distractors: ['から', 'に', 'と'],
-          meaning: { vi: 'Ngân hàng mở cửa đến 3 giờ.' }
+          meaning: 'Ngân hàng mở cửa đến 3 giờ.'
         }
       ],
-      title: { vi: 'Từ ~ đến ~ (から / まで)' },
-      explanation: {
-        vi: 'から đánh dấu điểm bắt đầu, まで điểm kết thúc (thời gian hoặc nơi chốn). Có thể dùng riêng hoặc kết hợp. Cũng có thể đứng ngay trước です để nói giờ mở cửa hoặc khoảng thời gian. から trong アメリカから {来|き}ました (bài 1) cũng là から này: "từ Mỹ".'
-      },
+      title: 'Từ ~ đến ~ (から / まで)',
+      explanation:
+        'から đánh dấu điểm bắt đầu, まで điểm kết thúc (thời gian hoặc nơi chốn). Có thể dùng riêng hoặc kết hợp. Cũng có thể đứng ngay trước です để nói giờ mở cửa hoặc khoảng thời gian. から trong アメリカから {来|き}ました (bài 1) cũng là から này: "từ Mỹ".',
       examples: [
         {
           ja: '{9時|くじ}から{5|ご}{時|じ}まで{勉|べん}{強|きょう}します。',
-          meaning: { vi: 'Tôi học từ 9 giờ đến 5 giờ.' }
+          meaning: 'Tôi học từ 9 giờ đến 5 giờ.'
         },
         {
           ja: '{9時|くじ}から{働|はたら}きます。',
-          meaning: { vi: 'Tôi làm việc từ 9 giờ.' }
+          meaning: 'Tôi làm việc từ 9 giờ.'
         },
         {
           ja: '{銀|ぎん}{行|こう}は{9時|くじ}から{3|さん}{時|じ}までです。',
-          meaning: { vi: 'Ngân hàng mở cửa từ 9 giờ đến 3 giờ.' }
+          meaning: 'Ngân hàng mở cửa từ 9 giờ đến 3 giờ.'
         },
         {
           ja: '{昼|ひる}{休|やす}みは{12|じゅうに}{時|じ}からです。',
-          meaning: { vi: 'Giờ nghỉ trưa bắt đầu từ 12 giờ.' }
+          meaning: 'Giờ nghỉ trưa bắt đầu từ 12 giờ.'
         }
       ]
     },
@@ -729,7 +718,7 @@ export const n5Lesson4: Lesson = {
       flashcardSentences: [
         {
           ja: '{図|と}{書|しょ}{館|かん}の{休|やす}みは{月|げつ}{曜|よう}{日|び}と{木|もく}{曜|よう}{日|び}です。',
-          meaning: { vi: 'Thư viện nghỉ vào thứ hai và thứ năm.' }
+          meaning: 'Thư viện nghỉ vào thứ hai và thứ năm.'
         }
       ],
       clozes: [
@@ -738,31 +727,30 @@ export const n5Lesson4: Lesson = {
           answer: 'と',
           after: '{日|にち}{曜|よう}{日|び}です。',
           distractors: ['の', 'も', 'に'],
-          meaning: { vi: 'Ngày nghỉ là thứ bảy và chủ nhật.' }
+          meaning: 'Ngày nghỉ là thứ bảy và chủ nhật.'
         },
         {
           before: '{図|と}{書|しょ}{館|かん}の{休|やす}みは{月|げつ}{曜|よう}{日|び}',
           answer: 'と',
           after: '{火|か}{曜|よう}{日|び}です。',
           distractors: ['の', 'も', 'に'],
-          meaning: { vi: 'Thư viện nghỉ vào thứ hai và thứ ba.' }
+          meaning: 'Thư viện nghỉ vào thứ hai và thứ ba.'
         },
         {
           before: '{試|し}{験|けん}は{水|すい}{曜|よう}{日|び}',
           answer: 'と',
           after: '{金|きん}{曜|よう}{日|び}です。',
           distractors: ['の', 'も', 'に'],
-          meaning: { vi: 'Kỳ thi vào thứ tư và thứ sáu.' }
+          meaning: 'Kỳ thi vào thứ tư và thứ sáu.'
         }
       ],
-      title: { vi: 'と (và, nối danh từ)' },
-      explanation: {
-        vi: 'と nối hai danh từ ngang hàng, tương đương "và" trong tiếng Việt. と chỉ nối danh từ: không dùng と để nối hai động từ hay hai câu.'
-      },
+      title: 'と (và, nối danh từ)',
+      explanation:
+        'と nối hai danh từ ngang hàng, tương đương "và" trong tiếng Việt. と chỉ nối danh từ: không dùng と để nối hai động từ hay hai câu.',
       examples: [
         {
           ja: '{銀|ぎん}{行|こう}の{休|やす}みは{土|ど}{曜|よう}{日|び}と{日|にち}{曜|よう}{日|び}です。',
-          meaning: { vi: 'Ngày nghỉ của ngân hàng là thứ bảy và chủ nhật.' }
+          meaning: 'Ngày nghỉ của ngân hàng là thứ bảy và chủ nhật.'
         }
       ]
     },
@@ -771,7 +759,7 @@ export const n5Lesson4: Lesson = {
       flashcardSentences: [
         {
           ja: '{今日|きょう}は{休|やす}みですね。',
-          meaning: { vi: 'Hôm nay được nghỉ nhỉ.' }
+          meaning: 'Hôm nay được nghỉ nhỉ.'
         }
       ],
       clozes: [
@@ -780,49 +768,48 @@ export const n5Lesson4: Lesson = {
           answer: 'ね',
           after: '。',
           distractors: ['か', 'の', 'も'],
-          meaning: { vi: 'Vất vả quá nhỉ. (đồng cảm với người nghe)' }
+          meaning: 'Vất vả quá nhỉ. (đồng cảm với người nghe)'
         },
         {
           before: '{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}です',
           answer: 'ね',
           after: '。',
           distractors: ['と', 'は', 'も'],
-          meaning: { vi: 'Số 871-6813, đúng không ạ? (nhắc lại để xác nhận)' }
+          meaning: 'Số 871-6813, đúng không ạ? (nhắc lại để xác nhận)'
         },
         {
           before: 'あしたは{日|にち}{曜|よう}{日|び}です',
           answer: 'ね',
           after: '。',
           distractors: ['か', 'の', 'も'],
-          meaning: { vi: 'Ngày mai là chủ nhật nhỉ.' }
+          meaning: 'Ngày mai là chủ nhật nhỉ.'
         }
       ],
-      title: { vi: 'ね (nhỉ / đúng không ạ)' },
-      explanation: {
-        vi: 'Thêm ね cuối câu để xin đồng ý, thể hiện đồng cảm, hoặc xác nhận lại - giống "nhỉ", "đúng không" trong tiếng Việt.'
-      },
+      title: 'ね (nhỉ / đúng không ạ)',
+      explanation:
+        'Thêm ね cuối câu để xin đồng ý, thể hiện đồng cảm, hoặc xác nhận lại - giống "nhỉ", "đúng không" trong tiếng Việt.',
       examples: [
         {
           ja: '{毎|まい}{日|にち}{10|じゅう}{時|じ}まで{勉|べん}{強|きょう}します。',
-          meaning: { vi: 'Hàng ngày tôi học đến 10 giờ.' },
+          meaning: 'Hàng ngày tôi học đến 10 giờ.',
           dialogueGroup: 'sympathy',
           speaker: { name: 'トム', gender: 'male' }
         },
         {
           ja: '{大|たい}{変|へん}ですね。',
-          meaning: { vi: 'Vất vả quá nhỉ.' },
+          meaning: 'Vất vả quá nhỉ.',
           dialogueGroup: 'sympathy',
           speaker: { name: '佐藤', gender: 'female' }
         },
         {
           ja: '{山|やま}{田|だ}さんの{電|でん}{話|わ}{番|ばん}{号|ごう}は{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}です。',
-          meaning: { vi: 'Số điện thoại của anh Yamada là 871-6813.' },
+          meaning: 'Số điện thoại của anh Yamada là 871-6813.',
           dialogueGroup: 'confirm',
           speaker: { name: '佐藤', gender: 'female' }
         },
         {
           ja: '{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}ですね。',
-          meaning: { vi: '871-6813, đúng không ạ?' },
+          meaning: '871-6813, đúng không ạ?',
           dialogueGroup: 'confirm',
           speaker: { name: 'ミラー', gender: 'male' }
         }
@@ -832,24 +819,22 @@ export const n5Lesson4: Lesson = {
   reference: [
     {
       kind: 'list',
-      title: { vi: 'Cách đọc số điện thoại' },
-      intro: {
-        vi: 'Đọc từng chữ số một. 4 đọc よん, 7 đọc なな, 9 đọc きゅう, 0 đọc ゼロ hoặc れい. Dấu gạch nối đọc là の.'
-      },
+      title: 'Cách đọc số điện thoại',
+      intro:
+        'Đọc từng chữ số một. 4 đọc よん, 7 đọc なな, 9 đọc きゅう, 0 đọc ゼロ hoặc れい. Dấu gạch nối đọc là の.',
       rows: [
         {
           ja: '{8|はち}{7|なな}{1|いち}の{6|ろく}{8|はち}{1|いち}{3|さん}',
-          meaning: { vi: '871-6813' },
-          note: { vi: 'Đọc là: はち なな いち の ろく はち いち さん.' }
+          meaning: '871-6813',
+          note: 'Đọc là: はち なな いち の ろく はち いち さん.'
         }
       ]
     },
     {
       kind: 'address',
-      title: { vi: 'Cách viết địa chỉ' },
-      intro: {
-        vi: 'Địa chỉ viết từ rộng đến hẹp. Tỉnh, thành phố, quận viết liền không cách. Xuống dòng giữa mã bưu điện, dòng phố, và dòng tòa nhà. 〒 là ký hiệu mã bưu điện, {県|けん} là tỉnh, {市|し} là thành phố, {区|く} là quận, {町|ちょう} là khu phố, {号|ごう} là số phòng. Số nhà như 1-23 thì dấu gạch nối đọc là の: いちの にじゅうさん.'
-      },
+      title: 'Cách viết địa chỉ',
+      intro:
+        'Địa chỉ viết từ rộng đến hẹp. Tỉnh, thành phố, quận viết liền không cách. Xuống dòng giữa mã bưu điện, dòng phố, và dòng tòa nhà. 〒 là ký hiệu mã bưu điện, {県|けん} là tỉnh, {市|し} là thành phố, {区|く} là quận, {町|ちょう} là khu phố, {号|ごう} là số phòng. Số nhà như 1-23 thì dấu gạch nối đọc là の: いちの にじゅうさん.',
       sample: {
         ja: '〒650-0021\n{兵|ひょう}{庫|ご}{県|けん}{神|こう}{戸|べ}{市|し}{中|ちゅう}{央|おう}{区|く}{三|さんの}{宮|みや}{町|ちょう}1-23\nコウベハイツ405{号|ごう}'
       }

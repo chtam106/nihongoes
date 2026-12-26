@@ -6,27 +6,27 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
       pattern: 'N で V',
       items: [
         {
-          prompt: { vi: 'Người Nhật ăn cơm bằng đũa.' },
+          prompt: 'Người Nhật ăn cơm bằng đũa.',
           ja: '{日|に}{本|ほん}{人|じん}は、はしでごはんを{食|た}べます。'
         },
         {
-          prompt: { vi: 'Tôi viết email bằng tiếng Nhật.' },
+          prompt: 'Tôi viết email bằng tiếng Nhật.',
           ja: '{日|に}{本|ほん}{語|ご}でメールを{書|か}きます。'
         },
         {
-          prompt: { vi: 'Tôi cắt giấy bằng kéo.' },
+          prompt: 'Tôi cắt giấy bằng kéo.',
           ja: 'はさみで{紙|かみ}を{切|き}ります。'
         },
         {
-          prompt: { vi: 'Tôi chụp ảnh bằng điện thoại di động.' },
+          prompt: 'Tôi chụp ảnh bằng điện thoại di động.',
           ja: 'ケータイで{写|しゃ}{真|しん}を{撮|と}ります。'
         },
         {
-          prompt: { vi: 'Tôi cắt thịt bằng dao.' },
+          prompt: 'Tôi cắt thịt bằng dao.',
           ja: 'ナイフで{肉|にく}を{切|き}ります。'
         },
         {
-          prompt: { vi: 'Tôi viết email bằng máy tính.' },
+          prompt: 'Tôi viết email bằng máy tính.',
           ja: 'パソコンでメールを{書|か}きます。'
         }
       ]
@@ -36,23 +36,23 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: { vi: '"Arigatou" tiếng Anh nói thế nào?' },
+          prompt: '"Arigatou" tiếng Anh nói thế nào?',
           ja: '「ありがとう」は{英|えい}{語|ご}で{何|なん}ですか？'
         },
         {
-          prompt: { vi: '"Sayounara" (tạm biệt) tiếng Anh nói thế nào? ..."Goodbye".' },
+          prompt: '"Sayounara" (tạm biệt) tiếng Anh nói thế nào? ..."Goodbye".',
           ja: '「さようなら」は{英|えい}{語|ご}で{何|なん}ですか？……「{Goodbye|グッバイ}」です。'
         },
         {
-          prompt: { vi: 'Cái này tiếng Nhật gọi là gì? ..."Hasami" (cái kéo).' },
+          prompt: 'Cái này tiếng Nhật gọi là gì? ..."Hasami" (cái kéo).',
           ja: 'これは{日|に}{本|ほん}{語|ご}で{何|なん}ですか？……「はさみ」です。'
         },
         {
-          prompt: { vi: '"Thank you" tiếng Nhật nói thế nào? ..."Arigatou".' },
+          prompt: '"Thank you" tiếng Nhật nói thế nào? ..."Arigatou".',
           ja: '「{Thank you|サンキュー}」は{日|に}{本|ほん}{語|ご}で{何|なん}ですか？……「ありがとう」です。'
         },
         {
-          prompt: { vi: '"Hand" tiếng Nhật nói thế nào?' },
+          prompt: '"Hand" tiếng Nhật nói thế nào?',
           ja: '「{hand|ハンド}」は{日|に}{本|ほん}{語|ご}で{何|なん}ですか？'
         }
       ]
@@ -61,23 +61,23 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
       pattern: 'N1 に N2 を あげます',
       items: [
         {
-          prompt: { vi: 'Tôi đã tặng hoa cho anh Yamada.' },
+          prompt: 'Tôi đã tặng hoa cho anh Yamada.',
           ja: '{山|やま}{田|だ}さんに{花|はな}をあげました。'
         },
         {
-          prompt: { vi: 'Tôi đã cho Lin mượn sách.' },
+          prompt: 'Tôi đã cho Lin mượn sách.',
           ja: 'リンさんに{本|ほん}を{貸|か}しました。'
         },
         {
-          prompt: { vi: 'Tôi dạy tiếng Anh cho Ken.' },
+          prompt: 'Tôi dạy tiếng Anh cho Ken.',
           ja: 'ケンさんに{英|えい}{語|ご}を{教|おし}えます。'
         },
         {
-          prompt: { vi: 'Tôi đã tặng mẹ một chiếc áo sơ mi.' },
+          prompt: 'Tôi đã tặng mẹ một chiếc áo sơ mi.',
           ja: '{母|はは}にシャツをあげました。'
         },
         {
-          prompt: { vi: 'Tôi đã tặng bố cà vạt vào ngày sinh nhật.' },
+          prompt: 'Tôi đã tặng bố cà vạt vào ngày sinh nhật.',
           ja: '{誕|たん}{生|じょう}{日|び}に、{父|ちち}にネクタイをあげました。'
         }
       ]
@@ -86,23 +86,23 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
       pattern: 'N1 に / から N2 を もらいます',
       items: [
         {
-          prompt: { vi: 'Tôi đã được anh Yamada tặng hoa. (dùng に)' },
+          prompt: 'Tôi đã được anh Yamada tặng hoa. (dùng に)',
           ja: '{山|やま}{田|だ}さんに{花|はな}をもらいました。'
         },
         {
-          prompt: { vi: 'Tôi đã mượn sách của Lin. (dùng に)' },
+          prompt: 'Tôi đã mượn sách của Lin. (dùng に)',
           ja: 'リンさんに{本|ほん}を{借|か}りました。'
         },
         {
-          prompt: { vi: 'Tôi học tiếng Nhật với thầy/cô. (dùng に)' },
+          prompt: 'Tôi học tiếng Nhật với thầy/cô. (dùng に)',
           ja: '{先|せん}{生|せい}に{日|に}{本|ほん}{語|ご}を{習|なら}います。'
         },
         {
-          prompt: { vi: 'Tôi đã vay tiền ngân hàng.' },
+          prompt: 'Tôi đã vay tiền ngân hàng.',
           ja: '{銀|ぎん}{行|こう}からお{金|かね}を{借|か}りました。'
         },
         {
-          prompt: { vi: 'Tôi đã nhận thiếp mừng năm mới từ Ken. (dùng から)' },
+          prompt: 'Tôi đã nhận thiếp mừng năm mới từ Ken. (dùng から)',
           ja: 'ケンさんから{年|ねん}{賀|が}{状|じょう}をもらいました。'
         }
       ]
@@ -111,27 +111,27 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
       pattern: 'もう V ました',
       items: [
         {
-          prompt: { vi: 'Tôi đã gửi kiện hàng rồi.' },
+          prompt: 'Tôi đã gửi kiện hàng rồi.',
           ja: 'もう{荷|に}{物|もつ}を{送|おく}りました。'
         },
         {
-          prompt: { vi: 'Bạn đã mua vé chưa?' },
+          prompt: 'Bạn đã mua vé chưa?',
           ja: 'もう{切|きっ}{符|ぷ}を{買|か}いましたか？'
         },
         {
-          prompt: { vi: 'Anh ăn tối chưa? ...Rồi, tôi ăn rồi. (câu đáp dùng もう)' },
+          prompt: 'Anh ăn tối chưa? ...Rồi, tôi ăn rồi. (câu đáp dùng もう)',
           ja: 'もう{晩|ばん}ごはんを{食|た}べましたか？……はい、もう{食|た}べました。'
         },
         {
-          prompt: { vi: 'Bạn làm bài tập chưa? ...Chưa.' },
+          prompt: 'Bạn làm bài tập chưa? ...Chưa.',
           ja: 'もう{宿|しゅく}{題|だい}をしましたか？……いいえ、まだです。'
         },
         {
-          prompt: { vi: 'Anh gửi báo cáo chưa? ...Chưa. Bây giờ tôi gửi đây. (dùng これから)' },
+          prompt: 'Anh gửi báo cáo chưa? ...Chưa. Bây giờ tôi gửi đây. (dùng これから)',
           ja: 'もうレポートを{送|おく}りましたか？……いいえ、まだです。これから{送|おく}ります。'
         },
         {
-          prompt: { vi: 'Tôi đã gọi điện rồi. (dùng かけます)' },
+          prompt: 'Tôi đã gọi điện rồi. (dùng かけます)',
           ja: 'もう{電|でん}{話|わ}をかけました。'
         }
       ]
@@ -140,27 +140,27 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
       pattern: 'N [は] / N [を]',
       items: [
         {
-          prompt: { vi: 'Cái thìa này đẹp nhỉ. (lược は)' },
+          prompt: 'Cái thìa này đẹp nhỉ. (lược は)',
           ja: 'このスプーン、すてきですね。'
         },
         {
-          prompt: { vi: 'Bạn dùng trà nhé? (lược は)' },
+          prompt: 'Bạn dùng trà nhé? (lược は)',
           ja: 'お{茶|ちゃ}、いかがですか？'
         },
         {
-          prompt: { vi: 'Cục tẩy này là của Ken. (lược は)' },
+          prompt: 'Cục tẩy này là của Ken. (lược は)',
           ja: 'この{消|け}しゴム、ケンさんのです。'
         },
         {
-          prompt: { vi: 'Băng dính này tốt nhỉ. (lược は)' },
+          prompt: 'Băng dính này tốt nhỉ. (lược は)',
           ja: 'このセロテープ、いいですね。'
         },
         {
-          prompt: { vi: 'Cái điện thoại di động này bao nhiêu tiền? (dùng ケータイ, lược は)' },
+          prompt: 'Cái điện thoại di động này bao nhiêu tiền? (dùng ケータイ, lược は)',
           ja: 'このケータイ、いくらですか？'
         },
         {
-          prompt: { vi: 'Bạn uống cà phê không? (lược を)' },
+          prompt: 'Bạn uống cà phê không? (lược を)',
           ja: 'コーヒー、{飲|の}みますか？'
         }
       ]
@@ -168,31 +168,31 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'Đẹp quá nhỉ. (khen đồ vật, ảnh, không dùng いいですね)' },
+      prompt: 'Đẹp quá nhỉ. (khen đồ vật, ảnh, không dùng いいですね)',
       ja: 'すてきですね。'
     },
     {
-      prompt: { vi: 'Chào mừng anh/chị đến chơi.' },
+      prompt: 'Chào mừng anh/chị đến chơi.',
       ja: 'いらっしゃい。'
     },
     {
-      prompt: { vi: 'Mời anh/chị vào.' },
+      prompt: 'Mời anh/chị vào.',
       ja: 'どうぞお{上|あ}がりください。'
     },
     {
-      prompt: { vi: 'Tôi xin phép vào ạ. (khi bước vào nhà người khác)' },
+      prompt: 'Tôi xin phép vào ạ. (khi bước vào nhà người khác)',
       ja: '{失|しつ}{礼|れい}します。'
     },
     {
-      prompt: { vi: 'Anh/Chị dùng ~ nhé? (chỉ viết phần sau tên món)' },
+      prompt: 'Anh/Chị dùng ~ nhé? (chỉ viết phần sau tên món)',
       ja: 'いかがですか？'
     },
     {
-      prompt: { vi: 'Tôi xin phép dùng ạ. (nói trước khi ăn hoặc uống)' },
+      prompt: 'Tôi xin phép dùng ạ. (nói trước khi ăn hoặc uống)',
       ja: 'いただきます。'
     },
     {
-      prompt: { vi: 'Cảm ơn vì bữa ăn ngon. (nói sau khi ăn xong)' },
+      prompt: 'Cảm ơn vì bữa ăn ngon. (nói sau khi ăn xong)',
       ja: 'ごちそうさまでした。'
     }
   ]

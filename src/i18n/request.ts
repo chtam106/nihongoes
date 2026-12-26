@@ -1,5 +1,5 @@
 import { getRequestConfig } from 'next-intl/server';
-import { routing } from '@/i18n/routing.ts';
+import { locale } from '@/i18n/locale.ts';
 import { viMessages } from '@/i18n/messages/vi/index.ts';
 
 /**
@@ -9,7 +9,7 @@ import { viMessages } from '@/i18n/messages/vi/index.ts';
  * the client provider) instead of throwing and tripping the error boundary.
  */
 export default getRequestConfig(async () => ({
-  locale: routing.defaultLocale,
+  locale,
   messages: viMessages,
   onError: () => {},
   getMessageFallback: ({ key }) => key

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { flashcardSpeech } from '@/constants/flashcards/catalog.ts';
 import { getKanjiGradeFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
+import { standaloneKanjiReading } from '@/constants/kanji/index.ts';
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
 
 const kanjiCard = (char: string) =>
@@ -29,5 +30,19 @@ describe('flashcardSpeech', () => {
 
     expect(wordCards.every((card) => flashcardSpeech(card) === card.item.kana)).toBe(true);
     expect(flashcardSpeech(kana)).toBe(kana.item.kana);
+  });
+});
+
+describe('standaloneKanjiReading', () => {
+  it('gives the word reading, or null for a kanji that is no word on its own', () => {
+    const example = (text: string, reading: string) => ({
+      parts: [{ text, reading }],
+      meaning: ''
+    });
+
+    expect(standaloneKanjiReading({ char: '本', examples: [example('本', 'ほん')] })).toBe('ほん');
+    expect(
+      standaloneKanjiReading({ char: '学', examples: [example('学校', 'がっこう')] })
+    ).toBeNull();
   });
 });

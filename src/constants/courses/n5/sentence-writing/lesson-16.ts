@@ -6,31 +6,31 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       pattern: 'V1-て、V2-て、V3',
       items: [
         {
-          prompt: { vi: 'Tôi tắm vòi sen, ăn sáng, rồi đi làm.' },
+          prompt: 'Tôi tắm vòi sen, ăn sáng, rồi đi làm.',
           ja: 'シャワーを{浴|あ}びて、{朝|あさ}ごはんを{食|た}べて、{会|かい}{社|しゃ}へ{行|い}きます。'
         },
         {
-          prompt: { vi: 'Tôi lên tàu điện, đổi xe ở Umeda, rồi lên xe buýt số 8.' },
+          prompt: 'Tôi lên tàu điện, đổi xe ở Umeda, rồi lên xe buýt số 8.',
           ja: '{電|でん}{車|しゃ}に{乗|の}って、{梅|うめ}{田|だ}で{乗|の}り{換|か}えて、{8|はち}{番|ばん}のバスに{乗|の}ります。'
         },
         {
-          prompt: { vi: 'Tôi đi ngân hàng, rút tiền, rồi đi siêu thị.' },
+          prompt: 'Tôi đi ngân hàng, rút tiền, rồi đi siêu thị.',
           ja: '{銀|ぎん}{行|こう}へ{行|い}って、お{金|かね}を{下|お}ろして、スーパーへ{行|い}きます。'
         },
         {
-          prompt: { vi: 'Tôi chạy bộ, tắm vòi sen, rồi uống trà.' },
+          prompt: 'Tôi chạy bộ, tắm vòi sen, rồi uống trà.',
           ja: 'ジョギングをして、シャワーを{浴|あ}びて、お{茶|ちゃ}を{飲|の}みます。'
         },
         {
-          prompt: { vi: 'Tôi tham quan chùa, đi đền, rồi uống trà.' },
+          prompt: 'Tôi tham quan chùa, đi đền, rồi uống trà.',
           ja: 'お{寺|てら}を{見|けん}{学|がく}して、{神|じん}{社|じゃ}へ{行|い}って、お{茶|ちゃ}を{飲|の}みます。'
         },
         {
-          prompt: { vi: 'Tôi cho thẻ vào, bấm mã PIN rồi rút tiền.' },
+          prompt: 'Tôi cho thẻ vào, bấm mã PIN rồi rút tiền.',
           ja: 'カードを{入|い}れて、{暗|あん}{証|しょう}{番|ばん}{号|ごう}を{押|お}して、お{金|かね}を{下|お}ろします。'
         },
         {
-          prompt: { vi: 'Tôi đến trường đại học, học tiếng Nhật rồi về nhà.' },
+          prompt: 'Tôi đến trường đại học, học tiếng Nhật rồi về nhà.',
           ja: '{大|だい}{学|がく}へ{行|い}って、{日|に}{本|ほん}{語|ご}を{勉|べん}{強|きょう}して、{家|うち}へ{帰|かえ}ります。'
         }
       ]
@@ -39,23 +39,23 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       pattern: 'い-adj-くて、い-adj',
       items: [
         {
-          prompt: { vi: 'Con đường này dài và tối.' },
+          prompt: 'Con đường này dài và tối.',
           ja: 'この{道|みち}は{長|なが}くて、{暗|くら}いです。'
         },
         {
-          prompt: { vi: 'Anh ấy trẻ và cao.' },
+          prompt: 'Anh ấy trẻ và cao.',
           ja: '{彼|かれ}は{若|わか}くて、{背|せ}が{高|たか}いです。'
         },
         {
-          prompt: { vi: 'Căn phòng này sáng và rộng.' },
+          prompt: 'Căn phòng này sáng và rộng.',
           ja: 'この{部|へ}{屋|や}は{明|あか}るくて、{広|ひろ}いです。'
         },
         {
-          prompt: { vi: 'Cà vạt này ngắn và rẻ.' },
+          prompt: 'Cà vạt này ngắn và rẻ.',
           ja: 'このネクタイは{短|みじか}くて、{安|やす}いです。'
         },
         {
-          prompt: { vi: 'Tóc cô ấy dài và đen.' },
+          prompt: 'Tóc cô ấy dài và đen.',
           ja: '{彼|かの}{女|じょ}の{髪|かみ}は{長|なが}くて、{黒|くろ}いです。'
         }
       ]
@@ -64,23 +64,23 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       pattern: 'な-adj / N で、～',
       items: [
         {
-          prompt: { vi: 'Cửa hàng này tiện và dịch vụ tốt.' },
+          prompt: 'Cửa hàng này tiện và dịch vụ tốt.',
           ja: 'この{店|みせ}は{便|べん}{利|り}で、サービスがいいです。'
         },
         {
-          prompt: { vi: 'Chỗ này yên tĩnh và nhiều cây xanh.' },
+          prompt: 'Chỗ này yên tĩnh và nhiều cây xanh.',
           ja: 'ここは{静|しず}かで、{緑|みどり}が{多|おお}いです。'
         },
         {
-          prompt: { vi: 'Ngôi đền này nổi tiếng và đẹp.' },
+          prompt: 'Ngôi đền này nổi tiếng và đẹp.',
           ja: 'この{神|じん}{社|じゃ}は{有|ゆう}{名|めい}で、きれいです。'
         },
         {
-          prompt: { vi: 'Ngôi chùa này yên tĩnh và rất đẹp.' },
+          prompt: 'Ngôi chùa này yên tĩnh và rất đẹp.',
           ja: 'このお{寺|てら}は{静|しず}かで、とてもきれいです。'
         },
         {
-          prompt: { vi: 'Tom là sinh viên, giỏi tiếng Nhật.' },
+          prompt: 'Tom là sinh viên, giỏi tiếng Nhật.',
           ja: 'トムさんは{学|がく}{生|せい}で、{日|に}{本|ほん}{語|ご}が{上|じょう}{手|ず}です。'
         }
       ]
@@ -89,23 +89,23 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       pattern: 'V1-てから、V2',
       items: [
         {
-          prompt: { vi: 'Sau khi tắm vòi sen, tôi ăn sáng.' },
+          prompt: 'Sau khi tắm vòi sen, tôi ăn sáng.',
           ja: 'シャワーを{浴|あ}びてから、{朝|あさ}ごはんを{食|た}べます。'
         },
         {
-          prompt: { vi: 'Sau khi rút tiền, tôi đi mua sắm.' },
+          prompt: 'Sau khi rút tiền, tôi đi mua sắm.',
           ja: 'お{金|かね}を{下|お}ろしてから、{買|か}い{物|もの}に{行|い}きます。'
         },
         {
-          prompt: { vi: 'Sau khi tốt nghiệp đại học, tôi đã kết hôn.' },
+          prompt: 'Sau khi tốt nghiệp đại học, tôi đã kết hôn.',
           ja: '{大|だい}{学|がく}を{出|で}てから、{結|けっ}{婚|こん}しました。'
         },
         {
-          prompt: { vi: 'Sau khi uống cà phê, tôi bắt đầu làm việc.' },
+          prompt: 'Sau khi uống cà phê, tôi bắt đầu làm việc.',
           ja: 'コーヒーを{飲|の}んでから、{仕|し}{事|ごと}を{始|はじ}めます。'
         },
         {
-          prompt: { vi: 'Sau khi xuống xe buýt, tôi tham quan đền.' },
+          prompt: 'Sau khi xuống xe buýt, tôi tham quan đền.',
           ja: 'バスを{降|お}りてから、{神|じん}{社|じゃ}を{見|けん}{学|がく}します。'
         }
       ]
@@ -114,23 +114,23 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       pattern: 'N1 は N2 が Adj',
       items: [
         {
-          prompt: { vi: 'Yuki tóc dài.' },
+          prompt: 'Yuki tóc dài.',
           ja: 'ユキさんは{髪|かみ}が{長|なが}いです。'
         },
         {
-          prompt: { vi: 'Con chó này tai dài.' },
+          prompt: 'Con chó này tai dài.',
           ja: 'この{犬|いぬ}は{耳|みみ}が{長|なが}いです。'
         },
         {
-          prompt: { vi: 'Anh trai tôi cao.' },
+          prompt: 'Anh trai tôi cao.',
           ja: '{兄|あに}は{背|せ}が{高|たか}いです。'
         },
         {
-          prompt: { vi: 'Anh Tanaka chân dài.' },
+          prompt: 'Anh Tanaka chân dài.',
           ja: '{田|た}{中|なか}さんは{足|あし}が{長|なが}いです。'
         },
         {
-          prompt: { vi: 'Osaka thì đồ ăn ngon.' },
+          prompt: 'Osaka thì đồ ăn ngon.',
           ja: '{大|おお}{阪|さか}は{食|た}べ{物|もの}がおいしいです。'
         }
       ]
@@ -139,23 +139,23 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       pattern: 'N を {出|で}ます / {降|お}ります',
       items: [
         {
-          prompt: { vi: 'Tôi ra khỏi nhà lúc 8 giờ.' },
+          prompt: 'Tôi ra khỏi nhà lúc 8 giờ.',
           ja: '{8|はち}{時|じ}に{家|うち}を{出|で}ます。'
         },
         {
-          prompt: { vi: 'Tôi xuống xe buýt ở trước ngân hàng.' },
+          prompt: 'Tôi xuống xe buýt ở trước ngân hàng.',
           ja: '{銀|ぎん}{行|こう}の{前|まえ}でバスを{降|お}ります。'
         },
         {
-          prompt: { vi: 'Tôi đã ra khỏi công ty lúc 6 giờ.' },
+          prompt: 'Tôi đã ra khỏi công ty lúc 6 giờ.',
           ja: '{6|ろく}{時|じ}に{会|かい}{社|しゃ}を{出|で}ました。'
         },
         {
-          prompt: { vi: 'Hãy xuống tàu điện ở ga này.' },
+          prompt: 'Hãy xuống tàu điện ở ga này.',
           ja: 'この{駅|えき}で{電|でん}{車|しゃ}を{降|お}りてください。'
         },
         {
-          prompt: { vi: 'Anh trai tôi tốt nghiệp đại học năm ngoái.' },
+          prompt: 'Anh trai tôi tốt nghiệp đại học năm ngoái.',
           ja: '{兄|あに}は{去|きょ}{年|ねん}、{大|だい}{学|がく}を{出|で}ました。'
         }
       ]
@@ -164,23 +164,23 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       pattern: 'どうやって V',
       items: [
         {
-          prompt: { vi: 'Đến ga bằng cách nào?' },
+          prompt: 'Đến ga bằng cách nào?',
           ja: '{駅|えき}へどうやって{行|い}きますか？'
         },
         {
-          prompt: { vi: 'Rút tiền bằng cách nào?' },
+          prompt: 'Rút tiền bằng cách nào?',
           ja: 'お{金|かね}をどうやって{下|お}ろしますか？'
         },
         {
-          prompt: { vi: 'Đến chùa bằng cách nào?' },
+          prompt: 'Đến chùa bằng cách nào?',
           ja: 'お{寺|てら}へどうやって{行|い}きますか？'
         },
         {
-          prompt: { vi: 'Máy ảnh này dùng thế nào?' },
+          prompt: 'Máy ảnh này dùng thế nào?',
           ja: 'このカメラはどうやって{使|つか}いますか？'
         },
         {
-          prompt: { vi: 'Món này làm thế nào?' },
+          prompt: 'Món này làm thế nào?',
           ja: 'この{料|りょう}{理|り}はどうやって{作|つく}りますか？'
         }
       ]
@@ -189,23 +189,23 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
       pattern: 'どの N / どれ',
       items: [
         {
-          prompt: { vi: 'Anh/chị lên xe buýt nào?' },
+          prompt: 'Anh/chị lên xe buýt nào?',
           ja: 'どのバスに{乗|の}りますか？'
         },
         {
-          prompt: { vi: 'Cái nào là túi của anh/chị?' },
+          prompt: 'Cái nào là túi của anh/chị?',
           ja: 'どれがあなたのかばんですか？'
         },
         {
-          prompt: { vi: 'Anh/chị sẽ tham quan chùa nào?' },
+          prompt: 'Anh/chị sẽ tham quan chùa nào?',
           ja: 'どのお{寺|てら}を{見|けん}{学|がく}しますか？'
         },
         {
-          prompt: { vi: 'Anh/chị xuống ở ga nào?' },
+          prompt: 'Anh/chị xuống ở ga nào?',
           ja: 'どの{駅|えき}で{降|お}りますか？'
         },
         {
-          prompt: { vi: 'Cà phê là cái nào?' },
+          prompt: 'Cà phê là cái nào?',
           ja: 'コーヒーはどれですか？'
         }
       ]
@@ -213,15 +213,15 @@ export const n5Lesson16SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: { vi: 'Giỏi quá! / Đáng nể thật! (thán phục)' },
+      prompt: 'Giỏi quá! / Đáng nể thật! (thán phục)',
       ja: 'すごいですね。'
     },
     {
-      prompt: { vi: 'Không, tôi còn kém lắm. (khiêm tốn khi được khen)' },
+      prompt: 'Không, tôi còn kém lắm. (khiêm tốn khi được khen)',
       ja: 'いいえ、まだまだです。'
     },
     {
-      prompt: { vi: 'Anh/Chị rút tiền phải không?' },
+      prompt: 'Anh/Chị rút tiền phải không?',
       ja: 'お{引|ひ}き{出|だ}しですか？'
     }
   ]

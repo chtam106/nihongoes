@@ -1,6 +1,12 @@
 import { type ReactNode } from 'react';
 import type { Metadata, Viewport } from 'next';
+import { NextIntlClientProvider } from 'next-intl';
+import { getMessages } from 'next-intl/server';
+import { AppRouterCacheProvider } from '@mui/material-nextjs/v16-appRouter';
+import { Providers } from '@/components/providers';
 import { SITE_NAME, SITE_URL } from '@/constants/site.ts';
+import { locale } from '@/i18n/locale.ts';
+import '@/index.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,11 +27,35 @@ export const viewport: Viewport = {
   themeColor: '#faf7f0'
 };
 
+type RootLayoutProps = {
+  children: ReactNode;
+};
+
 /**
- * Passthrough root layout. The document (`<html>`/`<body>`) + providers live in
- * `app/[locale]/layout.tsx` where the locale is known, so `<html lang>` is correct
- * server-side. This root only carries global metadata.
+ * Root layout: the document, global metadata, the client i18n context (messages
+ * loaded on the server with `getMessages`) and the app chrome.
  */
-export default function RootLayout({ children }: { children: ReactNode }) {
-  return children;
+export default async function RootLayout({ children }: RootLayoutProps) {
+  const messages = await getMessages();
+
+  return (
+    <html lang={locale}>
+      <head>
+        <link
+          rel="preload"
+          href="/fonts/noto-sans-latin.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
+      </head>
+      <body>
+        <AppRouterCacheProvider>
+          <NextIntlClientProvider locale={locale} messages={messages}>
+            <Providers>{children}</Providers>
+          </NextIntlClientProvider>
+        </AppRouterCacheProvider>
+      </body>
+    </html>
+  );
 }

@@ -1,6 +1,5 @@
 import { storageKey } from '@/constants/site.ts';
-import type { ViText, CourseLevel } from '@/types/course.ts';
-import type { Locale } from '@/types/i18n.ts';
+import type { CourseLevel } from '@/types/course.ts';
 import { rubyPlain, type RubyText } from '@/utils/ruby-text.ts';
 
 export const FLASHCARD_COLLECTIONS_KEY = storageKey('FLASHCARD_COLLECTIONS');
@@ -92,7 +91,7 @@ export type FlashcardCollection = {
 
 export type DefaultCollection = {
   id: string;
-  name: ViText;
+  name: string;
   cards: FlashcardCard[];
 };
 
@@ -108,12 +107,12 @@ export const EMPTY_FLASHCARD_STORE: FlashcardStore = { overrides: [], hidden: []
 /** Stable id for the initial empty custom collection on `/flashcards?tab=mine`. */
 export const UNTITLED_FLASHCARD_COLLECTION_ID = 'untitled';
 
-export const UNTITLED_FLASHCARD_COLLECTION_NAME: ViText = { vi: 'Untitled collection' };
+export const UNTITLED_FLASHCARD_COLLECTION_NAME: string = 'Untitled collection';
 
-export function untitledFlashcardCollection(locale: Locale): FlashcardCollection {
+export function untitledFlashcardCollection(): FlashcardCollection {
   return {
     id: UNTITLED_FLASHCARD_COLLECTION_ID,
-    name: UNTITLED_FLASHCARD_COLLECTION_NAME[locale],
+    name: UNTITLED_FLASHCARD_COLLECTION_NAME,
     cards: []
   };
 }
@@ -605,25 +604,22 @@ function sameCardSet(left: readonly FlashcardCard[], right: readonly FlashcardCa
 }
 
 function isBuiltinName(name: string, builtin: DefaultCollection) {
-  return name === builtin.name.vi;
+  return name === builtin.name;
 }
 
 function isEphemeralUntitled(collection: FlashcardCollection) {
   return (
     collection.id === UNTITLED_FLASHCARD_COLLECTION_ID &&
     collection.cards.length === 0 &&
-    collection.name === UNTITLED_FLASHCARD_COLLECTION_NAME.vi
+    collection.name === UNTITLED_FLASHCARD_COLLECTION_NAME
   );
 }
 
 /** Custom collections for the save dialog, including the unsaved untitled one. */
-export function customCollectionsForSave(
-  store: FlashcardStore,
-  locale: Locale
-): FlashcardCollection[] {
+export function customCollectionsForSave(store: FlashcardStore): FlashcardCollection[] {
   const custom = store.overrides.filter((collection) => !isDefaultCollectionId(collection.id));
 
-  return custom.length > 0 ? custom : [untitledFlashcardCollection(locale)];
+  return custom.length > 0 ? custom : [untitledFlashcardCollection()];
 }
 
 /** Write custom collections back without touching built-in overrides. */
@@ -640,23 +636,22 @@ export function replaceCustomCollections(
 /** Built-in collections, with the user's card edits and deletions applied. */
 export function resolveCollections(
   store: FlashcardStore,
-  defaults: readonly DefaultCollection[],
-  locale: Locale
+  defaults: readonly DefaultCollection[]
 ): FlashcardCollection[] {
   const overrides = new Map(store.overrides.map((collection) => [collection.id, collection]));
   const defaultIds = new Set(defaults.map((collection) => collection.id));
   const customOnly = store.overrides.filter((collection) => !defaultIds.has(collection.id));
-  const custom = customOnly.length > 0 ? customOnly : [untitledFlashcardCollection(locale)];
+  const custom = customOnly.length > 0 ? customOnly : [untitledFlashcardCollection()];
   const builtin = defaults.map((collection) => {
     const override = overrides.get(collection.id);
 
     if (!override) {
-      return { id: collection.id, name: collection.name[locale], cards: collection.cards };
+      return { id: collection.id, name: collection.name, cards: collection.cards };
     }
 
     return {
       id: collection.id,
-      name: collection.name[locale],
+      name: collection.name,
       cards: override.cards
     };
   });

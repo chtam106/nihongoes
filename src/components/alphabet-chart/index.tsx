@@ -79,7 +79,7 @@ export function AlphabetChartPage({
   yoonChartRows,
   chouonExamples
 }: AlphabetChartPageProps) {
-  const { locale, t } = useTranslation();
+  const { t } = useTranslation();
   const sectionLabels = getChartSectionLabels(t);
 
   const seionRows = toSeionRows(chartRows);
@@ -134,7 +134,7 @@ export function AlphabetChartPage({
                   {example.romaji}
                 </Typography>
                 <Typography variant="body2" sx={{ mt: 0.5 }}>
-                  {example.meaning[locale]}
+                  {example.meaning}
                 </Typography>
               </SpeakableSurface>
             ))}

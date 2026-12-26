@@ -4,172 +4,171 @@ import type { Lesson } from '@/constants/courses/types.ts';
 export const n5Lesson23: Lesson = {
   id: 'lesson-23',
   number: 23,
-  title: { vi: 'Bấm nút này là cửa mở' },
-  focus: {
-    vi: 'Nói việc gì xảy ra khi nào với 〜とき, hễ làm gì thì ra kết quả gì với と, nói điều mình thấy, nghe với が, và nói đi qua một nơi với を.'
-  },
+  title: 'Bấm nút này là cửa mở',
+  focus:
+    'Nói việc gì xảy ra khi nào với 〜とき, hễ làm gì thì ra kết quả gì với と, nói điều mình thấy, nghe với が, và nói đi qua một nơi với を.',
   vocab: [
     {
       word: '{聞|き}きます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'hỏi (先生に～: hỏi thầy/cô), cùng từ với 聞きます "nghe"' }
+      meaning: 'hỏi (先生に～: hỏi thầy/cô), cùng từ với 聞きます "nghe"'
     },
     {
       word: '{回|まわ}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'vặn, xoay (núm vặn)' }
+      meaning: 'vặn, xoay (núm vặn)'
     },
     {
       word: '{引|ひ}きます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'kéo (cửa, dây, ngăn kéo)' }
+      meaning: 'kéo (cửa, dây, ngăn kéo)'
     },
     {
       word: '{変|か}えます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'đổi, thay đổi (địa chỉ, giờ hẹn)' }
+      meaning: 'đổi, thay đổi (địa chỉ, giờ hẹn)'
     },
     {
       word: '{触|さわ}ります',
       partOfSpeech: 'verb',
-      meaning: { vi: 'chạm, sờ (機械に～: chạm vào máy)' }
+      meaning: 'chạm, sờ (機械に～: chạm vào máy)'
     },
     {
       word: '{出|で}ます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'ra (お釣りが～: tiền thừa ra từ máy)' }
+      meaning: 'ra (お釣りが～: tiền thừa ra từ máy)'
     },
     {
       word: '{動|うご}きます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'chuyển động, chạy (máy)' }
+      meaning: 'chuyển động, chạy (máy)'
     },
     {
       word: '{歩|ある}きます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'đi bộ (道を～: đi trên đường)' }
+      meaning: 'đi bộ (道を～: đi trên đường)'
     },
     {
       word: '{渡|わた}ります',
       partOfSpeech: 'verb',
-      meaning: { vi: 'băng qua (橋を～: qua cầu)' }
+      meaning: 'băng qua (橋を～: qua cầu)'
     },
     {
       word: '{曲|ま}がります',
       partOfSpeech: 'verb',
-      meaning: { vi: 'rẽ, quẹo (右へ～: rẽ phải)' }
+      meaning: 'rẽ, quẹo (右へ～: rẽ phải)'
     },
     {
       word: '{引|ひ}っ{越|こ}しします',
       partOfSpeech: 'verb',
-      meaning: { vi: 'chuyển nhà' }
+      meaning: 'chuyển nhà'
     },
     {
       word: '{電|でん}{気|き}{屋|や}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'cửa hàng điện máy' }
+      meaning: 'cửa hàng điện máy'
     },
     {
       word: '～{屋|や}',
       partOfSpeech: 'suffix',
-      meaning: { vi: 'cửa hàng bán ... (đứng sau tên món hàng, 本屋: hiệu sách)' }
+      meaning: 'cửa hàng bán ... (đứng sau tên món hàng, 本屋: hiệu sách)'
     },
     {
       word: 'サイズ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'size - cỡ, kích cỡ' }
+      meaning: 'size - cỡ, kích cỡ'
     },
     {
       word: '{音|おと}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'âm thanh, tiếng' }
+      meaning: 'âm thanh, tiếng'
     },
     {
       word: '{機|き}{械|かい}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'máy móc' }
+      meaning: 'máy móc'
     },
     {
       word: 'つまみ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'núm vặn, nút quay' }
+      meaning: 'núm vặn, nút quay'
     },
     {
       word: '{故|こ}{障|しょう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'sự hỏng hóc, trục trặc (máy móc)' }
+      meaning: 'sự hỏng hóc, trục trặc (máy móc)'
     },
     {
       word: '{故|こ}{障|しょう}します',
       partOfSpeech: 'verb',
-      meaning: { vi: 'bị hỏng, trục trặc (máy móc)' }
+      meaning: 'bị hỏng, trục trặc (máy móc)'
     },
     {
       word: '{道|みち}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'đường, lối đi' }
+      meaning: 'đường, lối đi'
     },
     {
       word: '{交|こう}{差|さ}{点|てん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'ngã tư, giao lộ' }
+      meaning: 'ngã tư, giao lộ'
     },
     {
       word: '{信|しん}{号|ごう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'đèn tín hiệu, đèn giao thông' }
+      meaning: 'đèn tín hiệu, đèn giao thông'
     },
     {
       word: '{角|かど}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'góc (đường)' }
+      meaning: 'góc (đường)'
     },
     {
       word: '{橋|はし}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'cây cầu' }
+      meaning: 'cây cầu'
     },
     {
       word: '{駐|ちゅう}{車|しゃ}{場|じょう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'bãi đỗ xe' }
+      meaning: 'bãi đỗ xe'
     },
     {
       word: '～{目|め}',
       partOfSpeech: 'suffix',
-      meaning: { vi: 'thứ ... (chỉ thứ tự, 二つ目: cái thứ hai)' }
+      meaning: 'thứ ... (chỉ thứ tự, 二つ目: cái thứ hai)'
     },
     {
       word: '{寂|さび}しい',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'buồn, cô đơn' }
+      meaning: 'buồn, cô đơn'
     },
     {
       word: 'お{湯|ゆ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'nước nóng' }
+      meaning: 'nước nóng'
     },
     {
       word: '{何|なん}{回|かい}も',
       partOfSpeech: 'adverb',
-      meaning: { vi: 'nhiều lần (何回も 行きました: đã đi nhiều lần)' }
+      meaning: 'nhiều lần (何回も 行きました: đã đi nhiều lần)'
     },
     {
       word: '{建|たて}{物|もの}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'tòa nhà, công trình xây dựng (nói chung)' }
+      meaning: 'tòa nhà, công trình xây dựng (nói chung)'
     },
     {
       word: '{外|がい}{国|こく}{人|じん}{登|とう}{録|ろく}{証|しょう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thẻ đăng ký người nước ngoài (loại thẻ cũ, nay là thẻ cư trú)' }
+      meaning: 'thẻ đăng ký người nước ngoài (loại thẻ cũ, nay là thẻ cư trú)'
     }
   ],
   phrases: [],
   conversation: [
     {
       id: 'conv-lesson23-appliance',
-      title: { vi: 'Ở cửa hàng điện máy' },
+      title: 'Ở cửa hàng điện máy',
       speakers: [
         { id: 'clerk', name: '店員', gender: 'female' },
         { id: 'miller', name: 'ミラー', gender: 'male' }
@@ -178,33 +177,33 @@ export const n5Lesson23: Lesson = {
         {
           speakerId: 'miller',
           ja: 'すみません。この{機|き}{械|かい}が{動|うご}きません。{故|こ}{障|しょう}ですか？',
-          meaning: { vi: 'Xin lỗi chị, cái máy này không chạy. Nó bị hỏng ạ?' }
+          meaning: 'Xin lỗi chị, cái máy này không chạy. Nó bị hỏng ạ?'
         },
         {
           speakerId: 'clerk',
           ja: 'いいえ、{故|こ}{障|しょう}じゃありません。このボタンを{押|お}すと、{動|うご}きます。',
-          meaning: { vi: 'Dạ không, máy không hỏng đâu. Bấm nút này là máy chạy.' }
+          meaning: 'Dạ không, máy không hỏng đâu. Bấm nút này là máy chạy.'
         },
         {
           speakerId: 'miller',
           ja: 'あ、{動|うご}きました。でも、{音|おと}が{小|ちい}さいですね。',
-          meaning: { vi: 'À, chạy rồi. Nhưng tiếng nhỏ nhỉ.' }
+          meaning: 'À, chạy rồi. Nhưng tiếng nhỏ nhỉ.'
         },
         {
           speakerId: 'clerk',
           ja: 'このつまみを{右|みぎ}へ{回|まわ}すと、{大|おお}きくなりますよ。',
-          meaning: { vi: 'Vặn núm này sang phải là tiếng to lên đấy ạ.' }
+          meaning: 'Vặn núm này sang phải là tiếng to lên đấy ạ.'
         },
         {
           speakerId: 'miller',
           ja: 'わかりました。ありがとうございます。',
-          meaning: { vi: 'Tôi hiểu rồi. Cảm ơn chị.' }
+          meaning: 'Tôi hiểu rồi. Cảm ơn chị.'
         }
       ]
     },
     {
       id: 'conv-lesson23-directions',
-      title: { vi: 'Hỏi đường' },
+      title: 'Hỏi đường',
       speakers: [
         { id: 'miller', name: 'ミラー', gender: 'male' },
         { id: 'passerby', name: '男の人', gender: 'male' }
@@ -213,27 +212,27 @@ export const n5Lesson23: Lesson = {
         {
           speakerId: 'miller',
           ja: 'すみません。{市|し}{役|やく}{所|しょ}はどこですか？{道|みち}を{教|おし}えてください。',
-          meaning: { vi: 'Xin lỗi, tòa thị chính ở đâu ạ? Anh chỉ đường giúp tôi với.' }
+          meaning: 'Xin lỗi, tòa thị chính ở đâu ạ? Anh chỉ đường giúp tôi với.'
         },
         {
           speakerId: 'passerby',
           ja: 'この{道|みち}をまっすぐ{行|い}って、{二|ふた}つ{目|め}の{信|しん}{号|ごう}を{右|みぎ}へ{曲|ま}がってください。',
-          meaning: { vi: 'Anh đi thẳng đường này, đến đèn giao thông thứ hai thì rẽ phải.' }
+          meaning: 'Anh đi thẳng đường này, đến đèn giao thông thứ hai thì rẽ phải.'
         },
         {
           speakerId: 'passerby',
           ja: '{橋|はし}を{渡|わた}ると、{左|ひだり}に{大|おお}きい{建|たて}{物|もの}があります。それが{市|し}{役|やく}{所|しょ}です。',
-          meaning: { vi: 'Qua cầu là thấy bên trái có một tòa nhà lớn. Đó là tòa thị chính.' }
+          meaning: 'Qua cầu là thấy bên trái có một tòa nhà lớn. Đó là tòa thị chính.'
         },
         {
           speakerId: 'miller',
           ja: '{二|ふた}つ{目|め}の{信|しん}{号|ごう}を{右|みぎ}ですね。どうもありがとうございました。',
-          meaning: { vi: 'Rẽ phải ở đèn thứ hai đúng không ạ? Cảm ơn anh nhiều.' }
+          meaning: 'Rẽ phải ở đèn thứ hai đúng không ạ? Cảm ơn anh nhiều.'
         },
         {
           speakerId: 'passerby',
           ja: '{車|くるま}が{多|おお}いですから、{道|みち}を{渡|わた}るとき、{気|き}をつけてください。',
-          meaning: { vi: 'Đường nhiều xe nên lúc sang đường anh cẩn thận nhé.' }
+          meaning: 'Đường nhiều xe nên lúc sang đường anh cẩn thận nhé.'
         }
       ]
     }
@@ -244,27 +243,27 @@ export const n5Lesson23: Lesson = {
       flashcardSentences: [
         {
           ja: '{道|みち}がわからないとき、{地|ち}{図|ず}を{見|み}ます。',
-          meaning: { vi: 'Khi không biết đường, tôi xem bản đồ.' }
+          meaning: 'Khi không biết đường, tôi xem bản đồ.'
         },
         {
           ja: '{暇|ひま}なとき、{本|ほん}を{読|よ}みます。',
-          meaning: { vi: 'Lúc rảnh, tôi đọc sách.' }
+          meaning: 'Lúc rảnh, tôi đọc sách.'
         },
         {
           ja: '{家|うち}へ{帰|かえ}ったとき、「ただいま」と{言|い}います。',
-          meaning: { vi: 'Khi về đến nhà, tôi nói "Tadaima".' }
+          meaning: 'Khi về đến nhà, tôi nói "Tadaima".'
         },
         {
           ja: '{国|くに}へ{帰|かえ}るとき、お{土|み}{産|やげ}を{買|か}います。',
-          meaning: { vi: 'Khi về nước, tôi mua quà mang về. (mua lúc chưa về đến nơi)' }
+          meaning: 'Khi về nước, tôi mua quà mang về. (mua lúc chưa về đến nơi)'
         },
         {
           ja: '{若|わか}いとき、よく{旅|りょ}{行|こう}しました。',
-          meaning: { vi: 'Hồi còn trẻ, tôi hay đi du lịch.' }
+          meaning: 'Hồi còn trẻ, tôi hay đi du lịch.'
         },
         {
           ja: '{学|がく}{生|せい}のとき、{毎|まい}{日|にち}、{図|と}{書|しょ}{館|かん}へ{行|い}きました。',
-          meaning: { vi: 'Hồi còn là sinh viên, ngày nào tôi cũng đến thư viện.' }
+          meaning: 'Hồi còn là sinh viên, ngày nào tôi cũng đến thư viện.'
         }
       ],
 
@@ -274,76 +273,74 @@ export const n5Lesson23: Lesson = {
           answer: '{触|さわ}る',
           after: 'とき、{気|き}をつけてください。',
           distractors: ['{触|さわ}ります', '{触|さわ}って', '{触|さわ}り'],
-          meaning: { vi: 'Khi chạm vào máy, hãy cẩn thận.' }
+          meaning: 'Khi chạm vào máy, hãy cẩn thận.'
         },
         {
           before: '{子|こ}ども',
           answer: 'の',
           after: 'とき、よく{川|かわ}で{遊|あそ}びました。',
           distractors: ['な', 'だ', 'が'],
-          meaning: { vi: 'Hồi nhỏ, tôi hay ra sông chơi.' }
+          meaning: 'Hồi nhỏ, tôi hay ra sông chơi.'
         },
         {
           before: '{日|に}{本|ほん}へ',
           answer: '{行|い}く',
           after: 'とき、かばんを{買|か}いました。',
           distractors: ['{行|い}った', '{行|い}きます', '{行|い}って'],
-          meaning: { vi: 'Khi sắp đi Nhật, tôi đã mua một cái túi. (mua lúc chưa đến Nhật)' }
+          meaning: 'Khi sắp đi Nhật, tôi đã mua một cái túi. (mua lúc chưa đến Nhật)'
         }
       ],
-      title: { vi: 'Khi nào (〜とき)' },
-      explanation: {
-        vi: 'A とき、B: khi A thì B. Trước とき dùng dạng giống như trước danh từ (bài 22):\n- Động từ: thể thường ({行|い}く とき, {行|い}かない とき, {行|い}った とき).\n- Tính từ い: giữ nguyên ({若|わか}い とき).\n- Tính từ な: giữ な ({暇|ひま}な とき).\n- Danh từ: thêm の ({子|こ}どもの とき).\nĐộng từ trước とき không theo thì của cuối câu, mà cho biết việc nào xong trước:\n- Thể nguyên dạng: lúc B xảy ra thì A chưa xong ({行|い}く とき: chưa đến nơi).\n- Thể た: lúc B xảy ra thì A đã xong ({行|い}った とき: đã đến nơi).\nTính từ và danh từ cũng không theo thì của cuối câu: kể chuyện đã qua vẫn dùng {若|わか}い とき, {子|こ}どもの とき.'
-      },
+      title: 'Khi nào (〜とき)',
+      explanation:
+        'A とき、B: khi A thì B. Trước とき dùng dạng giống như trước danh từ (bài 22):\n- Động từ: thể thường ({行|い}く とき, {行|い}かない とき, {行|い}った とき).\n- Tính từ い: giữ nguyên ({若|わか}い とき).\n- Tính từ な: giữ な ({暇|ひま}な とき).\n- Danh từ: thêm の ({子|こ}どもの とき).\nĐộng từ trước とき không theo thì của cuối câu, mà cho biết việc nào xong trước:\n- Thể nguyên dạng: lúc B xảy ra thì A chưa xong ({行|い}く とき: chưa đến nơi).\n- Thể た: lúc B xảy ra thì A đã xong ({行|い}った とき: đã đến nơi).\nTính từ và danh từ cũng không theo thì của cuối câu: kể chuyện đã qua vẫn dùng {若|わか}い とき, {子|こ}どもの とき.',
 
       examples: [
         {
           ja: '{機|き}{械|かい}に{触|さわ}るとき、{気|き}をつけてください。',
-          meaning: { vi: 'Khi chạm vào máy, hãy cẩn thận.' }
+          meaning: 'Khi chạm vào máy, hãy cẩn thận.'
         },
         {
           ja: '{道|みち}を{渡|わた}るとき、{信|しん}{号|ごう}を{見|み}てください。',
-          meaning: { vi: 'Khi sang đường, hãy nhìn đèn giao thông.' }
+          meaning: 'Khi sang đường, hãy nhìn đèn giao thông.'
         },
         {
           ja: '{子|こ}どものとき、よく{川|かわ}で{遊|あそ}びました。',
-          meaning: { vi: 'Hồi nhỏ, tôi hay ra sông chơi.' }
+          meaning: 'Hồi nhỏ, tôi hay ra sông chơi.'
         },
         {
           ja: '{暇|ひま}なとき、{音|おん}{楽|がく}を{聞|き}きます。',
-          meaning: { vi: 'Lúc rảnh, tôi nghe nhạc.' }
+          meaning: 'Lúc rảnh, tôi nghe nhạc.'
         },
         {
           ja: '{若|わか}いとき、よく{山|やま}に{登|のぼ}りました。',
-          meaning: { vi: 'Hồi còn trẻ, tôi hay leo núi.' }
+          meaning: 'Hồi còn trẻ, tôi hay leo núi.'
         },
         {
           ja: '{日|に}{本|ほん}へ{行|い}くとき、かばんを{買|か}いました。',
-          meaning: { vi: 'Khi sắp đi Nhật, tôi đã mua một cái túi. (mua lúc chưa đến Nhật)' }
+          meaning: 'Khi sắp đi Nhật, tôi đã mua một cái túi. (mua lúc chưa đến Nhật)'
         },
         {
           ja: '{日|に}{本|ほん}へ{行|い}ったとき、かばんを{買|か}いました。',
-          meaning: { vi: 'Khi sang đến Nhật, tôi đã mua một cái túi. (mua ở Nhật)' }
+          meaning: 'Khi sang đến Nhật, tôi đã mua một cái túi. (mua ở Nhật)'
         },
         {
           ja: '{道|みち}がわからないとき、{私|わたし}に{聞|き}いてください。',
-          meaning: { vi: 'Khi không biết đường thì cứ hỏi tôi nhé.' }
+          meaning: 'Khi không biết đường thì cứ hỏi tôi nhé.'
         }
       ],
       answers: {
-        explanation: {
-          vi: 'Hỏi ai đó làm gì trong một lúc nào đó thì dùng ～とき、どうしますか. Trả lời bằng việc mình làm.'
-        },
+        explanation:
+          'Hỏi ai đó làm gì trong một lúc nào đó thì dùng ～とき、どうしますか. Trả lời bằng việc mình làm.',
         examples: [
           {
             ja: '{寂|さび}しいとき、どうしますか？',
-            meaning: { vi: 'Lúc cô đơn, bạn làm gì?' },
+            meaning: 'Lúc cô đơn, bạn làm gì?',
             dialogueGroup: 'qa-23-1-1',
             speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: '{家|か}{族|ぞく}に{電|でん}{話|わ}をかけます。',
-            meaning: { vi: 'Tôi gọi điện cho gia đình.' },
+            meaning: 'Tôi gọi điện cho gia đình.',
             dialogueGroup: 'qa-23-1-1',
             speaker: { name: 'トム', gender: 'male' }
           }
@@ -355,7 +352,7 @@ export const n5Lesson23: Lesson = {
       flashcardSentences: [
         {
           ja: '{右|みぎ}へ{曲|ま}がると、{駅|えき}があります。',
-          meaning: { vi: 'Rẽ phải là thấy nhà ga.' }
+          meaning: 'Rẽ phải là thấy nhà ga.'
         }
       ],
       clozes: [
@@ -364,43 +361,42 @@ export const n5Lesson23: Lesson = {
           answer: 'と',
           after: '、{機|き}{械|かい}が{動|うご}きます。',
           distractors: ['が', 'を', 'に'],
-          meaning: { vi: 'Vặn núm này là máy chạy.' }
+          meaning: 'Vặn núm này là máy chạy.'
         },
         {
           before: '{春|はる}になる',
           answer: 'と',
           after: '、{暖|あたた}かくなります。',
           distractors: ['が', 'を', 'に'],
-          meaning: { vi: 'Cứ đến mùa xuân là trời ấm lên.' }
+          meaning: 'Cứ đến mùa xuân là trời ấm lên.'
         },
         {
           before: 'このボタンを',
           answer: '{押|お}す',
           after: 'と、お{釣|つ}りが{出|で}ます。',
           distractors: ['{押|お}します', '{押|お}して', '{押|お}した'],
-          meaning: { vi: 'Bấm nút này thì tiền thừa sẽ ra.' }
+          meaning: 'Bấm nút này thì tiền thừa sẽ ra.'
         }
       ],
-      title: { vi: 'Kết quả tất yếu (〜と)' },
-      explanation: {
-        vi: 'A と、B: hễ A thì B. A là động từ thể nguyên dạng, hoặc thể ない (この ボタンを {押|お}さないと、{動|うご}きません: không bấm nút này thì máy không chạy). Còn ～ないと đứng cuối câu, không có vế sau, thì là "phải ..." (bài 21). B là điều lần nào cũng xảy ra: máy móc, đường đi, thời tiết, mùa. Vì vậy B không phải là ý định, lời rủ hay lời nhờ (không dùng ～たいです, ～ましょう, ～て ください).'
-      },
+      title: 'Kết quả tất yếu (〜と)',
+      explanation:
+        'A と、B: hễ A thì B. A là động từ thể nguyên dạng, hoặc thể ない (この ボタンを {押|お}さないと、{動|うご}きません: không bấm nút này thì máy không chạy). Còn ～ないと đứng cuối câu, không có vế sau, thì là "phải ..." (bài 21). B là điều lần nào cũng xảy ra: máy móc, đường đi, thời tiết, mùa. Vì vậy B không phải là ý định, lời rủ hay lời nhờ (không dùng ～たいです, ～ましょう, ～て ください).',
       examples: [
         {
           ja: 'このつまみを{回|まわ}すと、{機|き}{械|かい}が{動|うご}きます。',
-          meaning: { vi: 'Vặn núm này là máy chạy.' }
+          meaning: 'Vặn núm này là máy chạy.'
         },
         {
           ja: '{春|はる}になると、{暖|あたた}かくなります。',
-          meaning: { vi: 'Cứ đến mùa xuân là trời ấm lên.' }
+          meaning: 'Cứ đến mùa xuân là trời ấm lên.'
         },
         {
           ja: 'このボタンを{押|お}すと、お{釣|つ}りが{出|で}ます。',
-          meaning: { vi: 'Bấm nút này thì tiền thừa sẽ ra.' }
+          meaning: 'Bấm nút này thì tiền thừa sẽ ra.'
         },
         {
           ja: '{右|みぎ}へ{曲|ま}がると、{駅|えき}があります。',
-          meaning: { vi: 'Rẽ phải là thấy nhà ga.' }
+          meaning: 'Rẽ phải là thấy nhà ga.'
         }
       ]
     },
@@ -409,7 +405,7 @@ export const n5Lesson23: Lesson = {
       flashcardSentences: [
         {
           ja: '{音|おと}が{小|ちい}さいとき、このボタンを{押|お}します。',
-          meaning: { vi: 'Khi tiếng nhỏ thì bấm nút này.' }
+          meaning: 'Khi tiếng nhỏ thì bấm nút này.'
         }
       ],
       clozes: [
@@ -418,50 +414,49 @@ export const n5Lesson23: Lesson = {
           answer: 'が',
           after: '{熱|あつ}いですから、{気|き}をつけてください。',
           distractors: ['を', 'で', 'に'],
-          meaning: { vi: 'Nước nóng lắm đấy, cẩn thận nhé.' }
+          meaning: 'Nước nóng lắm đấy, cẩn thận nhé.'
         },
         {
           before: '{信|しん}{号|ごう}',
           answer: 'が',
           after: '{赤|あか}になりました。',
           distractors: ['を', 'で', 'に'],
-          meaning: { vi: 'Đèn giao thông đã chuyển sang đỏ. (赤: màu đỏ, danh từ của 赤い)' }
+          meaning: 'Đèn giao thông đã chuyển sang đỏ. (赤: màu đỏ, danh từ của 赤い)'
         },
         {
           before: '{道|みち}',
           answer: 'が',
           after: '{暗|くら}いですから、{気|き}をつけてください。',
           distractors: ['を', 'で', 'に'],
-          meaning: { vi: 'Đường tối nên anh cẩn thận nhé.' }
+          meaning: 'Đường tối nên anh cẩn thận nhé.'
         }
       ],
-      title: { vi: 'Nói điều mình cảm nhận (N が 〜)' },
-      explanation: {
-        vi: 'Ở bài 14, が dùng khi kể lại đúng điều mình thấy hay nghe được ({雨|あめ}が {降|ふ}って います). Câu tính từ cũng vậy: khi chỉ nói lại điều mình đang thấy, đang nghe, đang chạm vào, chủ ngữ dùng が ({音|おと}が {小|ちい}さいです: tiếng nhỏ).'
-      },
+      title: 'Nói điều mình cảm nhận (N が 〜)',
+      explanation:
+        'Ở bài 14, が dùng khi kể lại đúng điều mình thấy hay nghe được ({雨|あめ}が {降|ふ}って います). Câu tính từ cũng vậy: khi chỉ nói lại điều mình đang thấy, đang nghe, đang chạm vào, chủ ngữ dùng が ({音|おと}が {小|ちい}さいです: tiếng nhỏ).',
 
       examples: [
         {
           ja: 'テレビの{音|おと}が{小|ちい}さいですね。',
-          meaning: { vi: 'Tiếng ti vi nhỏ nhỉ.' }
+          meaning: 'Tiếng ti vi nhỏ nhỉ.'
         },
         {
           ja: 'お{湯|ゆ}が{熱|あつ}いですから、{気|き}をつけてください。',
-          meaning: { vi: 'Nước nóng lắm đấy, cẩn thận nhé.' }
+          meaning: 'Nước nóng lắm đấy, cẩn thận nhé.'
         },
         {
           ja: '{信|しん}{号|ごう}が{赤|あか}になりました。',
-          meaning: { vi: 'Đèn giao thông đã chuyển sang đỏ. (赤: màu đỏ, danh từ của 赤い)' }
+          meaning: 'Đèn giao thông đã chuyển sang đỏ. (赤: màu đỏ, danh từ của 赤い)'
         }
       ]
     },
     {
       pattern: 'N を V (movement)',
       flashcardSentences: [
-        { ja: 'この{橋|はし}を{渡|わた}ります。', meaning: { vi: 'Tôi đi qua cây cầu này.' } },
+        { ja: 'この{橋|はし}を{渡|わた}ります。', meaning: 'Tôi đi qua cây cầu này.' },
         {
           ja: '{二|ふた}つ{目|め}の{交|こう}{差|さ}{点|てん}を{右|みぎ}へ{曲|ま}がります。',
-          meaning: { vi: 'Tôi rẽ phải ở ngã tư thứ hai.' }
+          meaning: 'Tôi rẽ phải ở ngã tư thứ hai.'
         }
       ],
       clozes: [
@@ -470,40 +465,39 @@ export const n5Lesson23: Lesson = {
           answer: 'を',
           after: '{歩|ある}いて{交|こう}{差|さ}{点|てん}まで{行|い}きます。',
           distractors: ['に', 'で', 'へ'],
-          meaning: { vi: 'Tôi đi bộ theo con đường này đến ngã tư.' }
+          meaning: 'Tôi đi bộ theo con đường này đến ngã tư.'
         },
         {
           before: '{橋|はし}',
           answer: 'を',
           after: '{渡|わた}って、{駐|ちゅう}{車|しゃ}{場|じょう}へ{行|い}きました。',
           distractors: ['に', 'で', 'へ'],
-          meaning: { vi: 'Tôi đã qua cầu rồi đến bãi đỗ xe.' }
+          meaning: 'Tôi đã qua cầu rồi đến bãi đỗ xe.'
         },
         {
           before: '{次|つぎ}の{角|かど}',
           answer: 'を',
           after: '{左|ひだり}へ{曲|ま}がってください。',
           distractors: ['に', 'へ', 'が'],
-          meaning: { vi: 'Hãy rẽ trái ở góc đường tiếp theo.' }
+          meaning: 'Hãy rẽ trái ở góc đường tiếp theo.'
         }
       ],
-      title: { vi: 'Di chuyển qua nơi chốn (N を V)' },
-      explanation: {
-        vi: '{散|さん}{歩|ぽ}します, {歩|ある}きます, {渡|わた}ります, {曲|ま}がります dùng を cho nơi mình đi qua ({公|こう}{園|えん}を {散|さん}{歩|ぽ}します, {交|こう}{差|さ}{点|てん}を {右|みぎ}へ {曲|ま}がります). を ở đây không phải là "cái bị tác động" như trong ごはんを {食|た}べます. Nơi mình làm một việc gì đó, chứ không phải đi qua, thì vẫn dùng で ({公|こう}{園|えん}で {遊|あそ}びます).'
-      },
+      title: 'Di chuyển qua nơi chốn (N を V)',
+      explanation:
+        '{散|さん}{歩|ぽ}します, {歩|ある}きます, {渡|わた}ります, {曲|ま}がります dùng を cho nơi mình đi qua ({公|こう}{園|えん}を {散|さん}{歩|ぽ}します, {交|こう}{差|さ}{点|てん}を {右|みぎ}へ {曲|ま}がります). を ở đây không phải là "cái bị tác động" như trong ごはんを {食|た}べます. Nơi mình làm một việc gì đó, chứ không phải đi qua, thì vẫn dùng で ({公|こう}{園|えん}で {遊|あそ}びます).',
 
       examples: [
         {
           ja: 'この{道|みち}を{歩|ある}いて{交|こう}{差|さ}{点|てん}まで{行|い}きます。',
-          meaning: { vi: 'Tôi đi bộ theo con đường này đến ngã tư.' }
+          meaning: 'Tôi đi bộ theo con đường này đến ngã tư.'
         },
         {
           ja: '{橋|はし}を{渡|わた}って、{駐|ちゅう}{車|しゃ}{場|じょう}へ{行|い}きました。',
-          meaning: { vi: 'Tôi đã qua cầu rồi đến bãi đỗ xe.' }
+          meaning: 'Tôi đã qua cầu rồi đến bãi đỗ xe.'
         },
         {
           ja: '{次|つぎ}の{角|かど}を{左|ひだり}へ{曲|ま}がってください。',
-          meaning: { vi: 'Hãy rẽ trái ở góc đường tiếp theo.' }
+          meaning: 'Hãy rẽ trái ở góc đường tiếp theo.'
         }
       ]
     }

@@ -4,242 +4,241 @@ import type { Lesson } from '@/constants/courses/types.ts';
 export const n4Lesson41: Lesson = {
   id: 'lesson-41',
   number: 41,
-  title: { vi: 'Thầy đã sửa giúp bài cho tôi' },
-  focus: {
-    vi: 'Diễn tả cho/nhận với あげる/くれる/もらう và ～てあげる/もらう/くれる, gồm kính ngữ ください và khiêm nhường いただき.'
-  },
+  title: 'Thầy đã sửa giúp bài cho tôi',
+  focus:
+    'Diễn tả cho/nhận với あげる/くれる/もらう và ～てあげる/もらう/くれる, gồm kính ngữ ください và khiêm nhường いただき.',
   vocab: [
     {
       word: 'いただきます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'nhận (khiêm nhường của もらいます)' }
+      meaning: 'nhận (khiêm nhường của もらいます)'
     },
     {
       word: 'くださいます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'cho (kính ngữ của くれます)' }
+      meaning: 'cho (kính ngữ của くれます)'
     },
     {
       word: 'やります',
       partOfSpeech: 'verb',
-      meaning: { vi: 'cho (người dưới, động vật, thực vật)' }
+      meaning: 'cho (người dưới, động vật, thực vật)'
     },
     {
       word: '{上|あ}げます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'tăng; cho (chiều ra)' }
+      meaning: 'tăng; cho (chiều ra)'
     },
     {
       word: '{下|さ}げます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'hạ, giảm (giá, nhiệt độ)' }
+      meaning: 'hạ, giảm (giá, nhiệt độ)'
     },
     {
       word: '{親|しん}{切|せつ}にします',
       partOfSpeech: 'verb',
-      meaningPartOfSpeech: { vi: 'adjective' },
-      meaning: { vi: 'đối xử tử tế' }
+      meaningPartOfSpeech: 'adjective',
+      meaning: 'đối xử tử tế'
     },
     {
       word: 'かわいい',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'dễ thương' }
+      meaning: 'dễ thương'
     },
     {
       word: '{珍|めずら}しい',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'hiếm' }
+      meaning: 'hiếm'
     },
     {
       word: 'お{祝|いわ}い',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: { vi: 'verb' },
-      meaning: { vi: 'chúc mừng, quà mừng' }
+      meaningPartOfSpeech: 'verb',
+      meaning: 'chúc mừng, quà mừng'
     },
     {
       word: 'お{年|とし}{玉|だま}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'tiền mừng tuổi' }
+      meaning: 'tiền mừng tuổi'
     },
     {
       word: 'お{見|み}{舞|ま}い',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: { vi: 'verb' },
-      meaning: { vi: 'thăm hỏi, quà thăm hỏi' }
+      meaningPartOfSpeech: 'verb',
+      meaning: 'thăm hỏi, quà thăm hỏi'
     },
     {
       word: '{興|きょう}{味|み}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'hứng thú (～があります: có quan tâm đến)' }
+      meaning: 'hứng thú (～があります: có quan tâm đến)'
     },
     {
       word: '{情|じょう}{報|ほう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thông tin' }
+      meaning: 'thông tin'
     },
     {
       word: '{文|ぶん}{法|ぽう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'ngữ pháp' }
+      meaning: 'ngữ pháp'
     },
     {
       word: '{発|はつ}{音|おん}',
       partOfSpeech: 'noun',
-      meaningPartOfSpeech: { vi: 'verb' },
-      meaning: { vi: 'phát âm' }
+      meaningPartOfSpeech: 'verb',
+      meaning: 'phát âm'
     },
     {
       word: '{猿|さる}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'con khỉ' }
+      meaning: 'con khỉ'
     },
     {
       word: 'えさ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'thức ăn (cho vật)' }
+      meaning: 'thức ăn (cho vật)'
     },
     {
       word: 'おもちゃ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'đồ chơi' }
+      meaning: 'đồ chơi'
     },
     {
       word: '{絵|え}{本|ほん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'sách tranh' }
+      meaning: 'sách tranh'
     },
     {
       word: '{絵|え}はがき',
       partOfSpeech: 'noun',
-      meaning: { vi: 'bưu thiếp tranh, bưu thiếp ảnh' }
+      meaning: 'bưu thiếp tranh, bưu thiếp ảnh'
     },
     {
       word: 'ドライバー',
       partOfSpeech: 'noun',
-      meaning: { vi: 'driver - tua vít' }
+      meaning: 'driver - tua vít'
     },
     {
       word: 'ハンカチ',
       partOfSpeech: 'noun',
-      meaning: { vi: 'handkerchief - khăn tay' }
+      meaning: 'handkerchief - khăn tay'
     },
     {
       word: '{靴|くつ}{下|した}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'tất, vớ' }
+      meaning: 'tất, vớ'
     },
     {
       word: '{手|て}{袋|ぶくろ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'găng tay' }
+      meaning: 'găng tay'
     },
     {
       word: '{幼|よう}{稚|ち}{園|えん}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'trường mầm non' }
+      meaning: 'trường mầm non'
     },
     {
       word: '{暖|だん}{房|ぼう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'máy sưởi, điều hòa chiều nóng' }
+      meaning: 'máy sưởi, điều hòa chiều nóng'
     },
     {
       word: '{冷|れい}{房|ぼう}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'máy lạnh, điều hòa chiều lạnh' }
+      meaning: 'máy lạnh, điều hòa chiều lạnh'
     },
     {
       word: '{温|おん}{度|ど}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'nhiệt độ' }
+      meaning: 'nhiệt độ'
     },
     {
       word: '{一|ひと}{言|こと}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'đôi lời' }
+      meaning: 'đôi lời'
     },
     {
       word: '～ずつ',
       partOfSpeech: 'suffix',
-      meaning: { vi: 'từng ~' }
+      meaning: 'từng ~'
     },
     {
       word: '{二|ふた}{人|り}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'cặp đôi, hai người' }
+      meaning: 'cặp đôi, hai người'
     },
     {
       word: 'お{宅|たく}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'nhà (kính ngữ của うち/いえ)' }
+      meaning: 'nhà (kính ngữ của うち/いえ)'
     },
     {
       word: '{昔|むかし}{話|ばなし}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'truyện cổ tích' }
+      meaning: 'truyện cổ tích'
     },
     {
       word: '{助|たす}けます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'giúp, giúp đỡ' }
+      meaning: 'giúp, giúp đỡ'
     },
     {
       word: 'いじめます',
       partOfSpeech: 'verb',
-      meaning: { vi: 'bắt nạt' }
+      meaning: 'bắt nạt'
     },
     {
       word: '{亀|かめ}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'con rùa' }
+      meaning: 'con rùa'
     },
     {
       word: 'お{姫|ひめ}{様|さま}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'nàng công chúa' }
+      meaning: 'nàng công chúa'
     },
     {
       word: '{暮|く}らします',
       partOfSpeech: 'verb',
-      meaning: { vi: 'sống (nói về cách sống: sống một mình, sống vui vẻ)' }
+      meaning: 'sống (nói về cách sống: sống một mình, sống vui vẻ)'
     },
     {
       word: '{陸|りく}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'đất liền' }
+      meaning: 'đất liền'
     },
     {
       word: '{煙|けむり}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'khói' }
+      meaning: 'khói'
     },
     {
       word: '{真|ま}っ{白|しろ} [な]',
       partOfSpeech: 'adjective',
-      meaning: { vi: 'trắng toát' }
+      meaning: 'trắng toát'
     },
     {
       word: '{中|なか}{身|み}',
       partOfSpeech: 'noun',
-      meaning: { vi: 'nội dung bên trong' }
+      meaning: 'nội dung bên trong'
     }
   ],
   phrases: [
     {
       word: '{結|けっ}{婚|こん} おめでとう ございます。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Chúc mừng đám cưới.' }
+      meaning: 'Chúc mừng đám cưới.'
     },
     {
       word: 'どうぞ お{幸|しあわ}せに。',
       partOfSpeech: 'expression',
-      meaning: { vi: 'Chúc hai người hạnh phúc.' }
+      meaning: 'Chúc hai người hạnh phúc.'
     }
   ],
   conversation: [
     {
       id: 'conv-lesson41-wedding',
-      title: { vi: 'Chúc mừng đám cưới' },
+      title: 'Chúc mừng đám cưới',
       speakers: [
         { id: 'host', name: '司会', gender: 'female' },
         { id: 'guests', name: '皆', gender: 'male' },
@@ -250,36 +249,34 @@ export const n4Lesson41: Lesson = {
         {
           speakerId: 'host',
           ja: 'ワットさん、イズミさん、{結|けっ}{婚|こん} おめでとう ございます。では {乾|かん}{杯|ぱい}！',
-          meaning: { vi: 'Anh Watt, chị Izumi, chúc mừng đám cưới. Nào nâng ly!' }
+          meaning: 'Anh Watt, chị Izumi, chúc mừng đám cưới. Nào nâng ly!'
         },
         {
           speakerId: 'guests',
           ja: '{乾|かん}{杯|ぱい}！',
-          meaning: { vi: 'Nào nâng ly!' }
+          meaning: 'Nào nâng ly!'
         },
         {
           speakerId: 'host',
           ja: '{続|つづ}いて、ゲストの {方|かた}から {一|ひと}{言|こと} お{願|ねが}い します。',
-          meaning: { vi: 'Tiếp theo xin mời các vị khách phát biểu đôi lời chúc mừng.' }
+          meaning: 'Tiếp theo xin mời các vị khách phát biểu đôi lời chúc mừng.'
         },
         {
           speakerId: 'suzuki',
           ja: '{去|きょ}{年|ねん}の {夏|なつ}、ワット{先|せん}{生|せい}に {英|えい}{語|ご}を {教|おし}えて いただきました。{授|じゅ}{業|ぎょう}は とても {楽|たの}しく、{実|じつ}は イズミさんも {同|おな}じ クラス だったんです。',
-          meaning: {
-            vi: 'Hè năm ngoái tôi được thầy Watt dạy tiếng Anh. Giờ học rất vui. Mà chị Izumi cũng cùng lớp.'
-          }
+          meaning:
+            'Hè năm ngoái tôi được thầy Watt dạy tiếng Anh. Giờ học rất vui. Mà chị Izumi cũng cùng lớp.'
         },
         {
           speakerId: 'suzuki',
           ja: '{先|せん}{生|せい}は {整|せい}{理|り}の {本|ほん}も くださいました。{研|けん}{究|きゅう}{室|しつ}は いつも きれいですから、きっと お{宅|たく}も {素|す}{敵|てき} だと {思|おも}います。',
-          meaning: {
-            vi: 'Thầy còn tặng tôi cuốn sách về sắp xếp. Phòng nghiên cứu lúc nào cũng sạch sẽ, chắc nhà hai người cũng tuyệt lắm.'
-          }
+          meaning:
+            'Thầy còn tặng tôi cuốn sách về sắp xếp. Phòng nghiên cứu lúc nào cũng sạch sẽ, chắc nhà hai người cũng tuyệt lắm.'
         },
         {
           speakerId: 'suzuki',
           ja: 'どうぞ お{幸|しあわ}せに。',
-          meaning: { vi: 'Xin chúc hai người hạnh phúc.' }
+          meaning: 'Xin chúc hai người hạnh phúc.'
         }
       ]
     }
@@ -290,15 +287,15 @@ export const n4Lesson41: Lesson = {
       flashcardSentences: [
         {
           ja: '{先|せん}{生|せい}に {辞|じ}{書|しょ}を いただきました。',
-          meaning: { vi: 'Tôi đã được thầy tặng một cuốn từ điển. (khiêm nhường)' }
+          meaning: 'Tôi đã được thầy tặng một cuốn từ điển. (khiêm nhường)'
         },
         {
           ja: '{先|せん}{生|せい}が {私|わたし}に {本|ほん}を くださいました。',
-          meaning: { vi: 'Thầy giáo đã cho tôi một cuốn sách. (kính ngữ)' }
+          meaning: 'Thầy giáo đã cho tôi một cuốn sách. (kính ngữ)'
         },
         {
           ja: '{毎|まい}{朝|あさ} {犬|いぬ}に えさを やります。',
-          meaning: { vi: 'Sáng nào tôi cũng cho chó ăn.' }
+          meaning: 'Sáng nào tôi cũng cho chó ăn.'
         }
       ],
       clozes: [
@@ -307,52 +304,49 @@ export const n4Lesson41: Lesson = {
           answer: 'くださいました',
           after: '。',
           distractors: ['いただきました', 'さしあげました', 'くれさいました'],
-          meaning: { vi: 'Giám đốc đã cho tôi quà lưu niệm. (kính ngữ)' }
+          meaning: 'Giám đốc đã cho tôi quà lưu niệm. (kính ngữ)'
         },
         {
           before: '{私|わたし}は {先|せん}{生|せい}に {本|ほん}を ',
           answer: 'いただきました',
           after: '。',
           distractors: ['くださいました', 'さしあげました', 'やりました'],
-          meaning: { vi: 'Tôi đã được thầy giáo tặng sách. (khiêm nhường)' }
+          meaning: 'Tôi đã được thầy giáo tặng sách. (khiêm nhường)'
         },
         {
           before: '{毎|まい}{朝|あさ} {犬|いぬ}に えさを ',
           answer: 'やります',
           after: '。',
           distractors: ['くれます', 'くださいます', 'いただきます'],
-          meaning: { vi: 'Sáng nào tôi cũng cho chó ăn. (cho con vật)' }
+          meaning: 'Sáng nào tôi cũng cho chó ăn. (cho con vật)'
         }
       ],
-      title: { vi: 'Cho và nhận đồ vật' },
-      explanation: {
-        vi: 'あげる: tôi/bạn cho người khác. くれる: ai đó cho tôi/chúng ta. もらう: tôi nhận từ ai. Kính ngữ: くださいます. Khiêm nhường: いただきます.'
-      },
+      title: 'Cho và nhận đồ vật',
+      explanation:
+        'あげる: tôi/bạn cho người khác. くれる: ai đó cho tôi/chúng ta. もらう: tôi nhận từ ai. Kính ngữ: くださいます. Khiêm nhường: いただきます.',
       examples: [
         {
           ja: '{田|た}{中|なか}さんが {私|わたし}に {皿|さら}を くれました。',
-          meaning: { vi: 'Anh Tanaka tặng tôi cái đĩa.' }
+          meaning: 'Anh Tanaka tặng tôi cái đĩa.'
         },
         {
           ja: '{社|しゃ}{長|ちょう}が {私|わたし}に お{土|み}{産|やげ}を くださいました。',
-          meaning: { vi: 'Giám đốc tặng tôi quà.' }
+          meaning: 'Giám đốc tặng tôi quà.'
         }
       ],
       answers: {
-        explanation: {
-          vi: 'Dùng やります khi cho trẻ em, động vật, thực vật - trung tính hơn あげます.'
-        },
+        explanation: 'Dùng やります khi cho trẻ em, động vật, thực vật - trung tính hơn あげます.',
         examples: [
           {
             ja: 'お{母|かあ}さん、サルに お{菓|か}{子|し}を あげても いい？',
-            meaning: { vi: 'Mẹ ơi, con cho khỉ ăn kẹo được không?' },
+            meaning: 'Mẹ ơi, con cho khỉ ăn kẹo được không?',
 
             dialogueGroup: 'qa-41-1-1',
             speaker: { name: '子ども', gender: 'male' }
           },
           {
             ja: '……だめよ。「サルに {食|た}べ{物|もの}を やらないで ください」と {書|か}いて あるでしょう。',
-            meaning: { vi: '...Không được. Có ghi "Xin đừng cho khỉ ăn" kia kìa.' },
+            meaning: '...Không được. Có ghi "Xin đừng cho khỉ ăn" kia kìa.',
 
             dialogueGroup: 'qa-41-1-1',
             speaker: { name: '母', gender: 'female' }
@@ -365,15 +359,15 @@ export const n4Lesson41: Lesson = {
       flashcardSentences: [
         {
           ja: '{友|とも}{達|だち}が {傘|かさ}を {貸|か}して くれました。',
-          meaning: { vi: 'Bạn tôi đã cho tôi mượn ô. (bạn là chủ ngữ, làm giúp tôi)' }
+          meaning: 'Bạn tôi đã cho tôi mượn ô. (bạn là chủ ngữ, làm giúp tôi)'
         },
         {
           ja: '{先|せん}{生|せい}に {作|さく}{文|ぶん}を {直|なお}して いただきました。',
-          meaning: { vi: 'Tôi đã được thầy sửa bài văn cho. (khiêm nhường)' }
+          meaning: 'Tôi đã được thầy sửa bài văn cho. (khiêm nhường)'
         },
         {
           ja: '{部|ぶ}{長|ちょう}が {駅|えき}まで {送|おく}って くださいました。',
-          meaning: { vi: 'Trưởng phòng đã đưa tôi ra ga. (kính ngữ)' }
+          meaning: 'Trưởng phòng đã đưa tôi ra ga. (kính ngữ)'
         }
       ],
       clozes: [
@@ -382,40 +376,39 @@ export const n4Lesson41: Lesson = {
           answer: 'いただきました',
           after: '。',
           distractors: ['くださいました', 'さしあげました', 'くれました'],
-          meaning: { vi: 'Tôi được thầy giáo sửa giúp bài văn. (khiêm nhường)' }
+          meaning: 'Tôi được thầy giáo sửa giúp bài văn. (khiêm nhường)'
         },
         {
           before: '{課|か}{長|ちょう}が {車|くるま}を {直|なお}して ',
           answer: 'くださいました',
           after: '。',
           distractors: ['いただきました', 'さしあげました', 'やりました'],
-          meaning: { vi: 'Trưởng ban đã sửa xe giúp tôi. (kính ngữ)' }
+          meaning: 'Trưởng ban đã sửa xe giúp tôi. (kính ngữ)'
         },
         {
           before: '{息|むす}{子|こ}に {紙|かみ}の {飛|ひ}{行|こう}{機|き}を {作|つく}って ',
           answer: 'やりました',
           after: '。',
           distractors: ['くださいました', 'いただきました', 'くれました'],
-          meaning: { vi: 'Tôi đã làm máy bay giấy cho con trai. (cho người dưới)' }
+          meaning: 'Tôi đã làm máy bay giấy cho con trai. (cho người dưới)'
         }
       ],
-      title: { vi: 'Cho và nhận hành vi' },
-      explanation: {
-        vi: 'Thể て + あげる / もらう / くれる biến một hành động thành việc giúp, cùng hướng với động từ cho nhận đồ vật.\n- あげる: tôi làm giúp người khác.\n- もらう: tôi được người khác làm cho (người làm đi với に).\n- くれる: người khác làm cho tôi (người làm đi với が).\nVí dụ: {部|ぶ}{長|ちょう}が {報|ほう}{告|こく}{書|しょ}を {直|なお}して くれました = {部|ぶ}{長|ちょう}に {報|ほう}{告|こく}{書|しょ}を {直|なお}して もらいました (trưởng phòng đã sửa báo cáo giúp tôi).'
-      },
+      title: 'Cho và nhận hành vi',
+      explanation:
+        'Thể て + あげる / もらう / くれる biến một hành động thành việc giúp, cùng hướng với động từ cho nhận đồ vật.\n- あげる: tôi làm giúp người khác.\n- もらう: tôi được người khác làm cho (người làm đi với に).\n- くれる: người khác làm cho tôi (người làm đi với が).\nVí dụ: {部|ぶ}{長|ちょう}が {報|ほう}{告|こく}{書|しょ}を {直|なお}して くれました = {部|ぶ}{長|ちょう}に {報|ほう}{告|こく}{書|しょ}を {直|なお}して もらいました (trưởng phòng đã sửa báo cáo giúp tôi).',
 
       examples: [
         {
           ja: '{課|か}{長|ちょう}が {車|くるま}を {直|なお}して くれました。',
-          meaning: { vi: 'Trưởng phòng sửa xe cho tôi.' }
+          meaning: 'Trưởng phòng sửa xe cho tôi.'
         },
         {
           ja: '{妻|つま}が {茶|さ}{道|どう}を {教|おし}えて くれました。',
-          meaning: { vi: 'Vợ tôi dạy trà đạo cho tôi.' }
+          meaning: 'Vợ tôi dạy trà đạo cho tôi.'
         },
         {
           ja: '{息|むす}{子|こ}に {紙|かみ}の {飛|ひ}{行|こう}{機|き}を {作|つく}って あげました。',
-          meaning: { vi: 'Tôi làm máy bay giấy cho con trai.' }
+          meaning: 'Tôi làm máy bay giấy cho con trai.'
         }
       ]
     },
@@ -424,9 +417,7 @@ export const n4Lesson41: Lesson = {
       flashcardSentences: [
         {
           ja: 'すみません、{写|しゃ}{真|しん}を {撮|と}って いただけませんか。',
-          meaning: {
-            vi: 'Xin lỗi, anh có thể chụp giúp tôi một tấm ảnh được không? (nhờ rất lịch sự)'
-          }
+          meaning: 'Xin lỗi, anh có thể chụp giúp tôi một tấm ảnh được không? (nhờ rất lịch sự)'
         }
       ],
       clozes: [
@@ -436,31 +427,30 @@ export const n4Lesson41: Lesson = {
           answer: 'くださいませんか',
           after: '。',
           distractors: ['くださいましたか', 'いただきませんか', 'さしあげませんか'],
-          meaning: { vi: 'Xin lỗi, anh/chị chỉ giúp tôi cách dùng máy photocopy mới được không ạ?' }
+          meaning: 'Xin lỗi, anh/chị chỉ giúp tôi cách dùng máy photocopy mới được không ạ?'
         },
         {
           before: '{先|せん}{生|せい}、レポートを ',
           answer: '{見|み}て',
           after: ' くださいませんか。',
           distractors: ['{見|み}って', '{見|み}る', '{見|み}た'],
-          meaning: { vi: 'Thưa thầy, thầy xem giúp em bài báo cáo được không ạ?' }
+          meaning: 'Thưa thầy, thầy xem giúp em bài báo cáo được không ạ?'
         },
         {
           before: '{駅|えき}までの {道|みち}を {教|おし}えて ',
           answer: 'いただけませんか',
           after: '。',
           distractors: ['いただきませんか', 'くださいましたか', 'もらいましたか'],
-          meaning: { vi: 'Anh/chị chỉ giúp tôi đường đến ga được không ạ?' }
+          meaning: 'Anh/chị chỉ giúp tôi đường đến ga được không ạ?'
         }
       ],
-      title: { vi: 'Nhờ vả kính ngữ (てください)' },
-      explanation: {
-        vi: '～て ください là lời nhờ hoặc chỉ dẫn thông thường. Khi nhờ người trên, nên dùng ～て いただけませんか cho lịch sự hơn.'
-      },
+      title: 'Nhờ vả kính ngữ (てください)',
+      explanation:
+        '～て ください là lời nhờ hoặc chỉ dẫn thông thường. Khi nhờ người trên, nên dùng ～て いただけませんか cho lịch sự hơn.',
       examples: [
         {
           ja: '{新|あたら}しい コピー{機|き}の {使|つか}い{方|かた}を {教|おし}えて ください。',
-          meaning: { vi: 'Anh/chị chỉ cho tôi cách dùng máy photocopy mới được không?' }
+          meaning: 'Anh/chị chỉ cho tôi cách dùng máy photocopy mới được không?'
         }
       ]
     },
@@ -469,7 +459,7 @@ export const n4Lesson41: Lesson = {
       flashcardSentences: [
         {
           ja: '{誕|たん}{生|じょう}{日|び}の お{祝|いわ}いに {時|と}{計|けい}を もらいました。',
-          meaning: { vi: 'Tôi được tặng đồng hồ nhân dịp sinh nhật.' }
+          meaning: 'Tôi được tặng đồng hồ nhân dịp sinh nhật.'
         }
       ],
       clozes: [
@@ -478,31 +468,30 @@ export const n4Lesson41: Lesson = {
           answer: 'に',
           after: ' この {皿|さら}を くださいました。',
           distractors: ['で', 'を', 'が'],
-          meaning: { vi: 'Anh Tanaka đã tặng tôi cái đĩa này làm quà mừng cưới.' }
+          meaning: 'Anh Tanaka đã tặng tôi cái đĩa này làm quà mừng cưới.'
         },
         {
           before: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}の お{土|み}{産|やげ}',
           answer: 'に',
           after: ' チョコレートを {買|か}いました。',
           distractors: ['で', 'を', 'が'],
-          meaning: { vi: 'Tôi đã mua sô cô la làm quà chuyến đi Hokkaido.' }
+          meaning: 'Tôi đã mua sô cô la làm quà chuyến đi Hokkaido.'
         },
         {
           before: '{父|ちち}の {誕|たん}{生|じょう}{日|び}の プレゼント',
           answer: 'に',
           after: ' ネクタイを あげました。',
           distractors: ['で', 'を', 'が'],
-          meaning: { vi: 'Tôi đã tặng bố cà vạt làm quà sinh nhật.' }
+          meaning: 'Tôi đã tặng bố cà vạt làm quà sinh nhật.'
         }
       ],
-      title: { vi: 'Làm quà kỷ niệm (に...てあげる)' },
-      explanation: {
-        vi: 'N に nói việc làm giúp hay vật tặng đó là quà gì, nhân dịp gì (quà mừng, quà lưu niệm...).'
-      },
+      title: 'Làm quà kỷ niệm (に...てあげる)',
+      explanation:
+        'N に nói việc làm giúp hay vật tặng đó là quà gì, nhân dịp gì (quà mừng, quà lưu niệm...).',
       examples: [
         {
           ja: '{田|た}{中|なか}さんが {結|けっ}{婚|こん}の お{祝|いわ}いに この {皿|さら}を くださいました。',
-          meaning: { vi: 'Anh Tanaka tặng tôi cái đĩa này làm quà cưới.' }
+          meaning: 'Anh Tanaka tặng tôi cái đĩa này làm quà cưới.'
         }
       ]
     }

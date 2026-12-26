@@ -1,13 +1,9 @@
 /** Which face of a flashcard shows first. */
 export type FlashcardFront = 'ja' | 'meaning';
 
-import type { Locale } from '@/types/i18n.ts';
 import type { RubyText } from '@/utils/ruby-text.ts';
 
 export type { RubyText };
-
-/** Text for the learner. Kept as `{ vi }`, not a bare string, so it never mixes with Japanese. */
-export type ViText = Record<Locale, string>;
 
 export type CourseLevel = 'n5' | 'n4';
 
@@ -59,10 +55,10 @@ export type VocabItem = {
   /** Japanese word class for the intended meaning; fixed phrases use 'expression'. */
   partOfSpeech: VocabPartOfSpeech;
   /** Override when a translated meaning has a different word class. */
-  meaningPartOfSpeech?: Partial<Record<Locale, VocabPartOfSpeech>>;
+  meaningPartOfSpeech?: VocabPartOfSpeech;
   /** Override the spoken text when the glyph's reading differs (e.g. particle は -> わ). */
   speech?: string;
-  meaning: ViText;
+  meaning: string;
 };
 
 export type Gender = 'female' | 'male';
@@ -78,7 +74,7 @@ export type DialogueSpeaker = {
 export type GrammarExample = {
   /** The sentence with its furigana (`RubyText`). */
   ja: RubyText;
-  meaning: ViText;
+  meaning: string;
   /** Consecutive examples in the same list that form a mini-dialogue (no separate answers block). */
   dialogueGroup?: string;
   /** Who says this line; every line with a `dialogueGroup` has one (`miniDialogueVoices`). */
@@ -99,8 +95,8 @@ export type GrammarFlashcardSentence = Omit<
 
 /** A distinct sub-block inside a grammar point, e.g. how to answer the question it teaches. */
 export type GrammarAnswerBlock = {
-  /** Each locale may cite Japanese with ruby markup (`RubyText`). */
-  explanation?: ViText;
+  /** May cite Japanese with ruby markup (`RubyText`). */
+  explanation?: string;
   examples: GrammarExample[];
 };
 
@@ -119,7 +115,7 @@ export type GrammarCloze = {
    */
   distractors: RubyText[];
   /** The whole sentence's meaning, shown with the question. */
-  meaning: ViText;
+  meaning: string;
 };
 
 /** One Japanese form in a `GrammarFormTable` cell. */
@@ -129,16 +125,16 @@ export type GrammarFormCell = {
 
 /** One row of a conjugation table: the polite form next to the plain one. */
 export type GrammarFormRow = {
-  label: ViText;
+  label: string;
   polite: GrammarFormCell;
   plain: GrammarFormCell;
 };
 
 /** A conjugation table for one word class (verbs, い-adjectives, ...). */
 export type GrammarFormTable = {
-  title: ViText;
+  title: string;
   /** How the forms are made, shown above the table (kana only, no ruby). */
-  summary?: ViText;
+  summary?: string;
   rows: GrammarFormRow[];
 };
 
@@ -151,14 +147,14 @@ export type GrammarPoint = {
    * negative, present and past, ...). Each uses the pattern and reads on its own.
    */
   flashcardSentences?: GrammarFlashcardSentence[];
-  /** Each locale may cite Japanese with ruby markup (`Hỏi "là cái gì?" với {何|なん}`). */
-  title: ViText;
-  /** Each locale may cite Japanese with ruby markup. */
-  explanation: ViText;
+  /** May cite Japanese with ruby markup (`Hỏi "là cái gì?" với {何|なん}`). */
+  title: string;
+  /** May cite Japanese with ruby markup. */
+  explanation: string;
   /** Conjugation tables under the explanation, one per word class. */
   formTables?: GrammarFormTable[];
   /** Optional in-app link under the explanation (e.g. a conjugation guide). */
-  link?: { href: string; label: ViText };
+  link?: { href: string; label: string };
   examples: GrammarExample[];
   /**
    * The grammar quiz questions of this point, written for the quiz (three per point): a
@@ -172,19 +168,19 @@ export type GrammarPoint = {
 
 export type ReadingLine = {
   ja: RubyText;
-  meaning: ViText;
+  meaning: string;
 };
 
 export type ReadingChoice = {
   id: string;
-  label: ViText;
+  label: string;
   /** Japanese surface for the reading-quiz language toggle. */
   ja?: RubyText;
 };
 
 export type ReadingQuestion = {
   id: string;
-  question: ViText;
+  question: string;
   /** Japanese surface for the reading-quiz language toggle. */
   ja?: RubyText;
   choices: ReadingChoice[];
@@ -193,7 +189,7 @@ export type ReadingQuestion = {
 
 export type ReadingPassage = {
   id: string;
-  title: ViText;
+  title: string;
   /** Japanese title for the reading-quiz language toggle. */
   titleJa?: RubyText;
   lines: ReadingLine[];
@@ -211,42 +207,42 @@ export type ConversationSpeaker = {
 export type ConversationLine = {
   speakerId: string;
   ja: RubyText;
-  meaning: ViText;
+  meaning: string;
 };
 
 export type ConversationScene = {
   id: string;
-  title: ViText;
+  title: string;
   speakers: ConversationSpeaker[];
   lines: ConversationLine[];
 };
 
 /** One row of a comparison table: what the row is about, then one word per column. */
 export type ReferenceCompareRow = {
-  label: ViText;
+  label: string;
   /** In column order. A missing last word shows as a dash. */
   words: VocabItem[];
   /** Text of the last column in place of a word (how a number is put together). */
-  note?: ViText;
+  note?: string;
 };
 
 /** A titled group of supplementary vocabulary in the reference section. */
 export type ReferenceVocabGroup = {
   kind: 'vocab';
-  title: ViText;
-  intro?: ViText;
+  title: string;
+  intro?: string;
   items: VocabItem[];
   /** Shows a comparison table in place of the word grid. `items` still feeds the quiz and flashcards. */
   compare?: {
     /** Row label column first, then two word columns, or one and the rows' `note`. */
-    columns: [ViText, ViText, ViText];
+    columns: [string, string, string];
     rows: ReferenceCompareRow[];
     /** Column widths in percent. Default: a narrow label column, the other two equal. */
     widths?: [number, number, number];
     /** The rows' `note` stands in the middle column, before the word. */
     noteFirst?: boolean;
   };
-  notes?: ViText[];
+  notes?: string[];
   /** When false, items are reference-only (e.g. surname lists) and never enter the vocab quiz. Default true. */
   includeInQuiz?: boolean;
 };
@@ -254,48 +250,48 @@ export type ReferenceVocabGroup = {
 /** Numbered how-to steps with optional footnotes. */
 export type ReferenceStepsGroup = {
   kind: 'steps';
-  title: ViText;
-  intro?: ViText;
-  steps: { text: ViText }[];
-  notes?: ViText[];
+  title: string;
+  intro?: string;
+  steps: { text: string }[];
+  notes?: string[];
 };
 
 /** A row in a reference list (e.g. emergency phone numbers). */
 export type ReferenceListRow = {
   /** Row label, with ruby markup when it has kanji (`5{月|がつ}3{日|か}`). */
   number?: RubyText;
-  /** ViText gloss for the floor/row label (`number`). */
-  numberMeaning?: ViText;
+  /** Gloss for the floor/row label (`number`). */
+  numberMeaning?: string;
   ja?: RubyText;
-  meaning: ViText;
+  meaning: string;
   /** Optional cultural/context note on its own row below the meaning. */
-  note?: ViText;
+  note?: string;
 };
 
 /** Labelled rows such as special phone numbers. */
 export type ReferenceListGroup = {
   kind: 'list';
-  title: ViText;
-  intro?: ViText;
+  title: string;
+  intro?: string;
   /** Optional Japanese headword at the start of the intro (e.g. 祝祭日), rendered with ruby before the intro sentence. */
   introTerm?: { ja: RubyText };
   /** `stacked` puts each label and translation on its own row; `stacked-2col` is the same card on a 2-column grid from md up; default `compact` keeps inline columns on wide screens. */
   layout?: 'stacked' | 'stacked-2col' | 'compact';
   rows: ReferenceListRow[];
-  notes?: ViText[];
+  notes?: string[];
 };
 
 /** One labelled part of a sample Japanese address. */
 export type ReferenceAddressPart = {
-  label: ViText;
+  label: string;
   ja: RubyText;
 };
 
 /** Sample address with part labels (large -> small). */
 export type ReferenceAddressGroup = {
   kind: 'address';
-  title: ViText;
-  intro?: ViText;
+  title: string;
+  intro?: string;
   sample: { ja: RubyText };
   /** Left out when the sample address says enough. */
   parts?: ReferenceAddressPart[];
@@ -304,7 +300,7 @@ export type ReferenceAddressGroup = {
 /** Japanese text cell for reference tables (country / person / language). */
 export type ReferenceTableJpCell = {
   ja: RubyText;
-  meaning?: ViText;
+  meaning?: string;
   /** Override TTS when the spoken form differs from the surface. */
   speech?: string;
 };
@@ -318,12 +314,12 @@ export type ReferenceTableRow = {
 /** Three-column table such as country · nationality · language. */
 export type ReferenceTableGroup = {
   kind: 'table';
-  title: ViText;
-  intro?: ViText;
+  title: string;
+  intro?: string;
   columns: {
-    country: ViText;
-    person: ViText;
-    language: ViText;
+    country: string;
+    person: string;
+    language: string;
   };
   rows: ReferenceTableRow[];
 };
@@ -340,7 +336,7 @@ export type ReferenceGroup = ReferenceVocabGroup;
 
 /** One Vietnamese prompt the learner writes out in Japanese. */
 export type SentenceWritingItem = {
-  prompt: ViText;
+  prompt: string;
   ja: RubyText;
 };
 
@@ -364,8 +360,8 @@ export type LessonSentenceWriting = {
 export type Lesson = {
   id: string;
   number: number;
-  title: ViText;
-  focus: ViText;
+  title: string;
+  focus: string;
   vocab: VocabItem[];
   /** Set phrases / fixed expressions (Minna no Nihongo 会話 vocabulary), e.g. おなまえは何ですか. */
   phrases?: VocabItem[];
@@ -380,7 +376,7 @@ export type Lesson = {
 
 /** Optional thematic grouping of a course's lessons, by inclusive lesson-number range. */
 export type CourseModule = {
-  title: ViText;
+  title: string;
   from: number;
   to: number;
 };
@@ -388,11 +384,11 @@ export type CourseModule = {
 export type Course = {
   level: CourseLevel;
   code: string;
-  name: ViText;
-  subtitle: ViText;
-  intro: ViText;
-  seoTitle: ViText;
-  seoDescription: ViText;
+  name: string;
+  subtitle: string;
+  intro: string;
+  seoTitle: string;
+  seoDescription: string;
   lessons: Lesson[];
   modules?: CourseModule[];
 };

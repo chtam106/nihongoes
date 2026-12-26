@@ -8,7 +8,8 @@ import {
 import {
   formatExampleMeaning,
   formatKanjiMeaning,
-  isSingleKanjiWord
+  isSingleKanjiWord,
+  standaloneKanjiReading
 } from '@/constants/kanji/index.ts';
 import { kanjiTracks } from '@/constants/kanji/tracks.ts';
 import { kanjiPartsAskText, kanjiReadingsAskContext } from '@/features/flashcards/study-menu.ts';
@@ -53,9 +54,7 @@ function exampleWordCard(example: KanjiExample): ResolvableFlashcard | null {
       // No [Hán-Việt] prefix: the card's kanji list gives each kanji's, except on a word that is one
       // kanji (七), which has no list (per the user's choice).
       meaning: isSingleKanjiWord(word)
-        ? {
-            vi: formatExampleMeaning(example.meaning.vi, example.hanViet)
-          }
+        ? formatExampleMeaning(example.meaning, example.hanViet)
         : example.meaning
     }
   };
@@ -101,9 +100,7 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
 
           seen.add(id);
           // A kanji that is also a word on its own shows only that word card, so the deck has no duplicate.
-          const standalone = entry.examples.find(
-            (example) => example.parts.length === 1 && example.parts[0].text === entry.char
-          );
+          const standalone = standaloneKanjiReading(entry);
 
           if (!standalone) {
             collectionCards.push(card);
@@ -128,8 +125,7 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
 
           relatedCardIds[id] = related;
           // As a word it shows and reads that word's reading (本: ほん, not もと).
-          const reading =
-            standalone?.parts[0].reading ?? readingOf(entry.kunyomi, entry.onyomi, entry.char);
+          const reading = standalone ?? readingOf(entry.kunyomi, entry.onyomi, entry.char);
           const readings = kanjiReadingsAskContext(entry.onyomi, entry.kunyomi);
           cards.push({
             id,
@@ -138,12 +134,8 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
               kanji: entry.char,
               kana: reading,
               ...(!standalone && { notAWord: true as const }),
-              meaning: {
-                vi: formatKanjiMeaning(entry.meaning.vi)
-              },
-              askParts: {
-                vi: kanjiPartsAskText(entry.parts, 'vi')
-              },
+              meaning: formatKanjiMeaning(entry.meaning),
+              askParts: kanjiPartsAskText(entry.parts),
               askOnyomi: readings.onyomi,
               askKunyomi: readings.kunyomi
             }
@@ -156,7 +148,7 @@ export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
 
         collections.push({
           id: `default-${track.slug}-${lesson.id}`,
-          name: { vi: `${track.name.vi} | Bài ${lesson.number}: ${lesson.title.vi}` },
+          name: `${track.name} | Bài ${lesson.number}: ${lesson.title}`,
           cards: collectionCards
         });
       }

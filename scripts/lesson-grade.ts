@@ -7,7 +7,7 @@
  */
 import { readFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
-import { isSentenceCorrect } from '@/app/[locale]/[jlptLevel]/[lessonId]/sentences/_components/sentence-answer';
+import { isSentenceCorrect } from '@/app/[jlptLevel]/[lessonId]/sentences/_components/sentence-answer';
 import { getSentenceWriting } from '@/constants/courses/sentence-writing';
 import { rubyPlain, rubySegments } from '@/utils/ruby-text';
 
@@ -25,7 +25,7 @@ if (!writing) {
 const items = [...writing.grammar.flatMap((group) => group.items), ...(writing.phrases ?? [])];
 
 if (!values.stdin) {
-  console.log(items.map(({ prompt }, index) => `${index + 1} | ${prompt.vi}`).join('\n'));
+  console.log(items.map(({ prompt }, index) => `${index + 1} | ${prompt}`).join('\n'));
 } else {
   for (const line of readFileSync(0, 'utf8').split('\n')) {
     const [, id, sentence] = /^\s*(\d+)\s*\|\s*(.+?)\s*$/.exec(line) ?? [];
@@ -36,7 +36,7 @@ if (!values.stdin) {
     }
 
     const answer = rubyPlain(item.ja);
-    const right = isSentenceCorrect(sentence, answer, rubySegments(item.ja), item.prompt.vi);
+    const right = isSentenceCorrect(sentence, answer, rubySegments(item.ja), item.prompt);
 
     console.log(
       `${right ? 'ĐÚNG' : 'SAI '} ${id} | ${sentence}${right ? '' : ` | đáp án: ${answer}`}`

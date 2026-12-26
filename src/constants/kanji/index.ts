@@ -8,7 +8,7 @@ import {
   type Radical,
   type RadicalStrokeGroup
 } from './radicals.ts';
-import type { KanjiComponent } from './types.ts';
+import type { KanjiComponent, KanjiEntry } from './types.ts';
 
 export * from './types.ts';
 export {
@@ -136,6 +136,19 @@ export function formatExampleMeaning(meaning: string, hanViet: string | undefine
 /** True for a word that is a single kanji (七, 店): it shows its Hán-Việt with the meaning instead of a kanji list. */
 export function isSingleKanjiWord(word: string | undefined): boolean {
   return Boolean(word && /^\p{Script=Han}$/u.test(word));
+}
+
+/**
+ * How a kanji is read as a word on its own (本: ほん), from its example that is the kanji alone;
+ * null when it is no such word (学), so there is nothing to read aloud.
+ */
+export function standaloneKanjiReading({
+  char,
+  examples
+}: Pick<KanjiEntry, 'char' | 'examples'>): string | null {
+  const word = examples.find(({ parts }) => parts.length === 1 && parts[0]!.text === char);
+
+  return word?.parts[0]!.reading ?? null;
 }
 
 export function kanjiTrackPath(trackSlug: string): string {

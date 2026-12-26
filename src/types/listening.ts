@@ -1,4 +1,3 @@
-import type { ViText } from '@/types/course.ts';
 import type { MockMondaiKind, MockPicture } from '@/types/mock-test.ts';
 import type { RubyText } from '@/utils/ruby-text.ts';
 
@@ -33,7 +32,7 @@ export type ListeningLine = {
   speakerId: string;
   /** Written like the real paper's reading texts: N5 kanji with furigana, words spaced. */
   ja: RubyText;
-  translation: ViText;
+  translation: string;
   /** Guides the test taker (an instruction, the example's scene, question and answer): the player shows what it says. */
   guide?: boolean;
   /** Silence after this line in place of the usual pause (the answer time of a JLPT question). */
@@ -70,9 +69,9 @@ export type ListeningDrill = {
 export type ListeningExercise = {
   id: string;
   kind: ListeningKind;
-  title: ViText;
+  title: string;
   /** Where and who: shown before listening, like the scene a test gives. */
-  intro: ViText;
+  intro: string;
   speakers: ListeningSpeaker[];
   lines: ListeningLine[];
   /** Set on a JLPT question type (もんだい1-4), taken like the real test. */

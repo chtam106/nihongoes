@@ -6,8 +6,8 @@ description: Quy tắc chung: tiếng Việt, Git, công cụ, bí mật, gói m
 
 ## Vietnamese only (IMPORTANT)
 
-- The site is Vietnamese only (per the user's choice, to save tokens): write content as `{ vi: '...' }` (type `ViText`) and UI copy in `src/i18n/messages/vi/`, never an `en`. New docs entries (`docs/OPTIMIZATION.md`) are in Vietnamese too. English stays only where the user chose it: the brand slogan and footer, fixed labels such as `Reset`, `Submit`, `New collection`, `Sign in with Google`, and the source word of a katakana loanword (`card - thẻ`).
-- Every page lives at the root (`/n5/lesson-4`); `next.config.ts` redirects old `/vi/*` and `/en/*` links there.
+- The site is Vietnamese only (per the user's choice, to save tokens): write content as plain strings (`meaning: 'cây'`, never a `{ vi }` object, per the user's choice) and UI copy in `src/i18n/messages/vi/`. New docs entries (`docs/OPTIMIZATION.md`) are in Vietnamese too. English stays only where the user chose it: the brand slogan and footer, fixed labels such as `Reset`, `Submit`, `New collection`, `Sign in with Google`, and the source word of a katakana loanword (`card - thẻ`).
+- Every page lives at the root (`/n5/lesson-4`); old `/vi/*` and `/en/*` links are 404, do not add redirects for them (per the user's choice).
 
 ## Git (IMPORTANT)
 
@@ -47,15 +47,15 @@ description: Quy tắc chung: tiếng Việt, Git, công cụ, bí mật, gói m
 ## Lint rules to respect
 
 - Prettier runs INSIDE ESLint via `eslint-plugin-prettier` (the `prettier/prettier` rule, wired through `eslint-plugin-prettier/recommended` in `eslint.config.js`). This means formatting problems show up as red ESLint errors in the editor and fail `pnpm run lint` (not just `format:check`). Run `pnpm run lint:fix` (or `prettier --write`) to fix. Note: `@stylistic` alone canNOT replicate Prettier (no print-width line wrapping) — `prettier/prettier` is what enforces full formatting parity.
-- `react-hooks/set-state-in-effect`: do NOT call `setState` inside `useEffect`. To reset component state when a prop/route/locale changes, remount via `key` (e.g. `<Quiz key={`${id}:${locale}`} />`) and reset on user actions in event handlers instead.
+- `react-hooks/set-state-in-effect`: do NOT call `setState` inside `useEffect`. To reset component state when a prop/route changes, remount via `key` (e.g. `<Quiz key={id} />`) and reset on user actions in event handlers instead.
 - `useEffect` is fine for syncing with external systems (e.g. calling `speakJapanese`), just not for setting React state.
 - Enforce semicolons for code style: keep Prettier `semi: true` and ESLint `semi: ['error', 'always']` (for `ts`/`tsx` and `scripts/**/*.mjs`). The core `semi` rule does NOT cover TS type/interface member delimiters — those are enforced separately by `@stylistic/member-delimiter-style` (from `@stylistic/eslint-plugin`), configured to `semi` (multiline `requireLast: true`, singleline) to match Prettier.
 - For conditional JSX _content_ rendering, always use `&&`, never the `? :` ternary — including when there is an else branch. Split a two-branch render into two guards: `{cond && (<A />)}{!cond && (<B />)}`. This applies to `: null` cases too. Exception: keep `? :` for non-JSX _value_ selection (prop values like `color={x ? 'a' : 'b'}`, `state={a ? 'x' : 'y'}`, string pickers like `{cond ? t('a') : t('b')}`) since `&&` cannot express those.
 
 ## i18n
 
-- UI chrome text is split ONE FILE PER NAMESPACE (page/feature) under `src/i18n/messages/vi/<namespace>.ts` (e.g. `home.ts`, `kanji.ts`, `course.ts`, `nav.ts`, `seo.ts`); `messages/vi/index.ts` composes them into `viMessages` (consumed by `src/i18n/request.ts`). Read via `const { t, locale } = useTranslation()`; add a new namespace by creating its file and importing it in `index.ts`.
-- CONTENT data (Japanese + meanings) is stored in data files as `Record<Locale, string>` (type `ViText`, `{ vi }`) and rendered with `value[locale]`, not as translation keys.
+- UI chrome text is split ONE FILE PER NAMESPACE (page/feature) under `src/i18n/messages/vi/<namespace>.ts` (e.g. `home.ts`, `kanji.ts`, `course.ts`, `nav.ts`, `seo.ts`); `messages/vi/index.ts` composes them into `viMessages` (consumed by `src/i18n/request.ts`). Read via `const { t } = useTranslation()`; add a new namespace by creating its file and importing it in `index.ts`.
+- CONTENT data (Japanese + meanings) is stored in data files as plain strings and rendered as is (`lesson.title`), not as translation keys.
 - The header should not show brand logo or slogan; keep only the text brand link in the app bar. The site footer text stays in ENGLISH.
 - On desktop (`md` and up), align the text brand (`Nihongoes`) with the main content text column (same left gutter alignment), not visual center of the viewport.
 
@@ -76,7 +76,7 @@ description: Quy tắc chung: tiếng Việt, Git, công cụ, bí mật, gói m
 
 ## Type declarations
 
-- Shared/domain TYPES live in `src/types/`: `course.ts` (course/lesson data types + `ViText`, `CourseLevel`), `kanji.ts` (kanji data types), `i18n.ts` (`Locale`, `TranslationTree`, `TranslationParams`). Declare new domain/shared types here.
+- Shared/domain TYPES live in `src/types/`: `course.ts` (course/lesson data types + `CourseLevel`), `kanji.ts` (kanji data types), `i18n.ts` (`TranslationTree`, `TranslationParams`). Declare new domain/shared types here.
 - The old locations re-export from `@/types/` for backward compatibility and keep their RUNTIME code: `constants/courses/types.ts` (re-export + `withSequentialNumbers`), `constants/kanji/types.ts` (re-export + `withSequentialNumbers`), `i18n/translations.ts` (type re-export + `getChartSectionLabels`). Importing via either `@/types/*` or the old `@/constants/...`/`@/i18n/translations` paths works.
 - Component PROP types stay COLOCATED (see next), NOT in `src/types/`.
 
