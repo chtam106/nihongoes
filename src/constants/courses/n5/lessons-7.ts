@@ -163,8 +163,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: 'お{兄|にい}さん',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'anh trai (của người khác)',
-          en: "older brother (someone else's)"
+          vi: 'anh trai (của người khác, hoặc khi gọi anh trai mình)',
+          en: "older brother (someone else's, or when speaking to your own)"
         }
       }
     ]
@@ -187,8 +187,8 @@ const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
         word: 'お{姉|ねえ}さん',
         partOfSpeech: 'noun',
         meaning: {
-          vi: 'chị gái (của người khác)',
-          en: "older sister (someone else's)"
+          vi: 'chị gái (của người khác, hoặc khi gọi chị gái mình)',
+          en: "older sister (someone else's, or when speaking to your own)"
         }
       }
     ]
