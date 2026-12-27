@@ -34,7 +34,7 @@ export const n5Lesson15: Lesson<Bilingual> = {
       word: '{売|う}ります',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'bán (車を～: bán ô tô)',
+        vi: 'bán (車を～: bán xe hơi)',
         en: 'to sell (車を～: sell cars)'
       }
     },

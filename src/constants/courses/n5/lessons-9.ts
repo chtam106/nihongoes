@@ -10,8 +10,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
     en: 'I like Japanese food'
   },
   focus: {
-    vi: 'Nói thích, ghét hoặc giỏi việc gì với が, và nêu lý do bằng から và どうして.',
-    en: 'Say what you like, dislike or are good at with が, and give reasons with から and どうして.'
+    vi: 'Nói thích, ghét hoặc giỏi việc gì với が, hỏi lý do bằng どうして và trả lời bằng から.',
+    en: 'Use が to say what you like, dislike or are good at, どうして to ask why, and から to answer.'
   },
   vocab: [
     {
@@ -52,16 +52,16 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: '{上|じょう}{手|ず} [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'giỏi, khéo',
-        en: 'good at, skillful'
+        vi: 'giỏi, khéo (hát, vẽ, nấu ăn, ...)',
+        en: 'good at, skillful (singing, drawing, cooking, ...)'
       }
     },
     {
       word: '{下|へ}{手|た} [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'kém, dở',
-        en: 'bad at, poor at'
+        vi: 'kém, dở (hát, vẽ, nấu ăn, ...)',
+        en: 'bad at, poor at (singing, drawing, cooking, ...)'
       }
     },
     {
@@ -77,7 +77,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'món ăn, việc nấu ăn (~を します: nấu ăn)',
-        en: 'dish, food, cooking (~を します: to cook)'
+        en: 'dish, cuisine, cooking (~を します: to cook)'
       }
     },
     {
@@ -174,7 +174,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'tranh, hội họa',
-        en: 'picture, painting'
+        en: 'picture, drawing, painting'
       }
     },
     {
@@ -197,7 +197,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: 'ひらがな',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chữ Hiragana',
+        vi: 'chữ hiragana',
         en: 'hiragana'
       }
     },
@@ -205,7 +205,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: 'カタカナ',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chữ Katakana',
+        vi: 'chữ katakana',
         en: 'katakana'
       }
     },
@@ -269,7 +269,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: 'ご{主|しゅ}{人|じん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chồng (nói về chồng người khác)',
+        vi: 'chồng (của người khác)',
         en: "husband (someone else's)"
       }
     },
@@ -285,7 +285,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: '{奥|おく}さん',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'vợ (nói về vợ người khác)',
+        vi: 'vợ (của người khác)',
         en: "wife (someone else's)"
       }
     },
@@ -309,8 +309,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: 'よく',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'rõ, tốt (hiểu); hay, thường xuyên (làm)',
-        en: 'well (understand); often (do)'
+        vi: 'rõ (hiểu rõ, biết rõ, ...); hay, thường xuyên (hay đi, hay làm, ...)',
+        en: 'well (understand well, know well, ...); often (go often, do often, ...)'
       }
     },
     {
@@ -326,8 +326,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'determiner',
       meaning: {
-        vi: 'nhiều (nói kèm hành động: ăn nhiều, có nhiều)',
-        en: 'a lot (goes with an action: eat a lot, have a lot)'
+        vi: 'nhiều (nói kèm hành động: ăn nhiều, có nhiều, ...)',
+        en: 'a lot (goes with an action: eat a lot, have a lot, ...)'
       }
     },
     {
@@ -351,8 +351,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
       reading: 'はやく',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'sớm; nhanh (nói kèm hành động: dậy sớm, chạy nhanh)',
-        en: 'early; quickly, fast (goes with an action: get up early, run fast)'
+        vi: 'sớm; nhanh (nói kèm hành động: dậy sớm, chạy nhanh, ...)',
+        en: 'early; quickly, fast (goes with an action: get up early, run fast, ...)'
       }
     },
     {
@@ -386,32 +386,32 @@ export const n5Lesson9: Lesson<Bilingual> = {
       word: 'いいですよ。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Được chứ. / Được ạ.',
-        en: "Sure. / That's fine."
+        vi: 'Được chứ. / Được ạ. (đồng ý khi được nhờ, được hỏi mượn, ...)',
+        en: "Sure. / That's fine. (agreeing to a favor, a request to borrow something, ...)"
       }
     },
     {
       word: '{残|ざん}{念|ねん}ですが。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Tiếc quá, nhưng... / Rất tiếc là...',
-        en: "That's too bad, but... / I'm sorry, but..."
+        vi: 'Tiếc quá, nhưng... / Rất tiếc là... (mở đầu lời từ chối, báo tin không vui, ...)',
+        en: "Unfortunately... / I'm sorry, but... (before turning something down, giving bad news, ...)"
       }
     },
     {
       word: 'ああ。',
       partOfSpeech: 'interjection',
       meaning: {
-        vi: 'À. / Ôi.',
-        en: 'Oh. / Ah.'
+        vi: 'À... / Ôi... (nói kéo dài, khi thấy tiếc, khó trả lời, ...)',
+        en: 'Oh... / Ah... (drawn out, when you are disappointed, find it hard to answer, ...)'
       }
     },
     {
       word: 'いっしょにいかがですか？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Anh/Chị đi cùng tôi nhé?',
-        en: 'Would you like to join me?'
+        vi: 'Anh/Chị đi cùng tôi nhé? (lời rủ lịch sự)',
+        en: 'Would you like to join me? (a polite invitation)'
       }
     },
     {
@@ -419,16 +419,16 @@ export const n5Lesson9: Lesson<Bilingual> = {
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'interjection',
       meaning: {
-        vi: 'À thì... (từ chối khéo một lời mời)',
-        en: 'Well... (a soft way to turn down an invitation)'
+        vi: 'Hơi khó... (từ chối khéo một lời mời, nói bỏ lửng)',
+        en: "It's a little difficult... (a soft way to turn down an invitation, left unfinished)"
       }
     },
     {
       word: 'だめですか？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Không được à?',
-        en: "Is that not possible? / You can't?"
+        vi: 'Không được à? (hỏi lại khi bị từ chối)',
+        en: "You can't? (asking again after being turned down)"
       }
     },
     {
@@ -533,7 +533,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           speakerId: 'ken',
           ja: 'リンさんはどんな{映|えい}{画|が}が{好|す}きですか？',
           meaning: {
-            vi: 'Lin thích loại phim nào?',
+            vi: 'Lin, bạn thích loại phim nào?',
             en: 'Lin, what kind of movies do you like?'
           }
         },
@@ -550,7 +550,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           ja: 'アメリカの{映|えい}{画|が}が{好|す}きです。カラオケはどうですか？',
           meaning: {
             vi: 'Tôi thích phim Mỹ. Còn karaoke thì sao?',
-            en: 'I like American movies. How about karaoke?'
+            en: 'I like American movies. What about karaoke?'
           }
         },
         {
@@ -575,6 +575,22 @@ export const n5Lesson9: Lesson<Bilingual> = {
           meaning: {
             vi: 'Tôi hát kém nên chẳng đi bao giờ.',
             en: "I'm bad at singing, so I never go."
+          }
+        },
+        {
+          speakerId: 'ken',
+          ja: 'そうですか。じゃ、いっしょに{日|に}{本|ほん}の{映|えい}{画|が}を{見|み}ませんか？',
+          meaning: {
+            vi: 'Vậy à. Thế thì bạn có muốn cùng xem phim Nhật không?',
+            en: 'I see. Then would you like to watch a Japanese movie together?'
+          }
+        },
+        {
+          speakerId: 'lin',
+          ja: 'いいですね。{見|み}ましょう。',
+          meaning: {
+            vi: 'Hay đấy. Mình xem nhé.',
+            en: "Sounds good. Let's watch one."
           }
         }
       ]
@@ -602,7 +618,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           speakerId: 'mai',
           ja: 'アレックスさんは{絵|え}が{上|じょう}{手|ず}ですね。',
           meaning: {
-            vi: 'Alex vẽ giỏi nhỉ.',
+            vi: 'Anh Alex vẽ giỏi nhỉ.',
             en: "You're good at drawing, Alex."
           }
         },
@@ -610,7 +626,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           speakerId: 'alex',
           ja: 'いいえ、あまり{上|じょう}{手|ず}じゃありません。マイさんは{絵|え}が{好|す}きですか？',
           meaning: {
-            vi: 'Không, tôi vẽ không giỏi lắm đâu. Mai có thích vẽ không?',
+            vi: 'Không, tôi vẽ không giỏi lắm đâu. Chị Mai có thích vẽ không?',
             en: "No, I'm not very good. Do you like drawing, Mai?"
           }
         },
@@ -618,7 +634,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           speakerId: 'mai',
           ja: 'はい、{好|す}きですが、{下|へ}{手|た}です。{漢|かん}{字|じ}も{下|へ}{手|た}です。',
           meaning: {
-            vi: 'Có, tôi thích nhưng vẽ kém. Chữ Hán tôi viết cũng xấu.',
+            vi: 'Có, tôi thích nhưng vẽ kém. Chữ Hán tôi cũng kém.',
             en: "Yes, I like it, but I'm bad at it. I'm bad at kanji too."
           }
         },
@@ -627,7 +643,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           ja: '{私|わたし}もです。ひらがなはよくわかりますが、{漢|かん}{字|じ}は{全|ぜん}{然|ぜん}わかりません。',
           meaning: {
             vi: 'Tôi cũng vậy. Hiragana thì tôi nắm rõ, nhưng chữ Hán thì chẳng biết gì cả.',
-            en: "Me too. I know hiragana well, but I don't understand kanji at all."
+            en: "Me too. I know hiragana well, but I don't know kanji at all."
           }
         }
       ]
@@ -666,20 +682,20 @@ export const n5Lesson9: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{私|わたし}は{日|に}{本|ほん}{語|ご}',
-          answer: 'が',
-          after: 'わかります。',
-          distractors: ['を', 'に', 'で'],
+          before: '{私|わたし}は{日|に}{本|ほん}{語|ご}が',
+          answer: 'わかります',
+          after: '。',
+          distractors: ['あります', '{好|す}きです', '{上|じょう}{手|ず}です'],
           meaning: {
             vi: 'Tôi hiểu tiếng Nhật.',
             en: 'I understand Japanese.'
           }
         },
         {
-          before: 'カリナさんは{絵|え}',
-          answer: 'が',
-          after: '{上|じょう}{手|ず}です。',
-          distractors: ['を', 'に', 'で'],
+          before: 'カリナさんは{絵|え}が',
+          answer: '{上|じょう}{手|ず}です',
+          after: '。',
+          distractors: ['{下|へ}{手|た}です', '{好|す}きです', '{嫌|きら}いです'],
           meaning: {
             vi: 'Chị Karina vẽ giỏi.',
             en: 'Karina is good at drawing.'
@@ -691,7 +707,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
         en: 'が with certain verbs and adjectives'
       },
       explanation: {
-        vi: 'Các động từ như あります (sở hữu), わかります, và tính từ な như {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た} đánh dấu tân ngữ bằng が, không dùng を. が này đứng ngay sau danh từ, khác với が nghĩa là "nhưng" ở bài 8, đứng sau cả một câu. Trong câu phủ định, hoặc khi so hai thứ với nhau, hay dùng は thay cho が: カラオケは {好|す}きじゃ ありません. Không tự nói mình {上|じょう}{手|ず}です, vì nghe như khoe (phủ định thì được).',
+        vi: 'Các động từ như あります (sở hữu), わかります, và tính từ な như {好|す}き, {嫌|きら}い, {上|じょう}{手|ず}, {下|へ}{手|た} đánh dấu tân ngữ bằng が, không dùng を. が này đứng ngay sau danh từ. Còn が nghĩa là "nhưng" ở bài 8 thì đứng sau cả một câu. Trong câu phủ định, hoặc khi so hai thứ với nhau, hay dùng は thay cho が: カラオケは {好|す}きじゃ ありません. Không tự nói mình {上|じょう}{手|ず}です, vì nghe như khoe (phủ định thì được).',
         en: 'Verbs such as あります (possession) and わかります, and な-adjectives such as {好|す}き, {嫌|きら}い, {上|じょう}{手|ず} and {下|へ}{手|た}, mark their object with が, not を. This が comes right after a noun, unlike the が meaning "but" in lesson 8, which comes after a whole sentence. In negative sentences, or when you compare two things, は often replaces が: カラオケは {好|す}きじゃ ありません. Do not say {上|じょう}{手|ず}です about yourself, because it sounds like boasting (the negative is fine).'
       },
 
@@ -713,7 +729,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
         {
           ja: '{私|わたし}は{車|くるま}があります。',
           meaning: {
-            vi: 'Tôi có ô tô.',
+            vi: 'Tôi có xe hơi.',
             en: 'I have a car.'
           }
         },
@@ -820,8 +836,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
       examples: [],
       answers: {
         explanation: {
-          vi: 'Ngoài cách trả lời bằng tính từ như bài 8, có thể nêu một mục hoặc loại cụ thể.',
-          en: 'Besides answering with an adjective as in lesson 8, you can name a specific thing or kind.'
+          vi: 'Có thể trả lời bằng tính từ như bài 8, hoặc nêu tên một thứ cụ thể (một môn thể thao, một loại nhạc, ...).',
+          en: 'You can answer with an adjective as in lesson 8, or name a specific thing (a sport, a kind of music, ...).'
         },
         examples: [
           {
@@ -874,7 +890,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           ja: '{漢|かん}{字|じ}が{全|ぜん}{然|ぜん}わかりません。',
           meaning: {
             vi: 'Tôi hoàn toàn không biết chữ Hán.',
-            en: "I don't understand kanji at all."
+            en: "I don't know kanji at all."
           }
         }
       ],
@@ -992,8 +1008,8 @@ export const n5Lesson9: Lesson<Bilingual> = {
         {
           ja: '{用|よう}{事|じ}がありますから、{早|はや}く{帰|かえ}ります。',
           meaning: {
-            vi: 'Vì có việc bận nên tôi về sớm. (nêu lý do trực tiếp, chủ quan)',
-            en: "I have something to do, so I'm going home early. (gives your own reason directly)"
+            vi: 'Vì có việc bận nên tôi về sớm.',
+            en: "I have something to do, so I'm going home early."
           }
         }
       ],
@@ -1009,13 +1025,13 @@ export const n5Lesson9: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{用|よう}{事|じ}があります',
-          answer: 'から',
-          after: '、{早|はや}く{帰|かえ}ります。',
-          distractors: ['が', 'と', 'も'],
+          before: 'あしたは{試|し}{験|けん}',
+          answer: 'ですから',
+          after: '、{今|こん}{晩|ばん}、{勉|べん}{強|きょう}します。',
+          distractors: ['から', 'ですが', 'じゃありませんから'],
           meaning: {
-            vi: 'Vì có việc bận nên tôi về sớm.',
-            en: "I have something to do, so I'm going home early."
+            vi: 'Vì ngày mai có bài kiểm tra nên tối nay tôi học bài.',
+            en: "I have an exam tomorrow, so I'm going to study tonight."
           }
         },
         {
@@ -1025,14 +1041,14 @@ export const n5Lesson9: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['が', 'ね', 'よ'],
           meaning: {
-            vi: 'Bạn có đọc báo mỗi sáng không? - Không, tôi không đọc. Tôi không có thời gian.',
+            vi: 'Bạn có đọc báo mỗi sáng không? - Không, tôi không đọc. Tôi không có thời gian. (nêu lý do)',
             en: "Do you read the newspaper every morning? - No, I don't. I don't have time. (giving the reason)"
           }
         }
       ],
       title: {
-        vi: 'Lý do với から (giữa câu)',
-        en: 'Reasons with から (in the middle of a sentence)'
+        vi: 'Nêu lý do với から',
+        en: 'Giving a reason with から'
       },
       explanation: {
         vi: 'Mệnh đề trước から là lý do cho phần sau. Danh từ và tính từ な phải có です trước から: {誕|たん}{生|じょう}{日|び}ですから. Cũng có thể đặt から ở cuối câu để chỉ nêu lý do, khi dịch thường không cần chữ "vì". から sau cả câu nghĩa là "vì", còn sau nơi chốn, giờ giấc nghĩa là "từ".',
@@ -1104,7 +1120,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           distractors: ['どう', 'どんな', 'どこ'],
           meaning: {
             vi: 'Tại sao buổi sáng bạn không đọc báo?',
-            en: "Why don't you read the newspaper in the morning?"
+            en: "Why don't you read the newspaper in the morning? (asking the reason)"
           }
         },
         {
@@ -1134,7 +1150,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
         en: 'Asking why (どうして)'
       },
       explanation: {
-        vi: 'どうして hỏi lý do. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu. Sau どうして thì ～ませんか chỉ là câu hỏi "không ...?", không phải lời mời.',
+        vi: 'どうして hỏi lý do. Muốn hỏi lý do của điều vừa nói thì chỉ cần どうしてですか, không nhắc lại cả câu. Sau どうして thì ～ませんか chỉ để hỏi "tại sao không ...?", không phải lời mời.',
         en: 'どうして asks for a reason. To ask about something that was just said, どうしてですか is enough. You do not need to repeat the whole sentence. After どうして, ～ませんか only asks for the reason someone does not do something. It is not an invitation.'
       },
       examples: [],
@@ -1148,7 +1164,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
             ja: 'どうして{朝|あさ}、{新|しん}{聞|ぶん}を{読|よ}みませんか？',
             meaning: {
               vi: 'Tại sao buổi sáng anh không đọc báo?',
-              en: "Why don't you read the newspaper in the morning?"
+              en: "Why don't you read the newspaper in the morning? (asking the reason)"
             },
 
             dialogueGroup: 'qa-9-5-1',

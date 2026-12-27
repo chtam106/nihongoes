@@ -37,10 +37,10 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Anh hay nghe loại nhạc nào? ...Tôi hay nghe nhạc jazz. (đặt よく ngay trước 聞きます)',
-            en: 'What kind of music do you often listen to? ...I often listen to jazz. (put よく right before 聞きます)'
+            vi: 'Anh thích loại nhạc nào? ...Tôi thích nhạc cổ điển.',
+            en: 'What kind of music do you like? ...I like classical music.'
           },
-          ja: 'どんな{音|おん}{楽|がく}をよく{聞|き}きますか？……ジャズをよく{聞|き}きます。'
+          ja: 'どんな{音|おん}{楽|がく}が{好|す}きですか？……クラシックが{好|す}きです。'
         }
       ]
     },
@@ -58,7 +58,7 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting<Bilingual> = {
         {
           prompt: {
             vi: 'Tôi hoàn toàn không biết chữ katakana. (dùng わかります, が)',
-            en: "I don't understand katakana at all. (use わかります, が)"
+            en: "I don't know katakana at all. (use わかります, が)"
           },
           ja: 'カタカナが{全|ぜん}{然|ぜん}わかりません。'
         }
@@ -95,8 +95,8 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Anh có đi karaoke không? ...Không, tôi không đi. ...Sao vậy?',
-            en: "Are you going to karaoke? ...No, I'm not. ...Why not?"
+            vi: 'Anh có đi karaoke không? ...Không, tôi không đi. ...Tại sao vậy?',
+            en: "Are you going to karaoke? ...No, I'm not. ...Why is that?"
           },
           ja: 'カラオケへ{行|い}きますか？……いいえ、{行|い}きません。……どうしてですか？'
         }
@@ -113,43 +113,43 @@ export const n5Lesson9SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Được chứ. / Được ạ.',
-        en: "Sure. / That's fine."
+        vi: 'Được chứ. / Được ạ. (đồng ý khi được nhờ, được hỏi mượn, ...)',
+        en: "Sure. / That's fine. (agreeing to a favor, a request to borrow something, ...)"
       },
       ja: 'いいですよ。'
     },
     {
       prompt: {
-        vi: 'Tiếc quá, nhưng... / Rất tiếc là...',
-        en: "That's too bad, but... / I'm sorry, but..."
+        vi: 'Tiếc quá, nhưng... / Rất tiếc là... (mở đầu lời từ chối, báo tin không vui, ...)',
+        en: "Unfortunately... / I'm sorry, but... (before turning something down, giving bad news, ...)"
       },
       ja: '{残|ざん}{念|ねん}ですが。'
     },
     {
       prompt: {
-        vi: 'À. / Ôi. (kéo dài, viết hai chữ kana)',
-        en: 'Oh. / Ah. (a long sound, write two kana)'
+        vi: 'À... / Ôi... (nói kéo dài, khi thấy tiếc, khó trả lời, ...)',
+        en: 'Oh... / Ah... (drawn out, when you are disappointed, find it hard to answer, ...)'
       },
       ja: 'ああ。'
     },
     {
       prompt: {
-        vi: 'Anh/Chị đi cùng tôi nhé? (dùng いかが)',
-        en: 'Would you like to join me? (use いかが)'
+        vi: 'Anh/Chị đi cùng tôi nhé? (lời rủ lịch sự, dùng いかが)',
+        en: 'Would you like to join me? (a polite invitation, use いかが)'
       },
       ja: 'いっしょにいかがですか？'
     },
     {
       prompt: {
-        vi: 'À thì... (từ chối khéo một lời mời, dùng từ vốn nghĩa là "một chút")',
-        en: 'Well... (a soft way to turn down an invitation, use the word that normally means "a little")'
+        vi: 'Hơi khó... (từ chối khéo một lời mời, nói bỏ lửng, dùng từ vốn nghĩa là "một chút")',
+        en: 'It\'s a little difficult... (a soft way to turn down an invitation, left unfinished, use the word that normally means "a little")'
       },
       ja: 'ちょっと……'
     },
     {
       prompt: {
-        vi: 'Không được à?',
-        en: "Is that not possible? / You can't?"
+        vi: 'Không được à? (hỏi lại khi bị từ chối)',
+        en: "You can't? (asking again after being turned down)"
       },
       ja: 'だめですか？'
     },
