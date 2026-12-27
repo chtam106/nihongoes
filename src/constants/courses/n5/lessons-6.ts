@@ -550,7 +550,7 @@ export const n5Lesson6: Lesson = {
           answer: 'なん',
           after: 'ですか？',
           distractors: ['なに', 'だれ', 'どこ'],
-          meaning: 'Đó là cái gì?'
+          meaning: 'Cái đó là gì?'
         },
         {
           before: '',
@@ -571,7 +571,7 @@ export const n5Lesson6: Lesson = {
       explanation:
         'なん và なに là cùng một từ. Đọc なん khi đứng trước です, で, の, と và trước đơn vị đếm ({何|なん}{時|じ}, {何|なん}{番|ばん}). Đọc なに khi đứng trước を và も. Hỏi bằng phương tiện hay công cụ gì thì dùng なんで, cũng có thể nói なにで để khỏi nhầm với なんで nghĩa là "tại sao".',
       examples: [
-        { ja: 'それは{何|なん}ですか？', meaning: 'Đó là cái gì?' },
+        { ja: 'それは{何|なん}ですか？', meaning: 'Cái đó là gì?' },
         { ja: '{何|なん}の{本|ほん}ですか？', meaning: 'Sách gì vậy?' },
         {
           ja: '{何|なん}で{東|とう}{京|きょう}へ{行|い}きますか？',

@@ -98,11 +98,11 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
           ja: 'あれは{何|なん}ですか？'
         },
         {
-          prompt: 'Thẻ này là gì?',
-          ja: 'このカードは{何|なん}ですか？'
+          prompt: 'Món quà này là gì?',
+          ja: 'このお{土|み}{産|やげ}は{何|なん}ですか？'
         },
         {
-          prompt: 'Đó là cái gì vậy? ...Là sô cô la Nhật.',
+          prompt: 'Cái đó là gì? ...Là sô cô la Nhật.',
           ja: 'それは{何|なん}ですか？……{日|に}{本|ほん}のチョコレートです。'
         }
       ]
@@ -170,7 +170,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
           ja: 'このチョコレートはお{土|み}{産|やげ}です。'
         },
         {
-          prompt: 'Đây là quà. Anh nhận nhé. (dùng どうぞ)',
+          prompt: 'Đây là quà. Anh/chị nhận nhé. (dùng どうぞ)',
           ja: 'これはお{土|み}{産|やげ}です。どうぞ。'
         },
         {
@@ -227,7 +227,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
       ja: 'どうもありがとうございます。'
     },
     {
-      prompt: 'Mời bạn. / Xin mời.',
+      prompt: 'Mời bạn. / Xin mời. (nói khi mời ai làm gì, đưa đồ cho ai, ...)',
       ja: 'どうぞ。'
     },
     {
@@ -235,7 +235,7 @@ export const n5Lesson2SentenceWriting: LessonSentenceWriting = {
       ja: 'えっ。'
     },
     {
-      prompt: 'Ồ! (vừa nhận ra điều gì)',
+      prompt: 'À! / Ồ! (vừa nhận ra điều gì)',
       ja: 'あ。'
     },
     {
