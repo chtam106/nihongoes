@@ -5,8 +5,8 @@ import { describe, expect, it } from 'vitest';
 
 /** Folders and files whose Japanese text a page shows. */
 const SOURCES = ['src/constants', 'src/app', 'src/components', 'src/features', 'src/i18n/messages'];
-/** Card ids and the matching of typed answers use half-width digits on purpose. */
-const SKIPPED = /\.test\.tsx?$|sentence-answer\.ts$|card-ids\.ts$/;
+/** Card ids use half-width digits on purpose. */
+const SKIPPED = /\.test\.tsx?$|card-ids\.ts$/;
 
 const JAPANESE = '\\u3041-\\u309f\\u30a0-\\u30fb\\u30fc\\u3400-\\u9fff々';
 const HAS_JAPANESE = new RegExp(`[${JAPANESE}]`);

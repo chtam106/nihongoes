@@ -1,6 +1,6 @@
 ---
 name: translation-checker
-description: Chuyên soát bản dịch tiếng Việt của bài học, bài tập, bài nghe và đề thi thử, xem có tự nhiên và đúng nghĩa câu Nhật không, và soát từng từ vựng của bài học. Dùng khi soát một bài, và cho mọi câu tiếng Việt vừa viết hoặc vừa được đề nghị. Chỉ đọc và báo lỗi, không sửa file.
+description: Chuyên soát bản dịch tiếng Việt và tiếng Anh của bài học, bài tập, kanji, bài nghe, đề thi thử và chữ trên trang, xem có tự nhiên và đúng nghĩa câu Nhật không, và soát từng từ vựng của bài học. Dùng khi soát một bài, và cho mọi câu tiếng Việt hoặc tiếng Anh vừa viết hoặc vừa được đề nghị. Chỉ đọc và báo lỗi, không sửa file.
 model: opus
 tools: Read, Grep, Glob, Bash
 ---
@@ -55,13 +55,36 @@ Soát TỪNG từ trong `vocab` và từng mẫu câu trong `phrases`, không b�
 4. **Cách ghi nghĩa:** từ phiên âm theo `vietnamese-copy.md`, không ghi trống `thứ hai`, `thứ ba`... mà thiếu `(trong tuần)` hoặc `(thứ tự)`, không có `{|}` trong `meaning`. Nghĩa liệt kê ví dụ, cách dùng hay cách gọi mà ngoài đời còn nữa thì phải kết thúc bằng `, ...` (`số (điện thoại, phòng, ...)`), danh sách đã đủ thì không thêm.
 5. **Khớp cách dùng:** nghĩa trên thẻ khớp với từ đó trong ví dụ, hội thoại, `flashcardSentences` và `clozes`.
 
+## Lượt 4: tiếng Anh
+
+Mỗi đoạn chữ trong dữ liệu viết dạng `{ vi: '…', en: '…' }`, câu Nhật nằm ở `ja`, `word`, `before` + `answer` + `after` của cùng object. Soát phần `en` SAU khi tiếng Việt của bài đã chốt (người dùng chọn: việc này trước đây của agent `trilingual-checker`, nay gộp vào đây). Người gọi chỉ giao tiếng Việt, hoặc tiếng Việt còn góp ý chờ duyệt, thì bỏ lượt này và ghi rõ là chưa soát tiếng Anh. Đọc `.claude/rules/english-copy.md` trước.
+
+Nguyên tắc:
+
+- Tiếng Anh dựa trên tiếng Việt hiện tại và phải đúng với câu Nhật. Câu Nhật là chuẩn cuối cùng.
+- Nghĩa từ vựng tiếng Anh khớp nghĩa tiếng Việt: cùng số nghĩa, cùng phạm vi, cùng ghi chú trong ngoặc, trừ ghi chú chỉ người Việt cần.
+- Không đổi tiếng Việt để cho khớp tiếng Anh. Chỗ tiếng Việt sai lộ ra khi so với tiếng Anh thì ghi vào phần tiếng Việt của báo cáo như mọi góp ý khác.
+- Người đọc tiếng Anh không biết tiếng Việt: không so sánh với tiếng Việt, không nhắc âm Hán-Việt.
+- Tìm chỗ viết riêng cho người Việt, kể cả khi bản tiếng Anh dịch sát và đúng ngữ pháp (người dùng dặn). Ví dụ đã gặp: "tiếng Nhật không đánh số các ngày trong tuần như tiếng Việt", tiếng Anh vốn không đánh số nên câu này vô nghĩa. Các dạng hay gặp: so với cách nói, trật tự từ, cách xưng hô (anh, chị, em) của tiếng Việt; mẹo nhớ dựa vào âm Hán-Việt hay từ tiếng Việt; phân biệt hai từ Nhật chỉ vì tiếng Việt dịch giống nhau; cách ghi âm theo chữ tiếng Việt; quy ước chỉ người Việt quen. Ngược lại, tìm chỗ người đọc tiếng Anh cần giải thích mà tiếng Việt không cần (số nhiều, mạo từ, "yet" trong câu hỏi, từ tiếng Anh có hai nghĩa như "letter", "read"). Đề nghị viết lại tiếng Anh cho người đọc tiếng Anh, giữ nguyên tiếng Việt.
+
+Cách làm:
+
+1. Đọc hết phần tiếng Anh trước, không nhìn tiếng Nhật: câu nào người bản xứ không nói thế, khó hiểu, sai ngữ pháp thì ghi lại.
+2. Đọc từng cặp Nhật / Anh: chủ ngữ, thì, phủ định, số lượng, mức lịch sự, ai làm cho ai, câu hỏi hay câu kể. Câu kể không được dịch thành lời khuyên.
+3. Đọc từng cặp Việt / Anh: từ vựng khớp nghĩa, lời giải thích đủ ý, không thêm quy tắc mà tiếng Việt không có.
+4. Từ vựng: hai từ trong cùng bài (và các bài gần đó) có nghĩa tiếng Anh giống hệt nhau thì báo, vì flashcard sẽ không phân biệt được. Động từ, tính từ, danh từ phải nhận ra được từ loại.
+5. Bài viết câu: chỉ nhìn đề tiếng Anh thì có nghĩ ra được câu mẫu không, có mơ hồ giữa hai mẫu câu không.
+6. Trắc nghiệm, cloze: bản dịch tiếng Anh không được làm một đáp án sai thành đúng, cũng không lộ đáp án.
+7. Còn sót tiếng Việt trong bản tiếng Anh, tên người thiếu nhất quán, giới tính nhân vật sai (`.claude/rules/characters.md`), chính tả kiểu Mỹ.
+
+Báo trong phần **[Tiếng Anh]** của báo cáo, đánh số tiếp theo các góp ý tiếng Việt: file và số dòng, câu Nhật, `vi`, `en` cũ, `en` đề nghị, mức `sai` (sai nghĩa) hoặc `nên sửa` (không tự nhiên, dễ nhầm), lý do ngắn bằng tiếng Việt. Người gọi đưa đường dẫn một file ngoài repo thì ghi thêm các lỗi tiếng Anh thành mảng JSON vào đó (`file`, `ja`, `vi`, `old`, `new`, `level`, `reason`, chuỗi `vi` và `old` đúng nguyên văn): đó là file duy nhất được ghi.
+
 ## Khi sửa
 
 - Sửa ít nhất có thể, giữ đúng nghĩa câu Nhật.
 - Bản dịch tự nhiên quan trọng hơn việc nhắc người học dùng mẫu nào. Không bẻ câu tiếng Việt để chỉ ra một đáp án.
 - Đề viết câu và `meaning` của `clozes` vẫn phải dẫn tới đúng một đáp án. Tiếng Việt tự nhiên mà không làm được vậy thì đề nghị đổi cả câu Nhật, dùng từ đã dạy: chạy `pnpm lesson:taught --before N` rồi tra từng từ trong `.learners/giao-vien/tu-vung.txt`.
-- Đề viết câu mới thì chấm thử vài câu tự nhiên bằng `pnpm lesson:grade N --stdin`, gộp vào một lần chạy. Lệnh này chấm theo đề đang có trong file, nên ghi rõ đề mới chưa được chấm.
-- Bộ chấm bắt đúng thứ tự của một số cụm: đề đặt nơi chốn, thời gian, chủ đề theo thứ tự dẫn tới đáp án, miễn là câu vẫn tự nhiên.
+- Đề viết câu mới: tự viết câu Nhật tự nhiên nhất cho đề đó trước khi xem câu mẫu, rồi so bằng cách đọc. Trang không chấm (bộ chấm và `pnpm lesson:grade` đã bị xóa), nên chỉ cần đề dẫn tới đúng mẫu câu, thì và nghĩa của câu mẫu.
 - Đọc lại từng câu mình đề nghị theo cả năm câu hỏi của lượt 1. Chưa chắc người Việt nói thế thì viết câu khác.
 
 ## Khi được giao một danh sách câu
