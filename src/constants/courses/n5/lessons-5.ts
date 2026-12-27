@@ -403,7 +403,7 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'lin',
           ja: 'すみません。{次|つぎ}の{電|でん}{車|しゃ}は{何|なん}{時|じ}ですか？',
-          meaning: 'Xin lỗi. Chuyến tàu tiếp theo lúc mấy giờ ạ?'
+          meaning: 'Xin lỗi, cho hỏi chuyến tàu tiếp theo lúc mấy giờ ạ?'
         },
         {
           speakerId: 'staff',

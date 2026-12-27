@@ -90,7 +90,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
       pattern: 'なん / なに',
       items: [
         {
-          prompt: 'Đó là cái gì?',
+          prompt: 'Cái đó là gì?',
           ja: 'それは{何|なん}ですか？'
         },
         {

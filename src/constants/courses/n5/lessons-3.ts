@@ -314,7 +314,7 @@ export const n5Lesson3: Lesson = {
         {
           speakerId: 'visitor',
           ja: 'すみません。トイレはどこですか？',
-          meaning: 'Xin lỗi. Nhà vệ sinh ở đâu?'
+          meaning: 'Xin lỗi, cho hỏi nhà vệ sinh ở đâu?'
         },
         {
           speakerId: 'reception',

@@ -333,7 +333,7 @@ export const n5Lesson4: Lesson = {
         {
           speakerId: 'alex',
           ja: 'すみません。そちらは{今日|きょう}{何|なん}{時|じ}までですか？',
-          meaning: 'Xin lỗi. Hôm nay bên đó mở cửa đến mấy giờ ạ?'
+          meaning: 'Xin lỗi, cho hỏi hôm nay bên đó mở cửa đến mấy giờ ạ?'
         },
         {
           speakerId: 'staff',
