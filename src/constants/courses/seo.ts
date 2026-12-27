@@ -45,6 +45,24 @@ const COURSE_TEXTBOOK: Partial<Record<CourseLevel, string>> = {
   n4: 'Minna no Nihongo'
 };
 
+/** The full name of that textbook, for a text about the whole course (`seo.md`). */
+const COURSE_TEXTBOOK_NAME: Partial<Record<CourseLevel, Bilingual>> = {
+  n5: {
+    vi: 'Minna no Nihongo Sơ cấp I',
+    en: 'Minna no Nihongo Elementary I'
+  },
+  n4: {
+    vi: 'Minna no Nihongo Sơ cấp II',
+    en: 'Minna no Nihongo Elementary II'
+  }
+};
+
+export function getCourseTextbookName(level: CourseLevel, locale: Locale): string | undefined {
+  const name = COURSE_TEXTBOOK_NAME[level];
+
+  return name ? inLocale(name, locale) : undefined;
+}
+
 export function getCourseTextbook(level: CourseLevel): string | undefined {
   return COURSE_TEXTBOOK[level];
 }
