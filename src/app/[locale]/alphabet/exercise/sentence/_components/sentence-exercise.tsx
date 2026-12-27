@@ -15,7 +15,6 @@ import {
 import { ResultScore } from '@/components/result-score';
 import { QUIZ_ADVANCE_DELAY_MS } from '@/constants/quiz.ts';
 import { quizInputFeedbackSx } from '@/features/alphabet/exercise/exercise-ui.ts';
-import { HintText } from '@/components/hint-text';
 import { QuizProgressBar, type QuizSegmentResult } from '@/components/quiz-progress-bar';
 import { ResultRetryButtons } from '@/features/course/result-actions';
 import { Heading } from '@/components/heading';
@@ -323,17 +322,7 @@ function SentenceExercisePage() {
   };
 
   return (
-    <ExercisePageLayout
-      title={t('exercise.sentenceTitle')}
-      subtitle={t('exercise.sentenceDescription')}
-      note={
-        <Stack spacing={0.5}>
-          <HintText>{t('exercise.sentenceHint1')}</HintText>
-          <HintText>{t('exercise.sentenceHint2')}</HintText>
-          <HintText>{t('exercise.sentenceHint3')}</HintText>
-        </Stack>
-      }
-    >
+    <ExercisePageLayout kind="sentence">
       <Box
         sx={{
           maxWidth: {

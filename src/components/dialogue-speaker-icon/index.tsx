@@ -39,8 +39,9 @@ export function SpeakerIconColumn({ color, label, hasRuby = false }: SpeakerIcon
         ...speakerIconMainTextOffsetSx(hasRuby)
       }}
     >
+      {/* `titleAccess`, not `aria-label`: an icon without it is `aria-hidden`, which hid the name. */}
       <RecordVoiceOverOutlinedIcon
-        aria-label={label}
+        titleAccess={label}
         sx={{
           color,
           fontSize: '1.125rem',

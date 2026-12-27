@@ -3,6 +3,10 @@ export const chart = {
     vi: 'Seion',
     en: 'Seion'
   },
+  seionIntro: {
+    vi: 'Seion là 46 âm cơ bản của tiếng Nhật: 5 nguyên âm, các âm gồm một phụ âm và một nguyên âm, cùng với âm {n}.',
+    en: 'Seion are the 46 basic sounds of Japanese: the five vowels, the consonant-plus-vowel rows, and {n}.'
+  },
   voiced: {
     vi: 'Tenten / Maru ({dakuten} / {handakuten})',
     en: 'Tenten / Maru ({dakuten} / {handakuten})'

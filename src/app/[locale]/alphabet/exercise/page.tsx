@@ -1,6 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { Typography } from '@mui/material';
-import { Heading } from '@/components/heading';
+import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { NavCardGrid, type NavCardItem } from '@/components/nav-card';
 import { PageContainer } from '@/components/page-container';
 import { routes } from '@/constants/routes.ts';
@@ -48,10 +48,23 @@ export default async function Page({ params }: PageProps) {
 
   return (
     <PageContainer>
-      <Heading component="h1" gutterBottom>
-        {t('exercise.title')}
-      </Heading>
-      <Typography variant="body1" color="text.secondary" sx={{ mb: 3 }}>
+      <PageBreadcrumb
+        items={[
+          {
+            label: t('alphabet.title'),
+            to: routes.alphabet.index
+          }
+        ]}
+        title={t('exercise.title')}
+      />
+      <Typography
+        variant="body1"
+        color="text.secondary"
+        sx={{
+          mt: 1,
+          mb: 3
+        }}
+      >
         {t('exercise.hubSubtitle')}
       </Typography>
 

@@ -1,4 +1,3 @@
-import { Suspense } from 'react';
 import { FLASHCARDS_PATH } from '@/constants/courses/levels.ts';
 import { getKanjiGradeFlashcards } from '@/constants/flashcards/kanji-defaults.ts';
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
@@ -14,11 +13,9 @@ export default async function Page({ params }: PageProps) {
   const kanji = getKanjiGradeFlashcards(locale);
 
   return (
-    <Suspense fallback={null}>
-      <FlashcardsPage
-        defaults={[...light.collections, ...kanji.collections]}
-        extraCards={[...light.cards, ...kanji.cards]}
-      />
-    </Suspense>
+    <FlashcardsPage
+      defaults={[...light.collections, ...kanji.collections]}
+      extraCards={[...light.cards, ...kanji.cards]}
+    />
   );
 }

@@ -1,7 +1,7 @@
 'use client';
 
 import { usePageLocale } from '@/i18n/use-locale-path.ts';
-import { useEffect, useMemo, useState, type SyntheticEvent } from 'react';
+import { Suspense, useEffect, useMemo, useState, type SyntheticEvent } from 'react';
 import { useSearchParams } from 'next/navigation';
 import AddOutlined from '@mui/icons-material/AddOutlined';
 import DeleteOutlined from '@mui/icons-material/DeleteOutlined';
@@ -321,25 +321,44 @@ type FlashcardsPageProps = {
   extraCards: readonly ResolvableFlashcard[];
 };
 
+type FlashcardsViewProps = {
+  /** The tab named in the address, `null` when it names none. */
+  tabFromUrl: FlashcardsListTab | null;
+};
+
+/**
+ * `useSearchParams` leaves a static page out of the server HTML up to the nearest `Suspense`. The
+ * fallback is the same page on its first tab, so the HTML a crawler gets has the heading, the
+ * intro and the groups of built-in collections, and a reader sees no change when the tab is read.
+ */
 export function FlashcardsPage({ defaults, extraCards }: FlashcardsPageProps) {
   return (
     <FlashcardDefaultsProvider defaults={defaults} extraCards={extraCards}>
-      <FlashcardsView />
+      <Suspense fallback={<FlashcardsView tabFromUrl="mine" />}>
+        <FlashcardsViewFromUrl />
+      </Suspense>
     </FlashcardDefaultsProvider>
   );
 }
 
-function FlashcardsView() {
+function FlashcardsViewFromUrl() {
+  const searchParams = useSearchParams();
+
+  return (
+    <FlashcardsView
+      tabFromUrl={parseFlashcardsListTabParam(searchParams.get(FLASHCARDS_LIST_TAB_QUERY))}
+    />
+  );
+}
+
+function FlashcardsView({ tabFromUrl }: FlashcardsViewProps) {
   const locale = usePageLocale();
   const { t } = useTranslation();
   const router = useRouter();
-  const searchParams = useSearchParams();
   const { collections, create, rename, remove } = useFlashcardCollections();
   const mine = collections.filter((collection) => !isDefaultCollectionId(collection.id));
   const builtin = collections.filter((collection) => isDefaultCollectionId(collection.id));
   const defaultGroups = useMemo(() => groupDefaultCollections(builtin, locale), [builtin, locale]);
-  const tabParam = searchParams.get(FLASHCARDS_LIST_TAB_QUERY);
-  const tabFromUrl = parseFlashcardsListTabParam(tabParam);
   const listTab = tabFromUrl ?? 'mine';
 
   useEffect(() => {
@@ -402,34 +421,39 @@ function FlashcardsView() {
   return (
     <PageContainer bottomGutter>
       <Stack spacing={3}>
-        <Box
-          sx={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            flexWrap: 'wrap',
-            gap: 1.5
-          }}
-        >
-          <Heading component="h1">{t('flashcards.title')}</Heading>
-          <Stack
-            direction="row"
-            spacing={1}
+        <Box>
+          <Box
             sx={{
+              display: 'flex',
               alignItems: 'center',
-              ml: 'auto'
+              justifyContent: 'space-between',
+              flexWrap: 'wrap',
+              gap: 1.5
             }}
           >
-            <Tooltip title={t('flashcards.newCollection')}>
-              <IconButton
-                color="primary"
-                aria-label={t('flashcards.newCollection')}
-                onClick={() => setCreateOpen(true)}
-              >
-                <AddOutlined />
-              </IconButton>
-            </Tooltip>
-          </Stack>
+            <Heading component="h1">{t('flashcards.title')}</Heading>
+            <Stack
+              direction="row"
+              spacing={1}
+              sx={{
+                alignItems: 'center',
+                ml: 'auto'
+              }}
+            >
+              <Tooltip title={t('flashcards.newCollection')}>
+                <IconButton
+                  color="primary"
+                  aria-label={t('flashcards.newCollection')}
+                  onClick={() => setCreateOpen(true)}
+                >
+                  <AddOutlined />
+                </IconButton>
+              </Tooltip>
+            </Stack>
+          </Box>
+          <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
+            {t('flashcards.intro')}
+          </Typography>
         </Box>
 
         <Box>
@@ -470,17 +494,22 @@ function FlashcardsView() {
             </Stack>
           )}
 
-          {listTab === 'default' && (
-            <Stack spacing={2.5} role="tabpanel" aria-label={t('flashcards.defaultCollections')}>
-              {defaultGroups.map((group) => (
-                <CollectionGroup
-                  key={group.key}
-                  title={group.title}
-                  collections={group.collections}
-                />
-              ))}
-            </Stack>
-          )}
+          {/* Always in the page, hidden while the other tab shows: the names of the built-in
+              groups are then in the HTML whichever tab opens first. */}
+          <Stack
+            spacing={2.5}
+            role="tabpanel"
+            aria-label={t('flashcards.defaultCollections')}
+            sx={{ display: listTab === 'default' ? 'flex' : 'none' }}
+          >
+            {defaultGroups.map((group) => (
+              <CollectionGroup
+                key={group.key}
+                title={group.title}
+                collections={group.collections}
+              />
+            ))}
+          </Stack>
         </Box>
       </Stack>
 

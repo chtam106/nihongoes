@@ -2,7 +2,9 @@
 
 import { Box, Typography } from '@mui/material';
 import type { ChouonExample } from '@/constants/alphabet-charts.ts';
-import { Heading } from '@/components/heading';
+import { AlphabetPageLinks } from '@/components/alphabet-page-links';
+import { PageBreadcrumb } from '@/components/page-breadcrumb';
+import { routes } from '@/constants/routes.ts';
 import { playKanaAudio } from '@/utils/kana-audio.ts';
 import { KanaDisplay } from '@/components/kana-display';
 import { PageContainer } from '@/components/page-container';
@@ -100,13 +102,20 @@ export function AlphabetChartPage({
 
   return (
     <PageContainer>
-      <Heading component="h1" gutterBottom>
-        {title}
-      </Heading>
+      <PageBreadcrumb
+        items={[
+          {
+            label: t('alphabet.title'),
+            to: routes.alphabet.index
+          }
+        ]}
+        title={title}
+      />
       <Typography
         variant="body1"
         color="text.secondary"
         sx={{
+          mt: 1,
           mb: {
             xs: 3,
             md: 4
@@ -127,6 +136,9 @@ export function AlphabetChartPage({
         }}
       >
         <ChartBlock heading={sectionLabels.seion}>
+          <Typography variant="body1" color="text.secondary" sx={{ mb: 2 }}>
+            {t('chart.seionIntro', { n: script === 'hiragana' ? 'ん' : 'ン' })}
+          </Typography>
           <GojuonGrid rows={seionRows} headers={VOWEL_HEADERS} renderCell={renderKanaCell} />
         </ChartBlock>
 
@@ -174,6 +186,8 @@ export function AlphabetChartPage({
             ))}
           </Box>
         </ChartBlock>
+
+        <AlphabetPageLinks page={script} />
       </Box>
     </PageContainer>
   );

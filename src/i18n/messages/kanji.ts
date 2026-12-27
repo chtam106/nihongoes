@@ -267,6 +267,14 @@ export const kanji = {
     vi: 'Tự kiểm tra nghĩa bộ thủ.',
     en: 'Test yourself on radical meanings.'
   },
+  lessonMeta: {
+    vi: 'Bài {number} {track}, chủ đề {title}: {count} chữ {kanji}.',
+    en: '{track}, lesson {number}, {title}: {count} kanji ({kanji}).'
+  },
+  lessonMetaCards: {
+    vi: 'Xem nghĩa, âm ON, âm KUN và từ ví dụ của từng chữ.',
+    en: "With meanings, on'yomi and kun'yomi readings, and example words."
+  },
   radicalsQuizTitle: {
     vi: 'Trắc nghiệm bộ thủ',
     en: 'Radical quiz'

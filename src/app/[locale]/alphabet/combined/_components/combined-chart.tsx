@@ -20,7 +20,9 @@ import {
   type AlphabetChartRow,
   type GridRow
 } from '@/constants/gojuon.ts';
-import { Heading } from '@/components/heading';
+import { AlphabetPageLinks } from '@/components/alphabet-page-links';
+import { PageBreadcrumb } from '@/components/page-breadcrumb';
+import { routes } from '@/constants/routes.ts';
 import { KanaDisplay } from '@/components/kana-display';
 import { PageContainer } from '@/components/page-container';
 import { playKanaAudio } from '@/utils/kana-audio.ts';
@@ -129,13 +131,20 @@ export function CombinedChart() {
 
   return (
     <PageContainer>
-      <Heading component="h1" gutterBottom>
-        {t('nav.combined')}
-      </Heading>
+      <PageBreadcrumb
+        items={[
+          {
+            label: t('alphabet.title'),
+            to: routes.alphabet.index
+          }
+        ]}
+        title={t('nav.combined')}
+      />
       <Typography
         variant="body1"
         color="text.secondary"
         sx={{
+          mt: 1,
           mb: {
             xs: 3,
             md: 4
@@ -156,6 +165,9 @@ export function CombinedChart() {
         }}
       >
         <ChartBlock heading={sectionLabels.seion}>
+          <Typography variant="body1" color="text.secondary" sx={{ mb: 2 }}>
+            {t('chart.seionIntro', { n: 'ん/ン' })}
+          </Typography>
           <GojuonGrid
             rows={seionRows}
             headers={VOWEL_HEADERS}
@@ -190,6 +202,8 @@ export function CombinedChart() {
             maxCellWidth={132}
           />
         </ChartBlock>
+
+        <AlphabetPageLinks page="combined" />
       </Box>
     </PageContainer>
   );
