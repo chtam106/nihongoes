@@ -188,7 +188,7 @@ export const n5Lesson22: Lesson = {
         },
         {
           speakerId: 'agent',
-          ja: 'こちらはいかがですか？ダイニングキッチンと{和|わ}{室|しつ}があります。{家|や}{賃|ちん}は{6|ろく}{万|まん}{円|えん}です。',
+          ja: 'こちらはいかがですか？ダイニングキッチンと{和|わ}{室|しつ}があります。{家|や}{賃|ちん}は{６|ろく}{万|まん}{円|えん}です。',
           meaning:
             'Căn này thì sao ạ? Có bếp kết hợp phòng ăn và phòng kiểu Nhật. Tiền thuê là 60.000 yên.'
         },
@@ -209,7 +209,7 @@ export const n5Lesson22: Lesson = {
         },
         {
           speakerId: 'agent',
-          ja: 'では、あしたの{10|じゅう}{時|じ}に{来|き}てください。',
+          ja: 'では、あしたの{１０|じゅう}{時|じ}に{来|き}てください。',
           meaning: 'Vậy mời anh đến lúc 10 giờ ngày mai.'
         }
       ]
@@ -283,7 +283,7 @@ export const n5Lesson22: Lesson = {
           meaning: 'Tôi đã gọi điện cho những người không đến bữa tiệc.'
         },
         {
-          ja: '{10歳|じゅっさい}の{子|こ}どもがいます。',
+          ja: '{１０歳|じゅっさい}の{子|こ}どもがいます。',
           meaning: 'Tôi có một đứa con 10 tuổi.'
         }
       ],
@@ -312,7 +312,7 @@ export const n5Lesson22: Lesson = {
       ],
       title: 'Từ và câu đứng trước danh từ',
       explanation:
-        'Phần nói rõ thêm về một danh từ luôn đứng ngay trước danh từ đó, ngược với tiếng Việt. Ví dụ: {母|はは}が {作|つく}った ケーキ (cái bánh mẹ tôi làm). Trước danh từ dùng:\n- Động từ: thể thường ({行|い}く {人|ひと}, {行|い}かない {人|ひと}, {行|い}った {人|ひと}, {行|い}かなかった {人|ひと}).\n- Tính từ い: giữ nguyên ({高|たか}い {人|ひと}).\n- Tính từ な: giữ な ({親|しん}{切|せつ}な {人|ひと}).\n- Danh từ: thêm の ({10歳|じゅっさい}の {人|ひと}).\nKhông dùng thể ます hay です trước danh từ.',
+        'Phần nói rõ thêm về một danh từ luôn đứng ngay trước danh từ đó, ngược với tiếng Việt. Ví dụ: {母|はは}が {作|つく}った ケーキ (cái bánh mẹ tôi làm). Trước danh từ dùng:\n- Động từ: thể thường ({行|い}く {人|ひと}, {行|い}かない {人|ひと}, {行|い}った {人|ひと}, {行|い}かなかった {人|ひと}).\n- Tính từ い: giữ nguyên ({高|たか}い {人|ひと}).\n- Tính từ な: giữ な ({親|しん}{切|せつ}な {人|ひと}).\n- Danh từ: thêm の ({１０歳|じゅっさい}の {人|ひと}).\nKhông dùng thể ます hay です trước danh từ.',
 
       examples: [
         {
@@ -332,7 +332,7 @@ export const n5Lesson22: Lesson = {
           meaning: 'Tôi thích người tốt bụng.'
         },
         {
-          ja: '{10歳|じゅっさい}の{子|こ}どもがいます。',
+          ja: '{１０歳|じゅっさい}の{子|こ}どもがいます。',
           meaning: 'Tôi có một đứa con 10 tuổi.'
         }
       ]

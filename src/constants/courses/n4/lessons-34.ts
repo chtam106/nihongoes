@@ -225,7 +225,7 @@ export const n4Lesson34: Lesson = {
       meaning: 'hành tây'
     },
     {
-      word: '4{分|ぶん}の1',
+      word: '４{分|ぶん}の１',
       reading: 'よんぶんのいち',
       partOfSpeech: 'noun',
       meaning: 'một phần tư'
@@ -346,7 +346,7 @@ export const n4Lesson34: Lesson = {
         },
         {
           speakerId: 'teacher',
-          ja: 'では お{茶|ちゃ}を どうぞ。まず {右|みぎ}{手|て}で {茶|ちゃ}{碗|わん}を {持|も}って、{左|ひだり}{手|て}に {載|の}せます。それから {茶|ちゃ}{碗|わん}を 2{回|かい} {回|まわ}して {飲|の}みます。',
+          ja: 'では お{茶|ちゃ}を どうぞ。まず {右|みぎ}{手|て}で {茶|ちゃ}{碗|わん}を {持|も}って、{左|ひだり}{手|て}に {載|の}せます。それから {茶|ちゃ}{碗|わん}を ２{回|かい} {回|まわ}して {飲|の}みます。',
           meaning:
             'Bây giờ mời uống trà. Trước hết cầm chén bằng tay phải, rồi đặt lên tay trái. Sau đó xoay chén 2 lần và uống.'
         },

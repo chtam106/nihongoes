@@ -11,6 +11,7 @@ import { alphabet } from './alphabet.ts';
 import { chart } from './chart.ts';
 import { exercise } from './exercise.ts';
 import { kanji } from './kanji.ts';
+import { kanjiN5 } from './kanji-n5.ts';
 import { settings } from './settings.ts';
 import { course } from './course.ts';
 import { flashcards } from './flashcards.ts';
@@ -35,6 +36,7 @@ export const viMessages = {
   chart,
   exercise,
   kanji,
+  kanjiN5,
   course,
   flashcards,
   privacy,

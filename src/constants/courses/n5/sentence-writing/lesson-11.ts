@@ -24,19 +24,19 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Trong lớp có 3 du học sinh. (dùng クラス)',
-          ja: 'クラスに{留|りゅう}{学|がく}{生|せい}が{3|さん}{人|にん}います。'
+          ja: 'クラスに{留|りゅう}{学|がく}{生|せい}が{３|さん}{人|にん}います。'
         },
         {
           prompt: 'Có hai cái máy tính. (dùng パソコン)',
-          ja: 'パソコンが{2|に}{台|だい}あります。'
+          ja: 'パソコンが{２|に}{台|だい}あります。'
         },
         {
           prompt: 'Cho tôi 5 con tem.',
-          ja: '{切|きっ}{手|て}を{5|ご}{枚|まい}ください。'
+          ja: '{切|きっ}{手|て}を{５|ご}{枚|まい}ください。'
         },
         {
-          prompt: 'Tôi đã đi Kyoto 3 lần. (viết 3回 ngay trước động từ)',
-          ja: '{京|きょう}{都|と}へ{3|さん}{回|かい}{行|い}きました。'
+          prompt: 'Tôi đã đi Kyoto 3 lần. (viết ３回 ngay trước động từ)',
+          ja: '{京|きょう}{都|と}へ{３|さん}{回|かい}{行|い}きました。'
         }
       ]
     },
@@ -54,11 +54,11 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Anh sẽ mua mấy con tem 80 yên?',
-          ja: '{80|はちじゅう}{円|えん}の{切|きっ}{手|て}を{何|なん}{枚|まい}{買|か}いますか？'
+          ja: '{８０|はちじゅう}{円|えん}の{切|きっ}{手|て}を{何|なん}{枚|まい}{買|か}いますか？'
         },
         {
           prompt: 'Anh có mấy anh chị em? ...3 người. (dùng です)',
-          ja: '{兄|きょう}{弟|だい}は{何|なん}{人|にん}ですか？……{3|さん}{人|にん}です。'
+          ja: '{兄|きょう}{弟|だい}は{何|なん}{人|にん}ですか？……{３|さん}{人|にん}です。'
         },
         {
           prompt: 'Văn phòng có mấy cái máy tính? (dùng パソコン, は)',
@@ -71,19 +71,19 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: 'Đến ga mất bao lâu? ...Đi bộ khoảng 10 phút. (câu trả lời dùng です)',
-          ja: '{駅|えき}までどのくらいかかりますか？……{歩|ある}いて{10分|じゅっぷん}ぐらいです。'
+          ja: '{駅|えき}までどのくらいかかりますか？……{歩|ある}いて{１０分|じゅっぷん}ぐらいです。'
         },
         {
           prompt: 'Từ Tokyo đến Osaka đi bằng tàu Shinkansen mất khoảng 3 tiếng.',
-          ja: '{東|とう}{京|きょう}から{大|おお}{阪|さか}まで{新|しん}{幹|かん}{線|せん}で{3|さん}{時|じ}{間|かん}ぐらいかかります。'
+          ja: '{東|とう}{京|きょう}から{大|おお}{阪|さか}まで{新|しん}{幹|かん}{線|せん}で{３|さん}{時|じ}{間|かん}ぐらいかかります。'
         },
         {
           prompt: 'Thư gửi đường hàng không mất khoảng 5 ngày.',
-          ja: '{航|こう}{空|くう}{便|びん}は{5日|いつか}ぐらいかかります。'
+          ja: '{航|こう}{空|くう}{便|びん}は{５日|いつか}ぐらいかかります。'
         },
         {
           prompt: 'Thư gửi đường biển mất khoảng một tháng.',
-          ja: '{船|ふな}{便|びん}は{1|いっ}か{月|げつ}ぐらいかかります。'
+          ja: '{船|ふな}{便|びん}は{１|いっ}か{月|げつ}ぐらいかかります。'
         }
       ]
     },
@@ -92,25 +92,26 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: 'Mỗi tuần tôi đi thư viện 1 lần. (viết 1回 ngay sau 1週間に)',
-          ja: '{1週|いっしゅう}{間|かん}に{1回|いっかい}{図|と}{書|しょ}{館|かん}へ{行|い}きます。'
-        },
-        {
-          prompt: 'Mỗi tuần tôi ăn cơm cà ri 3 lần. (dùng カレーライス, viết 3回 ngay sau 1週間に)',
-          ja: '{1週|いっしゅう}{間|かん}に{3|さん}{回|かい}カレーライスを{食|た}べます。'
-        },
-        {
-          prompt: 'Mỗi năm tôi đi nước ngoài 1 lần. (viết 1回 ngay sau 1年に)',
-          ja: '{1|いち}{年|ねん}に{1回|いっかい}{外|がい}{国|こく}へ{行|い}きます。'
-        },
-        {
-          prompt: 'Mỗi tháng tôi xem phim 2 lần. (viết 2回 ngay sau 1か月に)',
-          ja: '{1|いっ}か{月|げつ}に{2|に}{回|かい}{映|えい}{画|が}を{見|み}ます。'
+          prompt: 'Mỗi tuần tôi đi thư viện 1 lần. (viết １回 ngay sau １週間に)',
+          ja: '{１週|いっしゅう}{間|かん}に{１回|いっかい}{図|と}{書|しょ}{館|かん}へ{行|い}きます。'
         },
         {
           prompt:
-            'Mỗi tuần tôi gọi điện cho bố mẹ 1 lần. (dùng かけます, viết 1回 ngay sau 1週間に)',
-          ja: '{1週|いっしゅう}{間|かん}に{1回|いっかい}{両|りょう}{親|しん}に{電|でん}{話|わ}をかけます。'
+            'Mỗi tuần tôi ăn cơm cà ri 3 lần. (dùng カレーライス, viết ３回 ngay sau １週間に)',
+          ja: '{１週|いっしゅう}{間|かん}に{３|さん}{回|かい}カレーライスを{食|た}べます。'
+        },
+        {
+          prompt: 'Mỗi năm tôi đi nước ngoài 1 lần. (viết １回 ngay sau １年に)',
+          ja: '{１|いち}{年|ねん}に{１回|いっかい}{外|がい}{国|こく}へ{行|い}きます。'
+        },
+        {
+          prompt: 'Mỗi tháng tôi xem phim 2 lần. (viết ２回 ngay sau １か月に)',
+          ja: '{１|いっ}か{月|げつ}に{２|に}{回|かい}{映|えい}{画|が}を{見|み}ます。'
+        },
+        {
+          prompt:
+            'Mỗi tuần tôi gọi điện cho bố mẹ 1 lần. (dùng かけます, viết １回 ngay sau １週間に)',
+          ja: '{１週|いっしゅう}{間|かん}に{１回|いっかい}{両|りょう}{親|しん}に{電|でん}{話|わ}をかけます。'
         }
       ]
     },

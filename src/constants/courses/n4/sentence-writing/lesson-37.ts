@@ -77,7 +77,7 @@ export const n4Lesson37SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Mì ăn liền được phát minh vào thế kỷ 20.',
-          ja: 'インスタントラーメンは 20{世|せい}{紀|き}に {発|はつ}{明|めい}されました。'
+          ja: 'インスタントラーメンは ２０{世|せい}{紀|き}に {発|はつ}{明|めい}されました。'
         },
         {
           prompt: 'Một ngôi sao mới đã được phát hiện.',
@@ -85,7 +85,7 @@ export const n4Lesson37SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Chùa Horyuji được xây vào thế kỷ 7.',
-          ja: '{法|ほう}{隆|りゅう}{寺|じ}は 7{世|せい}{紀|き}に {建|た}てられました。'
+          ja: '{法|ほう}{隆|りゅう}{寺|じ}は ７{世|せい}{紀|き}に {建|た}てられました。'
         },
         {
           prompt: 'Ở ngôi chùa này năm nào cũng tổ chức lễ hội mùa hè.',

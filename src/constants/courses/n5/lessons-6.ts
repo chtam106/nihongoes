@@ -297,7 +297,7 @@ export const n5Lesson6: Lesson = {
         },
         {
           speakerId: 'yuki',
-          ja: '{学|がっ}{校|こう}でします。{2|に}{時|じ}に{会|あ}いましょう。',
+          ja: '{学|がっ}{校|こう}でします。{２|に}{時|じ}に{会|あ}いましょう。',
           meaning: 'Ở trường. 2 giờ gặp nhau nhé.'
         },
         {
@@ -745,7 +745,7 @@ export const n5Lesson6: Lesson = {
           meaning: 'Chúng ta nghỉ một chút nhé. (rủ, đề xuất)'
         },
         {
-          before: '{10|じゅう}{時|じ}に{駅|えき}で{会|あ}い',
+          before: '{１０|じゅう}{時|じ}に{駅|えき}で{会|あ}い',
           answer: 'ましょう',
           after: '。',
           distractors: ['ます', 'ました', 'ませんでした'],
@@ -770,7 +770,7 @@ export const n5Lesson6: Lesson = {
           meaning: 'Chúng ta cùng ăn cơm nhé.'
         },
         {
-          ja: '{10|じゅう}{時|じ}に{駅|えき}で{会|あ}いましょう。',
+          ja: '{１０|じゅう}{時|じ}に{駅|えき}で{会|あ}いましょう。',
           meaning: '10 giờ gặp nhau ở ga nhé.'
         }
       ]

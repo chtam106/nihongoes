@@ -132,7 +132,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: 'Cuộc họp sẽ kết thúc chậm nhất là 5 giờ.',
-          ja: '{会|かい}{議|ぎ}は{5|ご}{時|じ}までに{終|お}わります。'
+          ja: '{会|かい}{議|ぎ}は{５|ご}{時|じ}までに{終|お}わります。'
         },
         {
           prompt: 'Sách thì anh/chị trả chậm nhất là thứ hai nhé.',
@@ -140,7 +140,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Chậm nhất là 3 giờ tôi phải về.',
-          ja: '{3|さん}{時|じ}までに{帰|かえ}らなければなりません。'
+          ja: '{３|さん}{時|じ}までに{帰|かえ}らなければなりません。'
         },
         {
           prompt: 'Báo cáo thì tôi phải nộp chậm nhất là thứ bảy.',
@@ -148,7 +148,7 @@ export const n5Lesson17SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Chậm nhất là 7 giờ tôi phải dậy.',
-          ja: '{7|しち}{時|じ}までに{起|お}きなければなりません。'
+          ja: '{７時|しちじ}までに{起|お}きなければなりません。'
         }
       ]
     }

@@ -11,6 +11,7 @@ import {
   REVIEW_RADICALS_PATH,
   REVIEW_VOCABULARY_PATH
 } from '@/constants/courses/levels.ts';
+import { KANJI_N5_PATH } from '@/constants/kanji-n5/index.ts';
 import { MOCK_TEST_PATH } from '@/constants/mock-tests/paths.ts';
 import { LISTENING_PATH } from '@/constants/listening/paths.ts';
 type RouteNode = string | { readonly [key: string]: RouteNode };
@@ -49,6 +50,7 @@ export const routes = {
   kanji: {
     index: '/kanji'
   },
+  kanjiN5: KANJI_N5_PATH,
   alphabet: {
     index: '/alphabet',
     hiragana: '/alphabet/hiragana',
@@ -111,6 +113,10 @@ export function getSeoRouteKey(pathname: string): SeoRouteKey {
 
   if (pathname === routes.kanji.index || pathname.startsWith(`${routes.kanji.index}/`)) {
     return 'kanji' as SeoRouteKey;
+  }
+
+  if (pathname.startsWith(`${routes.kanjiN5}/`)) {
+    return 'kanjiN5' as SeoRouteKey;
   }
 
   if (pathname.startsWith(`${routes.mockTest}/`)) {

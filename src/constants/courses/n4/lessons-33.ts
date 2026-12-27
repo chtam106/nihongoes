@@ -205,7 +205,7 @@ export const n4Lesson33: Lesson = {
     {
       word: 'あと～',
       partOfSpeech: 'adverb',
-      meaning: 'còn ~ nữa (あと 1分: còn 1 phút nữa)'
+      meaning: 'còn ~ nữa (あと １分: còn 1 phút nữa)'
     },
     {
       word: '～ほど',
@@ -341,24 +341,24 @@ export const n4Lesson33: Lesson = {
         },
         {
           speakerId: 'hayashi',
-          ja: '{今|いま}、{席|せき}を{外|はず}しています。{30分|さんじゅっぷん}ほどで{戻|もど}ると{言|い}っていました。',
+          ja: '{今|いま}、{席|せき}を{外|はず}しています。{３０分|さんじゅっぷん}ほどで{戻|もど}ると{言|い}っていました。',
           meaning:
             'Bây giờ chị ấy không có ở bàn làm việc. Chị ấy nói khoảng 30 phút nữa sẽ quay lại.'
         },
         {
           speakerId: 'takahashi',
-          ja: 'そうですか。すみませんが、{渡|わた}{辺|なべ}さんに{会|かい}{議|ぎ}は{3|さん}{時|じ}からだと{伝|つた}えていただけませんか？',
+          ja: 'そうですか。すみませんが、{渡|わた}{辺|なべ}さんに{会|かい}{議|ぎ}は{３|さん}{時|じ}からだと{伝|つた}えていただけませんか？',
           meaning:
             'Vậy à. Phiền chị nhắn giúp chị Watanabe là cuộc họp bắt đầu từ 3 giờ được không?'
         },
         {
           speakerId: 'hayashi',
-          ja: '{3|さん}{時|じ}からですね。わかりました。{伝|つた}えておきます。',
+          ja: '{３|さん}{時|じ}からですね。わかりました。{伝|つた}えておきます。',
           meaning: 'Từ 3 giờ đúng không? Vâng, tôi sẽ nhắn lại.'
         },
         {
           speakerId: 'takahashi',
-          ja: 'それから、{道|みち}が{込|こ}んでいますから、{私|わたし}は{10分|じゅっぷん}ほど{遅|おく}れるかもしれません。それも{伝|つた}えていただけませんか？',
+          ja: 'それから、{道|みち}が{込|こ}んでいますから、{私|わたし}は{１０分|じゅっぷん}ほど{遅|おく}れるかもしれません。それも{伝|つた}えていただけませんか？',
           meaning:
             'Với lại, đường đang đông nên có thể tôi sẽ đến muộn khoảng 10 phút. Chị nhắn giúp cả chuyện đó nữa được không?'
         },
@@ -623,7 +623,7 @@ export const n4Lesson33: Lesson = {
       ],
       clozes: [
         {
-          before: 'グプタさんは、{会|かい}{議|ぎ}は{3|さん}{時|じ}から',
+          before: 'グプタさんは、{会|かい}{議|ぎ}は{３|さん}{時|じ}から',
           answer: 'だ',
           after: 'と{言|い}っていました。',
           distractors: ['な', 'です', 'の'],
@@ -637,7 +637,7 @@ export const n4Lesson33: Lesson = {
           meaning: 'Anh Tanaka nói sẽ không dự cuộc họp ngày mai. (nhắn lại lời anh ấy)'
         },
         {
-          before: 'ミラーさんは{30分|さんじゅっぷん}ほどで{戻|もど}る',
+          before: 'ミラーさんは{３０分|さんじゅっぷん}ほどで{戻|もど}る',
           answer: 'と',
           after: '{言|い}っていました。',
           distractors: ['を', 'に', 'が'],
@@ -679,7 +679,7 @@ export const n4Lesson33: Lesson = {
             speaker: { name: '客', gender: 'male' }
           },
           {
-            ja: '{今|いま}、{出|で}かけています。{30分|さんじゅっぷん}ほどで{戻|もど}ると{言|い}っていました。',
+            ja: '{今|いま}、{出|で}かけています。{３０分|さんじゅっぷん}ほどで{戻|もど}ると{言|い}っていました。',
             meaning: 'Anh ấy ra ngoài rồi. Anh ấy nói khoảng 30 phút nữa sẽ quay lại.',
             dialogueGroup: 'qa-33-5-2',
             speaker: { name: '受付', gender: 'female' }
@@ -691,7 +691,7 @@ export const n4Lesson33: Lesson = {
       pattern: '「～」/ Plain form + と {伝|つた}えて いただけませんか',
       flashcardSentences: [
         {
-          ja: '{田|た}{中|なか}さんに{会|かい}{議|ぎ}は{3|さん}{時|じ}からだと{伝|つた}えていただけませんか？',
+          ja: '{田|た}{中|なか}さんに{会|かい}{議|ぎ}は{３|さん}{時|じ}からだと{伝|つた}えていただけませんか？',
           meaning: 'Anh/Chị nhắn giúp anh Tanaka là cuộc họp từ 3 giờ được không ạ?'
         }
       ],
@@ -699,12 +699,12 @@ export const n4Lesson33: Lesson = {
         {
           before: '{渡|わた}{辺|なべ}さん',
           answer: 'に',
-          after: 'パーティーは{6|ろく}{時|じ}からだと{伝|つた}えていただけませんか？',
+          after: 'パーティーは{６|ろく}{時|じ}からだと{伝|つた}えていただけませんか？',
           distractors: ['を', 'が', 'で'],
           meaning: 'Anh/Chị nhắn giúp chị Watanabe là bữa tiệc bắt đầu từ 6 giờ được không ạ?'
         },
         {
-          before: '{部|ぶ}{長|ちょう}に{10分|じゅっぷん}ほど{遅|おく}れると{伝|つた}えて',
+          before: '{部|ぶ}{長|ちょう}に{１０分|じゅっぷん}ほど{遅|おく}れると{伝|つた}えて',
           answer: 'いただけませんか',
           after: '？',
           distractors: ['いただきませんか', 'もらいませんか', 'くれましたか'],
@@ -729,14 +729,14 @@ export const n4Lesson33: Lesson = {
           'Nhận lời thì nói わかりました. {伝|つた}えて おきます, hoặc nhắc lại nội dung để kiểm tra. Không giúp được thì nói すみません、ちょっと……',
         examples: [
           {
-            ja: 'すみませんが、{渡|わた}{辺|なべ}さんにあしたのパーティーは{6|ろく}{時|じ}からだと{伝|つた}えていただけませんか？',
+            ja: 'すみませんが、{渡|わた}{辺|なべ}さんにあしたのパーティーは{６|ろく}{時|じ}からだと{伝|つた}えていただけませんか？',
             meaning:
               'Phiền chị nhắn giúp chị Watanabe là bữa tiệc ngày mai bắt đầu từ 6 giờ được không?',
             dialogueGroup: 'qa-33-6-1',
             speaker: { name: '高橋', gender: 'male' }
           },
           {
-            ja: 'わかりました。{6|ろく}{時|じ}からですね。',
+            ja: 'わかりました。{６|ろく}{時|じ}からですね。',
             meaning: 'Vâng. Từ 6 giờ đúng không?',
             dialogueGroup: 'qa-33-6-1',
             speaker: { name: '林', gender: 'female' }

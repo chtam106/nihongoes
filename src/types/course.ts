@@ -260,7 +260,7 @@ export type ReferenceStepsGroup = {
 
 /** A row in a reference list (e.g. emergency phone numbers). */
 export type ReferenceListRow = {
-  /** Row label, with ruby markup when it has kanji (`5{月|がつ}3{日|か}`). */
+  /** Row label, with ruby markup when it has kanji (`５{月|がつ}{３日|みっか}`). */
   number?: RubyText;
   /** Gloss for the floor/row label (`number`). */
   numberMeaning?: string;

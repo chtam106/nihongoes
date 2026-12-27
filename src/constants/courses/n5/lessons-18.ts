@@ -62,7 +62,7 @@ export const n5Lesson18: Lesson = {
     {
       word: '～メートル',
       partOfSpeech: 'suffix',
-      meaning: '~ mét (100メートル: 100 mét)'
+      meaning: '~ mét (１００メートル: 100 mét)'
     },
     {
       word: '{現|げん}{金|きん}',
@@ -173,7 +173,7 @@ export const n5Lesson18: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: '{動|どう}{物|ぶつ}の{切|きっ}{手|て}がたくさんあります。{特|とく}に{猫|ねこ}の{切|きっ}{手|て}が{好|す}きです。{3|さん}{年|ねん}{前|まえ}に、{友|とも}{達|だち}にもらいました。',
+          ja: '{動|どう}{物|ぶつ}の{切|きっ}{手|て}がたくさんあります。{特|とく}に{猫|ねこ}の{切|きっ}{手|て}が{好|す}きです。{３|さん}{年|ねん}{前|まえ}に、{友|とも}{達|だち}にもらいました。',
           meaning:
             'Tôi có nhiều tem động vật. Tôi đặc biệt thích con tem hình mèo. Một người bạn tặng tôi cách đây 3 năm.'
         },
@@ -256,7 +256,7 @@ export const n5Lesson18: Lesson = {
         },
         {
           speakerId: 'sato',
-          ja: 'はい、{晩|ばん}ごはんの{前|まえ}に、{30分|さんじゅっぷん}ぐらい{弾|ひ}きます。',
+          ja: 'はい、{晩|ばん}ごはんの{前|まえ}に、{３０分|さんじゅっぷん}ぐらい{弾|ひ}きます。',
           meaning: 'Vâng, trước bữa tối tôi chơi khoảng 30 phút.'
         },
         {
@@ -297,7 +297,7 @@ export const n5Lesson18: Lesson = {
           meaning: 'Ngày mai tôi đi Kyoto. (nói thân mật)'
         },
         {
-          before: '{毎|まい}{晩|ばん}{11|じゅういち}{時|じ}に',
+          before: '{毎|まい}{晩|ばん}{１１|じゅういち}{時|じ}に',
           answer: '{寝|ね}る',
           after: '。',
           distractors: ['{寝|ね}む', '{寝|ね}く', '{寝|ね}ます'],
@@ -385,7 +385,7 @@ export const n5Lesson18: Lesson = {
             speaker: { name: 'ユキ', gender: 'female' }
           },
           {
-            ja: 'はい、{100|ひゃく}メートルぐらい{泳|およ}ぐことができます。',
+            ja: 'はい、{１００|ひゃく}メートルぐらい{泳|およ}ぐことができます。',
             meaning: 'Có, tôi bơi được khoảng 100 mét.',
             dialogueGroup: 'qa-18-2-1',
             speaker: { name: 'ケン', gender: 'male' }
@@ -488,7 +488,7 @@ export const n5Lesson18: Lesson = {
           meaning: 'Trước chuyến du lịch, tôi đã mua máy ảnh.'
         },
         {
-          ja: '{3|さん}{年|ねん}{前|まえ}に{日|に}{本|ほん}へ{来|き}ました。',
+          ja: '{３|さん}{年|ねん}{前|まえ}に{日|に}{本|ほん}へ{来|き}ました。',
           meaning: 'Tôi đến Nhật cách đây 3 năm.'
         }
       ],
@@ -517,7 +517,7 @@ export const n5Lesson18: Lesson = {
       ],
       title: 'Trước khi (～{前|まえ}に)',
       explanation:
-        'A {前|まえ}に、B: việc B làm trước, việc A làm sau. Thì nằm ở động từ cuối câu.\n- Động từ: thể nguyên dạng, kể cả khi nói chuyện đã qua ({日|に}{本|ほん}へ {来|く}る {前|まえ}に、{勉|べん}{強|きょう}しました).\n- Danh từ chỉ việc làm hoặc sự việc: thêm の ({食|しょく}{事|じ}の {前|まえ}に: trước bữa ăn).\n- Khoảng thời gian: không thêm の, nghĩa là "cách đây" (1{時|じ}{間|かん} {前|まえ}に: cách đây 1 tiếng).',
+        'A {前|まえ}に、B: việc B làm trước, việc A làm sau. Thì nằm ở động từ cuối câu.\n- Động từ: thể nguyên dạng, kể cả khi nói chuyện đã qua ({日|に}{本|ほん}へ {来|く}る {前|まえ}に、{勉|べん}{強|きょう}しました).\n- Danh từ chỉ việc làm hoặc sự việc: thêm の ({食|しょく}{事|じ}の {前|まえ}に: trước bữa ăn).\n- Khoảng thời gian: không thêm の, nghĩa là "cách đây" (１{時|じ}{間|かん} {前|まえ}に: cách đây 1 tiếng).',
 
       examples: [
         {
@@ -533,7 +533,7 @@ export const n5Lesson18: Lesson = {
           meaning: 'Trước bữa ăn, tôi rửa tay.'
         },
         {
-          ja: '{田|た}{中|なか}さんは{1|いち}{時|じ}{間|かん}{前|まえ}に{出|で}かけました。',
+          ja: '{田|た}{中|なか}さんは{１|いち}{時|じ}{間|かん}{前|まえ}に{出|で}かけました。',
           meaning: 'Anh Tanaka ra ngoài cách đây 1 tiếng.'
         }
       ]

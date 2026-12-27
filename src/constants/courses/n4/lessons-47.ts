@@ -297,7 +297,7 @@ export const n4Lesson47: Lesson = {
           meaning: 'Theo dự báo thời tiết thì ngày mai trời trở lạnh.'
         },
         {
-          ja: '{新|しん}{聞|ぶん}で {読|よ}みましたが、1{月|がつ}に スピーチ{大|たい}{会|かい}が ある そうです。',
+          ja: '{新|しん}{聞|ぶん}で {読|よ}みましたが、１{月|がつ}に スピーチ{大|たい}{会|かい}が ある そうです。',
           meaning: 'Tôi đọc báo thấy nói tháng 1 sẽ có cuộc thi hùng biện.'
         },
         {

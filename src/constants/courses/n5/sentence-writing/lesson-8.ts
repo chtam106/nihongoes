@@ -200,7 +200,7 @@ export const n5Lesson8SentenceWriting: LessonSentenceWriting = {
     },
     {
       prompt: 'Đã 10 giờ rồi nhỉ.',
-      ja: 'もう{10|じゅう}{時|じ}ですね。'
+      ja: 'もう{１０|じゅう}{時|じ}ですね。'
     },
     {
       prompt: 'Cũng đến lúc tôi phải xin phép về rồi ạ.',

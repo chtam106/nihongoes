@@ -66,7 +66,7 @@ export const n5Lesson25: Lesson = {
     {
       word: '{億|おく}',
       partOfSpeech: 'noun',
-      meaning: 'trăm triệu (1億: một trăm triệu)'
+      meaning: 'trăm triệu (１億: một trăm triệu)'
     },
     {
       word: 'もし～たら',
@@ -247,7 +247,7 @@ export const n5Lesson25: Lesson = {
       ],
       title: 'Nếu / khi (V-たら)',
       explanation:
-        'A たら、B: nếu (hoặc khi) A xảy ra thì B. A luôn xảy ra trước B. Khi A có thể không xảy ra thì たら nghĩa là "nếu", khi A chắc chắn xảy ra thì nghĩa là "khi, sau khi A" ({10|じゅう}{時|じ}に なったら). Khác với と ở bài 23, vế sau たら có thể là ý định, mong muốn, lời rủ hay lời nhờ.\n- Động từ: thể た + ら ({着|つ}いた → {着|つ}いたら).\n- Động từ thể ない: bỏ い, thêm かったら ({来|こ}ない → {来|こ}なかったら).\n- Tính từ い: bỏ い, thêm かったら ({高|たか}い → {高|たか}かったら). Riêng いい đổi thành よかったら (đã gặp ở bài 20).\n- Tính từ な và danh từ: thêm だったら ({暇|ひま} → {暇|ひま}だったら, {雨|あめ} → {雨|あめ}だったら).',
+        'A たら、B: nếu (hoặc khi) A xảy ra thì B. A luôn xảy ra trước B. Khi A có thể không xảy ra thì たら nghĩa là "nếu", khi A chắc chắn xảy ra thì nghĩa là "khi, sau khi A" ({１０|じゅう}{時|じ}に なったら). Khác với と ở bài 23, vế sau たら có thể là ý định, mong muốn, lời rủ hay lời nhờ.\n- Động từ: thể た + ら ({着|つ}いた → {着|つ}いたら).\n- Động từ thể ない: bỏ い, thêm かったら ({来|こ}ない → {来|こ}なかったら).\n- Tính từ い: bỏ い, thêm かったら ({高|たか}い → {高|たか}かったら). Riêng いい đổi thành よかったら (đã gặp ở bài 20).\n- Tính từ な và danh từ: thêm だったら ({暇|ひま} → {暇|ひま}だったら, {雨|あめ} → {雨|あめ}だったら).',
 
       examples: [
         {
@@ -410,7 +410,7 @@ export const n5Lesson25: Lesson = {
       ],
       title: 'Nhấn mạnh giả định (もし〜たら)',
       explanation:
-        'もし đứng đầu vế 〜たら để báo trước rằng đây chỉ là giả định, giống "nếu như", "giả sử". Nghĩa của たら không đổi, もし chỉ làm rõ ý "nếu". Không dùng もし khi A chắc chắn sẽ xảy ra (không nói もし {10|じゅう}{時|じ}に なったら).',
+        'もし đứng đầu vế 〜たら để báo trước rằng đây chỉ là giả định, giống "nếu như", "giả sử". Nghĩa của たら không đổi, もし chỉ làm rõ ý "nếu". Không dùng もし khi A chắc chắn sẽ xảy ra (không nói もし {１０|じゅう}{時|じ}に なったら).',
 
       examples: [
         {
@@ -418,7 +418,7 @@ export const n5Lesson25: Lesson = {
           meaning: 'Nếu có thời gian, tôi muốn đi du lịch.'
         },
         {
-          ja: 'もし{1|いち}{億|おく}{円|えん}あったら、{家|いえ}を{買|か}いたいです。',
+          ja: 'もし{１|いち}{億|おく}{円|えん}あったら、{家|いえ}を{買|か}いたいです。',
           meaning: 'Nếu có 100 triệu yên, tôi muốn mua nhà.'
         }
       ]

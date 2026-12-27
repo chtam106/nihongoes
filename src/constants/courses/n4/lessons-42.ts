@@ -452,11 +452,11 @@ export const n4Lesson42: Lesson = {
       pattern: 'Quantifier ＋ は / も',
       flashcardSentences: [
         {
-          ja: '{駅|えき}まで {歩|ある}いて {30分|さんじゅっぷん}は かかります。',
+          ja: '{駅|えき}まで {歩|ある}いて {３０分|さんじゅっぷん}は かかります。',
           meaning: 'Đi bộ đến ga mất ít nhất 30 phút.'
         },
         {
-          ja: 'その かばんは {20|にじゅう}{万|まん}{円|えん}も しました。',
+          ja: 'その かばんは {２０|にじゅう}{万|まん}{円|えん}も しました。',
           meaning: 'Cái cặp đó giá tận 200.000 yên.'
         }
       ],
@@ -476,7 +476,7 @@ export const n4Lesson42: Lesson = {
           meaning: 'Hả, bạn để dành những một nửa cơ à? (ngạc nhiên vì nhiều)'
         },
         {
-          before: 'この {仕|し}{事|ごと}は {少|すく}なくても 1{週|しゅう}{間|かん}',
+          before: 'この {仕|し}{事|ごと}は {少|すく}なくても {１週|いっしゅう}{間|かん}',
           answer: 'は',
           after: ' かかります。',
           distractors: ['も', 'が', 'を'],
@@ -508,7 +508,7 @@ export const n4Lesson42: Lesson = {
       ],
       clozes: [
         {
-          before: 'チキンラーメンは 1958{年|ねん}に {安|あん}{藤|どう}{百|もも}{福|ふく}',
+          before: 'チキンラーメンは １９５８{年|ねん}に {安|あん}{藤|どう}{百|もも}{福|ふく}',
           answer: 'によって',
           after: ' {発|はつ}{明|めい}されました。',
           distractors: ['に', 'から', 'で'],
@@ -536,7 +536,7 @@ export const n4Lesson42: Lesson = {
 
       examples: [
         {
-          ja: 'チキンラーメンは 1958{年|ねん}に {安|あん}{藤|どう}{百|もも}{福|ふく}によって {発|はつ}{明|めい}されました。',
+          ja: 'チキンラーメンは １９５８{年|ねん}に {安|あん}{藤|どう}{百|もも}{福|ふく}によって {発|はつ}{明|めい}されました。',
           meaning: 'Ramen vị gà được Ando Momofuku sáng chế ra vào năm 1958.'
         }
       ]

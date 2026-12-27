@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server';
 import { isCourseLevel } from '@/constants/courses/levels.ts';
 import { getCourseSeo } from '@/constants/courses/seo.ts';
 import { KANJI_TRACK_META } from '@/constants/kanji/track-meta.ts';
+import { getKanjiN5Unit } from '@/constants/kanji-n5/index.ts';
 import { getSeoRouteKey, type SeoRouteKey } from '@/constants/routes.ts';
 import { SITE_NAME, SITE_TAGLINE, SITE_URL } from '@/constants/site.ts';
 
@@ -261,6 +262,22 @@ async function getKanjiPageSeo(logicalPath: string): Promise<SeoText | undefined
   };
 }
 
+async function getKanjiN5PageSeo(logicalPath: string): Promise<SeoText | undefined> {
+  const id = /^\/kanji-n5\/([^/]+)$/.exec(logicalPath)?.[1];
+  const unit = id ? getKanjiN5Unit(id) : undefined;
+
+  if (!unit) {
+    return undefined;
+  }
+
+  const t = await getTranslations('kanjiN5');
+
+  return {
+    title: `${SITE_NAME} | ${t('title')} | ${t('unitLabel', { number: unit.number })}: ${unit.kanji}`,
+    description: t('intro')
+  };
+}
+
 async function getAlphabetPageSeo(logicalPath: string): Promise<SeoText | undefined> {
   const page = ALPHABET_PAGES[logicalPath];
 
@@ -336,6 +353,12 @@ async function getSeoText(routeKey: SeoRouteKey, logicalPath: string): Promise<S
 
   if (kanjiPageSeo) {
     return kanjiPageSeo;
+  }
+
+  const kanjiN5PageSeo = await getKanjiN5PageSeo(logicalPath);
+
+  if (kanjiN5PageSeo) {
+    return kanjiN5PageSeo;
   }
 
   const alphabetPageSeo = await getAlphabetPageSeo(logicalPath);

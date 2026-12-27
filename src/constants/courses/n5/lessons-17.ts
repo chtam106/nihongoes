@@ -160,12 +160,12 @@ export const n5Lesson17: Lesson = {
       meaning: 'bác sĩ (cách gọi khi đi khám)'
     },
     {
-      word: '{2|に}、{3|さん}{日|にち}',
+      word: '{２|に}、{３|さん}{日|にち}',
       partOfSpeech: 'noun',
       meaning: 'hai, ba ngày'
     },
     {
-      word: '{2|に}、{3|さん}～',
+      word: '{２|に}、{３|さん}～',
       partOfSpeech: 'determiner',
       meaning: 'hai, ba ~'
     },
@@ -334,7 +334,7 @@ export const n5Lesson17: Lesson = {
         },
         {
           speakerId: 'yamada',
-          ja: '{心|しん}{配|ぱい}しないでください。{2|に}、{3|さん}{日|にち}{休|やす}みますから、{大|だい}{丈|じょう}{夫|ぶ}ですよ。',
+          ja: '{心|しん}{配|ぱい}しないでください。{２|に}、{３|さん}{日|にち}{休|やす}みますから、{大|だい}{丈|じょう}{夫|ぶ}ですよ。',
           meaning: 'Đừng lo. Anh ấy nghỉ hai, ba ngày nên sẽ ổn thôi.'
         },
         {
@@ -464,7 +464,7 @@ export const n5Lesson17: Lesson = {
           meaning: 'Vì bị ốm nên tôi phải uống thuốc.'
         },
         {
-          before: 'あした、{朝|あさ}{6|ろく}{時|じ}に',
+          before: 'あした、{朝|あさ}{６|ろく}{時|じ}に',
           answer: '{起|お}きなければ',
           after: 'なりません。',
           distractors: ['{起|お}かなければ', '{起|お}きないで', '{起|お}きなくても'],
@@ -639,7 +639,7 @@ export const n5Lesson17: Lesson = {
       pattern: 'N までに V',
       flashcardSentences: [
         {
-          ja: '{6|ろく}{時|じ}までに{帰|かえ}らなければなりません。',
+          ja: '{６|ろく}{時|じ}までに{帰|かえ}らなければなりません。',
           meaning: 'Chậm nhất là 6 giờ tôi phải về nhà. (nghĩa vụ, nói trang trọng)'
         }
       ],
@@ -652,7 +652,7 @@ export const n5Lesson17: Lesson = {
           meaning: 'Anh/Chị nộp báo cáo chậm nhất là thứ hai tuần sau nhé. (hạn chót)'
         },
         {
-          before: '{5|ご}{時|じ}',
+          before: '{５|ご}{時|じ}',
           answer: 'まで',
           after: 'ここで{待|ま}ってください。',
           distractors: ['までに', 'に', 'から'],
@@ -676,7 +676,7 @@ export const n5Lesson17: Lesson = {
           meaning: 'Anh/Chị nộp báo cáo chậm nhất là thứ hai tuần sau nhé.'
         },
         {
-          ja: 'あしたは{6|ろく}{時|じ}までに{起|お}きなければなりません。',
+          ja: 'あしたは{６|ろく}{時|じ}までに{起|お}きなければなりません。',
           meaning: 'Ngày mai chậm nhất là 6 giờ tôi phải dậy.'
         }
       ],

@@ -1,0 +1,49 @@
+'use client';
+
+import { Typography } from '@mui/material';
+import { FuriganaText } from '@/components/furigana-text';
+import { SpeakableSurface } from '@/components/speakable-surface';
+import { WORD_VOICE } from '@/constants/voicevox.ts';
+import { WORD_CARD_JA_FONT_SIZE, WORD_CARD_PADDING } from '@/theme/word-card.ts';
+import { rubyPlain, rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
+
+export type BookWord = {
+  word: RubyText;
+  meaning: string;
+};
+
+type WordCardProps = BookWord & {
+  /** The small flat card of the reference part and of a solved task. */
+  compact?: boolean;
+};
+
+/** Every vocabulary word of a unit sits in this card: a click reads it with the word voice. */
+export function WordCard({ word, meaning, compact = false }: WordCardProps) {
+  return (
+    <SpeakableSurface
+      text={rubyPlain(word)}
+      voice={WORD_VOICE}
+      label={`${rubyPlain(word)}, ${meaning}`}
+      sx={
+        compact
+          ? { px: 1.25, py: 1, height: '100%', boxShadow: 'none', bgcolor: 'action.hover' }
+          : { p: WORD_CARD_PADDING, height: '100%' }
+      }
+    >
+      <Typography
+        component="div"
+        lang="ja"
+        sx={{
+          fontWeight: compact ? 400 : 600,
+          fontSize: compact ? '1.125rem' : WORD_CARD_JA_FONT_SIZE,
+          lineHeight: 1.3
+        }}
+      >
+        <FuriganaText {...rubyTextParts(word)} />
+      </Typography>
+      <Typography variant="body2" sx={{ mt: 0.5 }}>
+        {meaning}
+      </Typography>
+    </SpeakableSurface>
+  );
+}

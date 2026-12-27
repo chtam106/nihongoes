@@ -8,15 +8,15 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: 'Bây giờ là 9 giờ.',
-          ja: '{今|いま}{9時|くじ}です。'
+          ja: '{今|いま}{９時|くじ}です。'
         },
         {
           prompt: 'Bây giờ là 10 giờ 5 phút.',
-          ja: '{今|いま}{10|じゅう}{時|じ}{5|ご}{分|ふん}です。'
+          ja: '{今|いま}{１０|じゅう}{時|じ}{５|ご}{分|ふん}です。'
         },
         {
           prompt: 'Bây giờ là 7 giờ rưỡi.',
-          ja: '{今|いま}{7時|しちじ}{半|はん}です。'
+          ja: '{今|いま}{７時|しちじ}{半|はん}です。'
         },
         {
           prompt: 'Bây giờ là mấy giờ?',
@@ -28,11 +28,11 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Nhật Bản bây giờ là 8 giờ sáng.',
-          ja: '{日|に}{本|ほん}は{今|いま}{午|ご}{前|ぜん}{8|はち}{時|じ}です。'
+          ja: '{日|に}{本|ほん}は{今|いま}{午|ご}{前|ぜん}{８|はち}{時|じ}です。'
         },
         {
           prompt: 'Việt Nam bây giờ là 3 giờ chiều.',
-          ja: 'ベトナムは{今|いま}{午|ご}{後|ご}{3|さん}{時|じ}です。'
+          ja: 'ベトナムは{今|いま}{午|ご}{後|ご}{３|さん}{時|じ}です。'
         }
       ]
     },
@@ -45,11 +45,11 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Mỗi sáng tôi dậy lúc 6 giờ.',
-          ja: '{毎|まい}{朝|あさ}{6|ろく}{時|じ}に{起|お}きます。'
+          ja: '{毎|まい}{朝|あさ}{６|ろく}{時|じ}に{起|お}きます。'
         },
         {
           prompt: 'Mỗi tối tôi đi ngủ lúc 11 giờ.',
-          ja: '{毎|まい}{晩|ばん}{11|じゅういち}{時|じ}に{寝|ね}ます。'
+          ja: '{毎|まい}{晩|ばん}{１１|じゅういち}{時|じ}に{寝|ね}ます。'
         },
         {
           prompt: 'Hôm kia tôi không làm việc.',
@@ -91,7 +91,7 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: 'Ngày mai tôi sẽ dậy lúc 6 giờ rưỡi.',
-          ja: 'あした{6|ろく}{時|じ}{半|はん}に{起|お}きます。'
+          ja: 'あした{６|ろく}{時|じ}{半|はん}に{起|お}きます。'
         },
         {
           prompt: 'Thứ hai tôi làm việc. (dùng に)',
@@ -99,19 +99,19 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Cuộc họp hôm nay sẽ kết thúc lúc 3 giờ.',
-          ja: '{今日|きょう}の{会|かい}{議|ぎ}は{3|さん}{時|じ}に{終|お}わります。'
+          ja: '{今日|きょう}の{会|かい}{議|ぎ}は{３|さん}{時|じ}に{終|お}わります。'
         },
         {
           prompt: 'Tối nay tôi đi ngủ lúc 10 giờ.',
-          ja: '{今|こん}{晩|ばん}{10|じゅう}{時|じ}に{寝|ね}ます。'
+          ja: '{今|こん}{晩|ばん}{１０|じゅう}{時|じ}に{寝|ね}ます。'
         },
         {
           prompt: 'Phim sẽ kết thúc lúc 2 giờ.',
-          ja: '{映|えい}{画|が}は{2|に}{時|じ}に{終|お}わります。'
+          ja: '{映|えい}{画|が}は{２|に}{時|じ}に{終|お}わります。'
         },
         {
           prompt: 'Kỳ thi sẽ kết thúc lúc 9 giờ.',
-          ja: '{試|し}{験|けん}は{9時|くじ}に{終|お}わります。'
+          ja: '{試|し}{験|けん}は{９時|くじ}に{終|お}わります。'
         }
       ]
     },
@@ -120,23 +120,23 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: 'Ngân hàng mở cửa từ 9 giờ đến 3 giờ.',
-          ja: '{銀|ぎん}{行|こう}は{9時|くじ}から{3|さん}{時|じ}までです。'
+          ja: '{銀|ぎん}{行|こう}は{９時|くじ}から{３|さん}{時|じ}までです。'
         },
         {
           prompt: 'Bưu điện mở cửa từ 9 giờ đến 5 giờ.',
-          ja: '{郵|ゆう}{便|びん}{局|きょく}は{9時|くじ}から{5|ご}{時|じ}までです。'
+          ja: '{郵|ゆう}{便|びん}{局|きょく}は{９時|くじ}から{５|ご}{時|じ}までです。'
         },
         {
           prompt: 'Cửa hàng bách hóa mở cửa từ 10 giờ đến 8 giờ.',
-          ja: 'デパートは{10|じゅう}{時|じ}から{8|はち}{時|じ}までです。'
+          ja: 'デパートは{１０|じゅう}{時|じ}から{８|はち}{時|じ}までです。'
         },
         {
           prompt: 'Thư viện mở cửa từ 9 giờ đến 7 giờ.',
-          ja: '{図|と}{書|しょ}{館|かん}は{9時|くじ}から{7時|しちじ}までです。'
+          ja: '{図|と}{書|しょ}{館|かん}は{９時|くじ}から{７時|しちじ}までです。'
         },
         {
           prompt: 'Giờ nghỉ trưa là từ 12 giờ đến 1 giờ.',
-          ja: '{昼|ひる}{休|やす}みは{12|じゅうに}{時|じ}から{1|いち}{時|じ}までです。'
+          ja: '{昼|ひる}{休|やす}みは{１２|じゅうに}{時|じ}から{１|いち}{時|じ}までです。'
         }
       ]
     },
@@ -174,7 +174,7 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Bây giờ là 3 giờ nhỉ.',
-          ja: '{今|いま}{3|さん}{時|じ}ですね。'
+          ja: '{今|いま}{３|さん}{時|じ}ですね。'
         },
         {
           prompt: 'Ngày mai được nghỉ nhỉ. (dùng 休みです)',
@@ -182,11 +182,11 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Phim bắt đầu từ 7 giờ nhỉ.',
-          ja: '{映|えい}{画|が}は{7時|しちじ}からですね。'
+          ja: '{映|えい}{画|が}は{７時|しちじ}からですね。'
         },
         {
           prompt: 'Ngày nào tôi cũng làm việc đến 10 giờ. ...Vất vả quá nhỉ.',
-          ja: '{毎|まい}{日|にち}{10|じゅう}{時|じ}まで{働|はたら}きます。……{大|たい}{変|へん}ですね。'
+          ja: '{毎|まい}{日|にち}{１０|じゅう}{時|じ}まで{働|はたら}きます。……{大|たい}{変|へん}ですね。'
         },
         {
           prompt: 'Ngày nghỉ của bảo tàng mỹ thuật là thứ hai nhỉ.',

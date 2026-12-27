@@ -31,7 +31,7 @@ export const n4Lesson39SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Ngày nào cũng đi bộ một tiếng nên tôi đã gầy đi một chút.',
-          ja: '{毎|まい}{日|にち} 1{時|じ}{間|かん} {歩|ある}いたから、{少|すこ}し やせました。'
+          ja: '{毎|まい}{日|にち} １{時|じ}{間|かん} {歩|ある}いたから、{少|すこ}し やせました。'
         },
         {
           prompt: 'Con chó tôi nuôi đã chết nên tôi rất buồn.',

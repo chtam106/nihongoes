@@ -15,7 +15,7 @@ export const n4Lesson36SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Tôi cố gắng đi bộ 30 phút mỗi sáng.',
-          ja: '{毎|まい}{朝|あさ} 30{分|ぷん} {歩|ある}く ように しています。'
+          ja: '{毎|まい}{朝|あさ} {３０分|さんじゅっぷん} {歩|ある}く ように しています。'
         },
         {
           prompt: 'Tôi cho thức ăn vào tủ lạnh để không bị thiu.',
@@ -85,7 +85,7 @@ export const n4Lesson36SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Ngày mai hãy đến trước 8 giờ nhé.',
-          ja: 'あしたは 8{時|じ}までに {来|く}る ように して ください。'
+          ja: 'あしたは ８{時|じ}までに {来|く}る ように して ください。'
         },
         {
           prompt: 'Hãy nhớ đừng quên giấy tờ quan trọng.',

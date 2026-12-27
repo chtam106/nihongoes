@@ -594,7 +594,7 @@ export const n4Lesson38: Lesson = {
         {
           before: '{日|にっ}{記|き}を {書|か}き{始|はじ}めた ',
           answer: 'のに',
-          after: '、3{日|か}で やめました。',
+          after: '、{３日|みっか}で やめました。',
           distractors: ['ので', 'から', 'ために'],
           meaning: 'Đã bắt đầu viết nhật ký vậy mà được 3 ngày tôi đã bỏ.'
         },
@@ -618,7 +618,7 @@ export const n4Lesson38: Lesson = {
         'のに nối hai vế khi kết quả trái với mong đợi, thường kèm cảm giác tiếc nuối hay bất mãn.',
       examples: [
         {
-          ja: '{日|にっ}{記|き}を {書|か}き{始|はじ}めた のに、3{日|か}で やめました。',
+          ja: '{日|にっ}{記|き}を {書|か}き{始|はじ}めた のに、{３日|みっか}で やめました。',
           meaning: 'Tôi bắt đầu viết nhật ký, nhưng chỉ ba ngày là bỏ.'
         }
       ]

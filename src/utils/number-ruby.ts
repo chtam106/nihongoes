@@ -29,12 +29,18 @@ export function splitNumberUnit({ base, reading }: RubySegment): NumberWithUnit 
   return kana ? { digits, unit: { base: unit, reading: kana } } : undefined;
 }
 
+/** A number read as it is counted: さんぜんごひゃく, but not the いっ of １か月 or the よっ of ４つ. */
+const PLAIN_READING =
+  /^(?:ゼロ|れい|いち|に|さん|よん|し|ご|ろく|なな|しち|はち|きゅう|く|じゅう|[ひびぴ]ゃく|[せぜ]ん|まん|おく|いっ(?=せん)|ろっ(?=ぴゃく)|はっ(?=ぴゃく|せん))+$/;
+
 /**
- * The furigana a page shows: none over a number (per the user's choice), whose unit keeps its own
- * (3階 shows がい over 階). Display only: the data keeps every reading for the voice.
+ * The furigana a page shows (per the user's choice): none over a plain number (６月), but the whole
+ * reading where it cannot be guessed, over a number and unit the data keeps as one (２日 ふつか,
+ * ４時 よじ, １０分 じゅっぷん) or over a number that changes its sound (いっ in １か月). Display only:
+ * the data keeps every reading for the voice.
  */
 export function shownRuby(ruby: readonly RubySegment[]): RubySegment[] {
-  return ruby.flatMap((segment) =>
-    /^[\d０-９,]+$/.test(segment.base) ? [] : [splitNumberUnit(segment)?.unit ?? segment]
+  return ruby.filter(
+    ({ base, reading }) => !/^[\d０-９,]+$/.test(base) || !PLAIN_READING.test(reading)
   );
 }

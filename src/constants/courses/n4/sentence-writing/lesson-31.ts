@@ -82,7 +82,7 @@ export const n4Lesson31SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: 'Lễ cưới dự kiến vào tháng 6.',
-          ja: '{結|けっ}{婚|こん}{式|しき}は{6|ろく}{月|がつ}の{予|よ}{定|てい}です。'
+          ja: '{結|けっ}{婚|こん}{式|しき}は{６|ろく}{月|がつ}の{予|よ}{定|てい}です。'
         },
         {
           prompt: 'Buổi thuyết trình dự kiến vào thứ sáu tuần sau.',
@@ -94,11 +94,11 @@ export const n4Lesson31SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Lượt về tôi dự kiến đi chuyến Nozomi số 12.',
-          ja: '{帰|かえ}りはのぞみ{12|じゅうに}{号|ごう}に{乗|の}る{予|よ}{定|てい}です。'
+          ja: '{帰|かえ}りはのぞみ{１２|じゅうに}{号|ごう}に{乗|の}る{予|よ}{定|てい}です。'
         },
         {
           prompt: 'Cuộc họp dự kiến kết thúc lúc 5 giờ.',
-          ja: '{会|かい}{議|ぎ}は{5|ご}{時|じ}に{終|お}わる{予|よ}{定|てい}です。'
+          ja: '{会|かい}{議|ぎ}は{５|ご}{時|じ}に{終|お}わる{予|よ}{定|てい}です。'
         }
       ]
     },

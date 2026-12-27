@@ -49,7 +49,7 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Tôi bơi được 100 mét.',
-          ja: '{100|ひゃく}メートル{泳|およ}ぐことができます。'
+          ja: '{１００|ひゃく}メートル{泳|およ}ぐことができます。'
         },
         {
           prompt: 'Có thể trả bằng tiền mặt không?',
@@ -116,7 +116,7 @@ export const n5Lesson18SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Anh Tanaka ra ngoài cách đây một tiếng.',
-          ja: '{田|た}{中|なか}さんは{1|いち}{時|じ}{間|かん}{前|まえ}に{出|で}かけました。'
+          ja: '{田|た}{中|なか}さんは{１|いち}{時|じ}{間|かん}{前|まえ}に{出|で}かけました。'
         }
       ]
     },

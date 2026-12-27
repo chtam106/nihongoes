@@ -190,7 +190,7 @@ export const n4Lesson49: Lesson = {
         },
         {
           speakerId: 'klara',
-          ja: 'もしもし。5{年|ねん} 2{組|く}の ハンス・シュミットの {母|はは}です。{伊|い}{藤|とう} {先|せん}{生|せい} いらっしゃいますか。',
+          ja: 'もしもし。５{年|ねん} ２{組|く}の ハンス・シュミットの {母|はは}です。{伊|い}{藤|とう} {先|せん}{生|せい} いらっしゃいますか。',
           meaning:
             'Xin chào. Tôi là mẹ của Hans Schmidt ở tổ 2 năm thứ 5, xin hỏi cô Ito có ở đó không ạ?'
         },
@@ -275,7 +275,7 @@ export const n4Lesson49: Lesson = {
 
       examples: [
         {
-          ja: '{中|なか}{村|むら}さんは 7{時|じ}に {来|こ}られます。',
+          ja: '{中|なか}{村|むら}さんは {７時|しちじ}に {来|こ}られます。',
           meaning: 'Chị Nakamura sẽ đến lúc 7 giờ.'
         },
         {
@@ -485,7 +485,7 @@ export const n4Lesson49: Lesson = {
       layout: 'stacked',
       rows: [
         {
-          number: '1{月|がつ}{1日|ついたち}〜{3日|みっか}',
+          number: '１{月|がつ}{１日|ついたち}〜{３日|みっか}',
 
           ja: 'お{正|しょう}{月|がつ}',
 
@@ -493,7 +493,7 @@ export const n4Lesson49: Lesson = {
           note: 'Mọi người đi chùa hay đền thờ. Bưu thiếp chúc mừng năm mới đến vào mồng 1.'
         },
         {
-          number: '2{月|がつ}{3日|みっか}ごろ',
+          number: '２{月|がつ}{３日|みっか}ごろ',
 
           ja: '{豆|まめ}まき',
 
@@ -501,7 +501,7 @@ export const n4Lesson49: Lesson = {
           note: 'Tối trước lập xuân, vừa hô "Quỷ ra ngoài, Phúc vào trong" vừa vãi đậu.'
         },
         {
-          number: '3{月|がつ}{3日|みっか}',
+          number: '３{月|がつ}{３日|みっか}',
 
           ja: 'ひな{祭|まつ}り',
 
@@ -509,7 +509,7 @@ export const n4Lesson49: Lesson = {
           note: 'Gia đình có con gái trang trí búp bê hina.'
         },
         {
-          number: '5{月|がつ}{5日|いつか}',
+          number: '５{月|がつ}{５日|いつか}',
 
           ja: 'こどもの{日|にち}',
 
@@ -517,7 +517,7 @@ export const n4Lesson49: Lesson = {
           note: 'Mừng sự trưởng thành và sức khỏe của trẻ em, nhà nhà treo cờ cá chép.'
         },
         {
-          number: '7{月|がつ}{7日|なのか}',
+          number: '{７月|しちがつ}{７日|なのか}',
 
           ja: '{七|しち}{夕|たな}',
 
@@ -525,7 +525,7 @@ export const n4Lesson49: Lesson = {
           note: 'Theo truyền thuyết Ngưu Lang - Chức Nữ gặp nhau một năm một lần.'
         },
         {
-          number: '8{月|がつ}13{日|にち}〜15日',
+          number: '８{月|がつ}１３{日|にち}〜１５日',
 
           ja: 'お{盆|ぼん}',
 
@@ -533,7 +533,7 @@ export const n4Lesson49: Lesson = {
           note: 'Phong tục Phật giáo đón linh hồn tổ tiên và viếng mộ.'
         },
         {
-          number: '9{月|がつ}15{日|にち}ごろ',
+          number: '{９月|くがつ}１５{日|にち}ごろ',
 
           ja: 'お{月|がつ}{見|けん}',
 
@@ -541,7 +541,7 @@ export const n4Lesson49: Lesson = {
           note: 'Mọi người vui ngắm trăng tròn mùa thu.'
         },
         {
-          number: '12{月|がつ}31{日|にち}',
+          number: '１２{月|がつ}３１{日|にち}',
 
           ja: '{大|おお}みそか',
 

@@ -210,12 +210,12 @@ export const n4Lesson46: Lesson = {
         },
         {
           speakerId: 'staff',
-          ja: 'かしこまりました。5{時|じ}ごろ {向|む}かいます。お{名|な}{前|まえ}と {住|じゅう}{所|しょ}を {教|おし}えて ください。',
+          ja: 'かしこまりました。５{時|じ}ごろ {向|む}かいます。お{名|な}{前|まえ}と {住|じゅう}{所|しょ}を {教|おし}えて ください。',
           meaning: 'Vâng ạ. Khoảng 5 giờ chúng tôi sẽ đến. Xin cho biết tên và địa chỉ.'
         },
         {
           speakerId: 'thawaphon',
-          ja: 'もしもし。5{時|じ}に {来|く}る はず だったんですが、まだ {来|き}ません。',
+          ja: 'もしもし。５{時|じ}に {来|く}る はず だったんですが、まだ {来|き}ません。',
           meaning: 'A lô, đáng lẽ 5 giờ người ta đến, thế mà vẫn chưa thấy đến.'
         },
         {
@@ -230,7 +230,7 @@ export const n4Lesson46: Lesson = {
         },
         {
           speakerId: 'staff',
-          ja: 'お{待|ま}たせしました。{今|いま} {向|む}かっている ところです。あと 10{分|ぷん} お{待|ま}ち ください。',
+          ja: 'お{待|ま}たせしました。{今|いま} {向|む}かっている ところです。あと {１０分|じゅっぷん} お{待|ま}ち ください。',
           meaning:
             'Xin lỗi vì để anh chờ. Bây giờ nhân viên đang trên đường đến. Xin đợi thêm 10 phút nữa.'
         }
@@ -310,7 +310,7 @@ export const n4Lesson46: Lesson = {
       ],
       clozes: [
         {
-          before: '3{月|がつ}に {大|だい}{学|がく}を ',
+          before: '３{月|がつ}に {大|だい}{学|がく}を ',
           answer: '{卒|そつ}{業|ぎょう}した',
           after: ' ばかりです。',
           distractors: [
@@ -339,7 +339,7 @@ export const n4Lesson46: Lesson = {
       explanation: 'V-た ばかり cho thấy việc vừa mới xảy ra và trạng thái còn mới.',
       examples: [
         {
-          ja: '3{月|げつ}に {大|だい}{学|がく}を {卒|そつ}{業|ぎょう}した ばかりです。',
+          ja: '３{月|げつ}に {大|だい}{学|がく}を {卒|そつ}{業|ぎょう}した ばかりです。',
           meaning: 'Tôi vừa mới tốt nghiệp đại học vào tháng 3.'
         },
         {

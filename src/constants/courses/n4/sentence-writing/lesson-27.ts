@@ -67,7 +67,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Đồ giặt một tuần sau sẽ xong.',
-          ja: 'クリーニングは{1週|いっしゅう}{間|かん}{後|ご}にできます。'
+          ja: 'クリーニングは{１週|いっしゅう}{間|かん}{後|ご}にできます。'
         },
         {
           prompt: 'Cái giá sách bố tôi đang đóng tuần sau sẽ xong.',
@@ -100,7 +100,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Hôm qua tôi chỉ ngủ có 3 tiếng.',
-          ja: 'きのうは{3|さん}{時|じ}{間|かん}しか{寝|ね}ませんでした。'
+          ja: 'きのうは{３|さん}{時|じ}{間|かん}しか{寝|ね}ませんでした。'
         }
       ]
     },
@@ -142,7 +142,7 @@ export const n4Lesson27SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Ở tiệm giặt là này, hai ngày sau là xong.',
-          ja: 'このクリーニング{屋|や}では{2日|ふつか}{後|ご}にできます。'
+          ja: 'このクリーニング{屋|や}では{２日|ふつか}{後|ご}にできます。'
         },
         {
           prompt: 'Từ thị trấn này thì không nhìn thấy núi.',

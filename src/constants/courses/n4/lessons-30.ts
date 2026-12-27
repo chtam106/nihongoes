@@ -484,7 +484,7 @@ export const n4Lesson30: Lesson = {
           meaning: 'Tôi vẫn đang dùng nên cứ để nguyên đấy nhé.'
         },
         {
-          before: 'もう{11|じゅういち}{時|じ}ですが、{子|こ}どもはまだ',
+          before: 'もう{１１|じゅういち}{時|じ}ですが、{子|こ}どもはまだ',
           answer: '{起|お}きています',
           after: '。',
           distractors: ['{起|お}きました', '{起|お}きていません', '{起|お}きませんでした'],

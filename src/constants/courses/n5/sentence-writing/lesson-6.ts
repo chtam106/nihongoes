@@ -31,7 +31,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Tôi gặp một người bạn lúc 10 giờ.',
-          ja: '{10|じゅう}{時|じ}に{友|とも}{達|だち}に{会|あ}います。'
+          ja: '{１０|じゅう}{時|じ}に{友|とも}{達|だち}に{会|あ}います。'
         }
       ]
     },
@@ -178,7 +178,7 @@ export const n5Lesson6SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: '10 giờ gặp nhau ở ga nhé.',
-          ja: '{10|じゅう}{時|じ}に{駅|えき}で{会|あ}いましょう。'
+          ja: '{１０|じゅう}{時|じ}に{駅|えき}で{会|あ}いましょう。'
         },
         {
           prompt: 'Bạn có muốn cùng xem video không? ...Vâng, mình xem nhé.',
