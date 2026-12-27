@@ -18,15 +18,15 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
           ja: 'あそこは{事|じ}{務|む}{所|しょ}です。'
         },
         {
-          prompt: 'Thang máy ở phía này.',
+          prompt: 'Thang máy ở phía này ạ.',
           ja: 'エレベーターはこちらです。'
         },
         {
-          prompt: 'Thang cuốn ở phía đó.',
+          prompt: 'Thang cuốn ở phía đó ạ.',
           ja: 'エスカレーターはそちらです。'
         },
         {
-          prompt: 'Sảnh ở phía kia.',
+          prompt: 'Sảnh ở phía kia ạ.',
           ja: 'ロビーはあちらです。'
         }
       ]
@@ -72,7 +72,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
           ja: '{受|うけ}{付|つけ}はどちらですか？'
         },
         {
-          prompt: 'Bạn học trường nào?',
+          prompt: 'Bạn học trường nào? (hỏi bình thường)',
           ja: '{学|がっ}{校|こう}はどこですか？'
         },
         {
@@ -80,8 +80,8 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
           ja: '{会|かい}{社|しゃ}はどちらですか？'
         },
         {
-          prompt: 'Nhà bạn ở đâu?',
-          ja: '{家|うち}はどこですか？'
+          prompt: 'Nhà anh Yamada ở đâu? (hỏi bình thường)',
+          ja: '{山|やま}{田|だ}さんの{家|うち}はどこですか？'
         },
         {
           prompt: 'Cầu thang ở đâu?',
@@ -101,7 +101,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
           ja: 'これはどこの{靴|くつ}ですか？'
         },
         {
-          prompt: 'Đồng hồ đó của nước nào? (dùng どこのですか) ...Của Mỹ.',
+          prompt: 'Đồng hồ đó của nước nào? (dùng どこのですか) ...Hàng Mỹ.',
           ja: 'その{時|と}{計|けい}はどこのですか？……アメリカのです。'
         },
         {
@@ -113,7 +113,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
           ja: 'これはどこのワインですか？……アメリカのワインです。'
         },
         {
-          prompt: 'Cái máy ảnh này của nước nào? (dùng どこのですか) ...Của Nhật.',
+          prompt: 'Cái máy ảnh này của nước nào? (dùng どこのですか) ...Hàng Nhật.',
           ja: 'このカメラはどこのですか？……{日|に}{本|ほん}のです。'
         },
         {
@@ -126,8 +126,8 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
       pattern: 'お + N',
       items: [
         {
-          prompt: 'Anh Miller là người nước nào ạ? (lịch sự, dùng お国)',
-          ja: 'ミラーさんのお{国|くに}はどちらですか？'
+          prompt: 'Vị kia là người nước nào ạ? (lịch sự, dùng の, お国)',
+          ja: 'あの{方|かた}のお{国|くに}はどちらですか？'
         },
         {
           prompt: 'Anh/chị là người nước nào ạ? (lịch sự, dùng お国) ...Brazil.',
@@ -138,11 +138,11 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
           ja: 'お{手|て}{洗|あら}いはどちらですか？'
         },
         {
-          prompt: 'Nhà vệ sinh ở phía này. (dùng お手洗い)',
+          prompt: 'Nhà vệ sinh ở phía này ạ. (dùng お手洗い)',
           ja: 'お{手|て}{洗|あら}いはこちらです。'
         },
         {
-          prompt: 'Phòng của anh/chị ở đâu ạ? (lịch sự)',
+          prompt: 'Phòng của anh/chị ở đâu ạ? (lịch sự, dùng お部屋)',
           ja: 'お{部|へ}{屋|や}はどちらですか？'
         }
       ]
@@ -166,15 +166,15 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
       ja: 'ちょっと{見|み}せてください。'
     },
     {
-      prompt: 'Nhờ anh/chị ạ. / Làm ơn.',
+      prompt: 'Nhờ anh/chị ạ. (nói khi nhờ ai làm gì, đưa đồ cho ai xử lý, ...)',
       ja: 'お{願|ねが}いします。'
     },
     {
-      prompt: 'Xin lỗi. / Làm phiền anh/chị.',
+      prompt: 'Xin lỗi. / Anh/chị ơi. (khi xin lỗi, gọi nhân viên, bắt chuyện với người lạ, ...)',
       ja: 'すみません。'
     },
     {
-      prompt: 'Cảm ơn. (rút gọn của どうもありがとうございます)',
+      prompt: 'Cảm ơn. (nói ngắn gọn)',
       ja: 'どうも。'
     },
     {

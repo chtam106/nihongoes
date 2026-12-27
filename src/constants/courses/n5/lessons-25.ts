@@ -31,7 +31,7 @@ export const n5Lesson25: Lesson = {
     {
       word: '{家|いえ}',
       partOfSpeech: 'noun',
-      meaning: 'ngôi nhà (căn nhà để ở, như trong: xây nhà, mua nhà)'
+      meaning: 'ngôi nhà (căn nhà để ở, như trong: xây nhà, mua nhà, ...)'
     },
     {
       word: '{田|いな}{舎|か}',
