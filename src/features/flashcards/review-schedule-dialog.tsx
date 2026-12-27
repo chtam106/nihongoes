@@ -42,31 +42,61 @@ export function ReviewScheduleDialog({ days, today, open, onClose }: ReviewSched
 
   return (
     <Dialog open={open} onClose={onClose} maxWidth="xs" fullWidth>
-      <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>
+      <DialogTitle
+        sx={{
+          fontWeight: 600,
+          pr: 7
+        }}
+      >
         {t('flashcards.reviewScheduleTitle')}
       </DialogTitle>
       <IconButton
         aria-label={t('flashcards.close')}
         onClick={onClose}
-        sx={{ position: 'absolute', top: 12, right: 12 }}
+        sx={{
+          position: 'absolute',
+          top: 12,
+          right: 12
+        }}
       >
         <CloseOutlined />
       </IconButton>
-      <DialogContent sx={{ pt: 0, overscrollBehavior: 'contain' }}>
+      <DialogContent
+        sx={{
+          pt: 0,
+          overscrollBehavior: 'contain'
+        }}
+      >
         {days.length === 0 && (
           <Typography color="text.secondary">{t('flashcards.reviewScheduleEmpty')}</Typography>
         )}
-        <Box component="ol" sx={{ listStyle: 'none', m: 0, p: 0 }}>
+        <Box
+          component="ol"
+          sx={{
+            listStyle: 'none',
+            m: 0,
+            p: 0
+          }}
+        >
           {days.map((item, index) => (
             <Box
               component="li"
               key={item.day}
-              sx={{ display: 'flex', alignItems: 'stretch', gap: 2 }}
+              sx={{
+                display: 'flex',
+                alignItems: 'stretch',
+                gap: 2
+              }}
             >
               {/* The dot sits on a line that runs down to the next day. */}
               <Box
                 aria-hidden
-                sx={{ display: 'flex', flexDirection: 'column', alignItems: 'center', width: 12 }}
+                sx={{
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  width: 12
+                }}
               >
                 {/* A blank text line gives this box the height of the text row; the line halves meet at the dot's center. */}
                 <Box
@@ -79,7 +109,13 @@ export function ReviewScheduleDialog({ days, today, open, onClose }: ReviewSched
                     py: 1
                   }}
                 >
-                  <Typography component="span" sx={{ width: 0, overflow: 'hidden' }}>
+                  <Typography
+                    component="span"
+                    sx={{
+                      width: 0,
+                      overflow: 'hidden'
+                    }}
+                  >
                     &nbsp;
                   </Typography>
                   {index > 0 && (
@@ -116,7 +152,15 @@ export function ReviewScheduleDialog({ days, today, open, onClose }: ReviewSched
                     }}
                   />
                 </Box>
-                {index < days.length - 1 && <Box sx={{ flex: 1, width: 2, bgcolor: 'divider' }} />}
+                {index < days.length - 1 && (
+                  <Box
+                    sx={{
+                      flex: 1,
+                      width: 2,
+                      bgcolor: 'divider'
+                    }}
+                  />
+                )}
               </Box>
               <Box
                 sx={{
@@ -129,7 +173,12 @@ export function ReviewScheduleDialog({ days, today, open, onClose }: ReviewSched
                 }}
               >
                 <Typography>{dayLabel(item.day)}</Typography>
-                <Typography sx={{ fontWeight: 700, fontVariantNumeric: 'tabular-nums' }}>
+                <Typography
+                  sx={{
+                    fontWeight: 700,
+                    fontVariantNumeric: 'tabular-nums'
+                  }}
+                >
                   {item.count}
                 </Typography>
               </Box>

@@ -3,8 +3,11 @@
 import PlayCircleOutlineOutlined from '@mui/icons-material/PlayCircleOutlineOutlined';
 import { Chip, Stack } from '@mui/material';
 import { LinkRow } from '@/components/link-row';
+import { kanjiTrackMetaIn } from '@/constants/kanji/track-meta.ts';
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import {
+  kanjiTrackKey,
   latestLessonPerKind,
   useCurrentLessons,
   useTrackCurrentLesson,
@@ -21,11 +24,15 @@ type ContinueLessonRowProps = {
 
 function ContinueLessonRow({ entry }: ContinueLessonRowProps) {
   const { t } = useTranslation();
+  const locale = usePageLocale();
+  // The saved name is in the language the lesson was opened in.
+  const track = kanjiTrackMetaIn(locale).find(({ slug }) => kanjiTrackKey(slug) === entry.trackKey);
+  const course = track?.name ?? entry.course;
 
   return (
     <LinkRow
       icon={<PlayCircleOutlineOutlined />}
-      title={`${t('course.continueTitle', { course: entry.course })} - ${t('course.lessonLabel', { number: entry.number })}`}
+      title={`${t('course.continueTitle', { course })} - ${t('course.lessonLabel', { number: entry.number })}`}
       to={entry.path}
       highlight
     />

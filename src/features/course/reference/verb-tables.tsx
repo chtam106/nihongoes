@@ -27,15 +27,33 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
         {t('course.referenceVerbMasuTableTitle')}
       </Heading>
       <Paper elevation={0} sx={[elevatedSurfaceSx, { overflowX: 'auto' }]}>
-        <Box component="table" sx={{ width: '100%', minWidth: 640, borderCollapse: 'collapse' }}>
+        <Box
+          component="table"
+          sx={{
+            width: '100%',
+            minWidth: 640,
+            borderCollapse: 'collapse'
+          }}
+        >
           <Box component="thead">
-            <Box component="tr" sx={{ borderBottom: 1, borderColor: 'divider' }}>
+            <Box
+              component="tr"
+              sx={{
+                borderBottom: 1,
+                borderColor: 'divider'
+              }}
+            >
               {columns.map((key) => (
                 <Box
                   component="th"
                   key={key}
                   scope="col"
-                  sx={{ textAlign: 'left', py: 1, px: 1.5, fontWeight: 600 }}
+                  sx={{
+                    textAlign: 'left',
+                    py: 1,
+                    px: 1.5,
+                    fontWeight: 600
+                  }}
                 >
                   <Typography variant="body1" component="span">
                     {t(`course.${key}`)}
@@ -46,8 +64,22 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
           </Box>
           <Box component="tbody">
             {rows.map((row, index) => (
-              <Box component="tr" key={index} sx={{ borderBottom: 1, borderColor: 'divider' }}>
-                <Box component="td" sx={{ py: 1, px: 1.5, verticalAlign: 'top' }}>
+              <Box
+                component="tr"
+                key={index}
+                sx={{
+                  borderBottom: 1,
+                  borderColor: 'divider'
+                }}
+              >
+                <Box
+                  component="td"
+                  sx={{
+                    py: 1,
+                    px: 1.5,
+                    verticalAlign: 'top'
+                  }}
+                >
                   <SpeakableTableText text={row.surface}>
                     <Typography variant="body1" lang="ja" sx={{ fontWeight: 600 }}>
                       {row.surface}
@@ -64,19 +96,40 @@ export function VerbMasuTable({ id, rows }: VerbMasuTableProps) {
                     </Typography>
                   </SpeakableTableText>
                 </Box>
-                <Box component="td" sx={{ py: 1, px: 1.5, verticalAlign: 'top' }}>
+                <Box
+                  component="td"
+                  sx={{
+                    py: 1,
+                    px: 1.5,
+                    verticalAlign: 'top'
+                  }}
+                >
                   <Typography variant="body1" lang="ja">
                     {row.reading} ます
                   </Typography>
                 </Box>
-                <Box component="td" sx={{ py: 1, px: 1.5, verticalAlign: 'top' }}>
+                <Box
+                  component="td"
+                  sx={{
+                    py: 1,
+                    px: 1.5,
+                    verticalAlign: 'top'
+                  }}
+                >
                   <SpeakableTableText text={row.te}>
                     <Typography variant="body1" lang="ja">
                       {row.te}
                     </Typography>
                   </SpeakableTableText>
                 </Box>
-                <Box component="td" sx={{ py: 1, px: 1.5, verticalAlign: 'top' }}>
+                <Box
+                  component="td"
+                  sx={{
+                    py: 1,
+                    px: 1.5,
+                    verticalAlign: 'top'
+                  }}
+                >
                   <SpeakableTableText text={row.dict}>
                     <Typography variant="body1" lang="ja">
                       {row.dict}
@@ -112,15 +165,33 @@ export function VerbNaiTable({ id, rows }: VerbNaiTableProps) {
         {t('course.referenceVerbNaiTableTitle')}
       </Heading>
       <Paper elevation={0} sx={[elevatedSurfaceSx, { overflowX: 'auto' }]}>
-        <Box component="table" sx={{ width: '100%', minWidth: 640, borderCollapse: 'collapse' }}>
+        <Box
+          component="table"
+          sx={{
+            width: '100%',
+            minWidth: 640,
+            borderCollapse: 'collapse'
+          }}
+        >
           <Box component="thead">
-            <Box component="tr" sx={{ borderBottom: 1, borderColor: 'divider' }}>
+            <Box
+              component="tr"
+              sx={{
+                borderBottom: 1,
+                borderColor: 'divider'
+              }}
+            >
               {columns.map((key) => (
                 <Box
                   component="th"
                   key={key}
                   scope="col"
-                  sx={{ textAlign: 'left', py: 1, px: 1.5, fontWeight: 600 }}
+                  sx={{
+                    textAlign: 'left',
+                    py: 1,
+                    px: 1.5,
+                    fontWeight: 600
+                  }}
                 >
                   <Typography variant="body1" component="span">
                     {t(`course.${key}`)}
@@ -134,23 +205,58 @@ export function VerbNaiTable({ id, rows }: VerbNaiTableProps) {
               const naiForm = row.naiStem ? `${row.naiStem}${row.nai}` : row.nai;
 
               return (
-                <Box component="tr" key={index} sx={{ borderBottom: 1, borderColor: 'divider' }}>
-                  <Box component="td" sx={{ py: 1, px: 1.5, verticalAlign: 'top' }}>
+                <Box
+                  component="tr"
+                  key={index}
+                  sx={{
+                    borderBottom: 1,
+                    borderColor: 'divider'
+                  }}
+                >
+                  <Box
+                    component="td"
+                    sx={{
+                      py: 1,
+                      px: 1.5,
+                      verticalAlign: 'top'
+                    }}
+                  >
                     <Typography variant="body1" lang="ja">
                       {naiForm}
                     </Typography>
                   </Box>
-                  <Box component="td" sx={{ py: 1, px: 1.5, verticalAlign: 'top' }}>
+                  <Box
+                    component="td"
+                    sx={{
+                      py: 1,
+                      px: 1.5,
+                      verticalAlign: 'top'
+                    }}
+                  >
                     <SpeakableTableText text={row.ta}>
                       <Typography variant="body1" lang="ja">
                         {row.ta}
                       </Typography>
                     </SpeakableTableText>
                   </Box>
-                  <Box component="td" sx={{ py: 1, px: 1.5, verticalAlign: 'top' }}>
+                  <Box
+                    component="td"
+                    sx={{
+                      py: 1,
+                      px: 1.5,
+                      verticalAlign: 'top'
+                    }}
+                  >
                     <Typography variant="body1">{row.meaning}</Typography>
                   </Box>
-                  <Box component="td" sx={{ py: 1, px: 1.5, verticalAlign: 'top' }}>
+                  <Box
+                    component="td"
+                    sx={{
+                      py: 1,
+                      px: 1.5,
+                      verticalAlign: 'top'
+                    }}
+                  >
                     <Typography variant="body1" sx={{ fontVariantNumeric: 'tabular-nums' }}>
                       {row.lesson}
                     </Typography>

@@ -79,15 +79,24 @@ export function getVoicedDescription(t: TranslateFn, rows: AlphabetChartRow[]) {
 export function toYoonGridRows(rows: AlphabetChartRow[]): GridRow<AlphabetCell>[] {
   const seion = rows
     .filter((row) => firstCell(row.seion))
-    .map((row) => ({ label: yoonRowLabel(row.seion), cells: row.seion }));
+    .map((row) => ({
+      label: yoonRowLabel(row.seion),
+      cells: row.seion
+    }));
 
   const dakuten = rows
     .filter((row) => row.dakuten && firstCell(row.dakuten))
-    .map((row) => ({ label: yoonRowLabel(row.dakuten!), cells: row.dakuten! }));
+    .map((row) => ({
+      label: yoonRowLabel(row.dakuten!),
+      cells: row.dakuten!
+    }));
 
   const handakuten = rows
     .filter((row) => row.handakuten && firstCell(row.handakuten))
-    .map((row) => ({ label: yoonRowLabel(row.handakuten!), cells: row.handakuten! }));
+    .map((row) => ({
+      label: yoonRowLabel(row.handakuten!),
+      cells: row.handakuten!
+    }));
 
   return [...seion, ...dakuten, ...handakuten].map((row) => ({
     label: row.label,

@@ -19,9 +19,21 @@ type LegendRow = {
 };
 
 const ROWS: LegendRow[] = [
-  { role: 'semantic', sample: '氵', textKey: 'kanji.componentsLegendSemantic' },
-  { role: 'phonetic', sample: '生', textKey: 'kanji.componentsLegendPhonetic' },
-  { role: 'other', sample: '?', textKey: 'kanji.componentsLegendOther' }
+  {
+    role: 'semantic',
+    sample: '氵',
+    textKey: 'kanji.componentsLegendSemantic'
+  },
+  {
+    role: 'phonetic',
+    sample: '生',
+    textKey: 'kanji.componentsLegendPhonetic'
+  },
+  {
+    role: 'other',
+    sample: '?',
+    textKey: 'kanji.componentsLegendOther'
+  }
 ];
 
 type KanjiComponentLegendProps = {
@@ -76,7 +88,18 @@ export function KanjiComponentLegend({ collapsible = false }: KanjiComponentLege
 
   if (!collapsible) {
     return (
-      <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
+      <Paper
+        elevation={0}
+        sx={[
+          subtleSurfaceSx,
+          {
+            p: {
+              xs: 2,
+              md: 2.5
+            }
+          }
+        ]}
+      >
         <Box sx={{ mb: 1.5 }}>{heading}</Box>
         {details}
       </Paper>
@@ -84,7 +107,18 @@ export function KanjiComponentLegend({ collapsible = false }: KanjiComponentLege
   }
 
   return (
-    <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
+    <Paper
+      elevation={0}
+      sx={[
+        subtleSurfaceSx,
+        {
+          p: {
+            xs: 2,
+            md: 2.5
+          }
+        }
+      ]}
+    >
       <Box
         role="button"
         tabIndex={0}

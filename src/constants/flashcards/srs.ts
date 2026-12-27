@@ -65,7 +65,11 @@ export type ReviewStore = {
   newCount: number;
 };
 
-export const EMPTY_REVIEW_STORE: ReviewStore = { cards: {}, newDay: 0, newCount: 0 };
+export const EMPTY_REVIEW_STORE: ReviewStore = {
+  cards: {},
+  newDay: 0,
+  newCount: 0
+};
 
 const START_EASE = 2.5;
 /** Days before a card comes back the first time it is remembered: when new, or after "again". */
@@ -148,7 +152,13 @@ export function applyGrade(
   const newCount = isNew ? (store.newDay === today ? store.newCount : 0) + 1 : store.newCount;
 
   return {
-    cards: { ...store.cards, [cardId]: { ...gradeCard(previous, grade, today), graded: today } },
+    cards: {
+      ...store.cards,
+      [cardId]: {
+        ...gradeCard(previous, grade, today),
+        graded: today
+      }
+    },
     newDay: isNew ? today : store.newDay,
     newCount
   };
@@ -173,7 +183,13 @@ export function recordMiss(store: ReviewStore, cardId: string, today: number): R
     next.graded = previous.graded;
   }
 
-  return { ...store, cards: { ...store.cards, [cardId]: next } };
+  return {
+    ...store,
+    cards: {
+      ...store.cards,
+      [cardId]: next
+    }
+  };
 }
 
 /**
@@ -188,7 +204,10 @@ export function removeCard(store: ReviewStore, cardId: string): ReviewStore {
   const cards = { ...store.cards };
   delete cards[cardId];
 
-  return { ...store, cards };
+  return {
+    ...store,
+    cards
+  };
 }
 
 /**
@@ -248,7 +267,13 @@ export function restoreCard(
     return removeCard(store, cardId);
   }
 
-  return { ...store, cards: { ...store.cards, [cardId]: card } };
+  return {
+    ...store,
+    cards: {
+      ...store.cards,
+      [cardId]: card
+    }
+  };
 }
 
 /**
@@ -276,7 +301,12 @@ export function nextReview(
     count += 1;
   }
 
-  return count > 0 ? { day, count } : null;
+  return count > 0
+    ? {
+        day,
+        count
+      }
+    : null;
 }
 
 /**
@@ -304,7 +334,12 @@ export function reviewSchedule(
     }
   }
 
-  return [...counts.entries()].sort(([a], [b]) => a - b).map(([day, count]) => ({ day, count }));
+  return [...counts.entries()]
+    .sort(([a], [b]) => a - b)
+    .map(([day, count]) => ({
+      day,
+      count
+    }));
 }
 
 /** Not remembered yet: graded "again" (or missed in a quiz) and not remembered since. */
@@ -340,7 +375,11 @@ export function reviewListBreakdown(
     }
   }
 
-  return { remembered, missed, notReviewed };
+  return {
+    remembered,
+    missed,
+    notReviewed
+  };
 }
 
 /** Ids of the cards graded on `day` on a review page: Đã nhớ or Chưa nhớ, not quiz misses. */
@@ -377,14 +416,23 @@ export function reviewEarly(
 
     if (card && card.due > today && isMissed(card)) {
       // Asked for now: no longer a day a pool moved it from, and no pool moves it back.
-      const next: ReviewCard = { ...card, due: today, pulledOn: today };
+      const next: ReviewCard = {
+        ...card,
+        due: today,
+        pulledOn: today
+      };
       delete next.planned;
       cards[id] = next;
       changed = true;
     }
   }
 
-  return changed ? { ...store, cards } : store;
+  return changed
+    ? {
+        ...store,
+        cards
+      }
+    : store;
 }
 
 export function isDue(card: ReviewCard | undefined, today: number) {
@@ -509,7 +557,11 @@ export function mergeReviewStores(local: ReviewStore, remote: ReviewStore): Revi
     remote.newDay === newDay ? remote.newCount : 0
   );
 
-  return { cards, newDay, newCount };
+  return {
+    cards,
+    newDay,
+    newCount
+  };
 }
 
 /**
@@ -625,7 +677,10 @@ export function packPools(
     // graded): a card not reviewed yet is due today, like any card put on the list.
     // It keeps `missed: false`, so the legacy rule (due after `last`) leaves it alone.
     if (isWaitingNewCard(card, today)) {
-      card = { ...card, due: today };
+      card = {
+        ...card,
+        due: today
+      };
       cards ??= { ...store.cards };
       cards[id] = card;
     }
@@ -634,7 +689,10 @@ export function packPools(
 
     if (poolSizeOf(group) <= 0) {
       if (card.planned !== undefined) {
-        const next: ReviewCard = { ...card, due: card.planned };
+        const next: ReviewCard = {
+          ...card,
+          due: card.planned
+        };
         delete next.planned;
         cards ??= { ...store.cards };
         cards[id] = next;
@@ -646,7 +704,11 @@ export function packPools(
     let bucket = groups.get(group);
 
     if (!bucket) {
-      bucket = { overdue: [], days: new Map(), usedToday: 0 };
+      bucket = {
+        overdue: [],
+        days: new Map(),
+        usedToday: 0
+      };
       groups.set(group, bucket);
     }
 
@@ -686,7 +748,11 @@ export function packPools(
       for (const [id, card] of queue.slice(0, room)) {
         if (card.due !== day) {
           // Remember the first day it was due, so a larger pool can put it back.
-          const next: ReviewCard = { ...card, due: day, planned: card.planned ?? card.due };
+          const next: ReviewCard = {
+            ...card,
+            due: day,
+            planned: card.planned ?? card.due
+          };
           delete next.pulledOn;
           cards ??= { ...store.cards };
           cards[id] = next;
@@ -697,7 +763,12 @@ export function packPools(
     }
   }
 
-  return cards ? { ...store, cards } : store;
+  return cards
+    ? {
+        ...store,
+        cards
+      }
+    : store;
 }
 
 /**
@@ -717,13 +788,21 @@ export function releasePools(
       continue;
     }
 
-    const next: ReviewCard = { ...card, due: card.planned };
+    const next: ReviewCard = {
+      ...card,
+      due: card.planned
+    };
     delete next.planned;
     cards ??= { ...store.cards };
     cards[id] = next;
   }
 
-  return cards ? { ...store, cards } : store;
+  return cards
+    ? {
+        ...store,
+        cards
+      }
+    : store;
 }
 
 /** Grammar card ids this browser has already offered for points on the review list. */
@@ -752,12 +831,18 @@ export function newGrammarSiblings(
 
     for (const id of ids) {
       if (!(id in store.cards) && !known.has(id)) {
-        add.push({ id, due: today });
+        add.push({
+          id,
+          due: today
+        });
       }
 
       nextKnown.add(id);
     }
   }
 
-  return { add, known: [...nextKnown] };
+  return {
+    add,
+    known: [...nextKnown]
+  };
 }

@@ -38,7 +38,10 @@ export function engineWord(item: Pick<VocabItem, 'word' | 'reading' | 'speech'>)
   const strip = (text: string) => withoutBracketNotes(text.replace(/[〜～]/g, ''));
   const expected = strip(item.speech ?? vocabKana(item));
 
-  return { text: item.speech ? expected : strip(vocabKanji(item) ?? vocabKana(item)), expected };
+  return {
+    text: item.speech ? expected : strip(vocabKanji(item) ?? vocabKana(item)),
+    expected
+  };
 }
 
 /** Kana words that hold a は / へ read as written, so not the particle. */

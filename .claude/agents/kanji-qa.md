@@ -12,7 +12,7 @@ Bạn là giáo viên tiếng Nhật dạy kanji cho người Việt mới học
 ## Đọc trước
 
 - `.claude/rules/kanji-n5.md`. Điều ghi "per the user's choice" là người dùng đã chọn, không đề nghị làm ngược lại.
-- Dữ liệu và trang của unit: `src/app/kanji-n5/unit-N/_components/`, `src/constants/kanji-n5/`, component ở `src/features/kanji-n5/`. Các unit trước để so chữ đã dạy.
+- Dữ liệu và trang của unit: `src/features/kanji-n5/unit-N/`, `src/constants/kanji-n5/`, component ở `src/features/kanji-n5/`. Các unit trước để so chữ đã dạy.
 - Trang thật theo địa chỉ được giao, ở khổ rộng và 375px. Không mở hay tắt server, không chạy build.
 - Không lấy dữ liệu của `src/constants/kanji` làm chuẩn: hai phần tách biệt.
 

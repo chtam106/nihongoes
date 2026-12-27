@@ -5,6 +5,7 @@ import { AppBar, Badge, Box, IconButton, Stack, Toolbar } from '@mui/material';
 import { alpha } from '@mui/material/styles';
 import { Brand } from '@/components/brand';
 import { LastPageSaver } from '@/components/history-button';
+import { LanguageSwitcher } from '@/components/language-switcher';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { useDueReviewCount } from '@/features/flashcards/use-due-review-count.ts';
 
@@ -45,8 +46,15 @@ export function Header({ drawerWidth, mobileOpen, onToggleMobile }: HeaderProps)
     >
       <Toolbar
         sx={{
-          gap: { xs: 1.5, md: 0 },
-          px: { xs: 2, sm: 4, md: 0 },
+          gap: {
+            xs: 1.5,
+            md: 0
+          },
+          px: {
+            xs: 2,
+            sm: 4,
+            md: 0
+          },
           alignItems: 'center'
         }}
       >
@@ -56,7 +64,12 @@ export function Header({ drawerWidth, mobileOpen, onToggleMobile }: HeaderProps)
           aria-label={mobileOpen ? t('nav.closeMenu') : openMenuLabel}
           aria-expanded={mobileOpen}
           color="primary"
-          sx={{ display: { xs: 'inline-flex', md: 'none' } }}
+          sx={{
+            display: {
+              xs: 'inline-flex',
+              md: 'none'
+            }
+          }}
         >
           {mobileOpen && <CloseIcon />}
           {!mobileOpen && (
@@ -67,7 +80,14 @@ export function Header({ drawerWidth, mobileOpen, onToggleMobile }: HeaderProps)
         </IconButton>
         <Box
           aria-hidden
-          sx={{ display: { xs: 'none', md: 'block' }, width: drawerWidth, flexShrink: 0 }}
+          sx={{
+            display: {
+              xs: 'none',
+              md: 'block'
+            },
+            width: drawerWidth,
+            flexShrink: 0
+          }}
         />
         <Box
           sx={{
@@ -78,13 +98,46 @@ export function Header({ drawerWidth, mobileOpen, onToggleMobile }: HeaderProps)
             mx: { md: 'auto' }
           }}
         >
-          <Stack direction="row" spacing={0.5} sx={{ alignItems: 'center', px: { md: 6 } }}>
+          <Stack
+            direction="row"
+            spacing={0.5}
+            sx={{
+              alignItems: 'center',
+              px: { md: 6 }
+            }}
+          >
             <LastPageSaver />
             <Brand showTagline={false} showLogo={false} />
             <Box sx={{ flexGrow: 1 }} />
-            <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
-              <Suspense fallback={<Box sx={{ width: 92, height: 40 }} aria-hidden />}>
-                <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
+            <Box
+              sx={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: {
+                  xs: 0.5,
+                  sm: 1.5
+                }
+              }}
+            >
+              <LanguageSwitcher />
+              <Suspense
+                fallback={
+                  <Box
+                    sx={{
+                      width: 92,
+                      height: 40
+                    }}
+                    aria-hidden
+                  />
+                }
+              >
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: 1.5
+                  }}
+                >
                   <AppSettings />
                   <AccountButton />
                 </Box>

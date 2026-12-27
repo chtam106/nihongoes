@@ -25,10 +25,17 @@ const unescape = (literal) =>
 function parseMarkup(markup) {
   const segments = [];
   const text = markup.replace(SEGMENT, (_m, base, reading) => {
-    segments.push({ base, reading });
+    segments.push({
+      base,
+      reading
+    });
     return base;
   });
-  return { text, segments, malformed: /[{}|]/.test(text) };
+  return {
+    text,
+    segments,
+    malformed: /[{}|]/.test(text)
+  };
 }
 
 /** Kanji / 々 left outside any `{base|reading}`. */
@@ -80,7 +87,11 @@ function enclosingObject(text, index) {
 function scanChunk(chunk, label) {
   const issues = [];
   const malformed = (field, markup) =>
-    issues.push({ file: label, kind: 'markup-malformed', [field]: markup });
+    issues.push({
+      file: label,
+      kind: 'markup-malformed',
+      [field]: markup
+    });
 
   // Sentences and other Japanese lines: every kanji needs ruby.
   // Grammar quiz questions (`clozes`) split a sentence into before / answer / after.
@@ -94,9 +105,19 @@ function scanChunk(chunk, label) {
       continue;
     }
     if (m[1] === 'ja' && kanaWord.test(text))
-      issues.push({ file: label, kind: 'kana-jp', jp: text });
+      issues.push({
+        file: label,
+        kind: 'kana-jp',
+        jp: text
+      });
     const miss = misses(markup);
-    if (miss.length) issues.push({ file: label, kind: 'ruby-mismatch', [m[1]]: text, miss });
+    if (miss.length)
+      issues.push({
+        file: label,
+        kind: 'ruby-mismatch',
+        [m[1]]: text,
+        miss
+      });
   }
 
   // Grammar quiz wrong choices: every kanji needs ruby too.
@@ -109,7 +130,13 @@ function scanChunk(chunk, label) {
         continue;
       }
       const miss = misses(markup);
-      if (miss.length) issues.push({ file: label, kind: 'ruby-mismatch', distractor: text, miss });
+      if (miss.length)
+        issues.push({
+          file: label,
+          kind: 'ruby-mismatch',
+          distractor: text,
+          miss
+        });
     }
   }
 
@@ -123,19 +150,34 @@ function scanChunk(chunk, label) {
     }
     const miss = misses(markup);
     if (miss.length) {
-      issues.push({ file: label, kind: 'ruby-mismatch', word: surface, miss });
+      issues.push({
+        file: label,
+        kind: 'ruby-mismatch',
+        word: surface,
+        miss
+      });
       continue;
     }
     const readingM = enclosingObject(chunk, m.index).match(new RegExp(`\\breading:\\s*${STRING}`));
     if (!readingM) continue;
     const reading = unescape(readingM[1]);
     if (kanji.test(reading)) {
-      issues.push({ file: label, kind: 'kana-has-kanji', word: surface, reading });
+      issues.push({
+        file: label,
+        kind: 'kana-has-kanji',
+        word: surface,
+        reading
+      });
       continue;
     }
     if (spell(markup) === reading) {
       // `vocabKana` spells this already: the override only repeats it.
-      issues.push({ file: label, kind: 'redundant-reading', word: surface, reading });
+      issues.push({
+        file: label,
+        kind: 'redundant-reading',
+        word: surface,
+        reading
+      });
       continue;
     }
     // A digit is spelled out in the reading (2階 -> にかい), so it cannot be rebuilt from ruby.
@@ -160,27 +202,44 @@ function scanChunk(chunk, label) {
     }
     const contrastsNanReadings = pattern.includes('なん') && pattern.includes('なに');
     if (/なん./.test(pattern) && !contrastsNanReadings) {
-      issues.push({ file: label, kind: 'pattern-kana', pattern });
-    }
-    const miss = misses(markup);
-    if (miss.length) issues.push({ file: label, kind: 'pattern-no-ruby', pattern, miss });
-  }
-
-  // Grammar titles and explanations quote Japanese inside Vietnamese prose.
-  for (const m of chunk.matchAll(new RegExp(`\\b(explanation|title):\\s*${STRING}`, 'g'))) {
-    const markup = unescape(m[2]);
-    if (parseMarkup(markup).malformed) {
-      malformed(m[1], markup.slice(0, 100));
-      continue;
-    }
-    const miss = misses(markup);
-    if (miss.length && m[1] === 'explanation') {
       issues.push({
         file: label,
-        kind: 'explanation-ruby-mismatch',
-        text: parseMarkup(markup).text.slice(0, 100),
+        kind: 'pattern-kana',
+        pattern
+      });
+    }
+    const miss = misses(markup);
+    if (miss.length)
+      issues.push({
+        file: label,
+        kind: 'pattern-no-ruby',
+        pattern,
         miss
       });
+  }
+
+  // Grammar titles and explanations quote Japanese inside Vietnamese and English prose.
+  for (const m of chunk.matchAll(
+    new RegExp(
+      `\\b(explanation|title):\\s*(?:${STRING}|\\{\\s*vi:\\s*${STRING},\\s*en:\\s*${STRING}\\s*\\})`,
+      'g'
+    )
+  )) {
+    for (const literal of m.slice(2).filter(Boolean)) {
+      const markup = unescape(literal);
+      if (parseMarkup(markup).malformed) {
+        malformed(m[1], markup.slice(0, 100));
+        continue;
+      }
+      const miss = misses(markup);
+      if (miss.length && m[1] === 'explanation') {
+        issues.push({
+          file: label,
+          kind: 'explanation-ruby-mismatch',
+          text: parseMarkup(markup).text.slice(0, 100),
+          miss
+        });
+      }
     }
   }
 
@@ -284,7 +343,7 @@ function splitIrregular(markup) {
 
 for (const file of [
   ...walkTs('src/constants/courses'),
-  ...walkTs('src/app/kanji-n5'),
+  ...walkTs('src/features/kanji-n5'),
   ...walkTs('src/constants/mock-tests'),
   ...walkTs('src/constants/listening')
 ]) {
@@ -299,24 +358,41 @@ for (const file of [
     if (!markup.includes('{')) continue;
     const { segments, malformed } = parseMarkup(markup);
     if (malformed && /\{[^{}]*\|/.test(markup)) {
-      all.push({ file, kind: 'markup-malformed', text: markup.slice(0, 100) });
+      all.push({
+        file,
+        kind: 'markup-malformed',
+        text: markup.slice(0, 100)
+      });
     }
     // The mock tests keep the printed ３{日|か}, like the real paper.
     if (!file.includes('mock-tests')) {
       for (const text of splitIrregular(markup)) {
-        all.push({ file, kind: 'split-number', text });
+        all.push({
+          file,
+          kind: 'split-number',
+          text
+        });
       }
     }
     // Minutes are ぷん after 1, 3, 4, 6, 8, 0 and ふん after 2, 5, 7, 9.
     for (const [, digit, reading] of markup.matchAll(/([0-9０-９])\{分\|([ふぷ]ん)\}/g)) {
       if ((/[2579２５７９]/.test(digit) ? 'ふん' : 'ぷん') !== reading) {
-        all.push({ file, kind: 'minute-reading', text: markup.slice(0, 100) });
+        all.push({
+          file,
+          kind: 'minute-reading',
+          text: markup.slice(0, 100)
+        });
       }
     }
     for (const { base, reading } of segments) {
       const chars = [...base].filter((char) => needsRuby.test(char));
       if (chars.length > 1 && !JUKUJIKUN.has(base)) {
-        all.push({ file, kind: 'compound-segment', base, reading });
+        all.push({
+          file,
+          kind: 'compound-segment',
+          base,
+          reading
+        });
       }
     }
   }

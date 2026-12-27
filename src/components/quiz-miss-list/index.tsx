@@ -131,7 +131,13 @@ function ChoiceRun({ choice }: ChoiceRunProps) {
         <MissPart part={choice} />
       </Box>
       {choice.note && (
-        <Box component="span" sx={{ color: 'text.secondary', fontWeight: 400 }}>
+        <Box
+          component="span"
+          sx={{
+            color: 'text.secondary',
+            fontWeight: 400
+          }}
+        >
           {` (${choice.note})`}
         </Box>
       )}
@@ -159,24 +165,47 @@ function MissListBody({ misses, title, onSave, onSaveAll }: MissListBodyProps) {
   const { t } = useTranslation();
 
   return (
-    <Box sx={{ width: '100%', mt: 1, textAlign: 'left' }}>
+    <Box
+      sx={{
+        width: '100%',
+        mt: 1,
+        textAlign: 'left'
+      }}
+    >
       <Box
         sx={{
           display: 'flex',
           alignItems: 'baseline',
           columnGap: 1,
           mb: 1.5,
-          flexWrap: { xs: 'wrap', md: 'nowrap' }
+          flexWrap: {
+            xs: 'wrap',
+            md: 'nowrap'
+          }
         }}
       >
-        <Typography component="h3" variant="body1" sx={{ fontWeight: 600, flexShrink: 0 }}>
+        <Typography
+          component="h3"
+          variant="body1"
+          sx={{
+            fontWeight: 600,
+            flexShrink: 0
+          }}
+        >
           {title ?? t('course.resultMisses')}
         </Typography>
         {onSaveAll && (
           <Box
             component="span"
             aria-hidden
-            sx={{ color: 'text.secondary', flexShrink: 0, display: { xs: 'none', md: 'inline' } }}
+            sx={{
+              color: 'text.secondary',
+              flexShrink: 0,
+              display: {
+                xs: 'none',
+                md: 'inline'
+              }
+            }}
           >
             |
           </Box>
@@ -188,7 +217,10 @@ function MissListBody({ misses, title, onSave, onSaveAll }: MissListBodyProps) {
               p: 0,
               minWidth: 0,
               minHeight: 0,
-              flexBasis: { xs: '100%', md: 'auto' },
+              flexBasis: {
+                xs: '100%',
+                md: 'auto'
+              },
               textTransform: 'none',
               fontWeight: 600,
               lineHeight: 'inherit',
@@ -202,7 +234,15 @@ function MissListBody({ misses, title, onSave, onSaveAll }: MissListBodyProps) {
           </Button>
         )}
       </Box>
-      <Stack component="ol" spacing={0} sx={{ m: 0, p: 0, listStyle: 'none' }}>
+      <Stack
+        component="ol"
+        spacing={0}
+        sx={{
+          m: 0,
+          p: 0,
+          listStyle: 'none'
+        }}
+      >
         {misses.map((miss, missIndex) => {
           const glyph = promptIsGlyph(miss.prompt);
           const canSave = Boolean(miss.card && onSave);
@@ -230,7 +270,13 @@ function MissListBody({ misses, title, onSave, onSaveAll }: MissListBodyProps) {
                 {missIndex + 1}.
               </Box>
               <Box sx={{ minWidth: 0 }}>
-                <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.5 }}>
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: 0.5
+                  }}
+                >
                   {iconOnPrompt && miss.card && onSave && (
                     <SaveMissIcon card={miss.card} onSave={onSave} />
                   )}
@@ -252,7 +298,14 @@ function MissListBody({ misses, title, onSave, onSaveAll }: MissListBodyProps) {
                     {miss.note}
                   </Typography>
                 )}
-                <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.5, flexWrap: 'wrap' }}>
+                <Box
+                  sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: 0.5,
+                    flexWrap: 'wrap'
+                  }}
+                >
                   <Typography variant="body1" component="span">
                     <Box component="span" sx={{ color: 'text.secondary' }}>
                       {t('course.resultAnswer')}:{' '}

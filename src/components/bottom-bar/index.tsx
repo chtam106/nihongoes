@@ -46,7 +46,10 @@ export function BottomBar({ children }: BottomBarProps) {
         sx={{
           position: 'fixed',
           bottom: 0,
-          left: { xs: 0, md: DRAWER_WIDTH },
+          left: {
+            xs: 0,
+            md: DRAWER_WIDTH
+          },
           right: 0,
           zIndex: 'appBar',
           bgcolor: 'background.paper',
@@ -58,7 +61,11 @@ export function BottomBar({ children }: BottomBarProps) {
           sx={{
             maxWidth: 1200,
             mx: 'auto',
-            px: { xs: 2, sm: 4, md: 6 },
+            px: {
+              xs: 2,
+              sm: 4,
+              md: 6
+            },
             py: 1,
             display: 'flex',
             alignItems: 'center',

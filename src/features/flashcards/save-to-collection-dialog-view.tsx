@@ -106,9 +106,22 @@ export function SaveToCollectionDialogView({
           <CloseIcon />
         </IconButton>
       </DialogTitle>
-      <DialogContent sx={{ px: 0, py: 0, userSelect: 'none' }}>
+      <DialogContent
+        sx={{
+          px: 0,
+          py: 0,
+          userSelect: 'none'
+        }}
+      >
         {customCollections.length === 0 && (
-          <Typography variant="body1" color="text.secondary" sx={{ px: 3, py: 1 }}>
+          <Typography
+            variant="body1"
+            color="text.secondary"
+            sx={{
+              px: 3,
+              py: 1
+            }}
+          >
             {t('flashcards.empty')}
           </Typography>
         )}
@@ -141,7 +154,11 @@ export function SaveToCollectionDialogView({
               />
               <Typography
                 component="span"
-                sx={{ fontWeight: 600, minWidth: 0, overflowWrap: 'break-word' }}
+                sx={{
+                  fontWeight: 600,
+                  minWidth: 0,
+                  overflowWrap: 'break-word'
+                }}
               >
                 {collection.name}
               </Typography>
@@ -149,7 +166,13 @@ export function SaveToCollectionDialogView({
           );
         })}
       </DialogContent>
-      <DialogActions sx={{ px: 2, py: 1.5, justifyContent: 'flex-start' }}>
+      <DialogActions
+        sx={{
+          px: 2,
+          py: 1.5,
+          justifyContent: 'flex-start'
+        }}
+      >
         {!creating && (
           <Button
             startIcon={<AddIcon />}
@@ -163,10 +186,16 @@ export function SaveToCollectionDialogView({
           <Box
             sx={{
               display: 'flex',
-              flexDirection: { xs: 'column', sm: 'row' },
+              flexDirection: {
+                xs: 'column',
+                sm: 'row'
+              },
               gap: 1,
               width: '100%',
-              alignItems: { xs: 'stretch', sm: 'center' }
+              alignItems: {
+                xs: 'stretch',
+                sm: 'center'
+              }
             }}
           >
             <TextField
@@ -187,7 +216,10 @@ export function SaveToCollectionDialogView({
               variant="contained"
               onClick={handleCreate}
               disabled={!name.trim()}
-              sx={{ textTransform: 'none', flexShrink: 0 }}
+              sx={{
+                textTransform: 'none',
+                flexShrink: 0
+              }}
             >
               {t('flashcards.create')}
             </Button>

@@ -4,18 +4,19 @@ import { Box, Divider, Typography } from '@mui/material';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { WordCard, type BookWord } from './word-card.tsx';
 
-export type LookupKanji = {
+export type LookupKanji<T = string> = {
   char: string;
-  hanViet: string;
-  meanings: readonly string[];
+  /** Vietnamese page only. */
+  hanViet?: string;
+  meanings: readonly T[];
   kun: readonly string[];
   /** Only readings a word on the page uses; empty leaves the row out. */
   on: readonly string[];
-  words: readonly BookWord[];
+  words: readonly BookWord<T>[];
   /** Words this unit does not teach. */
-  extraWords?: readonly BookWord[];
+  extraWords?: readonly BookWord<T>[];
   /** Why a word is read in an unexpected way. */
-  note?: string;
+  note?: T;
 };
 
 type LookupWordsProps = {
@@ -25,7 +26,13 @@ type LookupWordsProps = {
 /** Small word cards, two in a row. */
 function LookupWords({ items }: LookupWordsProps) {
   return (
-    <Box sx={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: 1 }}>
+    <Box
+      sx={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(2, 1fr)',
+        gap: 1
+      }}
+    >
       {items.map((item) => (
         <WordCard key={item.word} {...item} compact />
       ))}
@@ -40,7 +47,13 @@ type ReadingRowProps = {
 
 function ReadingRow({ label, readings }: ReadingRowProps) {
   return (
-    <Box sx={{ display: 'grid', gridTemplateColumns: '6.5rem 1fr', columnGap: 1.5 }}>
+    <Box
+      sx={{
+        display: 'grid',
+        gridTemplateColumns: '6.5rem 1fr',
+        columnGap: 1.5
+      }}
+    >
       <Typography color="text.secondary">{label}</Typography>
       <Typography lang="ja">{readings.join('、')}</Typography>
     </Box>
@@ -67,21 +80,69 @@ export function KanjiLookup({ entries, firstNumber }: KanjiLookupProps) {
       {entries.map((entry, index) => (
         <Box
           key={entry.char}
-          sx={{ border: 1, borderColor: 'divider', borderRadius: 2, p: 2, minWidth: 0 }}
+          sx={{
+            border: 1,
+            borderColor: 'divider',
+            borderRadius: 2,
+            p: 2,
+            minWidth: 0
+          }}
         >
-          <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
-            <Box lang="ja" sx={{ fontSize: '3rem', lineHeight: 1.1, flexShrink: 0 }}>
+          <Box
+            sx={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: 2
+            }}
+          >
+            <Box
+              lang="ja"
+              sx={{
+                fontSize: '3rem',
+                lineHeight: 1.1,
+                flexShrink: 0
+              }}
+            >
               {entry.char}
             </Box>
-            <Box sx={{ flex: 1, minWidth: 0 }}>
-              <Typography sx={{ fontWeight: 700, lineHeight: 1.4 }}>{entry.hanViet}</Typography>
-              <Typography sx={{ lineHeight: 1.4 }}>{entry.meanings.join(', ')}</Typography>
+            <Box
+              sx={{
+                flex: 1,
+                minWidth: 0
+              }}
+            >
+              {entry.hanViet && (
+                <Typography
+                  sx={{
+                    fontWeight: 700,
+                    lineHeight: 1.4
+                  }}
+                >
+                  {entry.hanViet}
+                </Typography>
+              )}
+              <Typography
+                sx={{
+                  fontWeight: entry.hanViet ? 400 : 700,
+                  lineHeight: 1.4
+                }}
+              >
+                {entry.meanings.join(', ')}
+              </Typography>
             </Box>
             <Typography color="text.secondary" sx={{ alignSelf: 'flex-start' }}>
               {firstNumber + index}
             </Typography>
           </Box>
-          <Box sx={{ my: 1.5, py: 1, borderTop: 1, borderBottom: 1, borderColor: 'divider' }}>
+          <Box
+            sx={{
+              my: 1.5,
+              py: 1,
+              borderTop: 1,
+              borderBottom: 1,
+              borderColor: 'divider'
+            }}
+          >
             <ReadingRow label={t('kanjiN5.kunReading')} readings={entry.kun} />
             {entry.on.length > 0 && (
               <ReadingRow label={t('kanjiN5.onReading')} readings={entry.on} />
@@ -90,7 +151,12 @@ export function KanjiLookup({ entries, firstNumber }: KanjiLookupProps) {
           <LookupWords items={entry.words} />
           {entry.extraWords && (
             <>
-              <Divider sx={{ borderStyle: 'dashed', my: 1.5 }} />
+              <Divider
+                sx={{
+                  borderStyle: 'dashed',
+                  my: 1.5
+                }}
+              />
               <LookupWords items={entry.extraWords} />
             </>
           )}

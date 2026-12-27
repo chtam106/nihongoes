@@ -105,11 +105,23 @@ export function AccountButton() {
         open={Boolean(anchorEl)}
         anchorEl={anchorEl}
         onClose={close}
-        anchorOrigin={{ vertical: 'bottom', horizontal: 'right' }}
-        transformOrigin={{ vertical: 'top', horizontal: 'right' }}
+        anchorOrigin={{
+          vertical: 'bottom',
+          horizontal: 'right'
+        }}
+        transformOrigin={{
+          vertical: 'top',
+          horizontal: 'right'
+        }}
       >
         {!signedIn && (
-          <Stack spacing={2} sx={{ p: 2, width: MENU_WIDTH }}>
+          <Stack
+            spacing={2}
+            sx={{
+              p: 2,
+              width: MENU_WIDTH
+            }}
+          >
             <Typography variant="body1" sx={{ fontWeight: 600 }}>
               {t('account.signInTitle')}
             </Typography>
@@ -136,23 +148,47 @@ export function AccountButton() {
 
         {signedIn && (
           <Box sx={{ width: MENU_WIDTH }}>
-            <Stack direction="row" spacing={1.5} sx={{ alignItems: 'center', p: 2 }}>
+            <Stack
+              direction="row"
+              spacing={1.5}
+              sx={{
+                alignItems: 'center',
+                p: 2
+              }}
+            >
               <Avatar
                 src={avatar ?? undefined}
                 alt=""
                 slotProps={{ img: { referrerPolicy: 'no-referrer' } }}
-                sx={{ width: 40, height: 40, bgcolor: 'primary.main' }}
+                sx={{
+                  width: 40,
+                  height: 40,
+                  bgcolor: 'primary.main'
+                }}
               >
                 {(email ?? '?').charAt(0).toUpperCase()}
               </Avatar>
               <Box sx={{ minWidth: 0 }}>
-                <Typography variant="body1" sx={{ fontWeight: 600, overflowWrap: 'anywhere' }}>
+                <Typography
+                  variant="body1"
+                  sx={{
+                    fontWeight: 600,
+                    overflowWrap: 'anywhere'
+                  }}
+                >
                   {email}
                 </Typography>
               </Box>
             </Stack>
             {status === 'error' && (
-              <Typography variant="body1" color="error" sx={{ px: 2, pb: 2 }}>
+              <Typography
+                variant="body1"
+                color="error"
+                sx={{
+                  px: 2,
+                  pb: 2
+                }}
+              >
                 {signOutFailed ? t('account.signOutFailed') : t('account.error')}
               </Typography>
             )}

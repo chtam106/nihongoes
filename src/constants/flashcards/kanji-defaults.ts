@@ -11,7 +11,9 @@ import {
   isSingleKanjiWord,
   standaloneKanjiReading
 } from '@/constants/kanji/index.ts';
-import { kanjiTracks } from '@/constants/kanji/tracks.ts';
+import { COLLECTION_NAMES } from '@/constants/flashcards/light-defaults.ts';
+import { kanjiTracksIn } from '@/constants/kanji/tracks.ts';
+import { perLocale, type Locale } from '@/i18n/locale.ts';
 import { kanjiPartsAskText, kanjiReadingsAskContext } from '@/features/flashcards/study-menu.ts';
 import type { RubySegment } from '@/types/course.ts';
 import type { KanjiExample } from '@/types/kanji.ts';
@@ -42,7 +44,10 @@ function exampleWordCard(example: KanjiExample): ResolvableFlashcard | null {
 
   const ruby: RubySegment[] = example.parts
     .filter((part) => HAS_KANJI.test(part.text))
-    .map((part) => ({ base: part.text, reading: part.reading }));
+    .map((part) => ({
+      base: part.text,
+      reading: part.reading
+    }));
 
   return {
     id,
@@ -66,106 +71,108 @@ function readingOf(kunyomi: string[], onyomi: string[], fallback: string) {
   return reading.replace(/\./g, '');
 }
 
-let cached: KanjiGradeFlashcards | null = null;
-
 /**
  * SERVER ONLY. One built-in collection per kanji lesson (elementary grades 1-6
  * and Kanken levels 4, 3, pre-2, 2).
  * Import this from server `page.tsx` files and pass the result as props.
  * Do not import it from a client component: it pulls in `lessons.ts`.
  */
-export function getKanjiGradeFlashcards(): KanjiGradeFlashcards {
-  if (!cached) {
-    const collections: DefaultCollection[] = [];
-    const cards: ResolvableFlashcard[] = [];
-    const words = new Map<string, ResolvableFlashcard>();
-    const relatedCardIds: Record<string, string[]> = {};
+export const getKanjiGradeFlashcards = perLocale((locale): KanjiGradeFlashcards => {
+  const collections: DefaultCollection[] = [];
+  const cards: ResolvableFlashcard[] = [];
+  const words = new Map<string, ResolvableFlashcard>();
+  const relatedCardIds: Record<string, string[]> = {};
 
-    for (const track of kanjiTracks) {
-      if (!track.slug.startsWith('grade-') && !track.slug.startsWith('kanken-')) {
-        continue;
-      }
+  for (const track of kanjiTracksIn(locale)) {
+    if (!track.slug.startsWith('grade-') && !track.slug.startsWith('kanken-')) {
+      continue;
+    }
 
-      for (const lesson of track.lessons) {
-        const collectionCards: FlashcardCard[] = [];
-        const seen = new Set<string>();
+    for (const lesson of track.lessons) {
+      const collectionCards: FlashcardCard[] = [];
+      const seen = new Set<string>();
 
-        for (const entry of lesson.kanji) {
-          const id = `kanji:${track.slug}:${entry.char}`;
-          const card = flashcardCard(id);
+      for (const entry of lesson.kanji) {
+        const id = `kanji:${track.slug}:${entry.char}`;
+        const card = flashcardCard(id);
 
-          if (!card || seen.has(id)) {
-            continue;
-          }
-
-          seen.add(id);
-          // A kanji that is also a word on its own shows only that word card, so the deck has no duplicate.
-          const standalone = standaloneKanjiReading(entry);
-
-          if (!standalone) {
-            collectionCards.push(card);
-          }
-
-          const related: string[] = [];
-
-          for (const example of entry.examples) {
-            const wordCard = exampleWordCard(example);
-
-            if (wordCard && !related.includes(wordCard.id)) {
-              related.push(wordCard.id);
-              words.set(wordCard.id, wordCard);
-
-              // The lesson's flashcards mix the example words in with its kanji.
-              if (!seen.has(wordCard.id)) {
-                seen.add(wordCard.id);
-                collectionCards.push({ id: wordCard.id, type: wordCard.type });
-              }
-            }
-          }
-
-          relatedCardIds[id] = related;
-          // As a word it shows and reads that word's reading (本: ほん, not もと).
-          const reading = standalone ?? readingOf(entry.kunyomi, entry.onyomi, entry.char);
-          const readings = kanjiReadingsAskContext(entry.onyomi, entry.kunyomi);
-          cards.push({
-            id,
-            type: card.type,
-            item: {
-              kanji: entry.char,
-              kana: reading,
-              ...(!standalone && { notAWord: true as const }),
-              meaning: formatKanjiMeaning(entry.meaning),
-              askParts: kanjiPartsAskText(entry.parts),
-              askOnyomi: readings.onyomi,
-              askKunyomi: readings.kunyomi
-            }
-          });
-        }
-
-        if (collectionCards.length === 0) {
+        if (!card || seen.has(id)) {
           continue;
         }
 
-        collections.push({
-          id: `default-${track.slug}-${lesson.id}`,
-          name: `${track.name} | Bài ${lesson.number}: ${lesson.title}`,
-          cards: collectionCards
+        seen.add(id);
+        // A kanji that is also a word on its own shows only that word card, so the deck has no duplicate.
+        const standalone = standaloneKanjiReading(entry);
+
+        if (!standalone) {
+          collectionCards.push(card);
+        }
+
+        const related: string[] = [];
+
+        for (const example of entry.examples) {
+          const wordCard = exampleWordCard(example);
+
+          if (wordCard && !related.includes(wordCard.id)) {
+            related.push(wordCard.id);
+            words.set(wordCard.id, wordCard);
+
+            // The lesson's flashcards mix the example words in with its kanji.
+            if (!seen.has(wordCard.id)) {
+              seen.add(wordCard.id);
+              collectionCards.push({
+                id: wordCard.id,
+                type: wordCard.type
+              });
+            }
+          }
+        }
+
+        relatedCardIds[id] = related;
+        // As a word it shows and reads that word's reading (本: ほん, not もと).
+        const reading = standalone ?? readingOf(entry.kunyomi, entry.onyomi, entry.char);
+        const readings = kanjiReadingsAskContext(entry.onyomi, entry.kunyomi);
+        cards.push({
+          id,
+          type: card.type,
+          item: {
+            kanji: entry.char,
+            kana: reading,
+            ...(!standalone && { notAWord: true as const }),
+            meaning: formatKanjiMeaning(entry.meaning),
+            askParts: kanjiPartsAskText(entry.parts, locale),
+            askOnyomi: readings.onyomi,
+            askKunyomi: readings.kunyomi
+          }
         });
       }
-    }
 
-    cached = { collections, cards, wordCards: [...words.values()], relatedCardIds };
+      if (collectionCards.length === 0) {
+        continue;
+      }
+
+      collections.push({
+        id: `default-${track.slug}-${lesson.id}`,
+        name: `${track.name} | ${COLLECTION_NAMES[locale].lesson} ${lesson.number}: ${lesson.title}`,
+        cards: collectionCards
+      });
+    }
   }
 
-  return cached;
-}
+  return {
+    collections,
+    cards,
+    wordCards: [...words.values()],
+    relatedCardIds
+  };
+});
 
 /**
  * SERVER ONLY. The example word cards of one built-in kanji collection, for its
  * collection page (none for any other collection).
  */
-export function kanjiWordCardsOf(collectionId: string): ResolvableFlashcard[] {
-  const { collections, wordCards } = getKanjiGradeFlashcards();
+export function kanjiWordCardsOf(collectionId: string, locale: Locale): ResolvableFlashcard[] {
+  const { collections, wordCards } = getKanjiGradeFlashcards(locale);
   const collection = collections.find((item) => item.id === collectionId);
 
   if (!collection) {

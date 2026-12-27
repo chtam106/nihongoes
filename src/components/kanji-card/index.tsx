@@ -1,5 +1,6 @@
 'use client';
 
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useState } from 'react';
 import { Box, Paper, Typography } from '@mui/material';
 import {
@@ -99,7 +100,14 @@ function ReadingRow({ label, readings }: ReadingRowProps) {
   return (
     <>
       <RowLabel>{label}</RowLabel>
-      <Box sx={{ display: 'flex', flexWrap: 'wrap', columnGap: 2, rowGap: 0.5 }}>
+      <Box
+        sx={{
+          display: 'flex',
+          flexWrap: 'wrap',
+          columnGap: 2,
+          rowGap: 0.5
+        }}
+      >
         {readings.map((reading, readingIndex) => (
           <Box
             component="span"
@@ -149,9 +157,28 @@ function RadicalTooltip({ radical, large = false }: RadicalTooltipProps) {
   const componentMeaning = formatRadicalComponentMeaning(radical);
 
   return (
-    <Box sx={{ display: 'flex', gap: large ? 2.5 : 1.5, alignItems: 'center' }}>
-      <Box sx={{ flexShrink: 0, textAlign: 'center', minWidth: large ? 72 : 44 }}>
-        <Typography lang="ja" sx={{ fontWeight: 600, fontSize: large ? 64 : 36, lineHeight: 1.1 }}>
+    <Box
+      sx={{
+        display: 'flex',
+        gap: large ? 2.5 : 1.5,
+        alignItems: 'center'
+      }}
+    >
+      <Box
+        sx={{
+          flexShrink: 0,
+          textAlign: 'center',
+          minWidth: large ? 72 : 44
+        }}
+      >
+        <Typography
+          lang="ja"
+          sx={{
+            fontWeight: 600,
+            fontSize: large ? 64 : 36,
+            lineHeight: 1.1
+          }}
+        >
           {radical.char}
         </Typography>
         {radical.variants && (
@@ -180,12 +207,20 @@ function RadicalTooltip({ radical, large = false }: RadicalTooltipProps) {
  * details on a click or tap (no link), and hovering it with a mouse shows the same.
  */
 function PartChips({ parts }: PartChipsProps) {
+  const locale = usePageLocale();
   const [open, setOpen] = useState<Radical | null>(null);
 
   return (
-    <Box sx={{ display: 'flex', flexWrap: 'wrap', columnGap: 2, rowGap: 0.5 }}>
+    <Box
+      sx={{
+        display: 'flex',
+        flexWrap: 'wrap',
+        columnGap: 2,
+        rowGap: 0.5
+      }}
+    >
       {parts.map((part, partIndex) => {
-        const radical = getPartRadical(part);
+        const radical = getPartRadical(part, locale);
         const color = COMPONENT_ROLE_COLORS[part.role];
         const hanViet = radical?.hanViet ?? part.hanViet;
         const label = hanViet ? capitalizeHanViet(hanViet) : null;
@@ -194,7 +229,14 @@ function PartChips({ parts }: PartChipsProps) {
         const chipSx = GLYPH_TEXT_SX;
         const content = (
           <>
-            <Box component="span" lang="ja" sx={{ fontWeight: 600, color }}>
+            <Box
+              component="span"
+              lang="ja"
+              sx={{
+                fontWeight: 600,
+                color
+              }}
+            >
               {part.char}
             </Box>
             {label && (
@@ -278,19 +320,31 @@ type KanjiCardProps = {
  */
 export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
   const { t } = useTranslation();
-  const meaningVi = splitKanjiMeaning(entry.meaning);
+  const locale = usePageLocale();
+  const meaning = splitKanjiMeaning(entry.meaning);
 
   return (
-    <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }]}>
+    <Paper
+      elevation={0}
+      sx={[
+        subtleSurfaceSx,
+        {
+          p: {
+            xs: 2,
+            md: 2.5
+          }
+        }
+      ]}
+    >
       {/* The card menu (right-click, long press) covers the main kanji box only, not the whole lesson block. */}
       <SaveableCard
         cardId={`kanji:${trackSlug}:${entry.char}`}
         cardType="kanji"
         askText={entry.char}
         askContext={{
-          meaning: meaningVi.meaning,
-          hanViet: meaningVi.hanViet ?? undefined,
-          parts: kanjiPartsAskText(sortedParts(entry)),
+          meaning: meaning.meaning,
+          hanViet: meaning.hanViet ?? undefined,
+          parts: kanjiPartsAskText(sortedParts(entry), locale),
           ...kanjiReadingsAskContext(entry.onyomi, entry.kunyomi)
         }}
       >
@@ -302,7 +356,10 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
               position: 'relative',
               p: 2,
               display: 'flex',
-              flexDirection: { xs: 'column', sm: 'row' },
+              flexDirection: {
+                xs: 'column',
+                sm: 'row'
+              },
               gap: 2,
               alignItems: 'center'
             }
@@ -329,16 +386,33 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
             lang="ja"
             sx={{
               flexShrink: 0,
-              width: { xs: 64, md: 112, lg: 136 },
+              width: {
+                xs: 64,
+                md: 112,
+                lg: 136
+              },
               textAlign: 'center',
               fontWeight: 600,
-              fontSize: { xs: 56, md: 80, lg: 104 },
+              fontSize: {
+                xs: 56,
+                md: 80,
+                lg: 104
+              },
               lineHeight: 1
             }}
           >
             {entry.char}
           </Typography>
-          <Box sx={{ width: { xs: '100%', sm: 'auto' }, flex: { sm: 1 }, minWidth: 0 }}>
+          <Box
+            sx={{
+              width: {
+                xs: '100%',
+                sm: 'auto'
+              },
+              flex: { sm: 1 },
+              minWidth: 0
+            }}
+          >
             <Box
               sx={{
                 display: 'grid',
@@ -389,14 +463,22 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
       <Typography
         variant="overline"
         color="text.secondary"
-        sx={{ display: 'block', mt: 2, mb: 0.5 }}
+        sx={{
+          display: 'block',
+          mt: 2,
+          mb: 0.5
+        }}
       >
         {t('kanji.examples')}
       </Typography>
       <Box
         sx={{
           display: 'grid',
-          gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)', md: 'repeat(3, 1fr)' },
+          gridTemplateColumns: {
+            xs: '1fr',
+            sm: 'repeat(2, 1fr)',
+            md: 'repeat(3, 1fr)'
+          },
           gap: 1
         }}
       >
@@ -419,7 +501,14 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
               cardType="vocab"
               askText={word}
               askContext={askContext}
-              sx={{ gridColumn: isLoneLastOnSmall ? { sm: '1 / -1', md: 'auto' } : undefined }}
+              sx={{
+                gridColumn: isLoneLastOnSmall
+                  ? {
+                      sm: '1 / -1',
+                      md: 'auto'
+                    }
+                  : undefined
+              }}
             >
               <SpeakableSurface
                 text={reading}
@@ -436,7 +525,11 @@ export function KanjiCard({ entry, index, trackSlug }: KanjiCardProps) {
                 <Typography
                   component="div"
                   lang="ja"
-                  sx={{ fontWeight: 600, fontSize: WORD_CARD_JA_FONT_SIZE, lineHeight: 1.3 }}
+                  sx={{
+                    fontWeight: 600,
+                    fontSize: WORD_CARD_JA_FONT_SIZE,
+                    lineHeight: 1.3
+                  }}
                 >
                   {renderKanjiExampleText(example.parts)}
                 </Typography>

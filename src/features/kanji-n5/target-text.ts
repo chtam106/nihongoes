@@ -10,7 +10,10 @@ export type TargetPiece = {
 export function splitTargets(markup: string): TargetPiece[] {
   return markup
     .split('__')
-    .map((text, index) => ({ text, target: index % 2 === 1 }))
+    .map((text, index) => ({
+      text,
+      target: index % 2 === 1
+    }))
     .filter((piece) => piece.text !== '');
 }
 

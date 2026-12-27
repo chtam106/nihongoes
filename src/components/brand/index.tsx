@@ -46,7 +46,11 @@ export function Brand({ showTagline = false, showLogo = true }: BrandProps) {
           <Typography
             component="span"
             lang="ja"
-            sx={{ fontSize: 22, fontWeight: 700, lineHeight: 1 }}
+            sx={{
+              fontSize: 22,
+              fontWeight: 700,
+              lineHeight: 1
+            }}
           >
             あ
           </Typography>
@@ -78,7 +82,10 @@ export function Brand({ showTagline = false, showLogo = true }: BrandProps) {
           <Typography
             variant="caption"
             color="text.secondary"
-            sx={{ display: 'block', lineHeight: 1.2 }}
+            sx={{
+              display: 'block',
+              lineHeight: 1.2
+            }}
             noWrap
           >
             {SLOGAN}

@@ -28,12 +28,22 @@ export function LastResultSummary({ path }: LastResultSummaryProps) {
     <Typography
       variant="body2"
       color="text.secondary"
-      sx={{ mt: 0.5, fontVariantNumeric: 'tabular-nums' }}
+      sx={{
+        mt: 0.5,
+        fontVariantNumeric: 'tabular-nums'
+      }}
     >
-      {t('mockTest.lastResult', { total: result.total, max: result.max })}{' '}
+      {t('mockTest.lastResult', {
+        total: result.total,
+        max: result.max
+      })}{' '}
       <Box
         component="span"
-        sx={{ fontWeight: 600, color: result.passed ? '#067a28' : pink[700], whiteSpace: 'nowrap' }}
+        sx={{
+          fontWeight: 600,
+          color: result.passed ? '#067a28' : pink[700],
+          whiteSpace: 'nowrap'
+        }}
       >
         {result.passed ? t('mockTest.passed') : t('mockTest.failed')}
       </Box>

@@ -8,6 +8,7 @@ function params(url: string) {
 describe('chatGptAsk', () => {
   it('names the word and gives the meaning on the card to compare', () => {
     const prompt = chatGptAsk('できます [道が～]', {
+      locale: 'vi',
       type: 'vocab',
       context: { meaning: 'được xây xong' }
     });
@@ -32,9 +33,17 @@ describe('openChatGpt', () => {
       return null;
     });
 
-    openChatGpt('鳥', { type: 'vocab', context: { meaning: 'chim' } });
+    openChatGpt('鳥', {
+      locale: 'vi',
+      type: 'vocab',
+      context: { meaning: 'chim' }
+    });
 
-    const options = { type: 'vocab', context: { meaning: 'chim' } } as const;
+    const options = {
+      locale: 'vi',
+      type: 'vocab',
+      context: { meaning: 'chim' }
+    } as const;
     expect(steps).toEqual([chatGptAsk('鳥', options), chatGptUrl('鳥', options)]);
     open.mockRestore();
   });
@@ -42,25 +51,39 @@ describe('openChatGpt', () => {
 
 describe('chatGptUrl', () => {
   it('carries the prompt in ?prompt=, not ?q=, which ChatGPT drops', () => {
-    const url = params(chatGptUrl('鳥', { type: 'vocab' }));
+    const url = params(
+      chatGptUrl('鳥', {
+        locale: 'vi',
+        type: 'vocab'
+      })
+    );
 
     expect(url.has('q')).toBe(false);
-    expect(url.get('prompt')).toBe(chatGptAsk('鳥', { type: 'vocab' }));
+    expect(url.get('prompt')).toBe(
+      chatGptAsk('鳥', {
+        locale: 'vi',
+        type: 'vocab'
+      })
+    );
   });
 });
 
 describe('googleTranslateUrl', () => {
   it('translates Japanese into the page language', () => {
-    const vi = params(googleTranslateUrl('私は学生です'));
+    const vi = params(googleTranslateUrl('私は学生です', 'vi'));
     expect(vi.get('sl')).toBe('ja');
     expect(vi.get('tl')).toBe('vi');
     expect(vi.get('text')).toBe('私は学生です');
 
-    expect(params(googleTranslateUrl('アメリカ')).get('tl')).toBe('vi');
+    expect(params(googleTranslateUrl('アメリカ', 'vi')).get('tl')).toBe('vi');
+  });
+
+  it('translates into English on an English page', () => {
+    expect(params(googleTranslateUrl('アメリカ', 'en')).get('tl')).toBe('en');
   });
 
   it('translates a meaning (no Japanese) into Japanese', () => {
-    const url = params(googleTranslateUrl('bạn, anh/chị'));
+    const url = params(googleTranslateUrl('bạn, anh/chị', 'vi'));
     expect(url.get('sl')).toBe('auto');
     expect(url.get('tl')).toBe('ja');
     expect(url.get('text')).toBe('bạn, anh/chị');

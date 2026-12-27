@@ -5,11 +5,13 @@ import { standaloneKanjiReading } from '@/constants/kanji/index.ts';
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
 
 const kanjiCard = (char: string) =>
-  getKanjiGradeFlashcards().cards.find((card) => card.id === `kanji:grade-1:${char}`)!;
+  getKanjiGradeFlashcards('vi').cards.find((card) => card.id === `kanji:grade-1:${char}`)!;
 
 describe('flashcardSpeech', () => {
   it('keeps every radical card silent', () => {
-    const radicals = getLightFlashcardDefaults().cards.filter((card) => card.type === 'radical');
+    const radicals = getLightFlashcardDefaults('vi').cards.filter(
+      (card) => card.type === 'radical'
+    );
 
     expect(radicals.length).toBeGreaterThan(0);
     expect(radicals.every((card) => flashcardSpeech(card) === null)).toBe(true);
@@ -25,8 +27,8 @@ describe('flashcardSpeech', () => {
   });
 
   it('still reads example words and kana', () => {
-    const { wordCards } = getKanjiGradeFlashcards();
-    const kana = getLightFlashcardDefaults().cards.find((card) => card.type === 'kana')!;
+    const { wordCards } = getKanjiGradeFlashcards('vi');
+    const kana = getLightFlashcardDefaults('vi').cards.find((card) => card.type === 'kana')!;
 
     expect(wordCards.every((card) => flashcardSpeech(card) === card.item.kana)).toBe(true);
     expect(flashcardSpeech(kana)).toBe(kana.item.kana);
@@ -36,13 +38,26 @@ describe('flashcardSpeech', () => {
 describe('standaloneKanjiReading', () => {
   it('gives the word reading, or null for a kanji that is no word on its own', () => {
     const example = (text: string, reading: string) => ({
-      parts: [{ text, reading }],
+      parts: [
+        {
+          text,
+          reading
+        }
+      ],
       meaning: ''
     });
 
-    expect(standaloneKanjiReading({ char: '本', examples: [example('本', 'ほん')] })).toBe('ほん');
     expect(
-      standaloneKanjiReading({ char: '学', examples: [example('学校', 'がっこう')] })
+      standaloneKanjiReading({
+        char: '本',
+        examples: [example('本', 'ほん')]
+      })
+    ).toBe('ほん');
+    expect(
+      standaloneKanjiReading({
+        char: '学',
+        examples: [example('学校', 'がっこう')]
+      })
     ).toBeNull();
   });
 });

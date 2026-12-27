@@ -30,9 +30,21 @@ describe('sanitizeFlashcardCollections', () => {
   it('drops malformed entries and duplicate ids', () => {
     expect(
       sanitizeFlashcardCollections([
-        { id: 'a', name: '  Verbs  ', cardIds: ['1:0', '1:0', 'nope', 3, '2:1'] },
-        { id: 'a', name: 'Again', cardIds: ['3:0'] },
-        { id: '', name: 'Blank', cardIds: [] },
+        {
+          id: 'a',
+          name: '  Verbs  ',
+          cardIds: ['1:0', '1:0', 'nope', 3, '2:1']
+        },
+        {
+          id: 'a',
+          name: 'Again',
+          cardIds: ['3:0']
+        },
+        {
+          id: '',
+          name: 'Blank',
+          cardIds: []
+        },
         { name: 'Missing id' },
         null
       ])
@@ -41,8 +53,14 @@ describe('sanitizeFlashcardCollections', () => {
         id: 'a',
         name: 'Verbs',
         cards: [
-          { id: '1:0', type: 'vocab' },
-          { id: '2:1', type: 'vocab' }
+          {
+            id: '1:0',
+            type: 'vocab'
+          },
+          {
+            id: '2:1',
+            type: 'vocab'
+          }
         ]
       }
     ]);
@@ -55,29 +73,57 @@ describe('sanitizeFlashcardCollections', () => {
           id: 'mix',
           name: 'Mix',
           cards: [
-            { id: 'kanji:grade-1:一', type: 'vocab' },
-            { id: 'radical:1', type: 'radical' },
-            { id: '1:8', type: 'phrase' }
+            {
+              id: 'kanji:grade-1:一',
+              type: 'vocab'
+            },
+            {
+              id: 'radical:1',
+              type: 'radical'
+            },
+            {
+              id: '1:8',
+              type: 'phrase'
+            }
           ]
         },
-        { id: 'old', name: 'Old', cardIds: ['kana:h:あ', '1:2'] }
+        {
+          id: 'old',
+          name: 'Old',
+          cardIds: ['kana:h:あ', '1:2']
+        }
       ])
     ).toEqual([
       {
         id: 'mix',
         name: 'Mix',
         cards: [
-          { id: 'kanji:grade-1:一', type: 'kanji' },
-          { id: 'radical:1', type: 'radical' },
-          { id: '1:8', type: 'phrase' }
+          {
+            id: 'kanji:grade-1:一',
+            type: 'kanji'
+          },
+          {
+            id: 'radical:1',
+            type: 'radical'
+          },
+          {
+            id: '1:8',
+            type: 'phrase'
+          }
         ]
       },
       {
         id: 'old',
         name: 'Old',
         cards: [
-          { id: 'kana:h:あ', type: 'kana' },
-          { id: '1:2', type: 'vocab' }
+          {
+            id: 'kana:h:あ',
+            type: 'kana'
+          },
+          {
+            id: '1:2',
+            type: 'vocab'
+          }
         ]
       }
     ]);
@@ -89,17 +135,37 @@ describe('sanitizeFlashcardCollections', () => {
 });
 
 describe('collection edits', () => {
-  const start = [{ id: 'a', name: 'Verbs', cards: [{ id: '1:0', type: 'vocab' as const }] }];
+  const start = [
+    {
+      id: 'a',
+      name: 'Verbs',
+      cards: [
+        {
+          id: '1:0',
+          type: 'vocab' as const
+        }
+      ]
+    }
+  ];
 
   it('toggles a card in and out', () => {
     const added = toggleCardInCollection(start, 'a', '1:1');
 
     expect(added[0]?.cards).toEqual([
-      { id: '1:0', type: 'vocab' },
-      { id: '1:1', type: 'vocab' }
+      {
+        id: '1:0',
+        type: 'vocab'
+      },
+      {
+        id: '1:1',
+        type: 'vocab'
+      }
     ]);
     expect(toggleCardInCollection(added, 'a', '1:0')[0]?.cards).toEqual([
-      { id: '1:1', type: 'vocab' }
+      {
+        id: '1:1',
+        type: 'vocab'
+      }
     ]);
   });
 
@@ -109,22 +175,55 @@ describe('collection edits', () => {
 
   it('adds or removes a set of cards', () => {
     const cards = [
-      { id: '1:1', type: 'vocab' as const },
-      { id: '1:2', type: 'phrase' as const },
-      { id: 'nope', type: 'vocab' as const }
+      {
+        id: '1:1',
+        type: 'vocab' as const
+      },
+      {
+        id: '1:2',
+        type: 'phrase' as const
+      },
+      {
+        id: 'nope',
+        type: 'vocab' as const
+      }
     ];
     const added = setCardsInCollection(start, 'a', cards, true);
 
     expect(added[0]?.cards).toEqual([
-      { id: '1:0', type: 'vocab' },
-      { id: '1:1', type: 'vocab' },
-      { id: '1:2', type: 'phrase' }
+      {
+        id: '1:0',
+        type: 'vocab'
+      },
+      {
+        id: '1:1',
+        type: 'vocab'
+      },
+      {
+        id: '1:2',
+        type: 'phrase'
+      }
     ]);
     expect(setCardsInCollection(added, 'a', cards, true)).toBe(added);
     expect(setCardsInCollection(added, 'a', cards, false)[0]?.cards).toEqual([
-      { id: '1:0', type: 'vocab' }
+      {
+        id: '1:0',
+        type: 'vocab'
+      }
     ]);
-    expect(setCardsInCollection(start, 'a', [{ id: 'nope', type: 'vocab' }], true)).toBe(start);
+    expect(
+      setCardsInCollection(
+        start,
+        'a',
+        [
+          {
+            id: 'nope',
+            type: 'vocab'
+          }
+        ],
+        true
+      )
+    ).toBe(start);
   });
 
   it('saves a highlighted phrase as one card and updates its meaning', () => {
@@ -133,7 +232,12 @@ describe('collection edits', () => {
 
     expect(card?.id).toMatch(/^clip:[0-9a-f]{16}$/);
     expect(same?.id).toBe(card?.id);
-    expect(card).toEqual({ id: card?.id, type: 'phrase', text: '猫', meaning: 'cat' });
+    expect(card).toEqual({
+      id: card?.id,
+      type: 'phrase',
+      text: '猫',
+      meaning: 'cat'
+    });
     expect(clipCard('猫', '   ')).toEqual({
       id: card?.id,
       type: 'phrase',
@@ -146,7 +250,14 @@ describe('collection edits', () => {
         {
           id: 'mine',
           name: 'Mine',
-          cards: [card, { id: 'clip:0123456789abcdef', type: 'phrase', text: '違う' }]
+          cards: [
+            card,
+            {
+              id: 'clip:0123456789abcdef',
+              type: 'phrase',
+              text: '違う'
+            }
+          ]
         }
       ],
       hidden: []
@@ -156,7 +267,13 @@ describe('collection edits', () => {
 
     const added = setCardsInCollection(start, 'a', [card!], true);
 
-    expect(added[0]?.cards).toEqual([{ id: '1:0', type: 'vocab' }, card]);
+    expect(added[0]?.cards).toEqual([
+      {
+        id: '1:0',
+        type: 'vocab'
+      },
+      card
+    ]);
     expect(setCardsInCollection(added, 'a', [card!], true)).toBe(added);
 
     const changed = setCardsInCollection(added, 'a', [same!], true);
@@ -169,14 +286,27 @@ describe('collection edits', () => {
         {
           id: 'default-hiragana',
           name: 'Hiragana',
-          cards: [{ id: 'kana:h:あ', type: 'kana' as const }]
+          cards: [
+            {
+              id: 'kana:h:あ',
+              type: 'kana' as const
+            }
+          ]
         },
-        { id: 'mine', name: 'Mine', cards: [] }
+        {
+          id: 'mine',
+          name: 'Mine',
+          cards: []
+        }
       ],
       hidden: ['default-hiragana']
     };
     const replaced = replaceCustomCollections(withBuiltin, [
-      { id: 'mine', name: 'Mine', cards: [card!] }
+      {
+        id: 'mine',
+        name: 'Mine',
+        cards: [card!]
+      }
     ]);
 
     expect(replaced.hidden).toEqual(['default-hiragana']);
@@ -188,24 +318,44 @@ describe('collection edits', () => {
     const next = createCollection(start, 'Review', {
       id: 'b',
       cards: [
-        { id: '2:0', type: 'vocab' },
-        { id: '2:1', type: 'phrase' }
+        {
+          id: '2:0',
+          type: 'vocab'
+        },
+        {
+          id: '2:1',
+          type: 'phrase'
+        }
       ]
     });
 
     expect(next[0]?.cards).toEqual([
-      { id: '2:0', type: 'vocab' },
-      { id: '2:1', type: 'phrase' }
+      {
+        id: '2:0',
+        type: 'vocab'
+      },
+      {
+        id: '2:1',
+        type: 'phrase'
+      }
     ]);
   });
 
   it('creates a collection with the current card', () => {
-    const next = createCollection(start, '  Food ', { id: 'b', cardId: '4:2' });
+    const next = createCollection(start, '  Food ', {
+      id: 'b',
+      cardId: '4:2'
+    });
 
     expect(next[0]).toEqual({
       id: 'b',
       name: 'Food',
-      cards: [{ id: '4:2', type: 'vocab' }]
+      cards: [
+        {
+          id: '4:2',
+          type: 'vocab'
+        }
+      ]
     });
   });
 
@@ -225,15 +375,25 @@ const hiraganaDefault: DefaultCollection = {
   id: 'default-hiragana',
   name: 'Bảng chữ cái Hiragana',
   cards: [
-    { id: 'kana:h:あ', type: 'kana' },
-    { id: 'kana:h:い', type: 'kana' }
+    {
+      id: 'kana:h:あ',
+      type: 'kana'
+    },
+    {
+      id: 'kana:h:い',
+      type: 'kana'
+    }
   ]
 };
 
 describe('built-in collections', () => {
   it('seeds an empty untitled custom collection when the store has none', () => {
     expect(resolveCollections(EMPTY_FLASHCARD_STORE, [])).toEqual([
-      { id: 'untitled', name: 'Untitled collection', cards: [] }
+      {
+        id: 'untitled',
+        name: 'Untitled collection',
+        cards: []
+      }
     ]);
     expect(resolveCollections(EMPTY_FLASHCARD_STORE, [])[0]?.name).toBe('Untitled collection');
     expect(
@@ -251,7 +411,13 @@ describe('built-in collections', () => {
     );
 
     expect(
-      resolveCollections({ overrides: [], hidden: ['default-hiragana'] }, [hiraganaDefault])
+      resolveCollections(
+        {
+          overrides: [],
+          hidden: ['default-hiragana']
+        },
+        [hiraganaDefault]
+      )
     ).toHaveLength(2);
 
     const resolved = resolveCollections(EMPTY_FLASHCARD_STORE, [hiraganaDefault]);
@@ -268,7 +434,12 @@ describe('built-in collections', () => {
     expect(stored.overrides[0]).toEqual({
       id: 'default-hiragana',
       name: '',
-      cards: [{ id: 'kana:h:い', type: 'kana' }]
+      cards: [
+        {
+          id: 'kana:h:い',
+          type: 'kana'
+        }
+      ]
     });
     expect(
       resolveCollections(stored, [hiraganaDefault]).find(
@@ -278,17 +449,36 @@ describe('built-in collections', () => {
   });
 
   it('reads an older collection list as custom collections', () => {
-    expect(sanitizeFlashcardStore([{ id: 'a', name: 'Verbs', cardIds: ['1:0'] }])).toEqual({
-      overrides: [{ id: 'a', name: 'Verbs', cards: [{ id: '1:0', type: 'vocab' }] }],
+    expect(
+      sanitizeFlashcardStore([
+        {
+          id: 'a',
+          name: 'Verbs',
+          cardIds: ['1:0']
+        }
+      ])
+    ).toEqual({
+      overrides: [
+        {
+          id: 'a',
+          name: 'Verbs',
+          cards: [
+            {
+              id: '1:0',
+              type: 'vocab'
+            }
+          ]
+        }
+      ],
       hidden: []
     });
   });
 
   it('seeds kana, per-lesson JLPT vocab, radicals, and per-lesson kanji tracks', () => {
-    const light = getLightFlashcardDefaults();
-    const kanji = getKanjiGradeFlashcards();
-    const n5Lessons = getCourse('n5').lessons.length;
-    const n4Lessons = getCourse('n4').lessons.length;
+    const light = getLightFlashcardDefaults('vi');
+    const kanji = getKanjiGradeFlashcards('vi');
+    const n5Lessons = getCourse('n5', 'vi').lessons.length;
+    const n4Lessons = getCourse('n4', 'vi').lessons.length;
 
     const hiragana = light.collections.find((collection) => collection.id === 'default-hiragana');
     const katakana = light.collections.find((collection) => collection.id === 'default-katakana');
@@ -364,7 +554,12 @@ describe('mergeFlashcardStores', () => {
             {
               id: 'mine',
               name: 'Local',
-              cards: [{ id: '1:0', type: 'vocab' }]
+              cards: [
+                {
+                  id: '1:0',
+                  type: 'vocab'
+                }
+              ]
             }
           ],
           hidden: ['default-a']
@@ -375,14 +570,25 @@ describe('mergeFlashcardStores', () => {
               id: 'mine',
               name: 'Drive',
               cards: [
-                { id: '1:1', type: 'vocab' },
-                { id: '1:0', type: 'phrase' }
+                {
+                  id: '1:1',
+                  type: 'vocab'
+                },
+                {
+                  id: '1:0',
+                  type: 'phrase'
+                }
               ]
             },
             {
               id: 'other',
               name: 'Only drive',
-              cards: [{ id: '2:0', type: 'vocab' }]
+              cards: [
+                {
+                  id: '2:0',
+                  type: 'vocab'
+                }
+              ]
             }
           ],
           hidden: ['default-b', 'default-a']
@@ -394,14 +600,25 @@ describe('mergeFlashcardStores', () => {
           id: 'mine',
           name: 'Local',
           cards: [
-            { id: '1:1', type: 'vocab' },
-            { id: '1:0', type: 'vocab' }
+            {
+              id: '1:1',
+              type: 'vocab'
+            },
+            {
+              id: '1:0',
+              type: 'vocab'
+            }
           ]
         },
         {
           id: 'other',
           name: 'Only drive',
-          cards: [{ id: '2:0', type: 'vocab' }]
+          cards: [
+            {
+              id: '2:0',
+              type: 'vocab'
+            }
+          ]
         }
       ],
       hidden: ['default-a', 'default-b']
@@ -412,7 +629,13 @@ describe('mergeFlashcardStores', () => {
     expect(
       mergeFlashcardStores(
         {
-          overrides: [{ id: 'default-n5-lesson-1', name: '   ', cards: [] }],
+          overrides: [
+            {
+              id: 'default-n5-lesson-1',
+              name: '   ',
+              cards: []
+            }
+          ],
           hidden: []
         },
         {
@@ -420,7 +643,12 @@ describe('mergeFlashcardStores', () => {
             {
               id: 'default-n5-lesson-1',
               name: 'Renamed',
-              cards: [{ id: '1:0', type: 'vocab' }]
+              cards: [
+                {
+                  id: '1:0',
+                  type: 'vocab'
+                }
+              ]
             }
           ],
           hidden: []
@@ -428,7 +656,12 @@ describe('mergeFlashcardStores', () => {
       ).overrides[0]
     ).toMatchObject({
       name: 'Renamed',
-      cards: [{ id: '1:0', type: 'vocab' }]
+      cards: [
+        {
+          id: '1:0',
+          type: 'vocab'
+        }
+      ]
     });
   });
 });
@@ -481,13 +714,16 @@ describe('reviewKindOf', () => {
 
 describe('kanji example word cards', () => {
   it('stores each kanji example word as a vocab card tied to its kanji', () => {
-    const { wordCards, relatedCardIds } = getKanjiGradeFlashcards();
+    const { wordCards, relatedCardIds } = getKanjiGradeFlashcards('vi');
     const related = relatedCardIds['kanji:grade-1:一'];
 
     expect(related.length).toBeGreaterThan(0);
 
     for (const id of related) {
-      expect(flashcardCard(id)).toEqual({ id, type: 'vocab' });
+      expect(flashcardCard(id)).toEqual({
+        id,
+        type: 'vocab'
+      });
       expect(reviewKindOf(id)).toBe('kanji');
     }
 
@@ -500,14 +736,17 @@ describe('kanji example word cards', () => {
 
 describe('radical variant cards', () => {
   it('gives each variant form its own card in its radical block', () => {
-    const { collections, cards } = getLightFlashcardDefaults();
+    const { collections, cards } = getLightFlashcardDefaults('vi');
     const block = collections.find((collection) =>
       collection.cards.some((card) => card.id === 'radical:9')
     );
     const ids = block?.cards.map((card) => card.id) ?? [];
     const person = ids.indexOf('radical:9');
 
-    expect(flashcardCard('radical:9:亻')).toEqual({ id: 'radical:9:亻', type: 'radical' });
+    expect(flashcardCard('radical:9:亻')).toEqual({
+      id: 'radical:9:亻',
+      type: 'radical'
+    });
     expect(ids[person + 1]).toBe('radical:9:亻');
     expect(cards.find((card) => card.id === 'radical:9:亻')?.item).toMatchObject({
       kana: '亻',
@@ -517,19 +756,40 @@ describe('radical variant cards', () => {
 });
 
 describe('mergeFlashcardStores against the last sync', () => {
-  const vocab = (id: string) => ({ id, type: 'vocab' as const });
+  const vocab = (id: string) => ({
+    id,
+    type: 'vocab' as const
+  });
   const base = {
     overrides: [
-      { id: 'a', name: 'A', cards: [vocab('1:0'), vocab('1:1')] },
-      { id: 'b', name: 'B', cards: [vocab('2:0')] }
+      {
+        id: 'a',
+        name: 'A',
+        cards: [vocab('1:0'), vocab('1:1')]
+      },
+      {
+        id: 'b',
+        name: 'B',
+        cards: [vocab('2:0')]
+      }
     ],
     hidden: ['default-x']
   };
 
   it('keeps a collection deleted on this device deleted', () => {
-    const local = { overrides: [base.overrides[1]!], hidden: base.hidden };
+    const local = {
+      overrides: [base.overrides[1]!],
+      hidden: base.hidden
+    };
     const remote = {
-      overrides: [...base.overrides, { id: 'c', name: 'C', cards: [] }],
+      overrides: [
+        ...base.overrides,
+        {
+          id: 'c',
+          name: 'C',
+          cards: []
+        }
+      ],
       hidden: base.hidden
     };
 
@@ -541,10 +801,20 @@ describe('mergeFlashcardStores against the last sync', () => {
 
   it('keeps a collection deleted on the other device deleted', () => {
     const local = {
-      overrides: [...base.overrides, { id: 'd', name: 'D', cards: [] }],
+      overrides: [
+        ...base.overrides,
+        {
+          id: 'd',
+          name: 'D',
+          cards: []
+        }
+      ],
       hidden: base.hidden
     };
-    const remote = { overrides: [base.overrides[0]!], hidden: base.hidden };
+    const remote = {
+      overrides: [base.overrides[0]!],
+      hidden: base.hidden
+    };
 
     expect(mergeFlashcardStores(local, remote, base).overrides.map((item) => item.id)).toEqual([
       'a',
@@ -553,25 +823,54 @@ describe('mergeFlashcardStores against the last sync', () => {
   });
 
   it('keeps a collection deleted elsewhere when it was changed here since', () => {
-    const changed = { id: 'b', name: 'B', cards: [vocab('2:0'), vocab('2:1')] };
-    const local = { overrides: [base.overrides[0]!, changed], hidden: base.hidden };
-    const remote = { overrides: [base.overrides[0]!], hidden: base.hidden };
+    const changed = {
+      id: 'b',
+      name: 'B',
+      cards: [vocab('2:0'), vocab('2:1')]
+    };
+    const local = {
+      overrides: [base.overrides[0]!, changed],
+      hidden: base.hidden
+    };
+    const remote = {
+      overrides: [base.overrides[0]!],
+      hidden: base.hidden
+    };
 
     expect(mergeFlashcardStores(local, remote, base).overrides[1]).toEqual(changed);
   });
 
   it('applies card removals and additions from both sides, and a rename from either', () => {
     const local = {
-      overrides: [{ id: 'a', name: 'A', cards: [vocab('1:1'), vocab('1:2')] }, base.overrides[1]!],
+      overrides: [
+        {
+          id: 'a',
+          name: 'A',
+          cards: [vocab('1:1'), vocab('1:2')]
+        },
+        base.overrides[1]!
+      ],
       hidden: []
     };
     const remote = {
-      overrides: [{ id: 'a', name: 'Renamed', cards: [vocab('1:0'), vocab('1:1'), vocab('1:3')] }],
+      overrides: [
+        {
+          id: 'a',
+          name: 'Renamed',
+          cards: [vocab('1:0'), vocab('1:1'), vocab('1:3')]
+        }
+      ],
       hidden: ['default-x', 'default-y']
     };
 
     expect(mergeFlashcardStores(local, remote, base)).toEqual({
-      overrides: [{ id: 'a', name: 'Renamed', cards: [vocab('1:1'), vocab('1:2'), vocab('1:3')] }],
+      overrides: [
+        {
+          id: 'a',
+          name: 'Renamed',
+          cards: [vocab('1:1'), vocab('1:2'), vocab('1:3')]
+        }
+      ],
       hidden: ['default-y']
     });
   });

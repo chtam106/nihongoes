@@ -3,7 +3,7 @@
 import LibraryBooksOutlinedIcon from '@mui/icons-material/LibraryBooksOutlined';
 import MenuBookOutlinedIcon from '@mui/icons-material/MenuBookOutlined';
 import { Box, Stack, Typography } from '@mui/material';
-import { n5Reference } from '@/constants/courses/n5/reference/index.ts';
+import type { N5ReferenceContent } from '@/constants/courses/n5/reference/index.ts';
 import { coursePath } from '@/constants/courses/levels.ts';
 import { Heading } from '@/components/heading';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
@@ -13,9 +13,13 @@ import { ReferenceTableSectionView } from '@/features/course/reference/reference
 import { VerbGroupSection } from '@/features/course/reference/verb-tables';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
-export function N5ReferencePage() {
+type N5ReferencePageProps = {
+  /** In the language of the page. */
+  content: N5ReferenceContent;
+};
+
+export function N5ReferencePage({ content }: N5ReferencePageProps) {
   const { t } = useTranslation();
-  const content = n5Reference;
 
   return (
     <PageContainer bottomGutter>
@@ -23,7 +27,12 @@ export function N5ReferencePage() {
         <Box>
           <PageBreadcrumb
             title={content.title}
-            items={[{ label: 'JLPT N5', to: coursePath('n5') }]}
+            items={[
+              {
+                label: 'JLPT N5',
+                to: coursePath('n5')
+              }
+            ]}
           />
           <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
             {content.intro}
@@ -31,7 +40,14 @@ export function N5ReferencePage() {
         </Box>
 
         <Box id="columns">
-          <Stack direction="row" spacing={1} sx={{ alignItems: 'center', mb: 2 }}>
+          <Stack
+            direction="row"
+            spacing={1}
+            sx={{
+              alignItems: 'center',
+              mb: 2
+            }}
+          >
             <MenuBookOutlinedIcon color="primary" />
             <Heading component="h2">{t('course.referenceColumnsHeading')}</Heading>
           </Stack>
@@ -43,7 +59,14 @@ export function N5ReferencePage() {
         </Box>
 
         <Box id="appendix">
-          <Stack direction="row" spacing={1} sx={{ alignItems: 'center', mb: 2 }}>
+          <Stack
+            direction="row"
+            spacing={1}
+            sx={{
+              alignItems: 'center',
+              mb: 2
+            }}
+          >
             <LibraryBooksOutlinedIcon color="primary" />
             <Heading component="h2">{t('course.referenceAppendixHeading')}</Heading>
           </Stack>

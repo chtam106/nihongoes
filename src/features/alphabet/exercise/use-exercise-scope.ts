@@ -36,14 +36,20 @@ export function useExerciseScope(
   );
 
   const allRowsOption = useMemo<RowSelectOption>(
-    () => ({ value: ALL_ROWS_VALUE, label: t('exercise.allRows') }),
+    () => ({
+      value: ALL_ROWS_VALUE,
+      label: t('exercise.allRows')
+    }),
     [t]
   );
 
   // Same sentinel as "All rows" but, in the To picker once From is set, it
   // reads as "through the last row" rather than the whole set.
   const toLastOption = useMemo<RowSelectOption>(
-    () => ({ value: ALL_ROWS_VALUE, label: t('exercise.rowToLast') }),
+    () => ({
+      value: ALL_ROWS_VALUE,
+      label: t('exercise.rowToLast')
+    }),
     [t]
   );
 
@@ -116,14 +122,22 @@ export function useExerciseScope(
   const overviewScopeOptions = useMemo(() => getExerciseOverviewScopeOptions(t), [t]);
 
   const handleOverviewScopeChange = (value: ExerciseOverviewScope) => {
-    onSelectionChange({ overviewScope: value, rowFrom: '', rowTo: '' });
+    onSelectionChange({
+      overviewScope: value,
+      rowFrom: '',
+      rowTo: ''
+    });
   };
 
   const handleRowFromSelectChange = (event: SelectChangeEvent<string>) => {
     const value = event.target.value;
 
     if (value === ALL_ROWS_VALUE) {
-      onSelectionChange({ overviewScope, rowFrom: '', rowTo: '' });
+      onSelectionChange({
+        overviewScope,
+        rowFrom: '',
+        rowTo: ''
+      });
       return;
     }
 
@@ -146,11 +160,19 @@ export function useExerciseScope(
     const value = event.target.value;
 
     if (value === ALL_ROWS_VALUE) {
-      onSelectionChange({ overviewScope, rowFrom, rowTo: '' });
+      onSelectionChange({
+        overviewScope,
+        rowFrom,
+        rowTo: ''
+      });
       return;
     }
 
-    onSelectionChange({ overviewScope, rowFrom, rowTo: value as ExerciseRowScope });
+    onSelectionChange({
+      overviewScope,
+      rowFrom,
+      rowTo: value as ExerciseRowScope
+    });
   };
 
   return {

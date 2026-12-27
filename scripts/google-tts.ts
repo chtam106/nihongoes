@@ -75,7 +75,10 @@ function countCharacters(usagePath: string, voice: string, characters: number) {
     );
   }
 
-  usage[month] = { ...usage[month], [family]: (usage[month]?.[family] ?? 0) + characters };
+  usage[month] = {
+    ...usage[month],
+    [family]: (usage[month]?.[family] ?? 0) + characters
+  };
   writeFileSync(usagePath, `${JSON.stringify(usage, null, 2)}\n`);
 }
 
@@ -97,10 +100,16 @@ export async function googleSpeech(
 
     const response = await fetch(ENDPOINT, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+      headers: {
+        'Content-Type': 'application/json',
+        'x-goog-api-key': key
+      },
       body: JSON.stringify({
         input: { ssml },
-        voice: { languageCode: 'ja-JP', name: voice },
+        voice: {
+          languageCode: 'ja-JP',
+          name: voice
+        },
         audioConfig: { audioEncoding: 'LINEAR16' }
       })
     }).catch((error: unknown) => {

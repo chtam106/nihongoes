@@ -7,11 +7,26 @@ function renderNode(node: Parameters<typeof renderToStaticMarkup>[0]): string {
 }
 
 const yamadaJimushoRuby = [
-  { base: '山', reading: 'やま' },
-  { base: '田', reading: 'だ' },
-  { base: '事', reading: 'じ' },
-  { base: '務', reading: 'む' },
-  { base: '所', reading: 'しょ' }
+  {
+    base: '山',
+    reading: 'やま'
+  },
+  {
+    base: '田',
+    reading: 'だ'
+  },
+  {
+    base: '事',
+    reading: 'じ'
+  },
+  {
+    base: '務',
+    reading: 'む'
+  },
+  {
+    base: '所',
+    reading: 'しょ'
+  }
 ] as const;
 
 describe('renderJapaneseText', () => {
@@ -48,7 +63,14 @@ describe('renderJapaneseText', () => {
 
   it('colors a lone ruby segment with the default blue tone', () => {
     const rendered = renderNode(
-      <>{renderJapaneseText('日本語', [{ base: '日', reading: 'に' }])}</>
+      <>
+        {renderJapaneseText('日本語', [
+          {
+            base: '日',
+            reading: 'に'
+          }
+        ])}
+      </>
     );
 
     expect(rendered).toContain('<ruby lang="ja">日<rt style="color:#0072b2">に</rt></ruby>');
@@ -59,8 +81,14 @@ describe('renderJapaneseText', () => {
     const rendered = renderNode(
       <>
         {renderJapaneseText('定規', [
-          { base: '定', reading: 'じょう' },
-          { base: '規', reading: 'ぎ' }
+          {
+            base: '定',
+            reading: 'じょう'
+          },
+          {
+            base: '規',
+            reading: 'ぎ'
+          }
         ])}
       </>
     );
@@ -73,8 +101,14 @@ describe('renderJapaneseText', () => {
     const rendered = renderNode(
       <>
         {renderJapaneseText('日本人', [
-          { base: '日', reading: 'に' },
-          { base: '人', reading: 'じん' }
+          {
+            base: '日',
+            reading: 'に'
+          },
+          {
+            base: '人',
+            reading: 'じん'
+          }
         ])}
       </>
     );
@@ -100,7 +134,14 @@ describe('renderJapaneseText', () => {
 
   it('renders plain kana when a ruby segment does not match', () => {
     const rendered = renderNode(
-      <>{renderJapaneseText('こんにちは', [{ base: '今', reading: 'こん' }])}</>
+      <>
+        {renderJapaneseText('こんにちは', [
+          {
+            base: '今',
+            reading: 'こん'
+          }
+        ])}
+      </>
     );
 
     expect(rendered).toBe('<span lang="ja">こんにちは</span>');

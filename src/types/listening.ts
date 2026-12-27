@@ -28,11 +28,11 @@ export type ListeningSpeaker = {
   voice: number;
 };
 
-export type ListeningLine = {
+export type ListeningLine<T = string> = {
   speakerId: string;
   /** Written like the real paper's reading texts: N5 kanji with furigana, words spaced. */
   ja: RubyText;
-  translation: string;
+  translation: T;
   /** Guides the test taker (an instruction, the example's scene, question and answer): the player shows what it says. */
   guide?: boolean;
   /** Silence after this line in place of the usual pause (the answer time of a JLPT question). */
@@ -66,14 +66,14 @@ export type ListeningDrill = {
   partStarts: number[];
 };
 
-export type ListeningExercise = {
+export type ListeningExercise<T = string> = {
   id: string;
   kind: ListeningKind;
-  title: string;
+  title: T;
   /** Where and who: shown before listening, like the scene a test gives. */
-  intro: string;
+  intro: T;
   speakers: ListeningSpeaker[];
-  lines: ListeningLine[];
+  lines: ListeningLine<T>[];
   /** Set on a JLPT question type (もんだい1-4), taken like the real test. */
   drill?: ListeningDrill;
   questions: ListeningQuestion[];

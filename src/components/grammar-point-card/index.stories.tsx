@@ -14,8 +14,14 @@ const meta = {
       title: 'A là B (câu khẳng định)',
       explanation: 'Dùng は để đánh dấu chủ đề và です để khẳng định một cách lịch sự.',
       examples: [
-        { ja: '私は学生です。', meaning: 'Tôi là học sinh.' },
-        { ja: 'これは本です。', meaning: 'Đây là quyển sách.' }
+        {
+          ja: '私は学生です。',
+          meaning: 'Tôi là học sinh.'
+        },
+        {
+          ja: 'これは本です。',
+          meaning: 'Đây là quyển sách.'
+        }
       ]
     }
   }
@@ -35,7 +41,12 @@ export const RedundantTitleHidden: Story = {
       title: 'どこ / どちら',
       explanation:
         'どこ hỏi nơi chốn. どちら lịch sự hơn và cũng hỏi được phương hướng hoặc địa điểm.',
-      examples: [{ ja: 'お手洗いは どこですか。', meaning: 'Nhà vệ sinh ở đâu?' }]
+      examples: [
+        {
+          ja: 'お手洗いは どこですか。',
+          meaning: 'Nhà vệ sinh ở đâu?'
+        }
+      ]
     }
   }
 };

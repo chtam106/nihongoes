@@ -14,17 +14,45 @@ export function LessonSectionNav({ lesson }: LessonSectionNavProps) {
   const { t } = useTranslation();
   const items = useMemo((): SectionNavItem[] => {
     return [
-      { id: 'vocab', label: t('course.vocabulary') },
+      {
+        id: 'vocab',
+        label: t('course.vocabulary')
+      },
       ...(lesson.phrases && lesson.phrases.length > 0
-        ? [{ id: 'phrases', label: t('course.phrasesHeading') }]
+        ? [
+            {
+              id: 'phrases',
+              label: t('course.phrasesHeading')
+            }
+          ]
         : []),
-      ...(lesson.grammar.length > 0 ? [{ id: 'grammar', label: t('course.grammar') }] : []),
+      ...(lesson.grammar.length > 0
+        ? [
+            {
+              id: 'grammar',
+              label: t('course.grammar')
+            }
+          ]
+        : []),
       ...(lesson.conversation && lesson.conversation.length > 0
-        ? [{ id: 'conversation', label: t('course.conversationHeading') }]
+        ? [
+            {
+              id: 'conversation',
+              label: t('course.conversationHeading')
+            }
+          ]
         : []),
-      { id: 'practice', label: t('course.practiceHeading') },
+      {
+        id: 'practice',
+        label: t('course.practiceHeading')
+      },
       ...(lesson.reference && lesson.reference.length > 0
-        ? [{ id: 'reference', label: t('course.referenceHeading') }]
+        ? [
+            {
+              id: 'reference',
+              label: t('course.referenceHeading')
+            }
+          ]
         : [])
     ];
   }, [lesson, t]);

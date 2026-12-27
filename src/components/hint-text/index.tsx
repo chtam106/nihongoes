@@ -14,7 +14,14 @@ export function HintText({ children, sx }: HintTextProps) {
   return (
     <Typography
       variant="body2"
-      sx={[{ color: 'text.secondary', fontSize: '0.8125rem', fontWeight: 500 }, ...sxOverrides]}
+      sx={[
+        {
+          color: 'text.secondary',
+          fontSize: '0.8125rem',
+          fontWeight: 500
+        },
+        ...sxOverrides
+      ]}
     >
       {children}
     </Typography>

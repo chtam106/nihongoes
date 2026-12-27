@@ -70,11 +70,17 @@ createServer((request, response) => {
       'Content-Range': `bytes ${start}-${end}/${size}`,
       'Content-Length': end - start + 1
     });
-    createReadStream(path, { start, end }).pipe(response);
+    createReadStream(path, {
+      start,
+      end
+    }).pipe(response);
 
     return;
   }
 
-  response.writeHead(200, { ...headers, 'Content-Length': size });
+  response.writeHead(200, {
+    ...headers,
+    'Content-Length': size
+  });
   createReadStream(path).pipe(response);
 }).listen(port, () => console.log(`VOICEVOX clips on http://localhost:${port}`));

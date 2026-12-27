@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { getAllCourseLessons, lessonGlossWords } from '@/constants/courses/index.ts';
-import { getKanjiTrack, kanjiGlossesFor, kanjiTracks } from './tracks.ts';
+import { getKanjiTrack, kanjiGlossesFor, kanjiTracksIn } from './tracks.ts';
 
 function exampleOf(track: string, char: string, word: string) {
-  const entry = getKanjiTrack(track)
+  const entry = getKanjiTrack(track, 'vi')
     ?.lessons.flatMap((lesson) => lesson.kanji)
     .find((kanji) => kanji.char === char);
 
@@ -19,10 +19,13 @@ describe('example word Hán-Việt', () => {
   });
 
   it('is known for every kanji-only word (add a missing kanji to EXTRA_HAN_VIET)', () => {
-    const missing = kanjiTracks
+    const missing = kanjiTracksIn('vi')
       .flatMap((track) => track.lessons.flatMap((lesson) => lesson.kanji))
       .flatMap((entry) => entry.examples)
-      .map((example) => ({ example, word: example.parts.map((part) => part.text).join('') }))
+      .map((example) => ({
+        example,
+        word: example.parts.map((part) => part.text).join('')
+      }))
       .filter(({ example, word }) => !/[\u3040-\u30ff]/.test(word) && !example.hanViet)
       .map(({ word }) => word);
 
@@ -30,7 +33,7 @@ describe('example word Hán-Việt', () => {
   });
 
   it('is left out when the word has kana', () => {
-    for (const lesson of getKanjiTrack('grade-1')?.lessons ?? []) {
+    for (const lesson of getKanjiTrack('grade-1', 'vi')?.lessons ?? []) {
       for (const entry of lesson.kanji) {
         for (const example of entry.examples) {
           const word = example.parts.map((part) => part.text).join('');
@@ -50,14 +53,18 @@ describe('example word kanji', () => {
 
     expect(example?.wordKanji?.map((kanji) => kanji.char)).toEqual(['学', '校']);
     expect(example?.wordKanji?.[1]).toEqual(
-      expect.objectContaining({ char: '校', hanViet: 'hiệu', meaning: expect.any(String) })
+      expect.objectContaining({
+        char: '校',
+        hanViet: 'hiệu',
+        meaning: expect.any(String)
+      })
     );
     expect(example?.wordKanji?.[1].meaning?.startsWith('hiệu - ')).toBe(true);
   });
 
   it('skips the iteration mark and repeats', () => {
     for (const track of ['grade-1', 'grade-2']) {
-      for (const lesson of getKanjiTrack(track)?.lessons ?? []) {
+      for (const lesson of getKanjiTrack(track, 'vi')?.lessons ?? []) {
         for (const entry of lesson.kanji) {
           for (const example of entry.examples) {
             const chars = (example.wordKanji ?? []).map((kanji) => kanji.char);
@@ -74,13 +81,13 @@ describe('example word kanji', () => {
 describe('word kanji list', () => {
   it('has a meaning for every kanji of an example or course word (add one to EXTRA_KANJI_MEANINGS)', () => {
     const words = [
-      ...kanjiTracks
+      ...kanjiTracksIn('vi')
         .flatMap((track) => track.lessons.flatMap((lesson) => lesson.kanji))
         .flatMap((entry) => entry.examples)
         .map((example) => example.parts.map((part) => part.text).join('')),
-      ...getAllCourseLessons().flatMap(({ lesson }) => lessonGlossWords(lesson))
+      ...getAllCourseLessons('vi').flatMap(({ lesson }) => lessonGlossWords(lesson))
     ];
-    const glosses = kanjiGlossesFor(words);
+    const glosses = kanjiGlossesFor(words, 'vi');
     const missing = [
       ...new Set(
         words.flatMap((word) =>

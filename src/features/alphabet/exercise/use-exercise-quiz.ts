@@ -22,7 +22,10 @@ function kanaCard(char: string): QuizMiss['card'] {
     return undefined;
   }
 
-  return { id: `kana:${katakana ? 'k' : 'h'}:${char}`, type: 'kana' };
+  return {
+    id: `kana:${katakana ? 'k' : 'h'}:${char}`,
+    type: 'kana'
+  };
 }
 
 function choiceMiss(question: QuizQuestion, questionNumber: number): QuizMiss | undefined {
@@ -39,7 +42,10 @@ function choiceMiss(question: QuizQuestion, questionNumber: number): QuizMiss | 
     return {
       id: String(questionNumber),
       prompt: [{ text: question.correctItem.romaji }],
-      answer: { text: question.correctItem.char, japanese: true },
+      answer: {
+        text: question.correctItem.char,
+        japanese: true
+      },
       card
     };
   }
@@ -47,15 +53,28 @@ function choiceMiss(question: QuizQuestion, questionNumber: number): QuizMiss | 
   if (question.mode === 'script-pair') {
     return {
       id: String(questionNumber),
-      prompt: [{ text: question.promptItem?.char ?? '', japanese: true }],
-      answer: { text: question.correctItem.char, japanese: true },
+      prompt: [
+        {
+          text: question.promptItem?.char ?? '',
+          japanese: true
+        }
+      ],
+      answer: {
+        text: question.correctItem.char,
+        japanese: true
+      },
       card
     };
   }
 
   return {
     id: String(questionNumber),
-    prompt: [{ text: question.correctItem.char, japanese: true }],
+    prompt: [
+      {
+        text: question.correctItem.char,
+        japanese: true
+      }
+    ],
     answer: { text: question.correctAnswers[0] ?? question.correctItem.romaji },
     card
   };
@@ -92,7 +111,10 @@ export function useExerciseQuiz({
   const [initialQuiz] = useState(() => {
     const session = createQuizSession(script, mode, scope, pairDirection);
 
-    return { session, question: session.next() };
+    return {
+      session,
+      question: session.next()
+    };
   });
   const sessionRef = useRef<QuizSession>(initialQuiz.session);
   const [total, setTotal] = useState(initialQuiz.session.total);

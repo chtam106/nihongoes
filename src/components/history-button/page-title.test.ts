@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { SITEMAP_PATHS, routes } from '@/constants/routes.ts';
-import { viMessages } from '@/i18n/messages/vi/index.ts';
+import { messagesIn } from '@/i18n/messages/index.ts';
 import type { TranslationParams } from '@/types/i18n.ts';
 import { barePath, pageTitleFromPath } from './page-title.ts';
 
@@ -9,7 +9,7 @@ function t(key: string, params?: TranslationParams): string {
     .split('.')
     .reduce<unknown>(
       (node, part) => (node as Record<string, unknown> | undefined)?.[part],
-      viMessages
+      messagesIn('vi')
     );
 
   if (typeof value !== 'string') {
@@ -19,7 +19,7 @@ function t(key: string, params?: TranslationParams): string {
   return value.replace(/\{(\w+)\}/g, (_, name: string) => String(params?.[name] ?? ''));
 }
 
-const title = (path: string) => pageTitleFromPath(path, t);
+const title = (path: string) => pageTitleFromPath(path, t, 'vi');
 
 describe('pageTitleFromPath', () => {
   it('names course lessons and their practice pages', () => {

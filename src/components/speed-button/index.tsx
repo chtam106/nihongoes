@@ -25,9 +25,18 @@ export function SpeedButton({ speed, onChange }: SpeedButtonProps) {
         onClick={() => onChange(nextListeningSpeed(speed))}
         sx={{
           // On a phone it takes the width of an icon button, so both sides match.
-          minWidth: { xs: 48, md: 56 },
-          mx: { xs: '-4px', md: 0 },
-          px: { xs: 0, md: 1 },
+          minWidth: {
+            xs: 48,
+            md: 56
+          },
+          mx: {
+            xs: '-4px',
+            md: 0
+          },
+          px: {
+            xs: 0,
+            md: 1
+          },
           fontWeight: 700,
           fontVariantNumeric: 'tabular-nums'
         }}

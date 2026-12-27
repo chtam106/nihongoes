@@ -3,6 +3,8 @@
  * Pure (no React), so `scripts/voicevox-audio.ts` makes one clip per line from the same texts
  * the page speaks, and the pauses stay in code: change them here, no clip is remade.
  */
+import type { Bilingual } from '@/i18n/bilingual.ts';
+import type { Locale } from '@/i18n/locale.ts';
 import type { MockMondai, MockQuestion, MockSection, MockTest } from '@/types/mock-test.ts';
 import type { DialoguePlayLine } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
@@ -38,9 +40,14 @@ const ANNOUNCEMENT_PAUSE_MS = 2000;
 const TAPE_OPENING =
   'これから ちょうかいの しけんを はじめます。もんだいようしを あけて ください。もんだいようしに メモを とっても いいです。';
 const TAPE_CLOSING = 'これで ちょうかいの しけんを おわります。';
-const TAPE_OPENING_TRANSLATION: string =
-  'Phần thi nghe bắt đầu. Hãy mở tập đề. Bạn có thể ghi chú vào tập đề.';
-const TAPE_CLOSING_TRANSLATION: string = 'Phần thi nghe kết thúc tại đây.';
+const TAPE_OPENING_TRANSLATION: Bilingual = {
+  vi: 'Phần thi nghe bắt đầu. Hãy mở tập đề. Bạn có thể ghi chú vào tập đề.',
+  en: 'The listening test begins now. Please open the question booklet. You may take notes in it.'
+};
+const TAPE_CLOSING_TRANSLATION: Bilingual = {
+  vi: 'Phần thi nghe kết thúc tại đây.',
+  en: 'This is the end of the listening test.'
+};
 /** How the real test reads the numbers before spoken choices. */
 const CHOICE_NUMBERS = ['いち', 'に', 'さん', 'よん'];
 
@@ -51,10 +58,13 @@ function exampleAnswerText(mondaiNumber: number, answer: number): string {
   return `いちばん いい ものは ${choice}です。かいとうようしの もんだい${mondaiNumber}の れいの ところを みて ください。いちばん いい ものは ${choice}ですから、こたえは このように かきます。では、はじめます。`;
 }
 
-function exampleAnswerTranslation(mondaiNumber: number, answer: number): string {
+function exampleAnswerTranslation(mondaiNumber: number, answer: number): Bilingual {
   const n = answer + 1;
 
-  return `Đáp án đúng nhất là số ${n}. Hãy xem chỗ câu ví dụ của phần ${mondaiNumber} trên phiếu trả lời. Đáp án đúng nhất là số ${n}, nên đánh dấu như thế này. Bây giờ bắt đầu.`;
+  return {
+    vi: `Đáp án đúng nhất là số ${n}. Hãy xem chỗ câu ví dụ của phần ${mondaiNumber} trên phiếu trả lời. Đáp án đúng nhất là số ${n}, nên đánh dấu như thế này. Bây giờ bắt đầu.`,
+    en: `The best answer is number ${n}. Look at the example for part ${mondaiNumber} on the answer sheet. The best answer is number ${n}, so it is marked like this. Now we begin.`
+  };
 }
 
 /**
@@ -139,10 +149,18 @@ function questionTape(question: MockQuestion, mondai: MockMondai): DialoguePlayL
 
   return lines.map((line, index) => {
     if (index === lines.length - 1) {
-      return { ...line, pauseAfterMs: answerPause };
+      return {
+        ...line,
+        pauseAfterMs: answerPause
+      };
     }
 
-    return index === readAfter ? { ...line, pauseAfterMs: READ_CHOICES_PAUSE_MS } : line;
+    return index === readAfter
+      ? {
+          ...line,
+          pauseAfterMs: READ_CHOICES_PAUSE_MS
+        }
+      : line;
   });
 }
 
@@ -159,7 +177,7 @@ export type ListeningTape = {
  * instruction, the example (れい) with its answer, each question, and the closing. Each line is
  * its own clip, so the silences between them are set here.
  */
-export function listeningTapeLines(section: MockSection): ListeningTape {
+export function listeningTapeLines(section: MockSection, locale: Locale): ListeningTape {
   const starts = mondaiStartNumbers(section);
   const lines: DialoguePlayLine[] = [];
   const labels: (string | null)[] = [];
@@ -176,7 +194,11 @@ export function listeningTapeLines(section: MockSection): ListeningTape {
   const first = section.mondai[0];
 
   if (first) {
-    push(narrator(first, TAPE_OPENING, ANNOUNCEMENT_PAUSE_MS), null, TAPE_OPENING_TRANSLATION);
+    push(
+      narrator(first, TAPE_OPENING, ANNOUNCEMENT_PAUSE_MS),
+      null,
+      TAPE_OPENING_TRANSLATION[locale]
+    );
   }
 
   section.mondai.forEach((mondai, mondaiIndex) => {
@@ -204,7 +226,7 @@ export function listeningTapeLines(section: MockSection): ListeningTape {
           ANNOUNCEMENT_PAUSE_MS
         ),
         label,
-        exampleAnswerTranslation(mondaiNumber, mondai.example.answer)
+        exampleAnswerTranslation(mondaiNumber, mondai.example.answer)[locale]
       );
     }
 
@@ -220,10 +242,14 @@ export function listeningTapeLines(section: MockSection): ListeningTape {
   const last = section.mondai.at(-1);
 
   if (last) {
-    push(narrator(last, TAPE_CLOSING, 0), null, TAPE_CLOSING_TRANSLATION);
+    push(narrator(last, TAPE_CLOSING, 0), null, TAPE_CLOSING_TRANSLATION[locale]);
   }
 
-  return { lines, labels, translations };
+  return {
+    lines,
+    labels,
+    translations
+  };
 }
 
 /** Every clip a test's listening can play (the tape and the review replays), one per text and voice. */
@@ -231,10 +257,13 @@ export function mockTestClips(test: MockTest): { text: string; voice: number }[]
   const clips = new Map<string, { text: string; voice: number }>();
 
   for (const section of test.sections.filter((entry) => entry.score === 'listening')) {
-    for (const line of listeningTapeLines(section).lines) {
+    for (const line of listeningTapeLines(section, 'vi').lines) {
       const voice = line.voice ?? MOCK_TEST_VOICES.narrator;
 
-      clips.set(`${voice}|${line.text}`, { text: line.text, voice });
+      clips.set(`${voice}|${line.text}`, {
+        text: line.text,
+        voice
+      });
     }
   }
 

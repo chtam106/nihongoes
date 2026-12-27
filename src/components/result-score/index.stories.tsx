@@ -4,7 +4,10 @@ import { ResultScore } from '@/components/result-score';
 const meta = {
   title: 'Components/ResultScore',
   component: ResultScore,
-  args: { score: 8, total: 10 }
+  args: {
+    score: 8,
+    total: 10
+  }
 } satisfies Meta<typeof ResultScore>;
 
 export default meta;

@@ -25,17 +25,42 @@ type Metrics = {
 };
 
 const METRICS: Record<YoonGlyphSize, Metrics> = {
-  sm: { baseFontSize: '1.25rem', suffixSize: '0.55rem', suffixMb: '0.08em' },
-  md: { baseFontSize: '2.125rem', suffixSize: '0.95rem', suffixMb: '0.12em' },
-  lg: { baseFontSize: '3.75rem', suffixSize: '1.35rem', suffixMb: '0.18em' },
+  sm: {
+    baseFontSize: '1.25rem',
+    suffixSize: '0.55rem',
+    suffixMb: '0.08em'
+  },
+  md: {
+    baseFontSize: '2.125rem',
+    suffixSize: '0.95rem',
+    suffixMb: '0.12em'
+  },
+  lg: {
+    baseFontSize: '3.75rem',
+    suffixSize: '1.35rem',
+    suffixMb: '0.18em'
+  },
   responsive: {
-    baseFontSize: { xs: '1.25rem', md: '1.75rem' },
-    suffixSize: { xs: '0.55rem', md: '0.85rem' },
-    suffixMb: { xs: '0.08em', md: '0.12em' }
+    baseFontSize: {
+      xs: '1.25rem',
+      md: '1.75rem'
+    },
+    suffixSize: {
+      xs: '0.55rem',
+      md: '0.85rem'
+    },
+    suffixMb: {
+      xs: '0.08em',
+      md: '0.12em'
+    }
   }
 };
 
-const kanaFontSx = { fontFamily: FONT_FAMILY_JP, fontWeight: 400, lineHeight: 1 } as const;
+const kanaFontSx = {
+  fontFamily: FONT_FAMILY_JP,
+  fontWeight: 400,
+  lineHeight: 1
+} as const;
 
 export function YoonGlyph({ base, suffix, size = 'md' }: YoonGlyphProps) {
   const metrics = METRICS[size];
@@ -51,7 +76,13 @@ export function YoonGlyph({ base, suffix, size = 'md' }: YoonGlyphProps) {
         fontFamily: FONT_FAMILY_JP
       }}
     >
-      <Typography component="span" sx={{ ...kanaFontSx, fontSize: metrics.baseFontSize }}>
+      <Typography
+        component="span"
+        sx={{
+          ...kanaFontSx,
+          fontSize: metrics.baseFontSize
+        }}
+      >
         {base}
       </Typography>
       <Typography

@@ -33,10 +33,18 @@ type WheelProps = {
 };
 
 function Wheel({ digit, direction, appear }: WheelProps) {
-  const [wheel, setWheel] = useState({ digit, index: restIndex(digit), rolling: false });
+  const [wheel, setWheel] = useState({
+    digit,
+    index: restIndex(digit),
+    rolling: false
+  });
 
   if (wheel.digit !== digit) {
-    setWheel({ digit, index: targetIndex(wheel.index, digit, direction), rolling: true });
+    setWheel({
+      digit,
+      index: targetIndex(wheel.index, digit, direction),
+      rolling: true
+    });
   }
 
   return (
@@ -52,7 +60,13 @@ function Wheel({ digit, direction, appear }: WheelProps) {
       <Box
         component="span"
         // Back onto the middle copy, with no transition, so the next roll has room either way.
-        onTransitionEnd={() => setWheel({ digit, index: restIndex(digit), rolling: false })}
+        onTransitionEnd={() =>
+          setWheel({
+            digit,
+            index: restIndex(digit),
+            rolling: false
+          })
+        }
         sx={{
           display: 'flex',
           flexDirection: 'column',
@@ -64,7 +78,10 @@ function Wheel({ digit, direction, appear }: WheelProps) {
               from: { transform: `translateY(-${restIndex(0) * CELL_EM}em)` }
             }
           }),
-          '@media (prefers-reduced-motion: reduce)': { transition: 'none', animation: 'none' }
+          '@media (prefers-reduced-motion: reduce)': {
+            transition: 'none',
+            animation: 'none'
+          }
         }}
       >
         {STRIP.map((cell, index) => (
@@ -89,7 +106,11 @@ type RollingNumberProps = {
 export function RollingNumber({ value }: RollingNumberProps) {
   const whole = Math.max(0, Math.round(value));
   const digits = String(whole).split('').map(Number);
-  const [last, setLast] = useState({ value: whole, direction: 'up' as Direction, grownFrom: 0 });
+  const [last, setLast] = useState({
+    value: whole,
+    direction: 'up' as Direction,
+    grownFrom: 0
+  });
 
   if (last.value !== whole) {
     setLast({
@@ -100,7 +121,13 @@ export function RollingNumber({ value }: RollingNumberProps) {
   }
 
   return (
-    <Box component="span" sx={{ display: 'inline-flex', fontVariantNumeric: 'tabular-nums' }}>
+    <Box
+      component="span"
+      sx={{
+        display: 'inline-flex',
+        fontVariantNumeric: 'tabular-nums'
+      }}
+    >
       <Box component="span" sx={visuallyHidden}>
         {whole}
       </Box>

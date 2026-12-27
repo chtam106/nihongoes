@@ -5,9 +5,15 @@ import type { SxProps, Theme } from '@mui/material';
  * CSS shows one, by width only: a PC always gets the keys, touch screen or not.
  */
 export const keyboardHintSx = {
-  display: { xs: 'none', md: 'flex' }
+  display: {
+    xs: 'none',
+    md: 'flex'
+  }
 } as const satisfies SxProps<Theme>;
 
 export const touchHintSx = {
-  display: { xs: 'flex', md: 'none' }
+  display: {
+    xs: 'flex',
+    md: 'none'
+  }
 } as const satisfies SxProps<Theme>;

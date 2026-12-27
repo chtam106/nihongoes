@@ -110,7 +110,10 @@ export function ScrollButton() {
       onClick={handleClick}
       sx={{
         position: 'fixed',
-        right: { xs: 16, md: 20 },
+        right: {
+          xs: 16,
+          md: 20
+        },
         bottom: `${bottom}px`,
         zIndex: (muiTheme) => muiTheme.zIndex.fab,
         bgcolor: 'background.paper',

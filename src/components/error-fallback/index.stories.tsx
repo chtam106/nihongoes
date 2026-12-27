@@ -21,7 +21,12 @@ type Story = StoryObj<typeof meta>;
  */
 export const Default: Story = {
   render: () => (
-    <Box sx={{ minHeight: '100vh', display: 'flex' }}>
+    <Box
+      sx={{
+        minHeight: '100vh',
+        display: 'flex'
+      }}
+    >
       <ErrorFallbackContent />
     </Box>
   )

@@ -40,7 +40,7 @@ export const VOCAB_PART_OF_SPEECH_SHORTEN: { [key in VocabPartOfSpeech]: string 
   expression: 'exp'
 };
 
-export type VocabItem = {
+export type VocabItem<T = string> = {
   /**
    * The headword with its furigana (`{連|つ}れて{行|い}きます`), or the kana for a
    * word with no kanji (`くれます`). Read it with `vocabKana` / `vocabKanji` /
@@ -58,7 +58,7 @@ export type VocabItem = {
   meaningPartOfSpeech?: VocabPartOfSpeech;
   /** Override the spoken text when the glyph's reading differs (e.g. particle は -> わ). */
   speech?: string;
-  meaning: string;
+  meaning: T;
 };
 
 export type Gender = 'female' | 'male';
@@ -71,10 +71,10 @@ export type DialogueSpeaker = {
   gender: Gender;
 };
 
-export type GrammarExample = {
+export type GrammarExample<T = string> = {
   /** The sentence with its furigana (`RubyText`). */
   ja: RubyText;
-  meaning: string;
+  meaning: T;
   /** Consecutive examples in the same list that form a mini-dialogue (no separate answers block). */
   dialogueGroup?: string;
   /** Who says this line; every line with a `dialogueGroup` has one (`miniDialogueVoices`). */
@@ -88,20 +88,20 @@ export type GrammarExample = {
 };
 
 /** A grammar flashcard's sentence: an example with no dialogue context. */
-export type GrammarFlashcardSentence = Omit<
-  GrammarExample,
+export type GrammarFlashcardSentence<T = string> = Omit<
+  GrammarExample<T>,
   'dialogueGroup' | 'speaker' | 'display'
 >;
 
 /** A distinct sub-block inside a grammar point, e.g. how to answer the question it teaches. */
-export type GrammarAnswerBlock = {
+export type GrammarAnswerBlock<T = string> = {
   /** May cite Japanese with ruby markup (`RubyText`). */
-  explanation?: string;
-  examples: GrammarExample[];
+  explanation?: T;
+  examples: GrammarExample<T>[];
 };
 
 /** One grammar quiz question: a sentence with one blank. */
-export type GrammarCloze = {
+export type GrammarCloze<T = string> = {
   /** Text before the blank (ruby markup, learner spaces). */
   before: RubyText;
   /** What fills the blank: the piece of the point's pattern (`は`, `{起|お}きました`). */
@@ -115,7 +115,7 @@ export type GrammarCloze = {
    */
   distractors: RubyText[];
   /** The whole sentence's meaning, shown with the question. */
-  meaning: string;
+  meaning: T;
 };
 
 /** One Japanese form in a `GrammarFormTable` cell. */
@@ -124,23 +124,23 @@ export type GrammarFormCell = {
 };
 
 /** One row of a conjugation table: the polite form next to the plain one. */
-export type GrammarFormRow = {
-  label: string;
+export type GrammarFormRow<T = string> = {
+  label: T;
   polite: GrammarFormCell;
   plain: GrammarFormCell;
 };
 
 /** A conjugation table for one word class (verbs, い-adjectives, ...). */
-export type GrammarFormTable = {
-  title: string;
+export type GrammarFormTable<T = string> = {
+  title: T;
   /** How the forms are made, shown above the table (kana only, no ruby). */
-  summary?: string;
+  summary?: T;
   /** Headers of the two form columns, when they are not polite and plain (Mệnh lệnh, Cấm chỉ). */
-  columns?: [string, string];
-  rows: GrammarFormRow[];
+  columns?: [T, T];
+  rows: GrammarFormRow<T>[];
 };
 
-export type GrammarPoint = {
+export type GrammarPoint<T = string> = {
   /** Ruby markup when the chip shows kanji (`N は {何|なん} ですか`); `rubyPlain` gives the plain key. */
   pattern: RubyText;
   /**
@@ -148,54 +148,54 @@ export type GrammarPoint = {
    * one card each: one per form or case the point teaches (affirmative and
    * negative, present and past, ...). Each uses the pattern and reads on its own.
    */
-  flashcardSentences?: GrammarFlashcardSentence[];
+  flashcardSentences?: GrammarFlashcardSentence<T>[];
   /** May cite Japanese with ruby markup (`Hỏi "là cái gì?" với {何|なん}`). */
-  title: string;
+  title: T;
   /** May cite Japanese with ruby markup. */
-  explanation: string;
+  explanation: T;
   /** Conjugation tables under the explanation, one per word class. */
-  formTables?: GrammarFormTable[];
+  formTables?: GrammarFormTable<T>[];
   /** Optional in-app link under the explanation (e.g. a conjugation guide). */
-  link?: { href: string; label: string };
-  examples: GrammarExample[];
+  link?: { href: string; label: T };
+  examples: GrammarExample<T>[];
   /**
    * The grammar quiz questions of this point, written for the quiz (three per point): a
    * sentence with one blank, the piece of this point's pattern that fills it, and three
    * wrong choices of the same kind. The quiz asks only these.
    */
-  clozes?: GrammarCloze[];
+  clozes?: GrammarCloze<T>[];
   /** Optional companion block rendered separately (e.g. sample answers to this question). */
-  answers?: GrammarAnswerBlock;
+  answers?: GrammarAnswerBlock<T>;
 };
 
-export type ReadingLine = {
+export type ReadingLine<T = string> = {
   ja: RubyText;
-  meaning: string;
+  meaning: T;
 };
 
-export type ReadingChoice = {
+export type ReadingChoice<T = string> = {
   id: string;
-  label: string;
+  label: T;
   /** Japanese surface for the reading-quiz language toggle. */
   ja?: RubyText;
 };
 
-export type ReadingQuestion = {
+export type ReadingQuestion<T = string> = {
   id: string;
-  question: string;
+  question: T;
   /** Japanese surface for the reading-quiz language toggle. */
   ja?: RubyText;
-  choices: ReadingChoice[];
+  choices: ReadingChoice<T>[];
   correctId: string;
 };
 
-export type ReadingPassage = {
+export type ReadingPassage<T = string> = {
   id: string;
-  title: string;
+  title: T;
   /** Japanese title for the reading-quiz language toggle. */
   titleJa?: RubyText;
-  lines: ReadingLine[];
-  questions: ReadingQuestion[];
+  lines: ReadingLine<T>[];
+  questions: ReadingQuestion<T>[];
 };
 
 export type ConversationSpeaker = {
@@ -206,139 +206,141 @@ export type ConversationSpeaker = {
   gender: Gender;
 };
 
-export type ConversationLine = {
+export type ConversationLine<T = string> = {
   speakerId: string;
   ja: RubyText;
-  meaning: string;
+  meaning: T;
 };
 
-export type ConversationScene = {
+export type ConversationScene<T = string> = {
   id: string;
-  title: string;
+  title: T;
   speakers: ConversationSpeaker[];
-  lines: ConversationLine[];
+  lines: ConversationLine<T>[];
 };
 
 /** One row of a comparison table: what the row is about, then one word per column. */
-export type ReferenceCompareRow = {
-  label: string;
+export type ReferenceCompareRow<T = string> = {
+  label: T;
   /** In column order. A missing last word shows as a dash. */
-  words: VocabItem[];
+  words: VocabItem<T>[];
   /** Text of the last column in place of a word (how a number is put together). */
-  note?: string;
+  note?: T;
 };
 
 /** A titled group of supplementary vocabulary in the reference section. */
-export type ReferenceVocabGroup = {
+export type ReferenceVocabGroup<T = string> = {
   kind: 'vocab';
-  title: string;
-  intro?: string;
-  items: VocabItem[];
+  title: T;
+  intro?: T;
+  items: VocabItem<T>[];
   /** Shows a comparison table in place of the word grid. `items` still feeds the quiz and flashcards. */
   compare?: {
     /** Row label column first, then two word columns, or one and the rows' `note`. */
-    columns: [string, string, string];
-    rows: ReferenceCompareRow[];
+    columns: [T, T, T];
+    rows: ReferenceCompareRow<T>[];
     /** Column widths in percent. Default: a narrow label column, the other two equal. */
     widths?: [number, number, number];
     /** The rows' `note` stands in the middle column, before the word. */
     noteFirst?: boolean;
   };
-  notes?: string[];
+  notes?: T[];
   /** When false, items are reference-only (e.g. surname lists) and never enter the vocab quiz. Default true. */
   includeInQuiz?: boolean;
 };
 
 /** Numbered how-to steps with optional footnotes. */
-export type ReferenceStepsGroup = {
+export type ReferenceStepsGroup<T = string> = {
   kind: 'steps';
-  title: string;
-  intro?: string;
-  steps: { text: string }[];
-  notes?: string[];
+  title: T;
+  intro?: T;
+  steps: { text: T }[];
+  notes?: T[];
 };
 
 /** A row in a reference list (e.g. emergency phone numbers). */
-export type ReferenceListRow = {
+export type ReferenceListRow<T = string> = {
   /** Row label, with ruby markup when it has kanji (`５{月|がつ}{３日|みっか}`). */
   number?: RubyText;
   /** Gloss for the floor/row label (`number`). */
-  numberMeaning?: string;
+  numberMeaning?: T;
   ja?: RubyText;
-  meaning: string;
+  meaning: T;
   /** Optional cultural/context note on its own row below the meaning. */
-  note?: string;
+  note?: T;
 };
 
 /** Labelled rows such as special phone numbers. */
-export type ReferenceListGroup = {
+export type ReferenceListGroup<T = string> = {
   kind: 'list';
-  title: string;
-  intro?: string;
+  title: T;
+  intro?: T;
   /** Optional Japanese headword at the start of the intro (e.g. 祝祭日), rendered with ruby before the intro sentence. */
   introTerm?: { ja: RubyText };
   /** `stacked` puts each label and translation on its own row; `stacked-2col` is the same card on a 2-column grid from md up; default `compact` keeps inline columns on wide screens. */
   layout?: 'stacked' | 'stacked-2col' | 'compact';
-  rows: ReferenceListRow[];
-  notes?: string[];
+  rows: ReferenceListRow<T>[];
+  notes?: T[];
 };
 
 /** One labelled part of a sample Japanese address. */
-export type ReferenceAddressPart = {
-  label: string;
+export type ReferenceAddressPart<T = string> = {
+  label: T;
   ja: RubyText;
 };
 
 /** Sample address with part labels (large -> small). */
-export type ReferenceAddressGroup = {
+export type ReferenceAddressGroup<T = string> = {
   kind: 'address';
-  title: string;
-  intro?: string;
+  title: T;
+  intro?: T;
   sample: { ja: RubyText };
   /** Left out when the sample address says enough. */
-  parts?: ReferenceAddressPart[];
+  parts?: ReferenceAddressPart<T>[];
 };
 
 /** Japanese text cell for reference tables (country / person / language). */
-export type ReferenceTableJpCell = {
+export type ReferenceTableJpCell<T = string> = {
   ja: RubyText;
-  meaning?: string;
+  meaning?: T;
   /** Override TTS when the spoken form differs from the surface. */
   speech?: string;
 };
 
-export type ReferenceTableRow = {
-  country: ReferenceTableJpCell;
-  person: ReferenceTableJpCell;
-  languages: ReferenceTableJpCell[];
+export type ReferenceTableRow<T = string> = {
+  country: ReferenceTableJpCell<T>;
+  person: ReferenceTableJpCell<T>;
+  languages: ReferenceTableJpCell<T>[];
 };
 
 /** Three-column table such as country · nationality · language. */
-export type ReferenceTableGroup = {
+export type ReferenceTableGroup<T = string> = {
   kind: 'table';
-  title: string;
-  intro?: string;
+  title: T;
+  intro?: T;
   columns: {
-    country: string;
-    person: string;
-    language: string;
+    country: T;
+    person: T;
+    language: T;
   };
-  rows: ReferenceTableRow[];
+  rows: ReferenceTableRow<T>[];
 };
 
-export type ReferenceBlock =
-  | ReferenceVocabGroup
-  | ReferenceStepsGroup
-  | ReferenceListGroup
-  | ReferenceAddressGroup
-  | ReferenceTableGroup;
+export type ReferenceBlock<T = string> =
+  | ReferenceVocabGroup<T>
+  | ReferenceStepsGroup<T>
+  | ReferenceListGroup<T>
+  | ReferenceAddressGroup<T>
+  | ReferenceTableGroup<T>;
 
 /** @deprecated Use `ReferenceVocabGroup` - kept as alias for older mentions. */
-export type ReferenceGroup = ReferenceVocabGroup;
+export type ReferenceGroup<T = string> = ReferenceVocabGroup<T>;
 
-/** One Vietnamese prompt the learner writes out in Japanese. */
-export type SentenceWritingItem = {
-  prompt: string;
+/** One prompt the learner writes out in Japanese. */
+export type SentenceWritingItem<T = string> = {
+  prompt: T;
+  /** The Vietnamese prompt, on an English page: the grader reads its rules from it. */
+  gradingPrompt?: string;
   ja: RubyText;
 };
 
@@ -346,51 +348,51 @@ export type SentenceWritingItem = {
  * Prompts for one grammar pattern. No upper limit; author at least five, and
  * enough extra items across the lesson to cover every vocab word.
  */
-export type SentenceWritingGroup = {
+export type SentenceWritingGroup<T = string> = {
   /** Must match `GrammarPoint.pattern` on that lesson (same markup). */
   pattern: RubyText;
-  items: SentenceWritingItem[];
+  items: SentenceWritingItem<T>[];
 };
 
 /** Hand-authored writing prompts for one lesson (grammar groups + useful phrases). */
-export type LessonSentenceWriting = {
-  grammar: SentenceWritingGroup[];
+export type LessonSentenceWriting<T = string> = {
+  grammar: SentenceWritingGroup<T>[];
   /** One prompt per useful phrase (the Vietnamese meaning, Japanese as the answer). */
-  phrases: SentenceWritingItem[];
+  phrases: SentenceWritingItem<T>[];
 };
 
-export type Lesson = {
+export type Lesson<T = string> = {
   id: string;
   number: number;
-  title: string;
-  focus: string;
-  vocab: VocabItem[];
+  title: T;
+  focus: T;
+  vocab: VocabItem<T>[];
   /** Set phrases / fixed expressions (Minna no Nihongo 会話 vocabulary), e.g. おなまえは何ですか. */
-  phrases?: VocabItem[];
+  phrases?: VocabItem<T>[];
   /** Dialogue scenes using this lesson's vocabulary and grammar (original text, not from the textbook). */
-  conversation?: ConversationScene[];
-  grammar: GrammarPoint[];
+  conversation?: ConversationScene<T>[];
+  grammar: GrammarPoint<T>[];
   /** Original reading passages for comprehension practice; count varies by lesson. */
-  reading?: ReadingPassage[];
+  reading?: ReadingPassage<T>[];
   /** Supplementary reference blocks: vocab lists, how-to steps, notes, etc. */
-  reference?: ReferenceBlock[];
+  reference?: ReferenceBlock<T>[];
 };
 
 /** Optional thematic grouping of a course's lessons, by inclusive lesson-number range. */
-export type CourseModule = {
-  title: string;
+export type CourseModule<T = string> = {
+  title: T;
   from: number;
   to: number;
 };
 
-export type Course = {
+export type Course<T = string> = {
   level: CourseLevel;
   code: string;
-  name: string;
-  subtitle: string;
-  intro: string;
-  seoTitle: string;
-  seoDescription: string;
-  lessons: Lesson[];
-  modules?: CourseModule[];
+  name: T;
+  subtitle: T;
+  intro: T;
+  seoTitle: T;
+  seoDescription: T;
+  lessons: Lesson<T>[];
+  modules?: CourseModule<T>[];
 };

@@ -18,7 +18,10 @@ export function speakerIconMainTextOffsetSx(hasRuby = false): SxProps<Theme> {
       xs: hasRuby ? DIALOGUE_SPEAKER_ICON_RUBY_OFFSET_EM : DIALOGUE_SPEAKER_ICON_PLAIN_OFFSET_EM,
       md: 0
     },
-    mb: { xs: 0, md: '0.12em' }
+    mb: {
+      xs: 0,
+      md: '0.12em'
+    }
   };
 }
 
@@ -38,12 +41,24 @@ export function SpeakerIconColumn({ color, label, hasRuby = false }: SpeakerIcon
     >
       <RecordVoiceOverOutlinedIcon
         aria-label={label}
-        sx={{ color, fontSize: '1.125rem', display: 'block' }}
+        sx={{
+          color,
+          fontSize: '1.125rem',
+          display: 'block'
+        }}
       />
     </Box>
   );
 }
 
 export function SpeakerIconSpacer() {
-  return <Box aria-hidden sx={{ flexShrink: 0, width: '1.5rem' }} />;
+  return (
+    <Box
+      aria-hidden
+      sx={{
+        flexShrink: 0,
+        width: '1.5rem'
+      }}
+    />
+  );
 }

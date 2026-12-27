@@ -58,7 +58,12 @@ export function useFlashcardCollections() {
       }
 
       const id = crypto.randomUUID();
-      update((current) => createCollection(current, trimmed, { id, cards }));
+      update((current) =>
+        createCollection(current, trimmed, {
+          id,
+          cards
+        })
+      );
 
       return id;
     },
@@ -79,5 +84,12 @@ export function useFlashcardCollections() {
     [update]
   );
 
-  return { collections, defaults, includeCards, create, rename, remove };
+  return {
+    collections,
+    defaults,
+    includeCards,
+    create,
+    rename,
+    remove
+  };
 }

@@ -11,9 +11,9 @@ Router lives in `src/app/` (with `src/instrumentation-client.ts`). Routing is
 **file-based**: each route has a `page.tsx` that exports `generateMetadata`
 (per-page SEO via `@/i18n/seo-meta`); a route with dynamic segments also exports
 `generateStaticParams` (pre-renders every page) and
-`export const dynamicParams = false`. The site is Vietnamese only, so there is no
-`[locale]` segment and no middleware (see `navigation.md`); `app/layout.tsx`
-renders the document, `NextIntlClientProvider` and the app chrome.
+`export const dynamicParams = false`. Every page is in
+`src/app/[locale]/`, whose `layout.tsx` renders `RootDocument`, and is built in English
+and Vietnamese (see `navigation.md`). The routes below are written without `/vi`.
 
 ## Where view code lives (colocation - IMPORTANT)
 
@@ -76,23 +76,23 @@ screen"; a future improvement is to make the boundary rely on
 | Route                                            | View                                                                 |
 | ------------------------------------------------ | -------------------------------------------------------------------- |
 | `/`, `/alphabet`, `/alphabet/exercise`, `/kanji` | inlined in that route's `page.tsx` (Server Component)                |
-| `/alphabet/hiragana`                             | `src/app/alphabet/hiragana/_components/hiragana-chart.tsx`           |
+| `/alphabet/hiragana`                             | `src/app/[locale]/alphabet/hiragana/_components/hiragana-chart.tsx`  |
 | `/alphabet/katakana`                             | `.../alphabet/katakana/_components/katakana-chart.tsx`               |
 | `/alphabet/combined`                             | `.../alphabet/combined/_components/combined-chart.tsx`               |
 | `/alphabet/exercise/<kind>`                      | `.../alphabet/exercise/<kind>/_components/<kind>-exercise.tsx`       |
-| `/:level`                                        | `src/app/[jlptLevel]/_components/course-page.tsx`                    |
+| `/:level`                                        | `src/app/[locale]/[jlptLevel]/_components/course-page.tsx`           |
 | `/:level/intro`                                  | `.../[jlptLevel]/intro/page.tsx`                                     |
-| `/vocabulary`                                    | `src/app/vocabulary/_components/vocab-index-page.tsx`                |
+| `/vocabulary`                                    | `src/app/[locale]/vocabulary/_components/vocab-index-page.tsx`       |
 | `/:level/reference`                              | `.../[jlptLevel]/reference/page.tsx`                                 |
-| `/mock-test`                                     | inlined in `src/app/mock-test/page.tsx` (Server Component)           |
+| `/mock-test`                                     | inlined in `src/app/[locale]/mock-test/page.tsx` (Server Component)  |
 | `/mock-test/:level/:testId`                      | `.../mock-test/[level]/[testId]/_components/mock-test-page.tsx`      |
-| `/listening`                                     | inlined in `src/app/listening/page.tsx` (Server Component)           |
+| `/listening`                                     | inlined in `src/app/[locale]/listening/page.tsx` (Server Component)  |
 | `/listening/:level/:id`                          | `.../listening/[level]/[id]/_components/listening-exercise-page.tsx` |
 | `/:level/:lessonId`                              | `.../[jlptLevel]/[lessonId]/_components/lesson-page.tsx`             |
 | `/:level/:lessonId/vocabulary`                   | `.../[lessonId]/vocabulary/_components/exercise-page.tsx`            |
 | `/:level/:lessonId/{grammar,reading}`            | `.../[lessonId]/<kind>/_components/<kind>-page.tsx`                  |
 | `/:level/:lessonId/sentences`                    | `.../[lessonId]/sentences/_components/sentence-writing-page.tsx`     |
-| `/kanji/:track`                                  | `src/app/kanji/[track]/_components/kanji-track.tsx`                  |
+| `/kanji/:track`                                  | `src/app/[locale]/kanji/[track]/_components/kanji-track.tsx`         |
 | `/kanji/:track/:lessonId(/quiz/writing)`         | `.../[lessonId](/quiz/writing)/_components/kanji-*.tsx`              |
 | `/kanji/radicals`                                | `.../kanji/radicals/_components/kanji-radicals.tsx`                  |
 
@@ -116,7 +116,7 @@ read `[jlptLevel]`/`[lessonId]` via `useParams`.
 
 ## New pages
 
-When adding a route `/foo/bar`, create `src/app/foo/bar/page.tsx` (server:
+When adding a route `/foo/bar`, create `src/app/[locale]/foo/bar/page.tsx` (server:
 `generateMetadata`, plus `generateStaticParams` + `dynamicParams = false` when the route
 has dynamic segments).
 Then either inline the view in `page.tsx` (Server Component - static content,

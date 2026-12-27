@@ -104,7 +104,10 @@ export function TracingCanvas({
     }
 
     const rect = canvas.getBoundingClientRect();
-    return { x: event.clientX - rect.left, y: event.clientY - rect.top };
+    return {
+      x: event.clientX - rect.left,
+      y: event.clientY - rect.top
+    };
   }, []);
 
   const handlePointerDown = useCallback(
@@ -167,7 +170,15 @@ export function TracingCanvas({
   }, [getContext]);
 
   return (
-    <Box sx={[elevatedSurfaceSx, { width: '100%', overflow: 'hidden' }]}>
+    <Box
+      sx={[
+        elevatedSurfaceSx,
+        {
+          width: '100%',
+          overflow: 'hidden'
+        }
+      ]}
+    >
       <Stack
         direction="row"
         spacing={1}
@@ -204,10 +215,22 @@ export function TracingCanvas({
           onClick={redrawCanvas}
           sx={{ touchAction: 'manipulation' }}
         >
-          <CleaningServicesOutlinedIcon sx={{ fontSize: 26, transform: 'rotate(30deg)' }} />
+          <CleaningServicesOutlinedIcon
+            sx={{
+              fontSize: 26,
+              transform: 'rotate(30deg)'
+            }}
+          />
         </IconButton>
       </Stack>
-      <Box sx={{ position: 'relative', width: '100%', aspectRatio: '1 / 1', bgcolor: '#ffffff' }}>
+      <Box
+        sx={{
+          position: 'relative',
+          width: '100%',
+          aspectRatio: '1 / 1',
+          bgcolor: '#ffffff'
+        }}
+      >
         <Box
           aria-hidden
           lang="ja"

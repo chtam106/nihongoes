@@ -7,9 +7,9 @@ import { WORD_VOICE } from '@/constants/voicevox.ts';
 import { WORD_CARD_JA_FONT_SIZE, WORD_CARD_PADDING } from '@/theme/word-card.ts';
 import { rubyPlain, rubyTextParts, type RubyText } from '@/utils/ruby-text.ts';
 
-export type BookWord = {
+export type BookWord<T = string> = {
   word: RubyText;
-  meaning: string;
+  meaning: T;
 };
 
 type WordCardProps = BookWord & {
@@ -26,8 +26,17 @@ export function WordCard({ word, meaning, compact = false }: WordCardProps) {
       label={`${rubyPlain(word)}, ${meaning}`}
       sx={
         compact
-          ? { px: 1.25, py: 1, height: '100%', boxShadow: 'none', bgcolor: 'action.hover' }
-          : { p: WORD_CARD_PADDING, height: '100%' }
+          ? {
+              px: 1.25,
+              py: 1,
+              height: '100%',
+              boxShadow: 'none',
+              bgcolor: 'action.hover'
+            }
+          : {
+              p: WORD_CARD_PADDING,
+              height: '100%'
+            }
       }
     >
       <Typography

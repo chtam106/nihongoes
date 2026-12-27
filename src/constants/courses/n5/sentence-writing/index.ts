@@ -1,3 +1,4 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import { n5Lesson1SentenceWriting } from '@/constants/courses/n5/sentence-writing/lesson-1.ts';
 import { n5Lesson2SentenceWriting } from '@/constants/courses/n5/sentence-writing/lesson-2.ts';
 import { n5Lesson3SentenceWriting } from '@/constants/courses/n5/sentence-writing/lesson-3.ts';
@@ -25,7 +26,7 @@ import { n5Lesson24SentenceWriting } from '@/constants/courses/n5/sentence-writi
 import { n5Lesson25SentenceWriting } from '@/constants/courses/n5/sentence-writing/lesson-25.ts';
 import type { LessonSentenceWriting } from '@/types/course.ts';
 
-export const n5SentenceWriting: Record<string, LessonSentenceWriting> = {
+export const n5SentenceWriting: Record<string, LessonSentenceWriting<Bilingual>> = {
   'lesson-1': n5Lesson1SentenceWriting,
   'lesson-2': n5Lesson2SentenceWriting,
   'lesson-3': n5Lesson3SentenceWriting,

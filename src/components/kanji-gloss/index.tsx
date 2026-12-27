@@ -119,13 +119,26 @@ export function DetailsDialog({ open, onClose, label, children }: DetailsDialogP
       onPointerDown={stopPropagation}
       onKeyDown={stopPropagation}
       onContextMenu={stopPropagation}
-      slotProps={{ paper: { sx: { borderRadius: 4, p: 3, pr: 7, position: 'relative' } } }}
+      slotProps={{
+        paper: {
+          sx: {
+            borderRadius: 4,
+            p: 3,
+            pr: 7,
+            position: 'relative'
+          }
+        }
+      }}
     >
       {children}
       <IconButton
         aria-label={t('kanji.radicalDetailsClose')}
         onClick={onClose}
-        sx={{ position: 'absolute', top: 12, right: 12 }}
+        sx={{
+          position: 'absolute',
+          top: 12,
+          right: 12
+        }}
       >
         <CloseOutlined />
       </IconButton>
@@ -152,7 +165,13 @@ type KanjiGlossDetailsProps = {
 /** A kanji's glyph and meaning (hover tooltip and modal). */
 function KanjiGlossDetails({ char, meaning, large = false }: KanjiGlossDetailsProps) {
   return (
-    <Box sx={{ display: 'flex', gap: large ? 2.5 : 1.5, alignItems: 'center' }}>
+    <Box
+      sx={{
+        display: 'flex',
+        gap: large ? 2.5 : 1.5,
+        alignItems: 'center'
+      }}
+    >
       <Typography
         lang="ja"
         sx={{
@@ -166,7 +185,13 @@ function KanjiGlossDetails({ char, meaning, large = false }: KanjiGlossDetailsPr
       >
         {char}
       </Typography>
-      <Typography variant="body1" sx={{ minWidth: 0, fontWeight: 600 }}>
+      <Typography
+        variant="body1"
+        sx={{
+          minWidth: 0,
+          fontWeight: 600
+        }}
+      >
         {meaning}
       </Typography>
     </Box>
@@ -215,7 +240,17 @@ export function KanjiGlossList({
   return (
     // On a word card the outer box takes the free room above (`mt: 'auto'`) and keeps at least
     // the old gap (`pt: 1`) between the meaning and the dashed line.
-    <Box sx={flashcard ? { mt: 1.5 } : { mt: 'auto', pt: 1, mb: pullToGap(cardPadding) }}>
+    <Box
+      sx={
+        flashcard
+          ? { mt: 1.5 }
+          : {
+              mt: 'auto',
+              pt: 1,
+              mb: pullToGap(cardPadding)
+            }
+      }
+    >
       <Box
         sx={{
           display: 'flex',
@@ -260,7 +295,12 @@ export function KanjiGlossList({
             <DetailsTrigger
               key={item.char}
               title={<KanjiGlossDetails char={item.char} meaning={meaning} />}
-              onOpen={() => setOpen({ char: item.char, meaning })}
+              onOpen={() =>
+                setOpen({
+                  char: item.char,
+                  meaning
+                })
+              }
             >
               {content}
             </DetailsTrigger>

@@ -2,7 +2,7 @@
 description: Trang khóa học dùng chung cho mọi cấp: các view, route, SEO, menu
 paths:
   - 'src/features/course/**'
-  - 'src/app/*/*jlptLevel*/**'
+  - 'src/app/**/*jlptLevel*/**'
   - 'src/constants/courses/*.ts'
 ---
 
@@ -19,7 +19,7 @@ paths:
 
 ## Wiring
 
-- Routes are file-based under `app/[jlptLevel]/**/page.tsx`: `/:level`, `/:level/:lessonId`, `.../grammar`, `.../reading`, `.../sentences` (no `/lesson/` segment). Shared vocabulary lives at `app/vocabulary`. `app/sentences` only redirects to a lesson sentence-writing page. Each course route file awaits `[jlptLevel]` and passes it as a prop; the view reads `lessonId` via `useParams`. `generateStaticParams` comes from `@/i18n/route-helpers` (`courseLevelParams`, `courseLessonParams`, and grammar/reading-filtered variants). `routes.ts` declares per-level index entries plus `/vocabulary` for SEO keys. Lesson sentence pages are covered by `COURSE_SITEMAP_PATHS`.
+- Routes are file-based under `app/[locale]/[jlptLevel]/**/page.tsx`: `/:level`, `/:level/:lessonId`, `.../grammar`, `.../reading`, `.../sentences` (no `/lesson/` segment). Shared vocabulary lives at `app/[locale]/vocabulary`. `app/[locale]/sentences` only redirects to a lesson sentence-writing page. Each course route file awaits `[jlptLevel]` and passes it as a prop; the view reads `lessonId` via `useParams`. `generateStaticParams` comes from `@/i18n/route-helpers` (`courseLevelParams`, `courseLessonParams`, and grammar/reading-filtered variants). `routes.ts` declares per-level index entries plus `/vocabulary` for SEO keys. Lesson sentence pages are covered by `COURSE_SITEMAP_PATHS`.
 - `getSeoRouteKey` maps any `/n5`…`/n1` (and `/frontend`) path to that level key. Course index/intro/reference use the light `getCourseSeo` copy of `seoTitle`/`seoDescription`. Lesson routes (`/:level/lesson-N` and vocab/grammar/reading/sentences) keep the `JLPT N5`/`JLPT N4` prefix, then that lesson's title (`Lesson N: {title}` / `Bài N: {title}`), and use `focus` as the meta description. Intro and reference use the same prefix plus their page title (`Mở đầu` / `Thông tin tham khảo`) and page intro, via `src/i18n/seo-meta.ts`.
 - Each course is a nav group generated from the registry in `src/constants/nav-items.ts`; `app-drawer-content.tsx` renders course-group labels via `group.label`, while the Home/Alphabet groups use `labelKey` + `t()`.
-- Shared course UI strings live under the `course.*` key namespace in `src/i18n/messages/vi/course.ts`. Per-level titles/intros come from course DATA, not translations.
+- Shared course UI strings live under the `course.*` key namespace in `src/i18n/messages/course.ts`. Per-level titles/intros come from course DATA, not translations.

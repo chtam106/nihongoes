@@ -69,7 +69,11 @@ const META_FILES = {
  * The R2 free allowance: Class A operations (writes, copies) and Class B (reads) each month, and
  * storage (10 GB-month: under 10 GB stored all month is free; counted in decimal GB to be safe).
  */
-const FREE_TIER = { classA: 1_000_000, classB: 10_000_000, storageBytes: 10_000_000_000 };
+const FREE_TIER = {
+  classA: 1_000_000,
+  classB: 10_000_000,
+  storageBytes: 10_000_000_000
+};
 const CONCURRENCY = 8;
 /** A clip never changes under its URL: a remade one gets a new `?v=N` (see the top of this file). */
 const CACHE_CONTROL = 'public, max-age=31536000, immutable';
@@ -143,7 +147,10 @@ function checkFreeTier(plannedWrites: number, storageAfter?: number): void {
 }
 
 /** Requests sent by this run, added to the month's total at the end. */
-const runOperations = { classA: 0, classB: 0 };
+const runOperations = {
+  classA: 0,
+  classB: 0
+};
 
 const sha256 = (data: Buffer | string) => createHash('sha256').update(data).digest('hex');
 const hmac = (key: Buffer | string, data: string) =>
@@ -393,7 +400,11 @@ async function main() {
     .map((path) => {
       const body = readFileSync(path);
 
-      return { key: relative(audioDir, path).split(sep).join('/'), body, hash: sha256(body) };
+      return {
+        key: relative(audioDir, path).split(sep).join('/'),
+        body,
+        hash: sha256(body)
+      };
     })
     .filter((file) => force || record[file.key] !== file.hash);
   const replaced = pending.filter((file) => record[file.key] && record[file.key] !== file.hash);
@@ -565,7 +576,10 @@ function recordOperations(): void {
 
   const usage = readUsage();
   const month = currentMonth();
-  const total = usage.months[month] ?? { classA: 0, classB: 0 };
+  const total = usage.months[month] ?? {
+    classA: 0,
+    classB: 0
+  };
 
   total.classA += runOperations.classA;
   total.classB += runOperations.classB;

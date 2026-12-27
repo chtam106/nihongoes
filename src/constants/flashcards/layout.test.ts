@@ -14,7 +14,12 @@ describe('sanitizeFlashcardLayout', () => {
 
   it('falls back to the default for missing or unknown parts', () => {
     expect(sanitizeFlashcardLayout(null)).toEqual(DEFAULT_FLASHCARD_LAYOUT);
-    expect(sanitizeFlashcardLayout({ buttonRow: 'top', gradeButtons: 'column' })).toEqual({
+    expect(
+      sanitizeFlashcardLayout({
+        buttonRow: 'top',
+        gradeButtons: 'column'
+      })
+    ).toEqual({
       ...DEFAULT_FLASHCARD_LAYOUT,
       gradeButtons: 'column'
     });

@@ -21,7 +21,7 @@ import {
   type AccountSyncStatus
 } from '@/features/account-sync/account-sync.ts';
 import { useFlashcardReviews } from '@/features/flashcards/use-flashcard-reviews.ts';
-import { usePathname } from 'next/navigation';
+import { useBarePathname } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { useIsClient } from '@/utils/use-is-client.ts';
@@ -80,7 +80,7 @@ export function shouldOpenDailyReviewPrompt(
  */
 export function DailyReviewPrompt() {
   const { t } = useTranslation();
-  const pathname = usePathname();
+  const pathname = useBarePathname();
   const isClient = useIsClient();
   const { store } = useFlashcardReviews();
   const { status } = useSyncExternalStore(
@@ -99,7 +99,11 @@ export function DailyReviewPrompt() {
           due: onReviewPage ? 0 : dueCardIds(store, today).length,
           remind: onReviewPage ? 0 : promptDueCardIds(store, today).length
         }))
-      : { day: 0, due: 0, remind: 0 };
+      : {
+          day: 0,
+          due: 0,
+          remind: 0
+        };
   const [promptDay, setPromptDay] = usePersistentState(REVIEW_PROMPT_DAY_KEY, 0, sanitizeDay);
   const [preferences, setPreferences] = useUserPreferences();
   const open = shouldOpenDailyReviewPrompt(
@@ -120,16 +124,37 @@ export function DailyReviewPrompt() {
       maxWidth="xs"
       aria-labelledby="daily-review-prompt-title"
       aria-describedby="daily-review-prompt-count"
-      slotProps={{ paper: { sx: { borderRadius: 4, m: 2 } } }}
+      slotProps={{
+        paper: {
+          sx: {
+            borderRadius: 4,
+            m: 2
+          }
+        }
+      }}
     >
       <IconButton
         aria-label={t('flashcards.close')}
         onClick={close}
-        sx={{ position: 'absolute', top: 12, right: 12 }}
+        sx={{
+          position: 'absolute',
+          top: 12,
+          right: 12
+        }}
       >
         <CloseOutlined />
       </IconButton>
-      <Stack spacing={3} sx={{ p: { xs: 3, sm: 4 }, alignItems: 'center', textAlign: 'center' }}>
+      <Stack
+        spacing={3}
+        sx={{
+          p: {
+            xs: 3,
+            sm: 4
+          },
+          alignItems: 'center',
+          textAlign: 'center'
+        }}
+      >
         <IconBadge>
           <EventRepeatOutlined />
         </IconBadge>
@@ -161,17 +186,28 @@ export function DailyReviewPrompt() {
             component={AppLink}
             to={routes.review}
             onClick={close}
-            sx={{ minHeight: 52, fontWeight: 700, textTransform: 'none' }}
+            sx={{
+              minHeight: 52,
+              fontWeight: 700,
+              textTransform: 'none'
+            }}
           >
             {t('flashcards.reviewPromptOpen')}
           </Button>
           <Button
             size="large"
             onClick={() => {
-              setPreferences({ ...preferences, showReviewReminder: false });
+              setPreferences({
+                ...preferences,
+                showReviewReminder: false
+              });
               close();
             }}
-            sx={{ minHeight: 48, color: 'text.secondary', textTransform: 'none' }}
+            sx={{
+              minHeight: 48,
+              color: 'text.secondary',
+              textTransform: 'none'
+            }}
           >
             {t('flashcards.reviewPromptNever')}
           </Button>

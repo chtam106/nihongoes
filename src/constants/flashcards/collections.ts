@@ -103,7 +103,10 @@ export type FlashcardStore = {
   hidden: string[];
 };
 
-export const EMPTY_FLASHCARD_STORE: FlashcardStore = { overrides: [], hidden: [] };
+export const EMPTY_FLASHCARD_STORE: FlashcardStore = {
+  overrides: [],
+  hidden: []
+};
 
 /** Stable id for the initial empty custom collection on `/flashcards?tab=mine`. */
 export const UNTITLED_FLASHCARD_COLLECTION_ID = 'untitled';
@@ -190,7 +193,12 @@ export function clipCard(text: string, meaning: string): FlashcardCard | null {
 
   const gloss = clipPhrase(meaning) || phrase;
 
-  return { id: clipCardId(phrase), type: 'phrase', text: phrase, meaning: gloss };
+  return {
+    id: clipCardId(phrase),
+    type: 'phrase',
+    text: phrase,
+    meaning: gloss
+  };
 }
 
 function clipCardFromEntry(entry: unknown): FlashcardCard | null {
@@ -213,7 +221,12 @@ function clipCardFromEntry(entry: unknown): FlashcardCard | null {
 
   const gloss = typeof record.meaning === 'string' ? clipPhrase(record.meaning) || phrase : phrase;
 
-  return { id, type: 'phrase', text: phrase, meaning: gloss };
+  return {
+    id,
+    type: 'phrase',
+    text: phrase,
+    meaning: gloss
+  };
 }
 
 function resolvedCards(cards: readonly FlashcardCard[]): FlashcardCard[] {
@@ -244,10 +257,16 @@ export function flashcardCard(id: string, type?: FlashcardCardType): FlashcardCa
   }
 
   if (derived === 'vocab' && type === 'phrase') {
-    return { id, type: 'phrase' };
+    return {
+      id,
+      type: 'phrase'
+    };
   }
 
-  return { id, type: derived };
+  return {
+    id,
+    type: derived
+  };
 }
 
 export function flashcardCards(ids: readonly string[]): FlashcardCard[] {
@@ -424,7 +443,11 @@ export function sanitizeFlashcardCollections(value: unknown): FlashcardCollectio
     const cards = sanitizeCards(record.cards ?? record.cardIds);
 
     seenIds.add(id);
-    collections.push({ id, name, cards });
+    collections.push({
+      id,
+      name,
+      cards
+    });
   }
 
   return collections;
@@ -487,7 +510,10 @@ export function setCardsInCollection(
 
       changed = true;
 
-      return { ...collection, cards: remaining };
+      return {
+        ...collection,
+        cards: remaining
+      };
     }
 
     const present = new Set(collection.cards.map((item) => item.id));
@@ -512,7 +538,10 @@ export function setCardsInCollection(
 
     changed = true;
 
-    return { ...collection, cards: [...merged, ...missing] };
+    return {
+      ...collection,
+      cards: [...merged, ...missing]
+    };
   });
 
   return changed ? next : collections;
@@ -538,7 +567,14 @@ export function createCollection(
   const single = options.cardId ? flashcardCard(options.cardId, options.cardType) : null;
   const cards = resolvedCards([...(single ? [single] : []), ...(options.cards ?? [])]);
 
-  return [{ id, name: trimmed, cards }, ...collections];
+  return [
+    {
+      id,
+      name: trimmed,
+      cards
+    },
+    ...collections
+  ];
 }
 
 export function renameCollection(
@@ -553,7 +589,12 @@ export function renameCollection(
   }
 
   return collections.map((collection) =>
-    collection.id === collectionId ? { ...collection, name: trimmed } : collection
+    collection.id === collectionId
+      ? {
+          ...collection,
+          name: trimmed
+        }
+      : collection
   );
 }
 
@@ -570,7 +611,10 @@ export function deleteCollection(
 
 export function sanitizeFlashcardStore(value: unknown): FlashcardStore {
   if (Array.isArray(value)) {
-    return { overrides: sanitizeFlashcardCollections(value), hidden: [] };
+    return {
+      overrides: sanitizeFlashcardCollections(value),
+      hidden: []
+    };
   }
 
   if (!value || typeof value !== 'object') {
@@ -631,7 +675,10 @@ export function replaceCustomCollections(
   const builtins = store.overrides.filter((collection) => isDefaultCollectionId(collection.id));
   const persisted = custom.filter((collection) => !isEphemeralUntitled(collection));
 
-  return { overrides: [...persisted, ...builtins], hidden: store.hidden };
+  return {
+    overrides: [...persisted, ...builtins],
+    hidden: store.hidden
+  };
 }
 
 /** Built-in collections, with the user's card edits and deletions applied. */
@@ -647,7 +694,11 @@ export function resolveCollections(
     const override = overrides.get(collection.id);
 
     if (!override) {
-      return { id: collection.id, name: collection.name, cards: collection.cards };
+      return {
+        id: collection.id,
+        name: collection.name,
+        cards: collection.cards
+      };
     }
 
     return {
@@ -692,7 +743,10 @@ export function storeFromResolved(
     });
   }
 
-  return { overrides, hidden: [] };
+  return {
+    overrides,
+    hidden: []
+  };
 }
 
 function unionCards(primary: readonly FlashcardCard[], extra: readonly FlashcardCard[]) {

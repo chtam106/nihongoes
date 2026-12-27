@@ -2,8 +2,10 @@
 
 import { useEffect, useSyncExternalStore } from 'react';
 import HistoryOutlinedIcon from '@mui/icons-material/HistoryOutlined';
-import { usePathname, useSearchParams } from 'next/navigation';
+import { useSearchParams } from 'next/navigation';
 import { storageKey } from '@/constants/site.ts';
+import { splitLocale } from '@/i18n/locale.ts';
+import { useBarePathname, usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 import { LinkRow } from '@/components/link-row';
 import { latestLessonPerKind, useCurrentLessons } from '@/features/course/current-lesson';
@@ -14,8 +16,9 @@ import { barePath, pageTitleFromPath } from './page-title.ts';
 const LAST_PAGE_KEY = storageKey('LAST_PAGE');
 const LAST_PAGE_USED_KEY = storageKey('LAST_PAGE_USED');
 
+/** Without `/vi`: the page opens again in the language of the page that offers it. */
 function currentPage() {
-  return `${window.location.pathname}${window.location.search}${window.location.hash}`;
+  return `${splitLocale(window.location.pathname).path}${window.location.search}${window.location.hash}`;
 }
 
 function isSavedPage(value: string | null): value is string {
@@ -84,7 +87,7 @@ function subscribeHash(onStoreChange: () => void) {
 }
 
 function useCurrentPage() {
-  const pathname = usePathname();
+  const pathname = useBarePathname();
   const search = useSearchParams().toString();
   const hash = useSyncExternalStore(
     subscribeHash,
@@ -114,6 +117,7 @@ export function LastPageSaver() {
  */
 export function RestoreSessionLink() {
   const { t } = useTranslation();
+  const locale = usePageLocale();
   const here = useCurrentPage();
   const lastPage = useSyncExternalStore(subscribe, readLastPage, () => null);
   const used = useSyncExternalStore(subscribeUsed, readHistoryUsed, () => false);
@@ -136,8 +140,8 @@ export function RestoreSessionLink() {
     <LinkRow
       icon={<HistoryOutlinedIcon />}
       title={t('nav.lastPage')}
-      subtitle={pageTitleFromPath(lastPage, t)}
-      href={lastPage}
+      subtitle={pageTitleFromPath(lastPage, t, locale)}
+      to={lastPage}
       onClick={markHistoryUsed}
       highlight
     />

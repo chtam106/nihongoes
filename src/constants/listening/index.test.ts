@@ -1,8 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { MOCK_TESTS } from '@/constants/mock-tests/index.ts';
+import { MOCK_LEVELS, mockTestsIn } from '@/constants/mock-tests/index.ts';
 import { lineUnits } from '@/utils/kana-timing.ts';
 import { rubyReading } from '@/utils/ruby-text.ts';
-import { LISTENING_EXERCISES, LISTENING_IDS, LISTENING_LEVELS, listeningTimings } from './index.ts';
+import {
+  listeningExercisesIn,
+  LISTENING_IDS,
+  LISTENING_LEVELS,
+  listeningTimings
+} from './index.ts';
 
 /** What a line sounds like: the mock tests write in kana what the exercises write in kanji. */
 const spoken = (text: string) => rubyReading(text).replace(/\s/g, '');
@@ -12,7 +17,7 @@ const KANJI = /[\u4e00-\u9fff々]/;
 describe('listening exercises', () => {
   it('lists the same ids as the exercises', () => {
     for (const level of LISTENING_LEVELS) {
-      expect(LISTENING_EXERCISES[level].map((exercise) => exercise.id)).toEqual([
+      expect(listeningExercisesIn(level, 'vi').map((exercise) => exercise.id)).toEqual([
         ...LISTENING_IDS[level]
       ]);
     }
@@ -20,7 +25,7 @@ describe('listening exercises', () => {
 
   it('keeps the exercises of one kind together', () => {
     for (const level of LISTENING_LEVELS) {
-      const kinds = LISTENING_EXERCISES[level].map((exercise) => exercise.kind);
+      const kinds = listeningExercisesIn(level, 'vi').map((exercise) => exercise.kind);
       const runs = kinds.filter((kind, index) => kind !== kinds[index - 1]);
 
       expect(runs).toEqual([...new Set(kinds)]);
@@ -28,7 +33,7 @@ describe('listening exercises', () => {
   });
 
   it('has a known speaker on every line, 4 choices (3 when only spoken) and a valid answer on every question', () => {
-    for (const exercise of LISTENING_LEVELS.flatMap((level) => LISTENING_EXERCISES[level])) {
+    for (const exercise of LISTENING_LEVELS.flatMap((level) => listeningExercisesIn(level, 'vi'))) {
       const ids = new Set(exercise.speakers.map((speaker) => speaker.id));
 
       for (const line of exercise.lines) {
@@ -43,7 +48,7 @@ describe('listening exercises', () => {
   });
 
   it('has every listening question type of the real test, with an instruction and an example', () => {
-    const drills = LISTENING_EXERCISES.n5.filter((exercise) => exercise.drill);
+    const drills = listeningExercisesIn('n5', 'vi').filter((exercise) => exercise.drill);
 
     expect(drills.map((exercise) => exercise.kind)).toEqual([
       'taskListening',
@@ -58,7 +63,7 @@ describe('listening exercises', () => {
   });
 
   it('translates only the instruction and the example in the player, never a scored question', () => {
-    for (const exercise of LISTENING_EXERCISES.n5) {
+    for (const exercise of listeningExercisesIn('n5', 'vi')) {
       const firstQuestion = exercise.drill?.partStarts[2] ?? 0;
 
       expect(
@@ -69,7 +74,7 @@ describe('listening exercises', () => {
   });
 
   it('gives every kanji in a line its furigana, so the transcript can time it', () => {
-    for (const exercise of LISTENING_LEVELS.flatMap((level) => LISTENING_EXERCISES[level])) {
+    for (const exercise of LISTENING_LEVELS.flatMap((level) => listeningExercisesIn(level, 'vi'))) {
       for (const line of exercise.lines) {
         const bare = lineUnits(line.ja).filter((unit) => !unit.reading && KANJI.test(unit.text));
 
@@ -79,8 +84,7 @@ describe('listening exercises', () => {
   });
 
   it('shares no whole talk with the mock tests', () => {
-    const talks = Object.values(MOCK_TESTS)
-      .flat()
+    const talks = MOCK_LEVELS.flatMap((level) => mockTestsIn(level, 'vi'))
       .flatMap((test) =>
         test.sections
           .flatMap((section) => section.mondai)
@@ -94,7 +98,7 @@ describe('listening exercises', () => {
 
     expect(talks.length).toBeGreaterThan(0);
 
-    for (const exercise of LISTENING_LEVELS.flatMap((level) => LISTENING_EXERCISES[level])) {
+    for (const exercise of LISTENING_LEVELS.flatMap((level) => listeningExercisesIn(level, 'vi'))) {
       const lines = new Set(exercise.lines.map((line) => spoken(line.ja)));
 
       // A few repeated lines are fine, half a talk or more is a copy.
@@ -107,7 +111,7 @@ describe('listening exercises', () => {
   });
 
   it('has mora timings for every line (run pnpm voicevox:audio --level listening)', () => {
-    for (const exercise of LISTENING_LEVELS.flatMap((level) => LISTENING_EXERCISES[level])) {
+    for (const exercise of LISTENING_LEVELS.flatMap((level) => listeningExercisesIn(level, 'vi'))) {
       expect(listeningTimings(exercise).every(Boolean), exercise.id).toBe(true);
     }
   });
