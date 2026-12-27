@@ -54,13 +54,21 @@ type SheetKanjiBoxProps = {
 
 /** The framed row with every kanji of the unit, at the top of its first page. */
 export function SheetKanjiBox({ kanji }: SheetKanjiBoxProps) {
+  // On a phone a long row breaks into even lines of seven, not twelve kanji and two left over.
+  const even = [...kanji].length > 10;
+
   return (
     <Box
       lang="ja"
       sx={{
         border: 1,
         borderColor: 'text.primary',
-        display: 'flex',
+        display: {
+          xs: even ? 'grid' : 'flex',
+          sm: 'flex'
+        },
+        gridTemplateColumns: 'repeat(7, 1fr)',
+        justifyItems: 'center',
         flexWrap: 'wrap',
         justifyContent: 'center',
         columnGap: {
@@ -121,8 +129,11 @@ function HeaderKanjiDetails({ kanji }: HeaderKanjiDetailsProps) {
   );
 }
 
+/** `yen (Japanese money)` -> `yen`: under a kanji there is room for the meaning only. */
+const withoutNote = (meaning: string) => meaning.replace(/ \([^)]*\)/g, '');
+
 type HeaderKanjiCellProps = {
-  number: number;
+  number?: number;
   char: string;
   /** Under the kanji: its Hán-Việt, or its meanings on an English page. */
   name: string;
@@ -131,18 +142,20 @@ type HeaderKanjiCellProps = {
 function HeaderKanjiCell({ number, char, name }: HeaderKanjiCellProps) {
   return (
     <>
-      <Box
-        component="span"
-        aria-hidden
-        sx={{
-          display: 'block',
-          fontSize: '0.75rem',
-          lineHeight: 1.1,
-          color: 'text.secondary'
-        }}
-      >
-        {number}
-      </Box>
+      {number !== undefined && (
+        <Box
+          component="span"
+          aria-hidden
+          sx={{
+            display: 'block',
+            fontSize: '0.75rem',
+            lineHeight: 1.1,
+            color: 'text.secondary'
+          }}
+        >
+          {number}
+        </Box>
+      )}
       <Box
         component="span"
         lang="ja"
@@ -175,6 +188,7 @@ type SheetHeaderProps = {
   /** Vietnamese name of the page, for a page with no kanji row. */
   title?: string;
   kanji?: readonly HeaderKanji[];
+  /** Number of the first kanji in the series; left out, no kanji is numbered (a unit about numbers). */
   firstNumber?: number;
 };
 
@@ -184,7 +198,7 @@ export function SheetHeader({
   label,
   title,
   kanji = [],
-  firstNumber = 1
+  firstNumber
 }: SheetHeaderProps) {
   const { t } = useTranslation();
   const [open, setOpen] = useState<HeaderKanji | null>(null);
@@ -237,8 +251,9 @@ export function SheetHeader({
             gridTemplateColumns: title
               ? '1fr'
               : {
-                  xs: 'repeat(3, 1fr)',
-                  sm: 'repeat(5, 1fr)'
+                  // A phone fits four Hán-Việt names in a row, but only three English meanings.
+                  xs: `repeat(${hasDetails && kanji.length > 5 ? 4 : 3}, 1fr)`,
+                  sm: `repeat(${Math.min(kanji.length, 7)}, 1fr)`
                 },
             alignItems: title ? 'center' : 'start',
             textAlign: 'center',
@@ -250,7 +265,7 @@ export function SheetHeader({
         >
           {title && <Typography sx={{ fontWeight: 600 }}>{title}</Typography>}
           {kanji.map((item, index) => {
-            const number = firstNumber + index;
+            const number = firstNumber === undefined ? undefined : firstNumber + index;
 
             if (!item.hanViet) {
               return (
@@ -258,7 +273,7 @@ export function SheetHeader({
                   <HeaderKanjiCell
                     number={number}
                     char={item.char}
-                    name={item.meanings.join(', ')}
+                    name={item.meanings.map(withoutNote).join(', ')}
                   />
                 </Box>
               );
@@ -289,20 +304,77 @@ export function SheetHeader({
   );
 }
 
+/** A run of kana and kanji inside a Vietnamese or English sentence. */
+const JAPANESE_RUN = /([\u3041-\u30ff\u3400-\u9fff々]+)/;
+
+type WholeJapaneseProps = {
+  text: string;
+};
+
+/** A note with every Japanese word kept on one line: a reading cut in two (し / がつ) is hard to read. */
+function WholeJapanese({ text }: WholeJapaneseProps) {
+  return text.split(JAPANESE_RUN).map((part, index) =>
+    index % 2 === 1 ? (
+      <Box key={index} component="span" lang="ja" sx={{ whiteSpace: 'nowrap' }}>
+        {part}
+      </Box>
+    ) : (
+      part
+    )
+  );
+}
+
 type SheetNoteProps = {
   lines: readonly ReactNode[];
+  /** No space below: for a note that ends a group. */
+  flush?: boolean;
 };
 
 /** What a teacher would add to the page: a short explanation, straight on the sheet. */
-export function SheetNote({ lines }: SheetNoteProps) {
+export function SheetNote({ lines, flush = false }: SheetNoteProps) {
   return (
-    <Box sx={{ my: 2 }}>
+    <Box
+      sx={{
+        mt: 2,
+        mb: flush ? 0 : 2
+      }}
+    >
       {lines.map((line, index) => (
-        <Typography key={index} sx={{ '& + &': { mt: 0.5 } }}>
-          {line}
+        <Typography key={index} sx={{ '& + &': { mt: 1 } }}>
+          {typeof line === 'string' ? <WholeJapanese text={line} /> : line}
         </Typography>
       ))}
     </Box>
+  );
+}
+
+/** A piece of a hint: plain text, or a link to another part of the unit. */
+export type HintPart<T = string> = {
+  text: T;
+  /** The `id` of a `Sheet`. */
+  to?: string;
+};
+
+type SheetHintProps = {
+  parts: readonly HintPart[];
+};
+
+/** A one-line note that may link to other parts of the unit: "If you forget, go back to 2-A". */
+export function SheetHint({ parts }: SheetHintProps) {
+  return (
+    <SheetNote
+      lines={[
+        parts.map(({ text, to }, index) =>
+          to ? (
+            <SheetLink key={index} to={to}>
+              {text}
+            </SheetLink>
+          ) : (
+            text
+          )
+        )
+      ]}
+    />
   );
 }
 

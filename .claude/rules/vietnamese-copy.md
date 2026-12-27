@@ -2,6 +2,7 @@
 description: Tiếng Việt trong bài học: câu tự nhiên, nghĩa đứng một mình phải rõ, từ mượn
 paths:
   - 'src/constants/{courses,mock-tests,listening,kanji}/**'
+  - 'src/features/kanji-n5/**'
   - 'src/i18n/messages/**'
   - 'src/utils/loanword-meaning*'
   - 'scripts/audit-vi.mjs'

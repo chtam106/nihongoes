@@ -5,6 +5,7 @@ import { useMemo } from 'react';
 import { Box, Stack } from '@mui/material';
 import { FuriganaText } from '@/components/furigana-text';
 import { SectionNav } from '@/components/section-nav';
+import { Blank } from '@/features/kanji-n5/blank.tsx';
 import { ChoiceLine } from '@/features/kanji-n5/choice-line.tsx';
 import { KanjiLookup } from '@/features/kanji-n5/kanji-lookup.tsx';
 import { QuizResult, useQuizRound } from '@/features/kanji-n5/quiz-result.tsx';
@@ -24,68 +25,6 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { rubyTextParts } from '@/utils/ruby-text.ts';
 import type { Unit1Content } from './content.ts';
 import { Unit1Picture } from './picture.tsx';
-
-type BlankProps = {
-  /** Reading printed above the box. */
-  reading?: string;
-  /** Number of boxes, one per kanji. */
-  size?: number;
-  /** The kanji to write in, once the question is solved. */
-  filled?: string;
-};
-
-/** Empty writing boxes, with the reading above them. */
-function Blank({ reading, size = 1, filled }: BlankProps) {
-  return (
-    <Box
-      component="span"
-      sx={{
-        display: 'inline-block',
-        verticalAlign: 'bottom',
-        textAlign: 'center',
-        mx: 0.5
-      }}
-    >
-      {reading && (
-        <Box
-          component="span"
-          lang="ja"
-          sx={{
-            display: 'block',
-            fontSize: '0.75em',
-            lineHeight: 1.3
-          }}
-        >
-          {reading}
-        </Box>
-      )}
-      <Box
-        component="span"
-        sx={{
-          display: 'flex',
-          justifyContent: 'center'
-        }}
-      >
-        {Array.from({ length: size }, (_, index) => (
-          <Box
-            key={index}
-            component="span"
-            lang="ja"
-            sx={{
-              width: 32,
-              height: 32,
-              border: 1,
-              borderColor: 'text.primary',
-              lineHeight: '30px'
-            }}
-          >
-            {filled?.[index]}
-          </Box>
-        ))}
-      </Box>
-    </Box>
-  );
-}
 
 type Unit1Props = {
   /** The page in one language, picked by the server page. */
@@ -194,7 +133,7 @@ export function Unit1({ content }: Unit1Props) {
 
         <Sheet id="doctor">
           <SheetHeader
-            labelPrefix="1"
+            labelPrefix="１"
             label="{漢|かん}{字|じ}{博士|はかせ}"
             title={t('kanjiN5.doctor')}
           />
@@ -321,11 +260,7 @@ export function Unit1({ content }: Unit1Props) {
                       lineHeight: 1.7
                     }}
                   >
-                    <Blank
-                      reading={reading}
-                      size={answer.length}
-                      filled={solved ? answer : undefined}
-                    />
+                    <Blank reading={reading} filled={solved ? answer : undefined} />
                     <FuriganaText {...rubyTextParts(after)} />
                   </Box>
                 )}

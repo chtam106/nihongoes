@@ -1,5 +1,10 @@
 import { inLocale, type Bilingual } from '@/i18n/bilingual.ts';
 import type { Locale } from '@/i18n/locale.ts';
+import type {
+  KanjiQuestion,
+  MeaningQuestion,
+  SentenceQuestion
+} from '@/features/kanji-n5/questions.ts';
 import type { LookupKanji } from '@/features/kanji-n5/kanji-lookup.tsx';
 import type { UsageLine } from '@/features/kanji-n5/usage-section.tsx';
 import type { BookWord } from '@/features/kanji-n5/word-card.tsx';
@@ -54,28 +59,6 @@ export type NameReading<T = string> = {
   answer: string;
   word: BookWord<T>;
   why: T;
-};
-
-export type SentenceQuestion<T = string> = {
-  ja: string;
-  meaning: T;
-  choices: string[];
-  answer: string;
-};
-
-export type KanjiQuestion<T = string> = {
-  reading: string;
-  after: RubyText;
-  choices: string[];
-  answer: string;
-  word: BookWord<T>;
-};
-
-export type MeaningQuestion<T = string> = {
-  kanji: string;
-  choices: T[];
-  answer: T;
-  word: BookWord<T>;
 };
 
 const labels: Unit1Labels<Bilingual> = {

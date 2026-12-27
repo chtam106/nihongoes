@@ -1,13 +1,14 @@
 /**
- * Heuristic audit for unnatural Vietnamese in course, kanji, listening and mock test content (every string in the data files; the rules only match Vietnamese).
+ * Heuristic audit for unnatural Vietnamese in course, kanji, Kanji N5, listening and mock test content (every string in the data files; the rules only match Vietnamese).
  * Run: node scripts/audit-vi.mjs
  */
 import fs from 'fs';
 import path from 'path';
 
-const ROOTS = ['courses', 'kanji', 'listening', 'mock-tests'].map((folder) =>
-  path.join(process.cwd(), 'src/constants', folder)
-);
+const ROOTS = [
+  ...['courses', 'kanji', 'listening', 'mock-tests'].map((folder) => `src/constants/${folder}`),
+  'src/features/kanji-n5'
+].map((folder) => path.join(process.cwd(), folder));
 
 const RULES = [
   {
@@ -57,7 +58,7 @@ function walk(dir, out = []) {
     const p = path.join(dir, name);
     const st = fs.statSync(p);
     if (st.isDirectory()) walk(p, out);
-    else if (name.endsWith('.ts')) out.push(p);
+    else if (name.endsWith('.ts') && !name.endsWith('.test.ts')) out.push(p);
   }
   return out;
 }

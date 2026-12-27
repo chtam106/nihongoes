@@ -8,8 +8,12 @@ export const kanjiN5 = {
     en: 'Learn kanji through words and sentences you have already met in the JLPT N5 course.'
   },
   unitLabel: {
-    vi: 'Unit {number}',
+    vi: 'Bài {number}',
     en: 'Unit {number}'
+  },
+  unitTitle: {
+    vi: 'Bài {number}: {title}',
+    en: 'Unit {number}: {title}'
   },
   afterLesson: {
     vi: 'Học sau bài {lesson} của khóa N5',

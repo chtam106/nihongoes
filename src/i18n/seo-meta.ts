@@ -294,7 +294,7 @@ async function getKanjiN5PageSeo(
   locale: Locale
 ): Promise<SeoText | undefined> {
   const id = /^\/kanji-n5\/([^/]+)$/.exec(logicalPath)?.[1];
-  const unit = id ? getKanjiN5Unit(id) : undefined;
+  const unit = id ? getKanjiN5Unit(id, locale) : undefined;
 
   if (!unit) {
     return undefined;
@@ -306,7 +306,10 @@ async function getKanjiN5PageSeo(
   });
 
   return {
-    title: `${SITE_NAME} | ${t('title')} | ${t('unitLabel', { number: unit.number })}: ${unit.kanji}`,
+    title: `${SITE_NAME} | ${t('title')} | ${t('unitTitle', {
+      number: unit.number,
+      title: unit.title
+    })} (${unit.kanji})`,
     description: t('intro')
   };
 }

@@ -26,7 +26,7 @@ import {
   KANJI_BASE_PATH,
   KANJI_RADICALS_PATH
 } from '@/constants/kanji/index.ts';
-import { kanjiN5UnitPath, kanjiN5Units } from '@/constants/kanji-n5/index.ts';
+import { kanjiN5UnitPath, kanjiN5UnitsIn } from '@/constants/kanji-n5/index.ts';
 import { routes } from '@/constants/routes.ts';
 import { MOCK_TEST_PATH } from '@/constants/mock-tests/paths.ts';
 import type { Lesson } from '@/types/course.ts';
@@ -113,15 +113,15 @@ const kanjiGroup = (locale: Locale): NavGroup => ({
   ]
 });
 
-const kanjiN5Group: NavGroup = {
+const kanjiN5Group = (locale: Locale): NavGroup => ({
   label: 'Kanji N5',
   path: routes.kanjiN5,
   icon: BrushOutlinedIcon,
-  children: kanjiN5Units.map((unit) => ({
-    label: `Unit ${unit.number}`,
+  children: kanjiN5UnitsIn(locale).map((unit) => ({
+    label: formatLessonNavLabel(unit.number, unit.title),
     path: kanjiN5UnitPath(unit.id)
   }))
-};
+});
 
 const courseGroups = (locale: Locale): NavGroup[] =>
   courseSummariesIn(locale).map(({ level, name }) => ({
@@ -208,7 +208,7 @@ export const navGroupsIn = perLocale((locale): NavGroup[] => [
     ]
   },
   kanjiGroup(locale),
-  kanjiN5Group,
+  kanjiN5Group(locale),
   ...courseGroups(locale),
   {
     label: LABELS[locale].listening,
