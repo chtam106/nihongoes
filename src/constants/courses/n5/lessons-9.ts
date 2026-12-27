@@ -472,7 +472,7 @@ export const n5Lesson9: Lesson<Bilingual> = {
           speakerId: 'yuki',
           ja: 'ええ、{好|す}きです。',
           meaning: {
-            vi: 'Vâng, tôi thích.',
+            vi: 'Ừ, tôi thích.',
             en: 'Yes, I do.'
           }
         },

@@ -523,7 +523,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
           speakerId: 'tom',
           ja: 'おはようございます。ええ、いいお{天|てん}{気|き}ですね。',
           meaning: {
-            vi: 'Chào buổi sáng. Vâng, trời đẹp nhỉ.',
+            vi: 'Chào buổi sáng. Ừ, trời đẹp nhỉ.',
             en: "Good morning. Yes, it's lovely weather."
           }
         },
@@ -539,7 +539,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
           speakerId: 'tom',
           ja: 'ええ、ちょっとスーパーまで。りんごとパンを{買|か}います。',
           meaning: {
-            vi: 'Vâng, tôi ra siêu thị một lát. Tôi mua táo và bánh mì.',
+            vi: 'Ừ, tôi ra siêu thị một lát. Tôi mua táo và bánh mì.',
             en: "Yes, I'm just going to the supermarket. I'm going to buy some apples and bread."
           }
         },

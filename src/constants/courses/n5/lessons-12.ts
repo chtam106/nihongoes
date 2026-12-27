@@ -480,7 +480,7 @@ export const n5Lesson12: Lesson<Bilingual> = {
           speakerId: 'ken',
           ja: 'ええ、とてもにぎやかでした。{少|すこ}し{疲|つか}れました。',
           meaning: {
-            vi: 'Vâng, rất náo nhiệt. Tôi hơi mệt.',
+            vi: 'Ừ, rất náo nhiệt. Tôi hơi mệt.',
             en: "Yes, it was very lively. I'm a little tired."
           }
         }
