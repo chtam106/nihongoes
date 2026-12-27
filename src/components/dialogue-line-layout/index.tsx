@@ -12,6 +12,11 @@ type DialogueLineLayoutProps = {
   icon: ReactNode;
   japanese: ReactNode;
   translation?: ReactNode;
+  /**
+   * Keep the translation in the page but out of sight: a crawler that runs no JavaScript then
+   * reads each sentence with its meaning, while the reader still opens it with the toggle (`seo.md`).
+   */
+  translationHidden?: boolean;
 };
 
 /** Typography sx for dialogue Japanese: reserve furigana band when ruby is absent. */
@@ -23,7 +28,12 @@ export function dialogueJapaneseTypographySx(hasRuby: boolean): SxProps<Theme> {
 }
 
 /** Icon column + Japanese on one row; optional translation indented below. */
-export function DialogueLineLayout({ icon, japanese, translation }: DialogueLineLayoutProps) {
+export function DialogueLineLayout({
+  icon,
+  japanese,
+  translation,
+  translationHidden = false
+}: DialogueLineLayoutProps) {
   return (
     <Box>
       <Box
@@ -49,7 +59,7 @@ export function DialogueLineLayout({ icon, japanese, translation }: DialogueLine
       {translation && (
         <Box
           sx={{
-            display: 'flex',
+            display: translationHidden ? 'none' : 'flex',
             gap: 1,
             mt: 0.25
           }}

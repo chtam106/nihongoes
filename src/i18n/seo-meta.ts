@@ -1,17 +1,21 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { isCourseLevel } from '@/constants/courses/levels.ts';
-import { getCourseSeo } from '@/constants/courses/seo.ts';
+import { getCourseSeo, getCourseTextbook, getCourseTextbookName } from '@/constants/courses/seo.ts';
 import { kanjiTrackMetaIn } from '@/constants/kanji/track-meta.ts';
 import { getKanjiN5Unit } from '@/constants/kanji-n5/index.ts';
 import { getSeoRouteKey, type SeoRouteKey } from '@/constants/routes.ts';
-import { SITE_NAME, SITE_TAGLINE, SITE_URL } from '@/constants/site.ts';
+import { REVIEW_PATH } from '@/constants/courses/levels.ts';
+import { SITE_NAME, SITE_URL } from '@/constants/site.ts';
 import { pathInLocale, toLocale, type Locale } from '@/i18n/locale.ts';
 
 type SeoText = {
   title: string;
   description: string;
 };
+
+/** A search result cuts a description at about this many characters. */
+const MAX_DESCRIPTION_LENGTH = 160;
 
 const COURSE_LESSON_PATH =
   /^\/(n5|n4|n3|n2|n1|frontend)\/(lesson-\d+)(?:\/(vocabulary|grammar|reading|writing|sentences))?$/;
@@ -20,54 +24,17 @@ const LISTENING_PAGE_PATH = /^\/listening\/(n5|n4|n3|n2|n1)\/([^/]+)$/;
 const MOCK_TEST_PAGE_PATH = /^\/mock-test\/(n5|n4|n3|n2|n1)\/([^/]+)$/;
 const KANJI_PAGE_PATH = /^\/kanji\/([^/]+)(?:\/([^/]+)(?:\/(quiz|writing))?)?$/;
 
-type AlphabetPageSeo = {
-  titleKey: string;
-  descriptionKey: string;
-  exercise?: boolean;
-};
-
-const ALPHABET_PAGES: Record<string, AlphabetPageSeo> = {
-  '/alphabet/hiragana': {
-    titleKey: 'nav.hiragana',
-    descriptionKey: 'alphabet.hiraganaPageDescription'
-  },
-  '/alphabet/katakana': {
-    titleKey: 'nav.katakana',
-    descriptionKey: 'alphabet.katakanaPageDescription'
-  },
-  '/alphabet/combined': {
-    titleKey: 'nav.combined',
-    descriptionKey: 'alphabet.combinedPageDescription'
-  },
-  '/alphabet/exercise': {
-    titleKey: 'exercise.title',
-    descriptionKey: 'exercise.hubSubtitle'
-  },
-  '/alphabet/exercise/romaji': {
-    titleKey: 'exercise.guessRomaji',
-    descriptionKey: 'exercise.romajiDescription',
-    exercise: true
-  },
-  '/alphabet/exercise/character': {
-    titleKey: 'exercise.chooseCharacter',
-    descriptionKey: 'exercise.characterDescription',
-    exercise: true
-  },
-  '/alphabet/exercise/script-pair': {
-    titleKey: 'exercise.scriptPair',
-    descriptionKey: 'exercise.scriptPairDescription',
-    exercise: true
-  },
-  '/alphabet/exercise/writing': {
-    titleKey: 'exercise.writing',
-    descriptionKey: 'exercise.writingDescription',
-    exercise: true
-  },
-  '/alphabet/exercise/sentence': {
-    titleKey: 'exercise.sentenceTitle',
-    descriptionKey: 'exercise.sentenceDescription',
-    exercise: true
-  }
+/** The kana charts and exercises: each has its own title and description under `seo.alphabet`. */
+const ALPHABET_PAGES: Record<string, string> = {
+  '/alphabet/hiragana': 'alphabet.hiragana',
+  '/alphabet/katakana': 'alphabet.katakana',
+  '/alphabet/combined': 'alphabet.combined',
+  '/alphabet/exercise': 'alphabet.exercise',
+  '/alphabet/exercise/romaji': 'alphabet.exercise.romaji',
+  '/alphabet/exercise/character': 'alphabet.exercise.character',
+  '/alphabet/exercise/script-pair': 'alphabet.exercise.scriptPair',
+  '/alphabet/exercise/writing': 'alphabet.exercise.writing',
+  '/alphabet/exercise/sentence': 'alphabet.exercise.sentence'
 };
 
 async function getCourseExtraSeo(
@@ -99,9 +66,20 @@ async function getCourseExtraSeo(
     return undefined;
   }
 
+  // The intro on the reference page is one short line; the search result says which charts it has.
+  const description =
+    page === 'reference'
+      ? (
+          await getTranslations({
+            locale,
+            namespace: 'seo'
+          })
+        )('n5.reference.description')
+      : content.intro;
+
   return {
     title: `${SITE_NAME} | ${prefix} | ${content.title}`,
-    description: content.intro
+    description
   };
 }
 
@@ -166,9 +144,18 @@ async function getListeningPageSeo(
     namespace: 'listening'
   });
 
+  const values = {
+    level: listeningLevelName(level),
+    kind: t(`kinds.${exercise.kind}`),
+    intro: exercise.intro
+  };
+  // A JLPT question type shows its script only with the results, as the real test has none.
+  const extras = exercise.drill ? t('exerciseMetaExtrasDrill') : t('exerciseMetaExtras');
+  const full = `${t('exerciseMeta', values)} ${extras}`;
+
   return {
-    title: `${SITE_NAME} | ${t('hubTitle')} | ${listeningLevelName(level)} | ${exercise.title}`,
-    description: exercise.intro
+    title: `${SITE_NAME} | ${t('exerciseMetaTitle', values)} | ${exercise.title}`,
+    description: full.length <= MAX_DESCRIPTION_LENGTH ? full : t('exerciseMeta', values)
   };
 }
 
@@ -214,14 +201,48 @@ async function getCourseLessonSeo(
     locale,
     namespace: 'course'
   });
-  const lessonHeading = `${t('lessonLabel', { number: lesson.number })}: ${lesson.title}`;
-  const heading = section
-    ? `${t('lessonLabel', { number: lesson.number })} | ${t(practiceSeoKey(section))}`
-    : lessonHeading;
+  const prefix = `${SITE_NAME} | JLPT ${getCourse(level, locale).code}`;
+  const lessonLabel = t('lessonLabel', { number: lesson.number });
+  const textbook = getCourseTextbook(level);
+
+  if (section) {
+    return {
+      title: `${prefix} | ${lessonLabel} | ${t(practiceSeoKey(section))}`,
+      // The sentence page is the one practice page that is indexed, so it says what it is.
+      description:
+        section === 'sentences' && textbook
+          ? t('sentencesMetaTextbook', {
+              level: `JLPT ${getCourse(level, locale).code}`,
+              number: lesson.number,
+              textbook
+            })
+          : lesson.focus
+    };
+  }
+
+  if (!textbook) {
+    return {
+      title: `${prefix} | ${lessonLabel}: ${lesson.title}`,
+      description: lesson.focus
+    };
+  }
+
+  // The textbook and its lesson number are how learners search for a lesson. They are named here,
+  // in the meta tags, and not in the page (per the user's choice).
+  const values = {
+    words: lesson.vocab.length,
+    points: lesson.grammar.length,
+    number: lesson.number,
+    textbook
+  };
+  const full = `${t('lessonMetaTextbook', values)} ${lesson.focus}`;
 
   return {
-    title: `${SITE_NAME} | JLPT ${getCourse(level, locale).code} | ${heading}`,
-    description: lesson.focus
+    title: `${prefix} | ${textbook} | ${lessonLabel}: ${lesson.title}`,
+    description:
+      full.length <= MAX_DESCRIPTION_LENGTH
+        ? full
+        : `${t('lessonMetaTextbookShort', values)} ${lesson.focus}`
   };
 }
 
@@ -283,9 +304,26 @@ async function getKanjiPageSeo(logicalPath: string, locale: Locale): Promise<Seo
     ? `${t('lessonLabel', { number: lesson.number })} | ${sectionTitle}`
     : lessonHeading;
 
+  if (section) {
+    return {
+      title: `${SITE_NAME} | ${track.name} | ${heading}`,
+      description: track.intro
+    };
+  }
+
+  // Each lesson says which kanji it teaches; the track intro was the same on every lesson.
+  const values = {
+    track: track.name,
+    number: lesson.number,
+    title: lesson.title,
+    count: lesson.kanji.length,
+    kanji: lesson.kanji.map((entry) => entry.char).join('')
+  };
+  const full = `${t('lessonMeta', values)} ${t('lessonMetaCards')}`;
+
   return {
     title: `${SITE_NAME} | ${track.name} | ${heading}`,
-    description: track.intro
+    description: full.length <= MAX_DESCRIPTION_LENGTH ? full : t('lessonMeta', values)
   };
 }
 
@@ -318,18 +356,57 @@ async function getAlphabetPageSeo(
   logicalPath: string,
   locale: Locale
 ): Promise<SeoText | undefined> {
-  const page = ALPHABET_PAGES[logicalPath];
+  const key = ALPHABET_PAGES[logicalPath];
 
-  if (!page) {
+  if (!key) {
     return undefined;
   }
 
-  const t = await getTranslations({ locale });
-  const exercise = page.exercise ? ` | ${t('exercise.title')}` : '';
+  const t = await getTranslations({
+    locale,
+    namespace: 'seo'
+  });
 
   return {
-    title: `${SITE_NAME} | ${t('alphabet.title')}${exercise} | ${t(page.titleKey)}`,
-    description: t(page.descriptionKey)
+    title: `${SITE_NAME} | ${t(`${key}.title`)}`,
+    description: t(`${key}.description`)
+  };
+}
+
+const VOCABULARY_PAGE_PATH = /^\/vocabulary\/([^/]+)$/;
+
+/** One vocabulary list a course: its title and description name the course and count its words. */
+async function getVocabularyPageSeo(
+  logicalPath: string,
+  locale: Locale
+): Promise<SeoText | undefined> {
+  const level = VOCABULARY_PAGE_PATH.exec(logicalPath)?.[1];
+
+  if (!level || !isCourseLevel(level)) {
+    return undefined;
+  }
+
+  const { getCourse } = await import('@/constants/courses/index.ts');
+  const course = getCourse(level, locale);
+  const t = await getTranslations({
+    locale,
+    namespace: 'course'
+  });
+  const values = {
+    level: `JLPT ${course.code}`,
+    textbook: getCourseTextbook(level) ?? '',
+    textbookName: getCourseTextbookName(level, locale) ?? '',
+    count: course.lessons.reduce(
+      (total, lesson) => total + lesson.vocab.length + (lesson.phrases?.length ?? 0),
+      0
+    ),
+    first: course.lessons[0]?.number ?? 0,
+    last: course.lessons[course.lessons.length - 1]?.number ?? 0
+  };
+
+  return {
+    title: `${SITE_NAME} | ${t('vocabIndexMetaTitle', values)}`,
+    description: t('vocabIndexMeta', values)
   };
 }
 
@@ -357,7 +434,7 @@ async function getFlashcardCollectionSeo(
     namespace: 'seo'
   });
   const description = t('flashcards.description');
-  const parent = t('flashcards.title');
+  const parent = t('flashcards.parent');
 
   if (!collection) {
     return {
@@ -419,6 +496,12 @@ async function getSeoText(
     return alphabetPageSeo;
   }
 
+  const vocabularyPageSeo = await getVocabularyPageSeo(logicalPath, locale);
+
+  if (vocabularyPageSeo) {
+    return vocabularyPageSeo;
+  }
+
   const flashcardCollectionSeo = await getFlashcardCollectionSeo(logicalPath, locale);
 
   if (flashcardCollectionSeo) {
@@ -440,17 +523,46 @@ async function getSeoText(
   });
   const description = t(`${routeKey}.description`);
 
-  if (routeKey === 'home') {
-    return {
-      title: `${SITE_NAME} | ${SITE_TAGLINE}`,
-      description
-    };
-  }
-
   return {
     title: `${SITE_NAME} | ${t(`${routeKey}.title`)}`,
     description
   };
+}
+
+/**
+ * Pages that only show what one learner keeps in the browser (a flashcard collection, the daily
+ * review lists): their HTML is empty for a crawler, so they are kept out of search results and
+ * out of the sitemap, and links on them are still followed.
+ */
+export function isPersonalPage(logicalPath: string) {
+  return (
+    logicalPath === REVIEW_PATH ||
+    logicalPath.startsWith(`${REVIEW_PATH}/`) ||
+    FLASHCARD_COLLECTION_PATH.test(logicalPath)
+  );
+}
+
+const LESSON_QUIZ_PATH = /^\/(n5|n4|n3|n2|n1|frontend)\/lesson-\d+\/(vocabulary|grammar)$/;
+const KANJI_PRACTICE_PATH = /^\/kanji\/[^/]+\/[^/]+\/(quiz|writing)$/;
+
+/**
+ * Pages that are only a practice tool for a lesson that has its own page: the vocabulary and
+ * grammar quizzes of a course lesson, the quiz and writing pages of a kanji lesson, a mock test
+ * (opening one starts its clock). Their questions are drawn in the browser, so the HTML holds no
+ * more than a heading, and hundreds of them differ only by a lesson number. The page to find is
+ * the lesson or the hub.
+ */
+export function isPracticeOnlyPage(logicalPath: string) {
+  return (
+    LESSON_QUIZ_PATH.test(logicalPath) ||
+    KANJI_PRACTICE_PATH.test(logicalPath) ||
+    MOCK_TEST_PAGE_PATH.test(logicalPath)
+  );
+}
+
+/** `noindex, follow` and out of the sitemap: one test for both. */
+export function isNoindexPage(logicalPath: string) {
+  return isPersonalPage(logicalPath) || isPracticeOnlyPage(logicalPath);
 }
 
 function buildUrl(logicalPath: string, locale: Locale) {
@@ -498,10 +610,32 @@ export function createMetadata(path: string | ((params: MetadataParams) => strin
   };
 }
 
+const TITLE_SEPARATOR = ' | ';
+
+/**
+ * The title as it is shown: the page first, its parents after, the site name last
+ * (`Bài 5: Bạn đi đâu? | Minna no Nihongo | JLPT N5 | Nihongoes`). A search result cuts a title at
+ * about 60 characters, so what is cut is the site name, never the name of the page. The titles
+ * above are written site first, the order a reader goes down the site; this turns them round.
+ */
+export function pageFirstTitle(title: string) {
+  const [site, ...parts] = title.split(TITLE_SEPARATOR);
+
+  return [...parts.reverse(), site].join(TITLE_SEPARATOR);
+}
+
 /** Compute Next.js `Metadata` for a logical path. */
 export async function getSeoMetadata(logicalPath: string, locale: Locale): Promise<Metadata> {
   const routeKey = getSeoRouteKey(logicalPath);
-  const text = await getSeoText(routeKey, logicalPath, locale);
+  const written = await getSeoText(routeKey, logicalPath, locale);
+  // The home page is the site itself: its name stays in front.
+  const text =
+    routeKey === 'home'
+      ? written
+      : {
+          ...written,
+          title: pageFirstTitle(written.title)
+        };
   const canonicalUrl = buildUrl(logicalPath, locale);
 
   return {
@@ -509,7 +643,7 @@ export async function getSeoMetadata(logicalPath: string, locale: Locale): Promi
     description: text.description,
     applicationName: SITE_NAME,
     robots:
-      routeKey === 'notFound'
+      routeKey === 'notFound' || isNoindexPage(logicalPath)
         ? {
             index: false,
             follow: true

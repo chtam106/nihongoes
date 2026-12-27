@@ -1,4 +1,3 @@
-import { ClientOnly } from '@/components/client-only';
 import SentenceWritingPage from './_components/sentence-writing-page.tsx';
 import { getSentenceWriting } from '@/constants/courses/sentence-writing.ts';
 import { isCourseLevel, lessonSentencesPath } from '@/constants/courses/levels.ts';
@@ -23,9 +22,6 @@ export default async function Page({ params }: PageProps<{ jlptLevel: string; le
     ? getSentenceWriting(level, lessonId, locale)
     : undefined;
 
-  return (
-    <ClientOnly>
-      <SentenceWritingPage level={level} writing={writing} />
-    </ClientOnly>
-  );
+  // Nothing here is random or read from the browser, so the whole list is in the server HTML.
+  return <SentenceWritingPage level={level} writing={writing} />;
 }

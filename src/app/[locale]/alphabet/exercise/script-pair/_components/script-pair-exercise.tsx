@@ -6,7 +6,6 @@ import type { ScriptPairDirection } from '@/features/alphabet/exercise/exercise-
 import { ExercisePageLayout } from '@/features/alphabet/exercise/exercise-page-layout.tsx';
 import { ExerciseQuiz } from '@/features/alphabet/exercise/exercise-quiz-panel.tsx';
 import { ExerciseScopeControls } from '@/features/alphabet/exercise/exercise-scope-controls.tsx';
-import { ExerciseScopeHint } from '@/features/alphabet/exercise/exercise-scope-hint.tsx';
 import { useScriptPairExercisePreferences } from '@/features/alphabet/exercise/use-exercise-preferences.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
 
@@ -25,9 +24,7 @@ function ScriptPairExercisePage() {
 
   return (
     <ExercisePageLayout
-      title={t('exercise.scriptPair')}
-      subtitle={t('exercise.scriptPairDescription')}
-      note={<ExerciseScopeHint />}
+      kind="scriptPair"
       controls={
         <>
           <ToggleButtonGroup

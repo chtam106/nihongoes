@@ -39,6 +39,10 @@ export async function KanjiN5UnitPage({ locale, unit, children }: KanjiN5UnitPag
         <div>
           <PageBreadcrumb
             title={unit.title}
+            pageName={t('unitTitle', {
+              number: unit.number,
+              title: unit.title
+            })}
             items={[
               {
                 label: t('title'),

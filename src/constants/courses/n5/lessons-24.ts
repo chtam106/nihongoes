@@ -348,7 +348,7 @@ export const n5Lesson24: Lesson<Bilingual> = {
         {
           ja: '{友|とも}{達|だち}が{私|わたし}に{本|ほん}をくれました。',
           meaning: {
-            vi: 'Bạn tôi đã cho tôi một cuốn sách.',
+            vi: 'Bạn tôi đã cho tôi một quyển sách.',
             en: 'My friend gave me a book.'
           }
         }

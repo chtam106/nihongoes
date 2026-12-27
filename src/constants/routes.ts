@@ -20,7 +20,6 @@ export const routes = {
   home: '/',
   privacy: '/privacy',
   credits: '/credits',
-  vocabulary: VOCABULARY_PATH,
   flashcards: FLASHCARDS_PATH,
   review: REVIEW_PATH,
   reviewVocabulary: REVIEW_VOCABULARY_PATH,
@@ -130,6 +129,10 @@ export function getSeoRouteKey(pathname: string): SeoRouteKey {
 
   if (pathname.startsWith(`${routes.listening}/`)) {
     return 'listening' as SeoRouteKey;
+  }
+
+  if (pathname.startsWith(`${VOCABULARY_PATH}/`)) {
+    return 'vocabulary' as SeoRouteKey;
   }
 
   if (pathname === routes.flashcards || pathname.startsWith(`${routes.flashcards}/`)) {

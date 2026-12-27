@@ -124,7 +124,7 @@ export const n5Lesson21: Lesson<Bilingual> = {
       word: '{同|おな}じ',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'giống nhau, cùng một (同じ 本: cùng một cuốn sách, không thêm な)',
+        vi: 'giống nhau, cùng một (同じ 本: cùng một quyển sách, không thêm な)',
         en: 'the same (同じ 本: the same book, without な)'
       }
     },

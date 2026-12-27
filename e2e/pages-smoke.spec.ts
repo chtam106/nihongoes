@@ -76,7 +76,7 @@ const VIETNAMESE_PAGES: { name: string; path: string }[] = [
   },
   {
     name: 'course vocabulary',
-    path: '/vi/vocabulary'
+    path: '/vi/vocabulary/n5'
   },
   {
     name: 'flashcards',

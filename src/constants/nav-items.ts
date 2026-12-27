@@ -16,7 +16,8 @@ import {
   courseIntroPath,
   coursePath,
   courseReferencePath,
-  lessonPath
+  lessonPath,
+  vocabularyPath
 } from '@/constants/courses/levels.ts';
 import { courseSummariesIn } from '@/constants/courses/summaries.ts';
 import type { CourseLevel } from '@/constants/courses/types.ts';
@@ -248,7 +249,7 @@ export const navGroupsIn = perLocale((locale): NavGroup[] => [
   },
   {
     label: LABELS[locale].vocabularyIndex,
-    path: routes.vocabulary,
+    path: vocabularyPath('n5'),
     icon: MenuBookOutlinedIcon,
     children: []
   },

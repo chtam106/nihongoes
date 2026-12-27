@@ -8,7 +8,7 @@ export const n5Lesson10SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Xin lỗi, gần đây có cửa hàng tiện lợi không? (dùng この近く, が)',
+            vi: 'Xin lỗi, cho hỏi gần đây có cửa hàng tiện lợi không ạ? (dùng この近く, が)',
             en: 'Excuse me, is there a convenience store near here? (use この近く, が)'
           },
           ja: 'すみません、この{近|ちか}くにコンビニがありますか？'
@@ -66,7 +66,7 @@ export const n5Lesson10SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Sách ở trên bàn. (dùng 机, あります)',
+            vi: 'Quyển sách ở trên bàn. (dùng 机, あります)',
             en: 'The book is on the desk. (use 机, あります)'
           },
           ja: '{本|ほん}は{机|つくえ}の{上|うえ}にあります。'
@@ -122,17 +122,17 @@ export const n5Lesson10SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Cảm ơn (khi được giúp và thấy ngại vì làm phiền người ta). / Xin lỗi. (dùng どうも, すみません)',
+        vi: 'Cảm ơn. (khi được giúp và thấy ngại vì làm phiền người ta) / Xin lỗi. (dùng どうも, すみません)',
         en: "Thank you. (when someone helps you and you feel bad for troubling them) / I'm sorry. (use どうも, すみません)"
       },
       ja: 'どうもすみません。'
     },
     {
       prompt: {
-        vi: 'dưới cùng',
-        en: 'the very bottom'
+        vi: 'Pin ở kệ dưới cùng. (dùng あります)',
+        en: 'The batteries are on the bottom shelf. (use あります)'
       },
-      ja: '{一|いち}{番|ばん}{下|した}'
+      ja: '{電|でん}{池|ち}は{一|いち}{番|ばん}{下|した}の{棚|たな}にあります。'
     }
   ]
 };

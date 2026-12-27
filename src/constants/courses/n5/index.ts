@@ -46,8 +46,8 @@ export const n5Course: Course<Bilingual> = {
     en: 'JLPT N5 Course - Vocabulary & Grammar'
   },
   seoDescription: {
-    vi: 'Khóa học JLPT N5 miễn phí, có lộ trình theo Minna no Nihongo. Mỗi bài dạy từ vựng, mẫu câu và từ tham khảo tiếng Nhật cốt lõi kèm câu ví dụ.',
-    en: 'A free, structured JLPT N5 course that follows Minna no Nihongo. Each lesson teaches core Japanese vocabulary, sentence patterns and reference words with example sentences.'
+    vi: 'Khóa học JLPT N5 miễn phí theo giáo trình Minna no Nihongo Sơ cấp I: 25 bài, mỗi bài có từ vựng, ngữ pháp, hội thoại, bài trắc nghiệm và luyện viết câu.',
+    en: 'A free JLPT N5 course that follows Minna no Nihongo Elementary I: 25 lessons, each with vocabulary, grammar, a conversation, quizzes and sentence writing.'
   },
   lessons: withSequentialNumbers([
     n5Lesson1,

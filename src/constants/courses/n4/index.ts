@@ -47,8 +47,8 @@ export const n4Course: Course<Bilingual> = {
     en: 'JLPT N4 Course - Vocabulary & Grammar'
   },
   seoDescription: {
-    vi: 'Khóa học JLPT N4 theo Minna Sơ cấp II. Bài 26-50 với từ vựng, ngữ pháp và luyện viết câu.',
-    en: 'A JLPT N4 course that follows Minna no Nihongo Elementary II. Lessons 26-50 with vocabulary, grammar and sentence writing practice.'
+    vi: 'Khóa học JLPT N4 miễn phí theo giáo trình Minna no Nihongo Sơ cấp II: bài 26 đến 50, mỗi bài có từ vựng, ngữ pháp, hội thoại, bài trắc nghiệm và luyện viết câu.',
+    en: 'A free JLPT N4 course that follows Minna no Nihongo Elementary II: lessons 26-50, each with vocabulary, grammar, a conversation, quizzes and sentence writing.'
   },
   lessons: withSequentialNumbers(
     [

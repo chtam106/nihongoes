@@ -16,8 +16,8 @@ type ClientOnlyProps = {
  * during static pre-rendering and the first client render. Use it for
  * interactive surfaces whose output depends on browser-only state or randomness
  * (e.g. quizzes that pick a random question) so they never cause a hydration
- * mismatch. These surfaces carry no SEO value, so skipping them at build time is
- * fine. Backed by `useSyncExternalStore` (no `setState` in an effect).
+ * mismatch. A page that should be found gives its frame (heading, intro, anything
+ * static) as `fallback`, so the server HTML is not empty (`seo.md`). Backed by `useSyncExternalStore` (no `setState` in an effect).
  */
 export function ClientOnly({ children, fallback = null }: ClientOnlyProps) {
   const hydrated = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);

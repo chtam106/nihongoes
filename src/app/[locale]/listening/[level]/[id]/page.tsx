@@ -12,7 +12,10 @@ import {
 } from '@/constants/listening/index.ts';
 import { listeningParams, pageParams, type PageProps } from '@/i18n/route-helpers.ts';
 import { createMetadata } from '@/i18n/seo-meta.ts';
-import { ListeningExercisePage } from './_components/listening-exercise-page.tsx';
+import {
+  ListeningExerciseFallback,
+  ListeningExercisePage
+} from './_components/listening-exercise-page.tsx';
 
 export const dynamicParams = false;
 
@@ -40,17 +43,28 @@ export default async function Page({ params }: PageProps<{ level: string; id: st
     return other ? listeningPath(level, other.id) : undefined;
   };
 
+  const spoken = exercise.lines.map((line) => ({
+    text: listeningLineText(line),
+    voice: listeningLineVoice(exercise, line)
+  }));
+
   return (
-    <ClientOnly>
+    <ClientOnly
+      fallback={
+        <ListeningExerciseFallback
+          exercise={exercise}
+          level={level}
+          number={position + 1}
+          spoken={spoken}
+        />
+      }
+    >
       <ListeningExercisePage
         exercise={exercise}
         level={level}
         number={position + 1}
         timings={listeningTimings(exercise)}
-        spoken={exercise.lines.map((line) => ({
-          text: listeningLineText(line),
-          voice: listeningLineVoice(exercise, line)
-        }))}
+        spoken={spoken}
         previousPath={neighbour(-1)}
         nextPath={neighbour(1)}
       />

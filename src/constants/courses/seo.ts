@@ -20,8 +20,8 @@ const courseSeoByLevel: Record<CourseLevel, CourseSeo<Bilingual>> = {
       en: 'JLPT N5 Course - Vocabulary & Grammar'
     },
     seoDescription: {
-      vi: 'Khóa học JLPT N5 miễn phí, có lộ trình. Mỗi bài dạy từ vựng và ngữ pháp tiếng Nhật cốt lõi kèm câu ví dụ và luyện viết câu.',
-      en: 'A free, structured JLPT N5 course. Each lesson teaches core Japanese vocabulary and grammar with example sentences and sentence writing practice.'
+      vi: 'Khóa học JLPT N5 miễn phí theo giáo trình Minna no Nihongo Sơ cấp I: 25 bài, mỗi bài có từ vựng, ngữ pháp, hội thoại, bài trắc nghiệm và luyện viết câu.',
+      en: 'A free JLPT N5 course that follows Minna no Nihongo Elementary I: 25 lessons, each with vocabulary, grammar, a conversation, quizzes and sentence writing.'
     }
   },
   n4: {
@@ -30,11 +30,42 @@ const courseSeoByLevel: Record<CourseLevel, CourseSeo<Bilingual>> = {
       en: 'JLPT N4 Course - Vocabulary & Grammar'
     },
     seoDescription: {
-      vi: 'Khóa học JLPT N4 theo Minna Sơ cấp II. Bài 26-50 với từ vựng, ngữ pháp và luyện viết câu.',
-      en: 'A JLPT N4 course that follows Minna no Nihongo Elementary II. Lessons 26-50 with vocabulary, grammar and sentence writing practice.'
+      vi: 'Khóa học JLPT N4 miễn phí theo giáo trình Minna no Nihongo Sơ cấp II: bài 26 đến 50, mỗi bài có từ vựng, ngữ pháp, hội thoại, bài trắc nghiệm và luyện viết câu.',
+      en: 'A free JLPT N4 course that follows Minna no Nihongo Elementary II: lessons 26-50, each with vocabulary, grammar, a conversation, quizzes and sentence writing.'
     }
   }
 };
+
+/**
+ * The textbook a course follows lesson by lesson, with the same lesson numbers. Its short name goes
+ * in the meta tags of each lesson page only, never in the text of the page (`seo.md`).
+ */
+const COURSE_TEXTBOOK: Partial<Record<CourseLevel, string>> = {
+  n5: 'Minna no Nihongo',
+  n4: 'Minna no Nihongo'
+};
+
+/** The full name of that textbook, for a text about the whole course (`seo.md`). */
+const COURSE_TEXTBOOK_NAME: Partial<Record<CourseLevel, Bilingual>> = {
+  n5: {
+    vi: 'Minna no Nihongo Sơ cấp I',
+    en: 'Minna no Nihongo Elementary I'
+  },
+  n4: {
+    vi: 'Minna no Nihongo Sơ cấp II',
+    en: 'Minna no Nihongo Elementary II'
+  }
+};
+
+export function getCourseTextbookName(level: CourseLevel, locale: Locale): string | undefined {
+  const name = COURSE_TEXTBOOK_NAME[level];
+
+  return name ? inLocale(name, locale) : undefined;
+}
+
+export function getCourseTextbook(level: CourseLevel): string | undefined {
+  return COURSE_TEXTBOOK[level];
+}
 
 export function getCourseSeo(level: CourseLevel, locale: Locale): CourseSeo {
   return inLocale(courseSeoByLevel[level], locale);

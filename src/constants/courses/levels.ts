@@ -11,6 +11,11 @@ export function coursePath(level: CourseLevel): string {
 }
 
 export const VOCABULARY_PATH = '/vocabulary';
+
+/** The vocabulary list of one course: `/vocabulary/n5`. `/vocabulary` itself redirects to the first. */
+export function vocabularyPath(level: CourseLevel): string {
+  return `${VOCABULARY_PATH}/${level}`;
+}
 export const SENTENCES_PATH = '/sentences';
 export const FLASHCARDS_PATH = '/flashcards';
 

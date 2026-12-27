@@ -23,7 +23,8 @@ export const SYNCED_SETTING_KEYS = [
   storageKey('RADICAL_SORT'),
   storageKey('KANJI_QUIZ_DIRECTION'),
   storageKey('REVIEW_IMPORT_GROUP'),
-  storageKey('VOCAB_INDEX')
+  storageKey('VOCAB_INDEX'),
+  storageKey('VOCAB_INDEX_N4')
 ] as const;
 
 const SYNCED = new Set<string>(SYNCED_SETTING_KEYS);

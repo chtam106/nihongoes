@@ -131,6 +131,18 @@ export const course = {
     vi: 'Bài {number}',
     en: 'Lesson {number}'
   },
+  lessonMetaTextbook: {
+    vi: '{words} từ vựng và {points} điểm ngữ pháp theo bài {number} giáo trình {textbook}.',
+    en: '{words, plural, one {# word} other {# words}} and {points, plural, one {# grammar point} other {# grammar points}}, following {textbook}, Lesson {number}.'
+  },
+  sentencesMetaTextbook: {
+    vi: 'Luyện viết câu {level} theo bài {number} giáo trình {textbook}: dịch từng câu tiếng Việt sang tiếng Nhật rồi xem đáp án.',
+    en: '{level} sentence writing following {textbook}, Lesson {number}: put each English sentence into Japanese, then check the answer.'
+  },
+  lessonMetaTextbookShort: {
+    vi: 'Học theo bài {number} giáo trình {textbook}.',
+    en: 'Follows {textbook}, Lesson {number}.'
+  },
   continueTitle: {
     vi: 'Học tiếp {course}',
     en: 'Continue {course}'
@@ -152,8 +164,16 @@ export const course = {
     en: 'All vocabulary and phrases'
   },
   vocabIndexIntro: {
-    vi: 'Toàn bộ từ vựng và mẫu câu của các khóa JLPT.',
-    en: 'Every vocabulary word and set phrase from the JLPT courses.'
+    vi: 'Toàn bộ từ vựng và mẫu câu của khóa {level}.',
+    en: 'Every vocabulary word and set phrase from the {level} course.'
+  },
+  vocabIndexMetaTitle: {
+    vi: 'Từ vựng {level} theo {textbookName}',
+    en: '{level} Vocabulary: {textbookName}'
+  },
+  vocabIndexMeta: {
+    vi: '{count, number} từ vựng và mẫu câu {level} theo bài {first} đến {last} giáo trình {textbook}, có furigana và nghĩa tiếng Việt. Tìm được bằng romaji, lọc được theo bài.',
+    en: '{count, number} {level} words and set phrases following {textbook}, Lessons {first} to {last}, with furigana and meanings. Search in romaji or filter by lesson.'
   },
   vocabIndexSearch: {
     vi: 'Tìm từ, romaji hoặc nghĩa',

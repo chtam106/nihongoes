@@ -18,7 +18,7 @@ import MenuBookOutlinedIcon from '@mui/icons-material/MenuBookOutlined';
 import TranslateOutlinedIcon from '@mui/icons-material/TranslateOutlined';
 import { Box, Button, Paper, Stack, Typography } from '@mui/material';
 import {
-  VOCABULARY_PATH,
+  vocabularyPath,
   coursePath,
   getCourse,
   getLesson,
@@ -537,6 +537,7 @@ function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
             <Box>
               <PageBreadcrumb
                 title={lesson.title}
+                pageName={`${t('course.lessonLabel', { number: lesson.number })}: ${lesson.title}`}
                 items={[
                   {
                     label: `JLPT ${course.code}`,
@@ -575,7 +576,7 @@ function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
                     }
                   : {
                       label: t('course.vocabIndexHeading'),
-                      to: VOCABULARY_PATH
+                      to: vocabularyPath(level)
                     }
               }
             />
