@@ -28,6 +28,7 @@ import {
   KANJI_BASE_PATH,
   KANJI_RADICALS_PATH
 } from '@/constants/kanji/index.ts';
+import { kanjiN5UnitPath, kanjiN5Units } from '@/constants/kanji-n5/index.ts';
 import { routes } from '@/constants/routes.ts';
 import { MOCK_TEST_PATH } from '@/constants/mock-tests/paths.ts';
 import { LISTENING_PATH } from '@/constants/listening/paths.ts';
@@ -77,6 +78,16 @@ const kanjiGroup: NavGroup = {
       path: kanjiTrackPath(track.slug)
     }))
   ]
+};
+
+const kanjiN5Group: NavGroup = {
+  label: 'Kanji N5',
+  path: routes.kanjiN5,
+  icon: BrushOutlinedIcon,
+  children: kanjiN5Units.map((unit) => ({
+    label: `Unit ${unit.number}`,
+    path: kanjiN5UnitPath(unit.id)
+  }))
 };
 
 const courseGroups: NavGroup[] = COURSE_LEVELS.map((level) => ({
@@ -144,6 +155,7 @@ export const navGroups: NavGroup[] = [
     ]
   },
   kanjiGroup,
+  kanjiN5Group,
   ...courseGroups,
   {
     label: 'Luyện nghe',

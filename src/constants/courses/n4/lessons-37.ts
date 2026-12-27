@@ -250,7 +250,7 @@ export const n4Lesson37: Lesson = {
         },
         {
           speakerId: 'guide',
-          ja: '{金|きん}{閣|かく}{寺|じ}は 14{世|せい}{紀|き}に {建|た}てられました。1950{年|ねん}に {一|いち}{度|ど} {焼|や}けて、{再|さい}{建|た}され、1994{年|ねん}に {世|せ}{界|かい}{遺|い}{産|さん}に なりました。',
+          ja: '{金|きん}{閣|かく}{寺|じ}は １４{世|せい}{紀|き}に {建|た}てられました。１９５０{年|ねん}に {一|いち}{度|ど} {焼|や}けて、{再|さい}{建|た}され、１９９４{年|ねん}に {世|せ}{界|かい}{遺|い}{産|さん}に なりました。',
           meaning:
             'Chùa Kinkakuji được xây dựng vào thế kỷ 14. Năm 1950 cháy một lần, được xây lại, và năm 1994 trở thành di sản thế giới.'
         },
@@ -261,7 +261,7 @@ export const n4Lesson37: Lesson = {
         },
         {
           speakerId: 'guide',
-          ja: 'はい。{約|やく} 20キロ {使|つか}われました。',
+          ja: 'はい。{約|やく} ２０キロ {使|つか}われました。',
           meaning: 'Vâng. Khoảng 20 kg vàng đã được dùng.'
         },
         {
@@ -386,7 +386,7 @@ export const n4Lesson37: Lesson = {
           meaning: 'Hội nghị trẻ em thế giới sẽ được tổ chức ở Hiroshima.'
         },
         {
-          before: 'この お{寺|てら}は 600{年|ねん}{前|まえ}に ',
+          before: 'この お{寺|てら}は ６００{年|ねん}{前|まえ}に ',
           answer: '{建|た}てられました',
           after: '。',
           distractors: ['{建|た}ちました', '{建|た}てました', '{建|た}たれました'],

@@ -175,7 +175,7 @@ export const n5Lesson14SentenceWriting: LessonSentenceWriting = {
     },
     {
       prompt: 'Tiền thừa là 700 yên ạ.',
-      ja: 'お{釣|つ}りは{700|ななひゃく}{円|えん}です。'
+      ja: 'お{釣|つ}りは{７００|ななひゃく}{円|えん}です。'
     }
   ]
 };

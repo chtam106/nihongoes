@@ -270,7 +270,7 @@ export const n5Lesson14: Lesson = {
         },
         {
           speakerId: 'karina',
-          ja: 'はい。すみませんが、{急|いそ}いでください。{4時|よじ}に{友|とも}{達|だち}に{会|あ}います。',
+          ja: 'はい。すみませんが、{急|いそ}いでください。{４時|よじ}に{友|とも}{達|だち}に{会|あ}います。',
           meaning: 'Vâng. Xin lỗi, anh đi nhanh giúp tôi với. 4 giờ tôi phải gặp một người bạn.'
         },
         {
@@ -296,7 +296,7 @@ export const n5Lesson14: Lesson = {
         },
         {
           speakerId: 'driver',
-          ja: 'はい。{2,300|にせんさんびゃく}{円|えん}です。',
+          ja: 'はい。{２,３００|にせんさんびゃく}{円|えん}です。',
           meaning: 'Vâng. Hết 2.300 yên ạ.'
         },
         {
@@ -306,7 +306,7 @@ export const n5Lesson14: Lesson = {
         },
         {
           speakerId: 'driver',
-          ja: 'お{釣|つ}りは{700|ななひゃく}{円|えん}です。ありがとうございました。',
+          ja: 'お{釣|つ}りは{７００|ななひゃく}{円|えん}です。ありがとうございました。',
           meaning: 'Tiền thừa của chị là 700 yên. Cảm ơn chị.'
         }
       ]
@@ -326,7 +326,7 @@ export const n5Lesson14: Lesson = {
         },
         {
           speakerId: 'kimura',
-          ja: '{今|いま}、{2|に}{階|かい}でレポートをコピーしています。すぐ{来|き}ますよ。',
+          ja: '{今|いま}、{２|に}{階|かい}でレポートをコピーしています。すぐ{来|き}ますよ。',
           meaning: 'Chị ấy đang photocopy báo cáo ở tầng 2. Chị ấy quay lại ngay thôi.'
         },
         {

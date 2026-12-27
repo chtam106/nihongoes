@@ -25,6 +25,8 @@ type SpeakableSurfaceProps = {
   askContext?: AskContext;
   /** Voice of the clip (a dialogue speaker, WORD_VOICE for a word); defaults to READING_VOICE. */
   voice?: SpeechVoice;
+  /** What a screen reader calls the surface; defaults to the general play label. */
+  label?: string;
   children: ReactNode;
 };
 
@@ -39,6 +41,7 @@ export function SpeakableSurface({
   askText,
   askContext,
   voice,
+  label,
   children
 }: SpeakableSurfaceProps) {
   const { t } = useTranslation();
@@ -57,7 +60,7 @@ export function SpeakableSurface({
       {...askDataAttributes(askText, askContext)}
       role={canSpeak ? 'button' : undefined}
       tabIndex={canSpeak ? 0 : undefined}
-      aria-label={canSpeak ? t('common.playAudio') : undefined}
+      aria-label={canSpeak ? (label ?? t('common.playAudio')) : undefined}
       onPointerDown={canSpeak ? speechClick.onPointerDown : undefined}
       onClick={canSpeak ? speechClick.onClick : undefined}
       onKeyDown={

@@ -251,7 +251,7 @@ export const n4Lesson35: Lesson = {
         },
         {
           speakerId: 'thawaphon',
-          ja: '{3日|みっか}くらいです。',
+          ja: '{３日|みっか}くらいです。',
           meaning: 'Khoảng 3 ngày.'
         },
         {
@@ -358,7 +358,7 @@ export const n4Lesson35: Lesson = {
         {
           before: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}',
           answer: 'なら',
-          after: '、6{月|がつ}が いいですよ。',
+          after: '、６{月|がつ}が いいですよ。',
           distractors: ['だら', 'でも', 'には'],
           meaning: 'Nếu là du lịch Hokkaido thì tháng 6 là đẹp nhất đấy.'
         },
@@ -382,7 +382,7 @@ export const n4Lesson35: Lesson = {
         'N なら dùng khi tiếp lời về điều đối phương vừa nhắc đến, rồi đưa ra lời khuyên hay thông tin về điều đó.',
       examples: [
         {
-          ja: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}なら、6{月|がつ}が いいですよ。',
+          ja: '{北|ほっ}{海|かい}{道|どう}{旅|りょ}{行|こう}なら、６{月|がつ}が いいですよ。',
           meaning: 'Nếu đi du lịch Hokkaido thì nên đi vào tháng 6.'
         }
       ],
@@ -413,7 +413,7 @@ export const n4Lesson35: Lesson = {
           meaning: 'Tôi nên đến lúc mấy giờ? (xin chỉ dẫn, hơi trang trọng hơn)'
         },
         {
-          ja: '{10|じゅう}{時|じ}に {来|く}れば いいですよ。',
+          ja: '{１０|じゅう}{時|じ}に {来|く}れば いいですよ。',
           meaning: 'Bạn đến lúc 10 giờ là được. (trả lời câu "Tôi nên đến lúc mấy giờ?")'
         }
       ],

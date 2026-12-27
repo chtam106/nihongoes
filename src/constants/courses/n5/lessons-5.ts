@@ -377,7 +377,7 @@ export const n5Lesson5: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: '{9月|くがつ}{1日|ついたち}です。',
+          ja: '{９月|くがつ}{１日|ついたち}です。',
           meaning: 'Ngày mồng 1 tháng 9.'
         },
         {
@@ -392,7 +392,7 @@ export const n5Lesson5: Lesson = {
         },
         {
           speakerId: 'yuki',
-          ja: '{来|らい}{月|げつ}の{20日|はつか}です。',
+          ja: '{来|らい}{月|げつ}の{２０日|はつか}です。',
           meaning: 'Ngày 20 tháng sau.'
         },
         {
@@ -417,7 +417,7 @@ export const n5Lesson5: Lesson = {
         },
         {
           speakerId: 'staff',
-          ja: '{10|じゅう}{時|じ}です。「{特|とっ}{急|きゅう}」ですよ。',
+          ja: '{１０|じゅう}{時|じ}です。「{特|とっ}{急|きゅう}」ですよ。',
           meaning: '10 giờ. Là tàu tốc hành đặc biệt đấy ạ.'
         },
         {
@@ -427,13 +427,13 @@ export const n5Lesson5: Lesson = {
         },
         {
           speakerId: 'staff',
-          ja: 'いいえ、{行|い}きません。{京|きょう}{都|と}は{3|さん}{番|ばん}{線|せん}の「{急|きゅう}{行|こう}」です。',
+          ja: 'いいえ、{行|い}きません。{京|きょう}{都|と}は{３|さん}{番|ばん}{線|せん}の「{急|きゅう}{行|こう}」です。',
           meaning:
             'Dạ không, tàu đó không đi. Muốn đi Kyoto thì chị đi tàu tốc hành ở sân ga số 3 ạ.'
         },
         {
           speakerId: 'lin',
-          ja: '{3|さん}{番|ばん}{線|せん}ですね。どうもありがとうございました。',
+          ja: '{３|さん}{番|ばん}{線|せん}ですね。どうもありがとうございました。',
           meaning: 'Sân ga số 3, đúng không ạ? Cảm ơn anh rất nhiều.'
         },
         {
@@ -458,7 +458,7 @@ export const n5Lesson5: Lesson = {
         },
         {
           speakerId: 'lin',
-          ja: '{去|きょ}{年|ねん}の{9月|くがつ}に{来|き}ました。',
+          ja: '{去|きょ}{年|ねん}の{９月|くがつ}に{来|き}ました。',
           meaning: 'Tôi đến hồi tháng 9 năm ngoái.'
         },
         {
@@ -468,7 +468,7 @@ export const n5Lesson5: Lesson = {
         },
         {
           speakerId: 'lin',
-          ja: 'いいえ、{帰|かえ}りません。{来|らい}{年|ねん}の{3|さん}{月|がつ}に{帰|かえ}ります。',
+          ja: 'いいえ、{帰|かえ}りません。{来|らい}{年|ねん}の{３|さん}{月|がつ}に{帰|かえ}ります。',
           meaning: 'Không, tôi không về. Tháng 3 sang năm tôi mới về.'
         },
         {
@@ -753,7 +753,7 @@ export const n5Lesson5: Lesson = {
       flashcardSentences: [
         { ja: 'いつ{国|くに}へ{帰|かえ}りますか？', meaning: 'Khi nào bạn về nước?' },
         {
-          ja: '{5|ご}{月|がつ}{3日|みっか}です。',
+          ja: '{５|ご}{月|がつ}{３日|みっか}です。',
           meaning: 'Ngày 3 tháng 5. (trả lời câu "Sinh nhật bạn là khi nào?")'
         },
         {
@@ -765,7 +765,7 @@ export const n5Lesson5: Lesson = {
         {
           before: '{去|きょ}{年|ねん}',
           answer: 'の',
-          after: '{4月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
+          after: '{４月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
           distractors: ['に', 'へ', 'と'],
           meaning: 'Tôi đến Nhật hồi tháng 4 năm ngoái.'
         },
@@ -777,7 +777,7 @@ export const n5Lesson5: Lesson = {
           meaning: 'Sinh nhật bạn là khi nào?'
         },
         {
-          before: '{3|さん}{月|がつ}{25|にじゅうご}{日|にち}',
+          before: '{３|さん}{月|がつ}{２５|にじゅうご}{日|にち}',
           answer: 'に',
           after: '{日|に}{本|ほん}へ{来|き}ました。',
           distractors: ['の', 'へ', 'と'],
@@ -786,12 +786,12 @@ export const n5Lesson5: Lesson = {
       ],
       title: 'Hỏi khi nào (いつ)',
       explanation:
-        'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}.\n- Không thêm に sau いつ và các từ tính theo lúc đang nói: {先|せん}{週|しゅう} (tuần trước), {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今|こ}{年|とし} (năm nay)...\n- Ghép hai mốc thời gian thì mốc lớn đứng trước, nối bằng の: {去|きょ}{年|ねん}の {4月|しがつ} (tháng 4 năm ngoái), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (thứ sáu tuần sau).\n- Cách đọc đặc biệt: {4月|しがつ} しがつ, {7月|しちがつ} しちがつ, {9月|くがつ} くがつ, {4年|よねん} よねん.\n- Ngày 1 đến 10, ngày 14, 20 và 24 đọc như trong phần từ vựng, các ngày khác đọc số + にち: 17 じゅうしちにち, 19 じゅうくにち, 27 にじゅうしちにち, 29 にじゅうくにち.',
+        'いつ hỏi thời điểm nói chung. Muốn hỏi cụ thể thì dùng {何|なん}{時|じ}, {何|なん}{曜|よう}{日|び}, {何|なん}{月|がつ}{何|なん}{日|にち}.\n- Không thêm に sau いつ và các từ tính theo lúc đang nói: {先|せん}{週|しゅう} (tuần trước), {来|らい}{週|しゅう} (tuần sau), {先|せん}{月|げつ} (tháng trước), {今|こ}{年|とし} (năm nay)...\n- Ghép hai mốc thời gian thì mốc lớn đứng trước, nối bằng の: {去|きょ}{年|ねん}の {４月|しがつ} (tháng 4 năm ngoái), {来|らい}{週|しゅう}の {金|きん}{曜|よう}{日|び} (thứ sáu tuần sau).\n- Cách đọc đặc biệt: {４月|しがつ} しがつ, {７月|しちがつ} しちがつ, {９月|くがつ} くがつ, {４年|よねん} よねん.\n- Ngày 1 đến 10, ngày 14, 20 và 24 đọc như trong phần từ vựng, các ngày khác đọc số + にち: １７ じゅうしちにち, １９ じゅうくにち, ２７ にじゅうしちにち, ２９ にじゅうくにち.',
 
       examples: [],
       answers: {
         explanation:
-          'Ngày cụ thể đứng trước động từ thì thêm に ({3|さん}{月|がつ}{25|にじゅうご}{日|にち}に {来|き}ました). Trước です thì không thêm に.',
+          'Ngày cụ thể đứng trước động từ thì thêm に ({３|さん}{月|がつ}{２５|にじゅうご}{日|にち}に {来|き}ました). Trước です thì không thêm に.',
 
         examples: [
           {
@@ -802,7 +802,7 @@ export const n5Lesson5: Lesson = {
             speaker: { name: '山田', gender: 'male' }
           },
           {
-            ja: '{3|さん}{月|がつ}{25|にじゅうご}{日|にち}に{来|き}ました。',
+            ja: '{３|さん}{月|がつ}{２５|にじゅうご}{日|にち}に{来|き}ました。',
             meaning: 'Tôi đến ngày 25 tháng 3.',
 
             dialogueGroup: 'qa-5-5-1',
@@ -816,7 +816,7 @@ export const n5Lesson5: Lesson = {
             speaker: { name: 'ユキ', gender: 'female' }
           },
           {
-            ja: '{6|ろく}{月|がつ}{13|じゅうさん}{日|にち}です。',
+            ja: '{６|ろく}{月|がつ}{１３|じゅうさん}{日|にち}です。',
             meaning: 'Ngày 13 tháng 6.',
 
             dialogueGroup: 'qa-5-5-2',
@@ -905,7 +905,7 @@ export const n5Lesson5: Lesson = {
           meaning: 'Hôm nay được nghỉ nhỉ. - Ừ nhỉ. (đồng ý với người nói)'
         },
         {
-          before: '「{次|つぎ}の{電|でん}{車|しゃ}は{9時|くじ}ですね。」「',
+          before: '「{次|つぎ}の{電|でん}{車|しゃ}は{９時|くじ}ですね。」「',
           answer: 'そうですね',
           after: '。」',
           distractors: ['そうですか', 'どうも', '{違|ちが}います'],
@@ -936,119 +936,119 @@ export const n5Lesson5: Lesson = {
       kind: 'list',
       title: 'Ngày nghỉ quốc gia',
       intro:
-        'Các ngày nghỉ quốc gia của Nhật. Trong ngày tháng, {第|だい} + số nghĩa là "lần thứ mấy": {第|だい}2 là lần thứ 2. ～の{日|ひ} ở cuối tên nghĩa là "Ngày ...".',
+        'Các ngày nghỉ quốc gia của Nhật. Trong ngày tháng, {第|だい} + số nghĩa là "lần thứ mấy": {第|だい}２ là lần thứ 2. ～の{日|ひ} ở cuối tên nghĩa là "Ngày ...".',
       introTerm: {
         ja: '{祝|しゅく}{祭|さい}{日|じつ}'
       },
       layout: 'stacked-2col',
       rows: [
         {
-          number: '1{月|がつ}{1日|ついたち}',
+          number: '１{月|がつ}{１日|ついたち}',
 
           ja: '{元|がん}{日|じつ}',
 
           meaning: 'Ngày mồng 1 Tết Dương lịch'
         },
         {
-          number: '1{月|がつ}{第|だい}2{月|げつ}{曜|よう}{日|び} **',
+          number: '１{月|がつ}{第|だい}２{月|げつ}{曜|よう}{日|び} **',
 
           ja: '{成|せい}{人|じん}の{日|ひ}',
 
           meaning: 'Ngày Trưởng thành, Lễ thành nhân'
         },
         {
-          number: '2{月|がつ}11{日|にち}',
+          number: '２{月|がつ}１１{日|にち}',
 
           ja: '{建|けん}{国|こく}{記|き}{念|ねん}の{日|ひ}',
 
           meaning: 'Ngày Quốc khánh (kỷ niệm kiến quốc)'
         },
         {
-          number: '2{月|がつ}23{日|にち}',
+          number: '２{月|がつ}２３{日|にち}',
 
           ja: '{天|てん}{皇|のう}{誕|たん}{生|じょう}{日|び}',
 
           meaning: 'Sinh nhật Thiên hoàng'
         },
         {
-          number: '3{月|がつ}{20日|はつか} *',
+          number: '３{月|がつ}{２０日|はつか} *',
 
           ja: '{春|しゅん}{分|ぶん}の{日|ひ}',
 
           meaning: 'Ngày Xuân phân'
         },
         {
-          number: '4{月|がつ}29{日|にち}',
+          number: '{４月|しがつ}２９{日|にち}',
 
           ja: '{昭|しょう}{和|わ}の{日|ひ}',
 
           meaning: 'Ngày Showa (nhìn lại thời Showa)'
         },
         {
-          number: '5{月|がつ}{3日|みっか}',
+          number: '５{月|がつ}{３日|みっか}',
 
           ja: '{憲|けん}{法|ぽう}{記|き}{念|ねん}{日|び}',
 
           meaning: 'Ngày Kỷ niệm Hiến pháp'
         },
         {
-          number: '5{月|がつ}{4日|よっか}',
+          number: '５{月|がつ}{４日|よっか}',
 
           ja: 'みどりの{日|ひ}',
 
           meaning: 'Ngày Cây xanh'
         },
         {
-          number: '5{月|がつ}{5日|いつか}',
+          number: '５{月|がつ}{５日|いつか}',
 
           ja: '{子|こ}どもの{日|ひ}',
 
           meaning: 'Ngày Trẻ em'
         },
         {
-          number: '7{月|がつ}{第|だい}3{月|げつ}{曜|よう}{日|び} ***',
+          number: '{７月|しちがつ}{第|だい}３{月|げつ}{曜|よう}{日|び} ***',
 
           ja: '{海|うみ}の{日|ひ}',
 
           meaning: 'Ngày Biển'
         },
         {
-          number: '8{月|がつ}11{日|にち}',
+          number: '８{月|がつ}１１{日|にち}',
 
           ja: '{山|やま}の{日|ひ}',
 
           meaning: 'Ngày Núi'
         },
         {
-          number: '9{月|がつ}{第|だい}3{月|げつ}{曜|よう}{日|び} ***',
+          number: '{９月|くがつ}{第|だい}３{月|げつ}{曜|よう}{日|び} ***',
 
           ja: '{敬|けい}{老|ろう}の{日|ひ}',
 
           meaning: 'Ngày Kính lão'
         },
         {
-          number: '9{月|がつ}23{日|にち} *',
+          number: '{９月|くがつ}２３{日|にち} *',
 
           ja: '{秋|しゅう}{分|ぶん}の{日|ひ}',
 
           meaning: 'Ngày Thu phân'
         },
         {
-          number: '10{月|がつ}{第|だい}2{月|げつ}{曜|よう}{日|び} **',
+          number: '１０{月|がつ}{第|だい}２{月|げつ}{曜|よう}{日|び} **',
 
           ja: 'スポーツの{日|ひ}',
 
           meaning: 'Ngày Thể thao'
         },
         {
-          number: '11{月|がつ}{3日|みっか}',
+          number: '１１{月|がつ}{３日|みっか}',
 
           ja: '{文|ぶん}{化|か}の{日|ひ}',
 
           meaning: 'Ngày Văn hóa'
         },
         {
-          number: '11{月|がつ}23{日|にち}',
+          number: '１１{月|がつ}２３{日|にち}',
 
           ja: '{勤|きん}{労|ろう}{感|かん}{謝|しゃ}の{日|ひ}',
 

@@ -29,6 +29,7 @@ import { useTranslation } from '@/i18n/use-translation.ts';
 import { useVocabIndexPreferences } from './use-vocab-index-preferences.ts';
 import { VocabPrintSheets } from './vocab-print-sheets.tsx';
 import { matchesRomaji, romajiKeys, romajiQuery } from './romaji-search.ts';
+import { halfwidthDigits } from '@/utils/japanese-digits.ts';
 
 type VocabIndexPageProps = {
   defaults: readonly DefaultCollection[];
@@ -50,7 +51,7 @@ function cachedRomajiKeys(kana: string): string[] {
 }
 
 function searchKey(text: string) {
-  return text
+  return halfwidthDigits(text)
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
     .replace(/đ/g, 'd')

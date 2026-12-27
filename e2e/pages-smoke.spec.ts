@@ -100,7 +100,9 @@ const REPRESENTATIVE_PAGES: { name: string; path: string }[] = [
   { name: 'kanji track overview', path: '/kanji/grade-1' },
   { name: 'kanji lesson detail', path: '/kanji/grade-1/lesson-1' },
   { name: 'kanji quiz', path: '/kanji/grade-1/lesson-1/quiz' },
-  { name: 'kanji writing', path: '/kanji/grade-1/lesson-1/writing' }
+  { name: 'kanji writing', path: '/kanji/grade-1/lesson-1/writing' },
+  { name: 'kanji N5 hub', path: '/kanji-n5' },
+  { name: 'kanji N5 unit', path: '/kanji-n5/unit-1' }
 ];
 
 /** Collapse a logical path to its route "type" (dynamic segments genericized). */
@@ -109,6 +111,10 @@ function routeType(logicalPath: string): string {
   const generic = segments.map((segment) => {
     if (/^lesson-\d+$/.test(segment)) {
       return ':lesson';
+    }
+
+    if (/^unit-\d+$/.test(segment)) {
+      return ':unit';
     }
 
     if (/^test-\d+$/.test(segment)) {

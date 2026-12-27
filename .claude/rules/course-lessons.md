@@ -55,8 +55,8 @@ All course levels share ONE engine. Adding/extending a level = editing data file
 - Na-adjectives: always mark the class the same way, on the headword only. `word` ends with ` [な]` (`'{好|す}き [な]'`). Do NOT also write `(na-adj)` or `(tính từ な)` in the meaning. Do NOT put that な into `speech`. TTS strips every square-bracket note via `spokenJapanese`, `[な]` and the others alike (`カレー[ライス]`, `[どうも]すみません。`, `多い [人が～]`): they are visible but never pronounced (per the user's choice). Changing what `spokenJapanese` returns renames the clips it touches, so remake them in every voice (`pnpm voicevox:audio`, then each `--voice N`) and upload before deploying.
 - Ruby audit is ONLY `scripts/audit-ruby.mjs` (`ja`, `word` + `reading`, `display`, `titleJa`, patterns, title and explanation strings, malformed markup, one kanji per segment). Extend that file when a new field needs coverage. Do NOT add a second `audit-*-ruby.mjs`.
 - When a word has a standard kanji form taught in the lesson, write it as kanji in `ja` (with markup) - not kana-only (e.g. 何ですか not なんですか, 本 not ほん). Keep title, explanation, and examples consistent. Grammar `pattern` strings follow the same rule (`N は {何|なん} ですか` not `N は なん ですか`) and carry their markup inline.
-- Grammar `title`, `explanation` and `answers.explanation` strings that cite Japanese (`{何|なん}{時|じ}`, `{3|さん}{月|がつ}{25|にじゅうご}{日|にち}に`) carry the markup inside the text; there are no `titleRuby` / `explanationRuby` / `patternRuby` fields any more.
-- Reference list rows with a Japanese `number` date (`{5|ご}{月|がつ}{3日|みっか}`) mark every kanji in it, same as `ja`. A list `introTerm` (`{ ja: '{祝|しゅく}{祭|さい}{日|じつ}' }`) too.
+- Grammar `title`, `explanation` and `answers.explanation` strings that cite Japanese (`{何|なん}{時|じ}`, `{３|さん}{月|がつ}{２５|にじゅうご}{日|にち}に`) carry the markup inside the text; there are no `titleRuby` / `explanationRuby` / `patternRuby` fields any more.
+- Reference list rows with a Japanese `number` date (`{５|ご}{月|がつ}{３日|みっか}`) mark every kanji in it, same as `ja`. A list `introTerm` (`{ ja: '{祝|しゅく}{祭|さい}{日|じつ}' }`) too.
 
 ## Reference section (IMPORTANT)
 

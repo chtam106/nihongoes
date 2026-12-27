@@ -289,7 +289,7 @@ export const n5Lesson16: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: 'はい、{10,000|いちまん}{円|えん}{下|お}ろしたいです。',
+          ja: 'はい、{１０,０００|いちまん}{円|えん}{下|お}ろしたいです。',
           meaning: 'Vâng, tôi muốn rút 10.000 yên.'
         },
         {
@@ -339,17 +339,17 @@ export const n5Lesson16: Lesson = {
         },
         {
           speakerId: 'passerby',
-          ja: '{梅|うめ}{田|だ}で{乗|の}り{換|か}えて、{8|はち}{番|ばん}のバスに{乗|の}ってください。',
+          ja: '{梅|うめ}{田|だ}で{乗|の}り{換|か}えて、{８|はち}{番|ばん}のバスに{乗|の}ってください。',
           meaning: 'Chị đổi xe ở Umeda, rồi lên xe buýt số 8.'
         },
         {
           speakerId: 'lin',
-          ja: '{8|はち}{番|ばん}ですね。{大|だい}{学|がく}{前|まえ}でバスを{降|お}りますか？',
+          ja: '{８|はち}{番|ばん}ですね。{大|だい}{学|がく}{前|まえ}でバスを{降|お}りますか？',
           meaning: 'Xe số 8, đúng không ạ? Tôi xuống xe buýt ở Daigakumae phải không?'
         },
         {
           speakerId: 'passerby',
-          ja: 'はい、そうです。{梅|うめ}{田|だ}から{20分|にじゅっぷん}ぐらいです。',
+          ja: 'はい、そうです。{梅|うめ}{田|だ}から{２０分|にじゅっぷん}ぐらいです。',
           meaning: 'Vâng, đúng vậy. Từ Umeda đi mất khoảng 20 phút.'
         },
         {
@@ -431,7 +431,7 @@ export const n5Lesson16: Lesson = {
           before: '{電|でん}{車|しゃ}に',
           answer: '{乗|の}って',
           after:
-            '、{梅|うめ}{田|だ}で{乗|の}り{換|か}えて、{8|はち}{番|ばん}のバスに{乗|の}ります。',
+            '、{梅|うめ}{田|だ}で{乗|の}り{換|か}えて、{８|はち}{番|ばん}のバスに{乗|の}ります。',
           distractors: ['{乗|の}りて', '{乗|の}んで', '{乗|の}ります'],
           meaning: 'Tôi lên tàu điện, đổi xe ở Umeda, rồi lên xe buýt số 8.'
         },
@@ -453,7 +453,7 @@ export const n5Lesson16: Lesson = {
           meaning: 'Tôi tắm vòi sen, ăn sáng, rồi đi làm.'
         },
         {
-          ja: '{電|でん}{車|しゃ}に{乗|の}って、{梅|うめ}{田|だ}で{乗|の}り{換|か}えて、{8|はち}{番|ばん}のバスに{乗|の}ります。',
+          ja: '{電|でん}{車|しゃ}に{乗|の}って、{梅|うめ}{田|だ}で{乗|の}り{換|か}えて、{８|はち}{番|ばん}のバスに{乗|の}ります。',
           meaning: 'Tôi lên tàu điện, đổi xe ở Umeda, rồi lên xe buýt số 8.'
         },
         {
@@ -527,7 +527,7 @@ export const n5Lesson16: Lesson = {
         {
           before: 'ミラーさんは{会|かい}{社|しゃ}{員|いん}',
           answer: 'で',
-          after: '、{28歳|にじゅうはっさい}です。',
+          after: '、{２８歳|にじゅうはっさい}です。',
           distractors: ['て', 'くて', 'が'],
           meaning: 'Anh Miller là nhân viên công ty, 28 tuổi.'
         },
@@ -551,7 +551,7 @@ export const n5Lesson16: Lesson = {
         'Danh từ và tính từ な nối bằng で (tính từ な bỏ な: {静|しず}か [な] → {静|しず}かで). きれい cũng là tính từ な nên nối thành きれいで, không phải きれくて. Chỉ vế cuối cho biết thì. Giống くて, mẫu này nối hai ý cùng chiều.',
       examples: [
         {
-          ja: 'ミラーさんは{会|かい}{社|しゃ}{員|いん}で、{28歳|にじゅうはっさい}です。',
+          ja: 'ミラーさんは{会|かい}{社|しゃ}{員|いん}で、{２８歳|にじゅうはっさい}です。',
           meaning: 'Anh Miller là nhân viên công ty, 28 tuổi.'
         },
         {
@@ -673,13 +673,13 @@ export const n5Lesson16: Lesson = {
       pattern: 'N を {出|で}ます / {降|お}ります',
       flashcardSentences: [
         {
-          ja: '{8|はち}{時|じ}に{家|うち}を{出|で}ます。',
+          ja: '{８|はち}{時|じ}に{家|うち}を{出|で}ます。',
           meaning: 'Tôi ra khỏi nhà lúc 8 giờ.'
         }
       ],
       clozes: [
         {
-          before: '{7|しち}{時|じ}に{家|うち}',
+          before: '{７時|しちじ}に{家|うち}',
           answer: 'を',
           after: '{出|で}ます。',
           distractors: ['に', 'で', 'へ'],
@@ -705,7 +705,7 @@ export const n5Lesson16: Lesson = {
         'Với {出|で}ます (ra khỏi) và {降|お}ります (xuống xe), を chỉ nơi hoặc xe mà mình rời đi. Nơi xuống xe thì dùng で. Chiều ngược lại dùng に ({電|でん}{車|しゃ}に {乗|の}ります, {部|へ}{屋|や}に {入|はい}ります).',
       examples: [
         {
-          ja: '{7|しち}{時|じ}に{家|うち}を{出|で}ます。',
+          ja: '{７時|しちじ}に{家|うち}を{出|で}ます。',
           meaning: 'Tôi ra khỏi nhà lúc 7 giờ.'
         },
         {
@@ -841,7 +841,7 @@ export const n5Lesson16: Lesson = {
       examples: [],
       answers: {
         explanation:
-          'Trả lời bằng この / その / あの + danh từ, hoặc これ / それ / あれ. Cũng có thể nói rõ đó là cái nào (8{番|ばん}の バス: xe buýt số 8).',
+          'Trả lời bằng この / その / あの + danh từ, hoặc これ / それ / あれ. Cũng có thể nói rõ đó là cái nào (８{番|ばん}の バス: xe buýt số 8).',
         examples: [
           {
             ja: 'どのバスに{乗|の}りますか？',
@@ -851,7 +851,7 @@ export const n5Lesson16: Lesson = {
             speaker: { name: 'マイ', gender: 'female' }
           },
           {
-            ja: '{8|はち}{番|ばん}のバスに{乗|の}ります。',
+            ja: '{８|はち}{番|ばん}のバスに{乗|の}ります。',
             meaning: 'Tôi lên xe buýt số 8.',
 
             dialogueGroup: 'qa-16-7-1',

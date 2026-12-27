@@ -110,15 +110,15 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
       items: [
         {
           prompt: 'Sinh nhật anh là khi nào? ...Ngày 3 tháng 3.',
-          ja: '{誕|たん}{生|じょう}{日|び}はいつですか？……{3|さん}{月|がつ}{3日|みっか}です。'
+          ja: '{誕|たん}{生|じょう}{日|び}はいつですか？……{３|さん}{月|がつ}{３日|みっか}です。'
         },
         {
           prompt: 'Anh đến Nhật khi nào? ...Tôi đến vào tháng 4 năm ngoái.',
-          ja: 'いつ{日|に}{本|ほん}へ{来|き}ましたか？……{去|きょ}{年|ねん}の{4月|しがつ}に{来|き}ました。'
+          ja: 'いつ{日|に}{本|ほん}へ{来|き}ましたか？……{去|きょ}{年|ねん}の{４月|しがつ}に{来|き}ました。'
         },
         {
           prompt: 'Khi nào anh về nước? ...Tôi về vào ngày 15 tháng sau.',
-          ja: 'いつ{国|くに}へ{帰|かえ}りますか？……{来|らい}{月|げつ}の{15|じゅうご}{日|にち}に{帰|かえ}ります。'
+          ja: 'いつ{国|くに}へ{帰|かえ}りますか？……{来|らい}{月|げつ}の{１５|じゅうご}{日|にち}に{帰|かえ}ります。'
         },
         {
           prompt: 'Kỳ thi là khi nào? ...Thứ sáu tuần sau.',
@@ -164,7 +164,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Bây giờ là 5 giờ nhỉ. ...Ừ nhỉ. Thế thì tôi về đây.',
-          ja: '{今|いま}{5|ご}{時|じ}ですね。……そうですね。じゃ、{帰|かえ}ります。'
+          ja: '{今|いま}{５|ご}{時|じ}ですね。……そうですね。じゃ、{帰|かえ}ります。'
         },
         {
           prompt: 'Tàu này đi Kyoto nhỉ. ...Ừ nhỉ.',

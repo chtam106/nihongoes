@@ -37,7 +37,7 @@ Người dùng chọn bỏ field `tts` (24/12/2026): nó chỉ lặp lại furig
 ## Kiểm tra
 
 - `--check-particles` tìm `は` / `へ` bị đọc sai, xét đúng chữ đã gửi cho engine của clip đã có. Clip tìm thấy muốn tạo lại phải xóa dòng của nó trong `voicevox-out/cache.json` trước.
-- Số dễ bị đọc sai (`4時`, `1分`): furigana bọc cả số (`{4時|よじ}`) để bước 3 so và ép đúng được.
+- Số dễ bị đọc sai (`4時`, `1分`): furigana bọc cả số (`{４時|よじ}`) để bước 3 so và ép đúng được.
 - `--level mock` không so cách đọc: tự so từng dòng với furigana, từ đọc sai thì viết bằng kana.
 
 ## Tên file và nơi lưu

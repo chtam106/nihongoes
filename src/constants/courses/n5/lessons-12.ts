@@ -319,7 +319,7 @@ export const n5Lesson12: Lesson = {
         },
         {
           speakerId: 'tom',
-          ja: '{地|ち}{下|か}{鉄|てつ}のほうが{速|はや}いです。{10分|じゅっぷん}ぐらいです。',
+          ja: '{地|ち}{下|か}{鉄|てつ}のほうが{速|はや}いです。{１０分|じゅっぷん}ぐらいです。',
           meaning: 'Tàu điện ngầm nhanh hơn. Khoảng 10 phút.'
         },
         {
@@ -329,7 +329,7 @@ export const n5Lesson12: Lesson = {
         },
         {
           speakerId: 'tom',
-          ja: '{25|にじゅうご}{分|ふん}ぐらいかかりますが、{地|ち}{下|か}{鉄|てつ}よりずっと{安|やす}いです。',
+          ja: '{２５|にじゅうご}{分|ふん}ぐらいかかりますが、{地|ち}{下|か}{鉄|てつ}よりずっと{安|やす}いです。',
           meaning: 'Mất khoảng 25 phút nhưng rẻ hơn tàu điện ngầm nhiều.'
         },
         {
@@ -692,14 +692,14 @@ export const n5Lesson12: Lesson = {
 
       clozes: [
         {
-          before: '{1|いち}{年|ねん}で',
+          before: '{１|いち}{年|ねん}で',
           answer: 'いつ',
           after: 'がいちばん{寒|さむ}いですか？',
           distractors: ['どこ', 'だれ', '{何|なに}'],
           meaning: 'Trong một năm, lúc nào lạnh nhất?'
         },
         {
-          before: '{2|に}{月|がつ}が',
+          before: '{２|に}{月|がつ}が',
           answer: 'いちばん',
           after: '{寒|さむ}いです。',
           distractors: ['ずっと', 'より', 'どちら'],
@@ -722,14 +722,14 @@ export const n5Lesson12: Lesson = {
         explanation: 'Trả lời bằng N が いちばん tính từ です.',
         examples: [
           {
-            ja: '{1|いち}{年|ねん}でいつがいちばん{寒|さむ}いですか？',
+            ja: '{１|いち}{年|ねん}でいつがいちばん{寒|さむ}いですか？',
             meaning: 'Trong một năm, lúc nào lạnh nhất?',
 
             dialogueGroup: 'qa-12-5-1',
             speaker: { name: 'ワット', gender: 'male' }
           },
           {
-            ja: '{2|に}{月|がつ}がいちばん{寒|さむ}いです。',
+            ja: '{２|に}{月|がつ}がいちばん{寒|さむ}いです。',
             meaning: 'Tháng 2 lạnh nhất.',
 
             dialogueGroup: 'qa-12-5-1',

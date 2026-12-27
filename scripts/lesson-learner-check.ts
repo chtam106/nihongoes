@@ -191,7 +191,7 @@ const HINTS: [RegExp, string][] = [
 ];
 
 /** Reading of every kanji run the lessons mark up, for the bare kanji in names and glosses. */
-/** Course markup as the page shows it: no spaces, か。 for か？, no furigana over a number. */
+/** Course markup as the page shows it: no spaces, か。 for か？, no furigana over a plain number. */
 function shownMarkup(markup = ''): string {
   return shownJapanese(markup.replace(/\s+/g, '')).replace(
     /\{([^{}|]+)\|([^{}|]+)\}/g,

@@ -380,7 +380,7 @@ export const n5Lesson8: Lesson = {
       lines: [
         {
           speakerId: 'lin',
-          ja: 'あ、もう{9時|くじ}ですね。',
+          ja: 'あ、もう{９時|くじ}ですね。',
           meaning: 'Ồ, đã 9 giờ rồi nhỉ.'
         },
         {

@@ -243,8 +243,48 @@ const walkTs = (dir) =>
           ? [path.join(dir, entry.name)]
           : []
     );
+const halfDigits = (text) =>
+  text.replace(/[０-９]/g, (char) => String.fromCharCode(char.charCodeAt(0) - 0xfee0));
+
+/** Numbers whose reading changes with the unit (よじ, ふつか, いっかい): one segment with the unit. */
+const IRREGULAR = {
+  時: (n) => [4, 7, 9].includes(n % 10),
+  月: (n) => [4, 7, 9].includes(n),
+  日: (n) => (n >= 1 && n <= 10) || [14, 20, 24].includes(n),
+  人: (n) => n === 1 || n === 2 || n % 10 === 4,
+  年: (n) => n < 100 && n % 10 === 4,
+  分: (n) => [0, 1, 3, 4, 6, 8].includes(n % 10),
+  回: (n) => [0, 1, 6, 8].includes(n % 10),
+  階: (n) => [0, 1, 3, 6, 8].includes(n % 10),
+  個: (n) => [0, 1, 6, 8].includes(n % 10),
+  週: (n) => [0, 1, 8].includes(n % 10),
+  歳: (n) => [0, 1, 8].includes(n % 10),
+  冊: (n) => [0, 1, 8].includes(n % 10),
+  本: (n) => [0, 1, 3, 6, 8].includes(n % 10),
+  杯: (n) => [0, 1, 3, 6, 8].includes(n % 10),
+  匹: (n) => [0, 1, 3, 6, 8].includes(n % 10)
+};
+
+/** `4{時|じ}` or `{4|よん}{時|じ}` where `{4時|よじ}` is meant. ２、３日 (a few days) and 分 as ぶん are regular. */
+function splitIrregular(markup) {
+  return [
+    ...halfDigits(markup).matchAll(
+      /(?<![\d,.])(、?)(?:\{(\d+)\|[^{}|]+\}|(\d+))\{(.)\|([^{}|]+)\}/g
+    )
+  ]
+    .filter(([, comma, inside, bare, unit, reading]) => {
+      const at = comma && unit === '日' && reading === 'にち';
+
+      return (
+        !at && reading !== 'ぶん' && reading !== 'げつ' && IRREGULAR[unit]?.(Number(inside ?? bare))
+      );
+    })
+    .map(([text]) => text);
+}
+
 for (const file of [
   ...walkTs('src/constants/courses'),
+  ...walkTs('src/app/kanji-n5'),
   ...walkTs('src/constants/mock-tests'),
   ...walkTs('src/constants/listening')
 ]) {
@@ -261,12 +301,11 @@ for (const file of [
     if (malformed && /\{[^{}]*\|/.test(markup)) {
       all.push({ file, kind: 'markup-malformed', text: markup.slice(0, 100) });
     }
-    // 3{日|にち} should be the whole word {3日|みっか} (the mock tests keep the printed ３{日|か}).
-    if (
-      /(?<![0-9、])([2-9]|1[04]|2[04])\{日\|/.test(markup) ||
-      /\{月\|がつ\}1\{日\|/.test(markup)
-    ) {
-      all.push({ file, kind: 'day-reading', text: markup.slice(0, 100) });
+    // The mock tests keep the printed ３{日|か}, like the real paper.
+    if (!file.includes('mock-tests')) {
+      for (const text of splitIrregular(markup)) {
+        all.push({ file, kind: 'split-number', text });
+      }
     }
     // Minutes are ぷん after 1, 3, 4, 6, 8, 0 and ふん after 2, 5, 7, 9.
     for (const [, digit, reading] of markup.matchAll(/([0-9０-９])\{分\|([ふぷ]ん)\}/g)) {

@@ -167,11 +167,11 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Bé Taro mấy tuổi? (dùng くん) ...6 tuổi.',
-          ja: 'たろう{君|くん}は{何|なん}{歳|さい}ですか？……{6|ろく}{歳|さい}です。'
+          ja: 'たろう{君|くん}は{何|なん}{歳|さい}ですか？……{６|ろく}{歳|さい}です。'
         },
         {
           prompt: 'Anh Miller bao nhiêu tuổi ạ? (lịch sự) ...28 tuổi.',
-          ja: 'ミラーさんはおいくつですか？……{28歳|にじゅうはっさい}です。'
+          ja: 'ミラーさんはおいくつですか？……{２８歳|にじゅうはっさい}です。'
         },
         {
           prompt: 'Người kia bao nhiêu tuổi? (hỏi bình thường)',

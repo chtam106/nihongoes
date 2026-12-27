@@ -17,7 +17,6 @@ type DialogueLineLayoutProps = {
 /** Typography sx for dialogue Japanese: reserve furigana band when ruby is absent. */
 export function dialogueJapaneseTypographySx(hasRuby: boolean): SxProps<Theme> {
   return {
-    fontWeight: 500,
     lineHeight: 1.35,
     ...(!hasRuby && { pt: DIALOGUE_FURIGANA_BAND_EM })
   };

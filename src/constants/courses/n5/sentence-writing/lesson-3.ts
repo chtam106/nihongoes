@@ -40,7 +40,7 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Điện thoại ở tầng 2.',
-          ja: '{電|でん}{話|わ}は{2|に}{階|かい}です。'
+          ja: '{電|でん}{話|わ}は{２|に}{階|かい}です。'
         },
         {
           prompt: 'Máy bán hàng tự động ở tầng hầm.',
@@ -48,15 +48,15 @@ export const n5Lesson3SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Đôi giày này 3.000 yên.',
-          ja: 'この{靴|くつ}は{3,000|さんぜん}{円|えん}です。'
+          ja: 'この{靴|くつ}は{３,０００|さんぜん}{円|えん}です。'
         },
         {
           prompt: 'Phòng họp ở tầng 3.',
-          ja: '{会|かい}{議|ぎ}{室|しつ}は{3階|さんがい}です。'
+          ja: '{会|かい}{議|ぎ}{室|しつ}は{３階|さんがい}です。'
         },
         {
           prompt: 'Quầy bán hàng ở tầng 1.',
-          ja: '{売|う}り{場|ば}は{1階|いっかい}です。'
+          ja: '{売|う}り{場|ば}は{１階|いっかい}です。'
         }
       ]
     },

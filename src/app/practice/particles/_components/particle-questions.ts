@@ -412,7 +412,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
   ),
   q(
     'wo-home',
-    '7時[じ]に 家[うち]',
+    '７時[じ]に 家[うち]',
     'を',
     ' 出[で]ます。',
     ['に', 'へ', 'が'],
@@ -430,7 +430,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
   ),
   q(
     'ni-six',
-    '毎[まい]朝[あさ] 6時[じ]',
+    '毎[まい]朝[あさ] ６時[じ]',
     'に',
     ' 起[お]きます。',
     ['で', 'を', 'が'],
@@ -565,9 +565,9 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
   ),
   q(
     'de-apples',
-    'りんごは 3つ',
+    'りんごは ３つ',
     'で',
-    ' 300円[えん]です。',
+    ' ３００円[えん]です。',
     ['に', 'を', 'が'],
     'deTotal',
     'Táo 3 quả 300 yên.'
@@ -655,16 +655,16 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
   ),
   q(
     'kara-bank',
-    '銀[ぎん]行[こう]は 9時[じ]',
+    '銀[ぎん]行[こう]は ９時[じ]',
     'から',
-    ' 3時[じ]までです。',
+    ' ３時[じ]までです。',
     ['まで', 'に', 'で'],
     'karaFrom',
     'Ngân hàng mở từ 9 giờ đến 3 giờ.'
   ),
   q(
     'made-bank',
-    '銀[ぎん]行[こう]は 9時[じ]から 3時[じ]',
+    '銀[ぎん]行[こう]は ９時[じ]から ３時[じ]',
     'まで',
     'です。',
     ['から', 'に', 'で'],
@@ -819,7 +819,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
   ),
   q(
     'made-work',
-    '5時[じ]',
+    '５時[じ]',
     'まで',
     ' 会[かい]社[しゃ]で 働[はたら]きます。',
     ['までに', 'を', 'が'],
@@ -859,9 +859,9 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
   ),
   q(
     'ni-twice',
-    '1週[しゅう]間[かん]',
+    '１週[しゅう]間[かん]',
     'に',
-    ' 2回[かい] プールへ 行[い]きます。',
+    ' ２回[かい] プールへ 行[い]きます。',
     ['で', 'を', 'が'],
     'niPer',
     'Một tuần tôi đi bơi 2 lần.',
@@ -869,7 +869,7 @@ export const PARTICLE_QUESTIONS: ParticleQuestion[] = [
   ),
   q(
     'shika-wallet',
-    '財[さい]布[ふ]に 100円[えん]',
+    '財[さい]布[ふ]に １００円[えん]',
     'しか',
     ' ありません。',
     ['を', 'で', 'に'],

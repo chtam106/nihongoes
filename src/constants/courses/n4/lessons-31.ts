@@ -116,7 +116,7 @@ export const n4Lesson31: Lesson = {
     {
       word: '～{号|ごう}',
       partOfSpeech: 'suffix',
-      meaning: 'số ~ (số hiệu chuyến tàu; のぞみ 12号: tàu Nozomi số 12)'
+      meaning: 'số ~ (số hiệu chuyến tàu; のぞみ １２号: tàu Nozomi số 12)'
     },
     {
       word: '～の{方|ほう}',
@@ -142,7 +142,7 @@ export const n4Lesson31: Lesson = {
     {
       word: '{月|つき}に',
       partOfSpeech: 'adverb',
-      meaning: 'mỗi tháng (月に 2回: mỗi tháng hai lần)'
+      meaning: 'mỗi tháng (月に ２回: mỗi tháng hai lần)'
     },
     {
       word: '{村|むら}',
@@ -230,7 +230,7 @@ export const n4Lesson31: Lesson = {
         },
         {
           speakerId: 'ogawa',
-          ja: 'ええ。{月|つき}に{2|に}{回|かい}、{帰|かえ}ろうと{思|おも}っています。',
+          ja: 'ええ。{月|つき}に{２|に}{回|かい}、{帰|かえ}ろうと{思|おも}っています。',
           meaning: 'Có, tôi định mỗi tháng về hai lần.'
         },
         {
@@ -495,20 +495,20 @@ export const n4Lesson31: Lesson = {
           meaning: 'Tôi dự định kết hôn vào tháng sau. (việc đã lên lịch)'
         },
         {
-          ja: '{8|はち}{月|がつ}は{旅|りょ}{行|こう}の{予|よ}{定|てい}です。',
+          ja: '{８|はち}{月|がつ}は{旅|りょ}{行|こう}の{予|よ}{定|てい}です。',
           meaning: 'Tháng 8 tôi có kế hoạch đi du lịch. (việc đã lên lịch)'
         }
       ],
       clozes: [
         {
-          before: '{会|かい}{議|ぎ}は{3|さん}{時|じ}に{終|お}わる',
+          before: '{会|かい}{議|ぎ}は{３|さん}{時|じ}に{終|お}わる',
           answer: '{予|よ}{定|てい}',
           after: 'です。',
           distractors: ['つもり', 'こと', 'もの'],
           meaning: 'Cuộc họp dự kiến kết thúc lúc 3 giờ.'
         },
         {
-          before: '{7|しち}{月|がつ}の{終|お}わりにドイツへ',
+          before: '{７月|しちがつ}の{終|お}わりにドイツへ',
           answer: '{出|しゅっ}{張|ちょう}する',
           after: '{予|よ}{定|てい}です。',
           distractors: [
@@ -531,7 +531,7 @@ export const n4Lesson31: Lesson = {
         '{予|よ}{定|てい}です nói việc đã lên lịch.\n- Động từ: thể nguyên dạng.\n- Danh từ: thêm の.\nつもりです chỉ nói ý định của người, còn {予|よ}{定|てい}です dùng được cả cho việc không phải ý định của riêng ai, như giờ họp kết thúc hay giờ tàu đến.',
       examples: [
         {
-          ja: '{7|しち}{月|がつ}の{終|お}わりにドイツへ{出|しゅっ}{張|ちょう}する{予|よ}{定|てい}です。',
+          ja: '{７月|しちがつ}の{終|お}わりにドイツへ{出|しゅっ}{張|ちょう}する{予|よ}{定|てい}です。',
           meaning: 'Cuối tháng 7 tôi có lịch đi công tác ở Đức.'
         },
         {
@@ -539,11 +539,11 @@ export const n4Lesson31: Lesson = {
           meaning: 'Tuần sau tôi có lịch đi công tác.'
         },
         {
-          ja: '{旅|りょ}{行|こう}は{1週|いっしゅう}{間|かん}の{予|よ}{定|てい}です。',
+          ja: '{旅|りょ}{行|こう}は{１週|いっしゅう}{間|かん}の{予|よ}{定|てい}です。',
           meaning: 'Chuyến du lịch dự kiến kéo dài một tuần.'
         },
         {
-          ja: '{会|かい}{議|ぎ}は{3|さん}{時|じ}に{終|お}わる{予|よ}{定|てい}です。',
+          ja: '{会|かい}{議|ぎ}は{３|さん}{時|じ}に{終|お}わる{予|よ}{定|てい}です。',
           meaning: 'Cuộc họp dự kiến kết thúc lúc 3 giờ.'
         }
       ]

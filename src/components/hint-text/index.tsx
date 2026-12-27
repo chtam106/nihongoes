@@ -1,8 +1,9 @@
+import type { ReactNode } from 'react';
 import type { SxProps, Theme } from '@mui/material';
 import { Typography } from '@mui/material';
 
 type HintTextProps = {
-  children: string;
+  children: ReactNode;
   sx?: SxProps<Theme>;
 };
 

@@ -75,7 +75,7 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Khoảng 3 giờ tôi ra công viên đi dạo.',
-          ja: '{3|さん}{時|じ}ごろ、{公|こう}{園|えん}へ{散|さん}{歩|ぽ}に{行|い}きます。'
+          ja: '{３|さん}{時|じ}ごろ、{公|こう}{園|えん}へ{散|さん}{歩|ぽ}に{行|い}きます。'
         }
       ]
     },
@@ -162,7 +162,7 @@ export const n5Lesson13SentenceWriting: LessonSentenceWriting = {
     },
     {
       prompt: 'Hết 1.680 yên ạ. (nhân viên nói với khách)',
-      ja: '{1,680|せんろっぴゃくはちじゅう}{円|えん}でございます。'
+      ja: '{１,６８０|せんろっぴゃくはちじゅう}{円|えん}でございます。'
     },
     {
       prompt: 'riêng ra, tính riêng từng người',

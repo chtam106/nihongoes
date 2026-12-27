@@ -78,7 +78,7 @@ export const n4Lesson46SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Đã 5 giờ rồi nên chắc người phụ trách sắp đến.',
-          ja: 'もう 5{時|じ}ですから、{係|かかり}の {人|ひと}が {来|く}る はずです。'
+          ja: 'もう ５{時|じ}ですから、{係|かかり}の {人|ひと}が {来|く}る はずです。'
         },
         {
           prompt: 'Tôi vừa gọi điện rồi nên chắc họ đang trên đường tới đây.',

@@ -1,4 +1,5 @@
 import type { RubySegment } from '@/types/course.ts';
+import { halfwidthDigits } from '@/utils/japanese-digits.ts';
 import { splitNumberUnit } from '@/utils/number-ruby.ts';
 
 /** Punctuation and spaces do not decide whether a written sentence is right. */
@@ -547,9 +548,19 @@ function foldPhrases(text: string, prompt: string) {
  * True when the learner's sentence matches the answer, in kanji, kana or a mix. Words Japanese may
  * leave out or add are dropped once from both sides first: 私に with くれます, 私の before my family.
  */
-export function isSentenceCorrect(input: string, jp: string, ruby?: RubySegment[], prompt = '') {
-  let written = foldPhrases(input, prompt);
-  let answer = foldPhrases(jp, prompt);
+export function isSentenceCorrect(
+  input: string,
+  jp: string,
+  authoredRuby?: RubySegment[],
+  prompt = ''
+) {
+  // The data writes full-width digits; every pattern here looks for half-width ones.
+  const ruby = authoredRuby?.map((segment) => ({
+    ...segment,
+    base: halfwidthDigits(segment.base)
+  }));
+  let written = foldPhrases(halfwidthDigits(input), prompt);
+  let answer = foldPhrases(halfwidthDigits(jp), prompt);
   const myPeople = myBeforePeople(prompt);
 
   if (answer.includes('注意し')) {

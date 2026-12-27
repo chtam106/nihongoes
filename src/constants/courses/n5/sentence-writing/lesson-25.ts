@@ -65,7 +65,7 @@ export const n5Lesson25SentenceWriting: LessonSentenceWriting = {
         },
         {
           prompt: 'Nếu có 100 triệu yên, tôi sẽ mua nhà.',
-          ja: 'もし{1|いち}{億|おく}{円|えん}あったら、{家|いえ}を{買|か}います。'
+          ja: 'もし{１|いち}{億|おく}{円|えん}あったら、{家|いえ}を{買|か}います。'
         },
         {
           prompt: 'Nếu chuyển công tác, tôi sẽ gọi điện.',

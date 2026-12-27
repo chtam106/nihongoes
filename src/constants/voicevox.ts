@@ -1,3 +1,4 @@
+import oldNames from '@/constants/voicevox-old-names.json';
 import type {
   ConversationLine,
   ConversationSpeaker,
@@ -136,6 +137,12 @@ export function miniDialogueVoices(lines: readonly Pick<GrammarExample, 'speaker
   return lines.map(({ speaker }) => voices.get(speaker?.name ?? '') ?? READING_VOICE);
 }
 
+/**
+ * Mock test clips made when full-width digits still counted in a clip's name, by the name they would
+ * have now. They keep the name they were uploaded with; a new clip never needs a line here.
+ */
+const OLD_NAMES: Record<string, string> = oldNames;
+
 /** cyrb53: a fast 53-bit string hash, the same in the browser and in Node. */
 function cyrb53(text: string): number {
   let h1 = 0xdeadbeef;
@@ -163,5 +170,7 @@ function cyrb53(text: string): number {
 export function voicevoxAudioPath(text: string, voice: SpeechVoice = READING_VOICE): string {
   const folder = typeof voice === 'number' ? `v${voice}` : voice;
 
-  return `${folder}/${cyrb53(spokenJapanese(text)).toString(36)}.m4a`;
+  const path = `${folder}/${cyrb53(spokenJapanese(text)).toString(36)}.m4a`;
+
+  return OLD_NAMES[path] ?? path;
 }

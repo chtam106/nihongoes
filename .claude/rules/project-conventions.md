@@ -22,7 +22,7 @@ description: Quy tắc chung: tiếng Việt, Git, công cụ, bí mật, gói m
 ## Choices for the user (IMPORTANT)
 
 - Whenever the user has to choose (review comments, options, what to fix or deploy), show the choices as ONE checkbox list, with every choice you recommend already checked and the others unchecked (per the user's choice). Number each item and give what changes (old -> new) and a short reason, also why an unchecked one is not recommended.
-- Use a clickable list with a send button when the app can show one, otherwise a Markdown list (`- [x] 1.` recommended, `- [ ] 2.` not). A checked box is only a suggestion: apply nothing until the user confirms the list, "ok" means the checked items as shown.
+- Use a clickable list with a send button when the app can show one (in the Claude desktop app: `mcp__visualize__show_widget` with real checkboxes and `sendPrompt`; Markdown boxes there cannot be clicked), otherwise a Markdown list (`- [x] 1.` recommended, `- [ ] 2.` not). A checked box is only a suggestion: apply nothing until the user confirms the list, "ok" means the checked items as shown.
 
 ## Dev tooling (IMPORTANT)
 

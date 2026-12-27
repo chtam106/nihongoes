@@ -113,7 +113,7 @@ export const n4Lesson27: Lesson = {
     {
       word: '～{後|ご}',
       partOfSpeech: 'suffix',
-      meaning: '~ sau (1週間後: 1 tuần sau)'
+      meaning: '~ sau (１週間後: 1 tuần sau)'
     },
     {
       word: '～しか',
@@ -277,7 +277,7 @@ export const n4Lesson27: Lesson = {
         },
         {
           speakerId: 'sato',
-          ja: '{先|せん}{月|げつ}{始|はじ}めました。{土|ど}{曜|よう}{日|び}は{3|さん}{人|にん}{来|き}ますが、{日|にち}{曜|よう}{日|び}は{1人|ひとり}しか{来|き}ません。',
+          ja: '{先|せん}{月|げつ}{始|はじ}めました。{土|ど}{曜|よう}{日|び}は{３|さん}{人|にん}{来|き}ますが、{日|にち}{曜|よう}{日|び}は{１人|ひとり}しか{来|き}ません。',
           meaning: 'Tôi mới mở tháng trước. Thứ bảy có 3 em đến, nhưng chủ nhật chỉ có 1 em thôi.'
         },
         {
@@ -604,7 +604,7 @@ export const n4Lesson27: Lesson = {
       pattern: 'N しか V-negative',
       flashcardSentences: [
         {
-          ja: '{財|さい}{布|ふ}に{100|ひゃく}{円|えん}しかありません。',
+          ja: '{財|さい}{布|ふ}に{１００|ひゃく}{円|えん}しかありません。',
           meaning: 'Trong ví tôi chỉ có 100 yên. (nhấn mạnh là ít, câu phủ định)'
         }
       ],
@@ -618,7 +618,7 @@ export const n4Lesson27: Lesson = {
         },
         {
           before:
-            '{私|わたし}の{会|かい}{社|しゃ}は{夏|なつ}{休|やす}みが{1週|いっしゅう}{間|かん}しか',
+            '{私|わたし}の{会|かい}{社|しゃ}は{夏|なつ}{休|やす}みが{１週|いっしゅう}{間|かん}しか',
           answer: 'ありません',
           after: '。',
           distractors: ['あります', 'ありました', 'いません'],
@@ -641,7 +641,7 @@ export const n4Lesson27: Lesson = {
           meaning: 'Tôi chỉ viết được chữ La Mã.'
         },
         {
-          ja: '{私|わたし}の{会|かい}{社|しゃ}は{夏|なつ}{休|やす}みが{1週|いっしゅう}{間|かん}しかありません。',
+          ja: '{私|わたし}の{会|かい}{社|しゃ}は{夏|なつ}{休|やす}みが{１週|いっしゅう}{間|かん}しかありません。',
           meaning: 'Công ty tôi chỉ được nghỉ hè một tuần.'
         },
         {
@@ -658,7 +658,7 @@ export const n4Lesson27: Lesson = {
             speaker: { name: '佐藤', gender: 'female' }
           },
           {
-            ja: '{3|さん}{人|にん}しか{来|き}ませんでした。',
+            ja: '{３|さん}{人|にん}しか{来|き}ませんでした。',
             meaning: 'Chỉ có 3 người đến. (ít hơn mình nghĩ)',
             dialogueGroup: 'qa-27-4-1',
             speaker: { name: '小川', gender: 'male' }

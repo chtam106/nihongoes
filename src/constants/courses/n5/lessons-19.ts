@@ -175,7 +175,7 @@ export const n5Lesson19: Lesson = {
         },
         {
           speakerId: 'sato',
-          ja: 'いいえ。でも、{毎|まい}{朝|あさ}、{30分|さんじゅっぷん}ぐらい{散|さん}{歩|ぽ}しています。',
+          ja: 'いいえ。でも、{毎|まい}{朝|あさ}、{３０分|さんじゅっぷん}ぐらい{散|さん}{歩|ぽ}しています。',
           meaning: 'Không. Nhưng mỗi sáng tôi đi dạo khoảng 30 phút.'
         },
         {
@@ -296,7 +296,7 @@ export const n5Lesson19: Lesson = {
           meaning: 'Tôi đã từng leo núi Phú Sĩ.'
         },
         {
-          ja: 'はい、{2|に}{回|かい}あります。',
+          ja: 'はい、{２|に}{回|かい}あります。',
           meaning: 'Rồi, 2 lần. (trả lời câu "Bạn đã từng leo núi Phú Sĩ chưa?")'
         },
         {
@@ -348,7 +348,7 @@ export const n5Lesson19: Lesson = {
       ],
       answers: {
         explanation:
-          'Hỏi bằng ～た ことが ありますか. Trả lời ngắn: はい、あります (rồi) hoặc いいえ、ありません (chưa). Muốn nói rõ số lần thì nói はい、{一|いち}{度|ど} あります (rồi, một lần). Hai, ba lần trở lên thì đếm bằng ～{回|かい} ({3|さん}{回|かい} あります). Chưa lần nào thì nói いいえ、{一|いち}{度|ど}も ありません. {一|いち}{度|ど}も chỉ đi với phủ định.',
+          'Hỏi bằng ～た ことが ありますか. Trả lời ngắn: はい、あります (rồi) hoặc いいえ、ありません (chưa). Muốn nói rõ số lần thì nói はい、{一|いち}{度|ど} あります (rồi, một lần). Hai, ba lần trở lên thì đếm bằng ～{回|かい} ({３|さん}{回|かい} あります). Chưa lần nào thì nói いいえ、{一|いち}{度|ど}も ありません. {一|いち}{度|ど}も chỉ đi với phủ định.',
         examples: [
           {
             ja: '{北|ほっ}{海|かい}{道|どう}へ{行|い}ったことがありますか？',
@@ -482,7 +482,7 @@ export const n5Lesson19: Lesson = {
           meaning: 'Nhờ trời, tôi đã khỏe hơn rồi.'
         },
         { ja: '{医|い}{者|しゃ}になりたいです。', meaning: 'Tôi muốn trở thành bác sĩ.' },
-        { ja: '{25|にじゅうご}{歳|さい}になります。', meaning: 'Tôi sẽ sang tuổi 25.' }
+        { ja: '{２５|にじゅうご}{歳|さい}になります。', meaning: 'Tôi sẽ sang tuổi 25.' }
       ],
       answers: {
         explanation:
