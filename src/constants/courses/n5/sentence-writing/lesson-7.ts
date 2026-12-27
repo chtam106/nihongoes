@@ -54,7 +54,7 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Tôi đã cho Lin mượn sách.',
+            vi: 'Tôi đã cho chị Lin mượn sách.',
             en: 'I lent Lin a book.'
           },
           ja: 'リンさんに{本|ほん}を{貸|か}しました。'
@@ -112,7 +112,7 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting<Bilingual> = {
         {
           prompt: {
             vi: 'Bạn uống cà phê không? (lược を)',
-            en: 'Will you have some coffee? (drop を)'
+            en: 'Will you drink some coffee? (drop を)'
           },
           ja: 'コーヒー、{飲|の}みますか？'
         }
@@ -122,22 +122,22 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting<Bilingual> = {
   phrases: [
     {
       prompt: {
-        vi: 'Đẹp quá nhỉ. (khen đồ vật, ảnh, không dùng いいですね)',
-        en: 'How lovely! (praising a thing or a photo, do not use いいですね)'
+        vi: 'Đẹp quá nhỉ. (không dùng いいですね, khen đồ vật, ảnh, ...)',
+        en: 'How lovely! (do not use いいですね; praising a thing, a photo, ...)'
       },
       ja: 'すてきですね。'
     },
     {
       prompt: {
-        vi: 'Chào mừng anh/chị đến chơi.',
+        vi: 'Chào mừng anh/chị đến chơi. (đón khách đến nhà)',
         en: 'Welcome. (greeting a visitor to your home)'
       },
       ja: 'いらっしゃい。'
     },
     {
       prompt: {
-        vi: 'Mời anh/chị vào.',
-        en: 'Please come in.'
+        vi: 'Mời anh/chị vào nhà.',
+        en: 'Please come in. (inviting someone into your home)'
       },
       ja: 'どうぞお{上|あ}がりください。'
     },
@@ -150,8 +150,8 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Anh/Chị dùng ~ nhé? (chỉ viết phần sau tên món)',
-        en: 'Would you like some ~? (write only the part after the name of the food or drink)'
+        vi: 'Anh/Chị dùng ~ nhé? (mời ăn uống, chỉ viết phần sau tên món)',
+        en: 'Would you like some ~? (offering food or drink; write only the part after the name of the food or drink)'
       },
       ja: 'いかがですか？'
     },
@@ -164,8 +164,8 @@ export const n5Lesson7SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Cảm ơn vì bữa ăn ngon. (nói sau khi ăn xong)',
-        en: 'Thank you for the meal. (said after eating)'
+        vi: 'Cảm ơn vì bữa ăn ngon. (nói sau khi ăn hoặc uống xong)',
+        en: 'Thank you for the meal. (said after eating or drinking)'
       },
       ja: 'ごちそうさまでした。'
     }

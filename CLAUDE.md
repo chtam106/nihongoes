@@ -13,7 +13,7 @@ Course content:
 - `course-lessons.md`: writing a lesson of any level (completeness, data, reference, reading)
 - `n5-course.md`, `n4-course.md`: only what is special to that level
 - `vietnamese-copy.md`: natural Vietnamese, word meanings, loanwords
-- `english-copy.md`: the English version, its addresses, tone, data and review (`trilingual-checker`)
+- `english-copy.md`: the English version, its addresses, tone, data and review (by `translation-checker`)
 - `japanese-punctuation.md`: spaces, punctuation and numbers in lesson data
 - `ruby.md`: furigana markup and how Japanese words are shown
 - `characters.md`: who the people in the lessons are (job, family)
