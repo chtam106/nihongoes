@@ -17,6 +17,7 @@ function foldVariants(text: string) {
   return (
     text
       .replace(/一番/g, 'いちばん')
+      .replace(/一昨日/g, 'おととい')
       .replace(/昨日/g, 'きのう')
       .replace(/明日/g, 'あした')
       .replace(/今朝/g, 'けさ')
@@ -165,9 +166,9 @@ const TO_PLACE = new RegExp(
   'g'
 );
 
-/** A day at the start of the sentence, with or without は, but not 今日の, 今日も or 今日から. */
+/** A day at the start of the sentence, with or without は, but not 今日の, 今日も, 今日から or 土曜日と日曜日. */
 const OPENING_DAY =
-  /^(昨日|きのう|今日|きょう|明日|あした|今晩|こんばん|今週|こんしゅう|来週|らいしゅう|来月|らいげつ|最近|さいきん)(?:は|(?![のもまかにでだをが？?]))/;
+  /^(一昨日|おととい|昨日|きのう|今朝|けさ|明後日|あさって|今日|きょう|明日|あした|今晩|こんばん|今週|こんしゅう|来週|らいしゅう|来月|らいげつ|先週|せんしゅう|先月|せんげつ|今月|こんげつ|来年|らいねん|去年|きょねん|今年|ことし|[月火水木金土日]曜日|(?:げつ|か|すい|もく|きん|ど|にち)ようび|最近|さいきん)(?:は|(?!だ(?!れ)|と\s*[月火水木金土日今明昨来]|[のもまかにでをが？?]))/;
 /** 週末, 連休, 夏休み or 休みの日 at the start: 週末は, 週末に or 週末、 all say when, unless it is what starts or ends. */
 const OPENING_TIME_OFF = /^(週末|連休|夏休み|休みの日)は(?![^。？]*(?:始ま|終わ|あり|なり))/;
 /** The first sentence tells a plan with a verb: 帰るつもりです, 帰る予定です. */
@@ -176,9 +177,9 @@ const ENDS_WITH_PLAN = /^[^。？]*[うくぐすつぬぶむるい]\s*(?:つも�
 const ENDS_WITH_WISH = /^[^。？]*たいです[よね]?(?:[。？]|$)/;
 /** まだ …ていません and …ないつもりです: their object may take は (昼ごはんはまだ食べていません) as well as を. */
 const NOT_DONE = /まだ[^。？]*[てで]\s*いません|ない\s*つもりです/;
-/** The first sentence ends with a verb, not with a noun or an adjective (今日は休みです). */
+/** The first sentence ends with a verb, plain past (登った) included, not with a noun or an adjective (今日は休みです, 寒かった). */
 const ENDS_WITH_VERB =
-  /^[^。？]*(?:ますか?|ましたか?|(?<!(?:く|じゃ|では)あり)ません(?:でした)?か?|ましょう|ください|もいいですか?|(?<!く|じゃ|では|少|すく|危|あぶ|つまら)ない)[よね]?(?:[。？]|$)/;
+  /^[^。？]*(?:ますか?|ましたか?|(?<!(?:く|じゃ|では)あり)ません(?:でした)?か?|ましょう|ください|もいいですか?|(?<!く|じゃ|では|少|すく|危|あぶ|つまら)ない|(?:(?<![かだ])っ|(?<!で)し|[いきちじみびりえけげせてねべめれ])た|[いん]だ)[よね]?(?:[。？]|$)/;
 /** とても right after the day: 今週とても忙しい is as good as 今週はとても忙しい. */
 const DAY_THEN_VERY = new RegExp(`${OPENING_DAY.source}とても`);
 
@@ -239,7 +240,7 @@ function markParticles(jp: string) {
       .replace(/何か\s*を?(?=\s*[食飲買見読書聞])/g, '何か\uE002')
       .replace(/(ジョギング|お祈り)\s*を(?=\s*し)/g, '$1\uE002')
       .replace(
-        /(?<!を(?:(?!て)[^、。？…])*)(?<!の\s*)(掃除|洗濯|練習|散歩|アルバイト|予習|復習|準備|残業|やけど|けが|無理|あいさつ|宿題)\s*を?(?=\s*[しす])/g,
+        /(?<!を(?:(?!て)[^、。？…])*)(?<!の\s*)(掃除|洗濯|練習|散歩|アルバイト|予習|復習|準備|残業|やけど|けが|無理|あいさつ|宿題|勉強)\s*を?(?=\s*[しす])/g,
         '$1\uE002'
       )
       // 暇なとき may be written 暇な時, but ときどき and とき inside a word stay.
@@ -295,6 +296,21 @@ function markReply(marked: string, prompt: string) {
 /** どうやって may also open the clause: 駅へどうやって行きますか or どうやって駅へ行きますか. */
 function withHowFirst(marked: string) {
   return marked.replace(/([^は、。？…\uE006]*[を\uE004])\s*どうやって/g, 'どうやって$1');
+}
+
+/** Where one goes, with へ: 大阪へ, 京都と奈良へ. */
+const PLACE_PHRASE = '([^はがをにへで、。？…\\s\uE000-\uE01A]+\\s*\uE000)';
+/** How or with whom one goes: 新幹線で, 一人で, 家族と, but not the 京都と of 京都と奈良へ or a verb's 食べないで, 急いで. */
+const MANNER_PHRASE =
+  '((?:[^はがをにへでと、。？…\\s\uE000-\uE01A]+(?<![いん])\\s*で|[^はがをにへでと、。？…\\s\uE000-\uE01A]*(?:友達|家族|両親|彼女?|父|母|兄|姉|弟|妹|妻|夫|子ども|先生|さん|だれ|人)\\s*と))';
+const MANNER_THEN_PLACE = new RegExp(`${MANNER_PHRASE}\\s*${PLACE_PHRASE}(?=\\s*${MOVING})`, 'g');
+const PLACE_THEN_MANNER = new RegExp(`${PLACE_PHRASE}\\s*${MANNER_PHRASE}(?=\\s*${MOVING})`, 'g');
+
+/** The place and the way of going may change places before the verb: 新幹線で大阪へ or 大阪へ新幹線で行きます. */
+function withPlaceMoved(marked: string) {
+  const placeFirst = marked.replace(MANNER_THEN_PLACE, '$2$1');
+
+  return placeFirst === marked ? marked.replace(PLACE_THEN_MANNER, '$2$1') : placeFirst;
 }
 
 /** Adverbs that may stand before or right after the phrase next to them: 京都へぜひ行きたいです. */
@@ -366,6 +382,7 @@ function answerPattern(jp: string, ruby: RubySegment[] = [], prompt = '') {
   const orders = new Set([
     marked,
     withHowFirst(marked),
+    withPlaceMoved(marked),
     withAdverbLater(marked),
     withAdverbEarlier(marked),
     withFreelyEarlier(marked),

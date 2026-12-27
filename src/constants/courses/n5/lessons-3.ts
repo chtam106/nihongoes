@@ -11,19 +11,19 @@ export const n5Lesson3: Lesson = {
       word: 'ここ',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: 'adverb',
-      meaning: 'chỗ này, đây'
+      meaning: 'chỗ này, ở đây (gần tôi)'
     },
     {
       word: 'そこ',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: 'adverb',
-      meaning: 'chỗ đó, đó'
+      meaning: 'chỗ đó, ở đó (gần bạn)'
     },
     {
       word: 'あそこ',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: 'adverb',
-      meaning: 'chỗ kia, đằng kia'
+      meaning: 'chỗ kia, đằng kia (xa cả hai)'
     },
     {
       word: 'こちら',
@@ -47,7 +47,7 @@ export const n5Lesson3: Lesson = {
       word: 'どこ',
       partOfSpeech: 'pronoun',
       meaningPartOfSpeech: 'adverb',
-      meaning: 'ở đâu'
+      meaning: 'ở đâu (cách hỏi thông thường)'
     },
     {
       word: 'どちら',
@@ -93,12 +93,12 @@ export const n5Lesson3: Lesson = {
       word: '{部|へ}{屋|や}',
       partOfSpeech: 'noun',
 
-      meaning: 'phòng'
+      meaning: 'căn phòng (trong nhà, khách sạn, ...)'
     },
     {
       word: 'トイレ',
       partOfSpeech: 'noun',
-      meaning: 'toilet - nhà vệ sinh'
+      meaning: 'toilet - nhà vệ sinh (cách nói thông thường)'
     },
     {
       word: 'お{手|て}{洗|あら}い',
@@ -153,7 +153,7 @@ export const n5Lesson3: Lesson = {
     {
       word: '{家|うち}',
       partOfSpeech: 'noun',
-      meaning: 'nhà (nơi mình sống, ví dụ: về nhà, ở nhà)'
+      meaning: 'nhà (nơi một người đang sống, ví dụ: về nhà, ở nhà, ...)'
     },
     {
       word: '{靴|くつ}',
@@ -212,7 +212,7 @@ export const n5Lesson3: Lesson = {
     {
       word: 'じゃ',
       partOfSpeech: 'conjunction',
-      meaning: 'vậy thì, thế thì (cách nói thân mật)'
+      meaning: 'vậy thì, thế thì (cách nói thường ngày)'
     }
   ],
   phrases: [
@@ -239,17 +239,17 @@ export const n5Lesson3: Lesson = {
     {
       word: 'お{願|ねが}いします。',
       partOfSpeech: 'expression',
-      meaning: 'Nhờ anh/chị ạ. / Làm ơn.'
+      meaning: 'Nhờ anh/chị ạ. (nói khi nhờ ai làm gì, đưa đồ cho ai xử lý, ...)'
     },
     {
       word: 'すみません。',
       partOfSpeech: 'expression',
-      meaning: 'Xin lỗi. / Làm phiền anh/chị.'
+      meaning: 'Xin lỗi. / Anh/chị ơi. (khi xin lỗi, gọi nhân viên, bắt chuyện với người lạ, ...)'
     },
     {
       word: 'どうも。',
       partOfSpeech: 'interjection',
-      meaning: 'Cảm ơn. (rút gọn của どうもありがとうございます)'
+      meaning: 'Cảm ơn. (nói ngắn gọn)'
     }
   ],
   conversation: [
@@ -274,7 +274,7 @@ export const n5Lesson3: Lesson = {
         {
           speakerId: 'clerk',
           ja: 'それは{３,０００|さんぜん}{円|えん}です。',
-          meaning: 'Cái đó 3.000 yên.'
+          meaning: 'Cái đó 3.000 yên ạ.'
         },
         {
           speakerId: 'customer',
@@ -319,23 +319,28 @@ export const n5Lesson3: Lesson = {
         {
           speakerId: 'reception',
           ja: 'あちらです。',
-          meaning: 'Ở phía kia.'
+          meaning: 'Ở phía kia ạ.'
         },
         {
           speakerId: 'visitor',
-          ja: '{会|かい}{議|ぎ}{室|しつ}はどちらですか？',
-          meaning: 'Phòng họp ở đâu?'
+          ja: 'どうも。{会|かい}{議|ぎ}{室|しつ}はどちらですか？',
+          meaning: 'Cảm ơn chị. Phòng họp ở đâu ạ?'
         },
         {
           speakerId: 'reception',
           ja: '{会|かい}{議|ぎ}{室|しつ}は{３階|さんがい}です。エレベーターはそちらです。',
-          meaning: 'Phòng họp ở tầng 3. Thang máy ở phía đó.'
+          meaning: 'Phòng họp ở tầng 3. Thang máy ở phía đó ạ.'
+        },
+        {
+          speakerId: 'visitor',
+          ja: 'そうですか。どうもありがとうございます。',
+          meaning: 'Vậy à. Cảm ơn chị rất nhiều.'
         }
       ]
     },
     {
       id: 'conv-lesson3-getting-to-know',
-      title: 'Làm quen',
+      title: 'Làm quen ở sảnh',
       speakers: [
         { id: 'yamada', name: '山田', gender: 'male' },
         { id: 'maria', name: 'マリア', gender: 'female' }
@@ -343,13 +348,23 @@ export const n5Lesson3: Lesson = {
       lines: [
         {
           speakerId: 'yamada',
+          ja: 'はじめまして。{山|やま}{田|だ}です。',
+          meaning: 'Rất vui được gặp chị. Tôi là Yamada.'
+        },
+        {
+          speakerId: 'maria',
+          ja: 'はじめまして。マリアです。',
+          meaning: 'Rất vui được gặp anh. Tôi là Maria.'
+        },
+        {
+          speakerId: 'yamada',
           ja: '{失|しつ}{礼|れい}ですが、お{国|くに}はどちらですか？',
-          meaning: 'Xin lỗi, chị là người nước nào ạ?'
+          meaning: 'Xin lỗi, cho hỏi chị là người nước nào ạ?'
         },
         {
           speakerId: 'maria',
           ja: 'ブラジルです。',
-          meaning: 'Tôi đến từ Brazil.'
+          meaning: 'Tôi là người Brazil.'
         },
         {
           speakerId: 'yamada',
@@ -358,18 +373,28 @@ export const n5Lesson3: Lesson = {
         },
         {
           speakerId: 'maria',
-          ja: 'さくら{商|しょう}{事|じ}です。',
-          meaning: 'Tôi làm ở công ty Sakura.'
+          ja: 'さくら{商|しょう}{事|じ}です。{事|じ}{務|む}{所|しょ}はここです。',
+          meaning: 'Tôi làm ở công ty Sakura. Văn phòng ở ngay tòa nhà này.'
         },
         {
           speakerId: 'yamada',
-          ja: '{事|じ}{務|む}{所|しょ}は{何|なん}{階|がい}ですか？',
-          meaning: 'Văn phòng ở tầng mấy ạ?'
+          ja: '{何|なん}{階|がい}ですか？',
+          meaning: 'Ở tầng mấy ạ?'
         },
         {
           speakerId: 'maria',
           ja: '{５|ご}{階|かい}です。',
           meaning: 'Ở tầng 5.'
+        },
+        {
+          speakerId: 'yamada',
+          ja: 'そうですか。どうぞよろしくお{願|ねが}いします。',
+          meaning: 'Vậy à. Rất mong được giúp đỡ.'
+        },
+        {
+          speakerId: 'maria',
+          ja: 'こちらこそ、どうぞよろしくお{願|ねが}いします。',
+          meaning: 'Tôi cũng rất mong được anh giúp đỡ.'
         }
       ]
     }
@@ -378,7 +403,7 @@ export const n5Lesson3: Lesson = {
     {
       pattern: 'ここ / そこ / あそこ / こちら / そちら / あちら',
       flashcardSentences: [
-        { ja: '{受|うけ}{付|つけ}はこちらです。', meaning: 'Quầy lễ tân ở phía này.' },
+        { ja: '{受|うけ}{付|つけ}はこちらです。', meaning: 'Quầy lễ tân ở phía này ạ.' },
         { ja: 'ここは{食|しょく}{堂|どう}です。', meaning: 'Chỗ này là nhà ăn.' },
         { ja: 'トイレはあそこです。', meaning: 'Nhà vệ sinh ở đằng kia.' }
       ],
@@ -388,7 +413,7 @@ export const n5Lesson3: Lesson = {
           answer: 'ここ',
           after: 'は{教|きょう}{室|しつ}です。',
           distractors: ['そこ', 'あそこ', 'これ'],
-          meaning: 'Đây là phòng học. (chỗ người nói đang đứng)'
+          meaning: 'Chỗ này là phòng học. (chỗ người nói đang đứng)'
         },
         {
           before: '',
@@ -402,17 +427,17 @@ export const n5Lesson3: Lesson = {
           answer: 'こちら',
           after: 'です。',
           distractors: ['そちら', 'あちら', 'これ'],
-          meaning: 'Thang máy ở phía này ạ. (nói lịch sự)'
+          meaning: 'Thang máy ở phía này ạ. (lịch sự)'
         }
       ],
       title: 'ここ / そこ / あそこ / こちら / そちら / あちら',
       explanation:
         'Các từ này chỉ địa điểm. ここ gần người nói, そこ gần người nghe, あそこ xa cả hai. Khi hai người ở cùng một chỗ thì ここ là chỗ cả hai đang đứng, そこ là chỗ hơi xa, あそこ là chỗ xa hẳn. こちら/そちら/あちら là dạng lịch sự và cũng dùng để chỉ phương hướng. こちら còn dùng để giới thiệu người: こちらは ～さんです (Đây là anh/chị ~).\nCác nhóm từ này theo cùng một kiểu:\n- Đồ vật: これ, それ, あれ, どれ.\n- Đứng trước danh từ: この, その, あの, どの.\n- Nơi chốn: ここ, そこ, あそこ, どこ. "Đây là phòng học" thì dùng ここ, không dùng これ.\n- Phương hướng, nơi chốn lịch sự: こちら, そちら, あちら, どちら.',
       examples: [
-        { ja: 'ここは{教|きょう}{室|しつ}です。', meaning: 'Đây là phòng học.' },
-        { ja: 'そこは{事|じ}{務|む}{所|しょ}です。', meaning: 'Đó là văn phòng.' },
-        { ja: 'あそこは{食|しょく}{堂|どう}です。', meaning: 'Kia là nhà ăn.' },
-        { ja: 'エレベーターはこちらです。', meaning: 'Thang máy ở phía này.' }
+        { ja: 'ここは{教|きょう}{室|しつ}です。', meaning: 'Chỗ này là phòng học.' },
+        { ja: 'そこは{事|じ}{務|む}{所|しょ}です。', meaning: 'Chỗ đó là văn phòng.' },
+        { ja: 'あそこは{食|しょく}{堂|どう}です。', meaning: 'Chỗ kia là nhà ăn.' },
+        { ja: 'エレベーターはこちらです。', meaning: 'Thang máy ở phía này ạ.' }
       ]
     },
     {
@@ -429,10 +454,10 @@ export const n5Lesson3: Lesson = {
           meaning: 'Nhà vệ sinh ở đằng kia.'
         },
         {
-          before: '{電|でん}{話|わ}',
-          answer: 'は',
-          after: '{２|に}{階|かい}です。',
-          distractors: ['も', 'の', 'と'],
+          before: '{電|でん}{話|わ}は',
+          answer: '{２|に}{階|かい}',
+          after: 'です。',
+          distractors: ['{３階|さんがい}', '{何|なん}{階|がい}', '{２|に}{円|えん}'],
           meaning: 'Điện thoại ở tầng 2.'
         },
         {
@@ -445,7 +470,7 @@ export const n5Lesson3: Lesson = {
       ],
       title: 'Danh từ は です (địa điểm)',
       explanation:
-        'N は (nơi chốn) です: N ở (nơi chốn). Vật hoặc người đứng trước với は, nơi chốn đứng trước です. Đây là cách trả lời câu hỏi どこですか. Số tầng ghép với {階|かい}. Một số tầng bị biến âm: 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい) và 10 (じゅっかい). Cách đọc số xem ở phần Tham khảo của bài 1. Tầng hầm thì thêm {地|ち}{下|か} vào trước: {地|ち}{下|か}{１階|いっかい} (tầng hầm 1).',
+        'N は (nơi chốn) です: N ở (nơi chốn). Vật hoặc người đứng đầu câu, theo sau là は. Nơi chốn đứng ngay trước です. Đây là cách trả lời câu hỏi どこですか. Số tầng ghép với {階|かい}. Một số tầng bị biến âm: 1 (いっかい), 3 (さんがい), 6 (ろっかい), 8 (はっかい) và 10 (じゅっかい). Cách đọc số xem ở phần Tham khảo của bài 1. Tầng hầm thì thêm {地|ち}{下|か} vào trước: {地|ち}{下|か}{１階|いっかい} (tầng hầm 1).',
       examples: [
         { ja: 'お{手|て}{洗|あら}いはあそこです。', meaning: 'Nhà vệ sinh ở đằng kia.' },
         {
@@ -463,11 +488,11 @@ export const n5Lesson3: Lesson = {
       flashcardSentences: [
         {
           ja: '{会|かい}{議|ぎ}{室|しつ}はどこですか？',
-          meaning: 'Phòng họp ở đâu? (hỏi bình thường, không phải cách hỏi lịch sự)'
+          meaning: 'Phòng họp ở đâu? (hỏi bình thường)'
         },
         {
           ja: 'エレベーターはどちらですか？',
-          meaning: 'Thang máy ở đâu ạ? (hỏi lịch sự)'
+          meaning: 'Thang máy ở đâu ạ? (lịch sự)'
         },
         { ja: 'あそこです。', meaning: 'Ở đằng kia. (trả lời câu "Phòng họp ở đâu?")' },
         { ja: 'あちらです。', meaning: 'Ở phía kia ạ. (trả lời câu "Thang máy ở đâu ạ?")' }
@@ -485,7 +510,7 @@ export const n5Lesson3: Lesson = {
           answer: 'どちら',
           after: 'ですか？',
           distractors: ['だれ', '{何|なん}', 'いくら'],
-          meaning: 'Thang máy ở đâu ạ? (hỏi lịch sự)'
+          meaning: 'Thang máy ở đâu ạ? (lịch sự)'
         },
         {
           before: '{会|かい}{議|ぎ}{室|しつ}は',
@@ -516,9 +541,9 @@ export const n5Lesson3: Lesson = {
           },
           {
             ja: '{会|かい}{社|しゃ}はどちらですか？',
-            meaning: 'Anh/chị làm ở công ty nào ạ?',
+            meaning: 'Anh làm ở công ty nào ạ?',
             dialogueGroup: 'qa-3-3-2',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: { name: 'マリア', gender: 'female' }
           },
           {
             ja: '{IMC|アイエムシー}です。',
@@ -551,7 +576,7 @@ export const n5Lesson3: Lesson = {
           answer: 'どこの',
           after: '{車|くるま}ですか？',
           distractors: ['だれの', '{何|なん}の', 'どこ'],
-          meaning: 'Đó là xe của nước nào?'
+          meaning: 'Đó là xe hơi của nước nào?'
         },
         {
           before: 'これは',
@@ -563,7 +588,7 @@ export const n5Lesson3: Lesson = {
       ],
       title: 'Xuất xứ (どこの)',
       explanation:
-        'Trong N1 の N2, khi N1 là nước hoặc công ty và N2 là sản phẩm, の nối nguồn gốc với đồ vật. どこの hỏi đồ vật đến từ nước hoặc hãng nào. Khi trả lời có thể bỏ N2: {日|に}{本|ほん}のです (là hàng Nhật). Khi danh từ đã nêu ở đầu câu thì câu hỏi cũng bỏ N2: この ワインは どこのですか.',
+        'Trong N1 の N2, khi N1 là nước hoặc công ty và N2 là sản phẩm, の cho biết đồ vật đó là hàng của nước nào hoặc hãng nào. どこの dùng để hỏi điều đó. Khi trả lời có thể bỏ N2: {日|に}{本|ほん}のです (là hàng Nhật). Khi danh từ đã nêu ở đầu câu thì câu hỏi cũng bỏ N2: この ワインは どこのですか.',
       examples: [],
       answers: {
         examples: [
@@ -582,14 +607,14 @@ export const n5Lesson3: Lesson = {
           },
           {
             ja: 'これはどこの{車|くるま}ですか？',
-            meaning: 'Đây là xe của nước nào?',
+            meaning: 'Đây là xe hơi của nước nào?',
 
             dialogueGroup: 'qa-3-4-2',
             speaker: { name: 'リン', gender: 'female' }
           },
           {
             ja: '{日|に}{本|ほん}の{車|くるま}です。',
-            meaning: 'Xe Nhật.',
+            meaning: 'Xe hơi Nhật.',
 
             dialogueGroup: 'qa-3-4-2',
             speaker: { name: '鈴木', gender: 'male' }
@@ -602,7 +627,7 @@ export const n5Lesson3: Lesson = {
       flashcardSentences: [
         {
           ja: 'お{名|な}{前|まえ}は{何|なん}ですか？',
-          meaning: 'Bạn tên là gì? (hỏi lịch sự)'
+          meaning: 'Bạn tên là gì?'
         }
       ],
       clozes: [
@@ -631,7 +656,23 @@ export const n5Lesson3: Lesson = {
       title: 'Tiền tố lịch sự お',
       explanation:
         'Thêm お trước từ liên quan đến người nghe hoặc người thứ ba để bày tỏ sự kính trọng, không dùng cho mình. Không phải danh từ nào cũng thêm được (không nói おかいしゃ), nên hãy học theo từng từ. Vài từ luôn có sẵn お dù nói về ai, như お{手|て}{洗|あら}い, お{土|み}{産|やげ}.',
-      examples: [{ ja: 'お{国|くに}はどちらですか？', meaning: 'Anh/chị là người nước nào ạ?' }]
+      examples: [],
+      answers: {
+        examples: [
+          {
+            ja: 'お{国|くに}はどちらですか？',
+            meaning: 'Anh là người nước nào ạ?',
+            dialogueGroup: 'qa-3-5-1',
+            speaker: { name: '木村', gender: 'female' }
+          },
+          {
+            ja: 'アメリカです。',
+            meaning: 'Tôi là người Mỹ.',
+            dialogueGroup: 'qa-3-5-1',
+            speaker: { name: 'アレックス', gender: 'male' }
+          }
+        ]
+      }
     }
   ],
   reference: [

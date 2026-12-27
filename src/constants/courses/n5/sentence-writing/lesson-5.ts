@@ -19,7 +19,7 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
           ja: 'あした{何|なん}{時|じ}に{駅|えき}へ{行|い}きますか？'
         },
         {
-          prompt: 'Tôi đã đến Nhật Bản.',
+          prompt: 'Tôi đã đến Nhật Bản. (nói khi đang ở Nhật)',
           ja: '{日|に}{本|ほん}へ{来|き}ました。'
         },
         {
@@ -33,8 +33,8 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
 
       items: [
         {
-          prompt: 'Hôm nay tôi không đi đâu cả. Tôi nghỉ. (dùng 今日は, どこも)',
-          ja: '{今日|きょう}はどこも{行|い}きません。{休|やす}みます。'
+          prompt: 'Hôm nay tôi không đi đâu cả. Tôi học bài. (dùng 今日は, どこも)',
+          ja: '{今日|きょう}はどこも{行|い}きません。{勉|べん}{強|きょう}します。'
         },
         {
           prompt: 'Hôm chủ nhật tôi không đi đâu cả. (dùng どこへも)',
@@ -75,8 +75,8 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
           ja: '{毎|まい}{晩|ばん}、タクシーで{家|うち}へ{帰|かえ}ります。'
         },
         {
-          prompt: 'Tôi đã đi bộ từ ga về nhà.',
-          ja: '{駅|えき}から{歩|ある}いて{帰|かえ}りました。'
+          prompt: 'Hôm qua tôi đi bộ từ ga về.',
+          ja: 'きのう、{駅|えき}から{歩|ある}いて{帰|かえ}りました。'
         }
       ]
     },
@@ -92,8 +92,8 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
           ja: '{日|にち}{曜|よう}{日|び}、{彼|かれ}と{京|きょう}{都|と}へ{行|い}きました。'
         },
         {
-          prompt: 'Anh đã đến một mình à? ...Không, tôi đã đến cùng gia đình.',
-          ja: '{一|ひと}{人|り}で{来|き}ましたか？……いいえ、{家|か}{族|ぞく}と{来|き}ました。'
+          prompt: 'Hôm qua anh đến một mình à? ...Không, tôi đến cùng gia đình.',
+          ja: 'きのう{一|ひと}{人|り}で{来|き}ましたか？……いいえ、{家|か}{族|ぞく}と{来|き}ました。'
         },
         {
           prompt: 'Tháng sau tôi về nước cùng gia đình.',
@@ -150,8 +150,8 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
           ja: 'バスで{行|い}きますよ。'
         },
         {
-          prompt: 'Tuần sau tôi về đấy.',
-          ja: '{来|らい}{週|しゅう}{帰|かえ}りますよ。'
+          prompt: 'Tuần sau tôi về nước đấy.',
+          ja: '{来|らい}{週|しゅう}、{国|くに}へ{帰|かえ}りますよ。'
         }
       ]
     },
@@ -187,11 +187,11 @@ export const n5Lesson5SentenceWriting: LessonSentenceWriting = {
       ja: 'そうですね。'
     },
     {
-      prompt: 'Xin cảm ơn anh/chị rất nhiều. (khi việc đã xong, không viết どうも)',
+      prompt: 'Xin cảm ơn anh/chị. (khi việc đã xong, không viết どうも)',
       ja: 'ありがとうございました。'
     },
     {
-      prompt: 'Không có chi. (câu đầy đủ, lịch sự, đáp lời cảm ơn)',
+      prompt: 'Không có chi. (lịch sự, đáp lời cảm ơn)',
       ja: 'どういたしまして。'
     }
   ]

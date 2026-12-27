@@ -35,7 +35,7 @@ export const n5Lesson4: Lesson = {
     {
       word: '{終|お}わります',
       partOfSpeech: 'verb',
-      meaning: 'kết thúc, xong (việc, giờ học)'
+      meaning: 'kết thúc, xong (việc, giờ học, ...)'
     },
     {
       word: 'デパート',
@@ -83,7 +83,7 @@ export const n5Lesson4: Lesson = {
     {
       word: '{半|はん}',
       partOfSpeech: 'suffix',
-      meaning: 'rưỡi, nửa'
+      meaning: 'rưỡi (30 phút, đứng sau số giờ)'
     },
     {
       word: '{何|なん}{時|じ}',
@@ -143,7 +143,7 @@ export const n5Lesson4: Lesson = {
     {
       word: 'あさって',
       partOfSpeech: 'noun',
-      meaning: 'ngày kia'
+      meaning: 'ngày kia (hai ngày nữa)'
     },
     {
       word: 'けさ',
@@ -278,7 +278,7 @@ export const n5Lesson4: Lesson = {
     {
       word: '{大|たい}{変|へん}ですね。',
       partOfSpeech: 'expression',
-      meaning: 'Vất vả quá nhỉ. (thông cảm)'
+      meaning: 'Vất vả quá nhỉ. (đồng cảm với người nghe)'
     }
   ],
   conversation: [
@@ -308,12 +308,12 @@ export const n5Lesson4: Lesson = {
         {
           speakerId: 'yamada',
           ja: 'はい、そうです。',
-          meaning: 'Vâng, đúng rồi.'
+          meaning: 'Vâng, đúng vậy.'
         },
         {
           speakerId: 'alex',
           ja: 'どうもありがとうございます。',
-          meaning: 'Cảm ơn anh nhiều.'
+          meaning: 'Cảm ơn anh rất nhiều.'
         }
       ]
     },
@@ -338,7 +338,7 @@ export const n5Lesson4: Lesson = {
         {
           speakerId: 'staff',
           ja: '{午|ご}{後|ご}{７時|しちじ}までです。',
-          meaning: 'Đến 7 giờ tối.'
+          meaning: 'Đến 7 giờ tối ạ.'
         },
         {
           speakerId: 'alex',
@@ -348,12 +348,12 @@ export const n5Lesson4: Lesson = {
         {
           speakerId: 'staff',
           ja: 'いいえ、{土|ど}{曜|よう}{日|び}は{５|ご}{時|じ}までです。{休|やす}みは{月|げつ}{曜|よう}{日|び}です。',
-          meaning: 'Không, thứ bảy đến 5 giờ. Ngày nghỉ là thứ hai.'
+          meaning: 'Dạ không, thứ bảy đến 5 giờ. Ngày nghỉ là thứ hai ạ.'
         },
         {
           speakerId: 'alex',
           ja: 'そうですか。どうもありがとうございます。',
-          meaning: 'Vậy à. Cảm ơn chị nhiều.'
+          meaning: 'Vậy à. Cảm ơn chị rất nhiều.'
         }
       ]
     },
@@ -367,13 +367,23 @@ export const n5Lesson4: Lesson = {
       lines: [
         {
           speakerId: 'yamada',
-          ja: 'アレックスさんは{毎|まい}{朝|あさ}{何|なん}{時|じ}に{起|お}きますか？',
-          meaning: 'Mỗi sáng anh Alex dậy lúc mấy giờ?'
+          ja: 'アレックスさん、きのう{勉|べん}{強|きょう}しましたか？',
+          meaning: 'Anh Alex, hôm qua anh có học không?'
         },
         {
           speakerId: 'alex',
-          ja: '{５|ご}{時|じ}{半|はん}に{起|お}きます。{８|はち}{時|じ}から{５|ご}{時|じ}まで{働|はたら}きます。',
-          meaning: 'Tôi dậy lúc 5 giờ rưỡi. Tôi làm việc từ 8 giờ đến 5 giờ.'
+          ja: 'はい、{１１|じゅういち}{時|じ}まで{勉|べん}{強|きょう}しました。{１２|じゅうに}{時|じ}に{寝|ね}ました。',
+          meaning: 'Có, tôi học đến 11 giờ. Tôi đi ngủ lúc 12 giờ.'
+        },
+        {
+          speakerId: 'yamada',
+          ja: 'そうですか。{毎|まい}{朝|あさ}{何|なん}{時|じ}に{起|お}きますか？',
+          meaning: 'Vậy à. Mỗi sáng anh dậy lúc mấy giờ?'
+        },
+        {
+          speakerId: 'alex',
+          ja: '{５|ご}{時|じ}{半|はん}に{起|お}きます。{８|はち}{時|じ}{１５|じゅうご}{分|ふん}から{５|ご}{時|じ}まで{働|はたら}きます。',
+          meaning: 'Tôi dậy lúc 5 giờ rưỡi. Tôi làm việc từ 8 giờ 15 phút đến 5 giờ.'
         },
         {
           speakerId: 'yamada',
@@ -387,13 +397,13 @@ export const n5Lesson4: Lesson = {
         },
         {
           speakerId: 'yamada',
-          ja: '{毎|まい}{晩|ばん}{勉|べん}{強|きょう}しますか？',
-          meaning: 'Tối nào anh cũng học à?'
+          ja: '{土|ど}{曜|よう}{日|び}と{日|にち}{曜|よう}{日|び}も{勉|べん}{強|きょう}しますか？',
+          meaning: 'Thứ bảy và chủ nhật anh cũng học à?'
         },
         {
           speakerId: 'alex',
-          ja: 'はい、{１１|じゅういち}{時|じ}まで{勉|べん}{強|きょう}します。きのうは{１２|じゅうに}{時|じ}に{寝|ね}ました。',
-          meaning: 'Vâng, tôi học đến 11 giờ. Hôm qua tôi ngủ lúc 12 giờ.'
+          ja: 'はい、{毎|まい}{日|にち}{勉|べん}{強|きょう}します。',
+          meaning: 'Vâng, ngày nào tôi cũng học.'
         },
         {
           speakerId: 'yamada',
@@ -561,10 +571,14 @@ export const n5Lesson4: Lesson = {
           meaning: 'Hôm qua bạn có học không?'
         },
         {
-          before: '{毎|まい}{朝|あさ}{何|なん}{時|じ}に{起|お}き',
-          answer: 'ますか？',
-          after: '',
-          distractors: ['ます。', 'ましたか？', 'ません。'],
+          before: '{毎|まい}{朝|あさ}',
+          answer: '{何|なん}{時|じ}に',
+          after: '{起|お}きますか？',
+          distractors: [
+            '{何|なん}{時|じ}まで',
+            '{何|なん}{時|じ}から',
+            '{何|なん}{曜|よう}{日|び}に'
+          ],
           meaning: 'Mỗi sáng bạn dậy lúc mấy giờ?'
         },
         {
@@ -581,7 +595,7 @@ export const n5Lesson4: Lesson = {
       examples: [],
       answers: {
         explanation:
-          'Khi trả lời thì nhắc lại động từ: はい/いいえ kèm động từ, hoặc nêu giờ với ～に ～ます. Câu hỏi có động từ không trả lời bằng そうです hay ちがいます.',
+          'Câu hỏi có/không thì trả lời はい hoặc いいえ rồi nhắc lại động từ. Câu hỏi mấy giờ thì trả lời bằng giờ + に + động từ. Câu hỏi có động từ không trả lời bằng そうです hay ちがいます.',
         examples: [
           {
             ja: 'きのう{勉|べん}{強|きょう}しましたか？',
@@ -599,14 +613,14 @@ export const n5Lesson4: Lesson = {
           },
           {
             ja: '{毎|まい}{晩|ばん}{何|なん}{時|じ}に{寝|ね}ますか？',
-            meaning: 'Mỗi tối chị ngủ lúc mấy giờ?',
+            meaning: 'Mỗi tối chị đi ngủ lúc mấy giờ?',
 
             dialogueGroup: 'qa-4-3-2',
             speaker: { name: '山田', gender: 'male' }
           },
           {
             ja: '{１２|じゅうに}{時|じ}に{寝|ね}ます。',
-            meaning: 'Tôi ngủ lúc 12 giờ.',
+            meaning: 'Tôi đi ngủ lúc 12 giờ.',
 
             dialogueGroup: 'qa-4-3-2',
             speaker: { name: 'リン', gender: 'female' }
@@ -638,10 +652,10 @@ export const n5Lesson4: Lesson = {
           meaning: 'Chủ nhật tôi nghỉ.'
         },
         {
-          before: '{毎|まい}{晩|ばん}{１１|じゅういち}{時|じ}',
-          answer: 'に',
-          after: '{寝|ね}ます。',
-          distractors: ['から', 'まで', 'と'],
+          before: '',
+          answer: '{毎|まい}{晩|ばん}',
+          after: '{１１|じゅういち}{時|じ}に{寝|ね}ます。',
+          distractors: ['{毎|まい}{晩|ばん}に', '{毎|まい}{晩|ばん}から', '{毎|まい}{晩|ばん}まで'],
           meaning: 'Mỗi tối tôi đi ngủ lúc 11 giờ.'
         }
       ],
@@ -718,7 +732,7 @@ export const n5Lesson4: Lesson = {
       flashcardSentences: [
         {
           ja: '{図|と}{書|しょ}{館|かん}の{休|やす}みは{月|げつ}{曜|よう}{日|び}と{木|もく}{曜|よう}{日|び}です。',
-          meaning: 'Thư viện nghỉ vào thứ hai và thứ năm.'
+          meaning: 'Ngày nghỉ của thư viện là thứ hai và thứ năm.'
         }
       ],
       clozes: [
@@ -734,14 +748,14 @@ export const n5Lesson4: Lesson = {
           answer: 'と',
           after: '{火|か}{曜|よう}{日|び}です。',
           distractors: ['の', 'も', 'に'],
-          meaning: 'Thư viện nghỉ vào thứ hai và thứ ba.'
+          meaning: 'Ngày nghỉ của thư viện là thứ hai và thứ ba.'
         },
         {
           before: '{試|し}{験|けん}は{水|すい}{曜|よう}{日|び}',
           answer: 'と',
           after: '{金|きん}{曜|よう}{日|び}です。',
           distractors: ['の', 'も', 'に'],
-          meaning: 'Kỳ thi vào thứ tư và thứ sáu.'
+          meaning: 'Kỳ thi diễn ra vào thứ tư và thứ sáu.'
         }
       ],
       title: 'と (và, nối danh từ)',
@@ -775,7 +789,7 @@ export const n5Lesson4: Lesson = {
           answer: 'ね',
           after: '。',
           distractors: ['と', 'は', 'も'],
-          meaning: 'Số 871-6813, đúng không ạ? (nhắc lại để xác nhận)'
+          meaning: '871-6813, đúng không ạ? (nhắc lại để xác nhận)'
         },
         {
           before: 'あしたは{日|にち}{曜|よう}{日|び}です',
@@ -787,7 +801,7 @@ export const n5Lesson4: Lesson = {
       ],
       title: 'ね (nhỉ / đúng không ạ)',
       explanation:
-        'Thêm ね cuối câu để xin đồng ý, thể hiện đồng cảm, hoặc xác nhận lại - giống "nhỉ", "đúng không" trong tiếng Việt.',
+        'Thêm ね vào cuối câu khi muốn người nghe đồng tình, khi đồng cảm với người nghe, hoặc khi xác nhận lại điều vừa nghe. Giống "nhỉ", "đúng không" trong tiếng Việt.',
       examples: [
         {
           ja: '{毎|まい}{日|にち}{１０|じゅう}{時|じ}まで{勉|べん}{強|きょう}します。',

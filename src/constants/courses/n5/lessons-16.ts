@@ -350,12 +350,12 @@ export const n5Lesson16: Lesson = {
         {
           speakerId: 'passerby',
           ja: 'はい、そうです。{梅|うめ}{田|だ}から{２０分|にじゅっぷん}ぐらいです。',
-          meaning: 'Vâng, đúng rồi. Từ Umeda đi mất khoảng 20 phút.'
+          meaning: 'Vâng, đúng vậy. Từ Umeda đi mất khoảng 20 phút.'
         },
         {
           speakerId: 'lin',
           ja: 'どうもありがとうございました。',
-          meaning: 'Cảm ơn anh nhiều.'
+          meaning: 'Cảm ơn anh rất nhiều.'
         }
       ]
     },

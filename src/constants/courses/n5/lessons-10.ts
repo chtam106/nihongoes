@@ -320,7 +320,7 @@ export const n5Lesson10: Lesson = {
         {
           speakerId: 'clerk',
           ja: 'あちらです。エレベーターの{前|まえ}にあります。',
-          meaning: 'Ở đằng kia ạ. Trước thang máy.'
+          meaning: 'Ở phía kia ạ. Trước thang máy.'
         },
         {
           speakerId: 'tom',

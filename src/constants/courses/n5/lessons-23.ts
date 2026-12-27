@@ -227,7 +227,7 @@ export const n5Lesson23: Lesson = {
         {
           speakerId: 'miller',
           ja: '{二|ふた}つ{目|め}の{信|しん}{号|ごう}を{右|みぎ}ですね。どうもありがとうございました。',
-          meaning: 'Rẽ phải ở đèn thứ hai đúng không ạ? Cảm ơn anh nhiều.'
+          meaning: 'Rẽ phải ở đèn thứ hai, đúng không ạ? Cảm ơn anh rất nhiều.'
         },
         {
           speakerId: 'passerby',

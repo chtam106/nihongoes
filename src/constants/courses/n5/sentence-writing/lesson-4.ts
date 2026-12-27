@@ -69,7 +69,7 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
           ja: 'きのう{勉|べん}{強|きょう}しましたか？'
         },
         {
-          prompt: 'Tối qua anh có học bài không? (tối qua: きのうの 晩) ...Có, tôi có học.',
+          prompt: 'Tối qua anh có học bài không? (tối qua: きのうの晩) ...Có, tôi có học.',
           ja: 'きのうの{晩|ばん}、{勉|べん}{強|きょう}しましたか？……はい、{勉|べん}{強|きょう}しました。'
         },
         {
@@ -77,8 +77,8 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
           ja: 'あした{働|はたら}きますか？'
         },
         {
-          prompt: 'Thứ bảy anh cũng làm việc à? ...Không, tôi nghỉ.',
-          ja: '{土|ど}{曜|よう}{日|び}も{働|はたら}きますか？……いいえ、{休|やす}みます。'
+          prompt: 'Thứ bảy anh cũng làm việc à? ...Không, tôi không làm việc.',
+          ja: '{土|ど}{曜|よう}{日|び}も{働|はたら}きますか？……いいえ、{働|はたら}きません。'
         },
         {
           prompt: 'Sáng nay bạn dậy lúc mấy giờ?',
@@ -90,27 +90,27 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
       pattern: 'N (time) に V',
       items: [
         {
-          prompt: 'Tôi dậy lúc 6 giờ rưỡi.',
-          ja: '{６|ろく}{時|じ}{半|はん}に{起|お}きます。'
+          prompt: 'Ngày mai tôi sẽ dậy lúc 6 giờ rưỡi.',
+          ja: 'あした{６|ろく}{時|じ}{半|はん}に{起|お}きます。'
         },
         {
           prompt: 'Thứ hai tôi làm việc. (dùng に)',
           ja: '{月|げつ}{曜|よう}{日|び}に{働|はたら}きます。'
         },
         {
-          prompt: 'Cuộc họp hôm nay kết thúc lúc 3 giờ.',
+          prompt: 'Cuộc họp hôm nay sẽ kết thúc lúc 3 giờ.',
           ja: '{今日|きょう}の{会|かい}{議|ぎ}は{３|さん}{時|じ}に{終|お}わります。'
         },
         {
-          prompt: 'Tối nay tôi ngủ lúc 10 giờ.',
+          prompt: 'Tối nay tôi đi ngủ lúc 10 giờ.',
           ja: '{今|こん}{晩|ばん}{１０|じゅう}{時|じ}に{寝|ね}ます。'
         },
         {
-          prompt: 'Phim kết thúc lúc 2 giờ.',
+          prompt: 'Phim sẽ kết thúc lúc 2 giờ.',
           ja: '{映|えい}{画|が}は{２|に}{時|じ}に{終|お}わります。'
         },
         {
-          prompt: 'Kỳ thi kết thúc lúc 9 giờ.',
+          prompt: 'Kỳ thi sẽ kết thúc lúc 9 giờ.',
           ja: '{試|し}{験|けん}は{９時|くじ}に{終|お}わります。'
         }
       ]
@@ -135,7 +135,7 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
           ja: '{図|と}{書|しょ}{館|かん}は{９時|くじ}から{７時|しちじ}までです。'
         },
         {
-          prompt: 'Nghỉ trưa từ 12 giờ đến 1 giờ.',
+          prompt: 'Giờ nghỉ trưa là từ 12 giờ đến 1 giờ.',
           ja: '{昼|ひる}{休|やす}みは{１２|じゅうに}{時|じ}から{１|いち}{時|じ}までです。'
         }
       ]
@@ -160,7 +160,7 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
           ja: '{水|すい}{曜|よう}{日|び}と{日|にち}{曜|よう}{日|び}は{休|やす}みです。'
         },
         {
-          prompt: 'Cuộc họp và kỳ thi là vào ngày kia.',
+          prompt: 'Cuộc họp và kỳ thi diễn ra vào ngày kia.',
           ja: '{会|かい}{議|ぎ}と{試|し}{験|けん}はあさってです。'
         }
       ]
@@ -169,24 +169,24 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
       pattern: '～ ね',
       items: [
         {
-          prompt: 'Hôm nay là thứ hai nhỉ?',
+          prompt: 'Hôm nay là thứ hai nhỉ.',
           ja: '{今日|きょう}は{月|げつ}{曜|よう}{日|び}ですね。'
         },
         {
-          prompt: 'Bây giờ là 3 giờ nhỉ?',
+          prompt: 'Bây giờ là 3 giờ nhỉ.',
           ja: '{今|いま}{３|さん}{時|じ}ですね。'
         },
         {
-          prompt: 'Ngày mai được nghỉ nhỉ? (dùng 休みです)',
+          prompt: 'Ngày mai được nghỉ nhỉ. (dùng 休みです)',
           ja: 'あしたは{休|やす}みですね。'
         },
         {
-          prompt: 'Phim bắt đầu từ 7 giờ nhỉ?',
+          prompt: 'Phim bắt đầu từ 7 giờ nhỉ.',
           ja: '{映|えい}{画|が}は{７時|しちじ}からですね。'
         },
         {
-          prompt: 'Ngày nào anh cũng làm đến 10 giờ à? Vất vả quá nhỉ.',
-          ja: '{毎|まい}{日|にち}{１０|じゅう}{時|じ}まで{働|はたら}きますか？{大|たい}{変|へん}ですね。'
+          prompt: 'Ngày nào tôi cũng làm việc đến 10 giờ. ...Vất vả quá nhỉ.',
+          ja: '{毎|まい}{日|にち}{１０|じゅう}{時|じ}まで{働|はたら}きます。……{大|たい}{変|へん}ですね。'
         },
         {
           prompt: 'Ngày nghỉ của bảo tàng mỹ thuật là thứ hai nhỉ.',
@@ -197,7 +197,7 @@ export const n5Lesson4SentenceWriting: LessonSentenceWriting = {
   ],
   phrases: [
     {
-      prompt: 'Vất vả quá nhỉ. (thông cảm)',
+      prompt: 'Vất vả quá nhỉ. (đồng cảm với người nghe)',
       ja: '{大|たい}{変|へん}ですね。'
     }
   ]
