@@ -12,7 +12,7 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting<Bilingual> = {
             vi: 'Cho tôi một quả táo.',
             en: 'Please give me one apple.'
           },
-          ja: 'りんごを{一|ひと}つください。'
+          ja: 'りんごを{１|ひと}つください。'
         },
         {
           prompt: {
@@ -36,7 +36,7 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Anh có mấy anh chị em? ...3 người. (dùng です)',
+            vi: 'Bạn có mấy anh chị em? ...3 người. (dùng です)',
             en: 'How many brothers and sisters do you have? ...Three. (use です)'
           },
           ja: '{兄|きょう}{弟|だい}は{何|なん}{人|にん}ですか？……{３|さん}{人|にん}です。'
@@ -94,10 +94,10 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Anh Alex chỉ có một người anh.',
+            vi: 'Anh Alex chỉ có một anh trai.',
             en: 'Alex has only one older brother.'
           },
-          ja: 'アレックスさんはお{兄|にい}さんが{一|ひと}{人|り}だけいます。'
+          ja: 'アレックスさんはお{兄|にい}さんが{１人|ひとり}だけいます。'
         }
       ]
     }
@@ -126,8 +126,8 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Anh/Chị đi ra ngoài đấy à?',
-        en: 'Are you going out?'
+        vi: 'Anh/Chị đi ra ngoài đấy à? (chào hỏi khi gặp người quen đang ra khỏi nhà)',
+        en: 'Are you going out? (a greeting to someone you know who is on their way out)'
       },
       ja: 'お{出|で}かけですか？'
     },
@@ -140,15 +140,15 @@ export const n5Lesson11SentenceWriting: LessonSentenceWriting<Bilingual> = {
     },
     {
       prompt: {
-        vi: 'Anh/Chị đi nhé.',
+        vi: 'Anh/Chị đi nhé. (người ở lại nói với người đi)',
         en: 'See you later. / Have a good day. (said by the person staying to the person leaving)'
       },
       ja: '{行|い}ってらっしゃい。'
     },
     {
       prompt: {
-        vi: 'Tôi đi đây.',
-        en: "I'm off. (said by the person leaving)"
+        vi: 'Tôi đi đây. (người đi nói với người ở lại)',
+        en: "I'm off. (said by the person leaving to the person staying)"
       },
       ja: '{行|い}ってきます。'
     }
