@@ -729,7 +729,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
         {
           ja: '{車|くるま}が{２|に}{台|だい}あります。',
           meaning: {
-            vi: 'Tôi có 2 chiếc ô tô.',
+            vi: 'Tôi có 2 chiếc xe hơi.',
             en: 'I have two cars.'
           }
         },
@@ -769,7 +769,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
           after: 'あります。',
           distractors: ['{枚|まい}', '{人|にん}', 'つ'],
           meaning: {
-            vi: 'Nhà tôi có 2 chiếc ô tô.',
+            vi: 'Nhà tôi có 2 chiếc xe hơi.',
             en: 'We have two cars at home.'
           }
         }
