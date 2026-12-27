@@ -90,8 +90,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
       word: 'します',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'làm, chơi (thể thao)',
-        en: 'to do, play (a sport)'
+        vi: 'làm, chơi (thể thao, ...)',
+        en: 'to do, play (a sport, ...)'
       }
     },
     {
@@ -259,7 +259,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaning: {
         vi: 'lá thư',
-        en: 'letter'
+        en: 'letter (mail)'
       }
     },
     {
@@ -338,8 +338,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
       word: '{何|なに}',
       partOfSpeech: 'pronoun',
       meaning: {
-        vi: 'cái gì, gì',
-        en: 'what'
+        vi: 'cái gì, gì (cách đọc khi đứng trước を, も, ...)',
+        en: 'what (the reading used before を, も, ...)'
       }
     },
     {
@@ -387,8 +387,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
       word: 'ええ',
       partOfSpeech: 'interjection',
       meaning: {
-        vi: 'vâng, được (thân mật hơn はい)',
-        en: 'yes, sure (less formal than はい)'
+        vi: 'vâng, ừ (thân mật hơn はい)',
+        en: 'yes, yeah (less formal than はい)'
       }
     }
   ],
@@ -414,7 +414,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
       partOfSpeech: 'expression',
       meaning: {
         vi: 'Có chuyện gì thế ạ? (đáp lại khi được gọi)',
-        en: 'Yes? What is it? (when someone calls you)'
+        en: 'What is it? (when someone calls you)'
       }
     },
     {
@@ -448,10 +448,26 @@ export const n5Lesson6: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'yuki',
-          ja: 'トムさん、あしたは{何|なに}をしますか？',
+          ja: 'トムさん。',
           meaning: {
-            vi: 'Tom, ngày mai bạn làm gì?',
-            en: 'Tom, what are you doing tomorrow?'
+            vi: 'Tom ơi.',
+            en: 'Tom?'
+          }
+        },
+        {
+          speakerId: 'tom',
+          ja: 'はい、{何|なん}ですか？',
+          meaning: {
+            vi: 'Ơi, có chuyện gì thế?',
+            en: 'Yes, what is it?'
+          }
+        },
+        {
+          speakerId: 'yuki',
+          ja: 'あしたは{何|なに}をしますか？',
+          meaning: {
+            vi: 'Ngày mai bạn làm gì?',
+            en: 'What are you doing tomorrow?'
           }
         },
         {
@@ -541,17 +557,17 @@ export const n5Lesson6: Lesson<Bilingual> = {
         },
         {
           speakerId: 'ken',
-          ja: 'いっしょに{昼|ひる}ごはんを{食|た}べませんか？',
+          ja: '{１２|じゅうに}{時|じ}ですね。いっしょに{昼|ひる}ごはんを{食|た}べませんか？',
           meaning: {
-            vi: 'Bạn có muốn cùng ăn trưa không?',
-            en: 'Would you like to have lunch together?'
+            vi: '12 giờ rồi nhỉ. Bạn có muốn cùng ăn trưa không?',
+            en: "It's twelve o'clock, isn't it? Would you like to have lunch together?"
           }
         },
         {
           speakerId: 'lin',
           ja: 'ええ、{食|た}べましょう。',
           meaning: {
-            vi: 'Vâng, mình ăn nhé.',
+            vi: 'Ừ, mình ăn nhé.',
             en: "Yes, let's."
           }
         }
@@ -596,7 +612,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           speakerId: 'mai',
           ja: '{写|しゃ}{真|しん}ですか。いいですね。',
           meaning: {
-            vi: 'Chụp ảnh à? Hay quá nhỉ.',
+            vi: 'Chụp ảnh à. Hay quá nhỉ.',
             en: 'Photos? How nice.'
           }
         },
@@ -606,6 +622,14 @@ export const n5Lesson6: Lesson<Bilingual> = {
           meaning: {
             vi: 'Thỉnh thoảng tôi đi Kyoto.',
             en: 'I sometimes go to Kyoto.'
+          }
+        },
+        {
+          speakerId: 'mai',
+          ja: 'そうですか。',
+          meaning: {
+            vi: 'Vậy à.',
+            en: 'I see.'
           }
         }
       ]
@@ -641,17 +665,17 @@ export const n5Lesson6: Lesson<Bilingual> = {
           distractors: ['が', 'に', 'で'],
           meaning: {
             vi: 'Tôi viết thư.',
-            en: 'I write a letter.'
+            en: 'I write letters.'
           }
         },
         {
-          before: '{写|しゃ}{真|しん}',
-          answer: 'を',
-          after: '{撮|と}ります。',
-          distractors: ['が', 'に', 'で'],
+          before: '{友|とも}{達|だち}',
+          answer: 'に',
+          after: '{会|あ}います。',
+          distractors: ['を', 'で', 'へ'],
           meaning: {
-            vi: 'Tôi chụp ảnh.',
-            en: 'I take photos.'
+            vi: 'Tôi gặp một người bạn.',
+            en: "I'm meeting a friend."
           }
         }
       ],
@@ -660,8 +684,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'The object with を'
       },
       explanation: {
-        vi: 'を chỉ tân ngữ trực tiếp của ngoại động từ - đối tượng mà hành động tác động tới. Ngược với tiếng Việt, tân ngữ + を đứng trước, động từ đứng cuối câu. Viết là を nhưng đọc là "o", và chữ を chỉ dùng cho trợ từ này. Riêng {会|あ}います đi với に, không đi với を: {友|とも}{達|だち}に {会|あ}います (tôi gặp bạn bè). に chỉ người mình gặp. Khi {書|か}きます nghĩa là "vẽ" thì viết bằng hiragana: かきます.',
-        en: 'を marks the direct object of a transitive verb: the thing the action is done to. In English the object follows the verb ("read a book"). In Japanese the object + を comes first, and the verb ends the sentence. It is written を but read "o", and the letter を is used only for this particle. {会|あ}います is different: it takes に, not を: {友|とも}{達|だち}に {会|あ}います (I meet a friend). に marks the person you meet. When {書|か}きます means "to draw", it is written in hiragana: かきます.'
+        vi: 'を chỉ tân ngữ trực tiếp của ngoại động từ - đối tượng mà hành động tác động tới. Ngược với tiếng Việt, tân ngữ + を đứng trước, động từ đứng cuối câu. Riêng {会|あ}います đi với に, không đi với を: {友|とも}{達|だち}に {会|あ}います (gặp một người bạn). に chỉ người mình gặp. Trợ từ を đọc là "o", và chữ を chỉ dùng để viết trợ từ này. Khi {書|か}きます nghĩa là "vẽ" thì viết bằng hiragana: かきます.',
+        en: 'を marks the direct object of a transitive verb: the thing the action is done to. In English the object follows the verb ("read a book"). In Japanese the object + を comes first, and the verb ends the sentence. {会|あ}います is different: it takes に, not を: {友|とも}{達|だち}に {会|あ}います (to meet a friend). に marks the person you meet. The particle を is read "o", and the character を is used only to write this particle. When {書|か}きます means "to draw", it is written in hiragana: かきます.'
       },
       examples: [
         {
@@ -675,14 +699,14 @@ export const n5Lesson6: Lesson<Bilingual> = {
           ja: '{本|ほん}を{読|よ}みます。',
           meaning: {
             vi: 'Tôi đọc sách.',
-            en: 'I read a book.'
+            en: 'I read books.'
           }
         },
         {
           ja: '{手|て}{紙|がみ}を{書|か}きます。',
           meaning: {
             vi: 'Tôi viết thư.',
-            en: 'I write a letter.'
+            en: 'I write letters.'
           }
         }
       ]
@@ -735,7 +759,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'Doing an activity (します)'
       },
       explanation: {
-        vi: 'します đi với rất nhiều danh từ làm tân ngữ: môn thể thao và game, các buổi tụ họp và sự kiện, cùng những việc thường ngày, như {電|でん}{話|わ}を します (gọi điện thoại). N を します nghĩa là làm việc mà danh từ đó chỉ.',
+        vi: 'します đi với rất nhiều danh từ làm tân ngữ: môn thể thao và trò chơi, các buổi tụ họp và sự kiện, cùng những việc thường ngày, như {電|でん}{話|わ}を します (gọi điện thoại). N を します nghĩa là làm việc mà danh từ đó chỉ.',
         en: 'します takes many kinds of nouns as its object: sports and games, gatherings and events, and everyday tasks, such as {電|でん}{話|わ}を します (to make a phone call). N を します means doing whatever the noun names.'
       },
       examples: [
@@ -763,8 +787,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
         {
           ja: 'お{花|はな}{見|み}をします。',
           meaning: {
-            vi: 'Chúng tôi đi ngắm hoa anh đào.',
-            en: 'We go cherry blossom viewing.'
+            vi: 'Tôi đi ngắm hoa anh đào.',
+            en: 'I go cherry blossom viewing.'
           }
         }
       ]
@@ -807,13 +831,13 @@ export const n5Lesson6: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{月|げつ}{曜|よう}{日|び}、{何|なに}を',
+          before: 'あした{何|なに}を',
           answer: 'しますか？',
           after: '',
           distractors: ['しましたか？', 'します。', 'しませんか？'],
           meaning: {
-            vi: 'Thứ hai bạn làm gì?',
-            en: 'What will you do on Monday?'
+            vi: 'Ngày mai bạn làm gì?',
+            en: 'What are you doing tomorrow?'
           }
         },
         {
@@ -839,7 +863,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
       examples: [],
       answers: {
         explanation: {
-          vi: 'Trả lời bằng cách nêu hành động, giữ đúng thời của câu hỏi. Muốn phủ định toàn bộ thì dùng {何|なに}も + động từ phủ định.',
+          vi: 'Trả lời bằng cách nêu hành động, giữ đúng thời của câu hỏi. Muốn nói không làm gì cả thì dùng {何|なに}も + động từ phủ định.',
           en: 'Answer by saying the action, in the same tense as the question. To say "nothing at all", use {何|なに}も + a negative verb.'
         },
 
@@ -902,6 +926,20 @@ export const n5Lesson6: Lesson<Bilingual> = {
       pattern: 'なん / なに',
       flashcardSentences: [
         {
+          ja: 'それは{何|なん}の{本|ほん}ですか？',
+          meaning: {
+            vi: 'Đó là sách gì?',
+            en: 'What kind of book is that?'
+          }
+        },
+        {
+          ja: '{日|に}{本|ほん}{語|ご}の{本|ほん}です。',
+          meaning: {
+            vi: 'Sách tiếng Nhật. (trả lời câu "Đó là sách gì?")',
+            en: 'It\'s a Japanese language book. (answer to "What kind of book is that?")'
+          }
+        },
+        {
           ja: '{何|なに}を{飲|の}みますか？',
           meaning: {
             vi: 'Bạn uống gì?',
@@ -953,39 +991,62 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'When to read なん and when なに'
       },
       explanation: {
-        vi: 'なん và なに là cùng một từ. Đọc なん khi đứng trước です, で, の, と và trước đơn vị đếm ({何|なん}{時|じ}, {何|なん}{番|ばん}). Đọc なに khi đứng trước を và も. Hỏi bằng phương tiện hay công cụ gì thì dùng なんで, cũng có thể nói なにで để khỏi nhầm với なんで nghĩa là "tại sao".',
+        vi: 'なん và なに là cùng một từ. Đọc なん khi đứng trước です, で, の, と và trước đơn vị đếm ({何|なん}{時|じ}, {何|なん}{番|ばん}). Đọc なに khi đứng trước を và も. Muốn hỏi "bằng gì" (phương tiện, công cụ) thì dùng なんで. Cũng có thể nói なにで để khỏi nhầm với なんで nghĩa là "tại sao".',
         en: 'なん and なに are the same word. Read it なん before です, で, の, と and before counters ({何|なん}{時|じ}, {何|なん}{番|ばん}). Read it なに before を and も. To ask what transport or tool someone uses, say なんで. You can also say なにで, so that it is not confused with the なんで that means "why".'
       },
-      examples: [
-        {
-          ja: 'それは{何|なん}ですか？',
-          meaning: {
-            vi: 'Cái đó là gì?',
-            en: 'What is that?'
+      examples: [],
+      answers: {
+        examples: [
+          {
+            ja: 'それは{何|なん}の{本|ほん}ですか？',
+            meaning: {
+              vi: 'Đó là sách gì?',
+              en: 'What kind of book is that?'
+            },
+            dialogueGroup: 'qa-6-4-1',
+            speaker: {
+              name: 'トム',
+              gender: 'male'
+            }
+          },
+          {
+            ja: '{日|に}{本|ほん}{語|ご}の{本|ほん}です。',
+            meaning: {
+              vi: 'Sách tiếng Nhật.',
+              en: "It's a Japanese language book."
+            },
+            dialogueGroup: 'qa-6-4-1',
+            speaker: {
+              name: 'リン',
+              gender: 'female'
+            }
+          },
+          {
+            ja: '{何|なに}を{買|か}いますか？',
+            meaning: {
+              vi: 'Bạn mua gì?',
+              en: 'What will you buy?'
+            },
+            dialogueGroup: 'qa-6-4-2',
+            speaker: {
+              name: 'ユキ',
+              gender: 'female'
+            }
+          },
+          {
+            ja: '{果|くだ}{物|もの}を{買|か}います。',
+            meaning: {
+              vi: 'Tôi mua hoa quả.',
+              en: "I'll buy some fruit."
+            },
+            dialogueGroup: 'qa-6-4-2',
+            speaker: {
+              name: 'ケン',
+              gender: 'male'
+            }
           }
-        },
-        {
-          ja: '{何|なん}の{本|ほん}ですか？',
-          meaning: {
-            vi: 'Sách gì vậy?',
-            en: 'What kind of book is it?'
-          }
-        },
-        {
-          ja: '{何|なん}で{東|とう}{京|きょう}へ{行|い}きますか？',
-          meaning: {
-            vi: 'Bạn đi Tokyo bằng gì?',
-            en: 'How are you getting to Tokyo?'
-          }
-        },
-        {
-          ja: '{何|なに}を{買|か}いますか？',
-          meaning: {
-            vi: 'Bạn mua gì?',
-            en: 'What will you buy?'
-          }
-        }
-      ]
+        ]
+      }
     },
     {
       pattern: 'N で V',
@@ -1104,7 +1165,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
             ja: '{会|かい}{社|しゃ}で{食|た}べます。',
             meaning: {
               vi: 'Tôi ăn ở công ty.',
-              en: 'I eat at the office.'
+              en: 'I eat at work.'
             },
             dialogueGroup: 'where-do',
             speaker: {
@@ -1202,7 +1263,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           {
             ja: 'ええ、しましょう。',
             meaning: {
-              vi: 'Vâng, mình chơi nhé.',
+              vi: 'Ừ, mình chơi nhé.',
               en: "Yes, let's."
             },
             dialogueGroup: 'qa-6-6-1',
@@ -1277,7 +1338,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['します', 'しません', 'しました'],
           meaning: {
-            vi: 'Bạn có muốn cùng chơi quần vợt không? - Vâng, mình chơi nhé. (nhận lời và rủ lại)',
+            vi: 'Bạn có muốn cùng chơi quần vợt không? - Ừ, mình chơi nhé. (nhận lời mời)',
             en: "Would you like to play tennis together? - Yes, let's. (accepting the invitation)"
           }
         }
@@ -1320,7 +1381,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
         {
           ja: 'ハワイですか。いいですね。',
           meaning: {
-            vi: 'Hawaii à? Hay quá nhỉ.',
+            vi: 'Hawaii à. Hay quá nhỉ.',
             en: 'Hawaii? How nice.'
           }
         }
@@ -1333,7 +1394,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: '。いいですね。」',
           distractors: ['です', 'でした', 'じゃありません'],
           meaning: {
-            vi: 'Chủ nhật tôi đã đi Kyoto. - Kyoto à? Hay quá nhỉ.',
+            vi: 'Chủ nhật tôi đã đi Kyoto. - Kyoto à. Hay quá nhỉ.',
             en: 'I went to Kyoto on Sunday. - Kyoto? How nice.'
           }
         },
@@ -1343,7 +1404,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: '。いいですね。」',
           distractors: ['です', 'でした', 'じゃありません'],
           meaning: {
-            vi: 'Ngày mai tôi đi ngắm hoa anh đào. - Ngắm hoa à? Hay quá nhỉ.',
+            vi: 'Ngày mai tôi đi ngắm hoa anh đào. - Ngắm hoa à. Hay quá nhỉ.',
             en: "I'm going cherry blossom viewing tomorrow. - Cherry blossom viewing? How nice."
           }
         },
@@ -1353,8 +1414,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
           after: '。いいですね。」',
           distractors: ['です', 'でした', 'じゃありません'],
           meaning: {
-            vi: 'Hôm qua tôi chơi quần vợt với bạn bè. - Quần vợt à? Hay quá nhỉ.',
-            en: 'I played tennis with a friend yesterday. - Tennis? How nice.'
+            vi: 'Hôm qua tôi chơi quần vợt với bạn bè. - Quần vợt à. Hay quá nhỉ.',
+            en: 'I played tennis with friends yesterday. - Tennis? How nice.'
           }
         }
       ],
@@ -1363,8 +1424,8 @@ export const n5Lesson6: Lesson<Bilingual> = {
         en: 'Repeating new information with か'
       },
       explanation: {
-        vi: 'か ở cuối câu còn cho thấy người nói vừa tiếp nhận điều mình chưa biết. Bạn nhắc lại thông tin mới rồi thêm か, cùng ý với そうですか ở bài 2. Đọc xuống giọng như そうですか, đây không phải câu hỏi chờ trả lời.',
-        en: 'か at the end of a sentence can also show that you have just taken in something you did not know. Repeat the new information and add か, in the same spirit as そうですか in lesson 2. Your voice goes down as with そうですか: this is not a question that needs an answer.'
+        vi: 'か ở cuối câu còn cho thấy người nói vừa nghe được điều mình chưa biết. Nhắc lại thông tin mới rồi thêm か, cùng ý với そうですか ở bài 2. Đọc xuống giọng như そうですか, vì đây không phải câu hỏi chờ trả lời.',
+        en: 'か at the end of a sentence can also show that you have just taken in something you did not know. Repeat the new information and add か, in the same spirit as そうですか in lesson 2. English echoes a word the same way ("Kyoto?"), but in Japanese your voice goes down as with そうですか: this is not a question that needs an answer.'
       },
       examples: [
         {
@@ -1382,7 +1443,7 @@ export const n5Lesson6: Lesson<Bilingual> = {
         {
           ja: '{京|きょう}{都|と}ですか。いいですね。',
           meaning: {
-            vi: 'Kyoto à? Hay quá nhỉ.',
+            vi: 'Kyoto à. Hay quá nhỉ.',
             en: 'Kyoto? How nice.'
           },
           dialogueGroup: 'echo-kyoto',

@@ -168,7 +168,7 @@ const TO_PLACE = new RegExp(
 
 /** A day at the start of the sentence, with or without は, but not 今日の, 今日も, 今日から or 土曜日と日曜日. */
 const OPENING_DAY =
-  /^(一昨日|おととい|昨日|きのう|今朝|けさ|明後日|あさって|今日|きょう|明日|あした|今晩|こんばん|今週|こんしゅう|来週|らいしゅう|来月|らいげつ|先週|せんしゅう|先月|せんげつ|今月|こんげつ|来年|らいねん|去年|きょねん|今年|ことし|[月火水木金土日]曜日|(?:げつ|か|すい|もく|きん|ど|にち)ようび|最近|さいきん)(?:は|(?!だ(?!れ)|と\s*[月火水木金土日今明昨来]|[のもまかにでをが？?]))/;
+  /^(一昨日|おととい|昨日|きのう|今朝|けさ|明後日|あさって|今日|きょう|明日|あした|今晩|こんばん|今週|こんしゅう|来週|らいしゅう|来月|らいげつ|先週|せんしゅう|先月|せんげつ|今月|こんげつ|来年|らいねん|去年|きょねん|今年|ことし|[月火水木金土日]曜日|(?:げつ|か|すい|もく|きん|ど|にち)ようび|朝(?!\s*[ご早寝])|あさ(?!ご)|最近|さいきん)(?:は|(?!だ(?!れ)|と\s*[月火水木金土日今明昨来]|[のもまかにでをが？?]))/;
 /** 週末, 連休, 夏休み or 休みの日 at the start: 週末は, 週末に or 週末、 all say when, unless it is what starts or ends. */
 const OPENING_TIME_OFF = /^(週末|連休|夏休み|休みの日)は(?![^。？]*(?:始ま|終わ|あり|なり))/;
 /** The first sentence tells a plan with a verb: 帰るつもりです, 帰る予定です. */
@@ -288,7 +288,7 @@ function markReply(marked: string, prompt: string) {
     return fixed ? match : `${verb}\uE00A`;
   });
 
-  return /(?<!\p{L})vâng(?!\p{L})/iu.test(prompt)
+  return /(?<!\p{L})(?:vâng|ừ)(?!\p{L})/iu.test(prompt)
     ? text.replace(/(^|[。？…]\s*)(?:はい|ええ)(?=、)/g, '$1\uE00B')
     : text;
 }
@@ -311,6 +311,22 @@ function withPlaceMoved(marked: string) {
   const placeFirst = marked.replace(MANNER_THEN_PLACE, '$2$1');
 
   return placeFirst === marked ? marked.replace(PLACE_THEN_MANNER, '$2$1') : placeFirst;
+}
+
+/** With a person: 友達と or 友達といっしょに say the same, unless と joins two people (山田さんと田中さんは) or names the other side (友達と仲よくします, 彼と結婚します). */
+const WITH_PERSON =
+  /((?:友達|家族|両親|彼女?|父|母|兄|姉|弟|妹|妻|夫|子ども|先生|さん)\s*と)(?!\s*(?:いっしょ|一緒|[もは]|仲|結婚|けんか|別れ|違|似))(?=[^はが、。？…]*(?:ます|ました|ません|ましょう)[かよね\uE00A]?(?:[。？…]|$))/;
+
+/** いっしょに may stand before or after what is eaten, done or gone to: いっしょに昼ごはんを or 昼ごはんをいっしょに. */
+const TOGETHER_THEN_OBJECT =
+  /(いっしょに|一緒に)\s*((?:ごはん|[^はが、。？…\s])+?[を\uE000\uE002\uE00D])/;
+
+function withTogetherLater(marked: string) {
+  return marked.replace(TOGETHER_THEN_OBJECT, '$2$1');
+}
+
+function withTogether(marked: string) {
+  return /いっしょ|一緒/.test(marked) ? marked : marked.replace(WITH_PERSON, '$1いっしょに');
 }
 
 /** Adverbs that may stand before or right after the phrase next to them: 京都へぜひ行きたいです. */
@@ -383,6 +399,8 @@ function answerPattern(jp: string, ruby: RubySegment[] = [], prompt = '') {
     marked,
     withHowFirst(marked),
     withPlaceMoved(marked),
+    withTogether(marked),
+    withTogetherLater(marked),
     withAdverbLater(marked),
     withAdverbEarlier(marked),
     withFreelyEarlier(marked),
@@ -421,6 +439,10 @@ function orderPattern(marked: string, ruby: RubySegment[]) {
       segment.reading,
       // 家 read うち may be typed いえ too: いえに帰ります is as good. Not the other way round.
       ...(segment.base === '家' && segment.reading === 'うち' ? ['いえ'] : []),
+      // 何で (by what means) is read なんで, or なにで to keep it apart from "why".
+      ...(segment.base === '何' && segment.reading === 'なん' && /^\s*で(?![すも])/.test(after)
+        ? ['なに']
+        : []),
       ...digitsWithKanaUnit(segment),
       ...digitsOfKanji(segment, after, ruby[index + 1])
     ].map(textPattern);
