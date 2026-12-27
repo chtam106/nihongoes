@@ -423,7 +423,7 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'lin',
           ja: '{3|さん}{番|ばん}{線|せん}ですね。どうもありがとうございました。',
-          meaning: 'Sân ga số 3 đúng không ạ? Cảm ơn anh nhiều.'
+          meaning: 'Sân ga số 3, đúng không ạ? Cảm ơn anh rất nhiều.'
         },
         {
           speakerId: 'staff',
@@ -901,7 +901,7 @@ export const n5Lesson5: Lesson = {
       examples: [
         {
           ja: 'あしたは{日|にち}{曜|よう}{日|び}ですね。',
-          meaning: 'Ngày mai là chủ nhật nhỉ?',
+          meaning: 'Ngày mai là chủ nhật nhỉ.',
           dialogueGroup: 'sou-desu-ne',
           speaker: { name: 'マイ', gender: 'female' }
         },
