@@ -230,7 +230,7 @@ const coins: Coin[] = [
   {
     value: '十円',
     digits: '10',
-    color: '#d9a066'
+    color: '#e2b07c'
   },
   {
     value: '五十円',

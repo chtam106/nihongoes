@@ -94,7 +94,7 @@ describe('renderJapaneseText', () => {
     );
 
     expect(rendered).toContain('<ruby lang="ja">定<rt style="color:#0072b2">じょう</rt></ruby>');
-    expect(rendered).toContain('<ruby lang="ja">規<rt style="color:#d55e00">ぎ</rt></ruby>');
+    expect(rendered).toContain('<ruby lang="ja">規<rt style="color:#b34e00">ぎ</rt></ruby>');
   });
 
   it('colors separated ruby segments each with the default blue tone', () => {

@@ -5,10 +5,8 @@ import { vocabFlashcardItem } from '@/constants/flashcards/catalog.ts';
 import { rubyPlain, vocabHeadwordParts } from '@/utils/ruby-text.ts';
 import { useState } from 'react';
 import { useParams } from 'next/navigation';
-import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
-import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
 import ChatOutlinedIcon from '@mui/icons-material/ChatOutlined';
 import CreateOutlinedIcon from '@mui/icons-material/CreateOutlined';
 import FitnessCenterOutlinedIcon from '@mui/icons-material/FitnessCenterOutlined';
@@ -44,6 +42,7 @@ import { useDialoguePlayer } from '@/utils/dialogue-player.ts';
 import { formatJapaneseDisplay } from '@/utils/japanese-display.ts';
 import { GrammarPointCard } from '@/components/grammar-point-card';
 import { Heading } from '@/components/heading';
+import { LessonPager } from '@/components/lesson-pager';
 import { LessonSectionNav } from '@/components/lesson-section-nav';
 import { PageContainer } from '@/components/page-container';
 import { SpeakableSurface } from '@/components/speakable-surface';
@@ -519,8 +518,8 @@ function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
   const course = getCourse(level, locale);
   const lessons = course.lessons;
   const index = lessons.findIndex((item) => item.id === lesson.id);
-  const previousId = lessons[index - 1]?.id;
-  const nextId = lessons[index + 1]?.id;
+  const previousLesson = lessons[index - 1];
+  const nextLesson = lessons[index + 1];
 
   return (
     <SaveCardScope defaults={defaults}>
@@ -561,71 +560,25 @@ function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
 
             <ReferenceSection lesson={lesson} />
 
-            <Stack
-              className="no-print"
-              direction="row"
-              spacing={1.5}
-              sx={{ justifyContent: 'space-between' }}
-            >
-              <Box
-                sx={{
-                  flex: 1,
-                  display: 'flex',
-                  justifyContent: 'flex-start'
-                }}
-              >
-                {previousId && (
-                  <Button
-                    component={RouterLink}
-                    to={lessonPath(level, previousId)}
-                    startIcon={<ArrowBackIcon />}
-                    variant="text"
-                    sx={{
-                      px: 0,
-                      textTransform: 'none'
-                    }}
-                  >
-                    {t('course.previousLesson')}
-                  </Button>
-                )}
-              </Box>
-              <Box
-                sx={{
-                  flex: 1,
-                  display: 'flex',
-                  justifyContent: 'flex-end'
-                }}
-              >
-                {nextId && (
-                  <Button
-                    component={RouterLink}
-                    to={lessonPath(level, nextId)}
-                    endIcon={<ArrowForwardIcon />}
-                    variant="text"
-                    sx={{
-                      px: 0,
-                      textTransform: 'none'
-                    }}
-                  >
-                    {t('course.nextLesson')}
-                  </Button>
-                )}
-                {!nextId && (
-                  <Button
-                    component={RouterLink}
-                    to={VOCABULARY_PATH}
-                    endIcon={<ArrowForwardIcon />}
-                    variant="text"
-                    sx={{
-                      px: 0,
-                      textTransform: 'none'
-                    }}
-                  >
-                    {t('course.vocabIndexHeading')}
-                  </Button>
-                )}
-              </Box>
-            </Stack>
+            <LessonPager
+              previous={
+                previousLesson && {
+                  label: t('course.lessonLabel', { number: previousLesson.number }),
+                  to: lessonPath(level, previousLesson.id)
+                }
+              }
+              next={
+                nextLesson
+                  ? {
+                      label: t('course.lessonLabel', { number: nextLesson.number }),
+                      to: lessonPath(level, nextLesson.id)
+                    }
+                  : {
+                      label: t('course.vocabIndexHeading'),
+                      to: VOCABULARY_PATH
+                    }
+              }
+            />
           </Stack>
 
           <LessonSectionNav lesson={lesson} />

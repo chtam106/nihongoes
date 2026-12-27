@@ -11,6 +11,7 @@ import { LISTENING_LEVELS, listeningExercisesIn } from '@/constants/listening/in
 import { MOCK_LEVELS, mockTestsIn } from '@/constants/mock-tests/index.ts';
 import { getUnit1Content } from '@/features/kanji-n5/unit-1/content.ts';
 import { getUnit2Content } from '@/features/kanji-n5/unit-2/content.ts';
+import { getUnit3Content } from '@/features/kanji-n5/unit-3/content.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import { localizeGrammarPattern } from '@/utils/grammar-pattern.ts';
 
@@ -33,7 +34,8 @@ const content = (locale: Locale): [string, unknown][] => [
     mockTestsIn(level, locale)
   ]),
   ['Kanji N5 Unit 1', getUnit1Content(locale)],
-  ['Kanji N5 Unit 2', getUnit2Content(locale)]
+  ['Kanji N5 Unit 2', getUnit2Content(locale)],
+  ['Kanji N5 Unit 3', getUnit3Content(locale)]
 ];
 
 /** English words written with an accent. */
