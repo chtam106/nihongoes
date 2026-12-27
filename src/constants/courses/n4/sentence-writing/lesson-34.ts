@@ -15,27 +15,6 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Gập giấy theo đường kẻ.',
-            en: 'I fold the paper along the line.'
-          },
-          ja: '{線|せん}の とおりに、{紙|かみ}を {折|お}ります。'
-        },
-        {
-          prompt: {
-            vi: 'Làm theo mũi tên trên hình.',
-            en: 'I move forward, following the arrow in the diagram. (use 進む)'
-          },
-          ja: '{図|ず}の {矢|や}{印|じるし}の とおりに、{進|すす}みます。'
-        },
-        {
-          prompt: {
-            vi: 'Tôi đánh răng đúng như nha sĩ đã chỉ.',
-            en: 'I brush my teeth just as I learned from the dentist.'
-          },
-          ja: '{歯|は}{医|い}{者|しゃ}さんに {習|なら}った とおりに、{歯|は}を {磨|みが}いています。'
-        },
-        {
-          prompt: {
             vi: 'Anh thử làm đúng như tôi vừa làm xem.',
             en: 'Please try doing it exactly as I did.'
           },
@@ -59,27 +38,6 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'I take a walk after eating dinner.'
           },
           ja: '{晩|ばん}ご{飯|はん}を {食|た}べた あとで、{散|さん}{歩|ぽ}します。'
-        },
-        {
-          prompt: {
-            vi: 'Xem phim xong chúng tôi ăn ở nhà hàng.',
-            en: 'After watching a movie, we had a meal at a restaurant.'
-          },
-          ja: '{映|えい}{画|が}を {見|み}た あとで、レストランで {食|しょく}{事|じ}しました。'
-        },
-        {
-          prompt: {
-            vi: 'Cắt rau xong thì cho vào nồi.',
-            en: 'After cutting the vegetables, I put them in the pot.'
-          },
-          ja: '{野|や}{菜|さい}を {切|き}った あとで、なべに {入|い}れます。'
-        },
-        {
-          prompt: {
-            vi: 'Nghe giải thích xong rồi hãy đặt câu hỏi.',
-            en: 'Please ask questions after you listen to the explanation.'
-          },
-          ja: '{説|せつ}{明|めい}を {聞|き}いた あとで、{質|しつ}{問|もん}して ください。'
         }
       ]
     },
@@ -99,40 +57,12 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'I drive with my seat belt on.'
           },
           ja: 'シートベルトを して {運|うん}{転|てん}します。'
-        },
-        {
-          prompt: {
-            vi: 'Tôi đặt trứng lên trên cơm rồi ăn.',
-            en: 'I put an egg on top of the rice and eat it.'
-          },
-          ja: 'ご{飯|はん}の {上|うえ}に {卵|たまご}を {載|の}せて {食|た}べます。'
-        },
-        {
-          prompt: {
-            vi: 'Tôi cho gia vị trước rồi om.',
-            en: 'I put in the seasoning first and then simmer it.'
-          },
-          ja: '{先|さき}に {調|ちょう}{味|み}{料|りょう}を {入|い}れて {煮|に}ます。'
-        },
-        {
-          prompt: {
-            vi: 'Cắt hành tây rồi cho vào nồi.',
-            en: 'I cut the onion and put it in the pot.'
-          },
-          ja: '{玉|たま}ねぎを {切|き}って、なべに {入|い}れます。'
         }
       ]
     },
     {
       pattern: 'V-ないで ＋ V',
       items: [
-        {
-          prompt: {
-            vi: 'Món sushi này hãy ăn mà không chấm xì dầu.',
-            en: 'Please eat this sushi without dipping it in soy sauce.'
-          },
-          ja: 'この すしは しょうゆを つけないで {食|た}べて ください。'
-        },
         {
           prompt: {
             vi: 'Tôi lỡ ra ngoài mà không mang ô.',
@@ -142,24 +72,10 @@ export const n4Lesson34SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Thử đọc câu này mà không dùng từ điển xem.',
-            en: 'Please try reading this sentence without using a dictionary.'
-          },
-          ja: '{辞|じ}{書|しょ}を {使|つか}わないで、この {文|ぶん}を {読|よ}んで みて ください。'
-        },
-        {
-          prompt: {
             vi: 'Vỏ rau đừng vứt đi, dùng để nấu canh.',
             en: "I don't throw away the vegetable peels but use them in soup."
           },
           ja: '{野|や}{菜|さい}の {皮|かわ}は {捨|す}てないで、スープに {使|つか}います。'
-        },
-        {
-          prompt: {
-            vi: 'Tôi đi làm mà không ăn sáng.',
-            en: 'I went to work without eating breakfast.'
-          },
-          ja: '{朝|あさ}ご{飯|はん}を {食|た}べないで {会|かい}{社|しゃ}へ {行|い}きました。'
         }
       ]
     }

@@ -32,7 +32,7 @@ paths:
 - Types are generic: `Lesson<Bilingual>` is the data, `Lesson` (texts are plain strings) is what pages read. An accessor picks the language through `inLocale`, cached per object and language: `getLesson(level, id, locale)`, `getCourse`, `getSentenceWriting`, `kanjiTracksIn`, `radicalsIn`, `mockTestsIn`, `listeningExercisesIn`, `getUnit1Content`... Never read `.vi` or `.en` in a component; get the language with `usePageLocale()`. Scripts and tests pass `'vi'`.
 - Japanese, ruby markup, `pattern`, `word`, ids and names of speakers are one plain string for both.
 - UI messages are written the same way, one file per namespace in `src/i18n/messages/` (`messages.test.ts`). A count is an ICU plural in English (`{count, plural, one {# word} other {# words}}`).
-- The sentence grader reads its rules from the Vietnamese prompt (`gradingPrompt`), so both languages accept the same answers.
+- The sentence grader (`pnpm lesson:grade`) reads the Vietnamese prompts only; the page checks nothing, so the English prompts need no grading rules.
 - `content-languages.test.ts` fails on Vietnamese left in the English, on an empty text, and on two words of a lesson with the same English but different Vietnamese.
 
 ## Review
