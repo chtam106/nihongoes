@@ -82,10 +82,14 @@ export function StrokeTable({ kanji }: StrokeTableProps) {
           borderColor: 'grey.700',
           // One width for every table of a unit, whatever its longest row.
           width: '100%',
-          maxWidth: 440,
-          // One label column for all rows, as wide as the longest label (`4 strokes`).
+          maxWidth: 640,
+          // One label column for all rows, as wide as the longest label (`4 strokes`). On a phone the
+          // label goes above the strokes, so eight of them fit in one row.
           display: 'grid',
-          gridTemplateColumns: 'max-content 1fr'
+          gridTemplateColumns: {
+            xs: '1fr',
+            sm: 'max-content 1fr'
+          }
         }}
       >
         {[...kanji].map((char) => {
@@ -111,20 +115,42 @@ export function StrokeTable({ kanji }: StrokeTableProps) {
             >
               <Box
                 sx={{
-                  minWidth: {
-                    xs: 52,
-                    sm: 64
+                  minWidth: { sm: 64 },
+                  px: {
+                    xs: 1.5,
+                    sm: 0.5
                   },
-                  px: 0.5,
                   whiteSpace: 'nowrap',
-                  flexShrink: 0,
-                  display: 'grid',
-                  placeContent: 'center',
-                  justifyItems: 'center',
-                  gap: 0.5,
-                  py: 0.5,
-                  borderRight: 1,
-                  borderColor: 'grey.700'
+                  display: 'flex',
+                  flexDirection: {
+                    xs: 'row',
+                    sm: 'column'
+                  },
+                  alignItems: {
+                    xs: 'baseline',
+                    sm: 'center'
+                  },
+                  justifyContent: {
+                    xs: 'flex-start',
+                    sm: 'center'
+                  },
+                  gap: {
+                    xs: 1.5,
+                    sm: 0.5
+                  },
+                  pt: {
+                    xs: 1,
+                    sm: 0.5
+                  },
+                  pb: {
+                    xs: 0,
+                    sm: 0.5
+                  },
+                  borderRight: {
+                    xs: 0,
+                    sm: 1
+                  },
+                  borderColor: { sm: 'grey.700' }
                 }}
               >
                 <Box
@@ -143,7 +169,12 @@ export function StrokeTable({ kanji }: StrokeTableProps) {
               </Box>
               <Box
                 sx={{
-                  display: 'flex',
+                  display: {
+                    xs: 'grid',
+                    sm: 'flex'
+                  },
+                  // More than eight strokes: two even rows on a phone, not a few cells left over.
+                  gridTemplateColumns: `repeat(${strokes.length > 8 ? Math.ceil(strokes.length / 2) : 8}, 36px)`,
                   flexWrap: 'wrap',
                   gap: {
                     xs: 0.25,

@@ -1,3 +1,4 @@
+import { ACCENT_BLUE, ACCENT_ORANGE } from '@/theme/accent-colors.ts';
 import { Fragment, type CSSProperties, type ReactNode } from 'react';
 import { formatJapaneseDisplay, shownJapanese } from '@/utils/japanese-display.ts';
 import type { RubySegment } from '@/types/course.ts';
@@ -8,7 +9,7 @@ import { parseRubyText, type RubyText } from '@/utils/ruby-text.ts';
 const kanjiChar = /[\u4e00-\u9fff]/;
 
 /** Blue + orange alternate on consecutive kanji; singles use blue. */
-const RUBY_SEGMENT_COLORS = ['#0072b2', '#d55e00'] as const;
+const RUBY_SEGMENT_COLORS = [ACCENT_BLUE, ACCENT_ORANGE] as const;
 
 function rubySegmentRtStyle(toneIndex: number): CSSProperties {
   return {

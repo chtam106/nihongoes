@@ -93,14 +93,7 @@ export function Unit1({ content }: Unit1Props) {
 
   return (
     <>
-      <Stack
-        spacing={7}
-        sx={{
-          maxWidth: 820,
-          width: '100%',
-          mx: 'auto'
-        }}
-      >
+      <Stack spacing={7}>
         <Sheet id="opening">
           <SheetKanjiBox kanji="日月火水木金土山川田" />
           <Unit1Picture labels={labels} />
@@ -156,19 +149,7 @@ export function Unit1({ content }: Unit1Props) {
                 solution={word}
                 translation={why}
               >
-                <Box
-                  lang="ja"
-                  sx={{
-                    fontSize: '1.25rem',
-                    lineHeight: 1.9
-                  }}
-                >
-                  {before && <FuriganaText {...rubyTextParts(before)} />}
-                  <Box component="span" sx={{ borderBottom: 1 }}>
-                    {target}
-                  </Box>
-                  <FuriganaText {...rubyTextParts(after)} />
-                </Box>
+                <TargetLine ja={`${before}__${target}__${after}`} />
               </ChoiceLine>
             ))}
           </SheetSection>
@@ -195,9 +176,11 @@ export function Unit1({ content }: Unit1Props) {
                 },
                 '& td': {
                   minWidth: 160,
-                  pt: 1,
+                  pt: 2.75,
                   fontSize: '1.125rem'
-                }
+                },
+                // A place in kana has no furigana to make room for.
+                '& td:not(:has(ruby))': { pt: 0.5 }
               }}
             >
               <tbody>
@@ -276,6 +259,7 @@ export function Unit1({ content }: Unit1Props) {
                 choices={choices}
                 answer={answer}
                 choicesLang={locale}
+                translation={`${kanji}: ${answer}`}
                 solution={word}
               >
                 <Box

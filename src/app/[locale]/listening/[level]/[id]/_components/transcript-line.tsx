@@ -1,5 +1,6 @@
 'use client';
 
+import { ACCENT_BLUE, ACCENT_ORANGE } from '@/theme/accent-colors.ts';
 import { memo, useEffect, useMemo, useRef, useState } from 'react';
 import { Box, Typography } from '@mui/material';
 import {
@@ -21,7 +22,7 @@ import { useUserPreferences } from '@/utils/user-preferences.ts';
 import { voicevoxPlaybackMs } from '@/utils/voicevox-audio.ts';
 
 /** Furigana colors of adjacent ruby pieces, as everywhere else (`japanese-text.tsx`). */
-const RUBY_COLORS = ['#0072b2', '#d55e00'] as const;
+const RUBY_COLORS = [ACCENT_BLUE, ACCENT_ORANGE] as const;
 
 /** The voice is on no timed piece of the line (Web Speech, a fallback clip): mark the whole line. */
 const WHOLE_LINE = -2;

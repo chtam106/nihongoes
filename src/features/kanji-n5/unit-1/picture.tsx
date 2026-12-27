@@ -282,7 +282,9 @@ function Person({ text, color }: PersonProps) {
           borderColor: 'text.primary',
           borderRadius: 4,
           px: 2,
-          py: 1,
+          // More room above than below: the furigana takes the top of the line.
+          pt: 2.75,
+          pb: 1,
           fontSize: '1.125rem'
         }}
       >

@@ -44,6 +44,17 @@ export const kanjiN5Units: readonly KanjiN5Unit<Bilingual>[] = [
     kanji: '一二三四五六七八九十百千万円',
     firstNumber: 11,
     afterLesson: 5
+  },
+  {
+    id: 'unit-3',
+    number: 3,
+    title: {
+      vi: 'Nghề nghiệp, đất nước và con người',
+      en: 'Jobs, countries and people'
+    },
+    kanji: '学生先会社員医者本中国人',
+    firstNumber: 25,
+    afterLesson: 5
   }
 ];
 

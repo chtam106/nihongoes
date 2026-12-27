@@ -154,8 +154,8 @@ export function Unit2Picture({ labels, menu, notice, coins }: Unit2PictureProps)
               <Box
                 lang="ja"
                 sx={{
-                  width: 68,
-                  height: 68,
+                  width: 76,
+                  height: 76,
                   borderRadius: '50%',
                   border: 2,
                   borderColor: '#78909c',

@@ -355,27 +355,26 @@ export type HintPart<T = string> = {
   to?: string;
 };
 
-type SheetHintProps = {
+type HintLineProps = {
   parts: readonly HintPart[];
 };
 
-/** A one-line note that may link to other parts of the unit: "If you forget, go back to 2-A". */
-export function SheetHint({ parts }: SheetHintProps) {
-  return (
-    <SheetNote
-      lines={[
-        parts.map(({ text, to }, index) =>
-          to ? (
-            <SheetLink key={index} to={to}>
-              {text}
-            </SheetLink>
-          ) : (
-            text
-          )
-        )
-      ]}
-    />
+/** A note with links to other parts of the unit, as one line of a `SheetNote`. */
+export function HintLine({ parts }: HintLineProps) {
+  return parts.map(({ text, to }, index) =>
+    to ? (
+      <SheetLink key={index} to={to}>
+        {text}
+      </SheetLink>
+    ) : (
+      <WholeJapanese key={index} text={text} />
+    )
   );
+}
+
+/** A one-line note that may link to other parts of the unit: "If you forget, go back to 2-A". */
+export function SheetHint({ parts }: HintLineProps) {
+  return <SheetNote lines={[<HintLine key="hint" parts={parts} />]} />;
 }
 
 type SheetSectionProps = {
