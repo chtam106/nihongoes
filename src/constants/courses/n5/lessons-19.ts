@@ -422,7 +422,7 @@ export const n5Lesson19: Lesson<Bilingual> = {
           after: '。',
           distractors: ['{読|よ}みた', '{読|よ}った', '{読|よ}むた'],
           meaning: {
-            vi: 'Hôm qua tôi đọc cuốn sách này. (nói thân mật)',
+            vi: 'Hôm qua tôi đọc quyển sách này. (nói thân mật)',
             en: 'I read this book yesterday. (casual)'
           }
         }

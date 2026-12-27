@@ -513,7 +513,7 @@ export const n5Lesson25: Lesson<Bilingual> = {
           after: '、{買|か}いたいです。',
           distractors: ['{高|たか}いても', '{高|たか}かったら', '{高|たか}でも'],
           meaning: {
-            vi: 'Cuốn sách này dù đắt tôi vẫn muốn mua.',
+            vi: 'Quyển sách này dù đắt tôi vẫn muốn mua.',
             en: 'Even if this book is expensive, I want to buy it.'
           }
         }

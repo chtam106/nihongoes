@@ -444,7 +444,7 @@ export const n5Lesson20: Lesson<Bilingual> = {
         {
           ja: 'その{本|ほん}、おもしろい？',
           meaning: {
-            vi: 'Cuốn sách đó có hay không? (nói thân mật)',
+            vi: 'Quyển sách đó có hay không? (nói thân mật)',
             en: 'Is that book interesting? (casual)'
           }
         },
@@ -465,7 +465,7 @@ export const n5Lesson20: Lesson<Bilingual> = {
         {
           ja: 'ううん、あまりおもしろくない。',
           meaning: {
-            vi: 'Không, không hay lắm. (trả lời câu "Cuốn sách đó có hay không?", nói thân mật)',
+            vi: 'Không, không hay lắm. (trả lời câu "Quyển sách đó có hay không?", nói thân mật)',
             en: 'No, it\'s not very interesting. (answer to "Is that book interesting?", casual)'
           }
         },
@@ -511,7 +511,7 @@ export const n5Lesson20: Lesson<Bilingual> = {
           after: '。」',
           distractors: ['おもしろくないだ', 'おもしろいじゃない', 'おもしろくなかった'],
           meaning: {
-            vi: 'Cuốn sách đó có hay không? - Không, không hay lắm. (nói thân mật)',
+            vi: 'Quyển sách đó có hay không? - Không, không hay lắm. (nói thân mật)',
             en: "Is that book interesting? - No, it's not very interesting. (casual)"
           }
         }
@@ -778,7 +778,7 @@ export const n5Lesson20: Lesson<Bilingual> = {
           {
             ja: 'その{本|ほん}、おもしろい？',
             meaning: {
-              vi: 'Cuốn sách đó có hay không?',
+              vi: 'Quyển sách đó có hay không?',
               en: 'Is that book interesting?'
             },
 
