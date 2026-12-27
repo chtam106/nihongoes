@@ -247,14 +247,6 @@ export const course = {
     vi: 'Thân mật',
     en: 'Plain'
   },
-  previousLesson: {
-    vi: 'Bài trước',
-    en: 'Previous'
-  },
-  nextLesson: {
-    vi: 'Bài tiếp theo',
-    en: 'Next'
-  },
   counts: {
     vi: '{vocab} từ · {grammar} điểm ngữ pháp',
     en: '{vocab} words · {grammar} grammar points'

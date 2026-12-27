@@ -1,7 +1,5 @@
 import { getTranslations } from 'next-intl/server';
-import ArrowBackIcon from '@mui/icons-material/ArrowBack';
-import ArrowForwardIcon from '@mui/icons-material/ArrowForward';
-import { Box, Button, Stack, Typography } from '@mui/material';
+import { Button, Stack, Typography } from '@mui/material';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { Heading } from '@/components/heading';
 import { KanjiCard } from '@/components/kanji-card';
@@ -9,6 +7,7 @@ import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults
 import { SaveCardScope } from '@/features/flashcards/save-card-gesture.tsx';
 import { KanjiComponentLegend } from '@/components/kanji-component-legend';
 import { KanjiReadingsNote } from '@/components/kanji-readings-note';
+import { LessonPager } from '@/components/lesson-pager';
 import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { PageContainer } from '@/components/page-container';
 import { ScrollButton } from '@/components/scroll-button';
@@ -100,57 +99,20 @@ export default async function Page({ params }: PageProps<{ track: string; lesson
 
           <KanjiPracticePanel trackSlug={track.slug} lesson={lesson} />
 
-          <Stack
-            className="no-print"
-            direction="row"
-            spacing={1.5}
-            sx={{ justifyContent: 'space-between' }}
-          >
-            <Box
-              sx={{
-                flex: 1,
-                display: 'flex',
-                justifyContent: 'flex-start'
-              }}
-            >
-              {previous && (
-                <Button
-                  component={RouterLink}
-                  to={kanjiLessonPath(track.slug, previous.id)}
-                  startIcon={<ArrowBackIcon />}
-                  variant="text"
-                  sx={{
-                    px: 0,
-                    textTransform: 'none'
-                  }}
-                >
-                  {t('course.previousLesson')}
-                </Button>
-              )}
-            </Box>
-            <Box
-              sx={{
-                flex: 1,
-                display: 'flex',
-                justifyContent: 'flex-end'
-              }}
-            >
-              {next && (
-                <Button
-                  component={RouterLink}
-                  to={kanjiLessonPath(track.slug, next.id)}
-                  endIcon={<ArrowForwardIcon />}
-                  variant="text"
-                  sx={{
-                    px: 0,
-                    textTransform: 'none'
-                  }}
-                >
-                  {t('course.nextLesson')}
-                </Button>
-              )}
-            </Box>
-          </Stack>
+          <LessonPager
+            previous={
+              previous && {
+                label: t('kanji.lessonLabel', { number: previous.number }),
+                to: kanjiLessonPath(track.slug, previous.id)
+              }
+            }
+            next={
+              next && {
+                label: t('kanji.lessonLabel', { number: next.number }),
+                to: kanjiLessonPath(track.slug, next.id)
+              }
+            }
+          />
         </Stack>
 
         <ScrollButton />

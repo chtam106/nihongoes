@@ -24,7 +24,8 @@ type ChoiceLineProps = {
 
 /**
  * On a phone the choices share even columns: four single kanji in a row, a long reading alone on
- * its line so it is never cut in the middle, three short readings side by side, else two.
+ * its line so it is never cut in the middle, three short ones side by side or one per line (never
+ * two and a lone one), else two.
  */
 function phoneColumnsOf(choices: readonly string[], japanese: boolean) {
   const longest = Math.max(...choices.map((choice) => choice.length));
@@ -37,7 +38,11 @@ function phoneColumnsOf(choices: readonly string[], japanese: boolean) {
     return 1;
   }
 
-  return japanese && choices.length === 3 && longest <= 4 ? 3 : 2;
+  if (choices.length === 3) {
+    return longest <= (japanese ? 4 : 8) ? 3 : 1;
+  }
+
+  return 2;
 }
 
 /** A question of the workbook: the prompt, then choices to try until the right one. */
@@ -74,6 +79,8 @@ export function ChoiceLine({
       id={id}
       sx={{
         display: 'flex',
+        // The number stands on the first line of the prompt, with or without furigana.
+        alignItems: 'baseline',
         gap: 1,
         scrollMarginTop: {
           xs: 72,
@@ -84,8 +91,9 @@ export function ChoiceLine({
     >
       <Typography
         sx={{
-          lineHeight: 2.4,
-          minWidth: 20
+          // Room for two digits, so question 10 starts where the others do.
+          width: '1.5em',
+          flexShrink: 0
         }}
       >
         {number}.

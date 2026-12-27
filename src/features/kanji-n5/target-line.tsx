@@ -5,6 +5,9 @@ import { FuriganaText } from '@/components/furigana-text';
 import { rubyPlain, rubyTextParts } from '@/utils/ruby-text.ts';
 import { splitTargets } from './target-text.ts';
 
+/** Lines break between phrases, never inside です or ました (Chrome and Edge; others break anywhere). */
+const PHRASE_SX = { wordBreak: 'auto-phrase' } as const;
+
 type TargetLineProps = {
   ja: string;
   showReading?: boolean;
@@ -19,8 +22,9 @@ export function TargetLine({ ja, showReading = false, inherit = false }: TargetL
       lang="ja"
       sx={
         inherit
-          ? undefined
+          ? PHRASE_SX
           : {
+              ...PHRASE_SX,
               fontSize: '1.125rem',
               lineHeight: 2.1
             }

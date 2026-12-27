@@ -1,3 +1,4 @@
+import { ACCENT_BLUE, ACCENT_ORANGE } from '@/theme/accent-colors.ts';
 import type { KanjiComponentRole } from '@/constants/kanji/index.ts';
 
 /**
@@ -8,7 +9,7 @@ import type { KanjiComponentRole } from '@/constants/kanji/index.ts';
 export const COMPONENT_ROLE_COLORS: Record<KanjiComponentRole, string> = {
   radical: 'rgba(0, 0, 0, 0.87)',
   semantic: '#009e73',
-  phonetic: '#d55e00',
+  phonetic: ACCENT_ORANGE,
   other: '#616161'
 };
 
@@ -17,4 +18,4 @@ export const COMPONENT_ROLE_COLORS: Record<KanjiComponentRole, string> = {
  * without chips: black first (a lone reading stays black), then vermillion and blue
  * (per the user's choice).
  */
-export const KANJI_READING_COLORS = ['rgba(0, 0, 0, 0.87)', '#d55e00', '#0072b2'] as const;
+export const KANJI_READING_COLORS = ['rgba(0, 0, 0, 0.87)', ACCENT_ORANGE, ACCENT_BLUE] as const;

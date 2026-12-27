@@ -95,14 +95,7 @@ export function Unit2({ content }: Unit2Props) {
 
   return (
     <>
-      <Stack
-        spacing={7}
-        sx={{
-          maxWidth: 820,
-          width: '100%',
-          mx: 'auto'
-        }}
-      >
+      <Stack spacing={7}>
         <Sheet id="opening">
           <SheetKanjiBox kanji="一二三四五六七八九十百千万円" />
           <Unit2Picture labels={labels} menu={menu} notice={notice} coins={coins} />
@@ -317,6 +310,7 @@ export function Unit2({ content }: Unit2Props) {
                 choices={choices}
                 answer={answer}
                 choicesLang={locale}
+                translation={`${kanji}: ${answer}`}
                 solution={word}
               >
                 <Box
