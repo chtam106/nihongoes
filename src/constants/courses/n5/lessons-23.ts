@@ -349,7 +349,7 @@ export const n5Lesson23: Lesson<Bilingual> = {
           speakerId: 'miller',
           ja: 'すみません。{市|し}{役|やく}{所|しょ}はどこですか？{道|みち}を{教|おし}えてください。',
           meaning: {
-            vi: 'Xin lỗi, tòa thị chính ở đâu ạ? Anh chỉ đường giúp tôi với.',
+            vi: 'Xin lỗi, cho hỏi tòa thị chính ở đâu ạ? Anh chỉ đường giúp tôi với.',
             en: 'Excuse me. Where is city hall? Please tell me the way.'
           }
         },

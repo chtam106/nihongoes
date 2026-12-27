@@ -155,7 +155,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
       word: 'テーブル',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'table - bàn ăn, bàn',
+        vi: 'table - bàn (bàn ăn, bàn trà, ...)',
         en: 'table'
       }
     },
@@ -243,8 +243,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
       word: '～{屋|や}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'hiệu ~, cửa hàng ~',
-        en: '~ shop, ~ store'
+        vi: 'hiệu ~, cửa hàng ~ (đứng sau tên món hàng: sách, hoa, ...)',
+        en: '~ shop, ~ store (added after the name of what it sells: books, flowers, ...)'
       }
     },
     {
@@ -338,8 +338,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'adverb',
       meaning: {
-        vi: 'kế bên, sát bên (thường cùng loại: hai nhà, hai người)',
-        en: 'next to, next door (usually two of the same kind: two houses, two people)'
+        vi: 'bên cạnh, kế bên (thường cùng loại: hai nhà, hai người, ...)',
+        en: 'next to, next door (usually two of the same kind: two houses, two people, ...)'
       }
     },
     {
@@ -365,8 +365,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
       partOfSpeech: 'particle',
       meaningPartOfSpeech: 'conjunction',
       meaning: {
-        vi: '~ và ~, [v.v.]',
-        en: '~ and ~, [and so on]'
+        vi: '~, ~ và vài thứ khác (chỉ nêu ví dụ, không kể hết)',
+        en: '~, ~ and other things (a few examples, not the full list)'
       }
     },
     {
@@ -381,8 +381,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
       word: 'コーナー',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'corner - quầy, khu (trong siêu thị)',
-        en: 'section, department (in a store)'
+        vi: 'corner - quầy, khu (một góc trong siêu thị, cửa hàng bách hóa, ...)',
+        en: 'section, corner (part of a supermarket, a department store, ...)'
       }
     },
     {
@@ -390,8 +390,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'adverb',
       meaning: {
-        vi: 'dưới cùng, thấp nhất',
-        en: 'the very bottom, the lowest'
+        vi: 'dưới cùng (kệ, ngăn, ...)',
+        en: 'the very bottom (of shelves, drawers, ...)'
       }
     }
   ],
@@ -400,7 +400,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
       word: '[どうも]すみません。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Cảm ơn (khi được giúp và thấy ngại vì làm phiền người ta). / Xin lỗi.',
+        vi: 'Cảm ơn. (khi được giúp và thấy ngại vì làm phiền người ta) / Xin lỗi.',
         en: "Thank you. (when someone helps you and you feel bad for troubling them) / I'm sorry."
       }
     }
@@ -538,7 +538,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
           speakerId: 'tom',
           ja: 'わかりました。ありがとうございます。',
           meaning: {
-            vi: 'Tôi hiểu rồi. Cảm ơn chị.',
+            vi: 'Vâng ạ. Cảm ơn chị.',
             en: 'I see. Thank you.'
           }
         }
@@ -583,8 +583,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
           speakerId: 'lin',
           ja: '{庭|にわ}ですか。いませんよ。',
           meaning: {
-            vi: 'Ngoài vườn à? Không có đâu.',
-            en: "In the garden? It's not there."
+            vi: 'Ngoài vườn à? Không thấy đâu.',
+            en: "In the garden? I don't see it there."
           }
         },
         {
@@ -597,10 +597,10 @@ export const n5Lesson10: Lesson<Bilingual> = {
         },
         {
           speakerId: 'lin',
-          ja: 'あ、いました。ベッドの{下|した}にいます。',
+          ja: 'あ、ベッドの{下|した}にいますよ。',
           meaning: {
-            vi: 'A, thấy rồi. Nó ở dưới gầm giường.',
-            en: "Oh, there it is. It's under the bed."
+            vi: 'A, nó ở dưới gầm giường này.',
+            en: "Oh, it's under the bed."
           }
         }
       ]
@@ -647,10 +647,10 @@ export const n5Lesson10: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{庭|にわ}に{猫|ねこ}が',
-          answer: 'います',
-          after: '。',
-          distractors: ['あります', 'ありません', 'いません'],
+          before: '{庭|にわ}に{猫|ねこ}',
+          answer: 'が',
+          after: 'います。',
+          distractors: ['を', 'で', 'に'],
           meaning: {
             vi: 'Ngoài vườn có một con mèo.',
             en: 'There is a cat in the garden.'
@@ -658,11 +658,11 @@ export const n5Lesson10: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Sự tồn tại (あります / います)',
-        en: 'Saying that something exists (あります / います)'
+        vi: 'Có cái gì, có ai (あります / います)',
+        en: 'There is, there are (あります / います)'
       },
       explanation: {
-        vi: 'Dùng あります cho đồ vật, cây cối, địa điểm. Dùng います cho người và động vật. Cả hai nghĩa là "có". あります ở bài 9 (có xe, có thời gian) cũng là từ này.\nCâu phủ định hay dùng は: {猫|ねこ}は いません (mèo thì không có). Dùng が cũng đúng, như お{金|かね}が ありません.',
+        vi: 'Dùng あります cho đồ vật, cây cối, địa điểm. Dùng います cho người và động vật. Cả hai nghĩa là "có". あります ở bài 9 (có xe hơi, có thời gian) cũng là từ này.\nCâu phủ định hay dùng は: {猫|ねこ}は いません (mèo thì không có). Dùng が cũng đúng, như お{金|かね}が ありません.',
         en: 'Use あります for things, plants and places. Use います for people and animals. Both mean "there is" or "there are". The あります in lesson 9 (have a car, have time) is the same verb.\nNegative sentences often use は: {猫|ねこ}は いません (there is no cat). が is also correct, as in お{金|かね}が ありません.'
       },
       examples: [
@@ -676,7 +676,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
         {
           ja: '{木|き}があります。',
           meaning: {
-            vi: 'Có cây.',
+            vi: 'Có một cái cây.',
             en: 'There is a tree.'
           }
         },
@@ -723,7 +723,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
         {
           ja: '{教|きょう}{室|しつ}にだれがいますか？',
           meaning: {
-            vi: 'Trong lớp học có ai?',
+            vi: 'Trong phòng học có ai?',
             en: 'Who is in the classroom?'
           }
         }
@@ -765,7 +765,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
         en: 'What is in a place (に)'
       },
       explanation: {
-        vi: 'Đặt nơi chốn lên đầu câu rồi thêm に: nơi đó có cái gì, có ai. に này nghĩa là "ở", khác に sau giờ giấc (６{時|じ}に) ở bài 4. Còn làm việc gì ở một nơi thì dùng で (bài 6).',
+        vi: 'Đặt nơi chốn lên đầu câu rồi thêm に để nói ở đó có cái gì, có ai. に này nghĩa là "ở", khác に sau giờ giấc (６{時|じ}に) ở bài 4. Còn làm việc gì ở một nơi thì dùng で (bài 6).',
         en: 'Put the place at the start of the sentence and add に to say what or who is there. This に means "in" or "at" a place, unlike the に after a time (６{時|じ}に) in lesson 4. For doing something in a place, use で (lesson 6).'
       },
       examples: [
@@ -904,10 +904,10 @@ export const n5Lesson10: Lesson<Bilingual> = {
       ],
       title: {
         vi: 'Cái đó ở đâu (は làm chủ đề)',
-        en: 'Where something is (は as the topic)'
+        en: 'Where something is (topic with は)'
       },
       explanation: {
-        vi: 'Khi sự vật hoặc người đã rõ, đánh dấu bằng は và nói nơi chốn với に. So với điểm 2: "nơi chốn に N が" cho biết ở đó có gì, còn "N は nơi chốn に" cho biết N ở đâu.',
+        vi: 'Khi đã biết đang nói về vật nào, người nào thì đặt は sau vật hoặc người đó, rồi nói nơi chốn kèm に. So với điểm 2: "nơi chốn に N が" cho biết ở đó có gì, còn "N は nơi chốn に" cho biết N ở đâu.',
         en: 'When it is already clear which thing or person you mean, mark it with は and give the place with に. Compare this with point 2: "place に N が" tells you what is there, while "N は place に" tells you where N is.'
       },
       examples: [
@@ -1006,8 +1006,8 @@ export const n5Lesson10: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Vị trí tương đối (N1 の N2)',
-        en: 'Relative position (N1 の N2)'
+        vi: 'Ở trên, dưới, bên cạnh cái gì (N1 の N2)',
+        en: 'On, under or next to something (N1 の N2)'
       },
       explanation: {
         vi: 'Đặt từ chỉ vị trí sau N の để nói vị trí so với N. Thứ tự ngược với tiếng Việt: "trên bàn" là {机|つくえ}の {上|うえ}, không phải {上|うえ}の {机|つくえ}. Thêm に trước あります/います. Làm việc gì ở chỗ đó thì dùng で: {駅|えき}の {近|ちか}くで {友|とも}{達|だち}に {会|あ}いました (Tôi đã gặp một người bạn ở gần ga). Riêng {間|あいだ} thì nêu cả hai vật: A と B の {間|あいだ} (ở giữa A và B).',
@@ -1086,7 +1086,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
         en: 'Listing some examples (や / など)'
       },
       explanation: {
-        vi: 'や liệt kê vài ví dụ, không phải tất cả (khác と). Thêm など sau mục cuối nghĩa "v.v.". Có など hay không thì nghĩa cũng gần như nhau.',
+        vi: 'や liệt kê vài ví dụ, không phải tất cả (khác と). Thêm など sau từ cuối cùng, nghĩa là "v.v.". Có など hay không thì nghĩa cũng gần như nhau.',
         en: 'や lists a few examples, not everything (unlike と). Add など after the last item to mean "and so on". The meaning is almost the same with or without など.'
       },
       examples: [
@@ -1144,7 +1144,7 @@ export const n5Lesson10: Lesson<Bilingual> = {
           after: '。あのコーナーにあります。」',
           distractors: ['です', 'でした', 'じゃありません'],
           meaning: {
-            vi: 'Ở đây có nước mắm không ạ? - Nước mắm à? Ở quầy đằng kia.',
+            vi: 'Ở đây có nước mắm không ạ? - Nước mắm ạ? Ở quầy đằng kia ạ.',
             en: "Do you have fish sauce? - Fish sauce? It's in that section over there."
           }
         }
@@ -1154,17 +1154,17 @@ export const n5Lesson10: Lesson<Bilingual> = {
         en: 'Confirming what you heard'
       },
       explanation: {
-        vi: 'Nhắc lại từ then chốt trong câu hỏi của đối phương kèm ですか để xác nhận trước khi trả lời.',
-        en: "Repeat the key word from the other person's question with ですか to confirm it before you answer."
+        vi: 'Nhắc lại từ chính trong câu hỏi rồi thêm ですか, để chắc là mình nghe đúng trước khi trả lời.',
+        en: "Repeat the key word from the other person's question with ですか to make sure you heard it right before you answer."
       },
       examples: [],
       answers: {
         examples: [
           {
-            ja: 'アジアストアはどこですか？',
+            ja: 'すみません。アジアストアはどこですか？',
             meaning: {
-              vi: 'Siêu thị Asia ở đâu ạ?',
-              en: 'Where is Asia Store?'
+              vi: 'Xin lỗi, cho hỏi siêu thị Asia ở đâu ạ?',
+              en: 'Excuse me, where is Asia Store?'
             },
             dialogueGroup: 'qa-10-6-1',
             speaker: {
