@@ -722,7 +722,7 @@ export const n5Lesson14: Lesson<Bilingual> = {
           {
             ja: 'ええ、いいですよ。',
             meaning: {
-              vi: 'Vâng, được chứ.',
+              vi: 'Ừ, được chứ.',
               en: 'Sure.'
             },
             dialogueGroup: 'qa-14-1-1',

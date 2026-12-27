@@ -356,8 +356,8 @@ export const n5Lesson2: Lesson<Bilingual> = {
       partOfSpeech: 'pronoun',
 
       meaning: {
-        vi: 'gì, cái gì',
-        en: 'what'
+        vi: 'gì, cái gì (cách đọc khi đứng trước です, の, ...)',
+        en: 'what (the reading used before です, の, ...)'
       }
     },
     {

@@ -835,7 +835,7 @@ export const n5Lesson7: Lesson<Bilingual> = {
           speakerId: 'tom',
           ja: 'ええ、いただきます。',
           meaning: {
-            vi: 'Vâng, cho tôi xin.',
+            vi: 'Ừ, cho tôi xin.',
             en: 'Yes, please.'
           }
         },

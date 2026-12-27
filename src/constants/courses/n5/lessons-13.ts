@@ -330,7 +330,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           speakerId: 'tom',
           ja: 'ええ、{行|い}きましょう。{何|なに}が{食|た}べたいですか？',
           meaning: {
-            vi: 'Vâng, đi thôi. Bạn muốn ăn gì?',
+            vi: 'Ừ, đi thôi. Bạn muốn ăn gì?',
             en: "Yes, let's go. What do you want to eat?"
           }
         },
@@ -471,7 +471,7 @@ export const n5Lesson13: Lesson<Bilingual> = {
           speakerId: 'yuki',
           ja: 'ええ、そうしましょう。',
           meaning: {
-            vi: 'Vâng, vậy mình đi cùng nhau nhé.',
+            vi: 'Ừ, vậy mình đi cùng nhau nhé.',
             en: "Yes, let's do that."
           }
         }
