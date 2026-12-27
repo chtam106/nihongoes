@@ -33,6 +33,8 @@ export function TargetLine({ ja, showReading = false, inherit = false }: TargetL
           sx={
             target
               ? {
+                  // A word to read stays whole: one underline, never cut by a line break.
+                  whiteSpace: 'nowrap',
                   borderBottom: 1,
                   borderColor: 'text.primary',
                   pb: '1px'

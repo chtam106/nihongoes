@@ -26,4 +26,9 @@ describe('kanji N5 units', () => {
     const counts = [...'日月火水木金土山川田'].map((char) => kanjiN5Strokes[char]?.length);
     expect(counts).toEqual([4, 4, 4, 4, 4, 8, 3, 3, 3, 5]);
   });
+
+  it('has the right stroke count for unit 2', () => {
+    const counts = [...'一二三四五六七八九十百千万円'].map((char) => kanjiN5Strokes[char]?.length);
+    expect(counts).toEqual([1, 2, 3, 5, 4, 4, 2, 2, 2, 2, 6, 3, 3, 4]);
+  });
 });

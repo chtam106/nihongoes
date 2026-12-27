@@ -28,11 +28,11 @@ function StrokeCell({ strokes }: StrokeCellProps) {
       viewBox={`0 0 ${KANJI_N5_STROKE_VIEWBOX} ${KANJI_N5_STROKE_VIEWBOX}`}
       sx={{
         width: {
-          xs: 40,
+          xs: 36,
           sm: 48
         },
         height: {
-          xs: 40,
+          xs: 36,
           sm: 48
         },
         display: 'block'
@@ -58,7 +58,7 @@ function StrokeCell({ strokes }: StrokeCellProps) {
       <Box
         component="circle"
         {...strokeStart(strokes[strokes.length - 1])}
-        r={8}
+        r={6}
         sx={{ fill: (theme) => theme.palette.primary.main }}
       />
     </Box>
@@ -80,8 +80,12 @@ export function StrokeTable({ kanji }: StrokeTableProps) {
         sx={{
           border: 1,
           borderColor: 'grey.700',
-          width: 'fit-content',
-          maxWidth: '100%'
+          // One width for every table of a unit, whatever its longest row.
+          width: '100%',
+          maxWidth: 440,
+          // One label column for all rows, as wide as the longest label (`4 strokes`).
+          display: 'grid',
+          gridTemplateColumns: 'max-content 1fr'
         }}
       >
         {[...kanji].map((char) => {
@@ -96,7 +100,9 @@ export function StrokeTable({ kanji }: StrokeTableProps) {
                 count: strokes.length
               })}
               sx={{
-                display: 'flex',
+                display: 'grid',
+                gridColumn: '1 / -1',
+                gridTemplateColumns: 'subgrid',
                 '& + &': {
                   borderTop: 1,
                   borderColor: 'grey.700'
@@ -105,10 +111,12 @@ export function StrokeTable({ kanji }: StrokeTableProps) {
             >
               <Box
                 sx={{
-                  width: {
+                  minWidth: {
                     xs: 52,
                     sm: 64
                   },
+                  px: 0.5,
+                  whiteSpace: 'nowrap',
                   flexShrink: 0,
                   display: 'grid',
                   placeContent: 'center',
@@ -137,7 +145,10 @@ export function StrokeTable({ kanji }: StrokeTableProps) {
                 sx={{
                   display: 'flex',
                   flexWrap: 'wrap',
-                  gap: 0.5,
+                  gap: {
+                    xs: 0.25,
+                    sm: 0.5
+                  },
                   px: 1,
                   py: 0.5
                 }}

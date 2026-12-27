@@ -5,7 +5,7 @@ import {
   REVIEW_KIND_TITLE_KEYS
 } from '@/constants/flashcards/review-kinds.ts';
 import { kanjiTrackMetaIn } from '@/constants/kanji/track-meta.ts';
-import { getKanjiN5Unit } from '@/constants/kanji-n5/index.ts';
+import { kanjiN5Units } from '@/constants/kanji-n5/index.ts';
 import {
   LISTENING_IDS,
   isListeningLevel,
@@ -121,9 +121,9 @@ function kanjiLabels(segments: string[], t: TranslateFn, locale: Locale): string
   return labels;
 }
 
-/** `/kanji-n5/unit-1` -> `Kanji N5 / Unit 1`. */
+/** `/kanji-n5/unit-1` -> `Kanji N5 / Bài 1` (`Unit 1` in English). */
 function kanjiN5Labels(segments: string[], t: TranslateFn): string[] {
-  const unit = segments[1] ? getKanjiN5Unit(segments[1]) : undefined;
+  const unit = kanjiN5Units.find(({ id }) => id === segments[1]);
 
   return unit
     ? [t('kanjiN5.title'), t('kanjiN5.unitLabel', { number: unit.number })]

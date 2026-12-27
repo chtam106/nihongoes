@@ -1,8 +1,5 @@
-import { getTranslations } from 'next-intl/server';
-import { Stack, Typography } from '@mui/material';
-import { PageBreadcrumb } from '@/components/page-breadcrumb';
-import { PageContainer } from '@/components/page-container';
-import { KANJI_N5_PATH } from '@/constants/kanji-n5/index.ts';
+import { kanjiN5UnitsIn } from '@/constants/kanji-n5/index.ts';
+import { KanjiN5UnitPage } from '@/features/kanji-n5/unit-page.tsx';
 import type { Locale } from '@/i18n/locale.ts';
 import { getUnit1Content } from './content.ts';
 import { Unit1 } from './index.tsx';
@@ -12,31 +9,10 @@ type Unit1PageProps = {
 };
 
 /** The page of Unit 1 in one language. */
-export async function Unit1Page({ locale }: Unit1PageProps) {
-  const t = await getTranslations({
-    locale,
-    namespace: 'kanjiN5'
-  });
-
+export function Unit1Page({ locale }: Unit1PageProps) {
   return (
-    <PageContainer bottomGutter>
-      <Stack spacing={3}>
-        <div>
-          <PageBreadcrumb
-            title={t('unitLabel', { number: 1 })}
-            items={[
-              {
-                label: t('title'),
-                to: KANJI_N5_PATH
-              }
-            ]}
-          />
-          <Typography color="text.secondary" sx={{ mt: 1 }}>
-            {t('afterLesson', { lesson: 5 })}
-          </Typography>
-        </div>
-        <Unit1 content={getUnit1Content(locale)} />
-      </Stack>
-    </PageContainer>
+    <KanjiN5UnitPage locale={locale} unit={kanjiN5UnitsIn(locale)[0]}>
+      <Unit1 content={getUnit1Content(locale)} />
+    </KanjiN5UnitPage>
   );
 }
