@@ -10,7 +10,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
     en: 'How long does it take?'
   },
   focus: {
-    vi: 'Đếm đồ vật và người, nói mất bao lâu, và dùng だけ nghĩa "chỉ".',
+    vi: 'Đếm đồ vật và người, nói mất bao lâu, và nói "chỉ" bằng だけ.',
     en: 'Count things and people, say how long something takes, and use だけ for "only".'
   },
   vocab: [
@@ -18,8 +18,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: 'います',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'có (con, anh chị em); ở (người ở một nước, một nơi)',
-        en: 'to have (children, brothers and sisters); to be, to stay (people, in a country or a place)'
+        vi: 'có (con, anh chị em, ...); ở (người ở một nước, một nơi)',
+        en: 'to have (children, brothers and sisters, ...); to be, to stay (people, in a country or a place)'
       }
     },
     {
@@ -34,8 +34,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: '{休|やす}みます',
       partOfSpeech: 'verb',
       meaning: {
-        vi: 'nghỉ (làm, học), nghỉ ngơi',
-        en: 'to take time off (from work, school), to rest'
+        vi: 'nghỉ (làm, học, ...), nghỉ ngơi',
+        en: 'to take time off (from work, school, ...), to rest'
       }
     },
     {
@@ -162,8 +162,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: '～{枚|まい}',
       partOfSpeech: 'suffix',
       meaning: {
-        vi: 'đơn vị đếm vật mỏng (giấy, tem, áo sơ mi)',
-        en: 'counter for thin, flat things (paper, stamps, shirts)'
+        vi: 'đơn vị đếm vật mỏng (giấy, tem, áo sơ mi, ...)',
+        en: 'counter for thin, flat things (paper, stamps, shirts, ...)'
       }
     },
     {
@@ -242,8 +242,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: '{両|りょう}{親|しん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'bố mẹ (của mình)',
-        en: 'parents (your own)'
+        vi: 'bố mẹ (của tôi)',
+        en: 'parents (my own)'
       }
     },
     {
@@ -266,8 +266,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: 'お{兄|にい}さん',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'anh trai (của người khác)',
-        en: "older brother (someone else's)"
+        vi: 'anh trai (của người khác, hoặc khi gọi anh trai mình)',
+        en: "older brother (someone else's, or when speaking to your own)"
       }
     },
     {
@@ -282,8 +282,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: 'お{姉|ねえ}さん',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'chị gái (của người khác)',
-        en: "older sister (someone else's)"
+        vi: 'chị gái (của người khác, hoặc khi gọi chị gái mình)',
+        en: "older sister (someone else's, or when speaking to your own)"
       }
     },
     {
@@ -338,8 +338,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: 'クラス',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'class - lớp học',
-        en: 'class'
+        vi: 'class - lớp học (nhóm người học cùng nhau)',
+        en: 'class (a group of students)'
       }
     },
     {
@@ -379,16 +379,16 @@ export const n5Lesson11: Lesson<Bilingual> = {
       partOfSpeech: 'particle',
       meaningPartOfSpeech: 'adverb',
       meaning: {
-        vi: 'khoảng ~ (số lượng, thời gian kéo dài: khoảng 3 tiếng, khoảng 10 người)',
-        en: 'about ~ (amounts, lengths of time: about 3 hours, about 10 people)'
+        vi: 'khoảng ~ (số lượng hoặc thời gian kéo dài: khoảng 10 người, khoảng 3 tiếng, ...)',
+        en: 'about ~ (amounts or lengths of time: about 10 people, about 3 hours, ...)'
       }
     },
     {
       word: 'どのくらい',
       partOfSpeech: 'adverb',
       meaning: {
-        vi: 'bao lâu; bao nhiêu',
-        en: 'how long; how much'
+        vi: 'bao lâu; khoảng bao nhiêu (chi phí, khoảng cách, ...)',
+        en: 'how long; about how much, about how far (cost, distance, ...)'
       }
     },
     {
@@ -420,16 +420,16 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: '{船|ふな}{便|びん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'gửi đường biển (thư, bưu kiện)',
-        en: 'sea mail (letters, parcels)'
+        vi: 'đường biển (cách gửi thư, bưu kiện)',
+        en: 'sea mail (letters, packages)'
       }
     },
     {
       word: '{航|こう}{空|くう}{便|びん}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'gửi đường hàng không (thư, bưu kiện; cũng nói エアメール)',
-        en: 'airmail (letters, parcels; also エアメール)'
+        vi: 'đường hàng không (cách gửi thư, bưu kiện; cũng nói エアメール)',
+        en: 'airmail (letters, packages; also エアメール)'
       }
     }
   ],
@@ -438,16 +438,16 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: 'かしこまりました。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Vâng ạ. (Cách nói rất trang trọng, nhận lời và sẽ làm theo yêu cầu.)',
-        en: 'Certainly. (very formal: you accept a request and will do it)'
+        vi: 'Vâng ạ. (rất trang trọng, nhân viên nói khi nhận yêu cầu của khách)',
+        en: "Certainly. (very formal, said by staff when they accept a customer's request)"
       }
     },
     {
       word: '～でお{願|ねが}いします。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Cho tôi ~ ạ. (khi chọn một trong các cách, các món)',
-        en: '~, please. (when choosing one of several ways or items)'
+        vi: 'Cho tôi ~ ạ. (khi chọn một trong vài lựa chọn: cách gửi, món ăn, ...)',
+        en: '~, please. (when choosing one of several options: a way to send something, a dish, ...)'
       }
     },
     {
@@ -462,8 +462,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: 'お{出|で}かけですか？',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Anh/Chị đi ra ngoài đấy à?',
-        en: 'Are you going out?'
+        vi: 'Anh/Chị đi ra ngoài đấy à? (chào hỏi khi gặp người quen đang ra khỏi nhà)',
+        en: 'Are you going out? (a greeting to someone you know who is on their way out)'
       }
     },
     {
@@ -486,8 +486,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
       word: '{行|い}ってきます。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Tôi đi đây. (người đi nói, nghĩa đen là "tôi đi rồi về")',
-        en: 'I\'m off. (said by the person leaving, literally "I\'ll go and come back")'
+        vi: 'Tôi đi đây. (người đi nói với người ở lại, nghĩa đen là "tôi đi rồi về")',
+        en: 'I\'m off. (said by the person leaving to the person staying, literally "I\'ll go and come back")'
       }
     }
   ],
@@ -515,7 +515,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
           speakerId: 'yuki',
           ja: 'トムさん、おはようございます。いいお{天|てん}{気|き}ですね。',
           meaning: {
-            vi: 'Tom, chào buổi sáng. Trời đẹp nhỉ.',
+            vi: 'Chào buổi sáng, Tom. Trời đẹp nhỉ.',
             en: "Good morning, Tom. Nice weather, isn't it?"
           }
         },
@@ -539,8 +539,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
           speakerId: 'tom',
           ja: 'ええ、ちょっとスーパーまで。りんごとパンを{買|か}います。',
           meaning: {
-            vi: 'Ừ, tôi ra siêu thị một lát. Tôi mua táo và bánh mì.',
-            en: "Yes, I'm just going to the supermarket. I'm going to buy some apples and bread."
+            vi: 'Ừ, tôi ra siêu thị một lát, mua táo và bánh mì.',
+            en: "Yes, I'm just going to the supermarket to buy some apples and bread."
           }
         },
         {
@@ -555,7 +555,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
           speakerId: 'tom',
           ja: '{行|い}ってきます。',
           meaning: {
-            vi: 'Vâng, tôi đi đây.',
+            vi: 'Tôi đi đây.',
             en: "I'm off."
           }
         }
@@ -565,7 +565,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       id: 'conv-lesson11-post-office',
       title: {
         vi: 'Gửi hàng sang Việt Nam',
-        en: 'Sending a parcel to Vietnam'
+        en: 'Sending a package to Vietnam'
       },
       speakers: [
         {
@@ -584,8 +584,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
           speakerId: 'mai',
           ja: 'すみません。この{荷|に}{物|もつ}をベトナムまでお{願|ねが}いします。',
           meaning: {
-            vi: 'Xin lỗi, cho tôi gửi kiện hàng này sang Việt Nam.',
-            en: "Excuse me. I'd like to send this parcel to Vietnam."
+            vi: 'Chị ơi, cho tôi gửi kiện hàng này sang Việt Nam.',
+            en: "Excuse me. I'd like to send this package to Vietnam."
           }
         },
         {
@@ -593,7 +593,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
           ja: 'はい。{航|こう}{空|くう}{便|びん}ですか、{船|ふな}{便|びん}ですか？',
           meaning: {
             vi: 'Vâng. Chị gửi đường hàng không hay đường biển ạ?',
-            en: 'Certainly. By airmail or by sea mail?'
+            en: 'Of course. By airmail or by sea mail?'
           }
         },
         {
@@ -616,15 +616,15 @@ export const n5Lesson11: Lesson<Bilingual> = {
           speakerId: 'mai',
           ja: 'じゃ、{航|こう}{空|くう}{便|びん}でお{願|ねが}いします。{８０|はちじゅう}{円|えん}の{切|きっ}{手|て}も{５|ご}{枚|まい}ください。',
           meaning: {
-            vi: 'Vậy cho tôi gửi đường hàng không. Cho tôi cả 5 con tem 80 yên nữa.',
-            en: 'Then airmail, please. And five 80-yen stamps too, please.'
+            vi: 'Vậy cho tôi gửi đường hàng không, và cho tôi 5 con tem 80 yên nữa.',
+            en: 'Then airmail, please, and five 80-yen stamps too.'
           }
         },
         {
           speakerId: 'clerk',
           ja: 'かしこまりました。{全|ぜん}{部|ぶ}で{４,４００|よんせんよんひゃく}{円|えん}です。',
           meaning: {
-            vi: 'Vâng ạ. Tổng cộng 4.400 yên.',
+            vi: 'Vâng ạ. Tổng cộng 4.400 yên ạ.',
             en: "Certainly. That's 4,400 yen in total."
           }
         }
@@ -736,7 +736,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
         {
           ja: '{教|きょう}{室|しつ}に{学|がく}{生|せい}が{８|はち}{人|にん}います。',
           meaning: {
-            vi: 'Trong lớp học có 8 sinh viên.',
+            vi: 'Trong phòng học có 8 sinh viên.',
             en: 'There are eight students in the classroom.'
           }
         }
@@ -775,12 +775,12 @@ export const n5Lesson11: Lesson<Bilingual> = {
         }
       ],
       title: {
-        vi: 'Cách đếm tiếng Nhật',
+        vi: 'Cách đếm trong tiếng Nhật',
         en: 'Counting in Japanese'
       },
       explanation: {
-        vi: 'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Người đếm bằng ひとり/ふたり/〜にん, máy móc và xe bằng 〜だい, vật mỏng (giấy, tem, áo sơ mi) bằng 〜まい, số lần bằng 〜かい. Số + đơn vị đếm đứng ngay trước động từ, không thêm trợ từ: りんごを {４|よっ}つ {買|か}いました. Riêng số lần và khoảng thời gian có thể đứng trước cả cụm danh từ + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ đọc là よっつ như trong phần từ vựng. Từ 11 trở lên dùng số thường, không thêm つ.\nMột số cách đọc bị đổi: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ hoặc はっかげつ (cách nào cũng đúng), {１０|じゅっ}か{月|げつ} じゅっかげつ. Đếm số ngày thì đọc như ngày trong lịch: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. Riêng một ngày là {１日|いちにち} いちにち, không đọc ついたち. {台|だい} và {枚|まい} thì không đổi.',
-        en: 'In Japanese, a number usually needs a counter, a small word that depends on what you count, a bit like "sheets" in "two sheets of paper". Use ひとつ～とお to count things from 1 to 10. Count people with ひとり/ふたり/〜にん, machines and vehicles with 〜だい, thin, flat things (paper, stamps, shirts) with 〜まい, and the number of times with 〜かい. The number + counter goes right before the verb, with no particle: りんごを {４|よっ}つ {買|か}いました. A number of times or a length of time can also go before the whole noun + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ is read よっつ, as in the vocabulary list. From 11 up, use the ordinary numbers without つ.\nSome readings change: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ or はっかげつ (both are correct), {１０|じゅっ}か{月|げつ} じゅっかげつ. A number of days is read like the dates on a calendar: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. But one day is {１日|いちにち} いちにち, not ついたち. {台|だい} and {枚|まい} do not change.'
+        vi: 'Dùng ひとつ～とお để đếm đồ vật từ 1 đến 10. Đếm người thì dùng ひとり/ふたり/〜にん, máy móc và xe dùng 〜だい, vật mỏng (giấy, tem, áo sơ mi, ...) dùng 〜まい, số lần dùng 〜かい. Số + đơn vị đếm đứng ngay trước động từ, không thêm trợ từ: りんごを {４|よっ}つ {買|か}いました. Riêng số lần và khoảng thời gian có thể đứng trước cả cụm danh từ + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ đọc là よっつ như trong phần từ vựng. Từ 11 trở lên dùng số thường, không thêm つ.\nMột số cách đọc bị đổi: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ hoặc はっかげつ (cách nào cũng đúng), {１０|じゅっ}か{月|げつ} じゅっかげつ. Đếm số ngày thì đọc như ngày trong lịch: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. Riêng một ngày là {１日|いちにち} いちにち, không đọc ついたち. {台|だい} và {枚|まい} thì không đổi.',
+        en: 'In Japanese, a number usually needs a counter, a small word that depends on what you count, a bit like "sheets" in "two sheets of paper". Use ひとつ～とお to count things from 1 to 10. Count people with ひとり/ふたり/〜にん, machines and vehicles with 〜だい, thin, flat things (paper, stamps, shirts, ...) with 〜まい, and the number of times with 〜かい. The number + counter goes right before the verb, with no particle: りんごを {４|よっ}つ {買|か}いました. A number of times or a length of time can also go before the noun + を: ２{回|かい} {映|えい}{画|が}を {見|み}ます.\n{４|よっ}つ is read よっつ, as in the vocabulary list. From 11 up, use the ordinary numbers without つ.\nSome readings change: {１人|ひとり} ひとり, {２人|ふたり} ふたり, {４人|よにん} よにん. {１回|いっかい} いっかい, {６回|ろっかい} ろっかい, {８回|はっかい} はっかい, {１０回|じゅっかい} じゅっかい. {４年|よねん} よねん, {４時|よじ}{間|かん} よじかん, {９時|くじ}{間|かん} くじかん. {１週|いっしゅう}{間|かん} いっしゅうかん, {８週|はっしゅう}{間|かん} はっしゅうかん, {１０週|じゅっしゅう}{間|かん} じゅっしゅうかん. {１|いっ}か{月|げつ} いっかげつ, {６|ろっ}か{月|げつ} ろっかげつ, ８か{月|げつ} はちかげつ or はっかげつ (both are correct), {１０|じゅっ}か{月|げつ} じゅっかげつ. A number of days is read like the dates on a calendar: {２日|ふつか} ふつか, {３日|みっか} みっか, {７日|なのか} なのか. But one day is {１日|いちにち} いちにち, not ついたち. {台|だい} and {枚|まい} do not change.'
       },
       examples: [
         {
@@ -864,7 +864,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
           distractors: ['いくつ', '{何|なん}{台|だい}', '{何|なん}{枚|まい}'],
           meaning: {
             vi: 'Công ty này có bao nhiêu người nước ngoài?',
-            en: 'How many foreigners are there in this company?'
+            en: 'How many foreigners are there at this company?'
           }
         },
         {
@@ -883,8 +883,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
         en: 'Asking how many'
       },
       explanation: {
-        vi: 'Đếm đồ vật nói chung thì hỏi bằng いくつ. Với đơn vị đếm cụ thể dùng なん + đơn vị đếm (vd. {何|なん}{人|にん}, {何|なん}{枚|まい}, {何|なん}{時|じ}{間|かん}).',
-        en: 'For things in general, ask with いくつ. With a specific counter, use なん + counter (for example {何|なん}{人|にん}, {何|なん}{枚|まい}, {何|なん}{時|じ}{間|かん}).'
+        vi: 'Đếm đồ vật nói chung thì hỏi bằng いくつ. Với đơn vị đếm cụ thể dùng なん + đơn vị đếm (ví dụ: {何|なん}{人|にん}, {何|なん}{枚|まい}, {何|なん}{時|じ}{間|かん}, ...).',
+        en: 'For things in general, ask with いくつ. With a specific counter, use なん + counter (for example {何|なん}{人|にん}, {何|なん}{枚|まい}, {何|なん}{時|じ}{間|かん}, ...).'
       },
 
       examples: [],
@@ -920,7 +920,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
             ja: 'この{会|かい}{社|しゃ}に{外|がい}{国|こく}{人|じん}が{何|なん}{人|にん}いますか？',
             meaning: {
               vi: 'Công ty này có bao nhiêu người nước ngoài?',
-              en: 'How many foreigners are there in this company?'
+              en: 'How many foreigners are there at this company?'
             },
 
             dialogueGroup: 'qa-11-2-2',
@@ -1008,7 +1008,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       },
       explanation: {
         vi: 'どのくらい hỏi bao lâu hoặc bao nhiêu. 〜ぐらい sau số lượng nghĩa "khoảng". Thời gian hay tiền phải bỏ ra thì dùng かかります. Hỏi giá một món đồ thì dùng いくら. Khoảng thời gian không cần trợ từ: ３{年|ねん} {勉|べん}{強|きょう}しました. Có thể đặt trước cả cụm danh từ + を: ２{時|じ}{間|かん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します.',
-        en: 'どのくらい asks how long or how much. 〜ぐらい after an amount means "about". For the time or money that something takes, use かかります. To ask the price of an item, use いくら. A length of time needs no particle: ３{年|ねん} {勉|べん}{強|きょう}しました. It can also go before the whole noun + を: ２{時|じ}{間|かん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します.'
+        en: 'どのくらい asks how long or how much. 〜ぐらい after an amount means "about". For the time or money that something takes, use かかります. To ask the price of an item, use いくら. A length of time needs no particle: ３{年|ねん} {勉|べん}{強|きょう}しました. It can also go before the noun + を: ２{時|じ}{間|かん} {日|に}{本|ほん}{語|ご}を {勉|べん}{強|きょう}します.'
       },
       examples: [
         {
@@ -1021,7 +1021,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
         {
           ja: '{私|わたし}は{日|に}{本|ほん}に{１|いち}{年|ねん}います。',
           meaning: {
-            vi: 'Tôi ở Nhật 1 năm.',
+            vi: 'Tôi sẽ ở Nhật 1 năm.',
             en: 'I will be in Japan for one year.'
           }
         }
@@ -1070,7 +1070,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
           {
             ja: '{新|しん}{幹|かん}{線|せん}で{２|に}{時|じ}{間|かん}{半|はん}かかります。',
             meaning: {
-              vi: 'Đi bằng tàu Shinkansen mất 2 tiếng rưỡi.',
+              vi: 'Đi bằng tàu Shinkansen mất 2 tiếng rưỡi ạ.',
               en: 'It takes two and a half hours by Shinkansen.'
             },
 
@@ -1132,7 +1132,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
         en: 'How often (に ... {回|かい})'
       },
       explanation: {
-        vi: 'Nói tần suất bằng khoảng thời gian + に + số + {回|かい} + động từ, vd. １か{月|げつ}に ２{回|かい} (một tháng 2 lần).',
+        vi: 'Nói tần suất bằng khoảng thời gian + に + số + {回|かい} + động từ, ví dụ: １か{月|げつ}に ２{回|かい} (một tháng 2 lần).',
         en: 'To say how often you do something, use length of time + に + number + {回|かい} + verb, for example １か{月|げつ}に ２{回|かい} (twice a month).'
       },
 
@@ -1155,7 +1155,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
       answers: {
         explanation: {
           vi: 'Hỏi số lần bằng {何|なん}{回|かい}.',
-          en: 'Ask how many times with {何|なん}{回|かい}.'
+          en: 'To ask how many times, use {何|なん}{回|かい}.'
         },
         examples: [
           {
@@ -1174,7 +1174,7 @@ export const n5Lesson11: Lesson<Bilingual> = {
             ja: '{２|に}{回|かい}ぐらいします。',
             meaning: {
               vi: 'Tôi chơi khoảng 2 lần.',
-              en: 'I play about twice.'
+              en: 'I play about twice a week.'
             },
             dialogueGroup: 'qa-11-4-1',
             speaker: {
@@ -1194,6 +1194,13 @@ export const n5Lesson11: Lesson<Bilingual> = {
             vi: 'Buổi sáng tôi chỉ uống cà phê.',
             en: 'In the morning I only drink coffee.'
           }
+        },
+        {
+          ja: 'きのう{切|きっ}{手|て}を{１|いち}{枚|まい}だけ{買|か}いました。',
+          meaning: {
+            vi: 'Hôm qua tôi chỉ mua 1 con tem.',
+            en: 'I bought only one stamp yesterday.'
+          }
         }
       ],
       clozes: [
@@ -1208,20 +1215,24 @@ export const n5Lesson11: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{休|やす}みは{日|にち}{曜|よう}{日|び}',
-          answer: 'だけ',
+          before: '{休|やす}みは',
+          answer: '{日|にち}{曜|よう}{日|び}だけ',
           after: 'です。',
-          distractors: ['も', 'まで', 'ぐらい'],
+          distractors: [
+            'だけ{日|にち}{曜|よう}{日|び}',
+            '{日|にち}{曜|よう}{日|び}も',
+            '{日|にち}{曜|よう}{日|び}まで'
+          ],
           meaning: {
             vi: 'Ngày nghỉ chỉ có chủ nhật.',
             en: 'My only day off is Sunday.'
           }
         },
         {
-          before: '{冷|れい}{蔵|ぞう}{庫|こ}に{卵|たまご}が{１|ひと}つ',
-          answer: 'だけ',
-          after: 'あります。',
-          distractors: ['ぐらい', 'も', 'まで'],
+          before: '{冷|れい}{蔵|ぞう}{庫|こ}に{卵|たまご}が{１|ひと}つだけ',
+          answer: 'あります',
+          after: '。',
+          distractors: ['ありません', 'います', 'いません'],
           meaning: {
             vi: 'Trong tủ lạnh chỉ có 1 quả trứng.',
             en: 'There is only one egg in the refrigerator.'
@@ -1233,8 +1244,8 @@ export const n5Lesson11: Lesson<Bilingual> = {
         en: 'Only (だけ)'
       },
       explanation: {
-        vi: 'N / số lượng + だけ: chỉ chừng đó, không hơn (số lượng), hoặc chỉ N, ngoài ra không có gì khác (danh từ). だけ đứng ngay sau danh từ hoặc số lượng mà nó giới hạn: １つだけ (chỉ một cái), {日|にち}{曜|よう}{日|び}だけ (chỉ chủ nhật). Động từ vẫn ở dạng khẳng định.',
-        en: 'N / amount + だけ means just that much and no more (with an amount), or only N and nothing else (with a noun). だけ comes right after the noun or amount it limits, while English puts "only" before it: １つだけ (only one), {日|にち}{曜|よう}{日|び}だけ (only Sunday). The verb stays affirmative.'
+        vi: 'だけ nghĩa là "chỉ". Sau số lượng: chỉ chừng đó, không hơn. Sau danh từ: chỉ có thứ đó, ngoài ra không có gì khác. だけ đứng ngay sau danh từ hoặc số lượng mà nó giới hạn: １つだけ (chỉ một cái), {日|にち}{曜|よう}{日|び}だけ (chỉ chủ nhật). Động từ vẫn ở dạng khẳng định.',
+        en: 'だけ means "only". After an amount: just that much and no more. After a noun: only that and nothing else. だけ comes right after the noun or amount it limits, while English puts "only" before it: １つだけ (only one), {日|にち}{曜|よう}{日|び}だけ (only Sunday). The verb stays affirmative.'
       },
 
       examples: [
