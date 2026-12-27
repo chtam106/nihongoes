@@ -15,7 +15,12 @@ const OLD_ADDRESSES: SiteRedirect[] = [
   },
   {
     source: '/:level(n5|n4)/vocabulary',
-    destination: '/vocabulary',
+    destination: '/vocabulary/:level',
+    permanent: true
+  },
+  {
+    source: '/vocabulary',
+    destination: '/vocabulary/n5',
     permanent: true
   },
   {

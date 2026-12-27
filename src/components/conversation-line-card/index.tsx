@@ -100,12 +100,11 @@ function ConversationLineRow({
         </SpeakableSurface>
       }
       translation={
-        showTranslation && (
-          <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.35 }}>
-            {line.meaning}
-          </Typography>
-        )
+        <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.35 }}>
+          {line.meaning}
+        </Typography>
       }
+      translationHidden={!showTranslation}
     />
   );
 }

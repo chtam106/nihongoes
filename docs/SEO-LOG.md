@@ -284,7 +284,7 @@ Ghi nhận, chưa thành đề xuất:
 - **File:** 5 file `src/app/[locale]/alphabet/exercise/<kind>/page.tsx`, `src/features/alphabet/exercise/exercise-page-layout.tsx` (nếu cần tách phần đầu), `.claude/rules/seo.md` (ghi mẫu `fallback` này cạnh mẫu của `/flashcards`)
 - **Vì sao:** trang trong sitemap mà không có `h1` và không có chữ thì công cụ tìm kiếm phải chạy JavaScript mới biết trang nói gì, còn crawler của AI thấy trang trắng. Sau khi sửa, mỗi trang vẫn chỉ có khoảng 20 đến 60 từ trong HTML (đây là công cụ luyện tập, không phải bài viết), nên tiêu đề và mô tả ở B02-04 là phần còn lại của việc này. Không thêm thời gian build đáng kể, không thêm lượt gọi hàm. Cần chạy lại `e2e/pages-smoke.spec.ts` trên bản build production để chắc không lệch hydration. (`CHẮC` về hiện trạng)
 
-#### B02-02 · NÊN SỬA · mẫu trang · hoãn
+#### B02-02 · NÊN SỬA · mẫu trang · đã áp dụng
 
 - **Trang:** `/n5/lesson-1` .. `/n5/lesson-16` (32 trang với `/vi`), và mọi trang bài học cùng mẫu: 100 trang
 - **Cho:** AI
@@ -902,7 +902,7 @@ Ghi nhận nhỏ, chưa thành đề xuất:
 - **File:** `public/llms.txt` (thêm vào `paths` của `seo.md` đã có sẵn)
 - **Vì sao:** chi phí gần bằng không. Nhưng đây là chuẩn do cộng đồng đề xuất, chưa hãng AI lớn nào xác nhận crawler của họ đọc file này, nên không nên kỳ vọng. Nếu làm thì phải giữ nó đúng khi thêm khóa học. (`CHẮC` là chưa có file, `KHÔNG CHẮC` về tác dụng)
 
-#### B01-15 · TÙY CHỌN · đổi rule · hoãn
+#### B01-15 · TÙY CHỌN · đổi rule · đã áp dụng
 
 - **Trang:** mọi trang (mẫu tiêu đề trong `src/i18n/seo-meta.ts`)
 - **Cho:** tìm kiếm
@@ -915,6 +915,16 @@ Ghi nhận nhỏ, chưa thành đề xuất:
 ## Thay đổi
 
 Mới nhất ở trên. Mỗi dòng: ngày, mã đề xuất, đã sửa gì ở file nào, PR.
+
+### 2026-12-27: các mục hoãn người dùng chọn làm (nhánh `feat/seo-followups`, chưa có PR)
+
+Người dùng chọn làm B01-15, B01-11, B02-02 và việc kiểm trang `/vocabulary`. Chưa làm: B02-07, B01-06 bước 2, B02-12, B03-13.
+
+- **B01-15:** mọi tiêu đề trừ trang chủ hiện theo thứ tự trang trước, tên site sau (`pageFirstTitle` trong `src/i18n/seo-meta.ts`): `Bài 5: Bạn đi đâu? | Minna no Nihongo | JLPT N5 | Nihongoes`. Sửa luôn `e2e/homepage.spec.ts` còn so với tiêu đề trang chủ cũ.
+- **B02-02:** bản dịch của câu ví dụ, hội thoại mini và hội thoại bài học luôn có trong trang, ẩn bằng CSS khi chưa mở (`translationHidden` ở `src/components/dialogue-line-layout`, `conversation-line-card`, `grammar-point-card`, `grammar-example-sentence`). Phát hiện đã được xác nhận trước khi sửa: HTML bài 5 không có bản dịch nào.
+- **`/vocabulary` (ghi nhận của batch 01 và 02):** Googlebot chỉ đọc 2 MB đầu của file HTML (tra qua tìm kiếm, chưa mở được trang tài liệu của Google), trang nặng 3,4 MB. Người dùng chọn chia thành `/vocabulary/n5` và `/vocabulary/n4`, mỗi trang có tiêu đề và mô tả sinh từ dữ liệu khóa (`course.vocabIndexMetaTitle`, `vocabIndexMeta`); `/vocabulary` chuyển hướng về trang N5.
+- **Câu chữ trang từ vựng (4 góp ý của `translation-checker`, người dùng duyệt):** câu dẫn trên trang nói `của khóa JLPT N5`, mô tả meta viết lại (số có dấu phân cách nghìn, `Tìm được bằng romaji, lọc được theo bài.`), tiêu đề dùng tên sách đầy đủ (`getCourseTextbookName`).
+- **B01-11:** CHƯA làm. Đã đo trên bản build này: dữ liệu nhúng chiếm 2,20 MB trên 2,29 MB của `/flashcards` và trang collection, 4,21 trên 4,28 MB của `/review/kanji`, 0,80 trên 2,19 MB của `/vocabulary/n5`, 0,26 trên 0,54 MB của trang bài học. Không thể chỉ cắt dữ liệu theo từng trang: `storeFromResolved` ghi lại toàn bộ collection của người học dựa trên danh sách collection dựng sẵn mà trang đang có, nên trang thiếu dữ liệu có thể ghi sai collection đã lưu. Hướng an toàn là tải dữ liệu bằng file JSON tĩnh sau khi trang mở; chờ người dùng chọn.
 
 ### 2026-12-27: batch 03, 11 đề xuất (chưa commit, chưa có PR)
 

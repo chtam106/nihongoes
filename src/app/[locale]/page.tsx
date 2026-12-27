@@ -6,7 +6,7 @@ import { JsonLd } from '@/components/json-ld';
 import { NavCardGrid, type NavCardItem } from '@/components/nav-card';
 import { PageContainer } from '@/components/page-container';
 import { courseSummariesIn } from '@/constants/courses/summaries.ts';
-import { coursePath, FLASHCARDS_PATH, VOCABULARY_PATH } from '@/constants/courses/levels.ts';
+import { coursePath, FLASHCARDS_PATH, vocabularyPath } from '@/constants/courses/levels.ts';
 import { KANJI_BASE_PATH, KANJI_RADICALS_PATH } from '@/constants/kanji/index.ts';
 import { routes } from '@/constants/routes.ts';
 import { SITE_NAME, SITE_URL } from '@/constants/site.ts';
@@ -126,7 +126,7 @@ export default async function Page({ params }: PageProps) {
       })
     ),
     {
-      to: VOCABULARY_PATH,
+      to: vocabularyPath('n5'),
       title: t('course.vocabIndexHeading'),
       iconKey: 'book',
       description: t('home.vocabDescription')

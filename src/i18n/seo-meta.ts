@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { isCourseLevel } from '@/constants/courses/levels.ts';
-import { getCourseSeo, getCourseTextbook } from '@/constants/courses/seo.ts';
+import { getCourseSeo, getCourseTextbook, getCourseTextbookName } from '@/constants/courses/seo.ts';
 import { kanjiTrackMetaIn } from '@/constants/kanji/track-meta.ts';
 import { getKanjiN5Unit } from '@/constants/kanji-n5/index.ts';
 import { getSeoRouteKey, type SeoRouteKey } from '@/constants/routes.ts';
@@ -373,6 +373,43 @@ async function getAlphabetPageSeo(
   };
 }
 
+const VOCABULARY_PAGE_PATH = /^\/vocabulary\/([^/]+)$/;
+
+/** One vocabulary list a course: its title and description name the course and count its words. */
+async function getVocabularyPageSeo(
+  logicalPath: string,
+  locale: Locale
+): Promise<SeoText | undefined> {
+  const level = VOCABULARY_PAGE_PATH.exec(logicalPath)?.[1];
+
+  if (!level || !isCourseLevel(level)) {
+    return undefined;
+  }
+
+  const { getCourse } = await import('@/constants/courses/index.ts');
+  const course = getCourse(level, locale);
+  const t = await getTranslations({
+    locale,
+    namespace: 'course'
+  });
+  const values = {
+    level: `JLPT ${course.code}`,
+    textbook: getCourseTextbook(level) ?? '',
+    textbookName: getCourseTextbookName(level, locale) ?? '',
+    count: course.lessons.reduce(
+      (total, lesson) => total + lesson.vocab.length + (lesson.phrases?.length ?? 0),
+      0
+    ),
+    first: course.lessons[0]?.number ?? 0,
+    last: course.lessons[course.lessons.length - 1]?.number ?? 0
+  };
+
+  return {
+    title: `${SITE_NAME} | ${t('vocabIndexMetaTitle', values)}`,
+    description: t('vocabIndexMeta', values)
+  };
+}
+
 const FLASHCARD_COLLECTION_PATH = /^\/flashcards\/([^/]+)$/;
 
 async function getFlashcardCollectionSeo(
@@ -457,6 +494,12 @@ async function getSeoText(
 
   if (alphabetPageSeo) {
     return alphabetPageSeo;
+  }
+
+  const vocabularyPageSeo = await getVocabularyPageSeo(logicalPath, locale);
+
+  if (vocabularyPageSeo) {
+    return vocabularyPageSeo;
   }
 
   const flashcardCollectionSeo = await getFlashcardCollectionSeo(logicalPath, locale);
@@ -567,10 +610,32 @@ export function createMetadata(path: string | ((params: MetadataParams) => strin
   };
 }
 
+const TITLE_SEPARATOR = ' | ';
+
+/**
+ * The title as it is shown: the page first, its parents after, the site name last
+ * (`Bài 5: Bạn đi đâu? | Minna no Nihongo | JLPT N5 | Nihongoes`). A search result cuts a title at
+ * about 60 characters, so what is cut is the site name, never the name of the page. The titles
+ * above are written site first, the order a reader goes down the site; this turns them round.
+ */
+export function pageFirstTitle(title: string) {
+  const [site, ...parts] = title.split(TITLE_SEPARATOR);
+
+  return [...parts.reverse(), site].join(TITLE_SEPARATOR);
+}
+
 /** Compute Next.js `Metadata` for a logical path. */
 export async function getSeoMetadata(logicalPath: string, locale: Locale): Promise<Metadata> {
   const routeKey = getSeoRouteKey(logicalPath);
-  const text = await getSeoText(routeKey, logicalPath, locale);
+  const written = await getSeoText(routeKey, logicalPath, locale);
+  // The home page is the site itself: its name stays in front.
+  const text =
+    routeKey === 'home'
+      ? written
+      : {
+          ...written,
+          title: pageFirstTitle(written.title)
+        };
   const canonicalUrl = buildUrl(logicalPath, locale);
 
   return {

@@ -5,7 +5,15 @@ export type VocabIndexPreferences = {
   to: number;
 };
 
-export const VOCAB_INDEX_STORAGE_KEY = storageKey('VOCAB_INDEX');
+/**
+ * The From/To range of each course's page. N5 keeps the key the one page for every course had;
+ * its stored range is cut to the N5 lessons when read.
+ */
+export function vocabIndexStorageKey(level: string) {
+  return level === 'n5'
+    ? storageKey('VOCAB_INDEX')
+    : storageKey(`VOCAB_INDEX_${level.toUpperCase()}`);
+}
 
 function nearestLessonNumber(value: number, lessonNumbers: number[]): number {
   if (lessonNumbers.includes(value)) {

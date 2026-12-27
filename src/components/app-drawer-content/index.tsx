@@ -15,6 +15,7 @@ import {
 import { alpha, type Theme } from '@mui/material/styles';
 import { useBarePathname, usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useTranslation } from '@/i18n/use-translation.ts';
+import { VOCABULARY_PATH } from '@/constants/courses/levels.ts';
 import { routes } from '@/constants/routes.ts';
 import type { ReviewKind } from '@/constants/flashcards/collections.ts';
 import { REVIEW_KINDS, REVIEW_KIND_PATHS } from '@/constants/flashcards/review-kinds.ts';
@@ -248,7 +249,10 @@ export function AppDrawerContent({ onNavigate }: AppDrawerContentProps) {
           const isGroupHighlighted =
             logicalPathname === group.path ||
             (group.path === routes.flashcards &&
-              logicalPathname.startsWith(`${routes.flashcards}/`));
+              logicalPathname.startsWith(`${routes.flashcards}/`)) ||
+            // One vocabulary page a course, one row in the menu for them all.
+            (group.path.startsWith(`${VOCABULARY_PATH}/`) &&
+              logicalPathname.startsWith(`${VOCABULARY_PATH}/`));
 
           return (
             <Box
