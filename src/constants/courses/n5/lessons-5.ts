@@ -5,7 +5,7 @@ export const n5Lesson5: Lesson = {
   id: 'lesson-5',
   number: 5,
   title: 'Bạn đi đâu?',
-  focus: 'Nói về đi/đến/về, phương tiện, người đi cùng và ngày tháng.',
+  focus: 'Nói mình đi đâu, đi bằng gì, đi với ai và vào ngày nào.',
   vocab: [
     {
       word: '{行|い}きます',
@@ -20,7 +20,7 @@ export const n5Lesson5: Lesson = {
     {
       word: '{帰|かえ}ります',
       partOfSpeech: 'verb',
-      meaning: 'về (nhà, nước)'
+      meaning: 'về (nhà, nước, ...)'
     },
     {
       word: '{学|がっ}{校|こう}',
@@ -286,12 +286,12 @@ export const n5Lesson5: Lesson = {
     {
       word: '{急|きゅう}{行|こう}',
       partOfSpeech: 'noun',
-      meaning: 'tàu tốc hành'
+      meaning: 'tàu tốc hành (chỉ dừng ở một số ga)'
     },
     {
       word: '{特|とっ}{急|きゅう}',
       partOfSpeech: 'noun',
-      meaning: 'tàu tốc hành đặc biệt'
+      meaning: 'tàu tốc hành đặc biệt (nhanh hơn, dừng ít ga hơn tàu tốc hành)'
     }
   ],
   phrases: [
@@ -303,12 +303,12 @@ export const n5Lesson5: Lesson = {
     {
       word: 'ありがとうございました。',
       partOfSpeech: 'expression',
-      meaning: 'Xin cảm ơn anh/chị rất nhiều. (khi việc đã xong, thường kèm どうも)'
+      meaning: 'Xin cảm ơn anh/chị. (khi việc đã xong, thường kèm どうも)'
     },
     {
       word: 'どういたしまして。',
       partOfSpeech: 'expression',
-      meaning: 'Không có chi. (câu đầy đủ, lịch sự, đáp lời cảm ơn)'
+      meaning: 'Không có chi. (lịch sự, đáp lời cảm ơn)'
     }
   ],
   conversation: [
@@ -327,8 +327,8 @@ export const n5Lesson5: Lesson = {
         },
         {
           speakerId: 'ken',
-          ja: '{京|きょう}{都|と}へ{行|い}きます。{友|とも}{達|だち}と{行|い}きます。',
-          meaning: 'Tôi đi Kyoto. Đi với bạn bè.'
+          ja: '{広|ひろ}{島|しま}へ{行|い}きます。{友|とも}{達|だち}と{行|い}きます。',
+          meaning: 'Tôi đi Hiroshima. Đi với bạn bè.'
         },
         {
           speakerId: 'mai',
@@ -338,7 +338,7 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'ken',
           ja: '{新|しん}{幹|かん}{線|せん}で{行|い}きます。',
-          meaning: 'Đi bằng Shinkansen.'
+          meaning: 'Đi bằng tàu Shinkansen.'
         },
         {
           speakerId: 'mai',
@@ -387,8 +387,18 @@ export const n5Lesson5: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: 'あ、そうですね。',
-          meaning: 'À, ừ nhỉ.'
+          ja: 'あ、そうですね。ユキさんの{誕|たん}{生|じょう}{日|び}はいつですか？',
+          meaning: 'À, ừ nhỉ. Còn sinh nhật chị là khi nào?'
+        },
+        {
+          speakerId: 'yuki',
+          ja: '{来|らい}{月|げつ}の{20日|はつか}です。',
+          meaning: 'Ngày 20 tháng sau.'
+        },
+        {
+          speakerId: 'alex',
+          ja: 'そうですか。',
+          meaning: 'Vậy à.'
         }
       ]
     },
@@ -408,7 +418,7 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'staff',
           ja: '{10|じゅう}{時|じ}です。「{特|とっ}{急|きゅう}」ですよ。',
-          meaning: '10 giờ. Là tàu tốc hành đặc biệt đấy.'
+          meaning: '10 giờ. Là tàu tốc hành đặc biệt đấy ạ.'
         },
         {
           speakerId: 'lin',
@@ -418,7 +428,8 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'staff',
           ja: 'いいえ、{行|い}きません。{京|きょう}{都|と}は{3|さん}{番|ばん}{線|せん}の「{急|きゅう}{行|こう}」です。',
-          meaning: 'Không, không đi. Muốn đi Kyoto thì chị đi tàu tốc hành ở sân ga số 3.'
+          meaning:
+            'Dạ không, tàu đó không đi. Muốn đi Kyoto thì chị đi tàu tốc hành ở sân ga số 3 ạ.'
         },
         {
           speakerId: 'lin',
@@ -428,7 +439,7 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'staff',
           ja: 'どういたしまして。',
-          meaning: 'Không có chi.'
+          meaning: 'Không có chi ạ.'
         }
       ]
     },
@@ -443,7 +454,7 @@ export const n5Lesson5: Lesson = {
         {
           speakerId: 'ken',
           ja: 'リンさんはいつ{日|に}{本|ほん}へ{来|き}ましたか？',
-          meaning: 'Lin đến Nhật khi nào?'
+          meaning: 'Lin, bạn đến Nhật khi nào?'
         },
         {
           speakerId: 'lin',
@@ -462,13 +473,18 @@ export const n5Lesson5: Lesson = {
         },
         {
           speakerId: 'ken',
-          ja: '{家|か}{族|ぞく}と{帰|かえ}りますか？',
-          meaning: 'Bạn về cùng gia đình à?'
+          ja: 'だれと{帰|かえ}りますか？',
+          meaning: 'Bạn về cùng ai?'
         },
         {
           speakerId: 'lin',
-          ja: 'いいえ、{一|ひと}{人|り}で{帰|かえ}ります。',
-          meaning: 'Không, tôi về một mình.'
+          ja: '{一|ひと}{人|り}で{帰|かえ}ります。',
+          meaning: 'Tôi về một mình.'
+        },
+        {
+          speakerId: 'ken',
+          ja: 'そうですか。',
+          meaning: 'Vậy à.'
         }
       ]
     }
@@ -479,7 +495,7 @@ export const n5Lesson5: Lesson = {
       flashcardSentences: [
         {
           ja: 'あした{大|おお}{阪|さか}へ{行|い}きます。',
-          meaning: 'Ngày mai tôi đi Osaka. (nhấn vào hướng đi)'
+          meaning: 'Ngày mai tôi đi Osaka.'
         },
         {
           ja: 'スーパーへ{行|い}きます。',
@@ -500,23 +516,23 @@ export const n5Lesson5: Lesson = {
           meaning: 'Tôi đi Kyoto.'
         },
         {
-          before: '{家|うち}',
-          answer: 'へ',
-          after: '{帰|かえ}ります。',
-          distractors: ['で', 'と', 'を'],
+          before: '{家|うち}へ',
+          answer: '{帰|かえ}ります',
+          after: '。',
+          distractors: ['{行|い}きます', '{来|き}ます', '{休|やす}みます'],
           meaning: 'Tôi về nhà.'
         },
         {
-          before: '{日|に}{本|ほん}',
-          answer: 'へ',
-          after: '{来|き}ました。',
-          distractors: ['で', 'と', 'を'],
-          meaning: 'Tôi đã đến Nhật Bản.'
+          before: '{日|に}{本|ほん}へ',
+          answer: '{来|き}ました',
+          after: '。',
+          distractors: ['{行|い}きました', '{帰|かえ}りました', '{来|き}ます'],
+          meaning: 'Tôi đã đến Nhật Bản. (nói khi đang ở Nhật)'
         }
       ],
-      title: 'Điểm đến với へ',
+      title: 'Điểm đến (へ)',
       explanation:
-        'Với động từ di chuyển, へ chỉ hướng đi. Đọc là "e", không phải "he". Các động từ thường gặp: {行|い}きます (đi), {来|き}ます (đến), {帰|かえ}ります (về). Đi tới một nơi khác thì dùng {行|い}きます, đến nơi mình đang ở thì dùng {来|き}ます. {日|に}{本|ほん}へ {来|き}ました là câu của người đang ở Nhật. きました trong アメリカから きました (bài 1) là quá khứ của động từ này.',
+        'Với động từ di chuyển, へ chỉ hướng đi. Đọc là "e", không phải "he". Các động từ thường gặp: {行|い}きます (đi), {来|き}ます (đến), {帰|かえ}ります (về). Đi tới một nơi khác thì dùng {行|い}きます, đến nơi mình đang ở thì dùng {来|き}ます. {日|に}{本|ほん}へ {来|き}ました là câu của người đang ở Nhật. きました trong アメリカから きました (bài 1) là quá khứ của {来|き}ます.',
 
       examples: [
         { ja: '{京|きょう}{都|と}へ{行|い}きます。', meaning: 'Tôi đi Kyoto.' },
@@ -547,7 +563,7 @@ export const n5Lesson5: Lesson = {
       flashcardSentences: [
         {
           ja: '{日|にち}{曜|よう}{日|び}はどこへも{行|い}きませんでした。',
-          meaning: 'Hôm chủ nhật tôi không đi đâu cả. (nhấn vào hướng đi)'
+          meaning: 'Hôm chủ nhật tôi không đi đâu cả.'
         }
       ],
 
@@ -576,7 +592,7 @@ export const n5Lesson5: Lesson = {
       ],
       title: 'Phủ định toàn bộ (どこも)',
       explanation:
-        'Muốn phủ định hoàn toàn thì thêm も sau từ để hỏi (どこも không đâu cả, なにも không gì cả, だれも không ai cả) và dùng động từ phủ định. へ sau どこ có thể lược: どこへも / どこも.',
+        'Muốn phủ định hoàn toàn thì thêm も sau từ để hỏi (どこも không nơi nào cả, なにも không gì cả, だれも không ai cả) và dùng động từ phủ định. Có thể bỏ へ sau どこ: どこへも / どこも.',
       examples: [
         { ja: 'どこも{行|い}きません。', meaning: 'Tôi không đi đâu cả.' },
         {
@@ -585,7 +601,7 @@ export const n5Lesson5: Lesson = {
         },
         {
           ja: '{何|なに}も{勉|べん}{強|きょう}しませんでした。',
-          meaning: 'Tôi chẳng học gì cả.'
+          meaning: 'Tôi không học gì cả.'
         },
         { ja: 'だれも{来|き}ませんでした。', meaning: 'Không có ai đến cả.' }
       ]
@@ -620,18 +636,18 @@ export const n5Lesson5: Lesson = {
           meaning: 'Tôi đi bằng tàu điện.'
         },
         {
-          before: 'タクシー',
-          answer: 'で',
-          after: '{来|き}ました。',
-          distractors: ['へ', 'と', 'に'],
-          meaning: 'Tôi đến đây bằng taxi.'
+          before: '{駅|えき}から',
+          answer: '{歩|ある}いて',
+          after: '{帰|かえ}りました。',
+          distractors: ['{歩|ある}いてで', '{電|でん}{車|しゃ}で', '{一|ひと}{人|り}で'],
+          meaning: 'Tôi đã đi bộ từ ga về nhà.'
         },
         {
-          before: '{自|じ}{転|てん}{車|しゃ}',
-          answer: 'で',
-          after: '{学|がっ}{校|こう}へ{行|い}きます。',
-          distractors: ['へ', 'と', 'に'],
-          meaning: 'Tôi đi học bằng xe đạp.'
+          before: '',
+          answer: '{何|なん}で',
+          after: '{東|とう}{京|きょう}へ{行|い}きますか？',
+          distractors: ['だれと', 'いつ', 'どこへ'],
+          meaning: 'Bạn đi Tokyo bằng gì?'
         }
       ],
       title: 'Phương tiện (で)',
@@ -659,7 +675,7 @@ export const n5Lesson5: Lesson = {
           },
           {
             ja: '{新|しん}{幹|かん}{線|せん}で{行|い}きます。',
-            meaning: 'Tôi đi bằng Shinkansen.',
+            meaning: 'Tôi đi bằng tàu Shinkansen.',
             dialogueGroup: 'how-go',
             speaker: { name: 'マリア', gender: 'female' }
           }
@@ -686,21 +702,21 @@ export const n5Lesson5: Lesson = {
           meaning: 'Tôi đã đến Nhật Bản cùng gia đình.'
         },
         {
-          before: '{友|とも}{達|だち}',
-          answer: 'と',
-          after: '{京|きょう}{都|と}へ{行|い}きます。',
-          distractors: ['で', 'へ', 'の'],
-          meaning: 'Tôi đi Kyoto với bạn bè.'
+          before: '',
+          answer: '{一|ひと}{人|り}で',
+          after: '{東|とう}{京|きょう}へ{行|い}きます。',
+          distractors: ['{一|ひと}{人|り}と', '{一|ひと}{人|り}へ', '{一|ひと}{人|り}の'],
+          meaning: 'Tôi đi Tokyo một mình.'
         },
         {
-          before: 'だれ',
-          answer: 'と',
+          before: '',
+          answer: 'だれと',
           after: '{東|とう}{京|きょう}へ{行|い}きますか？',
-          distractors: ['で', 'へ', 'の'],
+          distractors: ['だれの', 'だれへ', 'だれも'],
           meaning: 'Bạn đi Tokyo với ai?'
         }
       ],
-      title: 'Người đi cùng với と',
+      title: 'Người đi cùng (と)',
       explanation:
         'と sau người (hoặc động vật) chỉ người cùng thực hiện hành động. Ở bài 4, と nối hai danh từ, nghĩa là "và", còn ở đây nghĩa là "với". Nếu làm một mình, dùng {一|ひと}{人|り}で - không dùng と.',
 
@@ -724,8 +740,8 @@ export const n5Lesson5: Lesson = {
             speaker: { name: 'リン', gender: 'female' }
           },
           {
-            ja: '{山|やま}{田|だ}さんと{行|い}きます。',
-            meaning: 'Tôi đi với anh Yamada.',
+            ja: 'ケンさんと{行|い}きます。',
+            meaning: 'Tôi đi với Ken.',
             dialogueGroup: 'who-with',
             speaker: { name: 'トム', gender: 'male' }
           }
@@ -747,11 +763,11 @@ export const n5Lesson5: Lesson = {
       ],
       clozes: [
         {
-          before: '',
-          answer: 'いつ',
-          after: '{日|に}{本|ほん}へ{来|き}ましたか？',
-          distractors: ['どこ', 'だれ', '{何|なん}'],
-          meaning: 'Bạn đến Nhật Bản khi nào?'
+          before: '{去|きょ}{年|ねん}',
+          answer: 'の',
+          after: '{4月|しがつ}に{日|に}{本|ほん}へ{来|き}ました。',
+          distractors: ['に', 'へ', 'と'],
+          meaning: 'Tôi đến Nhật hồi tháng 4 năm ngoái.'
         },
         {
           before: '{誕|たん}{生|じょう}{日|び}は',
@@ -761,11 +777,11 @@ export const n5Lesson5: Lesson = {
           meaning: 'Sinh nhật bạn là khi nào?'
         },
         {
-          before: '',
-          answer: 'いつ',
-          after: '{京|きょう}{都|と}へ{行|い}きますか？',
-          distractors: ['どこ', 'だれ', '{何|なん}'],
-          meaning: 'Khi nào bạn đi Kyoto?'
+          before: '{3|さん}{月|がつ}{25|にじゅうご}{日|にち}',
+          answer: 'に',
+          after: '{日|に}{本|ほん}へ{来|き}ました。',
+          distractors: ['の', 'へ', 'と'],
+          meaning: 'Tôi đến Nhật ngày 25 tháng 3.'
         }
       ],
       title: 'Hỏi khi nào (いつ)',
@@ -831,7 +847,7 @@ export const n5Lesson5: Lesson = {
           answer: 'よ',
           after: '。',
           distractors: ['ね', 'か', 'も'],
-          meaning: 'Xe buýt kia có đi đến ga đấy. (cho biết điều người nghe chưa biết)'
+          meaning: 'Xe buýt kia đi đến nhà ga đấy. (cho biết điều người nghe chưa biết)'
         },
         {
           before: 'あしたは{休|やす}みです',
@@ -849,14 +865,15 @@ export const n5Lesson5: Lesson = {
         examples: [
           {
             ja: 'この{電|でん}{車|しゃ}は{広|ひろ}{島|しま}へ{行|い}きますか？',
-            meaning: 'Tàu điện này có chạy đến Hiroshima không?',
+            meaning: 'Tàu này có đi Hiroshima không ạ?',
 
             dialogueGroup: 'qa-5-6-1',
             speaker: { name: 'ミラー', gender: 'male' }
           },
           {
             ja: 'いいえ、{行|い}きません。{次|つぎ}の「{特|とっ}{急|きゅう}」ですよ。',
-            meaning: 'Không, không đi. Chuyến tàu tốc hành đặc biệt tiếp theo mới đi cơ.',
+            meaning:
+              'Dạ không, tàu này không đi. Chuyến tàu tốc hành đặc biệt tiếp theo mới đi đấy ạ.',
 
             dialogueGroup: 'qa-5-6-1',
             speaker: { name: '駅員', gender: 'male' }
@@ -888,11 +905,11 @@ export const n5Lesson5: Lesson = {
           meaning: 'Hôm nay được nghỉ nhỉ. - Ừ nhỉ. (đồng ý với người nói)'
         },
         {
-          before: '「{次|つぎ}の{電|でん}{車|しゃ}は{9時|くじ}ですね。」「はい、',
+          before: '「{次|つぎ}の{電|でん}{車|しゃ}は{9時|くじ}ですね。」「',
           answer: 'そうですね',
           after: '。」',
           distractors: ['そうですか', 'どうも', '{違|ちが}います'],
-          meaning: 'Chuyến tàu tiếp theo lúc 9 giờ nhỉ. - Vâng, đúng vậy. (đồng ý với người nói)'
+          meaning: 'Chuyến tàu tiếp theo lúc 9 giờ nhỉ. - Ừ nhỉ. (đồng ý với người nói)'
         }
       ],
       title: 'そうですね (đồng ý)',
