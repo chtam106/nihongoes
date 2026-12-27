@@ -40,7 +40,7 @@ const content = (locale: Locale): [string, unknown][] => [
 const ACCENTED = /\b(café|fiancée?)(?!\p{L})/giu;
 const hasVietnamese = ([, text]: [string, string]) => VIETNAMESE.test(text.replace(ACCENTED, ''));
 
-/** Every text with its place. The Vietnamese prompt an English answer is graded with is left out. */
+/** Every text with its place. */
 function texts(value: unknown, place: string): [string, string][] {
   if (typeof value === 'string') {
     return [[place, value]];
@@ -51,14 +51,10 @@ function texts(value: unknown, place: string): [string, string][] {
   }
 
   return Object.entries(value).flatMap(([key, child]) =>
-    key === 'gradingPrompt'
-      ? []
-      : texts(
-          key === 'pattern' && typeof child === 'string'
-            ? localizeGrammarPattern(child, 'en')
-            : child,
-          `${place}.${key}`
-        )
+    texts(
+      key === 'pattern' && typeof child === 'string' ? localizeGrammarPattern(child, 'en') : child,
+      `${place}.${key}`
+    )
   );
 }
 

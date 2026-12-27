@@ -19,27 +19,6 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'Alex is a company employee.'
           },
           ja: 'アレックスさんは{会|かい}{社|しゃ}{員|いん}です。'
-        },
-        {
-          prompt: {
-            vi: 'Tôi là kỹ sư.',
-            en: 'I am an engineer.'
-          },
-          ja: '{私|わたし}はエンジニアです。'
-        },
-        {
-          prompt: {
-            vi: 'Anh Wang là bác sĩ.',
-            en: 'Mr. Wang is a doctor.'
-          },
-          ja: 'ワンさんは{医|い}{者|しゃ}です。'
-        },
-        {
-          prompt: {
-            vi: 'Chị Lin là nhà nghiên cứu.',
-            en: 'Ms. Lin is a researcher.'
-          },
-          ja: 'リンさんは{研|けん}{究|きゅう}{者|しゃ}です。'
         }
       ]
     },
@@ -55,44 +34,16 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Tôi không phải là bác sĩ.',
-            en: 'I am not a doctor.'
-          },
-          ja: '{私|わたし}は{医|い}{者|しゃ}じゃありません。'
-        },
-        {
-          prompt: {
             vi: 'Người kia không phải là nhà nghiên cứu.',
             en: 'That person is not a researcher.'
           },
           ja: 'あの{人|ひと}は{研|けん}{究|きゅう}{者|しゃ}じゃありません。'
-        },
-        {
-          prompt: {
-            vi: 'Tôi không phải là nhân viên ngân hàng.',
-            en: 'I am not a bank employee.'
-          },
-          ja: '{私|わたし}は{銀|ぎん}{行|こう}{員|いん}じゃありません。'
-        },
-        {
-          prompt: {
-            vi: 'Anh Alex không phải là giáo viên. (dùng 先生)',
-            en: 'Alex is not a teacher. (use 先生)'
-          },
-          ja: 'アレックスさんは{先|せん}{生|せい}じゃありません。'
         }
       ]
     },
     {
       pattern: 'N1 は N2 ですか',
       items: [
-        {
-          prompt: {
-            vi: 'Chị Lin là sinh viên phải không?',
-            en: 'Is Ms. Lin a student?'
-          },
-          ja: 'リンさんは{学|がく}{生|せい}ですか？'
-        },
         {
           prompt: {
             vi: 'Anh Wang là bác sĩ à? ...Vâng, anh ấy là bác sĩ.',
@@ -106,20 +57,6 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'Is Ms. Lin a teacher? (use 先生) ...No, she is not a teacher. She is a researcher.'
           },
           ja: 'リンさんは{先|せん}{生|せい}ですか？……いいえ、{先|せん}{生|せい}じゃありません。{研|けん}{究|きゅう}{者|しゃ}です。'
-        },
-        {
-          prompt: {
-            vi: 'Người kia là giáo viên phải không? (dùng 先生)',
-            en: 'Is that person a teacher? (use 先生)'
-          },
-          ja: 'あの{人|ひと}は{先|せん}{生|せい}ですか？'
-        },
-        {
-          prompt: {
-            vi: 'Anh Alex là nhân viên ngân hàng phải không?',
-            en: 'Is Alex a bank employee?'
-          },
-          ja: 'アレックスさんは{銀|ぎん}{行|こう}{員|いん}ですか？'
         }
       ]
     },
@@ -135,31 +72,10 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Chúng tôi cũng là sinh viên.',
-            en: 'We are students too.'
-          },
-          ja: '{私|わたし}たちも{学|がく}{生|せい}です。'
-        },
-        {
-          prompt: {
-            vi: 'Anh Alex cũng là kỹ sư.',
-            en: 'Alex is an engineer too.'
-          },
-          ja: 'アレックスさんもエンジニアです。'
-        },
-        {
-          prompt: {
             vi: 'Chị Lin cũng là nhà nghiên cứu.',
             en: 'Ms. Lin is a researcher too.'
           },
           ja: 'リンさんも{研|けん}{究|きゅう}{者|しゃ}です。'
-        },
-        {
-          prompt: {
-            vi: 'Người kia cũng là nhân viên công ty.',
-            en: 'That person is a company employee too.'
-          },
-          ja: 'あの{人|ひと}も{会|かい}{社|しゃ}{員|いん}です。'
         }
       ]
     },
@@ -175,31 +91,10 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
         },
         {
           prompt: {
-            vi: 'Người kia là bác sĩ ở bệnh viện.',
-            en: 'That person is a doctor at a hospital.'
-          },
-          ja: 'あの{人|ひと}は{病|びょう}{院|いん}の{医|い}{者|しゃ}です。'
-        },
-        {
-          prompt: {
-            vi: 'Anh Wang là bác sĩ của bệnh viện Sakura.',
-            en: 'Mr. Wang is a doctor at Sakura Hospital.'
-          },
-          ja: 'ワンさんはさくら{病|びょう}{院|いん}の{医|い}{者|しゃ}です。'
-        },
-        {
-          prompt: {
             vi: 'Anh Suzuki là nhân viên IMC.',
             en: 'Mr. Suzuki is an employee of IMC.'
           },
           ja: '{鈴|すず}{木|き}さんは{IMC|アイエムシー}の{社|しゃ}{員|いん}です。'
-        },
-        {
-          prompt: {
-            vi: 'Người kia là giảng viên đại học. (dùng 先生)',
-            en: 'That person is a university teacher. (use 先生)'
-          },
-          ja: 'あの{人|ひと}は{大|だい}{学|がく}の{先|せん}{生|せい}です。'
         }
       ]
     },
@@ -212,27 +107,6 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'Who is that person?'
           },
           ja: 'あの{人|ひと}はだれですか？'
-        },
-        {
-          prompt: {
-            vi: 'Vị kia là ai ạ? (lịch sự)',
-            en: 'Who is that person? (polite)'
-          },
-          ja: 'あの{方|かた}はどなたですか？'
-        },
-        {
-          prompt: {
-            vi: 'Người kia là anh Alex.',
-            en: 'That person is Alex.'
-          },
-          ja: 'あの{人|ひと}はアレックスさんです。'
-        },
-        {
-          prompt: {
-            vi: 'Vị kia là thầy Yamada.',
-            en: 'That person is Mr. Yamada, the teacher. (polite, use 先生 after the name)'
-          },
-          ja: 'あの{方|かた}は{山|やま}{田|だ}{先|せん}{生|せい}です。'
         },
         {
           prompt: {
@@ -249,20 +123,6 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
       items: [
         {
           prompt: {
-            vi: 'Bé Yuki mấy tuổi?',
-            en: 'How old is Yuki? (a little girl, use ちゃん)'
-          },
-          ja: 'ゆきちゃんは{何|なん}{歳|さい}ですか？'
-        },
-        {
-          prompt: {
-            vi: 'Anh/chị bao nhiêu tuổi ạ? (lịch sự)',
-            en: 'How old are you? (polite)'
-          },
-          ja: 'おいくつですか？'
-        },
-        {
-          prompt: {
             vi: 'Bé Taro mấy tuổi? (dùng くん) ...6 tuổi.',
             en: 'How old is Taro? (use くん) ...He is 6.'
           },
@@ -274,26 +134,12 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'How old is Mr. Miller? (polite) ...He is 28.'
           },
           ja: 'ミラーさんはおいくつですか？……{２８歳|にじゅうはっさい}です。'
-        },
-        {
-          prompt: {
-            vi: 'Người kia bao nhiêu tuổi? (hỏi bình thường)',
-            en: 'How old is that person? (not the polite way)'
-          },
-          ja: 'あの{人|ひと}は{何|なん}{歳|さい}ですか？'
         }
       ]
     },
     {
       pattern: '〜さん',
       items: [
-        {
-          prompt: {
-            vi: 'Người kia là anh Miller.',
-            en: 'That person is Mr. Miller.'
-          },
-          ja: 'あの{人|ひと}はミラーさんです。'
-        },
         {
           prompt: {
             vi: 'Tôi là Alex. (không thêm さん vào tên mình)',
@@ -307,20 +153,6 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting<Bilingual> = {
             en: 'Yuki is Japanese. (a little girl, use ちゃん)'
           },
           ja: 'ゆきちゃんは{日|に}{本|ほん}{人|じん}です。'
-        },
-        {
-          prompt: {
-            vi: 'Bé Taro là người Nhật. (dùng くん)',
-            en: 'Taro is Japanese. (use くん)'
-          },
-          ja: 'たろう{君|くん}は{日|に}{本|ほん}{人|じん}です。'
-        },
-        {
-          prompt: {
-            vi: 'Anh Yamada là giáo viên. (dùng 先生)',
-            en: 'Mr. Yamada is a teacher. (use 先生)'
-          },
-          ja: '{山|やま}{田|だ}さんは{先|せん}{生|せい}です。'
         }
       ]
     }

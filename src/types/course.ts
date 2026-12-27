@@ -339,15 +339,10 @@ export type ReferenceGroup<T = string> = ReferenceVocabGroup<T>;
 /** One prompt the learner writes out in Japanese. */
 export type SentenceWritingItem<T = string> = {
   prompt: T;
-  /** The Vietnamese prompt, on an English page: the grader reads its rules from it. */
-  gradingPrompt?: string;
   ja: RubyText;
 };
 
-/**
- * Prompts for one grammar pattern. No upper limit; author at least five, and
- * enough extra items across the lesson to cover every vocab word.
- */
+/** Prompts for one grammar pattern: exactly two, which together show its main forms. */
 export type SentenceWritingGroup<T = string> = {
   /** Must match `GrammarPoint.pattern` on that lesson (same markup). */
   pattern: RubyText;
