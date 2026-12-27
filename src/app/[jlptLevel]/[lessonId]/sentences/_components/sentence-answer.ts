@@ -16,6 +16,7 @@ function foldVariants(text: string) {
   return (
     text
       .replace(/一番/g, 'いちばん')
+      .replace(/一昨日/g, 'おととい')
       .replace(/昨日/g, 'きのう')
       .replace(/明日/g, 'あした')
       .replace(/今朝/g, 'けさ')
@@ -166,7 +167,7 @@ const TO_PLACE = new RegExp(
 
 /** A day at the start of the sentence, with or without は, but not 今日の, 今日も or 今日から. */
 const OPENING_DAY =
-  /^(昨日|きのう|今日|きょう|明日|あした|今晩|こんばん|今週|こんしゅう|来週|らいしゅう|来月|らいげつ|最近|さいきん)(?:は|(?![のもまかにでだをが？?]))/;
+  /^(一昨日|おととい|昨日|きのう|今朝|けさ|明後日|あさって|今日|きょう|明日|あした|今晩|こんばん|今週|こんしゅう|来週|らいしゅう|来月|らいげつ|最近|さいきん)(?:は|(?![のもまかにでだをが？?]))/;
 /** 週末, 連休, 夏休み or 休みの日 at the start: 週末は, 週末に or 週末、 all say when, unless it is what starts or ends. */
 const OPENING_TIME_OFF = /^(週末|連休|夏休み|休みの日)は(?![^。？]*(?:始ま|終わ|あり|なり))/;
 /** The first sentence tells a plan with a verb: 帰るつもりです, 帰る予定です. */
