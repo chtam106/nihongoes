@@ -29,6 +29,7 @@
     "download:audio:force": "node scripts/download-kana-audio.mjs --force",
     "lesson:learners": "tsx scripts/lesson-learner-check.ts",
     "lesson:taught": "tsx scripts/lesson-taught.ts",
+    "seo:pages": "tsx scripts/seo-pages.ts",
     "google:audio": "tsx scripts/google-audio.ts",
     "elevenlabs:audio": "tsx scripts/elevenlabs-audio.ts",
     "voicevox:audio": "tsx scripts/voicevox-audio.ts",

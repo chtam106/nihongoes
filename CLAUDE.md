@@ -27,6 +27,7 @@ Pages and code:
 
 - `design.md`: colors, cards, text sizes, buttons, hints, page layout
 - `navigation.md`: routes, SEO, drawer menu, home page
+- `seo.md`: SEO for search engines and AI, the `seo-optimizer` agent, page data in batches of 50 (`pnpm seo:pages`), the log `docs/SEO-LOG.md`
 - `course-pages.md`: course views and their wiring
 - `page-structure.md`: route folder layout
 - `quiz.md`: answer colors, progress, result screens

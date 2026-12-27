@@ -73,6 +73,7 @@ export default async function Page({ params }: PageProps<{ track: string; lesson
         <Stack spacing={3}>
           <PageBreadcrumb
             title={lesson.title}
+            pageName={`${t('kanji.lessonLabel', { number: lesson.number })}: ${lesson.title}`}
             items={[
               {
                 label: track.name,

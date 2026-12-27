@@ -44,7 +44,6 @@ import type { Script } from '@/features/alphabet/exercise/exercise-quiz.ts';
 import type { WritingMode } from '@/features/alphabet/exercise/exercise-preferences.ts';
 import { useWritingExercisePreferences } from '@/features/alphabet/exercise/use-exercise-preferences.ts';
 import { StrokeOrderDialog } from '@/components/stroke-order-dialog';
-import { HintText } from '@/components/hint-text';
 import { elevatedSurfaceSx } from '@/theme/surfaces.ts';
 
 function drawCanvasGuides(ctx: CanvasRenderingContext2D, width: number, height: number) {
@@ -578,11 +577,7 @@ function WritingExercisePage() {
   };
 
   return (
-    <ExercisePageLayout
-      title={t('exercise.writing')}
-      subtitle={t('exercise.writingDescription')}
-      note={<HintText>{t('exercise.strokeOrderNote')}</HintText>}
-    >
+    <ExercisePageLayout kind="writing">
       <Box
         sx={{
           width: '100%',

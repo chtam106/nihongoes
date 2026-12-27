@@ -11,6 +11,22 @@ export const listening = {
     vi: '{level} ({count})',
     en: '{level} ({count})'
   },
+  exerciseMetaTitle: {
+    vi: 'Luyện nghe {level}',
+    en: '{level} Listening'
+  },
+  exerciseMeta: {
+    vi: 'Bài nghe {level} ({kind}): {intro}',
+    en: '{level} listening practice ({kind}): {intro}'
+  },
+  exerciseMetaExtras: {
+    vi: 'Có câu hỏi và lời thoại tiếng Nhật.',
+    en: 'With questions and a Japanese transcript.'
+  },
+  exerciseMetaExtrasDrill: {
+    vi: 'Có lời thoại tiếng Nhật sau khi xem kết quả.',
+    en: 'Japanese transcript shown with the results.'
+  },
   kinds: {
     monologue: {
       vi: 'Độc thoại',

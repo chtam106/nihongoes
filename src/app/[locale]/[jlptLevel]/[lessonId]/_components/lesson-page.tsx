@@ -538,6 +538,7 @@ function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
             <Box>
               <PageBreadcrumb
                 title={lesson.title}
+                pageName={`${t('course.lessonLabel', { number: lesson.number })}: ${lesson.title}`}
                 items={[
                   {
                     label: `JLPT ${course.code}`,
