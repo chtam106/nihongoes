@@ -324,7 +324,7 @@ export const n5Lesson1: Lesson = {
     {
       word: 'あなた',
       partOfSpeech: 'pronoun',
-      meaning: 'bạn, anh/chị'
+      meaning: 'bạn, anh, chị, ...'
     },
     {
       word: 'あの{人|ひと}',
@@ -348,7 +348,7 @@ export const n5Lesson1: Lesson = {
       word: '〜さん',
       partOfSpeech: 'suffix',
       speech: 'さん',
-      meaning: 'anh/chị/ông/bà (hậu tố lịch sự)'
+      meaning: 'anh ~, chị ~, ông ~, bà ~, ... (hậu tố lịch sự, đứng sau tên)'
     },
     {
       word: '〜ちゃん',
@@ -361,7 +361,7 @@ export const n5Lesson1: Lesson = {
       partOfSpeech: 'suffix',
       speech: 'くん',
 
-      meaning: 'em ~, cậu ~ (hậu tố thân mật, nhất là với bé trai)'
+      meaning: 'bé ~, cậu ~, ... (hậu tố thân mật, nhất là với bé trai)'
     },
     {
       word: '〜{人|じん}',
@@ -392,7 +392,7 @@ export const n5Lesson1: Lesson = {
       word: '{会|かい}{社|しゃ}{員|いん}',
       partOfSpeech: 'noun',
 
-      meaning: 'nhân viên công ty'
+      meaning: 'nhân viên công ty (nói chung, không nêu tên công ty)'
     },
     {
       word: '{社|しゃ}{員|いん}',
@@ -435,11 +435,11 @@ export const n5Lesson1: Lesson = {
 
       meaning: 'bệnh viện'
     },
-    { word: 'だれ', partOfSpeech: 'pronoun', meaning: 'ai' },
+    { word: 'だれ', partOfSpeech: 'pronoun', meaning: 'ai (cách hỏi thông thường)' },
     {
       word: 'どなた',
       partOfSpeech: 'pronoun',
-      meaning: 'vị nào (lịch sự)'
+      meaning: 'ai, vị nào (lịch sự)'
     },
     {
       word: '〜{歳|さい}',
@@ -451,7 +451,7 @@ export const n5Lesson1: Lesson = {
     {
       word: '{何|なん}{歳|さい}',
       partOfSpeech: 'noun',
-      meaning: 'mấy tuổi (cách hỏi thông thường)'
+      meaning: 'mấy tuổi, bao nhiêu tuổi (cách hỏi thông thường)'
     },
     {
       word: 'おいくつ',
@@ -549,7 +549,7 @@ export const n5Lesson1: Lesson = {
     },
     {
       id: 'conv-2',
-      title: 'Tại văn phòng',
+      title: 'Làm cùng công ty',
       speakers: [
         {
           id: 'alex',
@@ -565,13 +565,14 @@ export const n5Lesson1: Lesson = {
       lines: [
         {
           speakerId: 'alex',
-          ja: '{失|しつ}{礼|れい}ですが、お{名|な}{前|まえ}は{何|なん}ですか？',
-          meaning: 'Xin lỗi, cho hỏi chị tên là gì?'
+          ja: 'はじめまして。アレックスです。{会|かい}{社|しゃ}{員|いん}です。{失|しつ}{礼|れい}ですが、お{名|な}{前|まえ}は{何|なん}ですか？',
+          meaning:
+            'Rất vui được gặp chị. Tôi là Alex. Tôi là nhân viên công ty. Xin lỗi, cho hỏi chị tên là gì?'
         },
         {
           speakerId: 'maria',
-          ja: 'マリア・コスタです。ブラジルから{来|き}ました。',
-          meaning: 'Tôi là Maria Costa. Tôi đến từ Brazil.'
+          ja: 'はじめまして。マリア・コスタです。ブラジルから{来|き}ました。',
+          meaning: 'Rất vui được gặp anh. Tôi là Maria Costa. Tôi đến từ Brazil.'
         },
         {
           speakerId: 'alex',
@@ -585,8 +586,13 @@ export const n5Lesson1: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: '{私|わたし}もさくら{商|しょう}{事|じ}の{社|しゃ}{員|いん}です。',
-          meaning: 'Tôi cũng là nhân viên công ty Sakura.'
+          ja: '{私|わたし}もさくら{商|しょう}{事|じ}の{社|しゃ}{員|いん}です。どうぞよろしくお{願|ねが}いします。',
+          meaning: 'Tôi cũng là nhân viên công ty Sakura. Rất mong được giúp đỡ.'
+        },
+        {
+          speakerId: 'maria',
+          ja: 'どうぞよろしくお{願|ねが}いします。',
+          meaning: 'Rất mong được giúp đỡ.'
         }
       ]
     },
@@ -649,13 +655,13 @@ export const n5Lesson1: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: 'ゆきちゃんは{何|なん}{歳|さい}ですか？',
-          meaning: 'Bé Yuki mấy tuổi?'
+          ja: 'はじめまして。アレックスです。ゆきちゃんは{何|なん}{歳|さい}ですか？',
+          meaning: 'Rất vui được gặp cháu. Chú là Alex. Yuki mấy tuổi rồi?'
         },
         {
-          speakerId: 'maria',
+          speakerId: 'yuki',
           ja: '{9|きゅう}{歳|さい}です。',
-          meaning: 'Bé 9 tuổi.'
+          meaning: 'Cháu 9 tuổi ạ.'
         }
       ]
     }
@@ -793,7 +799,7 @@ export const n5Lesson1: Lesson = {
         examples: [
           {
             ja: '{学|がく}{生|せい}ですか？',
-            meaning: 'Bạn là sinh viên phải không?',
+            meaning: 'Anh là sinh viên phải không?',
 
             dialogueGroup: 'qa-1-3-1',
             speaker: { name: '佐藤', gender: 'female' }
@@ -914,11 +920,11 @@ export const n5Lesson1: Lesson = {
       flashcardSentences: [
         {
           ja: 'あの{人|ひと}はだれですか？',
-          meaning: 'Người kia là ai? (hỏi bình thường, không phải cách hỏi kính trọng)'
+          meaning: 'Người kia là ai? (hỏi bình thường)'
         },
         {
           ja: 'あの{方|かた}はどなたですか？',
-          meaning: 'Vị kia là ai ạ? (hỏi kính trọng)'
+          meaning: 'Vị kia là ai ạ? (lịch sự)'
         },
         { ja: 'あの{人|ひと}はミラーさんです。', meaning: 'Người kia là anh Miller.' }
       ],
@@ -935,7 +941,7 @@ export const n5Lesson1: Lesson = {
           answer: 'どなた',
           after: 'ですか？',
           distractors: ['{何|なん}', '{何|なん}{歳|さい}', 'おいくつ'],
-          meaning: 'Vị kia là ai ạ? (hỏi lịch sự)'
+          meaning: 'Vị kia là ai ạ? (lịch sự)'
         },
         {
           before: '{IMC|アイエムシー}の{社|しゃ}{員|いん}は',
@@ -989,11 +995,11 @@ export const n5Lesson1: Lesson = {
       flashcardSentences: [
         {
           ja: '{田|た}{中|なか}さんは{何|なん}{歳|さい}ですか？',
-          meaning: 'Anh Tanaka bao nhiêu tuổi? (hỏi bình thường, không phải cách hỏi kính trọng)'
+          meaning: 'Anh Tanaka bao nhiêu tuổi? (hỏi bình thường)'
         },
         {
           ja: '{山|やま}{田|だ}さんはおいくつですか？',
-          meaning: 'Anh Yamada bao nhiêu tuổi ạ? (hỏi lịch sự, kính trọng)'
+          meaning: 'Anh Yamada bao nhiêu tuổi ạ? (lịch sự)'
         },
         { ja: '{26|にじゅうろく}{歳|さい}です。', meaning: 'Tôi 26 tuổi.' },
         { ja: 'はたちです。', meaning: 'Tôi 20 tuổi.' }
@@ -1012,7 +1018,7 @@ export const n5Lesson1: Lesson = {
           answer: 'おいくつ',
           after: 'ですか？',
           distractors: ['だれ', 'どなた', '{何|なん}'],
-          meaning: 'Anh Yamada bao nhiêu tuổi ạ? (hỏi lịch sự)'
+          meaning: 'Anh Yamada bao nhiêu tuổi ạ? (lịch sự)'
         },
         {
           before: 'たろう{君|くん}は',
@@ -1047,8 +1053,8 @@ export const n5Lesson1: Lesson = {
             speaker: { name: 'ケン', gender: 'male' }
           },
           {
-            ja: 'おいくつですか？',
-            meaning: 'Anh/chị bao nhiêu tuổi ạ? (lịch sự)',
+            ja: '{失|しつ}{礼|れい}ですが、おいくつですか？',
+            meaning: 'Xin lỗi, cho hỏi anh bao nhiêu tuổi ạ? (lịch sự)',
             dialogueGroup: 'qa-1-7-2',
             speaker: { name: '佐藤', gender: 'female' }
           },
@@ -1091,7 +1097,7 @@ export const n5Lesson1: Lesson = {
       ],
       title: 'Hậu tố lịch sự さん',
       explanation:
-        'Thêm さん sau tên người khác. Không thêm vào tên của chính mình. Với trẻ nhỏ thì dùng ちゃん. Khi đã biết tên, gọi bằng tên + さん, không dùng あなた. あなた chủ yếu dùng giữa vợ chồng, người yêu, nói với người khác dễ gây ấn tượng không tốt. Chưa biết tên thì thường bỏ luôn từ chỉ người nghe. Ví dụ: {学|がく}{生|せい}ですか (bạn là sinh viên à?).',
+        'Thêm さん sau tên người khác. Không thêm vào tên của chính mình. Với trẻ nhỏ thì dùng ちゃん, với bé trai cũng hay dùng くん. Khi đã biết tên, gọi bằng tên + さん, không dùng あなた. あなた chủ yếu dùng giữa vợ chồng, người yêu, nói với người khác dễ gây ấn tượng không tốt. Chưa biết tên thì thường bỏ luôn từ chỉ người nghe. Ví dụ: {学|がく}{生|せい}ですか (bạn là sinh viên à?).',
       examples: [
         { ja: 'あの{人|ひと}はアレックスさんです。', meaning: 'Người kia là anh Alex.' },
         { ja: '{私|わたし}はアレックスです。', meaning: 'Tôi là Alex.' },

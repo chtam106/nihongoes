@@ -128,7 +128,7 @@ export const n4Lesson29: Lesson = {
     {
       word: '{書|しょ}{類|るい}',
       partOfSpeech: 'noun',
-      meaning: 'giấy tờ (hồ sơ, hợp đồng...)'
+      meaning: 'giấy tờ (hồ sơ, hợp đồng, ...)'
     },
     {
       word: '{枝|えだ}',

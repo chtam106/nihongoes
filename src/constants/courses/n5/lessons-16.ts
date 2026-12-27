@@ -197,7 +197,7 @@ export const n5Lesson16: Lesson = {
     {
       word: '～{番|ばん}',
       partOfSpeech: 'suffix',
-      meaning: 'số ~ (xe buýt, v.v.)'
+      meaning: 'số ~ (xe buýt, ...)'
     },
     {
       word: 'どうやって',
