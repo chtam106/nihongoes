@@ -19,6 +19,11 @@ description: Quy tắc chung: tiếng Việt, Git, công cụ, bí mật, gói m
 - After a merge the user confirmed, delete that PR's head branch on origin (`git push origin --delete <branch>`) and locally (`git switch` to another branch, then `git branch -d <branch>`). Do NOT delete protected branches: `master` and `release-*` (GitHub ruleset "Protect branch"). Do not force-delete (`-D`) a branch that is not fully merged.
 - Do not wait for Vercel before merging. When the user asks to merge or deploy, merge without polling the Vercel check; if a branch ruleset blocks the merge, wait only for the required GitHub CI checks.
 
+## Choices for the user (IMPORTANT)
+
+- Whenever the user has to choose (review comments, options, what to fix or deploy), show the choices as ONE checkbox list, with every choice you recommend already checked and the others unchecked (per the user's choice). Number each item and give what changes (old -> new) and a short reason, also why an unchecked one is not recommended.
+- Use a clickable list with a send button when the app can show one, otherwise a Markdown list (`- [x] 1.` recommended, `- [ ] 2.` not). A checked box is only a suggestion: apply nothing until the user confirms the list, "ok" means the checked items as shown.
+
 ## Dev tooling (IMPORTANT)
 
 - The repo requires Node 24 (`.nvmrc`). The dev machine's default `node` is already v24 (`C:\Program Files\nodejs`), so run `pnpm ...` directly: do NOT prefix commands with `nvm use` (per the user's choice). Only if `node -v` shows another version, ask the user rather than reaching for nvm.
