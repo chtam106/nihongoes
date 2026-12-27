@@ -280,7 +280,7 @@ export const n5Lesson16: Lesson = {
         {
           speakerId: 'alex',
           ja: 'すみません。この{ATM|エーティーエム}はどうやって{使|つか}いますか？',
-          meaning: 'Xin lỗi. Máy ATM này dùng thế nào ạ?'
+          meaning: 'Xin lỗi, cho hỏi máy ATM này dùng thế nào ạ?'
         },
         {
           speakerId: 'staff',
@@ -330,7 +330,7 @@ export const n5Lesson16: Lesson = {
         {
           speakerId: 'lin',
           ja: 'すみません。{大|だい}{学|がく}{前|まえ}までどうやって{行|い}きますか？',
-          meaning: 'Xin lỗi. Đi đến Daigakumae thế nào ạ?'
+          meaning: 'Xin lỗi, cho hỏi đi đến Daigakumae thế nào ạ?'
         },
         {
           speakerId: 'passerby',

@@ -2,10 +2,11 @@
 
 A free, Vietnamese-only site for learning Japanese, from kana to JLPT courses. It is a Next.js App Router app deployed on Vercel. Site content and UI are written in Vietnamese only, never English (per the user's choice, to save tokens). See `README.md` for setup, CI and the release flow.
 
-Project rules live in `.claude/rules/`, one file per topic. Two are always loaded, the others load when a file they cover is opened:
+Project rules live in `.claude/rules/`, one file per topic. Three are always loaded, the others load when a file they cover is opened:
 
 - `project-conventions.md`: Vietnamese only, Git and deploy, tooling, secrets, free tiers, lint, types (always loaded)
 - `remember-learnings.md`: how to save what the user teaches (always loaded)
+- `external-sources.md`: save the raw content of a PDF or web page once read, and where (always loaded)
 
 Course content:
 

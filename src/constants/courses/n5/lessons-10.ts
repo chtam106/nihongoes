@@ -270,7 +270,7 @@ export const n5Lesson10: Lesson = {
         {
           speakerId: 'tom',
           ja: 'すみません。この{近|ちか}くに{花|はな}{屋|や}はありますか？',
-          meaning: 'Xin lỗi. Gần đây có hiệu hoa không ạ?'
+          meaning: 'Xin lỗi, cho hỏi gần đây có hiệu hoa không ạ?'
         },
         {
           speakerId: 'passerby',

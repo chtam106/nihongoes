@@ -206,7 +206,7 @@ export const n5Lesson15: Lesson = {
         {
           speakerId: 'lee',
           ja: 'すみません。このカタログを{見|み}てもいいですか？',
-          meaning: 'Xin lỗi. Tôi xem catalog này được không?'
+          meaning: 'Xin lỗi, tôi xem catalog này được không?'
         },
         {
           speakerId: 'sato',
@@ -247,7 +247,7 @@ export const n5Lesson15: Lesson = {
         {
           speakerId: 'lin',
           ja: 'すみません。ここでたばこを{吸|す}ってもいいですか？',
-          meaning: 'Xin lỗi. Tôi hút thuốc ở đây được không?'
+          meaning: 'Xin lỗi, tôi hút thuốc ở đây được không?'
         },
         {
           speakerId: 'staff',

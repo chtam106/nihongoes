@@ -489,7 +489,7 @@ export const n5Lesson1: Lesson = {
     {
       word: '{失|しつ}{礼|れい}ですが。',
       partOfSpeech: 'expression',
-      meaning: 'Xin lỗi, cho hỏi... (mở đầu lịch sự)'
+      meaning: 'Xin lỗi, cho hỏi... (mở đầu lịch sự khi hỏi tên, tuổi, ...)'
     },
     {
       word: 'どこから{来|き}ましたか？',

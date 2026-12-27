@@ -87,7 +87,7 @@ export const n5Lesson2: Lesson = {
       word: '{手|て}{帳|ちょう}',
       partOfSpeech: 'noun',
 
-      meaning: 'sổ tay (nhỏ, ghi lịch hẹn)'
+      meaning: 'sổ tay (nhỏ, để ghi lịch hẹn, việc cần làm, ...)'
     },
     {
       word: 'カード',
@@ -271,7 +271,7 @@ export const n5Lesson2: Lesson = {
       word: 'どうぞ。',
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'expression',
-      meaning: 'Mời bạn. / Xin mời.'
+      meaning: 'Mời bạn. / Xin mời. (nói khi mời ai làm gì, đưa đồ cho ai, ...)'
     },
     {
       word: 'えっ。',
@@ -281,13 +281,13 @@ export const n5Lesson2: Lesson = {
     {
       word: 'あ。',
       partOfSpeech: 'interjection',
-      meaning: 'Ồ! (vừa nhận ra điều gì)'
+      meaning: 'À! / Ồ! (vừa nhận ra điều gì)'
     },
     {
       word: 'これからお{世|せ}{話|わ}になります。',
       partOfSpeech: 'expression',
       meaning:
-        'Từ nay mong được anh/chị giúp đỡ. (câu cố định, nói khi mới chuyển đến, mới vào làm)'
+        'Từ nay mong được anh/chị giúp đỡ. (câu cố định, nói khi mới chuyển đến, mới vào làm, ...)'
     },
     {
       word: 'こちらこそ、どうぞよろしくお{願|ねが}いします。',
@@ -308,7 +308,7 @@ export const n5Lesson2: Lesson = {
         {
           speakerId: 'alex',
           ja: 'すみません。これは{何|なん}ですか？',
-          meaning: 'Xin lỗi. Cái này là gì?'
+          meaning: 'Xin lỗi, cho hỏi cái này là gì?'
         },
         {
           speakerId: 'maria',
@@ -334,6 +334,11 @@ export const n5Lesson2: Lesson = {
           speakerId: 'maria',
           ja: '{日|に}{本|ほん}{語|ご}の{辞|じ}{書|しょ}です。',
           meaning: 'Từ điển tiếng Nhật.'
+        },
+        {
+          speakerId: 'alex',
+          ja: 'そうですか。どうもありがとうございます。',
+          meaning: 'Vậy à. Cảm ơn chị rất nhiều.'
         }
       ]
     },
@@ -357,8 +362,18 @@ export const n5Lesson2: Lesson = {
         },
         {
           speakerId: 'alex',
-          ja: 'それは{何|なん}の{本|ほん}ですか？',
-          meaning: 'Đó là sách gì?'
+          ja: 'そうですか。どうぞ。',
+          meaning: 'Vậy à. Của chị đây.'
+        },
+        {
+          speakerId: 'maria',
+          ja: 'どうもありがとうございます。',
+          meaning: 'Cảm ơn anh rất nhiều.'
+        },
+        {
+          speakerId: 'alex',
+          ja: 'その{本|ほん}は{何|なん}の{本|ほん}ですか？',
+          meaning: 'Quyển sách đó là sách gì?'
         },
         {
           speakerId: 'maria',
@@ -382,8 +397,8 @@ export const n5Lesson2: Lesson = {
       lines: [
         {
           speakerId: 'maria',
-          ja: 'あのう、アレックスさん。これは{日|に}{本|ほん}のチョコレートです。どうぞ。',
-          meaning: 'À, anh Alex. Đây là sô cô la Nhật. Mời anh.'
+          ja: 'あのう、アレックスさん。これはブラジルのチョコレートです。どうぞ。',
+          meaning: 'Anh Alex ơi, đây là sô cô la Brazil. Anh nhận nhé.'
         },
         {
           speakerId: 'alex',
@@ -416,7 +431,7 @@ export const n5Lesson2: Lesson = {
           answer: 'それ',
           after: 'は{私|わたし}の{傘|かさ}です。',
           distractors: ['これ', 'あれ', 'その'],
-          meaning: 'Cái đó là ô của tôi. (vật ở gần người nghe)'
+          meaning: 'Đó là ô của tôi. (vật ở gần người nghe)'
         },
         {
           before: '',
@@ -431,7 +446,7 @@ export const n5Lesson2: Lesson = {
         'これ = gần người nói, それ = gần người nghe, あれ = xa cả hai. Chúng đứng độc lập như "cái này/đó/kia".\nNhóm này dùng cho đồ vật. Khi giới thiệu người đang ở cạnh mình, nói こちらは ～さんです.',
       examples: [
         { ja: 'これは{辞|じ}{書|しょ}です。', meaning: 'Đây là từ điển.' },
-        { ja: 'それは{新|しん}{聞|ぶん}です。', meaning: 'Cái đó là tờ báo.' },
+        { ja: 'それは{新|しん}{聞|ぶん}です。', meaning: 'Đó là tờ báo.' },
         { ja: 'あれは{時|と}{計|けい}です。', meaning: 'Cái kia là đồng hồ.' }
       ]
     },
@@ -500,13 +515,13 @@ export const n5Lesson2: Lesson = {
           answer: 'の',
           after: '{雑|ざっ}{誌|し}です。',
           distractors: ['は', 'も', 'と'],
-          meaning: 'Cái đó là tạp chí tiếng Nhật.'
+          meaning: 'Đó là tạp chí tiếng Nhật.'
         },
         {
-          before: 'あれはだれ',
-          answer: 'の',
+          before: 'あれは',
+          answer: 'だれの',
           after: '{傘|かさ}ですか？',
-          distractors: ['は', 'も', 'と'],
+          distractors: ['だれ', 'どなた', '{何|なん}の'],
           meaning: 'Kia là ô của ai?'
         }
       ],
@@ -518,7 +533,7 @@ export const n5Lesson2: Lesson = {
         { ja: 'これは{私|わたし}の{本|ほん}です。', meaning: 'Đây là sách của tôi.' },
         {
           ja: 'それは{日|に}{本|ほん}{語|ご}の{雑|ざっ}{誌|し}です。',
-          meaning: 'Cái đó là tạp chí tiếng Nhật.'
+          meaning: 'Đó là tạp chí tiếng Nhật.'
         },
         {
           ja: 'これは{日|に}{本|ほん}の{時|と}{計|けい}です。',
@@ -619,7 +634,7 @@ export const n5Lesson2: Lesson = {
           },
           {
             ja: 'それは{何|なん}ですか？',
-            meaning: 'Đó là cái gì?',
+            meaning: 'Cái đó là gì?',
 
             dialogueGroup: 'qa-2-4-2',
             speaker: { name: 'マイ', gender: 'female' }
@@ -639,15 +654,15 @@ export const n5Lesson2: Lesson = {
       flashcardSentences: [
         {
           ja: 'これはリンさんの{鍵|かぎ}ですか？',
-          meaning: 'Đây có phải là chìa khóa của chị Lin không?'
+          meaning: 'Đây là chìa khóa của chị Lin phải không?'
         },
         {
           ja: 'はい、そうです。',
-          meaning: 'Vâng, đúng vậy. (trả lời câu "Đây có phải là chìa khóa của chị Lin không?")'
+          meaning: 'Vâng, đúng vậy. (trả lời câu "Đây là chìa khóa của chị Lin phải không?")'
         },
         {
           ja: 'いいえ、{違|ちが}います。',
-          meaning: 'Không, không phải. (trả lời câu "Đây có phải là chìa khóa của chị Lin không?")'
+          meaning: 'Không, không phải. (trả lời câu "Đây là chìa khóa của chị Lin phải không?")'
         }
       ],
 

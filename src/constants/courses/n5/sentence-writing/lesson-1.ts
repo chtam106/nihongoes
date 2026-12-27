@@ -219,7 +219,7 @@ export const n5Lesson1SentenceWriting: LessonSentenceWriting = {
       ja: 'お{名|な}{前|まえ}は{何|なん}ですか？'
     },
     {
-      prompt: 'Xin lỗi, cho hỏi... (mở đầu lịch sự)',
+      prompt: 'Xin lỗi, cho hỏi... (mở đầu lịch sự khi hỏi tên, tuổi, ...)',
       ja: '{失|しつ}{礼|れい}ですが。'
     },
     {
