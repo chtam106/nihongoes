@@ -20,7 +20,7 @@ import MenuBookOutlinedIcon from '@mui/icons-material/MenuBookOutlined';
 import TranslateOutlinedIcon from '@mui/icons-material/TranslateOutlined';
 import { Box, Button, Paper, Stack, Typography } from '@mui/material';
 import {
-  VOCABULARY_PATH,
+  vocabularyPath,
   coursePath,
   getCourse,
   getLesson,
@@ -614,7 +614,7 @@ function LessonPage({ level, defaults, kanjiGlosses }: LessonPageProps) {
                 {!nextId && (
                   <Button
                     component={RouterLink}
-                    to={VOCABULARY_PATH}
+                    to={vocabularyPath(level)}
                     endIcon={<ArrowForwardIcon />}
                     variant="text"
                     sx={{

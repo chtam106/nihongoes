@@ -164,8 +164,16 @@ export const course = {
     en: 'All vocabulary and phrases'
   },
   vocabIndexIntro: {
-    vi: 'Toàn bộ từ vựng và mẫu câu của các khóa JLPT.',
-    en: 'Every vocabulary word and set phrase from the JLPT courses.'
+    vi: 'Toàn bộ từ vựng và mẫu câu của khóa {level}.',
+    en: 'Every vocabulary word and set phrase from the {level} course.'
+  },
+  vocabIndexMetaTitle: {
+    vi: 'Từ vựng {level} theo {textbookName}',
+    en: '{level} Vocabulary: {textbookName}'
+  },
+  vocabIndexMeta: {
+    vi: '{count, number} từ vựng và mẫu câu {level} theo bài {first} đến {last} giáo trình {textbook}, có furigana và nghĩa tiếng Việt. Tìm được bằng romaji, lọc được theo bài.',
+    en: '{count, number} {level} words and set phrases following {textbook}, Lessons {first} to {last}, with furigana and meanings. Search in romaji or filter by lesson.'
   },
   vocabIndexSearch: {
     vi: 'Tìm từ, romaji hoặc nghĩa',

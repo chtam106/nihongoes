@@ -19,16 +19,6 @@ export const seo = {
       en: 'The page you requested could not be found.'
     }
   },
-  vocabulary: {
-    title: {
-      vi: 'Từ vựng JLPT N5, N4 theo Minna no Nihongo',
-      en: 'JLPT N5 & N4 Vocabulary List (Minna no Nihongo)'
-    },
-    description: {
-      vi: 'Hơn 2.000 từ vựng và mẫu câu JLPT N5, N4 xếp theo 50 bài Minna no Nihongo, có furigana và nghĩa tiếng Việt, tìm kiếm và lọc được theo bài.',
-      en: 'More than 2,000 JLPT N5 and N4 words and set phrases, ordered by the 50 Minna no Nihongo lessons, with furigana and meanings. Search or filter by lesson.'
-    }
-  },
   flashcards: {
     title: {
       vi: 'Flashcards tiếng Nhật: từ vựng, ngữ pháp, kanji',

@@ -58,11 +58,17 @@ function ExampleSentence({ example }: GrammarExampleSentenceProps) {
       <SpeakableSurface text={spoken} sx={SPEAKABLE_EXAMPLE_SX}>
         <GrammarHighlightedText text={shown.jp} ruby={shown.ruby} variant="body1" lang="ja" />
       </SpeakableSurface>
-      {showTranslation && (
-        <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.35 }}>
-          {example.meaning}
-        </Typography>
-      )}
+      {/* Always in the page, hidden until asked for: see `translationHidden` in DialogueLineLayout. */}
+      <Typography
+        variant="body2"
+        color="text.secondary"
+        sx={{
+          lineHeight: 1.35,
+          display: showTranslation ? 'block' : 'none'
+        }}
+      >
+        {example.meaning}
+      </Typography>
     </ExampleBlock>
   );
 }

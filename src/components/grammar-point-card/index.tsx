@@ -131,12 +131,11 @@ function DialogueExampleGroup({ examples }: DialogueExampleGroupProps) {
                 </SpeakableSurface>
               }
               translation={
-                revealTranslation && (
-                  <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.35 }}>
-                    {example.meaning}
-                  </Typography>
-                )
+                <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.35 }}>
+                  {example.meaning}
+                </Typography>
               }
+              translationHidden={!revealTranslation}
             />
           );
         })}

@@ -253,7 +253,10 @@ export function pageTitleFromPath(path: string, t: TranslateFn, locale: Locale):
   } else if (first === 'flashcards') {
     labels = flashcardLabels(segments, t, locale);
   } else if (first === 'vocabulary') {
-    labels = [t('course.vocabIndexHeading')];
+    labels = [
+      ...(segments[1] ? [`JLPT ${segments[1].toUpperCase()}`] : []),
+      t('course.vocabIndexHeading')
+    ];
   } else if (first === 'review') {
     const kind = REVIEW_KINDS.find((item) => REVIEW_KIND_PATHS[item] === `/review/${segments[1]}`);
     labels = [kind ? t(REVIEW_KIND_TITLE_KEYS[kind]) : t('flashcards.reviewTitle')];

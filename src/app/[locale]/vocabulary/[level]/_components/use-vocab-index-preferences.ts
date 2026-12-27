@@ -1,13 +1,14 @@
 import { useCallback, useMemo } from 'react';
 import { usePersistentState } from '@/utils/use-persistent-state.ts';
+import type { CourseLevel } from '@/constants/courses/types.ts';
 import {
   defaultVocabIndexPreferences,
   sanitizeVocabIndexPreferences,
-  VOCAB_INDEX_STORAGE_KEY,
+  vocabIndexStorageKey,
   type VocabIndexPreferences
 } from './vocab-index-preferences.ts';
 
-export function useVocabIndexPreferences(lessonNumbers: number[]) {
+export function useVocabIndexPreferences(level: CourseLevel, lessonNumbers: number[]) {
   const numbersKey = lessonNumbers.join(',');
   const firstNumber = lessonNumbers[0] ?? 1;
   const lastNumber = lessonNumbers[lessonNumbers.length - 1] ?? firstNumber;
@@ -24,7 +25,7 @@ export function useVocabIndexPreferences(lessonNumbers: number[]) {
       ),
     [firstNumber, numbersKey]
   );
-  const [prefs, setPrefs] = usePersistentState(VOCAB_INDEX_STORAGE_KEY, fallback, sanitize);
+  const [prefs, setPrefs] = usePersistentState(vocabIndexStorageKey(level), fallback, sanitize);
 
   const setRange = useCallback((range: VocabIndexPreferences) => setPrefs(range), [setPrefs]);
 

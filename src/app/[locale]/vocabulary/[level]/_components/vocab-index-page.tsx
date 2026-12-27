@@ -4,6 +4,7 @@ import { useState } from 'react';
 import SearchOutlined from '@mui/icons-material/SearchOutlined';
 import {
   Box,
+  Button,
   FormControl,
   InputAdornment,
   InputLabel,
@@ -14,7 +15,7 @@ import {
   Typography
 } from '@mui/material';
 import type { SelectChangeEvent } from '@mui/material/Select';
-import { Heading } from '@/components/heading';
+import { PageBreadcrumb } from '@/components/page-breadcrumb';
 import { PageContainer } from '@/components/page-container';
 import { ScrollButton } from '@/components/scroll-button';
 import { VocabCardGrid } from '@/components/vocab-card-grid';
@@ -22,7 +23,11 @@ import { KanjiGlossProvider } from '@/components/kanji-gloss';
 import type { KanjiGlossMap } from '@/constants/kanji/index.ts';
 import { allFlashcards } from '@/constants/flashcards/catalog.ts';
 import type { DefaultCollection } from '@/constants/flashcards/collections.ts';
-import type { Lesson } from '@/constants/courses/index.ts';
+import { AppLink } from '@/components/app-link';
+import { getCourse, type Lesson } from '@/constants/courses/index.ts';
+import { COURSE_LEVELS, coursePath, vocabularyPath } from '@/constants/courses/levels.ts';
+import type { CourseLevel } from '@/constants/courses/types.ts';
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useCourseLessons } from '@/features/course/use-course-lessons.ts';
 import { FlashcardDefaultsProvider } from '@/features/flashcards/flashcard-defaults.tsx';
 import { SaveCardProvider } from '@/features/flashcards/save-card-gesture.tsx';
@@ -33,6 +38,7 @@ import { matchesRomaji, romajiKeys, romajiQuery } from './romaji-search.ts';
 import { halfwidthDigits } from '@/utils/japanese-digits.ts';
 
 type VocabIndexPageProps = {
+  level: CourseLevel;
   defaults: readonly DefaultCollection[];
   /** Hán-Việt and meaning of the kanji in the course vocabulary (server-built). */
   kanjiGlosses: KanjiGlossMap;
@@ -64,14 +70,16 @@ function lessonVocabItems(lesson: Lesson) {
   return [...lesson.vocab, ...(lesson.phrases ?? [])];
 }
 
-export function VocabIndexPage({ defaults, kanjiGlosses }: VocabIndexPageProps) {
+export function VocabIndexPage({ level, defaults, kanjiGlosses }: VocabIndexPageProps) {
   const { t } = useTranslation();
-  const courseLessons = useCourseLessons();
+  const locale = usePageLocale();
+  const allLessons = useCourseLessons();
+  const courseLessons = allLessons.filter((entry) => entry.level === level);
   const lessons = courseLessons
     .map(({ lesson }) => lesson)
     .filter((lesson) => lessonVocabItems(lesson).length > 0);
   const lessonNumbers = lessons.map((lesson) => lesson.number);
-  const { prefs, setRange } = useVocabIndexPreferences(lessonNumbers);
+  const { prefs, setRange } = useVocabIndexPreferences(level, lessonNumbers);
   const [query, setQuery] = useState('');
   const needle = searchKey(query.trim());
   const romajiNeedle = romajiQuery(query);
@@ -121,11 +129,36 @@ export function VocabIndexPage({ defaults, kanjiGlosses }: VocabIndexPageProps) 
           <PageContainer bottomGutter>
             <Stack className="no-print" spacing={2}>
               <Box>
-                <Heading component="h1">{t('course.vocabIndexHeading')}</Heading>
+                <PageBreadcrumb
+                  items={[
+                    {
+                      label: `JLPT ${getCourse(level, locale).code}`,
+                      to: coursePath(level)
+                    }
+                  ]}
+                  title={t('course.vocabIndexHeading')}
+                  pageName={`JLPT ${getCourse(level, locale).code}: ${t('course.vocabIndexHeading')}`}
+                />
                 <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
-                  {t('course.vocabIndexIntro')}
+                  {t('course.vocabIndexIntro', { level: `JLPT ${getCourse(level, locale).code}` })}
                 </Typography>
               </Box>
+
+              {/* One page a course: these two links move between them. */}
+              <Stack direction="row" spacing={1}>
+                {COURSE_LEVELS.map((other) => (
+                  <Button
+                    key={other}
+                    component={AppLink}
+                    to={vocabularyPath(other)}
+                    variant={other === level ? 'contained' : 'outlined'}
+                    aria-current={other === level ? 'page' : undefined}
+                    disableElevation
+                  >
+                    {`JLPT ${getCourse(other, locale).code}`}
+                  </Button>
+                ))}
+              </Stack>
 
               {/* Search and lesson range on one row from md; stacked on a phone. */}
               <Box
