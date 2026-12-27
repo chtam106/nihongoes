@@ -18,7 +18,13 @@ export type KanjiN5Unit = {
 
 /** Units that have a page. The content of a unit is written in its own route folder. */
 export const kanjiN5Units: readonly KanjiN5Unit[] = [
-  { id: 'unit-1', number: 1, kanji: '日月火水木金土山川田', firstNumber: 1, afterLesson: 5 }
+  {
+    id: 'unit-1',
+    number: 1,
+    kanji: '日月火水木金土山川田',
+    firstNumber: 1,
+    afterLesson: 5
+  }
 ];
 
 export function kanjiN5UnitPath(id: string): string {

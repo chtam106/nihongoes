@@ -1,247 +1,395 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
 /** Minna no Nihongo Shokyu I - Lesson 8 (i-adjectives, na-adjectives, どう / どんな). */
-export const n5Lesson8: Lesson = {
+export const n5Lesson8: Lesson<Bilingual> = {
   id: 'lesson-8',
   number: 8,
-  title: 'Kyoto yên tĩnh và đẹp',
-  focus: 'Miêu tả người và vật bằng tính từ い và な, hỏi cảm nhận với どう và どんな.',
+  title: {
+    vi: 'Kyoto yên tĩnh và đẹp',
+    en: 'Kyoto is quiet and beautiful'
+  },
+  focus: {
+    vi: 'Miêu tả người và vật bằng tính từ い và な, hỏi cảm nhận với どう và どんな.',
+    en: 'Describe people and things with い-adjectives and な-adjectives, and ask for impressions with どう and どんな.'
+  },
   vocab: [
     {
       word: 'ハンサム [な]',
       partOfSpeech: 'adjective',
-      meaning: 'đẹp trai'
+      meaning: {
+        vi: 'đẹp trai',
+        en: 'handsome'
+      }
     },
     {
       word: 'きれい [な]',
       partOfSpeech: 'adjective',
-      meaning: 'đẹp (hoa, cảnh, chữ viết); sạch'
+      meaning: {
+        vi: 'đẹp (hoa, cảnh, chữ viết); sạch',
+        en: 'beautiful (flowers, scenery, handwriting); clean'
+      }
     },
     {
       word: '{静|しず}か [な]',
       partOfSpeech: 'adjective',
-      meaning: 'yên tĩnh'
+      meaning: {
+        vi: 'yên tĩnh',
+        en: 'quiet'
+      }
     },
     {
       word: 'にぎやか [な]',
       partOfSpeech: 'adjective',
-      meaning: 'náo nhiệt'
+      meaning: {
+        vi: 'náo nhiệt',
+        en: 'lively, bustling'
+      }
     },
     {
       word: '{有|ゆう}{名|めい} [な]',
       partOfSpeech: 'adjective',
-      meaning: 'nổi tiếng'
+      meaning: {
+        vi: 'nổi tiếng',
+        en: 'famous'
+      }
     },
     {
       word: '{親|しん}{切|せつ} [な]',
       partOfSpeech: 'adjective',
-      meaning: 'tốt bụng, chu đáo (không dùng cho người trong gia đình mình)'
+      meaning: {
+        vi: 'tốt bụng, chu đáo (không dùng cho người trong gia đình mình)',
+        en: 'kind, considerate (not used for your own family)'
+      }
     },
     {
       word: '{元|げん}{気|き} [な]',
       partOfSpeech: 'adjective',
-      meaning: 'khỏe, khỏe mạnh'
+      meaning: {
+        vi: 'khỏe, khỏe mạnh',
+        en: 'healthy, well'
+      }
     },
     {
       word: '{暇|ひま} [な]',
       partOfSpeech: 'adjective',
-      meaning: 'rảnh rỗi'
+      meaning: {
+        vi: 'rảnh rỗi',
+        en: 'free, not busy'
+      }
     },
     {
       word: '{便|べん}{利|り} [な]',
       partOfSpeech: 'adjective',
-      meaning: 'tiện lợi'
+      meaning: {
+        vi: 'tiện lợi',
+        en: 'convenient'
+      }
     },
     {
       word: 'すてき [な]',
       partOfSpeech: 'adjective',
-      meaning: 'đẹp, xinh (khen đồ vật, quần áo, người)'
+      meaning: {
+        vi: 'đẹp, xinh (khen đồ vật, quần áo, người)',
+        en: 'lovely, nice (praising things, clothes, people)'
+      }
     },
     {
       word: '{大|おお}きい',
       partOfSpeech: 'adjective',
-      meaning: 'to, lớn'
+      meaning: {
+        vi: 'to, lớn',
+        en: 'big, large'
+      }
     },
     {
       word: '{小|ちい}さい',
       partOfSpeech: 'adjective',
-      meaning: 'nhỏ, bé'
+      meaning: {
+        vi: 'nhỏ, bé',
+        en: 'small, little'
+      }
     },
     {
       word: '{新|あたら}しい',
       partOfSpeech: 'adjective',
-      meaning: 'mới; tươi (thức ăn)'
+      meaning: {
+        vi: 'mới; tươi (thức ăn)',
+        en: 'new; fresh (food)'
+      }
     },
     {
       word: '{古|ふる}い',
       partOfSpeech: 'adjective',
-      meaning: 'cũ (đồ vật, nhà cửa); cổ (thành phố, chùa); không dùng cho tuổi người'
+      meaning: {
+        vi: 'cũ (đồ vật, nhà cửa); cổ (thành phố, chùa); không dùng cho tuổi người',
+        en: "old (things, houses, cities, temples; not used for a person's age)"
+      }
     },
     {
       word: '{良|い}い',
       partOfSpeech: 'adjective',
-      meaning: 'tốt (cũng đọc よい)'
+      meaning: {
+        vi: 'tốt (cũng đọc よい)',
+        en: 'good (also read よい)'
+      }
     },
     {
       word: '{悪|わる}い',
       partOfSpeech: 'adjective',
-      meaning: 'xấu, tệ'
+      meaning: {
+        vi: 'xấu, tệ',
+        en: 'bad'
+      }
     },
     {
       word: '{暑|あつ}い',
       partOfSpeech: 'adjective',
-      meaning: 'nóng (thời tiết)'
+      meaning: {
+        vi: 'nóng (thời tiết)',
+        en: 'hot (weather)'
+      }
     },
     {
       word: '{熱|あつ}い',
       partOfSpeech: 'adjective',
-      meaning: 'nóng (đồ vật, đồ ăn uống)'
+      meaning: {
+        vi: 'nóng (đồ vật, đồ ăn uống)',
+        en: 'hot (things, food and drinks)'
+      }
     },
     {
       word: '{寒|さむ}い',
       partOfSpeech: 'adjective',
-      meaning: 'lạnh, rét (thời tiết)'
+      meaning: {
+        vi: 'lạnh, rét (thời tiết)',
+        en: 'cold (weather)'
+      }
     },
     {
       word: '{冷|つめ}たい',
       partOfSpeech: 'adjective',
-      meaning: 'lạnh (khi chạm vào hoặc ăn uống)'
+      meaning: {
+        vi: 'lạnh (khi chạm vào hoặc ăn uống)',
+        en: 'cold (to the touch, or food and drinks)'
+      }
     },
     {
       word: '{難|むずか}しい',
       partOfSpeech: 'adjective',
-      meaning: 'khó'
+      meaning: {
+        vi: 'khó',
+        en: 'difficult'
+      }
     },
     {
       word: '{易|やさ}しい',
       partOfSpeech: 'adjective',
-      meaning: 'dễ'
+      meaning: {
+        vi: 'dễ',
+        en: 'easy'
+      }
     },
     {
       word: '{高|たか}い',
       partOfSpeech: 'adjective',
-      meaning: 'cao (núi, tòa nhà); đắt'
+      meaning: {
+        vi: 'cao (núi, tòa nhà); đắt',
+        en: 'high, tall (mountains, buildings); expensive'
+      }
     },
     {
       word: '{安|やす}い',
       partOfSpeech: 'adjective',
-      meaning: 'rẻ'
+      meaning: {
+        vi: 'rẻ',
+        en: 'cheap, inexpensive'
+      }
     },
     {
       word: '{低|ひく}い',
       partOfSpeech: 'adjective',
-      meaning: 'thấp'
+      meaning: {
+        vi: 'thấp',
+        en: 'low'
+      }
     },
     {
       word: 'おもしろい',
       partOfSpeech: 'adjective',
-      meaning: 'thú vị, hay'
+      meaning: {
+        vi: 'thú vị, hay',
+        en: 'interesting'
+      }
     },
     {
       word: 'おいしい',
       partOfSpeech: 'adjective',
-      meaning: 'ngon'
+      meaning: {
+        vi: 'ngon',
+        en: 'delicious'
+      }
     },
     {
       word: '{忙|いそが}しい',
       partOfSpeech: 'adjective',
-      meaning: 'bận rộn, có nhiều việc phải làm'
+      meaning: {
+        vi: 'bận rộn, có nhiều việc phải làm',
+        en: 'busy, with a lot to do'
+      }
     },
     {
       word: '{楽|たの}しい',
       partOfSpeech: 'adjective',
-      meaning: 'vui'
+      meaning: {
+        vi: 'vui',
+        en: 'fun, enjoyable'
+      }
     },
     {
       word: '{白|しろ}い',
       partOfSpeech: 'adjective',
-      meaning: 'trắng'
+      meaning: {
+        vi: 'trắng',
+        en: 'white'
+      }
     },
     {
       word: '{黒|くろ}い',
       partOfSpeech: 'adjective',
-      meaning: 'đen'
+      meaning: {
+        vi: 'đen',
+        en: 'black'
+      }
     },
     {
       word: '{赤|あか}い',
       partOfSpeech: 'adjective',
-      meaning: 'đỏ'
+      meaning: {
+        vi: 'đỏ',
+        en: 'red'
+      }
     },
     {
       word: '{青|あお}い',
       partOfSpeech: 'adjective',
-      meaning: 'xanh da trời'
+      meaning: {
+        vi: 'xanh da trời',
+        en: 'blue'
+      }
     },
     {
       word: '{桜|さくら}',
       partOfSpeech: 'noun',
-      meaning: 'anh đào (hoa, cây)'
+      meaning: {
+        vi: 'anh đào (hoa, cây)',
+        en: 'cherry blossom, cherry tree'
+      }
     },
     {
       word: '{山|やま}',
       partOfSpeech: 'noun',
-      meaning: 'núi'
+      meaning: {
+        vi: 'núi',
+        en: 'mountain'
+      }
     },
     {
       word: '{町|まち}',
       partOfSpeech: 'noun',
-      meaning: 'thị trấn, thị xã, thành phố'
+      meaning: {
+        vi: 'thị trấn, thị xã, thành phố',
+        en: 'town, city'
+      }
     },
     {
       word: '{食|た}べ{物|もの}',
       partOfSpeech: 'noun',
-      meaning: 'đồ ăn'
+      meaning: {
+        vi: 'đồ ăn',
+        en: 'food'
+      }
     },
     {
       word: '{所|ところ}',
       partOfSpeech: 'noun',
-      meaning: 'nơi, chỗ'
+      meaning: {
+        vi: 'nơi, chỗ',
+        en: 'place'
+      }
     },
     {
       word: '{寮|りょう}',
       partOfSpeech: 'noun',
-      meaning: 'kí túc xá'
+      meaning: {
+        vi: 'kí túc xá',
+        en: 'dormitory'
+      }
     },
     {
       word: 'レストラン',
       partOfSpeech: 'noun',
-      meaning: 'restaurant - nhà hàng'
+      meaning: {
+        vi: 'restaurant - nhà hàng',
+        en: 'restaurant'
+      }
     },
     {
       word: '{生|せい}{活|かつ}',
       partOfSpeech: 'noun',
-      meaning: 'cuộc sống, sinh hoạt'
+      meaning: {
+        vi: 'cuộc sống, sinh hoạt',
+        en: 'life, daily living'
+      }
     },
     {
       word: 'お{仕|し}{事|ごと}',
       partOfSpeech: 'noun',
-      meaning: 'công việc (của người khác; của mình thì nói しごと; しごとをします: làm việc)'
+      meaning: {
+        vi: 'công việc (của người khác; của mình thì nói しごと; しごとをします: làm việc)',
+        en: "work, job (someone else's; for your own, say しごと; しごとをします: to work)"
+      }
     },
     {
       word: 'どう',
       partOfSpeech: 'adverb',
-      meaning: 'thế nào'
+      meaning: {
+        vi: 'thế nào',
+        en: 'how'
+      }
     },
     {
       word: 'どんな',
       partOfSpeech: 'determiner',
       meaningPartOfSpeech: 'adverb',
-      meaning: '~ như thế nào (+ danh từ)'
+      meaning: {
+        vi: '~ như thế nào (+ danh từ)',
+        en: 'what kind of ~ (+ noun)'
+      }
     },
     {
       word: 'とても',
       partOfSpeech: 'adverb',
-      meaning: 'rất, lắm'
+      meaning: {
+        vi: 'rất, lắm',
+        en: 'very'
+      }
     },
     {
       word: 'あまり',
       partOfSpeech: 'adverb',
-      meaning: 'không ~ lắm (dùng với thể phủ định)'
+      meaning: {
+        vi: 'không ~ lắm (dùng với thể phủ định)',
+        en: 'not very ~ (used with a negative)'
+      }
     },
     {
       word: 'そして',
       partOfSpeech: 'conjunction',
-      meaning: 'và (nối hai câu)'
+      meaning: {
+        vi: 'và (nối hai câu)',
+        en: 'and (connects two sentences)'
+      }
     }
   ],
   phrases: [
@@ -249,154 +397,263 @@ export const n5Lesson8: Lesson = {
       word: '〜が、〜',
       partOfSpeech: 'particle',
       meaningPartOfSpeech: 'conjunction',
-      meaning: '~, nhưng ~ (nối hai câu)'
+      meaning: {
+        vi: '~, nhưng ~ (nối hai câu)',
+        en: '~, but ~ (connects two sentences)'
+      }
     },
     {
       word: 'お{元|げん}{気|き}ですか？',
       partOfSpeech: 'expression',
-      meaning: 'Anh/Chị có khỏe không?'
+      meaning: {
+        vi: 'Anh/Chị có khỏe không?',
+        en: 'How are you?'
+      }
     },
     {
       word: 'そうですね。',
       partOfSpeech: 'expression',
-      meaning: 'Để tôi xem nào... (được hỏi, đang nghĩ câu trả lời)'
+      meaning: {
+        vi: 'Để tôi xem nào... (được hỏi, đang nghĩ câu trả lời)',
+        en: 'Let me see... (you were asked something and are thinking of an answer)'
+      }
     },
     {
       word: 'もう{一|いっ}{杯|ぱい}いかがですか？',
       partOfSpeech: 'expression',
-      meaning: 'Anh/Chị dùng thêm một chén/ly nữa nhé?'
+      meaning: {
+        vi: 'Anh/Chị dùng thêm một chén/ly nữa nhé?',
+        en: 'Would you like another cup/glass?'
+      }
     },
     {
       word: 'けっこうです。',
       partOfSpeech: 'expression',
-      meaning: 'Đủ rồi ạ. (từ chối khi được mời thêm)'
+      meaning: {
+        vi: 'Đủ rồi ạ. (từ chối khi được mời thêm)',
+        en: "I'm fine, thank you. (declining when offered more)"
+      }
     },
     {
       word: 'もう～ですね。',
       partOfSpeech: 'expression',
-      meaning: 'Đã ~ rồi nhỉ. / Đã ~ rồi, đúng không?'
+      meaning: {
+        vi: 'Đã ~ rồi nhỉ. / Đã ~ rồi, đúng không?',
+        en: "It's already ~, isn't it?"
+      }
     },
     {
       word: 'そろそろ{失|しつ}{礼|れい}します。',
       partOfSpeech: 'expression',
-      meaning: 'Cũng đến lúc tôi phải xin phép về rồi ạ.'
+      meaning: {
+        vi: 'Cũng đến lúc tôi phải xin phép về rồi ạ.',
+        en: 'I should be going now.'
+      }
     },
     {
       word: 'いいえ。',
       partOfSpeech: 'interjection',
       meaningPartOfSpeech: 'expression',
-      meaning: 'Không có gì. / Không sao cả. (đáp ngắn gọn)'
+      meaning: {
+        vi: 'Không có gì. / Không sao cả. (đáp ngắn gọn)',
+        en: "You're welcome. / Not at all. (a short reply)"
+      }
     },
     {
       word: 'またいらっしゃってください。',
       partOfSpeech: 'expression',
-      meaning: 'Lần sau anh/chị lại đến chơi nhé.'
+      meaning: {
+        vi: 'Lần sau anh/chị lại đến chơi nhé.',
+        en: 'Please come again.'
+      }
     }
   ],
   conversation: [
     {
       id: 'conv-lesson8-life-in-osaka',
-      title: 'Cuộc sống ở Osaka',
+      title: {
+        vi: 'Cuộc sống ở Osaka',
+        en: 'Life in Osaka'
+      },
       speakers: [
-        { id: 'yuki', name: 'ユキ', gender: 'female' },
-        { id: 'ken', name: 'ケン', gender: 'male' }
+        {
+          id: 'yuki',
+          name: 'ユキ',
+          gender: 'female'
+        },
+        {
+          id: 'ken',
+          name: 'ケン',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'yuki',
           ja: 'ケンさん、{大|おお}{阪|さか}の{生|せい}{活|かつ}はどうですか？',
-          meaning: 'Ken, cuộc sống ở Osaka thế nào?'
+          meaning: {
+            vi: 'Ken, cuộc sống ở Osaka thế nào?',
+            en: 'Ken, how is life in Osaka?'
+          }
         },
         {
           speakerId: 'ken',
           ja: 'そうですね。{仕|し}{事|ごと}は{難|むずか}しいですが、{毎|まい}{日|にち}{楽|たの}しいです。',
-          meaning: 'Ừm... Công việc khó nhưng ngày nào cũng vui.'
+          meaning: {
+            vi: 'Ừm... Công việc khó nhưng ngày nào cũng vui.',
+            en: 'Well... My work is difficult, but every day is fun.'
+          }
         },
         {
           speakerId: 'yuki',
           ja: '{大|おお}{阪|さか}はどんな{町|まち}ですか？',
-          meaning: 'Osaka là thành phố như thế nào?'
+          meaning: {
+            vi: 'Osaka là thành phố như thế nào?',
+            en: 'What kind of city is Osaka?'
+          }
         },
         {
           speakerId: 'ken',
           ja: 'とてもにぎやかな{町|まち}です。そして、{食|た}べ{物|もの}もおいしいです。',
-          meaning: 'Là thành phố rất náo nhiệt. Đồ ăn cũng ngon nữa.'
+          meaning: {
+            vi: 'Là thành phố rất náo nhiệt. Đồ ăn cũng ngon nữa.',
+            en: "It's a very lively city. And the food is good too."
+          }
         },
         {
           speakerId: 'yuki',
           ja: '{食|た}べ{物|もの}は{高|たか}いですか？',
-          meaning: 'Đồ ăn có đắt không?'
+          meaning: {
+            vi: 'Đồ ăn có đắt không?',
+            en: 'Is the food expensive?'
+          }
         },
         {
           speakerId: 'ken',
           ja: 'いいえ、あまり{高|たか}くないです。',
-          meaning: 'Không, không đắt lắm.'
+          meaning: {
+            vi: 'Không, không đắt lắm.',
+            en: "No, it's not very expensive."
+          }
         },
         {
           speakerId: 'yuki',
           ja: 'いい{所|ところ}ですね。',
-          meaning: 'Chỗ đó thích nhỉ.'
+          meaning: {
+            vi: 'Chỗ đó thích nhỉ.',
+            en: 'It sounds like a nice place.'
+          }
         }
       ]
     },
     {
       id: 'conv-lesson8-tea',
-      title: 'Mời trà',
+      title: {
+        vi: 'Mời trà',
+        en: 'Offering tea'
+      },
       speakers: [
-        { id: 'mai', name: 'マイ', gender: 'female' },
-        { id: 'alex', name: 'アレックス', gender: 'male' }
+        {
+          id: 'mai',
+          name: 'マイ',
+          gender: 'female'
+        },
+        {
+          id: 'alex',
+          name: 'アレックス',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'mai',
           ja: 'お{茶|ちゃ}、もう{一|いっ}{杯|ぱい}いかがですか？',
-          meaning: 'Anh dùng thêm một chén trà nữa nhé?'
+          meaning: {
+            vi: 'Anh dùng thêm một chén trà nữa nhé?',
+            en: 'Would you like another cup of tea?'
+          }
         },
         {
           speakerId: 'alex',
           ja: 'ありがとうございます。いただきます。',
-          meaning: 'Cảm ơn chị. Cho tôi xin.'
+          meaning: {
+            vi: 'Cảm ơn chị. Cho tôi xin.',
+            en: 'Thank you. Yes, please.'
+          }
         },
         {
           speakerId: 'mai',
           ja: 'パンはいかがですか？',
-          meaning: 'Anh dùng bánh mì nhé?'
+          meaning: {
+            vi: 'Anh dùng bánh mì nhé?',
+            en: 'Would you like some bread?'
+          }
         },
         {
           speakerId: 'alex',
           ja: 'いいえ、けっこうです。',
-          meaning: 'Không, đủ rồi ạ.'
+          meaning: {
+            vi: 'Không, đủ rồi ạ.',
+            en: "No, I'm fine, thank you."
+          }
         }
       ]
     },
     {
       id: 'conv-lesson8-leaving',
-      title: 'Đã đến lúc về',
+      title: {
+        vi: 'Đã đến lúc về',
+        en: 'Time to leave'
+      },
       speakers: [
-        { id: 'lin', name: 'リン', gender: 'female' },
-        { id: 'ken', name: 'ケン', gender: 'male' },
-        { id: 'yuki', name: 'ユキ', gender: 'female' }
+        {
+          id: 'lin',
+          name: 'リン',
+          gender: 'female'
+        },
+        {
+          id: 'ken',
+          name: 'ケン',
+          gender: 'male'
+        },
+        {
+          id: 'yuki',
+          name: 'ユキ',
+          gender: 'female'
+        }
       ],
       lines: [
         {
           speakerId: 'lin',
           ja: 'あ、もう{９時|くじ}ですね。',
-          meaning: 'Ồ, đã 9 giờ rồi nhỉ.'
+          meaning: {
+            vi: 'Ồ, đã 9 giờ rồi nhỉ.',
+            en: "Oh, it's already 9 o'clock."
+          }
         },
         {
           speakerId: 'ken',
           ja: 'そうですね。そろそろ{失|しつ}{礼|れい}します。',
-          meaning: 'Ừ nhỉ. Cũng đến lúc tôi phải xin phép về rồi ạ.'
+          meaning: {
+            vi: 'Ừ nhỉ. Cũng đến lúc tôi phải xin phép về rồi ạ.',
+            en: 'So it is. I should be going now.'
+          }
         },
         {
           speakerId: 'lin',
           ja: 'ごちそうさまでした。ありがとうございました。',
-          meaning: 'Bữa ăn ngon lắm. Cảm ơn bạn nhiều nhé.'
+          meaning: {
+            vi: 'Bữa ăn ngon lắm. Cảm ơn bạn nhiều nhé.',
+            en: 'The meal was delicious. Thank you very much.'
+          }
         },
         {
           speakerId: 'yuki',
           ja: 'いいえ。またいらっしゃってください。',
-          meaning: 'Không có gì. Lần sau lại đến chơi nhé.'
+          meaning: {
+            vi: 'Không có gì. Lần sau lại đến chơi nhé.',
+            en: "You're welcome. Please come again."
+          }
         }
       ]
     }
@@ -405,23 +662,47 @@ export const n5Lesson8: Lesson = {
     {
       pattern: 'N は い-adj / な-adj です',
       flashcardSentences: [
-        { ja: 'この{町|まち}は{静|しず}かです。', meaning: 'Thị trấn này yên tĩnh.' },
-        { ja: 'このかばんは{高|たか}いです。', meaning: 'Cái túi này đắt.' },
+        {
+          ja: 'この{町|まち}は{静|しず}かです。',
+          meaning: {
+            vi: 'Thị trấn này yên tĩnh.',
+            en: 'This town is quiet.'
+          }
+        },
+        {
+          ja: 'このかばんは{高|たか}いです。',
+          meaning: {
+            vi: 'Cái túi này đắt.',
+            en: 'This bag is expensive.'
+          }
+        },
         {
           ja: '{今日|きょう}は{寒|さむ}くないです。',
-          meaning: 'Hôm nay trời không lạnh.'
+          meaning: {
+            vi: 'Hôm nay trời không lạnh.',
+            en: 'It is not cold today.'
+          }
         },
         {
           ja: 'あの{店|みせ}は{有|ゆう}{名|めい}じゃありません。',
-          meaning: 'Cửa hàng kia không nổi tiếng.'
+          meaning: {
+            vi: 'Cửa hàng kia không nổi tiếng.',
+            en: 'That shop over there is not famous.'
+          }
         },
         {
           ja: 'その{映|えい}{画|が}はおもしろいですか？',
-          meaning: 'Bộ phim đó có hay không?'
+          meaning: {
+            vi: 'Bộ phim đó có hay không?',
+            en: 'Is that movie interesting?'
+          }
         },
         {
           ja: 'いいえ、あまりおもしろくないです。',
-          meaning: 'Không, không hay lắm. (trả lời câu "Bộ phim đó có hay không?")'
+          meaning: {
+            vi: 'Không, không hay lắm. (trả lời câu "Bộ phim đó có hay không?")',
+            en: 'No, it is not very interesting. (answer to "Is that movie interesting?")'
+          }
         }
       ],
       clozes: [
@@ -430,68 +711,126 @@ export const n5Lesson8: Lesson = {
           answer: 'おもしろくないです',
           after: '。',
           distractors: ['おもしろいです', 'おもしろじゃありません', 'おもしろいじゃありません'],
-          meaning: 'Quyển sách này không hay.'
+          meaning: {
+            vi: 'Quyển sách này không hay.',
+            en: 'This book is not interesting.'
+          }
         },
         {
           before: 'あそこは',
           answer: '{静|しず}かじゃありません',
           after: '。',
           distractors: ['{静|しず}かです', '{静|しず}かくないです', '{静|しず}かなじゃありません'],
-          meaning: 'Chỗ kia không yên tĩnh.'
+          meaning: {
+            vi: 'Chỗ kia không yên tĩnh.',
+            en: 'That place over there is not quiet.'
+          }
         },
         {
           before: '「{大|おお}{阪|さか}はにぎやかですか？」「はい、',
           answer: 'にぎやかです',
           after: '。」',
           distractors: ['にぎやかいです', 'にぎやかなです', 'にぎやかじゃありません'],
-          meaning: 'Osaka có náo nhiệt không? - Có, náo nhiệt.'
+          meaning: {
+            vi: 'Osaka có náo nhiệt không? - Có, náo nhiệt.',
+            en: 'Is Osaka lively? - Yes, it is.'
+          }
         }
       ],
-      title: 'Tính từ làm vị ngữ',
-      explanation:
-        'Tính từ い giữ い trước です, tính từ な bỏ な trước です. Phủ định: tính từ な bỏ な rồi thêm じゃ ありません (văn viết, trang trọng: では ありません), tính từ い bỏ い cuối rồi thêm くないです (いい → よくないです). きれい và {有|ゆう}{名|めい} có âm い ở cuối nhưng là tính từ な: きれいじゃ ありません, きれいな {花|はな}.',
+      title: {
+        vi: 'Tính từ làm vị ngữ',
+        en: 'Adjectives at the end of a sentence'
+      },
+      explanation: {
+        vi: 'Tính từ い giữ い trước です, tính từ な bỏ な trước です. Phủ định: tính từ な bỏ な rồi thêm じゃ ありません (văn viết, trang trọng: では ありません), tính từ い bỏ い cuối rồi thêm くないです (いい → よくないです). きれい và {有|ゆう}{名|めい} có âm い ở cuối nhưng là tính từ な: きれいじゃ ありません, きれいな {花|はな}.',
+        en: 'Before です, い-adjectives keep い and な-adjectives drop な. To make them negative, drop the な of a な-adjective and add じゃ ありません (では ありません in formal writing), or drop the final い of an い-adjective and add くないです (いい → よくないです). きれい and {有|ゆう}{名|めい} end in an い sound but are な-adjectives: きれいじゃ ありません, きれいな {花|はな}.'
+      },
       examples: [
-        { ja: '{富|ふ}{士|じ}{山|さん}は{高|たか}いです。', meaning: 'Núi Phú Sĩ cao.' },
+        {
+          ja: '{富|ふ}{士|じ}{山|さん}は{高|たか}いです。',
+          meaning: {
+            vi: 'Núi Phú Sĩ cao.',
+            en: 'Mt. Fuji is high.'
+          }
+        },
         {
           ja: 'ワット{先|せん}{生|せい}は{親|しん}{切|せつ}です。',
-          meaning: 'Thầy Watt tốt bụng.'
+          meaning: {
+            vi: 'Thầy Watt tốt bụng.',
+            en: 'Mr. Watt is kind.'
+          }
         },
-        { ja: 'あそこは{静|しず}かじゃありません。', meaning: 'Chỗ kia không yên tĩnh.' },
+        {
+          ja: 'あそこは{静|しず}かじゃありません。',
+          meaning: {
+            vi: 'Chỗ kia không yên tĩnh.',
+            en: 'That place over there is not quiet.'
+          }
+        },
         {
           ja: 'この{本|ほん}はおもしろくないです。',
-          meaning: 'Quyển sách này không hay.'
+          meaning: {
+            vi: 'Quyển sách này không hay.',
+            en: 'This book is not interesting.'
+          }
         }
       ],
       answers: {
-        explanation:
-          'Thêm か để hỏi. Trả lời bằng chính tính từ: はい、～です hoặc いいえ、～じゃ ありません / ～くないです, không dùng そうです hay ちがいます.',
+        explanation: {
+          vi: 'Thêm か để hỏi. Trả lời bằng chính tính từ: はい、～です hoặc いいえ、～じゃ ありません / ～くないです, không dùng そうです hay ちがいます.',
+          en: 'Add か to ask a question. Answer with the adjective itself: はい、～です or いいえ、～じゃ ありません / ～くないです. Do not use そうです or ちがいます.'
+        },
         examples: [
           {
             ja: '{大|おお}{阪|さか}はにぎやかですか？',
-            meaning: 'Osaka có náo nhiệt không?',
+            meaning: {
+              vi: 'Osaka có náo nhiệt không?',
+              en: 'Is Osaka lively?'
+            },
 
             dialogueGroup: 'qa-8-1-1',
-            speaker: { name: 'リン', gender: 'female' }
+            speaker: {
+              name: 'リン',
+              gender: 'female'
+            }
           },
           {
             ja: 'はい、にぎやかです。',
-            meaning: 'Có, náo nhiệt.',
+            meaning: {
+              vi: 'Có, náo nhiệt.',
+              en: 'Yes, it is lively.'
+            },
             dialogueGroup: 'qa-8-1-1',
-            speaker: { name: '山田', gender: 'male' }
+            speaker: {
+              name: '山田',
+              gender: 'male'
+            }
           },
           {
             ja: '{東|とう}{京|きょう}は{静|しず}かですか？',
-            meaning: 'Tokyo có yên tĩnh không?',
+            meaning: {
+              vi: 'Tokyo có yên tĩnh không?',
+              en: 'Is Tokyo quiet?'
+            },
 
             dialogueGroup: 'qa-8-1-2',
-            speaker: { name: 'トム', gender: 'male' }
+            speaker: {
+              name: 'トム',
+              gender: 'male'
+            }
           },
           {
             ja: 'いいえ、{静|しず}かじゃありません。',
-            meaning: 'Không, không yên tĩnh.',
+            meaning: {
+              vi: 'Không, không yên tĩnh.',
+              en: 'No, it is not quiet.'
+            },
 
             dialogueGroup: 'qa-8-1-2',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           }
         ]
       }
@@ -501,11 +840,17 @@ export const n5Lesson8: Lesson = {
       flashcardSentences: [
         {
           ja: '{京|きょう}{都|と}は{古|ふる}い{町|まち}です。',
-          meaning: 'Kyoto là một thành phố cổ.'
+          meaning: {
+            vi: 'Kyoto là một thành phố cổ.',
+            en: 'Kyoto is an old city.'
+          }
         },
         {
           ja: '{富|ふ}{士|じ}{山|さん}は{有|ゆう}{名|めい}な{山|やま}です。',
-          meaning: 'Núi Phú Sĩ là ngọn núi nổi tiếng.'
+          meaning: {
+            vi: 'Núi Phú Sĩ là ngọn núi nổi tiếng.',
+            en: 'Mt. Fuji is a famous mountain.'
+          }
         }
       ],
       clozes: [
@@ -514,42 +859,68 @@ export const n5Lesson8: Lesson = {
           answer: 'な',
           after: '{花|はな}です。',
           distractors: ['の', 'い', 'で'],
-          meaning: 'Hoa anh đào là loài hoa đẹp.'
+          meaning: {
+            vi: 'Hoa anh đào là loài hoa đẹp.',
+            en: 'Cherry blossoms are beautiful flowers.'
+          }
         },
         {
           before: '{富|ふ}{士|じ}{山|さん}は',
           answer: '{高|たか}い',
           after: '{山|やま}です。',
           distractors: ['{高|たか}いな', '{高|たか}な', '{高|たか}くない'],
-          meaning: 'Núi Phú Sĩ là ngọn núi cao.'
+          meaning: {
+            vi: 'Núi Phú Sĩ là ngọn núi cao.',
+            en: 'Mt. Fuji is a high mountain.'
+          }
         },
         {
           before: 'ワット{先|せん}{生|せい}は',
           answer: '{親|しん}{切|せつ}な',
           after: '{先|せん}{生|せい}です。',
           distractors: ['{親|しん}{切|せつ}', '{親|しん}{切|せつ}の', '{親|しん}{切|せつ}い'],
-          meaning: 'Thầy Watt là thầy giáo tốt bụng.'
+          meaning: {
+            vi: 'Thầy Watt là thầy giáo tốt bụng.',
+            en: 'Mr. Watt is a kind teacher.'
+          }
         }
       ],
-      title: 'Tính từ đứng trước danh từ',
-      explanation:
-        'Đặt tính từ ngay trước danh từ. Tính từ な giữ な, tính từ い giữ い, không thêm trợ từ.',
+      title: {
+        vi: 'Tính từ đứng trước danh từ',
+        en: 'Adjectives before nouns'
+      },
+      explanation: {
+        vi: 'Đặt tính từ ngay trước danh từ. Tính từ な giữ な, tính từ い giữ い, không thêm trợ từ.',
+        en: 'Put the adjective right before the noun. な-adjectives keep な and い-adjectives keep い, with no particle in between.'
+      },
       examples: [
         {
           ja: '{桜|さくら}はきれいな{花|はな}です。',
-          meaning: 'Hoa anh đào là loài hoa đẹp.'
+          meaning: {
+            vi: 'Hoa anh đào là loài hoa đẹp.',
+            en: 'Cherry blossoms are beautiful flowers.'
+          }
         },
         {
           ja: '{富|ふ}{士|じ}{山|さん}は{高|たか}い{山|やま}です。',
-          meaning: 'Núi Phú Sĩ là ngọn núi cao.'
+          meaning: {
+            vi: 'Núi Phú Sĩ là ngọn núi cao.',
+            en: 'Mt. Fuji is a high mountain.'
+          }
         },
         {
           ja: 'きのう、おもしろい{映|えい}{画|が}を{見|み}ました。',
-          meaning: 'Hôm qua tôi xem một bộ phim hay.'
+          meaning: {
+            vi: 'Hôm qua tôi xem một bộ phim hay.',
+            en: 'I watched an interesting movie yesterday.'
+          }
         },
         {
           ja: 'ワット{先|せん}{生|せい}は{親|しん}{切|せつ}な{先|せん}{生|せい}です。',
-          meaning: 'Thầy Watt là thầy giáo tốt bụng.'
+          meaning: {
+            vi: 'Thầy Watt là thầy giáo tốt bụng.',
+            en: 'Mr. Watt is a kind teacher.'
+          }
         }
       ]
     },
@@ -558,7 +929,10 @@ export const n5Lesson8: Lesson = {
       flashcardSentences: [
         {
           ja: 'この{部|へ}{屋|や}は{小|ちい}さいですが、きれいです。',
-          meaning: 'Phòng này nhỏ nhưng sạch.'
+          meaning: {
+            vi: 'Phòng này nhỏ nhưng sạch.',
+            en: 'This room is small, but clean.'
+          }
         }
       ],
       clozes: [
@@ -567,34 +941,54 @@ export const n5Lesson8: Lesson = {
           answer: 'が',
           after: '、{高|たか}いです。',
           distractors: ['から', 'と', 'も'],
-          meaning: 'Đồ ăn Nhật ngon nhưng đắt.'
+          meaning: {
+            vi: 'Đồ ăn Nhật ngon nhưng đắt.',
+            en: 'Japanese food is delicious, but expensive.'
+          }
         },
         {
           before: '{寮|りょう}は{古|ふる}いです',
           answer: 'が',
           after: '、{便|べん}{利|り}です。',
           distractors: ['から', 'と', 'も'],
-          meaning: 'Kí túc xá cũ nhưng tiện lợi.'
+          meaning: {
+            vi: 'Kí túc xá cũ nhưng tiện lợi.',
+            en: 'The dormitory is old, but convenient.'
+          }
         },
         {
           before: '{仕|し}{事|ごと}は{忙|いそが}しいです',
           answer: 'が',
           after: '、おもしろいです。',
           distractors: ['から', 'と', 'も'],
-          meaning: 'Công việc bận nhưng thú vị.'
+          meaning: {
+            vi: 'Công việc bận nhưng thú vị.',
+            en: 'Work is busy, but interesting.'
+          }
         }
       ],
-      title: 'Tương phản với が',
-      explanation:
-        'が nối hai câu có ý trái nhau, nghĩa là "nhưng": một vế nêu điểm tốt, vế kia nêu điểm không tốt. が này đứng sau cả một câu (sau です, ます). Còn が ở bài 9 đứng ngay sau danh từ, là một trợ từ khác.',
+      title: {
+        vi: 'Tương phản với が',
+        en: 'Contrast with が'
+      },
+      explanation: {
+        vi: 'が nối hai câu có ý trái nhau, nghĩa là "nhưng": một vế nêu điểm tốt, vế kia nêu điểm không tốt. が này đứng sau cả một câu (sau です, ます). Còn が ở bài 9 đứng ngay sau danh từ, là một trợ từ khác.',
+        en: 'が connects two sentences with contrasting ideas and means "but": one side gives a good point and the other a bad point. This が comes after a whole sentence (after です or ます). The が in lesson 9 comes right after a noun and is a different particle.'
+      },
       examples: [
         {
           ja: '{日|に}{本|ほん}の{食|た}べ{物|もの}はおいしいですが、{高|たか}いです。',
-          meaning: 'Đồ ăn Nhật ngon nhưng đắt.'
+          meaning: {
+            vi: 'Đồ ăn Nhật ngon nhưng đắt.',
+            en: 'Japanese food is delicious, but expensive.'
+          }
         },
         {
           ja: '{寮|りょう}は{古|ふる}いですが、{便|べん}{利|り}です。',
-          meaning: 'Kí túc xá cũ nhưng tiện lợi.'
+          meaning: {
+            vi: 'Kí túc xá cũ nhưng tiện lợi.',
+            en: 'The dormitory is old, but convenient.'
+          }
         }
       ]
     },
@@ -603,11 +997,17 @@ export const n5Lesson8: Lesson = {
       flashcardSentences: [
         {
           ja: 'この{本|ほん}はあまりおもしろくないです。',
-          meaning: 'Cuốn sách này không thú vị lắm.'
+          meaning: {
+            vi: 'Cuốn sách này không thú vị lắm.',
+            en: 'This book is not very interesting.'
+          }
         },
         {
           ja: 'この{本|ほん}はとてもおもしろいです。',
-          meaning: 'Cuốn sách này rất thú vị.'
+          meaning: {
+            vi: 'Cuốn sách này rất thú vị.',
+            en: 'This book is very interesting.'
+          }
         }
       ],
       clozes: [
@@ -616,42 +1016,68 @@ export const n5Lesson8: Lesson = {
           answer: 'とても',
           after: '{寒|さむ}いです。',
           distractors: ['あまり', 'ちょっと', 'いつも'],
-          meaning: 'Bắc Kinh rất lạnh.'
+          meaning: {
+            vi: 'Bắc Kinh rất lạnh.',
+            en: 'Beijing is very cold.'
+          }
         },
         {
           before: '{上|シャン}{海|ハイ}は',
           answer: 'あまり',
           after: '{寒|さむ}くないです。',
           distractors: ['とても', 'ちょっと', 'いつも'],
-          meaning: 'Thượng Hải không lạnh lắm.'
+          meaning: {
+            vi: 'Thượng Hải không lạnh lắm.',
+            en: 'Shanghai is not very cold.'
+          }
         },
         {
           before: 'この{町|まち}はあまり',
           answer: 'にぎやかじゃありません',
           after: '。',
           distractors: ['にぎやかです', 'にぎやかくないです', 'にぎやかなじゃありません'],
-          meaning: 'Thị trấn này không náo nhiệt lắm.'
+          meaning: {
+            vi: 'Thị trấn này không náo nhiệt lắm.',
+            en: 'This town is not very lively.'
+          }
         }
       ],
-      title: 'Mức độ: とても và あまり',
-      explanation:
-        'Cả hai đứng trước tính từ. とても nghĩa "rất" trong câu khẳng định. あまり nghĩa "không ~ lắm" và phải đi với vị ngữ phủ định.',
+      title: {
+        vi: 'Mức độ: とても và あまり',
+        en: 'Degree: とても and あまり'
+      },
+      explanation: {
+        vi: 'Cả hai đứng trước tính từ. とても nghĩa "rất" trong câu khẳng định. あまり nghĩa "không ~ lắm" và phải đi với vị ngữ phủ định.',
+        en: 'Both come before an adjective. とても means "very" in affirmative sentences. あまり means "not very" and must go with a negative ending.'
+      },
       examples: [
         {
           ja: '{北|ペ}{京|キン}はとても{寒|さむ}いです。',
-          meaning: 'Bắc Kinh rất lạnh.'
+          meaning: {
+            vi: 'Bắc Kinh rất lạnh.',
+            en: 'Beijing is very cold.'
+          }
         },
         {
           ja: 'これはとても{有|ゆう}{名|めい}な{映|えい}{画|が}です。',
-          meaning: 'Đây là bộ phim rất nổi tiếng.'
+          meaning: {
+            vi: 'Đây là bộ phim rất nổi tiếng.',
+            en: 'This is a very famous movie.'
+          }
         },
         {
           ja: '{上|シャン}{海|ハイ}はあまり{寒|さむ}くないです。',
-          meaning: 'Thượng Hải không lạnh lắm.'
+          meaning: {
+            vi: 'Thượng Hải không lạnh lắm.',
+            en: 'Shanghai is not very cold.'
+          }
         },
         {
           ja: 'さくら{大|だい}{学|がく}はあまり{有|ゆう}{名|めい}な{大|だい}{学|がく}じゃありません。',
-          meaning: 'Trường Đại học Sakura không phải trường nổi tiếng lắm.'
+          meaning: {
+            vi: 'Trường Đại học Sakura không phải trường nổi tiếng lắm.',
+            en: 'Sakura University is not a very famous university.'
+          }
         }
       ]
     },
@@ -660,11 +1086,17 @@ export const n5Lesson8: Lesson = {
       flashcardSentences: [
         {
           ja: '{新|あたら}しいかばんはどうですか？',
-          meaning: 'Cái túi mới thế nào? (hỏi thân thiện, không quá trang trọng)'
+          meaning: {
+            vi: 'Cái túi mới thế nào? (hỏi thân thiện, không quá trang trọng)',
+            en: 'How is your new bag? (friendly, not very formal)'
+          }
         },
         {
           ja: 'とても{便|べん}{利|り}です。',
-          meaning: 'Rất tiện lợi. (trả lời câu "Cái túi mới thế nào?")'
+          meaning: {
+            vi: 'Rất tiện lợi. (trả lời câu "Cái túi mới thế nào?")',
+            en: 'It\'s very convenient. (answer to "How is your new bag?")'
+          }
         }
       ],
       clozes: [
@@ -673,58 +1105,98 @@ export const n5Lesson8: Lesson = {
           answer: 'どう',
           after: 'ですか？',
           distractors: ['どんな', 'どれ', 'どこ'],
-          meaning: 'Công việc thế nào?'
+          meaning: {
+            vi: 'Công việc thế nào?',
+            en: 'How is your work?'
+          }
         },
         {
           before: '{日|に}{本|ほん}の{生|せい}{活|かつ}は',
           answer: 'どう',
           after: 'ですか？',
           distractors: ['どんな', 'どれ', 'どこ'],
-          meaning: 'Cuộc sống ở Nhật thế nào?'
+          meaning: {
+            vi: 'Cuộc sống ở Nhật thế nào?',
+            en: 'How is life in Japan?'
+          }
         },
         {
           before: '{寮|りょう}は',
           answer: 'どう',
           after: 'ですか？',
           distractors: ['どんな', 'どれ', 'どこ'],
-          meaning: 'Kí túc xá thế nào?'
+          meaning: {
+            vi: 'Kí túc xá thế nào?',
+            en: 'How is the dormitory?'
+          }
         }
       ],
-      title: 'Hỏi thế nào (どう)',
-      explanation:
-        'どう hỏi cảm nhận hoặc ý kiến về điều đã trải nghiệm, nơi đã đến, hoặc người đã gặp. いかがですか là cách nói lịch sự của どうですか ("thế nào?"). Khi đưa đồ ăn thức uống hoặc rủ ai, chính câu này trở thành lời mời ("... nhé?"): もう {一|いっ}{杯|ぱい} いかがですか. Muốn từ chối đồ ăn thức uống thì đáp いいえ、けっこうです (đủ rồi). Từ chối lời rủ thì nói ちょっと…… (bài 6).',
+      title: {
+        vi: 'Hỏi thế nào (どう)',
+        en: 'Asking how something is (どう)'
+      },
+      explanation: {
+        vi: 'どう hỏi cảm nhận hoặc ý kiến về điều đã trải nghiệm, nơi đã đến, hoặc người đã gặp. いかがですか là cách nói lịch sự của どうですか ("thế nào?"). Khi đưa đồ ăn thức uống hoặc rủ ai, chính câu này trở thành lời mời ("... nhé?"): もう {一|いっ}{杯|ぱい} いかがですか. Muốn từ chối đồ ăn thức uống thì đáp いいえ、けっこうです (đủ rồi). Từ chối lời rủ thì nói ちょっと…… (bài 6).',
+        en: 'どう asks for someone\'s impression or opinion of something they have experienced, a place they have been to, or a person they have met. いかがですか is the polite way to say どうですか ("how is it?"). When you offer food or drink or invite someone, the same phrase becomes an offer ("would you like ...?"): もう {一|いっ}{杯|ぱい} いかがですか. To turn down food or drink, say いいえ、けっこうです (no, I\'m fine). To turn down an invitation, say ちょっと…… (lesson 6).'
+      },
       examples: [],
       answers: {
-        explanation:
-          'Trả lời bằng tính từ hoặc câu ngắn. そうですね có thể dùng để suy nghĩ trước khi trả lời ("ừm..."), khác với bài 5, nơi そうですね là đồng ý.',
+        explanation: {
+          vi: 'Trả lời bằng tính từ hoặc câu ngắn. そうですね có thể dùng để suy nghĩ trước khi trả lời ("ừm..."), khác với bài 5, nơi そうですね là đồng ý.',
+          en: 'Answer with an adjective or a short sentence. You can say そうですね while you think about your answer ("well..."). In lesson 5, そうですね was used to agree.'
+        },
         examples: [
           {
             ja: 'お{仕|し}{事|ごと}はどうですか？',
-            meaning: 'Công việc thế nào?',
+            meaning: {
+              vi: 'Công việc thế nào?',
+              en: 'How is your work?'
+            },
 
             dialogueGroup: 'qa-8-5-1',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           },
           {
             ja: 'そうですね。{忙|いそが}しいですが、おもしろいです。',
-            meaning: 'Ừm... Bận rộn nhưng thú vị.',
+            meaning: {
+              vi: 'Ừm... Bận rộn nhưng thú vị.',
+              en: "Well... It's busy, but interesting."
+            },
 
             dialogueGroup: 'qa-8-5-1',
-            speaker: { name: 'ミラー', gender: 'male' }
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
           },
           {
             ja: '{日|に}{本|ほん}の{生|せい}{活|かつ}はどうですか？',
-            meaning: 'Cuộc sống ở Nhật thế nào?',
+            meaning: {
+              vi: 'Cuộc sống ở Nhật thế nào?',
+              en: 'How is life in Japan?'
+            },
 
             dialogueGroup: 'qa-8-5-2',
-            speaker: { name: '山田', gender: 'male' }
+            speaker: {
+              name: '山田',
+              gender: 'male'
+            }
           },
           {
             ja: '{楽|たの}しいです。',
-            meaning: 'Vui ạ.',
+            meaning: {
+              vi: 'Vui ạ.',
+              en: "It's fun."
+            },
 
             dialogueGroup: 'qa-8-5-2',
-            speaker: { name: 'マリア', gender: 'female' }
+            speaker: {
+              name: 'マリア',
+              gender: 'female'
+            }
           }
         ]
       }
@@ -734,11 +1206,17 @@ export const n5Lesson8: Lesson = {
       flashcardSentences: [
         {
           ja: '{東|とう}{京|きょう}はどんな{町|まち}ですか？',
-          meaning: 'Tokyo là thành phố như thế nào?'
+          meaning: {
+            vi: 'Tokyo là thành phố như thế nào?',
+            en: 'What kind of city is Tokyo?'
+          }
         },
         {
           ja: 'にぎやかな{町|まち}です。',
-          meaning: 'Là một thành phố náo nhiệt. (trả lời câu "Tokyo là thành phố như thế nào?")'
+          meaning: {
+            vi: 'Là một thành phố náo nhiệt. (trả lời câu "Tokyo là thành phố như thế nào?")',
+            en: 'It\'s a lively city. (answer to "What kind of city is Tokyo?")'
+          }
         }
       ],
       clozes: [
@@ -747,56 +1225,94 @@ export const n5Lesson8: Lesson = {
           answer: 'どんな',
           after: '{町|まち}ですか？',
           distractors: ['どう', 'どれ', 'どの'],
-          meaning: 'Nara là thành phố như thế nào?'
+          meaning: {
+            vi: 'Nara là thành phố như thế nào?',
+            en: 'What kind of city is Nara?'
+          }
         },
         {
           before: 'ワット{先|せん}{生|せい}は',
           answer: 'どんな',
           after: '{先|せん}{生|せい}ですか？',
           distractors: ['どう', 'どれ', 'どの'],
-          meaning: 'Thầy Watt là thầy giáo như thế nào?'
+          meaning: {
+            vi: 'Thầy Watt là thầy giáo như thế nào?',
+            en: 'What kind of teacher is Mr. Watt?'
+          }
         },
         {
           before: '「{奈|な}{良|ら}はどんな{町|まち}ですか？」「',
           answer: '{古|ふる}い',
           after: '{町|まち}です。」',
           distractors: ['{古|ふる}いな', '{古|ふる}な', '{古|ふる}くない'],
-          meaning: 'Nara là thành phố như thế nào? - Là một thành phố cổ.'
+          meaning: {
+            vi: 'Nara là thành phố như thế nào? - Là một thành phố cổ.',
+            en: "What kind of city is Nara? - It's an old city."
+          }
         }
       ],
-      title: 'Như thế nào (どんな)',
-      explanation:
-        'どんな hỏi người, nơi chốn hoặc đồ vật như thế nào (tính chất, trạng thái). Nó đứng ngay trước danh từ.',
+      title: {
+        vi: 'Như thế nào (どんな)',
+        en: 'What kind of (どんな)'
+      },
+      explanation: {
+        vi: 'どんな hỏi người, nơi chốn hoặc đồ vật như thế nào (tính chất, trạng thái). Nó đứng ngay trước danh từ.',
+        en: 'どんな asks what a person, place or thing is like (its nature or state). It comes right before the noun.'
+      },
       examples: [],
       answers: {
         examples: [
           {
             ja: '{奈|な}{良|ら}はどんな{町|まち}ですか？',
-            meaning: 'Nara là thành phố như thế nào?',
+            meaning: {
+              vi: 'Nara là thành phố như thế nào?',
+              en: 'What kind of city is Nara?'
+            },
 
             dialogueGroup: 'qa-8-6-1',
-            speaker: { name: 'ミラー', gender: 'male' }
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
           },
           {
             ja: '{古|ふる}い{町|まち}です。',
-            meaning: 'Là một thành phố cổ.',
+            meaning: {
+              vi: 'Là một thành phố cổ.',
+              en: "It's an old city."
+            },
 
             dialogueGroup: 'qa-8-6-1',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           },
           {
             ja: 'さくら{大|だい}{学|がく}はどんな{大|だい}{学|がく}ですか？',
-            meaning: 'Trường Đại học Sakura là trường như thế nào?',
+            meaning: {
+              vi: 'Trường Đại học Sakura là trường như thế nào?',
+              en: 'What kind of university is Sakura University?'
+            },
 
             dialogueGroup: 'qa-8-6-2',
-            speaker: { name: 'ケン', gender: 'male' }
+            speaker: {
+              name: 'ケン',
+              gender: 'male'
+            }
           },
           {
             ja: 'きれいな{大|だい}{学|がく}です。',
-            meaning: 'Là một trường đại học đẹp.',
+            meaning: {
+              vi: 'Là một trường đại học đẹp.',
+              en: "It's a beautiful university."
+            },
 
             dialogueGroup: 'qa-8-6-2',
-            speaker: { name: 'リン', gender: 'female' }
+            speaker: {
+              name: 'リン',
+              gender: 'female'
+            }
           }
         ]
       }
@@ -805,33 +1321,51 @@ export const n5Lesson8: Lesson = {
   reference: [
     {
       kind: 'vocab',
-      title: 'Từ thêm trong bài',
+      title: {
+        vi: 'Từ thêm trong bài',
+        en: 'Extra words in this lesson'
+      },
       includeInQuiz: false,
       items: [
         {
           word: '{冬|ふゆ}',
           partOfSpeech: 'noun',
-          meaning: 'mùa đông (tháng 12-2)'
+          meaning: {
+            vi: 'mùa đông (tháng 12-2)',
+            en: 'winter (December to February)'
+          }
         },
         {
           word: 'シャンハイ',
           partOfSpeech: 'noun',
-          meaning: 'Shanghai - Thượng Hải'
+          meaning: {
+            vi: 'Shanghai - Thượng Hải',
+            en: 'Shanghai'
+          }
         },
         {
           word: '{金|きん}{閣|かく}{寺|じ}',
           partOfSpeech: 'noun',
-          meaning: 'Chùa Kinkaku (Chùa Vàng)'
+          meaning: {
+            vi: 'Chùa Kinkaku (Chùa Vàng)',
+            en: 'Kinkaku-ji (the Golden Pavilion, a temple)'
+          }
         },
         {
           word: '{奈|な}{良|ら}{公|こう}{園|えん}',
           partOfSpeech: 'noun',
-          meaning: 'Công viên Nara'
+          meaning: {
+            vi: 'Công viên Nara',
+            en: 'Nara Park'
+          }
         },
         {
           word: '{富|ふ}{士|じ}{山|さん}',
           partOfSpeech: 'noun',
-          meaning: 'Núi Phú Sĩ'
+          meaning: {
+            vi: 'Núi Phú Sĩ',
+            en: 'Mt. Fuji'
+          }
         }
       ]
     }

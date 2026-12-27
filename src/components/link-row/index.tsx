@@ -3,7 +3,6 @@
 import type { ReactNode } from 'react';
 import ArrowForwardOutlined from '@mui/icons-material/ArrowForwardOutlined';
 import { Box, Card, CardActionArea, Typography } from '@mui/material';
-import Link from 'next/link';
 import { AppLink as RouterLink } from '@/components/app-link';
 import {
   HIGHLIGHT_ICON_COLOR,
@@ -18,10 +17,8 @@ type LinkRowProps = {
   title: ReactNode;
   /** Follows the title on the same line. Leave it out for a title-only row. */
   subtitle?: ReactNode;
-  /** An app path (goes through `AppLink`). */
-  to?: string;
-  /** A full path with its query and hash, used as is. */
-  href?: string;
+  /** An app path without its language, query and hash allowed (goes through `AppLink`). */
+  to: string;
   onClick?: () => void;
   /** Light pink fill with a bright pink icon and title so the row stands out. */
   highlight?: boolean;
@@ -39,12 +36,10 @@ export function LinkRow({
   title,
   subtitle,
   to,
-  href,
   onClick,
   highlight = false,
   stacked = false
 }: LinkRowProps) {
-  const linkProps = href ? { component: Link, href } : { component: RouterLink, to: to ?? '/' };
   const titleColor = highlight ? HIGHLIGHT_TEXT_COLOR : undefined;
   const subtitleColor = highlight ? 'text.primary' : 'text.secondary';
 
@@ -54,8 +49,16 @@ export function LinkRow({
       elevation={0}
       sx={highlight ? highlightSurfaceSx : interactiveSurfaceSx}
     >
-      <CardActionArea {...linkProps} onClick={onClick}>
-        <Box sx={{ px: 2, py: 1.5, display: 'flex', alignItems: 'center', gap: 1.5 }}>
+      <CardActionArea component={RouterLink} to={to} onClick={onClick}>
+        <Box
+          sx={{
+            px: 2,
+            py: 1.5,
+            display: 'flex',
+            alignItems: 'center',
+            gap: 1.5
+          }}
+        >
           <Box
             aria-hidden
             sx={{
@@ -67,11 +70,19 @@ export function LinkRow({
             {icon}
           </Box>
           {stacked && (
-            <Box sx={{ flex: 1, minWidth: 0 }}>
+            <Box
+              sx={{
+                flex: 1,
+                minWidth: 0
+              }}
+            >
               <Typography
                 component="h2"
                 variant="body1"
-                sx={{ fontWeight: 600, color: titleColor }}
+                sx={{
+                  fontWeight: 600,
+                  color: titleColor
+                }}
               >
                 {title}
               </Typography>

@@ -9,7 +9,11 @@ import { getKanjiGradeFlashcards } from '@/constants/flashcards/kanji-defaults.t
 import { getLightFlashcardDefaults } from '@/constants/flashcards/light-defaults.ts';
 
 function stub(id: string): FlashcardCollection {
-  return { id, name: id, cards: [] };
+  return {
+    id,
+    name: id,
+    cards: []
+  };
 }
 
 describe('defaultCollectionGroupKey', () => {
@@ -53,11 +57,10 @@ describe('adjacentDefaultCollections', () => {
 
 describe('groupDefaultCollections', () => {
   it('orders JLPT lessons by lesson number within N5', () => {
-    const grouped = groupDefaultCollections([
-      stub('default-n5-lesson-3'),
-      stub('default-n5-lesson-1'),
-      stub('default-n5-lesson-2')
-    ]);
+    const grouped = groupDefaultCollections(
+      [stub('default-n5-lesson-3'), stub('default-n5-lesson-1'), stub('default-n5-lesson-2')],
+      'vi'
+    );
 
     expect(grouped).toHaveLength(1);
     expect(grouped[0]?.collections.map((c) => c.id)).toEqual([
@@ -68,12 +71,12 @@ describe('groupDefaultCollections', () => {
   });
 
   it('follows the canonical group order for full defaults', () => {
-    const light = getLightFlashcardDefaults();
-    const kanji = getKanjiGradeFlashcards();
+    const light = getLightFlashcardDefaults('vi');
+    const kanji = getKanjiGradeFlashcards('vi');
     const all = [...light.collections, ...kanji.collections].map((collection) =>
       stub(collection.id)
     );
-    const keys = groupDefaultCollections(all).map((group) => group.key);
+    const keys = groupDefaultCollections(all, 'vi').map((group) => group.key);
 
     expect(keys.indexOf('alphabet')).toBeLessThan(keys.indexOf('n5'));
     expect(keys.indexOf('n5')).toBeLessThan(keys.indexOf('n4'));

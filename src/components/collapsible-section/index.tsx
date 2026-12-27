@@ -49,7 +49,10 @@ export function CollapsibleSection({
           alignItems: 'center',
           justifyContent: 'space-between',
           gap: 1,
-          px: { xs: 2, md: 3 },
+          px: {
+            xs: 2,
+            md: 3
+          },
           py: 2,
           textAlign: 'left',
           borderRadius: 'inherit'
@@ -68,7 +71,19 @@ export function CollapsibleSection({
         />
       </ButtonBase>
       <Collapse in={open} onEntered={onOpened}>
-        <Box id={contentId} sx={{ px: { xs: 2, md: 3 }, pb: { xs: 2, md: 3 } }}>
+        <Box
+          id={contentId}
+          sx={{
+            px: {
+              xs: 2,
+              md: 3
+            },
+            pb: {
+              xs: 2,
+              md: 3
+            }
+          }}
+        >
           {children}
         </Box>
       </Collapse>

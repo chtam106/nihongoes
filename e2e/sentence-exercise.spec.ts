@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-const SENTENCE_EXERCISE_PATH = '/alphabet/exercise/sentence';
+const SENTENCE_EXERCISE_PATH = '/vi/alphabet/exercise/sentence';
 
 // The romaji answer text lives in the polite live region; it stays in the DOM
 // but is hidden via CSS until the learner asks for it.

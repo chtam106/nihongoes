@@ -22,7 +22,10 @@ function NotFoundPage() {
           textAlign: 'center',
           maxWidth: 480,
           mx: 'auto',
-          py: { xs: 6, md: 10 }
+          py: {
+            xs: 6,
+            md: 10
+          }
         }}
       >
         <Box
@@ -48,7 +51,10 @@ function NotFoundPage() {
               fontWeight: 800,
               lineHeight: 1,
               letterSpacing: '0.12em',
-              fontSize: { xs: '2.5rem', md: '3rem' },
+              fontSize: {
+                xs: '2.5rem',
+                md: '3rem'
+              },
               mb: 1
             }}
           >
@@ -69,7 +75,11 @@ function NotFoundPage() {
           size="large"
           disableElevation
           startIcon={<HomeOutlinedIcon />}
-          sx={{ borderRadius: 2, textTransform: 'none', px: 3 }}
+          sx={{
+            borderRadius: 2,
+            textTransform: 'none',
+            px: 3
+          }}
         >
           {t('notFound.backHome')}
         </Button>

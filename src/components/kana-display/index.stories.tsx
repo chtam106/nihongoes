@@ -8,7 +8,10 @@ const meta = {
     layout: 'centered'
   },
   args: {
-    cell: { char: 'あ', romaji: 'a' },
+    cell: {
+      char: 'あ',
+      romaji: 'a'
+    },
     variant: 'option'
   },
   argTypes: {
@@ -39,7 +42,12 @@ export const Chart: Story = {
 
 export const Yoon: Story = {
   args: {
-    cell: { char: 'きゃ', romaji: 'kya', yoonBase: 'き', yoonSuffix: 'ゃ' },
+    cell: {
+      char: 'きゃ',
+      romaji: 'kya',
+      yoonBase: 'き',
+      yoonSuffix: 'ゃ'
+    },
     variant: 'prompt'
   }
 };

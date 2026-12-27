@@ -104,7 +104,10 @@ let snapshot: AccountSyncSnapshot = {
 const listeners = new Set<() => void>();
 
 function setSnapshot(next: Partial<AccountSyncSnapshot>) {
-  snapshot = { ...snapshot, ...next };
+  snapshot = {
+    ...snapshot,
+    ...next
+  };
   listeners.forEach((listener) => listener());
 }
 
@@ -231,8 +234,18 @@ function writeSyncBase(value: SyncBase | null) {
   try {
     if (value) {
       const { userId: id, collections, at } = value;
-      const store = { overrides: collections, hidden: [] };
-      window.localStorage.setItem(SYNC_BASE_KEY, JSON.stringify({ userId: id, store, at }));
+      const store = {
+        overrides: collections,
+        hidden: []
+      };
+      window.localStorage.setItem(
+        SYNC_BASE_KEY,
+        JSON.stringify({
+          userId: id,
+          store,
+          at
+        })
+      );
     } else {
       window.localStorage.removeItem(SYNC_BASE_KEY);
     }
@@ -257,7 +270,11 @@ let clientPromise: Promise<SupabaseClient> | null = null;
 function loadClient() {
   clientPromise ??= import('@supabase/supabase-js').then(({ createClient }) =>
     createClient(SUPABASE_URL, SUPABASE_KEY, {
-      auth: { flowType: 'pkce', persistSession: true, detectSessionInUrl: true }
+      auth: {
+        flowType: 'pkce',
+        persistSession: true,
+        detectSessionInUrl: true
+      }
     })
   );
 
@@ -316,7 +333,12 @@ async function readRemoteData(client: SupabaseClient, id: string) {
     throw error;
   }
 
-  return data ? { data: parseAccountData(data.data), version: data.version } : null;
+  return data
+    ? {
+        data: parseAccountData(data.data),
+        version: data.version
+      }
+    : null;
 }
 
 function laterOf(left: string | null, right: string | null) {
@@ -374,19 +396,28 @@ async function readRemoteRows<Row, Item>(
     }
 
     if (data.length < PAGE_SIZE) {
-      return { items, newest };
+      return {
+        items,
+        newest
+      };
     }
   }
 }
 
 function readRemoteCards(client: SupabaseClient, id: string, since: string | null) {
-  const columns = { id: 'card_id', value: 'card' };
+  const columns = {
+    id: 'card_id',
+    value: 'card'
+  };
 
   return readRemoteRows(client, CARD_TABLE, columns, id, since, parseRemoteCard);
 }
 
 function readRemoteCollections(client: SupabaseClient, id: string, since: string | null) {
-  const columns = { id: 'collection_id', value: 'collection' };
+  const columns = {
+    id: 'collection_id',
+    value: 'collection'
+  };
 
   return readRemoteRows(client, COLLECTION_TABLE, columns, id, since, parseRemoteCollection);
 }
@@ -427,9 +458,11 @@ async function writeRemoteCards(client: SupabaseClient, id: string, cards: Remot
   let newest: string | null = null;
 
   for (let from = 0; from < cards.length; from += CARD_PUSH_CHUNK) {
-    const rows = cards
-      .slice(from, from + CARD_PUSH_CHUNK)
-      .map((entry) => ({ user_id: id, card_id: entry.id, card: entry.card }));
+    const rows = cards.slice(from, from + CARD_PUSH_CHUNK).map((entry) => ({
+      user_id: id,
+      card_id: entry.id,
+      card: entry.card
+    }));
     const { data, error } = await client
       .from(CARD_TABLE)
       .upsert(rows, { onConflict: 'user_id,card_id' })
@@ -455,7 +488,12 @@ function rowData({
   reviewMeta,
   mockResults
 }: ParsedAccountData): AccountData {
-  return { collectionOrder, settings, reviewMeta, mockResults };
+  return {
+    collectionOrder,
+    settings,
+    reviewMeta,
+    mockResults
+  };
 }
 
 /** Per card, the copy reviewed most recently. */
@@ -478,7 +516,11 @@ async function writeRemote(
   from: number | null
 ): Promise<number | null> {
   if (from == null) {
-    const { error } = await client.from(TABLE).insert({ user_id: id, data, version: 1 });
+    const { error } = await client.from(TABLE).insert({
+      user_id: id,
+      data,
+      version: 1
+    });
 
     if (error?.code === '23505') {
       return null;
@@ -493,7 +535,11 @@ async function writeRemote(
 
   const { data: rows, error } = await client
     .from(TABLE)
-    .update({ data, version: from + 1, updated_at: new Date().toISOString() })
+    .update({
+      data,
+      version: from + 1,
+      updated_at: new Date().toISOString()
+    })
     .eq('user_id', id)
     .eq('version', from)
     .select('version');
@@ -545,7 +591,10 @@ async function syncOnce(client: SupabaseClient, id: string): Promise<boolean> {
 
   const cardSync = reconcileCards(localCards, known ?? {}, fetched.items);
   const pushCards = pushAll
-    ? Object.entries(cardSync.cards).map(([cardId, card]) => ({ id: cardId, card }))
+    ? Object.entries(cardSync.cards).map(([cardId, card]) => ({
+        id: cardId,
+        card
+      }))
     : cardSync.push;
 
   // Collections: only those changed since the last sync, or all of them the first time this browser
@@ -579,7 +628,10 @@ async function syncOnce(client: SupabaseClient, id: string): Promise<boolean> {
     ...collectionSync.push,
     ...legacy
       .filter((entry) => kept.has(entry.id) && !sending.has(entry.id))
-      .map((entry) => ({ id: entry.id, collection: entry }))
+      .map((entry) => ({
+        id: entry.id,
+        collection: entry
+      }))
   ];
 
   let next: AccountData = localData;
@@ -597,14 +649,20 @@ async function syncOnce(client: SupabaseClient, id: string): Promise<boolean> {
   }
 
   const collections = orderCollections(collectionSync.collections, next.collectionOrder);
-  next = { ...next, collectionOrder: collections.map((collection) => collection.id) };
+  next = {
+    ...next,
+    collectionOrder: collections.map((collection) => collection.id)
+  };
 
   // A change made while the account was being read: start over so it is not lost.
   if (changeSeq !== startSeq) {
     return false;
   }
 
-  writeLocalAccountData(next, { collections, cards: cardSync.cards });
+  writeLocalAccountData(next, {
+    collections,
+    cards: cardSync.cards
+  });
   const blob = fingerprint(readLocalAccountData());
 
   const collectionsPushedAt = await writeRemoteCollections(client, id, pushCollections);
@@ -625,7 +683,10 @@ async function syncOnce(client: SupabaseClient, id: string): Promise<boolean> {
     }
   }
 
-  writeKnownCards({ userId: id, known: knownNext });
+  writeKnownCards({
+    userId: id,
+    known: knownNext
+  });
   const cardsAt =
     laterOf(laterOf(same?.cardsAt ?? null, fetched.newest), pushedAt) ?? new Date(0).toISOString();
 
@@ -640,11 +701,26 @@ async function syncOnce(client: SupabaseClient, id: string): Promise<boolean> {
 
   if (version == null) {
     // The row moved on meanwhile: the cards are sent; keep what is known of them and try again.
-    writeSyncState(same ? { ...same, cardsAt, at: Date.now() } : null);
+    writeSyncState(
+      same
+        ? {
+            ...same,
+            cardsAt,
+            at: Date.now()
+          }
+        : null
+    );
     return false;
   }
 
-  writeSyncState({ userId: id, version, blob, dirty: false, cardsAt, at: Date.now() });
+  writeSyncState({
+    userId: id,
+    version,
+    blob,
+    dirty: false,
+    cardsAt,
+    at: Date.now()
+  });
 
   return changeSeq === startSeq;
 }
@@ -753,7 +829,11 @@ async function connect() {
 
       if (!user) {
         userId = null;
-        setSnapshot({ status: 'signed-out', email: null, avatar: null });
+        setSnapshot({
+          status: 'signed-out',
+          email: null,
+          avatar: null
+        });
         return;
       }
 
@@ -774,7 +854,11 @@ async function connect() {
     const { data } = await client.auth.getSession();
 
     if (!data.session) {
-      setSnapshot({ status: 'signed-out', email: null, avatar: null });
+      setSnapshot({
+        status: 'signed-out',
+        email: null,
+        avatar: null
+      });
     }
 
     if (new URLSearchParams(window.location.search).has('code')) {
@@ -854,7 +938,11 @@ export async function signOut(): Promise<boolean> {
 
     return Promise.resolve();
   });
-  setSnapshot({ status: 'signed-out', email: null, avatar: null });
+  setSnapshot({
+    status: 'signed-out',
+    email: null,
+    avatar: null
+  });
 
   return true;
 }

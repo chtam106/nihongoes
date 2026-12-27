@@ -1,9 +1,19 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type {
   ReferenceTableCell,
   ReferenceTableSection
 } from '@/constants/courses/n5/reference/types.ts';
 
-const COUNTER_COLS: ReferenceTableSection['columns'] = ['Số', 'Cách đọc'];
+const COUNTER_COLS: ReferenceTableSection<Bilingual>['columns'] = [
+  {
+    vi: 'Số',
+    en: 'Number'
+  },
+  {
+    vi: 'Cách đọc',
+    en: 'Reading'
+  }
+];
 
 type CounterReadings = readonly [
   string,
@@ -21,9 +31,9 @@ type CounterReadings = readonly [
 function counterRows(
   readings: CounterReadings,
   question: string,
-  example?: ReferenceTableCell
-): ReferenceTableCell[][] {
-  const rows: ReferenceTableCell[][] = [];
+  example?: ReferenceTableCell<Bilingual>
+): ReferenceTableCell<Bilingual>[][] {
+  const rows: ReferenceTableCell<Bilingual>[][] = [];
 
   if (example) {
     rows.push([{ label: 'ex.' }, example]);
@@ -40,11 +50,11 @@ function counterRows(
 
 function counterSection(
   id: string,
-  title: ReferenceTableSection['title'],
+  title: ReferenceTableSection<Bilingual>['title'],
   readings: CounterReadings,
   question: string,
-  example?: ReferenceTableCell
-): ReferenceTableSection {
+  example?: ReferenceTableCell<Bilingual>
+): ReferenceTableSection<Bilingual> {
   return {
     id,
     title,
@@ -54,11 +64,23 @@ function counterSection(
   };
 }
 
-export const n5ReferenceAppendix: ReferenceTableSection[] = [
+export const n5ReferenceAppendix: ReferenceTableSection<Bilingual>[] = [
   {
     id: 'numbers-basic',
-    title: 'I. Số đếm (0-90)',
-    columns: ['Số', 'Cách đọc'],
+    title: {
+      vi: 'I. Số đếm (0-90)',
+      en: 'I. Numbers (0-90)'
+    },
+    columns: [
+      {
+        vi: 'Số',
+        en: 'Number'
+      },
+      {
+        vi: 'Cách đọc',
+        en: 'Reading'
+      }
+    ],
     rowLabelColumn: true,
     rows: [
       [{ label: '0' }, { ja: 'ゼロ、れい' }],
@@ -81,87 +103,369 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
   },
   {
     id: 'numbers-large',
-    title: 'Số lớn & phân số',
-    columns: ['Số', 'Cách đọc'],
+    title: {
+      vi: 'Số lớn & phân số',
+      en: 'Large numbers & fractions'
+    },
+    columns: [
+      {
+        vi: 'Số',
+        en: 'Number'
+      },
+      {
+        vi: 'Cách đọc',
+        en: 'Reading'
+      }
+    ],
     rowLabelColumn: true,
     rows: [
       [{ label: '100' }, { ja: 'ひゃく' }],
       [{ label: '300' }, { ja: 'さんびゃく' }],
       [{ label: '600' }, { ja: 'ろっぴゃく' }],
       [{ label: '800' }, { ja: 'はっぴゃく' }],
-      [{ label: '1,000' }, { ja: 'せん' }],
-      [{ label: '3,000' }, { ja: 'さんぜん' }],
-      [{ label: '8,000' }, { ja: 'はっせん' }],
-      [{ label: '10,000' }, { ja: 'いちまん' }],
-      [{ label: '100,000,000' }, { ja: 'いちおく' }],
-      [{ label: '17.5' }, { ja: 'じゅうななてんご' }],
-      [{ label: '1/2' }, { ja: 'にぶんの いち' }],
-      [{ label: '3/4' }, { ja: 'よんぶんの さん' }]
+      [
+        {
+          label: {
+            vi: '1,000',
+            en: '1,000'
+          }
+        },
+        { ja: 'せん' }
+      ],
+      [
+        {
+          label: {
+            vi: '3,000',
+            en: '3,000'
+          }
+        },
+        { ja: 'さんぜん' }
+      ],
+      [
+        {
+          label: {
+            vi: '8,000',
+            en: '8,000'
+          }
+        },
+        { ja: 'はっせん' }
+      ],
+      [
+        {
+          label: {
+            vi: '10,000',
+            en: '10,000'
+          }
+        },
+        { ja: 'いちまん' }
+      ],
+      [
+        {
+          label: {
+            vi: '100,000,000',
+            en: '100,000,000'
+          }
+        },
+        { ja: 'いちおく' }
+      ],
+      [
+        {
+          label: {
+            vi: '17.5',
+            en: '17.5'
+          }
+        },
+        { ja: 'じゅうななてんご' }
+      ],
+      [
+        {
+          label: {
+            vi: '1/2',
+            en: '1/2'
+          }
+        },
+        { ja: 'にぶんの いち' }
+      ],
+      [
+        {
+          label: {
+            vi: '3/4',
+            en: '3/4'
+          }
+        },
+        { ja: 'よんぶんの さん' }
+      ]
     ]
   },
   {
     id: 'time-relative',
-    title: 'II. Cách nói thời gian (ngày)',
-    columns: ['Ngày', 'Sáng', 'Tối'],
+    title: {
+      vi: 'II. Cách nói thời gian (ngày)',
+      en: 'II. Relative time (days)'
+    },
+    columns: [
+      {
+        vi: 'Ngày',
+        en: 'Day'
+      },
+      {
+        vi: 'Sáng',
+        en: 'Morning'
+      },
+      {
+        vi: 'Tối',
+        en: 'Evening'
+      }
+    ],
     rows: [
       [
-        { ja: 'おととい', meaning: 'hôm kia (hai ngày trước)' },
-        { ja: 'おとといの あさ', meaning: 'sáng hôm kia' },
-        { ja: 'おとといの ばん', meaning: 'tối hôm kia' }
+        {
+          ja: 'おととい',
+          meaning: {
+            vi: 'hôm kia (hai ngày trước)',
+            en: 'day before yesterday'
+          }
+        },
+        {
+          ja: 'おとといの あさ',
+          meaning: {
+            vi: 'sáng hôm kia',
+            en: 'the morning of the day before yesterday'
+          }
+        },
+        {
+          ja: 'おとといの ばん',
+          meaning: {
+            vi: 'tối hôm kia',
+            en: 'the evening of the day before yesterday'
+          }
+        }
       ],
       [
-        { ja: 'きのう', meaning: 'hôm qua' },
-        { ja: 'きのうの あさ', meaning: 'sáng hôm qua' },
-        { ja: 'きのうの ばん', meaning: 'tối hôm qua' }
+        {
+          ja: 'きのう',
+          meaning: {
+            vi: 'hôm qua',
+            en: 'yesterday'
+          }
+        },
+        {
+          ja: 'きのうの あさ',
+          meaning: {
+            vi: 'sáng hôm qua',
+            en: 'yesterday morning'
+          }
+        },
+        {
+          ja: 'きのうの ばん',
+          meaning: {
+            vi: 'tối hôm qua',
+            en: 'yesterday evening'
+          }
+        }
       ],
       [
-        { ja: 'きょう', meaning: 'hôm nay' },
-        { ja: 'けさ', meaning: 'sáng nay' },
-        { ja: 'こんばん', meaning: 'tối nay' }
+        {
+          ja: 'きょう',
+          meaning: {
+            vi: 'hôm nay',
+            en: 'today'
+          }
+        },
+        {
+          ja: 'けさ',
+          meaning: {
+            vi: 'sáng nay',
+            en: 'this morning'
+          }
+        },
+        {
+          ja: 'こんばん',
+          meaning: {
+            vi: 'tối nay',
+            en: 'this evening'
+          }
+        }
       ],
       [
-        { ja: 'あした', meaning: 'ngày mai' },
-        { ja: 'あしたの あさ', meaning: 'sáng ngày mai' },
-        { ja: 'あしたの ばん', meaning: 'tối ngày mai' }
+        {
+          ja: 'あした',
+          meaning: {
+            vi: 'ngày mai',
+            en: 'tomorrow'
+          }
+        },
+        {
+          ja: 'あしたの あさ',
+          meaning: {
+            vi: 'sáng ngày mai',
+            en: 'tomorrow morning'
+          }
+        },
+        {
+          ja: 'あしたの ばん',
+          meaning: {
+            vi: 'tối ngày mai',
+            en: 'tomorrow evening'
+          }
+        }
       ],
       [
-        { ja: 'まいにち', meaning: 'hàng ngày' },
-        { ja: 'まいあさ', meaning: 'mỗi sáng' },
-        { ja: 'まいばん', meaning: 'mỗi tối' }
+        {
+          ja: 'まいにち',
+          meaning: {
+            vi: 'hàng ngày',
+            en: 'every day'
+          }
+        },
+        {
+          ja: 'まいあさ',
+          meaning: {
+            vi: 'mỗi sáng',
+            en: 'every morning'
+          }
+        },
+        {
+          ja: 'まいばん',
+          meaning: {
+            vi: 'mỗi tối',
+            en: 'every evening'
+          }
+        }
       ]
     ]
   },
   {
     id: 'time-week-month',
-    title: 'Thời gian (tuần / tháng / năm)',
-    columns: ['Tuần', 'Tháng', 'Năm'],
+    title: {
+      vi: 'Thời gian (tuần / tháng / năm)',
+      en: 'Relative time (week / month / year)'
+    },
+    columns: [
+      {
+        vi: 'Tuần',
+        en: 'Week'
+      },
+      {
+        vi: 'Tháng',
+        en: 'Month'
+      },
+      {
+        vi: 'Năm',
+        en: 'Year'
+      }
+    ],
     rows: [
       [
-        { ja: 'せんしゅう', meaning: 'tuần trước nữa' },
-        { ja: 'せんげつ', meaning: 'tháng trước nữa' },
-        { ja: 'おととし', meaning: 'năm kia' }
+        {
+          ja: 'せんしゅう',
+          meaning: {
+            vi: 'tuần trước nữa',
+            en: 'week before last'
+          }
+        },
+        {
+          ja: 'せんげつ',
+          meaning: {
+            vi: 'tháng trước nữa',
+            en: 'month before last'
+          }
+        },
+        {
+          ja: 'おととし',
+          meaning: {
+            vi: 'năm kia',
+            en: 'year before last'
+          }
+        }
       ],
       [
-        { ja: 'こんしゅう', meaning: 'tuần này' },
-        { ja: 'こんげつ', meaning: 'tháng này' },
-        { ja: 'ことし', meaning: 'năm nay' }
+        {
+          ja: 'こんしゅう',
+          meaning: {
+            vi: 'tuần này',
+            en: 'this week'
+          }
+        },
+        {
+          ja: 'こんげつ',
+          meaning: {
+            vi: 'tháng này',
+            en: 'this month'
+          }
+        },
+        {
+          ja: 'ことし',
+          meaning: {
+            vi: 'năm nay',
+            en: 'this year'
+          }
+        }
       ],
       [
-        { ja: 'らいしゅう', meaning: 'tuần sau' },
-        { ja: 'らいげつ', meaning: 'tháng sau' },
-        { ja: 'らいねん', meaning: 'năm sau' }
+        {
+          ja: 'らいしゅう',
+          meaning: {
+            vi: 'tuần sau',
+            en: 'next week'
+          }
+        },
+        {
+          ja: 'らいげつ',
+          meaning: {
+            vi: 'tháng sau',
+            en: 'next month'
+          }
+        },
+        {
+          ja: 'らいねん',
+          meaning: {
+            vi: 'năm sau',
+            en: 'next year'
+          }
+        }
       ],
       [
-        { ja: 'まいしゅう', meaning: 'hàng tuần' },
-        { ja: 'まいつき', meaning: 'hàng tháng' },
-        { ja: 'まいとし', meaning: 'hàng năm' }
+        {
+          ja: 'まいしゅう',
+          meaning: {
+            vi: 'hàng tuần',
+            en: 'every week'
+          }
+        },
+        {
+          ja: 'まいつき',
+          meaning: {
+            vi: 'hàng tháng',
+            en: 'every month'
+          }
+        },
+        {
+          ja: 'まいとし',
+          meaning: {
+            vi: 'hàng năm',
+            en: 'every year'
+          }
+        }
       ]
     ]
   },
   {
     id: 'clock-hours',
-    title: 'Nói giờ - giờ',
-    columns: ['Giờ', 'Cách đọc'],
+    title: {
+      vi: 'Nói giờ - giờ',
+      en: 'Telling time - hours'
+    },
+    columns: [
+      {
+        vi: 'Giờ',
+        en: 'Hour'
+      },
+      {
+        vi: 'Cách đọc',
+        en: 'Reading'
+      }
+    ],
     rowLabelColumn: true,
     rows: [
       [{ label: '1' }, { ja: 'いちじ' }],
@@ -174,8 +478,20 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
   },
   {
     id: 'clock-minutes',
-    title: 'Nói giờ - phút',
-    columns: ['Phút', 'Cách đọc'],
+    title: {
+      vi: 'Nói giờ - phút',
+      en: 'Telling time - minutes'
+    },
+    columns: [
+      {
+        vi: 'Phút',
+        en: 'Min.'
+      },
+      {
+        vi: 'Cách đọc',
+        en: 'Reading'
+      }
+    ],
     rowLabelColumn: true,
     rows: [
       [{ label: '1' }, { ja: 'いっぷん' }],
@@ -189,23 +505,111 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
   },
   {
     id: 'weekdays',
-    title: 'Thứ trong tuần',
-    columns: ['Tiếng Nhật', 'Nghĩa'],
+    title: {
+      vi: 'Thứ trong tuần',
+      en: 'Days of the week'
+    },
+    columns: [
+      {
+        vi: 'Tiếng Nhật',
+        en: 'Japanese'
+      },
+      {
+        vi: 'Nghĩa',
+        en: 'Meaning'
+      }
+    ],
     rows: [
-      [{ ja: 'にちようび' }, { meaning: 'chủ nhật' }],
-      [{ ja: 'げつようび' }, { meaning: 'thứ hai (trong tuần)' }],
-      [{ ja: 'かようび' }, { meaning: 'thứ ba (trong tuần)' }],
-      [{ ja: 'すいようび' }, { meaning: 'thứ tư (trong tuần)' }],
-      [{ ja: 'もくようび' }, { meaning: 'thứ năm (trong tuần)' }],
-      [{ ja: 'きんようび' }, { meaning: 'thứ sáu (trong tuần)' }],
-      [{ ja: 'どようび' }, { meaning: 'thứ bảy (trong tuần)' }],
-      [{ ja: 'なんようび' }, { meaning: 'thứ mấy (hỏi ngày trong tuần)' }]
+      [
+        { ja: 'にちようび' },
+        {
+          meaning: {
+            vi: 'chủ nhật',
+            en: 'Sunday'
+          }
+        }
+      ],
+      [
+        { ja: 'げつようび' },
+        {
+          meaning: {
+            vi: 'thứ hai (trong tuần)',
+            en: 'Monday'
+          }
+        }
+      ],
+      [
+        { ja: 'かようび' },
+        {
+          meaning: {
+            vi: 'thứ ba (trong tuần)',
+            en: 'Tuesday'
+          }
+        }
+      ],
+      [
+        { ja: 'すいようび' },
+        {
+          meaning: {
+            vi: 'thứ tư (trong tuần)',
+            en: 'Wednesday'
+          }
+        }
+      ],
+      [
+        { ja: 'もくようび' },
+        {
+          meaning: {
+            vi: 'thứ năm (trong tuần)',
+            en: 'Thursday'
+          }
+        }
+      ],
+      [
+        { ja: 'きんようび' },
+        {
+          meaning: {
+            vi: 'thứ sáu (trong tuần)',
+            en: 'Friday'
+          }
+        }
+      ],
+      [
+        { ja: 'どようび' },
+        {
+          meaning: {
+            vi: 'thứ bảy (trong tuần)',
+            en: 'Saturday'
+          }
+        }
+      ],
+      [
+        { ja: 'なんようび' },
+        {
+          meaning: {
+            vi: 'thứ mấy (hỏi ngày trong tuần)',
+            en: 'what day of the week?'
+          }
+        }
+      ]
     ]
   },
   {
     id: 'months',
-    title: 'Tháng',
-    columns: ['Tháng', 'Cách đọc'],
+    title: {
+      vi: 'Tháng',
+      en: 'Month'
+    },
+    columns: [
+      {
+        vi: 'Tháng',
+        en: 'Month'
+      },
+      {
+        vi: 'Cách đọc',
+        en: 'Reading'
+      }
+    ],
     rowLabelColumn: true,
     rows: [
       [{ label: '1' }, { ja: 'いちがつ' }],
@@ -218,9 +622,28 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
   },
   {
     id: 'duration-hours-minutes',
-    title: 'III. Khoảng thời gian - giờ và phút',
-    intro: 'Trợ số từ cho khoảng thời gian theo giờ và phút.',
-    columns: ['Số', 'Giờ (~時間)', 'Phút (~分)'],
+    title: {
+      vi: 'III. Khoảng thời gian - giờ và phút',
+      en: 'III. Duration - hours and minutes'
+    },
+    intro: {
+      vi: 'Trợ số từ cho khoảng thời gian theo giờ và phút.',
+      en: 'Counters for hours and minutes of duration.'
+    },
+    columns: [
+      {
+        vi: 'Số',
+        en: 'Number'
+      },
+      {
+        vi: 'Giờ (~時間)',
+        en: 'Hours (~時間)'
+      },
+      {
+        vi: 'Phút (~分)',
+        en: 'Minutes (~分)'
+      }
+    ],
     rowLabelColumn: true,
     rows: [
       [{ label: '1' }, { ja: 'いちじかん' }, { ja: 'いっぷん' }],
@@ -238,8 +661,32 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
   },
   {
     id: 'duration-days-weeks-months-years',
-    title: 'Khoảng thời gian - ngày, tuần, tháng và năm',
-    columns: ['Số', 'Ngày (~日)', 'Tuần (~週間)', 'Tháng (~か月)', 'Năm (~年)'],
+    title: {
+      vi: 'Khoảng thời gian - ngày, tuần, tháng và năm',
+      en: 'Duration - days, weeks, months, and years'
+    },
+    columns: [
+      {
+        vi: 'Số',
+        en: 'Number'
+      },
+      {
+        vi: 'Ngày (~日)',
+        en: 'Days (~日)'
+      },
+      {
+        vi: 'Tuần (~週間)',
+        en: 'Weeks (~週間)'
+      },
+      {
+        vi: 'Tháng (~か月)',
+        en: 'Months (~か月)'
+      },
+      {
+        vi: 'Năm (~年)',
+        en: 'Years (~年)'
+      }
+    ],
     rowLabelColumn: true,
     rows: [
       [
@@ -323,7 +770,10 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
   },
   {
     id: 'counters-general',
-    title: 'IV. Trợ số từ - đồ vật chung',
+    title: {
+      vi: 'IV. Trợ số từ - đồ vật chung',
+      en: 'IV. Counters - general objects'
+    },
     columns: COUNTER_COLS,
     rowLabelColumn: true,
     rows: counterRows(
@@ -340,12 +790,21 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
         'とお'
       ],
       'いくつ',
-      { ja: 'ひとつ', meaning: 'một cái' }
+      {
+        ja: 'ひとつ',
+        meaning: {
+          vi: 'một cái',
+          en: 'one (thing)'
+        }
+      }
     )
   },
   counterSection(
     'counters-people',
-    'Trợ số từ - người (〜人)',
+    {
+      vi: 'Trợ số từ - người (〜人)',
+      en: 'Counters - people (〜人)'
+    },
     [
       'ひとり',
       'ふたり',
@@ -359,11 +818,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅうにん'
     ],
     'なんにん',
-    { ja: '一{人|にん}', speech: 'ひとり' }
+    {
+      ja: '一{人|にん}',
+      speech: 'ひとり'
+    }
   ),
   counterSection(
     'counters-ordinal',
-    'Trợ số từ - thứ tự (〜番)',
+    {
+      vi: 'Trợ số từ - thứ tự (〜番)',
+      en: 'Counters - order (〜番)'
+    },
     [
       'いちばん',
       'にばん',
@@ -377,11 +842,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅうばん'
     ],
     'なんばん',
-    { ja: '一{番|ばん}', speech: 'いちばん' }
+    {
+      ja: '一{番|ばん}',
+      speech: 'いちばん'
+    }
   ),
   counterSection(
     'counters-flat',
-    'Trợ số từ - vật mỏng (〜枚)',
+    {
+      vi: 'Trợ số từ - vật mỏng (〜枚)',
+      en: 'Counters - flat objects (〜枚)'
+    },
     [
       'いちまい',
       'にまい',
@@ -395,11 +866,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅうまい'
     ],
     'なんまい',
-    { ja: '一{枚|まい}', speech: 'いちまい' }
+    {
+      ja: '一{枚|まい}',
+      speech: 'いちまい'
+    }
   ),
   counterSection(
     'counters-machines',
-    'Trợ số từ - máy móc (〜台)',
+    {
+      vi: 'Trợ số từ - máy móc (〜台)',
+      en: 'Counters - machines (〜台)'
+    },
     [
       'いちだい',
       'にだい',
@@ -413,11 +890,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅうだい'
     ],
     'なんだい',
-    { ja: '一{台|だい}', speech: 'いちだい' }
+    {
+      ja: '一{台|だい}',
+      speech: 'いちだい'
+    }
   ),
   counterSection(
     'counters-age',
-    'Trợ số từ - tuổi (〜歳)',
+    {
+      vi: 'Trợ số từ - tuổi (〜歳)',
+      en: 'Counters - age (〜歳)'
+    },
     [
       'いっさい',
       'にさい',
@@ -431,11 +914,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっさい、じっさい'
     ],
     'なんさい',
-    { ja: '一{歳|さい}', speech: 'いっさい' }
+    {
+      ja: '一{歳|さい}',
+      speech: 'いっさい'
+    }
   ),
   counterSection(
     'counters-books',
-    'Trợ số từ - sách (〜冊)',
+    {
+      vi: 'Trợ số từ - sách (〜冊)',
+      en: 'Counters - books (〜冊)'
+    },
     [
       'いっさつ',
       'にさつ',
@@ -449,11 +938,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっさつ、じっさつ'
     ],
     'なんさつ',
-    { ja: '一{冊|さつ}', speech: 'いっさつ' }
+    {
+      ja: '一{冊|さつ}',
+      speech: 'いっさつ'
+    }
   ),
   counterSection(
     'counters-clothes',
-    'Trợ số từ - quần áo (〜着)',
+    {
+      vi: 'Trợ số từ - quần áo (〜着)',
+      en: 'Counters - clothes (〜着)'
+    },
     [
       'いっちゃく',
       'にちゃく',
@@ -467,11 +962,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっちゃく、じっちゃく'
     ],
     'なんちゃく',
-    { ja: '一{着|ちゃく}', speech: 'いっちゃく' }
+    {
+      ja: '一{着|ちゃく}',
+      speech: 'いっちゃく'
+    }
   ),
   counterSection(
     'counters-times',
-    'Trợ số từ - lần (〜回)',
+    {
+      vi: 'Trợ số từ - lần (〜回)',
+      en: 'Counters - times (〜回)'
+    },
     [
       'いっかい',
       'にかい',
@@ -485,11 +986,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっかい、じっかい'
     ],
     'なんかい',
-    { ja: '一{回|かい}', speech: 'いっかい' }
+    {
+      ja: '一{回|かい}',
+      speech: 'いっかい'
+    }
   ),
   counterSection(
     'counters-small-objects',
-    'Trợ số từ - vật nhỏ (〜個)',
+    {
+      vi: 'Trợ số từ - vật nhỏ (〜個)',
+      en: 'Counters - small objects (〜個)'
+    },
     [
       'いっこ',
       'にこ',
@@ -503,11 +1010,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっこ、じっこ'
     ],
     'なんこ',
-    { ja: '一{個|こ}', speech: 'いっこ' }
+    {
+      ja: '一{個|こ}',
+      speech: 'いっこ'
+    }
   ),
   counterSection(
     'counters-footwear',
-    'Trợ số từ - giày, tất (〜足)',
+    {
+      vi: 'Trợ số từ - giày, tất (〜足)',
+      en: 'Counters - footwear (〜足)'
+    },
     [
       'いっそく',
       'にそく',
@@ -521,11 +1034,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっそく、じっそく'
     ],
     'なんぞく',
-    { ja: '一{足|そく}', speech: 'いっそく' }
+    {
+      ja: '一{足|そく}',
+      speech: 'いっそく'
+    }
   ),
   counterSection(
     'counters-houses',
-    'Trợ số từ - nhà (〜軒)',
+    {
+      vi: 'Trợ số từ - nhà (〜軒)',
+      en: 'Counters - houses (〜軒)'
+    },
     [
       'いっけん',
       'にけん',
@@ -539,11 +1058,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっけん、じっけん'
     ],
     'なんげん',
-    { ja: '一{軒|けん}', speech: 'いっけん' }
+    {
+      ja: '一{軒|けん}',
+      speech: 'いっけん'
+    }
   ),
   counterSection(
     'counters-floors',
-    'Trợ số từ - tầng (〜階)',
+    {
+      vi: 'Trợ số từ - tầng (〜階)',
+      en: 'Counters - floors (〜階)'
+    },
     [
       'いっかい',
       'にかい',
@@ -557,11 +1082,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっかい、じっかい'
     ],
     'なんがい',
-    { ja: '一{階|かい}', speech: 'いっかい' }
+    {
+      ja: '一{階|かい}',
+      speech: 'いっかい'
+    }
   ),
   counterSection(
     'counters-long',
-    'Trợ số từ - vật thon (〜本)',
+    {
+      vi: 'Trợ số từ - vật thon (〜本)',
+      en: 'Counters - long objects (〜本)'
+    },
     [
       'いっぽん',
       'にほん',
@@ -575,11 +1106,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっぽん、じっぽん'
     ],
     'なんぼん',
-    { ja: '一{本|ぽん}', speech: 'いっぽん' }
+    {
+      ja: '一{本|ぽん}',
+      speech: 'いっぽん'
+    }
   ),
   counterSection(
     'counters-cups',
-    'Trợ số từ - ly (〜杯)',
+    {
+      vi: 'Trợ số từ - ly (〜杯)',
+      en: 'Counters - cups (〜杯)'
+    },
     [
       'いっぱい',
       'にはい',
@@ -593,11 +1130,17 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっぱい、じっぱい'
     ],
     'なんばい',
-    { ja: '一{杯|はい}', speech: 'いっぱい' }
+    {
+      ja: '一{杯|はい}',
+      speech: 'いっぱい'
+    }
   ),
   counterSection(
     'counters-animals',
-    'Trợ số từ - con vật nhỏ (〜匹)',
+    {
+      vi: 'Trợ số từ - con vật nhỏ (〜匹)',
+      en: 'Counters - small animals (〜匹)'
+    },
     [
       'いっぴき',
       'にひき',
@@ -611,6 +1154,9 @@ export const n5ReferenceAppendix: ReferenceTableSection[] = [
       'じゅっぴき、じっぴき'
     ],
     'なんびき',
-    { ja: '一{匹|ひき}', speech: 'いっぴき' }
+    {
+      ja: '一{匹|ひき}',
+      speech: 'いっぴき'
+    }
   )
 ];

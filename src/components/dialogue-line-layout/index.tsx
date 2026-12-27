@@ -26,14 +26,43 @@ export function dialogueJapaneseTypographySx(hasRuby: boolean): SxProps<Theme> {
 export function DialogueLineLayout({ icon, japanese, translation }: DialogueLineLayoutProps) {
   return (
     <Box>
-      <Box sx={{ display: 'flex', gap: 1, alignItems: { xs: 'flex-start', md: 'flex-end' } }}>
+      <Box
+        sx={{
+          display: 'flex',
+          gap: 1,
+          alignItems: {
+            xs: 'flex-start',
+            md: 'flex-end'
+          }
+        }}
+      >
         {icon}
-        <Box sx={{ minWidth: 0, flex: 1 }}>{japanese}</Box>
+        <Box
+          sx={{
+            minWidth: 0,
+            flex: 1
+          }}
+        >
+          {japanese}
+        </Box>
       </Box>
       {translation && (
-        <Box sx={{ display: 'flex', gap: 1, mt: 0.25 }}>
+        <Box
+          sx={{
+            display: 'flex',
+            gap: 1,
+            mt: 0.25
+          }}
+        >
           <SpeakerIconSpacer />
-          <Box sx={{ minWidth: 0, flex: 1 }}>{translation}</Box>
+          <Box
+            sx={{
+              minWidth: 0,
+              flex: 1
+            }}
+          >
+            {translation}
+          </Box>
         </Box>
       )}
     </Box>

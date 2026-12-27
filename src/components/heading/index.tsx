@@ -14,14 +14,34 @@ const HEADING_VARIANT: Record<HeadingScale, 'h3' | 'h4' | 'h5' | 'h6'> = {
 };
 
 const HEADING_SX: Record<HeadingScale, SxProps<Theme>> = {
-  display: { fontWeight: 600, lineHeight: 1.2 },
-  page: { fontWeight: 600, lineHeight: 1.25 },
-  section: { fontWeight: 600, lineHeight: 1.3 },
-  subsection: { fontWeight: 600, lineHeight: 1.35 },
+  display: {
+    fontWeight: 600,
+    lineHeight: 1.2
+  },
+  page: {
+    fontWeight: 600,
+    lineHeight: 1.25
+  },
+  section: {
+    fontWeight: 600,
+    lineHeight: 1.3
+  },
+  subsection: {
+    fontWeight: 600,
+    lineHeight: 1.35
+  },
   // The title of a collapsible section: 18px, bold (per the user's choice).
-  collapse: { fontSize: '1.125rem', fontWeight: 600, lineHeight: 1.35 },
+  collapse: {
+    fontSize: '1.125rem',
+    fontWeight: 600,
+    lineHeight: 1.35
+  },
   // The title of a card: 18px (per the user's choice), one step under a subsection's 20px.
-  card: { fontSize: '1.125rem', fontWeight: 600, lineHeight: 1.35 }
+  card: {
+    fontSize: '1.125rem',
+    fontWeight: 600,
+    lineHeight: 1.35
+  }
 };
 
 const SCALE_FROM_COMPONENT: Record<SemanticHeading, HeadingScale> = {

@@ -1,415 +1,673 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
 /** Minna no Nihongo Shokyu I - Lesson 2 (Things around you (これ/その/あの, の)). */
-export const n5Lesson2: Lesson = {
+export const n5Lesson2: Lesson<Bilingual> = {
   id: 'lesson-2',
   number: 2,
-  title: 'Cái này là gì?',
-  focus:
-    'Chỉ và gọi tên đồ vật với これ/それ/あれ, この/その/あの và の, rồi trả lời bằng そうです / ちがいます.',
+  title: {
+    vi: 'Cái này là gì?',
+    en: 'What is this?'
+  },
+  focus: {
+    vi: 'Chỉ và gọi tên đồ vật với これ/それ/あれ, この/その/あの và の, rồi trả lời bằng そうです / ちがいます.',
+    en: 'Point at things and say what they are with これ/それ/あれ, この/その/あの and の, and answer with そうです / ちがいます.'
+  },
   vocab: [
     {
       word: 'これ',
       partOfSpeech: 'pronoun',
-      meaning: 'cái này (gần tôi)'
+      meaning: {
+        vi: 'cái này (gần tôi)',
+        en: 'this, this one (near me)'
+      }
     },
     {
       word: 'それ',
       partOfSpeech: 'pronoun',
-      meaning: 'cái đó (gần bạn)'
+      meaning: {
+        vi: 'cái đó (gần bạn)',
+        en: 'that, that one (near you)'
+      }
     },
     {
       word: 'あれ',
       partOfSpeech: 'pronoun',
-      meaning: 'cái kia (xa cả hai)'
+      meaning: {
+        vi: 'cái kia (xa cả hai)',
+        en: 'that one over there (far from both of us)'
+      }
     },
     {
       word: 'この',
       partOfSpeech: 'determiner',
-      meaning: '~ này (+ danh từ)'
+      meaning: {
+        vi: '~ này (+ danh từ)',
+        en: 'this ~ (+ noun)'
+      }
     },
     {
       word: 'その',
       partOfSpeech: 'determiner',
-      meaning: '~ đó (+ danh từ)'
+      meaning: {
+        vi: '~ đó (+ danh từ)',
+        en: 'that ~ (+ noun)'
+      }
     },
     {
       word: 'あの',
       partOfSpeech: 'determiner',
-      meaning: '~ kia (+ danh từ)'
+      meaning: {
+        vi: '~ kia (+ danh từ)',
+        en: 'that ~ over there (+ noun)'
+      }
     },
     {
       word: 'どれ',
       partOfSpeech: 'pronoun',
-      meaning: 'cái nào (đứng một mình, chọn trong ba thứ trở lên)'
+      meaning: {
+        vi: 'cái nào (đứng một mình, chọn trong ba thứ trở lên)',
+        en: 'which one (used on its own, choosing from three or more)'
+      }
     },
     {
       word: 'どの',
       partOfSpeech: 'determiner',
-      meaning: '~ nào (+ danh từ, chọn trong ba thứ trở lên, ví dụ: quyển sách nào)'
+      meaning: {
+        vi: '~ nào (+ danh từ, chọn trong ba thứ trở lên, ví dụ: quyển sách nào)',
+        en: 'which ~ (+ noun, choosing from three or more, for example: which book)'
+      }
     },
     {
       word: '{本|ほん}',
       partOfSpeech: 'noun',
 
-      meaning: 'sách'
+      meaning: {
+        vi: 'sách',
+        en: 'book'
+      }
     },
     {
       word: '{辞|じ}{書|しょ}',
       partOfSpeech: 'noun',
 
-      meaning: 'từ điển'
+      meaning: {
+        vi: 'từ điển',
+        en: 'dictionary'
+      }
     },
     {
       word: '{雑|ざっ}{誌|し}',
       partOfSpeech: 'noun',
 
-      meaning: 'tạp chí'
+      meaning: {
+        vi: 'tạp chí',
+        en: 'magazine'
+      }
     },
     {
       word: '{新|しん}{聞|ぶん}',
       partOfSpeech: 'noun',
 
-      meaning: 'tờ báo'
+      meaning: {
+        vi: 'tờ báo',
+        en: 'newspaper'
+      }
     },
     {
       word: 'ノート',
       partOfSpeech: 'noun',
-      meaning: 'notebook - vở (ghi bài)'
+      meaning: {
+        vi: 'notebook - vở (ghi bài)',
+        en: 'notebook (for class notes)'
+      }
     },
     {
       word: '{名|めい}{刺|し}',
       partOfSpeech: 'noun',
 
-      meaning: 'danh thiếp'
+      meaning: {
+        vi: 'danh thiếp',
+        en: 'business card'
+      }
     },
     {
       word: '{手|て}{帳|ちょう}',
       partOfSpeech: 'noun',
 
-      meaning: 'sổ tay (nhỏ, để ghi lịch hẹn, việc cần làm, ...)'
+      meaning: {
+        vi: 'sổ tay (nhỏ, để ghi lịch hẹn, việc cần làm, ...)',
+        en: 'pocket notebook, planner (small, for appointments, things to do, ...)'
+      }
     },
     {
       word: 'カード',
       partOfSpeech: 'noun',
-      meaning: 'card - thẻ (nói chung), thẻ tín dụng'
+      meaning: {
+        vi: 'card - thẻ (nói chung), thẻ tín dụng',
+        en: 'card (in general), credit card'
+      }
     },
     {
       word: 'テレホンカード',
       partOfSpeech: 'noun',
-      meaning: 'telephone card - thẻ điện thoại'
+      meaning: {
+        vi: 'telephone card - thẻ điện thoại',
+        en: 'telephone card'
+      }
     },
     {
       word: '{鉛|えん}{筆|ぴつ}',
       partOfSpeech: 'noun',
 
-      meaning: 'bút chì'
+      meaning: {
+        vi: 'bút chì',
+        en: 'pencil'
+      }
     },
     {
       word: 'ボールペン',
       partOfSpeech: 'noun',
-      meaning: 'ballpoint pen - bút bi'
+      meaning: {
+        vi: 'ballpoint pen - bút bi',
+        en: 'ballpoint pen'
+      }
     },
     {
       word: 'シャープペンシル',
       partOfSpeech: 'noun',
-      meaning: 'sharp pencil - bút chì bấm'
+      meaning: {
+        vi: 'sharp pencil - bút chì bấm',
+        en: 'mechanical pencil'
+      }
     },
     {
       word: '{鍵|かぎ}',
       partOfSpeech: 'noun',
 
-      meaning: 'chìa khóa'
+      meaning: {
+        vi: 'chìa khóa',
+        en: 'key'
+      }
     },
     {
       word: '{時|と}{計|けい}',
       partOfSpeech: 'noun',
 
-      meaning: 'đồng hồ'
+      meaning: {
+        vi: 'đồng hồ',
+        en: 'watch, clock'
+      }
     },
     {
       word: '{傘|かさ}',
       partOfSpeech: 'noun',
 
-      meaning: 'ô, dù'
+      meaning: {
+        vi: 'ô, dù',
+        en: 'umbrella'
+      }
     },
     {
       word: 'かばん',
       partOfSpeech: 'noun',
-      meaning: 'cặp, túi xách'
+      meaning: {
+        vi: 'cặp, túi xách',
+        en: 'bag, briefcase'
+      }
     },
-    { word: '{CD|シーディー}', partOfSpeech: 'noun', meaning: 'đĩa CD' },
+    {
+      word: '{CD|シーディー}',
+      partOfSpeech: 'noun',
+      meaning: {
+        vi: 'đĩa CD',
+        en: 'CD'
+      }
+    },
     {
       word: 'テレビ',
       partOfSpeech: 'noun',
-      meaning: 'television - tivi'
+      meaning: {
+        vi: 'television - tivi',
+        en: 'TV'
+      }
     },
     {
       word: 'ラジオ',
       partOfSpeech: 'noun',
-      meaning: 'radio'
+      meaning: {
+        vi: 'radio',
+        en: 'radio'
+      }
     },
     {
       word: 'カメラ',
       partOfSpeech: 'noun',
-      meaning: 'camera - máy ảnh'
+      meaning: {
+        vi: 'camera - máy ảnh',
+        en: 'camera'
+      }
     },
     {
       word: 'テープ',
       partOfSpeech: 'noun',
-      meaning: 'tape - băng cassette'
+      meaning: {
+        vi: 'tape - băng cassette',
+        en: 'cassette tape'
+      }
     },
     {
       word: 'テープレコーダー',
       partOfSpeech: 'noun',
-      meaning: 'tape recorder - máy ghi âm'
+      meaning: {
+        vi: 'tape recorder - máy ghi âm',
+        en: 'tape recorder'
+      }
     },
     {
       word: 'コンピューター',
       partOfSpeech: 'noun',
-      meaning: 'computer - máy tính (nói chung)'
+      meaning: {
+        vi: 'computer - máy tính (nói chung)',
+        en: 'computer (in general)'
+      }
     },
     {
       word: '{車|くるま}',
       partOfSpeech: 'noun',
 
-      meaning: 'xe hơi (cách nói thông dụng)'
+      meaning: {
+        vi: 'xe hơi (cách nói thông dụng)',
+        en: 'car (the everyday word)'
+      }
     },
     {
       word: '{自|じ}{動|どう}{車|しゃ}',
       partOfSpeech: 'noun',
 
-      meaning: 'ô tô, xe hơi (cách nói trang trọng)'
+      meaning: {
+        vi: 'ô tô, xe hơi (cách nói trang trọng)',
+        en: 'automobile, car (the formal word)'
+      }
     },
     {
       word: '{机|つくえ}',
       partOfSpeech: 'noun',
 
-      meaning: 'bàn học, bàn làm việc'
+      meaning: {
+        vi: 'bàn học, bàn làm việc',
+        en: 'desk'
+      }
     },
     {
       word: '{椅|い}{子|す}',
       partOfSpeech: 'noun',
 
-      meaning: 'ghế'
+      meaning: {
+        vi: 'ghế',
+        en: 'chair'
+      }
     },
     {
       word: 'チョコレート',
       partOfSpeech: 'noun',
-      meaning: 'chocolate - sô cô la'
+      meaning: {
+        vi: 'chocolate - sô cô la',
+        en: 'chocolate'
+      }
     },
     {
       word: 'コーヒー',
       partOfSpeech: 'noun',
-      meaning: 'coffee - cà phê'
+      meaning: {
+        vi: 'coffee - cà phê',
+        en: 'coffee'
+      }
     },
     {
       word: 'お{土|み}{産|やげ}',
       partOfSpeech: 'noun',
 
-      meaning: 'quà (mua khi đi xa về, hoặc mang khi đến thăm nhà)'
+      meaning: {
+        vi: 'quà (mua khi đi xa về, hoặc mang khi đến thăm nhà)',
+        en: "souvenir, gift (brought back from a trip, or taken when visiting someone's home)"
+      }
     },
     {
       word: '{日|に}{本|ほん}{語|ご}',
       partOfSpeech: 'noun',
 
-      meaning: 'tiếng Nhật'
+      meaning: {
+        vi: 'tiếng Nhật',
+        en: 'Japanese (language)'
+      }
     },
     {
       word: '{英|えい}{語|ご}',
       partOfSpeech: 'noun',
 
-      meaning: 'tiếng Anh'
+      meaning: {
+        vi: 'tiếng Anh',
+        en: 'English (language)'
+      }
     },
     {
       word: '{何|なん}',
       partOfSpeech: 'pronoun',
 
-      meaning: 'gì, cái gì'
+      meaning: {
+        vi: 'gì, cái gì',
+        en: 'what'
+      }
     },
     {
       word: 'そう',
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'adjective',
-      meaning: 'đúng vậy (như điều vừa nói)'
+      meaning: {
+        vi: 'đúng vậy (như điều vừa nói)',
+        en: "so, that's right (as was just said)"
+      }
     },
     {
       word: '{違|ちが}います',
       partOfSpeech: 'verb',
-      meaning: 'không phải, sai rồi; khác nhau'
+      meaning: {
+        vi: 'không phải, sai rồi; khác nhau',
+        en: "that's not right, wrong; to be different"
+      }
     },
     {
       word: '〜{語|ご}',
       partOfSpeech: 'suffix',
       speech: 'ご',
 
-      meaning: 'tiếng ~ (hậu tố)'
+      meaning: {
+        vi: 'tiếng ~ (hậu tố)',
+        en: '~ language (suffix)'
+      }
     }
   ],
   phrases: [
     {
       word: 'あのう、すみません。',
       partOfSpeech: 'expression',
-      meaning: 'À, xin lỗi... (mở lời để hỏi hoặc nhờ)'
+      meaning: {
+        vi: 'À, xin lỗi... (mở lời để hỏi hoặc nhờ)',
+        en: 'Um, excuse me... (before asking a question or a favor)'
+      }
     },
     {
       word: 'これは{何|なん}ですか？',
       partOfSpeech: 'expression',
-      meaning: 'Cái này là gì?'
+      meaning: {
+        vi: 'Cái này là gì?',
+        en: 'What is this?'
+      }
     },
     {
       word: 'そうですか。',
       partOfSpeech: 'expression',
-      meaning: 'Vậy à. / Ra vậy.'
+      meaning: {
+        vi: 'Vậy à. / Ra vậy.',
+        en: 'I see. / Is that so.'
+      }
     },
     {
       word: 'どうもありがとうございます。',
       partOfSpeech: 'expression',
-      meaning: 'Cảm ơn rất nhiều.'
+      meaning: {
+        vi: 'Cảm ơn rất nhiều.',
+        en: 'Thank you very much.'
+      }
     },
     {
       word: 'どうぞ。',
       partOfSpeech: 'adverb',
       meaningPartOfSpeech: 'expression',
-      meaning: 'Mời bạn. / Xin mời. (nói khi mời ai làm gì, đưa đồ cho ai, ...)'
+      meaning: {
+        vi: 'Mời bạn. / Xin mời. (nói khi mời ai làm gì, đưa đồ cho ai, ...)',
+        en: 'Here you are. / Please, go ahead. (when inviting someone to do something, handing something over, ...)'
+      }
     },
     {
       word: 'えっ。',
       partOfSpeech: 'interjection',
-      meaning: 'Hả? (khi nghe điều bất ngờ)'
+      meaning: {
+        vi: 'Hả? (khi nghe điều bất ngờ)',
+        en: 'Huh? / What? (when you hear something unexpected)'
+      }
     },
     {
       word: 'あ。',
       partOfSpeech: 'interjection',
-      meaning: 'À! / Ồ! (vừa nhận ra điều gì)'
+      meaning: {
+        vi: 'À! / Ồ! (vừa nhận ra điều gì)',
+        en: 'Ah! / Oh! (when you have just noticed something)'
+      }
     },
     {
       word: 'これからお{世|せ}{話|わ}になります。',
       partOfSpeech: 'expression',
-      meaning:
-        'Từ nay mong được anh/chị giúp đỡ. (câu cố định, nói khi mới chuyển đến, mới vào làm, ...)'
+      meaning: {
+        vi: 'Từ nay mong được anh/chị giúp đỡ. (câu cố định, nói khi mới chuyển đến, mới vào làm, ...)',
+        en: 'I look forward to your help from now on. (a set phrase, said when you have just moved in, started a job, ...)'
+      }
     },
     {
       word: 'こちらこそ、どうぞよろしくお{願|ねが}いします。',
       partOfSpeech: 'expression',
-      meaning:
-        'Tôi cũng rất mong được anh/chị giúp đỡ. (câu cố định, đáp lại どうぞよろしくおねがいします)'
+      meaning: {
+        vi: 'Tôi cũng rất mong được anh/chị giúp đỡ. (câu cố định, đáp lại どうぞよろしくおねがいします)',
+        en: 'I look forward to your support too. (a set phrase, the reply to どうぞよろしくおねがいします)'
+      }
     }
   ],
   conversation: [
     {
       id: 'conv-lesson2-1',
-      title: 'Cái này là gì?',
+      title: {
+        vi: 'Cái này là gì?',
+        en: 'What is this?'
+      },
       speakers: [
-        { id: 'alex', name: 'アレックス', gender: 'male' },
-        { id: 'maria', name: 'マリア', gender: 'female' }
+        {
+          id: 'alex',
+          name: 'アレックス',
+          gender: 'male'
+        },
+        {
+          id: 'maria',
+          name: 'マリア',
+          gender: 'female'
+        }
       ],
       lines: [
         {
           speakerId: 'alex',
           ja: 'すみません。これは{何|なん}ですか？',
-          meaning: 'Xin lỗi, cho hỏi cái này là gì?'
+          meaning: {
+            vi: 'Xin lỗi, cho hỏi cái này là gì?',
+            en: 'Excuse me. What is this?'
+          }
         },
         {
           speakerId: 'maria',
           ja: 'それはノートです。',
-          meaning: 'Đó là quyển vở.'
+          meaning: {
+            vi: 'Đó là quyển vở.',
+            en: "That's a notebook."
+          }
         },
         {
           speakerId: 'alex',
           ja: 'あれもノートですか？',
-          meaning: 'Cái kia cũng là vở à?'
+          meaning: {
+            vi: 'Cái kia cũng là vở à?',
+            en: 'Is that one over there a notebook too?'
+          }
         },
         {
           speakerId: 'maria',
           ja: 'いいえ、{違|ちが}います。あれは{辞|じ}{書|しょ}です。',
-          meaning: 'Không, không phải. Cái kia là từ điển.'
+          meaning: {
+            vi: 'Không, không phải. Cái kia là từ điển.',
+            en: "No, it isn't. That one is a dictionary."
+          }
         },
         {
           speakerId: 'alex',
           ja: '{英|えい}{語|ご}の{辞|じ}{書|しょ}ですか、{日|に}{本|ほん}{語|ご}の{辞|じ}{書|しょ}ですか？',
-          meaning: 'Từ điển tiếng Anh hay từ điển tiếng Nhật?'
+          meaning: {
+            vi: 'Từ điển tiếng Anh hay từ điển tiếng Nhật?',
+            en: 'Is it an English dictionary or a Japanese dictionary?'
+          }
         },
         {
           speakerId: 'maria',
           ja: '{日|に}{本|ほん}{語|ご}の{辞|じ}{書|しょ}です。',
-          meaning: 'Từ điển tiếng Nhật.'
+          meaning: {
+            vi: 'Từ điển tiếng Nhật.',
+            en: "It's a Japanese dictionary."
+          }
         },
         {
           speakerId: 'alex',
           ja: 'そうですか。どうもありがとうございます。',
-          meaning: 'Vậy à. Cảm ơn chị rất nhiều.'
+          meaning: {
+            vi: 'Vậy à. Cảm ơn chị rất nhiều.',
+            en: 'I see. Thank you very much.'
+          }
         }
       ]
     },
     {
       id: 'conv-lesson2-2',
-      title: 'Cái cặp và quyển sách',
+      title: {
+        vi: 'Cái cặp và quyển sách',
+        en: 'The bag and the book'
+      },
       speakers: [
-        { id: 'alex', name: 'アレックス', gender: 'male' },
-        { id: 'maria', name: 'マリア', gender: 'female' }
+        {
+          id: 'alex',
+          name: 'アレックス',
+          gender: 'male'
+        },
+        {
+          id: 'maria',
+          name: 'マリア',
+          gender: 'female'
+        }
       ],
       lines: [
         {
           speakerId: 'alex',
           ja: 'このかばんはだれのですか？',
-          meaning: 'Cái cặp này là của ai?'
+          meaning: {
+            vi: 'Cái cặp này là của ai?',
+            en: 'Whose bag is this?'
+          }
         },
         {
           speakerId: 'maria',
           ja: 'そのかばんは{私|わたし}のです。',
-          meaning: 'Cái cặp đó là của tôi.'
+          meaning: {
+            vi: 'Cái cặp đó là của tôi.',
+            en: 'That bag is mine.'
+          }
         },
         {
           speakerId: 'alex',
           ja: 'そうですか。どうぞ。',
-          meaning: 'Vậy à. Của chị đây.'
+          meaning: {
+            vi: 'Vậy à. Của chị đây.',
+            en: 'I see. Here you are.'
+          }
         },
         {
           speakerId: 'maria',
           ja: 'どうもありがとうございます。',
-          meaning: 'Cảm ơn anh rất nhiều.'
+          meaning: {
+            vi: 'Cảm ơn anh rất nhiều.',
+            en: 'Thank you very much.'
+          }
         },
         {
           speakerId: 'alex',
           ja: 'その{本|ほん}は{何|なん}の{本|ほん}ですか？',
-          meaning: 'Quyển sách đó là sách gì?'
+          meaning: {
+            vi: 'Quyển sách đó là sách gì?',
+            en: 'What kind of book is that?'
+          }
         },
         {
           speakerId: 'maria',
           ja: 'これは{日|に}{本|ほん}{語|ご}の{本|ほん}です。',
-          meaning: 'Đây là sách tiếng Nhật.'
+          meaning: {
+            vi: 'Đây là sách tiếng Nhật.',
+            en: 'This is a Japanese language book.'
+          }
         },
         {
           speakerId: 'alex',
           ja: 'そうですか。',
-          meaning: 'Vậy à.'
+          meaning: {
+            vi: 'Vậy à.',
+            en: 'I see.'
+          }
         }
       ]
     },
     {
       id: 'conv-lesson2-3',
-      title: 'Món quà',
+      title: {
+        vi: 'Món quà',
+        en: 'The souvenir'
+      },
       speakers: [
-        { id: 'maria', name: 'マリア', gender: 'female' },
-        { id: 'alex', name: 'アレックス', gender: 'male' }
+        {
+          id: 'maria',
+          name: 'マリア',
+          gender: 'female'
+        },
+        {
+          id: 'alex',
+          name: 'アレックス',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'maria',
           ja: 'あのう、アレックスさん。これはブラジルのチョコレートです。どうぞ。',
-          meaning: 'Anh Alex ơi, đây là sô cô la Brazil. Anh nhận nhé.'
+          meaning: {
+            vi: 'Anh Alex ơi, đây là sô cô la Brazil. Anh nhận nhé.',
+            en: 'Um, Alex, this is Brazilian chocolate. Here, please have it.'
+          }
         },
         {
           speakerId: 'alex',
           ja: 'えっ、お{土|み}{産|やげ}ですか？',
-          meaning: 'Hả, quà à?'
+          meaning: {
+            vi: 'Hả, quà à?',
+            en: 'Oh, is it a souvenir?'
+          }
         },
-        { speakerId: 'maria', ja: 'はい、そうです。', meaning: 'Vâng, đúng vậy.' },
+        {
+          speakerId: 'maria',
+          ja: 'はい、そうです。',
+          meaning: {
+            vi: 'Vâng, đúng vậy.',
+            en: "Yes, that's right."
+          }
+        },
         {
           speakerId: 'alex',
           ja: 'どうもありがとうございます。',
-          meaning: 'Cảm ơn chị rất nhiều.'
+          meaning: {
+            vi: 'Cảm ơn chị rất nhiều.',
+            en: 'Thank you very much.'
+          }
         }
       ]
     }
@@ -417,37 +675,77 @@ export const n5Lesson2: Lesson = {
   grammar: [
     {
       pattern: 'これ / それ / あれ は N です',
-      flashcardSentences: [{ ja: 'それは{傘|かさ}です。', meaning: 'Đó là cái ô.' }],
+      flashcardSentences: [
+        {
+          ja: 'それは{傘|かさ}です。',
+          meaning: {
+            vi: 'Đó là cái ô.',
+            en: 'That is an umbrella.'
+          }
+        }
+      ],
       clozes: [
         {
           before: '',
           answer: 'これ',
           after: 'は{辞|じ}{書|しょ}です。',
           distractors: ['それ', 'あれ', 'この'],
-          meaning: 'Đây là từ điển. (vật ở gần người nói)'
+          meaning: {
+            vi: 'Đây là từ điển. (vật ở gần người nói)',
+            en: 'This is a dictionary. (near the speaker)'
+          }
         },
         {
           before: '',
           answer: 'それ',
           after: 'は{私|わたし}の{傘|かさ}です。',
           distractors: ['これ', 'あれ', 'その'],
-          meaning: 'Đó là ô của tôi. (vật ở gần người nghe)'
+          meaning: {
+            vi: 'Đó là ô của tôi. (vật ở gần người nghe)',
+            en: 'That is my umbrella. (near the listener)'
+          }
         },
         {
           before: '',
           answer: 'あれ',
           after: 'は{時|と}{計|けい}です。',
           distractors: ['これ', 'それ', 'あの'],
-          meaning: 'Cái kia là đồng hồ. (vật ở xa cả hai người)'
+          meaning: {
+            vi: 'Cái kia là đồng hồ. (vật ở xa cả hai người)',
+            en: 'That over there is a clock. (far from both people)'
+          }
         }
       ],
-      title: 'これ / それ / あれ (cái này / cái đó / cái kia)',
-      explanation:
-        'これ = gần người nói, それ = gần người nghe, あれ = xa cả hai. Chúng đứng độc lập như "cái này/đó/kia".\nNhóm này dùng cho đồ vật. Khi giới thiệu người đang ở cạnh mình, nói こちらは ～さんです.',
+      title: {
+        vi: 'これ / それ / あれ (cái này / cái đó / cái kia)',
+        en: 'これ / それ / あれ (this / that / that over there)'
+      },
+      explanation: {
+        vi: 'これ = gần người nói, それ = gần người nghe, あれ = xa cả hai. Chúng đứng độc lập như "cái này/đó/kia".\nNhóm này dùng cho đồ vật. Khi giới thiệu người đang ở cạnh mình, nói こちらは ～さんです.',
+        en: 'これ = near the speaker, それ = near the listener, あれ = far from both. English has only "this" and "that", so "that" can be それ or あれ. These words stand on their own, with no noun after them.\nThey are for things. To introduce a person who is next to you, say こちらは ～さんです.'
+      },
       examples: [
-        { ja: 'これは{辞|じ}{書|しょ}です。', meaning: 'Đây là từ điển.' },
-        { ja: 'それは{新|しん}{聞|ぶん}です。', meaning: 'Đó là tờ báo.' },
-        { ja: 'あれは{時|と}{計|けい}です。', meaning: 'Cái kia là đồng hồ.' }
+        {
+          ja: 'これは{辞|じ}{書|しょ}です。',
+          meaning: {
+            vi: 'Đây là từ điển.',
+            en: 'This is a dictionary.'
+          }
+        },
+        {
+          ja: 'それは{新|しん}{聞|ぶん}です。',
+          meaning: {
+            vi: 'Đó là tờ báo.',
+            en: 'That is a newspaper.'
+          }
+        },
+        {
+          ja: 'あれは{時|と}{計|けい}です。',
+          meaning: {
+            vi: 'Cái kia là đồng hồ.',
+            en: 'That over there is a clock.'
+          }
+        }
       ]
     },
     {
@@ -455,7 +753,10 @@ export const n5Lesson2: Lesson = {
       flashcardSentences: [
         {
           ja: 'その{時|と}{計|けい}は{私|わたし}のです。',
-          meaning: 'Cái đồng hồ đó là của tôi.'
+          meaning: {
+            vi: 'Cái đồng hồ đó là của tôi.',
+            en: 'That watch is mine.'
+          }
         }
       ],
       clozes: [
@@ -464,34 +765,63 @@ export const n5Lesson2: Lesson = {
           answer: 'この',
           after: 'かばんは{私|わたし}のです。',
           distractors: ['その', 'あの', 'これ'],
-          meaning: 'Cái cặp này là của tôi.'
+          meaning: {
+            vi: 'Cái cặp này là của tôi.',
+            en: 'This bag is mine.'
+          }
         },
         {
           before: '',
           answer: 'その',
           after: '{時|と}{計|けい}は{日|に}{本|ほん}のです。',
           distractors: ['この', 'あの', 'それ'],
-          meaning: 'Cái đồng hồ đó là hàng Nhật.'
+          meaning: {
+            vi: 'Cái đồng hồ đó là hàng Nhật.',
+            en: 'That watch is a Japanese one. (near the listener)'
+          }
         },
         {
           before: '',
           answer: 'あの',
           after: '{人|ひと}はだれですか？',
           distractors: ['この', 'その', 'あれ'],
-          meaning: 'Người kia là ai?'
+          meaning: {
+            vi: 'Người kia là ai?',
+            en: 'Who is that person over there?'
+          }
         }
       ],
-      title: 'この / その / あの + danh từ',
-      explanation:
-        'Khác với これ/それ/あれ, nhóm này luôn đứng ngay trước danh từ: この{本|ほん} = "quyển sách này". Không nói これ{本|ほん}.\nKhoảng cách tính như これ, それ, あれ: この gần người nói, その gần người nghe, あの xa cả hai. Nhóm này dùng được cả cho người: あの{人|ひと} (người kia).\nHỏi "cái nào" trong ba thứ trở lên thì dùng どれ (đứng một mình, như これ) hoặc どの + danh từ (như この). Ví dụ: リンさんの {傘|かさ}は どれですか (Ô của chị Lin là cái nào?).',
+      title: {
+        vi: 'この / その / あの + danh từ',
+        en: 'この / その / あの + noun'
+      },
+      explanation: {
+        vi: 'Khác với これ/それ/あれ, nhóm này luôn đứng ngay trước danh từ: この{本|ほん} = "quyển sách này". Không nói これ{本|ほん}.\nKhoảng cách tính như これ, それ, あれ: この gần người nói, その gần người nghe, あの xa cả hai. Nhóm này dùng được cả cho người: あの{人|ひと} (người kia).\nHỏi "cái nào" trong ba thứ trở lên thì dùng どれ (đứng một mình, như これ) hoặc どの + danh từ (như この). Ví dụ: リンさんの {傘|かさ}は どれですか (Ô của chị Lin là cái nào?).',
+        en: 'Unlike これ/それ/あれ, these words always come right before a noun: この{本|ほん} = "this book". You cannot say これ{本|ほん}.\nThe distances are the same as for これ, それ, あれ: この is near the speaker, その is near the listener, あの is far from both. You can use these words for people too: あの{人|ひと} (that person over there).\nTo ask "which" out of three or more, use どれ (on its own, like これ) or どの + noun (like この). For example: リンさんの {傘|かさ}は どれですか (Which one is Ms. Lin\'s umbrella?).'
+      },
 
       examples: [
-        { ja: 'このかばんは{私|わたし}のです。', meaning: 'Cái cặp này là của tôi.' },
+        {
+          ja: 'このかばんは{私|わたし}のです。',
+          meaning: {
+            vi: 'Cái cặp này là của tôi.',
+            en: 'This bag is mine.'
+          }
+        },
         {
           ja: 'その{時|と}{計|けい}は{日|に}{本|ほん}のです。',
-          meaning: 'Cái đồng hồ đó là hàng Nhật.'
+          meaning: {
+            vi: 'Cái đồng hồ đó là hàng Nhật.',
+            en: 'That watch is a Japanese one.'
+          }
         },
-        { ja: 'あの{人|ひと}はだれですか？', meaning: 'Người kia là ai?' }
+        {
+          ja: 'あの{人|ひと}はだれですか？',
+          meaning: {
+            vi: 'Người kia là ai?',
+            en: 'Who is that person over there?'
+          }
+        }
       ]
     },
     {
@@ -499,7 +829,10 @@ export const n5Lesson2: Lesson = {
       flashcardSentences: [
         {
           ja: 'これは{日|に}{本|ほん}{語|ご}の{本|ほん}です。',
-          meaning: 'Đây là sách tiếng Nhật.'
+          meaning: {
+            vi: 'Đây là sách tiếng Nhật.',
+            en: 'This is a Japanese language book.'
+          }
         }
       ],
       clozes: [
@@ -508,69 +841,121 @@ export const n5Lesson2: Lesson = {
           answer: 'の',
           after: '{本|ほん}です。',
           distractors: ['は', 'も', 'と'],
-          meaning: 'Đây là sách của tôi.'
+          meaning: {
+            vi: 'Đây là sách của tôi.',
+            en: 'This is my book.'
+          }
         },
         {
           before: 'それは{日|に}{本|ほん}{語|ご}',
           answer: 'の',
           after: '{雑|ざっ}{誌|し}です。',
           distractors: ['は', 'も', 'と'],
-          meaning: 'Đó là tạp chí tiếng Nhật.'
+          meaning: {
+            vi: 'Đó là tạp chí tiếng Nhật.',
+            en: 'That is a Japanese language magazine.'
+          }
         },
         {
           before: 'あれは',
           answer: 'だれの',
           after: '{傘|かさ}ですか？',
           distractors: ['だれ', 'どなた', '{何|なん}の'],
-          meaning: 'Kia là ô của ai?'
+          meaning: {
+            vi: 'Kia là ô của ai?',
+            en: 'Whose umbrella is that over there?'
+          }
         }
       ],
-      title: 'の (sở hữu / nội dung / xuất xứ)',
-      explanation:
-        'の nối hai danh từ. Thứ tự ngược với tiếng Việt: từ bổ nghĩa đứng trước, danh từ chính đứng sau.\n- Sở hữu: {私|わたし}の {本|ほん} (sách của tôi).\n- Nội dung, loại: {日|に}{本|ほん}{語|ご}の {本|ほん} (sách tiếng Nhật).\n- Xuất xứ: {日|に}{本|ほん}の {時|と}{計|けい} (đồng hồ Nhật).\nKhi đã rõ đang nói về vật gì, の có thể thay cho danh từ chỉ vật đó: {山|やま}{田|だ}さんのです = "của anh Yamada". Chỉ nói vậy khi thứ được sở hữu là đồ vật, không phải người: không nói ミラーさんは IMCのです để chỉ nhân viên của IMC. Lúc đó phải nói đủ: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nPhủ định: {私|わたし}のじゃありません (không phải của tôi).',
+      title: {
+        vi: 'の (sở hữu / nội dung / xuất xứ)',
+        en: 'の (owner / content / origin)'
+      },
+      explanation: {
+        vi: 'の nối hai danh từ. Thứ tự ngược với tiếng Việt: từ bổ nghĩa đứng trước, danh từ chính đứng sau.\n- Sở hữu: {私|わたし}の {本|ほん} (sách của tôi).\n- Nội dung, loại: {日|に}{本|ほん}{語|ご}の {本|ほん} (sách tiếng Nhật).\n- Xuất xứ: {日|に}{本|ほん}の {時|と}{計|けい} (đồng hồ Nhật).\nKhi đã rõ đang nói về vật gì, の có thể thay cho danh từ chỉ vật đó: {山|やま}{田|だ}さんのです = "của anh Yamada". Chỉ nói vậy khi thứ được sở hữu là đồ vật, không phải người: không nói ミラーさんは IMCのです để chỉ nhân viên của IMC. Lúc đó phải nói đủ: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nPhủ định: {私|わたし}のじゃありません (không phải của tôi).',
+        en: 'の joins two nouns. The noun that describes comes first, and the main noun comes last.\n- Owner: {私|わたし}の {本|ほん} (my book).\n- Content, type: {日|に}{本|ほん}{語|ご}の {本|ほん} (a Japanese language book).\n- Origin: {日|に}{本|ほん}の {時|と}{計|けい} (a Japanese watch).\nWhen it is clear what thing you are talking about, you can leave out the noun after の: {山|やま}{田|だ}さんのです = "It\'s Mr. Yamada\'s". This works only when what belongs to someone is a thing, not a person: do not say ミラーさんは IMCのです to mean that he is an IMC employee. In that case, say the whole phrase: ミラーさんは IMCの {社|しゃ}{員|いん}です.\nNegative: {私|わたし}のじゃありません (it is not mine).'
+      },
 
       examples: [
-        { ja: 'これは{私|わたし}の{本|ほん}です。', meaning: 'Đây là sách của tôi.' },
+        {
+          ja: 'これは{私|わたし}の{本|ほん}です。',
+          meaning: {
+            vi: 'Đây là sách của tôi.',
+            en: 'This is my book.'
+          }
+        },
         {
           ja: 'それは{日|に}{本|ほん}{語|ご}の{雑|ざっ}{誌|し}です。',
-          meaning: 'Đó là tạp chí tiếng Nhật.'
+          meaning: {
+            vi: 'Đó là tạp chí tiếng Nhật.',
+            en: 'That is a Japanese language magazine.'
+          }
         },
         {
           ja: 'これは{日|に}{本|ほん}の{時|と}{計|けい}です。',
-          meaning: 'Đây là đồng hồ Nhật.'
+          meaning: {
+            vi: 'Đây là đồng hồ Nhật.',
+            en: 'This is a Japanese watch.'
+          }
         }
       ],
       answers: {
-        explanation:
-          'Hỏi chủ sở hữu thì dùng だれの (của ai). Hỏi nội dung hay loại thì dùng {何|なん}の (gì, về cái gì).',
+        explanation: {
+          vi: 'Hỏi chủ sở hữu thì dùng だれの (của ai). Hỏi nội dung hay loại thì dùng {何|なん}の (gì, về cái gì).',
+          en: 'Ask about the owner with だれの (whose). Ask about the content or type with {何|なん}の (what kind of, about what).'
+        },
         examples: [
           {
             ja: 'あれはだれの{傘|かさ}ですか？',
-            meaning: 'Kia là ô của ai?',
+            meaning: {
+              vi: 'Kia là ô của ai?',
+              en: 'Whose umbrella is that over there?'
+            },
 
             dialogueGroup: 'qa-2-3-1',
-            speaker: { name: 'リン', gender: 'female' }
+            speaker: {
+              name: 'リン',
+              gender: 'female'
+            }
           },
           {
             ja: '{山|やま}{田|だ}さんのです。',
-            meaning: 'Của anh Yamada.',
+            meaning: {
+              vi: 'Của anh Yamada.',
+              en: "It's Mr. Yamada's."
+            },
 
             dialogueGroup: 'qa-2-3-1',
-            speaker: { name: 'トム', gender: 'male' }
+            speaker: {
+              name: 'トム',
+              gender: 'male'
+            }
           },
           {
             ja: 'それは{何|なん}の{雑|ざっ}{誌|し}ですか？',
-            meaning: 'Đó là tạp chí gì?',
+            meaning: {
+              vi: 'Đó là tạp chí gì?',
+              en: 'What kind of magazine is that?'
+            },
 
             dialogueGroup: 'qa-2-3-2',
-            speaker: { name: 'ユキ', gender: 'female' }
+            speaker: {
+              name: 'ユキ',
+              gender: 'female'
+            }
           },
           {
             ja: 'これは{車|くるま}の{雑|ざっ}{誌|し}です。',
-            meaning: 'Đây là tạp chí về xe hơi.',
+            meaning: {
+              vi: 'Đây là tạp chí về xe hơi.',
+              en: 'This is a car magazine.'
+            },
 
             dialogueGroup: 'qa-2-3-2',
-            speaker: { name: 'ケン', gender: 'male' }
+            speaker: {
+              name: 'ケン',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -580,9 +965,18 @@ export const n5Lesson2: Lesson = {
       flashcardSentences: [
         {
           ja: 'それは{鍵|かぎ}です。',
-          meaning: 'Đó là cái chìa khóa. (trả lời câu "Cái này là gì?")'
+          meaning: {
+            vi: 'Đó là cái chìa khóa. (trả lời câu "Cái này là gì?")',
+            en: 'That\'s a key. (answer to "What is this?")'
+          }
         },
-        { ja: 'あれは{何|なん}ですか？', meaning: 'Cái kia là gì?' }
+        {
+          ja: 'あれは{何|なん}ですか？',
+          meaning: {
+            vi: 'Cái kia là gì?',
+            en: 'What is that over there?'
+          }
+        }
       ],
 
       clozes: [
@@ -591,60 +985,100 @@ export const n5Lesson2: Lesson = {
           answer: '{何|なん}',
           after: 'ですか？',
           distractors: ['だれ', 'どなた', '{何|なん}{歳|さい}'],
-          meaning: 'Cái này là gì?'
+          meaning: {
+            vi: 'Cái này là gì?',
+            en: 'What is this?'
+          }
         },
         {
           before: 'あれは',
           answer: '{何|なん}',
           after: 'の{雑|ざっ}{誌|し}ですか？',
           distractors: ['だれ', 'どなた', 'おいくつ'],
-          meaning: 'Cái kia là tạp chí gì?'
+          meaning: {
+            vi: 'Cái kia là tạp chí gì?',
+            en: 'What kind of magazine is that over there?'
+          }
         },
         {
           before: 'お{名|な}{前|まえ}は',
           answer: '{何|なん}',
           after: 'ですか？',
           distractors: ['だれ', 'どなた', 'おいくつ'],
-          meaning: 'Bạn tên là gì?'
+          meaning: {
+            vi: 'Bạn tên là gì?',
+            en: 'What is your name?'
+          }
         }
       ],
-      title: 'Hỏi "là cái gì?" với {何|なん}',
+      title: {
+        vi: 'Hỏi "là cái gì?" với {何|なん}',
+        en: 'Asking "what is it?" with {何|なん}'
+      },
 
-      explanation:
-        '{何|なん} (なん) nghĩa là "gì, cái gì". Đặt vào vị trí danh từ chưa biết để hỏi đó là gì.',
+      explanation: {
+        vi: '{何|なん} (なん) nghĩa là "gì, cái gì". Đặt vào vị trí danh từ chưa biết để hỏi đó là gì.',
+        en: '{何|なん} (なん) means "what". Put it in the place of the noun you do not know to ask what something is.'
+      },
 
       examples: [],
       answers: {
-        explanation:
-          'Trả lời bằng tên của vật đó: ～です. Chọn từ theo vị trí của chính mình nên thường phải đổi: hỏi これ thì đáp それ, hỏi それ thì đáp これ, hỏi あれ thì vẫn đáp あれ. Nếu vật ở gần cả hai người thì cả hai cùng dùng これ. この, その, あの cũng đổi như vậy.',
+        explanation: {
+          vi: 'Trả lời bằng tên của vật đó: ～です. Chọn từ theo vị trí của chính mình nên thường phải đổi: hỏi これ thì đáp それ, hỏi それ thì đáp これ, hỏi あれ thì vẫn đáp あれ. Nếu vật ở gần cả hai người thì cả hai cùng dùng これ. この, その, あの cũng đổi như vậy.',
+          en: 'Answer with the name of the thing: ～です. Choose the word by where you yourself are, so it often changes: asked with これ, answer with それ; asked with それ, answer with これ; asked with あれ, still answer with あれ. If the thing is near both of you, both of you say これ. この, その and あの change in the same way.'
+        },
         examples: [
           {
             ja: 'これは{何|なん}ですか？',
-            meaning: 'Cái này là gì?',
+            meaning: {
+              vi: 'Cái này là gì?',
+              en: 'What is this?'
+            },
 
             dialogueGroup: 'qa-2-4-1',
-            speaker: { name: 'ミラー', gender: 'male' }
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
           },
           {
             ja: 'それは{手|て}{帳|ちょう}です。',
-            meaning: 'Đó là sổ tay.',
+            meaning: {
+              vi: 'Đó là sổ tay.',
+              en: 'That is a pocket notebook.'
+            },
 
             dialogueGroup: 'qa-2-4-1',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           },
           {
             ja: 'それは{何|なん}ですか？',
-            meaning: 'Cái đó là gì?',
+            meaning: {
+              vi: 'Cái đó là gì?',
+              en: 'What is that?'
+            },
 
             dialogueGroup: 'qa-2-4-2',
-            speaker: { name: 'マイ', gender: 'female' }
+            speaker: {
+              name: 'マイ',
+              gender: 'female'
+            }
           },
           {
             ja: 'これは{鍵|かぎ}です。',
-            meaning: 'Đây là chìa khóa.',
+            meaning: {
+              vi: 'Đây là chìa khóa.',
+              en: 'This is a key.'
+            },
 
             dialogueGroup: 'qa-2-4-2',
-            speaker: { name: 'アレックス', gender: 'male' }
+            speaker: {
+              name: 'アレックス',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -654,15 +1088,24 @@ export const n5Lesson2: Lesson = {
       flashcardSentences: [
         {
           ja: 'これはリンさんの{鍵|かぎ}ですか？',
-          meaning: 'Đây là chìa khóa của chị Lin phải không?'
+          meaning: {
+            vi: 'Đây là chìa khóa của chị Lin phải không?',
+            en: "Is this Ms. Lin's key?"
+          }
         },
         {
           ja: 'はい、そうです。',
-          meaning: 'Vâng, đúng vậy. (trả lời câu "Đây là chìa khóa của chị Lin phải không?")'
+          meaning: {
+            vi: 'Vâng, đúng vậy. (trả lời câu "Đây là chìa khóa của chị Lin phải không?")',
+            en: 'Yes, that\'s right. (answer to "Is this Ms. Lin\'s key?")'
+          }
         },
         {
           ja: 'いいえ、{違|ちが}います。',
-          meaning: 'Không, không phải. (trả lời câu "Đây là chìa khóa của chị Lin phải không?")'
+          meaning: {
+            vi: 'Không, không phải. (trả lời câu "Đây là chìa khóa của chị Lin phải không?")',
+            en: 'No, it isn\'t. (answer to "Is this Ms. Lin\'s key?")'
+          }
         }
       ],
 
@@ -672,55 +1115,93 @@ export const n5Lesson2: Lesson = {
           answer: 'そうです',
           after: '。」',
           distractors: ['{違|ちが}います', 'そうですか', 'じゃありません'],
-          meaning: 'Đó là từ điển phải không? - Vâng, đúng vậy.'
+          meaning: {
+            vi: 'Đó là từ điển phải không? - Vâng, đúng vậy.',
+            en: "Is that a dictionary? - Yes, that's right."
+          }
         },
         {
           before: '「これはシャープペンシルですか？」「いいえ、',
           answer: '{違|ちが}います',
           after: '。ボールペンです。」',
           distractors: ['そうです', 'そうですか', 'じゃありません'],
-          meaning: 'Đây là bút chì bấm phải không? - Không, không phải. Là bút bi.'
+          meaning: {
+            vi: 'Đây là bút chì bấm phải không? - Không, không phải. Là bút bi.',
+            en: "Is this a mechanical pencil? - No, it isn't. It's a ballpoint pen."
+          }
         },
         {
           before: '「これはリンさんの{鍵|かぎ}ですか？」「はい、',
           answer: 'そうです',
           after: '。」',
           distractors: ['{違|ちが}います', 'そうですか', 'じゃありません'],
-          meaning: 'Đây là chìa khóa của chị Lin phải không? - Vâng, đúng vậy.'
+          meaning: {
+            vi: 'Đây là chìa khóa của chị Lin phải không? - Vâng, đúng vậy.',
+            en: "Is this Ms. Lin's key? - Yes, that's right."
+          }
         }
       ],
-      title: 'Trả lời câu hỏi có/không về danh từ',
-      explanation:
-        'Với câu hỏi có/không về danh từ, nếu đúng thì trả lời はい、そうです. Nếu sai thì nói {違|ちが}います hoặc nói luôn câu trả lời đúng. そうではありません cùng nghĩa nhưng ít dùng, nghe hiểu là đủ.',
+      title: {
+        vi: 'Trả lời câu hỏi có/không về danh từ',
+        en: 'Answering yes/no questions about nouns'
+      },
+      explanation: {
+        vi: 'Với câu hỏi có/không về danh từ, nếu đúng thì trả lời はい、そうです. Nếu sai thì nói {違|ちが}います hoặc nói luôn câu trả lời đúng. そうではありません cùng nghĩa nhưng ít dùng, nghe hiểu là đủ.',
+        en: 'When a yes/no question is about a noun, answer はい、そうです if it is right. If it is wrong, say {違|ちが}います or simply give the right answer. そうではありません means the same but is not common, so it is enough to understand it when you hear it.'
+      },
 
       examples: [],
       answers: {
         examples: [
           {
             ja: 'それは{辞|じ}{書|しょ}ですか？',
-            meaning: 'Đó là từ điển phải không?',
+            meaning: {
+              vi: 'Đó là từ điển phải không?',
+              en: 'Is that a dictionary?'
+            },
 
             dialogueGroup: 'qa-2-5-1',
-            speaker: { name: 'トム', gender: 'male' }
+            speaker: {
+              name: 'トム',
+              gender: 'male'
+            }
           },
           {
             ja: 'はい、そうです。',
-            meaning: 'Vâng, đúng vậy.',
+            meaning: {
+              vi: 'Vâng, đúng vậy.',
+              en: "Yes, that's right."
+            },
             dialogueGroup: 'qa-2-5-1',
-            speaker: { name: 'ユキ', gender: 'female' }
+            speaker: {
+              name: 'ユキ',
+              gender: 'female'
+            }
           },
           {
             ja: 'これはシャープペンシルですか？',
-            meaning: 'Đây là bút chì bấm phải không?',
+            meaning: {
+              vi: 'Đây là bút chì bấm phải không?',
+              en: 'Is this a mechanical pencil?'
+            },
             dialogueGroup: 'qa-2-5-2',
-            speaker: { name: 'リン', gender: 'female' }
+            speaker: {
+              name: 'リン',
+              gender: 'female'
+            }
           },
           {
             ja: 'いいえ、{違|ちが}います。ボールペンです。',
-            meaning: 'Không, không phải. Là bút bi.',
+            meaning: {
+              vi: 'Không, không phải. Là bút bi.',
+              en: "No, it isn't. It's a ballpoint pen."
+            },
 
             dialogueGroup: 'qa-2-5-2',
-            speaker: { name: '山田', gender: 'male' }
+            speaker: {
+              name: '山田',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -730,11 +1211,17 @@ export const n5Lesson2: Lesson = {
       flashcardSentences: [
         {
           ja: 'それはボールペンですか、シャープペンシルですか？',
-          meaning: 'Đó là bút bi hay bút chì bấm?'
+          meaning: {
+            vi: 'Đó là bút bi hay bút chì bấm?',
+            en: 'Is that a ballpoint pen or a mechanical pencil?'
+          }
         },
         {
           ja: 'ボールペンです。',
-          meaning: 'Là bút bi. (trả lời câu "Đó là bút bi hay bút chì bấm?")'
+          meaning: {
+            vi: 'Là bút bi. (trả lời câu "Đó là bút bi hay bút chì bấm?")',
+            en: 'It\'s a ballpoint pen. (answer to "Is that a ballpoint pen or a mechanical pencil?")'
+          }
         }
       ],
       clozes: [
@@ -743,42 +1230,72 @@ export const n5Lesson2: Lesson = {
           answer: 'か',
           after: '、{雑|ざっ}{誌|し}ですか？',
           distractors: ['は', 'も', 'の'],
-          meaning: 'Đây là sách hay tạp chí?'
+          meaning: {
+            vi: 'Đây là sách hay tạp chí?',
+            en: 'Is this a book or a magazine?'
+          }
         },
         {
           before: 'それはボールペンです',
           answer: 'か',
           after: '、シャープペンシルですか？',
           distractors: ['は', 'も', 'の'],
-          meaning: 'Đó là bút bi hay bút chì bấm?'
+          meaning: {
+            vi: 'Đó là bút bi hay bút chì bấm?',
+            en: 'Is that a ballpoint pen or a mechanical pencil?'
+          }
         },
         {
           before: 'あの{人|ひと}は{先|せん}{生|せい}です',
           answer: 'か',
           after: '、{学|がく}{生|せい}ですか？',
           distractors: ['は', 'も', 'の'],
-          meaning: 'Người kia là giáo viên hay sinh viên?'
+          meaning: {
+            vi: 'Người kia là giáo viên hay sinh viên?',
+            en: 'Is that person a teacher or a student?'
+          }
         }
       ],
-      title: 'Chọn một trong các phương án',
-      explanation: 'Đặt hai hay nhiều câu hỏi có か liền nhau để người nghe chọn một.',
+      title: {
+        vi: 'Chọn một trong các phương án',
+        en: 'Choosing between options'
+      },
+      explanation: {
+        vi: 'Đặt hai hay nhiều câu hỏi có か liền nhau để người nghe chọn một.',
+        en: 'Put two or more questions ending in か one after the other to let the listener choose one. There is no word for "or".'
+      },
       examples: [],
       answers: {
-        explanation: 'Trả lời bằng phương án đã chọn, không dùng はい hay いいえ.',
+        explanation: {
+          vi: 'Trả lời bằng phương án đã chọn, không dùng はい hay いいえ.',
+          en: 'Answer with the option you choose, not with はい or いいえ.'
+        },
         examples: [
           {
             ja: 'これは{本|ほん}ですか、{雑|ざっ}{誌|し}ですか？',
-            meaning: 'Đây là sách hay tạp chí?',
+            meaning: {
+              vi: 'Đây là sách hay tạp chí?',
+              en: 'Is this a book or a magazine?'
+            },
 
             dialogueGroup: 'qa-2-6-1',
-            speaker: { name: 'ケン', gender: 'male' }
+            speaker: {
+              name: 'ケン',
+              gender: 'male'
+            }
           },
           {
             ja: '{本|ほん}です。',
-            meaning: 'Là sách.',
+            meaning: {
+              vi: 'Là sách.',
+              en: "It's a book."
+            },
 
             dialogueGroup: 'qa-2-6-1',
-            speaker: { name: 'マイ', gender: 'female' }
+            speaker: {
+              name: 'マイ',
+              gender: 'female'
+            }
           }
         ]
       }
@@ -788,7 +1305,10 @@ export const n5Lesson2: Lesson = {
       flashcardSentences: [
         {
           ja: 'このチョコレートはお{土|み}{産|やげ}です。',
-          meaning: 'Sô cô la này là quà.'
+          meaning: {
+            vi: 'Sô cô la này là quà.',
+            en: 'This chocolate is a souvenir.'
+          }
         }
       ],
       clozes: [
@@ -797,33 +1317,61 @@ export const n5Lesson2: Lesson = {
           answer: 'お',
           after: '{土|み}{産|やげ}です。',
           distractors: ['ご', 'の', 'も'],
-          meaning: 'Đây là quà.'
+          meaning: {
+            vi: 'Đây là quà.',
+            en: 'This is a souvenir.'
+          }
         },
         {
           before: '',
           answer: 'お',
           after: '{名|な}{前|まえ}は{何|なん}ですか？',
           distractors: ['ご', 'の', 'も'],
-          meaning: 'Bạn tên là gì?'
+          meaning: {
+            vi: 'Bạn tên là gì?',
+            en: 'What is your name?'
+          }
         },
         {
           before: 'これは{山|やま}{田|だ}さんの',
           answer: 'お',
           after: '{土|み}{産|やげ}です。',
           distractors: ['ご', 'の', 'も'],
-          meaning: 'Đây là quà của anh Yamada.'
+          meaning: {
+            vi: 'Đây là quà của anh Yamada.',
+            en: "This is Mr. Yamada's souvenir."
+          }
         }
       ],
-      title: 'Tiền tố lịch sự お',
-      explanation:
-        'お đứng trước danh từ để lịch sự hơn, như お{名|な}{前|まえ} (tên của bạn). Không phải danh từ nào cũng thêm được (không nói おかばん, おテレビ), nên hãy học theo từng từ. Có từ thường được nói kèm お, như お{土|み}{産|やげ}.',
+      title: {
+        vi: 'Tiền tố lịch sự お',
+        en: 'Polite prefix お'
+      },
+      explanation: {
+        vi: 'お đứng trước danh từ để lịch sự hơn, như お{名|な}{前|まえ} (tên của bạn). Không phải danh từ nào cũng thêm được (không nói おかばん, おテレビ), nên hãy học theo từng từ. Có từ thường được nói kèm お, như お{土|み}{産|やげ}.',
+        en: 'お goes before a noun to make it more polite, as in お{名|な}{前|まえ} (your name). You cannot add it to every noun (おかばん and おテレビ are not said), so learn it word by word. Some words are usually said with お, like お{土|み}{産|やげ}.'
+      },
 
-      examples: [{ ja: 'これはお{土|み}{産|やげ}です。', meaning: 'Đây là quà.' }]
+      examples: [
+        {
+          ja: 'これはお{土|み}{産|やげ}です。',
+          meaning: {
+            vi: 'Đây là quà.',
+            en: 'This is a souvenir.'
+          }
+        }
+      ]
     },
     {
       pattern: 'そうですか',
       flashcardSentences: [
-        { ja: 'あ、そうですか。', meaning: 'À, vậy à. (vừa nghe được thông tin mới)' }
+        {
+          ja: 'あ、そうですか。',
+          meaning: {
+            vi: 'À, vậy à. (vừa nghe được thông tin mới)',
+            en: 'Oh, I see. (you have just heard something new)'
+          }
+        }
       ],
       clozes: [
         {
@@ -831,48 +1379,80 @@ export const n5Lesson2: Lesson = {
           answer: 'そうですか',
           after: '。」',
           distractors: ['そうです', '{違|ちが}います', 'じゃありません'],
-          meaning: 'Cái ô này là của anh Yamada. - Vậy à.'
+          meaning: {
+            vi: 'Cái ô này là của anh Yamada. - Vậy à.',
+            en: "This umbrella is Mr. Yamada's. - I see."
+          }
         },
         {
           before: '「あの{人|ひと}は{先|せん}{生|せい}じゃありません。{学|がく}{生|せい}です。」「',
           answer: 'そうですか',
           after: '。」',
           distractors: ['そうです', '{違|ちが}います', 'じゃありません'],
-          meaning: 'Người kia không phải là giáo viên. Là sinh viên. - Vậy à.'
+          meaning: {
+            vi: 'Người kia không phải là giáo viên. Là sinh viên. - Vậy à.',
+            en: "That person is not a teacher. They're a student. - I see."
+          }
         },
         {
           before: '「これは{日|に}{本|ほん}のチョコレートです。」「あ、',
           answer: 'そうですか',
           after: '。」',
           distractors: ['そうです', '{違|ちが}います', 'じゃありません'],
-          meaning: 'Đây là sô cô la Nhật. - À, vậy à.'
+          meaning: {
+            vi: 'Đây là sô cô la Nhật. - À, vậy à.',
+            en: 'This is Japanese chocolate. - Oh, I see.'
+          }
         }
       ],
-      title: 'Đáp lại khi nghe thông tin mới',
-      explanation:
-        'そうですか cho biết mình vừa nghe được thông tin mới và đã hiểu. Đọc xuống giọng, khác với câu hỏi có か.',
+      title: {
+        vi: 'Đáp lại khi nghe thông tin mới',
+        en: 'Responding to new information'
+      },
+      explanation: {
+        vi: 'そうですか cho biết mình vừa nghe được thông tin mới và đã hiểu. Đọc xuống giọng, khác với câu hỏi có か.',
+        en: 'そうですか shows that you have just heard something new and understood it. Your voice goes down at the end, unlike in a question with か.'
+      },
       examples: [],
       answers: {
         examples: [
           {
             ja: 'この{傘|かさ}はリンさんのですか？',
-            meaning: 'Cái ô này là của chị Lin phải không?',
+            meaning: {
+              vi: 'Cái ô này là của chị Lin phải không?',
+              en: "Is this umbrella Ms. Lin's?"
+            },
 
             dialogueGroup: 'qa-2-8-1',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           },
           {
             ja: 'いいえ、{違|ちが}います。{山|やま}{田|だ}さんのです。',
-            meaning: 'Không, không phải. Của anh Yamada.',
+            meaning: {
+              vi: 'Không, không phải. Của anh Yamada.',
+              en: "No, it isn't. It's Mr. Yamada's."
+            },
 
             dialogueGroup: 'qa-2-8-1',
-            speaker: { name: 'ミラー', gender: 'male' }
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
           },
           {
             ja: 'そうですか。',
-            meaning: 'Vậy à.',
+            meaning: {
+              vi: 'Vậy à.',
+              en: 'I see.'
+            },
             dialogueGroup: 'qa-2-8-1',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           }
         ]
       }
@@ -881,17 +1461,32 @@ export const n5Lesson2: Lesson = {
   reference: [
     {
       kind: 'list',
-      title: 'Chào hỏi',
+      title: {
+        vi: 'Chào hỏi',
+        en: 'Greetings'
+      },
       rows: [
         {
           ja: 'はじめまして。',
-          meaning: 'Rất vui được gặp bạn. Dùng khi lần đầu gặp ai đó.',
-          note: 'Trong công việc, khi lần đầu gặp nhau người Nhật thường trao đổi danh thiếp.'
+          meaning: {
+            vi: 'Rất vui được gặp bạn. Dùng khi lần đầu gặp ai đó.',
+            en: 'Nice to meet you. Said when meeting someone for the first time.'
+          },
+          note: {
+            vi: 'Trong công việc, khi lần đầu gặp nhau người Nhật thường trao đổi danh thiếp.',
+            en: 'In business, Japanese people usually exchange business cards when they meet for the first time.'
+          }
         },
         {
           ja: 'どうぞよろしくお{願|ねが}いします。',
-          meaning: 'Rất mong được giúp đỡ. Xin được giúp đỡ.',
-          note: 'Khi chuyển nhà, người Nhật thường sang chào hàng xóm và mang quà nhỏ như khăn tắm, xà phòng, bánh kẹo, v.v.'
+          meaning: {
+            vi: 'Rất mong được giúp đỡ. Xin được giúp đỡ.',
+            en: 'I look forward to your support. Said when asking someone to be kind to you or to help you.'
+          },
+          note: {
+            vi: 'Khi chuyển nhà, người Nhật thường sang chào hàng xóm và mang quà nhỏ như khăn tắm, xà phòng, bánh kẹo, v.v.',
+            en: 'When they move to a new home, Japanese people often visit the neighbors to say hello and bring a small gift such as towels, soap or sweets.'
+          }
         }
       ]
     }

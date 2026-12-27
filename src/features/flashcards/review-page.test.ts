@@ -11,7 +11,13 @@ describe('unresolvedCardIds', () => {
       {
         id: 'mine',
         name: 'Mine',
-        cards: [{ id: 'clip:00000000deadbeef', type: 'phrase', text: 'こんにちは' }]
+        cards: [
+          {
+            id: 'clip:00000000deadbeef',
+            type: 'phrase',
+            text: 'こんにちは'
+          }
+        ]
       }
     ];
 

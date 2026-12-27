@@ -80,7 +80,12 @@ function buildSeoKey(keyPath: readonly string[]) {
 
 function collectRouteEntries(node: RouteNode, keyPath: string[] = []): RouteEntry[] {
   if (typeof node === 'string') {
-    return [{ path: node, seoKey: buildSeoKey(keyPath) }];
+    return [
+      {
+        path: node,
+        seoKey: buildSeoKey(keyPath)
+      }
+    ];
   }
 
   return Object.entries(node).flatMap(([key, value]) =>

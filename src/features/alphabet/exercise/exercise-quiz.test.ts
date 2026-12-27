@@ -21,8 +21,16 @@ function drawAll(
 
 const sampleQuestion: QuizQuestion = {
   mode: 'romaji',
-  correctItem: { char: 'あ', romaji: 'a' },
-  optionItems: [{ char: 'あ', romaji: 'a' }],
+  correctItem: {
+    char: 'あ',
+    romaji: 'a'
+  },
+  optionItems: [
+    {
+      char: 'あ',
+      romaji: 'a'
+    }
+  ],
   correctAnswers: ['a']
 };
 
@@ -34,7 +42,10 @@ describe('isQuizAnswerCorrect', () => {
 });
 
 describe('getOptionValue', () => {
-  const cell = { char: 'か', romaji: 'ka' };
+  const cell = {
+    char: 'か',
+    romaji: 'ka'
+  };
 
   it('uses romaji for the romaji mode and the character otherwise', () => {
     expect(getOptionValue(cell, 'romaji')).toBe('ka');

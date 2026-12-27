@@ -64,7 +64,10 @@ export function NavCardGrid({ items, titleComponent = 'h2' }: NavCardGridProps) 
     <Box
       sx={{
         display: 'grid',
-        gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)' },
+        gridTemplateColumns: {
+          xs: '1fr',
+          sm: 'repeat(2, 1fr)'
+        },
         gap: 2
       }}
     >
@@ -76,14 +79,29 @@ export function NavCardGrid({ items, titleComponent = 'h2' }: NavCardGridProps) 
             <CardActionArea
               component={RouterLink}
               to={item.to}
-              sx={{ height: '100%', alignItems: 'stretch', userSelect: 'text' }}
+              sx={{
+                height: '100%',
+                alignItems: 'stretch',
+                userSelect: 'text'
+              }}
             >
               <CardContent>
-                <Stack direction="row" spacing={1} sx={{ alignItems: 'center', mb: 1 }}>
+                <Stack
+                  direction="row"
+                  spacing={1}
+                  sx={{
+                    alignItems: 'center',
+                    mb: 1
+                  }}
+                >
                   <Typography
                     variant="h5"
                     component="span"
-                    sx={{ display: 'inline-flex', lineHeight: 1, color: 'primary.main' }}
+                    sx={{
+                      display: 'inline-flex',
+                      lineHeight: 1,
+                      color: 'primary.main'
+                    }}
                   >
                     {item.symbol}
                     {item.symbol == null && Icon && <Icon fontSize="inherit" />}

@@ -25,7 +25,10 @@ function poolSizeStops(total: number) {
 
 /** A finger needs 48px: on a touch screen every button is at least 48x48. */
 const TOUCH_TARGET_SX = {
-  '@media (any-pointer: coarse)': { minWidth: 48, minHeight: 48 }
+  '@media (any-pointer: coarse)': {
+    minWidth: 48,
+    minHeight: 48
+  }
 } as const;
 
 type ReviewPoolSizeSelectProps = {
@@ -90,7 +93,14 @@ export function ReviewPoolSizeSelect({ kind, onChange }: ReviewPoolSizeSelectPro
       // last stop, a step past it landing there (200 of 240 + 100 = 240).
       disabled={steps < 0 ? index + steps < 0 : index === last}
       onClick={() => moveTo(index + steps)}
-      sx={[{ minWidth: 0, px: 1, fontVariantNumeric: 'tabular-nums' }, TOUCH_TARGET_SX]}
+      sx={[
+        {
+          minWidth: 0,
+          px: 1,
+          fontVariantNumeric: 'tabular-nums'
+        },
+        TOUCH_TARGET_SX
+      ]}
     >
       {steps < 0 ? '-' : '+'}
       {Math.abs(steps) * REVIEW_POOL_SIZE_STEP}
@@ -138,8 +148,14 @@ export function ReviewPoolSizeSelect({ kind, onChange }: ReviewPoolSizeSelectPro
           flexWrap: 'wrap',
           alignItems: 'center',
           // A small phone spreads the buttons across the box; wider screens keep them together.
-          justifyContent: { xs: 'space-between', sm: 'flex-start' },
-          gap: { xs: 0, sm: 0.5 }
+          justifyContent: {
+            xs: 'space-between',
+            sm: 'flex-start'
+          },
+          gap: {
+            xs: 0,
+            sm: 0.5
+          }
         }}
       >
         <Tooltip title={t('flashcards.reviewPoolSizeFirst')}>

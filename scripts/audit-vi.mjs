@@ -69,7 +69,10 @@ function extractStrings(text) {
   for (const line of text.split('\n')) {
     for (const m of line.matchAll(/'((?:\\.|[^'\\])*)'|"((?:\\.|[^"\\])*)"|`((?:\\.|[^`\\])*)`/g)) {
       const value = (m[1] ?? m[2] ?? m[3]).replace(/\\(['"`])/g, '$1');
-      hits.push({ index: offset + m.index, value });
+      hits.push({
+        index: offset + m.index,
+        value
+      });
     }
     offset += line.length + 1;
   }

@@ -2,6 +2,7 @@
 
 import { useEffect, type CSSProperties } from 'react';
 import * as Sentry from '@sentry/nextjs';
+import { splitLocale, type Locale } from '@/i18n/locale.ts';
 
 type GlobalErrorProps = {
   error: Error & { digest?: string };
@@ -34,13 +35,29 @@ const containedButton: CSSProperties = {
     '0px 3px 1px -2px rgba(0,0,0,0.2),0px 2px 2px 0px rgba(0,0,0,0.14),0px 1px 5px 0px rgba(0,0,0,0.12)'
 };
 
+const TEXT: Record<Locale, { title: string; body: string; reload: string }> = {
+  en: {
+    title: 'Something went wrong',
+    body: 'An unexpected error occurred. Please reload the page to continue.',
+    reload: 'Reload page'
+  },
+  vi: {
+    title: 'Đã có lỗi xảy ra',
+    body: 'Trang gặp lỗi ngoài ý muốn. Vui lòng tải lại trang để tiếp tục.',
+    reload: 'Tải lại trang'
+  }
+};
+
 export default function GlobalError({ error }: GlobalErrorProps) {
   useEffect(() => {
     Sentry.captureException(error);
   }, [error]);
 
+  const { locale } = splitLocale(typeof window === 'undefined' ? '/' : window.location.pathname);
+  const text = TEXT[locale];
+
   return (
-    <html lang="vi">
+    <html lang={locale}>
       <body style={{ margin: 0 }}>
         <div
           data-testid="error-boundary"
@@ -84,10 +101,17 @@ export default function GlobalError({ error }: GlobalErrorProps) {
                 margin: '0 0 8px'
               }}
             >
-              Đã có lỗi xảy ra
+              {text.title}
             </h1>
-            <p style={{ margin: 0, fontSize: '1rem', lineHeight: 1.5, color: 'rgba(0,0,0,0.6)' }}>
-              Trang gặp lỗi ngoài ý muốn. Vui lòng tải lại trang để tiếp tục.
+            <p
+              style={{
+                margin: 0,
+                fontSize: '1rem',
+                lineHeight: 1.5,
+                color: 'rgba(0,0,0,0.6)'
+              }}
+            >
+              {text.body}
             </p>
           </div>
 
@@ -101,7 +125,7 @@ export default function GlobalError({ error }: GlobalErrorProps) {
             }}
           >
             <button type="button" onClick={() => window.location.reload()} style={containedButton}>
-              Tải lại trang
+              {text.reload}
             </button>
           </div>
         </div>

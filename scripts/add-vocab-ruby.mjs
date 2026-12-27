@@ -39,12 +39,18 @@ function inferVocabRuby(kanjiForm, kanaReading) {
       if (okuriStart === -1) {
         return undefined;
       }
-      ruby.push({ base, reading: kanaReading.slice(readingIndex, okuriStart) });
+      ruby.push({
+        base,
+        reading: kanaReading.slice(readingIndex, okuriStart)
+      });
       readingIndex = okuriStart + okurigana.length;
     } else if (kanjiEnd < kanjiForm.length && isKanjiChar(kanjiForm[kanjiEnd])) {
       return undefined;
     } else {
-      ruby.push({ base, reading: kanaReading.slice(readingIndex) });
+      ruby.push({
+        base,
+        reading: kanaReading.slice(readingIndex)
+      });
       readingIndex = kanaReading.length;
     }
 

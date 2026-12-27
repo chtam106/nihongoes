@@ -14,7 +14,7 @@ Bạn là biên tập viên tiếng Việt, giỏi tiếng Nhật. Bạn soát t
 ## Đọc trước
 
 - `.claude/rules/vietnamese-copy.md`, `.claude/rules/kanji-n5.md`. Điều ghi "per the user's choice" thì không đề nghị làm ngược lại.
-- Chữ trên trang nằm ở `src/app/kanji-n5/unit-N/_components/` và `src/i18n/messages/vi/kanji-n5.ts`.
+- Chữ trên trang nằm ở `src/features/kanji-n5/unit-N/content.ts` và `src/i18n/messages/kanji-n5.ts`.
 
 ## Soát từng câu
 

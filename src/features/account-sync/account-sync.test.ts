@@ -28,7 +28,10 @@ vi.mock('@supabase/supabase-js', () => {
 
     const filters: ((row: Row) => boolean)[] = [];
     const matching = () => (db.tables[table] ??= []).filter((row) => filters.every((f) => f(row)));
-    let run = () => ({ data: matching() as unknown, error: null as { code: string } | null });
+    let run = () => ({
+      data: matching() as unknown,
+      error: null as { code: string } | null
+    });
     const query = {
       select: () => query,
       order: () => query,
@@ -42,11 +45,21 @@ vi.mock('@supabase/supabase-js', () => {
         filters.push((row) => String(row[column]) > value);
         return query;
       },
-      maybeSingle: () => Promise.resolve({ data: matching()[0] ?? null, error: null }),
+      maybeSingle: () =>
+        Promise.resolve({
+          data: matching()[0] ?? null,
+          error: null
+        }),
       insert: (row: Record<string, unknown>) => {
         run = () => {
-          (db.tables[table] ??= []).push({ ...structuredClone(row), updated_at: now() });
-          return { data: null, error: null };
+          (db.tables[table] ??= []).push({
+            ...structuredClone(row),
+            updated_at: now()
+          });
+          return {
+            data: null,
+            error: null
+          };
         };
         return query;
       },
@@ -54,7 +67,10 @@ vi.mock('@supabase/supabase-js', () => {
         run = () => {
           const rows = matching();
           rows.forEach((row) => Object.assign(row, structuredClone(patch)));
-          return { data: rows, error: null };
+          return {
+            data: rows,
+            error: null
+          };
         };
         return query;
       },
@@ -62,14 +78,23 @@ vi.mock('@supabase/supabase-js', () => {
         run = () => {
           const key = keyOf(table);
           const all = (db.tables[table] ??= []);
-          db.upserts.push({ table, rows });
+          db.upserts.push({
+            table,
+            rows
+          });
           const written = rows.map((row) => {
-            const next = { ...structuredClone(row), updated_at: now() };
+            const next = {
+              ...structuredClone(row),
+              updated_at: now()
+            };
             const at = all.findIndex((old) => old[key] === row[key]);
             all.splice(at < 0 ? all.length : at, at < 0 ? 0 : 1, next);
             return next;
           });
-          return { data: written, error: null };
+          return {
+            data: written,
+            error: null
+          };
         };
         return query;
       },
@@ -82,7 +107,13 @@ vi.mock('@supabase/supabase-js', () => {
   }
 
   let notify: (event: string, value: unknown) => void = () => {};
-  const session = { user: { id: 'user-1', email: 'a@example.com', user_metadata: {} } };
+  const session = {
+    user: {
+      id: 'user-1',
+      email: 'a@example.com',
+      user_metadata: {}
+    }
+  };
 
   return {
     createClient: () => ({
@@ -105,7 +136,10 @@ vi.mock('@supabase/supabase-js', () => {
 const set = (id: string, ...cards: string[]) => ({
   id,
   name: id.toUpperCase(),
-  cards: cards.map((card) => ({ id: card, type: 'vocab' }))
+  cards: cards.map((card) => ({
+    id: card,
+    type: 'vocab'
+  }))
 });
 
 /** Loads the site anew on the browser whose storage is `storage`, and syncs. */
@@ -132,7 +166,10 @@ async function openOn(storage: Record<string, string>, change?: () => void) {
 const save = (...collections: ReturnType<typeof set>[]) =>
   window.localStorage.setItem(
     FLASHCARD_COLLECTIONS_KEY,
-    JSON.stringify({ overrides: collections, hidden: [] })
+    JSON.stringify({
+      overrides: collections,
+      hidden: []
+    })
   );
 
 const held = (storage: Record<string, string>) =>
@@ -153,7 +190,14 @@ const oldRow = (...collections: ReturnType<typeof set>[]) => {
       user_id: 'user-1',
       version: 5,
       updated_at: '',
-      data: { store: { overrides: collections, hidden: [] }, settings: {}, reviewMeta: {} }
+      data: {
+        store: {
+          overrides: collections,
+          hidden: []
+        },
+        settings: {},
+        reviewMeta: {}
+      }
     }
   ];
 };
@@ -166,10 +210,16 @@ const oldState = (...collections: ReturnType<typeof set>[]) => ({
     cardsAt: new Date(0).toISOString(),
     at: 1
   }),
-  NIHONGOES_ACCOUNT_SYNC_CARDS: JSON.stringify({ userId: 'user-1', known: {} }),
+  NIHONGOES_ACCOUNT_SYNC_CARDS: JSON.stringify({
+    userId: 'user-1',
+    known: {}
+  }),
   NIHONGOES_ACCOUNT_SYNC_BASE: JSON.stringify({
     userId: 'user-1',
-    store: { overrides: collections, hidden: [] }
+    store: {
+      overrides: collections,
+      hidden: []
+    }
   })
 });
 
@@ -243,7 +293,14 @@ describe('account sync of the collections', () => {
 describe('signing out', () => {
   const SETTING = 'NIHONGOES_FLASHCARD_AUTO_SPEAK';
   const RESULTS = 'NIHONGOES_MOCK_TEST_RESULTS';
-  const result = { '/mock-test/n5/test-1': { total: 90, max: 180, passed: true, at: 1 } };
+  const result = {
+    '/mock-test/n5/test-1': {
+      total: 90,
+      max: 180,
+      passed: true,
+      at: 1
+    }
+  };
 
   it('sends what is not saved yet, then removes the account data here only', async () => {
     const sync = await openSite({}, () => save(set('a')));

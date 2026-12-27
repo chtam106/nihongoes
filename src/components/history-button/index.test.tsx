@@ -2,6 +2,7 @@ import { cleanup, render } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { storageKey } from '@/constants/site.ts';
 
+vi.mock('next-intl', () => ({ useLocale: () => 'en' }));
 vi.mock('next/navigation', () => ({
   usePathname: () => '/',
   useSearchParams: () => new URLSearchParams()
@@ -10,7 +11,7 @@ vi.mock('@/i18n/use-translation.ts', () => ({
   useTranslation: () => ({ t: (key: string) => key })
 }));
 vi.mock('@/components/link-row', () => ({
-  LinkRow: ({ href }: { href: string }) => <a href={href}>row</a>
+  LinkRow: ({ to }: { to: string }) => <a href={to}>row</a>
 }));
 
 const { LastPageSaver, RestoreSessionLink } = await import('./index.tsx');

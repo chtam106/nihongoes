@@ -125,7 +125,10 @@ type ReviewStatTilesProps = {
 /** Got it / Not yet counts side by side, each on a light tint of its grade color. */
 function ReviewStatTiles({ good, again, sx }: ReviewStatTilesProps) {
   const { t } = useTranslation();
-  const counts: Record<ReviewGrade, number> = { good, again };
+  const counts: Record<ReviewGrade, number> = {
+    good,
+    again
+  };
 
   return (
     <Box
@@ -167,7 +170,11 @@ function ReviewStatTiles({ good, again, sx }: ReviewStatTilesProps) {
           <Typography
             variant="body1"
             color="text.secondary"
-            sx={{ fontSize: '0.875rem', lineHeight: 1.25, overflowWrap: 'anywhere' }}
+            sx={{
+              fontSize: '0.875rem',
+              lineHeight: 1.25,
+              overflowWrap: 'anywhere'
+            }}
           >
             {t(GRADE_LABEL_KEYS[value])}
           </Typography>
@@ -199,18 +206,44 @@ type ReviewEndCardProps = {
  */
 function ReviewEndCard({ icon, title, progress, actions, note }: ReviewEndCardProps) {
   return (
-    <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX, { py: { xs: 4, md: 5 } }]}>
+    <Paper
+      elevation={0}
+      sx={[
+        elevatedSurfaceSx,
+        END_CARD_SX,
+        {
+          py: {
+            xs: 4,
+            md: 5
+          }
+        }
+      ]}
+    >
       <IconBadge>{icon}</IconBadge>
       <Typography variant="h6" component="h2" sx={{ fontWeight: 600 }}>
         {title}
       </Typography>
       {progress && (
-        <Box sx={{ width: '100%', maxWidth: 360, mt: 1, textAlign: 'left' }}>
+        <Box
+          sx={{
+            width: '100%',
+            maxWidth: 360,
+            mt: 1,
+            textAlign: 'left'
+          }}
+        >
           <DeckProgress current={progress.current} total={progress.total} label={progress.label} />
         </Box>
       )}
       {(actions || note) && (
-        <Stack spacing={1.5} sx={{ width: '100%', maxWidth: 360, mt: 1.5 }}>
+        <Stack
+          spacing={1.5}
+          sx={{
+            width: '100%',
+            maxWidth: 360,
+            mt: 1.5
+          }}
+        >
           {actions}
           {note && <HintText sx={{ textAlign: 'center' }}>{note}</HintText>}
         </Stack>
@@ -237,7 +270,11 @@ export function ReviewSession({
   const { store, grade, restore } = useFlashcardReviews();
   // A new order every session, so cards are not learned by their place in the list.
   const [shuffled] = useState(() => shuffle(cards));
-  const [session, setSession] = useState<SessionState>({ index: 0, history: [], flipped: false });
+  const [session, setSession] = useState<SessionState>({
+    index: 0,
+    history: [],
+    flipped: false
+  });
   const [swipeFeedback, setSwipeFeedback] = useState<{
     grade: ReviewGrade;
     run: number;
@@ -260,7 +297,10 @@ export function ReviewSession({
   // The card on screen was removed: the next one starts on its front face.
   if (card?.id !== shownId) {
     setShownId(card?.id);
-    setSession((previous) => ({ ...previous, flipped: false }));
+    setSession((previous) => ({
+      ...previous,
+      flipped: false
+    }));
   }
   // The I shortcut opens a grammar card's grammar point: list it only when the round has some.
   const hasGrammar = queue.some((item) => item.type === 'grammar');
@@ -279,7 +319,14 @@ export function ReviewSession({
 
     setSession((previous) => ({
       index: previous.index + 1,
-      history: [...previous.history, { cardId: card.id, before, action }],
+      history: [
+        ...previous.history,
+        {
+          cardId: card.id,
+          before,
+          action
+        }
+      ],
       flipped: false
     }));
   };
@@ -289,7 +336,10 @@ export function ReviewSession({
       act(action);
       return;
     }
-    setSwipeFeedback({ grade: action, run: ++swipeFeedbackRun.current });
+    setSwipeFeedback({
+      grade: action,
+      run: ++swipeFeedbackRun.current
+    });
     if (swipeFeedbackTimer.current !== null) {
       window.clearTimeout(swipeFeedbackTimer.current);
     }
@@ -358,7 +408,10 @@ export function ReviewSession({
         act(GRADE_KEY_ORDER[position]);
       } else if (key === ' ') {
         event.preventDefault();
-        setSession((previous) => ({ ...previous, flipped: !previous.flipped }));
+        setSession((previous) => ({
+          ...previous,
+          flipped: !previous.flipped
+        }));
       }
     };
 
@@ -372,7 +425,11 @@ export function ReviewSession({
       onClick={undo}
       startIcon={<UndoOutlined />}
       aria-keyshortcuts="Z"
-      sx={{ alignSelf: 'center', textTransform: 'none', color: 'text.secondary' }}
+      sx={{
+        alignSelf: 'center',
+        textTransform: 'none',
+        color: 'text.secondary'
+      }}
     >
       {t('flashcards.reviewUndo')}
     </Button>
@@ -394,7 +451,11 @@ export function ReviewSession({
       const card = store.cards[id];
       return card !== undefined && isMissed(card);
     });
-    const buttonSx = { minHeight: 48, textTransform: 'none', fontWeight: 600 } as const;
+    const buttonSx = {
+      minHeight: 48,
+      textTransform: 'none',
+      fontWeight: 600
+    } as const;
     const note = onPracticeMissed ? t('flashcards.reviewPracticeNote') : undefined;
 
     if (collection) {
@@ -530,7 +591,11 @@ export function ReviewSession({
     );
   }
 
-  const buttonSx = { minHeight: 48, textTransform: 'none', fontWeight: 600 } as const;
+  const buttonSx = {
+    minHeight: 48,
+    textTransform: 'none',
+    fontWeight: 600
+  } as const;
 
   const aside = (
     <>
@@ -554,14 +619,42 @@ export function ReviewSession({
         <FlashcardAsideSection>
           <KeyboardShortcutList
             shortcuts={[
-              { keys: t('flashcards.shortcutSpace'), label: t('flashcards.shortcutFlip') },
-              { keys: '1', label: t('flashcards.reviewGood') },
-              { keys: '2', label: t('flashcards.reviewAgain') },
-              { keys: 'Z', label: t('flashcards.reviewUndo') },
-              { keys: 'D', label: t('flashcards.shortcutSpeak') },
-              { keys: 'C', label: t('flashcards.contextChatGpt') },
-              { keys: 'G', label: t('flashcards.contextGoogleTranslate') },
-              ...(hasGrammar ? [{ keys: 'I', label: t('flashcards.grammarDetailsButton') }] : [])
+              {
+                keys: t('flashcards.shortcutSpace'),
+                label: t('flashcards.shortcutFlip')
+              },
+              {
+                keys: '1',
+                label: t('flashcards.reviewGood')
+              },
+              {
+                keys: '2',
+                label: t('flashcards.reviewAgain')
+              },
+              {
+                keys: 'Z',
+                label: t('flashcards.reviewUndo')
+              },
+              {
+                keys: 'D',
+                label: t('flashcards.shortcutSpeak')
+              },
+              {
+                keys: 'C',
+                label: t('flashcards.contextChatGpt')
+              },
+              {
+                keys: 'G',
+                label: t('flashcards.contextGoogleTranslate')
+              },
+              ...(hasGrammar
+                ? [
+                    {
+                      keys: 'I',
+                      label: t('flashcards.grammarDetailsButton')
+                    }
+                  ]
+                : [])
             ]}
           />
         </FlashcardAsideSection>
@@ -602,10 +695,24 @@ export function ReviewSession({
       )}
       <FlashcardStudyLayout aside={aside}>
         {/* Gap, not margins: the hidden progress above the card leaves no space, so the card lines up with the side panel. */}
-        <Stack spacing={2} useFlexGap sx={{ width: '100%', alignItems: 'center' }}>
+        <Stack
+          spacing={2}
+          useFlexGap
+          sx={{
+            width: '100%',
+            alignItems: 'center'
+          }}
+        >
           {/* From lg the progress sits in the side panel. */}
           <Box
-            sx={{ width: '100%', display: { xs: 'flex', lg: 'none' }, justifyContent: 'center' }}
+            sx={{
+              width: '100%',
+              display: {
+                xs: 'flex',
+                lg: 'none'
+              },
+              justifyContent: 'center'
+            }}
           >
             <DeckProgress current={session.index + 1} total={queue.length} />
           </Box>
@@ -615,7 +722,12 @@ export function ReviewSession({
             position={session.history.length}
             front={front}
             flipped={session.flipped}
-            onFlip={(flipped) => setSession((previous) => ({ ...previous, flipped }))}
+            onFlip={(flipped) =>
+              setSession((previous) => ({
+                ...previous,
+                flipped
+              }))
+            }
             onSwipeLeft={() => actFromSwipe('again')}
             onSwipeRight={() => actFromSwipe('good')}
             onFrontChange={onFrontChange}
@@ -636,7 +748,10 @@ export function ReviewSession({
               // The learner's pick (card settings): side by side (Not yet left, as a swipe
               // left), or one above the other with Got it on top.
               ...(gradeLayout === 'column'
-                ? { gridTemplateColumns: 'minmax(0, 1fr)', gridTemplateAreas: '"good" "again"' }
+                ? {
+                    gridTemplateColumns: 'minmax(0, 1fr)',
+                    gridTemplateAreas: '"good" "again"'
+                  }
                 : {
                     gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
                     gridTemplateAreas: '"again good"'
@@ -660,8 +775,14 @@ export function ReviewSession({
                       ? 'reviewGradeSwipePress 150ms ease-out'
                       : 'none',
                   '@keyframes reviewGradeSwipePress': {
-                    '0%, 100%': { transform: 'scale(1)', filter: 'brightness(1)' },
-                    '40%': { transform: 'scale(0.97)', filter: 'brightness(0.94)' }
+                    '0%, 100%': {
+                      transform: 'scale(1)',
+                      filter: 'brightness(1)'
+                    },
+                    '40%': {
+                      transform: 'scale(0.97)',
+                      filter: 'brightness(0.94)'
+                    }
                   },
                   '@media (prefers-reduced-motion: reduce)': { animation: 'none' }
                 }}

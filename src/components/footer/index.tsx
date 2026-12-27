@@ -1,6 +1,6 @@
 import { Box, Container, Link, Typography } from '@mui/material';
+import { AppLink } from '@/components/app-link';
 import { routes } from '@/constants/routes.ts';
-import NextLink from 'next/link';
 
 // The footer copy stays in English (per the user's choice).
 const FOOTER_VIBE = 'Designed by CHT, coded with AI.';
@@ -26,23 +26,34 @@ export function Footer() {
         <Typography variant="body2" color="text.secondary" sx={{ fontSize: '0.875rem' }}>
           {FOOTER_VIBE}
         </Typography>
-        <Typography variant="body2" color="text.secondary" sx={{ mt: 0.5, fontSize: '0.875rem' }}>
+        <Typography
+          variant="body2"
+          color="text.secondary"
+          sx={{
+            mt: 0.5,
+            fontSize: '0.875rem'
+          }}
+        >
           <Link href={CONTACT_HREF} color="primary" underline="hover">
             Contact us
           </Link>
           {' · '}
-          <Link component={NextLink} href={routes.privacy} color="primary" underline="hover">
+          <Link component={AppLink} to={routes.privacy} color="primary" underline="hover">
             Privacy
           </Link>
           {' · '}
-          <Link component={NextLink} href={routes.credits} color="primary" underline="hover">
+          <Link component={AppLink} to={routes.credits} color="primary" underline="hover">
             Credits
           </Link>
         </Typography>
         <Typography
           variant="caption"
           color="text.secondary"
-          sx={{ display: 'block', mt: 0.5, fontSize: '0.875rem' }}
+          sx={{
+            display: 'block',
+            mt: 0.5,
+            fontSize: '0.875rem'
+          }}
         >
           © {year} Nihongoes · Not a single right is reserved.
         </Typography>

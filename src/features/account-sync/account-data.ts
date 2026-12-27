@@ -59,7 +59,10 @@ export type AccountData = {
 export const EMPTY_ACCOUNT_DATA: AccountData = {
   collectionOrder: [],
   settings: {},
-  reviewMeta: { newDay: 0, newCount: 0 },
+  reviewMeta: {
+    newDay: 0,
+    newCount: 0
+  },
   mockResults: NO_RESULTS
 };
 
@@ -81,7 +84,11 @@ function asRecord(value: unknown): Record<string, unknown> {
 /** Reads an account row safely (a store at the top level is read too). */
 export function parseAccountData(value: unknown): ParsedAccountData {
   if (!value || typeof value !== 'object' || Array.isArray(value)) {
-    return { ...EMPTY_ACCOUNT_DATA, legacyCards: null, legacyCollections: null };
+    return {
+      ...EMPTY_ACCOUNT_DATA,
+      legacyCards: null,
+      legacyCollections: null
+    };
   }
 
   const record = value as {
@@ -95,7 +102,12 @@ export function parseAccountData(value: unknown): ParsedAccountData {
   };
   const legacy = record.reviews == null ? null : sanitizeReviewStore(record.reviews);
   const meta = sanitizeReviewStore({
-    ...(legacy ? { newDay: legacy.newDay, newCount: legacy.newCount } : {}),
+    ...(legacy
+      ? {
+          newDay: legacy.newDay,
+          newCount: legacy.newCount
+        }
+      : {}),
     ...asRecord(record.reviewMeta)
   });
 
@@ -106,7 +118,10 @@ export function parseAccountData(value: unknown): ParsedAccountData {
       ? record.collectionOrder.filter((id): id is string => typeof id === 'string')
       : [],
     settings: sanitizeSyncedSettings(record.settings),
-    reviewMeta: { newDay: meta.newDay, newCount: meta.newCount },
+    reviewMeta: {
+      newDay: meta.newDay,
+      newCount: meta.newCount
+    },
     mockResults: sanitizeMockResults(record.mockResults),
     legacyCards: legacy?.cards ?? null,
     legacyCollections: legacyStore == null ? null : sanitizeFlashcardStore(legacyStore).overrides
@@ -195,7 +210,10 @@ export function parseRemoteCard(row: { card_id: unknown; card: unknown }): Remot
     return null;
   }
 
-  return { id: row.card_id, card: row.card == null ? null : sanitizeReviewCard(row.card) };
+  return {
+    id: row.card_id,
+    card: row.card == null ? null : sanitizeReviewCard(row.card)
+  };
 }
 
 export type CardSync = {
@@ -282,7 +300,10 @@ export function reconcileCards(
   return {
     cards,
     known: nextKnown,
-    push: [...changed].map((id) => ({ id, card: cards[id] ?? null }))
+    push: [...changed].map((id) => ({
+      id,
+      card: cards[id] ?? null
+    }))
   };
 }
 
@@ -301,12 +322,25 @@ export function parseRemoteCollection(row: {
   const id = row.collection_id;
 
   if (row.collection == null) {
-    return { id, collection: null };
+    return {
+      id,
+      collection: null
+    };
   }
 
-  const [collection] = sanitizeFlashcardCollections([{ ...asRecord(row.collection), id }]);
+  const [collection] = sanitizeFlashcardCollections([
+    {
+      ...asRecord(row.collection),
+      id
+    }
+  ]);
 
-  return collection ? { id, collection } : null;
+  return collection
+    ? {
+        id,
+        collection
+      }
+    : null;
 }
 
 export type CollectionSync = {
@@ -327,7 +361,10 @@ function sameCollection(left?: FlashcardCollection, right?: FlashcardCollection)
 }
 
 function storeOf(collection?: FlashcardCollection): FlashcardStore {
-  return { overrides: collection ? [collection] : [], hidden: [] };
+  return {
+    overrides: collection ? [collection] : [],
+    hidden: []
+  };
 }
 
 /** What the account holds now: what it held at the last sync with the rows changed since. */
@@ -384,11 +421,17 @@ export function reconcileCollections(
     }
 
     if (!sameCollection(kept, there)) {
-      push.push({ id, collection: kept ?? null });
+      push.push({
+        id,
+        collection: kept ?? null
+      });
     }
   }
 
-  return { collections, push };
+  return {
+    collections,
+    push
+  };
 }
 
 /** In the account's order; a collection it does not list goes last. */
@@ -420,7 +463,10 @@ export function readLocalAccountData(): AccountData {
   return {
     collectionOrder: readLocalCollections().map((collection) => collection.id),
     settings: readLocalSettings(),
-    reviewMeta: { newDay: reviews.newDay, newCount: reviews.newCount },
+    reviewMeta: {
+      newDay: reviews.newDay,
+      newCount: reviews.newCount
+    },
     mockResults: readMockResults()
   };
 }
@@ -446,14 +492,25 @@ type LocalRows = {
  */
 export function writeLocalAccountData(data: AccountData, { collections, cards }: LocalRows = {}) {
   const localStore = readLocalStore();
-  const store: FlashcardStore = collections ? { overrides: collections, hidden: [] } : localStore;
+  const store: FlashcardStore = collections
+    ? {
+        overrides: collections,
+        hidden: []
+      }
+    : localStore;
   const local = readLocalAccountData();
   const localReviews = readLocalReviews();
-  const reviews: ReviewStore = { cards: cards ?? localReviews.cards, ...data.reviewMeta };
+  const reviews: ReviewStore = {
+    cards: cards ?? localReviews.cards,
+    ...data.reviewMeta
+  };
   const settings: SyncedSettings = { ...data.settings };
 
   for (const key of Object.keys(local.settings)) {
-    settings[key] ??= { value: null, at: 0 };
+    settings[key] ??= {
+      value: null,
+      at: 0
+    };
   }
 
   withoutSyncedChanges(() => {
@@ -480,5 +537,8 @@ export function writeLocalAccountData(data: AccountData, { collections, cards }:
 
 /** Removes everything the account holds from this browser, without reporting it as a change. */
 export function clearLocalAccountData() {
-  writeLocalAccountData(EMPTY_ACCOUNT_DATA, { collections: [], cards: {} });
+  writeLocalAccountData(EMPTY_ACCOUNT_DATA, {
+    collections: [],
+    cards: {}
+  });
 }

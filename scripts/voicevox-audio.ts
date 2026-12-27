@@ -36,11 +36,11 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { COURSE_LEVELS, getCourse, isCourseLevel } from '@/constants/courses';
-import { kanjiTracks } from '@/constants/kanji/tracks';
-import { MOCK_LEVELS, MOCK_TESTS } from '@/constants/mock-tests';
+import { kanjiTracksIn } from '@/constants/kanji/tracks';
+import { MOCK_LEVELS, mockTestsIn } from '@/constants/mock-tests';
 import { mockTestClips } from '@/constants/mock-tests/tape';
 import { LISTENING_INTONATION, withRisingQuestions } from '@/constants/listening/intonation';
-import { LISTENING_EXERCISES, LISTENING_LEVELS, listeningLineVoice } from '@/constants/listening';
+import { listeningExercisesIn, LISTENING_LEVELS, listeningLineVoice } from '@/constants/listening';
 import { moraTimings, type MoraQuery, type MoraTime } from '@/utils/kana-timing';
 import {
   conversationVoices,
@@ -294,7 +294,10 @@ async function engineRequest(
   const query = await audioQuery(card.text, card.voice);
 
   if (readsRight(card, query)) {
-    return { spoken: card.text, query };
+    return {
+      spoken: card.text,
+      query
+    };
   }
 
   const words = card.rubyWords ?? [];
@@ -384,11 +387,13 @@ function grammarExampleCards(
  * reading in kana; the word is sent as written first, for a better accent.
  */
 function collectKanjiCards(slug: string, from: number, to: number, kinds: Set<CardKind>): Card[] {
-  const track = kanjiTracks.find((candidate) => candidate.slug === slug);
+  const track = kanjiTracksIn('vi').find((candidate) => candidate.slug === slug);
 
   if (!track) {
     throw new Error(
-      `Unknown kanji track "${slug}": use ${kanjiTracks.map((t) => t.slug).join(', ')}`
+      `Unknown kanji track "${slug}": use ${kanjiTracksIn('vi')
+        .map((t) => t.slug)
+        .join(', ')}`
     );
   }
 
@@ -446,7 +451,7 @@ function collectKanjiCards(slug: string, from: number, to: number, kinds: Set<Ca
  */
 function collectMockCards(): Card[] {
   return MOCK_LEVELS.flatMap((level) =>
-    MOCK_TESTS[level].flatMap((test) =>
+    mockTestsIn(level, 'vi').flatMap((test) =>
       mockTestClips(test).map((clip, index) => ({
         id: `mock:${level}:${test.id}:${index + 1}`,
         kind: 'mock' as const,
@@ -469,14 +474,17 @@ function collectMockCards(): Card[] {
  */
 function collectListeningCards(): Card[] {
   return LISTENING_LEVELS.flatMap((level) =>
-    LISTENING_EXERCISES[level].flatMap((exercise) =>
+    listeningExercisesIn(level, 'vi').flatMap((exercise) =>
       exercise.lines.map((line, index) => {
         const voice = listeningLineVoice(exercise, line);
         const card = sentenceCard(
           `listening:${level}:${exercise.id}:${index + 1}`,
           'listening',
           0,
-          { ja: line.ja, meaning: line.translation },
+          {
+            ja: line.ja,
+            meaning: line.translation
+          },
           voice
         );
 
@@ -537,7 +545,7 @@ function collectCards(level: string, from: number, to: number, kinds: Set<CardKi
     throw new Error(`Unknown level "${level}"`);
   }
 
-  const lessons = getCourse(level).lessons.filter(
+  const lessons = getCourse(level, 'vi').lessons.filter(
     (lesson) => lesson.number >= from && lesson.number <= to
   );
 
@@ -840,7 +848,7 @@ ${sections.join('\n')}
 
 const LESSON_LEVELS: readonly string[] = [
   ...COURSE_LEVELS,
-  ...kanjiTracks.map((track) => `kanji:${track.slug}`)
+  ...kanjiTracksIn('vi').map((track) => `kanji:${track.slug}`)
 ];
 
 /** The clips the site can play for these levels. */
@@ -956,7 +964,10 @@ async function main() {
       // A clip already made is checked by the text it was made from.
       const made = cache[cacheKeyOf(card, speed)]?.spoken;
       const { spoken, query } = made
-        ? { spoken: made, query: await audioQuery(made, card.voice) }
+        ? {
+            spoken: made,
+            query: await audioQuery(made, card.voice)
+          }
         : await engineRequest(card);
       const misread = haHeMisread(card, query, spoken);
 
@@ -1009,7 +1020,12 @@ async function main() {
     const sibling = byFile.get(file);
 
     if (sibling) {
-      entries.push({ ...card, file, spoken: sibling.spoken, engineReading: sibling.engineReading });
+      entries.push({
+        ...card,
+        file,
+        spoken: sibling.spoken,
+        engineReading: sibling.engineReading
+      });
       if (sibling.text !== card.text) {
         shared++;
         console.warn(
@@ -1024,7 +1040,11 @@ async function main() {
 
     // Made before and still here, or uploaded (the file may be gone after voicevox:upload --restore).
     if (cached && (existsSync(outPath) || file.slice('audio/'.length) in uploaded)) {
-      const entry = { ...card, ...cached, file };
+      const entry = {
+        ...card,
+        ...cached,
+        file
+      };
 
       entries.push(entry);
       byFile.set(file, entry);
@@ -1050,7 +1070,11 @@ async function main() {
       (card.kind === 'mock' || card.shared) &&
       (existsSync(outPath) || file.slice('audio/'.length) in uploaded)
     ) {
-      const entry = { ...card, file, spoken: card.text };
+      const entry = {
+        ...card,
+        file,
+        spoken: card.text
+      };
 
       entries.push(entry);
       byFile.set(file, entry);
@@ -1070,11 +1094,19 @@ async function main() {
     encodeM4a(wav, outPath);
     made++;
 
-    const entry = { ...card, file, spoken, engineReading };
+    const entry = {
+      ...card,
+      file,
+      spoken,
+      engineReading
+    };
 
     entries.push(entry);
     byFile.set(file, entry);
-    cache[cacheKey] = { spoken, engineReading };
+    cache[cacheKey] = {
+      spoken,
+      engineReading
+    };
     writeCache(cache);
     console.log(`${card.id}\t${spoken}${engineReading ? `\t(engine read ${engineReading})` : ''}`);
   }

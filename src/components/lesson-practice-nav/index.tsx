@@ -104,7 +104,11 @@ export function LessonPracticeNav({ level, lesson, section }: LessonPracticeNavP
   const [open, setOpen] = useState(false);
   const items = useMemo(
     (): LessonPracticeNavItem[] => [
-      { id: 'lesson', label: t('course.reviewLesson'), to: lessonPath(level, lesson.id) },
+      {
+        id: 'lesson',
+        label: t('course.reviewLesson'),
+        to: lessonPath(level, lesson.id)
+      },
       ...lessonPracticeSteps(level, lesson).map((step) => ({
         id: step.id,
         label: t(step.labelKey),
@@ -120,7 +124,10 @@ export function LessonPracticeNav({ level, lesson, section }: LessonPracticeNavP
     }
 
     const handleScroll = () => setOpen(false);
-    window.addEventListener('scroll', handleScroll, { passive: true, capture: true });
+    window.addEventListener('scroll', handleScroll, {
+      passive: true,
+      capture: true
+    });
 
     return () => {
       window.removeEventListener('scroll', handleScroll, { capture: true });
@@ -147,9 +154,18 @@ export function LessonPracticeNav({ level, lesson, section }: LessonPracticeNavP
           position: 'fixed',
           right: 0,
           // Same spot as the lesson section nav: bottom-right on a phone.
-          top: { xs: 'auto', md: '50%' },
-          bottom: { xs: 'calc(16px + env(safe-area-inset-bottom))', md: 'auto' },
-          transform: { xs: 'none', md: 'translateY(-50%)' },
+          top: {
+            xs: 'auto',
+            md: '50%'
+          },
+          bottom: {
+            xs: 'calc(16px + env(safe-area-inset-bottom))',
+            md: 'auto'
+          },
+          transform: {
+            xs: 'none',
+            md: 'translateY(-50%)'
+          },
           zIndex: (theme) => theme.zIndex.fab
         }}
       >

@@ -1,86 +1,145 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { ListeningExercise } from '@/types/listening.ts';
 
 /** More N5 listening exercises (see `n5.ts`): everyday conversations, written by hand the same way. */
-export const N5_LISTENING_DAILY: ListeningExercise[] = [
+export const N5_LISTENING_DAILY: ListeningExercise<Bilingual>[] = [
   {
     id: 'new-neighbor',
     kind: 'dialogue',
-    title: 'Người hàng xóm mới',
-    intro: 'Nguyen vừa chuyển đến nên sang chào người hàng xóm Sato.',
+    title: {
+      vi: 'Người hàng xóm mới',
+      en: 'The new neighbor'
+    },
+    intro: {
+      vi: 'Nguyen vừa chuyển đến nên sang chào người hàng xóm Sato.',
+      en: 'Nguyen has just moved in and goes to greet the neighbor, Sato.'
+    },
     speakers: [
-      { id: 'nguyen', name: 'グエン', gender: 'male', voice: 12 },
-      { id: 'sato', name: '{佐|さ}{藤|とう}', gender: 'female', voice: 109 }
+      {
+        id: 'nguyen',
+        name: 'グエン',
+        gender: 'male',
+        voice: 12
+      },
+      {
+        id: 'sato',
+        name: '{佐|さ}{藤|とう}',
+        gender: 'female',
+        voice: 109
+      }
     ],
     lines: [
       {
         speakerId: 'nguyen',
         ja: 'はじめまして。きのう となりの へやに {来|き}ました、グエンです。',
-        translation: 'Chào bác ạ. Cháu là Nguyen, hôm qua cháu mới chuyển đến phòng bên cạnh.'
+        translation: {
+          vi: 'Chào bác ạ. Cháu là Nguyen, hôm qua cháu mới chuyển đến phòng bên cạnh.',
+          en: 'Nice to meet you. I am Nguyen, I moved into the room next door yesterday.'
+        }
       },
       {
         speakerId: 'sato',
         ja: 'あら、はじめまして。{佐|さ}{藤|とう}です。どうぞ よろしく。',
-        translation: 'Ồ, chào cháu. Bác là Sato. Rất vui được làm quen.'
+        translation: {
+          vi: 'Ồ, chào cháu. Bác là Sato. Rất vui được làm quen.',
+          en: 'Oh, nice to meet you. I am Sato. Pleased to meet you.'
+        }
       },
       {
         speakerId: 'nguyen',
         ja: 'これ、{国|くに}の コーヒーです。どうぞ。',
-        translation: 'Đây là cà phê của nước cháu. Cháu biếu bác ạ.'
+        translation: {
+          vi: 'Đây là cà phê của nước cháu. Cháu biếu bác ạ.',
+          en: 'This is coffee from my country. Please have it.'
+        }
       },
       {
         speakerId: 'sato',
         ja: 'まあ、ありがとうございます！コーヒーは {大|だい}{好|す}きですよ。お{国|くに}は どちらですか。',
-        translation: 'Ôi, cảm ơn cháu! Bác thích cà phê lắm. Cháu là người nước nào?'
+        translation: {
+          vi: 'Ôi, cảm ơn cháu! Bác thích cà phê lắm. Cháu là người nước nào?',
+          en: 'Oh, thank you! I love coffee. Which country are you from?'
+        }
       },
       {
         speakerId: 'nguyen',
         ja: 'ベトナムです。{日|に}{本|ほん}へは {半|はん}{年|とし}まえに {来|き}ました。',
-        translation: 'Cháu là người Việt Nam. Cháu đến Nhật được nửa năm rồi ạ.'
+        translation: {
+          vi: 'Cháu là người Việt Nam. Cháu đến Nhật được nửa năm rồi ạ.',
+          en: 'Vietnam. I came to Japan half a year ago.'
+        }
       },
       {
         speakerId: 'sato',
         ja: 'そうですか。{日|に}{本|ほん}{語|ご}が じょうずですね。{学|がく}{生|せい}さんですか。',
-        translation: 'Vậy à. Cháu giỏi tiếng Nhật nhỉ. Cháu là sinh viên à?'
+        translation: {
+          vi: 'Vậy à. Cháu giỏi tiếng Nhật nhỉ. Cháu là sinh viên à?',
+          en: 'I see. Your Japanese is good. Are you a student?'
+        }
       },
       {
         speakerId: 'nguyen',
         ja: 'いいえ、{会|かい}{社|しゃ}いんです。{駅|えき}の {近|ちか}くの {会|かい}{社|しゃ}で はたらいて います。',
-        translation: 'Không ạ, cháu là nhân viên công ty. Cháu làm ở một công ty gần nhà ga.'
+        translation: {
+          vi: 'Không ạ, cháu là nhân viên công ty. Cháu làm ở một công ty gần nhà ga.',
+          en: 'No, I am a company employee. I work at a company near the station.'
+        }
       },
       {
         speakerId: 'sato',
         ja: 'そうですか。この アパートは ふるいですが、しずかで いいですよ。',
-        translation: 'Vậy à. Khu nhà này cũ nhưng yên tĩnh, ở thích lắm.'
+        translation: {
+          vi: 'Vậy à. Khu nhà này cũ nhưng yên tĩnh, ở thích lắm.',
+          en: 'I see. This apartment building is old, but it is nice and quiet.'
+        }
       },
       {
         speakerId: 'nguyen',
         ja: 'よかったです。あの、この {近|ちか}くに {安|やす}い スーパーは ありますか。',
-        translation: 'May quá ạ. Bác ơi, gần đây có siêu thị nào rẻ không ạ?'
+        translation: {
+          vi: 'May quá ạ. Bác ơi, gần đây có siêu thị nào rẻ không ạ?',
+          en: 'That is good. Um, is there a cheap supermarket near here?'
+        }
       },
       {
         speakerId: 'sato',
         ja: 'ありますよ。こうえんの {後|うし}ろに {小|ちい}さい スーパーが あります。よる {十|じゅう}{時|じ}まで あいて います。',
-        translation: 'Có chứ. Phía sau công viên có một siêu thị nhỏ. Mở cửa đến 10 giờ tối.'
+        translation: {
+          vi: 'Có chứ. Phía sau công viên có một siêu thị nhỏ. Mở cửa đến 10 giờ tối.',
+          en: 'Yes. There is a small supermarket behind the park. It is open until ten at night.'
+        }
       },
       {
         speakerId: 'nguyen',
         ja: '{十|じゅう}{時|じ}まで！それは べんりですね。',
-        translation: 'Đến tận 10 giờ ạ! Tiện quá.'
+        translation: {
+          vi: 'Đến tận 10 giờ ạ! Tiện quá.',
+          en: 'Until ten! That is handy.'
+        }
       },
       {
         speakerId: 'sato',
         ja: 'でも、{水|すい}{曜|よう}{日|び}は {休|やす}みですから、{気|き}を つけて くださいね。',
-        translation: 'Nhưng thứ tư họ nghỉ nên cháu nhớ nhé.'
+        translation: {
+          vi: 'Nhưng thứ tư họ nghỉ nên cháu nhớ nhé.',
+          en: 'But they are closed on Wednesdays, so keep that in mind.'
+        }
       },
       {
         speakerId: 'nguyen',
         ja: 'わかりました。いろいろ ありがとうございます。',
-        translation: 'Vâng ạ. Cháu cảm ơn bác nhiều.'
+        translation: {
+          vi: 'Vâng ạ. Cháu cảm ơn bác nhiều.',
+          en: 'I understand. Thank you for everything.'
+        }
       },
       {
         speakerId: 'sato',
         ja: 'こまった ときは、いつでも {言|い}って くださいね。',
-        translation: 'Khi nào gặp khó khăn thì cứ nói với bác nhé.'
+        translation: {
+          vi: 'Khi nào gặp khó khăn thì cứ nói với bác nhé.',
+          en: 'If you have any trouble, just tell me any time.'
+        }
       }
     ],
     questions: [
@@ -139,82 +198,140 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
   {
     id: 'garbage-day',
     kind: 'dialogue',
-    title: 'Ngày đổ rác',
-    intro: 'Lisa mang rác đi đổ thì gặp bác chủ nhà.',
+    title: {
+      vi: 'Ngày đổ rác',
+      en: 'Garbage day'
+    },
+    intro: {
+      vi: 'Lisa mang rác đi đổ thì gặp bác chủ nhà.',
+      en: 'Lisa takes the garbage out and meets the landlord.'
+    },
     speakers: [
-      { id: 'lisa', name: 'リサ', gender: 'female', voice: 2 },
-      { id: 'owner', name: '{大|おお}やさん', gender: 'male', voice: 53 }
+      {
+        id: 'lisa',
+        name: 'リサ',
+        gender: 'female',
+        voice: 2
+      },
+      {
+        id: 'owner',
+        name: '{大|おお}やさん',
+        gender: 'male',
+        voice: 53
+      }
     ],
     lines: [
       {
         speakerId: 'owner',
         ja: 'あ、リサさん、おはようございます。それは ごみですか。',
-        translation: 'A, chào Lisa. Đó là rác hả cháu?'
+        translation: {
+          vi: 'A, chào Lisa. Đó là rác hả cháu?',
+          en: 'Oh, good morning, Lisa. Is that garbage?'
+        }
       },
       {
         speakerId: 'lisa',
         ja: 'おはようございます。はい、びんと かんです。',
-        translation: 'Cháu chào bác. Vâng, chai lọ và lon ạ.'
+        translation: {
+          vi: 'Cháu chào bác. Vâng, chai lọ và lon ạ.',
+          en: 'Good morning. Yes, bottles and cans.'
+        }
       },
       {
         speakerId: 'owner',
         ja: 'すみません、きょうは びんと かんの {日|ひ}じゃ ありませんよ。',
-        translation: 'Tiếc quá, hôm nay không phải ngày đổ chai lọ và lon đâu.'
+        translation: {
+          vi: 'Tiếc quá, hôm nay không phải ngày đổ chai lọ và lon đâu.',
+          en: 'I am sorry, but today is not the day for bottles and cans.'
+        }
       },
       {
         speakerId: 'lisa',
         ja: 'えっ、ちがいますか。きょうは {火|か}{曜|よう}{日|び}ですよね。',
-        translation: 'Ơ, không phải ạ? Hôm nay là thứ ba mà bác nhỉ?'
+        translation: {
+          vi: 'Ơ, không phải ạ? Hôm nay là thứ ba mà bác nhỉ?',
+          en: "Oh, is that wrong? Today is Tuesday, isn't it?"
+        }
       },
       {
         speakerId: 'owner',
         ja: 'ええ。{火|か}{曜|よう}{日|び}と {金|きん}{曜|よう}{日|び}は、もえる ごみの {日|ひ}です。びんと かんは {木|もく}{曜|よう}{日|び}です。',
-        translation: 'Ừ. Thứ ba và thứ sáu là ngày đổ rác cháy được. Chai lọ và lon là thứ năm.'
+        translation: {
+          vi: 'Ừ. Thứ ba và thứ sáu là ngày đổ rác cháy được. Chai lọ và lon là thứ năm.',
+          en: 'Yes. Tuesday and Friday are the days for burnable garbage. Bottles and cans are on Thursday.'
+        }
       },
       {
         speakerId: 'lisa',
         ja: 'もえる ごみは、どんな ごみですか。',
-        translation: 'Rác cháy được là loại rác nào ạ?'
+        translation: {
+          vi: 'Rác cháy được là loại rác nào ạ?',
+          en: 'What kind of garbage is burnable garbage?'
+        }
       },
       {
         speakerId: 'owner',
         ja: '{食|た}べ{物|もの}や かみの ごみですよ。',
-        translation: 'Là rác thức ăn, giấy các thứ đó cháu.'
+        translation: {
+          vi: 'Là rác thức ăn, giấy các thứ đó cháu.',
+          en: 'Things like food and paper.'
+        }
       },
       {
         speakerId: 'lisa',
         ja: 'ああ、わかりました。じゃあ、びんと かんは へやに もって {帰|かえ}ります。',
-        translation: 'À, cháu hiểu rồi. Vậy cháu mang chai lọ và lon về phòng ạ.'
+        translation: {
+          vi: 'À, cháu hiểu rồi. Vậy cháu mang chai lọ và lon về phòng ạ.',
+          en: 'Ah, I see. Then I will take the bottles and cans back to my room.'
+        }
       },
       {
         speakerId: 'owner',
         ja: 'お{願|ねが}いします。それから、ごみは {朝|あさ} {八|はち}{時|じ}までに {出|だ}して くださいね。',
-        translation: 'Nhờ cháu nhé. Với lại, cháu nhớ đổ rác trước 8 giờ sáng nhé.'
+        translation: {
+          vi: 'Nhờ cháu nhé. Với lại, cháu nhớ đổ rác trước 8 giờ sáng nhé.',
+          en: 'Please do. Also, put the garbage out by eight in the morning.'
+        }
       },
       {
         speakerId: 'lisa',
         ja: '{八|はち}{時|じ}までですね。まえの {日|ひ}の よるに {出|だ}しても いいですか。',
-        translation: 'Trước 8 giờ ạ. Cháu đổ từ tối hôm trước được không ạ?'
+        translation: {
+          vi: 'Trước 8 giờ ạ. Cháu đổ từ tối hôm trước được không ạ?',
+          en: 'By eight, right? May I put it out the night before?'
+        }
       },
       {
         speakerId: 'owner',
         ja: 'いいえ、よるは だめです。ねこが {来|き}ますから。',
-        translation: 'Không, buổi tối thì không được. Mèo hay đến lắm.'
+        translation: {
+          vi: 'Không, buổi tối thì không được. Mèo hay đến lắm.',
+          en: 'No, not at night. Cats come around.'
+        }
       },
       {
         speakerId: 'lisa',
         ja: 'ねこですか！わかりました。{朝|あさ} {出|だ}します。',
-        translation: 'Mèo ạ! Cháu hiểu rồi. Cháu sẽ đổ vào buổi sáng.'
+        translation: {
+          vi: 'Mèo ạ! Cháu hiểu rồi. Cháu sẽ đổ vào buổi sáng.',
+          en: 'Cats! I understand. I will put it out in the morning.'
+        }
       },
       {
         speakerId: 'owner',
         ja: 'あとで ごみの カレンダーを あげますね。{英|えい}{語|ご}のも ありますよ。',
-        translation: 'Lát nữa bác đưa cháu lịch đổ rác nhé. Có cả bản tiếng Anh đấy.'
+        translation: {
+          vi: 'Lát nữa bác đưa cháu lịch đổ rác nhé. Có cả bản tiếng Anh đấy.',
+          en: 'I will give you a garbage calendar later. There is an English one too.'
+        }
       },
       {
         speakerId: 'lisa',
         ja: 'わあ、うれしいです。ありがとうございます！',
-        translation: 'Ôi, vui quá. Cháu cảm ơn bác!'
+        translation: {
+          vi: 'Ôi, vui quá. Cháu cảm ơn bác!',
+          en: 'Oh, I am so glad. Thank you!'
+        }
       }
     ],
     questions: [
@@ -278,82 +395,140 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
   {
     id: 'greengrocer',
     kind: 'dialogue',
-    title: 'Ở cửa hàng rau',
-    intro: 'Ono đi mua đồ nấu bữa tối ở cửa hàng rau.',
+    title: {
+      vi: 'Ở cửa hàng rau',
+      en: "At the greengrocer's"
+    },
+    intro: {
+      vi: 'Ono đi mua đồ nấu bữa tối ở cửa hàng rau.',
+      en: "Ono shops for tonight's dinner at the greengrocer's."
+    },
     speakers: [
-      { id: 'ono', name: '{小|お}の', gender: 'female', voice: 107 },
-      { id: 'clerk', name: '{店|みせ}の {人|ひと}', gender: 'male', voice: 51 }
+      {
+        id: 'ono',
+        name: '{小|お}の',
+        gender: 'female',
+        voice: 107
+      },
+      {
+        id: 'clerk',
+        name: '{店|みせ}の {人|ひと}',
+        gender: 'male',
+        voice: 51
+      }
     ],
     lines: [
       {
         speakerId: 'clerk',
         ja: 'いらっしゃい！きょうは トマトが {安|やす}いですよ！',
-        translation: 'Mời chị vào! Hôm nay cà chua rẻ lắm!'
+        translation: {
+          vi: 'Mời chị vào! Hôm nay cà chua rẻ lắm!',
+          en: 'Welcome! Tomatoes are cheap today!'
+        }
       },
       {
         speakerId: 'ono',
         ja: 'わあ、{赤|あか}くて きれいですね。いくらですか。',
-        translation: 'Ôi, đỏ đẹp quá. Bao nhiêu tiền vậy anh?'
+        translation: {
+          vi: 'Ôi, đỏ đẹp quá. Bao nhiêu tiền vậy anh?',
+          en: 'Oh, they are nice and red. How much are they?'
+        }
       },
       {
         speakerId: 'clerk',
         ja: '{六|むっ}つで {三|さん}{百|びゃく}{円|えん}です。きのうは {四|よん}{百|ひゃく}{円|えん}でしたよ。',
-        translation: '6 quả 300 yên. Hôm qua là 400 yên đấy.'
+        translation: {
+          vi: '6 quả 300 yên. Hôm qua là 400 yên đấy.',
+          en: 'Six for 300 yen. Yesterday they were 400 yen.'
+        }
       },
       {
         speakerId: 'ono',
         ja: 'じゃあ、トマトを ください。それから、じゃがいもは ありますか。',
-        translation: 'Vậy bán cho tôi cà chua nhé. Còn khoai tây có không anh?'
+        translation: {
+          vi: 'Vậy bán cho tôi cà chua nhé. Còn khoai tây có không anh?',
+          en: 'Then tomatoes, please. And do you have potatoes?'
+        }
       },
       {
         speakerId: 'clerk',
         ja: 'ごめんなさい、じゃがいもは もう ありません。{朝|あさ}、ぜんぶ なくなりました。',
-        translation: 'Xin lỗi chị, khoai tây hết mất rồi. Hết sạch từ sáng nay.'
+        translation: {
+          vi: 'Xin lỗi chị, khoai tây hết mất rồi. Hết sạch từ sáng nay.',
+          en: "I'm sorry, there are no potatoes left. They all sold out this morning."
+        }
       },
       {
         speakerId: 'ono',
         ja: 'そうですか。こまりました。こんや、カレーを {作|つく}りたいんですが……。',
-        translation: 'Vậy à. Gay quá. Tối nay tôi định nấu cà ri...'
+        translation: {
+          vi: 'Vậy à. Gay quá. Tối nay tôi định nấu cà ri...',
+          en: 'I see. That is a problem. I want to make curry tonight...'
+        }
       },
       {
         speakerId: 'clerk',
         ja: 'カレーですか。じゃあ、かぼちゃは どうですか。かぼちゃの カレーも おいしいですよ。',
-        translation: 'Cà ri à. Vậy bí đỏ thì sao? Cà ri bí đỏ cũng ngon lắm.'
+        translation: {
+          vi: 'Cà ri à. Vậy bí đỏ thì sao? Cà ri bí đỏ cũng ngon lắm.',
+          en: 'Curry? Then how about a pumpkin? Pumpkin curry is good too.'
+        }
       },
       {
         speakerId: 'ono',
         ja: 'かぼちゃの カレー？{食|た}べた ことが ありません。',
-        translation: 'Cà ri bí đỏ? Tôi chưa ăn bao giờ.'
+        translation: {
+          vi: 'Cà ri bí đỏ? Tôi chưa ăn bao giờ.',
+          en: 'Pumpkin curry? I have never had it.'
+        }
       },
       {
         speakerId: 'clerk',
         ja: 'あまくて、{子|こ}どもも {大|だい}{好|す}きですよ。',
-        translation: 'Vị ngọt, trẻ con cũng thích lắm.'
+        translation: {
+          vi: 'Vị ngọt, trẻ con cũng thích lắm.',
+          en: 'It is sweet, and children love it too.'
+        }
       },
       {
         speakerId: 'ono',
         ja: 'じゃあ、{作|つく}って みます。{小|ちい}さいのを {一|ひと}つ ください。',
-        translation: 'Vậy tôi nấu thử xem. Bán cho tôi một quả nhỏ.'
+        translation: {
+          vi: 'Vậy tôi nấu thử xem. Bán cho tôi một quả nhỏ.',
+          en: 'Then I will try making it. One small one, please.'
+        }
       },
       {
         speakerId: 'clerk',
         ja: 'はい、かぼちゃは {二|に}{百|ひゃく}{円|えん}です。ぜんぶで {五|ご}{百|ひゃく}{円|えん}ですね。',
-        translation: 'Vâng, bí đỏ 200 yên. Tất cả là 500 yên.'
+        translation: {
+          vi: 'Vâng, bí đỏ 200 yên. Tất cả là 500 yên.',
+          en: 'Right, the pumpkin is 200 yen. That is 500 yen in all.'
+        }
       },
       {
         speakerId: 'ono',
         ja: 'はい、{千|せん}{円|えん}で お{願|ねが}いします。',
-        translation: 'Vâng, tôi gửi 1.000 yên.'
+        translation: {
+          vi: 'Vâng, tôi gửi 1.000 yên.',
+          en: 'Here, 1,000 yen.'
+        }
       },
       {
         speakerId: 'clerk',
         ja: '{五|ご}{百|ひゃく}{円|えん}の おつりです。あ、これ、バナナも {一|いっ}{本|ぽん} どうぞ！',
-        translation: 'Trả lại chị 500 yên. À, tặng chị thêm một quả chuối này!'
+        translation: {
+          vi: 'Trả lại chị 500 yên. À, tặng chị thêm một quả chuối này!',
+          en: '500 yen is your change. Oh, and please take a banana too!'
+        }
       },
       {
         speakerId: 'ono',
         ja: 'えっ、いいんですか。ありがとうございます！',
-        translation: 'Ơ, được ạ? Cảm ơn anh!'
+        translation: {
+          vi: 'Ơ, được ạ? Cảm ơn anh!',
+          en: 'Oh, really? Thank you!'
+        }
       }
     ],
     questions: [
@@ -407,82 +582,140 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
   {
     id: 'busy-morning',
     kind: 'dialogue',
-    title: 'Buổi sáng vội vàng',
-    intro: 'Takeru ngủ quên đúng hôm có trận đấu, mẹ phải gọi dậy.',
+    title: {
+      vi: 'Buổi sáng vội vàng',
+      en: 'A busy morning'
+    },
+    intro: {
+      vi: 'Takeru ngủ quên đúng hôm có trận đấu, mẹ phải gọi dậy.',
+      en: 'Takeru oversleeps on the day of a match, and his mother wakes him.'
+    },
     speakers: [
-      { id: 'mother', name: 'お{母|かあ}さん', gender: 'female', voice: 14 },
-      { id: 'takeru', name: 'たける', gender: 'male', voice: 12 }
+      {
+        id: 'mother',
+        name: 'お{母|かあ}さん',
+        gender: 'female',
+        voice: 14
+      },
+      {
+        id: 'takeru',
+        name: 'たける',
+        gender: 'male',
+        voice: 12
+      }
     ],
     lines: [
       {
         speakerId: 'mother',
         ja: 'たける、もう {七|しち}{時|じ}{半|はん}ですよ！おきて ください！',
-        translation: 'Takeru, 7 giờ rưỡi rồi đấy! Dậy đi con!'
+        translation: {
+          vi: 'Takeru, 7 giờ rưỡi rồi đấy! Dậy đi con!',
+          en: 'Takeru, it is already half past seven! Get up!'
+        }
       },
       {
         speakerId: 'takeru',
         ja: 'うーん……。お{母|かあ}さん、あと {五|ご}{分|ふん}……。',
-        translation: 'Ưm... Mẹ ơi, 5 phút nữa thôi...'
+        translation: {
+          vi: 'Ưm... Mẹ ơi, 5 phút nữa thôi...',
+          en: 'Mmm... Mom, five more minutes...'
+        }
       },
       {
         speakerId: 'mother',
         ja: 'だめです！きょうは サッカーの しあいですよ。',
-        translation: 'Không được! Hôm nay có trận bóng đá đấy.'
+        translation: {
+          vi: 'Không được! Hôm nay có trận bóng đá đấy.',
+          en: 'No! Today is the soccer match.'
+        }
       },
       {
         speakerId: 'takeru',
         ja: 'あっ、そうだ！しあいだ！{八|はち}{時|じ}の バスに のります！',
-        translation: 'A, đúng rồi! Trận đấu! Con phải đi xe buýt lúc 8 giờ!'
+        translation: {
+          vi: 'A, đúng rồi! Trận đấu! Con phải đi xe buýt lúc 8 giờ!',
+          en: "Oh, right! The match! I am taking the eight o'clock bus!"
+        }
       },
       {
         speakerId: 'mother',
         ja: 'はやく かおを あらって、{朝|あさ}ごはんを {食|た}べて ください。',
-        translation: 'Mau rửa mặt rồi ăn sáng đi con.'
+        translation: {
+          vi: 'Mau rửa mặt rồi ăn sáng đi con.',
+          en: 'Quick, wash your face and eat breakfast.'
+        }
       },
       {
         speakerId: 'takeru',
         ja: '{朝|あさ}ごはんは いらない！{時|じ}{間|かん}が ないよ。',
-        translation: 'Con không ăn sáng đâu! Không có thời gian.'
+        translation: {
+          vi: 'Con không ăn sáng đâu! Không có thời gian.',
+          en: "I don't need breakfast! There is no time."
+        }
       },
       {
         speakerId: 'mother',
         ja: '{何|なに}も {食|た}べないで、サッカーを しますか。パンを もって {行|い}って ください。',
-        translation: 'Không ăn gì mà đi đá bóng à? Cầm bánh mì theo đi.'
+        translation: {
+          vi: 'Không ăn gì mà đi đá bóng à? Cầm bánh mì theo đi.',
+          en: 'You are going to play soccer without eating? Take some bread with you.'
+        }
       },
       {
         speakerId: 'takeru',
         ja: 'じゃあ、バスの {中|なか}で {食|た}べる。お{母|かあ}さん、ぼくの くつは どこ？',
-        translation: 'Vậy con ăn trên xe buýt. Mẹ ơi, giày của con đâu?'
+        translation: {
+          vi: 'Vậy con ăn trên xe buýt. Mẹ ơi, giày của con đâu?',
+          en: 'Then I will eat it on the bus. Mom, where are my shoes?'
+        }
       },
       {
         speakerId: 'mother',
         ja: 'げんかんに ありますよ。きのう、お{父|とう}さんが あらいました。',
-        translation: 'Ở cửa ra vào ấy. Hôm qua bố giặt cho con rồi.'
+        translation: {
+          vi: 'Ở cửa ra vào ấy. Hôm qua bố giặt cho con rồi.',
+          en: 'They are at the front door. Your father washed them yesterday.'
+        }
       },
       {
         speakerId: 'takeru',
         ja: 'えっ、お{父|とう}さんが？わあ、きれい！',
-        translation: 'Ơ, bố giặt ạ? Oa, sạch quá!'
+        translation: {
+          vi: 'Ơ, bố giặt ạ? Oa, sạch quá!',
+          en: 'What, Dad did? Wow, they are clean!'
+        }
       },
       {
         speakerId: 'mother',
         ja: 'しあいは {何|なん}{時|じ}に おわりますか。',
-        translation: 'Trận đấu mấy giờ xong hả con?'
+        translation: {
+          vi: 'Trận đấu mấy giờ xong hả con?',
+          en: 'What time does the match finish?'
+        }
       },
       {
         speakerId: 'takeru',
         ja: '{十|じゅう}{二|に}{時|じ}。{昼|ひる}ごはんは {友|とも}だちと ハンバーガーを {食|た}べる！',
-        translation: '12 giờ ạ. Bữa trưa con ăn hamburger với bạn!'
+        translation: {
+          vi: '12 giờ ạ. Bữa trưa con ăn hamburger với bạn!',
+          en: 'At twelve. For lunch I am having hamburgers with my friends!'
+        }
       },
       {
         speakerId: 'mother',
         ja: 'わかりました。{五|ご}{時|じ}までに {帰|かえ}って くださいね。',
-        translation: 'Được rồi. Con về trước 5 giờ nhé.'
+        translation: {
+          vi: 'Được rồi. Con về trước 5 giờ nhé.',
+          en: 'All right. Be home by five.'
+        }
       },
       {
         speakerId: 'takeru',
         ja: 'はーい！いってきます！',
-        translation: 'Vâng ạ! Con đi đây!'
+        translation: {
+          vi: 'Vâng ạ! Con đi đây!',
+          en: 'Okay! Bye!'
+        }
       }
     ],
     questions: [
@@ -531,82 +764,140 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
   {
     id: 'hair-salon',
     kind: 'dialogue',
-    title: 'Ở tiệm làm tóc',
-    intro: 'Nakayama muốn đổi kiểu tóc trước khi bắt đầu công việc mới.',
+    title: {
+      vi: 'Ở tiệm làm tóc',
+      en: 'At the hair salon'
+    },
+    intro: {
+      vi: 'Nakayama muốn đổi kiểu tóc trước khi bắt đầu công việc mới.',
+      en: 'Nakayama wants a new hairstyle before starting a new job.'
+    },
     speakers: [
-      { id: 'nakayama', name: '{中|なか}{山|やま}', gender: 'female', voice: 8 },
-      { id: 'stylist', name: 'びようし', gender: 'male', voice: 13 }
+      {
+        id: 'nakayama',
+        name: '{中|なか}{山|やま}',
+        gender: 'female',
+        voice: 8
+      },
+      {
+        id: 'stylist',
+        name: 'びようし',
+        gender: 'male',
+        voice: 13
+      }
     ],
     lines: [
       {
         speakerId: 'stylist',
         ja: 'いらっしゃいませ。{三|さん}{時|じ}の よやくの {中|なか}{山|やま}さんですね。',
-        translation: 'Kính chào quý khách. Chị là Nakayama, hẹn lúc 3 giờ đúng không ạ?'
+        translation: {
+          vi: 'Kính chào quý khách. Chị là Nakayama, hẹn lúc 3 giờ đúng không ạ?',
+          en: "Welcome. You are Ms. Nakayama, with the three o'clock booking, right?"
+        }
       },
       {
         speakerId: 'nakayama',
         ja: 'はい。よろしく お{願|ねが}いします。',
-        translation: 'Vâng. Nhờ anh nhé.'
+        translation: {
+          vi: 'Vâng. Nhờ anh nhé.',
+          en: 'Yes. Thank you.'
+        }
       },
       {
         speakerId: 'stylist',
         ja: 'きょうは どんな かみに しますか。',
-        translation: 'Hôm nay chị muốn làm kiểu tóc thế nào?'
+        translation: {
+          vi: 'Hôm nay chị muốn làm kiểu tóc thế nào?',
+          en: 'What kind of hairstyle would you like today?'
+        }
       },
       {
         speakerId: 'nakayama',
         ja: 'みじかく きりたいです。なつは とても あついですから。',
-        translation: 'Tôi muốn cắt ngắn. Mùa hè nóng quá mà.'
+        translation: {
+          vi: 'Tôi muốn cắt ngắn. Mùa hè nóng quá mà.',
+          en: 'I want to cut it short. Summer is so hot.'
+        }
       },
       {
         speakerId: 'stylist',
         ja: 'いいですね。どのくらい きりましょうか。',
-        translation: 'Hay đấy ạ. Tôi cắt khoảng bao nhiêu thì được?'
+        translation: {
+          vi: 'Hay đấy ạ. Tôi cắt khoảng bao nhiêu thì được?',
+          en: 'Good idea. How much shall I cut?'
+        }
       },
       {
         speakerId: 'nakayama',
         ja: '{十|じゅっ}センチぐらい きって ください。',
-        translation: 'Anh cắt khoảng 10 cm nhé.'
+        translation: {
+          vi: 'Anh cắt khoảng 10 cm nhé.',
+          en: 'About ten centimeters, please.'
+        }
       },
       {
         speakerId: 'stylist',
         ja: 'えっ、{十|じゅっ}センチも！だいじょうぶですか。',
-        translation: 'Ơ, tận 10 cm! Có ổn không ạ?'
+        translation: {
+          vi: 'Ơ, tận 10 cm! Có ổn không ạ?',
+          en: 'Oh, that much! Are you sure?'
+        }
       },
       {
         speakerId: 'nakayama',
         ja: 'はい！{来|らい}{月|げつ}から {新|あたら}しい しごとが はじまりますから。',
-        translation: 'Vâng! Tháng sau tôi bắt đầu công việc mới mà.'
+        translation: {
+          vi: 'Vâng! Tháng sau tôi bắt đầu công việc mới mà.',
+          en: 'Yes! I start a new job next month.'
+        }
       },
       {
         speakerId: 'stylist',
         ja: 'それは おめでとうございます！どんな しごとですか。',
-        translation: 'Chúc mừng chị! Công việc gì vậy ạ?'
+        translation: {
+          vi: 'Chúc mừng chị! Công việc gì vậy ạ?',
+          en: 'Congratulations! What kind of job is it?'
+        }
       },
       {
         speakerId: 'nakayama',
         ja: 'ようちえんの {先|せん}{生|せい}です。{子|こ}どもが {大|だい}{好|す}きですから、とても うれしいです。',
-        translation: 'Giáo viên mẫu giáo. Tôi rất thích trẻ con nên vui lắm.'
+        translation: {
+          vi: 'Giáo viên mẫu giáo. Tôi rất thích trẻ con nên vui lắm.',
+          en: 'I will be a kindergarten teacher. I love children, so I am very happy.'
+        }
       },
       {
         speakerId: 'stylist',
         ja: 'わあ、いいですね！……はい、できましたよ。どうですか。',
-        translation: 'Ôi, tuyệt quá! ... Vâng, xong rồi đây. Chị thấy thế nào?'
+        translation: {
+          vi: 'Ôi, tuyệt quá! ... Vâng, xong rồi đây. Chị thấy thế nào?',
+          en: 'Oh, how nice! ... There, it is done. How is it?'
+        }
       },
       {
         speakerId: 'nakayama',
         ja: 'わあ、かるい！とても いいです。',
-        translation: 'Oa, nhẹ đầu quá! Đẹp lắm.'
+        translation: {
+          vi: 'Oa, nhẹ đầu quá! Đẹp lắm.',
+          en: 'Wow, it feels light! It is very nice.'
+        }
       },
       {
         speakerId: 'stylist',
         ja: 'ありがとうございます。きょうは {四|よん}{千|せん}{円|えん}です。',
-        translation: 'Cảm ơn chị. Hôm nay hết 4.000 yên ạ.'
+        translation: {
+          vi: 'Cảm ơn chị. Hôm nay hết 4.000 yên ạ.',
+          en: 'Thank you. That is 4,000 yen today.'
+        }
       },
       {
         speakerId: 'nakayama',
         ja: 'はい。ありがとうございました。また {来|き}ますね！',
-        translation: 'Vâng. Cảm ơn anh. Tôi sẽ lại đến nhé!'
+        translation: {
+          vi: 'Vâng. Cảm ơn anh. Tôi sẽ lại đến nhé!',
+          en: 'Here you are. Thank you. I will come again!'
+        }
       }
     ],
     questions: [
@@ -655,87 +946,148 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
   {
     id: 'post-office',
     kind: 'dialogue',
-    title: 'Ở bưu điện',
-    intro: 'Ali gửi quà sinh nhật cho mẹ ở Indonesia.',
+    title: {
+      vi: 'Ở bưu điện',
+      en: 'At the post office'
+    },
+    intro: {
+      vi: 'Ali gửi quà sinh nhật cho mẹ ở Indonesia.',
+      en: 'Ali sends a birthday present to his mother in Indonesia.'
+    },
     speakers: [
-      { id: 'ali', name: 'アリ', gender: 'male', voice: 11 },
-      { id: 'clerk', name: 'ゆうびんきょくの {人|ひと}', gender: 'female', voice: 54 }
+      {
+        id: 'ali',
+        name: 'アリ',
+        gender: 'male',
+        voice: 11
+      },
+      {
+        id: 'clerk',
+        name: 'ゆうびんきょくの {人|ひと}',
+        gender: 'female',
+        voice: 54
+      }
     ],
     lines: [
       {
         speakerId: 'clerk',
         ja: 'つぎの かた、どうぞ。',
-        translation: 'Mời người tiếp theo ạ.'
+        translation: {
+          vi: 'Mời người tiếp theo ạ.',
+          en: 'Next, please.'
+        }
       },
       {
         speakerId: 'ali',
         ja: 'この にもつを インドネシアへ おくりたいです。',
-        translation: 'Tôi muốn gửi bưu kiện này đi Indonesia.'
+        translation: {
+          vi: 'Tôi muốn gửi bưu kiện này đi Indonesia.',
+          en: 'I would like to send this parcel to Indonesia.'
+        }
       },
       {
         speakerId: 'clerk',
         ja: 'はい。{中|なか}に {何|なに}が ありますか。',
-        translation: 'Vâng. Bên trong có gì ạ?'
+        translation: {
+          vi: 'Vâng. Bên trong có gì ạ?',
+          en: 'Yes. What is inside?'
+        }
       },
       {
         speakerId: 'ali',
         ja: 'ふくと おかしです。{母|はは}の たんじょうびの プレゼントです。',
-        translation: 'Quần áo và bánh kẹo. Quà sinh nhật cho mẹ tôi.'
+        translation: {
+          vi: 'Quần áo và bánh kẹo. Quà sinh nhật cho mẹ tôi.',
+          en: 'Clothes and sweets. It is a birthday present for my mother.'
+        }
       },
       {
         speakerId: 'clerk',
         ja: 'そうですか。ふなびんと こうくうびんと、どちらが いいですか。',
-        translation: 'Vậy ạ. Anh muốn gửi đường biển hay đường hàng không?'
+        translation: {
+          vi: 'Vậy ạ. Anh muốn gửi đường biển hay đường hàng không?',
+          en: 'I see. Which would you like, by ship or by plane?'
+        }
       },
       {
         speakerId: 'ali',
         ja: 'ふなびんは どのくらい かかりますか。',
-        translation: 'Đường biển thì mất bao lâu?'
+        translation: {
+          vi: 'Đường biển thì mất bao lâu?',
+          en: 'How long does it take by ship?'
+        }
       },
       {
         speakerId: 'clerk',
         ja: 'ふなびんは {一|いっ}か{月|げつ}ぐらい、こうくうびんは {一|いっ}{週|しゅう}{間|かん}ぐらいです。',
-        translation: 'Đường biển khoảng một tháng, đường hàng không khoảng một tuần.'
+        translation: {
+          vi: 'Đường biển khoảng một tháng, đường hàng không khoảng một tuần.',
+          en: 'About a month by ship, and about a week by plane.'
+        }
       },
       {
         speakerId: 'ali',
         ja: '{母|はは}の たんじょうびは さらいしゅうですから、こうくうびんで お{願|ねが}いします。',
-        translation: 'Sinh nhật mẹ tôi là tuần sau nữa nên cho tôi gửi đường hàng không.'
+        translation: {
+          vi: 'Sinh nhật mẹ tôi là tuần sau nữa nên cho tôi gửi đường hàng không.',
+          en: "My mother's birthday is the week after next, so by plane, please."
+        }
       },
       {
         speakerId: 'clerk',
         ja: 'わかりました。こうくうびんは {三|さん}{千|ぜん}{五|ご}{百|ひゃく}{円|えん}です。',
-        translation: 'Vâng ạ. Đường hàng không là 3.500 yên.'
+        translation: {
+          vi: 'Vâng ạ. Đường hàng không là 3.500 yên.',
+          en: 'All right. By plane it is 3,500 yen.'
+        }
       },
       {
         speakerId: 'ali',
         ja: 'はい。あ、それから、きってを {五|ご}まい ください。',
-        translation: 'Vâng. À, cho tôi thêm 5 con tem nữa.'
+        translation: {
+          vi: 'Vâng. À, cho tôi thêm 5 con tem nữa.',
+          en: 'Okay. Oh, and five stamps, please.'
+        }
       },
       {
         speakerId: 'clerk',
         ja: 'きってですね。かわいい {花|はな}の きってが ありますよ。',
-        translation: 'Tem ạ. Có loại tem hình hoa xinh lắm.'
+        translation: {
+          vi: 'Tem ạ. Có loại tem hình hoa xinh lắm.',
+          en: 'Stamps, right? We have pretty flower stamps.'
+        }
       },
       {
         speakerId: 'ali',
         ja: 'わあ、いいですね。それを お{願|ねが}いします。',
-        translation: 'Ồ, đẹp nhỉ. Cho tôi loại đó.'
+        translation: {
+          vi: 'Ồ, đẹp nhỉ. Cho tôi loại đó.',
+          en: 'Oh, those are nice. Those, please.'
+        }
       },
       {
         speakerId: 'clerk',
         ja: 'では、この かみに {名|な}{前|まえ}と じゅうしょを {書|か}いて ください。',
-        translation: 'Vậy anh viết tên và địa chỉ vào tờ giấy này giúp nhé.'
+        translation: {
+          vi: 'Vậy anh viết tên và địa chỉ vào tờ giấy này giúp nhé.',
+          en: 'Then please write the name and address on this form.'
+        }
       },
       {
         speakerId: 'ali',
         ja: 'はい。{英|えい}{語|ご}で {書|か}いても いいですか。',
-        translation: 'Vâng. Tôi viết bằng tiếng Anh được không?'
+        translation: {
+          vi: 'Vâng. Tôi viết bằng tiếng Anh được không?',
+          en: 'Yes. May I write in English?'
+        }
       },
       {
         speakerId: 'clerk',
         ja: 'ええ、いいですよ。すてきな プレゼントですね！',
-        translation: 'Vâng, được ạ. Món quà dễ thương quá!'
+        translation: {
+          vi: 'Vâng, được ạ. Món quà dễ thương quá!',
+          en: 'Yes, that is fine. What a lovely present!'
+        }
       }
     ],
     questions: [
@@ -794,82 +1146,140 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
   {
     id: 'cooking-together',
     kind: 'dialogue',
-    title: 'Cùng nhau nấu ăn',
-    intro: 'Nana dạy Carlos làm okonomiyaki, món bánh xèo kiểu Nhật.',
+    title: {
+      vi: 'Cùng nhau nấu ăn',
+      en: 'Cooking together'
+    },
+    intro: {
+      vi: 'Nana dạy Carlos làm okonomiyaki, món bánh xèo kiểu Nhật.',
+      en: 'Nana teaches Carlos to make okonomiyaki, a savory pancake.'
+    },
     speakers: [
-      { id: 'nana', name: 'ナナ', gender: 'female', voice: 20 },
-      { id: 'carlos', name: 'カルロス', gender: 'male', voice: 52 }
+      {
+        id: 'nana',
+        name: 'ナナ',
+        gender: 'female',
+        voice: 20
+      },
+      {
+        id: 'carlos',
+        name: 'カルロス',
+        gender: 'male',
+        voice: 52
+      }
     ],
     lines: [
       {
         speakerId: 'carlos',
         ja: 'ナナさん、きょうは おこのみやきを おしえて ください！',
-        translation: 'Nana ơi, hôm nay dạy tôi làm okonomiyaki nhé!'
+        translation: {
+          vi: 'Nana ơi, hôm nay dạy tôi làm okonomiyaki nhé!',
+          en: 'Nana, please teach me okonomiyaki today!'
+        }
       },
       {
         speakerId: 'nana',
         ja: 'いいですよ。かんたんですから、いっしょに {作|つく}りましょう。',
-        translation: 'Được chứ. Dễ lắm, mình cùng làm nhé.'
+        translation: {
+          vi: 'Được chứ. Dễ lắm, mình cùng làm nhé.',
+          en: "Sure. It is easy, so let's make it together."
+        }
       },
       {
         speakerId: 'carlos',
         ja: 'さいしょに {何|なに}を しますか。',
-        translation: 'Đầu tiên mình làm gì?'
+        translation: {
+          vi: 'Đầu tiên mình làm gì?',
+          en: 'What do we do first?'
+        }
       },
       {
         speakerId: 'nana',
         ja: 'さいしょに {手|て}を あらいましょう。それから、キャベツを きります。',
-        translation: 'Đầu tiên mình rửa tay đã. Sau đó cắt bắp cải.'
+        translation: {
+          vi: 'Đầu tiên mình rửa tay đã. Sau đó cắt bắp cải.',
+          en: "First, let's wash our hands. Then we cut the cabbage."
+        }
       },
       {
         speakerId: 'carlos',
         ja: 'はい。……このぐらいで いいですか。',
-        translation: 'Vâng. ... Cỡ này được chưa?'
+        translation: {
+          vi: 'Vâng. ... Cỡ này được chưa?',
+          en: 'Okay. ... Is this about right?'
+        }
       },
       {
         speakerId: 'nana',
         ja: 'もう すこし {小|ちい}さく お{願|ねが}いします。……わあ、はやい！じょうずですね！',
-        translation: 'Nhỏ hơn một chút nữa nhé. ... Oa, nhanh quá! Anh khéo tay thật!'
+        translation: {
+          vi: 'Nhỏ hơn một chút nữa nhé. ... Oa, nhanh quá! Anh khéo tay thật!',
+          en: 'A little smaller, please. ... Wow, so fast! You are good!'
+        }
       },
       {
         speakerId: 'carlos',
         ja: '{国|くに}では レストランで はたらいて いましたから。',
-        translation: 'Hồi ở nước tôi, tôi làm ở nhà hàng mà.'
+        translation: {
+          vi: 'Hồi ở nước tôi, tôi làm ở nhà hàng mà.',
+          en: 'I used to work at a restaurant in my country.'
+        }
       },
       {
         speakerId: 'nana',
         ja: 'えっ、ほんとうですか！しりませんでした。',
-        translation: 'Ơ, thật à! Tôi không biết đấy.'
+        translation: {
+          vi: 'Ơ, thật à! Tôi không biết đấy.',
+          en: "What, really? I didn't know."
+        }
       },
       {
         speakerId: 'carlos',
         ja: 'でも、{日|に}{本|ほん}の りょうりは はじめてです。にくも {入|い}れますか。',
-        translation: 'Nhưng món Nhật thì đây là lần đầu. Mình có cho thịt vào không?'
+        translation: {
+          vi: 'Nhưng món Nhật thì đây là lần đầu. Mình có cho thịt vào không?',
+          en: 'But this is my first time making Japanese food. Do we put meat in too?'
+        }
       },
       {
         speakerId: 'nana',
         ja: 'わたしは にくを {食|た}べませんから、えびを {入|い}れます。えびは だいじょうぶですか。',
-        translation: 'Tôi không ăn thịt nên sẽ cho tôm. Anh ăn tôm được không?'
+        translation: {
+          vi: 'Tôi không ăn thịt nên sẽ cho tôm. Anh ăn tôm được không?',
+          en: "I don't eat meat, so I will put in shrimp. Is shrimp all right?"
+        }
       },
       {
         speakerId: 'carlos',
         ja: 'はい、{大|だい}{好|す}きです！……わあ、いい においですね。',
-        translation: 'Được, tôi thích lắm! ... Oa, thơm quá.'
+        translation: {
+          vi: 'Được, tôi thích lắm! ... Oa, thơm quá.',
+          en: 'Yes, I love it! ... Oh, it smells good.'
+        }
       },
       {
         speakerId: 'nana',
         ja: 'はい、できました！あついですから、{気|き}を つけて くださいね。',
-        translation: 'Rồi, xong rồi! Nóng đấy nên anh cẩn thận nhé.'
+        translation: {
+          vi: 'Rồi, xong rồi! Nóng đấy nên anh cẩn thận nhé.',
+          en: 'There, it is ready! It is hot, so be careful.'
+        }
       },
       {
         speakerId: 'carlos',
         ja: 'うーん、おいしい！ナナさん、{来|らい}{週|しゅう}は わたしが {国|くに}の りょうりを {作|つく}りますね。',
-        translation: 'Ưm, ngon quá! Nana này, tuần sau tôi sẽ nấu món của nước tôi nhé.'
+        translation: {
+          vi: 'Ưm, ngon quá! Nana này, tuần sau tôi sẽ nấu món của nước tôi nhé.',
+          en: 'Mmm, delicious! Nana, next week I will cook a dish from my country.'
+        }
       },
       {
         speakerId: 'nana',
         ja: 'わあ、たのしみです！',
-        translation: 'Oa, háo hức quá!'
+        translation: {
+          vi: 'Oa, háo hức quá!',
+          en: 'Oh, I look forward to it!'
+        }
       }
     ],
     questions: [
@@ -923,82 +1333,140 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
   {
     id: 'apartment-hunting',
     kind: 'dialogue',
-    title: 'Tìm nhà thuê',
-    intro: 'Sophia đi tìm phòng để thuê từ mùa xuân.',
+    title: {
+      vi: 'Tìm nhà thuê',
+      en: 'Looking for an apartment'
+    },
+    intro: {
+      vi: 'Sophia đi tìm phòng để thuê từ mùa xuân.',
+      en: 'Sophia looks for an apartment to live in from spring.'
+    },
     speakers: [
-      { id: 'sophia', name: 'ソフィア', gender: 'female', voice: 46 },
-      { id: 'agent', name: '{店|みせ}の {人|ひと}', gender: 'male', voice: 21 }
+      {
+        id: 'sophia',
+        name: 'ソフィア',
+        gender: 'female',
+        voice: 46
+      },
+      {
+        id: 'agent',
+        name: '{店|みせ}の {人|ひと}',
+        gender: 'male',
+        voice: 21
+      }
     ],
     lines: [
       {
         speakerId: 'agent',
         ja: 'いらっしゃいませ。どんな へやが いいですか。',
-        translation: 'Kính chào quý khách. Chị muốn tìm phòng thế nào ạ?'
+        translation: {
+          vi: 'Kính chào quý khách. Chị muốn tìm phòng thế nào ạ?',
+          en: 'Welcome. What kind of apartment would you like?'
+        }
       },
       {
         speakerId: 'sophia',
         ja: '{大|だい}{学|がく}の {近|ちか}くで、{安|やす}い へやが いいです。',
-        translation: 'Tôi muốn phòng rẻ, gần trường đại học.'
+        translation: {
+          vi: 'Tôi muốn phòng rẻ, gần trường đại học.',
+          en: 'A cheap one near the university.'
+        }
       },
       {
         speakerId: 'agent',
         ja: 'この へやは どうですか。{大|だい}{学|がく}まで {歩|ある}いて {五|ご}{分|ふん}です。',
-        translation: 'Phòng này thì sao ạ? Đi bộ đến trường mất 5 phút.'
+        translation: {
+          vi: 'Phòng này thì sao ạ? Đi bộ đến trường mất 5 phút.',
+          en: 'How about this one? It is a five-minute walk to the university.'
+        }
       },
       {
         speakerId: 'sophia',
         ja: '{近|ちか}いですね！{一|いっ}か{月|げつ} いくらですか。',
-        translation: 'Gần nhỉ! Một tháng bao nhiêu tiền ạ?'
+        translation: {
+          vi: 'Gần nhỉ! Một tháng bao nhiêu tiền ạ?',
+          en: 'That is close! How much is it a month?'
+        }
       },
       {
         speakerId: 'agent',
         ja: '{七|なな}{万|まん}{円|えん}です。',
-        translation: '70.000 yên ạ.'
+        translation: {
+          vi: '70.000 yên ạ.',
+          en: '70,000 yen.'
+        }
       },
       {
         speakerId: 'sophia',
         ja: '{七|なな}{万|まん}{円|えん}は ちょっと {高|たか}いです。{五|ご}{万|まん}{円|えん}ぐらいの へやは ありませんか。',
-        translation: '70.000 yên thì hơi đắt. Có phòng nào khoảng 50.000 yên không ạ?'
+        translation: {
+          vi: '70.000 yên thì hơi đắt. Có phòng nào khoảng 50.000 yên không ạ?',
+          en: "70,000 is a bit expensive. Isn't there one for about 50,000?"
+        }
       },
       {
         speakerId: 'agent',
         ja: 'では、こちらは どうですか。{五|ご}{万|まん}{円|えん}です。でも、{大|だい}{学|がく}まで じてんしゃで {十|じゅう}{五|ご}{分|ふん} かかります。',
-        translation: 'Vậy phòng này thì sao ạ? 50.000 yên. Nhưng đi xe đạp đến trường mất 15 phút.'
+        translation: {
+          vi: 'Vậy phòng này thì sao ạ? 50.000 yên. Nhưng đi xe đạp đến trường mất 15 phút.',
+          en: 'Then how about this? It is 50,000 yen. But it takes 15 minutes by bicycle to the university.'
+        }
       },
       {
         speakerId: 'sophia',
         ja: 'じてんしゃが ありますから、だいじょうぶです。おふろは ありますか。',
-        translation: 'Tôi có xe đạp nên không sao. Có bồn tắm không ạ?'
+        translation: {
+          vi: 'Tôi có xe đạp nên không sao. Có bồn tắm không ạ?',
+          en: 'I have a bicycle, so that is fine. Is there a bath?'
+        }
       },
       {
         speakerId: 'agent',
         ja: 'ええ、ありますよ。エアコンも あります。でも、れいぞうこは ありません。',
-        translation: 'Có chứ ạ. Có cả điều hòa nữa. Nhưng không có tủ lạnh.'
+        translation: {
+          vi: 'Có chứ ạ. Có cả điều hòa nữa. Nhưng không có tủ lạnh.',
+          en: 'Yes, there is. There is an air conditioner too. But there is no fridge.'
+        }
       },
       {
         speakerId: 'sophia',
         ja: 'れいぞうこは {友|とも}だちに もらいますから、いいです。{何|なん}{階|がい}ですか。',
-        translation: 'Tủ lạnh thì bạn tôi cho nên không cần đâu ạ. Phòng ở tầng mấy ạ?'
+        translation: {
+          vi: 'Tủ lạnh thì bạn tôi cho nên không cần đâu ạ. Phòng ở tầng mấy ạ?',
+          en: 'I am getting a fridge from a friend, so that is fine. Which floor is it?'
+        }
       },
       {
         speakerId: 'agent',
         ja: '{三|さん}{階|がい}です。まどが {大|おお}きくて、とても あかるいですよ。',
-        translation: 'Tầng 3 ạ. Cửa sổ to nên sáng lắm.'
+        translation: {
+          vi: 'Tầng 3 ạ. Cửa sổ to nên sáng lắm.',
+          en: 'The third floor. The windows are big and it is very bright.'
+        }
       },
       {
         speakerId: 'sophia',
         ja: 'いいですね！へやを {見|み}ても いいですか。',
-        translation: 'Hay quá! Tôi xem phòng được không ạ?'
+        translation: {
+          vi: 'Hay quá! Tôi xem phòng được không ạ?',
+          en: 'Nice! May I see it?'
+        }
       },
       {
         speakerId: 'agent',
         ja: 'はい。{今|いま}から いっしょに {行|い}きましょう。',
-        translation: 'Vâng. Mình đi xem luôn bây giờ nhé.'
+        translation: {
+          vi: 'Vâng. Mình đi xem luôn bây giờ nhé.',
+          en: "Yes. Let's go together now."
+        }
       },
       {
         speakerId: 'sophia',
         ja: 'わあ、ありがとうございます。お{願|ねが}いします！',
-        translation: 'Ôi, cảm ơn anh. Nhờ anh nhé!'
+        translation: {
+          vi: 'Ôi, cảm ơn anh. Nhờ anh nhé!',
+          en: 'Oh, thank you. Please!'
+        }
       }
     ],
     questions: [
@@ -1052,82 +1520,140 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
   {
     id: 'taxi-ride',
     kind: 'dialogue',
-    title: 'Trên taxi',
-    intro: 'Emma đi taxi ra sân bay để về nước.',
+    title: {
+      vi: 'Trên taxi',
+      en: 'In a taxi'
+    },
+    intro: {
+      vi: 'Emma đi taxi ra sân bay để về nước.',
+      en: 'Emma takes a taxi to the airport to fly home.'
+    },
     speakers: [
-      { id: 'emma', name: 'エマ', gender: 'female', voice: 16 },
-      { id: 'driver', name: 'うんてんしゅ', gender: 'male', voice: 53 }
+      {
+        id: 'emma',
+        name: 'エマ',
+        gender: 'female',
+        voice: 16
+      },
+      {
+        id: 'driver',
+        name: 'うんてんしゅ',
+        gender: 'male',
+        voice: 53
+      }
     ],
     lines: [
       {
         speakerId: 'driver',
         ja: 'こんにちは。どちらまで {行|い}きますか。',
-        translation: 'Xin chào. Cháu đi đâu?'
+        translation: {
+          vi: 'Xin chào. Cháu đi đâu?',
+          en: 'Hello. Where to?'
+        }
       },
       {
         speakerId: 'emma',
         ja: 'くうこうまで お{願|ねが}いします。',
-        translation: 'Bác cho cháu ra sân bay ạ.'
+        translation: {
+          vi: 'Bác cho cháu ra sân bay ạ.',
+          en: 'To the airport, please.'
+        }
       },
       {
         speakerId: 'driver',
         ja: 'はい、くうこうですね。ひこうきは {何|なん}{時|じ}ですか。',
-        translation: 'Ừ, sân bay nhé. Chuyến bay mấy giờ vậy cháu?'
+        translation: {
+          vi: 'Ừ, sân bay nhé. Chuyến bay mấy giờ vậy cháu?',
+          en: 'The airport, right. What time is your flight?'
+        }
       },
       {
         speakerId: 'emma',
         ja: '{四|よ}{時|じ}です。{二|に}{時|じ}{半|はん}までに くうこうへ {行|い}きたいです。',
-        translation: '4 giờ ạ. Cháu muốn đến sân bay trước 2 giờ rưỡi.'
+        translation: {
+          vi: '4 giờ ạ. Cháu muốn đến sân bay trước 2 giờ rưỡi.',
+          en: 'At four. I want to be at the airport by half past two.'
+        }
       },
       {
         speakerId: 'driver',
         ja: '{今|いま} {一|いち}{時|じ}{半|はん}ですから、だいじょうぶですよ。{四|よん}{十|じゅっ}{分|ぷん}ぐらいです。',
-        translation: 'Bây giờ là 1 giờ rưỡi nên kịp thôi. Mất khoảng 40 phút.'
+        translation: {
+          vi: 'Bây giờ là 1 giờ rưỡi nên kịp thôi. Mất khoảng 40 phút.',
+          en: 'It is half past one now, so you will be fine. It takes about forty minutes.'
+        }
       },
       {
         speakerId: 'emma',
         ja: 'よかったです。にもつが {三|みっ}つ ありますから、{電|でん}{車|しゃ}は たいへんです。',
-        translation: 'May quá. Cháu có 3 kiện hành lý nên đi tàu vất vả lắm.'
+        translation: {
+          vi: 'May quá. Cháu có 3 kiện hành lý nên đi tàu vất vả lắm.',
+          en: 'Good. I have three bags, so taking the train is hard.'
+        }
       },
       {
         speakerId: 'driver',
         ja: '{大|おお}きい にもつですね。りょこうですか。',
-        translation: 'Hành lý to nhỉ. Cháu đi du lịch à?'
+        translation: {
+          vi: 'Hành lý to nhỉ. Cháu đi du lịch à?',
+          en: 'They are big bags. Are you traveling?'
+        }
       },
       {
         speakerId: 'emma',
         ja: 'いいえ、{国|くに}へ {帰|かえ}ります。{日|に}{本|ほん}の {大|だい}{学|がく}で {四|よ}{年|ねん} べんきょうしました。',
-        translation: 'Không ạ, cháu về nước. Cháu học đại học ở Nhật 4 năm rồi.'
+        translation: {
+          vi: 'Không ạ, cháu về nước. Cháu học đại học ở Nhật 4 năm rồi.',
+          en: 'No, I am going home. I studied at a Japanese university for four years.'
+        }
       },
       {
         speakerId: 'driver',
         ja: '{四|よ}{年|ねん}ですか！{長|なが}いですね。{日|に}{本|ほん}は どうでしたか。',
-        translation: '4 năm cơ à! Lâu nhỉ. Cháu thấy Nhật Bản thế nào?'
+        translation: {
+          vi: '4 năm cơ à! Lâu nhỉ. Cháu thấy Nhật Bản thế nào?',
+          en: 'Four years! That is long. How was Japan?'
+        }
       },
       {
         speakerId: 'emma',
         ja: 'たのしかったです！でも、ふゆは とても さむかったです。わたしの {国|くに}は いつも あたたかいですから。',
-        translation: 'Vui lắm ạ! Nhưng mùa đông lạnh ghê. Nước cháu lúc nào cũng ấm mà.'
+        translation: {
+          vi: 'Vui lắm ạ! Nhưng mùa đông lạnh ghê. Nước cháu lúc nào cũng ấm mà.',
+          en: 'It was fun! But winter was very cold. My country is always warm.'
+        }
       },
       {
         speakerId: 'driver',
         ja: 'そうですか。{国|くに}へ {帰|かえ}って、{何|なに}を しますか。',
-        translation: 'Vậy à. Về nước rồi cháu làm gì?'
+        translation: {
+          vi: 'Vậy à. Về nước rồi cháu làm gì?',
+          en: 'I see. What will you do when you go home?'
+        }
       },
       {
         speakerId: 'emma',
         ja: '{日|に}{本|ほん}{語|ご}の {先|せん}{生|せい}に なりたいです。',
-        translation: 'Cháu muốn làm giáo viên tiếng Nhật.'
+        translation: {
+          vi: 'Cháu muốn làm giáo viên tiếng Nhật.',
+          en: 'I want to become a Japanese language teacher.'
+        }
       },
       {
         speakerId: 'driver',
         ja: 'それは いいですね！……はい、くうこうですよ。{七|なな}{千|せん}{二|に}{百|ひゃく}{円|えん}です。',
-        translation: 'Hay quá! ... Rồi, đến sân bay rồi đây. Của cháu 7.200 yên.'
+        translation: {
+          vi: 'Hay quá! ... Rồi, đến sân bay rồi đây. Của cháu 7.200 yên.',
+          en: 'That is great! ... Here we are, the airport. That is 7,200 yen.'
+        }
       },
       {
         speakerId: 'emma',
         ja: 'ありがとうございました。どうぞ お{元|げん}{気|き}で！',
-        translation: 'Cháu cảm ơn bác. Bác giữ gìn sức khỏe nhé!'
+        translation: {
+          vi: 'Cháu cảm ơn bác. Bác giữ gìn sức khỏe nhé!',
+          en: 'Thank you very much. Take care!'
+        }
       }
     ],
     questions: [
@@ -1186,83 +1712,140 @@ export const N5_LISTENING_DAILY: ListeningExercise[] = [
   {
     id: 'dog-walk',
     kind: 'dialogue',
-    title: 'Dắt chó đi dạo',
-    intro: 'Hayashi và Ishikawa gặp nhau ở công viên khi dắt chó đi dạo.',
+    title: {
+      vi: 'Dắt chó đi dạo',
+      en: 'Walking the dog'
+    },
+    intro: {
+      vi: 'Hayashi và Ishikawa gặp nhau ở công viên khi dắt chó đi dạo.',
+      en: 'Hayashi and Ishikawa meet in the park while walking their dogs.'
+    },
     speakers: [
-      { id: 'hayashi', name: '{林|はやし}', gender: 'female', voice: 14 },
-      { id: 'ishikawa', name: '{石|いし}{川|かわ}', gender: 'male', voice: 11 }
+      {
+        id: 'hayashi',
+        name: '{林|はやし}',
+        gender: 'female',
+        voice: 14
+      },
+      {
+        id: 'ishikawa',
+        name: '{石|いし}{川|かわ}',
+        gender: 'male',
+        voice: 11
+      }
     ],
     lines: [
       {
         speakerId: 'hayashi',
         ja: 'こんにちは。かわいい {犬|いぬ}ですね！{名|な}{前|まえ}は {何|なん}ですか。',
-        translation: 'Xin chào. Chú chó dễ thương quá! Tên là gì vậy?'
+        translation: {
+          vi: 'Xin chào. Chú chó dễ thương quá! Tên là gì vậy?',
+          en: 'Hello. What a cute dog! What is its name?'
+        }
       },
       {
         speakerId: 'ishikawa',
         ja: 'こんにちは。モカです。',
-        translation: 'Xin chào. Tên là Mocha.'
+        translation: {
+          vi: 'Xin chào. Tên là Mocha.',
+          en: 'Hello. This is Mocha.'
+        }
       },
       {
         speakerId: 'hayashi',
         ja: 'モカちゃん、こんにちは！{何|なん}さいですか。',
-        translation: 'Chào Mocha nhé! Bé mấy tuổi rồi?'
+        translation: {
+          vi: 'Chào Mocha nhé! Bé mấy tuổi rồi?',
+          en: 'Hello, Mocha! How old is it?'
+        }
       },
       {
         speakerId: 'ishikawa',
         ja: 'まだ {一|いっ}さいです。とても {元|げん}{気|き}ですよ。',
-        translation: 'Mới 1 tuổi thôi. Nghịch lắm.'
+        translation: {
+          vi: 'Mới 1 tuổi thôi. Nghịch lắm.',
+          en: 'Only one. Very lively.'
+        }
       },
       {
         speakerId: 'hayashi',
         ja: 'うちの {犬|いぬ}は クロです。もう {十|じゅっ}さいですから、あまり {走|はし}りません。',
-        translation: 'Chó nhà tôi tên là Kuro. Nó 10 tuổi rồi nên ít chạy lắm.'
+        translation: {
+          vi: 'Chó nhà tôi tên là Kuro. Nó 10 tuổi rồi nên ít chạy lắm.',
+          en: 'My dog is Kuro. He is already ten, so he does not run much.'
+        }
       },
       {
         speakerId: 'ishikawa',
         ja: 'でも、とても やさしい {犬|いぬ}ですね。よく この こうえんに {来|き}ますか。',
-        translation: 'Nhưng nó hiền thật đấy. Bạn hay đến công viên này không?'
+        translation: {
+          vi: 'Nhưng nó hiền thật đấy. Bạn hay đến công viên này không?',
+          en: 'But he is a very gentle dog. Do you often come to this park?'
+        }
       },
       {
         speakerId: 'hayashi',
         ja: 'ええ、{毎|まい}{日|にち} {来|き}ます。いつもは {朝|あさ}ですが、きょうは しごとが {休|やす}みですから、{午|ご}{後|ご}に {来|き}ました。',
-        translation:
-          'Có, ngày nào tôi cũng đến. Mọi khi là buổi sáng, nhưng hôm nay được nghỉ làm nên tôi đến buổi chiều.'
+        translation: {
+          vi: 'Có, ngày nào tôi cũng đến. Mọi khi là buổi sáng, nhưng hôm nay được nghỉ làm nên tôi đến buổi chiều.',
+          en: 'Yes, every day. Usually in the morning, but today is my day off, so I came in the afternoon.'
+        }
       },
       {
         speakerId: 'ishikawa',
         ja: 'ぼくは {先|せん}{週|しゅう} ひっこしました。この こうえんは はじめてです。',
-        translation: 'Tôi mới chuyển nhà tuần trước. Đây là lần đầu tôi đến công viên này.'
+        translation: {
+          vi: 'Tôi mới chuyển nhà tuần trước. Đây là lần đầu tôi đến công viên này.',
+          en: 'I moved here last week. This is my first time in this park.'
+        }
       },
       {
         speakerId: 'hayashi',
         ja: 'そうですか。{川|かわ}の むこうに、もっと {大|おお}きい こうえんが ありますよ。',
-        translation: 'Vậy à. Bên kia sông có một công viên to hơn đấy.'
+        translation: {
+          vi: 'Vậy à. Bên kia sông có một công viên to hơn đấy.',
+          en: 'I see. There is a bigger park on the other side of the river.'
+        }
       },
       {
         speakerId: 'ishikawa',
         ja: 'えっ、{犬|いぬ}も いっしょに {入|はい}る ことが できますか。',
-        translation: 'Ồ, chó cũng vào cùng được à?'
+        translation: {
+          vi: 'Ồ, chó cũng vào cùng được à?',
+          en: 'Oh, can dogs go in too?'
+        }
       },
       {
         speakerId: 'hayashi',
         ja: 'はい。{犬|いぬ}の プールも ありますよ！',
-        translation: 'Được. Còn có cả bể bơi cho chó nữa!'
+        translation: {
+          vi: 'Được. Còn có cả bể bơi cho chó nữa!',
+          en: 'Yes. There is even a pool for dogs!'
+        }
       },
       {
         speakerId: 'ishikawa',
         ja: '{犬|いぬ}の プール？それは いいですね！モカは {水|みず}が {大|だい}{好|す}きです。',
-        translation: 'Bể bơi cho chó? Hay quá! Mocha thích nước lắm.'
+        translation: {
+          vi: 'Bể bơi cho chó? Hay quá! Mocha thích nước lắm.',
+          en: 'A pool for dogs? That is great! Mocha loves water.'
+        }
       },
       {
         speakerId: 'hayashi',
         ja: 'じゃあ、{日|にち}{曜|よう}{日|び}に いっしょに {行|い}きませんか。',
-        translation: 'Vậy chủ nhật mình đi cùng nhau không?'
+        translation: {
+          vi: 'Vậy chủ nhật mình đi cùng nhau không?',
+          en: 'Then would you like to go together on Sunday?'
+        }
       },
       {
         speakerId: 'ishikawa',
         ja: 'はい、{行|い}きましょう！モカ、よかったね！',
-        translation: 'Vâng, đi chứ! Thích nhé, Mocha!'
+        translation: {
+          vi: 'Vâng, đi chứ! Thích nhé, Mocha!',
+          en: "Yes, let's! Isn't that great, Mocha!"
+        }
       }
     ],
     questions: [

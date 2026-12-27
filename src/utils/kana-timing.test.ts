@@ -23,12 +23,28 @@ describe('moraTimings', () => {
       accent_phrases: [
         {
           moras: [
-            { text: 'ハ', consonant_length: 0.05, vowel_length: 0.1 },
-            { text: 'イ', consonant_length: null, vowel_length: 0.1 }
+            {
+              text: 'ハ',
+              consonant_length: 0.05,
+              vowel_length: 0.1
+            },
+            {
+              text: 'イ',
+              consonant_length: null,
+              vowel_length: 0.1
+            }
           ],
           pause_mora: { vowel_length: 0.3 }
         },
-        { moras: [{ text: 'ソ', consonant_length: 0.05, vowel_length: 0.1 }] }
+        {
+          moras: [
+            {
+              text: 'ソ',
+              consonant_length: 0.05,
+              vowel_length: 0.1
+            }
+          ]
+        }
       ]
     });
 
@@ -42,13 +58,27 @@ describe('moraTimings', () => {
 
 describe('moraTimings of a question', () => {
   it('counts the rising vowel added at the end of a question', () => {
-    const phrase = { moras: [{ text: 'カ', consonant_length: 0.05, vowel_length: 0.1 }] };
+    const phrase = {
+      moras: [
+        {
+          text: 'カ',
+          consonant_length: 0.05,
+          vowel_length: 0.1
+        }
+      ]
+    };
 
     expect(
       moraTimings({
         prePhonemeLength: 0.1,
         speedScale: 1,
-        accent_phrases: [{ ...phrase, is_interrogative: true }, phrase]
+        accent_phrases: [
+          {
+            ...phrase,
+            is_interrogative: true
+          },
+          phrase
+        ]
       })
     ).toEqual([
       ['カ', 100],
@@ -64,8 +94,14 @@ describe('lineUnits', () => {
 
   it('keeps a kanji with its reading and drops learner spaces', () => {
     expect(lineUnits('{今|いま} {行|い}きます。')).toEqual([
-      { text: '今', reading: 'いま' },
-      { text: '行', reading: 'い' },
+      {
+        text: '今',
+        reading: 'いま'
+      },
+      {
+        text: '行',
+        reading: 'い'
+      },
       { text: 'き' },
       { text: 'ま' },
       { text: 'す' },

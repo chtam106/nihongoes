@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
 import type { ReactElement } from 'react';
 import { NextIntlClientProvider } from 'next-intl';
-import { viMessages } from '@/i18n/messages/vi/index.ts';
+import { messagesIn } from '@/i18n/messages/index.ts';
 import { QuizMissList, type QuizMiss } from '@/components/quiz-miss-list';
 import { FlashcardDefaultsProvider } from '@/features/flashcards/flashcard-defaults.tsx';
 import { SaveCardProvider } from '@/features/flashcards/save-card-gesture.tsx';
@@ -25,7 +25,7 @@ vi.mock('next/navigation', () => ({
 
 function renderWithI18n(ui: ReactElement) {
   return render(
-    <NextIntlClientProvider locale="vi" messages={viMessages}>
+    <NextIntlClientProvider locale="vi" messages={messagesIn('vi')}>
       {ui}
     </NextIntlClientProvider>
   );
@@ -33,7 +33,18 @@ function renderWithI18n(ui: ReactElement) {
 
 const missedWord: QuizMiss = {
   id: '0',
-  prompt: [{ text: '水', japanese: true, ruby: [{ base: '水', reading: 'みず' }] }],
+  prompt: [
+    {
+      text: '水',
+      japanese: true,
+      ruby: [
+        {
+          base: '水',
+          reading: 'みず'
+        }
+      ]
+    }
+  ],
   answer: { text: 'water' }
 };
 
@@ -52,7 +63,10 @@ describe('QuizMissList', () => {
   it('puts one save icon before the missed word', () => {
     const missed: QuizMiss = {
       ...missedWord,
-      card: { id: '1:0', type: 'vocab' }
+      card: {
+        id: '1:0',
+        type: 'vocab'
+      }
     };
 
     renderWithI18n(
@@ -77,15 +91,34 @@ describe('QuizMissList', () => {
   it('offers add all only when more than one question was missed', () => {
     const second: QuizMiss = {
       id: '1',
-      prompt: [{ text: '火', japanese: true }],
+      prompt: [
+        {
+          text: '火',
+          japanese: true
+        }
+      ],
       answer: { text: 'fire' },
-      card: { id: '1:1', type: 'vocab' }
+      card: {
+        id: '1:1',
+        type: 'vocab'
+      }
     };
 
     renderWithI18n(
       <FlashcardDefaultsProvider defaults={[]}>
         <SaveCardProvider>
-          <QuizMissList misses={[{ ...missedWord, card: { id: '1:0', type: 'vocab' } }, second]} />
+          <QuizMissList
+            misses={[
+              {
+                ...missedWord,
+                card: {
+                  id: '1:0',
+                  type: 'vocab'
+                }
+              },
+              second
+            ]}
+          />
         </SaveCardProvider>
       </FlashcardDefaultsProvider>
     );
@@ -98,8 +131,14 @@ describe('QuizMissList', () => {
     const missed: QuizMiss = {
       id: '1',
       prompt: [{ text: 'water' }],
-      answer: { text: '水', japanese: true },
-      card: { id: 'kanji:grade-1:水', type: 'kanji' }
+      answer: {
+        text: '水',
+        japanese: true
+      },
+      card: {
+        id: 'kanji:grade-1:水',
+        type: 'kanji'
+      }
     };
 
     renderWithI18n(

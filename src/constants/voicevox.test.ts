@@ -14,8 +14,14 @@ import type { CourseLevel, DialogueSpeaker } from '@/types/course.ts';
 const LEVELS: CourseLevel[] = ['n5', 'n4'];
 
 describe('miniDialogueVoices', () => {
-  const man: DialogueSpeaker = { name: 'ミラー', gender: 'male' };
-  const woman: DialogueSpeaker = { name: '佐藤', gender: 'female' };
+  const man: DialogueSpeaker = {
+    name: 'ミラー',
+    gender: 'male'
+  };
+  const woman: DialogueSpeaker = {
+    name: '佐藤',
+    gender: 'female'
+  };
 
   it('follows the gender of the speakers, whoever speaks first', () => {
     expect(miniDialogueVoices([{ speaker: man }, { speaker: woman }])).toEqual([READING_VOICE, 14]);
@@ -28,13 +34,21 @@ describe('miniDialogueVoices', () => {
 
   it('gives two speakers of one gender different voices', () => {
     expect(
-      miniDialogueVoices([{ speaker: man }, { speaker: { name: '駅員', gender: 'male' } }])
+      miniDialogueVoices([
+        { speaker: man },
+        {
+          speaker: {
+            name: '駅員',
+            gender: 'male'
+          }
+        }
+      ])
     ).toEqual([READING_VOICE, 11]);
   });
 
   it('has at least two named speakers in every mini dialogue of the courses', () => {
     const wrong = LEVELS.flatMap((level) =>
-      getCourse(level).lessons.flatMap((lesson) =>
+      getCourse(level, 'vi').lessons.flatMap((lesson) =>
         lesson.grammar.flatMap((point) =>
           [point.examples, point.answers?.examples ?? []].flatMap((examples) =>
             [...new Set(examples.flatMap(({ dialogueGroup }) => dialogueGroup ?? []))]
@@ -60,9 +74,21 @@ describe('conversationVoices', () => {
   it('gives the first man the reading voice, whoever speaks first', () => {
     const voices = conversationVoices(
       [
-        { id: 'a', name: 'A', gender: 'male' },
-        { id: 'b', name: 'B', gender: 'female' },
-        { id: 'c', name: 'C', gender: 'male' }
+        {
+          id: 'a',
+          name: 'A',
+          gender: 'male'
+        },
+        {
+          id: 'b',
+          name: 'B',
+          gender: 'female'
+        },
+        {
+          id: 'c',
+          name: 'C',
+          gender: 'male'
+        }
       ],
       [{ speakerId: 'b' }, { speakerId: 'a' }, { speakerId: 'c' }]
     );
@@ -73,13 +99,50 @@ describe('conversationVoices', () => {
 
 describe('cardVoice', () => {
   it('reads words, phrases, kanji and grammar in the Google voice, the rest in the reading voice', () => {
-    expect(cardVoice({ id: 'n5:1:私', type: 'vocab' })).toBe(WORD_VOICE);
-    expect(cardVoice({ id: 'n5:1:どうぞ', type: 'phrase' })).toBe(WORD_VOICE);
-    expect(cardVoice({ id: 'g', type: 'grammar', grammar: { level: 'n5' } })).toBe(WORD_VOICE);
-    expect(cardVoice({ id: 'g', type: 'grammar', grammar: { level: 'n4' } })).toBe(WORD_VOICE);
-    expect(cardVoice({ id: 'kanji:一', type: 'kanji' })).toBe(KANJI_VOICE);
-    expect(cardVoice({ id: 'kanji-word:一つ:ひとつ', type: 'vocab' })).toBe(KANJI_VOICE);
-    expect(cardVoice({ id: 'kana:h:あ', type: 'kana' })).toBe(READING_VOICE);
+    expect(
+      cardVoice({
+        id: 'n5:1:私',
+        type: 'vocab'
+      })
+    ).toBe(WORD_VOICE);
+    expect(
+      cardVoice({
+        id: 'n5:1:どうぞ',
+        type: 'phrase'
+      })
+    ).toBe(WORD_VOICE);
+    expect(
+      cardVoice({
+        id: 'g',
+        type: 'grammar',
+        grammar: { level: 'n5' }
+      })
+    ).toBe(WORD_VOICE);
+    expect(
+      cardVoice({
+        id: 'g',
+        type: 'grammar',
+        grammar: { level: 'n4' }
+      })
+    ).toBe(WORD_VOICE);
+    expect(
+      cardVoice({
+        id: 'kanji:一',
+        type: 'kanji'
+      })
+    ).toBe(KANJI_VOICE);
+    expect(
+      cardVoice({
+        id: 'kanji-word:一つ:ひとつ',
+        type: 'vocab'
+      })
+    ).toBe(KANJI_VOICE);
+    expect(
+      cardVoice({
+        id: 'kana:h:あ',
+        type: 'kana'
+      })
+    ).toBe(READING_VOICE);
     expect(voicevoxAudioPath('ねこ', WORD_VOICE)).toMatch(/^ja-JP-Neural2-C\/\w+\.m4a$/);
   });
 });

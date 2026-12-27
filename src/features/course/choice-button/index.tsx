@@ -128,7 +128,14 @@ export function ChoiceButton({
         };
       }}
     >
-      <Box component="span" lang={lang} sx={{ overflow: 'visible', userSelect: 'text' }}>
+      <Box
+        component="span"
+        lang={lang}
+        sx={{
+          overflow: 'visible',
+          userSelect: 'text'
+        }}
+      >
         {children}
       </Box>
     </Button>

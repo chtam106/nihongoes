@@ -16,7 +16,12 @@ type ReviewToastDetail = { change: ReviewChange; count: number };
 function notify(change: ReviewChange, count: number) {
   if (count > 0) {
     window.dispatchEvent(
-      new CustomEvent<ReviewToastDetail>(REVIEW_TOAST_EVENT, { detail: { change, count } })
+      new CustomEvent<ReviewToastDetail>(REVIEW_TOAST_EVENT, {
+        detail: {
+          change,
+          count
+        }
+      })
     );
   }
 }
@@ -46,7 +51,11 @@ export function ReviewToast() {
   useEffect(() => {
     const onChange = (event: Event) => {
       const detail = (event as CustomEvent<ReviewToastDetail>).detail;
-      setToast({ ...detail, key: Date.now(), shown: true });
+      setToast({
+        ...detail,
+        key: Date.now(),
+        shown: true
+      });
     };
 
     window.addEventListener(REVIEW_TOAST_EVENT, onChange);
@@ -62,7 +71,14 @@ export function ReviewToast() {
     }
 
     const timer = window.setTimeout(
-      () => setToast((previous) => previous && { ...previous, shown: false }),
+      () =>
+        setToast(
+          (previous) =>
+            previous && {
+              ...previous,
+              shown: false
+            }
+        ),
       TOAST_MS
     );
 
@@ -92,7 +108,14 @@ export function ReviewToast() {
     // follow the page width without the scrollbar, and the toast often opens as a
     // dialog closes, when MUI gives the scrollbar back, so the card jumped about
     // 5px sideways. `100vw` keeps the same width with or without the scrollbar.
-    <Fade in={Boolean(toast?.shown)} timeout={{ enter: 150, exit: 300 }} unmountOnExit>
+    <Fade
+      in={Boolean(toast?.shown)}
+      timeout={{
+        enter: 150,
+        exit: 300
+      }}
+      unmountOnExit
+    >
       <Box
         key={toast?.key}
         sx={(theme) => ({
@@ -111,7 +134,15 @@ export function ReviewToast() {
         <Paper role="status" aria-live="polite" elevation={8} sx={{ borderRadius: 4 }}>
           <Stack
             spacing={2}
-            sx={{ px: { xs: 4, sm: 5 }, py: 4, alignItems: 'center', textAlign: 'center' }}
+            sx={{
+              px: {
+                xs: 4,
+                sm: 5
+              },
+              py: 4,
+              alignItems: 'center',
+              textAlign: 'center'
+            }}
           >
             <IconBadge>
               <CheckOutlined />

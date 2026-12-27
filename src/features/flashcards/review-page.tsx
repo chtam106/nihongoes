@@ -46,7 +46,7 @@ import {
 } from '@/constants/flashcards/srs.ts';
 import {
   FlashcardDefaultsProvider,
-  useFlashcardDefaults
+  useFlashcardResolver
 } from '@/features/flashcards/flashcard-defaults.tsx';
 import { ReviewImportDialog } from '@/features/flashcards/review-import-dialog.tsx';
 import { ReviewRemoveDialog } from '@/features/flashcards/review-remove-dialog.tsx';
@@ -101,7 +101,19 @@ function EmptyReviewList({ kind, chart = false, onAction }: EmptyReviewListProps
   const { t } = useTranslation();
 
   return (
-    <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX, { py: { xs: 4, md: 6 } }]}>
+    <Paper
+      elevation={0}
+      sx={[
+        elevatedSurfaceSx,
+        END_CARD_SX,
+        {
+          py: {
+            xs: 4,
+            md: 6
+          }
+        }
+      ]}
+    >
       <IconBadge>
         <ReviewKindIcon kind={kind} />
       </IconBadge>
@@ -113,7 +125,10 @@ function EmptyReviewList({ kind, chart = false, onAction }: EmptyReviewListProps
         size="large"
         startIcon={chart ? <PlayArrowRounded /> : <PlaylistAddOutlined />}
         onClick={onAction}
-        sx={{ mt: 1, textTransform: 'none' }}
+        sx={{
+          mt: 1,
+          textTransform: 'none'
+        }}
       >
         {chart ? t('flashcards.reviewChartStart') : t(REVIEW_KIND_IMPORT_KEYS[kind])}
       </Button>
@@ -205,7 +220,7 @@ export function ReviewPage({
 function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
   const { t } = useTranslation();
   const { collections } = useFlashcardCollections();
-  const { resolveCards } = useFlashcardDefaults();
+  const resolveCards = useFlashcardResolver();
   const { store, addAll, removeAll } = useFlashcardReviews();
   // Until `CardIdMigration` has moved old ids, their cards would look unresolved and be removed.
   const moving = Object.keys(store.cards).some(
@@ -302,12 +317,26 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
         {ready && started && (
           <Stack spacing={0.5}>
             {/* From lg the shortcuts sit in the side panel; the flip tip stays. */}
-            <HintText sx={{ display: { xs: 'none', lg: 'flex' } }}>
+            <HintText
+              sx={{
+                display: {
+                  xs: 'none',
+                  lg: 'flex'
+                }
+              }}
+            >
               {t('flashcards.reviewFlipHint')}
             </HintText>
             <HintText>{t('flashcards.reviewIntro')}</HintText>
             {/* From lg the side panel lists the shortcuts; a phone gets the swipes instead. */}
-            <Box sx={{ display: { xs: 'block', lg: 'none' } }}>
+            <Box
+              sx={{
+                display: {
+                  xs: 'block',
+                  lg: 'none'
+                }
+              }}
+            >
               <HintText sx={keyboardHintSx}>{t('flashcards.reviewHowTo')}</HintText>
               <HintText sx={touchHintSx}>{t('flashcards.reviewHowToTouch')}</HintText>
             </Box>
@@ -389,11 +418,28 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
           <>
             {/* Cards due: a start card first; the first card shows only after Start. */}
             {!sessionOpen && dueIds.length > 0 && (
-              <Paper elevation={0} sx={[elevatedSurfaceSx, END_CARD_SX, { py: { xs: 4, md: 6 } }]}>
+              <Paper
+                elevation={0}
+                sx={[
+                  elevatedSurfaceSx,
+                  END_CARD_SX,
+                  {
+                    py: {
+                      xs: 4,
+                      md: 6
+                    }
+                  }
+                ]}
+              >
                 <IconBadge>
                   <EventRepeatOutlined />
                 </IconBadge>
-                <Box sx={{ width: '100%', maxWidth: 360 }}>
+                <Box
+                  sx={{
+                    width: '100%',
+                    maxWidth: 360
+                  }}
+                >
                   <DeckProgress
                     current={reviewedToday}
                     total={reviewedToday + dueIds.length}
@@ -405,7 +451,10 @@ function DailyReview({ kind, relatedCardIds }: DailyReviewProps) {
                   size="large"
                   startIcon={<PlayArrowRounded />}
                   onClick={() => setSessionOpen(true)}
-                  sx={{ mt: 1, textTransform: 'none' }}
+                  sx={{
+                    mt: 1,
+                    textTransform: 'none'
+                  }}
                 >
                   {t('flashcards.reviewChartStart')}
                 </Button>

@@ -105,12 +105,12 @@ Put them in `.env.local` (git-ignored; never commit real values). All are option
 
 ```
 src/app/
-  layout.tsx             html, global metadata, next-intl, MUI cache, app chrome
-  not-found.tsx          404 page
   sitemap.ts             sitemap
-  alphabet/**            charts and exercises
-  [jlptLevel]/**         course, lesson, vocab index, intro, reference
-  kanji/**               hub, tracks, lessons, quiz, writing, radicals
+  global-not-found.tsx   404 page
+  [locale]/**            every page, built in English (root) and Vietnamese (/vi)
+    alphabet/**          charts and exercises
+    [jlptLevel]/**       course, lesson, vocab index, intro, reference
+    kanji/**             hub, tracks, lessons, quiz, writing, radicals
 src/constants/courses/   n5 and n4 lesson content
 src/constants/kanji/     tracks, lessons, radicals
 src/features/            alphabet exercises, course quiz UI, N5 intro and reference
@@ -124,7 +124,9 @@ src/i18n/                next-intl messages, SEO
   component: `generateMetadata`, plus `generateStaticParams` for dynamic segments, with
   the view inlined or in a colocated `_components/` folder. Shared clusters
   stay in `src/features/`.
-- The site is Vietnamese only, at the root (`/`, `/n5/lesson-1`, ...).
+- English is at the root (`/n5/lesson-1`), Vietnamese under `/vi`
+  (`/vi/n5/lesson-1`), from `src/i18n/routing.ts` through `src/proxy.ts`. Texts of
+  the content data are written together: `{ vi: 'cây', en: 'tree' }`.
 - Course routes: `/<level>`, `/<level>/vocabulary`, `/<level>/<lesson-id>`,
   and `.../vocabulary|grammar|reading|writing`. N5 also has `/n5/intro` and
   `/n5/reference`.

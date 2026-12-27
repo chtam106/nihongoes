@@ -1,25 +1,55 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { ListeningExercise, ListeningSpeaker } from '@/types/listening.ts';
 import { spokenDrill, talkDrill } from './jlpt-drill.ts';
 
 /** Everyday voices of the short talks. */
 const SPEAKERS: ListeningSpeaker[] = [
-  { id: 'f', name: '{女|おんな}の {人|ひと}', gender: 'female', voice: 16 },
-  { id: 'm', name: '{男|おとこ}の {人|ひと}', gender: 'male', voice: 52 },
-  { id: 'f2', name: '{女|おんな}の {人|ひと}', gender: 'female', voice: 14 },
-  { id: 'm2', name: '{男|おとこ}の {人|ひと}', gender: 'male', voice: 13 }
+  {
+    id: 'f',
+    name: '{女|おんな}の {人|ひと}',
+    gender: 'female',
+    voice: 16
+  },
+  {
+    id: 'm',
+    name: '{男|おとこ}の {人|ひと}',
+    gender: 'male',
+    voice: 52
+  },
+  {
+    id: 'f2',
+    name: '{女|おんな}の {人|ひと}',
+    gender: 'female',
+    voice: 14
+  },
+  {
+    id: 'm2',
+    name: '{男|おとこ}の {人|ひと}',
+    gender: 'male',
+    voice: 13
+  }
 ];
 
 /** The four listening question types of the real N5 paper (もんだい1-4), one exercise each. */
-export const N5_LISTENING_JLPT: ListeningExercise[] = [
+export const N5_LISTENING_JLPT: ListeningExercise<Bilingual>[] = [
   talkDrill(
     'taskListening',
     {
       id: 'jlpt-task',
-      title: 'もんだい１: Chọn việc cần làm',
-      intro: 'Nghe câu hỏi trước rồi nghe hội thoại, tìm việc người nói sẽ làm.',
+      title: {
+        vi: 'もんだい１: Chọn việc cần làm',
+        en: 'もんだい１: Choose what to do'
+      },
+      intro: {
+        vi: 'Nghe câu hỏi trước rồi nghe hội thoại, tìm việc người nói sẽ làm.',
+        en: 'You hear the question first, then a talk. Work out what the person does next.'
+      },
       instruction: [
         'もんだい{一|いち}では、はじめに しつもんを {聞|き}いて ください。それから {話|はなし}を {聞|き}いて、{一|いち}から {四|よん}の {中|なか}から、いちばん いい ものを {一|ひと}つ えらんで ください。',
-        'Ở phần 1, trước tiên hãy nghe câu hỏi. Sau đó nghe hội thoại và chọn một đáp án đúng nhất từ 1 đến 4.'
+        {
+          vi: 'Ở phần 1, trước tiên hãy nghe câu hỏi. Sau đó nghe hội thoại và chọn một đáp án đúng nhất từ 1 đến 4.',
+          en: 'In part 1, first listen to the question. Then listen to the talk and choose the best answer from 1 to 4.'
+        }
       ],
       speakers: SPEAKERS
     },
@@ -27,21 +57,51 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
       {
         scene: [
           '{男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が {話|はな}して います。',
-          'Người đàn ông và người phụ nữ đang nói chuyện.'
+          {
+            vi: 'Người đàn ông và người phụ nữ đang nói chuyện.',
+            en: 'A man and a woman are talking.'
+          }
         ],
         question: [
           '{女|おんな}の {人|ひと}は これから {何|なに}を {買|か}いますか。',
-          'Bây giờ người phụ nữ sẽ mua gì?'
+          {
+            vi: 'Bây giờ người phụ nữ sẽ mua gì?',
+            en: 'What is the woman going to buy?'
+          }
         ],
         talk: [
           [
             'f2',
             'スーパーへ {行|い}きます。{何|なに}か いりますか。',
-            'Em đi siêu thị đây. Anh có cần gì không?'
+            {
+              vi: 'Em đi siêu thị đây. Anh có cần gì không?',
+              en: 'I am going to the supermarket. Do you need anything?'
+            }
           ],
-          ['m', 'じゃあ、ぎゅうにゅうを お{願|ねが}いします。', 'Vậy mua giúp anh sữa bò.'],
-          ['f2', 'たまごは ありますか。', 'Trứng còn không?'],
-          ['m', 'たまごは まだ ありますよ。', 'Trứng thì vẫn còn.']
+          [
+            'm',
+            'じゃあ、ぎゅうにゅうを お{願|ねが}いします。',
+            {
+              vi: 'Vậy mua giúp anh sữa bò.',
+              en: 'Then milk, please.'
+            }
+          ],
+          [
+            'f2',
+            'たまごは ありますか。',
+            {
+              vi: 'Trứng còn không?',
+              en: 'Do we have eggs?'
+            }
+          ],
+          [
+            'm',
+            'たまごは まだ ありますよ。',
+            {
+              vi: 'Trứng thì vẫn còn.',
+              en: 'We still have eggs.'
+            }
+          ]
         ],
         choices: ['ぎゅうにゅう', 'たまご', 'ぎゅうにゅうと たまご', 'パン'],
         answer: 0
@@ -49,28 +109,50 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
       {
         scene: [
           '{学|がっ}{校|こう}で {女|おんな}の {学|がく}{生|せい}と {先|せん}{生|せい}が {話|はな}して います。',
-          'Ở trường, học sinh nữ và giáo viên đang nói chuyện.'
+          {
+            vi: 'Ở trường, học sinh nữ và giáo viên đang nói chuyện.',
+            en: 'A student and a teacher are talking at school.'
+          }
         ],
         question: [
           '{学|がく}{生|せい}は あした {何|なに}を もって {来|き}ますか。',
-          'Ngày mai học sinh mang gì đến?'
+          {
+            vi: 'Ngày mai học sinh mang gì đến?',
+            en: 'What will the student bring tomorrow?'
+          }
         ],
         talk: [
           [
             'f2',
             '{先|せん}{生|せい}、あしたは プールですね。タオルは いりますか。',
-            'Thầy ơi, mai học bơi nhỉ. Có cần khăn tắm không ạ?'
+            {
+              vi: 'Thầy ơi, mai học bơi nhỉ. Có cần khăn tắm không ạ?',
+              en: 'Tomorrow is the pool, right? Do I need a towel?'
+            }
           ],
           [
             'm',
             'タオルは {学|がっ}{校|こう}に ありますから、だいじょうぶです。ぼうしを もって {来|き}て ください。',
-            'Khăn thì trường có nên không cần đâu. Em mang mũ bơi đến nhé.'
+            {
+              vi: 'Khăn thì trường có nên không cần đâu. Em mang mũ bơi đến nhé.',
+              en: 'There are towels at school, so that is fine. Please bring a swimming cap.'
+            }
           ],
-          ['f2', '{飲|の}み{物|もの}も もって {来|き}ますか。', 'Em có mang cả đồ uống không ạ?'],
+          [
+            'f2',
+            '{飲|の}み{物|もの}も もって {来|き}ますか。',
+            {
+              vi: 'Em có mang cả đồ uống không ạ?',
+              en: 'Do I bring a drink too?'
+            }
+          ],
           [
             'm',
             'いいえ、{水|みず}は {学|がっ}{校|こう}で {飲|の}む ことが できますよ。',
-            'Không cần, nước thì em uống ở trường được mà.'
+            {
+              vi: 'Không cần, nước thì em uống ở trường được mà.',
+              en: 'No, you can drink water at school.'
+            }
           ]
         ],
         choices: ['タオル', '{飲|の}み{物|もの}', 'ぼうし', 'タオルと ぼうし'],
@@ -79,27 +161,42 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
       {
         scene: [
           '{学|がっ}{校|こう}で {先|せん}{生|せい}が {話|はな}して います。',
-          'Ở trường, giáo viên đang nói.'
+          {
+            vi: 'Ở trường, giáo viên đang nói.',
+            en: 'A teacher is talking at school.'
+          }
         ],
         question: [
           '{学|がく}{生|せい}は あした {何|なん}{時|じ}に {学|がっ}{校|こう}へ {来|き}ますか。',
-          'Ngày mai học sinh đến trường lúc mấy giờ?'
+          {
+            vi: 'Ngày mai học sinh đến trường lúc mấy giờ?',
+            en: 'What time will the students come to school tomorrow?'
+          }
         ],
         talk: [
           [
             'f2',
             'みなさん、あしたは テストですね。テストは {九|く}{時|じ}{半|はん}に はじまります。',
-            'Các em, ngày mai kiểm tra rồi nhỉ. Bài kiểm tra bắt đầu lúc 9 giờ rưỡi.'
+            {
+              vi: 'Các em, ngày mai kiểm tra rồi nhỉ. Bài kiểm tra bắt đầu lúc 9 giờ rưỡi.',
+              en: 'Everyone, tomorrow is the test. The test starts at half past nine.'
+            }
           ],
           [
             'f2',
             'いつもは {八|はち}{時|じ}{半|はん}に {来|き}ますが、あしたは {九|く}{時|じ}に {来|き}て ください。',
-            'Mọi khi các em đến lúc 8 giờ rưỡi, nhưng ngày mai hãy đến lúc 9 giờ.'
+            {
+              vi: 'Mọi khi các em đến lúc 8 giờ rưỡi, nhưng ngày mai hãy đến lúc 9 giờ.',
+              en: 'You usually come at half past eight, but tomorrow please come at nine.'
+            }
           ],
           [
             'f2',
             'テストは {十|じゅう}{時|じ}{半|はん}に おわります。',
-            'Bài kiểm tra kết thúc lúc 10 giờ rưỡi.'
+            {
+              vi: 'Bài kiểm tra kết thúc lúc 10 giờ rưỡi.',
+              en: 'The test finishes at half past ten.'
+            }
           ]
         ],
         choices: [
@@ -109,39 +206,76 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
           '{十|じゅう}{時|じ}{半|はん}'
         ],
         choicePictures: [
-          { kind: 'clock', hour: 8, minute: 30 },
-          { kind: 'clock', hour: 9, minute: 0 },
-          { kind: 'clock', hour: 9, minute: 30 },
-          { kind: 'clock', hour: 10, minute: 30 }
+          {
+            kind: 'clock',
+            hour: 8,
+            minute: 30
+          },
+          {
+            kind: 'clock',
+            hour: 9,
+            minute: 0
+          },
+          {
+            kind: 'clock',
+            hour: 9,
+            minute: 30
+          },
+          {
+            kind: 'clock',
+            hour: 10,
+            minute: 30
+          }
         ],
         answer: 1
       },
       {
         scene: [
           'きょうしつで {女|おんな}の {学|がく}{生|せい}と {男|おとこ}の {学|がく}{生|せい}が {話|はな}して います。',
-          'Trong lớp, một học sinh nữ và một học sinh nam đang nói chuyện.'
+          {
+            vi: 'Trong lớp, một học sinh nữ và một học sinh nam đang nói chuyện.',
+            en: 'Two students, a girl and a boy, are talking in the classroom.'
+          }
         ],
-        question: ['しゅくだいは {何|なん}ページですか。', 'Bài tập về nhà ở trang mấy?'],
+        question: [
+          'しゅくだいは {何|なん}ページですか。',
+          {
+            vi: 'Bài tập về nhà ở trang mấy?',
+            en: 'Which page is the homework?'
+          }
+        ],
         talk: [
           [
             'm2',
             'きょうの しゅくだいは {十|じゅう}{二|に}ページと {十|じゅう}{三|さん}ページですね。',
-            'Bài tập hôm nay là trang 12 và trang 13 nhỉ?'
+            {
+              vi: 'Bài tập hôm nay là trang 12 và trang 13 nhỉ?',
+              en: "Today's homework is pages twelve and thirteen, right?"
+            }
           ],
           [
             'f',
             'いいえ、{十|じゅう}{二|に}ページは きょう クラスで しましたよ。',
-            'Không, trang 12 hôm nay mình làm trên lớp rồi mà.'
+            {
+              vi: 'Không, trang 12 hôm nay mình làm trên lớp rồi mà.',
+              en: 'No, we did page twelve in class today.'
+            }
           ],
           [
             'm2',
             'あ、そうですね。じゃあ、{十|じゅう}{三|さん}ページだけですか。',
-            'À, đúng rồi. Vậy chỉ trang 13 thôi à?'
+            {
+              vi: 'À, đúng rồi. Vậy chỉ trang 13 thôi à?',
+              en: 'Oh, that is right. So just page thirteen?'
+            }
           ],
           [
             'f',
             'ええ。{十|じゅう}{四|よん}ページは あした クラスで します。',
-            'Ừ. Trang 14 thì mai làm trên lớp.'
+            {
+              vi: 'Ừ. Trang 14 thì mai làm trên lớp.',
+              en: 'Yes. We do page fourteen in class tomorrow.'
+            }
           ]
         ],
         choices: [
@@ -155,32 +289,50 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
       {
         scene: [
           'としょかんで {男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が {話|はな}して います。',
-          'Ở thư viện, người đàn ông và người phụ nữ đang nói chuyện.'
+          {
+            vi: 'Ở thư viện, người đàn ông và người phụ nữ đang nói chuyện.',
+            en: 'A man and a woman are talking at the library.'
+          }
         ],
         question: [
           '{男|おとこ}の {人|ひと}は {何|なん}{日|にち}までに {本|ほん}を かえしますか。',
-          'Người đàn ông phải trả sách trước ngày mấy?'
+          {
+            vi: 'Người đàn ông phải trả sách trước ngày mấy?',
+            en: 'By what date will the man return the book?'
+          }
         ],
         talk: [
           [
             'm2',
             'この {本|ほん}を かりたいです。{何|なん}{日|にち}までですか。',
-            'Tôi muốn mượn cuốn sách này. Mượn được đến ngày mấy?'
+            {
+              vi: 'Tôi muốn mượn cuốn sách này. Mượn được đến ngày mấy?',
+              en: 'I would like to borrow this book. Until what date?'
+            }
           ],
           [
             'f',
             '{二|に}{週|しゅう}{間|かん}ですから、{十|じゅう}{八|はち}{日|にち}までです。',
-            'Mượn được hai tuần nên là đến ngày 18.'
+            {
+              vi: 'Mượn được hai tuần nên là đến ngày 18.',
+              en: 'It is two weeks, so until the 18th.'
+            }
           ],
           [
             'm2',
             'うーん、{十|じゅう}{八|はち}{日|にち}から りょこうに {行|い}きます。',
-            'Ừm, từ ngày 18 tôi đi du lịch.'
+            {
+              vi: 'Ừm, từ ngày 18 tôi đi du lịch.',
+              en: 'Hmm, I leave on a trip on the 18th.'
+            }
           ],
           [
             'f',
             'じゃあ、{十|じゅう}{七|しち}{日|にち}までに お{願|ねが}いします。{十|じゅう}{六|ろく}{日|にち}は {休|やす}みですから、{気|き}を つけて ください。',
-            'Vậy anh trả trước hết ngày 17 nhé. Ngày 16 thư viện nghỉ nên anh lưu ý.'
+            {
+              vi: 'Vậy anh trả trước hết ngày 17 nhé. Ngày 16 thư viện nghỉ nên anh lưu ý.',
+              en: 'Then by the 17th, please. We are closed on the 16th, so please be careful.'
+            }
           ]
         ],
         choices: [
@@ -194,30 +346,59 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
       {
         scene: [
           'うちで {女|おんな}の {人|ひと}と {男|おとこ}の {人|ひと}が {話|はな}して います。',
-          'Ở nhà, người phụ nữ và người đàn ông đang nói chuyện.'
+          {
+            vi: 'Ở nhà, người phụ nữ và người đàn ông đang nói chuyện.',
+            en: 'A woman and a man are talking at home.'
+          }
         ],
         question: [
           '{男|おとこ}の {人|ひと}は はじめに {何|なに}を しますか。',
-          'Người đàn ông làm gì trước tiên?'
+          {
+            vi: 'Người đàn ông làm gì trước tiên?',
+            en: 'What does the man do first?'
+          }
         ],
         talk: [
           [
             'f',
             'もうすぐ {友|とも}だちが {来|き}ますね。へやを そうじして ください。',
-            'Bạn bè sắp đến rồi. Anh dọn phòng đi nhé.'
+            {
+              vi: 'Bạn bè sắp đến rồi. Anh dọn phòng đi nhé.',
+              en: 'Our friends will be here soon. Please clean the room.'
+            }
           ],
           [
             'm',
             'はい。{飲|の}み{物|もの}も {買|か}いに {行|い}きましょうか。',
-            'Ừ. Anh đi mua cả đồ uống nhé?'
+            {
+              vi: 'Ừ. Anh đi mua cả đồ uống nhé?',
+              en: 'All right. Shall I go and buy drinks too?'
+            }
           ],
           [
             'f',
             'ええ、そうじの あとで お{願|ねが}いします。あ、まって。その まえに、まどを あけて ください。',
-            'Vâng, dọn xong thì anh đi giúp em. À khoan. Trước đó anh mở cửa sổ đã.'
+            {
+              vi: 'Vâng, dọn xong thì anh đi giúp em. À khoan. Trước đó anh mở cửa sổ đã.',
+              en: 'Yes, after the cleaning, please. Oh, wait. Before that, open the window.'
+            }
           ],
-          ['m', 'わかりました。まどですね。', 'Được rồi. Cửa sổ nhỉ.'],
-          ['f', 'わたしは りょうりを {作|つく}ります。', 'Còn em thì nấu ăn.']
+          [
+            'm',
+            'わかりました。まどですね。',
+            {
+              vi: 'Được rồi. Cửa sổ nhỉ.',
+              en: 'All right. The window.'
+            }
+          ],
+          [
+            'f',
+            'わたしは りょうりを {作|つく}ります。',
+            {
+              vi: 'Còn em thì nấu ăn.',
+              en: 'I will do the cooking.'
+            }
+          ]
         ],
         choices: [
           'へやを そうじします。',
@@ -233,11 +414,20 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
     'pointListening',
     {
       id: 'jlpt-point',
-      title: 'もんだい２: Nghe bắt ý chính',
-      intro: 'Sau câu hỏi có 10 giây để đọc lựa chọn, rồi nghe hội thoại để bắt đúng ý được hỏi.',
+      title: {
+        vi: 'もんだい２: Nghe bắt ý chính',
+        en: 'もんだい２: Listen for the key point'
+      },
+      intro: {
+        vi: 'Sau câu hỏi có 10 giây để đọc lựa chọn, rồi nghe hội thoại để bắt đúng ý được hỏi.',
+        en: 'After the question you have ten seconds to read the choices, then listen for that one point.'
+      },
       instruction: [
         'もんだい{二|に}では、はじめに しつもんを {聞|き}いて ください。それから {話|はなし}を {聞|き}いて、{一|いち}から {四|よん}の {中|なか}から、いちばん いい ものを {一|ひと}つ えらんで ください。',
-        'Ở phần 2, trước tiên hãy nghe câu hỏi. Sau đó nghe hội thoại và chọn một đáp án đúng nhất từ 1 đến 4.'
+        {
+          vi: 'Ở phần 2, trước tiên hãy nghe câu hỏi. Sau đó nghe hội thoại và chọn một đáp án đúng nhất từ 1 đến 4.',
+          en: 'In part 2, first listen to the question. Then listen to the talk and choose the best answer from 1 to 4.'
+        }
       ],
       speakers: SPEAKERS
     },
@@ -245,24 +435,43 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
       {
         scene: [
           '{女|おんな}の {人|ひと}と {男|おとこ}の {人|ひと}が {話|はな}して います。',
-          'Người phụ nữ và người đàn ông đang nói chuyện.'
+          {
+            vi: 'Người phụ nữ và người đàn ông đang nói chuyện.',
+            en: 'A woman and a man are talking.'
+          }
         ],
         question: [
           '{男|おとこ}の {人|ひと}は {何|なん}で {会|かい}{社|しゃ}へ {行|い}きますか。',
-          'Người đàn ông đi làm bằng gì?'
+          {
+            vi: 'Người đàn ông đi làm bằng gì?',
+            en: 'How does the man go to work?'
+          }
         ],
         talk: [
           [
             'f',
             '{毎|まい}{朝|あさ} バスで {会|かい}{社|しゃ}へ {行|い}きますか。',
-            'Sáng nào anh cũng đi làm bằng xe buýt à?'
+            {
+              vi: 'Sáng nào anh cũng đi làm bằng xe buýt à?',
+              en: 'Do you go to work by bus every morning?'
+            }
           ],
           [
             'm2',
             'いいえ、まえは バスでしたが、{今|いま}は じてんしゃです。',
-            'Không, trước đây là xe buýt, còn bây giờ tôi đi xe đạp.'
+            {
+              vi: 'Không, trước đây là xe buýt, còn bây giờ tôi đi xe đạp.',
+              en: 'No, it used to be the bus, but now it is by bicycle.'
+            }
           ],
-          ['f', 'へえ、いいですね。', 'Ồ, hay nhỉ.']
+          [
+            'f',
+            'へえ、いいですね。',
+            {
+              vi: 'Ồ, hay nhỉ.',
+              en: 'Oh, that is nice.'
+            }
+          ]
         ],
         choices: ['{電|でん}{車|しゃ}', 'バス', 'じてんしゃ', '{車|くるま}'],
         answer: 2
@@ -270,28 +479,50 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
       {
         scene: [
           '{男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が {話|はな}して います。',
-          'Người đàn ông và người phụ nữ đang nói chuyện.'
+          {
+            vi: 'Người đàn ông và người phụ nữ đang nói chuyện.',
+            en: 'A man and a woman are talking.'
+          }
         ],
         question: [
           '{女|おんな}の {人|ひと}は どうして {新|あたら}しい アパートが {好|す}きですか。',
-          'Vì sao người phụ nữ thích căn hộ mới?'
+          {
+            vi: 'Vì sao người phụ nữ thích căn hộ mới?',
+            en: 'Why does the woman like her new apartment?'
+          }
         ],
         talk: [
           [
             'm',
             '{新|あたら}しい アパートは どうですか。{駅|えき}から {近|ちか}いですか。',
-            'Căn hộ mới thế nào? Có gần ga không?'
+            {
+              vi: 'Căn hộ mới thế nào? Có gần ga không?',
+              en: 'How is your new apartment? Is it near the station?'
+            }
           ],
           [
             'f',
             'いいえ、ちょっと {遠|とお}いです。{歩|ある}いて {二|に}{十|じゅっ}{分|ぷん} かかります。',
-            'Không, hơi xa. Đi bộ mất 20 phút.'
+            {
+              vi: 'Không, hơi xa. Đi bộ mất 20 phút.',
+              en: 'No, it is a bit far. It takes twenty minutes on foot.'
+            }
           ],
-          ['m', 'そうですか。じゃあ、{安|やす}いですか。', 'Vậy à. Thế có rẻ không?'],
+          [
+            'm',
+            'そうですか。じゃあ、{安|やす}いですか。',
+            {
+              vi: 'Vậy à. Thế có rẻ không?',
+              en: 'I see. So is it cheap?'
+            }
+          ],
           [
             'f',
             'いいえ、{安|やす}く ないです。へやも {小|ちい}さいです。でも、とても しずかですから、{好|す}きです。',
-            'Không, không rẻ đâu. Phòng cũng nhỏ. Nhưng rất yên tĩnh nên tôi thích.'
+            {
+              vi: 'Không, không rẻ đâu. Phòng cũng nhỏ. Nhưng rất yên tĩnh nên tôi thích.',
+              en: 'No, it is not cheap, and the room is small. But it is very quiet, so I like it.'
+            }
           ]
         ],
         choices: [
@@ -303,27 +534,52 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
         answer: 3
       },
       {
-        scene: ['{女|おんな}の {人|ひと}が {話|はな}して います。', 'Người phụ nữ đang nói.'],
+        scene: [
+          '{女|おんな}の {人|ひと}が {話|はな}して います。',
+          {
+            vi: 'Người phụ nữ đang nói.',
+            en: 'A woman is talking.'
+          }
+        ],
         question: [
           '{女|おんな}の {人|ひと}は きのうの よる {何|なに}を {食|た}べましたか。',
-          'Tối qua người phụ nữ ăn gì?'
+          {
+            vi: 'Tối qua người phụ nữ ăn gì?',
+            en: 'What did the woman eat last night?'
+          }
         ],
         talk: [
           [
             'f2',
             'きのうの よるは、{友|とも}だちと すしを {食|た}べに {行|い}きました。',
-            'Tối qua tôi đi ăn sushi với một người bạn.'
+            {
+              vi: 'Tối qua tôi đi ăn sushi với một người bạn.',
+              en: 'Last night I went out with a friend to eat sushi.'
+            }
           ],
-          ['f2', 'でも、{店|みせ}は {休|やす}みでした。', 'Nhưng quán lại nghỉ.'],
+          [
+            'f2',
+            'でも、{店|みせ}は {休|やす}みでした。',
+            {
+              vi: 'Nhưng quán lại nghỉ.',
+              en: 'But the restaurant was closed.'
+            }
+          ],
           [
             'f2',
             'となりの ラーメンやは {人|ひと}が とても {多|おお}かったです。',
-            'Quán ramen bên cạnh thì đông khách quá.'
+            {
+              vi: 'Quán ramen bên cạnh thì đông khách quá.',
+              en: 'The ramen shop next door was very crowded.'
+            }
           ],
           [
             'f2',
             'それで、うちへ {帰|かえ}って、カレーを {作|つく}って {食|た}べました。おいしかったですよ。',
-            'Thế là chúng tôi về nhà nấu cà ri ăn. Ngon lắm.'
+            {
+              vi: 'Thế là chúng tôi về nhà nấu cà ri ăn. Ngon lắm.',
+              en: 'So we went home, made curry and ate it. It was good!'
+            }
           ]
         ],
         choices: ['すし', 'ラーメン', 'カレー', '{何|なに}も {食|た}べませんでした。'],
@@ -332,32 +588,50 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
       {
         scene: [
           '{女|おんな}の {人|ひと}と {男|おとこ}の {人|ひと}が {話|はな}して います。',
-          'Người phụ nữ và người đàn ông đang nói chuyện.'
+          {
+            vi: 'Người phụ nữ và người đàn ông đang nói chuyện.',
+            en: 'A woman and a man are talking.'
+          }
         ],
         question: [
           '{男|おとこ}の {人|ひと}の しごとの {休|やす}みは いつですか。',
-          'Người đàn ông được nghỉ làm khi nào?'
+          {
+            vi: 'Người đàn ông được nghỉ làm khi nào?',
+            en: 'When does the man have his days off work?'
+          }
         ],
         talk: [
           [
             'f',
             '{土|ど}{曜|よう}{日|び}と {日|にち}{曜|よう}{日|び}は {休|やす}みですか。',
-            'Thứ bảy và chủ nhật anh được nghỉ à?'
+            {
+              vi: 'Thứ bảy và chủ nhật anh được nghỉ à?',
+              en: 'Are you off on Saturdays and Sundays?'
+            }
           ],
           [
             'm2',
             'いいえ、わたしは レストランで はたらいて いますから、{土|ど}{曜|よう}{日|び}と {日|にち}{曜|よう}{日|び}は いちばん いそがしいです。',
-            'Không, tôi làm ở nhà hàng nên thứ bảy và chủ nhật là bận nhất.'
+            {
+              vi: 'Không, tôi làm ở nhà hàng nên thứ bảy và chủ nhật là bận nhất.',
+              en: 'No, I work at a restaurant, so Saturdays and Sundays are the busiest.'
+            }
           ],
           [
             'f',
             'じゃあ、{休|やす}みは いつですか。{月|げつ}{曜|よう}{日|び}ですか。',
-            'Vậy anh nghỉ khi nào? Thứ hai à?'
+            {
+              vi: 'Vậy anh nghỉ khi nào? Thứ hai à?',
+              en: 'Then when are you off? Monday?'
+            }
           ],
           [
             'm2',
             '{月|げつ}{曜|よう}{日|び}は はたらきます。{火|か}{曜|よう}{日|び}と {水|すい}{曜|よう}{日|び}が {休|やす}みです。',
-            'Thứ hai tôi đi làm. Tôi nghỉ thứ ba và thứ tư.'
+            {
+              vi: 'Thứ hai tôi đi làm. Tôi nghỉ thứ ba và thứ tư.',
+              en: 'I work on Mondays. I am off on Tuesdays and Wednesdays.'
+            }
           ]
         ],
         choices: [
@@ -371,24 +645,50 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
       {
         scene: [
           '{男|おとこ}の {人|ひと}と {女|おんな}の {人|ひと}が しゃしんを {見|み}て います。',
-          'Người đàn ông và người phụ nữ đang xem ảnh.'
+          {
+            vi: 'Người đàn ông và người phụ nữ đang xem ảnh.',
+            en: 'A man and a woman are looking at a photo.'
+          }
         ],
         question: [
           '{女|おんな}の {人|ひと}の おにいさんは どの {人|ひと}ですか。',
-          'Anh trai của người phụ nữ là người nào?'
+          {
+            vi: 'Anh trai của người phụ nữ là người nào?',
+            en: "Which person is the woman's older brother?"
+          }
         ],
         talk: [
           [
             'm',
             'これ、かぞくの しゃしんですか。この めがねの {人|ひと}は おにいさんですか。',
-            'Đây là ảnh gia đình à? Người đeo kính này là anh trai cô à?'
+            {
+              vi: 'Đây là ảnh gia đình à? Người đeo kính này là anh trai cô à?',
+              en: 'Is this a photo of your family? Is this person with glasses your older brother?'
+            }
           ],
-          ['f2', 'いいえ、それは おとうとです。', 'Không, đó là em trai tôi.'],
-          ['m', 'えっ、おとうとさん？{背|せ}が {高|たか}いですね。', 'Ồ, em trai à? Cao nhỉ.'],
+          [
+            'f2',
+            'いいえ、それは おとうとです。',
+            {
+              vi: 'Không, đó là em trai tôi.',
+              en: 'No, that is my younger brother.'
+            }
+          ],
+          [
+            'm',
+            'えっ、おとうとさん？{背|せ}が {高|たか}いですね。',
+            {
+              vi: 'Ồ, em trai à? Cao nhỉ.',
+              en: 'Oh, your younger brother? He is tall.'
+            }
+          ],
           [
             'f2',
             'ええ。あには こちらの、ぼうしの {人|ひと}です。となりで すわって いるのは {父|ちち}です。',
-            'Vâng. Anh trai tôi là người đội mũ ở bên này. Người ngồi bên cạnh là bố tôi.'
+            {
+              vi: 'Vâng. Anh trai tôi là người đội mũ ở bên này. Người ngồi bên cạnh là bố tôi.',
+              en: 'Yes. My older brother is this one, with the hat. The one sitting next to him is my father.'
+            }
           ]
         ],
         choices: [
@@ -402,37 +702,58 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
       {
         scene: [
           '{店|みせ}で {女|おんな}の {人|ひと}と {店|みせ}の {人|ひと}が {話|はな}して います。',
-          'Trong cửa hàng, người phụ nữ và nhân viên đang nói chuyện.'
+          {
+            vi: 'Trong cửa hàng, người phụ nữ và nhân viên đang nói chuyện.',
+            en: 'A woman and a shop assistant are talking in a shop.'
+          }
         ],
         question: [
           '{女|おんな}の {人|ひと}は どの かばんを {買|か}いますか。',
-          'Người phụ nữ mua chiếc túi nào?'
+          {
+            vi: 'Người phụ nữ mua chiếc túi nào?',
+            en: 'Which bag does the woman buy?'
+          }
         ],
         talk: [
           [
             'f',
             'すみません、その {赤|あか}い かばんを {見|み}せて ください。',
-            'Xin lỗi, cho tôi xem cái túi màu đỏ kia.'
+            {
+              vi: 'Xin lỗi, cho tôi xem cái túi màu đỏ kia.',
+              en: 'Excuse me, please show me that red bag.'
+            }
           ],
           [
             'm2',
             'はい、どうぞ。{大|おお}きいのと {小|ちい}さいのが あります。',
-            'Vâng, mời chị. Có cái lớn và cái nhỏ ạ.'
+            {
+              vi: 'Vâng, mời chị. Có cái lớn và cái nhỏ ạ.',
+              en: 'Here you are. There is a large one and a small one.'
+            }
           ],
           [
             'f',
             '{大|おお}きいのが いいですね。でも、{赤|あか}は ちょっと……。{黒|くろ}いのは ありますか。',
-            'Tôi thích cái lớn. Nhưng màu đỏ thì hơi... Có màu đen không?'
+            {
+              vi: 'Tôi thích cái lớn. Nhưng màu đỏ thì hơi... Có màu đen không?',
+              en: 'I like the large one. But red is a bit... Do you have it in black?'
+            }
           ],
           [
             'm2',
             '{黒|くろ}いのは {小|ちい}さいのだけです。',
-            'Màu đen thì chỉ còn cái nhỏ thôi ạ.'
+            {
+              vi: 'Màu đen thì chỉ còn cái nhỏ thôi ạ.',
+              en: 'In black we only have the small one.'
+            }
           ],
           [
             'f',
             'うーん、{小|ちい}さいのは つかいませんから、じゃあ、{赤|あか}いのを ください。',
-            'Ừm, cái nhỏ thì tôi không dùng, vậy cho tôi cái màu đỏ.'
+            {
+              vi: 'Ừm, cái nhỏ thì tôi không dùng, vậy cho tôi cái màu đỏ.',
+              en: 'Hmm, I would not use a small one, so I will take the red one.'
+            }
           ]
         ],
         choices: [
@@ -449,11 +770,20 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
     'utteranceListening',
     {
       id: 'jlpt-utterance',
-      title: 'もんだい３: Chọn câu nên nói',
-      intro: 'Đọc tình huống rồi chọn câu nên nói. Ba lựa chọn chỉ được đọc, không in.',
+      title: {
+        vi: 'もんだい３: Chọn câu nên nói',
+        en: 'もんだい３: Choose what to say'
+      },
+      intro: {
+        vi: 'Đọc tình huống rồi chọn câu nên nói. Ba lựa chọn chỉ được đọc, không in.',
+        en: 'Read the situation and pick what to say. The three choices are only spoken.'
+      },
       instruction: [
         'もんだい{三|さん}では、ばめんの せつめいを {読|よ}みながら しつもんを {聞|き}いて ください。{一|いち}から {三|さん}の {中|なか}から、いちばん いい ものを {一|ひと}つ えらんで ください。',
-        'Ở phần 3, hãy vừa đọc phần mô tả tình huống vừa nghe câu hỏi. Chọn một đáp án đúng nhất từ 1 đến 3.'
+        {
+          vi: 'Ở phần 3, hãy vừa đọc phần mô tả tình huống vừa nghe câu hỏi. Chọn một đáp án đúng nhất từ 1 đến 3.',
+          en: 'In part 3, listen to the question while reading the situation. Choose the best answer from 1 to 3.'
+        }
       ],
       speakers: SPEAKERS
     },
@@ -461,75 +791,204 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
       {
         situation: [
           '{友|とも}だちに プレゼントを もらいました。',
-          'Bạn được một người bạn tặng quà.'
+          {
+            vi: 'Bạn được một người bạn tặng quà.',
+            en: 'A friend gave you a present.'
+          }
         ],
         replyBy: 'f',
         choices: [
-          ['どういたしまして。', 'Không có gì.'],
-          ['ありがとうございます。', 'Cảm ơn bạn.'],
-          ['ごめんなさい。', 'Xin lỗi bạn.']
+          [
+            'どういたしまして。',
+            {
+              vi: 'Không có gì.',
+              en: 'You are welcome.'
+            }
+          ],
+          [
+            'ありがとうございます。',
+            {
+              vi: 'Cảm ơn bạn.',
+              en: 'Thank you.'
+            }
+          ],
+          [
+            'ごめんなさい。',
+            {
+              vi: 'Xin lỗi bạn.',
+              en: 'I am sorry.'
+            }
+          ]
         ],
         answer: 1
       },
       {
-        situation: ['{友|とも}だちの うちに {入|はい}ります。', 'Bạn bước vào nhà một người bạn.'],
+        situation: [
+          '{友|とも}だちの うちに {入|はい}ります。',
+          {
+            vi: 'Bạn bước vào nhà một người bạn.',
+            en: "You are going into a friend's home."
+          }
+        ],
         replyBy: 'm',
         choices: [
-          ['いらっしゃいませ。', 'Xin mời quý khách.'],
-          ['おじゃまします。', 'Tôi xin phép vào nhà.'],
-          ['おまたせしました。', 'Xin lỗi đã để bạn đợi.']
+          [
+            'いらっしゃいませ。',
+            {
+              vi: 'Xin mời quý khách.',
+              en: 'Welcome. (a shop to a customer)'
+            }
+          ],
+          [
+            'おじゃまします。',
+            {
+              vi: 'Tôi xin phép vào nhà.',
+              en: 'Excuse me for disturbing you.'
+            }
+          ],
+          [
+            'おまたせしました。',
+            {
+              vi: 'Xin lỗi đã để bạn đợi.',
+              en: 'Sorry to keep you waiting.'
+            }
+          ]
         ],
         answer: 1
       },
       {
         situation: [
           '{電|でん}{車|しゃ}で、おばあさんが {立|た}って います。',
-          'Trên tàu điện, có một bà cụ đang đứng.'
+          {
+            vi: 'Trên tàu điện, có một bà cụ đang đứng.',
+            en: 'An old woman is standing on the train.'
+          }
         ],
         replyBy: 'f2',
         choices: [
-          ['どうぞ、すわって ください。', 'Mời bà ngồi ạ.'],
-          ['すわっても いいですか。', 'Tôi ngồi được không ạ?'],
-          ['すわらないで ください。', 'Xin đừng ngồi ạ.']
+          [
+            'どうぞ、すわって ください。',
+            {
+              vi: 'Mời bà ngồi ạ.',
+              en: 'Please, have a seat.'
+            }
+          ],
+          [
+            'すわっても いいですか。',
+            {
+              vi: 'Tôi ngồi được không ạ?',
+              en: 'May I sit down?'
+            }
+          ],
+          [
+            'すわらないで ください。',
+            {
+              vi: 'Xin đừng ngồi ạ.',
+              en: 'Please do not sit down.'
+            }
+          ]
         ],
         answer: 0
       },
       {
         situation: [
           '{道|みち}が わかりません。{駅|えき}へ {行|い}きたいです。',
-          'Bạn không biết đường. Bạn muốn đến nhà ga.'
+          {
+            vi: 'Bạn không biết đường. Bạn muốn đến nhà ga.',
+            en: 'You are lost. You want to go to the station.'
+          }
         ],
         replyBy: 'm2',
         choices: [
-          ['{駅|えき}は {何|なん}{時|じ}ですか。', 'Nhà ga là mấy giờ ạ?'],
-          ['{駅|えき}へ {行|い}きましたか。', 'Anh đã đến nhà ga chưa?'],
-          ['すみません、{駅|えき}は どこですか。', 'Xin lỗi, nhà ga ở đâu ạ?']
+          [
+            '{駅|えき}は {何|なん}{時|じ}ですか。',
+            {
+              vi: 'Nhà ga là mấy giờ ạ?',
+              en: 'What time is the station?'
+            }
+          ],
+          [
+            '{駅|えき}へ {行|い}きましたか。',
+            {
+              vi: 'Anh đã đến nhà ga chưa?',
+              en: 'Did you go to the station?'
+            }
+          ],
+          [
+            'すみません、{駅|えき}は どこですか。',
+            {
+              vi: 'Xin lỗi, nhà ga ở đâu ạ?',
+              en: 'Excuse me, where is the station?'
+            }
+          ]
         ],
         answer: 2
       },
       {
         situation: [
           '{先|せん}{生|せい}の {話|はなし}が よく {聞|き}こえませんでした。',
-          'Bạn không nghe rõ lời giáo viên nói.'
+          {
+            vi: 'Bạn không nghe rõ lời giáo viên nói.',
+            en: 'You could not hear well what the teacher said.'
+          }
         ],
         replyBy: 'f',
         choices: [
-          ['もう いちど {言|い}いましょうか。', 'Em nói lại một lần nữa nhé?'],
-          ['もう いちど お{願|ねが}いします。', 'Xin cô nói lại một lần nữa ạ.'],
-          ['もう いちど {聞|き}いて ください。', 'Xin cô nghe lại một lần nữa.']
+          [
+            'もう いちど {言|い}いましょうか。',
+            {
+              vi: 'Em nói lại một lần nữa nhé?',
+              en: 'Shall I say it once more?'
+            }
+          ],
+          [
+            'もう いちど お{願|ねが}いします。',
+            {
+              vi: 'Xin cô nói lại một lần nữa ạ.',
+              en: 'Once more, please.'
+            }
+          ],
+          [
+            'もう いちど {聞|き}いて ください。',
+            {
+              vi: 'Xin cô nghe lại một lần nữa.',
+              en: 'Please listen once more.'
+            }
+          ]
         ],
         answer: 1
       },
       {
         situation: [
           'しごとが おわりました。{先|さき}に うちへ {帰|かえ}ります。',
-          'Bạn đã xong việc và về nhà trước mọi người.'
+          {
+            vi: 'Bạn đã xong việc và về nhà trước mọi người.',
+            en: 'Your work is done. You are going home before the others.'
+          }
         ],
         replyBy: 'm',
         choices: [
-          ['お{先|さき}に しつれいします。', 'Tôi xin phép về trước ạ.'],
-          ['いって らっしゃい。', 'Anh đi nhé.'],
-          ['おだいじに。', 'Chúc mau khỏe.']
+          [
+            'お{先|さき}に しつれいします。',
+            {
+              vi: 'Tôi xin phép về trước ạ.',
+              en: 'Excuse me for leaving before you.'
+            }
+          ],
+          [
+            'いって らっしゃい。',
+            {
+              vi: 'Anh đi nhé.',
+              en: 'Have a good day. (to someone leaving)'
+            }
+          ],
+          [
+            'おだいじに。',
+            {
+              vi: 'Chúc mau khỏe.',
+              en: 'Get well soon.'
+            }
+          ]
         ],
         answer: 0
       }
@@ -539,32 +998,91 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
     'quickResponse',
     {
       id: 'jlpt-response',
-      title: 'もんだい４: Đáp lại nhanh',
-      intro: 'Nghe một câu ngắn rồi chọn câu đáp lại phù hợp. Không có gì in trên đề.',
+      title: {
+        vi: 'もんだい４: Đáp lại nhanh',
+        en: 'もんだい４: Quick response'
+      },
+      intro: {
+        vi: 'Nghe một câu ngắn rồi chọn câu đáp lại phù hợp. Không có gì in trên đề.',
+        en: 'You hear one short remark and pick the reply that fits. Nothing is printed.'
+      },
       instruction: [
         'もんだい{四|よん}は、えなどが ありません。{文|ぶん}を {聞|き}いて、{一|いち}から {三|さん}の {中|なか}から、いちばん いい ものを {一|ひと}つ えらんで ください。',
-        'Phần 4 không có tranh. Hãy nghe câu nói và chọn một đáp án đúng nhất từ 1 đến 3.'
+        {
+          vi: 'Phần 4 không có tranh. Hãy nghe câu nói và chọn một đáp án đúng nhất từ 1 đến 3.',
+          en: 'Part 4 has no pictures. Listen to the sentence and choose the best answer from 1 to 3.'
+        }
       ],
       speakers: SPEAKERS
     },
     [
       {
-        remark: ['m', 'おなまえは {何|なん}ですか。', 'Tên cô là gì?'],
+        remark: [
+          'm',
+          'おなまえは {何|なん}ですか。',
+          {
+            vi: 'Tên cô là gì?',
+            en: 'What is your name?'
+          }
+        ],
         replyBy: 'f',
         choices: [
-          ['{学|がく}{生|せい}です。', 'Tôi là sinh viên.'],
-          ['{二|に}{十|じゅっ}さいです。', 'Tôi 20 tuổi.'],
-          ['マリアです。', 'Tôi là Maria.']
+          [
+            '{学|がく}{生|せい}です。',
+            {
+              vi: 'Tôi là sinh viên.',
+              en: 'I am a student.'
+            }
+          ],
+          [
+            '{二|に}{十|じゅっ}さいです。',
+            {
+              vi: 'Tôi 20 tuổi.',
+              en: 'I am twenty years old.'
+            }
+          ],
+          [
+            'マリアです。',
+            {
+              vi: 'Tôi là Maria.',
+              en: 'I am Maria.'
+            }
+          ]
         ],
         answer: 2
       },
       {
-        remark: ['f', 'だれと えいがを {見|み}ましたか。', 'Anh đã xem phim với ai?'],
+        remark: [
+          'f',
+          'だれと えいがを {見|み}ましたか。',
+          {
+            vi: 'Anh đã xem phim với ai?',
+            en: 'Who did you watch the movie with?'
+          }
+        ],
         replyBy: 'm',
         choices: [
-          ['えいがかんで {見|み}ました。', 'Tôi xem ở rạp.'],
-          ['いもうとと {見|み}ました。', 'Tôi xem với em gái.'],
-          ['きのう {見|み}ました。', 'Tôi xem hôm qua.']
+          [
+            'えいがかんで {見|み}ました。',
+            {
+              vi: 'Tôi xem ở rạp.',
+              en: 'I watched it at the cinema.'
+            }
+          ],
+          [
+            'いもうとと {見|み}ました。',
+            {
+              vi: 'Tôi xem với em gái.',
+              en: 'I watched it with my younger sister.'
+            }
+          ],
+          [
+            'きのう {見|み}ました。',
+            {
+              vi: 'Tôi xem hôm qua.',
+              en: 'I watched it yesterday.'
+            }
+          ]
         ],
         answer: 1
       },
@@ -572,23 +1090,69 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
         remark: [
           'f2',
           'ちょっと あついですね。まどを あけましょうか。',
-          'Hơi nóng nhỉ. Để tôi mở cửa sổ nhé?'
+          {
+            vi: 'Hơi nóng nhỉ. Để tôi mở cửa sổ nhé?',
+            en: 'It is a bit hot. Shall I open the window?'
+          }
         ],
         replyBy: 'm2',
         choices: [
-          ['ええ、お{願|ねが}いします。', 'Vâng, nhờ chị.'],
-          ['いいえ、まどじゃ ありません。', 'Không, không phải cửa sổ.'],
-          ['はい、あつく ないです。', 'Vâng, không nóng.']
+          [
+            'ええ、お{願|ねが}いします。',
+            {
+              vi: 'Vâng, nhờ chị.',
+              en: 'Yes, please.'
+            }
+          ],
+          [
+            'いいえ、まどじゃ ありません。',
+            {
+              vi: 'Không, không phải cửa sổ.',
+              en: 'No, it is not a window.'
+            }
+          ],
+          [
+            'はい、あつく ないです。',
+            {
+              vi: 'Vâng, không nóng.',
+              en: 'Yes, it is not hot.'
+            }
+          ]
         ],
         answer: 0
       },
       {
-        remark: ['f2', 'この かさは あなたのですか。', 'Cái ô này là của anh à?'],
+        remark: [
+          'f2',
+          'この かさは あなたのですか。',
+          {
+            vi: 'Cái ô này là của anh à?',
+            en: 'Is this umbrella yours?'
+          }
+        ],
         replyBy: 'm2',
         choices: [
-          ['はい、かさです。', 'Vâng, đó là cái ô.'],
-          ['いいえ、{雨|あめ}じゃ ありません。', 'Không, không phải mưa.'],
-          ['いいえ、{田|た}{中|なか}さんのです。', 'Không, của anh Tanaka.']
+          [
+            'はい、かさです。',
+            {
+              vi: 'Vâng, đó là cái ô.',
+              en: 'Yes, it is an umbrella.'
+            }
+          ],
+          [
+            'いいえ、{雨|あめ}じゃ ありません。',
+            {
+              vi: 'Không, không phải mưa.',
+              en: 'No, it is not rain.'
+            }
+          ],
+          [
+            'いいえ、{田|た}{中|なか}さんのです。',
+            {
+              vi: 'Không, của anh Tanaka.',
+              en: "No, it is Mr. Tanaka's."
+            }
+          ]
         ],
         answer: 2
       },
@@ -596,23 +1160,69 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
         remark: [
           'm',
           'ここで しゃしんを とっても いいですか。',
-          'Tôi chụp ảnh ở đây được không ạ?'
+          {
+            vi: 'Tôi chụp ảnh ở đây được không ạ?',
+            en: 'May I take photos here?'
+          }
         ],
         replyBy: 'f',
         choices: [
-          ['はい、とりました。', 'Vâng, tôi chụp rồi.'],
-          ['すみません、ここでは ちょっと……。', 'Xin lỗi, ở đây thì hơi...'],
-          ['いいえ、いい しゃしんです。', 'Không, ảnh đẹp đấy.']
+          [
+            'はい、とりました。',
+            {
+              vi: 'Vâng, tôi chụp rồi.',
+              en: 'Yes, I took some.'
+            }
+          ],
+          [
+            'すみません、ここでは ちょっと……。',
+            {
+              vi: 'Xin lỗi, ở đây thì hơi...',
+              en: 'Sorry, not here, I am afraid...'
+            }
+          ],
+          [
+            'いいえ、いい しゃしんです。',
+            {
+              vi: 'Không, ảnh đẹp đấy.',
+              en: 'No, it is a good photo.'
+            }
+          ]
         ],
         answer: 1
       },
       {
-        remark: ['f', 'お{国|くに}は どちらですか。', 'Anh là người nước nào?'],
+        remark: [
+          'f',
+          'お{国|くに}は どちらですか。',
+          {
+            vi: 'Anh là người nước nào?',
+            en: 'Which country are you from?'
+          }
+        ],
         replyBy: 'm2',
         choices: [
-          ['あちらです。', 'Ở đằng kia ạ.'],
-          ['{来|らい}{月|げつ} {帰|かえ}ります。', 'Tháng sau tôi về.'],
-          ['ベトナムです。', 'Việt Nam ạ.']
+          [
+            'あちらです。',
+            {
+              vi: 'Ở đằng kia ạ.',
+              en: 'It is over there.'
+            }
+          ],
+          [
+            '{来|らい}{月|げつ} {帰|かえ}ります。',
+            {
+              vi: 'Tháng sau tôi về.',
+              en: 'I go home next month.'
+            }
+          ],
+          [
+            'ベトナムです。',
+            {
+              vi: 'Việt Nam ạ.',
+              en: 'Vietnam.'
+            }
+          ]
         ],
         answer: 2
       },
@@ -620,13 +1230,34 @@ export const N5_LISTENING_JLPT: ListeningExercise[] = [
         remark: [
           'f',
           '{日|に}{本|ほん}{語|ご}の テストは むずかしかったですか。',
-          'Bài kiểm tra tiếng Nhật có khó không?'
+          {
+            vi: 'Bài kiểm tra tiếng Nhật có khó không?',
+            en: 'Was the Japanese test difficult?'
+          }
         ],
         replyBy: 'm',
         choices: [
-          ['いいえ、かんたんでした。', 'Không, dễ thôi.'],
-          ['いいえ、{日|に}{本|ほん}{語|ご}じゃ ありません。', 'Không, không phải tiếng Nhật.'],
-          ['はい、テストを します。', 'Vâng, tôi sẽ làm bài kiểm tra.']
+          [
+            'いいえ、かんたんでした。',
+            {
+              vi: 'Không, dễ thôi.',
+              en: 'No, it was easy.'
+            }
+          ],
+          [
+            'いいえ、{日|に}{本|ほん}{語|ご}じゃ ありません。',
+            {
+              vi: 'Không, không phải tiếng Nhật.',
+              en: 'No, it is not Japanese.'
+            }
+          ],
+          [
+            'はい、テストを します。',
+            {
+              vi: 'Vâng, tôi sẽ làm bài kiểm tra.',
+              en: 'Yes, I will take a test.'
+            }
+          ]
         ],
         answer: 0
       }

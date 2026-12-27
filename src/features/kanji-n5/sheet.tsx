@@ -24,7 +24,13 @@ export function Sheet({ id, children }: SheetProps) {
     <Box
       component="section"
       id={id}
-      sx={{ scrollMarginTop: { xs: 72, md: 88 }, '& [lang="ja"]': { fontFamily: TEXTBOOK_FONT } }}
+      sx={{
+        scrollMarginTop: {
+          xs: 72,
+          md: 88
+        },
+        '& [lang="ja"]': { fontFamily: TEXTBOOK_FONT }
+      }}
     >
       {children}
     </Box>
@@ -57,10 +63,16 @@ export function SheetKanjiBox({ kanji }: SheetKanjiBoxProps) {
         display: 'flex',
         flexWrap: 'wrap',
         justifyContent: 'center',
-        columnGap: { xs: 0.5, sm: 2.5 },
+        columnGap: {
+          xs: 0.5,
+          sm: 2.5
+        },
         px: 1,
         py: 0.75,
-        fontSize: { xs: '1.375rem', sm: '1.875rem' },
+        fontSize: {
+          xs: '1.375rem',
+          sm: '1.875rem'
+        },
         lineHeight: 1.4
       }}
     >
@@ -73,7 +85,8 @@ export function SheetKanjiBox({ kanji }: SheetKanjiBoxProps) {
 
 type HeaderKanji = {
   char: string;
-  hanViet: string;
+  /** Vietnamese page only; an English page shows the meanings in its place, with nothing to open. */
+  hanViet?: string;
   meanings: readonly string[];
 };
 
@@ -84,8 +97,20 @@ type HeaderKanjiDetailsProps = {
 /** What the tooltip and the modal of a Hán-Việt name show. */
 function HeaderKanjiDetails({ kanji }: HeaderKanjiDetailsProps) {
   return (
-    <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
-      <Box lang="ja" sx={{ fontSize: '2.5rem', lineHeight: 1.1 }}>
+    <Box
+      sx={{
+        display: 'flex',
+        alignItems: 'center',
+        gap: 2
+      }}
+    >
+      <Box
+        lang="ja"
+        sx={{
+          fontSize: '2.5rem',
+          lineHeight: 1.1
+        }}
+      >
         {kanji.char}
       </Box>
       <Box>
@@ -93,6 +118,52 @@ function HeaderKanjiDetails({ kanji }: HeaderKanjiDetailsProps) {
         <Typography>{kanji.meanings.join(', ')}</Typography>
       </Box>
     </Box>
+  );
+}
+
+type HeaderKanjiCellProps = {
+  number: number;
+  char: string;
+  /** Under the kanji: its Hán-Việt, or its meanings on an English page. */
+  name: string;
+};
+
+function HeaderKanjiCell({ number, char, name }: HeaderKanjiCellProps) {
+  return (
+    <>
+      <Box
+        component="span"
+        aria-hidden
+        sx={{
+          display: 'block',
+          fontSize: '0.75rem',
+          lineHeight: 1.1,
+          color: 'text.secondary'
+        }}
+      >
+        {number}
+      </Box>
+      <Box
+        component="span"
+        lang="ja"
+        sx={{
+          display: 'block',
+          fontSize: '1.75rem',
+          lineHeight: 1.3
+        }}
+      >
+        {char}
+      </Box>
+      <Box
+        component="span"
+        sx={{
+          display: 'block',
+          fontWeight: 600
+        }}
+      >
+        {name}
+      </Box>
+    </>
   );
 }
 
@@ -117,10 +188,18 @@ export function SheetHeader({
 }: SheetHeaderProps) {
   const { t } = useTranslation();
   const [open, setOpen] = useState<HeaderKanji | null>(null);
+  // The meaning opens from the Hán-Việt name; in English it is already on the page.
+  const hasDetails = kanji.some((item) => item.hanViet);
 
   return (
     <Box sx={{ mb: 3 }}>
-      <Box sx={{ display: 'flex', border: 2, borderColor: 'grey.800' }}>
+      <Box
+        sx={{
+          display: 'flex',
+          border: 2,
+          borderColor: 'grey.800'
+        }}
+      >
         <Typography
           component="h2"
           lang="ja"
@@ -129,7 +208,10 @@ export function SheetHeader({
             color: 'common.white',
             display: 'flex',
             alignItems: 'center',
-            px: { xs: 1.5, sm: 2 },
+            px: {
+              xs: 1.5,
+              sm: 2
+            },
             py: 1,
             fontSize: '1.375rem',
             fontWeight: 700,
@@ -152,7 +234,12 @@ export function SheetHeader({
             flex: 1,
             minWidth: 0,
             display: 'grid',
-            gridTemplateColumns: title ? '1fr' : { xs: 'repeat(3, 1fr)', sm: 'repeat(5, 1fr)' },
+            gridTemplateColumns: title
+              ? '1fr'
+              : {
+                  xs: 'repeat(3, 1fr)',
+                  sm: 'repeat(5, 1fr)'
+                },
             alignItems: title ? 'center' : 'start',
             textAlign: 'center',
             columnGap: 0.5,
@@ -162,40 +249,39 @@ export function SheetHeader({
           }}
         >
           {title && <Typography sx={{ fontWeight: 600 }}>{title}</Typography>}
-          {kanji.map((item, index) => (
-            <DetailsTrigger
-              key={item.char}
-              title={<HeaderKanjiDetails kanji={item} />}
-              onOpen={() => setOpen(item)}
-              sx={{ display: 'block', minWidth: 0, borderRadius: 1 }}
-            >
-              <Box
-                component="span"
-                aria-hidden
+          {kanji.map((item, index) => {
+            const number = firstNumber + index;
+
+            if (!item.hanViet) {
+              return (
+                <Box key={item.char} sx={{ minWidth: 0 }}>
+                  <HeaderKanjiCell
+                    number={number}
+                    char={item.char}
+                    name={item.meanings.join(', ')}
+                  />
+                </Box>
+              );
+            }
+
+            return (
+              <DetailsTrigger
+                key={item.char}
+                title={<HeaderKanjiDetails kanji={item} />}
+                onOpen={() => setOpen(item)}
                 sx={{
                   display: 'block',
-                  fontSize: '0.75rem',
-                  lineHeight: 1.1,
-                  color: 'text.secondary'
+                  minWidth: 0,
+                  borderRadius: 1
                 }}
               >
-                {firstNumber + index}
-              </Box>
-              <Box
-                component="span"
-                lang="ja"
-                sx={{ display: 'block', fontSize: '1.75rem', lineHeight: 1.3 }}
-              >
-                {item.char}
-              </Box>
-              <Box component="span" sx={{ display: 'block', fontWeight: 600 }}>
-                {item.hanViet}
-              </Box>
-            </DetailsTrigger>
-          ))}
+                <HeaderKanjiCell number={number} char={item.char} name={item.hanViet} />
+              </DetailsTrigger>
+            );
+          })}
         </Box>
       </Box>
-      {kanji.length > 0 && <HintText sx={{ mt: 1 }}>{t('kanjiN5.meaningHint')}</HintText>}
+      {hasDetails && <HintText sx={{ mt: 1 }}>{t('kanjiN5.meaningHint')}</HintText>}
       <DetailsDialog open={open !== null} onClose={() => setOpen(null)} label={open?.hanViet}>
         {open && <HeaderKanjiDetails kanji={open} />}
       </DetailsDialog>
@@ -245,12 +331,26 @@ export function SheetSection({ numeral, title, meaning, action, children }: Shee
         <Typography
           component="h3"
           lang="ja"
-          sx={{ fontSize: '1.125rem', fontWeight: 700, lineHeight: 1.8 }}
+          sx={{
+            fontSize: '1.125rem',
+            fontWeight: 700,
+            lineHeight: 1.8
+          }}
         >
           {numeral}. <FuriganaText {...rubyTextParts(title)} />
         </Typography>
         <Typography color="text.secondary">{meaning}</Typography>
-        {action && <Box sx={{ ml: 'auto', display: 'flex', gap: 2 }}>{action}</Box>}
+        {action && (
+          <Box
+            sx={{
+              ml: 'auto',
+              display: 'flex',
+              gap: 2
+            }}
+          >
+            {action}
+          </Box>
+        )}
       </Box>
       {children}
     </Box>

@@ -37,14 +37,23 @@ export function Menu({ drawerWidth, mobileOpen, onClose }: MenuProps) {
       className="no-print"
       component="nav"
       aria-label={t('nav.mainNavigation')}
-      sx={{ width: { md: drawerWidth }, flexShrink: { md: 0 } }}
+      sx={{
+        width: { md: drawerWidth },
+        flexShrink: { md: 0 }
+      }}
     >
       <Drawer
         variant="temporary"
         open={mobileOpen}
         onClose={onClose}
         ModalProps={{ keepMounted: true }}
-        sx={{ display: { xs: 'block', md: 'none' }, '& .MuiDrawer-paper': paperSx }}
+        sx={{
+          display: {
+            xs: 'block',
+            md: 'none'
+          },
+          '& .MuiDrawer-paper': paperSx
+        }}
       >
         {mobileOpen && drawerContent}
       </Drawer>
@@ -52,7 +61,13 @@ export function Menu({ drawerWidth, mobileOpen, onClose }: MenuProps) {
       <Drawer
         variant="permanent"
         open
-        sx={{ display: { xs: 'none', md: 'block' }, '& .MuiDrawer-paper': paperSx }}
+        sx={{
+          display: {
+            xs: 'none',
+            md: 'block'
+          },
+          '& .MuiDrawer-paper': paperSx
+        }}
       >
         {drawerContent}
       </Drawer>

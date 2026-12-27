@@ -1,339 +1,549 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
 /** Minna no Nihongo Shokyu II - Lesson 29 (V-ています state, V-てしまいました, それ/その/そう). */
-export const n4Lesson29: Lesson = {
+export const n4Lesson29: Lesson<Bilingual> = {
   id: 'lesson-29',
   number: 29,
-  title: 'Tôi để quên ô trên tàu mất rồi',
-  focus:
-    'Tả trạng thái kết quả với V-ています, việc đã xong hẳn hoặc đáng tiếc với V-てしまいました, nơi đến với に, nhắc lại điều vừa nói với それ/その/そう, báo tìm thấy với ありました, và どこかで/どこかに.',
+  title: {
+    vi: 'Tôi để quên ô trên tàu mất rồi',
+    en: 'I left my umbrella on the train'
+  },
+  focus: {
+    vi: 'Tả trạng thái kết quả với V-ています, việc đã xong hẳn hoặc đáng tiếc với V-てしまいました, nơi đến với に, nhắc lại điều vừa nói với それ/その/そう, báo tìm thấy với ありました, và どこかで/どこかに.',
+    en: 'Describe resulting states with V-ています, things completely finished or regretted with V-てしまいました, destinations with に, refer back to what was just said with それ/その/そう, say you found something with ありました, and use どこかで/どこかに.'
+  },
   vocab: [
     {
       word: '{開|あ}きます',
       partOfSpeech: 'verb',
-      meaning: 'mở ra [ドアが～: cửa mở ra]'
+      meaning: {
+        vi: 'mở ra [ドアが～: cửa mở ra]',
+        en: 'to open [ドアが～: a door opens]'
+      }
     },
     {
       word: '{閉|し}まります',
       partOfSpeech: 'verb',
-      meaning: 'đóng lại [ドアが～: cửa đóng lại]'
+      meaning: {
+        vi: 'đóng lại [ドアが～: cửa đóng lại]',
+        en: 'to close, to shut [ドアが～: a door closes]'
+      }
     },
     {
       word: 'つきます',
       partOfSpeech: 'verb',
-      meaning: 'sáng lên [電気が～: đèn sáng lên]'
+      meaning: {
+        vi: 'sáng lên [電気が～: đèn sáng lên]',
+        en: 'to come on [電気が～: a light comes on]'
+      }
     },
     {
       word: '{消|き}えます',
       partOfSpeech: 'verb',
-      meaning: 'tắt đi [電気が～: đèn tắt]'
+      meaning: {
+        vi: 'tắt đi [電気が～: đèn tắt]',
+        en: 'to go off, to go out [電気が～: a light goes off]'
+      }
     },
     {
       word: '{壊|こわ}れます',
       partOfSpeech: 'verb',
-      meaning: 'hỏng (đồ vật nói chung) [いすが～: ghế hỏng]'
+      meaning: {
+        vi: 'hỏng (đồ vật nói chung) [いすが～: ghế hỏng]',
+        en: 'to break, to stop working (things in general) [いすが～: a chair breaks]'
+      }
     },
     {
       word: '{割|わ}れます',
       partOfSpeech: 'verb',
-      meaning: 'vỡ [コップが～: cốc vỡ]'
+      meaning: {
+        vi: 'vỡ [コップが～: cốc vỡ]',
+        en: 'to break into pieces, to crack [コップが～: a glass breaks]'
+      }
     },
     {
       word: '{折|お}れます',
       partOfSpeech: 'verb',
-      meaning: 'gãy [木が～: cây gãy]'
+      meaning: {
+        vi: 'gãy [木が～: cây gãy]',
+        en: 'to snap, to break in two [木が～: a tree snaps]'
+      }
     },
     {
       word: '{破|やぶ}れます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
-      meaning: 'rách [紙が～: giấy rách]'
+      meaning: {
+        vi: 'rách [紙が～: giấy rách]',
+        en: 'to tear, to rip [紙が～: paper tears]'
+      }
     },
     {
       word: '{汚|よご}れます',
       partOfSpeech: 'verb',
       meaningPartOfSpeech: 'adjective',
-      meaning: 'bẩn [服が～: quần áo bẩn]'
+      meaning: {
+        vi: 'bẩn [服が～: quần áo bẩn]',
+        en: 'to get dirty [服が～: clothes get dirty]'
+      }
     },
     {
       word: '{付|つ}きます',
       partOfSpeech: 'verb',
-      meaning: 'có gắn, dính [ポケットが～: có túi]'
+      meaning: {
+        vi: 'có gắn, dính [ポケットが～: có túi]',
+        en: 'to be attached, to stick [ポケットが～: to have a pocket]'
+      }
     },
     {
       word: '{外|はず}れます',
       partOfSpeech: 'verb',
-      meaning: 'bung, tuột ra [ボタンが～: cúc áo bung ra]'
+      meaning: {
+        vi: 'bung, tuột ra [ボタンが～: cúc áo bung ra]',
+        en: 'to come off, to come undone [ボタンが～: a button comes off]'
+      }
     },
     {
       word: '{止|と}まります',
       partOfSpeech: 'verb',
-      meaning: 'dừng lại, đỗ [車が～: xe dừng lại]'
+      meaning: {
+        vi: 'dừng lại, đỗ [車が～: xe dừng lại]',
+        en: 'to stop, to park [車が～: a car stops]'
+      }
     },
     {
       word: 'まちがえます',
       partOfSpeech: 'verb',
-      meaning: 'nhầm, làm sai [道を～: nhầm đường]'
+      meaning: {
+        vi: 'nhầm, làm sai [道を～: nhầm đường]',
+        en: 'to make a mistake, to get wrong [道を～: to take the wrong road]'
+      }
     },
     {
       word: '{落|お}とします',
       partOfSpeech: 'verb',
-      meaning: 'làm rơi, đánh rơi'
+      meaning: {
+        vi: 'làm rơi, đánh rơi',
+        en: 'to drop, to lose (by dropping)'
+      }
     },
     {
       word: '{掛|か}かります',
       partOfSpeech: 'verb',
-      meaning: 'được khóa [鍵が～: cửa đã khóa]'
+      meaning: {
+        vi: 'được khóa [鍵が～: cửa đã khóa]',
+        en: 'to be locked [鍵が～: a door is locked]'
+      }
     },
     {
       word: 'ふきます',
       partOfSpeech: 'verb',
-      meaning: 'lau, chùi'
+      meaning: {
+        vi: 'lau, chùi',
+        en: 'to wipe'
+      }
     },
     {
       word: '{取|と}り{替|か}えます',
       partOfSpeech: 'verb',
-      meaning: 'thay (bỏ cái cũ, lắp cái mới) [電池を～: thay pin]'
+      meaning: {
+        vi: 'thay (bỏ cái cũ, lắp cái mới) [電池を～: thay pin]',
+        en: 'to replace (take out the old one, put in a new one) [電池を～: to change the batteries]'
+      }
     },
     {
       word: '{片|かた}づけます',
       partOfSpeech: 'verb',
-      meaning: 'dọn gọn, cất gọn (đồ đạc) [部屋を～: dọn phòng]'
+      meaning: {
+        vi: 'dọn gọn, cất gọn (đồ đạc) [部屋を～: dọn phòng]',
+        en: 'to tidy up, to put away (things) [部屋を～: to tidy a room]'
+      }
     },
     {
       word: 'お{皿|さら}',
       partOfSpeech: 'noun',
-      meaning: 'cái đĩa (đựng thức ăn)'
+      meaning: {
+        vi: 'cái đĩa (đựng thức ăn)',
+        en: 'plate, dish (for food)'
+      }
     },
     {
       word: 'お{茶|ちゃ}{碗|わん}',
       partOfSpeech: 'noun',
-      meaning: 'bát ăn cơm, chén'
+      meaning: {
+        vi: 'bát ăn cơm, chén',
+        en: 'rice bowl'
+      }
     },
     {
       word: 'コップ',
       partOfSpeech: 'noun',
-      meaning: 'cốc, ly'
+      meaning: {
+        vi: 'cốc, ly',
+        en: 'glass, cup (for drinking)'
+      }
     },
     {
       word: 'ガラス',
       partOfSpeech: 'noun',
-      meaning: 'kính, thủy tinh (chất liệu)'
+      meaning: {
+        vi: 'kính, thủy tinh (chất liệu)',
+        en: 'glass (the material)'
+      }
     },
     {
       word: '{袋|ふくろ}',
       partOfSpeech: 'noun',
-      meaning: 'túi, bao (giấy, ni lông)'
+      meaning: {
+        vi: 'túi, bao (giấy, ni lông)',
+        en: 'bag (paper or plastic)'
+      }
     },
     {
       word: '{書|しょ}{類|るい}',
       partOfSpeech: 'noun',
-      meaning: 'giấy tờ (hồ sơ, hợp đồng, ...)'
+      meaning: {
+        vi: 'giấy tờ (hồ sơ, hợp đồng, ...)',
+        en: 'documents, papers (forms, contracts, ...)'
+      }
     },
     {
       word: '{枝|えだ}',
       partOfSpeech: 'noun',
-      meaning: 'cành cây'
+      meaning: {
+        vi: 'cành cây',
+        en: 'branch, twig'
+      }
     },
     {
       word: '{駅|えき}{員|いん}',
       partOfSpeech: 'noun',
-      meaning: 'nhân viên nhà ga'
+      meaning: {
+        vi: 'nhân viên nhà ga',
+        en: 'station attendant'
+      }
     },
     {
       word: 'ホーム',
       partOfSpeech: 'noun',
-      meaning: 'platform - sân ga (chỗ đứng đợi tàu)'
+      meaning: {
+        vi: 'platform - sân ga (chỗ đứng đợi tàu)',
+        en: 'platform (where you wait for a train)'
+      }
     },
     {
       word: '{交|こう}{番|ばん}',
       partOfSpeech: 'noun',
-      meaning: 'đồn cảnh sát, bốt cảnh sát'
+      meaning: {
+        vi: 'đồn cảnh sát, bốt cảnh sát',
+        en: 'police box, small police station'
+      }
     },
     {
       word: 'スピーチ',
       partOfSpeech: 'noun',
-      meaning: 'speech - bài phát biểu (～を します: phát biểu)'
+      meaning: {
+        vi: 'speech - bài phát biểu (～を します: phát biểu)',
+        en: 'speech (～を します: to give a speech)'
+      }
     },
     {
       word: '{返|へん}{事|じ}',
       partOfSpeech: 'noun',
-      meaning: 'lời hồi đáp, trả lời (thư, lời mời) (～を します: trả lời)'
+      meaning: {
+        vi: 'lời hồi đáp, trả lời (thư, lời mời) (～を します: trả lời)',
+        en: 'reply, answer (to a letter, an invitation) (～を します: to reply)'
+      }
     },
     {
       word: '{今|いま}の{電|でん}{車|しゃ}',
       partOfSpeech: 'noun',
-      meaning: '(chuyến) tàu điện vừa chạy'
+      meaning: {
+        vi: '(chuyến) tàu điện vừa chạy',
+        en: 'the train that just left'
+      }
     },
     {
       word: '{忘|わす}れ{物|もの}',
       partOfSpeech: 'noun',
-      meaning: 'đồ bỏ quên'
+      meaning: {
+        vi: 'đồ bỏ quên',
+        en: 'something left behind, lost item'
+      }
     },
     {
       word: 'このくらい',
       partOfSpeech: 'adverb',
-      meaning: 'cỡ chừng này, khoảng chừng này'
+      meaning: {
+        vi: 'cỡ chừng này, khoảng chừng này',
+        en: 'about this size, about this much'
+      }
     },
     {
       word: '～{側|がわ}',
       partOfSpeech: 'suffix',
-      meaning: 'phía ~, mặt ~ (một bên của vật: 右側 bên phải)'
+      meaning: {
+        vi: 'phía ~, mặt ~ (một bên của vật: 右側 bên phải)',
+        en: '~ side (one side of something: 右側 the right side)'
+      }
     },
     {
       word: 'ポケット',
       partOfSpeech: 'noun',
-      meaning: 'pocket - túi (trên quần áo, cặp)'
+      meaning: {
+        vi: 'pocket - túi (trên quần áo, cặp)',
+        en: 'pocket (on clothes or a bag)'
+      }
     },
     {
       word: '～{辺|へん}',
       partOfSpeech: 'suffix',
-      meaning: 'quanh ~, khu vực ~ (この辺: quanh đây)'
+      meaning: {
+        vi: 'quanh ~, khu vực ~ (この辺: quanh đây)',
+        en: 'around ~, the area of ~ (この辺: around here)'
+      }
     },
     {
       word: '{網|あみ}{棚|だな}',
       partOfSpeech: 'noun',
-      meaning: 'giá để hành lý (trên tàu, xe)'
+      meaning: {
+        vi: 'giá để hành lý (trên tàu, xe)',
+        en: 'luggage rack (on a train or bus)'
+      }
     },
     {
       word: '{確|たし}か',
       partOfSpeech: 'adverb',
-      meaning: 'nếu tôi nhớ không nhầm (nói theo trí nhớ)'
+      meaning: {
+        vi: 'nếu tôi nhớ không nhầm (nói theo trí nhớ)',
+        en: 'if I remember correctly (speaking from memory)'
+      }
     },
     {
       word: '{地|じ}{震|しん}',
       partOfSpeech: 'noun',
-      meaning: 'động đất'
+      meaning: {
+        vi: 'động đất',
+        en: 'earthquake'
+      }
     },
     {
       word: '{壁|かべ}',
       partOfSpeech: 'noun',
-      meaning: 'tường'
+      meaning: {
+        vi: 'tường',
+        en: 'wall'
+      }
     },
     {
       word: '{針|はり}',
       partOfSpeech: 'noun',
-      meaning: 'kim đồng hồ'
+      meaning: {
+        vi: 'kim đồng hồ',
+        en: 'hand (of a clock)'
+      }
     },
     {
       word: '{指|さ}します',
       partOfSpeech: 'verb',
-      meaning: 'chỉ vào, trỏ'
+      meaning: {
+        vi: 'chỉ vào, trỏ',
+        en: 'to point to'
+      }
     },
     {
       word: '{駅|えき}{前|まえ}',
       partOfSpeech: 'noun',
       meaningPartOfSpeech: 'adverb',
-      meaning: 'trước ga'
+      meaning: {
+        vi: 'trước ga',
+        en: 'in front of the station'
+      }
     },
     {
       word: '{倒|たお}れます',
       partOfSpeech: 'verb',
-      meaning: 'đổ xuống, ngã'
+      meaning: {
+        vi: 'đổ xuống, ngã',
+        en: 'to fall over, to collapse'
+      }
     },
     {
       word: '{西|にし}',
       partOfSpeech: 'noun',
-      meaning: 'phía tây, hướng tây'
+      meaning: {
+        vi: 'phía tây, hướng tây',
+        en: 'west'
+      }
     },
     {
       word: '～の{方|ほう}',
       partOfSpeech: 'expression',
       meaningPartOfSpeech: 'noun',
-      meaning: 'phía ~, về hướng ~ (西の方: phía tây)'
+      meaning: {
+        vi: 'phía ~, về hướng ~ (西の方: phía tây)',
+        en: 'toward ~, the direction of ~ (西の方: toward the west)'
+      }
     },
     {
       word: '{燃|も}えます',
       partOfSpeech: 'verb',
-      meaning: 'bốc cháy, cháy'
+      meaning: {
+        vi: 'bốc cháy, cháy',
+        en: 'to burn, to be on fire'
+      }
     },
     {
       word: 'レポーター',
       partOfSpeech: 'noun',
-      meaning: 'reporter - phóng viên'
+      meaning: {
+        vi: 'reporter - phóng viên',
+        en: 'reporter'
+      }
     }
   ],
   phrases: [
     {
       word: 'お{先|さき}にどうぞ。',
       partOfSpeech: 'expression',
-      meaning: 'Mời anh/chị cứ về trước. (cũng dùng khi mời đi trước, làm trước)'
+      meaning: {
+        vi: 'Mời anh/chị cứ về trước. (cũng dùng khi mời đi trước, làm trước)',
+        en: 'Please, go ahead and leave first. (also used to let someone go first or do something first)'
+      }
     },
     {
       word: '{覚|おぼ}えていません。',
       partOfSpeech: 'expression',
-      meaning: 'Tôi không nhớ.'
+      meaning: {
+        vi: 'Tôi không nhớ.',
+        en: "I don't remember."
+      }
     },
-    { word: 'ああ、よかった。', partOfSpeech: 'expression', meaning: 'Ôi, may quá.' }
+    {
+      word: 'ああ、よかった。',
+      partOfSpeech: 'expression',
+      meaning: {
+        vi: 'Ôi, may quá.',
+        en: 'Oh, thank goodness.'
+      }
+    }
   ],
   conversation: [
     {
       id: 'conv-lesson29-lost-bag',
-      title: 'Tôi để quên túi ở đâu đó mất rồi',
+      title: {
+        vi: 'Tôi để quên túi ở đâu đó mất rồi',
+        en: 'I left my bag somewhere'
+      },
       speakers: [
-        { id: 'lee', name: 'リー', gender: 'female' },
-        { id: 'staff', name: '駅員', gender: 'male' }
+        {
+          id: 'lee',
+          name: 'リー',
+          gender: 'female'
+        },
+        {
+          id: 'staff',
+          name: '駅員',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'lee',
           ja: 'あのう、すみません。どこかに{袋|ふくろ}を{忘|わす}れてしまったんですが……。',
-          meaning: 'Xin lỗi anh. Tôi để quên cái túi ở đâu đó mất rồi...'
+          meaning: {
+            vi: 'Xin lỗi anh. Tôi để quên cái túi ở đâu đó mất rồi...',
+            en: "Um, excuse me. I've left my bag somewhere..."
+          }
         },
         {
           speakerId: 'staff',
           ja: 'それは{大|たい}{変|へん}ですね。どんな{袋|ふくろ}ですか？',
-          meaning: 'Thế thì gay quá nhỉ. Cái túi như thế nào ạ?'
+          meaning: {
+            vi: 'Thế thì gay quá nhỉ. Cái túi như thế nào ạ?',
+            en: "Oh no, that's terrible. What kind of bag is it?"
+          }
         },
         {
           speakerId: 'lee',
           ja: '{白|しろ}くて、このくらいの{袋|ふくろ}です。{中|なか}に{書|しょ}{類|るい}とお{皿|さら}が{入|はい}っています。',
-          meaning: 'Cái túi màu trắng, cỡ chừng này. Trong túi có giấy tờ và đĩa.'
+          meaning: {
+            vi: 'Cái túi màu trắng, cỡ chừng này. Trong túi có giấy tờ và đĩa.',
+            en: "It's a white bag, about this size. There are documents and a plate inside."
+          }
         },
         {
           speakerId: 'staff',
           ja: '{今|いま}の{電|でん}{車|しゃ}に{乗|の}るとき、{持|も}っていましたか？',
-          meaning: 'Lúc lên chuyến tàu vừa rồi, chị có cầm nó không?'
+          meaning: {
+            vi: 'Lúc lên chuyến tàu vừa rồi, chị có cầm nó không?',
+            en: 'Did you have it with you when you got on the train that just left?'
+          }
         },
         {
           speakerId: 'lee',
           ja: 'はい。あ、{確|たし}か、{網|あみ}{棚|だな}に{置|お}きました。',
-          meaning: 'Có. À, nếu tôi nhớ không nhầm thì tôi để lên giá hành lý.'
+          meaning: {
+            vi: 'Có. À, nếu tôi nhớ không nhầm thì tôi để lên giá hành lý.',
+            en: 'Yes. Oh, if I remember correctly, I put it on the luggage rack.'
+          }
         },
         {
           speakerId: 'staff',
           ja: 'じゃ、{電|でん}{話|わ}で{聞|き}きますから、ちょっと{待|ま}ってください。',
-          meaning: 'Vậy tôi gọi điện hỏi, chị đợi một chút nhé.'
+          meaning: {
+            vi: 'Vậy tôi gọi điện hỏi, chị đợi một chút nhé.',
+            en: "Then I'll call and ask, so please wait a moment."
+          }
         },
         {
           speakerId: 'staff',
           ja: 'ありましたよ。その{袋|ふくろ}は{今|いま}、{横|よこ}{浜|はま}{駅|えき}にあります。でも、お{皿|さら}が{割|わ}れています。',
-          meaning: 'Tìm thấy rồi đấy. Cái túi đó hiện ở ga Yokohama. Nhưng cái đĩa bị vỡ rồi.'
+          meaning: {
+            vi: 'Tìm thấy rồi đấy. Cái túi đó hiện ở ga Yokohama. Nhưng cái đĩa bị vỡ rồi.',
+            en: 'They found it. The bag is at Yokohama Station now. But the plate is broken.'
+          }
         },
         {
           speakerId: 'lee',
           ja: 'えっ。{書|しょ}{類|るい}は{汚|よご}れていませんか？',
-          meaning: 'Ôi. Giấy tờ có bị bẩn không ạ?'
+          meaning: {
+            vi: 'Ôi. Giấy tờ có bị bẩn không ạ?',
+            en: "Oh no. The documents aren't dirty, are they?"
+          }
         },
         {
           speakerId: 'staff',
           ja: 'ええ、{書|しょ}{類|るい}は{大|だい}{丈|じょう}{夫|ぶ}ですよ。',
-          meaning: 'Không, giấy tờ thì không sao đâu.'
+          meaning: {
+            vi: 'Không, giấy tờ thì không sao đâu.',
+            en: 'No, the documents are fine.'
+          }
         },
         {
           speakerId: 'lee',
           ja: 'ああ、よかった。',
-          meaning: 'Ôi, may quá.'
+          meaning: {
+            vi: 'Ôi, may quá.',
+            en: 'Oh, thank goodness.'
+          }
         },
         {
           speakerId: 'staff',
           ja: '{横|よこ}{浜|はま}{駅|えき}の{事|じ}{務|む}{所|しょ}は{８|はち}{時|じ}に{閉|し}まりますから、すぐ{横|よこ}{浜|はま}に{行|い}ってください。',
-          meaning: 'Văn phòng ga Yokohama đóng cửa lúc 8 giờ nên chị đến Yokohama ngay nhé.'
+          meaning: {
+            vi: 'Văn phòng ga Yokohama đóng cửa lúc 8 giờ nên chị đến Yokohama ngay nhé.',
+            en: 'The office at Yokohama Station closes at eight, so please go to Yokohama right away.'
+          }
         },
         {
           speakerId: 'lee',
           ja: 'はい、そうします。ありがとうございました。',
-          meaning: 'Vâng, tôi sẽ làm vậy. Cảm ơn anh.'
+          meaning: {
+            vi: 'Vâng, tôi sẽ làm vậy. Cảm ơn anh.',
+            en: "Yes, I'll do that. Thank you very much."
+          }
         }
       ]
     }
@@ -344,7 +554,10 @@ export const n4Lesson29: Lesson = {
       flashcardSentences: [
         {
           ja: 'ドアが{開|あ}いています。',
-          meaning: 'Cửa đang mở. (tả trạng thái, không nói ai mở)'
+          meaning: {
+            vi: 'Cửa đang mở. (tả trạng thái, không nói ai mở)',
+            en: 'The door is open. (describes the state, not who opened it)'
+          }
         }
       ],
       clozes: [
@@ -353,34 +566,69 @@ export const n4Lesson29: Lesson = {
           answer: '{割|わ}れて',
           after: 'います。',
           distractors: ['{割|わ}って', '{割|わ}れる', '{割|わ}れって'],
-          meaning: 'Cửa sổ bị vỡ.'
+          meaning: {
+            vi: 'Cửa sổ bị vỡ.',
+            en: 'The window is broken.'
+          }
         },
         {
           before: '{電|でん}{気|き}が',
           answer: 'ついています',
           after: '。',
           distractors: ['つきます', 'つけています', 'ついていません'],
-          meaning: 'Đèn đang sáng.'
+          meaning: {
+            vi: 'Đèn đang sáng.',
+            en: 'The light is on.'
+          }
         },
         {
           before: '{会|かい}{議|ぎ}{室|しつ}のドア',
           answer: 'が',
           after: '{閉|し}まっています。',
           distractors: ['を', 'に', 'で'],
-          meaning: 'Cửa phòng họp đang đóng.'
+          meaning: {
+            vi: 'Cửa phòng họp đang đóng.',
+            en: 'The meeting room door is closed.'
+          }
         }
       ],
-      title: 'Trạng thái kết quả (V-ています)',
-      explanation:
-        'Nội động từ là động từ không có tân ngữ. Ở bài này, đó là các động từ nói sự vật thay đổi mà không nói ai làm: {窓|まど}が {開|あ}きます (cửa sổ mở ra). Ngoại động từ nói ai đó làm việc gì: {窓|まど}を {開|あ}けます (mở cửa sổ, bài 14). Nội động từ chỉ sự thay đổi + V-て います tả trạng thái còn lại sau sự thay đổi đó. {窓|まど}が {割|わ}れました là cửa sổ đã vỡ, {窓|まど}が {割|わ}れて います là bây giờ cửa sổ vẫn đang ở tình trạng vỡ.\n- Dùng が khi tả điều đang thấy trước mắt (bài 14), dùng は khi sự vật đã là chủ đề.\n- {窓|まど}を {開|あ}けて います là ai đó đang mở cửa sổ (bài 14). {窓|まど}が {開|あ}いて います là cửa sổ đang ở trạng thái mở, cùng loại với {結|けっ}{婚|こん}して います ở bài 15.\n- Hay dùng: {開|あ}きます, {閉|し}まります, つきます, {消|き}えます, {壊|こわ}れます, {割|わ}れます.',
+      title: {
+        vi: 'Trạng thái kết quả (V-ています)',
+        en: 'Resulting states (V-ています)'
+      },
+      explanation: {
+        vi: 'Nội động từ là động từ không có tân ngữ. Ở bài này, đó là các động từ nói sự vật thay đổi mà không nói ai làm: {窓|まど}が {開|あ}きます (cửa sổ mở ra). Ngoại động từ nói ai đó làm việc gì: {窓|まど}を {開|あ}けます (mở cửa sổ, bài 14). Nội động từ chỉ sự thay đổi + V-て います tả trạng thái còn lại sau sự thay đổi đó. {窓|まど}が {割|わ}れました là cửa sổ đã vỡ, {窓|まど}が {割|わ}れて います là bây giờ cửa sổ vẫn đang ở tình trạng vỡ.\n- Dùng が khi tả điều đang thấy trước mắt (bài 14), dùng は khi sự vật đã là chủ đề.\n- {窓|まど}を {開|あ}けて います là ai đó đang mở cửa sổ (bài 14). {窓|まど}が {開|あ}いて います là cửa sổ đang ở trạng thái mở, cùng loại với {結|けっ}{婚|こん}して います ở bài 15.\n- Hay dùng: {開|あ}きます, {閉|し}まります, つきます, {消|き}えます, {壊|こわ}れます, {割|わ}れます.',
+        en: 'An intransitive verb is a verb with no object. In this lesson, these are verbs that say something changes without saying who did it: {窓|まど}が {開|あ}きます (the window opens). A transitive verb says that someone does something: {窓|まど}を {開|あ}けます (to open the window, Lesson 14). With an intransitive verb of change, V-て います describes the state that remains after the change. {窓|まど}が {割|わ}れました means the window broke, and {窓|まど}が {割|わ}れて います means the window is broken now.\n- Use が to describe what you see in front of you (Lesson 14), and は when the thing is already the topic.\n- {窓|まど}を {開|あ}けて います means someone is opening the window (Lesson 14). {窓|まど}が {開|あ}いて います means the window is open, the same type as {結|けっ}{婚|こん}して います in Lesson 15.\n- Common verbs: {開|あ}きます, {閉|し}まります, つきます, {消|き}えます, {壊|こわ}れます, {割|わ}れます.'
+      },
       examples: [
-        { ja: '{窓|まど}が{割|わ}れています。', meaning: 'Cửa sổ bị vỡ.' },
-        { ja: '{電|でん}{気|き}がついています。', meaning: 'Đèn đang sáng.' },
+        {
+          ja: '{窓|まど}が{割|わ}れています。',
+          meaning: {
+            vi: 'Cửa sổ bị vỡ.',
+            en: 'The window is broken.'
+          }
+        },
+        {
+          ja: '{電|でん}{気|き}がついています。',
+          meaning: {
+            vi: 'Đèn đang sáng.',
+            en: 'The light is on.'
+          }
+        },
         {
           ja: '{会|かい}{議|ぎ}{室|しつ}のドアが{閉|し}まっています。',
-          meaning: 'Cửa phòng họp đang đóng.'
+          meaning: {
+            vi: 'Cửa phòng họp đang đóng.',
+            en: 'The meeting room door is closed.'
+          }
         },
-        { ja: 'このいすは{壊|こわ}れています。', meaning: 'Cái ghế này bị hỏng.' }
+        {
+          ja: 'このいすは{壊|こわ}れています。',
+          meaning: {
+            vi: 'Cái ghế này bị hỏng.',
+            en: 'This chair is broken.'
+          }
+        }
       ]
     },
     {
@@ -388,15 +636,24 @@ export const n4Lesson29: Lesson = {
       flashcardSentences: [
         {
           ja: '{電|でん}{車|しゃ}に{傘|かさ}を{忘|わす}れてしまいました。',
-          meaning: 'Tôi để quên ô trên tàu điện mất rồi.'
+          meaning: {
+            vi: 'Tôi để quên ô trên tàu điện mất rồi.',
+            en: 'Oh no, I left my umbrella on the train.'
+          }
         },
         {
           ja: 'レポートはもう{書|か}いてしまいました。',
-          meaning: 'Tôi đã viết xong bản báo cáo rồi.'
+          meaning: {
+            vi: 'Tôi đã viết xong bản báo cáo rồi.',
+            en: "I've already finished writing the report."
+          }
         },
         {
           ja: 'あしたまでにこの{本|ほん}を{読|よ}んでしまいます。',
-          meaning: 'Chậm nhất là ngày mai tôi sẽ đọc xong cuốn sách này.'
+          meaning: {
+            vi: 'Chậm nhất là ngày mai tôi sẽ đọc xong cuốn sách này.',
+            en: "I'll finish reading this book by tomorrow."
+          }
         }
       ],
       clozes: [
@@ -405,42 +662,68 @@ export const n4Lesson29: Lesson = {
           answer: 'しまいました',
           after: '。',
           distractors: ['しまいます', 'しまいません', 'しまいましょう'],
-          meaning: 'Tôi lỡ làm mất hộ chiếu rồi.'
+          meaning: {
+            vi: 'Tôi lỡ làm mất hộ chiếu rồi.',
+            en: "I've lost my passport, unfortunately."
+          }
         },
         {
           before: '{漢|かん}{字|じ}の{宿|しゅく}{題|だい}はもう',
           answer: 'やって',
           after: 'しまいました。',
           distractors: ['やりて', 'やった', 'やる'],
-          meaning: 'Bài tập chữ Hán thì tôi đã làm xong hết rồi.'
+          meaning: {
+            vi: 'Bài tập chữ Hán thì tôi đã làm xong hết rồi.',
+            en: "I've already finished all my kanji homework."
+          }
         },
         {
           before: '{昼|ひる}ごはんまでにレポートを{書|か}いて',
           answer: 'しまいます',
           after: '。',
           distractors: ['しまいました', 'います', 'あります'],
-          meaning: 'Trước bữa trưa, tôi sẽ viết xong báo cáo.'
+          meaning: {
+            vi: 'Trước bữa trưa, tôi sẽ viết xong báo cáo.',
+            en: "I'll finish writing the report by lunch."
+          }
         }
       ],
-      title: 'Hoàn thành hoặc tiếc nuối (V-てしまいました)',
-      explanation:
-        'V-て しまいます có hai nghĩa:\n- Làm xong hẳn, làm hết. V-て しまいました là đã xong hẳn, V-て しまいます là sẽ làm xong hẳn, hay đi với までに (bài 17). もう V ました (bài 7) chỉ nói đã làm rồi, còn mẫu này nhấn mạnh là xong hết, không còn gì.\n- Tiếc nuối, hoặc lỡ xảy ra ngoài ý muốn, giống "mất rồi", "lỡ". Nghĩa này thường dùng V-て しまいました.\nNghĩa nào thì nhìn vào việc được nói tới: làm bài tập là xong, đánh rơi ví là tiếc.\nKhi giải thích chuyện vừa xảy ra thì dùng V-て しまったんです (んです: bài 26).',
+      title: {
+        vi: 'Hoàn thành hoặc tiếc nuối (V-てしまいました)',
+        en: 'Completion or regret (V-てしまいました)'
+      },
+      explanation: {
+        vi: 'V-て しまいます có hai nghĩa:\n- Làm xong hẳn, làm hết. V-て しまいました là đã xong hẳn, V-て しまいます là sẽ làm xong hẳn, hay đi với までに (bài 17). もう V ました (bài 7) chỉ nói đã làm rồi, còn mẫu này nhấn mạnh là xong hết, không còn gì.\n- Tiếc nuối, hoặc lỡ xảy ra ngoài ý muốn, giống "mất rồi", "lỡ". Nghĩa này thường dùng V-て しまいました.\nNghĩa nào thì nhìn vào việc được nói tới: làm bài tập là xong, đánh rơi ví là tiếc.\nKhi giải thích chuyện vừa xảy ra thì dùng V-て しまったんです (んです: bài 26).',
+        en: 'V-て しまいます has two meanings:\n- To finish something completely. V-て しまいました means it is completely done, and V-て しまいます means you will get it completely done, often with までに (Lesson 17). もう V ました (Lesson 7) only says that you have already done it, while this pattern stresses that it is all finished, with nothing left.\n- Regret, or something that happened by accident, like "Oh no, I ..." or "I accidentally ..." in English. This meaning usually takes V-て しまいました.\nThe action itself tells you which meaning it is: doing homework is something you finish, and dropping your wallet is something you regret.\nTo explain what has just happened, use V-て しまったんです (んです: Lesson 26).'
+      },
       examples: [
         {
           ja: '{昼|ひる}ごはんまでにレポートを{書|か}いてしまいます。',
-          meaning: 'Trước bữa trưa, tôi sẽ viết xong báo cáo.'
+          meaning: {
+            vi: 'Trước bữa trưa, tôi sẽ viết xong báo cáo.',
+            en: "I'll finish writing the report by lunch."
+          }
         },
         {
           ja: '{持|も}って{来|き}たワインはみんなで{飲|の}んでしまいました。',
-          meaning: 'Chỗ rượu vang mang đến, mọi người uống hết rồi.'
+          meaning: {
+            vi: 'Chỗ rượu vang mang đến, mọi người uống hết rồi.',
+            en: 'We all finished off the wine that had been brought.'
+          }
         },
         {
           ja: '{漢|かん}{字|じ}の{宿|しゅく}{題|だい}はもうやってしまいました。',
-          meaning: 'Bài tập chữ Hán thì tôi đã làm xong hết rồi.'
+          meaning: {
+            vi: 'Bài tập chữ Hán thì tôi đã làm xong hết rồi.',
+            en: "I've already finished all my kanji homework."
+          }
         },
         {
           ja: '{電|でん}{車|しゃ}に{傘|かさ}を{忘|わす}れてしまいました。',
-          meaning: 'Tôi để quên ô trên tàu điện mất rồi.'
+          meaning: {
+            vi: 'Tôi để quên ô trên tàu điện mất rồi.',
+            en: 'Oh no, I left my umbrella on the train.'
+          }
         }
       ]
     },
@@ -449,7 +732,10 @@ export const n4Lesson29: Lesson = {
       flashcardSentences: [
         {
           ja: '{忘|わす}れ{物|もの}を{取|と}りに{事|じ}{務|む}{所|しょ}に{行|い}きます。',
-          meaning: 'Tôi đến văn phòng để lấy đồ bỏ quên.'
+          meaning: {
+            vi: 'Tôi đến văn phòng để lấy đồ bỏ quên.',
+            en: "I'm going to the office to pick up something I left behind."
+          }
         }
       ],
       clozes: [
@@ -458,48 +744,80 @@ export const n4Lesson29: Lesson = {
           answer: 'に',
           after: '{行|い}かないと。',
           distractors: ['で', 'を', 'が'],
-          meaning: 'Phải đến đồn cảnh sát ngay thôi.'
+          meaning: {
+            vi: 'Phải đến đồn cảnh sát ngay thôi.',
+            en: 'I have to go to the police box right away.'
+          }
         },
         {
           before: 'あした{友|とも}{達|だち}がうちに',
           answer: '{来|き}ます',
           after: '。',
           distractors: ['{行|い}きます', '{帰|かえ}ります', '{来|き}ました'],
-          meaning: 'Ngày mai bạn tôi đến nhà tôi.'
+          meaning: {
+            vi: 'Ngày mai bạn tôi đến nhà tôi.',
+            en: 'A friend is coming to my place tomorrow.'
+          }
         },
         {
           before: '{今|こん}{晩|ばん}は{早|はや}く{家|うち}',
           answer: 'に',
           after: '{帰|かえ}ります。',
           distractors: ['で', 'を', 'が'],
-          meaning: 'Tối nay tôi về nhà sớm.'
+          meaning: {
+            vi: 'Tối nay tôi về nhà sớm.',
+            en: "I'm going home early tonight."
+          }
         }
       ],
-      title: 'Đích đến với に',
-      explanation:
-        'Với {行|い}きます, {来|き}ます, {帰|かえ}ります, có thể dùng に thay cho へ để chỉ nơi đến. Hai cách nghĩa gần như nhau (へ: bài 5). Đừng nhầm với に chỉ mục đích ở bài 13 ({買|か}い{物|もの}に {行|い}きます: đi mua sắm).',
+      title: {
+        vi: 'Đích đến với に',
+        en: 'Destinations with に'
+      },
+      explanation: {
+        vi: 'Với {行|い}きます, {来|き}ます, {帰|かえ}ります, có thể dùng に thay cho へ để chỉ nơi đến. Hai cách nghĩa gần như nhau (へ: bài 5). Đừng nhầm với に chỉ mục đích ở bài 13 ({買|か}い{物|もの}に {行|い}きます: đi mua sắm).',
+        en: 'With {行|い}きます, {来|き}ます and {帰|かえ}ります, you can use に instead of へ to mark the destination. The two mean almost the same (へ: Lesson 5). Do not confuse it with the に of purpose in Lesson 13 ({買|か}い{物|もの}に {行|い}きます: to go shopping).'
+      },
       examples: [
         {
           ja: '{来|らい}{月|げつ}、{国|くに}に{帰|かえ}ります。',
-          meaning: 'Tháng sau tôi về nước.'
+          meaning: {
+            vi: 'Tháng sau tôi về nước.',
+            en: "I'm going back to my home country next month."
+          }
         },
         {
           ja: '{来|らい}{週|しゅう}、{友|とも}{達|だち}が{日|に}{本|ほん}に{来|き}ます。',
-          meaning: 'Tuần sau bạn tôi đến Nhật.'
+          meaning: {
+            vi: 'Tuần sau bạn tôi đến Nhật.',
+            en: 'A friend of mine is coming to Japan next week.'
+          }
         },
         {
           ja: '{財|さい}{布|ふ}を{落|お}としてしまったんです。',
-          meaning: 'Tôi đánh rơi ví mất rồi.',
+          meaning: {
+            vi: 'Tôi đánh rơi ví mất rồi.',
+            en: "I've lost my wallet."
+          },
 
           dialogueGroup: 'qa-3-29',
-          speaker: { name: 'トム', gender: 'male' }
+          speaker: {
+            name: 'トム',
+            gender: 'male'
+          }
         },
         {
           ja: 'すぐ{交|こう}{番|ばん}に{行|い}かないと。',
-          meaning: 'Phải đến đồn cảnh sát ngay thôi.',
+          meaning: {
+            vi: 'Phải đến đồn cảnh sát ngay thôi.',
+            en: 'I have to go to the police box right away.'
+          },
 
           dialogueGroup: 'qa-3-29',
-          speaker: { name: 'ユキ', gender: 'female' }
+          speaker: {
+            name: 'ユキ',
+            gender: 'female'
+          }
         }
       ]
     },
@@ -508,7 +826,10 @@ export const n4Lesson29: Lesson = {
       flashcardSentences: [
         {
           ja: 'それは{大|たい}{変|へん}ですね。',
-          meaning: 'Thế thì gay quá nhỉ. (đáp lại câu "Tôi đánh rơi ví rồi.")'
+          meaning: {
+            vi: 'Thế thì gay quá nhỉ. (đáp lại câu "Tôi đánh rơi ví rồi.")',
+            en: 'Oh no, that\'s terrible. (in reply to "I\'ve lost my wallet.")'
+          }
         }
       ],
       clozes: [
@@ -517,78 +838,137 @@ export const n4Lesson29: Lesson = {
           answer: 'それ',
           after: 'は{大|たい}{変|へん}ですね。」',
           distractors: ['その', 'そう', 'あれ'],
-          meaning: 'Tôi đánh rơi ví mất rồi. - Thế thì gay quá nhỉ.'
+          meaning: {
+            vi: 'Tôi đánh rơi ví mất rồi. - Thế thì gay quá nhỉ.',
+            en: "I've lost my wallet. - Oh no, that's terrible."
+          }
         },
         {
           before: '「{駅|えき}{員|いん}に{言|い}ってください。」「はい、',
           answer: 'そう',
           after: 'します。」',
           distractors: ['それ', 'その', 'ああ'],
-          meaning: 'Anh nói với nhân viên nhà ga đi. - Vâng, tôi sẽ làm vậy.'
+          meaning: {
+            vi: 'Anh nói với nhân viên nhà ga đi. - Vâng, tôi sẽ làm vậy.',
+            en: "Please tell the station attendant. - Yes, I'll do that."
+          }
         },
         {
           before: '「{駅|えき}の{前|まえ}に{新|あたら}しいパン{屋|や}ができましたよ。」「ああ、',
           answer: 'その',
           after: '{店|みせ}へはもう{行|い}きました。」',
           distractors: ['それ', 'そう', 'この'],
-          meaning: 'Trước ga mới mở một tiệm bánh mì đấy. - À, tiệm đó tôi đến rồi.'
+          meaning: {
+            vi: 'Trước ga mới mở một tiệm bánh mì đấy. - À, tiệm đó tôi đến rồi.',
+            en: "A new bakery has opened in front of the station. - Oh, I've already been to that place."
+          }
         }
       ],
-      title: 'Nhắc lại điều vừa nói (それ/その/そう)',
-      explanation:
-        'Ở bài 2, それ và その chỉ vật ở gần người nghe. Ở đây chúng chỉ điều vừa được nói tới, không cần nhìn thấy.\n- それ: cả điều người kia vừa nói (それは {大|たい}{変|へん}ですね).\n- その + danh từ: người, vật vừa được nhắc tới.\n- そう: thay cho việc vừa được nói tới. そう します là "tôi sẽ làm vậy", dùng để nhận lời khuyên, lời đề nghị.\nTrong văn viết, その chỉ điều đã nói ở câu trước.',
+      title: {
+        vi: 'Nhắc lại điều vừa nói (それ/その/そう)',
+        en: 'Referring to what was just said (それ/その/そう)'
+      },
+      explanation: {
+        vi: 'Ở bài 2, それ và その chỉ vật ở gần người nghe. Ở đây chúng chỉ điều vừa được nói tới, không cần nhìn thấy.\n- それ: cả điều người kia vừa nói (それは {大|たい}{変|へん}ですね).\n- その + danh từ: người, vật vừa được nhắc tới.\n- そう: thay cho việc vừa được nói tới. そう します là "tôi sẽ làm vậy", dùng để nhận lời khuyên, lời đề nghị.\nTrong văn viết, その chỉ điều đã nói ở câu trước.',
+        en: 'In Lesson 2, それ and その pointed to things near the listener. Here they point to what was just mentioned, and you do not need to see it.\n- それ: everything the other person just said (それは {大|たい}{変|へん}ですね).\n- その + noun: the person or thing just mentioned.\n- そう: stands for the action just mentioned. そう します means "I\'ll do that", and it is used to accept advice or a suggestion.\nIn writing, その refers to something in the sentence before.'
+      },
       examples: [
         {
           ja: '{先|せん}{週|しゅう}、{友|とも}{達|だち}に{会|あ}いました。その{友|とも}{達|だち}は{来|らい}{月|げつ}、イギリスへ{行|い}きます。',
-          meaning: 'Tuần trước tôi gặp một người bạn. Người bạn đó tháng sau sẽ đi Anh.'
+          meaning: {
+            vi: 'Tuần trước tôi gặp một người bạn. Người bạn đó tháng sau sẽ đi Anh.',
+            en: 'Last week I met a friend. That friend is going to the UK next month.'
+          }
         },
         {
           ja: 'パスポートを{無|な}くしてしまったんです。',
-          meaning: 'Tôi làm mất hộ chiếu rồi.',
+          meaning: {
+            vi: 'Tôi làm mất hộ chiếu rồi.',
+            en: "I've lost my passport."
+          },
 
           dialogueGroup: 'qa-1-29',
-          speaker: { name: 'マリア', gender: 'female' }
+          speaker: {
+            name: 'マリア',
+            gender: 'female'
+          }
         },
         {
           ja: 'それは{大|たい}{変|へん}ですね。',
-          meaning: 'Thế thì gay quá nhỉ.',
+          meaning: {
+            vi: 'Thế thì gay quá nhỉ.',
+            en: "Oh no, that's terrible."
+          },
 
           dialogueGroup: 'qa-1-29',
-          speaker: { name: '山田', gender: 'male' }
+          speaker: {
+            name: '山田',
+            gender: 'male'
+          }
         },
         {
           ja: '{熱|ねつ}がありますね。{早|はや}く{帰|かえ}って、{休|やす}んでください。',
-          meaning: 'Anh bị sốt rồi. Anh về sớm nghỉ đi.',
+          meaning: {
+            vi: 'Anh bị sốt rồi. Anh về sớm nghỉ đi.',
+            en: 'You have a fever. Please go home early and rest.'
+          },
 
           dialogueGroup: 'qa-0-29',
-          speaker: { name: '佐藤', gender: 'female' }
+          speaker: {
+            name: '佐藤',
+            gender: 'female'
+          }
         },
         {
           ja: 'ええ、そうします。',
-          meaning: 'Vâng, tôi sẽ làm vậy.',
+          meaning: {
+            vi: 'Vâng, tôi sẽ làm vậy.',
+            en: "Yes, I'll do that."
+          },
           dialogueGroup: 'qa-0-29',
-          speaker: { name: 'ミラー', gender: 'male' }
+          speaker: {
+            name: 'ミラー',
+            gender: 'male'
+          }
         },
         {
           ja: '{駅|えき}の{前|まえ}に{新|あたら}しいパン{屋|や}ができましたよ。',
-          meaning: 'Trước ga mới mở một tiệm bánh mì đấy.',
+          meaning: {
+            vi: 'Trước ga mới mở một tiệm bánh mì đấy.',
+            en: 'A new bakery has opened in front of the station.'
+          },
 
           dialogueGroup: 'qa-2-29',
-          speaker: { name: '林', gender: 'female' }
+          speaker: {
+            name: '林',
+            gender: 'female'
+          }
         },
         {
           ja: 'ああ、その{店|みせ}へはもう{行|い}きました。',
-          meaning: 'À, tiệm đó tôi đến rồi.',
+          meaning: {
+            vi: 'À, tiệm đó tôi đến rồi.',
+            en: "Oh, I've already been to that place."
+          },
 
           dialogueGroup: 'qa-2-29',
-          speaker: { name: '小川', gender: 'male' }
+          speaker: {
+            name: '小川',
+            gender: 'male'
+          }
         }
       ]
     },
     {
       pattern: 'ありました',
       flashcardSentences: [
-        { ja: 'あ、{眼|め}{鏡|がね}、ありました。', meaning: 'À, kính đây rồi.' }
+        {
+          ja: 'あ、{眼|め}{鏡|がね}、ありました。',
+          meaning: {
+            vi: 'À, kính đây rồi.',
+            en: 'Oh, here are my glasses.'
+          }
+        }
       ],
       clozes: [
         {
@@ -596,44 +976,80 @@ export const n4Lesson29: Lesson = {
           answer: 'ありました',
           after: 'よ。',
           distractors: ['いました', 'ありません', 'あります'],
-          meaning: 'Tìm thấy cái cặp rồi đấy.'
+          meaning: {
+            vi: 'Tìm thấy cái cặp rồi đấy.',
+            en: 'I found the bag.'
+          }
         },
         {
           before: '「{財|さい}{布|ふ}はありましたか？」「はい、{交|こう}{番|ばん}に',
           answer: 'ありました',
           after: '。」',
           distractors: ['いました', 'ありません', 'ありませんでした'],
-          meaning: 'Tìm thấy ví chưa? - Rồi, nó ở đồn cảnh sát.'
+          meaning: {
+            vi: 'Tìm thấy ví chưa? - Rồi, nó ở đồn cảnh sát.',
+            en: 'Did you find your wallet? - Yes, it was at the police box.'
+          }
         },
         {
           before: '「ミラーさんは？」「あ、あそこに',
           answer: 'いました',
           after: '。」',
           distractors: ['ありました', 'いましょう', 'いません'],
-          meaning: 'Anh Miller đâu rồi? - À, thấy rồi, anh ấy ở đằng kia.'
+          meaning: {
+            vi: 'Anh Miller đâu rồi? - À, thấy rồi, anh ấy ở đằng kia.',
+            en: "Where's Mr. Miller? - Oh, there he is, over there."
+          }
         }
       ],
-      title: 'Tìm thấy (ありました)',
-      explanation:
-        'ありました dùng khi vừa tìm thấy thứ đang tìm, không phải "đã có" trong quá khứ. Khác với あります (bài 10) chỉ nói là có. Tìm thấy người hay con vật thì dùng いました.',
-      examples: [{ ja: 'かばん、ありましたよ。', meaning: 'Tìm thấy cái cặp rồi đấy.' }],
+      title: {
+        vi: 'Tìm thấy (ありました)',
+        en: 'Finding something (ありました)'
+      },
+      explanation: {
+        vi: 'ありました dùng khi vừa tìm thấy thứ đang tìm, không phải "đã có" trong quá khứ. Khác với あります (bài 10) chỉ nói là có. Tìm thấy người hay con vật thì dùng いました.',
+        en: 'ありました is used when you have just found what you were looking for. Here it does not mean that something "was there" in the past. It is different from あります (Lesson 10), which only says that something is there. When you find a person or an animal, use いました.'
+      },
+      examples: [
+        {
+          ja: 'かばん、ありましたよ。',
+          meaning: {
+            vi: 'Tìm thấy cái cặp rồi đấy.',
+            en: 'I found the bag.'
+          }
+        }
+      ],
       answers: {
-        explanation:
-          'Hỏi "tìm thấy chưa" là ありましたか. Không tìm thấy thì nói いいえ、ありませんでした.',
+        explanation: {
+          vi: 'Hỏi "tìm thấy chưa" là ありましたか. Không tìm thấy thì nói いいえ、ありませんでした.',
+          en: 'To ask "Did you find it?", say ありましたか. If you did not find it, say いいえ、ありませんでした.'
+        },
         examples: [
           {
             ja: '{鍵|かぎ}はありましたか？',
-            meaning: 'Tìm thấy chìa khóa chưa?',
+            meaning: {
+              vi: 'Tìm thấy chìa khóa chưa?',
+              en: 'Did you find the key?'
+            },
 
             dialogueGroup: 'qa-4-29',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           },
           {
             ja: 'ええ、ポケットの{中|なか}にありました。',
-            meaning: 'Rồi, nó ở trong túi áo.',
+            meaning: {
+              vi: 'Rồi, nó ở trong túi áo.',
+              en: 'Yes, it was in my pocket.'
+            },
 
             dialogueGroup: 'qa-4-29',
-            speaker: { name: 'ミラー', gender: 'male' }
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -643,11 +1059,17 @@ export const n4Lesson29: Lesson = {
       flashcardSentences: [
         {
           ja: 'どこかで{会|あ}ったことがありますね。',
-          meaning: 'Chúng ta từng gặp nhau ở đâu đó rồi nhỉ.'
+          meaning: {
+            vi: 'Chúng ta từng gặp nhau ở đâu đó rồi nhỉ.',
+            en: "We've met somewhere before, haven't we?"
+          }
         },
         {
           ja: '{鍵|かぎ}をどこかに{置|お}いてしまいました。',
-          meaning: 'Tôi để chìa khóa ở đâu đó mất rồi.'
+          meaning: {
+            vi: 'Tôi để chìa khóa ở đâu đó mất rồi.',
+            en: "I've left my key somewhere."
+          }
         }
       ],
       clozes: [
@@ -656,51 +1078,83 @@ export const n4Lesson29: Lesson = {
           answer: 'どこかで',
           after: '{財|さい}{布|ふ}を{落|お}としてしまいました。',
           distractors: ['どこか', 'どこでも', 'どこで'],
-          meaning: 'Tôi đánh rơi ví ở đâu đó mất rồi.'
+          meaning: {
+            vi: 'Tôi đánh rơi ví ở đâu đó mất rồi.',
+            en: "I've dropped my wallet somewhere."
+          }
         },
         {
           before: '',
           answer: 'どこかに',
           after: '{電|でん}{話|わ}がありますか？',
           distractors: ['どこかで', 'どこにも', 'どこでも'],
-          meaning: 'Có chỗ nào có điện thoại không?'
+          meaning: {
+            vi: 'Có chỗ nào có điện thoại không?',
+            en: 'Is there a phone somewhere?'
+          }
         },
         {
           before: 'どこか',
           answer: 'で',
           after: '{休|やす}みましょう。',
           distractors: ['に', 'を', 'が'],
-          meaning: 'Chúng ta nghỉ ở đâu đó đi.'
+          meaning: {
+            vi: 'Chúng ta nghỉ ở đâu đó đi.',
+            en: "Let's take a rest somewhere."
+          }
         }
       ],
-      title: 'Ở đâu đó (どこかで/に)',
-      explanation:
-        'Ở bài 13, sau どこか và {何|なに}か có thể bỏ へ và を. Nhưng で và に thì phải giữ:\n- どこかで: nơi một việc xảy ra (đánh rơi, gặp, nghỉ).\n- どこかに: nơi có vật gì, hoặc nơi để, bỏ quên vật gì.',
+      title: {
+        vi: 'Ở đâu đó (どこかで/に)',
+        en: 'Somewhere (どこかで/に)'
+      },
+      explanation: {
+        vi: 'Ở bài 13, sau どこか và {何|なに}か có thể bỏ へ và を. Nhưng で và に thì phải giữ:\n- どこかで: nơi một việc xảy ra (đánh rơi, gặp, nghỉ).\n- どこかに: nơi có vật gì, hoặc nơi để, bỏ quên vật gì.',
+        en: 'In Lesson 13, you could leave out へ and を after どこか and {何|なに}か. But で and に must stay:\n- どこかで: the place where something happens (dropping something, meeting, resting).\n- どこかに: the place where something is, or where you put or leave something.'
+      },
       examples: [
         {
           ja: 'どこかで{財|さい}{布|ふ}を{落|お}としてしまいました。',
-          meaning: 'Tôi đánh rơi ví ở đâu đó mất rồi.'
+          meaning: {
+            vi: 'Tôi đánh rơi ví ở đâu đó mất rồi.',
+            en: "I've dropped my wallet somewhere."
+          }
         },
         {
           ja: '{鍵|かぎ}をどこかに{置|お}いてしまいました。',
-          meaning: 'Tôi để chìa khóa ở đâu đó mất rồi.'
+          meaning: {
+            vi: 'Tôi để chìa khóa ở đâu đó mất rồi.',
+            en: "I've left my key somewhere."
+          }
         }
       ],
       answers: {
         examples: [
           {
             ja: 'どこかに{電|でん}{話|わ}がありますか？',
-            meaning: 'Có chỗ nào có điện thoại không?',
+            meaning: {
+              vi: 'Có chỗ nào có điện thoại không?',
+              en: 'Is there a phone somewhere?'
+            },
 
             dialogueGroup: 'qa-5-29',
-            speaker: { name: 'トム', gender: 'male' }
+            speaker: {
+              name: 'トム',
+              gender: 'male'
+            }
           },
           {
             ja: 'ええ、{駅|えき}の{中|なか}にありますよ。',
-            meaning: 'Có, trong ga có đấy.',
+            meaning: {
+              vi: 'Có, trong ga có đấy.',
+              en: "Yes, there's one inside the station."
+            },
 
             dialogueGroup: 'qa-5-29',
-            speaker: { name: 'ユキ', gender: 'female' }
+            speaker: {
+              name: 'ユキ',
+              gender: 'female'
+            }
           }
         ]
       }

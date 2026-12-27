@@ -52,7 +52,19 @@ export function KanjiReadingsNote({ sx, collapsible = false }: KanjiReadingsNote
 
   if (!collapsible) {
     return (
-      <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }, ...overrides]}>
+      <Paper
+        elevation={0}
+        sx={[
+          subtleSurfaceSx,
+          {
+            p: {
+              xs: 2,
+              md: 2.5
+            }
+          },
+          ...overrides
+        ]}
+      >
         <Box sx={{ mb: 1 }}>{heading}</Box>
         {details}
       </Paper>
@@ -60,7 +72,19 @@ export function KanjiReadingsNote({ sx, collapsible = false }: KanjiReadingsNote
   }
 
   return (
-    <Paper elevation={0} sx={[subtleSurfaceSx, { p: { xs: 2, md: 2.5 } }, ...overrides]}>
+    <Paper
+      elevation={0}
+      sx={[
+        subtleSurfaceSx,
+        {
+          p: {
+            xs: 2,
+            md: 2.5
+          }
+        },
+        ...overrides
+      ]}
+    >
       <Box
         role="button"
         tabIndex={0}

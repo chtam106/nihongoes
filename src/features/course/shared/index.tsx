@@ -1,5 +1,6 @@
 'use client';
 
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { ResultScore } from '@/components/result-score';
 import { AppLink as RouterLink } from '@/components/app-link';
 import { Box, Button, Paper, Typography } from '@mui/material';
@@ -45,7 +46,7 @@ function practiceTitleKey(section: LessonPracticeSection): `course.${string}` {
  */
 export function LessonQuizHeader({ level, lesson, section }: LessonQuizHeaderProps) {
   const { t } = useTranslation();
-  const course = getCourse(level);
+  const course = getCourse(level, usePageLocale());
 
   return (
     <>
@@ -60,7 +61,10 @@ export function LessonQuizHeader({ level, lesson, section }: LessonQuizHeaderPro
       <PageBreadcrumb
         title={t(practiceTitleKey(section))}
         items={[
-          { label: `JLPT ${course.code}`, to: coursePath(level) },
+          {
+            label: `JLPT ${course.code}`,
+            to: coursePath(level)
+          },
           {
             label: t('course.lessonLabel', { number: lesson.number }),
             to: lessonPath(level, lesson.id)
@@ -123,7 +127,19 @@ export function ResultScreen({
         : t('course.resultKeepGoing');
 
   return (
-    <Paper elevation={0} sx={[elevatedSurfaceSx, { p: { xs: 3, md: 4 }, textAlign: 'center' }]}>
+    <Paper
+      elevation={0}
+      sx={[
+        elevatedSurfaceSx,
+        {
+          p: {
+            xs: 3,
+            md: 4
+          },
+          textAlign: 'center'
+        }
+      ]}
+    >
       <Heading scale="page" component="h2" gutterBottom>
         {t('course.resultTitle')}
       </Heading>

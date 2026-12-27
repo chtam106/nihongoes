@@ -118,7 +118,11 @@ describe('moving saved data', () => {
     const moved = moveReviewIds(store, newCardIdOf);
 
     expect(moved).toEqual({
-      cards: { 'n5:1:私': card(9), 'n5:17:持って行きます': card(7), 'kana:h:あ': card(2) },
+      cards: {
+        'n5:1:私': card(9),
+        'n5:17:持って行きます': card(7),
+        'kana:h:あ': card(2)
+      },
       newDay: 3,
       newCount: 4
     });
@@ -127,7 +131,13 @@ describe('moving saved data', () => {
 
   it('keeps the cards and order of a saved collection', () => {
     const store = sanitizeFlashcardStore({
-      overrides: [{ id: 'a', name: 'A', cards: ['1:0', 'kana:h:あ', '17:8', '1:0', '1:999'] }],
+      overrides: [
+        {
+          id: 'a',
+          name: 'A',
+          cards: ['1:0', 'kana:h:あ', '17:8', '1:0', '1:999']
+        }
+      ],
       hidden: []
     });
     const moved = moveCollectionIds(store, newCardIdOf);

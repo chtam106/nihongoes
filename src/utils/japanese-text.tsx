@@ -40,7 +40,10 @@ function collectRubyMatches(text: string, ruby: RubySegment[]): RubyMatch[] {
     const segment = ruby[rubyIndex];
 
     if (segment && text.startsWith(segment.base, position)) {
-      matches.push({ position, segment });
+      matches.push({
+        position,
+        segment
+      });
       position += segment.base.length;
       rubyIndex += 1;
       continue;
@@ -95,9 +98,15 @@ export function kanjiPartsToRuby(parts: KanjiReadingPart[]): { jp: string; ruby:
   const jp = parts.map((part) => part.text).join('');
   const ruby = parts
     .filter((part) => kanjiChar.test(part.text))
-    .map((part) => ({ base: part.text, reading: part.reading }));
+    .map((part) => ({
+      base: part.text,
+      reading: part.reading
+    }));
 
-  return { jp, ruby };
+  return {
+    jp,
+    ruby
+  };
 }
 
 /** Render a kanji example word with furigana derived from its parts. */

@@ -14,22 +14,22 @@ export type KanjiReadingPart = {
  * A kanji in an example word other than the card's own kanji (校 in 学校 on the
  * 学 card), with its own card meaning so a learner can look it up.
  */
-export type KanjiExampleKanji = {
+export type KanjiExampleKanji<T = string> = {
   char: string;
   /** Hán-Việt of the kanji (lowercase), when known. */
   hanViet?: string;
   /** The kanji's card meaning (`meaning` is `hán-việt - nghĩa`); missing for a kanji with no card. */
-  meaning?: string;
+  meaning?: T;
 };
 
 /** Kanji (char) to its Hán-Việt and card meaning, for the kanji a page's words use. */
-export type KanjiGlossMap = Record<string, KanjiExampleKanji>;
+export type KanjiGlossMap<T = string> = Record<string, KanjiExampleKanji<T>>;
 
 /** A sample word illustrating one of a kanji's readings. */
-export type KanjiExample = {
+export type KanjiExample<T = string> = {
   /** The word split into kanji/kana runs, each with its reading. */
   parts: KanjiReadingPart[];
-  meaning: string;
+  meaning: T;
   /**
    * Hán-Việt of the word (lowercase, one syllable per kanji, e.g. `nhất nguyệt`).
    * Leave it out in `lessons.ts`: `tracks.ts` fills it in from the kanji cards
@@ -40,7 +40,7 @@ export type KanjiExample = {
    * Every kanji of the word, the card's own included, in surface order without repeats. Leave it
    * out in `lessons.ts`: `tracks.ts` fills it in at load time (`han-viet.ts`).
    */
-  wordKanji?: KanjiExampleKanji[];
+  wordKanji?: KanjiExampleKanji<T>[];
 };
 
 /**
@@ -70,10 +70,10 @@ export type KanjiComponent =
   | KanjiRadicalComponent
   | (KanjiComponentBase & { role: Exclude<KanjiComponentRole, 'radical'> });
 
-export type KanjiEntry = {
+export type KanjiEntry<T = string> = {
   /** The kanji character itself, e.g. 一. */
   char: string;
-  meaning: string;
+  meaning: T;
   /** On'yomi readings, conventionally in katakana (e.g. イチ). */
   onyomi: string[];
   /** Kun'yomi readings in hiragana; okurigana is marked after a dot (e.g. ひと.つ). */
@@ -86,15 +86,15 @@ export type KanjiEntry = {
    */
   parts: KanjiComponent[];
   /** Optional memory aid, e.g. "person 亻 resting by a tree 木 = rest". Only set when there is a good one. */
-  mnemonic?: string;
+  mnemonic?: T;
   /** Optional usage note (reading caveats, common confusions, when to use which reading, etc.). */
-  note?: string;
-  examples: KanjiExample[];
+  note?: T;
+  examples: KanjiExample<T>[];
 };
 
-export type KanjiLesson = {
+export type KanjiLesson<T = string> = {
   id: string;
   number: number;
-  title: string;
-  kanji: KanjiEntry[];
+  title: T;
+  kanji: KanjiEntry<T>[];
 };

@@ -54,7 +54,13 @@ function ReferenceTableCellView({ cell }: ReferenceTableCellViewProps) {
 
   if (cell.label) {
     return (
-      <Typography variant="body1" sx={{ fontWeight: 700, fontVariantNumeric: 'tabular-nums' }}>
+      <Typography
+        variant="body1"
+        sx={{
+          fontWeight: 700,
+          fontVariantNumeric: 'tabular-nums'
+        }}
+      >
         {cell.label}
       </Typography>
     );
@@ -92,7 +98,13 @@ export function ReferenceTableSectionView({ section }: ReferenceTableSectionView
           }}
         >
           <Box component="thead">
-            <Box component="tr" sx={{ borderBottom: 1, borderColor: 'divider' }}>
+            <Box
+              component="tr"
+              sx={{
+                borderBottom: 1,
+                borderColor: 'divider'
+              }}
+            >
               {section.columns.map((label, index) => (
                 <Box
                   component="th"
@@ -115,9 +127,24 @@ export function ReferenceTableSectionView({ section }: ReferenceTableSectionView
           </Box>
           <Box component="tbody">
             {section.rows.map((row, rowIndex) => (
-              <Box component="tr" key={rowIndex} sx={{ borderBottom: 1, borderColor: 'divider' }}>
+              <Box
+                component="tr"
+                key={rowIndex}
+                sx={{
+                  borderBottom: 1,
+                  borderColor: 'divider'
+                }}
+              >
                 {row.map((cell, cellIndex) => (
-                  <Box component="td" key={cellIndex} sx={{ py: 1, px: 1.5, verticalAlign: 'top' }}>
+                  <Box
+                    component="td"
+                    key={cellIndex}
+                    sx={{
+                      py: 1,
+                      px: 1.5,
+                      verticalAlign: 'top'
+                    }}
+                  >
                     <ReferenceTableCellView cell={cell} />
                   </Box>
                 ))}

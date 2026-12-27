@@ -48,12 +48,30 @@ export function AppSettings() {
         open={Boolean(anchorEl)}
         anchorEl={anchorEl}
         onClose={handleClose}
-        anchorOrigin={{ vertical: 'bottom', horizontal: 'right' }}
-        transformOrigin={{ vertical: 'top', horizontal: 'right' }}
+        anchorOrigin={{
+          vertical: 'bottom',
+          horizontal: 'right'
+        }}
+        transformOrigin={{
+          vertical: 'top',
+          horizontal: 'right'
+        }}
       >
-        <Stack spacing={2} sx={{ p: 2, width: 304 }}>
+        <Stack
+          spacing={2}
+          sx={{
+            p: 2,
+            width: 304
+          }}
+        >
           {/* The title, with the reset button on the same line (per the user's choice). */}
-          <Stack direction="row" sx={{ alignItems: 'center', justifyContent: 'space-between' }}>
+          <Stack
+            direction="row"
+            sx={{
+              alignItems: 'center',
+              justifyContent: 'space-between'
+            }}
+          >
             <Typography variant="subtitle2" sx={{ fontWeight: 600 }}>
               {t('settings.title')}
             </Typography>
@@ -77,7 +95,13 @@ export function AppSettings() {
             </Button>
           </Stack>
 
-          <Stack spacing={0.5} sx={{ alignItems: 'flex-start', width: '100%' }}>
+          <Stack
+            spacing={0.5}
+            sx={{
+              alignItems: 'flex-start',
+              width: '100%'
+            }}
+          >
             <FormControlLabel
               sx={SWITCH_LABEL_SX}
               labelPlacement="start"
@@ -86,7 +110,10 @@ export function AppSettings() {
                   size="small"
                   checked={preferences.showTranslation}
                   onChange={(_event, checked) =>
-                    setPreferences({ ...preferences, showTranslation: checked })
+                    setPreferences({
+                      ...preferences,
+                      showTranslation: checked
+                    })
                   }
                 />
               }
@@ -103,7 +130,10 @@ export function AppSettings() {
                   size="small"
                   checked={preferences.showTranslationsByDefault}
                   onChange={(_event, checked) =>
-                    setPreferences({ ...preferences, showTranslationsByDefault: checked })
+                    setPreferences({
+                      ...preferences,
+                      showTranslationsByDefault: checked
+                    })
                   }
                 />
               }
@@ -117,7 +147,10 @@ export function AppSettings() {
                   size="small"
                   checked={preferences.showFurigana}
                   onChange={(_event, checked) =>
-                    setPreferences({ ...preferences, showFurigana: checked })
+                    setPreferences({
+                      ...preferences,
+                      showFurigana: checked
+                    })
                   }
                 />
               }
@@ -132,7 +165,10 @@ export function AppSettings() {
                   size="small"
                   checked={preferences.colorFurigana}
                   onChange={(_event, checked) =>
-                    setPreferences({ ...preferences, colorFurigana: checked })
+                    setPreferences({
+                      ...preferences,
+                      colorFurigana: checked
+                    })
                   }
                 />
               }
@@ -142,7 +178,13 @@ export function AppSettings() {
 
           <Divider />
 
-          <Stack spacing={0.5} sx={{ alignItems: 'flex-start', width: '100%' }}>
+          <Stack
+            spacing={0.5}
+            sx={{
+              alignItems: 'flex-start',
+              width: '100%'
+            }}
+          >
             <FormControlLabel
               sx={SWITCH_LABEL_SX}
               labelPlacement="start"
@@ -151,7 +193,10 @@ export function AppSettings() {
                   size="small"
                   checked={preferences.showScrollToTop}
                   onChange={(_event, checked) =>
-                    setPreferences({ ...preferences, showScrollToTop: checked })
+                    setPreferences({
+                      ...preferences,
+                      showScrollToTop: checked
+                    })
                   }
                 />
               }
@@ -165,7 +210,10 @@ export function AppSettings() {
                   size="small"
                   checked={preferences.showSectionNav}
                   onChange={(_event, checked) =>
-                    setPreferences({ ...preferences, showSectionNav: checked })
+                    setPreferences({
+                      ...preferences,
+                      showSectionNav: checked
+                    })
                   }
                 />
               }
@@ -175,7 +223,13 @@ export function AppSettings() {
 
           <Divider />
 
-          <Stack spacing={0.5} sx={{ alignItems: 'flex-start', width: '100%' }}>
+          <Stack
+            spacing={0.5}
+            sx={{
+              alignItems: 'flex-start',
+              width: '100%'
+            }}
+          >
             <FormControlLabel
               sx={SWITCH_LABEL_SX}
               labelPlacement="start"
@@ -184,7 +238,10 @@ export function AppSettings() {
                   size="small"
                   checked={preferences.showReviewReminder}
                   onChange={(_event, checked) =>
-                    setPreferences({ ...preferences, showReviewReminder: checked })
+                    setPreferences({
+                      ...preferences,
+                      showReviewReminder: checked
+                    })
                   }
                 />
               }
@@ -207,7 +264,10 @@ export function AppSettings() {
                         if (!checked) {
                           cancelSpeech();
                         }
-                        setPreferences({ ...preferences, allowTts: checked });
+                        setPreferences({
+                          ...preferences,
+                          allowTts: checked
+                        });
                       }}
                     />
                   }

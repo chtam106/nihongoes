@@ -36,51 +36,118 @@ describe('synced settings', () => {
   it('reads a setting saved before sync with an unknown time', () => {
     window.localStorage.setItem(FLASHCARD_AUTO_SPEAK_KEY, 'true');
 
-    expect(readLocalSettings()).toEqual({ [FLASHCARD_AUTO_SPEAK_KEY]: { value: 'true', at: 0 } });
+    expect(readLocalSettings()).toEqual({
+      [FLASHCARD_AUTO_SPEAK_KEY]: {
+        value: 'true',
+        at: 0
+      }
+    });
   });
 
   it('merges by the latest change, this browser winning a tie', () => {
     const merged = mergeSyncedSettings(
       {
-        a: { value: 'local', at: 5 },
-        b: { value: 'local', at: 1 },
-        c: { value: 'local', at: 0 },
-        d: { value: null, at: 0 }
+        a: {
+          value: 'local',
+          at: 5
+        },
+        b: {
+          value: 'local',
+          at: 1
+        },
+        c: {
+          value: 'local',
+          at: 0
+        },
+        d: {
+          value: null,
+          at: 0
+        }
       },
       {
-        a: { value: 'drive', at: 3 },
-        b: { value: 'drive', at: 4 },
-        c: { value: 'drive', at: 0 },
-        d: { value: 'drive', at: 0 },
-        e: { value: 'drive', at: 2 }
+        a: {
+          value: 'drive',
+          at: 3
+        },
+        b: {
+          value: 'drive',
+          at: 4
+        },
+        c: {
+          value: 'drive',
+          at: 0
+        },
+        d: {
+          value: 'drive',
+          at: 0
+        },
+        e: {
+          value: 'drive',
+          at: 2
+        }
       }
     );
 
     expect(merged).toEqual({
-      a: { value: 'local', at: 5 },
-      b: { value: 'drive', at: 4 },
-      c: { value: 'local', at: 0 },
-      d: { value: 'drive', at: 0 },
-      e: { value: 'drive', at: 2 }
+      a: {
+        value: 'local',
+        at: 5
+      },
+      b: {
+        value: 'drive',
+        at: 4
+      },
+      c: {
+        value: 'local',
+        at: 0
+      },
+      d: {
+        value: 'drive',
+        at: 0
+      },
+      e: {
+        value: 'drive',
+        at: 2
+      }
     });
   });
 
   it('drops unknown keys and bad values from the account copy', () => {
     expect(
       sanitizeSyncedSettings({
-        [FLASHCARD_AUTO_SPEAK_KEY]: { value: 'true', at: 'soon' },
-        [REVIEW_POOL_SIZE_KEY]: { value: 50, at: 1 },
-        NIHONGOES_VOICE: { value: 'x', at: 1 }
+        [FLASHCARD_AUTO_SPEAK_KEY]: {
+          value: 'true',
+          at: 'soon'
+        },
+        [REVIEW_POOL_SIZE_KEY]: {
+          value: 50,
+          at: 1
+        },
+        NIHONGOES_VOICE: {
+          value: 'x',
+          at: 1
+        }
       })
-    ).toEqual({ [FLASHCARD_AUTO_SPEAK_KEY]: { value: 'true', at: 0 } });
+    ).toEqual({
+      [FLASHCARD_AUTO_SPEAK_KEY]: {
+        value: 'true',
+        at: 0
+      }
+    });
   });
 
   it('writes account settings with their own change time', () => {
     window.localStorage.setItem(REVIEW_POOL_SIZE_KEY, '{"vocab":50}');
 
     const changed = writeLocalSettings({
-      [FLASHCARD_AUTO_SPEAK_KEY]: { value: 'true', at: 7 },
-      [REVIEW_POOL_SIZE_KEY]: { value: null, at: 8 }
+      [FLASHCARD_AUTO_SPEAK_KEY]: {
+        value: 'true',
+        at: 7
+      },
+      [REVIEW_POOL_SIZE_KEY]: {
+        value: null,
+        at: 8
+      }
     });
 
     expect(changed).toEqual([FLASHCARD_AUTO_SPEAK_KEY, REVIEW_POOL_SIZE_KEY]);

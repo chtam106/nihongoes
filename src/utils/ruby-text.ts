@@ -32,14 +32,20 @@ export function parseRubyText(markup: RubyText): ParsedRubyText {
 
   const ruby: RubySegment[] = [];
   const text = markup.replace(SEGMENT, (_match, base: string, reading: string) => {
-    ruby.push({ base, reading });
+    ruby.push({
+      base,
+      reading
+    });
     return base;
   });
   if (STRAY.test(text)) {
     throw new Error(`Malformed ruby markup: ${markup}`);
   }
 
-  const parsed = { text, ruby };
+  const parsed = {
+    text,
+    ruby
+  };
   cache.set(markup, parsed);
   return parsed;
 }
@@ -64,13 +70,23 @@ export function rubyReading(markup: RubyText): string {
 /** Plain text plus ruby, for components that take the two apart (`renderJapaneseText`). */
 export function rubyParts(markup: RubyText): { jp: string; ruby?: RubySegment[] } {
   const { text, ruby } = parseRubyText(markup);
-  return ruby.length ? { jp: text, ruby } : { jp: text };
+  return ruby.length
+    ? {
+        jp: text,
+        ruby
+      }
+    : { jp: text };
 }
 
 /** Plain text plus ruby as `{ text, ruby }` (`FuriganaText` props, quiz answers). */
 export function rubyTextParts(markup: RubyText): { text: string; ruby?: RubySegment[] } {
   const { text, ruby } = parseRubyText(markup);
-  return ruby.length ? { text, ruby } : { text };
+  return ruby.length
+    ? {
+        text,
+        ruby
+      }
+    : { text };
 }
 
 /** A vocab word's kana: its `reading` override, else spelled from the ruby. */

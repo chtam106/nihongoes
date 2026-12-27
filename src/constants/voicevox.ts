@@ -106,7 +106,10 @@ export function conversationVoices(
   const ids = [
     ...new Set([...lines.map((line) => line.speakerId), ...speakers.map((speaker) => speaker.id)])
   ];
-  const used: Record<Gender, number> = { female: 0, male: 0 };
+  const used: Record<Gender, number> = {
+    female: 0,
+    male: 0
+  };
   const voices = new Map<string, number>();
 
   for (const id of ids) {
@@ -127,7 +130,14 @@ export function conversationVoices(
 /** The voice of each line of a grammar mini dialogue, from who says it (`GrammarExample.speaker`). */
 export function miniDialogueVoices(lines: readonly Pick<GrammarExample, 'speaker'>[]): number[] {
   const speakers = lines.flatMap(({ speaker }) =>
-    speaker ? [{ id: speaker.name, ...speaker }] : []
+    speaker
+      ? [
+          {
+            id: speaker.name,
+            ...speaker
+          }
+        ]
+      : []
   );
   const voices = conversationVoices(
     speakers,

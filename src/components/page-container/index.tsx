@@ -20,7 +20,11 @@ export function PageContainer({ children, bottomGutter = false }: PageContainerP
     <Container
       maxWidth={false}
       sx={[
-        { width: '100%', maxWidth: 1200, mx: 'auto' },
+        {
+          width: '100%',
+          maxWidth: 1200,
+          mx: 'auto'
+        },
         bottomGutter &&
           ((theme) => ({
             paddingBottom: {

@@ -1,550 +1,1050 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson, ReferenceCompareRow } from '@/constants/courses/types.ts';
 
-const GRANDPARENT_ROWS: ReferenceCompareRow[] = [
+const GRANDPARENT_ROWS: ReferenceCompareRow<Bilingual>[] = [
   {
-    label: 'Ông',
+    label: {
+      vi: 'Ông',
+      en: 'Grandfather'
+    },
     words: [
-      { word: '{祖|そ}{父|ふ}', partOfSpeech: 'noun', meaning: 'ông của tôi' },
-      { word: 'おじいさん', partOfSpeech: 'noun', meaning: 'ông (của người khác), ông cụ' }
+      {
+        word: '{祖|そ}{父|ふ}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'ông của tôi',
+          en: 'my grandfather'
+        }
+      },
+      {
+        word: 'おじいさん',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'ông (của người khác), ông cụ',
+          en: "grandfather (someone else's), elderly man"
+        }
+      }
     ]
   },
   {
-    label: 'Bà',
+    label: {
+      vi: 'Bà',
+      en: 'Grandmother'
+    },
     words: [
-      { word: '{祖|そ}{母|ぼ}', partOfSpeech: 'noun', meaning: 'bà của tôi' },
-      { word: 'おばあさん', partOfSpeech: 'noun', meaning: 'bà (của người khác), bà cụ' }
+      {
+        word: '{祖|そ}{母|ぼ}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'bà của tôi',
+          en: 'my grandmother'
+        }
+      },
+      {
+        word: 'おばあさん',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'bà (của người khác), bà cụ',
+          en: "grandmother (someone else's), elderly woman"
+        }
+      }
     ]
   },
   {
-    label: 'Ông bà',
-    words: [{ word: '{祖|そ}{父|ふ}{母|ぼ}', partOfSpeech: 'noun', meaning: 'ông bà của tôi' }]
+    label: {
+      vi: 'Ông bà',
+      en: 'Grandparents'
+    },
+    words: [
+      {
+        word: '{祖|そ}{父|ふ}{母|ぼ}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'ông bà của tôi',
+          en: 'my grandparents'
+        }
+      }
+    ]
   }
 ];
 
 /** Taught in this lesson's vocabulary, so they are in the table but not in the block's `items`. */
-const PARENT_ROWS: ReferenceCompareRow[] = [
+const PARENT_ROWS: ReferenceCompareRow<Bilingual>[] = [
   {
-    label: 'Bố',
+    label: {
+      vi: 'Bố',
+      en: 'Father'
+    },
     words: [
-      { word: '{父|ちち}', partOfSpeech: 'noun', meaning: 'bố (khi nói về bố mình)' },
+      {
+        word: '{父|ちち}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'bố (khi nói về bố mình)',
+          en: 'father (when talking about your own)'
+        }
+      },
       {
         word: 'お{父|とう}さん',
         partOfSpeech: 'noun',
-        meaning: 'bố (bố người khác, hoặc khi gọi bố mình)'
+        meaning: {
+          vi: 'bố (bố người khác, hoặc khi gọi bố mình)',
+          en: "father (someone else's, or when speaking to your own)"
+        }
       }
     ]
   },
   {
-    label: 'Mẹ',
+    label: {
+      vi: 'Mẹ',
+      en: 'Mother'
+    },
     words: [
-      { word: '{母|はは}', partOfSpeech: 'noun', meaning: 'mẹ (khi nói về mẹ mình)' },
+      {
+        word: '{母|はは}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'mẹ (khi nói về mẹ mình)',
+          en: 'mother (when talking about your own)'
+        }
+      },
       {
         word: 'お{母|かあ}さん',
         partOfSpeech: 'noun',
-        meaning: 'mẹ (mẹ người khác, hoặc khi gọi mẹ mình)'
+        meaning: {
+          vi: 'mẹ (mẹ người khác, hoặc khi gọi mẹ mình)',
+          en: "mother (someone else's, or when speaking to your own)"
+        }
       }
     ]
   }
 ];
 
-const FAMILY_ROWS: ReferenceCompareRow[] = [
+const FAMILY_ROWS: ReferenceCompareRow<Bilingual>[] = [
   {
-    label: 'Bố mẹ',
+    label: {
+      vi: 'Bố mẹ',
+      en: 'Parents'
+    },
     words: [
-      { word: '{両|りょう}{親|しん}', partOfSpeech: 'noun', meaning: 'bố mẹ tôi' },
+      {
+        word: '{両|りょう}{親|しん}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'bố mẹ tôi',
+          en: 'my parents'
+        }
+      },
       {
         word: 'ご{両|りょう}{親|しん}',
         partOfSpeech: 'noun',
-        meaning: 'bố mẹ (của người khác)'
+        meaning: {
+          vi: 'bố mẹ (của người khác)',
+          en: "parents (someone else's)"
+        }
       }
     ]
   },
   {
-    label: 'Anh trai',
+    label: {
+      vi: 'Anh trai',
+      en: 'Older brother'
+    },
     words: [
-      { word: '{兄|あに}', partOfSpeech: 'noun', meaning: 'anh trai tôi' },
+      {
+        word: '{兄|あに}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'anh trai tôi',
+          en: 'my older brother'
+        }
+      },
       {
         word: 'お{兄|にい}さん',
         partOfSpeech: 'noun',
-        meaning: 'anh trai (của người khác)'
+        meaning: {
+          vi: 'anh trai (của người khác)',
+          en: "older brother (someone else's)"
+        }
       }
     ]
   },
   {
-    label: 'Chị gái',
+    label: {
+      vi: 'Chị gái',
+      en: 'Older sister'
+    },
     words: [
-      { word: '{姉|あね}', partOfSpeech: 'noun', meaning: 'chị gái tôi' },
-      { word: 'お{姉|ねえ}さん', partOfSpeech: 'noun', meaning: 'chị gái (của người khác)' }
+      {
+        word: '{姉|あね}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'chị gái tôi',
+          en: 'my older sister'
+        }
+      },
+      {
+        word: 'お{姉|ねえ}さん',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'chị gái (của người khác)',
+          en: "older sister (someone else's)"
+        }
+      }
     ]
   },
   {
-    label: 'Em trai',
+    label: {
+      vi: 'Em trai',
+      en: 'Younger brother'
+    },
     words: [
-      { word: '{弟|おとうと}', partOfSpeech: 'noun', meaning: 'em trai tôi' },
+      {
+        word: '{弟|おとうと}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'em trai tôi',
+          en: 'my younger brother'
+        }
+      },
       {
         word: '{弟|おとうと}さん',
         partOfSpeech: 'noun',
-        meaning: 'em trai (của người khác)'
+        meaning: {
+          vi: 'em trai (của người khác)',
+          en: "younger brother (someone else's)"
+        }
       }
     ]
   },
   {
-    label: 'Em gái',
+    label: {
+      vi: 'Em gái',
+      en: 'Younger sister'
+    },
     words: [
-      { word: '{妹|いもうと}', partOfSpeech: 'noun', meaning: 'em gái tôi' },
+      {
+        word: '{妹|いもうと}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'em gái tôi',
+          en: 'my younger sister'
+        }
+      },
       {
         word: '{妹|いもうと}さん',
         partOfSpeech: 'noun',
-        meaning: 'em gái (của người khác)'
+        meaning: {
+          vi: 'em gái (của người khác)',
+          en: "younger sister (someone else's)"
+        }
       }
     ]
   },
   {
-    label: 'Anh chị em',
+    label: {
+      vi: 'Anh chị em',
+      en: 'Brothers and sisters'
+    },
     words: [
-      { word: '{兄|きょう}{弟|だい}', partOfSpeech: 'noun', meaning: 'anh chị em tôi' },
+      {
+        word: '{兄|きょう}{弟|だい}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'anh chị em tôi',
+          en: 'my brothers and sisters'
+        }
+      },
       {
         word: 'ご{兄|きょう}{弟|だい}',
         partOfSpeech: 'noun',
-        meaning: 'anh chị em (của người khác)'
+        meaning: {
+          vi: 'anh chị em (của người khác)',
+          en: "brothers and sisters (someone else's)"
+        }
       }
     ]
   },
   {
-    label: 'Chồng',
+    label: {
+      vi: 'Chồng',
+      en: 'Husband'
+    },
     words: [
-      { word: '{夫|おっと}', partOfSpeech: 'noun', meaning: 'chồng tôi' },
+      {
+        word: '{夫|おっと}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'chồng tôi',
+          en: 'my husband'
+        }
+      },
       {
         word: 'ご{主|しゅ}{人|じん}',
         partOfSpeech: 'noun',
-        meaning: 'chồng (của người khác)'
+        meaning: {
+          vi: 'chồng (của người khác)',
+          en: "husband (someone else's)"
+        }
       }
     ]
   },
   {
-    label: 'Vợ',
+    label: {
+      vi: 'Vợ',
+      en: 'Wife'
+    },
     words: [
-      { word: '{妻|つま}', partOfSpeech: 'noun', meaning: 'vợ tôi' },
-      { word: '{奥|おく}さん', partOfSpeech: 'noun', meaning: 'vợ (của người khác)' }
+      {
+        word: '{妻|つま}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'vợ tôi',
+          en: 'my wife'
+        }
+      },
+      {
+        word: '{奥|おく}さん',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'vợ (của người khác)',
+          en: "wife (someone else's)"
+        }
+      }
     ]
   },
   {
-    label: 'Vợ chồng',
+    label: {
+      vi: 'Vợ chồng',
+      en: 'Married couple'
+    },
     words: [
-      { word: '{夫|ふう}{婦|ふ}', partOfSpeech: 'noun', meaning: 'vợ chồng' },
+      {
+        word: '{夫|ふう}{婦|ふ}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'vợ chồng',
+          en: 'married couple'
+        }
+      },
       {
         word: 'ご{夫|ふう}{婦|ふ}',
         partOfSpeech: 'noun',
-        meaning: 'vợ chồng (của người khác)'
+        meaning: {
+          vi: 'vợ chồng (của người khác)',
+          en: "married couple (someone else's family)"
+        }
       }
     ]
   },
   {
-    label: 'Con trai',
+    label: {
+      vi: 'Con trai',
+      en: 'Son'
+    },
     words: [
-      { word: '{息|むす}{子|こ}', partOfSpeech: 'noun', meaning: 'con trai tôi' },
+      {
+        word: '{息|むす}{子|こ}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'con trai tôi',
+          en: 'my son'
+        }
+      },
       {
         word: '{息|むす}{子|こ}さん',
         partOfSpeech: 'noun',
-        meaning: 'con trai (của người khác)'
+        meaning: {
+          vi: 'con trai (của người khác)',
+          en: "son (someone else's)"
+        }
       }
     ]
   },
   {
-    label: 'Con gái',
+    label: {
+      vi: 'Con gái',
+      en: 'Daughter'
+    },
     words: [
-      { word: '{娘|むすめ}', partOfSpeech: 'noun', meaning: 'con gái tôi' },
-      { word: '{娘|むすめ}さん', partOfSpeech: 'noun', meaning: 'con gái (của người khác)' }
+      {
+        word: '{娘|むすめ}',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'con gái tôi',
+          en: 'my daughter'
+        }
+      },
+      {
+        word: '{娘|むすめ}さん',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'con gái (của người khác)',
+          en: "daughter (someone else's)"
+        }
+      }
     ]
   },
   {
-    label: 'Con',
+    label: {
+      vi: 'Con',
+      en: 'Children'
+    },
     words: [
-      { word: '{子|こ}ども', partOfSpeech: 'noun', meaning: 'con của tôi' },
-      { word: 'お{子|こ}さん', partOfSpeech: 'noun', meaning: 'con (của người khác)' }
+      {
+        word: '{子|こ}ども',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'con của tôi',
+          en: 'my child, my children'
+        }
+      },
+      {
+        word: 'お{子|こ}さん',
+        partOfSpeech: 'noun',
+        meaning: {
+          vi: 'con (của người khác)',
+          en: "child, children (someone else's)"
+        }
+      }
     ]
   }
 ];
 
 /** Minna no Nihongo Shokyu I - Lesson 7 (tools with で, giving and receiving, もう). */
-export const n5Lesson7: Lesson = {
+export const n5Lesson7: Lesson<Bilingual> = {
   id: 'lesson-7',
   number: 7,
-  title: 'Tôi được một người bạn tặng quà',
-  focus: 'Nói mình dùng gì để làm một việc, tặng ai hoặc được ai tặng, và việc nào đã xong.',
+  title: {
+    vi: 'Tôi được một người bạn tặng quà',
+    en: 'I got a present from a friend'
+  },
+  focus: {
+    vi: 'Nói mình dùng gì để làm một việc, tặng ai hoặc được ai tặng, và việc nào đã xong.',
+    en: 'Say what you use to do something, who you give things to or get them from, and what is already done.'
+  },
   vocab: [
     {
       word: '{切|き}ります',
       partOfSpeech: 'verb',
-      meaning: 'cắt'
+      meaning: {
+        vi: 'cắt',
+        en: 'to cut'
+      }
     },
     {
       word: '{送|おく}ります',
       partOfSpeech: 'verb',
-      meaning: 'gửi (đồ, email, tiền cho ai)'
+      meaning: {
+        vi: 'gửi (đồ, email, tiền cho ai)',
+        en: 'to send (things, emails, money to someone)'
+      }
     },
     {
       word: 'あげます',
       partOfSpeech: 'verb',
-      meaning: 'cho, tặng (tôi cho người khác, hoặc người này cho người kia)'
+      meaning: {
+        vi: 'cho, tặng (tôi cho người khác, hoặc người này cho người kia)',
+        en: 'to give (I give to someone else, or one person gives to another)'
+      }
     },
     {
       word: 'もらいます',
       partOfSpeech: 'verb',
-      meaning: 'nhận'
+      meaning: {
+        vi: 'nhận',
+        en: 'to receive, to get'
+      }
     },
     {
       word: '{貸|か}します',
       partOfSpeech: 'verb',
-      meaning: 'cho mượn, cho vay'
+      meaning: {
+        vi: 'cho mượn, cho vay',
+        en: 'to lend'
+      }
     },
     {
       word: '{借|か}ります',
       partOfSpeech: 'verb',
-      meaning: 'mượn, vay, thuê (nhà, xe)'
+      meaning: {
+        vi: 'mượn, vay, thuê (nhà, xe)',
+        en: 'to borrow, to rent (a house, a car)'
+      }
     },
     {
       word: '{教|おし}えます',
       partOfSpeech: 'verb',
-      meaning: 'dạy'
+      meaning: {
+        vi: 'dạy',
+        en: 'to teach'
+      }
     },
     {
       word: '{習|なら}います',
       partOfSpeech: 'verb',
-      meaning: 'học (có người dạy: học đàn, học tiếng Nhật với thầy)'
+      meaning: {
+        vi: 'học (có người dạy: học đàn, học tiếng Nhật với thầy)',
+        en: 'to learn (from someone: an instrument, Japanese from a teacher)'
+      }
     },
     {
       word: 'かけます',
       partOfSpeech: 'verb',
-      meaning: 'gọi (でんわを ～: gọi điện thoại)'
+      meaning: {
+        vi: 'gọi (でんわを ～: gọi điện thoại)',
+        en: 'to make a call (でんわを ～: to make a phone call)'
+      }
     },
     {
       word: '{手|て}',
       partOfSpeech: 'noun',
-      meaning: 'tay'
+      meaning: {
+        vi: 'tay',
+        en: 'hand'
+      }
     },
     {
       word: 'はし',
       partOfSpeech: 'noun',
-      meaning: 'đũa'
+      meaning: {
+        vi: 'đũa',
+        en: 'chopsticks'
+      }
     },
     {
       word: 'スプーン',
       partOfSpeech: 'noun',
-      meaning: 'spoon - thìa'
+      meaning: {
+        vi: 'spoon - thìa',
+        en: 'spoon'
+      }
     },
     {
       word: 'ナイフ',
       partOfSpeech: 'noun',
-      meaning: 'knife - dao'
+      meaning: {
+        vi: 'knife - dao',
+        en: 'knife'
+      }
     },
     {
       word: 'フォーク',
       partOfSpeech: 'noun',
-      meaning: 'fork - dĩa, nĩa'
+      meaning: {
+        vi: 'fork - dĩa, nĩa',
+        en: 'fork'
+      }
     },
     {
       word: 'はさみ',
       partOfSpeech: 'noun',
-      meaning: 'cái kéo, cây kéo'
+      meaning: {
+        vi: 'cái kéo, cây kéo',
+        en: 'scissors'
+      }
     },
     {
       word: 'パソコン',
       partOfSpeech: 'noun',
-      meaning: 'personal computer - máy tính cá nhân'
+      meaning: {
+        vi: 'personal computer - máy tính cá nhân',
+        en: 'personal computer, PC'
+      }
     },
     {
       word: 'ケータイ',
       partOfSpeech: 'noun',
-      meaning: 'điện thoại di động'
+      meaning: {
+        vi: 'điện thoại di động',
+        en: 'mobile phone'
+      }
     },
     {
       word: 'メール',
       partOfSpeech: 'noun',
-      meaning: 'mail - thư điện tử, email'
+      meaning: {
+        vi: 'mail - thư điện tử, email',
+        en: 'email'
+      }
     },
     {
       word: '{年|ねん}{賀|が}{状|じょう}',
       partOfSpeech: 'noun',
-      meaning: 'thiếp mừng năm mới'
+      meaning: {
+        vi: 'thiếp mừng năm mới',
+        en: "New Year's card"
+      }
     },
     {
       word: 'パンチ',
       partOfSpeech: 'noun',
-      meaning: 'punch - cái bấm lỗ giấy'
+      meaning: {
+        vi: 'punch - cái bấm lỗ giấy',
+        en: 'hole punch'
+      }
     },
     {
       word: 'ホッチキス',
       partOfSpeech: 'noun',
-      meaning: 'cái dập ghim'
+      meaning: {
+        vi: 'cái dập ghim',
+        en: 'stapler'
+      }
     },
     {
       word: 'セロテープ',
       partOfSpeech: 'noun',
-      meaning: 'cellophane tape - băng dính'
+      meaning: {
+        vi: 'cellophane tape - băng dính',
+        en: 'adhesive tape'
+      }
     },
     {
       word: '{消|け}しゴム',
       partOfSpeech: 'noun',
-      meaning: 'cái tẩy, cục tẩy'
+      meaning: {
+        vi: 'cái tẩy, cục tẩy',
+        en: 'eraser'
+      }
     },
     {
       word: '{紙|かみ}',
       partOfSpeech: 'noun',
-      meaning: 'giấy'
+      meaning: {
+        vi: 'giấy',
+        en: 'paper'
+      }
     },
     {
       word: '{花|はな}',
       partOfSpeech: 'noun',
-      meaning: 'hoa'
+      meaning: {
+        vi: 'hoa',
+        en: 'flower'
+      }
     },
     {
       word: 'シャツ',
       partOfSpeech: 'noun',
-      meaning: 'shirt - áo sơ mi'
+      meaning: {
+        vi: 'shirt - áo sơ mi',
+        en: 'shirt'
+      }
     },
     {
       word: 'プレゼント',
       partOfSpeech: 'noun',
-      meaning: 'present - quà tặng, tặng phẩm'
+      meaning: {
+        vi: 'present - quà tặng, tặng phẩm',
+        en: 'present, gift'
+      }
     },
     {
       word: '{荷|に}{物|もつ}',
       partOfSpeech: 'noun',
-      meaning: 'hành lý, kiện hàng'
+      meaning: {
+        vi: 'hành lý, kiện hàng',
+        en: 'luggage, package'
+      }
     },
     {
       word: 'お{金|かね}',
       partOfSpeech: 'noun',
-      meaning: 'tiền'
+      meaning: {
+        vi: 'tiền',
+        en: 'money'
+      }
     },
     {
       word: '{切|きっ}{符|ぷ}',
       partOfSpeech: 'noun',
-      meaning: 'vé tàu xe'
+      meaning: {
+        vi: 'vé tàu xe',
+        en: 'ticket (for a train, a bus, ...)'
+      }
     },
     {
       word: 'クリスマス',
       partOfSpeech: 'noun',
-      meaning: 'Christmas - Giáng sinh'
+      meaning: {
+        vi: 'Christmas - Giáng sinh',
+        en: 'Christmas'
+      }
     },
     {
       word: '{父|ちち}',
       partOfSpeech: 'noun',
-      meaning: 'bố (khi nói về bố mình)'
+      meaning: {
+        vi: 'bố (khi nói về bố mình)',
+        en: 'father (when talking about your own)'
+      }
     },
     {
       word: '{母|はは}',
       partOfSpeech: 'noun',
-      meaning: 'mẹ (khi nói về mẹ mình)'
+      meaning: {
+        vi: 'mẹ (khi nói về mẹ mình)',
+        en: 'mother (when talking about your own)'
+      }
     },
     {
       word: 'お{父|とう}さん',
       partOfSpeech: 'noun',
-      meaning: 'bố (bố người khác, hoặc khi gọi bố mình)'
+      meaning: {
+        vi: 'bố (bố người khác, hoặc khi gọi bố mình)',
+        en: "father (someone else's, or when speaking to your own)"
+      }
     },
     {
       word: 'お{母|かあ}さん',
       partOfSpeech: 'noun',
-      meaning: 'mẹ (mẹ người khác, hoặc khi gọi mẹ mình)'
+      meaning: {
+        vi: 'mẹ (mẹ người khác, hoặc khi gọi mẹ mình)',
+        en: "mother (someone else's, or when speaking to your own)"
+      }
     },
     {
       word: 'もう',
       partOfSpeech: 'adverb',
-      meaning: 'đã, rồi'
+      meaning: {
+        vi: 'đã, rồi',
+        en: 'already'
+      }
     },
     {
       word: 'まだ',
       partOfSpeech: 'adverb',
-      meaning: 'vẫn chưa'
+      meaning: {
+        vi: 'vẫn chưa',
+        en: 'not yet'
+      }
     },
     {
       word: 'これから',
       partOfSpeech: 'adverb',
-      meaning: 'từ giờ, bây giờ (sắp làm gì)'
+      meaning: {
+        vi: 'từ giờ, bây giờ (sắp làm gì)',
+        en: 'from now on, now (about to do something)'
+      }
     }
   ],
   phrases: [
     {
       word: 'すてきですね。',
       partOfSpeech: 'expression',
-      meaning: 'Đẹp quá nhỉ. (khen đồ vật, ảnh)'
+      meaning: {
+        vi: 'Đẹp quá nhỉ. (khen đồ vật, ảnh)',
+        en: 'How lovely! (praising a thing or a photo)'
+      }
     },
     {
       word: 'いらっしゃい。',
       partOfSpeech: 'expression',
-      meaning: 'Chào mừng anh/chị đến chơi.'
+      meaning: {
+        vi: 'Chào mừng anh/chị đến chơi.',
+        en: 'Welcome. (greeting a visitor to your home)'
+      }
     },
     {
       word: 'どうぞお{上|あ}がりください。',
       partOfSpeech: 'expression',
-      meaning: 'Mời anh/chị vào.'
+      meaning: {
+        vi: 'Mời anh/chị vào.',
+        en: 'Please come in.'
+      }
     },
     {
       word: '{失|しつ}{礼|れい}します。',
       partOfSpeech: 'expression',
-      meaning: 'Tôi xin phép vào ạ. (khi bước vào nhà người khác)'
+      meaning: {
+        vi: 'Tôi xin phép vào ạ. (khi bước vào nhà người khác)',
+        en: "Excuse me. (said when entering someone else's home)"
+      }
     },
     {
       word: 'いかがですか？',
       partOfSpeech: 'expression',
-      meaning: 'Anh/Chị dùng ~ nhé?'
+      meaning: {
+        vi: 'Anh/Chị dùng ~ nhé?',
+        en: 'Would you like some ~?'
+      }
     },
     {
       word: 'いただきます。',
       partOfSpeech: 'expression',
-      meaning: 'Tôi xin phép dùng ạ. (nói trước khi ăn hoặc uống)'
+      meaning: {
+        vi: 'Tôi xin phép dùng ạ. (nói trước khi ăn hoặc uống)',
+        en: "Thank you, I'll have some. (said before eating or drinking)"
+      }
     },
     {
       word: 'ごちそうさまでした。',
       partOfSpeech: 'expression',
-      meaning: 'Cảm ơn vì bữa ăn ngon. (nói sau khi ăn xong)'
+      meaning: {
+        vi: 'Cảm ơn vì bữa ăn ngon. (nói sau khi ăn xong)',
+        en: 'Thank you for the meal. (said after eating)'
+      }
     }
   ],
   conversation: [
     {
       id: 'conv-lesson7-visiting-a-home',
-      title: 'Đến thăm nhà',
+      title: {
+        vi: 'Đến thăm nhà',
+        en: 'Visiting a home'
+      },
       speakers: [
-        { id: 'yuki', name: 'ユキ', gender: 'female' },
-        { id: 'tom', name: 'トム', gender: 'male' }
+        {
+          id: 'yuki',
+          name: 'ユキ',
+          gender: 'female'
+        },
+        {
+          id: 'tom',
+          name: 'トム',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'yuki',
           ja: 'いらっしゃい。どうぞお{上|あ}がりください。',
-          meaning: 'Chào mừng bạn đến chơi. Mời bạn vào.'
+          meaning: {
+            vi: 'Chào mừng bạn đến chơi. Mời bạn vào.',
+            en: 'Welcome. Please come in.'
+          }
         },
         {
           speakerId: 'tom',
           ja: '{失|しつ}{礼|れい}します。これ、{京|きょう}{都|と}のお{土|み}{産|やげ}です。どうぞ。',
-          meaning: 'Tôi xin phép vào ạ. Đây là quà Kyoto, tặng bạn.'
+          meaning: {
+            vi: 'Tôi xin phép vào ạ. Đây là quà Kyoto, tặng bạn.',
+            en: "Thank you, excuse me. This is a souvenir from Kyoto. It's for you."
+          }
         },
         {
           speakerId: 'yuki',
           ja: 'ありがとうございます。お{茶|ちゃ}はいかがですか？',
-          meaning: 'Cảm ơn bạn. Bạn dùng trà nhé?'
+          meaning: {
+            vi: 'Cảm ơn bạn. Bạn dùng trà nhé?',
+            en: 'Thank you. Would you like some tea?'
+          }
         },
         {
           speakerId: 'tom',
           ja: 'ええ、いただきます。',
-          meaning: 'Vâng, cho tôi xin.'
+          meaning: {
+            vi: 'Vâng, cho tôi xin.',
+            en: 'Yes, please.'
+          }
         },
-        { speakerId: 'yuki', ja: 'どうぞ。', meaning: 'Mời bạn.' },
+        {
+          speakerId: 'yuki',
+          ja: 'どうぞ。',
+          meaning: {
+            vi: 'Mời bạn.',
+            en: 'Here you are.'
+          }
+        },
         {
           speakerId: 'tom',
           ja: 'ごちそうさまでした。',
-          meaning: 'Cảm ơn bạn, trà ngon lắm.'
+          meaning: {
+            vi: 'Cảm ơn bạn, trà ngon lắm.',
+            en: 'Thank you, the tea was very good.'
+          }
         }
       ]
     },
     {
       id: 'conv-lesson7-a-present',
-      title: 'Món quà',
+      title: {
+        vi: 'Món quà',
+        en: 'A present'
+      },
       speakers: [
-        { id: 'mai', name: 'マイ', gender: 'female' },
-        { id: 'alex', name: 'アレックス', gender: 'male' }
+        {
+          id: 'mai',
+          name: 'マイ',
+          gender: 'female'
+        },
+        {
+          id: 'alex',
+          name: 'アレックス',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'mai',
           ja: 'そのシャツ、すてきですね。',
-          meaning: 'Cái áo sơ mi đó đẹp nhỉ.'
+          meaning: {
+            vi: 'Cái áo sơ mi đó đẹp nhỉ.',
+            en: 'That shirt is lovely.'
+          }
         },
         {
           speakerId: 'alex',
           ja: '{母|はは}にもらいました。',
-          meaning: 'Mẹ tôi cho đấy.'
+          meaning: {
+            vi: 'Mẹ tôi cho đấy.',
+            en: 'I got it from my mother.'
+          }
         },
         {
           speakerId: 'mai',
           ja: 'そうですか。いいですね。',
-          meaning: 'Vậy à. Thích nhỉ.'
+          meaning: {
+            vi: 'Vậy à. Thích nhỉ.',
+            en: 'Oh, really? How nice.'
+          }
         },
         {
           speakerId: 'alex',
           ja: 'クリスマスのプレゼントです。',
-          meaning: 'Đó là quà Giáng sinh.'
+          meaning: {
+            vi: 'Đó là quà Giáng sinh.',
+            en: 'It was a Christmas present.'
+          }
         },
         {
           speakerId: 'mai',
           ja: 'アレックスさんはお{母|かあ}さんに{何|なに}をあげましたか？',
-          meaning: 'Thế Alex tặng mẹ gì?'
+          meaning: {
+            vi: 'Thế Alex tặng mẹ gì?',
+            en: 'And what did you give your mother, Alex?'
+          }
         },
         {
           speakerId: 'alex',
           ja: 'かばんをあげました。',
-          meaning: 'Tôi tặng mẹ một cái túi xách.'
+          meaning: {
+            vi: 'Tôi tặng mẹ một cái túi xách.',
+            en: 'I gave her a bag.'
+          }
         }
       ]
     },
     {
       id: 'conv-lesson7-new-year-card',
-      title: 'Thiếp mừng năm mới',
+      title: {
+        vi: 'Thiếp mừng năm mới',
+        en: "New Year's cards"
+      },
       speakers: [
-        { id: 'tom', name: 'トム', gender: 'male' },
-        { id: 'yuki', name: 'ユキ', gender: 'female' }
+        {
+          id: 'tom',
+          name: 'トム',
+          gender: 'male'
+        },
+        {
+          id: 'yuki',
+          name: 'ユキ',
+          gender: 'female'
+        }
       ],
       lines: [
         {
           speakerId: 'tom',
           ja: 'ユキさん、これは{日|に}{本|ほん}{語|ご}で{何|なん}ですか？',
-          meaning: 'Yuki, cái này tiếng Nhật gọi là gì?'
+          meaning: {
+            vi: 'Yuki, cái này tiếng Nhật gọi là gì?',
+            en: 'Yuki, what is this called in Japanese?'
+          }
         },
         {
           speakerId: 'yuki',
           ja: '「{年|ねん}{賀|が}{状|じょう}」です。',
-          meaning: 'Là "nengajo", thiếp mừng năm mới.'
+          meaning: {
+            vi: 'Là "nengajo", thiếp mừng năm mới.',
+            en: 'It\'s a "nengajo", a New Year\'s card.'
+          }
         },
         {
           speakerId: 'tom',
           ja: 'すてきですね。この{写|しゃ}{真|しん}は{何|なん}で{撮|と}りましたか？',
-          meaning: 'Đẹp nhỉ. Ảnh này bạn chụp bằng gì?'
+          meaning: {
+            vi: 'Đẹp nhỉ. Ảnh này bạn chụp bằng gì?',
+            en: "It's lovely. What did you take this photo with?"
+          }
         },
         {
           speakerId: 'yuki',
           ja: 'ケータイで{撮|と}りました。',
-          meaning: 'Tôi chụp bằng điện thoại.'
+          meaning: {
+            vi: 'Tôi chụp bằng điện thoại.',
+            en: 'I took it with my phone.'
+          }
         },
         {
           speakerId: 'tom',
           ja: 'だれに{送|おく}りますか？',
-          meaning: 'Bạn gửi cho ai?'
+          meaning: {
+            vi: 'Bạn gửi cho ai?',
+            en: 'Who are you sending it to?'
+          }
         },
         {
           speakerId: 'yuki',
           ja: 'リンさんとケンさんに{送|おく}ります。',
-          meaning: 'Tôi gửi cho Lin và Ken.'
+          meaning: {
+            vi: 'Tôi gửi cho Lin và Ken.',
+            en: "I'm sending it to Lin and Ken."
+          }
         }
       ]
     },
     {
       id: 'conv-lesson7-sending-a-package',
-      title: 'Gửi kiện hàng',
+      title: {
+        vi: 'Gửi kiện hàng',
+        en: 'Sending a package'
+      },
       speakers: [
-        { id: 'lin', name: 'リン', gender: 'female' },
-        { id: 'ken', name: 'ケン', gender: 'male' }
+        {
+          id: 'lin',
+          name: 'リン',
+          gender: 'female'
+        },
+        {
+          id: 'ken',
+          name: 'ケン',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'lin',
           ja: 'もう{荷|に}{物|もつ}を{送|おく}りましたか？',
-          meaning: 'Bạn đã gửi kiện hàng chưa?'
+          meaning: {
+            vi: 'Bạn đã gửi kiện hàng chưa?',
+            en: 'Have you sent the package yet?'
+          }
         },
         {
           speakerId: 'ken',
           ja: 'いいえ、まだです。これから{郵|ゆう}{便|びん}{局|きょく}へ{行|い}きます。',
-          meaning: 'Chưa. Bây giờ tôi đi bưu điện đây.'
+          meaning: {
+            vi: 'Chưa. Bây giờ tôi đi bưu điện đây.',
+            en: "No, not yet. I'm going to the post office now."
+          }
         },
         {
           speakerId: 'lin',
           ja: '{何|なん}で{行|い}きますか？',
-          meaning: 'Bạn đi bằng gì?'
+          meaning: {
+            vi: 'Bạn đi bằng gì?',
+            en: 'How are you getting there?'
+          }
         },
         {
           speakerId: 'ken',
           ja: '{自|じ}{転|てん}{車|しゃ}で{行|い}きます。',
-          meaning: 'Tôi đi bằng xe đạp.'
+          meaning: {
+            vi: 'Tôi đi bằng xe đạp.',
+            en: "I'm going by bicycle."
+          }
         }
       ]
     }
@@ -553,12 +1053,27 @@ export const n5Lesson7: Lesson = {
     {
       pattern: 'N で V',
       flashcardSentences: [
-        { ja: 'ナイフでパンを{切|き}ります。', meaning: 'Tôi cắt bánh mì bằng dao.' },
+        {
+          ja: 'ナイフでパンを{切|き}ります。',
+          meaning: {
+            vi: 'Tôi cắt bánh mì bằng dao.',
+            en: 'I cut bread with a knife.'
+          }
+        },
         {
           ja: 'スプーンで{食|た}べます。',
-          meaning: 'Tôi ăn bằng thìa. (trả lời câu "Bạn ăn món này bằng gì?")'
+          meaning: {
+            vi: 'Tôi ăn bằng thìa. (trả lời câu "Bạn ăn món này bằng gì?")',
+            en: 'I eat it with a spoon. (answer to "What do you eat this with?")'
+          }
         },
-        { ja: 'これは{何|なん}で{食|た}べますか？', meaning: 'Bạn ăn món này bằng gì?' }
+        {
+          ja: 'これは{何|なん}で{食|た}べますか？',
+          meaning: {
+            vi: 'Bạn ăn món này bằng gì?',
+            en: 'What do you eat this with?'
+          }
+        }
       ],
       clozes: [
         {
@@ -566,54 +1081,100 @@ export const n5Lesson7: Lesson = {
           answer: 'で',
           after: '{食|た}べます。',
           distractors: ['を', 'に', 'と'],
-          meaning: 'Tôi ăn bằng đũa.'
+          meaning: {
+            vi: 'Tôi ăn bằng đũa.',
+            en: 'I eat it with chopsticks.'
+          }
         },
         {
           before: '{日|に}{本|ほん}{語|ご}',
           answer: 'で',
           after: 'メールを{書|か}きます。',
           distractors: ['を', 'に', 'と'],
-          meaning: 'Tôi viết email bằng tiếng Nhật.'
+          meaning: {
+            vi: 'Tôi viết email bằng tiếng Nhật.',
+            en: 'I write emails in Japanese.'
+          }
         },
         {
           before: 'はさみ',
           answer: 'で',
           after: '{紙|かみ}を{切|き}ります。',
           distractors: ['を', 'に', 'と'],
-          meaning: 'Tôi cắt giấy bằng kéo.'
+          meaning: {
+            vi: 'Tôi cắt giấy bằng kéo.',
+            en: 'I cut paper with scissors.'
+          }
         }
       ],
-      title: 'Công cụ hoặc cách thức (で)',
-      explanation:
-        'で sau công cụ, dụng cụ hoặc ngôn ngữ cho biết bạn dùng gì để thực hiện hành động. Bài 6 dùng で cho địa điểm, ở đây で chỉ phương tiện, cách thức.',
+      title: {
+        vi: 'Công cụ hoặc cách thức (で)',
+        en: 'Tool or method (で)'
+      },
+      explanation: {
+        vi: 'で sau công cụ, dụng cụ hoặc ngôn ngữ cho biết bạn dùng gì để thực hiện hành động. Bài 6 dùng で cho địa điểm, ở đây で chỉ phương tiện, cách thức.',
+        en: 'で after a tool or a language tells you what someone uses to do the action. In lesson 6, で marked the place of an action. Here it marks the means or method, like "with", "by" or "in".'
+      },
       examples: [
-        { ja: 'はしで{食|た}べます。', meaning: 'Tôi ăn bằng đũa.' },
+        {
+          ja: 'はしで{食|た}べます。',
+          meaning: {
+            vi: 'Tôi ăn bằng đũa.',
+            en: 'I eat it with chopsticks.'
+          }
+        },
         {
           ja: '{日|に}{本|ほん}{語|ご}でメールを{書|か}きます。',
-          meaning: 'Tôi viết email bằng tiếng Nhật.'
+          meaning: {
+            vi: 'Tôi viết email bằng tiếng Nhật.',
+            en: 'I write emails in Japanese.'
+          }
         },
-        { ja: 'はさみで{紙|かみ}を{切|き}ります。', meaning: 'Tôi cắt giấy bằng kéo.' },
+        {
+          ja: 'はさみで{紙|かみ}を{切|き}ります。',
+          meaning: {
+            vi: 'Tôi cắt giấy bằng kéo.',
+            en: 'I cut paper with scissors.'
+          }
+        },
         {
           ja: 'ケータイで{写|しゃ}{真|しん}を{撮|と}ります。',
-          meaning: 'Tôi chụp ảnh bằng điện thoại di động.'
+          meaning: {
+            vi: 'Tôi chụp ảnh bằng điện thoại di động.',
+            en: 'I take photos with my mobile phone.'
+          }
         }
       ],
       answers: {
-        explanation:
-          'Dùng {何|なん}で để hỏi làm bằng công cụ hay cách gì. Trả lời bằng công cụ + で. なんで còn có nghĩa "tại sao", nên khi chỉ muốn hỏi "bằng gì" thì cũng nói なにで.',
+        explanation: {
+          vi: 'Dùng {何|なん}で để hỏi làm bằng công cụ hay cách gì. Trả lời bằng công cụ + で. なんで còn có nghĩa "tại sao", nên khi chỉ muốn hỏi "bằng gì" thì cũng nói なにで.',
+          en: 'Use {何|なん}で to ask what tool or method someone uses. Answer with the tool + で. なんで can also mean "why", so people also say なにで when they only mean "with what".'
+        },
 
         examples: [
           {
             ja: '{何|なん}でごはんを{食|た}べますか？',
-            meaning: 'Bạn ăn cơm bằng gì?',
+            meaning: {
+              vi: 'Bạn ăn cơm bằng gì?',
+              en: 'What do you eat rice with?'
+            },
             dialogueGroup: 'with-what',
-            speaker: { name: 'キム', gender: 'female' }
+            speaker: {
+              name: 'キム',
+              gender: 'female'
+            }
           },
           {
             ja: 'はしで{食|た}べます。',
-            meaning: 'Tôi ăn bằng đũa.',
+            meaning: {
+              vi: 'Tôi ăn bằng đũa.',
+              en: 'I eat it with chopsticks.'
+            },
             dialogueGroup: 'with-what',
-            speaker: { name: 'トム', gender: 'male' }
+            speaker: {
+              name: 'トム',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -623,7 +1184,10 @@ export const n5Lesson7: Lesson = {
       flashcardSentences: [
         {
           ja: '「さようなら」は{英|えい}{語|ご}で{何|なん}ですか？',
-          meaning: '"Sayounara" (tạm biệt) tiếng Anh nói thế nào?'
+          meaning: {
+            vi: '"Sayounara" (tạm biệt) tiếng Anh nói thế nào?',
+            en: 'How do you say "sayounara" in English?'
+          }
         }
       ],
 
@@ -633,54 +1197,92 @@ export const n5Lesson7: Lesson = {
           answer: 'で',
           after: '{何|なん}ですか？',
           distractors: ['に', 'を', 'と'],
-          meaning: '"Arigatou" tiếng Anh nói thế nào?'
+          meaning: {
+            vi: '"Arigatou" tiếng Anh nói thế nào?',
+            en: 'How do you say "arigatou" in English?'
+          }
         },
         {
           before: '「{Thank you|サンキュー}」は{日|に}{本|ほん}{語|ご}で',
           answer: '{何|なん}',
           after: 'ですか？',
           distractors: ['だれ', 'どこ', 'いつ'],
-          meaning: '"Thank you" tiếng Nhật nói thế nào?'
+          meaning: {
+            vi: '"Thank you" tiếng Nhật nói thế nào?',
+            en: 'How do you say "thank you" in Japanese?'
+          }
         },
         {
           before: '「すみません」',
           answer: 'は',
           after: '{英|えい}{語|ご}で{何|なん}ですか？',
           distractors: ['を', 'に', 'で'],
-          meaning: '"Sumimasen" tiếng Anh nói thế nào?'
+          meaning: {
+            vi: '"Sumimasen" tiếng Anh nói thế nào?',
+            en: 'How do you say "sumimasen" in English?'
+          }
         }
       ],
-      title: 'Hỏi cách nói bằng tiếng khác',
-      explanation:
-        'Dùng để hỏi một từ hay một câu nói thế nào trong ngôn ngữ khác. Tên ngôn ngữ kèm で cho biết bạn muốn nói bằng tiếng nào.',
+      title: {
+        vi: 'Hỏi cách nói bằng tiếng khác',
+        en: 'Asking how to say something in another language'
+      },
+      explanation: {
+        vi: 'Dùng để hỏi một từ hay một câu nói thế nào trong ngôn ngữ khác. Tên ngôn ngữ kèm で cho biết bạn muốn nói bằng tiếng nào.',
+        en: 'Use this to ask how to say a word or a sentence in another language. The name of the language + で shows which language you want to say it in.'
+      },
       examples: [],
       answers: {
         examples: [
           {
             ja: '「ありがとう」は{英|えい}{語|ご}で{何|なん}ですか？',
-            meaning: '"Arigatou" tiếng Anh nói thế nào?',
+            meaning: {
+              vi: '"Arigatou" tiếng Anh nói thế nào?',
+              en: 'How do you say "arigatou" in English?'
+            },
 
             dialogueGroup: 'qa-7-2-1',
-            speaker: { name: 'ユキ', gender: 'female' }
+            speaker: {
+              name: 'ユキ',
+              gender: 'female'
+            }
           },
           {
             ja: '「{Thank you|サンキュー}」です。',
-            meaning: 'Là "thank you".',
+            meaning: {
+              vi: 'Là "thank you".',
+              en: 'It\'s "thank you".'
+            },
             dialogueGroup: 'qa-7-2-1',
-            speaker: { name: 'ミラー', gender: 'male' }
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
           },
           {
             ja: '「{Thank you|サンキュー}」は{日|に}{本|ほん}{語|ご}で{何|なん}ですか？',
-            meaning: '"Thank you" tiếng Nhật nói thế nào?',
+            meaning: {
+              vi: '"Thank you" tiếng Nhật nói thế nào?',
+              en: 'How do you say "thank you" in Japanese?'
+            },
 
             dialogueGroup: 'qa-7-2-2',
-            speaker: { name: 'ミラー', gender: 'male' }
+            speaker: {
+              name: 'ミラー',
+              gender: 'male'
+            }
           },
           {
             ja: '「ありがとう」です。',
-            meaning: 'Là "arigatou".',
+            meaning: {
+              vi: 'Là "arigatou".',
+              en: 'It\'s "arigatou".'
+            },
             dialogueGroup: 'qa-7-2-2',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           }
         ]
       }
@@ -690,7 +1292,10 @@ export const n5Lesson7: Lesson = {
       flashcardSentences: [
         {
           ja: '{私|わたし}は{母|はは}に{花|はな}をあげました。',
-          meaning: 'Tôi đã tặng hoa cho mẹ.'
+          meaning: {
+            vi: 'Tôi đã tặng hoa cho mẹ.',
+            en: 'I gave my mother flowers.'
+          }
         }
       ],
       clozes: [
@@ -699,39 +1304,62 @@ export const n5Lesson7: Lesson = {
           answer: 'あげました',
           after: '。',
           distractors: ['もらいました', 'あげます', 'あげませんでした'],
-          meaning: 'Tôi đã tặng hoa cho anh Yamada.'
+          meaning: {
+            vi: 'Tôi đã tặng hoa cho anh Yamada.',
+            en: 'I gave Mr. Yamada flowers.'
+          }
         },
         {
           before: '{山|やま}{田|だ}さん',
           answer: 'に',
           after: 'プレゼントをあげました。',
           distractors: ['を', 'で', 'と'],
-          meaning: 'Tôi đã tặng quà cho anh Yamada.'
+          meaning: {
+            vi: 'Tôi đã tặng quà cho anh Yamada.',
+            en: 'I gave Mr. Yamada a present.'
+          }
         },
         {
           before: 'リンさんに{本|ほん}を',
           answer: '{貸|か}しました',
           after: '。',
           distractors: ['{借|か}りました', '{貸|か}します', '{借|か}ります'],
-          meaning: 'Tôi đã cho Lin mượn sách.'
+          meaning: {
+            vi: 'Tôi đã cho Lin mượn sách.',
+            en: 'I lent Lin a book.'
+          }
         }
       ],
-      title: 'Cho ai đó (に)',
-      explanation:
-        'Các động từ như あげます, {貸|か}します, {教|おし}えます chuyển một thứ gì đó - đồ vật, thông tin, kỹ năng - tới người khác. Đánh dấu người nhận bằng に. {送|おく}ります, {書|か}きます, かけます cũng vậy: {母|はは}に {電|でん}{話|わ}を かけます (gọi điện cho mẹ). Khi người khác cho mình thì dùng もらいます (mục sau), không dùng あげます.',
+      title: {
+        vi: 'Cho ai đó (に)',
+        en: 'Giving to someone (に)'
+      },
+      explanation: {
+        vi: 'Các động từ như あげます, {貸|か}します, {教|おし}えます chuyển một thứ gì đó - đồ vật, thông tin, kỹ năng - tới người khác. Đánh dấu người nhận bằng に. {送|おく}ります, {書|か}きます, かけます cũng vậy: {母|はは}に {電|でん}{話|わ}を かけます (gọi điện cho mẹ). Khi người khác cho mình thì dùng もらいます (mục sau), không dùng あげます.',
+        en: 'Verbs such as あげます, {貸|か}します and {教|おし}えます pass something (an object, information, a skill) to another person. Mark the person who receives it with に. {送|おく}ります, {書|か}きます and かけます work the same way: {母|はは}に {電|でん}{話|わ}を かけます (I call my mother). When someone gives something to you, use もらいます (next point), not あげます.'
+      },
 
       examples: [
         {
           ja: '{山|やま}{田|だ}さんに{花|はな}をあげました。',
-          meaning: 'Tôi đã tặng hoa cho anh Yamada.'
+          meaning: {
+            vi: 'Tôi đã tặng hoa cho anh Yamada.',
+            en: 'I gave Mr. Yamada flowers.'
+          }
         },
         {
           ja: 'リンさんに{本|ほん}を{貸|か}しました。',
-          meaning: 'Tôi đã cho Lin mượn sách.'
+          meaning: {
+            vi: 'Tôi đã cho Lin mượn sách.',
+            en: 'I lent Lin a book.'
+          }
         },
         {
           ja: 'ケンさんに{英|えい}{語|ご}を{教|おし}えます。',
-          meaning: 'Tôi dạy tiếng Anh cho Ken.'
+          meaning: {
+            vi: 'Tôi dạy tiếng Anh cho Ken.',
+            en: 'I teach Ken English.'
+          }
         }
       ]
     },
@@ -740,11 +1368,17 @@ export const n5Lesson7: Lesson = {
       flashcardSentences: [
         {
           ja: '{私|わたし}は{父|ちち}に{時|と}{計|けい}をもらいました。',
-          meaning: 'Tôi được bố tặng đồng hồ.'
+          meaning: {
+            vi: 'Tôi được bố tặng đồng hồ.',
+            en: 'I got a watch from my father.'
+          }
         },
         {
           ja: '{学|がっ}{校|こう}から{辞|じ}{書|しょ}をもらいました。',
-          meaning: 'Tôi được trường tặng một cuốn từ điển.'
+          meaning: {
+            vi: 'Tôi được trường tặng một cuốn từ điển.',
+            en: 'I got a dictionary from my school.'
+          }
         }
       ],
       clozes: [
@@ -753,43 +1387,69 @@ export const n5Lesson7: Lesson = {
           answer: 'もらいました',
           after: '。',
           distractors: ['あげました', 'もらいます', 'もらいませんでした'],
-          meaning: 'Tôi đã được anh Yamada tặng hoa.'
+          meaning: {
+            vi: 'Tôi đã được anh Yamada tặng hoa.',
+            en: 'I got flowers from Mr. Yamada.'
+          }
         },
         {
           before: '{銀|ぎん}{行|こう}',
           answer: 'から',
           after: 'お{金|かね}を{借|か}りました。',
           distractors: ['で', 'を', 'と'],
-          meaning: 'Tôi đã vay tiền ngân hàng.'
+          meaning: {
+            vi: 'Tôi đã vay tiền ngân hàng.',
+            en: 'I borrowed money from the bank.'
+          }
         },
         {
           before: '{先|せん}{生|せい}に{日|に}{本|ほん}{語|ご}を',
           answer: '{習|なら}います',
           after: '。',
           distractors: ['{教|おし}えます', '{借|か}ります', '{教|おし}えました'],
-          meaning: 'Tôi học tiếng Nhật với thầy/cô.'
+          meaning: {
+            vi: 'Tôi học tiếng Nhật với thầy/cô.',
+            en: 'I learn Japanese from my teacher.'
+          }
         }
       ],
-      title: 'Nhận từ ai đó (に / から)',
-      explanation:
-        'Các động từ như もらいます, {借|か}ります, {習|なら}います nhận một thứ gì đó từ người khác. Đánh dấu nguồn bằng に hoặc から. Khi nguồn là một tổ chức - công ty, trường học, ngân hàng - thì dùng から, không dùng に. Nguồn không thể là "tôi": khi mình cho người khác thì dùng あげます.',
+      title: {
+        vi: 'Nhận từ ai đó (に / から)',
+        en: 'Receiving from someone (に / から)'
+      },
+      explanation: {
+        vi: 'Các động từ như もらいます, {借|か}ります, {習|なら}います nhận một thứ gì đó từ người khác. Đánh dấu nguồn bằng に hoặc から. Khi nguồn là một tổ chức - công ty, trường học, ngân hàng - thì dùng から, không dùng に. Nguồn không thể là "tôi": khi mình cho người khác thì dùng あげます.',
+        en: 'With verbs such as もらいます, {借|か}ります and {習|なら}います, you receive something from another person. Mark the source with に or から. When the source is an organization (a company, a school, a bank), use から, not に. The source cannot be "me": when you give something to someone, use あげます.'
+      },
 
       examples: [
         {
           ja: '{山|やま}{田|だ}さんに{花|はな}をもらいました。',
-          meaning: 'Tôi đã được anh Yamada tặng hoa.'
+          meaning: {
+            vi: 'Tôi đã được anh Yamada tặng hoa.',
+            en: 'I got flowers from Mr. Yamada.'
+          }
         },
         {
           ja: 'リンさんに{本|ほん}を{借|か}りました。',
-          meaning: 'Tôi đã mượn sách của Lin.'
+          meaning: {
+            vi: 'Tôi đã mượn sách của Lin.',
+            en: 'I borrowed a book from Lin.'
+          }
         },
         {
           ja: '{先|せん}{生|せい}に{日|に}{本|ほん}{語|ご}を{習|なら}います。',
-          meaning: 'Tôi học tiếng Nhật với thầy/cô.'
+          meaning: {
+            vi: 'Tôi học tiếng Nhật với thầy/cô.',
+            en: 'I learn Japanese from my teacher.'
+          }
         },
         {
           ja: '{銀|ぎん}{行|こう}からお{金|かね}を{借|か}りました。',
-          meaning: 'Tôi đã vay tiền ngân hàng.'
+          meaning: {
+            vi: 'Tôi đã vay tiền ngân hàng.',
+            en: 'I borrowed money from the bank.'
+          }
         }
       ]
     },
@@ -798,17 +1458,32 @@ export const n5Lesson7: Lesson = {
       flashcardSentences: [
         {
           ja: 'もう{宿|しゅく}{題|だい}をしました。',
-          meaning: 'Tôi đã làm bài tập rồi.'
+          meaning: {
+            vi: 'Tôi đã làm bài tập rồi.',
+            en: 'I have already done my homework.'
+          }
         },
         {
           ja: 'もう{手|て}{紙|がみ}を{書|か}きましたか？',
-          meaning: 'Bạn đã viết thư chưa?'
+          meaning: {
+            vi: 'Bạn đã viết thư chưa?',
+            en: 'Have you written the letter yet?'
+          }
         },
         {
           ja: 'はい、もう{書|か}きました。',
-          meaning: 'Rồi, tôi viết rồi. (trả lời câu "Bạn đã viết thư chưa?")'
+          meaning: {
+            vi: 'Rồi, tôi viết rồi. (trả lời câu "Bạn đã viết thư chưa?")',
+            en: 'Yes, I have already written it. (answer to "Have you written the letter yet?")'
+          }
         },
-        { ja: 'いいえ、まだです。', meaning: 'Chưa. (trả lời câu "Bạn đã viết thư chưa?")' }
+        {
+          ja: 'いいえ、まだです。',
+          meaning: {
+            vi: 'Chưa. (trả lời câu "Bạn đã viết thư chưa?")',
+            en: 'No, not yet. (answer to "Have you written the letter yet?")'
+          }
+        }
       ],
       clozes: [
         {
@@ -816,65 +1491,111 @@ export const n5Lesson7: Lesson = {
           answer: 'ました',
           after: '。',
           distractors: ['ます', 'ません', 'ませんでした'],
-          meaning: 'Tôi đã gửi kiện hàng rồi.'
+          meaning: {
+            vi: 'Tôi đã gửi kiện hàng rồi.',
+            en: 'I have already sent the package.'
+          }
         },
         {
           before: '',
           answer: 'もう',
           after: '{昼|ひる}ごはんを{食|た}べました。',
           distractors: ['まだ', 'いつも', '{時|とき}{々|どき}'],
-          meaning: 'Tôi đã ăn trưa rồi.'
+          meaning: {
+            vi: 'Tôi đã ăn trưa rồi.',
+            en: 'I have already had lunch.'
+          }
         },
         {
           before: '「もう{切|きっ}{符|ぷ}を{買|か}いましたか？」「いいえ、',
           answer: 'まだ',
           after: 'です。」',
           distractors: ['もう', 'いつも', '{時|とき}{々|どき}'],
-          meaning: 'Bạn đã mua vé chưa? - Chưa, tôi vẫn chưa mua.'
+          meaning: {
+            vi: 'Bạn đã mua vé chưa? - Chưa, tôi vẫn chưa mua.',
+            en: 'Have you bought the ticket yet? - No, not yet.'
+          }
         }
       ],
-      title: 'Đã làm rồi (もう)',
-      explanation:
-        'もう nghĩa là "đã, rồi", đi với dạng quá khứ ました để nói một hành động đã xong ở thời điểm hiện tại. Riêng もう đứng trước số lượng thì nghĩa là "thêm": もう {一|いっ}{杯|ぱい} (thêm một ly, {一|いっ}{杯|ぱい} là "một ly").',
+      title: {
+        vi: 'Đã làm rồi (もう)',
+        en: 'Already done (もう)'
+      },
+      explanation: {
+        vi: 'もう nghĩa là "đã, rồi", đi với dạng quá khứ ました để nói một hành động đã xong ở thời điểm hiện tại. Riêng もう đứng trước số lượng thì nghĩa là "thêm": もう {一|いっ}{杯|ぱい} (thêm một ly, {一|いっ}{杯|ぱい} là "một ly").',
+        en: 'もう means "already" and goes with the past form ました to say that an action is finished by now. In a question, English usually says "yet" instead: もう 〜ましたか is "Have you ... yet?". Before an amount, もう means "more" instead: もう {一|いっ}{杯|ぱい} (one more cup; {一|いっ}{杯|ぱい} is "one cup").'
+      },
       examples: [
         {
           ja: 'もう{荷|に}{物|もつ}を{送|おく}りました。',
-          meaning: 'Tôi đã gửi kiện hàng rồi.'
+          meaning: {
+            vi: 'Tôi đã gửi kiện hàng rồi.',
+            en: 'I have already sent the package.'
+          }
         },
         {
           ja: 'もう{昼|ひる}ごはんを{食|た}べました。',
-          meaning: 'Tôi đã ăn trưa rồi.'
+          meaning: {
+            vi: 'Tôi đã ăn trưa rồi.',
+            en: 'I have already had lunch.'
+          }
         }
       ],
       answers: {
-        explanation:
-          'Trả lời câu hỏi もう〜ましたか bằng はい、もう〜ました, hoặc いいえ、まだです khi chưa xong. Không trả lời bằng ませんでした - câu đó nghĩa là đã không làm, chứ không phải là chưa làm. Ở bài này まだ chỉ dùng trong まだです.',
+        explanation: {
+          vi: 'Trả lời câu hỏi もう〜ましたか bằng はい、もう〜ました, hoặc いいえ、まだです khi chưa xong. Không trả lời bằng ませんでした - câu đó nghĩa là đã không làm, chứ không phải là chưa làm. Ở bài này まだ chỉ dùng trong まだです.',
+          en: 'Answer a もう〜ましたか question with はい、もう〜ました, or with いいえ、まだです when it is not done yet. Do not answer with ませんでした: that means you did not do it, not that you have not done it yet. In this lesson まだ is used only in まだです.'
+        },
         examples: [
           {
             ja: 'もう{切|きっ}{符|ぷ}を{買|か}いましたか？',
-            meaning: 'Anh đã mua vé chưa?',
+            meaning: {
+              vi: 'Anh đã mua vé chưa?',
+              en: 'Have you bought the ticket yet?'
+            },
 
             dialogueGroup: 'qa-7-5-1',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           },
           {
             ja: 'はい、もう{買|か}いました。',
-            meaning: 'Rồi, tôi mua rồi.',
+            meaning: {
+              vi: 'Rồi, tôi mua rồi.',
+              en: 'Yes, I have already bought it.'
+            },
 
             dialogueGroup: 'qa-7-5-1',
-            speaker: { name: 'アレックス', gender: 'male' }
+            speaker: {
+              name: 'アレックス',
+              gender: 'male'
+            }
           },
           {
             ja: 'もうメールを{送|おく}りましたか？',
-            meaning: 'Bạn đã gửi email chưa?',
+            meaning: {
+              vi: 'Bạn đã gửi email chưa?',
+              en: 'Have you sent the email yet?'
+            },
             dialogueGroup: 'qa-7-5-2',
-            speaker: { name: 'リン', gender: 'female' }
+            speaker: {
+              name: 'リン',
+              gender: 'female'
+            }
           },
           {
             ja: 'いいえ、まだです。これから{送|おく}ります。',
-            meaning: 'Chưa. Bây giờ tôi gửi đây.',
+            meaning: {
+              vi: 'Chưa. Bây giờ tôi gửi đây.',
+              en: "No, not yet. I'm going to send it now."
+            },
             dialogueGroup: 'qa-7-5-2',
-            speaker: { name: 'ケン', gender: 'male' }
+            speaker: {
+              name: 'ケン',
+              gender: 'male'
+            }
           }
         ]
       }
@@ -884,7 +1605,10 @@ export const n5Lesson7: Lesson = {
       flashcardSentences: [
         {
           ja: 'この{時|と}{計|けい}、すてきですね。',
-          meaning: 'Cái đồng hồ này đẹp nhỉ. (lời khen khi trò chuyện)'
+          meaning: {
+            vi: 'Cái đồng hồ này đẹp nhỉ. (lời khen khi trò chuyện)',
+            en: 'This watch is lovely. (a compliment, said in conversation)'
+          }
         }
       ],
       clozes: [
@@ -893,40 +1617,64 @@ export const n5Lesson7: Lesson = {
           answer: 'は',
           after: 'すてきですね。',
           distractors: ['を', 'に', 'で'],
-          meaning: 'Cái thìa này đẹp nhỉ. (câu đầy đủ, không lược trợ từ)'
+          meaning: {
+            vi: 'Cái thìa này đẹp nhỉ. (câu đầy đủ, không lược trợ từ)',
+            en: 'This spoon is lovely. (the full sentence, no particle dropped)'
+          }
         },
         {
           before: 'お{茶|ちゃ}',
           answer: 'は',
           after: 'いかがですか？',
           distractors: ['と', 'に', 'で'],
-          meaning: 'Bạn dùng trà nhé? (câu đầy đủ, không lược trợ từ)'
+          meaning: {
+            vi: 'Bạn dùng trà nhé? (câu đầy đủ, không lược trợ từ)',
+            en: 'Would you like some tea? (the full sentence, no particle dropped)'
+          }
         },
         {
           before: '{年|ねん}{賀|が}{状|じょう}',
           answer: 'を',
           after: '{書|か}きますか？',
           distractors: ['が', 'に', 'で'],
-          meaning: 'Bạn có viết thiếp mừng năm mới không? (câu đầy đủ, không lược trợ từ)'
+          meaning: {
+            vi: 'Bạn có viết thiếp mừng năm mới không? (câu đầy đủ, không lược trợ từ)',
+            en: "Do you write New Year's cards? (the full sentence, no particle dropped)"
+          }
         }
       ],
-      title: 'Lược trợ từ khi nói',
-      explanation: 'Khi nói chuyện, は và を thường được lược nếu nghĩa vẫn rõ.',
+      title: {
+        vi: 'Lược trợ từ khi nói',
+        en: 'Dropping particles in speech'
+      },
+      explanation: {
+        vi: 'Khi nói chuyện, は và を thường được lược nếu nghĩa vẫn rõ.',
+        en: 'In conversation, は and を are often left out when the meaning is still clear.'
+      },
       examples: [
         {
           ja: 'このスプーンはすてきですね。',
           display: 'このスプーン〔は〕すてきですね。',
-          meaning: 'Cái thìa này đẹp nhỉ.'
+          meaning: {
+            vi: 'Cái thìa này đẹp nhỉ.',
+            en: 'This spoon is lovely.'
+          }
         },
         {
           ja: 'お{茶|ちゃ}はいかがですか？',
           display: 'お{茶|ちゃ}〔は〕いかがですか？',
-          meaning: 'Bạn dùng trà nhé?'
+          meaning: {
+            vi: 'Bạn dùng trà nhé?',
+            en: 'Would you like some tea?'
+          }
         },
         {
           ja: '{年|ねん}{賀|が}{状|じょう}を{書|か}きますか？',
           display: '{年|ねん}{賀|が}{状|じょう}〔を〕{書|か}きますか？',
-          meaning: 'Bạn có viết thiếp mừng năm mới không?'
+          meaning: {
+            vi: 'Bạn có viết thiếp mừng năm mới không?',
+            en: "Do you write New Year's cards?"
+          }
         }
       ]
     }
@@ -934,15 +1682,38 @@ export const n5Lesson7: Lesson = {
   reference: [
     {
       kind: 'vocab',
-      title: 'Gia đình',
-      intro:
-        'Khi nói với người khác về người nhà mình, bạn dùng cột "Nhà mình". Khi nói về người nhà của người khác, bạn dùng cột "Nhà người khác". Cột này phần lớn thêm さん ở cuối, một số thêm お hoặc ご ở đầu để thể hiện sự tôn trọng. Từ nào đi với お, từ nào đi với ご thì nhớ theo từng từ.',
+      title: {
+        vi: 'Gia đình',
+        en: 'Family'
+      },
+      intro: {
+        vi: 'Khi nói với người khác về người nhà mình, bạn dùng cột "Nhà mình". Khi nói về người nhà của người khác, bạn dùng cột "Nhà người khác". Cột này phần lớn thêm さん ở cuối, một số thêm お hoặc ご ở đầu để thể hiện sự tôn trọng. Từ nào đi với お, từ nào đi với ご thì nhớ theo từng từ.',
+        en: 'When you tell someone about your own family, use the "My family" column. When you talk about another person\'s family, use the "Someone else\'s family" column. Most words in that column add さん at the end, and some add お or ご at the start to show respect. Learn which words take お and which take ご one by one.'
+      },
       items: [...GRANDPARENT_ROWS, ...FAMILY_ROWS].flatMap((row) => row.words),
       compare: {
-        columns: ['Quan hệ', 'Nhà mình', 'Nhà người khác'],
+        columns: [
+          {
+            vi: 'Quan hệ',
+            en: 'Relationship'
+          },
+          {
+            vi: 'Nhà mình',
+            en: 'My family'
+          },
+          {
+            vi: 'Nhà người khác',
+            en: "Someone else's family"
+          }
+        ],
         rows: [...GRANDPARENT_ROWS, ...PARENT_ROWS, ...FAMILY_ROWS]
       },
-      notes: ['おじいさん, おばあさん còn dùng để gọi các ông cụ, bà cụ nói chung.']
+      notes: [
+        {
+          vi: 'おじいさん, おばあさん còn dùng để gọi các ông cụ, bà cụ nói chung.',
+          en: 'おじいさん and おばあさん are also used for elderly men and women in general.'
+        }
+      ]
     }
   ]
 };

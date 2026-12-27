@@ -163,7 +163,10 @@ function getClientSnapshot<T>(key: string, fallback: T, sanitize: (value: unknow
   }
 
   const value = computeValue(raw, fallback, sanitize);
-  snapshots.set(key, { raw, value });
+  snapshots.set(key, {
+    raw,
+    value
+  });
 
   return value;
 }
@@ -216,7 +219,10 @@ export function updatePersistedValue<T>(
   const previous = getClientSnapshot(key, fallback, sanitize);
   const resolved = typeof next === 'function' ? (next as (previous: T) => T)(previous) : next;
   writePersistedValue(key, resolved);
-  snapshots.set(key, { raw: JSON.stringify(resolved), value: resolved });
+  snapshots.set(key, {
+    raw: JSON.stringify(resolved),
+    value: resolved
+  });
   notify(key);
 }
 

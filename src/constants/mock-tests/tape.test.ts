@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { MOCK_TESTS } from '@/constants/mock-tests/index.ts';
+import { mockTestsIn } from '@/constants/mock-tests/index.ts';
 import {
   listeningTapeLines,
   MOCK_TEST_VOICES,
@@ -8,62 +8,65 @@ import {
   tapeSegmentStarts
 } from './tape.ts';
 
-describe.each([...MOCK_TESTS.n5, ...MOCK_TESTS.n4])('listeningTapeLines: $id', (test) => {
-  const listening = test.sections.find((section) => section.score === 'listening');
+describe.each([...mockTestsIn('n5', 'vi'), ...mockTestsIn('n4', 'vi')])(
+  'listeningTapeLines: $id',
+  (test) => {
+    const listening = test.sections.find((section) => section.score === 'listening');
 
-  if (!listening) {
-    throw new Error(`${test.id} has no listening paper`);
-  }
+    if (!listening) {
+      throw new Error(`${test.id} has no listening paper`);
+    }
 
-  const { lines, labels, translations } = listeningTapeLines(listening);
+    const { lines, labels, translations } = listeningTapeLines(listening, 'vi');
 
-  it('opens and closes like the real tape', () => {
-    expect(lines[0].text).toContain('ちょうかいのしけんをはじめます');
-    expect(lines.at(-1)?.text).toContain('ちょうかいのしけんをおわります');
-  });
-
-  it('translates what the narrator says up to 1ばん, and no scored question', () => {
-    labels.forEach((label, index) => {
-      const guide =
-        label === null ||
-        (label.endsWith('れい') &&
-          lines[index].voice === MOCK_TEST_VOICES.narrator &&
-          !['れい', 'いち', 'に', 'さん'].includes(lines[index].text));
-
-      expect(Boolean(translations[index]), lines[index].text).toBe(guide);
+    it('opens and closes like the real tape', () => {
+      expect(lines[0].text).toContain('ちょうかいのしけんをはじめます');
+      expect(lines.at(-1)?.text).toContain('ちょうかいのしけんをおわります');
     });
-  });
 
-  it('plays each example (れい) with its answer before 1ばん', () => {
-    for (const [index, mondai] of listening.mondai.entries()) {
-      const example = labels.indexOf(`もんだい${index + 1} れい`);
-      const first = labels.indexOf(`もんだい${index + 1} 1ばん`);
-      const answer = lines[first - 1].text;
+    it('translates what the narrator says up to 1ばん, and no scored question', () => {
+      labels.forEach((label, index) => {
+        const guide =
+          label === null ||
+          (label.endsWith('れい') &&
+            lines[index].voice === MOCK_TEST_VOICES.narrator &&
+            !['れい', 'いち', 'に', 'さん'].includes(lines[index].text));
 
-      expect(example, mondai.id).toBeGreaterThan(-1);
-      expect(example, mondai.id).toBeLessThan(first);
-      expect(answer, mondai.id).toContain(`${(mondai.example?.answer ?? 0) + 1}ばんです`);
-    }
-  });
+        expect(Boolean(translations[index]), lines[index].text).toBe(guide);
+      });
+    });
 
-  it('leaves time to read the choices after a ポイント理解 question', () => {
-    const point = listening.mondai.findIndex((mondai) => mondai.kind === 'pointListening');
-    const start = labels.indexOf(`もんだい${point + 1} 1ばん`);
+    it('plays each example (れい) with its answer before 1ばん', () => {
+      for (const [index, mondai] of listening.mondai.entries()) {
+        const example = labels.indexOf(`もんだい${index + 1} れい`);
+        const first = labels.indexOf(`もんだい${index + 1} 1ばん`);
+        const answer = lines[first - 1].text;
 
-    // The number, then the scene and question, then the reading pause.
-    expect(lines[start + 1].pauseAfterMs).toBe(READ_CHOICES_PAUSE_MS);
-  });
+        expect(example, mondai.id).toBeGreaterThan(-1);
+        expect(example, mondai.id).toBeLessThan(first);
+        expect(answer, mondai.id).toContain(`${(mondai.example?.answer ?? 0) + 1}ばんです`);
+      }
+    });
 
-  it('reads every line in one of the three tape voices', () => {
-    const voices = new Set<number>(Object.values(MOCK_TEST_VOICES));
+    it('leaves time to read the choices after a ポイント理解 question', () => {
+      const point = listening.mondai.findIndex((mondai) => mondai.kind === 'pointListening');
+      const start = labels.indexOf(`もんだい${point + 1} 1ばん`);
 
-    for (const line of lines) {
-      expect(voices.has(line.voice ?? 0), line.text).toBe(true);
-    }
+      // The number, then the scene and question, then the reading pause.
+      expect(lines[start + 1].pauseAfterMs).toBe(READ_CHOICES_PAUSE_MS);
+    });
 
-    expect(mockTestClips(test).length).toBeLessThanOrEqual(lines.length);
-  });
-});
+    it('reads every line in one of the three tape voices', () => {
+      const voices = new Set<number>(Object.values(MOCK_TEST_VOICES));
+
+      for (const line of lines) {
+        expect(voices.has(line.voice ?? 0), line.text).toBe(true);
+      }
+
+      expect(mockTestClips(test).length).toBeLessThanOrEqual(lines.length);
+    });
+  }
+);
 
 describe('tapeSegmentStarts', () => {
   it('starts a part at each announcement and each new question', () => {

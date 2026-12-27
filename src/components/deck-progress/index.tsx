@@ -21,7 +21,12 @@ export function DeckProgress({ current, total, label }: DeckProgressProps) {
   const percent = total > 0 ? Math.min(100, (current / total) * 100) : 0;
 
   return (
-    <Box sx={{ width: '100%', maxWidth: FLASHCARD_MAX_WIDTH }}>
+    <Box
+      sx={{
+        width: '100%',
+        maxWidth: FLASHCARD_MAX_WIDTH
+      }}
+    >
       <Box
         sx={{
           display: 'flex',
@@ -37,7 +42,11 @@ export function DeckProgress({ current, total, label }: DeckProgressProps) {
         <Typography variant="body1" color="text.secondary" aria-hidden>
           <Box
             component="span"
-            sx={{ color: 'primary.main', fontWeight: 700, fontVariantNumeric: 'tabular-nums' }}
+            sx={{
+              color: 'primary.main',
+              fontWeight: 700,
+              fontVariantNumeric: 'tabular-nums'
+            }}
           >
             {current}
           </Box>
@@ -48,7 +57,10 @@ export function DeckProgress({ current, total, label }: DeckProgressProps) {
       </Box>
       <Box
         role="progressbar"
-        aria-label={t('course.vocabIndexFlashcardsProgress', { current, total })}
+        aria-label={t('course.vocabIndexFlashcardsProgress', {
+          current,
+          total
+        })}
         aria-valuemin={1}
         aria-valuemax={total}
         aria-valuenow={current}

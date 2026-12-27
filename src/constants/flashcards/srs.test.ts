@@ -47,10 +47,22 @@ describe('promptDueCardIds', () => {
   it('lists due cards that were on the list before today', () => {
     const store: ReviewStore = {
       cards: {
-        overdue: card({ due: TODAY - 2, last: TODAY - 10 }),
-        missedYesterday: card({ due: TODAY, last: TODAY - 1 }),
-        addedToday: card({ due: TODAY, last: TODAY }),
-        later: card({ due: TODAY + 3, last: TODAY - 1 })
+        overdue: card({
+          due: TODAY - 2,
+          last: TODAY - 10
+        }),
+        missedYesterday: card({
+          due: TODAY,
+          last: TODAY - 1
+        }),
+        addedToday: card({
+          due: TODAY,
+          last: TODAY
+        }),
+        later: card({
+          due: TODAY + 3,
+          last: TODAY - 1
+        })
       },
       newDay: 0,
       newCount: 0
@@ -85,7 +97,10 @@ describe('gradeCard', () => {
       interval: 0,
       reps: 0
     });
-    expect(gradeCard(undefined, 'good', TODAY)).toMatchObject({ due: TODAY + 3, reps: 1 });
+    expect(gradeCard(undefined, 'good', TODAY)).toMatchObject({
+      due: TODAY + 3,
+      reps: 1
+    });
   });
 
   it('spaces a remembered card out: 3, 8, 20, 50 days', () => {
@@ -103,8 +118,17 @@ describe('gradeCard', () => {
   it('brings a forgotten card back tomorrow and lowers its ease', () => {
     const forgotten = gradeCard(card(), 'again', TODAY);
 
-    expect(forgotten).toMatchObject({ due: TODAY + 1, interval: 0, ease: 2.3, reps: 0, lapses: 1 });
-    expect(gradeCard(forgotten, 'good', TODAY)).toMatchObject({ due: TODAY + 3, interval: 3 });
+    expect(forgotten).toMatchObject({
+      due: TODAY + 1,
+      interval: 0,
+      ease: 2.3,
+      reps: 0,
+      lapses: 1
+    });
+    expect(gradeCard(forgotten, 'good', TODAY)).toMatchObject({
+      due: TODAY + 3,
+      interval: 3
+    });
   });
 
   it('never lets the ease drop below 1.3', () => {
@@ -120,11 +144,22 @@ describe('gradeCard', () => {
   it('waits 3 days whether a card is remembered on first sight or after Not yet', () => {
     const missed = gradeCard(undefined, 'again', TODAY);
 
-    expect(gradeCard(missed, 'good', TODAY)).toMatchObject({ due: TODAY + 3, interval: 3 });
+    expect(gradeCard(missed, 'good', TODAY)).toMatchObject({
+      due: TODAY + 3,
+      interval: 3
+    });
   });
 
   it('always moves a remembered card at least one day further out', () => {
-    expect(nextInterval(card({ interval: 2, ease: 1.3 }), 'good')).toBe(3);
+    expect(
+      nextInterval(
+        card({
+          interval: 2,
+          ease: 1.3
+        }),
+        'good'
+      )
+    ).toBe(3);
   });
 });
 
@@ -138,9 +173,16 @@ describe('applyGrade', () => {
   });
 
   it('restarts the new-card count on a new day', () => {
-    const yesterday: ReviewStore = { cards: {}, newDay: TODAY - 1, newCount: 7 };
+    const yesterday: ReviewStore = {
+      cards: {},
+      newDay: TODAY - 1,
+      newCount: 7
+    };
 
-    expect(applyGrade(yesterday, 'a', 'good', TODAY)).toMatchObject({ newDay: TODAY, newCount: 1 });
+    expect(applyGrade(yesterday, 'a', 'good', TODAY)).toMatchObject({
+      newDay: TODAY,
+      newCount: 1
+    });
   });
 });
 
@@ -177,7 +219,11 @@ describe('addToReview', () => {
   });
 
   it('keeps the schedule of a card already on the list', () => {
-    const store: ReviewStore = { cards: { a: card({ due: TODAY + 8 }) }, newDay: 0, newCount: 0 };
+    const store: ReviewStore = {
+      cards: { a: card({ due: TODAY + 8 }) },
+      newDay: 0,
+      newCount: 0
+    };
 
     expect(addToReview(store, 'a', TODAY)).toBe(store);
   });
@@ -187,11 +233,19 @@ describe('sanitizeReviewStore', () => {
   it('drops malformed cards and fields', () => {
     expect(
       sanitizeReviewStore({
-        cards: { ok: card(), bad: { due: 'x' }, '': card() },
+        cards: {
+          ok: card(),
+          bad: { due: 'x' },
+          '': card()
+        },
         newDay: -1,
         newCount: 2.5
       })
-    ).toEqual({ cards: { ok: card() }, newDay: 0, newCount: 0 });
+    ).toEqual({
+      cards: { ok: card() },
+      newDay: 0,
+      newCount: 0
+    });
     expect(sanitizeReviewStore(null)).toEqual(EMPTY_REVIEW_STORE);
     expect(sanitizeReviewStore([])).toEqual(EMPTY_REVIEW_STORE);
   });
@@ -200,14 +254,23 @@ describe('sanitizeReviewStore', () => {
 describe('mergeReviewStores', () => {
   it('keeps the most recently reviewed copy of each card', () => {
     const local: ReviewStore = {
-      cards: { a: card({ last: TODAY, due: TODAY + 20 }), b: card({ last: TODAY - 5 }) },
+      cards: {
+        a: card({
+          last: TODAY,
+          due: TODAY + 20
+        }),
+        b: card({ last: TODAY - 5 })
+      },
       newDay: TODAY,
       newCount: 3
     };
     const remote: ReviewStore = {
       cards: {
         a: card({ last: TODAY - 2 }),
-        b: card({ last: TODAY - 1, due: TODAY + 9 }),
+        b: card({
+          last: TODAY - 1,
+          due: TODAY + 9
+        }),
         c: card()
       },
       newDay: TODAY,
@@ -218,23 +281,40 @@ describe('mergeReviewStores', () => {
     expect(merged.cards.a.due).toBe(TODAY + 20);
     expect(merged.cards.b.due).toBe(TODAY + 9);
     expect(merged.cards.c).toEqual(card());
-    expect(merged).toMatchObject({ newDay: TODAY, newCount: 5 });
+    expect(merged).toMatchObject({
+      newDay: TODAY,
+      newCount: 5
+    });
   });
 
   it('ignores a new-card count from an older day', () => {
     const merged = mergeReviewStores(
-      { cards: {}, newDay: TODAY - 1, newCount: 9 },
-      { cards: {}, newDay: TODAY, newCount: 2 }
+      {
+        cards: {},
+        newDay: TODAY - 1,
+        newCount: 9
+      },
+      {
+        cards: {},
+        newDay: TODAY,
+        newCount: 2
+      }
     );
 
-    expect(merged).toMatchObject({ newDay: TODAY, newCount: 2 });
+    expect(merged).toMatchObject({
+      newDay: TODAY,
+      newCount: 2
+    });
   });
 });
 
 describe('removeCard', () => {
   it('takes a card out of the schedule and leaves the rest', () => {
     const store: ReviewStore = {
-      cards: { a: card({ due: TODAY - 1 }), b: card({ due: TODAY }) },
+      cards: {
+        a: card({ due: TODAY - 1 }),
+        b: card({ due: TODAY })
+      },
       newDay: TODAY,
       newCount: 2
     };
@@ -242,12 +322,23 @@ describe('removeCard', () => {
 
     expect(next.cards).toEqual({ b: card({ due: TODAY }) });
     expect(dueCardIds(next, TODAY)).toEqual(['b']);
-    expect(next).toMatchObject({ newDay: TODAY, newCount: 2 });
+    expect(next).toMatchObject({
+      newDay: TODAY,
+      newCount: 2
+    });
     expect(removeCard(next, 'missing')).toBe(next);
   });
 
   it('drops cards an older build marked "no need to review"', () => {
-    const stored = { cards: { a: { ...card(), suspended: true }, b: card() } };
+    const stored = {
+      cards: {
+        a: {
+          ...card(),
+          suspended: true
+        },
+        b: card()
+      }
+    };
 
     expect(sanitizeReviewStore(stored).cards).toEqual({ b: card() });
   });
@@ -255,21 +346,39 @@ describe('removeCard', () => {
 
 describe('recordMiss', () => {
   it('brings a missed card back tomorrow without using a new-card slot', () => {
-    const store: ReviewStore = { cards: {}, newDay: TODAY, newCount: 3 };
+    const store: ReviewStore = {
+      cards: {},
+      newDay: TODAY,
+      newCount: 3
+    };
     const next = recordMiss(store, 'a', TODAY);
 
-    expect(next.cards.a).toMatchObject({ due: TODAY + 1, interval: 0 });
-    expect(next).toMatchObject({ newDay: TODAY, newCount: 3 });
+    expect(next.cards.a).toMatchObject({
+      due: TODAY + 1,
+      interval: 0
+    });
+    expect(next).toMatchObject({
+      newDay: TODAY,
+      newCount: 3
+    });
   });
 
   it('resets a learned card and counts the lapse', () => {
     const next = recordMiss(
-      { cards: { a: card({ due: TODAY + 30 }) }, newDay: 0, newCount: 0 },
+      {
+        cards: { a: card({ due: TODAY + 30 }) },
+        newDay: 0,
+        newCount: 0
+      },
       'a',
       TODAY
     );
 
-    expect(next.cards.a).toMatchObject({ due: TODAY + 1, interval: 0, lapses: 1 });
+    expect(next.cards.a).toMatchObject({
+      due: TODAY + 1,
+      interval: 0,
+      lapses: 1
+    });
   });
 
   it('changes nothing for a card already coming back tomorrow', () => {
@@ -281,7 +390,11 @@ describe('recordMiss', () => {
 
 describe('addAllToReview', () => {
   it('adds every card and keeps the ones already scheduled', () => {
-    const store: ReviewStore = { cards: { b: card({ due: TODAY + 8 }) }, newDay: 0, newCount: 0 };
+    const store: ReviewStore = {
+      cards: { b: card({ due: TODAY + 8 }) },
+      newDay: 0,
+      newCount: 0
+    };
     const next = addAllToReview(store, ['a', 'b', 'c'], TODAY);
 
     expect(Object.keys(next.cards).sort()).toEqual(['a', 'b', 'c']);
@@ -293,7 +406,16 @@ describe('addAllToReview', () => {
 describe('restoreCard', () => {
   it('undoes a grade, or takes a card back off the list', () => {
     const before = card({ due: TODAY });
-    const graded = applyGrade({ cards: { a: before }, newDay: 0, newCount: 0 }, 'a', 'good', TODAY);
+    const graded = applyGrade(
+      {
+        cards: { a: before },
+        newDay: 0,
+        newCount: 0
+      },
+      'a',
+      'good',
+      TODAY
+    );
 
     expect(restoreCard(graded, 'a', before).cards.a).toEqual(before);
     expect(restoreCard(graded, 'a', undefined).cards).toEqual({});
@@ -313,9 +435,24 @@ describe('nextReview', () => {
       newCount: 0
     };
 
-    expect(nextReview(store, TODAY)).toEqual({ day: TODAY + 2, count: 2 });
-    expect(nextReview({ cards: {}, newDay: 0, newCount: 0 }, TODAY)).toBeNull();
-    expect(nextReview(store, TODAY, (id) => id === 'later')).toEqual({ day: TODAY + 9, count: 1 });
+    expect(nextReview(store, TODAY)).toEqual({
+      day: TODAY + 2,
+      count: 2
+    });
+    expect(
+      nextReview(
+        {
+          cards: {},
+          newDay: 0,
+          newCount: 0
+        },
+        TODAY
+      )
+    ).toBeNull();
+    expect(nextReview(store, TODAY, (id) => id === 'later')).toEqual({
+      day: TODAY + 9,
+      count: 1
+    });
   });
 });
 
@@ -334,12 +471,24 @@ describe('reviewSchedule', () => {
     };
 
     expect(reviewSchedule(store, TODAY)).toEqual([
-      { day: TODAY, count: 2 },
-      { day: TODAY + 2, count: 2 },
-      { day: TODAY + 9, count: 1 }
+      {
+        day: TODAY,
+        count: 2
+      },
+      {
+        day: TODAY + 2,
+        count: 2
+      },
+      {
+        day: TODAY + 9,
+        count: 1
+      }
     ]);
     expect(reviewSchedule(store, TODAY, (id) => id === 'later2')).toEqual([
-      { day: TODAY + 9, count: 1 }
+      {
+        day: TODAY + 9,
+        count: 1
+      }
     ]);
     expect(reviewSchedule(EMPTY_REVIEW_STORE, TODAY)).toEqual([]);
   });
@@ -351,7 +500,10 @@ describe('reviewSchedule', () => {
 
     const days = reviewSchedule(store, TODAY);
 
-    expect(days[0]).toEqual({ day: TODAY, count: 2 });
+    expect(days[0]).toEqual({
+      day: TODAY,
+      count: 2
+    });
     expect(days.at(-1)?.count).toBe(1);
   });
 });
@@ -359,7 +511,11 @@ describe('reviewSchedule', () => {
 describe('removeAllFromReview', () => {
   it('takes every listed card off and leaves the others', () => {
     const store: ReviewStore = {
-      cards: { a: card(), b: card(), c: card() },
+      cards: {
+        a: card(),
+        b: card(),
+        c: card()
+      },
       newDay: 0,
       newCount: 0
     };
@@ -397,7 +553,11 @@ describe('reviewListBreakdown', () => {
 
     const counts = reviewListBreakdown(store);
 
-    expect(counts).toEqual({ remembered: 2, missed: 2, notReviewed: 2 });
+    expect(counts).toEqual({
+      remembered: 2,
+      missed: 2,
+      notReviewed: 2
+    });
     expect(counts.remembered + counts.missed + counts.notReviewed).toBe(
       Object.keys(store.cards).length
     );
@@ -419,10 +579,21 @@ describe('reviewListBreakdown', () => {
   it('reads older cards with no grade day by their interval', () => {
     const store: ReviewStore = {
       ...EMPTY_REVIEW_STORE,
-      cards: { old: card(), added: card({ interval: 0, reps: 0, last: TODAY }) }
+      cards: {
+        old: card(),
+        added: card({
+          interval: 0,
+          reps: 0,
+          last: TODAY
+        })
+      }
     };
 
-    expect(reviewListBreakdown(store)).toEqual({ remembered: 1, missed: 0, notReviewed: 1 });
+    expect(reviewListBreakdown(store)).toEqual({
+      remembered: 1,
+      missed: 0,
+      notReviewed: 1
+    });
   });
 });
 
@@ -430,12 +601,32 @@ describe('reviewEarly', () => {
   const store: ReviewStore = {
     cards: {
       today: card({ due: TODAY }),
-      remembered: card({ due: TODAY + 1, interval: 3 }),
-      tomorrow1: card({ due: TODAY + 1, interval: 0, missed: true }),
-      tomorrow2: card({ due: TODAY + 1, interval: 0, missed: true }),
+      remembered: card({
+        due: TODAY + 1,
+        interval: 3
+      }),
+      tomorrow1: card({
+        due: TODAY + 1,
+        interval: 0,
+        missed: true
+      }),
+      tomorrow2: card({
+        due: TODAY + 1,
+        interval: 0,
+        missed: true
+      }),
       // Added to the list, never reviewed: not missed.
-      added: card({ due: TODAY + 1, interval: 0, reps: 0, last: TODAY }),
-      later: card({ due: TODAY + 9, interval: 0, missed: true })
+      added: card({
+        due: TODAY + 1,
+        interval: 0,
+        reps: 0,
+        last: TODAY
+      }),
+      later: card({
+        due: TODAY + 9,
+        interval: 0,
+        missed: true
+      })
     },
     newDay: 0,
     newCount: 0
@@ -449,7 +640,11 @@ describe('reviewEarly', () => {
     const next = reviewEarly(store, ['tomorrow1', 'tomorrow2', 'remembered', 'missing'], TODAY);
 
     expect(dueCardIds(next, TODAY).sort()).toEqual(['today', 'tomorrow1', 'tomorrow2']);
-    expect(next.cards.tomorrow1).toEqual({ ...store.cards.tomorrow1, due: TODAY, pulledOn: TODAY });
+    expect(next.cards.tomorrow1).toEqual({
+      ...store.cards.tomorrow1,
+      due: TODAY,
+      pulledOn: TODAY
+    });
     expect(next.cards.later).toBe(store.cards.later);
     expect(next.cards.remembered).toBe(store.cards.remembered);
     expect(reviewEarly(store, ['today'], TODAY)).toBe(store);
@@ -502,7 +697,15 @@ describe('packPools', () => {
       cards[`later2:${i}`] = card(T + 2, T - 3);
     }
 
-    const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf);
+    const packed = packPools(
+      {
+        ...EMPTY_REVIEW_STORE,
+        cards
+      },
+      T,
+      () => 100,
+      groupOf
+    );
 
     expect(countByDay(packed, '')).toEqual({
       [T]: 100,
@@ -532,37 +735,85 @@ describe('packPools', () => {
       cards[`kanji:grade-1:${i}`] = card(T);
     }
 
-    const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf);
+    const packed = packPools(
+      {
+        ...EMPTY_REVIEW_STORE,
+        cards
+      },
+      T,
+      () => 100,
+      groupOf
+    );
 
-    expect(countByDay(packed, 'kanji:')).toEqual({ [T]: 100, [T + 1]: 50 });
-    expect(countByDay(packed, '1:')).toEqual({ [T]: 100, [T + 1]: 50 });
+    expect(countByDay(packed, 'kanji:')).toEqual({
+      [T]: 100,
+      [T + 1]: 50
+    });
+    expect(countByDay(packed, '1:')).toEqual({
+      [T]: 100,
+      [T + 1]: 50
+    });
   });
 
   it('gives a card just graded "again" a place in the earliest pool', () => {
     const cards: Record<string, ReturnType<typeof card>> = {};
 
     for (let i = 0; i < 100; i += 1) {
-      cards[`1:${i}`] = { ...card(T + 1, T - 5), interval: 8, reps: 2, ...remembered };
+      cards[`1:${i}`] = {
+        ...card(T + 1, T - 5),
+        interval: 8,
+        reps: 2,
+        ...remembered
+      };
     }
 
     cards['2:0'] = card(T + 1, T);
 
-    const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf);
+    const packed = packPools(
+      {
+        ...EMPTY_REVIEW_STORE,
+        cards
+      },
+      T,
+      () => 100,
+      groupOf
+    );
 
     expect(packed.cards['2:0'].due).toBe(T + 1);
-    expect(countByDay(packed, '1:')).toEqual({ [T + 1]: 99, [T + 2]: 1 });
+    expect(countByDay(packed, '1:')).toEqual({
+      [T + 1]: 99,
+      [T + 2]: 1
+    });
   });
 
   it('pushes a card just remembered out of a full day, not the ones already there', () => {
     const cards: Record<string, ReturnType<typeof card>> = {};
 
     for (let i = 0; i < 100; i += 1) {
-      cards[`1:${i}`] = { ...card(T + 3, T - 5), interval: 8, reps: 2, ...remembered };
+      cards[`1:${i}`] = {
+        ...card(T + 3, T - 5),
+        interval: 8,
+        reps: 2,
+        ...remembered
+      };
     }
 
-    cards['2:0'] = { ...card(T + 3, T), interval: 3, reps: 1, ...remembered };
+    cards['2:0'] = {
+      ...card(T + 3, T),
+      interval: 3,
+      reps: 1,
+      ...remembered
+    };
 
-    const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf);
+    const packed = packPools(
+      {
+        ...EMPTY_REVIEW_STORE,
+        cards
+      },
+      T,
+      () => 100,
+      groupOf
+    );
 
     expect(packed.cards['2:0'].due).toBe(T + 4);
     expect(packed.cards['1:0'].due).toBe(T + 3);
@@ -575,9 +826,27 @@ describe('packPools', () => {
       cards[`3:${i}`] = card(T - 1);
     }
 
-    const once = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf);
+    const once = packPools(
+      {
+        ...EMPTY_REVIEW_STORE,
+        cards
+      },
+      T,
+      () => 100,
+      groupOf
+    );
 
-    expect(packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf)).toEqual(once);
+    expect(
+      packPools(
+        {
+          ...EMPTY_REVIEW_STORE,
+          cards
+        },
+        T,
+        () => 100,
+        groupOf
+      )
+    ).toEqual(once);
     expect(packPools(once, T, () => 100, groupOf)).toBe(once);
   });
 
@@ -591,20 +860,36 @@ describe('packPools', () => {
 
     const sizes: Record<string, number> = { kanji: 50 };
     const packed = packPools(
-      { ...EMPTY_REVIEW_STORE, cards },
+      {
+        ...EMPTY_REVIEW_STORE,
+        cards
+      },
       T,
       (group) => sizes[group] ?? 0,
       groupOf
     );
 
-    expect(countByDay(packed, 'kanji:')).toEqual({ [T]: 50, [T + 1]: 50, [T + 2]: 50 });
+    expect(countByDay(packed, 'kanji:')).toEqual({
+      [T]: 50,
+      [T + 1]: 50,
+      [T + 2]: 50
+    });
     expect(countByDay(packed, '1:')).toEqual({ [T]: 150 });
   });
 
   it('keeps only sizes on a 50-card step, with no limit by default', () => {
     expect(
-      sanitizeReviewPoolSizes({ vocab: 100, kanji: 7, grammar: 0, radical: '50', 'kana-h': 350 })
-    ).toEqual({ vocab: 100, 'kana-h': 350 });
+      sanitizeReviewPoolSizes({
+        vocab: 100,
+        kanji: 7,
+        grammar: 0,
+        radical: '50',
+        'kana-h': 350
+      })
+    ).toEqual({
+      vocab: 100,
+      'kana-h': 350
+    });
     expect(sanitizeReviewPoolSizes(null)).toEqual({});
   });
 
@@ -615,7 +900,15 @@ describe('packPools', () => {
       cards[`${(i % 25) + 1}:${i}`] = card(T);
     }
 
-    const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf);
+    const packed = packPools(
+      {
+        ...EMPTY_REVIEW_STORE,
+        cards
+      },
+      T,
+      () => 100,
+      groupOf
+    );
     const moved = Object.entries(packed.cards).find(([, c]) => c.due > T);
 
     expect(moved?.[1].planned).toBe(T);
@@ -627,7 +920,10 @@ describe('packPools', () => {
 
     const released = releasePools(graded, 'vocab', groupOf);
 
-    expect(countByDay(released, '')).toEqual({ [T]: 497, [T + 3]: 3 });
+    expect(countByDay(released, '')).toEqual({
+      [T]: 497,
+      [T + 3]: 3
+    });
     expect(Object.values(released.cards).some((c) => c.planned !== undefined)).toBe(false);
     // A larger limit packs them again from their own day; the 3 graded today use part of today.
     expect(
@@ -650,7 +946,15 @@ describe('packPools', () => {
       cards[`${(i % 25) + 1}:${i}`] = card(T - 5);
     }
 
-    const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf);
+    const packed = packPools(
+      {
+        ...EMPTY_REVIEW_STORE,
+        cards
+      },
+      T,
+      () => 100,
+      groupOf
+    );
     const todays = Object.keys(packed.cards).filter((id) => packed.cards[id].due === T);
     // Finish today: 60 remembered, 40 not.
     const done = todays.reduce(
@@ -679,12 +983,23 @@ describe('packPools', () => {
     const cards: Record<string, ReturnType<typeof card>> = {};
 
     for (let i = 0; i < 80; i += 1) {
-      cards[`1:${i}`] = { ...card(T, T), ...remembered };
+      cards[`1:${i}`] = {
+        ...card(T, T),
+        ...remembered
+      };
     }
 
     expect(
       countByDay(
-        packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 50, groupOf),
+        packPools(
+          {
+            ...EMPTY_REVIEW_STORE,
+            cards
+          },
+          T,
+          () => 50,
+          groupOf
+        ),
         ''
       )
     ).toEqual({
@@ -695,7 +1010,16 @@ describe('packPools', () => {
 
   it('keeps the original day through sanitizing', () => {
     const store = sanitizeReviewStore({
-      cards: { '1:0': { ...card(T + 2), planned: T }, '1:1': { ...card(T + 2), planned: T + 5 } }
+      cards: {
+        '1:0': {
+          ...card(T + 2),
+          planned: T
+        },
+        '1:1': {
+          ...card(T + 2),
+          planned: T + 5
+        }
+      }
     });
 
     expect(store.cards['1:0'].planned).toBe(T);
@@ -706,18 +1030,35 @@ describe('packPools', () => {
     const cards: Record<string, ReturnType<typeof card>> = {};
 
     for (let i = 0; i < 30; i += 1) {
-      cards[`1:${i}`] = { ...card(T + 1, T), planned: T };
+      cards[`1:${i}`] = {
+        ...card(T + 1, T),
+        planned: T
+      };
     }
 
     for (let i = 0; i < 70; i += 1) {
-      cards[`2:${i}`] = { ...card(T + 1, T - 7), interval: 8, reps: 2, ...remembered };
+      cards[`2:${i}`] = {
+        ...card(T + 1, T - 7),
+        interval: 8,
+        reps: 2,
+        ...remembered
+      };
     }
 
     const pack = (store: ReviewStore) => packPools(store, T, () => 100, groupOf);
     const early = pack(
       reviewEarly(
-        { ...EMPTY_REVIEW_STORE, cards },
-        missedCardIdsDueOn(pack({ ...EMPTY_REVIEW_STORE, cards }), T + 1),
+        {
+          ...EMPTY_REVIEW_STORE,
+          cards
+        },
+        missedCardIdsDueOn(
+          pack({
+            ...EMPTY_REVIEW_STORE,
+            cards
+          }),
+          T + 1
+        ),
         T
       )
     );
@@ -731,12 +1072,25 @@ describe('packPools', () => {
     const cards: Record<string, ReturnType<typeof card>> = {};
 
     for (let i = 0; i < 300; i += 1) {
-      cards[`1:${i}`] = { ...card(T - 2, T - 10), interval: 8, reps: 2, ...remembered };
+      cards[`1:${i}`] = {
+        ...card(T - 2, T - 10),
+        interval: 8,
+        reps: 2,
+        ...remembered
+      };
     }
 
     cards['2:0'] = card(T - 3, T - 4);
 
-    const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 100, groupOf);
+    const packed = packPools(
+      {
+        ...EMPTY_REVIEW_STORE,
+        cards
+      },
+      T,
+      () => 100,
+      groupOf
+    );
 
     expect(packed.cards['2:0'].due).toBe(T);
   });
@@ -746,7 +1100,12 @@ describe('packPools', () => {
 
     // Today's pool of 100 is done: 60 remembered, 40 missed (back tomorrow).
     for (let i = 0; i < 60; i += 1) {
-      cards[`1:${i}`] = { ...card(T + 3, T), interval: 3, reps: 1, ...remembered };
+      cards[`1:${i}`] = {
+        ...card(T + 3, T),
+        interval: 3,
+        reps: 1,
+        ...remembered
+      };
     }
 
     for (let i = 0; i < 40; i += 1) {
@@ -755,7 +1114,10 @@ describe('packPools', () => {
 
     // Missed on earlier days, moved to tomorrow by the pool; and a backlog.
     for (let i = 0; i < 20; i += 1) {
-      cards[`3:${i}`] = { ...card(T + 1, T - 4), planned: T - 3 };
+      cards[`3:${i}`] = {
+        ...card(T + 1, T - 4),
+        planned: T - 3
+      };
     }
 
     for (let i = 0; i < 200; i += 1) {
@@ -769,7 +1131,10 @@ describe('packPools', () => {
     }
 
     const pack = (store: ReviewStore) => packPools(store, T, () => 100, groupOf);
-    const before = pack({ ...EMPTY_REVIEW_STORE, cards });
+    const before = pack({
+      ...EMPTY_REVIEW_STORE,
+      cards
+    });
     const missed = missedCardIdsDueOn(before, T + 1);
 
     expect(missed).toHaveLength(60);
@@ -786,10 +1151,23 @@ describe('packPools', () => {
     const cards: Record<string, ReviewCard> = { '1:0': added.cards['1:0'] };
 
     for (let i = 0; i < 50; i += 1) {
-      cards[`2:${i}`] = { ...card(T, T - 5), interval: 8, reps: 2, ...remembered };
+      cards[`2:${i}`] = {
+        ...card(T, T - 5),
+        interval: 8,
+        reps: 2,
+        ...remembered
+      };
     }
 
-    const packed = packPools({ ...EMPTY_REVIEW_STORE, cards }, T, () => 50, groupOf);
+    const packed = packPools(
+      {
+        ...EMPTY_REVIEW_STORE,
+        cards
+      },
+      T,
+      () => 50,
+      groupOf
+    );
 
     expect(packed.cards['1:0'].due).toBe(T + 1);
     expect(missedCardIdsDueOn(packed, T + 1)).toEqual([]);
@@ -800,7 +1178,13 @@ describe('packPools', () => {
   it('puts pool moves back on a page with no limit', () => {
     const store = {
       ...EMPTY_REVIEW_STORE,
-      cards: { '1:0': { ...card(T + 2), planned: T - 1 }, '1:1': card(T + 1) }
+      cards: {
+        '1:0': {
+          ...card(T + 2),
+          planned: T - 1
+        },
+        '1:1': card(T + 1)
+      }
     };
     const unlimited = packPools(store, T, () => 0, groupOf);
 
@@ -811,11 +1195,27 @@ describe('packPools', () => {
   it('reads the missed and pulled marks from older stores', () => {
     const store = sanitizeReviewStore({
       cards: {
-        missed: { ...card(T + 1, T), missed: undefined },
-        added: { ...card(T, T), missed: undefined },
-        movedAdded: { ...card(T + 2, T), missed: undefined, planned: T },
-        pulled: { ...card(T, T), pulledOn: T },
-        stale: { ...card(T + 1, T), pulledOn: T }
+        missed: {
+          ...card(T + 1, T),
+          missed: undefined
+        },
+        added: {
+          ...card(T, T),
+          missed: undefined
+        },
+        movedAdded: {
+          ...card(T + 2, T),
+          missed: undefined,
+          planned: T
+        },
+        pulled: {
+          ...card(T, T),
+          pulledOn: T
+        },
+        stale: {
+          ...card(T + 1, T),
+          pulledOn: T
+        }
       }
     });
 
@@ -827,7 +1227,10 @@ describe('packPools', () => {
   });
 
   it('does nothing without a limit', () => {
-    const store = { ...EMPTY_REVIEW_STORE, cards: { '1:0': card(T - 4) } };
+    const store = {
+      ...EMPTY_REVIEW_STORE,
+      cards: { '1:0': card(T - 4) }
+    };
 
     expect(packPools(store, T, () => 0, groupOf)).toBe(store);
   });
@@ -844,8 +1247,14 @@ describe('newGrammarSiblings', () => {
     const { add, known } = newGrammarSiblings(store, idsByPoint, new Set(), TODAY);
 
     expect(add).toEqual([
-      { id: 'grammar:12:1:1', due: TODAY },
-      { id: 'grammar:12:1:2', due: TODAY }
+      {
+        id: 'grammar:12:1:1',
+        due: TODAY
+      },
+      {
+        id: 'grammar:12:1:2',
+        due: TODAY
+      }
     ]);
     expect(known).toEqual(['grammar:12:1', 'grammar:12:1:1', 'grammar:12:1:2']);
   });
@@ -861,23 +1270,40 @@ describe('newGrammarSiblings', () => {
     const store: ReviewStore = {
       ...EMPTY_REVIEW_STORE,
       cards: {
-        'grammar:12:2': { ...card({ due: TODAY + 20, interval: 8 }), planned: TODAY + 12 }
+        'grammar:12:2': {
+          ...card({
+            due: TODAY + 20,
+            interval: 8
+          }),
+          planned: TODAY + 12
+        }
       }
     };
 
     expect(newGrammarSiblings(store, idsByPoint, new Set(['grammar:12:2']), TODAY).add).toEqual([
-      { id: 'grammar:12:2:1', due: TODAY }
+      {
+        id: 'grammar:12:2:1',
+        due: TODAY
+      }
     ]);
   });
 
   it('never dates a new card before today', () => {
     const store: ReviewStore = {
       ...EMPTY_REVIEW_STORE,
-      cards: { 'grammar:12:2': card({ due: TODAY - 3, interval: 3 }) }
+      cards: {
+        'grammar:12:2': card({
+          due: TODAY - 3,
+          interval: 3
+        })
+      }
     };
 
     expect(newGrammarSiblings(store, idsByPoint, new Set(), TODAY).add).toEqual([
-      { id: 'grammar:12:2:1', due: TODAY }
+      {
+        id: 'grammar:12:2:1',
+        due: TODAY
+      }
     ]);
   });
 });
@@ -915,7 +1341,11 @@ describe('addToReview on a later day', () => {
     const store = addToReview(EMPTY_REVIEW_STORE, 'grammar:12:1:1', TODAY, TODAY + 5);
     const saved = sanitizeReviewStore(JSON.parse(JSON.stringify(store)));
 
-    expect(saved.cards['grammar:12:1:1']).toMatchObject({ due: TODAY + 5, interval: 0, reps: 0 });
+    expect(saved.cards['grammar:12:1:1']).toMatchObject({
+      due: TODAY + 5,
+      interval: 0,
+      reps: 0
+    });
     expect(dueCardIds(saved, TODAY)).toEqual([]);
     expect(missedCardIdsDueOn(saved, TODAY + 5)).toEqual([]);
   });

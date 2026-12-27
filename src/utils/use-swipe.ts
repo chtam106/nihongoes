@@ -20,7 +20,13 @@ export function useSwipe({ onSwipeLeft, onSwipeRight }: SwipeHandlers) {
 
   return {
     onPointerDown: (event: PointerEvent) => {
-      start.current = event.pointerType === 'mouse' ? null : { x: event.clientX, y: event.clientY };
+      start.current =
+        event.pointerType === 'mouse'
+          ? null
+          : {
+              x: event.clientX,
+              y: event.clientY
+            };
     },
     onPointerUp: (event: PointerEvent) => {
       const from = start.current;

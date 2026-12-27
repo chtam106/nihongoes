@@ -5,9 +5,12 @@ import {
   getPartRadical,
   getRadicalByChar,
   getRadicalByNumber,
-  radicals
+  radicalsIn
 } from '@/constants/kanji/index.ts';
-import { kanjiTracks } from '@/constants/kanji/tracks.ts';
+import { kanjiTracksIn } from '@/constants/kanji/tracks.ts';
+
+const radicals = radicalsIn('vi');
+const kanjiTracks = kanjiTracksIn('vi');
 
 describe('formatRadicalMeaning', () => {
   it('formats 犬 with bracketed Hán-Việt', () => {
@@ -32,15 +35,15 @@ describe('formatRadicalMeaning', () => {
 
 describe('getRadicalByChar', () => {
   it('finds radicals by their combining forms', () => {
-    expect(getRadicalByChar('川')?.number).toBe(47);
-    expect(getRadicalByChar('覀')?.number).toBe(146);
-    expect(getRadicalByChar('⺼')?.number).toBe(130);
-    expect(getRadicalByChar('旡')?.number).toBe(71);
+    expect(getRadicalByChar('川', 'vi')?.number).toBe(47);
+    expect(getRadicalByChar('覀', 'vi')?.number).toBe(146);
+    expect(getRadicalByChar('⺼', 'vi')?.number).toBe(130);
+    expect(getRadicalByChar('旡', 'vi')?.number).toBe(71);
   });
 
   it('does not treat separate characters as radicals', () => {
     for (const char of ['母', '尤', '西', '采']) {
-      expect(getRadicalByChar(char)).toBeUndefined();
+      expect(getRadicalByChar(char, 'vi')).toBeUndefined();
     }
   });
 
@@ -55,7 +58,7 @@ describe('getRadicalByChar', () => {
             return [`${track.slug} ${entry.char}: ${radicalParts.length} radical parts`];
           }
 
-          const radical = getRadicalByNumber(part.radical);
+          const radical = getRadicalByNumber(part.radical, 'vi');
           const forms = radical ? [radical.char, ...(radical.variants ?? [])] : [];
 
           return forms.includes(part.char)
@@ -77,7 +80,7 @@ describe('getRadicalByChar', () => {
         .find((entry) => entry.char === char)
         ?.parts.find((part) => part.role === 'radical');
 
-    expect(getPartRadical(radicalOf('都')!)?.number).toBe(163);
-    expect(getPartRadical(radicalOf('院')!)?.number).toBe(170);
+    expect(getPartRadical(radicalOf('都')!, 'vi')?.number).toBe(163);
+    expect(getPartRadical(radicalOf('院')!, 'vi')?.number).toBe(170);
   });
 });

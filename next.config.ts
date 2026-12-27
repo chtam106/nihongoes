@@ -4,6 +4,49 @@ import createNextIntlPlugin from 'next-intl/plugin';
 
 const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
 
+type SiteRedirect = { source: string; destination: string; permanent: boolean };
+
+/** Old addresses, the same in both languages (`/vi/...` and the root). */
+const OLD_ADDRESSES: SiteRedirect[] = [
+  {
+    source: '/:level(n5|n4)/vocabulary',
+    destination: '/vocabulary',
+    permanent: true
+  },
+  {
+    source: '/n5/sentences',
+    destination: '/n5/lesson-1/sentences',
+    permanent: true
+  },
+  {
+    source: '/n4/sentences',
+    destination: '/n4/lesson-26/sentences',
+    permanent: true
+  },
+  // Lesson reading was cleared to be rewritten: drop this redirect when it is back.
+  {
+    source: '/:level(n5|n4)/:lessonId/reading',
+    destination: '/:level/:lessonId',
+    permanent: false
+  },
+  // Kanji writing practice of a lesson was removed; the kanji track keeps its own.
+  {
+    source: '/:level(n5|n4)/:lessonId/writing',
+    destination: '/:level/:lessonId',
+    permanent: true
+  },
+  {
+    source: '/flashcards/review',
+    destination: '/review',
+    permanent: true
+  },
+  {
+    source: '/:path(drive|sync)',
+    destination: '/',
+    permanent: true
+  }
+];
+
 const nextConfig: NextConfig = {
   // Allow a separate build output dir (e.g. `NEXT_DIST_DIR=.next-prod`) so a
   // production build can run alongside a `next dev` server without both fighting
@@ -14,48 +57,21 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: import.meta.dirname
   },
+  experimental: {
+    // The root layout is under `[locale]`, so an unknown address needs its own document.
+    globalNotFound: true
+  },
   async redirects() {
     return [
-      {
-        source: '/:level(n5|n4)/vocabulary',
-        destination: '/vocabulary',
-        permanent: true
-      },
-      {
-        source: '/n5/sentences',
-        destination: '/n5/lesson-1/sentences',
-        permanent: true
-      },
-      {
-        source: '/n4/sentences',
-        destination: '/n4/lesson-26/sentences',
-        permanent: true
-      },
-      // Lesson reading was cleared to be rewritten: drop this redirect when it is back.
-      {
-        source: '/:level(n5|n4)/:lessonId/reading',
-        destination: '/:level/:lessonId',
-        permanent: false
-      },
-      // Kanji writing practice of a lesson was removed; the kanji track keeps its own.
-      {
-        source: '/:level(n5|n4)/:lessonId/writing',
-        destination: '/:level/:lessonId',
-        permanent: true
-      },
-      {
-        source: '/flashcards/review',
-        destination: '/review',
-        permanent: true
-      },
-      {
-        source: '/:path(drive|sync)',
-        destination: '/',
-        permanent: true
-      }
+      ...OLD_ADDRESSES,
+      ...OLD_ADDRESSES.map(({ source, destination, permanent }) => ({
+        source: `/vi${source}`,
+        destination: destination === '/' ? '/vi' : `/vi${destination}`,
+        permanent
+      }))
     ];
   }
-  // Runs on a server (Vercel), for the redirects above and custom flashcard collection
+  // Runs on a server (Vercel), for `src/proxy.ts`, the redirects above and custom flashcard collection
   // pages; every other route is pre-rendered, so there is no `output: 'export'`.
 };
 

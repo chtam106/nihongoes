@@ -226,7 +226,10 @@ function ClockPicture({ hour, minute }: ClockPictureProps) {
   const hand = (degrees: number, length: number) => {
     const radians = ((degrees - 90) * Math.PI) / 180;
 
-    return { x2: 60 + length * Math.cos(radians), y2: 52 + length * Math.sin(radians) };
+    return {
+      x2: 60 + length * Math.cos(radians),
+      y2: 52 + length * Math.sin(radians)
+    };
   };
   const hourHand = hand(((hour % 12) + minute / 60) * 30, 20);
   const minuteHand = hand(minute * 6, 31);
@@ -307,10 +310,22 @@ function Vase({ x, y }: VaseProps) {
 }
 
 const VASE_SPOTS = {
-  tvSide: { x: 104, y: 62 },
-  table: { x: 26, y: 72 },
-  window: { x: 25, y: 38 },
-  tvTop: { x: 76, y: 38 }
+  tvSide: {
+    x: 104,
+    y: 62
+  },
+  table: {
+    x: 26,
+    y: 72
+  },
+  window: {
+    x: 25,
+    y: 38
+  },
+  tvTop: {
+    x: 76,
+    y: 38
+  }
 } as const;
 
 type PlacePictureProps = {
@@ -475,12 +490,24 @@ function SkirtPicture({ length, print }: SkirtPictureProps) {
 }
 
 const MAP_CORNERS = [
-  { corner: 1, y: 43 },
-  { corner: 2, y: 9 }
+  {
+    corner: 1,
+    y: 43
+  },
+  {
+    corner: 2,
+    y: 9
+  }
 ] as const;
 const MAP_SIDES = [
-  { side: 'left', x: 14 },
-  { side: 'right', x: 82 }
+  {
+    side: 'left',
+    x: 14
+  },
+  {
+    side: 'right',
+    x: 82
+  }
 ] as const;
 
 type MapPictureProps = {
@@ -526,7 +553,12 @@ type DesksPictureProps = {
 /** Desks side by side seen from above, chairs along both long sides. */
 function DesksPicture({ desks, chairs }: DesksPictureProps) {
   const columns = desks === 2 ? [27, 60, 93] : [42, 60, 78];
-  const spots = [22, 74].flatMap((y) => columns.map((x) => ({ x, y })));
+  const spots = [22, 74].flatMap((y) =>
+    columns.map((x) => ({
+      x,
+      y
+    }))
+  );
 
   return (
     <>
@@ -1273,7 +1305,12 @@ export function MockPictureView({ picture, label }: MockPictureViewProps) {
       role="img"
       aria-label={label}
       viewBox="0 0 120 100"
-      sx={{ display: 'block', width: '100%', maxWidth: 160, color: 'text.primary' }}
+      sx={{
+        display: 'block',
+        width: '100%',
+        maxWidth: 160,
+        color: 'text.primary'
+      }}
     >
       <g {...LINE}>
         {picture.kind === 'items' && <ItemsPicture items={picture.items} />}

@@ -43,7 +43,15 @@ export function VocabHeadword({
       variant={variant}
       component="div"
       lang="ja"
-      sx={[{ fontWeight: 600, lineHeight: 1.3 }, ...(sx == null ? [] : [sx])] as SxProps<Theme>}
+      sx={
+        [
+          {
+            fontWeight: 600,
+            lineHeight: 1.3
+          },
+          ...(sx == null ? [] : [sx])
+        ] as SxProps<Theme>
+      }
     >
       {display}
     </Typography>

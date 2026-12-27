@@ -3,24 +3,27 @@ import {
   formatRadicalMeaning,
   getRadicalStrokeIndex,
   groupRadicalsByStrokes,
-  radicals,
+  RADICAL_COUNT,
+  radicalsIn,
   radicalsInStrokeOrder,
   type Radical,
   type RadicalStrokeGroup
 } from './radicals.ts';
+import type { Locale } from '@/i18n/locale.ts';
 import type { KanjiComponent, KanjiEntry } from './types.ts';
 
 export * from './types.ts';
 export {
   formatRadicalComponentMeaning,
   formatRadicalMeaning,
-  radicals,
+  RADICAL_COUNT,
+  radicalsIn,
   radicalsInStrokeOrder,
   groupRadicalsByStrokes,
   getRadicalStrokeIndex
 };
 export type { Radical, RadicalStrokeGroup };
-export { KANJI_TRACK_META, type KanjiTrackMeta, type KanjiTrackSlug } from './track-meta.ts';
+export { kanjiTrackMetaIn, type KanjiTrackMeta, type KanjiTrackSlug } from './track-meta.ts';
 export type { KanjiTrack } from './tracks.ts';
 
 export const KANJI_BASE_PATH = '/kanji';
@@ -36,7 +39,9 @@ export const KANJI_RADICALS_PATH = `${KANJI_BASE_PATH}/radicals`;
 export const KANJI_RADICALS_QUIZ_PATH = `${KANJI_RADICALS_PATH}/quiz`;
 
 /** The radical with this Kangxi number (1-214). */
-export function getRadicalByNumber(number: number): Radical | undefined {
+export function getRadicalByNumber(number: number, locale: Locale): Radical | undefined {
+  const radicals = radicalsIn(locale);
+
   return radicals[number - 1]?.number === number
     ? radicals[number - 1]
     : radicals.find((radical) => radical.number === number);
@@ -46,13 +51,17 @@ export function getRadicalByNumber(number: number): Radical | undefined {
  * The radical a kanji part stands for: the main radical by its Kangxi number,
  * any other part by its glyph (阝 alone cannot tell 邑 from 阜).
  */
-export function getPartRadical(part: KanjiComponent): Radical | undefined {
-  return part.role === 'radical' ? getRadicalByNumber(part.radical) : getRadicalByChar(part.char);
+export function getPartRadical(part: KanjiComponent, locale: Locale): Radical | undefined {
+  return part.role === 'radical'
+    ? getRadicalByNumber(part.radical, locale)
+    : getRadicalByChar(part.char, locale);
 }
 
 /** Find a radical by its standalone character or any of its combining variants. */
-export function getRadicalByChar(char: string): Radical | undefined {
-  return radicals.find((radical) => radical.char === char || radical.variants?.includes(char));
+export function getRadicalByChar(char: string, locale: Locale): Radical | undefined {
+  return radicalsIn(locale).find(
+    (radical) => radical.char === char || radical.variants?.includes(char)
+  );
 }
 
 /**
@@ -118,10 +127,16 @@ export function splitKanjiMeaning(value: string): { hanViet: string | null; mean
   const rest = index === -1 ? '' : value.slice(index + separator.length).trim();
 
   if (!hanViet || !rest) {
-    return { hanViet: null, meaning: value };
+    return {
+      hanViet: null,
+      meaning: value
+    };
   }
 
-  return { hanViet: capitalizeHanViet(hanViet), meaning: rest };
+  return {
+    hanViet: capitalizeHanViet(hanViet),
+    meaning: rest
+  };
 }
 
 /**

@@ -1,3 +1,4 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { KanjiLesson } from '@/types/kanji.ts';
 
 // Kanji domain types are declared in `@/types/kanji.ts`; re-exported here so
@@ -9,8 +10,8 @@ export * from '@/types/kanji.ts';
  * course `withSequentialNumbers` helper so lessons can be reordered freely.
  */
 export function withSequentialNumbers(
-  lessons: Omit<KanjiLesson, 'id' | 'number'>[]
-): KanjiLesson[] {
+  lessons: Omit<KanjiLesson<Bilingual>, 'id' | 'number'>[]
+): KanjiLesson<Bilingual>[] {
   return lessons.map((lesson, index) => ({
     ...lesson,
     number: index + 1,

@@ -44,7 +44,12 @@ export function sanitizeMockResults(value: unknown): MockLastResults {
     const { total, max, passed, at } = entry as Record<string, unknown>;
 
     if (isScore(total) && isScore(max) && typeof passed === 'boolean' && isScore(at)) {
-      results[path] = { total, max, passed, at };
+      results[path] = {
+        total,
+        max,
+        passed,
+        at
+      };
     }
   }
 

@@ -77,7 +77,13 @@ function RomajiInputAnswer({
 
   return (
     <Stack spacing={4} sx={{ alignItems: 'center' }}>
-      <Box aria-live="polite" sx={{ display: 'grid', justifyItems: 'center' }}>
+      <Box
+        aria-live="polite"
+        sx={{
+          display: 'grid',
+          justifyItems: 'center'
+        }}
+      >
         <Link
           component="button"
           type="button"
@@ -115,7 +121,11 @@ function RomajiInputAnswer({
           <Typography
             lang="en"
             variant="body1"
-            sx={{ color: 'text.secondary', fontWeight: 500, lineHeight: 1.66 }}
+            sx={{
+              color: 'text.secondary',
+              fontWeight: 500,
+              lineHeight: 1.66
+            }}
           >
             {correctRomaji}
           </Typography>
@@ -128,7 +138,12 @@ function RomajiInputAnswer({
           event.preventDefault();
           handleSubmit();
         }}
-        sx={{ display: 'flex', gap: 1.5, justifyContent: 'center', alignItems: 'center' }}
+        sx={{
+          display: 'flex',
+          gap: 1.5,
+          justifyContent: 'center',
+          alignItems: 'center'
+        }}
       >
         <TextField
           value={value}
@@ -165,7 +180,10 @@ function RomajiInputAnswer({
           type="submit"
           variant="contained"
           disabled={answeredCorrectly}
-          sx={{ height: 48, flexShrink: 0 }}
+          sx={{
+            height: 48,
+            flexShrink: 0
+          }}
         >
           {t('exercise.check')}
         </Button>
@@ -206,7 +224,16 @@ export function ExerciseQuizPanel({
   const characterOptions = usesCharacterOptions(mode);
 
   return (
-    <Paper elevation={0} sx={[elevatedSurfaceSx, { p: 3, textAlign: 'center' }]}>
+    <Paper
+      elevation={0}
+      sx={[
+        elevatedSurfaceSx,
+        {
+          p: 3,
+          textAlign: 'center'
+        }
+      ]}
+    >
       <Typography variant="subtitle2" component="p" color="text.secondary" sx={{ mb: 2 }}>
         {getQuestionLabel(mode, scriptLabel, t, question.pairDirection)}
       </Typography>
@@ -331,7 +358,12 @@ export function ExerciseQuiz({
   scriptLabel
 }: ExerciseQuizProps) {
   const { t } = useTranslation();
-  const quiz = useExerciseQuiz({ mode, script, scope, pairDirection });
+  const quiz = useExerciseQuiz({
+    mode,
+    script,
+    scope,
+    pairDirection
+  });
 
   if (quiz.finished) {
     const ratio = quiz.total === 0 ? 0 : quiz.score / quiz.total;
@@ -343,7 +375,19 @@ export function ExerciseQuiz({
           : t('course.resultKeepGoing');
 
     return (
-      <Paper elevation={0} sx={[elevatedSurfaceSx, { p: { xs: 3, md: 4 }, textAlign: 'center' }]}>
+      <Paper
+        elevation={0}
+        sx={[
+          elevatedSurfaceSx,
+          {
+            p: {
+              xs: 3,
+              md: 4
+            },
+            textAlign: 'center'
+          }
+        ]}
+      >
         <Heading scale="page" component="h2" gutterBottom>
           {t('course.resultTitle')}
         </Heading>

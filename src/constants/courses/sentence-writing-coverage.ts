@@ -43,7 +43,10 @@ export function auditSentenceWriting(
     const group = groupsByPattern.get(pattern);
 
     if (!group) {
-      issues.push({ kind: 'missing-group', detail: pattern });
+      issues.push({
+        kind: 'missing-group',
+        detail: pattern
+      });
       continue;
     }
 
@@ -58,7 +61,10 @@ export function auditSentenceWriting(
   for (const group of grammar) {
     const pattern = rubyPlain(group.pattern);
     if (!lesson.grammar.some((point) => rubyPlain(point.pattern) === pattern)) {
-      issues.push({ kind: 'extra-group', detail: pattern });
+      issues.push({
+        kind: 'extra-group',
+        detail: pattern
+      });
     }
   }
 
@@ -66,7 +72,10 @@ export function auditSentenceWriting(
 
   for (const item of lesson.phrases ?? []) {
     if (!isPhraseCovered(item, spelledPhrases)) {
-      issues.push({ kind: 'uncovered-phrase', detail: vocabKana(item) });
+      issues.push({
+        kind: 'uncovered-phrase',
+        detail: vocabKana(item)
+      });
     }
   }
 

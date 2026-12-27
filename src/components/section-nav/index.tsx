@@ -189,7 +189,10 @@ export function SectionNav({ items }: SectionNavProps) {
       setOpen(false);
     };
 
-    window.addEventListener('scroll', handleScroll, { passive: true, capture: true });
+    window.addEventListener('scroll', handleScroll, {
+      passive: true,
+      capture: true
+    });
 
     return () => {
       window.removeEventListener('scroll', handleScroll, { capture: true });
@@ -251,9 +254,18 @@ export function SectionNav({ items }: SectionNavProps) {
         sx={{
           position: 'fixed',
           right: 0,
-          top: { xs: 'auto', md: '50%' },
-          bottom: { xs: 'calc(16px + env(safe-area-inset-bottom))', md: 'auto' },
-          transform: { xs: 'none', md: 'translateY(-50%)' },
+          top: {
+            xs: 'auto',
+            md: '50%'
+          },
+          bottom: {
+            xs: 'calc(16px + env(safe-area-inset-bottom))',
+            md: 'auto'
+          },
+          transform: {
+            xs: 'none',
+            md: 'translateY(-50%)'
+          },
           zIndex: (theme) => theme.zIndex.fab
         }}
       >
@@ -313,7 +325,10 @@ export function SectionNav({ items }: SectionNavProps) {
               sx={[
                 TAB_RAIL_BUTTON_SX,
                 {
-                  display: { xs: 'none', md: 'flex' },
+                  display: {
+                    xs: 'none',
+                    md: 'flex'
+                  },
                   minHeight: TAB_TOUCH_MIN_HEIGHT,
                   borderBottom: (theme) =>
                     `1px solid ${alpha(
@@ -360,7 +375,13 @@ export function SectionNav({ items }: SectionNavProps) {
               onClick={() => scrollToAdjacentSection('next')}
               sx={[
                 TAB_RAIL_BUTTON_SX,
-                { display: { xs: 'none', md: 'flex' }, minHeight: TAB_TOUCH_MIN_HEIGHT }
+                {
+                  display: {
+                    xs: 'none',
+                    md: 'flex'
+                  },
+                  minHeight: TAB_TOUCH_MIN_HEIGHT
+                }
               ]}
             >
               <KeyboardArrowDownIcon sx={{ fontSize: TAB_ARROW_ICON_SIZE }} />

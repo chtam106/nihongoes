@@ -1,3 +1,5 @@
+import { inLocale, type Bilingual } from '@/i18n/bilingual.ts';
+import type { Locale } from '@/i18n/locale.ts';
 import { rubyPlain, rubyReading, rubySegments, type RubyText } from '@/utils/ruby-text.ts';
 
 export type VerbMode = 'te' | 'nai' | 'dictionary';
@@ -10,12 +12,12 @@ export type VerbSubgroupId =
   | 'ichidan'
   | 'irregular';
 
-export type PracticeVerb = {
+export type PracticeVerb<T = string> = {
   dictionary: string;
   masu: string;
   te: string;
   nai: string;
-  meaning: string;
+  meaning: T;
   specialTe?: boolean;
   specialNai?: boolean;
   /** The part written in kanji, with its furigana (`{買|か}い{物|もの}`). */
@@ -61,19 +63,24 @@ const kanjiStem: Record<string, RubyText> = {
 /** Attach the authored kanji stem to each curated verb. */
 function withKanji(verb: PracticeVerb): PracticeVerb {
   const stem = kanjiStem[verb.dictionary];
-  return stem ? { ...verb, stem } : verb;
+  return stem
+    ? {
+        ...verb,
+        stem
+      }
+    : verb;
 }
 
-export type VerbPracticeGroup = {
+export type VerbPracticeGroup<T = string> = {
   id: VerbSubgroupId;
-  label: string;
-  verbs: PracticeVerb[];
+  label: T;
+  verbs: PracticeVerb<T>[];
 };
 
-export type VerbChoice = { id: string; label: string };
-export type VerbQuestion = {
-  verb: PracticeVerb;
-  options: VerbChoice[];
+export type VerbChoice<T = string> = { id: string; label: T };
+export type VerbQuestion<T = string> = {
+  verb: PracticeVerb<T>;
+  options: VerbChoice<T>[];
   correctId: string;
 };
 
@@ -86,50 +93,80 @@ const groups: Omit<VerbPracticeGroup, 'verbs'>[] = [
     id: 'godanMbn',
     label: 'Nhóm I · む／ぶ／ぬ → んで'
   },
-  { id: 'godanKu', label: 'Nhóm I · く → いて' },
-  { id: 'godanGu', label: 'Nhóm I · ぐ → いで' },
-  { id: 'godanSu', label: 'Nhóm I · す → して' },
-  { id: 'ichidan', label: 'Nhóm II · る → て／ない' },
-  { id: 'irregular', label: 'Nhóm III · する／くる' }
+  {
+    id: 'godanKu',
+    label: 'Nhóm I · く → いて'
+  },
+  {
+    id: 'godanGu',
+    label: 'Nhóm I · ぐ → いで'
+  },
+  {
+    id: 'godanSu',
+    label: 'Nhóm I · す → して'
+  },
+  {
+    id: 'ichidan',
+    label: 'Nhóm II · る → て／ない'
+  },
+  {
+    id: 'irregular',
+    label: 'Nhóm III · する／くる'
+  }
 ];
 
 /** Curated examples: exactly five verbs in each subgroup, with explicit answer forms. */
-const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
+const verbsByGroup: Record<VerbSubgroupId, PracticeVerb<Bilingual>[]> = {
   godanUtsuru: [
     {
       dictionary: 'あう',
       masu: 'あいます',
       te: 'あって',
       nai: 'あわない',
-      meaning: 'gặp'
+      meaning: {
+        vi: 'gặp',
+        en: 'meet'
+      }
     },
     {
       dictionary: 'まつ',
       masu: 'まちます',
       te: 'まって',
       nai: 'またない',
-      meaning: 'đợi, chờ'
+      meaning: {
+        vi: 'đợi, chờ',
+        en: 'wait'
+      }
     },
     {
       dictionary: 'いう',
       masu: 'いいます',
       te: 'いって',
       nai: 'いわない',
-      meaning: 'nói'
+      meaning: {
+        vi: 'nói',
+        en: 'say'
+      }
     },
     {
       dictionary: 'おわる',
       masu: 'おわります',
       te: 'おわって',
       nai: 'おわらない',
-      meaning: 'kết thúc'
+      meaning: {
+        vi: 'kết thúc',
+        en: 'finish'
+      }
     },
     {
       dictionary: 'ある',
       masu: 'あります',
       te: 'あって',
       nai: 'ない',
-      meaning: 'có, tồn tại (đồ vật)',
+      meaning: {
+        vi: 'có, tồn tại (đồ vật)',
+        en: 'exist (things)'
+      },
       specialNai: true
     }
   ],
@@ -139,35 +176,50 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'あそびます',
       te: 'あそんで',
       nai: 'あそばない',
-      meaning: 'chơi, đi chơi'
+      meaning: {
+        vi: 'chơi, đi chơi',
+        en: 'play, have fun'
+      }
     },
     {
       dictionary: 'のむ',
       masu: 'のみます',
       te: 'のんで',
       nai: 'のまない',
-      meaning: 'uống'
+      meaning: {
+        vi: 'uống',
+        en: 'drink'
+      }
     },
     {
       dictionary: 'よむ',
       masu: 'よみます',
       te: 'よんで',
       nai: 'よまない',
-      meaning: 'đọc'
+      meaning: {
+        vi: 'đọc',
+        en: 'read'
+      }
     },
     {
       dictionary: 'やすむ',
       masu: 'やすみます',
       te: 'やすんで',
       nai: 'やすまない',
-      meaning: 'nghỉ ngơi, nghỉ học/làm'
+      meaning: {
+        vi: 'nghỉ ngơi, nghỉ học/làm',
+        en: 'rest, take a day off'
+      }
     },
     {
       dictionary: 'すむ',
       masu: 'すみます',
       te: 'すんで',
       nai: 'すまない',
-      meaning: 'sống, cư trú'
+      meaning: {
+        vi: 'sống, cư trú',
+        en: 'live, reside'
+      }
     }
   ],
   godanKu: [
@@ -176,28 +228,40 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'あるきます',
       te: 'あるいて',
       nai: 'あるかない',
-      meaning: 'đi bộ'
+      meaning: {
+        vi: 'đi bộ',
+        en: 'walk'
+      }
     },
     {
       dictionary: 'かく',
       masu: 'かきます',
       te: 'かいて',
       nai: 'かかない',
-      meaning: 'viết'
+      meaning: {
+        vi: 'viết',
+        en: 'write'
+      }
     },
     {
       dictionary: 'きく',
       masu: 'ききます',
       te: 'きいて',
       nai: 'きかない',
-      meaning: 'nghe, hỏi'
+      meaning: {
+        vi: 'nghe, hỏi',
+        en: 'listen, ask'
+      }
     },
     {
       dictionary: 'いく',
       masu: 'いきます',
       te: 'いって',
       nai: 'いかない',
-      meaning: 'đi',
+      meaning: {
+        vi: 'đi',
+        en: 'go'
+      },
       specialTe: true
     },
     {
@@ -205,7 +269,10 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'はたらきます',
       te: 'はたらいて',
       nai: 'はたらかない',
-      meaning: 'làm việc'
+      meaning: {
+        vi: 'làm việc',
+        en: 'work'
+      }
     }
   ],
   godanGu: [
@@ -214,35 +281,50 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'いそぎます',
       te: 'いそいで',
       nai: 'いそがない',
-      meaning: 'vội, gấp'
+      meaning: {
+        vi: 'vội, gấp',
+        en: 'hurry'
+      }
     },
     {
       dictionary: 'およぐ',
       masu: 'およぎます',
       te: 'およいで',
       nai: 'およがない',
-      meaning: 'bơi'
+      meaning: {
+        vi: 'bơi',
+        en: 'swim'
+      }
     },
     {
       dictionary: 'ぬぐ',
       masu: 'ぬぎます',
       te: 'ぬいで',
       nai: 'ぬがない',
-      meaning: 'cởi (quần áo)'
+      meaning: {
+        vi: 'cởi (quần áo)',
+        en: 'take off (clothes)'
+      }
     },
     {
       dictionary: 'さわぐ',
       masu: 'さわぎます',
       te: 'さわいで',
       nai: 'さわがない',
-      meaning: 'làm ồn'
+      meaning: {
+        vi: 'làm ồn',
+        en: 'make noise'
+      }
     },
     {
       dictionary: 'そそぐ',
       masu: 'そそぎます',
       te: 'そそいで',
       nai: 'そそがない',
-      meaning: 'rót, đổ'
+      meaning: {
+        vi: 'rót, đổ',
+        en: 'pour'
+      }
     }
   ],
   godanSu: [
@@ -251,35 +333,50 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'はなします',
       te: 'はなして',
       nai: 'はなさない',
-      meaning: 'nói, trò chuyện'
+      meaning: {
+        vi: 'nói, trò chuyện',
+        en: 'speak, talk'
+      }
     },
     {
       dictionary: 'かえす',
       masu: 'かえします',
       te: 'かえして',
       nai: 'かえさない',
-      meaning: 'trả lại'
+      meaning: {
+        vi: 'trả lại',
+        en: 'return (something)'
+      }
     },
     {
       dictionary: 'だす',
       masu: 'だします',
       te: 'だして',
       nai: 'ださない',
-      meaning: 'lấy ra, nộp'
+      meaning: {
+        vi: 'lấy ra, nộp',
+        en: 'take out, submit'
+      }
     },
     {
       dictionary: 'けす',
       masu: 'けします',
       te: 'けして',
       nai: 'けさない',
-      meaning: 'tắt, xóa'
+      meaning: {
+        vi: 'tắt, xóa',
+        en: 'turn off, erase'
+      }
     },
     {
       dictionary: 'なくす',
       masu: 'なくします',
       te: 'なくして',
       nai: 'なくさない',
-      meaning: 'làm mất'
+      meaning: {
+        vi: 'làm mất',
+        en: 'lose (something)'
+      }
     }
   ],
   ichidan: [
@@ -288,35 +385,50 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'たべます',
       te: 'たべて',
       nai: 'たべない',
-      meaning: 'ăn'
+      meaning: {
+        vi: 'ăn',
+        en: 'eat'
+      }
     },
     {
       dictionary: 'みる',
       masu: 'みます',
       te: 'みて',
       nai: 'みない',
-      meaning: 'xem, nhìn'
+      meaning: {
+        vi: 'xem, nhìn',
+        en: 'see, watch'
+      }
     },
     {
       dictionary: 'おきる',
       masu: 'おきます',
       te: 'おきて',
       nai: 'おきない',
-      meaning: 'thức dậy'
+      meaning: {
+        vi: 'thức dậy',
+        en: 'get up'
+      }
     },
     {
       dictionary: 'ねる',
       masu: 'ねます',
       te: 'ねて',
       nai: 'ねない',
-      meaning: 'ngủ'
+      meaning: {
+        vi: 'ngủ',
+        en: 'sleep'
+      }
     },
     {
       dictionary: 'でる',
       masu: 'でます',
       te: 'でて',
       nai: 'でない',
-      meaning: 'ra, rời khỏi'
+      meaning: {
+        vi: 'ra, rời khỏi',
+        en: 'leave, go out'
+      }
     }
   ],
   irregular: [
@@ -325,58 +437,96 @@ const verbsByGroup: Record<VerbSubgroupId, PracticeVerb[]> = {
       masu: 'します',
       te: 'して',
       nai: 'しない',
-      meaning: 'làm'
+      meaning: {
+        vi: 'làm',
+        en: 'do'
+      }
     },
     {
       dictionary: 'くる',
       masu: 'きます',
       te: 'きて',
       nai: 'こない',
-      meaning: 'đến'
+      meaning: {
+        vi: 'đến',
+        en: 'come'
+      }
     },
     {
       dictionary: 'べんきょうする',
       masu: 'べんきょうします',
       te: 'べんきょうして',
       nai: 'べんきょうしない',
-      meaning: 'học'
+      meaning: {
+        vi: 'học',
+        en: 'study'
+      }
     },
     {
       dictionary: 'でんわする',
       masu: 'でんわします',
       te: 'でんわして',
       nai: 'でんわしない',
-      meaning: 'gọi điện thoại'
+      meaning: {
+        vi: 'gọi điện thoại',
+        en: 'make a phone call'
+      }
     },
     {
       dictionary: 'かいものする',
       masu: 'かいものします',
       te: 'かいものして',
       nai: 'かいものしない',
-      meaning: 'mua sắm'
+      meaning: {
+        vi: 'mua sắm',
+        en: 'go shopping'
+      }
     }
   ]
 };
 
-export function createVerbPracticeGroups(): VerbPracticeGroup[] {
+export function createVerbPracticeGroups(locale: Locale): VerbPracticeGroup[] {
   return groups.map((group) => {
     const verbs = verbsByGroup[group.id];
     if (verbs.length !== 5)
       throw new Error(`Verb subgroup ${group.id} must contain exactly five verbs.`);
-    return { ...group, verbs: verbs.map(withKanji) };
+    return {
+      ...group,
+      verbs: inLocale(verbs, locale).map(withKanji)
+    };
   });
 }
 
 export function displayVerbForm(verb: PracticeVerb, form: string) {
-  if (!verb.stem) return { text: form, ruby: undefined };
+  if (!verb.stem)
+    return {
+      text: form,
+      ruby: undefined
+    };
   if (verb.dictionary === 'くる') {
     // 来 changes its reading by form: きます／きて, こない, くる.
-    if (!/^[きこく]/.test(form)) return { text: form, ruby: undefined };
-    return { text: `来${form.slice(1)}`, ruby: [{ base: '来', reading: form[0] }] };
+    if (!/^[きこく]/.test(form))
+      return {
+        text: form,
+        ruby: undefined
+      };
+    return {
+      text: `来${form.slice(1)}`,
+      ruby: [
+        {
+          base: '来',
+          reading: form[0]
+        }
+      ]
+    };
   }
   // The kanji replaces only its own reading, so okurigana stays: たべて → 食べて, おわって → 終わって.
   const reading = rubyReading(verb.stem);
-  if (!form.startsWith(reading)) return { text: form, ruby: undefined };
+  if (!form.startsWith(reading))
+    return {
+      text: form,
+      ruby: undefined
+    };
   return {
     text: `${rubyPlain(verb.stem)}${form.slice(reading.length)}`,
     ruby: rubySegments(verb.stem)
@@ -388,7 +538,12 @@ export function displayVerbForm(verb: PracticeVerb, form: string) {
  * when furigana is off.
  */
 export function displayVerbChoice(verb: PracticeVerb, form: string) {
-  return verb.dictionary === 'くる' ? { text: form, ruby: undefined } : displayVerbForm(verb, form);
+  return verb.dictionary === 'くる'
+    ? {
+        text: form,
+        ruby: undefined
+      }
+    : displayVerbForm(verb, form);
 }
 
 function shuffle<T>(items: T[]): T[] {
@@ -453,7 +608,10 @@ function wrongDictionaryAnswers(verb: PracticeVerb, subgroup: VerbSubgroupId) {
       traps.push(`${prefix}しる`, `${prefix}す`);
       others.push(`${prefix}さる`, `${prefix}せる`);
     }
-    return { traps, others };
+    return {
+      traps,
+      others
+    };
   }
   if (subgroup === 'ichidan') {
     // Treating a Group 2 verb as Group 1: みます → みむ, たべます → たぶ.
@@ -461,13 +619,19 @@ function wrongDictionaryAnswers(verb: PracticeVerb, subgroup: VerbSubgroupId) {
     if (shifted) traps.push(`${masuStem.slice(0, -1)}${shifted}`);
     traps.push(`${masuStem}う`);
     others.push(...['く', 'す', 'む', 'ぶ'].map((ending) => `${masuStem}${ending}`));
-    return { traps, others };
+    return {
+      traps,
+      others
+    };
   }
   // Treating a Group 1 verb as Group 2: かきます → かきる.
   traps.push(`${masuStem}る`);
   const stem = verb.dictionary.slice(0, -1);
   others.push(...U_ROW.map((ending) => `${stem}${ending}`));
-  return { traps, others };
+  return {
+    traps,
+    others
+  };
 }
 
 /**
@@ -492,7 +656,10 @@ function wrongAnswers(verb: PracticeVerb, mode: VerbMode, subgroup: VerbSubgroup
         ...(isKuru ? ['くらない', 'きらない'] : [`${prefix}すらない`, `${prefix}しらない`])
       );
     }
-    return { traps, others };
+    return {
+      traps,
+      others
+    };
   }
 
   const stem = verb.dictionary.slice(0, -1);
@@ -513,7 +680,10 @@ function wrongAnswers(verb: PracticeVerb, mode: VerbMode, subgroup: VerbSubgroup
     others.push(...['か', 'が', 'さ', 'ま', 'ら', 'わ'].map((sound) => `${stem}${sound}ない`));
     others.push(`${verb.dictionary}ない`);
   }
-  return { traps, others };
+  return {
+    traps,
+    others
+  };
 }
 
 export function createVerbQuestion(
@@ -541,6 +711,11 @@ export function createVerbQuestion(
 }
 
 export function createVerbQuizDeck(groups: VerbPracticeGroup[], mode: VerbMode) {
-  const items = groups.flatMap((group) => group.verbs.map((verb) => ({ verb, groupId: group.id })));
+  const items = groups.flatMap((group) =>
+    group.verbs.map((verb) => ({
+      verb,
+      groupId: group.id
+    }))
+  );
   return shuffle(items).map(({ verb, groupId }) => createVerbQuestion(verb, mode, groupId));
 }

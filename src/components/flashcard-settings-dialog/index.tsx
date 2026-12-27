@@ -85,7 +85,11 @@ function LayoutRadioGroup<T extends string>({
             value={option}
             label={t(labelKeys[option])}
             control={<Radio size="small" />}
-            sx={{ mx: 0, ml: -1, mr: 2 }}
+            sx={{
+              mx: 0,
+              ml: -1,
+              mr: 2
+            }}
           />
         ))}
       </RadioGroup>
@@ -132,16 +136,38 @@ export function FlashcardSettingsDialog({
       maxWidth="xs"
       fullWidth
       slotProps={{
-        paper: { elevation: 0, sx: [elevatedSurfaceSx, { m: 2, px: 3, py: 3 }] }
+        paper: {
+          elevation: 0,
+          sx: [
+            elevatedSurfaceSx,
+            {
+              m: 2,
+              px: 3,
+              py: 3
+            }
+          ]
+        }
       }}
     >
-      <Typography component="h2" variant="h6" sx={{ fontWeight: 600, pr: 5, mb: 2 }}>
+      <Typography
+        component="h2"
+        variant="h6"
+        sx={{
+          fontWeight: 600,
+          pr: 5,
+          mb: 2
+        }}
+      >
         {t('flashcards.cardSettings')}
       </Typography>
       <IconButton
         aria-label={t('flashcards.cardSettingsClose')}
         onClick={onClose}
-        sx={{ position: 'absolute', top: 12, right: 12 }}
+        sx={{
+          position: 'absolute',
+          top: 12,
+          right: 12
+        }}
       >
         <CloseOutlined />
       </IconButton>
@@ -170,7 +196,12 @@ export function FlashcardSettingsDialog({
             <Switch
               size="small"
               checked={layout.showLessonLabel}
-              onChange={() => setLayout({ ...layout, showLessonLabel: !layout.showLessonLabel })}
+              onChange={() =>
+                setLayout({
+                  ...layout,
+                  showLessonLabel: !layout.showLessonLabel
+                })
+              }
             />
           }
           label={t('flashcards.layoutShowLessonLabel')}
@@ -182,7 +213,12 @@ export function FlashcardSettingsDialog({
             <Switch
               size="small"
               checked={layout.reverseButtonRow}
-              onChange={() => setLayout({ ...layout, reverseButtonRow: !layout.reverseButtonRow })}
+              onChange={() =>
+                setLayout({
+                  ...layout,
+                  reverseButtonRow: !layout.reverseButtonRow
+                })
+              }
             />
           }
           label={t('flashcards.layoutReverseButtonRow')}
@@ -197,14 +233,24 @@ export function FlashcardSettingsDialog({
           value={layout.buttonRow}
           options={BUTTON_ROW_POSITIONS}
           labelKeys={BUTTON_ROW_LABEL_KEYS}
-          onChange={(buttonRow) => setLayout({ ...layout, buttonRow })}
+          onChange={(buttonRow) =>
+            setLayout({
+              ...layout,
+              buttonRow
+            })
+          }
         />
         <LayoutRadioGroup
           legend={t('flashcards.layoutGradeButtons')}
           value={layout.gradeButtons}
           options={GRADE_LAYOUTS}
           labelKeys={GRADE_LAYOUT_LABEL_KEYS}
-          onChange={(gradeButtons) => setLayout({ ...layout, gradeButtons })}
+          onChange={(gradeButtons) =>
+            setLayout({
+              ...layout,
+              gradeButtons
+            })
+          }
         />
       </Stack>
     </Dialog>

@@ -42,7 +42,10 @@ export function quizInputFeedbackSx(state: 'correct' | 'wrong') {
 
   return {
     '& .MuiOutlinedInput-root': { bgcolor: background },
-    '& .MuiOutlinedInput-input': { color: text, WebkitTextFillColor: text },
+    '& .MuiOutlinedInput-input': {
+      color: text,
+      WebkitTextFillColor: text
+    },
     '& .MuiOutlinedInput-notchedOutline': { borderColor: border },
     '& .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline': {
       borderColor: border

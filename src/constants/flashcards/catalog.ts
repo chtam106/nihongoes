@@ -1,4 +1,8 @@
-import { courseLevelOf, getAllCourseLessons } from '@/constants/courses/index.ts';
+import {
+  courseLevelOf,
+  getAllCourseLessons,
+  type CourseLessonRef
+} from '@/constants/courses/index.ts';
 import {
   flashcardCardId,
   flashcardCardType,
@@ -37,8 +41,14 @@ export function vocabFlashcardItem(item: VocabItem): FlashcardItem {
 
 function lessonFlashcards(lesson: Lesson): FlashcardEntry[] {
   const items = [
-    ...lesson.vocab.map((item) => ({ item, type: 'vocab' as const })),
-    ...(lesson.phrases ?? []).map((item) => ({ item, type: 'phrase' as const }))
+    ...lesson.vocab.map((item) => ({
+      item,
+      type: 'vocab' as const
+    })),
+    ...(lesson.phrases ?? []).map((item) => ({
+      item,
+      type: 'phrase' as const
+    }))
   ];
 
   const level = courseLevelOf(lesson.number);
@@ -99,39 +109,41 @@ function lessonGrammarFlashcards(lesson: Lesson): GrammarFlashcardEntry[] {
   );
 }
 
-let grammarCatalog: Map<string, GrammarFlashcardEntry> | null = null;
+type CardCatalog = {
+  cards: FlashcardEntry[];
+  cardsById: Map<string, FlashcardEntry>;
+  grammarById: Map<string, GrammarFlashcardEntry>;
+};
 
-function grammarCardMap() {
-  if (!grammarCatalog) {
-    grammarCatalog = new Map(
-      getAllCourseLessons()
-        .flatMap(({ lesson }) => lessonGrammarFlashcards(lesson))
-        .map((card) => [card.id, card])
-    );
-  }
+/** One catalog per list of lessons: the Vietnamese ones and the English ones. */
+const catalogs = new WeakMap<readonly CourseLessonRef[], CardCatalog>();
 
-  return grammarCatalog;
-}
+function catalogOf(lessons: readonly CourseLessonRef[]): CardCatalog {
+  let catalog = catalogs.get(lessons);
 
-let catalog: FlashcardEntry[] | null = null;
-
-/** Every course vocab and phrase card. Id is `{level}:{lessonNumber}:{word}`, in vocab-then-phrases order. */
-export function allFlashcards(): FlashcardEntry[] {
   if (!catalog) {
-    catalog = getAllCourseLessons().flatMap(({ lesson }) => lessonFlashcards(lesson));
+    const cards = lessons.flatMap(({ lesson }) => lessonFlashcards(lesson));
+    const grammar = lessons.flatMap(({ lesson }) => lessonGrammarFlashcards(lesson));
+
+    catalog = {
+      cards,
+      cardsById: new Map(cards.map((card) => [card.id, card])),
+      grammarById: new Map(grammar.map((card) => [card.id, card]))
+    };
+    catalogs.set(lessons, catalog);
   }
 
   return catalog;
 }
 
-let cardsById: Map<string, FlashcardEntry> | null = null;
-
-function cardMap() {
-  if (!cardsById) {
-    cardsById = new Map(allFlashcards().map((card) => [card.id, card]));
-  }
-
-  return cardsById;
+/**
+ * Every course vocab and phrase card. Id is `{level}:{lessonNumber}:{word}`, in vocab-then-phrases
+ * order. `lessons` gives the language of the meanings: pass `useCourseLessons()` on a page.
+ */
+export function allFlashcards(
+  lessons: readonly CourseLessonRef[] = getAllCourseLessons('vi')
+): FlashcardEntry[] {
+  return catalogOf(lessons).cards;
 }
 
 export function flashcardIdsForLevel(level: CourseLevel): string[] {
@@ -139,7 +151,7 @@ export function flashcardIdsForLevel(level: CourseLevel): string[] {
 }
 
 export function flashcardRefsForLevel(level: CourseLevel): FlashcardCard[] {
-  return getAllCourseLessons()
+  return getAllCourseLessons('vi')
     .filter((entry) => entry.level === level)
     .flatMap(({ lesson }) => flashcardRefsForLesson(lesson));
 }
@@ -208,17 +220,23 @@ export type FlashcardLesson = { level: CourseLevel; number: number; path: string
 function flashcardLesson(lessonNumber: number): FlashcardLesson {
   const level = courseLevelOf(lessonNumber);
 
-  return { level, number: lessonNumber, path: lessonPath(level, `lesson-${lessonNumber}`) };
+  return {
+    level,
+    number: lessonNumber,
+    path: lessonPath(level, `lesson-${lessonNumber}`)
+  };
 }
 
 /**
  * Resolve stored ids to cards. `extra` covers kana, radicals, and kanji, which
- * are not part of the course-vocab catalog.
+ * are not part of the course-vocab catalog. `lessons` gives the language, as in `allFlashcards`.
  */
-export function createFlashcardResolver(extra: readonly ResolvableFlashcard[]) {
+export function createFlashcardResolver(
+  extra: readonly ResolvableFlashcard[],
+  lessons: readonly CourseLessonRef[] = getAllCourseLessons('vi')
+) {
   const extras = new Map(extra.map((card) => [card.id, card]));
-  const vocab = cardMap();
-  const grammar = grammarCardMap();
+  const { cardsById: vocab, grammarById: grammar } = catalogOf(lessons);
 
   return (ids: readonly string[]): ResolvableFlashcard[] => {
     const seen = new Set<string>();
@@ -282,7 +300,10 @@ export function studyFlashcards(
       cards.push({
         id: card.id,
         type: 'phrase',
-        item: { kana: card.text, meaning: meaning }
+        item: {
+          kana: card.text,
+          meaning: meaning
+        }
       });
       continue;
     }
@@ -300,7 +321,7 @@ export function studyFlashcards(
 /** Resolve stored ids to course-vocab cards, dropping unknown or duplicate ids. */
 export function flashcardsByIds(ids: readonly string[]): FlashcardEntry[] {
   return createFlashcardResolver([])(ids).flatMap((card) => {
-    const entry = cardMap().get(card.id);
+    const entry = catalogOf(getAllCourseLessons('vi')).cardsById.get(card.id);
 
     return entry ? [entry] : [];
   });
@@ -308,7 +329,7 @@ export function flashcardsByIds(ids: readonly string[]): FlashcardEntry[] {
 
 /** The card ids of each grammar point, in sentence order. */
 export function grammarCardIdsByPoint(): string[][] {
-  return getAllCourseLessons().flatMap(({ level, lesson }) =>
+  return getAllCourseLessons('vi').flatMap(({ level, lesson }) =>
     lesson.grammar.map((point) =>
       (point.flashcardSentences ?? []).map(({ ja }) => grammarCardId(level, lesson.number, ja))
     )

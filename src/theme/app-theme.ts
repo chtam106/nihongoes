@@ -19,7 +19,10 @@ const MIN_FONT_SIZE = '1rem';
 export const appTheme = createTheme({
   // Sakura pink + matcha green.
   palette: {
-    primary: { main: '#D63A6F', light: '#F08BAE' },
+    primary: {
+      main: '#D63A6F',
+      light: '#F08BAE'
+    },
     secondary: { main: '#3B9A57' }
   },
   typography: {
@@ -27,7 +30,10 @@ export const appTheme = createTheme({
     body2: { fontSize: MIN_FONT_SIZE },
     subtitle2: { fontSize: MIN_FONT_SIZE },
     caption: { fontSize: MIN_FONT_SIZE },
-    overline: { fontSize: MIN_FONT_SIZE, textTransform: 'none' },
+    overline: {
+      fontSize: MIN_FONT_SIZE,
+      textTransform: 'none'
+    },
     button: { fontSize: MIN_FONT_SIZE }
   },
   components: {
@@ -82,8 +88,14 @@ export const appTheme = createTheme({
       styleOverrides: {
         // MUI Chips carry their own font size (13px, 12px when small); floor to 1rem
         // and grow the container height proportionally so the label isn't cramped.
-        root: { fontSize: MIN_FONT_SIZE, height: 40 },
-        sizeSmall: { fontSize: MIN_FONT_SIZE, height: 32 }
+        root: {
+          fontSize: MIN_FONT_SIZE,
+          height: 40
+        },
+        sizeSmall: {
+          fontSize: MIN_FONT_SIZE,
+          height: 32
+        }
       }
     },
     MuiToggleButton: {

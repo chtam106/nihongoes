@@ -10,6 +10,7 @@ import {
 } from '@/constants/flashcards/collections.ts';
 import type { CourseLevel } from '@/types/course.ts';
 import { formatRadicalMeaning, radicalsInStrokeOrder } from '@/constants/kanji/index.ts';
+import { perLocale, type Locale } from '@/i18n/locale.ts';
 
 export type LightFlashcardDefaults = {
   collections: DefaultCollection[];
@@ -29,7 +30,10 @@ function kanaCards(script: 'hiragana' | 'katakana', mark: 'h' | 'k'): Resolvable
     cards.push({
       id: `kana:${mark}:${cell.char}`,
       type: 'kana',
-      item: { kana: cell.char, meaning: cell.romaji }
+      item: {
+        kana: cell.char,
+        meaning: cell.romaji
+      }
     });
   }
 
@@ -38,12 +42,31 @@ function kanaCards(script: 'hiragana' | 'katakana', mark: 'h' | 'k'): Resolvable
 
 export const RADICALS_PER_FLASHCARD_COLLECTION = 20;
 
+/** The words the built-in collections are named with. */
+export const COLLECTION_NAMES: Record<
+  Locale,
+  { lesson: string; hiragana: string; katakana: string; radicals: string }
+> = {
+  en: {
+    lesson: 'Lesson',
+    hiragana: 'Hiragana alphabet',
+    katakana: 'Katakana alphabet',
+    radicals: 'Kanji radicals'
+  },
+  vi: {
+    lesson: 'Bài',
+    hiragana: 'Bảng chữ cái Hiragana',
+    katakana: 'Bảng chữ cái Katakana',
+    radicals: 'Bộ thủ kanji'
+  }
+};
+
 /**
  * One group per radical in stroke order: its own card, then one card per
  * variant form it takes inside other kanji (人, then 亻), each its own card.
  */
-function radicalCardGroups(): ResolvableFlashcard[][] {
-  return radicalsInStrokeOrder().map((radical) => {
+function radicalCardGroups(locale: Locale): ResolvableFlashcard[][] {
+  return radicalsInStrokeOrder(locale).map((radical) => {
     const meaning = formatRadicalMeaning(radical);
     const glyphs = [radical.char, ...(radical.variants ?? [])];
 
@@ -61,7 +84,8 @@ function radicalCardGroups(): ResolvableFlashcard[][] {
 }
 
 /** Blocks of 20 radicals; a radical's variant cards stay in its block. */
-function radicalCollections(groups: ResolvableFlashcard[][]): DefaultCollection[] {
+function radicalCollections(groups: ResolvableFlashcard[][], locale: Locale): DefaultCollection[] {
+  const { radicals } = COLLECTION_NAMES[locale];
   const collections: DefaultCollection[] = [];
 
   for (let start = 0; start < groups.length; start += RADICALS_PER_FLASHCARD_COLLECTION) {
@@ -71,58 +95,61 @@ function radicalCollections(groups: ResolvableFlashcard[][]): DefaultCollection[
 
     collections.push({
       id: `default-radicals-${from}-${to}`,
-      name: `Bộ thủ kanji | ${from}-${to}`,
-      cards: chunk.map((card) => ({ id: card.id, type: card.type }))
+      name: `${radicals} | ${from}-${to}`,
+      cards: chunk.map((card) => ({
+        id: card.id,
+        type: card.type
+      }))
     });
   }
 
   return collections;
 }
 
-function jlptLessonCollections(level: CourseLevel): DefaultCollection[] {
+function jlptLessonCollections(level: CourseLevel, locale: Locale): DefaultCollection[] {
   const label = level.toUpperCase();
 
-  return getAllCourseLessons()
+  return getAllCourseLessons(locale)
     .filter((entry) => entry.level === level)
     .map(({ lesson }) => ({
       id: `default-${level}-${lesson.id}`,
-      name: `${label} | Bài ${lesson.number}: ${lesson.title}`,
+      name: `${label} | ${COLLECTION_NAMES[locale].lesson} ${lesson.number}: ${lesson.title}`,
       cards: flashcardRefsForLesson(lesson)
     }));
 }
 
-let cached: LightFlashcardDefaults | null = null;
-
 /**
- * Built-in collections that do not need the kanji lesson dataset: the kana
+ * SERVER ONLY. Built-in collections that do not need the kanji lesson dataset: the kana
  * charts, one JLPT collection per lesson (N5, N4), and radicals in blocks of 20.
  */
-export function getLightFlashcardDefaults(): LightFlashcardDefaults {
-  if (!cached) {
-    const hiragana = kanaCards('hiragana', 'h');
-    const katakana = kanaCards('katakana', 'k');
-    const radicalGroups = radicalCardGroups();
-    const radicals = radicalGroups.flat();
+export const getLightFlashcardDefaults = perLocale((locale): LightFlashcardDefaults => {
+  const names = COLLECTION_NAMES[locale];
+  const hiragana = kanaCards('hiragana', 'h');
+  const katakana = kanaCards('katakana', 'k');
+  const radicalGroups = radicalCardGroups(locale);
 
-    cached = {
-      cards: [...hiragana, ...katakana, ...radicals],
-      collections: [
-        {
-          id: 'default-hiragana',
-          name: 'Bảng chữ cái Hiragana',
-          cards: hiragana.map((card) => ({ id: card.id, type: card.type }))
-        },
-        {
-          id: 'default-katakana',
-          name: 'Bảng chữ cái Katakana',
-          cards: katakana.map((card) => ({ id: card.id, type: card.type }))
-        },
-        ...jlptLessonCollections('n5'),
-        ...jlptLessonCollections('n4'),
-        ...radicalCollections(radicalGroups)
-      ]
-    };
-  }
-
-  return cached;
-}
+  return {
+    cards: [...hiragana, ...katakana, ...radicalGroups.flat()],
+    collections: [
+      {
+        id: 'default-hiragana',
+        name: names.hiragana,
+        cards: hiragana.map((card) => ({
+          id: card.id,
+          type: card.type
+        }))
+      },
+      {
+        id: 'default-katakana',
+        name: names.katakana,
+        cards: katakana.map((card) => ({
+          id: card.id,
+          type: card.type
+        }))
+      },
+      ...jlptLessonCollections('n5', locale),
+      ...jlptLessonCollections('n4', locale),
+      ...radicalCollections(radicalGroups, locale)
+    ]
+  };
+});

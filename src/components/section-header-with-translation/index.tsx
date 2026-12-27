@@ -23,7 +23,17 @@ export function TranslationToggleActions({
   const toggleLabel = showTranslation ? t('course.hideTranslation') : t('course.showTranslation');
 
   return (
-    <Box sx={[hideOnPrintSx, { display: 'flex', alignItems: 'center', gap: 0.5, my: -1 }]}>
+    <Box
+      sx={[
+        hideOnPrintSx,
+        {
+          display: 'flex',
+          alignItems: 'center',
+          gap: 0.5,
+          my: -1
+        }
+      ]}
+    >
       {action}
       {onToggle && (
         <Tooltip title={toggleLabel}>
@@ -58,11 +68,21 @@ export function SectionHeaderWithTranslationToggle({
         alignItems: 'center',
         justifyContent: 'space-between',
         width: '100%',
-        columnGap: { xs: 1, sm: 2 },
+        columnGap: {
+          xs: 1,
+          sm: 2
+        },
         mb: 1.5
       }}
     >
-      <Box sx={{ flex: '0 1 auto', minWidth: 0 }}>{title}</Box>
+      <Box
+        sx={{
+          flex: '0 1 auto',
+          minWidth: 0
+        }}
+      >
+        {title}
+      </Box>
       <TranslationToggleActions {...actions} />
     </Box>
   );

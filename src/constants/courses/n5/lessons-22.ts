@@ -1,271 +1,438 @@
+import type { Bilingual } from '@/i18n/bilingual.ts';
 import type { Lesson } from '@/constants/courses/types.ts';
 
 /** Minna no Nihongo Shokyu I - Lesson 22 (plain form + N, relative clauses). */
-export const n5Lesson22: Lesson = {
+export const n5Lesson22: Lesson<Bilingual> = {
   id: 'lesson-22',
   number: 22,
-  title: 'Cái bánh mẹ tôi làm',
-  focus:
-    'Dùng cả một câu đứng trước danh từ để nói rõ đó là người nào, vật nào. Nói về thời gian, lời hẹn, việc phải làm, việc mặc quần áo, và rủ người khác cùng làm với ましょうか.',
+  title: {
+    vi: 'Cái bánh mẹ tôi làm',
+    en: 'The cake my mother made'
+  },
+  focus: {
+    vi: 'Dùng cả một câu đứng trước danh từ để nói rõ đó là người nào, vật nào. Nói về thời gian, lời hẹn, việc phải làm, việc mặc quần áo, và rủ người khác cùng làm với ましょうか.',
+    en: 'Put a whole sentence before a noun to say which person or thing you mean. Talk about time, plans, errands and wearing clothes, and suggest doing something together with ましょうか.'
+  },
   vocab: [
     {
       word: '{着|き}ます',
       partOfSpeech: 'verb',
-      meaning: 'mặc (áo sơ mi, áo khoác, com lê: シャツを～)'
+      meaning: {
+        vi: 'mặc (áo sơ mi, áo khoác, com lê: シャツを～)',
+        en: 'to put on, to wear (a shirt, a coat, a suit: シャツを～)'
+      }
     },
     {
       word: 'はきます',
       partOfSpeech: 'verb',
-      meaning: 'đi (giày, tất), mặc (quần, váy): 靴を～'
+      meaning: {
+        vi: 'đi (giày, tất), mặc (quần, váy): 靴を～',
+        en: 'to put on, to wear (shoes, socks, pants, a skirt: 靴を～)'
+      }
     },
     {
       word: 'かぶります',
       partOfSpeech: 'verb',
-      meaning: 'đội (mũ: 帽子を～)'
+      meaning: {
+        vi: 'đội (mũ: 帽子を～)',
+        en: 'to put on, to wear (a hat: 帽子を～)'
+      }
     },
     {
       word: 'かけます',
       partOfSpeech: 'verb',
-      meaning: 'đeo (kính: 眼鏡を～)'
+      meaning: {
+        vi: 'đeo (kính: 眼鏡を～)',
+        en: 'to put on, to wear (glasses: 眼鏡を～)'
+      }
     },
     {
       word: 'します',
       partOfSpeech: 'verb',
-      meaning: 'đeo (cà vạt: ネクタイを～)'
+      meaning: {
+        vi: 'đeo (cà vạt: ネクタイを～)',
+        en: 'to put on, to wear (a tie: ネクタイを～)'
+      }
     },
     {
       word: '{生|う}まれます',
       partOfSpeech: 'verb',
-      meaning: 'được sinh ra, chào đời'
+      meaning: {
+        vi: 'được sinh ra, chào đời',
+        en: 'to be born'
+      }
     },
     {
       word: 'コート',
       partOfSpeech: 'noun',
-      meaning: 'coat - áo khoác dài'
+      meaning: {
+        vi: 'coat - áo khoác dài',
+        en: 'coat'
+      }
     },
     {
       word: 'スーツ',
       partOfSpeech: 'noun',
-      meaning: 'suit - com lê, bộ vest'
+      meaning: {
+        vi: 'suit - com lê, bộ vest',
+        en: 'suit'
+      }
     },
     {
       word: 'セーター',
       partOfSpeech: 'noun',
-      meaning: 'sweater - áo len'
+      meaning: {
+        vi: 'sweater - áo len',
+        en: 'sweater'
+      }
     },
     {
       word: '{帽|ぼう}{子|し}',
       partOfSpeech: 'noun',
-      meaning: 'mũ, nón'
+      meaning: {
+        vi: 'mũ, nón',
+        en: 'hat, cap'
+      }
     },
     {
       word: '{眼|め}{鏡|がね}',
       partOfSpeech: 'noun',
-      meaning: 'kính, mắt kính'
+      meaning: {
+        vi: 'kính, mắt kính',
+        en: 'glasses'
+      }
     },
     {
       word: 'よく',
       partOfSpeech: 'adverb',
-      meaning: 'thường xuyên, hay (làm gì đó)'
+      meaning: {
+        vi: 'thường xuyên, hay (làm gì đó)',
+        en: 'often'
+      }
     },
     {
       word: 'こちら',
       partOfSpeech: 'pronoun',
-      meaning: 'đây, cái này, người này (cách nói lịch sự của これ)'
+      meaning: {
+        vi: 'đây, cái này, người này (cách nói lịch sự của これ)',
+        en: 'this, this one, this person (polite way to say これ)'
+      }
     },
     {
       word: '{家|や}{賃|ちん}',
       partOfSpeech: 'noun',
-      meaning: 'tiền thuê nhà'
+      meaning: {
+        vi: 'tiền thuê nhà',
+        en: 'rent (for a home)'
+      }
     },
     {
       word: 'うーん',
       partOfSpeech: 'interjection',
-      meaning: 'Ừm... (phân vân, thấy khó quyết)'
+      meaning: {
+        vi: 'Ừm... (phân vân, thấy khó quyết)',
+        en: 'Hmm... (hesitating, finding it hard to decide)'
+      }
     },
     {
       word: 'ダイニングキッチン',
       partOfSpeech: 'noun',
-      meaning: 'dining kitchen - bếp kết hợp phòng ăn'
+      meaning: {
+        vi: 'dining kitchen - bếp kết hợp phòng ăn',
+        en: 'eat-in kitchen (a kitchen and dining room in one)'
+      }
     },
     {
       word: '{和|わ}{室|しつ}',
       partOfSpeech: 'noun',
-      meaning: 'phòng kiểu Nhật'
+      meaning: {
+        vi: 'phòng kiểu Nhật',
+        en: 'Japanese-style room'
+      }
     },
     {
       word: '{押|お}し{入|い}れ',
       partOfSpeech: 'noun',
-      meaning: 'tủ đựng đồ (trong phòng Nhật)'
+      meaning: {
+        vi: 'tủ đựng đồ (trong phòng Nhật)',
+        en: 'closet (in a Japanese-style room)'
+      }
     },
     {
       word: '{布|ふ}{団|とん}',
       partOfSpeech: 'noun',
-      meaning: 'futon, chăn nệm kiểu Nhật'
+      meaning: {
+        vi: 'futon, chăn nệm kiểu Nhật',
+        en: 'futon, Japanese-style bedding'
+      }
     },
     {
       word: 'アパート',
       partOfSpeech: 'noun',
-      meaning: 'apartment - căn hộ cho thuê (nhà thấp tầng, gỗ hoặc lắp ghép)'
+      meaning: {
+        vi: 'apartment - căn hộ cho thuê (nhà thấp tầng, gỗ hoặc lắp ghép)',
+        en: 'apartment (in a low building, wooden or prefabricated)'
+      }
     },
     {
       word: 'ケーキ',
       partOfSpeech: 'noun',
-      meaning: 'cake - bánh ngọt, bánh kem'
+      meaning: {
+        vi: 'cake - bánh ngọt, bánh kem',
+        en: 'cake'
+      }
     },
     {
       word: '{弁|べん}{当|とう}',
       partOfSpeech: 'noun',
-      meaning: 'cơm hộp'
+      meaning: {
+        vi: 'cơm hộp',
+        en: 'boxed lunch'
+      }
     },
     {
       word: 'ロボット',
       partOfSpeech: 'noun',
-      meaning: 'robot'
+      meaning: {
+        vi: 'robot',
+        en: 'robot'
+      }
     },
     {
       word: '{探|さが}します',
       partOfSpeech: 'verb',
-      meaning: 'tìm (đồ, người, nhà)'
+      meaning: {
+        vi: 'tìm (đồ, người, nhà)',
+        en: 'to look for (a thing, a person, a home)'
+      }
     },
     {
       word: '{都|つ}{合|ごう}',
       partOfSpeech: 'noun',
-      meaning: 'giờ giấc có tiện hay không (都合がいい: tiện, rảnh lúc đó)'
+      meaning: {
+        vi: 'giờ giấc có tiện hay không (都合がいい: tiện, rảnh lúc đó)',
+        en: 'whether a time suits you (都合がいい: the time is convenient, you are free then)'
+      }
     },
     {
       word: 'パリ',
       partOfSpeech: 'noun',
-      meaning: 'Paris'
+      meaning: {
+        vi: 'Paris',
+        en: 'Paris'
+      }
     },
     {
       word: 'では',
       partOfSpeech: 'conjunction',
-      meaning: 'vậy thì, thế thì (cách nói trang trọng)'
+      meaning: {
+        vi: 'vậy thì, thế thì (cách nói trang trọng)',
+        en: 'well then, in that case (formal)'
+      }
     }
   ],
   phrases: [
     {
       word: 'おめでとうございます。',
       partOfSpeech: 'expression',
-      meaning: 'Chúc mừng.'
+      meaning: {
+        vi: 'Chúc mừng.',
+        en: 'Congratulations.'
+      }
     },
     {
       word: 'うーん、どうしよう。',
       partOfSpeech: 'expression',
-      meaning: 'Ừm, làm sao đây?'
+      meaning: {
+        vi: 'Ừm, làm sao đây?',
+        en: 'Hmm, what should I do?'
+      }
     },
     {
       word: 'えーと',
       partOfSpeech: 'interjection',
-      meaning: 'À, ừm... (nói lấp chỗ trống khi đang nghĩ)'
+      meaning: {
+        vi: 'À, ừm... (nói lấp chỗ trống khi đang nghĩ)',
+        en: 'Um, let me see... (fills a pause while you think)'
+      }
     },
     {
       word: 'お{探|さが}しですか？',
       partOfSpeech: 'expression',
-      meaning:
-        'Anh/chị đang tìm gì đó phải không ạ? (nhân viên nói rất lịch sự với khách, học cả câu)'
+      meaning: {
+        vi: 'Anh/chị đang tìm gì đó phải không ạ? (nhân viên nói rất lịch sự với khách, học cả câu)',
+        en: 'Are you looking for something? (very polite, said by staff to customers; learn it as a whole phrase)'
+      }
     }
   ],
   conversation: [
     {
       id: 'conv-lesson22-apartment',
-      title: 'Tìm căn hộ',
+      title: {
+        vi: 'Tìm căn hộ',
+        en: 'Looking for an apartment'
+      },
       speakers: [
-        { id: 'agent', name: '店員', gender: 'male' },
-        { id: 'miller', name: 'ミラー', gender: 'male' }
+        {
+          id: 'agent',
+          name: '店員',
+          gender: 'male'
+        },
+        {
+          id: 'miller',
+          name: 'ミラー',
+          gender: 'male'
+        }
       ],
       lines: [
         {
           speakerId: 'agent',
           ja: 'いらっしゃいませ。アパートをお{探|さが}しですか？',
-          meaning: 'Xin chào quý khách. Anh đang tìm căn hộ phải không ạ?'
+          meaning: {
+            vi: 'Xin chào quý khách. Anh đang tìm căn hộ phải không ạ?',
+            en: 'Welcome. Are you looking for an apartment?'
+          }
         },
         {
           speakerId: 'miller',
           ja: 'はい。{駅|えき}に{近|ちか}いアパートを{探|さが}しています。',
-          meaning: 'Vâng. Tôi đang tìm căn hộ gần ga.'
+          meaning: {
+            vi: 'Vâng. Tôi đang tìm căn hộ gần ga.',
+            en: "Yes. I'm looking for an apartment near the station."
+          }
         },
         {
           speakerId: 'agent',
           ja: 'こちらはいかがですか？ダイニングキッチンと{和|わ}{室|しつ}があります。{家|や}{賃|ちん}は{６|ろく}{万|まん}{円|えん}です。',
-          meaning:
-            'Căn này thì sao ạ? Có bếp kết hợp phòng ăn và phòng kiểu Nhật. Tiền thuê là 60.000 yên.'
+          meaning: {
+            vi: 'Căn này thì sao ạ? Có bếp kết hợp phòng ăn và phòng kiểu Nhật. Tiền thuê là 60.000 yên.',
+            en: 'How about this one? It has an eat-in kitchen and a Japanese-style room. The rent is 60,000 yen.'
+          }
         },
         {
           speakerId: 'miller',
           ja: 'うーん……。{押|お}し{入|い}れは{広|ひろ}いですか？',
-          meaning: 'Ừm... Tủ đựng đồ có rộng không?'
+          meaning: {
+            vi: 'Ừm... Tủ đựng đồ có rộng không?',
+            en: 'Hmm... Is the closet big?'
+          }
         },
         {
           speakerId: 'agent',
           ja: 'はい、{広|ひろ}いですよ。{今日|きょう}、いっしょに{見|み}に{行|い}きましょうか？',
-          meaning: 'Có, rộng lắm ạ. Hôm nay mình đi xem luôn nhé?'
+          meaning: {
+            vi: 'Có, rộng lắm ạ. Hôm nay mình đi xem luôn nhé?',
+            en: "Yes, it's very roomy. Shall we go and see it together today?"
+          }
         },
         {
           speakerId: 'miller',
           ja: 'すみません。{今日|きょう}は{友|とも}{達|だち}に{会|あ}う{約|やく}{束|そく}があります。あしたは{都|つ}{合|ごう}がいいです。',
-          meaning: 'Xin lỗi, hôm nay tôi có hẹn gặp một người bạn. Ngày mai thì tôi rảnh.'
+          meaning: {
+            vi: 'Xin lỗi, hôm nay tôi có hẹn gặp một người bạn. Ngày mai thì tôi rảnh.',
+            en: "I'm sorry, I have plans to meet a friend today. Tomorrow works for me."
+          }
         },
         {
           speakerId: 'agent',
           ja: 'では、あしたの{１０|じゅう}{時|じ}に{来|き}てください。',
-          meaning: 'Vậy mời anh đến lúc 10 giờ ngày mai.'
+          meaning: {
+            vi: 'Vậy mời anh đến lúc 10 giờ ngày mai.',
+            en: "Then please come at 10 o'clock tomorrow."
+          }
         }
       ]
     },
     {
       id: 'conv-lesson22-birthday',
-      title: 'Tiệc sinh nhật',
+      title: {
+        vi: 'Tiệc sinh nhật',
+        en: 'Birthday party'
+      },
       speakers: [
-        { id: 'sato', name: '佐藤', gender: 'female' },
-        { id: 'kim', name: 'キム', gender: 'female' }
+        {
+          id: 'sato',
+          name: '佐藤',
+          gender: 'female'
+        },
+        {
+          id: 'kim',
+          name: 'キム',
+          gender: 'female'
+        }
       ],
       lines: [
         {
           speakerId: 'sato',
           ja: 'キムさん、お{誕|たん}{生|じょう}{日|び}おめでとうございます。',
-          meaning: 'Chị Kim, chúc mừng sinh nhật.'
+          meaning: {
+            vi: 'Chị Kim, chúc mừng sinh nhật.',
+            en: 'Happy birthday, Ms. Kim.'
+          }
         },
         {
           speakerId: 'kim',
           ja: 'ありがとうございます。あ、ケーキですね。',
-          meaning: 'Cảm ơn chị. A, bánh kem.'
+          meaning: {
+            vi: 'Cảm ơn chị. A, bánh kem.',
+            en: 'Thank you. Oh, a cake!'
+          }
         },
         {
           speakerId: 'sato',
           ja: 'ええ、{私|わたし}が{作|つく}ったケーキです。どうぞ。',
-          meaning: 'Vâng, bánh tôi làm đấy. Mời chị.'
+          meaning: {
+            vi: 'Vâng, bánh tôi làm đấy. Mời chị.',
+            en: "Yes, it's a cake I made. Please have some."
+          }
         },
         {
           speakerId: 'kim',
           ja: 'いただきます。……とてもおいしいです。',
-          meaning: 'Vậy tôi ăn nhé. ... Ngon lắm.'
+          meaning: {
+            vi: 'Vậy tôi ăn nhé. ... Ngon lắm.',
+            en: "Thank you, I'll have some. ... It's delicious."
+          }
         },
         {
           speakerId: 'sato',
           ja: 'あの{赤|あか}いセーターを{着|き}ている{人|ひと}はだれですか？',
-          meaning: 'Người mặc áo len đỏ kia là ai vậy?'
+          meaning: {
+            vi: 'Người mặc áo len đỏ kia là ai vậy?',
+            en: 'Who is that person wearing the red sweater?'
+          }
         },
         {
           speakerId: 'kim',
           ja: '{眼|め}{鏡|がね}をかけている{人|ひと}ですか？{兄|あに}です。パリの{会|かい}{社|しゃ}で{働|はたら}いています。',
-          meaning: 'Người đeo kính ấy ạ? Anh trai tôi đấy. Anh ấy làm ở một công ty ở Paris.'
+          meaning: {
+            vi: 'Người đeo kính ấy ạ? Anh trai tôi đấy. Anh ấy làm ở một công ty ở Paris.',
+            en: "The person wearing glasses? That's my older brother. He works at a company in Paris."
+          }
         },
         {
           speakerId: 'sato',
           ja: 'そうですか。すてきなセーターですね。',
-          meaning: 'Vậy à. Áo len đẹp quá nhỉ.'
+          meaning: {
+            vi: 'Vậy à. Áo len đẹp quá nhỉ.',
+            en: "I see. That's a lovely sweater."
+          }
         },
         {
           speakerId: 'kim',
           ja: 'ええ、{私|わたし}があげたセーターです。あそこでいっしょに{話|はな}しましょうか？',
-          meaning: 'Vâng, áo tôi tặng đấy. Mình ra đằng kia nói chuyện nhé?'
+          meaning: {
+            vi: 'Vâng, áo tôi tặng đấy. Mình ra đằng kia nói chuyện nhé?',
+            en: "Yes, it's a sweater I gave him. Shall we go over there and talk together?"
+          }
         },
         {
           speakerId: 'sato',
           ja: 'ええ、そうしましょう。',
-          meaning: 'Vâng, vậy đi.'
+          meaning: {
+            vi: 'Vâng, vậy đi.',
+            en: "Yes, let's."
+          }
         }
       ]
     }
@@ -276,15 +443,24 @@ export const n5Lesson22: Lesson = {
       flashcardSentences: [
         {
           ja: 'これは{母|はは}が{作|つく}ったケーキです。',
-          meaning: 'Đây là cái bánh mẹ tôi làm.'
+          meaning: {
+            vi: 'Đây là cái bánh mẹ tôi làm.',
+            en: 'This is a cake my mother made.'
+          }
         },
         {
           ja: 'パーティーに{来|こ}なかった{人|ひと}に{電|でん}{話|わ}しました。',
-          meaning: 'Tôi đã gọi điện cho những người không đến bữa tiệc.'
+          meaning: {
+            vi: 'Tôi đã gọi điện cho những người không đến bữa tiệc.',
+            en: "I called the people who didn't come to the party."
+          }
         },
         {
           ja: '{１０歳|じゅっさい}の{子|こ}どもがいます。',
-          meaning: 'Tôi có một đứa con 10 tuổi.'
+          meaning: {
+            vi: 'Tôi có một đứa con 10 tuổi.',
+            en: 'I have a 10-year-old child.'
+          }
         }
       ],
       clozes: [
@@ -293,47 +469,76 @@ export const n5Lesson22: Lesson = {
           answer: '{着|き}る',
           after: 'コートです。',
           distractors: ['{着|き}ます', '{着|き}て', '{着|き}るの'],
-          meaning: 'Đây là cái áo khoác tôi hay mặc.'
+          meaning: {
+            vi: 'Đây là cái áo khoác tôi hay mặc.',
+            en: 'This is a coat I often wear.'
+          }
         },
         {
           before: '{家|や}{賃|ちん}が',
           answer: '{高|たか}い',
           after: 'アパートは{借|か}りません。',
           distractors: ['{高|たか}いな', '{高|たか}いの', '{高|たか}くて'],
-          meaning: 'Tôi không thuê căn hộ có giá thuê cao.'
+          meaning: {
+            vi: 'Tôi không thuê căn hộ có giá thuê cao.',
+            en: "I won't rent an apartment with high rent."
+          }
         },
         {
           before: '{親|しん}{切|せつ}',
           answer: 'な',
           after: '{人|ひと}が{好|す}きです。',
           distractors: ['の', 'だ', 'い'],
-          meaning: 'Tôi thích người tốt bụng.'
+          meaning: {
+            vi: 'Tôi thích người tốt bụng.',
+            en: 'I like kind people.'
+          }
         }
       ],
-      title: 'Từ và câu đứng trước danh từ',
-      explanation:
-        'Phần nói rõ thêm về một danh từ luôn đứng ngay trước danh từ đó, ngược với tiếng Việt. Ví dụ: {母|はは}が {作|つく}った ケーキ (cái bánh mẹ tôi làm). Trước danh từ dùng:\n- Động từ: thể thường ({行|い}く {人|ひと}, {行|い}かない {人|ひと}, {行|い}った {人|ひと}, {行|い}かなかった {人|ひと}).\n- Tính từ い: giữ nguyên ({高|たか}い {人|ひと}).\n- Tính từ な: giữ な ({親|しん}{切|せつ}な {人|ひと}).\n- Danh từ: thêm の ({１０歳|じゅっさい}の {人|ひと}).\nKhông dùng thể ます hay です trước danh từ.',
+      title: {
+        vi: 'Từ và câu đứng trước danh từ',
+        en: 'Words and phrases before a noun'
+      },
+      explanation: {
+        vi: 'Phần nói rõ thêm về một danh từ luôn đứng ngay trước danh từ đó, ngược với tiếng Việt. Ví dụ: {母|はは}が {作|つく}った ケーキ (cái bánh mẹ tôi làm). Trước danh từ dùng:\n- Động từ: thể thường ({行|い}く {人|ひと}, {行|い}かない {人|ひと}, {行|い}った {人|ひと}, {行|い}かなかった {人|ひと}).\n- Tính từ い: giữ nguyên ({高|たか}い {人|ひと}).\n- Tính từ な: giữ な ({親|しん}{切|せつ}な {人|ひと}).\n- Danh từ: thêm の ({１０歳|じゅっさい}の {人|ひと}).\nKhông dùng thể ます hay です trước danh từ.',
+        en: 'Whatever describes a noun always comes right before it. English puts longer descriptions after the noun ("the cake my mother made"), but Japanese puts them all in front: {母|はは}が {作|つく}った ケーキ (the cake my mother made). Before a noun, use:\n- Verbs: plain form ({行|い}く {人|ひと}, {行|い}かない {人|ひと}, {行|い}った {人|ひと}, {行|い}かなかった {人|ひと}).\n- い-adjectives: no change ({高|たか}い {人|ひと}).\n- な-adjectives: keep な ({親|しん}{切|せつ}な {人|ひと}).\n- Nouns: add の ({１０歳|じゅっさい}の {人|ひと}).\nDo not use the ます form or です before a noun.'
+      },
 
       examples: [
         {
           ja: '{私|わたし}がよく{着|き}るコートです。',
-          meaning: 'Đây là cái áo khoác tôi hay mặc.'
+          meaning: {
+            vi: 'Đây là cái áo khoác tôi hay mặc.',
+            en: 'This is a coat I often wear.'
+          }
         },
         {
           ja: '{眼|め}{鏡|がね}をかけている{人|ひと}はミラーさんです。',
-          meaning: 'Người đang đeo kính là anh Miller.'
+          meaning: {
+            vi: 'Người đang đeo kính là anh Miller.',
+            en: 'The person wearing glasses is Mr. Miller.'
+          }
         },
         {
           ja: '{家|や}{賃|ちん}が{高|たか}いアパートは{借|か}りません。',
-          meaning: 'Tôi không thuê căn hộ có giá thuê cao.'
+          meaning: {
+            vi: 'Tôi không thuê căn hộ có giá thuê cao.',
+            en: "I won't rent an apartment with high rent."
+          }
         },
         {
           ja: '{親|しん}{切|せつ}な{人|ひと}が{好|す}きです。',
-          meaning: 'Tôi thích người tốt bụng.'
+          meaning: {
+            vi: 'Tôi thích người tốt bụng.',
+            en: 'I like kind people.'
+          }
         },
         {
           ja: '{１０歳|じゅっさい}の{子|こ}どもがいます。',
-          meaning: 'Tôi có một đứa con 10 tuổi.'
+          meaning: {
+            vi: 'Tôi có một đứa con 10 tuổi.',
+            en: 'I have a 10-year-old child.'
+          }
         }
       ]
     },
@@ -342,11 +547,17 @@ export const n5Lesson22: Lesson = {
       flashcardSentences: [
         {
           ja: '{駅|えき}の{前|まえ}にある{店|みせ}で{買|か}いました。',
-          meaning: 'Cái này tôi mua ở cửa hàng trước nhà ga.'
+          meaning: {
+            vi: 'Cái này tôi mua ở cửa hàng trước nhà ga.',
+            en: 'I bought this at the shop in front of the station.'
+          }
         },
         {
           ja: '{兄|あに}が{書|か}いた{本|ほん}を{読|よ}みました。',
-          meaning: 'Tôi đã đọc cuốn sách anh trai tôi viết.'
+          meaning: {
+            vi: 'Tôi đã đọc cuốn sách anh trai tôi viết.',
+            en: 'I read the book my older brother wrote.'
+          }
         }
       ],
       clozes: [
@@ -355,61 +566,101 @@ export const n5Lesson22: Lesson = {
           answer: 'が',
           after: '{生|う}まれた{町|まち}は{小|ちい}さいです。',
           distractors: ['を', 'で', 'は'],
-          meaning: 'Thị trấn nơi tôi sinh ra thì nhỏ.'
+          meaning: {
+            vi: 'Thị trấn nơi tôi sinh ra thì nhỏ.',
+            en: 'The town where I was born is small.'
+          }
         },
         {
           before: 'ミラーさんが',
           answer: '{撮|と}った',
           after: '{写|しゃ}{真|しん}を{見|み}ました。',
           distractors: ['{撮|と}りた', '{撮|と}ったの', '{撮|と}りました'],
-          meaning: 'Tôi đã xem những bức ảnh anh Miller chụp.'
+          meaning: {
+            vi: 'Tôi đã xem những bức ảnh anh Miller chụp.',
+            en: 'I looked at the photos Mr. Miller took.'
+          }
         },
         {
           before: '{和|わ}{室|しつ}',
           answer: 'の',
           after: 'あるアパートを{見|み}せてください。',
           distractors: ['を', 'で', 'に'],
-          meaning: 'Cho tôi xem căn hộ có phòng kiểu Nhật.'
+          meaning: {
+            vi: 'Cho tôi xem căn hộ có phòng kiểu Nhật.',
+            en: 'Please show me an apartment that has a Japanese-style room.'
+          }
         }
       ],
-      title: 'Cả một câu đứng trước danh từ',
-      explanation:
-        'Cả một câu ở thể thường cũng có thể đứng trước danh từ để nói rõ đó là người nào, vật nào, nơi nào. Ví dụ: {私|わたし}が {生|う}まれた {町|まち} (thị trấn nơi tôi sinh ra). Cả cụm này dùng như một danh từ bình thường: làm chủ đề, hay đứng trước が, を, に, へ, で.\nChủ ngữ của câu đứng trước danh từ dùng が, không dùng は. が này có thể đổi thành の mà nghĩa không đổi. Ví dụ: {和|わ}{室|しつ}の ある アパート = {和|わ}{室|しつ}が ある アパート.',
+      title: {
+        vi: 'Cả một câu đứng trước danh từ',
+        en: 'A whole sentence before a noun'
+      },
+      explanation: {
+        vi: 'Cả một câu ở thể thường cũng có thể đứng trước danh từ để nói rõ đó là người nào, vật nào, nơi nào. Ví dụ: {私|わたし}が {生|う}まれた {町|まち} (thị trấn nơi tôi sinh ra). Cả cụm này dùng như một danh từ bình thường: làm chủ đề, hay đứng trước が, を, に, へ, で.\nChủ ngữ của câu đứng trước danh từ dùng が, không dùng は. が này có thể đổi thành の mà nghĩa không đổi. Ví dụ: {和|わ}{室|しつ}の ある アパート = {和|わ}{室|しつ}が ある アパート.',
+        en: 'A whole sentence in the plain form can also come before a noun to say which person, thing or place you mean. For example: {私|わたし}が {生|う}まれた {町|まち} (the town where I was born). Japanese has no word like "who", "that" or "where" in between. The whole group works like an ordinary noun: it can be the topic, or come before が, を, に, へ, で.\nThe subject inside the sentence before the noun takes が, not は. This が can be replaced by の with no change in meaning. For example: {和|わ}{室|しつ}の ある アパート = {和|わ}{室|しつ}が ある アパート.'
+      },
 
       examples: [
         {
           ja: 'ここは{私|わたし}が{住|す}んでいるアパートです。',
-          meaning: 'Đây là căn hộ tôi đang ở.'
+          meaning: {
+            vi: 'Đây là căn hộ tôi đang ở.',
+            en: 'This is the apartment where I live.'
+          }
         },
         {
           ja: '{和|わ}{室|しつ}のあるアパートを{見|み}せてください。',
-          meaning: 'Cho tôi xem căn hộ có phòng kiểu Nhật.'
+          meaning: {
+            vi: 'Cho tôi xem căn hộ có phòng kiểu Nhật.',
+            en: 'Please show me an apartment that has a Japanese-style room.'
+          }
         },
         {
           ja: '{私|わたし}が{生|う}まれた{町|まち}は{小|ちい}さいです。',
-          meaning: 'Thị trấn nơi tôi sinh ra thì nhỏ.'
+          meaning: {
+            vi: 'Thị trấn nơi tôi sinh ra thì nhỏ.',
+            en: 'The town where I was born is small.'
+          }
         },
         {
           ja: 'ミラーさんが{撮|と}った{写|しゃ}{真|しん}を{見|み}ました。',
-          meaning: 'Tôi đã xem những bức ảnh anh Miller chụp.'
+          meaning: {
+            vi: 'Tôi đã xem những bức ảnh anh Miller chụp.',
+            en: 'I looked at the photos Mr. Miller took.'
+          }
         }
       ],
       answers: {
-        explanation:
-          'Hỏi người nào đó là ai thì đặt câu tả người trước {人|ひと}, rồi thêm は だれですか. Trả lời bằng tên.',
+        explanation: {
+          vi: 'Hỏi người nào đó là ai thì đặt câu tả người trước {人|ひと}, rồi thêm は だれですか. Trả lời bằng tên.',
+          en: "To ask who someone is, put the description before {人|ひと}, then add は だれですか. Answer with the person's name."
+        },
         examples: [
           {
             ja: '{帽|ぼう}{子|し}をかぶっている{人|ひと}はだれですか？',
-            meaning: 'Người đội mũ là ai?',
+            meaning: {
+              vi: 'Người đội mũ là ai?',
+              en: 'Who is the person wearing a hat?'
+            },
 
             dialogueGroup: 'qa-22-2-1',
-            speaker: { name: 'トム', gender: 'male' }
+            speaker: {
+              name: 'トム',
+              gender: 'male'
+            }
           },
           {
             ja: 'カリナさんです。',
-            meaning: 'Là chị Karina.',
+            meaning: {
+              vi: 'Là chị Karina.',
+              en: "That's Karina."
+            },
             dialogueGroup: 'qa-22-2-1',
-            speaker: { name: '佐藤', gender: 'female' }
+            speaker: {
+              name: '佐藤',
+              gender: 'female'
+            }
           }
         ]
       }
@@ -419,7 +670,10 @@ export const n5Lesson22: Lesson = {
       flashcardSentences: [
         {
           ja: '{朝|あさ}ごはんを{食|た}べる{時|じ}{間|かん}がありません。',
-          meaning: 'Tôi không có thời gian ăn sáng.'
+          meaning: {
+            vi: 'Tôi không có thời gian ăn sáng.',
+            en: "I don't have time to eat breakfast."
+          }
         }
       ],
 
@@ -429,39 +683,62 @@ export const n5Lesson22: Lesson = {
           answer: '{時|じ}{間|かん}',
           after: 'がありませんでした。',
           distractors: ['{約|やく}{束|そく}', '{用|よう}{事|じ}', 'こと'],
-          meaning: 'Sáng nay tôi không có thời gian ăn sáng.'
+          meaning: {
+            vi: 'Sáng nay tôi không có thời gian ăn sáng.',
+            en: "I didn't have time to eat breakfast this morning."
+          }
         },
         {
           before: '{友|とも}{達|だち}と{映|えい}{画|が}を',
           answer: '{見|み}る',
           after: '{約|やく}{束|そく}をしました。',
           distractors: ['{見|み}ます', '{見|み}て', '{見|み}た'],
-          meaning: 'Tôi đã hẹn đi xem phim với bạn bè.'
+          meaning: {
+            vi: 'Tôi đã hẹn đi xem phim với bạn bè.',
+            en: 'I made plans to see a movie with a friend.'
+          }
         },
         {
           before: '{午|ご}{後|ご}、{銀|ぎん}{行|こう}へ{行|い}く',
           answer: '{用|よう}{事|じ}',
           after: 'があります。',
           distractors: ['{時|じ}{間|かん}', '{約|やく}{束|そく}', 'こと'],
-          meaning: 'Chiều nay tôi có việc phải ra ngân hàng.'
+          meaning: {
+            vi: 'Chiều nay tôi có việc phải ra ngân hàng.',
+            en: 'I have to go to the bank this afternoon.'
+          }
         }
       ],
-      title: 'Thời gian, lời hẹn, việc phải làm',
-      explanation:
-        '{時|じ}{間|かん} (thời gian), {約|やく}{束|そく} (lời hẹn), {用|よう}{事|じ} (việc bận) cũng là danh từ, nên việc sẽ làm đứng ngay trước, động từ ở thể nguyên dạng:\n- V {時|じ}{間|かん}が あります: có thời gian để làm V.\n- V {約|やく}{束|そく}を します / が あります: hẹn làm V / có hẹn làm V.\n- V {用|よう}{事|じ}が あります: có việc phải làm V.',
+      title: {
+        vi: 'Thời gian, lời hẹn, việc phải làm',
+        en: 'Time, plans and errands'
+      },
+      explanation: {
+        vi: '{時|じ}{間|かん} (thời gian), {約|やく}{束|そく} (lời hẹn), {用|よう}{事|じ} (việc bận) cũng là danh từ, nên việc sẽ làm đứng ngay trước, động từ ở thể nguyên dạng:\n- V {時|じ}{間|かん}が あります: có thời gian để làm V.\n- V {約|やく}{束|そく}を します / が あります: hẹn làm V / có hẹn làm V.\n- V {用|よう}{事|じ}が あります: có việc phải làm V.',
+        en: '{時|じ}{間|かん} (time), {約|やく}{束|そく} (a promise, plans with someone) and {用|よう}{事|じ} (an errand) are nouns too, so what you are going to do comes right before them, with the verb in the dictionary form:\n- V {時|じ}{間|かん}が あります: have time to do V.\n- V {約|やく}{束|そく}を します / が あります: make plans to do V / have plans to do V.\n- V {用|よう}{事|じ}が あります: have to do V (an errand).'
+      },
 
       examples: [
         {
           ja: 'あした、スーツを{買|か}いに{行|い}く{時|じ}{間|かん}があります。',
-          meaning: 'Ngày mai tôi có thời gian đi mua com lê.'
+          meaning: {
+            vi: 'Ngày mai tôi có thời gian đi mua com lê.',
+            en: 'I have time to go and buy a suit tomorrow.'
+          }
         },
         {
           ja: '{友|とも}{達|だち}と{映|えい}{画|が}を{見|み}る{約|やく}{束|そく}をしました。',
-          meaning: 'Tôi đã hẹn đi xem phim với bạn bè.'
+          meaning: {
+            vi: 'Tôi đã hẹn đi xem phim với bạn bè.',
+            en: 'I made plans to see a movie with a friend.'
+          }
         },
         {
           ja: '{午|ご}{後|ご}、{銀|ぎん}{行|こう}へ{行|い}く{用|よう}{事|じ}があります。',
-          meaning: 'Chiều nay tôi có việc phải ra ngân hàng.'
+          meaning: {
+            vi: 'Chiều nay tôi có việc phải ra ngân hàng.',
+            en: 'I have to go to the bank this afternoon.'
+          }
         }
       ]
     },
@@ -470,16 +747,31 @@ export const n5Lesson22: Lesson = {
       flashcardSentences: [
         {
           ja: '{寒|さむ}い{日|ひ}はコートを{着|き}ます。',
-          meaning: 'Những ngày lạnh tôi mặc áo khoác.'
+          meaning: {
+            vi: 'Những ngày lạnh tôi mặc áo khoác.',
+            en: 'On cold days I wear a coat.'
+          }
         },
-        { ja: 'この{靴|くつ}をはきます。', meaning: 'Tôi đi đôi giày này.' },
+        {
+          ja: 'この{靴|くつ}をはきます。',
+          meaning: {
+            vi: 'Tôi đi đôi giày này.',
+            en: "I'll wear these shoes."
+          }
+        },
         {
           ja: '{暑|あつ}い{日|ひ}は{帽|ぼう}{子|し}をかぶります。',
-          meaning: 'Những ngày nóng tôi đội mũ.'
+          meaning: {
+            vi: 'Những ngày nóng tôi đội mũ.',
+            en: 'On hot days I wear a hat.'
+          }
         },
         {
           ja: '{車|くるま}を{運|うん}{転|てん}する{前|まえ}に、{眼|め}{鏡|がね}をかけます。',
-          meaning: 'Trước khi lái xe, tôi đeo kính.'
+          meaning: {
+            vi: 'Trước khi lái xe, tôi đeo kính.',
+            en: 'I put on my glasses before I drive.'
+          }
         }
       ],
 
@@ -489,39 +781,62 @@ export const n5Lesson22: Lesson = {
           answer: '{着|き}ます',
           after: '。',
           distractors: ['はきます', 'かぶります', 'かけます'],
-          meaning: 'Ngày đi làm tôi mặc com lê.'
+          meaning: {
+            vi: 'Ngày đi làm tôi mặc com lê.',
+            en: 'I wear a suit on work days.'
+          }
         },
         {
           before: '{黒|くろ}い{靴|くつ}を',
           answer: 'はきます',
           after: '。',
           distractors: ['{着|き}ます', 'かぶります', 'かけます'],
-          meaning: 'Tôi đi giày đen.'
+          meaning: {
+            vi: 'Tôi đi giày đen.',
+            en: 'I wear black shoes.'
+          }
         },
         {
           before: '{帽|ぼう}{子|し}をかぶって、{眼|め}{鏡|がね}を',
           answer: 'かけて',
           after: '{散|さん}{歩|ぽ}します。',
           distractors: ['{着|き}て', 'はいて', 'かぶって'],
-          meaning: 'Tôi đội mũ, đeo kính rồi đi dạo.'
+          meaning: {
+            vi: 'Tôi đội mũ, đeo kính rồi đi dạo.',
+            en: 'I put on a hat and glasses and take a walk.'
+          }
         }
       ],
-      title: 'Mặc, đi, đội, đeo',
-      explanation:
-        'Mỗi loại đồ đi với một động từ:\n- {着|き}ます: áo, com lê, áo khoác.\n- はきます: quần, váy, giày, tất.\n- かぶります: mũ.\n- かけます: kính.\n- します: cà vạt.\nCác động từ này chỉ hành động mặc vào. Tả người đang mặc, đang đeo thì dùng ～て います. Ví dụ: {眼|め}{鏡|がね}を かけて います (đang đeo kính).',
+      title: {
+        vi: 'Mặc, đi, đội, đeo',
+        en: 'Wearing clothes'
+      },
+      explanation: {
+        vi: 'Mỗi loại đồ đi với một động từ:\n- {着|き}ます: áo, com lê, áo khoác.\n- はきます: quần, váy, giày, tất.\n- かぶります: mũ.\n- かけます: kính.\n- します: cà vạt.\nCác động từ này chỉ hành động mặc vào. Tả người đang mặc, đang đeo thì dùng ～て います. Ví dụ: {眼|め}{鏡|がね}を かけて います (đang đeo kính).',
+        en: 'English uses "wear" or "put on" for everything, but Japanese has a different verb for each kind of item:\n- {着|き}ます: shirts, suits, coats.\n- はきます: pants, skirts, shoes, socks.\n- かぶります: hats.\n- かけます: glasses.\n- します: ties.\nThese verbs describe the action of putting something on. To describe what someone is wearing now, use ～て います. For example: {眼|め}{鏡|がね}を かけて います (is wearing glasses).'
+      },
 
       examples: [
         {
           ja: '{仕|し}{事|ごと}の{日|ひ}はスーツを{着|き}て、{黒|くろ}い{靴|くつ}をはきます。',
-          meaning: 'Ngày đi làm tôi mặc com lê và đi giày đen.'
+          meaning: {
+            vi: 'Ngày đi làm tôi mặc com lê và đi giày đen.',
+            en: 'On work days I wear a suit and black shoes.'
+          }
         },
         {
           ja: '{日|にち}{曜|よう}{日|び}は{帽|ぼう}{子|し}をかぶって、{眼|め}{鏡|がね}をかけて{散|さん}{歩|ぽ}します。',
-          meaning: 'Chủ nhật tôi đội mũ, đeo kính rồi đi dạo.'
+          meaning: {
+            vi: 'Chủ nhật tôi đội mũ, đeo kính rồi đi dạo.',
+            en: 'On Sundays I put on a hat and glasses and take a walk.'
+          }
         },
         {
           ja: 'ミラーさんは{黒|くろ}いネクタイをしています。',
-          meaning: 'Anh Miller đang đeo cà vạt đen.'
+          meaning: {
+            vi: 'Anh Miller đang đeo cà vạt đen.',
+            en: 'Mr. Miller is wearing a black tie.'
+          }
         }
       ]
     },
@@ -530,11 +845,17 @@ export const n5Lesson22: Lesson = {
       flashcardSentences: [
         {
           ja: 'そろそろ{帰|かえ}りましょうか？',
-          meaning: 'Mình về thôi nhỉ? (rủ cùng làm)'
+          meaning: {
+            vi: 'Mình về thôi nhỉ? (rủ cùng làm)',
+            en: 'Shall we head home? (suggesting you do it together)'
+          }
         },
         {
           ja: 'ええ、そうしましょう。',
-          meaning: 'Vâng, vậy đi. (trả lời câu "Mình về thôi nhỉ?")'
+          meaning: {
+            vi: 'Vâng, vậy đi. (trả lời câu "Mình về thôi nhỉ?")',
+            en: 'Yes, let\'s. (answer to "Shall we head home?")'
+          }
         }
       ],
       clozes: [
@@ -543,57 +864,97 @@ export const n5Lesson22: Lesson = {
           answer: 'ましょうか',
           after: '？',
           distractors: ['ましょう', 'ましたか', 'ませんでしたか'],
-          meaning: 'Mình về thôi nhỉ? (hỏi ý người nghe)'
+          meaning: {
+            vi: 'Mình về thôi nhỉ? (hỏi ý người nghe)',
+            en: 'Shall we head home? (asking what the listener thinks)'
+          }
         },
         {
           before: '「そろそろ{帰|かえ}りましょうか？」「ええ、',
           answer: 'そうしましょう',
           after: '。」',
           distractors: ['そうしました', 'そうです', 'そうしません'],
-          meaning: 'Mình về thôi nhỉ? - Vâng, vậy đi.'
+          meaning: {
+            vi: 'Mình về thôi nhỉ? - Vâng, vậy đi.',
+            en: "Shall we head home? - Yes, let's."
+          }
         },
         {
           before: '{駅|えき}までタクシーで{行|い}き',
           answer: 'ましょうか',
           after: '？',
           distractors: ['ましょう', 'ましたか', 'ませんでしたか'],
-          meaning: 'Mình đi taxi đến ga nhé? (hỏi ý người nghe)'
+          meaning: {
+            vi: 'Mình đi taxi đến ga nhé? (hỏi ý người nghe)',
+            en: 'Shall we take a taxi to the station? (asking what the listener thinks)'
+          }
         }
       ],
-      title: 'Mình ... nhé?',
-      explanation:
-        'Ở bài 14, V-ましょうか là lời đề nghị làm giúp người nghe. Mẫu này cũng dùng để rủ người nghe cùng làm việc gì đó, giống "mình ... nhé?". Khác với V-ませんか (bài 6): V-ませんか hỏi xem người nghe có muốn không, còn V-ましょうか dùng khi gần như chắc người nghe cũng muốn.',
+      title: {
+        vi: 'Mình ... nhé?',
+        en: 'Shall we ...?'
+      },
+      explanation: {
+        vi: 'Ở bài 14, V-ましょうか là lời đề nghị làm giúp người nghe. Mẫu này cũng dùng để rủ người nghe cùng làm việc gì đó, giống "mình ... nhé?". Khác với V-ませんか (bài 6): V-ませんか hỏi xem người nghe có muốn không, còn V-ましょうか dùng khi gần như chắc người nghe cũng muốn.',
+        en: 'In Lesson 14, V-ましょうか was an offer to do something for the listener. The same pattern is also used to suggest doing something together, like "Shall we ...?". It differs from V-ませんか (Lesson 6): V-ませんか asks whether the listener wants to, while V-ましょうか is used when you are fairly sure they do.'
+      },
       examples: [],
       answers: {
-        explanation:
-          'Đồng ý thì nói ええ、そうしましょう (vâng, vậy đi) hoặc nhắc lại động từ với ましょう. Muốn làm cách khác thì nói lý do với から rồi đề nghị lại bằng ましょう.',
+        explanation: {
+          vi: 'Đồng ý thì nói ええ、そうしましょう (vâng, vậy đi) hoặc nhắc lại động từ với ましょう. Muốn làm cách khác thì nói lý do với から rồi đề nghị lại bằng ましょう.',
+          en: "To agree, say ええ、そうしましょう (yes, let's) or repeat the verb with ましょう. To do it another way, give your reason with から, then make your own suggestion with ましょう."
+        },
         examples: [
           {
             ja: 'そろそろ{帰|かえ}りましょうか？',
-            meaning: 'Mình về thôi nhỉ?',
+            meaning: {
+              vi: 'Mình về thôi nhỉ?',
+              en: 'Shall we head home?'
+            },
 
             dialogueGroup: 'qa-22-5-1',
-            speaker: { name: '鈴木', gender: 'male' }
+            speaker: {
+              name: '鈴木',
+              gender: 'male'
+            }
           },
           {
             ja: 'ええ、そうしましょう。',
-            meaning: 'Vâng, vậy đi.',
+            meaning: {
+              vi: 'Vâng, vậy đi.',
+              en: "Yes, let's."
+            },
             dialogueGroup: 'qa-22-5-1',
-            speaker: { name: '林', gender: 'female' }
+            speaker: {
+              name: '林',
+              gender: 'female'
+            }
           },
           {
             ja: '{駅|えき}までタクシーで{行|い}きましょうか？',
-            meaning: 'Mình đi taxi đến ga nhé?',
+            meaning: {
+              vi: 'Mình đi taxi đến ga nhé?',
+              en: 'Shall we take a taxi to the station?'
+            },
 
             dialogueGroup: 'qa-22-5-2',
-            speaker: { name: 'マリア', gender: 'female' }
+            speaker: {
+              name: 'マリア',
+              gender: 'female'
+            }
           },
           {
             ja: '{近|ちか}いですから、{歩|ある}いて{行|い}きましょう。',
-            meaning: 'Gần mà, mình đi bộ đi.',
+            meaning: {
+              vi: 'Gần mà, mình đi bộ đi.',
+              en: "It's close, so let's walk."
+            },
 
             dialogueGroup: 'qa-22-5-2',
-            speaker: { name: 'ワット', gender: 'male' }
+            speaker: {
+              name: 'ワット',
+              gender: 'male'
+            }
           }
         ]
       }

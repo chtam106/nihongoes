@@ -66,12 +66,30 @@ describe('mock test last results', () => {
     });
 
     expect(
-      mergeMockResults({ a: result(1, 5), b: result(1, 1) }, { b: result(2, 3), c: result(2, 1) })
-    ).toEqual({ a: result(1, 5), b: result(2, 3), c: result(2, 1) });
+      mergeMockResults(
+        {
+          a: result(1, 5),
+          b: result(1, 1)
+        },
+        {
+          b: result(2, 3),
+          c: result(2, 1)
+        }
+      )
+    ).toEqual({
+      a: result(1, 5),
+      b: result(2, 3),
+      c: result(2, 1)
+    });
   });
 
   it('drops malformed entries', () => {
-    expect(sanitizeMockResults({ [PATH]: { total: '60' }, x: null })).toEqual({});
+    expect(
+      sanitizeMockResults({
+        [PATH]: { total: '60' },
+        x: null
+      })
+    ).toEqual({});
     expect(sanitizeMockResults([])).toEqual({});
   });
 });

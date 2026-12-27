@@ -1,6 +1,8 @@
 /**
  * The listening exercises (luyện nghe), server side. Light facts (paths, ids) are in `paths.ts`.
  */
+import { inLocale, type Bilingual } from '@/i18n/bilingual.ts';
+import type { Locale } from '@/i18n/locale.ts';
 import type { ListeningExercise, ListeningLine } from '@/types/listening.ts';
 import type { MoraTime } from '@/utils/kana-timing.ts';
 import { voicevoxAudioPath } from '@/constants/voicevox.ts';
@@ -12,7 +14,10 @@ import timings from './timings.json';
 export * from './paths.ts';
 
 /** The exercises in the order of `LISTENING_IDS`; the data files keep them as they were written. */
-function inOrder(level: ListeningLevel, exercises: ListeningExercise[]): ListeningExercise[] {
+function inOrder(
+  level: ListeningLevel,
+  exercises: ListeningExercise<Bilingual>[]
+): ListeningExercise<Bilingual>[] {
   const order = LISTENING_IDS[level];
   const missing = exercises.find((exercise) => !order.includes(exercise.id));
 
@@ -23,15 +28,21 @@ function inOrder(level: ListeningLevel, exercises: ListeningExercise[]): Listeni
   return [...exercises].sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
 }
 
-export const LISTENING_EXERCISES: Record<ListeningLevel, ListeningExercise[]> = {
+const exercisesByLevel: Record<ListeningLevel, ListeningExercise<Bilingual>[]> = {
   n5: inOrder('n5', N5_LISTENING)
 };
 
+/** Every exercise of a level in one language, in the order of `LISTENING_IDS`. */
+export function listeningExercisesIn(level: ListeningLevel, locale: Locale): ListeningExercise[] {
+  return inLocale(exercisesByLevel[level], locale);
+}
+
 export function getListeningExercise(
   level: ListeningLevel,
-  id: string
+  id: string,
+  locale: Locale
 ): ListeningExercise | undefined {
-  return LISTENING_EXERCISES[level].find((exercise) => exercise.id === id);
+  return listeningExercisesIn(level, locale).find((exercise) => exercise.id === id);
 }
 
 /** The voice of a line: its speaker's fixed voice. */

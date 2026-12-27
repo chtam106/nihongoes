@@ -21,14 +21,17 @@ import { SheetSection } from './sheet.tsx';
 import { TargetLine } from './target-line.tsx';
 import { withoutTargets } from './target-text.ts';
 
-export type UsageLine = {
+export type UsageLine<T = string> = {
   speaker?: 'A' | 'B';
   /** Ruby markup with this unit's words between `__`. */
   ja: string;
-  vi: string;
+  meaning: T;
 };
 
-const SPEAKER_GENDER = { A: 'female', B: 'male' } as const;
+const SPEAKER_GENDER = {
+  A: 'female',
+  B: 'male'
+} as const;
 
 const LINE_SURFACE_SX = {
   boxShadow: 'none',
@@ -43,9 +46,15 @@ const LINE_SURFACE_SX = {
  * The margin takes back the space below the last line, so the block is even and
  * a speaker icon sits on the text.
  */
-const SENTENCE_SX = { lineHeight: 2.5, mb: '-0.575em' } as const;
+const SENTENCE_SX = {
+  lineHeight: 2.5,
+  mb: '-0.575em'
+} as const;
 
-const HINT_ICON_SX = { fontSize: '1.25rem', verticalAlign: 'middle' } as const;
+const HINT_ICON_SX = {
+  fontSize: '1.25rem',
+  verticalAlign: 'middle'
+} as const;
 
 type UsageBlockProps = {
   lines: readonly UsageLine[];
@@ -61,7 +70,10 @@ function UsageBlock({ lines }: UsageBlockProps) {
   const spoken = lines.map(({ ja }) => rubyPlain(withoutTargets(ja)));
   const voices = miniDialogueVoices(
     lines.map(({ speaker }) => ({
-      speaker: speaker && { name: speaker, gender: SPEAKER_GENDER[speaker] }
+      speaker: speaker && {
+        name: speaker,
+        gender: SPEAKER_GENDER[speaker]
+      }
     }))
   );
   const player = useDialoguePlayer(
@@ -95,7 +107,7 @@ function UsageBlock({ lines }: UsageBlockProps) {
       }
     >
       <Stack spacing={1.5}>
-        {lines.map(({ speaker, ja, vi }, index) => {
+        {lines.map(({ speaker, ja, meaning }, index) => {
           const hasRuby = ja.replace(/__.+?__/g, '').includes('{') || showReading;
           const japanese = (
             <SpeakableSurface
@@ -110,7 +122,7 @@ function UsageBlock({ lines }: UsageBlockProps) {
           );
           const translation = showTranslation && (
             <Typography variant="body2" color="text.secondary" sx={{ lineHeight: 1.35 }}>
-              {vi}
+              {meaning}
             </Typography>
           );
 

@@ -7,7 +7,10 @@ export function ExerciseScopeHint() {
 
   return (
     <HintText>
-      {t('exercise.scopeLegend', { dakuten: DAKUTEN_MARK, handakuten: HANDAKUTEN_MARK })}
+      {t('exercise.scopeLegend', {
+        dakuten: DAKUTEN_MARK,
+        handakuten: HANDAKUTEN_MARK
+      })}
     </HintText>
   );
 }

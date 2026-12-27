@@ -37,7 +37,13 @@ function AppLayout({ children }: AppLayoutProps) {
   useEffect(() => installRubyAwareCopyHandler(), []);
 
   return (
-    <Box sx={{ display: 'flex', minHeight: '100svh', '@media print': { minHeight: 'auto' } }}>
+    <Box
+      sx={{
+        display: 'flex',
+        minHeight: '100svh',
+        '@media print': { minHeight: 'auto' }
+      }}
+    >
       <ScrollManager />
       <AccountSyncRunner />
       <CardIdMigration />

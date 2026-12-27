@@ -1,5 +1,6 @@
 'use client';
 
+import { usePageLocale } from '@/i18n/use-locale-path.ts';
 import { useMemo, useState } from 'react';
 import {
   Box,
@@ -137,6 +138,7 @@ export function ReviewImportDialog({
   onClose,
   onImported
 }: ReviewImportDialogProps) {
+  const locale = usePageLocale();
   const { t } = useTranslation();
   const { collections: allCollections } = useFlashcardCollections();
   const { store, addAll } = useFlashcardReviews();
@@ -162,9 +164,10 @@ export function ReviewImportDialog({
     // Only built-in lessons are offered. Your own collections cannot go on the review list.
     // Words come only from the JLPT courses, not the alphabet.
     return groupDefaultCollections(
-      withCards.filter((collection) => isDefaultCollectionId(collection.id))
+      withCards.filter((collection) => isDefaultCollectionId(collection.id)),
+      locale
     ).filter((item) => kind !== 'vocab' || isCourseLevel(item.key));
-  }, [collections, kind]);
+  }, [collections, kind, locale]);
   const [savedGroups, setSavedGroups] = usePersistentState(
     REVIEW_IMPORT_GROUP_KEY,
     NO_IMPORT_GROUPS,
@@ -223,7 +226,10 @@ export function ReviewImportDialog({
   const handleGroupChange = (event: SelectChangeEvent) => {
     const next = event.target.value;
 
-    setSavedGroups((previous) => ({ ...previous, [kind]: next }));
+    setSavedGroups((previous) => ({
+      ...previous,
+      [kind]: next
+    }));
   };
 
   const handleAdd = () => {
@@ -240,7 +246,14 @@ export function ReviewImportDialog({
       maxWidth="xs"
       fullWidth
     >
-      <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>{t(REVIEW_KIND_IMPORT_KEYS[kind])}</DialogTitle>
+      <DialogTitle
+        sx={{
+          fontWeight: 600,
+          pr: 7
+        }}
+      >
+        {t(REVIEW_KIND_IMPORT_KEYS[kind])}
+      </DialogTitle>
       <DialogCloseButton onClick={onClose} />
       <DialogContent>
         <Stack spacing={2}>
@@ -252,7 +265,13 @@ export function ReviewImportDialog({
             <HintText sx={{ mt: -1 }}>{t(REVIEW_IMPORT_ALONG_NOTE_KEYS[kind] ?? '')}</HintText>
           )}
           {group && (
-            <FormControl size="small" sx={{ minWidth: 220, alignSelf: 'flex-start' }}>
+            <FormControl
+              size="small"
+              sx={{
+                minWidth: 220,
+                alignSelf: 'flex-start'
+              }}
+            >
               <InputLabel id="review-import-group-label">
                 {t('flashcards.reviewImportGroup')}
               </InputLabel>
@@ -271,7 +290,12 @@ export function ReviewImportDialog({
             </FormControl>
           )}
           {group && (
-            <Box sx={{ display: 'flex', flexDirection: 'column' }}>
+            <Box
+              sx={{
+                display: 'flex',
+                flexDirection: 'column'
+              }}
+            >
               <Box
                 component="label"
                 sx={{
@@ -334,7 +358,12 @@ export function ReviewImportDialog({
           )}
         </Stack>
       </DialogContent>
-      <DialogActions sx={{ px: 3, pb: 2 }}>
+      <DialogActions
+        sx={{
+          px: 3,
+          pb: 2
+        }}
+      >
         <Button onClick={onClose} sx={{ textTransform: 'none' }}>
           {t('flashcards.cancel')}
         </Button>

@@ -29,7 +29,10 @@ export function FlashcardStudyLayout({ children, aside }: FlashcardStudyLayoutPr
       sx={{
         width: '100%',
         display: 'grid',
-        gridTemplateColumns: { xs: 'minmax(0, 1fr)', lg: `minmax(0, 1fr) ${ASIDE_WIDTH}px` },
+        gridTemplateColumns: {
+          xs: 'minmax(0, 1fr)',
+          lg: `minmax(0, 1fr) ${ASIDE_WIDTH}px`
+        },
         columnGap: 4,
         alignItems: 'start'
       }}
@@ -38,7 +41,10 @@ export function FlashcardStudyLayout({ children, aside }: FlashcardStudyLayoutPr
       <Box
         component="aside"
         sx={{
-          display: { xs: 'none', lg: 'block' },
+          display: {
+            xs: 'none',
+            lg: 'block'
+          },
           minWidth: 0
         }}
       >
@@ -54,11 +60,23 @@ export function FlashcardAsideSection({ title, children }: FlashcardAsideSection
     <Box
       component="section"
       sx={{
-        '&:not(:first-of-type)': { mt: 2.5, pt: 2.5, borderTop: 1, borderColor: 'divider' }
+        '&:not(:first-of-type)': {
+          mt: 2.5,
+          pt: 2.5,
+          borderTop: 1,
+          borderColor: 'divider'
+        }
       }}
     >
       {title && (
-        <Typography variant="subtitle1" component="h2" sx={{ fontWeight: 600, mb: 1.5 }}>
+        <Typography
+          variant="subtitle1"
+          component="h2"
+          sx={{
+            fontWeight: 600,
+            mb: 1.5
+          }}
+        >
           {title}
         </Typography>
       )}

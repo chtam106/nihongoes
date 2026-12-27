@@ -54,8 +54,14 @@ export default defineConfig([
       '@stylistic/member-delimiter-style': [
         'error',
         {
-          multiline: { delimiter: 'semi', requireLast: true },
-          singleline: { delimiter: 'semi', requireLast: false }
+          multiline: {
+            delimiter: 'semi',
+            requireLast: true
+          },
+          singleline: {
+            delimiter: 'semi',
+            requireLast: false
+          }
         }
       ]
     }
@@ -67,6 +73,25 @@ export default defineConfig([
     },
     rules: {
       semi: ['error', 'always']
+    }
+  },
+  {
+    // Every key of an object with two keys or more is on its own line (`{ vi, en }` texts first of
+    // all). Only the break after `{` is asked for: Prettier then splits the keys and keeps them so.
+    files: ['**/*.{ts,tsx,js,mjs}'],
+    plugins: {
+      '@stylistic': stylistic
+    },
+    rules: {
+      '@stylistic/object-curly-newline': [
+        'error',
+        {
+          ObjectExpression: {
+            minProperties: 2,
+            consistent: true
+          }
+        }
+      ]
     }
   },
   ...storybook.configs['flat/recommended']

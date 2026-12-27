@@ -15,7 +15,15 @@ type KeyboardShortcutListProps = {
  */
 export function KeyboardShortcutList({ shortcuts }: KeyboardShortcutListProps) {
   return (
-    <Box component="dl" sx={{ m: 0, display: 'flex', flexDirection: 'column', rowGap: 0.75 }}>
+    <Box
+      component="dl"
+      sx={{
+        m: 0,
+        display: 'flex',
+        flexDirection: 'column',
+        rowGap: 0.75
+      }}
+    >
       {shortcuts.map((shortcut) => (
         // A div may group a dt with its dd inside a dl.
         <Box
@@ -27,7 +35,13 @@ export function KeyboardShortcutList({ shortcuts }: KeyboardShortcutListProps) {
             columnGap: 1
           }}
         >
-          <Box component="dt" sx={{ m: 0, display: 'flex' }}>
+          <Box
+            component="dt"
+            sx={{
+              m: 0,
+              display: 'flex'
+            }}
+          >
             <Box
               component="kbd"
               sx={{
@@ -58,7 +72,10 @@ export function KeyboardShortcutList({ shortcuts }: KeyboardShortcutListProps) {
             component="dd"
             variant="body1"
             color="text.secondary"
-            sx={{ m: 0, whiteSpace: 'nowrap' }}
+            sx={{
+              m: 0,
+              whiteSpace: 'nowrap'
+            }}
           >
             {shortcut.label}
           </Typography>

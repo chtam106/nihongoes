@@ -35,18 +35,37 @@ export function ReviewStatRow({
         pl: sub ? 2 : 0
       }}
     >
-      <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, minWidth: 0 }}>
+      <Box
+        sx={{
+          display: 'flex',
+          alignItems: 'center',
+          gap: 1,
+          minWidth: 0
+        }}
+      >
         {dot && (
           <Box
             aria-hidden
-            sx={{ width: 8, height: 8, borderRadius: '50%', bgcolor: dot, flexShrink: 0 }}
+            sx={{
+              width: 8,
+              height: 8,
+              borderRadius: '50%',
+              bgcolor: dot,
+              flexShrink: 0
+            }}
           />
         )}
         <Typography color="text.secondary" sx={{ textAlign: 'left' }}>
           {label}
         </Typography>
       </Box>
-      <Typography sx={{ fontWeight: 700, fontVariantNumeric: 'tabular-nums', color }}>
+      <Typography
+        sx={{
+          fontWeight: 700,
+          fontVariantNumeric: 'tabular-nums',
+          color
+        }}
+      >
         {value}
       </Typography>
     </Box>
@@ -60,7 +79,14 @@ type ReviewStatTitleProps = {
 /** The bold title of one group of stat rows. */
 function ReviewStatTitle({ children }: ReviewStatTitleProps) {
   return (
-    <Typography component="h3" sx={{ fontWeight: 600, textAlign: 'left', py: 0.5 }}>
+    <Typography
+      component="h3"
+      sx={{
+        fontWeight: 600,
+        textAlign: 'left',
+        py: 0.5
+      }}
+    >
       {children}
     </Typography>
   );
@@ -120,7 +146,11 @@ export function ReviewTodayStats({
         flexDirection: 'column',
         gap: 2,
         // A thin line between groups (not under each title).
-        '& > section + section': { borderTop: 1, borderColor: 'divider', pt: 2 }
+        '& > section + section': {
+          borderTop: 1,
+          borderColor: 'divider',
+          pt: 2
+        }
       }}
     >
       {/* The whole list of this page, split by where each card stands. */}
@@ -192,16 +222,32 @@ export function ReviewStatsDialog({ open, onClose, ...stats }: ReviewStatsDialog
 
   return (
     <Dialog open={open} onClose={onClose} maxWidth="xs" fullWidth>
-      <DialogTitle sx={{ fontWeight: 600, pr: 7 }}>{t('flashcards.reviewStatsTitle')}</DialogTitle>
+      <DialogTitle
+        sx={{
+          fontWeight: 600,
+          pr: 7
+        }}
+      >
+        {t('flashcards.reviewStatsTitle')}
+      </DialogTitle>
       <IconButton
         aria-label={t('flashcards.close')}
         onClick={onClose}
-        sx={{ position: 'absolute', top: 12, right: 12 }}
+        sx={{
+          position: 'absolute',
+          top: 12,
+          right: 12
+        }}
       >
         <CloseOutlined />
       </IconButton>
       {/* A tall list scrolls here with the page's thin scrollbar, not the system one. */}
-      <DialogContent sx={{ pt: 0, overscrollBehavior: 'contain' }}>
+      <DialogContent
+        sx={{
+          pt: 0,
+          overscrollBehavior: 'contain'
+        }}
+      >
         <ReviewTodayStats {...stats} />
       </DialogContent>
     </Dialog>
