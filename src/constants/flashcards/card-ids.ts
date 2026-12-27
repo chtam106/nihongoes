@@ -17,6 +17,7 @@ export function isPositionCardId(id: string): boolean {
  * a published word is respelled (かばん -> 鞄) or moves to another lesson.
  */
 export const RENAMED_CARD_IDS: Readonly<Record<string, string>> = {
+  'n5:8:良い': 'n5:8:いい',
   'n4:33:もうだめです。走れません。': 'n4:33:だめです。もう走れません。',
   'grammar:n4:33:この漢字はどういう意味ですか。': 'grammar:n4:33:この漢字はどういう意味ですか？',
   'grammar:n4:33:田中さんに会議は3時からだと伝えていただけませんか。':

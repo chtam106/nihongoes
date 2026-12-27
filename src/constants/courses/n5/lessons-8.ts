@@ -26,8 +26,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
       word: 'きれい [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'đẹp (hoa, cảnh, chữ viết); sạch',
-        en: 'beautiful (flowers, scenery, handwriting); clean'
+        vi: 'đẹp (hoa, phong cảnh, người, ...); sạch sẽ',
+        en: 'beautiful (flowers, scenery, people, ...); clean'
       }
     },
     {
@@ -90,8 +90,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
       word: 'すてき [な]',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'đẹp, xinh (khen đồ vật, quần áo, người)',
-        en: 'lovely, nice (praising things, clothes, people)'
+        vi: 'đẹp, tuyệt (lời khen: quần áo, đồ vật, căn phòng, ...)',
+        en: 'lovely, wonderful (a compliment: clothes, things, a room, ...)'
       }
     },
     {
@@ -122,23 +122,23 @@ export const n5Lesson8: Lesson<Bilingual> = {
       word: '{古|ふる}い',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'cũ (đồ vật, nhà cửa); cổ (thành phố, chùa); không dùng cho tuổi người',
-        en: "old (things, houses, cities, temples; not used for a person's age)"
+        vi: 'cũ (đồ vật, nhà cửa, ...); cổ (thành phố, chùa, ...); không dùng cho tuổi người',
+        en: "old (things, houses, cities, temples, ...; not used for a person's age)"
       }
     },
     {
-      word: '{良|い}い',
+      word: 'いい',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'tốt (cũng đọc よい)',
-        en: 'good (also read よい)'
+        vi: 'tốt (cũng nói よい)',
+        en: 'good (also よい)'
       }
     },
     {
       word: '{悪|わる}い',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'xấu, tệ',
+        vi: 'xấu, tệ (không tốt)',
         en: 'bad'
       }
     },
@@ -194,8 +194,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
       word: '{高|たか}い',
       partOfSpeech: 'adjective',
       meaning: {
-        vi: 'cao (núi, tòa nhà); đắt',
-        en: 'high, tall (mountains, buildings); expensive'
+        vi: 'cao (núi, tòa nhà, ...); đắt',
+        en: 'high, tall (mountains, buildings, ...); expensive'
       }
     },
     {
@@ -322,7 +322,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
       word: '{寮|りょう}',
       partOfSpeech: 'noun',
       meaning: {
-        vi: 'kí túc xá',
+        vi: 'ký túc xá',
         en: 'dormitory'
       }
     },
@@ -414,8 +414,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
       word: 'そうですね。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Để tôi xem nào... (được hỏi, đang nghĩ câu trả lời)',
-        en: 'Let me see... (you were asked something and are thinking of an answer)'
+        vi: 'Ừm... / Để tôi xem nào... (được hỏi, đang nghĩ câu trả lời)',
+        en: 'Well... / Let me see... (you were asked something and are thinking of an answer)'
       }
     },
     {
@@ -430,8 +430,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
       word: 'けっこうです。',
       partOfSpeech: 'expression',
       meaning: {
-        vi: 'Đủ rồi ạ. (từ chối khi được mời thêm)',
-        en: "I'm fine, thank you. (declining when offered more)"
+        vi: 'Tôi đủ rồi ạ. (từ chối khi được mời ăn, uống)',
+        en: "I'm fine, thank you. (declining food or drink)"
       }
     },
     {
@@ -455,8 +455,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
       partOfSpeech: 'interjection',
       meaningPartOfSpeech: 'expression',
       meaning: {
-        vi: 'Không có gì. / Không sao cả. (đáp ngắn gọn)',
-        en: "You're welcome. / Not at all. (a short reply)"
+        vi: 'Không có gì. / Không sao cả. (lời đáp ngắn khi được cảm ơn hoặc xin lỗi)',
+        en: "You're welcome. / Not at all. (a short reply to thanks or an apology)"
       }
     },
     {
@@ -490,10 +490,26 @@ export const n5Lesson8: Lesson<Bilingual> = {
       lines: [
         {
           speakerId: 'yuki',
-          ja: 'ケンさん、{大|おお}{阪|さか}の{生|せい}{活|かつ}はどうですか？',
+          ja: 'ケンさん、お{元|げん}{気|き}ですか？',
           meaning: {
-            vi: 'Ken, cuộc sống ở Osaka thế nào?',
-            en: 'Ken, how is life in Osaka?'
+            vi: 'Ken, bạn có khỏe không?',
+            en: 'Ken, how are you?'
+          }
+        },
+        {
+          speakerId: 'ken',
+          ja: 'はい、{元|げん}{気|き}です。',
+          meaning: {
+            vi: 'Có, tôi khỏe.',
+            en: "I'm doing well."
+          }
+        },
+        {
+          speakerId: 'yuki',
+          ja: '{大|おお}{阪|さか}の{生|せい}{活|かつ}はどうですか？',
+          meaning: {
+            vi: 'Cuộc sống ở Osaka thế nào?',
+            en: 'How is life in Osaka?'
           }
         },
         {
@@ -540,7 +556,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
           speakerId: 'yuki',
           ja: 'いい{所|ところ}ですね。',
           meaning: {
-            vi: 'Chỗ đó thích nhỉ.',
+            vi: 'Ở đó thích nhỉ.',
             en: 'It sounds like a nice place.'
           }
         }
@@ -593,7 +609,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
           speakerId: 'alex',
           ja: 'いいえ、けっこうです。',
           meaning: {
-            vi: 'Không, đủ rồi ạ.',
+            vi: 'Không, tôi đủ rồi.',
             en: "No, I'm fine, thank you."
           }
         }
@@ -635,7 +651,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
           speakerId: 'ken',
           ja: 'そうですね。そろそろ{失|しつ}{礼|れい}します。',
           meaning: {
-            vi: 'Ừ nhỉ. Cũng đến lúc tôi phải xin phép về rồi ạ.',
+            vi: 'Ừ nhỉ. Cũng đến lúc tôi phải xin phép về rồi.',
             en: 'So it is. I should be going now.'
           }
         },
@@ -952,7 +968,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
           after: '、{便|べん}{利|り}です。',
           distractors: ['から', 'と', 'も'],
           meaning: {
-            vi: 'Kí túc xá cũ nhưng tiện lợi.',
+            vi: 'Ký túc xá cũ nhưng tiện lợi.',
             en: 'The dormitory is old, but convenient.'
           }
         },
@@ -962,7 +978,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
           after: '、おもしろいです。',
           distractors: ['から', 'と', 'も'],
           meaning: {
-            vi: 'Công việc bận nhưng thú vị.',
+            vi: 'Công việc bận rộn nhưng thú vị.',
             en: 'Work is busy, but interesting.'
           }
         }
@@ -986,7 +1002,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
         {
           ja: '{寮|りょう}は{古|ふる}いですが、{便|べん}{利|り}です。',
           meaning: {
-            vi: 'Kí túc xá cũ nhưng tiện lợi.',
+            vi: 'Ký túc xá cũ nhưng tiện lợi.',
             en: 'The dormitory is old, but convenient.'
           }
         }
@@ -998,14 +1014,14 @@ export const n5Lesson8: Lesson<Bilingual> = {
         {
           ja: 'この{本|ほん}はあまりおもしろくないです。',
           meaning: {
-            vi: 'Cuốn sách này không thú vị lắm.',
+            vi: 'Quyển sách này không hay lắm.',
             en: 'This book is not very interesting.'
           }
         },
         {
           ja: 'この{本|ほん}はとてもおもしろいです。',
           meaning: {
-            vi: 'Cuốn sách này rất thú vị.',
+            vi: 'Quyển sách này rất hay.',
             en: 'This book is very interesting.'
           }
         }
@@ -1087,8 +1103,8 @@ export const n5Lesson8: Lesson<Bilingual> = {
         {
           ja: '{新|あたら}しいかばんはどうですか？',
           meaning: {
-            vi: 'Cái túi mới thế nào? (hỏi thân thiện, không quá trang trọng)',
-            en: 'How is your new bag? (friendly, not very formal)'
+            vi: 'Cái túi mới thế nào? (cách hỏi thông thường)',
+            en: 'How is your new bag? (the ordinary way to ask)'
           }
         },
         {
@@ -1121,13 +1137,13 @@ export const n5Lesson8: Lesson<Bilingual> = {
           }
         },
         {
-          before: '{寮|りょう}は',
-          answer: 'どう',
+          before: 'お{茶|ちゃ}、もう{一|いっ}{杯|ぱい}',
+          answer: 'いかが',
           after: 'ですか？',
-          distractors: ['どんな', 'どれ', 'どこ'],
+          distractors: ['どんな', 'いくら', 'どれ'],
           meaning: {
-            vi: 'Kí túc xá thế nào?',
-            en: 'How is the dormitory?'
+            vi: 'Anh/Chị dùng thêm một chén trà nữa nhé? (mời lịch sự)',
+            en: 'Would you like another cup of tea? (a polite offer)'
           }
         }
       ],
@@ -1136,26 +1152,26 @@ export const n5Lesson8: Lesson<Bilingual> = {
         en: 'Asking how something is (どう)'
       },
       explanation: {
-        vi: 'どう hỏi cảm nhận hoặc ý kiến về điều đã trải nghiệm, nơi đã đến, hoặc người đã gặp. いかがですか là cách nói lịch sự của どうですか ("thế nào?"). Khi đưa đồ ăn thức uống hoặc rủ ai, chính câu này trở thành lời mời ("... nhé?"): もう {一|いっ}{杯|ぱい} いかがですか. Muốn từ chối đồ ăn thức uống thì đáp いいえ、けっこうです (đủ rồi). Từ chối lời rủ thì nói ちょっと…… (bài 6).',
+        vi: 'どう hỏi cảm nhận hoặc ý kiến về điều đã trải nghiệm, nơi đã đến, hoặc người đã gặp. いかがですか là cách nói lịch sự của どうですか ("thế nào?"). Khi mời ai ăn uống hoặc rủ ai làm gì, câu này là lời mời ("... nhé?"): もう {一|いっ}{杯|ぱい} いかがですか. Muốn từ chối đồ ăn thức uống thì đáp いいえ、けっこうです (đủ rồi). Từ chối lời rủ thì nói ちょっと…… (bài 6).',
         en: 'どう asks for someone\'s impression or opinion of something they have experienced, a place they have been to, or a person they have met. いかがですか is the polite way to say どうですか ("how is it?"). When you offer food or drink or invite someone, the same phrase becomes an offer ("would you like ...?"): もう {一|いっ}{杯|ぱい} いかがですか. To turn down food or drink, say いいえ、けっこうです (no, I\'m fine). To turn down an invitation, say ちょっと…… (lesson 6).'
       },
       examples: [],
       answers: {
         explanation: {
-          vi: 'Trả lời bằng tính từ hoặc câu ngắn. そうですね có thể dùng để suy nghĩ trước khi trả lời ("ừm..."), khác với bài 5, nơi そうですね là đồng ý.',
+          vi: 'Trả lời bằng tính từ hoặc câu ngắn. そうですね ở đây là lời nói trong lúc nghĩ câu trả lời ("ừm..."). Ở bài 5, そうですね là lời đồng ý.',
           en: 'Answer with an adjective or a short sentence. You can say そうですね while you think about your answer ("well..."). In lesson 5, そうですね was used to agree.'
         },
         examples: [
           {
             ja: 'お{仕|し}{事|ごと}はどうですか？',
             meaning: {
-              vi: 'Công việc thế nào?',
+              vi: 'Công việc của anh thế nào?',
               en: 'How is your work?'
             },
 
             dialogueGroup: 'qa-8-5-1',
             speaker: {
-              name: '佐藤',
+              name: 'ユキ',
               gender: 'female'
             }
           },
@@ -1188,7 +1204,7 @@ export const n5Lesson8: Lesson<Bilingual> = {
           {
             ja: '{楽|たの}しいです。',
             meaning: {
-              vi: 'Vui ạ.',
+              vi: 'Tôi thấy vui.',
               en: "It's fun."
             },
 
