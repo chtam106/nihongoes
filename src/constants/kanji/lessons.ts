@@ -4467,7 +4467,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '公', reading: 'こう' },
               { text: '立', reading: 'りつ' }
             ],
-            meaning: 'công lập (trường, bệnh viện...)'
+            meaning: 'công lập (trường, bệnh viện, ...)'
           },
           {
             parts: [
@@ -6197,7 +6197,7 @@ export const grade2Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: 'け', reading: 'け' },
               { text: 'る', reading: 'る' }
             ],
-            meaning: 'trời sáng; hết (năm, mùa mưa...)'
+            meaning: 'trời sáng; hết (năm, mùa mưa, ...)'
           },
           {
             parts: [
@@ -10203,7 +10203,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
       },
       {
         char: '局',
-        meaning: 'cục - cục, sở; đài (phát thanh...)',
+        meaning: 'cục - cục, sở; đài (phát thanh, ...)',
         onyomi: ['キョク'],
         kunyomi: [],
         parts: [
@@ -12647,7 +12647,7 @@ export const grade3Lessons: KanjiLesson[] = withSequentialNumbers([
       },
       {
         char: '丁',
-        meaning: 'đinh - khu phố; (đếm đậu phụ...)',
+        meaning: 'đinh - khu phố; (đếm đậu phụ, ...)',
         onyomi: ['チョウ', 'テイ'],
         kunyomi: [],
         parts: [{ char: '一', role: 'radical', radical: 1 }],
@@ -29527,7 +29527,7 @@ export const grade6Lessons: KanjiLesson[] = withSequentialNumbers([
               { text: '雑', reading: 'ざっ' },
               { text: '穀', reading: 'こく' }
             ],
-            meaning: 'các loại hạt khác ngoài lúa gạo (kê, đậu...)'
+            meaning: 'các loại hạt khác ngoài lúa gạo (kê, đậu, ...)'
           }
         ]
       },

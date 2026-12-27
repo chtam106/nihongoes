@@ -256,7 +256,7 @@ export const n5Lesson4: Lesson = {
     {
       word: '{番|ばん}{号|ごう}',
       partOfSpeech: 'noun',
-      meaning: 'số (điện thoại, phòng...)'
+      meaning: 'số (điện thoại, phòng, ...)'
     },
     {
       word: '{何|なん}{番|ばん}',

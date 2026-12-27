@@ -157,7 +157,7 @@ export const n5Lesson10: Lesson = {
     {
       word: '{乗|の}り{場|ば}',
       partOfSpeech: 'noun',
-      meaning: 'điểm đón (taxi, tàu...)'
+      meaning: 'điểm đón (taxi, tàu, ...)'
     },
     {
       word: '{県|けん}',
