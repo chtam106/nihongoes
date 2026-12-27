@@ -36,7 +36,7 @@ describe('pageTitleFromPath', () => {
 
   it('names the Kanji N5 units', () => {
     expect(title('/kanji-n5')).toBe('Kanji N5');
-    expect(title('/kanji-n5/unit-1')).toBe('Kanji N5 / Unit 1');
+    expect(title('/kanji-n5/unit-1')).toBe('Kanji N5 / Bài 1');
   });
 
   it('names flashcard collections and other pages', () => {

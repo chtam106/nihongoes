@@ -22,6 +22,24 @@ type ChoiceLineProps = {
   onSolved?: (firstTry: boolean) => void;
 };
 
+/**
+ * On a phone the choices share even columns: four single kanji in a row, a long reading alone on
+ * its line so it is never cut in the middle, three short readings side by side, else two.
+ */
+function phoneColumnsOf(choices: readonly string[], japanese: boolean) {
+  const longest = Math.max(...choices.map((choice) => choice.length));
+
+  if (longest === 1) {
+    return 4;
+  }
+
+  if (japanese && longest > 8) {
+    return 1;
+  }
+
+  return japanese && choices.length === 3 && longest <= 4 ? 3 : 2;
+}
+
 /** A question of the workbook: the prompt, then choices to try until the right one. */
 export function ChoiceLine({
   id,
@@ -49,8 +67,7 @@ export function ChoiceLine({
     }
   };
 
-  // On a phone the choices share even columns, so none is left alone at an odd width.
-  const phoneColumns = choices.every((choice) => choice.length === 1) ? 4 : 2;
+  const phoneColumns = phoneColumnsOf(choices, choicesLang === 'ja');
 
   return (
     <Box
@@ -102,7 +119,10 @@ export function ChoiceLine({
                   minWidth: {
                     xs: 0,
                     sm: 72
-                  }
+                  },
+                  // Choices of one row are as tall as the tallest, also when one wraps.
+                  display: 'flex',
+                  '& .MuiButton-root': { height: '100%' }
                 }}
               >
                 <ChoiceButton

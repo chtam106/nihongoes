@@ -4,7 +4,7 @@ import { AppLink as RouterLink } from '@/components/app-link';
 import { Heading } from '@/components/heading';
 import { PageContainer } from '@/components/page-container';
 import { ScrollButton } from '@/components/scroll-button';
-import { kanjiN5UnitPath, kanjiN5Units } from '@/constants/kanji-n5/index.ts';
+import { kanjiN5UnitPath, kanjiN5UnitsIn } from '@/constants/kanji-n5/index.ts';
 import type { Locale } from '@/i18n/locale.ts';
 import { interactiveSurfaceSx } from '@/theme/surfaces.ts';
 
@@ -29,7 +29,7 @@ export async function KanjiN5Hub({ locale }: KanjiN5HubProps) {
           </Typography>
         </Box>
         <Stack spacing={1.5}>
-          {kanjiN5Units.map((unit) => (
+          {kanjiN5UnitsIn(locale).map((unit) => (
             <Card key={unit.id} elevation={0} sx={interactiveSurfaceSx}>
               <CardActionArea
                 component={RouterLink}
@@ -37,13 +37,20 @@ export async function KanjiN5Hub({ locale }: KanjiN5HubProps) {
                 sx={{ userSelect: 'text' }}
               >
                 <CardContent>
-                  <Heading component="h3">{t('unitLabel', { number: unit.number })}</Heading>
+                  <Heading component="h3">
+                    {t('unitTitle', {
+                      number: unit.number,
+                      title: unit.title
+                    })}
+                  </Heading>
                   <Typography
                     lang="ja"
                     sx={{
                       mt: 0.75,
                       fontWeight: 600,
-                      letterSpacing: 2
+                      letterSpacing: 2,
+                      // Two even lines on a phone, not one kanji left alone.
+                      textWrap: 'balance'
                     }}
                   >
                     {[...unit.kanji].join(' ')}
